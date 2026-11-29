@@ -1,7 +1,7 @@
-import {store} from '../collection/store.js?v=summary-merge-1';
-import {storyStore} from '../story/store.js?v=summary-merge-1';
-import {STORY_SCENES} from '../story/data.js?v=summary-merge-1';
-import {OPENING_VERSION as V,TRAIN_ART,TRAIN_SCENE_IDS,TRAIN_UI as T,TRAIN_TIMING as C} from './data.js?v=summary-merge-1';
+import {store} from '../collection/store.js?v=journey-complete-1';
+import {storyStore} from '../story/store.js?v=journey-complete-1';
+import {STORY_SCENES} from '../story/data.js?v=journey-complete-1';
+import {OPENING_VERSION as V,TRAIN_ART,TRAIN_SCENE_IDS,TRAIN_UI as T,TRAIN_TIMING as C} from './data.js?v=journey-complete-1';
 
 // Story presentation only: finishing/skipping never opens or completes a book.
 export function canPlayTrainOpening(saved=store.get()){
@@ -46,7 +46,7 @@ export function initializeTrainOpening({host=document.body}={}){
  }
  function markFirstPassed(){
   if(!firstPending||!overlay||finishing)return;
-  const first=copy.querySelector('[data-scene="train-desires"]');
+  const first=copy.querySelector('[data-scene="'+TRAIN_SCENE_IDS[0]+'"]');
   if(first&&first.getBoundingClientRect().bottom>viewport.getBoundingClientRect().top)return;
   firstPending=false;overlay.dataset.trainStep='1';overlay.dataset.scene=TRAIN_SCENE_IDS[1];
   if(!replay)storyStore.markSeen(TRAIN_SCENE_IDS[0]);showNotice();

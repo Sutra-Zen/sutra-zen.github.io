@@ -1,14 +1,14 @@
-import { STORY_SCENES } from './data.js?v=summary-merge-1';
+import { STORY_SCENES,canonicalStoryId } from './data.js?v=journey-complete-1';
 
 // Presentation only. Never reads or writes completion, bookmarks or eligibility.
 export const STORY_STORAGE_KEY = 'sutrazen.play.story.v1';
 const SESSION_KEY = 'sutrazen.play.story.session.v1';
 const fresh = () => ({ version: 1, seenSceneIds: [] });
-function validate(raw) {
+export function validateStoryState(raw) {
   if (!raw || raw.version !== 1 || !Array.isArray(raw.seenSceneIds) ||
-      raw.seenSceneIds.some(id => !Object.hasOwn(STORY_SCENES, id)) ||
+      raw.seenSceneIds.some(id => typeof id !== 'string') ||
       Object.hasOwn(raw, 'completed') || Object.hasOwn(raw, 'positions')) throw Error('schema');
-  return { version: 1, seenSceneIds: [...new Set(raw.seenSceneIds)] };
+  return { version: 1, seenSceneIds: [...new Set(raw.seenSceneIds.map(canonicalStoryId).filter(id=>Object.hasOwn(STORY_SCENES,id)))] };
 }
 export function createStoryStore(storage, session) {
   let state = fresh(), issue = null, localRaw = null, localReadable = true;
@@ -17,7 +17,7 @@ export function createStoryStore(storage, session) {
   try {
     if (!storage) throw Error('unavailable');
     localRaw = storage.getItem(STORY_STORAGE_KEY);
-    if (localRaw) { try { state = validate(JSON.parse(localRaw)); } catch { issue = 'corrupt'; } }
+    if (localRaw) { try { state = validateStoryState(JSON.parse(localRaw)); } catch { issue = 'corrupt'; } }
   } catch { localReadable = false; issue = 'unavailable'; }
   // Quota errors can leave localStorage readable but stale. A same-tab fallback
   // remains valid only while its base local value has not changed externally.
@@ -25,7 +25,7 @@ export function createStoryStore(storage, session) {
     const raw = session?.getItem(SESSION_KEY), recovery = raw && JSON.parse(raw);
     if (recovery && recovery.version === 1 && (recovery.baseRaw === null || typeof recovery.baseRaw === 'string')) {
       if (!localReadable || recovery.baseRaw === localRaw) {
-        state = validate(recovery.state); issue = 'unavailable';
+        state = validateStoryState(recovery.state); issue = 'unavailable';
         if (!localReadable) localRaw = recovery.baseRaw;
       } else session?.removeItem(SESSION_KEY);
     }
@@ -33,8 +33,9 @@ export function createStoryStore(storage, session) {
   return {
     get: () => ({ version: 1, seenSceneIds: [...state.seenSceneIds] }),
     get issue() { return issue; },
-    hasSeen: id => state.seenSceneIds.includes(id),
+    hasSeen: id => state.seenSceneIds.includes(canonicalStoryId(id)),
     markSeen(id) {
+      id=canonicalStoryId(id);
       if (!Object.hasOwn(STORY_SCENES, id)) return false;
       if (state.seenSceneIds.includes(id)) return true;
       state.seenSceneIds.push(id);
@@ -46,6 +47,18 @@ export function createStoryStore(storage, session) {
       } catch {
         issue = 'unavailable';
         try { session?.setItem(SESSION_KEY, JSON.stringify({ version: 1, baseRaw: localRaw, state })); } catch {}
+      }
+      return true;
+    },
+    restoreBackup(raw) {
+      let value;try{value=validateStoryState(raw);}catch{return false;}
+      state=value;issue=null;
+      try{
+        if(!storage)throw Error('unavailable');
+        const text=JSON.stringify(state);storage.setItem(STORY_STORAGE_KEY,text);localRaw=text;session?.removeItem(SESSION_KEY);
+      }catch{
+        issue='unavailable';
+        try{session?.setItem(SESSION_KEY,JSON.stringify({version:1,baseRaw:localRaw,state}));}catch{}
       }
       return true;
     },

@@ -75,7 +75,7 @@ export const landmarkBooks = Object.freeze({
   faculties_overview: 'five-roots-powers', awakening_overview: 'seven-factors', fruition_valley: FINAL_BOOK_ID,
 });
 export const endingDefinition = Object.freeze({
-  id: 'ending_release', title: '回到城中，學會放下', implemented: false,
+  id: 'ending_release', title: '旅程結局', implemented: true,
   countsAsBook: false, requiredBookIds: routeOrder,
   quote: '如實正觀世間集者，則不生世間無見；如實正觀世間滅，則不生世間有見。',
   quoteSource: '《雜阿含經》第262經',

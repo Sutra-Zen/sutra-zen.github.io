@@ -1,5 +1,7 @@
 # 模組化城池：透明彩繪素材與座標
 
+> 2026-11-29 念守門人更新：`mindfulness_guard` 改用已保存的 `assets/mindfulness-bear-gatekeeper-fullbody-concept.png`，棕黑毛、綠披肩、木杖與兩把城門鑰匙，全身完整；舊 cast 圖及其座標留於 provenance 的 `previousMindfulnessGuard`。這是作者指定森林守護熊的遊戲延伸造型。NPC 依十四階段沿各自路徑逐步離開城中心，最後五蓋與波旬全部位於城界外，並不表示讀完即有修證。
+
 > 2026-11-26 波旬更新：目前 `mara` sprite 改用 `assets/mara-masked-fullbody.png`，保留紫色戲面具、斗篷、蝙蝠翅膀及完整漂浮雙腳；揭面後 PNG 只作預留。下列原概念稿描述與生成來源保留為歷史紀錄。現行 metadata 已同步 `art.js`／`generated-provenance.json`，詳 [新素材來源](../../../docs/play/mara-mask/asset-provenance.json)。
 
 2026-11-23。這批素材是以既有角色、城池與繪本為依據製作的遊戲概念美術；不是經典插圖的史實復原，也不把閱讀完成當作修證。新圖的標牌、對話、書名、經號與操作符號一律由網頁呈現。
@@ -27,7 +29,8 @@ CITY_MODULE_ART = {ground, sprites, ...sprites};
 | `assets/cast-atlas-concept.png` | 1536×1024，3×2 | 城主、念守門人、黑白使、三花使、獨立開卷、雙使合組。 |
 | `assets/jhanas-atlas-concept.png` | 1254×1254，2×2 | 四個既有四禪譬喻的小景。 |
 | `assets/hindrances-atlas-concept.png` | 1254×1254，2×2 | 貪欲、瞋恚、昏沉、掉悔四位角色。 |
-| `assets/companions-atlas-concept.png` | 1536×1024，3×2 | 貓頭鷹、兔、藍鳥、龜、蓮花、鹿；不新增第二位念貓。 |
+| `assets/companions-atlas-concept.png` | 1536×1024，3×2 | 貓頭鷹、兔、藍鳥、龜、蓮花、鹿；念沿用同一位守門人。 |
+| `assets/mindfulness-bear-gatekeeper-fullbody-concept.png` | 1024×1536，RGBA | 作者選用的完整念守門熊；城池全身與角色心聲胸像同源，心聲以SVG viewBox取臉／肩部，PNG逐byte保持。 |
 | `assets/mara-fullbody-concept.png` | 1024×1536，RGBA | 依既有波旬肖像延伸的完整浮空身體、斗篷下擺與雙腳；原肖像不變。 |
 
 所有新 PNG 均由 `image_gen.imagegen` 生成／編輯，透明 atlas 指定 `transparent_background:true`；生成原件保留於 `/workspace/generated_images/`，以 `copyfile` 逐位元複製入倉庫。未使用 Python、SVG 或 CSS 重繪像素、去背、補畫、裁圖、重新編碼；PIL 僅讀取尺寸、透明度、分格邊界與輪廓資料。新 atlas 分格界線最大 Alpha 為 3/255，沒有角色主要輪廓跨到相鄰格。
@@ -44,7 +47,7 @@ CITY_MODULE_ART = {ground, sprites, ...sprites};
 | 十二因緣 | `conditions_wheel` 城側輪庭，中央四大花園不變。 |
 | 八正道與十善業道 | `noble_path` 道路與空白路石；文字由 HTML 提供。 |
 | 四不壞淨與六念 | `confidence_harbor` 六燈小亭。 |
-| 四念處與四顛倒 | `mindfulness_guard` 同一位持燈貓；另有 `guard_post` 值守台。 |
+| 四念處與四顛倒 | `mindfulness_guard` 同一位念守門熊（綠披肩、木杖、城門鑰匙）；另保留 `guard_post` 值守台。 |
 | 四正勤 | `effort_garden` 四種照料狀態的花床。 |
 | 安那般那與止觀 | `calm_messenger`、`insight_messenger`、`messenger_pair`、`scroll`、`bamboo`；`messengers` 為兩使合組加卷軸附件。 |
 | 四如意足 | `endeavor_boat` 空舟，沒有把旅人烙在船上。 |

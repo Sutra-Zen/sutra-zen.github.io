@@ -44,3 +44,9 @@
  .story-dialogue.has-inline-completion #story-speaker{grid-column:2;grid-row:1;align-self:center}
  .story-dialogue.has-inline-completion :is(.story-dialogue__line,.story-dialogue__completion,.story-dialogue__notice){grid-column:1/-1}
 }
+
+/* Atlas-based hindrances use the same intact painted sprites as the city. */
+.story-dialogue__sprite{display:block;width:100%;height:100%}
+.story-dialogue__sprite[hidden],.story-dialogue__portrait img[hidden]{display:none}
+.story-dialogue__sprite svg{display:block;width:100%;height:100%}
+.story-dialogue__line{white-space:pre-line}

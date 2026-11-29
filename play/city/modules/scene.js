@@ -1,9 +1,9 @@
-import { createMapCamera } from '../../worldmap-v4/camera.js?v=summary-merge-1';
-import { MODULES, BASE_PLINTH } from './catalog.js?v=summary-merge-1';
-import { MODULE_UI as T } from './text.js?v=summary-merge-1';
-import { CITY_MODULE_ART } from './art.js?v=summary-merge-1';
+import { createMapCamera } from '../../worldmap-v4/camera.js?v=journey-complete-1';
+import { MODULES, BASE_PLINTH, WORLD } from './catalog.js?v=journey-complete-1';
+import {CITY_NPCS,cityGrowthStage,cityNpcPosition} from './growth.js?v=journey-complete-1';
+import { MODULE_UI as T } from './text.js?v=journey-complete-1';
+import { CITY_MODULE_ART } from './art.js?v=journey-complete-1';
 
-const WORLD = { width: 1600, height: 900 };
 const escape = value => String(value ?? '').replace(/[&<>"']/g, character =>
   ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[character]));
 const artwork = key => CITY_MODULE_ART.sprites?.[key] || CITY_MODULE_ART[key];
@@ -101,19 +101,13 @@ export function initializeModularCity({ host, getState, getInsets, onThought, on
     }
     return node;
   }
-  const npcDefinitions = [
-    { id: 'desire', keys: ['hindrance_desire'], near: [603, 472], far: [280, 495] },
-    { id: 'anger', keys: ['hindrance_anger', 'hindrance_ill_will'], near: [993, 479], far: [1330, 460] },
-    { id: 'sloth', keys: ['hindrance_sloth'], near: [611, 619], far: [360, 740] },
-    { id: 'restlessness', keys: ['hindrance_restlessness'], near: [987, 622], far: [1290, 725] },
-    { id: 'doubt', keys: ['hindrance_doubt'], near: [807, 663], far: [1120, 665] },
-    { id: 'mara', keys: ['mara'], near: [500, 130], far: [250, 230], width: 110 },
-  ];
   function renderWorld() {
     const signature = JSON.stringify({ base: state.baseVisible, placed: state.modules.filter(module => module.placed).map(module => [module.id, module.slots.filter(slot => slot.visible !== false).map(slot => slot.id)]),
-      guard: state.placedIds?.includes('mindfulness_guard') });
+      stage: cityGrowthStage(state) });
     if (signature === worldSignature) return;
-    worldSignature = signature; artLayer.replaceChildren(); npcLayer.replaceChildren();
+    worldSignature = signature; artLayer.replaceChildren();
+    const stage=cityGrowthStage(state);root.dataset.cityGrowthStage=String(stage);
+    if(!state.baseVisible)npcLayer.replaceChildren();
     if (state.baseVisible) for (const slot of BASE_PLINTH.slots) {
       const node = artNode(slot, null, { base: true }); if (node) artLayer.append(node);
     }
@@ -128,12 +122,21 @@ export function initializeModularCity({ host, getState, getInsets, onThought, on
         }
       });
     }
-    if (state.baseVisible) for (const npc of npcDefinitions) {
+    if (state.baseVisible) for (const npc of CITY_NPCS) {
       const assetKey = npc.keys.find(key => artwork(key)); if (!assetKey) continue;
-      const [x, y] = state.placedIds?.includes('mindfulness_guard') ? npc.far : npc.near;
-      const label = format('actorLabel', npc.id) || npc.id;
-      const node = artNode({ id: 'npc-' + npc.id, x, y, width: npc.width || 84, assetKey, actorId: npc.id, label, z: 85 }, null);
-      if (node) { node.classList.add('mod-city__npc'); node.dataset.cityNpc = npc.id; npcLayer.append(node); }
+      const position=cityNpcPosition(npc,stage),{x,y}=position;
+      let node=npcLayer.querySelector('[data-city-npc="'+npc.id+'"]');
+      if(!node){
+        const label=format('actorLabel',npc.id)||npc.id;
+        node=artNode({id:'npc-'+npc.id,x,y,width:npc.width,height:npc.height,assetKey,actorId:npc.id,label,z:85},null);
+        if(!node)continue;
+        node.classList.add('mod-city__npc');node.dataset.cityNpc=npc.id;npcLayer.append(node);
+      }
+      // Keep the same buttons and animation nodes while the next earned stage
+      // moves them along their own outward path. Keyboard focus stays attached.
+      node.style.left=x+'px';node.style.top=y+'px';
+      node.dataset.cityGrowthStage=String(stage);node.dataset.cityOutside=String(position.outside);
+      node.dataset.cityDistance=String(position.distance);
     }
     attachArtErrors(artLayer); attachArtErrors(npcLayer);
   }
