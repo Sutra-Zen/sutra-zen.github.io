@@ -1,3 +1,13 @@
+# 奶奶兔頭像與念守門熊概念稿（2026-11-29，待作者看稿）
+
+作者要求先看新角色造型。已用image_gen產生並逐byte保存兩個獨立PNG：play/story/assets/faith-grandmother-rabbit-portrait-concept.png（1254×1254）及play/city/modules/assets/mindfulness-bear-gatekeeper-fullbody-concept.png（1024×1536），各有同名provenance記錄完整prompt、參考圖／輸出hash、alpha及原生成位置。
+
+奶奶兔參考四不壞淨S01的隨信行白兔及現有小貓頭像畫風：淡綠衣／披肩、合十、細框金眼鏡、銀白眉與淺笑紋，偏右的半身對話頭像。熊參考八正道善行四格左上接受道歉的森林守護熊，厚棕黑毛、專注友善眼神、綠披肩、兩把城門鑰匙、圓頭木杖，全身兩臂兩足完整。輸出保留原PNG未程式裁改／去背；熊有柔和半透明筆觸邊緣，日後採用時再看實際城池合成。
+
+本輪只出圖和保存概念資產，未接入對話registry／城池sprite、未更動正式遊戲，未發布。工作分支art/grandmother-rabbit-bear-concepts；待作者回覆造型後再決定接入。
+
+---
+
 # 全十四本下方經文移除多餘空行與段距（2026-11-29）
 
 接續PR111 main `2565a51c490ee75155f5154ce77698774103c4fe`。作者指出四禪124頁下方大段空行占用有限空間，要求全面檢查。共享layout只把連續換行中多餘空白包進display:none span，第一個正常換行保留；textContent逐字保持供原經文dialog使用。跳離圖頁時拆回原text node，避免心經／總結等改版。共享CSS把圖頁#verse內段落／標題／引用／卡片的上下margin及padding歸零，隱藏連續br與空段落。14HTML僅兩個shared query改compact-scripture-1，Seven離線ZIP用原builder同步；所有book renderer／CSS／資料／原圖、進度和Google檔不動。

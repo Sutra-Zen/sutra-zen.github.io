@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "status": "concept-awaiting-author-review",
+  "createdDate": "2026-11-29",
+  "tool": "image_gen.imagegen",
+  "operation": "New character concept using local artwork and game style references",
+  "transparentBackgroundRequested": true,
+  "asset": {
+    "path": "play/story/assets/faith-grandmother-rabbit-portrait-concept.png",
+    "width": 1254,
+    "height": 1254,
+    "mode": "RGBA",
+    "bytes": 1779560,
+    "sha256": "4b2f1a2e8bc72d5442a5a0d4c5f772d7d681681a96084a04c2e5a5f40a7c47f9",
+    "alphaExtrema": [
+      0,
+      255
+    ],
+    "alpha32Bounds": [
+      165,
+      8,
+      1048,
+      1244
+    ]
+  },
+  "references": [
+    {
+      "path": "docs/four-purities-six-recollections/assets/IMG_0393.jpeg",
+      "width": 1376,
+      "height": 768,
+      "mode": "RGB",
+      "bytes": 583258,
+      "sha256": "f81f51bb409b1a541831508a821e80cb1f42b833266daf3ab3c0c05e5d7e64f8",
+      "alphaExtrema": null,
+      "alpha32Bounds": null
+    },
+    {
+      "path": "play/story/assets/kitten-traveler-portrait-concept.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "bytes": 2015880,
+      "sha256": "63c4983bae65b1982ef66b7b0b4606d48003c04d76851cf7440ec7f770d14cc2",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alpha32Bounds": [
+        119,
+        57,
+        1105,
+        1244
+      ]
+    }
+  ],
+  "originalOutput": "/workspace/generated_images/exec-ce667ee4-d6ef-4a36-9f1c-cf6f9566b2a5.png",
+  "preservation": "Original generated PNG copied byte-for-byte; no cropping, re-encoding, recoloring or programmatic image editing. PIL used read-only for dimensions, alpha bounds and SHA.",
+  "runtimeIntegrated": false,
+  "prompt": "Create ONE standalone game dialogue PORTRAIT of a kindly ELDERLY GRANDMOTHER RABBIT, based on the white Faith-follower rabbit at the LOWER LEFT of the FIRST reference (the Four Purities storybook illustration). The SECOND reference is ONLY the target game avatar watercolor rendering style and framing; do NOT turn the rabbit into a cat. Preserve the first rabbit's ivory-white fluffy fur, long rabbit ears with soft pink interiors, round dark warm-brown eyes, small pink rabbit nose and gentle muzzle, pale mint/sage green traditional wrap robe and calm folded-paws/anjali gesture. Make her recognizably an affectionate wise elderly grandmother: subtly silver-white fluffy eyebrows, delicate smile lines at the outer eye corners, round fine antique-gold wire reading spectacles sitting naturally on the nose with both eyes CLEARLY visible, round soft cheeks, warm patient smile, a little ivory fur tuft, a simple pale jade shawl around the shoulders with a small plain warm-gold clasp. Keep her clearly a rabbit with rabbit paws, no human hands, no human hair bun, no exaggerated aged face. A welcoming and attentive expression, softly three-quarter facing RIGHT toward the dialogue text, eyes open with warm eye contact. Head-and-upper-torso bust including BOTH COMPLETE ear tips, both shoulders and the joined paws at chest level, natural finished robe edge, generous transparent margin around ears and sides. Her face should remain legible at small dialogue-icon size; clean silhouette and restrained detail, no busy beads or jewelry. Match the existing SutraZen avatar's finely painted warm watercolor and colored-pencil children's book texture, soft brown outlines, softly lit fluffy fur, gently rounded proportions; hand-painted rather than glossy plastic or photoreal. ONE rabbit only, independent sprite on TRUE ALPHA TRANSPARENT background. No scenic background, no colored haze or halo, no shadow platform, no circle frame, no white square, no text, captions, Chinese characters, labels, watermark, extra figures or collage. Prefer a square avatar composition. This is a concept preview, not a website screenshot.",
+  "visualCheck": "Ivory-white grandmother rabbit with long complete ears, silver eyebrows, smile lines, round gold spectacles, open warm-brown eyes, jade shawl and joined rabbit paws; three-quarter right-facing bust, no text or scenic background.",
+  "limitations": "Proposed elderly reinterpretation of the original Faith-follower rabbit, awaiting author approval; not a crop of the original rabbit."
+}
