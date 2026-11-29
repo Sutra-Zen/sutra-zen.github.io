@@ -1,7 +1,7 @@
-import {routeOrder} from '../../route/data.js?v=guardian-inside-1';
-import {isFinalGameBookRevealed} from '../../route/eligibility.js?v=guardian-inside-1';
-import {MODULES,MODULE_IDS,MODULE_BY_ID,THOUGHT_IDS,BASE_PLINTH} from './catalog.js?v=guardian-inside-1';
-import {MODULE_UI} from './text.js?v=guardian-inside-1';
+import {routeOrder} from '../../route/data.js?v=city-exterior-1';
+import {isFinalGameBookRevealed} from '../../route/eligibility.js?v=city-exterior-1';
+import {MODULES,MODULE_IDS,MODULE_BY_ID,THOUGHT_IDS,BASE_PLINTH} from './catalog.js?v=city-exterior-1';
+import {MODULE_UI} from './text.js?v=city-exterior-1';
 
 // City scenery is derived from a read-only completed-book snapshot. This store
 // preserves legacy arrangement IDs and presentation flags for v1 backups only;
@@ -32,21 +32,22 @@ export function deriveCityModules(saved,completed){
   }
   const modules=MODULES.map(module=>{
     const unlocked=done.has(module.bookId),missingBookIds=[...new Set([...(baseVisible?[]:[BASE_PLINTH.requiredBookId]),...module.requiredBookIds.filter(id=>!done.has(id))])],missingModuleIds=module.requires.filter(id=>!effective.has(id));
-    const placed=effective.has(module.id),available=unlocked&&!missingBookIds.length&&!missingModuleIds.length;
+    const placed=effective.has(module.id),sceneVisible=placed&&!module.retired,available=unlocked&&!missingBookIds.length&&!missingModuleIds.length;
     const revealed=module.bookId!=='four-fruits-ten-fetters'||isFinalGameBookRevealed(done);
     return {...module,revealed,title:revealed?module.title:MODULE_UI.unrevealedTitle,displayTitle:revealed?module.title:MODULE_UI.unrevealedTitle,
       description:revealed?module.description:MODULE_UI.unrevealedDescription,inventoryAssetKey:revealed?module.inventoryAssetKey:null,
-      unlocked,earned:unlocked,available,canPlace:false,placed,visible:placed,savedPlaced:savedPlaced.has(module.id),
+      unlocked,earned:unlocked,available,canPlace:false,placed,visible:sceneVisible,savedPlaced:savedPlaced.has(module.id),
       missingBookIds,missingModuleIds,status:placed?'placed':!unlocked?'locked':available?'available':'waiting',
-      slots:module.slots.map(slot=>({...slot,available:placed&&(!slot.requires||slot.requires.every(id=>effective.has(id))),visible:placed&&(!slot.requires||slot.requires.every(id=>effective.has(id)))})),
+      slots:module.slots.map(slot=>({...slot,available:sceneVisible&&(!slot.requires||slot.requires.every(id=>effective.has(id))),visible:sceneVisible&&(!slot.requires||slot.requires.every(id=>effective.has(id)))})),
     };
   });
   return {version:1,displayMode:'automatic',completed:routeOrder.filter(id=>done.has(id)),placedIds:MODULE_IDS.filter(id=>effective.has(id)),savedPlacedIds:[...state.placedIds],thoughtSeenIds:[...state.thoughtSeenIds],baseVisible,
-    base:{...BASE_PLINTH,visible:baseVisible,slots:BASE_PLINTH.slots.map(slot=>({...slot,visible:baseVisible,available:baseVisible}))},modules,inventory:modules};
+    base:{...BASE_PLINTH,visible:baseVisible,slots:BASE_PLINTH.slots.map(slot=>({...slot,visible:baseVisible,available:baseVisible}))},modules,inventory:modules.filter(module=>!module.retired)};
 }
 
 // get(completed) is a pure derivation: no storage writes, events or migration.
-// placedIds/module.placed/slot.visible mean automatically visible scenery;
+// placedIds/module.placed retain earned IDs, including retired legacy scenery;
+// visible/slot.visible and inventory exclude that retired presentation.
 // savedPlacedIds is legacy backup metadata and never controls the picture.
 // canPlace is always false. Deprecated place/placeAll are write-free no-ops.
 // Remaining mutation methods return a result object:

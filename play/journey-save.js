@@ -1,11 +1,11 @@
 // Coordinate game-only reading and city layout without changing reader policy.
-import {store,SESSION_FALLBACK_KEY} from './collection/store.js?v=guardian-inside-1';
-import {validateCollectionState} from './collection/migrations.js?v=guardian-inside-1';
-import {cityStore,validateCityBackup} from './city/modules/store.js?v=guardian-inside-1';
-import {routeMetadata} from './route/metadata.js?v=guardian-inside-1';
-import {storyStore,validateStoryState} from './story/store.js?v=guardian-inside-1';
-import {pendingStory,validatePendingStory} from './story/pending.js?v=guardian-inside-1';
-import {clearFirstCompletionReceipt} from './story/completion-receipt.js?v=guardian-inside-1';
+import {store,SESSION_FALLBACK_KEY} from './collection/store.js?v=city-exterior-1';
+import {validateCollectionState} from './collection/migrations.js?v=city-exterior-1';
+import {cityStore,validateCityBackup} from './city/modules/store.js?v=city-exterior-1';
+import {routeMetadata} from './route/metadata.js?v=city-exterior-1';
+import {storyStore,validateStoryState} from './story/store.js?v=city-exterior-1';
+import {pendingStory,validatePendingStory} from './story/pending.js?v=city-exterior-1';
+import {clearFirstCompletionReceipt} from './story/completion-receipt.js?v=city-exterior-1';
 
 export const JOURNEY_BACKUP_FORMAT='sutrazen.journey';
 export const JOURNEY_BACKUP_VERSION=3;

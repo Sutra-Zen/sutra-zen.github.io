@@ -1,23 +1,23 @@
-import {store} from '../collection/store.js?v=guardian-inside-1';
-import {routeStatus,routeBooks} from '../route/selectors.js?v=guardian-inside-1';
-import {canStartGameBook,canReviewGameBook,getGameBookAccess} from '../route/eligibility.js?v=guardian-inside-1';
-import {routeMetadata} from '../route/metadata.js?v=guardian-inside-1';
-import {initializeGameShell,GAME_URLS} from '../game-shell.js?v=guardian-inside-1';
-import {initializeTitleScreen} from '../title-screen.js?v=guardian-inside-1';
-import {initializeTrainOpening} from '../opening/opening.js?v=guardian-inside-1';
-import {createMapCamera} from './camera.js?v=guardian-inside-1';
-import {initializeStoryDialogue} from '../story/dialogue.js?v=guardian-inside-1';
-import {storyStore} from '../story/store.js?v=guardian-inside-1';
-import {pendingStory} from '../story/pending.js?v=guardian-inside-1';
-import {consumeFirstCompletionReceipt} from '../story/completion-receipt.js?v=guardian-inside-1';
-import {getRequiredStoryEvent,ENDING_FINISHED_ID} from '../story/flow.js?v=guardian-inside-1';
-import {BOOK_FLOWS,ENDING_EVENTS} from '../story/handoff.js?v=guardian-inside-1';
-import {initializeJourneyEnding} from '../ending/ending.js?v=guardian-inside-1';
-import {initializeDoubtStage} from '../story/doubt-stage.js?v=guardian-inside-1';
-import {STORY_UI,STORY_SCENES} from '../story/data.js?v=guardian-inside-1';
-import {compactCompletionFeedback} from './completion-feedback.js?v=guardian-inside-1';
-import {WORLD,LANDMARKS,MEMBERS,NODES,EDGES,GEOGRAPHIC_ROAD,MAP_CONNECTIONS,conceptAnchor,sourceGroupAnchor,PRIMARY_BOOK_LANDMARK} from './data.js?v=guardian-inside-1';
-import {T} from './text.js?v=guardian-inside-1';
+import {store} from '../collection/store.js?v=city-exterior-1';
+import {routeStatus,routeBooks} from '../route/selectors.js?v=city-exterior-1';
+import {canStartGameBook,canReviewGameBook,getGameBookAccess} from '../route/eligibility.js?v=city-exterior-1';
+import {routeMetadata} from '../route/metadata.js?v=city-exterior-1';
+import {initializeGameShell,GAME_URLS} from '../game-shell.js?v=city-exterior-1';
+import {initializeTitleScreen} from '../title-screen.js?v=city-exterior-1';
+import {initializeTrainOpening} from '../opening/opening.js?v=city-exterior-1';
+import {createMapCamera} from './camera.js?v=city-exterior-1';
+import {initializeStoryDialogue} from '../story/dialogue.js?v=city-exterior-1';
+import {storyStore} from '../story/store.js?v=city-exterior-1';
+import {pendingStory} from '../story/pending.js?v=city-exterior-1';
+import {consumeFirstCompletionReceipt} from '../story/completion-receipt.js?v=city-exterior-1';
+import {getRequiredStoryEvent,ENDING_FINISHED_ID} from '../story/flow.js?v=city-exterior-1';
+import {BOOK_FLOWS,ENDING_EVENTS} from '../story/handoff.js?v=city-exterior-1';
+import {initializeJourneyEnding} from '../ending/ending.js?v=city-exterior-1';
+import {initializeDoubtStage} from '../story/doubt-stage.js?v=city-exterior-1';
+import {STORY_UI,STORY_SCENES} from '../story/data.js?v=city-exterior-1';
+import {compactCompletionFeedback} from './completion-feedback.js?v=city-exterior-1';
+import {WORLD,LANDMARKS,MEMBERS,NODES,EDGES,GEOGRAPHIC_ROAD,MAP_CONNECTIONS,conceptAnchor,sourceGroupAnchor,PRIMARY_BOOK_LANDMARK} from './data.js?v=city-exterior-1';
+import {T} from './text.js?v=city-exterior-1';
 
 const $=s=>document.querySelector(s);
 const books=new Map(routeBooks.map(b=>[b.id,b]));
@@ -77,7 +77,7 @@ function finishEnding(destination){
  storyStore.markSeen(ENDING_FINISHED_ID);pendingStory.clear();endingEventId=null;clearCompletionNotice();
  if(destination==='shelf'){location.assign(GAME_URLS.shelf);return;}
  returnToFreeMap();
- const notice=$('#wm-storage-notice');notice.textContent='新的城景已自動加入城池。你可以回城看看，或到書架自由複習繪本。';notice.hidden=false;
+ const notice=$('#wm-storage-notice');notice.textContent='旅程已完成。你可以查看城池，或到書架自由複習繪本。';notice.hidden=false;
 }
 function mainlineStoryOpen(){return story.isOpen&&!activeStoryReplay;}
 function focusMainlineStory(){$('.story-dialogue__next').focus({preventScroll:true});}
@@ -190,7 +190,7 @@ function openReader(id,{bypassStory=false}={}){
  if(!a.canReview&&!bypassStory&&resumeEntryStory({includeEntry:true}))return;
  if(a.canStart)routeMetadata.markOpened(id);
  const u=new URL(b.reader,catalogURL);
- u.searchParams.set('collection','1');u.searchParams.set('collectionReturn','game');u.searchParams.set('collectionStory','guardian-inside-1');
+ u.searchParams.set('collection','1');u.searchParams.set('collectionReturn','game');u.searchParams.set('collectionStory','city-exterior-1');
  if(a.canReview)u.searchParams.set('collectionReview','1');
  u.searchParams.set('collectionPage',String(a.canReview&&a.resumePosition===b.totalSteps-1?0:(a.resumePosition??0)));
  location.assign(u.href);

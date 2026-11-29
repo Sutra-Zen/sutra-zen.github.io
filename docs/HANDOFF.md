@@ -1,3 +1,13 @@
+# 城外庭園、五根樹與七覺支夥伴（2026-11-29）
+
+接續PR116 main `093e9b5f28f8f5506d9d8cb81dd0922ade2a4213`。作者要求移除熊白圈，四禪庭園／五根樹移右側城外，撤果位與十結導覽，七覺支小夥伴散布城外。刪除熊兩個念effect slots，熊位置／畫像／心聲不變。庭園(1360,185)、330×190，定effect同點；五根樹(1480,545)、230×170，label／reward名稱同為五根五力樹。六夥伴原actor／thought ID不變，只移至城外草地／河岸；念仍是城內熊。
+
+果位導覽標retired、空slots，store不列可見／inventory，completion-feedback及inspect排除，結局後通知改中性旅程完成文字。保留fruition_guide穩定ID和14個completion對應，避免舊v1城池／v2v3旅程備份失效或NPC退城分母改變；不是刪除第14本／結局。空slots constructor有anchor／inventory fallback。全遊戲依賴query改city-exterior-1，14讀本HTML只改bridge query；片頭內容版本／readerRefresh／原美術版本保持。所有原PNG、原78事件、原書文／經文與結局資格保持。
+
+詳[本輪驗證](play/city-exterior/README.md)。延續既有直接發布授權；exact-SHA Pages及正式站結果記於PR。WebKitGTK非實體iPadSafari，App封裝未測。
+
+---
+
 # 守門熊縮小並移入城內（2026-11-29）
 
 接續PR115 main `e8a57847a410eb15c295a3a3e2e1583dd1db6ff4`。作者希望守門熊較小、往上，看起來站在城裡。只改熊與兩個後續念光環共3個slot：熊(565,530)、138×195→(565,460)、108×153，五根／七覺支glow同座標、寬155→122。原熊PNG、心聲胸像與台詞、四座斜門／四禪位置、十四階段NPC退城／獎勵及閱讀存檔規則保持。遊戲依賴query統一guardian-inside-1；不改未變動的片頭內容版本與readerRefresh版本。
