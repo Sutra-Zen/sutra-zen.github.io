@@ -1,0 +1,142 @@
+{
+  "result": "pass",
+  "baseline": "6cd8a69cb9fc571f84f227c175291886b8f6f9e9",
+  "version": "shore-four-lines-1",
+  "scope": "Four horizontal poem lines in a single column on Eightfold page108, source below",
+  "chromium": {
+    "states": 32,
+    "actualViewports": [
+      [
+        360,
+        800
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        667,
+        375
+      ],
+      [
+        768,
+        1024
+      ],
+      [
+        844,
+        390
+      ],
+      [
+        1024,
+        768
+      ],
+      [
+        1164,
+        634
+      ],
+      [
+        2048,
+        1118
+      ]
+    ],
+    "failures": 0,
+    "javascriptErrors": [],
+    "httpErrors": []
+  },
+  "webkitGTK": {
+    "states": 20,
+    "actualViewports": [
+      [
+        447,
+        844
+      ],
+      [
+        667,
+        375
+      ],
+      [
+        768,
+        1024
+      ],
+      [
+        844,
+        390
+      ],
+      [
+        1164,
+        634
+      ]
+    ],
+    "failures": 0,
+    "note": "390px request clamps to447px in MiniBrowser; Chromium covers390/360/320px"
+  },
+  "gameReview": {
+    "rotationStates": 4,
+    "actualViewports": [
+      [
+        1164,
+        634
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        320,
+        640
+      ],
+      [
+        1164,
+        634
+      ]
+    ],
+    "completedUnchanged": true
+  },
+  "checks": [
+    "Original Next107–110",
+    "Exact four lines and source",
+    "Same left edge and strictly ascending visual rows",
+    "No caption/control/clipping/limited issues",
+    "Card clears kitten area",
+    "Original MA200 and SA771 verse dialog",
+    "Summary109 and afterword110 preserved"
+  ],
+  "sourceGuard": {
+    "result": "pass",
+    "baseline": "6cd8a69cb9fc571f84f227c175291886b8f6f9e9",
+    "changedProductPaths": [
+      "eightfold-path/book/book.css",
+      "eightfold-path/book/index.html"
+    ],
+    "htmlCSSQueryOnly": true,
+    "nativeSteps": 110,
+    "allBookDataScriptureRendererAndSourceAnchorsExact": true,
+    "verseLines": [
+      "希有諸人民，能度於彼岸，",
+      "一切諸世間，徘徊遊此岸。",
+      "於此正法律，能善隨順者，",
+      "斯等能度彼，生死難度岸。"
+    ],
+    "originalArtworkCount": 11,
+    "originalArtworkExact": true,
+    "sharedOtherBooksProgressGoogleExact": true,
+    "hashes": {
+      "eightfold-path/book/book.js": "f64ce7a1fddc64a519c5799fde248f12ea5789ba602e5ed1dbcea484509923a6",
+      "eightfold-path/book/book-data.js": "f4f89531646ff5603609e61d1a510fb30d450aea2dfe621a906e8fd0a3196aca",
+      "docs/eightfold-path/reader-edits.json": "48fb5a2b103e4c1bbf2a4815a3d39558a843ce9958fe273904d2657c84cb7381",
+      "docs/eightfold-path/verified-sources.json": "586385685800e85b8dfbc7cf85a49c5bea79c01a7a3800f1fbfd3f37ac8cdabd",
+      "reader-layout.js": "15a4d0d04509572cfb4744568150acb5e43335c0ac58c7c9aedea952683e195c",
+      "reader-controls.css": "b915ea4133c0c6f238952d82e054d6766919b6320e10fdea85817572667823e8",
+      "play/collection/reader-bridge.js": "f4ce0c700f44f7db031ed2f6e053d3e68c2226be9b9e2baef4127fc879e7fc76",
+      "play/collection/store.js": "7a51b7075c32f5c45676f957ea1c5cb115cd1ee51acc825f8fe93c41e6bdabcb",
+      "googlee0c995331ec518ae.html": "05359eab14af74d4d9e757d4c4c179ee57c1c455986e09c0bebbdee637f86225",
+      "eightfold-path/book/book.css": "66e1ab0069d087a1d2178dc3aef260fc5e6058c84d6626e9178f1b82dc111f74",
+      "eightfold-path/book/index.html": "fa19955faa1ade275991634517d3d472c3cc23549eb059a7495cd5ae82a9050a"
+    }
+  },
+  "limits": [
+    "No physical iPad Safari test",
+    "No packaged app test"
+  ],
+  "publication": "Exact-SHA Pages and live evidence in PR"
+}
