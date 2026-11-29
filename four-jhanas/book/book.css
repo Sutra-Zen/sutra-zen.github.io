@@ -294,3 +294,9 @@ button, select { font: inherit; }
  .page.has-outside-labels #image-stage { bottom:calc(var(--scripture-space) + var(--hint-space)); }
  .page.has-outside-labels #art-frame { width:min(calc(100% - 112px),calc((var(--image-space-height) - var(--hint-space)) * var(--art-ratio-number))); }
 }
+
+/* The same five-hindrance illustration uses Mindfulness S19 label styling. */
+.page[data-scene="S05"] .art-overlay {
+  font-weight:600;line-height:1.2;white-space:nowrap;
+  text-shadow:0 1px 2px #fffc,0 0 3px #fff8;-webkit-text-stroke:0;
+}

@@ -1,3 +1,11 @@
+# 四禪五蓋標字比照四念處（2026-11-29）
+
+接續PR110 main `370ff66b77dcdec6fe62a7b4907677c933fc6d21`。作者要求四禪15頁的五蓋疊字改成四念處寫法。兩書原PNG逐byte相同，文字也同為貪欲／瞋恚／惛沉／掉悔／疑，差異在位置、字級與字體樣式。維護overlay-layout的S05改採Mindfulness S19之x/y/width：13/51/13、28/38/13、46/25/13、63/38/13、83/51/8；5cqw、left，Four renderer原生色值設#111111等價Mind的#111。僅S05 scoped CSS使用字重600、line1.2、同淡白shadow與stroke0，其他兩個場景標字保持。原builder再生book-data，data／CSS query同步mindfulness-hindrances-1；renderer、shared及字幕切換不改。
+
+原builder與--check、原稿hash／130段時碼與131頁保持。Chromium24個public狀態逐頁14→19跨四尺寸，實測每個標字和四念處位置／框寬／字級／line-height／色彩／字重／shadow／對齊一致，無字幕或控制遮擋；另兩個合法game-review狀態完成紀錄保持；WebKitGTK兩尺寸12狀態同樣逐字對照通過。詳[本輪驗證](readers/jhana-hindrances/README.md)。延續既有直接發布授權，exact-SHA Pages／正式站結果記於PR；實體iPad Safari與App封裝未測。
+
+---
+
 # 全繪本字幕顯示切換與移除點圖放大（2026-11-29）
 
 接續PR109 main `a701b2655a8365ab04cebc3fd6d3c625f663eb25`。作者要求原圖嵌字被上下字幕蓋住時可手動關閉字幕，按鍵改「打開字幕」可還原；同時關掉點圖片放大。shared在有原圖、非心經／純文字／結語頁提供切換，僅以class暫藏caption／reader-summary-caption／scripture，不改原文與renderer的hidden狀態。橫式新按鍵固定在右下經文鍵上方，已有經文／來源與地圖下角位置保持；直式置於原翻頁控制的獨立整行。狀態在開啟中的書內跨翻頁保留，重載預設字幕打開；切到純文字頁會保留正文並隱藏按鍵。圖片尺寸、教學疊字、漫畫聚焦／遮黑、正常pinch及進度規則保持。

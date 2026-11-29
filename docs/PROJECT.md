@@ -1,5 +1,9 @@
 # SutraZen project context
 
+## Four Jhanas five-hindrance labels match Mindfulness (2026-11-29)
+
+S05/pages14–19 now use Mindfulness S19’s five label positions, widths,5cqw size, left alignment and visual style (#111,600 weight,1.2 line height and light shadow). Both books’ original illustrations are identical, and the five names were already the same. Only the Four Jhanas maintained overlay map/generated S05 labels, scoped CSS and data/CSS queries change (mindfulness-hindrances-1); all131 steps, narration, scripture, images, other labels and subtitle controls remain. See [focused verification](readers/jhana-hindrances/README.md); exact publication proof belongs to the PR.
+
 ## Reader subtitle visibility and direct image viewing (2026-11-29)
 
 All fourteen readers share「關閉字幕／打開字幕」on illustrated pages, hiding/restoring their upper narration and lower scripture without changing artwork size or content. The toggle sits above the fixed lower-right scripture action in landscape and occupies its own row in the portrait controls. Its choice survives page turns inside the open reader; reloading starts with subtitles visible. Heart Sutra, text-only summaries and endings keep their full content with no toggle. The seven former click/keyboard image-enlargement handlers and zoom cursors are removed; normal browser pinch zoom, image labels, comic focus and progress remain. Shared queries and seven affected book JS/CSS use subtitle-toggle-1; Seven Factors offline ZIP is rebuilt with matching assets/copy. See [implementation and validation](readers/subtitle-toggle/README.md); exact release proof belongs to the PR.
