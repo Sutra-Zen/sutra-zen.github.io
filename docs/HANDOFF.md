@@ -1,3 +1,11 @@
+# 八正道正志原生位置下移（2026-11-29）
+
+接續PR103 main `1fc76257192676447a8bafb0ea0dcb8f38069e24`。作者再次提供第19頁上字幕壓住正志標題的Safari截圖，本輪直接修改可維護storyboard scene3 presentation的landscape y2.5%→14%，不再只靠shared translate補位；x44.5／width41／字級和portrait y2.5維持。原builder同步book-data.js，110原生頁、全部旁白／經文／原圖／其他presentation保持；只有本書data query改intention-native-1，共用JS/CSS與其他十三本、Seven離線包、保存格式不改。
+
+先以16%試排，實際WebP眉毛頂約31.1%／黑眼頂約35.4%，14%已能清楚避開字幕且更保留眉眼，因此採14%最終值。focused驗收逐頁12→21，同時停用automatic translate檢查原生位置；另確認直式和game-review。詳[本輪驗證](readers/intention-native/README.md)。延續既有直接發布授權，exact-SHA Pages／正式站證據記於PR；Linux WebKit不是iPadSafari實機。
+
+---
+
 # 漫畫逐格疊字與Safari／App畫面高度（2026-11-29）
 
 接續PR102 main `8ba347134d16c4a8b6c6b088ffc1a4f83084185a`。作者在iPad Safari回報八正道25下排標字仍被經文遮住，補充未來App全螢幕不含瀏覽器工具列，並追加正志標字太高。當前8ba在Chromium及Linux WebKitGTK焦點重現中均能避讓，尚不能確定實機成因，不能斷言快取。這輪補強可視viewport resize／scroll、旋轉、fullscreen、字型載入與有限兩RAF複查；仍用dvh與實際DOM界線，不為App固定預留Safari高度、不裁縮原圖／禁用pinch。下排標字能裝得下時限制在自身active panel，寬標題不硬限單格；漸層底板也列入完整標字bounds，正志12–21因此稍下移，整底框距上字幕至少6px。上下正文padding尊重safe-inset，經文仍最多三行後可內捲。

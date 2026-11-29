@@ -1,0 +1,208 @@
+{
+  "result": "pass",
+  "baseline": "1fc76257192676447a8bafb0ea0dcb8f38069e24",
+  "version": "intention-native-1",
+  "landscapeYBefore": 2.5,
+  "landscapeYAfter": 14,
+  "portraitY": 2.5,
+  "chromium": {
+    "summary": {
+      "focusedStates": 160,
+      "automaticTranslationDisabledStates": 80,
+      "gameReviewStates": 1,
+      "glyphOrBackgroundCaptionFeatureIssues": 0,
+      "limited": 0,
+      "minimumBrowGapPx": 0.57403564453125,
+      "javascriptErrors": 0,
+      "httpErrors": 0
+    },
+    "sizes": [
+      [
+        2048,
+        1118
+      ],
+      [
+        1164,
+        634
+      ],
+      [
+        1024,
+        650
+      ],
+      [
+        1024,
+        768
+      ],
+      [
+        844,
+        390
+      ],
+      [
+        667,
+        375
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        768,
+        1024
+      ]
+    ],
+    "method": "For each of8sizes and2modes, set prior page11 only, then enter12 and every subsequent page through21 with nativeNext. Disabled mode force-overrides translate and actively removes shift attributes/variables without disabling shared image/control layout.",
+    "sourceHashesBefore": {
+      "reader-layout.js": "15a4d0d04509572cfb4744568150acb5e43335c0ac58c7c9aedea952683e195c",
+      "reader-controls.css": "b915ea4133c0c6f238952d82e054d6766919b6320e10fdea85817572667823e8",
+      "eightfold-path/book/book-data.js": "00202dcabf19f182603d0b39858717880db5a402c99744ac218f18c8b517eaac",
+      "eightfold-path/book/index.html": "54d81a4a547e2933de053404d0f087a8cd67d7012542e1a55ef84f8655351813",
+      "docs/eightfold-path/assets/03-right-intention.webp": "dd7758875789ccdfc7f60984277d0545c5f33317c8c0493a1a16a18e27a3d526"
+    },
+    "sourceHashesAfter": {
+      "reader-layout.js": "15a4d0d04509572cfb4744568150acb5e43335c0ac58c7c9aedea952683e195c",
+      "reader-controls.css": "b915ea4133c0c6f238952d82e054d6766919b6320e10fdea85817572667823e8",
+      "eightfold-path/book/book-data.js": "00202dcabf19f182603d0b39858717880db5a402c99744ac218f18c8b517eaac",
+      "eightfold-path/book/index.html": "54d81a4a547e2933de053404d0f087a8cd67d7012542e1a55ef84f8655351813",
+      "docs/eightfold-path/assets/03-right-intention.webp": "dd7758875789ccdfc7f60984277d0545c5f33317c8c0493a1a16a18e27a3d526"
+    },
+    "originalHarnessCorrection": "The original source-y oracle expected top:14%; native renderer uses --y:14% and --portrait-y:2.5%. All160 captured states rechecked against both vars AND actual BCR/paint ratio. Original review raw-unchanged assumption is not product policy: existing bridge saves review bookmarks; completion IDs must remain unchanged.",
+    "featurePixelEvidence": {
+      "originalDimensions": [
+        1536,
+        864
+      ],
+      "darkComponents": "RGB max<=110 connected-component reading of actual source image; eyebrowboxes exact, eyes expanded8px",
+      "features": [
+        {
+          "name": "left-brow",
+          "pixels": [
+            788,
+            267,
+            831,
+            301
+          ]
+        },
+        {
+          "name": "right-brow",
+          "pixels": [
+            983,
+            269,
+            1033,
+            304
+          ]
+        },
+        {
+          "name": "left-eye-with8px-margin",
+          "pixels": [
+            777,
+            298,
+            834,
+            379
+          ]
+        },
+        {
+          "name": "right-eye-with8px-margin",
+          "pixels": [
+            992,
+            301,
+            1056,
+            388
+          ]
+        },
+        {
+          "name": "lower-face-nose-mouth",
+          "percent": [
+            47,
+            43,
+            35,
+            17
+          ]
+        },
+        {
+          "name": "compass",
+          "percent": [
+            35,
+            55,
+            27,
+            35
+          ]
+        }
+      ]
+    },
+    "gameReview": {
+      "result": "pass",
+      "nativePages": [
+        18,
+        19
+      ],
+      "mode": "review",
+      "completedUnchanged": true,
+      "bookmarkBefore": 17,
+      "bookmarkAfter": 18,
+      "expectedPolicy": "Existing review-bookmark update allowed, no completion award."
+    }
+  },
+  "webkit": {
+    "summary": {
+      "states": 80,
+      "failureStates": 0
+    },
+    "engine": "Linux WebKitGTK2.54.3; not physical iPad Safari",
+    "sizes": [
+      [
+        2048,
+        1118
+      ],
+      [
+        844,
+        390
+      ],
+      [
+        667,
+        375
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "method": "Native Next12→21 in normal and translate:none!important modes; actual loaded BOOK.y14 asserted. All glyph and full gradient-box/band intersections checked.",
+    "sourceHashesBefore": {
+      "reader-layout.js": "15a4d0d04509572cfb4744568150acb5e43335c0ac58c7c9aedea952683e195c",
+      "reader-controls.css": "b915ea4133c0c6f238952d82e054d6766919b6320e10fdea85817572667823e8",
+      "eightfold-path/book/book-data.js": "00202dcabf19f182603d0b39858717880db5a402c99744ac218f18c8b517eaac",
+      "eightfold-path/book/index.html": "54d81a4a547e2933de053404d0f087a8cd67d7012542e1a55ef84f8655351813",
+      "docs/eightfold-path/storyboard.json": "3e9073b563dd44541fd0e2ec2faa29c90403a795316cd51e15affa7b41d11dbb"
+    },
+    "sourceHashesAfter": {
+      "reader-layout.js": "15a4d0d04509572cfb4744568150acb5e43335c0ac58c7c9aedea952683e195c",
+      "reader-controls.css": "b915ea4133c0c6f238952d82e054d6766919b6320e10fdea85817572667823e8",
+      "eightfold-path/book/book-data.js": "00202dcabf19f182603d0b39858717880db5a402c99744ac218f18c8b517eaac",
+      "eightfold-path/book/index.html": "54d81a4a547e2933de053404d0f087a8cd67d7012542e1a55ef84f8655351813",
+      "docs/eightfold-path/storyboard.json": "3e9073b563dd44541fd0e2ec2faa29c90403a795316cd51e15affa7b41d11dbb"
+    }
+  },
+  "sourceGuard": {
+    "result": "pass",
+    "baseline": "1fc76257192676447a8bafb0ea0dcb8f38069e24",
+    "difference": "Only scene3.presentation.overlays[0].y2.5→14 in complete generated BOOK; one data-script query in HTML",
+    "nativePages": 110,
+    "portraitY": 2.5,
+    "originalTextScriptureArtworkAndOtherPresentationExact": true,
+    "sharedAssetsOtherBooksOfflineAndProgressUnchanged": true,
+    "sourceGeneratedAgree": true,
+    "hashes": {
+      "eightfold-path/book/book-data.js": "00202dcabf19f182603d0b39858717880db5a402c99744ac218f18c8b517eaac",
+      "docs/eightfold-path/storyboard.json": "3e9073b563dd44541fd0e2ec2faa29c90403a795316cd51e15affa7b41d11dbb",
+      "eightfold-path/book/index.html": "54d81a4a547e2933de053404d0f087a8cd67d7012542e1a55ef84f8655351813",
+      "reader-layout.js": "15a4d0d04509572cfb4744568150acb5e43335c0ac58c7c9aedea952683e195c",
+      "reader-controls.css": "b915ea4133c0c6f238952d82e054d6766919b6320e10fdea85817572667823e8",
+      "googlee0c995331ec518ae.html": "05359eab14af74d4d9e757d4c4c179ee57c1c455986e09c0bebbdee637f86225"
+    }
+  },
+  "limits": [
+    "Physical iPad Safari not tested",
+    "Packaged app not tested",
+    "Original one-y source edit; automatic layout and other books preserved"
+  ]
+}
