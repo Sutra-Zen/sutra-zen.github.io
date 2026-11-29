@@ -1,0 +1,106 @@
+{
+  "result": "pass",
+  "baseline": "a701b2655a8365ab04cebc3fd6d3c625f663eb25",
+  "version": "subtitle-toggle-1",
+  "sourceHashes": {
+    "reader-layout.js": "345a78dc447059694a659b6a12819632fd887e1ef8309cf71b1e9eacd6c71b89",
+    "reader-controls.css": "3cb9d67dbd3b3ba795dcb9104c656921fcad28cfa00930829ed59e3d2bcb4938"
+  },
+  "chromium": {
+    "books": 14,
+    "modes": [
+      "public",
+      "review"
+    ],
+    "viewports": [
+      [
+        1164,
+        634
+      ],
+      [
+        844,
+        390
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "pictureCycles": 84,
+    "onOffRestoreStates": 252,
+    "nativeNextPreviousCycles": 84,
+    "rotationChecks": 56,
+    "imageSummaryCycles": 12,
+    "textPageTargetsCheckedWhileOff": 126,
+    "failures": 0
+  },
+  "webkitGTK": {
+    "version": "2.54.3",
+    "pictureCycles": 28,
+    "onOffRestoreStates": 84,
+    "actualViewports": [
+      [
+        447,
+        844
+      ],
+      [
+        844,
+        390
+      ]
+    ],
+    "checks": [
+      "14 books",
+      "Caption/source hide and exact restore",
+      "Image dimensions stable",
+      "State kept on Next/Previous",
+      "No direct image zoom or keyboard popup",
+      "Controls >=44px and no collisions"
+    ],
+    "failures": 0
+  },
+  "offline": {
+    "result": "pass",
+    "externalDependencies": 0,
+    "checks": [
+      "Extracted generated ZIP",
+      "External network blocked",
+      "Subtitle off/next/previous/on",
+      "Image click does not enlarge",
+      "Text ending readable",
+      "No optional game bridge"
+    ],
+    "zipSha256": "4f019cd02274782fc502fe6ae6cd93947165c26d7b9292b6b52ead322db34370"
+  },
+  "sourceGuard": {
+    "protectedFilesExact": 576,
+    "originalImageFilesExact": 337,
+    "allBookDataAndCanonicalTextAndPresentationExact": true,
+    "nativeCounts": {
+      "four-truths": 29,
+      "five-aggregates": 54,
+      "six-senses": 115,
+      "twelve-links": 77,
+      "eightfold-path": 110,
+      "four-purities-six-recollections": 95,
+      "mindfulness": 111,
+      "right-effort": 81,
+      "anapana": 119,
+      "four-jhanas": 131,
+      "iddhipada": 82,
+      "five-roots-powers": 75,
+      "seven-factors": 37,
+      "four-fruits-ten-fetters": 75
+    },
+    "nativeSteps": 1191,
+    "progressAndGoogleExact": true,
+    "HTMLChanges": "Only shared query keys and seven affected book CSS/JS query keys",
+    "sevenBookJSChanges": "Exact direct-zoom handler deletion and unused swipe flag removal only",
+    "sevenBookCSSChanges": "Exact zoom-in cursor rule deletion only",
+    "offlineBundle": "pass"
+  },
+  "limits": [
+    "No physical iPad Safari test",
+    "No packaged app test"
+  ],
+  "publication": "Exact-SHA managed Pages and live evidence in PR"
+}

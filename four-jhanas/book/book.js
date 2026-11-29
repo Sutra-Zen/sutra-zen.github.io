@@ -160,24 +160,6 @@ $('#open-verse').onclick = () => {
   }
   $('#verse-dialog').showModal(); $('.verse-scroll').scrollTop = 0;
 };
-// Enlarge the complete image without introducing a separate persistent toolbar.
-$('#art').tabIndex = 0; $('#art').setAttribute('role', 'button');
-$('#art').setAttribute('aria-haspopup', 'dialog'); $('#art').title = '點選放大圖片';
-let swiped = false;
-function enlargeImage() {
-  const item = pages[current]; if (!item.image || swiped) return;
-  $('#zoom-art').src = item.image; $('#zoom-art').alt = $('#art').alt;
-  const plan = BOOK.scenes.find(s => s.id === item.scene);
-  overlays($('#zoom-overlays'), plan);
-
-  $('#zoom-shade').hidden = true;
-  $('#image-dialog').showModal(); $('.image-scroll').scrollTo(0, 0);
-  SutraZenPanelFocus.update($('#zoom-frame'), $('#zoom-art'), PANEL_FOCUS.scenes[item.scene], item.paragraphNumber);
-}
-$('#art').onclick = enlargeImage;
-$('#art').onkeydown = event => {
-  if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); enlargeImage(); }
-};
 const readingText = 'select,input,textarea,.verse-body,.verse-scroll,#summary-text';
 document.addEventListener('keydown', event => {
   if ($('#verse-dialog').open || $('#image-dialog').open || event.target.closest(readingText) ||
@@ -188,7 +170,6 @@ document.addEventListener('keydown', event => {
 });
 let touchStart;
 $('.page').addEventListener('touchstart', event => {
-  swiped = false;
   touchStart = event.touches.length === 1 && !event.target.closest('a,' + readingText)
     ? {x: event.touches[0].clientX, y: event.touches[0].clientY} : null;
 }, {passive:true});
@@ -197,7 +178,7 @@ $('.page').addEventListener('touchend', event => {
   if (!touchStart) return;
   const dx = event.changedTouches[0].clientX - touchStart.x, dy = event.changedTouches[0].clientY - touchStart.y; touchStart = null;
   if (!window.getSelection()?.toString() && Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.5) {
-    swiped = true; showPage(current + (dx < 0 ? 1 : -1));
+    showPage(current + (dx < 0 ? 1 : -1));
   }
 }, {passive:true});
 matchMedia('(orientation:portrait)').addEventListener('change', event => {
