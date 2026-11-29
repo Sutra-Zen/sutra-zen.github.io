@@ -1,6 +1,6 @@
-import {CATALOG} from '../../collection/catalog.js?v=still-pool-1';
-import {routeOrder,rewardDefinitions} from '../../route/data.js?v=still-pool-1';
-import {MODULE_COPY,MODULE_SLOT_LABELS} from './text.js?v=still-pool-1';
+import {CATALOG} from '../../collection/catalog.js?v=north-city-1';
+import {routeOrder,rewardDefinitions} from '../../route/data.js?v=north-city-1';
+import {MODULE_COPY,MODULE_SLOT_LABELS} from './text.js?v=north-city-1';
 
 // Fixed world-space slots. x/y are image centres, widths/heights are world
 // pixels; only module IDs are saved, never these coordinates or translated text.
@@ -29,22 +29,22 @@ const placements={
     slot('gate-n',800,170,220,'gate_n',30,{height:180}),
     slot('gate-ne',1107,279,160,'gate_ne',31,{height:225}),
     slot('gate-se',1103,516,160,'gate_se',34,{height:225}),
-    slot('gate-s',800,730,220,'gate_s',35,{height:180}),
+    slot('gate-s',800,700,220,'gate_s',35,{height:180}),
     slot('gate-sw',494,516,160,'gate_sw',33,{height:225}),
     slot('gate-nw',490,279,160,'gate_nw',32,{height:225}),
   ]},
   conditions_wheel:{requires:['city_body'],slots:[slot('conditions-wheel',1280,430,220,'conditions_wheel',21,{height:250})]},
   noble_path:{requires:['city_body'],slots:[slot('noble-path',800,660,560,'noble_path',12,{height:235})]},
   confidence_harbor:{requires:[],slots:[slot('confidence-harbor',250,490,290,'confidence_harbor',19,{height:210})]},
-  mindfulness_guard:{requires:['city_body','six_gates'],slots:[slot('mindfulness-guardian',640,420,108,'mindfulness_guard',46,{height:153,actorId:'guardian'})]},
-  effort_garden:{requires:['city_body'],slots:[slot('effort-garden',1110,735,320,'effort_garden',23,{height:180})]},
+  mindfulness_guard:{requires:['city_body','six_gates'],slots:[slot('mindfulness-guardian',650,420,138,'mindfulness_guard',46,{height:195,actorId:'guardian'})]},
+  effort_garden:{requires:['city_body'],slots:[slot('effort-garden',1310,185,320,'effort_garden',23,{height:180})]},
   calm_insight_messengers:{requires:['city_body'],slots:[slot('calm-insight-messengers',930,510,205,'messengers',46,{height:170,actorId:'messengers'})]},
   endeavor_boat:{requires:[],slots:[slot('endeavor-boat',245,790,210,'endeavor_boat',28,{height:150})]},
-  jhana_garden:{requires:['city_body'],slots:[slot('jhana-garden',1310,185,240,'jhana_garden',18,{height:120})]},
+  jhana_garden:{requires:['city_body'],slots:[slot('jhana-garden',800,40,200,'jhana_garden',18,{height:80})]},
   faculties_links:{requires:['city_body'],slots:[
     slot('faculties-decoration',1480,545,230,'faculties_links',24,{height:170}),
     slot('faculty-faith',250,490,210,'faculty_glow',37,{effect:'faith',requires:['confidence_harbor']}),
-    slot('faculty-effort',1110,735,220,'faculty_glow',37,{effect:'effort',requires:['effort_garden']}),
+    slot('faculty-effort',1310,185,220,'faculty_glow',37,{effect:'effort',requires:['effort_garden']}),
     slot('faculty-wisdom',180,680,205,'faculty_glow',37,{effect:'wisdom',requires:['truth_dock']}),
     slot('faculty-conditions-link',1280,430,180,'faculty_glow',37,{effect:'conditions',requires:['truth_dock','conditions_wheel']}),
   ]},

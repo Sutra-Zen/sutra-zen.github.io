@@ -1,8 +1,8 @@
-import { createMapCamera } from '../../worldmap-v4/camera.js?v=still-pool-1';
-import { MODULES, BASE_PLINTH, WORLD } from './catalog.js?v=still-pool-1';
-import {CITY_NPCS,cityGrowthStage,cityNpcPosition} from './growth.js?v=still-pool-1';
-import { MODULE_UI as T } from './text.js?v=still-pool-1';
-import { CITY_MODULE_ART } from './art.js?v=still-pool-1';
+import { createMapCamera } from '../../worldmap-v4/camera.js?v=north-city-1';
+import { MODULES, BASE_PLINTH, WORLD } from './catalog.js?v=north-city-1';
+import {CITY_NPCS,cityGrowthStage,cityNpcPosition} from './growth.js?v=north-city-1';
+import { MODULE_UI as T } from './text.js?v=north-city-1';
+import { CITY_MODULE_ART } from './art.js?v=north-city-1';
 
 const escape = value => String(value ?? '').replace(/[&<>"']/g, character =>
   ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[character]));
@@ -12,10 +12,13 @@ const format = (key, ...args) => typeof T[key] === 'function' ? T[key](...args) 
 let spriteSequence = 0;
 function croppedImage(art) {
   const x = art.x || 0, y = art.y || 0, width = art.w || art.width, height = art.h || art.height;
+  // A high-resolution replacement may map onto an existing logical viewBox,
+  // preserving the wall footprint and the separately placed six gatehouses.
+  const image = art.imageRect || {x:0,y:0,width:art.atlasWidth || width,height:art.atlasHeight || height};
   const id = 'city-sprite-clip-' + ++spriteSequence;
   // Clipping the SVG viewport alone is insufficient with meet letterboxing:
   // a neighbouring atlas cell would otherwise paint into the unused margins.
-  return `<defs><clipPath id="${id}"><rect x="${x}" y="${y}" width="${width}" height="${height}"/></clipPath></defs><g clip-path="url(#${id})"><image href="${escape(art.src || art.url)}" x="0" y="0" width="${art.atlasWidth || width}" height="${art.atlasHeight || height}"/></g>`;
+  return `<defs><clipPath id="${id}"><rect x="${x}" y="${y}" width="${width}" height="${height}"/></clipPath></defs><g clip-path="url(#${id})"><image href="${escape(art.src || art.url)}" x="${image.x}" y="${image.y}" width="${image.width}" height="${image.height}" preserveAspectRatio="${escape(image.preserveAspectRatio || 'xMidYMid meet')}"/></g>`;
 }
 
 // One transparent atlas remains intact. SVG viewBox selects a real painted

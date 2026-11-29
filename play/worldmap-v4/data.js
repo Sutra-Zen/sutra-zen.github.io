@@ -1,4 +1,4 @@
-import {NODES,EDGES,GROUPS} from '../visual-v2/network-data.js?v=still-pool-1';
+import {NODES,EDGES,GROUPS} from '../visual-v2/network-data.js?v=north-city-1';
 export {NODES,EDGES,GROUPS};
 export const WORLD=Object.freeze({width:1600,height:900});
 export const COLUMNS=Object.freeze({faith:432,mindfulness:672,effort:912,concentration:1152,wisdom:1392});
@@ -46,10 +46,11 @@ export const MEMBERS=Object.freeze([
 export const GEOGRAPHIC_ROAD='M1480 693C1580 700 1536 770 1440 810L672 810C475 830 185 825 128 770S45 630 80 540L128 423';
 // Author-requested geographic access, separate from the original 46 relations.
 // Four Jhanas reaches the harbor through the existing Iddhipada group.
+// Reuse the source row at y540 instead of drawing a second sloping cross-land line.
 export const MAP_CONNECTIONS=Object.freeze([
  Object.freeze({id:'harbor-concentration-access',kind:'author-geographic-access',relation:false,
   landmarkIds:Object.freeze(['jhana_water_garden','endeavor_boathouse','harbor']),
-  d:'M1152 630L1152 531C950 520 500 504 200 504Q128 504 128 423'})
+  d:'M1152 630L1152 540M240 540Q128 540 128 423'})
 ]);
 export function conceptAnchor(id){
  const found=LANDMARKS.find(l=>l.conceptId===id);if(found)return {x:found.x,y:found.y};

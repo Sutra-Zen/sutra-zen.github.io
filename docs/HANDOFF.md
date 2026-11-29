@@ -1,3 +1,13 @@
+# 城池北側配置、高解析城牆與大陸橫線（2026-11-30）
+
+接續PR119 main `2cedc5e74aeacfc34538611c95b45fa630d12a0c`。作者要求熊恢復原大小、四禪池移眼門上方且名牌池中、四正勤花園移池原位、城牆加清楚；追加移除大陸較斜橫線（保留近鏡影林水平線），以及舌門／道路名牌上移。熊現(650,420)、138×195，池(800,40)、200×80，花園與faculty-effort(1310,185)，舌門y700。道路名牌底邊634→614（top30.4255%），依實際白字、角色與門樓避讓校位；詳本輪記錄。
+
+城牆原用atlas小格355×268，實畫約914×690，新獨立imagegen原PNG1448×1086（SHA `ab1d25d5954a8fd69888c4206fac3946ad10d0691614290ed44545aa6458f6b8`）逐byte保存。sprite以imageRect對映舊355×268平面，alpha32輪廓精確落回舊[8,8,347,260]，保留原1040×690 slot、五座其餘門的位置／角度和城界字牌；只有wall啟用，其他sprite照原幾何。新圖非舊PNG機械放大，為原輪廓高解析重繪，原atlas和所有書內圖保留。
+
+地圖只刪harbor-concentration-access跨大陸斜C段，兩端接現有Y540水平線；46條原來源關係、解鎖／閱讀資格／劇本保持。依賴／city CSS query同步north-city-1，十四本HTML只改bridge query；片頭內容版本／readerRefresh／故事、存檔與十四階段保持。詳[本輪說明與驗證](play/city-north-layout/README.md)。延續直接發布授權；exact-SHA managed Pages／正式站結果記於PR。Linux WebKitGTK不是實體iPad Safari，App封裝未測。
+
+---
+
 # 四禪靜水、守門熊右上與城界字牌貼牆（2026-11-29）
 
 接續PR118 main `f6a5b88d4d2315f20f63fb18d8070b0e8a024603`。作者要求城界字牌上移碰牆，熊往右上且不碰身門／意門字牌，四禪模組去「庭園」、去貓，只留單水池。imagegen依舊四景風格繪出一池清水／石岸的新透明PNG，原件逐byte存 `jhana-still-pool-concept.png`，SHA `b274fced19f9979b980cf15eb8dc2c20c4e57cbaec4a8cc0862befe0988e6a10`；原atlas、舊sprite與書內貓圖保持。現用jhana_garden key轉新pool，(1310,185)圖框240×120，刪此模組定光圈；城池／reward／說明改「四禪靜水」，description改一池靜水延伸意象。海圖地名與原78場劇本不改。

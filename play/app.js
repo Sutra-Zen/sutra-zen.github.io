@@ -1,6 +1,6 @@
-import { BOOKS, store } from './progress.js?v=still-pool-1';
-import { t } from './i18n.js?v=still-pool-1';
-import { renderCity } from './city.js?v=still-pool-1';
+import { BOOKS, store } from './progress.js?v=north-city-1';
+import { t } from './i18n.js?v=north-city-1';
+import { renderCity } from './city.js?v=north-city-1';
 const app = document.querySelector('#journey-app');
 const dialog = document.querySelector('#journey-dialog');
 const body = document.querySelector('#dialog-body');

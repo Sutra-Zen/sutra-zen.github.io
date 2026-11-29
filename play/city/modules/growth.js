@@ -1,4 +1,4 @@
-import {WORLD,MODULES} from './catalog.js?v=still-pool-1';
+import {WORLD,MODULES} from './catalog.js?v=north-city-1';
 
 // These paths are a visual story, not a statement that reading confers attainment.
 // The low city-outline sprite occupies this complete world-space rectangle.

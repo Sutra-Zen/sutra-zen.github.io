@@ -1,7 +1,8 @@
 // Genuine watercolor sprite atlas coordinates; original PNGs remain intact.
-// Geometry is in source-image pixels. All labels live in HTML, not this art.
+// Geometry uses source-image pixels, or a legacy display plane with imageRect.
+// All labels live in HTML, not this art.
 const resolveAsset = path => new URL(path, import.meta.url).href;
-export const ART_VERSION = '2026-11-29-still-pool-1';
+export const ART_VERSION = '2026-11-30-north-city-1';
 export const WORLD_SIZE = Object.freeze({width:1600,height:900});
 export const ART_MANIFEST = Object.freeze({
   "ground": {
@@ -178,6 +179,19 @@ export const ART_MANIFEST = Object.freeze({
       0,
       255
     ]
+  },
+  "city_wall": {
+    "path": "assets/city-wall-highres-concept.png",
+    "width": 1448,
+    "height": 1086,
+    "mode": "RGBA",
+    "bytes": 1445878,
+    "sha256": "ab1d25d5954a8fd69888c4206fac3946ad10d0691614290ed44545aa6458f6b8",
+    "originalOutput": "/workspace/generated_images/exec-b08ffa12-ceb7-4131-88e2-f0442d55cf13.png",
+    "alphaExtrema": [
+      0,
+      255
+    ]
   }
 });
 const spriteRecords = {
@@ -343,27 +357,34 @@ const spriteRecords = {
     ]
   },
   "city_outline": {
-    "asset": "buildings",
-    "x": 398,
-    "y": 40,
+    "asset": "city_wall",
+    "x": 0,
+    "y": 0,
     "w": 355,
     "h": 268,
     "width": 355,
     "height": 268,
-    "atlasWidth": 1536,
-    "atlasHeight": 1024,
+    "atlasWidth": 1448,
+    "atlasHeight": 1086,
     "cellRect": [
-      384,
       0,
-      384,
-      341
+      0,
+      1448,
+      1086
     ],
     "alpha32Bounds": [
-      406,
-      48,
-      745,
-      300
-    ]
+      26,
+      34,
+      1424,
+      1027
+    ],
+    "imageRect": {
+      "x": 1.6952789699570818,
+      "y": -0.6283987915407856,
+      "width": 351.1244635193133,
+      "height": 275.6012084592145,
+      "preserveAspectRatio": "none"
+    }
   },
   "aggregates_corner": {
     "asset": "buildings",

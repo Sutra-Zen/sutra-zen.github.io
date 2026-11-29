@@ -1,0 +1,321 @@
+{
+  "result": "pass",
+  "baseline": "2cedc5e74aeacfc34538611c95b45fa630d12a0c",
+  "releaseQuery": "north-city-1",
+  "fixture": "Isolated synthetic completed-book histories; no native achievements inferred",
+  "scope": {
+    "baseline": "2cedc5e74aeacfc34538611c95b45fa630d12a0c",
+    "branch": "fix/city-north-layout",
+    "trackedChangedFiles": 69,
+    "cacheOnlyFiles": 60,
+    "semanticFiles": [
+      "docs/HANDOFF.md",
+      "docs/PROJECT.md",
+      "play/city/modules/ART.md",
+      "play/city/modules/art.js",
+      "play/city/modules/assets/generated-provenance.json",
+      "play/city/modules/catalog.js",
+      "play/city/modules/scene.css",
+      "play/city/modules/scene.js",
+      "play/worldmap-v4/data.js"
+    ],
+    "protectedBookReaders": 14,
+    "existingImageFilesUnchanged": 1445,
+    "allNonWallSpritesPreserved": 45,
+    "authorizedPlacementChanges": [
+      [
+        "'gate-s',800,730,220",
+        "'gate-s',800,700,220"
+      ],
+      [
+        "'mindfulness-guardian',640,420,108,'mindfulness_guard',46,{height:153",
+        "'mindfulness-guardian',650,420,138,'mindfulness_guard',46,{height:195"
+      ],
+      [
+        "'effort-garden',1110,735,320",
+        "'effort-garden',1310,185,320"
+      ],
+      [
+        "'jhana-garden',1310,185,240,'jhana_garden',18,{height:120}",
+        "'jhana-garden',800,40,200,'jhana_garden',18,{height:80}"
+      ],
+      [
+        "'faculty-effort',1110,735,220",
+        "'faculty-effort',1310,185,220"
+      ]
+    ],
+    "gatesAndWallSlot": "south gate y730→700 only; other five gates and wall slot unchanged",
+    "roadLabel": "top38.94%→30.4255%, bottom634→614; rest of existing city CSS exact",
+    "growthNpcStageEligibilitySaveAndAuthoredDialogue": "byte-identical after URL-query normalization",
+    "originalMap46Relations": "unchanged; only geographic duplicate segment removed",
+    "newWall": {
+      "sha256": "ab1d25d5954a8fd69888c4206fac3946ad10d0691614290ed44545aa6458f6b8",
+      "nativeSize": [
+        1448,
+        1086
+      ],
+      "nativeAlpha32": [
+        26,
+        34,
+        1424,
+        1027
+      ],
+      "fittedLegacyAlpha32": [
+        8.0,
+        8.0,
+        347.0,
+        259.99999999999994
+      ],
+      "maxFitError": 5.684341886080802e-14,
+      "pngOriginalBytesIdentical": true,
+      "artProvenanceConsistent": true
+    },
+    "rendererScope": "only optional imageRect; only city_outline opts in",
+    "diffCheck": "PASS"
+  },
+  "chromium": {
+    "cityFlows": 20,
+    "stages": [
+      7,
+      8,
+      11,
+      12,
+      14
+    ],
+    "viewports": [
+      [
+        1164,
+        634
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        844,
+        390
+      ],
+      [
+        1600,
+        1000
+      ]
+    ],
+    "zoomModes": [
+      "initial",
+      "minimum-cover",
+      "native-zoom-in"
+    ],
+    "targetLabelChecks": 204,
+    "roadGlyphChecksAgainstForegroundArtAndLabels": 60,
+    "roadReferenceWhitePixels": 30439,
+    "coveredWhiteGlyphPixels": 0,
+    "nativeGateInspectors": 120,
+    "nativeRoadImageAndLabelInspectors": 40,
+    "nativePoolInspectors": 36,
+    "nativeEffortInspectors": 48,
+    "nativeGuardianThoughts": 20,
+    "actualCompletionNotices": 4,
+    "bearGeometry": "138×195 at650,420. Entire bear button is disjoint from SW/NW gate boxes and both their labels at every tested zoom.",
+    "poolGeometry": "200×80 at800,40, frame exactly within worldY0..80. Label remains centred at800,40 at every tested zoom; native centre click works even at the minimum portrait/landscape scales.",
+    "effortGeometry": "320×180 at1310,185; its faculty-effort effect moves to the same anchor when stage>=12. Opaque scenery and its title remain clear of the ear gate.",
+    "southAndRoad": "South gate centre700; road sign fixed right824.976 and bottom613.999925. Gate-button bounds touch the sign background area at some scales, while native screenshot comparison against hidden foreground art/labels establishes0 covered white glyph pixels. Image target835,600 and caption centre independently open the original eightfold-path SN35.245 text.",
+    "wall": "New high-resolution wall source displayed at original logical355×268 plane. Actual imageRect DOM attributes match manifest and map alpha32 extrema precisely to[8,8,347,260]. Visual review of full stage7/14 found clear masonry and coherent diagonal gate joins; south gate is closer to the front wall.",
+    "progress": "Collection raw bytes unchanged. City state is unchanged except the one permitted guardian thoughtSeen ID; reward return-map does not mutate reading bytes.",
+    "visualReview": "Reviewed stage7 full city, stage11 minimum844×390 northern pool and final stage14 full city. Empty pool stays fully visible above eye gate, sign sits on its water; relocated four-effort flower beds remain separate from the ear gate.",
+    "platformLimit": "Headless Linux Chromium. Physical iPad Safari and a packaged app were not tested."
+  },
+  "javascriptErrors": [],
+  "httpErrors": [],
+  "webkit": {
+    "engine": "WebKitGTK2.54.3",
+    "cases": [
+      {
+        "stage": 14,
+        "viewport": [
+          844,
+          390
+        ],
+        "cityLabel": {
+          "right": 666.0000128495066,
+          "width": "80px",
+          "text": "城界與五陰觀察角",
+          "font": "14px",
+          "twoLines": true,
+          "centreY": 730.0986842105264
+        },
+        "bearClearOfBodyGateAndMindLabel": true,
+        "singlePoolNewImageAndName": true,
+        "nativeBodyEyeAndTongueGateInspectors": true,
+        "roadSmallScaleGlyphCheck": {
+          "visibleWhitePixels": 446,
+          "coveredWhitePixels": 0,
+          "anchor": {
+            "right": 824.9687705290218,
+            "bottom": 613.2051738359453,
+            "scale": 0.5213710542893251
+          },
+          "nativeCaptionInspector": true
+        },
+        "effortAtFormerPoolLocation": true,
+        "wallHighResolutionSourceAndLegacyFit": {
+          "fit": "none",
+          "x": 1.6952789699570818,
+          "h": 275.6012084592145,
+          "w": 351.1244635193133,
+          "href": "http://127.0.0.1:3037/play/city/modules/assets/city-wall-highres-concept.png",
+          "y": -0.6283987915407856
+        },
+        "poolCentredAboveEye": {
+          "dx": 0,
+          "dy": 0.203125,
+          "pos": [
+            "800px",
+            "40px",
+            "200px",
+            "80px"
+          ]
+        },
+        "collectionRawUnchanged": true
+      },
+      {
+        "stage": 14,
+        "viewport": [
+          1164,
+          634
+        ],
+        "cityLabel": {
+          "right": 666.0000128495066,
+          "width": "80px",
+          "text": "城界與五陰觀察角",
+          "font": "14px",
+          "twoLines": true,
+          "centreY": 730.0986842105264
+        },
+        "bearClearOfBodyGateAndMindLabel": true,
+        "singlePoolNewImageAndName": true,
+        "nativeBodyEyeAndTongueGateInspectors": true,
+        "roadSmallScaleGlyphCheck": {
+          "visibleWhitePixels": 371,
+          "coveredWhitePixels": 0,
+          "anchor": {
+            "right": 824.9687756990132,
+            "bottom": 613.5567434210527,
+            "scale": 0.95
+          },
+          "nativeCaptionInspector": true
+        },
+        "effortAtFormerPoolLocation": true,
+        "wallHighResolutionSourceAndLegacyFit": {
+          "fit": "none",
+          "x": 1.6952789699570818,
+          "h": 275.6012084592145,
+          "w": 351.1244635193133,
+          "href": "http://127.0.0.1:3037/play/city/modules/assets/city-wall-highres-concept.png",
+          "y": -0.6283987915407856
+        },
+        "poolCentredAboveEye": {
+          "dx": 0,
+          "dy": 0.203125,
+          "pos": [
+            "800px",
+            "40px",
+            "200px",
+            "80px"
+          ]
+        },
+        "collectionRawUnchanged": true
+      },
+      {
+        "stage": 14,
+        "viewport": [
+          447,
+          844
+        ],
+        "cityLabel": {
+          "right": 666.0000008030942,
+          "width": "80px",
+          "text": "城界與五陰觀察角",
+          "font": "13px",
+          "twoLines": true,
+          "centreY": 730.1973684210527
+        },
+        "bearClearOfBodyGateAndMindLabel": true,
+        "singlePoolNewImageAndName": true,
+        "nativeBodyEyeAndTongueGateInspectors": true,
+        "roadSmallScaleGlyphCheck": {
+          "visibleWhitePixels": 291,
+          "coveredWhitePixels": 0,
+          "anchor": {
+            "right": 824.9687435752468,
+            "bottom": 614.1817434210527,
+            "scale": 0.95
+          },
+          "nativeCaptionInspector": true
+        },
+        "effortAtFormerPoolLocation": true,
+        "wallHighResolutionSourceAndLegacyFit": {
+          "fit": "none",
+          "x": 1.6952789699570818,
+          "h": 275.6012084592145,
+          "w": 351.1244635193133,
+          "href": "http://127.0.0.1:3037/play/city/modules/assets/city-wall-highres-concept.png",
+          "y": -0.6283987915407856
+        },
+        "poolCentredAboveEye": {
+          "dx": 0,
+          "dy": -0.09375,
+          "pos": [
+            "800px",
+            "40px",
+            "200px",
+            "80px"
+          ]
+        },
+        "collectionRawUnchanged": true
+      }
+    ],
+    "result": "pass",
+    "smallScaleWhiteGlyphOcclusion": 0,
+    "readingBytesUnchanged": true
+  },
+  "mainlandMap": {
+    "result": "pass",
+    "file": "play/worldmap-v4/data.js",
+    "scope": "Only decorative harbor-concentration connector d plus explanatory comment; no source relation or route eligibility change",
+    "beforeD": "M1152 630L1152 531C950 520 500 504 200 504Q128 504 128 423",
+    "afterD": "M1152 630L1152 540M240 540Q128 540 128 423",
+    "retainedRow": "Original five related-row segments atworld y540 near inversion_grove",
+    "browser": "Linux Chromium",
+    "viewports": [
+      [
+        1600,
+        1000
+      ],
+      [
+        844,
+        390
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "beforeAndAfterFlows": 6,
+    "sourceEdges46": "IDs/endpoints/geometries byte-equivalent in actualDOM before/after",
+    "nativeLineToggle": "all and none pass",
+    "nativePanZoom": "pass",
+    "readingDataAndRouteStatus": "raw reading bytes and derived eligibility unchanged",
+    "landmarkAnchorsAndText": "unchanged",
+    "errors": 0,
+    "visualReview": "1600x1000 before/after screenshots inspected: upper sloping horizontal removed; lower original horizontal remains",
+    "artifacts": "/tmp/mainland-route-qa/"
+  },
+  "builds": {
+    "gameEntry": "pass",
+    "sevenFactorsOfflineArchive": "pass; unchanged6675334bytes/30files",
+    "changedJavaScriptSyntax": "42 files pass",
+    "gitDiff": "pass"
+  },
+  "platformLimit": "Linux Chromium and WebKitGTK are not physical iPad Safari. Packaged app not tested.",
+  "publication": "Exact merge SHA, managed Pages result and live source/UI proof recorded in associated PR after publication."
+}
