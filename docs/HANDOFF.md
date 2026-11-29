@@ -1,3 +1,11 @@
+# 四念處93／94文案與左右亮格（2026-11-29）
+
+接續PR104 main `0660f9c1e0e7d18ecb5d426ec264d16c4d46e982`。作者指定93只談左格怒氣因緣而生、遮右；94談右格放手安住蓮花、怒氣因緣而滅、遮左。於reader-edits增加S21-P02兩段captionPageParts，沿原分號切開；builder驗證兩段拼接等於原文、段數與自動分頁相同，所以不改受保護原稿／111頁／書籤座標。S21原生local2亮左、local3亮右；92與95全亮。正常／zoom共用原focusStep，原經、圖、其餘109頁及全部scenes保持。
+
+本書data／focus兩query改anger-pair-1，其餘shared／renderer／CSS／存檔不動。原builder與--check／91檔hash、精確sourceguard通過；Chromium26與WebKit24個normal／zoom狀態通過，含原Next92→95、三尺寸直橫及一個合法review93→94（completed不變）。詳[驗證](readers/mindfulness-anger-pair/README.md)。延續既有直接發布授權；確切Pages／正式站結果以本輪PR記錄為準，WebKitGTK非iPadSafari實機。
+
+---
+
 # 八正道正志原生位置下移（2026-11-29）
 
 接續PR103 main `1fc76257192676447a8bafb0ea0dcb8f38069e24`。作者再次提供第19頁上字幕壓住正志標題的Safari截圖，本輪直接修改可維護storyboard scene3 presentation的landscape y2.5%→14%，不再只靠shared translate補位；x44.5／width41／字級和portrait y2.5維持。原builder同步book-data.js，110原生頁、全部旁白／經文／原圖／其他presentation保持；只有本書data query改intention-native-1，共用JS/CSS與其他十三本、Seven離線包、保存格式不改。

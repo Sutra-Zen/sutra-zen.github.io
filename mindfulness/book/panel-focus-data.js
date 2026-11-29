@@ -49,7 +49,7 @@ const PANEL_FOCUS = {
         {id: 's21-left', label: '左格：怒氣升起', x: 0, y: 0, width: 50, height: 100},
         {id: 's21-right', label: '右格：怒氣消融', x: 50, y: 0, width: 50, height: 100},
       ],
-      pages: [null, null, 's21-right', null],
+      pages: [null, 's21-left', 's21-right', null],
     },
   },
 };
