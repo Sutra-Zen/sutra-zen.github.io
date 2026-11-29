@@ -79,6 +79,16 @@
     const paintLeft = image.left + (image.width - width) / 2, paintTop = image.top + (image.height - height) / 2;
     const safe = {left:paintLeft + 6, right:paintLeft + width - 6,
       top:paintTop + 6, bottom:paintTop + height - 6};
+    // Safari's browser chrome and an app's full-screen web view expose different
+    // visible heights. Use the current viewport, without imposing a toolbar
+    // allowance on either. Pinch zoom keeps the original layout coordinates.
+    const viewport = window.visualViewport;
+    if (viewport && Math.abs(viewport.scale - 1) < .01) {
+      safe.left = Math.max(safe.left, viewport.offsetLeft + 6);
+      safe.right = Math.min(safe.right, viewport.offsetLeft + viewport.width - 6);
+      safe.top = Math.max(safe.top, viewport.offsetTop + 6);
+      safe.bottom = Math.min(safe.bottom, viewport.offsetTop + viewport.height - 6);
+    }
     const bands = [caption, summaryBand, scripture].filter(band => shown(band) &&
       band.getBoundingClientRect().height > 1).map(band => band.getBoundingClientRect());
     for (const band of [caption, summaryBand]) {
@@ -91,6 +101,8 @@
       .filter(shown).map(element => element.getBoundingClientRect());
     const overlap = (a, b, gap = 0) => a.left < b.right + gap && a.right > b.left - gap &&
       a.top < b.bottom + gap && a.bottom > b.top - gap;
+    const activePanels = [...frame.querySelectorAll('#panel-mask > .active,.picture-panel-focus > .active')]
+      .filter(shown).map(panel => panel.getBoundingClientRect());
     const entries = labels.filter(label => shown(label) && label.textContent.trim()).map(label => {
       const walker = document.createTreeWalker(label, NodeFilter.SHOW_TEXT), fragments = [];
       let node;
@@ -101,13 +113,23 @@
       }
       if (!fragments.length) return null;
       const css = getComputedStyle(label);
-      const background = css.backgroundColor !== 'transparent' && css.backgroundColor !== 'rgba(0, 0, 0, 0)';
+      const background = css.backgroundImage !== 'none' ||
+        (css.backgroundColor !== 'transparent' && css.backgroundColor !== 'rgba(0, 0, 0, 0)');
       const boxes = background ? [label.getBoundingClientRect()] : fragments;
       const rect = {left:Math.min(...boxes.map(box => box.left)), right:Math.max(...boxes.map(box => box.right)),
         top:Math.min(...boxes.map(box => box.top)), bottom:Math.max(...boxes.map(box => box.bottom))};
+      // A lower-row comic label must stay in its own panel when lifted above
+      // scripture. Image-wide headings keep their original, full-image bounds.
+      const panel = activePanels.find(box => (rect.left + rect.right) / 2 >= box.left &&
+        (rect.left + rect.right) / 2 <= box.right && (rect.top + rect.bottom) / 2 >= box.top &&
+        (rect.top + rect.bottom) / 2 <= box.bottom && rect.right - rect.left <= box.width - 12 &&
+        rect.bottom - rect.top <= box.height - 12);
+      const bounds = panel ? {left:Math.max(safe.left, panel.left + 6),
+        right:Math.min(safe.right, panel.right - 6), top:Math.max(safe.top, panel.top + 6),
+        bottom:Math.min(safe.bottom, panel.bottom - 6)} : safe;
       // A safety gap helps labels that need moving; it must not move a label
       // that is already visible beside its illustrated object.
-      return {label, rect, affected:bands.some(band => overlap(rect, band)) ||
+      return {label, rect, bounds, affected:bands.some(band => overlap(rect, band)) ||
         controls.some(control => overlap(rect, control)), window:label.dataset.window};
     }).filter(Boolean);
     // Keep each window's labels in their original column and reading order.
@@ -121,13 +143,13 @@
     moving.sort((a, b) => a.fromBottom - b.fromBottom ||
       (a.fromBottom ? b.rect.bottom - a.rect.bottom : a.rect.top - b.rect.top));
     for (const entry of moving) {
-      const rect = entry.rect, obstacles = [...controls, ...fixed];
+      const rect = entry.rect, bounds = entry.bounds, obstacles = [...controls, ...fixed];
       // Preserve the painted "airflow (wind)" wording below the S10 heading.
       if (location.pathname.includes('/mindfulness/book/') && entry.label.textContent.trim() === '觀身不淨')
         obstacles.push({left:paintLeft + width * .67, right:paintLeft + width * .79,
           top:paintTop + height * .18, bottom:paintTop + height * .26});
-      const ys = [0, safe.top - rect.top, safe.bottom - rect.bottom];
-      const xs = [0, safe.left - rect.left, safe.right - rect.right];
+      const ys = [0, bounds.top - rect.top, bounds.bottom - rect.bottom];
+      const xs = [0, bounds.left - rect.left, bounds.right - rect.right];
       for (const obstacle of obstacles) {
         ys.push(obstacle.top - rect.bottom - 6, obstacle.bottom - rect.top + 6);
         if (entry.window === undefined) xs.push(obstacle.left - rect.right - 6, obstacle.right - rect.left + 6);
@@ -135,8 +157,8 @@
       const moved = (x, y) => ({left:rect.left + x, right:rect.right + x, top:rect.top + y, bottom:rect.bottom + y});
       const windowPeers = entry.window === undefined ? [] : entries.filter(other =>
         other !== entry && other.window === entry.window && other.finalRect);
-      const fits = box => box.left >= safe.left - .5 && box.right <= safe.right + .5 &&
-        box.top >= safe.top - .5 && box.bottom <= safe.bottom + .5 &&
+      const fits = box => box.left >= bounds.left - .5 && box.right <= bounds.right + .5 &&
+        box.top >= bounds.top - .5 && box.bottom <= bounds.bottom + .5 &&
         obstacles.every(obstacle => !overlap(box, obstacle, 4)) && windowPeers.every(other => {
           const order = rect.top + rect.bottom - other.rect.top - other.rect.bottom;
           return Math.abs(order) < .5 || (order < 0 ? box.bottom + 4 <= other.finalRect.top :
@@ -147,7 +169,7 @@
       let shift = candidates.filter(([x, y]) => fits(moved(x, y)))
         .sort((a, b) => Math.hypot(a[0] * 1.15, a[1]) - Math.hypot(b[0] * 1.15, b[1]))[0];
       const limited = !shift;
-      if (!shift) shift = [0, Math.max(safe.top - rect.top, Math.min(0, safe.bottom - rect.bottom))];
+      if (!shift) shift = [0, Math.max(bounds.top - rect.top, Math.min(0, bounds.bottom - rect.bottom))];
       const [x, y] = shift;
       if (limited || Math.abs(x) > .5 || Math.abs(y) > .5) {
         entry.label.style.setProperty('--reader-label-shift-x', x + 'px');
@@ -365,6 +387,18 @@
     pending = true;
     requestAnimationFrame(layout);
   }
+  let settling = false;
+  function scheduleViewport() {
+    schedule();
+    if (settling) return;
+    settling = true;
+    // Recheck painted bounds after the browser has applied its new viewport.
+    // Coalesce toolbar/rotation events rather than keeping an animation loop.
+    requestAnimationFrame(() => requestAnimationFrame(() => {
+      settling = false;
+      schedule();
+    }));
+  }
   const resize = new ResizeObserver(schedule);
   for (const element of [scene, caption, scripture, verseBody, summaryBand, top, position, links, openVerse, previous, next])
     if (element) resize.observe(element);
@@ -372,8 +406,15 @@
     attributes:true, attributeFilter:['class','hidden','src']});
   if (top) new MutationObserver(schedule).observe(top, {childList:true, subtree:true, characterData:true});
   art.addEventListener('load', schedule);
-  window.addEventListener('resize', schedule);
-  window.addEventListener('pageshow', schedule);
-  document.fonts.ready.then(schedule);
+  window.addEventListener('resize', scheduleViewport);
+  window.addEventListener('pageshow', scheduleViewport);
+  window.addEventListener('orientationchange', scheduleViewport);
+  window.visualViewport?.addEventListener('resize', scheduleViewport);
+  window.visualViewport?.addEventListener('scroll', scheduleViewport);
+  landscape.addEventListener('change', scheduleViewport);
+  document.addEventListener('fullscreenchange', scheduleViewport);
+  document.addEventListener('webkitfullscreenchange', scheduleViewport);
+  document.fonts.addEventListener('loadingdone', scheduleViewport);
+  document.fonts.ready.then(scheduleViewport);
   schedule();
 })();

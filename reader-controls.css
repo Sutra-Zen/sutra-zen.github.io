@@ -289,6 +289,9 @@ body.reader-unified-controls .page.reader-immersive #art-frame [data-reader-labe
     top:var(--reader-caption-natural-height,0px);
     max-height:max(44px,calc(40dvh - var(--reader-caption-natural-height,0px)));
   }
+  body.reader-unified-controls .page:is(.reader-immersive,.reader-framed-heart) .scene #caption {
+    padding-top:max(8px,var(--reader-safe-top,0px));
+  }
   body.reader-unified-controls .page.reader-immersive #art-summary {
     padding-left:max(4%,calc(var(--reader-control-left,6px) + var(--reader-control-width,48px) - var(--reader-picture-inset,0px) + 12px));
     padding-right:max(4%,calc(var(--reader-control-right,6px) + var(--reader-control-width,48px) - var(--reader-picture-inset,0px) + 12px));
@@ -297,13 +300,14 @@ body.reader-unified-controls .page.reader-immersive #art-frame [data-reader-labe
     position:absolute;top:auto;bottom:0;
     left:var(--reader-picture-inset,60px);right:var(--reader-picture-inset,60px);
     display:block;width:auto;height:auto;min-height:0;
-    max-height:min(40dvh,calc(var(--reader-verse-three-lines,4.725rem) + 16px));
+    max-height:min(40dvh,calc(var(--reader-verse-three-lines,4.725rem) + 8px + max(8px,var(--reader-safe-bottom,0px))));
     margin:0;padding:8px var(--reader-verse-right,14px) 8px var(--reader-verse-left,14px);border:0;
+    padding-bottom:max(8px,var(--reader-safe-bottom,0px));
     background:rgb(0 0 0 / 66%);color:#fffdf8;overflow:hidden;z-index:4;
   }
   body.reader-unified-controls .page.reader-immersive .scene .verse-body {
     display:block;width:100%;height:auto;min-height:0;
-    max-height:min(calc(40dvh - 16px),var(--reader-verse-three-lines,4.725rem));
+    max-height:min(calc(40dvh - 8px - max(8px,var(--reader-safe-bottom,0px))),var(--reader-verse-three-lines,4.725rem));
     overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;
   }
   body.reader-unified-controls .page.reader-immersive .scripture > #source-link {display:none}
@@ -405,6 +409,9 @@ body.reader-unified-controls .page.reader-immersive #art-frame [data-reader-labe
 @media (orientation:landscape) and (max-height:500px) {
   body.reader-unified-controls .page:is(.reader-immersive,.reader-framed-heart) .scene :is(#caption,#reader-summary-caption) {
     padding-block:4px;
+  }
+  body.reader-unified-controls .page:is(.reader-immersive,.reader-framed-heart) .scene #caption {
+    padding-top:max(4px,var(--reader-safe-top,0px));
   }
 }
 @media (orientation:landscape) and (max-height:340px) {

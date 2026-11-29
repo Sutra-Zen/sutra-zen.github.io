@@ -1,5 +1,9 @@
 # SutraZen project context
 
+## Comic labels across Safari and app viewports (2026-11-29)
+
+The shared reader now rechecks visible bounds on visual-viewport, orientation, fullscreen and font changes, including a bounded repaint check after viewport transitions. It keeps the complete image sized by the current viewport and reserves no fixed Safari-toolbar allowance. Fitting panel-local labels stay inside their active comic panel; gradient-backed labels use the complete background box, giving Eightfold Path intention pages12–21 additional clearance below narration. Caption/scripture padding respects app safe-area insets while retaining the three-line scroll limit. All fourteen shared queries and the Seven Factors offline package use comic-viewport-1. Validation enumerates every382 native comic state, including lower panels and overview states, plus the ten intention pages. See [implementation and verification](readers/comic-viewport/README.md). Linux WebKitGTK is tested separately from Chromium; neither establishes physical iPad Safari or a packaged app result. Exact publication proof belongs to the PR.
+
 ## Artwork-label clearance (2026-11-29)
 
 Web teaching labels genuinely covered by landscape narration/scripture now receive a small independent CSS translation, preserving original anchors, transforms, fonts and image size. Whole label units avoid the actual bands, controls and peers; window labels keep their column/order, already visible labels stay beside their illustrated objects, and the painted airflow wording in Mindfulness S10 remains protected. Portrait, narrative summaries, Heart Sutra and native zoom retain their original layout. All fourteen shared queries/offline assets use label-clearance-1. See [implementation and 434 representative checks](readers/label-clearance/README.md); exact publication evidence belongs to the PR.

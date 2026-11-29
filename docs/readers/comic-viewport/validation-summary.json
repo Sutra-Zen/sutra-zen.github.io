@@ -1,0 +1,621 @@
+{
+  "result": "pass",
+  "baseline": "8ba347134d16c4a8b6c6b088ffc1a4f83084185a",
+  "version": "comic-viewport-1",
+  "sourceHashes": {
+    "reader-layout.js": "15a4d0d04509572cfb4744568150acb5e43335c0ac58c7c9aedea952683e195c",
+    "reader-controls.css": "b915ea4133c0c6f238952d82e054d6766919b6320e10fdea85817572667823e8"
+  },
+  "chromium": {
+    "result": "pass",
+    "phase": "NEW_READY2-background-box",
+    "inventory": "/tmp/comic-panel-inventory/inventory.json",
+    "scope": {
+      "allBookNativeSteps": 1191,
+      "registryComicSteps": 382,
+      "additionalRightIntentionSteps": 10,
+      "allTargetViewportStates": 1176,
+      "nativeNextEnteredStates": 1173,
+      "initialPageStates": 3,
+      "setupSeeksOfPrecedingPage": 39,
+      "heightRotationSafeProbes": 70,
+      "sizes": [
+        [
+          2048,
+          1116
+        ],
+        [
+          1164,
+          634
+        ],
+        [
+          844,
+          390
+        ]
+      ],
+      "resizeSequence": [
+        [
+          1024,
+          650
+        ],
+        [
+          1024,
+          768
+        ],
+        [
+          1366,
+          900
+        ],
+        [
+          1366,
+          1024
+        ],
+        [
+          768,
+          1024
+        ],
+        [
+          1366,
+          900
+        ]
+      ],
+      "safeInsetProbe": {
+        "viewport": [
+          844,
+          390
+        ],
+        "allSidesPx": 21
+      }
+    },
+    "books": {
+      "four-truths": {
+        "totalNativeSteps": 29,
+        "comicNativeSteps": 0,
+        "extraNoncomicSteps": 0,
+        "targetViewportStates": 0,
+        "heightRotationSafeProbes": 0,
+        "labelInstancesMeasured": 0,
+        "backgroundInstancesMeasured": 0,
+        "glyphBandHits": 0,
+        "backgroundHits": 0,
+        "clippedGlyphs": 0,
+        "limitedMarkers": 0
+      },
+      "five-aggregates": {
+        "totalNativeSteps": 54,
+        "comicNativeSteps": 3,
+        "extraNoncomicSteps": 0,
+        "targetViewportStates": 9,
+        "heightRotationSafeProbes": 7,
+        "labelInstancesMeasured": 0,
+        "backgroundInstancesMeasured": 0,
+        "glyphBandHits": 0,
+        "backgroundHits": 0,
+        "clippedGlyphs": 0,
+        "limitedMarkers": 0
+      },
+      "six-senses": {
+        "totalNativeSteps": 115,
+        "comicNativeSteps": 71,
+        "extraNoncomicSteps": 0,
+        "targetViewportStates": 213,
+        "heightRotationSafeProbes": 7,
+        "labelInstancesMeasured": 348,
+        "backgroundInstancesMeasured": 0,
+        "glyphBandHits": 0,
+        "backgroundHits": 0,
+        "clippedGlyphs": 0,
+        "limitedMarkers": 0
+      },
+      "twelve-links": {
+        "totalNativeSteps": 77,
+        "comicNativeSteps": 6,
+        "extraNoncomicSteps": 0,
+        "targetViewportStates": 18,
+        "heightRotationSafeProbes": 7,
+        "labelInstancesMeasured": 25,
+        "backgroundInstancesMeasured": 0,
+        "glyphBandHits": 0,
+        "backgroundHits": 0,
+        "clippedGlyphs": 0,
+        "limitedMarkers": 0
+      },
+      "eightfold-path": {
+        "totalNativeSteps": 110,
+        "comicNativeSteps": 26,
+        "extraNoncomicSteps": 10,
+        "targetViewportStates": 108,
+        "heightRotationSafeProbes": 7,
+        "labelInstancesMeasured": 139,
+        "backgroundInstancesMeasured": 139,
+        "glyphBandHits": 0,
+        "backgroundHits": 0,
+        "clippedGlyphs": 0,
+        "limitedMarkers": 0
+      },
+      "four-purities-six-recollections": {
+        "totalNativeSteps": 95,
+        "comicNativeSteps": 0,
+        "extraNoncomicSteps": 0,
+        "targetViewportStates": 0,
+        "heightRotationSafeProbes": 0,
+        "labelInstancesMeasured": 0,
+        "backgroundInstancesMeasured": 0,
+        "glyphBandHits": 0,
+        "backgroundHits": 0,
+        "clippedGlyphs": 0,
+        "limitedMarkers": 0
+      },
+      "mindfulness": {
+        "totalNativeSteps": 111,
+        "comicNativeSteps": 30,
+        "extraNoncomicSteps": 0,
+        "targetViewportStates": 90,
+        "heightRotationSafeProbes": 7,
+        "labelInstancesMeasured": 0,
+        "backgroundInstancesMeasured": 0,
+        "glyphBandHits": 0,
+        "backgroundHits": 0,
+        "clippedGlyphs": 0,
+        "limitedMarkers": 0
+      },
+      "right-effort": {
+        "totalNativeSteps": 81,
+        "comicNativeSteps": 17,
+        "extraNoncomicSteps": 0,
+        "targetViewportStates": 51,
+        "heightRotationSafeProbes": 7,
+        "labelInstancesMeasured": 0,
+        "backgroundInstancesMeasured": 0,
+        "glyphBandHits": 0,
+        "backgroundHits": 0,
+        "clippedGlyphs": 0,
+        "limitedMarkers": 0
+      },
+      "anapana": {
+        "totalNativeSteps": 119,
+        "comicNativeSteps": 96,
+        "extraNoncomicSteps": 0,
+        "targetViewportStates": 288,
+        "heightRotationSafeProbes": 7,
+        "labelInstancesMeasured": 312,
+        "backgroundInstancesMeasured": 0,
+        "glyphBandHits": 0,
+        "backgroundHits": 0,
+        "clippedGlyphs": 0,
+        "limitedMarkers": 0
+      },
+      "iddhipada": {
+        "totalNativeSteps": 82,
+        "comicNativeSteps": 23,
+        "extraNoncomicSteps": 0,
+        "targetViewportStates": 69,
+        "heightRotationSafeProbes": 7,
+        "labelInstancesMeasured": 96,
+        "backgroundInstancesMeasured": 0,
+        "glyphBandHits": 0,
+        "backgroundHits": 0,
+        "clippedGlyphs": 0,
+        "limitedMarkers": 0
+      },
+      "four-jhanas": {
+        "totalNativeSteps": 131,
+        "comicNativeSteps": 104,
+        "extraNoncomicSteps": 0,
+        "targetViewportStates": 312,
+        "heightRotationSafeProbes": 7,
+        "labelInstancesMeasured": 0,
+        "backgroundInstancesMeasured": 0,
+        "glyphBandHits": 0,
+        "backgroundHits": 0,
+        "clippedGlyphs": 0,
+        "limitedMarkers": 0
+      },
+      "five-roots-powers": {
+        "totalNativeSteps": 75,
+        "comicNativeSteps": 0,
+        "extraNoncomicSteps": 0,
+        "targetViewportStates": 0,
+        "heightRotationSafeProbes": 0,
+        "labelInstancesMeasured": 0,
+        "backgroundInstancesMeasured": 0,
+        "glyphBandHits": 0,
+        "backgroundHits": 0,
+        "clippedGlyphs": 0,
+        "limitedMarkers": 0
+      },
+      "seven-factors": {
+        "totalNativeSteps": 37,
+        "comicNativeSteps": 6,
+        "extraNoncomicSteps": 0,
+        "targetViewportStates": 18,
+        "heightRotationSafeProbes": 7,
+        "labelInstancesMeasured": 50,
+        "backgroundInstancesMeasured": 0,
+        "glyphBandHits": 0,
+        "backgroundHits": 0,
+        "clippedGlyphs": 0,
+        "limitedMarkers": 0
+      },
+      "four-fruits-ten-fetters": {
+        "totalNativeSteps": 75,
+        "comicNativeSteps": 0,
+        "extraNoncomicSteps": 0,
+        "targetViewportStates": 0,
+        "heightRotationSafeProbes": 0,
+        "labelInstancesMeasured": 0,
+        "backgroundInstancesMeasured": 0,
+        "glyphBandHits": 0,
+        "backgroundHits": 0,
+        "clippedGlyphs": 0,
+        "limitedMarkers": 0
+      }
+    },
+    "totals": {
+      "targetViewportStates": 1176,
+      "heightRotationSafeProbes": 70,
+      "labelInstancesMeasured": 970,
+      "backgroundInstancesMeasured": 139,
+      "glyphBandHits": 0,
+      "backgroundHits": 0,
+      "clippedGlyphs": 0,
+      "limitedMarkers": 0
+    },
+    "javascriptErrors": [],
+    "httpErrors": [],
+    "sourceHashesBefore": {
+      "reader-layout.js": "15a4d0d04509572cfb4744568150acb5e43335c0ac58c7c9aedea952683e195c",
+      "reader-controls.css": "b915ea4133c0c6f238952d82e054d6766919b6320e10fdea85817572667823e8"
+    },
+    "sourceHashesAfter": {
+      "reader-layout.js": "15a4d0d04509572cfb4744568150acb5e43335c0ac58c7c9aedea952683e195c",
+      "reader-controls.css": "b915ea4133c0c6f238952d82e054d6766919b6320e10fdea85817572667823e8"
+    },
+    "sourceHashesIdentical": true,
+    "manualVisualReview": {
+      "viewedScreenshots": [
+        "six-senses-p35-844x390.png",
+        "eightfold-path-p26-2048x1116.png",
+        "eightfold-path-p25-1164x634.png",
+        "anapana-p28-844x390.png",
+        "four-jhanas-p82-1164x634.png",
+        "eightfold-path-p12-1164x634.png"
+      ],
+      "result": "pass",
+      "notes": [
+        "Eightfold25 and26 lower-panel labels remain in their illustrated panels and above scripture.",
+        "Six35 ear annotations retain original object relationships.",
+        "Anapana28 heading clears scripture.",
+        "FourJhanas82 contains baked lettering, no DOM annotation; unchanged baked words are excluded from the nudge claim.",
+        "Final Right Intention page12 screenshot has the whole gradient backing below the upper caption."
+      ]
+    },
+    "evidence": {
+      "fullCompact": "validation-compact.json",
+      "flatStates": "states.csv",
+      "perPageResults": "per-page-results.csv"
+    },
+    "limits": [
+      "Local Chromium only; CSS viewport height transitions simulate available height, not physical Safari browser toolbar behavior.",
+      "No diagnosis of author browser cache/version; exact8ba3471 symptom remained unreproduced at requested viewports.",
+      "Image-baked lettering is not a movable DOM label and is not classified as cleared.",
+      "These are all382 registry comic steps plus10 separately tagged Right Intention steps, not a full1191-step reread and not game-save/completion testing.",
+      "Full text summary containers (#art-summary/#summary-text) and hidden text are excluded from movable artwork annotation detection. All image-baked letters are excluded.",
+      "The 70 resize probes use one already-traversed target per comic-containing book, not every state across every resize."
+    ]
+  },
+  "webkit": {
+    "engine": "Linux WebKitGTK2.54.3, not physical iPad Safari",
+    "nativeComicStatesExpected": 764,
+    "validGlyphGeometryStates": 760,
+    "replacementNativeStates": {
+      "nativeStates": 4,
+      "glyphIssues": 0,
+      "backgroundIssues": 0,
+      "clippedGlyphIssues": 0,
+      "limited": 0,
+      "rendererErrors": 0,
+      "httpResourceErrors": 0,
+      "visibleLabelCounts": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "uniqueComicStatesCovered": 764,
+    "focusedIntentionViewportStates": {
+      "states": 38,
+      "failures": 0
+    },
+    "discardedRapidDriverObservations": [
+      {
+        "book": "anapana",
+        "page": 17,
+        "viewport": [
+          844,
+          390
+        ],
+        "issues": [
+          "wrong-native-page"
+        ]
+      },
+      {
+        "book": "anapana",
+        "page": 18,
+        "viewport": [
+          844,
+          390
+        ],
+        "issues": [
+          "wrong-native-page"
+        ]
+      },
+      {
+        "book": "four-jhanas",
+        "page": 118,
+        "viewport": [
+          1164,
+          634
+        ],
+        "issues": [
+          "wrong-native-page"
+        ]
+      },
+      {
+        "book": "four-jhanas",
+        "page": 119,
+        "viewport": [
+          1164,
+          634
+        ],
+        "issues": [
+          "wrong-native-page"
+        ]
+      },
+      {
+        "book": "four-jhanas",
+        "page": 120,
+        "viewport": [
+          1164,
+          634
+        ],
+        "issues": [
+          "wrong-native-page"
+        ]
+      },
+      {
+        "book": "four-jhanas",
+        "page": 121,
+        "viewport": [
+          1164,
+          634
+        ],
+        "issues": [
+          "wrong-native-page"
+        ]
+      },
+      {
+        "book": "four-jhanas",
+        "page": 122,
+        "viewport": [
+          1164,
+          634
+        ],
+        "issues": [
+          "wrong-native-page"
+        ]
+      },
+      {
+        "book": "four-jhanas",
+        "page": 123,
+        "viewport": [
+          1164,
+          634
+        ],
+        "issues": [
+          "wrong-native-page"
+        ]
+      },
+      {
+        "book": "four-jhanas",
+        "page": 118,
+        "viewport": [
+          1164,
+          634
+        ],
+        "issues": [
+          "wrong-native-page"
+        ]
+      },
+      {
+        "book": "four-jhanas",
+        "page": 119,
+        "viewport": [
+          1164,
+          634
+        ],
+        "issues": [
+          "wrong-native-page"
+        ]
+      },
+      {
+        "book": "four-jhanas",
+        "page": 118,
+        "viewport": [
+          844,
+          390
+        ],
+        "issues": [
+          "wrong-native-page"
+        ]
+      },
+      {
+        "book": "four-jhanas",
+        "page": 119,
+        "viewport": [
+          844,
+          390
+        ],
+        "issues": [
+          "wrong-native-page"
+        ]
+      }
+    ],
+    "discardedObservationsUsedForPass": false,
+    "replacementMethod": "Fresh WebDriver session; each viewport sets up page117 (showPage116) only, excluded from native claim; real WebDriver Next clicks advance117→118→119 with400ms settle. SCAN/issues imported unchanged from parent check-comics.py.",
+    "replacementScopeNote": "All four exact native states have0 visible label/glyph nodes; this is explicitly recorded, not counted as four nonzero glyph-overlap samples. Art loaded1536x864, fonts loaded, no limited markers/renderer/resource errors. Root broad run supplies other actual label samples.",
+    "scopeNote": "All382 native comic states at two sizes; four original no-label pages validated by fresh Next with counters, SCAN/issues and error collection. Duplicate retries not included in unique counts."
+  },
+  "game": {
+    "result": "passed",
+    "reviewStates": 6,
+    "journey": "native Next, bookmark reload and return",
+    "completion": "explicit finish once; review does not regrant",
+    "portrait": "Heart Sutra and closing geometry equal baseline",
+    "javascriptErrors": [],
+    "httpErrors": []
+  },
+  "sourceGuard": {
+    "result": "passed",
+    "checks": [
+      {
+        "id": "protected-baseline-source",
+        "files": 779,
+        "byteIdentical": true,
+        "covers": "all book data/images/renderers/focus masks/original handoff archives/canonical references/author corrections; all play/game/progress/completion/eligibility; homepage/map/SEO/Google/Pages config/builders"
+      },
+      {
+        "id": "fourteen-html",
+        "count": 14,
+        "onlyApprovedSharedQueryValuesDiffer": true,
+        "finalSharedQuery": "comic-viewport-1",
+        "allInlineScriptsNoscriptImagesAndBridgeQueryUnchanged": true
+      },
+      {
+        "id": "actual-native-reading-counts",
+        "perBook": {
+          "four-truths": {
+            "count": 29,
+            "dataHash": "42162dca95208307afd1787762ee0bc94026fbce5d5313b3e7dacb576568d57f",
+            "kind": "native two-line/64UTF16 source pagination"
+          },
+          "five-aggregates": {
+            "count": 54,
+            "dataHash": "9c34f98560ca3d74d0f783b2aeff547aa863bc2c053f5c16c0fd0849f018f781",
+            "kind": "native scene.pages flattening"
+          },
+          "six-senses": {
+            "count": 115,
+            "dataHash": "07573ec25941207c01a3c16e5df6f5fdea8c27200c8befb81629300a8c1f792e",
+            "kind": "native scene.pages flattening"
+          },
+          "twelve-links": {
+            "count": 77,
+            "dataHash": "9ca957b958becb2c0456946d2a90be412536c41f5ccdba42c9bd4e6a947507be",
+            "kind": "native BOOK.pages"
+          },
+          "eightfold-path": {
+            "count": 110,
+            "dataHash": "2ae122c3e2830b5ad018873d7d15a3378a58488a8461ebf89c10eb5409d28af4",
+            "kind": "native BOOK.pages"
+          },
+          "four-fruits-ten-fetters": {
+            "count": 75,
+            "dataHash": "eadb5a4dfc0dbf37326016b8215451dd5d85191c2ce0bbeae27be03b7ee0cc78",
+            "kind": "native BOOK.pages"
+          },
+          "four-purities-six-recollections": {
+            "count": 95,
+            "dataHash": "88c97818d113094702914b22f8845bc5b126f802e9e501285fc4a06d8619164c",
+            "kind": "native BOOK.pages"
+          },
+          "mindfulness": {
+            "count": 111,
+            "dataHash": "21b6200d0625edd921d5d93f4f2d7f1f346356e2681a7a26c524ebf0c9e1c792",
+            "kind": "native BOOK.pages"
+          },
+          "right-effort": {
+            "count": 81,
+            "dataHash": "75356fe8c50fa4133c71dc9421d864e9f3fa522c36071a4a2f957d2dd4ac0a5d",
+            "kind": "native BOOK.pages"
+          },
+          "anapana": {
+            "count": 119,
+            "dataHash": "d0de6fa7f0575621f22ce87b0f80d50389d86aa264a2294b738e42a89c2bf3fb",
+            "kind": "native BOOK.pages"
+          },
+          "iddhipada": {
+            "count": 82,
+            "dataHash": "50f1b3e48ca95942e833035a864ce5872fab4f7a2dd593e8e2e633b989cd208a",
+            "kind": "native BOOK.pages"
+          },
+          "four-jhanas": {
+            "count": 131,
+            "dataHash": "861468ffa7cd4c38067b6e7430da24e8e8fc12768daac8a7a2b25d8611981f4a",
+            "kind": "native BOOK.pages"
+          },
+          "five-roots-powers": {
+            "count": 75,
+            "dataHash": "375cda5bdf233c13fe22499a5896dc3d2e8c0a343f60b42e6ab99cfd73f6ecdd",
+            "kind": "native BOOK.pages"
+          },
+          "seven-factors": {
+            "count": 37,
+            "dataHash": "90219b5012116ebea3a4d6b87225e30e75bf46e1f4867a79180e33376fe9473c",
+            "kind": "36native cues plus closing step"
+          }
+        },
+        "total": 1191,
+        "catalogExact": true,
+        "completionFinalStepsUnchanged": true,
+        "note": "Counts derive from original native data/pagination; not claimed as1191 browser clicks"
+      },
+      {
+        "id": "google-verification",
+        "sha256": "05359eab14af74d4d9e757d4c4c179ee57c1c455986e09c0bebbdee637f86225",
+        "exactBaseline": true
+      },
+      {
+        "id": "seven-offline",
+        "bytes": 6674339,
+        "sha256": "f7b8a90a2f2d68d4d496424a4f504b897374265c09feb6c4905b53926792e28d",
+        "members": 30,
+        "crc": "passed",
+        "changedMembers": [
+          "reader-controls.css",
+          "reader-layout.js",
+          "seven-factors/book/index.html"
+        ],
+        "onlySharedCssJsAndHtmlQueries": true,
+        "allOriginalArtworkScriptureAndBookRendererExact": true
+      }
+    ],
+    "runtimeHashes": {
+      "anapana/book/index.html": "e0764549761f36760cac54817438f6aae99cac9d01973cf8f87121c921854ce4",
+      "docs/seven-factors/offline-manifest.json": "3ec538c3e99efefdba0b77d1846f8a651aa8181c8f3740e476f6e69c057d4474",
+      "downloads/SutraZen-Seven-Factors-Offline.zip": "f7b8a90a2f2d68d4d496424a4f504b897374265c09feb6c4905b53926792e28d",
+      "eightfold-path/book/index.html": "493f27e16c3df78f728354fbe3fd3b657870b29a5f4c3393c99507c192ed8918",
+      "five-aggregates/book/index.html": "902edf2422c959a1f92002e8efcff01474b86cce9ea225237a358be8c4cf7d4e",
+      "five-roots-powers/book/index.html": "c7573ab63d804b04c2ac3a16a0da45a06af0128ae56b0c55189fdb21bff98c55",
+      "four-fruits-ten-fetters/book/index.html": "8a1b42f6830a480b184a00b0b0834e0b09a7f192faf33905f4c980719f9cea2c",
+      "four-jhanas/book/index.html": "6f39331eefcebbd01c9b4b8d1900aa8f0d74d257adde16795609b6420fecb8b7",
+      "four-purities-six-recollections/book/index.html": "c387d1b14e084da64b185cfd9dd06b409900061e3f314ff227f102345eeebe8d",
+      "four-truths/book/index.html": "46a4d17ed87590b04e00464d0f8be3ce45cb28f3b5c56b2eeaf2ef9e9c43bae2",
+      "iddhipada/book/index.html": "a18966d5b3f76c403aef6048096da75eb44c348ec47263d9a736c50131751c8a",
+      "mindfulness/book/index.html": "4b0e86d6ff7e885e2c1ff9be27435aac23b7925de9651acb1dd01e74fde74a92",
+      "reader-controls.css": "b915ea4133c0c6f238952d82e054d6766919b6320e10fdea85817572667823e8",
+      "reader-layout.js": "15a4d0d04509572cfb4744568150acb5e43335c0ac58c7c9aedea952683e195c",
+      "right-effort/book/index.html": "186e004985ef5144afeda6c1e7beca22c9ebcc14307d4aea3c8404fb3a79001d",
+      "seven-factors/book/index.html": "9e53e7ab42583a8e229d3b8d5f3d20d133c954c81726b366a1464e997d55dcbf",
+      "six-senses/book/index.html": "3444cdfd0ddb62c239f60c72fd1e71b80e461fd95e9468a129aac72f15e665b9",
+      "twelve-links/book/index.html": "e98190ebe4a7097930363f5a330f3ea15a24464fc031f0b85b948d991b0f963e"
+    }
+  },
+  "limits": [
+    "Physical iPad Safari not tested",
+    "Packaged app not built or tested",
+    "Baked artwork text is preserved; zero DOM labels are not counted as moved glyph samples",
+    "Exact Pages merge and normal-CA live-byte checks are recorded in release PR"
+  ]
+}

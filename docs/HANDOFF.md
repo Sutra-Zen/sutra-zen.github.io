@@ -1,3 +1,11 @@
+# 漫畫逐格疊字與Safari／App畫面高度（2026-11-29）
+
+接續PR102 main `8ba347134d16c4a8b6c6b088ffc1a4f83084185a`。作者在iPad Safari回報八正道25下排標字仍被經文遮住，補充未來App全螢幕不含瀏覽器工具列，並追加正志標字太高。當前8ba在Chromium及Linux WebKitGTK焦點重現中均能避讓，尚不能確定實機成因，不能斷言快取。這輪補強可視viewport resize／scroll、旋轉、fullscreen、字型載入與有限兩RAF複查；仍用dvh與實際DOM界線，不為App固定預留Safari高度、不裁縮原圖／禁用pinch。下排標字能裝得下時限制在自身active panel，寬標題不硬限單格；漸層底板也列入完整標字bounds，正志12–21因此稍下移，整底框距上字幕至少6px。上下正文padding尊重safe-inset，經文仍最多三行後可內捲。
+
+改進驗收方式：完整列14本1191原生步、382漫畫步（含全亮比較頁，310步有亮格），用原Next逐步檢查，不再用layout／最長字幕代表代替下格；追加正志12–21全10步及工具列高度／全螢幕／橫直切換／21px安全區模擬。14HTML只有兩個shared query改comic-viewport-1，Seven離線ZIP由原builder同步；原資料、原圖、renderer、mask與進度格式不改。具體最終驗收見[本輪記錄](readers/comic-viewport/README.md)；exact-SHA Pages與live結果以PR交付為準。延續既有直接發佈授權；Linux WebKitGTK不是iPadSafari實機，App封裝尚未測。
+
+---
+
 # 網頁教學疊字避開上下字幕（2026-11-29）
 
 接續PR101 main `c6d496efd0817bf01092839a8df14d158e353f4f`，作者要求微調被上口白／下經文蓋住的疊字。共享helper只對真被遮的教學label加個別CSS translate，依實際文字Range／contain圖框／bars和控制避讓；原資料座標、transform、字級及圖不改，未被遮的保留原位。六處窗格同欄保序，S10「觀身不淨」有氣流烙字保留區。原3行footer、固定下角／原按鍵、直式與summary／心經／zoom保持；全14HTML共享cache改label-clearance-1，Seven離線包同步。詳[實作與434代表驗收](readers/label-clearance/README.md)。99個label實例微移、原遮擋清除且新peer/control/limited皆0，2244原檔／1191步維持。延續既有直接發布授權；game及exact-SHA Pages／live結果以本輪PR交付為準，實機Safari未測。
