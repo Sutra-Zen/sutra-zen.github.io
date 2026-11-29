@@ -1,3 +1,11 @@
+# 舌門後兩塊字牌與四禪庭園留白（2026-11-29）
+
+接續PR117 main `65a8f010b8924f2ee7ca7855f25e7a06c828e65b`。作者指出舌門洞內殘字、四禪庭園碰右上樹林。確認同一處疊有八正道／十善業道「道路與善行生活」，以及「城界與五陰觀察角」兩牌；只移前者仍會留下後者。本輪CSS個別定位：道路牌右邊x824.98／底邊y634.01固定（圖框left54.46%／top38.94%），城界牌右邊x650.03、中心y800.04（left35.58%／top102.18%），各自transform origin確保marker文字縮放時不朝舌門擴張。原字、字級、門／路原圖與其slot不變。
+
+四禪庭園及定effect x1360→1310、y185與尺寸保持。其餘城外配置、無熊圈、retired果位與14階段／舊備份規則保持。遊戲依賴query與city scene.css同步path-label-1；14HTML只改bridge query，片頭內容版本與readerRefresh保持。詳[本輪驗證](play/city-path-label/README.md)。延續直接發布授權，exact-SHA Pages／正式站驗證記於PR；WebKitGTK非實體iPadSafari，App封裝未測。
+
+---
+
 # 城外庭園、五根樹與七覺支夥伴（2026-11-29）
 
 接續PR116 main `093e9b5f28f8f5506d9d8cb81dd0922ade2a4213`。作者要求移除熊白圈，四禪庭園／五根樹移右側城外，撤果位與十結導覽，七覺支小夥伴散布城外。刪除熊兩個念effect slots，熊位置／畫像／心聲不變。庭園(1360,185)、330×190，定effect同點；五根樹(1480,545)、230×170，label／reward名稱同為五根五力樹。六夥伴原actor／thought ID不變，只移至城外草地／河岸；念仍是城內熊。

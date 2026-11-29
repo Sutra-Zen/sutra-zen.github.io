@@ -1,0 +1,94 @@
+{
+  "result": "pass",
+  "baseline": "65a8f010b8924f2ee7ca7855f25e7a06c828e65b",
+  "fixture": "Isolated synthetic completed-book histories; no native achievements inferred",
+  "chromium": {
+    "cases": 12,
+    "labelStates": 72,
+    "elementStackSamplePoints": 504,
+    "foregroundBlockers": 0,
+    "nativeSourceInspections": 104,
+    "minimumLandscapeZoom": {
+      "viewport": [
+        844,
+        390
+      ],
+      "scale": 0.521371,
+      "roadLabelGlyphs": 7,
+      "referenceWhitePixels": 449,
+      "occludedWhitePixels": 0,
+      "backgroundPaddingMayTouch": true
+    },
+    "viewports": [
+      [
+        1164,
+        634
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        844,
+        390
+      ],
+      [
+        1600,
+        1000
+      ]
+    ],
+    "stages": [
+      5,
+      11,
+      14
+    ],
+    "nativeRoadAndCaptionAndSixGatesAndGarden": true,
+    "nativePanAndZoom": true,
+    "collectionAndCityStateExact": true,
+    "javascriptErrors": [],
+    "httpErrors": []
+  },
+  "webkitGTK": {
+    "engine": "WebKitGTK2.54.3",
+    "cases": [
+      {
+        "stage": 5,
+        "viewport": [
+          1164,
+          634
+        ],
+        "targetLabelsClearOfSouthGate": true,
+        "nativeRoadCaptionAndGateInspector": true,
+        "gardenShiftAndInspector": false,
+        "collectionRawUnchanged": true
+      },
+      {
+        "stage": 14,
+        "viewport": [
+          447,
+          844
+        ],
+        "targetLabelsClearOfSouthGate": true,
+        "nativeRoadCaptionAndGateInspector": true,
+        "gardenShiftAndInspector": true,
+        "collectionRawUnchanged": true
+      }
+    ]
+  },
+  "preservation": {
+    "result": "pass",
+    "baseline": "65a8f010b8924f2ee7ca7855f25e7a06c828e65b",
+    "cacheOnlyFiles": 61,
+    "catalogOnlyChanges": "Jhana garden and concentration-effect x1360→1310",
+    "cssOnlyChanges": "Two label anchors and transform pivots; original font/content untouched",
+    "otherArtworkSlotsAndAllRaster": "exact",
+    "original14Books": "Only HTML bridge-query normalization; data/text/illustrations exact",
+    "storyEndingGrowthAndReadingStateLogic": "exact after dependency-query normalization",
+    "generatedEntryOfflineSyntaxDiff": "pass"
+  },
+  "limitations": [
+    "WebKitGTK is not physical iPad Safari; packaged app untested.",
+    "Checks target the two labels behind the south gate. Existing foreground NPC captions elsewhere are not repositioned."
+  ],
+  "releaseProof": "Exact merge SHA, managed Pages and normal-TLS live verification recorded in the PR."
+}
