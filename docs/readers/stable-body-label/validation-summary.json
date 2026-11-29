@@ -1,0 +1,96 @@
+{
+  "result": "pass",
+  "baseline": "9aaae948983e954f4998af0a69e4f76326f55d83",
+  "scope": "Mindfulness S10 pages31–38, normal landscape stable body label",
+  "version": "stable-body-label-1",
+  "chromium": {
+    "nativeStates": 56,
+    "viewports": [
+      [
+        1164,
+        634
+      ],
+      [
+        844,
+        390
+      ],
+      [
+        1024,
+        768
+      ],
+      [
+        2048,
+        1118
+      ],
+      [
+        667,
+        375
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        768,
+        1024
+      ]
+    ],
+    "failures": 0,
+    "javascriptErrors": 0,
+    "httpErrors": 0,
+    "rotationAndOriginalZoom": "pass"
+  },
+  "webkitGTK": {
+    "version": "2.54.3",
+    "nativeStates": 40,
+    "viewports": [
+      [
+        1164,
+        634
+      ],
+      [
+        844,
+        390
+      ],
+      [
+        1024,
+        768
+      ],
+      [
+        2048,
+        1118
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "failures": 0
+  },
+  "gameReview": {
+    "nativeStates": 8,
+    "completedUnchanged": true,
+    "bookmarkUpdatesNormally": true
+  },
+  "baselineGeometry": {
+    "matchedStates": 32,
+    "captionAndArtworkPreserved": true,
+    "tolerancePx": 0.1
+  },
+  "sourceGuard": {
+    "nativeSteps": 111,
+    "allBookDataAndQuotesExact": true,
+    "originalManuscriptHashes": 91,
+    "sharedOtherBooksProgressAndGoogleExact": true,
+    "sourceAnchor": [
+      54,
+      6
+    ],
+    "fontSizeCqw": 5
+  },
+  "limits": [
+    "No physical iPad Safari test",
+    "No packaged app test"
+  ],
+  "publication": "Exact-SHA Pages and live proof in PR"
+}

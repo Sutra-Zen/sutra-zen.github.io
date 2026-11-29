@@ -26,6 +26,61 @@ function scriptureText(item) {
 function focusStep(item, plan) {
   return PANEL_FOCUS.scenes[item.scene]?.by === 'page' ? current - plan.start + 1 : item.paragraphNumber;
 }
+function stabilizeBodyLabel() {
+  const item = pages[current];
+  if (item.scene !== 'S10') return;
+  const plan = BOOK.scenes.find(scene => scene.id === item.scene);
+  const original = plan.artOverlay.find(overlay => overlay.text === '觀身不淨');
+  const label = [...$('#art-overlays').children].find(node => node.textContent === original.text);
+  if (!label) return;
+  if (!matchMedia('(orientation:landscape)').matches) {
+    label.style.setProperty('--overlay-x', original.x + '%');
+    label.style.setProperty('--overlay-y', original.y + '%');
+    return;
+  }
+  if (!$('.page').classList.contains('reader-immersive')) return;
+  const caption = $('#caption'), captionBox = caption.getBoundingClientRect();
+  const frame = $('#art-frame').getBoundingClientRect();
+  if (!captionBox.width || !frame.width || !frame.height) return;
+  // Measure this scene with the real caption typography/insets, but leave the
+  // visible band at its natural one/two-line height.
+  const css = getComputedStyle(caption), measure = document.createElement('div');
+  measure.setAttribute('aria-hidden', 'true');
+  Object.assign(measure.style, {position:'fixed', left:'-100000px', top:'0',
+    visibility:'hidden', pointerEvents:'none', boxSizing:'border-box', width:captionBox.width + 'px'});
+  for (const property of ['fontFamily', 'fontSize', 'fontWeight', 'fontStyle', 'lineHeight',
+    'letterSpacing', 'wordSpacing', 'textIndent', 'textTransform', 'wordBreak', 'overflowWrap',
+    'whiteSpace', 'textWrap', 'paddingTop', 'paddingRight', 'paddingBottom', 'paddingLeft'])
+    measure.style[property] = css[property];
+  document.body.append(measure);
+  let height = 0;
+  for (const scenePage of pages.filter(page => page.scene === item.scene)) {
+    measure.replaceChildren(...scenePage.lines.map(text => {
+      const p = paragraph(text); p.style.margin = '0'; return p;
+    }));
+    height = Math.max(height, measure.getBoundingClientRect().height);
+  }
+  measure.remove();
+  const maximum = parseFloat(css.maxHeight);
+  if (Number.isFinite(maximum)) height = Math.min(height, maximum);
+  const range = document.createRange(); range.selectNodeContents(label);
+  const glyph = range.getBoundingClientRect(), box = label.getBoundingClientRect();
+  const offsetX = glyph.left - box.left, offsetY = glyph.top - box.top;
+  const top = Math.max(frame.top + frame.height * original.y / 100 + offsetY,
+    captionBox.top + height + 6);
+  let left = frame.left + frame.width * original.x / 100 + offsetX;
+  // Keep the painted airflow label readable at the stable lower position.
+  const wind = {left:frame.left + frame.width * .67, right:frame.left + frame.width * .79,
+    top:frame.top + frame.height * .18, bottom:frame.top + frame.height * .26};
+  if (left < wind.right && left + glyph.width > wind.left &&
+      top < wind.bottom && top + glyph.height > wind.top)
+    left = Math.min(left, wind.left - glyph.width - 6);
+  label.style.setProperty('--overlay-x', left - frame.left - offsetX + 'px');
+  label.style.setProperty('--overlay-y', top - frame.top - offsetY + 'px');
+  label.style.removeProperty('--reader-label-shift-x');
+  label.style.removeProperty('--reader-label-shift-y');
+  delete label.dataset.readerLabelShift;
+}
 function showPage(index) {
   const item = pages[index]; if (!item) return;
   current = index;
@@ -90,10 +145,14 @@ function layoutArtwork() {
   const summary = Boolean(pages[current].summary);
   const wide = $('#art-frame').getBoundingClientRect().width >= 900;
   $('#closing-shade').hidden = !summary || !wide; $('#summary-text').hidden = !summary || wide;
+  stabilizeBodyLabel();
 }
 const observer = new ResizeObserver(layoutArtwork);
-observer.observe($('#caption-sizer')); observer.observe($('.scripture')); observer.observe($('#art-frame'));
+observer.observe($('#caption-sizer')); observer.observe($('#caption'));
+observer.observe($('.scripture')); observer.observe($('#art-frame'));
+$('#art').addEventListener('load', layoutArtwork);
 window.addEventListener('resize', layoutArtwork); document.fonts.ready.then(layoutArtwork);
+document.fonts.addEventListener('loadingdone', layoutArtwork);
 for (const scene of BOOK.scenes) $('#page-select').add(new Option(`${scene.id.slice(1)} · ${scene.title}`, scene.id));
 $('#page-select').add(new Option('製作說明｜走入經藏的起點', 'afterword'));
 $('.controls').hidden = false; $('#hint').hidden = false;
