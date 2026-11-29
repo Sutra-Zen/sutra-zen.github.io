@@ -1077,7 +1077,7 @@ const BOOK = {
           "text": "多聞聖弟子於此六觸入處，捨離無明而生明，不生有覺、無覺、有無覺、勝覺、等覺、卑覺、我知我見覺。如是知、如是見已，先所起無明觸滅，後明觸覺起。"
         }
       ],
-      "image": "../assets/scene-16.webp",
+      "image": "../assets/scene-16-corrected.png",
       "labels": [
         [
           "無明觸",
@@ -2590,7 +2590,7 @@ const BOOK = {
     {
       "scene": 16,
       "title": "無明觸／明觸",
-      "image": "../assets/scene-16.webp",
+      "image": "../assets/scene-16-corrected.png",
       "mask": "",
       "labels": [
         [
@@ -2618,7 +2618,7 @@ const BOOK = {
     {
       "scene": 16,
       "title": "無明觸／明觸",
-      "image": "../assets/scene-16.webp",
+      "image": "../assets/scene-16-corrected.png",
       "mask": "",
       "labels": [
         [
@@ -2646,7 +2646,7 @@ const BOOK = {
     {
       "scene": 16,
       "title": "無明觸／明觸",
-      "image": "../assets/scene-16.webp",
+      "image": "../assets/scene-16-corrected.png",
       "mask": "",
       "labels": [
         [
@@ -2674,7 +2674,7 @@ const BOOK = {
     {
       "scene": 16,
       "title": "無明觸／明觸",
-      "image": "../assets/scene-16.webp",
+      "image": "../assets/scene-16-corrected.png",
       "mask": "",
       "labels": [
         [
@@ -2702,7 +2702,7 @@ const BOOK = {
     {
       "scene": 16,
       "title": "無明觸／明觸",
-      "image": "../assets/scene-16.webp",
+      "image": "../assets/scene-16-corrected.png",
       "mask": "",
       "labels": [
         [

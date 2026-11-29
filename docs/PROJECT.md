@@ -1,5 +1,9 @@
 # SutraZen project context
 
+## Twelve Links corrected kitten hand (2026-11-29)
+
+Scene16/pages65–69 use the author’s exact replacement PNG, correcting extra fingers on the right kitten. The new scene-16-corrected.png path avoids stale image caches; original scene-16.webp and its manifest entry remain. Scene/page image references and storyboard cells change together, with data query twelve-fingers-1. Guide and game share this reader. All77 steps, narration, scripture, teaching labels, controls and progress remain; upload provenance and SHA are recorded in the asset manifest. Exact validation/publication evidence belongs to the PR.
+
 ## Stable Mindfulness body label (2026-11-29)
 
 S10/pages31–38 now keep「觀身不淨」at one position for the current landscape viewport, measured against the scene’s longest actual caption. One-line narration retains its naturally shorter black band; artwork size and typography remain. The label also clears the painted airflow wording. Portrait and enlarged art retain source54%/6%; only this book’s renderer/query changes to stable-body-label-1. All111 steps, source text/artwork, shared layout and progress remain. See [focused verification](readers/stable-body-label/README.md); exact Pages/live publication proof belongs to the PR.
