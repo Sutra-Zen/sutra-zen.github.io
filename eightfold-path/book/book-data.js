@@ -675,13 +675,45 @@ const BOOK = {
               "minFontPx": 16,
               "maxFontPx": 42
             }
+          },
+          {
+            "id": "shore-verse",
+            "kind": "verse",
+            "heading": "等捨",
+            "x": 33,
+            "y": 16,
+            "width": 63,
+            "align": "left",
+            "fontSizeCqw": 2,
+            "minFontPx": 14,
+            "maxFontPx": 28,
+            "lineHeight": 1.4,
+            "backdrop": "soft",
+            "portrait": {
+              "x": 4,
+              "y": 4,
+              "width": 92,
+              "fontSizeCqw": 3.4,
+              "minFontPx": 12,
+              "maxFontPx": 18
+            },
+            "lines": [
+              "希有諸人民，能度於彼岸，",
+              "一切諸世間，徘徊遊此岸。",
+              "於此正法律，能善隨順者，",
+              "斯等能度彼，生死難度岸。"
+            ],
+            "citation": "《雜阿含經》第771經〈彼岸〉（節錄）",
+            "source": "../#sa771",
+            "fromSubtitle": 11,
+            "throughSubtitle": 11
           }
         ]
       }
     },
     {
       "id": 13,
-      "title": "總結與經典出處",
+      "title": "總結",
       "start": 108,
       "presentation": {
         "coordinateBasis": "displayed-image-percent",
@@ -2648,15 +2680,15 @@ const BOOK = {
     {
       "scene": 13,
       "subtitle": 1,
-      "title": "總結與經典出處",
+      "title": "總結",
       "timeApprox": "10:13–10:32",
       "lines": [],
       "image": null,
       "dimensions": null,
       "focusPanel": null,
-      "verse": "希有諸人民，能度於彼岸，\n一切諸世間，徘徊遊此岸。\n於此正法律，能善隨順者，\n斯等能度彼，生死難度岸。",
-      "verseLabel": "《雜阿含經》第771經〈彼岸〉（節錄）",
-      "source": "../#sa771"
+      "verse": "",
+      "verseLabel": "",
+      "source": null
     },
     {
       "scene": 14,

@@ -1,5 +1,9 @@
 # SutraZen project context
 
+## Eightfold shore verse and summary (2026-11-29)
+
+The complete SA771 gatha moves from summary109 to a real text overlay on shore page108, limited to scene12/subtitle11. Its original canonical wording/source are derived by the builder, while108's MA200 passage remains. Responsive paired stanzas sit above the kitten/raft; portrait combines the equanimity heading and citation in one card. The scripture dialog includes both original sources without stale extra links. Page109 is titled「總結」and retains its table only; all110 reading steps, bookmarks and explicit completion remain. Book data/renderer/CSS use shore-verse-1. See [implementation and focused verification](readers/shore-verse/README.md); exact release proof belongs to the PR.
+
 ## Mindfulness anger comparison captions (2026-11-29)
 
 S21/pages93–94 now divide the original paragraph at its existing semicolon: page93 describes anger arising on the left, with the right panel dimmed; page94 describes release on the right, with the left dimmed. An explicit reader-edits captionPageParts entry preserves every original character and the existing two-page count; the builder validates concatenation and count. Normal and enlarged art share the page-based focus definition. Pages92/95, all scripture/artwork and111 reading steps remain; data/focus queries use anger-pair-1. See [focused verification](readers/mindfulness-anger-pair/README.md); exact publication proof belongs to the PR.

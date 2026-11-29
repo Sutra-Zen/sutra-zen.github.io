@@ -58,10 +58,14 @@ function showPage(index) {
 }
 
 let measuredScene = null;
+function activeImageOverlays(item) {
+  return (BOOK.scenes.find(scene => scene.id === item.scene).presentation.overlays || []).filter(overlay =>
+    item.subtitle >= (overlay.fromSubtitle || 1) && item.subtitle <= (overlay.throughSubtitle || Infinity));
+}
 function renderImageOverlays(item) {
   const plan = BOOK.scenes.find(scene => scene.id === item.scene).presentation;
-  const active = (plan.overlays || []).filter(overlay =>
-    item.subtitle >= (overlay.fromSubtitle || 1) && item.subtitle <= (overlay.throughSubtitle || Infinity));
+  const active = activeImageOverlays(item);
+  page.classList.toggle('verse-overlay-scene', active.some(overlay => overlay.kind === 'verse'));
   page.classList.toggle('overlay-scene', Boolean(item.image && (active.length || (plan.reserveLandscapeBands && plan.overlays.length))));
   $('#art-overlays').replaceChildren(...active.map(overlay => {
     const element = document.createElement('div');
@@ -69,6 +73,7 @@ function renderImageOverlays(item) {
     element.dataset.overlayId = overlay.id;
     element.dataset.backdrop = overlay.backdrop || 'none';
     element.dataset.nowrap = String(Boolean(overlay.nowrap));
+    if (overlay.kind) element.dataset.kind = overlay.kind;
     const variants = [['', overlay], ['portrait-', {...overlay, ...overlay.portrait}]];
     for (const [prefix, variant] of variants) {
       for (const key of ['x', 'y', 'width']) element.style.setProperty(`--${prefix}${key}`, variant[key] + '%');
@@ -76,9 +81,18 @@ function renderImageOverlays(item) {
       element.style.setProperty(`--${prefix}font`, `clamp(${variant.minFontPx}px, ${variant.fontSizeCqw}cqw, ${variant.maxFontPx}px)`);
     }
     element.style.lineHeight = overlay.lineHeight || 1.35;
-    element.append(...overlay.lines.map(text => {
+    const paragraphs = overlay.lines.map(text => {
       const paragraph = document.createElement('p'); paragraph.textContent = text; return paragraph;
-    }));
+    });
+    if (overlay.kind === 'verse') {
+      const heading = document.createElement('div'); heading.className = 'verse-overlay-title';
+      heading.textContent = overlay.heading;
+      const lines = document.createElement('div'); lines.className = 'verse-overlay-lines';
+      lines.append(...paragraphs);
+      const citation = document.createElement('cite'); citation.className = 'verse-overlay-source';
+      citation.textContent = overlay.citation;
+      element.append(heading, lines, citation);
+    } else element.append(...paragraphs);
     return element;
   }));
   if (measuredScene !== item.scene) {
@@ -137,9 +151,17 @@ previous.onclick = () => showPage(current - 1);
 next.onclick = () => showPage(current + 1);
 select.onchange = () => showPage(sceneStarts.get(Number(select.value)));
 $('#open-verse').onclick = () => {
-  $('#dialog-verse').textContent = verse.textContent;
+  const poems = activeImageOverlays(pages[current]).filter(overlay => overlay.kind === 'verse');
+  $('#dialog-verse').textContent = [verse.textContent,
+    ...poems.map(poem => poem.citation + '\n' + poem.lines.join('\n'))].filter(Boolean).join('\n\n');
   $('#dialog-source').hidden = sourceLink.hidden;
   if (!sourceLink.hidden) $('#dialog-source').setAttribute('href', sourceLink.getAttribute('href'));
+  verseDialog.querySelectorAll('.additional-source').forEach(link => link.remove());
+  for (const poem of poems) {
+    const link = document.createElement('a'); link.className = 'additional-source';
+    link.href = poem.source; link.textContent = '查看經典出處 · ' + poem.citation;
+    $('.verse-scroll').append(link);
+  }
   verseDialog.showModal();
   $('.verse-scroll').scrollTop = 0;
 };

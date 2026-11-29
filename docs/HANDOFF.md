@@ -1,3 +1,11 @@
+# 八正道彼岸圖詩偈與純總結（2026-11-29）
+
+接續PR105 main `f4393245a9d410b916fc3e28fbfef6572fccbbb2`。作者要求把109下方詩移至108彼岸圖作DOM疊字，109標題改總結，只留對照內容。reader-edits新增summaryPresentation／closingVerseOverlay，原builder從verified-sources.sa771.displayExcerpt取得完整四行與來源，僅scene12/subtitle11可見；108原MA200／口白／原圖不動。橫式上右兩段並列，直式把等捨標題與出處合進上方寬卡；原等捨僅該頁直式隱藏以免重複。新版經文對話框同時顯MA200與SA771，後者另有原經連結，重開或離頁後不殘留。
+
+109只改title/verse/verseLabel/source，保留表格、110頁與所有書籤／完成規則；正志y14、原稿／11圖與其他書／shared／進度保持。bookCSS/JS/data三query同步shore-verse-1。Sourceguard／原builder通過；Chromium32狀態、WebKit20狀態查107→110與直橫、出處及字形避讓；合法game107→110至明確完成才新增一次，重開與回107清除附加來源皆通過。詳[驗證](readers/shore-verse/README.md)。延續直接發布授權，exact-SHA Pages／live結果記於PR；實機Safari與App未測。
+
+---
+
 # 四念處93／94文案與左右亮格（2026-11-29）
 
 接續PR104 main `0660f9c1e0e7d18ecb5d426ec264d16c4d46e982`。作者指定93只談左格怒氣因緣而生、遮右；94談右格放手安住蓮花、怒氣因緣而滅、遮左。於reader-edits增加S21-P02兩段captionPageParts，沿原分號切開；builder驗證兩段拼接等於原文、段數與自動分頁相同，所以不改受保護原稿／111頁／書籤座標。S21原生local2亮左、local3亮右；92與95全亮。正常／zoom共用原focusStep，原經、圖、其餘109頁及全部scenes保持。
