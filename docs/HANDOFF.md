@@ -1,3 +1,13 @@
+# 十四本繪本沉浸圖片與自適應黑底（2026-11-29）
+
+接續PR98 main `859db1834c702c35716aa3277821d12938656cf9`，作者先核可橫式示意圖，再明確授權全面發佈；本輪以shared reader-layout.js／reader-controls.css實作，不重建原讀本或改資料。作者追加指示側隙不足應先縮按鍵而非圖片，因此橫式圖片高度只依viewport／實際框比例決定，不扣側欄；3:2／4:3圖也盡量放大，超寬文件仍用1.8框contain。實際側隙夠時保持寬按鍵，不足時改44px精簡邊緣按鍵，可輕疊圖邊，但文字內距依真按鍵界線避讓。字幕與經文1／2／n行不再吃掉圖片高度，黑底66%透明、自然高度；長正文最多40dvh後可捲讀，整個verse-body含全部經文卡／註解皆保留。原top返回、prev／next、原生select／計數、兩閱讀連結及本頁經文保留原DOM，collection返回/末頁完成的節點事件不變；只有螢幕比例本身放不下完整圖時才contain，不裁切。直式仍documentflow，移除空白三行min-height。
+
+圖內文字若與貼邊控制相交，共用helper依可見Range／裁界只挪該控制至最近空隙，先四角再翻頁鍵且互避，圖片／字級／原標字座標不動；無碰撞時仍在原位置。安全區上下左右均計入，遊戲返回長文字換行及原生select完整44px點區另有focused驗證。
+
+心經用同一完整框＋避開字幕的內距，fit置中／窄時右起橫捲；純文字結語、八正道總結表／八偈、安那般那長表保留完整scroll；有圖summary仍有圖，超寬文件保留contain。S10 y6／S12曲邊／新補漫畫及鹿象附件等先前核可均保持。14HTML僅共享cache改immersive-reader-1，Seven30成員離線包同步shared兩檔與readerHTML／manifest；AGENTS更新現行版型規範。1191原步驟、口白／經文／原圖與所有保存／資格不改。詳[實作與窄版限制](readers/immersive/README.md)。跨14本一般圖、特殊文字與遊戲整合驗證及exact-SHA Pages／live結果以本輪PR交付為準；實機iPhone／iPad Safari未測。
+
+---
+
 # 四念處漫畫補聚焦與鹿象僧人替圖（2026-11-28）
 
 接續PR97 main `fd810c9064179fb9f46ab8dc0b4f702d4e671746`，作者核定移除87–88頁可見「承接上一幕」註記，保留原87旁白／Q13／raw relation，正常與經文對話框皆只顯經名＋原經，與86相同；S18跨幕補充標示保持。四念處25幕原圖逐一視檢，漫畫依現有字幕指涉補遮黑；同頁同時講多格或總覽維持全亮，不拆原文／改頁碼。原段不足以區分但原分頁已分開的S11與S21採local-page selector，其餘維持paragraph selector；正常／放大同一映射。詳現行layout-audit與panel-focus-data，原111page、91hash、S10 y6／既有S12藤蔓曲邊及他稱謂保持。
