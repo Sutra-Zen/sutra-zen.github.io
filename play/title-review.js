@@ -1,4 +1,4 @@
-import {resetJourney} from './journey-save.js?v=guardian-inside-1';
+import {resetJourney} from './journey-save.js?v=city-exterior-1';
 
 // Temporary author opt-in UI, not authentication or a game unlock mechanism.
 // Turn this off when the author-testing round ends; ordinary /game/ never

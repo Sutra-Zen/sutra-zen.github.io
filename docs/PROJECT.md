@@ -1,5 +1,9 @@
 # SutraZen project context
 
+## Clearer city interior and exterior scenery (2026-11-29)
+
+The bear's two mindfulness halos are removed. The Jhana garden and visible Five Roots/Five Powers tree occupy the right exterior grass, while the six awakening companions spread outside the walls; the bear stays inside. The fruition guide is retired from scene, inventory and reward feedback, retaining its stable ID for old backups and fourteen-stage NPC growth. The final completion notice no longer claims a new guide appeared. Original art, books, dialogue and ending eligibility remain. Dependency queries use city-exterior-1. See [layout and focused validation](play/city-exterior/README.md); exact release proof belongs to the PR.
+
 ## Smaller gatekeeper inside the city (2026-11-29)
 
 The same bear gatekeeper is about22% smaller and70 world pixels higher, now108×153 at(565,460). Both later mindfulness effects follow the same centre and scale. Artwork, portrait, thought, gates, other scenery and progression remain. Game dependency queries use guardian-inside-1; opening/prologue content versions and reader refresh policy retain their previous values because their content is unchanged. See [focused validation](play/guardian-inside/README.md); exact release proof belongs to the PR.

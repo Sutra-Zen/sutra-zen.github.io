@@ -1,8 +1,8 @@
-import { CITY_SPOTS } from './data.js?v=guardian-inside-1';
-import { CATALOG } from '../collection/catalog.js?v=guardian-inside-1';
-import { store } from '../collection/store.js?v=guardian-inside-1';
-import { deriveCityState, routeOrder } from '../route/selectors.js?v=guardian-inside-1';
-import {renderCityRewards,renderRewardSourcePreview} from './city-rewards.js?v=guardian-inside-1';
+import { CITY_SPOTS } from './data.js?v=city-exterior-1';
+import { CATALOG } from '../collection/catalog.js?v=city-exterior-1';
+import { store } from '../collection/store.js?v=city-exterior-1';
+import { deriveCityState, routeOrder } from '../route/selectors.js?v=city-exterior-1';
+import {renderCityRewards,renderRewardSourcePreview} from './city-rewards.js?v=city-exterior-1';
 
 // Image-relative display positions; actual artwork anchors remain separate.
 const POSITION = {

@@ -1,6 +1,6 @@
-import {CATALOG} from '../../collection/catalog.js?v=guardian-inside-1';
-import {routeOrder,rewardDefinitions} from '../../route/data.js?v=guardian-inside-1';
-import {MODULE_COPY,MODULE_SLOT_LABELS} from './text.js?v=guardian-inside-1';
+import {CATALOG} from '../../collection/catalog.js?v=city-exterior-1';
+import {routeOrder,rewardDefinitions} from '../../route/data.js?v=city-exterior-1';
+import {MODULE_COPY,MODULE_SLOT_LABELS} from './text.js?v=city-exterior-1';
 
 // Fixed world-space slots. x/y are image centres, widths/heights are world
 // pixels; only module IDs are saved, never these coordinates or translated text.
@@ -40,26 +40,26 @@ const placements={
   effort_garden:{requires:['city_body'],slots:[slot('effort-garden',1110,735,320,'effort_garden',23,{height:180})]},
   calm_insight_messengers:{requires:['city_body'],slots:[slot('calm-insight-messengers',930,510,205,'messengers',46,{height:170,actorId:'messengers'})]},
   endeavor_boat:{requires:[],slots:[slot('endeavor-boat',245,790,210,'endeavor_boat',28,{height:150})]},
-  jhana_garden:{requires:['city_body'],slots:[slot('jhana-garden',975,200,360,'jhana_garden',18,{height:205})]},
+  jhana_garden:{requires:['city_body'],slots:[slot('jhana-garden',1360,185,330,'jhana_garden',18,{height:190})]},
   faculties_links:{requires:['city_body'],slots:[
-    slot('faculties-decoration',800,440,210,'faculties_links',24,{height:145}),
+    slot('faculties-decoration',1480,545,230,'faculties_links',24,{height:170}),
     slot('faculty-faith',250,490,210,'faculty_glow',37,{effect:'faith',requires:['confidence_harbor']}),
     slot('faculty-effort',1110,735,220,'faculty_glow',37,{effect:'effort',requires:['effort_garden']}),
-    slot('faculty-mindfulness',565,460,122,'faculty_glow',47,{effect:'mindfulness',requires:['mindfulness_guard']}),
-    slot('faculty-concentration',975,200,260,'faculty_glow',37,{effect:'concentration',requires:['jhana_garden']}),
+    slot('faculty-concentration',1360,185,240,'faculty_glow',37,{effect:'concentration',requires:['jhana_garden']}),
     slot('faculty-wisdom',180,680,205,'faculty_glow',37,{effect:'wisdom',requires:['truth_dock']}),
     slot('faculty-conditions-link',1280,430,180,'faculty_glow',37,{effect:'conditions',requires:['truth_dock','conditions_wheel']}),
   ]},
   awakening_companions:{requires:['city_body'],inventoryAssetKey:'awakening_companions',slots:[
-    slot('awakening-mindfulness',565,460,122,'mindfulness_glow',48,{effect:'mindfulness',requires:['mindfulness_guard']}),
-    slot('awakening-owl',620,250,108,'companion_owl',43,{height:120,actorId:'awakening-owl'}),
-    slot('awakening-rabbit',620,655,108,'companion_rabbit',43,{height:120,actorId:'awakening-rabbit'}),
-    slot('awakening-bird',795,245,98,'companion_bird',44,{height:100,actorId:'awakening-bird'}),
-    slot('awakening-turtle',1000,400,108,'companion_turtle',43,{height:110,actorId:'awakening-turtle'}),
-    slot('awakening-lotus',1000,600,108,'companion_lotus',43,{height:110,actorId:'awakening-lotus'}),
-    slot('awakening-deer',800,630,108,'companion_deer',43,{height:120,actorId:'awakening-deer'}),
+    slot('awakening-owl',335,140,108,'companion_owl',43,{height:120,actorId:'awakening-owl'}),
+    slot('awakening-rabbit',270,300,108,'companion_rabbit',43,{height:120,actorId:'awakening-rabbit'}),
+    slot('awakening-bird',610,85,98,'companion_bird',44,{height:100,actorId:'awakening-bird'}),
+    slot('awakening-turtle',1320,640,108,'companion_turtle',43,{height:110,actorId:'awakening-turtle'}),
+    slot('awakening-lotus',1370,790,108,'companion_lotus',43,{height:110,actorId:'awakening-lotus'}),
+    slot('awakening-deer',400,650,108,'companion_deer',43,{height:120,actorId:'awakening-deer'}),
   ]},
-  fruition_guide:{requires:[],slots:[slot('fruition-guide',1360,205,265,'fruition_guide',24,{height:200})]},
+  // Keep the historic module ID for fourteen-stage growth and old backups.
+  // Its former painted guide is retired and no longer occupies the scene.
+  fruition_guide:{requires:[],retired:true,slots:[]},
 };
 
 const bookTitles=new Map(CATALOG.map(book=>[book.id,book.title]));
@@ -69,8 +69,9 @@ export const MODULES=Object.freeze(routeOrder.map((bookId,index)=>{
   return Object.freeze({id:reward.id,bookId,bookTitle:bookTitles.get(bookId),order:index+1,title:copy.title,description:copy.description,
     type:reward.type,requiredBookIds:Object.freeze([...reward.requiredBookIds]),
     requires:Object.freeze([...p.requires]),slots:Object.freeze([...p.slots]),
-    placementAnchor:Object.freeze({x:p.slots[0].x,y:p.slots[0].y}),
-    inventoryAssetKey:p.inventoryAssetKey||p.slots[0].assetKey,
+    retired:!!p.retired,
+    placementAnchor:Object.freeze({x:p.slots[0]?.x??WORLD.centre.x,y:p.slots[0]?.y??WORLD.centre.y}),
+    inventoryAssetKey:p.inventoryAssetKey||p.slots[0]?.assetKey||null,
   });
 }));
 export const MODULE_IDS=Object.freeze(MODULES.map(module=>module.id));

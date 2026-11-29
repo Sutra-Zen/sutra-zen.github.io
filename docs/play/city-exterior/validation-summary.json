@@ -1,0 +1,140 @@
+{
+  "result": "pass",
+  "baseline": "093e9b5f28f8f5506d9d8cb81dd0922ade2a4213",
+  "fixture": "Isolated valid synthetic completion histories; no native reading achievements inferred",
+  "chromium": {
+    "cases": 16,
+    "summary": {
+      "cases": 16,
+      "nativeGateClicks": 96,
+      "nativeThoughtClicks": 64,
+      "nativeModuleInspectors": 28,
+      "visualReview": "Reviewed stage13 full1600x1000 and stage14 panned390x844 tree: four-jhana scenes all clear outside wall, complete five-color tree visible near right boundary, companions spread across exterior, guardian no halo, four diagonal archways and their labels unobscured. North eye-label no longer covered by blue bird.",
+      "platformLimit": "Linux headless Chromium; no physical iPad Safari or packaged-app verification"
+    },
+    "javascriptErrors": [],
+    "httpErrors": []
+  },
+  "webkitGTK": {
+    "result": "pass",
+    "engine": "WebKitGTK2.54.3",
+    "base": "http://127.0.0.1:3037",
+    "release": "city-exterior-1",
+    "TLSVerification": true,
+    "cases": [
+      {
+        "stage": 12,
+        "viewport": [
+          1164,
+          634
+        ],
+        "gardenAndTreeInspectors": true,
+        "actors": [
+          "guardian"
+        ],
+        "noBearHalosOrRetiredGuide": "pass",
+        "collectionRawUnchanged": true
+      },
+      {
+        "stage": 14,
+        "viewport": [
+          447,
+          844
+        ],
+        "gardenAndTreeInspectors": true,
+        "actors": [
+          "guardian",
+          "awakening-owl",
+          "awakening-rabbit",
+          "awakening-bird",
+          "awakening-turtle",
+          "awakening-lotus",
+          "awakening-deer"
+        ],
+        "noBearHalosOrRetiredGuide": "pass",
+        "collectionRawUnchanged": true
+      }
+    ]
+  },
+  "compatibility": {
+    "stageCount": 15,
+    "exactBaselineNPCSnapshots": 90,
+    "moduleCount": 14,
+    "stableModuleIDs": [
+      "truth_dock",
+      "city_body",
+      "six_gates",
+      "conditions_wheel",
+      "noble_path",
+      "confidence_harbor",
+      "mindfulness_guard",
+      "effort_garden",
+      "calm_insight_messengers",
+      "endeavor_boat",
+      "jhana_garden",
+      "faculties_links",
+      "awakening_companions",
+      "fruition_guide"
+    ],
+    "backups": [
+      {
+        "type": "v1-city",
+        "restoreOK": true,
+        "fruitionIDRetained": true
+      },
+      {
+        "type": "legacy",
+        "restoreOK": true,
+        "secondRestoreOK": true,
+        "completed": 14,
+        "cityIDCount": 0,
+        "fruitionIDRetained": false,
+        "endingAvailable": true
+      },
+      {
+        "type": "v2",
+        "restoreOK": true,
+        "secondRestoreOK": true,
+        "completed": 14,
+        "cityIDCount": 14,
+        "fruitionIDRetained": true,
+        "endingAvailable": true
+      },
+      {
+        "type": "v3",
+        "restoreOK": true,
+        "secondRestoreOK": true,
+        "completed": 14,
+        "cityIDCount": 14,
+        "fruitionIDRetained": true,
+        "endingAvailable": true
+      }
+    ],
+    "noticeCount": 14,
+    "derivedRewardCheckpointCount": 13,
+    "allFinalNPCsOutside": true,
+    "finalRequiredEvent": "four-fruits-ten-fetters.exit.01",
+    "maskedMaraGate": "four-fruits-ten-fetters.ending-mara.01",
+    "finalNoticeNeutralText": "旅程已完成。你可以查看城池，或到書架自由複習繪本。",
+    "javascriptErrors": [],
+    "httpErrors": [],
+    "execution": "Chromium isolated module/API fixtures with ephemeral storage; not physical-device or full-reader journey validation."
+  },
+  "preservation": {
+    "result": "pass",
+    "baseline": "093e9b5f28f8f5506d9d8cb81dd0922ade2a4213",
+    "cacheOnlyFiles": 58,
+    "fourteenReaderChanges": "HTML bridge query only; all original content/pagination/data/artwork exact",
+    "allRasterAndArchivesUnchanged": true,
+    "artRecordsAndProvenance": "byte exact",
+    "original78EventsEligibilityEndingAndProgressLogic": "exact after dependency-query normalization",
+    "worldmapOnlySubstantiveChange": "neutral final completion text",
+    "allChangedJavaScriptSyntax": "pass",
+    "entryAndOfflineBuilderAndDiff": "pass"
+  },
+  "limitations": [
+    "Chromium and WebKitGTK do not establish physical iPad Safari or packaged-app results.",
+    "Six companions appear only after chapter13. The original gatekeeper remains inside; only its two halos were removed."
+  ],
+  "releaseProof": "Exact merge SHA, managed Pages and normal-TLS live checks recorded in the PR."
+}
