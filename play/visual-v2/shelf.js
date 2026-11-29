@@ -1,8 +1,8 @@
-import {initializeGameShell,GAME_URLS} from '../game-shell.js?v=still-pool-1';
-import {store} from '../collection/store.js?v=still-pool-1';
-import {routeStatus} from '../route/selectors.js?v=still-pool-1';
-import {canReviewGameBook} from '../route/eligibility.js?v=still-pool-1';
-import {T} from './shelf-copy.js?v=still-pool-1';
+import {initializeGameShell,GAME_URLS} from '../game-shell.js?v=north-city-1';
+import {store} from '../collection/store.js?v=north-city-1';
+import {routeStatus} from '../route/selectors.js?v=north-city-1';
+import {canReviewGameBook} from '../route/eligibility.js?v=north-city-1';
+import {T} from './shelf-copy.js?v=north-city-1';
 const moduleURL=new URL('../collection/catalog.js',import.meta.url);
 const books=document.querySelector('#collection-books'),count=document.querySelector('#collection-count'),bar=document.querySelector('#collection-progress'),empty=document.querySelector('#collection-empty'),notice=document.querySelector('#collection-notice');
 const urlFor=value=>new URL(value,moduleURL).href;
@@ -25,7 +25,7 @@ function render(){
 function read(id){
  const saved=store.get();if(!canReviewGameBook(id,saved.completed)){location.assign(GAME_URLS.map);return;}
  const b=routeStatus(saved.completed,saved.positions).books.find(b=>b.id===id);if(!b)return;
- const u=new URL(b.reader,moduleURL),at=saved.positions[id];u.searchParams.set('collection','1');u.searchParams.set('collectionReview','1');u.searchParams.set('collectionReturn','game');u.searchParams.set('collectionStory','still-pool-1');u.searchParams.set('collectionPage',String(Number.isInteger(at)&&at>=0&&at<b.totalSteps-1?at:0));location.assign(u.href);
+ const u=new URL(b.reader,moduleURL),at=saved.positions[id];u.searchParams.set('collection','1');u.searchParams.set('collectionReview','1');u.searchParams.set('collectionReturn','game');u.searchParams.set('collectionStory','north-city-1');u.searchParams.set('collectionPage',String(Number.isInteger(at)&&at>=0&&at<b.totalSteps-1?at:0));location.assign(u.href);
 }
 document.addEventListener('click',e=>{const button=e.target.closest('[data-collection-read]');if(button)read(button.dataset.collectionRead);});
 window.addEventListener('sutrazen:collection-progress',render);window.addEventListener('pageshow',render);

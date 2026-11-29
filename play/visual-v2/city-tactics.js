@@ -1,8 +1,8 @@
-import { CITY_SPOTS } from './data.js?v=still-pool-1';
-import { CATALOG } from '../collection/catalog.js?v=still-pool-1';
-import { store } from '../collection/store.js?v=still-pool-1';
-import { deriveCityState, routeOrder } from '../route/selectors.js?v=still-pool-1';
-import {renderCityRewards,renderRewardSourcePreview} from './city-rewards.js?v=still-pool-1';
+import { CITY_SPOTS } from './data.js?v=north-city-1';
+import { CATALOG } from '../collection/catalog.js?v=north-city-1';
+import { store } from '../collection/store.js?v=north-city-1';
+import { deriveCityState, routeOrder } from '../route/selectors.js?v=north-city-1';
+import {renderCityRewards,renderRewardSourcePreview} from './city-rewards.js?v=north-city-1';
 
 // Image-relative display positions; actual artwork anchors remain separate.
 const POSITION = {

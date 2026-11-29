@@ -1,5 +1,5 @@
 // Author-approved handoff narration; original JSON and provenance stay separate.
-import {DIALOGUE_EVENTS,BOOK_FLOWS,LEGACY_EVENT_IDS,ENDING_TRIGGER_ID} from './handoff.js?v=still-pool-1';
+import {DIALOGUE_EVENTS,BOOK_FLOWS,LEGACY_EVENT_IDS,ENDING_TRIGGER_ID} from './handoff.js?v=north-city-1';
 export const STORY_LOCALE='zh-Hant';
 export const STORY_FUTURE_LOCALES=Object.freeze(['zh-Hans','en','ja']);
 const portrait=name=>new URL('./assets/'+name,import.meta.url).href;

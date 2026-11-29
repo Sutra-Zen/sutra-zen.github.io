@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-30",
+  "tool": "image_gen.imagegen",
+  "transparentBackground": true,
+  "prompt": "Enhance and isolate ONLY the small low beige stone city wall outline in the TOP ROW, SECOND COLUMN of the provided RPG asset sheet. Produce ONE standalone, much higher resolution transparent sprite of that EXACT SAME stone wall outline, maintaining its existing camera angle, overall flattened roughly hexagonal footprint, original four openings/gaps (top center, bottom center, upper/middle left, upper/middle right), proportions, perspective, low height, wall thickness, block courses, and warm gray/cream stone colors. This is a fidelity/detail upgrade of the existing wall, NOT a redesign. All six perimeter directions and every gap must remain at the same proportional positions as that reference sprite so the existing separate gatehouse sprites can sit on it. Preserve the upper two diagonals receding to the short top edge, lower two diagonals leading to the short bottom edge, and the short top and bottom edge wall sections either side of their gaps. High resolution, crisp individually shaped masonry blocks with fine gentle watercolor texture and clean readable stone joints, matching the gentle children's hand-painted game style. Render large (the wall itself should occupy most of a landscape 4:3 canvas, ideally 2048px wide or higher), with transparent breathing room around its complete outline. Transparent empty space BOTH outside AND inside the wall. Retain just a restrained few small grasses/white flowers directly at the foot of the wall as in the original. No green polygon floor, no filled lawn inside, no backdrop, no gates or roofs, no towers, no tall battlements, no characters, no pool, no trees, no furniture, no signs, no lettering, no UI, no other asset-sheet items. Never replace the hexagonal original with a rectangle, circle, or octagon. Keep the exact original terrain-free isolated outline and strengthen real painted detail instead of just adding sharpening halos.",
+  "originalOutput": "/workspace/generated_images/exec-b08ffa12-ceb7-4131-88e2-f0442d55cf13.png",
+  "sourceReferences": [
+    "buildings-atlas-concept.png (top row, second cell: city_outline)"
+  ],
+  "preservation": "Generated PNG copied byte-for-byte. Original buildings atlas retained. The displayed high-resolution wall maps to the old 355×268 logical plane; source pixels are never reencoded or edited.",
+  "displayFit": {
+    "viewBox": [
+      0,
+      0,
+      355,
+      268
+    ],
+    "imageRect": {
+      "x": 1.6952789699570818,
+      "y": -0.6283987915407856,
+      "width": 351.1244635193133,
+      "height": 275.6012084592145,
+      "preserveAspectRatio": "none"
+    },
+    "nativeAlpha32Bounds": [
+      26,
+      34,
+      1424,
+      1027
+    ],
+    "legacyAlpha32Bounds": [
+      8,
+      8,
+      347,
+      260
+    ],
+    "horizontalToVerticalRatio": 0.9555231964030247
+  },
+  "scope": "Only the city-outline image source improves. The original wall slot, captions and five north/side gate geometries remain; the south gate separately moves upward at the author request. All other existing images stay intact."
+}

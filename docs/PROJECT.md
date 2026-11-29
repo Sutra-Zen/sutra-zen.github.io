@@ -1,5 +1,9 @@
 # SutraZen project context
 
+## North-side city scenery and clearer wall (2026-11-30)
+
+The bear is restored to138×195 at(650,420). The empty Jhana pool moves above the eye gate at(800,40),200×80, with its label centred on the water; the effort garden and its later glow move to the pool's former(1310,185)site. A standalone1448×1086 wall replaces the magnified355×268 atlas cell, fitted onto the same logical plane so the five side/north gates remain. The south gate moves30 world pixels inward and its road caption also moves upward. The duplicate sloping geographic connector is removed, retaining the original horizontal relation row near the inversion grove. Original books, dialogue, progression and other artwork remain. Dependency/CSS queries use north-city-1. See [focused implementation and validation](play/city-north-layout/README.md); exact merge-SHA publication proof belongs to the PR.
+
 ## Single still-water pool and wall-side keeper (2026-11-29)
 
 The city Jhana module is now「四禪靜水」with one newly painted empty pool, replacing the four kitten vignettes in the scene/reward preview and removing its concentration halo. The old atlas and original picture book remain. The bear moves to(640,420), keeping its size and clearing the body gate and mind-gate caption. The city-outline caption becomes a narrow two-line plate against the wall at right666/Y730 from stage7, retaining lower Y800 for early sloth visitors in stages2–6. Road captions and the previous exterior layout remain. Dependency/CSS queries use still-pool-1. See [implementation and verification](play/city-still-pool/README.md); exact release proof belongs to the PR.
