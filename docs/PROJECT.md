@@ -1,5 +1,9 @@
 # SutraZen project context
 
+## Consistent reader control groups (2026-11-29)
+
+The author selected the layout with source/map links at bottom left and the scripture button at bottom right. These groups now use a fixed bottom safe inset and are reserved as obstacles before other controls are placed. Return/menu and page arrows retain their upper/middle positions, with artwork-label avoidance bounded to 64px. All fourteen readers and the Seven Factors offline package use stable-control-slots-1; image dimensions, three-line scripture scrolling, original controls/content and persistence remain. See [implementation and focused verification](readers/stable-controls/README.md); exact release evidence belongs to the PR.
+
 ## Three-line scripture overlays (2026-11-29)
 
 Illustrated landscape pages cap the original scripture scroll host at three actual body-line heights, with titles, notes and multiple cards sharing the budget. Short passages keep their natural height; long passages remain fully scrollable. The shared layout measures nested card body text where needed, without changing fonts, artwork size, narration, Heart Sutra/endings, portrait flow or game state. All fourteen readers and the Seven Factors offline package use three-line-verse-1. See [implementation and focused validation](readers/three-line-scripture/README.md); exact release evidence belongs to the PR.
