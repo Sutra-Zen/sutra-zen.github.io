@@ -1,5 +1,9 @@
 # SutraZen project context
 
+## Shore verse single-column reading order (2026-11-29)
+
+Eightfold page108 now displays the SA771 poem as four horizontal lines read top to bottom, with its source below. The compact landscape card sits slightly higher/right; portrait uses the upper-left half to keep the kitten clear. Text, typography, data, artwork, page109 summary and all110 steps remain. Only this book’s CSS and its cache query change to shore-four-lines-1; renderer/data retain shore-verse-1. See [current layout and verification](readers/shore-verse/README.md); exact publication proof belongs to the PR.
+
 ## Twelve Links corrected kitten hand (2026-11-29)
 
 Scene16/pages65–69 use the author’s exact replacement PNG, correcting extra fingers on the right kitten. The new scene-16-corrected.png path avoids stale image caches; original scene-16.webp and its manifest entry remain. Scene/page image references and storyboard cells change together, with data query twelve-fingers-1. Guide and game share this reader. All77 steps, narration, scripture, teaching labels, controls and progress remain; upload provenance and SHA are recorded in the asset manifest. Exact validation/publication evidence belongs to the PR.

@@ -1,3 +1,11 @@
+# 八正道彼岸詩改四行單欄（2026-11-29）
+
+接續PR108 main `6cd8a69cb9fc571f84f227c175291886b8f6f9e9`。作者反映108頁左右兩組詩不易看出閱讀方向，改為由上到下四行、出處接在末行下方。DOM原四個p本來已按經句排序，本輪只調本書CSS：單欄、依內容收窄字框、橫式稍往上／右、直式上左半區，避免字框增高碰到小貓；文字／字級／原資料定位值不改。只有CSS query為shore-four-lines-1，data／JS保留shore-verse-1。
+
+Chromium八尺寸107→110共32狀態、WebKitGTK五尺寸20狀態，實測四行同左緣且逐行往下，全部經句／出處完整，無字幕／控制遮擋、clipped／limited或詩卡碰小貓保留區。原110步、109總結、11圖、所有原文／經文／renderer／shared／進度與Google保持，sourceguard／diff通過。另game-review橫直旋轉含320px共4狀態，四行及出處順序與完成紀錄保持；WebKit最窄實際447px，較窄尺寸由Chromium覆蓋。exact-SHA Pages／live結果記於本輪PR；WebKitGTK非實體iPad Safari，App封裝未測。延續本對話直接發布授權。
+
+---
+
 # 十二因緣右側小貓手指修圖（2026-11-29）
 
 接續PR107 main `1d267d64a923f4191a927629c4f8d3ba44246bff`。作者提供456D6021-6073-40DA-B85F-677F1FD2F783.zip，原PNG1679×937逐byte保存為twelve-links/assets/scene-16-corrected.png，SHA256 `37eac77c6d3c56c29a28da1ff53a08ab319d30bedfade602c82f7d0f2e4d54f2`。替換16幕／65–69頁「無明觸／明觸」右側手指多出部分；沒有再生成或裁改附件，原WebP及manifest舊entry保留。book-data六個image值與CSV五個image cell同步換新路徑，HTML只改data query為twelve-fingers-1；來源／替代關係追加於manifest。
