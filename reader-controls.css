@@ -448,3 +448,14 @@ body.reader-unified-controls .page.reader-immersive #art-frame [data-reader-labe
     padding:4px 2px;font-size:14px;
   }
 }
+
+
+/* Compact only the lower scripture on picture pages. Original text (including
+   paragraph breaks used by the full-text dialog) stays in the DOM. */
+.page.reader-stable-artwork .scripture #verse :is(p,h2,h3,h4,blockquote,article,section,ul,ol,li) {
+  margin-block:0;padding-block:0;
+}
+.page.reader-stable-artwork .scripture #verse { margin-block:0;padding-block:0; }
+.page.reader-stable-artwork .scripture #verse br + br,
+.page.reader-stable-artwork .scripture #verse :is(p,blockquote):empty,
+.reader-scripture-gap { display:none; }

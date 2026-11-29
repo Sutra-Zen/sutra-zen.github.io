@@ -1,0 +1,103 @@
+{
+  "result": "pass",
+  "date": "2026-11-29",
+  "baseline": "2565a51c490ee75155f5154ce77698774103c4fe",
+  "sharedQuery": "compact-scripture-1",
+  "sourceHashes": {
+    "reader-layout.js": "8e0c073bee8eda4f66651e24800b3dee17da3a6f38daecc47ce1c9ecb2234574",
+    "reader-controls.css": "e9ddec6a1ed1c15c323bdcbfc0ef5398298a2918bbf9d4a8985bf84304d8699e"
+  },
+  "sourceGuard": {
+    "protectedFilesExact": 590,
+    "originalImageFilesExact": 337,
+    "bookRendererCSSAndJSExact": 24,
+    "allOriginalBookDataAndCanonicalTextIncludingWhitespaceExact": true,
+    "nativeCounts": {
+      "four-truths": 29,
+      "five-aggregates": 54,
+      "six-senses": 115,
+      "twelve-links": 77,
+      "eightfold-path": 110,
+      "four-purities-six-recollections": 95,
+      "mindfulness": 111,
+      "right-effort": 81,
+      "anapana": 119,
+      "four-jhanas": 131,
+      "iddhipada": 82,
+      "five-roots-powers": 75,
+      "seven-factors": 37,
+      "four-fruits-ten-fetters": 75
+    },
+    "nativeSteps": 1191,
+    "progressAndGoogleExact": true,
+    "offlineBuilderExact": true,
+    "offlineBundle": "pass"
+  },
+  "chromium": {
+    "pictureCases": 59,
+    "textHeartSummaryTargets": 23,
+    "singleBreakProbes": 4,
+    "viewports": [
+      [
+        1164,
+        634
+      ],
+      [
+        844,
+        390
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "publicAndLegalGameReview": true,
+    "rawScriptureAndDialogBaselineExact": true,
+    "fontAndPictureDimensionsBaselineExact": true,
+    "fourLineShorePoemBaselineExact": true,
+    "stableWhitespaceOnlyMarkers": true,
+    "scrollEndAndThreeLineLimit": true,
+    "completionAndTogglePreserved": true,
+    "javascriptErrors": 0,
+    "httpErrors": 0
+  },
+  "webkit": {
+    "engine": "WebKitGTK2.54.3",
+    "pictureCases": 28,
+    "actualViewports": [
+      [
+        1164,
+        634
+      ],
+      [
+        447,
+        844
+      ]
+    ],
+    "rawHashesMatchChromiumBaseline": true,
+    "wordsSpacingScrollAndToggle": "pass"
+  },
+  "offline": {
+    "result": "pass",
+    "externalRequests": 0,
+    "extractedBundleWithNetworkBlocked": true,
+    "compactHeadingMarginZero": true,
+    "subtitleAndPageControls": "pass"
+  },
+  "fourJhanas124": {
+    "viewport": [
+      1164,
+      634
+    ],
+    "hiddenRedundantNewlineRuns": 18,
+    "beforeScrollHeight": 1540,
+    "afterScrollHeight": 899,
+    "scrollHostClientHeight": 82,
+    "rawTextExact": true
+  },
+  "limits": [
+    "WebKitGTK is not physical iPad Safari",
+    "Packaged app not tested"
+  ],
+  "publication": "Exact merge SHA, managed Pages run and live verification are recorded in the release PR."
+}

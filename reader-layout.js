@@ -253,6 +253,38 @@
     }
   }
 
+  function compactScriptureSpacing(illustrated) {
+    if (!verse) return;
+    const gapClass = 'reader-scripture-gap';
+    if (!illustrated) {
+      const gaps = [...verse.querySelectorAll('.' + gapClass)];
+      for (const gap of gaps) gap.replaceWith(document.createTextNode(gap.textContent));
+      if (gaps.length) verse.normalize();
+      return;
+    }
+    // Hide only redundant line breaks. Keep textContent byte-for-byte intact,
+    // including the original formatting used by scripture dialogs and copying.
+    const walker = document.createTreeWalker(verse, NodeFilter.SHOW_TEXT);
+    const nodes = [];let node;
+    while ((node = walker.nextNode()))
+      if (!node.parentElement.closest('.' + gapClass)) nodes.push(node);
+    for (const text of nodes) {
+      const value = text.data;
+      const runs = [...value.matchAll(/(\r\n?|\n)((?:[ \t\u00a0]*(?:\r\n?|\n))+)/g)];
+      if (!runs.length) continue;
+      const fragment = document.createDocumentFragment();let offset = 0;
+      for (const run of runs) {
+        const start = run.index + run[1].length;
+        fragment.append(document.createTextNode(value.slice(offset, start)));
+        const gap = document.createElement('span');gap.className = gapClass;
+        gap.setAttribute('aria-hidden', 'true');gap.textContent = run[2];
+        fragment.append(gap);offset = run.index + run[0].length;
+      }
+      fragment.append(document.createTextNode(value.slice(offset)));
+      text.replaceWith(fragment);
+    }
+  }
+
   function ratio() {
     if (art.complete && art.naturalWidth && art.naturalHeight) return art.naturalWidth / art.naturalHeight;
     const known = Number(frame.style.getPropertyValue('--art-ratio-number'));
@@ -314,6 +346,7 @@
         summaryParent.insertBefore(summary, summaryNext?.parentElement === summaryParent ? summaryNext : null);
       summaryBand.hidden = !inCaption;
     }
+    compactScriptureSpacing(illustrated);
     if (illustrated && landscape.matches && verse) {
       const body = verse.querySelector('.chinese-paraphrase,.scripture-card blockquote') || verse;
       const css = getComputedStyle(body);
