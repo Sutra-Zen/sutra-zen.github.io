@@ -366,7 +366,7 @@ body.reader-unified-controls {
   body.reader-side-controls .position .contents-label {display:block;font-size:.9rem;white-space:normal}
   body.reader-side-controls .position #position-text {font-size:clamp(.65rem,2.7dvh,.8rem);line-height:1.25}
   body.reader-side-controls .reading-links {
-    position:fixed;inset:auto auto var(--reader-links-bottom,max(8px,var(--reader-safe-bottom,0px))) var(--reader-control-left,6px);
+    position:fixed;inset:auto auto max(8px,var(--reader-safe-bottom,0px)) var(--reader-control-left,6px);
     display:flex;flex-direction:column;gap:6px;align-items:stretch;
     width:var(--reader-control-width,48px);margin:0;padding:0;
     pointer-events:none;z-index:30;
@@ -376,7 +376,7 @@ body.reader-unified-controls {
     min-height:44px;padding:6px 3px;font-size:clamp(.78rem,2.8dvh,.94rem);pointer-events:auto;
   }
   body.reader-side-controls #open-verse {
-    position:fixed;inset:auto var(--reader-control-right,6px) var(--reader-verse-bottom,max(8px,var(--reader-safe-bottom,0px))) auto;
+    position:fixed;inset:auto var(--reader-control-right,6px) max(8px,var(--reader-safe-bottom,0px)) auto;
     display:block;width:var(--reader-control-width,48px);height:auto;min-height:max(60px,7dvh);
     margin:0;padding:7px 3px;font-size:clamp(.82rem,2.9dvh,1rem);z-index:30;
   }

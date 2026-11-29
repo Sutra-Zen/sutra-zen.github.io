@@ -1,3 +1,9 @@
+# 繪本控制配置固定下角（2026-11-29）
+
+接續PR100 main `d655581e465a4ceac466c5895113aa67a39da9ea`，作者提供六處兩種UI並選第一張：閱讀原經／回修道地圖在左下，本頁經文在右下。共享CSS直接固定這兩組bottom8／safearea，JS先將其列障礙，不再隨圖中文字重排；返回／目錄及翻頁仍在上方／中央，只許64px內局部避字，不能跨區。圖片／3行經文／原控制與內容保存均保持。14HTML僅query改stable-control-slots-1，Seven離線包同步；2244原檔／1191步保護維持。詳[實作與驗證](readers/stable-controls/README.md)。延續既有直接發布授權；focused及exact-SHA Pages／live結果以本輪PR交付為準，實機Safari未測。
+
+---
+
 # 圖頁經文區最多三行（2026-11-29）
 
 接續PR99 main `fc7846cc20133bf12d01a92ef411620b921ad4dd`，作者回報六處94等長經文浮層遮太多圖，要求最多三行、超出向下滑。共用layout量實際正文line-height×3（巢狀卡片量中文譯意／blockquote），CSS限制原verse-body，經名／卡片／註記共用上限且全文內捲；短文維持自然1／2行。圖片高度、上字幕及原避字／按鍵不變，Heart／全文結語／直式flow保持。14HTML只有共享query改three-line-verse-1，Seven離線包同步；原內容／圖／1191步及保存資格保持。詳[實作與驗收](readers/three-line-scripture/README.md)，具體focused與exact-SHA Pages／正式站結果以本輪PR交付為準。延續現有直接發佈授權；實機Safari未測。

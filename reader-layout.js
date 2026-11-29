@@ -92,8 +92,8 @@
     const safeBottom = parseFloat(bodyStyle.getPropertyValue('--reader-safe-bottom')) || 0;
     const placed = [];
     const slots = [
-      [top, '--reader-return-top', 'top'], [position, '--reader-position-top', 'top'],
       [links, '--reader-links-bottom', 'bottom'], [openVerse, '--reader-verse-bottom', 'bottom'],
+      [top, '--reader-return-top', 'top'], [position, '--reader-position-top', 'top'],
       [previous, '--reader-previous-top', 'middle'], [next, '--reader-next-top', 'middle']
     ];
     for (const [element, name, edge] of slots) {
@@ -102,9 +102,12 @@
       const preferred = edge === 'top' ? Math.max(8, safeTop) + half :
         edge === 'bottom' ? innerHeight - Math.max(8, safeBottom) - half : innerHeight / 2;
       let center = preferred;
-      if (landscape.matches && labels.length) {
+      // Bottom actions stay at the bottom on every page. Other controls may
+      // make a small local adjustment, never travel to another part of a rail.
+      if (edge !== 'bottom' && landscape.matches && labels.length) {
         const obstacles = [...labels, ...placed].filter(rect => rect.right + 6 > box.left && rect.left - 6 < box.right);
-        const fits = value => value - half >= safeTop + 4 && value + half <= innerHeight - safeBottom - 4 &&
+        const fits = value => Math.abs(value - preferred) <= 64 &&
+          value - half >= safeTop + 4 && value + half <= innerHeight - safeBottom - 4 &&
           obstacles.every(rect => value + half + 6 <= rect.top || value - half - 6 >= rect.bottom);
         const candidates = [preferred, ...obstacles.flatMap(rect => [rect.top - half - 8, rect.bottom + half + 8])];
         center = candidates.filter(fits).sort((a, b) => Math.abs(a - preferred) - Math.abs(b - preferred))[0] ?? preferred;
