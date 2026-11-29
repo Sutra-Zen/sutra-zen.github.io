@@ -1,6 +1,6 @@
-import {CATALOG} from '../../collection/catalog.js?v=north-city-1';
-import {routeOrder,rewardDefinitions} from '../../route/data.js?v=north-city-1';
-import {MODULE_COPY,MODULE_SLOT_LABELS} from './text.js?v=north-city-1';
+import {CATALOG} from '../../collection/catalog.js?v=guardian-left-1';
+import {routeOrder,rewardDefinitions} from '../../route/data.js?v=guardian-left-1';
+import {MODULE_COPY,MODULE_SLOT_LABELS} from './text.js?v=guardian-left-1';
 
 // Fixed world-space slots. x/y are image centres, widths/heights are world
 // pixels; only module IDs are saved, never these coordinates or translated text.
@@ -36,7 +36,7 @@ const placements={
   conditions_wheel:{requires:['city_body'],slots:[slot('conditions-wheel',1280,430,220,'conditions_wheel',21,{height:250})]},
   noble_path:{requires:['city_body'],slots:[slot('noble-path',800,660,560,'noble_path',12,{height:235})]},
   confidence_harbor:{requires:[],slots:[slot('confidence-harbor',250,490,290,'confidence_harbor',19,{height:210})]},
-  mindfulness_guard:{requires:['city_body','six_gates'],slots:[slot('mindfulness-guardian',650,420,138,'mindfulness_guard',46,{height:195,actorId:'guardian'})]},
+  mindfulness_guard:{requires:['city_body','six_gates'],slots:[slot('mindfulness-guardian',620,420,138,'mindfulness_guard',46,{height:195,actorId:'guardian'})]},
   effort_garden:{requires:['city_body'],slots:[slot('effort-garden',1310,185,320,'effort_garden',23,{height:180})]},
   calm_insight_messengers:{requires:['city_body'],slots:[slot('calm-insight-messengers',930,510,205,'messengers',46,{height:170,actorId:'messengers'})]},
   endeavor_boat:{requires:[],slots:[slot('endeavor-boat',245,790,210,'endeavor_boat',28,{height:150})]},

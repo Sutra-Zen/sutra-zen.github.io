@@ -1,5 +1,9 @@
 # SutraZen project context
 
+## Gatekeeper shifts left (2026-11-30)
+
+The bear moves30 world pixels left to(620,420), retaining138×195. Its painted outline clears the body gate and both mind/body gate labels; transparent button frames may overlap. Only this placement and dependency queries change (guardian-left-1). Artwork, other city placements, stages, thought text and reading state remain. See [focused verification](play/guardian-left/README.md); exact release proof belongs to the PR.
+
 ## North-side city scenery and clearer wall (2026-11-30)
 
 The bear is restored to138×195 at(650,420). The empty Jhana pool moves above the eye gate at(800,40),200×80, with its label centred on the water; the effort garden and its later glow move to the pool's former(1310,185)site. A standalone1448×1086 wall replaces the magnified355×268 atlas cell, fitted onto the same logical plane so the five side/north gates remain. The south gate moves30 world pixels inward and its road caption also moves upward. The duplicate sloping geographic connector is removed, retaining the original horizontal relation row near the inversion grove. Original books, dialogue, progression and other artwork remain. Dependency/CSS queries use north-city-1. See [focused implementation and validation](play/city-north-layout/README.md); exact merge-SHA publication proof belongs to the PR.

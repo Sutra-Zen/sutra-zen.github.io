@@ -1,4 +1,4 @@
-import {PROLOGUE_EVENTS} from '../story/handoff.js?v=north-city-1';
+import {PROLOGUE_EVENTS} from '../story/handoff.js?v=guardian-left-1';
 // Author-supplied opening narration. This is not presented as a scripture quote.
 export const PROLOGUE_VERSION='diagonal-gates-1';
 export const PROLOGUE_LOCALE='zh-Hant';
