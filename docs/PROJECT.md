@@ -1,5 +1,9 @@
 # SutraZen project context
 
+## Stable Mindfulness body label (2026-11-29)
+
+S10/pages31–38 now keep「觀身不淨」at one position for the current landscape viewport, measured against the scene’s longest actual caption. One-line narration retains its naturally shorter black band; artwork size and typography remain. The label also clears the painted airflow wording. Portrait and enlarged art retain source54%/6%; only this book’s renderer/query changes to stable-body-label-1. All111 steps, source text/artwork, shared layout and progress remain. See [focused verification](readers/stable-body-label/README.md); exact Pages/live publication proof belongs to the PR.
+
 ## Eightfold shore verse and summary (2026-11-29)
 
 The complete SA771 gatha moves from summary109 to a real text overlay on shore page108, limited to scene12/subtitle11. Its original canonical wording/source are derived by the builder, while108's MA200 passage remains. Responsive paired stanzas sit above the kitten/raft; portrait combines the equanimity heading and citation in one card. The scripture dialog includes both original sources without stale extra links. Page109 is titled「總結」and retains its table only; all110 reading steps, bookmarks and explicit completion remain. Book data/renderer/CSS use shore-verse-1. See [implementation and focused verification](readers/shore-verse/README.md); exact release proof belongs to the PR.

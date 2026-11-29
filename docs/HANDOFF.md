@@ -1,3 +1,11 @@
+# 四念處「觀身不淨」同場景固定位置（2026-11-29）
+
+接續PR106 main `9aaae948983e954f4998af0a69e4f76326f55d83`。作者要求S10在一／兩行字幕間翻頁時，標字都維持兩行字幕時較低的位置。本書renderer以當前實際caption字型／寬度／padding量測31–38頁最長口白，只固定正常橫式標字，不增加可見黑底空白或縮圖；同時依實際字形避開圖內「氣流（風）」。直式與放大圖仍用原54%／6%，字級5cqw保持。只有book.js及其HTML query改stable-body-label-1，共用helper／資料／原圖／111頁及所有進度規則不改。
+
+Chromium逐頁56狀態、WebKitGTK40狀態、合法game-review8狀態通過；另32筆與基準比對，圖片及字幕幾何保持。橫直切換／原放大圖／風字避讓／完成紀錄保持，sourceguard、原builder --check、91檔原稿hash及語法／diff通過。詳[驗證](readers/stable-body-label/README.md)。延續既有直接發布授權，exact-SHA managed Pages／正式站結果記於PR；WebKitGTK不是實體iPad Safari，App封裝未測。
+
+---
+
 # 八正道彼岸圖詩偈與純總結（2026-11-29）
 
 接續PR105 main `f4393245a9d410b916fc3e28fbfef6572fccbbb2`。作者要求把109下方詩移至108彼岸圖作DOM疊字，109標題改總結，只留對照內容。reader-edits新增summaryPresentation／closingVerseOverlay，原builder從verified-sources.sa771.displayExcerpt取得完整四行與來源，僅scene12/subtitle11可見；108原MA200／口白／原圖不動。橫式上右兩段並列，直式把等捨標題與出處合進上方寬卡；原等捨僅該頁直式隱藏以免重複。新版經文對話框同時顯MA200與SA771，後者另有原經連結，重開或離頁後不殘留。
