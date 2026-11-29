@@ -1,3 +1,11 @@
+# 十二因緣右側小貓手指修圖（2026-11-29）
+
+接續PR107 main `1d267d64a923f4191a927629c4f8d3ba44246bff`。作者提供456D6021-6073-40DA-B85F-677F1FD2F783.zip，原PNG1679×937逐byte保存為twelve-links/assets/scene-16-corrected.png，SHA256 `37eac77c6d3c56c29a28da1ff53a08ab319d30bedfade602c82f7d0f2e4d54f2`。替換16幕／65–69頁「無明觸／明觸」右側手指多出部分；沒有再生成或裁改附件，原WebP及manifest舊entry保留。book-data六個image值與CSV五個image cell同步換新路徑，HTML只改data query為twelve-fingers-1；來源／替代關係追加於manifest。
+
+專頁與遊戲共用該reader，沒有其他16幕衍生圖須改；HTML首圖fallback屬scene01，維持原件。本書77步、所有旁白／經文／labels、renderer／共用版面及進度保持。Chromium逐頁public／game-review兩尺寸直橫共20狀態與前後幕切換通過，全部載入附件PNG；game完成紀錄保持。sourceguard確認77步僅六個image值、CSV僅五個image cell改變，20筆舊manifest與原檔hash保持。exact-SHA Pages／正式站結果記於本輪PR。延續既有直接發布授權；本輪圖片替換未作實體iPad Safari或App測試。
+
+---
+
 # 四念處「觀身不淨」同場景固定位置（2026-11-29）
 
 接續PR106 main `9aaae948983e954f4998af0a69e4f76326f55d83`。作者要求S10在一／兩行字幕間翻頁時，標字都維持兩行字幕時較低的位置。本書renderer以當前實際caption字型／寬度／padding量測31–38頁最長口白，只固定正常橫式標字，不增加可見黑底空白或縮圖；同時依實際字形避開圖內「氣流（風）」。直式與放大圖仍用原54%／6%，字級5cqw保持。只有book.js及其HTML query改stable-body-label-1，共用helper／資料／原圖／111頁及所有進度規則不改。
