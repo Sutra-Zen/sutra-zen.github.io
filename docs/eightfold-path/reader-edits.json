@@ -3,6 +3,38 @@
   "narrationReplacements": {
     "牠": "他"
   },
+  "summaryPresentation": {
+    "scene": 13,
+    "title": "總結",
+    "hideVerse": true
+  },
+  "closingVerseOverlay": {
+    "scene": 12,
+    "subtitle": 11,
+    "sourceId": "sa771",
+    "presentation": {
+      "id": "shore-verse",
+      "kind": "verse",
+      "heading": "等捨",
+      "x": 33,
+      "y": 16,
+      "width": 63,
+      "align": "left",
+      "fontSizeCqw": 2,
+      "minFontPx": 14,
+      "maxFontPx": 28,
+      "lineHeight": 1.4,
+      "backdrop": "soft",
+      "portrait": {
+        "x": 4,
+        "y": 4,
+        "width": 92,
+        "fontSizeCqw": 3.4,
+        "minFontPx": 12,
+        "maxFontPx": 18
+      }
+    }
+  },
   "summaryPageMerge": {
     "scene": 13,
     "subtitles": [

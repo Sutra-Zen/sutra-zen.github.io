@@ -1,0 +1,170 @@
+{
+  "result": "pass",
+  "baseline": "f4393245a9d410b916fc3e28fbfef6572fccbbb2",
+  "version": "shore-verse-1",
+  "sourceGuard": {
+    "result": "pass",
+    "baseline": "f4393245a9d410b916fc3e28fbfef6572fccbbb2",
+    "nativePages": 110,
+    "unchangedPages": "1–107 and110",
+    "summaryTitle": "總結",
+    "summaryPoemRemoved": true,
+    "page108OriginalNarrationMA200AndImageExact": true,
+    "SA771AllFourLinesAndSourceRetainedInBOOK": true,
+    "summaryTableExact": true,
+    "sceneStarts": [
+      97,
+      108,
+      109
+    ],
+    "originalArtworkHashes": 11,
+    "previousIntentionSceneExact": true,
+    "sharedProgressAndGoogleExact": true,
+    "hashes": {
+      "eightfold-path/book/book-data.js": "f4f89531646ff5603609e61d1a510fb30d450aea2dfe621a906e8fd0a3196aca",
+      "eightfold-path/book/book.js": "f64ce7a1fddc64a519c5799fde248f12ea5789ba602e5ed1dbcea484509923a6",
+      "eightfold-path/book/book.css": "51630c684f2d049c6b019007000994f3bc2befbe472c29d0f526e581e97459bc",
+      "eightfold-path/book/index.html": "38655cf1ff346b435bc6d9777fa05900b19fafa98a7890fe3f819710341b80e5"
+    }
+  },
+  "chromium": {
+    "states": 32,
+    "failures": [],
+    "sizes": [
+      [
+        360,
+        800
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        667,
+        375
+      ],
+      [
+        768,
+        1024
+      ],
+      [
+        844,
+        390
+      ],
+      [
+        1024,
+        768
+      ],
+      [
+        1164,
+        634
+      ],
+      [
+        2048,
+        1118
+      ]
+    ],
+    "sourceHashesBefore": {
+      "eightfold-path/book/book.js": "f64ce7a1fddc64a519c5799fde248f12ea5789ba602e5ed1dbcea484509923a6",
+      "eightfold-path/book/book.css": "51630c684f2d049c6b019007000994f3bc2befbe472c29d0f526e581e97459bc",
+      "eightfold-path/book/book-data.js": "f4f89531646ff5603609e61d1a510fb30d450aea2dfe621a906e8fd0a3196aca"
+    },
+    "sourceHashesAfter": {
+      "eightfold-path/book/book.js": "f64ce7a1fddc64a519c5799fde248f12ea5789ba602e5ed1dbcea484509923a6",
+      "eightfold-path/book/book.css": "51630c684f2d049c6b019007000994f3bc2befbe472c29d0f526e581e97459bc",
+      "eightfold-path/book/book-data.js": "f4f89531646ff5603609e61d1a510fb30d450aea2dfe621a906e8fd0a3196aca"
+    },
+    "javascriptErrors": [],
+    "httpErrors": []
+  },
+  "webkit": {
+    "engine": "Linux WebKitGTK2.54.3, not physical iPad Safari",
+    "states": 20,
+    "failures": [],
+    "sizes": [
+      [
+        390,
+        844
+      ],
+      [
+        667,
+        375
+      ],
+      [
+        768,
+        1024
+      ],
+      [
+        844,
+        390
+      ],
+      [
+        1164,
+        634
+      ]
+    ],
+    "sourceHashesBefore": {
+      "eightfold-path/book/book.js": "f64ce7a1fddc64a519c5799fde248f12ea5789ba602e5ed1dbcea484509923a6",
+      "eightfold-path/book/book.css": "51630c684f2d049c6b019007000994f3bc2befbe472c29d0f526e581e97459bc",
+      "eightfold-path/book/book-data.js": "f4f89531646ff5603609e61d1a510fb30d450aea2dfe621a906e8fd0a3196aca"
+    },
+    "sourceHashesAfter": {
+      "eightfold-path/book/book.js": "f64ce7a1fddc64a519c5799fde248f12ea5789ba602e5ed1dbcea484509923a6",
+      "eightfold-path/book/book.css": "51630c684f2d049c6b019007000994f3bc2befbe472c29d0f526e581e97459bc",
+      "eightfold-path/book/book-data.js": "f4f89531646ff5603609e61d1a510fb30d450aea2dfe621a906e8fd0a3196aca"
+    }
+  },
+  "game": {
+    "states": [
+      {
+        "page": 107,
+        "completed": [
+          "four-truths",
+          "five-aggregates",
+          "six-senses",
+          "twelve-links"
+        ],
+        "bookmark": 106
+      },
+      {
+        "page": 108,
+        "completed": [
+          "four-truths",
+          "five-aggregates",
+          "six-senses",
+          "twelve-links"
+        ],
+        "bookmark": 107
+      },
+      {
+        "page": 109,
+        "completed": [
+          "four-truths",
+          "five-aggregates",
+          "six-senses",
+          "twelve-links"
+        ],
+        "bookmark": 108
+      },
+      {
+        "page": 110,
+        "completed": [
+          "four-truths",
+          "five-aggregates",
+          "six-senses",
+          "twelve-links"
+        ],
+        "bookmark": 109
+      }
+    ],
+    "javascriptErrors": [],
+    "httpErrors": [],
+    "explicitFinishOnce": true,
+    "result": "pass"
+  },
+  "scope": "Native107→108→109→110, full four gatha lines/citation and unchangedMA200; glyph/background-control/caption/footer and kitten bounds; summary table/title/no-verse; landscape dialog has both citations. Portrait follows existing hidden scripture-dialog-button policy.",
+  "limits": [
+    "Physical iPad Safari and packaged app untested",
+    "Original artwork unchanged; added gatha is editable DOM text"
+  ]
+}

@@ -96,6 +96,24 @@ if merge:
     pages[matching[0]:matching[-1] + 1] = [merged]
 assert next(p for p in pages if p['scene'] == 8 and p['subtitle'] == 9)['lines'] == [
     '只有行囊是輕盈且乾淨的，我們才能在前往彼岸的風浪中，保持平衡，不會沉沒。']
+summary_presentation = reader_edits.get('summaryPresentation')
+if summary_presentation:
+    matching = [page for page in pages if page['scene'] == summary_presentation['scene']]
+    assert len(matching) == 1
+    next(scene for scene in scenes if scene['id'] == summary_presentation['scene'])['title'] = summary_presentation['title']
+    matching[0]['title'] = summary_presentation['title']
+    if summary_presentation['hideVerse']:
+        matching[0].update(verse='', verseLabel='', source=None)
+closing_verse = reader_edits.get('closingVerseOverlay')
+if closing_verse:
+    assert sum(page['scene'] == closing_verse['scene'] and page['subtitle'] == closing_verse['subtitle']
+               for page in pages) == 1
+    source = sources[closing_verse['sourceId']]
+    overlay = dict(closing_verse['presentation'], lines=source['displayExcerpt'].splitlines(),
+                   citation=source['title'] + '（節錄）', source='../#' + closing_verse['sourceId'],
+                   fromSubtitle=closing_verse['subtitle'], throughSubtitle=closing_verse['subtitle'])
+    scene = next(scene for scene in scenes if scene['id'] == closing_verse['scene'])
+    scene['presentation'] = dict(scene['presentation'], overlays=[*scene['presentation']['overlays'], overlay])
 # Editorial afterword is separate from the original 13 scenes and 110 subtitles.
 afterword = story.get('afterword')
 if afterword:
