@@ -293,12 +293,14 @@ body.reader-unified-controls {
   body.reader-unified-controls .page.reader-immersive .scene .scripture {
     position:absolute;top:auto;bottom:0;
     left:var(--reader-picture-inset,60px);right:var(--reader-picture-inset,60px);
-    display:block;width:auto;height:auto;min-height:0;max-height:40dvh;
+    display:block;width:auto;height:auto;min-height:0;
+    max-height:min(40dvh,calc(var(--reader-verse-three-lines,4.725rem) + 16px));
     margin:0;padding:8px var(--reader-verse-right,14px) 8px var(--reader-verse-left,14px);border:0;
     background:rgb(0 0 0 / 66%);color:#fffdf8;overflow:hidden;z-index:4;
   }
   body.reader-unified-controls .page.reader-immersive .scene .verse-body {
-    display:block;width:100%;height:auto;min-height:0;max-height:calc(40dvh - 16px);
+    display:block;width:100%;height:auto;min-height:0;
+    max-height:min(calc(40dvh - 16px),var(--reader-verse-three-lines,4.725rem));
     overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;
   }
   body.reader-unified-controls .page.reader-immersive .scripture > #source-link {display:none}

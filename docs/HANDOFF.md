@@ -1,3 +1,9 @@
+# 圖頁經文區最多三行（2026-11-29）
+
+接續PR99 main `fc7846cc20133bf12d01a92ef411620b921ad4dd`，作者回報六處94等長經文浮層遮太多圖，要求最多三行、超出向下滑。共用layout量實際正文line-height×3（巢狀卡片量中文譯意／blockquote），CSS限制原verse-body，經名／卡片／註記共用上限且全文內捲；短文維持自然1／2行。圖片高度、上字幕及原避字／按鍵不變，Heart／全文結語／直式flow保持。14HTML只有共享query改three-line-verse-1，Seven離線包同步；原內容／圖／1191步及保存資格保持。詳[實作與驗收](readers/three-line-scripture/README.md)，具體focused與exact-SHA Pages／正式站結果以本輪PR交付為準。延續現有直接發佈授權；實機Safari未測。
+
+---
+
 # 十四本繪本沉浸圖片與自適應黑底（2026-11-29）
 
 接續PR98 main `859db1834c702c35716aa3277821d12938656cf9`，作者先核可橫式示意圖，再明確授權全面發佈；本輪以shared reader-layout.js／reader-controls.css實作，不重建原讀本或改資料。作者追加指示側隙不足應先縮按鍵而非圖片，因此橫式圖片高度只依viewport／實際框比例決定，不扣側欄；3:2／4:3圖也盡量放大，超寬文件仍用1.8框contain。實際側隙夠時保持寬按鍵，不足時改44px精簡邊緣按鍵，可輕疊圖邊，但文字內距依真按鍵界線避讓。字幕與經文1／2／n行不再吃掉圖片高度，黑底66%透明、自然高度；長正文最多40dvh後可捲讀，整個verse-body含全部經文卡／註解皆保留。原top返回、prev／next、原生select／計數、兩閱讀連結及本頁經文保留原DOM，collection返回/末頁完成的節點事件不變；只有螢幕比例本身放不下完整圖時才contain，不裁切。直式仍documentflow，移除空白三行min-height。
