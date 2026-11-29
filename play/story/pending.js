@@ -1,12 +1,12 @@
-import {STORY_SCENES,canonicalStoryId} from './data.js?v=journey-complete-1';
+import {STORY_SCENES,canonicalStoryId} from './data.js?v=completion-notice-1';
 // A presentation checkpoint only, never reading or completion rights.
 export const STORY_PENDING_KEY='sutrazen.play.story-pending.v1';
 export const STORY_PENDING_SESSION_KEY='sutrazen.play.story-pending.session.v1';
 export function validatePendingStory(value){
  if(value===null)return null;
  const sceneId=canonicalStoryId(value?.sceneId),scene=STORY_SCENES[sceneId];
- if(![1,2].includes(value?.version)||!scene||!['entry','outro','ending'].includes(scene.phase))throw Error('checkpoint');
- const context=scene.phase==='entry'?'chapter-entry':scene.phase==='outro'?'chapter-outro':'ending';
+ if(![1,2].includes(value?.version)||!scene||!['entry','outro','ending','reward'].includes(scene.phase))throw Error('checkpoint');
+ const context=scene.phase==='entry'?'chapter-entry':scene.phase==='outro'?'chapter-outro':scene.phase==='reward'?'completion-reward':'ending';
  const paragraphIndex=value.version===1?0:(value.paragraphIndex??0);
  const limit=scene.phase==='ending'&&scene.text?scene.text.split(/\n\s*\n/).length:0;
  if(!Number.isInteger(paragraphIndex)||paragraphIndex<0||paragraphIndex>limit)throw Error('paragraph');

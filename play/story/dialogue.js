@@ -1,7 +1,7 @@
-import {STORY_ACTORS,STORY_SCENES,STORY_UI as T,canonicalStoryId} from './data.js?v=journey-complete-1';
-import {storyStore} from './store.js?v=journey-complete-1';
-import {pendingStory} from './pending.js?v=journey-complete-1';
-import {renderSprite} from '../city/modules/scene.js?v=journey-complete-1';
+import {STORY_ACTORS,STORY_SCENES,STORY_UI as T,canonicalStoryId} from './data.js?v=completion-notice-1';
+import {storyStore} from './store.js?v=completion-notice-1';
+import {pendingStory} from './pending.js?v=completion-notice-1';
+import {renderSprite} from '../city/modules/scene.js?v=completion-notice-1';
 
 export function initializeStoryDialogue({host,onAction,onClose,onDismiss,onScene,getCompletionFeedback}={}){
  if(!host)throw Error('Missing story dialogue host.');
@@ -13,28 +13,38 @@ export function initializeStoryDialogue({host,onAction,onClose,onDismiss,onScene
  function lock(){if(locked.length)return;locked=[...document.querySelectorAll('.wm-viewport,.game-dock')].map(n=>({n,inert:n.inert}));for(const {n} of locked)n.inert=true;}
  function unlock(){for(const {n,inert} of locked)n.inert=inert;locked=[];}
  function close({restoreFocus=true}={}){panel.hidden=true;current=null;currentId=null;context=null;host.classList.remove('has-story-dialogue');unlock();onScene?.(null);if(restoreFocus){if(previousFocus?.isConnected&&!previousFocus.inert)previousFocus.focus({preventScroll:true});else onClose?.();}}
- function acknowledge(){if(!replay&&currentId)storyStore.markSeen(currentId);}
+ function acknowledge(){if(!replay&&currentId&&current.phase!=='reward')storyStore.markSeen(currentId);}
  function dismiss(){if(!current||!current.allowMapReturn||current.nextSceneId)return;const scene=current,reviewing=replay,flow=context;acknowledge();if(!replay)pendingStory.clear();close();onDismiss?.(scene,{replay:reviewing,context:flow});}
  function show(id,{replay:reviewing=false,focus=true,context:flow=null}={}){
   id=canonicalStoryId(id);const scene=STORY_SCENES[id];if(!scene)return false;
   if(scene.silent){if(!reviewing)storyStore.markSeen(id);if(scene.nextSceneId)return show(scene.nextSceneId,{replay:reviewing,focus,context:flow});if(!reviewing)pendingStory.clear();onAction?.(scene,{replay:reviewing,context:flow});return true;}
-  const actor=STORY_ACTORS[scene.actorId];if(!actor)return false;
+  const reward=scene.phase==='reward',actor=STORY_ACTORS[scene.actorId];if(!reward&&!actor)return false;
   if(panel.hidden)previousFocus=document.activeElement;
-  current=scene;currentId=id;replay=reviewing;context=flow||scene.group;panel.dataset.scene=id;panel.dataset.actor=scene.actorId;panel.dataset.context=context;panel.dataset.doubtState=scene.doubtState||'';portrait.dataset.storyActor=scene.actorId;
-  panel.querySelector('h2').textContent=actor.name;line.textContent=scene.text;
-  const terminal=!scene.nextSceneId;
-  secondary.hidden=!terminal||scene.allowMapReturn===false||reviewing;
-  primary.textContent=scene.nextSceneId?(scene.button||T.next):reviewing?T.returnToMap:scene.nextLabel||T.readNext;
-  const feedback=!reviewing&&terminal&&scene.phase==='outro'&&scene.action!=='start-ending'?getCompletionFeedback?.(scene,{context}):null;
-  completion.hidden=!feedback;panel.classList.toggle('has-inline-completion',Boolean(feedback));panel.querySelector('#story-completion-title').textContent=feedback?.title||'';panel.querySelector('#story-completion-content').innerHTML=feedback?.html||'';
-  image.hidden=!actor.portrait;sprite.hidden=!actor.spriteKey;sprite.innerHTML=actor.spriteKey?renderSprite(actor.spriteKey):'';if(actor.portrait)image.src=actor.portrait;
+  current=scene;currentId=id;replay=reviewing;context=flow||scene.group;panel.dataset.scene=id;panel.dataset.actor=reward?'':scene.actorId;panel.dataset.context=context;panel.dataset.doubtState=scene.doubtState||'';portrait.dataset.storyActor=reward?'':scene.actorId;
+  panel.classList.toggle('story-dialogue--reward',reward);panel.toggleAttribute('data-completion-notice',reward);primary.toggleAttribute('data-completion-notice-map',reward);panel.setAttribute('aria-label',reward?'新增模組通知':T.dialogue);
+  portrait.hidden=reward;panel.querySelector('h2').hidden=reward;panel.querySelector('h2').textContent=actor?.name||'';line.hidden=reward;line.textContent=scene.text;
+  const beforeReward=STORY_SCENES[scene.nextSceneId]?.phase==='reward';
+  const terminal=!scene.nextSceneId||(reviewing&&beforeReward);
+  secondary.hidden=!terminal||scene.allowMapReturn===false||reviewing||reward;
+  primary.textContent=reward?T.returnToMap:!terminal?(scene.button||T.next):reviewing?T.returnToMap:scene.nextLabel||T.readNext;
+  const feedback=reward?getCompletionFeedback?.(scene,{context}):null;
+  completion.hidden=!feedback;panel.classList.remove('has-inline-completion');panel.querySelector('#story-completion-title').textContent=feedback?.title||'';panel.querySelector('#story-completion-content').innerHTML=feedback?.html||'';
+  image.hidden=reward||!actor?.portrait;sprite.hidden=reward||!actor?.spriteKey;sprite.innerHTML=!reward&&actor.spriteKey?renderSprite(actor.spriteKey):'';if(!reward&&actor.portrait)image.src=actor.portrait;else image.removeAttribute('src');
   image.onerror=()=>{image.hidden=true;};
   if(!reviewing)pendingStory.set(id,context);
   const notice=panel.querySelector('.story-dialogue__notice');notice.textContent=storyStore.issue||pendingStory.issue?T.storageUnavailable:'';notice.hidden=!notice.textContent;
   panel.hidden=false;host.classList.add('has-story-dialogue');lock();panel.scrollTop=0;onScene?.(scene,{replay,context});if(focus)primary.focus({preventScroll:true});return true;
  }
  secondary.addEventListener('click',dismiss);
- primary.addEventListener('click',()=>{if(!current)return;const scene=current,reviewing=replay,flow=context;acknowledge();if(scene.nextSceneId){show(scene.nextSceneId,{replay:reviewing,context:flow});return;}if(!reviewing)pendingStory.clear();close({restoreFocus:false});onAction?.(scene,{replay:reviewing,context:flow});});
+ primary.addEventListener('click',()=>{
+  if(!current)return;const scene=current,reviewing=replay,flow=context,next=STORY_SCENES[scene.nextSceneId];
+  // Persist the notification before acknowledging the final spoken line, so a
+  // refresh cannot leave a completed outro with its notification lost.
+  if(!reviewing&&next?.phase==='reward')pendingStory.set(next.id,'completion-reward');
+  acknowledge();
+  if(scene.nextSceneId&&!(reviewing&&next?.phase==='reward')){show(scene.nextSceneId,{replay:reviewing,context:next?.group||flow});return;}
+  if(!reviewing)pendingStory.clear();close({restoreFocus:false});onAction?.(scene,{replay:reviewing,context:flow});
+ });
  panel.addEventListener('keydown',event=>{
   if(event.key==='Escape'){event.preventDefault();event.stopPropagation();dismiss();return;}
   if(event.key==='Tab'){const items=[...panel.querySelectorAll('button,a[href]')].filter(n=>!n.hidden&&n.getClientRects().length),at=items.indexOf(document.activeElement);if(event.shiftKey&&at<=0){event.preventDefault();items.at(-1)?.focus();}else if(!event.shiftKey&&(at<0||at===items.length-1)){event.preventDefault();items[0]?.focus();}}

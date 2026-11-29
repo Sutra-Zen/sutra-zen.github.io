@@ -1,23 +1,23 @@
-import {store} from '../collection/store.js?v=journey-complete-1';
-import {routeStatus,routeBooks} from '../route/selectors.js?v=journey-complete-1';
-import {canStartGameBook,canReviewGameBook,getGameBookAccess} from '../route/eligibility.js?v=journey-complete-1';
-import {routeMetadata} from '../route/metadata.js?v=journey-complete-1';
-import {initializeGameShell,GAME_URLS} from '../game-shell.js?v=journey-complete-1';
-import {initializeTitleScreen} from '../title-screen.js?v=journey-complete-1';
-import {initializeTrainOpening} from '../opening/opening.js?v=journey-complete-1';
-import {createMapCamera} from './camera.js?v=journey-complete-1';
-import {initializeStoryDialogue} from '../story/dialogue.js?v=journey-complete-1';
-import {storyStore} from '../story/store.js?v=journey-complete-1';
-import {pendingStory} from '../story/pending.js?v=journey-complete-1';
-import {consumeFirstCompletionReceipt} from '../story/completion-receipt.js?v=journey-complete-1';
-import {getRequiredStoryEvent,ENDING_FINISHED_ID} from '../story/flow.js?v=journey-complete-1';
-import {BOOK_FLOWS,ENDING_EVENTS} from '../story/handoff.js?v=journey-complete-1';
-import {initializeJourneyEnding} from '../ending/ending.js?v=journey-complete-1';
-import {initializeDoubtStage} from '../story/doubt-stage.js?v=journey-complete-1';
-import {STORY_UI,STORY_SCENES} from '../story/data.js?v=journey-complete-1';
-import {compactCompletionFeedback} from './completion-feedback.js?v=journey-complete-1';
-import {WORLD,LANDMARKS,MEMBERS,NODES,EDGES,GEOGRAPHIC_ROAD,MAP_CONNECTIONS,conceptAnchor,sourceGroupAnchor,PRIMARY_BOOK_LANDMARK} from './data.js?v=journey-complete-1';
-import {T} from './text.js?v=journey-complete-1';
+import {store} from '../collection/store.js?v=completion-notice-1';
+import {routeStatus,routeBooks} from '../route/selectors.js?v=completion-notice-1';
+import {canStartGameBook,canReviewGameBook,getGameBookAccess} from '../route/eligibility.js?v=completion-notice-1';
+import {routeMetadata} from '../route/metadata.js?v=completion-notice-1';
+import {initializeGameShell,GAME_URLS} from '../game-shell.js?v=completion-notice-1';
+import {initializeTitleScreen} from '../title-screen.js?v=completion-notice-1';
+import {initializeTrainOpening} from '../opening/opening.js?v=completion-notice-1';
+import {createMapCamera} from './camera.js?v=completion-notice-1';
+import {initializeStoryDialogue} from '../story/dialogue.js?v=completion-notice-1';
+import {storyStore} from '../story/store.js?v=completion-notice-1';
+import {pendingStory} from '../story/pending.js?v=completion-notice-1';
+import {consumeFirstCompletionReceipt} from '../story/completion-receipt.js?v=completion-notice-1';
+import {getRequiredStoryEvent,ENDING_FINISHED_ID} from '../story/flow.js?v=completion-notice-1';
+import {BOOK_FLOWS,ENDING_EVENTS} from '../story/handoff.js?v=completion-notice-1';
+import {initializeJourneyEnding} from '../ending/ending.js?v=completion-notice-1';
+import {initializeDoubtStage} from '../story/doubt-stage.js?v=completion-notice-1';
+import {STORY_UI,STORY_SCENES} from '../story/data.js?v=completion-notice-1';
+import {compactCompletionFeedback} from './completion-feedback.js?v=completion-notice-1';
+import {WORLD,LANDMARKS,MEMBERS,NODES,EDGES,GEOGRAPHIC_ROAD,MAP_CONNECTIONS,conceptAnchor,sourceGroupAnchor,PRIMARY_BOOK_LANDMARK} from './data.js?v=completion-notice-1';
+import {T} from './text.js?v=completion-notice-1';
 
 const $=s=>document.querySelector(s);
 const books=new Map(routeBooks.map(b=>[b.id,b]));
@@ -79,7 +79,7 @@ function finishEnding(destination){
  returnToFreeMap();
  const notice=$('#wm-storage-notice');notice.textContent='新的城景已自動加入城池。你可以回城看看，或到書架自由複習繪本。';notice.hidden=false;
 }
-function mainlineStoryOpen(){return story.isOpen&&activeStoryContext!=='completion-reward'&&!activeStoryReplay;}
+function mainlineStoryOpen(){return story.isOpen&&!activeStoryReplay;}
 function focusMainlineStory(){$('.story-dialogue__next').focus({preventScroll:true});}
 document.addEventListener('click',event=>{
  if(!mainlineStoryOpen()||event.target.closest('.story-dialogue'))return;
@@ -174,9 +174,9 @@ function inspect(l){
  const memberMarkup=members.length?'<ul>'+members.map(m=>'<li>'+escape((m.key==='root'||m.key==='power'?T.familyNames[node.family]:'')+T.members[m.key])+'</li>').join('')+'</ul>':'';
  open(name(l,s),'<p class="wm-book-caption">'+escape(b.title)+'</p>'+memberMarkup+'<div class="wm-dialog-actions"><button class="primary" data-wm-read="'+b.id+'">'+(a.canReview?T.reviewBook:a.status==='reading'?T.continue:T.startReading)+'</button><a href="'+new URL(b.guide,catalogURL).href+'">'+T.guide+'</a></div><p class="wm-source-note">'+T.routeNote+'</p>');
 }
-function resumeEntryStory(){
+function resumeEntryStory({includeEntry=false}={}){
  if(story.isOpen||ending.isPlaying)return true;
- const id=getRequiredStoryEvent(store.get(),storyStore.get().seenSceneIds,pendingStory.get());
+ const id=getRequiredStoryEvent(store.get(),storyStore.get().seenSceneIds,pendingStory.get(),{includeEntry});
  if(!id)return false;
  const scene=STORY_SCENES[id];
  if(scene.phase==='ending')return startEnding({...pendingStory.get(),sceneId:id});
@@ -187,10 +187,10 @@ function openReader(id,{bypassStory=false}={}){
  if(mainlineStoryOpen()){focusMainlineStory();return;}
  const s=store.get(),b=books.get(id),a=getGameBookAccess(id,s.completed,s.positions);
  if(!b||!a.canRead){lockPanel();return;}
- if(!a.canReview&&!bypassStory&&resumeEntryStory())return;
+ if(!a.canReview&&!bypassStory&&resumeEntryStory({includeEntry:true}))return;
  if(a.canStart)routeMetadata.markOpened(id);
  const u=new URL(b.reader,catalogURL);
- u.searchParams.set('collection','1');u.searchParams.set('collectionReturn','game');u.searchParams.set('collectionStory','journey-complete-1');
+ u.searchParams.set('collection','1');u.searchParams.set('collectionReturn','game');u.searchParams.set('collectionStory','completion-notice-1');
  if(a.canReview)u.searchParams.set('collectionReview','1');
  u.searchParams.set('collectionPage',String(a.canReview&&a.resumePosition===b.totalSteps-1?0:(a.resumePosition??0)));
  location.assign(u.href);
@@ -205,8 +205,7 @@ function showEnding(){
 }
 function completionDetails(id){
  const s=status(),b=books.get(id);if(!b||!s.completedBookIds.includes(id))return null;
- const primary=landmarkFor(id);
- return {bookId:id,title:T.completeTitle(b.title),html:'<p>新模組已自動加入，歡迎到城池看看。</p><p class="wm-world-reward">'+escape(T.mapReward(name(primary,s)))+'</p>'+compactCompletionFeedback(id,s)+'<p>'+T.collection(s.count)+'</p>'};
+ return {bookId:id,title:T.completeTitle(b.title),html:compactCompletionFeedback(id,s)};
 }
 function completedFeedback(id){
  if(!store.get().completed.includes(id))return false;
@@ -245,7 +244,9 @@ function activateMap(){
  if(params.get('focus')==='current')locateNext();
  consumeFirstCompletionReceipt();
  if(completed){const id=completed;completed=null;history.replaceState(null,'',GAME_URLS.map);if(!pendingStory.get())completedFeedback(id);}
- if(!story.isOpen)resumeEntryStory();
+ const requestedStory=params.get('story')==='required';
+ if(requestedStory){params.delete('story');const clean=new URL(location.href);clean.searchParams.delete('story');history.replaceState(null,'',clean);}
+ if(!story.isOpen)resumeEntryStory({includeEntry:requestedStory});
  let taught=false;try{taught=sessionStorage.getItem('sutrazen.play.map-tip.v1')==='1';}catch{}
  if(!taught){
   const tip=document.createElement('p');tip.className='wm-once-tip';tip.textContent=T.cameraTip;$('#wm-host').append(tip);

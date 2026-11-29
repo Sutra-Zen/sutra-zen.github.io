@@ -18,13 +18,6 @@
 .story-dialogue__completion .wm-compact-reward{padding:10px;gap:10px}
 .story-dialogue__completion .wm-reward-feature-art{width:80px;height:80px}
 @media(max-width:600px){.story-dialogue{grid-template-columns:82px minmax(0,1fr);gap:8px 10px;padding:12px 13px 12px 6px;border-radius:16px;width:calc(100% - 20px);top:calc(10px + env(safe-area-inset-top,0px))}.story-dialogue__portrait{align-self:start;grid-row:1;margin-top:7px;padding:3px}.story-dialogue__body h2{font-size:17px;margin-bottom:4px}.story-dialogue__line{font-size:18px;line-height:1.65}.story-dialogue__actions{grid-column:1/-1;padding-top:2px}.story-dialogue__actions button{padding:8px 14px}}
-/* The final notice needs room for both the scenery and readable text. */
-@media(max-width:600px){
- .story-dialogue[data-context="completion-reward"] .story-dialogue__body{display:contents}
- .story-dialogue[data-context="completion-reward"]:not(.story-dialogue--no-art) #story-speaker{grid-column:2;grid-row:1;align-self:center}
- .story-dialogue[data-context="completion-reward"] .story-dialogue__completion{grid-column:1/-1}
- .story-dialogue[data-context="completion-reward"] .story-dialogue__notice{grid-column:1/-1}
-}
 @media(max-height:500px) and (min-width:601px){.story-dialogue{grid-template-columns:105px minmax(0,1fr);column-gap:12px;padding:9px 14px 10px 5px;top:calc(8px + env(safe-area-inset-top,0px))}.story-dialogue__line{font-size:18px;line-height:1.55}.story-dialogue__body h2{font-size:17px;margin-bottom:3px}.story-dialogue__actions{padding-top:5px}}
 
 /* Transparent portrait stays rectangular and contained: neither ear is cut by a circular mask. */
@@ -37,16 +30,17 @@
 .story-dialogue__next:not(:disabled):not([aria-disabled=true]):hover{background:var(--game-button-hover,linear-gradient(145deg,#b3f6f3,#79d9e9));color:var(--game-action-ink,#173d50)}
 .story-dialogue__next:is(:disabled,[aria-disabled=true]){background:var(--game-action-disabled,linear-gradient(145deg,#b6ced2,#9bb9c2));color:var(--game-action-disabled-ink,#254552);border-color:#8facb8;box-shadow:none;opacity:1;cursor:not-allowed}
 
-/* Inline reading feedback stays with the last line before its two choices. */
-.story-dialogue.has-inline-completion .story-dialogue__completion{margin-top:12px;padding-top:10px;border-top:1px solid var(--game-line,#c6ad778f)}
-@media(max-width:600px){
- .story-dialogue.has-inline-completion .story-dialogue__body{display:contents}
- .story-dialogue.has-inline-completion #story-speaker{grid-column:2;grid-row:1;align-self:center}
- .story-dialogue.has-inline-completion :is(.story-dialogue__line,.story-dialogue__completion,.story-dialogue__notice){grid-column:1/-1}
-}
-
 /* Atlas-based hindrances use the same intact painted sprites as the city. */
 .story-dialogue__sprite{display:block;width:100%;height:100%}
 .story-dialogue__sprite[hidden],.story-dialogue__portrait img[hidden]{display:none}
 .story-dialogue__sprite svg{display:block;width:100%;height:100%}
 .story-dialogue__line{white-space:pre-line}
+
+/* A separate module-notification state has no character portrait or speech. */
+.story-dialogue--reward{grid-template-columns:minmax(0,1fr);padding:20px;width:min(680px,calc(100% - 28px))}
+.story-dialogue--reward .story-dialogue__body{grid-column:1/-1;display:block}
+.story-dialogue--reward .story-dialogue__actions{grid-column:1/-1}
+.story-dialogue--reward .story-dialogue__completion{margin:0;padding:0;border:0;grid-column:1/-1}
+.story-dialogue--reward .story-dialogue__completion h3{margin:0 0 12px}
+.story-dialogue--reward .wm-compact-reward{margin:0}
+.story-dialogue .story-dialogue__portrait[hidden],.story-dialogue #story-speaker[hidden],.story-dialogue #story-line[hidden]{display:none}

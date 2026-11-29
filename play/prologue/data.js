@@ -1,6 +1,6 @@
-import {PROLOGUE_EVENTS} from '../story/handoff.js?v=journey-complete-1';
+import {PROLOGUE_EVENTS} from '../story/handoff.js?v=completion-notice-1';
 // Author-supplied opening narration. This is not presented as a scripture quote.
-export const PROLOGUE_VERSION='journey-complete-1';
+export const PROLOGUE_VERSION='completion-notice-1';
 export const PROLOGUE_LOCALE='zh-Hant';
 export const PROLOGUE_PARAGRAPHS=Object.freeze(PROLOGUE_EVENTS.map(event=>event.text));
 export const PROLOGUE_UI=Object.freeze({

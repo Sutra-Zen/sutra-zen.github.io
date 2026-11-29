@@ -1,3 +1,13 @@
+# 一般讀後流程：對話、模組通知、自由地圖（2026-11-29）
+
+接續PR113 main bdd59a70ee53f2f51124e985350c410ad5031dbf。作者反映波旬口白與獎勵混在同框，要求一般繪本讀後只接通知，玩家自行選下一站。第1–13章末句現在只「接著看」，先說完原角色台詞，再顯獨立無人物／口白的模組通知，唯一「回到地圖」；回圖後刷新與城池／書架往返不再自動跳下一entry。第14本既有觀看結局強制流程保持。詳[本輪說明與驗證](play/completion-notice/README.md)。
+
+13個衍生reward.<bookId>僅演出checkpoint，原78事件JSON／adapter不動；先保存通知pending再ack末句，支持重整／quota session／v3備份，通知不加入seen，確認清pending。舊末句已seen且無pending不補播。map自動includeEntry=false，已存在entry pending照常恢復；真正第一站仍自動介紹，明確選關或bridge一次性story=required才開新entry。一般outro回饋inline已移除，角色/通知視圖分開；原完成、城景與複習規則不變。遊戲query統一completion-notice-1，14HTML只改bridge query。
+
+已通過：13章橫直26流程、67原角色句＋2無聲＋13獨立通知完整回歸、3舊pending與3已完成複習、最終cache6流程／舊query0、v3 roundtrip／非法通知paragraph原子拒絕／quota復原3案例、WebKit橫直8案例及原最後masked→三圖13段→經文。591原讀本／出處、原78事件、rootreader與Google保護、語法／diff／builder／Seven offline check皆通過。延續直接發布授權；exact-SHA Pages與正式站證據記於本輪PR。實體iPad Safari與App未測。
+
+---
+
 # 完整十四本主線、結局與城池成長（2026-11-29）
 
 接續main e95ccc472a0c0bab9269b12c26ba231a3130c191及本地奶奶兔／念熊概念稿。作者提供SutraZen_Dialogue_Codex_Handoff.zip（78事件）與封存2.zip（三張結局原圖），明確授權整合14本前後對話、結局及14階段自動城景，並提醒念守門人採新熊。現已實作，詳細[本輪說明與驗證](play/complete-journey/README.md)。latest user override：末戴面具波旬只「觀看結局」，沒有回圖；不得略過至經文，完整結局看完才回海圖／書架。原交接prompt保留供追溯，前述最新要求優先。
