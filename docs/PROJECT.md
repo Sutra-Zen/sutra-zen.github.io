@@ -1,5 +1,9 @@
 # SutraZen project context
 
+## Complete game dialogue, ending and growing city (2026-11-29)
+
+The /game/ journey uses all14 unchanged public readers plus the author's78-event dialogue handoff, with durable acknowledged-line/ending-paragraph checkpoints and v3 story-aware backups accepting legacy imports. The final masked Mara offers only「觀看結局」; its explicit click starts three author images and13 crawl paragraphs, then the frozen train's four-line verse, before free map/shelf access. The grandmother rabbit portrait and bear mindfulness gatekeeper are adopted. Automatic city modules retain14 stages; all six hindrance/Mara sprites retreat monotonically outside the final wall, with fixed other voices and stage-specific lord/Mara lines. All game queries use journey-complete-1. See [implementation and validation](play/complete-journey/README.md); exact release proof belongs to the PR.
+
 ## Compact lower scripture spacing (2026-11-29)
 
 All fourteen picture-book readers suppress redundant empty lines and lower-scripture block/card margins, retaining normal single breaks, every raw character, full-text dialog formatting, font metrics, artwork size and the landscape three-line scroll cap. Text-only, Heart Sutra, summaries and endings retain their original presentation. Both shared queries use compact-scripture-1 and Seven Factors offline assets are rebuilt. See [implementation and validation](readers/compact-scripture/README.md); exact release proof belongs to the PR.

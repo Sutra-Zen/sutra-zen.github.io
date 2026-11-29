@@ -1,0 +1,116 @@
+{
+  "result": "pass",
+  "date": "2026-11-29",
+  "baseline": "e95ccc472a0c0bab9269b12c26ba231a3130c191",
+  "cache": "journey-complete-1",
+  "handoff": {
+    "events": 78,
+    "spoken": 76,
+    "silent": 2,
+    "originalJSONExact": true,
+    "changesToRuntimeCopy": [
+      "Anthropomorphic 牠→他",
+      "Final map button→觀看結局 and no early map return"
+    ]
+  },
+  "readers": {
+    "books": 14,
+    "nativeSteps": 1191,
+    "explicitCompletions": 14,
+    "reviews": 14,
+    "publicReadersUnchanged": true,
+    "gameEntryDialogueGate": true
+  },
+  "chapterDialogue": {
+    "mapSpokenEvents": 67,
+    "automaticFlowNodes": 2,
+    "eachVisibleCheckpointReloaded": true,
+    "prologueCrawlParagraphs": 3,
+    "trainCrawlParagraphs": 2,
+    "phoneDialogueStates": 134,
+    "phoneViewports": [
+      [
+        390,
+        844
+      ],
+      [
+        844,
+        390
+      ]
+    ],
+    "grandmotherRabbitPNG": "pass"
+  },
+  "ending": {
+    "maskedExplicitButtonRequired": true,
+    "threeAuthorPNGsExact": true,
+    "paragraphsByImage": [
+      4,
+      5,
+      4
+    ],
+    "pauseAdvanceAndPageHints": "pass",
+    "homeArrowLastPathParagraphOnly": true,
+    "fourLineVerseOnFrozenTrain": true,
+    "noEarlyMapReturn": "pass",
+    "refreshMidParagraphAndVerse": "pass"
+  },
+  "save": {
+    "exportVersion": 3,
+    "includes": [
+      "collection",
+      "city",
+      "story",
+      "pending"
+    ],
+    "legacyV2AndCollectionImport": "pass",
+    "invalidCheckpointAtomicRejection": "pass",
+    "storyCannotGrantBookCompletion": true
+  },
+  "city": {
+    "stages": 14,
+    "historicalFixtures": 15,
+    "NPCsMoveMonotonicallyOutward": 6,
+    "finalWholeSpritesOutsideCityWall": true,
+    "guardianPNG": "mindfulness-bear-gatekeeper-fullbody-concept.png",
+    "guardianPortraitSamePNG": true,
+    "fixedOtherVoices": true,
+    "lordAndMaraStageLines": 14,
+    "extraViewportDragAndClickCases": 4
+  },
+  "webkit": {
+    "engine": "WebKitGTK2.54.3",
+    "integratedCases": 4,
+    "integratedActualViewports": [
+      [
+        1164,
+        634
+      ],
+      [
+        447,
+        844
+      ]
+    ],
+    "standaloneEndingCases": 4
+  },
+  "sourceGuard": {
+    "result": "pass",
+    "baseline": "e95ccc472a0c0bab9269b12c26ba231a3130c191",
+    "protectedBookAndOriginalSourceFiles": 591,
+    "readerHTMLQueryOnly": 14,
+    "sharedReaderLayoutExact": true,
+    "googleExact": true,
+    "catalogAndPaginationOnlyCacheChanged": true,
+    "gameQuery": "journey-complete-1",
+    "rawDialogueSHA256": "4ba48943f8de5bb9626ba12362e7e2e647772a61b310a407234c02d54a29b0a0"
+  },
+  "errors": {
+    "chromiumChapterJS": 0,
+    "chromiumReaderJS": 0,
+    "oldQueryRequestsFinalFocused": 0
+  },
+  "limitations": [
+    "Physical iPad/iPhone Safari not tested",
+    "Packaged app not tested"
+  ],
+  "publication": "Exact merge SHA, managed Pages run and normal-TLS live verification are recorded in the release PR."
+}

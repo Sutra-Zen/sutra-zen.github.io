@@ -139,6 +139,19 @@
         0,
         254
       ]
+    },
+    "guardian_bear": {
+      "path": "assets/mindfulness-bear-gatekeeper-fullbody-concept.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "bytes": 2812704,
+      "sha256": "2ba32265dfc678cb696512e66a34eb84e00e9310f40b0a9c2f6478c33434d373",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "originalOutput": "/workspace/generated_images/exec-7e2d4126-91e6-4e18-8885-d4d7c8990d5a.png"
     }
   },
   "spriteRects": {
@@ -589,26 +602,26 @@
       ]
     },
     "mindfulness_guard": {
-      "asset": "cast",
-      "x": 580,
-      "y": 76,
-      "w": 336,
-      "h": 394,
-      "width": 336,
-      "height": 394,
-      "atlasWidth": 1536,
-      "atlasHeight": 1024,
+      "asset": "guardian_bear",
+      "x": 0,
+      "y": 0,
+      "w": 1024,
+      "h": 1536,
+      "width": 1024,
+      "height": 1536,
+      "atlasWidth": 1024,
+      "atlasHeight": 1536,
       "cellRect": [
-        512,
         0,
-        512,
-        512
+        0,
+        1024,
+        1536
       ],
       "alpha32Bounds": [
-        588,
-        84,
-        908,
-        462
+        29,
+        73,
+        984,
+        1479
       ]
     },
     "calm_messenger": {
@@ -1194,9 +1207,26 @@
         1166,
         1128
       ]
+    },
+    "mindfulness_guard_head": {
+      "asset": "guardian_bear",
+      "x": 220,
+      "y": 50,
+      "w": 620,
+      "h": 690,
+      "width": 620,
+      "height": 690,
+      "atlasWidth": 1024,
+      "atlasHeight": 1536,
+      "cellRect": [
+        220,
+        50,
+        620,
+        690
+      ]
     }
   },
-  "updatedDate": "2026-11-26",
+  "updatedDate": "2026-11-29",
   "previousMara": {
     "asset": {
       "path": "assets/mara-fullbody-concept.png",
@@ -1236,5 +1266,30 @@
     },
     "status": "preserved original PNG and provenance; no longer active"
   },
-  "maraUpdateProvenance": "../../../../docs/play/mara-mask/asset-provenance.json"
+  "maraUpdateProvenance": "../../../../docs/play/mara-mask/asset-provenance.json",
+  "previousMindfulnessGuard": {
+    "asset": "cast",
+    "x": 580,
+    "y": 76,
+    "w": 336,
+    "h": 394,
+    "width": 336,
+    "height": 394,
+    "atlasWidth": 1536,
+    "atlasHeight": 1024,
+    "cellRect": [
+      512,
+      0,
+      512,
+      512
+    ],
+    "alpha32Bounds": [
+      588,
+      84,
+      908,
+      462
+    ]
+  },
+  "mindfulnessGuardianUpdateProvenance": "mindfulness-bear-gatekeeper-fullbody-concept.provenance.json",
+  "mindfulnessGuardianPortrait": "The city thought uses a head-and-shoulders SVG viewBox of the identical bear PNG, without changing or adding source pixels."
 }

@@ -1,7 +1,7 @@
 // Genuine watercolor sprite atlas coordinates; original PNGs remain intact.
 // Geometry is in source-image pixels. All labels live in HTML, not this art.
 const resolveAsset = path => new URL(path, import.meta.url).href;
-export const ART_VERSION = '2026-11-26-mara-mask-1';
+export const ART_VERSION = '2026-11-29-mindfulness-bear-1';
 export const WORLD_SIZE = Object.freeze({width:1600,height:900});
 export const ART_MANIFEST = Object.freeze({
   "ground": {
@@ -127,6 +127,19 @@ export const ART_MANIFEST = Object.freeze({
       0,
       255
     ]
+  },
+  "guardian_bear": {
+    "path": "assets/mindfulness-bear-gatekeeper-fullbody-concept.png",
+    "width": 1024,
+    "height": 1536,
+    "mode": "RGBA",
+    "bytes": 2812704,
+    "sha256": "2ba32265dfc678cb696512e66a34eb84e00e9310f40b0a9c2f6478c33434d373",
+    "alphaExtrema": [
+      0,
+      254
+    ],
+    "originalOutput": "/workspace/generated_images/exec-7e2d4126-91e6-4e18-8885-d4d7c8990d5a.png"
   },
   "lord_hair": {
     "path": "../../visual-v2/assets/city-lord-facial-hair-layer.png",
@@ -589,26 +602,43 @@ const spriteRecords = {
     ]
   },
   "mindfulness_guard": {
-    "asset": "cast",
-    "x": 580,
-    "y": 76,
-    "w": 336,
-    "h": 394,
-    "width": 336,
-    "height": 394,
-    "atlasWidth": 1536,
-    "atlasHeight": 1024,
+    "asset": "guardian_bear",
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 1536,
+    "width": 1024,
+    "height": 1536,
+    "atlasWidth": 1024,
+    "atlasHeight": 1536,
     "cellRect": [
-      512,
       0,
-      512,
-      512
+      0,
+      1024,
+      1536
     ],
     "alpha32Bounds": [
-      588,
-      84,
-      908,
-      462
+      29,
+      73,
+      984,
+      1479
+    ]
+  },
+  "mindfulness_guard_head": {
+    "asset": "guardian_bear",
+    "x": 220,
+    "y": 50,
+    "w": 620,
+    "h": 690,
+    "width": 620,
+    "height": 690,
+    "atlasWidth": 1024,
+    "atlasHeight": 1536,
+    "cellRect": [
+      220,
+      50,
+      620,
+      690
     ]
   },
   "calm_messenger": {

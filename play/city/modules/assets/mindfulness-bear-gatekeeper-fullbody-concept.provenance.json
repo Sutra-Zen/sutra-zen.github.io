@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "status": "author-approved-integrated",
+  "createdDate": "2026-11-29",
+  "tool": "image_gen.imagegen",
+  "operation": "New character concept using local artwork and game style references",
+  "transparentBackgroundRequested": true,
+  "asset": {
+    "path": "play/city/modules/assets/mindfulness-bear-gatekeeper-fullbody-concept.png",
+    "width": 1024,
+    "height": 1536,
+    "mode": "RGBA",
+    "bytes": 2812704,
+    "sha256": "2ba32265dfc678cb696512e66a34eb84e00e9310f40b0a9c2f6478c33434d373",
+    "alphaExtrema": [
+      0,
+      254
+    ],
+    "alpha32Bounds": [
+      29,
+      73,
+      984,
+      1479
+    ]
+  },
+  "references": [
+    {
+      "path": "docs/eightfold-path/assets/05-wholesome-actions.webp",
+      "width": 2752,
+      "height": 1536,
+      "mode": "RGB",
+      "bytes": 1140948,
+      "sha256": "bac93ea7f3eecaf12efbabbd8d219d0007dc8cd4024b9d8eea334db8ac4f10a4",
+      "alphaExtrema": null,
+      "alpha32Bounds": null
+    },
+    {
+      "path": "play/city/modules/assets/mara-masked-fullbody.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "bytes": 2317502,
+      "sha256": "3145469eb41300e03dda10bcc40e708cf3e3c3afb593d61ccd58d29b083c3f62",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "alpha32Bounds": [
+        87,
+        161,
+        918,
+        1417
+      ]
+    }
+  ],
+  "originalOutput": "/workspace/generated_images/exec-7e2d4126-91e6-4e18-8885-d4d7c8990d5a.png",
+  "preservation": "Original generated PNG copied byte-for-byte; no cropping, re-encoding, recoloring or programmatic image editing. PIL used read-only for dimensions, alpha bounds and SHA.",
+  "runtimeIntegrated": true,
+  "prompt": "Create ONE standalone COMPLETE FULL-BODY game character sprite of the city MINDFULNESS GATEKEEPER BEAR, inspired specifically by the large dark shaggy FOREST GUARDIAN BEAR in the UPPER LEFT PANEL of the FIRST reference (the Eightfold Path storybook). The SECOND reference is only the target game's watercolor sprite rendering quality; do NOT borrow its cat identity, wings, mask or costume. Preserve the guardian bear's broad solid silhouette, rounded small bear ears, dark warm brown to charcoal fur with golden-brown muzzle, large black nose and thick fluffy slightly shaggy coat. Adapt him into a trustworthy gentle city gatekeeper: calm AWAKE attentive dark-brown eyes, subtly raised soft brows, a small reassuring closed-mouth smile, patient vigilant posture. Friendly and capable, never sleepy or angry. Thick forest-sage/moss-green simple cloth shoulder cape (not a hood), a small round antique-brass clasp, restrained beige linen sash/belt with TWO modest old-fashioned bronze city-gate keys hanging visibly at his hip. A smooth plain wooden walking/watch staff held upright in one paw, with a simple rounded top (no blade, spikes or magic orb); the other paw raised slightly with open palm in a gentle greeting/listening gesture. No armor or helmet; natural bare bear paws. Show the ENTIRE bear from both ear tips to both complete feet, clearly TWO arms and TWO legs, correct simple bear paw anatomy, all props fully inside canvas. Stable planted stance, feet slightly apart, near-front body softly three-quarter facing RIGHT. Strong round children's-storybook proportions, fluffy broad body, not a tall human body in a bear suit. Transparent margins at least10% around ears, staff top, sides and toes. Same hand-painted warm watercolor and colored-pencil paper texture as the references, detailed but clean enough for a small city NPC, soft brown outlines and soft natural light. ONE bear only on a TRUE ALPHA TRANSPARENT background. No gate/building, no scenery, no ground patch, no platform, no outer glow, no backdrop rectangle, no floating symbols, no lettering, no name label, no Chinese characters, no watermark or collage. Prefer portrait2:3 full-body composition. This is a concept sprite preview.",
+  "visualCheck": "Whole standing guardian bear with both ears, two arms and two feet visible; attentive friendly expression, moss-green cape, two bronze keys and a rounded wooden staff. No labels or city gate scenery.",
+  "limitations": "Proposed clothed city guardian inspired by the original forest guardian bear; not a literal extraction. Generated asset includes a soft translucent painted fringe; compositing has not yet been reviewed in the city.",
+  "adoptedDate": "2026-11-29",
+  "integration": "Author selected the previously previewed bear for the city mindfulness gatekeeper. Original PNG is unchanged; mindfulness_guard/guardian keys and the city thought portrait render the same full-body asset.",
+  "approvedDate": "2026-11-29"
+}

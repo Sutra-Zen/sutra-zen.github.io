@@ -3,7 +3,7 @@ export const LOCALE='zh-Hant';
 export const FUTURE_LOCALES=['zh-Hans','en','ja'];
 export const T={
  readingAt:(page,total)=>'閱讀中 · '+page+'／'+total,readDone:'已讀',moreTools:'工具',mapToolsTitle:'地圖工具',newLevel:'新關卡',currentLevel:'目前關卡',fullMap:'全圖',returnToMap:'返回海圖',returnToMapLabel:'返回進入全圖前的海圖位置',returnToCurrentLabel:'返回目前關卡的海圖',startReading:'開始閱讀',reviewBook:'複習這本',reviewShelf:'到書架複習',
- startBook:title=>'開始閱讀《'+title+'》',resumeBook:(title,page,total)=>'繼續《'+title+'》 · '+page+'／'+total+' 頁',nextStation:'前往下一站',viewEnding:'觀看旅程結尾',
+ startBook:title=>'開始閱讀《'+title+'》',resumeBook:(title,page,total)=>'繼續《'+title+'》 · '+page+'／'+total+' 頁',nextStation:'前往下一站',viewEnding:'觀看結局',
  lockedTitle:'先完成目前這一站',lockedCopy:'這本尚未開放。完成目前關卡後，下一站就會亮起。',goCurrent:'前往目前關卡',
  cameraLabel:'山海旅程地圖，可以拖曳探索及雙指縮放',cameraTip:'拖曳探索地圖，點新關卡開始。',loadingMap:'正在展開海圖…',mapLoadFailed:'海圖暫時未能載入，請重試。',retry:'重新載入',
  enterCity:'前往城池',cityTab:'城池',harborCopy:'在這裡接續旅程，也可以看看城池的變化。',
@@ -29,7 +29,7 @@ export const T={
   'six-senses':'城池：六道城門出現了，可以從這裡回看眼、耳、鼻、舌、身、意。',
  },
  rewardReady:title=>`${title}已開放。`,rewardPending:title=>`${title}的預覽已取得；所需城景齊備後會自動安置。`,
- allComplete:'十四本已收集完成',ending:'回到城中，學會放下',endingCopy:'終章的閱讀條件已齊備。以下保留已選定的方向與經句；完整終章演出仍待製作，不另計第十五本。',
+ allComplete:'十四本已收集完成',ending:'旅程結局',endingCopy:'旅程結局已開放。跟著小貓走上回家的路，再把學到的帶回日常練習。',
  endingDirection:'放下不是消滅自己或摧毀世界；城、六門與角色仍繼續運作，回看的是抓取與控制的方式。',
  details:'地景細節與本輪素材',nativeNote:'無字母圖原生 1672×941；另有四張較大比例的區域細節稿。細節稿不是精確象限，沒有拼接成或宣稱為完整4K原畫。',
  detailNames:{northwest:'西北・概念群島與木造燈亭',northeast:'東北・概念島與雙湖',southwest:'西南・湖灣與沿海公路',southeast:'東南・輪庭、船塢與馬車驛站'},

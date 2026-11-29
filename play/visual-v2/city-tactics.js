@@ -1,8 +1,8 @@
-import { CITY_SPOTS } from './data.js?v=summary-merge-1';
-import { CATALOG } from '../collection/catalog.js?v=summary-merge-1';
-import { store } from '../collection/store.js?v=summary-merge-1';
-import { deriveCityState, routeOrder } from '../route/selectors.js?v=summary-merge-1';
-import {renderCityRewards,renderRewardSourcePreview} from './city-rewards.js?v=summary-merge-1';
+import { CITY_SPOTS } from './data.js?v=journey-complete-1';
+import { CATALOG } from '../collection/catalog.js?v=journey-complete-1';
+import { store } from '../collection/store.js?v=journey-complete-1';
+import { deriveCityState, routeOrder } from '../route/selectors.js?v=journey-complete-1';
+import {renderCityRewards,renderRewardSourcePreview} from './city-rewards.js?v=journey-complete-1';
 
 // Image-relative display positions; actual artwork anchors remain separate.
 const POSITION = {

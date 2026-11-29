@@ -1,0 +1,28 @@
+.journey-ending{position:fixed;z-index:160;inset:0;isolation:isolate;overflow:hidden;background:#111c24;color:#fff;font-family:"Noto Serif TC","Songti TC","PingFang TC",serif}
+.journey-ending [hidden]{display:none!important}
+.journey-ending__art{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;user-select:none;-webkit-user-drag:none}
+.journey-ending__shade{position:absolute;inset:0;background:linear-gradient(180deg,#10182155,#1018218c 42%,#10182199 72%,#101821a6);pointer-events:none}
+.journey-ending__viewport{position:absolute;z-index:1;inset:calc(18px + env(safe-area-inset-top,0px)) 0 calc(90px + env(safe-area-inset-bottom,0px));overflow:hidden;mask-image:linear-gradient(transparent,#000 8%,#000 92%,transparent);-webkit-mask-image:linear-gradient(transparent,#000 8%,#000 92%,transparent)}
+.journey-ending__copy{position:absolute;top:0;left:0;right:0;width:min(900px,calc(100% - 52px));margin:0 auto;font-size:clamp(21px,2.25vw,33px);font-weight:500;line-height:1.9;letter-spacing:.035em;text-align:center;text-wrap:pretty;white-space:pre-line;text-shadow:0 2px 5px #081018,0 0 18px #081018;will-change:transform;user-select:text}
+.journey-ending__footer{position:absolute;z-index:3;left:calc(14px + env(safe-area-inset-left,0px));right:calc(14px + env(safe-area-inset-right,0px));bottom:calc(10px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;align-items:center;gap:6px}
+.journey-ending__controls{display:flex;justify-content:center;flex-wrap:wrap;gap:14px}
+.journey-ending button{min-height:44px;max-width:100%;padding:8px 16px;appearance:none;-webkit-appearance:none;background:#172431b3;color:#fff;border:1px solid #ffffffa6;border-radius:12px;font:400 16px/1.5 "PingFang TC","Microsoft JhengHei",sans-serif;cursor:pointer;text-align:center;touch-action:manipulation;text-shadow:0 1px 4px #081018}
+.journey-ending button:focus-visible,.journey-ending a:focus-visible{outline:2px solid #ffe5a7;outline-offset:3px}
+.journey-ending .journey-ending__page,.journey-ending__return button{background:transparent;border:0;border-radius:0;box-shadow:none;color:#fff;font-size:18px;text-shadow:0 1px 5px #081018}
+.journey-ending__notice{max-width:740px;margin:0;color:#fff;font:400 14px/1.5 sans-serif;text-align:center;text-shadow:0 1px 4px #081018}
+.journey-ending:has(.journey-ending__notice:not([hidden])) .journey-ending__viewport{bottom:calc(160px + env(safe-area-inset-bottom,0px))}
+.journey-ending__home{position:absolute;z-index:2;left:calc(var(--ending-art-left,0px) + var(--ending-art-width,100vw)*.75);top:calc(var(--ending-art-top,0px) + var(--ending-art-height,100vh)*.58);padding:.15em .55em;background:#263425bf;border:1px solid #e7cc90aa;border-radius:5px;color:#fff2c9;font-size:clamp(16px,1.8vw,28px);line-height:1.5;white-space:nowrap;text-shadow:0 1px 3px #172017;pointer-events:none}
+.journey-ending[data-phase=page-complete] .journey-ending__shade{background:linear-gradient(transparent 68%,#111c2488)}
+.journey-ending.is-static .journey-ending__viewport{overflow-y:auto;overscroll-behavior:contain;padding:20px 0;scrollbar-width:thin;mask-image:none;-webkit-mask-image:none}
+.journey-ending.is-static .journey-ending__copy{position:relative;transform:none!important;will-change:auto}
+.journey-ending__verse{position:absolute;z-index:2;inset:0;overflow:auto}
+.journey-ending[data-phase=verse] .journey-ending__shade{background:linear-gradient(180deg,#111c2422,transparent 65%,#111c2477)}
+.journey-ending__verse-card{position:absolute;top:max(calc(18px + env(safe-area-inset-top,0px)),6%);left:56%;width:40%;box-sizing:border-box;padding:16px 20px;border-radius:12px;background:#13202cc9;text-shadow:0 1px 3px #081018}
+.journey-ending__verse-copy p{margin:0;font-size:clamp(20px,2.25vw,32px);font-weight:500;line-height:1.65;white-space:nowrap}
+.journey-ending__source{margin:12px 0 0;font:400 clamp(13px,1.3vw,18px)/1.5 "PingFang TC","Microsoft JhengHei",sans-serif}
+.journey-ending__source a{color:#fff0ce;text-decoration:underline;text-underline-offset:.2em}
+.journey-ending__return{position:fixed;z-index:3;left:calc(16px + env(safe-area-inset-left,0px));right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(12px + env(safe-area-inset-bottom,0px));display:flex;justify-content:center;gap:22px;flex-wrap:wrap}
+@media(orientation:portrait){.journey-ending__home{left:calc(var(--ending-art-left,0px) + var(--ending-art-width,100vw)*.68)}.journey-ending__verse-card{top:calc(24px + env(safe-area-inset-top,0px));left:20px;width:calc(100% - 40px);max-height:calc(50% - 30px);overflow-y:auto;padding:18px 20px}.journey-ending__verse-copy p{font-size:clamp(20px,5.2vw,30px);line-height:1.65}.journey-ending__source{font-size:14px}.journey-ending__copy{width:calc(100% - 40px);font-size:23px;line-height:1.85;letter-spacing:.015em}}
+@media(max-height:500px) and (orientation:landscape){.journey-ending__viewport{top:calc(10px + env(safe-area-inset-top,0px));bottom:calc(70px + env(safe-area-inset-bottom,0px))}.journey-ending__copy{font-size:21px;line-height:1.75}.journey-ending__verse-card{top:calc(12px + env(safe-area-inset-top,0px));padding:10px 14px}.journey-ending__verse-copy p{font-size:20px;line-height:1.5}.journey-ending__source{margin-top:8px;font-size:13px}.journey-ending__return{bottom:calc(6px + env(safe-area-inset-bottom,0px))}.journey-ending__return button{font-size:16px}}
+@media(max-width:360px){.journey-ending__copy{font-size:21px}.journey-ending__verse-card{left:12px;width:calc(100% - 24px);padding:14px}.journey-ending__verse-copy p{font-size:19px}.journey-ending__return{gap:8px}}
+@media(prefers-reduced-motion:reduce){.journey-ending__copy{will-change:auto}}

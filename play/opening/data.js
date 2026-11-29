@@ -1,11 +1,12 @@
+import {TRAIN_EVENTS} from '../story/handoff.js?v=journey-complete-1';
 // The author's supplied illustration must be imported before this flag is true.
 // The fallback is an explicit image-unavailable notice, never substitute art.
-export const OPENING_VERSION='summary-merge-1';
+export const OPENING_VERSION='journey-complete-1';
 export const TRAIN_ART=Object.freeze({
  ready:true,
- url:new URL('./assets/commuter-train.png',import.meta.url).href,
+ url:new URL('./assets/intro-train.jpeg',import.meta.url).href,
 });
-export const TRAIN_SCENE_IDS=Object.freeze(['train-desires','train-breathless']);
+export const TRAIN_SCENE_IDS=Object.freeze(TRAIN_EVENTS.map(event=>event.id));
 export const TRAIN_UI=Object.freeze({
  label:'電車上的小貓',continue:'點一下繼續旅程',retry:'重新載入插畫',
  readingHint:'可上下捲動閱讀，讀完後繼續旅程',

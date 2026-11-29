@@ -1,9 +1,9 @@
-import {exportJourneyBackup,restoreJourneyBackup,resetJourney} from './journey-save.js?v=summary-merge-1';
-import {cityStore} from './city/modules/store.js?v=summary-merge-1';
-import {store} from './collection/store.js?v=summary-merge-1';
-import {CATALOG_IDS} from './collection/catalog.js?v=summary-merge-1';
-import {GAME_UI as T} from './game-ui-text.js?v=summary-merge-1';
-import {renderGameNavigation,GAME_URLS} from './navigation.js?v=summary-merge-1';
+import {exportJourneyBackup,restoreJourneyBackup,resetJourney} from './journey-save.js?v=journey-complete-1';
+import {cityStore} from './city/modules/store.js?v=journey-complete-1';
+import {store} from './collection/store.js?v=journey-complete-1';
+import {CATALOG_IDS} from './collection/catalog.js?v=journey-complete-1';
+import {GAME_UI as T} from './game-ui-text.js?v=journey-complete-1';
+import {renderGameNavigation,GAME_URLS} from './navigation.js?v=journey-complete-1';
 export {GAME_URLS};
 const settingsIcon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z"/><path d="m9 3-1 3-3 1-2 3 2 2-1 3 2 3h3l2 3 3-1 2-2 3-1 2-3-2-2 1-3-2-3h-3l-2-3-3 1Z"/></svg>';
 function loadStyle(name){const href=new URL(name,import.meta.url).href;if(![...document.querySelectorAll('link[rel="stylesheet"]')].some(n=>n.href===href)){const link=document.createElement('link');link.rel='stylesheet';link.href=href;document.head.append(link);}}
@@ -37,7 +37,7 @@ export function initializeGameShell({active='map',onMap}={}){
   if(storyAction?.getClientRects().length)storyAction.focus({preventScroll:true});
   else if(opener?.isConnected)opener.focus({preventScroll:true});
  });
- dialog.querySelector('[data-game-backup]').addEventListener('click',()=>{const url=URL.createObjectURL(new Blob([exportJourneyBackup()],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='sutrazen-journey-v2.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);});
+ dialog.querySelector('[data-game-backup]').addEventListener('click',()=>{const url=URL.createObjectURL(new Blob([exportJourneyBackup()],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='sutrazen-journey-v3.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);});
  dialog.querySelector('[data-game-import]').addEventListener('change',async event=>{const input=event.currentTarget,file=input.files?.[0];if(!file)return;try{const result=restoreJourneyBackup(await file.text());showStatus(result.ok?(result.persistent?T.restored:T.restoredTemporary):T.invalidBackup);}catch{showStatus(T.restoreFailed);}finally{input.value='';refresh();}});
  dialog.querySelector('[data-game-reset]').addEventListener('click',()=>{
   if(!window.confirm(T.resetConfirm))return;

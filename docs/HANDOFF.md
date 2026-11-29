@@ -1,3 +1,23 @@
+# 完整十四本主線、結局與城池成長（2026-11-29）
+
+接續main e95ccc472a0c0bab9269b12c26ba231a3130c191及本地奶奶兔／念熊概念稿。作者提供SutraZen_Dialogue_Codex_Handoff.zip（78事件）與封存2.zip（三張結局原圖），明確授權整合14本前後對話、結局及14階段自動城景，並提醒念守門人採新熊。現已實作，詳細[本輪說明與驗證](play/complete-journey/README.md)。latest user override：末戴面具波旬只「觀看結局」，沒有回圖；不得略過至經文，完整結局看完才回海圖／書架。原交接prompt保留供追溯，前述最新要求優先。
+
+對話原件逐byte保存，由builder產生穩定ID adapter；僅runtime牠→他，奶奶兔與五蓋原sprite入對話。按下才ack，pending支援刷新，old ID可遷移。book bridge擋當前主線直入繞對話，14本1191原步、明確完成及複習不重複獎勵保持。結局4／5／4段字幕、頁末白字、山路最後回家箭頭、電車定格四行SA262；v3 backup保存story／pending並接受v2及legacy。城池六NPC每階外移、最終sprite在牆外；新熊全身／頭肩portrait，其他固定心聲，僅城主波旬14階段心聲。query統一journey-complete-1，reader原內容／版面不動，Seven offline builder檢查同步。
+
+全部驗證已通過：14本1191步與14複習、67有聲逐句refresh與2無聲節點、手機橫直134狀態、最後按鍵與三圖原件、v3／v2／legacy roundtrip、15城池stagefixture與4額外viewport點按、新熊頭像5尺寸、結局Chromium7／WebKit4、整合WebKit兩尺寸4案例。591原書本／經典來源檔逐byte、14HTML僅bridge query、root共享reader與Google原件保持。延續本對話直接發布授權，exact-SHA managed Pages／正式站證據記於PR；實體iPad Safari及App封裝未測。
+
+---
+
+# 奶奶兔頭像與念守門熊概念稿（2026-11-29，待作者看稿）
+
+作者要求先看新角色造型。已用image_gen產生並逐byte保存兩個獨立PNG：play/story/assets/faith-grandmother-rabbit-portrait-concept.png（1254×1254）及play/city/modules/assets/mindfulness-bear-gatekeeper-fullbody-concept.png（1024×1536），各有同名provenance記錄完整prompt、參考圖／輸出hash、alpha及原生成位置。
+
+奶奶兔參考四不壞淨S01的隨信行白兔及現有小貓頭像畫風：淡綠衣／披肩、合十、細框金眼鏡、銀白眉與淺笑紋，偏右的半身對話頭像。熊參考八正道善行四格左上接受道歉的森林守護熊，厚棕黑毛、專注友善眼神、綠披肩、兩把城門鑰匙、圓頭木杖，全身兩臂兩足完整。輸出保留原PNG未程式裁改／去背；熊有柔和半透明筆觸邊緣，日後採用時再看實際城池合成。
+
+本輪只出圖和保存概念資產，未接入對話registry／城池sprite、未更動正式遊戲，未發布。工作分支art/grandmother-rabbit-bear-concepts；待作者回覆造型後再決定接入。
+
+---
+
 # 全十四本下方經文移除多餘空行與段距（2026-11-29）
 
 接續PR111 main `2565a51c490ee75155f5154ce77698774103c4fe`。作者指出四禪124頁下方大段空行占用有限空間，要求全面檢查。共享layout只把連續換行中多餘空白包進display:none span，第一個正常換行保留；textContent逐字保持供原經文dialog使用。跳離圖頁時拆回原text node，避免心經／總結等改版。共享CSS把圖頁#verse內段落／標題／引用／卡片的上下margin及padding歸零，隱藏連續br與空段落。14HTML僅兩個shared query改compact-scripture-1，Seven離線ZIP用原builder同步；所有book renderer／CSS／資料／原圖、進度和Google檔不動。
