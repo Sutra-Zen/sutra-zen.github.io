@@ -7,7 +7,7 @@ if (collectionParams.get('collection') === '1' && collectionParams.has('journey'
   location.replace(clean.href);
 } else if (collectionParams.get('collection') === '1') {
   initializeCollection().catch(async () => {
-    const { COLLECTION_TEXT: text } = await import('./catalog.js?v=diagonal-gates-1');
+    const { COLLECTION_TEXT: text } = await import('./catalog.js?v=guardian-inside-1');
     const notice = document.createElement('p');
     notice.textContent = text.integrationUnavailable;
     notice.setAttribute('role', 'status');
@@ -17,15 +17,15 @@ if (collectionParams.get('collection') === '1' && collectionParams.has('journey'
 
 async function initializeCollection() {
   const [{ store }, { CATALOG, COLLECTION_TEXT: text }, policy, {issueFirstCompletionReceipt}, pagination, {storyStore}, {pendingStory}, {getRequiredStoryEvent}] = await Promise.all([
-    import('./store.js?v=diagonal-gates-1'), import('./catalog.js?v=diagonal-gates-1'), import('../route/eligibility.js?v=diagonal-gates-1'), import('../story/completion-receipt.js?v=diagonal-gates-1').catch(() => ({issueFirstCompletionReceipt: () => false})), import('./migrations.js?v=diagonal-gates-1'),
-    import('../story/store.js?v=diagonal-gates-1'), import('../story/pending.js?v=diagonal-gates-1'), import('../story/flow.js?v=diagonal-gates-1'),
+    import('./store.js?v=guardian-inside-1'), import('./catalog.js?v=guardian-inside-1'), import('../route/eligibility.js?v=guardian-inside-1'), import('../story/completion-receipt.js?v=guardian-inside-1').catch(() => ({issueFirstCompletionReceipt: () => false})), import('./migrations.js?v=guardian-inside-1'),
+    import('../story/store.js?v=guardian-inside-1'), import('../story/pending.js?v=guardian-inside-1'), import('../story/flow.js?v=guardian-inside-1'),
   ]);
   const parts = location.pathname.split('/').filter(Boolean);
   const bookId = parts[parts.indexOf('book') - 1];
   const book = CATALOG.find(book => book.id === bookId);
   if (!book || typeof window.showPage !== 'function') return;
   let redirecting = false;
-  const gameURL = new URL('../../game/?v=diagonal-gates-1', import.meta.url);
+  const gameURL = new URL('../../game/?v=guardian-inside-1', import.meta.url);
   const denyEntry = () => {
     if (redirecting) return;
     redirecting = true;
@@ -83,7 +83,7 @@ async function initializeCollection() {
   document.body.dataset.collectionMode = reviewing ? 'review' : 'mainline';
   // Return hints never grant access. All game readers now share the same shell.
   const returnURL = new URL(gameURL); returnURL.hash = reviewing ? 'shelf' : 'map';
-  const returnLabel = reviewing ? text.returnShelf : (await import('../worldmap-v4/text.js?v=diagonal-gates-1')).T.returnJourney;
+  const returnLabel = reviewing ? text.returnShelf : (await import('../worldmap-v4/text.js?v=guardian-inside-1')).T.returnJourney;
   // Reuse the top-left slot; another landscape toolbar would cover narration.
   const returnLink = document.querySelector('.top > a') || document.createElement('a');
   returnLink.classList.add('collection-reader-return');

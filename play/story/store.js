@@ -1,4 +1,4 @@
-import { STORY_SCENES,canonicalStoryId } from './data.js?v=diagonal-gates-1';
+import { STORY_SCENES,canonicalStoryId } from './data.js?v=guardian-inside-1';
 
 // Presentation only. Never reads or writes completion, bookmarks or eligibility.
 export const STORY_STORAGE_KEY = 'sutrazen.play.story.v1';

@@ -1,0 +1,145 @@
+{
+  "result": "pass",
+  "baseline": "e8a57847a410eb15c295a3a3e2e1583dd1db6ff4",
+  "chromium": {
+    "result": "pass",
+    "fixture": "Isolated synthetic valid completion histories",
+    "javascriptErrors": [],
+    "httpErrors": [],
+    "cases": [
+      {
+        "stage": 7,
+        "viewport": [
+          1600,
+          1000
+        ],
+        "guardianAndBodyGateNativeClicks": true,
+        "originalThoughtAndArt": true,
+        "effectsFollowSmallerBear": true,
+        "progressExactAndOnlyGuardianThoughtAcknowledged": true
+      },
+      {
+        "stage": 7,
+        "viewport": [
+          1164,
+          634
+        ],
+        "guardianAndBodyGateNativeClicks": true,
+        "originalThoughtAndArt": true,
+        "effectsFollowSmallerBear": true,
+        "progressExactAndOnlyGuardianThoughtAcknowledged": true
+      },
+      {
+        "stage": 7,
+        "viewport": [
+          390,
+          844
+        ],
+        "guardianAndBodyGateNativeClicks": true,
+        "originalThoughtAndArt": true,
+        "effectsFollowSmallerBear": true,
+        "progressExactAndOnlyGuardianThoughtAcknowledged": true
+      },
+      {
+        "stage": 7,
+        "viewport": [
+          844,
+          390
+        ],
+        "guardianAndBodyGateNativeClicks": true,
+        "originalThoughtAndArt": true,
+        "effectsFollowSmallerBear": true,
+        "progressExactAndOnlyGuardianThoughtAcknowledged": true
+      },
+      {
+        "stage": 14,
+        "viewport": [
+          1600,
+          1000
+        ],
+        "guardianAndBodyGateNativeClicks": true,
+        "originalThoughtAndArt": true,
+        "effectsFollowSmallerBear": true,
+        "progressExactAndOnlyGuardianThoughtAcknowledged": true
+      },
+      {
+        "stage": 14,
+        "viewport": [
+          1164,
+          634
+        ],
+        "guardianAndBodyGateNativeClicks": true,
+        "originalThoughtAndArt": true,
+        "effectsFollowSmallerBear": true,
+        "progressExactAndOnlyGuardianThoughtAcknowledged": true
+      },
+      {
+        "stage": 14,
+        "viewport": [
+          390,
+          844
+        ],
+        "guardianAndBodyGateNativeClicks": true,
+        "originalThoughtAndArt": true,
+        "effectsFollowSmallerBear": true,
+        "progressExactAndOnlyGuardianThoughtAcknowledged": true
+      },
+      {
+        "stage": 14,
+        "viewport": [
+          844,
+          390
+        ],
+        "guardianAndBodyGateNativeClicks": true,
+        "originalThoughtAndArt": true,
+        "effectsFollowSmallerBear": true,
+        "progressExactAndOnlyGuardianThoughtAcknowledged": true
+      }
+    ]
+  },
+  "webkitGTK": {
+    "result": "pass",
+    "engine": "WebKitGTK2.54.3",
+    "base": "http://127.0.0.1:3037",
+    "release": "guardian-inside-1",
+    "TLSVerification": true,
+    "cases": [
+      {
+        "stage": 7,
+        "viewport": [
+          1164,
+          634
+        ],
+        "smallerBearNativeThoughtAndBodyGate": true,
+        "rawCollectionUnchanged": true
+      },
+      {
+        "stage": 14,
+        "viewport": [
+          447,
+          844
+        ],
+        "smallerBearNativeThoughtAndBodyGate": true,
+        "rawCollectionUnchanged": true
+      }
+    ]
+  },
+  "preservation": {
+    "result": "pass",
+    "baseline": "e8a57847a410eb15c295a3a3e2e1583dd1db6ff4",
+    "onlyThreePresentationSlotsChange": true,
+    "cacheOnlyFiles": 62,
+    "oldArtAndPortraitByteExact": true,
+    "allOldRasterAndArchivesUnchanged": true,
+    "allFourteenReaderChangesAreOnlyBridgeQuery": true,
+    "openingPrologueContentVersionsAndReaderRefreshUnchanged": true,
+    "thoughtStoryAndReadingLogicUnchanged": true,
+    "generatedEntrySyntaxAndDiff": "pass"
+  },
+  "independentVisualReview": "Stage7/14: smaller bear feet inside the left wall; body doorway and central garden clear; native bear/body-gate hit tests pass.",
+  "limitations": [
+    "WebKitGTK is not physical iPad Safari; packaged app untested.",
+    "Existing labels retain pointer-events:none, and clicks outside the gate button may reach the city outline."
+  ],
+  "releaseProof": "Exact merge SHA, managed Pages and normal-TLS live checks recorded in the PR."
+}

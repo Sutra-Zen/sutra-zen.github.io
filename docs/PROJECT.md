@@ -1,5 +1,9 @@
 # SutraZen project context
 
+## Smaller gatekeeper inside the city (2026-11-29)
+
+The same bear gatekeeper is about22% smaller and70 world pixels higher, now108×153 at(565,460). Both later mindfulness effects follow the same centre and scale. Artwork, portrait, thought, gates, other scenery and progression remain. Game dependency queries use guardian-inside-1; opening/prologue content versions and reader refresh policy retain their previous values because their content is unchanged. See [focused validation](play/guardian-inside/README.md); exact release proof belongs to the PR.
+
 ## Diagonal city gates follow their wall planes (2026-11-29)
 
 Four side gates now use two newly painted complementary, strongly foreshortened views, keeping pillars upright and wall feet aligned to the four diagonal wall segments. Original PNG atlases and north/south gates remain. The bear and Jhana garden, including their effect slots, move slightly to keep entrances and scenery visible. Labels, source inspection, fourteen-stage growth, dialogue and reading state remain. Game queries use diagonal-gates-1. See [implementation and focused validation](play/diagonal-gates/README.md); exact release proof belongs to the PR.
