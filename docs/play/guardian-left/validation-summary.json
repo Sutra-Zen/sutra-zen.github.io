@@ -1,0 +1,146 @@
+{
+  "result": "pass",
+  "baseline": "c69c97c030e33e42149a866f8ab5ef48f2bf7fbd",
+  "releaseQuery": "guardian-left-1",
+  "onlyRuntimeSemanticChange": "Guardian x650 to620; y420 and138×195 unchanged",
+  "scope": {
+    "result": "pass",
+    "baseline": "c69c97c030e33e42149a866f8ab5ef48f2bf7fbd",
+    "onlyRuntimeSemanticChange": "Guardian x650→620; y420,138×195 and all other slots unchanged",
+    "cacheOnlyFiles": 62,
+    "originalBooksAssetsStorySaveGrowthEligibilityAndOtherPlacements": "unchanged after dependency query normalization",
+    "gameEntryOfflineSyntaxDiff": "pass"
+  },
+  "chromium": {
+    "flows": 6,
+    "stages": [
+      7,
+      14
+    ],
+    "viewports": [
+      [
+        844,
+        390
+      ],
+      [
+        1164,
+        634
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "modes": [
+      "initial",
+      "minimum-cover",
+      "native-zoom-in"
+    ],
+    "sourceAlphaScans": 18,
+    "sourceSampleWorldStep": 0.25,
+    "opaqueBearGateOverlapSamples": 0,
+    "opaqueBearInsideEitherGateLabelSamples": 0,
+    "nativeGuardianThoughts": 12,
+    "nativeBothGateSourceInspectors": 24,
+    "readingBytesUnchanged": true,
+    "cityOnlyGuardianThoughtSeenAcknowledged": true,
+    "javascriptErrors": [],
+    "httpErrors": []
+  },
+  "webkit": {
+    "result": "pass",
+    "engine": "WebKitGTK2.54.3",
+    "base": "http://127.0.0.1:3037",
+    "release": "guardian-left-1",
+    "TLSVerification": true,
+    "cases": [
+      {
+        "stage": 7,
+        "viewport": [
+          1164,
+          634
+        ],
+        "bear": [
+          620,
+          420,
+          138,
+          195
+        ],
+        "nativeAlphaCollisionCheck": [
+          {
+            "samples": 5412,
+            "gate": "[data-city-slot=gate-sw]",
+            "opaqueCollisionHits": 0
+          },
+          {
+            "samples": 2673,
+            "gate": "[data-city-slot=gate-nw]",
+            "opaqueCollisionHits": 0
+          }
+        ],
+        "bothGateLabelsClear": true,
+        "nativeBearAndBothGateClicks": true,
+        "readingBytesUnchanged": true
+      },
+      {
+        "stage": 14,
+        "viewport": [
+          844,
+          390
+        ],
+        "bear": [
+          620,
+          420,
+          138,
+          195
+        ],
+        "nativeAlphaCollisionCheck": [
+          {
+            "samples": 9548,
+            "gate": "[data-city-slot=gate-sw]",
+            "opaqueCollisionHits": 0
+          },
+          {
+            "samples": 4716,
+            "gate": "[data-city-slot=gate-nw]",
+            "opaqueCollisionHits": 0
+          }
+        ],
+        "bothGateLabelsClear": true,
+        "nativeBearAndBothGateClicks": true,
+        "readingBytesUnchanged": true
+      },
+      {
+        "stage": 14,
+        "viewport": [
+          447,
+          844
+        ],
+        "bear": [
+          620,
+          420,
+          138,
+          195
+        ],
+        "nativeAlphaCollisionCheck": [
+          {
+            "samples": 9548,
+            "gate": "[data-city-slot=gate-sw]",
+            "opaqueCollisionHits": 0
+          },
+          {
+            "samples": 4716,
+            "gate": "[data-city-slot=gate-nw]",
+            "opaqueCollisionHits": 0
+          }
+        ],
+        "bothGateLabelsClear": true,
+        "nativeBearAndBothGateClicks": true,
+        "readingBytesUnchanged": true
+      }
+    ]
+  },
+  "artworkAndOtherCityPlacements": "Unchanged; no new art or pixel processing",
+  "platformLimit": "Linux Chromium and WebKitGTK; no physical iPad Safari or packaged-app test",
+  "publication": "Exact merge SHA, managed Pages and live validation recorded in PR after publication."
+}
