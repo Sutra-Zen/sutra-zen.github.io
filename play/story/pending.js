@@ -1,4 +1,4 @@
-import {STORY_SCENES,canonicalStoryId} from './data.js?v=path-label-1';
+import {STORY_SCENES,canonicalStoryId} from './data.js?v=still-pool-1';
 // A presentation checkpoint only, never reading or completion rights.
 export const STORY_PENDING_KEY='sutrazen.play.story-pending.v1';
 export const STORY_PENDING_SESSION_KEY='sutrazen.play.story-pending.session.v1';

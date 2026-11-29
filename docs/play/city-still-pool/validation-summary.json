@@ -1,0 +1,134 @@
+{
+  "result": "pass",
+  "baseline": "f6a5b88d4d2315f20f63fb18d8070b0e8a024603",
+  "releaseQuery": "still-pool-1",
+  "fixture": "Isolated synthetic completed-book histories; no user progress or achievements inferred",
+  "scope": {
+    "result": "pass",
+    "baseline": "f6a5b88d4d2315f20f63fb18d8070b0e8a024603",
+    "cacheOnlyFiles": 62,
+    "catalogOnlyChanges": "Bear 565,460 to 640,420; pool 330x190 to 240x120; remove concentration halo",
+    "cssOnlyChanges": "One wall-caption rule and early-stage fallback; road rule and font unchanged",
+    "otherArtworkSpritesAndOriginalRaster": "exact",
+    "newPoolOriginalSHA256": "b274fced19f9979b980cf15eb8dc2c20c4e57cbaec4a8cc0862befe0988e6a10",
+    "original14Books": "Only HTML bridge-query normalization; data/text/illustrations exact",
+    "storyEndingGrowthAndReadingStateLogic": "exact after dependency-query normalization",
+    "generatedEntryOfflineSyntaxDiff": "pass"
+  },
+  "chromium": {
+    "cityFlows": 15,
+    "actualRewardNotices": 2,
+    "targetLabelChecks": 87,
+    "opaqueForegroundArtSampleHits": 0,
+    "coveredWhiteGlyphPixels": 0,
+    "nativeGateInspectors": 84,
+    "nativeRoadInspectors": 28,
+    "nativePoolInspectors": 8,
+    "nativeBearThoughts": 12,
+    "targetCityCaption": "right666 centerY730, fixed80px two-line sign; stages2–6 use centerY800.042",
+    "bear": "Full 108×153 box at640,420 remains disjoint from SW/NW gate boxes and NW mind-gate label at initial, minimum cover and zoomed view",
+    "pool": "Actual new independent empty-pool PNG inspected: one water basin, no cats/characters. City label, module title, inspector and real reward notice all四禪靜水; no active original jhanas atlas or faculty-concentration effect.",
+    "collectionAndCityProgress": "Reading bytes unchanged throughout; city state unchanged except the single allowed guardian thoughtSeen ID in city actor cases",
+    "visualReview": "Reviewed stage7 minimum844x390 and actual phone reward notice; two-line city sign is readable, shifted bear clears the diagonal gates and mind label, reward shows one quiet pool",
+    "platformLimit": "Headless Linux Chromium; no physical iPad Safari or packaged-app test"
+  },
+  "javascriptErrors": [],
+  "httpErrors": [],
+  "webkit": {
+    "engine": "WebKitGTK2.54.3",
+    "cases": [
+      {
+        "stage": 5,
+        "viewport": [
+          1164,
+          634
+        ],
+        "cityLabel": {
+          "right": 666.0000128495066,
+          "width": "80px",
+          "text": "城界與五陰觀察角",
+          "font": "14px",
+          "twoLines": true,
+          "centreY": 800.1299085115132
+        },
+        "bearClearOfBodyGateAndMindLabel": null,
+        "singlePoolNewImageAndName": null,
+        "nativeBodyGateAndBearOrPoolInspector": true,
+        "collectionRawUnchanged": true
+      },
+      {
+        "stage": 7,
+        "viewport": [
+          1164,
+          634
+        ],
+        "cityLabel": {
+          "right": 666.0000128495066,
+          "width": "80px",
+          "text": "城界與五陰觀察角",
+          "font": "14px",
+          "twoLines": true,
+          "centreY": 730.0986842105264
+        },
+        "bearClearOfBodyGateAndMindLabel": true,
+        "singlePoolNewImageAndName": null,
+        "nativeBodyGateAndBearOrPoolInspector": true,
+        "collectionRawUnchanged": true
+      },
+      {
+        "stage": 14,
+        "viewport": [
+          447,
+          844
+        ],
+        "cityLabel": {
+          "right": 666.0000008030942,
+          "width": "80px",
+          "text": "城界與五陰觀察角",
+          "font": "13px",
+          "twoLines": true,
+          "centreY": 730.1973684210527
+        },
+        "bearClearOfBodyGateAndMindLabel": true,
+        "singlePoolNewImageAndName": true,
+        "nativeBodyGateAndBearOrPoolInspector": true,
+        "collectionRawUnchanged": true
+      }
+    ],
+    "skippedCheckValue": null,
+    "nativeInteraction": "Body gate at all stages; guardian from stage7; new pool at stage14; source/title/content verified"
+  },
+  "additionalMinimumScaleAudit": {
+    "stages": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      14
+    ],
+    "viewport": [
+      844,
+      390
+    ],
+    "cameraScale": 0.5175,
+    "cityCaptionVsOtherLabelsAndNPCIntersections": 0
+  },
+  "independentScopeAudit": "Pass: 62 files have only dependency/navigation cache queries; authored books, story, save logic, eligibility, other art and gates preserved",
+  "builds": {
+    "generatedGameEntry": "pass",
+    "sevenFactorsOfflineArchive": "pass; unchanged 6675334 bytes / 30 files",
+    "changedJavaScriptSyntax": "pass",
+    "gitDiffCheck": "pass"
+  },
+  "art": {
+    "originalPNG": "play/city/modules/assets/jhana-still-pool-concept.png",
+    "sha256": "b274fced19f9979b980cf15eb8dc2c20c4e57cbaec4a8cc0862befe0988e6a10",
+    "byteExactImagegenOriginal": true,
+    "imagePixelPostprocessing": false,
+    "visualContent": "One clear stone-rim water pool; no cats or other characters"
+  },
+  "platformLimit": "Linux Chromium and WebKitGTK; no physical iPad Safari or packaged-app test",
+  "publication": "Record exact merge SHA, managed Pages result and live verification in the associated PR after publication."
+}

@@ -1,3 +1,13 @@
+# 四禪靜水、守門熊右上與城界字牌貼牆（2026-11-29）
+
+接續PR118 main `f6a5b88d4d2315f20f63fb18d8070b0e8a024603`。作者要求城界字牌上移碰牆，熊往右上且不碰身門／意門字牌，四禪模組去「庭園」、去貓，只留單水池。imagegen依舊四景風格繪出一池清水／石岸的新透明PNG，原件逐byte存 `jhana-still-pool-concept.png`，SHA `b274fced19f9979b980cf15eb8dc2c20c4e57cbaec4a8cc0862befe0988e6a10`；原atlas、舊sprite與書內貓圖保持。現用jhana_garden key轉新pool，(1310,185)圖框240×120，刪此模組定光圈；城池／reward／說明改「四禪靜水」，description改一池靜水延伸意象。海圖地名與原78場劇本不改。
+
+熊改(640,420)、108×153不變，圖框與身門分開，意門字牌可見，允許覆蓋四大garden左緣。城界字牌改右anchor666、Y730／寬80px、兩行居中、左右padding4、原字級；早期第2–6階昏沉仍在牆角，保留Y800，第7階起貼牆。未改道路字牌上一版right825／bottom634。原retired果位、城外夥伴／五根樹、NPC退城14階、閱讀／結局規則保持。遊戲依賴與city CSS query改still-pool-1，14讀本HTML只改bridge query，片頭內容／readerRefresh版本保持。
+
+詳[本輪驗證](play/city-still-pool/README.md)。延續既有直接發布授權；exact-SHA Pages與正式站證據記於PR。WebKitGTK非實體iPadSafari，App封裝未測。
+
+---
+
 # 舌門後兩塊字牌與四禪庭園留白（2026-11-29）
 
 接續PR117 main `65a8f010b8924f2ee7ca7855f25e7a06c828e65b`。作者指出舌門洞內殘字、四禪庭園碰右上樹林。確認同一處疊有八正道／十善業道「道路與善行生活」，以及「城界與五陰觀察角」兩牌；只移前者仍會留下後者。本輪CSS個別定位：道路牌右邊x824.98／底邊y634.01固定（圖框left54.46%／top38.94%），城界牌右邊x650.03、中心y800.04（left35.58%／top102.18%），各自transform origin確保marker文字縮放時不朝舌門擴張。原字、字級、門／路原圖與其slot不變。

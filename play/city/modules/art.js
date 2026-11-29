@@ -1,7 +1,7 @@
 // Genuine watercolor sprite atlas coordinates; original PNGs remain intact.
 // Geometry is in source-image pixels. All labels live in HTML, not this art.
 const resolveAsset = path => new URL(path, import.meta.url).href;
-export const ART_VERSION = '2026-11-29-diagonal-gates-1';
+export const ART_VERSION = '2026-11-29-still-pool-1';
 export const WORLD_SIZE = Object.freeze({width:1600,height:900});
 export const ART_MANIFEST = Object.freeze({
   "ground": {
@@ -161,6 +161,19 @@ export const ART_MANIFEST = Object.freeze({
     "bytes": 860820,
     "sha256": "be8d73410f827f45e6d8039ac005114d2e9f81a61a8fc02b618ca6e8c2d15bd2",
     "originalOutput": "/workspace/generated_images/exec-0be9aaee-bd3e-4def-a69f-605dc2d39f51.png",
+    "alphaExtrema": [
+      0,
+      255
+    ]
+  },
+  "still_pool": {
+    "path": "assets/jhana-still-pool-concept.png",
+    "width": 1586,
+    "height": 992,
+    "mode": "RGBA",
+    "bytes": 1530966,
+    "sha256": "b274fced19f9979b980cf15eb8dc2c20c4e57cbaec4a8cc0862befe0988e6a10",
+    "originalOutput": "/workspace/generated_images/exec-659256ae-6dec-4e4e-b0ce-d851aa6610af.png",
     "alphaExtrema": [
       0,
       255
@@ -894,26 +907,26 @@ const spriteRecords = {
     ]
   },
   "jhana_garden": {
-    "asset": "jhanas",
-    "x": 22,
-    "y": 53,
-    "w": 1203,
-    "h": 1145,
-    "width": 1203,
-    "height": 1145,
-    "atlasWidth": 1254,
-    "atlasHeight": 1254,
+    "asset": "still_pool",
+    "x": 83,
+    "y": 187,
+    "w": 1416,
+    "h": 614,
+    "width": 1416,
+    "height": 614,
+    "atlasWidth": 1586,
+    "atlasHeight": 992,
     "cellRect": [
       0,
       0,
-      1254,
-      1254
+      1586,
+      992
     ],
     "alpha32Bounds": [
-      30,
-      61,
-      1217,
-      1190
+      91,
+      195,
+      1491,
+      793
     ]
   },
   "companion_owl": {

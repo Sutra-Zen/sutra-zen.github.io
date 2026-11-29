@@ -11,7 +11,9 @@
 /* Keep the road caption on its inner paving, clear of the south gate. */
 .mod-city__placed-art[data-city-slot="noble-path"] .mod-city__world-label{left:54.46%;top:38.94%;bottom:auto;transform:translate(-100%,-100%) scale(var(--wm-marker-scale,1));transform-origin:100% 100%}
 /* Its right edge stays left of the gate, including when marker text scales up. */
-.mod-city__placed-art[data-city-slot="city-outline"] .mod-city__world-label{left:35.58%;top:102.18%;bottom:auto;transform:translate(-100%,-50%) scale(var(--wm-marker-scale,1));transform-origin:100% 50%}
+.mod-city__placed-art[data-city-slot="city-outline"] .mod-city__world-label{left:37.1154%;top:92.029%;bottom:auto;width:80px;box-sizing:border-box;padding:4px;white-space:normal;text-align:center;transform:translate(-100%,-50%) scale(var(--wm-marker-scale,1));transform-origin:100% 50%}
+/* Early sloth visitors still occupy this wall corner; keep the sign below them. */
+.mod-city:is([data-city-growth-stage="2"],[data-city-growth-stage="3"],[data-city-growth-stage="4"],[data-city-growth-stage="5"],[data-city-growth-stage="6"]) [data-city-slot="city-outline"] .mod-city__world-label{top:102.18%}
 .wm-is-overview .mod-city__world-label{--wm-marker-scale:1}
 .mod-city__placed-art[data-city-slot="four-elements-garden"] .mod-city__world-label{top:0;bottom:auto;transform:translate(-50%,-105%) scale(var(--wm-marker-scale,1))}
 .mod-city__npc .mod-city__actor-art{transform-origin:50% 84%;animation:mod-city-sway 5.4s ease-in-out infinite alternate}

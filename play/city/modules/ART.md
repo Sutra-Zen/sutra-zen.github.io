@@ -1,5 +1,7 @@
 # 模組化城池：透明彩繪素材與座標
 
+> 2026-11-29 四禪靜水與牆邊字牌：`jhana_garden` 改用獨立 `jhana-still-pool-concept.png`，只有一池清水與石岸，沒有貓／庭園／額外光圈；城池／通知／說明均名「四禪靜水」。池仍在(1310,185)，圖框240×120，原四景atlas及各分景sprite保持作歷史來源。念熊改(640,420)、108×153，避開身門整個圖框與意門字牌。城界字牌右邊固定world666，第7階起中心Y730貼牆，80px兩行、原字級、左右padding4；第2–6階仍Y800避昏沉名牌。道路字牌前輪位置不動。
+
 > 2026-11-29 舌門字牌避讓：道路的「道路與善行生活」移到內側路面、右邊固定於世界x824.98、底邊固定y634.01；原本也被同一座門遮住的「城界與五陰觀察角」移至左下岸邊，右邊固定x650.03、垂直中心y800.04。transform origin讓文字隨鏡頭縮放時仍保留這些邊界，不移道路／城門原圖。四禪庭園與定光效同步往左50世界像素至(1310,185)，原尺寸保持。
 
 > 2026-11-29 城外景物配置：移除熊的 `faculty-mindfulness`／`awakening-mindfulness` 兩個光環slot。四禪庭園改(1360,185)、330×190，其定光效同點；五根五力樹改(1480,545)、230×170。七覺支六位夥伴分布於城外草地與河岸，念熊仍在城內。原果位導覽以 `retired:true`、空slots撤除畫面／inventory／通知，穩定ID保留給舊備份及十四階段；原PNG與provenance不刪改。
@@ -37,6 +39,7 @@ CITY_MODULE_ART = {ground, sprites, ...sprites};
 | `assets/buildings-atlas-concept.png` | 1536×1024，4×3 | 十二種地基／章節物件；列界 y=0、341、683、1024。 |
 | `assets/cast-atlas-concept.png` | 1536×1024，3×2 | 城主、念守門人、黑白使、三花使、獨立開卷、雙使合組。 |
 | `assets/jhanas-atlas-concept.png` | 1254×1254，2×2 | 四個既有四禪譬喻的小景。 |
+| `assets/jhana-still-pool-concept.png` | 1586×992，RGBA | 現用四禪靜水：單一無人物水池；原件逐byte保存，僅SVG viewBox取顯示範圍。 |
 | `assets/hindrances-atlas-concept.png` | 1254×1254，2×2 | 貪欲、瞋恚、昏沉、掉悔四位角色。 |
 | `assets/companions-atlas-concept.png` | 1536×1024，3×2 | 貓頭鷹、兔、藍鳥、龜、蓮花、鹿；念沿用同一位守門人。 |
 | `assets/mindfulness-bear-gatekeeper-fullbody-concept.png` | 1024×1536，RGBA | 作者選用的完整念守門熊；城池全身與角色心聲胸像同源，心聲以SVG viewBox取臉／肩部，PNG逐byte保持。 |
@@ -60,7 +63,7 @@ CITY_MODULE_ART = {ground, sprites, ...sprites};
 | 四正勤 | `effort_garden` 四種照料狀態的花床。 |
 | 安那般那與止觀 | `calm_messenger`、`insight_messenger`、`messenger_pair`、`scroll`、`bamboo`；`messengers` 為兩使合組加卷軸附件。 |
 | 四如意足 | `endeavor_boat` 空舟，沒有把旅人烙在船上。 |
-| 四禪 | `jhana_bath/spring/lotus/cloth` 四個完整小景；`jhana_garden` 為四景總覽。 |
+| 四禪 | 現用 `jhana_garden` 為單一無人物靜水池；`jhana_bath/spring/lotus/cloth` 四個舊小景只保留來源，不再組成現用模組。 |
 | 五根五力 | `faculties_links` 五色花／根裝飾，實際連動仍呼應既有區域；不複製念或另蓋定力建築。 |
 | 七覺支 | `companion_owl/rabbit/bird/turtle/lotus/deer` 六位既有夥伴；念由既有 `mindfulness_guard` 延續。 |
 | 四向四果與十結 | `fruition_guide` 河岸回望平台、白花與鬆開繩意象；不表示玩家已得果。 |

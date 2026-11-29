@@ -1,5 +1,9 @@
 # SutraZen project context
 
+## Single still-water pool and wall-side keeper (2026-11-29)
+
+The city Jhana module is now「四禪靜水」with one newly painted empty pool, replacing the four kitten vignettes in the scene/reward preview and removing its concentration halo. The old atlas and original picture book remain. The bear moves to(640,420), keeping its size and clearing the body gate and mind-gate caption. The city-outline caption becomes a narrow two-line plate against the wall at right666/Y730 from stage7, retaining lower Y800 for early sloth visitors in stages2–6. Road captions and the previous exterior layout remain. Dependency/CSS queries use still-pool-1. See [implementation and verification](play/city-still-pool/README.md); exact release proof belongs to the PR.
+
 ## South-gate label clearance and garden margin (2026-11-29)
 
 Two HTML captions overlapped behind the south gate: the Eightfold/Wholesome Path label and the city-outline label. Scoped CSS moves the road caption to the inner paving and the outline caption left of the gate, with fixed bottom/right transform pivots as text scales. Gate/path artwork and all wording remain. The Jhana garden and its effect move50 world pixels left to(1310,185), keeping their size and a margin from the upper-right woodland. Dependency and city CSS queries use path-label-1. See [focused verification](play/city-path-label/README.md); exact release proof belongs to the PR.
