@@ -37,7 +37,7 @@ export const rewardDefinitions = Object.freeze([
   reward('effort_garden', 'right-effort', '城中善巧照料花園', 'extended', ['five-aggregates', 'right-effort'], { canonicalElements: [], extendedElements: ['預防、拔草、播種與照料活動'] }),
   reward('calm_insight_messengers', 'anapana', '止觀雙使與安靜呼吸場景', 'mixed', ['five-aggregates', 'anapana'], { canonicalElements: ['calm_insight_messengers'], extendedElements: ['呼吸竹林與相伴溪流'] }),
   reward('endeavor_boat', 'iddhipada', '調心小舟', 'extended', ['iddhipada'], { canonicalElements: [], extendedElements: ['欲、勤、心、觀的小舟提示'] }),
-  reward('jhana_garden', 'four-jhanas', '四禪靜水庭園', 'extended', ['five-aggregates', 'four-jhanas'], { canonicalElements: [], extendedElements: ['澡粉團、湧泉池、蓮花池與白布覆身的既有譬喻'], feedbackLabel: '讀本完成' }),
+  reward('jhana_garden', 'four-jhanas', '四禪靜水', 'extended', ['five-aggregates', 'four-jhanas'], { canonicalElements: [], extendedElements: ['單一靜水池，作為四禪讀本的延伸場景'], feedbackLabel: '讀本完成' }),
   reward('faculties_links', 'five-roots-powers', '五根五力樹', 'extended', ['five-aggregates', 'five-roots-powers'], { canonicalElements: [], extendedElements: ['既有信、勤、念、定、慧區域逐一聯動'], sourceReference: '《雜阿含經》646；緣起輪回顧為教材延伸' }),
   reward('awakening_companions', 'seven-factors', '七覺支夥伴與調整用功', 'extended', ['five-aggregates', 'seven-factors'], { canonicalElements: [], extendedElements: ['念守門人與六位既有夥伴；昏沉及浮動時的調整'] }),
   reward('fruition_guide', FINAL_BOOK_ID, '四向四果與十結導覽', 'extended', [FINAL_BOOK_ID], { canonicalElements: [], extendedElements: ['河岸、花與繫縛的既有繪本意象'], feedbackLabel: '導覽開放' }),

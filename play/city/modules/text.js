@@ -13,7 +13,7 @@ export const MODULE_COPY = Object.freeze({
   effort_garden: {title:'四正勤照料花園',description:'以預防、拔草、播種及持續照料，回看四正勤的善巧努力。'},
   calm_insight_messengers: {title:'止觀雙使與呼吸場景',description:'止、觀雙使與安靜的呼吸場景隨閱讀顯現；完整城喻仍依各相關讀本與城景齊備呈現。'},
   endeavor_boat: {title:'調心小舟',description:'港灣中的調心小舟，帶我們回看欲、勤、心、觀及鬆緊調整的故事。'},
-  jhana_garden: {title:'四禪靜水庭園',description:'澡粉團、湧泉池、蓮花池及白布覆身的既有譬喻庭園隨閱讀顯現。'},
+  jhana_garden: {title:'四禪靜水',description:'一池靜水隨閱讀顯現，回看四禪的修習。'},
   faculties_links: {title:'五根五力樹',description:'信、勤、念、定、慧區域隨已讀內容相互呼應；尚缺的來源讀本不會自動補齊。'},
   awakening_companions: {title:'七覺支夥伴',description:'念-守門人與貓頭鷹、兔子、藍鳥、烏龜、蓮花、小鹿六位夥伴協調城景；念仍是原來的守門人。'},
   fruition_guide: {title:'果位與十結導覽',description:'既有河岸、花與繫縛意象的導覽場景隨閱讀顯現；這是讀本完成的回饋，不表示取得果位。'},

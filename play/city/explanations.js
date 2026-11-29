@@ -57,7 +57,7 @@ export const MODULE_EXPLANATIONS = Object.freeze({
   effort_garden: extended('四正勤・照料花園', '預防、拔草、播種與持續照料，呈現防惡、斷惡、生善、增善。'),
   calm_insight_messengers: messengers,
   endeavor_boat: extended('四如意足・調心小舟', '回看欲、勤、心、觀，以及鬆緊調整的故事。'),
-  jhana_garden: extended('四禪・靜水庭園', '澡粉團、湧泉、蓮花池與白布覆身，回看四禪的四個譬喻。'),
+  jhana_garden: extended('四禪靜水', '以一池靜水，回顧四禪的修習。'),
   faculties_links: extended('五根五力', '信、精進、念、定、慧，隨已讀內容相互呼應。'),
   awakening_companions: extended('七覺支', '念、擇法、精進、喜、輕安、定、捨，幫助我們依心的狀態調整用功。'),
   fruition_guide: extended('四向四果與十結', '回看修學的方向、果位與十結的教法。'),

@@ -165,6 +165,19 @@
         0,
         255
       ]
+    },
+    "still_pool": {
+      "path": "assets/jhana-still-pool-concept.png",
+      "width": 1586,
+      "height": 992,
+      "mode": "RGBA",
+      "bytes": 1530966,
+      "sha256": "b274fced19f9979b980cf15eb8dc2c20c4e57cbaec4a8cc0862befe0988e6a10",
+      "originalOutput": "/workspace/generated_images/exec-659256ae-6dec-4e4e-b0ce-d851aa6610af.png",
+      "alphaExtrema": [
+        0,
+        255
+      ]
     }
   },
   "spriteRects": {
@@ -877,26 +890,26 @@
       ]
     },
     "jhana_garden": {
-      "asset": "jhanas",
-      "x": 22,
-      "y": 53,
-      "w": 1203,
-      "h": 1145,
-      "width": 1203,
-      "height": 1145,
-      "atlasWidth": 1254,
-      "atlasHeight": 1254,
+      "asset": "still_pool",
+      "x": 83,
+      "y": 187,
+      "w": 1416,
+      "h": 614,
+      "width": 1416,
+      "height": 614,
+      "atlasWidth": 1586,
+      "atlasHeight": 992,
       "cellRect": [
         0,
         0,
-        1254,
-        1254
+        1586,
+        992
       ],
       "alpha32Bounds": [
-        30,
-        61,
-        1217,
-        1190
+        91,
+        195,
+        1491,
+        793
       ]
     },
     "companion_owl": {
@@ -1402,5 +1415,32 @@
       }
     }
   },
-  "diagonalGateUpdateProvenance": "diagonal-gates-concept.provenance.json"
+  "diagonalGateUpdateProvenance": "diagonal-gates-concept.provenance.json",
+  "previousJhanaGarden": {
+    "source": "Original jhanas-atlas-concept.png retained unchanged",
+    "spriteRect": {
+      "asset": "jhanas",
+      "x": 22,
+      "y": 53,
+      "w": 1203,
+      "h": 1145,
+      "width": 1203,
+      "height": 1145,
+      "atlasWidth": 1254,
+      "atlasHeight": 1254,
+      "cellRect": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "alpha32Bounds": [
+        30,
+        61,
+        1217,
+        1190
+      ]
+    }
+  },
+  "stillPoolUpdateProvenance": "jhana-still-pool-concept.provenance.json"
 }
