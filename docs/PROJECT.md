@@ -1,5 +1,9 @@
 # SutraZen project context
 
+## Diagonal city gates follow their wall planes (2026-11-29)
+
+Four side gates now use two newly painted complementary, strongly foreshortened views, keeping pillars upright and wall feet aligned to the four diagonal wall segments. Original PNG atlases and north/south gates remain. The bear and Jhana garden, including their effect slots, move slightly to keep entrances and scenery visible. Labels, source inspection, fourteen-stage growth, dialogue and reading state remain. Game queries use diagonal-gates-1. See [implementation and focused validation](play/diagonal-gates/README.md); exact release proof belongs to the PR.
+
 ## Separate module notice after ordinary chapter dialogue (2026-11-29)
 
 Chapters1–13 now finish their original spoken outro before a separate portrait-free module notice with only「回到地圖」. Returning, refreshing or visiting city/shelf keeps the map free; the next new entry starts only after an explicit selection. Pending dialogue/notice still resumes, and the first arrival and final masked-Mara ending gate remain. Original78-event data is intact;13 derived UI checkpoints handle notice refresh/backups without additional reading rights. Game queries use completion-notice-1. See [current flow and validation](play/completion-notice/README.md); exact release proof belongs to the PR.

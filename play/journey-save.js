@@ -1,11 +1,11 @@
 // Coordinate game-only reading and city layout without changing reader policy.
-import {store,SESSION_FALLBACK_KEY} from './collection/store.js?v=completion-notice-1';
-import {validateCollectionState} from './collection/migrations.js?v=completion-notice-1';
-import {cityStore,validateCityBackup} from './city/modules/store.js?v=completion-notice-1';
-import {routeMetadata} from './route/metadata.js?v=completion-notice-1';
-import {storyStore,validateStoryState} from './story/store.js?v=completion-notice-1';
-import {pendingStory,validatePendingStory} from './story/pending.js?v=completion-notice-1';
-import {clearFirstCompletionReceipt} from './story/completion-receipt.js?v=completion-notice-1';
+import {store,SESSION_FALLBACK_KEY} from './collection/store.js?v=diagonal-gates-1';
+import {validateCollectionState} from './collection/migrations.js?v=diagonal-gates-1';
+import {cityStore,validateCityBackup} from './city/modules/store.js?v=diagonal-gates-1';
+import {routeMetadata} from './route/metadata.js?v=diagonal-gates-1';
+import {storyStore,validateStoryState} from './story/store.js?v=diagonal-gates-1';
+import {pendingStory,validatePendingStory} from './story/pending.js?v=diagonal-gates-1';
+import {clearFirstCompletionReceipt} from './story/completion-receipt.js?v=diagonal-gates-1';
 
 export const JOURNEY_BACKUP_FORMAT='sutrazen.journey';
 export const JOURNEY_BACKUP_VERSION=3;

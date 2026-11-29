@@ -1,4 +1,4 @@
-import { STORY_UI } from './data.js?v=completion-notice-1';
+import { STORY_UI } from './data.js?v=diagonal-gates-1';
 
 // Presentation only. Reading eligibility, completion and saved story flags are
 // owned by the caller; this stage never writes storage or advances the story.

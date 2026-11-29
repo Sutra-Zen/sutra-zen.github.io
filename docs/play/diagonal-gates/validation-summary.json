@@ -1,0 +1,147 @@
+{
+  "result": "pass",
+  "baseline": "0136a934fb6913d8b17027f861b9388db892d992",
+  "fixture": "Isolated valid synthetic completed-book histories, not newly earned achievements",
+  "chromium": {
+    "cases": 16,
+    "nativeGateInspections": 96,
+    "stages": [
+      3,
+      7,
+      11,
+      14
+    ],
+    "viewports": [
+      [
+        1164,
+        634
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        844,
+        390
+      ],
+      [
+        1600,
+        1000
+      ]
+    ],
+    "javascriptErrors": [],
+    "httpErrors": [],
+    "nativePanAndWheelZoom": true,
+    "collectionAndCityStateUnchanged": true,
+    "fourSideDoorwaysAndLabels": "visually inspected and natively clickable"
+  },
+  "webkitGTK": {
+    "engine": "WebKitGTK2.54.3",
+    "cases": [
+      {
+        "stage": 3,
+        "requestedViewport": [
+          1164,
+          634
+        ],
+        "actualViewport": [
+          1164,
+          634
+        ],
+        "sixNativeGateInspections": true,
+        "rawCollectionUnchanged": true,
+        "newFourDiagonalSource": true
+      },
+      {
+        "stage": 7,
+        "requestedViewport": [
+          1164,
+          634
+        ],
+        "actualViewport": [
+          1164,
+          634
+        ],
+        "sixNativeGateInspections": true,
+        "rawCollectionUnchanged": true,
+        "newFourDiagonalSource": true
+      },
+      {
+        "stage": 14,
+        "requestedViewport": [
+          1600,
+          1000
+        ],
+        "actualViewport": [
+          1600,
+          1000
+        ],
+        "sixNativeGateInspections": true,
+        "rawCollectionUnchanged": true,
+        "newFourDiagonalSource": true
+      },
+      {
+        "stage": 14,
+        "requestedViewport": [
+          390,
+          844
+        ],
+        "actualViewport": [
+          447,
+          844
+        ],
+        "sixNativeGateInspections": true,
+        "rawCollectionUnchanged": true,
+        "newFourDiagonalSource": true
+      },
+      {
+        "stage": 14,
+        "requestedViewport": [
+          844,
+          390
+        ],
+        "actualViewport": [
+          844,
+          390
+        ],
+        "sixNativeGateInspections": true,
+        "rawCollectionUnchanged": true,
+        "newFourDiagonalSource": true
+      }
+    ],
+    "nativeGateInspections": 30,
+    "browserMinimumWidth": 447
+  },
+  "preservation": {
+    "result": "pass",
+    "baseline": "0136a934fb6913d8b17027f861b9388db892d992",
+    "cacheOnlyFiles": 62,
+    "protectedOriginalFiles": 1435,
+    "fourteenReaderContent": "exact after bridge-query normalization",
+    "nonGateSpriteRecords": "exact",
+    "northSouthGatesAndAllOldArt": "exact",
+    "original78EventStoryAndReaderLayout": "exact",
+    "newOriginalPNG": {
+      "path": "assets/diagonal-gates-concept.png",
+      "width": 2172,
+      "height": 724,
+      "mode": "RGBA",
+      "bytes": 860820,
+      "sha256": "be8d73410f827f45e6d8039ac005114d2e9f81a61a8fc02b618ca6e8c2d15bd2",
+      "originalOutput": "/workspace/generated_images/exec-0be9aaee-bd3e-4def-a69f-605dc2d39f51.png",
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    "newAtlasAlphaAndCellSeparation": "pass",
+    "newSpriteAndHistoricalProvenance": "exact",
+    "changedJavaScriptSyntax": "pass",
+    "generatedGameEntry": "pass"
+  },
+  "limitations": [
+    "WebKitGTK is not physical iPad Safari. No packaged app was tested.",
+    "Existing stage14 blue bird partially covers the north frontal gate lower doorway/label; its upper arch remains natively clickable. The four diagonal gates pass without this obstruction."
+  ],
+  "releaseProof": "Exact merge SHA, managed Pages run and normal-TLS live verification recorded in the release PR."
+}
