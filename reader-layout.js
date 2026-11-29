@@ -14,6 +14,7 @@
   const referenceRatio = 1.8;
   const defaultRatio = Number(document.currentScript?.dataset.artRatio) || referenceRatio;
   const verseBody = scripture.querySelector('.verse-body');
+  const verse = scripture.querySelector('#verse');
   const top = document.querySelector('.top');
   const position = document.querySelector('.position');
   const links = document.querySelector('.reading-links');
@@ -166,6 +167,12 @@
       else if (!inCaption && summary.parentElement === summaryBand)
         summaryParent.insertBefore(summary, summaryNext?.parentElement === summaryParent ? summaryNext : null);
       summaryBand.hidden = !inCaption;
+    }
+    if (illustrated && landscape.matches && verse) {
+      const body = verse.querySelector('.chinese-paraphrase,.scripture-card blockquote') || verse;
+      const css = getComputedStyle(body);
+      const lineHeight = parseFloat(css.lineHeight) || parseFloat(css.fontSize) * 1.4;
+      set('--reader-verse-three-lines', lineHeight * 3 + 'px');
     }
     const rect = scene.getBoundingClientRect();
     let target;

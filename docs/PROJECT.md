@@ -1,5 +1,9 @@
 # SutraZen project context
 
+## Three-line scripture overlays (2026-11-29)
+
+Illustrated landscape pages cap the original scripture scroll host at three actual body-line heights, with titles, notes and multiple cards sharing the budget. Short passages keep their natural height; long passages remain fully scrollable. The shared layout measures nested card body text where needed, without changing fonts, artwork size, narration, Heart Sutra/endings, portrait flow or game state. All fourteen readers and the Seven Factors offline package use three-line-verse-1. See [implementation and focused validation](readers/three-line-scripture/README.md); exact release evidence belongs to the PR.
+
 ## Immersive reader overlays (2026-11-29)
 
 The author-approved mockup is applied through the shared layout/CSS in all fourteen readers. Landscape artwork uses its largest uncropped size; actual gutters hold controls, which compact to44px edge targets when space is insufficient, following the author's preference to preserve image size. One/two-line captions and scripture backgrounds size naturally over the image at66% black, and longer text remains scrollable. All original buttons/IDs/hrefs and collection listeners remain; portrait uses natural document flow without an empty three-line caption minimum. Heart Sutra vertical text, complete text endings, long scripture cards, ultra-wide documents, masks and artwork labels retain their specialized behavior. Cache immersive-reader-1 and the Seven Factors offline package are synchronized. Actual1191 steps, artwork/content/progress and source guards remain; exact browser/Pages/live evidence belongs to the PR. Physical Safari is untested. See [layout and responsive limits](readers/immersive/README.md).
