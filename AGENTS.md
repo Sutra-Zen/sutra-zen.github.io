@@ -33,6 +33,7 @@ Maintain the SutraZen Buddhist learning website and its interactive picture book
 - Source sections use the shared source cards: scripture title, edition/translator, original Chinese/translated text button, annotated-guide or Pali-comparison button, provider labels and directly visible excerpts. Video screenshots are supplementary evidence, not replacements for scripture access.
 - End each book with the established editorial note explaining its actual Āgama/scripture basis and that interpretation follows the original scriptures, followed by the shared restart action. Keep「走入經藏的起點」without「溫柔」.
 - Do not let annotations obscure important artwork or scripture text.
+- In illustrated landscape readers, move only genuinely occluded web teaching labels clear of visible caption/scripture bands and controls. Preserve their native text, font, transform and source coordinates; apply a small independent CSS translate to the whole label, keeping window columns/order. Leave already visible labels beside their illustrated objects. Reset these adjustments outside landscape; do not move baked image text or full narrative/summary blocks. Treat any `limited` placement as unresolved during QA.
 - Avoid adding unnecessary signposts, labels, or UI elements.
 - Practice-map dialogs use the shared `map-topic-resources.css` cards in this order:「專頁說明」「翻頁繪本」「繪本影片」(lavender / blue / coral). Preserve concise descriptions, link subtopics to their existing parent resources, and label overview links explicitly when they lead to the shelf/video sections.
 

@@ -255,6 +255,9 @@ body.reader-unified-controls {
   --reader-safe-top:env(safe-area-inset-top,0px);
   --reader-safe-bottom:env(safe-area-inset-bottom,0px);
 }
+body.reader-unified-controls .page.reader-immersive #art-frame [data-reader-label-shift] {
+  translate:var(--reader-label-shift-x,0px) var(--reader-label-shift-y,0px);
+}
 @media (orientation:portrait) {
   body.reader-unified-controls .page:is(.reader-stable-artwork,.reader-framed-heart) .scene :is(#caption,#reader-summary-caption) {
     min-height:0;
