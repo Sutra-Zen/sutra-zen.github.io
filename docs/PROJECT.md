@@ -1,5 +1,9 @@
 # SutraZen project context
 
+## South-gate label clearance and garden margin (2026-11-29)
+
+Two HTML captions overlapped behind the south gate: the Eightfold/Wholesome Path label and the city-outline label. Scoped CSS moves the road caption to the inner paving and the outline caption left of the gate, with fixed bottom/right transform pivots as text scales. Gate/path artwork and all wording remain. The Jhana garden and its effect move50 world pixels left to(1310,185), keeping their size and a margin from the upper-right woodland. Dependency and city CSS queries use path-label-1. See [focused verification](play/city-path-label/README.md); exact release proof belongs to the PR.
+
 ## Clearer city interior and exterior scenery (2026-11-29)
 
 The bear's two mindfulness halos are removed. The Jhana garden and visible Five Roots/Five Powers tree occupy the right exterior grass, while the six awakening companions spread outside the walls; the bear stays inside. The fruition guide is retired from scene, inventory and reward feedback, retaining its stable ID for old backups and fourteen-stage NPC growth. The final completion notice no longer claims a new guide appeared. Original art, books, dialogue and ending eligibility remain. Dependency queries use city-exterior-1. See [layout and focused validation](play/city-exterior/README.md); exact release proof belongs to the PR.

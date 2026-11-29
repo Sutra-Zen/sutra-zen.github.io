@@ -1,6 +1,6 @@
-import {CATALOG} from '../../collection/catalog.js?v=city-exterior-1';
-import {routeOrder,rewardDefinitions} from '../../route/data.js?v=city-exterior-1';
-import {MODULE_COPY,MODULE_SLOT_LABELS} from './text.js?v=city-exterior-1';
+import {CATALOG} from '../../collection/catalog.js?v=path-label-1';
+import {routeOrder,rewardDefinitions} from '../../route/data.js?v=path-label-1';
+import {MODULE_COPY,MODULE_SLOT_LABELS} from './text.js?v=path-label-1';
 
 // Fixed world-space slots. x/y are image centres, widths/heights are world
 // pixels; only module IDs are saved, never these coordinates or translated text.
@@ -40,12 +40,12 @@ const placements={
   effort_garden:{requires:['city_body'],slots:[slot('effort-garden',1110,735,320,'effort_garden',23,{height:180})]},
   calm_insight_messengers:{requires:['city_body'],slots:[slot('calm-insight-messengers',930,510,205,'messengers',46,{height:170,actorId:'messengers'})]},
   endeavor_boat:{requires:[],slots:[slot('endeavor-boat',245,790,210,'endeavor_boat',28,{height:150})]},
-  jhana_garden:{requires:['city_body'],slots:[slot('jhana-garden',1360,185,330,'jhana_garden',18,{height:190})]},
+  jhana_garden:{requires:['city_body'],slots:[slot('jhana-garden',1310,185,330,'jhana_garden',18,{height:190})]},
   faculties_links:{requires:['city_body'],slots:[
     slot('faculties-decoration',1480,545,230,'faculties_links',24,{height:170}),
     slot('faculty-faith',250,490,210,'faculty_glow',37,{effect:'faith',requires:['confidence_harbor']}),
     slot('faculty-effort',1110,735,220,'faculty_glow',37,{effect:'effort',requires:['effort_garden']}),
-    slot('faculty-concentration',1360,185,240,'faculty_glow',37,{effect:'concentration',requires:['jhana_garden']}),
+    slot('faculty-concentration',1310,185,240,'faculty_glow',37,{effect:'concentration',requires:['jhana_garden']}),
     slot('faculty-wisdom',180,680,205,'faculty_glow',37,{effect:'wisdom',requires:['truth_dock']}),
     slot('faculty-conditions-link',1280,430,180,'faculty_glow',37,{effect:'conditions',requires:['truth_dock','conditions_wheel']}),
   ]},
