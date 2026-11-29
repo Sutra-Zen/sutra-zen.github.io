@@ -246,3 +246,166 @@ body.reader-unified-controls .page.reader-framed-ending .scene > * {
     padding-inline:max(60px,var(--reader-ending-left),var(--reader-ending-right));
   }
 }
+
+/* Immersive illustrated pages: captions float over complete artwork. Picture
+   size uses available viewport space and its ratio, never caption length. */
+body.reader-unified-controls {
+  --reader-safe-left:env(safe-area-inset-left,0px);
+  --reader-safe-right:env(safe-area-inset-right,0px);
+  --reader-safe-top:env(safe-area-inset-top,0px);
+  --reader-safe-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (orientation:portrait) {
+  body.reader-unified-controls .page:is(.reader-stable-artwork,.reader-framed-heart) .scene :is(#caption,#reader-summary-caption) {
+    min-height:0;
+  }
+}
+@media (orientation:landscape) {
+  body.reader-side-controls .reader {
+    width:100%;max-width:none;height:100dvh;margin:0;padding:0;
+  }
+  body.reader-side-controls .page {height:100dvh}
+  body.reader-unified-controls .page:is(.reader-immersive,.reader-framed-heart) .scene {
+    width:100%;height:100%;max-width:none;margin:0;
+  }
+  body.reader-unified-controls .page.reader-immersive .scene #art-frame,
+  body.reader-unified-controls .page.reader-framed-heart .scene .scripture {
+    top:50%;left:50%;right:auto;bottom:auto;transform:translate(-50%,-50%);
+  }
+  body.reader-unified-controls .page:is(.reader-immersive,.reader-framed-heart) .scene :is(#caption,#reader-summary-caption) {
+    position:absolute;top:0;bottom:auto;
+    left:var(--reader-picture-inset,60px);right:var(--reader-picture-inset,60px);
+    width:auto;height:auto;min-height:0;max-height:40dvh;
+    margin:0;padding:8px var(--reader-caption-right,14px) 8px var(--reader-caption-left,14px);
+    background:rgb(0 0 0 / 66%);color:#fffdf8;
+    font-size:clamp(1rem,3.5dvh,1.25rem);line-height:1.4;
+    overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;
+    z-index:4;
+  }
+  body.reader-unified-controls .page.reader-immersive .scene #reader-summary-caption {
+    top:var(--reader-caption-natural-height,0px);
+    max-height:max(44px,calc(40dvh - var(--reader-caption-natural-height,0px)));
+  }
+  body.reader-unified-controls .page.reader-immersive #art-summary {
+    padding-left:max(4%,calc(var(--reader-control-left,6px) + var(--reader-control-width,48px) - var(--reader-picture-inset,0px) + 12px));
+    padding-right:max(4%,calc(var(--reader-control-right,6px) + var(--reader-control-width,48px) - var(--reader-picture-inset,0px) + 12px));
+  }
+  body.reader-unified-controls .page.reader-immersive .scene .scripture {
+    position:absolute;top:auto;bottom:0;
+    left:var(--reader-picture-inset,60px);right:var(--reader-picture-inset,60px);
+    display:block;width:auto;height:auto;min-height:0;max-height:40dvh;
+    margin:0;padding:8px var(--reader-verse-right,14px) 8px var(--reader-verse-left,14px);border:0;
+    background:rgb(0 0 0 / 66%);color:#fffdf8;overflow:hidden;z-index:4;
+  }
+  body.reader-unified-controls .page.reader-immersive .scene .verse-body {
+    display:block;width:100%;height:auto;min-height:0;max-height:calc(40dvh - 16px);
+    overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;
+  }
+  body.reader-unified-controls .page.reader-immersive .scripture > #source-link {display:none}
+  body.reader-unified-controls .page.reader-framed-heart .scene .scripture {
+    padding:var(--reader-heart-top-pad,16px) var(--reader-heart-side-pad,16px) 16px;
+  }
+  body.reader-unified-controls .page.reader-framed-heart #verse {
+    inline-size:calc(var(--reader-art-height) - var(--reader-heart-top-pad,16px) - 16px);
+  }
+  body.reader-unified-controls .page.reader-framed-ending .scene {
+    height:100%;padding:16px max(72px,var(--reader-ending-right)) 16px max(72px,var(--reader-ending-left));
+  }
+
+  /* Keep original buttons, IDs, select, hrefs and collection listeners. */
+  body.reader-side-controls .top {
+    position:fixed;inset:var(--reader-return-top,max(8px,var(--reader-safe-top,0px))) auto auto var(--reader-control-left,6px);
+    width:var(--reader-control-width,48px);height:auto;min-height:0;
+    margin:0;padding:0;display:block;background:transparent;z-index:30;
+  }
+  body.reader-side-controls .top > span {display:none}
+  body.reader-unified-controls.reader-side-controls .top > a,
+  body.reader-side-controls .controls :is(#previous,#next),
+  body.reader-side-controls .controls .position,
+  body.reader-side-controls #open-verse,
+  body.reader-side-controls .reading-links a {
+    box-sizing:border-box;min-width:44px;min-height:44px;
+    border:1px solid #c5c7c999;border-radius:9px;
+    background:rgb(29 31 34 / 94%);color:#fffdf8;text-decoration:none;
+    white-space:normal;overflow-wrap:anywhere;word-break:normal;
+    text-align:center;line-height:1.25;
+  }
+  body.reader-unified-controls.reader-side-controls .top > a {
+    display:flex;align-items:center;justify-content:center;width:100%;padding:7px 3px;
+    font-size:clamp(.82rem,2.9dvh,1rem);
+  }
+  body.reader-side-controls .controls {
+    position:fixed;inset:0;display:block;width:100%;height:100%;max-width:none;
+    margin:0;padding:0;border:0;background:transparent;pointer-events:none;z-index:25;
+  }
+  body.reader-side-controls .controls :is(#previous,#next) {
+    position:absolute;top:50%;bottom:auto;transform:translateY(-50%);
+    display:flex;flex-direction:column;align-items:center;justify-content:center;
+    width:var(--reader-control-width,48px);height:auto;min-height:max(60px,8dvh);
+    padding:7px 3px;pointer-events:auto;font-size:1.5rem;
+  }
+  body.reader-side-controls .controls #previous {top:var(--reader-previous-top,50%);left:var(--reader-control-left,6px);right:auto}
+  body.reader-side-controls .controls #next {top:var(--reader-next-top,50%);right:var(--reader-control-right,6px);left:auto}
+  body.reader-side-controls .controls :is(#previous,#next) .portrait-label {
+    display:block;order:2;font-size:.78rem;
+  }
+  body.reader-side-controls .controls #next:is(.reader-restart,.restart,.collection-reader-finish) {
+    font-size:1rem;
+  }
+  body.reader-side-controls .controls .position {
+    position:absolute;inset:var(--reader-position-top,max(8px,var(--reader-safe-top,0px))) var(--reader-control-right,6px) auto auto;
+    display:grid;gap:4px;width:var(--reader-control-width,48px);
+    padding:6px 3px;pointer-events:auto;
+  }
+  body.reader-side-controls .position #page-select {
+    position:absolute;inset:-1px;width:calc(100% + 2px);height:calc(100% + 2px);
+    min-width:44px;min-height:44px;padding:0;opacity:0;cursor:pointer;
+  }
+  body.reader-side-controls .position .contents-label {display:block;font-size:.9rem;white-space:normal}
+  body.reader-side-controls .position #position-text {font-size:clamp(.65rem,2.7dvh,.8rem);line-height:1.25}
+  body.reader-side-controls .reading-links {
+    position:fixed;inset:auto auto var(--reader-links-bottom,max(8px,var(--reader-safe-bottom,0px))) var(--reader-control-left,6px);
+    display:flex;flex-direction:column;gap:6px;align-items:stretch;
+    width:var(--reader-control-width,48px);margin:0;padding:0;
+    pointer-events:none;z-index:30;
+  }
+  body.reader-side-controls .reading-links a {
+    display:flex;align-items:center;justify-content:center;width:100%;
+    min-height:44px;padding:6px 3px;font-size:clamp(.78rem,2.8dvh,.94rem);pointer-events:auto;
+  }
+  body.reader-side-controls #open-verse {
+    position:fixed;inset:auto var(--reader-control-right,6px) var(--reader-verse-bottom,max(8px,var(--reader-safe-bottom,0px))) auto;
+    display:block;width:var(--reader-control-width,48px);height:auto;min-height:max(60px,7dvh);
+    margin:0;padding:7px 3px;font-size:clamp(.82rem,2.9dvh,1rem);z-index:30;
+  }
+  body.reader-side-controls :is(.controls button,.top a,.reading-links a,#open-verse) {touch-action:manipulation}
+  body.reader-side-controls :is(.controls button,.top a,.reading-links a,#open-verse):focus-visible {
+    outline:3px solid #f4cf94;outline-offset:2px;
+  }
+  /* When the picture leaves no gutters, retain its size and use compact edge
+     controls. Text insets follow their real bounds; targets remain >=44px. */
+  body.reader-unified-controls.reader-compact-controls .top > a {padding:4px 2px;font-size:.78rem}
+  body.reader-compact-controls .controls :is(#previous,#next) {
+    min-height:48px;padding:4px 2px;font-size:1.25rem;
+  }
+  body.reader-compact-controls .controls :is(#previous,#next) .portrait-label {font-size:.66rem}
+  body.reader-compact-controls .controls #next:is(.reader-restart,.restart,.collection-reader-finish) {font-size:.85rem}
+  body.reader-compact-controls .controls .position {gap:3px;padding:4px 2px}
+  body.reader-compact-controls .position .contents-label {font-size:.8rem}
+  body.reader-compact-controls .position #position-text {font-size:.6rem;line-height:1.15}
+  body.reader-compact-controls .reading-links {gap:4px}
+  body.reader-compact-controls .reading-links a {padding:4px 2px;font-size:.72rem}
+  body.reader-compact-controls #open-verse {min-height:44px;padding:4px 2px;font-size:.78rem}
+}
+@media (orientation:landscape) and (max-height:500px) {
+  body.reader-unified-controls .page:is(.reader-immersive,.reader-framed-heart) .scene :is(#caption,#reader-summary-caption) {
+    padding-block:4px;
+  }
+}
+@media (orientation:landscape) and (max-height:340px) {
+  body.reader-side-controls .controls :is(#previous,#next),body.reader-side-controls #open-verse {
+    min-height:44px;padding:4px 3px;
+  }
+  body.reader-side-controls .reading-links {gap:4px}
+  body.reader-side-controls .reading-links a {padding:4px 3px;font-size:.75rem}
+}

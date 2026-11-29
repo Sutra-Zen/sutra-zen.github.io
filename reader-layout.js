@@ -49,20 +49,71 @@
   const set = (name, value) => {
     if (scene.style.getPropertyValue(name) !== value) scene.style.setProperty(name, value);
   };
+  const setGlobal = (name, value) => {
+    if (document.body.style.getPropertyValue(name) !== value) document.body.style.setProperty(name, value);
+  };
   const shown = element => element && !element.hidden && element.getClientRects().length &&
     getComputedStyle(element).visibility !== 'hidden';
-  function inset(element, side, rect) {
-    if (!shown(element)) return 12;
+  function textInset(element, side, pictureLeft, pictureRight) {
+    if (!shown(element)) return 14;
     const box = element.getBoundingClientRect();
-    if (box.bottom < rect.top || box.top > rect.bottom) return 12;
-    return Math.max(12, side === 'left' ? box.right - rect.left + 10 : rect.right - box.left + 10);
+    return Math.max(14, side === 'left' ? box.right - pictureLeft + 8 : pictureRight - box.left + 8);
   }
-  function verticalSpace(elements, side, rect) {
-    return Math.max(0, ...elements.filter(shown).map(element => {
-      const box = element.getBoundingClientRect();
-      return (side === 'top' ? box.bottom - rect.top : rect.bottom - box.top) + 8;
-    }));
+  function placeSideControls(illustrated) {
+    const labels = [];
+    if (illustrated && landscape.matches) {
+      const walker = document.createTreeWalker(frame, NodeFilter.SHOW_TEXT);
+      let node;
+      while ((node = walker.nextNode())) {
+        const parent = node.parentElement;
+        if (!node.textContent.trim() || !shown(parent) ||
+          parent.closest('[hidden],[aria-hidden="true"],script,style,#caption-sizer,.caption-sizer')) continue;
+        const clip = {left:0, top:0, right:innerWidth, bottom:innerHeight};
+        for (let element = parent; element && element !== frame.parentElement; element = element.parentElement) {
+          const css = getComputedStyle(element), box = element.getBoundingClientRect();
+          if (/hidden|clip|auto|scroll/.test(css.overflowX)) {
+            clip.left = Math.max(clip.left, box.left);clip.right = Math.min(clip.right, box.right);
+          }
+          if (/hidden|clip|auto|scroll/.test(css.overflowY)) {
+            clip.top = Math.max(clip.top, box.top);clip.bottom = Math.min(clip.bottom, box.bottom);
+          }
+        }
+        const range = document.createRange();range.selectNodeContents(node);
+        for (const box of range.getClientRects()) {
+          const rect = {left:Math.max(clip.left, box.left), right:Math.min(clip.right, box.right),
+            top:Math.max(clip.top, box.top), bottom:Math.min(clip.bottom, box.bottom)};
+          if (rect.right > rect.left && rect.bottom > rect.top) labels.push(rect);
+        }
+      }
+    }
+    const bodyStyle = getComputedStyle(document.body);
+    const safeTop = parseFloat(bodyStyle.getPropertyValue('--reader-safe-top')) || 0;
+    const safeBottom = parseFloat(bodyStyle.getPropertyValue('--reader-safe-bottom')) || 0;
+    const placed = [];
+    const slots = [
+      [top, '--reader-return-top', 'top'], [position, '--reader-position-top', 'top'],
+      [links, '--reader-links-bottom', 'bottom'], [openVerse, '--reader-verse-bottom', 'bottom'],
+      [previous, '--reader-previous-top', 'middle'], [next, '--reader-next-top', 'middle']
+    ];
+    for (const [element, name, edge] of slots) {
+      if (!shown(element)) continue;
+      const box = element.getBoundingClientRect(), half = box.height / 2;
+      const preferred = edge === 'top' ? Math.max(8, safeTop) + half :
+        edge === 'bottom' ? innerHeight - Math.max(8, safeBottom) - half : innerHeight / 2;
+      let center = preferred;
+      if (landscape.matches && labels.length) {
+        const obstacles = [...labels, ...placed].filter(rect => rect.right + 6 > box.left && rect.left - 6 < box.right);
+        const fits = value => value - half >= safeTop + 4 && value + half <= innerHeight - safeBottom - 4 &&
+          obstacles.every(rect => value + half + 6 <= rect.top || value - half - 6 >= rect.bottom);
+        const candidates = [preferred, ...obstacles.flatMap(rect => [rect.top - half - 8, rect.bottom + half + 8])];
+        center = candidates.filter(fits).sort((a, b) => Math.abs(a - preferred) - Math.abs(b - preferred))[0] ?? preferred;
+      }
+      placed.push({left:box.left, right:box.right, top:center - half, bottom:center + half});
+      const offset = edge === 'bottom' ? innerHeight - center - half : edge === 'top' ? center - half : center;
+      setGlobal(name, offset + 'px');
+    }
   }
+
   function ratio() {
     if (art.complete && art.naturalWidth && art.naturalHeight) return art.naturalWidth / art.naturalHeight;
     const known = Number(frame.style.getPropertyValue('--art-ratio-number'));
@@ -81,6 +132,9 @@
     toggle('reader-standard-layout', legacy);
     toggle('reader-bands', legacy && landscape.matches && illustrated);
     toggle('reader-stable-artwork', illustrated);
+    toggle('reader-immersive', landscape.matches && illustrated);
+    document.body.classList.toggle('reader-side-controls', landscape.matches);
+    if (!landscape.matches) document.body.classList.remove('reader-compact-controls');
     toggle('reader-framed-heart', heart);
     toggle('reader-framed-ending', ending);
     if (!heart) toggle('reader-heart-fits', false);
@@ -116,37 +170,55 @@
     const rect = scene.getBoundingClientRect();
     let target;
     if (landscape.matches) {
-      // These bands depend on the viewport/font, never this page's line count.
-      const base = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16;
-      const capFont = Math.min(base * 1.25, Math.max(base, innerHeight * .035));
-      const capLine = capFont * 1.4;
-      const verseLine = Math.min(base * 1.125, Math.max(base * .94, innerHeight * .033)) * 1.4;
-      // The same viewport uses one budget across every book and page. The
-      // measured captions fit two lines once 36 em plus control gutters fit;
-      // narrower views reserve three, with longer text still scrollable.
-      const captionLines = scene.clientWidth < 36 * capFont + 168 ? 3 : 2;
-      const capSpace = Math.max(64, capLine * captionLines + 16 + capFont * .5, verticalSpace([top, position], 'top', rect));
-      const verseSpace = Math.max(60, verseLine * 2 + 10, verticalSpace([links, openVerse], 'bottom', rect));
-      const area = Math.max(1, scene.clientHeight - capSpace - verseSpace);
+      // Prioritize the complete picture. If it leaves too little side space,
+      // compact the controls against the screen edges instead of shrinking art.
+      const bodyStyle = getComputedStyle(document.body);
+      const safeLeft = parseFloat(bodyStyle.getPropertyValue('--reader-safe-left')) || 0;
+      const safeRight = parseFloat(bodyStyle.getPropertyValue('--reader-safe-right')) || 0;
+      target = Math.min(rect.height, rect.width / frameRatio);
+      const pictureHeight = Math.min(target, rect.width / frameRatio);
+      const pictureWidth = pictureHeight * frameRatio;
+      const gutter = Math.max(0, (innerWidth - pictureWidth) / 2);
+      const compact = Math.min(gutter - safeLeft, gutter - safeRight) < 60;
+      document.body.classList.toggle('reader-compact-controls', compact);
+      const controlWidth = compact ? 44 : Math.min(112, gutter - 12);
+      const controlLeft = Math.max(safeLeft + 4, (gutter - controlWidth) / 2);
+      const controlRight = Math.max(safeRight + 4, (gutter - controlWidth) / 2);
+      setGlobal('--reader-rail-space', gutter + 'px');
+      setGlobal('--reader-control-width', controlWidth + 'px');
+      setGlobal('--reader-control-left', controlLeft + 'px');
+      setGlobal('--reader-control-right', controlRight + 'px');
+      const pictureLeft = rect.left + (rect.width - pictureWidth) / 2;
+      const pictureRight = pictureLeft + pictureWidth;
+      set('--reader-picture-inset', Math.max(0, pictureLeft - rect.left) + 'px');
+      set('--reader-caption-left', textInset(top, 'left', pictureLeft, pictureRight) + 'px');
+      set('--reader-caption-right', textInset(position, 'right', pictureLeft, pictureRight) + 'px');
+      set('--reader-verse-left', textInset(links, 'left', pictureLeft, pictureRight) + 'px');
+      set('--reader-verse-right', textInset(openVerse, 'right', pictureLeft, pictureRight) + 'px');
+      const capHeight = shown(caption) ? caption.getBoundingClientRect().height : 0;
+      set('--reader-caption-natural-height', capHeight + 'px');
+      const summaryHeight = shown(summaryBand) ? summaryBand.getBoundingClientRect().height : 0;
+      const capSpace = capHeight + summaryHeight;
+      const verseSpace = !heart && shown(scripture) ? scripture.getBoundingClientRect().height : 0;
       set('--reader-caption-space', capSpace + 'px');
-      set('--reader-caption-lines', String(captionLines));
       set('--reader-scripture-space', verseSpace + 'px');
-      set('--reader-image-space', area + 'px');
-      set('--reader-caption-left', inset(top, 'left', rect) + 'px');
-      set('--reader-caption-right', inset(position, 'right', rect) + 'px');
-      set('--reader-verse-left', inset(links, 'left', rect) + 'px');
-      set('--reader-verse-right', inset(openVerse, 'right', rect) + 'px');
-      set('--reader-ending-left', Math.max(inset(top, 'left', rect), inset(previous, 'left', rect)) + 'px');
-      set('--reader-ending-right', Math.max(inset(position, 'right', rect), inset(next, 'right', rect)) + 'px');
-      target = Math.min(area, Math.max(1, scene.clientWidth - 112) / referenceRatio);
+      set('--reader-image-space', rect.height + 'px');
+      set('--reader-ending-left', Math.max(gutter + 12, controlLeft + controlWidth + 12) + 'px');
+      set('--reader-ending-right', Math.max(gutter + 12, controlRight + controlWidth + 12) + 'px');
+      set('--reader-heart-top-pad', Math.max(16, capSpace - (rect.height - pictureHeight) / 2 + 16) + 'px');
+      set('--reader-heart-side-pad', Math.max(16, controlLeft + controlWidth - pictureLeft + 8,
+        pictureRight - innerWidth + controlRight + controlWidth + 8) + 'px');
     } else {
       // Portrait remains a scrolling document; long captions never lose text.
       target = scene.clientWidth / referenceRatio;
     }
-    const widthAvailable = Math.max(1, scene.clientWidth - (landscape.matches ? 112 : 0));
+    const widthAvailable = Math.max(1, scene.clientWidth);
     const height = Math.min(target, widthAvailable / frameRatio);
     set('--reader-target-art-height', target + 'px');
     set('--reader-art-height', height + 'px');
+    // Keep each control in its usual slot unless it covers an existing
+    // artwork label; then use the nearest clear vertical space.
+    placeSideControls(illustrated);
     if (heart && verseBody) {
       // Center the complete vertical text group when it fits. On small frames,
       // retain the original right-to-left start and reachable horizontal scroll.
