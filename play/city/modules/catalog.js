@@ -1,6 +1,6 @@
-import {CATALOG} from '../../collection/catalog.js?v=diagonal-gates-1';
-import {routeOrder,rewardDefinitions} from '../../route/data.js?v=diagonal-gates-1';
-import {MODULE_COPY,MODULE_SLOT_LABELS} from './text.js?v=diagonal-gates-1';
+import {CATALOG} from '../../collection/catalog.js?v=guardian-inside-1';
+import {routeOrder,rewardDefinitions} from '../../route/data.js?v=guardian-inside-1';
+import {MODULE_COPY,MODULE_SLOT_LABELS} from './text.js?v=guardian-inside-1';
 
 // Fixed world-space slots. x/y are image centres, widths/heights are world
 // pixels; only module IDs are saved, never these coordinates or translated text.
@@ -36,7 +36,7 @@ const placements={
   conditions_wheel:{requires:['city_body'],slots:[slot('conditions-wheel',1280,430,220,'conditions_wheel',21,{height:250})]},
   noble_path:{requires:['city_body'],slots:[slot('noble-path',800,660,560,'noble_path',12,{height:235})]},
   confidence_harbor:{requires:[],slots:[slot('confidence-harbor',250,490,290,'confidence_harbor',19,{height:210})]},
-  mindfulness_guard:{requires:['city_body','six_gates'],slots:[slot('mindfulness-guardian',565,530,138,'mindfulness_guard',46,{height:195,actorId:'guardian'})]},
+  mindfulness_guard:{requires:['city_body','six_gates'],slots:[slot('mindfulness-guardian',565,460,108,'mindfulness_guard',46,{height:153,actorId:'guardian'})]},
   effort_garden:{requires:['city_body'],slots:[slot('effort-garden',1110,735,320,'effort_garden',23,{height:180})]},
   calm_insight_messengers:{requires:['city_body'],slots:[slot('calm-insight-messengers',930,510,205,'messengers',46,{height:170,actorId:'messengers'})]},
   endeavor_boat:{requires:[],slots:[slot('endeavor-boat',245,790,210,'endeavor_boat',28,{height:150})]},
@@ -45,13 +45,13 @@ const placements={
     slot('faculties-decoration',800,440,210,'faculties_links',24,{height:145}),
     slot('faculty-faith',250,490,210,'faculty_glow',37,{effect:'faith',requires:['confidence_harbor']}),
     slot('faculty-effort',1110,735,220,'faculty_glow',37,{effect:'effort',requires:['effort_garden']}),
-    slot('faculty-mindfulness',565,530,155,'faculty_glow',47,{effect:'mindfulness',requires:['mindfulness_guard']}),
+    slot('faculty-mindfulness',565,460,122,'faculty_glow',47,{effect:'mindfulness',requires:['mindfulness_guard']}),
     slot('faculty-concentration',975,200,260,'faculty_glow',37,{effect:'concentration',requires:['jhana_garden']}),
     slot('faculty-wisdom',180,680,205,'faculty_glow',37,{effect:'wisdom',requires:['truth_dock']}),
     slot('faculty-conditions-link',1280,430,180,'faculty_glow',37,{effect:'conditions',requires:['truth_dock','conditions_wheel']}),
   ]},
   awakening_companions:{requires:['city_body'],inventoryAssetKey:'awakening_companions',slots:[
-    slot('awakening-mindfulness',565,530,155,'mindfulness_glow',48,{effect:'mindfulness',requires:['mindfulness_guard']}),
+    slot('awakening-mindfulness',565,460,122,'mindfulness_glow',48,{effect:'mindfulness',requires:['mindfulness_guard']}),
     slot('awakening-owl',620,250,108,'companion_owl',43,{height:120,actorId:'awakening-owl'}),
     slot('awakening-rabbit',620,655,108,'companion_rabbit',43,{height:120,actorId:'awakening-rabbit'}),
     slot('awakening-bird',795,245,98,'companion_bird',44,{height:100,actorId:'awakening-bird'}),

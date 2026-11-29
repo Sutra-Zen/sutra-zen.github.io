@@ -1,4 +1,4 @@
-import { routeOrder, rewardDefinitions, combinationScenes } from './data.js?v=diagonal-gates-1';
+import { routeOrder, rewardDefinitions, combinationScenes } from './data.js?v=guardian-inside-1';
 
 // Optional presentation-only metadata. Completion lives exclusively in the
 // existing collection store; no completed IDs or reader positions are copied here.
