@@ -421,3 +421,30 @@ body.reader-unified-controls .page.reader-immersive #art-frame [data-reader-labe
   body.reader-side-controls .reading-links {gap:4px}
   body.reader-side-controls .reading-links a {padding:4px 3px;font-size:.75rem}
 }
+
+
+/* A reversible picture view: keep artwork, labels, navigation and reading
+   progress intact while hiding only the illustrated page's reading bands. */
+.page.reader-subtitles-hidden :is(#caption,#reader-summary-caption,.scripture) {
+  display:none !important;
+}
+#toggle-subtitles { grid-column:1 / -1;touch-action:manipulation; }
+@media (orientation:portrait) {
+  body.reader-unified-controls.reader-has-subtitle-toggle .reader {
+    padding-bottom:calc(10rem + env(safe-area-inset-bottom,0px));
+  }
+}
+@media (orientation:landscape) {
+  body.reader-side-controls .controls #toggle-subtitles {
+    position:absolute;inset:auto var(--reader-control-right,6px) var(--reader-subtitles-bottom,64px) auto;
+    display:block;transform:none;
+    width:var(--reader-control-width,48px);height:auto;min-width:44px;min-height:44px;
+    margin:0;padding:7px 3px;border:1px solid #c5c7c999;border-radius:9px;
+    background:rgb(29 31 34 / 94%);color:#fffdf8;pointer-events:auto;
+    font-size:clamp(.78rem,2.8dvh,.94rem);line-height:1.25;
+    text-align:center;white-space:normal;overflow-wrap:anywhere;
+  }
+  body.reader-compact-controls .controls #toggle-subtitles {
+    padding:4px 2px;font-size:14px;
+  }
+}

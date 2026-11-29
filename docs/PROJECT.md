@@ -1,5 +1,9 @@
 # SutraZen project context
 
+## Reader subtitle visibility and direct image viewing (2026-11-29)
+
+All fourteen readers share「關閉字幕／打開字幕」on illustrated pages, hiding/restoring their upper narration and lower scripture without changing artwork size or content. The toggle sits above the fixed lower-right scripture action in landscape and occupies its own row in the portrait controls. Its choice survives page turns inside the open reader; reloading starts with subtitles visible. Heart Sutra, text-only summaries and endings keep their full content with no toggle. The seven former click/keyboard image-enlargement handlers and zoom cursors are removed; normal browser pinch zoom, image labels, comic focus and progress remain. Shared queries and seven affected book JS/CSS use subtitle-toggle-1; Seven Factors offline ZIP is rebuilt with matching assets/copy. See [implementation and validation](readers/subtitle-toggle/README.md); exact release proof belongs to the PR.
+
 ## Shore verse single-column reading order (2026-11-29)
 
 Eightfold page108 now displays the SA771 poem as four horizontal lines read top to bottom, with its source below. The compact landscape card sits slightly higher/right; portrait uses the upper-left half to keep the kitten clear. Text, typography, data, artwork, page109 summary and all110 steps remain. Only this book’s CSS and its cache query change to shore-four-lines-1; renderer/data retain shore-verse-1. See [current layout and verification](readers/shore-verse/README.md); exact publication proof belongs to the PR.

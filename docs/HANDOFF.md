@@ -1,3 +1,11 @@
+# 全繪本字幕顯示切換與移除點圖放大（2026-11-29）
+
+接續PR109 main `a701b2655a8365ab04cebc3fd6d3c625f663eb25`。作者要求原圖嵌字被上下字幕蓋住時可手動關閉字幕，按鍵改「打開字幕」可還原；同時關掉點圖片放大。shared在有原圖、非心經／純文字／結語頁提供切換，僅以class暫藏caption／reader-summary-caption／scripture，不改原文與renderer的hidden狀態。橫式新按鍵固定在右下經文鍵上方，已有經文／來源與地圖下角位置保持；直式置於原翻頁控制的獨立整行。狀態在開啟中的書內跨翻頁保留，重載預設字幕打開；切到純文字頁會保留正文並隱藏按鍵。圖片尺寸、教學疊字、漫畫聚焦／遮黑、正常pinch及進度規則保持。
+
+七本原有art.onclick／Enter／Space放大段、button role／tabindex／aria-haspopup／title與zoom游標已移除；其餘滑頁與經文dialog原樣，HTML未使用的image-dialog結構暫留不提供入口。14HTML共享query與七本renderer／CSS query改subtitle-toggle-1；Seven offline由原builder同步，目錄文案改翻頁與字幕切換。來源保護確認1191步、576個內容／canonical檔及337原圖、原進度和Google保持。Chromium共84次流程／252狀態（public與review三尺寸），56旋轉、12圖片總結與126純文字目標；WebKit28流程／84狀態與Seven解壓阻擋外部網路驗證通過，source hashes前後相同。新增獨立回歸腳本。詳[本輪驗證](readers/subtitle-toggle/README.md)。延續直接發布授權；exact-SHA Pages／正式站驗證以本輪PR為準，WebKitGTK非實體iPad Safari，App封裝未測。
+
+---
+
 # 八正道彼岸詩改四行單欄（2026-11-29）
 
 接續PR108 main `6cd8a69cb9fc571f84f227c175291886b8f6f9e9`。作者反映108頁左右兩組詩不易看出閱讀方向，改為由上到下四行、出處接在末行下方。DOM原四個p本來已按經句排序，本輪只調本書CSS：單欄、依內容收窄字框、橫式稍往上／右、直式上左半區，避免字框增高碰到小貓；文字／字級／原資料定位值不改。只有CSS query為shore-four-lines-1，data／JS保留shore-verse-1。

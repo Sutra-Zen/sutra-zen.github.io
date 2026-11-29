@@ -241,7 +241,6 @@ button, select { font: inherit; }
 /* Book 08 keeps the established stage; this handoff uses top-left image coordinates. */
 .art-overlay { transform:none; color:var(--label-color); text-align:var(--label-align); white-space:nowrap; line-height:1.2; }
 .art-overlay[data-color="black"] { text-shadow:0 1px 2px #fffc,0 0 3px #fff8; -webkit-text-stroke:0; }
-#art { cursor:zoom-in; }
 #summary-overlay { position:absolute; inset:0; container-type:inline-size; }
 .summary-row { position:absolute; left:2%; width:96%; margin:0; font-size:2.2cqw; font-weight:700; line-height:1.45; color:#fff; }
 #summary-text { padding:18px clamp(14px,3vw,30px); font-size:1.125rem; line-height:1.8; }

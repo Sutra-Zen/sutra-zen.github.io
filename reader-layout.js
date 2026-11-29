@@ -20,6 +20,19 @@
   const links = document.querySelector('.reading-links');
   const openVerse = document.querySelector('#open-verse');
   const previous = document.querySelector('#previous'), next = document.querySelector('#next');
+  const subtitleButton = document.createElement('button');
+  subtitleButton.id = 'toggle-subtitles';subtitleButton.type = 'button';
+  subtitleButton.textContent = '關閉字幕';subtitleButton.hidden = true;
+  if (!scripture.id) scripture.id = 'reader-scripture';
+  subtitleButton.setAttribute('aria-controls', 'caption ' + scripture.id);
+  subtitleButton.setAttribute('aria-expanded', 'true');
+  document.querySelector('.controls').append(subtitleButton);
+  // This viewing choice lasts within the open reader, without changing saves.
+  let subtitlesClosed = false;
+  subtitleButton.addEventListener('click', () => {
+    subtitlesClosed = !subtitlesClosed;
+    scheduleViewport();
+  });
   const outside = document.querySelector('#outside-labels');
   const summary = document.querySelector('#summary-text');
   const summaryParent = summary?.parentElement;
@@ -97,7 +110,7 @@
     }
     if (shown(scripture) && scripture.getBoundingClientRect().height > 1)
       safe.bottom = Math.min(safe.bottom, scripture.getBoundingClientRect().top - 6);
-    const controls = [...document.querySelectorAll('.top > a,.position,#previous,#next,.reading-links > a,#open-verse')]
+    const controls = [...document.querySelectorAll('.top > a,.position,#previous,#next,.reading-links > a,#open-verse,#toggle-subtitles')]
       .filter(shown).map(element => element.getBoundingClientRect());
     const overlap = (a, b, gap = 0) => a.left < b.right + gap && a.right > b.left - gap &&
       a.top < b.bottom + gap && a.bottom > b.top - gap;
@@ -213,6 +226,7 @@
     const placed = [];
     const slots = [
       [links, '--reader-links-bottom', 'bottom'], [openVerse, '--reader-verse-bottom', 'bottom'],
+      [subtitleButton, '--reader-subtitles-bottom', 'stack'],
       [top, '--reader-return-top', 'top'], [position, '--reader-position-top', 'top'],
       [previous, '--reader-previous-top', 'middle'], [next, '--reader-next-top', 'middle']
     ];
@@ -220,11 +234,12 @@
       if (!shown(element)) continue;
       const box = element.getBoundingClientRect(), half = box.height / 2;
       const preferred = edge === 'top' ? Math.max(8, safeTop) + half :
-        edge === 'bottom' ? innerHeight - Math.max(8, safeBottom) - half : innerHeight / 2;
+        edge === 'bottom' || edge === 'stack' ? innerHeight - Math.max(8, safeBottom) - half -
+          (edge === 'stack' && shown(openVerse) ? openVerse.getBoundingClientRect().height + 6 : 0) : innerHeight / 2;
       let center = preferred;
       // Bottom actions stay at the bottom on every page. Other controls may
       // make a small local adjustment, never travel to another part of a rail.
-      if (edge !== 'bottom' && landscape.matches && labels.length) {
+      if (edge !== 'bottom' && edge !== 'stack' && landscape.matches && (labels.length || placed.length)) {
         const obstacles = [...labels, ...placed].filter(rect => rect.right + 6 > box.left && rect.left - 6 < box.right);
         const fits = value => Math.abs(value - preferred) <= 64 &&
           value - half >= safeTop + 4 && value + half <= innerHeight - safeBottom - 4 &&
@@ -233,7 +248,7 @@
         center = candidates.filter(fits).sort((a, b) => Math.abs(a - preferred) - Math.abs(b - preferred))[0] ?? preferred;
       }
       placed.push({left:box.left, right:box.right, top:center - half, bottom:center + half});
-      const offset = edge === 'bottom' ? innerHeight - center - half : edge === 'top' ? center - half : center;
+      const offset = edge === 'bottom' || edge === 'stack' ? innerHeight - center - half : edge === 'top' ? center - half : center;
       setGlobal(name, offset + 'px');
     }
   }
@@ -251,6 +266,12 @@
     const legacy = !legacyPlain || !page.classList.contains('overlay-scene');
     const illustrated = !frame.hidden && Boolean(art.getAttribute('src')) &&
       !page.matches('.text-scene,.afterword-scene,.heart-scene,.text-summary-scene');
+    if (subtitleButton.hidden === illustrated) subtitleButton.hidden = !illustrated;
+    const subtitlesHidden = illustrated && subtitlesClosed;
+    toggle('reader-subtitles-hidden', subtitlesHidden);
+    const subtitleAction = subtitlesHidden ? '打開字幕' : '關閉字幕';
+    if (subtitleButton.textContent !== subtitleAction) subtitleButton.textContent = subtitleAction;
+    subtitleButton.setAttribute('aria-expanded', String(!subtitlesHidden));
     const heart = page.classList.contains('heart-scene');
     const ending = !heart && !illustrated &&
       page.matches('.text-scene,.afterword-scene,.text-summary-scene');
@@ -259,6 +280,7 @@
     toggle('reader-stable-artwork', illustrated);
     toggle('reader-immersive', landscape.matches && illustrated);
     document.body.classList.toggle('reader-side-controls', landscape.matches);
+    document.body.classList.toggle('reader-has-subtitle-toggle', illustrated);
     if (!landscape.matches) document.body.classList.remove('reader-compact-controls');
     toggle('reader-framed-heart', heart);
     toggle('reader-framed-ending', ending);
@@ -400,7 +422,7 @@
     }));
   }
   const resize = new ResizeObserver(schedule);
-  for (const element of [scene, caption, scripture, verseBody, summaryBand, top, position, links, openVerse, previous, next])
+  for (const element of [scene, caption, scripture, verseBody, summaryBand, top, position, links, openVerse, subtitleButton, previous, next])
     if (element) resize.observe(element);
   new MutationObserver(schedule).observe(page, {childList:true, subtree:true, characterData:true,
     attributes:true, attributeFilter:['class','hidden','src']});
