@@ -1,3 +1,11 @@
+# 全十四本下方經文移除多餘空行與段距（2026-11-29）
+
+接續PR111 main `2565a51c490ee75155f5154ce77698774103c4fe`。作者指出四禪124頁下方大段空行占用有限空間，要求全面檢查。共享layout只把連續換行中多餘空白包進display:none span，第一個正常換行保留；textContent逐字保持供原經文dialog使用。跳離圖頁時拆回原text node，避免心經／總結等改版。共享CSS把圖頁#verse內段落／標題／引用／卡片的上下margin及padding歸零，隱藏連續br與空段落。14HTML僅兩個shared query改compact-scripture-1，Seven離線ZIP用原builder同步；所有book renderer／CSS／資料／原圖、進度和Google檔不動。
+
+完整盤點1191步；Chromium59圖頁案例、23文字／心經／總結目標與4個單換行探針，原文／完整視窗／字級／行高／圖尺寸逐項比對原shared基準，八正道108四行詩不動。WebKitGTK十四本橫直28案例（實際1164×634／447×844）的raw hash與原基準一致；原三行捲讀、捲到末尾與字幕切換保持。Seven解壓離線阻擋外網測試、sourceguard590檔（337原圖、24 renderer CSS/JS）及語法／diff通過。四禪124的18段空行加卡片間距壓縮後，1164×634內容捲高1540→899，原82px三行區不變。新增獨立回歸腳本及[本輪記錄](readers/compact-scripture/README.md)。延續直接發布授權；exact-SHA managed Pages與正式站證據記於本輪PR。WebKitGTK非實體iPad Safari，App封裝未測。
+
+---
+
 # 四禪五蓋標字比照四念處（2026-11-29）
 
 接續PR110 main `370ff66b77dcdec6fe62a7b4907677c933fc6d21`。作者要求四禪15頁的五蓋疊字改成四念處寫法。兩書原PNG逐byte相同，文字也同為貪欲／瞋恚／惛沉／掉悔／疑，差異在位置、字級與字體樣式。維護overlay-layout的S05改採Mindfulness S19之x/y/width：13/51/13、28/38/13、46/25/13、63/38/13、83/51/8；5cqw、left，Four renderer原生色值設#111111等價Mind的#111。僅S05 scoped CSS使用字重600、line1.2、同淡白shadow與stroke0，其他兩個場景標字保持。原builder再生book-data，data／CSS query同步mindfulness-hindrances-1；renderer、shared及字幕切換不改。

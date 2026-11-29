@@ -1,5 +1,9 @@
 # SutraZen project context
 
+## Compact lower scripture spacing (2026-11-29)
+
+All fourteen picture-book readers suppress redundant empty lines and lower-scripture block/card margins, retaining normal single breaks, every raw character, full-text dialog formatting, font metrics, artwork size and the landscape three-line scroll cap. Text-only, Heart Sutra, summaries and endings retain their original presentation. Both shared queries use compact-scripture-1 and Seven Factors offline assets are rebuilt. See [implementation and validation](readers/compact-scripture/README.md); exact release proof belongs to the PR.
+
 ## Four Jhanas five-hindrance labels match Mindfulness (2026-11-29)
 
 S05/pages14–19 now use Mindfulness S19’s five label positions, widths,5cqw size, left alignment and visual style (#111,600 weight,1.2 line height and light shadow). Both books’ original illustrations are identical, and the five names were already the same. Only the Four Jhanas maintained overlay map/generated S05 labels, scoped CSS and data/CSS queries change (mindfulness-hindrances-1); all131 steps, narration, scripture, images, other labels and subtitle controls remain. See [focused verification](readers/jhana-hindrances/README.md); exact publication proof belongs to the PR.
