@@ -1,4 +1,4 @@
-import {WORLD,MODULES} from './catalog.js?v=journey-complete-1';
+import {WORLD,MODULES} from './catalog.js?v=completion-notice-1';
 
 // These paths are a visual story, not a statement that reading confers attainment.
 // The low city-outline sprite occupies this complete world-space rectangle.

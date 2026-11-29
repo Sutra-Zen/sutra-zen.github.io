@@ -31,11 +31,12 @@ def checkscene(p,e,phase,book,index,total,refresh=True):
   p.reload(wait_until='domcontentloaded');waitscene(p,id);assert snap(p)==before,(id,'reload checkpoint/save changed')
  assert not p.locator('.journey-ending').count(),(id,'premature ending')
  terminal=index==total-1;secondary=p.locator('.story-dialogue__skip');primary=p.locator('.story-dialogue__next')
- assert secondary.is_visible()==(terminal and id!='four-fruits-ten-fetters.ending-mara.01'),(id,'wrong map-return availability')
- assert primary.inner_text()==e['button'],(id,'button',primary.inner_text(),e['button'])
+ assert secondary.is_visible()==(terminal and phase=='entry'),(id,'wrong map-return availability')
+ expected_button='接著看' if phase=='outro' and terminal and book!=ORDER[-1] else e['button']
+ assert primary.inner_text()==expected_button,(id,'button',primary.inner_text(),expected_button)
  assert p.locator('.game-dock').evaluate('n=>n.inert')
  assert p.locator('.wm-viewport').evaluate('n=>n.inert')
- if not terminal or id=='four-fruits-ten-fetters.ending-mara.01':
+ if phase=='outro' or not terminal:
   p.keyboard.press('Escape');waitscene(p,id);assert snap(p)==before
   p.evaluate('document.querySelector("[data-game-nav=city]").click()');waitscene(p,id);assert '/game/' in p.url
  if e['actorId']=='rabbit':
@@ -44,7 +45,7 @@ def checkscene(p,e,phase,book,index,total,refresh=True):
  # Confirm long dialogue is scrollable/readable within current viewport.
  dims=p.locator('.story-dialogue').evaluate('n=>{const a=n.getBoundingClientRect();return {x:a.x,y:a.y,width:a.width,height:a.height,client:n.clientHeight,scroll:n.scrollHeight,viewport:[innerWidth,innerHeight]}}')
  assert dims['x']>=-1 and dims['y']>=-1 and dims['x']+dims['width']<=dims['viewport'][0]+1 and dims['y']+dims['height']<=dims['viewport'][1]+1,(id,dims)
- r['events'].append({'id':id,'phase':phase,'book':book,'textExact':True,'button':e['button'],'refreshPendingExact':refresh,'mapReturnOnlyAtTerminal':True,'underlayInert':True});save()
+ r['events'].append({'id':id,'phase':phase,'book':book,'textExact':True,'sourceButton':e['button'],'button':expected_button,'refreshPendingExact':refresh,'mapReturnOnlyAtEntryTerminal':True,'underlayInert':True});save()
 def silent_seen(p,id):
  assert id in snap(p)['story']['seenSceneIds'],(id,'silent not acknowledged')
  assert not p.locator('.story-dialogue[data-scene="'+id+'"]:not([hidden])').count();r['silentEvents'].append({'id':id,'noExtraDialogueOrClick':True});save()
@@ -84,9 +85,16 @@ try:
     checkscene(p,e,'outro',book,i,len(flow['outro']))
     if id=='four-fruits-ten-fetters.ending-mara.01':
      assert p.locator('#story-line').text_content()=='快一點呀。新鞋還沒買，海也還沒去看。你不怕錯過嗎？';assert p.locator('.story-dialogue__actions button:visible').all_inner_texts()==['觀看結局'];p.screenshot(path=str(O/'final-masked-before-button.png'));r['endingTrigger']={'maskedOnMap':True,'onlyButton':'觀看結局','questionExact':True,'noEndingBeforeClick':True}
-    if book=='four-truths' and i==len(flow['outro'])-1:
-     p.locator('.story-dialogue__skip').click();assert not p.locator('.story-dialogue:not([hidden])').count();p.locator('[data-wm-next]').click();r['terminalOutroMapReturnThenNextEntry']=True
-    else:p.locator('.story-dialogue__next').click()
+    p.locator('.story-dialogue__next').click()
+   if book!=ORDER[-1]:
+    notice=p.locator('[data-completion-notice]');notice.wait_for(state='visible')
+    assert not notice.locator('.story-dialogue__portrait').is_visible()
+    assert notice.locator('button:visible').all_inner_texts()==['回到地圖']
+    raw=p.evaluate('(k)=>localStorage.getItem(k)',KEY);p.reload();notice.wait_for(state='visible')
+    p.locator('[data-completion-notice-map]').click();assert not p.locator('.story-dialogue:not([hidden])').count()
+    p.reload();p.wait_for_function('!!window.SutraZenWorldmap?.getState().camera');assert not p.locator('.story-dialogue:not([hidden])').count();assert p.evaluate('(k)=>localStorage.getItem(k)',KEY)==raw
+    r.setdefault('completionNotices',[]).append({'book':book,'separateFromSpeech':True,'onlyReturnToMap':True,'refreshRestored':True,'freeMapBeforeNextEntry':True})
+    p.locator('[data-wm-next]').click()
    print('CHAPTER',book,'pass',flush=True)
   p.wait_for_selector('.journey-ending[data-scene="four-fruits-ten-fetters.ending-mara.02"]');p.wait_for_function('document.querySelector(".journey-ending").dataset.artState==="loaded"');assert p.locator('.journey-ending__art').get_attribute('src').endswith('/ending-mask.png');assert snap(p)['pending']['sceneId']=='four-fruits-ten-fetters.ending-mara.02';r['endingTrigger']['maskRevealOnlyAfterClick']=True;p.screenshot(path=str(O/'final-mask-reveal-after-button.png'))
   p.reload(wait_until='domcontentloaded');p.wait_for_selector('.journey-ending[data-scene="four-fruits-ten-fetters.ending-mara.02"]');r['endingTrigger']['reloadResumesReveal']=True

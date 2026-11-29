@@ -1,5 +1,9 @@
 # SutraZen project context
 
+## Separate module notice after ordinary chapter dialogue (2026-11-29)
+
+Chapters1–13 now finish their original spoken outro before a separate portrait-free module notice with only「回到地圖」. Returning, refreshing or visiting city/shelf keeps the map free; the next new entry starts only after an explicit selection. Pending dialogue/notice still resumes, and the first arrival and final masked-Mara ending gate remain. Original78-event data is intact;13 derived UI checkpoints handle notice refresh/backups without additional reading rights. Game queries use completion-notice-1. See [current flow and validation](play/completion-notice/README.md); exact release proof belongs to the PR.
+
 ## Complete game dialogue, ending and growing city (2026-11-29)
 
 The /game/ journey uses all14 unchanged public readers plus the author's78-event dialogue handoff, with durable acknowledged-line/ending-paragraph checkpoints and v3 story-aware backups accepting legacy imports. The final masked Mara offers only「觀看結局」; its explicit click starts three author images and13 crawl paragraphs, then the frozen train's four-line verse, before free map/shelf access. The grandmother rabbit portrait and bear mindfulness gatekeeper are adopted. Automatic city modules retain14 stages; all six hindrance/Mara sprites retreat monotonically outside the final wall, with fixed other voices and stage-specific lord/Mara lines. All game queries use journey-complete-1. See [implementation and validation](play/complete-journey/README.md); exact release proof belongs to the PR.

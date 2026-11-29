@@ -1,7 +1,7 @@
-import {TRAIN_EVENTS} from '../story/handoff.js?v=journey-complete-1';
+import {TRAIN_EVENTS} from '../story/handoff.js?v=completion-notice-1';
 // The author's supplied illustration must be imported before this flag is true.
 // The fallback is an explicit image-unavailable notice, never substitute art.
-export const OPENING_VERSION='journey-complete-1';
+export const OPENING_VERSION='completion-notice-1';
 export const TRAIN_ART=Object.freeze({
  ready:true,
  url:new URL('./assets/intro-train.jpeg',import.meta.url).href,

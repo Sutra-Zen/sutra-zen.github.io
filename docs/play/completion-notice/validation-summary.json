@@ -1,0 +1,83 @@
+{
+  "result": "pass",
+  "date": "2026-11-29",
+  "baseline": "bdd59a70ee53f2f51124e985350c410ad5031dbf",
+  "query": "completion-notice-1",
+  "scope": "Ordinary chapters1–13 finish dialogue, show a separate module notice, then return to free map. Chapter14 retains the explicit ending gate.",
+  "authoredEventsUnchanged": 78,
+  "derivedPresentationNotices": 13,
+  "chromium": {
+    "ordinaryChapterViewportFlows": 26,
+    "viewports": [
+      [
+        1164,
+        634
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "legacyCheckpointCases": 3,
+    "reviewCases": 3,
+    "finalCacheFlows": 6,
+    "finalMaskedAnd13EndingParagraphs": "pass",
+    "JSerrors": 0,
+    "HTTPerrors": 0,
+    "oldQueryRequests": 0
+  },
+  "chapterRegression": {
+    "visibleAuthoredLines": 67,
+    "silentFlowNodes": 2,
+    "separateNotices": 13,
+    "explicitNextSelectionAfterEachNotice": "pass"
+  },
+  "save": {
+    "cases": 3,
+    "v3RewardRoundTrip": "pass",
+    "invalidRewardParagraphRejectedBeforeWrite": "pass",
+    "quotaSessionRecoveryAndClear": "pass"
+  },
+  "webkit": {
+    "engine": "WebKitGTK2.54.3",
+    "cases": 8,
+    "actualViewports": [
+      [
+        1164,
+        634
+      ],
+      [
+        447,
+        844
+      ]
+    ],
+    "noticeRefreshAndFreeMapCityReturn": "pass",
+    "explicitEntryAndFinalEnding": "pass",
+    "timing": "Pre-cache body verification; final-cache/live evidence is recorded in release PR."
+  },
+  "sourceGuard": {
+    "result": "pass",
+    "baseline": "bdd59a70ee53f2f51124e985350c410ad5031dbf",
+    "protectedOriginalBookAndSourceFiles": 591,
+    "readerHTMLBridgeQueryOnly": 14,
+    "original78EventJSONAndAdapterExact": true,
+    "sharedReadersAndGoogleExact": true,
+    "endingAndProgressLogicOnlyCacheChanged": true,
+    "syntaxCheckedJSFiles": 41,
+    "query": "completion-notice-1",
+    "hashes": {
+      "play/story/data.js": "0f86781fcbea5c65df933b9a327e3ddf3d3460cb3a088641647c4bf6035949a6",
+      "play/story/dialogue.js": "f794ce89af2f08b5a28bd563a6bc0521c5919af63c54606f438108b0d881ad84",
+      "play/story/dialogue.css": "5aad2531344c14278d593534fa98dcf96a557e14bf81104b6e19c0e7236480b5",
+      "play/story/pending.js": "086e56792cd9764534f7d5f659afbfba812b89f87ade5fc1e15edbd87aa24530",
+      "play/story/flow.js": "67e5cfe74d62913103d1e7bf4ebc3f966ff49d98ed34cf064e6e87d21236f96d",
+      "play/worldmap-v4/worldmap.js": "1a904dc74cf85911263712162843c0ffa601dd233a5d11208bfe014a79346bb6",
+      "play/collection/reader-bridge.js": "1084f5ca588a94bae67e6efe7e5173f2cc8162b87794d3df2113ae40e30034ad"
+    }
+  },
+  "limits": [
+    "WebKitGTK is not physical iPad Safari",
+    "Packaged app not tested"
+  ],
+  "publication": "Exact merge SHA, managed Pages run and normal-TLS live verification are recorded in the release PR."
+}

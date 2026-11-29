@@ -1,5 +1,5 @@
 // Author-approved handoff narration; original JSON and provenance stay separate.
-import {DIALOGUE_EVENTS,BOOK_FLOWS,LEGACY_EVENT_IDS,ENDING_TRIGGER_ID} from './handoff.js?v=journey-complete-1';
+import {DIALOGUE_EVENTS,BOOK_FLOWS,LEGACY_EVENT_IDS,ENDING_TRIGGER_ID} from './handoff.js?v=completion-notice-1';
 export const STORY_LOCALE='zh-Hant';
 export const STORY_FUTURE_LOCALES=Object.freeze(['zh-Hans','en','ja']);
 const portrait=name=>new URL('./assets/'+name,import.meta.url).href;
@@ -20,6 +20,16 @@ for(const [bookId,flow] of Object.entries(BOOK_FLOWS))for(const phase of ['entry
   scene.action=scene.nextSceneId?'continue':id===ENDING_TRIGGER_ID?'start-ending':phase==='entry'?'enter-book':'advance-route';
   scene.allowMapReturn=!scene.nextSceneId&&id!==ENDING_TRIGGER_ID;
  });
+}
+// Module notifications are derived UI states, separate from the 78 authored events.
+// Their pending checkpoint survives refresh; acknowledging them never awards a book.
+export const completionNoticeId=bookId=>'reward.'+bookId;
+for(const [bookId,flow] of Object.entries(BOOK_FLOWS)){
+ const last=scenes[flow.outro.at(-1)];
+ if(!last||last.id===ENDING_TRIGGER_ID)continue;
+ const id=completionNoticeId(bookId);
+ scenes[id]={id,bookId,phase:'reward',group:'completion-reward',text:'',actorId:null,action:'return-map',allowMapReturn:false,nextSceneId:null};
+ last.nextSceneId=id;last.button='接著看';last.nextLabel='接著看';last.allowMapReturn=false;last.action='continue';
 }
 for(const id of ['four-truths.doubt-at-gate.01','four-truths.doubt-at-gate.02','four-truths.doubt-at-gate.03'])scenes[id].doubtState='waiting';
 scenes['four-truths.return-wisdom.01'].doubtState='thinning';
