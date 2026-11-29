@@ -1,5 +1,9 @@
 # SutraZen project context
 
+## Artwork-label clearance (2026-11-29)
+
+Web teaching labels genuinely covered by landscape narration/scripture now receive a small independent CSS translation, preserving original anchors, transforms, fonts and image size. Whole label units avoid the actual bands, controls and peers; window labels keep their column/order, already visible labels stay beside their illustrated objects, and the painted airflow wording in Mindfulness S10 remains protected. Portrait, narrative summaries, Heart Sutra and native zoom retain their original layout. All fourteen shared queries/offline assets use label-clearance-1. See [implementation and 434 representative checks](readers/label-clearance/README.md); exact publication evidence belongs to the PR.
+
 ## Consistent reader control groups (2026-11-29)
 
 The author selected the layout with source/map links at bottom left and the scripture button at bottom right. These groups now use a fixed bottom safe inset and are reserved as obstacles before other controls are placed. Return/menu and page arrows retain their upper/middle positions, with artwork-label avoidance bounded to 64px. All fourteen readers and the Seven Factors offline package use stable-control-slots-1; image dimensions, three-line scripture scrolling, original controls/content and persistence remain. See [implementation and focused verification](readers/stable-controls/README.md); exact release evidence belongs to the PR.

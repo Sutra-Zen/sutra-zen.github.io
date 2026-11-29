@@ -1,3 +1,9 @@
+# 網頁教學疊字避開上下字幕（2026-11-29）
+
+接續PR101 main `c6d496efd0817bf01092839a8df14d158e353f4f`，作者要求微調被上口白／下經文蓋住的疊字。共享helper只對真被遮的教學label加個別CSS translate，依實際文字Range／contain圖框／bars和控制避讓；原資料座標、transform、字級及圖不改，未被遮的保留原位。六處窗格同欄保序，S10「觀身不淨」有氣流烙字保留區。原3行footer、固定下角／原按鍵、直式與summary／心經／zoom保持；全14HTML共享cache改label-clearance-1，Seven離線包同步。詳[實作與434代表驗收](readers/label-clearance/README.md)。99個label實例微移、原遮擋清除且新peer/control/limited皆0，2244原檔／1191步維持。延續既有直接發布授權；game及exact-SHA Pages／live結果以本輪PR交付為準，實機Safari未測。
+
+---
+
 # 繪本控制配置固定下角（2026-11-29）
 
 接續PR100 main `d655581e465a4ceac466c5895113aa67a39da9ea`，作者提供六處兩種UI並選第一張：閱讀原經／回修道地圖在左下，本頁經文在右下。共享CSS直接固定這兩組bottom8／safearea，JS先將其列障礙，不再隨圖中文字重排；返回／目錄及翻頁仍在上方／中央，只許64px內局部避字，不能跨區。圖片／3行經文／原控制與內容保存均保持。14HTML僅query改stable-control-slots-1，Seven離線包同步；2244原檔／1191步保護維持。詳[實作與驗證](readers/stable-controls/README.md)。延續既有直接發布授權；focused及exact-SHA Pages／live結果以本輪PR交付為準，實機Safari未測。

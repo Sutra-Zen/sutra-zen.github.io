@@ -60,6 +60,104 @@
     const box = element.getBoundingClientRect();
     return Math.max(14, side === 'left' ? box.right - pictureLeft + 8 : pictureRight - box.left + 8);
   }
+  function resetArtworkLabels() {
+    const labels = [...frame.querySelectorAll('#art-label,#overlay-labels > span,#art-labels > span,#art-overlays > .art-overlay')];
+    for (const label of labels) {
+      label.style.removeProperty('--reader-label-shift-x');
+      label.style.removeProperty('--reader-label-shift-y');
+      delete label.dataset.readerLabelShift;
+    }
+    return labels;
+  }
+  function clearArtworkLabels(labels, illustrated) {
+    if (!illustrated || !landscape.matches || !art.complete || !art.naturalWidth ||
+      page.matches('.summary-scene,.end-scene')) return;
+    if (location.pathname.includes('/right-effort/book/') && page.dataset.scene === 'S10') return;
+    const image = art.getBoundingClientRect();
+    const scale = Math.min(image.width / art.naturalWidth, image.height / art.naturalHeight);
+    const width = art.naturalWidth * scale, height = art.naturalHeight * scale;
+    const paintLeft = image.left + (image.width - width) / 2, paintTop = image.top + (image.height - height) / 2;
+    const safe = {left:paintLeft + 6, right:paintLeft + width - 6,
+      top:paintTop + 6, bottom:paintTop + height - 6};
+    const bands = [caption, summaryBand, scripture].filter(band => shown(band) &&
+      band.getBoundingClientRect().height > 1).map(band => band.getBoundingClientRect());
+    for (const band of [caption, summaryBand]) {
+      if (shown(band) && band.getBoundingClientRect().height > 1)
+        safe.top = Math.max(safe.top, band.getBoundingClientRect().bottom + 6);
+    }
+    if (shown(scripture) && scripture.getBoundingClientRect().height > 1)
+      safe.bottom = Math.min(safe.bottom, scripture.getBoundingClientRect().top - 6);
+    const controls = [...document.querySelectorAll('.top > a,.position,#previous,#next,.reading-links > a,#open-verse')]
+      .filter(shown).map(element => element.getBoundingClientRect());
+    const overlap = (a, b, gap = 0) => a.left < b.right + gap && a.right > b.left - gap &&
+      a.top < b.bottom + gap && a.bottom > b.top - gap;
+    const entries = labels.filter(label => shown(label) && label.textContent.trim()).map(label => {
+      const walker = document.createTreeWalker(label, NodeFilter.SHOW_TEXT), fragments = [];
+      let node;
+      while ((node = walker.nextNode())) {
+        if (!node.textContent.trim() || !shown(node.parentElement)) continue;
+        const range = document.createRange();range.selectNodeContents(node);
+        fragments.push(...[...range.getClientRects()].filter(rect => rect.width && rect.height));
+      }
+      if (!fragments.length) return null;
+      const css = getComputedStyle(label);
+      const background = css.backgroundColor !== 'transparent' && css.backgroundColor !== 'rgba(0, 0, 0, 0)';
+      const boxes = background ? [label.getBoundingClientRect()] : fragments;
+      const rect = {left:Math.min(...boxes.map(box => box.left)), right:Math.max(...boxes.map(box => box.right)),
+        top:Math.min(...boxes.map(box => box.top)), bottom:Math.max(...boxes.map(box => box.bottom))};
+      // A safety gap helps labels that need moving; it must not move a label
+      // that is already visible beside its illustrated object.
+      return {label, rect, affected:bands.some(band => overlap(rect, band)) ||
+        controls.some(control => overlap(rect, control)), window:label.dataset.window};
+    }).filter(Boolean);
+    // Keep each window's labels in their original column and reading order.
+    const windows = new Set(entries.filter(entry => entry.affected && entry.window !== undefined).map(entry => entry.window));
+    for (const entry of entries) if (windows.has(entry.window)) entry.affected = true;
+    for (const entry of entries) if (!entry.affected) entry.finalRect = entry.rect;
+    const fixed = entries.filter(entry => !entry.affected).map(entry => entry.rect);
+    const moving = entries.filter(entry => entry.affected);
+    for (const entry of moving) entry.fromBottom = entry.window === undefined ? entry.rect.bottom > safe.bottom :
+      entries.some(other => other.window === entry.window && other.rect.bottom > safe.bottom);
+    moving.sort((a, b) => a.fromBottom - b.fromBottom ||
+      (a.fromBottom ? b.rect.bottom - a.rect.bottom : a.rect.top - b.rect.top));
+    for (const entry of moving) {
+      const rect = entry.rect, obstacles = [...controls, ...fixed];
+      // Preserve the painted "airflow (wind)" wording below the S10 heading.
+      if (location.pathname.includes('/mindfulness/book/') && entry.label.textContent.trim() === '觀身不淨')
+        obstacles.push({left:paintLeft + width * .67, right:paintLeft + width * .79,
+          top:paintTop + height * .18, bottom:paintTop + height * .26});
+      const ys = [0, safe.top - rect.top, safe.bottom - rect.bottom];
+      const xs = [0, safe.left - rect.left, safe.right - rect.right];
+      for (const obstacle of obstacles) {
+        ys.push(obstacle.top - rect.bottom - 6, obstacle.bottom - rect.top + 6);
+        if (entry.window === undefined) xs.push(obstacle.left - rect.right - 6, obstacle.right - rect.left + 6);
+      }
+      const moved = (x, y) => ({left:rect.left + x, right:rect.right + x, top:rect.top + y, bottom:rect.bottom + y});
+      const windowPeers = entry.window === undefined ? [] : entries.filter(other =>
+        other !== entry && other.window === entry.window && other.finalRect);
+      const fits = box => box.left >= safe.left - .5 && box.right <= safe.right + .5 &&
+        box.top >= safe.top - .5 && box.bottom <= safe.bottom + .5 &&
+        obstacles.every(obstacle => !overlap(box, obstacle, 4)) && windowPeers.every(other => {
+          const order = rect.top + rect.bottom - other.rect.top - other.rect.bottom;
+          return Math.abs(order) < .5 || (order < 0 ? box.bottom + 4 <= other.finalRect.top :
+            box.top >= other.finalRect.bottom + 4);
+        });
+      const candidates = (entry.window === undefined ? [...new Set(xs)] : [0])
+        .flatMap(x => [...new Set(ys)].map(y => [x, y]));
+      let shift = candidates.filter(([x, y]) => fits(moved(x, y)))
+        .sort((a, b) => Math.hypot(a[0] * 1.15, a[1]) - Math.hypot(b[0] * 1.15, b[1]))[0];
+      const limited = !shift;
+      if (!shift) shift = [0, Math.max(safe.top - rect.top, Math.min(0, safe.bottom - rect.bottom))];
+      const [x, y] = shift;
+      if (limited || Math.abs(x) > .5 || Math.abs(y) > .5) {
+        entry.label.style.setProperty('--reader-label-shift-x', x + 'px');
+        entry.label.style.setProperty('--reader-label-shift-y', y + 'px');
+        entry.label.dataset.readerLabelShift = limited ? 'limited' : 'true';
+      }
+      entry.finalRect = moved(x, y);
+      fixed.push(entry.finalRect);
+    }
+  }
   function placeSideControls(illustrated) {
     const labels = [];
     if (illustrated && landscape.matches) {
@@ -127,6 +225,7 @@
   }
   function layout() {
     pending = false;
+    const labels = resetArtworkLabels();
     const legacy = !legacyPlain || !page.classList.contains('overlay-scene');
     const illustrated = !frame.hidden && Boolean(art.getAttribute('src')) &&
       !page.matches('.text-scene,.afterword-scene,.heart-scene,.text-summary-scene');
@@ -229,6 +328,7 @@
     // Keep each control in its usual slot unless it covers an existing
     // artwork label; then use the nearest clear vertical space.
     placeSideControls(illustrated);
+    clearArtworkLabels(labels, illustrated);
     if (heart && verseBody) {
       // Center the complete vertical text group when it fits. On small frames,
       // retain the original right-to-left start and reachable horizontal scroll.
