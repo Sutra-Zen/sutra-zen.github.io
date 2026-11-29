@@ -1,3 +1,11 @@
+# 四座斜向城門順牆校正（2026-11-29）
+
+接續PR114 main `0136a934fb6913d8b17027f861b9388db892d992`。作者指出四座側門角度反向、單純上下互換仍不夠。新imagegen原件兩格透明PNG提供真正側視 `/` 與 `\`，門柱直立、屋簷及牆腳隨牆；原gates/buildings atlas與眼／舌門保持。四門160×225依牆腳校位，念守門熊及四禪庭園連同後續effect插槽稍移開，門洞、四個門名與四禪四景均可辨認。原件SHA、提示、舊四門viewBox留於provenance。沒有旋轉整張圖或重新編碼PNG。
+
+所有遊戲依賴統一diagonal-gates-1，避免新art/catalog混用舊快取；14讀本HTML只改bridge query。六門inspector／角色心聲、逐階增長與NPC退城、原書稿／經文、78事件、結局、讀後通知與存檔邏輯保持。詳[本輪驗證](play/diagonal-gates/README.md)。延續直接發布授權；exact-SHA Pages與正式站結果記於PR。WebKitGTK非實體iPadSafari，App封裝未測。
+
+---
+
 # 一般讀後流程：對話、模組通知、自由地圖（2026-11-29）
 
 接續PR113 main bdd59a70ee53f2f51124e985350c410ad5031dbf。作者反映波旬口白與獎勵混在同框，要求一般繪本讀後只接通知，玩家自行選下一站。第1–13章末句現在只「接著看」，先說完原角色台詞，再顯獨立無人物／口白的模組通知，唯一「回到地圖」；回圖後刷新與城池／書架往返不再自動跳下一entry。第14本既有觀看結局強制流程保持。詳[本輪說明與驗證](play/completion-notice/README.md)。

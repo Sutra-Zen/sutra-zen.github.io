@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-29",
+  "tool": "image_gen.imagegen",
+  "transparentBackground": true,
+  "prompt": "Create ONE transparent PNG sprite sheet, TWO equally sized cells side by side, with generous fully transparent gap. Reference image 1 supplies the exact orange glazed Chinese tiled roof, cream plaster, orange beams, gray stone blocks and gentle colorful hand-painted children's RPG style. Reference image 2 contains the small hexagonal stone city wall in its TOP ROW SECOND CELL; its four DIAGONAL wall edges are much steeper than the near-frontal old gates. We need NEW properly oriented gate sprites to insert in those edges. The old gate perspective is WRONG; do NOT repeat the old near-frontal gate.\nEach cell shows one whole compact open-arch gatehouse, no characters/text/labels, no grass rectangle or scene background, genuinely transparent outside building. Fixed elevated orthographic 3D camera, vertical posts exactly vertical in the image. View the FACADE almost SIDE-ON, strongly foreshortened: its two pillar bases are at clearly different screen heights. LEFT CELL: gateway facade/wall plane baseline runs from LOWER LEFT to UPPER RIGHT, an approximately 45-degree / diagonal; the right doorway pillar base is substantially higher in the image than the left pillar base. The ridge and eave lines along this facade also follow this / direction; we see much of the left-side return/depth plane, and the open arch is visibly narrowed by perspective. RIGHT CELL: exact complementary view, baseline from UPPER LEFT to LOWER RIGHT at approximately 45-degree backslash diagonal; left doorway pillar base substantially higher than right; roof ridge follows backslash; see right-side return/depth plane. Both buildings must stand firmly upright, do not rotate the entire flat image. Their small attached low stone wall stubs continue in the SAME steep diagonal as the doorway facade so they can join existing wall. Roof has authentic upturned orange tiled eaves, complete unclipped top and base, matching scale/materials between cells. Each gate narrower and more side-on than the reference, believable projected masonry and aligned arch. Only TWO separate gates, LEFT slash, RIGHT backslash, centered in their respective cells, no other objects, no ground plane, no cast backdrop, transparent background.",
+  "originalOutput": "/workspace/generated_images/exec-0be9aaee-bd3e-4def-a69f-605dc2d39f51.png",
+  "sourceReferences": [
+    "gates-atlas-concept.png",
+    "buildings-atlas-concept.png"
+  ],
+  "preservation": "Generated PNG copied byte-for-byte. SVG viewBoxes select the two cells without editing, flipping or rotating pixels. Original six-gate atlas retained."
+}

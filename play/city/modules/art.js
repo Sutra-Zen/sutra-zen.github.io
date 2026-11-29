@@ -1,7 +1,7 @@
 // Genuine watercolor sprite atlas coordinates; original PNGs remain intact.
 // Geometry is in source-image pixels. All labels live in HTML, not this art.
 const resolveAsset = path => new URL(path, import.meta.url).href;
-export const ART_VERSION = '2026-11-29-mindfulness-bear-1';
+export const ART_VERSION = '2026-11-29-diagonal-gates-1';
 export const WORLD_SIZE = Object.freeze({width:1600,height:900});
 export const ART_MANIFEST = Object.freeze({
   "ground": {
@@ -152,6 +152,19 @@ export const ART_MANIFEST = Object.freeze({
       0,
       254
     ]
+  },
+  "diagonal_gates": {
+    "path": "assets/diagonal-gates-concept.png",
+    "width": 2172,
+    "height": 724,
+    "mode": "RGBA",
+    "bytes": 860820,
+    "sha256": "be8d73410f827f45e6d8039ac005114d2e9f81a61a8fc02b618ca6e8c2d15bd2",
+    "originalOutput": "/workspace/generated_images/exec-0be9aaee-bd3e-4def-a69f-605dc2d39f51.png",
+    "alphaExtrema": [
+      0,
+      255
+    ]
   }
 });
 const spriteRecords = {
@@ -179,49 +192,49 @@ const spriteRecords = {
     ]
   },
   "gate_ne": {
-    "asset": "gates",
-    "x": 557,
-    "y": 65,
-    "w": 408,
-    "h": 385,
-    "width": 408,
-    "height": 385,
-    "atlasWidth": 1536,
-    "atlasHeight": 1024,
+    "asset": "diagonal_gates",
+    "x": 1378,
+    "y": 22,
+    "w": 470,
+    "h": 678,
+    "width": 470,
+    "height": 678,
+    "atlasWidth": 2172,
+    "atlasHeight": 724,
     "cellRect": [
-      512,
+      1086,
       0,
-      512,
-      512
+      1086,
+      724
     ],
     "alpha32Bounds": [
-      565,
-      73,
-      957,
-      442
+      1386,
+      30,
+      1840,
+      692
     ]
   },
   "gate_se": {
-    "asset": "gates",
-    "x": 1081,
-    "y": 65,
-    "w": 410,
-    "h": 385,
-    "width": 410,
-    "height": 385,
-    "atlasWidth": 1536,
-    "atlasHeight": 1024,
+    "asset": "diagonal_gates",
+    "x": 325,
+    "y": 19,
+    "w": 470,
+    "h": 681,
+    "width": 470,
+    "height": 681,
+    "atlasWidth": 2172,
+    "atlasHeight": 724,
     "cellRect": [
-      1024,
       0,
-      512,
-      512
+      0,
+      1086,
+      724
     ],
     "alpha32Bounds": [
-      1089,
-      73,
-      1483,
-      442
+      333,
+      27,
+      787,
+      692
     ]
   },
   "gate_s": {
@@ -248,49 +261,49 @@ const spriteRecords = {
     ]
   },
   "gate_sw": {
-    "asset": "gates",
-    "x": 563,
-    "y": 543,
-    "w": 403,
-    "h": 407,
-    "width": 403,
-    "height": 407,
-    "atlasWidth": 1536,
-    "atlasHeight": 1024,
+    "asset": "diagonal_gates",
+    "x": 1378,
+    "y": 22,
+    "w": 470,
+    "h": 678,
+    "width": 470,
+    "height": 678,
+    "atlasWidth": 2172,
+    "atlasHeight": 724,
     "cellRect": [
-      512,
-      512,
-      512,
-      512
+      1086,
+      0,
+      1086,
+      724
     ],
     "alpha32Bounds": [
-      571,
-      551,
-      958,
-      942
+      1386,
+      30,
+      1840,
+      692
     ]
   },
   "gate_nw": {
-    "asset": "gates",
-    "x": 1080,
-    "y": 543,
-    "w": 404,
-    "h": 407,
-    "width": 404,
-    "height": 407,
-    "atlasWidth": 1536,
-    "atlasHeight": 1024,
+    "asset": "diagonal_gates",
+    "x": 325,
+    "y": 19,
+    "w": 470,
+    "h": 681,
+    "width": 470,
+    "height": 681,
+    "atlasWidth": 2172,
+    "atlasHeight": 724,
     "cellRect": [
-      1024,
-      512,
-      512,
-      512
+      0,
+      0,
+      1086,
+      724
     ],
     "alpha32Bounds": [
-      1088,
-      551,
-      1476,
-      942
+      333,
+      27,
+      787,
+      692
     ]
   },
   "base_garden": {

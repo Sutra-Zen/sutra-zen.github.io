@@ -1,5 +1,7 @@
 # 模組化城池：透明彩繪素材與座標
 
+> 2026-11-29 斜向城門更新：左右四門使用新 `assets/diagonal-gates-concept.png` 的兩種互補側視，左上／右下為 `/`、右上／左下為 `\`；門柱仍垂直，門面、屋簷與牆腳順著斜牆，沒有旋轉整棟建築。四個插槽依牆腳重新定位，熊與四禪庭園連同各自光環小幅移開以露出門洞／小景。正面眼門、舌門及原 atlas 保持。提示、原件雜湊、舊四門座標留於 provenance。
+
 > 2026-11-29 念守門人更新：`mindfulness_guard` 改用已保存的 `assets/mindfulness-bear-gatekeeper-fullbody-concept.png`，棕黑毛、綠披肩、木杖與兩把城門鑰匙，全身完整；舊 cast 圖及其座標留於 provenance 的 `previousMindfulnessGuard`。這是作者指定森林守護熊的遊戲延伸造型。NPC 依十四階段沿各自路徑逐步離開城中心，最後五蓋與波旬全部位於城界外，並不表示讀完即有修證。
 
 > 2026-11-26 波旬更新：目前 `mara` sprite 改用 `assets/mara-masked-fullbody.png`，保留紫色戲面具、斗篷、蝙蝠翅膀及完整漂浮雙腳；揭面後 PNG 只作預留。下列原概念稿描述與生成來源保留為歷史紀錄。現行 metadata 已同步 `art.js`／`generated-provenance.json`，詳 [新素材來源](../../../docs/play/mara-mask/asset-provenance.json)。
@@ -25,6 +27,7 @@ CITY_MODULE_ART = {ground, sprites, ...sprites};
 |---|---|---|
 | `assets/ground-concept.png` | 1672×941，RGB | 留空草地、外緣花草與岸水；沒有既有整城、人物或道路烙在底圖。 |
 | `assets/gates-atlas-concept.png` | 1536×1024，3×2 | 六個完整門樓，各格512×512。 |
+| `assets/diagonal-gates-concept.png` | 2172×724，2×1，RGBA | 兩種真正側視的斜門；SVG 分格選取，PNG 原件不裁改。 |
 | `assets/buildings-atlas-concept.png` | 1536×1024，4×3 | 十二種地基／章節物件；列界 y=0、341、683、1024。 |
 | `assets/cast-atlas-concept.png` | 1536×1024，3×2 | 城主、念守門人、黑白使、三花使、獨立開卷、雙使合組。 |
 | `assets/jhanas-atlas-concept.png` | 1254×1254，2×2 | 四個既有四禪譬喻的小景。 |
@@ -76,7 +79,7 @@ NPC keys 為 `mara`、`hindrance_desire`、`hindrance_anger`、`hindrance_sloth`
 
 ## 美術限制與法義界線
 
-- 這是第一版模組組裝稿。六門的前後角度、城界接縫與小景比例須在實際固定插槽中校位；不是可在任何位置無縫拼接的通用建築瓦片套件。
+- 斜門已在固定四個牆段依牆腳校位；城界原圖仍只有四處缺口，建築疊放是這組固定構圖的組裝方式，並非可在任何位置無縫拼接的通用建築瓦片套件。
 - 角色為完整靜態 sprites，可用少量位移、浮動、暖光及獨立汗滴演出；尚無正式走路／轉身／開門動畫幀，不能宣稱完成逐幀角色動畫。
 - 四大花園、六門、念、識、止觀雙使與道路的法義標示依 SN35.245 主城骨架；法輪碼頭、花園、小舟、七夥伴等為繪本遊戲延伸。漢譯《雜阿含》1175 的四門／四守門者只作平行對讀，不混成此六門城的配置。
 - 全部文字與互動熱區在 HTML／SVG 文字層，原生 PNG 沒有新增中文標牌。換介面語言不等於已翻譯原有十四本繪本。
