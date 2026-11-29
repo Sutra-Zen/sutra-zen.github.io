@@ -1,0 +1,75 @@
+{
+  "result": "pass",
+  "baseline": "370ff66b77dcdec6fe62a7b4907677c933fc6d21",
+  "version": "mindfulness-hindrances-1",
+  "chromium": {
+    "states": 26,
+    "publicNativeStates": 24,
+    "reviewStates": 2,
+    "viewports": [
+      [
+        2048,
+        1118
+      ],
+      [
+        1164,
+        634
+      ],
+      [
+        844,
+        390
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "failures": 0,
+    "javascriptErrors": 0,
+    "httpErrors": 0
+  },
+  "webkitGTK": {
+    "version": "2.54.3",
+    "nativeStates": 12,
+    "actualViewports": [
+      [
+        1164,
+        634
+      ],
+      [
+        447,
+        844
+      ]
+    ],
+    "failures": 0
+  },
+  "checks": [
+    "Five labels equal Mindfulness S19 rendered style and normalized geometry",
+    "Native Next14–19",
+    "Subtitle off/on keeps label styling",
+    "Game review completion unchanged"
+  ],
+  "sourceGuard": {
+    "result": "pass",
+    "baseline": "370ff66b77dcdec6fe62a7b4907677c933fc6d21",
+    "nativeSteps": 131,
+    "allPagesAndOtherScenesExact": true,
+    "onlyS05LabelsChange": true,
+    "referenceCoordinatesAndSizeExact": true,
+    "originalPNGByteIdentical": true,
+    "originalPNGsha256": "e7b5143c9b3141749275d054ca4ec6bd553e9cbbfef12e702b67d5fab66b5100",
+    "rendererSharedOtherBooksProgressGoogleUnchanged": true,
+    "htmlOnlyTwoQueriesChange": true,
+    "sourceHashes": {
+      "four-jhanas/book/book-data.js": "e191c0cb4231ed63b62640077e90266843fa83815701c2c64948a3bd5f111418",
+      "four-jhanas/book/book.css": "719edf1c0687620f9020faca530e5829c55cdd5b894084eb7279da3b60fd6267",
+      "four-jhanas/book/index.html": "323eb3f4792f46b0e7eed42403399584e76b07517ff8188cab131600ea375c41",
+      "docs/four-jhanas/overlay-layout.json": "67566d0d1bd9f6edda6f5c029ffd6b64a304d9b9a187df1351243371478b4acc"
+    }
+  },
+  "limits": [
+    "No physical iPad Safari test",
+    "No packaged app test"
+  ],
+  "publication": "Exact-SHA Pages and live evidence in PR"
+}

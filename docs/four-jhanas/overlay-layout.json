@@ -30,52 +30,52 @@
     "S05": [
       {
         "text": "貪欲",
-        "x": 10,
-        "y": 44,
-        "width": 15,
-        "color": "#000000",
-        "fontSizeCqw": 3.4,
-        "textAlign": "center",
+        "x": 13,
+        "y": 51,
+        "width": 13,
+        "fontSizeCqw": 5,
+        "color": "#111111",
+        "textAlign": "left",
         "anchor": "top-left"
       },
       {
         "text": "瞋恚",
-        "x": 29,
-        "y": 17,
-        "width": 14,
-        "color": "#000000",
-        "fontSizeCqw": 3.4,
-        "textAlign": "center",
+        "x": 28,
+        "y": 38,
+        "width": 13,
+        "fontSizeCqw": 5,
+        "color": "#111111",
+        "textAlign": "left",
         "anchor": "top-left"
       },
       {
         "text": "惛沉",
-        "x": 50,
-        "y": 18,
+        "x": 46,
+        "y": 25,
         "width": 13,
-        "color": "#000000",
-        "fontSizeCqw": 3.4,
-        "textAlign": "center",
+        "fontSizeCqw": 5,
+        "color": "#111111",
+        "textAlign": "left",
         "anchor": "top-left"
       },
       {
         "text": "掉悔",
-        "x": 65,
-        "y": 34,
+        "x": 63,
+        "y": 38,
         "width": 13,
-        "color": "#000000",
-        "fontSizeCqw": 3.4,
-        "textAlign": "center",
+        "fontSizeCqw": 5,
+        "color": "#111111",
+        "textAlign": "left",
         "anchor": "top-left"
       },
       {
         "text": "疑",
-        "x": 84,
-        "y": 49,
-        "width": 10,
-        "color": "#000000",
-        "fontSizeCqw": 3.4,
-        "textAlign": "center",
+        "x": 83,
+        "y": 51,
+        "width": 8,
+        "fontSizeCqw": 5,
+        "color": "#111111",
+        "textAlign": "left",
         "anchor": "top-left"
       }
     ],
@@ -128,6 +128,115 @@
         "anchor": "top-left"
       },
       "reason": "依作者指示上移至火焰上方區域，避開瞋恚小怪獸的眼睛與臉。"
+    },
+    {
+      "scene": "S05",
+      "original": [
+        {
+          "text": "貪欲",
+          "x": 10,
+          "y": 44,
+          "width": 15,
+          "color": "#000000",
+          "fontSizeCqw": 3.4,
+          "textAlign": "center",
+          "anchor": "top-left"
+        },
+        {
+          "text": "瞋恚",
+          "x": 29,
+          "y": 17,
+          "width": 14,
+          "color": "#000000",
+          "fontSizeCqw": 3.4,
+          "textAlign": "center",
+          "anchor": "top-left"
+        },
+        {
+          "text": "惛沉",
+          "x": 50,
+          "y": 18,
+          "width": 13,
+          "color": "#000000",
+          "fontSizeCqw": 3.4,
+          "textAlign": "center",
+          "anchor": "top-left"
+        },
+        {
+          "text": "掉悔",
+          "x": 65,
+          "y": 34,
+          "width": 13,
+          "color": "#000000",
+          "fontSizeCqw": 3.4,
+          "textAlign": "center",
+          "anchor": "top-left"
+        },
+        {
+          "text": "疑",
+          "x": 84,
+          "y": 49,
+          "width": 10,
+          "color": "#000000",
+          "fontSizeCqw": 3.4,
+          "textAlign": "center",
+          "anchor": "top-left"
+        }
+      ],
+      "implemented": [
+        {
+          "text": "貪欲",
+          "x": 13,
+          "y": 51,
+          "width": 13,
+          "fontSizeCqw": 5,
+          "color": "#111111",
+          "textAlign": "left",
+          "anchor": "top-left"
+        },
+        {
+          "text": "瞋恚",
+          "x": 28,
+          "y": 38,
+          "width": 13,
+          "fontSizeCqw": 5,
+          "color": "#111111",
+          "textAlign": "left",
+          "anchor": "top-left"
+        },
+        {
+          "text": "惛沉",
+          "x": 46,
+          "y": 25,
+          "width": 13,
+          "fontSizeCqw": 5,
+          "color": "#111111",
+          "textAlign": "left",
+          "anchor": "top-left"
+        },
+        {
+          "text": "掉悔",
+          "x": 63,
+          "y": 38,
+          "width": 13,
+          "fontSizeCqw": 5,
+          "color": "#111111",
+          "textAlign": "left",
+          "anchor": "top-left"
+        },
+        {
+          "text": "疑",
+          "x": 83,
+          "y": 51,
+          "width": 8,
+          "fontSizeCqw": 5,
+          "color": "#111111",
+          "textAlign": "left",
+          "anchor": "top-left"
+        }
+      ],
+      "reference": "mindfulness/book/book-data.js · S19 artOverlay",
+      "reason": "2026-11-29作者要求四禪五蓋疊字比照四念處：同原圖使用相同位置、字級、靠左對齊與黑字樣式。"
     }
   ]
 }
