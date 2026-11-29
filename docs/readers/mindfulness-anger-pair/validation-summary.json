@@ -1,0 +1,75 @@
+{
+  "result": "pass",
+  "baseline": "0660f9c1e0e7d18ecb5d426ec264d16c4d46e982",
+  "version": "anger-pair-1",
+  "sourceGuard": {
+    "result": "pass",
+    "baseline": "0660f9c1e0e7d18ecb5d426ec264d16c4d46e982",
+    "nativeSteps": 111,
+    "changedNativePages": [
+      93,
+      94
+    ],
+    "originalCharactersExact": true,
+    "other109PagesExact": true,
+    "scenesAndQuotesExact": true,
+    "panelDifference": "S21 local page2: null→s21-left; local page3 remainss21-right; local pages1/4 remainnull",
+    "normalZoomRendererUnchanged": true,
+    "protectedOriginalFiles": 91,
+    "scriptureArtworkSharedProgressGoogleExact": true,
+    "hashes": {
+      "mindfulness/book/book-data.js": "fb5da07846899eb0825958accf6569c1be2efcc6415dd601f65a010692d24c01",
+      "mindfulness/book/panel-focus-data.js": "4b1397c042f0061b19d0298cd16eb14e3f56fc822b03c2d00eb90ff7eb60f994",
+      "docs/mindfulness/reader-edits.json": "db46eb4010de13afe6599b40097f6c6073e19ceda1d9e85ad7bf090a7b22d511",
+      "scripts/build-mindfulness.py": "116f4963c4abee434375e6575500d91379d8e04b46850094cb45ee4fd483668b",
+      "mindfulness/book/index.html": "6b620a3a7b2ae7a87577c09142527c5f677cfc24242d7a54ecab1cd03b86e60f"
+    }
+  },
+  "chromium": {
+    "summary": {
+      "states": 26,
+      "normal": 14,
+      "zoom": 12
+    },
+    "sourceHashes": {
+      "mindfulness/book/book-data.js": "fb5da07846899eb0825958accf6569c1be2efcc6415dd601f65a010692d24c01",
+      "mindfulness/book/panel-focus-data.js": "4b1397c042f0061b19d0298cd16eb14e3f56fc822b03c2d00eb90ff7eb60f994",
+      "mindfulness/book/index.html": "6b620a3a7b2ae7a87577c09142527c5f677cfc24242d7a54ecab1cd03b86e60f"
+    },
+    "sourceHashesAfter": {
+      "mindfulness/book/book-data.js": "fb5da07846899eb0825958accf6569c1be2efcc6415dd601f65a010692d24c01",
+      "mindfulness/book/panel-focus-data.js": "4b1397c042f0061b19d0298cd16eb14e3f56fc822b03c2d00eb90ff7eb60f994",
+      "mindfulness/book/index.html": "6b620a3a7b2ae7a87577c09142527c5f677cfc24242d7a54ecab1cd03b86e60f"
+    },
+    "gameReview": {
+      "completedUnchanged": true,
+      "bookmark": 93
+    },
+    "javascriptErrors": [],
+    "httpErrors": []
+  },
+  "webkit": {
+    "engine": "Linux WebKitGTK2.54.3, not physical iPad Safari",
+    "summary": {
+      "states": 24,
+      "normal": 12,
+      "zoom": 12
+    },
+    "sourceHashes": {
+      "mindfulness/book/book-data.js": "fb5da07846899eb0825958accf6569c1be2efcc6415dd601f65a010692d24c01",
+      "mindfulness/book/panel-focus-data.js": "4b1397c042f0061b19d0298cd16eb14e3f56fc822b03c2d00eb90ff7eb60f994",
+      "mindfulness/book/index.html": "6b620a3a7b2ae7a87577c09142527c5f677cfc24242d7a54ecab1cd03b86e60f"
+    },
+    "sourceHashesAfter": {
+      "mindfulness/book/book-data.js": "fb5da07846899eb0825958accf6569c1be2efcc6415dd601f65a010692d24c01",
+      "mindfulness/book/panel-focus-data.js": "4b1397c042f0061b19d0298cd16eb14e3f56fc822b03c2d00eb90ff7eb60f994",
+      "mindfulness/book/index.html": "6b620a3a7b2ae7a87577c09142527c5f677cfc24242d7a54ecab1cd03b86e60f"
+    },
+    "runtimeErrorInstrumentation": "Not separately collected; all native page/caption/mask/geometry/zoom assertions passed"
+  },
+  "method": "Native Next92→93→94→95 at1164x634/844x390/390x844, normal and enlarged image for each. Page93 caption left+right dark;94 caption right+left dark;92/95 no mask. Exact76% existing inactive background and transparent active cell verified; masks match painted image bounds.",
+  "limitations": [
+    "Physical iPad Safari and packaged app not tested",
+    "No original image pixels, scripture or narration characters changed"
+  ]
+}

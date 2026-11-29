@@ -86,13 +86,23 @@ def compile_book():
     assert 'B8B53DDC' in scenes[17]['image'] and '3DF2D5E4' in scenes[20]['image']
     assert [(q['quoteId'], q['afterParagraph']) for q in scenes[9]['quotes']] == [('Q05', 2), ('Q06', 4)]
     assert not scenes[24]['paragraphs'] and not scenes[24]['quotes'] and len(scenes[24]['summaryRows']) == 4
+    caption_page_parts = edits.get('captionPageParts', {})
+    assert set(caption_page_parts) <= {p['id'] for scene in scenes for p in scene['paragraphs']}
     pages = []
     for scene in scenes:
         scene['start'] = len(pages)
         for number, paragraph in enumerate(scene['paragraphs'], 1):
             paired = [dict(q, mappings=[m for m in q['mappings'] if number in m['paragraphs']])
                       for q in scene['quotes'] if any(number in m['paragraphs'] for m in q['mappings'])]
-            for part, text in enumerate(caption_parts(paragraph['text']), 1):
+            parts = caption_parts(paragraph['text'])
+            if paragraph['id'] in caption_page_parts:
+                approved = caption_page_parts[paragraph['id']]
+                # Adjust the reading boundary without changing text or bookmarks.
+                assert isinstance(approved, list) and len(approved) == len(parts)
+                assert all(isinstance(text, str) and 0 < len(text) <= 80 for text in approved)
+                assert ''.join(approved) == paragraph['text'], paragraph['id']
+                parts = approved
+            for part, text in enumerate(parts, 1):
                 pages.append({'scene': scene['id'], 'title': scene['title'], 'paragraphId': paragraph['id'],
                               'paragraphNumber': number, 'part': part, 'lines': [text], 'quotes': paired,
                               'image': '../../docs/mindfulness/' + scene['image'], 'dimensions': scene['dimensions']})
