@@ -1,5 +1,5 @@
-import {T} from '../../play/worldmap-v4/text.js?v=music-settings-1';
-import {createWorldGeography} from './world-environment.js?v=full-world-1';
+import {T} from '../../play/worldmap-v4/text.js?v=vivid-world-1';
+import {createWorldGeography} from './world-environment.js?v=bright-world-1';
 
 /** Complete-map architecture for the opt-in study. All models are true volume;
  * the original map IDs/1600×900 coordinates remain the authority. Geometry is
@@ -109,14 +109,19 @@ export function createWorldLandmarks(THREE,{world,landmarks,phone=false}){
     for(let j=0;j<7;j++)for(let k=0;k<4;k++){const a=j*5+k,b=a+5;ix.push(a,b,a+1,a+1,b,b+1);}const sail=new THREE.BufferGeometry();sail.setAttribute('position',new THREE.Float32BufferAttribute(p,3));sail.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));sail.setIndex(ix);sail.computeVertexNormals();append(sail,'cloth');sail.dispose();beam('darkWood',[x,y+3.1*scale,z],[x+.6*scale,y+.18,z+1.1*scale],.012*scale);
   }
   function bridge(x=0,z=0,scale=1,theme='mindfulness'){
-    const length=6.4*scale;for(let j=0;j<28;j++){const t=j/27,xx=x+(t-.5)*length,yy=.20+Math.sin(t*Math.PI)*.65;box('wood',length/27-.018,.10,2.0*scale,xx,yy,z);}
+    const length=6.4*scale,width=2.45*scale,deckY=t=>.08+Math.sin(t*Math.PI)*.65;
+    for(let j=0;j<28;j++){const t=j/27,xx=x+(t-.5)*length;box('wood',length/27-.018,.10,width,xx,deckY(t),z);}
     for(const side of [-1,1]){
-      const points=[];for(let j=0;j<=12;j++){const t=j/12;points.push([x+(t-.5)*length,.94+Math.sin(t*Math.PI)*.65,z+side*.96*scale]);if(j%2===0){post('wood',.065,.75,x+(t-.5)*length,.19+Math.sin(t*Math.PI)*.65,z+side*.96*scale);ball('gold',.083,.07,.083,x+(t-.5)*length,.97+Math.sin(t*Math.PI)*.65,z+side*.96*scale);}}
+      const points=[];for(let j=0;j<=12;j++){const t=j/12;points.push([x+(t-.5)*length,deckY(t)+.74,z+side*width*.49]);if(j%2===0){post('wood',.065,.75,x+(t-.5)*length,deckY(t)-.01,z+side*width*.49);ball('gold',.083,.07,.083,x+(t-.5)*length,deckY(t)+.77,z+side*width*.49);}}
       curve('darkWood',points,.055,20);curve('wood',points.map(p=>[p[0],p[1]-.32,p[2]]),.035,20);
+      curve('darkWood',Array.from({length:17},(_,i)=>{const t=i/16;return [x+(t-.5)*length,deckY(t)-.14,z+side*width*.37];}),.10,24);
     }
-    for(const side of [-1,1]){box('stone',.8,.30,2.35*scale,x+side*length*.51,.1,z);post('pale',.20,.75,x+side*length*.53,-.55,z+1.12*scale);post('pale',.20,.75,x+side*length*.53,-.55,z-1.12*scale);}
+    for(const side of [-1,1]){
+      box('stone',.8,.18,2.8*scale,x+side*length*.51,.015,z);
+      for(const dz of [-width*.35,width*.35]){const xx=side*1.78*scale,t=xx/length+.5,top=deckY(t)-.12;post('darkWood',.13,top+4.25,x+xx,-4.25,z+dz);post('stone',.24,.42,x+xx,-3.2,z+dz);}
+    }
     if(theme==='mindfulness'){
-      append(geo.disc,'teal',x,1.43,z+.99*scale,.21,.21,1);ring('gold',.22,.022,x,1.43,z+1.00*scale);lantern(x-length*.54,.27,z-1.25,.68);
+      append(geo.disc,'teal',x,1.31,z+width*.50,.21,.21,1);ring('gold',.22,.022,x,1.31,z+width*.50+.01);lantern(x-length*.54,.15,z-width*.54,.68);
     }else if(theme==='ethics'){
       for(const side of [-1,1])for(const xx of [-1.7,1.7]){box('darkWood',.62,.22,.28,x+xx,.94,z+side*1.05);for(let j=0;j<3;j++)flower(j%2?'ivory':'yellow',x+xx+(j-1)*.15,z+side*1.05,.55,1.05);}
     }else if(theme==='concentration'){
@@ -124,6 +129,18 @@ export function createWorldLandmarks(THREE,{world,landmarks,phone=false}){
     }else{
       for(const side of [-1,1]){box('pale',.4,1.15,.4,x+side*length*.55,.6,z-1.16*scale);ball('gold',.18,.17,.18,x+side*length*.55,1.27,z-1.16*scale);}for(let j=0;j<2;j++)leaf('yellow',x+(j?-.18:.18),1.44,z+1.02,.40,j?-.5:.5,-.4);
     }
+  }
+  function roadLandmark(){
+    // A compact masonry lookout at the authored coordinate. The short stone
+    // approach reaches the near shoulder and stops before the Eightfold road.
+    const width=2.7,depth=1.5;
+    box('stone',width,.20,depth,0,.04,0);box('pale',width+.08,.06,depth+.08,0,.17,0);
+    for(const x of [-1.0,1.0])for(const z of [-.48,.48]){box('darkStone',.42,3.8,.42,x,-1.91,z);box('stone',.61,.25,.61,x,-3.68,z);}
+    let bank=1.4;while(bank<2.5&&!geography.containsLand(center.x,center.z+bank,.10))bank+=.1;
+    const start=.63,end=bank+.32,length=end-start;
+    box('stone',1.05,.20,length,0,.02,(start+end)/2);for(const z of [start+.15,end-.15])box('darkStone',.33,3.6,.33,0,-1.9,z);
+    for(const x of [-1.15,0,1.15])post('stone',.055,.55,x,.20,-.69);box('pale',2.4,.07,.075,0,.75,-.69);
+    lantern(-1.02,.20,-.40,.80);
   }
   function bookPlatform(){deck(0,0,3.8,2.5,-1.12);slab(1.85,.90,0,-.84,0);box('darkWood',1.8,.12,1.0,0,-.65,0);
     for(const side of [-1,1]){const shape=new THREE.Shape();shape.moveTo(0,0);shape.lineTo(side*.75,.08);shape.lineTo(side*.75,1.05);shape.lineTo(0,.92);shape.closePath();const g=new THREE.ShapeGeometry(shape);append(g,'cloth',0,-.64,0,1,1,1,-Math.PI/3);g.dispose();post('gold',.065,1.1,side*.78,-.63,-.2);}
@@ -186,6 +203,7 @@ export function createWorldLandmarks(THREE,{world,landmarks,phone=false}){
   for(const mark of landmarks.filter(m=>m.label!==false)){
     station=mark.id;heading=0;const px=(mark.x-800)/10,pz=(mark.y-450)/10,h=geography.heightAt(px,pz)??(mark.type==='island'?.98:mark.id.startsWith('path_')?1.045:1.02);center=V(px,h,pz);
     anchors[mark.id]={x:center.x,y:world.anchors[mark.id]?.y??h,z:center.z};
+    const channel=world.terrainChannels?.channels.find(c=>c.id===mark.id);if(channel){center.z=channel.z;heading=channel.heading;}
     descriptions[mark.id]={title:T.names[mark.id]?.replace(/\n/g,' ')||mark.id,kicker:mark.type==='island'?'北方群島':mark.id.startsWith('path_')?'南方・八正道半島':mark.overview?'山海旅程':'修學海岸',copy:copy[mark.id]||'走近原地圖上的這處風景，再由下方按鈕接續原有的對話與繪本。',height:4.4};
     if(mark.id==='truth_wheel_ruin')Object.assign(descriptions[mark.id],{kicker:'第一站・四聖諦',copy:'小貓在法輪旁等你，一起走近旅程的起點。',height:5.7});
     if(mark.id==='aggregates_lake')Object.assign(descriptions[mark.id],{kicker:'四諦之地・五陰',copy:'石頭與草叢圍著清澈的湖水，在岸邊停一停。',height:2.2});
@@ -215,7 +233,7 @@ export function createWorldLandmarks(THREE,{world,landmarks,phone=false}){
       case 'dependent_origination_court':court();descriptions[mark.id].height=2.0;break;
       case 'fruition_valley':fruition();descriptions[mark.id].height=4.7;break;
       case 'path_station':stationBuilding();descriptions[mark.id].height=5.2;break;
-      case 'path_road':deck(0,0,3.2,2.0,.10);lantern(-1.3,.10,-.7,.92);for(let j=0;j<12;j++){box('wood',1.1,.08,.40,.4,.08,1.1+j*.4);if(j%4===0)for(const x of [-.10,.90])post('darkWood',.065,3.5,x,-3.42,1.1+j*.4);}break;
+      case 'path_road':roadLandmark();break;
       case 'path_bridge_mindfulness':case 'path_bridge_effort_ethics':case 'path_bridge_concentration':case 'path_bridge_wisdom':bridge(0,0,1,mark.id==='path_bridge_mindfulness'?'mindfulness':mark.id==='path_bridge_effort_ethics'?'ethics':mark.id==='path_bridge_concentration'?'concentration':'wisdom');descriptions[mark.id].height=2.5;break;
     }
   }

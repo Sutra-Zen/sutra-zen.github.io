@@ -1,0 +1,646 @@
+[
+  {
+    "phone": false,
+    "initial": {
+      "kind": "full-world-illustrated-environment",
+      "version": "vivid-world-1",
+      "groundPlaneY": 1.024,
+      "geographyMask": "current terrain shape paths after channel cuts; original mainland and six lake holes",
+      "treeAnchorsReused": 100,
+      "originalTreeCount": 140,
+      "treeReplacements": 154,
+      "relocatedTrees": 40,
+      "removedTrees": 0,
+      "addedRoadTrees": 14,
+      "treeVariants": 3,
+      "solidCanopies": 154,
+      "heroGrassClumps": 270,
+      "worldGrassClumps": 2347,
+      "flowers": 2094,
+      "floweringValley": {
+        "landmarkId": "fruition_valley",
+        "anchor": {
+          "x": 71.2,
+          "z": 13.5
+        },
+        "flowers": 1560,
+        "raisedBanks": 5,
+        "sourcePixels": {
+          "minX": 1424,
+          "maxX": 1570,
+          "minY": 490,
+          "maxY": 673
+        },
+        "rootSupport": "rendered terrain and bank triangles"
+      },
+      "pebbles": 117,
+      "pavers": 5,
+      "lowMeadowBanks": 14,
+      "biomes": {
+        "mainland": {
+          "kind": "mainland",
+          "grass": 600,
+          "flowers": 140
+        },
+        "harbor": {
+          "kind": "harbor",
+          "grass": 45,
+          "flowers": 14
+        },
+        "north-island-0": {
+          "kind": "island",
+          "grass": 28,
+          "flowers": 24
+        },
+        "north-island-1": {
+          "kind": "island",
+          "grass": 28,
+          "flowers": 24
+        },
+        "north-island-2": {
+          "kind": "island",
+          "grass": 28,
+          "flowers": 24
+        },
+        "north-island-3": {
+          "kind": "island",
+          "grass": 28,
+          "flowers": 24
+        },
+        "north-island-4": {
+          "kind": "island",
+          "grass": 28,
+          "flowers": 24
+        },
+        "north-island-5": {
+          "kind": "island",
+          "grass": 28,
+          "flowers": 24
+        },
+        "north-island-6": {
+          "kind": "island",
+          "grass": 28,
+          "flowers": 24
+        },
+        "north-island-7": {
+          "kind": "island",
+          "grass": 28,
+          "flowers": 24
+        },
+        "north-island-8": {
+          "kind": "island",
+          "grass": 28,
+          "flowers": 24
+        },
+        "peninsula-bank-1": {
+          "kind": "peninsula",
+          "grass": 290,
+          "flowers": 25
+        },
+        "peninsula-bank-2": {
+          "kind": "peninsula",
+          "grass": 290,
+          "flowers": 25
+        },
+        "peninsula-bank-3": {
+          "kind": "peninsula",
+          "grass": 290,
+          "flowers": 25
+        },
+        "peninsula-bank-4": {
+          "kind": "peninsula",
+          "grass": 290,
+          "flowers": 25
+        },
+        "peninsula-bank-5": {
+          "kind": "peninsula",
+          "grass": 290,
+          "flowers": 0
+        }
+      },
+      "triangles": 310424,
+      "drawObjects": 33,
+      "treeLOD": {
+        "near": 0,
+        "far": 154,
+        "updates": 0,
+        "phone": false,
+        "worldFixedLeaves": true
+      },
+      "flowerLOD": {
+        "near": 0,
+        "far": 2094,
+        "updates": 0,
+        "phone": false,
+        "worldFixedPetals": true
+      },
+      "geography": {
+        "landRegions": 16,
+        "northIslands": 9,
+        "lakeHoles": 6,
+        "terrainSurfaces": 27,
+        "shoreSamples": 1239,
+        "source": "read-only existing world shape paths and baked heights"
+      },
+      "shore": {
+        "seaSegments": 1026,
+        "freshSegments": 213,
+        "triangles": 4940,
+        "drawObjects": 3,
+        "geographyChanged": false
+      }
+    },
+    "near": {
+      "triangles": 453476,
+      "treeLOD": {
+        "near": 10,
+        "far": 144,
+        "updates": 1,
+        "phone": false,
+        "worldFixedLeaves": true
+      },
+      "flowerLOD": {
+        "near": 1628,
+        "far": 466,
+        "updates": 1,
+        "phone": false,
+        "worldFixedPetals": true
+      }
+    },
+    "far": {
+      "triangles": 310424,
+      "treeLOD": {
+        "near": 0,
+        "far": 154,
+        "updates": 2,
+        "phone": false,
+        "worldFixedLeaves": true
+      },
+      "flowerLOD": {
+        "near": 0,
+        "far": 2094,
+        "updates": 2,
+        "phone": false,
+        "worldFixedPetals": true
+      }
+    },
+    "roots": {
+      "tested": 2094,
+      "unsupported": 0,
+      "inWater": 0,
+      "inClearing": 0,
+      "valleyRoots": 1571,
+      "maxGap": 0.0020134436717429427,
+      "minGap": 0
+    },
+    "banks": [
+      {
+        "x": 65.80000305175781,
+        "y": 0.8200001120567322,
+        "z": 6.5,
+        "scale": [
+          3.4000000953674316,
+          0.9100000262260437,
+          2
+        ]
+      },
+      {
+        "x": 73.69999694824219,
+        "y": 0.8200001120567322,
+        "z": 5,
+        "scale": [
+          3.200000047683716,
+          1.0499999523162842,
+          2.200000047683716
+        ]
+      },
+      {
+        "x": 76.4000015258789,
+        "y": 0.8200001120567322,
+        "z": 12.399999618530273,
+        "scale": [
+          1.3200000524520874,
+          1.2000000476837158,
+          4.300000190734863
+        ]
+      },
+      {
+        "x": 64.30000305175781,
+        "y": 0.8200001120567322,
+        "z": 15.800000190734863,
+        "scale": [
+          3.5999999046325684,
+          0.9399999976158142,
+          2.0999999046325684
+        ]
+      },
+      {
+        "x": 64,
+        "y": 0.8200001120567322,
+        "z": 11.300000190734863,
+        "scale": [
+          2.799999952316284,
+          0.8199999928474426,
+          1.7000000476837158
+        ]
+      },
+      {
+        "x": -17.541105270385742,
+        "y": 0.8200001120567322,
+        "z": 7.4269256591796875,
+        "scale": [
+          4.137973308563232,
+          0.4933914244174957,
+          1.2667676210403442
+        ]
+      },
+      {
+        "x": 28.048179626464844,
+        "y": 0.8200001120567322,
+        "z": 3.385364532470703,
+        "scale": [
+          4.7362060546875,
+          0.5145129561424255,
+          2.0453972816467285
+        ]
+      },
+      {
+        "x": -6.165754318237305,
+        "y": 0.8200001120567322,
+        "z": 6.260150909423828,
+        "scale": [
+          4.396005153656006,
+          0.5293012261390686,
+          1.6762014627456665
+        ]
+      },
+      {
+        "x": -22.55927276611328,
+        "y": 0.8200001120567322,
+        "z": -0.9494325518608093,
+        "scale": [
+          3.9429283142089844,
+          0.44531166553497314,
+          1.8752654790878296
+        ]
+      },
+      {
+        "x": 45.33027648925781,
+        "y": 0.8200001120567322,
+        "z": 1.7561759948730469,
+        "scale": [
+          4.857624053955078,
+          0.5315955281257629,
+          1.2020705938339233
+        ]
+      },
+      {
+        "x": 20.24010467529297,
+        "y": 0.8200001120567322,
+        "z": 6.473184108734131,
+        "scale": [
+          4.325281143188477,
+          0.48016032576560974,
+          2.101841688156128
+        ]
+      },
+      {
+        "x": 4.214590072631836,
+        "y": 0.8200001120567322,
+        "z": -7.65292501449585,
+        "scale": [
+          3.5705058574676514,
+          0.48825329542160034,
+          1.3874611854553223
+        ]
+      },
+      {
+        "x": 23.199987411499023,
+        "y": 0.8200001120567322,
+        "z": -4.273067951202393,
+        "scale": [
+          4.903059959411621,
+          0.5682830810546875,
+          1.392212152481079
+        ]
+      },
+      {
+        "x": 2.2105813026428223,
+        "y": 0.8200001120567322,
+        "z": 6.269250869750977,
+        "scale": [
+          3.3448290824890137,
+          0.5477387309074402,
+          1.5406686067581177
+        ]
+      }
+    ]
+  },
+  {
+    "phone": true,
+    "initial": {
+      "kind": "full-world-illustrated-environment",
+      "version": "vivid-world-1",
+      "groundPlaneY": 1.024,
+      "geographyMask": "current terrain shape paths after channel cuts; original mainland and six lake holes",
+      "treeAnchorsReused": 100,
+      "originalTreeCount": 140,
+      "treeReplacements": 154,
+      "relocatedTrees": 40,
+      "removedTrees": 0,
+      "addedRoadTrees": 14,
+      "treeVariants": 3,
+      "solidCanopies": 154,
+      "heroGrassClumps": 180,
+      "worldGrassClumps": 1198,
+      "flowers": 1152,
+      "floweringValley": {
+        "landmarkId": "fruition_valley",
+        "anchor": {
+          "x": 71.2,
+          "z": 13.5
+        },
+        "flowers": 880,
+        "raisedBanks": 5,
+        "sourcePixels": {
+          "minX": 1424,
+          "maxX": 1570,
+          "minY": 490,
+          "maxY": 673
+        },
+        "rootSupport": "rendered terrain and bank triangles"
+      },
+      "pebbles": 71,
+      "pavers": 5,
+      "lowMeadowBanks": 11,
+      "biomes": {
+        "mainland": {
+          "kind": "mainland",
+          "grass": 300,
+          "flowers": 70
+        },
+        "harbor": {
+          "kind": "harbor",
+          "grass": 22,
+          "flowers": 8
+        },
+        "north-island-0": {
+          "kind": "island",
+          "grass": 14,
+          "flowers": 12
+        },
+        "north-island-1": {
+          "kind": "island",
+          "grass": 14,
+          "flowers": 12
+        },
+        "north-island-2": {
+          "kind": "island",
+          "grass": 14,
+          "flowers": 12
+        },
+        "north-island-3": {
+          "kind": "island",
+          "grass": 14,
+          "flowers": 12
+        },
+        "north-island-4": {
+          "kind": "island",
+          "grass": 14,
+          "flowers": 12
+        },
+        "north-island-5": {
+          "kind": "island",
+          "grass": 14,
+          "flowers": 12
+        },
+        "north-island-6": {
+          "kind": "island",
+          "grass": 14,
+          "flowers": 12
+        },
+        "north-island-7": {
+          "kind": "island",
+          "grass": 14,
+          "flowers": 12
+        },
+        "north-island-8": {
+          "kind": "island",
+          "grass": 14,
+          "flowers": 12
+        },
+        "peninsula-bank-1": {
+          "kind": "peninsula",
+          "grass": 150,
+          "flowers": 12
+        },
+        "peninsula-bank-2": {
+          "kind": "peninsula",
+          "grass": 150,
+          "flowers": 12
+        },
+        "peninsula-bank-3": {
+          "kind": "peninsula",
+          "grass": 150,
+          "flowers": 12
+        },
+        "peninsula-bank-4": {
+          "kind": "peninsula",
+          "grass": 150,
+          "flowers": 12
+        },
+        "peninsula-bank-5": {
+          "kind": "peninsula",
+          "grass": 150,
+          "flowers": 0
+        }
+      },
+      "triangles": 209466,
+      "drawObjects": 33,
+      "treeLOD": {
+        "near": 0,
+        "far": 154,
+        "updates": 0,
+        "phone": true,
+        "worldFixedLeaves": true
+      },
+      "flowerLOD": {
+        "near": 0,
+        "far": 1152,
+        "updates": 0,
+        "phone": true,
+        "worldFixedPetals": true
+      },
+      "geography": {
+        "landRegions": 16,
+        "northIslands": 9,
+        "lakeHoles": 6,
+        "terrainSurfaces": 27,
+        "shoreSamples": 1239,
+        "source": "read-only existing world shape paths and baked heights"
+      },
+      "shore": {
+        "seaSegments": 514,
+        "freshSegments": 213,
+        "triangles": 2688,
+        "drawObjects": 3,
+        "geographyChanged": false
+      }
+    },
+    "near": {
+      "triangles": 287570,
+      "treeLOD": {
+        "near": 4,
+        "far": 150,
+        "updates": 1,
+        "phone": true,
+        "worldFixedLeaves": true
+      },
+      "flowerLOD": {
+        "near": 904,
+        "far": 248,
+        "updates": 1,
+        "phone": true,
+        "worldFixedPetals": true
+      }
+    },
+    "far": {
+      "triangles": 209466,
+      "treeLOD": {
+        "near": 0,
+        "far": 154,
+        "updates": 2,
+        "phone": true,
+        "worldFixedLeaves": true
+      },
+      "flowerLOD": {
+        "near": 0,
+        "far": 1152,
+        "updates": 2,
+        "phone": true,
+        "worldFixedPetals": true
+      }
+    },
+    "roots": {
+      "tested": 1152,
+      "unsupported": 0,
+      "inWater": 0,
+      "inClearing": 0,
+      "valleyRoots": 886,
+      "maxGap": 0.002013744135726858,
+      "minGap": 0
+    },
+    "banks": [
+      {
+        "x": 65.80000305175781,
+        "y": 0.8200001120567322,
+        "z": 6.5,
+        "scale": [
+          3.4000000953674316,
+          0.9100000262260437,
+          2
+        ]
+      },
+      {
+        "x": 73.69999694824219,
+        "y": 0.8200001120567322,
+        "z": 5,
+        "scale": [
+          3.200000047683716,
+          1.0499999523162842,
+          2.200000047683716
+        ]
+      },
+      {
+        "x": 76.4000015258789,
+        "y": 0.8200001120567322,
+        "z": 12.399999618530273,
+        "scale": [
+          1.3200000524520874,
+          1.2000000476837158,
+          4.300000190734863
+        ]
+      },
+      {
+        "x": 64.30000305175781,
+        "y": 0.8200001120567322,
+        "z": 15.800000190734863,
+        "scale": [
+          3.5999999046325684,
+          0.9399999976158142,
+          2.0999999046325684
+        ]
+      },
+      {
+        "x": 64,
+        "y": 0.8200001120567322,
+        "z": 11.300000190734863,
+        "scale": [
+          2.799999952316284,
+          0.8199999928474426,
+          1.7000000476837158
+        ]
+      },
+      {
+        "x": -17.541105270385742,
+        "y": 0.8200001120567322,
+        "z": 7.4269256591796875,
+        "scale": [
+          4.137973308563232,
+          0.4933914244174957,
+          1.2667676210403442
+        ]
+      },
+      {
+        "x": 28.048179626464844,
+        "y": 0.8200001120567322,
+        "z": 3.385364532470703,
+        "scale": [
+          4.7362060546875,
+          0.5145129561424255,
+          2.0453972816467285
+        ]
+      },
+      {
+        "x": -6.165754318237305,
+        "y": 0.8200001120567322,
+        "z": 6.260150909423828,
+        "scale": [
+          4.396005153656006,
+          0.5293012261390686,
+          1.6762014627456665
+        ]
+      },
+      {
+        "x": -22.55927276611328,
+        "y": 0.8200001120567322,
+        "z": -0.9494325518608093,
+        "scale": [
+          3.9429283142089844,
+          0.44531166553497314,
+          1.8752654790878296
+        ]
+      },
+      {
+        "x": 45.33027648925781,
+        "y": 0.8200001120567322,
+        "z": 1.7561759948730469,
+        "scale": [
+          4.857624053955078,
+          0.5315955281257629,
+          1.2020705938339233
+        ]
+      },
+      {
+        "x": 20.24010467529297,
+        "y": 0.8200001120567322,
+        "z": 6.473184108734131,
+        "scale": [
+          4.325281143188477,
+          0.48016032576560974,
+          2.101841688156128
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,393 @@
+{
+  "result": "pass",
+  "timestampUTC": "2026-11-30T12:55:09Z",
+  "engine": "Chromium 156 / ANGLE SwiftShader, real WebGL render; phone viewport emulation, not physical Safari",
+  "base": "http://127.0.0.1:3040",
+  "reducedMotion": true,
+  "sourceUnchangedDuringCapture": true,
+  "sourceSHA256": {
+    "game/index.html": "6c7b00c1890d6a2a570ff34c8d18de3359b1bcbcf2148660ddbdf81f10d3b61f",
+    "game3D/art-study/actor-shadow.js": "6471675faa5db8be0f2392951a209699ca5f330db143e644cb1fb98b27ed5404",
+    "game3D/art-study/boot.js": "aa7fddea22183f53463a7d5d919cf98fd82cb0f5563b4ec18eca1abe060d2b37",
+    "game3D/art-study/characters.js": "a53c221731e1ff23e624bd5bff6c4cedb1358e23791536ec258cc62394d48d0d",
+    "game3D/art-study/environment.js": "bc4554a98954f44f80331737aa432f73b793dcf51c6c2a199abd917c308e9e69",
+    "game3D/art-study/index.html": "25faed3f6ba3995382809b352aed96837d09e594cc135cc345ab084fe8aee08e",
+    "game3D/art-study/landmarks.js": "cf47a2e1a4e2e893f25b25a052975005d7822515884ea77ab43aa143fcb52e05",
+    "game3D/art-study/materials.js": "3724d57406aaf7bd184e7856851e4e84a54ecde5fce3f78eeea7402c1128b5a2",
+    "game3D/art-study/presentation.js": "8f2286127783735503e761876c9127f3ba355a779701b707236a10b8a751ce42",
+    "game3D/art-study/terrain-channels.js": "f42555cdb46fd6cb54f7ad53d52d3ac75b624a915e70a582c7a44a237b363fce",
+    "game3D/art-study/world-environment.js": "fb30e6c1fcccc1c8fa7fc2296f60d73af4978f3bf5fe0cfb9b905b829048c8f0",
+    "game3D/art-study/world-study.css": "e9fe152103927c7820c86af1f3b4c08a8eb819d45200559b81b4eae5d1b0c69f",
+    "game3D/boot.js": "72658d344802aa4da604567c373aea27189c823ac8924cd96ee664c17415b355",
+    "game3D/index.html": "0e6c82169d82689595e1d5eca34ccb471dcf43a13b2829796f6f545f2d226800",
+    "game3D/journey.js": "acb16cc128255950a8af415e90005e06164214664c0da2ce6a1c2fe291ee039a",
+    "game3D/kitten.js": "e9984f413b428fa4d0b9610a916ed1cda5251bca169f4cc912b07fc96bcf5345",
+    "game3D/preview.css": "5cc9d3ab04e1ac9a2a279811532f5ef35e8a02a23295f18c9fdde3024ce5005e",
+    "game3D/preview.js": "59bce394b861e3a76840aa9ce50e06c30a239109ac4b040beafb8d390a92ac75",
+    "game3D/ruin.js": "b866b32a226b22550b9a375061771bdf6da57e7853caea262fe9a6204ca2f98d",
+    "game3D/running-kitten.js": "d5959f9b5a5ab5a49d060c53ada951cef336223181978d60aab1f74f739c4b23",
+    "game3D/world.js": "dca51581f3bb5589b331f0e2ef1b87668f435c93ce07de17ac5c2916f9dbc0dd",
+    "play/app.js": "06355ca1274e58aa804000baae9037fed87b5c1bf1d9d10bee873b7a2d614bb7",
+    "play/audio/music.css": "b2c360838c337cd14e73a24ccc5a55f16e9ff9c7f49136ba250df75b071f7432",
+    "play/audio/music.js": "c3eb9c626ba09e3d7e5a0a177eaad8efa5de422e2b81e271f2cf46d887e6135c",
+    "play/books.js": "e8d97273d1dcc072f9121c4edebad245a7202b1f249e0c0b3cac22cad11a035a",
+    "play/city/city.css": "9b670e261c51c6fc08f8c39832c7003bbed361ac72621bce98febf79183f83e7",
+    "play/city/city.js": "c677c7739319a4ec315a59fb96babbfeb267965441d181ef562cc422c5c5b635",
+    "play/city/explanations.js": "ddc75bd9bae0edef3715317e956aaec08c999f60ccde5b74f602d46ded1df02c",
+    "play/city/index.html": "cec388237ce5624be8c9a655f9f08a75e23ba2fe3c82a2b06f14b43011241dd5",
+    "play/city/inspection.html": "aa20d82c3f35132a5af53fa1d1a83ef413ab7ac753021923b8396800926d749a",
+    "play/city/inspection.js": "bfa44a8d838876e2313c88c80d323dc7c7fa167dd887cb1fd1b279ef4aa6dbcf",
+    "play/city/modules/art.js": "4e81fadb1e83691696a5d2733a0641dcb410d55f9d5faab00abfb6c905f0ed0f",
+    "play/city/modules/catalog.js": "74f9944dbd317d9f7ba26c84448eef0c2630eff4cd81883e743620b091d64801",
+    "play/city/modules/growth.js": "b0c2f70b0edce283ab35b4ba01a9cbd607f8014b74cb2a8cc8b8d25df2f95fe5",
+    "play/city/modules/scene.css": "f661a84889fcdfa010b1dd03f61d1c3f5dc2755fdb2fc4f026678baacab86b58",
+    "play/city/modules/scene.js": "0b13340194a5a6740acc1bfff7ca170d2bbe22a001a3d64cd2b216882ada8bb0",
+    "play/city/modules/store.js": "efea815f5c3dad4d63a6e3033f51ecde837cb01278264dd5387d0950511e8b52",
+    "play/city/modules/text.js": "bce5332d1598b9f95677fc391b86c14c08b6f066543f8591713d595d526baea1",
+    "play/city/text.js": "bca7f67210c3aa0680d6143cb44cf25dafaf49df0f55568d845220f99d12a8bd",
+    "play/city/thoughts.css": "b5c22e63eaca2c7bee948aaaebbd9aef096a9d9c95cd1cfb209a8c528c73eb52",
+    "play/city/thoughts.js": "ac6a8b418bc0fecc2d0c56496ad643eef794010aa5c88500c16401e9dd723d8b",
+    "play/city.css": "4fd404eeab6d0f5ce9517bd0ca31d22ab69dd2bc310eeafea41d96dad47222c7",
+    "play/city.js": "e37c4cd4b312c0cc43edd6f5a2b7e0be7e27b6fd7c142d485ad76c7aa36beb1d",
+    "play/collection/catalog.js": "a2c7bcc11cb7a724765be18f08a0443614bd724945b421fbb7d2dfeda5d1dab4",
+    "play/collection/migrations.js": "21d20848b12739431ddd991efee929481da58d3cbb9dc82366b1b7eacab2ba15",
+    "play/collection/reader-bridge.js": "2a42bc4e832484462d0a5290fac91922420ec9162fbc76d3231e59c3403926c6",
+    "play/collection/reader.css": "3e4f037042c4d5c2e67940370849cbf036d747ac7de0fc1ebb4c0529b6c0dc55",
+    "play/collection/shelf-text.js": "ebb6341030da55e1323ce3319ea66e6cf3345378012d7aa53335795bd013facb",
+    "play/collection/store.js": "4426c5fa3cb3ce5dca693c248bfe8553f4a4f637253cd7b9118bfe138e95f506",
+    "play/ending/ending.css": "14a509f6a69f71ba51bed38969e8e816f3de100032ee8b896920527a7e6c44ef",
+    "play/ending/ending.js": "9a62c2ae8b83e41a6c2e69f55161c39fbdf6c88996025b48b7b1699918340a68",
+    "play/game-shell.css": "579c65f44a66a75459ecf90284ade0db20b809f4ed5a4ec4fb252e95ace93ec2",
+    "play/game-shell.js": "64ef7129916585127a532acd940905a3b8377983e1f902c58b16b0bf5dfe685e",
+    "play/game-theme.css": "009cfa5ea95061b5d277f048255ca31bb2bae40332305f01fd05d2283daf256b",
+    "play/game-ui-text.js": "88fe7a587ff4489984497a76bf505bbe60094b95ba96ba8f9b9d620407e38ddc",
+    "play/i18n.js": "8325d6b746278ecd88f396a7b342610ccdbb10757884a49167b4e2cb2c39ab09",
+    "play/index.html": "a9652895b04dcfc360c51a938cb1440008e258568e4cab039b57952d00bfa042",
+    "play/journey-save.js": "0c2a863960e7d7b33d7f82614cb326cd85f8fc98271d09cf1eb494ca872d91f8",
+    "play/navigation.css": "6a38c5324068226f0f1cf6a07ff4f41f9f95b233a854c96b1ad26c193ff7d1c8",
+    "play/navigation.js": "ed69c163b0bf30f4712aab5947344566cd543117c686f5bef333207daf79c0dc",
+    "play/opening/data.js": "0019a1a176302e48e7c4ed559500fe2ceb70873cd3d1332dac4f89a1602ca271",
+    "play/opening/opening.css": "bd54cb8a2950f2e5fb3da2bd7199d0fcc7a22adbf83fc3482d8c88686d4ebd77",
+    "play/opening/opening.js": "3223d0e5ea5bddf8f50ea3f59b9a9f2654a04c6475512e9cbf2b9ecca9523564",
+    "play/play.css": "be8ee8ca3fd2285ec29cab6507a12976f960e22bdc087bb3c416413169e5ac6e",
+    "play/progress.js": "1eb24b6e9dde228ad46b8d7c1950dd37ad9368e1a1cccc7c5331549210b836a5",
+    "play/prologue/data.js": "3c096d6a99de94a66fdd2d9980c7c920487554e1ca7862c63a78fb0b9226a44b",
+    "play/prologue/prologue.css": "2dfcd12eb67f03b600e5cd7a76ebc14d5c88bb29f55b60454e45f3b0b2bfd13d",
+    "play/prologue/prologue.js": "f86d30e03ecdaa1ec3c0245c1554ad39970a385c4d797e6dd0187e3d9d133c61",
+    "play/reader-bridge.css": "a85ad30614e5685ed9ee48e71a77435715d489238e5f1dffa31aad3230d861f7",
+    "play/reader-bridge.js": "6a69a91d8a799f737db596759f3246be0f6d9d0ab2e68e2d8b135316542d6d73",
+    "play/reader-labels.js": "89b219cce66c904da6c438f5e9f824558f30a0140d0a9c2d5bcb8ab96a4f9b15",
+    "play/route/data.js": "40085cfcc88b7062d11add91a3c111d50fe5a8c16d2c447fadd234fa4a072326",
+    "play/route/eligibility.js": "a03ed37ed616792bc4227ce33ec7d40aab0281aa57916420621c51961b1c2d26",
+    "play/route/metadata.js": "4230ff9653eabfc6823805cc2cc3a5db447f296706362e4197144d421cdeee6a",
+    "play/route/selectors.js": "fd523c602e91c31d88c8739b8a250c7387cdcbc899f818eb70bc677e7b09ac74",
+    "play/source-data.js": "2408f06e94e9f663280cc264b897b44631561c3fd0e48e617fde0aeb648e81bf",
+    "play/sources.html": "191f356216d421be42d2994355b880382813d0346f0adcb80df832e82398bd75",
+    "play/story/completion-receipt.js": "ca4655c3ef6cbd79e9c16a17f9c7839d16235550503b8bc21bd711b599f71421",
+    "play/story/data.js": "1a03319d35f819c97c471ac0cac1555c9700d1cfdb3419b3e6872f83d3a42b1c",
+    "play/story/dialogue.css": "5aad2531344c14278d593534fa98dcf96a557e14bf81104b6e19c0e7236480b5",
+    "play/story/dialogue.js": "7c408d7b9bbeeff33b191a9f0d01e15e5e9a6994797d1fb791619f6d6e401f83",
+    "play/story/doubt-stage.css": "451e2d71913688b8b61a0610adbc0782bd7aab807dacd19fa73aaa072b2f6fd0",
+    "play/story/doubt-stage.js": "daa4ef8e3f46497da4ae392f2a9a2b3d020229363d5e3c2945ce5837e6fb6fd6",
+    "play/story/flow.js": "f6afd5778373ad93c18557e7dd09f78405429bfe7442330786870e848286e11e",
+    "play/story/handoff.js": "4dbab7fa341520977e4be6638b8da2d81442023d889eeab8f4a8b62b3e6f1aaa",
+    "play/story/pending.js": "1a3a8735723df8fb55e269d8e25ce384bd37cd5162a6046162499f799956178b",
+    "play/story/store.js": "ce901e4cb51e6ca4981a1fd09b11f4a6a6520dca6c3e6d9cf617a8f2eff3324c",
+    "play/title-review.js": "971e0f52726b5ca87b7d68a1c3fcb953ac95a3d195571b015dbd716008255292",
+    "play/title-screen.css": "cc459ad0c277a134d772604b351425129dab1068f6526e8fae394805358830f1",
+    "play/title-screen.js": "df856ff0e22bcc6f48bddc7123bed1b5fc21b07966678b2c5e4f944600a175dd",
+    "play/visual-v2/art-directions.js": "38226f50b9ff65dfc67932e4b4a1da85f3b3d83aefda682d9b0db0932fe9e60f",
+    "play/visual-v2/city-rewards.js": "b08095a45cd2ca0f163d78c6456da0ba9223fd8e93f688f030907e468b507fdb",
+    "play/visual-v2/city-tactics.css": "4184384b1e9ff548003be1d6e5c21d05b0ebb4074b3a0636ee40ee8440fe208a",
+    "play/visual-v2/city-tactics.js": "4887c2eb22beeba39ba74e60f83790a4e4706d565caba200d53c3e43ba214709",
+    "play/visual-v2/data.js": "cc712c9fe52939239a1b5f0638565b7b3fd4022090530560f80d0b5faf13c5c6",
+    "play/visual-v2/index.html": "542c0d678a1f1120e2542ec06e697dbed18cf3fae29240abb82f2e180a250cd6",
+    "play/visual-v2/network-data.js": "36575768f6fd6b7a49cc2d14c2751d5770898fcb7ac1acca36b14f3a712e086a",
+    "play/visual-v2/network.css": "712008de410b93549c4b0e20df51f2332e8b0d3d05e6dc50f55d8995e34908ce",
+    "play/visual-v2/network.js": "d93fcf429349ef4cee03e276c9ad3e393044611479d8d6deffc43cbc1e1594e5",
+    "play/visual-v2/preview.css": "5d149c9228fa623955fb91a345faaf1d31cd9c0a08f86fcc41d2b3b1887d1480",
+    "play/visual-v2/preview.js": "d0824b177486b9db99c38ae2a36a917bb70c035c37fbc4472074d201636a7f15",
+    "play/visual-v2/shelf-copy.js": "58b327a73582b7b6b8afecac1ea5dd12f612d5547bb3ab35acbd11c41052d842",
+    "play/visual-v2/shelf.css": "4a36a177cf9342f545ccea90a2cf470801ecbef1f86c822e191d3179f3125fe1",
+    "play/visual-v2/shelf.html": "c85feea1fad61a379dabf7ae22bc8b2f39cdee3a641a9b958c83bcd68eff8f78",
+    "play/visual-v2/shelf.js": "e48bd0f5c3e4dd2712c1adb501dcdcefb816dbb1aa36988a30a3571180e0404f",
+    "play/worldmap-v4/camera.js": "1193a86cfb108e72611c1956d8b21c0232f83098ed98f7c2d0d69fa8f079ec45",
+    "play/worldmap-v4/completion-feedback.js": "ea56f969e7ca647b258996ec5f8595b8b58e0951b606688a8eea3b4359ba213d",
+    "play/worldmap-v4/data.js": "03189a10e2fa761c37b2eaa42160b46f21b33ee1ef64fb21e61a0d08b38a68dd",
+    "play/worldmap-v4/harbor-castle.css": "476e90572d274672146e54789ddaf1c561f416f3177298c99ea5f620421db0c1",
+    "play/worldmap-v4/harbor-castle.js": "ba3b7a4e080230953e6302e9678152d35f282d4d5982f214cbe4db79985ba4ee",
+    "play/worldmap-v4/index.html": "aed45cbaf35b7ceba01e25cec783213887b68eba295ee1fd8bed7fdd494e09a5",
+    "play/worldmap-v4/ocean-frame.js": "9609a8c57bafbba73359e8e2526299372a666a3bf4485dd8d139fd1069390f9e",
+    "play/worldmap-v4/text.js": "4b1ebd9e1947fd84a539fa0e0c1ab47dea08abdda4f94637ba731c126acd0e23",
+    "play/worldmap-v4/worldmap.css": "5d42f36bd15642bae28a85352c3fc01cab7779736c585e90c2eefce427e84770",
+    "play/worldmap-v4/worldmap.js": "573d007edb8c3f9de3c2d6caea5ed35a03ae5828dc303aa16158a5e34fdc4874"
+  },
+  "captures": [
+    {
+      "file": "overview.png",
+      "viewport": [
+        1180,
+        820
+      ],
+      "DPR": 1.5,
+      "version": "bright-world-1",
+      "selected": "truth_wheel_ruin",
+      "view": "overview",
+      "camera": [
+        0,
+        144.42989737030328,
+        106.9851091631876
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "actors": {
+        "standing": 1,
+        "walking": 0,
+        "companionShadow": 0
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "width": 1180,
+        "height": 690
+      },
+      "dock": {
+        "x": 0,
+        "y": 690,
+        "width": 1180,
+        "height": 130
+      },
+      "render": {
+        "calls": 382,
+        "triangles": 707329,
+        "geometries": 306,
+        "pixelRatio": 1.5
+      }
+    },
+    {
+      "file": "cat-wheel-side.png",
+      "viewport": [
+        1180,
+        820
+      ],
+      "DPR": 1.5,
+      "version": "bright-world-1",
+      "selected": "truth_wheel_ruin",
+      "view": "close",
+      "camera": [
+        61.5,
+        7.780000000000001,
+        28.65
+      ],
+      "target": [
+        52.300000000000004,
+        2.680000000000001,
+        18.349999999999998
+      ],
+      "actors": {
+        "standing": 1,
+        "walking": 0,
+        "companionShadow": 0
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "width": 1180,
+        "height": 690
+      },
+      "dock": {
+        "x": 0,
+        "y": 690,
+        "width": 1180,
+        "height": 130
+      },
+      "render": {
+        "calls": 357,
+        "triangles": 853939,
+        "geometries": 306,
+        "pixelRatio": 1.5
+      }
+    },
+    {
+      "file": "flower-hills.png",
+      "viewport": [
+        1180,
+        820
+      ],
+      "DPR": 1.5,
+      "version": "bright-world-1",
+      "selected": "fruition_valley",
+      "view": "landmark",
+      "camera": [
+        82.2,
+        13.020000100135805,
+        31.5
+      ],
+      "target": [
+        71.2,
+        3.0200001001358032,
+        13.5
+      ],
+      "actors": {
+        "standing": 1,
+        "walking": 0,
+        "companionShadow": 0
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "width": 1180,
+        "height": 690
+      },
+      "dock": {
+        "x": 0,
+        "y": 690,
+        "width": 1180,
+        "height": 130
+      },
+      "render": {
+        "calls": 150,
+        "triangles": 731605,
+        "geometries": 306,
+        "pixelRatio": 1.5
+      }
+    },
+    {
+      "file": "waterway-bridge.png",
+      "viewport": [
+        1180,
+        820
+      ],
+      "DPR": 1.5,
+      "version": "bright-world-1",
+      "selected": "path_bridge_mindfulness",
+      "view": "landmark",
+      "camera": [
+        -1.8000000000000007,
+        13.045000000000002,
+        54
+      ],
+      "target": [
+        -12.8,
+        3.045,
+        36
+      ],
+      "actors": {
+        "standing": 1,
+        "walking": 0,
+        "companionShadow": 0
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "width": 1180,
+        "height": 690
+      },
+      "dock": {
+        "x": 0,
+        "y": 690,
+        "width": 1180,
+        "height": 130
+      },
+      "render": {
+        "calls": 163,
+        "triangles": 555498,
+        "geometries": 306,
+        "pixelRatio": 1.5
+      }
+    },
+    {
+      "file": "iphone-explore.png",
+      "viewport": [
+        390,
+        724
+      ],
+      "DPR": 1.5,
+      "version": "bright-world-1",
+      "selected": "truth_wheel_ruin",
+      "view": "explore",
+      "camera": [
+        64.08000000000001,
+        17.080000000000005,
+        41.33
+      ],
+      "target": [
+        52.2,
+        3.33,
+        18.45
+      ],
+      "actors": {
+        "standing": 1,
+        "walking": 0,
+        "companionShadow": 0
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 594
+      },
+      "dock": {
+        "x": 0,
+        "y": 594,
+        "width": 390,
+        "height": 130
+      },
+      "render": {
+        "calls": 244,
+        "triangles": 496783,
+        "geometries": 306,
+        "pixelRatio": 1.5
+      }
+    },
+    {
+      "file": "iphone-camera-menu.png",
+      "viewport": [
+        390,
+        724
+      ],
+      "DPR": 1.5,
+      "version": "bright-world-1",
+      "selected": "truth_wheel_ruin",
+      "view": "overview",
+      "camera": [
+        0,
+        331.08155651190174,
+        245.2455974162235
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "actors": {
+        "standing": 1,
+        "walking": 0,
+        "companionShadow": 0
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 594
+      },
+      "dock": {
+        "x": 0,
+        "y": 594,
+        "width": 390,
+        "height": 130
+      },
+      "render": {
+        "calls": 382,
+        "triangles": 530619,
+        "geometries": 306,
+        "pixelRatio": 1.5
+      }
+    }
+  ],
+  "errors": [],
+  "httpErrors": []
+}

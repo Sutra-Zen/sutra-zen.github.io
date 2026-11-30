@@ -1,13 +1,13 @@
-import {store} from './collection/store.js?v=city-detail-1';
-import {GAME_UI as T} from './game-ui-text.js?v=city-detail-1';
-import {initializePrologue} from './prologue/prologue.js?v=city-detail-1';
-import {authorReviewEnabled,resetAuthorJourney} from './title-review.js?v=city-detail-1';
+import {store} from './collection/store.js?v=vivid-world-1';
+import {GAME_UI as T} from './game-ui-text.js?v=vivid-world-1';
+import {initializePrologue} from './prologue/prologue.js?v=vivid-world-1';
+import {authorReviewEnabled,resetAuthorJourney} from './title-review.js?v=vivid-world-1';
 // Only the author's specified attachment is accepted; no substitute illustration.
 export const TITLE_ART_FILENAME='CC1A7C32-0620-4DB2-BCD2-A9457A83C259.jpeg';
 export function initializeTitleScreen({onEnterMap,shell,opening,enabled=/^\/game(?:\/|$)/.test(location.pathname)}={}){
  const host=document.querySelector('#game-title-screen'),content=document.querySelector('#game-content');if(!host||!content)throw Error('Missing title/game content hosts.');
- const href=new URL('./title-screen.css?v=city-detail-1',import.meta.url).href;if(![...document.querySelectorAll('link[rel="stylesheet"]')].some(n=>n.href===href)){const link=document.createElement('link');link.rel='stylesheet';link.href=href;document.head.append(link);}
- host.querySelector('[data-title-brand]').textContent=T.brand;host.querySelector('[data-title-heading]').textContent=T.title;host.querySelector('[data-title-subtitle]').textContent=T.subtitle;host.querySelector('[data-title-tagline]').textContent=T.tagline;host.querySelector('[data-title-settings]').textContent=T.settings;
+ const href=new URL('./title-screen.css?v=vivid-world-1',import.meta.url).href;if(![...document.querySelectorAll('link[rel="stylesheet"]')].some(n=>n.href===href)){const link=document.createElement('link');link.rel='stylesheet';link.href=href;document.head.append(link);}
+ host.querySelector('[data-title-brand]').textContent=T.brand;host.querySelector('[data-title-heading]').textContent=T.title;host.querySelector('[data-title-subtitle]').textContent=T.subtitle;host.querySelector('[data-title-tagline]').textContent=T.tagline;host.querySelector('[data-title-settings]').textContent=T.settings;host.querySelector('[data-title-3d]').textContent=T.enter3D;
  let entered=false,prologue=null;
  const start=host.querySelector('[data-title-start]');
  function refresh(){const s=store.get();start.textContent=s.completed.length||Object.keys(s.positions).length?T.continue:T.start;}

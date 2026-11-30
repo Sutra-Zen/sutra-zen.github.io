@@ -1,3 +1,19 @@
+# 鮮艷3D全圖、單隻站貓與PWA入口（2026-11-30，目前狀態）
+
+接續PR129 main `ff8271496a4491f406e43e1ec4709ccf4391fd1a`，分支 `feat/vivid-world-pwa`。作者選定只留站姿貓，要求鮮艷海藍／草綠／紅色、土黃公路、滅諦滿山花、八正道橋下真水道、刪過長木板，並由已安裝的遊戲入口進3D；3D上方工具移到底排、2D縮放移右邊。
+
+兩個3D入口現在都載入 bright-world-1 完整美術，不再分原版與opt-in樣板。移除跑貓及其blob／actor-only shadow的所有runtime import、建立與tick，原歷史model/shadow檔仍保留。圓耳短手站姿袍貓、原毛色咖啡兩點眼與蓬鬆短C尾維持，close鏡頭改回單貓＋石輪；靜止時水面8Hz節流，操作／鏡頭／頭姿仍逐幀更新，不以軟體GPU測試宣稱裝置FPS。
+
+Neutral tone mapping和明亮日光保留草綠／海藍飽和度；淡水／淺海分色、紅屋頂、土黃路。原滅諦座標周圍五座花坡，桌面1560／手機880新增花，以原地形raycast支承。南方四橋在原地標X座標切出4.8世界單位的淨水道；厚岸、道路、路緣和淺水帶一併分五段，橋身順道路方向搭接兩岸且有入海支柱。原world.js、九北島、六湖洞、32ID與原anchor不變。path_road長木板刪掉，以不越過公路肩線的短石階接入。
+
+3D固定標題／選單／視角details／方位／選取CTA合入底部dock，stage由頂端0延伸至實測dock頂，只有＋－留右上。手機視角summary保持單行，互動至少44px。場景地名仍跟隨模型，原CTA才進對話，不因選取／靠近寫已讀。2D標題加同視窗「3D進入」，href `/game3D/?v=bright-world-1`，沿用 `/game/` manifest、root scope、四icon和同一份存檔；2D＋－移至右邊48px rail，原1.3倍率、pinch與camera界限不變。城池／書架仍沿用原模組。
+
+共有七個2D入口／UI來源有語意修改；其餘game依賴與14reader HTML只作精確 city-detail-1→vivid-world-1 query同步，3D journey也同步以避免重複store instance。14書文／經文／圖音、共享reader、城池美術、對話JSON、存檔schema及manifest/icons逐byte保護。新證據另存 `game3D/review/bright-world/`，不覆寫任何歷史截圖。具體測試、source SHA與限制見[本輪驗證](vivid-world-validation.json)；確切merge SHA、managed Pages與正常TLS正式站結果記於本輪PR。桌面／iPhone/iPad viewport模擬及WebKitGTK不等於Safari實機；實體PWA安裝與裝置GPU效能仍待作者測試。
+
+以下為歷史紀錄；先前兩貓／opt-in限定描述已由本輪選擇取代。
+
+---
+
 # 城池清晰度／移位與3D完整世界（2026-11-30）
 
 接續PR128 main `4732ff93f98f033a2e8e79f660448705fb981e67`，分支feat/city-full-world-art。作者要求刪城側緣起輪白圈、提高四大庭園解析度、移桌椅生活角到庭園左上與城牆間；並將認可的3D美術樣板擴展成高質感全圖、兩貓尾巴更蓬鬆。此輪2D修改只涉及這三處美術與必要query同步，其餘書文／經文／圖音／故事／進度／PWA保護。

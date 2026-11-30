@@ -1,23 +1,23 @@
-import {store} from '../collection/store.js?v=city-detail-1';
-import {routeStatus,routeBooks} from '../route/selectors.js?v=city-detail-1';
-import {canStartGameBook,canReviewGameBook,getGameBookAccess} from '../route/eligibility.js?v=city-detail-1';
-import {routeMetadata} from '../route/metadata.js?v=city-detail-1';
-import {initializeGameShell,GAME_URLS} from '../game-shell.js?v=city-detail-1';
-import {initializeTitleScreen} from '../title-screen.js?v=city-detail-1';
-import {initializeTrainOpening} from '../opening/opening.js?v=city-detail-1';
-import {createMapCamera} from './camera.js?v=city-detail-1';
-import {initializeStoryDialogue} from '../story/dialogue.js?v=city-detail-1';
-import {storyStore} from '../story/store.js?v=city-detail-1';
-import {pendingStory} from '../story/pending.js?v=city-detail-1';
-import {consumeFirstCompletionReceipt} from '../story/completion-receipt.js?v=city-detail-1';
-import {getRequiredStoryEvent,ENDING_FINISHED_ID} from '../story/flow.js?v=city-detail-1';
-import {BOOK_FLOWS,ENDING_EVENTS} from '../story/handoff.js?v=city-detail-1';
-import {initializeJourneyEnding} from '../ending/ending.js?v=city-detail-1';
-import {initializeDoubtStage} from '../story/doubt-stage.js?v=city-detail-1';
-import {STORY_UI,STORY_SCENES} from '../story/data.js?v=city-detail-1';
-import {compactCompletionFeedback} from './completion-feedback.js?v=city-detail-1';
-import {WORLD,LANDMARKS,MEMBERS,NODES,EDGES,GEOGRAPHIC_ROAD,MAP_CONNECTIONS,conceptAnchor,sourceGroupAnchor,PRIMARY_BOOK_LANDMARK} from './data.js?v=city-detail-1';
-import {T} from './text.js?v=city-detail-1';
+import {store} from '../collection/store.js?v=vivid-world-1';
+import {routeStatus,routeBooks} from '../route/selectors.js?v=vivid-world-1';
+import {canStartGameBook,canReviewGameBook,getGameBookAccess} from '../route/eligibility.js?v=vivid-world-1';
+import {routeMetadata} from '../route/metadata.js?v=vivid-world-1';
+import {initializeGameShell,GAME_URLS} from '../game-shell.js?v=vivid-world-1';
+import {initializeTitleScreen} from '../title-screen.js?v=vivid-world-1';
+import {initializeTrainOpening} from '../opening/opening.js?v=vivid-world-1';
+import {createMapCamera} from './camera.js?v=vivid-world-1';
+import {initializeStoryDialogue} from '../story/dialogue.js?v=vivid-world-1';
+import {storyStore} from '../story/store.js?v=vivid-world-1';
+import {pendingStory} from '../story/pending.js?v=vivid-world-1';
+import {consumeFirstCompletionReceipt} from '../story/completion-receipt.js?v=vivid-world-1';
+import {getRequiredStoryEvent,ENDING_FINISHED_ID} from '../story/flow.js?v=vivid-world-1';
+import {BOOK_FLOWS,ENDING_EVENTS} from '../story/handoff.js?v=vivid-world-1';
+import {initializeJourneyEnding} from '../ending/ending.js?v=vivid-world-1';
+import {initializeDoubtStage} from '../story/doubt-stage.js?v=vivid-world-1';
+import {STORY_UI,STORY_SCENES} from '../story/data.js?v=vivid-world-1';
+import {compactCompletionFeedback} from './completion-feedback.js?v=vivid-world-1';
+import {WORLD,LANDMARKS,MEMBERS,NODES,EDGES,GEOGRAPHIC_ROAD,MAP_CONNECTIONS,conceptAnchor,sourceGroupAnchor,PRIMARY_BOOK_LANDMARK} from './data.js?v=vivid-world-1';
+import {T} from './text.js?v=vivid-world-1';
 
 const $=s=>document.querySelector(s);
 const books=new Map(routeBooks.map(b=>[b.id,b]));
@@ -190,7 +190,7 @@ function openReader(id,{bypassStory=false}={}){
  if(!a.canReview&&!bypassStory&&resumeEntryStory({includeEntry:true}))return;
  if(a.canStart)routeMetadata.markOpened(id);
  const u=new URL(b.reader,catalogURL);
- u.searchParams.set('collection','1');u.searchParams.set('collectionReturn','game');u.searchParams.set('collectionStory','city-detail-1');
+ u.searchParams.set('collection','1');u.searchParams.set('collectionReturn','game');u.searchParams.set('collectionStory','vivid-world-1');
  if(a.canReview)u.searchParams.set('collectionReview','1');
  u.searchParams.set('collectionPage',String(a.canReview&&a.resumePosition===b.totalSteps-1?0:(a.resumePosition??0)));
  location.assign(u.href);
@@ -255,6 +255,14 @@ function activateMap(){
  }
 }
 dialog.addEventListener('close',()=>!story.isOpen&&lastFocus?.isConnected&&lastFocus.focus({preventScroll:true}));
+const zoomControls=$('.wm-zoom-controls');
+for(const type of ['pointerdown','pointermove','pointerup','pointercancel','dblclick'])zoomControls.addEventListener(type,event=>event.stopPropagation());
+zoomControls.addEventListener('click',event=>{
+ event.stopPropagation();
+ const button=event.target.closest('button');if(!button)return;
+ if(button.hasAttribute('data-wm-zoom-in'))camera?.zoomBy(1.3);
+ if(button.hasAttribute('data-wm-zoom-out'))camera?.zoomBy(1/1.3);
+});
 document.addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return;
  if(b.hasAttribute('data-wm-close'))dialog.close();
@@ -263,8 +271,6 @@ document.addEventListener('click',e=>{
  if(b.hasAttribute('data-wm-next')){const book=currentBook();if(book)openReader(book.id);else showEnding();}
  if(b.hasAttribute('data-wm-current')){dialog.close();locateNext();}
  if(b.hasAttribute('data-wm-locate'))locateNext();
- if(b.hasAttribute('data-wm-zoom-in'))camera?.zoomBy(1.3);
- if(b.hasAttribute('data-wm-zoom-out'))camera?.zoomBy(1/1.3);
  if(b.hasAttribute('data-wm-lines')){links=links==='none'?'all':'none';render();}
  if(b.hasAttribute('data-wm-labels')){labels=!labels;render();}
  if(b.hasAttribute('data-wm-story-replay')){toolsDialog.close();dialog.close();story.show(BOOK_FLOWS['four-truths'].entry[0],{replay:true});}

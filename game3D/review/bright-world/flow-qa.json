@@ -1,0 +1,1668 @@
+{
+  "result": "pass",
+  "engine": "Linux Chromium with ANGLE SwiftShader software WebGL; normal native controls",
+  "cases": [
+    {
+      "flow": "selection-presets-zoom-drag-map-reset",
+      "originalIDsCoordinates": true,
+      "lockedEntriesCannotDirectRead": true,
+      "collectionStoryPending2DCameraBytesUnchanged": true,
+      "dragDidNotSelect": true,
+      "bottomMapRemains3D": true,
+      "render": {
+        "calls": 382,
+        "triangles": 707329,
+        "geometries": 306,
+        "pixelRatio": 1
+      }
+    },
+    {
+      "flow": "explicit-ruin-CTA-original-mainline-refresh",
+      "href": "/game/?v=vivid-world-1&story=required&focus=current#map",
+      "first": "four-truths.enter.01",
+      "second": "four-truths.doubt-at-gate.01",
+      "refreshResumesSameSegment": true,
+      "middleCannotDismiss": true,
+      "nextStep": "four-truths.doubt-at-gate.02",
+      "collectionBytesUnchanged": true,
+      "allFourOriginalEntrySegmentsBeforeReader": true,
+      "enteredOriginalReaderMode": "mainline",
+      "noCompletionAwarded": true
+    },
+    {
+      "flow": "completed-first-book-qualified-original-review",
+      "href": "http://127.0.0.1:3040/four-truths/book/?collection=1&collectionReview=1&collectionReturn=game&collectionStory=vivid-world-1&collectionPage=0",
+      "mode": "review",
+      "completionSetUnchanged": true
+    },
+    {
+      "flow": "bottom-city-shelf-original-functions",
+      "city": "http://127.0.0.1:3040/play/city/?v=vivid-world-1#city",
+      "shelf": "http://127.0.0.1:3040/play/visual-v2/shelf.html?v=vivid-world-1#shelf",
+      "returnMapIs2D": true,
+      "note": "Existing city/shelf keep original 2D return routes; no persistent 3D preference added."
+    }
+  ],
+  "javascriptErrors": [],
+  "httpErrors": [],
+  "requestedURLs": [
+    "http://127.0.0.1:3040/game3D/?v=bright-world-1",
+    "http://127.0.0.1:3040/game3D/preview.css?v=bright-world-1",
+    "http://127.0.0.1:3040/game3D/boot.js?v=bright-world-1",
+    "http://127.0.0.1:3040/game3D/preview.js?v=bright-world-1",
+    "http://127.0.0.1:3040/game3D/vendor/three.module.min.js",
+    "http://127.0.0.1:3040/game3D/vendor/OrbitControls.js",
+    "http://127.0.0.1:3040/game3D/world.js?v=preview-1",
+    "http://127.0.0.1:3040/game3D/ruin.js?v=preview-1",
+    "http://127.0.0.1:3040/game3D/kitten.js?v=dot-eyes-1",
+    "http://127.0.0.1:3040/play/worldmap-v4/data.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/game-shell.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/game3D/journey.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/game/icons/icon-192.png",
+    "http://127.0.0.1:3040/play/visual-v2/network-data.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/journey-save.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/city/modules/store.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/collection/store.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/collection/catalog.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/game-ui-text.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/navigation.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/route/eligibility.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/game3D/vendor/three.core.min.js",
+    "http://127.0.0.1:3040/play/collection/migrations.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/route/metadata.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/store.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/pending.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/completion-receipt.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/route/data.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/city/modules/catalog.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/city/modules/text.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/data.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/handoff.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/game3D/art-study/presentation.js?v=bright-world-1",
+    "http://127.0.0.1:3040/game3D/art-study/environment.js?v=bright-world-1",
+    "http://127.0.0.1:3040/game3D/art-study/materials.js?v=bright-world-1",
+    "http://127.0.0.1:3040/game3D/art-study/characters.js?v=bright-world-1",
+    "http://127.0.0.1:3040/game3D/art-study/landmarks.js?v=bright-world-1",
+    "http://127.0.0.1:3040/game3D/art-study/terrain-channels.js?v=bright-world-1",
+    "http://127.0.0.1:3040/game3D/art-study/world-environment.js?v=bright-world-1",
+    "http://127.0.0.1:3040/play/worldmap-v4/text.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/navigation.css",
+    "http://127.0.0.1:3040/play/game-shell.css",
+    "http://127.0.0.1:3040/play/game-theme.css?v=cyan-1",
+    "http://127.0.0.1:3040/play/audio/music.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/audio/music.css?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/audio/assets/explore-80bpm.mp3",
+    "http://127.0.0.1:3040/game/icons/apple-touch-icon.png",
+    "http://127.0.0.1:3040/game/?v=vivid-world-1&story=required&focus=current",
+    "http://127.0.0.1:3040/play/visual-v2/preview.css",
+    "http://127.0.0.1:3040/play/visual-v2/city-tactics.css?v=20261122-city-rewards",
+    "http://127.0.0.1:3040/play/worldmap-v4/worldmap.css?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/dialogue.css?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/navigation.css",
+    "http://127.0.0.1:3040/play/game-shell.css",
+    "http://127.0.0.1:3040/play/title-screen.css?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/prologue/prologue.css?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/doubt-stage.css?v=doubt-stage-1",
+    "http://127.0.0.1:3040/play/game-theme.css?v=cyan-1",
+    "http://127.0.0.1:3040/play/worldmap-v4/worldmap.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/collection/store.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/route/selectors.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/route/eligibility.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/route/metadata.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/game-shell.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/title-screen.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/opening/opening.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/worldmap-v4/camera.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/dialogue.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/store.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/pending.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/completion-receipt.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/flow.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/handoff.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/ending/ending.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/doubt-stage.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/data.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/worldmap-v4/completion-feedback.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/worldmap-v4/data.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/worldmap-v4/text.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/collection/catalog.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/collection/migrations.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/route/data.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/journey-save.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/city/modules/store.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/game-ui-text.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/navigation.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/visual-v2/network-data.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/city/modules/catalog.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/city/modules/text.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/prologue/prologue.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/title-review.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/opening/data.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/city/modules/scene.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/prologue/data.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/city/modules/growth.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/city/modules/art.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/audio/music.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/opening/opening.css?v=diagonal-gates-1",
+    "http://127.0.0.1:3040/play/ending/ending.css?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/worldmap-v4/assets/worldmap-master-concept.png",
+    "http://127.0.0.1:3040/play/visual-v2/assets/kitten-rowboat-concept.png",
+    "http://127.0.0.1:3040/play/story/assets/doubt-creature-concept.png",
+    "http://127.0.0.1:3040/play/story/assets/kitten-traveler-portrait-concept.png",
+    "http://127.0.0.1:3040/play/audio/music.css?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/audio/assets/explore-80bpm.mp3",
+    "http://127.0.0.1:3040/game/icons/apple-touch-icon.png",
+    "http://127.0.0.1:3040/game/icons/apple-touch-icon.png",
+    "http://127.0.0.1:3040/game/?v=vivid-world-1&focus=current",
+    "http://127.0.0.1:3040/play/visual-v2/preview.css",
+    "http://127.0.0.1:3040/play/visual-v2/city-tactics.css?v=20261122-city-rewards",
+    "http://127.0.0.1:3040/play/worldmap-v4/worldmap.css?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/dialogue.css?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/navigation.css",
+    "http://127.0.0.1:3040/play/game-shell.css",
+    "http://127.0.0.1:3040/play/title-screen.css?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/prologue/prologue.css?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/doubt-stage.css?v=doubt-stage-1",
+    "http://127.0.0.1:3040/play/game-theme.css?v=cyan-1",
+    "http://127.0.0.1:3040/play/worldmap-v4/worldmap.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/collection/store.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/route/selectors.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/route/eligibility.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/route/metadata.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/game-shell.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/title-screen.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/opening/opening.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/worldmap-v4/camera.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/dialogue.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/store.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/pending.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/completion-receipt.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/flow.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/handoff.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/ending/ending.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/doubt-stage.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/data.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/worldmap-v4/completion-feedback.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/worldmap-v4/data.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/worldmap-v4/text.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/collection/catalog.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/collection/migrations.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/route/data.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/journey-save.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/city/modules/store.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/game-ui-text.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/navigation.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/prologue/prologue.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/title-review.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/opening/data.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/city/modules/scene.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/city/modules/text.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/visual-v2/network-data.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/city/modules/catalog.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/prologue/data.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/city/modules/growth.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/city/modules/art.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/audio/music.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/opening/opening.css?v=diagonal-gates-1",
+    "http://127.0.0.1:3040/play/ending/ending.css?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/worldmap-v4/assets/worldmap-master-concept.png",
+    "http://127.0.0.1:3040/play/visual-v2/assets/kitten-rowboat-concept.png",
+    "http://127.0.0.1:3040/play/story/assets/doubt-creature-concept.png",
+    "http://127.0.0.1:3040/play/audio/music.css?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/audio/assets/explore-80bpm.mp3",
+    "http://127.0.0.1:3040/game/icons/apple-touch-icon.png",
+    "http://127.0.0.1:3040/play/story/assets/kitten-traveler-portrait-concept.png",
+    "http://127.0.0.1:3040/four-truths/book/?collection=1&collectionReturn=game&collectionStory=vivid-world-1&collectionPage=0",
+    "http://127.0.0.1:3040/four-truths/book/book.css?v=7",
+    "http://127.0.0.1:3040/four-truths/book/scenes.js?v=disciple-names-1",
+    "http://127.0.0.1:3040/four-truths/book/book.js?v=20261115-copy-fix",
+    "http://127.0.0.1:3040/reader-controls.css?v=compact-scripture-1",
+    "http://127.0.0.1:3040/reader-restart.js?v=20261115",
+    "http://127.0.0.1:3040/reader-layout.js?v=music-settings-1",
+    "http://127.0.0.1:3040/four-truths/book/images/footprints.jpg",
+    "http://127.0.0.1:3040/play/reader-bridge.js?v=1",
+    "http://127.0.0.1:3040/play/collection/reader-bridge.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/four-truths/book/images/rain.jpg",
+    "http://127.0.0.1:3040/play/collection/store.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/collection/catalog.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/route/eligibility.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/completion-receipt.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/collection/migrations.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/store.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/pending.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/flow.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/route/data.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/data.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/handoff.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/collection/reader.css?v=stable-art-1",
+    "http://127.0.0.1:3040/play/audio/music.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/worldmap-v4/text.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/game-ui-text.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/audio/music.css?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/audio/assets/story-65bpm.mp3",
+    "http://127.0.0.1:3040/googlee0c995331ec518ae.html",
+    "http://127.0.0.1:3040/game3D/?v=bright-world-1",
+    "http://127.0.0.1:3040/game3D/preview.css?v=bright-world-1",
+    "http://127.0.0.1:3040/game3D/boot.js?v=bright-world-1",
+    "http://127.0.0.1:3040/game3D/preview.js?v=bright-world-1",
+    "http://127.0.0.1:3040/game3D/vendor/three.module.min.js",
+    "http://127.0.0.1:3040/game3D/vendor/OrbitControls.js",
+    "http://127.0.0.1:3040/game3D/world.js?v=preview-1",
+    "http://127.0.0.1:3040/game3D/ruin.js?v=preview-1",
+    "http://127.0.0.1:3040/game3D/kitten.js?v=dot-eyes-1",
+    "http://127.0.0.1:3040/play/worldmap-v4/data.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/game-shell.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/game3D/journey.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/game/icons/icon-192.png",
+    "http://127.0.0.1:3040/play/visual-v2/network-data.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/collection/store.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/collection/catalog.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/route/eligibility.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/journey-save.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/city/modules/store.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/game-ui-text.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/navigation.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/game3D/vendor/three.core.min.js",
+    "http://127.0.0.1:3040/play/route/data.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/city/modules/catalog.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/city/modules/text.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/collection/migrations.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/route/metadata.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/store.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/pending.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/completion-receipt.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/data.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/handoff.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/game3D/art-study/presentation.js?v=bright-world-1",
+    "http://127.0.0.1:3040/game3D/art-study/environment.js?v=bright-world-1",
+    "http://127.0.0.1:3040/game3D/art-study/materials.js?v=bright-world-1",
+    "http://127.0.0.1:3040/game3D/art-study/characters.js?v=bright-world-1",
+    "http://127.0.0.1:3040/game3D/art-study/landmarks.js?v=bright-world-1",
+    "http://127.0.0.1:3040/game3D/art-study/terrain-channels.js?v=bright-world-1",
+    "http://127.0.0.1:3040/game3D/art-study/world-environment.js?v=bright-world-1",
+    "http://127.0.0.1:3040/play/worldmap-v4/text.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/navigation.css",
+    "http://127.0.0.1:3040/play/game-shell.css",
+    "http://127.0.0.1:3040/play/game-theme.css?v=cyan-1",
+    "http://127.0.0.1:3040/play/audio/music.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/audio/music.css?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/audio/assets/explore-80bpm.mp3",
+    "http://127.0.0.1:3040/game/icons/apple-touch-icon.png",
+    "http://127.0.0.1:3040/four-truths/book/?collection=1&collectionReview=1&collectionReturn=game&collectionStory=vivid-world-1&collectionPage=0",
+    "http://127.0.0.1:3040/four-truths/book/book.css?v=7",
+    "http://127.0.0.1:3040/four-truths/book/scenes.js?v=disciple-names-1",
+    "http://127.0.0.1:3040/four-truths/book/book.js?v=20261115-copy-fix",
+    "http://127.0.0.1:3040/reader-controls.css?v=compact-scripture-1",
+    "http://127.0.0.1:3040/reader-restart.js?v=20261115",
+    "http://127.0.0.1:3040/reader-layout.js?v=music-settings-1",
+    "http://127.0.0.1:3040/four-truths/book/images/footprints.jpg",
+    "http://127.0.0.1:3040/play/reader-bridge.js?v=1",
+    "http://127.0.0.1:3040/play/collection/reader-bridge.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/four-truths/book/images/rain.jpg",
+    "http://127.0.0.1:3040/play/collection/store.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/collection/catalog.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/route/eligibility.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/completion-receipt.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/collection/migrations.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/store.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/pending.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/flow.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/route/data.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/data.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/handoff.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/collection/reader.css?v=stable-art-1",
+    "http://127.0.0.1:3040/play/audio/music.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/game-ui-text.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/audio/music.css?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/audio/assets/story-65bpm.mp3",
+    "http://127.0.0.1:3040/game3D/?v=bright-world-1",
+    "http://127.0.0.1:3040/game3D/preview.css?v=bright-world-1",
+    "http://127.0.0.1:3040/game3D/boot.js?v=bright-world-1",
+    "http://127.0.0.1:3040/game3D/preview.js?v=bright-world-1",
+    "http://127.0.0.1:3040/game3D/vendor/three.module.min.js",
+    "http://127.0.0.1:3040/game3D/vendor/OrbitControls.js",
+    "http://127.0.0.1:3040/game3D/world.js?v=preview-1",
+    "http://127.0.0.1:3040/game3D/ruin.js?v=preview-1",
+    "http://127.0.0.1:3040/game3D/kitten.js?v=dot-eyes-1",
+    "http://127.0.0.1:3040/play/worldmap-v4/data.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/game-shell.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/game3D/journey.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/game/icons/icon-192.png",
+    "http://127.0.0.1:3040/play/visual-v2/network-data.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/collection/store.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/collection/catalog.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/route/eligibility.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/game3D/vendor/three.core.min.js",
+    "http://127.0.0.1:3040/play/journey-save.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/city/modules/store.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/game-ui-text.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/navigation.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/collection/migrations.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/route/data.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/route/metadata.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/store.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/pending.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/completion-receipt.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/city/modules/catalog.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/city/modules/text.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/data.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/handoff.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/game3D/art-study/presentation.js?v=bright-world-1",
+    "http://127.0.0.1:3040/game3D/art-study/environment.js?v=bright-world-1",
+    "http://127.0.0.1:3040/game3D/art-study/materials.js?v=bright-world-1",
+    "http://127.0.0.1:3040/game3D/art-study/characters.js?v=bright-world-1",
+    "http://127.0.0.1:3040/game3D/art-study/landmarks.js?v=bright-world-1",
+    "http://127.0.0.1:3040/game3D/art-study/terrain-channels.js?v=bright-world-1",
+    "http://127.0.0.1:3040/game3D/art-study/world-environment.js?v=bright-world-1",
+    "http://127.0.0.1:3040/play/worldmap-v4/text.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/navigation.css",
+    "http://127.0.0.1:3040/play/game-shell.css",
+    "http://127.0.0.1:3040/play/game-theme.css?v=cyan-1",
+    "http://127.0.0.1:3040/play/audio/music.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/audio/music.css?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/audio/assets/explore-80bpm.mp3",
+    "http://127.0.0.1:3040/game/icons/apple-touch-icon.png",
+    "http://127.0.0.1:3040/play/city/?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/visual-v2/preview.css",
+    "http://127.0.0.1:3040/play/visual-v2/city-tactics.css?v=20261122-city-rewards",
+    "http://127.0.0.1:3040/play/city/city.css?v=simple-ui-1",
+    "http://127.0.0.1:3040/play/city/modules/scene.css?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/city/thoughts.css?v=auto-city-1",
+    "http://127.0.0.1:3040/play/game-theme.css?v=cyan-1",
+    "http://127.0.0.1:3040/play/city/city.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/game-shell.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/collection/store.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/route/metadata.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/route/selectors.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/route/eligibility.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/city/explanations.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/city/modules/store.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/city/modules/text.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/city/modules/scene.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/city/thoughts.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/city/text.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/journey-save.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/collection/catalog.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/game-ui-text.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/navigation.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/collection/migrations.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/route/data.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/city/modules/catalog.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/store.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/pending.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/completion-receipt.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/data.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/handoff.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/worldmap-v4/camera.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/city/modules/growth.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/city/modules/art.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/navigation.css",
+    "http://127.0.0.1:3040/play/game-shell.css",
+    "http://127.0.0.1:3040/play/audio/music.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/city/modules/assets/ground-concept.png",
+    "http://127.0.0.1:3040/play/audio/music.css?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/audio/assets/explore-80bpm.mp3",
+    "http://127.0.0.1:3040/game/icons/apple-touch-icon.png",
+    "http://127.0.0.1:3040/play/visual-v2/shelf.html?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/visual-v2/preview.css",
+    "http://127.0.0.1:3040/play/visual-v2/shelf.css?v=simple-ui-1",
+    "http://127.0.0.1:3040/play/game-theme.css?v=cyan-1",
+    "http://127.0.0.1:3040/play/visual-v2/shelf.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/game-shell.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/collection/store.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/route/selectors.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/route/eligibility.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/visual-v2/shelf-copy.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/journey-save.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/city/modules/store.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/collection/catalog.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/game-ui-text.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/navigation.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/collection/migrations.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/route/data.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/route/metadata.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/store.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/pending.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/completion-receipt.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/city/modules/catalog.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/city/modules/text.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/data.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/handoff.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/navigation.css",
+    "http://127.0.0.1:3040/play/game-shell.css",
+    "http://127.0.0.1:3040/play/audio/music.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/visual-v2/assets/library-concept.png",
+    "http://127.0.0.1:3040/play/audio/music.css?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/audio/assets/story-65bpm.mp3",
+    "http://127.0.0.1:3040/game/?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/visual-v2/preview.css",
+    "http://127.0.0.1:3040/play/visual-v2/city-tactics.css?v=20261122-city-rewards",
+    "http://127.0.0.1:3040/play/worldmap-v4/worldmap.css?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/dialogue.css?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/navigation.css",
+    "http://127.0.0.1:3040/play/game-shell.css",
+    "http://127.0.0.1:3040/play/title-screen.css?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/prologue/prologue.css?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/doubt-stage.css?v=doubt-stage-1",
+    "http://127.0.0.1:3040/play/game-theme.css?v=cyan-1",
+    "http://127.0.0.1:3040/play/worldmap-v4/worldmap.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/collection/store.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/route/selectors.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/route/eligibility.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/route/metadata.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/game-shell.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/title-screen.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/opening/opening.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/worldmap-v4/camera.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/dialogue.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/store.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/pending.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/completion-receipt.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/flow.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/handoff.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/ending/ending.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/doubt-stage.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/story/data.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/worldmap-v4/completion-feedback.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/worldmap-v4/data.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/worldmap-v4/text.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/collection/catalog.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/collection/migrations.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/route/data.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/journey-save.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/city/modules/store.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/game-ui-text.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/navigation.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/visual-v2/network-data.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/city/modules/catalog.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/city/modules/text.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/prologue/prologue.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/title-review.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/opening/data.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/city/modules/scene.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/city/modules/growth.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/city/modules/art.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/prologue/data.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/audio/music.js?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/opening/opening.css?v=diagonal-gates-1",
+    "http://127.0.0.1:3040/play/ending/ending.css?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/worldmap-v4/assets/worldmap-master-concept.png",
+    "http://127.0.0.1:3040/play/visual-v2/assets/kitten-rowboat-concept.png",
+    "http://127.0.0.1:3040/play/story/assets/doubt-creature-concept.png",
+    "http://127.0.0.1:3040/play/story/assets/kitten-traveler-portrait-concept.png",
+    "http://127.0.0.1:3040/play/audio/music.css?v=vivid-world-1",
+    "http://127.0.0.1:3040/play/audio/assets/explore-80bpm.mp3"
+  ],
+  "sourceAtStart": {
+    "game/index.html": "6c7b00c1890d6a2a570ff34c8d18de3359b1bcbcf2148660ddbdf81f10d3b61f",
+    "game3D/art-study/actor-shadow.js": "6471675faa5db8be0f2392951a209699ca5f330db143e644cb1fb98b27ed5404",
+    "game3D/art-study/boot.js": "aa7fddea22183f53463a7d5d919cf98fd82cb0f5563b4ec18eca1abe060d2b37",
+    "game3D/art-study/characters.js": "a53c221731e1ff23e624bd5bff6c4cedb1358e23791536ec258cc62394d48d0d",
+    "game3D/art-study/environment.js": "bc4554a98954f44f80331737aa432f73b793dcf51c6c2a199abd917c308e9e69",
+    "game3D/art-study/index.html": "25faed3f6ba3995382809b352aed96837d09e594cc135cc345ab084fe8aee08e",
+    "game3D/art-study/landmarks.js": "cf47a2e1a4e2e893f25b25a052975005d7822515884ea77ab43aa143fcb52e05",
+    "game3D/art-study/materials.js": "3724d57406aaf7bd184e7856851e4e84a54ecde5fce3f78eeea7402c1128b5a2",
+    "game3D/art-study/presentation.js": "8f2286127783735503e761876c9127f3ba355a779701b707236a10b8a751ce42",
+    "game3D/art-study/terrain-channels.js": "f42555cdb46fd6cb54f7ad53d52d3ac75b624a915e70a582c7a44a237b363fce",
+    "game3D/art-study/world-environment.js": "fb30e6c1fcccc1c8fa7fc2296f60d73af4978f3bf5fe0cfb9b905b829048c8f0",
+    "game3D/art-study/world-study.css": "e9fe152103927c7820c86af1f3b4c08a8eb819d45200559b81b4eae5d1b0c69f",
+    "game3D/boot.js": "72658d344802aa4da604567c373aea27189c823ac8924cd96ee664c17415b355",
+    "game3D/index.html": "0e6c82169d82689595e1d5eca34ccb471dcf43a13b2829796f6f545f2d226800",
+    "game3D/journey.js": "acb16cc128255950a8af415e90005e06164214664c0da2ce6a1c2fe291ee039a",
+    "game3D/kitten.js": "e9984f413b428fa4d0b9610a916ed1cda5251bca169f4cc912b07fc96bcf5345",
+    "game3D/preview.css": "5cc9d3ab04e1ac9a2a279811532f5ef35e8a02a23295f18c9fdde3024ce5005e",
+    "game3D/preview.js": "59bce394b861e3a76840aa9ce50e06c30a239109ac4b040beafb8d390a92ac75",
+    "game3D/ruin.js": "b866b32a226b22550b9a375061771bdf6da57e7853caea262fe9a6204ca2f98d",
+    "game3D/running-kitten.js": "d5959f9b5a5ab5a49d060c53ada951cef336223181978d60aab1f74f739c4b23",
+    "game3D/world.js": "dca51581f3bb5589b331f0e2ef1b87668f435c93ce07de17ac5c2916f9dbc0dd",
+    "play/game-ui-text.js": "88fe7a587ff4489984497a76bf505bbe60094b95ba96ba8f9b9d620407e38ddc",
+    "play/title-screen.css": "cc459ad0c277a134d772604b351425129dab1068f6526e8fae394805358830f1",
+    "play/title-screen.js": "df856ff0e22bcc6f48bddc7123bed1b5fc21b07966678b2c5e4f944600a175dd",
+    "play/worldmap-v4/index.html": "aed45cbaf35b7ceba01e25cec783213887b68eba295ee1fd8bed7fdd494e09a5",
+    "play/worldmap-v4/worldmap.css": "5d42f36bd15642bae28a85352c3fc01cab7779736c585e90c2eefce427e84770",
+    "play/worldmap-v4/worldmap.js": "573d007edb8c3f9de3c2d6caea5ed35a03ae5828dc303aa16158a5e34fdc4874"
+  },
+  "singleCatNoCompanionOrShadowModuleLoaded": true,
+  "standingRoundEarDotEyeFluffyTailInspect": {
+    "style": "round storybook toy-like kitten proportions",
+    "defaultSourcesUntouched": true,
+    "changedMeshCount": 26,
+    "standing": {
+      "meshes": 37,
+      "vertices": 40617,
+      "triangles": 38744,
+      "finite": true,
+      "min": [
+        -0.9006272272006685,
+        0.004999999888241513,
+        -0.5776038765907288
+      ],
+      "max": [
+        0.948067132496051,
+        2.4995114217436454,
+        0.6054912811091386
+      ],
+      "size": [
+        1.8486943596967196,
+        2.494511421855404,
+        1.1830951576998674
+      ]
+    },
+    "companion": null,
+    "replacements": [
+      {
+        "name": "left rounded ear shell",
+        "reason": "new broad rounded-triangle ear"
+      },
+      {
+        "name": "recessed rose ear",
+        "reason": "new broad rounded-triangle ear"
+      },
+      {
+        "name": "soft ivory inner-ear tuft",
+        "reason": "soft rounded inner-ear fur"
+      },
+      {
+        "name": "right rounded ear shell",
+        "reason": "new broad rounded-triangle ear"
+      },
+      {
+        "name": "recessed rose ear",
+        "reason": "new broad rounded-triangle ear"
+      },
+      {
+        "name": "soft ivory inner-ear tuft",
+        "reason": "soft rounded inner-ear fur"
+      },
+      {
+        "name": "continuous folded golden robe",
+        "reason": "compact continuous robe with a round hem"
+      },
+      {
+        "name": "ivory inner V collar",
+        "reason": "collar follows compact torso"
+      },
+      {
+        "name": "overlapping diagonal robe lapel",
+        "reason": "collar follows compact torso"
+      },
+      {
+        "name": "underlapping robe collar",
+        "reason": "collar follows compact torso"
+      },
+      {
+        "name": "stitched lapel edge",
+        "reason": "collar follows compact torso"
+      },
+      {
+        "name": "curved tapering ringed tail",
+        "reason": "short fluffy cat tail with a soft lofted silhouette and rounded end"
+      },
+      {
+        "name": "soft tapered robe sleeve",
+        "reason": "short bent sleeve, shoulder to abdomen"
+      },
+      {
+        "name": "soft tapered robe sleeve",
+        "reason": "short bent sleeve, shoulder to abdomen"
+      },
+      {
+        "name": "gently folded paw",
+        "reason": "short round paw held before the torso"
+      },
+      {
+        "name": "gently folded paw",
+        "reason": "short round paw held before the torso"
+      },
+      {
+        "name": "fine paw crease",
+        "reason": "small crease follows raised paw"
+      },
+      {
+        "name": "fine paw crease",
+        "reason": "small crease follows raised paw"
+      },
+      {
+        "name": "fine paw crease",
+        "reason": "small crease follows raised paw"
+      },
+      {
+        "name": "fine paw crease",
+        "reason": "small crease follows raised paw"
+      },
+      {
+        "name": "small tapered bare foot",
+        "reason": "short softly tapered foot"
+      },
+      {
+        "name": "small tapered bare foot",
+        "reason": "short softly tapered foot"
+      },
+      {
+        "name": "rounded toe crease",
+        "reason": "toe detail follows short foot"
+      },
+      {
+        "name": "rounded toe crease",
+        "reason": "toe detail follows short foot"
+      },
+      {
+        "name": "rounded toe crease",
+        "reason": "toe detail follows short foot"
+      },
+      {
+        "name": "rounded toe crease",
+        "reason": "toe detail follows short foot"
+      }
+    ],
+    "faces": [
+      {
+        "name": "sculpted continuous cheek-and-chin head",
+        "faceGeometryAndUVUnchanged": true,
+        "originalPaintTexture": "fa851edf-1044-426d-9281-a16de7647c08",
+        "eyeStyle": "original solid painted coffee dots"
+      }
+    ]
+  },
+  "prior32NativeSelectionEvidence": {
+    "result": "pass",
+    "count": 32,
+    "method": "Previous run performed native select_option for every sourceID, asserted selected state, access/href eligibility, no label overlaps, no navigation and unchanged raw collection/story/pending/2Dcamera. It reached the subsequent dock assertion (old script line76), which failed only because that test counted landmark labels as fixed controls. Only summary whitespace/gap/arrow CSS changed afterward. This continuation does not repeat the32 native selections.",
+    "changedSincePrior": [
+      "game3D/preview.css"
+    ],
+    "priorSourceCheckpoint": {
+      "game/index.html": "6c7b00c1890d6a2a570ff34c8d18de3359b1bcbcf2148660ddbdf81f10d3b61f",
+      "game3D/art-study/actor-shadow.js": "6471675faa5db8be0f2392951a209699ca5f330db143e644cb1fb98b27ed5404",
+      "game3D/art-study/boot.js": "aa7fddea22183f53463a7d5d919cf98fd82cb0f5563b4ec18eca1abe060d2b37",
+      "game3D/art-study/characters.js": "a53c221731e1ff23e624bd5bff6c4cedb1358e23791536ec258cc62394d48d0d",
+      "game3D/art-study/environment.js": "bc4554a98954f44f80331737aa432f73b793dcf51c6c2a199abd917c308e9e69",
+      "game3D/art-study/index.html": "25faed3f6ba3995382809b352aed96837d09e594cc135cc345ab084fe8aee08e",
+      "game3D/art-study/landmarks.js": "cf47a2e1a4e2e893f25b25a052975005d7822515884ea77ab43aa143fcb52e05",
+      "game3D/art-study/materials.js": "3724d57406aaf7bd184e7856851e4e84a54ecde5fce3f78eeea7402c1128b5a2",
+      "game3D/art-study/presentation.js": "8f2286127783735503e761876c9127f3ba355a779701b707236a10b8a751ce42",
+      "game3D/art-study/terrain-channels.js": "f42555cdb46fd6cb54f7ad53d52d3ac75b624a915e70a582c7a44a237b363fce",
+      "game3D/art-study/world-environment.js": "fb30e6c1fcccc1c8fa7fc2296f60d73af4978f3bf5fe0cfb9b905b829048c8f0",
+      "game3D/art-study/world-study.css": "e9fe152103927c7820c86af1f3b4c08a8eb819d45200559b81b4eae5d1b0c69f",
+      "game3D/boot.js": "72658d344802aa4da604567c373aea27189c823ac8924cd96ee664c17415b355",
+      "game3D/index.html": "0e6c82169d82689595e1d5eca34ccb471dcf43a13b2829796f6f545f2d226800",
+      "game3D/journey.js": "acb16cc128255950a8af415e90005e06164214664c0da2ce6a1c2fe291ee039a",
+      "game3D/kitten.js": "e9984f413b428fa4d0b9610a916ed1cda5251bca169f4cc912b07fc96bcf5345",
+      "game3D/preview.css": "b01c9cad0509318f2303a358fdd2fd41568af04221ef11986905123476a2467f",
+      "game3D/preview.js": "59bce394b861e3a76840aa9ce50e06c30a239109ac4b040beafb8d390a92ac75",
+      "game3D/ruin.js": "b866b32a226b22550b9a375061771bdf6da57e7853caea262fe9a6204ca2f98d",
+      "game3D/running-kitten.js": "d5959f9b5a5ab5a49d060c53ada951cef336223181978d60aab1f74f739c4b23",
+      "game3D/world.js": "dca51581f3bb5589b331f0e2ef1b87668f435c93ce07de17ac5c2916f9dbc0dd",
+      "play/game-ui-text.js": "88fe7a587ff4489984497a76bf505bbe60094b95ba96ba8f9b9d620407e38ddc",
+      "play/title-screen.css": "cc459ad0c277a134d772604b351425129dab1068f6526e8fae394805358830f1",
+      "play/title-screen.js": "df856ff0e22bcc6f48bddc7123bed1b5fc21b07966678b2c5e4f944600a175dd",
+      "play/worldmap-v4/index.html": "aed45cbaf35b7ceba01e25cec783213887b68eba295ee1fd8bed7fdd494e09a5",
+      "play/worldmap-v4/worldmap.css": "5d42f36bd15642bae28a85352c3fc01cab7779736c585e90c2eefce427e84770",
+      "play/worldmap-v4/worldmap.js": "573d007edb8c3f9de3c2d6caea5ed35a03ae5828dc303aa16158a5e34fdc4874"
+    }
+  },
+  "all32OriginalLandmarks": [
+    {
+      "selected": "truth_wheel_ruin",
+      "nativeSelectionAccessAndNonoverlap": "passed in prior runtime; see prior32NativeSelectionEvidence"
+    },
+    {
+      "selected": "aggregates_lake",
+      "nativeSelectionAccessAndNonoverlap": "passed in prior runtime; see prior32NativeSelectionEvidence"
+    },
+    {
+      "selected": "recollection_lighthouse",
+      "nativeSelectionAccessAndNonoverlap": "passed in prior runtime; see prior32NativeSelectionEvidence"
+    },
+    {
+      "selected": "harbor",
+      "nativeSelectionAccessAndNonoverlap": "passed in prior runtime; see prior32NativeSelectionEvidence"
+    },
+    {
+      "selected": "awakening_overview",
+      "nativeSelectionAccessAndNonoverlap": "passed in prior runtime; see prior32NativeSelectionEvidence"
+    },
+    {
+      "selected": "faculties_overview",
+      "nativeSelectionAccessAndNonoverlap": "passed in prior runtime; see prior32NativeSelectionEvidence"
+    },
+    {
+      "selected": "mindfulness-awakening",
+      "nativeSelectionAccessAndNonoverlap": "passed in prior runtime; see prior32NativeSelectionEvidence"
+    },
+    {
+      "selected": "effort-awakening",
+      "nativeSelectionAccessAndNonoverlap": "passed in prior runtime; see prior32NativeSelectionEvidence"
+    },
+    {
+      "selected": "concentration-awakening-group",
+      "nativeSelectionAccessAndNonoverlap": "passed in prior runtime; see prior32NativeSelectionEvidence"
+    },
+    {
+      "selected": "discrimination-awakening",
+      "nativeSelectionAccessAndNonoverlap": "passed in prior runtime; see prior32NativeSelectionEvidence"
+    },
+    {
+      "selected": "faith-root-power",
+      "nativeSelectionAccessAndNonoverlap": "passed in prior runtime; see prior32NativeSelectionEvidence"
+    },
+    {
+      "selected": "mindfulness-root-power",
+      "nativeSelectionAccessAndNonoverlap": "passed in prior runtime; see prior32NativeSelectionEvidence"
+    },
+    {
+      "selected": "effort-root-power",
+      "nativeSelectionAccessAndNonoverlap": "passed in prior runtime; see prior32NativeSelectionEvidence"
+    },
+    {
+      "selected": "concentration-root-power",
+      "nativeSelectionAccessAndNonoverlap": "passed in prior runtime; see prior32NativeSelectionEvidence"
+    },
+    {
+      "selected": "wisdom-root-power",
+      "nativeSelectionAccessAndNonoverlap": "passed in prior runtime; see prior32NativeSelectionEvidence"
+    },
+    {
+      "selected": "confidence_lagoon",
+      "nativeSelectionAccessAndNonoverlap": "passed in prior runtime; see prior32NativeSelectionEvidence"
+    },
+    {
+      "selected": "mindfulness_pavilion",
+      "nativeSelectionAccessAndNonoverlap": "passed in prior runtime; see prior32NativeSelectionEvidence"
+    },
+    {
+      "selected": "inversion_grove",
+      "nativeSelectionAccessAndNonoverlap": "passed in prior runtime; see prior32NativeSelectionEvidence"
+    },
+    {
+      "selected": "effort_garden",
+      "nativeSelectionAccessAndNonoverlap": "passed in prior runtime; see prior32NativeSelectionEvidence"
+    },
+    {
+      "selected": "wholesome_lake",
+      "nativeSelectionAccessAndNonoverlap": "passed in prior runtime; see prior32NativeSelectionEvidence"
+    },
+    {
+      "selected": "breathing_grove",
+      "nativeSelectionAccessAndNonoverlap": "passed in prior runtime; see prior32NativeSelectionEvidence"
+    },
+    {
+      "selected": "endeavor_boathouse",
+      "nativeSelectionAccessAndNonoverlap": "passed in prior runtime; see prior32NativeSelectionEvidence"
+    },
+    {
+      "selected": "jhana_water_garden",
+      "nativeSelectionAccessAndNonoverlap": "passed in prior runtime; see prior32NativeSelectionEvidence"
+    },
+    {
+      "selected": "senses_lake",
+      "nativeSelectionAccessAndNonoverlap": "passed in prior runtime; see prior32NativeSelectionEvidence"
+    },
+    {
+      "selected": "dependent_origination_court",
+      "nativeSelectionAccessAndNonoverlap": "passed in prior runtime; see prior32NativeSelectionEvidence"
+    },
+    {
+      "selected": "fruition_valley",
+      "nativeSelectionAccessAndNonoverlap": "passed in prior runtime; see prior32NativeSelectionEvidence"
+    },
+    {
+      "selected": "path_station",
+      "nativeSelectionAccessAndNonoverlap": "passed in prior runtime; see prior32NativeSelectionEvidence"
+    },
+    {
+      "selected": "path_road",
+      "nativeSelectionAccessAndNonoverlap": "passed in prior runtime; see prior32NativeSelectionEvidence"
+    },
+    {
+      "selected": "path_bridge_mindfulness",
+      "nativeSelectionAccessAndNonoverlap": "passed in prior runtime; see prior32NativeSelectionEvidence"
+    },
+    {
+      "selected": "path_bridge_effort_ethics",
+      "nativeSelectionAccessAndNonoverlap": "passed in prior runtime; see prior32NativeSelectionEvidence"
+    },
+    {
+      "selected": "path_bridge_concentration",
+      "nativeSelectionAccessAndNonoverlap": "passed in prior runtime; see prior32NativeSelectionEvidence"
+    },
+    {
+      "selected": "path_bridge_wisdom",
+      "nativeSelectionAccessAndNonoverlap": "passed in prior runtime; see prior32NativeSelectionEvidence"
+    }
+  ],
+  "all32IDSelectionNoNavigationNoProgressWrites": true,
+  "nativeTurnChecks": [
+    {
+      "viewport": [
+        1164,
+        634
+      ],
+      "selector": "[data-turn=\"left\"]",
+      "width": 124,
+      "height": 44,
+      "centerReceivesPointer": true
+    },
+    {
+      "viewport": [
+        1164,
+        634
+      ],
+      "selector": "[data-turn=\"right\"]",
+      "width": 124,
+      "height": 44,
+      "centerReceivesPointer": true
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "selector": "[data-turn=\"left\"]",
+      "width": 124,
+      "height": 44,
+      "centerReceivesPointer": true
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "selector": "[data-turn=\"right\"]",
+      "width": 124,
+      "height": 44,
+      "centerReceivesPointer": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "selector": "[data-turn=\"left\"]",
+      "width": 109.328125,
+      "height": 44,
+      "centerReceivesPointer": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "selector": "[data-turn=\"right\"]",
+      "width": 109.34375,
+      "height": 44,
+      "centerReceivesPointer": true
+    }
+  ],
+  "bottomDockLayout": [
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "dock": {
+        "x": 0,
+        "y": 714,
+        "width": 390,
+        "height": 130,
+        "right": 390,
+        "bottom": 844
+      },
+      "panel": {
+        "x": 8,
+        "y": 722,
+        "width": 374,
+        "height": 66,
+        "right": 382,
+        "bottom": 788
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 714,
+        "right": 390,
+        "bottom": 714
+      },
+      "panelInsideDock": true,
+      "stageControls": [
+        {
+          "zoom": "in"
+        },
+        {
+          "zoom": "out"
+        }
+      ],
+      "horizontalOverflow": false,
+      "buttons": [
+        {
+          "selector": ".p3d-place-picker select",
+          "x": 8,
+          "y": 722,
+          "width": 188,
+          "height": 44,
+          "right": 196,
+          "bottom": 766,
+          "centerReceivesPointer": true
+        },
+        {
+          "selector": ".p3d-camera-menu summary",
+          "x": 201,
+          "y": 722,
+          "width": 60,
+          "height": 44,
+          "right": 261,
+          "bottom": 766,
+          "centerReceivesPointer": true
+        },
+        {
+          "selector": "#p3d-enter",
+          "x": 266,
+          "y": 722,
+          "width": 116,
+          "height": 44,
+          "right": 382,
+          "bottom": 766,
+          "centerReceivesPointer": true
+        },
+        {
+          "selector": "[data-zoom=\"in\"]",
+          "x": 334,
+          "y": 12,
+          "width": 44,
+          "height": 44,
+          "right": 378,
+          "bottom": 56,
+          "centerReceivesPointer": true
+        },
+        {
+          "selector": "[data-zoom=\"out\"]",
+          "x": 334,
+          "y": 62,
+          "width": 44,
+          "height": 44,
+          "right": 378,
+          "bottom": 106,
+          "centerReceivesPointer": true
+        },
+        {
+          "selector": "[data-game-nav=\"map\"]",
+          "x": 9,
+          "y": 793,
+          "width": 44,
+          "height": 44,
+          "right": 53,
+          "bottom": 837,
+          "centerReceivesPointer": true
+        },
+        {
+          "selector": "[data-game-nav=\"city\"]",
+          "x": 55,
+          "y": 793,
+          "width": 44,
+          "height": 44,
+          "right": 99,
+          "bottom": 837,
+          "centerReceivesPointer": true
+        },
+        {
+          "selector": "[data-game-nav=\"shelf\"]",
+          "x": 101,
+          "y": 793,
+          "width": 44,
+          "height": 44,
+          "right": 145,
+          "bottom": 837,
+          "centerReceivesPointer": true
+        },
+        {
+          "selector": ".game-hud__settings",
+          "x": 264.5625,
+          "y": 791,
+          "width": 46,
+          "height": 48,
+          "right": 310.5625,
+          "bottom": 839,
+          "centerReceivesPointer": true
+        },
+        {
+          "selector": ".p3d-fallback",
+          "x": 326,
+          "y": 793,
+          "width": 55,
+          "height": 44,
+          "right": 381,
+          "bottom": 837,
+          "centerReceivesPointer": true
+        }
+      ],
+      "popup": {
+        "x": 12,
+        "y": 553.5,
+        "width": 366,
+        "height": 151.5
+      }
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "dock": {
+        "x": 0,
+        "y": 260,
+        "width": 844,
+        "height": 130,
+        "right": 844,
+        "bottom": 390
+      },
+      "panel": {
+        "x": 8,
+        "y": 268,
+        "width": 828,
+        "height": 66,
+        "right": 836,
+        "bottom": 334
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "width": 844,
+        "height": 260,
+        "right": 844,
+        "bottom": 260
+      },
+      "panelInsideDock": true,
+      "stageControls": [
+        {
+          "zoom": "in"
+        },
+        {
+          "zoom": "out"
+        }
+      ],
+      "horizontalOverflow": false,
+      "buttons": [
+        {
+          "selector": ".p3d-place-picker select",
+          "x": 163.015625,
+          "y": 268,
+          "width": 422.984375,
+          "height": 44,
+          "right": 586,
+          "bottom": 312,
+          "centerReceivesPointer": true
+        },
+        {
+          "selector": ".p3d-camera-menu summary",
+          "x": 598,
+          "y": 268,
+          "width": 76,
+          "height": 44,
+          "right": 674,
+          "bottom": 312,
+          "centerReceivesPointer": true
+        },
+        {
+          "selector": "#p3d-enter",
+          "x": 686,
+          "y": 268,
+          "width": 150,
+          "height": 44,
+          "right": 836,
+          "bottom": 312,
+          "centerReceivesPointer": true
+        },
+        {
+          "selector": "[data-zoom=\"in\"]",
+          "x": 788,
+          "y": 12,
+          "width": 44,
+          "height": 44,
+          "right": 832,
+          "bottom": 56,
+          "centerReceivesPointer": true
+        },
+        {
+          "selector": "[data-zoom=\"out\"]",
+          "x": 788,
+          "y": 62,
+          "width": 44,
+          "height": 44,
+          "right": 832,
+          "bottom": 106,
+          "centerReceivesPointer": true
+        },
+        {
+          "selector": "[data-game-nav=\"map\"]",
+          "x": 186.453125,
+          "y": 339,
+          "width": 72,
+          "height": 44,
+          "right": 258.453125,
+          "bottom": 383,
+          "centerReceivesPointer": true
+        },
+        {
+          "selector": "[data-game-nav=\"city\"]",
+          "x": 261.453125,
+          "y": 339,
+          "width": 72,
+          "height": 44,
+          "right": 333.453125,
+          "bottom": 383,
+          "centerReceivesPointer": true
+        },
+        {
+          "selector": "[data-game-nav=\"shelf\"]",
+          "x": 336.453125,
+          "y": 339,
+          "width": 72,
+          "height": 44,
+          "right": 408.453125,
+          "bottom": 383,
+          "centerReceivesPointer": true
+        },
+        {
+          "selector": ".game-hud__settings",
+          "x": 523.375,
+          "y": 337,
+          "width": 69,
+          "height": 48,
+          "right": 592.375,
+          "bottom": 385,
+          "centerReceivesPointer": true
+        },
+        {
+          "selector": ".p3d-fallback",
+          "x": 599.375,
+          "y": 339,
+          "width": 58.171875,
+          "height": 44,
+          "right": 657.546875,
+          "bottom": 383,
+          "centerReceivesPointer": true
+        }
+      ],
+      "popup": {
+        "x": 217,
+        "y": 99.5,
+        "width": 410,
+        "height": 151.5
+      }
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "dock": {
+        "x": 0,
+        "y": 894,
+        "width": 768,
+        "height": 130,
+        "right": 768,
+        "bottom": 1024
+      },
+      "panel": {
+        "x": 8,
+        "y": 902,
+        "width": 752,
+        "height": 66,
+        "right": 760,
+        "bottom": 968
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "width": 768,
+        "height": 894,
+        "right": 768,
+        "bottom": 894
+      },
+      "panelInsideDock": true,
+      "stageControls": [
+        {
+          "zoom": "in"
+        },
+        {
+          "zoom": "out"
+        }
+      ],
+      "horizontalOverflow": false,
+      "buttons": [
+        {
+          "selector": ".p3d-place-picker select",
+          "x": 163.015625,
+          "y": 902,
+          "width": 346.984375,
+          "height": 44,
+          "right": 510,
+          "bottom": 946,
+          "centerReceivesPointer": true
+        },
+        {
+          "selector": ".p3d-camera-menu summary",
+          "x": 522,
+          "y": 902,
+          "width": 76,
+          "height": 44,
+          "right": 598,
+          "bottom": 946,
+          "centerReceivesPointer": true
+        },
+        {
+          "selector": "#p3d-enter",
+          "x": 610,
+          "y": 902,
+          "width": 150,
+          "height": 44,
+          "right": 760,
+          "bottom": 946,
+          "centerReceivesPointer": true
+        },
+        {
+          "selector": "[data-zoom=\"in\"]",
+          "x": 712,
+          "y": 12,
+          "width": 44,
+          "height": 44,
+          "right": 756,
+          "bottom": 56,
+          "centerReceivesPointer": true
+        },
+        {
+          "selector": "[data-zoom=\"out\"]",
+          "x": 712,
+          "y": 62,
+          "width": 44,
+          "height": 44,
+          "right": 756,
+          "bottom": 106,
+          "centerReceivesPointer": true
+        },
+        {
+          "selector": "[data-game-nav=\"map\"]",
+          "x": 148.453125,
+          "y": 973,
+          "width": 72,
+          "height": 44,
+          "right": 220.453125,
+          "bottom": 1017,
+          "centerReceivesPointer": true
+        },
+        {
+          "selector": "[data-game-nav=\"city\"]",
+          "x": 223.453125,
+          "y": 973,
+          "width": 72,
+          "height": 44,
+          "right": 295.453125,
+          "bottom": 1017,
+          "centerReceivesPointer": true
+        },
+        {
+          "selector": "[data-game-nav=\"shelf\"]",
+          "x": 298.453125,
+          "y": 973,
+          "width": 72,
+          "height": 44,
+          "right": 370.453125,
+          "bottom": 1017,
+          "centerReceivesPointer": true
+        },
+        {
+          "selector": ".game-hud__settings",
+          "x": 485.375,
+          "y": 971,
+          "width": 69,
+          "height": 48,
+          "right": 554.375,
+          "bottom": 1019,
+          "centerReceivesPointer": true
+        },
+        {
+          "selector": ".p3d-fallback",
+          "x": 561.375,
+          "y": 973,
+          "width": 58.171875,
+          "height": 44,
+          "right": 619.546875,
+          "bottom": 1017,
+          "centerReceivesPointer": true
+        }
+      ],
+      "popup": {
+        "x": 179,
+        "y": 733.5,
+        "width": 410,
+        "height": 151.5
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "dock": {
+        "x": 0,
+        "y": 638,
+        "width": 1024,
+        "height": 130,
+        "right": 1024,
+        "bottom": 768
+      },
+      "panel": {
+        "x": 8,
+        "y": 646,
+        "width": 1008,
+        "height": 66,
+        "right": 1016,
+        "bottom": 712
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "width": 1024,
+        "height": 638,
+        "right": 1024,
+        "bottom": 638
+      },
+      "panelInsideDock": true,
+      "stageControls": [
+        {
+          "zoom": "in"
+        },
+        {
+          "zoom": "out"
+        }
+      ],
+      "horizontalOverflow": false,
+      "buttons": [
+        {
+          "selector": ".p3d-place-picker select",
+          "x": 163.015625,
+          "y": 646,
+          "width": 602.984375,
+          "height": 44,
+          "right": 766,
+          "bottom": 690,
+          "centerReceivesPointer": true
+        },
+        {
+          "selector": ".p3d-camera-menu summary",
+          "x": 778,
+          "y": 646,
+          "width": 76,
+          "height": 44,
+          "right": 854,
+          "bottom": 690,
+          "centerReceivesPointer": true
+        },
+        {
+          "selector": "#p3d-enter",
+          "x": 866,
+          "y": 646,
+          "width": 150,
+          "height": 44,
+          "right": 1016,
+          "bottom": 690,
+          "centerReceivesPointer": true
+        },
+        {
+          "selector": "[data-zoom=\"in\"]",
+          "x": 968,
+          "y": 12,
+          "width": 44,
+          "height": 44,
+          "right": 1012,
+          "bottom": 56,
+          "centerReceivesPointer": true
+        },
+        {
+          "selector": "[data-zoom=\"out\"]",
+          "x": 968,
+          "y": 62,
+          "width": 44,
+          "height": 44,
+          "right": 1012,
+          "bottom": 106,
+          "centerReceivesPointer": true
+        },
+        {
+          "selector": "[data-game-nav=\"map\"]",
+          "x": 276.453125,
+          "y": 717,
+          "width": 72,
+          "height": 44,
+          "right": 348.453125,
+          "bottom": 761,
+          "centerReceivesPointer": true
+        },
+        {
+          "selector": "[data-game-nav=\"city\"]",
+          "x": 351.453125,
+          "y": 717,
+          "width": 72,
+          "height": 44,
+          "right": 423.453125,
+          "bottom": 761,
+          "centerReceivesPointer": true
+        },
+        {
+          "selector": "[data-game-nav=\"shelf\"]",
+          "x": 426.453125,
+          "y": 717,
+          "width": 72,
+          "height": 44,
+          "right": 498.453125,
+          "bottom": 761,
+          "centerReceivesPointer": true
+        },
+        {
+          "selector": ".game-hud__settings",
+          "x": 613.375,
+          "y": 715,
+          "width": 69,
+          "height": 48,
+          "right": 682.375,
+          "bottom": 763,
+          "centerReceivesPointer": true
+        },
+        {
+          "selector": ".p3d-fallback",
+          "x": 689.375,
+          "y": 717,
+          "width": 58.171875,
+          "height": 44,
+          "right": 747.546875,
+          "bottom": 761,
+          "centerReceivesPointer": true
+        }
+      ],
+      "popup": {
+        "x": 307,
+        "y": 477.5,
+        "width": 410,
+        "height": 151.5
+      }
+    },
+    {
+      "viewport": [
+        360,
+        800
+      ],
+      "dock": {
+        "x": 0,
+        "y": 670,
+        "width": 360,
+        "height": 130,
+        "right": 360,
+        "bottom": 800
+      },
+      "panel": {
+        "x": 8,
+        "y": 678,
+        "width": 344,
+        "height": 66,
+        "right": 352,
+        "bottom": 744
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "width": 360,
+        "height": 670,
+        "right": 360,
+        "bottom": 670
+      },
+      "panelInsideDock": true,
+      "stageControls": [
+        {
+          "zoom": "in"
+        },
+        {
+          "zoom": "out"
+        }
+      ],
+      "horizontalOverflow": false,
+      "buttons": [
+        {
+          "selector": ".p3d-place-picker select",
+          "x": 8,
+          "y": 678,
+          "width": 158,
+          "height": 44,
+          "right": 166,
+          "bottom": 722,
+          "centerReceivesPointer": true
+        },
+        {
+          "selector": ".p3d-camera-menu summary",
+          "x": 171,
+          "y": 678,
+          "width": 60,
+          "height": 44,
+          "right": 231,
+          "bottom": 722,
+          "centerReceivesPointer": true
+        },
+        {
+          "selector": "#p3d-enter",
+          "x": 236,
+          "y": 678,
+          "width": 116,
+          "height": 44,
+          "right": 352,
+          "bottom": 722,
+          "centerReceivesPointer": true
+        },
+        {
+          "selector": "[data-zoom=\"in\"]",
+          "x": 304,
+          "y": 12,
+          "width": 44,
+          "height": 44,
+          "right": 348,
+          "bottom": 56,
+          "centerReceivesPointer": true
+        },
+        {
+          "selector": "[data-zoom=\"out\"]",
+          "x": 304,
+          "y": 62,
+          "width": 44,
+          "height": 44,
+          "right": 348,
+          "bottom": 106,
+          "centerReceivesPointer": true
+        },
+        {
+          "selector": "[data-game-nav=\"map\"]",
+          "x": 9,
+          "y": 749,
+          "width": 44,
+          "height": 44,
+          "right": 53,
+          "bottom": 793,
+          "centerReceivesPointer": true
+        },
+        {
+          "selector": "[data-game-nav=\"city\"]",
+          "x": 55,
+          "y": 749,
+          "width": 44,
+          "height": 44,
+          "right": 99,
+          "bottom": 793,
+          "centerReceivesPointer": true
+        },
+        {
+          "selector": "[data-game-nav=\"shelf\"]",
+          "x": 101,
+          "y": 749,
+          "width": 44,
+          "height": 44,
+          "right": 145,
+          "bottom": 793,
+          "centerReceivesPointer": true
+        },
+        {
+          "selector": ".game-hud__settings",
+          "x": 244.5625,
+          "y": 747,
+          "width": 46,
+          "height": 48,
+          "right": 290.5625,
+          "bottom": 795,
+          "centerReceivesPointer": true
+        },
+        {
+          "selector": ".p3d-fallback",
+          "x": 296,
+          "y": 749,
+          "width": 55,
+          "height": 44,
+          "right": 351,
+          "bottom": 793,
+          "centerReceivesPointer": true
+        }
+      ],
+      "popup": {
+        "x": 12,
+        "y": 509.5,
+        "width": 336,
+        "height": 151.5
+      }
+    }
+  ],
+  "sourceAtEnd": {
+    "game/index.html": "6c7b00c1890d6a2a570ff34c8d18de3359b1bcbcf2148660ddbdf81f10d3b61f",
+    "game3D/art-study/actor-shadow.js": "6471675faa5db8be0f2392951a209699ca5f330db143e644cb1fb98b27ed5404",
+    "game3D/art-study/boot.js": "aa7fddea22183f53463a7d5d919cf98fd82cb0f5563b4ec18eca1abe060d2b37",
+    "game3D/art-study/characters.js": "a53c221731e1ff23e624bd5bff6c4cedb1358e23791536ec258cc62394d48d0d",
+    "game3D/art-study/environment.js": "bc4554a98954f44f80331737aa432f73b793dcf51c6c2a199abd917c308e9e69",
+    "game3D/art-study/index.html": "25faed3f6ba3995382809b352aed96837d09e594cc135cc345ab084fe8aee08e",
+    "game3D/art-study/landmarks.js": "cf47a2e1a4e2e893f25b25a052975005d7822515884ea77ab43aa143fcb52e05",
+    "game3D/art-study/materials.js": "3724d57406aaf7bd184e7856851e4e84a54ecde5fce3f78eeea7402c1128b5a2",
+    "game3D/art-study/presentation.js": "8f2286127783735503e761876c9127f3ba355a779701b707236a10b8a751ce42",
+    "game3D/art-study/terrain-channels.js": "f42555cdb46fd6cb54f7ad53d52d3ac75b624a915e70a582c7a44a237b363fce",
+    "game3D/art-study/world-environment.js": "fb30e6c1fcccc1c8fa7fc2296f60d73af4978f3bf5fe0cfb9b905b829048c8f0",
+    "game3D/art-study/world-study.css": "e9fe152103927c7820c86af1f3b4c08a8eb819d45200559b81b4eae5d1b0c69f",
+    "game3D/boot.js": "72658d344802aa4da604567c373aea27189c823ac8924cd96ee664c17415b355",
+    "game3D/index.html": "0e6c82169d82689595e1d5eca34ccb471dcf43a13b2829796f6f545f2d226800",
+    "game3D/journey.js": "acb16cc128255950a8af415e90005e06164214664c0da2ce6a1c2fe291ee039a",
+    "game3D/kitten.js": "e9984f413b428fa4d0b9610a916ed1cda5251bca169f4cc912b07fc96bcf5345",
+    "game3D/preview.css": "5cc9d3ab04e1ac9a2a279811532f5ef35e8a02a23295f18c9fdde3024ce5005e",
+    "game3D/preview.js": "59bce394b861e3a76840aa9ce50e06c30a239109ac4b040beafb8d390a92ac75",
+    "game3D/ruin.js": "b866b32a226b22550b9a375061771bdf6da57e7853caea262fe9a6204ca2f98d",
+    "game3D/running-kitten.js": "d5959f9b5a5ab5a49d060c53ada951cef336223181978d60aab1f74f739c4b23",
+    "game3D/world.js": "dca51581f3bb5589b331f0e2ef1b87668f435c93ce07de17ac5c2916f9dbc0dd",
+    "play/game-ui-text.js": "88fe7a587ff4489984497a76bf505bbe60094b95ba96ba8f9b9d620407e38ddc",
+    "play/title-screen.css": "cc459ad0c277a134d772604b351425129dab1068f6526e8fae394805358830f1",
+    "play/title-screen.js": "df856ff0e22bcc6f48bddc7123bed1b5fc21b07966678b2c5e4f944600a175dd",
+    "play/worldmap-v4/index.html": "aed45cbaf35b7ceba01e25cec783213887b68eba295ee1fd8bed7fdd494e09a5",
+    "play/worldmap-v4/worldmap.css": "5d42f36bd15642bae28a85352c3fc01cab7779736c585e90c2eefce427e84770",
+    "play/worldmap-v4/worldmap.js": "573d007edb8c3f9de3c2d6caea5ed35a03ae5828dc303aa16158a5e34fdc4874"
+  }
+}

@@ -155,7 +155,9 @@ export function applyArtMaterials(THREE, { scene, world, ruin, kitten, companion
   function surface(kind) {
     if (surfaceCache.has(kind)) return surfaceCache.get(kind);
     const c = canvas(size), ctx = c.getContext('2d', { willReadFrequently: true }), p = ctx.createImageData(size, size), h = canvas(size), hc = h.getContext('2d', { willReadFrequently: true }), heights = hc.createImageData(size, size);
-    const colors = { grass: [139, 151, 109], stone: [211, 203, 177], sand: [199, 188, 153], cliff: [146, 139, 113], bark: [150, 128, 93], road: [193, 182, 151] };
+    // Pigments, rather than exposure, carry the sunny miniature palette. Keep
+    // the original grain and relief while giving each terrain a clear hue.
+    const colors = { grass: [88, 183, 42], stone: [228, 217, 188], sand: [236, 199, 112], cliff: [185, 128, 66], bark: [167, 105, 48], road: [228, 182, 84] };
     const base = colors[kind] || colors.stone;
     for (let y = 0; y < size; y++) for (let x = 0; x < size; x++) {
       const u = x / size, v = y / size, n = noise(u, v, 8), n2 = noise(u, v, 32), n3 = noise(u, v, 128), grain = hash(x, y) - .5;
@@ -165,7 +167,7 @@ export function applyArtMaterials(THREE, { scene, world, ruin, kitten, companion
       if (kind === 'cliff') shade += Math.sin(v * Math.PI * 14 + n * 5) * 8;
       if (kind === 'bark') shade += Math.sin(u * Math.PI * 58 + n2 * 6) * 9;
       const moss = kind === 'grass' ? Math.max(0, .40 - n) * 30 : kind === 'stone' ? Math.max(0, .29 - n) * 17 : 0;
-      p.data[i] = clamp(base[0] + shade - moss); p.data[i + 1] = clamp(base[1] + shade - moss * .16); p.data[i + 2] = clamp(base[2] + shade - moss * .7); p.data[i + 3] = 255;
+      p.data[i] = clamp(base[0] + shade * (kind === 'grass' ? .65 : 1) - moss); p.data[i + 1] = clamp(base[1] + shade - moss * .16); p.data[i + 2] = clamp(base[2] + shade * (kind === 'grass' ? .35 : 1) - moss * .7); p.data[i + 3] = 255;
       const height = clamp(128 + (n2 - .5) * 33 + (n3 - .5) * 27 + grain * 17);
       heights.data[i] = heights.data[i + 1] = heights.data[i + 2] = height; heights.data[i + 3] = 255;
     }
@@ -173,7 +175,7 @@ export function applyArtMaterials(THREE, { scene, world, ruin, kitten, companion
     const rnd = seeded(kind === 'grass' ? 155783 : 356682);
     if (kind === 'grass') for (let n = 0; n < size * 22; n++) {
       const x = rnd() * size, y = rnd() * size, length = 1.3 + rnd() * 5;
-      ctx.strokeStyle = n % 3 ? 'rgba(225,218,173,.13)' : 'rgba(55,80,44,.17)'; ctx.lineWidth = .45 + rnd() * .55;
+      ctx.strokeStyle = n % 3 ? 'rgba(183,235,77,.13)' : 'rgba(29,115,34,.17)'; ctx.lineWidth = .45 + rnd() * .55;
       ctx.beginPath(); ctx.moveTo(x, y); ctx.quadraticCurveTo(x - .3, y - length * .6, x + (rnd() - .5) * 2.5, y - length); ctx.stroke();
     }
     if (kind === 'stone') for (let n = 0; n < size * 4; n++) {
@@ -182,7 +184,7 @@ export function applyArtMaterials(THREE, { scene, world, ruin, kitten, companion
       ctx.beginPath(); ctx.ellipse(x, y, .25 + rnd() * .85, .2 + rnd() * .55, rnd() * Math.PI, 0, Math.PI * 2); ctx.fill();
     }
     if(kind==='road'){
-      ctx.strokeStyle='rgba(90,83,61,.22)';hc.strokeStyle='rgba(68,68,68,.55)';ctx.lineWidth=.9;hc.lineWidth=1.2;
+      ctx.strokeStyle='rgba(150,92,24,.22)';hc.strokeStyle='rgba(68,68,68,.55)';ctx.lineWidth=.9;hc.lineWidth=1.2;
       for(let row=0;row<5;row++){
         const y=(row+.4)*size/5,drift=(rnd()-.5)*15;
         for(const out of [ctx,hc]){out.beginPath();out.moveTo(-4,y);out.bezierCurveTo(size*.28,y+drift,size*.72,y-drift,size+4,y);out.stroke();}
@@ -201,12 +203,12 @@ export function applyArtMaterials(THREE, { scene, world, ruin, kitten, companion
       if (!node.isMesh || !node.material?.isMeshStandardMaterial) return;
       const source = node.material, srgb = source.color.clone().convertLinearToSRGB();
       if (srgb.g > srgb.r * 1.07) {
-        node.material = cloneMaterial(source, 'ruin moss and grass', next => { next.color.lerp(new THREE.Color('#88916b'), .24); next.roughness = 1; next.metalness = 0; });
+        node.material = cloneMaterial(source, 'ruin moss and grass', next => { next.color.set(srgb.g > .58 ? '#8acb38' : '#46a53b'); next.roughness = 1; next.metalness = 0; });
       } else {
         node.material = cloneMaterial(source, 'weathered sandstone', next => {
           const stone = surface('stone'); next.map = stone.map; next.bumpMap = stone.bump; next.bumpScale = .025; next.roughness = 1; next.metalness = 0;
           const lightness = (srgb.r + srgb.g + srgb.b) / 3;
-          next.color.set(lightness < .60 ? '#a0967a' : lightness < .73 ? '#d0c5a7' : '#f1e7cf');
+          next.color.set(lightness < .60 ? '#b38c4d' : lightness < .73 ? '#e5c27e' : '#fff0ce');
         });
       }
       replacedSlots++;
@@ -217,7 +219,7 @@ export function applyArtMaterials(THREE, { scene, world, ruin, kitten, companion
     for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) {
       const u = x / n, v = y / n, coarse = noise(u, v, 16), fine = noise(u, v, 64), wave = Math.sin((v * 28 + coarse * .8) * Math.PI * 2) * .5 + .5;
       const radius = Math.hypot((u - .5) * 2, (v - .5) * 2), shore = fresh ? Math.pow(Math.min(1, radius), 3) : 0;
-      const deep = fresh ? [71, 121, 125] : [57, 99, 128], shallow = [151, 182, 165], shade = (coarse - .5) * 9 + (fine - .5) * 4 + wave * 2;
+      const deep = fresh ? [15, 161, 177] : [8, 123, 200], shallow = [72, 216, 193], shade = (coarse - .5) * 9 + (fine - .5) * 4 + wave * 2;
       const i = (y * n + x) * 4;
       for (let k = 0; k < 3; k++) p.data[i + k] = mix(deep[k], shallow[k], shore * .83) + shade;
       p.data[i + 3] = 255; h.data[i] = h.data[i + 1] = h.data[i + 2] = 120 + wave * 10 + fine * 9; h.data[i + 3] = 255;
@@ -249,7 +251,7 @@ export function applyArtMaterials(THREE, { scene, world, ruin, kitten, companion
     const c=canvas(w,h),out=c.getContext('2d',{willReadFrequently:true}),pixels=out.createImageData(w,h),worldPerPixel=spanX/w;
     for(let y=0;y<h;y++)for(let x=0;x<w;x++){
       const i=y*w+x,d=distance[i]/3*worldPerPixel,t=Math.min(1,d/5.5),s=t*t*(3-2*t),grain=(hash(x,y)-.5)*2;
-      const shallow=[113,164,162],deep=[57,99,128];for(let k=0;k<3;k++)pixels.data[i*4+k]=mix(shallow[k],deep[k],s)+grain;
+      const shallow=[36,200,218],deep=[8,123,200];for(let k=0;k<3;k++)pixels.data[i*4+k]=mix(shallow[k],deep[k],s)+grain;
       pixels.data[i*4+3]=Math.round((1-s)*235);
     }
     out.putImageData(pixels,0,0);
@@ -270,6 +272,7 @@ export function applyArtMaterials(THREE, { scene, world, ruin, kitten, companion
     next.customProgramCacheKey=()=> 'storybook-world-coast-depth-v1';
   }
   function grassBiome(node){
+    if(node.userData.terrainKind==='peninsula')return'south';
     if(!node.geometry.boundingBox)node.geometry.computeBoundingBox();
     const box=node.geometry.boundingBox,center=box.getCenter(new THREE.Vector3()),span=box.getSize(new THREE.Vector3());
     const originalShape=node.geometry.parameters?.shapes,shapes=Array.isArray(originalShape)?originalShape:[originalShape];
@@ -295,12 +298,12 @@ export function applyArtMaterials(THREE, { scene, world, ruin, kitten, companion
         let minU = Infinity, minV = Infinity, maxU = -Infinity, maxV = -Infinity;
         for (let i = 0; i < uv.count; i++) { minU = Math.min(minU, uv.getX(i)); maxU = Math.max(maxU, uv.getX(i)); minV = Math.min(minV, uv.getY(i)); maxV = Math.max(maxV, uv.getY(i)); }
         for (const map of [t, bump]) { map.repeat.set(1 / (maxU - minU), 1 / (maxV - minV)); map.offset.set(-minU / (maxU - minU), -minV / (maxV - minV)); }
-        next.color.set('#ffffff'); next.map = t; next.bumpMap = bump; next.bumpScale = .012; next.roughness = .61; next.metalness = 0; next.needsUpdate = true;
+        next.color.set('#ffffff'); next.map = t; next.bumpMap = bump; next.bumpScale = .012; next.roughness = .56; next.metalness = 0; next.needsUpdate = true;
         materialCount++; return next;
       }
       if (node.name === 'Deep open sea') {
         oceanImage ||= waterImage(false);
-        const next = source.clone(); next.map = texture(oceanImage.c, { repeat: [100, 100] }); next.bumpMap = texture(oceanImage.b, { repeat: [100, 100], data: true }); next.bumpScale = .021; next.color.set('#ffffff'); next.roughness = .64; next.metalness = 0; next.needsUpdate = true;
+        const next = source.clone(); next.map = texture(oceanImage.c, { repeat: [100, 100] }); next.bumpMap = texture(oceanImage.b, { repeat: [100, 100], data: true }); next.bumpScale = .021; next.color.set('#ffffff'); next.roughness = .56; next.metalness = 0; next.needsUpdate = true;
         installCoastShader(next);
         flowing.push(next.map, next.bumpMap); materialCount++; return next;
       }
@@ -310,14 +313,16 @@ export function applyArtMaterials(THREE, { scene, world, ruin, kitten, companion
       if(biome)biomeSlots[biome]++;
       if (kind) return cloneMaterial(source, 'world ' + kind+(biome?' '+biome:''), next => {
         const detail = surface(kind); next.color.set('#ffffff'); next.map = detail.map; next.bumpMap = detail.bump; next.bumpScale = kind === 'grass' ? .031 : kind === 'stone' ? .022 : .018; next.roughness = 1; next.metalness = 0;
-        if(biome==='islands')next.color.setRGB(.93,1.01,1.13);
-        if(biome==='south')next.color.setRGB(1.08,.99,.84);
-        if(biome==='harbor')next.color.setRGB(1.02,1.01,.96);
-        if(kind==='cliff'&&hex==='8c8974')next.color.setRGB(.85,.90,.90);
+        if(biome==='islands')next.color.setRGB(.78,1,1.5);
+        if(biome==='south')next.color.setRGB(1.15,1,.72);
+        if(biome==='harbor')next.color.setRGB(.92,1,1.1);
+        if(kind==='cliff'&&hex==='8c8974')next.color.setRGB(.76,.85,.88);
       });
-      if (hex === '6f9556') return cloneMaterial(source, 'distant muted foliage', next => { next.color.set('#d1d6be'); next.roughness = 1; });
-      if (hex === '72864a') return cloneMaterial(source, 'muted grass blades', next => { next.color.set('#88976a'); next.roughness = 1; });
-      if (hex === '6dbfc6') return cloneMaterial(source, 'shallow sea', next => { next.color.set('#7fa6a3'); next.roughness = .8; next.metalness = 0; });
+      if (hex === '6f9556') return cloneMaterial(source, 'distant spring foliage', next => { next.color.set('#d5ffbf'); next.roughness = 1; });
+      if (hex === '72864a') return cloneMaterial(source, 'spring grass blades', next => { next.color.set('#55b835'); next.roughness = 1; });
+      if (hex === '6dbfc6') return cloneMaterial(source, 'shallow sea', next => { next.color.set('#24c8da'); next.roughness = .7; next.metalness = 0; });
+      if (hex === '93a78c') return cloneMaterial(source, 'green mainland ridge', next => { next.color.set('#4eac4b'); next.roughness = 1; });
+      if (hex === '716255') return cloneMaterial(source, 'red lighthouse eaves', next => { next.color.set('#c93624'); next.roughness = 1; next.metalness = 0; });
       return source;
     });
     node.material = Array.isArray(node.material) ? material : material[0]; replacedSlots += material.length;
@@ -332,7 +337,7 @@ export function applyArtMaterials(THREE, { scene, world, ruin, kitten, companion
       changed=true;landmarkMaterialCount++;
       return cloneMaterial(source,'landmark '+role,next=>{
         next.metalness=0;next.roughness=role==='water'?.62:1;
-        if(role==='leaf'){next.color.lerp(new THREE.Color('#9aab7c'),.08);return;}
+        if(role==='leaf')return;
         if(role==='water')return;
         if(source.map){if(!source.bumpMap){next.bumpMap=source.map;next.bumpScale=role==='wood'?.009:.012;}return;}
         const detail=surface(role==='wood'?'bark':'stone');next.map=detail.map;next.bumpMap=detail.bump;next.bumpScale=.014;
@@ -342,10 +347,10 @@ export function applyArtMaterials(THREE, { scene, world, ruin, kitten, companion
   });
   return {
     tick(time) { for (const map of flowing) { map.offset.x = Math.sin(time * .022) * .003; map.offset.y = time * .00008; } },
-    inspect: () => ({ style: 'painted-natural-storybook-surfaces', generatedTextures: new Set([...maps].map(t => t.source.uuid)).size, textureObjects: maps.size, clonedMaterials: materialCount, replacedMaterialSlots: replacedSlots,
+    inspect: () => ({ style: 'vivid-sunny-storybook-surfaces', generatedTextures: new Set([...maps].map(t => t.source.uuid)).size, textureObjects: maps.size, clonedMaterials: materialCount, replacedMaterialSlots: replacedSlots,
       geometryChanged: false, externalAssets: false, eyeChecks: eyeChecks.map(x => ({ ...x })), allProtectedEyePixelsExact: eyeChecks.every(x => x.changedProtectedPixels === 0),
       coastDepthAtlas:coastlineAtlas?{regions:coastlineAtlas.regions,size:[coastlineAtlas.width,coastlineAtlas.height],maxShallowDistance:5.5,source:'original world extrusion shape coastlines, including islands and lake holes'}:null,landmarkMaterialSlots:landmarkMaterialCount,
       biomeMaterialSlots:{...biomeSlots},
-      roughness: 'matte fur/cloth/sandstone; subdued water', grassAverage: '#8b976d', retainedOriginalPaintMaps:retainedPaintMaps.size,sharedFurTemplates:furTemplates.size,textureMemoryEstimateMiB: Math.round([...new Map([...maps,...retainedPaintMaps].map(t => [t.source.uuid, t])).values()].reduce((n, t) => n + t.image.width * t.image.height * 4 * 4 / 3, 0) / 1048576 * 10) / 10 }),
+      roughness: 'matte fur/cloth/sandstone; softly reflective blue water', grassAverage: '#58b72a', palette:{grass:'#58b72a',ocean:'#087bc8',shallows:'#24c8da',freshwater:'#0fa1b1',road:'#e4b654'},retainedOriginalPaintMaps:retainedPaintMaps.size,sharedFurTemplates:furTemplates.size,textureMemoryEstimateMiB: Math.round([...new Map([...maps,...retainedPaintMaps].map(t => [t.source.uuid, t])).values()].reduce((n, t) => n + t.image.width * t.image.height * 4 * 4 / 3, 0) / 1048576 * 10) / 10 }),
   };
 }

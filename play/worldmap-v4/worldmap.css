@@ -28,7 +28,11 @@
 .wm-labels-hidden .wm-landmark:not(.is-next) .wm-label{display:none}
 .wm-tools{position:static;display:flex;align-items:center;gap:4px;flex-wrap:nowrap;max-width:none;margin:0;padding:0}
 .wm-tools button,.wm-menu-action>button{display:inline-flex;align-items:center;justify-content:center;min-width:48px;min-height:54px;margin:0;padding:6px 10px;border:1px solid #aa83485e;border-radius:10px;background:#fff5df7a;color:#2e503b;font:700 14px/1.35 "Noto Sans TC","PingFang TC",sans-serif;touch-action:manipulation;white-space:nowrap}
-.wm-tools [data-wm-zoom-in],.wm-tools [data-wm-zoom-out]{font-size:24px;padding:3px 10px}
+/* Keep zoom outside the draggable world and the scrolling footer. The dialog
+   layer stays above this rail; only its buttons intercept map gestures. */
+.wm-zoom-controls{position:absolute;z-index:12;top:calc(12px + env(safe-area-inset-top,0px));right:calc(12px + env(safe-area-inset-right,0px));bottom:calc(var(--game-dock-height,82px) + 12px);display:flex;flex-direction:column;justify-content:center;gap:8px;pointer-events:none}
+.wm-zoom-controls button{display:flex;align-items:center;justify-content:center;flex:none;width:48px;height:48px;margin:0;padding:0;border:1px solid #c1bd9e80;border-radius:10px;background:rgba(27,41,54,.9);color:var(--game-ink,#f6efdf);box-shadow:0 3px 12px #071b2c44;font:700 26px/1 "PingFang TC","Microsoft JhengHei",sans-serif;touch-action:manipulation;pointer-events:auto;cursor:pointer}
+.wm-zoom-controls button:is(:hover,:active){background:rgba(48,71,79,.96)}
 .wm-menu-action{position:static;display:flex}
 .wm-tool-menu>button{min-height:48px;padding:8px 12px;border:1px solid #a1b18d;background:#edf0df;border-radius:9px;color:#31583f;line-height:1.5;margin:4px}
 .wm-route-list{list-style:none;margin:8px 0;padding:0;display:grid;gap:6px}

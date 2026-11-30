@@ -1,7 +1,7 @@
-import {STORY_ACTORS,STORY_SCENES,STORY_UI as T,canonicalStoryId} from './data.js?v=city-detail-1';
-import {storyStore} from './store.js?v=city-detail-1';
-import {pendingStory} from './pending.js?v=city-detail-1';
-import {renderSprite} from '../city/modules/scene.js?v=city-detail-1';
+import {STORY_ACTORS,STORY_SCENES,STORY_UI as T,canonicalStoryId} from './data.js?v=vivid-world-1';
+import {storyStore} from './store.js?v=vivid-world-1';
+import {pendingStory} from './pending.js?v=vivid-world-1';
+import {renderSprite} from '../city/modules/scene.js?v=vivid-world-1';
 
 export function initializeStoryDialogue({host,onAction,onClose,onDismiss,onScene,getCompletionFeedback}={}){
  if(!host)throw Error('Missing story dialogue host.');
