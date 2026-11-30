@@ -1,0 +1,276 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-30",
+  "purpose": "Author-provided game background music; web derivatives retain the supplied tempo and content.",
+  "tracks": [
+    {
+      "id": "story-65bpm",
+      "declaredBPM": 65,
+      "sourceUpload": {
+        "fileId": "file_000000006e488211a9e71904d3f36b39",
+        "fileName": "動畫與繪本65 BPM.wav"
+      },
+      "source": {
+        "path": "play/audio/assets/source/story-65bpm.wav",
+        "bytes": 10602052,
+        "sha256": "b98fe2d922beda375c1bbb2058ce14cfe6e58b72bfe344e266d44600736722f2"
+      },
+      "sourceAnalysis": {
+        "fileName": "動畫與繪本65 BPM.wav",
+        "sha256": "b98fe2d922beda375c1bbb2058ce14cfe6e58b72bfe344e266d44600736722f2",
+        "bytes": 10602052,
+        "codec": "pcm_s16le",
+        "sampleRate": 44100,
+        "channels": 2,
+        "sampleWidthBits": 16,
+        "sampleFrames": 2646000,
+        "durationSeconds": 60.0,
+        "wholeSignal": {
+          "rmsDBFS": -17.4,
+          "peakDBFS": 0.0,
+          "peakSample": 32768
+        },
+        "boundarySegments": {
+          "head20ms": {
+            "rmsDBFS": -16.639,
+            "peakDBFS": -5.105,
+            "peakSample": 18206
+          },
+          "head100ms": {
+            "rmsDBFS": -11.969,
+            "peakDBFS": -2.822,
+            "peakSample": 23678
+          },
+          "head1s": {
+            "rmsDBFS": -16.697,
+            "peakDBFS": -2.822,
+            "peakSample": 23678
+          },
+          "tail1s": {
+            "rmsDBFS": -45.198,
+            "peakDBFS": -22.247,
+            "peakSample": 2530
+          },
+          "tail100ms": {
+            "rmsDBFS": -92.021,
+            "peakDBFS": -80.767,
+            "peakSample": 3
+          },
+          "tail20ms": {
+            "rmsDBFS": -92.428,
+            "peakDBFS": -80.767,
+            "peakSample": 3
+          }
+        },
+        "firstFrame": [
+          -684,
+          934
+        ],
+        "lastFrame": [
+          0,
+          -1
+        ],
+        "wrapStepPerChannel": [
+          -684,
+          935
+        ]
+      },
+      "web": {
+        "path": "play/audio/assets/story-65bpm.mp3",
+        "bytes": 1441375,
+        "sha256": "84a6723e3e3bd3eeea94ddb7bee96f3124df20fb919c6170a666546dab13d896",
+        "ffprobe": {
+          "programs": [],
+          "stream_groups": [],
+          "streams": [
+            {
+              "codec_name": "mp3",
+              "codec_type": "audio",
+              "sample_rate": "44100",
+              "channels": 2,
+              "bits_per_sample": 0
+            }
+          ],
+          "format": {
+            "duration": "60.029388",
+            "size": "1441375",
+            "bit_rate": "192089"
+          }
+        },
+        "fullDecode": "pass",
+        "decodedSampleFrames": 2646000,
+        "decodedDurationSeconds": 60.0,
+        "decodedFrameCountMatchesOriginal": true
+      },
+      "conversion": {
+        "tool": "ffmpeg",
+        "version": "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+        "argv": [
+          "ffmpeg",
+          "-nostdin",
+          "-hide_banner",
+          "-loglevel",
+          "error",
+          "-i",
+          "/workspace/sutrazen-map/play/audio/assets/source/story-65bpm.wav",
+          "-map",
+          "0:a:0",
+          "-map_metadata",
+          "-1",
+          "-vn",
+          "-codec:a",
+          "libmp3lame",
+          "-b:a",
+          "192k",
+          "-ar",
+          "44100",
+          "-ac",
+          "2",
+          "-id3v2_version",
+          "3",
+          "-write_xing",
+          "1",
+          "/workspace/sutrazen-map/play/audio/assets/story-65bpm.mp3"
+        ],
+        "audioProcessing": "MP3 compression only. No filters, normalization, trim, respeed, pitch change or fade modification.",
+        "gaplessMetadata": "LAME/Xing delay and padding metadata included."
+      }
+    },
+    {
+      "id": "explore-80bpm",
+      "declaredBPM": 80,
+      "sourceUpload": {
+        "fileId": "file_00000000db888211a9127e1baaf6a8f3",
+        "fileName": "地圖80 BPM.wav"
+      },
+      "source": {
+        "path": "play/audio/assets/source/explore-80bpm.wav",
+        "bytes": 10602052,
+        "sha256": "4b03cbb977a8ffb142726dd8e6957509a281ebb063e22f2303b1c7b1426c40e1"
+      },
+      "sourceAnalysis": {
+        "fileName": "地圖80 BPM.wav",
+        "sha256": "4b03cbb977a8ffb142726dd8e6957509a281ebb063e22f2303b1c7b1426c40e1",
+        "bytes": 10602052,
+        "codec": "pcm_s16le",
+        "sampleRate": 44100,
+        "channels": 2,
+        "sampleWidthBits": 16,
+        "sampleFrames": 2646000,
+        "durationSeconds": 60.0,
+        "wholeSignal": {
+          "rmsDBFS": -17.295,
+          "peakDBFS": 0.0,
+          "peakSample": 32768
+        },
+        "boundarySegments": {
+          "head20ms": {
+            "rmsDBFS": -23.932,
+            "peakDBFS": -14.788,
+            "peakSample": 5971
+          },
+          "head100ms": {
+            "rmsDBFS": -30.288,
+            "peakDBFS": -14.788,
+            "peakSample": 5971
+          },
+          "head1s": {
+            "rmsDBFS": -37.723,
+            "peakDBFS": -14.788,
+            "peakSample": 5971
+          },
+          "tail1s": {
+            "rmsDBFS": -40.235,
+            "peakDBFS": -30.764,
+            "peakSample": 949
+          },
+          "tail100ms": {
+            "rmsDBFS": -42.931,
+            "peakDBFS": -33.583,
+            "peakSample": 686
+          },
+          "tail20ms": {
+            "rmsDBFS": -53.78,
+            "peakDBFS": -42.043,
+            "peakSample": 259
+          }
+        },
+        "firstFrame": [
+          1794,
+          975
+        ],
+        "lastFrame": [
+          -2,
+          -6
+        ],
+        "wrapStepPerChannel": [
+          1796,
+          981
+        ]
+      },
+      "web": {
+        "path": "play/audio/assets/explore-80bpm.mp3",
+        "bytes": 1441375,
+        "sha256": "e6a79a5d4464f15fea8a818d7a02d5539eb100ef3ca921f4a6e49d102c239b76",
+        "ffprobe": {
+          "programs": [],
+          "stream_groups": [],
+          "streams": [
+            {
+              "codec_name": "mp3",
+              "codec_type": "audio",
+              "sample_rate": "44100",
+              "channels": 2,
+              "bits_per_sample": 0
+            }
+          ],
+          "format": {
+            "duration": "60.029388",
+            "size": "1441375",
+            "bit_rate": "192089"
+          }
+        },
+        "fullDecode": "pass",
+        "decodedSampleFrames": 2646000,
+        "decodedDurationSeconds": 60.0,
+        "decodedFrameCountMatchesOriginal": true
+      },
+      "conversion": {
+        "tool": "ffmpeg",
+        "version": "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+        "argv": [
+          "ffmpeg",
+          "-nostdin",
+          "-hide_banner",
+          "-loglevel",
+          "error",
+          "-i",
+          "/workspace/sutrazen-map/play/audio/assets/source/explore-80bpm.wav",
+          "-map",
+          "0:a:0",
+          "-map_metadata",
+          "-1",
+          "-vn",
+          "-codec:a",
+          "libmp3lame",
+          "-b:a",
+          "192k",
+          "-ar",
+          "44100",
+          "-ac",
+          "2",
+          "-id3v2_version",
+          "3",
+          "-write_xing",
+          "1",
+          "/workspace/sutrazen-map/play/audio/assets/explore-80bpm.mp3"
+        ],
+        "audioProcessing": "MP3 compression only. No filters, normalization, trim, respeed, pitch change or fade modification.",
+        "gaplessMetadata": "LAME/Xing delay and padding metadata included."
+      }
+    }
+  ],
+  "preservation": "Source WAV files copied byte-for-byte; uploads remain in workspace. Browser uses the MP3 derivatives only.",
+  "analysisMethod": "Read-only PCM16 amplitude statistics and ffprobe metadata; no subjective listening claim.",
+  "loopNote": "Authorial sixty-second endings are retained, including fades. Native HTML audio looping repeats the whole track; this is not claimed to be an acoustically seamless edited loop."
+}

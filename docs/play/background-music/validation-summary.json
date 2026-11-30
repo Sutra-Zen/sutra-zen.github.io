@@ -1,0 +1,211 @@
+{
+  "result": "pass",
+  "date": "2026-11-30",
+  "baseline": "986f4e2ed9dac3db4936e9eaf39f97fcbdc45bd1",
+  "releaseQuery": "background-music-1",
+  "musicAssets": [
+    {
+      "id": "story-65bpm",
+      "declaredBPM": 65,
+      "source": {
+        "path": "play/audio/assets/source/story-65bpm.wav",
+        "bytes": 10602052,
+        "sha256": "b98fe2d922beda375c1bbb2058ce14cfe6e58b72bfe344e266d44600736722f2"
+      },
+      "web": {
+        "path": "play/audio/assets/story-65bpm.mp3",
+        "bytes": 1441375,
+        "sha256": "84a6723e3e3bd3eeea94ddb7bee96f3124df20fb919c6170a666546dab13d896",
+        "fullDecode": "pass",
+        "decodedSampleFrames": 2646000
+      }
+    },
+    {
+      "id": "explore-80bpm",
+      "declaredBPM": 80,
+      "source": {
+        "path": "play/audio/assets/source/explore-80bpm.wav",
+        "bytes": 10602052,
+        "sha256": "4b03cbb977a8ffb142726dd8e6957509a281ebb063e22f2303b1c7b1426c40e1"
+      },
+      "web": {
+        "path": "play/audio/assets/explore-80bpm.mp3",
+        "bytes": 1441375,
+        "sha256": "e6a79a5d4464f15fea8a818d7a02d5539eb100ef3ca921f4a6e49d102c239b76",
+        "fullDecode": "pass",
+        "decodedSampleFrames": 2646000
+      }
+    }
+  ],
+  "preservation": {
+    "result": "pass",
+    "baseline": "986f4e2ed9dac3db4936e9eaf39f97fcbdc45bd1",
+    "cacheOnlyDocuments": 59,
+    "original14Books": "Only bridge/shared-helper cache queries; all manuscript/data/illustrations exact",
+    "authored78StoryEventsProgressEligibilitySaveCityArt": "Exact after dependency query normalization",
+    "sharedReaderChange": "One selector adds optional game music control to label avoidance",
+    "trainChange": "Only music button added to focus loop",
+    "worldmapChange": "Only optional prepareNavigation before ending-to-shelf navigation",
+    "optionalMusicInitialization": "Shell and eligible collection bridge; failures caught independently",
+    "offlineArchiveChangedFiles": [
+      "reader-layout.js",
+      "seven-factors/book/index.html"
+    ],
+    "allOldImageAssets": "unchanged",
+    "sourceWAVs": "byte-exact supplied originals",
+    "MP3Compression": "192kbps; decoded2646000frames/60s, original tempo retained",
+    "generatedEntrySyntaxDiff": "pass"
+  },
+  "chromium": {
+    "realAudio": "Real supplied MP3s, ordinary native user gestures, no fake Audio or autoplay bypass",
+    "flows": [
+      "prologue-title-train65 to ordinary map dialogue80",
+      "map/city80 to shelf65 with independent song resume positions",
+      "music toggles preserve captions, checkpoints and journey progress",
+      "masked Mara80; explicit 觀看結局 enters reveal/road/train/verse65, then map80",
+      "rapid source switching keeps one media owner; aborted MP3 permits native retry without blocking game"
+    ],
+    "endingToShelf": "65 retained; no intermediate explore80 request",
+    "readers": {
+      "result": "pass",
+      "engine": "Linux Chromium; real HTMLAudioElement with supplied MP3s; normal user-gesture policy",
+      "scope": "Game bookshelf and all14 eligible collection readers; public readers remain quiet",
+      "fixture": "Isolated synthetic completed histories; mainline check grants only legitimate first book",
+      "all14Readers": {
+        "bookIds": [
+          "four-truths",
+          "five-aggregates",
+          "six-senses",
+          "twelve-links",
+          "eightfold-path",
+          "four-fruits-ten-fetters",
+          "four-purities-six-recollections",
+          "mindfulness",
+          "right-effort",
+          "anapana",
+          "iddhipada",
+          "four-jhanas",
+          "five-roots-powers",
+          "seven-factors"
+        ],
+        "oneRealAudioEach": true,
+        "track": "story-65bpm.mp3",
+        "durationSecondsRange": [
+          60,
+          60
+        ],
+        "playbackAdvancedEach": true,
+        "loopProperty": true,
+        "mediaErrors": 0,
+        "readingBytesUnchanged": true
+      },
+      "crossPageFlows": [
+        {
+          "nativeShelfReaderReturnAndCity": true,
+          "muteAcrossReaderShelfCity": true,
+          "nativeReenable": true,
+          "reloadAndBackSingleOwner": true,
+          "positions": "{\"version\":1,\"story\":1.029364,\"explore\":1.028264}"
+        },
+        {
+          "mainlineReader65ToMap80": true,
+          "duration": 60,
+          "timeAdvance": 0.452502,
+          "readingBytesUnchanged": true
+        },
+        {
+          "backReadsDisabledPreference": true,
+          "singleAudio": true,
+          "source": {
+            "enabled": false,
+            "mode": "story",
+            "reason": "shelf",
+            "blocked": false,
+            "failed": false,
+            "playing": false,
+            "currentTime": 0.63393,
+            "src": "http://127.0.0.1:3040/play/audio/assets/story-65bpm.mp3",
+            "loop": true
+          }
+        }
+      ],
+      "actualBfcache": {
+        "persistedEventAndSameWindowToken": true,
+        "enabledResumeBefore": 2.79521,
+        "savedOnDeparture": 2.834518,
+        "resumedAfter350ms": 3.127858,
+        "singleAudio": true,
+        "muteChangedOnOtherPageRetained": true
+      },
+      "layoutViewports": [
+        [
+          1164,
+          634
+        ],
+        [
+          390,
+          844
+        ],
+        [
+          844,
+          320
+        ],
+        [
+          844,
+          280
+        ]
+      ],
+      "layoutMusicVsOriginalControlCollisions": 0,
+      "visualReview": "Portrait390x844 and short landscape844x280 screenshots inspected. Music/return labels clear, original page controls and complete image preserved.",
+      "publicPlainReaders": [
+        {
+          "book": "four-truths",
+          "noMusicOrControlOrRequests": true
+        },
+        {
+          "book": "five-aggregates",
+          "noMusicOrControlOrRequests": true
+        },
+        {
+          "book": "seven-factors",
+          "noMusicOrControlOrRequests": true
+        }
+      ],
+      "javascriptErrors": [],
+      "httpErrors": [],
+      "limitations": "No subjective listening, physical iPad Safari, or packaged-app test. Real MP3 playback confirmed by currentTime/readyState/duration rather than a fake Audio shim."
+    }
+  },
+  "webkit": {
+    "engine": "WebKitGTK2.54.3",
+    "actualPlaybackFlows": [
+      "prologue-title-train-map",
+      "masked-mara80-explicit-ending65-three-pictures-verse-map80",
+      "shelf65"
+    ],
+    "controlsDoNotSkipNarration": true,
+    "endingPicturesUseSameMediaElement": true,
+    "loopBoundaryChecks": [
+      {
+        "track": "explore-80bpm.mp3",
+        "playing": true,
+        "timeAfterWrap": 0.109403179,
+        "error": null
+      },
+      {
+        "track": "story-65bpm.mp3",
+        "playing": true,
+        "timeAfterWrap": 0.124187374,
+        "error": null
+      }
+    ],
+    "localPreview": "Read-only HTTP Range server; normal TLS policy retained"
+  },
+  "limits": [
+    "No subjective listening claim. Original fades retained; not an edited seamless loop.",
+    "Linux Chromium and WebKitGTK are not physical iPad Safari or packaged app tests.",
+    "Native hidden-document pause is implemented, but headless windows did not expose a real hidden state; no test pass claimed.",
+    "Cross-document navigation can briefly interrupt audio and Safari may require another interaction. iOS can ignore scripted volume."
+  ],
+  "publication": "Exact merge SHA, managed Pages result, normal-TLS live byte and Range checks, and live WebKit playback evidence are recorded in the release PR."
+}

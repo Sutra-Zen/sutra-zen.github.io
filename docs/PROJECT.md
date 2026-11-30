@@ -1,5 +1,9 @@
 # SutraZen project context
 
+## Scene-based game background music (2026-11-30)
+
+Author-supplied65 BPM plays through title/prologue, train opening, full-page ending from the reveal through its verse, game readers and shelf; map/city/ordinary dialogue use80 BPM. Each document has one looping HTMLAudio element with separate music preferences and per-tab song positions. Native interaction unlocks browser-blocked autoplay; controls are available in settings, active story/crawl overlays and the reader's existing top rail. BFCache deliberately reloads media before seeking the saved position. Original WAVs remain byte-exact, with192kbps MP3 web derivatives. Public readers remain silent. Game queries and shared reader-layout query use background-music-1; the offline Seven Factors archive remains standalone and silent. See [implementation and validation](play/background-music/README.md); exact release proof belongs to the PR.
+
 ## Gatekeeper shifts left (2026-11-30)
 
 The bear moves30 world pixels left to(620,420), retaining138×195. Its painted outline clears the body gate and both mind/body gate labels; transparent button frames may overlap. Only this placement and dependency queries change (guardian-left-1). Artwork, other city placements, stages, thought text and reading state remain. See [focused verification](play/guardian-left/README.md); exact release proof belongs to the PR.

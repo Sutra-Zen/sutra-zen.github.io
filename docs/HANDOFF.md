@@ -1,3 +1,15 @@
+# 兩首遊戲背景音樂依場景切換（2026-11-30）
+
+接續PR121 main `986f4e2ed9dac3db4936e9eaf39f97fcbdc45bd1`。作者提供「動畫與繪本65 BPM.wav」「地圖80 BPM.wav」，指定開始畫面、電車、從波旬揭面全頁跑馬燈起的結局、讀本與書架用65；其餘地圖／城池／一般地圖對話用80。最後戴面具波旬仍80，按觀看結局後才65，結尾經文保持65，到地圖才80／到書架65。原兩WAV各10602052bytes逐byte存assets/source；MP3各1441375bytes供網頁，60秒原速內容不裁改，完整來源／SHA／轉檔argv在play/audio/assets/provenance.json。原曲淡出保留，沒有宣稱無縫循環。
+
+新增獨立play/audio/music.js/css，每document單一loop audio，預設啟用、容許時音量.35／淡入；iOS可能只遵從硬體音量。autoplay拒絕顯「播放音樂」，下一次原生互動同步重試，關閉音樂後不會被一般點擊重新打開。setting用sutrazen.play.music.settings.v1，兩曲位置用session的music.position.v1，不進旅程備份／進度schema。hidden/pagehide保存暫停；pageshow persisted刷新偏好／時間並明確load再metadata seek，避免Chrome延遲decoder重置把續播清0。source切換requestId防stale promise，網路失敗可重試且不阻斷閱讀。既有多頁導航保留，跨文件Safari可能需再次點一下，不能承諾無條件連續自動出聲。
+
+game-shell與eligible collection-reader採optional import，公版無collection不載音樂。Settings、各跑馬燈／故事框內有可操作開關；reader top rail加音樂，極矮橫式與返回並排，不縮圖片；shared helper只將新button列入避字清單。train Tab包含開關，音樂按鍵stopPropagation不跳字幕／不推進劇本。ending到shelf先保存暫停，redirect #shelf/#city中繼頁不啟動音樂，防短暫80。全遊戲query與14HTML shared reader-layout query同步background-music-1；Seven Factors原builder重建離線ZIP，不帶遊戲音樂。
+
+原十四本文稿／1191步、經文、圖片、城景／14階段、78場對話、結局資格、閱讀／存檔／備份保持。詳[本輪說明與驗證](play/background-music/README.md)。延續既有直接發布授權；exact-SHA managed Pages與正常TLS正式站結果記於PR。Chromium／WebKitGTK非實體iPad Safari，App／主觀聆聽未測。
+
+---
+
 # 念守門熊再往左（2026-11-30）
 
 接續PR120 main `c69c97c030e33e42149a866f8ab5ef48f2bf7fbd`。作者希望熊再往左，不碰意門字牌與身門。只改mindfulness-guardian x650→620（y420／138×195保持），使用原PNG與心聲。依真實來源alpha輪廓判斷，而非把透明button矩形誤當可見熊；圖框可能與身門圖框交集，但真正彩繪輪廓與意／身門字牌均分離，門及熊仍可點。
