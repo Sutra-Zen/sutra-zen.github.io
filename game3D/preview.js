@@ -13,7 +13,7 @@ const DESCRIPTIONS={
   aggregates_lake:{title:'苦諦・五陰湖',kicker:'四諦之地 · 五陰',copy:'石頭與草叢圍著清澈的湖水，在岸邊停一停。',height:2.2},
   recollection_lighthouse:{title:'六念燈塔',kicker:'修學海岸 · 六念',copy:'循著木棧道走向海邊，燈室為旅人留下一點暖光。',height:6.4},
 };
-export async function startPreview({unavailable}){
+export async function startPreview({unavailable,artStudy=false}){
   const host=document.querySelector('#p3d-canvas-host'),stage=document.querySelector('#p3d-stage');
   const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
   const phone=matchMedia('(max-width:650px)').matches;
@@ -47,6 +47,22 @@ export async function startPreview({unavailable}){
   kitten.rotation.y=-.11;scene.add(kitten);
   const companion=createRunningKitten(THREE),companionGroup=companion.group;
   scene.add(companionGroup);
+  let artPresentation=null,artEnvironment=null,artMaterials=null,artCharacters=null,artActorShadow=null,createActorShadow=null;
+  if(artStudy){
+    const [{createArtPresentation},{createArtEnvironment},{applyArtMaterials},characters,shadow]=await Promise.all([
+      import('./art-study/presentation.js?v=art-study-1'),
+      import('./art-study/environment.js?v=art-study-1'),
+      import('./art-study/materials.js?v=art-study-1'),
+      import('./art-study/characters.js?v=art-study-1'),
+      import('./art-study/actor-shadow.js?v=art-study-1'),
+    ]);
+    artCharacters=characters.applyArtCharacters(THREE,{kitten,companionGroup});
+    createActorShadow=shadow.createActorShadow;
+    artMaterials=applyArtMaterials(THREE,{scene,world,ruin,kitten,companionGroup,phone});
+    artEnvironment=createArtEnvironment(THREE,{scene,world,ruinAnchor,phone});
+    scene.add(artEnvironment.group);
+    artPresentation=createArtPresentation(THREE,{scene,renderer,sun,fill,phone});
+  }
   // The new four-legged companion trots beside the original stationary traveller.
   // A local route keeps both characters clear of the stone wheel and approach.
   const companionRoute={center:ruinAnchor.clone().add(new THREE.Vector3(4.4,-.045,3.55)),radiusX:.85,radiusZ:.85};
@@ -63,6 +79,7 @@ export async function startPreview({unavailable}){
   shadowContext.fillStyle=gradient;shadowContext.fillRect(0,0,128,128);
   const contactShadow=new THREE.Mesh(new THREE.PlaneGeometry(1.4,2.0),new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(shadowCanvas),transparent:true,depthWrite:false,toneMapped:false}));
   contactShadow.name='running-kitten-contact-shadow';contactShadow.rotation.x=-Math.PI/2;contactShadow.position.y=-.006;contactShadow.renderOrder=1;companionGroup.add(contactShadow);
+  if(artStudy)artActorShadow=createActorShadow(THREE,{scene,renderer,sun,companionGroup,phone});
   function animateCompanion(now){
     const delta=companionLastNow===null?0:Math.min(.05,Math.max(0,(now-companionLastNow)/1000));companionLastNow=now;
     companionRunning=!companionReduced&&camera.position.distanceTo(companionGroup.position)<75;
@@ -118,7 +135,7 @@ export async function startPreview({unavailable}){
     labelHost.append(button);labels.set(id,button);
   }
   const shell=initializeGameShell({active:'map',onMap:()=>showOverview()});
-  document.querySelector('[data-game-nav="map"]').href=new URL('./',import.meta.url).href;
+  document.querySelector('[data-game-nav="map"]').href=new URL(artStudy?'./art-study/':'./',import.meta.url).href;
   const primary=document.createElement('div');primary.className='p3d-journey';
   const continueButton=document.createElement('button');continueButton.type='button';continueButton.textContent='接續原有主線';
   continueButton.addEventListener('click',()=>location.assign(MAINLINE_URL));primary.append(continueButton);shell.mountMapControls({primary});
@@ -228,10 +245,13 @@ export async function startPreview({unavailable}){
     if(camera.position.y<1.7){camera.position.y=1.7;camera.lookAt(controls.target);}
     animateHead(now);headTime=now;
     animateCompanion(now);
-    world.tick?.(clock.getElapsedTime());placeLabels();renderer.render(scene,camera);
+    artActorShadow?.tick(now,companionRunning);
+    const elapsed=clock.getElapsedTime();world.tick?.(elapsed);
+    artMaterials?.tick?.(elapsed);artEnvironment?.tick?.(elapsed);artPresentation?.tick?.(camera,controls.target);
+    placeLabels();renderer.render(scene,camera);
   }
   updateCard();resize();
-  const initialView=new URLSearchParams(location.search).get('view');
+  const initialView=new URLSearchParams(location.search).get('view')||(artStudy?'explore':null);
   if(initialView==='explore'||initialView==='close')ruinView(initialView==='close',true);else showOverview(true);
   render(performance.now());
   document.querySelector('#p3d-loading').hidden=true;document.body.dataset.previewState='ready';
@@ -242,6 +262,7 @@ export async function startPreview({unavailable}){
       wheelThickness:.59,kitten:kitten.userData,render:{calls:renderer.info.render.calls,triangles:renderer.info.render.triangles,geometries:renderer.info.memory.geometries,pixelRatio:renderer.getPixelRatio()},
       headPose:{pitch:headRig.rotation.x,yaw:headRig.rotation.y,tilt:headRig.rotation.z,ears:ears.map(ear=>ear.rotation.y),moving:headMoving,matrixWorld:headSurface.matrixWorld.toArray()},
       companion:{...companion.inspect(),position:companionGroup.position.toArray(),heading:companionGroup.rotation.y,running:companionRunning,elapsed:companionTime,reducedMotion:companionReduced,route:{center:companionRoute.center.toArray(),radiusX:companionRoute.radiusX,radiusZ:companionRoute.radiusZ,speed:companionSpeed}},
-      version:'running-kitten-1',threeRevision:THREE.REVISION,mainlineURL:MAINLINE_URL}),
+      artStudy:artStudy?{characters:artCharacters.inspect(),presentation:artPresentation.inspect(),environment:artEnvironment.inspect(),materials:artMaterials.inspect(),actorShadow:artActorShadow.inspect()}:false,
+      version:artStudy?'art-study-1':'running-kitten-1',threeRevision:THREE.REVISION,mainlineURL:MAINLINE_URL}),
   });
 }

@@ -1,3 +1,15 @@
+# game3D獨立美術與圓耳短手角色樣板（2026-11-30）
+
+接續PR127 main `2c0fb98958b3be2fd20954a72d181ae215276623`，分支feat/game3d-art-study。作者提供愛蓮說遊戲截圖，指出地面／植栽／人物質感較細緻，要求能否達到較完整藝術呈現；其後再指出兩貓耳太尖、站貓手臂太長，要求可愛的薩爾達式3D角色方向。本輪在獨立`/game3D/art-study/`實際可操作樣板接入局部美術與圓潤Q版原橘貓造型，不替換原/game3D預設或2D。參考僅來自作者貼圖；外站前次連線403，沒有讀取或複製其程式／素材，也沒有把截圖人物技術當成已驗證事實。
+
+preview.js只加opt-in參數／hooks；新route的boot才傳artStudy:true，普通route不載入任何art helper。characters在材質與shadow proxy建立前，替換同mesh的短圓耳、短臂／掌、緊湊袍身與肩部幾何，保留兩貓原臉UV／純咖啡點眼、粉鼻、rig名稱與四足步態；原kitten.js／running-kitten.js保持。作者其後反映細長尾像蛇鼠，故兩尾另改短厚C弧、圓鈍端與三道較淡不封閉寬毛斑；原尾部搖動保留。站袖臂縮短約38%，掌回到胸腹前；最終模型站37,398tri、跑22,550tri。材質clone加入細毛流、袍織紋、石孔／風化、灰綠草土與湖深淺；眼點＋抗鋸齒邊原像素逐一恢復、bump中性，rough1/metal0。
+
+環境ground patch y1.024按原quadratic岸線＋六湖洞裁切，植栽離岸留buffer，不改世界輪廓／地標anchor。27個近樹原座標以分枝和杏仁形葉簇重建；短草野花成簇留白，補薄風化石板與小石。晨光降低原過亮均勻照明，近霧30–130、全景漸放寬；相同FOV與原探索／近景preset供真實前後對照。伴貓由19個實際mesh向sun方向畫獨立256/512px剪影，再投回貼地receiver，節流15/20Hz；沒有重新渲染世界shadow、加黑blob或留下舊位置殘影。Offscreen pass完整還原renderer狀態。
+
+驗證與實際截圖見[本輪記錄](game3D-art-study-validation.json)和[樣板說明](../game3D/art-study/README.md)。初版材質／環境四視角證據與後續造型／真陰影兩視角證據分別記錄，避免混用修訂。原default以基準2c0fb98同1024×768/DPR1.5/reduced-motion、固定water time的兩次真render做像素比較一致；所有原2D、書文／圖音、劇本／進度／PWA、原地形／角色source以基準逐byte保護。仍保留遠球冠、原岸壁輪廓等未全面升級處，不宣稱已與參考遊戲同級。Chromium軟體WebGL與WebKitGTK非實體Safari，手機GPU效能仍未測；最新軟體WebGL冷啟動約20.9秒，不能視為裝置效能。材質快取以30,000次樣本逐值相等驗證，最後來源另實際截圖。沿用3D預覽發布授權，只發布additive樣板；exact-merge SHA Pages與正常TLS正式站證據記於PR。
+
+---
+
 # game3D新增四腳小跑伴貓（2026-11-30）
 
 接續PR126 main `e34671ba9c944c9f8d1916f718a5e7e1996045ad`，工作分支feat/game3d-running-companion。作者核准將剛看的無衣服、黑點眼幼貓加入遊戲，與原站姿袍貓並存，並要求直接進遊戲查看。新running-kitten.js建立真正四足曲面模型：圓臉點眼與臉部同材質、粉鼻小嘴、白胸／漸層白腳、虎斑與收細彎尾，沒有衣袍、配件或眼球零件。幼貓頭略大、身體／四肢短厚，腳掌與腿為同一連續曲面。原kitten.js與站貓位置／造型／注意姿態維持。

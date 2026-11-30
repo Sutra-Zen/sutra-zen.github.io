@@ -1,0 +1,1028 @@
+{
+  "result": "pass",
+  "engine": "Chromium ANGLE SwiftShader software WebGL; phone emulation, not physical Safari",
+  "sourceSHA256": {
+    "game3D/preview.js": "1f38742fa422898123076f193b048de1ad53acd4f83034b191f7c7788ef6742a",
+    "game3D/art-study/actor-shadow.js": "6471675faa5db8be0f2392951a209699ca5f330db143e644cb1fb98b27ed5404",
+    "game3D/art-study/boot.js": "615a0f69f64935f73c4cfe12be51e9368e6b4c01bc1e8de0127b9ecd87c1a51c",
+    "game3D/art-study/materials.js": "7801ceca8644302c03742cbf442f852a6cd4b5f2ea4ece7086512a14d5f0f5b5",
+    "game3D/art-study/environment.js": "85001e4161d769b925c7d3579e0611499f93086fa865c3c5002b5a12b091c8e0",
+    "game3D/art-study/presentation.js": "f0d8f4663df311ba185ff35c2b656408e07321f83e3b3cd3f011686300d1a66b",
+    "game3D/art-study/characters.js": "06505797927f2e4e914001bacaff796abb31282f0bcaa3ace8a5631c3983784d"
+  },
+  "records": [
+    {
+      "file": "study-close.png",
+      "CSSViewport": [
+        1024,
+        768
+      ],
+      "DPR": 1.5,
+      "state": {
+        "selected": "truth_wheel_ruin",
+        "view": "close",
+        "animating": false,
+        "camera": [
+          64.798,
+          8.638,
+          31.504000000000005
+        ],
+        "target": [
+          53.02200000000001,
+          2.1100000000000008,
+          18.320000000000004
+        ],
+        "distance": 18.844278070544377,
+        "sourceWorld": {
+          "width": 1600,
+          "height": 900
+        },
+        "anchors": {
+          "truth_wheel_ruin": {
+            "original": {
+              "x": 1312,
+              "y": 630
+            },
+            "position": [
+              51.2,
+              1.08,
+              18
+            ]
+          },
+          "aggregates_lake": {
+            "original": {
+              "x": 1312,
+              "y": 414
+            },
+            "position": [
+              51.2,
+              0.6,
+              -3.6
+            ]
+          },
+          "recollection_lighthouse": {
+            "original": {
+              "x": 432,
+              "y": 405
+            },
+            "position": [
+              -36.8,
+              1.08,
+              -4.5
+            ]
+          }
+        },
+        "wheelThickness": 0.59,
+        "kitten": {
+          "kind": "sculpted-kitten",
+          "facing": "+z",
+          "nominalHeight": 2.476735183207884,
+          "reference": "play/story/assets/kitten-traveler-portrait-concept.png",
+          "eyes": {
+            "style": "painted-dot",
+            "color": "#4b2a12",
+            "radius": 0.082,
+            "centers": [
+              [
+                -0.265,
+                1.89,
+                0.4916557791514623
+              ],
+              [
+                0.265,
+                1.89,
+                0.4916557791514623
+              ]
+            ],
+            "material": "same-head-fur",
+            "textureSize": [
+              1024,
+              512
+            ],
+            "physicalFrontalShape": "circle",
+            "roughness": 1,
+            "metalness": 0
+          },
+          "headRig": {
+            "name": "kitten-head-pose",
+            "pivot": [
+              0,
+              1.2000000000000002,
+              0
+            ],
+            "ears": [
+              "kitten-ear-left",
+              "kitten-ear-right"
+            ]
+          },
+          "triangles": 37398
+        },
+        "render": {
+          "calls": 321,
+          "triangles": 251580,
+          "geometries": 271,
+          "pixelRatio": 1.5
+        },
+        "headPose": {
+          "pitch": -0.025,
+          "yaw": 0.05,
+          "tilt": -0.11,
+          "ears": [
+            0.043,
+            0.007000000000000003
+          ],
+          "moving": false,
+          "matrixWorld": [
+            0.9918645590315677,
+            -0.11098579504316176,
+            0.06234460550642026,
+            0,
+            0.11230815710014762,
+            0.9935083514340725,
+            -0.018111694551313725,
+            0,
+            -0.05992974541813474,
+            0.02496615567901501,
+            0.9978903329949282,
+            0,
+            53.45175323262781,
+            0.9685689761070246,
+            19.223907436807732,
+            1
+          ]
+        },
+        "companion": {
+          "kind": "unclothed-quadruped-kitten",
+          "facing": "+z",
+          "nominalHeight": 1.85,
+          "eyes": {
+            "style": "painted-dot",
+            "color": "#4b2a12",
+            "radius": 0.063425,
+            "material": "same-head-fur",
+            "roughness": 1,
+            "metalness": 0
+          },
+          "clothing": false,
+          "accessories": false,
+          "gaitCycleSeconds": 0.72,
+          "stanceFraction": 0.6,
+          "strideLength": 0.36,
+          "recommendedSpeed": 0.8333333333333333,
+          "footLockUsed": false,
+          "meshCount": 19,
+          "triangles": 22550,
+          "paws": [
+            {
+              "id": "fore-left",
+              "phase": 0,
+              "contact": true,
+              "local": [
+                -0.255,
+                0,
+                0.33
+              ],
+              "world": [
+                56.13900420765566,
+                1.0350000000000001,
+                21.965210144540688
+              ]
+            },
+            {
+              "id": "fore-right",
+              "phase": 0,
+              "contact": true,
+              "local": [
+                0.255,
+                0,
+                0.33
+              ],
+              "world": [
+                56.643277457403045,
+                1.0350000000000001,
+                22.041423592102223
+              ]
+            },
+            {
+              "id": "hind-left",
+              "phase": 0,
+              "contact": true,
+              "local": [
+                -0.27,
+                0,
+                -0.52
+              ],
+              "world": [
+                56.25119505408918,
+                1.0350000000000001,
+                21.122513156307946
+              ]
+            },
+            {
+              "id": "hind-right",
+              "phase": 0,
+              "contact": true,
+              "local": [
+                0.27,
+                0,
+                -0.52
+              ],
+              "world": [
+                56.785131436174645,
+                1.0350000000000001,
+                21.20320974784369
+              ]
+            }
+          ],
+          "position": [
+            56.44045541624564,
+            1.0350000000000001,
+            21.67702241260256
+          ],
+          "heading": -0.15,
+          "running": false,
+          "elapsed": 0,
+          "reducedMotion": true,
+          "route": {
+            "center": [
+              55.6,
+              1.0350000000000001,
+              21.55
+            ],
+            "radiusX": 0.85,
+            "radiusZ": 0.85,
+            "speed": 0.8333333333
+          }
+        },
+        "artStudy": {
+          "characters": {
+            "style": "round storybook toy-like kitten proportions",
+            "defaultSourcesUntouched": true,
+            "changedMeshCount": 31,
+            "standing": {
+              "meshes": 37,
+              "vertices": 39935,
+              "triangles": 37398,
+              "finite": true,
+              "min": [
+                -0.8791075920233471,
+                0.004999999888241513,
+                -0.5234444737434387
+              ],
+              "max": [
+                0.97182006771939,
+                2.5281539554400405,
+                0.5951219798326572
+              ],
+              "size": [
+                1.850927659742737,
+                2.523153955551799,
+                1.118566453576096
+              ]
+            },
+            "companion": {
+              "meshes": 19,
+              "vertices": 26926,
+              "triangles": 22550,
+              "finite": true,
+              "min": [
+                -0.6709435190497983,
+                0.00300000002607681,
+                -1.1169974852430073
+              ],
+              "max": [
+                0.6885930092690978,
+                1.7573055232653907,
+                1.124602744455873
+              ],
+              "size": [
+                1.359536528318896,
+                1.7543055232393139,
+                2.2416002296988804
+              ]
+            },
+            "replacements": [
+              {
+                "name": "left rounded ear shell",
+                "reason": "new broad rounded-triangle ear"
+              },
+              {
+                "name": "recessed rose ear",
+                "reason": "new broad rounded-triangle ear"
+              },
+              {
+                "name": "soft ivory inner-ear tuft",
+                "reason": "soft rounded inner-ear fur"
+              },
+              {
+                "name": "right rounded ear shell",
+                "reason": "new broad rounded-triangle ear"
+              },
+              {
+                "name": "recessed rose ear",
+                "reason": "new broad rounded-triangle ear"
+              },
+              {
+                "name": "soft ivory inner-ear tuft",
+                "reason": "soft rounded inner-ear fur"
+              },
+              {
+                "name": "rounded volumetric ear",
+                "reason": "new broad rounded-triangle ear"
+              },
+              {
+                "name": "matte pink ear inset",
+                "reason": "new broad rounded-triangle ear"
+              },
+              {
+                "name": "rounded volumetric ear",
+                "reason": "new broad rounded-triangle ear"
+              },
+              {
+                "name": "matte pink ear inset",
+                "reason": "new broad rounded-triangle ear"
+              },
+              {
+                "name": "continuous folded golden robe",
+                "reason": "compact continuous robe with a round hem"
+              },
+              {
+                "name": "ivory inner V collar",
+                "reason": "collar follows compact torso"
+              },
+              {
+                "name": "overlapping diagonal robe lapel",
+                "reason": "collar follows compact torso"
+              },
+              {
+                "name": "underlapping robe collar",
+                "reason": "collar follows compact torso"
+              },
+              {
+                "name": "stitched lapel edge",
+                "reason": "collar follows compact torso"
+              },
+              {
+                "name": "curved tapering ringed tail",
+                "reason": "short full cat tail with a rounded end"
+              },
+              {
+                "name": "soft tapered robe sleeve",
+                "reason": "short bent sleeve, shoulder to abdomen"
+              },
+              {
+                "name": "soft tapered robe sleeve",
+                "reason": "short bent sleeve, shoulder to abdomen"
+              },
+              {
+                "name": "gently folded paw",
+                "reason": "short round paw held before the torso"
+              },
+              {
+                "name": "gently folded paw",
+                "reason": "short round paw held before the torso"
+              },
+              {
+                "name": "fine paw crease",
+                "reason": "small crease follows raised paw"
+              },
+              {
+                "name": "fine paw crease",
+                "reason": "small crease follows raised paw"
+              },
+              {
+                "name": "fine paw crease",
+                "reason": "small crease follows raised paw"
+              },
+              {
+                "name": "fine paw crease",
+                "reason": "small crease follows raised paw"
+              },
+              {
+                "name": "small tapered bare foot",
+                "reason": "short softly tapered foot"
+              },
+              {
+                "name": "small tapered bare foot",
+                "reason": "short softly tapered foot"
+              },
+              {
+                "name": "rounded toe crease",
+                "reason": "toe detail follows short foot"
+              },
+              {
+                "name": "rounded toe crease",
+                "reason": "toe detail follows short foot"
+              },
+              {
+                "name": "rounded toe crease",
+                "reason": "toe detail follows short foot"
+              },
+              {
+                "name": "rounded toe crease",
+                "reason": "toe detail follows short foot"
+              },
+              {
+                "name": "curved tapered striped tail",
+                "reason": "short full cat tail with a rounded end"
+              }
+            ],
+            "faces": [
+              {
+                "name": "sculpted continuous cheek-and-chin head",
+                "faceGeometryAndUVUnchanged": true,
+                "originalPaintTexture": "cbb234e0-738e-4f98-85e9-ac1fb97f13cd",
+                "eyeStyle": "original solid painted coffee dots"
+              },
+              {
+                "name": "round continuous painted-dot face",
+                "faceGeometryAndUVUnchanged": true,
+                "originalPaintTexture": "49bb596a-65fb-4622-b012-7f5b6944e4c7",
+                "eyeStyle": "original solid painted coffee dots"
+              }
+            ]
+          },
+          "presentation": {
+            "direction": "warm painted storybook morning",
+            "exposure": 1,
+            "hemisphere": 1.15,
+            "sun": 2.6,
+            "fill": 0.5,
+            "fog": {
+              "near": 30,
+              "far": 130
+            },
+            "sky": "procedural sky/cloud wash; all land and characters remain geometry",
+            "overviewBlend": 0
+          },
+          "environment": {
+            "kind": "illustrated-environment-study",
+            "groundPlaneY": 1.024,
+            "geographyMask": "same quadratic mainland path and six lake holes as world.js",
+            "treeAnchorsReused": 27,
+            "treeVariants": 3,
+            "grassClumps": 270,
+            "flowers": 52,
+            "pebbles": 26,
+            "pavers": 5,
+            "triangles": 49070,
+            "drawObjects": 12
+          },
+          "materials": {
+            "style": "painted-natural-storybook-surfaces",
+            "generatedTextures": 36,
+            "textureObjects": 48,
+            "clonedMaterials": 53,
+            "replacedMaterialSlots": 304,
+            "geometryChanged": false,
+            "externalAssets": false,
+            "eyeChecks": [
+              {
+                "role": "fur",
+                "sourceTexture": "cbb234e0-738e-4f98-85e9-ac1fb97f13cd",
+                "protectedPixels": 3140,
+                "changedProtectedPixels": 0,
+                "bumpNeutralAtEyes": true
+              },
+              {
+                "role": "fur",
+                "sourceTexture": "49bb596a-65fb-4622-b012-7f5b6944e4c7",
+                "protectedPixels": 3179,
+                "changedProtectedPixels": 0,
+                "bumpNeutralAtEyes": true
+              }
+            ],
+            "allProtectedEyePixelsExact": true,
+            "roughness": "matte fur/cloth/sandstone; subdued water",
+            "grassAverage": "#8b976d",
+            "textureMemoryEstimateMiB": 38.5
+          },
+          "actorShadow": {
+            "kind": "actual animated-mesh directional projection",
+            "resolution": 512,
+            "maximumUpdatesPerSecond": 20,
+            "actorMeshes": 19,
+            "updates": 1,
+            "lastDrawCalls": 19,
+            "lastTriangles": 22550,
+            "worldShadowSettingsUnchanged": true,
+            "usesBlob": false,
+            "receiverY": 1.0290000000000001
+          }
+        },
+        "version": "art-study-1",
+        "threeRevision": "180",
+        "mainlineURL": "/game/?v=music-settings-1&story=required&focus=current#map"
+      },
+      "sha256": "255fa7333e47d0bcbe43f7897266514732af01f581d8921572a818f0cef7d46c"
+    },
+    {
+      "file": "study-phone.png",
+      "CSSViewport": [
+        390,
+        724
+      ],
+      "DPR": 2,
+      "state": {
+        "selected": "truth_wheel_ruin",
+        "view": "explore",
+        "animating": false,
+        "camera": [
+          64.08000000000001,
+          17.080000000000005,
+          41.33
+        ],
+        "target": [
+          52.2,
+          3.33,
+          18.45
+        ],
+        "distance": 29.21799616674628,
+        "sourceWorld": {
+          "width": 1600,
+          "height": 900
+        },
+        "anchors": {
+          "truth_wheel_ruin": {
+            "original": {
+              "x": 1312,
+              "y": 630
+            },
+            "position": [
+              51.2,
+              1.08,
+              18
+            ]
+          },
+          "aggregates_lake": {
+            "original": {
+              "x": 1312,
+              "y": 414
+            },
+            "position": [
+              51.2,
+              0.6,
+              -3.6
+            ]
+          },
+          "recollection_lighthouse": {
+            "original": {
+              "x": 432,
+              "y": 405
+            },
+            "position": [
+              -36.8,
+              1.08,
+              -4.5
+            ]
+          }
+        },
+        "wheelThickness": 0.59,
+        "kitten": {
+          "kind": "sculpted-kitten",
+          "facing": "+z",
+          "nominalHeight": 2.476735183207884,
+          "reference": "play/story/assets/kitten-traveler-portrait-concept.png",
+          "eyes": {
+            "style": "painted-dot",
+            "color": "#4b2a12",
+            "radius": 0.082,
+            "centers": [
+              [
+                -0.265,
+                1.89,
+                0.4916557791514623
+              ],
+              [
+                0.265,
+                1.89,
+                0.4916557791514623
+              ]
+            ],
+            "material": "same-head-fur",
+            "textureSize": [
+              1024,
+              512
+            ],
+            "physicalFrontalShape": "circle",
+            "roughness": 1,
+            "metalness": 0
+          },
+          "headRig": {
+            "name": "kitten-head-pose",
+            "pivot": [
+              0,
+              1.2000000000000002,
+              0
+            ],
+            "ears": [
+              "kitten-ear-left",
+              "kitten-ear-right"
+            ]
+          },
+          "triangles": 37398
+        },
+        "render": {
+          "calls": 225,
+          "triangles": 230642,
+          "geometries": 185,
+          "pixelRatio": 1.5
+        },
+        "headPose": {
+          "pitch": 0.015,
+          "yaw": 0.12,
+          "tilt": -0.08,
+          "ears": [
+            -0.022000000000000002,
+            -0.057999999999999996
+          ],
+          "moving": false,
+          "matrixWorld": [
+            0.9968819814910285,
+            -0.07811583086930164,
+            -0.01114593854816355,
+            0,
+            0.07826923370814749,
+            0.9968330642981768,
+            0.014063035826108183,
+            0,
+            0.010012094349343845,
+            -0.01489157108923291,
+            0.9998389865759557,
+            0,
+            53.496684611505245,
+            0.964180355126407,
+            19.181436792709537,
+            1
+          ]
+        },
+        "companion": {
+          "kind": "unclothed-quadruped-kitten",
+          "facing": "+z",
+          "nominalHeight": 1.85,
+          "eyes": {
+            "style": "painted-dot",
+            "color": "#4b2a12",
+            "radius": 0.063425,
+            "material": "same-head-fur",
+            "roughness": 1,
+            "metalness": 0
+          },
+          "clothing": false,
+          "accessories": false,
+          "gaitCycleSeconds": 0.72,
+          "stanceFraction": 0.6,
+          "strideLength": 0.36,
+          "recommendedSpeed": 0.8333333333333333,
+          "footLockUsed": false,
+          "meshCount": 19,
+          "triangles": 22550,
+          "paws": [
+            {
+              "id": "fore-left",
+              "phase": 0,
+              "contact": true,
+              "local": [
+                -0.255,
+                0,
+                0.33
+              ],
+              "world": [
+                56.13900420765566,
+                1.0350000000000001,
+                21.965210144540688
+              ]
+            },
+            {
+              "id": "fore-right",
+              "phase": 0,
+              "contact": true,
+              "local": [
+                0.255,
+                0,
+                0.33
+              ],
+              "world": [
+                56.643277457403045,
+                1.0350000000000001,
+                22.041423592102223
+              ]
+            },
+            {
+              "id": "hind-left",
+              "phase": 0,
+              "contact": true,
+              "local": [
+                -0.27,
+                0,
+                -0.52
+              ],
+              "world": [
+                56.25119505408918,
+                1.0350000000000001,
+                21.122513156307946
+              ]
+            },
+            {
+              "id": "hind-right",
+              "phase": 0,
+              "contact": true,
+              "local": [
+                0.27,
+                0,
+                -0.52
+              ],
+              "world": [
+                56.785131436174645,
+                1.0350000000000001,
+                21.20320974784369
+              ]
+            }
+          ],
+          "position": [
+            56.44045541624564,
+            1.0350000000000001,
+            21.67702241260256
+          ],
+          "heading": -0.15,
+          "running": false,
+          "elapsed": 0,
+          "reducedMotion": true,
+          "route": {
+            "center": [
+              55.6,
+              1.0350000000000001,
+              21.55
+            ],
+            "radiusX": 0.85,
+            "radiusZ": 0.85,
+            "speed": 0.8333333333
+          }
+        },
+        "artStudy": {
+          "characters": {
+            "style": "round storybook toy-like kitten proportions",
+            "defaultSourcesUntouched": true,
+            "changedMeshCount": 31,
+            "standing": {
+              "meshes": 37,
+              "vertices": 39935,
+              "triangles": 37398,
+              "finite": true,
+              "min": [
+                -0.8601155528384594,
+                0.004999999888241513,
+                -0.5234444737434387
+              ],
+              "max": [
+                0.9796000876349782,
+                2.5144542316192493,
+                0.6105710000161214
+              ],
+              "size": [
+                1.8397156404734376,
+                2.5094542317310076,
+                1.1340154737595602
+              ]
+            },
+            "companion": {
+              "meshes": 19,
+              "vertices": 26926,
+              "triangles": 22550,
+              "finite": true,
+              "min": [
+                -0.6709435190497983,
+                0.00300000002607681,
+                -1.1169974852430073
+              ],
+              "max": [
+                0.6885930092690978,
+                1.7573055232653907,
+                1.124602744455873
+              ],
+              "size": [
+                1.359536528318896,
+                1.7543055232393139,
+                2.2416002296988804
+              ]
+            },
+            "replacements": [
+              {
+                "name": "left rounded ear shell",
+                "reason": "new broad rounded-triangle ear"
+              },
+              {
+                "name": "recessed rose ear",
+                "reason": "new broad rounded-triangle ear"
+              },
+              {
+                "name": "soft ivory inner-ear tuft",
+                "reason": "soft rounded inner-ear fur"
+              },
+              {
+                "name": "right rounded ear shell",
+                "reason": "new broad rounded-triangle ear"
+              },
+              {
+                "name": "recessed rose ear",
+                "reason": "new broad rounded-triangle ear"
+              },
+              {
+                "name": "soft ivory inner-ear tuft",
+                "reason": "soft rounded inner-ear fur"
+              },
+              {
+                "name": "rounded volumetric ear",
+                "reason": "new broad rounded-triangle ear"
+              },
+              {
+                "name": "matte pink ear inset",
+                "reason": "new broad rounded-triangle ear"
+              },
+              {
+                "name": "rounded volumetric ear",
+                "reason": "new broad rounded-triangle ear"
+              },
+              {
+                "name": "matte pink ear inset",
+                "reason": "new broad rounded-triangle ear"
+              },
+              {
+                "name": "continuous folded golden robe",
+                "reason": "compact continuous robe with a round hem"
+              },
+              {
+                "name": "ivory inner V collar",
+                "reason": "collar follows compact torso"
+              },
+              {
+                "name": "overlapping diagonal robe lapel",
+                "reason": "collar follows compact torso"
+              },
+              {
+                "name": "underlapping robe collar",
+                "reason": "collar follows compact torso"
+              },
+              {
+                "name": "stitched lapel edge",
+                "reason": "collar follows compact torso"
+              },
+              {
+                "name": "curved tapering ringed tail",
+                "reason": "short full cat tail with a rounded end"
+              },
+              {
+                "name": "soft tapered robe sleeve",
+                "reason": "short bent sleeve, shoulder to abdomen"
+              },
+              {
+                "name": "soft tapered robe sleeve",
+                "reason": "short bent sleeve, shoulder to abdomen"
+              },
+              {
+                "name": "gently folded paw",
+                "reason": "short round paw held before the torso"
+              },
+              {
+                "name": "gently folded paw",
+                "reason": "short round paw held before the torso"
+              },
+              {
+                "name": "fine paw crease",
+                "reason": "small crease follows raised paw"
+              },
+              {
+                "name": "fine paw crease",
+                "reason": "small crease follows raised paw"
+              },
+              {
+                "name": "fine paw crease",
+                "reason": "small crease follows raised paw"
+              },
+              {
+                "name": "fine paw crease",
+                "reason": "small crease follows raised paw"
+              },
+              {
+                "name": "small tapered bare foot",
+                "reason": "short softly tapered foot"
+              },
+              {
+                "name": "small tapered bare foot",
+                "reason": "short softly tapered foot"
+              },
+              {
+                "name": "rounded toe crease",
+                "reason": "toe detail follows short foot"
+              },
+              {
+                "name": "rounded toe crease",
+                "reason": "toe detail follows short foot"
+              },
+              {
+                "name": "rounded toe crease",
+                "reason": "toe detail follows short foot"
+              },
+              {
+                "name": "rounded toe crease",
+                "reason": "toe detail follows short foot"
+              },
+              {
+                "name": "curved tapered striped tail",
+                "reason": "short full cat tail with a rounded end"
+              }
+            ],
+            "faces": [
+              {
+                "name": "sculpted continuous cheek-and-chin head",
+                "faceGeometryAndUVUnchanged": true,
+                "originalPaintTexture": "83aa1536-2365-47eb-94bf-b1f47fb8e396",
+                "eyeStyle": "original solid painted coffee dots"
+              },
+              {
+                "name": "round continuous painted-dot face",
+                "faceGeometryAndUVUnchanged": true,
+                "originalPaintTexture": "6b75dbbe-cbbf-49df-af36-38ea0d4705d1",
+                "eyeStyle": "original solid painted coffee dots"
+              }
+            ]
+          },
+          "presentation": {
+            "direction": "warm painted storybook morning",
+            "exposure": 1,
+            "hemisphere": 1.15,
+            "sun": 2.6,
+            "fill": 0.5,
+            "fog": {
+              "near": 30,
+              "far": 130
+            },
+            "sky": "procedural sky/cloud wash; all land and characters remain geometry",
+            "overviewBlend": 0
+          },
+          "environment": {
+            "kind": "illustrated-environment-study",
+            "groundPlaneY": 1.024,
+            "geographyMask": "same quadratic mainland path and six lake holes as world.js",
+            "treeAnchorsReused": 27,
+            "treeVariants": 3,
+            "grassClumps": 180,
+            "flowers": 32,
+            "pebbles": 34,
+            "pavers": 5,
+            "triangles": 40510,
+            "drawObjects": 12
+          },
+          "materials": {
+            "style": "painted-natural-storybook-surfaces",
+            "generatedTextures": 36,
+            "textureObjects": 48,
+            "clonedMaterials": 53,
+            "replacedMaterialSlots": 304,
+            "geometryChanged": false,
+            "externalAssets": false,
+            "eyeChecks": [
+              {
+                "role": "fur",
+                "sourceTexture": "83aa1536-2365-47eb-94bf-b1f47fb8e396",
+                "protectedPixels": 3140,
+                "changedProtectedPixels": 0,
+                "bumpNeutralAtEyes": true
+              },
+              {
+                "role": "fur",
+                "sourceTexture": "6b75dbbe-cbbf-49df-af36-38ea0d4705d1",
+                "protectedPixels": 3179,
+                "changedProtectedPixels": 0,
+                "bumpNeutralAtEyes": true
+              }
+            ],
+            "allProtectedEyePixelsExact": true,
+            "roughness": "matte fur/cloth/sandstone; subdued water",
+            "grassAverage": "#8b976d",
+            "textureMemoryEstimateMiB": 38.5
+          },
+          "actorShadow": {
+            "kind": "actual animated-mesh directional projection",
+            "resolution": 256,
+            "maximumUpdatesPerSecond": 14.999999999999998,
+            "actorMeshes": 19,
+            "updates": 1,
+            "lastDrawCalls": 19,
+            "lastTriangles": 22550,
+            "worldShadowSettingsUnchanged": true,
+            "usesBlob": false,
+            "receiverY": 1.0290000000000001
+          }
+        },
+        "version": "art-study-1",
+        "threeRevision": "180",
+        "mainlineURL": "/game/?v=music-settings-1&story=required&focus=current#map"
+      },
+      "sha256": "3ad65fe848fd00b7eefa6c857b66a64ffd1ae6e15c064260bb6c3fcacb17c604"
+    }
+  ],
+  "javascriptErrors": [],
+  "httpErrors": [],
+  "consoleErrors": []
+}
