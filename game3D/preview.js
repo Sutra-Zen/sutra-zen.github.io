@@ -3,6 +3,7 @@ import {OrbitControls} from './vendor/OrbitControls.js';
 import {createWorld} from './world.js?v=preview-1';
 import {createRuin} from './ruin.js?v=preview-1';
 import {createKitten} from './kitten.js?v=dot-eyes-1';
+import {createRunningKitten} from './running-kitten.js?v=running-kitten-1';
 import {LANDMARKS,WORLD} from '../play/worldmap-v4/data.js?v=music-settings-1';
 import {initializeGameShell} from '../play/game-shell.js?v=music-settings-1';
 import {journeyFor,MAINLINE_URL} from './journey.js?v=preview-1';
@@ -44,6 +45,36 @@ export async function startPreview({unavailable}){
   const ruin=createRuin(THREE);ruin.position.copy(ruinAnchor);scene.add(ruin);
   const kitten=createKitten(THREE);kitten.position.copy(ruinAnchor).add(new THREE.Vector3(2.4,0,1.2));
   kitten.rotation.y=-.11;scene.add(kitten);
+  const companion=createRunningKitten(THREE),companionGroup=companion.group;
+  scene.add(companionGroup);
+  // The new four-legged companion trots beside the original stationary traveller.
+  // A local route keeps both characters clear of the stone wheel and approach.
+  const companionRoute={center:ruinAnchor.clone().add(new THREE.Vector3(4.4,-.045,3.55)),radiusX:.85,radiusZ:.85};
+  const companionSpeed=.8333333333;
+  let companionAngle=.15,companionTime=0,companionLastNow=null,companionRunning=false,companionReduced=reduced;
+  const motionPreference=matchMedia('(prefers-reduced-motion: reduce)');
+  motionPreference.addEventListener('change',event=>{companionReduced=event.matches;companionLastNow=null;});
+  // Keep the world shadow map cached. This moving contact shadow cannot leave
+  // a frozen silhouette behind or require re-rendering distant trees every frame.
+  companionGroup.traverse(node=>{if(node.isMesh){node.castShadow=false;node.receiveShadow=true;}});
+  const shadowCanvas=document.createElement('canvas');shadowCanvas.width=shadowCanvas.height=128;
+  const shadowContext=shadowCanvas.getContext('2d'),gradient=shadowContext.createRadialGradient(64,64,8,64,64,63);
+  gradient.addColorStop(0,'rgba(47,45,22,.28)');gradient.addColorStop(.55,'rgba(47,45,22,.16)');gradient.addColorStop(1,'rgba(47,45,22,0)');
+  shadowContext.fillStyle=gradient;shadowContext.fillRect(0,0,128,128);
+  const contactShadow=new THREE.Mesh(new THREE.PlaneGeometry(1.4,2.0),new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(shadowCanvas),transparent:true,depthWrite:false,toneMapped:false}));
+  contactShadow.name='running-kitten-contact-shadow';contactShadow.rotation.x=-Math.PI/2;contactShadow.position.y=-.006;contactShadow.renderOrder=1;companionGroup.add(contactShadow);
+  function animateCompanion(now){
+    const delta=companionLastNow===null?0:Math.min(.05,Math.max(0,(now-companionLastNow)/1000));companionLastNow=now;
+    companionRunning=!companionReduced&&camera.position.distanceTo(companionGroup.position)<75;
+    if(companionRunning){
+      companionTime+=delta;
+      const tangentLength=Math.hypot(companionRoute.radiusX*Math.sin(companionAngle),companionRoute.radiusZ*Math.cos(companionAngle));
+      companionAngle=(companionAngle+delta*companionSpeed/tangentLength)%(Math.PI*2);
+    }
+    companionGroup.position.set(companionRoute.center.x+Math.cos(companionAngle)*companionRoute.radiusX,companionRoute.center.y,companionRoute.center.z+Math.sin(companionAngle)*companionRoute.radiusZ);
+    companionGroup.rotation.y=Math.atan2(-companionRoute.radiusX*Math.sin(companionAngle),companionRoute.radiusZ*Math.cos(companionAngle));
+    companionGroup.updateMatrixWorld(true);companion.tick(companionTime,companionRunning);
+  }
   const headRig=kitten.getObjectByName('kitten-head-pose');
   const headSurface=kitten.getObjectByName('sculpted continuous cheek-and-chin head');
   const ears=['kitten-ear-left','kitten-ear-right'].map(name=>kitten.getObjectByName(name));
@@ -128,6 +159,9 @@ export async function startPreview({unavailable}){
   function ruinView(close=false,instant=false){
     selected='truth_wheel_ruin';updateCard();const target=ruinAnchor.clone().add(new THREE.Vector3(1.0,2.25,.45));
     const offset=close?new THREE.Vector3(9.2,5.1,10.3):new THREE.Vector3(10.8,12.5,20.8);
+    // Frame the wheel and both full bodies above the phone information card.
+    // Exploration keeps its original distance and composition.
+    if(close){target.add(new THREE.Vector3(.822,-1.22,-.13));offset.multiplyScalar(1.28);}
     if(camera.aspect<.8)offset.multiplyScalar(close?1.14:1.1);
     shadowFocus(ruinAnchor);moveTo(target.clone().add(offset),target,close?'close':'explore',{instant});
   }
@@ -183,7 +217,7 @@ export async function startPreview({unavailable}){
   }
   function render(now){
     if(disposed)return;frame=requestAnimationFrame(render);
-    if(document.hidden){lastVisible=false;return;}if(!lastVisible){clock.getDelta();lastVisible=true;}
+    if(document.hidden){lastVisible=false;companionLastNow=null;return;}if(!lastVisible){clock.getDelta();lastVisible=true;}
     if(tween){
       const at=Math.min(1,(now-tween.start)/tween.duration),ease=at<.5?4*at*at*at:1-Math.pow(-2*at+2,3)/2;
       camera.position.lerpVectors(tween.from,tween.to,ease);controls.target.lerpVectors(tween.fromTarget,tween.toTarget,ease);camera.lookAt(controls.target);
@@ -193,9 +227,13 @@ export async function startPreview({unavailable}){
     // Keep low-angle exploration above the land even when the target is sea-level.
     if(camera.position.y<1.7){camera.position.y=1.7;camera.lookAt(controls.target);}
     animateHead(now);headTime=now;
+    animateCompanion(now);
     world.tick?.(clock.getElapsedTime());placeLabels();renderer.render(scene,camera);
   }
-  updateCard();resize();showOverview(true);render(performance.now());
+  updateCard();resize();
+  const initialView=new URLSearchParams(location.search).get('view');
+  if(initialView==='explore'||initialView==='close')ruinView(initialView==='close',true);else showOverview(true);
+  render(performance.now());
   document.querySelector('#p3d-loading').hidden=true;document.body.dataset.previewState='ready';
   window.SutraZen3D=Object.freeze({
     showOverview,showExploration:()=>ruinView(false),showClose:()=>ruinView(true),selectLandmark,
@@ -203,6 +241,7 @@ export async function startPreview({unavailable}){
       sourceWorld:WORLD,anchors:Object.fromEntries(Object.keys(DESCRIPTIONS).map(id=>[id,{original:{x:source.get(id).x,y:source.get(id).y},position:anchor(id).toArray()}])),
       wheelThickness:.59,kitten:kitten.userData,render:{calls:renderer.info.render.calls,triangles:renderer.info.render.triangles,geometries:renderer.info.memory.geometries,pixelRatio:renderer.getPixelRatio()},
       headPose:{pitch:headRig.rotation.x,yaw:headRig.rotation.y,tilt:headRig.rotation.z,ears:ears.map(ear=>ear.rotation.y),moving:headMoving,matrixWorld:headSurface.matrixWorld.toArray()},
-      version:'dot-eyes-1',threeRevision:THREE.REVISION,mainlineURL:MAINLINE_URL}),
+      companion:{...companion.inspect(),position:companionGroup.position.toArray(),heading:companionGroup.rotation.y,running:companionRunning,elapsed:companionTime,reducedMotion:companionReduced,route:{center:companionRoute.center.toArray(),radiusX:companionRoute.radiusX,radiusZ:companionRoute.radiusZ,speed:companionSpeed}},
+      version:'running-kitten-1',threeRevision:THREE.REVISION,mainlineURL:MAINLINE_URL}),
   });
 }

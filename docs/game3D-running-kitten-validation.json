@@ -1,0 +1,280 @@
+{
+  "result": "pass",
+  "baseline": "e34671ba9c944c9f8d1916f718a5e7e1996045ad",
+  "version": "running-kitten-1",
+  "scope": "Add a new four-legged unclothed kitten alongside the approved standing traveller in /game3D/ only. Original 2D/game/readers/story/media/progress/PWA and standing-kitten source unchanged.",
+  "sourceSHA256": {
+    "game3D/running-kitten.js": "d5959f9b5a5ab5a49d060c53ada951cef336223181978d60aab1f74f739c4b23",
+    "game3D/preview.js": "5a7e522da31c3db2faf00ab2aed4d02514b5b3f8e9a2245241796afa97958c67"
+  },
+  "model": {
+    "meshes": 19,
+    "triangles": 19400,
+    "nominalHeight": 1.85,
+    "actualNeutralBoundsXYZ": [
+      1.6156767014105755,
+      1.8790932215983371,
+      2.4467213492437367
+    ],
+    "eyes": {
+      "style": "painted-dot",
+      "color": "#4b2a12",
+      "radius": 0.063425,
+      "material": "same-head-fur",
+      "roughness": 1,
+      "metalness": 0
+    },
+    "clothing": false,
+    "accessories": false,
+    "fourIndependentPaws": true,
+    "geometryFiniteAndNoBelowGroundVertices": true,
+    "tickPreservesRootTransform": true,
+    "continuousLegAndPawMeshes": true,
+    "gaitCycleSeconds": 0.72,
+    "stanceFraction": 0.6,
+    "strideLength": 0.36,
+    "groundSpeed": 0.8333333333
+  },
+  "route": {
+    "center": [
+      55.6,
+      1.0350000000000001,
+      21.55
+    ],
+    "radiusX": 0.85,
+    "radiusZ": 0.85,
+    "speed": 0.8333333333
+  },
+  "framing": {
+    "exploration": "original FOV, target and distance unchanged",
+    "close": "original offset *1.28 and shared target delta(.822,-1.22,-.13); keeps wheel and both full bodies clear of the information card",
+    "default": "north-up overview; optional view=explore or view=close deep link"
+  },
+  "preservation": {
+    "result": "pass",
+    "baseline": "e34671ba9c944c9f8d1916f718a5e7e1996045ad",
+    "unchangedBaselineFiles": 2382,
+    "allowedExistingEdits": [
+      "docs/HANDOFF.md",
+      "docs/PROJECT.md",
+      "game3D/README.md",
+      "game3D/boot.js",
+      "game3D/index.html",
+      "game3D/preview.js"
+    ],
+    "gameEntrySHA256": "3ac8b3683e249857430ba86f0c012a9e7deecb1fc46fc53426f18f7401abdb22",
+    "vendor": "Three.js0.180.0 official MIT files match recorded SHA",
+    "originalGameEntryBuilder": "pass",
+    "newJavaScriptSyntax": "pass"
+  },
+  "chromium": {
+    "result": "pass",
+    "engine": "Chromium ANGLE SwiftShader software WebGL",
+    "views": [
+      {
+        "CSSViewport": [
+          1180,
+          820
+        ],
+        "DPR": 1.5,
+        "triangles": 19400,
+        "running": true,
+        "originalNavigationAndProgress": "pass"
+      },
+      {
+        "CSSViewport": [
+          390,
+          844
+        ],
+        "DPR": 2,
+        "triangles": 19400,
+        "running": true,
+        "originalNavigationAndProgress": "pass"
+      },
+      {
+        "CSSViewport": [
+          390,
+          724
+        ],
+        "DPR": 2,
+        "triangles": 19400,
+        "running": true,
+        "originalNavigationAndProgress": "pass"
+      },
+      {
+        "CSSViewport": [
+          375,
+          667
+        ],
+        "DPR": 2,
+        "triangles": 19400,
+        "running": true,
+        "originalNavigationAndProgress": "pass"
+      }
+    ],
+    "reducedMotion": "no travel; four grounded paws; native preference change pauses/resumes",
+    "javascriptErrors": [],
+    "httpErrors": []
+  },
+  "curvePlantChecks": {
+    "result": "pass",
+    "results": [
+      {
+        "rx": 0.9,
+        "rz": 0.5,
+        "frames": 600,
+        "maxDrift": 1.1916163935586911e-14,
+        "comparisons": 1388,
+        "maxExtension": 0.6066741126246011,
+        "finite": true,
+        "rootUnchanged": true
+      },
+      {
+        "rx": 0.85,
+        "rz": 0.85,
+        "frames": 600,
+        "maxDrift": 1.0805156823142814e-14,
+        "comparisons": 1388,
+        "maxExtension": 0.4571949150809562,
+        "finite": true,
+        "rootUnchanged": true
+      }
+    ]
+  },
+  "independentSceneReview": {
+    "result": "pass",
+    "engine": "Linux Chromium ANGLE SwiftShader software WebGL",
+    "projectedMeshSamples": [
+      {
+        "CSSViewport": [
+          390,
+          724
+        ],
+        "view": "explore",
+        "phases": 128,
+        "phasesWithAnyCardOverlap": 0,
+        "phasesWithOutside": 0
+      },
+      {
+        "CSSViewport": [
+          390,
+          724
+        ],
+        "view": "close",
+        "phases": 128,
+        "phasesWithAnyCardOverlap": 0,
+        "phasesWithOutside": 0
+      },
+      {
+        "CSSViewport": [
+          375,
+          667
+        ],
+        "view": "explore",
+        "phases": 128,
+        "phasesWithAnyCardOverlap": 0,
+        "phasesWithOutside": 0
+      },
+      {
+        "CSSViewport": [
+          375,
+          667
+        ],
+        "view": "close",
+        "phases": 128,
+        "phasesWithAnyCardOverlap": 0,
+        "phasesWithOutside": 0
+      },
+      {
+        "CSSViewport": [
+          390,
+          844
+        ],
+        "view": "explore",
+        "phases": 128,
+        "phasesWithAnyCardOverlap": 0,
+        "phasesWithOutside": 0
+      },
+      {
+        "CSSViewport": [
+          390,
+          844
+        ],
+        "view": "close",
+        "phases": 128,
+        "phasesWithAnyCardOverlap": 0,
+        "phasesWithOutside": 0
+      },
+      {
+        "CSSViewport": [
+          1024,
+          768
+        ],
+        "view": "explore",
+        "phases": 128,
+        "phasesWithAnyCardOverlap": 0,
+        "phasesWithOutside": 0
+      },
+      {
+        "CSSViewport": [
+          1024,
+          768
+        ],
+        "view": "close",
+        "phases": 128,
+        "phasesWithAnyCardOverlap": 0,
+        "phasesWithOutside": 0
+      }
+    ],
+    "groundY": [
+      1.0200001001358032,
+      1.0200001001358032
+    ],
+    "contactMarkerGroundGap": [
+      0.01499989986419692,
+      0.014999899864197141
+    ],
+    "contactSamples": 308,
+    "sameStancePairs": 154,
+    "maxSameStanceXZDrift": 1.9131948672901813e-14,
+    "minimumGroundedPaws": 2,
+    "hardSceneryOrStandingBroadPhasePairs": 0,
+    "softGrassInteraction": "Two of128 sampled phases touch a low decorative grass blade at the hind leg. Standing traveller, stone wheel and hard stones have no overlap.",
+    "frozenResume": "pauses active route clock; resumes without a position jump",
+    "separateOcularMeshes": [],
+    "visualReview": {
+      "inspected": [
+        "phone-explore-front.png",
+        "close-375x667.png"
+      ],
+      "observations": "Both complete kitten bodies and wheel are visible above/left of the information card; the small companion has distinct painted dark-dot eyes at actual phone exploration size, a clear unclothed quadruped silhouette and curved tail. Final close framing keeps the full bodies clear of the phone card."
+    }
+  },
+  "webkitGTK": {
+    "result": "pass",
+    "engine": "WebKitGTK, not physical Safari",
+    "base": "http://127.0.0.1:3041",
+    "acceptInsecureCerts": false,
+    "actualWebGLRender": true,
+    "movingBodyFeetAndWorldPosition": true,
+    "modelTriangles": 19400,
+    "originalControlsAndProgress": true
+  },
+  "animationCost": "19.4k additional model triangles. Moving character uses a following contact-shadow plane; existing world and standing-traveller shadow map remains cached. No device-FPS claim.",
+  "screenshots": {
+    "directory": "game3D/review/running-kitten/",
+    "record": "game3D/review/running-kitten/capture.json",
+    "files": [
+      "phone-exploration.png",
+      "phone-close.png",
+      "landscape-close.png"
+    ],
+    "type": "Actual Chromium ANGLE SwiftShader software WebGL screenshots. Phone viewport/touch emulation, not physical Safari."
+  },
+  "limits": [
+    "Phone dimensions/touch are desktop emulation in software WebGL.",
+    "WebKitGTK is not physical iPhone/iPad Safari; device GPU performance remains untested.",
+    "This is a local trotting companion beside the existing traveller, not a new character navigation or pet dialogue system."
+  ],
+  "release": "Exact merge SHA, managed main/root Pages success and normal-TLS live checks are recorded in the release PR."
+}

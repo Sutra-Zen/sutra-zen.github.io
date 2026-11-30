@@ -1,3 +1,15 @@
+# game3D新增四腳小跑伴貓（2026-11-30）
+
+接續PR126 main `e34671ba9c944c9f8d1916f718a5e7e1996045ad`，工作分支feat/game3d-running-companion。作者核准將剛看的無衣服、黑點眼幼貓加入遊戲，與原站姿袍貓並存，並要求直接進遊戲查看。新running-kitten.js建立真正四足曲面模型：圓臉點眼與臉部同材質、粉鼻小嘴、白胸／漸層白腳、虎斑與收細彎尾，沒有衣袍、配件或眼球零件。幼貓頭略大、身體／四肢短厚，腳掌與腿為同一連續曲面。原kitten.js與站貓位置／造型／注意姿態維持。
+
+伴貓在法輪anchor旁local(4.4,-.045,3.55)為中心、半徑.85的平順小圓跑線，速度約.8333 world units/s，group.y1.035貼近主陸表面1.02。四腳以.72秒對角步態小跑，正常stance鎖住world腳掌位置，抬腳／頭部／耳／尾有獨立動作。移動角色不寫入世界靜態shadow map，使用跟隨角色的柔和接地陰影，沒有每幀重畫全世界陰影或殘留舊貓影。自有active時間在hidden暫停，回來不跳位；減少動態效果會四腳安靜站好，偏好變更可即時停／跑。
+
+新view query讓`/game3D/?v=running-kitten-1&view=explore`直接看到兩貓；不帶view仍北上世界全景。探索視角保持原距離與構圖。close offset乘1.28並同移target(.822,-1.22,-.13)，給第二角色留空間，手機近景仍比探索更近，兩貓全身與石輪不被資訊卡截掉。控制、地標IDs／anchors、主線／合法複習入口、音樂與存檔保持；快取只更新本route boot→preview及新伴貓module，原站貓仍dot-eyes-1依賴。
+
+實際瀏覽器證據在[本輪記錄](game3D-running-kitten-validation.json)及[新截圖](../game3D/review/running-kitten/)，先前截圖／驗證記錄保留。此輪限定game3D與文件，原/game/、14本繪本、共享JS/CSS、圖片／音檔、劇本／進度／manifest以基準逐檔byte保護。Chromium軟體WebGL／iPhone尺寸觸控模擬與WebKitGTK不等於實體Safari，裝置GPU效能仍未測。依作者直接進遊戲查看的發布授權，exact-merge SHA Pages及正常TLS正式站結果記於本輪PR。
+
+---
+
 # game3D小貓改為臉部貼圖兩點眼（2026-11-30）
 
 接續PR125 main `3a87866c1c7a9405fab32a8024aca65c088289a5`，工作分支feat/game3d-dot-eyes。依作者附圖，兩個深咖啡`#4b2a12`實心圓直接畫入原毛色貼圖，半徑.082／中心x±.265,y1.89；反算連續圓臉UV確保正面圓形與側面自然貼合。與頭部同一MeshStandardMaterial，roughness1、metalness0，無亮點／眼白／虹膜／眼框；刪除原14個眼部與眉毛mesh，剩37mesh／28432triangles。其餘37個幾何與中立world transform逐一比對基準完全相同，圓臉、粉鼻、小嘴、禪袍及身形保持。
