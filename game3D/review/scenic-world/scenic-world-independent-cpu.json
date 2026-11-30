@@ -1,0 +1,52 @@
+{
+  "result": "pass",
+  "method": "Independent read-only rerun of actual Three.js CPU geometry/raycast assertions against final roof-frozen source; source and assertions reviewed; no renderer/device claim",
+  "sourceAtStart": {
+    "game3D/world.js": "dca51581f3bb5589b331f0e2ef1b87668f435c93ce07de17ac5c2916f9dbc0dd",
+    "game3D/art-study/landmarks.js": "b785cbe71ba6c6dc72533f981767f538fcca04b73e84b013227d0f1926decd0e",
+    "game3D/art-study/grand-architecture.js": "09afd2f07f7eec7ce9dcc53033d8ec7e408cd43936b0ded54f71c11c57a36c26",
+    "game3D/art-study/environment.js": "3e7de9ebaee42e509d5626749c1a555a385a20bcdd7f7776ad8f9f8e8c76eb8b",
+    "game3D/art-study/flora-detail.js": "676e682bba182018e2ab9f6542a489baa0c1fbe3099c41274bf5eb488c527741",
+    "game3D/art-study/scenic-terrain.js": "12bb9c9d75143def8e7d0ee6f2ff5746b631f476894a907d07445f7c702ca548",
+    "game3D/art-study/terrain-channels.js": "f42555cdb46fd6cb54f7ad53d52d3ac75b624a915e70a582c7a44a237b363fce",
+    "game3D/art-study/world-environment.js": "fb30e6c1fcccc1c8fa7fc2296f60d73af4978f3bf5fe0cfb9b905b829048c8f0",
+    "play/worldmap-v4/data.js": "00c6cc1b661207613389c6a4c7fed960e9b516d61c4e3f9395621f742ab80aac"
+  },
+  "checks": [
+    {
+      "script": "/tmp/check-scenic-terrain-final.mjs",
+      "result": "pass",
+      "report": "/tmp/scenic-terrain-check.json",
+      "sha256": "dba757be63bdcd6756ead51a118b3ce65b2870db3d44a5f9fdf4669597bc81bd"
+    },
+    {
+      "script": "/tmp/check-grand-landmarks.mjs",
+      "result": "pass",
+      "report": "/tmp/grand-landmarks-check.json",
+      "sha256": "097a8f45e8973d523de1ad6425e8f2139b3fb6505fdf2541ec69bc7f752c4a7d"
+    },
+    {
+      "script": "/tmp/check-scenic-flora.mjs",
+      "result": "pass",
+      "report": "/tmp/scenic-flora-check.json",
+      "sha256": "df9e2dc194cd64ead4b94af7f1e0442d33a3b801e0003fce6d425a3b5f56c238"
+    },
+    {
+      "script": "/tmp/check-grand-roof-skins.mjs",
+      "result": "pass",
+      "report": "/tmp/grand-roof-skins-check.json",
+      "sha256": "1eb692c17625dce511c63e98ce1a236fffe23a7feaf3797ffdf5351260acb4f3"
+    }
+  ],
+  "sourceAtEnd": {
+    "game3D/world.js": "dca51581f3bb5589b331f0e2ef1b87668f435c93ce07de17ac5c2916f9dbc0dd",
+    "game3D/art-study/landmarks.js": "b785cbe71ba6c6dc72533f981767f538fcca04b73e84b013227d0f1926decd0e",
+    "game3D/art-study/grand-architecture.js": "09afd2f07f7eec7ce9dcc53033d8ec7e408cd43936b0ded54f71c11c57a36c26",
+    "game3D/art-study/environment.js": "3e7de9ebaee42e509d5626749c1a555a385a20bcdd7f7776ad8f9f8e8c76eb8b",
+    "game3D/art-study/flora-detail.js": "676e682bba182018e2ab9f6542a489baa0c1fbe3099c41274bf5eb488c527741",
+    "game3D/art-study/scenic-terrain.js": "12bb9c9d75143def8e7d0ee6f2ff5746b631f476894a907d07445f7c702ca548",
+    "game3D/art-study/terrain-channels.js": "f42555cdb46fd6cb54f7ad53d52d3ac75b624a915e70a582c7a44a237b363fce",
+    "game3D/art-study/world-environment.js": "fb30e6c1fcccc1c8fa7fc2296f60d73af4978f3bf5fe0cfb9b905b829048c8f0",
+    "play/worldmap-v4/data.js": "00c6cc1b661207613389c6a4c7fed960e9b516d61c4e3f9395621f742ab80aac"
+  }
+}

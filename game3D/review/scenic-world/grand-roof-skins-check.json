@@ -1,0 +1,50 @@
+{
+  "result": "pass",
+  "method": "CPU FrontSide roof-skin raycasts and per-triangle normal/UV validation; GPU captures delegated to root",
+  "cases": [
+    {
+      "phone": false,
+      "kind": "harbor",
+      "skins": 7,
+      "topTriangles": 4032,
+      "uvTriangles": 8960,
+      "rayProbes": 322,
+      "allSkyFacing": true,
+      "allFrontSideRoofRaysHit": true,
+      "closedSlabThickness": 0.075
+    },
+    {
+      "phone": false,
+      "kind": "station",
+      "skins": 6,
+      "topTriangles": 3456,
+      "uvTriangles": 7680,
+      "rayProbes": 276,
+      "allSkyFacing": true,
+      "allFrontSideRoofRaysHit": true,
+      "closedSlabThickness": 0.075
+    },
+    {
+      "phone": true,
+      "kind": "harbor",
+      "skins": 7,
+      "topTriangles": 1680,
+      "uvTriangles": 3920,
+      "rayProbes": 140,
+      "allSkyFacing": true,
+      "allFrontSideRoofRaysHit": true,
+      "closedSlabThickness": 0.075
+    },
+    {
+      "phone": true,
+      "kind": "station",
+      "skins": 6,
+      "topTriangles": 1440,
+      "uvTriangles": 3360,
+      "rayProbes": 120,
+      "allSkyFacing": true,
+      "allFrontSideRoofRaysHit": true,
+      "closedSlabThickness": 0.075
+    }
+  ]
+}

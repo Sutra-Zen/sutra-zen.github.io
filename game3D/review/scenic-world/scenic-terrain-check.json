@@ -1,0 +1,252 @@
+{
+  "result": "pass",
+  "method": "CPU actual Three.js geometry, renderer not invoked",
+  "cases": [
+    {
+      "phone": false,
+      "info": {
+        "kind": "continuous rounded Four Fruits hillside",
+        "landmarkId": "fruition_valley",
+        "originalAnchor": {
+          "x": 71.2,
+          "z": 13.5
+        },
+        "bounds": {
+          "minX": 61.3,
+          "maxX": 79.3,
+          "minZ": 3.2,
+          "maxZ": 22.1
+        },
+        "phone": false,
+        "grid": [
+          86,
+          92
+        ],
+        "topTriangles": 9985,
+        "totalTriangles": 27170,
+        "drawObjects": 4,
+        "height": {
+          "min": 1.026,
+          "max": 5.565850864389198,
+          "rise": 4.539850864389198,
+          "maximumSlope": 1.8939385013434276
+        },
+        "baseHeight": 1.026,
+        "actualTriangleSampler": true,
+        "rectangularTerraces": 0,
+        "connectedSurface": true,
+        "path": {
+          "segments": 288,
+          "samples": 289,
+          "allSamplesSupported": true,
+          "width": 0.68,
+          "nodes": [
+            [
+              64.9,
+              17.5
+            ],
+            [
+              66.9,
+              15.8
+            ],
+            [
+              70.4,
+              16.9
+            ],
+            [
+              71.4,
+              15.6
+            ],
+            [
+              68.4,
+              13
+            ],
+            [
+              67.6,
+              11.4
+            ],
+            [
+              70.6,
+              11.1
+            ],
+            [
+              73.5,
+              11
+            ],
+            [
+              74,
+              9.9
+            ],
+            [
+              72.2,
+              9
+            ]
+          ]
+        },
+        "restClearings": [
+          {
+            "x": 66.9,
+            "z": 15.8,
+            "rx": 0.92,
+            "rz": 0.67,
+            "y": 1.9937002563656494
+          },
+          {
+            "x": 68.4,
+            "z": 13,
+            "rx": 0.91,
+            "rz": 0.68,
+            "y": 3.775788139272997
+          },
+          {
+            "x": 70.6,
+            "z": 11.1,
+            "rx": 0.88,
+            "rz": 0.66,
+            "y": 4.293431641685737
+          },
+          {
+            "x": 72.2,
+            "z": 9,
+            "rx": 0.95,
+            "rz": 0.7,
+            "y": 5.558518537971554
+          }
+        ],
+        "originalWorldFactoryUnchanged": true,
+        "stationFootprintExcluded": true
+      },
+      "connectedComponents": 1,
+      "sampler": {
+        "tested": 232,
+        "maxGap": 0.0000039552660151542796
+      },
+      "nonfinite": 0,
+      "normalBad": 0,
+      "sourceWorldObjectsUnchanged": true
+    },
+    {
+      "phone": true,
+      "info": {
+        "kind": "continuous rounded Four Fruits hillside",
+        "landmarkId": "fruition_valley",
+        "originalAnchor": {
+          "x": 71.2,
+          "z": 13.5
+        },
+        "bounds": {
+          "minX": 61.3,
+          "maxX": 79.3,
+          "minZ": 3.2,
+          "maxZ": 22.1
+        },
+        "phone": true,
+        "grid": [
+          58,
+          62
+        ],
+        "topTriangles": 4673,
+        "totalTriangles": 12666,
+        "drawObjects": 4,
+        "height": {
+          "min": 1.026,
+          "max": 5.563199627793275,
+          "rise": 4.537199627793275,
+          "maximumSlope": 1.9150207275078879
+        },
+        "baseHeight": 1.026,
+        "actualTriangleSampler": true,
+        "rectangularTerraces": 0,
+        "connectedSurface": true,
+        "path": {
+          "segments": 188,
+          "samples": 189,
+          "allSamplesSupported": true,
+          "width": 0.68,
+          "nodes": [
+            [
+              64.9,
+              17.5
+            ],
+            [
+              66.9,
+              15.8
+            ],
+            [
+              70.4,
+              16.9
+            ],
+            [
+              71.4,
+              15.6
+            ],
+            [
+              68.4,
+              13
+            ],
+            [
+              67.6,
+              11.4
+            ],
+            [
+              70.6,
+              11.1
+            ],
+            [
+              73.5,
+              11
+            ],
+            [
+              74,
+              9.9
+            ],
+            [
+              72.2,
+              9
+            ]
+          ]
+        },
+        "restClearings": [
+          {
+            "x": 66.9,
+            "z": 15.8,
+            "rx": 0.92,
+            "rz": 0.67,
+            "y": 1.9940407142227534
+          },
+          {
+            "x": 68.4,
+            "z": 13,
+            "rx": 0.91,
+            "rz": 0.68,
+            "y": 3.775644576719563
+          },
+          {
+            "x": 70.6,
+            "z": 11.1,
+            "rx": 0.88,
+            "rz": 0.66,
+            "y": 4.292767403164704
+          },
+          {
+            "x": 72.2,
+            "z": 9,
+            "rx": 0.95,
+            "rz": 0.7,
+            "y": 5.558233417823468
+          }
+        ],
+        "originalWorldFactoryUnchanged": true,
+        "stationFootprintExcluded": true
+      },
+      "connectedComponents": 1,
+      "sampler": {
+        "tested": 232,
+        "maxGap": 0.000003622085093191174
+      },
+      "nonfinite": 0,
+      "normalBad": 0,
+      "sourceWorldObjectsUnchanged": true
+    }
+  ]
+}

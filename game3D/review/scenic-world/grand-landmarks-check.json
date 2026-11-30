@@ -1,0 +1,560 @@
+{
+  "result": "pass",
+  "method": "CPU Three.js geometry/material validation; no browser or GPU claim",
+  "cases": [
+    {
+      "phone": false,
+      "finite": true,
+      "vertices": 742452,
+      "zeroNormals": 2422,
+      "drawObjects": 24,
+      "triangles": 247484,
+      "byLandmark": {
+        "harbor": 65984,
+        "awakening_overview": 1180,
+        "faculties_overview": 1180,
+        "mindfulness-awakening": 2500,
+        "effort-awakening": 5060,
+        "concentration-awakening-group": 1952,
+        "discrimination-awakening": 23472,
+        "faith-root-power": 3672,
+        "mindfulness-root-power": 1044,
+        "effort-root-power": 1892,
+        "concentration-root-power": 4220,
+        "wisdom-root-power": 672,
+        "recollection_lighthouse": 0,
+        "confidence_lagoon": 7376,
+        "mindfulness_pavilion": 5520,
+        "inversion_grove": 5860,
+        "effort_garden": 2840,
+        "wholesome_lake": 5440,
+        "breathing_grove": 2424,
+        "endeavor_boathouse": 3792,
+        "jhana_water_garden": 3948,
+        "aggregates_lake": 960,
+        "senses_lake": 3136,
+        "dependent_origination_court": 13524,
+        "fruition_valley": 0,
+        "truth_wheel_ruin": 0,
+        "path_station": 51596,
+        "path_road": 684,
+        "path_bridge_mindfulness": 6548,
+        "path_bridge_effort_ethics": 8776,
+        "path_bridge_concentration": 6296,
+        "path_bridge_wisdom": 5936
+      },
+      "grandArchitecture": {
+        "harbor": {
+          "kind": "harbor",
+          "roofTiers": 7,
+          "columns": 11,
+          "pierPiles": 24,
+          "pierPilePositions": [
+            {
+              "x": 2.7699999999999996,
+              "z": 1.58,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 2.7699999999999996,
+              "z": 3.055,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 2.7699999999999996,
+              "z": 4.53,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 2.7699999999999996,
+              "z": 6.005000000000001,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 2.7699999999999996,
+              "z": 7.48,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 4.33,
+              "z": 1.58,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 4.33,
+              "z": 3.055,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 4.33,
+              "z": 4.53,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 4.33,
+              "z": 6.005000000000001,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 4.33,
+              "z": 7.48,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 5.5155,
+              "z": 1.5700000000000003,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 5.5155,
+              "z": 2.9366666666666665,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 5.5155,
+              "z": 4.303333333333333,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 5.5155,
+              "z": 5.67,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 6.7245,
+              "z": 1.5700000000000003,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 6.7245,
+              "z": 2.9366666666666665,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 6.7245,
+              "z": 4.303333333333333,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 6.7245,
+              "z": 5.67,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 2.8950000000000005,
+              "z": 1.2000000000000002,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 2.8950000000000005,
+              "z": 1.8000000000000003,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 2.8950000000000005,
+              "z": 2.4000000000000004,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 6.405,
+              "z": 1.2000000000000002,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 6.405,
+              "z": 1.8000000000000003,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 6.405,
+              "z": 2.4000000000000004,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            }
+          ],
+          "boats": [
+            {
+              "x": 6.25,
+              "z": 7.13,
+              "localBase": -2.960000100135803,
+              "worldBase": -1.94,
+              "worldDeck": -1.74,
+              "scale": 0.92
+            },
+            {
+              "x": 9.38,
+              "z": -1.4,
+              "localBase": -2.960000100135803,
+              "worldBase": -1.94,
+              "worldDeck": -1.74,
+              "scale": 0.78
+            }
+          ],
+          "foundationSupports": [],
+          "approachClear": {
+            "minX": -1.4,
+            "maxX": 1.4,
+            "minZ": 1.3,
+            "maxZ": 3.2,
+            "wallObstructions": 0
+          },
+          "footprint": {
+            "minX": -6.35,
+            "maxX": 6.35,
+            "minZ": -3.6,
+            "maxZ": 7.48
+          },
+          "maxHeight": 6.7
+        },
+        "path_station": {
+          "kind": "station",
+          "roofTiers": 6,
+          "columns": 11,
+          "pierPiles": 0,
+          "pierPilePositions": [],
+          "boats": [],
+          "foundationSupports": [],
+          "approachClear": {
+            "minX": -1.5,
+            "maxX": 1.5,
+            "minZ": 0,
+            "maxZ": 3.1,
+            "wallObstructions": 0
+          },
+          "footprint": {
+            "minX": -5.75,
+            "maxX": 5.75,
+            "minZ": -4.95,
+            "maxZ": 3.08
+          },
+          "maxHeight": 6.72
+        }
+      },
+      "gardenBedSamples": [
+        {
+          "x": -3.6,
+          "z": -2.7,
+          "y": 1.1200001239776611
+        },
+        {
+          "x": -3.6,
+          "z": 2.7,
+          "y": 1.1200001239776611
+        },
+        {
+          "x": 3.6,
+          "z": -2.7,
+          "y": 1.1200001239776611
+        },
+        {
+          "x": 3.6,
+          "z": 2.7,
+          "y": 1.1200001239776611
+        }
+      ],
+      "original32Anchors": true,
+      "oldFruitionCubesOmitted": true,
+      "oldBambooRingOmitted": true
+    },
+    {
+      "phone": true,
+      "finite": true,
+      "vertices": 416988,
+      "zeroNormals": 2222,
+      "drawObjects": 24,
+      "triangles": 138996,
+      "byLandmark": {
+        "harbor": 31296,
+        "awakening_overview": 836,
+        "faculties_overview": 836,
+        "mindfulness-awakening": 1652,
+        "effort-awakening": 3244,
+        "concentration-awakening-group": 1184,
+        "discrimination-awakening": 14456,
+        "faith-root-power": 2160,
+        "mindfulness-root-power": 660,
+        "effort-root-power": 1324,
+        "concentration-root-power": 2956,
+        "wisdom-root-power": 416,
+        "recollection_lighthouse": 0,
+        "confidence_lagoon": 4912,
+        "mindfulness_pavilion": 3576,
+        "inversion_grove": 3908,
+        "effort_garden": 2064,
+        "wholesome_lake": 3672,
+        "breathing_grove": 1728,
+        "endeavor_boathouse": 2752,
+        "jhana_water_garden": 2700,
+        "aggregates_lake": 520,
+        "senses_lake": 2208,
+        "dependent_origination_court": 8260,
+        "fruition_valley": 0,
+        "truth_wheel_ruin": 0,
+        "path_station": 24044,
+        "path_road": 484,
+        "path_bridge_mindfulness": 4092,
+        "path_bridge_effort_ethics": 5432,
+        "path_bridge_concentration": 3960,
+        "path_bridge_wisdom": 3664
+      },
+      "grandArchitecture": {
+        "harbor": {
+          "kind": "harbor",
+          "roofTiers": 7,
+          "columns": 11,
+          "pierPiles": 24,
+          "pierPilePositions": [
+            {
+              "x": 2.7699999999999996,
+              "z": 1.58,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 2.7699999999999996,
+              "z": 3.055,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 2.7699999999999996,
+              "z": 4.53,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 2.7699999999999996,
+              "z": 6.005000000000001,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 2.7699999999999996,
+              "z": 7.48,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 4.33,
+              "z": 1.58,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 4.33,
+              "z": 3.055,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 4.33,
+              "z": 4.53,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 4.33,
+              "z": 6.005000000000001,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 4.33,
+              "z": 7.48,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 5.5155,
+              "z": 1.5700000000000003,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 5.5155,
+              "z": 2.9366666666666665,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 5.5155,
+              "z": 4.303333333333333,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 5.5155,
+              "z": 5.67,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 6.7245,
+              "z": 1.5700000000000003,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 6.7245,
+              "z": 2.9366666666666665,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 6.7245,
+              "z": 4.303333333333333,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 6.7245,
+              "z": 5.67,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 2.8950000000000005,
+              "z": 1.2000000000000002,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 2.8950000000000005,
+              "z": 1.8000000000000003,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 2.8950000000000005,
+              "z": 2.4000000000000004,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 6.405,
+              "z": 1.2000000000000002,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 6.405,
+              "z": 1.8000000000000003,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            },
+            {
+              "x": 6.405,
+              "z": 2.4000000000000004,
+              "localBottom": -4.1,
+              "localTop": 0.32
+            }
+          ],
+          "boats": [
+            {
+              "x": 6.25,
+              "z": 7.13,
+              "localBase": -2.960000100135803,
+              "worldBase": -1.94,
+              "worldDeck": -1.74,
+              "scale": 0.92
+            },
+            {
+              "x": 9.38,
+              "z": -1.4,
+              "localBase": -2.960000100135803,
+              "worldBase": -1.94,
+              "worldDeck": -1.74,
+              "scale": 0.78
+            }
+          ],
+          "foundationSupports": [],
+          "approachClear": {
+            "minX": -1.4,
+            "maxX": 1.4,
+            "minZ": 1.3,
+            "maxZ": 3.2,
+            "wallObstructions": 0
+          },
+          "footprint": {
+            "minX": -6.35,
+            "maxX": 6.35,
+            "minZ": -3.6,
+            "maxZ": 7.48
+          },
+          "maxHeight": 6.7
+        },
+        "path_station": {
+          "kind": "station",
+          "roofTiers": 6,
+          "columns": 11,
+          "pierPiles": 0,
+          "pierPilePositions": [],
+          "boats": [],
+          "foundationSupports": [],
+          "approachClear": {
+            "minX": -1.5,
+            "maxX": 1.5,
+            "minZ": 0,
+            "maxZ": 3.1,
+            "wallObstructions": 0
+          },
+          "footprint": {
+            "minX": -5.75,
+            "maxX": 5.75,
+            "minZ": -4.95,
+            "maxZ": 3.08
+          },
+          "maxHeight": 6.72
+        }
+      },
+      "gardenBedSamples": [
+        {
+          "x": -3.6,
+          "z": -2.7,
+          "y": 1.1200001239776611
+        },
+        {
+          "x": -3.6,
+          "z": 2.7,
+          "y": 1.1200001239776611
+        },
+        {
+          "x": 3.6,
+          "z": -2.7,
+          "y": 1.1200001239776611
+        },
+        {
+          "x": 3.6,
+          "z": 2.7,
+          "y": 1.1200001239776611
+        }
+      ],
+      "original32Anchors": true,
+      "oldFruitionCubesOmitted": true,
+      "oldBambooRingOmitted": true
+    }
+  ]
+}

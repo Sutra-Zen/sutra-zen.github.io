@@ -1,0 +1,485 @@
+{
+  "result": "pass",
+  "reports": [
+    {
+      "phone": false,
+      "initial": {
+        "kind": "full-world-illustrated-environment",
+        "version": "scenic-world-1",
+        "groundPlaneY": 1.024,
+        "geographyMask": "current terrain shape paths after channel cuts; original mainland and six lake holes",
+        "treeAnchorsReused": 82,
+        "originalTreeCount": 140,
+        "treeReplacements": 122,
+        "relocatedTrees": 26,
+        "removedTrees": 32,
+        "clearedTrees": {
+          "bamboo": 20,
+          "effort": 9,
+          "flowering-slope": 2,
+          "grand-station": 1,
+          "grand-harbor": 0
+        },
+        "addedRoadTrees": 14,
+        "treeVariants": 3,
+        "solidCanopies": 122,
+        "heroGrassClumps": 270,
+        "worldGrassClumps": 2302,
+        "flowers": 4520,
+        "floweringValley": {
+          "landmarkId": "fruition_valley",
+          "anchor": {
+            "x": 71.2,
+            "z": 13.5
+          },
+          "flowers": 2550,
+          "raisedBanks": 0,
+          "continuousSculptedTerrain": true,
+          "sourcePixels": {
+            "minX": 1424,
+            "maxX": 1570,
+            "minY": 490,
+            "maxY": 673
+          },
+          "rootSupport": "rendered sculpted hillside and bank triangles"
+        },
+        "effortFlowerField": {
+          "anchor": {
+            "x": 11.2,
+            "z": 3.6
+          },
+          "flowers": 1450,
+          "beds": [
+            {
+              "x": 7.6,
+              "z": 0.8999999999999999,
+              "rx": 2.75,
+              "rz": 1.8,
+              "palette": 0
+            },
+            {
+              "x": 14.799999999999999,
+              "z": 0.8999999999999999,
+              "rx": 2.75,
+              "rz": 1.8,
+              "palette": 2
+            },
+            {
+              "x": 7.6,
+              "z": 6.300000000000001,
+              "rx": 2.75,
+              "rz": 1.8,
+              "palette": 3
+            },
+            {
+              "x": 14.799999999999999,
+              "z": 6.300000000000001,
+              "rx": 2.75,
+              "rz": 1.8,
+              "palette": 1
+            }
+          ],
+          "soilSurfaceOffset": 0.1,
+          "hutReservedRadius": 1.6
+        },
+        "bambooGrove": {
+          "anchor": {
+            "x": 35.2,
+            "z": -4.5
+          },
+          "footprint": {
+            "rx": 9,
+            "rz": 6.5
+          },
+          "culms": 290,
+          "clumps": 18,
+          "near": 0,
+          "far": 290,
+          "LODUpdates": 0,
+          "worldFixedLeaves": true,
+          "segmentedVolume": true,
+          "centralClearingRadius": 2.55,
+          "approachHalfWidth": 0.95,
+          "phone": false
+        },
+        "pebbles": 122,
+        "pavers": 5,
+        "lowMeadowBanks": 6,
+        "biomes": {
+          "mainland": {
+            "kind": "mainland",
+            "grass": 600,
+            "flowers": 140
+          },
+          "harbor": {
+            "kind": "harbor",
+            "grass": 0,
+            "flowers": 0
+          },
+          "north-island-0": {
+            "kind": "island",
+            "grass": 28,
+            "flowers": 24
+          },
+          "north-island-1": {
+            "kind": "island",
+            "grass": 28,
+            "flowers": 24
+          },
+          "north-island-2": {
+            "kind": "island",
+            "grass": 28,
+            "flowers": 24
+          },
+          "north-island-3": {
+            "kind": "island",
+            "grass": 28,
+            "flowers": 24
+          },
+          "north-island-4": {
+            "kind": "island",
+            "grass": 28,
+            "flowers": 24
+          },
+          "north-island-5": {
+            "kind": "island",
+            "grass": 28,
+            "flowers": 24
+          },
+          "north-island-6": {
+            "kind": "island",
+            "grass": 28,
+            "flowers": 24
+          },
+          "north-island-7": {
+            "kind": "island",
+            "grass": 28,
+            "flowers": 24
+          },
+          "north-island-8": {
+            "kind": "island",
+            "grass": 28,
+            "flowers": 24
+          },
+          "peninsula-bank-1": {
+            "kind": "peninsula",
+            "grass": 290,
+            "flowers": 25
+          },
+          "peninsula-bank-2": {
+            "kind": "peninsula",
+            "grass": 290,
+            "flowers": 25
+          },
+          "peninsula-bank-3": {
+            "kind": "peninsula",
+            "grass": 290,
+            "flowers": 25
+          },
+          "peninsula-bank-4": {
+            "kind": "peninsula",
+            "grass": 290,
+            "flowers": 25
+          },
+          "peninsula-bank-5": {
+            "kind": "peninsula",
+            "grass": 290,
+            "flowers": 0
+          }
+        },
+        "triangles": 536666,
+        "drawObjects": 45,
+        "treeLOD": {
+          "near": 0,
+          "far": 122,
+          "updates": 0,
+          "phone": false,
+          "worldFixedLeaves": true
+        },
+        "flowerLOD": {
+          "near": 0,
+          "far": 4520,
+          "updates": 0,
+          "phone": false,
+          "worldFixedPetals": true
+        },
+        "geography": {
+          "landRegions": 16,
+          "northIslands": 9,
+          "lakeHoles": 6,
+          "terrainSurfaces": 27,
+          "shoreSamples": 1239,
+          "source": "read-only existing world shape paths and baked heights"
+        },
+        "shore": {
+          "seaSegments": 1026,
+          "freshSegments": 213,
+          "triangles": 4940,
+          "drawObjects": 3,
+          "geographyChanged": false
+        }
+      },
+      "flowers": {
+        "tested": 4520,
+        "effortRegionRoots": 1450,
+        "scenicRegionRoots": 2089,
+        "inWater": 0,
+        "onPaths": 0,
+        "unsupported": 0,
+        "maxGap": 0.0020095149695418257,
+        "gardenReady": true,
+        "examples": []
+      },
+      "bamboo": {
+        "tested": 290,
+        "inWater": 0,
+        "onEntry": 0,
+        "near": 290,
+        "far": 290
+      },
+      "finite": true,
+      "nearTriangles": 775704,
+      "farTriangles": 536666
+    },
+    {
+      "phone": true,
+      "initial": {
+        "kind": "full-world-illustrated-environment",
+        "version": "scenic-world-1",
+        "groundPlaneY": 1.024,
+        "geographyMask": "current terrain shape paths after channel cuts; original mainland and six lake holes",
+        "treeAnchorsReused": 82,
+        "originalTreeCount": 140,
+        "treeReplacements": 122,
+        "relocatedTrees": 26,
+        "removedTrees": 32,
+        "clearedTrees": {
+          "bamboo": 20,
+          "effort": 9,
+          "flowering-slope": 2,
+          "grand-station": 1,
+          "grand-harbor": 0
+        },
+        "addedRoadTrees": 14,
+        "treeVariants": 3,
+        "solidCanopies": 122,
+        "heroGrassClumps": 180,
+        "worldGrassClumps": 1176,
+        "flowers": 2664,
+        "floweringValley": {
+          "landmarkId": "fruition_valley",
+          "anchor": {
+            "x": 71.2,
+            "z": 13.5
+          },
+          "flowers": 1500,
+          "raisedBanks": 0,
+          "continuousSculptedTerrain": true,
+          "sourcePixels": {
+            "minX": 1424,
+            "maxX": 1570,
+            "minY": 490,
+            "maxY": 673
+          },
+          "rootSupport": "rendered sculpted hillside and bank triangles"
+        },
+        "effortFlowerField": {
+          "anchor": {
+            "x": 11.2,
+            "z": 3.6
+          },
+          "flowers": 900,
+          "beds": [
+            {
+              "x": 7.6,
+              "z": 0.8999999999999999,
+              "rx": 2.75,
+              "rz": 1.8,
+              "palette": 0
+            },
+            {
+              "x": 14.799999999999999,
+              "z": 0.8999999999999999,
+              "rx": 2.75,
+              "rz": 1.8,
+              "palette": 2
+            },
+            {
+              "x": 7.6,
+              "z": 6.300000000000001,
+              "rx": 2.75,
+              "rz": 1.8,
+              "palette": 3
+            },
+            {
+              "x": 14.799999999999999,
+              "z": 6.300000000000001,
+              "rx": 2.75,
+              "rz": 1.8,
+              "palette": 1
+            }
+          ],
+          "soilSurfaceOffset": 0.1,
+          "hutReservedRadius": 1.6
+        },
+        "bambooGrove": {
+          "anchor": {
+            "x": 35.2,
+            "z": -4.5
+          },
+          "footprint": {
+            "rx": 9,
+            "rz": 6.5
+          },
+          "culms": 170,
+          "clumps": 18,
+          "near": 0,
+          "far": 170,
+          "LODUpdates": 0,
+          "worldFixedLeaves": true,
+          "segmentedVolume": true,
+          "centralClearingRadius": 2.55,
+          "approachHalfWidth": 0.95,
+          "phone": true
+        },
+        "pebbles": 72,
+        "pavers": 5,
+        "lowMeadowBanks": 6,
+        "biomes": {
+          "mainland": {
+            "kind": "mainland",
+            "grass": 300,
+            "flowers": 70
+          },
+          "harbor": {
+            "kind": "harbor",
+            "grass": 0,
+            "flowers": 0
+          },
+          "north-island-0": {
+            "kind": "island",
+            "grass": 14,
+            "flowers": 12
+          },
+          "north-island-1": {
+            "kind": "island",
+            "grass": 14,
+            "flowers": 12
+          },
+          "north-island-2": {
+            "kind": "island",
+            "grass": 14,
+            "flowers": 12
+          },
+          "north-island-3": {
+            "kind": "island",
+            "grass": 14,
+            "flowers": 12
+          },
+          "north-island-4": {
+            "kind": "island",
+            "grass": 14,
+            "flowers": 12
+          },
+          "north-island-5": {
+            "kind": "island",
+            "grass": 14,
+            "flowers": 12
+          },
+          "north-island-6": {
+            "kind": "island",
+            "grass": 14,
+            "flowers": 12
+          },
+          "north-island-7": {
+            "kind": "island",
+            "grass": 14,
+            "flowers": 12
+          },
+          "north-island-8": {
+            "kind": "island",
+            "grass": 14,
+            "flowers": 12
+          },
+          "peninsula-bank-1": {
+            "kind": "peninsula",
+            "grass": 150,
+            "flowers": 12
+          },
+          "peninsula-bank-2": {
+            "kind": "peninsula",
+            "grass": 150,
+            "flowers": 12
+          },
+          "peninsula-bank-3": {
+            "kind": "peninsula",
+            "grass": 150,
+            "flowers": 12
+          },
+          "peninsula-bank-4": {
+            "kind": "peninsula",
+            "grass": 150,
+            "flowers": 12
+          },
+          "peninsula-bank-5": {
+            "kind": "peninsula",
+            "grass": 150,
+            "flowers": 0
+          }
+        },
+        "triangles": 340786,
+        "drawObjects": 45,
+        "treeLOD": {
+          "near": 0,
+          "far": 122,
+          "updates": 0,
+          "phone": true,
+          "worldFixedLeaves": true
+        },
+        "flowerLOD": {
+          "near": 0,
+          "far": 2664,
+          "updates": 0,
+          "phone": true,
+          "worldFixedPetals": true
+        },
+        "geography": {
+          "landRegions": 16,
+          "northIslands": 9,
+          "lakeHoles": 6,
+          "terrainSurfaces": 27,
+          "shoreSamples": 1239,
+          "source": "read-only existing world shape paths and baked heights"
+        },
+        "shore": {
+          "seaSegments": 514,
+          "freshSegments": 213,
+          "triangles": 2688,
+          "drawObjects": 3,
+          "geographyChanged": false
+        }
+      },
+      "flowers": {
+        "tested": 2664,
+        "effortRegionRoots": 900,
+        "scenicRegionRoots": 1219,
+        "inWater": 0,
+        "onPaths": 0,
+        "unsupported": 0,
+        "maxGap": 0.00200750545582018,
+        "gardenReady": true,
+        "examples": []
+      },
+      "bamboo": {
+        "tested": 170,
+        "inWater": 0,
+        "onEntry": 0,
+        "near": 170,
+        "far": 170
+      },
+      "finite": true,
+      "nearTriangles": 434756,
+      "farTriangles": 340786
+    }
+  ]
+}

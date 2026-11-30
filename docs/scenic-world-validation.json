@@ -1,0 +1,115 @@
+{
+  "task": "Headerless 3D map, shared 2D/3D map menu and richer scenery",
+  "baseSHA": "f825d76b1c60350d197f6ff8df26787768aa842f",
+  "branch": "feat/scenic-world-map-menu",
+  "versions": {
+    "3D": "scenic-world-1",
+    "sharedGame": "scenic-game-1"
+  },
+  "scope": [
+    "Remove only the shown title/header strip from both 3D routes; keep restored distributed controls.",
+    "Lower-left map button offers same-window 2D/3D choices in map/city/shelf and inherits mandatory story/ending locks.",
+    "Larger multi-storey station and twin-tower port with solid curved roofs, supported piers and sea-level boats.",
+    "Continuous flower hillside with winding supported path and four rest clearings, expanded effort flowers and segmented bamboo grove.",
+    "Actual model-face picking and camera fit for enlarged scenery; original 32 IDs/source XZ and book relationships retained."
+  ],
+  "protection": [
+    "Single standing robed dot-eye kitten and UV-less robe fix unchanged.",
+    "Original world, four real southern bridge channels, books/scriptures/illustrations/audio, story and save schema, city art and PWA inputs retained.",
+    "Shared module and 14 reader bridge changes outside named navigation semantics are exact cache-query synchronization."
+  ],
+  "checks": {
+    "scenic-world-source-guard": {
+      "record": "../game3D/review/scenic-world/scenic-world-source-guard.json",
+      "result": "pass"
+    },
+    "scenic-world-independent-cpu": {
+      "record": "../game3D/review/scenic-world/scenic-world-independent-cpu.json",
+      "result": "pass"
+    },
+    "scenic-terrain-check": {
+      "record": "../game3D/review/scenic-world/scenic-terrain-check.json",
+      "result": "pass"
+    },
+    "grand-landmarks-check": {
+      "record": "../game3D/review/scenic-world/grand-landmarks-check.json",
+      "result": "pass"
+    },
+    "scenic-flora-check": {
+      "record": "../game3D/review/scenic-world/scenic-flora-check.json",
+      "result": "pass"
+    },
+    "grand-roof-skins-check": {
+      "record": "../game3D/review/scenic-world/grand-roof-skins-check.json",
+      "result": "pass"
+    },
+    "menu-flow": {
+      "record": "../game3D/review/scenic-world/menu-flow.json",
+      "result": "pass"
+    },
+    "capture": {
+      "record": "../game3D/review/scenic-world/capture.json",
+      "result": "pass"
+    },
+    "WebKitGTK": {
+      "record": "../game3D/review/scenic-world/webkit-validation.json",
+      "result": "pass",
+      "actualViewports": [
+        [
+          1180,
+          862
+        ],
+        [
+          844,
+          412
+        ],
+        [
+          447,
+          806
+        ]
+      ],
+      "note": "GTK window decorations and its 447px minimum constrain actual viewport; filename/requested dimensions do not claim physical iPhone/iPad Safari."
+    }
+  },
+  "menuEvidenceDisclosure": "Menu/story run completed all behavioural cases. A concurrent approved roof-only correction changed grand-architecture.js during that run, so the scoped menu report preserves the original failed all-source hash assertion and proves every other 120 runtime sources unchanged. Final art captures and geometry suites bind the frozen roof source.",
+  "screenshots": {
+    "game3D/review/scenic-world/bamboo.png": "3ce0290977dbee38b42ffd8189b9cc61d6d6c69baef27a895c20888ade7f59db",
+    "game3D/review/scenic-world/city-map-options.png": "b389d42a973307731437e78037b191583629744913b9a3d1c6bf4feee420459c",
+    "game3D/review/scenic-world/effort-field.png": "b8f1b7bf6998f7dafa4b0ca043020b57d391d5412f344da6219372038c19b967",
+    "game3D/review/scenic-world/flower-hills.png": "584f7c6c4039c2f0f7f90ac175abc7784b453b67171ae8023417038cc583ed9d",
+    "game3D/review/scenic-world/harbor.png": "e9ac4ce13f975dc34b486874d11c1a98986ffebab48e5c955050cb3679c38b08",
+    "game3D/review/scenic-world/kitten.png": "7d590d471dc0be1872211fe299bbe517384d94ab9d7425bb744a2c00e6ccd155",
+    "game3D/review/scenic-world/masked-menu-locked.png": "a782e754fbc41f1232eceb25c3f4af1280a2f7416cd8da33123b85bff84df3f3",
+    "game3D/review/scenic-world/menu-1024x768.png": "ee1062e38f4c55ffaf3b07d127615ce535b3a441202ec1ad35bc543b2250bfa9",
+    "game3D/review/scenic-world/menu-1180x820.png": "4a8fa33f256af42ecba3bda9fa1d6dd8d237b36b75cb9c6b4d4ae7231a0c8ce5",
+    "game3D/review/scenic-world/menu-360x640.png": "d5cf340e526292f02833da92f0ff31420bda327cc6c806aa1926eb3fd163540c",
+    "game3D/review/scenic-world/menu-390x844.png": "b41d5d2543aa31a9105db540b12c74a19b97312e95157f5a1d2e7b8a2cfb5dd0",
+    "game3D/review/scenic-world/menu-844x390.png": "ffe8a1635e9c7bc43d1c19433cbe06fe6d43735dddbcf7ea55ed313dfe664b87",
+    "game3D/review/scenic-world/overview.png": "bc6cc1c10f99a5355f22005e8b5be1d7e95c58f7dd601c65b1b56b7a77c12c7b",
+    "game3D/review/scenic-world/phone-hills.png": "10dd18b1258742c5459580212094596e3708eface52fb0b001084705572d8720",
+    "game3D/review/scenic-world/phone-station.png": "8e2908d6be84ca30c34838f47d0e504030abf1dec596ac4ac25247eb3f22ed45",
+    "game3D/review/scenic-world/shelf-map-options.png": "04f3d16a580b1170d3bef2bcf1e33b751878c19e67050cea4876c65bb9590989",
+    "game3D/review/scenic-world/station.png": "90515c5397d2a2727e78d632bb38a246294fbd32dec93f82ab4b9695c0e8fc1a",
+    "game3D/review/scenic-world/webkit-390x844.png": "b8ac8b3260813e997ee5c478337dc74a686d1be5e06480b992eecc516cc6c7aa",
+    "game3D/review/scenic-world/webkit-844x450.png": "8c3f4c7b6c5be618ba91db16dbb6d0a4f261b12d1ea9969c112198dcfd61fba6",
+    "game3D/review/scenic-world/webkit-breathing_grove.png": "1ddbd7ad7bfc3cf2601967f57a6ad7f27f79a95b8480d7299150cbe2f0be9a39",
+    "game3D/review/scenic-world/webkit-effort_garden.png": "7e46749bf72907bad544496ddd841edda57509795faebd78a76344781af48821",
+    "game3D/review/scenic-world/webkit-fruition_valley.png": "70a8ffc83b4dd9bcb8d87d2baeb7c63afa76ef1aa73de7025a39654fd30c7e7d",
+    "game3D/review/scenic-world/webkit-harbor.png": "22d51f09ee35456ae3a863f4a52c7f87e20ca3dbb4f0b3ebee08ba35f0a60d5b",
+    "game3D/review/scenic-world/webkit-kitten-close.png": "6d8453d86791f2634b0eb70c5c4a996c2096c1a290cae5a473bc8777dcca2470",
+    "game3D/review/scenic-world/webkit-kitten-turned.png": "feebccbc5758e3f0b77350e21d3accd9a66b057f6fe6a42e9e5afa306c058e35",
+    "game3D/review/scenic-world/webkit-menu-1180x900.png": "182da9aa34e50957a16d2836586a9e2d35c70c9a92b4499c59741bcaea1617d1",
+    "game3D/review/scenic-world/webkit-menu-390x844.png": "0c85491348fe33b92f22b6951685925902e3000d2b3ff9c0ff1a1019f4f448d1",
+    "game3D/review/scenic-world/webkit-menu-844x450.png": "f9eb8ee6c2eb8fa39daa164966859f758f6ee441d8484ace6d318586e97d2005",
+    "game3D/review/scenic-world/webkit-menu-outside-close.png": "9395bfd34423d838ff72e0c954ec49d2ca294e096c5fb05c1c747ffcdc6cf81d",
+    "game3D/review/scenic-world/webkit-native-station-roof.png": "7effe9ca8683a9c0eb5b8c3a5f464d01f7193a6843e8aadeb9139d688f793dcb",
+    "game3D/review/scenic-world/webkit-overview.png": "96a51775b15e02aaa3e0acd1edf8dcc70d147e1dd7c405ff6b006bbdb3baa357",
+    "game3D/review/scenic-world/webkit-path_station.png": "715a96a0005076ab8e73e1e5cdfb01d312bffd118ec5e484ab5ab9c3fdbbe0c5"
+  },
+  "publication": "Exact merge SHA, GitHub managed legacy main:/ Pages success and normal-TLS live evidence are recorded in the release PR after deployment.",
+  "limitations": [
+    "Chromium ANGLE SwiftShader and phone/iPad viewport emulation are desktop tests.",
+    "Linux WebKitGTK is not physical iPhone/iPad Safari.",
+    "Physical Safari, installed PWA operation and device GPU/FPS remain untested."
+  ]
+}
