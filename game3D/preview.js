@@ -1,0 +1,179 @@
+import * as THREE from 'three';
+import {OrbitControls} from './vendor/OrbitControls.js';
+import {createWorld} from './world.js?v=preview-1';
+import {createRuin} from './ruin.js?v=preview-1';
+import {createKitten} from './kitten.js?v=preview-1';
+import {LANDMARKS,WORLD} from '../play/worldmap-v4/data.js?v=music-settings-1';
+import {initializeGameShell} from '../play/game-shell.js?v=music-settings-1';
+import {journeyFor,MAINLINE_URL} from './journey.js?v=preview-1';
+
+const DESCRIPTIONS={
+  truth_wheel_ruin:{title:'法輪遺跡',kicker:'第一站 · 四聖諦',copy:'小貓在法輪旁等你，一起走近旅程的起點。',height:5.7},
+  aggregates_lake:{title:'苦諦・五陰湖',kicker:'四諦之地 · 五陰',copy:'石頭與草叢圍著清澈的湖水，在岸邊停一停。',height:2.2},
+  recollection_lighthouse:{title:'六念燈塔',kicker:'修學海岸 · 六念',copy:'循著木棧道走向海邊，燈室為旅人留下一點暖光。',height:6.4},
+};
+export async function startPreview({unavailable}){
+  const host=document.querySelector('#p3d-canvas-host'),stage=document.querySelector('#p3d-stage');
+  const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const phone=matchMedia('(max-width:650px)').matches;
+  const renderer=new THREE.WebGLRenderer({antialias:true,alpha:false,powerPreference:'high-performance'});
+  renderer.setPixelRatio(Math.min(devicePixelRatio||1,phone?1.5:1.8));
+  renderer.outputColorSpace=THREE.SRGBColorSpace;
+  renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.13;
+  renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+  renderer.shadowMap.autoUpdate=false;renderer.shadowMap.needsUpdate=true;
+  renderer.domElement.tabIndex=0;renderer.domElement.setAttribute('aria-label','立體山海。拖曳旋轉、雙指或滑鼠滾輪縮放，也可使用旁邊的鏡頭按鈕。');
+  host.append(renderer.domElement);
+  const scene=new THREE.Scene();scene.background=new THREE.Color('#b8ded9');
+  scene.fog=new THREE.Fog('#b8ded9',240,780);
+  const camera=new THREE.PerspectiveCamera(40,1,.12,1500);
+  const controls=new OrbitControls(camera,renderer.domElement);
+  controls.enableDamping=true;controls.dampingFactor=.075;controls.rotateSpeed=.52;controls.zoomSpeed=.72;controls.panSpeed=.62;
+  controls.minDistance=7;controls.maxDistance=650;controls.minPolarAngle=.18;controls.maxPolarAngle=1.43;
+  controls.touches.ONE=THREE.TOUCH.ROTATE;controls.touches.TWO=THREE.TOUCH.DOLLY_PAN;
+  controls.mouseButtons.LEFT=THREE.MOUSE.ROTATE;controls.mouseButtons.MIDDLE=THREE.MOUSE.DOLLY;controls.mouseButtons.RIGHT=THREE.MOUSE.PAN;
+  scene.add(new THREE.HemisphereLight('#e3f4ff','#c6b685',2.1));
+  const sun=new THREE.DirectionalLight('#fff0d0',3.05);sun.castShadow=true;
+  sun.shadow.mapSize.set(phone?1024:2048,phone?1024:2048);sun.shadow.normalBias=.045;sun.shadow.bias=-.00018;sun.shadow.radius=4;
+  sun.shadow.camera.near=1;sun.shadow.camera.far=320;scene.add(sun,sun.target);
+  const fill=new THREE.DirectionalLight('#c8e6e8',1.0);fill.position.set(-30,30,-35);scene.add(fill);
+  const world=createWorld(THREE);scene.add(world.group);
+  const source=new Map(LANDMARKS.map(mark=>[mark.id,mark]));
+  const anchor=id=>{const s=source.get(id),h=world.anchors[id].y;return new THREE.Vector3((s.x-WORLD.width/2)/10,h,(s.y-WORLD.height/2)/10);};
+  const ruinAnchor=anchor('truth_wheel_ruin');
+  const ruin=createRuin(THREE);ruin.position.copy(ruinAnchor);scene.add(ruin);
+  const kitten=createKitten(THREE);kitten.position.copy(ruinAnchor).add(new THREE.Vector3(2.4,0,1.2));
+  kitten.rotation.y=-.11;scene.add(kitten);
+  for(const object of [ruin,kitten])object.traverse(node=>{if(node.isMesh){node.castShadow=true;node.receiveShadow=true;}});
+  // Invisible broad hit volumes make touch selection forgiving without replacing models.
+  const hitGeometry=new THREE.SphereGeometry(1,12,8),hitMaterial=new THREE.MeshBasicMaterial({transparent:true,opacity:0,depthWrite:false,colorWrite:false});
+  const hitTargets=Object.keys(DESCRIPTIONS).map(id=>{const hit=new THREE.Mesh(hitGeometry,hitMaterial);hit.position.copy(anchor(id));hit.position.y+=id==='aggregates_lake'?.3:2.2;hit.scale.setScalar(id==='aggregates_lake'?6:3.4);hit.userData.landmarkId=id;scene.add(hit);return hit;});
+  let selected='truth_wheel_ruin',view='overview',tween=null,frame=0,lastVisible=true,disposed=false;
+  const projected=new THREE.Vector3(),raycaster=new THREE.Raycaster(),pointer=new THREE.Vector2(),clock=new THREE.Clock();
+  const labelHost=document.querySelector('#p3d-labels'),labels=new Map();
+  for(const [id,description]of Object.entries(DESCRIPTIONS)){
+    const button=document.createElement('button');button.type='button';button.className='p3d-label';button.dataset.landmark=id;
+    button.textContent=description.title;let press=null;
+    button.addEventListener('pointerdown',event=>{press={x:event.clientX,y:event.clientY,moved:false};});
+    button.addEventListener('pointermove',event=>{if(press&&Math.hypot(event.clientX-press.x,event.clientY-press.y)>8)press.moved=true;});
+    button.addEventListener('click',event=>{if(event.detail!==0&&press?.moved){event.preventDefault();press=null;return;}press=null;selectLandmark(id);});
+    labelHost.append(button);labels.set(id,button);
+  }
+  const shell=initializeGameShell({active:'map',onMap:()=>showOverview()});
+  document.querySelector('[data-game-nav="map"]').href=new URL('./',import.meta.url).href;
+  const primary=document.createElement('div');primary.className='p3d-journey';
+  const continueButton=document.createElement('button');continueButton.type='button';continueButton.textContent='接續原有主線';
+  continueButton.addEventListener('click',()=>location.assign(MAINLINE_URL));primary.append(continueButton);shell.mountMapControls({primary});
+  function updateCard(){
+    const description=DESCRIPTIONS[selected],entry=journeyFor(source.get(selected).bookId);
+    document.querySelector('.p3d-kicker').textContent=description.kicker;
+    document.querySelector('#p3d-place-title').textContent=description.title;
+    document.querySelector('#p3d-place-copy').textContent=description.copy;
+    document.querySelector('#p3d-access').textContent=entry.status;
+    const link=document.querySelector('#p3d-enter');link.textContent=entry.label;link.href=entry.href;
+    link.dataset.book=source.get(selected).bookId;link.dataset.access=entry.access.status;
+    for(const [id,button]of labels)button.setAttribute('aria-pressed',String(id===selected));
+    for(const button of document.querySelectorAll('[data-place]'))button.setAttribute('aria-pressed',String(button.dataset.place===selected));
+    document.body.dataset.selectedLandmark=selected;
+  }
+  function shadowFocus(center,wide=false){
+    const extent=wide?112:22;
+    sun.target.position.copy(center);sun.position.copy(center).add(new THREE.Vector3(-58,95,62));
+    Object.assign(sun.shadow.camera,{left:-extent,right:extent,top:extent,bottom:-extent});sun.shadow.camera.updateProjectionMatrix();
+    sun.shadow.needsUpdate=true;renderer.shadowMap.needsUpdate=true;
+  }
+  function setViewName(name){view=name;document.body.dataset.cameraView=name;for(const button of document.querySelectorAll('[data-view]'))button.setAttribute('aria-pressed',String(button.dataset.view===name));}
+  function cancelTween(){if(!tween)return;tween=null;controls.enabled=true;controls.enableDamping=true;}
+  function moveTo(position,target,name,{instant=false}={}){
+    cancelTween();setViewName(name);controls.enableDamping=false;controls.update();
+    if(instant||reduced){camera.position.copy(position);controls.target.copy(target);camera.lookAt(target);controls.update();controls.enableDamping=true;return;}
+    tween={from:camera.position.clone(),to:position.clone(),fromTarget:controls.target.clone(),toTarget:target.clone(),start:performance.now(),duration:1050};controls.enabled=false;
+  }
+  function overviewPosition(){
+    const aspect=camera.aspect,tan=Math.tan(THREE.MathUtils.degToRad(camera.fov/2)),dir=new THREE.Vector3(0,.9,1).normalize();
+    const up=new THREE.Vector3(0,dir.z,-dir.y),center=new THREE.Vector3(0,0,0);let distance=0;
+    for(const x of [-85,85])for(const y of [0,7])for(const z of [-44,46]){
+      const v=new THREE.Vector3(x,y,z);distance=Math.max(distance,v.dot(dir)+Math.max(Math.abs(x)/(tan*aspect),Math.abs(v.dot(up))/tan));
+    }
+    return {position:center.clone().addScaledVector(dir,distance*1.17),target:center};
+  }
+  function showOverview(instant=false){const fit=overviewPosition();shadowFocus(fit.target,true);moveTo(fit.position,fit.target,'overview',{instant});}
+  function ruinView(close=false,instant=false){
+    selected='truth_wheel_ruin';updateCard();const target=ruinAnchor.clone().add(new THREE.Vector3(1.0,2.25,.45));
+    const offset=close?new THREE.Vector3(9.2,5.1,10.3):new THREE.Vector3(10.8,12.5,20.8);
+    if(camera.aspect<.8)offset.multiplyScalar(close?1.14:1.1);
+    shadowFocus(ruinAnchor);moveTo(target.clone().add(offset),target,close?'close':'explore',{instant});
+  }
+  function selectLandmark(id){
+    if(!DESCRIPTIONS[id])return;
+    if(id==='truth_wheel_ruin'){ruinView(false);return;}
+    selected=id;updateCard();const target=anchor(id).add(new THREE.Vector3(0,id==='aggregates_lake'?.5:2,0));
+    const offset=id==='aggregates_lake'?new THREE.Vector3(12,17,20):new THREE.Vector3(11,10,18);
+    if(camera.aspect<.8)offset.multiplyScalar(1.15);
+    shadowFocus(target);moveTo(target.clone().add(offset),target,'landmark');
+  }
+  function zoom(factor){cancelTween();const offset=camera.position.clone().sub(controls.target),distance=THREE.MathUtils.clamp(offset.length()*factor,controls.minDistance,controls.maxDistance);camera.position.copy(controls.target).add(offset.setLength(distance));setViewName('custom');controls.update();}
+  for(const button of document.querySelectorAll('[data-view]'))button.addEventListener('click',()=>button.dataset.view==='overview'?showOverview():ruinView(button.dataset.view==='close'));
+  for(const button of document.querySelectorAll('[data-place]'))button.addEventListener('click',()=>selectLandmark(button.dataset.place));
+  for(const button of document.querySelectorAll('[data-zoom]'))button.addEventListener('click',()=>zoom(button.dataset.zoom==='in'?.82:1.22));
+  for(const button of document.querySelectorAll('[data-turn]'))button.addEventListener('click',()=>{cancelTween();const offset=camera.position.clone().sub(controls.target).applyAxisAngle(new THREE.Vector3(0,1,0),button.dataset.turn==='left'?-.24:.24);camera.position.copy(controls.target).add(offset);setViewName('custom');controls.update();});
+  document.querySelector('[data-north]').addEventListener('click',()=>showOverview());
+  controls.addEventListener('start',()=>{cancelTween();setViewName('custom');});
+  // Pointer travel and multi-touch are tracked separately from OrbitControls.
+  // An orbit/pinch ending over a landmark never becomes an accidental selection.
+  const down=new Map();let multi=false,suppressUntil=0;
+  renderer.domElement.addEventListener('pointerdown',event=>{cancelTween();down.set(event.pointerId,{x:event.clientX,y:event.clientY,moved:false});if(down.size>1)multi=true;},{capture:true});
+  renderer.domElement.addEventListener('pointermove',event=>{const first=down.get(event.pointerId);if(first&&Math.hypot(event.clientX-first.x,event.clientY-first.y)>8)first.moved=true;},{capture:true});
+  renderer.domElement.addEventListener('pointerup',event=>{
+    const first=down.get(event.pointerId);down.delete(event.pointerId);
+    const skip=!first||first.moved||multi||performance.now()<suppressUntil;
+    if(first?.moved||multi)suppressUntil=performance.now()+300;
+    if(down.size===0)multi=false;if(skip)return;
+    const r=renderer.domElement.getBoundingClientRect();pointer.set((event.clientX-r.left)/r.width*2-1,-(event.clientY-r.top)/r.height*2+1);
+    raycaster.setFromCamera(pointer,camera);const hit=raycaster.intersectObjects(hitTargets,false)[0];if(hit)selectLandmark(hit.object.userData.landmarkId);
+  },{capture:true});
+  renderer.domElement.addEventListener('pointercancel',event=>{down.delete(event.pointerId);multi=false;suppressUntil=performance.now()+300;});
+  renderer.domElement.addEventListener('keydown',event=>{if(event.key==='+'||event.key==='='){event.preventDefault();zoom(.85);}if(event.key==='-'){event.preventDefault();zoom(1.15);}if(event.key==='Home'){event.preventDefault();showOverview();}});
+  function resize(){
+    const r=host.getBoundingClientRect();if(r.width<1||r.height<1)return;
+    renderer.setSize(r.width,r.height,false);camera.aspect=r.width/r.height;camera.updateProjectionMatrix();
+    if(view==='overview')showOverview(true);
+  }
+  new ResizeObserver(resize).observe(host);
+  window.visualViewport?.addEventListener('resize',resize);window.addEventListener('pageshow',updateCard);
+  window.addEventListener('sutrazen:journey-state',updateCard);
+  renderer.domElement.addEventListener('webglcontextlost',event=>{event.preventDefault();disposed=true;cancelAnimationFrame(frame);unavailable();});
+  function placeLabels(){
+    const r=host.getBoundingClientRect(),mobile=r.width<650;
+    const obstacles=[...stage.querySelectorAll('.p3d-views,.p3d-places,.p3d-north,.p3d-camera-tools,.p3d-card')].map(n=>n.getBoundingClientRect());
+    for(const [id,button]of labels){
+      projected.copy(anchor(id));projected.y+=DESCRIPTIONS[id].height;projected.project(camera);
+      const x=(projected.x*.5+.5)*r.width,y=(-projected.y*.5+.5)*r.height;
+      button.hidden=projected.z>1||projected.z< -1||x<45||x>r.width-45||y<(mobile?122:65)||y>r.height-(mobile?128:35);
+      if(!button.hidden){button.style.left=x+'px';button.style.top=y+'px';const box=button.getBoundingClientRect();button.hidden=obstacles.some(o=>box.left<o.right+3&&box.right>o.left-3&&box.top<o.bottom+3&&box.bottom>o.top-3);}
+    }
+    document.querySelector('.p3d-north span').style.transform='rotate('+(-controls.getAzimuthalAngle()*180/Math.PI)+'deg)';
+  }
+  function render(now){
+    if(disposed)return;frame=requestAnimationFrame(render);
+    if(document.hidden){lastVisible=false;return;}if(!lastVisible){clock.getDelta();lastVisible=true;}
+    if(tween){
+      const at=Math.min(1,(now-tween.start)/tween.duration),ease=at<.5?4*at*at*at:1-Math.pow(-2*at+2,3)/2;
+      camera.position.lerpVectors(tween.from,tween.to,ease);controls.target.lerpVectors(tween.fromTarget,tween.toTarget,ease);camera.lookAt(controls.target);
+      if(at===1){tween=null;controls.enabled=true;controls.enableDamping=true;controls.update();}
+    }else controls.update();
+    controls.target.x=THREE.MathUtils.clamp(controls.target.x,-88,88);controls.target.z=THREE.MathUtils.clamp(controls.target.z,-48,48);controls.target.y=THREE.MathUtils.clamp(controls.target.y,0,12);
+    // Keep low-angle exploration above the land even when the target is sea-level.
+    if(camera.position.y<1.7){camera.position.y=1.7;camera.lookAt(controls.target);}
+    world.tick?.(clock.getElapsedTime());placeLabels();renderer.render(scene,camera);
+  }
+  updateCard();resize();showOverview(true);render(performance.now());
+  document.querySelector('#p3d-loading').hidden=true;document.body.dataset.previewState='ready';
+  window.SutraZen3D=Object.freeze({
+    showOverview,showExploration:()=>ruinView(false),showClose:()=>ruinView(true),selectLandmark,
+    getState:()=>({selected,view,animating:Boolean(tween),camera:camera.position.toArray(),target:controls.target.toArray(),distance:camera.position.distanceTo(controls.target),
+      sourceWorld:WORLD,anchors:Object.fromEntries(Object.keys(DESCRIPTIONS).map(id=>[id,{original:{x:source.get(id).x,y:source.get(id).y},position:anchor(id).toArray()}])),
+      wheelThickness:.59,kitten:kitten.userData,render:{calls:renderer.info.render.calls,triangles:renderer.info.render.triangles,geometries:renderer.info.memory.geometries,pixelRatio:renderer.getPixelRatio()},
+      version:'preview-1',threeRevision:THREE.REVISION,mainlineURL:MAINLINE_URL}),
+  });
+}

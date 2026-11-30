@@ -1,0 +1,248 @@
+{
+  "type": "Actual Chromium rendered screenshots; ANGLE SwiftShader software WebGL; phone viewport emulation, not physical iPhone/Safari",
+  "records": [
+    {
+      "file": "overview.png",
+      "CSSViewport": [
+        1180,
+        820
+      ],
+      "deviceScaleFactor": 1.5,
+      "state": {
+        "selected": "truth_wheel_ruin",
+        "view": "overview",
+        "animating": false,
+        "camera": [
+          0,
+          133.12722525000376,
+          147.91913916667082
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "distance": 199.00484877151655,
+        "sourceWorld": {
+          "width": 1600,
+          "height": 900
+        },
+        "anchors": {
+          "truth_wheel_ruin": {
+            "original": {
+              "x": 1312,
+              "y": 630
+            },
+            "position": [
+              51.2,
+              1.08,
+              18
+            ]
+          },
+          "aggregates_lake": {
+            "original": {
+              "x": 1312,
+              "y": 414
+            },
+            "position": [
+              51.2,
+              0.6,
+              -3.6
+            ]
+          },
+          "recollection_lighthouse": {
+            "original": {
+              "x": 432,
+              "y": 405
+            },
+            "position": [
+              -36.8,
+              1.08,
+              -4.5
+            ]
+          }
+        },
+        "wheelThickness": 0.59,
+        "kitten": {
+          "kind": "sculpted-kitten",
+          "facing": "+z",
+          "nominalHeight": 2.76,
+          "reference": "play/story/assets/kitten-traveler-portrait-concept.png",
+          "triangles": 37712
+        },
+        "render": {
+          "calls": 308,
+          "triangles": 182794,
+          "geometries": 243,
+          "pixelRatio": 1.5
+        },
+        "version": "preview-1",
+        "threeRevision": "180",
+        "mainlineURL": "/game/?v=music-settings-1&story=required&focus=current#map"
+      },
+      "sha256": "ce0dd7f48384358cde20e89f66b822c64341949dae086f95fe573f6a193babcc"
+    },
+    {
+      "file": "ruin-side.png",
+      "CSSViewport": [
+        1180,
+        820
+      ],
+      "deviceScaleFactor": 1.5,
+      "state": {
+        "selected": "truth_wheel_ruin",
+        "view": "close",
+        "animating": false,
+        "camera": [
+          61.400000000000006,
+          8.430000000000007,
+          28.75
+        ],
+        "target": [
+          52.2,
+          3.33,
+          18.45
+        ],
+        "distance": 14.722092242612804,
+        "sourceWorld": {
+          "width": 1600,
+          "height": 900
+        },
+        "anchors": {
+          "truth_wheel_ruin": {
+            "original": {
+              "x": 1312,
+              "y": 630
+            },
+            "position": [
+              51.2,
+              1.08,
+              18
+            ]
+          },
+          "aggregates_lake": {
+            "original": {
+              "x": 1312,
+              "y": 414
+            },
+            "position": [
+              51.2,
+              0.6,
+              -3.6
+            ]
+          },
+          "recollection_lighthouse": {
+            "original": {
+              "x": 432,
+              "y": 405
+            },
+            "position": [
+              -36.8,
+              1.08,
+              -4.5
+            ]
+          }
+        },
+        "wheelThickness": 0.59,
+        "kitten": {
+          "kind": "sculpted-kitten",
+          "facing": "+z",
+          "nominalHeight": 2.76,
+          "reference": "play/story/assets/kitten-traveler-portrait-concept.png",
+          "triangles": 37712
+        },
+        "render": {
+          "calls": 302,
+          "triangles": 180260,
+          "geometries": 243,
+          "pixelRatio": 1.5
+        },
+        "version": "preview-1",
+        "threeRevision": "180",
+        "mainlineURL": "/game/?v=music-settings-1&story=required&focus=current#map"
+      },
+      "sha256": "a19fdb4447e8f22c25f4f4707e2698f10b577c44b4306c8d439529bbe05ba62c"
+    },
+    {
+      "file": "iphone-portrait.png",
+      "CSSViewport": [
+        390,
+        844
+      ],
+      "deviceScaleFactor": 2,
+      "state": {
+        "selected": "truth_wheel_ruin",
+        "view": "close",
+        "animating": false,
+        "camera": [
+          62.688,
+          9.144000000000004,
+          30.192000000000007
+        ],
+        "target": [
+          52.2,
+          3.33,
+          18.45
+        ],
+        "distance": 16.7831851565786,
+        "sourceWorld": {
+          "width": 1600,
+          "height": 900
+        },
+        "anchors": {
+          "truth_wheel_ruin": {
+            "original": {
+              "x": 1312,
+              "y": 630
+            },
+            "position": [
+              51.2,
+              1.08,
+              18
+            ]
+          },
+          "aggregates_lake": {
+            "original": {
+              "x": 1312,
+              "y": 414
+            },
+            "position": [
+              51.2,
+              0.6,
+              -3.6
+            ]
+          },
+          "recollection_lighthouse": {
+            "original": {
+              "x": 432,
+              "y": 405
+            },
+            "position": [
+              -36.8,
+              1.08,
+              -4.5
+            ]
+          }
+        },
+        "wheelThickness": 0.59,
+        "kitten": {
+          "kind": "sculpted-kitten",
+          "facing": "+z",
+          "nominalHeight": 2.76,
+          "reference": "play/story/assets/kitten-traveler-portrait-concept.png",
+          "triangles": 37712
+        },
+        "render": {
+          "calls": 200,
+          "triangles": 165724,
+          "geometries": 243,
+          "pixelRatio": 1.5
+        },
+        "version": "preview-1",
+        "threeRevision": "180",
+        "mainlineURL": "/game/?v=music-settings-1&story=required&focus=current#map"
+      },
+      "sha256": "243faa2ad68bdef4cbb8a4a6afcf4509a122124f670e8e79013cc26b4066440b"
+    }
+  ]
+}

@@ -1,3 +1,15 @@
+# 獨立game3D模型與地圖預覽（2026-11-30）
+
+基準為PR124 main `f6eeecfbe2af75762725bd2ec9ca7db48d68a026`，工作分支feat/game3d-preview。作者明確要求保留/game/，只在/game3D/試作，末段優先交付小橘貓＋法輪場景的探索／近景。此輪僅新增game3D/與文件；不修改任一現有2D HTML、JS、CSS、書稿、圖、音檔、manifest或存檔schema。Three0.180.0固定本地vendor（MIT／來源SHA保留），無CDN runtime。自訂連續曲面小貓、橘白虎斑與黃袍／收細彎尾，立體bevel鏤空八輻砂岩輪（厚約.59），木塔／閉合淡水湖、厚岸／北雙排9島／南公路半島皆為geometry，非母圖平板。主陸及其餘區域仍是第一輪輪廓，非完成整套3D遊戲。
+
+原母圖play/worldmap-v4/assets/worldmap-master-concept.png尺寸1672×941，但坐標權威為WORLD1600×900；x=(u−800)/10、z=(v−450)/10、北為−z。三地標truth_wheel_ruin(1312,630)、aggregates_lake(1312,414)、recollection_lighthouse(432,405)原ID／bookId保持。單指旋轉／雙指縮放、button替代操作、北上全景、探索距離／側面近景、drag threshold8px及多指取消pick。標籤真正project到模型，碰UI則隱藏；全景資訊卡縮小、短橫式保留工具軌、控制至少44px並留safe-area。WebGL模組或context失敗顯示2D入口。
+
+共用initializeGameShell但未改其來源，底部城池／書架／設定和地圖80BPM沿用；音樂仍只在設定有開關。鏡頭／選取只讀store/getGameBookAccess，不更新已讀、pending、seen或2D camera key。明確CTA導/game/?v=music-settings-1&story=required&focus=current#map，由原流程恢復必要對話；已完成章節用原合法review URL。新preview不import整個worldmap.js至新DOM，不繞過逐段／結局閘門。第一版城池／書架／讀本跨頁返回仍為原2D，未在2D新增3D選擇器。
+
+操作方式／模型來源／限制與精簡證據見[game3D README](../game3D/README.md)及[驗證記錄](game3D-validation.json)。三張PNG為實際瀏覽器執行截圖，無概念圖冒充。桌面Chromium採ANGLE SwiftShader軟體WebGL，WebKitGTK亦實際render；不能當作Safari實機或iPad效能測試。作者指定參考站minwt.com/island連線遭proxy403，未讀取或複製其程式／素材；依作者文字鏡頭要求和現有SutraZen母圖建模。新URL依既有Pages方式additive發布，確切SHA與正式HTTPS證據記於PR；原2D以全追蹤檔差異及正式站hash保護。
+
+---
+
 # 音樂開關只留設定（2026-11-30）
 
 接續PR123 main `c3557c8aa09b312b6a1223c87c00cd323bac441f`。作者指定音樂預設播放、僅設定內可關閉／開啟。保留既有default enabled=true及使用者已儲存false偏好；移除music.js所有reader／overlay／dialogue開關掛載、公開attachToggle及相應CSS額外占位，只由settingsHost建立按鈕。設定文字「關閉音樂／開啟音樂」與aria-pressed依enabled偏好，不把Safari blocked或載入失敗誤當停用；click/API toggle單純切換!enabled，確保首次關閉確實停用。普通trusted pointer/key啟播、65/80場景判定、loop、位置保存、BFCache重新load seek、prepareNavigation及音檔維持。

@@ -1,0 +1,1299 @@
+{
+  "result": "pass",
+  "date": "2026-11-30",
+  "baseline": "f6eeecfbe2af75762725bd2ec9ca7db48d68a026",
+  "scope": "Additive /game3D/ preview, independent feat/game3d-preview branch; original /game/ and all existing2D runtime/assets byte-exact.",
+  "static": {
+    "result": "pass",
+    "baseline": "f6eeecfbe2af75762725bd2ec9ca7db48d68a026",
+    "existingFilesByteExactExceptDocumentation": 2361,
+    "allowedExistingEdits": [
+      "docs/HANDOFF.md",
+      "docs/PROJECT.md"
+    ],
+    "gameEntrySHA256": "3ac8b3683e249857430ba86f0c012a9e7deecb1fc46fc53426f18f7401abdb22",
+    "vendor": "Three.js0.180.0 official MIT files match recorded SHA",
+    "originalGameEntryBuilder": "pass",
+    "newJavaScriptSyntax": "pass"
+  },
+  "models": {
+    "worldTriangles": 99675,
+    "ruinTriangles": 44890,
+    "kittenTriangles": 37712,
+    "wheelRimThickness": 0.59,
+    "geometry": "Continuous sculpted kitten/robe/tapered tail, extruded hollow eight-spoke wheel, real timber tower, thick shore slabs, terrain holes and separate enclosed freshwater meshes. Not a flat map/image billboard.",
+    "coordinates": "x=(u-800)/10,z=(v-450)/10,north=-z; same1600x900 IDs/anchors"
+  },
+  "flow": {
+    "result": "pass",
+    "engine": "Linux Chromium with ANGLE SwiftShader software WebGL; normal native controls",
+    "cases": [
+      {
+        "flow": "selection-presets-zoom-drag-map-reset",
+        "originalIDsCoordinates": true,
+        "lockedEntriesCannotDirectRead": true,
+        "collectionStoryPending2DCameraBytesUnchanged": true,
+        "dragDidNotSelect": true,
+        "bottomMapRemains3D": true,
+        "render": {
+          "calls": 308,
+          "triangles": 182794,
+          "geometries": 243,
+          "pixelRatio": 1
+        }
+      },
+      {
+        "flow": "explicit-ruin-CTA-original-mainline-refresh",
+        "href": "/game/?v=music-settings-1&story=required&focus=current#map",
+        "first": "four-truths.enter.01",
+        "second": "four-truths.doubt-at-gate.01",
+        "refreshResumesSameSegment": true,
+        "middleCannotDismiss": true,
+        "nextStep": "four-truths.doubt-at-gate.02",
+        "collectionBytesUnchanged": true,
+        "allFourOriginalEntrySegmentsBeforeReader": true,
+        "enteredOriginalReaderMode": "mainline",
+        "noCompletionAwarded": true
+      },
+      {
+        "flow": "completed-first-book-qualified-original-review",
+        "href": "http://127.0.0.1:3040/four-truths/book/?collection=1&collectionReview=1&collectionReturn=game&collectionStory=music-settings-1&collectionPage=0",
+        "mode": "review",
+        "completionSetUnchanged": true
+      },
+      {
+        "flow": "bottom-city-shelf-original-functions",
+        "city": "http://127.0.0.1:3040/play/city/?v=music-settings-1#city",
+        "shelf": "http://127.0.0.1:3040/play/visual-v2/shelf.html?v=music-settings-1#shelf",
+        "returnMapIs2D": true,
+        "note": "Existing city/shelf keep original 2D return routes; no persistent 3D preference added."
+      }
+    ],
+    "javascriptErrors": [],
+    "httpErrors": [],
+    "nativeTurnChecks": [
+      {
+        "viewport": [
+          1164,
+          634
+        ],
+        "selector": "[data-turn=\"left\"]",
+        "width": 44,
+        "height": 44,
+        "centerReceivesPointer": true
+      },
+      {
+        "viewport": [
+          1164,
+          634
+        ],
+        "selector": "[data-turn=\"right\"]",
+        "width": 44,
+        "height": 44,
+        "centerReceivesPointer": true
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "selector": "[data-turn=\"left\"]",
+        "width": 44,
+        "height": 44,
+        "centerReceivesPointer": true
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "selector": "[data-turn=\"right\"]",
+        "width": 44,
+        "height": 44,
+        "centerReceivesPointer": true
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "selector": "[data-turn=\"left\"]",
+        "width": 44,
+        "height": 44,
+        "centerReceivesPointer": true
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "selector": "[data-turn=\"right\"]",
+        "width": 44,
+        "height": 44,
+        "centerReceivesPointer": true
+      }
+    ]
+  },
+  "controls": {
+    "engine": "Linux Chromium with ANGLE SwiftShader software WebGL; no physical iPad/iPhone test",
+    "cases": [
+      {
+        "case": "desktop-native-controls",
+        "initialNorthUp": true,
+        "dragRotatesWithoutSelection": true,
+        "movedLabelPressDoesNotSelect": true,
+        "wheelZoomsBothDirections": true,
+        "allThreeSelectionsFocus": true,
+        "canvasRayPickLake": true,
+        "returnOverviewNorthUp": true,
+        "closePresetCamera": [
+          61.400000000000006,
+          8.43,
+          28.75
+        ],
+        "closeDistance": 14.722092242612803,
+        "webgl": {
+          "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+          "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+          "antialias": true,
+          "samples": 4
+        }
+      },
+      {
+        "case": "fresh-phone-native-touch",
+        "singleFingerRotates": true,
+        "twoFingerSpreadZooms": true,
+        "distanceBeforePinch": 16.783185156578593,
+        "distanceAfterPinch": 9.360584601628604,
+        "touchReleaseDoesNotSelect": true,
+        "lakeTapThenReturnOverview": true
+      },
+      {
+        "case": "blocked-three-fallback",
+        "fallbackVisible": true,
+        "retryVisible": true,
+        "nativeFallbackLinkLoadsOriginalGame": true,
+        "intentionalFailedRequests": [
+          {
+            "url": "http://127.0.0.1:3040/game3D/vendor/three.module.min.js",
+            "failure": "net::ERR_FAILED"
+          }
+        ]
+      }
+    ],
+    "focusedLayoutUpdate": {
+      "result": "pass",
+      "checks": [
+        {
+          "viewport": [
+            1164,
+            634
+          ],
+          "overview": {
+            "viewport": [
+              1164,
+              634
+            ],
+            "scrollWidth": 1164,
+            "cameraToolsCardOverlap": false,
+            "controls": [
+              {
+                "text": "回到2D遊戲",
+                "label": null,
+                "needs44": false,
+                "height": 44,
+                "width": 110.65625,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "回到全景",
+                "label": null,
+                "needs44": true,
+                "height": 44,
+                "width": 88.015625,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "探索視角",
+                "label": null,
+                "needs44": true,
+                "height": 44,
+                "width": 88.015625,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "側面近景",
+                "label": null,
+                "needs44": true,
+                "height": 44,
+                "width": 88.015625,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "法輪遺跡",
+                "label": null,
+                "needs44": true,
+                "height": 43,
+                "width": 117.015625,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "◉五陰湖",
+                "label": null,
+                "needs44": true,
+                "height": 48,
+                "width": 117.015625,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "♧六念燈塔",
+                "label": null,
+                "needs44": true,
+                "height": 48,
+                "width": 117.015625,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "＋",
+                "label": "拉近鏡頭",
+                "needs44": true,
+                "height": 44,
+                "width": 44,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "−",
+                "label": "拉遠鏡頭",
+                "needs44": true,
+                "height": 44,
+                "width": 44,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "↶",
+                "label": "向左轉動鏡頭",
+                "needs44": true,
+                "height": 44,
+                "width": 44,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "↷",
+                "label": "向右轉動鏡頭",
+                "needs44": true,
+                "height": 44,
+                "width": 44,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "↑北",
+                "label": "北方朝上，回到全景",
+                "needs44": false,
+                "height": 54,
+                "width": 48,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "接續原有主線",
+                "label": null,
+                "needs44": false,
+                "height": 48,
+                "width": 190.03125,
+                "inBounds": true,
+                "centerHit": true
+              }
+            ],
+            "labels": [
+              {
+                "id": "truth_wheel_ruin",
+                "centerHit": true
+              },
+              {
+                "id": "aggregates_lake",
+                "centerHit": true
+              },
+              {
+                "id": "recollection_lighthouse",
+                "centerHit": true
+              }
+            ]
+          },
+          "close": {
+            "viewport": [
+              1164,
+              634
+            ],
+            "scrollWidth": 1164,
+            "cameraToolsCardOverlap": false,
+            "controls": [
+              {
+                "text": "回到2D遊戲",
+                "label": null,
+                "needs44": false,
+                "height": 44,
+                "width": 110.65625,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "回到全景",
+                "label": null,
+                "needs44": true,
+                "height": 44,
+                "width": 88.015625,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "探索視角",
+                "label": null,
+                "needs44": true,
+                "height": 44,
+                "width": 88.015625,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "側面近景",
+                "label": null,
+                "needs44": true,
+                "height": 44,
+                "width": 88.015625,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "法輪遺跡",
+                "label": null,
+                "needs44": true,
+                "height": 43,
+                "width": 117.015625,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "◉五陰湖",
+                "label": null,
+                "needs44": true,
+                "height": 48,
+                "width": 117.015625,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "♧六念燈塔",
+                "label": null,
+                "needs44": true,
+                "height": 48,
+                "width": 117.015625,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "＋",
+                "label": "拉近鏡頭",
+                "needs44": true,
+                "height": 44,
+                "width": 44,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "−",
+                "label": "拉遠鏡頭",
+                "needs44": true,
+                "height": 44,
+                "width": 44,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "↶",
+                "label": "向左轉動鏡頭",
+                "needs44": true,
+                "height": 44,
+                "width": 44,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "↷",
+                "label": "向右轉動鏡頭",
+                "needs44": true,
+                "height": 44,
+                "width": 44,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "↑北",
+                "label": "北方朝上，回到全景",
+                "needs44": false,
+                "height": 54,
+                "width": 48,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "接續原有主線",
+                "label": null,
+                "needs44": false,
+                "height": 48,
+                "width": 260,
+                "inBounds": true,
+                "centerHit": true
+              }
+            ],
+            "labels": [
+              {
+                "id": "truth_wheel_ruin",
+                "centerHit": true
+              },
+              {
+                "id": "aggregates_lake",
+                "centerHit": true
+              }
+            ]
+          },
+          "visibleDOMLabelNativeClick": "truth_wheel_ruin",
+          "nativeTurnBothDirections": true
+        },
+        {
+          "viewport": [
+            844,
+            390
+          ],
+          "overview": {
+            "viewport": [
+              844,
+              390
+            ],
+            "scrollWidth": 844,
+            "cameraToolsCardOverlap": false,
+            "controls": [
+              {
+                "text": "回到2D遊戲",
+                "label": null,
+                "needs44": false,
+                "height": 44,
+                "width": 110.65625,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "回到全景",
+                "label": null,
+                "needs44": true,
+                "height": 44,
+                "width": 68.015625,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "探索視角",
+                "label": null,
+                "needs44": true,
+                "height": 44,
+                "width": 68.015625,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "側面近景",
+                "label": null,
+                "needs44": true,
+                "height": 44,
+                "width": 68.015625,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "法輪遺跡",
+                "label": null,
+                "needs44": true,
+                "height": 44,
+                "width": 105.015625,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "◉五陰湖",
+                "label": null,
+                "needs44": true,
+                "height": 48,
+                "width": 105.015625,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "♧六念燈塔",
+                "label": null,
+                "needs44": true,
+                "height": 48,
+                "width": 105.015625,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "＋",
+                "label": "拉近鏡頭",
+                "needs44": true,
+                "height": 44,
+                "width": 44,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "−",
+                "label": "拉遠鏡頭",
+                "needs44": true,
+                "height": 44,
+                "width": 44,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "↶",
+                "label": "向左轉動鏡頭",
+                "needs44": true,
+                "height": 44,
+                "width": 44,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "↷",
+                "label": "向右轉動鏡頭",
+                "needs44": true,
+                "height": 44,
+                "width": 44,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "↑北",
+                "label": "北方朝上，回到全景",
+                "needs44": false,
+                "height": 54,
+                "width": 48,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "接續原有主線",
+                "label": null,
+                "needs44": false,
+                "height": 42,
+                "width": 209,
+                "inBounds": true,
+                "centerHit": true
+              }
+            ],
+            "labels": [
+              {
+                "id": "recollection_lighthouse",
+                "centerHit": true
+              }
+            ]
+          },
+          "close": {
+            "viewport": [
+              844,
+              390
+            ],
+            "scrollWidth": 844,
+            "cameraToolsCardOverlap": false,
+            "controls": [
+              {
+                "text": "回到2D遊戲",
+                "label": null,
+                "needs44": false,
+                "height": 44,
+                "width": 110.65625,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "回到全景",
+                "label": null,
+                "needs44": true,
+                "height": 44,
+                "width": 68.015625,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "探索視角",
+                "label": null,
+                "needs44": true,
+                "height": 44,
+                "width": 68.015625,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "側面近景",
+                "label": null,
+                "needs44": true,
+                "height": 44,
+                "width": 68.015625,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "法輪遺跡",
+                "label": null,
+                "needs44": true,
+                "height": 44,
+                "width": 105.015625,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "◉五陰湖",
+                "label": null,
+                "needs44": true,
+                "height": 48,
+                "width": 105.015625,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "♧六念燈塔",
+                "label": null,
+                "needs44": true,
+                "height": 48,
+                "width": 105.015625,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "＋",
+                "label": "拉近鏡頭",
+                "needs44": true,
+                "height": 44,
+                "width": 44,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "−",
+                "label": "拉遠鏡頭",
+                "needs44": true,
+                "height": 44,
+                "width": 44,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "↶",
+                "label": "向左轉動鏡頭",
+                "needs44": true,
+                "height": 44,
+                "width": 44,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "↷",
+                "label": "向右轉動鏡頭",
+                "needs44": true,
+                "height": 44,
+                "width": 44,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "↑北",
+                "label": "北方朝上，回到全景",
+                "needs44": false,
+                "height": 54,
+                "width": 48,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "接續原有主線",
+                "label": null,
+                "needs44": false,
+                "height": 42,
+                "width": 209,
+                "inBounds": true,
+                "centerHit": true
+              }
+            ],
+            "labels": [
+              {
+                "id": "aggregates_lake",
+                "centerHit": true
+              }
+            ]
+          },
+          "visibleDOMLabelNativeClick": "recollection_lighthouse",
+          "nativeTurnBothDirections": true
+        },
+        {
+          "viewport": [
+            390,
+            844
+          ],
+          "overview": {
+            "viewport": [
+              390,
+              844
+            ],
+            "scrollWidth": 390,
+            "cameraToolsCardOverlap": false,
+            "controls": [
+              {
+                "text": "回到2D遊戲",
+                "label": null,
+                "needs44": false,
+                "height": 44,
+                "width": 82.921875,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "回到全景",
+                "label": null,
+                "needs44": true,
+                "height": 44,
+                "width": 68.015625,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "探索視角",
+                "label": null,
+                "needs44": true,
+                "height": 44,
+                "width": 68.015625,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "側面近景",
+                "label": null,
+                "needs44": true,
+                "height": 44,
+                "width": 68.015625,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "法輪遺跡",
+                "label": null,
+                "needs44": true,
+                "height": 44,
+                "width": 117.328125,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "◉五陰湖",
+                "label": null,
+                "needs44": true,
+                "height": 44,
+                "width": 117.34375,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "♧六念燈塔",
+                "label": null,
+                "needs44": true,
+                "height": 44,
+                "width": 117.328125,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "＋",
+                "label": "拉近鏡頭",
+                "needs44": true,
+                "height": 44,
+                "width": 44,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "−",
+                "label": "拉遠鏡頭",
+                "needs44": true,
+                "height": 44,
+                "width": 44,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "↶",
+                "label": "向左轉動鏡頭",
+                "needs44": true,
+                "height": 44,
+                "width": 44,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "↷",
+                "label": "向右轉動鏡頭",
+                "needs44": true,
+                "height": 44,
+                "width": 44,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "↑北",
+                "label": "北方朝上，回到全景",
+                "needs44": false,
+                "height": 45,
+                "width": 44,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "接續原有主線",
+                "label": null,
+                "needs44": false,
+                "height": 48,
+                "width": 181.09375,
+                "inBounds": true,
+                "centerHit": true
+              }
+            ],
+            "labels": [
+              {
+                "id": "truth_wheel_ruin",
+                "centerHit": true
+              },
+              {
+                "id": "recollection_lighthouse",
+                "centerHit": true
+              }
+            ]
+          },
+          "close": {
+            "viewport": [
+              390,
+              844
+            ],
+            "scrollWidth": 390,
+            "cameraToolsCardOverlap": false,
+            "controls": [
+              {
+                "text": "回到2D遊戲",
+                "label": null,
+                "needs44": false,
+                "height": 44,
+                "width": 82.921875,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "回到全景",
+                "label": null,
+                "needs44": true,
+                "height": 44,
+                "width": 68.015625,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "探索視角",
+                "label": null,
+                "needs44": true,
+                "height": 44,
+                "width": 68.015625,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "側面近景",
+                "label": null,
+                "needs44": true,
+                "height": 44,
+                "width": 68.015625,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "法輪遺跡",
+                "label": null,
+                "needs44": true,
+                "height": 44,
+                "width": 117.328125,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "◉五陰湖",
+                "label": null,
+                "needs44": true,
+                "height": 44,
+                "width": 117.34375,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "♧六念燈塔",
+                "label": null,
+                "needs44": true,
+                "height": 44,
+                "width": 117.328125,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "＋",
+                "label": "拉近鏡頭",
+                "needs44": true,
+                "height": 44,
+                "width": 44,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "−",
+                "label": "拉遠鏡頭",
+                "needs44": true,
+                "height": 44,
+                "width": 44,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "↶",
+                "label": "向左轉動鏡頭",
+                "needs44": true,
+                "height": 44,
+                "width": 44,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "↷",
+                "label": "向右轉動鏡頭",
+                "needs44": true,
+                "height": 44,
+                "width": 44,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "↑北",
+                "label": "北方朝上，回到全景",
+                "needs44": false,
+                "height": 45,
+                "width": 44,
+                "inBounds": true,
+                "centerHit": true
+              },
+              {
+                "text": "接續原有主線",
+                "label": null,
+                "needs44": false,
+                "height": 48,
+                "width": 181.09375,
+                "inBounds": true,
+                "centerHit": true
+              }
+            ],
+            "labels": []
+          },
+          "visibleDOMLabelNativeClick": "truth_wheel_ruin",
+          "nativeTurnBothDirections": true
+        }
+      ],
+      "scope": "Card/control separation,44px actions,label avoidance only; previously passed camera/touch suite not repeated.",
+      "visualReview": "Inspected844x390 screenshot: camera buttons in2x2 right rail remain clear of the shifted card; original three landmark controls visible, wheel/kitten scene remains interactive."
+    },
+    "javascriptErrors": [],
+    "httpErrors": []
+  },
+  "webkit": {
+    "result": "pass",
+    "engine": "WebKitGTK; not physical Safari",
+    "actualWebGLRendered": true,
+    "initialDistance": 206.64621213510733,
+    "nativeCloseDistance": 14.722092242612804,
+    "drawCalls": 298,
+    "triangles": 179062
+  },
+  "screenshots": {
+    "type": "Actual Chromium rendered screenshots; ANGLE SwiftShader software WebGL; phone viewport emulation, not physical iPhone/Safari",
+    "records": [
+      {
+        "file": "overview.png",
+        "CSSViewport": [
+          1180,
+          820
+        ],
+        "deviceScaleFactor": 1.5,
+        "state": {
+          "selected": "truth_wheel_ruin",
+          "view": "overview",
+          "animating": false,
+          "camera": [
+            0,
+            133.12722525000376,
+            147.91913916667082
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "distance": 199.00484877151655,
+          "sourceWorld": {
+            "width": 1600,
+            "height": 900
+          },
+          "anchors": {
+            "truth_wheel_ruin": {
+              "original": {
+                "x": 1312,
+                "y": 630
+              },
+              "position": [
+                51.2,
+                1.08,
+                18
+              ]
+            },
+            "aggregates_lake": {
+              "original": {
+                "x": 1312,
+                "y": 414
+              },
+              "position": [
+                51.2,
+                0.6,
+                -3.6
+              ]
+            },
+            "recollection_lighthouse": {
+              "original": {
+                "x": 432,
+                "y": 405
+              },
+              "position": [
+                -36.8,
+                1.08,
+                -4.5
+              ]
+            }
+          },
+          "wheelThickness": 0.59,
+          "kitten": {
+            "kind": "sculpted-kitten",
+            "facing": "+z",
+            "nominalHeight": 2.76,
+            "reference": "play/story/assets/kitten-traveler-portrait-concept.png",
+            "triangles": 37712
+          },
+          "render": {
+            "calls": 308,
+            "triangles": 182794,
+            "geometries": 243,
+            "pixelRatio": 1.5
+          },
+          "version": "preview-1",
+          "threeRevision": "180",
+          "mainlineURL": "/game/?v=music-settings-1&story=required&focus=current#map"
+        },
+        "sha256": "ce0dd7f48384358cde20e89f66b822c64341949dae086f95fe573f6a193babcc"
+      },
+      {
+        "file": "ruin-side.png",
+        "CSSViewport": [
+          1180,
+          820
+        ],
+        "deviceScaleFactor": 1.5,
+        "state": {
+          "selected": "truth_wheel_ruin",
+          "view": "close",
+          "animating": false,
+          "camera": [
+            61.400000000000006,
+            8.430000000000007,
+            28.75
+          ],
+          "target": [
+            52.2,
+            3.33,
+            18.45
+          ],
+          "distance": 14.722092242612804,
+          "sourceWorld": {
+            "width": 1600,
+            "height": 900
+          },
+          "anchors": {
+            "truth_wheel_ruin": {
+              "original": {
+                "x": 1312,
+                "y": 630
+              },
+              "position": [
+                51.2,
+                1.08,
+                18
+              ]
+            },
+            "aggregates_lake": {
+              "original": {
+                "x": 1312,
+                "y": 414
+              },
+              "position": [
+                51.2,
+                0.6,
+                -3.6
+              ]
+            },
+            "recollection_lighthouse": {
+              "original": {
+                "x": 432,
+                "y": 405
+              },
+              "position": [
+                -36.8,
+                1.08,
+                -4.5
+              ]
+            }
+          },
+          "wheelThickness": 0.59,
+          "kitten": {
+            "kind": "sculpted-kitten",
+            "facing": "+z",
+            "nominalHeight": 2.76,
+            "reference": "play/story/assets/kitten-traveler-portrait-concept.png",
+            "triangles": 37712
+          },
+          "render": {
+            "calls": 302,
+            "triangles": 180260,
+            "geometries": 243,
+            "pixelRatio": 1.5
+          },
+          "version": "preview-1",
+          "threeRevision": "180",
+          "mainlineURL": "/game/?v=music-settings-1&story=required&focus=current#map"
+        },
+        "sha256": "a19fdb4447e8f22c25f4f4707e2698f10b577c44b4306c8d439529bbe05ba62c"
+      },
+      {
+        "file": "iphone-portrait.png",
+        "CSSViewport": [
+          390,
+          844
+        ],
+        "deviceScaleFactor": 2,
+        "state": {
+          "selected": "truth_wheel_ruin",
+          "view": "close",
+          "animating": false,
+          "camera": [
+            62.688,
+            9.144000000000004,
+            30.192000000000007
+          ],
+          "target": [
+            52.2,
+            3.33,
+            18.45
+          ],
+          "distance": 16.7831851565786,
+          "sourceWorld": {
+            "width": 1600,
+            "height": 900
+          },
+          "anchors": {
+            "truth_wheel_ruin": {
+              "original": {
+                "x": 1312,
+                "y": 630
+              },
+              "position": [
+                51.2,
+                1.08,
+                18
+              ]
+            },
+            "aggregates_lake": {
+              "original": {
+                "x": 1312,
+                "y": 414
+              },
+              "position": [
+                51.2,
+                0.6,
+                -3.6
+              ]
+            },
+            "recollection_lighthouse": {
+              "original": {
+                "x": 432,
+                "y": 405
+              },
+              "position": [
+                -36.8,
+                1.08,
+                -4.5
+              ]
+            }
+          },
+          "wheelThickness": 0.59,
+          "kitten": {
+            "kind": "sculpted-kitten",
+            "facing": "+z",
+            "nominalHeight": 2.76,
+            "reference": "play/story/assets/kitten-traveler-portrait-concept.png",
+            "triangles": 37712
+          },
+          "render": {
+            "calls": 200,
+            "triangles": 165724,
+            "geometries": 243,
+            "pixelRatio": 1.5
+          },
+          "version": "preview-1",
+          "threeRevision": "180",
+          "mainlineURL": "/game/?v=music-settings-1&story=required&focus=current#map"
+        },
+        "sha256": "243faa2ad68bdef4cbb8a4a6afcf4509a122124f670e8e79013cc26b4066440b"
+      }
+    ],
+    "visualReview": "All three captured execution images inspected, including thick stone rim side, continuous kitten silhouette and clear portrait controls. Final UI reserves a separate camera-control rail."
+  },
+  "limitations": [
+    "No physical iPad/iPhone Safari, installed PWA or native-device FPS/flicker benchmark.",
+    "Chromium used ANGLE SwiftShader software WebGL; simultaneous software renderers made RAF intervals slow, not a mobile-device performance conclusion.",
+    "Minwt reference site returned proxy403; its live interaction/assets were not viewed or copied. Models use author description and existing SutraZen artwork.",
+    "First art pass; city/shelf/reader links intentionally use original2D pages. Full 3D progression, 2D/3D mode selection and complete terrain/artwork detail remain future work."
+  ],
+  "publication": "Exact merge SHA, Pages run, unchanged2D live hashes and normal-TLS new-route/WebKit checks are recorded in release PR.",
+  "cameraFloor": {
+    "result": "pass",
+    "case": "Native low-angle/max-zoom keeps eye above terrain, then native overview recovers north-up",
+    "minimumEyeY": 1.7,
+    "distance": 7.001872165073136,
+    "softwareWebGL": true
+  }
+}
