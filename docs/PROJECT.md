@@ -1,6 +1,10 @@
 # SutraZen project context
 
-## Vivid single-kitten world and PWA entry (2026-11-30, current)
+## WebKit-safe robe material (2026-11-30, current)
+
+The two thin robe ribbons have position/normal geometry but no UV stream. Giving those surfaces fibre/bump maps produced two pure-black chest panels in WebKitGTK; Chromium hid the defect. Materials now retain the original gold pigment and matte shading on UV-less meshes, while all35 UV-bearing meshes keep the existing surfaces. Dot-eye paint, face/fur/cloth texture functions, geometry and lighting remain unchanged. Current entry/cache versions are bright-world-2 and vivid-world-2. The same-camera WebKit comparison removes275 exact-black pixels from the kitten region; normal browser rendering and a turned view are saved under [focused evidence](webkit-robe-validation.json). The full-world/flow tests from PR130 remain applicable to unchanged logic; physical Safari/installed PWA remain untested.
+
+## Vivid single-kitten world and PWA entry (2026-11-30, PR130 snapshot)
 
 Both `/game3D/` and `/game3D/art-study/` now open the same bright-world-1 full world: vivid blue sea/turquoise shallows, green terrain/crowns, red roofs, golden dirt road and five flower-covered slopes at the original eastern fruition valley. Only the approved standing robed, round-eared dot-eye kitten is instantiated; the walking companion and its shadow pass are no longer loaded. Four real channels split the southern peninsula, road and curbs into five banks; supported bridges cross visible sea water. The Eightfold road landmark's long timber extension is replaced by a compact supported approach.
 

@@ -1,0 +1,68 @@
+{
+  "result": "pass",
+  "engine": "WebKitGTK, not physical Safari",
+  "route": "http://127.0.0.1:3041/game3D/?v=bright-world-2&view=close",
+  "acceptInsecureCerts": false,
+  "uvlessHeroMeshes": [
+    "overlapping diagonal robe lapel",
+    "underlapping robe collar"
+  ],
+  "paintedEyesExact": true,
+  "actors": {
+    "standing": 1,
+    "walking": 0,
+    "companionShadow": 0
+  },
+  "camera": [
+    61.5,
+    7.780000000000001,
+    28.65
+  ],
+  "target": [
+    52.300000000000004,
+    2.680000000000001,
+    18.349999999999998
+  ],
+  "blackPanelComparison": {
+    "sameViewport": [
+      1180,
+      862
+    ],
+    "catROI": [
+      550,
+      330,
+      690,
+      525
+    ],
+    "oldExactBlackPixels": 275,
+    "fixedExactBlackPixels": 0,
+    "method": "RGB count on actual same-camera WebKit screenshots; no screenshot repainting"
+  },
+  "turnedWithoutProgressWrites": true,
+  "sourceSHA256": {
+    "game3D/art-study/actor-shadow.js": "6471675faa5db8be0f2392951a209699ca5f330db143e644cb1fb98b27ed5404",
+    "game3D/art-study/boot.js": "69281d8f93a089491f376046e2a22cd1a20980ff5bd03d15ef9f478be3f8f357",
+    "game3D/art-study/characters.js": "a53c221731e1ff23e624bd5bff6c4cedb1358e23791536ec258cc62394d48d0d",
+    "game3D/art-study/environment.js": "44d839c5720f80fafa478c7bd136a35839515ce05db44781cf09011ea8ea57d8",
+    "game3D/art-study/index.html": "e8795f07a8bd4cd32cd2ec170bf807ac7c00cead147d80434ba856a8dbd64cc1",
+    "game3D/art-study/landmarks.js": "d696fb38f2d2a8490a52fa455a67d30e78f3d092856285b73ec6626bd939630b",
+    "game3D/art-study/materials.js": "bbe92c7cb09f54c3eb6836ea6dd01214acf401489d951c50647ed757e1153959",
+    "game3D/art-study/presentation.js": "8f2286127783735503e761876c9127f3ba355a779701b707236a10b8a751ce42",
+    "game3D/art-study/terrain-channels.js": "f42555cdb46fd6cb54f7ad53d52d3ac75b624a915e70a582c7a44a237b363fce",
+    "game3D/art-study/world-environment.js": "fb30e6c1fcccc1c8fa7fc2296f60d73af4978f3bf5fe0cfb9b905b829048c8f0",
+    "game3D/art-study/world-study.css": "e9fe152103927c7820c86af1f3b4c08a8eb819d45200559b81b4eae5d1b0c69f",
+    "game3D/boot.js": "2393df03a86c1c473a9db211a711b666eaee2abd532b50caecabd0e114f02005",
+    "game3D/index.html": "0f5720e8f7eb96cdbdc548d629c249420a7e4f949db509e68728a8eee8c23162",
+    "game3D/journey.js": "f9940f75b450702adfa2cb870688285433103ac10d2aad4ec6f38f627772a6d7",
+    "game3D/kitten.js": "e9984f413b428fa4d0b9610a916ed1cda5251bca169f4cc912b07fc96bcf5345",
+    "game3D/preview.css": "5cc9d3ab04e1ac9a2a279811532f5ef35e8a02a23295f18c9fdde3024ce5005e",
+    "game3D/preview.js": "014cdd0d7a003f4447b80ff8184e33e2fd06a1958d0805283f65d0d9409339b0",
+    "game3D/ruin.js": "b866b32a226b22550b9a375061771bdf6da57e7853caea262fe9a6204ca2f98d",
+    "game3D/running-kitten.js": "d5959f9b5a5ab5a49d060c53ada951cef336223181978d60aab1f74f739c4b23",
+    "game3D/vendor/OrbitControls.js": "b97879c748170baadeb3fb84cea1ffdf4674e283dc06042f34e2acb95a76042c",
+    "game3D/vendor/three.core.min.js": "61ba0df005b05991361d040d8ff670e1aadfd0ce7aeebd1fdb0725957a8957de",
+    "game3D/vendor/three.module.min.js": "e2b5ee6bccd38fd6d8a2428546b83c5f2426d84b152ef82be8055556e3b40eb6",
+    "game3D/world.js": "dca51581f3bb5589b331f0e2ef1b87668f435c93ce07de17ac5c2916f9dbc0dd"
+  },
+  "sourceStable": true
+}

@@ -1,0 +1,313 @@
+{
+  "checkedAt": "2026-11-30T13:12:23.725Z",
+  "result": "pass",
+  "method": "CPU-only actual runtime geometry/material factories; no DOM or browser",
+  "baseline": "f8a1f9515135795fd04ff88a90c93902f39f7aff",
+  "source": "game3D/art-study/materials.js",
+  "sourceSha256": "bbe92c7cb09f54c3eb6836ea6dd01214acf401489d951c50647ed757e1153959",
+  "standingMeshes": 37,
+  "validUVMeshes": 35,
+  "uvlessMeshes": [
+    {
+      "name": "overlapping diagonal robe lapel",
+      "color": "#f5b431",
+      "mapIsNull": true,
+      "bumpMapIsNull": true,
+      "originalPigmentPreserved": true,
+      "originalMapPreserved": true,
+      "originalShaderPreserved": true,
+      "privateMaterialClone": true,
+      "roughness": 1,
+      "metalness": 0
+    },
+    {
+      "name": "underlapping robe collar",
+      "color": "#f5b431",
+      "mapIsNull": true,
+      "bumpMapIsNull": true,
+      "originalPigmentPreserved": true,
+      "originalMapPreserved": true,
+      "originalShaderPreserved": true,
+      "privateMaterialClone": true,
+      "roughness": 1,
+      "metalness": 0
+    }
+  ],
+  "generatedTexturesForUVlessMeshes": 0,
+  "inspectUVlessNames": [
+    "overlapping diagonal robe lapel",
+    "underlapping robe collar"
+  ],
+  "nullCompanionSafe": true,
+  "originalFaceGeometryAndUVUnchanged": true,
+  "protectedFaceFurHelpers": {
+    "byteIdentical": true,
+    "bytes": 6742,
+    "baselineSha256": "20767c2d5bd2f2213c05f3ff00559fe9309b139287d6fc63c19fc352952d5343",
+    "currentSha256": "20767c2d5bd2f2213c05f3ff00559fe9309b139287d6fc63c19fc352952d5343",
+    "startMarker": "  const darkEye = ",
+    "endMarker": "  function hero(group) {"
+  },
+  "meshes": [
+    {
+      "name": "continuous folded golden robe",
+      "vertices": 3185,
+      "uvCount": 3185,
+      "uvItemSize": 2,
+      "finiteUV": true
+    },
+    {
+      "name": "ivory inner V collar",
+      "vertices": 636,
+      "uvCount": 636,
+      "uvItemSize": 2,
+      "finiteUV": true
+    },
+    {
+      "name": "overlapping diagonal robe lapel",
+      "vertices": 58,
+      "uvCount": 0,
+      "uvItemSize": null,
+      "finiteUV": null
+    },
+    {
+      "name": "underlapping robe collar",
+      "vertices": 58,
+      "uvCount": 0,
+      "uvItemSize": null,
+      "finiteUV": null
+    },
+    {
+      "name": "stitched lapel edge",
+      "vertices": 145,
+      "uvCount": 145,
+      "uvItemSize": 2,
+      "finiteUV": true
+    },
+    {
+      "name": "soft tapered robe sleeve",
+      "vertices": 653,
+      "uvCount": 653,
+      "uvItemSize": 2,
+      "finiteUV": true
+    },
+    {
+      "name": "gently folded paw",
+      "vertices": 477,
+      "uvCount": 477,
+      "uvItemSize": 2,
+      "finiteUV": true
+    },
+    {
+      "name": "fine paw crease",
+      "vertices": 78,
+      "uvCount": 78,
+      "uvItemSize": 2,
+      "finiteUV": true
+    },
+    {
+      "name": "fine paw crease",
+      "vertices": 78,
+      "uvCount": 78,
+      "uvItemSize": 2,
+      "finiteUV": true
+    },
+    {
+      "name": "small tapered bare foot",
+      "vertices": 377,
+      "uvCount": 377,
+      "uvItemSize": 2,
+      "finiteUV": true
+    },
+    {
+      "name": "rounded toe crease",
+      "vertices": 50,
+      "uvCount": 50,
+      "uvItemSize": 2,
+      "finiteUV": true
+    },
+    {
+      "name": "rounded toe crease",
+      "vertices": 50,
+      "uvCount": 50,
+      "uvItemSize": 2,
+      "finiteUV": true
+    },
+    {
+      "name": "soft tapered robe sleeve",
+      "vertices": 653,
+      "uvCount": 653,
+      "uvItemSize": 2,
+      "finiteUV": true
+    },
+    {
+      "name": "gently folded paw",
+      "vertices": 477,
+      "uvCount": 477,
+      "uvItemSize": 2,
+      "finiteUV": true
+    },
+    {
+      "name": "fine paw crease",
+      "vertices": 78,
+      "uvCount": 78,
+      "uvItemSize": 2,
+      "finiteUV": true
+    },
+    {
+      "name": "fine paw crease",
+      "vertices": 78,
+      "uvCount": 78,
+      "uvItemSize": 2,
+      "finiteUV": true
+    },
+    {
+      "name": "small tapered bare foot",
+      "vertices": 377,
+      "uvCount": 377,
+      "uvItemSize": 2,
+      "finiteUV": true
+    },
+    {
+      "name": "rounded toe crease",
+      "vertices": 50,
+      "uvCount": 50,
+      "uvItemSize": 2,
+      "finiteUV": true
+    },
+    {
+      "name": "rounded toe crease",
+      "vertices": 50,
+      "uvCount": 50,
+      "uvItemSize": 2,
+      "finiteUV": true
+    },
+    {
+      "name": "curved tapering ringed tail",
+      "vertices": 1948,
+      "uvCount": 1948,
+      "uvItemSize": 2,
+      "finiteUV": true
+    },
+    {
+      "name": "sculpted continuous cheek-and-chin head",
+      "vertices": 6305,
+      "uvCount": 6305,
+      "uvItemSize": 2,
+      "finiteUV": true
+    },
+    {
+      "name": "left rounded ear shell",
+      "vertices": 4188,
+      "uvCount": 4188,
+      "uvItemSize": 2,
+      "finiteUV": true
+    },
+    {
+      "name": "recessed rose ear",
+      "vertices": 4188,
+      "uvCount": 4188,
+      "uvItemSize": 2,
+      "finiteUV": true
+    },
+    {
+      "name": "soft ivory inner-ear tuft",
+      "vertices": 2292,
+      "uvCount": 2292,
+      "uvItemSize": 2,
+      "finiteUV": true
+    },
+    {
+      "name": "right rounded ear shell",
+      "vertices": 4188,
+      "uvCount": 4188,
+      "uvItemSize": 2,
+      "finiteUV": true
+    },
+    {
+      "name": "recessed rose ear",
+      "vertices": 4188,
+      "uvCount": 4188,
+      "uvItemSize": 2,
+      "finiteUV": true
+    },
+    {
+      "name": "soft ivory inner-ear tuft",
+      "vertices": 2292,
+      "uvCount": 2292,
+      "uvItemSize": 2,
+      "finiteUV": true
+    },
+    {
+      "name": "rounded triangular rose nose",
+      "vertices": 2292,
+      "uvCount": 2292,
+      "uvItemSize": 2,
+      "finiteUV": true
+    },
+    {
+      "name": "short nose-to-mouth curve",
+      "vertices": 126,
+      "uvCount": 126,
+      "uvItemSize": 2,
+      "finiteUV": true
+    },
+    {
+      "name": "left smiling mouth",
+      "vertices": 126,
+      "uvCount": 126,
+      "uvItemSize": 2,
+      "finiteUV": true
+    },
+    {
+      "name": "right smiling mouth",
+      "vertices": 126,
+      "uvCount": 126,
+      "uvItemSize": 2,
+      "finiteUV": true
+    },
+    {
+      "name": "fine curved ivory whisker",
+      "vertices": 125,
+      "uvCount": 125,
+      "uvItemSize": 2,
+      "finiteUV": true
+    },
+    {
+      "name": "fine curved ivory whisker",
+      "vertices": 125,
+      "uvCount": 125,
+      "uvItemSize": 2,
+      "finiteUV": true
+    },
+    {
+      "name": "fine curved ivory whisker",
+      "vertices": 125,
+      "uvCount": 125,
+      "uvItemSize": 2,
+      "finiteUV": true
+    },
+    {
+      "name": "fine curved ivory whisker",
+      "vertices": 125,
+      "uvCount": 125,
+      "uvItemSize": 2,
+      "finiteUV": true
+    },
+    {
+      "name": "fine curved ivory whisker",
+      "vertices": 125,
+      "uvCount": 125,
+      "uvItemSize": 2,
+      "finiteUV": true
+    },
+    {
+      "name": "fine curved ivory whisker",
+      "vertices": 125,
+      "uvCount": 125,
+      "uvItemSize": 2,
+      "finiteUV": true
+    }
+  ],
+  "limitation": "Visual WebKit rendering is validated separately; this check does not exercise a GPU shader."
+}

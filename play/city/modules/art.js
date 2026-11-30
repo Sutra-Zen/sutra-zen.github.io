@@ -2,7 +2,7 @@
 // Geometry uses source-image pixels, or a legacy display plane with imageRect.
 // All labels live in HTML, not this art.
 const resolveAsset = path => new URL(path, import.meta.url).href;
-export const ART_VERSION = '2026-11-30-vivid-world-1';
+export const ART_VERSION = '2026-11-30-vivid-world-2';
 export const WORLD_SIZE = Object.freeze({width:1600,height:900});
 export const ART_MANIFEST = Object.freeze({
   "ground": {

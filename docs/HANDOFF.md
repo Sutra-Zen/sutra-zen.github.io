@@ -1,3 +1,11 @@
+# WebKit衣襟黑片修正（2026-11-30，目前版本）
+
+PR130正式站近景目視補查發現兩片衣襟在WebKitGTK呈純黑三角，Chrome正常；前輪WebKit程序測試通過但目視未察覺此細節。原clothRibbon只有position/index/normal而沒有UV，materials卻為其加入fiber map/bump。最小修正僅在hero材質派生前檢查UV：兩片無UV衣襟保持原#f5b431與霧面、無貼圖／bump；其餘35mesh與頭臉／眼睛／纖維函式不改，未調光照或幾何。無UV role另分材質cache，inspect可查兩節點。
+
+同鏡位WebKit實際截圖，小貓區域精確黑像素由275降為0；另一旋轉視角與原存檔不變亦通過。Chromium另驗近景回歸。新證據在game3D/review/webkit-robe/，保留前輪原圖與失敗可見細節，不覆寫歷史。全runtime query同步bright-world-2／vivid-world-2，其餘來源相對PR130只准精確version替換，generated入口保持可重建。兩個3D入口仍同場景；原14書／經文／圖音／主線／權限／save schema／PWA均不變。詳[修正驗證](webkit-robe-validation.json)，本輪merge／Pages／正常TLS與native live檢查記於發布PR。實體Safari/PWA安裝仍未測。
+
+---
+
 # 鮮艷3D全圖、單隻站貓與PWA入口（2026-11-30，目前狀態）
 
 接續PR129 main `ff8271496a4491f406e43e1ec4709ccf4391fd1a`，分支 `feat/vivid-world-pwa`。作者選定只留站姿貓，要求鮮艷海藍／草綠／紅色、土黃公路、滅諦滿山花、八正道橋下真水道、刪過長木板，並由已安裝的遊戲入口進3D；3D上方工具移到底排、2D縮放移右邊。

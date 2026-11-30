@@ -4,6 +4,7 @@
 export function applyArtMaterials(THREE, { scene, world, ruin, kitten, companionGroup, phone = false }) {
   const materialCache = new Map(), mapCache = new Map(), maps = new Set(), retainedPaintMaps = new Set(), eyeChecks = [];
   const furTemplates = new Map();
+  const uvlessHeroMeshes = [];
   const flowing = [], size = 512;
   let materialCount = 0, replacedSlots = 0, coastlineAtlas = null, landmarkMaterialCount = 0;
   const biomeSlots={islands:0,mainland:0,south:0,harbor:0};
@@ -139,9 +140,14 @@ export function applyArtMaterials(THREE, { scene, world, ruin, kitten, companion
       const cloth = /robe|lapel|collar|sash|hem/.test(label);
       const skin = /pink|rose|nose/.test(label);
       const face=/cheek-and-chin head|painted-dot face/.test(label);
-      const role = fine ? 'fine facial and stitch lines' : skin ? 'soft rose details' : cloth ? 'woven ochre cloth' : 'painted fine fur';
+      const hasUV = Boolean(node.geometry?.getAttribute('uv'));
+      if (!hasUV) uvlessHeroMeshes.push(node.name);
+      const role = (fine ? 'fine facial and stitch lines' : skin ? 'soft rose details' : cloth ? 'woven ochre cloth' : 'painted fine fur') + (hasUV ? '' : ' without UV');
       node.material = cloneMaterial(source, role, next => {
         next.roughness = 1; next.metalness = 0;
+        // The two robe ribbons have no UV stream. Keep their original pigment;
+        // adding sampled fibre/bump maps produces black panels in WebKit.
+        if (!hasUV) return;
         if (fine || skin) return;
         if(!cloth&&source.map?.image){
           const detail=mappedFur(source,face);next.bumpMap=detail.bump;next.bumpScale=.003;installFurShader(next,detail.detail,face);return;
@@ -350,7 +356,7 @@ export function applyArtMaterials(THREE, { scene, world, ruin, kitten, companion
     inspect: () => ({ style: 'vivid-sunny-storybook-surfaces', generatedTextures: new Set([...maps].map(t => t.source.uuid)).size, textureObjects: maps.size, clonedMaterials: materialCount, replacedMaterialSlots: replacedSlots,
       geometryChanged: false, externalAssets: false, eyeChecks: eyeChecks.map(x => ({ ...x })), allProtectedEyePixelsExact: eyeChecks.every(x => x.changedProtectedPixels === 0),
       coastDepthAtlas:coastlineAtlas?{regions:coastlineAtlas.regions,size:[coastlineAtlas.width,coastlineAtlas.height],maxShallowDistance:5.5,source:'original world extrusion shape coastlines, including islands and lake holes'}:null,landmarkMaterialSlots:landmarkMaterialCount,
-      biomeMaterialSlots:{...biomeSlots},
+      biomeMaterialSlots:{...biomeSlots},uvlessHeroMeshes:[...uvlessHeroMeshes],
       roughness: 'matte fur/cloth/sandstone; softly reflective blue water', grassAverage: '#58b72a', palette:{grass:'#58b72a',ocean:'#087bc8',shallows:'#24c8da',freshwater:'#0fa1b1',road:'#e4b654'},retainedOriginalPaintMaps:retainedPaintMaps.size,sharedFurTemplates:furTemplates.size,textureMemoryEstimateMiB: Math.round([...new Map([...maps,...retainedPaintMaps].map(t => [t.source.uuid, t])).values()].reduce((n, t) => n + t.image.width * t.image.height * 4 * 4 / 3, 0) / 1048576 * 10) / 10 }),
   };
 }
