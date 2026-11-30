@@ -1,7 +1,7 @@
-import {store} from '../collection/store.js?v=guardian-left-1';
-import {storyStore} from '../story/store.js?v=guardian-left-1';
-import {STORY_SCENES} from '../story/data.js?v=guardian-left-1';
-import {OPENING_VERSION as V,TRAIN_ART,TRAIN_SCENE_IDS,TRAIN_UI as T,TRAIN_TIMING as C} from './data.js?v=guardian-left-1';
+import {store} from '../collection/store.js?v=background-music-1';
+import {storyStore} from '../story/store.js?v=background-music-1';
+import {STORY_SCENES} from '../story/data.js?v=background-music-1';
+import {OPENING_VERSION as V,TRAIN_ART,TRAIN_SCENE_IDS,TRAIN_UI as T,TRAIN_TIMING as C} from './data.js?v=background-music-1';
 
 // Story presentation only: finishing/skipping never opens or completes a book.
 export function canPlayTrainOpening(saved=store.get()){
@@ -114,7 +114,7 @@ export function initializeTrainOpening({host=document.body}={}){
   listen(overlay,'keydown',event=>{
    if(event.key==='Escape'||(event.target.closest('[data-train-skip]')&&['Enter',' ','Spacebar'].includes(event.key))){eat(event);if(!event.repeat)complete(true);return;}
    if(event.key==='Tab'){
-    const focusable=[...(staticMode?[viewport]:[]),retry,primary].filter(n=>!n.hidden&&n.getClientRects().length);
+    const focusable=[...(staticMode?[viewport]:[]),retry,primary,...overlay.querySelectorAll('[data-game-music-toggle]')].filter(n=>!n.hidden&&n.getClientRects().length);
     const at=focusable.indexOf(document.activeElement);
     if(event.shiftKey&&at<=0){eat(event);focusable.at(-1)?.focus();}
     else if(!event.shiftKey&&(at<0||at===focusable.length-1)){eat(event);focusable[0]?.focus();}

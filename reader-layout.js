@@ -110,7 +110,7 @@
     }
     if (shown(scripture) && scripture.getBoundingClientRect().height > 1)
       safe.bottom = Math.min(safe.bottom, scripture.getBoundingClientRect().top - 6);
-    const controls = [...document.querySelectorAll('.top > a,.position,#previous,#next,.reading-links > a,#open-verse,#toggle-subtitles')]
+    const controls = [...document.querySelectorAll('.top > a,.top > [data-game-music-toggle],.position,#previous,#next,.reading-links > a,#open-verse,#toggle-subtitles')]
       .filter(shown).map(element => element.getBoundingClientRect());
     const overlap = (a, b, gap = 0) => a.left < b.right + gap && a.right > b.left - gap &&
       a.top < b.bottom + gap && a.bottom > b.top - gap;

@@ -1,7 +1,7 @@
-import {STORY_ACTORS,STORY_SCENES,STORY_UI as T,canonicalStoryId} from './data.js?v=guardian-left-1';
-import {storyStore} from './store.js?v=guardian-left-1';
-import {pendingStory} from './pending.js?v=guardian-left-1';
-import {renderSprite} from '../city/modules/scene.js?v=guardian-left-1';
+import {STORY_ACTORS,STORY_SCENES,STORY_UI as T,canonicalStoryId} from './data.js?v=background-music-1';
+import {storyStore} from './store.js?v=background-music-1';
+import {pendingStory} from './pending.js?v=background-music-1';
+import {renderSprite} from '../city/modules/scene.js?v=background-music-1';
 
 export function initializeStoryDialogue({host,onAction,onClose,onDismiss,onScene,getCompletionFeedback}={}){
  if(!host)throw Error('Missing story dialogue host.');
