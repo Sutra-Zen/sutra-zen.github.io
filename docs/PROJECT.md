@@ -1,5 +1,9 @@
 # SutraZen project context
 
+## Additive Three.js preview at /game3D/ (2026-11-30)
+
+The independent feat/game3d-preview branch adds only a new route and documentation; every existing2D runtime/reader/artwork/manifest remains byte-identical to main f6eeecfbe2af75762725bd2ec9ca7db48d68a026. A local MIT Three.js180 build renders real sculpted kitten, hollow thick stone wheel, timber lighthouse, land/cliffs and enclosed freshwater lakes. World mapping is x=(u−800)/10,z=(v−450)/10; three original landmark IDs/anchors are reused. Orbit/pinch, overview/exploration/close presets and gesture-vs-tap guards are new-route only. The unchanged game shell supplies familiar city/shelf/settings and80BPM map music. Explicit mainline handoff uses the original /game/?story=required&focus=current#map; unlocked review links still pass the original reader eligibility. Preview selection/camera never writes original progress or2D camera. City/shelf/readers still return to the original2D game in this first prototype. See [preview scope, references and validation](../game3D/README.md).
+
 ## Music controls only in settings (2026-11-30)
 
 Music remains enabled by default and respects a saved disabled choice. Only the game settings dialog has a music toggle, labelled「關閉音樂／開啟音樂」by the saved preference even when autoplay is blocked. Ordinary trusted interaction still unlocks playback; prologue/train/ending/dialogue/readers have no music buttons or reserved control space. The same65/80 mapping, independent song positions, BFCache lifecycle and original media remain. Current dependency/shared-reader query is music-settings-1; the standalone Seven Factors package only synchronizes its original helper/query. Focused verification is recorded under docs/play/music-settings.
