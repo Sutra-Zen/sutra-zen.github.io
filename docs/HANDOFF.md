@@ -1,3 +1,13 @@
+# game3D小貓改為臉部貼圖兩點眼（2026-11-30）
+
+接續PR125 main `3a87866c1c7a9405fab32a8024aca65c088289a5`，工作分支feat/game3d-dot-eyes。依作者附圖，兩個深咖啡`#4b2a12`實心圓直接畫入原毛色貼圖，半徑.082／中心x±.265,y1.89；反算連續圓臉UV確保正面圓形與側面自然貼合。與頭部同一MeshStandardMaterial，roughness1、metalness0，無亮點／眼白／虹膜／眼框；刪除原14個眼部與眉毛mesh，剩37mesh／28432triangles。其餘37個幾何與中立world transform逐一比對基準完全相同，圓臉、粉鼻、小嘴、禪袍及身形保持。
+
+新增頸部pivot帶頭、耳、鼻、嘴、鬍鬚一起轉；探索、近景及地標選取使用固定小幅yaw／tilt與耳朵方向、短時間平滑銜接。旋轉／縮放鏡頭保留原頭姿，不billboard眼點，不使眼睛滑動追相機；reduced-motion直接到位。只更新本route boot→preview→kitten快取為dot-eyes-1，世界／法輪、介面CSS、journey和共享2D依賴維持初版。
+
+聚焦驗證見[兩點眼記錄](game3D-dot-eyes-validation.json)，實際新截圖在[review/dot-eyes](../game3D/review/dot-eyes/)，初版三張證據不覆寫。390×844／390×724／375×667採原探索距離約29.218、手機render DPR上限1.5，未放大角色或拉近鏡頭；兩眼投影約3.35–5.86 CSSpx，短畫面實際像素仍分離可辨。原生轉向約54°與83°，遠眼隨臉曲面壓縮並被頭部遮住，沒有浮起。Chromium軟體WebGL及WebKitGTK實際render／姿態銜接／轉鏡頭不改頭姿／不改進度通過；未測實體iPhone、iPad Safari或裝置FPS。原/game/與所有14本、劇本／存檔／2D圖音等以基準逐檔byte驗證保護。延續既有發布授權，exact-merge SHA Pages及正常TLS正式站證據記於本輪PR。
+
+---
+
 # 獨立game3D模型與地圖預覽（2026-11-30）
 
 基準為PR124 main `f6eeecfbe2af75762725bd2ec9ca7db48d68a026`，工作分支feat/game3d-preview。作者明確要求保留/game/，只在/game3D/試作，末段優先交付小橘貓＋法輪場景的探索／近景。此輪僅新增game3D/與文件；不修改任一現有2D HTML、JS、CSS、書稿、圖、音檔、manifest或存檔schema。Three0.180.0固定本地vendor（MIT／來源SHA保留），無CDN runtime。自訂連續曲面小貓、橘白虎斑與黃袍／收細彎尾，立體bevel鏤空八輻砂岩輪（厚約.59），木塔／閉合淡水湖、厚岸／北雙排9島／南公路半島皆為geometry，非母圖平板。主陸及其餘區域仍是第一輪輪廓，非完成整套3D遊戲。
