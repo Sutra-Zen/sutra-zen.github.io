@@ -1,0 +1,102 @@
+{
+  "result": "pass",
+  "baseline": "ace29bdd877034532f3bce9b4786273491ae227b",
+  "upload": "file_00000000d95c8211b05be96469d99fd6",
+  "zipSHA256": "82a52162ca54fca7a34408ed1328b273905f97bb56b8cde07bbe78715ef1f4b6",
+  "assets": [
+    {
+      "path": "game/icons/apple-touch-icon.png",
+      "bytes": 55377,
+      "dimensions": [
+        180,
+        180
+      ],
+      "sha256": "d8433e65ba4eef300bd0e7ef5fc0aacd80ba7e87c14bded83cdde8b0093e7c6e",
+      "uploadByteExact": true
+    },
+    {
+      "path": "game/icons/icon-192.png",
+      "bytes": 62487,
+      "dimensions": [
+        192,
+        192
+      ],
+      "sha256": "7e675810bbafae3e0d9452c2d5ce1adc24794e7760177eee1cab5308cfe2446c",
+      "uploadByteExact": true
+    },
+    {
+      "path": "game/icons/icon-512.png",
+      "bytes": 429201,
+      "dimensions": [
+        512,
+        512
+      ],
+      "sha256": "9f8e56f5a6fa693d7e5896ea3ea571e0563942593254a13240cebeb7180cf2dd",
+      "uploadByteExact": true
+    },
+    {
+      "path": "game/icons/icon-maskable-512.png",
+      "bytes": 227078,
+      "dimensions": [
+        512,
+        512
+      ],
+      "sha256": "ff30365d3dc38759996d65bfcc7be64576aee8cd03fd75eb568aadf6b6bab803",
+      "uploadByteExact": true
+    }
+  ],
+  "manifest": {
+    "id": "/game/",
+    "name": "SutraZen｜佛陀的解憂之旅",
+    "short_name": "SutraZen",
+    "lang": "zh-Hant-TW",
+    "start_url": "/game/",
+    "scope": "/",
+    "display": "standalone",
+    "background_color": "#102a3a",
+    "theme_color": "#102a3a",
+    "icons": [
+      {
+        "src": "./icons/icon-192.png",
+        "sizes": "192x192",
+        "type": "image/png",
+        "purpose": "any"
+      },
+      {
+        "src": "./icons/icon-512.png",
+        "sizes": "512x512",
+        "type": "image/png",
+        "purpose": "any"
+      },
+      {
+        "src": "./icons/icon-maskable-512.png",
+        "sizes": "512x512",
+        "type": "image/png",
+        "purpose": "maskable"
+      }
+    ]
+  },
+  "existingHTMLBeyondPWAHead": "byte-exact",
+  "originalGameAndBooks": "no runtime, art, navigation or progress changes",
+  "browserInstallability": {
+    "installabilityErrors": []
+  },
+  "browserHead": {
+    "manifest": "http://127.0.0.1:3040/game/manifest.webmanifest?v=pwa-kitten-1",
+    "apple": [
+      {
+        "href": "http://127.0.0.1:3040/game/icons/apple-touch-icon.png",
+        "sizes": "180x180"
+      }
+    ],
+    "appleCapable": "yes",
+    "appleTitle": "SutraZen",
+    "secureContext": true
+  },
+  "fourBrowserImageResponses": "200 image/png; exact uploaded bytes",
+  "javascriptErrors": [],
+  "preview": "CSS Apple rounded square and Android circular mask; not a physical launcher install",
+  "visualReview": "Apple rounded-square and Android circular CSS previews inspected; kitten face and lamp remain visible. Original assets unmodified.",
+  "limits": "No physical iOS/Android install test; no offline service worker or offline capability added.",
+  "publication": "Exact merge SHA, managed Pages result and normal-TLS live URLs are recorded in the release PR."
+}

@@ -1,3 +1,11 @@
+# 金袍小貓PWA主畫面圖示（2026-11-30）
+
+接續PR122 main `ace29bdd877034532f3bce9b4786273491ae227b`。依作者SutraZen_PWA_Icons.zip的README，四張game/icons PNG逐byte接入同名網址；不改畫、不重裁、不部署master大圖。原站尚無manifest，新增game/manifest.webmanifest，icons完整沿用附件any192／any512／maskable512三項；Apple180另在入口head宣告。id及start_url固定/game/、scope=/以涵蓋原/play/城池書架與根下14本、display=standalone、不鎖方向。新增mobile／apple capable、Apple title SutraZen與theme-color；未新增離線SW或修改既有導航／閱讀進度／音樂。play/worldmap-v4/index.html為source，照原build-game-entry.py重建/game/index.html，避免下一輪生成覆寫。
+
+原入口除新增PWA head外逐byte保持。四PNG尺寸、格式／來源SHA及icons示例相等已驗；Chromium普通profile的Page.getAppManifest無errors、Page.getInstallabilityErrors為空、四圖HTTP200 image/png，JS errors0；CSS Apple圓角／Android圓形預覽已檢視，臉與燈清楚。此為桌面預覽，未宣稱實體iPhone/iPad加入主畫面或Android launcher安裝已測。詳[精簡記錄](play/pwa-icons/validation-summary.json)。延續作者既有直接發布授權，exact-SHA Pages／正常TLS正式四圖與manifest結果記於PR。
+
+---
+
 # 兩首遊戲背景音樂依場景切換（2026-11-30）
 
 接續PR121 main `986f4e2ed9dac3db4936e9eaf39f97fcbdc45bd1`。作者提供「動畫與繪本65 BPM.wav」「地圖80 BPM.wav」，指定開始畫面、電車、從波旬揭面全頁跑馬燈起的結局、讀本與書架用65；其餘地圖／城池／一般地圖對話用80。最後戴面具波旬仍80，按觀看結局後才65，結尾經文保持65，到地圖才80／到書架65。原兩WAV各10602052bytes逐byte存assets/source；MP3各1441375bytes供網頁，60秒原速內容不裁改，完整來源／SHA／轉檔argv在play/audio/assets/provenance.json。原曲淡出保留，沒有宣稱無縫循環。
