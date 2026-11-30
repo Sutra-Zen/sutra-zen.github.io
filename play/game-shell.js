@@ -1,9 +1,9 @@
-import {exportJourneyBackup,restoreJourneyBackup,resetJourney} from './journey-save.js?v=vivid-world-1';
-import {cityStore} from './city/modules/store.js?v=vivid-world-1';
-import {store} from './collection/store.js?v=vivid-world-1';
-import {CATALOG_IDS} from './collection/catalog.js?v=vivid-world-1';
-import {GAME_UI as T} from './game-ui-text.js?v=vivid-world-1';
-import {renderGameNavigation,GAME_URLS} from './navigation.js?v=vivid-world-1';
+import {exportJourneyBackup,restoreJourneyBackup,resetJourney} from './journey-save.js?v=vivid-world-2';
+import {cityStore} from './city/modules/store.js?v=vivid-world-2';
+import {store} from './collection/store.js?v=vivid-world-2';
+import {CATALOG_IDS} from './collection/catalog.js?v=vivid-world-2';
+import {GAME_UI as T} from './game-ui-text.js?v=vivid-world-2';
+import {renderGameNavigation,GAME_URLS} from './navigation.js?v=vivid-world-2';
 export {GAME_URLS};
 const settingsIcon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z"/><path d="m9 3-1 3-3 1-2 3 2 2-1 3 2 3h3l2 3 3-1 2-2 3-1 2-3-2-2 1-3-2-3h-3l-2-3-3 1Z"/></svg>';
 function loadStyle(name){const href=new URL(name,import.meta.url).href;if(![...document.querySelectorAll('link[rel="stylesheet"]')].some(n=>n.href===href)){const link=document.createElement('link');link.rel='stylesheet';link.href=href;document.head.append(link);}}
@@ -29,7 +29,7 @@ export function initializeGameShell({active='map',onMap}={}){
  const dialog=document.createElement('dialog');dialog.className='game-settings';dialog.id='game-settings';dialog.setAttribute('aria-labelledby','game-settings-title');dialog.innerHTML=`<button class="game-settings__close" data-game-settings-close aria-label="${T.close}">×</button><h2 id="game-settings-title">${T.settingsTitle}</h2><p>${T.localSave}</p><p data-game-settings-status class="game-settings__status" role="status" hidden></p><div class="game-settings__actions"><a data-game-title href="${GAME_URLS.title}">${T.backToTitle}</a></div><section><h3>${T.saveTools}</h3><div class="game-settings__actions"><button data-game-backup>${T.backup}</button><label class="game-settings__file">${T.restore}<input data-game-import type="file" accept="application/json,.json"></label></div><div class="game-settings__actions"><button class="game-settings__danger" data-game-reset>${T.reset}</button></div></section><section><h3>${T.moreLinks}</h3><div class="game-settings__actions"><a href="${GAME_URLS.mindmap}">${T.originalMap}</a><a href="${GAME_URLS.site}">${T.originalSite}</a><a href="${GAME_URLS.sources}">${T.sources}</a></div></section><section data-game-display-section><h3>${T.displayTools}</h3><div class="game-settings__actions"><button data-game-fullscreen>${T.fullscreen}</button></div><p>${T.fullscreenNote}</p></section>`;
  document.body.append(dock,notice,dialog);let opener=null,visible=true,destroyed=false,music=null;
  // A missing/blocked music resource must never prevent the journey from loading.
- import('./audio/music.js?v=vivid-world-1').then(({initializeGameMusic})=>{
+ import('./audio/music.js?v=vivid-world-2').then(({initializeGameMusic})=>{
   // These legacy return aliases immediately redirect to their real document.
   if(active==='map'&&['#city','#shelf'].includes(location.hash))return;
   if(!destroyed)music=initializeGameMusic({scene:active==='shelf'?'shelf':'explore',settingsHost:dialog});

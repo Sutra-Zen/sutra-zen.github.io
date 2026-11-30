@@ -1,5 +1,5 @@
-import {LANDMARKS} from '../../play/worldmap-v4/data.js?v=vivid-world-1';
-import {createWorldGeography,createWorldShore} from './world-environment.js?v=bright-world-1';
+import {LANDMARKS} from '../../play/worldmap-v4/data.js?v=vivid-world-2';
+import {createWorldGeography,createWorldShore} from './world-environment.js?v=bright-world-2';
 
 /** Illustrated whole-world environment. Read the current terrain after the study
  * channel cuts, so paint, roots and flowers always follow the actual land volumes.
@@ -247,7 +247,7 @@ export function createArtEnvironment(THREE,{world,ruinAnchor,phone=false}){
   }
   const shoreStones=instances(pebbleGeo,stones.material,worldPebbles,'全世界岸石・陸側');shoreStones.castShadow=true;
   const shoreLayers=createWorldShore(THREE,geography,{phone});group.add(shoreLayers.group);
-  group.userData={kind:'full-world-illustrated-environment',version:'vivid-world-1',groundPlaneY:1.024,geographyMask:'current terrain shape paths after channel cuts; original mainland and six lake holes',treeAnchorsReused:originalTreeCount-removedTrees-relocatedTrees,originalTreeCount,treeReplacements:treeSources.length,relocatedTrees,removedTrees,addedRoadTrees,treeVariants:3,solidCanopies:treeSources.length,heroGrassClumps:grasses.length,worldGrassClumps:worldGrasses.length,flowers:allFlowers.length,floweringValley:{landmarkId:'fruition_valley',anchor:valley,flowers:valleyFlowers.length,raisedBanks:floweringBanks,sourcePixels:{minX:1424,maxX:1570,minY:490,maxY:673},rootSupport:'rendered terrain and bank triangles'},pebbles:pebbles.length+worldPebbles.length,pavers:pavers.length,lowMeadowBanks:hillSpecs.length,biomes};
+  group.userData={kind:'full-world-illustrated-environment',version:'vivid-world-2',groundPlaneY:1.024,geographyMask:'current terrain shape paths after channel cuts; original mainland and six lake holes',treeAnchorsReused:originalTreeCount-removedTrees-relocatedTrees,originalTreeCount,treeReplacements:treeSources.length,relocatedTrees,removedTrees,addedRoadTrees,treeVariants:3,solidCanopies:treeSources.length,heroGrassClumps:grasses.length,worldGrassClumps:worldGrasses.length,flowers:allFlowers.length,floweringValley:{landmarkId:'fruition_valley',anchor:valley,flowers:valleyFlowers.length,raisedBanks:floweringBanks,sourcePixels:{minX:1424,maxX:1570,minY:490,maxY:673},rootSupport:'rendered terrain and bank triangles'},pebbles:pebbles.length+worldPebbles.length,pavers:pavers.length,lowMeadowBanks:hillSpecs.length,biomes};
   function inspect(){let triangles=0,drawObjects=0;group.traverse(n=>{if(!n.isMesh)return;drawObjects++;triangles+=(n.geometry.index?n.geometry.index.count:n.geometry.attributes.position.count)/3*(n.isInstancedMesh?n.count:1);});return {...group.userData,triangles,drawObjects,treeLOD:{near:nearTrees,far:treeSources.length-nearTrees,updates:lodUpdates,phone,worldFixedLeaves:true},flowerLOD:{near:nearFlowers,far:allFlowers.length-nearFlowers,updates:flowerLODUpdates,phone,worldFixedPetals:true},geography:geography.inspect(),shore:shoreLayers.inspect()};}
   return {group,tick,inspect,geography};
 }

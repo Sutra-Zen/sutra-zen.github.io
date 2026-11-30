@@ -1,8 +1,8 @@
-import { CITY_SPOTS } from './data.js?v=vivid-world-1';
-import { CATALOG } from '../collection/catalog.js?v=vivid-world-1';
-import { store } from '../collection/store.js?v=vivid-world-1';
-import { deriveCityState, routeOrder } from '../route/selectors.js?v=vivid-world-1';
-import {renderCityRewards,renderRewardSourcePreview} from './city-rewards.js?v=vivid-world-1';
+import { CITY_SPOTS } from './data.js?v=vivid-world-2';
+import { CATALOG } from '../collection/catalog.js?v=vivid-world-2';
+import { store } from '../collection/store.js?v=vivid-world-2';
+import { deriveCityState, routeOrder } from '../route/selectors.js?v=vivid-world-2';
+import {renderCityRewards,renderRewardSourcePreview} from './city-rewards.js?v=vivid-world-2';
 
 // Image-relative display positions; actual artwork anchors remain separate.
 const POSITION = {

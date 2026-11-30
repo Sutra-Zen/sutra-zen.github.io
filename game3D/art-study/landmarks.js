@@ -1,5 +1,5 @@
-import {T} from '../../play/worldmap-v4/text.js?v=vivid-world-1';
-import {createWorldGeography} from './world-environment.js?v=bright-world-1';
+import {T} from '../../play/worldmap-v4/text.js?v=vivid-world-2';
+import {createWorldGeography} from './world-environment.js?v=bright-world-2';
 
 /** Complete-map architecture for the opt-in study. All models are true volume;
  * the original map IDs/1600×900 coordinates remain the authority. Geometry is

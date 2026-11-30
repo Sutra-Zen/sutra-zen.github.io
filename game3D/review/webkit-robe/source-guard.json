@@ -1,0 +1,556 @@
+{
+  "result": "pass",
+  "baseline": "f8a1f9515135795fd04ff88a90c93902f39f7aff",
+  "byteExactBaselineFiles": 2364,
+  "cacheOnlyFiles": [
+    "anapana/book/index.html",
+    "eightfold-path/book/index.html",
+    "five-aggregates/book/index.html",
+    "five-roots-powers/book/index.html",
+    "four-fruits-ten-fetters/book/index.html",
+    "four-jhanas/book/index.html",
+    "four-purities-six-recollections/book/index.html",
+    "four-truths/book/index.html",
+    "game/index.html",
+    "game3D/art-study/boot.js",
+    "game3D/art-study/environment.js",
+    "game3D/art-study/index.html",
+    "game3D/art-study/landmarks.js",
+    "game3D/boot.js",
+    "game3D/index.html",
+    "game3D/journey.js",
+    "game3D/preview.js",
+    "iddhipada/book/index.html",
+    "mindfulness/book/index.html",
+    "play/app.js",
+    "play/audio/music.js",
+    "play/city.js",
+    "play/city/city.js",
+    "play/city/index.html",
+    "play/city/inspection.html",
+    "play/city/inspection.js",
+    "play/city/modules/art.js",
+    "play/city/modules/catalog.js",
+    "play/city/modules/growth.js",
+    "play/city/modules/scene.js",
+    "play/city/modules/store.js",
+    "play/city/thoughts.js",
+    "play/collection/migrations.js",
+    "play/collection/reader-bridge.js",
+    "play/collection/store.js",
+    "play/ending/ending.js",
+    "play/game-shell.js",
+    "play/index.html",
+    "play/journey-save.js",
+    "play/navigation.js",
+    "play/opening/data.js",
+    "play/opening/opening.js",
+    "play/progress.js",
+    "play/prologue/data.js",
+    "play/prologue/prologue.js",
+    "play/reader-bridge.js",
+    "play/route/eligibility.js",
+    "play/route/metadata.js",
+    "play/route/selectors.js",
+    "play/sources.html",
+    "play/story/data.js",
+    "play/story/dialogue.js",
+    "play/story/doubt-stage.js",
+    "play/story/flow.js",
+    "play/story/pending.js",
+    "play/story/store.js",
+    "play/title-review.js",
+    "play/title-screen.js",
+    "play/visual-v2/city-tactics.js",
+    "play/visual-v2/index.html",
+    "play/visual-v2/network.js",
+    "play/visual-v2/preview.js",
+    "play/visual-v2/shelf.html",
+    "play/visual-v2/shelf.js",
+    "play/worldmap-v4/completion-feedback.js",
+    "play/worldmap-v4/data.js",
+    "play/worldmap-v4/harbor-castle.js",
+    "play/worldmap-v4/index.html",
+    "play/worldmap-v4/worldmap.js",
+    "right-effort/book/index.html",
+    "seven-factors/book/index.html",
+    "six-senses/book/index.html",
+    "twelve-links/book/index.html"
+  ],
+  "semanticRuntimeFiles": [
+    "game3D/art-study/materials.js"
+  ],
+  "protectedFaceFurAndClothFunctionsByteExact": true,
+  "checks": [
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "scripts/build-game-entry.py",
+        "--check"
+      ],
+      "exit": 0,
+      "output": "/game/ immersive shell shares runtime/data; absolute URLs, title readiness and hidden art-review controls: OK\n"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "game3D/art-study/boot.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "game3D/art-study/environment.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "game3D/art-study/landmarks.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "game3D/boot.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "game3D/journey.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "game3D/preview.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/app.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/audio/music.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/city.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/city/city.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/city/inspection.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/city/modules/art.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/city/modules/catalog.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/city/modules/growth.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/city/modules/scene.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/city/modules/store.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/city/thoughts.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/collection/migrations.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/collection/reader-bridge.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/collection/store.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/ending/ending.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/game-shell.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/journey-save.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/navigation.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/opening/data.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/opening/opening.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/progress.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/prologue/data.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/prologue/prologue.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/reader-bridge.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/route/eligibility.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/route/metadata.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/route/selectors.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/story/data.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/story/dialogue.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/story/doubt-stage.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/story/flow.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/story/pending.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/story/store.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/title-review.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/title-screen.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/visual-v2/city-tactics.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/visual-v2/network.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/visual-v2/preview.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/visual-v2/shelf.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/worldmap-v4/completion-feedback.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/worldmap-v4/data.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/worldmap-v4/harbor-castle.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/worldmap-v4/worldmap.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "game3D/art-study/materials.js"
+      ],
+      "exit": 0,
+      "output": ""
+    }
+  ],
+  "errors": []
+}

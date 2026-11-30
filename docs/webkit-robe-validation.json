@@ -1,0 +1,60 @@
+{
+  "result": "pass",
+  "baseline": "f8a1f9515135795fd04ff88a90c93902f39f7aff",
+  "branch": "fix/webkit-robe-materials",
+  "version3D": "bright-world-2",
+  "versionSharedGame": "vivid-world-2",
+  "problem": "Two robe ribbons have no UV. Sampled fibre/bump maps made their panels black in WebKitGTK.",
+  "fix": "Keep original gold pigment, no derived UV-dependent textures/shader for UV-less meshes. Distinct cache role prevents UV/non-UV material reuse.",
+  "protected": "Original model/geometry/light, all35 UV-bearing meshes, original painted-dot eye texture and fur/cloth map generation, all story/gameplay/reader/manifest/media content.",
+  "sourceGuard": {
+    "result": "pass",
+    "byteExactFiles": 2364,
+    "queryOnlyFiles": 73,
+    "semanticRuntimeFiles": [
+      "game3D/art-study/materials.js"
+    ],
+    "evidence": "../game3D/review/webkit-robe/source-guard.json"
+  },
+  "CPU": "../game3D/review/webkit-robe/cpu-validation.json",
+  "WebKitGTK": {
+    "result": "pass",
+    "notPhysicalSafari": true,
+    "sameCameraActualScreenshotBlackPixels": {
+      "sameViewport": [
+        1180,
+        862
+      ],
+      "catROI": [
+        550,
+        330,
+        690,
+        525
+      ],
+      "oldExactBlackPixels": 275,
+      "fixedExactBlackPixels": 0,
+      "method": "RGB count on actual same-camera WebKit screenshots; no screenshot repainting"
+    },
+    "turnedWithoutProgressWrites": true,
+    "sourceStable": true,
+    "evidence": "../game3D/review/webkit-robe/webkit-validation.json",
+    "screenshots": [
+      "../game3D/review/webkit-robe/webkit-close.png",
+      "../game3D/review/webkit-robe/webkit-turned.png"
+    ]
+  },
+  "Chromium": {
+    "result": "pass",
+    "eyesAndSingleCatUnchanged": true,
+    "javascriptErrors": [],
+    "httpErrors": [],
+    "evidence": "../game3D/review/webkit-robe/chromium-validation.json",
+    "screenshot": "../game3D/review/webkit-robe/chromium-close.png"
+  },
+  "earlierUnchangedFlowEvidence": "vivid-world-validation.json",
+  "limitations": [
+    "Physical Safari/installed PWA and device GPU performance remain untested.",
+    "Production WebKitWebDriver JavaScript bridge can time out; native X11 input/GDK screenshots are used for live smoke checks without insecure TLS overrides."
+  ],
+  "release": "Exact merge SHA, managed main/root Pages and normal-TLS public bytes/native live proof recorded in publication PR."
+}

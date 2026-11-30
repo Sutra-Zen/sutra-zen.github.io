@@ -1,6 +1,6 @@
 # 完整立體世界
 
-目前版本：`bright-world-1`。保留入口 `/game3D/art-study/?v=bright-world-1` 與主入口 `/game3D/?v=bright-world-1` 使用同一套完整世界與介面；兩處皆載入完整美術，沒有原版對照切換。一般操作及遊戲銜接見[立體山海旅程](../README.md)。
+目前版本：`bright-world-2`。保留入口 `/game3D/art-study/?v=bright-world-2` 與主入口 `/game3D/?v=bright-world-2` 使用同一套完整世界與介面；兩處皆載入完整美術，沒有原版對照切換。一般操作及遊戲銜接見[立體山海旅程](../README.md)。
 
 ## 目前美術
 
@@ -16,7 +16,7 @@
 
 點地標只選取並移近鏡頭。明確按主線／複習按鈕才交回既有2D對話與閱讀流程；遊覽不寫進度或越級解鎖。原2D地圖的「3D進入」在同一視窗開啟主入口，底部「2D地圖」可返回；音樂仍只在設定開關。
 
-在repo根目錄用 `python3 -m http.server 3040 --bind 0.0.0.0`，開啟 `http://localhost:3040/game3D/art-study/?v=bright-world-1`。無需建置或外部CDN；ESM需經HTTP載入。
+在repo根目錄用 `python3 -m http.server 3040 --bind 0.0.0.0`，開啟 `http://localhost:3040/game3D/art-study/?v=bright-world-2`。無需建置或外部CDN；ESM需經HTTP載入。
 
 ## 驗證與限制
 
@@ -25,3 +25,5 @@
 目前是可操作的立體地圖，尚無角色自由行走或即時鏡面反射。Chromium／WebKitGTK及手機、iPad尺寸模擬不等於實體Safari，也不代表實際裝置FPS。
 
 [早期局部樣板驗證](../../docs/game3D-art-study-validation.json)、[其截圖記錄](review/capture.json)，以及[先前全世界驗證](../../docs/city-full-world-art-validation.json)、[其截圖記錄](review/full-world/capture.json)均保留為歷史證據；其中兩貓、舊配色與對照入口屬當時版本。
+
+WebKit衣襟修正：兩片沒有UV的金色衣襟保持原色／霧面，不加入凹凸貼圖；其餘表面及角色造型不變。詳[聚焦驗證](../../docs/webkit-robe-validation.json)。

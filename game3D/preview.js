@@ -3,9 +3,9 @@ import {OrbitControls} from './vendor/OrbitControls.js';
 import {createWorld} from './world.js?v=preview-1';
 import {createRuin} from './ruin.js?v=preview-1';
 import {createKitten} from './kitten.js?v=dot-eyes-1';
-import {LANDMARKS,WORLD} from '../play/worldmap-v4/data.js?v=vivid-world-1';
-import {initializeGameShell} from '../play/game-shell.js?v=vivid-world-1';
-import {journeyFor,MAINLINE_URL} from './journey.js?v=vivid-world-1';
+import {LANDMARKS,WORLD} from '../play/worldmap-v4/data.js?v=vivid-world-2';
+import {initializeGameShell} from '../play/game-shell.js?v=vivid-world-2';
+import {journeyFor,MAINLINE_URL} from './journey.js?v=vivid-world-2';
 
 const DESCRIPTIONS={
   truth_wheel_ruin:{title:'法輪遺跡',kicker:'第一站 · 四聖諦',copy:'小貓在法輪旁等你，一起走近旅程的起點。',height:5.7},
@@ -48,12 +48,12 @@ export async function startPreview({unavailable,artStudy=false}){
   let artPresentation=null,artEnvironment=null,artMaterials=null,artCharacters=null,artLandmarks=null,terrainChannels=null;
   if(artStudy){
     const [{createArtPresentation},{createArtEnvironment},{applyArtMaterials},characters,landmarkModule,terrainModule]=await Promise.all([
-      import('./art-study/presentation.js?v=bright-world-1'),
-      import('./art-study/environment.js?v=bright-world-1'),
-      import('./art-study/materials.js?v=bright-world-1'),
-      import('./art-study/characters.js?v=bright-world-1'),
-      import('./art-study/landmarks.js?v=bright-world-1'),
-      import('./art-study/terrain-channels.js?v=bright-world-1'),
+      import('./art-study/presentation.js?v=bright-world-2'),
+      import('./art-study/environment.js?v=bright-world-2'),
+      import('./art-study/materials.js?v=bright-world-2'),
+      import('./art-study/characters.js?v=bright-world-2'),
+      import('./art-study/landmarks.js?v=bright-world-2'),
+      import('./art-study/terrain-channels.js?v=bright-world-2'),
     ]);
     terrainChannels=terrainModule.applyTerrainChannels(THREE,{world,landmarks:LANDMARKS,phone});
     artLandmarks=landmarkModule.createWorldLandmarks(THREE,{world,landmarks:LANDMARKS,phone});
@@ -246,6 +246,6 @@ export async function startPreview({unavailable,artStudy=false}){
       headPose:{pitch:headRig.rotation.x,yaw:headRig.rotation.y,tilt:headRig.rotation.z,ears:ears.map(ear=>ear.rotation.y),moving:headMoving,matrixWorld:headSurface.matrixWorld.toArray()},
       companion:null,actors:{standing:1,walking:0,companionShadow:0},rendering:{drawCount,idleIntervalMs:125},
       artStudy:artStudy?{terrainChannels:terrainChannels.inspect(),landmarks:artLandmarks.inspect(),characters:artCharacters.inspect(),presentation:artPresentation.inspect(),environment:artEnvironment.inspect(),materials:artMaterials.inspect(),actorShadow:null}:false,
-      version:'bright-world-1',threeRevision:THREE.REVISION,mainlineURL:MAINLINE_URL}),
+      version:'bright-world-2',threeRevision:THREE.REVISION,mainlineURL:MAINLINE_URL}),
   });
 }

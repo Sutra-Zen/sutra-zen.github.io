@@ -1,6 +1,6 @@
-import {cityStore} from '../city/modules/store.js?v=vivid-world-1';
-import {renderSprite} from '../city/modules/scene.js?v=vivid-world-1';
-import {MODULE_UI as U} from '../city/modules/text.js?v=vivid-world-1';
+import {cityStore} from '../city/modules/store.js?v=vivid-world-2';
+import {renderSprite} from '../city/modules/scene.js?v=vivid-world-2';
+import {MODULE_UI as U} from '../city/modules/text.js?v=vivid-world-2';
 
 const escape=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 export function compactCompletionFeedback(id,state){

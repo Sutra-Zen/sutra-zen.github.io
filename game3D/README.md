@@ -1,6 +1,6 @@
 # SutraZen 立體山海旅程
 
-目前版本：`bright-world-1`。`/game3D/?v=bright-world-1` 與保留的 `/game3D/art-study/?v=bright-world-1` 都開啟同一套完整、鮮艷的立體世界。原 `/game/` 仍提供2D地圖；「3D進入」在同一視窗開啟立體地圖，底部「2D地圖」可返回。
+目前版本：`bright-world-2`。`/game3D/?v=bright-world-2` 與保留的 `/game3D/art-study/?v=bright-world-2` 都開啟同一套完整、鮮艷的立體世界。原 `/game/` 仍提供2D地圖；「3D進入」在同一視窗開啟立體地圖，底部「2D地圖」可返回。
 
 ## 操作
 
@@ -21,9 +21,9 @@
 
 ## 本地預覽與保護範圍
 
-在repo根目錄執行 `python3 -m http.server 3040 --bind 0.0.0.0`，開啟 `http://localhost:3040/game3D/?v=bright-world-1`。若3040已在提供本repo，直接沿用。ESM需經HTTP載入，不能以file://直接開啟；無需建置或外部CDN，Three.js r180的MIT授權與來源SHA在 `vendor/`。
+在repo根目錄執行 `python3 -m http.server 3040 --bind 0.0.0.0`，開啟 `http://localhost:3040/game3D/?v=bright-world-2`。若3040已在提供本repo，直接沿用。ESM需經HTTP載入，不能以file://直接開啟；無需建置或外部CDN，Three.js r180的MIT授權與來源SHA在 `vendor/`。
 
-3D只讀既有旅程資格，不複製主線引擎，也不寫入完成、seen、pending或2D鏡頭。主線交由原 `/game/?v=vivid-world-1&story=required&focus=current#map` 逐段恢復；複習仍由原reader bridge驗資格。原書文、經文、插畫、音檔、存檔schema、PWA manifest與圖示保留；共享遊戲依賴使用 `vivid-world-1`，兩個3D入口使用同一份PWA設定。
+3D只讀既有旅程資格，不複製主線引擎，也不寫入完成、seen、pending或2D鏡頭。主線交由原 `/game/?v=vivid-world-2&story=required&focus=current#map` 逐段恢復；複習仍由原reader bridge驗資格。原書文、經文、插畫、音檔、存檔schema、PWA manifest與圖示保留；共享遊戲依賴使用 `vivid-world-2`，兩個3D入口使用同一份PWA設定。
 
 此版是可操作的立體地圖，尚無角色自由行走；鏡面使用天空貼圖，沒有即時場景反射。本輪環境、檢查範圍與具體結果見[驗證記錄](../docs/vivid-world-validation.json)。桌面Chromium／WebKitGTK及手機、iPad尺寸模擬不等於實體Safari，也不能用軟體WebGL數字推估裝置FPS；正式發布狀態以實際Pages與版本證據為準。
 
@@ -36,3 +36,5 @@
 - [已停用四腳伴貓的驗證](../docs/game3D-running-kitten-validation.json)與[截圖記錄](review/running-kitten/capture.json)。
 - [早期局部美術樣板驗證](../docs/game3D-art-study-validation.json)與[截圖記錄](art-study/review/capture.json)。
 - [先前全世界美術驗證](../docs/city-full-world-art-validation.json)與[截圖記錄](art-study/review/full-world/capture.json)。
+
+WebKit衣襟修正：兩片沒有UV的金色衣襟保持原色／霧面，不加入凹凸貼圖；其餘表面及角色造型不變。詳[聚焦驗證](../docs/webkit-robe-validation.json)。
