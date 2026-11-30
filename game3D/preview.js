@@ -3,9 +3,9 @@ import {OrbitControls} from './vendor/OrbitControls.js';
 import {createWorld} from './world.js?v=preview-1';
 import {createRuin} from './ruin.js?v=preview-1';
 import {createKitten} from './kitten.js?v=dot-eyes-1';
-import {LANDMARKS,WORLD} from '../play/worldmap-v4/data.js?v=vivid-world-2';
-import {initializeGameShell} from '../play/game-shell.js?v=vivid-world-2';
-import {journeyFor,MAINLINE_URL} from './journey.js?v=vivid-world-2';
+import {LANDMARKS,WORLD} from '../play/worldmap-v4/data.js?v=scenic-game-1';
+import {initializeGameShell} from '../play/game-shell.js?v=scenic-game-1';
+import {journeyFor,MAINLINE_URL} from './journey.js?v=scenic-game-1';
 
 const DESCRIPTIONS={
   truth_wheel_ruin:{title:'法輪遺跡',kicker:'第一站 · 四聖諦',copy:'小貓在法輪旁等你，一起走近旅程的起點。',height:5.7},
@@ -45,23 +45,27 @@ export async function startPreview({unavailable,artStudy=false}){
   const ruin=createRuin(THREE);ruin.position.copy(ruinAnchor);scene.add(ruin);
   const kitten=createKitten(THREE);kitten.position.copy(ruinAnchor).add(new THREE.Vector3(2.4,0,1.2));
   kitten.rotation.y=-.11;scene.add(kitten);
-  let artPresentation=null,artEnvironment=null,artMaterials=null,artCharacters=null,artLandmarks=null,terrainChannels=null;
+  let artPresentation=null,artEnvironment=null,artMaterials=null,artCharacters=null,artLandmarks=null,terrainChannels=null,scenicTerrain=null;
   if(artStudy){
-    const [{createArtPresentation},{createArtEnvironment},{applyArtMaterials},characters,landmarkModule,terrainModule]=await Promise.all([
-      import('./art-study/presentation.js?v=bright-world-2'),
-      import('./art-study/environment.js?v=bright-world-2'),
-      import('./art-study/materials.js?v=bright-world-2'),
-      import('./art-study/characters.js?v=bright-world-2'),
-      import('./art-study/landmarks.js?v=bright-world-2'),
-      import('./art-study/terrain-channels.js?v=bright-world-2'),
+    const [{createArtPresentation},{createArtEnvironment},{applyArtMaterials},characters,landmarkModule,terrainModule,scenicModule]=await Promise.all([
+      import('./art-study/presentation.js?v=scenic-world-1'),
+      import('./art-study/environment.js?v=scenic-world-1'),
+      import('./art-study/materials.js?v=scenic-world-1'),
+      import('./art-study/characters.js?v=scenic-world-1'),
+      import('./art-study/landmarks.js?v=scenic-world-1'),
+      import('./art-study/terrain-channels.js?v=scenic-world-1'),
+      import('./art-study/scenic-terrain.js?v=scenic-world-1'),
     ]);
     terrainChannels=terrainModule.applyTerrainChannels(THREE,{world,landmarks:LANDMARKS,phone});
-    artLandmarks=landmarkModule.createWorldLandmarks(THREE,{world,landmarks:LANDMARKS,phone});
+    scenicTerrain=scenicModule.createScenicTerrain(THREE,{world,landmarks:LANDMARKS,phone});scene.add(scenicTerrain.group);scenicTerrain.group.userData.landmarkId='fruition_valley';
+    artLandmarks=landmarkModule.createWorldLandmarks(THREE,{world,landmarks:LANDMARKS,phone,scenicTerrain});
     scene.add(artLandmarks.group);Object.assign(world.anchors,artLandmarks.anchors);Object.assign(descriptions,artLandmarks.descriptions);
+    const fruition=world.anchors.fruition_valley,fruitionHeight=scenicTerrain.heightAt(fruition.x,fruition.z);
+    if(Number.isFinite(fruitionHeight)){fruition.y=fruitionHeight;descriptions.fruition_valley.height=scenicTerrain.inspect().height.max-fruitionHeight+1.25;descriptions.fruition_valley.targetElevation=0;}
     artCharacters=characters.applyArtCharacters(THREE,{kitten,companionGroup:null});
     artMaterials=applyArtMaterials(THREE,{scene,world,ruin,kitten,companionGroup:null,phone});
-    artEnvironment=createArtEnvironment(THREE,{scene,world,ruinAnchor,phone});
-    scene.add(artEnvironment.group);
+    artEnvironment=createArtEnvironment(THREE,{scene,world,ruinAnchor,phone,scenicTerrain});
+    scene.add(artEnvironment.group);if(artEnvironment.bambooGrove?.group)artEnvironment.bambooGrove.group.userData.landmarkId='breathing_grove';
     artPresentation=createArtPresentation(THREE,{scene,renderer,sun,fill,phone});
   }
   const headRig=kitten.getObjectByName('kitten-head-pose');
@@ -108,8 +112,7 @@ export async function startPreview({unavailable,artStudy=false}){
     button.addEventListener('click',event=>{if(event.detail!==0&&press?.moved){event.preventDefault();press=null;return;}press=null;selectLandmark(id);});
     labelHost.append(button);labels.set(id,button);
   }
-  const shell=initializeGameShell({active:'map',onMap:()=>showOverview()});
-  document.querySelector('[data-game-nav="map"]').href=new URL('./',import.meta.url).href;
+  const shell=initializeGameShell({active:'map',onMap:()=>showOverview(),mapMode:'3d'});
   const primary=document.createElement('div');primary.className='p3d-journey';
   const continueButton=document.createElement('button');continueButton.type='button';continueButton.textContent='接續原有主線';
   continueButton.addEventListener('click',()=>location.assign(MAINLINE_URL));primary.append(continueButton);shell.mountMapControls({primary});
@@ -149,7 +152,7 @@ export async function startPreview({unavailable,artStudy=false}){
   function overviewPosition(){
     const aspect=camera.aspect,tan=Math.tan(THREE.MathUtils.degToRad(camera.fov/2)),dir=new THREE.Vector3(0,artStudy?1.35:.9,1).normalize();
     const up=new THREE.Vector3(0,dir.z,-dir.y),center=new THREE.Vector3(0,0,0);let distance=0;
-    for(const x of [-85,85])for(const y of [0,7])for(const z of [-44,46]){
+    for(const x of [-85,85])for(const y of [0,12])for(const z of [-44,46]){
       const v=new THREE.Vector3(x,y,z);distance=Math.max(distance,v.dot(dir)+Math.max(Math.abs(x)/(tan*aspect),Math.abs(v.dot(up))/tan));
     }
     return {position:center.clone().addScaledVector(dir,distance*(artStudy?1.06:1.17)),target:center};
@@ -166,9 +169,11 @@ export async function startPreview({unavailable,artStudy=false}){
   function selectLandmark(id){
     if(!descriptions[id])return;
     if(id==='truth_wheel_ruin'){ruinView(false);return;}
-    selected=id;updateCard();const target=anchor(id).add(new THREE.Vector3(0,id==='aggregates_lake'?.5:2,0));
+    selected=id;updateCard();const target=anchor(id).add(new THREE.Vector3(0,descriptions[id].targetElevation??(id==='aggregates_lake'?.5:2),0));
     const offset=id==='aggregates_lake'?new THREE.Vector3(12,17,20):new THREE.Vector3(11,10,18);
     if(camera.aspect<.8)offset.multiplyScalar(1.15);
+    const radius=descriptions[id].fitRadius;
+    if(radius){const vertical=THREE.MathUtils.degToRad(camera.fov/2),horizontal=Math.atan(Math.tan(vertical)*camera.aspect),distance=radius/Math.sin(Math.min(vertical,horizontal))*1.12;offset.setLength(Math.max(offset.length(),distance));}
     shadowFocus(target);moveTo(target.clone().add(offset),target,'landmark');
   }
   function zoom(factor){cancelTween();const offset=camera.position.clone().sub(controls.target),distance=THREE.MathUtils.clamp(offset.length()*factor,controls.minDistance,controls.maxDistance);camera.position.copy(controls.target).add(offset.setLength(distance));setViewName('custom');controls.update();}
@@ -189,7 +194,17 @@ export async function startPreview({unavailable,artStudy=false}){
     if(first?.moved||multi)suppressUntil=performance.now()+300;
     if(down.size===0)multi=false;if(skip)return;
     const r=renderer.domElement.getBoundingClientRect();pointer.set((event.clientX-r.left)/r.width*2-1,-(event.clientY-r.top)/r.height*2+1);
-    raycaster.setFromCamera(pointer,camera);const hit=raycaster.intersectObjects(hitTargets,false)[0];if(hit)selectLandmark(hit.object.userData.landmarkId);
+    raycaster.setFromCamera(pointer,camera);
+    // Pick the visible enlarged buildings and relief before the original small
+    // fallback spheres, so neighboring gardens do not steal each other's taps.
+    const physical=[artLandmarks?.group,scenicTerrain?.group,artEnvironment?.bambooGrove?.group].filter(Boolean);let picked=null;
+    for(const hit of raycaster.intersectObjects(physical,true)){
+      if(!hit.object.visible)continue;picked=artLandmarks?.pickLandmark?.(hit)||null;
+      for(let node=hit.object;!picked&&node;node=node.parent)picked=node.userData?.landmarkId||null;
+      if(picked&&descriptions[picked])break;picked=null;
+    }
+    if(!picked)picked=raycaster.intersectObjects(hitTargets,false)[0]?.object.userData.landmarkId;
+    if(picked)selectLandmark(picked);
   },{capture:true});
   renderer.domElement.addEventListener('pointercancel',event=>{down.delete(event.pointerId);multi=false;suppressUntil=performance.now()+300;});
   renderer.domElement.addEventListener('keydown',event=>{if(event.key==='+'||event.key==='='){event.preventDefault();zoom(.85);}if(event.key==='-'){event.preventDefault();zoom(1.15);}if(event.key==='Home'){event.preventDefault();showOverview();}});
@@ -204,7 +219,7 @@ export async function startPreview({unavailable,artStudy=false}){
   renderer.domElement.addEventListener('webglcontextlost',event=>{event.preventDefault();disposed=true;cancelAnimationFrame(frame);unavailable();});
   function placeLabels(){
     const r=host.getBoundingClientRect(),mobile=r.width<650;
-    const obstacles=[...document.querySelectorAll('.p3d-views,.p3d-places,.p3d-north,.p3d-camera-tools,.p3d-card')].map(n=>n.getBoundingClientRect()).filter(b=>b.width&&b.height);
+    const obstacles=[...document.querySelectorAll('.p3d-views,.p3d-places,.p3d-north,.p3d-camera-tools,.p3d-card,#game-map-menu:not([hidden])')].map(n=>n.getBoundingClientRect()).filter(b=>b.width&&b.height);
     const occupied=[];
     const labelEntries=artStudy?[...labels].sort(([a],[b])=>(a===selected?-1:b===selected?1:0)):labels;
     for(const [id,button]of labelEntries){
@@ -246,7 +261,7 @@ export async function startPreview({unavailable,artStudy=false}){
       wheelThickness:.59,kitten:kitten.userData,render:{calls:renderer.info.render.calls,triangles:renderer.info.render.triangles,geometries:renderer.info.memory.geometries,pixelRatio:renderer.getPixelRatio()},
       headPose:{pitch:headRig.rotation.x,yaw:headRig.rotation.y,tilt:headRig.rotation.z,ears:ears.map(ear=>ear.rotation.y),moving:headMoving,matrixWorld:headSurface.matrixWorld.toArray()},
       companion:null,actors:{standing:1,walking:0,companionShadow:0},rendering:{drawCount,idleIntervalMs:125},
-      artStudy:artStudy?{terrainChannels:terrainChannels.inspect(),landmarks:artLandmarks.inspect(),characters:artCharacters.inspect(),presentation:artPresentation.inspect(),environment:artEnvironment.inspect(),materials:artMaterials.inspect(),actorShadow:null}:false,
-      version:'bright-world-2',uiVersion:'restored-ui-1',threeRevision:THREE.REVISION,mainlineURL:MAINLINE_URL}),
+      artStudy:artStudy?{scenicTerrain:scenicTerrain.inspect(),terrainChannels:terrainChannels.inspect(),landmarks:artLandmarks.inspect(),characters:artCharacters.inspect(),presentation:artPresentation.inspect(),environment:artEnvironment.inspect(),materials:artMaterials.inspect(),actorShadow:null}:false,
+      version:'scenic-world-1',uiVersion:'scenic-world-1',threeRevision:THREE.REVISION,mainlineURL:MAINLINE_URL}),
   });
 }

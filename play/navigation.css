@@ -5,3 +5,6 @@
 @media(min-width:1150px){.game-dock .sz-game-nav__link{flex-direction:row;gap:6px;min-width:72px}.game-dock .sz-game-nav__link span{font-size:15px}}
 @media(max-width:600px){.game-dock .sz-game-nav{gap:1px}.game-dock .sz-game-nav__link{min-width:48px;padding-inline:5px}.game-dock .sz-game-nav__link span{font-size:12px}.game-dock .sz-game-nav__icon{width:23px;height:23px}}
 @media(max-height:450px){.game-dock .sz-game-nav__link{height:52px;flex-direction:row;gap:4px;min-width:62px}.game-dock .sz-game-nav__icon{width:21px;height:21px}}
+
+/* The map choice trigger keeps the original navigation slot and hit area. */
+.sz-game-nav__map{position:relative;font:inherit;cursor:pointer}.sz-game-nav__map::after{content:"⌃";position:absolute;right:4px;top:4px;font:10px/1 sans-serif;opacity:.85}.sz-game-nav__map[aria-expanded=true]::after{transform:rotate(180deg)}

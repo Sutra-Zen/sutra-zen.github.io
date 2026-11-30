@@ -1,0 +1,490 @@
+{
+  "result": "pass",
+  "engine": "Chromium156 ANGLE SwiftShader; desktop/phone viewport emulation, not physical Safari/deviceFPS",
+  "dateUTC": "2026-11-30T15:03:49Z",
+  "sourceStable": true,
+  "sourceSHA256": {
+    "game3D/art-study/actor-shadow.js": "6471675faa5db8be0f2392951a209699ca5f330db143e644cb1fb98b27ed5404",
+    "game3D/art-study/boot.js": "3ab6080ad54baf6d404fc4fdf13e487aac8f3cc86896756a7847bb5a29f23fc5",
+    "game3D/art-study/characters.js": "a53c221731e1ff23e624bd5bff6c4cedb1358e23791536ec258cc62394d48d0d",
+    "game3D/art-study/environment.js": "3e7de9ebaee42e509d5626749c1a555a385a20bcdd7f7776ad8f9f8e8c76eb8b",
+    "game3D/art-study/flora-detail.js": "676e682bba182018e2ab9f6542a489baa0c1fbe3099c41274bf5eb488c527741",
+    "game3D/art-study/grand-architecture.js": "09afd2f07f7eec7ce9dcc53033d8ec7e408cd43936b0ded54f71c11c57a36c26",
+    "game3D/art-study/index.html": "479371b35582b98a473bda1dd63cbb4e1b790631c7e924106bbfbe7590853516",
+    "game3D/art-study/landmarks.js": "b785cbe71ba6c6dc72533f981767f538fcca04b73e84b013227d0f1926decd0e",
+    "game3D/art-study/materials.js": "bbe92c7cb09f54c3eb6836ea6dd01214acf401489d951c50647ed757e1153959",
+    "game3D/art-study/presentation.js": "8f2286127783735503e761876c9127f3ba355a779701b707236a10b8a751ce42",
+    "game3D/art-study/scenic-terrain.js": "12bb9c9d75143def8e7d0ee6f2ff5746b631f476894a907d07445f7c702ca548",
+    "game3D/art-study/terrain-channels.js": "f42555cdb46fd6cb54f7ad53d52d3ac75b624a915e70a582c7a44a237b363fce",
+    "game3D/art-study/world-environment.js": "fb30e6c1fcccc1c8fa7fc2296f60d73af4978f3bf5fe0cfb9b905b829048c8f0",
+    "game3D/art-study/world-study.css": "58e981530c5439b2d22f5310ffae754645f1680f395496f08f4d37a83dda114b",
+    "game3D/boot.js": "b2ff31b597354f37d86fc880e593347d343ea5049d81d882d6915805580df4ce",
+    "game3D/index.html": "88db44e792d9b8cdf224dca0184b3bfc5236072548cf6c2a181637d7333cd247",
+    "game3D/journey.js": "50696580aab7884f691db0bae0f566b81304d3ccb86fe66163253d9f19ec1c90",
+    "game3D/kitten.js": "e9984f413b428fa4d0b9610a916ed1cda5251bca169f4cc912b07fc96bcf5345",
+    "game3D/preview.css": "760edc896efc2f5ab0cbed9fe4c35f842a90b5ff56db67c593f86a61818b87b7",
+    "game3D/preview.js": "3844dad69a6d0feb82bc665339e0c22beb7557f41caaa061360674ba62c4936b",
+    "game3D/ruin.js": "b866b32a226b22550b9a375061771bdf6da57e7853caea262fe9a6204ca2f98d",
+    "game3D/running-kitten.js": "d5959f9b5a5ab5a49d060c53ada951cef336223181978d60aab1f74f739c4b23",
+    "game3D/world.js": "dca51581f3bb5589b331f0e2ef1b87668f435c93ce07de17ac5c2916f9dbc0dd",
+    "play/app.js": "8e30915d2c7f414cc2a19ee598dadd2bcdeb6349f555c263d0f60c9fcd871a24",
+    "play/audio/music.css": "b2c360838c337cd14e73a24ccc5a55f16e9ff9c7f49136ba250df75b071f7432",
+    "play/audio/music.js": "d6659ba1f8460d9722853a937e15e7d90a03c826b3ea25238a9583e651711637",
+    "play/books.js": "e8d97273d1dcc072f9121c4edebad245a7202b1f249e0c0b3cac22cad11a035a",
+    "play/city/city.css": "9b670e261c51c6fc08f8c39832c7003bbed361ac72621bce98febf79183f83e7",
+    "play/city/city.js": "91a2746a85ed970614c67ddfd40b51e65d5d0dc10fda7c7e39c88746c949b2e0",
+    "play/city/explanations.js": "ddc75bd9bae0edef3715317e956aaec08c999f60ccde5b74f602d46ded1df02c",
+    "play/city/index.html": "2ab56e30dd6b9e6dc5953aed2046b6687915cd3f33ad1e50f80653ac76f7e5c7",
+    "play/city/inspection.html": "873c7c13b4cb931e8920fd7d168b8b88354d814473a0613cc0246602d4bfc1fc",
+    "play/city/inspection.js": "a644714d2c662edb45f7829cd8fb90d0ea98d82808f080f0260e8428d8047c6d",
+    "play/city/modules/art.js": "5d398a8d136d39be749754c66957066e5e3e30f4a7b8a85bbcc8a408684722c8",
+    "play/city/modules/catalog.js": "f70d84b15516f5a50d061f94db170782fbd9a9a5ed8137190a8b7264744de7a2",
+    "play/city/modules/growth.js": "9c178e3686c8185d3aa7a141b4e45ea851c4ab60f248008b5425a82ea3248af9",
+    "play/city/modules/scene.css": "f661a84889fcdfa010b1dd03f61d1c3f5dc2755fdb2fc4f026678baacab86b58",
+    "play/city/modules/scene.js": "21458105f01a458730a3d1f1955ebbf4c6f9a8dec454237d7b7dd57a116cef00",
+    "play/city/modules/store.js": "4b40e46889b0cdc90d489dcb4b256084162a84e018b252a82a21c94939322ca3",
+    "play/city/modules/text.js": "bce5332d1598b9f95677fc391b86c14c08b6f066543f8591713d595d526baea1",
+    "play/city/text.js": "bca7f67210c3aa0680d6143cb44cf25dafaf49df0f55568d845220f99d12a8bd",
+    "play/city/thoughts.css": "b5c22e63eaca2c7bee948aaaebbd9aef096a9d9c95cd1cfb209a8c528c73eb52",
+    "play/city/thoughts.js": "bd4aeba570858b167890e0a994071f1f547946eaa5646838058632943ab03fec",
+    "play/city.css": "4fd404eeab6d0f5ce9517bd0ca31d22ab69dd2bc310eeafea41d96dad47222c7",
+    "play/city.js": "500203950be16c2bba13febd8b664bd48bbe832bddf2059b8bdc29cf3c268fa1",
+    "play/collection/catalog.js": "a2c7bcc11cb7a724765be18f08a0443614bd724945b421fbb7d2dfeda5d1dab4",
+    "play/collection/migrations.js": "6fdb5d9a681f2034464349dcab49b747d3d33aed8be4ba40d8802694021ee341",
+    "play/collection/reader-bridge.js": "8c824b30ab9a484eec58783677bbbb7362390023974e8ea2585182ecab0fcf6f",
+    "play/collection/reader.css": "3e4f037042c4d5c2e67940370849cbf036d747ac7de0fc1ebb4c0529b6c0dc55",
+    "play/collection/shelf-text.js": "ebb6341030da55e1323ce3319ea66e6cf3345378012d7aa53335795bd013facb",
+    "play/collection/store.js": "0fa162c5c048439b0153d751ee4473dfc4f7540911e378bb44c1fdcb0e049a48",
+    "play/ending/ending.css": "14a509f6a69f71ba51bed38969e8e816f3de100032ee8b896920527a7e6c44ef",
+    "play/ending/ending.js": "de8e0a6155e50a39263072baee2c25b057ceb057f6a4e6f9608a86a86314319f",
+    "play/game-shell.css": "d2c8b170e4ac8d3296fa2a06e235e1c6b718c26abbff3d2d8b8fc610de8fe980",
+    "play/game-shell.js": "9e89fc33800a114535b2a2dcab6608f895f3544ec606706305e5f8d4736c88c0",
+    "play/game-theme.css": "009cfa5ea95061b5d277f048255ca31bb2bae40332305f01fd05d2283daf256b",
+    "play/game-ui-text.js": "c6ba01b3e677b473d69ff9542bb7e675b25e63599085dd7eeacf858ff3c5c756",
+    "play/i18n.js": "8325d6b746278ecd88f396a7b342610ccdbb10757884a49167b4e2cb2c39ab09",
+    "play/index.html": "5e72a17d7828e7d1cac359b72b8e4e43040fc578fbdd3cbd7ea4af0d897100dc",
+    "play/journey-save.js": "1cc39121a5b177e6282dca5e94776abb198098489de0b1914924d30416f8e71b",
+    "play/navigation.css": "5f7a1703a72965294270d2ff19d63e426e5e0e2c2d552d1c25290ebe5a80db46",
+    "play/navigation.js": "827a667ff3d93813f8499d6548cc526b247df9ca609348b62de044ef73a64b87",
+    "play/opening/data.js": "df5386abdbbb395d615c8311621bf0c5ba33f6a703233b2f2cd7cb0528e325f6",
+    "play/opening/opening.css": "bd54cb8a2950f2e5fb3da2bd7199d0fcc7a22adbf83fc3482d8c88686d4ebd77",
+    "play/opening/opening.js": "9b3a46c9f0327359406d478020dc8c6bedcdcef26344b340f56641bf4d18b0f1",
+    "play/play.css": "be8ee8ca3fd2285ec29cab6507a12976f960e22bdc087bb3c416413169e5ac6e",
+    "play/progress.js": "b7a7c28a22e3eac9d6c7fab5ed72e8f2c430e58f951cc4eb65f12b5cc83f0e83",
+    "play/prologue/data.js": "fa9ec547c797c881b7f50d35a4b823d3a0189026d30b26812c132e7c6a849948",
+    "play/prologue/prologue.css": "2dfcd12eb67f03b600e5cd7a76ebc14d5c88bb29f55b60454e45f3b0b2bfd13d",
+    "play/prologue/prologue.js": "22416d4a77502a7f5fb191e9183ea463c928946c0511cef47784b416a851ca19",
+    "play/reader-bridge.css": "a85ad30614e5685ed9ee48e71a77435715d489238e5f1dffa31aad3230d861f7",
+    "play/reader-bridge.js": "5eb2ca33d9d4685efcfd150c9016454c50a2f326a8b4788261cf9dd41ce53f09",
+    "play/reader-labels.js": "89b219cce66c904da6c438f5e9f824558f30a0140d0a9c2d5bcb8ab96a4f9b15",
+    "play/route/data.js": "40085cfcc88b7062d11add91a3c111d50fe5a8c16d2c447fadd234fa4a072326",
+    "play/route/eligibility.js": "e98a5c79c8f09645559743a849387da112ae0208288efa56669d7e31565dc5d2",
+    "play/route/metadata.js": "772264ec4562ca796b37a1d292d16f00a115f5400a6320e1cc606e68fe36c6f1",
+    "play/route/selectors.js": "03dfc9da77a75af5e73cb207137bef0201a13799f13fe4100f9f41d9396143e7",
+    "play/source-data.js": "2408f06e94e9f663280cc264b897b44631561c3fd0e48e617fde0aeb648e81bf",
+    "play/sources.html": "583e67327e289d499c720226800ddeaad51c883f506524f0f86f9079bda529a7",
+    "play/story/completion-receipt.js": "ca4655c3ef6cbd79e9c16a17f9c7839d16235550503b8bc21bd711b599f71421",
+    "play/story/data.js": "61b21b7a12f390742249292b686838660f4a7a62c0daeae982aa183717ac0520",
+    "play/story/dialogue.css": "5aad2531344c14278d593534fa98dcf96a557e14bf81104b6e19c0e7236480b5",
+    "play/story/dialogue.js": "29b98aad904dac92989bbcf867ef5189dcef9deb8cb39234624317d82d8cb485",
+    "play/story/doubt-stage.css": "451e2d71913688b8b61a0610adbc0782bd7aab807dacd19fa73aaa072b2f6fd0",
+    "play/story/doubt-stage.js": "de7aef69ff2ddd83a0b946c99238242b3cfc6ec3edfb8b8fcada7510b6c3e0f2",
+    "play/story/flow.js": "dd5f44993b2e9a037bc3afaac74a5a3486bd22caa0da7cf5a4bfbf406524cdfe",
+    "play/story/handoff.js": "4dbab7fa341520977e4be6638b8da2d81442023d889eeab8f4a8b62b3e6f1aaa",
+    "play/story/pending.js": "d3cf156936b83e86e19ca7c1171352b3eb2cc89ed61f2092fe27e9f3a8204033",
+    "play/story/store.js": "0912cafe69925cf85a0569a8f9392ea3772ff2c4aabdbe9109294c7f0c7e2de9",
+    "play/title-review.js": "9c8bc111b983685ab87eefbfee46ac37bb34c5905676fa7d3f20a10b1fc1195d",
+    "play/title-screen.css": "cc459ad0c277a134d772604b351425129dab1068f6526e8fae394805358830f1",
+    "play/title-screen.js": "0247941eba5aa2ea4625c968e234f049d1a22c148cc41b4faf93840140d0a29c",
+    "play/visual-v2/art-directions.js": "38226f50b9ff65dfc67932e4b4a1da85f3b3d83aefda682d9b0db0932fe9e60f",
+    "play/visual-v2/city-rewards.js": "b08095a45cd2ca0f163d78c6456da0ba9223fd8e93f688f030907e468b507fdb",
+    "play/visual-v2/city-tactics.css": "4184384b1e9ff548003be1d6e5c21d05b0ebb4074b3a0636ee40ee8440fe208a",
+    "play/visual-v2/city-tactics.js": "316a54d8e4eab4e8464430d513231861a2074ca1b06d479d17e2de2e322a3a12",
+    "play/visual-v2/data.js": "cc712c9fe52939239a1b5f0638565b7b3fd4022090530560f80d0b5faf13c5c6",
+    "play/visual-v2/index.html": "b0b39da584553a2ae0c00027485998fb9ece734626bccb5305979879235dcff9",
+    "play/visual-v2/network-data.js": "36575768f6fd6b7a49cc2d14c2751d5770898fcb7ac1acca36b14f3a712e086a",
+    "play/visual-v2/network.css": "712008de410b93549c4b0e20df51f2332e8b0d3d05e6dc50f55d8995e34908ce",
+    "play/visual-v2/network.js": "13c7e5c3d4dbe3d986a6a3e14d85924935c288561c09acfddc030525865236da",
+    "play/visual-v2/preview.css": "5d149c9228fa623955fb91a345faaf1d31cd9c0a08f86fcc41d2b3b1887d1480",
+    "play/visual-v2/preview.js": "2bf0a8d1139c92fb2fda2353c75986d0a01b1095d57bc8c27c9781a834ab0671",
+    "play/visual-v2/shelf-copy.js": "58b327a73582b7b6b8afecac1ea5dd12f612d5547bb3ab35acbd11c41052d842",
+    "play/visual-v2/shelf.css": "4a36a177cf9342f545ccea90a2cf470801ecbef1f86c822e191d3179f3125fe1",
+    "play/visual-v2/shelf.html": "2674f27c16f728d37d8198e35190fda91e56a86c321d34535a3dcd75c8efe6e5",
+    "play/visual-v2/shelf.js": "4c2449bf5ca50d641fc6ac67b0d97dc9a105b733549eaa90c1016096ebd1e38a",
+    "play/worldmap-v4/camera.js": "1193a86cfb108e72611c1956d8b21c0232f83098ed98f7c2d0d69fa8f079ec45",
+    "play/worldmap-v4/completion-feedback.js": "44f34ec88d81a2569e9071f91ec8792b910bc35590d22ad2527cc74514fcaca6",
+    "play/worldmap-v4/data.js": "00c6cc1b661207613389c6a4c7fed960e9b516d61c4e3f9395621f742ab80aac",
+    "play/worldmap-v4/harbor-castle.css": "476e90572d274672146e54789ddaf1c561f416f3177298c99ea5f620421db0c1",
+    "play/worldmap-v4/harbor-castle.js": "b6f61dbc2b5f09f2d6da115da4a0cc9cebe568e12aba82dc574f765bf662a1b4",
+    "play/worldmap-v4/index.html": "6cbb52d0f9da6b4883c636ab933deef708e7ccf71edc37590c3486da381d3404",
+    "play/worldmap-v4/ocean-frame.js": "9609a8c57bafbba73359e8e2526299372a666a3bf4485dd8d139fd1069390f9e",
+    "play/worldmap-v4/text.js": "4b1ebd9e1947fd84a539fa0e0c1ab47dea08abdda4f94637ba731c126acd0e23",
+    "play/worldmap-v4/worldmap.css": "5d42f36bd15642bae28a85352c3fc01cab7779736c585e90c2eefce427e84770",
+    "play/worldmap-v4/worldmap.js": "583d4d870c03e3433cade326d3ccd3b1d24f8b6f740c4fd9a9630de7423901c2",
+    "game/index.html": "e6240cf81b3025168ebe36fa58c25a8f1ba63942fe02046308c8a90a45efbbc7"
+  },
+  "captures": [
+    {
+      "file": "overview.png",
+      "viewport": [
+        1180,
+        820
+      ],
+      "DPR": 1.5,
+      "selected": "truth_wheel_ruin",
+      "view": "overview",
+      "camera": [
+        0,
+        156.44946513026105,
+        115.88849268908224
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "render": {
+        "calls": 396,
+        "triangles": 1018233,
+        "geometries": 326,
+        "pixelRatio": 1.5
+      },
+      "version": "scenic-world-1",
+      "uiVersion": "scenic-world-1",
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "width": 1180,
+        "height": 741
+      },
+      "dock": {
+        "x": 0,
+        "y": 741,
+        "width": 1180,
+        "height": 79
+      }
+    },
+    {
+      "file": "harbor.png",
+      "viewport": [
+        1180,
+        820
+      ],
+      "DPR": 1.5,
+      "selected": "harbor",
+      "view": "landmark",
+      "camera": [
+        -52.85027029737988,
+        17.065208920699554,
+        20.781375877014753
+      ],
+      "target": [
+        -67.2,
+        4.020000100135803,
+        -2.7
+      ],
+      "render": {
+        "calls": 62,
+        "triangles": 654485,
+        "geometries": 326,
+        "pixelRatio": 1.5
+      },
+      "version": "scenic-world-1",
+      "uiVersion": "scenic-world-1",
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "width": 1180,
+        "height": 741
+      },
+      "dock": {
+        "x": 0,
+        "y": 741,
+        "width": 1180,
+        "height": 79
+      }
+    },
+    {
+      "file": "station.png",
+      "viewport": [
+        1180,
+        820
+      ],
+      "DPR": 1.5,
+      "selected": "path_station",
+      "view": "landmark",
+      "camera": [
+        81.42394068954786,
+        16.223582545179315,
+        46.26644840107832
+      ],
+      "target": [
+        68,
+        4.020000100135803,
+        24.3
+      ],
+      "render": {
+        "calls": 303,
+        "triangles": 1227805,
+        "geometries": 326,
+        "pixelRatio": 1.5
+      },
+      "version": "scenic-world-1",
+      "uiVersion": "scenic-world-1",
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "width": 1180,
+        "height": 741
+      },
+      "dock": {
+        "x": 0,
+        "y": 741,
+        "width": 1180,
+        "height": 79
+      }
+    },
+    {
+      "file": "effort-field.png",
+      "viewport": [
+        1180,
+        820
+      ],
+      "DPR": 1.5,
+      "selected": "effort_garden",
+      "view": "landmark",
+      "camera": [
+        25.086835196083992,
+        15.144395732939435,
+        26.323912139046534
+      ],
+      "target": [
+        11.2,
+        2.5200001001358032,
+        3.5999999999999996
+      ],
+      "render": {
+        "calls": 136,
+        "triangles": 1086565,
+        "geometries": 326,
+        "pixelRatio": 1.5
+      },
+      "version": "scenic-world-1",
+      "uiVersion": "scenic-world-1",
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "width": 1180,
+        "height": 741
+      },
+      "dock": {
+        "x": 0,
+        "y": 741,
+        "width": 1180,
+        "height": 79
+      }
+    },
+    {
+      "file": "flower-hills.png",
+      "viewport": [
+        1180,
+        820
+      ],
+      "DPR": 1.5,
+      "selected": "fruition_valley",
+      "view": "landmark",
+      "camera": [
+        87.40130772876466,
+        18.673656760104368,
+        40.01123082888762
+      ],
+      "target": [
+        71.2,
+        3.945195188500133,
+        13.5
+      ],
+      "render": {
+        "calls": 285,
+        "triangles": 1178959,
+        "geometries": 326,
+        "pixelRatio": 1.5
+      },
+      "version": "scenic-world-1",
+      "uiVersion": "scenic-world-1",
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "width": 1180,
+        "height": 741
+      },
+      "dock": {
+        "x": 0,
+        "y": 741,
+        "width": 1180,
+        "height": 79
+      }
+    },
+    {
+      "file": "bamboo.png",
+      "viewport": [
+        1180,
+        820
+      ],
+      "DPR": 1.5,
+      "selected": "breathing_grove",
+      "view": "landmark",
+      "camera": [
+        50.629816884537775,
+        17.847106358806506,
+        20.74879126560726
+      ],
+      "target": [
+        35.2,
+        3.820000100135803,
+        -4.5
+      ],
+      "render": {
+        "calls": 124,
+        "triangles": 1078084,
+        "geometries": 326,
+        "pixelRatio": 1.5
+      },
+      "version": "scenic-world-1",
+      "uiVersion": "scenic-world-1",
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "width": 1180,
+        "height": 741
+      },
+      "dock": {
+        "x": 0,
+        "y": 741,
+        "width": 1180,
+        "height": 79
+      }
+    },
+    {
+      "file": "kitten.png",
+      "viewport": [
+        1180,
+        820
+      ],
+      "DPR": 1.5,
+      "selected": "truth_wheel_ruin",
+      "view": "close",
+      "camera": [
+        61.5,
+        7.780000000000001,
+        28.65
+      ],
+      "target": [
+        52.300000000000004,
+        2.680000000000001,
+        18.349999999999998
+      ],
+      "render": {
+        "calls": 337,
+        "triangles": 1298396,
+        "geometries": 326,
+        "pixelRatio": 1.5
+      },
+      "version": "scenic-world-1",
+      "uiVersion": "scenic-world-1",
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "width": 1180,
+        "height": 741
+      },
+      "dock": {
+        "x": 0,
+        "y": 741,
+        "width": 1180,
+        "height": 79
+      }
+    },
+    {
+      "file": "phone-station.png",
+      "viewport": [
+        390,
+        844
+      ],
+      "DPR": 1.5,
+      "selected": "path_station",
+      "view": "landmark",
+      "camera": [
+        93.16594484522233,
+        26.89813177761066,
+        65.48063701945475
+      ],
+      "target": [
+        68,
+        4.020000100135803,
+        24.3
+      ],
+      "render": {
+        "calls": 236,
+        "triangles": 626225,
+        "geometries": 326,
+        "pixelRatio": 1.5
+      },
+      "version": "scenic-world-1",
+      "uiVersion": "scenic-world-1",
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 765
+      },
+      "dock": {
+        "x": 0,
+        "y": 765,
+        "width": 390,
+        "height": 79
+      }
+    },
+    {
+      "file": "phone-hills.png",
+      "viewport": [
+        390,
+        844
+      ],
+      "DPR": 1.5,
+      "selected": "fruition_valley",
+      "view": "landmark",
+      "camera": [
+        101.5726920545787,
+        31.557678020674476,
+        63.20076881658331
+      ],
+      "target": [
+        71.2,
+        3.9461397892393038,
+        13.499999999999998
+      ],
+      "render": {
+        "calls": 100,
+        "triangles": 540705,
+        "geometries": 326,
+        "pixelRatio": 1.5
+      },
+      "version": "scenic-world-1",
+      "uiVersion": "scenic-world-1",
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 765
+      },
+      "dock": {
+        "x": 0,
+        "y": 765,
+        "width": 390,
+        "height": 79
+      }
+    }
+  ],
+  "errors": [],
+  "httpErrors": []
+}

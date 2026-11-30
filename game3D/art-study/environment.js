@@ -1,17 +1,32 @@
-import {LANDMARKS} from '../../play/worldmap-v4/data.js?v=vivid-world-2';
-import {createWorldGeography,createWorldShore} from './world-environment.js?v=bright-world-2';
+import {LANDMARKS} from '../../play/worldmap-v4/data.js?v=scenic-game-1';
+import {createWorldGeography,createWorldShore} from './world-environment.js?v=scenic-world-1';
+import {createBambooGrove} from './flora-detail.js?v=scenic-world-1';
 
 /** Illustrated whole-world environment. Read the current terrain after the study
  * channel cuts, so paint, roots and flowers always follow the actual land volumes.
  * Original tree anchors and the source map's eastern flowering valley are reused.
  */
-export function createArtEnvironment(THREE,{world,ruinAnchor,phone=false}){
+export function createArtEnvironment(THREE,{world,ruinAnchor,phone=false,scenicTerrain=null}){
   const group=new THREE.Group();group.name='手繪草木與石路樣板';
   const geography=createWorldGeography(THREE,world,{landmarks:LANDMARKS});
   let seed=841990;const rnd=()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296;};
   const V=(x,y,z)=>new THREE.Vector3(x,y,z),clamp=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
   const smooth=(a,b,v)=>{const t=clamp((v-a)/(b-a));return t*t*(3-2*t);};
   const ox=ruinAnchor.x,oz=ruinAnchor.z;
+  const effortMark=LANDMARKS.find(mark=>mark.id==='effort_garden'),effort={x:(effortMark.x-800)/10,z:(effortMark.y-450)/10};
+  const bambooMark=LANDMARKS.find(mark=>mark.id==='breathing_grove'),bambooCenter={x:(bambooMark.x-800)/10,z:(bambooMark.y-450)/10};
+  const effortBeds=[[-3.6,-2.7,0],[3.6,-2.7,2],[-3.6,2.7,3],[3.6,2.7,1]].map(([x,z,palette])=>({x:effort.x+x,z:effort.z+z,rx:2.75,rz:1.8,palette}));
+  function effortBedAt(x,z){return effortBeds.find(b=>Math.pow((x-b.x)/b.rx,2)+Math.pow((z-b.z)/b.rz,2)<1)||null;}
+  function inEffortHut(x,z,pad=0){return Math.hypot(x-effort.x-5.8,z-effort.z-2.2)<1.60+pad;}
+  function bambooArea(x,z,pad=0){return Math.pow((x-bambooCenter.x)/(9+pad),2)+Math.pow((z-bambooCenter.z)/(6.5+pad),2)<1;}
+  function expandedTreeClearing(x,z){
+    if(bambooArea(x,z,1.35))return'bamboo';
+    if(Math.pow((x-effort.x)/8.5,2)+Math.pow((z-effort.z)/6.6,2)<1)return'effort';
+    if(scenicTerrain?.contains(x,z))return'flowering-slope';
+    if(Math.abs(x-68)<6.8&&z>18.2&&z<27.0)return'grand-station';
+    if(Math.pow((x+67.2)/9.2,2)+Math.pow((z+2.7)/5.3,2)<1)return'grand-harbor';
+    return null;
+  }
   const mainland=geography.regions.find(region=>region.kind==='mainland');
   const outline=mainland.outer,holes=mainland.holes;
   function canvas(w,h){const c=document.createElement('canvas');c.width=w;c.height=h;return c;}
@@ -56,7 +71,7 @@ export function createArtEnvironment(THREE,{world,ruinAnchor,phone=false}){
   }
   const groundMaterial=new THREE.MeshStandardMaterial({color:'#ffffff',map:paintedGround(),roughness:1,metalness:0,transparent:true,depthWrite:false,polygonOffset:true,polygonOffsetFactor:-1,polygonOffsetUnits:-1});
   const groundPaint=new THREE.Mesh(new THREE.PlaneGeometry(span,span),groundMaterial);groundPaint.rotation.x=-Math.PI/2;groundPaint.position.set(ox,1.024,oz);groundPaint.receiveShadow=true;groundPaint.name='苔色短草與乾土・原岸線裁切';group.add(groundPaint);
-  function onLand(x,z){return geography.containsLand(x,z,.38)&&!geography.roadAt(x,z);}
+  function onLand(x,z){return geography.containsLand(x,z,.38)&&!geography.roadAt(x,z)&&!(scenicTerrain?.contains(x,z)&&!scenicTerrain.clearDecor(x,z,.18));}
   function clearHero(x,z,pad=0){const a=x-ox,b=z-oz;return Math.hypot(a,b)>4.3+pad&&Math.hypot(a-2.4,b-1.2)>1.2+pad&&Math.hypot(a-4.4,b-3.55)>2.05+pad;}
   const obj=new THREE.Object3D(),color=new THREE.Color();
   function instances(geometry,material,specs,name){const m=new THREE.InstancedMesh(geometry,material,specs.length);m.name=name;m.receiveShadow=true;specs.forEach((s,i)=>{obj.position.set(s.x,s.y,s.z);obj.rotation.set(s.rx||0,s.ry||0,s.rz||0);obj.scale.set(s.sx??s.scale??1,s.sy??s.scale??1,s.sz??s.scale??1);obj.updateMatrix();m.setMatrixAt(i,obj.matrix);if(s.color)m.setColorAt(i,color.set(s.color));});m.instanceMatrix.needsUpdate=true;group.add(m);return m;}
@@ -84,13 +99,15 @@ export function createArtEnvironment(THREE,{world,ruinAnchor,phone=false}){
     for(let j=0;j<count;j++){const center=ends[j%ends.length],a=rnd()*Math.PI*2,yy=rnd()*2-1,r=Math.pow(rnd(),.42),horizontal=Math.sqrt(1-yy*yy),at=center.clone().add(V(Math.cos(a)*horizontal*r*.92,yy*r*.63,Math.sin(a)*horizontal*r*.92));const normal=V(Math.cos(a)*.55,.45+rnd()*.75,Math.sin(a)*.55).normalize();obj.position.copy(at);obj.quaternion.setFromUnitVectors(V(0,1,0),normal);obj.rotateY(rnd()*Math.PI*2);obj.scale.setScalar((.85+rnd()*.45)*leafScale);obj.updateMatrix();leaves.append(leaf(.36+rnd()*.24,.20+rnd()*.15),obj.matrix,new THREE.Color().setScalar(.78+rnd()*.33));}
     return {bark:bark.finish(),leaves:leaves.finish(),canopy:canopy.finish()};
   }
-  const treeSources=[];let trunks=null,crowns=null,relocatedTrees=0,removedTrees=0,originalTreeCount=0;
+  const treeSources=[],clearedTrees={bamboo:0,effort:0,'flowering-slope':0,'grand-station':0,'grand-harbor':0};let trunks=null,crowns=null,relocatedTrees=0,removedTrees=0,originalTreeCount=0;
   world.group.traverse(n=>{if(!n.isInstancedMesh)return;const p=n.geometry.parameters||{};if(n.geometry.type==='CylinderGeometry'&&p.radialSegments===7)trunks=n;if(n.geometry.type==='SphereGeometry'&&p.widthSegments===8&&p.heightSegments===6)crowns=n;});
-  function safeTree(x,z){return geography.containsLand(x,z,.58)&&geography.clearOfLandmark(x,z,.45)&&!geography.roadAt(x,z)&&clearHero(x,z,1);}
+  function safeTree(x,z){return !expandedTreeClearing(x,z)&&geography.containsLand(x,z,.58)&&geography.clearOfLandmark(x,z,.45)&&!geography.roadAt(x,z)&&clearHero(x,z,1);}
   if(trunks&&crowns){originalTreeCount=trunks.count;const matrix=new THREE.Matrix4(),p=new THREE.Vector3(),q=new THREE.Quaternion(),s=new THREE.Vector3();for(let i=0;i<trunks.count;i++){
     trunks.getMatrixAt(i,matrix);matrix.decompose(p,q,s);let x=p.x,z=p.z,region=geography.classify(x,z),pink=false;
     if(crowns.instanceColor){crowns.getColorAt(i*2,color);pink=color.r>color.g*1.13;}
-    if(!safeTree(x,z)){
+    const reserved=expandedTreeClearing(x,z);
+    if(reserved){region=null;removedTrees++;clearedTrees[reserved]++;}
+    else if(!safeTree(x,z)){
       let found=false;for(let attempt=0;attempt<34;attempt++){const a=attempt*2.399+i*.17,r=1.1+attempt*.15,xx=p.x+Math.cos(a)*r,zz=p.z+Math.sin(a)*r;if(safeTree(xx,zz)&&geography.classify(xx,zz)?.name===region?.name){x=xx;z=zz;found=true;relocatedTrees++;break;}}
       if(!found){region=null;removedTrees++;}
     }
@@ -106,25 +123,18 @@ export function createArtEnvironment(THREE,{world,ruinAnchor,phone=false}){
   const valleyMark=LANDMARKS.find(mark=>mark.id==='fruition_valley'),valley={x:(valleyMark.x-800)/10,z:(valleyMark.y-450)/10};
   function clearValley(x,z,pad=.2){
     if(!geography.containsLand(x,z,.48)||geography.roadAt(x,z)||!clearHero(x,z,.65))return false;
-    // Leave the real four stair terraces and their approach open. The source
-    // illustration has flowers much nearer their sides than a generic pick radius.
-    if(Math.abs(x-valley.x)<2.6+pad&&z>valley.z-5-pad&&z<valley.z+2.3+pad)return false;
+    if(Math.abs(x-68)<6.05+pad&&z>18.9-pad&&z<26.4+pad)return false;
+    if(scenicTerrain?.contains(x,z)&&!scenicTerrain.clearDecor(x,z,pad))return false;
     return geography.landmarkCenters.every(mark=>mark.id==='fruition_valley'||Math.hypot(x-mark.x,z-mark.z)>mark.radius+pad);
   }
+  // The eastern valley now has one connected sculpted relief, supplied by
+  // scenicTerrain. Keep only the unrelated low meadow banks in this decorator.
   const hillSpecs=[];
-  function hillFits(x,z,sx,sz,valleyHill=false){
-    for(let j=0;j<16;j++){const a=j/16*Math.PI*2,xx=x+Math.cos(a)*sx,zz=z+Math.sin(a)*sz;if(!geography.containsLand(xx,zz,.55)||(valleyHill&&!clearValley(xx,zz,.10)))return false;}
+  function hillFits(x,z,sx,sz){
+    for(let j=0;j<16;j++){const a=j/16*Math.PI*2,xx=x+Math.cos(a)*sx,zz=z+Math.sin(a)*sz;if(!geography.containsLand(xx,zz,.55)||scenicTerrain?.contains(xx,zz)||expandedTreeClearing(xx,zz))return false;}
     return true;
   }
-  // These banks follow the flowering eastern hillside in the 2D mother map
-  // (roughly source x1430–1570/y500–660), surrounding the original valley stairs.
-  const valleyBanks=[
-    [65.8,6.5,3.4,2.0,.91],[73.7,5.0,3.2,2.2,1.05],
-    [76.4,12.4,1.32,4.3,1.20],[71.5,21.0,4.5,1.6,.83],
-    [64.3,15.8,3.6,2.1,.94],[64.0,11.3,2.8,1.7,.82],
-  ];
-  for(const [x,z,sx,sz,sy]of valleyBanks){if(hillFits(x,z,sx,sz,true))hillSpecs.push({x,y:geography.heightAt(x,z)-.20,z,sx,sy,sz,ry:0,color:'#ffffff',biome:'flowering-valley'});}
-  const floweringBanks=hillSpecs.length;
+  const floweringBanks=0;
   for(let attempt=0;attempt<260&&hillSpecs.length<floweringBanks+(phone?6:11);attempt++){
     const x=-43+rnd()*116,z=-9+rnd()*18,region=geography.classify(x,z),sx=3.3+rnd()*2.3,sz=1.2+rnd()*1.1;
     if(region?.kind!=='mainland'||!geography.clearOfLandmark(x,z,3.2)||Math.hypot(x-ox,z-oz)<17||treeSources.some(t=>Math.hypot(t.x-x,t.z-z)<2.0)||hillSpecs.some(h=>Math.hypot(h.x-x,h.z-z)<8)||!hillFits(x,z,sx,sz))continue;
@@ -134,12 +144,14 @@ export function createArtEnvironment(THREE,{world,ruinAnchor,phone=false}){
   const moundMaterial=grassSurface?.clone()||new THREE.MeshStandardMaterial({color:'#58b72a',roughness:.95});
   if(moundMaterial.map){moundMaterial.map=moundMaterial.map.clone();moundMaterial.map.repeat.set(1.25,1.25);}if(moundMaterial.bumpMap){moundMaterial.bumpMap=moundMaterial.bumpMap.clone();moundMaterial.bumpMap.repeat.set(1.25,1.25);}
   const bankGeometry=new THREE.SphereGeometry(1,phone?16:20,phone?8:10);
-  const banks=instances(bankGeometry,moundMaterial,hillSpecs,'綠色草坡與東方花丘・原岸線內');banks.castShadow=true;
+  const banks=instances(bankGeometry,moundMaterial,hillSpecs,'綠色低草坡・保留原岸線');banks.castShadow=true;
   function upperFaces(geometry){const result=[],p=geometry.attributes.position,ix=geometry.index;for(let i=0;i<ix.count;i+=3){const face=[ix.getX(i),ix.getX(i+1),ix.getX(i+2)].map(at=>[p.getX(at),p.getY(at),p.getZ(at)]);if(face.some(v=>v[1]<-1e-6))continue;const [a,b,c]=face,area=(b[0]-a[0])*(c[2]-a[2])-(b[2]-a[2])*(c[0]-a[0]);if(Math.abs(area)>1e-8)result.push({a,b,c,area});}return result;}
   const bankFaces=upperFaces(bankGeometry),supportHills=hillSpecs.map(h=>({...h,faces:bankFaces}));
   for(const mesh of world.group.children){const p=mesh.geometry?.parameters;if(mesh.geometry?.type==='SphereGeometry'&&p.widthSegments===14&&p.heightSegments===10)supportHills.push({x:mesh.position.x,y:mesh.position.y,z:mesh.position.z,sx:mesh.scale.x,sy:mesh.scale.y,sz:mesh.scale.z,faces:upperFaces(mesh.geometry)});}
   function decorHeight(x,z){
     let y=geography.heightAt(x,z);if(y===null)return null;
+    const scenicY=scenicTerrain?.heightAt(x,z);if(Number.isFinite(scenicY))y=Math.max(y,scenicY);
+    if(effortBedAt(x,z)&&!inEffortHut(x,z))y=Math.max(y,geography.heightAt(effort.x,effort.z)+.10);
     for(const hill of supportHills){const u=(x-hill.x)/hill.sx,v=(z-hill.z)/hill.sz;if(u*u+v*v>=1)continue;
       // Interpolate the rendered triangles, not the ideal sphere: roots touch
       // the actual low-poly slope even when its facets differ from the equation.
@@ -157,6 +169,7 @@ export function createArtEnvironment(THREE,{world,ruinAnchor,phone=false}){
     for(const mesh of [highB,highL,lowB,lowL]){mesh.castShadow=true;mesh.computeBoundingSphere();}
     highB.count=highL.count=0;treeBatches.push({specs,branchSpecs,leafSpecs,highB,highL,lowB,lowL,near:specs.map(()=>false)});
   }
+  const bambooGrove=createBambooGrove(THREE,{phone,geography,heightAt:decorHeight,center:bambooCenter});group.add(bambooGrove.group);
   const flowerBatches=[];
   let nearTrees=0,lodUpdates=0,nearFlowers=0,flowerLODUpdates=0,lastCamera=null,lastTarget=null;
   function tick(camera,target){
@@ -180,7 +193,7 @@ export function createArtEnvironment(THREE,{world,ruinAnchor,phone=false}){
       batch.high.count=highCount;batch.low.count=lowCount;nearFlowers+=highCount;
       if(batchChanged){batch.high.instanceMatrix.needsUpdate=true;batch.low.instanceMatrix.needsUpdate=true;flowersChanged=true;}
     }
-    if(flowersChanged)flowerLODUpdates++;return changed||flowersChanged;
+    if(flowersChanged)flowerLODUpdates++;const bambooChanged=bambooGrove.tick(camera,target);return changed||flowersChanged||bambooChanged;
   }
   // Curved short grasses are sparse near the actors, denser at natural margins.
   const bladeBuilder=geometryBuilder();
@@ -198,7 +211,7 @@ export function createArtEnvironment(THREE,{world,ruinAnchor,phone=false}){
   const pavers=[];for(let i=0;i<5;i++){const z=3.95+i*.37,x=-.05*z+.14*Math.sin(i*1.8);pavers.push({x:ox+x,y:1.025,z:oz+z,ry:(rnd()-.5)*.28,sx:.72+rnd()*.18,sy:.65+rnd()*.4,sz:.65+rnd()*.2,color:['#c0b292','#b5aa8e','#c7b999'][i%3]});}
   const paving=instances(roundedStone(),new THREE.MeshStandardMaterial({color:'#ffffff',map:stoneMap,bumpMap:stoneMap,bumpScale:.012,roughness:1}),pavers,'風化石板・石路延續');paving.castShadow=true;
   const pebbleGeo=new THREE.SphereGeometry(1,10,6),pebbles=[];for(let i=0;i<55;i++){const x=ox+(rnd()-.5)*28,z=oz+(rnd()-.5)*23;if(!onLand(x,z)||!clearHero(x,z,.6)||Math.hypot(x-ox,z-oz)>16)continue;const size=.07+rnd()*.13;pebbles.push({x,y:1.02+size*.35,z,ry:rnd()*6.28,rx:rnd()*.25,sx:size*(1+rnd()*.6),sy:size*.5,sz:size*(.8+rnd()*.7),color:['#afa58d','#bcb196','#9e9c89'][i%3]});}const stones=instances(pebbleGeo,new THREE.MeshStandardMaterial({color:'#ffffff',map:stoneMap,bumpMap:stoneMap,bumpScale:.012,roughness:1}),pebbles,'岸邊與草間小石');stones.castShadow=true;
-  function clearWorld(x,z,pad=0){return geography.containsLand(x,z,.32)&&geography.clearOfLandmark(x,z,pad)&&!geography.roadAt(x,z)&&clearHero(x,z,.4);}
+  function clearWorld(x,z,pad=0){return geography.containsLand(x,z,.32)&&geography.clearOfLandmark(x,z,pad)&&!geography.roadAt(x,z)&&clearHero(x,z,.4)&&!expandedTreeClearing(x,z)&&!inEffortHut(x,z,.4)&&!bambooArea(x,z,.20)&&!effortBedAt(x,z)&&!(scenicTerrain?.contains(x,z));}
   const worldGrasses=[],worldFlowers=[],worldPebbles=[],biomes={};
   for(const region of geography.regions){
     const target=region.kind==='mainland'?(phone?300:600):region.kind==='peninsula'?(phone?150:290):region.kind==='harbor'?(phone?22:45):(phone?14:28);
@@ -223,17 +236,27 @@ export function createArtEnvironment(THREE,{world,ruinAnchor,phone=false}){
   const worldGrass=instances(farGrassGeometry,grass.material,worldGrasses,'全世界短草・分區疏密');worldGrass.castShadow=false;
   // Flowing pink/white/lilac ribbons cover the eastern slopes. Sampling is tied
   // to the original valley anchor, while every stem is planted on rendered land.
-  const valleyFlowers=[],flowerCells=new Set(),valleyTarget=phone?880:1560;
+  const valleyFlowers=[],flowerCells=new Set(),valleyTarget=phone?1500:2550;
   for(let attempt=0;attempt<valleyTarget*40&&valleyFlowers.length<valleyTarget;attempt++){
     const x=valley.x-8.8+rnd()*14.6,z=valley.z-9.5+rnd()*18.3;
     if(!clearValley(x,z,.15))continue;
     const ribbon=(z-valley.z+8.4+1.15*Math.sin((x-valley.x)*.48))/2.8,band=Math.floor(ribbon),fraction=ribbon-band;
-    if(fraction>.80||noise(x*.53+81,z*.53+18)<.22)continue;
-    const cell=Math.floor(x/.22)+':'+Math.floor(z/.22);if(flowerCells.has(cell))continue;flowerCells.add(cell);
+    if(fraction>.88||noise(x*.53+81,z*.53+18)<.15)continue;
+    const cell=Math.floor(x/.20)+':'+Math.floor(z/.20);if(flowerCells.has(cell))continue;flowerCells.add(cell);
     const palette=[0,1,0,2,0,3,1,0][((band%8)+8)%8];
-    valleyFlowers.push({x,y:decorHeight(x,z)+.002,z,ry:rnd()*6.28,scale:.92+rnd()*.50,palette});
+    valleyFlowers.push({x,y:decorHeight(x,z)+.002,z,ry:rnd()*6.28,scale:(phone?1.10:1.02)+rnd()*.52,palette});
   }
-  const flowerPalette=['#ff639e','#fff8e8','#b58cff','#ffd32f'],allFlowers=[...flowers,...worldFlowers,...valleyFlowers];
+  // Four broad organic beds share the hillside's saturated bloom palette.
+  // Borders/channels/hut come from the landmark model; every root is on soil.
+  const effortFlowers=[],effortCells=new Set(),effortTarget=phone?900:1450;
+  for(let attempt=0;attempt<effortTarget*100&&effortFlowers.length<effortTarget;attempt++){
+    const b=effortBeds[attempt%effortBeds.length],a=rnd()*Math.PI*2,r=Math.sqrt(rnd())*.985,x=b.x+Math.cos(a)*b.rx*r,z=b.z+Math.sin(a)*b.rz*r;
+    if(!geography.containsLand(x,z,.5)||geography.roadAt(x,z)||inEffortHut(x,z,.12))continue;
+    const cell=Math.floor(x/.17)+':'+Math.floor(z/.17);if(effortCells.has(cell))continue;effortCells.add(cell);
+    const accent=(Math.floor((x-b.x)*3.1+Math.sin((z-b.z)*2)*.6)%7+7)%7===0,palette=accent?1:b.palette;
+    effortFlowers.push({x,y:decorHeight(x,z)+.002,z,ry:rnd()*6.28,scale:(phone?1.08:1.00)+rnd()*.44,palette});
+  }
+  const flowerPalette=['#ff3f94','#fff9e8','#9e68f4','#ffd32f'],allFlowers=[...flowers,...worldFlowers,...valleyFlowers,...effortFlowers];
   const flowerMaterial=new THREE.MeshStandardMaterial({color:'#ffffff',roughness:.86,metalness:0,vertexColors:true});
   for(let i=0;i<flowerPalette.length;i++){
     const specs=allFlowers.filter(s=>s.palette===i),high=instances(flowerGeometry(flowerPalette[i]),flowerMaterial,specs,'近景立體花瓣・'+i),low=instances(flowerGeometry(flowerPalette[i],true),flowerMaterial,specs,'遠景彩色花海・'+i);
@@ -247,7 +270,7 @@ export function createArtEnvironment(THREE,{world,ruinAnchor,phone=false}){
   }
   const shoreStones=instances(pebbleGeo,stones.material,worldPebbles,'全世界岸石・陸側');shoreStones.castShadow=true;
   const shoreLayers=createWorldShore(THREE,geography,{phone});group.add(shoreLayers.group);
-  group.userData={kind:'full-world-illustrated-environment',version:'vivid-world-2',groundPlaneY:1.024,geographyMask:'current terrain shape paths after channel cuts; original mainland and six lake holes',treeAnchorsReused:originalTreeCount-removedTrees-relocatedTrees,originalTreeCount,treeReplacements:treeSources.length,relocatedTrees,removedTrees,addedRoadTrees,treeVariants:3,solidCanopies:treeSources.length,heroGrassClumps:grasses.length,worldGrassClumps:worldGrasses.length,flowers:allFlowers.length,floweringValley:{landmarkId:'fruition_valley',anchor:valley,flowers:valleyFlowers.length,raisedBanks:floweringBanks,sourcePixels:{minX:1424,maxX:1570,minY:490,maxY:673},rootSupport:'rendered terrain and bank triangles'},pebbles:pebbles.length+worldPebbles.length,pavers:pavers.length,lowMeadowBanks:hillSpecs.length,biomes};
-  function inspect(){let triangles=0,drawObjects=0;group.traverse(n=>{if(!n.isMesh)return;drawObjects++;triangles+=(n.geometry.index?n.geometry.index.count:n.geometry.attributes.position.count)/3*(n.isInstancedMesh?n.count:1);});return {...group.userData,triangles,drawObjects,treeLOD:{near:nearTrees,far:treeSources.length-nearTrees,updates:lodUpdates,phone,worldFixedLeaves:true},flowerLOD:{near:nearFlowers,far:allFlowers.length-nearFlowers,updates:flowerLODUpdates,phone,worldFixedPetals:true},geography:geography.inspect(),shore:shoreLayers.inspect()};}
-  return {group,tick,inspect,geography};
+  group.userData={kind:'full-world-illustrated-environment',version:'scenic-world-1',groundPlaneY:1.024,geographyMask:'current terrain shape paths after channel cuts; original mainland and six lake holes',treeAnchorsReused:originalTreeCount-removedTrees-relocatedTrees,originalTreeCount,treeReplacements:treeSources.length,relocatedTrees,removedTrees,clearedTrees:{...clearedTrees},addedRoadTrees,treeVariants:3,solidCanopies:treeSources.length,heroGrassClumps:grasses.length,worldGrassClumps:worldGrasses.length,flowers:allFlowers.length,floweringValley:{landmarkId:'fruition_valley',anchor:valley,flowers:valleyFlowers.length,raisedBanks:floweringBanks,continuousSculptedTerrain:Boolean(scenicTerrain),sourcePixels:{minX:1424,maxX:1570,minY:490,maxY:673},rootSupport:'rendered sculpted hillside and bank triangles'},effortFlowerField:{anchor:effort,flowers:effortFlowers.length,beds:effortBeds.map(b=>({...b})),soilSurfaceOffset:.10,hutReservedRadius:1.60},bambooGrove:bambooGrove.inspect(),pebbles:pebbles.length+worldPebbles.length,pavers:pavers.length,lowMeadowBanks:hillSpecs.length,biomes};
+  function inspect(){let triangles=0,drawObjects=0;group.traverse(n=>{if(!n.isMesh)return;drawObjects++;triangles+=(n.geometry.index?n.geometry.index.count:n.geometry.attributes.position.count)/3*(n.isInstancedMesh?n.count:1);});return {...group.userData,triangles,drawObjects,treeLOD:{near:nearTrees,far:treeSources.length-nearTrees,updates:lodUpdates,phone,worldFixedLeaves:true},flowerLOD:{near:nearFlowers,far:allFlowers.length-nearFlowers,updates:flowerLODUpdates,phone,worldFixedPetals:true},geography:geography.inspect(),shore:shoreLayers.inspect(),bambooGrove:bambooGrove.inspect()};}
+  return {group,tick,inspect,geography,decorHeight,bambooGrove};
 }

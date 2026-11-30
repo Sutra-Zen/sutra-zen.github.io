@@ -1,5 +1,5 @@
 // Pagination metadata only. This module has no storage or DOM side effects.
-import {CATALOG_IDS} from './catalog.js?v=vivid-world-2';
+import {CATALOG_IDS} from './catalog.js?v=scenic-game-1';
 
 export const CURRENT_POSITIONS_REVISION=2;
 export const EIGHTFOLD_BOOK_ID='eightfold-path';

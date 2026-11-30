@@ -1,4 +1,4 @@
-import {WORLD,MODULES} from './catalog.js?v=vivid-world-2';
+import {WORLD,MODULES} from './catalog.js?v=scenic-game-1';
 
 // These paths are a visual story, not a statement that reading confers attainment.
 // The low city-outline sprite occupies this complete world-space rectangle.

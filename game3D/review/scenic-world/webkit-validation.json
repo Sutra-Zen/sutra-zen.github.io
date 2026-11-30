@@ -1,0 +1,3094 @@
+{
+  "result": "pass",
+  "engine": "Linux WebKitGTK via WebKitWebDriver; not physical Safari",
+  "physicalSafariTested": false,
+  "installedPWATested": false,
+  "route": "http://127.0.0.1:3041/game3D/?v=scenic-world-1",
+  "acceptInsecureCerts": false,
+  "cases": [
+    {
+      "layout": {
+        "controls": [
+          {
+            "x": 18,
+            "height": 44,
+            "top": 14,
+            "left": 18,
+            "right": 106,
+            "width": 88,
+            "label": "回到全景",
+            "bottom": 58,
+            "y": 14,
+            "disabled": false
+          },
+          {
+            "x": 112,
+            "height": 44,
+            "top": 14,
+            "left": 112,
+            "right": 200,
+            "width": 88,
+            "label": "探索視角",
+            "bottom": 58,
+            "y": 14,
+            "disabled": false
+          },
+          {
+            "x": 206,
+            "height": 44,
+            "top": 14,
+            "left": 206,
+            "right": 294,
+            "width": 88,
+            "label": "側面近景",
+            "bottom": 58,
+            "y": 14,
+            "disabled": false
+          },
+          {
+            "x": 18,
+            "height": 44,
+            "top": 78,
+            "left": 18,
+            "right": 228,
+            "width": 210,
+            "label": "法輪遺跡",
+            "bottom": 122,
+            "y": 78,
+            "disabled": false
+          },
+          {
+            "x": 18,
+            "height": 44,
+            "top": 129,
+            "left": 18,
+            "right": 228,
+            "width": 210,
+            "label": "◉五陰湖",
+            "bottom": 173,
+            "y": 129,
+            "disabled": false
+          },
+          {
+            "x": 18,
+            "height": 44,
+            "top": 180,
+            "left": 18,
+            "right": 228,
+            "width": 210,
+            "label": "♧六念燈塔",
+            "bottom": 224,
+            "y": 180,
+            "disabled": false
+          },
+          {
+            "x": 29,
+            "height": 50,
+            "top": 262,
+            "left": 29,
+            "right": 217,
+            "width": 188,
+            "label": "選擇全圖地標並靠近",
+            "bottom": 312,
+            "y": 262,
+            "disabled": false
+          },
+          {
+            "x": 1114,
+            "height": 54,
+            "top": 14,
+            "left": 1114,
+            "right": 1162,
+            "width": 48,
+            "label": "北方朝上，回到全景",
+            "bottom": 68,
+            "y": 14,
+            "disabled": false
+          },
+          {
+            "x": 1118,
+            "height": 44,
+            "top": 86,
+            "left": 1118,
+            "right": 1162,
+            "width": 44,
+            "label": "拉近鏡頭",
+            "bottom": 130,
+            "y": 86,
+            "disabled": false
+          },
+          {
+            "x": 1118,
+            "height": 44,
+            "top": 134,
+            "left": 1118,
+            "right": 1162,
+            "width": 44,
+            "label": "拉遠鏡頭",
+            "bottom": 178,
+            "y": 134,
+            "disabled": false
+          },
+          {
+            "x": 1118,
+            "height": 44,
+            "top": 182,
+            "left": 1118,
+            "right": 1162,
+            "width": 44,
+            "label": "向左轉動鏡頭",
+            "bottom": 226,
+            "y": 182,
+            "disabled": false
+          },
+          {
+            "x": 1118,
+            "height": 44,
+            "top": 230,
+            "left": 1118,
+            "right": 1162,
+            "width": 44,
+            "label": "向右轉動鏡頭",
+            "bottom": 274,
+            "y": 230,
+            "disabled": false
+          },
+          {
+            "x": 892.96875,
+            "height": 44,
+            "top": 663.625,
+            "left": 892.96875,
+            "right": 1083,
+            "width": 190.03125,
+            "label": "接續原有主線",
+            "bottom": 707.625,
+            "y": 663.625,
+            "disabled": false
+          }
+        ],
+        "viewport": {
+          "width": 1180,
+          "visual": {
+            "offsetLeft": 0,
+            "width": 1180,
+            "offsetTop": 0,
+            "height": 862
+          },
+          "height": 862,
+          "dpr": 1
+        },
+        "stage": {
+          "x": 0,
+          "height": 783,
+          "top": 0,
+          "left": 0,
+          "right": 1180,
+          "width": 1180,
+          "bottom": 783,
+          "y": 0
+        },
+        "header": null,
+        "dock": {
+          "x": 0,
+          "height": 79,
+          "top": 783,
+          "left": 0,
+          "right": 1180,
+          "width": 1180,
+          "bottom": 862,
+          "y": 783
+        },
+        "requested": {
+          "width": 1180,
+          "height": 900
+        }
+      }
+    },
+    {
+      "menu": "1180x900",
+      "nativeMapButtonAndChoiceClick": true,
+      "nativeOutsideButtonClick": true,
+      "opened": {
+        "shellMode": "3d",
+        "viewport": {
+          "width": 1180,
+          "height": 862
+        },
+        "directDockChild": true,
+        "activeMode": "3d",
+        "dock": {
+          "x": 0,
+          "height": 79,
+          "top": 783,
+          "left": 0,
+          "right": 1180,
+          "width": 1180,
+          "bottom": 862,
+          "y": 783
+        },
+        "expanded": "true",
+        "popup": {
+          "x": 228.09375,
+          "height": 120,
+          "top": 656,
+          "left": 228.09375,
+          "right": 436.09375,
+          "width": 208,
+          "bottom": 776,
+          "y": 656
+        },
+        "hidden": false,
+        "button": {
+          "x": 291.640625,
+          "height": 60,
+          "top": 793,
+          "left": 291.640625,
+          "right": 372.546875,
+          "width": 80.90625,
+          "bottom": 853,
+          "y": 793
+        },
+        "outsideScroll": true,
+        "choices": [
+          {
+            "mode": "2d",
+            "role": "menuitem",
+            "target": "",
+            "text": "2D地圖",
+            "href": "http://127.0.0.1:3041/game/?v=scenic-game-1#map",
+            "rect": {
+              "x": 237.09375,
+              "height": 48,
+              "top": 665,
+              "left": 237.09375,
+              "right": 427.09375,
+              "width": 190,
+              "bottom": 713,
+              "y": 665
+            },
+            "navigationGuard": "map"
+          },
+          {
+            "mode": "3d",
+            "role": "menuitem",
+            "target": "",
+            "text": "3D地圖",
+            "href": "http://127.0.0.1:3041/game3D/?v=scenic-world-1",
+            "rect": {
+              "x": 237.09375,
+              "height": 48,
+              "top": 719,
+              "left": 237.09375,
+              "right": 427.09375,
+              "width": 190,
+              "bottom": 767,
+              "y": 719
+            },
+            "navigationGuard": "map"
+          }
+        ]
+      },
+      "closed": {
+        "shellMode": "3d",
+        "viewport": {
+          "width": 1180,
+          "height": 862
+        },
+        "directDockChild": true,
+        "activeMode": null,
+        "dock": {
+          "x": 0,
+          "height": 79,
+          "top": 783,
+          "left": 0,
+          "right": 1180,
+          "width": 1180,
+          "bottom": 862,
+          "y": 783
+        },
+        "expanded": "false",
+        "popup": {
+          "x": 0,
+          "height": 0,
+          "top": 0,
+          "left": 0,
+          "right": 0,
+          "width": 0,
+          "bottom": 0,
+          "y": 0
+        },
+        "hidden": true,
+        "button": {
+          "x": 291.640625,
+          "height": 60,
+          "top": 793,
+          "left": 291.640625,
+          "right": 372.546875,
+          "width": 80.90625,
+          "bottom": 853,
+          "y": 793
+        },
+        "outsideScroll": true,
+        "choices": [
+          {
+            "mode": "2d",
+            "role": "menuitem",
+            "target": "",
+            "text": "2D地圖",
+            "href": "http://127.0.0.1:3041/game/?v=scenic-game-1#map",
+            "rect": {
+              "x": 0,
+              "height": 0,
+              "top": 0,
+              "left": 0,
+              "right": 0,
+              "width": 0,
+              "bottom": 0,
+              "y": 0
+            },
+            "navigationGuard": "map"
+          },
+          {
+            "mode": "3d",
+            "role": "menuitem",
+            "target": "",
+            "text": "3D地圖",
+            "href": "http://127.0.0.1:3041/game3D/?v=scenic-world-1",
+            "rect": {
+              "x": 0,
+              "height": 0,
+              "top": 0,
+              "left": 0,
+              "right": 0,
+              "width": 0,
+              "bottom": 0,
+              "y": 0
+            },
+            "navigationGuard": "map"
+          }
+        ]
+      }
+    },
+    {
+      "originalPickerChange": "harbor",
+      "camera": [
+        -52.85027029737988,
+        17.065208920699547,
+        20.781375877014753
+      ],
+      "target": [
+        -67.2,
+        4.020000100135803,
+        -2.7
+      ],
+      "selected": "harbor"
+    },
+    {
+      "originalPickerChange": "path_station",
+      "camera": [
+        81.42394068954788,
+        16.223582545179312,
+        46.26644840107832
+      ],
+      "target": [
+        67.99999999999999,
+        4.020000100135803,
+        24.300000000000004
+      ],
+      "selected": "path_station"
+    },
+    {
+      "originalPickerChange": "effort_garden",
+      "camera": [
+        25.086835196083996,
+        15.144395732939435,
+        26.323912139046534
+      ],
+      "target": [
+        11.200000000000003,
+        2.520000100135803,
+        3.600000000000001
+      ],
+      "selected": "effort_garden"
+    },
+    {
+      "originalPickerChange": "fruition_valley",
+      "camera": [
+        87.40130772876466,
+        18.673656760104368,
+        40.01123082888762
+      ],
+      "target": [
+        71.2,
+        3.945195188500133,
+        13.5
+      ],
+      "selected": "fruition_valley"
+    },
+    {
+      "nativePhysicalStationRoofPick": true,
+      "priorSelection": "fruition_valley",
+      "selected": "path_station",
+      "projected40DegreeCamera": {
+        "ndc": [
+          -0.4677102884445905,
+          -0.0028986096540831703,
+          0.9916255856322048
+        ],
+        "elementClass": "",
+        "x": 314,
+        "originalStationSphereRadius": 3.4,
+        "point": [
+          68,
+          6.6,
+          22.1
+        ],
+        "element": "CANVAS",
+        "originalStationSphereRayDistance": 4.032624473250452,
+        "y": 393
+      },
+      "candidateCount": 28,
+      "rayMissesOriginalStationFallbackSphere": true
+    },
+    {
+      "layout": {
+        "controls": [
+          {
+            "x": 18,
+            "height": 44,
+            "top": 8,
+            "left": 18,
+            "right": 86,
+            "width": 68,
+            "label": "回到全景",
+            "bottom": 52,
+            "y": 8,
+            "disabled": false
+          },
+          {
+            "x": 92,
+            "height": 44,
+            "top": 8,
+            "left": 92,
+            "right": 160,
+            "width": 68,
+            "label": "探索視角",
+            "bottom": 52,
+            "y": 8,
+            "disabled": false
+          },
+          {
+            "x": 166,
+            "height": 44,
+            "top": 8,
+            "left": 166,
+            "right": 234,
+            "width": 68,
+            "label": "側面近景",
+            "bottom": 52,
+            "y": 8,
+            "disabled": false
+          },
+          {
+            "x": 18,
+            "height": 44,
+            "top": 57,
+            "left": 18,
+            "right": 176,
+            "width": 158,
+            "label": "法輪遺跡",
+            "bottom": 101,
+            "y": 57,
+            "disabled": false
+          },
+          {
+            "x": 18,
+            "height": 44,
+            "top": 105,
+            "left": 18,
+            "right": 176,
+            "width": 158,
+            "label": "◉五陰湖",
+            "bottom": 149,
+            "y": 105,
+            "disabled": false
+          },
+          {
+            "x": 18,
+            "height": 44,
+            "top": 153,
+            "left": 18,
+            "right": 176,
+            "width": 158,
+            "label": "♧六念燈塔",
+            "bottom": 197,
+            "y": 153,
+            "disabled": false
+          },
+          {
+            "x": 24,
+            "height": 50,
+            "top": 217,
+            "left": 24,
+            "right": 170,
+            "width": 146,
+            "label": "選擇全圖地標並靠近",
+            "bottom": 267,
+            "y": 217,
+            "disabled": false
+          },
+          {
+            "x": 778,
+            "height": 54,
+            "top": 14,
+            "left": 778,
+            "right": 826,
+            "width": 48,
+            "label": "北方朝上，回到全景",
+            "bottom": 68,
+            "y": 14,
+            "disabled": false
+          },
+          {
+            "x": 734,
+            "height": 44,
+            "top": 75,
+            "left": 734,
+            "right": 778,
+            "width": 44,
+            "label": "拉近鏡頭",
+            "bottom": 119,
+            "y": 75,
+            "disabled": false
+          },
+          {
+            "x": 782,
+            "height": 44,
+            "top": 75,
+            "left": 782,
+            "right": 826,
+            "width": 44,
+            "label": "拉遠鏡頭",
+            "bottom": 119,
+            "y": 75,
+            "disabled": false
+          },
+          {
+            "x": 734,
+            "height": 44,
+            "top": 123,
+            "left": 734,
+            "right": 778,
+            "width": 44,
+            "label": "向左轉動鏡頭",
+            "bottom": 167,
+            "y": 123,
+            "disabled": false
+          },
+          {
+            "x": 782,
+            "height": 44,
+            "top": 123,
+            "left": 782,
+            "right": 826,
+            "width": 44,
+            "label": "向右轉動鏡頭",
+            "bottom": 167,
+            "y": 123,
+            "disabled": false
+          },
+          {
+            "x": 500,
+            "height": 44,
+            "top": 279.8125,
+            "left": 500,
+            "right": 709,
+            "width": 209,
+            "label": "接續原有主線",
+            "bottom": 323.8125,
+            "y": 279.8125,
+            "disabled": false
+          }
+        ],
+        "viewport": {
+          "width": 844,
+          "visual": {
+            "offsetLeft": 0,
+            "width": 844,
+            "offsetTop": 0,
+            "height": 412
+          },
+          "height": 412,
+          "dpr": 1
+        },
+        "stage": {
+          "x": 0,
+          "height": 346.8125,
+          "top": 0,
+          "left": 0,
+          "right": 844,
+          "width": 844,
+          "bottom": 346.8125,
+          "y": 0
+        },
+        "header": null,
+        "dock": {
+          "x": 0,
+          "height": 65.1875,
+          "top": 346.8125,
+          "left": 0,
+          "right": 844,
+          "width": 844,
+          "bottom": 412,
+          "y": 346.8125
+        },
+        "requested": {
+          "width": 844,
+          "height": 450
+        }
+      }
+    },
+    {
+      "menu": "844x450",
+      "nativeMapButtonAndChoiceClick": false,
+      "nativeOutsideButtonClick": true,
+      "opened": {
+        "shellMode": "3d",
+        "viewport": {
+          "width": 844,
+          "height": 412
+        },
+        "directDockChild": true,
+        "activeMode": "3d",
+        "dock": {
+          "x": 0,
+          "height": 65.1875,
+          "top": 346.8125,
+          "left": 0,
+          "right": 844,
+          "width": 844,
+          "bottom": 412,
+          "y": 346.8125
+        },
+        "expanded": "true",
+        "popup": {
+          "x": 89.21875,
+          "height": 120,
+          "top": 219.8125,
+          "left": 89.21875,
+          "right": 297.21875,
+          "width": 208,
+          "bottom": 339.8125,
+          "y": 219.8125
+        },
+        "hidden": false,
+        "button": {
+          "x": 157.328125,
+          "height": 52,
+          "top": 353.90625,
+          "left": 157.328125,
+          "right": 229.109375,
+          "width": 71.78125,
+          "bottom": 405.90625,
+          "y": 353.90625
+        },
+        "outsideScroll": true,
+        "choices": [
+          {
+            "mode": "2d",
+            "role": "menuitem",
+            "target": "",
+            "text": "2D地圖",
+            "href": "http://127.0.0.1:3041/game/?v=scenic-game-1#map",
+            "rect": {
+              "x": 98.21875,
+              "height": 48,
+              "top": 228.8125,
+              "left": 98.21875,
+              "right": 288.21875,
+              "width": 190,
+              "bottom": 276.8125,
+              "y": 228.8125
+            },
+            "navigationGuard": "map"
+          },
+          {
+            "mode": "3d",
+            "role": "menuitem",
+            "target": "",
+            "text": "3D地圖",
+            "href": "http://127.0.0.1:3041/game3D/?v=scenic-world-1",
+            "rect": {
+              "x": 98.21875,
+              "height": 48,
+              "top": 282.8125,
+              "left": 98.21875,
+              "right": 288.21875,
+              "width": 190,
+              "bottom": 330.8125,
+              "y": 282.8125
+            },
+            "navigationGuard": "map"
+          }
+        ]
+      },
+      "closed": {
+        "shellMode": "3d",
+        "viewport": {
+          "width": 844,
+          "height": 412
+        },
+        "directDockChild": true,
+        "activeMode": null,
+        "dock": {
+          "x": 0,
+          "height": 65.1875,
+          "top": 346.8125,
+          "left": 0,
+          "right": 844,
+          "width": 844,
+          "bottom": 412,
+          "y": 346.8125
+        },
+        "expanded": "false",
+        "popup": {
+          "x": 0,
+          "height": 0,
+          "top": 0,
+          "left": 0,
+          "right": 0,
+          "width": 0,
+          "bottom": 0,
+          "y": 0
+        },
+        "hidden": true,
+        "button": {
+          "x": 157.328125,
+          "height": 52,
+          "top": 353.90625,
+          "left": 157.328125,
+          "right": 229.109375,
+          "width": 71.78125,
+          "bottom": 405.90625,
+          "y": 353.90625
+        },
+        "outsideScroll": true,
+        "choices": [
+          {
+            "mode": "2d",
+            "role": "menuitem",
+            "target": "",
+            "text": "2D地圖",
+            "href": "http://127.0.0.1:3041/game/?v=scenic-game-1#map",
+            "rect": {
+              "x": 0,
+              "height": 0,
+              "top": 0,
+              "left": 0,
+              "right": 0,
+              "width": 0,
+              "bottom": 0,
+              "y": 0
+            },
+            "navigationGuard": "map"
+          },
+          {
+            "mode": "3d",
+            "role": "menuitem",
+            "target": "",
+            "text": "3D地圖",
+            "href": "http://127.0.0.1:3041/game3D/?v=scenic-world-1",
+            "rect": {
+              "x": 0,
+              "height": 0,
+              "top": 0,
+              "left": 0,
+              "right": 0,
+              "width": 0,
+              "bottom": 0,
+              "y": 0
+            },
+            "navigationGuard": "map"
+          }
+        ]
+      }
+    },
+    {
+      "layout": {
+        "controls": [
+          {
+            "x": 18,
+            "height": 44,
+            "top": 10,
+            "left": 18,
+            "right": 86,
+            "width": 68,
+            "label": "回到全景",
+            "bottom": 54,
+            "y": 10,
+            "disabled": false
+          },
+          {
+            "x": 90,
+            "height": 44,
+            "top": 10,
+            "left": 90,
+            "right": 158,
+            "width": 68,
+            "label": "探索視角",
+            "bottom": 54,
+            "y": 10,
+            "disabled": false
+          },
+          {
+            "x": 162,
+            "height": 44,
+            "top": 10,
+            "left": 162,
+            "right": 230,
+            "width": 68,
+            "label": "側面近景",
+            "bottom": 54,
+            "y": 10,
+            "disabled": false
+          },
+          {
+            "x": 18,
+            "height": 44,
+            "top": 65,
+            "left": 18,
+            "right": 154.328125,
+            "width": 136.328125,
+            "label": "法輪遺跡",
+            "bottom": 109,
+            "y": 65,
+            "disabled": false
+          },
+          {
+            "x": 159.328125,
+            "height": 44,
+            "top": 65,
+            "left": 159.328125,
+            "right": 295.65625,
+            "width": 136.328125,
+            "label": "◉五陰湖",
+            "bottom": 109,
+            "y": 65,
+            "disabled": false
+          },
+          {
+            "x": 300.65625,
+            "height": 44,
+            "top": 65,
+            "left": 300.65625,
+            "right": 436.984375,
+            "width": 136.328125,
+            "label": "♧六念燈塔",
+            "bottom": 109,
+            "y": 65,
+            "disabled": false
+          },
+          {
+            "x": 79,
+            "height": 50,
+            "top": 118,
+            "left": 79,
+            "right": 428,
+            "width": 349,
+            "label": "選擇全圖地標並靠近",
+            "bottom": 168,
+            "y": 118,
+            "disabled": false
+          },
+          {
+            "x": 385,
+            "height": 45,
+            "top": 11,
+            "left": 385,
+            "right": 429,
+            "width": 44,
+            "label": "北方朝上，回到全景",
+            "bottom": 56,
+            "y": 11,
+            "disabled": false
+          },
+          {
+            "x": 385,
+            "height": 44,
+            "top": 176,
+            "left": 385,
+            "right": 429,
+            "width": 44,
+            "label": "拉近鏡頭",
+            "bottom": 220,
+            "y": 176,
+            "disabled": false
+          },
+          {
+            "x": 385,
+            "height": 44,
+            "top": 224,
+            "left": 385,
+            "right": 429,
+            "width": 44,
+            "label": "拉遠鏡頭",
+            "bottom": 268,
+            "y": 224,
+            "disabled": false
+          },
+          {
+            "x": 385,
+            "height": 44,
+            "top": 272,
+            "left": 385,
+            "right": 429,
+            "width": 44,
+            "label": "向左轉動鏡頭",
+            "bottom": 316,
+            "y": 272,
+            "disabled": false
+          },
+          {
+            "x": 385,
+            "height": 44,
+            "top": 320,
+            "left": 385,
+            "right": 429,
+            "width": 44,
+            "label": "向右轉動鏡頭",
+            "bottom": 364,
+            "y": 320,
+            "disabled": false
+          },
+          {
+            "x": 210.8125,
+            "height": 44,
+            "top": 626.859375,
+            "left": 210.8125,
+            "right": 422.984375,
+            "width": 212.171875,
+            "label": "接續原有主線",
+            "bottom": 670.859375,
+            "y": 626.859375,
+            "disabled": false
+          }
+        ],
+        "viewport": {
+          "width": 447,
+          "visual": {
+            "offsetLeft": 0,
+            "width": 447,
+            "offsetTop": 0,
+            "height": 806
+          },
+          "height": 806,
+          "dpr": 1
+        },
+        "stage": {
+          "x": 0,
+          "height": 727,
+          "top": 0,
+          "left": 0,
+          "right": 447,
+          "width": 447,
+          "bottom": 727,
+          "y": 0
+        },
+        "header": null,
+        "dock": {
+          "x": 0,
+          "height": 79,
+          "top": 727,
+          "left": 0,
+          "right": 447,
+          "width": 447,
+          "bottom": 806,
+          "y": 727
+        },
+        "requested": {
+          "width": 390,
+          "height": 844
+        }
+      }
+    },
+    {
+      "menu": "390x844",
+      "nativeMapButtonAndChoiceClick": false,
+      "nativeOutsideButtonClick": true,
+      "opened": {
+        "shellMode": "3d",
+        "viewport": {
+          "width": 447,
+          "height": 806
+        },
+        "directDockChild": true,
+        "activeMode": "3d",
+        "dock": {
+          "x": 0,
+          "height": 79,
+          "top": 727,
+          "left": 0,
+          "right": 447,
+          "width": 447,
+          "bottom": 806,
+          "y": 727
+        },
+        "expanded": "true",
+        "popup": {
+          "x": 8,
+          "height": 120,
+          "top": 600,
+          "left": 8,
+          "right": 216,
+          "width": 208,
+          "bottom": 720,
+          "y": 600
+        },
+        "hidden": false,
+        "button": {
+          "x": 10,
+          "height": 60,
+          "top": 737,
+          "left": 10,
+          "right": 58,
+          "width": 48,
+          "bottom": 797,
+          "y": 737
+        },
+        "outsideScroll": true,
+        "choices": [
+          {
+            "mode": "2d",
+            "role": "menuitem",
+            "target": "",
+            "text": "2D地圖",
+            "href": "http://127.0.0.1:3041/game/?v=scenic-game-1#map",
+            "rect": {
+              "x": 17,
+              "height": 48,
+              "top": 609,
+              "left": 17,
+              "right": 207,
+              "width": 190,
+              "bottom": 657,
+              "y": 609
+            },
+            "navigationGuard": "map"
+          },
+          {
+            "mode": "3d",
+            "role": "menuitem",
+            "target": "",
+            "text": "3D地圖",
+            "href": "http://127.0.0.1:3041/game3D/?v=scenic-world-1",
+            "rect": {
+              "x": 17,
+              "height": 48,
+              "top": 663,
+              "left": 17,
+              "right": 207,
+              "width": 190,
+              "bottom": 711,
+              "y": 663
+            },
+            "navigationGuard": "map"
+          }
+        ]
+      },
+      "closed": {
+        "shellMode": "3d",
+        "viewport": {
+          "width": 447,
+          "height": 806
+        },
+        "directDockChild": true,
+        "activeMode": null,
+        "dock": {
+          "x": 0,
+          "height": 79,
+          "top": 727,
+          "left": 0,
+          "right": 447,
+          "width": 447,
+          "bottom": 806,
+          "y": 727
+        },
+        "expanded": "false",
+        "popup": {
+          "x": 0,
+          "height": 0,
+          "top": 0,
+          "left": 0,
+          "right": 0,
+          "width": 0,
+          "bottom": 0,
+          "y": 0
+        },
+        "hidden": true,
+        "button": {
+          "x": 10,
+          "height": 60,
+          "top": 737,
+          "left": 10,
+          "right": 58,
+          "width": 48,
+          "bottom": 797,
+          "y": 737
+        },
+        "outsideScroll": true,
+        "choices": [
+          {
+            "mode": "2d",
+            "role": "menuitem",
+            "target": "",
+            "text": "2D地圖",
+            "href": "http://127.0.0.1:3041/game/?v=scenic-game-1#map",
+            "rect": {
+              "x": 0,
+              "height": 0,
+              "top": 0,
+              "left": 0,
+              "right": 0,
+              "width": 0,
+              "bottom": 0,
+              "y": 0
+            },
+            "navigationGuard": "map"
+          },
+          {
+            "mode": "3d",
+            "role": "menuitem",
+            "target": "",
+            "text": "3D地圖",
+            "href": "http://127.0.0.1:3041/game3D/?v=scenic-world-1",
+            "rect": {
+              "x": 0,
+              "height": 0,
+              "top": 0,
+              "left": 0,
+              "right": 0,
+              "width": 0,
+              "bottom": 0,
+              "y": 0
+            },
+            "navigationGuard": "map"
+          }
+        ]
+      }
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "webkit-overview.png",
+      "sha256": "96a51775b15e02aaa3e0acd1edf8dcc70d147e1dd7c405ff6b006bbdb3baa357",
+      "bytes": 866484,
+      "width": 1180,
+      "height": 862,
+      "unalteredWebDriverPNG": true
+    },
+    {
+      "file": "webkit-menu-1180x900.png",
+      "sha256": "182da9aa34e50957a16d2836586a9e2d35c70c9a92b4499c59741bcaea1617d1",
+      "bytes": 864416,
+      "width": 1180,
+      "height": 862,
+      "unalteredWebDriverPNG": true
+    },
+    {
+      "file": "webkit-menu-outside-close.png",
+      "sha256": "9395bfd34423d838ff72e0c954ec49d2ca294e096c5fb05c1c747ffcdc6cf81d",
+      "bytes": 866575,
+      "width": 1180,
+      "height": 862,
+      "unalteredWebDriverPNG": true
+    },
+    {
+      "file": "webkit-harbor.png",
+      "sha256": "22d51f09ee35456ae3a863f4a52c7f87e20ca3dbb4f0b3ebee08ba35f0a60d5b",
+      "bytes": 817792,
+      "width": 1180,
+      "height": 862,
+      "unalteredWebDriverPNG": true
+    },
+    {
+      "file": "webkit-path_station.png",
+      "sha256": "715a96a0005076ab8e73e1e5cdfb01d312bffd118ec5e484ab5ab9c3fdbbe0c5",
+      "bytes": 1215214,
+      "width": 1180,
+      "height": 862,
+      "unalteredWebDriverPNG": true
+    },
+    {
+      "file": "webkit-effort_garden.png",
+      "sha256": "7e46749bf72907bad544496ddd841edda57509795faebd78a76344781af48821",
+      "bytes": 1057131,
+      "width": 1180,
+      "height": 862,
+      "unalteredWebDriverPNG": true
+    },
+    {
+      "file": "webkit-fruition_valley.png",
+      "sha256": "70a8ffc83b4dd9bcb8d87d2baeb7c63afa76ef1aa73de7025a39654fd30c7e7d",
+      "bytes": 1176478,
+      "width": 1180,
+      "height": 862,
+      "unalteredWebDriverPNG": true
+    },
+    {
+      "file": "webkit-native-station-roof.png",
+      "sha256": "7effe9ca8683a9c0eb5b8c3a5f464d01f7193a6843e8aadeb9139d688f793dcb",
+      "bytes": 1215376,
+      "width": 1180,
+      "height": 862,
+      "unalteredWebDriverPNG": true
+    },
+    {
+      "file": "webkit-breathing_grove.png",
+      "sha256": "1ddbd7ad7bfc3cf2601967f57a6ad7f27f79a95b8480d7299150cbe2f0be9a39",
+      "bytes": 1171130,
+      "width": 1180,
+      "height": 862,
+      "unalteredWebDriverPNG": true
+    },
+    {
+      "file": "webkit-kitten-close.png",
+      "sha256": "6d8453d86791f2634b0eb70c5c4a996c2096c1a290cae5a473bc8777dcca2470",
+      "bytes": 1074315,
+      "width": 1180,
+      "height": 862,
+      "unalteredWebDriverPNG": true
+    },
+    {
+      "file": "webkit-kitten-turned.png",
+      "sha256": "feebccbc5758e3f0b77350e21d3accd9a66b057f6fe6a42e9e5afa306c058e35",
+      "bytes": 1073964,
+      "width": 1180,
+      "height": 862,
+      "unalteredWebDriverPNG": true
+    },
+    {
+      "file": "webkit-844x450.png",
+      "sha256": "8c3f4c7b6c5be618ba91db16dbb6d0a4f261b12d1ea9969c112198dcfd61fba6",
+      "bytes": 305863,
+      "width": 844,
+      "height": 412,
+      "unalteredWebDriverPNG": true
+    },
+    {
+      "file": "webkit-menu-844x450.png",
+      "sha256": "f9eb8ee6c2eb8fa39daa164966859f758f6ee441d8484ace6d318586e97d2005",
+      "bytes": 294115,
+      "width": 844,
+      "height": 412,
+      "unalteredWebDriverPNG": true
+    },
+    {
+      "file": "webkit-390x844.png",
+      "sha256": "b8ac8b3260813e997ee5c478337dc74a686d1be5e06480b992eecc516cc6c7aa",
+      "bytes": 276246,
+      "width": 447,
+      "height": 806,
+      "unalteredWebDriverPNG": true
+    },
+    {
+      "file": "webkit-menu-390x844.png",
+      "sha256": "0c85491348fe33b92f22b6951685925902e3000d2b3ff9c0ff1a1019f4f448d1",
+      "bytes": 275436,
+      "width": 447,
+      "height": 806,
+      "unalteredWebDriverPNG": true
+    }
+  ],
+  "notes": [
+    "Original HTML landmark selector change handler is exercised; native OS select-menu interaction is not claimed.",
+    "No mainline/reader CTA is clicked. Collection/story/pending raw strings are compared byte-for-byte.",
+    "Browser console/HTTP error logging is not collected by this WebDriver run."
+  ],
+  "sourceSHA256": {
+    "game3D/art-study/actor-shadow.js": "6471675faa5db8be0f2392951a209699ca5f330db143e644cb1fb98b27ed5404",
+    "game3D/art-study/boot.js": "3ab6080ad54baf6d404fc4fdf13e487aac8f3cc86896756a7847bb5a29f23fc5",
+    "game3D/art-study/characters.js": "a53c221731e1ff23e624bd5bff6c4cedb1358e23791536ec258cc62394d48d0d",
+    "game3D/art-study/environment.js": "3e7de9ebaee42e509d5626749c1a555a385a20bcdd7f7776ad8f9f8e8c76eb8b",
+    "game3D/art-study/flora-detail.js": "676e682bba182018e2ab9f6542a489baa0c1fbe3099c41274bf5eb488c527741",
+    "game3D/art-study/grand-architecture.js": "09afd2f07f7eec7ce9dcc53033d8ec7e408cd43936b0ded54f71c11c57a36c26",
+    "game3D/art-study/index.html": "479371b35582b98a473bda1dd63cbb4e1b790631c7e924106bbfbe7590853516",
+    "game3D/art-study/landmarks.js": "b785cbe71ba6c6dc72533f981767f538fcca04b73e84b013227d0f1926decd0e",
+    "game3D/art-study/materials.js": "bbe92c7cb09f54c3eb6836ea6dd01214acf401489d951c50647ed757e1153959",
+    "game3D/art-study/presentation.js": "8f2286127783735503e761876c9127f3ba355a779701b707236a10b8a751ce42",
+    "game3D/art-study/scenic-terrain.js": "12bb9c9d75143def8e7d0ee6f2ff5746b631f476894a907d07445f7c702ca548",
+    "game3D/art-study/terrain-channels.js": "f42555cdb46fd6cb54f7ad53d52d3ac75b624a915e70a582c7a44a237b363fce",
+    "game3D/art-study/world-environment.js": "fb30e6c1fcccc1c8fa7fc2296f60d73af4978f3bf5fe0cfb9b905b829048c8f0",
+    "game3D/art-study/world-study.css": "58e981530c5439b2d22f5310ffae754645f1680f395496f08f4d37a83dda114b",
+    "game3D/boot.js": "b2ff31b597354f37d86fc880e593347d343ea5049d81d882d6915805580df4ce",
+    "game3D/index.html": "88db44e792d9b8cdf224dca0184b3bfc5236072548cf6c2a181637d7333cd247",
+    "game3D/journey.js": "50696580aab7884f691db0bae0f566b81304d3ccb86fe66163253d9f19ec1c90",
+    "game3D/kitten.js": "e9984f413b428fa4d0b9610a916ed1cda5251bca169f4cc912b07fc96bcf5345",
+    "game3D/preview.css": "760edc896efc2f5ab0cbed9fe4c35f842a90b5ff56db67c593f86a61818b87b7",
+    "game3D/preview.js": "3844dad69a6d0feb82bc665339e0c22beb7557f41caaa061360674ba62c4936b",
+    "game3D/ruin.js": "b866b32a226b22550b9a375061771bdf6da57e7853caea262fe9a6204ca2f98d",
+    "game3D/running-kitten.js": "d5959f9b5a5ab5a49d060c53ada951cef336223181978d60aab1f74f739c4b23",
+    "game3D/vendor/OrbitControls.js": "b97879c748170baadeb3fb84cea1ffdf4674e283dc06042f34e2acb95a76042c",
+    "game3D/vendor/three.core.min.js": "61ba0df005b05991361d040d8ff670e1aadfd0ce7aeebd1fdb0725957a8957de",
+    "game3D/vendor/three.module.min.js": "e2b5ee6bccd38fd6d8a2428546b83c5f2426d84b152ef82be8055556e3b40eb6",
+    "game3D/world.js": "dca51581f3bb5589b331f0e2ef1b87668f435c93ce07de17ac5c2916f9dbc0dd",
+    "play/app.js": "8e30915d2c7f414cc2a19ee598dadd2bcdeb6349f555c263d0f60c9fcd871a24",
+    "play/audio/music.css": "b2c360838c337cd14e73a24ccc5a55f16e9ff9c7f49136ba250df75b071f7432",
+    "play/audio/music.js": "d6659ba1f8460d9722853a937e15e7d90a03c826b3ea25238a9583e651711637",
+    "play/books.js": "e8d97273d1dcc072f9121c4edebad245a7202b1f249e0c0b3cac22cad11a035a",
+    "play/city.css": "4fd404eeab6d0f5ce9517bd0ca31d22ab69dd2bc310eeafea41d96dad47222c7",
+    "play/city.js": "500203950be16c2bba13febd8b664bd48bbe832bddf2059b8bdc29cf3c268fa1",
+    "play/city/city.css": "9b670e261c51c6fc08f8c39832c7003bbed361ac72621bce98febf79183f83e7",
+    "play/city/city.js": "91a2746a85ed970614c67ddfd40b51e65d5d0dc10fda7c7e39c88746c949b2e0",
+    "play/city/explanations.js": "ddc75bd9bae0edef3715317e956aaec08c999f60ccde5b74f602d46ded1df02c",
+    "play/city/index.html": "2ab56e30dd6b9e6dc5953aed2046b6687915cd3f33ad1e50f80653ac76f7e5c7",
+    "play/city/inspection.html": "873c7c13b4cb931e8920fd7d168b8b88354d814473a0613cc0246602d4bfc1fc",
+    "play/city/inspection.js": "a644714d2c662edb45f7829cd8fb90d0ea98d82808f080f0260e8428d8047c6d",
+    "play/city/modules/art.js": "5d398a8d136d39be749754c66957066e5e3e30f4a7b8a85bbcc8a408684722c8",
+    "play/city/modules/catalog.js": "f70d84b15516f5a50d061f94db170782fbd9a9a5ed8137190a8b7264744de7a2",
+    "play/city/modules/growth.js": "9c178e3686c8185d3aa7a141b4e45ea851c4ab60f248008b5425a82ea3248af9",
+    "play/city/modules/scene.css": "f661a84889fcdfa010b1dd03f61d1c3f5dc2755fdb2fc4f026678baacab86b58",
+    "play/city/modules/scene.js": "21458105f01a458730a3d1f1955ebbf4c6f9a8dec454237d7b7dd57a116cef00",
+    "play/city/modules/store.js": "4b40e46889b0cdc90d489dcb4b256084162a84e018b252a82a21c94939322ca3",
+    "play/city/modules/text.js": "bce5332d1598b9f95677fc391b86c14c08b6f066543f8591713d595d526baea1",
+    "play/city/text.js": "bca7f67210c3aa0680d6143cb44cf25dafaf49df0f55568d845220f99d12a8bd",
+    "play/city/thoughts.css": "b5c22e63eaca2c7bee948aaaebbd9aef096a9d9c95cd1cfb209a8c528c73eb52",
+    "play/city/thoughts.js": "bd4aeba570858b167890e0a994071f1f547946eaa5646838058632943ab03fec",
+    "play/collection/catalog.js": "a2c7bcc11cb7a724765be18f08a0443614bd724945b421fbb7d2dfeda5d1dab4",
+    "play/collection/migrations.js": "6fdb5d9a681f2034464349dcab49b747d3d33aed8be4ba40d8802694021ee341",
+    "play/collection/reader-bridge.js": "8c824b30ab9a484eec58783677bbbb7362390023974e8ea2585182ecab0fcf6f",
+    "play/collection/reader.css": "3e4f037042c4d5c2e67940370849cbf036d747ac7de0fc1ebb4c0529b6c0dc55",
+    "play/collection/shelf-text.js": "ebb6341030da55e1323ce3319ea66e6cf3345378012d7aa53335795bd013facb",
+    "play/collection/store.js": "0fa162c5c048439b0153d751ee4473dfc4f7540911e378bb44c1fdcb0e049a48",
+    "play/ending/ending.css": "14a509f6a69f71ba51bed38969e8e816f3de100032ee8b896920527a7e6c44ef",
+    "play/ending/ending.js": "de8e0a6155e50a39263072baee2c25b057ceb057f6a4e6f9608a86a86314319f",
+    "play/game-shell.css": "d2c8b170e4ac8d3296fa2a06e235e1c6b718c26abbff3d2d8b8fc610de8fe980",
+    "play/game-shell.js": "9e89fc33800a114535b2a2dcab6608f895f3544ec606706305e5f8d4736c88c0",
+    "play/game-theme.css": "009cfa5ea95061b5d277f048255ca31bb2bae40332305f01fd05d2283daf256b",
+    "play/game-ui-text.js": "c6ba01b3e677b473d69ff9542bb7e675b25e63599085dd7eeacf858ff3c5c756",
+    "play/i18n.js": "8325d6b746278ecd88f396a7b342610ccdbb10757884a49167b4e2cb2c39ab09",
+    "play/index.html": "5e72a17d7828e7d1cac359b72b8e4e43040fc578fbdd3cbd7ea4af0d897100dc",
+    "play/journey-save.js": "1cc39121a5b177e6282dca5e94776abb198098489de0b1914924d30416f8e71b",
+    "play/navigation.css": "5f7a1703a72965294270d2ff19d63e426e5e0e2c2d552d1c25290ebe5a80db46",
+    "play/navigation.js": "827a667ff3d93813f8499d6548cc526b247df9ca609348b62de044ef73a64b87",
+    "play/opening/data.js": "df5386abdbbb395d615c8311621bf0c5ba33f6a703233b2f2cd7cb0528e325f6",
+    "play/opening/opening.css": "bd54cb8a2950f2e5fb3da2bd7199d0fcc7a22adbf83fc3482d8c88686d4ebd77",
+    "play/opening/opening.js": "9b3a46c9f0327359406d478020dc8c6bedcdcef26344b340f56641bf4d18b0f1",
+    "play/play.css": "be8ee8ca3fd2285ec29cab6507a12976f960e22bdc087bb3c416413169e5ac6e",
+    "play/progress.js": "b7a7c28a22e3eac9d6c7fab5ed72e8f2c430e58f951cc4eb65f12b5cc83f0e83",
+    "play/prologue/data.js": "fa9ec547c797c881b7f50d35a4b823d3a0189026d30b26812c132e7c6a849948",
+    "play/prologue/prologue.css": "2dfcd12eb67f03b600e5cd7a76ebc14d5c88bb29f55b60454e45f3b0b2bfd13d",
+    "play/prologue/prologue.js": "22416d4a77502a7f5fb191e9183ea463c928946c0511cef47784b416a851ca19",
+    "play/reader-bridge.css": "a85ad30614e5685ed9ee48e71a77435715d489238e5f1dffa31aad3230d861f7",
+    "play/reader-bridge.js": "5eb2ca33d9d4685efcfd150c9016454c50a2f326a8b4788261cf9dd41ce53f09",
+    "play/reader-labels.js": "89b219cce66c904da6c438f5e9f824558f30a0140d0a9c2d5bcb8ab96a4f9b15",
+    "play/route/data.js": "40085cfcc88b7062d11add91a3c111d50fe5a8c16d2c447fadd234fa4a072326",
+    "play/route/eligibility.js": "e98a5c79c8f09645559743a849387da112ae0208288efa56669d7e31565dc5d2",
+    "play/route/metadata.js": "772264ec4562ca796b37a1d292d16f00a115f5400a6320e1cc606e68fe36c6f1",
+    "play/route/selectors.js": "03dfc9da77a75af5e73cb207137bef0201a13799f13fe4100f9f41d9396143e7",
+    "play/source-data.js": "2408f06e94e9f663280cc264b897b44631561c3fd0e48e617fde0aeb648e81bf",
+    "play/sources.html": "583e67327e289d499c720226800ddeaad51c883f506524f0f86f9079bda529a7",
+    "play/story/completion-receipt.js": "ca4655c3ef6cbd79e9c16a17f9c7839d16235550503b8bc21bd711b599f71421",
+    "play/story/data.js": "61b21b7a12f390742249292b686838660f4a7a62c0daeae982aa183717ac0520",
+    "play/story/dialogue.css": "5aad2531344c14278d593534fa98dcf96a557e14bf81104b6e19c0e7236480b5",
+    "play/story/dialogue.js": "29b98aad904dac92989bbcf867ef5189dcef9deb8cb39234624317d82d8cb485",
+    "play/story/doubt-stage.css": "451e2d71913688b8b61a0610adbc0782bd7aab807dacd19fa73aaa072b2f6fd0",
+    "play/story/doubt-stage.js": "de7aef69ff2ddd83a0b946c99238242b3cfc6ec3edfb8b8fcada7510b6c3e0f2",
+    "play/story/flow.js": "dd5f44993b2e9a037bc3afaac74a5a3486bd22caa0da7cf5a4bfbf406524cdfe",
+    "play/story/handoff.js": "4dbab7fa341520977e4be6638b8da2d81442023d889eeab8f4a8b62b3e6f1aaa",
+    "play/story/pending.js": "d3cf156936b83e86e19ca7c1171352b3eb2cc89ed61f2092fe27e9f3a8204033",
+    "play/story/store.js": "0912cafe69925cf85a0569a8f9392ea3772ff2c4aabdbe9109294c7f0c7e2de9",
+    "play/title-review.js": "9c8bc111b983685ab87eefbfee46ac37bb34c5905676fa7d3f20a10b1fc1195d",
+    "play/title-screen.css": "cc459ad0c277a134d772604b351425129dab1068f6526e8fae394805358830f1",
+    "play/title-screen.js": "0247941eba5aa2ea4625c968e234f049d1a22c148cc41b4faf93840140d0a29c",
+    "play/visual-v2/art-directions.js": "38226f50b9ff65dfc67932e4b4a1da85f3b3d83aefda682d9b0db0932fe9e60f",
+    "play/visual-v2/city-rewards.js": "b08095a45cd2ca0f163d78c6456da0ba9223fd8e93f688f030907e468b507fdb",
+    "play/visual-v2/city-tactics.css": "4184384b1e9ff548003be1d6e5c21d05b0ebb4074b3a0636ee40ee8440fe208a",
+    "play/visual-v2/city-tactics.js": "316a54d8e4eab4e8464430d513231861a2074ca1b06d479d17e2de2e322a3a12",
+    "play/visual-v2/data.js": "cc712c9fe52939239a1b5f0638565b7b3fd4022090530560f80d0b5faf13c5c6",
+    "play/visual-v2/index.html": "b0b39da584553a2ae0c00027485998fb9ece734626bccb5305979879235dcff9",
+    "play/visual-v2/network-data.js": "36575768f6fd6b7a49cc2d14c2751d5770898fcb7ac1acca36b14f3a712e086a",
+    "play/visual-v2/network.css": "712008de410b93549c4b0e20df51f2332e8b0d3d05e6dc50f55d8995e34908ce",
+    "play/visual-v2/network.js": "13c7e5c3d4dbe3d986a6a3e14d85924935c288561c09acfddc030525865236da",
+    "play/visual-v2/preview.css": "5d149c9228fa623955fb91a345faaf1d31cd9c0a08f86fcc41d2b3b1887d1480",
+    "play/visual-v2/preview.js": "2bf0a8d1139c92fb2fda2353c75986d0a01b1095d57bc8c27c9781a834ab0671",
+    "play/visual-v2/shelf-copy.js": "58b327a73582b7b6b8afecac1ea5dd12f612d5547bb3ab35acbd11c41052d842",
+    "play/visual-v2/shelf.css": "4a36a177cf9342f545ccea90a2cf470801ecbef1f86c822e191d3179f3125fe1",
+    "play/visual-v2/shelf.html": "2674f27c16f728d37d8198e35190fda91e56a86c321d34535a3dcd75c8efe6e5",
+    "play/visual-v2/shelf.js": "4c2449bf5ca50d641fc6ac67b0d97dc9a105b733549eaa90c1016096ebd1e38a",
+    "play/worldmap-v4/camera.js": "1193a86cfb108e72611c1956d8b21c0232f83098ed98f7c2d0d69fa8f079ec45",
+    "play/worldmap-v4/completion-feedback.js": "44f34ec88d81a2569e9071f91ec8792b910bc35590d22ad2527cc74514fcaca6",
+    "play/worldmap-v4/data.js": "00c6cc1b661207613389c6a4c7fed960e9b516d61c4e3f9395621f742ab80aac",
+    "play/worldmap-v4/harbor-castle.css": "476e90572d274672146e54789ddaf1c561f416f3177298c99ea5f620421db0c1",
+    "play/worldmap-v4/harbor-castle.js": "b6f61dbc2b5f09f2d6da115da4a0cc9cebe568e12aba82dc574f765bf662a1b4",
+    "play/worldmap-v4/index.html": "6cbb52d0f9da6b4883c636ab933deef708e7ccf71edc37590c3486da381d3404",
+    "play/worldmap-v4/ocean-frame.js": "9609a8c57bafbba73359e8e2526299372a666a3bf4485dd8d139fd1069390f9e",
+    "play/worldmap-v4/text.js": "4b1ebd9e1947fd84a539fa0e0c1ab47dea08abdda4f94637ba731c126acd0e23",
+    "play/worldmap-v4/worldmap.css": "5d42f36bd15642bae28a85352c3fc01cab7779736c585e90c2eefce427e84770",
+    "play/worldmap-v4/worldmap.js": "583d4d870c03e3433cade326d3ccd3b1d24f8b6f740c4fd9a9630de7423901c2"
+  },
+  "capabilities": {
+    "browserName": "MiniBrowser",
+    "browserVersion": "2.54.3",
+    "platformName": "linux",
+    "acceptInsecureCerts": false,
+    "strictFileInteractability": false,
+    "setWindowRect": true,
+    "webkit:processID": 7438,
+    "unhandledPromptBehavior": "dismiss and notify",
+    "pageLoadStrategy": "eager",
+    "proxy": {},
+    "timeouts": {
+      "script": 30000,
+      "pageLoad": 300000,
+      "implicit": 0
+    }
+  },
+  "initialState": {
+    "animating": false,
+    "anchors": {
+      "discrimination-awakening": {
+        "position": [
+          59.2,
+          0.9800000190734863,
+          -34.2
+        ],
+        "original": {
+          "x": 1392,
+          "y": 108
+        }
+      },
+      "mindfulness-awakening": {
+        "position": [
+          -12.8,
+          0.9800000190734863,
+          -34.2
+        ],
+        "original": {
+          "x": 672,
+          "y": 108
+        }
+      },
+      "breathing_grove": {
+        "position": [
+          35.2,
+          1.0200001001358032,
+          -4.5
+        ],
+        "original": {
+          "x": 1152,
+          "y": 405
+        }
+      },
+      "effort_garden": {
+        "position": [
+          11.2,
+          1.0200001001358032,
+          3.6
+        ],
+        "original": {
+          "x": 912,
+          "y": 486
+        }
+      },
+      "path_bridge_mindfulness": {
+        "position": [
+          -12.8,
+          1.045,
+          36
+        ],
+        "original": {
+          "x": 672,
+          "y": 810
+        }
+      },
+      "path_bridge_effort_ethics": {
+        "position": [
+          11.2,
+          1.045,
+          36
+        ],
+        "original": {
+          "x": 912,
+          "y": 810
+        }
+      },
+      "mindfulness-root-power": {
+        "position": [
+          -12.8,
+          0.9800000190734863,
+          -20.7
+        ],
+        "original": {
+          "x": 672,
+          "y": 243
+        }
+      },
+      "inversion_grove": {
+        "position": [
+          -12.8,
+          1.0200001001358032,
+          13.5
+        ],
+        "original": {
+          "x": 672,
+          "y": 585
+        }
+      },
+      "aggregates_lake": {
+        "position": [
+          51.2,
+          0.6,
+          -3.6
+        ],
+        "original": {
+          "x": 1312,
+          "y": 414
+        }
+      },
+      "path_bridge_wisdom": {
+        "position": [
+          59.2,
+          1.045,
+          36
+        ],
+        "original": {
+          "x": 1392,
+          "y": 810
+        }
+      },
+      "wholesome_lake": {
+        "position": [
+          11.2,
+          1.02,
+          18
+        ],
+        "original": {
+          "x": 912,
+          "y": 630
+        }
+      },
+      "senses_lake": {
+        "position": [
+          69.6,
+          1.02,
+          -3.6
+        ],
+        "original": {
+          "x": 1496,
+          "y": 414
+        }
+      },
+      "harbor": {
+        "position": [
+          -67.2,
+          1.0200001001358032,
+          -2.7
+        ],
+        "original": {
+          "x": 128,
+          "y": 423
+        }
+      },
+      "wisdom-root-power": {
+        "position": [
+          59.2,
+          0.9800000190734863,
+          -20.7
+        ],
+        "original": {
+          "x": 1392,
+          "y": 243
+        }
+      },
+      "path_bridge_concentration": {
+        "position": [
+          35.2,
+          1.045,
+          36
+        ],
+        "original": {
+          "x": 1152,
+          "y": 810
+        }
+      },
+      "path_station": {
+        "position": [
+          68,
+          1.0200001001358032,
+          24.3
+        ],
+        "original": {
+          "x": 1480,
+          "y": 693
+        }
+      },
+      "mindfulness_pavilion": {
+        "position": [
+          -12.8,
+          1.0200001001358032,
+          -2.7
+        ],
+        "original": {
+          "x": 672,
+          "y": 423
+        }
+      },
+      "confidence_lagoon": {
+        "position": [
+          -36.8,
+          1.02,
+          9
+        ],
+        "original": {
+          "x": 432,
+          "y": 540
+        }
+      },
+      "concentration-root-power": {
+        "position": [
+          35.2,
+          0.9800000190734863,
+          -20.7
+        ],
+        "original": {
+          "x": 1152,
+          "y": 243
+        }
+      },
+      "awakening_overview": {
+        "position": [
+          -63.2,
+          -0.8,
+          -34.2
+        ],
+        "original": {
+          "x": 168,
+          "y": 108
+        }
+      },
+      "dependent_origination_court": {
+        "position": [
+          57.6,
+          1.0200001001358032,
+          5.4
+        ],
+        "original": {
+          "x": 1376,
+          "y": 504
+        }
+      },
+      "faith-root-power": {
+        "position": [
+          -36.8,
+          0.9800000190734863,
+          -20.7
+        ],
+        "original": {
+          "x": 432,
+          "y": 243
+        }
+      },
+      "recollection_lighthouse": {
+        "position": [
+          -36.8,
+          1.08,
+          -4.5
+        ],
+        "original": {
+          "x": 432,
+          "y": 405
+        }
+      },
+      "effort-awakening": {
+        "position": [
+          11.2,
+          0.9800000190734863,
+          -34.2
+        ],
+        "original": {
+          "x": 912,
+          "y": 108
+        }
+      },
+      "concentration-awakening-group": {
+        "position": [
+          35.2,
+          0.9800000190734863,
+          -34.2
+        ],
+        "original": {
+          "x": 1152,
+          "y": 108
+        }
+      },
+      "jhana_water_garden": {
+        "position": [
+          35.2,
+          1.02,
+          18
+        ],
+        "original": {
+          "x": 1152,
+          "y": 630
+        }
+      },
+      "path_road": {
+        "position": [
+          -43.2,
+          1.045,
+          31
+        ],
+        "original": {
+          "x": 368,
+          "y": 760
+        }
+      },
+      "faculties_overview": {
+        "position": [
+          -63.2,
+          -0.8,
+          -20.7
+        ],
+        "original": {
+          "x": 168,
+          "y": 243
+        }
+      },
+      "truth_wheel_ruin": {
+        "position": [
+          51.2,
+          1.08,
+          18
+        ],
+        "original": {
+          "x": 1312,
+          "y": 630
+        }
+      },
+      "effort-root-power": {
+        "position": [
+          11.2,
+          0.9800000190734863,
+          -20.7
+        ],
+        "original": {
+          "x": 912,
+          "y": 243
+        }
+      },
+      "fruition_valley": {
+        "position": [
+          71.2,
+          3.945195188500133,
+          13.5
+        ],
+        "original": {
+          "x": 1512,
+          "y": 585
+        }
+      },
+      "endeavor_boathouse": {
+        "position": [
+          35.2,
+          1.02,
+          8.1
+        ],
+        "original": {
+          "x": 1152,
+          "y": 531
+        }
+      }
+    },
+    "kitten": {
+      "eyes": {
+        "centers": [
+          [
+            -0.265,
+            1.89,
+            0.4916557791514623
+          ],
+          [
+            0.265,
+            1.89,
+            0.4916557791514623
+          ]
+        ],
+        "radius": 0.082,
+        "roughness": 1,
+        "textureSize": [
+          1024,
+          512
+        ],
+        "color": "#4b2a12",
+        "material": "same-head-fur",
+        "physicalFrontalShape": "circle",
+        "style": "painted-dot",
+        "metalness": 0
+      },
+      "reference": "play/story/assets/kitten-traveler-portrait-concept.png",
+      "triangles": 38744,
+      "facing": "+z",
+      "nominalHeight": 2.476735183207884,
+      "kind": "sculpted-kitten",
+      "headRig": {
+        "pivot": [
+          0,
+          1.2000000000000002,
+          0
+        ],
+        "ears": [
+          "kitten-ear-left",
+          "kitten-ear-right"
+        ],
+        "name": "kitten-head-pose"
+      }
+    },
+    "companion": null,
+    "distance": 201.61906133520765,
+    "camera": [
+      0,
+      162.0124470513216,
+      120.00922003801598
+    ],
+    "uiVersion": "scenic-world-1",
+    "wheelThickness": 0.59,
+    "target": [
+      0,
+      0,
+      0
+    ],
+    "version": "scenic-world-1",
+    "rendering": {
+      "idleIntervalMs": 125,
+      "drawCount": 1
+    },
+    "headPose": {
+      "pitch": 0,
+      "tilt": -0.04,
+      "ears": [
+        -0.0020000000000000018,
+        -0.038
+      ],
+      "matrixWorld": [
+        0.9967530658528422,
+        -0.03998933418663416,
+        0.06988690051983523,
+        0,
+        0.03989140031733957,
+        0.9992001066609779,
+        0.002796967896145333,
+        0,
+        -0.06994284733753275,
+        0,
+        0.9975510002532796,
+        0,
+        53.54734335158111,
+        0.9610558592075094,
+        19.196308002377087,
+        1
+      ],
+      "moving": false,
+      "yaw": 0.04
+    },
+    "selected": "truth_wheel_ruin",
+    "artStudy": {
+      "landmarks": {
+        "localBambooRingOmitted": true,
+        "landmarks": 32,
+        "hiddenIslandPlaceholders": 9,
+        "originalCoordinates": true,
+        "triangles": 247484,
+        "byLandmark": {
+          "discrimination-awakening": 23472,
+          "mindfulness-awakening": 2500,
+          "breathing_grove": 2424,
+          "effort_garden": 2840,
+          "path_bridge_mindfulness": 6548,
+          "path_bridge_effort_ethics": 8776,
+          "mindfulness-root-power": 1044,
+          "inversion_grove": 5860,
+          "aggregates_lake": 960,
+          "path_bridge_wisdom": 5936,
+          "wholesome_lake": 5440,
+          "senses_lake": 3136,
+          "harbor": 65984,
+          "wisdom-root-power": 672,
+          "path_bridge_concentration": 6296,
+          "path_station": 51596,
+          "mindfulness_pavilion": 5520,
+          "confidence_lagoon": 7376,
+          "concentration-root-power": 4220,
+          "awakening_overview": 1180,
+          "dependent_origination_court": 13524,
+          "faith-root-power": 3672,
+          "recollection_lighthouse": 0,
+          "effort-awakening": 5060,
+          "concentration-awakening-group": 1952,
+          "jhana_water_garden": 3948,
+          "path_road": 684,
+          "faculties_overview": 1180,
+          "effort-root-power": 1892,
+          "endeavor_boathouse": 3792,
+          "fruition_valley": 0,
+          "truth_wheel_ruin": 0
+        },
+        "grandArchitecture": {
+          "path_station": {
+            "pierPilePositions": [],
+            "roofTiers": 6,
+            "footprint": {
+              "minZ": -4.95,
+              "minX": -5.75,
+              "maxX": 5.75,
+              "maxZ": 3.08
+            },
+            "foundationSupports": [],
+            "pierPiles": 0,
+            "boats": [],
+            "kind": "station",
+            "maxHeight": 6.72,
+            "approachClear": {
+              "minZ": 0,
+              "minX": -1.5,
+              "maxX": 1.5,
+              "maxZ": 3.1,
+              "wallObstructions": 0
+            },
+            "columns": 11
+          },
+          "harbor": {
+            "pierPilePositions": [
+              {
+                "localTop": 0.32,
+                "x": 2.7699999999999996,
+                "localBottom": -4.1,
+                "z": 1.58
+              },
+              {
+                "localTop": 0.32,
+                "x": 2.7699999999999996,
+                "localBottom": -4.1,
+                "z": 3.055
+              },
+              {
+                "localTop": 0.32,
+                "x": 2.7699999999999996,
+                "localBottom": -4.1,
+                "z": 4.53
+              },
+              {
+                "localTop": 0.32,
+                "x": 2.7699999999999996,
+                "localBottom": -4.1,
+                "z": 6.005000000000001
+              },
+              {
+                "localTop": 0.32,
+                "x": 2.7699999999999996,
+                "localBottom": -4.1,
+                "z": 7.48
+              },
+              {
+                "localTop": 0.32,
+                "x": 4.33,
+                "localBottom": -4.1,
+                "z": 1.58
+              },
+              {
+                "localTop": 0.32,
+                "x": 4.33,
+                "localBottom": -4.1,
+                "z": 3.055
+              },
+              {
+                "localTop": 0.32,
+                "x": 4.33,
+                "localBottom": -4.1,
+                "z": 4.53
+              },
+              {
+                "localTop": 0.32,
+                "x": 4.33,
+                "localBottom": -4.1,
+                "z": 6.005000000000001
+              },
+              {
+                "localTop": 0.32,
+                "x": 4.33,
+                "localBottom": -4.1,
+                "z": 7.48
+              },
+              {
+                "localTop": 0.32,
+                "x": 5.5155,
+                "localBottom": -4.1,
+                "z": 1.5700000000000003
+              },
+              {
+                "localTop": 0.32,
+                "x": 5.5155,
+                "localBottom": -4.1,
+                "z": 2.9366666666666665
+              },
+              {
+                "localTop": 0.32,
+                "x": 5.5155,
+                "localBottom": -4.1,
+                "z": 4.303333333333333
+              },
+              {
+                "localTop": 0.32,
+                "x": 5.5155,
+                "localBottom": -4.1,
+                "z": 5.67
+              },
+              {
+                "localTop": 0.32,
+                "x": 6.7245,
+                "localBottom": -4.1,
+                "z": 1.5700000000000003
+              },
+              {
+                "localTop": 0.32,
+                "x": 6.7245,
+                "localBottom": -4.1,
+                "z": 2.9366666666666665
+              },
+              {
+                "localTop": 0.32,
+                "x": 6.7245,
+                "localBottom": -4.1,
+                "z": 4.303333333333333
+              },
+              {
+                "localTop": 0.32,
+                "x": 6.7245,
+                "localBottom": -4.1,
+                "z": 5.67
+              },
+              {
+                "localTop": 0.32,
+                "x": 2.8950000000000005,
+                "localBottom": -4.1,
+                "z": 1.2000000000000002
+              },
+              {
+                "localTop": 0.32,
+                "x": 2.8950000000000005,
+                "localBottom": -4.1,
+                "z": 1.8000000000000003
+              },
+              {
+                "localTop": 0.32,
+                "x": 2.8950000000000005,
+                "localBottom": -4.1,
+                "z": 2.4000000000000004
+              },
+              {
+                "localTop": 0.32,
+                "x": 6.405,
+                "localBottom": -4.1,
+                "z": 1.2000000000000002
+              },
+              {
+                "localTop": 0.32,
+                "x": 6.405,
+                "localBottom": -4.1,
+                "z": 1.8000000000000003
+              },
+              {
+                "localTop": 0.32,
+                "x": 6.405,
+                "localBottom": -4.1,
+                "z": 2.4000000000000004
+              }
+            ],
+            "roofTiers": 7,
+            "footprint": {
+              "minZ": -3.6,
+              "minX": -6.35,
+              "maxX": 6.35,
+              "maxZ": 7.48
+            },
+            "foundationSupports": [],
+            "pierPiles": 24,
+            "boats": [
+              {
+                "x": 6.25,
+                "worldDeck": -1.74,
+                "localBase": -2.960000100135803,
+                "worldBase": -1.94,
+                "scale": 0.92,
+                "z": 7.13
+              },
+              {
+                "x": 9.38,
+                "worldDeck": -1.74,
+                "localBase": -2.960000100135803,
+                "worldBase": -1.94,
+                "scale": 0.78,
+                "z": -1.4
+              }
+            ],
+            "kind": "harbor",
+            "maxHeight": 6.7,
+            "approachClear": {
+              "minZ": 1.3,
+              "minX": -1.4,
+              "maxX": 1.4,
+              "maxZ": 3.2,
+              "wallObstructions": 0
+            },
+            "columns": 11
+          }
+        },
+        "externalAssets": false,
+        "fruitionTerracesOmitted": true,
+        "materials": 24,
+        "kind": "complete world sculpted architecture",
+        "expandedGarden": {
+          "bedCenters": [
+            [
+              -3.6,
+              -2.7
+            ],
+            [
+              -3.6,
+              2.7
+            ],
+            [
+              3.6,
+              -2.7
+            ],
+            [
+              3.6,
+              2.7
+            ]
+          ],
+          "bedRadii": [
+            3,
+            2
+          ],
+          "beds": 4,
+          "soilTopLocalY": 0.1,
+          "hut": [
+            5.8,
+            2.2
+          ]
+        },
+        "drawObjects": 24
+      },
+      "scenicTerrain": {
+        "path": {
+          "samples": 289,
+          "width": 0.68,
+          "allSamplesSupported": true,
+          "segments": 288,
+          "nodes": [
+            [
+              64.9,
+              17.5
+            ],
+            [
+              66.9,
+              15.8
+            ],
+            [
+              70.4,
+              16.9
+            ],
+            [
+              71.4,
+              15.6
+            ],
+            [
+              68.4,
+              13
+            ],
+            [
+              67.6,
+              11.4
+            ],
+            [
+              70.6,
+              11.1
+            ],
+            [
+              73.5,
+              11
+            ],
+            [
+              74,
+              9.9
+            ],
+            [
+              72.2,
+              9
+            ]
+          ]
+        },
+        "restClearings": [
+          {
+            "rx": 0.92,
+            "rz": 0.67,
+            "x": 66.9,
+            "y": 1.9937002563656494,
+            "z": 15.8
+          },
+          {
+            "rx": 0.91,
+            "rz": 0.68,
+            "x": 68.4,
+            "y": 3.775788139272997,
+            "z": 13
+          },
+          {
+            "rx": 0.88,
+            "rz": 0.66,
+            "x": 70.6,
+            "y": 4.293431641685737,
+            "z": 11.1
+          },
+          {
+            "rx": 0.95,
+            "rz": 0.7,
+            "x": 72.2,
+            "y": 5.558518537971554,
+            "z": 9
+          }
+        ],
+        "actualTriangleSampler": true,
+        "baseHeight": 1.026,
+        "stationFootprintExcluded": true,
+        "originalWorldFactoryUnchanged": true,
+        "totalTriangles": 27170,
+        "originalAnchor": {
+          "x": 71.2,
+          "z": 13.5
+        },
+        "landmarkId": "fruition_valley",
+        "grid": [
+          86,
+          92
+        ],
+        "phone": false,
+        "height": {
+          "rise": 4.539850864389198,
+          "maximumSlope": 1.8939385013434455,
+          "min": 1.026,
+          "max": 5.565850864389198
+        },
+        "bounds": {
+          "minZ": 3.2,
+          "minX": 61.3,
+          "maxX": 79.3,
+          "maxZ": 22.1
+        },
+        "topTriangles": 9985,
+        "kind": "continuous rounded Four Fruits hillside",
+        "connectedSurface": true,
+        "rectangularTerraces": 0,
+        "drawObjects": 4
+      },
+      "presentation": {
+        "sky": "procedural azure sky/cloud wash; all land and characters remain geometry",
+        "direction": "clear sunny miniature world",
+        "exposure": 0.95,
+        "hemisphere": 1.1,
+        "sun": 2.5,
+        "toneMapping": "NeutralToneMapping",
+        "fog": {
+          "near": 225.61906133520765,
+          "mode": "focus-relative clear blue atmosphere",
+          "far": 951.6190613352077,
+          "focusDistance": 201.61906133520765
+        },
+        "overviewBlend": 0.758994785195598,
+        "fill": 0.42
+      },
+      "terrainChannels": {
+        "channels": [
+          {
+            "clearWidth": 4.8,
+            "x": -12.8,
+            "halfWidth": 2.6,
+            "anchorZ": 36,
+            "deckLength": 6.4,
+            "id": "path_bridge_mindfulness",
+            "heading": 0.026850422978843706,
+            "bankTop": 0.99,
+            "z": 36.47738042875923
+          },
+          {
+            "clearWidth": 4.8,
+            "x": 11.2,
+            "halfWidth": 2.6,
+            "anchorZ": 36,
+            "deckLength": 6.4,
+            "id": "path_bridge_effort_ethics",
+            "heading": 0.002347106561296147,
+            "bankTop": 0.99,
+            "z": 35.958002343603845
+          },
+          {
+            "clearWidth": 4.8,
+            "x": 35.2,
+            "halfWidth": 2.6,
+            "anchorZ": 36,
+            "deckLength": 6.4,
+            "id": "path_bridge_concentration",
+            "heading": 0,
+            "bankTop": 0.99,
+            "z": 36
+          },
+          {
+            "clearWidth": 4.8,
+            "x": 59.2,
+            "halfWidth": 2.6,
+            "anchorZ": 36,
+            "deckLength": 6.4,
+            "id": "path_bridge_wisdom",
+            "heading": -0.051019585034129074,
+            "bankTop": 0.99,
+            "z": 36.44818007684429
+          }
+        ],
+        "peninsulaBanks": 5,
+        "phone": false,
+        "originalWorldFactory": true,
+        "roadPieces": 5,
+        "realWaterPassages": true
+      },
+      "materials": {
+        "generatedTextures": 29,
+        "coastDepthAtlas": {
+          "size": [
+            768,
+            480
+          ],
+          "source": "original world extrusion shape coastlines, including islands and lake holes",
+          "maxShallowDistance": 5.5,
+          "regions": 16
+        },
+        "clonedMaterials": 66,
+        "landmarkMaterialSlots": 13,
+        "uvlessHeroMeshes": [
+          "overlapping diagonal robe lapel",
+          "underlapping robe collar"
+        ],
+        "grassAverage": "#58b72a",
+        "palette": {
+          "grass": "#58b72a",
+          "ocean": "#087bc8",
+          "shallows": "#24c8da",
+          "freshwater": "#0fa1b1",
+          "road": "#e4b654"
+        },
+        "style": "vivid-sunny-storybook-surfaces",
+        "sharedFurTemplates": 2,
+        "textureObjects": 41,
+        "biomeMaterialSlots": {
+          "islands": 9,
+          "mainland": 1,
+          "south": 5,
+          "harbor": 1
+        },
+        "roughness": "matte fur/cloth/sandstone; softly reflective blue water",
+        "eyeChecks": [
+          {
+            "sourceTexture": "78eb3caa-4a38-42d3-8364-d9ecadc23300",
+            "changedProtectedPixels": 0,
+            "role": "fur original paint retained",
+            "protectedPixels": 524288,
+            "method": "original face CanvasTexture unchanged; detail modulation masked in face UV window",
+            "bumpNeutralAtEyes": true
+          }
+        ],
+        "externalAssets": false,
+        "retainedOriginalPaintMaps": 2,
+        "textureMemoryEstimateMiB": 36.7,
+        "allProtectedEyePixelsExact": true,
+        "geometryChanged": false,
+        "replacedMaterialSlots": 309
+      },
+      "characters": {
+        "companion": null,
+        "faces": [
+          {
+            "eyeStyle": "original solid painted coffee dots",
+            "faceGeometryAndUVUnchanged": true,
+            "name": "sculpted continuous cheek-and-chin head",
+            "originalPaintTexture": "78eb3caa-4a38-42d3-8364-d9ecadc23300"
+          }
+        ],
+        "replacements": [
+          {
+            "reason": "new broad rounded-triangle ear",
+            "name": "left rounded ear shell"
+          },
+          {
+            "reason": "new broad rounded-triangle ear",
+            "name": "recessed rose ear"
+          },
+          {
+            "reason": "soft rounded inner-ear fur",
+            "name": "soft ivory inner-ear tuft"
+          },
+          {
+            "reason": "new broad rounded-triangle ear",
+            "name": "right rounded ear shell"
+          },
+          {
+            "reason": "new broad rounded-triangle ear",
+            "name": "recessed rose ear"
+          },
+          {
+            "reason": "soft rounded inner-ear fur",
+            "name": "soft ivory inner-ear tuft"
+          },
+          {
+            "reason": "compact continuous robe with a round hem",
+            "name": "continuous folded golden robe"
+          },
+          {
+            "reason": "collar follows compact torso",
+            "name": "ivory inner V collar"
+          },
+          {
+            "reason": "collar follows compact torso",
+            "name": "overlapping diagonal robe lapel"
+          },
+          {
+            "reason": "collar follows compact torso",
+            "name": "underlapping robe collar"
+          },
+          {
+            "reason": "collar follows compact torso",
+            "name": "stitched lapel edge"
+          },
+          {
+            "reason": "short fluffy cat tail with a soft lofted silhouette and rounded end",
+            "name": "curved tapering ringed tail"
+          },
+          {
+            "reason": "short bent sleeve, shoulder to abdomen",
+            "name": "soft tapered robe sleeve"
+          },
+          {
+            "reason": "short bent sleeve, shoulder to abdomen",
+            "name": "soft tapered robe sleeve"
+          },
+          {
+            "reason": "short round paw held before the torso",
+            "name": "gently folded paw"
+          },
+          {
+            "reason": "short round paw held before the torso",
+            "name": "gently folded paw"
+          },
+          {
+            "reason": "small crease follows raised paw",
+            "name": "fine paw crease"
+          },
+          {
+            "reason": "small crease follows raised paw",
+            "name": "fine paw crease"
+          },
+          {
+            "reason": "small crease follows raised paw",
+            "name": "fine paw crease"
+          },
+          {
+            "reason": "small crease follows raised paw",
+            "name": "fine paw crease"
+          },
+          {
+            "reason": "short softly tapered foot",
+            "name": "small tapered bare foot"
+          },
+          {
+            "reason": "short softly tapered foot",
+            "name": "small tapered bare foot"
+          },
+          {
+            "reason": "toe detail follows short foot",
+            "name": "rounded toe crease"
+          },
+          {
+            "reason": "toe detail follows short foot",
+            "name": "rounded toe crease"
+          },
+          {
+            "reason": "toe detail follows short foot",
+            "name": "rounded toe crease"
+          },
+          {
+            "reason": "toe detail follows short foot",
+            "name": "rounded toe crease"
+          }
+        ],
+        "standing": {
+          "finite": true,
+          "size": [
+            1.8486943596967196,
+            2.494511421855404,
+            1.1830951576998674
+          ],
+          "triangles": 38744,
+          "vertices": 40617,
+          "min": [
+            -0.9006272272006685,
+            0.004999999888241513,
+            -0.5776038765907288
+          ],
+          "max": [
+            0.948067132496051,
+            2.4995114217436454,
+            0.6054912811091386
+          ],
+          "meshes": 37
+        },
+        "changedMeshCount": 26,
+        "style": "round storybook toy-like kitten proportions",
+        "defaultSourcesUntouched": true
+      },
+      "environment": {
+        "flowerLOD": {
+          "near": 0,
+          "worldFixedPetals": true,
+          "phone": false,
+          "updates": 0,
+          "far": 4520
+        },
+        "groundPlaneY": 1.024,
+        "treeAnchorsReused": 82,
+        "treeReplacements": 122,
+        "solidCanopies": 122,
+        "version": "scenic-world-1",
+        "treeVariants": 3,
+        "geographyMask": "current terrain shape paths after channel cuts; original mainland and six lake holes",
+        "effortFlowerField": {
+          "hutReservedRadius": 1.6,
+          "flowers": 1450,
+          "beds": [
+            {
+              "rx": 2.75,
+              "rz": 1.8,
+              "x": 7.6,
+              "palette": 0,
+              "z": 0.8999999999999999
+            },
+            {
+              "rx": 2.75,
+              "rz": 1.8,
+              "x": 14.799999999999999,
+              "palette": 2,
+              "z": 0.8999999999999999
+            },
+            {
+              "rx": 2.75,
+              "rz": 1.8,
+              "x": 7.6,
+              "palette": 3,
+              "z": 6.300000000000001
+            },
+            {
+              "rx": 2.75,
+              "rz": 1.8,
+              "x": 14.799999999999999,
+              "palette": 1,
+              "z": 6.300000000000001
+            }
+          ],
+          "soilSurfaceOffset": 0.1,
+          "anchor": {
+            "x": 11.2,
+            "z": 3.6
+          }
+        },
+        "geography": {
+          "shoreSamples": 1239,
+          "landRegions": 16,
+          "source": "read-only existing world shape paths and baked heights",
+          "lakeHoles": 6,
+          "northIslands": 9,
+          "terrainSurfaces": 27
+        },
+        "treeLOD": {
+          "near": 0,
+          "phone": false,
+          "updates": 0,
+          "far": 122,
+          "worldFixedLeaves": true
+        },
+        "heroGrassClumps": 270,
+        "biomes": {
+          "peninsula-bank-5": {
+            "grass": 290,
+            "kind": "peninsula",
+            "flowers": 0
+          },
+          "north-island-6": {
+            "grass": 28,
+            "kind": "island",
+            "flowers": 24
+          },
+          "north-island-2": {
+            "grass": 28,
+            "kind": "island",
+            "flowers": 24
+          },
+          "north-island-4": {
+            "grass": 28,
+            "kind": "island",
+            "flowers": 24
+          },
+          "peninsula-bank-1": {
+            "grass": 290,
+            "kind": "peninsula",
+            "flowers": 25
+          },
+          "peninsula-bank-3": {
+            "grass": 290,
+            "kind": "peninsula",
+            "flowers": 25
+          },
+          "north-island-7": {
+            "grass": 28,
+            "kind": "island",
+            "flowers": 24
+          },
+          "north-island-8": {
+            "grass": 28,
+            "kind": "island",
+            "flowers": 24
+          },
+          "north-island-3": {
+            "grass": 28,
+            "kind": "island",
+            "flowers": 24
+          },
+          "mainland": {
+            "grass": 600,
+            "kind": "mainland",
+            "flowers": 140
+          },
+          "north-island-5": {
+            "grass": 28,
+            "kind": "island",
+            "flowers": 24
+          },
+          "harbor": {
+            "grass": 0,
+            "kind": "harbor",
+            "flowers": 0
+          },
+          "north-island-0": {
+            "grass": 28,
+            "kind": "island",
+            "flowers": 24
+          },
+          "north-island-1": {
+            "grass": 28,
+            "kind": "island",
+            "flowers": 24
+          },
+          "peninsula-bank-2": {
+            "grass": 290,
+            "kind": "peninsula",
+            "flowers": 25
+          },
+          "peninsula-bank-4": {
+            "grass": 290,
+            "kind": "peninsula",
+            "flowers": 25
+          }
+        },
+        "triangles": 536666,
+        "pebbles": 122,
+        "addedRoadTrees": 14,
+        "removedTrees": 32,
+        "lowMeadowBanks": 6,
+        "floweringValley": {
+          "flowers": 2550,
+          "anchor": {
+            "x": 71.2,
+            "z": 13.5
+          },
+          "raisedBanks": 0,
+          "continuousSculptedTerrain": true,
+          "sourcePixels": {
+            "minX": 1424,
+            "maxX": 1570,
+            "maxY": 673,
+            "minY": 490
+          },
+          "rootSupport": "rendered sculpted hillside and bank triangles",
+          "landmarkId": "fruition_valley"
+        },
+        "drawObjects": 45,
+        "relocatedTrees": 26,
+        "shore": {
+          "seaSegments": 1026,
+          "freshSegments": 213,
+          "geographyChanged": false,
+          "triangles": 4940,
+          "drawObjects": 3
+        },
+        "flowers": 4520,
+        "bambooGrove": {
+          "footprint": {
+            "rx": 9,
+            "rz": 6.5
+          },
+          "anchor": {
+            "x": 35.2,
+            "z": -4.5
+          },
+          "clumps": 18,
+          "near": 0,
+          "centralClearingRadius": 2.55,
+          "phone": false,
+          "far": 290,
+          "culms": 290,
+          "LODUpdates": 0,
+          "approachHalfWidth": 0.95,
+          "segmentedVolume": true,
+          "worldFixedLeaves": true
+        },
+        "originalTreeCount": 140,
+        "pavers": 5,
+        "clearedTrees": {
+          "effort": 9,
+          "flowering-slope": 2,
+          "grand-station": 1,
+          "bamboo": 20,
+          "grand-harbor": 0
+        },
+        "worldGrassClumps": 2302,
+        "kind": "full-world-illustrated-environment"
+      },
+      "actorShadow": null
+    },
+    "mainlineURL": "/game/?v=scenic-game-1&story=required&focus=current#map",
+    "view": "overview",
+    "threeRevision": "180",
+    "actors": {
+      "standing": 1,
+      "walking": 0,
+      "companionShadow": 0
+    },
+    "render": {
+      "calls": 396,
+      "pixelRatio": 1,
+      "triangles": 1018233,
+      "geometries": 326
+    },
+    "sourceWorld": {
+      "width": 1600,
+      "height": 900
+    }
+  },
+  "initialRawCollectionStoryPending": "[null,null,null]",
+  "runtimeSourceBinding": [
+    {
+      "sha256": "88db44e792d9b8cdf224dca0184b3bfc5236072548cf6c2a181637d7333cd247",
+      "bytes": 4097,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/game3D/?v=scenic-world-1"
+    },
+    {
+      "sha256": "760edc896efc2f5ab0cbed9fe4c35f842a90b5ff56db67c593f86a61818b87b7",
+      "bytes": 10904,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/game3D/preview.css?v=scenic-world-1"
+    },
+    {
+      "sha256": "58e981530c5439b2d22f5310ffae754645f1680f395496f08f4d37a83dda114b",
+      "bytes": 1167,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/game3D/art-study/world-study.css?v=scenic-world-1"
+    },
+    {
+      "sha256": "b2ff31b597354f37d86fc880e593347d343ea5049d81d882d6915805580df4ce",
+      "bytes": 693,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/game3D/boot.js?v=scenic-world-1"
+    },
+    {
+      "sha256": "3844dad69a6d0feb82bc665339e0c22beb7557f41caaa061360674ba62c4936b",
+      "bytes": 24355,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/game3D/preview.js?v=scenic-world-1"
+    },
+    {
+      "sha256": "b97879c748170baadeb3fb84cea1ffdf4674e283dc06042f34e2acb95a76042c",
+      "bytes": 38703,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/game3D/vendor/OrbitControls.js"
+    },
+    {
+      "sha256": "b866b32a226b22550b9a375061771bdf6da57e7853caea262fe9a6204ca2f98d",
+      "bytes": 10443,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/game3D/ruin.js?v=preview-1"
+    },
+    {
+      "sha256": "dca51581f3bb5589b331f0e2ef1b87668f435c93ce07de17ac5c2916f9dbc0dd",
+      "bytes": 15447,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/game3D/world.js?v=preview-1"
+    },
+    {
+      "sha256": "e2b5ee6bccd38fd6d8a2428546b83c5f2426d84b152ef82be8055556e3b40eb6",
+      "bytes": 338908,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/game3D/vendor/three.module.min.js"
+    },
+    {
+      "sha256": "00c6cc1b661207613389c6a4c7fed960e9b516d61c4e3f9395621f742ab80aac",
+      "bytes": 5947,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/play/worldmap-v4/data.js?v=scenic-game-1"
+    },
+    {
+      "sha256": "e9984f413b428fa4d0b9610a916ed1cda5251bca169f4cc912b07fc96bcf5345",
+      "bytes": 19952,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/game3D/kitten.js?v=dot-eyes-1"
+    },
+    {
+      "sha256": "9e89fc33800a114535b2a2dcab6608f895f3544ec606706305e5f8d4736c88c0",
+      "bytes": 16348,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/play/game-shell.js?v=scenic-game-1"
+    },
+    {
+      "sha256": "50696580aab7884f691db0bae0f566b81304d3ccb86fe66163253d9f19ec1c90",
+      "bytes": 1569,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/game3D/journey.js?v=scenic-game-1"
+    },
+    {
+      "sha256": "36575768f6fd6b7a49cc2d14c2751d5770898fcb7ac1acca36b14f3a712e086a",
+      "bytes": 46305,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/play/visual-v2/network-data.js?v=scenic-game-1"
+    },
+    {
+      "sha256": "61ba0df005b05991361d040d8ff670e1aadfd0ce7aeebd1fdb0725957a8957de",
+      "bytes": 381124,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/game3D/vendor/three.core.min.js"
+    },
+    {
+      "sha256": "1cc39121a5b177e6282dca5e94776abb198098489de0b1914924d30416f8e71b",
+      "bytes": 3552,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/play/journey-save.js?v=scenic-game-1"
+    },
+    {
+      "sha256": "4b40e46889b0cdc90d489dcb4b256084162a84e018b252a82a21c94939322ca3",
+      "bytes": 9955,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/play/city/modules/store.js?v=scenic-game-1"
+    },
+    {
+      "sha256": "c6ba01b3e677b473d69ff9542bb7e675b25e63599085dd7eeacf858ff3c5c756",
+      "bytes": 2903,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/play/game-ui-text.js?v=scenic-game-1"
+    },
+    {
+      "sha256": "a2c7bcc11cb7a724765be18f08a0443614bd724945b421fbb7d2dfeda5d1dab4",
+      "bytes": 5415,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/play/collection/catalog.js?v=scenic-game-1"
+    },
+    {
+      "sha256": "0fa162c5c048439b0153d751ee4473dfc4f7540911e378bb44c1fdcb0e049a48",
+      "bytes": 5150,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/play/collection/store.js?v=scenic-game-1"
+    },
+    {
+      "sha256": "827a667ff3d93813f8499d6548cc526b247df9ca609348b62de044ef73a64b87",
+      "bytes": 2247,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/play/navigation.js?v=scenic-game-1"
+    },
+    {
+      "sha256": "e98a5c79c8f09645559743a849387da112ae0208288efa56669d7e31565dc5d2",
+      "bytes": 2332,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/play/route/eligibility.js?v=scenic-game-1"
+    },
+    {
+      "sha256": "6fdb5d9a681f2034464349dcab49b747d3d33aed8be4ba40d8802694021ee341",
+      "bytes": 1884,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/play/collection/migrations.js?v=scenic-game-1"
+    },
+    {
+      "sha256": "772264ec4562ca796b37a1d292d16f00a115f5400a6320e1cc606e68fe36c6f1",
+      "bytes": 3146,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/play/route/metadata.js?v=scenic-game-1"
+    },
+    {
+      "sha256": "0912cafe69925cf85a0569a8f9392ea3772ff2c4aabdbe9109294c7f0c7e2de9",
+      "bytes": 4065,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/play/story/store.js?v=scenic-game-1"
+    },
+    {
+      "sha256": "d3cf156936b83e86e19ca7c1171352b3eb2cc89ed61f2092fe27e9f3a8204033",
+      "bytes": 2723,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/play/story/pending.js?v=scenic-game-1"
+    },
+    {
+      "sha256": "ca4655c3ef6cbd79e9c16a17f9c7839d16235550503b8bc21bd711b599f71421",
+      "bytes": 1131,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/play/story/completion-receipt.js?v=scenic-game-1"
+    },
+    {
+      "sha256": "f70d84b15516f5a50d061f94db170782fbd9a9a5ed8137190a8b7264744de7a2",
+      "bytes": 5686,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/play/city/modules/catalog.js?v=scenic-game-1"
+    },
+    {
+      "sha256": "40085cfcc88b7062d11add91a3c111d50fe5a8c16d2c447fadd234fa4a072326",
+      "bytes": 7529,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/play/route/data.js?v=scenic-game-1"
+    },
+    {
+      "sha256": "bce5332d1598b9f95677fc391b86c14c08b6f066543f8591713d595d526baea1",
+      "bytes": 6262,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/play/city/modules/text.js?v=scenic-game-1"
+    },
+    {
+      "sha256": "61b21b7a12f390742249292b686838660f4a7a62c0daeae982aa183717ac0520",
+      "bytes": 3474,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/play/story/data.js?v=scenic-game-1"
+    },
+    {
+      "sha256": "4dbab7fa341520977e4be6638b8da2d81442023d889eeab8f4a8b62b3e6f1aaa",
+      "bytes": 67067,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/play/story/handoff.js?v=scenic-game-1"
+    },
+    {
+      "sha256": "8f2286127783735503e761876c9127f3ba355a779701b707236a10b8a751ce42",
+      "bytes": 2683,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/game3D/art-study/presentation.js?v=scenic-world-1"
+    },
+    {
+      "sha256": "3e7de9ebaee42e509d5626749c1a555a385a20bcdd7f7776ad8f9f8e8c76eb8b",
+      "bytes": 35892,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/game3D/art-study/environment.js?v=scenic-world-1"
+    },
+    {
+      "sha256": "bbe92c7cb09f54c3eb6836ea6dd01214acf401489d951c50647ed757e1153959",
+      "bytes": 27155,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/game3D/art-study/materials.js?v=scenic-world-1"
+    },
+    {
+      "sha256": "f42555cdb46fd6cb54f7ad53d52d3ac75b624a915e70a582c7a44a237b363fce",
+      "bytes": 6103,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/game3D/art-study/terrain-channels.js?v=scenic-world-1"
+    },
+    {
+      "sha256": "a53c221731e1ff23e624bd5bff6c4cedb1358e23791536ec258cc62394d48d0d",
+      "bytes": 15686,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/game3D/art-study/characters.js?v=scenic-world-1"
+    },
+    {
+      "sha256": "12bb9c9d75143def8e7d0ee6f2ff5746b631f476894a907d07445f7c702ca548",
+      "bytes": 11947,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/game3D/art-study/scenic-terrain.js?v=scenic-world-1"
+    },
+    {
+      "sha256": "b785cbe71ba6c6dc72533f981767f538fcca04b73e84b013227d0f1926decd0e",
+      "bytes": 30298,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/game3D/art-study/landmarks.js?v=scenic-world-1"
+    },
+    {
+      "sha256": "fb30e6c1fcccc1c8fa7fc2296f60d73af4978f3bf5fe0cfb9b905b829048c8f0",
+      "bytes": 7533,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/game3D/art-study/world-environment.js?v=scenic-world-1"
+    },
+    {
+      "sha256": "676e682bba182018e2ab9f6542a489baa0c1fbe3099c41274bf5eb488c527741",
+      "bytes": 7292,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/game3D/art-study/flora-detail.js?v=scenic-world-1"
+    },
+    {
+      "sha256": "4b1ebd9e1947fd84a539fa0e0c1ab47dea08abdda4f94637ba731c126acd0e23",
+      "bytes": 6294,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/play/worldmap-v4/text.js?v=scenic-game-1"
+    },
+    {
+      "sha256": "09afd2f07f7eec7ce9dcc53033d8ec7e408cd43936b0ded54f71c11c57a36c26",
+      "bytes": 11824,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/game3D/art-study/grand-architecture.js?v=scenic-world-1"
+    },
+    {
+      "sha256": "d2c8b170e4ac8d3296fa2a06e235e1c6b718c26abbff3d2d8b8fc610de8fe980",
+      "bytes": 7575,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/play/game-shell.css?v=scenic-game-1"
+    },
+    {
+      "sha256": "5f7a1703a72965294270d2ff19d63e426e5e0e2c2d552d1c25290ebe5a80db46",
+      "bytes": 2262,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/play/navigation.css?v=scenic-game-1"
+    },
+    {
+      "sha256": "009cfa5ea95061b5d277f048255ca31bb2bae40332305f01fd05d2283daf256b",
+      "bytes": 12102,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/play/game-theme.css?v=cyan-1"
+    },
+    {
+      "sha256": "d6659ba1f8460d9722853a937e15e7d90a03c826b3ea25238a9583e651711637",
+      "bytes": 9223,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/play/audio/music.js?v=scenic-game-1"
+    },
+    {
+      "sha256": "b2c360838c337cd14e73a24ccc5a55f16e9ff9c7f49136ba250df75b071f7432",
+      "bytes": 432,
+      "status": 200,
+      "url": "http://127.0.0.1:3041/play/audio/music.css?v=scenic-game-1"
+    }
+  ],
+  "sourceStable": true,
+  "headerAbsent": true,
+  "stageTopZero": true,
+  "footerPreserved": true,
+  "originalControlsAtLeast44px": true,
+  "all32OriginalLandmarksAndCoordinates": true,
+  "singleStandingCat": true,
+  "protectedEyePixelsExact": true,
+  "uvlessRobeFixRetained": true,
+  "rawCollectionStoryPendingUnchanged": true,
+  "browserSessionClosed": true
+}
