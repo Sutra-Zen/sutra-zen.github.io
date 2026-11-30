@@ -12,18 +12,22 @@ export function createArtPresentation(THREE,{scene,renderer,sun,fill}){
     c.save();c.translate(0,y);c.scale(1,.16);c.translate(0,-y);c.fillStyle=cloud;c.fillRect(x-wide,y-wide,wide*2,wide*2);c.restore();
   }
   const background=new THREE.CanvasTexture(sky);background.colorSpace=THREE.SRGBColorSpace;background.mapping=THREE.EquirectangularReflectionMapping;
-  scene.background=background;scene.fog=new THREE.Fog('#d4dfd5',30,130);
+  scene.background=background;scene.fog=new THREE.Fog('#c5d7d2',48,520);
   const hemisphere=scene.children.find(item=>item.isHemisphereLight);
   hemisphere.color.set('#d9e7e9');hemisphere.groundColor.set('#989078');hemisphere.intensity=1.15;
   sun.color.set('#ffefd5');sun.intensity=2.6;sun.shadow.normalBias=.025;sun.shadow.bias=-.0001;
   fill.color.set('#c9dde1');fill.intensity=.5;renderer.toneMappingExposure=1.0;
-  let overviewBlend=0;
+  let overviewBlend=0,targetDistance=0;
   return {
     tick(camera,target){
-      overviewBlend=THREE.MathUtils.clamp((camera.position.distanceTo(target)-65)/180,0,1);
-      scene.fog.near=THREE.MathUtils.lerp(30,340,overviewBlend);
-      scene.fog.far=THREE.MathUtils.lerp(130,1000,overviewBlend);
+      targetDistance=camera.position.distanceTo(target);
+      overviewBlend=THREE.MathUtils.clamp((targetDistance-65)/180,0,1);
+      // The map remains readable when the entire world is far from the camera.
+      // Haze starts near the focus distance, rather than treating the overview
+      // itself as distant scenery and washing every island in a grey veil.
+      scene.fog.near=Math.max(48,targetDistance-24);
+      scene.fog.far=Math.max(300,targetDistance+500);
     },
-    inspect:()=>({direction:'warm painted storybook morning',exposure:renderer.toneMappingExposure,hemisphere:hemisphere.intensity,sun:sun.intensity,fill:fill.intensity,fog:{near:scene.fog.near,far:scene.fog.far},sky:'procedural sky/cloud wash; all land and characters remain geometry',overviewBlend}),
+    inspect:()=>({direction:'warm painted storybook morning',exposure:renderer.toneMappingExposure,hemisphere:hemisphere.intensity,sun:sun.intensity,fill:fill.intensity,fog:{near:scene.fog.near,far:scene.fog.far,focusDistance:targetDistance,mode:'focus-relative thin atmosphere'},sky:'procedural sky/cloud wash; all land and characters remain geometry',overviewBlend}),
   };
 }

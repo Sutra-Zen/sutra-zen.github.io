@@ -1,5 +1,5 @@
 // One media element per game document. Reading/story progress never enters here.
-import {GAME_UI as T} from '../game-ui-text.js?v=music-settings-1';
+import {GAME_UI as T} from '../game-ui-text.js?v=city-detail-1';
 
 export const MUSIC_SETTINGS_KEY='sutrazen.play.music.settings.v1';
 export const MUSIC_POSITION_KEY='sutrazen.play.music.position.v1';
@@ -18,7 +18,7 @@ export function initializeGameMusic({scene='explore',settingsHost=null}={}){
   if(settingsHost)existing.attachSettings(settingsHost);
   return existing;
  }
- const style=document.createElement('link');style.rel='stylesheet';style.href=new URL('./music.css?v=music-settings-1',import.meta.url).href;
+ const style=document.createElement('link');style.rel='stylesheet';style.href=new URL('./music.css?v=city-detail-1',import.meta.url).href;
  document.head.append(style);
  const preference=read('localStorage',MUSIC_SETTINGS_KEY),saved=read('sessionStorage',MUSIC_POSITION_KEY);
  let enabled=typeof preference?.enabled==='boolean'?preference.enabled:true;

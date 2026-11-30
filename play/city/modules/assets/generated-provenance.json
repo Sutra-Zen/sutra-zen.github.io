@@ -1489,5 +1489,32 @@
       ]
     }
   },
-  "cityWallHighresUpdateProvenance": "city-wall-highres-concept.provenance.json"
+  "cityWallHighresUpdateProvenance": "city-wall-highres-concept.provenance.json",
+  "previousFourElementsGarden": {
+    "source": "Original buildings-atlas-concept.png retained unchanged",
+    "spriteRect": {
+      "asset": "buildings",
+      "x": 20,
+      "y": 19,
+      "w": 350,
+      "h": 306,
+      "width": 350,
+      "height": 306,
+      "atlasWidth": 1536,
+      "atlasHeight": 1024,
+      "cellRect": [
+        0,
+        0,
+        384,
+        341
+      ],
+      "alpha32Bounds": [
+        28,
+        27,
+        362,
+        317
+      ]
+    }
+  },
+  "fourElementsGardenHighresUpdateProvenance": "four-elements-garden-hires-concept.provenance.json"
 }

@@ -1,9 +1,13 @@
-/** Optional illustrated-environment study. Nothing here runs in the default map.
+import {LANDMARKS} from '../../play/worldmap-v4/data.js?v=music-settings-1';
+import {createWorldGeography,createWorldShore} from './world-environment.js?v=full-world-1';
+
+/** Illustrated whole-world environment. Geography remains owned by world.js.
  * Geography stays in world.js: the ground paint is clipped to the exact same
  * quadratic mainland outline and lake holes, and existing tree anchors are reused.
  */
 export function createArtEnvironment(THREE,{world,ruinAnchor,phone=false}){
   const group=new THREE.Group();group.name='手繪草木與石路樣板';
+  const geography=createWorldGeography(THREE,world,{landmarks:LANDMARKS});
   let seed=841990;const rnd=()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296;};
   const V=(x,y,z)=>new THREE.Vector3(x,y,z),clamp=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
   const smooth=(a,b,v)=>{const t=clamp((v-a)/(b-a));return t*t*(3-2*t);};
@@ -83,25 +87,66 @@ export function createArtEnvironment(THREE,{world,ruinAnchor,phone=false}){
   const barkMap=treeBark(),branchMaterial=new THREE.MeshStandardMaterial({color:'#84745a',map:barkMap,bumpMap:barkMap,bumpScale:.018,roughness:1,vertexColors:true});
   const foliageMaterial=new THREE.MeshStandardMaterial({color:'#ffffff',map:leafPaint(),alphaTest:.35,roughness:1,metalness:0,side:THREE.DoubleSide,vertexColors:true});
   function tapered(points,rows,sides,lower,upper){const curve=new THREE.CatmullRomCurve3(points),g=new THREE.TubeGeometry(curve,rows,1,sides,false),p=g.attributes.position;for(let row=0;row<=rows;row++){const t=row/rows,center=curve.getPoint(t),r=lower*(1-t)+upper*t;for(let j=0;j<=sides;j++){const i=row*(sides+1)+j;p.setXYZ(i,center.x+(p.getX(i)-center.x)*r,center.y+(p.getY(i)-center.y)*r,center.z+(p.getZ(i)-center.z)*r);}}g.computeVertexNormals();return g;}
-  function treeGeometry(variant){const bark=geometryBuilder(),leaves=geometryBuilder(),ends=[];const lean=(variant-1)*.12;bark.append(tapered([V(0,0,0),V(lean,.9,.03),V(-.08,2.0,-.06),V(.18+lean,3.45,.08)],10,6,.19,.033),undefined,new THREE.Color('#ffffff'));
-    for(let j=0;j<5;j++){const a=j/5*Math.PI*2+variant*.62,r=1.0+rnd()*.40,start=V(0,1.20+j*.20,0),end=V(Math.sin(a)*r,2.65+rnd()*1.0,Math.cos(a)*r);bark.append(tapered([start,start.clone().lerp(end,.47).add(V(0,.36,0)),end],6,4,.075,.012));ends.push(end);}
+  function treeGeometry(variant,detailed=true){const bark=geometryBuilder(),leaves=geometryBuilder(),ends=[];const lean=(variant-1)*.12;bark.append(tapered([V(0,0,0),V(lean,.9,.03),V(-.08,2.0,-.06),V(.18+lean,3.45,.08)],detailed?10:6,detailed?6:5,.19,.033),undefined,new THREE.Color('#ffffff'));
+    const branches=detailed?5:3;
+    for(let j=0;j<branches;j++){const a=j/branches*Math.PI*2+variant*.62,r=1.0+rnd()*.40,start=V(0,1.20+j*.20,0),end=V(Math.sin(a)*r,2.65+rnd()*1.0,Math.cos(a)*r);bark.append(tapered([start,start.clone().lerp(end,.47).add(V(0,.36,0)),end],detailed?6:3,detailed?4:3,.075,.012));ends.push(end);}
     ends.push(V(.12,3.55,.04));
-    const count=phone?140:170;
-    for(let j=0;j<count;j++){const center=ends[j%ends.length],a=rnd()*Math.PI*2,yy=rnd()*2-1,r=Math.pow(rnd(),.42),horizontal=Math.sqrt(1-yy*yy),at=center.clone().add(V(Math.cos(a)*horizontal*r*.92,yy*r*.63,Math.sin(a)*horizontal*r*.92));const normal=V(Math.cos(a)*.55,.45+rnd()*.75,Math.sin(a)*.55).normalize();obj.position.copy(at);obj.quaternion.setFromUnitVectors(V(0,1,0),normal);obj.rotateY(rnd()*Math.PI*2);obj.scale.setScalar(.85+rnd()*.45);obj.updateMatrix();leaves.append(leaf(.36+rnd()*.24,.20+rnd()*.15),obj.matrix,new THREE.Color().setScalar(.78+rnd()*.33));}
+    const count=detailed?(phone?110:150):(phone?36:54),leafScale=detailed?1:2.2;
+    for(let j=0;j<count;j++){const center=ends[j%ends.length],a=rnd()*Math.PI*2,yy=rnd()*2-1,r=Math.pow(rnd(),.42),horizontal=Math.sqrt(1-yy*yy),at=center.clone().add(V(Math.cos(a)*horizontal*r*.92,yy*r*.63,Math.sin(a)*horizontal*r*.92));const normal=V(Math.cos(a)*.55,.45+rnd()*.75,Math.sin(a)*.55).normalize();obj.position.copy(at);obj.quaternion.setFromUnitVectors(V(0,1,0),normal);obj.rotateY(rnd()*Math.PI*2);obj.scale.setScalar((.85+rnd()*.45)*leafScale);obj.updateMatrix();leaves.append(leaf(.36+rnd()*.24,.20+rnd()*.15),obj.matrix,new THREE.Color().setScalar(.78+rnd()*.33));}
     return {bark:bark.finish(),leaves:leaves.finish()};
   }
-  const treeSources=[];let trunks=null,crowns=null;
+  const treeSources=[];let trunks=null,crowns=null,relocatedTrees=0,removedTrees=0,originalTreeCount=0;
   world.group.traverse(n=>{if(!n.isInstancedMesh)return;const p=n.geometry.parameters||{};if(n.geometry.type==='CylinderGeometry'&&p.radialSegments===7)trunks=n;if(n.geometry.type==='SphereGeometry'&&p.widthSegments===8&&p.heightSegments===6)crowns=n;});
-  if(trunks&&crowns){const matrix=new THREE.Matrix4(),p=new THREE.Vector3(),q=new THREE.Quaternion(),s=new THREE.Vector3();for(let i=0;i<trunks.count;i++){trunks.getMatrixAt(i,matrix);matrix.decompose(p,q,s);if(Math.hypot(p.x-ox,p.z-oz)>29)continue;let pink=false;if(crowns.instanceColor){crowns.getColorAt(i*2,color);pink=color.r>color.g*1.13;}treeSources.push({x:p.x,y:1.025,z:p.z,scale:s.x*(.96+rnd()*.17),ry:new THREE.Euler().setFromQuaternion(q).y,pink});matrix.makeScale(0,0,0);trunks.setMatrixAt(i,matrix);crowns.setMatrixAt(i*2,matrix);crowns.setMatrixAt(i*2+1,matrix);}trunks.instanceMatrix.needsUpdate=true;crowns.instanceMatrix.needsUpdate=true;}
-  for(let variant=0;variant<3;variant++){const geo=treeGeometry(variant),specs=treeSources.filter((_,i)=>i%3===variant),branchSpecs=specs.map(s=>({...s,color:'#ffffff'})),leafSpecs=specs.map((s,i)=>({...s,color:s.pink?['#c6a4ab','#d5b8b3','#b9a9a6'][i%3]:['#778b5b','#829466','#8c9b6c','#687e51'][i%4]}));const b=instances(geo.bark,branchMaterial,branchSpecs,'分枝樹幹・'+variant),l=instances(geo.leaves,foliageMaterial,leafSpecs,'簇葉樹冠・'+variant);b.castShadow=l.castShadow=true;}
+  function safeTree(x,z){return geography.containsLand(x,z,.58)&&geography.clearOfLandmark(x,z,.45)&&!geography.roadAt(x,z)&&clearHero(x,z,1);}
+  if(trunks&&crowns){originalTreeCount=trunks.count;const matrix=new THREE.Matrix4(),p=new THREE.Vector3(),q=new THREE.Quaternion(),s=new THREE.Vector3();for(let i=0;i<trunks.count;i++){
+    trunks.getMatrixAt(i,matrix);matrix.decompose(p,q,s);let x=p.x,z=p.z,region=geography.classify(x,z),pink=false;
+    if(crowns.instanceColor){crowns.getColorAt(i*2,color);pink=color.r>color.g*1.13;}
+    if(!safeTree(x,z)){
+      let found=false;for(let attempt=0;attempt<34;attempt++){const a=attempt*2.399+i*.17,r=1.1+attempt*.15,xx=p.x+Math.cos(a)*r,zz=p.z+Math.sin(a)*r;if(safeTree(xx,zz)&&geography.classify(xx,zz)?.name===region?.name){x=xx;z=zz;found=true;relocatedTrees++;break;}}
+      if(!found){region=null;removedTrees++;}
+    }
+    if(region)treeSources.push({x,y:geography.heightAt(x,z)+.005,z,scale:s.x*(.96+rnd()*.17),ry:new THREE.Euler().setFromQuaternion(q).y,pink,biome:region.kind,origin:'original'});
+    matrix.makeScale(0,0,0);trunks.setMatrixAt(i,matrix);crowns.setMatrixAt(i*2,matrix);crowns.setMatrixAt(i*2+1,matrix);
+  }trunks.instanceMatrix.needsUpdate=true;crowns.instanceMatrix.needsUpdate=true;}
+  const peninsula=geography.regions.find(region=>region.kind==='peninsula');let addedRoadTrees=0;
+  if(peninsula)for(let attempt=0;attempt<2400&&addedRoadTrees<(phone?16:24);attempt++){
+    const b=peninsula.bounds,x=b.minX+rnd()*(b.maxX-b.minX),z=b.minZ+rnd()*(b.maxZ-b.minZ),region=geography.classify(x,z);
+    if(region?.kind!=='peninsula'||!safeTree(x,z)||treeSources.some(tree=>Math.hypot(x-tree.x,z-tree.z)<6.5))continue;
+    treeSources.push({x,y:geography.heightAt(x,z)+.005,z,scale:.67+rnd()*.24,ry:rnd()*Math.PI*2,pink:false,biome:'peninsula',origin:'roadside'});addedRoadTrees++;
+  }
+  const treeBatches=[];
+  for(let variant=0;variant<3;variant++){
+    const specs=treeSources.filter((_,i)=>i%3===variant),high=treeGeometry(variant,true),low=treeGeometry(variant,false);
+    const branchSpecs=specs.map(s=>({...s,color:'#ffffff'})),leafSpecs=specs.map((s,i)=>({...s,color:s.pink?['#c6a4ab','#d5b8b3','#b9a9a6'][i%3]:s.biome==='island'?['#728d65','#849b70','#68825d'][i%3]:['#778b5b','#829466','#8c9b6c','#687e51'][i%4]}));
+    const highB=instances(high.bark,branchMaterial,branchSpecs,'全域近景分枝・'+variant),highL=instances(high.leaves,foliageMaterial,leafSpecs,'全域近景葉簇・'+variant),lowB=instances(low.bark,branchMaterial,branchSpecs,'全域遠景分枝・'+variant),lowL=instances(low.leaves,foliageMaterial,leafSpecs,'全域遠景葉簇・'+variant);
+    for(const mesh of [highB,highL,lowB,lowL]){mesh.castShadow=true;mesh.computeBoundingSphere();}
+    highB.count=highL.count=0;treeBatches.push({specs,branchSpecs,leafSpecs,highB,highL,lowB,lowL,near:specs.map(()=>false)});
+  }
+  let nearTrees=0,lodUpdates=0,lastCamera=null,lastTarget=null;
+  function tick(camera,target){
+    if(!camera?.position||!target)return false;
+    if(lastCamera&&camera.position.distanceToSquared(lastCamera)<.25&&target.distanceToSquared(lastTarget)<.25)return false;
+    lastCamera=camera.position.clone();lastTarget=target.clone();let changed=false;nearTrees=0;
+    for(const batch of treeBatches){let highCount=0,lowCount=0,batchChanged=false;
+      for(let i=0;i<batch.specs.length;i++){
+        const s=batch.specs[i],toCamera=Math.hypot(s.x-camera.position.x,s.y-camera.position.y,s.z-camera.position.z),toTarget=Math.hypot(s.x-target.x,s.z-target.z),was=batch.near[i];
+        const near=toCamera<(phone?40:53)+(was?4:0)&&toTarget<(phone?22:31)+(was?3:0);batchChanged||=near!==was;batch.near[i]=near;
+        const at=near?highCount++:lowCount++,b=near?batch.highB:batch.lowB,l=near?batch.highL:batch.lowL;
+        obj.position.set(s.x,s.y,s.z);obj.rotation.set(0,s.ry,0);obj.scale.setScalar(s.scale);obj.updateMatrix();b.setMatrixAt(at,obj.matrix);l.setMatrixAt(at,obj.matrix);l.setColorAt(at,color.set(batch.leafSpecs[i].color));b.setColorAt(at,color.set('#ffffff'));
+      }
+      batch.highB.count=batch.highL.count=highCount;batch.lowB.count=batch.lowL.count=lowCount;nearTrees+=highCount;
+      if(batchChanged){for(const mesh of [batch.highB,batch.highL,batch.lowB,batch.lowL]){mesh.instanceMatrix.needsUpdate=true;if(mesh.instanceColor)mesh.instanceColor.needsUpdate=true;}changed=true;}
+    }
+    if(changed)lodUpdates++;return changed;
+  }
   // Curved short grasses are sparse near the actors, denser at natural margins.
   const bladeBuilder=geometryBuilder();
   for(let j=0;j<6;j++){const angle=j*2.399,height=.16+rnd()*.18,width=.018+rnd()*.018,bend=.045+rnd()*.08,p=[],u=[],ix=[];for(let k=0;k<=3;k++){const t=k/3,w=width*(1-t)+.0005;for(const side of [-1,1]){p.push(Math.cos(angle)*t*t*bend-Math.sin(angle)*w*side,t*height,Math.sin(angle)*t*t*bend+Math.cos(angle)*w*side);u.push((side+1)/2,t);}}for(let k=0;k<3;k++){const a=k*2;ix.push(a,a+2,a+1,a+1,a+2,a+3);}const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(p,3));g.setAttribute('uv',new THREE.Float32BufferAttribute(u,2));g.setIndex(ix);g.computeVertexNormals();bladeBuilder.append(g,undefined,new THREE.Color().setScalar(.84+rnd()*.16));}
   const grasses=[];for(let tries=0;tries<2200&&grasses.length<(phone?180:270);tries++){const x=ox+(rnd()-.5)*35,z=oz+(rnd()-.5)*31;if(!onLand(x,z)||!clearHero(x,z,.25)||Math.hypot(x-ox,z-oz)>17||noise((x-ox)*.43+22,(z-oz)*.43+17)<.42)continue;const soilDistance=Math.abs(x-ox+.10*(z-oz));if(z>oz&&soilDistance<1.5)continue;grasses.push({x,y:1.026,z,ry:rnd()*Math.PI*2,scale:.65+rnd()*.6,color:['#a0ab7a','#8b9c6c','#718657','#98a579'][grasses.length%4]});}
   const grass=instances(bladeBuilder.finish(),new THREE.MeshStandardMaterial({color:'#ffffff',roughness:1,side:THREE.DoubleSide,vertexColors:true}),grasses,'疏密短草叢');grass.castShadow=false;
   // Tiny meadow flowers carry their own stems and leaves in a single batched mesh.
-  function flowerGeometry(petalColor){const b=geometryBuilder(),stem=new THREE.CylinderGeometry(.008,.012,.40,4,1);stem.translate(0,.20,0);b.append(stem,undefined,new THREE.Color('#748557'));for(let j=0;j<2;j++){obj.position.set((j?1:-1)*.035,.11+j*.08,0);obj.rotation.set(.20,0,(j?1:-1)*.55);obj.scale.setScalar(1);obj.updateMatrix();b.append(leaf(.15,.07),obj.matrix,new THREE.Color('#7f9161'));}
-    const petal=new THREE.SphereGeometry(1,5,3);for(let j=0;j<5;j++){const a=j/5*Math.PI*2;obj.position.set(Math.sin(a)*.047,.405+Math.cos(j)*.003,Math.cos(a)*.047);obj.rotation.set(0,a,0);obj.scale.set(.037,.016,.062);obj.updateMatrix();b.append(petal,obj.matrix,new THREE.Color(petalColor));}obj.position.set(0,.416,0);obj.rotation.set(0,0,0);obj.scale.set(.027,.018,.027);obj.updateMatrix();b.append(new THREE.SphereGeometry(1,5,3),obj.matrix,new THREE.Color('#c6ad5e'));return b.finish();}
+  function flowerGeometry(petalColor,distant=false){const b=geometryBuilder(),stem=new THREE.CylinderGeometry(.008,.012,.40,4,1);stem.translate(0,.20,0);b.append(stem,undefined,new THREE.Color('#748557'));for(let j=0;j<2;j++){obj.position.set((j?1:-1)*.035,.11+j*.08,0);obj.rotation.set(.20,0,(j?1:-1)*.55);obj.scale.setScalar(1);obj.updateMatrix();b.append(leaf(.15,.07),obj.matrix,new THREE.Color('#7f9161'));}
+    const petal=new THREE.SphereGeometry(1,distant?3:5,distant?2:3);for(let j=0;j<5;j++){const a=j/5*Math.PI*2;obj.position.set(Math.sin(a)*.047,.405+Math.cos(j)*.003,Math.cos(a)*.047);obj.rotation.set(0,a,0);obj.scale.set(.037,.016,.062);obj.updateMatrix();b.append(petal,obj.matrix,new THREE.Color(petalColor));}obj.position.set(0,.416,0);obj.rotation.set(0,0,0);obj.scale.set(.027,.018,.027);obj.updateMatrix();b.append(new THREE.SphereGeometry(1,distant?3:5,distant?2:3),obj.matrix,new THREE.Color('#c6ad5e'));return b.finish();}
   const flowerPatches=[[-5.2,3.9],[-9.1,-2.4],[8.4,-2.5],[10.8,4.1],[-11.0,6.2]];
   const flowers=[];for(let tries=0;tries<800&&flowers.length<(phone?32:52);tries++){const patch=flowerPatches[tries%flowerPatches.length],a=rnd()*Math.PI*2,r=Math.sqrt(rnd())*(1.2+rnd()),x=ox+patch[0]+Math.cos(a)*r,z=oz+patch[1]+Math.sin(a)*r;if(!onLand(x,z)||!clearHero(x,z,.5))continue;flowers.push({x,y:1.026,z,ry:rnd()*6.28,scale:.55+rnd()*.8});}
   for(let i=0;i<2;i++)instances(flowerGeometry(i?'#c8b7c8':'#e4dec5'),new THREE.MeshStandardMaterial({color:'#ffffff',roughness:1,vertexColors:true}),flowers.filter((_,j)=>j%2===i),i?'淡紫野花':'米白野花');
@@ -111,7 +156,53 @@ export function createArtEnvironment(THREE,{world,ruinAnchor,phone=false}){
   const pavers=[];for(let i=0;i<5;i++){const z=3.95+i*.37,x=-.05*z+.14*Math.sin(i*1.8);pavers.push({x:ox+x,y:1.025,z:oz+z,ry:(rnd()-.5)*.28,sx:.72+rnd()*.18,sy:.65+rnd()*.4,sz:.65+rnd()*.2,color:['#c0b292','#b5aa8e','#c7b999'][i%3]});}
   const paving=instances(roundedStone(),new THREE.MeshStandardMaterial({color:'#ffffff',map:stoneMap,bumpMap:stoneMap,bumpScale:.012,roughness:1}),pavers,'風化石板・石路延續');paving.castShadow=true;
   const pebbleGeo=new THREE.SphereGeometry(1,10,6),pebbles=[];for(let i=0;i<55;i++){const x=ox+(rnd()-.5)*28,z=oz+(rnd()-.5)*23;if(!onLand(x,z)||!clearHero(x,z,.6)||Math.hypot(x-ox,z-oz)>16)continue;const size=.07+rnd()*.13;pebbles.push({x,y:1.02+size*.35,z,ry:rnd()*6.28,rx:rnd()*.25,sx:size*(1+rnd()*.6),sy:size*.5,sz:size*(.8+rnd()*.7),color:['#afa58d','#bcb196','#9e9c89'][i%3]});}const stones=instances(pebbleGeo,new THREE.MeshStandardMaterial({color:'#ffffff',map:stoneMap,bumpMap:stoneMap,bumpScale:.012,roughness:1}),pebbles,'岸邊與草間小石');stones.castShadow=true;
-  group.userData={kind:'illustrated-environment-study',groundPlaneY:1.024,geographyMask:'same quadratic mainland path and six lake holes as world.js',treeAnchorsReused:treeSources.length,treeVariants:3,grassClumps:grasses.length,flowers:flowers.length,pebbles:pebbles.length,pavers:pavers.length};
-  function inspect(){let triangles=0,drawObjects=0;group.traverse(n=>{if(!n.isMesh)return;drawObjects++;triangles+=(n.geometry.index?n.geometry.index.count:n.geometry.attributes.position.count)/3*(n.isInstancedMesh?n.count:1);});return {...group.userData,triangles,drawObjects};}
-  return {group,inspect};
+  // Small raised meadow banks add real interior relief without touching a coast,
+  // lake, landmark footprint or the two-cat clearing. Their edges are buried.
+  const hillSpecs=[];
+  for(let attempt=0;attempt<260&&hillSpecs.length<(phone?6:11);attempt++){
+    const x=-43+rnd()*116,z=-9+rnd()*18,region=geography.classify(x,z),sx=3.3+rnd()*2.3,sz=1.2+rnd()*1.1;
+    if(region?.kind!=='mainland'||!geography.clearOfLandmark(x,z,3.2)||Math.hypot(x-ox,z-oz)<17||treeSources.some(t=>Math.hypot(t.x-x,t.z-z)<2.0)||hillSpecs.some(h=>Math.hypot(h.x-x,h.z-z)<8))continue;
+    if(![[x-sx,z],[x+sx,z],[x,z-sz],[x,z+sz]].every(([xx,zz])=>geography.containsLand(xx,zz,.65)))continue;
+    hillSpecs.push({x,y:region.height-.20,z,sx,sy:.43+rnd()*.22,sz,ry:0,color:['#f3f5e8','#e4ebd9','#f6f0df'][hillSpecs.length%3]});
+  }
+  const grassSurface=world.group.children.find(n=>n.geometry?.type==='ExtrudeGeometry'&&n.geometry.parameters.options?.depth===3.8)?.material?.[0];
+  const moundMaterial=grassSurface?.clone()||new THREE.MeshStandardMaterial({color:'#8b976d',roughness:1});
+  if(moundMaterial.map){moundMaterial.map=moundMaterial.map.clone();moundMaterial.map.repeat.set(1.25,1.25);}if(moundMaterial.bumpMap){moundMaterial.bumpMap=moundMaterial.bumpMap.clone();moundMaterial.bumpMap.repeat.set(1.25,1.25);}
+  const banks=instances(new THREE.SphereGeometry(1,phone?16:20,phone?8:10),moundMaterial,hillSpecs,'低緩草坡・不改海岸');banks.castShadow=true;
+  function decorHeight(x,z){let y=geography.heightAt(x,z);if(y===null)return null;for(const hill of hillSpecs){const d=Math.pow((x-hill.x)/hill.sx,2)+Math.pow((z-hill.z)/hill.sz,2);if(d<1)y=Math.max(y,hill.y+hill.sy*Math.sqrt(1-d));}return y;}
+  function clearWorld(x,z,pad=0){return geography.containsLand(x,z,.32)&&geography.clearOfLandmark(x,z,pad)&&!geography.roadAt(x,z)&&clearHero(x,z,.4);}
+  const worldGrasses=[],worldFlowers=[],worldPebbles=[],biomes={};
+  for(const region of geography.regions){
+    const target=region.kind==='mainland'?(phone?300:600):region.kind==='peninsula'?(phone?150:290):region.kind==='harbor'?(phone?22:45):(phone?14:28);
+    const b=region.bounds;let count=0;
+    for(let attempt=0;attempt<target*26&&count<target;attempt++){
+      const x=b.minX+rnd()*(b.maxX-b.minX),z=b.minZ+rnd()*(b.maxZ-b.minZ);
+      if(geography.classify(x,z)?.name!==region.name||!clearWorld(x,z,.15)||Math.hypot(x-ox,z-oz)<16||noise(x*.32+12,z*.32+29)<.41)continue;
+      const palette=region.kind==='island'?['#899f7c','#799269','#9aab83']:region.kind==='peninsula'?['#a7ad7d','#979e70','#a6aa7a']:['#8b9c6c','#98a579','#718657'];
+      worldGrasses.push({x,y:decorHeight(x,z)+.004,z,ry:rnd()*6.28,scale:.65+rnd()*.70,color:palette[count%palette.length]});count++;
+    }
+    biomes[region.name]={kind:region.kind,grass:count,flowers:0};
+    const flowerTarget=region.kind==='mainland'?(phone?25:60):region.kind==='peninsula'?(phone?12:25):region.kind==='harbor'?(phone?3:6):(phone?4:7),shore=geography.shoreSamples.filter(s=>s.region===region.name);
+    for(let attempt=0;attempt<flowerTarget*32&&biomes[region.name].flowers<flowerTarget&&shore.length;attempt++){
+      const s=shore[(attempt*37+region.name.length*13)%shore.length],inward=.7+rnd()*1.3,x=s.x-s.nx*inward+(rnd()-.5)*.8,z=s.z-s.nz*inward+(rnd()-.5)*.8;
+      if(!clearWorld(x,z,.2)||Math.hypot(x-ox,z-oz)<16)continue;
+      worldFlowers.push({x,y:decorHeight(x,z)+.004,z,ry:rnd()*6.28,scale:.55+rnd()*.70});biomes[region.name].flowers++;
+    }
+  }
+  const bladeFull=bladeBuilder.finish(),farGrassGeometry=new THREE.BufferGeometry();
+  for(const [name,attribute]of Object.entries(bladeFull.attributes))farGrassGeometry.setAttribute(name,new THREE.BufferAttribute(attribute.array.slice(0,attribute.array.length/2),attribute.itemSize));
+  farGrassGeometry.computeBoundingSphere();
+  const worldGrass=instances(farGrassGeometry,grass.material,worldGrasses,'全世界短草・分區疏密');worldGrass.castShadow=false;
+  for(let i=0;i<2;i++)instances(flowerGeometry(i?'#c4b7cb':'#ddd9be',true),new THREE.MeshStandardMaterial({color:'#ffffff',roughness:1,vertexColors:true}),worldFlowers.filter((_,j)=>j%2===i),'全世界低矮野花・'+i);
+  const pebbleLimit=phone?45:80,shore=geography.shoreSamples;
+  for(let i=0;i<shore.length&&worldPebbles.length<pebbleLimit;i++){
+    const s=shore[(i*31)%shore.length],inward=.36+rnd()*.45,x=s.x-s.nx*inward,z=s.z-s.nz*inward;
+    if(!clearWorld(x,z,.35)||Math.hypot(x-ox,z-oz)<16)continue;
+    const size=.07+rnd()*.14;worldPebbles.push({x,y:geography.heightAt(x,z)+size*.35,z,ry:rnd()*6.28,rx:rnd()*.2,sx:size*(1+rnd()*.5),sy:size*.5,sz:size*(.9+rnd()*.5),color:['#a7a48e','#b8ad91','#9d9f8c'][i%3]});
+  }
+  const shoreStones=instances(pebbleGeo,stones.material,worldPebbles,'全世界岸石・陸側');shoreStones.castShadow=true;
+  const shoreLayers=createWorldShore(THREE,geography,{phone});group.add(shoreLayers.group);
+  group.userData={kind:'full-world-illustrated-environment',version:'full-world-1',groundPlaneY:1.024,geographyMask:'same original world shape paths and six lake holes; no geography edits',treeAnchorsReused:originalTreeCount-removedTrees-relocatedTrees,originalTreeCount,treeReplacements:treeSources.length,relocatedTrees,removedTrees,addedRoadTrees,treeVariants:3,heroGrassClumps:grasses.length,worldGrassClumps:worldGrasses.length,flowers:flowers.length+worldFlowers.length,pebbles:pebbles.length+worldPebbles.length,pavers:pavers.length,lowMeadowBanks:hillSpecs.length,biomes};
+  function inspect(){let triangles=0,drawObjects=0;group.traverse(n=>{if(!n.isMesh)return;drawObjects++;triangles+=(n.geometry.index?n.geometry.index.count:n.geometry.attributes.position.count)/3*(n.isInstancedMesh?n.count:1);});return {...group.userData,triangles,drawObjects,treeLOD:{near:nearTrees,far:treeSources.length-nearTrees,updates:lodUpdates,phone,worldFixedLeaves:true},geography:geography.inspect(),shore:shoreLayers.inspect()};}
+  return {group,tick,inspect,geography};
 }

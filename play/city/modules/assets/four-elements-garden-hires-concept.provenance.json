@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-30",
+  "tool": "image_gen.imagegen",
+  "transparentBackground": true,
+  "originalOutput": "/workspace/generated_images/exec-ea2cdcee-9c90-4751-9749-03605da6ae82.png",
+  "sourceReferences": [
+    "buildings-atlas-concept.png (top row, first cell: original four-elements garden)"
+  ],
+  "promptDescription": "High-resolution repaint of the original first atlas garden: same four quadrants in the same camera angle, warm low stone borders, earth/rocks upper left, willow and lotus freshwater upper right, small firepit lower left and wind-blown pale grasses lower right. Gentle detailed storybook watercolor texture, genuine transparent background. No cats, text, UI or other atlas items.",
+  "sourceAsset": {
+    "path": "assets/four-elements-garden-hires-concept.png",
+    "width": 1536,
+    "height": 1024,
+    "mode": "RGBA",
+    "bytes": 3276417,
+    "sha256": "0f5bf30e11b63c8e7341efa33075fb9c68048af72d705e600cef7bc5ebec272d",
+    "originalOutput": "/workspace/generated_images/exec-ea2cdcee-9c90-4751-9749-03605da6ae82.png",
+    "alphaExtrema": [
+      0,
+      254
+    ]
+  },
+  "preservation": "Generated PNG copied byte-for-byte, no image reencoding or pixel edits. Original atlas retained. Existing 600×390 world slot and logical 350×306 viewBox retained. Uniform imageRect scale contains the new alpha outline within the previous painted bounds, preserving natural aspect ratio.",
+  "displayFit": {
+    "viewBox": [
+      20,
+      19,
+      350,
+      306
+    ],
+    "imageRect": {
+      "x": 1.400450788880562,
+      "y": 45.02479338842977,
+      "width": 385.44252441773097,
+      "height": 256.961682945154,
+      "preserveAspectRatio": "xMidYMid meet"
+    },
+    "nativeAlpha32Bounds": [
+      106,
+      4,
+      1437,
+      1008
+    ],
+    "legacyAlpha32Bounds": [
+      28,
+      27,
+      362,
+      317
+    ],
+    "uniformScale": 0.25093914350112695
+  },
+  "scope": "Only base_garden uses the new image; no other city art is regenerated."
+}
