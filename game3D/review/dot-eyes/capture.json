@@ -1,0 +1,589 @@
+{
+  "type": "Actual Chromium ANGLE SwiftShader software WebGL screenshots. iPhone viewport/touch emulation, not physical Safari.",
+  "records": [
+    {
+      "file": "front-close.png",
+      "CSSViewport": [
+        1180,
+        820
+      ],
+      "DPR": 1.5,
+      "state": {
+        "selected": "truth_wheel_ruin",
+        "view": "custom",
+        "animating": false,
+        "camera": [
+          52.32495058679007,
+          8.430000000000007,
+          32.259937992288776
+        ],
+        "target": [
+          52.2,
+          3.33,
+          18.45
+        ],
+        "distance": 14.722092242612808,
+        "sourceWorld": {
+          "width": 1600,
+          "height": 900
+        },
+        "anchors": {
+          "truth_wheel_ruin": {
+            "original": {
+              "x": 1312,
+              "y": 630
+            },
+            "position": [
+              51.2,
+              1.08,
+              18
+            ]
+          },
+          "aggregates_lake": {
+            "original": {
+              "x": 1312,
+              "y": 414
+            },
+            "position": [
+              51.2,
+              0.6,
+              -3.6
+            ]
+          },
+          "recollection_lighthouse": {
+            "original": {
+              "x": 432,
+              "y": 405
+            },
+            "position": [
+              -36.8,
+              1.08,
+              -4.5
+            ]
+          }
+        },
+        "wheelThickness": 0.59,
+        "kitten": {
+          "kind": "sculpted-kitten",
+          "facing": "+z",
+          "nominalHeight": 2.76,
+          "reference": "play/story/assets/kitten-traveler-portrait-concept.png",
+          "eyes": {
+            "style": "painted-dot",
+            "color": "#4b2a12",
+            "radius": 0.082,
+            "centers": [
+              [
+                -0.265,
+                1.89,
+                0.4916557791514623
+              ],
+              [
+                0.265,
+                1.89,
+                0.4916557791514623
+              ]
+            ],
+            "material": "same-head-fur",
+            "textureSize": [
+              1024,
+              512
+            ],
+            "physicalFrontalShape": "circle",
+            "roughness": 1,
+            "metalness": 0
+          },
+          "headRig": {
+            "name": "kitten-head-pose",
+            "pivot": [
+              0,
+              1.32,
+              0
+            ],
+            "ears": [
+              "kitten-ear-left",
+              "kitten-ear-right"
+            ]
+          },
+          "triangles": 28432
+        },
+        "render": {
+          "calls": 199,
+          "triangles": 161962,
+          "geometries": 238,
+          "pixelRatio": 1.5
+        },
+        "headPose": {
+          "pitch": -0.024998581928612672,
+          "yaw": 0.04999943277144507,
+          "tilt": -0.10999602940011548,
+          "ears": [
+            0.0429974474715028,
+            0.0069974474715028085
+          ],
+          "moving": false,
+          "matrixWorld": [
+            0.9918649884428449,
+            -0.11098176961049558,
+            0.06234493977379476,
+            0,
+            0.11230406040732469,
+            0.9935088366714923,
+            -0.018110479609496872,
+            0,
+            -0.05993031551146033,
+            0.024964740531015262,
+            0.9978903341614829,
+            0,
+            53.451758640262334,
+            1.0885683355936304,
+            19.223905833084537,
+            1
+          ]
+        },
+        "version": "dot-eyes-1",
+        "threeRevision": "180",
+        "mainlineURL": "/game/?v=music-settings-1&story=required&focus=current#map"
+      },
+      "sha256": "8c6a07b3ebd9c0adcb881c67382428ac19c946f193dfbe166c18ce8c995e0b53"
+    },
+    {
+      "file": "side-close.png",
+      "CSSViewport": [
+        1180,
+        820
+      ],
+      "DPR": 1.5,
+      "state": {
+        "selected": "truth_wheel_ruin",
+        "view": "custom",
+        "animating": false,
+        "camera": [
+          65.1166787976467,
+          8.430000000000001,
+          23.33767928964499
+        ],
+        "target": [
+          52.2,
+          3.33,
+          18.45
+        ],
+        "distance": 14.72209224261281,
+        "sourceWorld": {
+          "width": 1600,
+          "height": 900
+        },
+        "anchors": {
+          "truth_wheel_ruin": {
+            "original": {
+              "x": 1312,
+              "y": 630
+            },
+            "position": [
+              51.2,
+              1.08,
+              18
+            ]
+          },
+          "aggregates_lake": {
+            "original": {
+              "x": 1312,
+              "y": 414
+            },
+            "position": [
+              51.2,
+              0.6,
+              -3.6
+            ]
+          },
+          "recollection_lighthouse": {
+            "original": {
+              "x": 432,
+              "y": 405
+            },
+            "position": [
+              -36.8,
+              1.08,
+              -4.5
+            ]
+          }
+        },
+        "wheelThickness": 0.59,
+        "kitten": {
+          "kind": "sculpted-kitten",
+          "facing": "+z",
+          "nominalHeight": 2.76,
+          "reference": "play/story/assets/kitten-traveler-portrait-concept.png",
+          "eyes": {
+            "style": "painted-dot",
+            "color": "#4b2a12",
+            "radius": 0.082,
+            "centers": [
+              [
+                -0.265,
+                1.89,
+                0.4916557791514623
+              ],
+              [
+                0.265,
+                1.89,
+                0.4916557791514623
+              ]
+            ],
+            "material": "same-head-fur",
+            "textureSize": [
+              1024,
+              512
+            ],
+            "physicalFrontalShape": "circle",
+            "roughness": 1,
+            "metalness": 0
+          },
+          "headRig": {
+            "name": "kitten-head-pose",
+            "pivot": [
+              0,
+              1.32,
+              0
+            ],
+            "ears": [
+              "kitten-ear-left",
+              "kitten-ear-right"
+            ]
+          },
+          "triangles": 28432
+        },
+        "render": {
+          "calls": 277,
+          "triangles": 167146,
+          "geometries": 238,
+          "pixelRatio": 1.5
+        },
+        "headPose": {
+          "pitch": -0.025,
+          "yaw": 0.05,
+          "tilt": -0.11,
+          "ears": [
+            0.043,
+            0.007000000000000003
+          ],
+          "moving": false,
+          "matrixWorld": [
+            0.9918645590315677,
+            -0.11098579504316176,
+            0.06234460550642026,
+            0,
+            0.11230815710014762,
+            0.9935083514340725,
+            -0.018111694551313725,
+            0,
+            -0.05992974541813474,
+            0.02496615567901501,
+            0.9978903329949282,
+            0,
+            53.45175323262781,
+            1.0885689761070247,
+            19.223907436807732,
+            1
+          ]
+        },
+        "version": "dot-eyes-1",
+        "threeRevision": "180",
+        "mainlineURL": "/game/?v=music-settings-1&story=required&focus=current#map"
+      },
+      "sha256": "eecac6bf8ec8894d86d1f1a7566aac552265a0c48ed90d3f93c07d08e1339c35"
+    },
+    {
+      "file": "iphone-exploration.png",
+      "CSSViewport": [
+        390,
+        844
+      ],
+      "DPR": 2,
+      "state": {
+        "selected": "truth_wheel_ruin",
+        "view": "explore",
+        "animating": false,
+        "camera": [
+          64.08000000000001,
+          17.079999999999984,
+          41.329999999999984
+        ],
+        "target": [
+          52.2,
+          3.33,
+          18.45
+        ],
+        "distance": 29.21799616674626,
+        "sourceWorld": {
+          "width": 1600,
+          "height": 900
+        },
+        "anchors": {
+          "truth_wheel_ruin": {
+            "original": {
+              "x": 1312,
+              "y": 630
+            },
+            "position": [
+              51.2,
+              1.08,
+              18
+            ]
+          },
+          "aggregates_lake": {
+            "original": {
+              "x": 1312,
+              "y": 414
+            },
+            "position": [
+              51.2,
+              0.6,
+              -3.6
+            ]
+          },
+          "recollection_lighthouse": {
+            "original": {
+              "x": 432,
+              "y": 405
+            },
+            "position": [
+              -36.8,
+              1.08,
+              -4.5
+            ]
+          }
+        },
+        "wheelThickness": 0.59,
+        "kitten": {
+          "kind": "sculpted-kitten",
+          "facing": "+z",
+          "nominalHeight": 2.76,
+          "reference": "play/story/assets/kitten-traveler-portrait-concept.png",
+          "eyes": {
+            "style": "painted-dot",
+            "color": "#4b2a12",
+            "radius": 0.082,
+            "centers": [
+              [
+                -0.265,
+                1.89,
+                0.4916557791514623
+              ],
+              [
+                0.265,
+                1.89,
+                0.4916557791514623
+              ]
+            ],
+            "material": "same-head-fur",
+            "textureSize": [
+              1024,
+              512
+            ],
+            "physicalFrontalShape": "circle",
+            "roughness": 1,
+            "metalness": 0
+          },
+          "headRig": {
+            "name": "kitten-head-pose",
+            "pivot": [
+              0,
+              1.32,
+              0
+            ],
+            "ears": [
+              "kitten-ear-left",
+              "kitten-ear-right"
+            ]
+          },
+          "triangles": 28432
+        },
+        "render": {
+          "calls": 186,
+          "triangles": 157032,
+          "geometries": 238,
+          "pixelRatio": 1.5
+        },
+        "headPose": {
+          "pitch": 0.015,
+          "yaw": 0.11988619931052577,
+          "tilt": -0.07994309965526289,
+          "ears": [
+            -0.022000000000000002,
+            -0.057999999999999996
+          ],
+          "moving": false,
+          "matrixWorld": [
+            0.9968875627136781,
+            -0.07806079986816364,
+            -0.011031719300504242,
+            0,
+            0.07821260112482595,
+            0.9968373721682544,
+            0.014072756445629303,
+            0,
+            0.009898299453516779,
+            -0.014891775335117981,
+            0.9998401165662922,
+            0,
+            53.49675936651523,
+            1.0841746687379046,
+            19.18142396149177,
+            1
+          ]
+        },
+        "version": "dot-eyes-1",
+        "threeRevision": "180",
+        "mainlineURL": "/game/?v=music-settings-1&story=required&focus=current#map"
+      },
+      "sha256": "5d21d8050986dccba0a8ee5d5dce0091b692f6e7f603a1baafcc3a0908881044"
+    },
+    {
+      "file": "iphone-safari-height.png",
+      "CSSViewport": [
+        390,
+        724
+      ],
+      "DPR": 2,
+      "state": {
+        "selected": "truth_wheel_ruin",
+        "view": "explore",
+        "animating": false,
+        "camera": [
+          64.08000000000001,
+          17.079999999999984,
+          41.329999999999984
+        ],
+        "target": [
+          52.2,
+          3.33,
+          18.45
+        ],
+        "distance": 29.21799616674626,
+        "sourceWorld": {
+          "width": 1600,
+          "height": 900
+        },
+        "anchors": {
+          "truth_wheel_ruin": {
+            "original": {
+              "x": 1312,
+              "y": 630
+            },
+            "position": [
+              51.2,
+              1.08,
+              18
+            ]
+          },
+          "aggregates_lake": {
+            "original": {
+              "x": 1312,
+              "y": 414
+            },
+            "position": [
+              51.2,
+              0.6,
+              -3.6
+            ]
+          },
+          "recollection_lighthouse": {
+            "original": {
+              "x": 432,
+              "y": 405
+            },
+            "position": [
+              -36.8,
+              1.08,
+              -4.5
+            ]
+          }
+        },
+        "wheelThickness": 0.59,
+        "kitten": {
+          "kind": "sculpted-kitten",
+          "facing": "+z",
+          "nominalHeight": 2.76,
+          "reference": "play/story/assets/kitten-traveler-portrait-concept.png",
+          "eyes": {
+            "style": "painted-dot",
+            "color": "#4b2a12",
+            "radius": 0.082,
+            "centers": [
+              [
+                -0.265,
+                1.89,
+                0.4916557791514623
+              ],
+              [
+                0.265,
+                1.89,
+                0.4916557791514623
+              ]
+            ],
+            "material": "same-head-fur",
+            "textureSize": [
+              1024,
+              512
+            ],
+            "physicalFrontalShape": "circle",
+            "roughness": 1,
+            "metalness": 0
+          },
+          "headRig": {
+            "name": "kitten-head-pose",
+            "pivot": [
+              0,
+              1.32,
+              0
+            ],
+            "ears": [
+              "kitten-ear-left",
+              "kitten-ear-right"
+            ]
+          },
+          "triangles": 28432
+        },
+        "render": {
+          "calls": 192,
+          "triangles": 158602,
+          "geometries": 238,
+          "pixelRatio": 1.5
+        },
+        "headPose": {
+          "pitch": 0.015,
+          "yaw": 0.1197522429620379,
+          "tilt": -0.07987612148101896,
+          "ears": [
+            -0.021938060740509475,
+            -0.057938060740509466
+          ],
+          "moving": false,
+          "matrixWorld": [
+            0.9968941117841669,
+            -0.07799602184942261,
+            -0.010897268727595694,
+            0,
+            0.07814593632306431,
+            0.9968424391295524,
+            0.014084182135868026,
+            0,
+            0.009764349760666272,
+            -0.014892015508624595,
+            0.9998414301017148,
+            0,
+            53.49684736405356,
+            1.0841679803489912,
+            19.181408879580655,
+            1
+          ]
+        },
+        "version": "dot-eyes-1",
+        "threeRevision": "180",
+        "mainlineURL": "/game/?v=music-settings-1&story=required&focus=current#map"
+      },
+      "sha256": "1c28b5ce167ec80fb3402dc76a4b67d2b4a82215b2bf8645a4f17f24daf9a7e6"
+    }
+  ]
+}

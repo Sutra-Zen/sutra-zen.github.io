@@ -6,6 +6,14 @@ export function createKitten(THREE) {
   const V = (x, y, z) => new THREE.Vector3(x, y, z);
   const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
   const smooth = (a, b, v) => { const t = clamp((v - a) / (b - a)); return t * t * (3 - 2 * t); };
+  // Eyes are pigment in the same UV paint as the fur, never separate objects.
+  const headY = 1.86, headRY = .595, headRX = .735, headRZ = .505;
+  const eyePaint = { color: '#4b2a12', radius: .082, centers: [[-.265, 1.89], [.265, 1.89]] };
+  function frontUV(x, y) {
+    const phi = Math.acos(clamp((y - headY) / headRY, -.999, .999));
+    const sy = Math.cos(phi), width = headRX * Math.sin(phi) * (1 + .095 * Math.exp(-Math.pow((sy + .22) / .5, 2)));
+    return [.5 + Math.asin(clamp(x / width, -.999, .999)) / (Math.PI * 2), phi / Math.PI];
+  }
   let seed = 73513;
   const random = () => { seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0; return seed / 4294967296; };
   const canvas = (w, h) => {
@@ -71,6 +79,20 @@ export function createKitten(THREE) {
     for (const u of [.018, .11, .21, .295, .715, .81, .905, .985])
       stripe([[u, .17], [u + .015, .31], [u - .01, .48], [u + .008, .66], [u - .007, .79]], .017, .68);
     paintGrain(context, c.width, c.height, 27000);
+    // Invert the sculpted face's UVs for each point of a physical XY circle.
+    // Drawing an ellipse directly in UV space would stretch these dots on the head.
+    // Paint last, so the interiors are solid dark coffee pigment with no gleam/grain.
+    context.fillStyle = eyePaint.color;
+    for (const [cx, cy] of eyePaint.centers) {
+      context.beginPath();
+      for (let n = 0; n <= 80; n++) {
+        const angle = n / 80 * Math.PI * 2;
+        const [u, v] = frontUV(cx + Math.cos(angle) * eyePaint.radius, cy + Math.sin(angle) * eyePaint.radius);
+        if (n === 0) context.moveTo(u * c.width, v * c.height);
+        else context.lineTo(u * c.width, v * c.height);
+      }
+      context.closePath(); context.fill();
+    }
     return texture(c);
   }
   function clothPaint() {
@@ -99,7 +121,7 @@ export function createKitten(THREE) {
     return texture(c);
   }
   const material = (color, extra = {}) => new THREE.MeshStandardMaterial({ color, roughness: .83, ...extra });
-  const fur = material('#ffffff', { map: furPaint(), roughness: .88 });
+  const fur = material('#ffffff', { map: furPaint(), roughness: 1, metalness: 0 });
   const orange = material('#f5b24e');
   const cream = material('#fff0d4');
   const robe = material('#ffffff', { map: clothPaint(), roughness: .94 });
@@ -127,7 +149,6 @@ export function createKitten(THREE) {
     }
     const geometry = new THREE.BufferGeometry(); geometry.setAttribute('position', new THREE.Float32BufferAttribute(positions, 3)); geometry.setAttribute('uv', new THREE.Float32BufferAttribute(uvs, 2)); geometry.setIndex(indices); geometry.computeVertexNormals(); return geometry;
   }
-  const headY = 1.86, headRY = .595, headRX = .735, headRZ = .505;
   function headShape(theta, phi) {
     const sy = Math.cos(phi), ring = Math.sin(phi), cheek = 1 + .095 * Math.exp(-Math.pow((sy + .22) / .5, 2));
     const front = Math.max(0, Math.cos(theta));
@@ -138,7 +159,7 @@ export function createKitten(THREE) {
     return [x, y, z];
   }
   const headGeometry = surface(64, 96, (u, v) => headShape((u - .5) * Math.PI * 2, v * Math.PI));
-  mesh(headGeometry, fur, 'sculpted continuous cheek-and-chin head');
+  const headParts = [mesh(headGeometry, fur, 'sculpted continuous cheek-and-chin head')];
   function frontZ(x, y) {
     const phi = Math.acos(clamp((y - headY) / headRY, -.999, .999));
     const ring = Math.sin(phi), sy = Math.cos(phi), width = headRX * ring * (1 + .095 * Math.exp(-Math.pow((sy + .22) / .5, 2)));
@@ -152,7 +173,7 @@ export function createKitten(THREE) {
   tuftShape.moveTo(-.10, -.07); tuftShape.quadraticCurveTo(-.12, -.01, -.115, .035); tuftShape.quadraticCurveTo(-.07, .014, -.082, .138); tuftShape.quadraticCurveTo(-.04, .10, -.026, .082); tuftShape.quadraticCurveTo(.004, .13, .003, .20); tuftShape.quadraticCurveTo(.035, .16, .025, .105); tuftShape.quadraticCurveTo(.056, .128, .067, .175); tuftShape.quadraticCurveTo(.084, .12, .062, .06); tuftShape.quadraticCurveTo(.095, .075, .112, .098); tuftShape.quadraticCurveTo(.113, -.025, .064, -.075); tuftShape.closePath();
   const tuftGeometry = new THREE.ExtrudeGeometry(tuftShape, { depth: .007, bevelEnabled: true, bevelSegments: 2, bevelSize: .004, bevelThickness: .003, curveSegments: 8 });
   for (const side of [-1, 1]) {
-    const ear = new THREE.Group(); ear.position.set(side * .49, 2.275, -.005); ear.rotation.z = -side * .17; cat.add(ear);
+    const ear = new THREE.Group(); ear.name = side < 0 ? 'kitten-ear-left' : 'kitten-ear-right'; ear.position.set(side * .49, 2.275, -.005); ear.rotation.z = -side * .17; cat.add(ear); headParts.push(ear);
     const outer = mesh(earGeometry, orange, side < 0 ? 'left rounded ear shell' : 'right rounded ear shell', ear); outer.scale.x = side;
     const inner = mesh(earGeometry, pink, 'recessed rose ear', ear); inner.scale.set(side * .70, .74, .28); inner.position.set(-side * .008, .025, .112);
     const tuft = mesh(tuftGeometry, cream, 'soft ivory inner-ear tuft', ear); tuft.scale.x = side; tuft.position.z = .153;
@@ -214,39 +235,31 @@ export function createKitten(THREE) {
   }
   const stripedTail = material('#ffffff', { map: tailPaint(), roughness: .9 });
   sweep([[.245, .385, -.255], [.53, .33, -.37], [.79, .45, -.39], [.90, .78, -.32], [.86, 1.02, -.22], [.95, 1.16, -.15], [1.025, 1.13, -.14]], [.105, .11, .10, .09, .076, .052, .007], stripedTail, 'curved tapering ringed tail', 50, 12);
-  const eyeRim = material('#5c341e', { roughness: .55 });
-  const eyeWhite = material('#fff9ed', { roughness: .3 });
-  const iris = material('#8b4d18', { roughness: .23, metalness: .04 });
-  const pupil = material('#21140c', { roughness: .18 });
-  const gleam = new THREE.MeshBasicMaterial({ color: '#fffdf3' });
-  const eyeGeo = new THREE.SphereGeometry(1, 32, 20), smallEyeGeo = new THREE.SphereGeometry(1, 24, 16), dotGeo = new THREE.SphereGeometry(1, 14, 10);
-  const ocular = (g, mat, x, y, z, sx, sy, sz, name, parent) => { const o = mesh(g, mat, name, parent); o.position.set(x, y, z); o.scale.set(sx, sy, sz); o.castShadow = false; return o; };
-  for (const side of [-1, 1]) {
-    const eyes = new THREE.Group(); const x = side * .285, y = 1.875;
-    eyes.position.set(x, y, frontZ(x, y) + .012); eyes.rotation.y = side * .20; eyes.rotation.z = -side * .035; cat.add(eyes);
-    ocular(eyeGeo, eyeRim, 0, 0, 0, .207, .229, .025, 'soft dark eye outline', eyes);
-    ocular(eyeGeo, eyeWhite, 0, -.003, .009, .199, .22, .028, 'ivory eye globe', eyes);
-    ocular(smallEyeGeo, iris, -side * .014, -.016, .036, .151, .182, .014, 'warm brown iris', eyes);
-    ocular(smallEyeGeo, pupil, -side * .014, -.014, .049, .091, .135, .008, 'deep oval pupil', eyes);
-    ocular(dotGeo, gleam, -.052, .095, .063, .036, .040, .006, 'large soft eye catchlight', eyes);
-    ocular(dotGeo, gleam, .044, -.085, .064, .012, .014, .004, 'small eye catchlight', eyes);
-    const browX = side * .29;
-    const browPoints = [[browX - .10, 2.168], [browX - .025, 2.20], [browX + .060, 2.18], [browX + .10, 2.145]].map(([xx, yy]) => [xx, yy, frontZ(xx, yy) + .013]);
-    if (side < 0) browPoints.reverse();
-    tube(browPoints, .014, ink, 'gentle curved eyebrow', cat, 22, 6);
-  }
   const noseShape = new THREE.Shape(); noseShape.moveTo(-.078, .026); noseShape.bezierCurveTo(-.10, .075, .10, .075, .078, .026); noseShape.quadraticCurveTo(.045, -.018, 0, -.033); noseShape.quadraticCurveTo(-.045, -.018, -.078, .026);
-  const nose = mesh(new THREE.ExtrudeGeometry(noseShape, { depth: .018, bevelEnabled: true, bevelSegments: 3, bevelSize: .012, bevelThickness: .012, steps: 1, curveSegments: 16 }), material('#e99c88', { roughness: .5 }), 'rounded triangular rose nose'); nose.position.set(0, 1.656, frontZ(0, 1.656) + .014);
-  const faceLine = (points, name, radius = .008) => tube(points.map(([x, y]) => [x, y, frontZ(x, y) + .027]), radius, ink, name, cat, 20, 5);
+  const nose = mesh(new THREE.ExtrudeGeometry(noseShape, { depth: .018, bevelEnabled: true, bevelSegments: 3, bevelSize: .012, bevelThickness: .012, steps: 1, curveSegments: 16 }), material('#e99c88', { roughness: .5 }), 'rounded triangular rose nose'); nose.position.set(0, 1.656, frontZ(0, 1.656) + .014); headParts.push(nose);
+  const faceLine = (points, name, radius = .008) => { const line = tube(points.map(([x, y]) => [x, y, frontZ(x, y) + .027]), radius, ink, name, cat, 20, 5); headParts.push(line); return line; };
   faceLine([[0, 1.627], [.003, 1.585], [0, 1.553]], 'short nose-to-mouth curve');
   faceLine([[0, 1.553], [-.038, 1.51], [-.102, 1.515], [-.139, 1.551]], 'left smiling mouth');
   faceLine([[0, 1.553], [.038, 1.51], [.102, 1.515], [.139, 1.551]], 'right smiling mouth');
   const whiskerMat = material('#fff2d2', { roughness: .72 });
   for (const side of [-1, 1]) for (let n = 0; n < 3; n++) {
     const y = 1.60 + (1 - n) * .055;
-    tube([[side * .44, y, frontZ(side * .44, y) + .016], [side * .62, y + (1 - n) * .025, .43], [side * .82, y + (1 - n) * .045, .37], [side * .92, y + (1 - n) * .036, .31]], .0042, whiskerMat, 'fine curved ivory whisker', cat, 24, 4);
+    headParts.push(tube([[side * .44, y, frontZ(side * .44, y) + .016], [side * .62, y + (1 - n) * .025, .43], [side * .82, y + (1 - n) * .045, .37], [side * .92, y + (1 - n) * .036, .31]], .0042, whiskerMat, 'fine curved ivory whisker', cat, 24, 4));
   }
-  cat.userData = { kind: 'sculpted-kitten', facing: '+z', nominalHeight: 2.76, reference: 'play/story/assets/kitten-traveler-portrait-concept.png' };
+  // One neck pivot moves paint, ears, nose, smile and whiskers together. Reparent
+  // with a compensating translation so a neutral pose preserves the original model.
+  const headRig = new THREE.Group(); headRig.name = 'kitten-head-pose'; headRig.position.y = 1.32;
+  cat.add(headRig);
+  for (const part of headParts) { headRig.add(part); part.position.y -= headRig.position.y; }
+  cat.userData = {
+    kind: 'sculpted-kitten', facing: '+z', nominalHeight: 2.76,
+    reference: 'play/story/assets/kitten-traveler-portrait-concept.png',
+    eyes: { style: 'painted-dot', color: eyePaint.color, radius: eyePaint.radius,
+      centers: eyePaint.centers.map(([x, y]) => [x, y, frontZ(x, y)]),
+      material: 'same-head-fur', textureSize: [1024, 512], physicalFrontalShape: 'circle',
+      roughness: fur.roughness, metalness: fur.metalness },
+    headRig: { name: headRig.name, pivot: [0, headRig.position.y, 0], ears: ['kitten-ear-left', 'kitten-ear-right'] },
+  };
   let triangles = 0;
   for (const item of meshes) triangles += item.geometry.index ? item.geometry.index.count / 3 : item.geometry.attributes.position.count / 3;
   cat.userData.triangles = triangles;

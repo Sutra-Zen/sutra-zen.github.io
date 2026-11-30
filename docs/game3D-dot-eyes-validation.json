@@ -1,0 +1,218 @@
+{
+  "scope": "/game3D/ kitten dot eyes and head/ear attention poses only; existing 2D runtime/readers/artwork/media/progress unchanged",
+  "baseline": "3a87866c1c7a9405fab32a8024aca65c088289a5",
+  "version": "dot-eyes-1",
+  "model": {
+    "result": "pass",
+    "preservedNeutralMeshGeometriesAndWorldTransforms": 37,
+    "eyeMeshes": [],
+    "meshes": 37,
+    "triangles": 28432,
+    "headRig": [
+      0,
+      1.32,
+      0
+    ],
+    "eyes": {
+      "style": "painted-dot",
+      "color": "#4b2a12",
+      "radius": 0.082,
+      "centers": [
+        [
+          -0.265,
+          1.89,
+          0.4916557791514623
+        ],
+        [
+          0.265,
+          1.89,
+          0.4916557791514623
+        ]
+      ],
+      "material": "same-head-fur",
+      "textureSize": [
+        1024,
+        512
+      ],
+      "physicalFrontalShape": "circle",
+      "roughness": 1,
+      "metalness": 0
+    },
+    "ears": [
+      {
+        "name": "kitten-ear-left",
+        "exists": true
+      },
+      {
+        "name": "kitten-ear-right",
+        "exists": true
+      }
+    ]
+  },
+  "paint": {
+    "headMaterial": "same original fur CanvasTexture on head mesh",
+    "textureSize": [
+      1024,
+      512
+    ],
+    "solidInteriorRGBA": [
+      75,
+      42,
+      18,
+      255
+    ],
+    "interiorSamplesChecked": 24,
+    "noSeparateOcularMeshes": true,
+    "noBakedEyeHighlights": true
+  },
+  "preservation": {
+    "result": "pass",
+    "baseline": "3a87866c1c7a9405fab32a8024aca65c088289a5",
+    "unchangedBaselineFiles": 2375,
+    "allowedExistingEdits": [
+      "docs/HANDOFF.md",
+      "docs/PROJECT.md",
+      "game3D/README.md",
+      "game3D/boot.js",
+      "game3D/index.html",
+      "game3D/kitten.js",
+      "game3D/preview.js"
+    ],
+    "gameEntrySHA256": "3ac8b3683e249857430ba86f0c012a9e7deecb1fc46fc53426f18f7401abdb22",
+    "vendor": "Three.js0.180.0 official MIT files match recorded SHA",
+    "originalGameEntryBuilder": "pass",
+    "newJavaScriptSyntax": "pass"
+  },
+  "chromium": {
+    "result": "pass",
+    "engine": "Linux Chromium, ANGLE SwiftShader software WebGL",
+    "javascriptErrors": [],
+    "httpErrors": [],
+    "phoneExploration": [
+      {
+        "CSSViewport": [
+          390,
+          844
+        ],
+        "canvasCSSHeight": 697,
+        "DPR": 2,
+        "renderDPR": 1.5,
+        "unchangedCameraDistance": 29.217996,
+        "eyeProjectedWidthHeightCSSpx": [
+          [
+            4.485,
+            5.865
+          ],
+          [
+            5.86,
+            5.462
+          ]
+        ],
+        "visibleEyeCenters": [
+          true,
+          true
+        ]
+      },
+      {
+        "CSSViewport": [
+          390,
+          724
+        ],
+        "canvasCSSHeight": 577,
+        "DPR": 2,
+        "renderDPR": 1.5,
+        "unchangedCameraDistance": 29.217996,
+        "eyeProjectedWidthHeightCSSpx": [
+          [
+            3.713,
+            4.855
+          ],
+          [
+            4.851,
+            4.522
+          ]
+        ],
+        "visibleEyeCenters": [
+          true,
+          true
+        ]
+      },
+      {
+        "CSSViewport": [
+          375,
+          667
+        ],
+        "canvasCSSHeight": 520,
+        "DPR": 2,
+        "renderDPR": 1.5,
+        "unchangedCameraDistance": 29.217996,
+        "eyeProjectedWidthHeightCSSpx": [
+          [
+            3.346,
+            4.375
+          ],
+          [
+            4.372,
+            4.075
+          ]
+        ],
+        "visibleEyeCenters": [
+          true,
+          true
+        ]
+      }
+    ],
+    "sideRotation": [
+      {
+        "angleDegrees": -3.94,
+        "visibleEyeCenters": [
+          true,
+          true
+        ]
+      },
+      {
+        "angleDegrees": 53.88,
+        "visibleEyeCenters": [
+          true,
+          true
+        ]
+      },
+      {
+        "angleDegrees": 83.2,
+        "visibleEyeCenters": [
+          false,
+          true
+        ]
+      }
+    ],
+    "orbitPreservesHeadAndEarPose": true,
+    "visualReview": "Actual screenshots at all three exploration sizes show two separated coffee dots; at83deg the far eye is naturally hidden and the near eye is flush with the face. Short-height far eye width is3.35–3.71 CSSpx; not claimed as a4px minimum."
+  },
+  "webkitGTK": {
+    "result": "pass",
+    "base": "http://127.0.0.1:3041",
+    "acceptInsecureCerts": false,
+    "actualWebGLRender": true,
+    "presetAndLakeAttentionChanges": true,
+    "orbitPreservesHeadAndEarPose": true,
+    "progressUnchanged": true,
+    "version": "dot-eyes-1"
+  },
+  "screenshots": {
+    "directory": "game3D/review/dot-eyes/",
+    "captureRecord": "game3D/review/dot-eyes/capture.json",
+    "files": [
+      "front-close.png",
+      "side-close.png",
+      "iphone-exploration.png",
+      "iphone-safari-height.png"
+    ],
+    "description": "Actual browser screenshots at native exploration/close presets; old review/ captures remain unchanged."
+  },
+  "limits": [
+    "Desktop Chromium uses ANGLE SwiftShader software WebGL; phone viewport/touch simulation is not a physical iPhone.",
+    "WebKitGTK is not physical iPhone/iPad Safari. Device GPU performance and real Safari remain untested.",
+    "This update does not expand the first-preview terrain, landmarks or 2D game handoff."
+  ],
+  "release": "Exact merge SHA, managed main/root Pages success and normal-TLS live verification are recorded in the release PR."
+}

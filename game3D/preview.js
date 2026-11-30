@@ -2,7 +2,7 @@ import * as THREE from 'three';
 import {OrbitControls} from './vendor/OrbitControls.js';
 import {createWorld} from './world.js?v=preview-1';
 import {createRuin} from './ruin.js?v=preview-1';
-import {createKitten} from './kitten.js?v=preview-1';
+import {createKitten} from './kitten.js?v=dot-eyes-1';
 import {LANDMARKS,WORLD} from '../play/worldmap-v4/data.js?v=music-settings-1';
 import {initializeGameShell} from '../play/game-shell.js?v=music-settings-1';
 import {journeyFor,MAINLINE_URL} from './journey.js?v=preview-1';
@@ -44,6 +44,33 @@ export async function startPreview({unavailable}){
   const ruin=createRuin(THREE);ruin.position.copy(ruinAnchor);scene.add(ruin);
   const kitten=createKitten(THREE);kitten.position.copy(ruinAnchor).add(new THREE.Vector3(2.4,0,1.2));
   kitten.rotation.y=-.11;scene.add(kitten);
+  const headRig=kitten.getObjectByName('kitten-head-pose');
+  const headSurface=kitten.getObjectByName('sculpted continuous cheek-and-chin head');
+  const ears=['kitten-ear-left','kitten-ear-right'].map(name=>kitten.getObjectByName(name));
+  // Fixed attention poses turn the actual head/ears. Orbiting never makes the
+  // painted eyes track the camera or slide independently across the face.
+  const attention={
+    overview:{pitch:0,yaw:.04,tilt:-.04,ear:-.02},
+    explore:{pitch:.015,yaw:.12,tilt:-.08,ear:-.04},
+    close:{pitch:-.025,yaw:.05,tilt:-.11,ear:.025},
+    aggregates_lake:{pitch:.045,yaw:-.25,tilt:.035,ear:-.065},
+    recollection_lighthouse:{pitch:-.035,yaw:-.32,tilt:-.045,ear:-.08},
+  };
+  let headGoal=attention.overview,headMoving=false,headTime=performance.now();
+  function aimHead(name,instant=false){
+    const next=attention[name];if(!next)return;headGoal=next;
+    if(instant||reduced){headRig.rotation.set(next.pitch,next.yaw,next.tilt);ears.forEach((ear,i)=>ear.rotation.y=next.ear+(i?-.018:.018));headMoving=false;}
+    else headMoving=true;
+  }
+  function animateHead(now){
+    if(!headMoving)return;const alpha=1-Math.exp(-Math.max(0,now-headTime)/150);
+    const step=(at,to)=>Math.abs(to-at)<.0002?to:THREE.MathUtils.lerp(at,to,alpha);
+    headRig.rotation.x=step(headRig.rotation.x,headGoal.pitch);headRig.rotation.y=step(headRig.rotation.y,headGoal.yaw);headRig.rotation.z=step(headRig.rotation.z,headGoal.tilt);
+    ears.forEach((ear,i)=>ear.rotation.y=step(ear.rotation.y,headGoal.ear+(i?-.018:.018)));
+    const delta=Math.abs(headRig.rotation.x-headGoal.pitch)+Math.abs(headRig.rotation.y-headGoal.yaw)+Math.abs(headRig.rotation.z-headGoal.tilt)+ears.reduce((sum,ear,i)=>sum+Math.abs(ear.rotation.y-(headGoal.ear+(i?-.018:.018))),0);
+    if(delta<.0005){headMoving=false;renderer.shadowMap.needsUpdate=true;}
+  }
+  aimHead('overview',true);
   for(const object of [ruin,kitten])object.traverse(node=>{if(node.isMesh){node.castShadow=true;node.receiveShadow=true;}});
   // Invisible broad hit volumes make touch selection forgiving without replacing models.
   const hitGeometry=new THREE.SphereGeometry(1,12,8),hitMaterial=new THREE.MeshBasicMaterial({transparent:true,opacity:0,depthWrite:false,colorWrite:false});
@@ -82,7 +109,7 @@ export async function startPreview({unavailable}){
     Object.assign(sun.shadow.camera,{left:-extent,right:extent,top:extent,bottom:-extent});sun.shadow.camera.updateProjectionMatrix();
     sun.shadow.needsUpdate=true;renderer.shadowMap.needsUpdate=true;
   }
-  function setViewName(name){view=name;document.body.dataset.cameraView=name;for(const button of document.querySelectorAll('[data-view]'))button.setAttribute('aria-pressed',String(button.dataset.view===name));}
+  function setViewName(name){view=name;if(name!=='custom')aimHead(name==='landmark'?selected:name);document.body.dataset.cameraView=name;for(const button of document.querySelectorAll('[data-view]'))button.setAttribute('aria-pressed',String(button.dataset.view===name));}
   function cancelTween(){if(!tween)return;tween=null;controls.enabled=true;controls.enableDamping=true;}
   function moveTo(position,target,name,{instant=false}={}){
     cancelTween();setViewName(name);controls.enableDamping=false;controls.update();
@@ -165,6 +192,7 @@ export async function startPreview({unavailable}){
     controls.target.x=THREE.MathUtils.clamp(controls.target.x,-88,88);controls.target.z=THREE.MathUtils.clamp(controls.target.z,-48,48);controls.target.y=THREE.MathUtils.clamp(controls.target.y,0,12);
     // Keep low-angle exploration above the land even when the target is sea-level.
     if(camera.position.y<1.7){camera.position.y=1.7;camera.lookAt(controls.target);}
+    animateHead(now);headTime=now;
     world.tick?.(clock.getElapsedTime());placeLabels();renderer.render(scene,camera);
   }
   updateCard();resize();showOverview(true);render(performance.now());
@@ -174,6 +202,7 @@ export async function startPreview({unavailable}){
     getState:()=>({selected,view,animating:Boolean(tween),camera:camera.position.toArray(),target:controls.target.toArray(),distance:camera.position.distanceTo(controls.target),
       sourceWorld:WORLD,anchors:Object.fromEntries(Object.keys(DESCRIPTIONS).map(id=>[id,{original:{x:source.get(id).x,y:source.get(id).y},position:anchor(id).toArray()}])),
       wheelThickness:.59,kitten:kitten.userData,render:{calls:renderer.info.render.calls,triangles:renderer.info.render.triangles,geometries:renderer.info.memory.geometries,pixelRatio:renderer.getPixelRatio()},
-      version:'preview-1',threeRevision:THREE.REVISION,mainlineURL:MAINLINE_URL}),
+      headPose:{pitch:headRig.rotation.x,yaw:headRig.rotation.y,tilt:headRig.rotation.z,ears:ears.map(ear=>ear.rotation.y),moving:headMoving,matrixWorld:headSurface.matrixWorld.toArray()},
+      version:'dot-eyes-1',threeRevision:THREE.REVISION,mainlineURL:MAINLINE_URL}),
   });
 }

@@ -7,5 +7,5 @@ function unavailable(){
   panel.querySelector('[data-retry]').hidden=false;
   document.body.dataset.previewState='unavailable';
 }
-try { const {startPreview}=await import('./preview.js?v=preview-1');await startPreview({unavailable}); }
+try { const {startPreview}=await import('./preview.js?v=dot-eyes-1');await startPreview({unavailable}); }
 catch(error){ console.warn('SutraZen 3D preview could not start.',error);unavailable(); }
