@@ -1,0 +1,10 @@
+{
+  "result": "pass",
+  "scope": "Only final native-select color-scheme:light declaration after complete Chromium flow/layout run; no JavaScript, DOM, geometry, font or spacing change. Updated WebKit screenshots and3-size layout/control tests bind current source.",
+  "onlySourceDifferenceFromCompleteChromiumRun": [
+    "game3D/art-study/world-study.css"
+  ],
+  "beforeSHA256": "93a9aab39adc48069b6d4c6f746ea06e56dce5a18a5e5f58f65f833b95cac113",
+  "afterSHA256": "32a61c375096f0b738c01bcc3666e768edc2a484040139bf26307ca8491d6446",
+  "exactSingleDeclarationAddition": true
+}

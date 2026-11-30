@@ -1,9 +1,9 @@
 {
   "result": "pass",
   "baseline": "37009dc2678d051af3649f7639dd0a238c633fd7",
-  "head": "37009dc2678d051af3649f7639dd0a238c633fd7",
+  "head": "f6421ff651967452ccd00c474caf6deb39badeb9",
   "branch": "fix/restore-3d-ui",
-  "timestampUTC": "2026-11-30T14:01:51Z",
+  "timestampUTC": "2026-11-30T14:05:52Z",
   "allowedSemanticUIFiles": [
     "game3D/art-study/boot.js",
     "game3D/art-study/index.html",
@@ -24,7 +24,7 @@
     },
     {
       "path": "game3D/art-study/world-study.css",
-      "sha256": "93a9aab39adc48069b6d4c6f746ea06e56dce5a18a5e5f58f65f833b95cac113"
+      "sha256": "32a61c375096f0b738c01bcc3666e768edc2a484040139bf26307ca8491d6446"
     },
     {
       "path": "game3D/boot.js",
@@ -50,12 +50,15 @@
     "game3D/art-study/README.md"
   ],
   "newFiles": [
+    "docs/restore-3d-ui-validation.json",
     "game3D/review/restored-ui/1024x768.png",
     "game3D/review/restored-ui/1180x820.png",
     "game3D/review/restored-ui/390x844.png",
     "game3D/review/restored-ui/768x1024.png",
     "game3D/review/restored-ui/844x390.png",
     "game3D/review/restored-ui/close.png",
+    "game3D/review/restored-ui/final-color-delta.json",
+    "game3D/review/restored-ui/source-guard.json",
     "game3D/review/restored-ui/validation.json",
     "game3D/review/restored-ui/webkit-390x844.png",
     "game3D/review/restored-ui/webkit-844x450.png",
