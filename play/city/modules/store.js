@@ -1,7 +1,7 @@
-import {routeOrder} from '../../route/data.js?v=city-detail-1';
-import {isFinalGameBookRevealed} from '../../route/eligibility.js?v=city-detail-1';
-import {MODULES,MODULE_IDS,MODULE_BY_ID,THOUGHT_IDS,BASE_PLINTH} from './catalog.js?v=city-detail-1';
-import {MODULE_UI} from './text.js?v=city-detail-1';
+import {routeOrder} from '../../route/data.js?v=vivid-world-1';
+import {isFinalGameBookRevealed} from '../../route/eligibility.js?v=vivid-world-1';
+import {MODULES,MODULE_IDS,MODULE_BY_ID,THOUGHT_IDS,BASE_PLINTH} from './catalog.js?v=vivid-world-1';
+import {MODULE_UI} from './text.js?v=vivid-world-1';
 
 // City scenery is derived from a read-only completed-book snapshot. This store
 // preserves legacy arrangement IDs and presentation flags for v1 backups only;

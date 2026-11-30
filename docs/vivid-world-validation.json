@@ -1,0 +1,280 @@
+{
+  "baseline": "ff8271496a4491f406e43e1ec4709ccf4391fd1a",
+  "branch": "feat/vivid-world-pwa",
+  "version3D": "bright-world-1",
+  "versionSharedGame": "vivid-world-1",
+  "dateTaipei": "2026-11-30",
+  "status": "pass: source protection, geometry/environment, Chromium UI/flow/captures and local WebKitGTK",
+  "scope": {
+    "routes": [
+      "/game3D/",
+      "/game3D/art-study/"
+    ],
+    "singleActor": "Standing round-ear, painted-dot-eye robed kitten only. Walking/shadow helpers preserved on disk but no runtime import, creation or tick.",
+    "visuals": "Vivid green/blue/red, golden dirt road, five supported flower hills at original fruition valley.",
+    "terrain": "Four 4.8-unit sea channels; peninsula, road, curbs and shallow coast split into five banks. Supported bridges overlap both sides; no long path_road timber tongue.",
+    "UI": "Fixed 3D controls/title/selection/action moved to measured bottom dock; only zoom top-right. 2D zoom moved to right-edge48px rail. Same-window 3D title entry inside existing root-scoped PWA.",
+    "unchanged": "Original 32 IDs/coordinates and eligibility, story/reader flow, saves, media, PWA manifest/icons and original world/kitten/ruin source factories. Shared dependencies only exact cache substitutions outside seven reviewed 2D UI files."
+  },
+  "sourceProtection": {
+    "result": "pass",
+    "frozenCounts": {
+      "other": 726,
+      "images-audio-media": 1480,
+      "books-guides-scripture": 75,
+      "PWA-manifest-icons": 5,
+      "old-city-assets": 24,
+      "story-progress-schema": 25,
+      "shared-reader-layout": 2
+    },
+    "exactCacheOnlyFiles": 62,
+    "semantic2DFiles": [
+      "game/index.html",
+      "play/game-ui-text.js",
+      "play/title-screen.css",
+      "play/title-screen.js",
+      "play/worldmap-v4/index.html",
+      "play/worldmap-v4/worldmap.css",
+      "play/worldmap-v4/worldmap.js"
+    ],
+    "semantic3DFiles": [
+      "game3D/art-study/boot.js",
+      "game3D/art-study/environment.js",
+      "game3D/art-study/index.html",
+      "game3D/art-study/landmarks.js",
+      "game3D/art-study/materials.js",
+      "game3D/art-study/presentation.js",
+      "game3D/art-study/world-environment.js",
+      "game3D/art-study/world-study.css",
+      "game3D/boot.js",
+      "game3D/index.html",
+      "game3D/preview.css",
+      "game3D/preview.js"
+    ],
+    "checks": [
+      {
+        "command": [
+          "git",
+          "diff",
+          "--check"
+        ],
+        "returncode": 0,
+        "output": ""
+      },
+      {
+        "command": [
+          "python3",
+          "-B",
+          "scripts/build-game-entry.py",
+          "--check"
+        ],
+        "returncode": 0,
+        "output": "/game/ immersive shell shares runtime/data; absolute URLs, title readiness and hidden art-review controls: OK\n"
+      },
+      {
+        "command": [
+          "node",
+          "--check",
+          "play/game-ui-text.js"
+        ],
+        "returncode": 0,
+        "output": ""
+      },
+      {
+        "command": [
+          "node",
+          "--check",
+          "play/title-screen.js"
+        ],
+        "returncode": 0,
+        "output": ""
+      },
+      {
+        "command": [
+          "node",
+          "--check",
+          "play/worldmap-v4/worldmap.js"
+        ],
+        "returncode": 0,
+        "output": ""
+      },
+      {
+        "command": [
+          "node",
+          "--check",
+          "game3D/art-study/boot.js"
+        ],
+        "returncode": 0,
+        "output": ""
+      },
+      {
+        "command": [
+          "node",
+          "--check",
+          "game3D/art-study/environment.js"
+        ],
+        "returncode": 0,
+        "output": ""
+      },
+      {
+        "command": [
+          "node",
+          "--check",
+          "game3D/art-study/landmarks.js"
+        ],
+        "returncode": 0,
+        "output": ""
+      },
+      {
+        "command": [
+          "node",
+          "--check",
+          "game3D/art-study/materials.js"
+        ],
+        "returncode": 0,
+        "output": ""
+      },
+      {
+        "command": [
+          "node",
+          "--check",
+          "game3D/art-study/presentation.js"
+        ],
+        "returncode": 0,
+        "output": ""
+      },
+      {
+        "command": [
+          "node",
+          "--check",
+          "game3D/art-study/world-environment.js"
+        ],
+        "returncode": 0,
+        "output": ""
+      },
+      {
+        "command": [
+          "node",
+          "--check",
+          "game3D/boot.js"
+        ],
+        "returncode": 0,
+        "output": ""
+      },
+      {
+        "command": [
+          "node",
+          "--check",
+          "game3D/preview.js"
+        ],
+        "returncode": 0,
+        "output": ""
+      },
+      {
+        "command": [
+          "node",
+          "--check",
+          "game3D/art-study/terrain-channels.js"
+        ],
+        "returncode": 0,
+        "output": ""
+      }
+    ],
+    "evidence": "../game3D/review/bright-world/source-guard.json"
+  },
+  "Chromium": {
+    "result": "pass",
+    "engine": "Chromium 156 / ANGLE SwiftShader, real WebGL render; phone viewport emulation, not physical Safari",
+    "2DUI": {
+      "result": "pass",
+      "cases": 7,
+      "flows": [
+        "title-explicit-3D-same-window-and-shared-PWA",
+        "2D-right-zoom",
+        "2D-right-zoom",
+        "2D-right-zoom",
+        "2D-right-zoom",
+        "2D-right-zoom",
+        "native-CDP-two-finger-map-pinch"
+      ],
+      "evidence": "../game3D/review/bright-world/ui-qa.json"
+    },
+    "3DFlow": {
+      "result": "pass",
+      "cases": [
+        "selection-presets-zoom-drag-map-reset",
+        "explicit-ruin-CTA-original-mainline-refresh",
+        "completed-first-book-qualified-original-review",
+        "bottom-city-shelf-original-functions"
+      ],
+      "all32NativeSelections": true,
+      "selectionEvidence": "Previous run performed native select_option for every sourceID, asserted selected state, access/href eligibility, no label overlaps, no navigation and unchanged raw collection/story/pending/2Dcamera. It reached the subsequent dock assertion (old script line76), which failed only because that test counted landmark labels as fixed controls. Only summary whitespace/gap/arrow CSS changed afterward. This continuation does not repeat the32 native selections.",
+      "singleStandingCatNoWalkingOrShadowRequests": true,
+      "fivePhoneTabletLayouts": 5,
+      "sourceSHA256Stable": true,
+      "evidence": "../game3D/review/bright-world/flow-qa.json"
+    },
+    "actualScreenshots": {
+      "sourceSHA256Count": 115,
+      "sourceUnchangedDuringCapture": true,
+      "evidence": "../game3D/review/bright-world/capture.json",
+      "files": [
+        "overview.png",
+        "cat-wheel-side.png",
+        "flower-hills.png",
+        "waterway-bridge.png",
+        "iphone-explore.png",
+        "iphone-camera-menu.png",
+        "phone-3d-entry.png",
+        "2d-right-zoom.png"
+      ]
+    },
+    "javascriptErrors": [],
+    "httpErrors": []
+  },
+  "geometry": {
+    "result": "pass",
+    "method": "CPU Three.js mesh/raycast checks of production geometry, separately from browser rendering",
+    "fourSeaPassagesWithSupportedApproaches": true,
+    "mainlandNineIslandsSixLakeHolesAnd32AnchorsRetained": true,
+    "oldTimberTongueRemoved": true,
+    "evidence": "../game3D/review/bright-world/geometry.json"
+  },
+  "environment": {
+    "result": "pass",
+    "finiteAndLODStable": true,
+    "flowerRootsDesktop": 2094,
+    "flowerRootsPhone": 1152,
+    "unsupportedOrWaterOrHeroClearingRoots": 0,
+    "evidence": [
+      "../game3D/review/bright-world/environment.json",
+      "../game3D/review/bright-world/flower-support.json"
+    ]
+  },
+  "WebKitGTK": {
+    "result": "pass",
+    "engine": "WebKitGTK; not physical iPhone/iPad Safari",
+    "base": "http://127.0.0.1:3041",
+    "acceptInsecureCerts": false,
+    "bothRoutesComplete32Scenes": true,
+    "rawCollectionStoryPendingUnchanged": true,
+    "checks": [
+      "overview/close presets through bottom details menu",
+      "native select path to five-aggregates lake and mindfulness pavilion",
+      "single standing kitten and protected face-dot pixels",
+      "44px controls, stage/dock alignment on desktop and narrow window"
+    ],
+    "evidence": "../game3D/review/bright-world/webkit-qa.json",
+    "screenshots": [
+      "../game3D/review/bright-world/webkit-cat-wheel-side.png",
+      "../game3D/review/bright-world/webkit-phone-controls.png"
+    ],
+    "physicalSafari": false
+  },
+  "limitations": [
+    "Physical iPhone/iPad Safari and installed-PWA home-screen launch remain untested.",
+    "Linux software WebGL timings do not establish mobile-device FPS or thermal/battery performance.",
+    "City/shelf/readers retain their existing 2D return route; no persistent 3D preference or full 3D gameplay rewrite."
+  ],
+  "release": "Exact merge SHA, managed legacy main/root Pages success and normal-TLS live-byte/interaction verification are recorded in the publication PR."
+}

@@ -1,0 +1,368 @@
+{
+  "result": "pass",
+  "method": "Node geometry/LOD checks with a no-op Canvas context; no GPU/device performance claim",
+  "reports": [
+    {
+      "phone": false,
+      "constructionMilliseconds": 731,
+      "geometryUnchanged": true,
+      "finite": true,
+      "metadata": {
+        "kind": "full-world-illustrated-environment",
+        "version": "vivid-world-1",
+        "groundPlaneY": 1.024,
+        "geographyMask": "current terrain shape paths after channel cuts; original mainland and six lake holes",
+        "treeAnchorsReused": 100,
+        "originalTreeCount": 140,
+        "treeReplacements": 154,
+        "relocatedTrees": 40,
+        "removedTrees": 0,
+        "addedRoadTrees": 14,
+        "treeVariants": 3,
+        "solidCanopies": 154,
+        "heroGrassClumps": 270,
+        "worldGrassClumps": 2347,
+        "flowers": 2094,
+        "floweringValley": {
+          "landmarkId": "fruition_valley",
+          "anchor": {
+            "x": 71.2,
+            "z": 13.5
+          },
+          "flowers": 1560,
+          "raisedBanks": 5,
+          "sourcePixels": {
+            "minX": 1424,
+            "maxX": 1570,
+            "minY": 490,
+            "maxY": 673
+          },
+          "rootSupport": "rendered terrain and bank triangles"
+        },
+        "pebbles": 117,
+        "pavers": 5,
+        "lowMeadowBanks": 14,
+        "biomes": {
+          "mainland": {
+            "kind": "mainland",
+            "grass": 600,
+            "flowers": 140
+          },
+          "harbor": {
+            "kind": "harbor",
+            "grass": 45,
+            "flowers": 14
+          },
+          "north-island-0": {
+            "kind": "island",
+            "grass": 28,
+            "flowers": 24
+          },
+          "north-island-1": {
+            "kind": "island",
+            "grass": 28,
+            "flowers": 24
+          },
+          "north-island-2": {
+            "kind": "island",
+            "grass": 28,
+            "flowers": 24
+          },
+          "north-island-3": {
+            "kind": "island",
+            "grass": 28,
+            "flowers": 24
+          },
+          "north-island-4": {
+            "kind": "island",
+            "grass": 28,
+            "flowers": 24
+          },
+          "north-island-5": {
+            "kind": "island",
+            "grass": 28,
+            "flowers": 24
+          },
+          "north-island-6": {
+            "kind": "island",
+            "grass": 28,
+            "flowers": 24
+          },
+          "north-island-7": {
+            "kind": "island",
+            "grass": 28,
+            "flowers": 24
+          },
+          "north-island-8": {
+            "kind": "island",
+            "grass": 28,
+            "flowers": 24
+          },
+          "peninsula-bank-1": {
+            "kind": "peninsula",
+            "grass": 290,
+            "flowers": 25
+          },
+          "peninsula-bank-2": {
+            "kind": "peninsula",
+            "grass": 290,
+            "flowers": 25
+          },
+          "peninsula-bank-3": {
+            "kind": "peninsula",
+            "grass": 290,
+            "flowers": 25
+          },
+          "peninsula-bank-4": {
+            "kind": "peninsula",
+            "grass": 290,
+            "flowers": 25
+          },
+          "peninsula-bank-5": {
+            "kind": "peninsula",
+            "grass": 290,
+            "flowers": 0
+          }
+        },
+        "triangles": 320546,
+        "drawObjects": 33,
+        "treeLOD": {
+          "near": 9,
+          "far": 145,
+          "updates": 3,
+          "phone": false,
+          "worldFixedLeaves": true
+        },
+        "flowerLOD": {
+          "near": 53,
+          "far": 2041,
+          "updates": 3,
+          "phone": false,
+          "worldFixedPetals": true
+        },
+        "geography": {
+          "landRegions": 16,
+          "northIslands": 9,
+          "lakeHoles": 6,
+          "terrainSurfaces": 27,
+          "shoreSamples": 1239,
+          "source": "read-only existing world shape paths and baked heights"
+        },
+        "shore": {
+          "seaSegments": 1026,
+          "freshSegments": 213,
+          "triangles": 4940,
+          "drawObjects": 3,
+          "geographyChanged": false
+        }
+      },
+      "states": [
+        {
+          "name": "overview",
+          "triangles": 310424,
+          "near": 0,
+          "far": 154
+        },
+        {
+          "name": "ruin",
+          "triangles": 461750,
+          "near": 21,
+          "far": 133
+        },
+        {
+          "name": "north",
+          "triangles": 341588,
+          "near": 36,
+          "far": 118
+        },
+        {
+          "name": "south",
+          "triangles": 320546,
+          "near": 9,
+          "far": 145
+        }
+      ]
+    },
+    {
+      "phone": true,
+      "constructionMilliseconds": 509,
+      "geometryUnchanged": true,
+      "finite": true,
+      "metadata": {
+        "kind": "full-world-illustrated-environment",
+        "version": "vivid-world-1",
+        "groundPlaneY": 1.024,
+        "geographyMask": "current terrain shape paths after channel cuts; original mainland and six lake holes",
+        "treeAnchorsReused": 100,
+        "originalTreeCount": 140,
+        "treeReplacements": 154,
+        "relocatedTrees": 40,
+        "removedTrees": 0,
+        "addedRoadTrees": 14,
+        "treeVariants": 3,
+        "solidCanopies": 154,
+        "heroGrassClumps": 180,
+        "worldGrassClumps": 1198,
+        "flowers": 1152,
+        "floweringValley": {
+          "landmarkId": "fruition_valley",
+          "anchor": {
+            "x": 71.2,
+            "z": 13.5
+          },
+          "flowers": 880,
+          "raisedBanks": 5,
+          "sourcePixels": {
+            "minX": 1424,
+            "maxX": 1570,
+            "minY": 490,
+            "maxY": 673
+          },
+          "rootSupport": "rendered terrain and bank triangles"
+        },
+        "pebbles": 71,
+        "pavers": 5,
+        "lowMeadowBanks": 11,
+        "biomes": {
+          "mainland": {
+            "kind": "mainland",
+            "grass": 300,
+            "flowers": 70
+          },
+          "harbor": {
+            "kind": "harbor",
+            "grass": 22,
+            "flowers": 8
+          },
+          "north-island-0": {
+            "kind": "island",
+            "grass": 14,
+            "flowers": 12
+          },
+          "north-island-1": {
+            "kind": "island",
+            "grass": 14,
+            "flowers": 12
+          },
+          "north-island-2": {
+            "kind": "island",
+            "grass": 14,
+            "flowers": 12
+          },
+          "north-island-3": {
+            "kind": "island",
+            "grass": 14,
+            "flowers": 12
+          },
+          "north-island-4": {
+            "kind": "island",
+            "grass": 14,
+            "flowers": 12
+          },
+          "north-island-5": {
+            "kind": "island",
+            "grass": 14,
+            "flowers": 12
+          },
+          "north-island-6": {
+            "kind": "island",
+            "grass": 14,
+            "flowers": 12
+          },
+          "north-island-7": {
+            "kind": "island",
+            "grass": 14,
+            "flowers": 12
+          },
+          "north-island-8": {
+            "kind": "island",
+            "grass": 14,
+            "flowers": 12
+          },
+          "peninsula-bank-1": {
+            "kind": "peninsula",
+            "grass": 150,
+            "flowers": 12
+          },
+          "peninsula-bank-2": {
+            "kind": "peninsula",
+            "grass": 150,
+            "flowers": 12
+          },
+          "peninsula-bank-3": {
+            "kind": "peninsula",
+            "grass": 150,
+            "flowers": 12
+          },
+          "peninsula-bank-4": {
+            "kind": "peninsula",
+            "grass": 150,
+            "flowers": 12
+          },
+          "peninsula-bank-5": {
+            "kind": "peninsula",
+            "grass": 150,
+            "flowers": 0
+          }
+        },
+        "triangles": 213436,
+        "drawObjects": 33,
+        "treeLOD": {
+          "near": 5,
+          "far": 149,
+          "updates": 3,
+          "phone": true,
+          "worldFixedLeaves": true
+        },
+        "flowerLOD": {
+          "near": 15,
+          "far": 1137,
+          "updates": 3,
+          "phone": true,
+          "worldFixedPetals": true
+        },
+        "geography": {
+          "landRegions": 16,
+          "northIslands": 9,
+          "lakeHoles": 6,
+          "terrainSurfaces": 27,
+          "shoreSamples": 1239,
+          "source": "read-only existing world shape paths and baked heights"
+        },
+        "shore": {
+          "seaSegments": 514,
+          "freshSegments": 213,
+          "triangles": 2688,
+          "drawObjects": 3,
+          "geographyChanged": false
+        }
+      },
+      "states": [
+        {
+          "name": "overview",
+          "triangles": 209466,
+          "near": 0,
+          "far": 154
+        },
+        {
+          "name": "ruin",
+          "triangles": 243982,
+          "near": 2,
+          "far": 152
+        },
+        {
+          "name": "north",
+          "triangles": 218154,
+          "near": 12,
+          "far": 142
+        },
+        {
+          "name": "south",
+          "triangles": 213436,
+          "near": 5,
+          "far": 149
+        }
+      ]
+    }
+  ]
+}

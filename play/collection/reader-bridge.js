@@ -7,7 +7,7 @@ if (collectionParams.get('collection') === '1' && collectionParams.has('journey'
   location.replace(clean.href);
 } else if (collectionParams.get('collection') === '1') {
   initializeCollection().catch(async () => {
-    const { COLLECTION_TEXT: text } = await import('./catalog.js?v=city-detail-1');
+    const { COLLECTION_TEXT: text } = await import('./catalog.js?v=vivid-world-1');
     const notice = document.createElement('p');
     notice.textContent = text.integrationUnavailable;
     notice.setAttribute('role', 'status');
@@ -17,15 +17,15 @@ if (collectionParams.get('collection') === '1' && collectionParams.has('journey'
 
 async function initializeCollection() {
   const [{ store }, { CATALOG, COLLECTION_TEXT: text }, policy, {issueFirstCompletionReceipt}, pagination, {storyStore}, {pendingStory}, {getRequiredStoryEvent}] = await Promise.all([
-    import('./store.js?v=city-detail-1'), import('./catalog.js?v=city-detail-1'), import('../route/eligibility.js?v=city-detail-1'), import('../story/completion-receipt.js?v=city-detail-1').catch(() => ({issueFirstCompletionReceipt: () => false})), import('./migrations.js?v=city-detail-1'),
-    import('../story/store.js?v=city-detail-1'), import('../story/pending.js?v=city-detail-1'), import('../story/flow.js?v=city-detail-1'),
+    import('./store.js?v=vivid-world-1'), import('./catalog.js?v=vivid-world-1'), import('../route/eligibility.js?v=vivid-world-1'), import('../story/completion-receipt.js?v=vivid-world-1').catch(() => ({issueFirstCompletionReceipt: () => false})), import('./migrations.js?v=vivid-world-1'),
+    import('../story/store.js?v=vivid-world-1'), import('../story/pending.js?v=vivid-world-1'), import('../story/flow.js?v=vivid-world-1'),
   ]);
   const parts = location.pathname.split('/').filter(Boolean);
   const bookId = parts[parts.indexOf('book') - 1];
   const book = CATALOG.find(book => book.id === bookId);
   if (!book || typeof window.showPage !== 'function') return;
   let redirecting = false;
-  const gameURL = new URL('../../game/?v=city-detail-1', import.meta.url);
+  const gameURL = new URL('../../game/?v=vivid-world-1', import.meta.url);
   const denyEntry = () => {
     if (redirecting) return;
     redirecting = true;
@@ -82,12 +82,12 @@ async function initializeCollection() {
   document.body.dataset.collectionBook = bookId;
   document.body.dataset.collectionMode = reviewing ? 'review' : 'mainline';
   // Optional soundtrack only for an eligible game reader, never the public book.
-  import('../audio/music.js?v=city-detail-1').then(({initializeGameMusic})=>{
+  import('../audio/music.js?v=vivid-world-1').then(({initializeGameMusic})=>{
     initializeGameMusic({scene:'reader'});
   }).catch(()=>{});
   // Return hints never grant access. All game readers now share the same shell.
   const returnURL = new URL(gameURL); returnURL.hash = reviewing ? 'shelf' : 'map';
-  const returnLabel = reviewing ? text.returnShelf : (await import('../worldmap-v4/text.js?v=city-detail-1')).T.returnJourney;
+  const returnLabel = reviewing ? text.returnShelf : (await import('../worldmap-v4/text.js?v=vivid-world-1')).T.returnJourney;
   // Reuse the top-left slot; another landscape toolbar would cover narration.
   const returnLink = document.querySelector('.top > a') || document.createElement('a');
   returnLink.classList.add('collection-reader-return');

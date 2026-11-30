@@ -1,6 +1,6 @@
-import { CATALOG_IDS, CATALOG } from './catalog.js?v=city-detail-1';
-import { canReadGameBook, canReviewGameBook, canCompleteGameBook, currentGameBookId } from '../route/eligibility.js?v=city-detail-1';
-import {CURRENT_POSITIONS_REVISION,validateCollectionState} from './migrations.js?v=city-detail-1';
+import { CATALOG_IDS, CATALOG } from './catalog.js?v=vivid-world-1';
+import { canReadGameBook, canReviewGameBook, canCompleteGameBook, currentGameBookId } from '../route/eligibility.js?v=vivid-world-1';
+import {CURRENT_POSITIONS_REVISION,validateCollectionState} from './migrations.js?v=vivid-world-1';
 
 // Collection achievement never controls access to the public readers.
 export const STORAGE_KEY = 'sutrazen.play.collection.v1';

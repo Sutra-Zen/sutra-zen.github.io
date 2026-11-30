@@ -1,4 +1,4 @@
-import { routeOrder, rewardDefinitions, combinationScenes } from './data.js?v=city-detail-1';
+import { routeOrder, rewardDefinitions, combinationScenes } from './data.js?v=vivid-world-1';
 
 // Optional presentation-only metadata. Completion lives exclusively in the
 // existing collection store; no completed IDs or reader positions are copied here.

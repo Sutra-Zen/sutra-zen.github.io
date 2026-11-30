@@ -1,9 +1,15 @@
-function unavailable(){
-  const panel=document.querySelector('#p3d-loading');panel.hidden=false;panel.classList.add('is-error');
-  panel.querySelector('h2').textContent='這台裝置暫時無法展開美術樣板';
-  panel.querySelector('p').textContent='可以重新載入，或先開啟原本的遊戲。';
-  panel.querySelector('[data-retry]').hidden=false;document.body.dataset.previewState='unavailable';
-}
+const panel=document.querySelector('#p3d-loading');
+const cameraMenu=document.querySelector('.p3d-camera-menu');
 document.querySelector('[data-retry]').addEventListener('click',()=>location.reload());
-try{const{startPreview}=await import('../preview.js?v=full-world-1');await startPreview({unavailable,artStudy:true});}
-catch(error){console.warn('SutraZen art study could not start.',error);unavailable();}
+cameraMenu.addEventListener('click',event=>{if(event.target.closest('[data-view],[data-north]')){cameraMenu.open=false;cameraMenu.querySelector('summary').focus({preventScroll:true});}});
+document.addEventListener('pointerdown',event=>{if(cameraMenu.open&&!cameraMenu.contains(event.target))cameraMenu.open=false;});
+document.addEventListener('keydown',event=>{if(event.key==='Escape'&&cameraMenu.open){cameraMenu.open=false;cameraMenu.querySelector('summary').focus();}});
+function unavailable(){
+  panel.hidden=false;panel.classList.add('is-error');
+  panel.querySelector('h2').textContent='目前無法展開3D地圖';
+  panel.querySelector('p').textContent='你仍可開啟2D地圖，接續相同的旅程。';
+  panel.querySelector('[data-retry]').hidden=false;
+  document.body.dataset.previewState='unavailable';
+}
+try{const{startPreview}=await import('../preview.js?v=bright-world-1');await startPreview({unavailable,artStudy:true});}
+catch(error){console.warn('SutraZen 3D world could not start.',error);unavailable();}

@@ -1,5 +1,6 @@
 /** Read-only geography derived from the volume-built world's original shapes.
  * Coordinates are already the game's 160x90 world, with north at negative Z.
+ * Includes authored peninsula bank fragments when terrain channels are applied.
  * No outline, lake opening, anchor or world geometry is created or changed here.
  */
 export function createWorldGeography(THREE,world,{landmarks=[]}={}){
@@ -21,7 +22,7 @@ export function createWorldGeography(THREE,world,{landmarks=[]}={}){
       if(!g.boundingBox)g.computeBoundingBox();
       const height=g.boundingBox.max.y+node.position.y;
       let kind='bank',name='lake-bank-'+surfaces.length;
-      if(depth===3.8){kind=landIndex===0?'mainland':landIndex===1?'peninsula':landIndex===2?'harbor':'island';name=kind==='island'?'north-island-'+(landIndex-3):kind;landIndex++;}
+      if(depth===3.8){kind=node.userData.terrainKind||(landIndex===0?'mainland':landIndex===1?'peninsula':landIndex===2?'harbor':'island');name=node.userData.terrainName||(kind==='island'?'north-island-'+(landIndex-3):kind);landIndex++;}
       const region=makeRegion(shape,height,kind,name);surfaces.push(region);
       if(depth===3.8){landmasses.push(region);shorePaths.push({points:region.outer,kind:'sea',region:name,height});for(const hole of region.holes)shorePaths.push({points:hole,kind:'freshwater',region:name,height});}
     }else if(g.type==='ShapeGeometry'&&node.position.y>=.95){surfaces.push(makeRegion(shape,node.position.y,'road','southern-road'));}
@@ -38,7 +39,7 @@ export function createWorldGeography(THREE,world,{landmarks=[]}={}){
     return {id:mark.id,x,z,radius};
   });
   function clearOfLandmark(x,z,pad=0){return centers.every(mark=>{
-    if(mark.id==='path_road'&&Math.abs(x-mark.x)<2.2+pad&&z-mark.z> -1.4-pad&&z-mark.z<5.8+pad)return false;
+    if(mark.id==='path_road'&&Math.abs(x-mark.x)<1.7+pad&&z-mark.z> -.9-pad&&z-mark.z<2.6+pad)return false;
     return Math.hypot(x-mark.x,z-mark.z)>mark.radius+pad;
   });}
   function roadAt(x,z){return surfaces.some(region=>region.kind==='road'&&contains(region,x,z));}

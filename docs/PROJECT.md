@@ -1,5 +1,13 @@
 # SutraZen project context
 
+## Vivid single-kitten world and PWA entry (2026-11-30, current)
+
+Both `/game3D/` and `/game3D/art-study/` now open the same bright-world-1 full world: vivid blue sea/turquoise shallows, green terrain/crowns, red roofs, golden dirt road and five flower-covered slopes at the original eastern fruition valley. Only the approved standing robed, round-eared dot-eye kitten is instantiated; the walking companion and its shadow pass are no longer loaded. Four real channels split the southern peninsula, road and curbs into five banks; supported bridges cross visible sea water. The Eightfold road landmark's long timber extension is replaced by a compact supported approach.
+
+3D's fixed title, native 32-place picker, selected-place action, camera presets, north/turn controls and original navigation are grouped in the bottom dock. Only zoom remains at the upper right. The original 2D title adds a same-window「3D進入」link so the existing root-scoped installed PWA can reach the preview; 2D zoom moves from its footer to a right-edge rail. Both routes share the existing manifest/icons and original progress; shared game module queries use vivid-world-1 to keep a single store identity. Original 2D gameplay, all book/scripture content, city art, media, story and save schemas remain, with exact query-only changes outside the seven named 2D UI files. Original 3D world/kitten/ruin factories and historical evidence are retained.
+
+See [current controls and scope](../game3D/README.md), [art/terrain details](../game3D/art-study/README.md) and [focused validation](vivid-world-validation.json). Browser viewport emulation and WebKitGTK are recorded separately from physical Safari/installed-PWA tests; the latter remain untested. Earlier sections below describe their respective historical releases, including the now-retired walking companion and opt-in-only scene.
+
 ## City detail fixes and full-world art preview (2026-11-30)
 
 The city conditions-wheel halo is removed, the central four-element garden uses a native1536×1024 transparent repaint fitted to its original logical slot, and the furniture corner moves to the northwest interior at(645,245),210×148.75. Other city stages/voices stay. Exact cache-query synchronization uses city-detail-1, including the 3D journey helper to share the same store module as the game shell; reader text, source content, music and progress remain.

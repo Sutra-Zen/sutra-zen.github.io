@@ -1,0 +1,692 @@
+{
+  "result": "pass",
+  "method": "CPU Three.js mesh raycasts using production geometry and no-op Canvas; no browser or GPU claim",
+  "cases": [
+    {
+      "phone": false,
+      "originalUnaffectedObjects": 59,
+      "onlyFiveSouthernObjectsRebuilt": true,
+      "finite": true,
+      "original32ArchitectureAnchors": true,
+      "bridgeDecksAboveFourChannels": true,
+      "oldPathRoadTongueRemoved": true,
+      "geography": {
+        "landRegions": 16,
+        "northIslands": 9,
+        "lakeHoles": 6,
+        "terrainSurfaces": 27,
+        "shoreSamples": 1239,
+        "source": "read-only existing world shape paths and baked heights"
+      },
+      "channels": [
+        {
+          "id": "path_bridge_mindfulness",
+          "x": -12.8,
+          "z": 36.47738042875923,
+          "clearWidth": 4.8,
+          "seaProbes": [
+            {
+              "dx": -1.8,
+              "dz": -3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.77583844698988
+              }
+            },
+            {
+              "dx": -1.8,
+              "dz": 0,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7764041999557065
+              }
+            },
+            {
+              "dx": -1.8,
+              "dz": 3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7769699529215366
+              }
+            },
+            {
+              "dx": 0,
+              "dz": -3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7749106859119976
+              }
+            },
+            {
+              "dx": 0,
+              "dz": 0,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7754764388778241
+              }
+            },
+            {
+              "dx": 0,
+              "dz": 3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7760421918436542
+              }
+            },
+            {
+              "dx": 1.8,
+              "dz": -3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7739829248341188
+              }
+            },
+            {
+              "dx": 1.8,
+              "dz": 0,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7745486777999453
+              }
+            },
+            {
+              "dx": 1.8,
+              "dz": 3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7751144307657754
+              }
+            }
+          ],
+          "roadApproachesSupported": true
+        },
+        {
+          "id": "path_bridge_effort_ethics",
+          "x": 11.2,
+          "z": 35.958002343603845,
+          "clearWidth": 4.8,
+          "seaProbes": [
+            {
+              "dx": -1.8,
+              "dz": -3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7709513064735702
+              }
+            },
+            {
+              "dx": -1.8,
+              "dz": 0,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7697511960747079
+              }
+            },
+            {
+              "dx": -1.8,
+              "dz": 3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7685510856758455
+              }
+            },
+            {
+              "dx": 0,
+              "dz": -3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7704936229103367
+              }
+            },
+            {
+              "dx": 0,
+              "dz": 0,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7692935125114744
+              }
+            },
+            {
+              "dx": 0,
+              "dz": 3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7680934021126156
+              }
+            },
+            {
+              "dx": 1.8,
+              "dz": -3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7700359393471068
+              }
+            },
+            {
+              "dx": 1.8,
+              "dz": 0,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7688358289482444
+              }
+            },
+            {
+              "dx": 1.8,
+              "dz": 3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.767635718549382
+              }
+            }
+          ],
+          "roadApproachesSupported": true
+        },
+        {
+          "id": "path_bridge_concentration",
+          "x": 35.2,
+          "z": 36,
+          "clearWidth": 4.8,
+          "seaProbes": [
+            {
+              "dx": -1.8,
+              "dz": -3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.765948041746558
+              }
+            },
+            {
+              "dx": -1.8,
+              "dz": 0,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7647479313476957
+              }
+            },
+            {
+              "dx": -1.8,
+              "dz": 3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.763529640972795
+              }
+            },
+            {
+              "dx": 0,
+              "dz": -3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7664246698593509
+              }
+            },
+            {
+              "dx": 0,
+              "dz": 0,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7652245594604885
+              }
+            },
+            {
+              "dx": 0,
+              "dz": 3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.763788108074845
+              }
+            },
+            {
+              "dx": 1.8,
+              "dz": -3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7669012979721437
+              }
+            },
+            {
+              "dx": 1.8,
+              "dz": 0,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7655193868308636
+              }
+            },
+            {
+              "dx": 1.8,
+              "dz": 3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.764046575176895
+              }
+            }
+          ],
+          "roadApproachesSupported": true
+        },
+        {
+          "id": "path_bridge_wisdom",
+          "x": 59.2,
+          "z": 36.44818007684429,
+          "clearWidth": 4.8,
+          "seaProbes": [
+            {
+              "dx": -1.8,
+              "dz": -3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.769701464027989
+              }
+            },
+            {
+              "dx": -1.8,
+              "dz": 0,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7682286523740238
+              }
+            },
+            {
+              "dx": -1.8,
+              "dz": 3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7667558407200552
+              }
+            },
+            {
+              "dx": 0,
+              "dz": -3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.769959931130039
+              }
+            },
+            {
+              "dx": 0,
+              "dz": 0,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7684871194760738
+              }
+            },
+            {
+              "dx": 0,
+              "dz": 3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7670143078221052
+              }
+            },
+            {
+              "dx": 1.8,
+              "dz": -3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.770218398232089
+              }
+            },
+            {
+              "dx": 1.8,
+              "dz": 0,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7687455865781239
+              }
+            },
+            {
+              "dx": 1.8,
+              "dz": 3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7672727749241552
+              }
+            }
+          ],
+          "roadApproachesSupported": true
+        }
+      ]
+    },
+    {
+      "phone": true,
+      "originalUnaffectedObjects": 59,
+      "onlyFiveSouthernObjectsRebuilt": true,
+      "finite": true,
+      "original32ArchitectureAnchors": true,
+      "bridgeDecksAboveFourChannels": true,
+      "oldPathRoadTongueRemoved": true,
+      "geography": {
+        "landRegions": 16,
+        "northIslands": 9,
+        "lakeHoles": 6,
+        "terrainSurfaces": 27,
+        "shoreSamples": 1239,
+        "source": "read-only existing world shape paths and baked heights"
+      },
+      "channels": [
+        {
+          "id": "path_bridge_mindfulness",
+          "x": -12.8,
+          "z": 36.47738042875923,
+          "clearWidth": 4.8,
+          "seaProbes": [
+            {
+              "dx": -1.8,
+              "dz": -3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.77583844698988
+              }
+            },
+            {
+              "dx": -1.8,
+              "dz": 0,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7764041999557065
+              }
+            },
+            {
+              "dx": -1.8,
+              "dz": 3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7769699529215366
+              }
+            },
+            {
+              "dx": 0,
+              "dz": -3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7749106859119976
+              }
+            },
+            {
+              "dx": 0,
+              "dz": 0,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7754764388778241
+              }
+            },
+            {
+              "dx": 0,
+              "dz": 3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7760421918436542
+              }
+            },
+            {
+              "dx": 1.8,
+              "dz": -3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7739829248341188
+              }
+            },
+            {
+              "dx": 1.8,
+              "dz": 0,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7745486777999453
+              }
+            },
+            {
+              "dx": 1.8,
+              "dz": 3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7751144307657754
+              }
+            }
+          ],
+          "roadApproachesSupported": true
+        },
+        {
+          "id": "path_bridge_effort_ethics",
+          "x": 11.2,
+          "z": 35.958002343603845,
+          "clearWidth": 4.8,
+          "seaProbes": [
+            {
+              "dx": -1.8,
+              "dz": -3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7709513064735702
+              }
+            },
+            {
+              "dx": -1.8,
+              "dz": 0,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7697511960747079
+              }
+            },
+            {
+              "dx": -1.8,
+              "dz": 3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7685510856758455
+              }
+            },
+            {
+              "dx": 0,
+              "dz": -3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7704936229103367
+              }
+            },
+            {
+              "dx": 0,
+              "dz": 0,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7692935125114744
+              }
+            },
+            {
+              "dx": 0,
+              "dz": 3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7680934021126156
+              }
+            },
+            {
+              "dx": 1.8,
+              "dz": -3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7700359393471068
+              }
+            },
+            {
+              "dx": 1.8,
+              "dz": 0,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7688358289482444
+              }
+            },
+            {
+              "dx": 1.8,
+              "dz": 3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.767635718549382
+              }
+            }
+          ],
+          "roadApproachesSupported": true
+        },
+        {
+          "id": "path_bridge_concentration",
+          "x": 35.2,
+          "z": 36,
+          "clearWidth": 4.8,
+          "seaProbes": [
+            {
+              "dx": -1.8,
+              "dz": -3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.765948041746558
+              }
+            },
+            {
+              "dx": -1.8,
+              "dz": 0,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7647479313476957
+              }
+            },
+            {
+              "dx": -1.8,
+              "dz": 3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.763529640972795
+              }
+            },
+            {
+              "dx": 0,
+              "dz": -3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7664246698593509
+              }
+            },
+            {
+              "dx": 0,
+              "dz": 0,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7652245594604885
+              }
+            },
+            {
+              "dx": 0,
+              "dz": 3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.763788108074845
+              }
+            },
+            {
+              "dx": 1.8,
+              "dz": -3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7669012979721437
+              }
+            },
+            {
+              "dx": 1.8,
+              "dz": 0,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7655193868308636
+              }
+            },
+            {
+              "dx": 1.8,
+              "dz": 3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.764046575176895
+              }
+            }
+          ],
+          "roadApproachesSupported": true
+        },
+        {
+          "id": "path_bridge_wisdom",
+          "x": 59.2,
+          "z": 36.44818007684429,
+          "clearWidth": 4.8,
+          "seaProbes": [
+            {
+              "dx": -1.8,
+              "dz": -3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.769701464027989
+              }
+            },
+            {
+              "dx": -1.8,
+              "dz": 0,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7682286523740238
+              }
+            },
+            {
+              "dx": -1.8,
+              "dz": 3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7667558407200552
+              }
+            },
+            {
+              "dx": 0,
+              "dz": -3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.769959931130039
+              }
+            },
+            {
+              "dx": 0,
+              "dz": 0,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7684871194760738
+              }
+            },
+            {
+              "dx": 0,
+              "dz": 3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7670143078221052
+              }
+            },
+            {
+              "dx": 1.8,
+              "dz": -3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.770218398232089
+              }
+            },
+            {
+              "dx": 1.8,
+              "dz": 0,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7687455865781239
+              }
+            },
+            {
+              "dx": 1.8,
+              "dz": 3,
+              "first": {
+                "name": "Deep open sea",
+                "y": -1.7672727749241552
+              }
+            }
+          ],
+          "roadApproachesSupported": true
+        }
+      ]
+    }
+  ]
+}

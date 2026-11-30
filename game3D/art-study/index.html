@@ -4,52 +4,62 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
-<meta name="theme-color" content="#183d47">
+<link rel="manifest" href="/game/manifest.webmanifest?v=pwa-kitten-1">
+<link rel="apple-touch-icon" sizes="180x180" href="/game/icons/apple-touch-icon.png">
+<meta name="theme-color" content="#102a3a">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="SutraZen">
 <link rel="icon" type="image/png" href="/game/icons/icon-192.png">
-<title>全地圖美術預覽｜SutraZen</title>
-<link rel="stylesheet" href="../preview.css?v=preview-1">
-<link rel="stylesheet" href="./world-study.css?v=full-world-1">
+<title>立體山海旅程｜SutraZen</title>
+<link rel="stylesheet" href="../preview.css?v=bright-world-1">
+<link rel="stylesheet" href="./world-study.css?v=bright-world-1">
 <script type="importmap">{"imports":{"three":"../vendor/three.module.min.js"}}</script>
 </head>
 <body class="game3d">
-<header class="p3d-header">
-  <div class="p3d-brand"><span class="p3d-emblem" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><circle cx="12" cy="12" r="2.3"/><path d="M12 2.8v6.9m0 4.6v6.9M2.8 12h6.9m4.6 0h6.9M5.5 5.5l4.9 4.9m3.2 3.2 4.9 4.9m0-13-4.9 4.9m-3.2 3.2-4.9 4.9"/></svg></span><div><span class="p3d-brand-name">SutraZen</span><h1>立體山海旅程 <small>全地圖預覽</small></h1></div></div>
-  <a class="p3d-back" href="../?v=running-kitten-1&amp;view=explore">對照原版</a>
-</header>
 <main id="p3d-stage" aria-label="可以旋轉與縮放的立體山海地圖">
   <div id="p3d-canvas-host"></div>
   <div id="p3d-labels" aria-label="地圖上的地標"></div>
-  <nav class="p3d-views" aria-label="鏡頭預設視角">
-    <button data-view="overview">回到全景</button>
-    <button data-view="explore">探索視角</button>
-    <button data-view="close">側面近景</button>
+  <nav class="p3d-camera-tools" aria-label="縮放地圖">
+    <button type="button" data-zoom="in" aria-label="拉近鏡頭">＋</button>
+    <button type="button" data-zoom="out" aria-label="拉遠鏡頭">−</button>
   </nav>
-  <nav class="p3d-places" aria-label="選擇地圖上的地標">
-    <button data-place="truth_wheel_ruin" aria-pressed="true"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><circle cx="12" cy="12" r="2.3"/><path d="M12 2.8v6.9m0 4.6v6.9M2.8 12h6.9m4.6 0h6.9M5.5 5.5l4.9 4.9m3.2 3.2 4.9 4.9m0-13-4.9 4.9m-3.2 3.2-4.9 4.9"/></svg></span>法輪遺跡</button>
-    <button data-place="aggregates_lake" aria-pressed="false"><span>◉</span>五陰湖</button>
-    <button data-place="recollection_lighthouse" aria-pressed="false"><span>♧</span>六念燈塔</button>
-  </nav>
-  <button class="p3d-north" data-north aria-label="北方朝上，回到全景"><span aria-hidden="true">↑</span>北</button>
-  <nav class="p3d-camera-tools" aria-label="旋轉與縮放鏡頭">
-    <button data-zoom="in" aria-label="拉近鏡頭">＋</button><button data-zoom="out" aria-label="拉遠鏡頭">−</button>
-    <button data-turn="left" aria-label="向左轉動鏡頭">↶</button><button data-turn="right" aria-label="向右轉動鏡頭">↷</button>
-  </nav>
+  <section id="p3d-loading" class="p3d-loading" role="status">
+    <span class="p3d-loading-wheel" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><circle cx="12" cy="12" r="2.3"/><path d="M12 2.8v6.9m0 4.6v6.9M2.8 12h6.9m4.6 0h6.9M5.5 5.5l4.9 4.9m3.2 3.2 4.9 4.9m0-13-4.9 4.9m-3.2 3.2-4.9 4.9"/></svg></span><h2>正在展開立體山海…</h2>
+    <p>讓群島、湖泊和小貓準備好。</p><a href="/game/?v=vivid-world-1#map">也可以先開啟2D地圖</a>
+    <button type="button" data-retry hidden>重新載入3D</button>
+  </section>
+</main>
+<section class="p3d-dock-controls" aria-label="立體地圖控制">
+  <div class="p3d-brand"><span class="p3d-emblem" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><circle cx="12" cy="12" r="2.3"/><path d="M12 2.8v6.9m0 4.6v6.9M2.8 12h6.9m4.6 0h6.9M5.5 5.5l4.9 4.9m3.2 3.2 4.9 4.9m0-13-4.9 4.9m-3.2 3.2-4.9 4.9"/></svg></span><div><span class="p3d-brand-name">SutraZen</span><h1>立體山海旅程</h1></div></div>
+  <nav class="p3d-places" aria-label="選擇地圖上的地標"></nav>
+  <details class="p3d-camera-menu">
+    <summary>視角<span aria-hidden="true">⌃</span></summary>
+    <div class="p3d-camera-options">
+      <nav class="p3d-views" aria-label="鏡頭預設視角">
+        <button type="button" data-view="overview">回到全景</button>
+        <button type="button" data-view="explore">探索視角</button>
+        <button type="button" data-view="close">側面近景</button>
+      </nav>
+      <nav class="p3d-orientation" aria-label="地圖方向">
+        <button type="button" class="p3d-north" data-north aria-label="北方朝上，回到全景"><span aria-hidden="true">↑</span>北方朝上</button>
+        <button type="button" data-turn="left" aria-label="向左轉動鏡頭">↶ 左轉</button>
+        <button type="button" data-turn="right" aria-label="向右轉動鏡頭">↷ 右轉</button>
+      </nav>
+      <p class="p3d-tip">單指拖曳轉動 · 雙指縮放</p>
+    </div>
+  </details>
   <section class="p3d-card" aria-labelledby="p3d-place-title">
     <p class="p3d-kicker">第一站 · 四聖諦</p>
     <h2 id="p3d-place-title">法輪遺跡</h2>
     <p id="p3d-place-copy">小貓在法輪旁等你，一起走近旅程的起點。</p>
     <p id="p3d-access" class="p3d-access" aria-live="polite"></p>
-    <a id="p3d-enter" class="p3d-primary" href="/game/?v=music-settings-1&amp;story=required&amp;focus=current#map">接續原有主線</a>
+    <a id="p3d-enter" class="p3d-primary" href="/game/?v=vivid-world-1&amp;story=required&amp;focus=current#map">接續原有主線</a>
     <p class="p3d-return-note">對話與閱讀接回原本的2D旅程。</p>
   </section>
-  <p class="p3d-tip">單指拖曳轉動 · 雙指縮放</p>
-  <section id="p3d-loading" class="p3d-loading" role="status">
-    <span class="p3d-loading-wheel" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><circle cx="12" cy="12" r="2.3"/><path d="M12 2.8v6.9m0 4.6v6.9M2.8 12h6.9m4.6 0h6.9M5.5 5.5l4.9 4.9m3.2 3.2 4.9 4.9m0-13-4.9 4.9m-3.2 3.2-4.9 4.9"/></svg></span><h2>正在展開立體山海…</h2>
-    <p>讓群島、湖泊和小貓準備好。</p><a href="/game/?v=music-settings-1#map">也可以先回到2D遊戲</a>
-    <button data-retry hidden>重新載入3D</button>
-  </section>
-</main>
-<noscript><p class="p3d-noscript">3D預覽需要JavaScript。<a href="/game/">開啟原本的2D遊戲</a></p></noscript>
-<script type="module" src="./boot.js?v=full-world-1"></script>
+</section>
+<a class="p3d-fallback" href="/game/?v=vivid-world-1#map">2D地圖</a>
+<noscript><p class="p3d-noscript">立體地圖需要JavaScript。<a href="/game/">開啟2D地圖</a></p></noscript>
+<script type="module" src="./boot.js?v=bright-world-1"></script>
 </body>
 </html>

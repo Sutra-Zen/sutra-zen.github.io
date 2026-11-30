@@ -1,4 +1,4 @@
-import {TRAIN_EVENTS} from '../story/handoff.js?v=city-detail-1';
+import {TRAIN_EVENTS} from '../story/handoff.js?v=vivid-world-1';
 // The author's supplied illustration must be imported before this flag is true.
 // The fallback is an explicit image-unavailable notice, never substitute art.
 export const OPENING_VERSION='diagonal-gates-1';
