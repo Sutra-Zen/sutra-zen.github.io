@@ -1,0 +1,160 @@
+{
+  "result": "pass",
+  "baseline": "37009dc2678d051af3649f7639dd0a238c633fd7",
+  "head": "37009dc2678d051af3649f7639dd0a238c633fd7",
+  "branch": "fix/restore-3d-ui",
+  "timestampUTC": "2026-11-30T14:01:51Z",
+  "allowedSemanticUIFiles": [
+    "game3D/art-study/boot.js",
+    "game3D/art-study/index.html",
+    "game3D/art-study/world-study.css",
+    "game3D/boot.js",
+    "game3D/index.html",
+    "game3D/preview.css",
+    "game3D/preview.js"
+  ],
+  "semanticUIChanged": [
+    {
+      "path": "game3D/art-study/boot.js",
+      "sha256": "49ae2f6ca947f7c83ec2ba411745c3a9d8f8e2b721f7ccc64f7b81dada4d5354"
+    },
+    {
+      "path": "game3D/art-study/index.html",
+      "sha256": "20a45e05969311c48636b6613025d52f22bddf2f9bc2f044723ed9005a6bddab"
+    },
+    {
+      "path": "game3D/art-study/world-study.css",
+      "sha256": "93a9aab39adc48069b6d4c6f746ea06e56dce5a18a5e5f58f65f833b95cac113"
+    },
+    {
+      "path": "game3D/boot.js",
+      "sha256": "4c19fed5e0e42df9e589e4b5ad687e59778fe3c2e4036a5228c5097a27d6c434"
+    },
+    {
+      "path": "game3D/index.html",
+      "sha256": "1310b6c7aec64461c1ef6d7c9c894399f8fb75801876c346a350b8d272cff98f"
+    },
+    {
+      "path": "game3D/preview.css",
+      "sha256": "681aef0f75f9337129fb3ff15bc2acfaa61709866d080eaf04c301b7b9fefda3"
+    },
+    {
+      "path": "game3D/preview.js",
+      "sha256": "726dae17fdfc2ea5943cec638a14f3dfd51646cfbd0d241d3dc33912ae474b6f"
+    }
+  ],
+  "documentationChanged": [
+    "docs/HANDOFF.md",
+    "docs/PROJECT.md",
+    "game3D/README.md",
+    "game3D/art-study/README.md"
+  ],
+  "newFiles": [
+    "game3D/review/restored-ui/1024x768.png",
+    "game3D/review/restored-ui/1180x820.png",
+    "game3D/review/restored-ui/390x844.png",
+    "game3D/review/restored-ui/768x1024.png",
+    "game3D/review/restored-ui/844x390.png",
+    "game3D/review/restored-ui/close.png",
+    "game3D/review/restored-ui/validation.json",
+    "game3D/review/restored-ui/webkit-390x844.png",
+    "game3D/review/restored-ui/webkit-844x450.png",
+    "game3D/review/restored-ui/webkit-overview.png",
+    "game3D/review/restored-ui/webkit-validation.json"
+  ],
+  "frozenCounts": {
+    "other": 680,
+    "images-audio-media": 1461,
+    "books-guides-scripture": 89,
+    "PWA-manifest-icons": 5,
+    "2D-game-story-progress": 111,
+    "3D-models-art-world-helpers": 18,
+    "historical-review-evidence": 49,
+    "old-city-assets": 24,
+    "shared-reader-layout": 2
+  },
+  "queryExceptions": [],
+  "checks": [
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "scripts/build-game-entry.py",
+        "--check"
+      ],
+      "exit": 0,
+      "output": "/game/ immersive shell shares runtime/data; absolute URLs, title readiness and hidden art-review controls: OK\n"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "game3D/art-study/boot.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "game3D/boot.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "game3D/preview.js"
+      ],
+      "exit": 0,
+      "output": ""
+    }
+  ],
+  "errors": [],
+  "baselineFiles": 2450,
+  "byteExactBaselineFiles": 2439,
+  "all2DByteExact": {
+    "files": 385,
+    "passed": true,
+    "changed": []
+  },
+  "all3DModelsArtHelpersAndHistoryByteExact": {
+    "files": 67,
+    "passed": true,
+    "changed": []
+  },
+  "explicitProtectedByteExact": {
+    "game3D/world.js": true,
+    "game3D/kitten.js": true,
+    "game3D/ruin.js": true,
+    "game3D/journey.js": true,
+    "game3D/art-study/materials.js": true,
+    "game3D/art-study/characters.js": true,
+    "game3D/art-study/environment.js": true,
+    "game3D/art-study/presentation.js": true,
+    "game3D/art-study/landmarks.js": true,
+    "game3D/art-study/terrain-channels.js": true,
+    "game3D/art-study/world-environment.js": true,
+    "play/worldmap-v4/data.js": true,
+    "play/worldmap-v4/worldmap.js": true,
+    "play/worldmap-v4/worldmap.css": true,
+    "play/worldmap-v4/camera.js": true,
+    "game/index.html": true,
+    "game/manifest.webmanifest": true,
+    "reader-layout.js": true,
+    "reader-controls.css": true
+  },
+  "scope": "Entire37009dc baseline frozen. Only7 named3D UI sources and4 named existing docs may differ; only one new validation JSON and new restored-ui evidence allowed. No query-only changes elsewhere. Browser/visual/runtime acceptance is separate."
+}

@@ -110,8 +110,9 @@ export async function startPreview({unavailable,artStudy=false}){
   }
   const shell=initializeGameShell({active:'map',onMap:()=>showOverview()});
   document.querySelector('[data-game-nav="map"]').href=new URL('./',import.meta.url).href;
-  const dock=document.querySelector('.game-dock'),dockControls=document.querySelector('.p3d-dock-controls'),fallback=document.querySelector('.p3d-fallback');
-  dock.classList.add('p3d-dock');if(dockControls)dock.prepend(dockControls);if(fallback)document.querySelector('.game-dock__scroll').append(fallback);
+  const primary=document.createElement('div');primary.className='p3d-journey';
+  const continueButton=document.createElement('button');continueButton.type='button';continueButton.textContent='接續原有主線';
+  continueButton.addEventListener('click',()=>location.assign(MAINLINE_URL));primary.append(continueButton);shell.mountMapControls({primary});
   let placePicker=null;
   if(artStudy){
     const field=document.createElement('label');field.className='p3d-place-picker';field.textContent='全圖地標';
@@ -203,7 +204,7 @@ export async function startPreview({unavailable,artStudy=false}){
   renderer.domElement.addEventListener('webglcontextlost',event=>{event.preventDefault();disposed=true;cancelAnimationFrame(frame);unavailable();});
   function placeLabels(){
     const r=host.getBoundingClientRect(),mobile=r.width<650;
-    const obstacles=[...document.querySelectorAll('.p3d-views,.p3d-places,.p3d-north,.p3d-camera-tools,.p3d-card,.p3d-camera-menu[open] .p3d-camera-options')].map(n=>n.getBoundingClientRect()).filter(b=>b.width&&b.height);
+    const obstacles=[...document.querySelectorAll('.p3d-views,.p3d-places,.p3d-north,.p3d-camera-tools,.p3d-card')].map(n=>n.getBoundingClientRect()).filter(b=>b.width&&b.height);
     const occupied=[];
     const labelEntries=artStudy?[...labels].sort(([a],[b])=>(a===selected?-1:b===selected?1:0)):labels;
     for(const [id,button]of labelEntries){
@@ -246,6 +247,6 @@ export async function startPreview({unavailable,artStudy=false}){
       headPose:{pitch:headRig.rotation.x,yaw:headRig.rotation.y,tilt:headRig.rotation.z,ears:ears.map(ear=>ear.rotation.y),moving:headMoving,matrixWorld:headSurface.matrixWorld.toArray()},
       companion:null,actors:{standing:1,walking:0,companionShadow:0},rendering:{drawCount,idleIntervalMs:125},
       artStudy:artStudy?{terrainChannels:terrainChannels.inspect(),landmarks:artLandmarks.inspect(),characters:artCharacters.inspect(),presentation:artPresentation.inspect(),environment:artEnvironment.inspect(),materials:artMaterials.inspect(),actorShadow:null}:false,
-      version:'bright-world-2',threeRevision:THREE.REVISION,mainlineURL:MAINLINE_URL}),
+      version:'bright-world-2',uiVersion:'restored-ui-1',threeRevision:THREE.REVISION,mainlineURL:MAINLINE_URL}),
   });
 }

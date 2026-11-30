@@ -1,5 +1,9 @@
 # SutraZen project context
 
+## Restored distributed 3D controls (2026-11-30, current)
+
+At the author's request, both3D routes restore the UI from before PR130's bottom-dock consolidation: header and presets above, landmark shortcuts/32-place selector on the left, north/zoom/turn controls on the right, selected-place card at lower right, and the original game navigation dock. There is no bottom camera-details menu. UI queries use restored-ui-1; bright-world-2 art/materials, the single standing kitten, physical bridge channels, flower hills and UV-less robe fix remain byte-exact. All2D files, its title3D entry/right-edge zoom, the original story/save/reader flow and PWA inputs are unchanged. Focused checks are recorded in [restoration validation](restore-3d-ui-validation.json). Physical Safari/PWA remains untested; previous sections describe historical layout choices.
+
 ## WebKit-safe robe material (2026-11-30, current)
 
 The two thin robe ribbons have position/normal geometry but no UV stream. Giving those surfaces fibre/bump maps produced two pure-black chest panels in WebKitGTK; Chromium hid the defect. Materials now retain the original gold pigment and matte shading on UV-less meshes, while all35 UV-bearing meshes keep the existing surfaces. Dot-eye paint, face/fur/cloth texture functions, geometry and lighting remain unchanged. Current entry/cache versions are bright-world-2 and vivid-world-2. The same-camera WebKit comparison removes275 exact-black pixels from the kitten region; normal browser rendering and a turned view are saved under [focused evidence](webkit-robe-validation.json). The full-world/flow tests from PR130 remain applicable to unchanged logic; physical Safari/installed PWA remain untested.

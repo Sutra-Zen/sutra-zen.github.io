@@ -1,2 +1,9 @@
-/* The complete world now shares the main 3D route's controls and layout.
-   Keep this route-local sheet for future art-only presentation adjustments. */
+.p3d-place-picker{display:grid;gap:5px;max-width:210px;padding:8px 10px;background:#f8f4e5ed;border:1px solid #d8d6bb;border-radius:9px;color:#3a605a;font-size:12px;box-shadow:0 2px 8px #194c4014}
+.p3d-place-picker select{font:inherit;font-size:16px;min-height:44px;width:100%;max-width:190px;border:1px solid #acae91;border-radius:7px;background:#fffbed;color:#305750;padding:7px 22px 7px 7px}
+@media(max-width:650px){.p3d-places{flex-wrap:wrap}.p3d-places button{flex:1 1 28%;min-height:44px}.p3d-place-picker{flex:1 1 100%;max-width:none;grid-template-columns:auto 1fr;align-items:center;gap:8px;padding:3px 8px;font-size:11px}.p3d-place-picker select{max-width:none;min-height:44px;font-size:16px}.p3d-camera-tools{top:176px}}
+@media(max-height:520px) and (min-width:651px){.p3d-place-picker{max-width:158px;padding:2px 5px;font-size:10px}.p3d-place-picker select{font-size:16px;min-height:44px}}
+/* Keep the full selector inside the map at short landscape heights. */
+@media(max-height:450px) and (min-width:651px){
+  .p3d-places button>span{line-height:1}
+  .p3d-place-picker{padding-block:0;row-gap:0}
+}

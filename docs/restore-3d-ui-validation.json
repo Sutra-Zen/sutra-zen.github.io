@@ -1,0 +1,106 @@
+{
+  "result": "pass",
+  "baseline": "37009dc2678d051af3649f7639dd0a238c633fd7",
+  "branch": "fix/restore-3d-ui",
+  "UIReference": "ff8271496a4491f406e43e1ec4709ccf4391fd1a pre-consolidation layout",
+  "uiVersion": "restored-ui-1",
+  "worldArtVersion": "bright-world-2",
+  "sharedGameVersion": "vivid-world-2",
+  "scope": "Restore distributed 3D header/top presets/left shortcuts and32-select/right north+zoom+turn/lower-right selected-place card/original game dock. Keep present world, actors, materials, original journey and PWA.",
+  "sourceProtection": {
+    "byteExactBaselineFiles": 2439,
+    "all2DByteExact": {
+      "files": 385,
+      "passed": true,
+      "changed": []
+    },
+    "all3DModelsArtHelpersAndHistoryByteExact": {
+      "files": 67,
+      "passed": true,
+      "changed": []
+    },
+    "queryExceptions": [],
+    "onlySemanticUIFiles": [
+      "game3D/art-study/boot.js",
+      "game3D/art-study/index.html",
+      "game3D/art-study/world-study.css",
+      "game3D/boot.js",
+      "game3D/index.html",
+      "game3D/preview.css",
+      "game3D/preview.js"
+    ],
+    "evidence": "../game3D/review/restored-ui/source-guard.json"
+  },
+  "Chromium": {
+    "result": "pass",
+    "engine": "Chromium156 ANGLE SwiftShader / viewport emulation, not physical Safari",
+    "viewportCases": [
+      [
+        1180,
+        820
+      ],
+      [
+        1024,
+        768
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        844,
+        390
+      ],
+      [
+        768,
+        1024
+      ]
+    ],
+    "allControls44pxHitTested": true,
+    "allStageControlsFullyInsideStage": true,
+    "singleStandingKittenAndOriginalEyePaint": true,
+    "controlInteractionWithoutProgressWrites": true,
+    "explicitCardCTAOriginalStory": true,
+    "footerCTAResumesSamePending": true,
+    "bothRoutesRestored": true,
+    "sourceStable": true,
+    "errors": [],
+    "httpErrors": [],
+    "evidence": "../game3D/review/restored-ui/validation.json"
+  },
+  "WebKitGTK": {
+    "result": "pass",
+    "engine": "Linux WebKitGTK, not physical Safari",
+    "actualViewportCases": [
+      [
+        1180,
+        862
+      ],
+      [
+        844,
+        412
+      ],
+      [
+        447,
+        806
+      ]
+    ],
+    "controlsAnd32Picker": true,
+    "rawProgressUnchanged": true,
+    "sourceStable": true,
+    "evidence": "../game3D/review/restored-ui/webkit-validation.json"
+  },
+  "responsiveAdjustment": "Only in short landscape, trim shortcut icon line boxes and picker empty padding/gap; retain original arrangement,44px targets and16px native select. This clears the six-pixel clipping found during visual review.",
+  "screenshots": [
+    "../game3D/review/restored-ui/1024x768.png",
+    "../game3D/review/restored-ui/390x844.png",
+    "../game3D/review/restored-ui/844x390.png",
+    "../game3D/review/restored-ui/close.png",
+    "../game3D/review/restored-ui/webkit-overview.png"
+  ],
+  "limitations": [
+    "Physical iPad/iPhone Safari and installed-PWA launch remain untested.",
+    "Software WebGL timings are not device FPS."
+  ],
+  "release": "Exact merge SHA, managed main/root Pages and normal-TLS live source/native-window verification are recorded in the publication PR."
+}
