@@ -1,6 +1,6 @@
-import {CATALOG} from '../../collection/catalog.js?v=music-settings-1';
-import {routeOrder,rewardDefinitions} from '../../route/data.js?v=music-settings-1';
-import {MODULE_COPY,MODULE_SLOT_LABELS} from './text.js?v=music-settings-1';
+import {CATALOG} from '../../collection/catalog.js?v=city-detail-1';
+import {routeOrder,rewardDefinitions} from '../../route/data.js?v=city-detail-1';
+import {MODULE_COPY,MODULE_SLOT_LABELS} from './text.js?v=city-detail-1';
 
 // Fixed world-space slots. x/y are image centres, widths/heights are world
 // pixels; only module IDs are saved, never these coordinates or translated text.
@@ -21,7 +21,7 @@ const placements={
   truth_dock:{requires:[],slots:[slot('truth-dock',180,680,300,'truth_dock',20,{height:190})]},
   city_body:{requires:[],slots:[
     slot('city-outline',800,440,1040,'city_outline',10,{height:690}),
-    slot('aggregates-corner',1045,490,240,'aggregates_corner',22,{height:170}),
+    slot('aggregates-corner',645,245,210,'aggregates_corner',22,{height:148.75}),
   ]},
   six_gates:{requires:['city_body'],slots:[
     // Diagonal sprites stand upright; their painted wall-foot anchors follow
@@ -46,7 +46,6 @@ const placements={
     slot('faculty-faith',250,490,210,'faculty_glow',37,{effect:'faith',requires:['confidence_harbor']}),
     slot('faculty-effort',1310,185,220,'faculty_glow',37,{effect:'effort',requires:['effort_garden']}),
     slot('faculty-wisdom',180,680,205,'faculty_glow',37,{effect:'wisdom',requires:['truth_dock']}),
-    slot('faculty-conditions-link',1280,430,180,'faculty_glow',37,{effect:'conditions',requires:['truth_dock','conditions_wheel']}),
   ]},
   awakening_companions:{requires:['city_body'],inventoryAssetKey:'awakening_companions',slots:[
     slot('awakening-owl',335,140,108,'companion_owl',43,{height:120,actorId:'awakening-owl'}),

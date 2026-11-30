@@ -39,3 +39,5 @@
 預覽不複製主線引擎，亦不寫入完成／seen／pending／2D camera。主線連`/game/?v=music-settings-1&story=required&focus=current#map`，讓原`getRequiredStoryEvent`恢復pending並逐段前進；review使用原catalog reader與collectionReview參數，原bridge再驗資格。這一版不把完整對話搬到3D背景上。
 
 初版驗證記錄在`docs/game3D-validation.json`，三張原始執行截圖留在`review/`。本輪兩點眼驗證在`docs/game3D-dot-eyes-validation.json`，正面／側面近景與iPhone探索尺寸截圖在`review/dot-eyes/`。390×844、390×724及375×667沿用真正探索距離，沒有為截圖放大角色；短畫面遠眼投影寬約3.35–3.71 CSSpx，實際截圖仍能辨認兩點，保留參考比例。Linux Chromium軟體WebGL與WebKitGTK結果不等同Safari實機；沒有以軟體渲染RAF數字宣稱iPad FPS。確切merge SHA、Pages與正式站證據在發布PR。
+
+全地圖美術預覽（2026-11-30）：[/game3D/art-study/?v=full-world-1](https://sutra-zen.github.io/game3D/art-study/?v=full-world-1)；32地標、北方九島／中部六湖／南方橋路、完整分區草木與更蓬鬆的短尾。詳見[本輪範圍](art-study/README.md)及[驗證記錄](../docs/city-full-world-art-validation.json)。

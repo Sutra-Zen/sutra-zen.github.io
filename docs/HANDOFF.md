@@ -1,3 +1,17 @@
+# 城池清晰度／移位與3D完整世界（2026-11-30）
+
+接續PR128 main `4732ff93f98f033a2e8e79f660448705fb981e67`，分支feat/city-full-world-art。作者要求刪城側緣起輪白圈、提高四大庭園解析度、移桌椅生活角到庭園左上與城牆間；並將認可的3D美術樣板擴展成高質感全圖、兩貓尾巴更蓬鬆。此輪2D修改只涉及這三處美術與必要query同步，其餘書文／經文／圖音／故事／進度／PWA保護。
+
+白圈為faculties_links內faculty-conditions-link額外effect slot，已單獨移除。新四大庭園以原atlas頂左格為參考用imagegen重繪，1536×1024 RGBA逐byte保存，SHA `0f5bf30e11b63c8e7341efa33075fb9c68048af72d705e600cef7bc5ebec272d`；舊atlas保留，原logical350×306及世界600×390 slot不變，以等比例imageRect將alpha外框映回，無機械放大／擠壓。生活角由(1045,490),240×170移至(645,245),210×148.75，原五陰觀察角點擊／說明保留。全遊戲依賴query city-detail-1、14reader只同步bridge query；reader-layout query／正文不動。3D journey query同步避免與game-shell載入不同store moduleinstance，存檔schema無變。
+
+獨立`/game3D/art-study/?v=full-world-1`預設展開全圖；原/game3D/預設畫面保持。原1600×900地標座標和32原ID／bookId保持，九北島／中大陸六湖／南公路半島不改輪廓。新增批次真3D屋簷亭、鏡林、花田、竹林、船屋船帆、輪庭、四階谷、驛站、港口、北島小景及四座不同配飾木橋；海上總覽／公路棧台有支承。鏡面為手繪天空貼圖，無即時反射。原島九顆placeholder精確隱藏，其餘地形geometry逐值保持。
+
+全區分枝葉樹與遠近LOD、四區草花／岸石／低坡、原岸線海深atlas、淡水獨立色調和焦點相對薄霧；全景俯角提高、保留北上。樹LOD只有實際換組才更新世界陰影，伴貓仍用原獨立shadow pass。兩尾保持短C中心線／長度，直徑約站.43／跑.38，柔和絨毛起伏／圓鈍端／淡虎斑；站38,744tri、跑23,896tri。原臉貼圖整張保留，共用微毛shader/bump，眼UV不調色、咖啡眼點仍原像素／霧面。全32地標native選單／場景標籤／點選只選取靠近，CTA沿原journeyFor資格；中段逐段／reload pending／合法複習與結局門沿原遊戲。
+
+[本輪驗證](city-full-world-art-validation.json)記錄基準保護、城池多尺寸與WebKitGTK、完整全圖實際截圖／32ID／主線回歸及default像素比較。此前review/capture.json兩張局部樣板證據保留，本輪另存review/full-world/，避免混用來源。完整世界仍屬美術預覽，原岸壁主輪廓保留，尚無角色自由行走；Chromium軟體WebGL與WebKitGTK不是實體Safari或裝置效能。沿既有直接發布授權完成本輪，exact-merge SHA Pages及正常TLS正式站證據記於PR。
+
+---
+
 # game3D獨立美術與圓耳短手角色樣板（2026-11-30）
 
 接續PR127 main `2c0fb98958b3be2fd20954a72d181ae215276623`，分支feat/game3d-art-study。作者提供愛蓮說遊戲截圖，指出地面／植栽／人物質感較細緻，要求能否達到較完整藝術呈現；其後再指出兩貓耳太尖、站貓手臂太長，要求可愛的薩爾達式3D角色方向。本輪在獨立`/game3D/art-study/`實際可操作樣板接入局部美術與圓潤Q版原橘貓造型，不替換原/game3D預設或2D。參考僅來自作者貼圖；外站前次連線403，沒有讀取或複製其程式／素材，也沒有把截圖人物技術當成已驗證事實。

@@ -1,5 +1,11 @@
 # SutraZen project context
 
+## City detail fixes and full-world art preview (2026-11-30)
+
+The city conditions-wheel halo is removed, the central four-element garden uses a native1536×1024 transparent repaint fitted to its original logical slot, and the furniture corner moves to the northwest interior at(645,245),210×148.75. Other city stages/voices stay. Exact cache-query synchronization uses city-detail-1, including the 3D journey helper to share the same store module as the game shell; reader text, source content, music and progress remain.
+
+The opt-in /game3D/art-study/ now opens the whole world, with32 original landmark IDs/coordinates, nine northern islands, six freshwater lakes, southern road/bridges, batched 3D architecture and global foliage/shore detail. Full-world-1 retains the original gameplay handoff and adds a compact all-place selector without automatic entry. Both kitten tails are fuller with soft fur silhouettes; original dot-eye paint is retained. Default3D scenery remains. See [scope](../game3D/art-study/README.md) and [verification](city-full-world-art-validation.json); physical Safari/device performance remains untested.
+
 ## Opt-in art and rounded-character study (2026-11-30)
 
 The separate /game3D/art-study/ route uses the same world, camera presets, controls and original journey handoff, with local painted surfaces/vegetation and rounded chibi character proportions. The author requested more detailed rendering after providing a Lotus-game screenshot, then rounder ears, shorter arms/compact robe and short full tails with soft markings. Study-only runtime geometry, cloned fur/cloth/stone/ground maps, grouped foliage, muted morning light, adaptive haze and an actor-only projected shadow address that feedback. Dot-eye pixels remain protected. The default /game3D/ picture and original 2D sources remain unchanged; default static captures are pixel-identical against PR127 with water time fixed. This is a local art sample, with remaining distant sphere trees and original cliff geometry; it is not a claim to match all reference-game assets or physical Safari performance. See [scope](../game3D/art-study/README.md) and [focused validation](game3D-art-study-validation.json).

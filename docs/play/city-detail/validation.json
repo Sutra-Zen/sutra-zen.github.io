@@ -1,0 +1,359 @@
+{
+  "result": "pass",
+  "baseline": "4732ff93f98f033a2e8e79f660448705fb981e67",
+  "static": {
+    "result": "pass",
+    "baseline": "4732ff93f98f033a2e8e79f660448705fb981e67",
+    "queryOnlyFiles": [
+      "anapana/book/index.html",
+      "eightfold-path/book/index.html",
+      "five-aggregates/book/index.html",
+      "five-roots-powers/book/index.html",
+      "four-fruits-ten-fetters/book/index.html",
+      "four-jhanas/book/index.html",
+      "four-purities-six-recollections/book/index.html",
+      "four-truths/book/index.html",
+      "game/index.html",
+      "iddhipada/book/index.html",
+      "mindfulness/book/index.html",
+      "play/app.js",
+      "play/audio/music.js",
+      "play/city.js",
+      "play/city/city.js",
+      "play/city/index.html",
+      "play/city/inspection.html",
+      "play/city/inspection.js",
+      "play/city/modules/growth.js",
+      "play/city/modules/scene.js",
+      "play/city/modules/store.js",
+      "play/city/thoughts.js",
+      "play/collection/migrations.js",
+      "play/collection/reader-bridge.js",
+      "play/collection/store.js",
+      "play/ending/ending.js",
+      "play/game-shell.js",
+      "play/index.html",
+      "play/journey-save.js",
+      "play/navigation.js",
+      "play/opening/data.js",
+      "play/opening/opening.js",
+      "play/progress.js",
+      "play/prologue/data.js",
+      "play/prologue/prologue.js",
+      "play/reader-bridge.js",
+      "play/route/eligibility.js",
+      "play/route/metadata.js",
+      "play/route/selectors.js",
+      "play/sources.html",
+      "play/story/data.js",
+      "play/story/dialogue.js",
+      "play/story/doubt-stage.js",
+      "play/story/flow.js",
+      "play/story/pending.js",
+      "play/story/store.js",
+      "play/title-review.js",
+      "play/title-screen.js",
+      "play/visual-v2/city-tactics.js",
+      "play/visual-v2/index.html",
+      "play/visual-v2/network.js",
+      "play/visual-v2/preview.js",
+      "play/visual-v2/shelf.html",
+      "play/visual-v2/shelf.js",
+      "play/worldmap-v4/completion-feedback.js",
+      "play/worldmap-v4/data.js",
+      "play/worldmap-v4/harbor-castle.js",
+      "play/worldmap-v4/index.html",
+      "play/worldmap-v4/worldmap.js",
+      "right-effort/book/index.html",
+      "seven-factors/book/index.html",
+      "six-senses/book/index.html",
+      "twelve-links/book/index.html"
+    ],
+    "queryOnlyCount": 63,
+    "unchangedCheckedTrackedFiles": 203,
+    "bookHTMLs": "14 bridge query-only; reader-layout query untouched",
+    "semanticCityFiles": [
+      "play/city/modules/art.js",
+      "play/city/modules/assets/generated-provenance.json",
+      "play/city/modules/catalog.js"
+    ],
+    "semanticCatalog": "Only furniture (1045,490,240x170) -> (645,245,210x148.75), and removed one conditions faculty glow",
+    "originalPNGsByteExact": 14,
+    "newGardenOriginalImagegenBytes": true,
+    "newGardenSHA256": "0f5bf30e11b63c8e7341efa33075fb9c68048af72d705e600cef7bc5ebec272d",
+    "newGardenNaturalAspectPreserved": true,
+    "newGardenViewBoxAndWorldSlot": "legacy 350x306 / 600x390 remain; uniform alpha-contain imageRect fit",
+    "syntaxEntryDiff": "pass"
+  },
+  "chromium": {
+    "result": "pass",
+    "engine": "Chromium size simulation, not physical Safari",
+    "cases": [
+      {
+        "stage": 1,
+        "viewport": [
+          1600,
+          1000
+        ],
+        "garden": {
+          "x": "800px",
+          "y": "440px",
+          "w": "600px",
+          "h": "390px",
+          "src": "http://127.0.0.1:3040/play/city/modules/assets/four-elements-garden-hires-concept.png",
+          "rect": [
+            "1.400450788880562",
+            "45.02479338842977",
+            "385.44252441773097",
+            "256.961682945154"
+          ],
+          "fit": "xMidYMid meet",
+          "viewBox": "20 19 350 306"
+        },
+        "corner": null,
+        "conditionsHaloAbsent": true,
+        "collectionRawUnchanged": true
+      },
+      {
+        "stage": 2,
+        "viewport": [
+          1600,
+          1000
+        ],
+        "garden": {
+          "x": "800px",
+          "y": "440px",
+          "w": "600px",
+          "h": "390px",
+          "src": "http://127.0.0.1:3040/play/city/modules/assets/four-elements-garden-hires-concept.png",
+          "rect": [
+            "1.400450788880562",
+            "45.02479338842977",
+            "385.44252441773097",
+            "256.961682945154"
+          ],
+          "fit": "xMidYMid meet",
+          "viewBox": "20 19 350 306"
+        },
+        "corner": [
+          "645px",
+          "245px",
+          "210px",
+          "148.75px"
+        ],
+        "conditionsHaloAbsent": true,
+        "collectionRawUnchanged": true
+      },
+      {
+        "stage": 7,
+        "viewport": [
+          1164,
+          634
+        ],
+        "garden": {
+          "x": "800px",
+          "y": "440px",
+          "w": "600px",
+          "h": "390px",
+          "src": "http://127.0.0.1:3040/play/city/modules/assets/four-elements-garden-hires-concept.png",
+          "rect": [
+            "1.400450788880562",
+            "45.02479338842977",
+            "385.44252441773097",
+            "256.961682945154"
+          ],
+          "fit": "xMidYMid meet",
+          "viewBox": "20 19 350 306"
+        },
+        "corner": [
+          "645px",
+          "245px",
+          "210px",
+          "148.75px"
+        ],
+        "conditionsHaloAbsent": true,
+        "collectionRawUnchanged": true
+      },
+      {
+        "stage": 14,
+        "viewport": [
+          1600,
+          1000
+        ],
+        "garden": {
+          "x": "800px",
+          "y": "440px",
+          "w": "600px",
+          "h": "390px",
+          "src": "http://127.0.0.1:3040/play/city/modules/assets/four-elements-garden-hires-concept.png",
+          "rect": [
+            "1.400450788880562",
+            "45.02479338842977",
+            "385.44252441773097",
+            "256.961682945154"
+          ],
+          "fit": "xMidYMid meet",
+          "viewBox": "20 19 350 306"
+        },
+        "corner": [
+          "645px",
+          "245px",
+          "210px",
+          "148.75px"
+        ],
+        "conditionsHaloAbsent": true,
+        "collectionRawUnchanged": true
+      },
+      {
+        "stage": 14,
+        "viewport": [
+          1024,
+          768
+        ],
+        "garden": {
+          "x": "800px",
+          "y": "440px",
+          "w": "600px",
+          "h": "390px",
+          "src": "http://127.0.0.1:3040/play/city/modules/assets/four-elements-garden-hires-concept.png",
+          "rect": [
+            "1.400450788880562",
+            "45.02479338842977",
+            "385.44252441773097",
+            "256.961682945154"
+          ],
+          "fit": "xMidYMid meet",
+          "viewBox": "20 19 350 306"
+        },
+        "corner": [
+          "645px",
+          "245px",
+          "210px",
+          "148.75px"
+        ],
+        "conditionsHaloAbsent": true,
+        "collectionRawUnchanged": true
+      },
+      {
+        "stage": 14,
+        "viewport": [
+          390,
+          844
+        ],
+        "garden": {
+          "x": "800px",
+          "y": "440px",
+          "w": "600px",
+          "h": "390px",
+          "src": "http://127.0.0.1:3040/play/city/modules/assets/four-elements-garden-hires-concept.png",
+          "rect": [
+            "1.400450788880562",
+            "45.02479338842977",
+            "385.44252441773097",
+            "256.961682945154"
+          ],
+          "fit": "xMidYMid meet",
+          "viewBox": "20 19 350 306"
+        },
+        "corner": [
+          "645px",
+          "245px",
+          "210px",
+          "148.75px"
+        ],
+        "conditionsHaloAbsent": true,
+        "collectionRawUnchanged": true
+      }
+    ],
+    "errors": []
+  },
+  "webkitGTK": {
+    "result": "pass",
+    "engine": "WebKitGTK, not physical Safari",
+    "base": "http://127.0.0.1:3041",
+    "acceptInsecureCerts": false,
+    "cases": [
+      {
+        "stage": 2,
+        "conditionsGlowAbsent": true,
+        "garden": {
+          "h": 256.961682945154,
+          "fit": "xMidYMid meet",
+          "w": 385.44252441773097,
+          "url": "http://127.0.0.1:3041/play/city/modules/assets/four-elements-garden-hires-concept.png"
+        },
+        "furniture": [
+          "645px",
+          "245px",
+          "210px",
+          "148.75px"
+        ],
+        "originalCollectionRawUnchanged": true,
+        "requestedViewport": [
+          1164,
+          634
+        ],
+        "viewport": [
+          1164,
+          634
+        ],
+        "screenshot": "stage-2-1164x634.png"
+      },
+      {
+        "stage": 14,
+        "conditionsGlowAbsent": true,
+        "garden": {
+          "h": 256.961682945154,
+          "fit": "xMidYMid meet",
+          "w": 385.44252441773097,
+          "url": "http://127.0.0.1:3041/play/city/modules/assets/four-elements-garden-hires-concept.png"
+        },
+        "furniture": [
+          "645px",
+          "245px",
+          "210px",
+          "148.75px"
+        ],
+        "originalCollectionRawUnchanged": true,
+        "requestedViewport": [
+          1164,
+          634
+        ],
+        "viewport": [
+          1164,
+          634
+        ],
+        "screenshot": "stage-14-1164x634.png"
+      },
+      {
+        "stage": 14,
+        "conditionsGlowAbsent": true,
+        "garden": {
+          "h": 256.961682945154,
+          "fit": "xMidYMid meet",
+          "w": 385.44252441773097,
+          "url": "http://127.0.0.1:3041/play/city/modules/assets/four-elements-garden-hires-concept.png"
+        },
+        "furniture": [
+          "645px",
+          "245px",
+          "210px",
+          "148.75px"
+        ],
+        "originalCollectionRawUnchanged": true,
+        "requestedViewport": [
+          390,
+          844
+        ],
+        "viewport": [
+          447,
+          844
+        ],
+        "screenshot": "stage-14-447x844.png"
+      }
+    ],
+    "viewportNote": "WebKitGTK has a 447px minimum viewport width in this desktop container; the requested 390px portrait resolves to 447px. Chromium separately checks exact390px. No physical Safari claim."
+  },
+  "screenshot": "city-final.png",
+  "limits": "Viewport simulation and WebKitGTK, not physical iPad/iPhone Safari. GTK phone window has actual447px minimum; exact390px tested separately in Chromium."
+}

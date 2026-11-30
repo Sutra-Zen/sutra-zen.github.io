@@ -58,18 +58,24 @@ export function applyArtCharacters(THREE, { kitten, companionGroup }) {
   }
   function curveLine(points, radius = .0045) { return new THREE.TubeGeometry(new THREE.CatmullRomCurve3(points.map(p => V(...p))), 12, radius, 5, false); }
   function catTail(points, rootRadius, fullRadius, tipRadius) {
-    const rows = 54, radial = 22, curve = new THREE.CatmullRomCurve3(points.map(p => V(...p))), frames = curve.computeFrenetFrames(rows, false);
+    const rows = 58, radial = 32, curve = new THREE.CatmullRomCurve3(points.map(p => V(...p))), frames = curve.computeFrenetFrames(rows, false);
     const positions = [], uv = [], indices = [], ease = x => x * x * (3 - 2 * x);
     for (let i = 0; i <= rows; i++) {
       const t = i / rows, center = curve.getPointAt(t);
       const radius = t < .20 ? THREE.MathUtils.lerp(rootRadius, fullRadius, ease(t / .20))
         : t < .79 ? THREE.MathUtils.lerp(fullRadius, tipRadius, ease((t - .20) / .59))
         : tipRadius * Math.sqrt(Math.max(0, 1 - Math.pow((t - .79) / .21, 2)));
-      // The final fifth is a rounded cap. A linear radius taper would produce
-      // the pointed thin hook that made the previous tail feel reptilian.
+      // Keep the short C-shaped core, with a full, softly uneven fur envelope.
+      // Broad, shallow overlapping lobes give the silhouette a plush edge from
+      // every side; there are no individual spikes, added cards or rigid rings.
+      // Both the root and the rounded final cap stay smooth at the joins.
+      const loft = Math.sin(Math.PI * t) ** .7;
       for (let j = 0; j <= radial; j++) {
         const a = j / radial * Math.PI * 2;
-        const p = center.clone().addScaledVector(frames.normals[i], Math.cos(a) * radius).addScaledVector(frames.binormals[i], Math.sin(a) * radius);
+        const furLoft = 1 + loft * (.038 * Math.sin(4 * a + 1.4 * Math.sin(t * 7.3))
+          + .020 * Math.sin(7 * a - t * 5.7) + .024 * Math.sin(t * 22.5 + a * 2));
+        const r = radius * furLoft;
+        const p = center.clone().addScaledVector(frames.normals[i], Math.cos(a) * r).addScaledVector(frames.binormals[i], Math.sin(a) * r);
         positions.push(...p.toArray()); uv.push(j / radial, t);
         if (i < rows && j < radial) { const n = i * (radial + 1) + j, next = n + radial + 1; indices.push(n, n + 1, next, n + 1, next + 1, next); }
       }
@@ -82,22 +88,33 @@ export function applyArtCharacters(THREE, { kitten, companionGroup }) {
   function tailPaint() {
     if (typeof document === 'undefined') return null;
     const canvas = document.createElement('canvas'); canvas.width = 256; canvas.height = 512; const c = canvas.getContext('2d');
-    const base = c.createLinearGradient(0, 0, 0, 512); base.addColorStop(0, '#f5bb6e'); base.addColorStop(.32, '#eda64d'); base.addColorStop(1, '#e7a049'); c.fillStyle = base; c.fillRect(0, 0, 256, 512);
+    const base = c.createLinearGradient(0, 0, 0, 512); base.addColorStop(0, '#f8c27d'); base.addColorStop(.32, '#efae5b'); base.addColorStop(1, '#e9a951'); c.fillStyle = base; c.fillRect(0, 0, 256, 512);
+    const warmLoft = c.createLinearGradient(0, 0, 256, 0); warmLoft.addColorStop(0, 'rgba(255,224,170,.12)'); warmLoft.addColorStop(.38, 'rgba(255,239,197,.23)'); warmLoft.addColorStop(.72, 'rgba(228,147,57,.03)'); warmLoft.addColorStop(1, 'rgba(255,224,170,.12)'); c.fillStyle = warmLoft; c.fillRect(0, 0, 256, 512);
     // Broad broken tabby saddles, with staggered ends; no uniform closed rings.
     for (const [y, from, to, width, drift] of [[100, -25, 194, 49, 13], [258, 37, 284, 56, -16], [408, -32, 158, 46, 18]]) {
-      c.fillStyle = 'rgba(164,95,37,.67)'; c.beginPath(); c.moveTo(from, y - width / 2);
+      c.fillStyle = 'rgba(164,95,37,.59)'; c.beginPath(); c.moveTo(from, y - width / 2);
       c.bezierCurveTo(from + 55, y - width / 2 - 15, to - 58, y + drift - width / 2 + 12, to, y + drift - width / 2);
       c.quadraticCurveTo(to + 20, y + drift, to - 2, y + drift + width / 2);
       c.bezierCurveTo(to - 65, y + drift + width / 2 + 8, from + 53, y + width / 2 - 10, from, y + width / 2); c.closePath(); c.fill();
     }
     let seed = 891211; const random = () => { seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0; return seed / 4294967296; };
-    c.lineWidth = .6; c.lineCap = 'round';
-    for (let n = 0; n < 12500; n++) { const x = random() * 256, y = random() * 512; c.strokeStyle = n % 3 ? 'rgba(255,232,190,.12)' : 'rgba(125,72,28,.07)'; c.beginPath(); c.moveTo(x, y); c.lineTo(x + (random() - .5) * 2, y + 2 + random() * 5); c.stroke(); }
+    c.lineWidth = .65; c.lineCap = 'round';
+    for (let n = 0; n < 13500; n++) {
+      const x = random() * 256, y = random() * 512, drift = Math.sin(y * .016 + x * .018) * 1.5;
+      c.strokeStyle = n % 3 ? 'rgba(255,237,200,.18)' : 'rgba(133,79,32,.07)';
+      c.beginPath(); c.moveTo(x, y); c.quadraticCurveTo(x + drift, y + 2, x + drift + (random() - .5) * 2, y + 3 + random() * 5); c.stroke();
+    }
+    // Longer light fibres soften the band edges instead of adding dark seams.
+    c.lineWidth = .5;
+    for (let n = 0; n < 2400; n++) {
+      const x = random() * 256, y = random() * 512; c.strokeStyle = 'rgba(255,230,185,.13)';
+      c.beginPath(); c.moveTo(x, y); c.quadraticCurveTo(x + 2, y + 5, x + (random() - .5) * 4, y + 8 + random() * 6); c.stroke();
+    }
     const map = new THREE.CanvasTexture(canvas); map.colorSpace = THREE.SRGBColorSpace; map.anisotropy = 4; return map;
   }
   const paintedTail = tailPaint();
   function replaceTail(node, geometry) {
-    replace(node, geometry, 'short full cat tail with a rounded end');
+    replace(node, geometry, 'short fluffy cat tail with a soft lofted silhouette and rounded end');
     node.material = node.material.clone(); node.material.name = 'soft irregular orange-tabby tail';
     node.material.color.set('#ffffff'); node.material.map = paintedTail; node.material.roughness = 1; node.material.metalness = 0; node.material.needsUpdate = true;
   }
@@ -139,7 +156,7 @@ export function applyArtCharacters(THREE, { kitten, companionGroup }) {
     const body = byName('continuous folded golden robe')[0]; if (body) replace(body, compactRobe(), 'compact continuous robe with a round hem');
     const compactY = y => .17 + (y - .205) * .90;
     for (const name of ['ivory inner V collar', 'overlapping diagonal robe lapel', 'underlapping robe collar', 'stitched lapel edge']) for (const node of byName(name)) mapGeometry(node, (x, y, z) => [x, compactY(y), z * 1.08], 'collar follows compact torso');
-    for (const node of byName('curved tapering ringed tail')) replaceTail(node, catTail([[.22, .36, -.235], [.43, .37, -.35], [.63, .49, -.355], [.70, .69, -.31], [.65, .875, -.27], [.535, .94, -.245]], .135, .165, .132));
+    for (const node of byName('curved tapering ringed tail')) replaceTail(node, catTail([[.22, .36, -.235], [.43, .37, -.35], [.63, .49, -.355], [.70, .69, -.31], [.65, .875, -.27], [.535, .94, -.245]], .135, .215, .168));
     for (const [i, sleeve] of byName('soft tapered robe sleeve').entries()) {
       const side = i ? 1 : -1;
       replace(sleeve, sweep([[side * .23, 1.18, .01], [side * .35, 1.08, .055], [side * .415, .955, .17], [side * .35, .875, .31], [side * .255, .88, .405]], [.035, .17, .18, .145, .102], 30, 20), 'short bent sleeve, shoulder to abdomen');
@@ -160,7 +177,7 @@ export function applyArtCharacters(THREE, { kitten, companionGroup }) {
     }
   }
   companionGroup?.traverse(node => {
-    if (node.isMesh && node.name === 'curved tapered striped tail') replaceTail(node, catTail([[0, -.02, .03], [.05, .10, -.18], [.10, .29, -.30], [.085, .49, -.285], [.02, .615, -.18], [-.045, .635, -.06]], .12, .144, .112));
+    if (node.isMesh && node.name === 'curved tapered striped tail') replaceTail(node, catTail([[0, -.02, .03], [.05, .10, -.18], [.10, .29, -.30], [.085, .49, -.285], [.02, .615, -.18], [-.045, .635, -.06]], .12, .190, .145));
   });
   function stats(group) {
     if (!group) return null;

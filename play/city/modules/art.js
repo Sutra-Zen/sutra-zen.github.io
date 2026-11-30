@@ -2,7 +2,7 @@
 // Geometry uses source-image pixels, or a legacy display plane with imageRect.
 // All labels live in HTML, not this art.
 const resolveAsset = path => new URL(path, import.meta.url).href;
-export const ART_VERSION = '2026-11-30-north-city-1';
+export const ART_VERSION = '2026-11-30-city-detail-1';
 export const WORLD_SIZE = Object.freeze({width:1600,height:900});
 export const ART_MANIFEST = Object.freeze({
   "ground": {
@@ -192,6 +192,19 @@ export const ART_MANIFEST = Object.freeze({
       0,
       255
     ]
+  },
+  "four_elements_garden": {
+    "path": "assets/four-elements-garden-hires-concept.png",
+    "width": 1536,
+    "height": 1024,
+    "mode": "RGBA",
+    "bytes": 3276417,
+    "sha256": "0f5bf30e11b63c8e7341efa33075fb9c68048af72d705e600cef7bc5ebec272d",
+    "originalOutput": "/workspace/generated_images/exec-ea2cdcee-9c90-4751-9749-03605da6ae82.png",
+    "alphaExtrema": [
+      0,
+      254
+    ]
   }
 });
 const spriteRecords = {
@@ -334,7 +347,7 @@ const spriteRecords = {
     ]
   },
   "base_garden": {
-    "asset": "buildings",
+    "asset": "four_elements_garden",
     "x": 20,
     "y": 19,
     "w": 350,
@@ -346,15 +359,22 @@ const spriteRecords = {
     "cellRect": [
       0,
       0,
-      384,
-      341
+      1536,
+      1024
     ],
     "alpha32Bounds": [
-      28,
-      27,
-      362,
-      317
-    ]
+      106,
+      4,
+      1437,
+      1008
+    ],
+    "imageRect": {
+      "x": 1.400450788880562,
+      "y": 45.02479338842977,
+      "width": 385.44252441773097,
+      "height": 256.961682945154,
+      "preserveAspectRatio": "xMidYMid meet"
+    }
   },
   "city_outline": {
     "asset": "city_wall",

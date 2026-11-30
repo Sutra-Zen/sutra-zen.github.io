@@ -1,0 +1,707 @@
+{
+  "result": "pass",
+  "date": "2026-11-30",
+  "baseline": "4732ff93f98f033a2e8e79f660448705fb981e67",
+  "scope": "Three requested city-art fixes and opt-in full-world3D preview. Original default3D scenery preserved; original books/story/progress/audio/PWA preserved apart from exact city cache queries.",
+  "routes": {
+    "city": "/game/?v=city-detail-1#city",
+    "fullWorld": "/game3D/art-study/?v=full-world-1"
+  },
+  "sourceSHA256": {
+    "game3D/art-study/actor-shadow.js": "6471675faa5db8be0f2392951a209699ca5f330db143e644cb1fb98b27ed5404",
+    "game3D/art-study/boot.js": "ebef1081d8f403b6889e23186eafdf3f8eae716849b9a0b8a79b4782ec63049f",
+    "game3D/art-study/characters.js": "a53c221731e1ff23e624bd5bff6c4cedb1358e23791536ec258cc62394d48d0d",
+    "game3D/art-study/environment.js": "294f347ac92619c4a72602dfdb568ad170d8332152fe73f97d039f21282f19dd",
+    "game3D/art-study/index.html": "8f90d2160a5a25925bb13f94c6e4e8808edff7627480d1318c355c857adc8693",
+    "game3D/art-study/landmarks.js": "267e648175b0421e349056a452502ce72d5160d6cd25dcb65bb2c3cac9e462d8",
+    "game3D/art-study/materials.js": "64863a31e9eb1151dee73dde0399b024996ff29f6df620ae92dacb48b7af3ede",
+    "game3D/art-study/presentation.js": "17d4a0a59b171ad1d8dbdb0350e04c0cdef636b1aabf24710c6d2639570966c7",
+    "game3D/art-study/world-environment.js": "11d9b606bd52759ab0d5fbb7dafd66a754090fa03c4c5075b8be4d22374aa090",
+    "game3D/art-study/world-study.css": "8c11d05c290182fbb7718331e507be24bddf1c8ec10044e1128a8f18ce2f648d",
+    "game3D/journey.js": "22bccc90820decdf88a08d5448313f52627f8132024282398c71d0af4f2c4535",
+    "game3D/preview.js": "a48fa700b3c44f2174359f09e04166644b14624df78b750f50a5b1dc2c4e9d45"
+  },
+  "city": {
+    "evidence": "play/city-detail/validation.json",
+    "screenshot": "play/city-detail/city-final.png",
+    "halo": "Only faculty-conditions-link CSS-effect slot removed. Existing wheel PNG and other effects unchanged.",
+    "garden": {
+      "file": "../play/city/modules/assets/four-elements-garden-hires-concept.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "SHA256": "0f5bf30e11b63c8e7341efa33075fb9c68048af72d705e600cef7bc5ebec272d",
+      "source": "Native imagegen repaint using original buildings atlas top-left garden; original output copied byte-exact.",
+      "logicalSprite": [
+        350,
+        306
+      ],
+      "worldSlot": [
+        600,
+        390
+      ],
+      "display": "Uniform imageRect alpha-bound fit, no aspect distortion; old atlas retained."
+    },
+    "furniture": {
+      "old": [
+        1045,
+        490,
+        240,
+        170
+      ],
+      "new": [
+        645,
+        245,
+        210,
+        148.75
+      ],
+      "meaning": "Northwest interior between garden and wall; original Five Aggregates observation action retained."
+    },
+    "ChromiumCases": 6,
+    "WebKitGTKCases": 3,
+    "webkitViewportNote": "GTK actual portrait width447, requested390; exact390×844 covered separately in Chromium.",
+    "progressRawBytes": "unchanged in city inspection cases"
+  },
+  "fullWorld": {
+    "landmarks": {
+      "kind": "complete world sculpted architecture",
+      "landmarks": 32,
+      "originalCoordinates": true,
+      "hiddenIslandPlaceholders": 9,
+      "drawObjects": 20,
+      "triangles": 187304,
+      "byLandmark": {
+        "harbor": 5944,
+        "awakening_overview": 1180,
+        "faculties_overview": 1180,
+        "mindfulness-awakening": 2500,
+        "effort-awakening": 5060,
+        "concentration-awakening-group": 1952,
+        "discrimination-awakening": 23472,
+        "faith-root-power": 3672,
+        "mindfulness-root-power": 1044,
+        "effort-root-power": 1892,
+        "concentration-root-power": 4220,
+        "wisdom-root-power": 672,
+        "confidence_lagoon": 7376,
+        "mindfulness_pavilion": 5520,
+        "inversion_grove": 5860,
+        "effort_garden": 27664,
+        "wholesome_lake": 5440,
+        "breathing_grove": 13688,
+        "endeavor_boathouse": 3792,
+        "jhana_water_garden": 3948,
+        "aggregates_lake": 960,
+        "senses_lake": 3136,
+        "dependent_origination_court": 13524,
+        "fruition_valley": 11568,
+        "path_station": 6488,
+        "path_road": 1452,
+        "path_bridge_mindfulness": 5684,
+        "path_bridge_effort_ethics": 7912,
+        "path_bridge_concentration": 5432,
+        "path_bridge_wisdom": 5072
+      },
+      "materials": 20,
+      "externalAssets": false
+    },
+    "geography": {
+      "landRegions": 12,
+      "northIslands": 9,
+      "lakeHoles": 6,
+      "terrainSurfaces": 19,
+      "shoreSamples": 1225,
+      "source": "read-only existing world shape paths and baked heights"
+    },
+    "environment": {
+      "kind": "full-world-illustrated-environment",
+      "version": "full-world-1",
+      "groundPlaneY": 1.024,
+      "geographyMask": "same original world shape paths and six lake holes; no geography edits",
+      "treeAnchorsReused": 100,
+      "originalTreeCount": 140,
+      "treeReplacements": 162,
+      "relocatedTrees": 40,
+      "removedTrees": 0,
+      "addedRoadTrees": 22,
+      "treeVariants": 3,
+      "heroGrassClumps": 270,
+      "worldGrassClumps": 1187,
+      "flowers": 206,
+      "pebbles": 111,
+      "pavers": 5,
+      "lowMeadowBanks": 10,
+      "biomes": {
+        "mainland": {
+          "kind": "mainland",
+          "grass": 600,
+          "flowers": 60
+        },
+        "peninsula": {
+          "kind": "peninsula",
+          "grass": 290,
+          "flowers": 25
+        },
+        "harbor": {
+          "kind": "harbor",
+          "grass": 45,
+          "flowers": 6
+        },
+        "north-island-0": {
+          "kind": "island",
+          "grass": 28,
+          "flowers": 7
+        },
+        "north-island-1": {
+          "kind": "island",
+          "grass": 28,
+          "flowers": 7
+        },
+        "north-island-2": {
+          "kind": "island",
+          "grass": 28,
+          "flowers": 7
+        },
+        "north-island-3": {
+          "kind": "island",
+          "grass": 28,
+          "flowers": 7
+        },
+        "north-island-4": {
+          "kind": "island",
+          "grass": 28,
+          "flowers": 7
+        },
+        "north-island-5": {
+          "kind": "island",
+          "grass": 28,
+          "flowers": 7
+        },
+        "north-island-6": {
+          "kind": "island",
+          "grass": 28,
+          "flowers": 7
+        },
+        "north-island-7": {
+          "kind": "island",
+          "grass": 28,
+          "flowers": 7
+        },
+        "north-island-8": {
+          "kind": "island",
+          "grass": 28,
+          "flowers": 7
+        }
+      },
+      "triangles": 122034,
+      "drawObjects": 26,
+      "treeLOD": {
+        "near": 0,
+        "far": 162,
+        "updates": 0,
+        "phone": false,
+        "worldFixedLeaves": true
+      },
+      "geography": {
+        "landRegions": 12,
+        "northIslands": 9,
+        "lakeHoles": 6,
+        "terrainSurfaces": 19,
+        "shoreSamples": 1225,
+        "source": "read-only existing world shape paths and baked heights"
+      },
+      "shore": {
+        "seaSegments": 1012,
+        "freshSegments": 213,
+        "triangles": 4878,
+        "drawObjects": 3,
+        "geographyChanged": false
+      }
+    },
+    "materials": {
+      "style": "painted-natural-storybook-surfaces",
+      "generatedTextures": 37,
+      "textureObjects": 49,
+      "clonedMaterials": 67,
+      "replacedMaterialSlots": 304,
+      "geometryChanged": false,
+      "externalAssets": false,
+      "eyeChecks": [
+        {
+          "role": "fur original paint retained",
+          "sourceTexture": "0fc4dc12-8c15-4e1f-abe8-260639dff823",
+          "protectedPixels": 524288,
+          "changedProtectedPixels": 0,
+          "bumpNeutralAtEyes": true,
+          "method": "original face CanvasTexture unchanged; detail modulation masked in face UV window"
+        },
+        {
+          "role": "fur original paint retained",
+          "sourceTexture": "9c2e124b-fb88-497b-9362-cd7f3ccda386",
+          "protectedPixels": 524288,
+          "changedProtectedPixels": 0,
+          "bumpNeutralAtEyes": true,
+          "method": "original face CanvasTexture unchanged; detail modulation masked in face UV window"
+        }
+      ],
+      "allProtectedEyePixelsExact": true,
+      "coastDepthAtlas": {
+        "regions": 12,
+        "size": [
+          768,
+          480
+        ],
+        "maxShallowDistance": 5.5,
+        "source": "original world extrusion shape coastlines, including islands and lake holes"
+      },
+      "landmarkMaterialSlots": 10,
+      "biomeMaterialSlots": {
+        "islands": 9,
+        "mainland": 1,
+        "south": 1,
+        "harbor": 1
+      },
+      "roughness": "matte fur/cloth/sandstone; subdued water",
+      "grassAverage": "#8b976d",
+      "retainedOriginalPaintMaps": 5,
+      "sharedFurTemplates": 4,
+      "textureMemoryEstimateMiB": 45.2
+    },
+    "presentation": {
+      "direction": "warm painted storybook morning",
+      "exposure": 1,
+      "hemisphere": 1.15,
+      "sun": 2.6,
+      "fill": 0.5,
+      "fog": {
+        "near": 150.0739400581859,
+        "far": 674.0739400581859,
+        "focusDistance": 174.0739400581859,
+        "mode": "focus-relative thin atmosphere"
+      },
+      "sky": "procedural sky/cloud wash; all land and characters remain geometry",
+      "overviewBlend": 0.6059663336565884
+    },
+    "scopeDetails": [
+      "Original1600×900 coordinates and32 visible landmark IDs/book relations preserved.",
+      "Nine northern islands, mainland with six lakes, southern Eightfold peninsula retain native shape paths and ground positions.",
+      "True-volume batched roofs/pavilions/bamboo/flowerbeds/boathouse/ship/wheel court/valley/station/harbor/four distinct bridges.",
+      "Original140 trees replaced with leafy branched LOD variants; added road trees and all-region grasses, flowers, low banks, shoreline layers.",
+      "Sea-depth colour uses original coast atlas; freshwater stays separate.",
+      "Mirror surfaces use painted sky maps, not live scene reflection.",
+      "Compact all-place native selector and selected-first collision-free labels; only explicit journey CTA enters dialogue/book."
+    ],
+    "fullWorldCamera": "Study overview only: direction(0,1.35,1), fit margin1.06. Original default overview direction/margin unchanged."
+  },
+  "tails": {
+    "result": "pass",
+    "source": "game3D/art-study/characters.js",
+    "sha256": "a53c221731e1ff23e624bd5bff6c4cedb1358e23791536ec258cc62394d48d0d",
+    "triangles": {
+      "standing": 38744,
+      "running": 23896
+    },
+    "meshes": {
+      "standing": 37,
+      "running": 19
+    },
+    "tails": {
+      "centerlinesAndLength": "unchanged",
+      "standingFullDiameter": 0.43,
+      "runningFullDiameter": 0.38,
+      "silhouette": "continuous low-amplitude soft loft, smooth root and rounded cap",
+      "materials": "warmer soft fur flow and lighter broad broken tabby bands"
+    },
+    "actualRenderedViews": [
+      "front",
+      "quarter",
+      "side",
+      "standing-side",
+      "running-side",
+      "standing-back",
+      "running-back",
+      "phone-explore",
+      "phone-map-size"
+    ],
+    "visuallyInspected": [
+      "running-side",
+      "standing-back",
+      "phone-map-size"
+    ],
+    "faceGeometryAndPaintedEyePixels": "unchanged in every rendered view",
+    "geometryAllFinite": true,
+    "footClearance": "node gait samples .00/.18/.36/.54/.72 passed minY >= -.001",
+    "originalDefaultModelSourcesByteExact": true,
+    "javascriptErrors": [],
+    "engine": "Chromium ANGLE SwiftShader software rendering, not physical Safari"
+  },
+  "finalActorShadow": {
+    "desktop": {
+      "kind": "actual animated-mesh directional projection",
+      "resolution": 512,
+      "maximumUpdatesPerSecond": 20,
+      "actorMeshes": 19,
+      "updates": 1,
+      "lastDrawCalls": 19,
+      "lastTriangles": 23896,
+      "worldShadowSettingsUnchanged": true,
+      "usesBlob": false,
+      "receiverY": 1.0290000000000001
+    },
+    "phone": {
+      "kind": "actual animated-mesh directional projection",
+      "resolution": 256,
+      "maximumUpdatesPerSecond": 14.999999999999998,
+      "actorMeshes": 19,
+      "updates": 1,
+      "lastDrawCalls": 19,
+      "lastTriangles": 23896,
+      "worldShadowSettingsUnchanged": true,
+      "usesBlob": false,
+      "receiverY": 1.0290000000000001
+    },
+    "implementation": "Original independent directional silhouette pass unchanged; proxy uses final23,896-triangle running kitten."
+  },
+  "capturedExecution": {
+    "record": "../game3D/art-study/review/full-world/capture.json",
+    "engine": "Chromium ANGLE SwiftShader software WebGL; viewport/touch emulation, not physical Safari or device performance",
+    "screenshots": [
+      {
+        "file": "world-overview.png",
+        "case": "full map, north up",
+        "viewport": {
+          "width": 1180,
+          "height": 820
+        },
+        "sha256": "5c114ba114b5efc72dceb31be400e69ec89060856f62139dafb9aa6c72e32bea"
+      },
+      {
+        "file": "mainland-pavilion.png",
+        "case": "mindfulness_pavilion",
+        "viewport": {
+          "width": 1180,
+          "height": 820
+        },
+        "sha256": "fa51aca6e7ce8e069b28ae7ea281036ce8473de840dd0fb812645495bf627f52"
+      },
+      {
+        "file": "northern-island.png",
+        "case": "concentration-awakening-group",
+        "viewport": {
+          "width": 1180,
+          "height": 820
+        },
+        "sha256": "6fb2bad91f1fee9b5c7ad5c31e9123031fa64edf88b10ea9eb6ba084ec8a2328"
+      },
+      {
+        "file": "southern-bridge.png",
+        "case": "path_bridge_mindfulness",
+        "viewport": {
+          "width": 1180,
+          "height": 820
+        },
+        "sha256": "49aeaef6f06039fa6dbc6bf2d5a770d53a6e4fc9c8cf853fa9f6c4ddcb0ca226"
+      },
+      {
+        "file": "ruin-close.png",
+        "case": "rounded ears, short arms, fluffy tails and thick wheel",
+        "viewport": {
+          "width": 1180,
+          "height": 820
+        },
+        "sha256": "6cf0331bfd486e3963bc3d0fa8f0bfd72c6ffad8f34096068352f1deed48f024"
+      },
+      {
+        "file": "phone-overview.png",
+        "case": "full map, north up",
+        "viewport": {
+          "width": 390,
+          "height": 724
+        },
+        "sha256": "fc20effa8a22e4fd089720bdd3c60ffb24d4f5ecff96a05d671d234cbd6bf75c"
+      },
+      {
+        "file": "phone-explore.png",
+        "case": "same exploration distance with fluffy tails",
+        "viewport": {
+          "width": 390,
+          "height": 724
+        },
+        "sha256": "529572311cd648a2cae480155aca25b491c4db36433fc68aa16e97e653e295ba"
+      }
+    ],
+    "checks": 35,
+    "landmarkSelectionCases": 32,
+    "sourceHashesStableDuringRun": true,
+    "labelCollisions": 0,
+    "gestureGuard": "Drag changes camera without selecting/entering; original rights raw bytes unchanged.",
+    "errors": {
+      "javascript": [],
+      "http": [],
+      "console": []
+    },
+    "softwareStartupObservations": [
+      {
+        "viewport": [
+          1180,
+          820
+        ],
+        "coldSoftwareReadySeconds": 8.064
+      },
+      {
+        "viewport": [
+          390,
+          724
+        ],
+        "coldSoftwareReadySeconds": 5.784
+      }
+    ]
+  },
+  "independentFlow": {
+    "result": "pass",
+    "engine": "Linux Chromium with ANGLE SwiftShader software WebGL; normal native controls",
+    "cases": [
+      {
+        "flow": "explicit-ruin-CTA-original-mainline-refresh",
+        "href": "/game/?v=city-detail-1&story=required&focus=current#map",
+        "first": "four-truths.enter.01",
+        "second": "four-truths.doubt-at-gate.01",
+        "refreshResumesSameSegment": true,
+        "middleCannotDismiss": true,
+        "nextStep": "four-truths.doubt-at-gate.02",
+        "collectionBytesUnchanged": true,
+        "allFourOriginalEntrySegmentsBeforeReader": true,
+        "enteredOriginalReaderMode": "mainline",
+        "noCompletionAwarded": true
+      },
+      {
+        "flow": "completed-first-book-qualified-original-review",
+        "href": "http://127.0.0.1:3040/four-truths/book/?collection=1&collectionReview=1&collectionReturn=game&collectionStory=city-detail-1&collectionPage=0",
+        "mode": "review",
+        "completionSetUnchanged": true
+      },
+      {
+        "flow": "bottom-city-shelf-original-functions",
+        "city": "http://127.0.0.1:3040/play/city/?v=city-detail-1#city",
+        "shelf": "http://127.0.0.1:3040/play/visual-v2/shelf.html?v=city-detail-1#shelf",
+        "returnMapIs2D": true,
+        "note": "Existing city/shelf keep original 2D return routes; no persistent 3D preference added."
+      }
+    ],
+    "javascriptErrors": [],
+    "httpErrors": [],
+    "sourceAtStart": {
+      "game3D/art-study/actor-shadow.js": "6471675faa5db8be0f2392951a209699ca5f330db143e644cb1fb98b27ed5404",
+      "game3D/art-study/boot.js": "ebef1081d8f403b6889e23186eafdf3f8eae716849b9a0b8a79b4782ec63049f",
+      "game3D/art-study/characters.js": "a53c221731e1ff23e624bd5bff6c4cedb1358e23791536ec258cc62394d48d0d",
+      "game3D/art-study/environment.js": "294f347ac92619c4a72602dfdb568ad170d8332152fe73f97d039f21282f19dd",
+      "game3D/art-study/index.html": "8f90d2160a5a25925bb13f94c6e4e8808edff7627480d1318c355c857adc8693",
+      "game3D/art-study/landmarks.js": "267e648175b0421e349056a452502ce72d5160d6cd25dcb65bb2c3cac9e462d8",
+      "game3D/art-study/materials.js": "64863a31e9eb1151dee73dde0399b024996ff29f6df620ae92dacb48b7af3ede",
+      "game3D/art-study/presentation.js": "17d4a0a59b171ad1d8dbdb0350e04c0cdef636b1aabf24710c6d2639570966c7",
+      "game3D/art-study/world-environment.js": "11d9b606bd52759ab0d5fbb7dafd66a754090fa03c4c5075b8be4d22374aa090",
+      "game3D/art-study/world-study.css": "8c11d05c290182fbb7718331e507be24bddf1c8ec10044e1128a8f18ce2f648d",
+      "game3D/journey.js": "22bccc90820decdf88a08d5448313f52627f8132024282398c71d0af4f2c4535",
+      "game3D/preview.js": "a48fa700b3c44f2174359f09e04166644b14624df78b750f50a5b1dc2c4e9d45"
+    },
+    "all32IndependentRootCaptureAudit": {
+      "path": "game3D/art-study/review/full-world/capture.json",
+      "result": "pass",
+      "sourceBytesMatch": true,
+      "notRepeated": "Root capture already exercised all 32 native picker selections, coordinates, label collisions, and raw progress checks."
+    },
+    "sourceAtEnd": {
+      "game3D/art-study/actor-shadow.js": "6471675faa5db8be0f2392951a209699ca5f330db143e644cb1fb98b27ed5404",
+      "game3D/art-study/boot.js": "ebef1081d8f403b6889e23186eafdf3f8eae716849b9a0b8a79b4782ec63049f",
+      "game3D/art-study/characters.js": "a53c221731e1ff23e624bd5bff6c4cedb1358e23791536ec258cc62394d48d0d",
+      "game3D/art-study/environment.js": "294f347ac92619c4a72602dfdb568ad170d8332152fe73f97d039f21282f19dd",
+      "game3D/art-study/index.html": "8f90d2160a5a25925bb13f94c6e4e8808edff7627480d1318c355c857adc8693",
+      "game3D/art-study/landmarks.js": "267e648175b0421e349056a452502ce72d5160d6cd25dcb65bb2c3cac9e462d8",
+      "game3D/art-study/materials.js": "64863a31e9eb1151dee73dde0399b024996ff29f6df620ae92dacb48b7af3ede",
+      "game3D/art-study/presentation.js": "17d4a0a59b171ad1d8dbdb0350e04c0cdef636b1aabf24710c6d2639570966c7",
+      "game3D/art-study/world-environment.js": "11d9b606bd52759ab0d5fbb7dafd66a754090fa03c4c5075b8be4d22374aa090",
+      "game3D/art-study/world-study.css": "8c11d05c290182fbb7718331e507be24bddf1c8ec10044e1128a8f18ce2f648d",
+      "game3D/journey.js": "22bccc90820decdf88a08d5448313f52627f8132024282398c71d0af4f2c4535",
+      "game3D/preview.js": "a48fa700b3c44f2174359f09e04166644b14624df78b750f50a5b1dc2c4e9d45"
+    }
+  },
+  "default3DPixelProof": {
+    "result": "pass",
+    "baseline": "4732ff93f98f033a2e8e79f660448705fb981e67",
+    "method": "Actual default-route render, same1024x768/DPR1.5/reduced-motion, water time fixed to0 in both read-only network responses. No study modules loaded.",
+    "checks": [
+      {
+        "name": "baseline",
+        "errors": [],
+        "imageSHA256": "882d06db870e138ace74b27311501b472a49b988ff80c717cd263dd776207a9d"
+      },
+      {
+        "name": "current",
+        "errors": [],
+        "imageSHA256": "882d06db870e138ace74b27311501b472a49b988ff80c717cd263dd776207a9d"
+      }
+    ],
+    "differentBBox": null
+  },
+  "webkitGTK": {
+    "result": "pass",
+    "engine": "WebKitGTK, not physical Safari",
+    "base": "http://127.0.0.1:3041",
+    "acceptInsecureCerts": false,
+    "originalControlsAndProgress": true
+  },
+  "webkitGeometryAndEyes": {
+    "landmarkCount": 32,
+    "standingTriangles": 38744,
+    "runningTriangles": 23896,
+    "actorProxyTriangles": 23896,
+    "eyePaintPreserved": true
+  },
+  "geometryAndLODChecks": {
+    "result": "pass",
+    "source": "Final helper/environment Node checks; original world terrain positions unmodified, geometry finite, stable-camera LOD does not update instance buffers.",
+    "hashes": {
+      "game3D/art-study/environment.js": "294f347ac92619c4a72602dfdb568ad170d8332152fe73f97d039f21282f19dd",
+      "game3D/art-study/world-environment.js": "11d9b606bd52759ab0d5fbb7dafd66a754090fa03c4c5075b8be4d22374aa090"
+    }
+  },
+  "visualReview": {
+    "inspected": "Final full map, mainland pavilion, north island, south bridge, ruin/kitten close, phone overview and phone explore; city stage14 desktop and GTK city variants.",
+    "observations": [
+      "Complete world form and regional landmarks legible; native selector reaches all32 IDs.",
+      "Rounded ears/short arms retained; both tails fuller, grounded running shadow follows actual geometry.",
+      "City garden crisp with original proportions; furniture and wheel readable without the extra halo."
+    ],
+    "minor": "Phone long card title can wrap its final character to a second line; remains readable and does not cover the two cats or action."
+  },
+  "limits": [
+    "This remains a rotatable/zoomable art preview; no free-roaming player movement.",
+    "Original primary cliff silhouette remains; the coast layering and surface art are improved.",
+    "Software WebGL viewport simulation and WebKitGTK are not physical iPhone/iPad Safari or device GPU performance tests.",
+    "Startup measurements are software-environment observations, not a device speed or FPS guarantee."
+  ],
+  "publication": "Exact merge SHA, existing main/root managed Pages success, normal-TLS public-byte verification and production WebKit flow are recorded in the release PR.",
+  "sourceGuard": {
+    "result": "pass",
+    "baseline": "4732ff93f98f033a2e8e79f660448705fb981e67",
+    "byteExactBaselineFiles": 2328,
+    "exactCacheOnlyFiles": 64,
+    "semanticCityFiles": [
+      "play/city/modules/art.js",
+      "play/city/modules/assets/generated-provenance.json",
+      "play/city/modules/catalog.js"
+    ],
+    "readerBridgeQueryOnly": {
+      "anapana": true,
+      "eightfold-path": true,
+      "five-aggregates": true,
+      "five-roots-powers": true,
+      "four-fruits-ten-fetters": true,
+      "four-jhanas": true,
+      "four-purities-six-recollections": true,
+      "four-truths": true,
+      "iddhipada": true,
+      "mindfulness": true,
+      "right-effort": true,
+      "seven-factors": true,
+      "six-senses": true,
+      "twelve-links": true
+    },
+    "default3DByteExact": {
+      "game3D/index.html": true,
+      "game3D/boot.js": true,
+      "game3D/preview.css": true,
+      "game3D/world.js": true,
+      "game3D/ruin.js": true,
+      "game3D/kitten.js": true,
+      "game3D/running-kitten.js": true,
+      "game3D/art-study/actor-shadow.js": true
+    },
+    "vendorHashes": {
+      "three.module.min.js": true,
+      "three.core.min.js": true,
+      "LICENSE": true,
+      "OrbitControls.js": true
+    },
+    "checks": 54,
+    "errors": []
+  },
+  "independentVisualReview": {
+    "result": "pass",
+    "reviewer": "independent child QA; no repository writes",
+    "engineScope": "Linux Chromium ANGLE SwiftShader touch/viewport emulation, not physical Safari/device FPS",
+    "flowEvidence": "/tmp/full-world-focused-flow-qa/report.json",
+    "rootRuntimeCaptureAudit": {
+      "file": "game3D/art-study/review/full-world/capture.json",
+      "all32OriginalIDsSelectionsAndWorldCoordinatesVerified": true,
+      "collisionChecks": 35,
+      "sourcesMatch": true,
+      "sourceSHA256": {
+        "game3D/preview.js": "a48fa700b3c44f2174359f09e04166644b14624df78b750f50a5b1dc2c4e9d45",
+        "game3D/journey.js": "22bccc90820decdf88a08d5448313f52627f8132024282398c71d0af4f2c4535",
+        "game3D/art-study/actor-shadow.js": "6471675faa5db8be0f2392951a209699ca5f330db143e644cb1fb98b27ed5404",
+        "game3D/art-study/boot.js": "ebef1081d8f403b6889e23186eafdf3f8eae716849b9a0b8a79b4782ec63049f",
+        "game3D/art-study/materials.js": "64863a31e9eb1151dee73dde0399b024996ff29f6df620ae92dacb48b7af3ede",
+        "game3D/art-study/environment.js": "294f347ac92619c4a72602dfdb568ad170d8332152fe73f97d039f21282f19dd",
+        "game3D/art-study/presentation.js": "17d4a0a59b171ad1d8dbdb0350e04c0cdef636b1aabf24710c6d2639570966c7",
+        "game3D/art-study/landmarks.js": "267e648175b0421e349056a452502ce72d5160d6cd25dcb65bb2c3cac9e462d8",
+        "game3D/art-study/characters.js": "a53c221731e1ff23e624bd5bff6c4cedb1358e23791536ec258cc62394d48d0d",
+        "game3D/art-study/world-environment.js": "11d9b606bd52759ab0d5fbb7dafd66a754090fa03c4c5075b8be4d22374aa090"
+      }
+    },
+    "visuallyInspected": [
+      {
+        "file": "world-overview.png",
+        "case": "full map, north up",
+        "sha256": "5c114ba114b5efc72dceb31be400e69ec89060856f62139dafb9aa6c72e32bea"
+      },
+      {
+        "file": "mainland-pavilion.png",
+        "case": "mindfulness_pavilion",
+        "sha256": "fa51aca6e7ce8e069b28ae7ea281036ce8473de840dd0fb812645495bf627f52"
+      },
+      {
+        "file": "northern-island.png",
+        "case": "concentration-awakening-group",
+        "sha256": "6fb2bad91f1fee9b5c7ad5c31e9123031fa64edf88b10ea9eb6ba084ec8a2328"
+      },
+      {
+        "file": "southern-bridge.png",
+        "case": "path_bridge_mindfulness",
+        "sha256": "49aeaef6f06039fa6dbc6bf2d5a770d53a6e4fc9c8cf853fa9f6c4ddcb0ca226"
+      },
+      {
+        "file": "ruin-close.png",
+        "case": "rounded ears, short arms, fluffy tails and thick wheel",
+        "sha256": "6cf0331bfd486e3963bc3d0fa8f0bfd72c6ffad8f34096068352f1deed48f024"
+      },
+      {
+        "file": "phone-overview.png",
+        "case": "full map, north up",
+        "sha256": "fc20effa8a22e4fd089720bdd3c60ffb24d4f5ecff96a05d671d234cbd6bf75c"
+      },
+      {
+        "file": "phone-explore.png",
+        "case": "same exploration distance with fluffy tails",
+        "sha256": "529572311cd648a2cae480155aca25b491c4db36433fc68aa16e97e653e295ba"
+      }
+    ],
+    "visualAssessment": {
+      "blockersFound": false,
+      "worldOverview": "North islands, mainland inland lakes and southern road retain readable spatial separation. Whole-world vegetation, shoreline/deep water and building volumes are present beyond the ruin sample. Labels stay separated; all landmark selection is available through the native picker.",
+      "pavilionAndNorthIsland": "Pavilion steps/pillars/roof are distinct, leaf-cluster trees have directional shadows and the model sits on its ground. Island pads remain identifiable under partial canopy, with no observed geometry intersections.",
+      "southernBridge": "Deck and rail have actual thickness; nearby tree clears the bridge railing. No observed clipped bridge model or sign.",
+      "ruinAndCats": "Thick hollow wheel, round ears, short front arms and fuller short curved tails are distinguishable. Both coffee-dot faces remain readable at the supplied exploration size. Cat feet and receiver shadows meet ground; no character clipping by the information card was observed.",
+      "phone": "Picker and controls remain usable, and the full map is contained rather than cropped. A single final character of the seven-character ruin title wraps to the next line; all text and CTA remain visible. This is a cosmetic limitation, not an access or overlap failure.",
+      "limits": "Most repeated vegetation is deliberately simplified, and the whole-world overview cannot show fine ground detail at phone scale. This review does not claim reference-game production quality or physical Safari performance."
+    },
+    "focusedFlows": [
+      "Explicit ruin CTA enters all four original segments; reload resumes second segment and exact pending/collection bytes.",
+      "Middle dialogue cannot dismiss; only completing all entry segments opens original mainline reader. No completion awarded.",
+      "Eligible completed-book review uses original reader and preserves completed set.",
+      "City and shelf native navigation remains functional; their return map remains original 2D."
+    ],
+    "sourceAtStartEqualsEnd": true
+  }
+}
