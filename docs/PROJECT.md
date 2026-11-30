@@ -1,5 +1,9 @@
 # SutraZen project context
 
+## Running quadruped companion in the 3D preview (2026-11-30)
+
+An additional unclothed orange kitten trots beside the original standing robed traveller at the Dharma-wheel ruin. The new independent running-kitten.js builds real volume, matte painted dot eyes and an articulated four-paw trot; the approved standing kitten source is unchanged. A local ground route, planted-paw tracking and a following contact shadow keep movement attached to the ground without re-rendering the whole world's shadows. Hidden tabs pause its own clock, and reduced-motion preference changes pause/resume the companion. Optional `?view=explore`/`?view=close` links open the two-cat composition directly; no-view entry retains the north-up overview. Work is limited to /game3D/ and documentation from main e34671b; the original 2D game, readers, story, progress, world geometry and media remain unchanged. Physical Safari/device performance remains untested.
+
 ## Painted dot eyes for the 3D kitten (2026-11-30)
 
 The /game3D/ kitten uses two solid matte dark-coffee circles painted directly into its head-fur texture/material, replacing all14 ocular/brow meshes. The37 remaining meshes keep their original geometries and neutral transforms, including the round head, rose nose, smile and robe. A neck pivot and ear yaw provide subtle attention poses; orbiting the camera does not move the eyes or re-aim the head. Unchanged exploration distances were checked at390×844,390×724 and375×667, including real rendered pixels and profile occlusion. Small-screen checks are Chromium touch/viewport emulation, plus an actual WebKitGTK render; physical iPhone/iPad Safari remains untested. Only the3D route/cache chain and documentation change from main3a87866; the original2D game, readers, world geometry, journey/progress and media remain byte-identical. See [focused evidence](game3D-dot-eyes-validation.json) and [new screenshots](../game3D/review/dot-eyes/).

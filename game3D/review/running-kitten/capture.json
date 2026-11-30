@@ -1,0 +1,385 @@
+{
+  "type": "Actual Chromium ANGLE SwiftShader software WebGL screenshots. Phone viewport/touch emulation, not physical Safari.",
+  "baseline": "e34671ba9c944c9f8d1916f718a5e7e1996045ad",
+  "sourceSHA256": {
+    "game3D/running-kitten.js": "d5959f9b5a5ab5a49d060c53ada951cef336223181978d60aab1f74f739c4b23",
+    "game3D/preview.js": "5a7e522da31c3db2faf00ab2aed4d02514b5b3f8e9a2245241796afa97958c67"
+  },
+  "records": [
+    {
+      "file": "phone-exploration.png",
+      "CSSViewport": [
+        390,
+        724
+      ],
+      "DPR": 2,
+      "view": "explore",
+      "version": "running-kitten-1",
+      "camera": [
+        64.08000000000001,
+        17.080000000000005,
+        41.33
+      ],
+      "target": [
+        52.2,
+        3.33,
+        18.45
+      ],
+      "distance": 29.21799616674628,
+      "companion": {
+        "kind": "unclothed-quadruped-kitten",
+        "facing": "+z",
+        "nominalHeight": 1.85,
+        "eyes": {
+          "style": "painted-dot",
+          "color": "#4b2a12",
+          "radius": 0.063425,
+          "material": "same-head-fur",
+          "roughness": 1,
+          "metalness": 0
+        },
+        "clothing": false,
+        "accessories": false,
+        "gaitCycleSeconds": 0.72,
+        "stanceFraction": 0.6,
+        "strideLength": 0.36,
+        "recommendedSpeed": 0.8333333333333333,
+        "footLockUsed": true,
+        "meshCount": 19,
+        "triangles": 19400,
+        "paws": [
+          {
+            "id": "fore-left",
+            "phase": 0.30083333333333384,
+            "contact": true,
+            "local": [
+              -0.16087716956646148,
+              0,
+              0.3731416950372298
+            ],
+            "world": [
+              56.112105343810406,
+              1.0350000000000001,
+              22.14318893856917
+            ]
+          },
+          {
+            "id": "fore-right",
+            "phase": 0.8008333333333338,
+            "contact": false,
+            "local": [
+              0.255,
+              0.15999520231331682,
+              0.3311249934895841
+            ],
+            "world": [
+              56.51587156192061,
+              1.194995202313317,
+              22.2513187886964
+            ]
+          },
+          {
+            "id": "hind-left",
+            "phase": 0.8008333333333338,
+            "contact": false,
+            "local": [
+              -0.27,
+              0.15999520231331682,
+              -0.518875006510416
+            ],
+            "world": [
+              56.32626631281811,
+              1.194995202313317,
+              21.2704136712091
+            ]
+          },
+          {
+            "id": "hind-right",
+            "phase": 0.30083333333333384,
+            "contact": true,
+            "local": [
+              0.17318364586205348,
+              0,
+              -0.5684146610006026
+            ],
+            "world": [
+              56.75823257232939,
+              1.0350000000000001,
+              21.381188541872174
+            ]
+          }
+        ],
+        "position": [
+          56.3948055502032,
+          1.0350000000000001,
+          21.851304061317123
+        ],
+        "heading": -0.3623529411679769,
+        "running": true,
+        "elapsed": 0.21660000000000035,
+        "reducedMotion": false,
+        "route": {
+          "center": [
+            55.6,
+            1.0350000000000001,
+            21.55
+          ],
+          "radiusX": 0.85,
+          "radiusZ": 0.85,
+          "speed": 0.8333333333
+        }
+      },
+      "sha256": "80fea313181668c82dc81c094e7fa28118f127270767adc9495ec05bc0dc96c5"
+    },
+    {
+      "file": "phone-close.png",
+      "CSSViewport": [
+        390,
+        724
+      ],
+      "DPR": 2,
+      "view": "close",
+      "version": "running-kitten-1",
+      "camera": [
+        66.44664000000002,
+        9.551919999999999,
+        33.34976
+      ],
+      "target": [
+        53.02200000000001,
+        2.1100000000000008,
+        18.320000000000004
+      ],
+      "distance": 21.482477000420598,
+      "companion": {
+        "kind": "unclothed-quadruped-kitten",
+        "facing": "+z",
+        "nominalHeight": 1.85,
+        "eyes": {
+          "style": "painted-dot",
+          "color": "#4b2a12",
+          "radius": 0.063425,
+          "material": "same-head-fur",
+          "roughness": 1,
+          "metalness": 0
+        },
+        "clothing": false,
+        "accessories": false,
+        "gaitCycleSeconds": 0.72,
+        "stanceFraction": 0.6,
+        "strideLength": 0.36,
+        "recommendedSpeed": 0.8333333333333333,
+        "footLockUsed": true,
+        "meshCount": 19,
+        "triangles": 19400,
+        "paws": [
+          {
+            "id": "fore-left",
+            "phase": 0.3423611111111142,
+            "contact": true,
+            "local": [
+              -0.16607685777219672,
+              0,
+              0.34879912552884207
+            ],
+            "world": [
+              55.60125423112893,
+              1.0350000000000001,
+              22.317730500467913
+            ]
+          },
+          {
+            "id": "fore-right",
+            "phase": 0.8423611111111142,
+            "contact": false,
+            "local": [
+              0.255,
+              0.14785271306228523,
+              0.386332325876499
+            ],
+            "world": [
+              55.759764221356576,
+              1.1828527130622855,
+              22.709634882017383
+            ]
+          },
+          {
+            "id": "hind-left",
+            "phase": 0.8423611111111142,
+            "contact": false,
+            "local": [
+              -0.27,
+              0.14785271306228523,
+              -0.463667674123501
+            ],
+            "world": [
+              56.27705918956497,
+              1.1828527130622855,
+              21.85492386894555
+            ]
+          },
+          {
+            "id": "hind-right",
+            "phase": 0.3423611111111142,
+            "contact": true,
+            "local": [
+              0.16789164660435318,
+              0,
+              -0.5927899770442977
+            ],
+            "world": [
+              56.59157189397325,
+              1.0350000000000001,
+              22.185836881749868
+            ]
+          }
+        ],
+        "position": [
+          55.98741222530385,
+          1.0350000000000001,
+          22.306578989719593
+        ],
+        "heading": -1.0975490195699427,
+        "running": true,
+        "elapsed": 0.9665000000000021,
+        "reducedMotion": false,
+        "route": {
+          "center": [
+            55.6,
+            1.0350000000000001,
+            21.55
+          ],
+          "radiusX": 0.85,
+          "radiusZ": 0.85,
+          "speed": 0.8333333333
+        }
+      },
+      "sha256": "f6c6112121570063631b19e88f3e3025d5bec670982449c15ce7b15d9ea2158e"
+    },
+    {
+      "file": "landscape-close.png",
+      "CSSViewport": [
+        1180,
+        820
+      ],
+      "DPR": 1.5,
+      "view": "close",
+      "version": "running-kitten-1",
+      "camera": [
+        64.798,
+        8.638,
+        31.504000000000005
+      ],
+      "target": [
+        53.02200000000001,
+        2.1100000000000008,
+        18.320000000000004
+      ],
+      "distance": 18.844278070544377,
+      "companion": {
+        "kind": "unclothed-quadruped-kitten",
+        "facing": "+z",
+        "nominalHeight": 1.85,
+        "eyes": {
+          "style": "painted-dot",
+          "color": "#4b2a12",
+          "radius": 0.063425,
+          "material": "same-head-fur",
+          "roughness": 1,
+          "metalness": 0
+        },
+        "clothing": false,
+        "accessories": false,
+        "gaitCycleSeconds": 0.72,
+        "stanceFraction": 0.6,
+        "strideLength": 0.36,
+        "recommendedSpeed": 0.8333333333333333,
+        "footLockUsed": true,
+        "meshCount": 19,
+        "triangles": 19400,
+        "paws": [
+          {
+            "id": "fore-left",
+            "phase": 0.08791666666666065,
+            "contact": true,
+            "local": [
+              -0.23126782021234504,
+              0,
+              0.4691623705850674
+            ],
+            "world": [
+              55.60317274025133,
+              1.0350000000000001,
+              22.326487459008245
+            ]
+          },
+          {
+            "id": "fore-right",
+            "phase": 0.5879166666666606,
+            "contact": true,
+            "local": [
+              0.35860834987536094,
+              0,
+              0.031030042797503654
+            ],
+            "world": [
+              56.30952865420356,
+              1.0350000000000001,
+              22.528910667940924
+            ]
+          },
+          {
+            "id": "hind-left",
+            "phase": 0.5879166666666606,
+            "contact": true,
+            "local": [
+              -0.45139233640848175,
+              0,
+              -0.553798041531298
+            ],
+            "world": [
+              56.28204791187541,
+              1.0350000000000001,
+              21.530226629417683
+            ]
+          },
+          {
+            "id": "hind-right",
+            "phase": 0.08791666666666065,
+            "contact": true,
+            "local": [
+              0.25145155736014146,
+              0,
+              -0.4055415807699241
+            ],
+            "world": [
+              56.59122735345561,
+              1.0350000000000001,
+              22.1785919508758
+            ]
+          }
+        ],
+        "position": [
+          56.11633834365234,
+          1.0350000000000001,
+          22.225199759237487
+        ],
+        "heading": -0.9179411764398663,
+        "running": true,
+        "elapsed": 0.7832999999999957,
+        "reducedMotion": false,
+        "route": {
+          "center": [
+            55.6,
+            1.0350000000000001,
+            21.55
+          ],
+          "radiusX": 0.85,
+          "radiusZ": 0.85,
+          "speed": 0.8333333333
+        }
+      },
+      "sha256": "cf75a28392bb71844d694c0b869ec57dda06e4c339877342b09731e81fb51308"
+    }
+  ]
+}
