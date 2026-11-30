@@ -1,3 +1,13 @@
+# 3D介面恢復前一版（2026-11-30，目前狀態）
+
+依作者「3D的UI先改回前一版，不要把按鍵都移到下面」，接續main37009dc／PR131，在fix/restore-3d-ui恢復ff82714的分散式介面：上方標題與三視角、左側三快捷地標＋32地標選單、右側北向與縮放／旋轉、右下場景卡、底部原導航與接續主線。兩個3D入口同布局，取消底部details選單與dock整合；2D返回連結保留在header，不恢復已無區別的「對照原版」。只保留必要的44px觸控目標、16px選單字體與原生選單淺色外觀，避免手機focus放大。
+
+七個3D UI檔（兩HTML／兩boot／兩CSS／preview.js）及文件調整；UI query為restored-ui-1，art helpers仍bright-world-2、共享store仍vivid-world-2。32地標、鮮艷草海花坡、四橋真水道、單站貓、UV衣襟修正與所有model／art source逐byte保持；全部2D（含PWA開始頁3D按鍵及右側＋－）、繪本／經文／圖音／進度／manifest／icons也逐byte保持。主線／複習仍由原資格與入口交回，不重建劇本。
+
+新實際截圖／測試另存game3D/review/restored-ui/，詳[聚焦驗證](restore-3d-ui-validation.json)。最終merge、managed Pages與正常TLS正式站檢查記於本輪PR；未宣稱實體Safari、PWA安裝或裝置FPS。此前「控制集中底部」為已取消的歷史方案。
+
+---
+
 # WebKit衣襟黑片修正（2026-11-30，目前版本）
 
 PR130正式站近景目視補查發現兩片衣襟在WebKitGTK呈純黑三角，Chrome正常；前輪WebKit程序測試通過但目視未察覺此細節。原clothRibbon只有position/index/normal而沒有UV，materials卻為其加入fiber map/bump。最小修正僅在hero材質派生前檢查UV：兩片無UV衣襟保持原#f5b431與霧面、無貼圖／bump；其餘35mesh與頭臉／眼睛／纖維函式不改，未調光照或幾何。無UV role另分材質cache，inspect可查兩節點。
