@@ -1,5 +1,5 @@
 // One media element per game document. Reading/story progress never enters here.
-import {GAME_UI as T} from '../game-ui-text.js?v=background-music-1';
+import {GAME_UI as T} from '../game-ui-text.js?v=music-settings-1';
 
 export const MUSIC_SETTINGS_KEY='sutrazen.play.music.settings.v1';
 export const MUSIC_POSITION_KEY='sutrazen.play.music.position.v1';
@@ -12,14 +12,13 @@ const read=(storage,key)=>{try{return JSON.parse(window[storage].getItem(key)||'
 const write=(storage,key,value)=>{try{window[storage].setItem(key,JSON.stringify(value));}catch{/* Music must remain optional when storage is full/unavailable. */}};
 const validTime=value=>typeof value==='number'&&Number.isFinite(value)&&value>=0&&value<86400;
 
-export function initializeGameMusic({scene='explore',readerControls=null,settingsHost=null}={}){
+export function initializeGameMusic({scene='explore',settingsHost=null}={}){
  if(window.SutraZenGameMusic){
   const existing=window.SutraZenGameMusic;
-  if(readerControls)existing.attachToggle(readerControls,'reader');
   if(settingsHost)existing.attachSettings(settingsHost);
   return existing;
  }
- const style=document.createElement('link');style.rel='stylesheet';style.href=new URL('./music.css?v=background-music-1',import.meta.url).href;
+ const style=document.createElement('link');style.rel='stylesheet';style.href=new URL('./music.css?v=music-settings-1',import.meta.url).href;
  document.head.append(style);
  const preference=read('localStorage',MUSIC_SETTINGS_KEY),saved=read('sessionStorage',MUSIC_POSITION_KEY);
  let enabled=typeof preference?.enabled==='boolean'?preference.enabled:true;
@@ -33,11 +32,11 @@ export function initializeGameMusic({scene='explore',readerControls=null,setting
  const canPlay=()=>enabled&&!document.hidden&&!leaving&&!destroyed;
  function snapshot(){return {enabled,mode,reason,blocked,failed,playing:!media.paused&&!media.ended,currentTime:media.currentTime,src:media.currentSrc||media.src,loop:media.loop};}
  function updateControls(){
-  const text=failed?T.musicRetry:blocked?T.musicPlay:enabled?T.musicOff:T.musicOn;
+  const text=enabled?T.musicOff:T.musicOn;
   for(const button of toggles){
    if(!button.isConnected){toggles.delete(button);continue;}
    if(button.textContent!==text)button.textContent=text;
-   const pressed=String(enabled&&!blocked&&!failed);
+   const pressed=String(enabled);
    if(button.getAttribute('aria-pressed')!==pressed)button.setAttribute('aria-pressed',pressed);
    if(button.getAttribute('aria-label')!==text)button.setAttribute('aria-label',text);
   }
@@ -89,7 +88,7 @@ export function initializeGameMusic({scene='explore',readerControls=null,setting
    if(mode)save();pause();mode=next.mode;blocked=false;failed=false;
    pendingSeek={mode,time:positions[mode]};media.preload=enabled?'auto':'none';media.src=MUSIC_TRACKS[mode];media.load();
   }
-  mountSceneControls();updateControls();play();
+  updateControls();play();
  }
  function schedule(){if(syncQueued||destroyed)return;syncQueued=true;queueMicrotask(sync);}
  function setEnabled(value){
@@ -98,12 +97,12 @@ export function initializeGameMusic({scene='explore',readerControls=null,setting
   else{save();pause();}
   updateControls();
  }
- function attachToggle(container,kind='settings'){
+ function attachToggle(container){
   if(!container)return null;
   let button=container.querySelector(':scope > [data-game-music-toggle]');
   if(button){toggles.add(button);return button;}
-  button=document.createElement('button');button.type='button';button.dataset.gameMusicToggle='';button.className='game-music-toggle game-music-toggle--'+kind;
-  button.addEventListener('click',event=>{event.preventDefault();event.stopImmediatePropagation();setEnabled(!enabled||blocked||failed);});
+  button=document.createElement('button');button.type='button';button.dataset.gameMusicToggle='';button.className='game-music-toggle';
+  button.addEventListener('click',event=>{event.preventDefault();event.stopImmediatePropagation();setEnabled(!enabled);});
   button.addEventListener('keydown',event=>{if(['Enter',' ','Spacebar'].includes(event.key))event.stopPropagation();});
   container.append(button);toggles.add(button);updateControls();return button;
  }
@@ -111,11 +110,7 @@ export function initializeGameMusic({scene='explore',readerControls=null,setting
   if(!container)return;
   let section=container.querySelector('[data-game-music-settings]');
   if(!section){section=document.createElement('section');section.dataset.gameMusicSettings='';const heading=document.createElement('h3');heading.textContent=T.music;section.append(heading);container.append(section);}
-  attachToggle(section,'settings');
- }
- function mountSceneControls(){
-  for(const overlay of document.querySelectorAll('.game-prologue,[data-train-opening],[data-journey-ending]'))attachToggle(overlay,'overlay');
-  for(const actions of document.querySelectorAll('.story-dialogue__actions'))attachToggle(actions,'dialogue');
+  attachToggle(section);
  }
  listen(media,'loadedmetadata',restoreTime);listen(media,'canplay',restoreTime);
  listen(media,'timeupdate',()=>{if(Date.now()-lastSaved>2000)save();});
@@ -145,8 +140,8 @@ export function initializeGameMusic({scene='explore',readerControls=null,setting
  });
  listen(window,'storage',event=>{if(event.key!==MUSIC_SETTINGS_KEY)return;const value=read('localStorage',MUSIC_SETTINGS_KEY);if(typeof value?.enabled==='boolean'){enabled=value.enabled;if(enabled)play();else{save();pause();}updateControls();}});
  const observer=new MutationObserver(schedule);observer.observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['hidden']});
- const api={getState:snapshot,setEnabled,toggle:()=>setEnabled(!enabled||blocked||failed),attachToggle,attachSettings,prepareNavigation(){leaving=true;save();pause();},destroy(){if(destroyed)return;save();pause();destroyed=true;observer.disconnect();for(const off of listeners)off();for(const button of toggles)button.remove();media.remove();style.remove();delete document.body.dataset.gameMusic;delete window.SutraZenGameMusic;}};
+ const api={getState:snapshot,setEnabled,toggle:()=>setEnabled(!enabled),attachSettings,prepareNavigation(){leaving=true;save();pause();},destroy(){if(destroyed)return;save();pause();destroyed=true;observer.disconnect();for(const off of listeners)off();for(const button of toggles)button.remove();media.remove();style.remove();delete document.body.dataset.gameMusic;delete window.SutraZenGameMusic;}};
  window.SutraZenGameMusic=api;
- if(readerControls)attachToggle(readerControls,'reader');if(settingsHost)attachSettings(settingsHost);
+ if(settingsHost)attachSettings(settingsHost);
  schedule();return api;
 }

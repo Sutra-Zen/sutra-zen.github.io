@@ -1,4 +1,4 @@
-import { routeOrder, rewardDefinitions, combinationScenes } from './data.js?v=background-music-1';
+import { routeOrder, rewardDefinitions, combinationScenes } from './data.js?v=music-settings-1';
 
 // Optional presentation-only metadata. Completion lives exclusively in the
 // existing collection store; no completed IDs or reader positions are copied here.

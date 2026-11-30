@@ -1,11 +1,11 @@
 // Coordinate game-only reading and city layout without changing reader policy.
-import {store,SESSION_FALLBACK_KEY} from './collection/store.js?v=background-music-1';
-import {validateCollectionState} from './collection/migrations.js?v=background-music-1';
-import {cityStore,validateCityBackup} from './city/modules/store.js?v=background-music-1';
-import {routeMetadata} from './route/metadata.js?v=background-music-1';
-import {storyStore,validateStoryState} from './story/store.js?v=background-music-1';
-import {pendingStory,validatePendingStory} from './story/pending.js?v=background-music-1';
-import {clearFirstCompletionReceipt} from './story/completion-receipt.js?v=background-music-1';
+import {store,SESSION_FALLBACK_KEY} from './collection/store.js?v=music-settings-1';
+import {validateCollectionState} from './collection/migrations.js?v=music-settings-1';
+import {cityStore,validateCityBackup} from './city/modules/store.js?v=music-settings-1';
+import {routeMetadata} from './route/metadata.js?v=music-settings-1';
+import {storyStore,validateStoryState} from './story/store.js?v=music-settings-1';
+import {pendingStory,validatePendingStory} from './story/pending.js?v=music-settings-1';
+import {clearFirstCompletionReceipt} from './story/completion-receipt.js?v=music-settings-1';
 
 export const JOURNEY_BACKUP_FORMAT='sutrazen.journey';
 export const JOURNEY_BACKUP_VERSION=3;

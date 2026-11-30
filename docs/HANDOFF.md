@@ -1,3 +1,11 @@
+# 音樂開關只留設定（2026-11-30）
+
+接續PR123 main `c3557c8aa09b312b6a1223c87c00cd323bac441f`。作者指定音樂預設播放、僅設定內可關閉／開啟。保留既有default enabled=true及使用者已儲存false偏好；移除music.js所有reader／overlay／dialogue開關掛載、公開attachToggle及相應CSS額外占位，只由settingsHost建立按鈕。設定文字「關閉音樂／開啟音樂」與aria-pressed依enabled偏好，不把Safari blocked或載入失敗誤當停用；click/API toggle單純切換!enabled，確保首次關閉確實停用。普通trusted pointer/key啟播、65/80場景判定、loop、位置保存、BFCache重新load seek、prepareNavigation及音檔維持。
+
+Collection reader只初始化音樂，不加top控件；刪train Tab多餘選擇器及root helper的音樂按鈕避字選擇器（helper恢復pre-music原件）。music.css僅基本設定按鈕與focus，不留60px跑馬燈空間／reader寬度規則。遊戲依賴及14HTML shared helper query同步music-settings-1；離線Seven包由原builder同步，只變helper與shared query。原書文／經文／圖／劇本／導航／PWA manifest與四icon／進度／音檔不改。驗證詳[本輪記錄](play/music-settings/README.md)；延續直接發布授權，exact-SHA Pages及正式站結果記於PR。Safari初次仍受瀏覽器手勢政策限制，普通操作後啟播；未宣稱實體iPad／App無條件自動出聲。
+
+---
+
 # 金袍小貓PWA主畫面圖示（2026-11-30）
 
 接續PR122 main `ace29bdd877034532f3bce9b4786273491ae227b`。依作者SutraZen_PWA_Icons.zip的README，四張game/icons PNG逐byte接入同名網址；不改畫、不重裁、不部署master大圖。原站尚無manifest，新增game/manifest.webmanifest，icons完整沿用附件any192／any512／maskable512三項；Apple180另在入口head宣告。id及start_url固定/game/、scope=/以涵蓋原/play/城池書架與根下14本、display=standalone、不鎖方向。新增mobile／apple capable、Apple title SutraZen與theme-color；未新增離線SW或修改既有導航／閱讀進度／音樂。play/worldmap-v4/index.html為source，照原build-game-entry.py重建/game/index.html，避免下一輪生成覆寫。
