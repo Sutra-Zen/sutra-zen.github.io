@@ -1,0 +1,235 @@
+{
+  "result": "pass",
+  "date": "2026-11-30",
+  "baseline": "2c0fb98958b3be2fd20954a72d181ae215276623",
+  "route": "/game3D/art-study/?v=art-study-1&view=close",
+  "scope": "Opt-in local art/character study. Default 3D appearance and all original 2D/reader/story/progress/audio/PWA sources remain.",
+  "sourceSHA256": {
+    "game3D/preview.js": "1f38742fa422898123076f193b048de1ad53acd4f83034b191f7c7788ef6742a",
+    "game3D/art-study/actor-shadow.js": "6471675faa5db8be0f2392951a209699ca5f330db143e644cb1fb98b27ed5404",
+    "game3D/art-study/boot.js": "615a0f69f64935f73c4cfe12be51e9368e6b4c01bc1e8de0127b9ecd87c1a51c",
+    "game3D/art-study/materials.js": "7801ceca8644302c03742cbf442f852a6cd4b5f2ea4ece7086512a14d5f0f5b5",
+    "game3D/art-study/environment.js": "85001e4161d769b925c7d3579e0611499f93086fa865c3c5002b5a12b091c8e0",
+    "game3D/art-study/presentation.js": "f0d8f4663df311ba185ff35c2b656408e07321f83e3b3cd3f011686300d1a66b",
+    "game3D/art-study/characters.js": "06505797927f2e4e914001bacaff796abb31282f0bcaa3ace8a5631c3983784d"
+  },
+  "staticGuard": {
+    "result": "pass",
+    "baseline": "2c0fb98958b3be2fd20954a72d181ae215276623",
+    "unchangedBaselineFiles": 2390,
+    "allowedExistingEdits": [
+      "docs/HANDOFF.md",
+      "docs/PROJECT.md",
+      "game3D/README.md",
+      "game3D/preview.js"
+    ],
+    "gameEntrySHA256": "3ac8b3683e249857430ba86f0c012a9e7deecb1fc46fc53426f18f7401abdb22",
+    "vendor": "Three.js0.180.0 official MIT files match recorded SHA",
+    "originalGameEntryBuilder": "pass",
+    "newJavaScriptSyntax": "pass"
+  },
+  "defaultVisualPreservation": {
+    "result": "pass",
+    "baseline": "2c0fb98958b3be2fd20954a72d181ae215276623",
+    "method": "Actual default-route render, same1024x768/DPR1.5/reduced-motion, water time fixed to0 in both read-only network responses. No study modules loaded.",
+    "checks": [
+      {
+        "name": "baseline",
+        "errors": [],
+        "imageSHA256": "f5883eaa37f44524f0688559889e81c16652c213fdc742c50ef165439bb2ea75"
+      },
+      {
+        "name": "current",
+        "errors": [],
+        "imageSHA256": "f5883eaa37f44524f0688559889e81c16652c213fdc742c50ef165439bb2ea75"
+      }
+    ],
+    "differentBBox": null
+  },
+  "actualBrowserCaptures": {
+    "record": "../game3D/art-study/review/capture.json",
+    "engine": "Chromium ANGLE SwiftShader software WebGL; phone emulation, not physical Safari",
+    "screenshots": [
+      {
+        "file": "study-close.png",
+        "CSSViewport": [
+          1024,
+          768
+        ],
+        "DPR": 1.5,
+        "sha256": "255fa7333e47d0bcbe43f7897266514732af01f581d8921572a818f0cef7d46c"
+      },
+      {
+        "file": "study-phone.png",
+        "CSSViewport": [
+          390,
+          724
+        ],
+        "DPR": 2,
+        "sha256": "3ad65fe848fd00b7eefa6c857b66a64ffd1ae6e15c064260bb6c3fcacb17c604"
+      }
+    ],
+    "javascriptErrors": [],
+    "httpErrors": [],
+    "consoleErrors": [],
+    "visualReview": "Inspected both final screenshots. Full cats/wheel and original controls visible at unchanged camera presets."
+  },
+  "characters": {
+    "standingMeshes": 37,
+    "standingTriangles": 37398,
+    "runningMeshes": 19,
+    "runningTriangles": 22550,
+    "geometryFinite": true,
+    "changes": "Broad rounded ears; standing sleeves about 38% shorter, paws at chest/abdomen, compact continuous robe. Both tails short thick C curves with rounded caps and three soft broken tabby bands. Existing head UV, painted dot eyes, rigs and gait retained.",
+    "originalModelSourcesByteExact": true,
+    "viewsReviewed": "Actual front, quarter, side, back and phone-map-size renders, plus final iPad close and phone explore.",
+    "tailMaxDiameter": {
+      "standing": 0.33,
+      "running": 0.288
+    }
+  },
+  "materials": {
+    "style": "painted-natural-storybook-surfaces",
+    "generatedTextures": 36,
+    "textureObjects": 48,
+    "clonedMaterials": 53,
+    "replacedMaterialSlots": 304,
+    "geometryChanged": false,
+    "externalAssets": false,
+    "allProtectedEyePixelsExact": true,
+    "roughness": "matte fur/cloth/sandstone; subdued water",
+    "grassAverage": "#8b976d",
+    "textureMemoryEstimateMiB": 38.5
+  },
+  "eyeProtection": [
+    {
+      "protectedPixels": 3140,
+      "changedProtectedPixels": 0,
+      "bumpNeutralAtEyes": true
+    },
+    {
+      "protectedPixels": 3179,
+      "changedProtectedPixels": 0,
+      "bumpNeutralAtEyes": true
+    }
+  ],
+  "environment": {
+    "desktop": {
+      "kind": "illustrated-environment-study",
+      "groundPlaneY": 1.024,
+      "geographyMask": "same quadratic mainland path and six lake holes as world.js",
+      "treeAnchorsReused": 27,
+      "treeVariants": 3,
+      "grassClumps": 270,
+      "flowers": 52,
+      "pebbles": 26,
+      "pavers": 5,
+      "triangles": 49070,
+      "drawObjects": 12
+    },
+    "phone": {
+      "kind": "illustrated-environment-study",
+      "groundPlaneY": 1.024,
+      "geographyMask": "same quadratic mainland path and six lake holes as world.js",
+      "treeAnchorsReused": 27,
+      "treeVariants": 3,
+      "grassClumps": 180,
+      "flowers": 32,
+      "pebbles": 34,
+      "pavers": 5,
+      "triangles": 40510,
+      "drawObjects": 12
+    },
+    "geographyCheck": "Ground patch follows original quadratic coast and six freshwater holes. Native land ray height 1.0200001; painted patch 1.024; lake/ocean alpha 0. Decor avoids coast/lake buffers. Original world anchors/source unchanged."
+  },
+  "presentation": {
+    "direction": "warm painted storybook morning",
+    "exposure": 1,
+    "hemisphere": 1.15,
+    "sun": 2.6,
+    "fill": 0.5,
+    "fog": {
+      "near": 30,
+      "far": 130
+    },
+    "sky": "procedural sky/cloud wash; all land and characters remain geometry",
+    "overviewBlend": 0
+  },
+  "actorShadow": {
+    "finalDesktop": {
+      "kind": "actual animated-mesh directional projection",
+      "resolution": 512,
+      "maximumUpdatesPerSecond": 20,
+      "actorMeshes": 19,
+      "updates": 1,
+      "lastDrawCalls": 19,
+      "lastTriangles": 22550,
+      "worldShadowSettingsUnchanged": true,
+      "usesBlob": false,
+      "receiverY": 1.0290000000000001
+    },
+    "finalPhone": {
+      "kind": "actual animated-mesh directional projection",
+      "resolution": 256,
+      "maximumUpdatesPerSecond": 14.999999999999998,
+      "actorMeshes": 19,
+      "updates": 1,
+      "lastDrawCalls": 19,
+      "lastTriangles": 22550,
+      "worldShadowSettingsUnchanged": true,
+      "usesBlob": false,
+      "receiverY": 1.0290000000000001
+    },
+    "isolationProof": {
+      "actorGeometryRevision": "19,400 triangles before rounded-ear/tail replacements; same frozen shadow implementation",
+      "movingUpdates": 13,
+      "additionalWorldDepthDraws": 0,
+      "oldSilhouettePixelsCleared": 1634,
+      "idleRendersOnceThenStops": true,
+      "rendererStateRestored": true
+    },
+    "finalGeometryProof": "Final capture uses 19 actual meshes / 22,550 proxy triangles after character replacement. No old contact blob or per-frame whole-world shadow regeneration."
+  },
+  "independentReview": {
+    "result": "pass",
+    "sameCameraAndFOV": true,
+    "footAndWaterMaskChecks": "pass",
+    "originalProgressUnchanged": true,
+    "javascriptErrors": [],
+    "httpErrors": [],
+    "consoleErrors": [],
+    "webGLWarnings": [],
+    "revisionNote": "Final independent review includes final characters/shadow. The subsequent materials-only cache/readback hints preserve the algorithm exactly and were captured again in committed final screenshots."
+  },
+  "webkitGTK": {
+    "result": "pass",
+    "engine": "WebKitGTK, not physical Safari",
+    "base": "http://127.0.0.1:3041",
+    "acceptInsecureCerts": false,
+    "checks": [
+      "real WebGL render",
+      "both camera presets",
+      "companion movement and planted paws",
+      "lake selection",
+      "overview",
+      "study map navigation",
+      "original controls and progress"
+    ],
+    "revisionNote": "Local flow passed with final character/shadow modules before the math-identical materials cache/readback optimization. Final published sources are checked again after deployment."
+  },
+  "startupObservation": {
+    "engine": "Chromium ANGLE SwiftShader software rendering",
+    "latestColdReadySeconds": 20.919,
+    "materialsSeconds": 9.464,
+    "noiseCacheMath": "30,000 samples across six frequencies exactly equal the original formula using Float64 lattice cache; maximum difference 0.",
+    "qualification": "Cold software startup remains slow. Earlier readiness timeout did not reproduce in subsequent complete runs. This is not physical iPhone/iPad Safari or GPU FPS evidence."
+  },
+  "limits": [
+    "Distant original round-canopy trees are softened by fog but remain mixed with the detailed nearby tree assets.",
+    "The shoreline wall still retains the original straight cut/slab geometry; this is a local surface/character art study, not a whole-world terrain remake.",
+    "Physical iPhone/iPad Safari and device GPU performance are untested.",
+    "Art study does not claim overall production quality equal to the reference game.",
+    "External ijun-ai and Google share pages returned environment CONNECT403; only the author-provided screenshot was visually inspected."
+  ],
+  "publication": "Exact merge SHA, managed Pages build and normal-TLS production file/flow verification are recorded in the release PR."
+}
