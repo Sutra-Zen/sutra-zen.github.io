@@ -1,0 +1,197 @@
+{
+  "result": "pass",
+  "date": "2026-11-30",
+  "baseline": "c3557c8aa09b312b6a1223c87c00cd323bac441f",
+  "release": "music-settings-1",
+  "static": {
+    "result": "pass",
+    "baseline": "c3557c8aa09b312b6a1223c87c00cd323bac441f",
+    "queryOnlyFiles": 61,
+    "fourteenBooks": "query-only; original manuscript/art/pagination preserved",
+    "protectedMusicLifecycleFunctions": "byte-exact after dependency query normalization",
+    "rootReaderHelper": "restored exact pre-music selector; no music control offsets",
+    "PWAIconsManifestGoogleAndRawStory": "byte-exact",
+    "offlineArchiveOnlyChanges": [
+      "reader-layout.js",
+      "seven-factors/book/index.html"
+    ],
+    "entryAndSyntaxDiff": "pass"
+  },
+  "chromium": {
+    "engine": "Linux Chromium; real supplied MP3 and native input, no fakeAudio or autoplay bypass",
+    "cases": [
+      {
+        "name": "default-enabled-blocked-first-native-off",
+        "settingsStateTracksPreference": true,
+        "noPriorUserActivationOrMusicAPI": true
+      },
+      {
+        "name": "native-prologue-skip-unlocks-title-train-map-dialogue",
+        "singleOwner": true,
+        "noExternalControlsAllStates": true,
+        "readingBytesUnchanged": true
+      },
+      {
+        "name": "settings-native-mute-across-city-shelf-reader-and-reenable",
+        "ordinaryReaderPageTapDidNotUnmute": true,
+        "noExternalControls": true
+      },
+      {
+        "name": "masked80-explicit-full-ending65-map80",
+        "singleAudio": true,
+        "noExternalControlsEveryParagraph": true,
+        "readingBytesUnchanged": true
+      }
+    ],
+    "layouts": [
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "musicControls": 0,
+        "artBoundsBeforeWithoutAndAfterMusicCSS": [
+          {
+            "x": 32.5,
+            "y": 134,
+            "width": 325,
+            "height": 216.65625
+          },
+          {
+            "x": 32.5,
+            "y": 134,
+            "width": 325,
+            "height": 216.65625
+          },
+          {
+            "x": 32.5,
+            "y": 134,
+            "width": 325,
+            "height": 216.65625
+          }
+        ],
+        "musicCSSDoesNotChangeImageGeometry": true
+      },
+      {
+        "viewport": [
+          844,
+          280
+        ],
+        "musicControls": 0,
+        "artBoundsBeforeWithoutAndAfterMusicCSS": [
+          {
+            "x": 212,
+            "y": 0,
+            "width": 420,
+            "height": 280
+          },
+          {
+            "x": 212,
+            "y": 0,
+            "width": 420,
+            "height": 280
+          },
+          {
+            "x": 212,
+            "y": 0,
+            "width": 420,
+            "height": 280
+          }
+        ],
+        "musicCSSDoesNotChangeImageGeometry": true
+      }
+    ],
+    "javascriptErrors": [],
+    "httpErrors": [],
+    "visualReview": "Reader390x844 and844x280 screenshots inspected: no music controls or music button spaces; original reader controls, captions and contained complete image remain."
+  },
+  "webkit": {
+    "engine": "WebKitGTK2.54.3",
+    "realMP3": true,
+    "cases": [
+      {
+        "flow": "default-enabled-native-prologue-skip-title-train-map",
+        "initial": {
+          "enabled": true,
+          "src": "http://127.0.0.1:3041/play/audio/assets/story-65bpm.mp3",
+          "audioCount": 1,
+          "loop": true,
+          "ready": 4,
+          "mode": "story",
+          "reason": "title",
+          "error": null,
+          "playing": false,
+          "failed": false,
+          "duration": 60.029387755,
+          "currentTime": 0,
+          "blocked": true
+        },
+        "nativeFirstPlayback": {
+          "enabled": true,
+          "src": "http://127.0.0.1:3041/play/audio/assets/story-65bpm.mp3",
+          "audioCount": 1,
+          "loop": true,
+          "ready": 4,
+          "mode": "story",
+          "reason": "title",
+          "error": null,
+          "playing": true,
+          "failed": false,
+          "duration": 60.029387755,
+          "currentTime": 0.606457324,
+          "blocked": false
+        },
+        "onlySettingsControls": true,
+        "trainViewportTop": 26
+      },
+      {
+        "flow": "settings-mute-shelf-reader-native-next-shelf-city-settings-enable",
+        "onlySettingsControls": true,
+        "enabledAgain": {
+          "enabled": true,
+          "src": "http://127.0.0.1:3041/play/audio/assets/explore-80bpm.mp3",
+          "audioCount": 1,
+          "loop": true,
+          "ready": 4,
+          "mode": "explore",
+          "reason": "explore",
+          "error": null,
+          "playing": true,
+          "failed": false,
+          "duration": 60.029387755,
+          "currentTime": 2.920111357,
+          "blocked": false
+        }
+      },
+      {
+        "flow": "masked-mara80-native-watch-ending65-all-pictures-verse-map80",
+        "pictures": [
+          {
+            "phase": "crawl",
+            "picture": "1",
+            "scene": "four-fruits-ten-fetters.ending-mara.02"
+          },
+          {
+            "phase": "crawl",
+            "picture": "2",
+            "scene": "four-fruits-ten-fetters.ending-path.01"
+          },
+          {
+            "phase": "crawl",
+            "picture": "3",
+            "scene": "four-fruits-ten-fetters.ending-train.01"
+          },
+          {
+            "phase": "verse",
+            "picture": "3",
+            "scene": "four-fruits-ten-fetters.ending-verse.01"
+          }
+        ],
+        "onlySettingsControls": true
+      }
+    ],
+    "visualReview": "Ending verse844x390 screenshot inspected; original verse card and map/shelf buttons only, no music control or reserved corner."
+  },
+  "limits": "Linux Chromium/WebKitGTK are not physical iPad Safari or installed PWA tests. Native user gestures observed; no bypass policy or fake audio. No subjective listening or native hidden-document test. Existing false preference is retained.",
+  "publication": "Exact merge SHA, managed Pages, normal-TLS live bytes/ESM and live WebKit evidence are recorded in the release PR."
+}

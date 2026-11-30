@@ -1,6 +1,6 @@
-import {CATALOG} from '../../collection/catalog.js?v=background-music-1';
-import {routeOrder,rewardDefinitions} from '../../route/data.js?v=background-music-1';
-import {MODULE_COPY,MODULE_SLOT_LABELS} from './text.js?v=background-music-1';
+import {CATALOG} from '../../collection/catalog.js?v=music-settings-1';
+import {routeOrder,rewardDefinitions} from '../../route/data.js?v=music-settings-1';
+import {MODULE_COPY,MODULE_SLOT_LABELS} from './text.js?v=music-settings-1';
 
 // Fixed world-space slots. x/y are image centres, widths/heights are world
 // pixels; only module IDs are saved, never these coordinates or translated text.

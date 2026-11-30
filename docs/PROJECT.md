@@ -1,12 +1,16 @@
 # SutraZen project context
 
+## Music controls only in settings (2026-11-30)
+
+Music remains enabled by default and respects a saved disabled choice. Only the game settings dialog has a music toggle, labelled「關閉音樂／開啟音樂」by the saved preference even when autoplay is blocked. Ordinary trusted interaction still unlocks playback; prologue/train/ending/dialogue/readers have no music buttons or reserved control space. The same65/80 mapping, independent song positions, BFCache lifecycle and original media remain. Current dependency/shared-reader query is music-settings-1; the standalone Seven Factors package only synchronizes its original helper/query. Focused verification is recorded under docs/play/music-settings.
+
 ## Golden-kitten PWA home-screen icon (2026-11-30)
 
 The supplied four PNGs are served unchanged at `/game/icons/`. `/game/manifest.webmanifest` uses stable id/start_url `/game/`, root scope to include existing city/shelf/readers, and standalone display. The shared entry source head declares the manifest and180px Apple icon plus capable/title/theme metadata; the original builder regenerates `/game/index.html`. No service worker, route or progress changes. Chromium parsed manifest/installability checks pass; rounded-square/circular CSS previews were inspected. Physical iOS/Android installation remains device-side. Asset hashes and focused checks: [PWA record](play/pwa-icons/validation-summary.json). Exact Pages/live proof belongs to the release PR.
 
 ## Scene-based game background music (2026-11-30)
 
-Author-supplied65 BPM plays through title/prologue, train opening, full-page ending from the reveal through its verse, game readers and shelf; map/city/ordinary dialogue use80 BPM. Each document has one looping HTMLAudio element with separate music preferences and per-tab song positions. Native interaction unlocks browser-blocked autoplay; controls are available in settings, active story/crawl overlays and the reader's existing top rail. BFCache deliberately reloads media before seeking the saved position. Original WAVs remain byte-exact, with192kbps MP3 web derivatives. Public readers remain silent. Game queries and shared reader-layout query use background-music-1; the offline Seven Factors archive remains standalone and silent. See [implementation and validation](play/background-music/README.md); exact release proof belongs to the PR.
+Author-supplied65 BPM plays through title/prologue, train opening, full-page ending from the reveal through its verse, game readers and shelf; map/city/ordinary dialogue use80 BPM. Each document has one looping HTMLAudio element with separate music preferences and per-tab song positions. Native interaction unlocks browser-blocked autoplay; the current control is available only in settings. BFCache deliberately reloads media before seeking the saved position. Original WAVs remain byte-exact, with192kbps MP3 web derivatives. Public readers remain silent. Game queries and shared reader-layout query now use music-settings-1; the offline Seven Factors archive remains standalone and silent. See [implementation and validation](play/background-music/README.md); exact release proof belongs to the PR.
 
 ## Gatekeeper shifts left (2026-11-30)
 

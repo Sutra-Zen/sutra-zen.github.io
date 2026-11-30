@@ -1,4 +1,4 @@
-import { STORY_SCENES,canonicalStoryId } from './data.js?v=background-music-1';
+import { STORY_SCENES,canonicalStoryId } from './data.js?v=music-settings-1';
 
 // Presentation only. Never reads or writes completion, bookmarks or eligibility.
 export const STORY_STORAGE_KEY = 'sutrazen.play.story.v1';
