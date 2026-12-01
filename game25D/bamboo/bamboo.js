@@ -1,4 +1,4 @@
-import {startRegionScene} from '../region-scene.js?v=bamboo-region-1';
+import {startRegionScene} from '../region-scene.js?v=bamboo-stop-2';
 import {regionPortals,resolveRegionArrival,resolveRegionAutoDestination,rememberRegionVisit,REGION_WORLD_URL} from '../regions.js?v=bamboo-region-1';
 import {BAMBOO_LANDMARKS,selectBambooEntry} from './routes.js?v=bamboo-region-1';
 import {BAMBOO_SCENE,createBambooTerrain} from './terrain.js?v=bamboo-region-1';
