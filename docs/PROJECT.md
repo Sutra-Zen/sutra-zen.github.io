@@ -1,5 +1,13 @@
 # SutraZen project context
 
+## Modular2.5D world and three entry choices (2026-12-01)
+
+The author approved the whole fixed-view2.5D world and a new2.5D choice in the existing game entry for PWA testing. `/game25D/world/` contains32 independently configured landmarks, real elevation/foot collision, northern ferry islands, six lakes, four southern bridge channels and a progression-gated north/south boardwalk. Per-station JSON owns image overrides, display size, position, ground anchor and collision; moving a station also relocates its interaction/lock/base without changing the other31. Terrain, paths, water, sprites and flora remain separate layers. The author-only gallery shows all32 assets without game-progress actions.
+
+The original2D white-fog atlas is the modal overview, retaining the walking position; actual locked areas also reject walking. Original book eligibility, mandatory dialogue/reward notices, train/prologue and masked-Mara ending remain authoritative. Entry/settings/city/shelf/reader returns honor2d/25d/3d through the shared map preference. Only the separate walking-position key is new. The2D/3D art and original fourteen-book/scripture/media payloads stay protected; changed shared modules use a limited cache-cohort closure.
+
+See [the world notes](../game25D/world/README.md), [module index](../game25D/world/MODULES.md) and [focused validation](modular-world-validation.json). Release proof belongs to the exact merge-SHA Pages/live record in the release PR. Physical Safari/installed-PWA/deviceFPS remain separate device checks. Prior single-station/unpublished sections below are retained as historical snapshots, not current whole-world scope.
+
 ## Unpublished high-resolution2.5D terrain-module study (2026-12-01)
 
 `feat/hires-wheel-module` adds `/game25D/highres/` after the author approved a high-resolution wheel station and one raised path as the next step. Purpose-drawn1536×1024 terrain and two1254×1254 transparent wheel/pillar modules replace the small-atlas-crop approach only in this new study. Fixed45-degree world/height projection, continuous low stairs, terrain feet/mesh shadows and camera-space sprite depth make the station actually walkable and layered. It retains the approved robed kitten, analog controls and explicit original journey eligibility/dialogue handoff.

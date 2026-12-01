@@ -1,0 +1,35 @@
+{
+  "id": "recollection_lighthouse",
+  "bookId": "four-purities-six-recollections",
+  "conceptId": "six-recollections",
+  "label": "六念燈塔",
+  "x": 432,
+  "y": 405,
+  "kind": "building",
+  "art": {
+    "asset": "landmarks-1",
+    "sourceRect": [
+      0,
+      0,
+      1199,
+      1312
+    ],
+    "width": 560,
+    "height": 612.7773144286906,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.92
+    },
+    "override": "./assets/lighthouse.png",
+    "nativeMetadataPending": false,
+    "atlasSlot": 1,
+    "overrideNative": {
+      "width": 1199,
+      "height": 1312,
+      "sha256": "6caa2de019dd75bc27b1476aae9c6dcbea7319e6d5f156c3e161bed9708b3a95"
+    }
+  },
+  "obstacle": {
+    "radius": 1.5
+  }
+}

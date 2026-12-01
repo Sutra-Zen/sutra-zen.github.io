@@ -1,0 +1,35 @@
+{
+  "id": "fruition_valley",
+  "bookId": "four-fruits-ten-fetters",
+  "conceptId": "four-fruits",
+  "label": "滅諦-四向四果與十結",
+  "x": 1512,
+  "y": 585,
+  "kind": "landscape",
+  "art": {
+    "asset": "landmarks-4",
+    "sourceRect": [
+      0,
+      0,
+      1671,
+      941
+    ],
+    "width": 850,
+    "height": 478.6654697785757,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.78
+    },
+    "override": "./assets/fruition-hills.png",
+    "nativeMetadataPending": false,
+    "atlasSlot": 2,
+    "overrideNative": {
+      "width": 1671,
+      "height": 941,
+      "sha256": "f0e694a31d468b8f0a60722cda20e966ee6adb1be3cf318c0b3ab417627c4a42"
+    }
+  },
+  "obstacle": {
+    "radius": 0
+  }
+}

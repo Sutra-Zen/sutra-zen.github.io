@@ -3,11 +3,11 @@ export const GAME_LOCALE='zh-Hant';
 export const GAME_FUTURE_LOCALES=Object.freeze(['zh-Hans','en','ja']);
 export const GAME_UI=Object.freeze({
  brand:'SutraZen',title:'佛陀的解憂之旅',subtitle:'療癒系佛法繪本遊戲',tagline:'跟著小貓，讀懂煩惱，練習放下。',
- dockLabel:'旅程操作選單',dockPrevious:'向左查看旅程選單',dockNext:'向右查看地圖工具',navigation:'遊戲主選單',map:'地圖',mapMenu:'選擇地圖',map2D:'2D地圖',map3D:'3D地圖',city:'城池',shelf:'書架',
+ dockLabel:'旅程操作選單',dockPrevious:'向左查看旅程選單',dockNext:'向右查看地圖工具',navigation:'遊戲主選單',map:'地圖',mapMenu:'選擇地圖',map2D:'2D地圖',map25D:'2.5D地圖',map3D:'3D地圖',city:'城池',shelf:'書架',
  progress:(count,total)=>`已讀 ${count}／${total} 本`,settings:'設定',settingsTitle:'旅程設定',close:'關閉',start:'開始旅程',continue:'繼續旅程',enter3D:'3D進入',
  music:'背景音樂',musicOn:'開啟音樂',musicOff:'關閉音樂',
- mapModeTitle:'遊戲模式',mode2DHint:'適合不常玩遊戲的人學佛法',mode3DHint:'適合喜歡3D地圖探索的人',mapModeNote:'進入遊戲後，可在「設定」隨時切換2D／3D。',
- modeEnter:(mode,resume=false)=>`${mode==='3d'?'3D':'2D'} ${resume?'繼續遊戲':'進入遊戲'}`,
+ mapModeTitle:'遊戲模式',mode2DHint:'適合不常玩遊戲的人學佛法',mode25DHint:'適合喜歡繪本風格、走路探索的人',mode3DHint:'適合喜歡3D地圖探索的人',mapModeNote:'進入遊戲後，可在「設定」隨時切換2D／2.5D／3D。',
+ modeEnter:(mode,resume=false)=>mode==='25d'?(resume?'2.5D繼續遊戲':'2.5D進入'):`${mode==='3d'?'3D':'2D'} ${resume?'繼續遊戲':'進入遊戲'}`,
  titleArtUnavailable:'旅程封面尚未載入，您仍可開始。',localSave:'旅程進度保存在此裝置的瀏覽器。',
  cityStorageUnavailable:'城池對話紀錄目前無法永久保存；城景仍會依已讀紀錄自動顯示。',cityStorageCorrupt:'城池對話紀錄暫時無法讀取；城景、已讀紀錄與閱讀位置不受影響。',
  storageUnavailable:'進度目前無法永久保存；離開後可能無法續讀，本次仍可閱讀。',storageCorrupt:'原有存檔暫時無法讀取，您仍可開始閱讀或還原備份。',

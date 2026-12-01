@@ -1,0 +1,30 @@
+{
+  "id": "endeavor_boathouse",
+  "bookId": "iddhipada",
+  "conceptId": "iddhipada",
+  "label": "四如意足船塢",
+  "x": 1152,
+  "y": 531,
+  "kind": "building",
+  "art": {
+    "asset": "landmarks-1",
+    "sourceRect": [
+      627,
+      627,
+      627,
+      627
+    ],
+    "width": 620,
+    "height": 620.0,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    },
+    "override": null,
+    "nativeMetadataPending": false,
+    "atlasSlot": 3
+  },
+  "obstacle": {
+    "radius": 1.5
+  }
+}

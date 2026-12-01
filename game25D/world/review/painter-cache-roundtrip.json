@@ -1,0 +1,167 @@
+{
+  "result": "pass",
+  "firstDrawMs": 4474.579131,
+  "cachedDrawMs": 3.049702999999681,
+  "overviewMs": 431.9414859999997,
+  "nearByteExactAfterOverview": true,
+  "mixedCache": {
+    "entries": 10,
+    "chunkEntries": 9,
+    "bytes": 18954496,
+    "chunkBytes": 12278016,
+    "coarseBytes": 6676480,
+    "coarseSize": [
+      2048,
+      815
+    ],
+    "coarseBakeMs": 176.23490500000025,
+    "maximumBytes": 25165824,
+    "hits": 9,
+    "misses": 10,
+    "evictions": 0,
+    "chunkSize": 512,
+    "fullWorldBackingCanvas": false
+  },
+  "painter": {
+    "kind": "height-matched textured Canvas2D world with alpha depth layers",
+    "draws": 4,
+    "logicalSize": {
+      "width": 10240,
+      "height": 4073
+    },
+    "viewport": {
+      "x": -7806.799999999999,
+      "y": -2535.857869968484,
+      "scale": 1,
+      "width": 1180,
+      "height": 820
+    },
+    "dpr": 1,
+    "regions": 18,
+    "lakes": 6,
+    "terrainCells": 2992,
+    "decorations": 637,
+    "moduleCount": 32,
+    "coast": {
+      "visualBottom": -1.08,
+      "physicalSeaHeight": -0.28,
+      "waterPatternOpacityRange": [
+        0.055,
+        0.2
+      ],
+      "physicsUnchanged": true
+    },
+    "cache": {
+      "entries": 10,
+      "chunkEntries": 9,
+      "bytes": 18954496,
+      "chunkBytes": 12278016,
+      "coarseBytes": 6676480,
+      "coarseSize": [
+        2048,
+        815
+      ],
+      "coarseBakeMs": 176.23490500000025,
+      "maximumBytes": 25165824,
+      "hits": 18,
+      "misses": 10,
+      "evictions": 0,
+      "chunkSize": 512,
+      "fullWorldBackingCanvas": false
+    },
+    "kits": {
+      "terrain": true,
+      "flora": true,
+      "gutterProtected": true
+    },
+    "lastDraw": {
+      "tiles": 9,
+      "spritesBehind": 20,
+      "spritesForeground": 2,
+      "visibleSprites": 22,
+      "fogCount": 0,
+      "lod": 1,
+      "coarseOverview": false,
+      "now": 540
+    },
+    "bakeTimings": [
+      {
+        "sea": 16.65000599999985,
+        "coast": 31.590107000000216,
+        "grass": 242.9544229999999,
+        "path": 213.44846499999994,
+        "lake": 6.8249189999996815,
+        "bridge": 2.2394030000000384
+      },
+      {
+        "sea": 6.134519000000182,
+        "coast": 3.941425999999865,
+        "grass": 199.10406199999989,
+        "path": 230.13038899999992,
+        "lake": 2.9546699999996235,
+        "bridge": 1.2524069999999483
+      },
+      {
+        "sea": 6.280497999999625,
+        "coast": 3.8578410000000076,
+        "grass": 260.19680100000005,
+        "path": 151.89060599999993,
+        "lake": 5.8192840000001524,
+        "bridge": 1.1933269999999538
+      },
+      {
+        "sea": 8.61394300000029,
+        "coast": 3.714763999999832,
+        "grass": 209.31064399999968,
+        "path": 226.68397400000003,
+        "lake": 6.174909999999727,
+        "bridge": 1.1456060000000434
+      },
+      {
+        "sea": 6.179655999999795,
+        "coast": 3.499290000000201,
+        "grass": 216.43531299999995,
+        "path": 116.87283699999989,
+        "lake": 0.005898999999772059,
+        "bridge": 1.7261389999994208
+      },
+      {
+        "sea": 6.438247000000047,
+        "coast": 6.328940999999759,
+        "grass": 245.13672000000042,
+        "path": 144.42815699999937,
+        "lake": 0.005027999999583699,
+        "bridge": 1.2279899999994086
+      },
+      {
+        "sea": 8.670979000000443,
+        "coast": 194.63845200000014,
+        "grass": 109.94983800000045,
+        "path": 114.22716899999978,
+        "lake": 2.8965320000006614,
+        "bridge": 1.2017290000003413
+      },
+      {
+        "sea": 6.180768000000171,
+        "coast": 226.53772200000003,
+        "grass": 88.45798000000013,
+        "path": 158.18058500000006,
+        "lake": 0.005497999999533931,
+        "bridge": 1.2543390000000727
+      },
+      {
+        "sea": 8.618749999999636,
+        "coast": 246.9500740000003,
+        "grass": 63.49686800000018,
+        "path": 146.34107399999994,
+        "lake": 0.005056999999396794,
+        "bridge": 1.1139069999999265
+      }
+    ],
+    "sourceGeometryUnchanged": true
+  },
+  "sourceSHA256": {
+    "game25D/world/painter.js": "65cf5744a0eafe0f400c6f12245d1b7ac6ca6d4daa008d7f40a7b9a36eb6ac18"
+  },
+  "engine": "Native Skia Canvas2D CPU only; no browser or GPU"
+}

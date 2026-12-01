@@ -18,14 +18,14 @@ if (collectionParams.get('collection') === '1' && collectionParams.has('journey'
 async function initializeCollection() {
   const [{ store }, { CATALOG, COLLECTION_TEXT: text }, policy, {issueFirstCompletionReceipt}, pagination, {storyStore}, {pendingStory}, {getRequiredStoryEvent}, {getMapURL}] = await Promise.all([
     import('./store.js?v=joy-walk-game-1'), import('./catalog.js?v=joy-walk-game-1'), import('../route/eligibility.js?v=joy-walk-game-1'), import('../story/completion-receipt.js?v=joy-walk-game-1').catch(() => ({issueFirstCompletionReceipt: () => false})), import('./migrations.js?v=joy-walk-game-1'),
-    import('../story/store.js?v=joy-walk-game-1'), import('../story/pending.js?v=joy-walk-game-1'), import('../story/flow.js?v=joy-walk-game-1'), import('../map-mode.js?v=joy-walk-game-1'),
+    import('../story/store.js?v=joy-walk-game-1'), import('../story/pending.js?v=joy-walk-game-1'), import('../story/flow.js?v=joy-walk-game-1'), import('../map-mode.js?v=painted-world-game-1'),
   ]);
   const parts = location.pathname.split('/').filter(Boolean);
   const bookId = parts[parts.indexOf('book') - 1];
   const book = CATALOG.find(book => book.id === bookId);
   if (!book || typeof window.showPage !== 'function') return;
   let redirecting = false;
-  const gameURL = new URL('../../game/?v=joy-walk-game-1', import.meta.url);
+  const gameURL = new URL('../../game/?v=painted-world-game-1', import.meta.url);
   const denyEntry = () => {
     if (redirecting) return;
     redirecting = true;
@@ -82,7 +82,7 @@ async function initializeCollection() {
   document.body.dataset.collectionBook = bookId;
   document.body.dataset.collectionMode = reviewing ? 'review' : 'mainline';
   // Optional soundtrack only for an eligible game reader, never the public book.
-  import('../audio/music.js?v=joy-walk-game-1').then(({initializeGameMusic})=>{
+  import('../audio/music.js?v=painted-world-game-1').then(({initializeGameMusic})=>{
     initializeGameMusic({scene:'reader'});
   }).catch(()=>{});
   // Return hints never grant access. All game readers now share the same shell.

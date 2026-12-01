@@ -1,0 +1,1416 @@
+{
+  "result": "pass",
+  "engine": "Chromium software WebGL; trusted native mouse/touch/keyboard",
+  "physicalSafari": false,
+  "installedPWA": false,
+  "fixture": "Geometry fixtures have valid original collection envelopes and all narrative checkpoints seen only in isolated profiles; no production/user saves changed. Fresh entry is tested separately without this fixture.",
+  "cases": [
+    {
+      "case": "native non-cardinal analog move, live foot lift, release to rest and progress unchanged",
+      "distance": 3.112149652546649,
+      "footLifts": [
+        0.20449785752400185,
+        0.17476764597602756
+      ],
+      "modalRetainedPosition": true,
+      "fogAssertion": "Actual native DOM count >20; exact canonical count29 is covered by the progression/source checks."
+    },
+    {
+      "case": "viewport controls",
+      "size": [
+        390,
+        844
+      ],
+      "controls": [
+        {
+          "text": "看地圖",
+          "rect": {
+            "x": 169.96875,
+            "y": 112,
+            "width": 56.015625,
+            "height": 44,
+            "top": 112,
+            "right": 225.984375,
+            "bottom": 156,
+            "left": 169.96875
+          },
+          "hit": true
+        },
+        {
+          "text": "找小貓",
+          "rect": {
+            "x": 229.984375,
+            "y": 112,
+            "width": 56.015625,
+            "height": 44,
+            "top": 112,
+            "right": 286,
+            "bottom": 156,
+            "left": 229.984375
+          },
+          "hit": true
+        },
+        {
+          "text": "＋",
+          "rect": {
+            "x": 290,
+            "y": 112,
+            "width": 44,
+            "height": 44,
+            "top": 112,
+            "right": 334,
+            "bottom": 156,
+            "left": 290
+          },
+          "hit": true
+        },
+        {
+          "text": "−",
+          "rect": {
+            "x": 338,
+            "y": 112,
+            "width": 44,
+            "height": 44,
+            "top": 112,
+            "right": 382,
+            "bottom": 156,
+            "left": 338
+          },
+          "hit": true
+        },
+        {
+          "text": "",
+          "rect": {
+            "x": 76,
+            "y": 552,
+            "width": 126,
+            "height": 126,
+            "top": 552,
+            "right": 202,
+            "bottom": 678,
+            "left": 76
+          },
+          "hit": true
+        },
+        {
+          "text": "➤下一站",
+          "rect": {
+            "x": 310.984375,
+            "y": 337.59375,
+            "width": 64.015625,
+            "height": 80,
+            "top": 337.59375,
+            "right": 375,
+            "bottom": 417.59375,
+            "left": 310.984375
+          },
+          "hit": true
+        },
+        {
+          "text": "接續這一站",
+          "rect": {
+            "x": 130,
+            "y": 776,
+            "width": 133,
+            "height": 44,
+            "top": 776,
+            "right": 263,
+            "bottom": 820,
+            "left": 130
+          },
+          "hit": true
+        },
+        {
+          "text": "地圖",
+          "rect": {
+            "x": 8,
+            "y": 335,
+            "width": 56,
+            "height": 54,
+            "top": 335,
+            "right": 64,
+            "bottom": 389,
+            "left": 8
+          },
+          "hit": true
+        },
+        {
+          "text": "城池",
+          "rect": {
+            "x": 8,
+            "y": 395,
+            "width": 56,
+            "height": 54,
+            "top": 395,
+            "right": 64,
+            "bottom": 449,
+            "left": 8
+          },
+          "hit": true
+        },
+        {
+          "text": "書架",
+          "rect": {
+            "x": 8,
+            "y": 455,
+            "width": 56,
+            "height": 54,
+            "top": 455,
+            "right": 64,
+            "bottom": 509,
+            "left": 8
+          },
+          "hit": true
+        },
+        {
+          "text": "設定",
+          "rect": {
+            "x": 282,
+            "y": 784,
+            "width": 100,
+            "height": 48,
+            "top": 784,
+            "right": 382,
+            "bottom": 832,
+            "left": 282
+          },
+          "hit": true
+        }
+      ]
+    },
+    {
+      "case": "viewport controls",
+      "size": [
+        390,
+        724
+      ],
+      "controls": [
+        {
+          "text": "看地圖",
+          "rect": {
+            "x": 169.96875,
+            "y": 112,
+            "width": 56.015625,
+            "height": 44,
+            "top": 112,
+            "right": 225.984375,
+            "bottom": 156,
+            "left": 169.96875
+          },
+          "hit": true
+        },
+        {
+          "text": "找小貓",
+          "rect": {
+            "x": 229.984375,
+            "y": 112,
+            "width": 56.015625,
+            "height": 44,
+            "top": 112,
+            "right": 286,
+            "bottom": 156,
+            "left": 229.984375
+          },
+          "hit": true
+        },
+        {
+          "text": "＋",
+          "rect": {
+            "x": 290,
+            "y": 112,
+            "width": 44,
+            "height": 44,
+            "top": 112,
+            "right": 334,
+            "bottom": 156,
+            "left": 290
+          },
+          "hit": true
+        },
+        {
+          "text": "−",
+          "rect": {
+            "x": 338,
+            "y": 112,
+            "width": 44,
+            "height": 44,
+            "top": 112,
+            "right": 382,
+            "bottom": 156,
+            "left": 338
+          },
+          "hit": true
+        },
+        {
+          "text": "",
+          "rect": {
+            "x": 76,
+            "y": 432,
+            "width": 126,
+            "height": 126,
+            "top": 432,
+            "right": 202,
+            "bottom": 558,
+            "left": 76
+          },
+          "hit": true
+        },
+        {
+          "text": "➤下一站",
+          "rect": {
+            "x": 310.984375,
+            "y": 289.59375,
+            "width": 64.015625,
+            "height": 80,
+            "top": 289.59375,
+            "right": 375,
+            "bottom": 369.59375,
+            "left": 310.984375
+          },
+          "hit": true
+        },
+        {
+          "text": "接續這一站",
+          "rect": {
+            "x": 130,
+            "y": 656,
+            "width": 133,
+            "height": 44,
+            "top": 656,
+            "right": 263,
+            "bottom": 700,
+            "left": 130
+          },
+          "hit": true
+        },
+        {
+          "text": "地圖",
+          "rect": {
+            "x": 8,
+            "y": 275,
+            "width": 56,
+            "height": 54,
+            "top": 275,
+            "right": 64,
+            "bottom": 329,
+            "left": 8
+          },
+          "hit": true
+        },
+        {
+          "text": "城池",
+          "rect": {
+            "x": 8,
+            "y": 335,
+            "width": 56,
+            "height": 54,
+            "top": 335,
+            "right": 64,
+            "bottom": 389,
+            "left": 8
+          },
+          "hit": true
+        },
+        {
+          "text": "書架",
+          "rect": {
+            "x": 8,
+            "y": 395,
+            "width": 56,
+            "height": 54,
+            "top": 395,
+            "right": 64,
+            "bottom": 449,
+            "left": 8
+          },
+          "hit": true
+        },
+        {
+          "text": "設定",
+          "rect": {
+            "x": 282,
+            "y": 664,
+            "width": 100,
+            "height": 48,
+            "top": 664,
+            "right": 382,
+            "bottom": 712,
+            "left": 282
+          },
+          "hit": true
+        }
+      ]
+    },
+    {
+      "case": "viewport controls",
+      "size": [
+        844,
+        390
+      ],
+      "controls": [
+        {
+          "text": "四聖諦法輪遺跡",
+          "rect": {
+            "x": 174.1796875,
+            "y": 113.953125,
+            "width": 110.015625,
+            "height": 44,
+            "top": 113.953125,
+            "right": 284.1953125,
+            "bottom": 157.953125,
+            "left": 174.1796875
+          },
+          "hit": true
+        },
+        {
+          "text": "看地圖",
+          "rect": {
+            "x": 573.953125,
+            "y": 12,
+            "width": 76.015625,
+            "height": 44,
+            "top": 12,
+            "right": 649.96875,
+            "bottom": 56,
+            "left": 573.953125
+          },
+          "hit": true
+        },
+        {
+          "text": "找小貓",
+          "rect": {
+            "x": 655.96875,
+            "y": 12,
+            "width": 76.015625,
+            "height": 44,
+            "top": 12,
+            "right": 731.984375,
+            "bottom": 56,
+            "left": 655.96875
+          },
+          "hit": true
+        },
+        {
+          "text": "＋",
+          "rect": {
+            "x": 737.984375,
+            "y": 12,
+            "width": 44.015625,
+            "height": 44,
+            "top": 12,
+            "right": 782,
+            "bottom": 56,
+            "left": 737.984375
+          },
+          "hit": true
+        },
+        {
+          "text": "−",
+          "rect": {
+            "x": 788,
+            "y": 12,
+            "width": 44,
+            "height": 44,
+            "top": 12,
+            "right": 832,
+            "bottom": 56,
+            "left": 788
+          },
+          "hit": true
+        },
+        {
+          "text": "",
+          "rect": {
+            "x": 105,
+            "y": 253,
+            "width": 122,
+            "height": 122,
+            "top": 253,
+            "right": 227,
+            "bottom": 375,
+            "left": 105
+          },
+          "hit": true
+        },
+        {
+          "text": "➤下一站",
+          "rect": {
+            "x": 764.984375,
+            "y": 156,
+            "width": 64.015625,
+            "height": 80,
+            "top": 156,
+            "right": 829,
+            "bottom": 236,
+            "left": 764.984375
+          },
+          "hit": true
+        },
+        {
+          "text": "接續這一站",
+          "rect": {
+            "x": 458,
+            "y": 319,
+            "width": 203,
+            "height": 44,
+            "top": 319,
+            "right": 661,
+            "bottom": 363,
+            "left": 458
+          },
+          "hit": true
+        },
+        {
+          "text": "地圖",
+          "rect": {
+            "x": 10,
+            "y": 62,
+            "width": 76,
+            "height": 44,
+            "top": 62,
+            "right": 86,
+            "bottom": 106,
+            "left": 10
+          },
+          "hit": true
+        },
+        {
+          "text": "城池",
+          "rect": {
+            "x": 10,
+            "y": 110,
+            "width": 76,
+            "height": 44,
+            "top": 110,
+            "right": 86,
+            "bottom": 154,
+            "left": 10
+          },
+          "hit": true
+        },
+        {
+          "text": "書架",
+          "rect": {
+            "x": 10,
+            "y": 158,
+            "width": 76,
+            "height": 44,
+            "top": 158,
+            "right": 86,
+            "bottom": 202,
+            "left": 10
+          },
+          "hit": true
+        },
+        {
+          "text": "設定",
+          "rect": {
+            "x": 702,
+            "y": 334,
+            "width": 132,
+            "height": 48,
+            "top": 334,
+            "right": 834,
+            "bottom": 382,
+            "left": 702
+          },
+          "hit": true
+        }
+      ]
+    },
+    {
+      "case": "viewport controls",
+      "size": [
+        1180,
+        720
+      ],
+      "controls": [
+        {
+          "text": "四聖諦法輪遺跡",
+          "rect": {
+            "x": 335.1875,
+            "y": 302.046875,
+            "width": 124,
+            "height": 44,
+            "top": 302.046875,
+            "right": 459.1875,
+            "bottom": 346.046875,
+            "left": 335.1875
+          },
+          "hit": true
+        },
+        {
+          "text": "看地圖",
+          "rect": {
+            "x": 909.953125,
+            "y": 12,
+            "width": 76.015625,
+            "height": 44,
+            "top": 12,
+            "right": 985.96875,
+            "bottom": 56,
+            "left": 909.953125
+          },
+          "hit": true
+        },
+        {
+          "text": "找小貓",
+          "rect": {
+            "x": 991.96875,
+            "y": 12,
+            "width": 76.015625,
+            "height": 44,
+            "top": 12,
+            "right": 1067.984375,
+            "bottom": 56,
+            "left": 991.96875
+          },
+          "hit": true
+        },
+        {
+          "text": "＋",
+          "rect": {
+            "x": 1073.984375,
+            "y": 12,
+            "width": 44.015625,
+            "height": 44,
+            "top": 12,
+            "right": 1118,
+            "bottom": 56,
+            "left": 1073.984375
+          },
+          "hit": true
+        },
+        {
+          "text": "−",
+          "rect": {
+            "x": 1124,
+            "y": 12,
+            "width": 44,
+            "height": 44,
+            "top": 12,
+            "right": 1168,
+            "bottom": 56,
+            "left": 1124
+          },
+          "hit": true
+        },
+        {
+          "text": "",
+          "rect": {
+            "x": 105,
+            "y": 546,
+            "width": 150,
+            "height": 150,
+            "top": 546,
+            "right": 255,
+            "bottom": 696,
+            "left": 105
+          },
+          "hit": true
+        },
+        {
+          "text": "➤下一站",
+          "rect": {
+            "x": 1100.984375,
+            "y": 288,
+            "width": 64.015625,
+            "height": 80,
+            "top": 288,
+            "right": 1165,
+            "bottom": 368,
+            "left": 1100.984375
+          },
+          "hit": true
+        },
+        {
+          "text": "接續這一站",
+          "rect": {
+            "x": 765,
+            "y": 645,
+            "width": 226,
+            "height": 44,
+            "top": 645,
+            "right": 991,
+            "bottom": 689,
+            "left": 765
+          },
+          "hit": true
+        },
+        {
+          "text": "地圖",
+          "rect": {
+            "x": 10,
+            "y": 268.125,
+            "width": 76,
+            "height": 57.25,
+            "top": 268.125,
+            "right": 86,
+            "bottom": 325.375,
+            "left": 10
+          },
+          "hit": true
+        },
+        {
+          "text": "城池",
+          "rect": {
+            "x": 10,
+            "y": 331.375,
+            "width": 76,
+            "height": 57.25,
+            "top": 331.375,
+            "right": 86,
+            "bottom": 388.625,
+            "left": 10
+          },
+          "hit": true
+        },
+        {
+          "text": "書架",
+          "rect": {
+            "x": 10,
+            "y": 394.625,
+            "width": 76,
+            "height": 57.25,
+            "top": 394.625,
+            "right": 86,
+            "bottom": 451.875,
+            "left": 10
+          },
+          "hit": true
+        },
+        {
+          "text": "設定",
+          "rect": {
+            "x": 1022,
+            "y": 660,
+            "width": 148,
+            "height": 48,
+            "top": 660,
+            "right": 1170,
+            "bottom": 708,
+            "left": 1022
+          },
+          "hit": true
+        }
+      ]
+    },
+    {
+      "case": "all32 via native overview selection and explicit allowed visit",
+      "visits": [
+        {
+          "id": "harbor",
+          "position": {
+            "x": -67.2,
+            "z": -0.5400000000000005,
+            "y": 0.10201770119540401
+          },
+          "height": 0.10201770119540401,
+          "cacheBytes": 12278016
+        },
+        {
+          "id": "recollection_lighthouse",
+          "position": {
+            "x": -36.8,
+            "z": -3.0600000000000005,
+            "y": 0.08360831498992066
+          },
+          "height": 0.08360831498992066,
+          "cacheBytes": 24556032
+        },
+        {
+          "id": "confidence_lagoon",
+          "position": {
+            "x": -36.8,
+            "z": 14.759999999999998,
+            "y": 0.024681122291391522
+          },
+          "height": 0.024681122291391522,
+          "cacheBytes": 24556032
+        },
+        {
+          "id": "endeavor_boathouse",
+          "position": {
+            "x": 35.2,
+            "z": 11.34,
+            "y": 0.024899817911248106
+          },
+          "height": 0.024899817911248106,
+          "cacheBytes": 24556032
+        },
+        {
+          "id": "aggregates_lake",
+          "position": {
+            "x": 51.2,
+            "z": 0.3600000000000012,
+            "y": 0.028320034855564117
+          },
+          "height": 0.028320034855564117,
+          "cacheBytes": 24556032
+        },
+        {
+          "id": "senses_lake",
+          "position": {
+            "x": 69.6,
+            "z": 0.3600000000000012,
+            "y": 0.04277998355153991
+          },
+          "height": 0.04277998355153991,
+          "cacheBytes": 24556032
+        },
+        {
+          "id": "dependent_origination_court",
+          "position": {
+            "x": 57.6,
+            "z": 5.4,
+            "y": 0.09590827561697074
+          },
+          "height": 0.09590827561697074,
+          "cacheBytes": 24556032
+        },
+        {
+          "id": "truth_wheel_ruin",
+          "position": {
+            "x": 51.2,
+            "z": 19.259999999999998,
+            "y": 0.08184905574660445
+          },
+          "height": 0.08184905574660445,
+          "cacheBytes": 24556032
+        },
+        {
+          "id": "mindfulness_pavilion",
+          "position": {
+            "x": -12.8,
+            "z": -1.2600000000000005,
+            "y": 0.04887673870729281
+          },
+          "height": 0.04887673870729281,
+          "cacheBytes": 24556032
+        },
+        {
+          "id": "inversion_grove",
+          "position": {
+            "x": -12.8,
+            "z": 14.4,
+            "y": 0.09966884670324018
+          },
+          "height": 0.09966884670324018,
+          "cacheBytes": 24556032
+        },
+        {
+          "id": "breathing_grove",
+          "position": {
+            "x": 35.2,
+            "z": -3.42,
+            "y": 0.13349318902687046
+          },
+          "height": 0.13349318902687046,
+          "cacheBytes": 24556032
+        },
+        {
+          "id": "jhana_water_garden",
+          "position": {
+            "x": 35.2,
+            "z": 21.060000000000002,
+            "y": 0.03513776310907387
+          },
+          "height": 0.03513776310907387,
+          "cacheBytes": 24556032
+        },
+        {
+          "id": "effort_garden",
+          "position": {
+            "x": 11.2,
+            "z": 5.3999999999999995,
+            "y": 0.10668675975441615
+          },
+          "height": 0.10668675975441615,
+          "cacheBytes": 24556032
+        },
+        {
+          "id": "wholesome_lake",
+          "position": {
+            "x": 11.2,
+            "z": 21.6,
+            "y": 0.0164752673132953
+          },
+          "height": 0.0164752673132953,
+          "cacheBytes": 24556032
+        },
+        {
+          "id": "fruition_valley",
+          "position": {
+            "x": 71.2,
+            "z": 13.5,
+            "y": 3.2644272233733
+          },
+          "height": 3.2644272233733,
+          "cacheBytes": 24556032
+        },
+        {
+          "id": "path_station",
+          "position": {
+            "x": 68,
+            "z": 26.46,
+            "y": 0.11054435456280695
+          },
+          "height": 0.11054435456280695,
+          "cacheBytes": 24556032
+        },
+        {
+          "id": "awakening_overview",
+          "position": {
+            "x": -63.2,
+            "z": -33.660000000000004,
+            "y": 0.15
+          },
+          "height": 0.15,
+          "cacheBytes": 24556032
+        },
+        {
+          "id": "mindfulness-awakening",
+          "position": {
+            "x": -12.8,
+            "z": -32.760000000000005,
+            "y": 0.575483967147027
+          },
+          "height": 0.575483967147027,
+          "cacheBytes": 24556032
+        },
+        {
+          "id": "effort-awakening",
+          "position": {
+            "x": 11.2,
+            "z": -33.480000000000004,
+            "y": 0.6304521668051317
+          },
+          "height": 0.6304521668051317,
+          "cacheBytes": 24556032
+        },
+        {
+          "id": "discrimination-awakening",
+          "position": {
+            "x": 59.2,
+            "z": -32.760000000000005,
+            "y": 0.5584996504159213
+          },
+          "height": 0.5584996504159213,
+          "cacheBytes": 24556032
+        },
+        {
+          "id": "faith-root-power",
+          "position": {
+            "x": -36.8,
+            "z": -20.16,
+            "y": 0.6211489972102642
+          },
+          "height": 0.6211489972102642,
+          "cacheBytes": 24556032
+        },
+        {
+          "id": "mindfulness-root-power",
+          "position": {
+            "x": -12.8,
+            "z": -19.8,
+            "y": 0.6107177413035391
+          },
+          "height": 0.6107177413035391,
+          "cacheBytes": 24556032
+        },
+        {
+          "id": "effort-root-power",
+          "position": {
+            "x": 11.2,
+            "z": -19.98,
+            "y": 0.6270223067195964
+          },
+          "height": 0.6270223067195964,
+          "cacheBytes": 24556032
+        },
+        {
+          "id": "concentration-root-power",
+          "position": {
+            "x": 35.2,
+            "z": -19.259999999999998,
+            "y": 0.5760594875146426
+          },
+          "height": 0.5760594875146426,
+          "cacheBytes": 24556032
+        },
+        {
+          "id": "wisdom-root-power",
+          "position": {
+            "x": 59.2,
+            "z": -19.62,
+            "y": 0.6058742612084332
+          },
+          "height": 0.6058742612084332,
+          "cacheBytes": 24556032
+        },
+        {
+          "id": "concentration-awakening-group",
+          "position": {
+            "x": 35.2,
+            "z": -32.400000000000006,
+            "y": 0.5289124287753517
+          },
+          "height": 0.5289124287753517,
+          "cacheBytes": 24556032
+        },
+        {
+          "id": "faculties_overview",
+          "position": {
+            "x": -63.2,
+            "z": -20.16,
+            "y": 0.15
+          },
+          "height": 0.15,
+          "cacheBytes": 24556032
+        },
+        {
+          "id": "path_road",
+          "position": {
+            "x": -43.2,
+            "z": 32.8,
+            "y": 0.01973762601996777
+          },
+          "height": 0.01973762601996777,
+          "cacheBytes": 24556032
+        },
+        {
+          "id": "path_bridge_mindfulness",
+          "position": {
+            "x": -12.8,
+            "z": 36,
+            "y": 0.7197075038311507
+          },
+          "height": 0.7197075038311507,
+          "cacheBytes": 24556032
+        },
+        {
+          "id": "path_bridge_effort_ethics",
+          "position": {
+            "x": 11.2,
+            "z": 36,
+            "y": 0.7618010728764418
+          },
+          "height": 0.7618010728764418,
+          "cacheBytes": 24556032
+        },
+        {
+          "id": "path_bridge_concentration",
+          "position": {
+            "x": 35.2,
+            "z": 36,
+            "y": 0.7222957474100178
+          },
+          "height": 0.7222957474100178,
+          "cacheBytes": 24556032
+        },
+        {
+          "id": "path_bridge_wisdom",
+          "position": {
+            "x": 59.2,
+            "z": 36,
+            "y": 0.7552430227528466
+          },
+          "height": 0.7552430227528466,
+          "cacheBytes": 24556032
+        }
+      ],
+      "progressExact": true
+    },
+    {
+      "case": "zoomed whole world and bounded cache",
+      "view": {
+        "x": 14.609523809523807,
+        "y": 181.13619047619048,
+        "scale": 0.11238095238095239,
+        "width": 1180,
+        "height": 820
+      },
+      "painter": {
+        "kind": "height-matched textured Canvas2D world with alpha depth layers",
+        "draws": 125,
+        "logicalSize": {
+          "width": 10240,
+          "height": 4073
+        },
+        "viewport": {
+          "x": 14.609523809523807,
+          "y": 181.13619047619048,
+          "scale": 0.11238095238095239,
+          "width": 1180,
+          "height": 820
+        },
+        "dpr": 1,
+        "regions": 18,
+        "lakes": 6,
+        "terrainCells": 2992,
+        "decorations": 637,
+        "moduleCount": 32,
+        "coast": {
+          "visualBottom": -1.08,
+          "physicalSeaHeight": -0.28,
+          "waterPatternOpacityRange": [
+            0.055,
+            0.2
+          ],
+          "physicsUnchanged": true
+        },
+        "cache": {
+          "entries": 559,
+          "bytes": 25152880,
+          "maximumBytes": 25165824,
+          "hits": 3784,
+          "misses": 934,
+          "evictions": 375,
+          "chunkSize": 512,
+          "fullWorldBackingCanvas": false
+        },
+        "kits": {
+          "terrain": true,
+          "flora": true,
+          "gutterProtected": true
+        },
+        "lastDraw": {
+          "tiles": 352,
+          "spritesBehind": 668,
+          "spritesForeground": 1,
+          "visibleSprites": 669,
+          "fogCount": 0,
+          "lod": 0.125,
+          "now": 117221.5
+        },
+        "bakeTimings": [
+          {
+            "sea": 0.19999999925494194,
+            "coast": 0,
+            "grass": 0,
+            "path": 0,
+            "lake": 0,
+            "bridge": 0.5
+          },
+          {
+            "sea": 0,
+            "coast": 0,
+            "grass": 0,
+            "path": 0,
+            "lake": 0,
+            "bridge": 0.5999999977648258
+          },
+          {
+            "sea": 0.19999999925494194,
+            "coast": 0,
+            "grass": 0,
+            "path": 0,
+            "lake": 0,
+            "bridge": 0.4000000022351742
+          },
+          {
+            "sea": 0,
+            "coast": 0,
+            "grass": 0,
+            "path": 0,
+            "lake": 0,
+            "bridge": 0.5
+          },
+          {
+            "sea": 0,
+            "coast": 0,
+            "grass": 0,
+            "path": 0,
+            "lake": 0,
+            "bridge": 0.6999999992549419
+          },
+          {
+            "sea": 0,
+            "coast": 0,
+            "grass": 0,
+            "path": 0.09999999776482582,
+            "lake": 0,
+            "bridge": 0.4000000022351742
+          },
+          {
+            "sea": 0,
+            "coast": 0,
+            "grass": 0,
+            "path": 0.09999999776482582,
+            "lake": 0,
+            "bridge": 0.5
+          },
+          {
+            "sea": 0.10000000149011612,
+            "coast": 0,
+            "grass": 0,
+            "path": 0,
+            "lake": 0,
+            "bridge": 1
+          },
+          {
+            "sea": 0.19999999925494194,
+            "coast": 0,
+            "grass": 0,
+            "path": 0,
+            "lake": 0,
+            "bridge": 0.5
+          },
+          {
+            "sea": 0.10000000149011612,
+            "coast": 0,
+            "grass": 0,
+            "path": 0,
+            "lake": 0,
+            "bridge": 0.3999999985098839
+          },
+          {
+            "sea": 0.19999999925494194,
+            "coast": 0,
+            "grass": 0,
+            "path": 0,
+            "lake": 0,
+            "bridge": 0.5
+          },
+          {
+            "sea": 0.19999999925494194,
+            "coast": 0,
+            "grass": 0.10000000149011612,
+            "path": 0.10000000149011612,
+            "lake": 0,
+            "bridge": 0.29999999701976776
+          },
+          {
+            "sea": 0,
+            "coast": 0,
+            "grass": 0,
+            "path": 0,
+            "lake": 0,
+            "bridge": 0.5999999977648258
+          },
+          {
+            "sea": 0.20000000298023224,
+            "coast": 0,
+            "grass": 0,
+            "path": 0,
+            "lake": 0,
+            "bridge": 0.5999999977648258
+          },
+          {
+            "sea": 0.19999999925494194,
+            "coast": 0,
+            "grass": 0,
+            "path": 0,
+            "lake": 0,
+            "bridge": 0.5
+          },
+          {
+            "sea": 0.20000000298023224,
+            "coast": 0,
+            "grass": 0,
+            "path": 0,
+            "lake": 0,
+            "bridge": 0.3999999985098839
+          },
+          {
+            "sea": 0.19999999925494194,
+            "coast": 0,
+            "grass": 0,
+            "path": 0,
+            "lake": 0,
+            "bridge": 0.6000000014901161
+          },
+          {
+            "sea": 0,
+            "coast": 0,
+            "grass": 0,
+            "path": 0,
+            "lake": 0.10000000149011612,
+            "bridge": 0.6999999992549419
+          },
+          {
+            "sea": 0.10000000149011612,
+            "coast": 0,
+            "grass": 0,
+            "path": 0,
+            "lake": 0,
+            "bridge": 0.5
+          },
+          {
+            "sea": 0.09999999776482582,
+            "coast": 0,
+            "grass": 0,
+            "path": 0,
+            "lake": 0,
+            "bridge": 0.5
+          },
+          {
+            "sea": 0.10000000149011612,
+            "coast": 0,
+            "grass": 0,
+            "path": 0,
+            "lake": 0,
+            "bridge": 0.5
+          },
+          {
+            "sea": 0.19999999925494194,
+            "coast": 0,
+            "grass": 0,
+            "path": 0,
+            "lake": 0,
+            "bridge": 0.3999999985098839
+          },
+          {
+            "sea": 0.10000000149011612,
+            "coast": 0,
+            "grass": 0.09999999776482582,
+            "path": 0,
+            "lake": 0,
+            "bridge": 0.5
+          },
+          {
+            "sea": 0.10000000149011612,
+            "coast": 0,
+            "grass": 0,
+            "path": 0,
+            "lake": 0,
+            "bridge": 0.8000000007450581
+          },
+          {
+            "sea": 0.19999999925494194,
+            "coast": 0,
+            "grass": 0,
+            "path": 0,
+            "lake": 0,
+            "bridge": 0.5
+          },
+          {
+            "sea": 0,
+            "coast": 0,
+            "grass": 0,
+            "path": 0,
+            "lake": 0,
+            "bridge": 0.6000000014901161
+          },
+          {
+            "sea": 0.20000000298023224,
+            "coast": 0,
+            "grass": 0,
+            "path": 0,
+            "lake": 0,
+            "bridge": 0.5
+          },
+          {
+            "sea": 0.09999999776482582,
+            "coast": 0,
+            "grass": 0,
+            "path": 0,
+            "lake": 0,
+            "bridge": 0.6000000014901161
+          },
+          {
+            "sea": 0.20000000298023224,
+            "coast": 0,
+            "grass": 0,
+            "path": 0,
+            "lake": 0,
+            "bridge": 0.5
+          },
+          {
+            "sea": 0.10000000149011612,
+            "coast": 0,
+            "grass": 0,
+            "path": 0.09999999776482582,
+            "lake": 0,
+            "bridge": 0.4000000022351742
+          },
+          {
+            "sea": 0.10000000149011612,
+            "coast": 0,
+            "grass": 0,
+            "path": 0,
+            "lake": 0,
+            "bridge": 0.5
+          },
+          {
+            "sea": 0.09999999776482582,
+            "coast": 0,
+            "grass": 0,
+            "path": 0,
+            "lake": 0,
+            "bridge": 0.5
+          }
+        ],
+        "sourceGeometryUnchanged": true
+      }
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "first-station.png",
+      "sha256": "afb2e0079f741abbc99238d8b55f9cb24c9cf120fb07da9a3e8a18e6efaef21a"
+    },
+    {
+      "file": "fog-overview.png",
+      "sha256": "5d6dfc2c647fd7aa072294d545da487a50bc4598522ef3cb1ed173e3112bab59"
+    },
+    {
+      "file": "native-step-stop.png",
+      "sha256": "da42e0c51d04cfba90f0a2fac1aec6abc4c7909ae939c52e6e2a6ba06d9ecc2b"
+    },
+    {
+      "file": "layout-390x844.png",
+      "sha256": "0fce73e304408f1190c39aef1acfdc06c7520ed6ab1946bffe8124b9479337d6"
+    },
+    {
+      "file": "layout-390x724.png",
+      "sha256": "beb958babc29bbe56382590840596b364c3846cdbf77ce4e0549ac648a7a4b53"
+    },
+    {
+      "file": "layout-844x390.png",
+      "sha256": "6b046e2f8ee217ebcea41bdc159475a39c65aad5211a96942dc365eabda43409"
+    },
+    {
+      "file": "layout-1180x720.png",
+      "sha256": "dae5e6166459d8571b6ceb502bff1feccaf893a0afe8aad36e959a37419f3c0a"
+    },
+    {
+      "file": "harbor.png",
+      "sha256": "fae99a42c6522e9adf1cebce74a30ad7319ff544ba11beb8204a4b34ffbbe70d"
+    },
+    {
+      "file": "recollection_lighthouse.png",
+      "sha256": "1e1c53dd0deb1c11bc1c2cd2ab6e0857e7df5542ebfd999a4ac495041f05f9a6"
+    },
+    {
+      "file": "aggregates_lake.png",
+      "sha256": "3a065573b0c141ac11ccdeb3fcb4a06faea8ea51a23f9f3a50a02ef79c5d5963"
+    },
+    {
+      "file": "mindfulness_pavilion.png",
+      "sha256": "3b55a7af75ae1e1f8aaeaf25f46e6841b416173a47ca34c5b2c43fcccec0daeb"
+    },
+    {
+      "file": "effort_garden.png",
+      "sha256": "6c197f22e5ab9b6c49e49474398b706b93c8d5752f1971def0d1484a1a0b4510"
+    },
+    {
+      "file": "fruition_valley.png",
+      "sha256": "996435caa24ef843e3274860d8333aab63b31cd5539bb016b9486d082a76e0b8"
+    },
+    {
+      "file": "faith-root-power.png",
+      "sha256": "e39426df9c361766f2b5bc3e3a9485d0482a0c46736dd087706ced0e9c443a21"
+    },
+    {
+      "file": "path_bridge_concentration.png",
+      "sha256": "27128198afbffafaa368f3eee336150ae209af23ccdd36cfaffbac4a8938ca1c"
+    },
+    {
+      "file": "whole-world.png",
+      "sha256": "04c03a1decea66cdaa9984132172c3b866f34e04d87d137d6057593788e09c01"
+    }
+  ],
+  "errors": [],
+  "httpErrors": []
+}

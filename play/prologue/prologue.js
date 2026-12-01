@@ -1,5 +1,5 @@
 import {PROLOGUE_VERSION,PROLOGUE_PARAGRAPHS,PROLOGUE_UI as T,PROLOGUE_TIMING as C} from './data.js?v=joy-walk-game-1';
-import {initializeGameMusic} from '../audio/music.js?v=joy-walk-game-1';
+import {initializeGameMusic} from '../audio/music.js?v=painted-world-game-1';
 export {PROLOGUE_VERSION};
 const clamp=(n,min,max)=>Math.max(min,Math.min(max,n));
 // No story/reading state, route selectors or completion records are used here.

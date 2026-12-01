@@ -1,0 +1,30 @@
+{
+  "id": "senses_lake",
+  "bookId": "six-senses",
+  "conceptId": "six-senses",
+  "label": "苦諦-六處湖",
+  "x": 1496,
+  "y": 414,
+  "kind": "lake",
+  "art": {
+    "asset": "landmarks-2",
+    "sourceRect": [
+      627,
+      0,
+      627,
+      627
+    ],
+    "width": 860,
+    "height": 860.0,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.6
+    },
+    "override": null,
+    "nativeMetadataPending": false,
+    "atlasSlot": 1
+  },
+  "obstacle": {
+    "radius": 0
+  }
+}

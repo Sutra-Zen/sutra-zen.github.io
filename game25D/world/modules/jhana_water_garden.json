@@ -1,0 +1,30 @@
+{
+  "id": "jhana_water_garden",
+  "bookId": "four-jhanas",
+  "conceptId": "four-jhanas",
+  "label": "四禪靜水庭園",
+  "x": 1152,
+  "y": 630,
+  "kind": "lake",
+  "art": {
+    "asset": "landmarks-3",
+    "sourceRect": [
+      627,
+      627,
+      627,
+      627
+    ],
+    "width": 780,
+    "height": 780.0,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.6
+    },
+    "override": null,
+    "nativeMetadataPending": false,
+    "atlasSlot": 3
+  },
+  "obstacle": {
+    "radius": 0
+  }
+}

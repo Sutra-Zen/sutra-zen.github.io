@@ -1,0 +1,80 @@
+{
+  "result": "pass",
+  "physicalSafari": false,
+  "cases": [
+    {
+      "case": "three mode buttons in title",
+      "viewport": [
+        390,
+        724
+      ]
+    },
+    {
+      "case": "three mode buttons in title",
+      "viewport": [
+        844,
+        390
+      ]
+    },
+    {
+      "case": "three mode buttons in title",
+      "viewport": [
+        1180,
+        820
+      ]
+    },
+    {
+      "case": "cold direct world -> original history ->25D choice -> original train ->original first dialogue",
+      "scene": "four-truths.enter.01",
+      "musicHistory": {
+        "enabled": true,
+        "mode": "story",
+        "reason": "prologue",
+        "blocked": false,
+        "failed": false,
+        "playing": true,
+        "currentTime": 0.013623,
+        "src": "http://127.0.0.1:3040/play/audio/assets/story-65bpm.mp3",
+        "loop": true,
+        "muted": false,
+        "volume": 0.35,
+        "readyState": 4,
+        "awaitingStart": false
+      },
+      "musicMenu": {
+        "enabled": true,
+        "mode": "story",
+        "reason": "title",
+        "blocked": false,
+        "failed": false,
+        "playing": true,
+        "currentTime": 0.519255,
+        "src": "http://127.0.0.1:3040/play/audio/assets/story-65bpm.mp3",
+        "loop": true,
+        "muted": false,
+        "volume": 0.35,
+        "readyState": 4,
+        "awaitingStart": false
+      },
+      "musicTrain": {
+        "enabled": true,
+        "mode": "story",
+        "reason": "train",
+        "blocked": false,
+        "failed": false,
+        "playing": true,
+        "currentTime": 1.5934,
+        "src": "http://127.0.0.1:3040/play/audio/assets/story-65bpm.mp3",
+        "loop": true,
+        "muted": false,
+        "volume": 0.35,
+        "readyState": 4,
+        "awaitingStart": false
+      },
+      "same65PlayerContinues": true,
+      "mapPreference": "25d",
+      "noBookComplete": true
+    }
+  ],
+  "errors": []
+}

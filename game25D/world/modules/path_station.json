@@ -1,0 +1,30 @@
+{
+  "id": "path_station",
+  "bookId": "eightfold-path",
+  "conceptId": "eightfold-overview",
+  "label": "道諦-八正道驛站",
+  "x": 1480,
+  "y": 693,
+  "kind": "building",
+  "art": {
+    "asset": "landmarks-4",
+    "sourceRect": [
+      627,
+      627,
+      627,
+      627
+    ],
+    "width": 650,
+    "height": 650.0,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    },
+    "override": null,
+    "nativeMetadataPending": false,
+    "atlasSlot": 3
+  },
+  "obstacle": {
+    "radius": 2.3
+  }
+}

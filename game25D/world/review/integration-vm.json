@@ -1,0 +1,475 @@
+{
+  "generatedAt": "2026-12-01T04:34:09.945Z",
+  "scope": "Node VM execution of the actual current world/title controller with minimal DOM, actor/canvas/image and navigation substitutes. Real original eligibility/terrain/module JSON are used. Not browser/visual/device QA.",
+  "sourceHashes": {
+    "world": "ef0643dfcb39babcbfafe9d95c550eae356ccd3a50fd5540968a6b600bdc193b",
+    "title": "d7619c1930b310fad88392224f5c5920ba8c75615f3ffe892158ac92de3c5cfe",
+    "worldAfter": "ef0643dfcb39babcbfafe9d95c550eae356ccd3a50fd5540968a6b600bdc193b"
+  },
+  "checks": [
+    {
+      "name": "actual-module32-schema-and-source-identity",
+      "passed": true,
+      "detail": {
+        "count": 32,
+        "uniqueJSONURLs": 32,
+        "sourceIdentityPreserved": true,
+        "oneArtOverrideTouchesOneModule": true
+      }
+    },
+    {
+      "name": "all15prefixphysical-unlocked-matches-original-canEnter",
+      "passed": true,
+      "detail": [
+        {
+          "completed": 0,
+          "open": 2
+        },
+        {
+          "completed": 1,
+          "open": 3
+        },
+        {
+          "completed": 2,
+          "open": 4
+        },
+        {
+          "completed": 3,
+          "open": 5
+        },
+        {
+          "completed": 4,
+          "open": 12
+        },
+        {
+          "completed": 5,
+          "open": 14
+        },
+        {
+          "completed": 6,
+          "open": 16
+        },
+        {
+          "completed": 7,
+          "open": 17
+        },
+        {
+          "completed": 8,
+          "open": 18
+        },
+        {
+          "completed": 9,
+          "open": 19
+        },
+        {
+          "completed": 10,
+          "open": 20
+        },
+        {
+          "completed": 11,
+          "open": 26
+        },
+        {
+          "completed": 12,
+          "open": 31
+        },
+        {
+          "completed": 13,
+          "open": 32
+        },
+        {
+          "completed": 14,
+          "open": 32
+        }
+      ]
+    },
+    {
+      "name": "startup-delegates-original-fresh-entry",
+      "passed": true,
+      "detail": {
+        "required": "four-truths.enter.01",
+        "navigation": {
+          "kind": "replace",
+          "href": "/game/?v=painted-world-game-1"
+        },
+        "ready": false
+      }
+    },
+    {
+      "name": "startup-delegates-original-unread-outro",
+      "passed": true,
+      "detail": {
+        "required": "four-truths.return-wisdom.01",
+        "navigation": {
+          "kind": "replace",
+          "href": "/game/?v=painted-world-game-1&story=required&focus=current#map"
+        },
+        "ready": false
+      }
+    },
+    {
+      "name": "startup-delegates-original-masked-mara",
+      "passed": true,
+      "detail": {
+        "required": "four-fruits-ten-fetters.ending-mara.01",
+        "navigation": {
+          "kind": "replace",
+          "href": "/game/?v=painted-world-game-1&story=required&focus=current#map"
+        },
+        "ready": false
+      }
+    },
+    {
+      "name": "startup-delegates-original-pending-ending",
+      "passed": true,
+      "detail": {
+        "required": "four-fruits-ten-fetters.ending-path.01",
+        "navigation": {
+          "kind": "replace",
+          "href": "/game/?v=painted-world-game-1&story=required&focus=current#map"
+        },
+        "ready": false
+      }
+    },
+    {
+      "name": "completed-ending-allows-full-world-and-actual32overview",
+      "passed": true,
+      "detail": {
+        "ready": true,
+        "overviewMarks": 32,
+        "fog": 0,
+        "moduleSetup": [
+          {
+            "method": "setModules",
+            "count": 32
+          },
+          {
+            "method": "setObstacles",
+            "count": 21
+          }
+        ]
+      }
+    },
+    {
+      "name": "actual-overview-white-fog-matches-original-stage1",
+      "passed": true,
+      "detail": {
+        "marks": 32,
+        "fog": 28,
+        "lockedVisitHidden": true,
+        "lockedForcedClickNoTravel": true
+      }
+    },
+    {
+      "name": "completed-review-fasttravel-only-through-overview-native-handler",
+      "passed": true,
+      "detail": {
+        "privateTravel": true,
+        "selected": "truth_wheel_ruin",
+        "writeKeys": [
+          "sutrazen.play.painted-position.v1"
+        ]
+      }
+    },
+    {
+      "name": "ferry-buttons-require-port-or-island-actual-feet",
+      "passed": true,
+      "detail": {
+        "mainlandHidden": true,
+        "portToUnlockedCurrentIsland": true,
+        "islandToHarbor": true,
+        "writeKeys": [
+          "sutrazen.play.painted-position.v1"
+        ]
+      }
+    },
+    {
+      "name": "ferry-cannot-reveal-or-travel-to-locked-island",
+      "passed": true,
+      "detail": {
+        "lockedIslandTravelRejected": true
+      }
+    },
+    {
+      "name": "reader-button-uses-original-qualification-and-proximity",
+      "passed": true,
+      "detail": {
+        "lockedRejected": true,
+        "currentOriginalJourneyCalled": true,
+        "writeKeys": [
+          "sutrazen.play.painted-position.v1"
+        ]
+      }
+    },
+    {
+      "name": "mandatory-arriving-while-map-open-freezes-input-before-navigation",
+      "passed": true,
+      "detail": {
+        "navigation": {
+          "kind": "replace",
+          "href": "/game/?v=painted-world-game-1&story=required&focus=current#map"
+        },
+        "positionUnchanged": true,
+        "ready": false,
+        "stageInert": true,
+        "overviewInert": true,
+        "shellHidden": true
+      }
+    },
+    {
+      "name": "normal-PWA-entry-25D-choice-retains-history-and-train",
+      "passed": true,
+      "detail": {
+        "historyStarts": 1,
+        "trainStarts": 1,
+        "chosenMode": "25d",
+        "enteredAfterTrain": true
+      }
+    },
+    {
+      "name": "direct-world-fresh-required-map-hash-opening-boundary",
+      "passed": true,
+      "detail": {
+        "prologueStarts": 0,
+        "trainStarts": 0,
+        "entered": 1
+      }
+    },
+    {
+      "name": "partial-train-direct-url-resumes-original-opening",
+      "passed": true,
+      "detail": {
+        "kind": "replace",
+        "href": "/game/?v=painted-world-game-1#opening"
+      }
+    },
+    {
+      "name": "finished-train-direct-url-enters-original-first-dialogue",
+      "passed": true,
+      "detail": {
+        "trainSeen": [
+          "prologue.crawl.04",
+          "prologue.crawl.05"
+        ],
+        "navigation": {
+          "kind": "replace",
+          "href": "/game/?v=painted-world-game-1&story=required&focus=current#map"
+        }
+      }
+    },
+    {
+      "name": "existing-first-book-bookmark-does-not-restart-train",
+      "passed": true,
+      "detail": {
+        "ready": true,
+        "preservedBookmark": 0
+      }
+    },
+    {
+      "name": "original-final-dialogue-has-single-ending-action",
+      "passed": true,
+      "detail": {
+        "id": "four-fruits-ten-fetters.ending-mara.01",
+        "button": "觀看結局",
+        "allowMapReturn": false
+      }
+    },
+    {
+      "name": "PWA-entry-scope-and-all-three-mode-URLs",
+      "passed": true,
+      "detail": {
+        "startURL": "/game/",
+        "scope": "/",
+        "display": "standalone",
+        "modes": [
+          "2d",
+          "25d",
+          "3d"
+        ]
+      }
+    },
+    {
+      "name": "harbor-fastreturn-stays-locked-before-eightfold-completion",
+      "passed": true,
+      "detail": [
+        {
+          "completed": 1,
+          "current": "five-aggregates",
+          "harborFastreturn": false
+        },
+        {
+          "completed": 4,
+          "current": "eightfold-path",
+          "harborFastreturn": false
+        }
+      ]
+    },
+    {
+      "name": "harbor-fastreturn-after-eightfold-and-at-journey-end-is-explicit",
+      "passed": true,
+      "detail": [
+        {
+          "completed": 5,
+          "harborFastreturn": true,
+          "explicitAction": true,
+          "writeKeys": [
+            "sutrazen.play.painted-position.v1"
+          ]
+        },
+        {
+          "completed": 14,
+          "harborFastreturn": true,
+          "explicitAction": true,
+          "writeKeys": [
+            "sutrazen.play.painted-position.v1"
+          ]
+        }
+      ]
+    }
+  ],
+  "failures": [],
+  "observations": [
+    {
+      "id": "direct-fresh-world-url",
+      "detail": {
+        "prologueStarts": 0,
+        "trainStarts": 0,
+        "entered": 1
+      },
+      "meaning": "Original title controller intentionally skips its opening at #map. The actual25D fresh-start test above confirms the parent fix now delegates an unread fresh train to the plain /game/ title URL; later mandatory dialogue intentionally uses #map."
+    }
+  ],
+  "moduleSnapshotsAreArtFreeze": false,
+  "moduleCanonicalHashes": [
+    {
+      "id": "harbor",
+      "sha256": "1d0bc20f38929e8d98fa6a0b31621d249e96f042c72142d54804ef67e12cf6f6"
+    },
+    {
+      "id": "recollection_lighthouse",
+      "sha256": "ee08041ac9ef2e3538cddc846af03577a2aa8c2b6f47187956396524a8cba68d"
+    },
+    {
+      "id": "confidence_lagoon",
+      "sha256": "6c4a0e8afcdfe199b01c39f6c013a364b78c4a2de0bbd56c756a31a3d7e3caef"
+    },
+    {
+      "id": "endeavor_boathouse",
+      "sha256": "3d674e621d60afc02f71b6094c737e3cc61fd6096c95340b92cc5cc24562cea5"
+    },
+    {
+      "id": "aggregates_lake",
+      "sha256": "b1c4d176f984c948bbfe44d6002f386acc9e712157435bf9cb846b972b2637e8"
+    },
+    {
+      "id": "senses_lake",
+      "sha256": "e3c18b41b0df05c7c2d55cb58175570ca604ae780e14505d0a8b8cd5246a8ff4"
+    },
+    {
+      "id": "dependent_origination_court",
+      "sha256": "b3e476193a75289394dfc10a9e3bbad0eaa57228107fdeb20463a88ef565f9df"
+    },
+    {
+      "id": "truth_wheel_ruin",
+      "sha256": "bd0e7c9de82c9997549e05e973e44612bae78fdbc66494cf70b64d32a9e3d31d"
+    },
+    {
+      "id": "mindfulness_pavilion",
+      "sha256": "3a4f617b1c112189739c47bd7020df0d308b5fdf59172e8f60788d7bea2131e0"
+    },
+    {
+      "id": "inversion_grove",
+      "sha256": "29458a84c2bf21a576fe84e79dd507b95df3324edda5ad5fe0133bc016c707a5"
+    },
+    {
+      "id": "breathing_grove",
+      "sha256": "aff525008ffe5871ffdf95ca8680c677cea93f95962adf06ffabf18aed4cdf8a"
+    },
+    {
+      "id": "jhana_water_garden",
+      "sha256": "8b6381970ec9ec851aaed677524b27e4ce6fd3348732ac814954742243523507"
+    },
+    {
+      "id": "effort_garden",
+      "sha256": "cb0d251bb2fff1aa75099b6a2177b0d5f372b3d6df14c752794501170fc70945"
+    },
+    {
+      "id": "wholesome_lake",
+      "sha256": "4bcfbc73aa3e0cfe8b69ffccb4c464269b36eddd5baabf858263b2e07c0c4327"
+    },
+    {
+      "id": "fruition_valley",
+      "sha256": "eaffcbe1850ebe6a0923f4101c7e7a5d25ce4e5c60a22cd7efbe6eb1919907b6"
+    },
+    {
+      "id": "path_station",
+      "sha256": "52bd5c8371fa957e9565dace08f3ec7795fc14e0304e961e13a7bff2750d1bb5"
+    },
+    {
+      "id": "awakening_overview",
+      "sha256": "1a6ac16dd000fb41755b5a451977f5e14c6637797c0f761e842e52702479aaf3"
+    },
+    {
+      "id": "mindfulness-awakening",
+      "sha256": "bada28ca198ed0168cea16f4a33fb6a405f5bbc27a7d6fe5379206a1839ec10a"
+    },
+    {
+      "id": "effort-awakening",
+      "sha256": "cdc55e406e73545d038102c6c367a4319027e81d5188195ebe6d5eef401e4309"
+    },
+    {
+      "id": "discrimination-awakening",
+      "sha256": "bcb67af5370b9b9ab049657badab61400dfa42751794f92f44004bd78bc90fb3"
+    },
+    {
+      "id": "faith-root-power",
+      "sha256": "ddc9142fdf893db1e4e30fb40511296cfa0a7252b36401e032f053474c748194"
+    },
+    {
+      "id": "mindfulness-root-power",
+      "sha256": "f5a34c76af70bba20f3226768dd54e986cb06b5d75338069a72a0156dd0a499a"
+    },
+    {
+      "id": "effort-root-power",
+      "sha256": "f593112207cd2dd6ba413a6ae20622d8be86282280c168e57102a2fca354179c"
+    },
+    {
+      "id": "concentration-root-power",
+      "sha256": "3a7a8ec3889846c221ccf0ca8124d3972536888bb55390d0b692bd22d8e242a3"
+    },
+    {
+      "id": "wisdom-root-power",
+      "sha256": "37517a41e8e465246eb1567e60ee1bca5dc6f2c40982669566b4da18f263c904"
+    },
+    {
+      "id": "concentration-awakening-group",
+      "sha256": "12ea2ce855e0b1c5893f743e923352cb19e185ffaf5051265b9ff26a32d304ad"
+    },
+    {
+      "id": "faculties_overview",
+      "sha256": "5d27a4bd672981816903923c8a49e4fa829b1a0488625f58a986aa3dc6b88ec8"
+    },
+    {
+      "id": "path_road",
+      "sha256": "1dad20eada34282ffee52a36e9580bc3978bda809af5d8b520d93a3c67c8160b"
+    },
+    {
+      "id": "path_bridge_mindfulness",
+      "sha256": "cebc9d4567c2935912c35729601545bd503a31359f061349f2f17304d6c5de82"
+    },
+    {
+      "id": "path_bridge_effort_ethics",
+      "sha256": "881e1f3fa70c38a6dfcdcfc2a255ccdc8d697bbd7c7addf1039e7d5e7b48aeda"
+    },
+    {
+      "id": "path_bridge_concentration",
+      "sha256": "9217959b98c86481cddc178700152a6714f69a298f1e30d54e50dd79afc9f475"
+    },
+    {
+      "id": "path_bridge_wisdom",
+      "sha256": "346fd1b20a653cfdce8dafa9db023cda4ed698fb0320627cd644f3fe191ffe7a"
+    }
+  ],
+  "sourcesStable": true,
+  "passed": true
+}

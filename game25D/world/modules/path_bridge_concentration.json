@@ -1,0 +1,30 @@
+{
+  "id": "path_bridge_concentration",
+  "bookId": "eightfold-path",
+  "conceptId": "right-concentration",
+  "label": "正定橋",
+  "x": 1152,
+  "y": 810,
+  "kind": "bridge",
+  "art": {
+    "asset": "landmarks-8",
+    "sourceRect": [
+      0,
+      627,
+      627,
+      627
+    ],
+    "width": 280,
+    "height": 280.0,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.6
+    },
+    "override": null,
+    "nativeMetadataPending": false,
+    "atlasSlot": 2
+  },
+  "obstacle": {
+    "radius": 0
+  }
+}

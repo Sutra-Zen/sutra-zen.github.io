@@ -1,0 +1,78 @@
+{
+  "passed": true,
+  "movedModule": "truth_wheel_ruin",
+  "sourceDelta": {
+    "x": 5,
+    "y": 0
+  },
+  "checks": [
+    {
+      "name": "setModules-one-record-count",
+      "pass": true
+    },
+    {
+      "name": "sourceAnchor-moves-five-source-pixels",
+      "pass": true
+    },
+    {
+      "name": "physical-anchor-follows-module",
+      "pass": true
+    },
+    {
+      "name": "new-base-rejects-radius-and-id",
+      "pass": true
+    },
+    {
+      "name": "interaction-approach-avoid-new-base",
+      "pass": true
+    },
+    {
+      "name": "old-fixed-base-does-not-haunt-managed-ID",
+      "pass": true
+    },
+    {
+      "name": "other31-landmark-access-records-unchanged",
+      "pass": true
+    },
+    {
+      "name": "canonical-GEOGRAPHY-unchanged",
+      "pass": true
+    },
+    {
+      "name": "west-lock-edge-leaves-old-location",
+      "pass": true
+    },
+    {
+      "name": "east-lock-edge-reaches-new-location",
+      "pass": true
+    },
+    {
+      "name": "managed-base-removed-even-before-new-obstacles-set",
+      "pass": true
+    },
+    {
+      "name": "unmanaged-fixed-bases-retained",
+      "pass": true
+    },
+    {
+      "name": "separate-terrain-instance-isolation",
+      "pass": true
+    },
+    {
+      "name": "invalid-module-batch-is-atomic",
+      "pass": true
+    },
+    {
+      "name": "unknown-module-ID-rejected",
+      "pass": true
+    },
+    {
+      "name": "duplicate-module-ID-rejected",
+      "pass": true
+    },
+    {
+      "name": "empty-module-batch-restores-default-anchor-and-base",
+      "pass": true
+    }
+  ]
+}

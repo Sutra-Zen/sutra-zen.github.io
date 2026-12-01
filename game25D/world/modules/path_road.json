@@ -1,0 +1,30 @@
+{
+  "id": "path_road",
+  "bookId": "eightfold-path",
+  "conceptId": "eightfold-overview",
+  "label": "八正道公路",
+  "x": 368,
+  "y": 760,
+  "kind": "wayfinding",
+  "art": {
+    "asset": "landmarks-7",
+    "sourceRect": [
+      627,
+      627,
+      627,
+      627
+    ],
+    "width": 400,
+    "height": 400.0,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    },
+    "override": null,
+    "nativeMetadataPending": false,
+    "atlasSlot": 3
+  },
+  "obstacle": {
+    "radius": 0.65
+  }
+}

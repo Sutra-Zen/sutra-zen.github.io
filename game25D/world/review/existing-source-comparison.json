@@ -1,0 +1,499 @@
+{
+  "generatedAt": "2026-12-01T04:32:24.630Z",
+  "baseline": "501366ed3edc6a2609f4d7bf25f79527a5ebbfcd",
+  "scope": "Tracked baseline against current shared worktree. New2.5D art/JSON not baseline files and are reported separately.",
+  "changedTrackedFiles": 40,
+  "semanticFiles": [
+    {
+      "path": "docs/HANDOFF.md",
+      "kind": "semantic",
+      "oldSha256": "5788ac45d8644138058d38ea7d612695b4fb85e88b8ddd6414dbb3f835ca2a1f",
+      "newSha256": "5b6e3cb924b95fe6ea6c9043f953ea580acf49389757251e8ccf08912722dfee"
+    },
+    {
+      "path": "docs/PROJECT.md",
+      "kind": "semantic",
+      "oldSha256": "b1b9432401bfae78e92f7b5495c8f6e463df8d8efb5118d591a7cfb9c29d0c1c",
+      "newSha256": "4634c07341805278ebf9237dc19ed015092a87e7b66c5c83d8378280a5cb5c28"
+    },
+    {
+      "path": "game/index.html",
+      "kind": "semantic",
+      "oldSha256": "abcbe0cbc4c663878bf86c95e09e13deddd82f6109a8fb149358cf42c3f883c8",
+      "newSha256": "27129c217a32f780c6cca3c159323e3660ed038820e6d0c6a0b51e20ee8b5bcf"
+    },
+    {
+      "path": "play/game-shell.js",
+      "kind": "semantic",
+      "oldSha256": "c83cb2a7eabc23f15c9abd2ed97218129d722788bcbfaa2720be0244ef025fbb",
+      "newSha256": "c6ccc5bceae2bbea44c31e3a3cc2866a6cf9d88ebc69fa0c638b43fa48b4f068"
+    },
+    {
+      "path": "play/game-ui-text.js",
+      "kind": "semantic",
+      "oldSha256": "c8a7d02b15ac9e025483de710d3f3e8f59ac7d1572cfbe5b0e474147abb9813d",
+      "newSha256": "d893977f5e2651cd38cdbf35d3e68539d73e12829279be51035761d524a589ec"
+    },
+    {
+      "path": "play/map-mode.js",
+      "kind": "semantic",
+      "oldSha256": "c737e3c1f3c3dc955235400665b43fa51f04dbb643cd14048d6494e522c6285f",
+      "newSha256": "b33db364462d2d3cf4c44a0b66e64714c6cf02ce0a0ddf3a11c3b388d67e4ec7"
+    },
+    {
+      "path": "play/navigation.js",
+      "kind": "semantic",
+      "oldSha256": "53adaac76928d7c8c24b2d505ddefaffecc4df9d7a92843b6b23b96a8c0f2109",
+      "newSha256": "daa8d1ebce9902726acb3b6fa41230fe59bddf6227c34b74a77d525345a96c0a"
+    },
+    {
+      "path": "play/title-screen.css",
+      "kind": "semantic",
+      "oldSha256": "2b9fb8d8d7cd4e1215f368713c4399bc2a56f8dfde46fba6318f7a844149516c",
+      "newSha256": "6e30634090b47044132d728ff6ad30eec9d33381bf28e0457fcd72aa9286dbb0"
+    },
+    {
+      "path": "play/title-screen.js",
+      "kind": "semantic",
+      "oldSha256": "7498a592b43a786755a236485e1286cd7c5beb4459fd055e493cd0f11f3cc59b",
+      "newSha256": "d7619c1930b310fad88392224f5c5920ba8c75615f3ffe892158ac92de3c5cfe"
+    },
+    {
+      "path": "play/worldmap-v4/index.html",
+      "kind": "semantic",
+      "oldSha256": "6c0a410829b2bf8a57e150e1dfba3d3d67105ebd134116bf9e74b715df97426a",
+      "newSha256": "f0df510ceae4190c1ac9c10926a7c111aa3d820dc2bb5ba56e803ef1e0f5c7f3"
+    },
+    {
+      "path": "play/worldmap-v4/worldmap.js",
+      "kind": "semantic",
+      "oldSha256": "0c00b030ce26ebca6f19c5007facd0e89e280a3bb08620c7d1ba6d644c505572",
+      "newSha256": "47ccaf0683386aef115282a3fd1040fa877445394708dcdcfa41ec07e1b39987"
+    }
+  ],
+  "queryOnlyFiles": [
+    {
+      "path": "anapana/book/index.html",
+      "kind": "query-only",
+      "oldSha256": "4cf8fb6cebf53a971cf21aa5149ae37e730948b13ca9d82e4542cda6e1a4d4b8",
+      "newSha256": "4bd0715ba8a6230d66c1e735bcb11ce182500726cc95717bae78da253dee9bd7"
+    },
+    {
+      "path": "eightfold-path/book/index.html",
+      "kind": "query-only",
+      "oldSha256": "11cc6eed5f93c24d22e6fd46118ad7c3b9f022220ee229272dfb5f573a59f0e5",
+      "newSha256": "7e4bb7f63a292c763829916006e1028585fbda32469ad71fc3cb30f9714f8022"
+    },
+    {
+      "path": "five-aggregates/book/index.html",
+      "kind": "query-only",
+      "oldSha256": "7d3eae881e94c3acc3e37a9a6f48733fedb6af0b0da7f26a4f2ce602103c58eb",
+      "newSha256": "6032147ac2fbf6f14c2f20cfb10411d04ca4c6ac23ff47e54db467622a8f111d"
+    },
+    {
+      "path": "five-roots-powers/book/index.html",
+      "kind": "query-only",
+      "oldSha256": "7750150c65d44feaa2045815b7ce53507003262d0ca66129c4bf5b8d3efcb37f",
+      "newSha256": "b687088cc2171b4ad940a818a9fbe254b1de22ebf1f1964dfd224413fd912f62"
+    },
+    {
+      "path": "four-fruits-ten-fetters/book/index.html",
+      "kind": "query-only",
+      "oldSha256": "578d67d3eabda8218d50d501fb2d64a85d5191b0694923cfbd34b7120e6afe22",
+      "newSha256": "371cfda40ed4b2d275f2e76715165a02cbd965e016c7a79cc90c735fb218d98e"
+    },
+    {
+      "path": "four-jhanas/book/index.html",
+      "kind": "query-only",
+      "oldSha256": "74bc88d2a131a78c9e5fd48b41191eca3f9a23b1d3cd7c25be7bb81325ae7a56",
+      "newSha256": "b921d7ac9e8a9e049d2a2566ec6be69b1456fbdfaba6c3283f4a33ae9016df89"
+    },
+    {
+      "path": "four-purities-six-recollections/book/index.html",
+      "kind": "query-only",
+      "oldSha256": "2edd0dc6794c9be1d3b29f58113b3d2b6184aa33d021ec462005839150d47942",
+      "newSha256": "9b7e1a0e4567a7ddfd069d6d40ce31dcafd42232fe225ba722835776aa9a4f58"
+    },
+    {
+      "path": "four-truths/book/index.html",
+      "kind": "query-only",
+      "oldSha256": "bbcd461f39a85c6793b61daab22a5d62846e203ff2eee4056b18242119519a14",
+      "newSha256": "378d1dd1ae60ccdeb2ed18f5b6a8c6632d77b30510a85f0a23f2be497f45f0b0"
+    },
+    {
+      "path": "game3D/art-study/boot.js",
+      "kind": "query-only",
+      "oldSha256": "1474a1b361ff6d81e43db526f7bd0cd82e9889952dff474c76ab95b336077ae1",
+      "newSha256": "8dac2bcdbfa31f2e10563d64b1ba917b63f6d195cb01cd38fc1da47227c5c133"
+    },
+    {
+      "path": "game3D/art-study/index.html",
+      "kind": "query-only",
+      "oldSha256": "366b6f91ea20bf9e9175d13f7e359bb586b37dba2849f93b134e1ee6db0915c8",
+      "newSha256": "7c9e732671cb86650d54537109be43bd48546ffe95ccf43468e2e5349c29cffb"
+    },
+    {
+      "path": "game3D/boot.js",
+      "kind": "query-only",
+      "oldSha256": "78a2118987b533cba771216a0777355261f829a60a1fefb56295877870daad84",
+      "newSha256": "5d8d1a5cbcb3733b57582ce1950db24441028911d43e1e170bcf39f8f1bfac31"
+    },
+    {
+      "path": "game3D/index.html",
+      "kind": "query-only",
+      "oldSha256": "f30fec9d098b9f2483501b0e5bbe9f94b33359e054b1ef2b9ecb3b1702d00f28",
+      "newSha256": "a2ca7f29ff93398534ec84627162ebf6ad530c19486387fbca1e0e5fbd8fae61"
+    },
+    {
+      "path": "game3D/journey.js",
+      "kind": "query-only",
+      "oldSha256": "2ed61425c34dc19df46bb4ac8d53da0e3aeaae132d024b75e2de4fccd07cd81a",
+      "newSha256": "a9857055abb9bf2a6bb656af943427923832f756c2bbdee4c9833a21983af961"
+    },
+    {
+      "path": "game3D/preview.js",
+      "kind": "query-only",
+      "oldSha256": "d659c21e71552842d4987004f44382bdaa1257d71671e48bf9388cf9610f8414",
+      "newSha256": "350de4dfe5fb8582bd1ce60878a1a5fdd9bd34aa1747ac5cc7baa3f02a5768be"
+    },
+    {
+      "path": "iddhipada/book/index.html",
+      "kind": "query-only",
+      "oldSha256": "878968e12f307e770ea65303e7bfbdaa3cbca31867e5eb76b3c57ccb1aeb9895",
+      "newSha256": "218843a7e7469700c84c6970f9fc0345986c2950268fa953291b0c0841ab4128"
+    },
+    {
+      "path": "mindfulness/book/index.html",
+      "kind": "query-only",
+      "oldSha256": "a5bb675130905c05c83740e7777667b7370930f0e0b4cdc175d98fd186aefb4f",
+      "newSha256": "abc9fa846077c6189fd0a1195adcc7669b1b3460e33a1e90c877c92facd429bb"
+    },
+    {
+      "path": "play/audio/music.js",
+      "kind": "query-only",
+      "oldSha256": "eb767d621e1a1a706c5a887a13776430029de3b94ceb0c26c4f43e9acd057356",
+      "newSha256": "ce17208cd9700a2ec341833c9f8d31cb8c2f73c95cda90e017a95672875704d1"
+    },
+    {
+      "path": "play/city/city.js",
+      "kind": "query-only",
+      "oldSha256": "3ee8e327745b76f99178c976f7519efc9d7d90469e3febca62423c9c91dcb34b",
+      "newSha256": "c6ac7df538d84b3066cd80ea82aa5bc4fb387c9ef1657f4c9a957fc3b9e4e422"
+    },
+    {
+      "path": "play/city/index.html",
+      "kind": "query-only",
+      "oldSha256": "3fda72b8c286ba08260d375297db027319fadfc54d1f347485934735ebcd584e",
+      "newSha256": "cd2444f3208e041f37376323f3e01263617d586b1261449f30ff251b4b644f99"
+    },
+    {
+      "path": "play/collection/reader-bridge.js",
+      "kind": "query-only",
+      "oldSha256": "42828de795d1fb58779feeb4ef3aac471a278de80dfe1d8dcc169804ee770dfd",
+      "newSha256": "f581918799bad1effa2801b7cb1647002e04b8d786ee7d8d008f3106eb05d6ef"
+    },
+    {
+      "path": "play/opening/opening.js",
+      "kind": "query-only",
+      "oldSha256": "52d747d40267de725ef330730602c574ecb4443831d5ecf9a7157ee86f357c2f",
+      "newSha256": "121796bbe7f2d0711d84acd892aa092944537308ba76e182eee9d95e9d51d1b3"
+    },
+    {
+      "path": "play/prologue/prologue.js",
+      "kind": "query-only",
+      "oldSha256": "75fc2f82e0f432dfaf132e26913ecdd42a4ebe05f22ea01c2ef26ca7622ba6bb",
+      "newSha256": "3984f936c0311f66e9aabe1ce94f1cf5646615adddb3c3aebf74085a16102031"
+    },
+    {
+      "path": "play/visual-v2/shelf.html",
+      "kind": "query-only",
+      "oldSha256": "97de7c71be25226603d5319ef5368256f8a1c644ac3daefb9ce50d0771c801ca",
+      "newSha256": "de3ba494e6d45051fc3ca043513a46d0e5c7fe645b2f99525425877b3686472e"
+    },
+    {
+      "path": "play/visual-v2/shelf.js",
+      "kind": "query-only",
+      "oldSha256": "1ddf7881370a223a9c50bc5a2969250c6a98c68a8b7a76c90ce26e064b8fc949",
+      "newSha256": "2f792a8a6fa806d03d28d01025f41fe53dee25c7712628482d4e7d6ce72d1e16"
+    },
+    {
+      "path": "play/worldmap-v4/harbor-castle.js",
+      "kind": "query-only",
+      "oldSha256": "7922519baff271528f66314c69348cd6322989e031a9f37415fef7016b4dd406",
+      "newSha256": "28bebd25338a89ccba43bade9385b0c4e0c2cd2cb9b1eccf9e0f9be92de1b308"
+    },
+    {
+      "path": "right-effort/book/index.html",
+      "kind": "query-only",
+      "oldSha256": "06de0e68250d4655e1b0ff16d036699efa6f2d37bd68a2bbe196a8ae4927b367",
+      "newSha256": "14ea992dd33369bdd78c181748c03c9162b16c6d0d2805c707cd8c90a1e05b08"
+    },
+    {
+      "path": "seven-factors/book/index.html",
+      "kind": "query-only",
+      "oldSha256": "52be9e9aa1afbcba12ae12b341730e3d74ed9d245ebd6b56ab301066bf75597b",
+      "newSha256": "44515407d6437ce0fd8261e0124d5d7b7a5dc111aeba2b2cb3163e2fd8829ce8"
+    },
+    {
+      "path": "six-senses/book/index.html",
+      "kind": "query-only",
+      "oldSha256": "c4343793e00efb099dddd3bf4451fc559231e7338f94c59b8f06567fa1d36ab6",
+      "newSha256": "ed8d4c916433bcd2d751c0c56268def84909cd3c13730eda1a85f3feb934bd6e"
+    },
+    {
+      "path": "twelve-links/book/index.html",
+      "kind": "query-only",
+      "oldSha256": "6afebce2c90baf207a85bc87a5fc2b3fda1181a45d5bc71d094c6828a07a236c",
+      "newSha256": "64bd69134a5d8d1f8f724a55383483553e7c3e0485ede3c159150bf13c4fee4f"
+    }
+  ],
+  "fourteenBookProtection": {
+    "totalTrackedBookFiles": 190,
+    "readerHTMLChanges": [
+      {
+        "path": "anapana/book/index.html",
+        "kind": "query-only",
+        "oldSha256": "4cf8fb6cebf53a971cf21aa5149ae37e730948b13ca9d82e4542cda6e1a4d4b8",
+        "newSha256": "4bd0715ba8a6230d66c1e735bcb11ce182500726cc95717bae78da253dee9bd7"
+      },
+      {
+        "path": "eightfold-path/book/index.html",
+        "kind": "query-only",
+        "oldSha256": "11cc6eed5f93c24d22e6fd46118ad7c3b9f022220ee229272dfb5f573a59f0e5",
+        "newSha256": "7e4bb7f63a292c763829916006e1028585fbda32469ad71fc3cb30f9714f8022"
+      },
+      {
+        "path": "five-aggregates/book/index.html",
+        "kind": "query-only",
+        "oldSha256": "7d3eae881e94c3acc3e37a9a6f48733fedb6af0b0da7f26a4f2ce602103c58eb",
+        "newSha256": "6032147ac2fbf6f14c2f20cfb10411d04ca4c6ac23ff47e54db467622a8f111d"
+      },
+      {
+        "path": "five-roots-powers/book/index.html",
+        "kind": "query-only",
+        "oldSha256": "7750150c65d44feaa2045815b7ce53507003262d0ca66129c4bf5b8d3efcb37f",
+        "newSha256": "b687088cc2171b4ad940a818a9fbe254b1de22ebf1f1964dfd224413fd912f62"
+      },
+      {
+        "path": "four-fruits-ten-fetters/book/index.html",
+        "kind": "query-only",
+        "oldSha256": "578d67d3eabda8218d50d501fb2d64a85d5191b0694923cfbd34b7120e6afe22",
+        "newSha256": "371cfda40ed4b2d275f2e76715165a02cbd965e016c7a79cc90c735fb218d98e"
+      },
+      {
+        "path": "four-jhanas/book/index.html",
+        "kind": "query-only",
+        "oldSha256": "74bc88d2a131a78c9e5fd48b41191eca3f9a23b1d3cd7c25be7bb81325ae7a56",
+        "newSha256": "b921d7ac9e8a9e049d2a2566ec6be69b1456fbdfaba6c3283f4a33ae9016df89"
+      },
+      {
+        "path": "four-purities-six-recollections/book/index.html",
+        "kind": "query-only",
+        "oldSha256": "2edd0dc6794c9be1d3b29f58113b3d2b6184aa33d021ec462005839150d47942",
+        "newSha256": "9b7e1a0e4567a7ddfd069d6d40ce31dcafd42232fe225ba722835776aa9a4f58"
+      },
+      {
+        "path": "four-truths/book/index.html",
+        "kind": "query-only",
+        "oldSha256": "bbcd461f39a85c6793b61daab22a5d62846e203ff2eee4056b18242119519a14",
+        "newSha256": "378d1dd1ae60ccdeb2ed18f5b6a8c6632d77b30510a85f0a23f2be497f45f0b0"
+      },
+      {
+        "path": "iddhipada/book/index.html",
+        "kind": "query-only",
+        "oldSha256": "878968e12f307e770ea65303e7bfbdaa3cbca31867e5eb76b3c57ccb1aeb9895",
+        "newSha256": "218843a7e7469700c84c6970f9fc0345986c2950268fa953291b0c0841ab4128"
+      },
+      {
+        "path": "mindfulness/book/index.html",
+        "kind": "query-only",
+        "oldSha256": "a5bb675130905c05c83740e7777667b7370930f0e0b4cdc175d98fd186aefb4f",
+        "newSha256": "abc9fa846077c6189fd0a1195adcc7669b1b3460e33a1e90c877c92facd429bb"
+      },
+      {
+        "path": "right-effort/book/index.html",
+        "kind": "query-only",
+        "oldSha256": "06de0e68250d4655e1b0ff16d036699efa6f2d37bd68a2bbe196a8ae4927b367",
+        "newSha256": "14ea992dd33369bdd78c181748c03c9162b16c6d0d2805c707cd8c90a1e05b08"
+      },
+      {
+        "path": "seven-factors/book/index.html",
+        "kind": "query-only",
+        "oldSha256": "52be9e9aa1afbcba12ae12b341730e3d74ed9d245ebd6b56ab301066bf75597b",
+        "newSha256": "44515407d6437ce0fd8261e0124d5d7b7a5dc111aeba2b2cb3163e2fd8829ce8"
+      },
+      {
+        "path": "six-senses/book/index.html",
+        "kind": "query-only",
+        "oldSha256": "c4343793e00efb099dddd3bf4451fc559231e7338f94c59b8f06567fa1d36ab6",
+        "newSha256": "ed8d4c916433bcd2d751c0c56268def84909cd3c13730eda1a85f3feb934bd6e"
+      },
+      {
+        "path": "twelve-links/book/index.html",
+        "kind": "query-only",
+        "oldSha256": "6afebce2c90baf207a85bc87a5fc2b3fda1181a45d5bc71d094c6828a07a236c",
+        "newSha256": "64bd69134a5d8d1f8f724a55383483553e7c3e0485ede3c159150bf13c4fee4f"
+      }
+    ],
+    "allBookChangesOnlyQuery": true,
+    "unexpectedContentChanges": []
+  },
+  "assetAndAudioProtection": {
+    "count": 1627,
+    "byteExact": true,
+    "changed": []
+  },
+  "protectedRuntime": [
+    {
+      "path": "play/route/data.js",
+      "existsInBaseline": true,
+      "changed": false,
+      "baselineGitBlob": "1641ed22686e164bb4a2e1a2a0a34a89b04df9d9"
+    },
+    {
+      "path": "play/route/eligibility.js",
+      "existsInBaseline": true,
+      "changed": false,
+      "baselineGitBlob": "e68612486266e1f73c66064e090fa1f191f443af"
+    },
+    {
+      "path": "play/route/selectors.js",
+      "existsInBaseline": true,
+      "changed": false,
+      "baselineGitBlob": "9002bde1c6eee7392285db2474b076124769e322"
+    },
+    {
+      "path": "play/collection/store.js",
+      "existsInBaseline": true,
+      "changed": false,
+      "baselineGitBlob": "12274f53378464c5c5e75509f3333319c3a9114a"
+    },
+    {
+      "path": "play/collection/catalog.js",
+      "existsInBaseline": true,
+      "changed": false,
+      "baselineGitBlob": "0a415236ccf0ea442e8e06c7763bd7b2ab46c4ab"
+    },
+    {
+      "path": "play/collection/migrations.js",
+      "existsInBaseline": true,
+      "changed": false,
+      "baselineGitBlob": "bf9f8038e123b32987c51fb9202b29d576d9cad9"
+    },
+    {
+      "path": "play/story/dialogue.json",
+      "existsInBaseline": true,
+      "changed": false,
+      "baselineGitBlob": "5aab2cb660b1ec953e8c19b11f7ed5a7d564cc41"
+    },
+    {
+      "path": "play/story/handoff.js",
+      "existsInBaseline": true,
+      "changed": false,
+      "baselineGitBlob": "45ebe7e6aaa8496ef5a491ca9ed47b93179b2b90"
+    },
+    {
+      "path": "play/story/flow.js",
+      "existsInBaseline": true,
+      "changed": false,
+      "baselineGitBlob": "0ff43cdd3285ce587290cafa9a367af8a997600b"
+    },
+    {
+      "path": "play/story/data.js",
+      "existsInBaseline": true,
+      "changed": false,
+      "baselineGitBlob": "a8d2023488f1bd34b0cb8996e2be49dfce7b9d9b"
+    },
+    {
+      "path": "play/story/store.js",
+      "existsInBaseline": true,
+      "changed": false,
+      "baselineGitBlob": "07d48778c566eda19905c17049378a8325cd1fd2"
+    },
+    {
+      "path": "play/story/pending.js",
+      "existsInBaseline": true,
+      "changed": false,
+      "baselineGitBlob": "982aa8f653d73a48bff785f082c5c5a5a2d1a1a1"
+    },
+    {
+      "path": "play/story/dialogue.js",
+      "existsInBaseline": true,
+      "changed": false,
+      "baselineGitBlob": "01f075a66554276f282a75acb54b90f3dfd87830"
+    },
+    {
+      "path": "play/ending/ending.js",
+      "existsInBaseline": true,
+      "changed": false,
+      "baselineGitBlob": "d3a1ff00fb5a54383bdf1efc8c8299ce040fcd4e"
+    },
+    {
+      "path": "play/journey-save.js",
+      "existsInBaseline": true,
+      "changed": false,
+      "baselineGitBlob": "081ec15fd3e4675d36cf4f39eec935c0814a76fa"
+    },
+    {
+      "path": "play/worldmap-v4/data.js",
+      "existsInBaseline": true,
+      "changed": false,
+      "baselineGitBlob": "ca1089a1cd786b64466fc7b7025cd07c7e679e19"
+    },
+    {
+      "path": "play/visual-v2/network-data.js",
+      "existsInBaseline": true,
+      "changed": false,
+      "baselineGitBlob": "d2e164829c998730cd609da2d66413f95b259391"
+    },
+    {
+      "path": "game/manifest.webmanifest",
+      "existsInBaseline": true,
+      "changed": false,
+      "baselineGitBlob": "8cfe927428b139e60e07f6d78d264711cf2b2852"
+    },
+    {
+      "path": "game3D/kitten.js",
+      "existsInBaseline": true,
+      "changed": false,
+      "baselineGitBlob": "a813edb8d120ce60b7395b8378e2237341e8077c"
+    },
+    {
+      "path": "game3D/world.js",
+      "existsInBaseline": true,
+      "changed": false,
+      "baselineGitBlob": "3175b1233c1863d08770d9a78accf8c9121a7d71"
+    },
+    {
+      "path": "game3D/ruin.js",
+      "existsInBaseline": true,
+      "changed": false,
+      "baselineGitBlob": "5d1b359f562f78a080621739d03d37d0b3eecf0f"
+    },
+    {
+      "path": "reader-layout.js",
+      "existsInBaseline": true,
+      "changed": false,
+      "baselineGitBlob": "e8e519802cc1a3419ac588288ed09cd8693f78a3"
+    },
+    {
+      "path": "reader-controls.css",
+      "existsInBaseline": true,
+      "changed": false,
+      "baselineGitBlob": "27faa84853b78d95c971d0f01c949d9239cc5f6d"
+    },
+    {
+      "path": "googlee0c995331ec518ae.html",
+      "existsInBaseline": true,
+      "changed": false,
+      "baselineGitBlob": "a62d6d824a2abe8674eb122718c6951937cab7cd"
+    }
+  ],
+  "protectedExistingRuntimeUnchanged": true,
+  "notes": [
+    "Cache-only classification removes only ?v=/&v= query values; it does not normalize other source text.",
+    "14 reader HTML SHA256 values change because their bridge cache query changes; narration, scripture, layout and all other book bytes are unchanged.",
+    "Audio JS has an import cache query change; the existing audio media bytes and music implementation after that normalization are unchanged.",
+    "Current source files can continue changing while parent completes the integration; rerun at freeze for final release evidence."
+  ]
+}

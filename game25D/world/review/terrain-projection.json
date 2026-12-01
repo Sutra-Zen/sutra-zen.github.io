@@ -1,0 +1,84 @@
+{
+  "startHashes": {
+    "/workspace/sutrazen-map/game25D/world/terrain.js": "dc16d8d0875038461767343d07d0cc22d6c0f057640b87edd9e22670367e41e9",
+    "/workspace/sutrazen-map/game25D/world/geography.js": "22437f9558ea4ab452d2b8556e8583c44953558d00ce6d705a1390ae2213e803"
+  },
+  "endHashes": {
+    "/workspace/sutrazen-map/game25D/world/terrain.js": "dc16d8d0875038461767343d07d0cc22d6c0f057640b87edd9e22670367e41e9",
+    "/workspace/sutrazen-map/game25D/world/geography.js": "22437f9558ea4ab452d2b8556e8583c44953558d00ce6d705a1390ae2213e803"
+  },
+  "tested": 20192,
+  "maxError": 1.4210854715202004e-14,
+  "maxNormalError": 2.220446049250313e-16,
+  "seamMaxJump": 1.877990785104089e-8,
+  "seamMaxNormalAngle": 2.9802322387695312e-8,
+  "checks": [
+    {
+      "label": "prior",
+      "x": -14.81807213394396,
+      "z": 35.831327133283025,
+      "height": 0.3536530761211335,
+      "walkable": true,
+      "hinted": {
+        "x": -14.818072133943957,
+        "z": 35.831327133283025,
+        "converged": true,
+        "error": 3.76822190084106e-14,
+        "heightHintUsed": true
+      },
+      "bare": {
+        "x": -14.818072133943957,
+        "z": 35.83132713328308,
+        "converged": true,
+        "groundFound": true,
+        "error": 2.2737367544323206e-12
+      }
+    },
+    {
+      "label": "prior",
+      "x": 9.5,
+      "z": -11.5,
+      "height": 2.596606229608006,
+      "walkable": true,
+      "hinted": {
+        "x": 9.5,
+        "z": -11.5,
+        "converged": true,
+        "error": 0,
+        "heightHintUsed": true
+      },
+      "bare": {
+        "x": 9.5,
+        "z": -11.499999999932083,
+        "converged": true,
+        "groundFound": true,
+        "error": 3.041350282728672e-9
+      }
+    },
+    {
+      "label": "prior",
+      "x": 8,
+      "z": -10.5,
+      "height": 2.484666337957567,
+      "walkable": true,
+      "hinted": {
+        "x": 8,
+        "z": -10.499999999999998,
+        "converged": true,
+        "error": 2.0097183471152322e-14,
+        "heightHintUsed": true
+      },
+      "bare": {
+        "x": 8,
+        "z": -10.500000000000561,
+        "converged": true,
+        "groundFound": true,
+        "error": 2.887645678129047e-11
+      }
+    }
+  ],
+  "failureCount": 0,
+  "failures": [],
+  "carveSeamCount": 0,
+  "carveSeams": []
+}

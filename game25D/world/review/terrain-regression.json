@@ -1,0 +1,1111 @@
+{
+  "startHash": {
+    "terrain.js": "dc16d8d0875038461767343d07d0cc22d6c0f057640b87edd9e22670367e41e9",
+    "geography.js": "22437f9558ea4ab452d2b8556e8583c44953558d00ce6d705a1390ae2213e803"
+  },
+  "endHash": {
+    "terrain.js": "dc16d8d0875038461767343d07d0cc22d6c0f057640b87edd9e22670367e41e9",
+    "geography.js": "22437f9558ea4ab452d2b8556e8583c44953558d00ce6d705a1390ae2213e803"
+  },
+  "elapsedMs": 4347.9367090000005,
+  "checks": [
+    {
+      "name": "old-full-circle--52.92221652508165,-0.29971430540639676",
+      "pass": true,
+      "detail": {
+        "x": -52.92221652508165,
+        "z": -0.29971430540639676,
+        "reason": "shore-or-cliff"
+      }
+    },
+    {
+      "name": "old-full-circle--52.81198561599982,-0.9934384089015731",
+      "pass": true,
+      "detail": {
+        "x": -52.81198561599982,
+        "z": -0.9934384089015731,
+        "reason": "shore-or-cliff"
+      }
+    },
+    {
+      "name": "old-full-circle--52.80806594480617,-0.9926408013955612",
+      "pass": true,
+      "detail": {
+        "x": -52.80806594480617,
+        "z": -0.9926408013955612,
+        "reason": "shore-or-cliff"
+      }
+    },
+    {
+      "name": "old-full-circle--52.648607984004535,-1.6890525373472172",
+      "pass": true,
+      "detail": {
+        "x": -52.648607984004535,
+        "z": -1.6890525373472172,
+        "reason": "shore-or-cliff"
+      }
+    },
+    {
+      "name": "old-full-circle--52.64379442550461,-1.6876998901028175",
+      "pass": true,
+      "detail": {
+        "x": -52.64379442550461,
+        "z": -1.6876998901028175,
+        "reason": "shore-or-cliff"
+      }
+    },
+    {
+      "name": "old-full-circle--52.63994357870467,-1.6866177723072977",
+      "pass": true,
+      "detail": {
+        "x": -52.63994357870467,
+        "z": -1.6866177723072977,
+        "reason": "shore-or-cliff"
+      }
+    },
+    {
+      "name": "old-full-circle-58.03189129103059,-4.14816169470785",
+      "pass": true,
+      "detail": {
+        "x": 58.03189129103059,
+        "z": -4.14816169470785,
+        "reason": "shore-or-cliff"
+      }
+    },
+    {
+      "name": "old-full-circle-76.5350855870568,-4.157677449040417",
+      "pass": true,
+      "detail": {
+        "x": 76.5350855870568,
+        "z": -4.157677449040417,
+        "reason": "shore-or-cliff"
+      }
+    },
+    {
+      "name": "old-full-circle--25.052558755420463,8.218507705041995",
+      "pass": true,
+      "detail": {
+        "x": -25.052558755420463,
+        "z": 8.218507705041995,
+        "reason": "shore-or-cliff"
+      }
+    },
+    {
+      "name": "old-full-circle-42.0210384066161,7.59997855595796",
+      "pass": true,
+      "detail": {
+        "x": 42.0210384066161,
+        "z": 7.59997855595796,
+        "reason": "shore-or-cliff"
+      }
+    },
+    {
+      "name": "old-full-circle-21.606244333791913,17.580313871326158",
+      "pass": true,
+      "detail": {
+        "x": 21.606244333791913,
+        "z": 17.580313871326158,
+        "reason": "shore-or-cliff"
+      }
+    },
+    {
+      "name": "old-full-circle-42.32177625622668,17.505240463780613",
+      "pass": true,
+      "detail": {
+        "x": 42.32177625622668,
+        "z": 17.505240463780613,
+        "reason": "shore-or-cliff"
+      }
+    },
+    {
+      "name": "old-full-circle--12.780935807656551,37.187224473836594",
+      "pass": true,
+      "detail": {
+        "x": -12.780935807656551,
+        "z": 37.187224473836594,
+        "reason": "shore-or-cliff"
+      }
+    },
+    {
+      "name": "old-full-circle-59.16378670443939,37.15735608581565",
+      "pass": true,
+      "detail": {
+        "x": 59.16378670443939,
+        "z": 37.15735608581565,
+        "reason": "shore-or-cliff"
+      }
+    },
+    {
+      "name": "safe-transit-southern-coast-road",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "safe-transit-northern-mainland-trail",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "safe-transit-southern-mainland-trail",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "safe-transit-middle-garden-trail",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "safe-transit-wisdom-lakeside-trail",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "runtime-gate",
+      "pass": true,
+      "detail": {
+        "before": {
+          "x": -12.8,
+          "z": 24.102273610081966,
+          "y": 0.1153443951712228,
+          "height": 0.1153443951712228,
+          "normal": {
+            "x": -0.01437809335943682,
+            "y": 0.9998965996040906,
+            "z": -0.000246031551188328
+          },
+          "slope": 0.014381685268667569,
+          "gradient": {
+            "x": 0.01437958021372393,
+            "z": 0.00024605699357888033
+          },
+          "walkable": true,
+          "kind": "ground",
+          "waterKind": null,
+          "waterHeight": null,
+          "regionId": "mainland",
+          "surfaceId": "mainland",
+          "bridgeId": null,
+          "gateId": null,
+          "blockedReason": "locked-gate",
+          "lockedLandmark": null,
+          "lockedGate": "mindfulness-to-concentration",
+          "obstacleId": null,
+          "blocked": true,
+          "slid": false,
+          "substeps": 2
+        },
+        "after": {
+          "x": -12.8,
+          "z": 36.47738042999981,
+          "y": 0.7215215873337099,
+          "height": 0.7215215873337099,
+          "normal": {
+            "x": -0.00009515438141587573,
+            "y": 0.9999938282458506,
+            "z": -0.0035120387030610593
+          },
+          "slope": 0.0035133491957445554,
+          "gradient": {
+            "x": 0.00009515496868894857,
+            "z": 0.003512060378634274
+          },
+          "walkable": true,
+          "kind": "bridge",
+          "waterKind": null,
+          "waterHeight": null,
+          "regionId": "path_bridge_mindfulness",
+          "surfaceId": "path_bridge_mindfulness",
+          "bridgeId": "path_bridge_mindfulness",
+          "gateId": null,
+          "blockedReason": null,
+          "lockedLandmark": null,
+          "lockedGate": null,
+          "obstacleId": null,
+          "blocked": false,
+          "slid": false,
+          "substeps": 122
+        }
+      }
+    },
+    {
+      "name": "closed-large-diagonal--2",
+      "pass": true,
+      "detail": {
+        "x": -12.799999999999965,
+        "z": 25.81616904507463,
+        "y": 0.022791854994883433,
+        "height": 0.022791854994883433,
+        "normal": {
+          "x": -0.018833994733222517,
+          "y": 0.9936323440865188,
+          "z": 0.11108575708667197
+        },
+        "slope": 0.11339309500361527,
+        "gradient": {
+          "x": 0.018954691687836783,
+          "z": -0.11179764602851874
+        },
+        "walkable": true,
+        "kind": "ground",
+        "waterKind": null,
+        "waterHeight": null,
+        "regionId": "mainland",
+        "surfaceId": "mainland",
+        "bridgeId": null,
+        "gateId": null,
+        "blockedReason": "shore-or-cliff",
+        "lockedLandmark": null,
+        "lockedGate": null,
+        "obstacleId": null,
+        "blocked": true,
+        "slid": true,
+        "substeps": 134
+      }
+    },
+    {
+      "name": "closed-large-diagonal--1",
+      "pass": true,
+      "detail": {
+        "x": -12.799999999999972,
+        "z": 24.123115035833344,
+        "y": 0.11534950212218299,
+        "height": 0.11534950212218299,
+        "normal": {
+          "x": -0.014364245858597288,
+          "y": 0.9998967991239505,
+          "z": -0.00024401350782851154
+        },
+        "slope": 0.014367801075968443,
+        "gradient": {
+          "x": 0.01436572841435474,
+          "z": 0.00024403869283540214
+        },
+        "walkable": true,
+        "kind": "ground",
+        "waterKind": null,
+        "waterHeight": null,
+        "regionId": "mainland",
+        "surfaceId": "mainland",
+        "bridgeId": null,
+        "gateId": null,
+        "blockedReason": "locked-gate",
+        "lockedLandmark": null,
+        "lockedGate": "mindfulness-to-concentration",
+        "obstacleId": null,
+        "blocked": true,
+        "slid": true,
+        "substeps": 132
+      }
+    },
+    {
+      "name": "closed-large-diagonal-0",
+      "pass": true,
+      "detail": {
+        "x": -12.8,
+        "z": 24.123115035833344,
+        "y": 0.11534950212218263,
+        "height": 0.11534950212218263,
+        "normal": {
+          "x": -0.014364245858596456,
+          "y": 0.9998967991239505,
+          "z": -0.000244013507828234
+        },
+        "slope": 0.014367801075967608,
+        "gradient": {
+          "x": 0.014365728414353907,
+          "z": 0.00024403869283512458
+        },
+        "walkable": true,
+        "kind": "ground",
+        "waterKind": null,
+        "waterHeight": null,
+        "regionId": "mainland",
+        "surfaceId": "mainland",
+        "bridgeId": null,
+        "gateId": null,
+        "blockedReason": "locked-gate",
+        "lockedLandmark": null,
+        "lockedGate": "mindfulness-to-concentration",
+        "obstacleId": null,
+        "blocked": true,
+        "slid": false,
+        "substeps": 12
+      }
+    },
+    {
+      "name": "closed-large-diagonal-1",
+      "pass": true,
+      "detail": {
+        "x": -12.80000000000003,
+        "z": 24.123115035833344,
+        "y": 0.11534950212218217,
+        "height": 0.11534950212218217,
+        "normal": {
+          "x": -0.01436424585859701,
+          "y": 0.9998967991239505,
+          "z": -0.00024401350782851154
+        },
+        "slope": 0.014367801075968165,
+        "gradient": {
+          "x": 0.014365728414354462,
+          "z": 0.00024403869283540214
+        },
+        "walkable": true,
+        "kind": "ground",
+        "waterKind": null,
+        "waterHeight": null,
+        "regionId": "mainland",
+        "surfaceId": "mainland",
+        "bridgeId": null,
+        "gateId": null,
+        "blockedReason": "locked-gate",
+        "lockedLandmark": null,
+        "lockedGate": "mindfulness-to-concentration",
+        "obstacleId": null,
+        "blocked": true,
+        "slid": true,
+        "substeps": 132
+      }
+    },
+    {
+      "name": "closed-large-diagonal-2",
+      "pass": true,
+      "detail": {
+        "x": -11.740298507462704,
+        "z": 26.017323976865676,
+        "y": 0.021175381819324796,
+        "height": 0.021175381819324796,
+        "normal": {
+          "x": -0.021099105062659617,
+          "y": 0.9930272195357077,
+          "z": 0.11598176161248828
+        },
+        "slope": 0.11871304859588983,
+        "gradient": {
+          "x": 0.02124725752484867,
+          "z": -0.11679615556431155
+        },
+        "walkable": true,
+        "kind": "ground",
+        "waterKind": null,
+        "waterHeight": null,
+        "regionId": "mainland",
+        "surfaceId": "mainland",
+        "bridgeId": null,
+        "gateId": null,
+        "blockedReason": "shore-or-cliff",
+        "lockedLandmark": null,
+        "lockedGate": null,
+        "obstacleId": null,
+        "blocked": true,
+        "slid": true,
+        "substeps": 64
+      }
+    },
+    {
+      "name": "closed-bridge-transit-not-exempt-path_bridge_mindfulness",
+      "pass": true,
+      "detail": {
+        "x": -12.8,
+        "z": 36.47738043,
+        "y": 0.7215215873337105,
+        "height": 0.7215215873337105,
+        "normal": {
+          "x": -0.00009515438141809617,
+          "y": 0.9999938282458506,
+          "z": -0.0035120387030632798
+        },
+        "slope": 0.0035133491957468352,
+        "gradient": {
+          "x": 0.00009515496869116902,
+          "z": 0.0035120603786364946
+        },
+        "walkable": false,
+        "kind": "bridge",
+        "waterKind": null,
+        "waterHeight": null,
+        "regionId": "path_bridge_mindfulness",
+        "surfaceId": "path_bridge_mindfulness",
+        "bridgeId": "path_bridge_mindfulness",
+        "gateId": null,
+        "blockedReason": "locked-landmark",
+        "lockedLandmark": "path_bridge_mindfulness",
+        "lockedGate": null,
+        "obstacleId": null
+      }
+    },
+    {
+      "name": "path-open-bridge-path_bridge_mindfulness",
+      "pass": true,
+      "detail": {
+        "x": -12.8,
+        "z": 36.47738043,
+        "y": 0.7215215873337105,
+        "height": 0.7215215873337105,
+        "normal": {
+          "x": -0.00009515438141809617,
+          "y": 0.9999938282458506,
+          "z": -0.0035120387030632798
+        },
+        "slope": 0.0035133491957468352,
+        "gradient": {
+          "x": 0.00009515496869116902,
+          "z": 0.0035120603786364946
+        },
+        "walkable": true,
+        "kind": "bridge",
+        "waterKind": null,
+        "waterHeight": null,
+        "regionId": "path_bridge_mindfulness",
+        "surfaceId": "path_bridge_mindfulness",
+        "bridgeId": "path_bridge_mindfulness",
+        "gateId": null,
+        "blockedReason": null,
+        "lockedLandmark": null,
+        "lockedGate": null,
+        "obstacleId": null
+      }
+    },
+    {
+      "name": "closed-bridge-transit-not-exempt-path_bridge_effort_ethics",
+      "pass": true,
+      "detail": {
+        "x": 11.2,
+        "z": 35.95800234,
+        "y": 0.7616362809791801,
+        "height": 0.7616362809791801,
+        "normal": {
+          "x": -0.0009163152041943067,
+          "y": 0.9999918231411996,
+          "z": -0.003938783719119327
+        },
+        "slope": 0.004043997797440469,
+        "gradient": {
+          "x": 0.0009163226968356142,
+          "z": 0.003938815926260997
+        },
+        "walkable": false,
+        "kind": "bridge",
+        "waterKind": null,
+        "waterHeight": null,
+        "regionId": "path_bridge_effort_ethics",
+        "surfaceId": "path_bridge_effort_ethics",
+        "bridgeId": "path_bridge_effort_ethics",
+        "gateId": null,
+        "blockedReason": "locked-landmark",
+        "lockedLandmark": "path_bridge_effort_ethics",
+        "lockedGate": null,
+        "obstacleId": null
+      }
+    },
+    {
+      "name": "path-open-bridge-path_bridge_effort_ethics",
+      "pass": true,
+      "detail": {
+        "x": 11.2,
+        "z": 35.95800234,
+        "y": 0.7616362809791801,
+        "height": 0.7616362809791801,
+        "normal": {
+          "x": -0.0009163152041943067,
+          "y": 0.9999918231411996,
+          "z": -0.003938783719119327
+        },
+        "slope": 0.004043997797440469,
+        "gradient": {
+          "x": 0.0009163226968356142,
+          "z": 0.003938815926260997
+        },
+        "walkable": true,
+        "kind": "bridge",
+        "waterKind": null,
+        "waterHeight": null,
+        "regionId": "path_bridge_effort_ethics",
+        "surfaceId": "path_bridge_effort_ethics",
+        "bridgeId": "path_bridge_effort_ethics",
+        "gateId": null,
+        "blockedReason": null,
+        "lockedLandmark": null,
+        "lockedGate": null,
+        "obstacleId": null
+      }
+    },
+    {
+      "name": "closed-bridge-transit-not-exempt-path_bridge_concentration",
+      "pass": true,
+      "detail": {
+        "x": 35.2,
+        "z": 36,
+        "y": 0.7222957474100178,
+        "height": 0.7222957474100178,
+        "normal": {
+          "x": 0.00192168904785991,
+          "y": 0.9999905241299082,
+          "z": -0.003906246484129028
+        },
+        "slope": 0.0043533905824419865,
+        "gradient": {
+          "x": -0.0019217072577082384,
+          "z": 0.003906283499564012
+        },
+        "walkable": false,
+        "kind": "bridge",
+        "waterKind": null,
+        "waterHeight": null,
+        "regionId": "path_bridge_concentration",
+        "surfaceId": "path_bridge_concentration",
+        "bridgeId": "path_bridge_concentration",
+        "gateId": null,
+        "blockedReason": "locked-landmark",
+        "lockedLandmark": "path_bridge_concentration",
+        "lockedGate": null,
+        "obstacleId": null
+      }
+    },
+    {
+      "name": "path-open-bridge-path_bridge_concentration",
+      "pass": true,
+      "detail": {
+        "x": 35.2,
+        "z": 36,
+        "y": 0.7222957474100178,
+        "height": 0.7222957474100178,
+        "normal": {
+          "x": 0.00192168904785991,
+          "y": 0.9999905241299082,
+          "z": -0.003906246484129028
+        },
+        "slope": 0.0043533905824419865,
+        "gradient": {
+          "x": -0.0019217072577082384,
+          "z": 0.003906283499564012
+        },
+        "walkable": true,
+        "kind": "bridge",
+        "waterKind": null,
+        "waterHeight": null,
+        "regionId": "path_bridge_concentration",
+        "surfaceId": "path_bridge_concentration",
+        "bridgeId": "path_bridge_concentration",
+        "gateId": null,
+        "blockedReason": null,
+        "lockedLandmark": null,
+        "lockedGate": null,
+        "obstacleId": null
+      }
+    },
+    {
+      "name": "closed-bridge-transit-not-exempt-path_bridge_wisdom",
+      "pass": true,
+      "detail": {
+        "x": 59.2,
+        "z": 36.44818008,
+        "y": 0.7575058433727169,
+        "height": 0.7575058433727169,
+        "normal": {
+          "x": -0.0026495421966357758,
+          "y": 0.9999864160288375,
+          "z": -0.004488617153329149
+        },
+        "slope": 0.005212340732150081,
+        "gradient": {
+          "x": 0.00264957818842948,
+          "z": 0.004488678127403389
+        },
+        "walkable": false,
+        "kind": "bridge",
+        "waterKind": null,
+        "waterHeight": null,
+        "regionId": "path_bridge_wisdom",
+        "surfaceId": "path_bridge_wisdom",
+        "bridgeId": "path_bridge_wisdom",
+        "gateId": null,
+        "blockedReason": "locked-landmark",
+        "lockedLandmark": "path_bridge_wisdom",
+        "lockedGate": null,
+        "obstacleId": null
+      }
+    },
+    {
+      "name": "path-open-bridge-path_bridge_wisdom",
+      "pass": true,
+      "detail": {
+        "x": 59.2,
+        "z": 36.44818008,
+        "y": 0.7575058433727169,
+        "height": 0.7575058433727169,
+        "normal": {
+          "x": -0.0026495421966357758,
+          "y": 0.9999864160288375,
+          "z": -0.004488617153329149
+        },
+        "slope": 0.005212340732150081,
+        "gradient": {
+          "x": 0.00264957818842948,
+          "z": 0.004488678127403389
+        },
+        "walkable": true,
+        "kind": "bridge",
+        "waterKind": null,
+        "waterHeight": null,
+        "regionId": "path_bridge_wisdom",
+        "surfaceId": "path_bridge_wisdom",
+        "bridgeId": "path_bridge_wisdom",
+        "gateId": null,
+        "blockedReason": null,
+        "lockedLandmark": null,
+        "lockedGate": null,
+        "obstacleId": null
+      }
+    },
+    {
+      "name": "closed-path-road-access",
+      "pass": true,
+      "detail": {
+        "id": "path_road",
+        "sourceAnchor": {
+          "x": 368,
+          "y": 760
+        },
+        "anchor": {
+          "x": -43.2,
+          "z": 31,
+          "y": 0
+        },
+        "interaction": {
+          "x": -43.2,
+          "z": 32.8,
+          "y": 0.01973762601996777,
+          "height": 0.01973762601996777,
+          "normal": {
+            "x": 0.0007698788746838789,
+            "y": 0.9942387710428535,
+            "z": -0.10718522958745076
+          },
+          "slope": 0.107809107406017,
+          "gradient": {
+            "x": -0.000774340024857767,
+            "z": 0.10780632651754725
+          },
+          "walkable": true,
+          "kind": "ground",
+          "waterKind": null,
+          "waterHeight": null,
+          "regionId": "peninsula-bank-0",
+          "surfaceId": "peninsula-bank-0",
+          "bridgeId": null,
+          "gateId": null,
+          "blockedReason": null,
+          "lockedLandmark": null,
+          "lockedGate": null,
+          "obstacleId": null,
+          "distance": 1.7999999999999996
+        },
+        "approach": {
+          "x": -43.2,
+          "z": 35.14,
+          "y": 0.12597074309594797,
+          "height": 0.12597074309594797,
+          "normal": {
+            "x": -0.0013629480372272047,
+            "y": 0.9999882524564475,
+            "z": -0.004651593463292895
+          },
+          "slope": 0.004847215811734991,
+          "gradient": {
+            "x": 0.0013629640487067274,
+            "z": 0.004651648108731643
+          },
+          "walkable": true,
+          "kind": "path",
+          "waterKind": null,
+          "waterHeight": null,
+          "regionId": "peninsula-bank-0",
+          "surfaceId": "peninsula-bank-0",
+          "bridgeId": null,
+          "gateId": null,
+          "blockedReason": null,
+          "lockedLandmark": null,
+          "lockedGate": null,
+          "obstacleId": null,
+          "distance": 2.34
+        },
+        "unlocked": false,
+        "accessible": false,
+        "regionId": "peninsula-bank-0",
+        "travelMode": "walk"
+      }
+    },
+    {
+      "name": "old-join-harbor-join",
+      "pass": true,
+      "detail": {
+        "q": {
+          "x": -69.22967154,
+          "z": 1.861,
+          "y": 0.08994573837098907,
+          "height": 0.08994573837098907,
+          "normal": {
+            "x": 0.0013145483197667942,
+            "y": 0.9999955112795583,
+            "z": 0.002692467910614819
+          },
+          "slope": 0.0029962478751763533,
+          "gradient": {
+            "x": -0.001314554220433195,
+            "z": -0.0026924799964048174
+          },
+          "walkable": true,
+          "kind": "path",
+          "waterKind": null,
+          "waterHeight": null,
+          "regionId": "peninsula-bank-0",
+          "surfaceId": "peninsula-bank-0",
+          "bridgeId": null,
+          "gateId": null,
+          "blockedReason": null,
+          "lockedLandmark": null,
+          "lockedGate": null,
+          "obstacleId": null
+        },
+        "lo": 0.08994600761550273,
+        "hi": 0.08994546911375953,
+        "jump": 5.385017431969175e-7
+      }
+    },
+    {
+      "name": "old-join-eastern-join",
+      "pass": true,
+      "detail": {
+        "q": {
+          "x": 68.91026073,
+          "z": 25.929,
+          "y": 0.11,
+          "height": 0.11,
+          "normal": {
+            "x": 0,
+            "y": 1,
+            "z": 0
+          },
+          "slope": 0,
+          "gradient": {
+            "x": 0,
+            "z": 0
+          },
+          "walkable": true,
+          "kind": "path",
+          "waterKind": null,
+          "waterHeight": null,
+          "regionId": "peninsula-bank-4",
+          "surfaceId": "peninsula-bank-4",
+          "bridgeId": null,
+          "gateId": null,
+          "blockedReason": null,
+          "lockedLandmark": null,
+          "lockedGate": null,
+          "obstacleId": null
+        },
+        "lo": 0.11,
+        "hi": 0.11,
+        "jump": 0
+      }
+    },
+    {
+      "name": "old-join-shortcut-side-T",
+      "pass": true,
+      "detail": {
+        "q": {
+          "x": -12.1,
+          "z": 35.428209219638,
+          "y": 0.6566415514856356,
+          "height": 0.6566415514856356,
+          "normal": {
+            "x": 0.15868825967631814,
+            "y": 0.9872877596273162,
+            "z": -0.008995328286156222
+          },
+          "slope": 0.16098954547870134,
+          "gradient": {
+            "x": -0.16073151736047064,
+            "z": 0.009111151433247588
+          },
+          "walkable": true,
+          "kind": "bridge",
+          "waterKind": null,
+          "waterHeight": null,
+          "regionId": "path_bridge_mindfulness",
+          "surfaceId": "path_bridge_mindfulness",
+          "bridgeId": "path_bridge_mindfulness",
+          "gateId": null,
+          "blockedReason": null,
+          "lockedLandmark": null,
+          "lockedGate": null,
+          "obstacleId": null
+        },
+        "lo": 0.6566406403618461,
+        "hi": 0.6566424626020835,
+        "jump": 0.0000018222402373702096
+      }
+    },
+    {
+      "name": "shortcut-side-transit--0.7",
+      "pass": true,
+      "detail": {
+        "x": -13.5,
+        "z": 36.47738042999999,
+        "y": 0.6655742451743873,
+        "height": 0.6655742451743873,
+        "normal": {
+          "x": -0.15309725707451907,
+          "y": 0.9882105675844999,
+          "z": 0.001050709559983542
+        },
+        "slope": 0.15492736829027381,
+        "gradient": {
+          "x": 0.15492371979864306,
+          "z": -0.0010632446104597015
+        },
+        "walkable": true,
+        "kind": "bridge",
+        "waterKind": null,
+        "waterHeight": null,
+        "regionId": "path_bridge_mindfulness",
+        "surfaceId": "path_bridge_mindfulness",
+        "bridgeId": "path_bridge_mindfulness",
+        "gateId": null,
+        "blockedReason": null,
+        "lockedLandmark": null,
+        "lockedGate": null,
+        "obstacleId": null,
+        "blocked": false,
+        "slid": false,
+        "substeps": 117
+      }
+    },
+    {
+      "name": "shortcut-side-transit--0.5",
+      "pass": true,
+      "detail": {
+        "x": -13.3,
+        "z": 36.47738042999999,
+        "y": 0.6925394631007493,
+        "height": 0.6925394631007493,
+        "normal": {
+          "x": -0.11331310479520444,
+          "y": 0.9935593175900602,
+          "z": -0.00015070383124878294
+        },
+        "slope": 0.11404775035105945,
+        "gradient": {
+          "x": 0.11404764948513835,
+          "z": 0.00015168075884419707
+        },
+        "walkable": true,
+        "kind": "bridge",
+        "waterKind": null,
+        "waterHeight": null,
+        "regionId": "path_bridge_mindfulness",
+        "surfaceId": "path_bridge_mindfulness",
+        "bridgeId": "path_bridge_mindfulness",
+        "gateId": null,
+        "blockedReason": null,
+        "lockedLandmark": null,
+        "lockedGate": null,
+        "obstacleId": null,
+        "blocked": false,
+        "slid": false,
+        "substeps": 117
+      }
+    },
+    {
+      "name": "shortcut-side-transit-0",
+      "pass": true,
+      "detail": {
+        "x": -12.8,
+        "z": 36.47738042999999,
+        "y": 0.7215215873337105,
+        "height": 0.7215215873337105,
+        "normal": {
+          "x": -0.0000951543814203166,
+          "y": 0.9999938282458506,
+          "z": -0.0035120387030632798
+        },
+        "slope": 0.003513349195746895,
+        "gradient": {
+          "x": 0.00009515496869338946,
+          "z": 0.0035120603786364946
+        },
+        "walkable": true,
+        "kind": "bridge",
+        "waterKind": null,
+        "waterHeight": null,
+        "regionId": "path_bridge_mindfulness",
+        "surfaceId": "path_bridge_mindfulness",
+        "bridgeId": "path_bridge_mindfulness",
+        "gateId": null,
+        "blockedReason": null,
+        "lockedLandmark": null,
+        "lockedGate": null,
+        "obstacleId": null,
+        "blocked": false,
+        "slid": false,
+        "substeps": 117
+      }
+    },
+    {
+      "name": "shortcut-side-transit-0.5",
+      "pass": true,
+      "detail": {
+        "x": -12.3,
+        "z": 36.47738042999999,
+        "y": 0.6926346184078858,
+        "height": 0.6926346184078858,
+        "normal": {
+          "x": 0.11312380399906218,
+          "y": 0.9935574318349758,
+          "z": -0.006828954112388217
+        },
+        "slope": 0.11406460758462254,
+        "gradient": {
+          "x": -0.11385733765801209,
+          "z": 0.0068732353999667595
+        },
+        "walkable": true,
+        "kind": "bridge",
+        "waterKind": null,
+        "waterHeight": null,
+        "regionId": "path_bridge_mindfulness",
+        "surfaceId": "path_bridge_mindfulness",
+        "bridgeId": "path_bridge_mindfulness",
+        "gateId": null,
+        "blockedReason": null,
+        "lockedLandmark": null,
+        "lockedGate": null,
+        "obstacleId": null,
+        "blocked": false,
+        "slid": false,
+        "substeps": 117
+      }
+    },
+    {
+      "name": "shortcut-side-transit-0.7",
+      "pass": true,
+      "detail": {
+        "x": -12.100000000000001,
+        "z": 36.47738042999999,
+        "y": 0.6657074629651785,
+        "height": 0.6657074629651785,
+        "normal": {
+          "x": 0.15290878698832974,
+          "y": 0.9882079772734815,
+          "z": -0.00799352955905868
+        },
+        "slope": 0.15494469247134912,
+        "gradient": {
+          "x": -0.15473340683831882,
+          "z": 0.008088914219366306
+        },
+        "walkable": true,
+        "kind": "bridge",
+        "waterKind": null,
+        "waterHeight": null,
+        "regionId": "path_bridge_mindfulness",
+        "surfaceId": "path_bridge_mindfulness",
+        "bridgeId": "path_bridge_mindfulness",
+        "gateId": null,
+        "blockedReason": null,
+        "lockedLandmark": null,
+        "lockedGate": null,
+        "obstacleId": null,
+        "blocked": false,
+        "slid": false,
+        "substeps": 117
+      }
+    },
+    {
+      "name": "constructor-obstacle",
+      "pass": true
+    },
+    {
+      "name": "obstacle-radius-expansion",
+      "pass": true
+    },
+    {
+      "name": "set-clear",
+      "pass": true
+    },
+    {
+      "name": "set-replace",
+      "pass": true
+    },
+    {
+      "name": "callback-radius-id",
+      "pass": true,
+      "detail": {
+        "cbq": {
+          "x": -29,
+          "z": 1.2,
+          "y": 0.12049814846780704,
+          "height": 0.12049814846780704,
+          "normal": {
+            "x": -0.0024269011468202833,
+            "y": 0.9999969043734375,
+            "z": 0.0005489939574748887
+          },
+          "slope": 0.0024882286618225953,
+          "gradient": {
+            "x": 0.002426908659623195,
+            "z": -0.0005489956569604271
+          },
+          "walkable": false,
+          "kind": "path",
+          "waterKind": null,
+          "waterHeight": null,
+          "regionId": "mainland",
+          "surfaceId": "mainland",
+          "bridgeId": null,
+          "gateId": null,
+          "blockedReason": "module-base",
+          "lockedLandmark": null,
+          "lockedGate": null,
+          "obstacleId": "cpu-callback"
+        },
+        "received": {
+          "x": -29,
+          "z": 1.2,
+          "radius": 0.32
+        }
+      }
+    },
+    {
+      "name": "callback-fail-closed",
+      "pass": true
+    },
+    {
+      "name": "all-regions-holes-bridges-full-foot-circle",
+      "pass": true,
+      "detail": {
+        "tested": 6760,
+        "accepted": 1811,
+        "waterFootChecks": 651960,
+        "issues": []
+      }
+    },
+    {
+      "name": "source-frozen",
+      "pass": true,
+      "detail": {
+        "startHash": {
+          "terrain.js": "dc16d8d0875038461767343d07d0cc22d6c0f057640b87edd9e22670367e41e9",
+          "geography.js": "22437f9558ea4ab452d2b8556e8583c44953558d00ce6d705a1390ae2213e803"
+        },
+        "endHash": {
+          "terrain.js": "dc16d8d0875038461767343d07d0cc22d6c0f057640b87edd9e22670367e41e9",
+          "geography.js": "22437f9558ea4ab452d2b8556e8583c44953558d00ce6d705a1390ae2213e803"
+        }
+      }
+    }
+  ],
+  "failures": []
+}

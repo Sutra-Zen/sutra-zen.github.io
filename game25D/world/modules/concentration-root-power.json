@@ -1,0 +1,30 @@
+{
+  "id": "concentration-root-power",
+  "bookId": "five-roots-powers",
+  "conceptId": "concentration-root-power",
+  "label": "定根・定力",
+  "x": 1152,
+  "y": 243,
+  "kind": "building",
+  "art": {
+    "asset": "landmarks-6",
+    "sourceRect": [
+      627,
+      627,
+      627,
+      627
+    ],
+    "width": 540,
+    "height": 540.0,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    },
+    "override": null,
+    "nativeMetadataPending": false,
+    "atlasSlot": 3
+  },
+  "obstacle": {
+    "radius": 1.5
+  }
+}

@@ -37,7 +37,7 @@
 #game-title-screen .game-title-3d:is(:hover,:active){background:rgba(42,65,82,.9)}
 #game-title-screen .game-title-3d:focus-visible{outline:3px solid var(--game-focus,#ffe0a0);outline-offset:3px;text-decoration:underline;text-underline-offset:.25em}
 
-/* Two equal choices share the original opening; the descriptions stay readable
+/* Three equal choices share the original opening; the descriptions stay readable
    at phone size and the current preference is visible on a later visit. */
 #game-title-screen .game-title-paper :is(.game-title-start,.game-title-3d){display:grid;justify-content:stretch;align-content:center;gap:4px;min-height:88px;width:100%;padding:13px 17px;text-align:left;white-space:normal}
 #game-title-screen .game-title-paper [data-title-mode][data-selected=true]{border-color:#b9f4f5;box-shadow:inset 4px 0 0 #89e0e8}
@@ -45,4 +45,4 @@
 #game-title-screen .game-title-mode-hint{display:block;color:#e7f6f2;font:500 15px/1.5 "PingFang TC","Microsoft JhengHei",sans-serif}
 #game-title-screen .game-title-mode-note{margin:5px 0 0;color:var(--game-muted,#405746);font:500 14px/1.65 "PingFang TC","Microsoft JhengHei",sans-serif;text-wrap:balance}
 #game-title-screen .game-title-paper [data-title-mode]:focus-visible{outline:3px solid #74cdd9;outline-offset:3px;text-decoration:none}
-@media(min-width:680px) and (max-height:560px){#game-title-screen .game-title-paper{width:min(680px,100%)}#game-title-screen .game-title-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px 12px}#game-title-screen .game-title-actions>:not([data-title-mode]){grid-column:1/-1}#game-title-screen .game-title-actions [data-title-settings]{justify-self:center}#game-title-screen .game-title-mode-label{font-size:18px}#game-title-screen .game-title-mode-hint{font-size:14px}}
+@media(min-width:680px) and (max-height:560px){#game-title-screen .game-title-paper{width:min(680px,100%)}#game-title-screen .game-title-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 12px}#game-title-screen .game-title-actions>:not([data-title-mode]){grid-column:1/-1}#game-title-screen .game-title-actions [data-title-settings]{justify-self:center}#game-title-screen .game-title-mode-label{font-size:18px}#game-title-screen .game-title-mode-hint{font-size:14px}}

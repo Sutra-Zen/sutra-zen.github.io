@@ -1,0 +1,30 @@
+{
+  "id": "effort_garden",
+  "bookId": "right-effort",
+  "conceptId": "right-effort",
+  "label": "四正勤花田",
+  "x": 912,
+  "y": 486,
+  "kind": "garden",
+  "art": {
+    "asset": "landmarks-4",
+    "sourceRect": [
+      0,
+      0,
+      627,
+      627
+    ],
+    "width": 700,
+    "height": 700.0,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.6
+    },
+    "override": null,
+    "nativeMetadataPending": false,
+    "atlasSlot": 0
+  },
+  "obstacle": {
+    "radius": 1.8
+  }
+}
