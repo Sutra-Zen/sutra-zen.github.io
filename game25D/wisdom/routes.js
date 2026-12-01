@@ -11,17 +11,17 @@ const known = new Set(ids);
 const canonical = new Map(LANDMARKS.map(landmark => [landmark.id, landmark]));
 const labels = Object.freeze({
   truth_wheel_ruin: '法輪遺跡',
-  aggregates_lake: '五陰湖',
-  senses_lake: '六處瀑布',
-  dependent_origination_court: '十二因緣輪庭',
-  path_station: '八正道驛站',
+  aggregates_lake: '苦諦五陰湖',
+  senses_lake: '苦諦六處瀑布',
+  dependent_origination_court: '集諦十二因緣輪庭',
+  path_station: '道諦八正道驛站',
   fruition_valley: '滅諦山花海',
 });
 export const WISDOM_LANDMARKS = Object.freeze(ids.map(id => Object.freeze({
   id, label: labels[id], originalLabel: T.names[id], bookId: canonical.get(id).bookId,
 })));
-export const WISDOM_URL = new URL('./?v=wisdom-region-1', import.meta.url).href;
-export const WORLD_URL = new URL('../world/?v=wisdom-region-1&view=world', import.meta.url).href;
+export const WISDOM_URL = new URL('./?v=wisdom-traversal-2', import.meta.url).href;
+export const WORLD_URL = new URL('../world/?v=wisdom-traversal-2&view=world', import.meta.url).href;
 export const isWisdomLandmark = id => known.has(id);
 
 export function getWisdomEntryURL(id = 'truth_wheel_ruin') {

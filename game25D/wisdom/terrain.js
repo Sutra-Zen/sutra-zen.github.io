@@ -1,5 +1,5 @@
 import {buildHeightGrid,createRuinTerrain} from '../terrain-path.js?v=hires-ruin-1';
-import {WISDOM_GEOGRAPHY,WISDOM_SCENE} from './geography.js?v=wisdom-city-1';
+import {WISDOM_GEOGRAPHY,WISDOM_SCENE} from './geography.js?v=wisdom-city-2';
 export {WISDOM_GEOGRAPHY,WISDOM_SCENE};
 const G=WISDOM_GEOGRAPHY,P=WISDOM_SCENE.projection,S=Math.SQRT1_2,PPU=P.pixelsPerWorldUnit,EPS=1e-8;
 const clamp=(n,a=0,b=1)=>Math.max(a,Math.min(b,n));
@@ -15,8 +15,9 @@ for(const route of pathRecords)for(let i=1;i<route.points.length;i++){
  segments.push({id:arch?.id??route.id+'-'+(i-1),pathId:route.id,gateId:route.gateId??null,transit:Boolean(route.transit),a,b,width,arch:arch?.rise??0});
 }
 const plazas=G.plazas.map(p=>({...p,world:p.polygon.map(([x,y])=>{const w=pixelAtHeight({x,y},p.height);return [w.x,w.z]})}));
+const floors=(G.floors||[]).map(p=>({...p,profile:(G.heightProfiles?.[p.heightProfile]||[]).map(([v,height])=>({z:(v-P.origin.y)/(PPU*S)+height,height})).sort((a,b)=>a.z-b.z),world:p.polygon.map(([x,y,height])=>{const w=pixelAtHeight({x,y},height);return [w.x,w.z]})}));
 const solids=G.solids.map(p=>({...p,world:p.polygon.map(([x,y])=>{const w=pixelAtHeight({x,y},p.height);return [w.x,w.z]})}));
-const onPhysicalFloor=(x,z)=>plazas.some(p=>inside(x,z,p.world))||segments.some(s=>segmentPoint(x,z,s.a,s.b).distance<=s.width/2+EPS);
+const onPhysicalFloor=(x,z)=>plazas.some(p=>inside(x,z,p.world))||floors.some(p=>inside(x,z,p.world))||segments.some(s=>segmentPoint(x,z,s.a,s.b).distance<=s.width/2+EPS);
 function authoredHeight(x,z){
  // The four nearest path pieces blend at bends and shared forks. The result is
  // baked once into a continuous bilinear height grid, shared by feet and shade.
@@ -24,18 +25,25 @@ function authoredHeight(x,z){
  let total=0,weight=0;
  for(const p of near.slice(0,4)){const w=1/(.045+p.distance*p.distance)**3;total+=p.height*w;weight+=w;}
  let height=weight?total/weight:0;
- for(const p of plazas)if(inside(x,z,p.world)){if(p.id==='palace-upper-landing'){let edge=Infinity;for(let i=0;i<p.world.length;i++){const a=p.world[i],b=p.world[(i+1)%p.world.length];edge=Math.min(edge,segmentPoint(x,z,{x:a[0],z:a[1]},{x:b[0],z:b[1]}).distance);}const t=clamp(edge/.60),blend=t*t*(3-2*t);height+=(p.height-height)*blend;}else height=p.height;break;}
+ for(const p of plazas)if(inside(x,z,p.world)){if(p.id==='palace-upper-landing'||p.blendEdge){let edge=Infinity;for(let i=0;i<p.world.length;i++){const a=p.world[i],b=p.world[(i+1)%p.world.length];edge=Math.min(edge,segmentPoint(x,z,{x:a[0],z:a[1]},{x:b[0],z:b[1]}).distance);}const t=clamp(edge/(p.blendEdge??.60)),blend=t*t*(3-2*t);height+=(p.height-height)*blend;}else height=p.height;break;}
+ // A broad painted stair flight shares one transverse grade. Apply this after
+ // nearby flat plazas so their blend cannot insert a hidden steep strip.
+ for(const floor of floors)if(floor.profile.length&&inside(x,z,floor.world)){
+  const profile=floor.profile;if(z<=profile[0].z)height=profile[0].height;else if(z>=profile.at(-1).z)height=profile.at(-1).height;else for(let i=1;i<profile.length;i++)if(z<=profile[i].z){const a=profile[i-1],b=profile[i],t=(z-a.z)/(b.z-a.z);height=a.height+(b.height-a.height)*t;break;}break;
+ }
  return height;
 }
 const heightGrid=buildHeightGrid({minX:-36,maxX:70,minZ:-29,maxZ:34,cellSize:.16,heightAt:authoredHeight});
 const base=createRuinTerrain({projection:{origin:{u:P.origin.x,v:P.origin.y},pixelsPerUnit:PPU,angleDegrees:45},heightGrid,
  footRadius:G.footRadius,maxSlope:.72,maxStep:.30,
  corridors:segments.map(s=>({id:s.id,width:s.width,points:[[s.a.x,s.a.z],[s.b.x,s.b.z]]})),
- walkablePolygons:plazas.map(p=>({id:p.id,polygon:p.world})),blockedPolygons:solids.map(p=>({id:p.id,polygon:p.world})),
+ walkablePolygons:[...plazas,...floors].map(p=>({id:p.id,polygon:p.world})),blockedPolygons:solids.map(p=>({id:p.id,polygon:p.world})),
 });
 
 export function createWisdomTerrain({isRegionOpen=()=>true}={}){
- const open=id=>{try{return Boolean(isRegionOpen(id));}catch{return false;}};
+ const eligibilityOpen=id=>{try{return Boolean(isRegionOpen(id));}catch{return false;}};
+ const physicalPublicIds=new Set([...G.routes,...G.plazas].filter(r=>r.traversalOpen&&r.gateId).map(r=>r.gateId));
+ const open=id=>physicalPublicIds.has(id)||eligibilityOpen(id);
  const counters={samples:0,motions:0};
  function heightAt(x,z){if(!Number.isFinite(x)||!Number.isFinite(z)||!onPhysicalFloor(x,z))return null;return base.sample(x,z).height;}
  function normalAt(x,z){finite(x,'x');finite(z,'z');return base.sample(x,z).normal;}
@@ -60,8 +68,8 @@ export function createWisdomTerrain({isRegionOpen=()=>true}={}){
  }
  function sample(x,z,{radius=0,ignoreLocks=false}={}){
   finite(x,'x');finite(z,'z');finite(radius,'radius');if(radius<0)throw new RangeError('radius must be nonnegative');counters.samples++;
-  const q=base.sample(x,z,{radius}),path=pathAt(x,z),locked=ignoreLocks?null:lockedAt(x,z,radius),pixel=project({x,z,height:q.height}),solid=solids.find(p=>inside(x,z,p.world)),physical=onPhysicalFloor(x,z);
-  return {...q,x,z,y:q.height,height:q.height,walkable:q.walkable&&!locked,kind:path?.arch?'bridge':path?.gateId?'precinct':physical?'path':inside(pixel.x,pixel.y,G.lakePolygon)?'water':'edge',surfaceId:path?.id??q.surfaceId,pathId:path?.pathId??null,
+  const q=base.sample(x,z,{radius}),path=pathAt(x,z),locked=ignoreLocks?null:lockedAt(x,z,radius),pixel=project({x,z,height:q.height}),solid=solids.find(p=>inside(x,z,p.world)),physical=onPhysicalFloor(x,z),floorPatch=floors.find(p=>inside(x,z,p.world))||plazas.find(p=>inside(x,z,p.world));
+  return {...q,x,z,y:q.height,height:q.height,walkable:q.walkable&&!locked,kind:path?.arch?'bridge':path?.gateId?'precinct':physical?'path':inside(pixel.x,pixel.y,G.lakePolygon)?'water':'edge',surfaceId:path?.id??floorPatch?.id??q.surfaceId,pathId:path?.pathId??floorPatch?.pathId??null,
    blockedReason:locked?'locked-landmark':q.walkable?null:solid?'wall':physical?'shore-or-slope':inside(pixel.x,pixel.y,G.lakePolygon)?'water':'edge-or-wall',lockedLandmark:locked,gateId:locked,pixel:{x:pixel.x,y:pixel.y}};
  }
  function isWalkable(x,z,radius=G.footRadius,options={}){return Number.isFinite(x)&&Number.isFinite(z)&&Number.isFinite(radius)&&radius>=0&&sample(x,z,{...options,radius}).walkable;}
@@ -84,12 +92,12 @@ export function createWisdomTerrain({isRegionOpen=()=>true}={}){
   }
   return finish();
  }
- function landmarkAccess(id){const m=G.landmarks.find(m=>m.id===id);if(!m)return null;const exact=pixelAtHeight(m.pixel,m.height),interaction=nearestWalkable(exact,{ignoreLocks:true}),a=pixelAtHeight(m.approach,m.approach.height),approach=nearestWalkable(a,{ignoreLocks:false}),unlocked=open(id);
+ function landmarkAccess(id){const m=G.landmarks.find(m=>m.id===id);if(!m)return null;const exact=pixelAtHeight(m.pixel,m.height),interaction=nearestWalkable(exact,{ignoreLocks:true}),a=pixelAtHeight(m.approach,m.approach.height),approach=nearestWalkable(a,{ignoreLocks:false}),unlocked=eligibilityOpen(id);
   return {id,label:m.label,bookId:m.bookId,pathId:m.pathId,pixel:{...m.pixel},anchor:exact,interaction,approach:approach??a,unlocked,accessible:Boolean(unlocked&&interaction)};
  }
  const routes=pathRecords.map(route=>({...route,points:route.points.map(p=>({...p,y:base.sample(p.x,p.z).height,height:base.sample(p.x,p.z).height})),sourcePoints:route.sourcePoints.map(p=>p.slice())}));
  const entryPoint=pixelAtHeight(G.entryPixel,G.entryPixel.height),entry={x:entryPoint.x,z:entryPoint.z,y:base.sample(entryPoint.x,entryPoint.z).height};
- const gates=G.routes.filter(r=>r.gateId).map(r=>({id:r.gateId,pathId:r.id,pixelApproach:r.nodes[0],approach:pixelAtHeight(r.nodes[0],r.nodes[0].height),open:()=>open(r.gateId)}));
- function inspect(){return {version:G.version,projection:P,nativeSize:[G.width,G.height],footRadius:G.footRadius,speed:G.speed,routes:routes.length,loopPoints:routes[0].points.length,visibleArchedBridges:G.arches.length,publicLoopAlwaysOpen:true,precinctGates:gates.map(g=>({id:g.id,pathId:g.pathId,open:g.open()})),heightSampler:'shared continuous bilinear field with blended authored paths and true bridge arches',terrain:base.inspect(),counters:{...counters}};}
+ const gates=G.routes.filter(r=>r.gateId).map(r=>({id:r.gateId,pathId:r.id,pixelApproach:r.nodes[0],approach:pixelAtHeight(r.nodes[0],r.nodes[0].height),open:()=>open(r.gateId),readingUnlocked:()=>eligibilityOpen(r.gateId)}));
+ function inspect(){return {version:G.version,projection:P,nativeSize:[G.width,G.height],footRadius:G.footRadius,speed:G.speed,routes:routes.length,townFloorPolygons:floors.length,publicCourtTraversal:physicalPublicIds.has('dependent_origination_court'),loopPoints:routes[0].points.length,visibleArchedBridges:G.arches.length,publicLoopAlwaysOpen:true,precinctGates:gates.map(g=>({id:g.id,pathId:g.pathId,open:g.open(),readingUnlocked:g.readingUnlocked()})),heightSampler:'shared continuous bilinear field with blended authored paths and true bridge arches',terrain:base.inspect(),counters:{...counters}};}
  return {entry,paths:routes,routes,gates,sample,heightAt,normalAt,heightAtPixel,pixelToWorld,worldToPixel,project,unprojectGround:pixelToWorld,isWalkable,nearestWalkable,solveMotion,landmarkAccess,isGateOpen:open,inspect,geography:G};
 }

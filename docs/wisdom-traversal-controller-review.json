@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "review": "wisdom-traversal-controller-final",
+  "generatedAt": "2026-12-01T14:19:13.395618+00:00",
+  "baselineCommit": "4c3d437c94d464fadd7378ed0df72a1437b36b6a",
+  "passed": true,
+  "checksPassed": 35,
+  "sourceStable": true,
+  "sourceSha256": {
+    "game25D/wisdom/wisdom.js": "d00f2b481a329f624b35c4f6ed9ce44061d352d112acf4e82791060289145ac0",
+    "game25D/wisdom/navigation.js": "67ebbc04a697ab86775f22c99f43e18245ed94a0ef5cb0f7089de4b1531bb9bc",
+    "game25D/wisdom/routes.js": "e839b1f48f19bc3730d9eb87f2e5c395896303ac23307f948827e5222088ed4e",
+    "game25D/wisdom/geography.js": "841f7c3ded6cac1dd888838cfe50ca3f6aedaa833a9028eae28b076d63ca7a54",
+    "game25D/wisdom/terrain.js": "fead9030e1b563e674c1004787eb7ae8011110bfad7edeb34243815199f9af29"
+  },
+  "method": "CPU NodeVM executes the actual controller, original reading eligibility/story flow/journeyFor and actual regional terrain/navigation. DOM, image decode, actor rendering and browser navigation are substituted; no GPU or real storage writes.",
+  "suites": [
+    {
+      "name": "early-reading-progress",
+      "checksPassed": 14,
+      "checks": [
+        "four-exact-authored-labels",
+        "prefix-1-only-next-book-starts",
+        "prefix-2-only-next-book-starts",
+        "prefix-3-only-next-book-starts",
+        "prefix-4-only-next-book-starts",
+        "after-truths-next-is-aggregates-original-mainline-url",
+        "after-truths-senses_lake-nearby-does-not-unlock",
+        "after-truths-dependent_origination_court-nearby-does-not-unlock",
+        "after-truths-path_station-nearby-does-not-unlock",
+        "open-court-traversal-does-not-grant-fourth-book",
+        "future-bookmarks-do-not-unlock-six-or-twelve",
+        "unread-truths-outro-before-regional-walking",
+        "pending-reward-wins-even-at-qualified-next-reader",
+        "overview-and-label-selection-never-award-or-teleport"
+      ]
+    },
+    {
+      "name": "automatic-walking-events",
+      "checksPassed": 21,
+      "checks": [
+        "auto-click-actual-geometry-current-second-book-route",
+        "planning-cancel-button-again-cannot-resurrect",
+        "planning-cancel-keyboard-cannot-resurrect",
+        "planning-cancel-joystick-cannot-resurrect",
+        "planning-cancel-focus-other-control-cannot-resurrect",
+        "planning-cancel-overview-cannot-resurrect",
+        "planning-cancel-blur-cannot-resurrect",
+        "planning-cancel-visibility-cannot-resurrect",
+        "planning-cancel-resize-refresh-cannot-resurrect",
+        "focus-auto-button-retains-active-planning-stop-action",
+        "active-walk-cancel-button-again-stops-on-next-frame",
+        "active-walk-cancel-keyboard-stops-on-next-frame",
+        "active-walk-cancel-joystick-stops-on-next-frame",
+        "active-walk-cancel-focus-other-control-stops-on-next-frame",
+        "active-walk-cancel-overview-stops-on-next-frame",
+        "active-walk-cancel-blur-stops-on-next-frame",
+        "actual-route-follow-finishes-without-reading-or-progress",
+        "auto-start-pending-story-always-delegates-first",
+        "pending-appears-while-active-refresh-cancels-before-handoff",
+        "all-complete-auto-disabled-no-route-no-reading",
+        "middle-book-auto-only-hands-off-explicit-full-world"
+      ]
+    }
+  ],
+  "actualRoute": {
+    "target": "aggregates_lake",
+    "waypoints": 130,
+    "distance": 68.17429336129376,
+    "readerOpened": false,
+    "followResult": {
+      "frames": 265,
+      "arrived": true,
+      "readingButtonEnabled": true,
+      "readerOpened": false,
+      "current": "five-aggregates",
+      "writeKeys": [
+        "sutrazen.play.wisdom-position.v1"
+      ]
+    }
+  },
+  "policyResults": {
+    "afterFourTruthsNextBook": "five-aggregates",
+    "lockedUntilPriorBooksComplete": [
+      "six-senses",
+      "twelve-links"
+    ],
+    "courtPhysicalTraversalOpenWithoutFourthBookReading": true,
+    "requiredDialoguePrecedesNavigation": true,
+    "arrivalDoesNotOpenReaderOrAwardProgress": true,
+    "onlyLocalWalkingPositionWritten": "sutrazen.play.wisdom-position.v1",
+    "fourExactLabels": {
+      "aggregates_lake": "苦諦五陰湖",
+      "senses_lake": "苦諦六處瀑布",
+      "dependent_origination_court": "集諦十二因緣輪庭",
+      "path_station": "道諦八正道驛站"
+    },
+    "protectedOriginalTrackedChanges": [],
+    "protectedOriginalScopes": "2D/3D game, 14 readers, source dialogue/audio, eligibility/progression/stores and PWA inputs remain byte unchanged from the baseline; tracked modifications are restricted to game25D and task documentation."
+  },
+  "limits": [
+    "No physical Safari/PWA, visual rendering or device performance claim.",
+    "Cancellation cases replay a route from actual geometry; the end-to-end arrival case uses the actual navigation plan and per-frame terrain solver."
+  ]
+}

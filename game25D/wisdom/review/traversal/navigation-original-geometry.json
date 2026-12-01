@@ -1,0 +1,1263 @@
+{
+  "result": "pass",
+  "sourceSHA256": {
+    "game25D/wisdom/navigation.js": "67ebbc04a697ab86775f22c99f43e18245ed94a0ef5cb0f7089de4b1531bb9bc",
+    "game25D/wisdom/terrain.js": "63f36c56c702ca1b84580e7d43db74864e277c85018e3a5da9926bc23ea3be42",
+    "game25D/wisdom/geography.js": "7329e96e088dd7f73913a9cc6b2264c53946fbebd53724b0292e91db03b5a601"
+  },
+  "cases": [
+    {
+      "label": "landmarks:truth_wheel_ruin->truth_wheel_ruin",
+      "available": true,
+      "ms": 0.16259499999978289,
+      "distance": 0,
+      "waypoints": 0,
+      "steps": 0,
+      "walked": 0,
+      "checkedEdges": 0,
+      "method": "direct-physical-floor",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "landmarks:truth_wheel_ruin->aggregates_lake",
+      "available": true,
+      "ms": 444.8014199999998,
+      "distance": 70.95822718896102,
+      "waypoints": 135,
+      "steps": 401,
+      "walked": 70.73024699653621,
+      "checkedEdges": 64,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "landmarks:truth_wheel_ruin->senses_lake",
+      "available": true,
+      "ms": 484.5343419999999,
+      "distance": 77.23230052764727,
+      "waypoints": 148,
+      "steps": 438,
+      "walked": 77.12562297965151,
+      "checkedEdges": 88,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "landmarks:truth_wheel_ruin->dependent_origination_court",
+      "available": true,
+      "ms": 108.80252199999995,
+      "distance": 29.947294836522374,
+      "waypoints": 55,
+      "steps": 166,
+      "walked": 29.813422424292174,
+      "checkedEdges": 20,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "landmarks:truth_wheel_ruin->path_station",
+      "available": true,
+      "ms": 150.47495900000104,
+      "distance": 32.41639947206305,
+      "waypoints": 58,
+      "steps": 180,
+      "walked": 32.32122540252463,
+      "checkedEdges": 15,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "landmarks:truth_wheel_ruin->fruition_valley",
+      "available": true,
+      "ms": 472.6998220000005,
+      "distance": 71.43168726166851,
+      "waypoints": 138,
+      "steps": 406,
+      "walked": 71.28712646579808,
+      "checkedEdges": 67,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "landmarks:aggregates_lake->truth_wheel_ruin",
+      "available": true,
+      "ms": 450.0761309999998,
+      "distance": 70.958227188961,
+      "waypoints": 135,
+      "steps": 401,
+      "walked": 70.80789217314445,
+      "checkedEdges": 84,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "landmarks:aggregates_lake->aggregates_lake",
+      "available": true,
+      "ms": 0.12601899999935995,
+      "distance": 0,
+      "waypoints": 0,
+      "steps": 0,
+      "walked": 0,
+      "checkedEdges": 0,
+      "method": "direct-physical-floor",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "landmarks:aggregates_lake->senses_lake",
+      "available": true,
+      "ms": 207.43607200000042,
+      "distance": 22.99002873171315,
+      "waypoints": 44,
+      "steps": 134,
+      "walked": 22.98513218308323,
+      "checkedEdges": 28,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "landmarks:aggregates_lake->dependent_origination_court",
+      "available": true,
+      "ms": 306.00570100000004,
+      "distance": 40.88784121119532,
+      "waypoints": 79,
+      "steps": 232,
+      "walked": 40.7732974828212,
+      "checkedEdges": 44,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "landmarks:aggregates_lake->path_station",
+      "available": true,
+      "ms": 744.22768,
+      "distance": 96.4150844014943,
+      "waypoints": 184,
+      "steps": 548,
+      "walked": 96.2662409098712,
+      "checkedEdges": 112,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "landmarks:aggregates_lake->fruition_valley",
+      "available": true,
+      "ms": 287.677549,
+      "distance": 19.22080873948266,
+      "waypoints": 37,
+      "steps": 109,
+      "walked": 19.175896641515365,
+      "checkedEdges": 29,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "landmarks:senses_lake->truth_wheel_ruin",
+      "available": true,
+      "ms": 528.242513000001,
+      "distance": 77.23230052764738,
+      "waypoints": 148,
+      "steps": 438,
+      "walked": 77.060963144658,
+      "checkedEdges": 91,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "landmarks:senses_lake->aggregates_lake",
+      "available": true,
+      "ms": 150.60574700000143,
+      "distance": 22.990028731713135,
+      "waypoints": 44,
+      "steps": 134,
+      "walked": 22.985124718386864,
+      "checkedEdges": 29,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "landmarks:senses_lake->senses_lake",
+      "available": true,
+      "ms": 0.1295350000000326,
+      "distance": 0,
+      "waypoints": 0,
+      "steps": 0,
+      "walked": 0,
+      "checkedEdges": 0,
+      "method": "direct-physical-floor",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "landmarks:senses_lake->dependent_origination_court",
+      "available": true,
+      "ms": 344.0478750000002,
+      "distance": 58.92181304250868,
+      "waypoints": 113,
+      "steps": 336,
+      "walked": 58.80236530080837,
+      "checkedEdges": 59,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "landmarks:senses_lake->path_station",
+      "available": true,
+      "ms": 447.72806500000115,
+      "distance": 77.17505566978116,
+      "waypoints": 148,
+      "steps": 438,
+      "walked": 77.03110872678803,
+      "checkedEdges": 77,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "landmarks:senses_lake->fruition_valley",
+      "available": true,
+      "ms": 396.9080560000002,
+      "distance": 37.25478057079604,
+      "waypoints": 71,
+      "steps": 213,
+      "walked": 37.20496445950253,
+      "checkedEdges": 43,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "landmarks:dependent_origination_court->truth_wheel_ruin",
+      "available": true,
+      "ms": 123.2142070000009,
+      "distance": 29.9472948365224,
+      "waypoints": 55,
+      "steps": 166,
+      "walked": 29.88306156859563,
+      "checkedEdges": 20,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "landmarks:dependent_origination_court->aggregates_lake",
+      "available": true,
+      "ms": 282.0724020000016,
+      "distance": 40.887841211195294,
+      "waypoints": 79,
+      "steps": 232,
+      "walked": 40.71976516879854,
+      "checkedEdges": 46,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "landmarks:dependent_origination_court->senses_lake",
+      "available": true,
+      "ms": 358.21257700000206,
+      "distance": 58.92181304250868,
+      "waypoints": 113,
+      "steps": 336,
+      "walked": 58.84029284943249,
+      "checkedEdges": 66,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "landmarks:dependent_origination_court->dependent_origination_court",
+      "available": true,
+      "ms": 0.09803699999974924,
+      "distance": 0,
+      "waypoints": 0,
+      "steps": 0,
+      "walked": 0,
+      "checkedEdges": 0,
+      "method": "direct-physical-floor",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "landmarks:dependent_origination_court->path_station",
+      "available": true,
+      "ms": 225.17065999999977,
+      "distance": 56.71443860642576,
+      "waypoints": 103,
+      "steps": 316,
+      "walked": 56.67647138164632,
+      "checkedEdges": 25,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "landmarks:dependent_origination_court->fruition_valley",
+      "available": true,
+      "ms": 402.75317300000097,
+      "distance": 41.36130128390282,
+      "waypoints": 82,
+      "steps": 237,
+      "walked": 41.27664463806043,
+      "checkedEdges": 48,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "landmarks:path_station->truth_wheel_ruin",
+      "available": true,
+      "ms": 128.60048299999835,
+      "distance": 32.41639947206304,
+      "waypoints": 58,
+      "steps": 180,
+      "walked": 32.348285751825365,
+      "checkedEdges": 15,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "landmarks:path_station->aggregates_lake",
+      "available": true,
+      "ms": 688.4761079999989,
+      "distance": 96.41508440149424,
+      "waypoints": 184,
+      "steps": 548,
+      "walked": 96.3641251945729,
+      "checkedEdges": 108,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "landmarks:path_station->senses_lake",
+      "available": true,
+      "ms": 374.859246,
+      "distance": 77.17505566978107,
+      "waypoints": 148,
+      "steps": 438,
+      "walked": 77.12282891108252,
+      "checkedEdges": 64,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "landmarks:path_station->dependent_origination_court",
+      "available": true,
+      "ms": 233.21452800000043,
+      "distance": 56.71443860642586,
+      "waypoints": 103,
+      "steps": 316,
+      "walked": 56.63823978138539,
+      "checkedEdges": 26,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "landmarks:path_station->path_station",
+      "available": true,
+      "ms": 0.7829100000017206,
+      "distance": 0,
+      "waypoints": 0,
+      "steps": 0,
+      "walked": 0,
+      "checkedEdges": 0,
+      "method": "direct-physical-floor",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "landmarks:path_station->fruition_valley",
+      "available": true,
+      "ms": 626.5740699999988,
+      "distance": 98.19883103157204,
+      "waypoints": 186,
+      "steps": 556,
+      "walked": 98.11194382289138,
+      "checkedEdges": 94,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "landmarks:fruition_valley->truth_wheel_ruin",
+      "available": true,
+      "ms": 486.4312960000025,
+      "distance": 71.43168726166851,
+      "waypoints": 138,
+      "steps": 406,
+      "walked": 71.23621109312971,
+      "checkedEdges": 75,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "landmarks:fruition_valley->aggregates_lake",
+      "available": true,
+      "ms": 249.448722000001,
+      "distance": 19.220808739482663,
+      "waypoints": 37,
+      "steps": 109,
+      "walked": 19.0836557218338,
+      "checkedEdges": 28,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "landmarks:fruition_valley->senses_lake",
+      "available": true,
+      "ms": 270.25030499999775,
+      "distance": 37.254780570796036,
+      "waypoints": 71,
+      "steps": 213,
+      "walked": 37.20418340246772,
+      "checkedEdges": 41,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "landmarks:fruition_valley->dependent_origination_court",
+      "available": true,
+      "ms": 393.1672550000003,
+      "distance": 41.361301283902826,
+      "waypoints": 82,
+      "steps": 237,
+      "walked": 41.20161640280646,
+      "checkedEdges": 46,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "landmarks:fruition_valley->path_station",
+      "available": true,
+      "ms": 757.1412960000016,
+      "distance": 98.19883103157206,
+      "waypoints": 186,
+      "steps": 556,
+      "walked": 98.02962090618017,
+      "checkedEdges": 111,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "landmarks:fruition_valley->fruition_valley",
+      "available": true,
+      "ms": 1.052654999999504,
+      "distance": 0,
+      "waypoints": 0,
+      "steps": 0,
+      "walked": 0,
+      "checkedEdges": 0,
+      "method": "direct-physical-floor",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "route-end:lake-loop->truth_wheel_ruin",
+      "available": true,
+      "ms": 3.909648000000743,
+      "distance": 2.8653218744923636,
+      "waypoints": 5,
+      "steps": 15,
+      "walked": 2.7999999999998773,
+      "checkedEdges": 1,
+      "method": "direct-physical-floor",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "route-end:lake-loop->aggregates_lake",
+      "available": true,
+      "ms": 443.90782899999977,
+      "distance": 68.17429336129376,
+      "waypoints": 130,
+      "steps": 386,
+      "walked": 68.00677860180407,
+      "checkedEdges": 62,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "route-end:wheel-approach->truth_wheel_ruin",
+      "available": true,
+      "ms": 0.1489240000009886,
+      "distance": 0,
+      "waypoints": 0,
+      "steps": 0,
+      "walked": 0,
+      "checkedEdges": 0,
+      "method": "direct-physical-floor",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "route-end:wheel-approach->aggregates_lake",
+      "available": true,
+      "ms": 506.70670399999653,
+      "distance": 70.95822718896102,
+      "waypoints": 135,
+      "steps": 401,
+      "walked": 70.73024699653621,
+      "checkedEdges": 64,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "route-end:court-stairs->truth_wheel_ruin",
+      "available": true,
+      "ms": 133.75495800000135,
+      "distance": 29.9472948365224,
+      "waypoints": 55,
+      "steps": 166,
+      "walked": 29.88306156859563,
+      "checkedEdges": 20,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "route-end:court-stairs->aggregates_lake",
+      "available": true,
+      "ms": 234.90959099999964,
+      "distance": 40.887841211195294,
+      "waypoints": 79,
+      "steps": 232,
+      "walked": 40.71976516879854,
+      "checkedEdges": 46,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "route-end:lake-observation-bay->truth_wheel_ruin",
+      "available": true,
+      "ms": 492.82447799999863,
+      "distance": 70.958227188961,
+      "waypoints": 135,
+      "steps": 401,
+      "walked": 70.80789217314445,
+      "checkedEdges": 84,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "route-end:lake-observation-bay->aggregates_lake",
+      "available": true,
+      "ms": 0.10418699999718228,
+      "distance": 0,
+      "waypoints": 0,
+      "steps": 0,
+      "walked": 0,
+      "checkedEdges": 0,
+      "method": "direct-physical-floor",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "route-end:waterfall-observation-bay->truth_wheel_ruin",
+      "available": true,
+      "ms": 505.2143819999983,
+      "distance": 77.23230052764738,
+      "waypoints": 148,
+      "steps": 438,
+      "walked": 77.060963144658,
+      "checkedEdges": 91,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "route-end:waterfall-observation-bay->aggregates_lake",
+      "available": true,
+      "ms": 128.6119980000003,
+      "distance": 22.990028731713135,
+      "waypoints": 44,
+      "steps": 134,
+      "walked": 22.985124718386864,
+      "checkedEdges": 29,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "route-end:flower-climb->truth_wheel_ruin",
+      "available": true,
+      "ms": 477.3614269999998,
+      "distance": 71.43168726166851,
+      "waypoints": 138,
+      "steps": 406,
+      "walked": 71.23621109312971,
+      "checkedEdges": 75,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "route-end:flower-climb->aggregates_lake",
+      "available": true,
+      "ms": 182.72704499999963,
+      "distance": 19.220808739482663,
+      "waypoints": 37,
+      "steps": 109,
+      "walked": 19.0836557218338,
+      "checkedEdges": 28,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "route-end:station-veranda->truth_wheel_ruin",
+      "available": true,
+      "ms": 163.4948289999993,
+      "distance": 32.41639947206304,
+      "waypoints": 58,
+      "steps": 180,
+      "walked": 32.348285751825365,
+      "checkedEdges": 15,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "route-end:station-veranda->aggregates_lake",
+      "available": true,
+      "ms": 518.4533939999965,
+      "distance": 96.41508440149424,
+      "waypoints": 184,
+      "steps": 548,
+      "walked": 96.3641251945729,
+      "checkedEdges": 108,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "route-end:fountain-public-loop->truth_wheel_ruin",
+      "available": true,
+      "ms": 181.96583599999576,
+      "distance": 42.89820012615017,
+      "waypoints": 81,
+      "steps": 241,
+      "walked": 42.809908726625885,
+      "checkedEdges": 48,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "route-end:fountain-public-loop->aggregates_lake",
+      "available": true,
+      "ms": 270.37722100000246,
+      "distance": 52.22572572450492,
+      "waypoints": 100,
+      "steps": 297,
+      "walked": 52.18193792731805,
+      "checkedEdges": 59,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "route-end:palace-main-stairs->truth_wheel_ruin",
+      "available": true,
+      "ms": 262.84704000000056,
+      "distance": 57.68385164980421,
+      "waypoints": 108,
+      "steps": 325,
+      "walked": 57.55970800154006,
+      "checkedEdges": 57,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "route-end:palace-main-stairs->aggregates_lake",
+      "available": true,
+      "ms": 343.5366849999991,
+      "distance": 65.66299376125613,
+      "waypoints": 126,
+      "steps": 375,
+      "walked": 65.6171205991569,
+      "checkedEdges": 66,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "route-end:court-west-exit->truth_wheel_ruin",
+      "available": true,
+      "ms": 280.90444600000046,
+      "distance": 41.31735177171842,
+      "waypoints": 78,
+      "steps": 233,
+      "walked": 41.23748895519748,
+      "checkedEdges": 43,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "route-end:court-west-exit->aggregates_lake",
+      "available": true,
+      "ms": 351.7403950000007,
+      "distance": 29.507098614943782,
+      "waypoints": 56,
+      "steps": 168,
+      "walked": 29.36756592472192,
+      "checkedEdges": 42,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "route-end:east-coast-link->truth_wheel_ruin",
+      "available": true,
+      "ms": 901.4140499999994,
+      "distance": 68.50126342810886,
+      "waypoints": 127,
+      "steps": 385,
+      "walked": 68.36307795415614,
+      "checkedEdges": 80,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "route-end:east-coast-link->aggregates_lake",
+      "available": true,
+      "ms": 881.9485149999964,
+      "distance": 76.48040553956072,
+      "waypoints": 145,
+      "steps": 435,
+      "walked": 76.42049055177306,
+      "checkedEdges": 83,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "route-end:coastal-upper-promenade->truth_wheel_ruin",
+      "available": true,
+      "ms": 760.8637250000029,
+      "distance": 81.585517356228,
+      "waypoints": 152,
+      "steps": 460,
+      "walked": 81.43395790218327,
+      "checkedEdges": 80,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "route-end:coastal-upper-promenade->aggregates_lake",
+      "available": true,
+      "ms": 1060.6410830000023,
+      "distance": 89.5646594676798,
+      "waypoints": 170,
+      "steps": 510,
+      "walked": 89.49137049980021,
+      "checkedEdges": 82,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "route-end:coastal-lower-promenade->truth_wheel_ruin",
+      "available": true,
+      "ms": 611.9496880000006,
+      "distance": 84.500553178169,
+      "waypoints": 158,
+      "steps": 476,
+      "walked": 84.29835741425467,
+      "checkedEdges": 79,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "route-end:coastal-lower-promenade->aggregates_lake",
+      "available": true,
+      "ms": 635.4495160000006,
+      "distance": 92.4796952896208,
+      "waypoints": 176,
+      "steps": 526,
+      "walked": 92.35577001187167,
+      "checkedEdges": 87,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "route-end:coast-to-beach-stairs->truth_wheel_ruin",
+      "available": true,
+      "ms": 1186.3409170000014,
+      "distance": 102.17857708284045,
+      "waypoints": 193,
+      "steps": 580,
+      "walked": 101.98683826939877,
+      "checkedEdges": 80,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "route-end:coast-to-beach-stairs->aggregates_lake",
+      "available": true,
+      "ms": 1036.1848670000036,
+      "distance": 110.15771919429226,
+      "waypoints": 211,
+      "steps": 630,
+      "walked": 110.04425086701586,
+      "checkedEdges": 89,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "offcentre:lake-loop->five",
+      "available": true,
+      "ms": 328.9600219999993,
+      "distance": 68.51429336129377,
+      "waypoints": 131,
+      "steps": 388,
+      "walked": 68.34677860180406,
+      "checkedEdges": 67,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0.15376584308479538,
+        "target": 0
+      }
+    },
+    {
+      "label": "offcentre:wheel-approach->five",
+      "available": true,
+      "ms": 345.86504299999797,
+      "distance": 71.00519476858045,
+      "waypoints": 135,
+      "steps": 401,
+      "walked": 70.81042555457883,
+      "checkedEdges": 71,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0.3348088554637853,
+        "target": 0
+      }
+    },
+    {
+      "label": "offcentre:court-stairs->five",
+      "available": true,
+      "ms": 230.65582800000266,
+      "distance": 41.206710665164586,
+      "waypoints": 80,
+      "steps": 234,
+      "walked": 41.041405077848324,
+      "checkedEdges": 51,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0.2799219184863109,
+        "target": 0
+      }
+    },
+    {
+      "label": "offcentre:lake-observation-bay->five",
+      "available": true,
+      "ms": 0.6336850000006962,
+      "distance": 0.33999999999999986,
+      "waypoints": 1,
+      "steps": 2,
+      "walked": 0.3400000000000034,
+      "checkedEdges": 1,
+      "method": "direct-physical-floor",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "offcentre:waterfall-observation-bay->five",
+      "available": true,
+      "ms": 150.73825699999725,
+      "distance": 23.333820065706494,
+      "waypoints": 45,
+      "steps": 134,
+      "walked": 23.327240302767148,
+      "checkedEdges": 32,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0.3400000000000001,
+        "target": 0
+      }
+    },
+    {
+      "label": "offcentre:flower-climb->five",
+      "available": true,
+      "ms": 197.11150500000076,
+      "distance": 19.453261687425428,
+      "waypoints": 38,
+      "steps": 111,
+      "walked": 19.326885322013023,
+      "checkedEdges": 32,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0.32668171089405973,
+        "target": 0
+      }
+    },
+    {
+      "label": "offcentre:station-veranda->five",
+      "available": true,
+      "ms": 521.7707930000033,
+      "distance": 96.7506993043482,
+      "waypoints": 185,
+      "steps": 549,
+      "walked": 96.69978804543256,
+      "checkedEdges": 110,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0.33999999999999986,
+        "target": 0
+      }
+    },
+    {
+      "label": "offcentre:fountain-public-loop->five",
+      "available": true,
+      "ms": 283.90916900000593,
+      "distance": 52.53342471251989,
+      "waypoints": 101,
+      "steps": 299,
+      "walked": 52.49075436127261,
+      "checkedEdges": 68,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0.16671728051843096,
+        "target": 0
+      }
+    },
+    {
+      "label": "offcentre:palace-main-stairs->five",
+      "available": true,
+      "ms": 326.5360260000016,
+      "distance": 65.94003907680548,
+      "waypoints": 126,
+      "steps": 377,
+      "walked": 65.89011444221732,
+      "checkedEdges": 68,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0.33999999999999986,
+        "target": 0
+      }
+    },
+    {
+      "label": "offcentre:court-west-exit->five",
+      "available": true,
+      "ms": 280.9105920000002,
+      "distance": 29.628022647330024,
+      "waypoints": 56,
+      "steps": 168,
+      "walked": 29.488489957108165,
+      "checkedEdges": 51,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0.12732441745715392,
+        "target": 0
+      }
+    },
+    {
+      "label": "offcentre:east-coast-link->five",
+      "available": true,
+      "ms": 849.5200750000004,
+      "distance": 76.78533291498073,
+      "waypoints": 146,
+      "steps": 436,
+      "walked": 76.73033742323433,
+      "checkedEdges": 89,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0.1994324719985843,
+        "target": 0
+      }
+    },
+    {
+      "label": "offcentre:coastal-upper-promenade->five",
+      "available": true,
+      "ms": 1183.472615999999,
+      "distance": 89.41876038263588,
+      "waypoints": 170,
+      "steps": 508,
+      "walked": 89.33648717848764,
+      "checkedEdges": 85,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0.223155897093905,
+        "target": 0
+      }
+    },
+    {
+      "label": "offcentre:coastal-lower-promenade->five",
+      "available": true,
+      "ms": 710.0890940000027,
+      "distance": 92.81963316313389,
+      "waypoints": 177,
+      "steps": 528,
+      "walked": 92.70323084733124,
+      "checkedEdges": 89,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0.3400000000000034,
+        "target": 0
+      }
+    },
+    {
+      "label": "offcentre:coast-to-beach-stairs->five",
+      "available": true,
+      "ms": 1071.4091829999961,
+      "distance": 110.35987081481663,
+      "waypoints": 211,
+      "steps": 632,
+      "walked": 110.24650395760789,
+      "checkedEdges": 91,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0.3400000000000034,
+        "target": 0
+      }
+    },
+    {
+      "label": "early-prefix1:five->truth_wheel_ruin",
+      "available": true,
+      "ms": 430.7815629999968,
+      "distance": 70.958227188961,
+      "waypoints": 135,
+      "steps": 401,
+      "walked": 70.80789217314445,
+      "checkedEdges": 76,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "early-prefix1:five->aggregates_lake",
+      "available": true,
+      "ms": 0.14315600000554696,
+      "distance": 0,
+      "waypoints": 0,
+      "steps": 0,
+      "walked": 0,
+      "checkedEdges": 0,
+      "method": "direct-physical-floor",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "early-prefix1:five->senses_lake",
+      "available": false,
+      "ms": 0.07784700000047451
+    },
+    {
+      "label": "early-prefix1:five->dependent_origination_court",
+      "available": true,
+      "ms": 205.60928499999864,
+      "distance": 40.88784121119532,
+      "waypoints": 79,
+      "steps": 232,
+      "walked": 40.7732974828212,
+      "checkedEdges": 40,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "early-prefix1:five->path_station",
+      "available": false,
+      "ms": 0.1972470000036992
+    },
+    {
+      "label": "early-prefix1:five->fruition_valley",
+      "available": false,
+      "ms": 0.1891749999995227
+    }
+  ],
+  "timings": [
+    {
+      "label": "entry-to-five",
+      "milliseconds": 568.5543660000003,
+      "n": 1,
+      "note": "Node CPU planning observation; not physical-device FPS or guaranteed latency."
+    },
+    {
+      "label": "coast-offcentre-to-five",
+      "milliseconds": 1127.4424470000004,
+      "n": 1,
+      "note": "Node CPU planning observation; not physical-device FPS or guaranteed latency."
+    }
+  ],
+  "browserRun": false,
+  "progressOrStoryWrites": false,
+  "publicCourtReadLockedButPhysicallyOpen": true,
+  "gateRefreshWithinSameHelper": true,
+  "finiteAndUnwalkableGuards": true,
+  "stepIsStatelessAndPauseDoesNotMove": true,
+  "sourceStable": true,
+  "coverageNotice": "84-case full helper suite ran before the final palace-grade correction; final geometry is separately covered in navigation-final.json. No claim that the 84 cases were all rerun on final geometry.",
+  "evidenceCopy": "Captured task evidence; native screenshots are separate JPEGs. This file does not unlock or write player progress."
+}

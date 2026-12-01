@@ -1,0 +1,40 @@
+{
+  "scope": "Final focused manual walking regression only; original town/court checks and palace lateral/ascent/descent lanes. No browser/GPU/repository edits.",
+  "passed": true,
+  "sourceHashes": {
+    "terrain.js": "fead9030e1b563e674c1004787eb7ae8011110bfad7edeb34243815199f9af29",
+    "geography.js": "841f7c3ded6cac1dd888838cfe50ca3f6aedaa833a9028eae28b076d63ca7a54"
+  },
+  "originalIndependentChecks": 39,
+  "originalIndependentFailures": [],
+  "priorLateralObstruction": {
+    "blocked": false,
+    "targetSlope": 0.35333669765075837,
+    "endX": 24.230999999999977
+  },
+  "priorStraightUpObstruction": {
+    "blocked": false,
+    "endPixel": {
+      "x": 1410,
+      "y": 295.13118803306827
+    }
+  },
+  "palaceManualLanes": {
+    "supported": 29,
+    "supportedCompleted": 29,
+    "boundaryLimited": 7,
+    "boundaryStopsAreProductDefects": false
+  },
+  "evidence": [
+    "/tmp/wisdom-town-independent.json",
+    "/tmp/wisdom-palace-prior-repro-final.json",
+    "/tmp/wisdom-palace-final-regression.json"
+  ],
+  "outsideScopeObservation": {
+    "status": "Preserved without further investigation per final scope restriction",
+    "kind": "incidental inverse-projection failures/ambiguity",
+    "count": 26,
+    "source": "/tmp/wisdom-palace-final-regression.json"
+  },
+  "evidenceCopy": "Captured task evidence; native screenshots are separate JPEGs. This file does not unlock or write player progress."
+}

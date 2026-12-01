@@ -1,0 +1,126 @@
+{
+  "result": "pass",
+  "engine": "Actual Linux WebKitGTK; native trusted WebDriver pointer/key input. Not physical iPad/iPhone Safari or installed PWA.",
+  "transport": "Local HTTP 3041; no public HTTPS claim",
+  "acceptInsecureCerts": false,
+  "physicalSafari": false,
+  "installedPWA": false,
+  "fixtureNotice": "Isolated QA profile only. Initial bookmark0 has first-book entry and authored train events seen. Full14 and prefix geometry/return fixtures use all dialogue IDs seen; not a claim of normal narrative completion.",
+  "sourceSHA256": {
+    "game25D/wisdom/terrain.js": "fead9030e1b563e674c1004787eb7ae8011110bfad7edeb34243815199f9af29",
+    "game25D/wisdom/routes.js": "e839b1f48f19bc3730d9eb87f2e5c395896303ac23307f948827e5222088ed4e",
+    "game25D/wisdom/occlusion.js": "ed58f78b55b4c049ef9b41225f9a24dd914b181b1abc305eefb2c9f91480efae",
+    "game25D/wisdom/wisdom.js": "d00f2b481a329f624b35c4f6ed9ce44061d352d112acf4e82791060289145ac0",
+    "game25D/wisdom/navigation.js": "67ebbc04a697ab86775f22c99f43e18245ed94a0ef5cb0f7089de4b1531bb9bc",
+    "game25D/wisdom/index.html": "e51a53f39e2b683abb046f2e95c7cc2a4d31e0dabc4061831419dd238caaa0c8",
+    "game25D/wisdom/geography.js": "841f7c3ded6cac1dd888838cfe50ca3f6aedaa833a9028eae28b076d63ca7a54",
+    "game25D/wisdom/wisdom.css": "cc682d278a2920feb61ec7c489a9e940f451210ba66d5d51787a88708087fad1",
+    "game25D/wisdom/assets/wisdom-capital-coast.png": "eb9448d673921ca7c7ffc64320560997825e20ed16bb0e7030445dedc5e67571",
+    "game25D/wisdom/assets/wisdom-capital.png": "c27caea19cf47aca64f6297b83d6fb7c900825e05fb9dc3dc79ed971649b1ade"
+  },
+  "cases": [
+    {
+      "kind": "ready-wall-seconds",
+      "seconds": 1.972,
+      "note": "Desktop startup observation, not device FPS."
+    },
+    {
+      "kind": "native-auto-first-station-original-entry-continue-and-reload",
+      "first": {
+        "completed": [],
+        "text": "咦？我剛才明明還在電車上滑手機……怎麼一抬頭，就到了法輪遺跡？進去看看！",
+        "button": "繼續",
+        "scene": "four-truths.enter.01",
+        "pending": {
+          "version": 2,
+          "context": "chapter-entry",
+          "sceneId": "four-truths.enter.01",
+          "paragraphIndex": 0
+        }
+      },
+      "afterNativeStep": {
+        "seen": [
+          "prologue.crawl.04",
+          "prologue.crawl.05",
+          "four-truths.enter.01"
+        ],
+        "button": "繼續",
+        "scene": "four-truths.doubt-at-gate.01",
+        "pending": {
+          "version": 2,
+          "context": "chapter-entry",
+          "sceneId": "four-truths.doubt-at-gate.01",
+          "paragraphIndex": 0
+        }
+      },
+      "afterReload": {
+        "collection": "{\"version\":1,\"positionsRevision\":2,\"positions\":{\"four-truths\":0},\"completed\":[],\"activeBook\":\"four-truths\"}",
+        "scene": "four-truths.doubt-at-gate.01",
+        "pending": {
+          "version": 2,
+          "context": "chapter-entry",
+          "sceneId": "four-truths.doubt-at-gate.01",
+          "paragraphIndex": 0
+        }
+      },
+      "movementSamples": [
+        {
+          "x": -1.375,
+          "y": 0,
+          "z": 20.77126169735483
+        },
+        {
+          "x": -1.8228845273048595,
+          "y": 0,
+          "z": 18.0073153429188
+        }
+      ],
+      "nativeEvents": [
+        {
+          "type": "click",
+          "trusted": true
+        }
+      ],
+      "bookCompleted": false,
+      "collectionRawUnchanged": true
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "/tmp/wisdom-traversal-story/auto-first-station-original-cta.png",
+      "jpeg": "/tmp/wisdom-traversal-story/auto-first-station-original-cta.jpg",
+      "viewport": [
+        1180,
+        820
+      ]
+    },
+    {
+      "file": "/tmp/wisdom-traversal-story/story-original-four-truths-enter-01.png",
+      "jpeg": "/tmp/wisdom-traversal-story/story-original-four-truths-enter-01.jpg",
+      "viewport": [
+        1180,
+        820
+      ]
+    },
+    {
+      "file": "/tmp/wisdom-traversal-story/story-one-native-continue-step.png",
+      "jpeg": "/tmp/wisdom-traversal-story/story-one-native-continue-step.jpg",
+      "viewport": [
+        1180,
+        820
+      ]
+    },
+    {
+      "file": "/tmp/wisdom-traversal-story/story-reload-restores-checkpoint.png",
+      "jpeg": "/tmp/wisdom-traversal-story/story-reload-restores-checkpoint.jpg",
+      "viewport": [
+        1180,
+        820
+      ]
+    }
+  ],
+  "storyFixtureNotice": "Book four-truths bookmark0; authored train seen; first chapter entry intentionally UNSEEN. No completion writes or product APIs used to advance progress.",
+  "sourceStable": true,
+  "browserClosed": true,
+  "evidenceCopy": "Captured task evidence; native screenshots are separate JPEGs. This file does not unlock or write player progress."
+}

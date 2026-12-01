@@ -1,0 +1,156 @@
+{
+  "result": "pass",
+  "sourceSHA256": {
+    "game25D/wisdom/navigation.js": "67ebbc04a697ab86775f22c99f43e18245ed94a0ef5cb0f7089de4b1531bb9bc",
+    "game25D/wisdom/terrain.js": "fead9030e1b563e674c1004787eb7ae8011110bfad7edeb34243815199f9af29",
+    "game25D/wisdom/geography.js": "841f7c3ded6cac1dd888838cfe50ca3f6aedaa833a9028eae28b076d63ca7a54"
+  },
+  "cases": [
+    {
+      "label": "final-early-prefix1:entry->Five",
+      "available": true,
+      "ms": 383.421969,
+      "distance": 68.17429336129376,
+      "waypoints": 130,
+      "steps": 386,
+      "walked": 68.00677860180407,
+      "checkedEdges": 60,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "final-early-prefix1:palace-top->Five",
+      "available": true,
+      "ms": 406.24031399999967,
+      "distance": 65.67369431744612,
+      "waypoints": 125,
+      "steps": 375,
+      "walked": 65.6196580335809,
+      "checkedEdges": 64,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0,
+        "target": 0
+      }
+    },
+    {
+      "label": "final-early-prefix1:palace-offcentre->Five",
+      "available": true,
+      "ms": 505.30374500000016,
+      "distance": 66.02599973722705,
+      "waypoints": 127,
+      "steps": 377,
+      "walked": 65.96289966611424,
+      "checkedEdges": 67,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0.33999999999999986,
+        "target": 0
+      }
+    },
+    {
+      "label": "final-early-prefix1:original-1410-340-stair-position->Five",
+      "available": true,
+      "ms": 404.2379639999999,
+      "distance": 60.541204160272976,
+      "waypoints": 117,
+      "steps": 347,
+      "walked": 60.4985338090257,
+      "checkedEdges": 77,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0.17747236525961838,
+        "target": 0
+      }
+    },
+    {
+      "label": "final-early-prefix1:prior-palace-offcentre-stuck-position->Five",
+      "available": true,
+      "ms": 381.12589599999956,
+      "distance": 60.694343156869394,
+      "waypoints": 117,
+      "steps": 347,
+      "walked": 60.65167280562211,
+      "checkedEdges": 74,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0.3811457082308899,
+        "target": 0
+      }
+    },
+    {
+      "label": "final-early-prefix1:coast-offcentre->Five",
+      "available": true,
+      "ms": 904.4850739999993,
+      "distance": 110.36656777062444,
+      "waypoints": 211,
+      "steps": 632,
+      "walked": 110.2532009134157,
+      "checkedEdges": 90,
+      "method": "authored-route-graph",
+      "joins": {
+        "start": 0.285259438584839,
+        "target": 0
+      }
+    },
+    {
+      "label": "final-closed:senses_lake",
+      "available": false,
+      "ms": 0.11181899999974121
+    },
+    {
+      "label": "final-closed:path_station",
+      "available": false,
+      "ms": 0.2209130000010191
+    },
+    {
+      "label": "final-closed:fruition_valley",
+      "available": false,
+      "ms": 0.17876999999862164
+    }
+  ],
+  "timings": [
+    {
+      "label": "final-early-prefix1:entry->Five",
+      "milliseconds": 383.421969,
+      "n": 1,
+      "note": "Node CPU plan only, excluding terrain construction and frame follow; not device FPS."
+    },
+    {
+      "label": "final-early-prefix1:coast-offcentre->Five",
+      "milliseconds": 904.4850739999993,
+      "n": 1,
+      "note": "Node CPU plan only, excluding terrain construction and frame follow; not device FPS."
+    }
+  ],
+  "browserRun": false,
+  "progressOrStoryWrites": false,
+  "baselineReference": {
+    "file": "/tmp/wisdom-navigation-validation.json",
+    "sourceSHA256": {
+      "game25D/wisdom/navigation.js": "67ebbc04a697ab86775f22c99f43e18245ed94a0ef5cb0f7089de4b1531bb9bc",
+      "game25D/wisdom/terrain.js": "63f36c56c702ca1b84580e7d43db74864e277c85018e3a5da9926bc23ea3be42",
+      "game25D/wisdom/geography.js": "7329e96e088dd7f73913a9cc6b2264c53946fbebd53724b0292e91db03b5a601"
+    },
+    "cases": 84,
+    "note": "Prior 84-case suite is retained at its own geometry hashes; only the necessary revised-floor subset is executed below."
+  },
+  "palaceOffcentreStart": {
+    "x": 27.715,
+    "z": -10.246640494896083,
+    "y": 3.0920668834541214
+  },
+  "originalStairIssuePoint": {
+    "x": 23.916666666666664,
+    "z": -6.08957077714846,
+    "y": 1.6002154682552463,
+    "height": 1.6002154682552463,
+    "converged": true
+  },
+  "publicCourtReadLockedButPhysicallyOpen": true,
+  "sourceStable": true,
+  "evidenceCopy": "Captured task evidence; native screenshots are separate JPEGs. This file does not unlock or write player progress."
+}
