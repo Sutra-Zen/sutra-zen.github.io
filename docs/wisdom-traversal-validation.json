@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "baselineCommit": "4c3d437c94d464fadd7378ed0df72a1437b36b6a",
+  "scope": "Wisdom Capital 2.5D manual traversal and optional automatic next-book walking; 2.5D fog removal. Original 2D/3D, readers, story, audio, PWA and original save schemas untouched.",
+  "result": "pass",
+  "versions": {
+    "region": "wisdom-traversal-2",
+    "geography": "wisdom-city-2"
+  },
+  "sourceSHA256": {
+    "game25D/wisdom/terrain.js": "fead9030e1b563e674c1004787eb7ae8011110bfad7edeb34243815199f9af29",
+    "game25D/wisdom/routes.js": "e839b1f48f19bc3730d9eb87f2e5c395896303ac23307f948827e5222088ed4e",
+    "game25D/wisdom/occlusion.js": "ed58f78b55b4c049ef9b41225f9a24dd914b181b1abc305eefb2c9f91480efae",
+    "game25D/wisdom/wisdom.js": "d00f2b481a329f624b35c4f6ed9ce44061d352d112acf4e82791060289145ac0",
+    "game25D/wisdom/navigation.js": "67ebbc04a697ab86775f22c99f43e18245ed94a0ef5cb0f7089de4b1531bb9bc",
+    "game25D/wisdom/index.html": "e51a53f39e2b683abb046f2e95c7cc2a4d31e0dabc4061831419dd238caaa0c8",
+    "game25D/wisdom/geography.js": "841f7c3ded6cac1dd888838cfe50ca3f6aedaa833a9028eae28b076d63ca7a54",
+    "game25D/wisdom/wisdom.css": "cc682d278a2920feb61ec7c489a9e940f451210ba66d5d51787a88708087fad1",
+    "game25D/world/index.html": "9a968a92f58c779ceef313b3fb64f7f5c6fc6a954404b58350a7e8a8fe1f21df",
+    "game25D/world/world.js": "59a6804477b08ccfa13327a6043b890852d94d8b8744d1417a8b7a11738ea898",
+    "game25D/world/world.css": "c203f2826d2707cccd706bf920c1030bd1a6698461a0024c3fe1bb76ea37182c",
+    "game25D/world/painter.js": "10e57934c855ae33703f1b99e2249441d3b450a5c84cd859f4cb13f70b36fc92"
+  },
+  "changes": {
+    "names": [
+      "苦諦五陰湖",
+      "苦諦六處瀑布",
+      "集諦十二因緣輪庭",
+      "道諦八正道驛站"
+    ],
+    "speed": {
+      "before": 4,
+      "after": 5.6,
+      "increasePercent": 40
+    },
+    "court": "Public physical crossing through front stairs and northwest arch exit; original fourth-book reading qualification retained.",
+    "auto": "Actual walk to original current eligible local landmark, stop at destination, explicit original reading button required. Manual input, stop button, modal, focus/visibility/resize or required-event handoff cancels; no progress award or teleport.",
+    "otherRegion": "Explicit full-world handoff only; no new cross-region automatic sailing.",
+    "fog": "Removed from wisdom scene, wisdom overview, full 2.5D painter and overview; original 2D/3D unchanged."
+  },
+  "verification": [
+    {
+      "kind": "CPU terrain",
+      "result": "pass",
+      "checks": 79,
+      "manualStairFans": 54,
+      "independentExistingChecks": 39,
+      "finalSupportedPalaceManualLanes": 29,
+      "evidence": "../game25D/wisdom/review/traversal/terrain-regression.json",
+      "focused": "../game25D/wisdom/review/traversal/terrain-focused.json"
+    },
+    {
+      "kind": "CPU path planning and per-frame walking",
+      "result": "pass",
+      "originalGeometryCases": 84,
+      "finalGeometrySupplementCases": 9,
+      "evidence": "../game25D/wisdom/review/traversal/navigation-final.json"
+    },
+    {
+      "kind": "CPU actual controller, original eligibility and story",
+      "result": "pass",
+      "checks": 35,
+      "evidence": "wisdom-traversal-controller-review.json"
+    },
+    {
+      "kind": "Native desktop WebKitGTK",
+      "result": "pass",
+      "reportCases": 23,
+      "steps": [
+        "Four screenshot stair starting points, held straight-up/diagonal trusted keys",
+        "Palace main stairs held straight-up",
+        "Auto walking to Five Aggregates through public read-locked courtyard",
+        "Stop, keyboard, joystick and overview cancellation",
+        "Arrival enables original CTA without opening book or changing collection/story",
+        "No fog, original whole-world entry",
+        "447×724,844×390,1180×820 hit targets"
+      ],
+      "evidence": "../game25D/wisdom/review/traversal/native-webkit.json"
+    },
+    {
+      "kind": "Native desktop original mainline story",
+      "result": "pass",
+      "steps": [
+        "Automatic walk to first station, explicit original CTA",
+        "Original four-truths.enter.01, one native continue",
+        "Original four-truths.doubt-at-gate.01 survives refresh, no collection progress writes"
+      ],
+      "evidence": "../game25D/wisdom/review/traversal/native-story.json"
+    },
+    {
+      "kind": "Chromium viewport and touch emulation",
+      "result": "pass",
+      "viewports": [
+        [
+          390,
+          724
+        ],
+        [
+          844,
+          390
+        ],
+        [
+          1180,
+          820
+        ]
+      ],
+      "consoleErrors": 0,
+      "httpErrors": 0,
+      "controlsOccluded": 0,
+      "evidence": "../game25D/wisdom/review/traversal/chromium-layout.json"
+    }
+  ],
+  "limits": [
+    "Desktop WebKitGTK and Chromium emulation are not physical iPad/iPhone Safari or installed-PWA tests.",
+    "CPU timings and software-GPU observations are not device performance guarantees.",
+    "The isolated geometry fixtures use a one-book completed prefix with authored scenes marked seen; the separate original-entry story test leaves chapter entry unseen. No test rewrites real player saves.",
+    "Focused terrain review preserves incidental inverse-projection diagnostic observations outside this manual-walking correction; no claim of a complete inverse-projection audit."
+  ],
+  "release": "Publication and normal-TLS live checks are recorded against the exact main merge SHA in the release PR."
+}

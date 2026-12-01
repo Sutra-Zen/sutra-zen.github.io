@@ -1,6 +1,6 @@
 # 智慧王都可行走區域
 
-右側智慧王都是連續手繪的2.5D區域，沿用原禪袍墨點眼小貓、圓盤／方向鍵、原書籍資格與存檔。入口 `/game25D/wisdom/?v=wisdom-region-1`；完整世界仍在 `/game25D/world/?v=wisdom-region-1&view=world`。
+右側智慧王都是連續手繪的2.5D區域，沿用原禪袍墨點眼小貓、圓盤／方向鍵、原書籍資格與存檔。入口 `/game25D/wisdom/?v=wisdom-traversal-2`；完整世界仍在 `/game25D/world/?v=wisdom-traversal-2&view=world`。
 
 區域母圖串起五陰湖、六處瀑布、十二因緣輪庭、法輪遺跡、花丘與八正道驛站。左右湖岸在北岸小橋相接；花丘登山路為獨立分支。城鎮主階、噴泉廣場、東側海岸觀景台與乾沙灘有自己的地面，湖水、外海、牆與底座不可穿越。畫中北面由山脊遮住，不畫北岸；南方半島與西側禪定區未加入。
 
@@ -10,6 +10,7 @@
 - `geography.js`：具名道路節點、橋拱、廣場、不可穿越物、地標腳點／區域入口。單一支線或地標可分別修改。
 - `terrain.js`：把畫中腳點和指定高度逆投影到世界，共用連續高度場供碰撞、腳掌與陰影；不把圖上階梯再次抬升。畫布中的路徑已包含視覺高度，重新投影需回到原腳點。
 - `occlusion.js`：沿實際石輪、鏤空孔、石柱和前景輪廓描出的遮擋。以角色與物件腳點／樓層深度決定前後，沒有整塊廣場遮罩。
+- `navigation.js`：沿具名道路找路，使用與手動行走相同的地面／碰撞檢查；沒有瞬移、閱讀或完成權限。
 - `routes.js`：六個原地標／book關係與白名單分流；沒有新的完成或解鎖邏輯。
 - `wisdom.js`／`wisdom.css`：鏡頭跟隨、圓盤、區域地圖、原繪本入口、UI與可見標籤。
 
@@ -19,10 +20,16 @@
 
 維持 `mode=25d`。`/world/`先讓原歷史／電車／必要對話／獎勵／結局流程完成，再依原目前關卡進智慧區：前五關與末關在本區，第6–13關仍用完整世界；結局已看完時預設回本區。完整世界的「智慧王都」按鍵可明確進區，`view=world`防止自動跳回。
 
-區內六地標沿原ID：`truth_wheel_ruin`、`aggregates_lake`、`senses_lake`、`dependent_origination_court`、`path_station`、`fruition_valley`。選取或行走不授予已讀；必須走近已開放的互動點並按原入口。公共道路保持連通，尚未開放的觀察台／輪庭／驛站內區與花丘分支有實體阻擋。花丘仍依最後一本資格開放。
+區內六地標沿原ID：`truth_wheel_ruin`、`aggregates_lake`、`senses_lake`、`dependent_origination_court`、`path_station`、`fruition_valley`。選取或行走不授予已讀；必須走近已開放的互動點並按原入口。公共道路保持連通，十二因緣輪庭是可通行的公共路段，尚未到閱讀順序時仍不可閱讀；其他尚未開放的地標內區與花丘分支維持實體資格。花丘仍依最後一本資格開放。
 
 唯一新增的耐久狀態是 `sutrazen.play.wisdom-position.v1` 步行位置；原collection/story/pending、備份和模式schema不變。城池／書架及讀本返回沿原模式入口，再由區域router接續。地圖模態框關閉保持小貓原位置，不做隱式傳送。
 
+## 自動前往與通行修正
+
+區內新增「自動前往下一關」，目標是原存檔中的下一個可閱讀地點。小貓沿步道行走、抵達後停下，須再按原入口閱讀／對話；按停止、方向鍵、圓盤、總覽或切換頁面可中斷。下一關在其他區時，按鍵改為「下一關在大地圖」明確返回完整世界。沒有儲存自動行走狀態，重載後停在原步行位置。
+
+本區四個地名採作者指定的「苦諦五陰湖／苦諦六處瀑布／集諦十二因緣輪庭／道諦八正道驛站」，完整2.5D世界同步顯示。2.5D場景及總覽取消白霧，閱讀順序仍沿原資格。步行速度為5.6（原4），噴泉下方的轉彎平台與城鎮階梯改以對齊畫面寬度的實體地面支承，不能只沿窄中線通行。
+
 ## 檢查
 
-實際完成的CPU、Chromium、WebKitGTK、正常TLS與發布證據以 `docs/wisdom-region-validation.json` 及本輪PR為準。桌面尺寸模擬／WebKitGTK不是實體iPad Safari／PWA或裝置FPS。共享角色與其素材沒有改寫。
+實際完成的CPU、Chromium、WebKitGTK、正常TLS與發布證據以 `docs/wisdom-traversal-validation.json`（本輪）與 `docs/wisdom-region-validation.json`（前輪） 及本輪PR為準。桌面尺寸模擬／WebKitGTK不是實體iPad Safari／PWA或裝置FPS。共享角色與其素材沒有改寫。

@@ -1,0 +1,1434 @@
+{
+  "passed": true,
+  "sourceHashes": {
+    "terrain.js": "fead9030e1b563e674c1004787eb7ae8011110bfad7edeb34243815199f9af29",
+    "geography.js": "841f7c3ded6cac1dd888838cfe50ca3f6aedaa833a9028eae28b076d63ca7a54"
+  },
+  "progress": {
+    "completed": [
+      "four-truths"
+    ],
+    "current": "five-aggregates",
+    "seenAuthoredEvents": 9,
+    "requiredEvent": null
+  },
+  "checks": [
+    {
+      "name": "real-post-fourtruths-progress",
+      "pass": true,
+      "detail": {
+        "completed": [
+          "four-truths"
+        ],
+        "current": "five-aggregates",
+        "requiredEvent": null
+      }
+    },
+    {
+      "name": "manual-UP-and-fan-from-landing-six-by-three-by-three",
+      "pass": true,
+      "detail": {
+        "cases": 54,
+        "failed": []
+      }
+    },
+    {
+      "name": "early-route-lake-loop-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "early-route-lake-loop-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "early-route-wheel-approach-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "early-route-wheel-approach-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "early-route-court-stairs-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "early-route-court-stairs-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "early-route-lake-observation-bay-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "early-route-lake-observation-bay-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "early-route-fountain-public-loop-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "early-route-fountain-public-loop-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "early-route-palace-main-stairs-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "early-route-palace-main-stairs-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "early-route-court-west-exit-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "early-route-court-west-exit-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "early-route-east-coast-link-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "early-route-east-coast-link-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "early-route-coastal-upper-promenade-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "early-route-coastal-upper-promenade-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "early-route-coastal-lower-promenade-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "early-route-coastal-lower-promenade-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "early-route-coast-to-beach-stairs-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "early-route-coast-to-beach-stairs-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "full-route-lake-loop-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "full-route-lake-loop-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "full-route-wheel-approach-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "full-route-wheel-approach-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "full-route-court-stairs-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "full-route-court-stairs-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "full-route-lake-observation-bay-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "full-route-lake-observation-bay-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "full-route-waterfall-observation-bay-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "full-route-waterfall-observation-bay-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "full-route-flower-climb-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "full-route-flower-climb-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "full-route-station-veranda-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "full-route-station-veranda-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "full-route-fountain-public-loop-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "full-route-fountain-public-loop-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "full-route-palace-main-stairs-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "full-route-palace-main-stairs-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "full-route-court-west-exit-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "full-route-court-west-exit-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "full-route-east-coast-link-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "full-route-east-coast-link-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "full-route-coastal-upper-promenade-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "full-route-coastal-upper-promenade-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "full-route-coastal-lower-promenade-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "full-route-coastal-lower-promenade-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "full-route-coast-to-beach-stairs-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "full-route-coast-to-beach-stairs-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "early-court-through-route-court-stairs",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "early-court-through-route-court-west-exit",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "court-walk-open-reading-locked",
+      "pass": true,
+      "detail": {
+        "unlocked": false,
+        "physicalGate": true,
+        "surface": {
+          "x": -23.75,
+          "z": 11.123585544655498,
+          "height": 0.9000000000000001,
+          "gradient": {
+            "x": 0,
+            "z": 0
+          },
+          "normal": {
+            "x": 0,
+            "y": 1,
+            "z": 0
+          },
+          "slope": 0,
+          "walkable": true,
+          "surfaceId": "court-stairs-4",
+          "y": 0.9000000000000001,
+          "kind": "precinct",
+          "pathId": "court-stairs",
+          "blockedReason": null,
+          "lockedLandmark": null,
+          "gateId": null,
+          "pixel": {
+            "x": 266,
+            "y": 644
+          }
+        }
+      }
+    },
+    {
+      "name": "other-gate-stays-locked-senses_lake",
+      "pass": true,
+      "detail": {
+        "x": 0.375,
+        "z": -9.573585544655497,
+        "height": 0.65,
+        "gradient": {
+          "x": 0,
+          "z": 0
+        },
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "slope": 0,
+        "walkable": false,
+        "surfaceId": "waterfall-observation-bay-1",
+        "y": 0.65,
+        "kind": "precinct",
+        "pathId": "waterfall-observation-bay",
+        "blockedReason": "locked-landmark",
+        "lockedLandmark": "senses_lake",
+        "gateId": "senses_lake",
+        "pixel": {
+          "x": 845,
+          "y": 297
+        }
+      }
+    },
+    {
+      "name": "other-gate-stays-locked-path_station",
+      "pass": true,
+      "detail": {
+        "x": 27.25,
+        "z": 18.882090223597434,
+        "height": 0.3493729132159107,
+        "gradient": {
+          "x": 0.010078959540573137,
+          "z": -0.001083441914412321
+        },
+        "normal": {
+          "x": -0.010078441727208932,
+          "y": 0.9999486243235604,
+          "z": 0.001083386251851085
+        },
+        "slope": 0.010137024800325573,
+        "walkable": false,
+        "surfaceId": "station-veranda-3",
+        "y": 0.3493729132159107,
+        "kind": "precinct",
+        "pathId": "station-veranda",
+        "blockedReason": "locked-landmark",
+        "lockedLandmark": "path_station",
+        "gateId": "path_station",
+        "pixel": {
+          "x": 1490,
+          "y": 785.0106420156181
+        }
+      }
+    },
+    {
+      "name": "other-gate-stays-locked-fruition_valley",
+      "pass": true,
+      "detail": {
+        "x": -23.875,
+        "z": -16.31423909339967,
+        "height": 2.097986173601298,
+        "gradient": {
+          "x": 0.07069831654135465,
+          "z": -0.00650006482331924
+        },
+        "normal": {
+          "x": -0.07052080977132626,
+          "y": 0.997489236254663,
+          "z": 0.0064837446962185095
+        },
+        "slope": 0.07099649853682174,
+        "walkable": false,
+        "surfaceId": "flower-climb-7",
+        "y": 2.097986173601298,
+        "kind": "precinct",
+        "pathId": "flower-climb",
+        "blockedReason": "locked-landmark",
+        "lockedLandmark": "fruition_valley",
+        "gateId": "fruition_valley",
+        "pixel": {
+          "x": 263,
+          "y": 158.03417576726372
+        }
+      }
+    },
+    {
+      "name": "water-still-rejected-700",
+      "pass": true,
+      "detail": {
+        "x": -5.666666666666667,
+        "z": -1.1472297355158072,
+        "height": 0.6499999999999999,
+        "gradient": {
+          "x": 4.3006249358391946e-16,
+          "z": -3.1441356456593063e-16
+        },
+        "normal": {
+          "x": -4.3006249358391946e-16,
+          "y": 1,
+          "z": 3.1441356456593063e-16
+        },
+        "slope": 5.327378698484588e-16,
+        "walkable": false,
+        "surfaceId": null,
+        "y": 0.6499999999999999,
+        "kind": "water",
+        "pathId": null,
+        "blockedReason": "water",
+        "lockedLandmark": null,
+        "gateId": null,
+        "pixel": {
+          "x": 700,
+          "y": 440
+        }
+      }
+    },
+    {
+      "name": "water-still-rejected-900",
+      "pass": true,
+      "detail": {
+        "x": 2.6666666666666665,
+        "z": 3.1447798598131445,
+        "height": 1.406475689396213,
+        "gradient": {
+          "x": 0.0020885641682192937,
+          "z": 0.0027044169487977924
+        },
+        "normal": {
+          "x": -0.002088551975318405,
+          "y": 0.9999941620654638,
+          "z": -0.002704401160588687
+        },
+        "slope": 0.0034170120452983936,
+        "walkable": false,
+        "surfaceId": null,
+        "y": 1.406475689396213,
+        "kind": "water",
+        "pathId": null,
+        "blockedReason": "water",
+        "lockedLandmark": null,
+        "gateId": null,
+        "pixel": {
+          "x": 900,
+          "y": 500.00000000000006
+        }
+      }
+    },
+    {
+      "name": "water-still-rejected-1100",
+      "pass": true,
+      "detail": {
+        "x": 11,
+        "z": 4.464098367393371,
+        "height": 1.5472828949988635,
+        "gradient": {
+          "x": 0.01273542618672809,
+          "z": 0.0019603493119194795
+        },
+        "normal": {
+          "x": -0.012734369061173926,
+          "y": 0.9999169933115183,
+          "z": -0.0019601865898148294
+        },
+        "slope": 0.012885420039034147,
+        "walkable": false,
+        "surfaceId": null,
+        "y": 1.5472828949988635,
+        "kind": "water",
+        "pathId": null,
+        "blockedReason": "water",
+        "lockedLandmark": null,
+        "gateId": null,
+        "pixel": {
+          "x": 1100,
+          "y": 520
+        }
+      }
+    },
+    {
+      "name": "water-still-rejected-2250",
+      "pass": true,
+      "detail": {
+        "x": 58.916666666666664,
+        "z": 13.989989715132323,
+        "height": 0.4665725249396003,
+        "gradient": {
+          "x": 0.0012590618051575946,
+          "z": 0.0011406452885107247
+        },
+        "normal": {
+          "x": -0.0012590599881412566,
+          "y": 0.9999985568489723,
+          "z": -0.0011406436423873044
+        },
+        "slope": 0.0016989138599141555,
+        "walkable": false,
+        "surfaceId": null,
+        "y": 0.4665725249396003,
+        "kind": "edge",
+        "pathId": null,
+        "blockedReason": "edge-or-wall",
+        "lockedLandmark": null,
+        "gateId": null,
+        "pixel": {
+          "x": 2250,
+          "y": 700
+        }
+      }
+    },
+    {
+      "name": "solid-column-left-front-base",
+      "pass": true
+    },
+    {
+      "name": "solid-column-left-rear-base",
+      "pass": true
+    },
+    {
+      "name": "solid-column-right-rear-base",
+      "pass": true
+    },
+    {
+      "name": "solid-wheel-plinth",
+      "pass": true
+    },
+    {
+      "name": "solid-fountain-basin",
+      "pass": true
+    },
+    {
+      "name": "solid-court-marker-0",
+      "pass": true
+    },
+    {
+      "name": "solid-court-marker-1",
+      "pass": true
+    },
+    {
+      "name": "solid-court-marker-2",
+      "pass": true
+    },
+    {
+      "name": "solid-court-marker-3",
+      "pass": true
+    },
+    {
+      "name": "solid-court-marker-4",
+      "pass": true
+    },
+    {
+      "name": "solid-court-marker-5",
+      "pass": true
+    },
+    {
+      "name": "solid-court-marker-6",
+      "pass": true
+    },
+    {
+      "name": "solid-court-marker-7",
+      "pass": true
+    },
+    {
+      "name": "solid-court-marker-8",
+      "pass": true
+    },
+    {
+      "name": "solid-court-marker-9",
+      "pass": true
+    },
+    {
+      "name": "solid-court-marker-10",
+      "pass": true
+    },
+    {
+      "name": "requested-40percent-speed-increase",
+      "pass": true,
+      "detail": {
+        "speed": 5.6,
+        "previous": 4
+      }
+    }
+  ],
+  "failures": [],
+  "fans": [
+    {
+      "x": 1308,
+      "y": 535,
+      "dx": -0.48,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1296.480000000003,
+          "y": 422.3154633501116
+        }
+      }
+    },
+    {
+      "x": 1308,
+      "y": 535,
+      "dx": 0,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1308,
+          "y": 422.3154633501116
+        }
+      }
+    },
+    {
+      "x": 1308,
+      "y": 535,
+      "dx": 0.48,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1319.519999999997,
+          "y": 422.3154633501116
+        }
+      }
+    },
+    {
+      "x": 1308,
+      "y": 540,
+      "dx": -0.48,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1296.480000000003,
+          "y": 426.36789192436885
+        }
+      }
+    },
+    {
+      "x": 1308,
+      "y": 540,
+      "dx": 0,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1308,
+          "y": 426.36789192436885
+        }
+      }
+    },
+    {
+      "x": 1308,
+      "y": 540,
+      "dx": 0.48,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1319.519999999997,
+          "y": 426.36789192436885
+        }
+      }
+    },
+    {
+      "x": 1308,
+      "y": 545,
+      "dx": -0.48,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1296.480000000003,
+          "y": 430.74384166949176
+        }
+      }
+    },
+    {
+      "x": 1308,
+      "y": 545,
+      "dx": 0,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1308,
+          "y": 430.74384166949176
+        }
+      }
+    },
+    {
+      "x": 1308,
+      "y": 545,
+      "dx": 0.48,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1319.519999999997,
+          "y": 430.74384166949176
+        }
+      }
+    },
+    {
+      "x": 1316,
+      "y": 535,
+      "dx": -0.48,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1304.480000000003,
+          "y": 422.3154633501116
+        }
+      }
+    },
+    {
+      "x": 1316,
+      "y": 535,
+      "dx": 0,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1316,
+          "y": 422.3154633501116
+        }
+      }
+    },
+    {
+      "x": 1316,
+      "y": 535,
+      "dx": 0.48,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1327.519999999997,
+          "y": 422.3154633501116
+        }
+      }
+    },
+    {
+      "x": 1316,
+      "y": 540,
+      "dx": -0.48,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1304.480000000003,
+          "y": 426.36789192436885
+        }
+      }
+    },
+    {
+      "x": 1316,
+      "y": 540,
+      "dx": 0,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1316,
+          "y": 426.36789192436885
+        }
+      }
+    },
+    {
+      "x": 1316,
+      "y": 540,
+      "dx": 0.48,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1327.519999999997,
+          "y": 426.36789192436885
+        }
+      }
+    },
+    {
+      "x": 1316,
+      "y": 545,
+      "dx": -0.48,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1304.480000000003,
+          "y": 430.7438416694918
+        }
+      }
+    },
+    {
+      "x": 1316,
+      "y": 545,
+      "dx": 0,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1316,
+          "y": 430.74384166949176
+        }
+      }
+    },
+    {
+      "x": 1316,
+      "y": 545,
+      "dx": 0.48,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1327.519999999997,
+          "y": 430.74384166949176
+        }
+      }
+    },
+    {
+      "x": 1325,
+      "y": 535,
+      "dx": -0.48,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1313.4800000000027,
+          "y": 422.3154633501116
+        }
+      }
+    },
+    {
+      "x": 1325,
+      "y": 535,
+      "dx": 0,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1325,
+          "y": 422.3154633501116
+        }
+      }
+    },
+    {
+      "x": 1325,
+      "y": 535,
+      "dx": 0.48,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1336.5199999999968,
+          "y": 422.3154633501116
+        }
+      }
+    },
+    {
+      "x": 1325,
+      "y": 540,
+      "dx": -0.48,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1313.4800000000027,
+          "y": 426.36789192436885
+        }
+      }
+    },
+    {
+      "x": 1325,
+      "y": 540,
+      "dx": 0,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1325,
+          "y": 426.3678919243688
+        }
+      }
+    },
+    {
+      "x": 1325,
+      "y": 540,
+      "dx": 0.48,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1336.5199999999968,
+          "y": 426.36789192436885
+        }
+      }
+    },
+    {
+      "x": 1325,
+      "y": 545,
+      "dx": -0.48,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1313.4800000000027,
+          "y": 430.74384166949176
+        }
+      }
+    },
+    {
+      "x": 1325,
+      "y": 545,
+      "dx": 0,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1325,
+          "y": 430.74384166949176
+        }
+      }
+    },
+    {
+      "x": 1325,
+      "y": 545,
+      "dx": 0.48,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1336.5199999999968,
+          "y": 430.74384166949176
+        }
+      }
+    },
+    {
+      "x": 1334,
+      "y": 535,
+      "dx": -0.48,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1322.480000000003,
+          "y": 422.3154633501116
+        }
+      }
+    },
+    {
+      "x": 1334,
+      "y": 535,
+      "dx": 0,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1334,
+          "y": 422.3154633501116
+        }
+      }
+    },
+    {
+      "x": 1334,
+      "y": 535,
+      "dx": 0.48,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1345.519999999997,
+          "y": 422.3154633501116
+        }
+      }
+    },
+    {
+      "x": 1334,
+      "y": 540,
+      "dx": -0.48,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1322.480000000003,
+          "y": 426.36789192436885
+        }
+      }
+    },
+    {
+      "x": 1334,
+      "y": 540,
+      "dx": 0,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1334,
+          "y": 426.3678919243688
+        }
+      }
+    },
+    {
+      "x": 1334,
+      "y": 540,
+      "dx": 0.48,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1345.519999999997,
+          "y": 426.36789192436885
+        }
+      }
+    },
+    {
+      "x": 1334,
+      "y": 545,
+      "dx": -0.48,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1322.480000000003,
+          "y": 430.74384166949176
+        }
+      }
+    },
+    {
+      "x": 1334,
+      "y": 545,
+      "dx": 0,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1334,
+          "y": 430.74384166949176
+        }
+      }
+    },
+    {
+      "x": 1334,
+      "y": 545,
+      "dx": 0.48,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1345.519999999997,
+          "y": 430.74384166949176
+        }
+      }
+    },
+    {
+      "x": 1342,
+      "y": 535,
+      "dx": -0.48,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1330.4800000000027,
+          "y": 422.3154633501116
+        }
+      }
+    },
+    {
+      "x": 1342,
+      "y": 535,
+      "dx": 0,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1342,
+          "y": 422.3154633501116
+        }
+      }
+    },
+    {
+      "x": 1342,
+      "y": 535,
+      "dx": 0.48,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1353.5199999999968,
+          "y": 422.3154633501116
+        }
+      }
+    },
+    {
+      "x": 1342,
+      "y": 540,
+      "dx": -0.48,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1330.4800000000027,
+          "y": 426.3678919243688
+        }
+      }
+    },
+    {
+      "x": 1342,
+      "y": 540,
+      "dx": 0,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1342,
+          "y": 426.3678919243688
+        }
+      }
+    },
+    {
+      "x": 1342,
+      "y": 540,
+      "dx": 0.48,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1353.5199999999968,
+          "y": 426.36789192436885
+        }
+      }
+    },
+    {
+      "x": 1342,
+      "y": 545,
+      "dx": -0.48,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1330.4800000000027,
+          "y": 430.74384166949176
+        }
+      }
+    },
+    {
+      "x": 1342,
+      "y": 545,
+      "dx": 0,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1342,
+          "y": 430.74384166949176
+        }
+      }
+    },
+    {
+      "x": 1342,
+      "y": 545,
+      "dx": 0.48,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1353.5199999999968,
+          "y": 430.74384166949176
+        }
+      }
+    },
+    {
+      "x": 1355,
+      "y": 535,
+      "dx": -0.48,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1343.480000000003,
+          "y": 422.3154633501116
+        }
+      }
+    },
+    {
+      "x": 1355,
+      "y": 535,
+      "dx": 0,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1355,
+          "y": 422.3154633501116
+        }
+      }
+    },
+    {
+      "x": 1355,
+      "y": 535,
+      "dx": 0.48,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1366.519999999997,
+          "y": 422.3154633501116
+        }
+      }
+    },
+    {
+      "x": 1355,
+      "y": 540,
+      "dx": -0.48,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1343.480000000003,
+          "y": 426.3678919243688
+        }
+      }
+    },
+    {
+      "x": 1355,
+      "y": 540,
+      "dx": 0,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1355,
+          "y": 426.3678919243688
+        }
+      }
+    },
+    {
+      "x": 1355,
+      "y": 540,
+      "dx": 0.48,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1366.519999999997,
+          "y": 426.36789192436885
+        }
+      }
+    },
+    {
+      "x": 1355,
+      "y": 545,
+      "dx": -0.48,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1343.480000000003,
+          "y": 430.74384166949176
+        }
+      }
+    },
+    {
+      "x": 1355,
+      "y": 545,
+      "dx": 0,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1355,
+          "y": 430.74384166949176
+        }
+      }
+    },
+    {
+      "x": 1355,
+      "y": 545,
+      "dx": 0.48,
+      "pass": true,
+      "initialReason": null,
+      "result": {
+        "blocked": false,
+        "reason": null,
+        "pixel": {
+          "x": 1366.519999999997,
+          "y": 430.7438416694918
+        }
+      }
+    }
+  ],
+  "evidenceCopy": "Captured task evidence; native screenshots are separate JPEGs. This file does not unlock or write player progress."
+}

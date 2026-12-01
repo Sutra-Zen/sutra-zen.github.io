@@ -323,28 +323,12 @@ export function createWorldPainter({background,foreground,terrain,modules=[],ima
     const frame=sprite.flora?frameFor(floraKit,sprite.kind,['tree','pinkTree','bamboo','rockFlowers'].indexOf(sprite.kind)):null;
     const image=frame?.image||(sprite.flora?kitImage(floraKit):imageFor(sprite.asset));if(!image||!(image.naturalWidth||image.width)||image.complete===false)return false;
     const rect=frame?.rect||sprite.sourceRect||[0,0,image.naturalWidth||image.width,image.naturalHeight||image.height];
-    const at=project(sprite.foot.x,sprite.foot.z,sprite.foot.y),access=progress?.accessFor?.(sprite.id),fog=Boolean(access?.fogged);
+    const at=project(sprite.foot.x,sprite.foot.z,sprite.foot.y);
     context.save();context.globalAlpha=sprite.opacity??1;
     context.fillStyle='rgba(45,73,38,'+(sprite.shadowOpacity??(sprite.flora?.18:.21))+')';context.beginPath();context.ellipse(at.x+sprite.width*.05,at.y+2,sprite.width*(sprite.flora?.24:.29),sprite.width*.075,0,0,Math.PI*2);context.fill();
-    if(fog)context.globalAlpha*=.67;
     context.drawImage(image,...rect,sprite.x,sprite.y,sprite.width,sprite.height);context.restore();
     if(drawLabels&&sprite.label&&!sprite.flora){context.font='600 20px system-ui,sans-serif';context.textAlign='center';const text=sprite.label,w=context.measureText(text).width+28;context.fillStyle='rgba(19,54,57,.86)';context.beginPath();context.roundRect?.(at.x-w/2,at.y+12,w,34,8);context.fill();context.fillStyle='#fff3ce';context.fillText(text,at.x,at.y+36);}
     return true;
-  }
-  let fogScratch=null;
-  function drawFog(context,sprite,rect){
-    const at=project(sprite.foot.x,sprite.foot.z,sprite.foot.y),radius=clamp(sprite.width*.78,210,390),box={minX:at.x-radius,minY:at.y-radius*1.1,maxX:at.x+radius,maxY:at.y+radius*.40};
-    if(!intersect(box,rect))return false;
-    if(!fogScratch)fogScratch=makeCanvas(512,384);
-    const c=fogScratch.getContext('2d'),w=box.maxX-box.minX,h=box.maxY-box.minY;
-    c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,512,384);c.setTransform(512/w,0,0,384/h,-box.minX*512/w,-box.minY*384/h);
-    // Five soft local cloud puffs, never a world-size blur/mask allocation.
-    for(const puff of[{x:0,y:-.28,r:.96,a:.58},{x:-.44,y:-.32,r:.62,a:.40},{x:.42,y:-.35,r:.64,a:.40},{x:-.18,y:-.64,r:.56,a:.32},{x:.22,y:.03,r:.54,a:.38}]){
-      const x=at.x+puff.x*radius,y=at.y+puff.y*radius,r=radius*puff.r,gradient=c.createRadialGradient(x,y,0,x,y,r);gradient.addColorStop(0,'rgba(247,253,250,'+puff.a+')');gradient.addColorStop(.55,'rgba(238,248,243,'+(puff.a*.7)+')');gradient.addColorStop(1,'rgba(229,246,238,0)');c.fillStyle=gradient;c.fillRect(x-r,y-r,r*2,r*2);
-    }
-    c.globalCompositeOperation='destination-out';c.fillStyle='#000';
-    for(const path of paths.filter(path=>path.transit&&path.kind!=='unlockable-bridge'))for(const cell of path.cells||[])if(intersect(cell.bounds,box))c.fill(cell.shape);
-    c.globalCompositeOperation='source-over';context.drawImage(fogScratch,box.minX,box.minY,w,h);return true;
   }
   function draw({view,position={x:0,y:0,z:0},progress=null,now=0}={}){
     if(disposed||!view||view.scale<=0)return;const {width,height,scale}=view;
@@ -363,10 +347,9 @@ export function createWorldPainter({background,foreground,terrain,modules=[],ima
     const actorDepth=finite(position.z)*cos+finite(position.y)*sin,visible=[...decorations.filter(d=>intersect(d.bounds,rect)).map(d=>({...d,flora:true})),...modules.map(moduleRecord).filter(module=>module.visible!==false&&intersect(module.bounds,rect))].sort((a,b)=>(a.foot.z*cos+a.foot.y*sin)-(b.foot.z*cos+b.foot.y*sin));
     let behind=0,ahead=0,fogCount=0;
     for(const sprite of visible){const isAhead=sprite.foot.z*cos+sprite.foot.y*sin>actorDepth;if(drawSprite(isAhead?front:back,sprite,progress)){if(isAhead)ahead++;else behind++;}}
-    for(const module of modules.map(moduleRecord))if(progress?.accessFor?.(module.id)?.fogged&&drawFog(front,module,rect))fogCount++;
     back.restore();front.restore();draws++;lastView={...view};lastCounts={tiles:tileCount,spritesBehind:behind,spritesForeground:ahead,visibleSprites:visible.length,fogCount,lod,coarseOverview:scale<.20,now};
   }
   function inspect(){return {kind:'height-matched textured Canvas2D world with alpha depth layers',draws,logicalSize:{width:10240,height:4073},viewport:lastView,dpr,regions:regions.length,lakes:lakeRecords.length,terrainCells:meshCells.length,decorations:decorations.length,moduleCount:modules.length,coast:{visualBottom:visualCoastBottom,physicalSeaHeight:seaHeight,waterPatternOpacityRange:[.055,.20],physicsUnchanged:true},cache:{entries:cache.size+(coarse?1:0),chunkEntries:cache.size,bytes:usedBytes+(coarse?.bytes||0),chunkBytes:usedBytes,coarseBytes:coarse?.bytes||0,coarseSize:coarse?[coarse.canvas.width,coarse.canvas.height]:null,coarseBakeMs,maximumBytes:cacheBytes,hits,misses,evictions,chunkSize,fullWorldBackingCanvas:false},kits:{terrain:Boolean(kitImage(textureKit)),flora:Boolean(kitImage(floraKit)||floraKit?.sources),gutterProtected:true},lastDraw:lastCounts,bakeTimings:bakeTimings.slice(),sourceGeometryUnchanged:true};}
-  function dispose(){if(disposed)return;disposed=true;clearCache();for(const canvas of textureCanvases){canvas.width=1;canvas.height=1;}if(fogScratch){fogScratch.width=1;fogScratch.height=1;}patterns.clear();kitFrames.clear();heightCache.clear();}
+  function dispose(){if(disposed)return;disposed=true;clearCache();for(const canvas of textureCanvases){canvas.width=1;canvas.height=1;}patterns.clear();kitFrames.clear();heightCache.clear();}
   return {draw,inspect,dispose,invalidate:clearCache};
 }

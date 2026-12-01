@@ -1,3 +1,13 @@
+# 智慧王都通行與自動前往下一關（2026-12-01）
+
+接續PR140／main `4c3d437`，分支 `fix/wisdom-traversal`。作者回報噴泉廣場下方階梯上不去：實際早期進度重現，舊窄走廊與畫中階梯寬度／位置不符，並非十二因緣的閱讀鎖。修正右側城鎮階梯／轉彎平台地面；輪庭可由前方穿過西北出口接西岸，實體通行與原閱讀資格分開。速度4→5.6，原小貓步態、腳掌與接觸陰影保持。
+
+四名改「苦諦五陰湖／苦諦六處瀑布／集諦十二因緣輪庭／道諦八正道驛站」。智慧區及完整2.5D取消白霧，原2D／3D不改；原書籍順序／對話資格照常。區內「自動前往下一關」沿實際可走路線、使用同一碰撞與地面高度，抵達停步，玩家再按原入口；方向鍵／圓盤／停止／開總覽／失焦可中斷。沒有自動讀書或授予完成。其他區下一關由明確按鍵回完整大地圖，本輪未新增跨區自動航行。
+
+快取入口 `wisdom-traversal-2`／地理 `wisdom-city-2`；共享store／story等singleton URL保持。原圖、角色、讀本／音樂／PWA和存檔schema未改，仍只有原步行位置key。測試與限制見 [本輪驗證](wisdom-traversal-validation.json)，正式exact-merge SHA／managed Pages及正常TLS證據另記發布PR。桌面瀏覽器／WebKitGTK不等於實體iPad Safari或安裝PWA。
+
+---
+
 # SutraZen project context
 
 ## Wisdom Capital painted walking region (2026-12-01)
