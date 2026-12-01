@@ -1,0 +1,461 @@
+{
+  "generatedAt": "2026-12-01T05:25:59.798Z",
+  "scope": "Actual released painter/terrain/32 JSON/12 PNGs with native Skia CPU Canvas2D. OffscreenCanvas capability is deliberately injected; this is not a physical Safari or GPU reproduction.",
+  "sources": {
+    "world.js": "77a38bde0f65c2379b79c8292562cd5f3753095c32957a2cb4e7b5cd341e88f0",
+    "painter.js": "65cf5744a0eafe0f400c6f12245d1b7ac6ca6d4daa008d7f40a7b9a36eb6ac18",
+    "world.css": "b6e9d2b889ce5b3a7afefa30b347598485a86c4e131d7a0c4e63451ce0090d02",
+    "index.html": "303eaf0eba06b473ac6a8cf9a7210deb55d3db0df0fe2c8e34c04b8ac1fae389"
+  },
+  "cases": [
+    {
+      "name": "no-offscreen-constructor-html-fallback",
+      "constructionSucceeded": true,
+      "constructionError": null,
+      "constructionMs": 1223.3051189999999,
+      "firstDrawMs": 4597.374542,
+      "htmlScratchCount": 13,
+      "offscreenCount": 0,
+      "errors": [],
+      "inspection": {
+        "kind": "height-matched textured Canvas2D world with alpha depth layers",
+        "draws": 1,
+        "logicalSize": {
+          "width": 10240,
+          "height": 4073
+        },
+        "viewport": {
+          "x": -7806.799999999999,
+          "y": -2434.371567131249,
+          "scale": 1,
+          "width": 1180,
+          "height": 820
+        },
+        "dpr": 1,
+        "regions": 18,
+        "lakes": 6,
+        "terrainCells": 2992,
+        "decorations": 637,
+        "moduleCount": 32,
+        "coast": {
+          "visualBottom": -1.08,
+          "physicalSeaHeight": -0.28,
+          "waterPatternOpacityRange": [
+            0.055,
+            0.2
+          ],
+          "physicsUnchanged": true
+        },
+        "cache": {
+          "entries": 9,
+          "chunkEntries": 9,
+          "bytes": 12278016,
+          "chunkBytes": 12278016,
+          "coarseBytes": 0,
+          "coarseSize": null,
+          "coarseBakeMs": 0,
+          "maximumBytes": 25165824,
+          "hits": 0,
+          "misses": 9,
+          "evictions": 0,
+          "chunkSize": 512,
+          "fullWorldBackingCanvas": false
+        },
+        "kits": {
+          "terrain": true,
+          "flora": true,
+          "gutterProtected": true
+        },
+        "lastDraw": {
+          "tiles": 9,
+          "spritesBehind": 21,
+          "spritesForeground": 2,
+          "visibleSprites": 23,
+          "fogCount": 0,
+          "lod": 1,
+          "coarseOverview": false,
+          "now": 0
+        },
+        "bakeTimings": [
+          {
+            "sea": 16.10667599999988,
+            "coast": 24.607078,
+            "grass": 232.6419159999998,
+            "path": 219.54796699999997,
+            "lake": 6.57880699999987,
+            "bridge": 3.2893840000001546
+          },
+          {
+            "sea": 2.7458550000001196,
+            "coast": 4.034204999999929,
+            "grass": 194.40744600000016,
+            "path": 228.4175739999996,
+            "lake": 3.186048000000028,
+            "bridge": 1.8288950000001023
+          },
+          {
+            "sea": 3.4521889999996347,
+            "coast": 3.8338129999997363,
+            "grass": 264.4678060000001,
+            "path": 141.10749699999997,
+            "lake": 6.265836000000036,
+            "bridge": 1.6429539999999179
+          },
+          {
+            "sea": 5.424398999999994,
+            "coast": 3.4553640000003725,
+            "grass": 203.67804699999988,
+            "path": 213.489603,
+            "lake": 5.836138000000119,
+            "bridge": 1.6077110000001085
+          },
+          {
+            "sea": 5.838722999999845,
+            "coast": 3.380761999999777,
+            "grass": 201.97729499999969,
+            "path": 112.94050900000002,
+            "lake": 0.007732000000032713,
+            "bridge": 1.6554619999997158
+          },
+          {
+            "sea": 3.017023999999765,
+            "coast": 6.923236999999972,
+            "grass": 238.83479699999953,
+            "path": 133.57374199999958,
+            "lake": 0.049465000000054715,
+            "bridge": 3.54674199999954
+          },
+          {
+            "sea": 3.2729890000000523,
+            "coast": 215.30900700000075,
+            "grass": 126.54267299999992,
+            "path": 127.20561200000066,
+            "lake": 3.3716880000001765,
+            "bridge": 5.480933999999252
+          },
+          {
+            "sea": 5.57082999999966,
+            "coast": 237.2670360000002,
+            "grass": 93.05768499999976,
+            "path": 176.50310400000035,
+            "lake": 0.006980999999541382,
+            "bridge": 6.538627999999335
+          },
+          {
+            "sea": 3.6704680000002554,
+            "coast": 281.80107399999997,
+            "grass": 86.688623,
+            "path": 160.6730349999998,
+            "lake": 0.1312370000005103,
+            "bridge": 4.688460999999734
+          }
+        ],
+        "sourceGeometryUnchanged": true
+      },
+      "result": "painted",
+      "viewportBytes": 7740800
+    },
+    {
+      "name": "offscreen-constructor-and-working-2d",
+      "constructionSucceeded": true,
+      "constructionError": null,
+      "constructionMs": 1049.2757740000006,
+      "firstDrawMs": 1733.1360609999992,
+      "htmlScratchCount": 0,
+      "offscreenCount": 13,
+      "errors": [],
+      "inspection": {
+        "kind": "height-matched textured Canvas2D world with alpha depth layers",
+        "draws": 1,
+        "logicalSize": {
+          "width": 10240,
+          "height": 4073
+        },
+        "viewport": {
+          "x": -7806.799999999999,
+          "y": -2434.371567131249,
+          "scale": 1,
+          "width": 1180,
+          "height": 820
+        },
+        "dpr": 1,
+        "regions": 18,
+        "lakes": 6,
+        "terrainCells": 2992,
+        "decorations": 637,
+        "moduleCount": 32,
+        "coast": {
+          "visualBottom": -1.08,
+          "physicalSeaHeight": -0.28,
+          "waterPatternOpacityRange": [
+            0.055,
+            0.2
+          ],
+          "physicsUnchanged": true
+        },
+        "cache": {
+          "entries": 9,
+          "chunkEntries": 9,
+          "bytes": 12278016,
+          "chunkBytes": 12278016,
+          "coarseBytes": 0,
+          "coarseSize": null,
+          "coarseBakeMs": 0,
+          "maximumBytes": 25165824,
+          "hits": 0,
+          "misses": 9,
+          "evictions": 0,
+          "chunkSize": 512,
+          "fullWorldBackingCanvas": false
+        },
+        "kits": {
+          "terrain": true,
+          "flora": true,
+          "gutterProtected": true
+        },
+        "lastDraw": {
+          "tiles": 9,
+          "spritesBehind": 21,
+          "spritesForeground": 2,
+          "visibleSprites": 23,
+          "fogCount": 0,
+          "lod": 1,
+          "coarseOverview": false,
+          "now": 0
+        },
+        "bakeTimings": [
+          {
+            "sea": 5.98406199999954,
+            "coast": 11.14468399999987,
+            "grass": 15.014761999999791,
+            "path": 14.531404000000293,
+            "lake": 1.0775030000004335,
+            "bridge": 3.448253000000477
+          },
+          {
+            "sea": 0.39522500000020955,
+            "coast": 0.9969019999998636,
+            "grass": 7.956493000000592,
+            "path": 10.557308999999805,
+            "lake": 0.49970199999916076,
+            "bridge": 1.6137500000004366
+          },
+          {
+            "sea": 0.5294579999999769,
+            "coast": 1.1187249999993583,
+            "grass": 11.342932999999903,
+            "path": 7.016386999999668,
+            "lake": 0.8784929999992528,
+            "bridge": 1.4714760000006208
+          },
+          {
+            "sea": 0.4400120000000243,
+            "coast": 1.071643999999651,
+            "grass": 8.567001999999775,
+            "path": 11.922214999999596,
+            "lake": 0.8932249999998021,
+            "bridge": 1.692829000000529
+          },
+          {
+            "sea": 0.4280140000000756,
+            "coast": 1.1145080000005692,
+            "grass": 13.41064600000027,
+            "path": 6.976767000000109,
+            "lake": 0.004946999999447144,
+            "bridge": 1.626800000000003
+          },
+          {
+            "sea": 0.4074639999998908,
+            "coast": 1.3889719999997396,
+            "grass": 10.837000999999873,
+            "path": 7.006742000000486,
+            "lake": 0.004837999999836029,
+            "bridge": 1.8365359999997963
+          },
+          {
+            "sea": 0.4966180000001259,
+            "coast": 9.09888300000057,
+            "grass": 4.743483999999626,
+            "path": 64.36609599999974,
+            "lake": 3.550105999999687,
+            "bridge": 4.625285999999505
+          },
+          {
+            "sea": 6.601721999999427,
+            "coast": 230.73717100000067,
+            "grass": 88.8759570000002,
+            "path": 164.49061399999846,
+            "lake": 0.005648000000292086,
+            "bridge": 1.5629730000000563
+          },
+          {
+            "sea": 6.459888999999748,
+            "coast": 261.28290299999935,
+            "grass": 67.60568500000045,
+            "path": 149.6274799999992,
+            "lake": 0.005728999998609652,
+            "bridge": 1.7037560000007943
+          }
+        ],
+        "sourceGeometryUnchanged": true
+      },
+      "result": "painted",
+      "viewportBytes": 7740800
+    },
+    {
+      "name": "offscreen-constructor-present-2d-null",
+      "constructionSucceeded": true,
+      "constructionError": null,
+      "constructionMs": 1009.0482109999994,
+      "firstDrawMs": 0.8939460000001418,
+      "htmlScratchCount": 0,
+      "offscreenCount": 3,
+      "errors": [
+        {
+          "attempt": 1,
+          "message": "TypeError: Cannot read properties of null (reading 'scale')",
+          "stack": "TypeError: Cannot read properties of null (reading 'scale')\n    at bake (file:///workspace/sutrazen-map/game25D/world/painter.js:290:121)\n    at tile (file:///workspace/sutrazen-map/game25D/world/painter.js:308:20)\n    at Object.draw (file:///workspace/sutrazen-map/game25D/world/painter.js:355:19)\n    at file:///tmp/reproduce-world25d-offscreen-2d.mjs:42:48"
+        },
+        {
+          "attempt": 2,
+          "message": "TypeError: Cannot read properties of null (reading 'scale')",
+          "stack": "TypeError: Cannot read properties of null (reading 'scale')\n    at bake (file:///workspace/sutrazen-map/game25D/world/painter.js:290:121)\n    at tile (file:///workspace/sutrazen-map/game25D/world/painter.js:308:20)\n    at Object.draw (file:///workspace/sutrazen-map/game25D/world/painter.js:355:19)\n    at file:///tmp/reproduce-world25d-offscreen-2d.mjs:42:48"
+        },
+        {
+          "attempt": 3,
+          "message": "TypeError: Cannot read properties of null (reading 'scale')",
+          "stack": "TypeError: Cannot read properties of null (reading 'scale')\n    at bake (file:///workspace/sutrazen-map/game25D/world/painter.js:290:121)\n    at tile (file:///workspace/sutrazen-map/game25D/world/painter.js:308:20)\n    at Object.draw (file:///workspace/sutrazen-map/game25D/world/painter.js:355:19)\n    at file:///tmp/reproduce-world25d-offscreen-2d.mjs:42:48"
+        }
+      ],
+      "inspection": {
+        "kind": "height-matched textured Canvas2D world with alpha depth layers",
+        "draws": 0,
+        "logicalSize": {
+          "width": 10240,
+          "height": 4073
+        },
+        "viewport": null,
+        "dpr": 1,
+        "regions": 18,
+        "lakes": 6,
+        "terrainCells": 2992,
+        "decorations": 637,
+        "moduleCount": 32,
+        "coast": {
+          "visualBottom": -1.08,
+          "physicalSeaHeight": -0.28,
+          "waterPatternOpacityRange": [
+            0.055,
+            0.2
+          ],
+          "physicsUnchanged": true
+        },
+        "cache": {
+          "entries": 0,
+          "chunkEntries": 0,
+          "bytes": 0,
+          "chunkBytes": 0,
+          "coarseBytes": 0,
+          "coarseSize": null,
+          "coarseBakeMs": 0,
+          "maximumBytes": 25165824,
+          "hits": 0,
+          "misses": 3,
+          "evictions": 0,
+          "chunkSize": 512,
+          "fullWorldBackingCanvas": false
+        },
+        "kits": {
+          "terrain": true,
+          "flora": true,
+          "gutterProtected": true
+        },
+        "lastDraw": {},
+        "bakeTimings": [],
+        "sourceGeometryUnchanged": true
+      },
+      "result": "no successful scene frame",
+      "viewportBytes": 7740800
+    },
+    {
+      "name": "offscreen-constructor-present-but-throws",
+      "constructionSucceeded": true,
+      "constructionError": null,
+      "constructionMs": 985.9163550000012,
+      "firstDrawMs": 0.5776900000000751,
+      "htmlScratchCount": 0,
+      "offscreenCount": 3,
+      "errors": [
+        {
+          "attempt": 1,
+          "message": "Error: OffscreenCanvas construction unavailable.",
+          "stack": "Error: OffscreenCanvas construction unavailable.\n    at new ThrowingOffscreenCanvas (file:///tmp/reproduce-world25d-offscreen-2d.mjs:22:68)\n    at makeCanvas (file:///workspace/sutrazen-map/game25D/world/painter.js:26:111)\n    at bake (file:///workspace/sutrazen-map/game25D/world/painter.js:290:25)\n    at tile (file:///workspace/sutrazen-map/game25D/world/painter.js:308:20)\n    at Object.draw (file:///workspace/sutrazen-map/game25D/world/painter.js:355:19)\n    at file:///tmp/reproduce-world25d-offscreen-2d.mjs:42:48"
+        },
+        {
+          "attempt": 2,
+          "message": "Error: OffscreenCanvas construction unavailable.",
+          "stack": "Error: OffscreenCanvas construction unavailable.\n    at new ThrowingOffscreenCanvas (file:///tmp/reproduce-world25d-offscreen-2d.mjs:22:68)\n    at makeCanvas (file:///workspace/sutrazen-map/game25D/world/painter.js:26:111)\n    at bake (file:///workspace/sutrazen-map/game25D/world/painter.js:290:25)\n    at tile (file:///workspace/sutrazen-map/game25D/world/painter.js:308:20)\n    at Object.draw (file:///workspace/sutrazen-map/game25D/world/painter.js:355:19)\n    at file:///tmp/reproduce-world25d-offscreen-2d.mjs:42:48"
+        },
+        {
+          "attempt": 3,
+          "message": "Error: OffscreenCanvas construction unavailable.",
+          "stack": "Error: OffscreenCanvas construction unavailable.\n    at new ThrowingOffscreenCanvas (file:///tmp/reproduce-world25d-offscreen-2d.mjs:22:68)\n    at makeCanvas (file:///workspace/sutrazen-map/game25D/world/painter.js:26:111)\n    at bake (file:///workspace/sutrazen-map/game25D/world/painter.js:290:25)\n    at tile (file:///workspace/sutrazen-map/game25D/world/painter.js:308:20)\n    at Object.draw (file:///workspace/sutrazen-map/game25D/world/painter.js:355:19)\n    at file:///tmp/reproduce-world25d-offscreen-2d.mjs:42:48"
+        }
+      ],
+      "inspection": {
+        "kind": "height-matched textured Canvas2D world with alpha depth layers",
+        "draws": 0,
+        "logicalSize": {
+          "width": 10240,
+          "height": 4073
+        },
+        "viewport": null,
+        "dpr": 1,
+        "regions": 18,
+        "lakes": 6,
+        "terrainCells": 2992,
+        "decorations": 637,
+        "moduleCount": 32,
+        "coast": {
+          "visualBottom": -1.08,
+          "physicalSeaHeight": -0.28,
+          "waterPatternOpacityRange": [
+            0.055,
+            0.2
+          ],
+          "physicsUnchanged": true
+        },
+        "cache": {
+          "entries": 0,
+          "chunkEntries": 0,
+          "bytes": 0,
+          "chunkBytes": 0,
+          "coarseBytes": 0,
+          "coarseSize": null,
+          "coarseBakeMs": 0,
+          "maximumBytes": 25165824,
+          "hits": 0,
+          "misses": 3,
+          "evictions": 0,
+          "chunkSize": 512,
+          "fullWorldBackingCanvas": false
+        },
+        "kits": {
+          "terrain": true,
+          "flora": true,
+          "gutterProtected": true
+        },
+        "lastDraw": {},
+        "bakeTimings": [],
+        "sourceGeometryUnchanged": true
+      },
+      "result": "no successful scene frame",
+      "viewportBytes": 7740800
+    }
+  ],
+  "confirmed": {
+    "partialOffscreenNotCaughtAtConstruction": true,
+    "htmlFallbackSucceeds": true,
+    "workingOffscreenSucceeds": true
+  }
+}

@@ -1,3 +1,13 @@
+# 2.5D綠底空白與首幀載入修正（2026-12-01）
+
+作者於PR138發布後回報，進入2.5D只看到綠底與按鍵，沒有載入或錯誤文字。本輪分支`fix/painted-world-startup`接續main `1e04e2c`，只修改`game25D/world/index.html`、`world.js`與`painter.js`的載入／顯示處理。
+
+已用發布版真painter重現：環境有OffscreenCanvas constructor、但無法取得2D context時，建構仍成功，首RAF才拋錯；原controller在首繪前就關閉載入層，且RAF沒有錯誤處理，因此會留下底色與介面。這證明程式缺口，尚非作者實體iPad的具體錯誤鑑定。修正改用小型離屏HTML canvas並驗證context，地景與小貓首繪成功後才ready／隱藏載入層；後續繪圖失敗會停步、停止RAF、釋放場景並提供「重新載入／開啟2D地圖」，不再靜默空白。無效步行座標也不再阻擋啟動，原讀本／故事存檔保持。
+
+新world與painter入口query為`painted-world-startup-2`，其餘依賴query保持原樣，避免拆分store單例；直接測試網址為`/game25D/world/?v=painted-world-startup-2`。32模組／地形／素材、2D／3D、14本原文／圖音／對話與PWA manifest／icons未變。實測與限制見[本輪驗證](painted-world-startup-validation.json)；精確merge SHA、managed main/root Pages與正常TLS正式站結果另記發布PR。桌面WebKitGTK及尺寸模擬不等於實體iPad／安裝版PWA驗證。
+
+---
+
 # 模組化2.5D全世界與三種遊戲入口（2026-12-01）
 
 作者同意從法輪單站樣板擴展整張有起伏的2.5D世界，要求每站能單獨修改，並在原遊戲入口新增「2.5D進入」供PWA測試。分支 `feat/modular-25d-world` 接續501366e；新的正式模式路徑為 `/game25D/world/`。前兩個單站預覽仍保留，現有2D／3D場景與原14本內容不重畫。
