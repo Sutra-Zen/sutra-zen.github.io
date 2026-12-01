@@ -1,0 +1,899 @@
+{
+  "result": "pass",
+  "scope": "Independent local HTTP source hash binding for every game/play/game3D JS/CSS/HTML source used in the flow source snapshot, including immutable and currently unimported helpers. This does not claim every listed helper was imported by the browser.",
+  "browserFlowRecord": "flow.json",
+  "expectedCount": 127,
+  "passedCount": 127,
+  "checks": [
+    {
+      "path": "game/index.html",
+      "URL": "http://127.0.0.1:3040/game/index.html?v=integrated-game-1",
+      "SHA256": "f5f6a60beb0c49d94a168ac825dd0aee6d1852fc8763470a8bec5f1d4ec1ad66",
+      "status": 200,
+      "mime": "text/html"
+    },
+    {
+      "path": "game3D/art-study/actor-shadow.js",
+      "URL": "http://127.0.0.1:3040/game3D/art-study/actor-shadow.js?v=integrated-world-1",
+      "SHA256": "6471675faa5db8be0f2392951a209699ca5f330db143e644cb1fb98b27ed5404",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "game3D/art-study/boot.js",
+      "URL": "http://127.0.0.1:3040/game3D/art-study/boot.js?v=integrated-world-1",
+      "SHA256": "061d554760da158c5f12cbcbbd89b9c6d23b465589ea8fc8491bad99c4ea4a85",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "game3D/art-study/characters.js",
+      "URL": "http://127.0.0.1:3040/game3D/art-study/characters.js?v=integrated-world-1",
+      "SHA256": "a53c221731e1ff23e624bd5bff6c4cedb1358e23791536ec258cc62394d48d0d",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "game3D/art-study/conditions-court.js",
+      "URL": "http://127.0.0.1:3040/game3D/art-study/conditions-court.js?v=integrated-world-1",
+      "SHA256": "30cc3c9e0820a67d0607f95c964630699320d01535e1d42277ca09e587149842",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "game3D/art-study/environment.js",
+      "URL": "http://127.0.0.1:3040/game3D/art-study/environment.js?v=integrated-world-1",
+      "SHA256": "b5939bfbef9970a86b338876c174e3a52af45f15be347b9b42fbef0ed22b78bb",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "game3D/art-study/flora-detail.js",
+      "URL": "http://127.0.0.1:3040/game3D/art-study/flora-detail.js?v=integrated-world-1",
+      "SHA256": "676e682bba182018e2ab9f6542a489baa0c1fbe3099c41274bf5eb488c527741",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "game3D/art-study/grand-architecture.js",
+      "URL": "http://127.0.0.1:3040/game3D/art-study/grand-architecture.js?v=integrated-world-1",
+      "SHA256": "09afd2f07f7eec7ce9dcc53033d8ec7e408cd43936b0ded54f71c11c57a36c26",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "game3D/art-study/index.html",
+      "URL": "http://127.0.0.1:3040/game3D/art-study/index.html?v=integrated-world-1",
+      "SHA256": "f2e49076f523d4b5545e280a113734f292b8da142daea9a2e4b8e4183e83cace",
+      "status": 200,
+      "mime": "text/html"
+    },
+    {
+      "path": "game3D/art-study/lake-gardens.js",
+      "URL": "http://127.0.0.1:3040/game3D/art-study/lake-gardens.js?v=integrated-world-1",
+      "SHA256": "79082add26ffe7d2b1a7d636f5c740168c238c7193fd5ccb233dcf0d6e0ba2ee",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "game3D/art-study/landmarks.js",
+      "URL": "http://127.0.0.1:3040/game3D/art-study/landmarks.js?v=integrated-world-1",
+      "SHA256": "169b6111b4807efc8134b417f452aec32fcc3723b918701a616bbe2b737515fe",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "game3D/art-study/materials.js",
+      "URL": "http://127.0.0.1:3040/game3D/art-study/materials.js?v=integrated-world-1",
+      "SHA256": "bbe92c7cb09f54c3eb6836ea6dd01214acf401489d951c50647ed757e1153959",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "game3D/art-study/presentation.js",
+      "URL": "http://127.0.0.1:3040/game3D/art-study/presentation.js?v=integrated-world-1",
+      "SHA256": "8f2286127783735503e761876c9127f3ba355a779701b707236a10b8a751ce42",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "game3D/art-study/scenic-terrain.js",
+      "URL": "http://127.0.0.1:3040/game3D/art-study/scenic-terrain.js?v=integrated-world-1",
+      "SHA256": "10b9733be92a2692088925199e59597c9ad0de3846d24b94caad86fecad89110",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "game3D/art-study/terrain-channels.js",
+      "URL": "http://127.0.0.1:3040/game3D/art-study/terrain-channels.js?v=integrated-world-1",
+      "SHA256": "f42555cdb46fd6cb54f7ad53d52d3ac75b624a915e70a582c7a44a237b363fce",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "game3D/art-study/world-environment.js",
+      "URL": "http://127.0.0.1:3040/game3D/art-study/world-environment.js?v=integrated-world-1",
+      "SHA256": "fb30e6c1fcccc1c8fa7fc2296f60d73af4978f3bf5fe0cfb9b905b829048c8f0",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "game3D/art-study/world-study.css",
+      "URL": "http://127.0.0.1:3040/game3D/art-study/world-study.css?v=integrated-world-1",
+      "SHA256": "58e981530c5439b2d22f5310ffae754645f1680f395496f08f4d37a83dda114b",
+      "status": 200,
+      "mime": "text/css"
+    },
+    {
+      "path": "game3D/boot.js",
+      "URL": "http://127.0.0.1:3040/game3D/boot.js?v=integrated-world-1",
+      "SHA256": "3366996cf73bdb3595490028d6ec2d99238f5bef9aa5ee0b513ed790f5ddc19c",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "game3D/exploration.css",
+      "URL": "http://127.0.0.1:3040/game3D/exploration.css?v=integrated-world-1",
+      "SHA256": "9a3242892262e07b87b713670636874857f19c76606bb0a4736a5849eca36183",
+      "status": 200,
+      "mime": "text/css"
+    },
+    {
+      "path": "game3D/exploration.js",
+      "URL": "http://127.0.0.1:3040/game3D/exploration.js?v=integrated-world-1",
+      "SHA256": "7407d31c7cce1aab75082ed7f34db3db71f14e28b46532c0583aebdce9f3db08",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "game3D/index.html",
+      "URL": "http://127.0.0.1:3040/game3D/index.html?v=integrated-world-1",
+      "SHA256": "8d59bb7fc407b725db9300bc60c3456eec61e86b68085ca04aea7c149ee172ad",
+      "status": 200,
+      "mime": "text/html"
+    },
+    {
+      "path": "game3D/journey.js",
+      "URL": "http://127.0.0.1:3040/game3D/journey.js?v=integrated-game-1",
+      "SHA256": "83e169a07cec1e2d58ec354ae5b79c952c0eea9838f6f66006e33221d907d993",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "game3D/kitten.js",
+      "URL": "http://127.0.0.1:3040/game3D/kitten.js?v=integrated-world-1",
+      "SHA256": "e9984f413b428fa4d0b9610a916ed1cda5251bca169f4cc912b07fc96bcf5345",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "game3D/preview.css",
+      "URL": "http://127.0.0.1:3040/game3D/preview.css?v=integrated-world-1",
+      "SHA256": "4e04b6d4c7121c702adae8ac7475e0c820fdda99444effb99cd43e3494e20594",
+      "status": 200,
+      "mime": "text/css"
+    },
+    {
+      "path": "game3D/preview.js",
+      "URL": "http://127.0.0.1:3040/game3D/preview.js?v=integrated-world-1",
+      "SHA256": "a95811bdff60ac8393665c2185f7b03fbeb06ab167e8664d228533754ffab2bb",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "game3D/ruin.js",
+      "URL": "http://127.0.0.1:3040/game3D/ruin.js?v=integrated-world-1",
+      "SHA256": "b866b32a226b22550b9a375061771bdf6da57e7853caea262fe9a6204ca2f98d",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "game3D/running-kitten.js",
+      "URL": "http://127.0.0.1:3040/game3D/running-kitten.js?v=integrated-world-1",
+      "SHA256": "d5959f9b5a5ab5a49d060c53ada951cef336223181978d60aab1f74f739c4b23",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "game3D/vendor/OrbitControls.js",
+      "URL": "http://127.0.0.1:3040/game3D/vendor/OrbitControls.js?v=integrated-world-1",
+      "SHA256": "b97879c748170baadeb3fb84cea1ffdf4674e283dc06042f34e2acb95a76042c",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "game3D/vendor/three.core.min.js",
+      "URL": "http://127.0.0.1:3040/game3D/vendor/three.core.min.js?v=integrated-world-1",
+      "SHA256": "61ba0df005b05991361d040d8ff670e1aadfd0ce7aeebd1fdb0725957a8957de",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "game3D/vendor/three.module.min.js",
+      "URL": "http://127.0.0.1:3040/game3D/vendor/three.module.min.js?v=integrated-world-1",
+      "SHA256": "e2b5ee6bccd38fd6d8a2428546b83c5f2426d84b152ef82be8055556e3b40eb6",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "game3D/walk-ground.js",
+      "URL": "http://127.0.0.1:3040/game3D/walk-ground.js?v=integrated-world-1",
+      "SHA256": "2458f8ac76e7bc15235ed6e167b000be7141a183f575e5f5d73a8dc2c2200e52",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "game3D/world.js",
+      "URL": "http://127.0.0.1:3040/game3D/world.js?v=integrated-world-1",
+      "SHA256": "dca51581f3bb5589b331f0e2ef1b87668f435c93ce07de17ac5c2916f9dbc0dd",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/app.js",
+      "URL": "http://127.0.0.1:3040/play/app.js?v=integrated-game-1",
+      "SHA256": "b88fc4b6f1f539c551477d79c41e41bca00f5f606237e05cd4dc210bc58e9079",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/audio/music.css",
+      "URL": "http://127.0.0.1:3040/play/audio/music.css?v=integrated-game-1",
+      "SHA256": "b2c360838c337cd14e73a24ccc5a55f16e9ff9c7f49136ba250df75b071f7432",
+      "status": 200,
+      "mime": "text/css"
+    },
+    {
+      "path": "play/audio/music.js",
+      "URL": "http://127.0.0.1:3040/play/audio/music.js?v=integrated-game-1",
+      "SHA256": "aba1ee5e7a02dc99d6344f4f31a0c3aea6dfa20bcff75258551c64f0554749a3",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/books.js",
+      "URL": "http://127.0.0.1:3040/play/books.js?v=integrated-game-1",
+      "SHA256": "e8d97273d1dcc072f9121c4edebad245a7202b1f249e0c0b3cac22cad11a035a",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/city.css",
+      "URL": "http://127.0.0.1:3040/play/city.css?v=integrated-game-1",
+      "SHA256": "4fd404eeab6d0f5ce9517bd0ca31d22ab69dd2bc310eeafea41d96dad47222c7",
+      "status": 200,
+      "mime": "text/css"
+    },
+    {
+      "path": "play/city.js",
+      "URL": "http://127.0.0.1:3040/play/city.js?v=integrated-game-1",
+      "SHA256": "5906db6f77009aa14f67e21d42dbf381d9029d9858f33cdf2ce150502429048d",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/city/city.css",
+      "URL": "http://127.0.0.1:3040/play/city/city.css?v=integrated-game-1",
+      "SHA256": "9b670e261c51c6fc08f8c39832c7003bbed361ac72621bce98febf79183f83e7",
+      "status": 200,
+      "mime": "text/css"
+    },
+    {
+      "path": "play/city/city.js",
+      "URL": "http://127.0.0.1:3040/play/city/city.js?v=integrated-game-1",
+      "SHA256": "9776aeba87f07e56439c002b277710864b1620f5e834aa82c5d308ef19cf1823",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/city/explanations.js",
+      "URL": "http://127.0.0.1:3040/play/city/explanations.js?v=integrated-game-1",
+      "SHA256": "ddc75bd9bae0edef3715317e956aaec08c999f60ccde5b74f602d46ded1df02c",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/city/index.html",
+      "URL": "http://127.0.0.1:3040/play/city/index.html?v=integrated-game-1",
+      "SHA256": "ae5626641b46b10453f83d8e347a83e834e02a439721092f7b01c0b29f383d5c",
+      "status": 200,
+      "mime": "text/html"
+    },
+    {
+      "path": "play/city/inspection.html",
+      "URL": "http://127.0.0.1:3040/play/city/inspection.html?v=integrated-game-1",
+      "SHA256": "06716d669a13b6a1455db49ba68225a95fe1093e17e8d659f38b9b9b1cfc750e",
+      "status": 200,
+      "mime": "text/html"
+    },
+    {
+      "path": "play/city/inspection.js",
+      "URL": "http://127.0.0.1:3040/play/city/inspection.js?v=integrated-game-1",
+      "SHA256": "c2c0b3fcdf1ddcfcc3e5319de598a82c300f9e5add366d3c0f7829abd45c3408",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/city/modules/art.js",
+      "URL": "http://127.0.0.1:3040/play/city/modules/art.js?v=integrated-game-1",
+      "SHA256": "80c250aaab8fff4bdb422e8813666493c0c1661ba31eecd36c4dac368f627007",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/city/modules/catalog.js",
+      "URL": "http://127.0.0.1:3040/play/city/modules/catalog.js?v=integrated-game-1",
+      "SHA256": "da4ef983ebcc5b51806db7435e435b637b91b1961f6c6a62bbe6fa823566ac41",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/city/modules/growth.js",
+      "URL": "http://127.0.0.1:3040/play/city/modules/growth.js?v=integrated-game-1",
+      "SHA256": "e40a64e73245dc76b159f288e139c35cd5073ba30f3f883830ef1db65d652b91",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/city/modules/scene.css",
+      "URL": "http://127.0.0.1:3040/play/city/modules/scene.css?v=integrated-game-1",
+      "SHA256": "f661a84889fcdfa010b1dd03f61d1c3f5dc2755fdb2fc4f026678baacab86b58",
+      "status": 200,
+      "mime": "text/css"
+    },
+    {
+      "path": "play/city/modules/scene.js",
+      "URL": "http://127.0.0.1:3040/play/city/modules/scene.js?v=integrated-game-1",
+      "SHA256": "daf79f427f670df2c6ed996b164bf0dfa779cb24270e2ab8d9573b265a7161a3",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/city/modules/store.js",
+      "URL": "http://127.0.0.1:3040/play/city/modules/store.js?v=integrated-game-1",
+      "SHA256": "718bc19da686dee1878dbbbda261ce1bdff0edbd428cc4c3cceddf1b74ed5fda",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/city/modules/text.js",
+      "URL": "http://127.0.0.1:3040/play/city/modules/text.js?v=integrated-game-1",
+      "SHA256": "bce5332d1598b9f95677fc391b86c14c08b6f066543f8591713d595d526baea1",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/city/text.js",
+      "URL": "http://127.0.0.1:3040/play/city/text.js?v=integrated-game-1",
+      "SHA256": "bca7f67210c3aa0680d6143cb44cf25dafaf49df0f55568d845220f99d12a8bd",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/city/thoughts.css",
+      "URL": "http://127.0.0.1:3040/play/city/thoughts.css?v=integrated-game-1",
+      "SHA256": "b5c22e63eaca2c7bee948aaaebbd9aef096a9d9c95cd1cfb209a8c528c73eb52",
+      "status": 200,
+      "mime": "text/css"
+    },
+    {
+      "path": "play/city/thoughts.js",
+      "URL": "http://127.0.0.1:3040/play/city/thoughts.js?v=integrated-game-1",
+      "SHA256": "e13330be9b67ad223ffa49cea87b58e1ff21a882153d268816b274b538d3d04f",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/collection/catalog.js",
+      "URL": "http://127.0.0.1:3040/play/collection/catalog.js?v=integrated-game-1",
+      "SHA256": "a2c7bcc11cb7a724765be18f08a0443614bd724945b421fbb7d2dfeda5d1dab4",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/collection/migrations.js",
+      "URL": "http://127.0.0.1:3040/play/collection/migrations.js?v=integrated-game-1",
+      "SHA256": "97e1b93e13aa50ecc81b6a1a65688735ccff6316c4282a70555fc6e787880807",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/collection/reader-bridge.js",
+      "URL": "http://127.0.0.1:3040/play/collection/reader-bridge.js?v=integrated-game-1",
+      "SHA256": "8c58f035d9f0f991417bd0934f6c9bd767b9dc0dbedcaeede8dbf5247b97ef55",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/collection/reader.css",
+      "URL": "http://127.0.0.1:3040/play/collection/reader.css?v=integrated-game-1",
+      "SHA256": "3e4f037042c4d5c2e67940370849cbf036d747ac7de0fc1ebb4c0529b6c0dc55",
+      "status": 200,
+      "mime": "text/css"
+    },
+    {
+      "path": "play/collection/shelf-text.js",
+      "URL": "http://127.0.0.1:3040/play/collection/shelf-text.js?v=integrated-game-1",
+      "SHA256": "ebb6341030da55e1323ce3319ea66e6cf3345378012d7aa53335795bd013facb",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/collection/store.js",
+      "URL": "http://127.0.0.1:3040/play/collection/store.js?v=integrated-game-1",
+      "SHA256": "02cccbd35d895411ceda49933e03267f90cce46a02284ec5295ad4b83b533d49",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/ending/ending.css",
+      "URL": "http://127.0.0.1:3040/play/ending/ending.css?v=integrated-game-1",
+      "SHA256": "14a509f6a69f71ba51bed38969e8e816f3de100032ee8b896920527a7e6c44ef",
+      "status": 200,
+      "mime": "text/css"
+    },
+    {
+      "path": "play/ending/ending.js",
+      "URL": "http://127.0.0.1:3040/play/ending/ending.js?v=integrated-game-1",
+      "SHA256": "9ae347bbc4886e6c9de079d2009cab2efc1fb36957d8e9fe6c25273a397da63c",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/game-shell.css",
+      "URL": "http://127.0.0.1:3040/play/game-shell.css?v=integrated-game-1",
+      "SHA256": "35aa832b3e752b38e75a60a4538abdb5d2ef9a21d0589ce2516356e1053d85cb",
+      "status": 200,
+      "mime": "text/css"
+    },
+    {
+      "path": "play/game-shell.js",
+      "URL": "http://127.0.0.1:3040/play/game-shell.js?v=integrated-game-1",
+      "SHA256": "a45e9efa5a099088f0ac719b40ac9266d27b0c7a7318728cd1ed310c747ca247",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/game-theme.css",
+      "URL": "http://127.0.0.1:3040/play/game-theme.css?v=integrated-game-1",
+      "SHA256": "009cfa5ea95061b5d277f048255ca31bb2bae40332305f01fd05d2283daf256b",
+      "status": 200,
+      "mime": "text/css"
+    },
+    {
+      "path": "play/game-ui-text.js",
+      "URL": "http://127.0.0.1:3040/play/game-ui-text.js?v=integrated-game-1",
+      "SHA256": "c8a7d02b15ac9e025483de710d3f3e8f59ac7d1572cfbe5b0e474147abb9813d",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/i18n.js",
+      "URL": "http://127.0.0.1:3040/play/i18n.js?v=integrated-game-1",
+      "SHA256": "8325d6b746278ecd88f396a7b342610ccdbb10757884a49167b4e2cb2c39ab09",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/index.html",
+      "URL": "http://127.0.0.1:3040/play/index.html?v=integrated-game-1",
+      "SHA256": "e7c60b3c1788316747c0cd112e773f9f6af14a4e79e06fd2915e5a0a4adfdbf7",
+      "status": 200,
+      "mime": "text/html"
+    },
+    {
+      "path": "play/journey-save.js",
+      "URL": "http://127.0.0.1:3040/play/journey-save.js?v=integrated-game-1",
+      "SHA256": "0ea8603d6b2904099a46807513bbc2313f6e97f8b11e54c1eb1216fa07c2b4d6",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/map-mode.js",
+      "URL": "http://127.0.0.1:3040/play/map-mode.js?v=integrated-game-1",
+      "SHA256": "1625bc05d319209f70da64f7a05cb237196f850c4ebfac381c35e36f87f6d71c",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/navigation.css",
+      "URL": "http://127.0.0.1:3040/play/navigation.css?v=integrated-game-1",
+      "SHA256": "acf27087fd4a6e8f5b199cc3888ca3a57c8562e71571a72f58811f62b7c53aab",
+      "status": 200,
+      "mime": "text/css"
+    },
+    {
+      "path": "play/navigation.js",
+      "URL": "http://127.0.0.1:3040/play/navigation.js?v=integrated-game-1",
+      "SHA256": "d66f5b9daf946069725acc63e18a8e82ee82711ea1922c20dd7eb206cc12681d",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/opening/data.js",
+      "URL": "http://127.0.0.1:3040/play/opening/data.js?v=integrated-game-1",
+      "SHA256": "9915c8b706764c99848ba462ce84d73a4a7b25fbefadf95beccdf46dfd76b23c",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/opening/opening.css",
+      "URL": "http://127.0.0.1:3040/play/opening/opening.css?v=integrated-game-1",
+      "SHA256": "bd54cb8a2950f2e5fb3da2bd7199d0fcc7a22adbf83fc3482d8c88686d4ebd77",
+      "status": 200,
+      "mime": "text/css"
+    },
+    {
+      "path": "play/opening/opening.js",
+      "URL": "http://127.0.0.1:3040/play/opening/opening.js?v=integrated-game-1",
+      "SHA256": "ebb1b0ae88b7188e1dcfdf258e22503b7be389687da89132a707c261ef8f7aad",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/play.css",
+      "URL": "http://127.0.0.1:3040/play/play.css?v=integrated-game-1",
+      "SHA256": "be8ee8ca3fd2285ec29cab6507a12976f960e22bdc087bb3c416413169e5ac6e",
+      "status": 200,
+      "mime": "text/css"
+    },
+    {
+      "path": "play/progress.js",
+      "URL": "http://127.0.0.1:3040/play/progress.js?v=integrated-game-1",
+      "SHA256": "33cf97691a9e7abb53a762949c2016e815feffd79f142b4b73d022a704f14b84",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/prologue/data.js",
+      "URL": "http://127.0.0.1:3040/play/prologue/data.js?v=integrated-game-1",
+      "SHA256": "3b670cdbb82708e224e6172aa79b71372e958374cabc18c6e8f7c120390349ff",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/prologue/prologue.css",
+      "URL": "http://127.0.0.1:3040/play/prologue/prologue.css?v=integrated-game-1",
+      "SHA256": "2dfcd12eb67f03b600e5cd7a76ebc14d5c88bb29f55b60454e45f3b0b2bfd13d",
+      "status": 200,
+      "mime": "text/css"
+    },
+    {
+      "path": "play/prologue/prologue.js",
+      "URL": "http://127.0.0.1:3040/play/prologue/prologue.js?v=integrated-game-1",
+      "SHA256": "a83ac37fa64fcb94e61bcb5bfd3bea53079171708cbda5b9d73ebc5a868bf4d7",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/reader-bridge.css",
+      "URL": "http://127.0.0.1:3040/play/reader-bridge.css?v=integrated-game-1",
+      "SHA256": "a85ad30614e5685ed9ee48e71a77435715d489238e5f1dffa31aad3230d861f7",
+      "status": 200,
+      "mime": "text/css"
+    },
+    {
+      "path": "play/reader-bridge.js",
+      "URL": "http://127.0.0.1:3040/play/reader-bridge.js?v=integrated-game-1",
+      "SHA256": "faceef1f7e692c8e888c0b12f7a1cf20a3aa214ec1f048bcbf681f28ba6eb1b8",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/reader-labels.js",
+      "URL": "http://127.0.0.1:3040/play/reader-labels.js?v=integrated-game-1",
+      "SHA256": "89b219cce66c904da6c438f5e9f824558f30a0140d0a9c2d5bcb8ab96a4f9b15",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/route/data.js",
+      "URL": "http://127.0.0.1:3040/play/route/data.js?v=integrated-game-1",
+      "SHA256": "40085cfcc88b7062d11add91a3c111d50fe5a8c16d2c447fadd234fa4a072326",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/route/eligibility.js",
+      "URL": "http://127.0.0.1:3040/play/route/eligibility.js?v=integrated-game-1",
+      "SHA256": "ed2b5e0243a160067f6a02b7886cdf1ecc94f5c75a2d26ed9e66f58c854dbc6a",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/route/metadata.js",
+      "URL": "http://127.0.0.1:3040/play/route/metadata.js?v=integrated-game-1",
+      "SHA256": "a5ee025bc186316074583083ac138701132abf029de3b525d7d222f502d989b7",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/route/selectors.js",
+      "URL": "http://127.0.0.1:3040/play/route/selectors.js?v=integrated-game-1",
+      "SHA256": "abe336ff1a8ebbd81efa352c560db018469f08eed28bdffe85181f2e61e9dffc",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/source-data.js",
+      "URL": "http://127.0.0.1:3040/play/source-data.js?v=integrated-game-1",
+      "SHA256": "2408f06e94e9f663280cc264b897b44631561c3fd0e48e617fde0aeb648e81bf",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/sources.html",
+      "URL": "http://127.0.0.1:3040/play/sources.html?v=integrated-game-1",
+      "SHA256": "0ca9ce91ca7af60f8dd313ba906f5ae943da5b36d0050d055ccad77be6f98a35",
+      "status": 200,
+      "mime": "text/html"
+    },
+    {
+      "path": "play/story/completion-receipt.js",
+      "URL": "http://127.0.0.1:3040/play/story/completion-receipt.js?v=integrated-game-1",
+      "SHA256": "ca4655c3ef6cbd79e9c16a17f9c7839d16235550503b8bc21bd711b599f71421",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/story/data.js",
+      "URL": "http://127.0.0.1:3040/play/story/data.js?v=integrated-game-1",
+      "SHA256": "c686edf31bd87b86039020391c743ee71fca40a0728e95ab8193b000817a0bf4",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/story/dialogue.css",
+      "URL": "http://127.0.0.1:3040/play/story/dialogue.css?v=integrated-game-1",
+      "SHA256": "5aad2531344c14278d593534fa98dcf96a557e14bf81104b6e19c0e7236480b5",
+      "status": 200,
+      "mime": "text/css"
+    },
+    {
+      "path": "play/story/dialogue.js",
+      "URL": "http://127.0.0.1:3040/play/story/dialogue.js?v=integrated-game-1",
+      "SHA256": "35170ea5c350b773b41d6bc65f6529295c879ad9291af5953606f7c94ce8e4f6",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/story/doubt-stage.css",
+      "URL": "http://127.0.0.1:3040/play/story/doubt-stage.css?v=integrated-game-1",
+      "SHA256": "451e2d71913688b8b61a0610adbc0782bd7aab807dacd19fa73aaa072b2f6fd0",
+      "status": 200,
+      "mime": "text/css"
+    },
+    {
+      "path": "play/story/doubt-stage.js",
+      "URL": "http://127.0.0.1:3040/play/story/doubt-stage.js?v=integrated-game-1",
+      "SHA256": "9a4a6e7cb1fba55adef3b3d0f2153469301e747522339efbc558838202fa5028",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/story/flow.js",
+      "URL": "http://127.0.0.1:3040/play/story/flow.js?v=integrated-game-1",
+      "SHA256": "cbf586ea1a856cde10be51b38dca9a4578b7ff26a16a6e007708533e9044b536",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/story/handoff.js",
+      "URL": "http://127.0.0.1:3040/play/story/handoff.js?v=integrated-game-1",
+      "SHA256": "4dbab7fa341520977e4be6638b8da2d81442023d889eeab8f4a8b62b3e6f1aaa",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/story/pending.js",
+      "URL": "http://127.0.0.1:3040/play/story/pending.js?v=integrated-game-1",
+      "SHA256": "302ad2f0880eca4236ccec10ce2b79b9788e70366628a664e2200c9758a14040",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/story/store.js",
+      "URL": "http://127.0.0.1:3040/play/story/store.js?v=integrated-game-1",
+      "SHA256": "bad028f859d457c70a204832b8c61531e5b1bd793cee7648d2ec2621989b6f7e",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/title-review.js",
+      "URL": "http://127.0.0.1:3040/play/title-review.js?v=integrated-game-1",
+      "SHA256": "e622ce97a31c6a046111783ab1bf64b7729690b505b09cf2f6d3d2fa9730f6cd",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/title-screen.css",
+      "URL": "http://127.0.0.1:3040/play/title-screen.css?v=integrated-game-1",
+      "SHA256": "2b9fb8d8d7cd4e1215f368713c4399bc2a56f8dfde46fba6318f7a844149516c",
+      "status": 200,
+      "mime": "text/css"
+    },
+    {
+      "path": "play/title-screen.js",
+      "URL": "http://127.0.0.1:3040/play/title-screen.js?v=integrated-game-1",
+      "SHA256": "e1272852bdd93c0bb6617eddde9296f37633046d37433b73bd7a7b42f0673179",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/visual-v2/art-directions.js",
+      "URL": "http://127.0.0.1:3040/play/visual-v2/art-directions.js?v=integrated-game-1",
+      "SHA256": "38226f50b9ff65dfc67932e4b4a1da85f3b3d83aefda682d9b0db0932fe9e60f",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/visual-v2/city-rewards.js",
+      "URL": "http://127.0.0.1:3040/play/visual-v2/city-rewards.js?v=integrated-game-1",
+      "SHA256": "b08095a45cd2ca0f163d78c6456da0ba9223fd8e93f688f030907e468b507fdb",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/visual-v2/city-tactics.css",
+      "URL": "http://127.0.0.1:3040/play/visual-v2/city-tactics.css?v=integrated-game-1",
+      "SHA256": "4184384b1e9ff548003be1d6e5c21d05b0ebb4074b3a0636ee40ee8440fe208a",
+      "status": 200,
+      "mime": "text/css"
+    },
+    {
+      "path": "play/visual-v2/city-tactics.js",
+      "URL": "http://127.0.0.1:3040/play/visual-v2/city-tactics.js?v=integrated-game-1",
+      "SHA256": "89a800ef9c3504c8cba88be0b63214900fb10a4d038e5d896d5e841da69b3ea7",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/visual-v2/data.js",
+      "URL": "http://127.0.0.1:3040/play/visual-v2/data.js?v=integrated-game-1",
+      "SHA256": "cc712c9fe52939239a1b5f0638565b7b3fd4022090530560f80d0b5faf13c5c6",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/visual-v2/index.html",
+      "URL": "http://127.0.0.1:3040/play/visual-v2/index.html?v=integrated-game-1",
+      "SHA256": "9e6b126313ea050bcc7450367fd01ea37261ff94391e080e5d0bc3e8f9950abe",
+      "status": 200,
+      "mime": "text/html"
+    },
+    {
+      "path": "play/visual-v2/network-data.js",
+      "URL": "http://127.0.0.1:3040/play/visual-v2/network-data.js?v=integrated-game-1",
+      "SHA256": "36575768f6fd6b7a49cc2d14c2751d5770898fcb7ac1acca36b14f3a712e086a",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/visual-v2/network.css",
+      "URL": "http://127.0.0.1:3040/play/visual-v2/network.css?v=integrated-game-1",
+      "SHA256": "712008de410b93549c4b0e20df51f2332e8b0d3d05e6dc50f55d8995e34908ce",
+      "status": 200,
+      "mime": "text/css"
+    },
+    {
+      "path": "play/visual-v2/network.js",
+      "URL": "http://127.0.0.1:3040/play/visual-v2/network.js?v=integrated-game-1",
+      "SHA256": "7337e8a01a1bff2f29e07e2855e5357a8316abf96c4c65447a012bc0f6635ec5",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/visual-v2/preview.css",
+      "URL": "http://127.0.0.1:3040/play/visual-v2/preview.css?v=integrated-game-1",
+      "SHA256": "5d149c9228fa623955fb91a345faaf1d31cd9c0a08f86fcc41d2b3b1887d1480",
+      "status": 200,
+      "mime": "text/css"
+    },
+    {
+      "path": "play/visual-v2/preview.js",
+      "URL": "http://127.0.0.1:3040/play/visual-v2/preview.js?v=integrated-game-1",
+      "SHA256": "665418efea93c9a2d215cc01897c2ed245130cdc8b1542c387e7ee54a305c077",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/visual-v2/shelf-copy.js",
+      "URL": "http://127.0.0.1:3040/play/visual-v2/shelf-copy.js?v=integrated-game-1",
+      "SHA256": "58b327a73582b7b6b8afecac1ea5dd12f612d5547bb3ab35acbd11c41052d842",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/visual-v2/shelf.css",
+      "URL": "http://127.0.0.1:3040/play/visual-v2/shelf.css?v=integrated-game-1",
+      "SHA256": "4a36a177cf9342f545ccea90a2cf470801ecbef1f86c822e191d3179f3125fe1",
+      "status": 200,
+      "mime": "text/css"
+    },
+    {
+      "path": "play/visual-v2/shelf.html",
+      "URL": "http://127.0.0.1:3040/play/visual-v2/shelf.html?v=integrated-game-1",
+      "SHA256": "be01ecd0695a421ff254ce4e799ff1ff3b4eaf474db69273637c38ea05eeaed3",
+      "status": 200,
+      "mime": "text/html"
+    },
+    {
+      "path": "play/visual-v2/shelf.js",
+      "URL": "http://127.0.0.1:3040/play/visual-v2/shelf.js?v=integrated-game-1",
+      "SHA256": "60e75d151bdb2a0abf343d98b79860b006c8f6b607c4b31593e3ed0126361a32",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/worldmap-v4/camera.js",
+      "URL": "http://127.0.0.1:3040/play/worldmap-v4/camera.js?v=integrated-game-1",
+      "SHA256": "1193a86cfb108e72611c1956d8b21c0232f83098ed98f7c2d0d69fa8f079ec45",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/worldmap-v4/completion-feedback.js",
+      "URL": "http://127.0.0.1:3040/play/worldmap-v4/completion-feedback.js?v=integrated-game-1",
+      "SHA256": "fd64693b3b420a6c09e2066c3f37c3af7f2086400daeb07e0ce2bac26bf1dc00",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/worldmap-v4/data.js",
+      "URL": "http://127.0.0.1:3040/play/worldmap-v4/data.js?v=integrated-game-1",
+      "SHA256": "83a45d94d7e06ccc24935423aaeec41ca5e5680e564fd55ef8a0cb2e89002e30",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/worldmap-v4/harbor-castle.css",
+      "URL": "http://127.0.0.1:3040/play/worldmap-v4/harbor-castle.css?v=integrated-game-1",
+      "SHA256": "476e90572d274672146e54789ddaf1c561f416f3177298c99ea5f620421db0c1",
+      "status": 200,
+      "mime": "text/css"
+    },
+    {
+      "path": "play/worldmap-v4/harbor-castle.js",
+      "URL": "http://127.0.0.1:3040/play/worldmap-v4/harbor-castle.js?v=integrated-game-1",
+      "SHA256": "704d0be30b393279fcb9d216ff2eaadf4e1f6bff031225c714dfaf75026f8dda",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/worldmap-v4/index.html",
+      "URL": "http://127.0.0.1:3040/play/worldmap-v4/index.html?v=integrated-game-1",
+      "SHA256": "47da45f6c3823ee0362e4910c6c175e7ebccd55ff1e9e33f21c12fd1f075115f",
+      "status": 200,
+      "mime": "text/html"
+    },
+    {
+      "path": "play/worldmap-v4/ocean-frame.js",
+      "URL": "http://127.0.0.1:3040/play/worldmap-v4/ocean-frame.js?v=integrated-game-1",
+      "SHA256": "9609a8c57bafbba73359e8e2526299372a666a3bf4485dd8d139fd1069390f9e",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/worldmap-v4/text.js",
+      "URL": "http://127.0.0.1:3040/play/worldmap-v4/text.js?v=integrated-game-1",
+      "SHA256": "4b1ebd9e1947fd84a539fa0e0c1ab47dea08abdda4f94637ba731c126acd0e23",
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "play/worldmap-v4/worldmap.css",
+      "URL": "http://127.0.0.1:3040/play/worldmap-v4/worldmap.css?v=integrated-game-1",
+      "SHA256": "5d42f36bd15642bae28a85352c3fc01cab7779736c585e90c2eefce427e84770",
+      "status": 200,
+      "mime": "text/css"
+    },
+    {
+      "path": "play/worldmap-v4/worldmap.js",
+      "URL": "http://127.0.0.1:3040/play/worldmap-v4/worldmap.js?v=integrated-game-1",
+      "SHA256": "4bce14298b3cfae7d0248d20ddbf7f9c240eb746feb82c9200fcf5ce4e78bd8c",
+      "status": 200,
+      "mime": "text/javascript"
+    }
+  ],
+  "errors": []
+}

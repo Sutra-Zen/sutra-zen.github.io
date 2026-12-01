@@ -1,0 +1,25 @@
+{
+  "result": "pass",
+  "baseline": "7c30d2890ce4d6f95b9a611525797e2d2a1ac111",
+  "checks": {
+    "publicReaderBootstrapExact": true,
+    "originalBookmarkCompletionReceiptAndFinishTailExact": true,
+    "originalBackupRestoreResetFullscreenExact": true,
+    "originalMusicBootstrapExact": true,
+    "allRailsAndPopupInsideOriginalInertHost": true,
+    "mapChoiceAndSettingsGuarded": true,
+    "mapPreferenceSavedOnChoice": true,
+    "publicRootLinkOverrideInsideEligibleCollectionOnly": true,
+    "syntaxAndDiff": true
+  },
+  "sourceSHA256": {
+    "play/game-shell.js": "bcfcbac9e1950b870d39a86a0e662191cd0154ea21037d6e7575816b52a52cd6",
+    "play/game-shell.css": "35aa832b3e752b38e75a60a4538abdb5d2ef9a21d0589ce2516356e1053d85cb",
+    "play/navigation.css": "acf27087fd4a6e8f5b199cc3888ca3a57c8562e71571a72f58811f62b7c53aab",
+    "play/city/city.js": "f64b5f5a3059a4b2920337a50d466311a3acb16b1a2183b0db49a568109831bb",
+    "play/visual-v2/shelf.js": "40cc5ab7d6425c59f2258393e8913977cb676a65ec84ba4cd8f61a979134383e",
+    "play/collection/reader-bridge.js": "482be3668e02021c44a7a3d23a8af8b6cda6c7e18736ae8e129d37ab1b6aa939"
+  },
+  "browserRun": false,
+  "limits": "Source/CPU contract only; root browser tests needed for rendered positions and navigation."
+}

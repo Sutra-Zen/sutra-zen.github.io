@@ -1,6 +1,6 @@
-import {LANDMARKS} from '../../play/worldmap-v4/data.js?v=scenic-game-1';
-import {createWorldGeography,createWorldShore} from './world-environment.js?v=scenic-world-1';
-import {createBambooGrove} from './flora-detail.js?v=scenic-world-1';
+import {LANDMARKS} from '../../play/worldmap-v4/data.js?v=integrated-game-1';
+import {createWorldGeography,createWorldShore} from './world-environment.js?v=integrated-world-1';
+import {createBambooGrove} from './flora-detail.js?v=integrated-world-1';
 
 /** Illustrated whole-world environment. Read the current terrain after the study
  * channel cuts, so paint, roots and flowers always follow the actual land volumes.
@@ -24,7 +24,12 @@ export function createArtEnvironment(THREE,{world,ruinAnchor,phone=false,scenicT
     if(Math.pow((x-effort.x)/8.5,2)+Math.pow((z-effort.z)/6.6,2)<1)return'effort';
     if(scenicTerrain?.contains(x,z))return'flowering-slope';
     if(Math.abs(x-68)<6.8&&z>18.2&&z<27.0)return'grand-station';
+    if(x>55.6&&z>3.4&&Math.hypot((x-57.6)/6.4,(z-5.4)/6.4)<1)return'wheel-approach';
     if(Math.pow((x+67.2)/9.2,2)+Math.pow((z+2.7)/5.3,2)<1)return'grand-harbor';
+    // Leave a view across the lotus water from each lake's approach; retain
+    // the northern woodland and all authored bamboo instead of a full clearcut.
+    const shore=geography.regions.find(region=>region.kind==='mainland');
+    if(shore?.holes.some(h=>{const xs=h.map(p=>p[0]),zs=h.map(p=>p[1]),cx=(Math.min(...xs)+Math.max(...xs))/2,cz=(Math.min(...zs)+Math.max(...zs))/2,rx=(Math.max(...xs)-Math.min(...xs))/2,rz=(Math.max(...zs)-Math.min(...zs))/2;return x>cx-2&&z>cz-2&&Math.hypot((x-cx)/(rx+5.3),(z-cz)/(rz+5.3))<1;}))return'lake-approach';
     return null;
   }
   const mainland=geography.regions.find(region=>region.kind==='mainland');
@@ -270,7 +275,7 @@ export function createArtEnvironment(THREE,{world,ruinAnchor,phone=false,scenicT
   }
   const shoreStones=instances(pebbleGeo,stones.material,worldPebbles,'全世界岸石・陸側');shoreStones.castShadow=true;
   const shoreLayers=createWorldShore(THREE,geography,{phone});group.add(shoreLayers.group);
-  group.userData={kind:'full-world-illustrated-environment',version:'scenic-world-1',groundPlaneY:1.024,geographyMask:'current terrain shape paths after channel cuts; original mainland and six lake holes',treeAnchorsReused:originalTreeCount-removedTrees-relocatedTrees,originalTreeCount,treeReplacements:treeSources.length,relocatedTrees,removedTrees,clearedTrees:{...clearedTrees},addedRoadTrees,treeVariants:3,solidCanopies:treeSources.length,heroGrassClumps:grasses.length,worldGrassClumps:worldGrasses.length,flowers:allFlowers.length,floweringValley:{landmarkId:'fruition_valley',anchor:valley,flowers:valleyFlowers.length,raisedBanks:floweringBanks,continuousSculptedTerrain:Boolean(scenicTerrain),sourcePixels:{minX:1424,maxX:1570,minY:490,maxY:673},rootSupport:'rendered sculpted hillside and bank triangles'},effortFlowerField:{anchor:effort,flowers:effortFlowers.length,beds:effortBeds.map(b=>({...b})),soilSurfaceOffset:.10,hutReservedRadius:1.60},bambooGrove:bambooGrove.inspect(),pebbles:pebbles.length+worldPebbles.length,pavers:pavers.length,lowMeadowBanks:hillSpecs.length,biomes};
+  group.userData={kind:'full-world-illustrated-environment',version:'integrated-world-1',groundPlaneY:1.024,geographyMask:'current terrain shape paths after channel cuts; original mainland and six lake holes',treeAnchorsReused:originalTreeCount-removedTrees-relocatedTrees,originalTreeCount,treeReplacements:treeSources.length,relocatedTrees,removedTrees,clearedTrees:{...clearedTrees},addedRoadTrees,treeVariants:3,solidCanopies:treeSources.length,heroGrassClumps:grasses.length,worldGrassClumps:worldGrasses.length,flowers:allFlowers.length,floweringValley:{landmarkId:'fruition_valley',anchor:valley,flowers:valleyFlowers.length,raisedBanks:floweringBanks,continuousSculptedTerrain:Boolean(scenicTerrain),sourcePixels:{minX:1424,maxX:1570,minY:490,maxY:673},rootSupport:'rendered sculpted hillside and bank triangles'},effortFlowerField:{anchor:effort,flowers:effortFlowers.length,beds:effortBeds.map(b=>({...b})),soilSurfaceOffset:.10,hutReservedRadius:1.60},bambooGrove:bambooGrove.inspect(),pebbles:pebbles.length+worldPebbles.length,pavers:pavers.length,lowMeadowBanks:hillSpecs.length,biomes};
   function inspect(){let triangles=0,drawObjects=0;group.traverse(n=>{if(!n.isMesh)return;drawObjects++;triangles+=(n.geometry.index?n.geometry.index.count:n.geometry.attributes.position.count)/3*(n.isInstancedMesh?n.count:1);});return {...group.userData,triangles,drawObjects,treeLOD:{near:nearTrees,far:treeSources.length-nearTrees,updates:lodUpdates,phone,worldFixedLeaves:true},flowerLOD:{near:nearFlowers,far:allFlowers.length-nearFlowers,updates:flowerLODUpdates,phone,worldFixedPetals:true},geography:geography.inspect(),shore:shoreLayers.inspect(),bambooGrove:bambooGrove.inspect()};}
   return {group,tick,inspect,geography,decorHeight,bambooGrove};
 }

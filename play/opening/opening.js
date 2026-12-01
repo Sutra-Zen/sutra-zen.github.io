@@ -1,7 +1,8 @@
-import {store} from '../collection/store.js?v=scenic-game-1';
-import {storyStore} from '../story/store.js?v=scenic-game-1';
-import {STORY_SCENES} from '../story/data.js?v=scenic-game-1';
-import {OPENING_VERSION as V,TRAIN_ART,TRAIN_SCENE_IDS,TRAIN_UI as T,TRAIN_TIMING as C} from './data.js?v=scenic-game-1';
+import {store} from '../collection/store.js?v=integrated-game-1';
+import {storyStore} from '../story/store.js?v=integrated-game-1';
+import {STORY_SCENES} from '../story/data.js?v=integrated-game-1';
+import {OPENING_VERSION as V,TRAIN_ART,TRAIN_SCENE_IDS,TRAIN_UI as T,TRAIN_TIMING as C} from './data.js?v=integrated-game-1';
+import {initializeGameMusic} from '../audio/music.js?v=integrated-game-1';
 
 // Story presentation only: finishing/skipping never opens or completes a book.
 export function canPlayTrainOpening(saved=store.get()){
@@ -124,6 +125,7 @@ export function initializeTrainOpening({host=document.body}={}){
   listen(document,'visibilitychange',()=>{if(!animation||finishing)return;if(document.hidden)animation.pause();else animation.play();});
   listen(reduced,'change',event=>{if(event.matches)staticReading(progress());});
   overlay.append(image,shade,viewport,footer,light);host.append(overlay);
+  initializeGameMusic();
   if(typeof ResizeObserver==='function'){observer=new ResizeObserver(scheduleLayout);observer.observe(viewport);observer.observe(copy);}
   lockUnderlay();loadArt();primary.focus({preventScroll:true});return true;
  }

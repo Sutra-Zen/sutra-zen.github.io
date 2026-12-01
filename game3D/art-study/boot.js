@@ -7,5 +7,5 @@ function unavailable(){
   panel.querySelector('[data-retry]').hidden=false;
   document.body.dataset.previewState='unavailable';
 }
-try{const{startPreview}=await import('../preview.js?v=scenic-world-1');await startPreview({unavailable,artStudy:true});}
+try{const{startPreview}=await import('../preview.js?v=integrated-world-1');await startPreview({unavailable,artStudy:true});}
 catch(error){console.warn('SutraZen 3D world could not start.',error);unavailable();}

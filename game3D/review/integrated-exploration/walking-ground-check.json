@@ -1,0 +1,2256 @@
+{
+  "result": "pass",
+  "method": "CPU actual Three.js world/terrain/art and raycasts, no browser or physical Safari claim",
+  "sourceSHA256": {
+    "game3D/exploration.js": "723499d9ddeba85276033fb21b72c33a3fbadd0d6676e280d6e705a25ea9a34a",
+    "game3D/walk-ground.js": "2458f8ac76e7bc15235ed6e167b000be7141a183f575e5f5d73a8dc2c2200e52",
+    "game3D/preview.js": "f33e36caa6bf44d5519ac1586bde86c35040d713447fd1aa70f05921a726d287",
+    "game3D/art-study/landmarks.js": "169b6111b4807efc8134b417f452aec32fcc3723b918701a616bbe2b737515fe"
+  },
+  "ground": {
+    "kind": "existing land/hill and supported bridge planks",
+    "bridges": 4,
+    "waterBlocked": true,
+    "buildingInteriorsBlocked": true
+  },
+  "checks": [
+    {
+      "label": "approved standing kitten starts on valid ground",
+      "pass": true,
+      "height": 1.0200001001358032
+    },
+    {
+      "label": "freshwater center is blocked",
+      "pass": true,
+      "id": "aggregates_lake",
+      "height": null
+    },
+    {
+      "label": "freshwater center is blocked",
+      "pass": true,
+      "id": "senses_lake",
+      "height": null
+    },
+    {
+      "label": "freshwater center is blocked",
+      "pass": true,
+      "id": "confidence_lagoon",
+      "height": null
+    },
+    {
+      "label": "freshwater center is blocked",
+      "pass": true,
+      "id": "endeavor_boathouse",
+      "height": null
+    },
+    {
+      "label": "freshwater center is blocked",
+      "pass": true,
+      "id": "wholesome_lake",
+      "height": null
+    },
+    {
+      "label": "freshwater center is blocked",
+      "pass": true,
+      "id": "jhana_water_garden",
+      "height": null
+    },
+    {
+      "label": "open sea is blocked",
+      "pass": true,
+      "x": 0,
+      "z": 50,
+      "height": null
+    },
+    {
+      "label": "open sea is blocked",
+      "pass": true,
+      "x": 90,
+      "z": 0,
+      "height": null
+    },
+    {
+      "label": "open sea is blocked",
+      "pass": true,
+      "x": -90,
+      "z": 0,
+      "height": null
+    },
+    {
+      "label": "open sea is blocked",
+      "pass": true,
+      "x": 0,
+      "z": -50,
+      "height": null
+    },
+    {
+      "label": "explicit landmark exploration has supported landing",
+      "pass": true,
+      "id": "harbor",
+      "point": {
+        "x": -67.2,
+        "y": 1.045,
+        "z": -2.3000000000000003
+      },
+      "seaOverviewExempt": false
+    },
+    {
+      "label": "landing stays within search radius",
+      "pass": true,
+      "id": "harbor",
+      "distance": 0.3999999999999999
+    },
+    {
+      "label": "landing height equals actual sampler",
+      "pass": true,
+      "id": "harbor"
+    },
+    {
+      "label": "explicit landmark exploration has supported landing",
+      "pass": true,
+      "id": "awakening_overview",
+      "point": null,
+      "seaOverviewExempt": true
+    },
+    {
+      "label": "explicit landmark exploration has supported landing",
+      "pass": true,
+      "id": "faculties_overview",
+      "point": null,
+      "seaOverviewExempt": true
+    },
+    {
+      "label": "explicit landmark exploration has supported landing",
+      "pass": true,
+      "id": "mindfulness-awakening",
+      "point": {
+        "x": -12.8,
+        "y": 0.9800000190734863,
+        "z": -34.2
+      },
+      "seaOverviewExempt": false
+    },
+    {
+      "label": "landing stays within search radius",
+      "pass": true,
+      "id": "mindfulness-awakening",
+      "distance": 0
+    },
+    {
+      "label": "landing height equals actual sampler",
+      "pass": true,
+      "id": "mindfulness-awakening"
+    },
+    {
+      "label": "explicit landmark exploration has supported landing",
+      "pass": true,
+      "id": "effort-awakening",
+      "point": {
+        "x": 11.2,
+        "y": 0.9800000190734863,
+        "z": -34.2
+      },
+      "seaOverviewExempt": false
+    },
+    {
+      "label": "landing stays within search radius",
+      "pass": true,
+      "id": "effort-awakening",
+      "distance": 0
+    },
+    {
+      "label": "landing height equals actual sampler",
+      "pass": true,
+      "id": "effort-awakening"
+    },
+    {
+      "label": "explicit landmark exploration has supported landing",
+      "pass": true,
+      "id": "concentration-awakening-group",
+      "point": {
+        "x": 35.2,
+        "y": 0.9800000190734863,
+        "z": -34.2
+      },
+      "seaOverviewExempt": false
+    },
+    {
+      "label": "landing stays within search radius",
+      "pass": true,
+      "id": "concentration-awakening-group",
+      "distance": 0
+    },
+    {
+      "label": "landing height equals actual sampler",
+      "pass": true,
+      "id": "concentration-awakening-group"
+    },
+    {
+      "label": "explicit landmark exploration has supported landing",
+      "pass": true,
+      "id": "discrimination-awakening",
+      "point": {
+        "x": 59.2,
+        "y": 0.9800000190734863,
+        "z": -34.2
+      },
+      "seaOverviewExempt": false
+    },
+    {
+      "label": "landing stays within search radius",
+      "pass": true,
+      "id": "discrimination-awakening",
+      "distance": 0
+    },
+    {
+      "label": "landing height equals actual sampler",
+      "pass": true,
+      "id": "discrimination-awakening"
+    },
+    {
+      "label": "explicit landmark exploration has supported landing",
+      "pass": true,
+      "id": "faith-root-power",
+      "point": {
+        "x": -36.8,
+        "y": 0.9800000190734863,
+        "z": -20.7
+      },
+      "seaOverviewExempt": false
+    },
+    {
+      "label": "landing stays within search radius",
+      "pass": true,
+      "id": "faith-root-power",
+      "distance": 0
+    },
+    {
+      "label": "landing height equals actual sampler",
+      "pass": true,
+      "id": "faith-root-power"
+    },
+    {
+      "label": "explicit landmark exploration has supported landing",
+      "pass": true,
+      "id": "mindfulness-root-power",
+      "point": {
+        "x": -12.8,
+        "y": 0.9800000190734863,
+        "z": -20.7
+      },
+      "seaOverviewExempt": false
+    },
+    {
+      "label": "landing stays within search radius",
+      "pass": true,
+      "id": "mindfulness-root-power",
+      "distance": 0
+    },
+    {
+      "label": "landing height equals actual sampler",
+      "pass": true,
+      "id": "mindfulness-root-power"
+    },
+    {
+      "label": "explicit landmark exploration has supported landing",
+      "pass": true,
+      "id": "effort-root-power",
+      "point": {
+        "x": 11.2,
+        "y": 0.9800000190734863,
+        "z": -20.7
+      },
+      "seaOverviewExempt": false
+    },
+    {
+      "label": "landing stays within search radius",
+      "pass": true,
+      "id": "effort-root-power",
+      "distance": 0
+    },
+    {
+      "label": "landing height equals actual sampler",
+      "pass": true,
+      "id": "effort-root-power"
+    },
+    {
+      "label": "explicit landmark exploration has supported landing",
+      "pass": true,
+      "id": "concentration-root-power",
+      "point": {
+        "x": 35.2,
+        "y": 0.9800000190734863,
+        "z": -20.7
+      },
+      "seaOverviewExempt": false
+    },
+    {
+      "label": "landing stays within search radius",
+      "pass": true,
+      "id": "concentration-root-power",
+      "distance": 0
+    },
+    {
+      "label": "landing height equals actual sampler",
+      "pass": true,
+      "id": "concentration-root-power"
+    },
+    {
+      "label": "explicit landmark exploration has supported landing",
+      "pass": true,
+      "id": "wisdom-root-power",
+      "point": {
+        "x": 59.2,
+        "y": 0.9800000190734863,
+        "z": -20.7
+      },
+      "seaOverviewExempt": false
+    },
+    {
+      "label": "landing stays within search radius",
+      "pass": true,
+      "id": "wisdom-root-power",
+      "distance": 0
+    },
+    {
+      "label": "landing height equals actual sampler",
+      "pass": true,
+      "id": "wisdom-root-power"
+    },
+    {
+      "label": "explicit landmark exploration has supported landing",
+      "pass": true,
+      "id": "recollection_lighthouse",
+      "point": {
+        "x": -36.8,
+        "y": 1.0200001001358032,
+        "z": -2.9
+      },
+      "seaOverviewExempt": false
+    },
+    {
+      "label": "landing stays within search radius",
+      "pass": true,
+      "id": "recollection_lighthouse",
+      "distance": 1.6
+    },
+    {
+      "label": "landing height equals actual sampler",
+      "pass": true,
+      "id": "recollection_lighthouse"
+    },
+    {
+      "label": "explicit landmark exploration has supported landing",
+      "pass": true,
+      "id": "confidence_lagoon",
+      "point": {
+        "x": -36.8,
+        "y": 1.0200001001358032,
+        "z": 15
+      },
+      "seaOverviewExempt": false
+    },
+    {
+      "label": "landing stays within search radius",
+      "pass": true,
+      "id": "confidence_lagoon",
+      "distance": 6
+    },
+    {
+      "label": "landing height equals actual sampler",
+      "pass": true,
+      "id": "confidence_lagoon"
+    },
+    {
+      "label": "explicit landmark exploration has supported landing",
+      "pass": true,
+      "id": "mindfulness_pavilion",
+      "point": {
+        "x": -12.8,
+        "y": 1.0200001001358032,
+        "z": -0.7000000000000002
+      },
+      "seaOverviewExempt": false
+    },
+    {
+      "label": "landing stays within search radius",
+      "pass": true,
+      "id": "mindfulness_pavilion",
+      "distance": 2
+    },
+    {
+      "label": "landing height equals actual sampler",
+      "pass": true,
+      "id": "mindfulness_pavilion"
+    },
+    {
+      "label": "explicit landmark exploration has supported landing",
+      "pass": true,
+      "id": "inversion_grove",
+      "point": {
+        "x": -12.8,
+        "y": 1.0200001001358032,
+        "z": 13.5
+      },
+      "seaOverviewExempt": false
+    },
+    {
+      "label": "landing stays within search radius",
+      "pass": true,
+      "id": "inversion_grove",
+      "distance": 0
+    },
+    {
+      "label": "landing height equals actual sampler",
+      "pass": true,
+      "id": "inversion_grove"
+    },
+    {
+      "label": "explicit landmark exploration has supported landing",
+      "pass": true,
+      "id": "effort_garden",
+      "point": {
+        "x": 11.2,
+        "y": 1.0200001001358032,
+        "z": 3.6
+      },
+      "seaOverviewExempt": false
+    },
+    {
+      "label": "landing stays within search radius",
+      "pass": true,
+      "id": "effort_garden",
+      "distance": 0
+    },
+    {
+      "label": "landing height equals actual sampler",
+      "pass": true,
+      "id": "effort_garden"
+    },
+    {
+      "label": "explicit landmark exploration has supported landing",
+      "pass": true,
+      "id": "wholesome_lake",
+      "point": {
+        "x": 11.2,
+        "y": 1.0449999570846558,
+        "z": 21.6
+      },
+      "seaOverviewExempt": false
+    },
+    {
+      "label": "landing stays within search radius",
+      "pass": true,
+      "id": "wholesome_lake",
+      "distance": 3.6000000000000014
+    },
+    {
+      "label": "landing height equals actual sampler",
+      "pass": true,
+      "id": "wholesome_lake"
+    },
+    {
+      "label": "explicit landmark exploration has supported landing",
+      "pass": true,
+      "id": "breathing_grove",
+      "point": {
+        "x": 35.2,
+        "y": 1.0200001001358032,
+        "z": -4.5
+      },
+      "seaOverviewExempt": false
+    },
+    {
+      "label": "landing stays within search radius",
+      "pass": true,
+      "id": "breathing_grove",
+      "distance": 0
+    },
+    {
+      "label": "landing height equals actual sampler",
+      "pass": true,
+      "id": "breathing_grove"
+    },
+    {
+      "label": "explicit landmark exploration has supported landing",
+      "pass": true,
+      "id": "endeavor_boathouse",
+      "point": {
+        "x": 35.2,
+        "y": 1.0449999570846558,
+        "z": 11.299999999999999
+      },
+      "seaOverviewExempt": false
+    },
+    {
+      "label": "landing stays within search radius",
+      "pass": true,
+      "id": "endeavor_boathouse",
+      "distance": 3.1999999999999993
+    },
+    {
+      "label": "landing height equals actual sampler",
+      "pass": true,
+      "id": "endeavor_boathouse"
+    },
+    {
+      "label": "explicit landmark exploration has supported landing",
+      "pass": true,
+      "id": "jhana_water_garden",
+      "point": {
+        "x": 35.2,
+        "y": 1.0200001001358032,
+        "z": 21.2
+      },
+      "seaOverviewExempt": false
+    },
+    {
+      "label": "landing stays within search radius",
+      "pass": true,
+      "id": "jhana_water_garden",
+      "distance": 3.1999999999999993
+    },
+    {
+      "label": "landing height equals actual sampler",
+      "pass": true,
+      "id": "jhana_water_garden"
+    },
+    {
+      "label": "explicit landmark exploration has supported landing",
+      "pass": true,
+      "id": "aggregates_lake",
+      "point": {
+        "x": 51.2,
+        "y": 1.0200001001358032,
+        "z": 0.39999999999999947
+      },
+      "seaOverviewExempt": false
+    },
+    {
+      "label": "landing stays within search radius",
+      "pass": true,
+      "id": "aggregates_lake",
+      "distance": 3.9999999999999996
+    },
+    {
+      "label": "landing height equals actual sampler",
+      "pass": true,
+      "id": "aggregates_lake"
+    },
+    {
+      "label": "explicit landmark exploration has supported landing",
+      "pass": true,
+      "id": "senses_lake",
+      "point": {
+        "x": 69.6,
+        "y": 1.0449999570846558,
+        "z": 0.39999999999999947
+      },
+      "seaOverviewExempt": false
+    },
+    {
+      "label": "landing stays within search radius",
+      "pass": true,
+      "id": "senses_lake",
+      "distance": 3.9999999999999996
+    },
+    {
+      "label": "landing height equals actual sampler",
+      "pass": true,
+      "id": "senses_lake"
+    },
+    {
+      "label": "explicit landmark exploration has supported landing",
+      "pass": true,
+      "id": "dependent_origination_court",
+      "point": {
+        "x": 57.6,
+        "y": 1.0200001001358032,
+        "z": 5.4
+      },
+      "seaOverviewExempt": false
+    },
+    {
+      "label": "landing stays within search radius",
+      "pass": true,
+      "id": "dependent_origination_court",
+      "distance": 0
+    },
+    {
+      "label": "landing height equals actual sampler",
+      "pass": true,
+      "id": "dependent_origination_court"
+    },
+    {
+      "label": "explicit landmark exploration has supported landing",
+      "pass": true,
+      "id": "fruition_valley",
+      "point": {
+        "x": 71.2,
+        "y": 3.945195188500133,
+        "z": 13.5
+      },
+      "seaOverviewExempt": false
+    },
+    {
+      "label": "landing stays within search radius",
+      "pass": true,
+      "id": "fruition_valley",
+      "distance": 0
+    },
+    {
+      "label": "landing height equals actual sampler",
+      "pass": true,
+      "id": "fruition_valley"
+    },
+    {
+      "label": "explicit landmark exploration has supported landing",
+      "pass": true,
+      "id": "truth_wheel_ruin",
+      "point": {
+        "x": 51.2,
+        "y": 1.0200001001358032,
+        "z": 20.4
+      },
+      "seaOverviewExempt": false
+    },
+    {
+      "label": "landing stays within search radius",
+      "pass": true,
+      "id": "truth_wheel_ruin",
+      "distance": 2.3999999999999986
+    },
+    {
+      "label": "landing height equals actual sampler",
+      "pass": true,
+      "id": "truth_wheel_ruin"
+    },
+    {
+      "label": "explicit landmark exploration has supported landing",
+      "pass": true,
+      "id": "path_station",
+      "point": {
+        "x": 68,
+        "y": 1.0200001001358032,
+        "z": 24.3
+      },
+      "seaOverviewExempt": false
+    },
+    {
+      "label": "landing stays within search radius",
+      "pass": true,
+      "id": "path_station",
+      "distance": 0
+    },
+    {
+      "label": "landing height equals actual sampler",
+      "pass": true,
+      "id": "path_station"
+    },
+    {
+      "label": "explicit landmark exploration has supported landing",
+      "pass": true,
+      "id": "path_road",
+      "point": {
+        "x": -43.2,
+        "y": 0.9900001287460327,
+        "z": 33
+      },
+      "seaOverviewExempt": false
+    },
+    {
+      "label": "landing stays within search radius",
+      "pass": true,
+      "id": "path_road",
+      "distance": 2
+    },
+    {
+      "label": "landing height equals actual sampler",
+      "pass": true,
+      "id": "path_road"
+    },
+    {
+      "label": "explicit landmark exploration has supported landing",
+      "pass": true,
+      "id": "path_bridge_mindfulness",
+      "point": {
+        "x": -12.8,
+        "y": 1.823900302876324,
+        "z": 36
+      },
+      "seaOverviewExempt": false
+    },
+    {
+      "label": "landing stays within search radius",
+      "pass": true,
+      "id": "path_bridge_mindfulness",
+      "distance": 0
+    },
+    {
+      "label": "landing height equals actual sampler",
+      "pass": true,
+      "id": "path_bridge_mindfulness"
+    },
+    {
+      "label": "explicit landmark exploration has supported landing",
+      "pass": true,
+      "id": "path_bridge_effort_ethics",
+      "point": {
+        "x": 11.2,
+        "y": 1.823900302876324,
+        "z": 36
+      },
+      "seaOverviewExempt": false
+    },
+    {
+      "label": "landing stays within search radius",
+      "pass": true,
+      "id": "path_bridge_effort_ethics",
+      "distance": 0
+    },
+    {
+      "label": "landing height equals actual sampler",
+      "pass": true,
+      "id": "path_bridge_effort_ethics"
+    },
+    {
+      "label": "explicit landmark exploration has supported landing",
+      "pass": true,
+      "id": "path_bridge_concentration",
+      "point": {
+        "x": 35.2,
+        "y": 1.823900302876324,
+        "z": 36
+      },
+      "seaOverviewExempt": false
+    },
+    {
+      "label": "landing stays within search radius",
+      "pass": true,
+      "id": "path_bridge_concentration",
+      "distance": 0
+    },
+    {
+      "label": "landing height equals actual sampler",
+      "pass": true,
+      "id": "path_bridge_concentration"
+    },
+    {
+      "label": "explicit landmark exploration has supported landing",
+      "pass": true,
+      "id": "path_bridge_wisdom",
+      "point": {
+        "x": 59.2,
+        "y": 1.823900302876324,
+        "z": 36
+      },
+      "seaOverviewExempt": false
+    },
+    {
+      "label": "landing stays within search radius",
+      "pass": true,
+      "id": "path_bridge_wisdom",
+      "distance": 0
+    },
+    {
+      "label": "landing height equals actual sampler",
+      "pass": true,
+      "id": "path_bridge_wisdom"
+    },
+    {
+      "label": "all 28 bridge plank samples match actual rendered top",
+      "pass": true,
+      "id": "path_bridge_mindfulness",
+      "maxPlankGap": 5.610285125356995e-8
+    },
+    {
+      "label": "bridge endstone approaches match actual rendered top",
+      "pass": true,
+      "id": "path_bridge_mindfulness",
+      "maxApproachGap": 2.3841857821338408e-8
+    },
+    {
+      "label": "side of bridge remains open water",
+      "pass": true,
+      "id": "path_bridge_mindfulness",
+      "v": -3,
+      "height": null
+    },
+    {
+      "label": "side of bridge remains open water",
+      "pass": true,
+      "id": "path_bridge_mindfulness",
+      "v": 3,
+      "height": null
+    },
+    {
+      "label": "continuous movement crosses bridge onto opposite bank",
+      "pass": true,
+      "id": "path_bridge_mindfulness",
+      "remaining": 1.2967404927621828e-13,
+      "final": {
+        "x": -8.601513893993634,
+        "y": 1.045,
+        "z": 36.36462220213849,
+        "moved": true,
+        "blocked": false,
+        "distance": 0.0599999999999991,
+        "steps": 1
+      }
+    },
+    {
+      "label": "all 28 bridge plank samples match actual rendered top",
+      "pass": true,
+      "id": "path_bridge_effort_ethics",
+      "maxPlankGap": 5.610285125356995e-8
+    },
+    {
+      "label": "bridge endstone approaches match actual rendered top",
+      "pass": true,
+      "id": "path_bridge_effort_ethics",
+      "maxApproachGap": 2.3841857821338408e-8
+    },
+    {
+      "label": "side of bridge remains open water",
+      "pass": true,
+      "id": "path_bridge_effort_ethics",
+      "v": -3,
+      "height": null
+    },
+    {
+      "label": "side of bridge remains open water",
+      "pass": true,
+      "id": "path_bridge_effort_ethics",
+      "v": 3,
+      "height": null
+    },
+    {
+      "label": "continuous movement crosses bridge onto opposite bank",
+      "pass": true,
+      "id": "path_bridge_effort_ethics",
+      "remaining": 1.4210854715202004e-14,
+      "final": {
+        "x": 15.399988431295984,
+        "y": 1.045,
+        "z": 35.948144505097396,
+        "moved": true,
+        "blocked": false,
+        "distance": 0.060000000000000116,
+        "steps": 1
+      }
+    },
+    {
+      "label": "all 28 bridge plank samples match actual rendered top",
+      "pass": true,
+      "id": "path_bridge_concentration",
+      "maxPlankGap": 5.610285125356995e-8
+    },
+    {
+      "label": "bridge endstone approaches match actual rendered top",
+      "pass": true,
+      "id": "path_bridge_concentration",
+      "maxApproachGap": 2.3841857821338408e-8
+    },
+    {
+      "label": "side of bridge remains open water",
+      "pass": true,
+      "id": "path_bridge_concentration",
+      "v": -3,
+      "height": null
+    },
+    {
+      "label": "side of bridge remains open water",
+      "pass": true,
+      "id": "path_bridge_concentration",
+      "v": 3,
+      "height": null
+    },
+    {
+      "label": "continuous movement crosses bridge onto opposite bank",
+      "pass": true,
+      "id": "path_bridge_concentration",
+      "remaining": 2.5579538487363607e-13,
+      "final": {
+        "x": 39.40000000000026,
+        "y": 1.045,
+        "z": 36,
+        "moved": true,
+        "blocked": false,
+        "distance": 0.060000000000002274,
+        "steps": 1
+      }
+    },
+    {
+      "label": "all 28 bridge plank samples match actual rendered top",
+      "pass": true,
+      "id": "path_bridge_wisdom",
+      "maxPlankGap": 5.610285125356995e-8
+    },
+    {
+      "label": "bridge endstone approaches match actual rendered top",
+      "pass": true,
+      "id": "path_bridge_wisdom",
+      "maxApproachGap": 2.3841857821338408e-8
+    },
+    {
+      "label": "side of bridge remains open water",
+      "pass": true,
+      "id": "path_bridge_wisdom",
+      "v": -3,
+      "height": null
+    },
+    {
+      "label": "side of bridge remains open water",
+      "pass": true,
+      "id": "path_bridge_wisdom",
+      "v": 3,
+      "height": null
+    },
+    {
+      "label": "continuous movement crosses bridge onto opposite bank",
+      "pass": true,
+      "id": "path_bridge_wisdom",
+      "remaining": 4.567413805031093e-13,
+      "final": {
+        "x": 63.39453488970666,
+        "y": 1.045,
+        "z": 36.66236938336942,
+        "moved": true,
+        "blocked": false,
+        "distance": 0.05999999999999675,
+        "steps": 1
+      }
+    },
+    {
+      "label": "solid building/ruin interior blocked",
+      "pass": true,
+      "id": "truth_wheel_ruin",
+      "height": null
+    },
+    {
+      "label": "solid building/ruin interior blocked",
+      "pass": true,
+      "id": "recollection_lighthouse",
+      "height": null
+    },
+    {
+      "label": "solid building/ruin interior blocked",
+      "pass": true,
+      "id": "mindfulness_pavilion",
+      "height": null
+    },
+    {
+      "label": "solid building/ruin interior blocked",
+      "pass": true,
+      "id": "path_station",
+      "height": null
+    },
+    {
+      "label": "solid building/ruin interior blocked",
+      "pass": true,
+      "id": "harbor",
+      "height": null
+    },
+    {
+      "label": "walking toward lake stops on supported bank",
+      "pass": true,
+      "start": {
+        "x": -36.8,
+        "y": 1.0200001001358032,
+        "z": 2.5
+      },
+      "end": {
+        "x": -36.8,
+        "y": 1.0449999570846558,
+        "z": 2.76,
+        "moved": false,
+        "blocked": true,
+        "distance": 0,
+        "steps": 2
+      }
+    }
+  ],
+  "water": [
+    {
+      "id": "aggregates_lake",
+      "x": 51.2,
+      "z": -3.6,
+      "height": null
+    },
+    {
+      "id": "senses_lake",
+      "x": 69.6,
+      "z": -3.6,
+      "height": null
+    },
+    {
+      "id": "confidence_lagoon",
+      "x": -36.8,
+      "z": 9,
+      "height": null
+    },
+    {
+      "id": "endeavor_boathouse",
+      "x": 35.2,
+      "z": 8.1,
+      "height": null
+    },
+    {
+      "id": "wholesome_lake",
+      "x": 11.2,
+      "z": 18,
+      "height": null
+    },
+    {
+      "id": "jhana_water_garden",
+      "x": 35.2,
+      "z": 18,
+      "height": null
+    }
+  ],
+  "nearest": [
+    {
+      "id": "harbor",
+      "point": {
+        "x": -67.2,
+        "y": 1.045,
+        "z": -2.3000000000000003
+      },
+      "exempt": false
+    },
+    {
+      "id": "awakening_overview",
+      "point": null,
+      "exempt": true
+    },
+    {
+      "id": "faculties_overview",
+      "point": null,
+      "exempt": true
+    },
+    {
+      "id": "mindfulness-awakening",
+      "point": {
+        "x": -12.8,
+        "y": 0.9800000190734863,
+        "z": -34.2
+      },
+      "exempt": false
+    },
+    {
+      "id": "effort-awakening",
+      "point": {
+        "x": 11.2,
+        "y": 0.9800000190734863,
+        "z": -34.2
+      },
+      "exempt": false
+    },
+    {
+      "id": "concentration-awakening-group",
+      "point": {
+        "x": 35.2,
+        "y": 0.9800000190734863,
+        "z": -34.2
+      },
+      "exempt": false
+    },
+    {
+      "id": "discrimination-awakening",
+      "point": {
+        "x": 59.2,
+        "y": 0.9800000190734863,
+        "z": -34.2
+      },
+      "exempt": false
+    },
+    {
+      "id": "faith-root-power",
+      "point": {
+        "x": -36.8,
+        "y": 0.9800000190734863,
+        "z": -20.7
+      },
+      "exempt": false
+    },
+    {
+      "id": "mindfulness-root-power",
+      "point": {
+        "x": -12.8,
+        "y": 0.9800000190734863,
+        "z": -20.7
+      },
+      "exempt": false
+    },
+    {
+      "id": "effort-root-power",
+      "point": {
+        "x": 11.2,
+        "y": 0.9800000190734863,
+        "z": -20.7
+      },
+      "exempt": false
+    },
+    {
+      "id": "concentration-root-power",
+      "point": {
+        "x": 35.2,
+        "y": 0.9800000190734863,
+        "z": -20.7
+      },
+      "exempt": false
+    },
+    {
+      "id": "wisdom-root-power",
+      "point": {
+        "x": 59.2,
+        "y": 0.9800000190734863,
+        "z": -20.7
+      },
+      "exempt": false
+    },
+    {
+      "id": "recollection_lighthouse",
+      "point": {
+        "x": -36.8,
+        "y": 1.0200001001358032,
+        "z": -2.9
+      },
+      "exempt": false
+    },
+    {
+      "id": "confidence_lagoon",
+      "point": {
+        "x": -36.8,
+        "y": 1.0200001001358032,
+        "z": 15
+      },
+      "exempt": false
+    },
+    {
+      "id": "mindfulness_pavilion",
+      "point": {
+        "x": -12.8,
+        "y": 1.0200001001358032,
+        "z": -0.7000000000000002
+      },
+      "exempt": false
+    },
+    {
+      "id": "inversion_grove",
+      "point": {
+        "x": -12.8,
+        "y": 1.0200001001358032,
+        "z": 13.5
+      },
+      "exempt": false
+    },
+    {
+      "id": "effort_garden",
+      "point": {
+        "x": 11.2,
+        "y": 1.0200001001358032,
+        "z": 3.6
+      },
+      "exempt": false
+    },
+    {
+      "id": "wholesome_lake",
+      "point": {
+        "x": 11.2,
+        "y": 1.0449999570846558,
+        "z": 21.6
+      },
+      "exempt": false
+    },
+    {
+      "id": "breathing_grove",
+      "point": {
+        "x": 35.2,
+        "y": 1.0200001001358032,
+        "z": -4.5
+      },
+      "exempt": false
+    },
+    {
+      "id": "endeavor_boathouse",
+      "point": {
+        "x": 35.2,
+        "y": 1.0449999570846558,
+        "z": 11.299999999999999
+      },
+      "exempt": false
+    },
+    {
+      "id": "jhana_water_garden",
+      "point": {
+        "x": 35.2,
+        "y": 1.0200001001358032,
+        "z": 21.2
+      },
+      "exempt": false
+    },
+    {
+      "id": "aggregates_lake",
+      "point": {
+        "x": 51.2,
+        "y": 1.0200001001358032,
+        "z": 0.39999999999999947
+      },
+      "exempt": false
+    },
+    {
+      "id": "senses_lake",
+      "point": {
+        "x": 69.6,
+        "y": 1.0449999570846558,
+        "z": 0.39999999999999947
+      },
+      "exempt": false
+    },
+    {
+      "id": "dependent_origination_court",
+      "point": {
+        "x": 57.6,
+        "y": 1.0200001001358032,
+        "z": 5.4
+      },
+      "exempt": false
+    },
+    {
+      "id": "fruition_valley",
+      "point": {
+        "x": 71.2,
+        "y": 3.945195188500133,
+        "z": 13.5
+      },
+      "exempt": false
+    },
+    {
+      "id": "truth_wheel_ruin",
+      "point": {
+        "x": 51.2,
+        "y": 1.0200001001358032,
+        "z": 20.4
+      },
+      "exempt": false
+    },
+    {
+      "id": "path_station",
+      "point": {
+        "x": 68,
+        "y": 1.0200001001358032,
+        "z": 24.3
+      },
+      "exempt": false
+    },
+    {
+      "id": "path_road",
+      "point": {
+        "x": -43.2,
+        "y": 0.9900001287460327,
+        "z": 33
+      },
+      "exempt": false
+    },
+    {
+      "id": "path_bridge_mindfulness",
+      "point": {
+        "x": -12.8,
+        "y": 1.823900302876324,
+        "z": 36
+      },
+      "exempt": false
+    },
+    {
+      "id": "path_bridge_effort_ethics",
+      "point": {
+        "x": 11.2,
+        "y": 1.823900302876324,
+        "z": 36
+      },
+      "exempt": false
+    },
+    {
+      "id": "path_bridge_concentration",
+      "point": {
+        "x": 35.2,
+        "y": 1.823900302876324,
+        "z": 36
+      },
+      "exempt": false
+    },
+    {
+      "id": "path_bridge_wisdom",
+      "point": {
+        "x": 59.2,
+        "y": 1.823900302876324,
+        "z": 36
+      },
+      "exempt": false
+    }
+  ],
+  "bridges": [
+    {
+      "id": "path_bridge_mindfulness",
+      "maxPlankGap": 5.610285125356995e-8,
+      "maxApproachGap": 2.3841857821338408e-8,
+      "samples": [
+        {
+          "j": 0,
+          "u": -3.2,
+          "actual": 1.1749999523162842,
+          "sampled": 1.1749999999999998,
+          "gap": 4.7683715642676816e-8
+        },
+        {
+          "j": 1,
+          "u": -2.9629629629629632,
+          "actual": 1.2504603862762451,
+          "sampled": 1.2504603941813994,
+          "gap": 7.905154308929241e-9
+        },
+        {
+          "j": 2,
+          "u": -2.7259259259259263,
+          "actual": 1.3249002695083618,
+          "sampled": 1.3249003159825858,
+          "gap": 4.6474224024706245e-8
+        },
+        {
+          "j": 3,
+          "u": -2.488888888888889,
+          "actual": 1.397313117980957,
+          "sampled": 1.3973130931616846,
+          "gap": 2.4819272415044225e-8
+        },
+        {
+          "j": 4,
+          "u": -2.251851851851852,
+          "actual": 1.4667195081710815,
+          "sampled": 1.4667194671303,
+          "gap": 4.104078143996048e-8
+        },
+        {
+          "j": 5,
+          "u": -2.014814814814815,
+          "actual": 1.5321807861328125,
+          "sampled": 1.5321808357460238,
+          "gap": 4.961321131702334e-8
+        },
+        {
+          "j": 6,
+          "u": -1.777777777777778,
+          "actual": 1.592811942100525,
+          "sampled": 1.5928119462962504,
+          "gap": 4.1957255447755415e-9
+        },
+        {
+          "j": 7,
+          "u": -1.540740740740741,
+          "actual": 1.6477928161621094,
+          "sampled": 1.6477928670224815,
+          "gap": 5.086037213608563e-8
+        },
+        {
+          "j": 8,
+          "u": -1.3037037037037038,
+          "actual": 1.6963800191879272,
+          "sampled": 1.6963800752907783,
+          "gap": 5.610285103152535e-8
+        },
+        {
+          "j": 9,
+          "u": -1.0666666666666669,
+          "actual": 1.7379164695739746,
+          "sampled": 1.737916512459885,
+          "gap": 4.2885910378487324e-8
+        },
+        {
+          "j": 10,
+          "u": -0.8296296296296298,
+          "actual": 1.7718404531478882,
+          "sampled": 1.771840469472178,
+          "gap": 1.6324289919822377e-8
+        },
+        {
+          "j": 11,
+          "u": -0.5925925925925928,
+          "actual": 1.797693133354187,
+          "sampled": 1.7976931830050678,
+          "gap": 4.9650880740159664e-8
+        },
+        {
+          "j": 12,
+          "u": -0.35555555555555574,
+          "actual": 1.8151249885559082,
+          "sampled": 1.815125039457935,
+          "gap": 5.0902026815791146e-8
+        },
+        {
+          "j": 13,
+          "u": -0.11851851851851869,
+          "actual": 1.8239003419876099,
+          "sampled": 1.823900302876324,
+          "gap": 3.911128576561396e-8
+        },
+        {
+          "j": 14,
+          "u": 0.11851851851851834,
+          "actual": 1.8239003419876099,
+          "sampled": 1.823900302876324,
+          "gap": 3.911128576561396e-8
+        },
+        {
+          "j": 15,
+          "u": 0.35555555555555574,
+          "actual": 1.8151249885559082,
+          "sampled": 1.815125039457935,
+          "gap": 5.0902026815791146e-8
+        },
+        {
+          "j": 16,
+          "u": 0.5925925925925924,
+          "actual": 1.797693133354187,
+          "sampled": 1.7976931830050678,
+          "gap": 4.9650880740159664e-8
+        },
+        {
+          "j": 17,
+          "u": 0.8296296296296298,
+          "actual": 1.7718404531478882,
+          "sampled": 1.771840469472178,
+          "gap": 1.6324289919822377e-8
+        },
+        {
+          "j": 18,
+          "u": 1.0666666666666664,
+          "actual": 1.7379164695739746,
+          "sampled": 1.737916512459885,
+          "gap": 4.2885910378487324e-8
+        },
+        {
+          "j": 19,
+          "u": 1.3037037037037038,
+          "actual": 1.6963800191879272,
+          "sampled": 1.6963800752907785,
+          "gap": 5.610285125356995e-8
+        },
+        {
+          "j": 20,
+          "u": 1.5407407407407405,
+          "actual": 1.6477928161621094,
+          "sampled": 1.6477928670224815,
+          "gap": 5.086037213608563e-8
+        },
+        {
+          "j": 21,
+          "u": 1.777777777777778,
+          "actual": 1.592811942100525,
+          "sampled": 1.5928119462962504,
+          "gap": 4.1957255447755415e-9
+        },
+        {
+          "j": 22,
+          "u": 2.0148148148148146,
+          "actual": 1.5321807861328125,
+          "sampled": 1.5321808357460238,
+          "gap": 4.961321131702334e-8
+        },
+        {
+          "j": 23,
+          "u": 2.251851851851852,
+          "actual": 1.4667195081710815,
+          "sampled": 1.4667194671303003,
+          "gap": 4.104078121791588e-8
+        },
+        {
+          "j": 24,
+          "u": 2.488888888888889,
+          "actual": 1.397313117980957,
+          "sampled": 1.3973130931616846,
+          "gap": 2.4819272415044225e-8
+        },
+        {
+          "j": 25,
+          "u": 2.7259259259259263,
+          "actual": 1.3249002695083618,
+          "sampled": 1.324900315982586,
+          "gap": 4.647422424675085e-8
+        },
+        {
+          "j": 26,
+          "u": 2.962962962962963,
+          "actual": 1.2504603862762451,
+          "sampled": 1.2504603941813996,
+          "gap": 7.905154530973846e-9
+        },
+        {
+          "j": 27,
+          "u": 3.2,
+          "actual": 1.1749999523162842,
+          "sampled": 1.1749999999999998,
+          "gap": 4.7683715642676816e-8
+        },
+        {
+          "u": -3.55,
+          "actual": 1.149999976158142,
+          "sampled": 1.15,
+          "gap": 2.3841857821338408e-8
+        },
+        {
+          "u": -3.32,
+          "actual": 1.149999976158142,
+          "sampled": 1.15,
+          "gap": 2.3841857821338408e-8
+        },
+        {
+          "u": 3.32,
+          "actual": 1.149999976158142,
+          "sampled": 1.15,
+          "gap": 2.3841857821338408e-8
+        },
+        {
+          "u": 3.55,
+          "actual": 1.149999976158142,
+          "sampled": 1.15,
+          "gap": 2.3841857821338408e-8
+        }
+      ],
+      "walk": {
+        "start": {
+          "x": -16.998486106006467,
+          "z": 36.59013865538006
+        },
+        "end": {
+          "x": -8.601513893993536,
+          "z": 36.364622202138406
+        },
+        "remaining": 1.2967404927621828e-13,
+        "steps": 140,
+        "blockedFrames": 0
+      }
+    },
+    {
+      "id": "path_bridge_effort_ethics",
+      "maxPlankGap": 5.610285125356995e-8,
+      "maxApproachGap": 2.3841857821338408e-8,
+      "samples": [
+        {
+          "j": 0,
+          "u": -3.2,
+          "actual": 1.1749999523162842,
+          "sampled": 1.1749999999999998,
+          "gap": 4.7683715642676816e-8
+        },
+        {
+          "j": 1,
+          "u": -2.9629629629629632,
+          "actual": 1.2504603862762451,
+          "sampled": 1.2504603941813994,
+          "gap": 7.905154308929241e-9
+        },
+        {
+          "j": 2,
+          "u": -2.7259259259259263,
+          "actual": 1.3249002695083618,
+          "sampled": 1.3249003159825858,
+          "gap": 4.6474224024706245e-8
+        },
+        {
+          "j": 3,
+          "u": -2.488888888888889,
+          "actual": 1.397313117980957,
+          "sampled": 1.3973130931616846,
+          "gap": 2.4819272415044225e-8
+        },
+        {
+          "j": 4,
+          "u": -2.251851851851852,
+          "actual": 1.4667195081710815,
+          "sampled": 1.4667194671303,
+          "gap": 4.104078143996048e-8
+        },
+        {
+          "j": 5,
+          "u": -2.014814814814815,
+          "actual": 1.5321807861328125,
+          "sampled": 1.5321808357460238,
+          "gap": 4.961321131702334e-8
+        },
+        {
+          "j": 6,
+          "u": -1.777777777777778,
+          "actual": 1.592811942100525,
+          "sampled": 1.5928119462962504,
+          "gap": 4.1957255447755415e-9
+        },
+        {
+          "j": 7,
+          "u": -1.540740740740741,
+          "actual": 1.6477928161621094,
+          "sampled": 1.6477928670224815,
+          "gap": 5.086037213608563e-8
+        },
+        {
+          "j": 8,
+          "u": -1.3037037037037038,
+          "actual": 1.6963800191879272,
+          "sampled": 1.6963800752907783,
+          "gap": 5.610285103152535e-8
+        },
+        {
+          "j": 9,
+          "u": -1.0666666666666669,
+          "actual": 1.7379164695739746,
+          "sampled": 1.737916512459885,
+          "gap": 4.2885910378487324e-8
+        },
+        {
+          "j": 10,
+          "u": -0.8296296296296298,
+          "actual": 1.7718404531478882,
+          "sampled": 1.771840469472178,
+          "gap": 1.6324289919822377e-8
+        },
+        {
+          "j": 11,
+          "u": -0.5925925925925928,
+          "actual": 1.797693133354187,
+          "sampled": 1.7976931830050678,
+          "gap": 4.9650880740159664e-8
+        },
+        {
+          "j": 12,
+          "u": -0.35555555555555574,
+          "actual": 1.8151249885559082,
+          "sampled": 1.815125039457935,
+          "gap": 5.0902026815791146e-8
+        },
+        {
+          "j": 13,
+          "u": -0.11851851851851869,
+          "actual": 1.8239003419876099,
+          "sampled": 1.823900302876324,
+          "gap": 3.911128576561396e-8
+        },
+        {
+          "j": 14,
+          "u": 0.11851851851851834,
+          "actual": 1.8239003419876099,
+          "sampled": 1.823900302876324,
+          "gap": 3.911128576561396e-8
+        },
+        {
+          "j": 15,
+          "u": 0.35555555555555574,
+          "actual": 1.8151249885559082,
+          "sampled": 1.815125039457935,
+          "gap": 5.0902026815791146e-8
+        },
+        {
+          "j": 16,
+          "u": 0.5925925925925924,
+          "actual": 1.797693133354187,
+          "sampled": 1.7976931830050678,
+          "gap": 4.9650880740159664e-8
+        },
+        {
+          "j": 17,
+          "u": 0.8296296296296298,
+          "actual": 1.7718404531478882,
+          "sampled": 1.771840469472178,
+          "gap": 1.6324289919822377e-8
+        },
+        {
+          "j": 18,
+          "u": 1.0666666666666664,
+          "actual": 1.7379164695739746,
+          "sampled": 1.737916512459885,
+          "gap": 4.2885910378487324e-8
+        },
+        {
+          "j": 19,
+          "u": 1.3037037037037038,
+          "actual": 1.6963800191879272,
+          "sampled": 1.6963800752907785,
+          "gap": 5.610285125356995e-8
+        },
+        {
+          "j": 20,
+          "u": 1.5407407407407405,
+          "actual": 1.6477928161621094,
+          "sampled": 1.6477928670224815,
+          "gap": 5.086037213608563e-8
+        },
+        {
+          "j": 21,
+          "u": 1.777777777777778,
+          "actual": 1.592811942100525,
+          "sampled": 1.5928119462962504,
+          "gap": 4.1957255447755415e-9
+        },
+        {
+          "j": 22,
+          "u": 2.0148148148148146,
+          "actual": 1.5321807861328125,
+          "sampled": 1.5321808357460238,
+          "gap": 4.961321131702334e-8
+        },
+        {
+          "j": 23,
+          "u": 2.251851851851852,
+          "actual": 1.4667195081710815,
+          "sampled": 1.4667194671303003,
+          "gap": 4.104078121791588e-8
+        },
+        {
+          "j": 24,
+          "u": 2.488888888888889,
+          "actual": 1.397313117980957,
+          "sampled": 1.3973130931616846,
+          "gap": 2.4819272415044225e-8
+        },
+        {
+          "j": 25,
+          "u": 2.7259259259259263,
+          "actual": 1.3249002695083618,
+          "sampled": 1.324900315982586,
+          "gap": 4.647422424675085e-8
+        },
+        {
+          "j": 26,
+          "u": 2.962962962962963,
+          "actual": 1.2504603862762451,
+          "sampled": 1.2504603941813996,
+          "gap": 7.905154530973846e-9
+        },
+        {
+          "j": 27,
+          "u": 3.2,
+          "actual": 1.1749999523162842,
+          "sampled": 1.1749999999999998,
+          "gap": 4.7683715642676816e-8
+        },
+        {
+          "u": -3.55,
+          "actual": 1.149999976158142,
+          "sampled": 1.15,
+          "gap": 2.3841857821338408e-8
+        },
+        {
+          "u": -3.32,
+          "actual": 1.149999976158142,
+          "sampled": 1.15,
+          "gap": 2.3841857821338408e-8
+        },
+        {
+          "u": 3.32,
+          "actual": 1.149999976158142,
+          "sampled": 1.15,
+          "gap": 2.3841857821338408e-8
+        },
+        {
+          "u": 3.55,
+          "actual": 1.149999976158142,
+          "sampled": 1.15,
+          "gap": 2.3841857821338408e-8
+        }
+      ],
+      "walk": {
+        "start": {
+          "x": 7.000011568704029,
+          "z": 35.96786018211029
+        },
+        "end": {
+          "x": 15.39998843129597,
+          "z": 35.948144505097396
+        },
+        "remaining": 1.4210854715202004e-14,
+        "steps": 140,
+        "blockedFrames": 0
+      }
+    },
+    {
+      "id": "path_bridge_concentration",
+      "maxPlankGap": 5.610285125356995e-8,
+      "maxApproachGap": 2.3841857821338408e-8,
+      "samples": [
+        {
+          "j": 0,
+          "u": -3.2,
+          "actual": 1.1749999523162842,
+          "sampled": 1.1749999999999998,
+          "gap": 4.7683715642676816e-8
+        },
+        {
+          "j": 1,
+          "u": -2.9629629629629632,
+          "actual": 1.2504603862762451,
+          "sampled": 1.2504603941813994,
+          "gap": 7.905154308929241e-9
+        },
+        {
+          "j": 2,
+          "u": -2.7259259259259263,
+          "actual": 1.3249002695083618,
+          "sampled": 1.3249003159825858,
+          "gap": 4.6474224024706245e-8
+        },
+        {
+          "j": 3,
+          "u": -2.488888888888889,
+          "actual": 1.397313117980957,
+          "sampled": 1.3973130931616846,
+          "gap": 2.4819272415044225e-8
+        },
+        {
+          "j": 4,
+          "u": -2.251851851851852,
+          "actual": 1.4667195081710815,
+          "sampled": 1.4667194671303,
+          "gap": 4.104078143996048e-8
+        },
+        {
+          "j": 5,
+          "u": -2.014814814814815,
+          "actual": 1.5321807861328125,
+          "sampled": 1.5321808357460238,
+          "gap": 4.961321131702334e-8
+        },
+        {
+          "j": 6,
+          "u": -1.777777777777778,
+          "actual": 1.592811942100525,
+          "sampled": 1.5928119462962504,
+          "gap": 4.1957255447755415e-9
+        },
+        {
+          "j": 7,
+          "u": -1.540740740740741,
+          "actual": 1.6477928161621094,
+          "sampled": 1.6477928670224815,
+          "gap": 5.086037213608563e-8
+        },
+        {
+          "j": 8,
+          "u": -1.3037037037037038,
+          "actual": 1.6963800191879272,
+          "sampled": 1.6963800752907783,
+          "gap": 5.610285103152535e-8
+        },
+        {
+          "j": 9,
+          "u": -1.0666666666666669,
+          "actual": 1.7379164695739746,
+          "sampled": 1.737916512459885,
+          "gap": 4.2885910378487324e-8
+        },
+        {
+          "j": 10,
+          "u": -0.8296296296296298,
+          "actual": 1.7718404531478882,
+          "sampled": 1.771840469472178,
+          "gap": 1.6324289919822377e-8
+        },
+        {
+          "j": 11,
+          "u": -0.5925925925925928,
+          "actual": 1.797693133354187,
+          "sampled": 1.7976931830050678,
+          "gap": 4.9650880740159664e-8
+        },
+        {
+          "j": 12,
+          "u": -0.35555555555555574,
+          "actual": 1.8151249885559082,
+          "sampled": 1.815125039457935,
+          "gap": 5.0902026815791146e-8
+        },
+        {
+          "j": 13,
+          "u": -0.11851851851851869,
+          "actual": 1.8239003419876099,
+          "sampled": 1.823900302876324,
+          "gap": 3.911128576561396e-8
+        },
+        {
+          "j": 14,
+          "u": 0.11851851851851834,
+          "actual": 1.8239003419876099,
+          "sampled": 1.823900302876324,
+          "gap": 3.911128576561396e-8
+        },
+        {
+          "j": 15,
+          "u": 0.35555555555555574,
+          "actual": 1.8151249885559082,
+          "sampled": 1.815125039457935,
+          "gap": 5.0902026815791146e-8
+        },
+        {
+          "j": 16,
+          "u": 0.5925925925925924,
+          "actual": 1.797693133354187,
+          "sampled": 1.7976931830050678,
+          "gap": 4.9650880740159664e-8
+        },
+        {
+          "j": 17,
+          "u": 0.8296296296296298,
+          "actual": 1.7718404531478882,
+          "sampled": 1.771840469472178,
+          "gap": 1.6324289919822377e-8
+        },
+        {
+          "j": 18,
+          "u": 1.0666666666666664,
+          "actual": 1.7379164695739746,
+          "sampled": 1.737916512459885,
+          "gap": 4.2885910378487324e-8
+        },
+        {
+          "j": 19,
+          "u": 1.3037037037037038,
+          "actual": 1.6963800191879272,
+          "sampled": 1.6963800752907785,
+          "gap": 5.610285125356995e-8
+        },
+        {
+          "j": 20,
+          "u": 1.5407407407407405,
+          "actual": 1.6477928161621094,
+          "sampled": 1.6477928670224815,
+          "gap": 5.086037213608563e-8
+        },
+        {
+          "j": 21,
+          "u": 1.777777777777778,
+          "actual": 1.592811942100525,
+          "sampled": 1.5928119462962504,
+          "gap": 4.1957255447755415e-9
+        },
+        {
+          "j": 22,
+          "u": 2.0148148148148146,
+          "actual": 1.5321807861328125,
+          "sampled": 1.5321808357460238,
+          "gap": 4.961321131702334e-8
+        },
+        {
+          "j": 23,
+          "u": 2.251851851851852,
+          "actual": 1.4667195081710815,
+          "sampled": 1.4667194671303003,
+          "gap": 4.104078121791588e-8
+        },
+        {
+          "j": 24,
+          "u": 2.488888888888889,
+          "actual": 1.397313117980957,
+          "sampled": 1.3973130931616846,
+          "gap": 2.4819272415044225e-8
+        },
+        {
+          "j": 25,
+          "u": 2.7259259259259263,
+          "actual": 1.3249002695083618,
+          "sampled": 1.324900315982586,
+          "gap": 4.647422424675085e-8
+        },
+        {
+          "j": 26,
+          "u": 2.962962962962963,
+          "actual": 1.2504603862762451,
+          "sampled": 1.2504603941813996,
+          "gap": 7.905154530973846e-9
+        },
+        {
+          "j": 27,
+          "u": 3.2,
+          "actual": 1.1749999523162842,
+          "sampled": 1.1749999999999998,
+          "gap": 4.7683715642676816e-8
+        },
+        {
+          "u": -3.55,
+          "actual": 1.149999976158142,
+          "sampled": 1.15,
+          "gap": 2.3841857821338408e-8
+        },
+        {
+          "u": -3.32,
+          "actual": 1.149999976158142,
+          "sampled": 1.15,
+          "gap": 2.3841857821338408e-8
+        },
+        {
+          "u": 3.32,
+          "actual": 1.149999976158142,
+          "sampled": 1.15,
+          "gap": 2.3841857821338408e-8
+        },
+        {
+          "u": 3.55,
+          "actual": 1.149999976158142,
+          "sampled": 1.15,
+          "gap": 2.3841857821338408e-8
+        }
+      ],
+      "walk": {
+        "start": {
+          "x": 31.000000000000004,
+          "z": 36
+        },
+        "end": {
+          "x": 39.400000000000006,
+          "z": 36
+        },
+        "remaining": 2.5579538487363607e-13,
+        "steps": 140,
+        "blockedFrames": 0
+      }
+    },
+    {
+      "id": "path_bridge_wisdom",
+      "maxPlankGap": 5.610285125356995e-8,
+      "maxApproachGap": 2.3841857821338408e-8,
+      "samples": [
+        {
+          "j": 0,
+          "u": -3.2,
+          "actual": 1.1749999523162842,
+          "sampled": 1.1749999999999998,
+          "gap": 4.7683715642676816e-8
+        },
+        {
+          "j": 1,
+          "u": -2.9629629629629632,
+          "actual": 1.2504603862762451,
+          "sampled": 1.2504603941813994,
+          "gap": 7.905154308929241e-9
+        },
+        {
+          "j": 2,
+          "u": -2.7259259259259263,
+          "actual": 1.3249002695083618,
+          "sampled": 1.3249003159825858,
+          "gap": 4.6474224024706245e-8
+        },
+        {
+          "j": 3,
+          "u": -2.488888888888889,
+          "actual": 1.397313117980957,
+          "sampled": 1.3973130931616846,
+          "gap": 2.4819272415044225e-8
+        },
+        {
+          "j": 4,
+          "u": -2.251851851851852,
+          "actual": 1.4667195081710815,
+          "sampled": 1.4667194671303,
+          "gap": 4.104078143996048e-8
+        },
+        {
+          "j": 5,
+          "u": -2.014814814814815,
+          "actual": 1.5321807861328125,
+          "sampled": 1.5321808357460238,
+          "gap": 4.961321131702334e-8
+        },
+        {
+          "j": 6,
+          "u": -1.777777777777778,
+          "actual": 1.592811942100525,
+          "sampled": 1.5928119462962504,
+          "gap": 4.1957255447755415e-9
+        },
+        {
+          "j": 7,
+          "u": -1.540740740740741,
+          "actual": 1.6477928161621094,
+          "sampled": 1.6477928670224815,
+          "gap": 5.086037213608563e-8
+        },
+        {
+          "j": 8,
+          "u": -1.3037037037037038,
+          "actual": 1.6963800191879272,
+          "sampled": 1.6963800752907783,
+          "gap": 5.610285103152535e-8
+        },
+        {
+          "j": 9,
+          "u": -1.0666666666666669,
+          "actual": 1.7379164695739746,
+          "sampled": 1.737916512459885,
+          "gap": 4.2885910378487324e-8
+        },
+        {
+          "j": 10,
+          "u": -0.8296296296296298,
+          "actual": 1.7718404531478882,
+          "sampled": 1.771840469472178,
+          "gap": 1.6324289919822377e-8
+        },
+        {
+          "j": 11,
+          "u": -0.5925925925925928,
+          "actual": 1.797693133354187,
+          "sampled": 1.7976931830050678,
+          "gap": 4.9650880740159664e-8
+        },
+        {
+          "j": 12,
+          "u": -0.35555555555555574,
+          "actual": 1.8151249885559082,
+          "sampled": 1.815125039457935,
+          "gap": 5.0902026815791146e-8
+        },
+        {
+          "j": 13,
+          "u": -0.11851851851851869,
+          "actual": 1.8239003419876099,
+          "sampled": 1.823900302876324,
+          "gap": 3.911128576561396e-8
+        },
+        {
+          "j": 14,
+          "u": 0.11851851851851834,
+          "actual": 1.8239003419876099,
+          "sampled": 1.823900302876324,
+          "gap": 3.911128576561396e-8
+        },
+        {
+          "j": 15,
+          "u": 0.35555555555555574,
+          "actual": 1.8151249885559082,
+          "sampled": 1.815125039457935,
+          "gap": 5.0902026815791146e-8
+        },
+        {
+          "j": 16,
+          "u": 0.5925925925925924,
+          "actual": 1.797693133354187,
+          "sampled": 1.7976931830050678,
+          "gap": 4.9650880740159664e-8
+        },
+        {
+          "j": 17,
+          "u": 0.8296296296296298,
+          "actual": 1.7718404531478882,
+          "sampled": 1.771840469472178,
+          "gap": 1.6324289919822377e-8
+        },
+        {
+          "j": 18,
+          "u": 1.0666666666666664,
+          "actual": 1.7379164695739746,
+          "sampled": 1.737916512459885,
+          "gap": 4.2885910378487324e-8
+        },
+        {
+          "j": 19,
+          "u": 1.3037037037037038,
+          "actual": 1.6963800191879272,
+          "sampled": 1.6963800752907785,
+          "gap": 5.610285125356995e-8
+        },
+        {
+          "j": 20,
+          "u": 1.5407407407407405,
+          "actual": 1.6477928161621094,
+          "sampled": 1.6477928670224815,
+          "gap": 5.086037213608563e-8
+        },
+        {
+          "j": 21,
+          "u": 1.777777777777778,
+          "actual": 1.592811942100525,
+          "sampled": 1.5928119462962504,
+          "gap": 4.1957255447755415e-9
+        },
+        {
+          "j": 22,
+          "u": 2.0148148148148146,
+          "actual": 1.5321807861328125,
+          "sampled": 1.5321808357460238,
+          "gap": 4.961321131702334e-8
+        },
+        {
+          "j": 23,
+          "u": 2.251851851851852,
+          "actual": 1.4667195081710815,
+          "sampled": 1.4667194671303003,
+          "gap": 4.104078121791588e-8
+        },
+        {
+          "j": 24,
+          "u": 2.488888888888889,
+          "actual": 1.397313117980957,
+          "sampled": 1.3973130931616846,
+          "gap": 2.4819272415044225e-8
+        },
+        {
+          "j": 25,
+          "u": 2.7259259259259263,
+          "actual": 1.3249002695083618,
+          "sampled": 1.324900315982586,
+          "gap": 4.647422424675085e-8
+        },
+        {
+          "j": 26,
+          "u": 2.962962962962963,
+          "actual": 1.2504603862762451,
+          "sampled": 1.2504603941813996,
+          "gap": 7.905154530973846e-9
+        },
+        {
+          "j": 27,
+          "u": 3.2,
+          "actual": 1.1749999523162842,
+          "sampled": 1.1749999999999998,
+          "gap": 4.7683715642676816e-8
+        },
+        {
+          "u": -3.55,
+          "actual": 1.149999976158142,
+          "sampled": 1.15,
+          "gap": 2.3841857821338408e-8
+        },
+        {
+          "u": -3.32,
+          "actual": 1.149999976158142,
+          "sampled": 1.15,
+          "gap": 2.3841857821338408e-8
+        },
+        {
+          "u": 3.32,
+          "actual": 1.149999976158142,
+          "sampled": 1.15,
+          "gap": 2.3841857821338408e-8
+        },
+        {
+          "u": 3.55,
+          "actual": 1.149999976158142,
+          "sampled": 1.15,
+          "gap": 2.3841857821338408e-8
+        }
+      ],
+      "walk": {
+        "start": {
+          "x": 55.00546511029289,
+          "z": 36.23399077031911
+        },
+        "end": {
+          "x": 63.39453488970712,
+          "z": 36.662369383369466
+        },
+        "remaining": 4.567413805031093e-13,
+        "steps": 140,
+        "blockedFrames": 0
+      }
+    }
+  ],
+  "errors": []
+}

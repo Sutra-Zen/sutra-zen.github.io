@@ -1,0 +1,978 @@
+{
+  "result": "pass",
+  "baseline": "7c30d2890ce4d6f95b9a611525797e2d2a1ac111",
+  "head": "7c30d2890ce4d6f95b9a611525797e2d2a1ac111",
+  "branch": "feat/integrated-exploration",
+  "timestampUTC": "2026-12-01T00:15:10Z",
+  "scopeSHA256": "e83f1c86cbe5f15f9a70d7154164ce6d82d309d65059426db14a838cd8f74c7a",
+  "reviewedScope": {
+    "semanticPaths": [
+      "play/navigation.js",
+      "play/title-screen.js",
+      "play/title-screen.css",
+      "play/game-ui-text.js",
+      "play/game-shell.js",
+      "play/game-shell.css",
+      "play/navigation.css",
+      "play/audio/music.js",
+      "play/prologue/prologue.js",
+      "play/opening/opening.js",
+      "play/city/city.js",
+      "play/visual-v2/shelf.js",
+      "play/collection/reader-bridge.js",
+      "play/worldmap-v4/worldmap.js",
+      "play/worldmap-v4/index.html",
+      "play/worldmap-v4/worldmap.css",
+      "game/index.html",
+      "game3D/preview.js",
+      "game3D/preview.css",
+      "game3D/index.html",
+      "game3D/art-study/index.html",
+      "game3D/journey.js",
+      "game3D/art-study/landmarks.js",
+      "game3D/art-study/environment.js"
+    ],
+    "documentationPaths": [
+      "docs/PROJECT.md",
+      "docs/HANDOFF.md",
+      "game3D/README.md",
+      "game3D/art-study/README.md"
+    ],
+    "newFiles": [
+      "play/map-mode.js",
+      "game3D/exploration.js",
+      "game3D/exploration.css",
+      "game3D/walk-ground.js",
+      "game3D/art-study/lake-gardens.js",
+      "game3D/art-study/conditions-court.js",
+      "docs/integrated-exploration-validation.json"
+    ],
+    "evidencePrefix": "game3D/review/integrated-exploration/"
+  },
+  "semantic": [
+    {
+      "path": "game/index.html",
+      "SHA256": "f5f6a60beb0c49d94a168ac825dd0aee6d1852fc8763470a8bec5f1d4ec1ad66"
+    },
+    {
+      "path": "game3D/art-study/environment.js",
+      "SHA256": "4710ee0686df55cac8265d86fa0c32c15869c1fbbe0ce12cb75c4483a4f88d4f"
+    },
+    {
+      "path": "game3D/art-study/index.html",
+      "SHA256": "64ca4105807a082ee14ecb14147bbf017dce9ab49f5662f8dcc157ffd5ab6c51"
+    },
+    {
+      "path": "game3D/art-study/landmarks.js",
+      "SHA256": "169b6111b4807efc8134b417f452aec32fcc3723b918701a616bbe2b737515fe"
+    },
+    {
+      "path": "game3D/index.html",
+      "SHA256": "f717cf89e8ab7e34e620f47e65b57afd594af9d46e4d3d70e57cd04daaa2a71a"
+    },
+    {
+      "path": "game3D/journey.js",
+      "SHA256": "83e169a07cec1e2d58ec354ae5b79c952c0eea9838f6f66006e33221d907d993"
+    },
+    {
+      "path": "game3D/preview.css",
+      "SHA256": "4e04b6d4c7121c702adae8ac7475e0c820fdda99444effb99cd43e3494e20594"
+    },
+    {
+      "path": "game3D/preview.js",
+      "SHA256": "a95811bdff60ac8393665c2185f7b03fbeb06ab167e8664d228533754ffab2bb"
+    },
+    {
+      "path": "play/audio/music.js",
+      "SHA256": "aba1ee5e7a02dc99d6344f4f31a0c3aea6dfa20bcff75258551c64f0554749a3"
+    },
+    {
+      "path": "play/city/city.js",
+      "SHA256": "9776aeba87f07e56439c002b277710864b1620f5e834aa82c5d308ef19cf1823"
+    },
+    {
+      "path": "play/collection/reader-bridge.js",
+      "SHA256": "8c58f035d9f0f991417bd0934f6c9bd767b9dc0dbedcaeede8dbf5247b97ef55"
+    },
+    {
+      "path": "play/game-shell.css",
+      "SHA256": "35aa832b3e752b38e75a60a4538abdb5d2ef9a21d0589ce2516356e1053d85cb"
+    },
+    {
+      "path": "play/game-shell.js",
+      "SHA256": "085926f31a2439f5d8012a60fe1be934e4048fb85aa6e0cfc6e03e3bc38ee6aa"
+    },
+    {
+      "path": "play/game-ui-text.js",
+      "SHA256": "c8a7d02b15ac9e025483de710d3f3e8f59ac7d1572cfbe5b0e474147abb9813d"
+    },
+    {
+      "path": "play/navigation.css",
+      "SHA256": "acf27087fd4a6e8f5b199cc3888ca3a57c8562e71571a72f58811f62b7c53aab"
+    },
+    {
+      "path": "play/navigation.js",
+      "SHA256": "d66f5b9daf946069725acc63e18a8e82ee82711ea1922c20dd7eb206cc12681d"
+    },
+    {
+      "path": "play/opening/opening.js",
+      "SHA256": "ebb1b0ae88b7188e1dcfdf258e22503b7be389687da89132a707c261ef8f7aad"
+    },
+    {
+      "path": "play/prologue/prologue.js",
+      "SHA256": "a83ac37fa64fcb94e61bcb5bfd3bea53079171708cbda5b9d73ebc5a868bf4d7"
+    },
+    {
+      "path": "play/title-screen.css",
+      "SHA256": "2b9fb8d8d7cd4e1215f368713c4399bc2a56f8dfde46fba6318f7a844149516c"
+    },
+    {
+      "path": "play/title-screen.js",
+      "SHA256": "e1272852bdd93c0bb6617eddde9296f37633046d37433b73bd7a7b42f0673179"
+    },
+    {
+      "path": "play/visual-v2/shelf.js",
+      "SHA256": "60e75d151bdb2a0abf343d98b79860b006c8f6b607c4b31593e3ed0126361a32"
+    },
+    {
+      "path": "play/worldmap-v4/index.html",
+      "SHA256": "47da45f6c3823ee0362e4910c6c175e7ebccd55ff1e9e33f21c12fd1f075115f"
+    },
+    {
+      "path": "play/worldmap-v4/worldmap.css",
+      "SHA256": "1df74bf0f1d03d22a751f1fc2c4b3cc13382920f5f9d67b13b4d41a7f69cadb2"
+    },
+    {
+      "path": "play/worldmap-v4/worldmap.js",
+      "SHA256": "4bce14298b3cfae7d0248d20ddbf7f9c240eb746feb82c9200fcf5ce4e78bd8c"
+    }
+  ],
+  "documentation": [
+    {
+      "path": "docs/HANDOFF.md",
+      "SHA256": "e168a1da777f410a2fa09980769f851b5a83c7e8e6c7f999e6777f1dd55f39df"
+    },
+    {
+      "path": "docs/PROJECT.md",
+      "SHA256": "479b009b50ea63fb6a74d4e367ae78f4cbb99d5faad7e0b6a7cc66ec4d5be040"
+    },
+    {
+      "path": "game3D/README.md",
+      "SHA256": "79831cb621b7393af8a727ef11885e8cb4ed035b9c8a49123c41349d69009dd6"
+    },
+    {
+      "path": "game3D/art-study/README.md",
+      "SHA256": "b0d95592bd3e79476e21fc8db9705be2018df3286914d5d238e01b41b073eeea"
+    }
+  ],
+  "cacheOnly": [
+    {
+      "path": "anapana/book/index.html",
+      "category": "original-books-guides-scripture",
+      "baselineSHA256": "4687972662794300716c52354afaad67b96aa0f359ee92d27ce77cc52a73dad2",
+      "currentSHA256": "dbc00c2d752971544f75a7fd5f815f9b7dfbdb641432c34c2bb58d9beb4f8f8e"
+    },
+    {
+      "path": "eightfold-path/book/index.html",
+      "category": "original-books-guides-scripture",
+      "baselineSHA256": "6cc4e22bce3ff3d88a466ba081baaf1a6354e757b8ad822ec7a05689790c7e02",
+      "currentSHA256": "9805a296f326d441c2c5b62de390fb3b6341625a53aad71693493dfac548b303"
+    },
+    {
+      "path": "five-aggregates/book/index.html",
+      "category": "original-books-guides-scripture",
+      "baselineSHA256": "a43ae39338f2e831f09515907bdbf626e6b3bf400d090a1ab01f5137a52f1b19",
+      "currentSHA256": "58768b0be98c52f094673217e235e55738e080cc700ec16abd171f5ae49eaae0"
+    },
+    {
+      "path": "five-roots-powers/book/index.html",
+      "category": "original-books-guides-scripture",
+      "baselineSHA256": "b6773b641b193d33d3fad6b2d1379ec42b662d95a4c89a46e793ecfee29f910a",
+      "currentSHA256": "d703fc2e9d84ce958dcf86c4656afb2035a09abd4c645cb228344ad9d737f411"
+    },
+    {
+      "path": "four-fruits-ten-fetters/book/index.html",
+      "category": "original-books-guides-scripture",
+      "baselineSHA256": "df4a1ae137b912131d4bec50b32c6f18d5b5cd53a3ceee360ff607e6f2e79d21",
+      "currentSHA256": "d6215f047270e23559b9dc36a7426fc09a7c3e2f1a4d3d31cb7834bc523aab1a"
+    },
+    {
+      "path": "four-jhanas/book/index.html",
+      "category": "original-books-guides-scripture",
+      "baselineSHA256": "02398f513ce1dcd8fd3cee87d96f862c9402b30fe321acc8b5f1fd280ab19b0f",
+      "currentSHA256": "854d332477370d2aa143ade980913713ac94c5574753a101ed70eff5a76b893d"
+    },
+    {
+      "path": "four-purities-six-recollections/book/index.html",
+      "category": "original-books-guides-scripture",
+      "baselineSHA256": "8180f2e9b10175f53427cd0f8f6e1d85dd2a95ca174aa680e254e3959cb0e2d1",
+      "currentSHA256": "56544d908cff6a2d344451d8687caa3f865bee46f92c0b717f4b0bacb73ac497"
+    },
+    {
+      "path": "four-truths/book/index.html",
+      "category": "original-books-guides-scripture",
+      "baselineSHA256": "92cab4a597d604df7a4d99471fb181dec70a712ae1e805dbdcedff3ed3ecacde",
+      "currentSHA256": "7b872e5480c95bae82e1470e77c04a9570053059ab469452300d6c1110f8d411"
+    },
+    {
+      "path": "game3D/art-study/boot.js",
+      "category": "3D-protected-model-art-helper",
+      "baselineSHA256": "3ab6080ad54baf6d404fc4fdf13e487aac8f3cc86896756a7847bb5a29f23fc5",
+      "currentSHA256": "061d554760da158c5f12cbcbbd89b9c6d23b465589ea8fc8491bad99c4ea4a85"
+    },
+    {
+      "path": "game3D/art-study/scenic-terrain.js",
+      "category": "3D-protected-model-art-helper",
+      "baselineSHA256": "12bb9c9d75143def8e7d0ee6f2ff5746b631f476894a907d07445f7c702ca548",
+      "currentSHA256": "10b9733be92a2692088925199e59597c9ad0de3846d24b94caad86fecad89110"
+    },
+    {
+      "path": "game3D/boot.js",
+      "category": "3D-protected-model-art-helper",
+      "baselineSHA256": "b2ff31b597354f37d86fc880e593347d343ea5049d81d882d6915805580df4ce",
+      "currentSHA256": "3366996cf73bdb3595490028d6ec2d99238f5bef9aa5ee0b513ed790f5ddc19c"
+    },
+    {
+      "path": "iddhipada/book/index.html",
+      "category": "original-books-guides-scripture",
+      "baselineSHA256": "e28f39e7927196cbc7cbc1f61eef956c0f73c569a9b21414e630a2441a7fd7d0",
+      "currentSHA256": "be85b4e7b7d1839c31b5b7232e38ba253b82aebc45f56f389aaa1a0994bcae26"
+    },
+    {
+      "path": "mindfulness/book/index.html",
+      "category": "original-books-guides-scripture",
+      "baselineSHA256": "db367a3fa54fb187f3b1e1c0fcc540cfbfa22f0e03ac8f577bdc2f88c0a8b4b8",
+      "currentSHA256": "c8fa7c98fc2d795192b8026831af957ba4ba34f32ba0a85a451f93c6c14a1e78"
+    },
+    {
+      "path": "play/app.js",
+      "category": "other-2D-game",
+      "baselineSHA256": "8e30915d2c7f414cc2a19ee598dadd2bcdeb6349f555c263d0f60c9fcd871a24",
+      "currentSHA256": "b88fc4b6f1f539c551477d79c41e41bca00f5f606237e05cd4dc210bc58e9079"
+    },
+    {
+      "path": "play/city.js",
+      "category": "other-2D-game",
+      "baselineSHA256": "500203950be16c2bba13febd8b664bd48bbe832bddf2059b8bdc29cf3c268fa1",
+      "currentSHA256": "5906db6f77009aa14f67e21d42dbf381d9029d9858f33cdf2ce150502429048d"
+    },
+    {
+      "path": "play/city/index.html",
+      "category": "other-2D-game",
+      "baselineSHA256": "2ab56e30dd6b9e6dc5953aed2046b6687915cd3f33ad1e50f80653ac76f7e5c7",
+      "currentSHA256": "ae5626641b46b10453f83d8e347a83e834e02a439721092f7b01c0b29f383d5c"
+    },
+    {
+      "path": "play/city/inspection.html",
+      "category": "other-2D-game",
+      "baselineSHA256": "873c7c13b4cb931e8920fd7d168b8b88354d814473a0613cc0246602d4bfc1fc",
+      "currentSHA256": "06716d669a13b6a1455db49ba68225a95fe1093e17e8d659f38b9b9b1cfc750e"
+    },
+    {
+      "path": "play/city/inspection.js",
+      "category": "other-2D-game",
+      "baselineSHA256": "a644714d2c662edb45f7829cd8fb90d0ea98d82808f080f0260e8428d8047c6d",
+      "currentSHA256": "c2c0b3fcdf1ddcfcc3e5319de598a82c300f9e5add366d3c0f7829abd45c3408"
+    },
+    {
+      "path": "play/city/modules/art.js",
+      "category": "other-2D-game",
+      "baselineSHA256": "5d398a8d136d39be749754c66957066e5e3e30f4a7b8a85bbcc8a408684722c8",
+      "currentSHA256": "80c250aaab8fff4bdb422e8813666493c0c1661ba31eecd36c4dac368f627007"
+    },
+    {
+      "path": "play/city/modules/catalog.js",
+      "category": "other-2D-game",
+      "baselineSHA256": "f70d84b15516f5a50d061f94db170782fbd9a9a5ed8137190a8b7264744de7a2",
+      "currentSHA256": "da4ef983ebcc5b51806db7435e435b637b91b1961f6c6a62bbe6fa823566ac41"
+    },
+    {
+      "path": "play/city/modules/growth.js",
+      "category": "other-2D-game",
+      "baselineSHA256": "9c178e3686c8185d3aa7a141b4e45ea851c4ab60f248008b5425a82ea3248af9",
+      "currentSHA256": "e40a64e73245dc76b159f288e139c35cd5073ba30f3f883830ef1db65d652b91"
+    },
+    {
+      "path": "play/city/modules/scene.js",
+      "category": "other-2D-game",
+      "baselineSHA256": "21458105f01a458730a3d1f1955ebbf4c6f9a8dec454237d7b7dd57a116cef00",
+      "currentSHA256": "daf79f427f670df2c6ed996b164bf0dfa779cb24270e2ab8d9573b265a7161a3"
+    },
+    {
+      "path": "play/city/modules/store.js",
+      "category": "other-2D-game",
+      "baselineSHA256": "4b40e46889b0cdc90d489dcb4b256084162a84e018b252a82a21c94939322ca3",
+      "currentSHA256": "718bc19da686dee1878dbbbda261ce1bdff0edbd428cc4c3cceddf1b74ed5fda"
+    },
+    {
+      "path": "play/city/thoughts.js",
+      "category": "other-2D-game",
+      "baselineSHA256": "bd4aeba570858b167890e0a994071f1f547946eaa5646838058632943ab03fec",
+      "currentSHA256": "e13330be9b67ad223ffa49cea87b58e1ff21a882153d268816b274b538d3d04f"
+    },
+    {
+      "path": "play/collection/migrations.js",
+      "category": "original-story-progress-schema",
+      "baselineSHA256": "6fdb5d9a681f2034464349dcab49b747d3d33aed8be4ba40d8802694021ee341",
+      "currentSHA256": "97e1b93e13aa50ecc81b6a1a65688735ccff6316c4282a70555fc6e787880807"
+    },
+    {
+      "path": "play/collection/store.js",
+      "category": "original-story-progress-schema",
+      "baselineSHA256": "0fa162c5c048439b0153d751ee4473dfc4f7540911e378bb44c1fdcb0e049a48",
+      "currentSHA256": "02cccbd35d895411ceda49933e03267f90cce46a02284ec5295ad4b83b533d49"
+    },
+    {
+      "path": "play/ending/ending.js",
+      "category": "original-story-progress-schema",
+      "baselineSHA256": "de8e0a6155e50a39263072baee2c25b057ceb057f6a4e6f9608a86a86314319f",
+      "currentSHA256": "9ae347bbc4886e6c9de079d2009cab2efc1fb36957d8e9fe6c25273a397da63c"
+    },
+    {
+      "path": "play/index.html",
+      "category": "other-2D-game",
+      "baselineSHA256": "5e72a17d7828e7d1cac359b72b8e4e43040fc578fbdd3cbd7ea4af0d897100dc",
+      "currentSHA256": "e7c60b3c1788316747c0cd112e773f9f6af14a4e79e06fd2915e5a0a4adfdbf7"
+    },
+    {
+      "path": "play/journey-save.js",
+      "category": "original-story-progress-schema",
+      "baselineSHA256": "1cc39121a5b177e6282dca5e94776abb198098489de0b1914924d30416f8e71b",
+      "currentSHA256": "0ea8603d6b2904099a46807513bbc2313f6e97f8b11e54c1eb1216fa07c2b4d6"
+    },
+    {
+      "path": "play/opening/data.js",
+      "category": "original-story-progress-schema",
+      "baselineSHA256": "df5386abdbbb395d615c8311621bf0c5ba33f6a703233b2f2cd7cb0528e325f6",
+      "currentSHA256": "9915c8b706764c99848ba462ce84d73a4a7b25fbefadf95beccdf46dfd76b23c"
+    },
+    {
+      "path": "play/progress.js",
+      "category": "original-story-progress-schema",
+      "baselineSHA256": "b7a7c28a22e3eac9d6c7fab5ed72e8f2c430e58f951cc4eb65f12b5cc83f0e83",
+      "currentSHA256": "33cf97691a9e7abb53a762949c2016e815feffd79f142b4b73d022a704f14b84"
+    },
+    {
+      "path": "play/prologue/data.js",
+      "category": "original-story-progress-schema",
+      "baselineSHA256": "fa9ec547c797c881b7f50d35a4b823d3a0189026d30b26812c132e7c6a849948",
+      "currentSHA256": "3b670cdbb82708e224e6172aa79b71372e958374cabc18c6e8f7c120390349ff"
+    },
+    {
+      "path": "play/reader-bridge.js",
+      "category": "other-2D-game",
+      "baselineSHA256": "5eb2ca33d9d4685efcfd150c9016454c50a2f326a8b4788261cf9dd41ce53f09",
+      "currentSHA256": "faceef1f7e692c8e888c0b12f7a1cf20a3aa214ec1f048bcbf681f28ba6eb1b8"
+    },
+    {
+      "path": "play/route/eligibility.js",
+      "category": "original-story-progress-schema",
+      "baselineSHA256": "e98a5c79c8f09645559743a849387da112ae0208288efa56669d7e31565dc5d2",
+      "currentSHA256": "ed2b5e0243a160067f6a02b7886cdf1ecc94f5c75a2d26ed9e66f58c854dbc6a"
+    },
+    {
+      "path": "play/route/metadata.js",
+      "category": "original-story-progress-schema",
+      "baselineSHA256": "772264ec4562ca796b37a1d292d16f00a115f5400a6320e1cc606e68fe36c6f1",
+      "currentSHA256": "a5ee025bc186316074583083ac138701132abf029de3b525d7d222f502d989b7"
+    },
+    {
+      "path": "play/route/selectors.js",
+      "category": "original-story-progress-schema",
+      "baselineSHA256": "03dfc9da77a75af5e73cb207137bef0201a13799f13fe4100f9f41d9396143e7",
+      "currentSHA256": "abe336ff1a8ebbd81efa352c560db018469f08eed28bdffe85181f2e61e9dffc"
+    },
+    {
+      "path": "play/sources.html",
+      "category": "other-2D-game",
+      "baselineSHA256": "583e67327e289d499c720226800ddeaad51c883f506524f0f86f9079bda529a7",
+      "currentSHA256": "0ca9ce91ca7af60f8dd313ba906f5ae943da5b36d0050d055ccad77be6f98a35"
+    },
+    {
+      "path": "play/story/data.js",
+      "category": "original-story-progress-schema",
+      "baselineSHA256": "61b21b7a12f390742249292b686838660f4a7a62c0daeae982aa183717ac0520",
+      "currentSHA256": "c686edf31bd87b86039020391c743ee71fca40a0728e95ab8193b000817a0bf4"
+    },
+    {
+      "path": "play/story/dialogue.js",
+      "category": "original-story-progress-schema",
+      "baselineSHA256": "29b98aad904dac92989bbcf867ef5189dcef9deb8cb39234624317d82d8cb485",
+      "currentSHA256": "35170ea5c350b773b41d6bc65f6529295c879ad9291af5953606f7c94ce8e4f6"
+    },
+    {
+      "path": "play/story/doubt-stage.js",
+      "category": "original-story-progress-schema",
+      "baselineSHA256": "de7aef69ff2ddd83a0b946c99238242b3cfc6ec3edfb8b8fcada7510b6c3e0f2",
+      "currentSHA256": "9a4a6e7cb1fba55adef3b3d0f2153469301e747522339efbc558838202fa5028"
+    },
+    {
+      "path": "play/story/flow.js",
+      "category": "original-story-progress-schema",
+      "baselineSHA256": "dd5f44993b2e9a037bc3afaac74a5a3486bd22caa0da7cf5a4bfbf406524cdfe",
+      "currentSHA256": "cbf586ea1a856cde10be51b38dca9a4578b7ff26a16a6e007708533e9044b536"
+    },
+    {
+      "path": "play/story/pending.js",
+      "category": "original-story-progress-schema",
+      "baselineSHA256": "d3cf156936b83e86e19ca7c1171352b3eb2cc89ed61f2092fe27e9f3a8204033",
+      "currentSHA256": "302ad2f0880eca4236ccec10ce2b79b9788e70366628a664e2200c9758a14040"
+    },
+    {
+      "path": "play/story/store.js",
+      "category": "original-story-progress-schema",
+      "baselineSHA256": "0912cafe69925cf85a0569a8f9392ea3772ff2c4aabdbe9109294c7f0c7e2de9",
+      "currentSHA256": "bad028f859d457c70a204832b8c61531e5b1bd793cee7648d2ec2621989b6f7e"
+    },
+    {
+      "path": "play/title-review.js",
+      "category": "other-2D-game",
+      "baselineSHA256": "9c8bc111b983685ab87eefbfee46ac37bb34c5905676fa7d3f20a10b1fc1195d",
+      "currentSHA256": "e622ce97a31c6a046111783ab1bf64b7729690b505b09cf2f6d3d2fa9730f6cd"
+    },
+    {
+      "path": "play/visual-v2/city-tactics.js",
+      "category": "other-2D-game",
+      "baselineSHA256": "316a54d8e4eab4e8464430d513231861a2074ca1b06d479d17e2de2e322a3a12",
+      "currentSHA256": "89a800ef9c3504c8cba88be0b63214900fb10a4d038e5d896d5e841da69b3ea7"
+    },
+    {
+      "path": "play/visual-v2/index.html",
+      "category": "other-2D-game",
+      "baselineSHA256": "b0b39da584553a2ae0c00027485998fb9ece734626bccb5305979879235dcff9",
+      "currentSHA256": "9e6b126313ea050bcc7450367fd01ea37261ff94391e080e5d0bc3e8f9950abe"
+    },
+    {
+      "path": "play/visual-v2/network.js",
+      "category": "other-2D-game",
+      "baselineSHA256": "13c7e5c3d4dbe3d986a6a3e14d85924935c288561c09acfddc030525865236da",
+      "currentSHA256": "7337e8a01a1bff2f29e07e2855e5357a8316abf96c4c65447a012bc0f6635ec5"
+    },
+    {
+      "path": "play/visual-v2/preview.js",
+      "category": "other-2D-game",
+      "baselineSHA256": "2bf0a8d1139c92fb2fda2353c75986d0a01b1095d57bc8c27c9781a834ab0671",
+      "currentSHA256": "665418efea93c9a2d215cc01897c2ed245130cdc8b1542c387e7ee54a305c077"
+    },
+    {
+      "path": "play/visual-v2/shelf.html",
+      "category": "other-2D-game",
+      "baselineSHA256": "2674f27c16f728d37d8198e35190fda91e56a86c321d34535a3dcd75c8efe6e5",
+      "currentSHA256": "be01ecd0695a421ff254ce4e799ff1ff3b4eaf474db69273637c38ea05eeaed3"
+    },
+    {
+      "path": "play/worldmap-v4/completion-feedback.js",
+      "category": "other-2D-game",
+      "baselineSHA256": "44f34ec88d81a2569e9071f91ec8792b910bc35590d22ad2527cc74514fcaca6",
+      "currentSHA256": "fd64693b3b420a6c09e2066c3f37c3af7f2086400daeb07e0ce2bac26bf1dc00"
+    },
+    {
+      "path": "play/worldmap-v4/data.js",
+      "category": "other-2D-game",
+      "baselineSHA256": "00c6cc1b661207613389c6a4c7fed960e9b516d61c4e3f9395621f742ab80aac",
+      "currentSHA256": "83a45d94d7e06ccc24935423aaeec41ca5e5680e564fd55ef8a0cb2e89002e30"
+    },
+    {
+      "path": "play/worldmap-v4/harbor-castle.js",
+      "category": "other-2D-game",
+      "baselineSHA256": "b6f61dbc2b5f09f2d6da115da4a0cc9cebe568e12aba82dc574f765bf662a1b4",
+      "currentSHA256": "704d0be30b393279fcb9d216ff2eaadf4e1f6bff031225c714dfaf75026f8dda"
+    },
+    {
+      "path": "right-effort/book/index.html",
+      "category": "original-books-guides-scripture",
+      "baselineSHA256": "e42037995b2e269744334576a56dc9e1bcf95e44767a1cbe2e0184501acb9d47",
+      "currentSHA256": "6738374ee0fef3f03390509b8b1d3a5df2ba39b5d66d8fcac0c1dda7026d3487"
+    },
+    {
+      "path": "seven-factors/book/index.html",
+      "category": "original-books-guides-scripture",
+      "baselineSHA256": "521f103f903931aad086fba354ae4860c256f4536889817dd85230fe13eceb76",
+      "currentSHA256": "725efa9a65383a89617051a22821a02af76cac7664bb25af5c658a0c948182ff"
+    },
+    {
+      "path": "six-senses/book/index.html",
+      "category": "original-books-guides-scripture",
+      "baselineSHA256": "b6f9406ae22ecece5f2a1d66c7675b59ea26a871f5450435e41a9e7891461682",
+      "currentSHA256": "ba2f305142974de03b30d7eba05f10c3bc78dcf42527606953cd12ae218bcf6a"
+    },
+    {
+      "path": "twelve-links/book/index.html",
+      "category": "original-books-guides-scripture",
+      "baselineSHA256": "49d13fee14e183aadb08972d63e39a8fb3a213d6eeecfdb7aaeaa552c5ecd234",
+      "currentSHA256": "44eb8131e0353e0628a41a7b1a90b66f90a8dfedd78682c34106063033c8f5c2"
+    }
+  ],
+  "newFiles": [
+    "docs/integrated-exploration-validation.json",
+    "game3D/art-study/conditions-court.js",
+    "game3D/art-study/lake-gardens.js",
+    "game3D/exploration.css",
+    "game3D/exploration.js",
+    "game3D/review/integrated-exploration/2d-short-zoom.png",
+    "game3D/review/integrated-exploration/aggregates_lake.png",
+    "game3D/review/integrated-exploration/conditions-court-check.json",
+    "game3D/review/integrated-exploration/confidence_lagoon.png",
+    "game3D/review/integrated-exploration/dependent_origination_court.png",
+    "game3D/review/integrated-exploration/desktop-lake-walk.png",
+    "game3D/review/integrated-exploration/desktop-walk.png",
+    "game3D/review/integrated-exploration/endeavor_boathouse.png",
+    "game3D/review/integrated-exploration/ending-verse-3d-return.png",
+    "game3D/review/integrated-exploration/exploration-motion-check.json",
+    "game3D/review/integrated-exploration/exploration-validation.json",
+    "game3D/review/integrated-exploration/first-explicit-reader-entry.png",
+    "game3D/review/integrated-exploration/flow-capture.json",
+    "game3D/review/integrated-exploration/flow.json",
+    "game3D/review/integrated-exploration/game-reader-return.png",
+    "game3D/review/integrated-exploration/integrated-exploration-source-guard.json",
+    "game3D/review/integrated-exploration/integrated-mode-contract.json",
+    "game3D/review/integrated-exploration/integrated-route-graph.json",
+    "game3D/review/integrated-exploration/jhana_water_garden.png",
+    "game3D/review/integrated-exploration/lake-gardens-check.json",
+    "game3D/review/integrated-exploration/masked-3d-gate.png",
+    "game3D/review/integrated-exploration/mode-2d.png",
+    "game3D/review/integrated-exploration/overview.png",
+    "game3D/review/integrated-exploration/phone-lake.png",
+    "game3D/review/integrated-exploration/phone-walk.png",
+    "game3D/review/integrated-exploration/prologue-music-continuity.json",
+    "game3D/review/integrated-exploration/prologue-music.png",
+    "game3D/review/integrated-exploration/senses_lake.png",
+    "game3D/review/integrated-exploration/served-source.json",
+    "game3D/review/integrated-exploration/settings-1180x820.png",
+    "game3D/review/integrated-exploration/settings-390x844.png",
+    "game3D/review/integrated-exploration/settings-captures.json",
+    "game3D/review/integrated-exploration/shelf-mode-3d.png",
+    "game3D/review/integrated-exploration/short-landscape-walk.png",
+    "game3D/review/integrated-exploration/side-menu-1024x768.png",
+    "game3D/review/integrated-exploration/side-menu-1180x820.png",
+    "game3D/review/integrated-exploration/side-menu-390x844.png",
+    "game3D/review/integrated-exploration/side-menu-844x390.png",
+    "game3D/review/integrated-exploration/side-shell-contract.json",
+    "game3D/review/integrated-exploration/title-1180x820.png",
+    "game3D/review/integrated-exploration/title-390x844.png",
+    "game3D/review/integrated-exploration/title-844x390.png",
+    "game3D/review/integrated-exploration/train-same-music.png",
+    "game3D/review/integrated-exploration/walking-ground-check.json",
+    "game3D/review/integrated-exploration/webkit-390x844.png",
+    "game3D/review/integrated-exploration/webkit-844x450.png",
+    "game3D/review/integrated-exploration/webkit-after-walk.png",
+    "game3D/review/integrated-exploration/webkit-aggregates_lake.png",
+    "game3D/review/integrated-exploration/webkit-confidence_lagoon.png",
+    "game3D/review/integrated-exploration/webkit-dependent_origination_court.png",
+    "game3D/review/integrated-exploration/webkit-settings.png",
+    "game3D/review/integrated-exploration/webkit-validation.json",
+    "game3D/review/integrated-exploration/webkit-walk.png",
+    "game3D/review/integrated-exploration/wholesome_lake.png",
+    "game3D/walk-ground.js",
+    "play/map-mode.js"
+  ],
+  "checks": [
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "scripts/build-game-entry.py",
+        "--check"
+      ],
+      "exit": 0,
+      "output": "/game/ immersive shell shares runtime/data; absolute URLs, title readiness and hidden art-review controls: OK\n"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "game3D/art-study/environment.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "game3D/art-study/landmarks.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "game3D/journey.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "game3D/preview.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/audio/music.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/city/city.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/collection/reader-bridge.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/game-shell.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/game-ui-text.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/navigation.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/opening/opening.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/prologue/prologue.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/title-screen.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/visual-v2/shelf.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/worldmap-v4/worldmap.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "game3D/art-study/conditions-court.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "game3D/art-study/lake-gardens.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "game3D/exploration.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "game3D/walk-ground.js"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "play/map-mode.js"
+      ],
+      "exit": 0,
+      "output": ""
+    }
+  ],
+  "errors": [],
+  "baselineFiles": 2509,
+  "byteExactBaselineFiles": 2425,
+  "frozenCounts": {
+    "other": 681,
+    "original-images-audio-media": 1476,
+    "original-books-guides-scripture": 75,
+    "PWA-manifest-icons": 5,
+    "3D-protected-model-art-helper": 18,
+    "historical-review-evidence": 103,
+    "other-2D-game": 39,
+    "original-story-progress-schema": 25,
+    "shared-reader-layout": 3
+  },
+  "explicitProtected": {
+    "game/manifest.webmanifest": {
+      "valid": true,
+      "byteExact": true,
+      "SHA256": "940849aacef6ab70936803b5152533227b7fa1a02ed6fd58d9a4c072fa50c959"
+    },
+    "game3D/art-study/characters.js": {
+      "valid": true,
+      "byteExact": true,
+      "SHA256": "a53c221731e1ff23e624bd5bff6c4cedb1358e23791536ec258cc62394d48d0d"
+    },
+    "game3D/art-study/flora-detail.js": {
+      "valid": true,
+      "byteExact": true,
+      "SHA256": "676e682bba182018e2ab9f6542a489baa0c1fbe3099c41274bf5eb488c527741"
+    },
+    "game3D/art-study/grand-architecture.js": {
+      "valid": true,
+      "byteExact": true,
+      "SHA256": "09afd2f07f7eec7ce9dcc53033d8ec7e408cd43936b0ded54f71c11c57a36c26"
+    },
+    "game3D/art-study/materials.js": {
+      "valid": true,
+      "byteExact": true,
+      "SHA256": "bbe92c7cb09f54c3eb6836ea6dd01214acf401489d951c50647ed757e1153959"
+    },
+    "game3D/art-study/presentation.js": {
+      "valid": true,
+      "byteExact": true,
+      "SHA256": "8f2286127783735503e761876c9127f3ba355a779701b707236a10b8a751ce42"
+    },
+    "game3D/art-study/scenic-terrain.js": {
+      "valid": true,
+      "byteExact": false,
+      "SHA256": "10b9733be92a2692088925199e59597c9ad0de3846d24b94caad86fecad89110"
+    },
+    "game3D/art-study/terrain-channels.js": {
+      "valid": true,
+      "byteExact": true,
+      "SHA256": "f42555cdb46fd6cb54f7ad53d52d3ac75b624a915e70a582c7a44a237b363fce"
+    },
+    "game3D/art-study/world-environment.js": {
+      "valid": true,
+      "byteExact": true,
+      "SHA256": "fb30e6c1fcccc1c8fa7fc2296f60d73af4978f3bf5fe0cfb9b905b829048c8f0"
+    },
+    "game3D/kitten.js": {
+      "valid": true,
+      "byteExact": true,
+      "SHA256": "e9984f413b428fa4d0b9610a916ed1cda5251bca169f4cc912b07fc96bcf5345"
+    },
+    "game3D/ruin.js": {
+      "valid": true,
+      "byteExact": true,
+      "SHA256": "b866b32a226b22550b9a375061771bdf6da57e7853caea262fe9a6204ca2f98d"
+    },
+    "game3D/running-kitten.js": {
+      "valid": true,
+      "byteExact": true,
+      "SHA256": "d5959f9b5a5ab5a49d060c53ada951cef336223181978d60aab1f74f739c4b23"
+    },
+    "game3D/world.js": {
+      "valid": true,
+      "byteExact": true,
+      "SHA256": "dca51581f3bb5589b331f0e2ef1b87668f435c93ce07de17ac5c2916f9dbc0dd"
+    },
+    "googlee0c995331ec518ae.html": {
+      "valid": true,
+      "byteExact": true,
+      "SHA256": "05359eab14af74d4d9e757d4c4c179ee57c1c455986e09c0bebbdee637f86225"
+    },
+    "index.html": {
+      "valid": true,
+      "byteExact": true,
+      "SHA256": "eacf73c0d1333114ab7c436089657d401dd07e3a941b2415793387966a657bc0"
+    },
+    "play/collection/catalog.js": {
+      "valid": true,
+      "byteExact": true,
+      "SHA256": "a2c7bcc11cb7a724765be18f08a0443614bd724945b421fbb7d2dfeda5d1dab4"
+    },
+    "play/collection/store.js": {
+      "valid": true,
+      "byteExact": false,
+      "SHA256": "02cccbd35d895411ceda49933e03267f90cce46a02284ec5295ad4b83b533d49"
+    },
+    "play/journey-save.js": {
+      "valid": true,
+      "byteExact": false,
+      "SHA256": "0ea8603d6b2904099a46807513bbc2313f6e97f8b11e54c1eb1216fa07c2b4d6"
+    },
+    "play/opening/data.js": {
+      "valid": true,
+      "byteExact": false,
+      "SHA256": "9915c8b706764c99848ba462ce84d73a4a7b25fbefadf95beccdf46dfd76b23c"
+    },
+    "play/progress.js": {
+      "valid": true,
+      "byteExact": false,
+      "SHA256": "33cf97691a9e7abb53a762949c2016e815feffd79f142b4b73d022a704f14b84"
+    },
+    "play/prologue/data.js": {
+      "valid": true,
+      "byteExact": false,
+      "SHA256": "3b670cdbb82708e224e6172aa79b71372e958374cabc18c6e8f7c120390349ff"
+    },
+    "play/route/data.js": {
+      "valid": true,
+      "byteExact": true,
+      "SHA256": "40085cfcc88b7062d11add91a3c111d50fe5a8c16d2c447fadd234fa4a072326"
+    },
+    "play/route/eligibility.js": {
+      "valid": true,
+      "byteExact": false,
+      "SHA256": "ed2b5e0243a160067f6a02b7886cdf1ecc94f5c75a2d26ed9e66f58c854dbc6a"
+    },
+    "play/route/metadata.js": {
+      "valid": true,
+      "byteExact": false,
+      "SHA256": "a5ee025bc186316074583083ac138701132abf029de3b525d7d222f502d989b7"
+    },
+    "play/route/selectors.js": {
+      "valid": true,
+      "byteExact": false,
+      "SHA256": "abe336ff1a8ebbd81efa352c560db018469f08eed28bdffe85181f2e61e9dffc"
+    },
+    "play/story/data.js": {
+      "valid": true,
+      "byteExact": false,
+      "SHA256": "c686edf31bd87b86039020391c743ee71fca40a0728e95ab8193b000817a0bf4"
+    },
+    "play/story/dialogue.js": {
+      "valid": true,
+      "byteExact": false,
+      "SHA256": "35170ea5c350b773b41d6bc65f6529295c879ad9291af5953606f7c94ce8e4f6"
+    },
+    "play/story/dialogue.json": {
+      "valid": true,
+      "byteExact": true,
+      "SHA256": "4ba48943f8de5bb9626ba12362e7e2e647772a61b310a407234c02d54a29b0a0"
+    },
+    "play/story/flow.js": {
+      "valid": true,
+      "byteExact": false,
+      "SHA256": "cbf586ea1a856cde10be51b38dca9a4578b7ff26a16a6e007708533e9044b536"
+    },
+    "play/story/handoff.js": {
+      "valid": true,
+      "byteExact": true,
+      "SHA256": "4dbab7fa341520977e4be6638b8da2d81442023d889eeab8f4a8b62b3e6f1aaa"
+    },
+    "play/story/pending.js": {
+      "valid": true,
+      "byteExact": false,
+      "SHA256": "302ad2f0880eca4236ccec10ce2b79b9788e70366628a664e2200c9758a14040"
+    },
+    "play/story/store.js": {
+      "valid": true,
+      "byteExact": false,
+      "SHA256": "bad028f859d457c70a204832b8c61531e5b1bd793cee7648d2ec2621989b6f7e"
+    },
+    "play/worldmap-v4/camera.js": {
+      "valid": true,
+      "byteExact": true,
+      "SHA256": "1193a86cfb108e72611c1956d8b21c0232f83098ed98f7c2d0d69fa8f079ec45"
+    },
+    "play/worldmap-v4/data.js": {
+      "valid": true,
+      "byteExact": false,
+      "SHA256": "83a45d94d7e06ccc24935423aaeec41ca5e5680e564fd55ef8a0cb2e89002e30"
+    },
+    "reader-controls.css": {
+      "valid": true,
+      "byteExact": true,
+      "SHA256": "e9ddec6a1ed1c15c323bdcbfc0ef5398298a2918bbf9d4a8985bf84304d8699e"
+    },
+    "reader-layout.js": {
+      "valid": true,
+      "byteExact": true,
+      "SHA256": "8e0c073bee8eda4f66651e24800b3dee17da3a6f38daecc47ce1c9ecb2234574"
+    },
+    "reader-restart.js": {
+      "valid": true,
+      "byteExact": true,
+      "SHA256": "e641e13609324f3192f6fe97d7901375d375c7abb137fe322506bb0198f8bda1"
+    },
+    "shelf.css": {
+      "valid": true,
+      "byteExact": true,
+      "SHA256": "c4bdb8e705e0d8216687893a08f4228bb8c1d49a6698f8a7c9d5fff7e609a7bb"
+    }
+  },
+  "allFourteenReaderBodiesPreserved": true,
+  "scopeNote": "All baseline blobs frozen by default. Only explicit reviewed semantic/docs files may change; other runtime exceptions must equal exact cohort substitutions. Each of14readerHTML allows only one reader-bridge query replacement. Original model/UVfix/world/story/progress/book/media/PWA/history are otherwise immutable. This source check makes no geometry, visual, audible-policy or navigation acceptance claim."
+}

@@ -79,3 +79,6 @@
 /* Only the covered dock strip gets a plain water backing. It never extends
    beyond the original map into the visible exploration area. */
 .wm-viewport::after{content:"";position:absolute;left:0;right:0;bottom:0;height:var(--game-dock-height,79px);background:#0061b8;pointer-events:none;z-index:9}
+
+/* Split side actions leave the top-right rail free at short Safari heights. */
+@media(max-height:600px){.wm-page .wm-zoom-controls{top:calc(8px + env(safe-area-inset-top,0px));right:calc(10px + env(safe-area-inset-right,0px));bottom:auto;flex-direction:row;justify-content:flex-end}}

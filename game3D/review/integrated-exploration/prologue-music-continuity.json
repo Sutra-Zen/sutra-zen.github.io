@@ -1,0 +1,45 @@
+{
+  "result": "pass",
+  "engine": "Node DOM/media stubs; no physical/browser autoplay or audible playback claim",
+  "sourceStable": true,
+  "sourceSHA256": {
+    "play/audio/music.js": "aba1ee5e7a02dc99d6344f4f31a0c3aea6dfa20bcff75258551c64f0554749a3",
+    "play/prologue/prologue.js": "a83ac37fa64fcb94e61bcb5bfd3bea53079171708cbda5b9d73ebc5a868bf4d7",
+    "play/opening/opening.js": "ebb1b0ae88b7188e1dcfdf258e22503b7be389687da89132a707c261ef8f7aad"
+  },
+  "cases": [
+    {
+      "case": "prologue-menu-train",
+      "oneAudioElement": true,
+      "sameSource": true,
+      "noAdditionalLoadPausePlayOrSeek": true,
+      "currentTime": 12.75
+    },
+    {
+      "case": "map-ending-mapping",
+      "map80": true,
+      "ending65": true,
+      "independentStoryPositionRestored": 16
+    },
+    {
+      "case": "autoplay-policy-and-first-gesture",
+      "policy": "simulated, not a browser gesture test",
+      "enabledPreferenceRetained": true,
+      "syntheticGestureIgnored": true,
+      "trustedGestureRetriesSameDecoder": true
+    },
+    {
+      "case": "muted-preference",
+      "ordinaryGestureDoesNotReenable": true,
+      "explicitSettingsEnableWorks": true
+    },
+    {
+      "case": "immediate-scene-before-observer",
+      "firstTrustedGestureSelectsCurrent65Track": true
+    },
+    {
+      "case": "existing-BFCache-lifecycle",
+      "deliberateReloadAndSavedPositionRestore": true
+    }
+  ]
+}

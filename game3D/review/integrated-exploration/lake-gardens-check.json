@@ -1,0 +1,176 @@
+{
+  "result": "pass",
+  "method": "CPU geometry and actual original-water triangle raycasts, not browser or Safari evidence",
+  "cases": [
+    {
+      "phone": false,
+      "allSixOriginalWaterGeometriesAndTransformsUnchanged": true,
+      "original32IDAndXZ": true,
+      "waterLeafFootprintRayProbes": 3910,
+      "bloomStemRayProbes": 84,
+      "shoreLandSupportChecks": 120,
+      "mappedTrianglesWithDegenerateUV": 0,
+      "invalidScalars": 0,
+      "leafNormalsSkyward": true,
+      "actualFaceRangesComplete": true,
+      "triangles": 565588,
+      "drawObjects": 36,
+      "conditionsCourt": {
+        "segments": 12,
+        "spokes": 12,
+        "carvedPanels": 12,
+        "medallionPetals": 12,
+        "outerRadius": 3.36,
+        "reliefHeight": 0.69,
+        "externalAssets": false
+      },
+      "lakes": [
+        {
+          "id": "aggregates_lake",
+          "leaves": 34,
+          "flowers": 9,
+          "buds": 3,
+          "ripples": 20,
+          "shoreClusters": 22,
+          "waterY": 0.58,
+          "notchedClosedLeaves": true
+        },
+        {
+          "id": "senses_lake",
+          "leaves": 34,
+          "flowers": 9,
+          "buds": 3,
+          "ripples": 18,
+          "shoreClusters": 22,
+          "waterY": 0.58,
+          "notchedClosedLeaves": true
+        },
+        {
+          "id": "confidence_lagoon",
+          "leaves": 65,
+          "flowers": 17,
+          "buds": 7,
+          "ripples": 20,
+          "shoreClusters": 15,
+          "waterY": 0.58,
+          "notchedClosedLeaves": true
+        },
+        {
+          "id": "endeavor_boathouse",
+          "leaves": 23,
+          "flowers": 6,
+          "buds": 3,
+          "ripples": 2,
+          "shoreClusters": 19,
+          "waterY": 0.58,
+          "notchedClosedLeaves": true
+        },
+        {
+          "id": "wholesome_lake",
+          "leaves": 46,
+          "flowers": 12,
+          "buds": 5,
+          "ripples": 20,
+          "shoreClusters": 20,
+          "waterY": 0.58,
+          "notchedClosedLeaves": true
+        },
+        {
+          "id": "jhana_water_garden",
+          "leaves": 28,
+          "flowers": 7,
+          "buds": 3,
+          "ripples": 20,
+          "shoreClusters": 22,
+          "waterY": 0.58,
+          "notchedClosedLeaves": true
+        }
+      ]
+    },
+    {
+      "phone": true,
+      "allSixOriginalWaterGeometriesAndTransformsUnchanged": true,
+      "original32IDAndXZ": true,
+      "waterLeafFootprintRayProbes": 2516,
+      "bloomStemRayProbes": 56,
+      "shoreLandSupportChecks": 75,
+      "mappedTrianglesWithDegenerateUV": 0,
+      "invalidScalars": 0,
+      "leafNormalsSkyward": true,
+      "actualFaceRangesComplete": true,
+      "triangles": 235012,
+      "drawObjects": 36,
+      "conditionsCourt": {
+        "segments": 12,
+        "spokes": 12,
+        "carvedPanels": 12,
+        "medallionPetals": 12,
+        "outerRadius": 3.36,
+        "reliefHeight": 0.69,
+        "externalAssets": false
+      },
+      "lakes": [
+        {
+          "id": "aggregates_lake",
+          "leaves": 21,
+          "flowers": 6,
+          "buds": 2,
+          "ripples": 12,
+          "shoreClusters": 14,
+          "waterY": 0.58,
+          "notchedClosedLeaves": true
+        },
+        {
+          "id": "senses_lake",
+          "leaves": 21,
+          "flowers": 6,
+          "buds": 2,
+          "ripples": 12,
+          "shoreClusters": 14,
+          "waterY": 0.58,
+          "notchedClosedLeaves": true
+        },
+        {
+          "id": "confidence_lagoon",
+          "leaves": 41,
+          "flowers": 11,
+          "buds": 4,
+          "ripples": 12,
+          "shoreClusters": 9,
+          "waterY": 0.58,
+          "notchedClosedLeaves": true
+        },
+        {
+          "id": "endeavor_boathouse",
+          "leaves": 18,
+          "flowers": 5,
+          "buds": 2,
+          "ripples": 0,
+          "shoreClusters": 11,
+          "waterY": 0.58,
+          "notchedClosedLeaves": true
+        },
+        {
+          "id": "wholesome_lake",
+          "leaves": 29,
+          "flowers": 8,
+          "buds": 3,
+          "ripples": 12,
+          "shoreClusters": 13,
+          "waterY": 0.58,
+          "notchedClosedLeaves": true
+        },
+        {
+          "id": "jhana_water_garden",
+          "leaves": 18,
+          "flowers": 5,
+          "buds": 2,
+          "ripples": 12,
+          "shoreClusters": 14,
+          "waterY": 0.58,
+          "notchedClosedLeaves": true
+        }
+      ]
+    }
+  ]
+}

@@ -7,7 +7,7 @@ if (collectionParams.get('collection') === '1' && collectionParams.has('journey'
   location.replace(clean.href);
 } else if (collectionParams.get('collection') === '1') {
   initializeCollection().catch(async () => {
-    const { COLLECTION_TEXT: text } = await import('./catalog.js?v=scenic-game-1');
+    const { COLLECTION_TEXT: text } = await import('./catalog.js?v=integrated-game-1');
     const notice = document.createElement('p');
     notice.textContent = text.integrationUnavailable;
     notice.setAttribute('role', 'status');
@@ -16,16 +16,16 @@ if (collectionParams.get('collection') === '1' && collectionParams.has('journey'
 }
 
 async function initializeCollection() {
-  const [{ store }, { CATALOG, COLLECTION_TEXT: text }, policy, {issueFirstCompletionReceipt}, pagination, {storyStore}, {pendingStory}, {getRequiredStoryEvent}] = await Promise.all([
-    import('./store.js?v=scenic-game-1'), import('./catalog.js?v=scenic-game-1'), import('../route/eligibility.js?v=scenic-game-1'), import('../story/completion-receipt.js?v=scenic-game-1').catch(() => ({issueFirstCompletionReceipt: () => false})), import('./migrations.js?v=scenic-game-1'),
-    import('../story/store.js?v=scenic-game-1'), import('../story/pending.js?v=scenic-game-1'), import('../story/flow.js?v=scenic-game-1'),
+  const [{ store }, { CATALOG, COLLECTION_TEXT: text }, policy, {issueFirstCompletionReceipt}, pagination, {storyStore}, {pendingStory}, {getRequiredStoryEvent}, {getMapURL}] = await Promise.all([
+    import('./store.js?v=integrated-game-1'), import('./catalog.js?v=integrated-game-1'), import('../route/eligibility.js?v=integrated-game-1'), import('../story/completion-receipt.js?v=integrated-game-1').catch(() => ({issueFirstCompletionReceipt: () => false})), import('./migrations.js?v=integrated-game-1'),
+    import('../story/store.js?v=integrated-game-1'), import('../story/pending.js?v=integrated-game-1'), import('../story/flow.js?v=integrated-game-1'), import('../map-mode.js?v=integrated-game-1'),
   ]);
   const parts = location.pathname.split('/').filter(Boolean);
   const bookId = parts[parts.indexOf('book') - 1];
   const book = CATALOG.find(book => book.id === bookId);
   if (!book || typeof window.showPage !== 'function') return;
   let redirecting = false;
-  const gameURL = new URL('../../game/?v=scenic-game-1', import.meta.url);
+  const gameURL = new URL('../../game/?v=integrated-game-1', import.meta.url);
   const denyEntry = () => {
     if (redirecting) return;
     redirecting = true;
@@ -82,18 +82,37 @@ async function initializeCollection() {
   document.body.dataset.collectionBook = bookId;
   document.body.dataset.collectionMode = reviewing ? 'review' : 'mainline';
   // Optional soundtrack only for an eligible game reader, never the public book.
-  import('../audio/music.js?v=scenic-game-1').then(({initializeGameMusic})=>{
+  import('../audio/music.js?v=integrated-game-1').then(({initializeGameMusic})=>{
     initializeGameMusic({scene:'reader'});
   }).catch(()=>{});
   // Return hints never grant access. All game readers now share the same shell.
-  const returnURL = new URL(gameURL); returnURL.hash = reviewing ? 'shelf' : 'map';
-  const returnLabel = reviewing ? text.returnShelf : (await import('../worldmap-v4/text.js?v=scenic-game-1')).T.returnJourney;
+  const selectedMapReturn = () => {
+    if (!reviewing && ![store.issue, storyStore.issue, pendingStory.issue].includes('unavailable') && getRequiredStoryEvent(store.get(), storyStore.get().seenSceneIds, pendingStory.get())) {
+      const required = new URL(gameURL); required.hash = 'map'; required.searchParams.set('story', 'required'); return required.href;
+    }
+    return getMapURL();
+  };
+  const returnURL = reviewing ? new URL(gameURL) : new URL(selectedMapReturn()); if (reviewing) returnURL.hash = 'shelf';
+  const returnLabel = reviewing ? text.returnShelf : (await import('../worldmap-v4/text.js?v=integrated-game-1')).T.returnJourney;
   // Reuse the top-left slot; another landscape toolbar would cover narration.
   const returnLink = document.querySelector('.top > a') || document.createElement('a');
   returnLink.classList.add('collection-reader-return');
   returnLink.href = returnURL.href; returnLink.textContent = returnLabel;
   returnLink.setAttribute('aria-label', returnLabel);
   if (!returnLink.isConnected) document.querySelector('.top')?.prepend(returnLink);
+  // The public books keep their original practice-map link. Only an eligible
+  // game reader replaces that existing slot with its selected game map.
+  const gameMapLinks = [...document.querySelectorAll('.reading-links > a')].filter(link => {
+    const url = new URL(link.href, location.href); return url.origin === location.origin && ['/', '/index.html'].includes(url.pathname);
+  });
+  const refreshMapReturns = () => {
+    const destination = selectedMapReturn();
+    for (const link of gameMapLinks) { link.href = destination; link.textContent = '回到地圖'; link.dataset.collectionGameMap = ''; link.setAttribute('aria-label', '回到地圖'); }
+    if (!reviewing) returnLink.href = destination;
+  };
+  refreshMapReturns();
+  window.addEventListener('sutrazen:map-mode', refreshMapReturns); window.addEventListener('pageshow', refreshMapReturns);
+  document.addEventListener('click', event => { if (event.target.closest?.('[data-collection-game-map]') || (!reviewing && event.target.closest?.('.collection-reader-return'))) refreshMapReturns(); }, true);
   let lastSaved = -1;
   let finishing = false;
   const update = () => {
