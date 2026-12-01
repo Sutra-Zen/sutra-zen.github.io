@@ -1,5 +1,5 @@
 import {buildHeightGrid,createRuinTerrain} from '../terrain-path.js?v=hires-ruin-1';
-import {WISDOM_GEOGRAPHY,WISDOM_SCENE} from './geography.js?v=wisdom-city-2';
+import {WISDOM_GEOGRAPHY,WISDOM_SCENE} from './geography.js?v=wisdom-city-3';
 export {WISDOM_GEOGRAPHY,WISDOM_SCENE};
 const G=WISDOM_GEOGRAPHY,P=WISDOM_SCENE.projection,S=Math.SQRT1_2,PPU=P.pixelsPerWorldUnit,EPS=1e-8;
 const clamp=(n,a=0,b=1)=>Math.max(a,Math.min(b,n));
@@ -12,7 +12,7 @@ const pathRecords=G.routes.map(route=>({...route,sourcePoints:route.nodes.map(n=
 const segments=[];
 for(const route of pathRecords)for(let i=1;i<route.points.length;i++){
  const a=route.points[i-1],b=route.points[i],arch=archByStart.get(a.id),width=arch?.width??route.width;
- segments.push({id:arch?.id??route.id+'-'+(i-1),pathId:route.id,gateId:route.gateId??null,transit:Boolean(route.transit),a,b,width,arch:arch?.rise??0});
+ segments.push({id:arch?.id??route.id+'-'+(i-1),pathId:route.id,gateId:route.gateId??null,transit:Boolean(route.transit),heightIsolated:Boolean(route.heightIsolated),a,b,width,arch:arch?.rise??0});
 }
 const plazas=G.plazas.map(p=>({...p,world:p.polygon.map(([x,y])=>{const w=pixelAtHeight({x,y},p.height);return [w.x,w.z]})}));
 const floors=(G.floors||[]).map(p=>({...p,profile:(G.heightProfiles?.[p.heightProfile]||[]).map(([v,height])=>({z:(v-P.origin.y)/(PPU*S)+height,height})).sort((a,b)=>a.z-b.z),world:p.polygon.map(([x,y,height])=>{const w=pixelAtHeight({x,y},height);return [w.x,w.z]})}));
@@ -21,7 +21,7 @@ const onPhysicalFloor=(x,z)=>plazas.some(p=>inside(x,z,p.world))||floors.some(p=
 function authoredHeight(x,z){
  // The four nearest path pieces blend at bends and shared forks. The result is
  // baked once into a continuous bilinear height grid, shared by feet and shade.
- const near=[];for(const s of segments){const q=segmentPoint(x,z,s.a,s.b);if(near.length===4&&q.distance>=near[3].distance)continue;const height=s.a.y+(s.b.y-s.a.y)*q.t+s.arch*Math.sin(Math.PI*q.t)**2,record={distance:q.distance,height};let at=0;while(at<near.length&&near[at].distance<q.distance)at++;near.splice(at,0,record);if(near.length>4)near.pop();}
+ const near=[];for(const s of segments){if(s.heightIsolated)continue;const q=segmentPoint(x,z,s.a,s.b);if(near.length===4&&q.distance>=near[3].distance)continue;const height=s.a.y+(s.b.y-s.a.y)*q.t+s.arch*Math.sin(Math.PI*q.t)**2,record={distance:q.distance,height};let at=0;while(at<near.length&&near[at].distance<q.distance)at++;near.splice(at,0,record);if(near.length>4)near.pop();}
  let total=0,weight=0;
  for(const p of near.slice(0,4)){const w=1/(.045+p.distance*p.distance)**3;total+=p.height*w;weight+=w;}
  let height=weight?total/weight:0;
@@ -97,7 +97,9 @@ export function createWisdomTerrain({isRegionOpen=()=>true}={}){
  }
  const routes=pathRecords.map(route=>({...route,points:route.points.map(p=>({...p,y:base.sample(p.x,p.z).height,height:base.sample(p.x,p.z).height})),sourcePoints:route.sourcePoints.map(p=>p.slice())}));
  const entryPoint=pixelAtHeight(G.entryPixel,G.entryPixel.height),entry={x:entryPoint.x,z:entryPoint.z,y:base.sample(entryPoint.x,entryPoint.z).height};
+ function portalAccess(id){const portal=G.portals?.find(p=>p.id===id);if(!portal)return null;const foot=p=>{const w=pixelAtHeight(p,p.height),height=base.sample(w.x,w.z).height;return {x:w.x,z:w.z,y:height,height};};return {...portal,point:foot(portal.point),arrival:foot(portal.arrival),available:portal.available!==false};}
+ const arrivals=Object.fromEntries((G.portals||[]).map(p=>[p.id,portalAccess(p.id).arrival]));
  const gates=G.routes.filter(r=>r.gateId).map(r=>({id:r.gateId,pathId:r.id,pixelApproach:r.nodes[0],approach:pixelAtHeight(r.nodes[0],r.nodes[0].height),open:()=>open(r.gateId),readingUnlocked:()=>eligibilityOpen(r.gateId)}));
  function inspect(){return {version:G.version,projection:P,nativeSize:[G.width,G.height],footRadius:G.footRadius,speed:G.speed,routes:routes.length,townFloorPolygons:floors.length,publicCourtTraversal:physicalPublicIds.has('dependent_origination_court'),loopPoints:routes[0].points.length,visibleArchedBridges:G.arches.length,publicLoopAlwaysOpen:true,precinctGates:gates.map(g=>({id:g.id,pathId:g.pathId,open:g.open(),readingUnlocked:g.readingUnlocked()})),heightSampler:'shared continuous bilinear field with blended authored paths and true bridge arches',terrain:base.inspect(),counters:{...counters}};}
- return {entry,paths:routes,routes,gates,sample,heightAt,normalAt,heightAtPixel,pixelToWorld,worldToPixel,project,unprojectGround:pixelToWorld,isWalkable,nearestWalkable,solveMotion,landmarkAccess,isGateOpen:open,inspect,geography:G};
+ return {entry,arrivals,portalAccess,paths:routes,routes,gates,sample,heightAt,normalAt,heightAtPixel,pixelToWorld,worldToPixel,project,unprojectGround:pixelToWorld,isWalkable,nearestWalkable,solveMotion,landmarkAccess,isGateOpen:open,inspect,geography:G};
 }

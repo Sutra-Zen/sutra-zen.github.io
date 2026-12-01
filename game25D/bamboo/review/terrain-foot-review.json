@@ -1,0 +1,3192 @@
+{
+  "startHash": {
+    "game25D/bamboo/terrain.js": "b92828bf9fe51215e95baba38d697355d7e1608b56c22fda32314730ed0cae7d",
+    "game25D/bamboo/geography.js": "22e0d104182c96107d4e08782c59b0158f5ac87d34ce25151723f04f3abc8429",
+    "game25D/wisdom/terrain.js": "1ecf13b1c1c69b91683faf39031e74e4d1d7ddc296c5ebfb5ca37e8994a755e2",
+    "game25D/wisdom/geography.js": "f65ac687c7bd3ca8de8f37e461763e86f6ca2cf0a6c937e968e92aee2dff9e73"
+  },
+  "endHash": {
+    "game25D/bamboo/terrain.js": "b92828bf9fe51215e95baba38d697355d7e1608b56c22fda32314730ed0cae7d",
+    "game25D/bamboo/geography.js": "22e0d104182c96107d4e08782c59b0158f5ac87d34ce25151723f04f3abc8429",
+    "game25D/wisdom/terrain.js": "1ecf13b1c1c69b91683faf39031e74e4d1d7ddc296c5ebfb5ca37e8994a755e2",
+    "game25D/wisdom/geography.js": "f65ac687c7bd3ca8de8f37e461763e86f6ca2cf0a6c937e968e92aee2dff9e73"
+  },
+  "elapsedMs": 1832.8304960000005,
+  "checks": [
+    {
+      "name": "prefix0-bamboo-main-road-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix0-bamboo-main-road-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix0-woodland-footbridge-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix0-woodland-footbridge-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix0-bamboo-cave-path-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix0-bamboo-cave-path-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix0-future-forest-path-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix0-future-forest-path-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix0-dock-public-stairs-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix0-dock-public-stairs-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix0-dock-public-boardwalk-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix0-dock-public-boardwalk-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix0-stream-stone-bridge-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix0-stream-stone-bridge-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix0-lower-stream-path-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix0-lower-stream-path-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix0-breathing-stone-steps-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix0-breathing-stone-steps-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix8-bamboo-main-road-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix8-bamboo-main-road-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix8-woodland-footbridge-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix8-woodland-footbridge-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix8-bamboo-cave-path-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix8-bamboo-cave-path-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix8-future-forest-path-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix8-future-forest-path-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix8-dock-public-stairs-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix8-dock-public-stairs-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix8-dock-public-boardwalk-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix8-dock-public-boardwalk-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix8-stream-stone-bridge-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix8-stream-stone-bridge-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix8-lower-stream-path-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix8-lower-stream-path-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix8-breathing-stone-steps-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix8-breathing-stone-steps-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix9-bamboo-main-road-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix9-bamboo-main-road-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix9-woodland-footbridge-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix9-woodland-footbridge-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix9-bamboo-cave-path-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix9-bamboo-cave-path-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix9-future-forest-path-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix9-future-forest-path-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix9-dock-public-stairs-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix9-dock-public-stairs-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix9-dock-public-boardwalk-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix9-dock-public-boardwalk-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix9-stream-stone-bridge-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix9-stream-stone-bridge-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix9-lower-stream-path-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix9-lower-stream-path-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix9-dock-reading-platform-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix9-dock-reading-platform-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix9-breathing-stone-steps-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix9-breathing-stone-steps-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix10-bamboo-main-road-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix10-bamboo-main-road-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix10-woodland-footbridge-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix10-woodland-footbridge-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix10-bamboo-cave-path-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix10-bamboo-cave-path-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix10-future-forest-path-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix10-future-forest-path-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix10-dock-public-stairs-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix10-dock-public-stairs-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix10-dock-public-boardwalk-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix10-dock-public-boardwalk-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix10-stream-stone-bridge-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix10-stream-stone-bridge-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix10-lower-stream-path-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix10-lower-stream-path-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix10-cave-reading-steps-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix10-cave-reading-steps-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix10-dock-reading-platform-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix10-dock-reading-platform-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix10-breathing-stone-steps-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix10-breathing-stone-steps-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix14-bamboo-main-road-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix14-bamboo-main-road-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix14-woodland-footbridge-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix14-woodland-footbridge-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix14-bamboo-cave-path-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix14-bamboo-cave-path-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix14-future-forest-path-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix14-future-forest-path-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix14-dock-public-stairs-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix14-dock-public-stairs-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix14-dock-public-boardwalk-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix14-dock-public-boardwalk-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix14-stream-stone-bridge-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix14-stream-stone-bridge-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix14-lower-stream-path-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix14-lower-stream-path-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix14-cave-reading-steps-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix14-cave-reading-steps-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix14-dock-reading-platform-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix14-dock-reading-platform-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix14-breathing-stone-steps-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prefix14-breathing-stone-steps-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "walked-route-feet-stay-on-supported-floor",
+      "pass": true,
+      "detail": {
+        "walkedMotions": 7812,
+        "uniqueFootChecks": 812,
+        "perimeterPoints": 25984,
+        "issues": []
+      }
+    },
+    {
+      "name": "supported-offcenter-manual-fans",
+      "pass": true,
+      "detail": {
+        "tested": 360,
+        "supported": 360,
+        "boundaryLimited": 0,
+        "failures": []
+      }
+    },
+    {
+      "name": "old15-route-data-identical",
+      "pass": true
+    },
+    {
+      "name": "old1118-height-normal-identical",
+      "pass": true,
+      "detail": {
+        "samples": 1118,
+        "maxH": 0,
+        "maxN": 0,
+        "changedWalking": 0
+      }
+    },
+    {
+      "name": "portal-wisdom",
+      "pass": true,
+      "detail": {
+        "scene": "wisdom",
+        "id": "bamboo",
+        "available": true,
+        "distance": 4.79835657480526,
+        "inward": 3.125,
+        "pointWalkable": true,
+        "arrivalWalkable": true
+      }
+    },
+    {
+      "name": "portal-bamboo",
+      "pass": true,
+      "detail": {
+        "scene": "bamboo",
+        "id": "wisdom",
+        "available": true,
+        "distance": 7.149801118421838,
+        "inward": 6.276041666666671,
+        "pointWalkable": true,
+        "arrivalWalkable": true
+      }
+    },
+    {
+      "name": "portal-bamboo-future",
+      "pass": true,
+      "detail": {
+        "scene": "bamboo-future",
+        "id": "effort",
+        "available": false,
+        "distance": 9.42377359026391,
+        "inward": 9.375,
+        "pointWalkable": true,
+        "arrivalWalkable": true
+      }
+    },
+    {
+      "name": "future-exit-not-available",
+      "pass": true
+    },
+    {
+      "name": "source-frozen",
+      "pass": true,
+      "detail": {
+        "startHash": {
+          "game25D/bamboo/terrain.js": "b92828bf9fe51215e95baba38d697355d7e1608b56c22fda32314730ed0cae7d",
+          "game25D/bamboo/geography.js": "22e0d104182c96107d4e08782c59b0158f5ac87d34ce25151723f04f3abc8429",
+          "game25D/wisdom/terrain.js": "1ecf13b1c1c69b91683faf39031e74e4d1d7ddc296c5ebfb5ca37e8994a755e2",
+          "game25D/wisdom/geography.js": "f65ac687c7bd3ca8de8f37e461763e86f6ca2cf0a6c937e968e92aee2dff9e73"
+        },
+        "endHash": {
+          "game25D/bamboo/terrain.js": "b92828bf9fe51215e95baba38d697355d7e1608b56c22fda32314730ed0cae7d",
+          "game25D/bamboo/geography.js": "22e0d104182c96107d4e08782c59b0158f5ac87d34ce25151723f04f3abc8429",
+          "game25D/wisdom/terrain.js": "1ecf13b1c1c69b91683faf39031e74e4d1d7ddc296c5ebfb5ca37e8994a755e2",
+          "game25D/wisdom/geography.js": "f65ac687c7bd3ca8de8f37e461763e86f6ca2cf0a6c937e968e92aee2dff9e73"
+        }
+      }
+    }
+  ],
+  "failures": [],
+  "prefixSummaries": [
+    {
+      "prefix": 0,
+      "current": "four-truths",
+      "eligibleDirectionalRoutes": 18
+    },
+    {
+      "prefix": 8,
+      "current": "anapana",
+      "eligibleDirectionalRoutes": 18
+    },
+    {
+      "prefix": 9,
+      "current": "iddhipada",
+      "eligibleDirectionalRoutes": 20
+    },
+    {
+      "prefix": 10,
+      "current": "four-jhanas",
+      "eligibleDirectionalRoutes": 22
+    },
+    {
+      "prefix": 14,
+      "current": null,
+      "eligibleDirectionalRoutes": 22
+    }
+  ],
+  "fanResults": [
+    {
+      "route": "bamboo-main-road",
+      "segment": 1,
+      "offset": -0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 1,
+      "offset": -0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 1,
+      "offset": -0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 1,
+      "offset": 0,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 1,
+      "offset": 0,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 1,
+      "offset": 0,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 1,
+      "offset": 0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 1,
+      "offset": 0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 1,
+      "offset": 0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 2,
+      "offset": -0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 2,
+      "offset": -0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 2,
+      "offset": -0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 2,
+      "offset": 0,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 2,
+      "offset": 0,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 2,
+      "offset": 0,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 2,
+      "offset": 0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 2,
+      "offset": 0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 2,
+      "offset": 0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 3,
+      "offset": -0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 3,
+      "offset": -0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 3,
+      "offset": -0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 3,
+      "offset": 0,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 3,
+      "offset": 0,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 3,
+      "offset": 0,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 3,
+      "offset": 0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 3,
+      "offset": 0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 3,
+      "offset": 0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 4,
+      "offset": -0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 4,
+      "offset": -0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 4,
+      "offset": -0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 4,
+      "offset": 0,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 4,
+      "offset": 0,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 4,
+      "offset": 0,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 4,
+      "offset": 0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 4,
+      "offset": 0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 4,
+      "offset": 0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 5,
+      "offset": -0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 5,
+      "offset": -0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 5,
+      "offset": -0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 5,
+      "offset": 0,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 5,
+      "offset": 0,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 5,
+      "offset": 0,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 5,
+      "offset": 0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 5,
+      "offset": 0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 5,
+      "offset": 0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 6,
+      "offset": -0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 6,
+      "offset": -0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 6,
+      "offset": -0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 6,
+      "offset": 0,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 6,
+      "offset": 0,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 6,
+      "offset": 0,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 6,
+      "offset": 0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 6,
+      "offset": 0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 6,
+      "offset": 0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 7,
+      "offset": -0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 7,
+      "offset": -0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 7,
+      "offset": -0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 7,
+      "offset": 0,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 7,
+      "offset": 0,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 7,
+      "offset": 0,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 7,
+      "offset": 0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 7,
+      "offset": 0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 7,
+      "offset": 0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 8,
+      "offset": -0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 8,
+      "offset": -0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 8,
+      "offset": -0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 8,
+      "offset": 0,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 8,
+      "offset": 0,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 8,
+      "offset": 0,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 8,
+      "offset": 0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 8,
+      "offset": 0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 8,
+      "offset": 0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 9,
+      "offset": -0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 9,
+      "offset": -0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 9,
+      "offset": -0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 9,
+      "offset": 0,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 9,
+      "offset": 0,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 9,
+      "offset": 0,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 9,
+      "offset": 0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 9,
+      "offset": 0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 9,
+      "offset": 0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 10,
+      "offset": -0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 10,
+      "offset": -0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 10,
+      "offset": -0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 10,
+      "offset": 0,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 10,
+      "offset": 0,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 10,
+      "offset": 0,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 10,
+      "offset": 0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 10,
+      "offset": 0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 10,
+      "offset": 0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 11,
+      "offset": -0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 11,
+      "offset": -0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 11,
+      "offset": -0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 11,
+      "offset": 0,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 11,
+      "offset": 0,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 11,
+      "offset": 0,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 11,
+      "offset": 0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 11,
+      "offset": 0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-main-road",
+      "segment": 11,
+      "offset": 0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "woodland-footbridge",
+      "segment": 1,
+      "offset": -0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "woodland-footbridge",
+      "segment": 1,
+      "offset": -0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "woodland-footbridge",
+      "segment": 1,
+      "offset": -0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "woodland-footbridge",
+      "segment": 1,
+      "offset": 0,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "woodland-footbridge",
+      "segment": 1,
+      "offset": 0,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "woodland-footbridge",
+      "segment": 1,
+      "offset": 0,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "woodland-footbridge",
+      "segment": 1,
+      "offset": 0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "woodland-footbridge",
+      "segment": 1,
+      "offset": 0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "woodland-footbridge",
+      "segment": 1,
+      "offset": 0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "woodland-footbridge",
+      "segment": 2,
+      "offset": -0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "woodland-footbridge",
+      "segment": 2,
+      "offset": -0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "woodland-footbridge",
+      "segment": 2,
+      "offset": -0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "woodland-footbridge",
+      "segment": 2,
+      "offset": 0,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "woodland-footbridge",
+      "segment": 2,
+      "offset": 0,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "woodland-footbridge",
+      "segment": 2,
+      "offset": 0,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "woodland-footbridge",
+      "segment": 2,
+      "offset": 0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "woodland-footbridge",
+      "segment": 2,
+      "offset": 0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "woodland-footbridge",
+      "segment": 2,
+      "offset": 0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "woodland-footbridge",
+      "segment": 3,
+      "offset": -0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "woodland-footbridge",
+      "segment": 3,
+      "offset": -0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "woodland-footbridge",
+      "segment": 3,
+      "offset": -0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "woodland-footbridge",
+      "segment": 3,
+      "offset": 0,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "woodland-footbridge",
+      "segment": 3,
+      "offset": 0,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "woodland-footbridge",
+      "segment": 3,
+      "offset": 0,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "woodland-footbridge",
+      "segment": 3,
+      "offset": 0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "woodland-footbridge",
+      "segment": 3,
+      "offset": 0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "woodland-footbridge",
+      "segment": 3,
+      "offset": 0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "woodland-footbridge",
+      "segment": 4,
+      "offset": -0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "woodland-footbridge",
+      "segment": 4,
+      "offset": -0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "woodland-footbridge",
+      "segment": 4,
+      "offset": -0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "woodland-footbridge",
+      "segment": 4,
+      "offset": 0,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "woodland-footbridge",
+      "segment": 4,
+      "offset": 0,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "woodland-footbridge",
+      "segment": 4,
+      "offset": 0,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "woodland-footbridge",
+      "segment": 4,
+      "offset": 0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "woodland-footbridge",
+      "segment": 4,
+      "offset": 0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "woodland-footbridge",
+      "segment": 4,
+      "offset": 0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 1,
+      "offset": -0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 1,
+      "offset": -0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 1,
+      "offset": -0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 1,
+      "offset": 0,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 1,
+      "offset": 0,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 1,
+      "offset": 0,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 1,
+      "offset": 0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 1,
+      "offset": 0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 1,
+      "offset": 0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 2,
+      "offset": -0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 2,
+      "offset": -0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 2,
+      "offset": -0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 2,
+      "offset": 0,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 2,
+      "offset": 0,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 2,
+      "offset": 0,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 2,
+      "offset": 0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 2,
+      "offset": 0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 2,
+      "offset": 0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 3,
+      "offset": -0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 3,
+      "offset": -0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 3,
+      "offset": -0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 3,
+      "offset": 0,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 3,
+      "offset": 0,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 3,
+      "offset": 0,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 3,
+      "offset": 0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 3,
+      "offset": 0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 3,
+      "offset": 0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 4,
+      "offset": -0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 4,
+      "offset": -0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 4,
+      "offset": -0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 4,
+      "offset": 0,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 4,
+      "offset": 0,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 4,
+      "offset": 0,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 4,
+      "offset": 0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 4,
+      "offset": 0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 4,
+      "offset": 0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 5,
+      "offset": -0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 5,
+      "offset": -0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 5,
+      "offset": -0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 5,
+      "offset": 0,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 5,
+      "offset": 0,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 5,
+      "offset": 0,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 5,
+      "offset": 0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 5,
+      "offset": 0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 5,
+      "offset": 0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 6,
+      "offset": -0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 6,
+      "offset": -0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 6,
+      "offset": -0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 6,
+      "offset": 0,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 6,
+      "offset": 0,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 6,
+      "offset": 0,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 6,
+      "offset": 0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 6,
+      "offset": 0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 6,
+      "offset": 0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 7,
+      "offset": -0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 7,
+      "offset": -0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 7,
+      "offset": -0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 7,
+      "offset": 0,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 7,
+      "offset": 0,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 7,
+      "offset": 0,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 7,
+      "offset": 0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 7,
+      "offset": 0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 7,
+      "offset": 0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 8,
+      "offset": -0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 8,
+      "offset": -0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 8,
+      "offset": -0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 8,
+      "offset": 0,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 8,
+      "offset": 0,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 8,
+      "offset": 0,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 8,
+      "offset": 0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 8,
+      "offset": 0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 8,
+      "offset": 0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 9,
+      "offset": -0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 9,
+      "offset": -0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 9,
+      "offset": -0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 9,
+      "offset": 0,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 9,
+      "offset": 0,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 9,
+      "offset": 0,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 9,
+      "offset": 0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 9,
+      "offset": 0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 9,
+      "offset": 0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 10,
+      "offset": -0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 10,
+      "offset": -0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 10,
+      "offset": -0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 10,
+      "offset": 0,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 10,
+      "offset": 0,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 10,
+      "offset": 0,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 10,
+      "offset": 0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 10,
+      "offset": 0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "bamboo-cave-path",
+      "segment": 10,
+      "offset": 0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "dock-public-stairs",
+      "segment": 1,
+      "offset": -0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "dock-public-stairs",
+      "segment": 1,
+      "offset": -0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "dock-public-stairs",
+      "segment": 1,
+      "offset": -0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "dock-public-stairs",
+      "segment": 1,
+      "offset": 0,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "dock-public-stairs",
+      "segment": 1,
+      "offset": 0,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "dock-public-stairs",
+      "segment": 1,
+      "offset": 0,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "dock-public-stairs",
+      "segment": 1,
+      "offset": 0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "dock-public-stairs",
+      "segment": 1,
+      "offset": 0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "dock-public-stairs",
+      "segment": 1,
+      "offset": 0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "dock-public-stairs",
+      "segment": 2,
+      "offset": -0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "dock-public-stairs",
+      "segment": 2,
+      "offset": -0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "dock-public-stairs",
+      "segment": 2,
+      "offset": -0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "dock-public-stairs",
+      "segment": 2,
+      "offset": 0,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "dock-public-stairs",
+      "segment": 2,
+      "offset": 0,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "dock-public-stairs",
+      "segment": 2,
+      "offset": 0,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "dock-public-stairs",
+      "segment": 2,
+      "offset": 0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "dock-public-stairs",
+      "segment": 2,
+      "offset": 0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "dock-public-stairs",
+      "segment": 2,
+      "offset": 0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "dock-public-stairs",
+      "segment": 3,
+      "offset": -0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "dock-public-stairs",
+      "segment": 3,
+      "offset": -0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "dock-public-stairs",
+      "segment": 3,
+      "offset": -0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "dock-public-stairs",
+      "segment": 3,
+      "offset": 0,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "dock-public-stairs",
+      "segment": 3,
+      "offset": 0,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "dock-public-stairs",
+      "segment": 3,
+      "offset": 0,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "dock-public-stairs",
+      "segment": 3,
+      "offset": 0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "dock-public-stairs",
+      "segment": 3,
+      "offset": 0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "dock-public-stairs",
+      "segment": 3,
+      "offset": 0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "dock-public-stairs",
+      "segment": 4,
+      "offset": -0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "dock-public-stairs",
+      "segment": 4,
+      "offset": -0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "dock-public-stairs",
+      "segment": 4,
+      "offset": -0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "dock-public-stairs",
+      "segment": 4,
+      "offset": 0,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "dock-public-stairs",
+      "segment": 4,
+      "offset": 0,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "dock-public-stairs",
+      "segment": 4,
+      "offset": 0,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "dock-public-stairs",
+      "segment": 4,
+      "offset": 0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "dock-public-stairs",
+      "segment": 4,
+      "offset": 0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "dock-public-stairs",
+      "segment": 4,
+      "offset": 0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "dock-public-stairs",
+      "segment": 5,
+      "offset": -0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "dock-public-stairs",
+      "segment": 5,
+      "offset": -0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "dock-public-stairs",
+      "segment": 5,
+      "offset": -0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "dock-public-stairs",
+      "segment": 5,
+      "offset": 0,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "dock-public-stairs",
+      "segment": 5,
+      "offset": 0,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "dock-public-stairs",
+      "segment": 5,
+      "offset": 0,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "dock-public-stairs",
+      "segment": 5,
+      "offset": 0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "dock-public-stairs",
+      "segment": 5,
+      "offset": 0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "dock-public-stairs",
+      "segment": 5,
+      "offset": 0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "stream-stone-bridge",
+      "segment": 1,
+      "offset": -0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "stream-stone-bridge",
+      "segment": 1,
+      "offset": -0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "stream-stone-bridge",
+      "segment": 1,
+      "offset": -0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "stream-stone-bridge",
+      "segment": 1,
+      "offset": 0,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "stream-stone-bridge",
+      "segment": 1,
+      "offset": 0,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "stream-stone-bridge",
+      "segment": 1,
+      "offset": 0,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "stream-stone-bridge",
+      "segment": 1,
+      "offset": 0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "stream-stone-bridge",
+      "segment": 1,
+      "offset": 0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "stream-stone-bridge",
+      "segment": 1,
+      "offset": 0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "stream-stone-bridge",
+      "segment": 2,
+      "offset": -0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "stream-stone-bridge",
+      "segment": 2,
+      "offset": -0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "stream-stone-bridge",
+      "segment": 2,
+      "offset": -0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "stream-stone-bridge",
+      "segment": 2,
+      "offset": 0,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "stream-stone-bridge",
+      "segment": 2,
+      "offset": 0,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "stream-stone-bridge",
+      "segment": 2,
+      "offset": 0,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "stream-stone-bridge",
+      "segment": 2,
+      "offset": 0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "stream-stone-bridge",
+      "segment": 2,
+      "offset": 0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "stream-stone-bridge",
+      "segment": 2,
+      "offset": 0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "stream-stone-bridge",
+      "segment": 3,
+      "offset": -0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "stream-stone-bridge",
+      "segment": 3,
+      "offset": -0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "stream-stone-bridge",
+      "segment": 3,
+      "offset": -0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "stream-stone-bridge",
+      "segment": 3,
+      "offset": 0,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "stream-stone-bridge",
+      "segment": 3,
+      "offset": 0,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "stream-stone-bridge",
+      "segment": 3,
+      "offset": 0,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "stream-stone-bridge",
+      "segment": 3,
+      "offset": 0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "stream-stone-bridge",
+      "segment": 3,
+      "offset": 0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "stream-stone-bridge",
+      "segment": 3,
+      "offset": 0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "stream-stone-bridge",
+      "segment": 4,
+      "offset": -0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "stream-stone-bridge",
+      "segment": 4,
+      "offset": -0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "stream-stone-bridge",
+      "segment": 4,
+      "offset": -0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "stream-stone-bridge",
+      "segment": 4,
+      "offset": 0,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "stream-stone-bridge",
+      "segment": 4,
+      "offset": 0,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "stream-stone-bridge",
+      "segment": 4,
+      "offset": 0,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "stream-stone-bridge",
+      "segment": 4,
+      "offset": 0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "stream-stone-bridge",
+      "segment": 4,
+      "offset": 0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "stream-stone-bridge",
+      "segment": 4,
+      "offset": 0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "stream-stone-bridge",
+      "segment": 5,
+      "offset": -0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "stream-stone-bridge",
+      "segment": 5,
+      "offset": -0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "stream-stone-bridge",
+      "segment": 5,
+      "offset": -0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "stream-stone-bridge",
+      "segment": 5,
+      "offset": 0,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "stream-stone-bridge",
+      "segment": 5,
+      "offset": 0,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "stream-stone-bridge",
+      "segment": 5,
+      "offset": 0,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "stream-stone-bridge",
+      "segment": 5,
+      "offset": 0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "stream-stone-bridge",
+      "segment": 5,
+      "offset": 0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "stream-stone-bridge",
+      "segment": 5,
+      "offset": 0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "breathing-stone-steps",
+      "segment": 1,
+      "offset": -0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "breathing-stone-steps",
+      "segment": 1,
+      "offset": -0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "breathing-stone-steps",
+      "segment": 1,
+      "offset": -0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "breathing-stone-steps",
+      "segment": 1,
+      "offset": 0,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "breathing-stone-steps",
+      "segment": 1,
+      "offset": 0,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "breathing-stone-steps",
+      "segment": 1,
+      "offset": 0,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "breathing-stone-steps",
+      "segment": 1,
+      "offset": 0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "breathing-stone-steps",
+      "segment": 1,
+      "offset": 0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "breathing-stone-steps",
+      "segment": 1,
+      "offset": 0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "breathing-stone-steps",
+      "segment": 2,
+      "offset": -0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "breathing-stone-steps",
+      "segment": 2,
+      "offset": -0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "breathing-stone-steps",
+      "segment": 2,
+      "offset": -0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "breathing-stone-steps",
+      "segment": 2,
+      "offset": 0,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "breathing-stone-steps",
+      "segment": 2,
+      "offset": 0,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "breathing-stone-steps",
+      "segment": 2,
+      "offset": 0,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "breathing-stone-steps",
+      "segment": 2,
+      "offset": 0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "breathing-stone-steps",
+      "segment": 2,
+      "offset": 0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "breathing-stone-steps",
+      "segment": 2,
+      "offset": 0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "breathing-stone-steps",
+      "segment": 3,
+      "offset": -0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "breathing-stone-steps",
+      "segment": 3,
+      "offset": -0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "breathing-stone-steps",
+      "segment": 3,
+      "offset": -0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "breathing-stone-steps",
+      "segment": 3,
+      "offset": 0,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "breathing-stone-steps",
+      "segment": 3,
+      "offset": 0,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "breathing-stone-steps",
+      "segment": 3,
+      "offset": 0,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "breathing-stone-steps",
+      "segment": 3,
+      "offset": 0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "breathing-stone-steps",
+      "segment": 3,
+      "offset": 0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "breathing-stone-steps",
+      "segment": 3,
+      "offset": 0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "breathing-stone-steps",
+      "segment": 4,
+      "offset": -0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "breathing-stone-steps",
+      "segment": 4,
+      "offset": -0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "breathing-stone-steps",
+      "segment": 4,
+      "offset": -0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "breathing-stone-steps",
+      "segment": 4,
+      "offset": 0,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "breathing-stone-steps",
+      "segment": 4,
+      "offset": 0,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "breathing-stone-steps",
+      "segment": 4,
+      "offset": 0,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "breathing-stone-steps",
+      "segment": 4,
+      "offset": 0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "breathing-stone-steps",
+      "segment": 4,
+      "offset": 0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "breathing-stone-steps",
+      "segment": 4,
+      "offset": 0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "breathing-stone-steps",
+      "segment": 5,
+      "offset": -0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "breathing-stone-steps",
+      "segment": 5,
+      "offset": -0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "breathing-stone-steps",
+      "segment": 5,
+      "offset": -0.2,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "breathing-stone-steps",
+      "segment": 5,
+      "offset": 0,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "breathing-stone-steps",
+      "segment": 5,
+      "offset": 0,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "breathing-stone-steps",
+      "segment": 5,
+      "offset": 0,
+      "fan": 0.12,
+      "pass": true
+    },
+    {
+      "route": "breathing-stone-steps",
+      "segment": 5,
+      "offset": 0.2,
+      "fan": -0.12,
+      "pass": true
+    },
+    {
+      "route": "breathing-stone-steps",
+      "segment": 5,
+      "offset": 0.2,
+      "fan": 0,
+      "pass": true
+    },
+    {
+      "route": "breathing-stone-steps",
+      "segment": 5,
+      "offset": 0.2,
+      "fan": 0.12,
+      "pass": true
+    }
+  ],
+  "portals": [
+    {
+      "scene": "wisdom",
+      "id": "bamboo",
+      "available": true,
+      "distance": 4.79835657480526,
+      "inward": 3.125,
+      "pointWalkable": true,
+      "arrivalWalkable": true
+    },
+    {
+      "scene": "bamboo",
+      "id": "wisdom",
+      "available": true,
+      "distance": 7.149801118421838,
+      "inward": 6.276041666666671,
+      "pointWalkable": true,
+      "arrivalWalkable": true
+    },
+    {
+      "scene": "bamboo-future",
+      "id": "effort",
+      "available": false,
+      "distance": 9.42377359026391,
+      "inward": 9.375,
+      "pointWalkable": true,
+      "arrivalWalkable": true
+    }
+  ],
+  "archiveNote": "Focused task evidence copied from /tmp/bamboo-focused-foot-review.json; no test modifies real player saves."
+}

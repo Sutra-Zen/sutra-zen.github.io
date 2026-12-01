@@ -1,0 +1,287 @@
+{
+  "result": "pass",
+  "checks": 68,
+  "cases": [
+    {
+      "name": "four scenic places reuse exactly three original books",
+      "result": "pass"
+    },
+    {
+      "name": "secondary stream alias reads breathing qualification and preserves scenic alias ID",
+      "result": "pass"
+    },
+    {
+      "name": "locked or throwing qualification does not select a book",
+      "result": "pass"
+    },
+    {
+      "name": "allowed landmark wisdom:truth_wheel_ruin",
+      "result": "pass"
+    },
+    {
+      "name": "allowed landmark wisdom:aggregates_lake",
+      "result": "pass"
+    },
+    {
+      "name": "allowed landmark wisdom:senses_lake",
+      "result": "pass"
+    },
+    {
+      "name": "allowed landmark wisdom:dependent_origination_court",
+      "result": "pass"
+    },
+    {
+      "name": "allowed landmark wisdom:path_station",
+      "result": "pass"
+    },
+    {
+      "name": "allowed landmark wisdom:fruition_valley",
+      "result": "pass"
+    },
+    {
+      "name": "allowed landmark bamboo:breathing_grove",
+      "result": "pass"
+    },
+    {
+      "name": "allowed landmark bamboo:calm_insight_streams",
+      "result": "pass"
+    },
+    {
+      "name": "allowed landmark bamboo:endeavor_boathouse",
+      "result": "pass"
+    },
+    {
+      "name": "allowed landmark bamboo:jhana_water_garden",
+      "result": "pass"
+    },
+    {
+      "name": "entry+auto allowlist wisdom:wisdom",
+      "result": "pass"
+    },
+    {
+      "name": "entry+auto allowlist wisdom:bamboo",
+      "result": "pass"
+    },
+    {
+      "name": "entry+auto allowlist wisdom:effort",
+      "result": "pass"
+    },
+    {
+      "name": "entry+auto allowlist wisdom:unknown",
+      "result": "pass"
+    },
+    {
+      "name": "entry+auto allowlist wisdom:https://evil.example",
+      "result": "pass"
+    },
+    {
+      "name": "entry+auto allowlist wisdom:__proto__",
+      "result": "pass"
+    },
+    {
+      "name": "entry+auto allowlist bamboo:wisdom",
+      "result": "pass"
+    },
+    {
+      "name": "entry+auto allowlist bamboo:bamboo",
+      "result": "pass"
+    },
+    {
+      "name": "entry+auto allowlist bamboo:effort",
+      "result": "pass"
+    },
+    {
+      "name": "entry+auto allowlist bamboo:unknown",
+      "result": "pass"
+    },
+    {
+      "name": "entry+auto allowlist bamboo:https://evil.example",
+      "result": "pass"
+    },
+    {
+      "name": "entry+auto allowlist bamboo:__proto__",
+      "result": "pass"
+    },
+    {
+      "name": "unknown regions reject URLs; unsupported auto never propagates",
+      "result": "pass"
+    },
+    {
+      "name": "book-to-region four-truths",
+      "result": "pass"
+    },
+    {
+      "name": "book-to-region five-aggregates",
+      "result": "pass"
+    },
+    {
+      "name": "book-to-region six-senses",
+      "result": "pass"
+    },
+    {
+      "name": "book-to-region twelve-links",
+      "result": "pass"
+    },
+    {
+      "name": "book-to-region eightfold-path",
+      "result": "pass"
+    },
+    {
+      "name": "book-to-region four-fruits-ten-fetters",
+      "result": "pass"
+    },
+    {
+      "name": "book-to-region anapana",
+      "result": "pass"
+    },
+    {
+      "name": "book-to-region iddhipada",
+      "result": "pass"
+    },
+    {
+      "name": "book-to-region four-jhanas",
+      "result": "pass"
+    },
+    {
+      "name": "book-to-region right-effort",
+      "result": "pass"
+    },
+    {
+      "name": "book-to-region mindfulness",
+      "result": "pass"
+    },
+    {
+      "name": "book-to-region seven-factors",
+      "result": "pass"
+    },
+    {
+      "name": "book-to-region unknown",
+      "result": "pass"
+    },
+    {
+      "name": "unchanged bookAtVisit retains selected bamboo four-truths",
+      "result": "pass"
+    },
+    {
+      "name": "unchanged bookAtVisit retains selected bamboo anapana",
+      "result": "pass"
+    },
+    {
+      "name": "unchanged bookAtVisit retains selected bamboo right-effort",
+      "result": "pass"
+    },
+    {
+      "name": "unchanged bookAtVisit retains selected bamboo null",
+      "result": "pass"
+    },
+    {
+      "name": "changed book discards old visit five-aggregates",
+      "result": "pass"
+    },
+    {
+      "name": "changed book discards old visit anapana",
+      "result": "pass"
+    },
+    {
+      "name": "changed book discards old visit right-effort",
+      "result": "pass"
+    },
+    {
+      "name": "changed book discards old visit null",
+      "result": "pass"
+    },
+    {
+      "name": "completed journey without matching manual visit defaults to wisdom",
+      "result": "pass"
+    },
+    {
+      "name": "invalid visit ignored bad-json",
+      "result": "pass"
+    },
+    {
+      "name": "invalid visit ignored {\"version\":2,\"id\":\"bamboo\",\"bookAtVisit\":\"four-truths\"}",
+      "result": "pass"
+    },
+    {
+      "name": "invalid visit ignored {\"version\":1,\"id\":\"effort\",\"bookAtVisit\":\"four-truths\"}",
+      "result": "pass"
+    },
+    {
+      "name": "invalid visit ignored {\"version\":1,\"id\":\"__proto__\",\"bookAtVisit\":\"four-truths\"}",
+      "result": "pass"
+    },
+    {
+      "name": "explicit full world always wins even when storage getter throws",
+      "result": "pass"
+    },
+    {
+      "name": "localStorage getter and methods throw safely without progress writes",
+      "result": "pass"
+    },
+    {
+      "name": "only known neighbour portal has href; effort remains disabled and href null",
+      "result": "pass"
+    },
+    {
+      "name": "arrival only from actual neighbour bamboo:wisdom",
+      "result": "pass"
+    },
+    {
+      "name": "arrival only from actual neighbour wisdom:bamboo",
+      "result": "pass"
+    },
+    {
+      "name": "arrival only from actual neighbour bamboo:effort",
+      "result": "pass"
+    },
+    {
+      "name": "arrival only from actual neighbour wisdom:wisdom",
+      "result": "pass"
+    },
+    {
+      "name": "arrival only from actual neighbour bamboo:unknown",
+      "result": "pass"
+    },
+    {
+      "name": "nonfinite or physically invalid arrival is rejected",
+      "result": "pass"
+    },
+    {
+      "name": "auto destination remains a place/portal/world bamboo:anapana",
+      "result": "pass"
+    },
+    {
+      "name": "auto destination remains a place/portal/world bamboo:anapana",
+      "result": "pass"
+    },
+    {
+      "name": "auto destination remains a place/portal/world wisdom:anapana",
+      "result": "pass"
+    },
+    {
+      "name": "auto destination remains a place/portal/world bamboo:five-aggregates",
+      "result": "pass"
+    },
+    {
+      "name": "auto destination remains a place/portal/world bamboo:right-effort",
+      "result": "pass"
+    },
+    {
+      "name": "auto destination remains a place/portal/world wisdom:right-effort",
+      "result": "pass"
+    },
+    {
+      "name": "no current chapter or unknown region has no automatic destination",
+      "result": "pass"
+    }
+  ],
+  "sourceSHA256": {
+    "game25D/regions.js": "ccba11cf635b05224484c87c8cb5ee87f1f6ab444757ca9ef3e78c64da72ad72",
+    "game25D/bamboo/routes.js": "5e3c5d2eec96217ecc67fcc8a80e4d767b774c340d1c52502d6fc903dfc7d1cd"
+  },
+  "browserRun": false,
+  "repoEdited": false,
+  "scope": "Read-only pure-function VM at actual production-origin module URLs. Matching last region is retained even after all books completed if bookAtVisit:null; with no matching visit completed journey defaults to wisdom.",
+  "findings": [],
+  "archiveNote": "Focused task evidence copied from /tmp/bamboo-regional-pure-validation.json; no test modifies real player saves."
+}

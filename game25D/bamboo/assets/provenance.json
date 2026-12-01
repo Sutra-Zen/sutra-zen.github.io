@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "dateUTC": "2026-12-01",
+  "status": "art frozen; geometry and occlusion must use this final native image",
+  "tool": "image_gen.imagegen",
+  "operation": "edit of the author-approved meditation-bamboo draft",
+  "original": {
+    "file": "bamboo-approved-draft-v1.png",
+    "nativeDimensions": [
+      1672,
+      941
+    ],
+    "mode": "RGB",
+    "bytes": 3915673,
+    "sha256": "b6fd2aef3451dbf4cf33fd7c1c1e5e9b02699cadd2528d50702809ff6dab94ba",
+    "unchangedSource": "/workspace/generated_images/exec-545e3b3f-0c71-4268-8e08-89d60e59f212.png",
+    "authorReviewCopy": "/workspace/artifacts/sutrazen-bamboo-concept/meditation-bamboo-draft-v1.png"
+  },
+  "final": {
+    "file": "bamboo-region.png",
+    "nativeDimensions": [
+      1672,
+      941
+    ],
+    "mode": "RGB",
+    "bytes": 3714340,
+    "sha256": "d070f8dc8670f9e35bdc1f220a1e6a6f53c18e00c46c59196073d62a7d77fc8c",
+    "unchangedGeneratorOutput": "/workspace/generated_images/exec-3193816e-3168-430f-b249-70f4f67be09f.png"
+  },
+  "requestedChanges": [
+    "Remove the baked lower-right orange kitten and its shadow, repaint matching warm stone pavement.",
+    "Add a continuous dry left-side branch from the cave/dock main path, across the cave foothill above the dock roofs to the left image border; only an exit seam for a future rainforest region.",
+    "Retain the cave, dual streams, dock, boats, bridges, bamboo density and palette, all original landmark orientations and lower-right Wisdom Capital entrance."
+  ],
+  "inspection": {
+    "nativeSizeUnchanged": true,
+    "composition": "Same 1672×941 frame and overall landmark positions; no extension/crop/resampling.",
+    "bakedKittenRemoved": true,
+    "leftExitVisibleAndConnectedToMainPath": true,
+    "leftTrailStaysAboveBoatDockAndBelowCaveMountain": true,
+    "lowerRightEntrancePreserved": true,
+    "newTextOrUI": false,
+    "additionalBuildings": false,
+    "not4K": true,
+    "notes": "Higher native output was requested only if supported; the generator returned the original native dimensions. These art observations do not establish collision/route correctness."
+  },
+  "processing": "Byte-for-byte copies only; no Python/image-library pixel edits, cropping, repainting, resizing or upscaling."
+}

@@ -1,0 +1,3594 @@
+{
+  "result": "pass",
+  "engine": "Actual Linux WebKitGTK; native trusted WebDriver pointer/key input. Not physical iPad/iPhone Safari or installed PWA.",
+  "transport": "Local HTTP 3041; no public HTTPS claim",
+  "acceptInsecureCerts": false,
+  "physicalSafari": false,
+  "installedPWA": false,
+  "fixtureNotice": "Isolated QA profile only. Initial bookmark0 has first-book entry and authored train events seen. Full14 and prefix geometry/return fixtures use all dialogue IDs seen; not a claim of normal narrative completion.",
+  "sourceSHA256": {
+    "game25D/region-scene.js": "e389f52a3aaca49f613a326f65eb89f7dbb4548826f642cf974c881a1251f5d0",
+    "game25D/region.css": "e0871b8ed93bd93047c85a21349d523a4050ec809e04d1d2ec2d2d6b38a22c1a",
+    "game25D/regions.js": "ccba11cf635b05224484c87c8cb5ee87f1f6ab444757ca9ef3e78c64da72ad72",
+    "game25D/wisdom/terrain.js": "1ecf13b1c1c69b91683faf39031e74e4d1d7ddc296c5ebfb5ca37e8994a755e2",
+    "game25D/wisdom/routes.js": "519b07614e2025578ee413500d93431f1f8f4d0d865f612d2ca7c382a95a2158",
+    "game25D/wisdom/occlusion.js": "ed58f78b55b4c049ef9b41225f9a24dd914b181b1abc305eefb2c9f91480efae",
+    "game25D/wisdom/wisdom.js": "60326b62b77cabc689d77a52af45efd9ba69c04b24f122184ddd97a6be3a7ea1",
+    "game25D/wisdom/navigation.js": "67ebbc04a697ab86775f22c99f43e18245ed94a0ef5cb0f7089de4b1531bb9bc",
+    "game25D/wisdom/index.html": "f149e47de7303fb4d8fdd31324d0aba166531738c569d7e2333078e286bd3213",
+    "game25D/wisdom/geography.js": "f65ac687c7bd3ca8de8f37e461763e86f6ca2cf0a6c937e968e92aee2dff9e73",
+    "game25D/wisdom/wisdom.css": "9d04196fdc7a78424da721cb4ce7ad68f490fe4f1006305723c4a65dc298e30c",
+    "game25D/wisdom/assets/wisdom-capital-coast.png": "eb9448d673921ca7c7ffc64320560997825e20ed16bb0e7030445dedc5e67571",
+    "game25D/wisdom/assets/wisdom-capital.png": "c27caea19cf47aca64f6297b83d6fb7c900825e05fb9dc3dc79ed971649b1ade"
+  },
+  "cases": [
+    {
+      "kind": "ready-wall-seconds",
+      "seconds": 1.283,
+      "note": "Desktop startup observation, not device FPS."
+    },
+    {
+      "kind": "native-viewport-first-painted-art-and-cat",
+      "data": {
+        "actorCanvas": {
+          "x": 444.1822814941406,
+          "height": 291.63543701171875,
+          "top": 465.49859619140625,
+          "left": 444.1822814941406,
+          "right": 735.8177490234375,
+          "width": 291.6354675292969,
+          "bottom": 757.134033203125,
+          "y": 465.49859619140625
+        },
+        "controls": [
+          {
+            "hit": true,
+            "x": 838,
+            "label": "看全區",
+            "top": 12,
+            "height": 44,
+            "left": 838,
+            "right": 912,
+            "width": 74,
+            "bottom": 56,
+            "y": 12
+          },
+          {
+            "hit": true,
+            "x": 917,
+            "label": "找小貓",
+            "top": 12,
+            "height": 44,
+            "left": 917,
+            "right": 991,
+            "width": 74,
+            "bottom": 56,
+            "y": 12
+          },
+          {
+            "hit": true,
+            "x": 996,
+            "label": "＋",
+            "top": 12,
+            "height": 44,
+            "left": 996,
+            "right": 1040,
+            "width": 44,
+            "bottom": 56,
+            "y": 12
+          },
+          {
+            "hit": true,
+            "x": 1045,
+            "label": "−",
+            "top": 12,
+            "height": 44,
+            "left": 1045,
+            "right": 1089,
+            "width": 44,
+            "bottom": 56,
+            "y": 12
+          },
+          {
+            "hit": true,
+            "x": 1094,
+            "label": "大地圖",
+            "top": 12,
+            "height": 44,
+            "left": 1094,
+            "right": 1168,
+            "width": 74,
+            "bottom": 56,
+            "y": 12
+          },
+          {
+            "hit": true,
+            "x": 105,
+            "label": "拖曳圓盤行走，拖得越遠走得越快。也可使用方向鍵或 W A S D。",
+            "top": 646,
+            "height": 150,
+            "left": 105,
+            "right": 255,
+            "width": 150,
+            "bottom": 796,
+            "y": 646
+          },
+          {
+            "hit": true,
+            "x": 105,
+            "label": "自動前往下一關",
+            "top": 582,
+            "height": 48,
+            "left": 105,
+            "right": 295,
+            "width": 190,
+            "bottom": 630,
+            "y": 582
+          },
+          {
+            "hit": true,
+            "x": 774,
+            "label": "走近此處",
+            "top": 746,
+            "height": 44,
+            "left": 774,
+            "right": 992,
+            "width": 218,
+            "bottom": 790,
+            "y": 746
+          },
+          {
+            "hit": true,
+            "x": 10,
+            "label": "地圖",
+            "top": 318,
+            "height": 57.25,
+            "left": 10,
+            "right": 86,
+            "width": 76,
+            "bottom": 375.25,
+            "y": 318
+          },
+          {
+            "hit": true,
+            "x": 10,
+            "label": "城池",
+            "top": 381.25,
+            "height": 57.25,
+            "left": 10,
+            "right": 86,
+            "width": 76,
+            "bottom": 438.5,
+            "y": 381.25
+          },
+          {
+            "hit": true,
+            "x": 10,
+            "label": "書架",
+            "top": 444.5,
+            "height": 57.25,
+            "left": 10,
+            "right": 86,
+            "width": 76,
+            "bottom": 501.75,
+            "y": 444.5
+          },
+          {
+            "hit": true,
+            "x": 1022,
+            "label": "設定",
+            "top": 760,
+            "height": 48,
+            "left": 1022,
+            "right": 1170,
+            "width": 148,
+            "bottom": 808,
+            "y": 760
+          }
+        ],
+        "viewport": [
+          1180,
+          820
+        ],
+        "art": {
+          "width": 1964,
+          "complete": true,
+          "height": 801
+        }
+      },
+      "issues": [],
+      "eyesProtected": true,
+      "renderFrames": 5
+    },
+    {
+      "kind": "ready-wall-seconds",
+      "seconds": 0.111,
+      "note": "Desktop startup observation, not device FPS."
+    },
+    {
+      "kind": "native-earlyprogress-stairs-straight-up-centre",
+      "start": {
+        "x": 1325,
+        "y": 540
+      },
+      "end": {
+        "x": 1325,
+        "y": 413.10370008015894
+      },
+      "book": "five-aggregates",
+      "surface": {
+        "walkable": true,
+        "pathId": "fountain-public-loop",
+        "kind": "path",
+        "height": 1.6,
+        "blockedReason": null,
+        "lockedLandmark": null
+      }
+    },
+    {
+      "kind": "ready-wall-seconds",
+      "seconds": 0.094,
+      "note": "Desktop startup observation, not device FPS."
+    },
+    {
+      "kind": "native-earlyprogress-stairs-straight-up-left",
+      "start": {
+        "x": 1310,
+        "y": 540
+      },
+      "end": {
+        "x": 1310,
+        "y": 407.8767667536279
+      },
+      "book": "five-aggregates",
+      "surface": {
+        "walkable": true,
+        "pathId": "fountain-public-loop",
+        "kind": "path",
+        "height": 1.6,
+        "blockedReason": null,
+        "lockedLandmark": null
+      }
+    },
+    {
+      "kind": "ready-wall-seconds",
+      "seconds": 0.078,
+      "note": "Desktop startup observation, not device FPS."
+    },
+    {
+      "kind": "native-earlyprogress-stairs-straight-up-right",
+      "start": {
+        "x": 1340,
+        "y": 540
+      },
+      "end": {
+        "x": 1340,
+        "y": 404.2654310007521
+      },
+      "book": "five-aggregates",
+      "surface": {
+        "walkable": true,
+        "pathId": "fountain-public-loop",
+        "kind": "path",
+        "height": 1.6,
+        "blockedReason": null,
+        "lockedLandmark": null
+      }
+    },
+    {
+      "kind": "ready-wall-seconds",
+      "seconds": 0.085,
+      "note": "Desktop startup observation, not device FPS."
+    },
+    {
+      "kind": "native-earlyprogress-stairs-diagonal-up-right",
+      "start": {
+        "x": 1325,
+        "y": 540
+      },
+      "end": {
+        "x": 1401.1009813959058,
+        "y": 443.3176684152314
+      },
+      "book": "five-aggregates",
+      "surface": {
+        "walkable": true,
+        "pathId": "fountain-public-loop",
+        "kind": "path",
+        "height": 1.6,
+        "blockedReason": null,
+        "lockedLandmark": null
+      }
+    },
+    {
+      "kind": "ready-wall-seconds",
+      "seconds": 0.08,
+      "note": "Desktop startup observation, not device FPS."
+    },
+    {
+      "kind": "native-earlyprogress-palace-stairs-up",
+      "start": {
+        "x": 1410,
+        "y": 340
+      },
+      "end": {
+        "x": 1410,
+        "y": 274.871332905371
+      },
+      "surface": {
+        "walkable": true,
+        "pathId": "palace-main-stairs",
+        "kind": "path",
+        "height": 2.5558256476096783,
+        "blockedReason": null,
+        "lockedLandmark": null
+      }
+    },
+    {
+      "kind": "ready-wall-seconds",
+      "seconds": 0.097,
+      "note": "Desktop startup observation, not device FPS."
+    },
+    {
+      "kind": "native-auto-button-stop",
+      "start": {
+        "position": {
+          "x": -1.375,
+          "y": 0,
+          "z": 20.77126169735483
+        },
+        "projectedFoot": {
+          "x": 803,
+          "y": 822.9999999999999
+        },
+        "autoWalk": {
+          "index": 0,
+          "target": null,
+          "waypoints": 0,
+          "planning": false,
+          "active": false
+        },
+        "selected": "aggregates_lake",
+        "currentBookId": "five-aggregates",
+        "totalDistance": 0,
+        "moving": false,
+        "blocked": false,
+        "gait": {
+          "phase": 0.31000000000000005,
+          "weight": 0,
+          "moving": false,
+          "distance": 0,
+          "footLifts": [
+            0,
+            0
+          ]
+        }
+      },
+      "moving": {
+        "position": {
+          "x": -2.479166666666668,
+          "y": 0,
+          "z": 20.91857561010204
+        },
+        "projectedFoot": {
+          "x": 776.5,
+          "y": 825.5000000000001
+        },
+        "autoWalk": {
+          "index": 2,
+          "target": "aggregates_lake",
+          "waypoints": 130,
+          "planning": false,
+          "active": true
+        },
+        "selected": "aggregates_lake",
+        "currentBookId": "five-aggregates",
+        "totalDistance": 1.1139503654412402,
+        "moving": true,
+        "blocked": false,
+        "gait": {
+          "phase": 0.9851214336007517,
+          "weight": 1,
+          "moving": true,
+          "distance": 1.1139503654412402,
+          "footLifts": [
+            0.0033119664641234566,
+            0
+          ]
+        }
+      },
+      "stopped": {
+        "position": {
+          "x": -3.308790791994088,
+          "y": 0,
+          "z": 21.029261052527488
+        },
+        "projectedFoot": {
+          "x": 756.5890209921419,
+          "y": 827.3783942460242
+        },
+        "autoWalk": {
+          "index": 0,
+          "target": null,
+          "waypoints": 0,
+          "planning": false,
+          "active": false
+        },
+        "selected": "aggregates_lake",
+        "currentBookId": "five-aggregates",
+        "totalDistance": 1.950925548161854,
+        "moving": false,
+        "blocked": false,
+        "gait": {
+          "phase": 0.49237912009809337,
+          "weight": 0,
+          "moving": false,
+          "distance": 1.950925548161854,
+          "footLifts": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "kind": "native-keyboard-takes-over-auto",
+      "state": {
+        "position": {
+          "x": -1.9063315839881714,
+          "y": 0,
+          "z": 21.066289538579355
+        },
+        "projectedFoot": {
+          "x": 790.2480419842839,
+          "y": 828.0067884920484
+        },
+        "autoWalk": {
+          "index": 0,
+          "target": null,
+          "waypoints": 0,
+          "planning": false,
+          "active": false
+        },
+        "selected": "aggregates_lake",
+        "currentBookId": "five-aggregates",
+        "totalDistance": 3.9109255481618606,
+        "moving": false,
+        "blocked": false,
+        "gait": {
+          "phase": 0.6802579079768853,
+          "weight": 0,
+          "moving": false,
+          "distance": 3.9109255481618606,
+          "footLifts": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "kind": "native-noncardinal-analog-step-release",
+      "before": {
+        "x": -2.1850333308345684,
+        "y": 0,
+        "z": 21.09322160691373
+      },
+      "after": {
+        "x": 1.3001048109529725,
+        "y": 0,
+        "z": 18.769567962218844
+      },
+      "samples": [
+        {
+          "position": {
+            "x": -2.1184463262672297,
+            "y": 0,
+            "z": 20.906162422981197
+          },
+          "joystick": {
+            "x": 0.6104555602178945,
+            "magnitude": 0.7198782796318326,
+            "y": 0.3815347251361841,
+            "active": true
+          },
+          "gait": {
+            "phase": 0.2618834863243902,
+            "weight": 1,
+            "moving": true,
+            "distance": 4.870607752435244,
+            "footLifts": [
+              0,
+              0.18698482153951615
+            ]
+          },
+          "surface": {
+            "walkable": true,
+            "pathId": "lake-loop",
+            "kind": "path",
+            "height": 0,
+            "blockedReason": null,
+            "lockedLandmark": null
+          },
+          "projectionError": 1.1409883882151917e-07
+        },
+        {
+          "position": {
+            "x": -1.7765912125452106,
+            "y": 0,
+            "z": 20.69250297690496
+          },
+          "joystick": {
+            "x": 0.6104555602178945,
+            "magnitude": 0.7198782796318326,
+            "y": 0.3815347251361841,
+            "active": true
+          },
+          "gait": {
+            "phase": 0.5062058115327597,
+            "weight": 1,
+            "moving": true,
+            "distance": 5.273739589029053,
+            "footLifts": [
+              0,
+              0
+            ]
+          },
+          "surface": {
+            "walkable": true,
+            "pathId": "lake-loop",
+            "kind": "path",
+            "height": 0,
+            "blockedReason": null,
+            "lockedLandmark": null
+          },
+          "projectionError": 1.1409895250835689e-07
+        },
+        {
+          "position": {
+            "x": -1.605663655684201,
+            "y": 0,
+            "z": 20.585673253866844
+          },
+          "joystick": {
+            "x": 0.6104555602178945,
+            "magnitude": 0.7198782796318326,
+            "y": 0.3815347251361841,
+            "active": true
+          },
+          "gait": {
+            "phase": 0.6283669741369442,
+            "weight": 1,
+            "moving": true,
+            "distance": 5.475305507325958,
+            "footLifts": [
+              0.0010509917231477657,
+              0
+            ]
+          },
+          "surface": {
+            "walkable": true,
+            "pathId": "wheel-approach",
+            "kind": "path",
+            "height": 0,
+            "blockedReason": null,
+            "lockedLandmark": null
+          },
+          "projectionError": 1.1409895250835689e-07
+        },
+        {
+          "position": {
+            "x": -1.2638085419621818,
+            "y": 0,
+            "z": 20.37201380779061
+          },
+          "joystick": {
+            "x": 0.6104555602178945,
+            "magnitude": 0.7198782796318326,
+            "y": 0.3815347251361841,
+            "active": true
+          },
+          "gait": {
+            "phase": 0.8726892993453137,
+            "weight": 1,
+            "moving": true,
+            "distance": 5.878437343919767,
+            "footLifts": [
+              0.16601130707396022,
+              0
+            ]
+          },
+          "surface": {
+            "walkable": true,
+            "pathId": "wheel-approach",
+            "kind": "path",
+            "height": 0,
+            "blockedReason": null,
+            "lockedLandmark": null
+          },
+          "projectionError": 1.1409883882151917e-07
+        },
+        {
+          "position": {
+            "x": -1.0928809851011723,
+            "y": 0,
+            "z": 20.26518408475249
+          },
+          "joystick": {
+            "x": 0.6104555602178945,
+            "magnitude": 0.7198782796318326,
+            "y": 0.3815347251361841,
+            "active": true
+          },
+          "gait": {
+            "phase": 0.9948504619494982,
+            "weight": 1,
+            "moving": true,
+            "distance": 6.080003262216672,
+            "footLifts": [
+              0.0003985009667787024,
+              0
+            ]
+          },
+          "surface": {
+            "walkable": true,
+            "pathId": "wheel-approach",
+            "kind": "path",
+            "height": 0,
+            "blockedReason": null,
+            "lockedLandmark": null
+          },
+          "projectionError": 1.1409883882151917e-07
+        },
+        {
+          "position": {
+            "x": -0.7510258713791518,
+            "y": 0,
+            "z": 20.051524638676256
+          },
+          "joystick": {
+            "x": 0.6104555602178945,
+            "magnitude": 0.7198782796318326,
+            "y": 0.3815347251361841,
+            "active": true
+          },
+          "gait": {
+            "phase": 0.2391727871578686,
+            "weight": 1,
+            "moving": true,
+            "distance": 6.483135098810483,
+            "footLifts": [
+              0,
+              0.1528045810448653
+            ]
+          },
+          "surface": {
+            "walkable": true,
+            "pathId": "wheel-approach",
+            "kind": "path",
+            "height": 0,
+            "blockedReason": null,
+            "lockedLandmark": null
+          },
+          "projectionError": 1.1409883882151917e-07
+        },
+        {
+          "position": {
+            "x": -0.5800983145181413,
+            "y": 0,
+            "z": 19.944694915638138
+          },
+          "joystick": {
+            "x": 0.6104555602178945,
+            "magnitude": 0.7198782796318326,
+            "y": 0.3815347251361841,
+            "active": true
+          },
+          "gait": {
+            "phase": 0.361333949762054,
+            "weight": 1,
+            "moving": true,
+            "distance": 6.684701017107389,
+            "footLifts": [
+              0,
+              0.18269797557016204
+            ]
+          },
+          "surface": {
+            "walkable": true,
+            "pathId": null,
+            "kind": "path",
+            "height": 0,
+            "blockedReason": null,
+            "lockedLandmark": null
+          },
+          "projectionError": 1.1409883882151917e-07
+        },
+        {
+          "position": {
+            "x": -0.23824320079612038,
+            "y": 0,
+            "z": 19.731035469561903
+          },
+          "joystick": {
+            "x": 0.6104555602178945,
+            "magnitude": 0.7198782796318326,
+            "y": 0.3815347251361841,
+            "active": true
+          },
+          "gait": {
+            "phase": 0.605656274970424,
+            "weight": 1,
+            "moving": true,
+            "distance": 7.0878328537012,
+            "footLifts": [
+              0,
+              0
+            ]
+          },
+          "surface": {
+            "walkable": true,
+            "pathId": null,
+            "kind": "path",
+            "height": 0,
+            "blockedReason": null,
+            "lockedLandmark": null
+          },
+          "projectionError": 1.1409895250835689e-07
+        },
+        {
+          "position": {
+            "x": -0.06731564393510991,
+            "y": 0,
+            "z": 19.624205746523785
+          },
+          "joystick": {
+            "x": 0.6104555602178945,
+            "magnitude": 0.7198782796318326,
+            "y": 0.3815347251361841,
+            "active": true
+          },
+          "gait": {
+            "phase": 0.7278174375746094,
+            "weight": 1,
+            "moving": true,
+            "distance": 7.289398771998106,
+            "footLifts": [
+              0.13313844683841886,
+              0
+            ]
+          },
+          "surface": {
+            "walkable": true,
+            "pathId": null,
+            "kind": "path",
+            "height": 0,
+            "blockedReason": null,
+            "lockedLandmark": null
+          },
+          "projectionError": 1.1409895250835689e-07
+        },
+        {
+          "position": {
+            "x": 0.10361191292590055,
+            "y": 0,
+            "z": 19.517376023485667
+          },
+          "joystick": {
+            "x": 0.6104555602178945,
+            "magnitude": 0.7198782796318326,
+            "y": 0.3815347251361841,
+            "active": true
+          },
+          "gait": {
+            "phase": 0.8499786001787948,
+            "weight": 1,
+            "moving": true,
+            "distance": 7.490964690295011,
+            "footLifts": [
+              0.19682935720380357,
+              0
+            ]
+          },
+          "surface": {
+            "walkable": true,
+            "pathId": null,
+            "kind": "path",
+            "height": 0,
+            "blockedReason": null,
+            "lockedLandmark": null
+          },
+          "projectionError": 1.1409895250835689e-07
+        },
+        {
+          "position": {
+            "x": 0.274539469786911,
+            "y": 0,
+            "z": 19.41054630044755
+          },
+          "joystick": {
+            "x": 0.6104555602178945,
+            "magnitude": 0.7198782796318326,
+            "y": 0.3815347251361841,
+            "active": true
+          },
+          "gait": {
+            "phase": 0.9721397627829802,
+            "weight": 1,
+            "moving": true,
+            "distance": 7.692530608591917,
+            "footLifts": [
+              0.011466507370641798,
+              0
+            ]
+          },
+          "surface": {
+            "walkable": true,
+            "pathId": null,
+            "kind": "path",
+            "height": 0,
+            "blockedReason": null,
+            "lockedLandmark": null
+          },
+          "projectionError": 1.1409883882151917e-07
+        },
+        {
+          "position": {
+            "x": 0.4454670266479215,
+            "y": 0,
+            "z": 19.303716577409432
+          },
+          "joystick": {
+            "x": 0.6104555602178945,
+            "magnitude": 0.7198782796318326,
+            "y": 0.3815347251361841,
+            "active": true
+          },
+          "gait": {
+            "phase": 0.09430092538716472,
+            "weight": 1,
+            "moving": true,
+            "distance": 7.894096526888823,
+            "footLifts": [
+              0,
+              0
+            ]
+          },
+          "surface": {
+            "walkable": true,
+            "pathId": null,
+            "kind": "path",
+            "height": 0,
+            "blockedReason": null,
+            "lockedLandmark": null
+          },
+          "projectionError": 1.1409883882151917e-07
+        }
+      ],
+      "events": [
+        {
+          "type": "pointermove",
+          "x": 180,
+          "trusted": true,
+          "y": 721
+        },
+        {
+          "type": "pointerdown",
+          "x": 180,
+          "trusted": true,
+          "y": 721
+        },
+        {
+          "type": "pointermove",
+          "x": 204,
+          "trusted": true,
+          "y": 706
+        },
+        {
+          "type": "pointerup",
+          "x": 204,
+          "trusted": true,
+          "y": 706
+        }
+      ]
+    },
+    {
+      "kind": "native-joystick-takes-over-auto",
+      "state": {
+        "position": {
+          "x": 1.3001048109529725,
+          "y": 0,
+          "z": 18.769567962218844
+        },
+        "projectedFoot": {
+          "x": 867.2025154628714,
+          "y": 789.030130864641
+        },
+        "autoWalk": {
+          "index": 0,
+          "target": null,
+          "waypoints": 0,
+          "planning": false,
+          "active": false
+        },
+        "selected": "aggregates_lake",
+        "currentBookId": "five-aggregates",
+        "totalDistance": 8.901926118373352,
+        "moving": false,
+        "blocked": false,
+        "gait": {
+          "phase": 0.7051067384080918,
+          "weight": 0,
+          "moving": false,
+          "distance": 8.901926118373352,
+          "footLifts": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "kind": "native-overview-cancels-auto"
+    },
+    {
+      "kind": "native-auto-arrives-no-autoread-no-progress-write",
+      "samples": [
+        {
+          "position": {
+            "x": 0.18421690169432342,
+            "y": 0,
+            "z": 19.604550512409574
+          },
+          "projectedFoot": {
+            "x": 840.4212056406637,
+            "y": 803.2002546265363
+          },
+          "autoWalk": {
+            "index": 0,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 10.295626834148678,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.5497738388779867,
+            "weight": 0.5555555555555556,
+            "moving": true,
+            "distance": 10.295626834148678,
+            "footLifts": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -0.9291491981745051,
+            "y": 0,
+            "z": 20.437646074832173
+          },
+          "projectedFoot": {
+            "x": 813.7004192438119,
+            "y": 817.3383551441069
+          },
+          "autoWalk": {
+            "index": 3,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 11.686177907811688,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.39253206534041674,
+            "weight": 1,
+            "moving": true,
+            "distance": 11.686177907811688,
+            "footLifts": [
+              0,
+              0.1325166047460418
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -1.9270833333333341,
+            "y": 0,
+            "z": 20.844918653728413
+          },
+          "projectedFoot": {
+            "x": 789.75,
+            "y": 824.2499999999997
+          },
+          "autoWalk": {
+            "index": 5,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 12.800003448419965,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.06757784752725193,
+            "weight": 1,
+            "moving": true,
+            "distance": 12.800003448419965,
+            "footLifts": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -3.3087907919940895,
+            "y": 0,
+            "z": 21.029261052527488
+          },
+          "projectedFoot": {
+            "x": 756.5890209921419,
+            "y": 827.3783942460242
+          },
+          "autoWalk": {
+            "index": 7,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 14.193953813861201,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.9123962508249708,
+            "weight": 1,
+            "moving": true,
+            "distance": 14.193953813861201,
+            "footLifts": [
+              0.0965810821188904,
+              0
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -4.687500000000002,
+            "y": 0,
+            "z": 21.213203435596412
+          },
+          "projectedFoot": {
+            "x": 723.5,
+            "y": 830.4999999999998
+          },
+          "autoWalk": {
+            "index": 10,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 15.584879362023058,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.755381431529127,
+            "weight": 1,
+            "moving": true,
+            "distance": 15.584879362023058,
+            "footLifts": [
+              0.17810952049835893,
+              0
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -6.069207458660747,
+            "y": 0,
+            "z": 21.397545834395487
+          },
+          "projectedFoot": {
+            "x": 690.3390209921421,
+            "y": 833.6283942460243
+          },
+          "autoWalk": {
+            "index": 12,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 16.97882972746428,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.6001998348268369,
+            "weight": 1,
+            "moving": true,
+            "distance": 16.97882972746428,
+            "footLifts": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -7.173374125327429,
+            "y": 0,
+            "z": 21.544859747142695
+          },
+          "projectedFoot": {
+            "x": 663.8390209921417,
+            "y": 836.1283942460244
+          },
+          "autoWalk": {
+            "index": 14,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 18.09278009290553,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.2753212684275965,
+            "weight": 1,
+            "moving": true,
+            "distance": 18.09278009290553,
+            "footLifts": [
+              0,
+              0.20240660917701164
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -8.550000000000008,
+            "y": 0,
+            "z": 21.59032705222925
+          },
+          "projectedFoot": {
+            "x": 630.7999999999998,
+            "y": 836.8999999999999
+          },
+          "autoWalk": {
+            "index": 17,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 19.48053673213651,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.11638589826455359,
+            "weight": 1,
+            "moving": true,
+            "distance": 19.48053673213651,
+            "footLifts": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -9.928075578570386,
+            "y": 0,
+            "z": 21.42791928779681
+          },
+          "projectedFoot": {
+            "x": 597.7261861143107,
+            "y": 834.1438488428594
+          },
+          "autoWalk": {
+            "index": 19,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 20.868149279715993,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.957363199827876,
+            "weight": 1,
+            "moving": true,
+            "distance": 20.868149279715993,
+            "footLifts": [
+              0.026221775685044794,
+              0
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -11.284494756424536,
+            "y": 0,
+            "z": 21.268063754664773
+          },
+          "projectedFoot": {
+            "x": 565.1721258458111,
+            "y": 831.4310104871508
+          },
+          "autoWalk": {
+            "index": 22,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 22.233955553505748,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.7851245778822733,
+            "weight": 1,
+            "moving": true,
+            "distance": 22.233955553505748,
+            "footLifts": [
+              0.21082587005236772,
+              0
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -12.663749626133672,
+            "y": 0,
+            "z": 21.105517009438813
+          },
+          "projectedFoot": {
+            "x": 532.0700089727918,
+            "y": 828.672500747733
+          },
+          "autoWalk": {
+            "index": 24,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 23.622755553505716,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.6268215475792225,
+            "weight": 1,
+            "moving": true,
+            "distance": 23.622755553505716,
+            "footLifts": [
+              0.0006989732922654286,
+              0
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -14.010416666666671,
+            "y": 0,
+            "z": 20.859650045003157
+          },
+          "projectedFoot": {
+            "x": 499.7499999999999,
+            "y": 824.5
+          },
+          "autoWalk": {
+            "index": 27,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 24.99601606862476,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.45910064765137015,
+            "weight": 1,
+            "moving": true,
+            "distance": 24.99601606862476,
+            "footLifts": [
+              0,
+              0.024208807351392147
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -15.300269607843141,
+            "y": 0,
+            "z": 20.487379121966676
+          },
+          "projectedFoot": {
+            "x": 468.7935294117646,
+            "y": 818.182352941176
+          },
+          "autoWalk": {
+            "index": 29,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 26.338516068624767,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.2727370112877381,
+            "weight": 1,
+            "moving": true,
+            "distance": 26.338516068624767,
+            "footLifts": [
+              0,
+              0.19977316147453447
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -16.562500000000014,
+            "y": 0,
+            "z": 20.123080481267152
+          },
+          "projectedFoot": {
+            "x": 438.49999999999966,
+            "y": 811.9999999999998
+          },
+          "autoWalk": {
+            "index": 32,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 27.652266068624773,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.06894913249986345,
+            "weight": 1,
+            "moving": true,
+            "distance": 27.652266068624773,
+            "footLifts": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -17.3419362745098,
+            "y": 0,
+            "z": 19.898123470977914
+          },
+          "projectedFoot": {
+            "x": 419.79352941176484,
+            "y": 808.1823529411764
+          },
+          "autoWalk": {
+            "index": 33,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 28.463516068624752,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.5606157991665164,
+            "weight": 1,
+            "moving": true,
+            "distance": 28.463516068624752,
+            "footLifts": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -18.083333333333343,
+            "y": 0.12497428671224536,
+            "z": 18.951718049091838
+          },
+          "projectedFoot": {
+            "x": 401.9999999999998,
+            "y": 790.0004363689634
+          },
+          "autoWalk": {
+            "index": 36,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 29.724054714430306,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.3245786148062457,
+            "weight": 1,
+            "moving": true,
+            "distance": 29.724054714430306,
+            "footLifts": [
+              0,
+              0.21681958502109
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -18.583333333333336,
+            "y": 0.2507046146960377,
+            "z": 18.07498344241087
+          },
+          "projectedFoot": {
+            "x": 389.99999999999994,
+            "y": 772.9880422920871
+          },
+          "autoWalk": {
+            "index": 38,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 30.73334336023587,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.9362687031732548,
+            "weight": 1,
+            "moving": true,
+            "distance": 30.73334336023587,
+            "footLifts": [
+              0.05562803503279953,
+              0
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -19.24968447164448,
+            "y": 0.47399190971969685,
+            "z": 16.979569480940135
+          },
+          "projectedFoot": {
+            "x": 374.0075726805325,
+            "y": 750.6089398722534
+          },
+          "autoWalk": {
+            "index": 40,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 32.01551167466014,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.7133404088849318,
+            "weight": 1,
+            "moving": true,
+            "distance": 32.01551167466014,
+            "footLifts": [
+              0.10698188660600909,
+              0
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -19.916666666666664,
+            "y": 0.699359248589297,
+            "z": 15.971542288126123
+          },
+          "projectedFoot": {
+            "x": 358.00000000000006,
+            "y": 729.677540578688
+          },
+          "autoWalk": {
+            "index": 43,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 33.225518807229875,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.44667806498780394,
+            "weight": 1,
+            "moving": true,
+            "distance": 33.225518807229875,
+            "footLifts": [
+              0,
+              0.04005438598134734
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -20.69294972726744,
+            "y": 0.8999988573549189,
+            "z": 14.986544625873634
+          },
+          "projectedFoot": {
+            "x": 339.36920654558145,
+            "y": 709.556608873942
+          },
+          "autoWalk": {
+            "index": 45,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 34.481196443520716,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.20769481425497816,
+            "weight": 1,
+            "moving": true,
+            "distance": 34.481196443520716,
+            "footLifts": [
+              0,
+              0.09674549092150993
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -21.657698363604602,
+            "y": 0.9,
+            "z": 13.972020072851087
+          },
+          "projectedFoot": {
+            "x": 316.2152392734895,
+            "y": 692.339536895672
+          },
+          "autoWalk": {
+            "index": 47,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 35.88119644352072,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.05617966273982944,
+            "weight": 1,
+            "moving": true,
+            "distance": 35.88119644352072,
+            "footLifts": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -22.26533974478823,
+            "y": 0.9000000000000001,
+            "z": 13.272708367743554
+          },
+          "projectedFoot": {
+            "x": 301.6318461250826,
+            "y": 680.4718237234001
+          },
+          "autoWalk": {
+            "index": 49,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 36.80979184312461,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.6189647534088536,
+            "weight": 1,
+            "moving": true,
+            "distance": 36.80979184312461,
+            "footLifts": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -23.06201043491233,
+            "y": 0.9,
+            "z": 12.121492197225535
+          },
+          "projectedFoot": {
+            "x": 282.5117495621041,
+            "y": 660.9350374645626
+          },
+          "autoWalk": {
+            "index": 52,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 38.2097918431246,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.4674496018936978,
+            "weight": 1,
+            "moving": true,
+            "distance": 38.2097918431246,
+            "footLifts": [
+              0,
+              0.015551019727023965
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -23.750000000000007,
+            "y": 0.9000000000000001,
+            "z": 11.123585544655498
+          },
+          "projectedFoot": {
+            "x": 265.9999999999998,
+            "y": 644
+          },
+          "autoWalk": {
+            "index": 54,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 39.4218757217895,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.20204589199363454,
+            "weight": 1,
+            "moving": true,
+            "distance": 39.4218757217895,
+            "footLifts": [
+              0,
+              0.08661859560505875
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -24.927903737583343,
+            "y": 0.9,
+            "z": 10.420244625181144
+          },
+          "projectedFoot": {
+            "x": 237.73031029799972,
+            "y": 632.0639087924889
+          },
+          "autoWalk": {
+            "index": 56,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 40.793788861904346,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.03350840115414755,
+            "weight": 1,
+            "moving": true,
+            "distance": 40.793788861904346,
+            "footLifts": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -25.88401794118505,
+            "y": 0.9,
+            "z": 9.897652705586584
+          },
+          "projectedFoot": {
+            "x": 214.7835694115588,
+            "y": 623.1952298291623
+          },
+          "autoWalk": {
+            "index": 58,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 41.885702002019244,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.6952739406177244,
+            "weight": 1,
+            "moving": true,
+            "distance": 41.885702002019244,
+            "footLifts": [
+              0.07475467452814018,
+              0
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -26.745129052296136,
+            "y": 0.9,
+            "z": 9.544099314993307
+          },
+          "projectedFoot": {
+            "x": 194.11690274489274,
+            "y": 617.1952298291621
+          },
+          "autoWalk": {
+            "index": 60,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 42.81656845091455,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.259435424796699,
+            "weight": 1,
+            "moving": true,
+            "distance": 42.81656845091455,
+            "footLifts": [
+              0,
+              0.18374225310930367
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -28.03666666666666,
+            "y": 0.9,
+            "z": 9.473669721886882
+          },
+          "projectedFoot": {
+            "x": 163.12000000000012,
+            "y": 615.9999999999999
+          },
+          "autoWalk": {
+            "index": 63,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 44.12200167536224,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.050607075977115556,
+            "weight": 1,
+            "moving": true,
+            "distance": 44.12200167536224,
+            "footLifts": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -28.772019922049424,
+            "y": 0.8099846002827791,
+            "z": 8.559726947972464
+          },
+          "projectedFoot": {
+            "x": 145.47152187081383,
+            "y": 602.0174887959984
+          },
+          "autoWalk": {
+            "index": 65,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 45.29505772187596,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.76155013447028,
+            "weight": 1,
+            "moving": true,
+            "distance": 45.29505772187596,
+            "footLifts": [
+              0.1865505832620003,
+              0
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -28.85233366764035,
+            "y": 0.7183197841359006,
+            "z": 7.708161191164944
+          },
+          "projectedFoot": {
+            "x": 143.54399197663156,
+            "y": 589.1215421998901
+          },
+          "autoWalk": {
+            "index": 67,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 46.18307138785055,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.2997402350609413,
+            "weight": 1,
+            "moving": true,
+            "distance": 46.18307138785055,
+            "footLifts": [
+              0,
+              0.21842097764740434
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -29.003149575885608,
+            "y": 0.6153045203409822,
+            "z": 6.879723136016432
+          },
+          "projectedFoot": {
+            "x": 139.92441017874535,
+            "y": 576.8107092000484
+          },
+          "autoWalk": {
+            "index": 69,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 47.06918108524657,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.8367764153009496,
+            "weight": 1,
+            "moving": true,
+            "distance": 47.06918108524657,
+            "footLifts": [
+              0.20939393395183203,
+              0
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -29.614260686996722,
+            "y": 0.47643121288253704,
+            "z": 6.078566731562471
+          },
+          "projectedFoot": {
+            "x": 125.2577435120786,
+            "y": 565.5713923452304
+          },
+          "autoWalk": {
+            "index": 71,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 48.076806201309616,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.44745830382401053,
+            "weight": 1,
+            "moving": true,
+            "distance": 48.076806201309616,
+            "footLifts": [
+              0,
+              0.03896497127134223
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -30.364595758151815,
+            "y": 0.36798484334865117,
+            "z": 5.5289454517076315
+          },
+          "projectedFoot": {
+            "x": 107.24970180435639,
+            "y": 558.0844058465748
+          },
+          "autoWalk": {
+            "index": 73,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 49.01885690182722,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.0183981223195282,
+            "weight": 1,
+            "moving": true,
+            "distance": 49.01885690182722,
+            "footLifts": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -31.291666666666664,
+            "y": 0.2769118575524795,
+            "z": 5.216593207456022
+          },
+          "projectedFoot": {
+            "x": 85,
+            "y": 554.3291723060204
+          },
+          "autoWalk": {
+            "index": 76,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 50.03201620555965,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.6324340639755448,
+            "weight": 1,
+            "moving": true,
+            "distance": 50.03201620555965,
+            "footLifts": [
+              0.002316600438290807,
+              0
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -32.124999999999986,
+            "y": 0.2308573065340423,
+            "z": 5.209210250855273
+          },
+          "projectedFoot": {
+            "x": 65.00000000000034,
+            "y": 554.9854510256694
+          },
+          "autoWalk": {
+            "index": 78,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 50.865382243080134,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.13750438974553703,
+            "weight": 1,
+            "moving": true,
+            "distance": 50.865382243080134,
+            "footLifts": [
+              0,
+              0.004575255372498222
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -32.225444431323,
+            "y": 0.2542892879318492,
+            "z": 3.812818143953999
+          },
+          "projectedFoot": {
+            "x": 62.589333648248044,
+            "y": 530.8902372433905
+          },
+          "autoWalk": {
+            "index": 80,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 52.26538224308014,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.9859892382303883,
+            "weight": 1,
+            "moving": true,
+            "distance": 52.26538224308014,
+            "footLifts": [
+              0.0029385666698248194,
+              0
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -32.124999999999986,
+            "y": 0.2699517861552834,
+            "z": 2.9903969220649103
+          },
+          "projectedFoot": {
+            "x": 65.00000000000034,
+            "y": 516.6674848827438
+          },
+          "autoWalk": {
+            "index": 82,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 53.101738587874785,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.49287187143927014,
+            "weight": 1,
+            "moving": true,
+            "distance": 53.101738587874785,
+            "footLifts": [
+              0,
+              0.0007631387016787023
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -31.703607048917846,
+            "y": 0.2939983544627731,
+            "z": 1.806889499901743
+          },
+          "projectedFoot": {
+            "x": 75.1134308259717,
+            "y": 496.1746141152875
+          },
+          "autoWalk": {
+            "index": 84,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 54.375782079264155,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.2650194419782821,
+            "weight": 1,
+            "moving": true,
+            "distance": 54.375782079264155,
+            "footLifts": [
+              0,
+              0.19095357561429124
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -30.968749999999986,
+            "y": 0.31254912104492705,
+            "z": 0.8575614771646299
+          },
+          "projectedFoot": {
+            "x": 92.75000000000034,
+            "y": 479.7491663882248
+          },
+          "autoWalk": {
+            "index": 87,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 55.57629804213104,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.9926048740188165,
+            "weight": 1,
+            "moving": true,
+            "distance": 55.57629804213104,
+            "footLifts": [
+              0.0008213064015038551,
+              0
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -30.151478281941742,
+            "y": 0.3315866439547228,
+            "z": -0.13583912431797102
+          },
+          "projectedFoot": {
+            "x": 112.36452123339814,
+            "y": 462.5675216692731
+          },
+          "autoWalk": {
+            "index": 89,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 56.86303262242877,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.7724440135931943,
+            "weight": 1,
+            "moving": true,
+            "distance": 56.86303262242877,
+            "footLifts": [
+              0.1994641500684025,
+              0
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -29.484811615275056,
+            "y": 0.3469388762099044,
+            "z": -0.9163342531528418
+          },
+          "projectedFoot": {
+            "x": 128.3645212333986,
+            "y": 449.06154408968445
+          },
+          "autoWalk": {
+            "index": 91,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 57.889491141113,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.3945400855230332,
+            "weight": 1,
+            "moving": true,
+            "distance": 57.889491141113,
+            "footLifts": [
+              0,
+              0.12892996487597497
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -28.953873296642463,
+            "y": 0.3695321979113573,
+            "z": -2.1474363178549734
+          },
+          "projectedFoot": {
+            "x": 141.10704088058083,
+            "y": 427.7856278672461
+          },
+          "autoWalk": {
+            "index": 94,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 59.24272040045511,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.21467903057885707,
+            "weight": 1,
+            "moving": true,
+            "distance": 59.24272040045511,
+            "footLifts": [
+              0,
+              0.10941621816515852
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -29.121980173714107,
+            "y": 0.39050497563298103,
+            "z": -3.3838719595632547
+          },
+          "projectedFoot": {
+            "x": 137.07247583086144,
+            "y": 406.4466993848474
+          },
+          "autoWalk": {
+            "index": 96,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 60.59773855412409,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.03590215401460739,
+            "weight": 1,
+            "moving": true,
+            "distance": 60.59773855412409,
+            "footLifts": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -29.45833333333333,
+            "y": 0.39994903777660623,
+            "z": -3.989954599866481
+          },
+          "projectedFoot": {
+            "x": 129.0000000000001,
+            "y": 396.00086485760994
+          },
+          "autoWalk": {
+            "index": 98,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 61.2908977096308,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.4559986118974564,
+            "weight": 1,
+            "moving": true,
+            "distance": 61.2908977096308,
+            "footLifts": [
+              0,
+              0.02785131654372823
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -30.275693137236672,
+            "y": 0.41738463401377573,
+            "z": -4.978045630062152
+          },
+          "projectedFoot": {
+            "x": 109.38336470631987,
+            "y": 378.93651214846693
+          },
+          "autoWalk": {
+            "index": 100,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 62.57323968156732,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.23317556458626143,
+            "weight": 1,
+            "moving": true,
+            "distance": 62.57323968156732,
+            "footLifts": [
+              0,
+              0.1425626489413053
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -30.583333333333336,
+            "y": 0.4333906434107716,
+            "z": -6.038657900026871
+          },
+          "projectedFoot": {
+            "x": 102,
+            "y": 360.6656940824014
+          },
+          "autoWalk": {
+            "index": 103,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 63.70007041126193,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.9161032795526936,
+            "weight": 1,
+            "moving": true,
+            "distance": 63.70007041126193,
+            "footLifts": [
+              0.08991842225501255,
+              0
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -30.063542624699586,
+            "y": 0.4493371863395554,
+            "z": -7.052217468752515
+          },
+          "projectedFoot": {
+            "x": 114.47497700720987,
+            "y": 343.1943960146292
+          },
+          "autoWalk": {
+            "index": 105,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 64.98170028312512,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.6928486564394731,
+            "weight": 1,
+            "moving": true,
+            "distance": 64.98170028312512,
+            "footLifts": [
+              0.07060554562946986,
+              0
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -29.123434105766613,
+            "y": 0.46210459018924394,
+            "z": -7.824132219165476
+          },
+          "projectedFoot": {
+            "x": 137.03758146160135,
+            "y": 329.87789827810474
+          },
+          "autoWalk": {
+            "index": 107,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 66.20788065008547,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.4359882727790776,
+            "weight": 1,
+            "moving": true,
+            "distance": 66.20788065008547,
+            "footLifts": [
+              0,
+              0.05607200406092229
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -28.024999999999984,
+            "y": 0.4720006150117918,
+            "z": -8.360942208321955
+          },
+          "projectedFoot": {
+            "x": 163.40000000000032,
+            "y": 320.59998956290383
+          },
+          "autoWalk": {
+            "index": 110,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 67.43046907190596,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.17695095267028194,
+            "weight": 1,
+            "moving": true,
+            "distance": 67.43046907190596,
+            "footLifts": [
+              0,
+              0.045271472642955585
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -26.868539339471482,
+            "y": 0.48202938382736815,
+            "z": -8.913150564143056
+          },
+          "projectedFoot": {
+            "x": 191.15505585268443,
+            "y": 311.0585091597337
+          },
+          "autoWalk": {
+            "index": 112,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 68.71219468645293,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.953754355426021,
+            "weight": 1,
+            "moving": true,
+            "distance": 68.71219468645293,
+            "footLifts": [
+              0.030621874948738883,
+              0
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -25.699999999999996,
+            "y": 0.4920073098569656,
+            "z": -9.425172606141324
+          },
+          "projectedFoot": {
+            "x": 219.20000000000005,
+            "y": 302.1998759476138
+          },
+          "autoWalk": {
+            "index": 115,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 69.98798885456334,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.7269629421596022,
+            "weight": 1,
+            "moving": true,
+            "distance": 69.98798885456334,
+            "footLifts": [
+              0.1316167899489206,
+              0
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -25.225000000000016,
+            "y": 0.49610665979065344,
+            "z": -9.633304640497293
+          },
+          "projectedFoot": {
+            "x": 230.59999999999968,
+            "y": 298.59818992333
+          },
+          "autoWalk": {
+            "index": 116,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 70.50658691060013,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.04126479430311747,
+            "weight": 1,
+            "moving": true,
+            "distance": 70.50658691060013,
+            "footLifts": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -23.94452671139046,
+            "y": 0.5099069410513407,
+            "z": -10.079790993749523
+          },
+          "projectedFoot": {
+            "x": 261.33135892662904,
+            "y": 290.78686671004317
+          },
+          "autoWalk": {
+            "index": 118,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 71.86518496663692,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.8646575555375335,
+            "weight": 1,
+            "moving": true,
+            "distance": 71.86518496663692,
+            "footLifts": [
+              0.17805382393508926,
+              0
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -22.870562326577748,
+            "y": 0.523131681722364,
+            "z": -10.397596752277895
+          },
+          "projectedFoot": {
+            "x": 287.1065041621341,
+            "y": 285.1690928517201
+          },
+          "autoWalk": {
+            "index": 120,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 72.98518496663688,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.5434454343253847,
+            "weight": 1,
+            "moving": true,
+            "distance": 72.98518496663688,
+            "footLifts": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -21.528106845561858,
+            "y": 0.5399774152030778,
+            "z": -10.794853950438355
+          },
+          "projectedFoot": {
+            "x": 319.32543570651546,
+            "y": 278.1415330659752
+          },
+          "autoWalk": {
+            "index": 123,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 74.38518496663683,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.3919302828102005,
+            "weight": 1,
+            "moving": true,
+            "distance": 74.38518496663683,
+            "footLifts": [
+              0,
+              0.13358682842694747
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -20.18064955836683,
+            "y": 0.5830004411512391,
+            "z": -11.174799597325812
+          },
+          "projectedFoot": {
+            "x": 351.66441059919606,
+            "y": 270.96351666297824
+          },
+          "autoWalk": {
+            "index": 125,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 75.78518496663688,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.2404151312950802,
+            "weight": 1,
+            "moving": true,
+            "distance": 75.78518496663688,
+            "footLifts": [
+              0,
+              0.15487690296383858
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -19.003963274574623,
+            "y": 0.6213681440926835,
+            "z": -11.506247637730237
+          },
+          "projectedFoot": {
+            "x": 379.90488141020904,
+            "y": 264.6875353851525
+          },
+          "autoWalk": {
+            "index": 127,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 77.00766131158802,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.9813098858109299,
+            "weight": 1,
+            "moving": true,
+            "distance": 77.00766131158802,
+            "footLifts": [
+              0.005210987401340747,
+              0
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -18.15,
+            "y": 0.649953191508017,
+            "z": -11.258856706483439
+          },
+          "projectedFoot": {
+            "x": 400.40000000000003,
+            "y": 268.4007943664503
+          },
+          "autoWalk": {
+            "index": 130,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 78.32496512643463,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.7796758342028127,
+            "weight": 1,
+            "moving": true,
+            "distance": 78.32496512643463,
+            "footLifts": [
+              0.2064601065819504,
+              0
+            ]
+          }
+        },
+        {
+          "position": {
+            "x": -18.214124131624537,
+            "y": 0.6499999301814015,
+            "z": -9.989263673819753
+          },
+          "projectedFoot": {
+            "x": 398.8610208410111,
+            "y": 289.94570941070936
+          },
+          "autoWalk": {
+            "index": 132,
+            "target": "aggregates_lake",
+            "waypoints": 134,
+            "planning": false,
+            "active": true
+          },
+          "selected": "aggregates_lake",
+          "currentBookId": "five-aggregates",
+          "totalDistance": 79.5961765065146,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.5501069736452138,
+            "weight": 1,
+            "moving": true,
+            "distance": 79.5961765065146,
+            "footLifts": [
+              0,
+              0
+            ]
+          }
+        }
+      ],
+      "arrived": {
+        "position": {
+          "x": -18.249999999999993,
+          "y": 0.65,
+          "z": -9.27895771916111
+        },
+        "projectedFoot": {
+          "x": 398.00000000000017,
+          "y": 301.99999999999994
+        },
+        "autoWalk": {
+          "index": 0,
+          "target": null,
+          "waypoints": 0,
+          "planning": false,
+          "active": false
+        },
+        "selected": "aggregates_lake",
+        "currentBookId": "five-aggregates",
+        "totalDistance": 80.30738788659454,
+        "moving": false,
+        "blocked": false,
+        "gait": {
+          "phase": 0.9811441736936644,
+          "weight": 0,
+          "moving": false,
+          "distance": 80.30738788659454,
+          "footLifts": [
+            0,
+            0
+          ]
+        }
+      },
+      "enterLabel": "接續這一站"
+    },
+    {
+      "kind": "native-viewport-first-painted-art-and-cat",
+      "data": {
+        "actorCanvas": {
+          "x": 59.70473861694336,
+          "height": 327.59051513671875,
+          "top": 157.13327026367188,
+          "left": 59.70473861694336,
+          "right": 387.2952537536621,
+          "width": 327.59051513671875,
+          "bottom": 484.7237854003906,
+          "y": 157.13327026367188
+        },
+        "controls": [
+          {
+            "hit": true,
+            "x": 167,
+            "label": "看全區",
+            "top": 112,
+            "height": 44,
+            "left": 167,
+            "right": 223,
+            "width": 56,
+            "bottom": 156,
+            "y": 112
+          },
+          {
+            "hit": true,
+            "x": 227,
+            "label": "找小貓",
+            "top": 112,
+            "height": 44,
+            "left": 227,
+            "right": 283,
+            "width": 56,
+            "bottom": 156,
+            "y": 112
+          },
+          {
+            "hit": true,
+            "x": 287,
+            "label": "＋",
+            "top": 112,
+            "height": 44,
+            "left": 287,
+            "right": 331,
+            "width": 44,
+            "bottom": 156,
+            "y": 112
+          },
+          {
+            "hit": true,
+            "x": 335,
+            "label": "−",
+            "top": 112,
+            "height": 44,
+            "left": 335,
+            "right": 379,
+            "width": 44,
+            "bottom": 156,
+            "y": 112
+          },
+          {
+            "hit": true,
+            "x": 383,
+            "label": "大地圖",
+            "top": 112,
+            "height": 44,
+            "left": 383,
+            "right": 439,
+            "width": 56,
+            "bottom": 156,
+            "y": 112
+          },
+          {
+            "hit": true,
+            "x": 76,
+            "label": "拖曳圓盤行走，拖得越遠走得越快。也可使用方向鍵或 W A S D。",
+            "top": 432,
+            "height": 126,
+            "left": 76,
+            "right": 202,
+            "width": 126,
+            "bottom": 558,
+            "y": 432
+          },
+          {
+            "hit": true,
+            "x": 8,
+            "label": "自動前往下一關",
+            "top": 566,
+            "height": 52,
+            "left": 8,
+            "right": 108,
+            "width": 100,
+            "bottom": 618,
+            "y": 566
+          },
+          {
+            "hit": true,
+            "x": 187,
+            "label": "接續這一站",
+            "top": 656,
+            "height": 44,
+            "left": 187,
+            "right": 320,
+            "width": 133,
+            "bottom": 700,
+            "y": 656
+          },
+          {
+            "hit": true,
+            "x": 8,
+            "label": "地圖",
+            "top": 275,
+            "height": 54,
+            "left": 8,
+            "right": 64,
+            "width": 56,
+            "bottom": 329,
+            "y": 275
+          },
+          {
+            "hit": true,
+            "x": 8,
+            "label": "城池",
+            "top": 335,
+            "height": 54,
+            "left": 8,
+            "right": 64,
+            "width": 56,
+            "bottom": 389,
+            "y": 335
+          },
+          {
+            "hit": true,
+            "x": 8,
+            "label": "書架",
+            "top": 395,
+            "height": 54,
+            "left": 8,
+            "right": 64,
+            "width": 56,
+            "bottom": 449,
+            "y": 395
+          },
+          {
+            "hit": true,
+            "x": 339,
+            "label": "設定",
+            "top": 664,
+            "height": 48,
+            "left": 339,
+            "right": 439,
+            "width": 100,
+            "bottom": 712,
+            "y": 664
+          }
+        ],
+        "viewport": [
+          447,
+          724
+        ],
+        "art": {
+          "width": 1964,
+          "complete": true,
+          "height": 801
+        }
+      },
+      "issues": [],
+      "eyesProtected": true,
+      "renderFrames": 342
+    },
+    {
+      "kind": "native-viewport-first-painted-art-and-cat",
+      "data": {
+        "actorCanvas": {
+          "x": 258.2047424316406,
+          "height": 327.59051513671875,
+          "top": 40.26972198486328,
+          "left": 258.2047424316406,
+          "right": 585.7952270507812,
+          "width": 327.5904846191406,
+          "bottom": 367.86023712158203,
+          "y": 40.26972198486328
+        },
+        "controls": [
+          {
+            "hit": true,
+            "x": 556,
+            "label": "看全區",
+            "top": 12,
+            "height": 44,
+            "left": 556,
+            "right": 612,
+            "width": 56,
+            "bottom": 56,
+            "y": 12
+          },
+          {
+            "hit": true,
+            "x": 617,
+            "label": "找小貓",
+            "top": 12,
+            "height": 44,
+            "left": 617,
+            "right": 673,
+            "width": 56,
+            "bottom": 56,
+            "y": 12
+          },
+          {
+            "hit": true,
+            "x": 678,
+            "label": "＋",
+            "top": 12,
+            "height": 44,
+            "left": 678,
+            "right": 722,
+            "width": 44,
+            "bottom": 56,
+            "y": 12
+          },
+          {
+            "hit": true,
+            "x": 727,
+            "label": "−",
+            "top": 12,
+            "height": 44,
+            "left": 727,
+            "right": 771,
+            "width": 44,
+            "bottom": 56,
+            "y": 12
+          },
+          {
+            "hit": true,
+            "x": 776,
+            "label": "大地圖",
+            "top": 12,
+            "height": 44,
+            "left": 776,
+            "right": 832,
+            "width": 56,
+            "bottom": 56,
+            "y": 12
+          },
+          {
+            "hit": true,
+            "x": 105,
+            "label": "拖曳圓盤行走，拖得越遠走得越快。也可使用方向鍵或 W A S D。",
+            "top": 253,
+            "height": 122,
+            "left": 105,
+            "right": 227,
+            "width": 122,
+            "bottom": 375,
+            "y": 253
+          },
+          {
+            "hit": true,
+            "x": 105,
+            "label": "自動前往下一關",
+            "top": 197,
+            "height": 44,
+            "left": 105,
+            "right": 281,
+            "width": 176,
+            "bottom": 241,
+            "y": 197
+          },
+          {
+            "hit": true,
+            "x": 468,
+            "label": "接續這一站",
+            "top": 319,
+            "height": 44,
+            "left": 468,
+            "right": 661,
+            "width": 193,
+            "bottom": 363,
+            "y": 319
+          },
+          {
+            "hit": true,
+            "x": 10,
+            "label": "地圖",
+            "top": 62,
+            "height": 44,
+            "left": 10,
+            "right": 86,
+            "width": 76,
+            "bottom": 106,
+            "y": 62
+          },
+          {
+            "hit": true,
+            "x": 10,
+            "label": "城池",
+            "top": 110,
+            "height": 44,
+            "left": 10,
+            "right": 86,
+            "width": 76,
+            "bottom": 154,
+            "y": 110
+          },
+          {
+            "hit": true,
+            "x": 10,
+            "label": "書架",
+            "top": 158,
+            "height": 44,
+            "left": 10,
+            "right": 86,
+            "width": 76,
+            "bottom": 202,
+            "y": 158
+          },
+          {
+            "hit": true,
+            "x": 702,
+            "label": "設定",
+            "top": 334,
+            "height": 48,
+            "left": 702,
+            "right": 834,
+            "width": 132,
+            "bottom": 382,
+            "y": 334
+          }
+        ],
+        "viewport": [
+          844,
+          390
+        ],
+        "art": {
+          "width": 1964,
+          "complete": true,
+          "height": 801
+        }
+      },
+      "issues": [],
+      "eyesProtected": true,
+      "renderFrames": 343
+    },
+    {
+      "kind": "native-viewport-first-painted-art-and-cat",
+      "data": {
+        "actorCanvas": {
+          "x": 339.64544677734375,
+          "height": 327.59051513671875,
+          "top": 157.13327026367188,
+          "left": 339.64544677734375,
+          "right": 667.2359619140625,
+          "width": 327.59051513671875,
+          "bottom": 484.7237854003906,
+          "y": 157.13327026367188
+        },
+        "controls": [
+          {
+            "hit": true,
+            "x": 838,
+            "label": "看全區",
+            "top": 12,
+            "height": 44,
+            "left": 838,
+            "right": 912,
+            "width": 74,
+            "bottom": 56,
+            "y": 12
+          },
+          {
+            "hit": true,
+            "x": 917,
+            "label": "找小貓",
+            "top": 12,
+            "height": 44,
+            "left": 917,
+            "right": 991,
+            "width": 74,
+            "bottom": 56,
+            "y": 12
+          },
+          {
+            "hit": true,
+            "x": 996,
+            "label": "＋",
+            "top": 12,
+            "height": 44,
+            "left": 996,
+            "right": 1040,
+            "width": 44,
+            "bottom": 56,
+            "y": 12
+          },
+          {
+            "hit": true,
+            "x": 1045,
+            "label": "−",
+            "top": 12,
+            "height": 44,
+            "left": 1045,
+            "right": 1089,
+            "width": 44,
+            "bottom": 56,
+            "y": 12
+          },
+          {
+            "hit": true,
+            "x": 1094,
+            "label": "大地圖",
+            "top": 12,
+            "height": 44,
+            "left": 1094,
+            "right": 1168,
+            "width": 74,
+            "bottom": 56,
+            "y": 12
+          },
+          {
+            "hit": true,
+            "x": 105,
+            "label": "拖曳圓盤行走，拖得越遠走得越快。也可使用方向鍵或 W A S D。",
+            "top": 646,
+            "height": 150,
+            "left": 105,
+            "right": 255,
+            "width": 150,
+            "bottom": 796,
+            "y": 646
+          },
+          {
+            "hit": true,
+            "x": 105,
+            "label": "自動前往下一關",
+            "top": 582,
+            "height": 48,
+            "left": 105,
+            "right": 295,
+            "width": 190,
+            "bottom": 630,
+            "y": 582
+          },
+          {
+            "hit": true,
+            "x": 774,
+            "label": "接續這一站",
+            "top": 746,
+            "height": 44,
+            "left": 774,
+            "right": 992,
+            "width": 218,
+            "bottom": 790,
+            "y": 746
+          },
+          {
+            "hit": true,
+            "x": 10,
+            "label": "地圖",
+            "top": 318,
+            "height": 57.25,
+            "left": 10,
+            "right": 86,
+            "width": 76,
+            "bottom": 375.25,
+            "y": 318
+          },
+          {
+            "hit": true,
+            "x": 10,
+            "label": "城池",
+            "top": 381.25,
+            "height": 57.25,
+            "left": 10,
+            "right": 86,
+            "width": 76,
+            "bottom": 438.5,
+            "y": 381.25
+          },
+          {
+            "hit": true,
+            "x": 10,
+            "label": "書架",
+            "top": 444.5,
+            "height": 57.25,
+            "left": 10,
+            "right": 86,
+            "width": 76,
+            "bottom": 501.75,
+            "y": 444.5
+          },
+          {
+            "hit": true,
+            "x": 1022,
+            "label": "設定",
+            "top": 760,
+            "height": 48,
+            "left": 1022,
+            "right": 1170,
+            "width": 148,
+            "bottom": 808,
+            "y": 760
+          }
+        ],
+        "viewport": [
+          1180,
+          820
+        ],
+        "art": {
+          "width": 1964,
+          "complete": true,
+          "height": 801
+        }
+      },
+      "issues": [],
+      "eyesProtected": true,
+      "renderFrames": 346
+    },
+    {
+      "kind": "native-wholeworld-no-fog",
+      "url": "http://127.0.0.1:3041/game25D/world/?v=bamboo-region-1&view=world"
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "/tmp/bamboo-wisdom-regression/autonext-tablet-1180x820.png",
+      "jpeg": "/tmp/bamboo-wisdom-regression/autonext-tablet-1180x820.jpg",
+      "viewport": [
+        1180,
+        820
+      ]
+    },
+    {
+      "file": "/tmp/bamboo-wisdom-regression/stairs-before-straight-up-centre.png",
+      "jpeg": "/tmp/bamboo-wisdom-regression/stairs-before-straight-up-centre.jpg",
+      "viewport": [
+        1180,
+        820
+      ]
+    },
+    {
+      "file": "/tmp/bamboo-wisdom-regression/stairs-after-straight-up-centre.png",
+      "jpeg": "/tmp/bamboo-wisdom-regression/stairs-after-straight-up-centre.jpg",
+      "viewport": [
+        1180,
+        820
+      ]
+    },
+    {
+      "file": "/tmp/bamboo-wisdom-regression/stairs-before-straight-up-left.png",
+      "jpeg": "/tmp/bamboo-wisdom-regression/stairs-before-straight-up-left.jpg",
+      "viewport": [
+        1180,
+        820
+      ]
+    },
+    {
+      "file": "/tmp/bamboo-wisdom-regression/stairs-after-straight-up-left.png",
+      "jpeg": "/tmp/bamboo-wisdom-regression/stairs-after-straight-up-left.jpg",
+      "viewport": [
+        1180,
+        820
+      ]
+    },
+    {
+      "file": "/tmp/bamboo-wisdom-regression/stairs-before-straight-up-right.png",
+      "jpeg": "/tmp/bamboo-wisdom-regression/stairs-before-straight-up-right.jpg",
+      "viewport": [
+        1180,
+        820
+      ]
+    },
+    {
+      "file": "/tmp/bamboo-wisdom-regression/stairs-after-straight-up-right.png",
+      "jpeg": "/tmp/bamboo-wisdom-regression/stairs-after-straight-up-right.jpg",
+      "viewport": [
+        1180,
+        820
+      ]
+    },
+    {
+      "file": "/tmp/bamboo-wisdom-regression/stairs-before-diagonal-up-right.png",
+      "jpeg": "/tmp/bamboo-wisdom-regression/stairs-before-diagonal-up-right.jpg",
+      "viewport": [
+        1180,
+        820
+      ]
+    },
+    {
+      "file": "/tmp/bamboo-wisdom-regression/stairs-after-diagonal-up-right.png",
+      "jpeg": "/tmp/bamboo-wisdom-regression/stairs-after-diagonal-up-right.jpg",
+      "viewport": [
+        1180,
+        820
+      ]
+    },
+    {
+      "file": "/tmp/bamboo-wisdom-regression/palace-main-stairs-up.png",
+      "jpeg": "/tmp/bamboo-wisdom-regression/palace-main-stairs-up.jpg",
+      "viewport": [
+        1180,
+        820
+      ]
+    },
+    {
+      "file": "/tmp/bamboo-wisdom-regression/native-analog-stepping.png",
+      "jpeg": "/tmp/bamboo-wisdom-regression/native-analog-stepping.jpg",
+      "viewport": [
+        1180,
+        820
+      ]
+    },
+    {
+      "file": "/tmp/bamboo-wisdom-regression/native-analog-released.png",
+      "jpeg": "/tmp/bamboo-wisdom-regression/native-analog-released.jpg",
+      "viewport": [
+        1180,
+        820
+      ]
+    },
+    {
+      "file": "/tmp/bamboo-wisdom-regression/no-fog-overview.png",
+      "jpeg": "/tmp/bamboo-wisdom-regression/no-fog-overview.jpg",
+      "viewport": [
+        1180,
+        820
+      ]
+    },
+    {
+      "file": "/tmp/bamboo-wisdom-regression/auto-arrived-five-aggregates.png",
+      "jpeg": "/tmp/bamboo-wisdom-regression/auto-arrived-five-aggregates.jpg",
+      "viewport": [
+        1180,
+        820
+      ]
+    },
+    {
+      "file": "/tmp/bamboo-wisdom-regression/autonext-final-447x724.png",
+      "jpeg": "/tmp/bamboo-wisdom-regression/autonext-final-447x724.jpg",
+      "viewport": [
+        447,
+        724
+      ]
+    },
+    {
+      "file": "/tmp/bamboo-wisdom-regression/autonext-final-844x390.png",
+      "jpeg": "/tmp/bamboo-wisdom-regression/autonext-final-844x390.jpg",
+      "viewport": [
+        844,
+        390
+      ]
+    },
+    {
+      "file": "/tmp/bamboo-wisdom-regression/autonext-final-1180x820.png",
+      "jpeg": "/tmp/bamboo-wisdom-regression/autonext-final-1180x820.jpg",
+      "viewport": [
+        1180,
+        820
+      ]
+    },
+    {
+      "file": "/tmp/bamboo-wisdom-regression/wholeworld-overview-without-fog.png",
+      "jpeg": "/tmp/bamboo-wisdom-regression/wholeworld-overview-without-fog.jpg",
+      "viewport": [
+        1180,
+        820
+      ]
+    }
+  ],
+  "sourceStable": true,
+  "bookAndStoryUnchanged": true,
+  "browserClosed": true,
+  "archiveNote": "Focused task evidence copied from /tmp/bamboo-wisdom-regression/validation.json; no test modifies real player saves."
+}

@@ -1,0 +1,438 @@
+{
+  "startHashes": {
+    "game25D/bamboo/terrain.js": "b92828bf9fe51215e95baba38d697355d7e1608b56c22fda32314730ed0cae7d",
+    "game25D/bamboo/geography.js": "22e0d104182c96107d4e08782c59b0158f5ac87d34ce25151723f04f3abc8429",
+    "game25D/bamboo/routes.js": "5e3c5d2eec96217ecc67fcc8a80e4d767b774c340d1c52502d6fc903dfc7d1cd",
+    "game25D/wisdom/navigation.js": "67ebbc04a697ab86775f22c99f43e18245ed94a0ef5cb0f7089de4b1531bb9bc",
+    "game25D/regions.js": "ccba11cf635b05224484c87c8cb5ee87f1f6ab444757ca9ef3e78c64da72ad72"
+  },
+  "endHashes": {
+    "game25D/bamboo/terrain.js": "b92828bf9fe51215e95baba38d697355d7e1608b56c22fda32314730ed0cae7d",
+    "game25D/bamboo/geography.js": "22e0d104182c96107d4e08782c59b0158f5ac87d34ce25151723f04f3abc8429",
+    "game25D/bamboo/routes.js": "5e3c5d2eec96217ecc67fcc8a80e4d767b774c340d1c52502d6fc903dfc7d1cd",
+    "game25D/wisdom/navigation.js": "67ebbc04a697ab86775f22c99f43e18245ed94a0ef5cb0f7089de4b1531bb9bc",
+    "game25D/regions.js": "ccba11cf635b05224484c87c8cb5ee87f1f6ab444757ca9ef3e78c64da72ad72"
+  },
+  "passed": true,
+  "checkCount": 152,
+  "failures": [],
+  "prefixes": [
+    {
+      "prefix": 0,
+      "current": "four-truths",
+      "access": {
+        "breathing_grove": {
+          "expected": false,
+          "unlocked": false,
+          "accessible": false,
+          "physicalWalkable": true,
+          "blockedReason": null
+        },
+        "calm_insight_streams": {
+          "expected": false,
+          "unlocked": false,
+          "accessible": false,
+          "physicalWalkable": true,
+          "blockedReason": null
+        },
+        "endeavor_boathouse": {
+          "expected": false,
+          "unlocked": false,
+          "accessible": false,
+          "physicalWalkable": false,
+          "blockedReason": "locked-landmark"
+        },
+        "jhana_water_garden": {
+          "expected": false,
+          "unlocked": false,
+          "accessible": false,
+          "physicalWalkable": false,
+          "blockedReason": "locked-landmark"
+        }
+      }
+    },
+    {
+      "prefix": 8,
+      "current": "anapana",
+      "access": {
+        "breathing_grove": {
+          "expected": true,
+          "unlocked": true,
+          "accessible": true,
+          "physicalWalkable": true,
+          "blockedReason": null
+        },
+        "calm_insight_streams": {
+          "expected": true,
+          "unlocked": true,
+          "accessible": true,
+          "physicalWalkable": true,
+          "blockedReason": null
+        },
+        "endeavor_boathouse": {
+          "expected": false,
+          "unlocked": false,
+          "accessible": false,
+          "physicalWalkable": false,
+          "blockedReason": "locked-landmark"
+        },
+        "jhana_water_garden": {
+          "expected": false,
+          "unlocked": false,
+          "accessible": false,
+          "physicalWalkable": false,
+          "blockedReason": "locked-landmark"
+        }
+      }
+    },
+    {
+      "prefix": 9,
+      "current": "iddhipada",
+      "access": {
+        "breathing_grove": {
+          "expected": true,
+          "unlocked": true,
+          "accessible": true,
+          "physicalWalkable": true,
+          "blockedReason": null
+        },
+        "calm_insight_streams": {
+          "expected": true,
+          "unlocked": true,
+          "accessible": true,
+          "physicalWalkable": true,
+          "blockedReason": null
+        },
+        "endeavor_boathouse": {
+          "expected": true,
+          "unlocked": true,
+          "accessible": true,
+          "physicalWalkable": true,
+          "blockedReason": null
+        },
+        "jhana_water_garden": {
+          "expected": false,
+          "unlocked": false,
+          "accessible": false,
+          "physicalWalkable": false,
+          "blockedReason": "locked-landmark"
+        }
+      }
+    },
+    {
+      "prefix": 10,
+      "current": "four-jhanas",
+      "access": {
+        "breathing_grove": {
+          "expected": true,
+          "unlocked": true,
+          "accessible": true,
+          "physicalWalkable": true,
+          "blockedReason": null
+        },
+        "calm_insight_streams": {
+          "expected": true,
+          "unlocked": true,
+          "accessible": true,
+          "physicalWalkable": true,
+          "blockedReason": null
+        },
+        "endeavor_boathouse": {
+          "expected": true,
+          "unlocked": true,
+          "accessible": true,
+          "physicalWalkable": true,
+          "blockedReason": null
+        },
+        "jhana_water_garden": {
+          "expected": true,
+          "unlocked": true,
+          "accessible": true,
+          "physicalWalkable": true,
+          "blockedReason": null
+        }
+      }
+    },
+    {
+      "prefix": 14,
+      "current": null,
+      "access": {
+        "breathing_grove": {
+          "expected": true,
+          "unlocked": true,
+          "accessible": true,
+          "physicalWalkable": true,
+          "blockedReason": null
+        },
+        "calm_insight_streams": {
+          "expected": true,
+          "unlocked": true,
+          "accessible": true,
+          "physicalWalkable": true,
+          "blockedReason": null
+        },
+        "endeavor_boathouse": {
+          "expected": true,
+          "unlocked": true,
+          "accessible": true,
+          "physicalWalkable": true,
+          "blockedReason": null
+        },
+        "jhana_water_garden": {
+          "expected": true,
+          "unlocked": true,
+          "accessible": true,
+          "physicalWalkable": true,
+          "blockedReason": null
+        }
+      }
+    }
+  ],
+  "plans": [
+    {
+      "prefix": 8,
+      "id": "breathing_grove",
+      "method": "authored-route-graph",
+      "waypoints": 69,
+      "frames": 142,
+      "distance": 38.724999872230015,
+      "plannedDistance": 38.79047553055232,
+      "maxStep": 0.2800000000000394,
+      "targetError": 0.05587342353254647,
+      "blocked": null
+    },
+    {
+      "prefix": 8,
+      "id": "calm_insight_streams",
+      "method": "direct-physical-floor",
+      "waypoints": 32,
+      "frames": 74,
+      "distance": 19.04472321467275,
+      "plannedDistance": 19.11970476231764,
+      "maxStep": 0.28000000000003084,
+      "targetError": 0.07498154764488874,
+      "blocked": null
+    },
+    {
+      "prefix": 9,
+      "id": "breathing_grove",
+      "method": "authored-route-graph",
+      "waypoints": 69,
+      "frames": 142,
+      "distance": 38.724999872230015,
+      "plannedDistance": 38.79047553055232,
+      "maxStep": 0.2800000000000394,
+      "targetError": 0.05587342353254647,
+      "blocked": null
+    },
+    {
+      "prefix": 9,
+      "id": "calm_insight_streams",
+      "method": "direct-physical-floor",
+      "waypoints": 32,
+      "frames": 74,
+      "distance": 19.04472321467275,
+      "plannedDistance": 19.11970476231764,
+      "maxStep": 0.28000000000003084,
+      "targetError": 0.07498154764488874,
+      "blocked": null
+    },
+    {
+      "prefix": 9,
+      "id": "endeavor_boathouse",
+      "method": "authored-route-graph",
+      "waypoints": 116,
+      "frames": 241,
+      "distance": 64.06331119970064,
+      "plannedDistance": 64.06904067326921,
+      "maxStep": 0.2800000000000394,
+      "targetError": 3.552713678800501e-15,
+      "blocked": null
+    },
+    {
+      "prefix": 10,
+      "id": "breathing_grove",
+      "method": "authored-route-graph",
+      "waypoints": 69,
+      "frames": 142,
+      "distance": 38.724999872230015,
+      "plannedDistance": 38.79047553055232,
+      "maxStep": 0.2800000000000394,
+      "targetError": 0.05587342353254647,
+      "blocked": null
+    },
+    {
+      "prefix": 10,
+      "id": "calm_insight_streams",
+      "method": "direct-physical-floor",
+      "waypoints": 32,
+      "frames": 74,
+      "distance": 19.04472321467275,
+      "plannedDistance": 19.11970476231764,
+      "maxStep": 0.28000000000003084,
+      "targetError": 0.07498154764488874,
+      "blocked": null
+    },
+    {
+      "prefix": 10,
+      "id": "endeavor_boathouse",
+      "method": "authored-route-graph",
+      "waypoints": 116,
+      "frames": 241,
+      "distance": 64.06331119970064,
+      "plannedDistance": 64.06904067326921,
+      "maxStep": 0.2800000000000394,
+      "targetError": 3.552713678800501e-15,
+      "blocked": null
+    },
+    {
+      "prefix": 10,
+      "id": "jhana_water_garden",
+      "method": "authored-route-graph",
+      "waypoints": 153,
+      "frames": 317,
+      "distance": 84.10309560830257,
+      "plannedDistance": 84.14001194275532,
+      "maxStep": 0.2800000000000394,
+      "targetError": 0.022228761924042523,
+      "blocked": null
+    },
+    {
+      "prefix": 14,
+      "id": "breathing_grove",
+      "method": "authored-route-graph",
+      "waypoints": 69,
+      "frames": 142,
+      "distance": 38.724999872230015,
+      "plannedDistance": 38.79047553055232,
+      "maxStep": 0.2800000000000394,
+      "targetError": 0.05587342353254647,
+      "blocked": null
+    },
+    {
+      "prefix": 14,
+      "id": "calm_insight_streams",
+      "method": "direct-physical-floor",
+      "waypoints": 32,
+      "frames": 74,
+      "distance": 19.04472321467275,
+      "plannedDistance": 19.11970476231764,
+      "maxStep": 0.28000000000003084,
+      "targetError": 0.07498154764488874,
+      "blocked": null
+    },
+    {
+      "prefix": 14,
+      "id": "endeavor_boathouse",
+      "method": "authored-route-graph",
+      "waypoints": 116,
+      "frames": 241,
+      "distance": 64.06331119970064,
+      "plannedDistance": 64.06904067326921,
+      "maxStep": 0.2800000000000394,
+      "targetError": 3.552713678800501e-15,
+      "blocked": null
+    },
+    {
+      "prefix": 14,
+      "id": "jhana_water_garden",
+      "method": "authored-route-graph",
+      "waypoints": 153,
+      "frames": 317,
+      "distance": 84.10309560830257,
+      "plannedDistance": 84.14001194275532,
+      "maxStep": 0.2800000000000394,
+      "targetError": 0.022228761924042523,
+      "blocked": null
+    }
+  ],
+  "portalEvidence": [
+    {
+      "prefix": 0,
+      "separation": 7.149801118421838,
+      "arrival": {
+        "point": {
+          "x": 35.338541666666664,
+          "z": 18.193268224278878,
+          "y": 0.0512784961147305,
+          "height": 0.0512784961147305
+        },
+        "autoNext": false
+      },
+      "auto": {
+        "type": "portal",
+        "id": "wisdom",
+        "href": "file:///workspace/sutrazen-map/game25D/wisdom/?v=bamboo-region-1&entry=bamboo&auto=next"
+      }
+    },
+    {
+      "prefix": 8,
+      "separation": 7.149801118421838,
+      "arrival": {
+        "point": {
+          "x": 35.338541666666664,
+          "z": 18.193268224278878,
+          "y": 0.0512784961147305,
+          "height": 0.0512784961147305
+        },
+        "selected": "breathing_grove",
+        "autoNext": false
+      },
+      "auto": {
+        "type": "landmark",
+        "id": "breathing_grove"
+      }
+    },
+    {
+      "prefix": 9,
+      "separation": 7.149801118421838,
+      "arrival": {
+        "point": {
+          "x": 35.338541666666664,
+          "z": 18.193268224278878,
+          "y": 0.0512784961147305,
+          "height": 0.0512784961147305
+        },
+        "selected": "endeavor_boathouse",
+        "autoNext": false
+      },
+      "auto": {
+        "type": "landmark",
+        "id": "endeavor_boathouse"
+      }
+    },
+    {
+      "prefix": 10,
+      "separation": 7.149801118421838,
+      "arrival": {
+        "point": {
+          "x": 35.338541666666664,
+          "z": 18.193268224278878,
+          "y": 0.0512784961147305,
+          "height": 0.0512784961147305
+        },
+        "selected": "jhana_water_garden",
+        "autoNext": false
+      },
+      "auto": {
+        "type": "landmark",
+        "id": "jhana_water_garden"
+      }
+    },
+    {
+      "prefix": 14,
+      "separation": 7.149801118421838,
+      "arrival": {
+        "point": {
+          "x": 35.338541666666664,
+          "z": 18.193268224278878,
+          "y": 0.0512784961147305,
+          "height": 0.0512784961147305
+        },
+        "autoNext": false
+      },
+      "auto": null
+    }
+  ],
+  "archiveNote": "Focused task evidence copied from /tmp/bamboo-gates-planner-review.json; no test modifies real player saves."
+}
