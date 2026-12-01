@@ -53,3 +53,26 @@ body.game-shell{--game-content-bottom:0px;--game-dock-height:0px}
 .game-map-settings label:focus-within{outline:3px solid var(--game-focus,#b8f1f5);outline-offset:2px}
 @media(max-width:600px){.game-side-left{width:56px;left:calc(8px + env(safe-area-inset-left,0px))}.game-side-right{width:100px;right:calc(8px + env(safe-area-inset-right,0px));gap:6px}.game-side-controls .game-side-right :is(.primary,.wm-next,.wm-current,.p3d-journey button,.wm-actions>button){font-size:12px;padding:8px 5px}.game-side-controls .game-hud__progress{font-size:12px}}
 @media(max-height:450px){.game-side-left{top:calc(62px + env(safe-area-inset-top,0px));transform:none;gap:4px}.game-side-right{bottom:calc(8px + env(safe-area-inset-bottom,0px));max-height:calc(100dvh - 120px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));width:132px;gap:5px}.game-side-controls .game-hud,.game-side-controls .game-hud__settings{min-height:44px}.game-side-controls .game-side-right :is(.primary,.wm-next,.wm-current,.p3d-journey button,.wm-actions>button){min-height:44px;font-size:12px;padding:7px 5px}}
+
+/* 2D keeps a low single-row dock; 3D retains the distributed side controls. */
+body.game-shell[data-game-shell-layout=bottom]{--game-content-bottom:var(--game-dock-height,50px)}
+.game-shell[data-game-shell-layout=bottom] .game-dock.game-side-controls{position:fixed;inset:auto 0 0;height:auto;min-height:50px;max-height:none;display:flex;align-items:center;gap:3px;padding:3px max(6px,env(safe-area-inset-right,0px)) calc(3px + env(safe-area-inset-bottom,0px)) max(6px,env(safe-area-inset-left,0px));border-top:1px solid var(--game-line,#a5c0bd);background:rgba(18,31,44,.94);box-shadow:0 -2px 12px #07152033;pointer-events:auto;overflow:visible}
+.game-shell[data-game-shell-layout=bottom] .game-dock__scroll{display:flex;flex:1;align-items:center;justify-content:center;gap:5px;min-width:0;margin:0;padding:0;overflow-x:auto;overflow-y:hidden;touch-action:pan-x;scroll-padding-inline:4px;mask-image:none!important}
+.game-shell[data-game-shell-layout=bottom] .game-dock.has-overflow .game-dock__scroll{justify-content:flex-start}
+.game-shell[data-game-shell-layout=bottom] :is(.game-side-left,.game-side-right){display:contents;position:static;width:auto;max-height:none;transform:none;overflow:visible;pointer-events:auto}
+.game-shell[data-game-shell-layout=bottom] .game-dock__scroll>*{flex:none}
+.game-shell[data-game-shell-layout=bottom] .game-dock .game-dock__arrow{display:inline-flex!important;align-items:center;justify-content:center;flex:none;width:44px;height:44px;min-height:44px;padding:0;border-radius:8px;font-size:22px;line-height:1}
+.game-shell[data-game-shell-layout=bottom] .game-dock .game-dock__arrow[hidden]{display:none!important}
+.game-shell[data-game-shell-layout=bottom] .game-dock .game-hud{flex:none;width:auto;min-height:44px;height:44px;margin:0;padding:4px 7px;border-inline:1px solid #c2d1cf33;border-radius:0;background:transparent;white-space:nowrap}
+.game-shell[data-game-shell-layout=bottom] .game-dock .game-hud__progress{font-size:12px;line-height:1.3;white-space:nowrap}
+.game-shell[data-game-shell-layout=bottom] .game-dock .game-hud__settings{flex:none;flex-direction:row;gap:4px;width:auto;min-width:58px;min-height:44px;height:44px;padding:4px 8px;border:1px solid #c1bd9e4d;border-radius:8px;font-size:12px;line-height:1.2;white-space:nowrap}
+.game-shell[data-game-shell-layout=bottom] .game-dock .game-hud__settings svg{width:18px;height:18px}
+.game-shell[data-game-shell-layout=bottom] .game-dock .game-side-right :is(.wm-main-action,.wm-tools,.wm-menu-action,.city-read-action){display:flex;flex:none;flex-direction:row;align-items:center;gap:3px;width:auto;max-width:none;margin:0}
+.game-shell[data-game-shell-layout=bottom] .game-dock .game-side-right :is(.primary,.wm-main-action>button,.wm-tools>button,.wm-menu-action>button){flex:none;min-height:44px;height:44px;min-width:44px;width:auto;max-width:220px;margin:0;padding:4px 8px;font-size:13px;line-height:1.2;white-space:normal;border-radius:8px;box-shadow:none}
+.game-shell[data-game-shell-layout=bottom] .game-dock .game-side-right :is(.wm-main-action>button,.city-read-action .primary){min-width:148px}
+@media(max-width:600px){
+ .game-shell[data-game-shell-layout=bottom] .game-dock__scroll{gap:4px}
+ .game-shell[data-game-shell-layout=bottom] .game-dock .game-side-right :is(.primary,.wm-main-action>button,.wm-tools>button,.wm-menu-action>button){font-size:12px;padding-inline:6px;max-width:178px}
+ .game-shell[data-game-shell-layout=bottom] .game-dock .game-side-right :is(.wm-main-action>button,.city-read-action .primary){min-width:130px}
+ .game-shell[data-game-shell-layout=bottom] .game-dock .game-hud{padding-inline:6px}
+}

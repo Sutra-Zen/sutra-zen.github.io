@@ -1,4 +1,4 @@
-import {WORLD,MODULES} from './catalog.js?v=integrated-game-1';
+import {WORLD,MODULES} from './catalog.js?v=joy-walk-game-1';
 
 // These paths are a visual story, not a statement that reading confers attainment.
 // The low city-outline sprite occupies this complete world-space rectangle.

@@ -1,0 +1,336 @@
+{
+  "result": "pass",
+  "engine": "Chromium headless, native Playwright pointer with document-user-activation-required policy; default --mute-audio removed and actual Chromium command line verified; OS speaker routing/physical Safari still unverified",
+  "sourceSHA256": {
+    "play/audio/music.js": "eb767d621e1a1a706c5a887a13776430029de3b94ceb0c26c4f43e9acd057356",
+    "play/prologue/prologue.js": "75fc2f82e0f432dfaf132e26913ecdd42a4ebe05f22ea01c2ef26ca7622ba6bb",
+    "play/prologue/prologue.css": "b2fe44dc60545115ff5b8ffc7fe13b103d31573bcde1143c8c571c50fa9ef132"
+  },
+  "cases": [
+    {
+      "case": "cold-native-start-history-title-train",
+      "initial": {
+        "enabled": true,
+        "mode": "story",
+        "reason": "prologue",
+        "blocked": false,
+        "failed": false,
+        "playing": false,
+        "currentTime": 0,
+        "src": "http://127.0.0.1:3040/play/audio/assets/story-65bpm.mp3",
+        "loop": true,
+        "muted": false,
+        "volume": 0.35,
+        "readyState": 4,
+        "awaitingStart": true
+      },
+      "history": {
+        "enabled": true,
+        "mode": "story",
+        "reason": "prologue",
+        "blocked": false,
+        "failed": false,
+        "playing": true,
+        "currentTime": 0.177809,
+        "src": "http://127.0.0.1:3040/play/audio/assets/story-65bpm.mp3",
+        "loop": true,
+        "muted": false,
+        "volume": 0.35,
+        "readyState": 4,
+        "awaitingStart": false
+      },
+      "train": {
+        "enabled": true,
+        "mode": "story",
+        "reason": "train",
+        "blocked": false,
+        "failed": false,
+        "playing": true,
+        "currentTime": 1.188582,
+        "src": "http://127.0.0.1:3040/play/audio/assets/story-65bpm.mp3",
+        "loop": true,
+        "muted": false,
+        "volume": 0.35,
+        "readyState": 4,
+        "awaitingStart": false
+      },
+      "playCallUserActivation": true,
+      "lastInput": {
+        "type": "click",
+        "isTrusted": true,
+        "start": true
+      },
+      "readOnlyCDPUserGestureFalse": true,
+      "historyHiddenWhenPlayResolved": true,
+      "sameAudioElement": true,
+      "decoderCountsBefore": {
+        "load-call": 1,
+        "pause-call": 1,
+        "emptied": 1,
+        "loadstart": 1
+      },
+      "decoderCountsAfter": {
+        "load-call": 1,
+        "pause-call": 1,
+        "emptied": 1,
+        "loadstart": 1
+      },
+      "trace": [
+        {
+          "name": "pause-call",
+          "at": 201.09999999962747,
+          "active": false,
+          "everActive": false,
+          "currentTime": 0,
+          "paused": true,
+          "muted": false,
+          "volume": 0.35,
+          "readyState": 0,
+          "src": "",
+          "historyHidden": true,
+          "lastInput": null
+        },
+        {
+          "name": "load-call",
+          "at": 201.5,
+          "active": false,
+          "everActive": false,
+          "currentTime": 0,
+          "paused": true,
+          "muted": false,
+          "volume": 0.35,
+          "readyState": 0,
+          "src": "http://127.0.0.1:3040/play/audio/assets/story-65bpm.mp3",
+          "historyHidden": true,
+          "lastInput": null
+        },
+        {
+          "name": "emptied",
+          "at": 234.80000000074506,
+          "active": false,
+          "everActive": false,
+          "currentTime": 0,
+          "paused": true,
+          "muted": false,
+          "volume": 0.35,
+          "readyState": 0,
+          "src": "http://127.0.0.1:3040/play/audio/assets/story-65bpm.mp3",
+          "historyHidden": true,
+          "lastInput": null
+        },
+        {
+          "name": "loadstart",
+          "at": 238.90000000037253,
+          "active": false,
+          "everActive": false,
+          "currentTime": 0,
+          "paused": true,
+          "muted": false,
+          "volume": 0.35,
+          "readyState": 0,
+          "src": "http://127.0.0.1:3040/play/audio/assets/story-65bpm.mp3",
+          "historyHidden": true,
+          "lastInput": null
+        },
+        {
+          "name": "input",
+          "at": 998.5999999996275,
+          "active": true,
+          "everActive": true,
+          "historyHidden": true,
+          "lastInput": {
+            "type": "pointerdown",
+            "isTrusted": true,
+            "start": true
+          },
+          "type": "pointerdown",
+          "isTrusted": true,
+          "start": true
+        },
+        {
+          "name": "input",
+          "at": 999,
+          "active": true,
+          "everActive": true,
+          "historyHidden": true,
+          "lastInput": {
+            "type": "click",
+            "isTrusted": true,
+            "start": true
+          },
+          "type": "click",
+          "isTrusted": true,
+          "start": true
+        },
+        {
+          "name": "play-call",
+          "at": 999.6999999992549,
+          "active": true,
+          "everActive": true,
+          "currentTime": 0,
+          "paused": true,
+          "muted": false,
+          "volume": 0.35,
+          "readyState": 4,
+          "src": "http://127.0.0.1:3040/play/audio/assets/story-65bpm.mp3",
+          "historyHidden": true,
+          "lastInput": {
+            "type": "click",
+            "isTrusted": true,
+            "start": true
+          }
+        },
+        {
+          "name": "playing",
+          "at": 1003.1999999992549,
+          "active": true,
+          "everActive": true,
+          "currentTime": 0,
+          "paused": false,
+          "muted": false,
+          "volume": 0.35,
+          "readyState": 4,
+          "src": "http://127.0.0.1:3040/play/audio/assets/story-65bpm.mp3",
+          "historyHidden": true,
+          "lastInput": {
+            "type": "click",
+            "isTrusted": true,
+            "start": true
+          }
+        },
+        {
+          "name": "play-resolved",
+          "at": 1003.3000000007451,
+          "active": true,
+          "everActive": true,
+          "currentTime": 0,
+          "paused": false,
+          "muted": false,
+          "volume": 0.35,
+          "readyState": 4,
+          "src": "http://127.0.0.1:3040/play/audio/assets/story-65bpm.mp3",
+          "historyHidden": true,
+          "lastInput": {
+            "type": "click",
+            "isTrusted": true,
+            "start": true
+          }
+        },
+        {
+          "name": "volumechange",
+          "at": 1010.8000000007451,
+          "active": true,
+          "everActive": true,
+          "currentTime": 0.001186,
+          "paused": false,
+          "muted": false,
+          "volume": 0.35,
+          "readyState": 4,
+          "src": "http://127.0.0.1:3040/play/audio/assets/story-65bpm.mp3",
+          "historyHidden": false,
+          "lastInput": {
+            "type": "click",
+            "isTrusted": true,
+            "start": true
+          }
+        },
+        {
+          "name": "volumechange",
+          "at": 1011.0999999996275,
+          "active": true,
+          "everActive": true,
+          "currentTime": 0.001384,
+          "paused": false,
+          "muted": false,
+          "volume": 0.35,
+          "readyState": 4,
+          "src": "http://127.0.0.1:3040/play/audio/assets/story-65bpm.mp3",
+          "historyHidden": false,
+          "lastInput": {
+            "type": "click",
+            "isTrusted": true,
+            "start": true
+          }
+        },
+        {
+          "name": "input",
+          "at": 1721.9000000003725,
+          "active": true,
+          "everActive": true,
+          "historyHidden": false,
+          "lastInput": {
+            "type": "pointerdown",
+            "isTrusted": true,
+            "start": false
+          },
+          "type": "pointerdown",
+          "isTrusted": true,
+          "start": false
+        },
+        {
+          "name": "input",
+          "at": 1722.199999999255,
+          "active": true,
+          "everActive": true,
+          "historyHidden": false,
+          "lastInput": {
+            "type": "click",
+            "isTrusted": true,
+            "start": false
+          },
+          "type": "click",
+          "isTrusted": true,
+          "start": false
+        },
+        {
+          "name": "input",
+          "at": 2210.699999999255,
+          "active": true,
+          "everActive": true,
+          "lastInput": {
+            "type": "pointerdown",
+            "isTrusted": true,
+            "start": false
+          },
+          "type": "pointerdown",
+          "isTrusted": true,
+          "start": false
+        },
+        {
+          "name": "input",
+          "at": 2211.5,
+          "active": true,
+          "everActive": true,
+          "lastInput": {
+            "type": "click",
+            "isTrusted": true,
+            "start": false
+          },
+          "type": "click",
+          "isTrusted": true,
+          "start": false
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "screenshots": [
+    {
+      "file": "start-gate-desktop.png",
+      "sha256": "a74b5d1e75a4914c2fd34ffe3f93bc7a5d1f1bf20a2d78147080a34d939c142b"
+    },
+    {
+      "file": "history-first-paragraph.png",
+      "sha256": "67f0d0fdcd4639c2e60eabbd006ded5b8d19b53782e7bd029798ce35f451c47b"
+    },
+    {
+      "file": "same-track-train.png",
+      "sha256": "c56ca332e4ec13a628beba078d6101cca17707787669ed4a7f85b6c2ef7f67f2"
+    }
+  ],
+  "actualLaunchFlags": {
+    "muteAudioFlagPresent": false,
+    "autoplayPolicy": "document-user-activation-required"
+  },
+  "sourceStable": true
+}

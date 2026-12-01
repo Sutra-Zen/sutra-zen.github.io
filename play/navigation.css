@@ -15,3 +15,9 @@
 .game-side-controls .game-side-left .sz-game-nav__link.is-active{background:var(--game-button,#8bdae4);color:var(--game-action-ink,#163f52)}
 @media(max-width:600px){.game-side-controls .game-side-left .sz-game-nav__link{min-height:48px}.game-side-controls .game-side-left .sz-game-nav__link span{font-size:12px}.game-side-controls .game-side-left .sz-game-nav__icon{width:22px;height:22px}}
 @media(max-height:450px){.game-side-controls .game-side-left .sz-game-nav{gap:4px}.game-side-controls .game-side-left .sz-game-nav__link{min-height:44px;flex-direction:row;gap:4px}.game-side-controls .game-side-left .sz-game-nav__icon{width:20px;height:20px}.game-side-controls .game-side-left .sz-game-nav__link span{font-size:12px}}
+
+.game-shell[data-game-shell-layout=bottom] .game-dock .game-side-left .sz-game-nav{display:flex;flex:none;flex-direction:row;gap:3px;width:auto;margin:0}
+.game-shell[data-game-shell-layout=bottom] .game-dock .game-side-left .sz-game-nav__link{display:inline-flex;flex:none;flex-direction:row;gap:4px;width:auto;min-width:62px;min-height:44px;height:44px;padding:4px 8px;border-radius:8px}
+.game-shell[data-game-shell-layout=bottom] .game-dock .game-side-left .sz-game-nav__link span{font-size:13px;line-height:1.2;white-space:nowrap}
+.game-shell[data-game-shell-layout=bottom] .game-dock .game-side-left .sz-game-nav__icon{width:18px;height:18px}
+@media(max-width:600px){.game-shell[data-game-shell-layout=bottom] .game-dock .game-side-left .sz-game-nav__link{min-width:58px;gap:3px;padding-inline:6px}.game-shell[data-game-shell-layout=bottom] .game-dock .game-side-left .sz-game-nav__link span{font-size:12px}}

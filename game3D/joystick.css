@@ -1,0 +1,7 @@
+.sz-joystick{--joystick-size:166px;--joystick-x:0px;--joystick-y:0px;position:relative;width:var(--joystick-size);height:var(--joystick-size);min-width:44px;min-height:44px;box-sizing:border-box;border:2px solid #b4efebc9;border-radius:50%;background:radial-gradient(circle at 43% 37%,#7fcfd84f,#173e58a8 70%);box-shadow:inset 0 0 0 7px #a3e8e815,0 5px 24px #073c4b38;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent;pointer-events:auto;cursor:grab;isolation:isolate}
+.sz-joystick::before{content:"";position:absolute;inset:12%;border:1px dashed #c6f9f254;border-radius:50%;pointer-events:none}
+.sz-joystick__thumb{position:absolute;left:50%;top:50%;width:46%;height:46%;min-width:44px;min-height:44px;box-sizing:border-box;border:2px solid #d6fff5ed;border-radius:50%;background:radial-gradient(circle at 36% 27%,#b8fff2,#69c8da 70%,#4ba7c0);box-shadow:inset 0 2px 5px #e7fffa66,0 4px 13px #06394d61;transform:translate(-50%,-50%) translate(var(--joystick-x),var(--joystick-y));transition:transform .12s ease-out;pointer-events:none;will-change:transform}
+.sz-joystick.is-active{cursor:grabbing;border-color:#d5fff5}.sz-joystick.is-active .sz-joystick__thumb{transition:none;box-shadow:inset 0 2px 5px #efffff66,0 3px 17px #93f7ef66}
+.sz-joystick:focus-visible{outline:3px solid #d6fff9;outline-offset:4px}
+.sz-joystick[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){.sz-joystick__thumb{transition:none}}

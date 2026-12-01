@@ -1,8 +1,8 @@
-import {T} from '../../play/worldmap-v4/text.js?v=integrated-game-1';
-import {createWorldGeography} from './world-environment.js?v=integrated-world-1';
-import {buildGrandArchitecture} from './grand-architecture.js?v=integrated-world-1';
-import {buildLakeGarden} from './lake-gardens.js?v=integrated-world-1';
-import {buildConditionsCourt} from './conditions-court.js?v=integrated-world-1';
+import {T} from '../../play/worldmap-v4/text.js?v=joy-walk-game-1';
+import {createWorldGeography} from './world-environment.js?v=joy-walk-world-1';
+import {buildGrandArchitecture} from './grand-architecture.js?v=joy-walk-world-1';
+import {buildLakeGarden} from './lake-gardens.js?v=joy-walk-world-1';
+import {buildConditionsCourt} from './conditions-court.js?v=joy-walk-world-1';
 
 /** Complete-map architecture for the opt-in study. All models are true volume;
  * the original map IDs/1600×900 coordinates remain the authority. Geometry is

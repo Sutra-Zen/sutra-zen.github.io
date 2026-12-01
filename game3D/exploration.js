@@ -1,5 +1,6 @@
 // Directional travel uses the original standing traveller and a supplied ground
 // sampler. It never awards progress or chooses which chapter is eligible.
+import {createJoystick} from './joystick.js?v=joy-walk-world-1';
 function groundHeight(sample){
   if(typeof sample==='number')return Number.isFinite(sample)?sample:null;
   if(sample&&sample.walkable!==false&&Number.isFinite(sample.height))return sample.height;
@@ -32,22 +33,22 @@ export function solveGroundMotion(start,delta,groundAt,{radius=.26,maxStep=.42}=
 
 export function createExploration({THREE,scene,camera,controls,kitten,host,groundAt,onActivity,onTravel,onFocusQuest,onEnterQuest,quest=null}={}){
   if(!THREE||!scene||!camera||!controls||!kitten||!host||typeof groundAt!=='function')throw Error('Exploration requires the existing traveller, camera and ground sampler.');
-  const styleURL=new URL('./exploration.css?v=integrated-world-1',import.meta.url).href;
+  const styleURL=new URL('./exploration.css?v=joy-walk-world-1',import.meta.url).href;
   if(![...document.querySelectorAll('link[rel="stylesheet"]')].some(link=>link.href===styleURL)){
     const link=document.createElement('link');link.rel='stylesheet';link.href=styleURL;document.head.append(link);
   }
   const ui=document.createElement('section');ui.className='p3d-exploration';ui.setAttribute('aria-label','方向探索與當前任務');
-  ui.innerHTML='<section class="p3d-quest" aria-labelledby="p3d-quest-heading"><p class="p3d-quest__eyebrow">當前任務</p><h2 id="p3d-quest-heading"></h2><p class="p3d-quest__status"></p><div class="p3d-quest__direction"><span class="p3d-quest__arrow" aria-hidden="true">↑</span><span class="p3d-quest__hint">跟著青色光點前進</span></div><div class="p3d-quest__actions"><button type="button" data-quest-focus>查看方向</button><a data-quest-enter></a></div></section><div class="p3d-direction-pad" role="group" aria-label="小貓移動方向" hidden><button type="button" data-walk="up" aria-label="向前走">↑</button><button type="button" data-walk="left" aria-label="向左走">←</button><span class="p3d-direction-pad__center" aria-hidden="true">●</span><button type="button" data-walk="right" aria-label="向右走">→</button><button type="button" data-walk="down" aria-label="向後走">↓</button><p class="p3d-direction-pad__hint">按住方向移動</p></div>';
+  ui.innerHTML='<section class="p3d-quest" aria-labelledby="p3d-quest-heading"><p class="p3d-quest__eyebrow">當前任務</p><h2 id="p3d-quest-heading"></h2><p class="p3d-quest__status"></p><div class="p3d-quest__direction"><span class="p3d-quest__arrow" aria-hidden="true">↑</span><span class="p3d-quest__hint">跟著青色光點前進</span></div><div class="p3d-quest__actions"><button type="button" data-quest-focus>查看方向</button><a data-quest-enter></a></div></section><div class="p3d-direction-pad" hidden><p class="p3d-direction-pad__hint">拖曳圓盤移動</p></div>';
   host.append(ui);
   const card=ui.querySelector('.p3d-quest'),title=ui.querySelector('h2'),status=ui.querySelector('.p3d-quest__status'),arrow=ui.querySelector('.p3d-quest__arrow'),hint=ui.querySelector('.p3d-quest__hint'),direction=ui.querySelector('.p3d-quest__direction'),pad=ui.querySelector('.p3d-direction-pad'),focusButton=ui.querySelector('[data-quest-focus]'),entry=ui.querySelector('[data-quest-enter]');
-  const buttons=[...pad.querySelectorAll('button')],keys=new Set(),pointers=new Map(),removeListeners=[];
+  const keys=new Set(),removeListeners=[];
   const forward=new THREE.Vector3(),right=new THREE.Vector3(),travel=new THREE.Vector3(),previousPosition=new THREE.Vector3(),offset=new THREE.Vector3(),target=new THREE.Vector3(),questPoint=new THREE.Vector3(),projected=new THREE.Vector3();
   const beacon=new THREE.Group();beacon.name='next-chapter-cyan-waypoint';beacon.visible=false;
   const glowMaterial=new THREE.MeshBasicMaterial({color:'#7fe8df',transparent:true,opacity:.45,depthWrite:false}),edgeMaterial=new THREE.MeshBasicMaterial({color:'#c4fff5',transparent:true,opacity:.94,depthWrite:false});
   const ring=new THREE.Mesh(new THREE.TorusGeometry(.82,.055,8,40),edgeMaterial);ring.rotation.x=-Math.PI/2;beacon.add(ring);
   const aura=new THREE.Mesh(new THREE.CylinderGeometry(.65,1.02,2.8,24,1,true),glowMaterial);aura.position.y=1.44;beacon.add(aura);
   const marker=new THREE.Mesh(new THREE.ConeGeometry(.38,.65,6),edgeMaterial);marker.rotation.z=Math.PI;marker.position.y=3.0;beacon.add(marker);scene.add(beacon);
-  let currentQuest=null,active=false,disposed=false,moving=false,totalDistance=0,blocked=false,pressedSince=0,lastNow=0,lastDirectionUpdate=-Infinity;
+  let currentQuest=null,active=false,disposed=false,moving=false,totalDistance=0,blocked=false,pressedSince=0,lastNow=0,lastDirectionUpdate=-Infinity,input={x:0,y:0,magnitude:0};
   const motionPreference=matchMedia('(prefers-reduced-motion: reduce)'),reduced=()=>motionPreference.matches;
   const listen=(node,type,listener,options)=>{node.addEventListener(type,listener,options);removeListeners.push(()=>node.removeEventListener(type,listener,options));};
   const keyDirections={ArrowUp:'up',KeyW:'up',ArrowDown:'down',KeyS:'down',ArrowLeft:'left',KeyA:'left',ArrowRight:'right',KeyD:'right'};
@@ -55,29 +56,15 @@ export function createExploration({THREE,scene,camera,controls,kitten,host,groun
   const modalOpen=()=>Boolean(document.querySelector('dialog[open],.story-dialogue:not([hidden]),.train-opening,.game-prologue,.game-ending:not([hidden])'));
   const available=()=>!disposed&&!document.hidden&&!host.closest('[inert],[hidden],[aria-hidden="true"]')&&!modalOpen();
   const allowed=()=>active&&available();
-  const heldDirections=()=>new Set([...keys].map(key=>keyDirections[key]||key.split(':')[1]).concat([...pointers.values()]));
-  function refreshPressed(){const down=heldDirections();buttons.forEach(button=>button.classList.toggle('is-held',down.has(button.dataset.walk)));}
-  function stop(){keys.clear();pointers.clear();moving=false;refreshPressed();}
-  function begin(directionName,event){
-    if(!allowed())return;event.preventDefault();event.stopPropagation();pointers.set(event.pointerId,directionName);event.currentTarget.setPointerCapture?.(event.pointerId);pressedSince=performance.now();refreshPressed();onActivity?.({kind:'walk-input',active:true});
-  }
-  buttons.forEach(button=>{
-    listen(button,'pointerdown',event=>begin(button.dataset.walk,event));
-    for(const name of ['pointerup','pointercancel','lostpointercapture'])listen(button,name,event=>{pointers.delete(event.pointerId);refreshPressed();});
-    listen(button,'click',event=>{event.preventDefault();event.stopPropagation();});
-    // Native keyboard activation on a focused direction button moves for the
-    // key's duration, matching the pointer hold rather than an automatic walk.
-    listen(button,'keydown',event=>{if([' ','Enter'].includes(event.key)&&allowed()){event.preventDefault();keys.add('button:'+button.dataset.walk+':'+event.key);refreshPressed();onActivity?.({kind:'walk-input',active:true});}});
-    listen(button,'keyup',event=>{if([' ','Enter'].includes(event.key)){event.preventDefault();keys.delete('button:'+button.dataset.walk+':'+event.key);refreshPressed();}});
-  });
+  const heldDirections=()=>new Set([...keys].map(key=>keyDirections[key]));
+  const joystick=createJoystick({host:pad,enabled:allowed,onStart:()=>{pressedSince=performance.now();onActivity?.({kind:'walk-input',active:true});}});
+  function stop(){keys.clear();joystick.stop();moving=false;input={x:0,y:0,magnitude:0};}
   listen(window,'keydown',event=>{
     const name=keyDirections[event.code];if(!name||!allowed()||(inputTarget(event.target)&&!pad.contains(event.target))||event.altKey||event.ctrlKey||event.metaKey)return;
-    event.preventDefault();keys.add(event.code);refreshPressed();onActivity?.({kind:'walk-input',active:true});
+    event.preventDefault();keys.add(event.code);onActivity?.({kind:'walk-input',active:true});
   });
-  listen(window,'keyup',event=>{const name=keyDirections[event.code];if(name){keys.delete(event.code);refreshPressed();}});
+  listen(window,'keyup',event=>{const name=keyDirections[event.code];if(name)keys.delete(event.code);});
   listen(window,'blur',stop);listen(document,'visibilitychange',stop);
-  listen(window,'pointerup',event=>{pointers.delete(event.pointerId);refreshPressed();});
-  listen(window,'pointercancel',stop);
   listen(document,'focusin',event=>{if(inputTarget(event.target)&&!pad.contains(event.target))stop();});
   listen(focusButton,'click',()=>{stop();if(currentQuest)onFocusQuest?.(currentQuest);});
   listen(entry,'click',event=>{stop();if(!currentQuest?.href){event.preventDefault();return;}if(onEnterQuest){event.preventDefault();onEnterQuest(currentQuest,event);}});
@@ -104,13 +91,15 @@ export function createExploration({THREE,scene,camera,controls,kitten,host,groun
   function leave(){stop();active=false;pad.hidden=true;ui.dataset.walking='false';host.classList.remove('has-directional-exploration');}
   function update(now,dt){
     if(disposed)return false;const seconds=Math.max(0,Math.min(.05,Number.isFinite(dt)?dt:(now-lastNow)/1000));lastNow=now;
-    if(!available()){if(moving||keys.size||pointers.size)stop();return false;}
-    if(!active&&(moving||keys.size||pointers.size))stop();
+    if(!available()){stop();return false;}
+    if(!active)stop();
     let changed=false;
-    const held=heldDirections(),dx=Number(held.has('right'))-Number(held.has('left')),dz=Number(held.has('up'))-Number(held.has('down'));
+    const held=heldDirections(),stick=joystick.getVector();let dx=Number(held.has('right'))-Number(held.has('left')),dz=Number(held.has('up'))-Number(held.has('down'));
+    const keyboardLength=Math.hypot(dx,dz);if(keyboardLength>1){dx/=keyboardLength;dz/=keyboardLength;}
+    dx+=stick.x;dz+=stick.y;const length=Math.hypot(dx,dz);if(length>1){dx/=length;dz/=length;}input={x:dx,y:dz,magnitude:Math.min(1,length)};
     if(active&&(dx||dz)){
       camera.getWorldDirection(forward);forward.y=0;if(forward.lengthSq()<1e-7)forward.set(0,0,-1);forward.normalize();right.set(-forward.z,0,forward.x);
-      travel.copy(forward).multiplyScalar(dz).addScaledVector(right,dx).normalize().multiplyScalar(5.2*seconds);
+      travel.copy(forward).multiplyScalar(dz).addScaledVector(right,dx).multiplyScalar(3.4*seconds);
       previousPosition.copy(kitten.position);const solved=solveGroundMotion(kitten.position,travel,groundAt);blocked=solved.blocked;moving=solved.moved;
       if(moving){
         kitten.position.set(solved.x,solved.y,solved.z);travel.copy(kitten.position).sub(previousPosition);camera.position.add(travel);controls.target.add(travel);
@@ -132,8 +121,8 @@ export function createExploration({THREE,scene,camera,controls,kitten,host,groun
     return changed;
   }
   function dispose(){
-    if(disposed)return;leave();disposed=true;lockObserver.disconnect();removeListeners.forEach(remove=>remove());ui.remove();scene.remove(beacon);beacon.traverse(node=>node.geometry?.dispose());glowMaterial.dispose();edgeMaterial.dispose();
+    if(disposed)return;leave();disposed=true;joystick.dispose();lockObserver.disconnect();removeListeners.forEach(remove=>remove());ui.remove();scene.remove(beacon);beacon.traverse(node=>node.geometry?.dispose());glowMaterial.dispose();edgeMaterial.dispose();
   }
   setQuest(quest);
-  return {update,setQuest,enter,leave,stop,dispose,ui,beacon,inspect:()=>({active,moving,blocked,position:kitten.position.toArray(),totalDistance,quest:currentQuest?.id||null,beaconVisible:beacon.visible,held:[...heldDirections()],pressedSince})};
+  return {update,setQuest,enter,leave,stop,dispose,ui,beacon,joystick,inspect:()=>({active,moving,blocked,position:kitten.position.toArray(),totalDistance,quest:currentQuest?.id||null,beaconVisible:beacon.visible,held:[...heldDirections()],joystick:joystick.getVector(),input:{...input},pressedSince})};
 }

@@ -1,5 +1,15 @@
 # SutraZen project context
 
+## First-gesture music, flat2D dock and analog walking (2026-12-01, current)
+
+An ordinary「開始旅程」gesture now precedes the group-kitten history. The65BPM player is preloaded but deferred while that gate is present; successful native playback/decoded/nonmuted output is checked before the historical text starts. Saved music-off remains off; an actual media failure provides retry/read access. The same decoder continues through the mode choices and train without a restart. This addresses first-load browser autoplay policy instead of assuming initialization produces sound.
+
+The2D map restores a compact, approximately51px bottom row including the original +/- controls, with44px touch targets and a single scrollable row on phones. City/shelf use this layout when2D is selected. The original inert story/train/ending boundary contains every relocated control;3D retains its distributed sides.
+
+3D now uses one teal circular analog joystick with360-degree movement, a radial deadzone and throw-based speed; keyboard controls remain. The approved single robed kitten gains distance-based alternating footsteps, planted stance feet, weight/arm/robe/head/ear/tail motion and exact neutral recovery. Geometry, face paint, eye UVs and materials are reused unchanged. A separate2.5D single-station study is being prepared for review; this release does not replace the production3D scene with it.
+
+Cache versions are joy-walk-game-1 and joy-walk-world-1. Completed evidence and scope are recorded in [the focused validation](joy-walk-validation.json); exact managed main:/ Pages and normal-TLS publication proof belong to the release PR. Physical Safari, installed-PWA behavior and speaker output/device FPS remain separate unverified device checks.
+
 ## Unified map modes and guided 3D exploration (2026-12-01, current)
 
 The title now offers「2D：適合不常玩遊戲的人學佛法」and「3D：適合喜歡3D地圖探索的人」with a note that settings can change the mode later. The display preference has separate local/session keys and a temporary-memory fallback, leaving journey progress and backup schemas intact. Settings, city, shelf and eligible game-reader「回到地圖」links honor the selected mode. Public readers retain their original website links. First completion still returns through the original outro and separate module notice; required dialogue and the final masked-Mara「觀看結局」gate finish before the preferred map resumes.

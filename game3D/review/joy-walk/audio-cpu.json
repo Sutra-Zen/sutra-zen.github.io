@@ -1,0 +1,54 @@
+{
+  "result": "pass",
+  "engine": "Node DOM/media stubs plus controller wiring checks; no browser gesture, rendered visibility, audible speaker or physical Safari claim",
+  "sourceStable": true,
+  "sourceSHA256": {
+    "play/audio/music.js": "eb767d621e1a1a706c5a887a13776430029de3b94ceb0c26c4f43e9acd057356",
+    "play/prologue/prologue.js": "75fc2f82e0f432dfaf132e26913ecdd42a4ebe05f22ea01c2ef26ca7622ba6bb",
+    "play/prologue/prologue.css": "b2fe44dc60545115ff5b8ffc7fe13b103d31573bcde1143c8c571c50fa9ef132"
+  },
+  "cases": [
+    {
+      "case": "waiting-gate-even-if-autoplay-allowed",
+      "historyHeldByControllerMarker": true,
+      "storyPreloaded": true,
+      "playCallsBeforeStart": 0
+    },
+    {
+      "case": "explicit-start-waits-for-play-result",
+      "ready": true,
+      "decoded": 4,
+      "muted": false,
+      "volume": 0.35,
+      "oneAudioElement": true
+    },
+    {
+      "case": "history-title-train-continuity",
+      "sameAudioAndSource": true,
+      "noAdditionalLoadPausePlayOrSeek": true,
+      "volume": 0.35
+    },
+    {
+      "case": "no-false-readiness-from-src-or-clock-alone",
+      "mutedPlaybackRejected": true,
+      "undecodedPlaybackRejected": true
+    },
+    {
+      "case": "blocked-native-attempt-is-retryable",
+      "enabledPreferenceRetained": true,
+      "sameDecoderAfterPolicyRetry": true,
+      "policy": "simulated, not browser audio-policy proof"
+    },
+    {
+      "case": "saved-music-off",
+      "historyMayStartQuietly": true,
+      "noPlayAttempt": true,
+      "preferenceRemainsOff": true
+    },
+    {
+      "case": "real-media-failure-retry",
+      "sameElementAndSource": true,
+      "reloadsFailedDecoderOnce": true
+    }
+  ]
+}

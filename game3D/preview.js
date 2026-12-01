@@ -3,13 +3,14 @@ import {OrbitControls} from './vendor/OrbitControls.js';
 import {createWorld} from './world.js?v=preview-1';
 import {createRuin} from './ruin.js?v=preview-1';
 import {createKitten} from './kitten.js?v=dot-eyes-1';
-import {LANDMARKS,WORLD} from '../play/worldmap-v4/data.js?v=integrated-game-1';
-import {initializeGameShell} from '../play/game-shell.js?v=integrated-game-1';
-import {journeyFor,MAINLINE_URL,requiredJourneyEvent,nextJourneyQuest} from './journey.js?v=integrated-game-1';
-import {setMapMode} from '../play/map-mode.js?v=integrated-game-1';
-import {createExploration} from './exploration.js?v=integrated-world-1';
-import {createWalkableGround} from './walk-ground.js?v=integrated-world-1';
-import {createActorShadow} from './art-study/actor-shadow.js?v=integrated-world-1';
+import {LANDMARKS,WORLD} from '../play/worldmap-v4/data.js?v=joy-walk-game-1';
+import {initializeGameShell} from '../play/game-shell.js?v=joy-walk-game-1';
+import {journeyFor,MAINLINE_URL,requiredJourneyEvent,nextJourneyQuest} from './journey.js?v=joy-walk-game-1';
+import {setMapMode} from '../play/map-mode.js?v=joy-walk-game-1';
+import {createExploration} from './exploration.js?v=joy-walk-world-1';
+import {createWalkableGround} from './walk-ground.js?v=joy-walk-world-1';
+import {createActorShadow} from './art-study/actor-shadow.js?v=joy-walk-world-1';
+import {createWalkCycle} from './walk-cycle.js?v=joy-walk-world-1';
 
 const DESCRIPTIONS={
   truth_wheel_ruin:{title:'法輪遺跡',kicker:'第一站 · 四聖諦',copy:'小貓在法輪旁等你，一起走近旅程的起點。',height:5.7},
@@ -54,13 +55,13 @@ export async function startPreview({unavailable,artStudy=false}){
   let artPresentation=null,artEnvironment=null,artMaterials=null,artCharacters=null,artLandmarks=null,terrainChannels=null,scenicTerrain=null,shadowDirty=true;
   if(artStudy){
     const [{createArtPresentation},{createArtEnvironment},{applyArtMaterials},characters,landmarkModule,terrainModule,scenicModule]=await Promise.all([
-      import('./art-study/presentation.js?v=integrated-world-1'),
-      import('./art-study/environment.js?v=integrated-world-1'),
-      import('./art-study/materials.js?v=integrated-world-1'),
-      import('./art-study/characters.js?v=integrated-world-1'),
-      import('./art-study/landmarks.js?v=integrated-world-1'),
-      import('./art-study/terrain-channels.js?v=integrated-world-1'),
-      import('./art-study/scenic-terrain.js?v=integrated-world-1'),
+      import('./art-study/presentation.js?v=joy-walk-world-1'),
+      import('./art-study/environment.js?v=joy-walk-world-1'),
+      import('./art-study/materials.js?v=joy-walk-world-1'),
+      import('./art-study/characters.js?v=joy-walk-world-1'),
+      import('./art-study/landmarks.js?v=joy-walk-world-1'),
+      import('./art-study/terrain-channels.js?v=joy-walk-world-1'),
+      import('./art-study/scenic-terrain.js?v=joy-walk-world-1'),
     ]);
     terrainChannels=terrainModule.applyTerrainChannels(THREE,{world,landmarks:LANDMARKS,phone});
     scenicTerrain=scenicModule.createScenicTerrain(THREE,{world,landmarks:LANDMARKS,phone});scene.add(scenicTerrain.group);scenicTerrain.group.userData.landmarkId='fruition_valley';
@@ -101,11 +102,12 @@ export async function startPreview({unavailable,artStudy=false}){
     if(delta<.0005){headMoving=false;renderer.shadowMap.needsUpdate=true;}
   }
   aimHead('overview',true);
+  const walkCycle=createWalkCycle(THREE,{kitten,strideLength:1.65,lift:.22,lockFeet:true});
   ruin.traverse(node=>{if(node.isMesh){node.castShadow=true;node.receiveShadow=true;}});
   kitten.traverse(node=>{if(node.isMesh){node.castShadow=false;node.receiveShadow=true;}});
   const travellerShadow=createActorShadow(THREE,{scene,renderer,sun,companionGroup:kitten,phone});
   const walkingGround=createWalkableGround(THREE,{world,landmarks:LANDMARKS,scenicTerrain});
-  let exploration=null,walkTime=performance.now();const lastShadowCenter=kitten.position.clone();
+  let exploration=null,walkTime=performance.now();const lastShadowCenter=kitten.position.clone(),beforeWalk=kitten.position.clone();
   // Invisible broad hit volumes make touch selection forgiving without replacing models.
   const hitGeometry=new THREE.SphereGeometry(1,12,8),hitMaterial=new THREE.MeshBasicMaterial({transparent:true,opacity:0,depthWrite:false,colorWrite:false});
   const isLake=id=>['aggregates_lake','senses_lake','confidence_lagoon','endeavor_boathouse','wholesome_lake','jhana_water_garden'].includes(id);
@@ -193,7 +195,7 @@ export async function startPreview({unavailable,artStudy=false}){
   function exploreHere(){
     const at=anchor(selected),point=walkingGround.nearest(at.x,at.z);
     if(!point)return;
-    kitten.position.set(point.x,point.y,point.z);shadowDirty=true;exploration.enter();
+    kitten.position.set(point.x,point.y,point.z);walkCycle.reset();shadowDirty=true;exploration.enter();
   }
   const walkHere=document.createElement('button');walkHere.type='button';walkHere.className='p3d-walk-here';walkHere.textContent='在此探索';walkHere.addEventListener('click',exploreHere);document.querySelector('.p3d-card').append(walkHere);
   exploration=createExploration({THREE,scene,camera,controls,kitten,host:stage,groundAt:walkingGround.heightAt,
@@ -261,7 +263,9 @@ export async function startPreview({unavailable,artStudy=false}){
   function render(now){
     if(disposed)return;frame=requestAnimationFrame(render);
     if(document.hidden){lastVisible=false;return;}if(!lastVisible){clock.getDelta();lastVisible=true;}
-    const walked=exploration.update(now,Math.min(.05,(now-walkTime)/1000));walkTime=now;
+    const walkDelta=Math.min(.05,(now-walkTime)/1000);beforeWalk.copy(kitten.position);
+    const walked=exploration.update(now,walkDelta);walkTime=now;
+    const walkedDistance=walked?Math.hypot(kitten.position.x-beforeWalk.x,kitten.position.z-beforeWalk.z):0;
     if(tween){
       const at=Math.min(1,(now-tween.start)/tween.duration),ease=at<.5?4*at*at*at:1-Math.pow(-2*at+2,3)/2;
       camera.position.lerpVectors(tween.from,tween.to,ease);controls.target.lerpVectors(tween.fromTarget,tween.toTarget,ease);camera.lookAt(controls.target);
@@ -271,12 +275,13 @@ export async function startPreview({unavailable,artStudy=false}){
     // Keep low-angle exploration above the land even when the target is sea-level.
     if(camera.position.y<1.7){camera.position.y=1.7;camera.lookAt(controls.target);}
     animateHead(now);headTime=now;
-    const moving=walked||Boolean(tween)||headMoving||camera.position.distanceToSquared(drawnPosition)>1e-10||camera.quaternion.angleTo(drawnQuaternion)>1e-6||controls.target.distanceToSquared(drawnTarget)>1e-10||camera.aspect!==drawnAspect||renderer.shadowMap.needsUpdate;
+    const gaitChanged=walkCycle.update({distance:walkedDistance,moving:walkedDistance>1e-8,dt:walkDelta});
+    const moving=walked||gaitChanged||Boolean(tween)||headMoving||camera.position.distanceToSquared(drawnPosition)>1e-10||camera.quaternion.angleTo(drawnQuaternion)>1e-6||controls.target.distanceToSquared(drawnTarget)>1e-10||camera.aspect!==drawnAspect||renderer.shadowMap.needsUpdate;
     // With one stationary actor, let the browser service UI between quiet water frames.
     if(!moving&&now-lastDrawEnd<125)return;
     const elapsed=clock.getElapsedTime();world.tick?.(elapsed);
     artMaterials?.tick?.(elapsed);if(artEnvironment?.tick?.(camera,controls.target))renderer.shadowMap.needsUpdate=true;artPresentation?.tick?.(camera,controls.target);
-    travellerShadow.tick(now,walked||headMoving||shadowDirty);shadowDirty=false;
+    travellerShadow.tick(now,walked||gaitChanged||headMoving||shadowDirty);shadowDirty=false;
     // The original shadow helper was authored for a slightly raised actor;
     // walking now follows the exact floor, so keep its receiver above that floor.
     scene.getObjectByName('actual moving-kitten ground shadow').position.y=kitten.position.y+.008;
@@ -293,8 +298,8 @@ export async function startPreview({unavailable,artStudy=false}){
       sourceWorld:WORLD,anchors:Object.fromEntries(Object.keys(descriptions).map(id=>[id,{original:{x:source.get(id).x,y:source.get(id).y},position:anchor(id).toArray()}])),
       wheelThickness:.59,kitten:kitten.userData,render:{calls:renderer.info.render.calls,triangles:renderer.info.render.triangles,geometries:renderer.info.memory.geometries,pixelRatio:renderer.getPixelRatio()},
       headPose:{pitch:headRig.rotation.x,yaw:headRig.rotation.y,tilt:headRig.rotation.z,ears:ears.map(ear=>ear.rotation.y),moving:headMoving,matrixWorld:headSurface.matrixWorld.toArray()},
-      companion:null,actors:{standing:1,walking:0,companionShadow:0},exploration:exploration.inspect(),ground:walkingGround.inspect(),travellerShadow:travellerShadow.inspect(),rendering:{drawCount,idleIntervalMs:125},
+      companion:null,actors:{standing:1,walking:0,companionShadow:0},exploration:exploration.inspect(),walkCycle:walkCycle.inspect(),ground:walkingGround.inspect(),travellerShadow:travellerShadow.inspect(),rendering:{drawCount,idleIntervalMs:125},
       artStudy:artStudy?{scenicTerrain:scenicTerrain.inspect(),terrainChannels:terrainChannels.inspect(),landmarks:artLandmarks.inspect(),characters:artCharacters.inspect(),presentation:artPresentation.inspect(),environment:artEnvironment.inspect(),materials:artMaterials.inspect(),actorShadow:null}:false,
-      version:'integrated-world-1',uiVersion:'integrated-world-1',threeRevision:THREE.REVISION,mainlineURL:MAINLINE_URL}),
+      version:'joy-walk-world-1',uiVersion:'joy-walk-world-1',threeRevision:THREE.REVISION,mainlineURL:MAINLINE_URL}),
   });
 }

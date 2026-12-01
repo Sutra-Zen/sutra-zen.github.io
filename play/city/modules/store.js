@@ -1,7 +1,7 @@
-import {routeOrder} from '../../route/data.js?v=integrated-game-1';
-import {isFinalGameBookRevealed} from '../../route/eligibility.js?v=integrated-game-1';
-import {MODULES,MODULE_IDS,MODULE_BY_ID,THOUGHT_IDS,BASE_PLINTH} from './catalog.js?v=integrated-game-1';
-import {MODULE_UI} from './text.js?v=integrated-game-1';
+import {routeOrder} from '../../route/data.js?v=joy-walk-game-1';
+import {isFinalGameBookRevealed} from '../../route/eligibility.js?v=joy-walk-game-1';
+import {MODULES,MODULE_IDS,MODULE_BY_ID,THOUGHT_IDS,BASE_PLINTH} from './catalog.js?v=joy-walk-game-1';
+import {MODULE_UI} from './text.js?v=joy-walk-game-1';
 
 // City scenery is derived from a read-only completed-book snapshot. This store
 // preserves legacy arrangement IDs and presentation flags for v1 backups only;

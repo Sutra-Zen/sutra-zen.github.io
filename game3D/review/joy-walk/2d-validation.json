@@ -1,0 +1,941 @@
+{
+  "result": "pass",
+  "engine": "Chromium ANGLE SwiftShader; viewport emulation, not physical Safari/PWA",
+  "fixture": "Validated one-book free-map history, not a full native completion run",
+  "sourceSHA256": {
+    "play/game-shell.js": "ad6f83941d009de9a2ea221fa5a165beba489f878a5a9072c2c01822016e67a7",
+    "play/game-shell.css": "ee148772744e9847ead009d3cc5f907220ee38ac040d6779e7cb79a8a337c6b4",
+    "play/navigation.css": "74082c9a6736f776fcdf5e9b6e79e1bf684dcb7f6c71a73710f286eeecc6e6e7",
+    "play/worldmap-v4/worldmap.css": "a03bd49a84645f102e89e6f43bfa8eee38222569c368c3ca2957fadf5e06b588"
+  },
+  "cases": [
+    {
+      "case": "flat-bottom-layout",
+      "metrics": {
+        "viewport": [
+          1180,
+          820
+        ],
+        "layout": "bottom",
+        "dock": {
+          "x": 0,
+          "y": 769,
+          "width": 1180,
+          "height": 51,
+          "top": 769,
+          "right": 1180,
+          "bottom": 820,
+          "left": 0
+        },
+        "row": {
+          "x": 6,
+          "y": 773,
+          "width": 1168,
+          "height": 44,
+          "top": 773,
+          "right": 1174,
+          "bottom": 817,
+          "left": 6
+        },
+        "inset": 51,
+        "left": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "right": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "overflow": false
+      },
+      "controls": [
+        {
+          "selector": ".sz-game-nav [data-game-nav=map]",
+          "box": {
+            "x": 219.09375,
+            "y": 773,
+            "width": 66.015625,
+            "height": 44
+          },
+          "nativeHit": true
+        },
+        {
+          "selector": ".sz-game-nav [data-game-nav=city]",
+          "box": {
+            "x": 288.109375,
+            "y": 773,
+            "width": 66.015625,
+            "height": 44
+          },
+          "nativeHit": true
+        },
+        {
+          "selector": ".sz-game-nav [data-game-nav=shelf]",
+          "box": {
+            "x": 357.125,
+            "y": 773,
+            "width": 66.015625,
+            "height": 44
+          },
+          "nativeHit": true
+        },
+        {
+          "selector": "[data-wm-next]",
+          "box": {
+            "x": 428.140625,
+            "y": 773,
+            "width": 148,
+            "height": 44
+          },
+          "nativeHit": true
+        },
+        {
+          "selector": "[data-wm-zoom-in]",
+          "box": {
+            "x": 676.84375,
+            "y": 773,
+            "width": 44,
+            "height": 44
+          },
+          "nativeHit": true
+        },
+        {
+          "selector": "[data-wm-zoom-out]",
+          "box": {
+            "x": 723.84375,
+            "y": 773,
+            "width": 44,
+            "height": 44
+          },
+          "nativeHit": true
+        },
+        {
+          "selector": "[data-wm-locate]",
+          "box": {
+            "x": 772.84375,
+            "y": 773,
+            "width": 70.015625,
+            "height": 44
+          },
+          "nativeHit": true
+        },
+        {
+          "selector": "[data-wm-tools-open]",
+          "box": {
+            "x": 847.859375,
+            "y": 773,
+            "width": 44.015625,
+            "height": 44
+          },
+          "nativeHit": true
+        },
+        {
+          "selector": ".game-hud__settings",
+          "box": {
+            "x": 896.875,
+            "y": 773,
+            "width": 64.015625,
+            "height": 44
+          },
+          "nativeHit": true
+        }
+      ],
+      "menu": {
+        "x": 148.09375,
+        "y": 645,
+        "width": 208,
+        "height": 120
+      }
+    },
+    {
+      "case": "flat-bottom-layout",
+      "metrics": {
+        "viewport": [
+          1024,
+          768
+        ],
+        "layout": "bottom",
+        "dock": {
+          "x": 0,
+          "y": 717,
+          "width": 1024,
+          "height": 51,
+          "top": 717,
+          "right": 1024,
+          "bottom": 768,
+          "left": 0
+        },
+        "row": {
+          "x": 6,
+          "y": 721,
+          "width": 1012,
+          "height": 44,
+          "top": 721,
+          "right": 1018,
+          "bottom": 765,
+          "left": 6
+        },
+        "inset": 51,
+        "left": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "right": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "overflow": false
+      },
+      "controls": [
+        {
+          "selector": ".sz-game-nav [data-game-nav=map]",
+          "box": {
+            "x": 141.09375,
+            "y": 721,
+            "width": 66.015625,
+            "height": 44
+          },
+          "nativeHit": true
+        },
+        {
+          "selector": ".sz-game-nav [data-game-nav=city]",
+          "box": {
+            "x": 210.109375,
+            "y": 721,
+            "width": 66.015625,
+            "height": 44
+          },
+          "nativeHit": true
+        },
+        {
+          "selector": ".sz-game-nav [data-game-nav=shelf]",
+          "box": {
+            "x": 279.125,
+            "y": 721,
+            "width": 66.015625,
+            "height": 44
+          },
+          "nativeHit": true
+        },
+        {
+          "selector": "[data-wm-next]",
+          "box": {
+            "x": 350.140625,
+            "y": 721,
+            "width": 148,
+            "height": 44
+          },
+          "nativeHit": true
+        },
+        {
+          "selector": "[data-wm-zoom-in]",
+          "box": {
+            "x": 598.84375,
+            "y": 721,
+            "width": 44,
+            "height": 44
+          },
+          "nativeHit": true
+        },
+        {
+          "selector": "[data-wm-zoom-out]",
+          "box": {
+            "x": 645.84375,
+            "y": 721,
+            "width": 44,
+            "height": 44
+          },
+          "nativeHit": true
+        },
+        {
+          "selector": "[data-wm-locate]",
+          "box": {
+            "x": 694.84375,
+            "y": 721,
+            "width": 70.015625,
+            "height": 44
+          },
+          "nativeHit": true
+        },
+        {
+          "selector": "[data-wm-tools-open]",
+          "box": {
+            "x": 769.859375,
+            "y": 721,
+            "width": 44.015625,
+            "height": 44
+          },
+          "nativeHit": true
+        },
+        {
+          "selector": ".game-hud__settings",
+          "box": {
+            "x": 818.875,
+            "y": 721,
+            "width": 64.015625,
+            "height": 44
+          },
+          "nativeHit": true
+        }
+      ],
+      "menu": {
+        "x": 70.09375,
+        "y": 593,
+        "width": 208,
+        "height": 120
+      }
+    },
+    {
+      "case": "flat-bottom-layout",
+      "metrics": {
+        "viewport": [
+          844,
+          390
+        ],
+        "layout": "bottom",
+        "dock": {
+          "x": 0,
+          "y": 339,
+          "width": 844,
+          "height": 51,
+          "top": 339,
+          "right": 844,
+          "bottom": 390,
+          "left": 0
+        },
+        "row": {
+          "x": 6,
+          "y": 343,
+          "width": 832,
+          "height": 44,
+          "top": 343,
+          "right": 838,
+          "bottom": 387,
+          "left": 6
+        },
+        "inset": 51,
+        "left": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "right": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "overflow": false
+      },
+      "controls": [
+        {
+          "selector": ".sz-game-nav [data-game-nav=map]",
+          "box": {
+            "x": 51.09375,
+            "y": 343,
+            "width": 66.015625,
+            "height": 44
+          },
+          "nativeHit": true
+        },
+        {
+          "selector": ".sz-game-nav [data-game-nav=city]",
+          "box": {
+            "x": 120.109375,
+            "y": 343,
+            "width": 66.015625,
+            "height": 44
+          },
+          "nativeHit": true
+        },
+        {
+          "selector": ".sz-game-nav [data-game-nav=shelf]",
+          "box": {
+            "x": 189.125,
+            "y": 343,
+            "width": 66.015625,
+            "height": 44
+          },
+          "nativeHit": true
+        },
+        {
+          "selector": "[data-wm-next]",
+          "box": {
+            "x": 260.140625,
+            "y": 343,
+            "width": 148,
+            "height": 44
+          },
+          "nativeHit": true
+        },
+        {
+          "selector": "[data-wm-zoom-in]",
+          "box": {
+            "x": 508.84375,
+            "y": 343,
+            "width": 44,
+            "height": 44
+          },
+          "nativeHit": true
+        },
+        {
+          "selector": "[data-wm-zoom-out]",
+          "box": {
+            "x": 555.84375,
+            "y": 343,
+            "width": 44,
+            "height": 44
+          },
+          "nativeHit": true
+        },
+        {
+          "selector": "[data-wm-locate]",
+          "box": {
+            "x": 604.84375,
+            "y": 343,
+            "width": 70.015625,
+            "height": 44
+          },
+          "nativeHit": true
+        },
+        {
+          "selector": "[data-wm-tools-open]",
+          "box": {
+            "x": 679.859375,
+            "y": 343,
+            "width": 44.015625,
+            "height": 44
+          },
+          "nativeHit": true
+        },
+        {
+          "selector": ".game-hud__settings",
+          "box": {
+            "x": 728.875,
+            "y": 343,
+            "width": 64.015625,
+            "height": 44
+          },
+          "nativeHit": true
+        }
+      ],
+      "menu": {
+        "x": 8,
+        "y": 215,
+        "width": 208,
+        "height": 120
+      }
+    },
+    {
+      "case": "flat-bottom-layout",
+      "metrics": {
+        "viewport": [
+          390,
+          844
+        ],
+        "layout": "bottom",
+        "dock": {
+          "x": 0,
+          "y": 793,
+          "width": 390,
+          "height": 51,
+          "top": 793,
+          "right": 390,
+          "bottom": 844,
+          "left": 0
+        },
+        "row": {
+          "x": 6,
+          "y": 797,
+          "width": 331,
+          "height": 44,
+          "top": 797,
+          "right": 337,
+          "bottom": 841,
+          "left": 6
+        },
+        "inset": 51,
+        "left": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "right": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "overflow": false
+      },
+      "controls": [
+        {
+          "selector": ".sz-game-nav [data-game-nav=map]",
+          "box": {
+            "x": 6,
+            "y": 797,
+            "width": 59.015625,
+            "height": 44
+          },
+          "nativeHit": true
+        },
+        {
+          "selector": ".sz-game-nav [data-game-nav=city]",
+          "box": {
+            "x": 68.015625,
+            "y": 797,
+            "width": 59.015625,
+            "height": 44
+          },
+          "nativeHit": true
+        },
+        {
+          "selector": ".sz-game-nav [data-game-nav=shelf]",
+          "box": {
+            "x": 130.03125,
+            "y": 797,
+            "width": 59.015625,
+            "height": 44
+          },
+          "nativeHit": true
+        },
+        {
+          "selector": "[data-wm-next]",
+          "box": {
+            "x": 193.046875,
+            "y": 797,
+            "width": 130,
+            "height": 44
+          },
+          "nativeHit": true
+        },
+        {
+          "selector": "[data-wm-zoom-in]",
+          "box": {
+            "x": 196.75,
+            "y": 797,
+            "width": 44,
+            "height": 44
+          },
+          "nativeHit": true
+        },
+        {
+          "selector": "[data-wm-zoom-out]",
+          "box": {
+            "x": 243.75,
+            "y": 797,
+            "width": 44,
+            "height": 44
+          },
+          "nativeHit": true
+        },
+        {
+          "selector": "[data-wm-locate]",
+          "box": {
+            "x": 270.75,
+            "y": 797,
+            "width": 62.015625,
+            "height": 44
+          },
+          "nativeHit": true
+        },
+        {
+          "selector": "[data-wm-tools-open]",
+          "box": {
+            "x": 271.765625,
+            "y": 797,
+            "width": 44,
+            "height": 44
+          },
+          "nativeHit": true
+        },
+        {
+          "selector": ".game-hud__settings",
+          "box": {
+            "x": 319.765625,
+            "y": 797,
+            "width": 64.015625,
+            "height": 44
+          },
+          "nativeHit": true
+        }
+      ],
+      "menu": {
+        "x": 8,
+        "y": 669,
+        "width": 208,
+        "height": 120
+      }
+    },
+    {
+      "case": "flat-bottom-layout",
+      "metrics": {
+        "viewport": [
+          360,
+          640
+        ],
+        "layout": "bottom",
+        "dock": {
+          "x": 0,
+          "y": 589,
+          "width": 360,
+          "height": 51,
+          "top": 589,
+          "right": 360,
+          "bottom": 640,
+          "left": 0
+        },
+        "row": {
+          "x": 6,
+          "y": 593,
+          "width": 301,
+          "height": 44,
+          "top": 593,
+          "right": 307,
+          "bottom": 637,
+          "left": 6
+        },
+        "inset": 51,
+        "left": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "right": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "overflow": false
+      },
+      "controls": [
+        {
+          "selector": ".sz-game-nav [data-game-nav=map]",
+          "box": {
+            "x": 6,
+            "y": 593,
+            "width": 59.015625,
+            "height": 44
+          },
+          "nativeHit": true
+        },
+        {
+          "selector": ".sz-game-nav [data-game-nav=city]",
+          "box": {
+            "x": 68.015625,
+            "y": 593,
+            "width": 59.015625,
+            "height": 44
+          },
+          "nativeHit": true
+        },
+        {
+          "selector": ".sz-game-nav [data-game-nav=shelf]",
+          "box": {
+            "x": 130.03125,
+            "y": 593,
+            "width": 59.015625,
+            "height": 44
+          },
+          "nativeHit": true
+        },
+        {
+          "selector": "[data-wm-next]",
+          "box": {
+            "x": 220.046875,
+            "y": 593,
+            "width": 130,
+            "height": 44
+          },
+          "nativeHit": true
+        },
+        {
+          "selector": "[data-wm-zoom-in]",
+          "box": {
+            "x": 157.75,
+            "y": 593,
+            "width": 44,
+            "height": 44
+          },
+          "nativeHit": true
+        },
+        {
+          "selector": "[data-wm-zoom-out]",
+          "box": {
+            "x": 204.75,
+            "y": 593,
+            "width": 44,
+            "height": 44
+          },
+          "nativeHit": true
+        },
+        {
+          "selector": "[data-wm-locate]",
+          "box": {
+            "x": 240.75,
+            "y": 593,
+            "width": 62.015625,
+            "height": 44
+          },
+          "nativeHit": true
+        },
+        {
+          "selector": "[data-wm-tools-open]",
+          "box": {
+            "x": 241.765625,
+            "y": 593,
+            "width": 44,
+            "height": 44
+          },
+          "nativeHit": true
+        },
+        {
+          "selector": ".game-hud__settings",
+          "box": {
+            "x": 289.765625,
+            "y": 593,
+            "width": 64.015625,
+            "height": 44
+          },
+          "nativeHit": true
+        }
+      ],
+      "menu": {
+        "x": 8,
+        "y": 465,
+        "width": 208,
+        "height": 120
+      }
+    },
+    {
+      "case": "native-bottom-zoom",
+      "before": 1.0325,
+      "larger": 1.34225,
+      "after": 1.0325,
+      "rawProgressExact": true
+    },
+    {
+      "case": "3D-retains-side-controls",
+      "metrics": {
+        "viewport": [
+          1180,
+          820
+        ],
+        "layout": "side",
+        "dock": {
+          "x": 0,
+          "y": 820,
+          "width": 1180,
+          "height": 0,
+          "top": 820,
+          "right": 1180,
+          "bottom": 820,
+          "left": 0
+        },
+        "row": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "inset": 0,
+        "left": {
+          "x": 10,
+          "y": 318.125,
+          "width": 76,
+          "height": 183.75,
+          "top": 318.125,
+          "right": 86,
+          "bottom": 501.875,
+          "left": 10
+        },
+        "right": {
+          "x": 1022,
+          "y": 654,
+          "width": 148,
+          "height": 154,
+          "top": 654,
+          "right": 1170,
+          "bottom": 808,
+          "left": 1022
+        },
+        "overflow": false
+      }
+    },
+    {
+      "case": "3D-retains-side-controls",
+      "metrics": {
+        "viewport": [
+          390,
+          844
+        ],
+        "layout": "side",
+        "dock": {
+          "x": 0,
+          "y": 844,
+          "width": 390,
+          "height": 0,
+          "top": 844,
+          "right": 390,
+          "bottom": 844,
+          "left": 0
+        },
+        "row": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "inset": 0,
+        "left": {
+          "x": 8,
+          "y": 335,
+          "width": 56,
+          "height": 174,
+          "top": 335,
+          "right": 64,
+          "bottom": 509,
+          "left": 8
+        },
+        "right": {
+          "x": 282,
+          "y": 680,
+          "width": 100,
+          "height": 152,
+          "top": 680,
+          "right": 382,
+          "bottom": 832,
+          "left": 282
+        },
+        "overflow": false
+      }
+    },
+    {
+      "case": "3D-retains-side-controls",
+      "metrics": {
+        "viewport": [
+          844,
+          390
+        ],
+        "layout": "side",
+        "dock": {
+          "x": 0,
+          "y": 390,
+          "width": 844,
+          "height": 0,
+          "top": 390,
+          "right": 844,
+          "bottom": 390,
+          "left": 0
+        },
+        "row": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "inset": 0,
+        "left": {
+          "x": 10,
+          "y": 62,
+          "width": 76,
+          "height": 140,
+          "top": 62,
+          "right": 86,
+          "bottom": 202,
+          "left": 10
+        },
+        "right": {
+          "x": 702,
+          "y": 236,
+          "width": 132,
+          "height": 146,
+          "top": 236,
+          "right": 834,
+          "bottom": 382,
+          "left": 702
+        },
+        "overflow": false
+      }
+    },
+    {
+      "case": "city-preference-layout-and-selected-map-return",
+      "rawProgressExact": true
+    },
+    {
+      "case": "shelf-preference-layout-and-selected-map-return",
+      "rawProgressExact": true
+    },
+    {
+      "case": "original-inert-host-retains-zoom-and-menu-lock"
+    }
+  ],
+  "errors": [],
+  "HTTPFailures": [],
+  "sourceStable": true,
+  "browserClosed": true
+}

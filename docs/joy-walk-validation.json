@@ -1,0 +1,1668 @@
+{
+  "status": "implemented and locally validated; exact merge-SHA Pages/live proof belongs to release PR",
+  "result": "pass",
+  "baseline": "41acd3755e8d79c9d4bb8e31bc8aa6cc2cfa2456",
+  "date": "2026-12-01",
+  "versions": {
+    "sharedGame": "joy-walk-game-1",
+    "3D": "joy-walk-world-1"
+  },
+  "changes": [
+    "Native first-start gesture gates historical captions until65BPM playback readiness; original same decoder continues through title/train, savedoff/failure access retained.",
+    "Compact2D bottom row including original+/-;3D stays distributed.",
+    "One360degree radial teal analog joystick, proportional speed, original keyboard/ground/quest and stops.",
+    "One approved robed kitten with distance-driven alternating feet, stance locking, weight/robe/arm/head/ear/tail and exact neutral recovery."
+  ],
+  "excludedFromProduction": "game25D is an independent unpublished one-station provisional study on its own branch; no production entry import/link is added.",
+  "reports": {
+    "flat2DDock": {
+      "file": "game3D/review/joy-walk/2d-validation.json",
+      "sha256": "ace84ea1c9183e626f7d427e9b123bec018d70446ecd91acd115fa9367d03262",
+      "result": "pass"
+    },
+    "firstGestureAudioNoProcessMute": {
+      "file": "game3D/review/joy-walk/audio-validation.json",
+      "sha256": "00d1ab0022680d5d52c802e638cdc00454f49be274d53e255a825b5b7de9e96b",
+      "result": "pass"
+    },
+    "audioPreferencesFailureAndSmallScreen": {
+      "file": "game3D/review/joy-walk/audio-cases-validation.json",
+      "sha256": "b6da6dbb0dff2f70ea75bba5d6f738bf44f630c142427a591beff3f263b8d252",
+      "result": "pass"
+    },
+    "audioCPU": {
+      "file": "game3D/review/joy-walk/audio-cpu.json",
+      "sha256": "fa97876f9e29cc33f606577b1d441ccd53b69166bb6e141c4567eec104ee4668",
+      "result": "pass"
+    },
+    "nonSilentOriginalAudioSignal": {
+      "file": "game3D/review/joy-walk/audio-signal.json",
+      "sha256": "889080290be57ab60a0fcf97f049aaa31799d8e6dbc4eefabfad59c95d884720",
+      "result": "pass"
+    },
+    "analogJoystickCPU": {
+      "file": "game3D/review/joy-walk/joystick-cpu.json",
+      "sha256": "8d8ff1b6c7528035b69201f98100726d00ac98fd20806631544f0c52ff690b97",
+      "result": "pass"
+    },
+    "distanceGaitCPU": {
+      "file": "game3D/review/joy-walk/gait-cpu.json",
+      "sha256": "9307c1d84da02f9e0a3a3a3094864eb778429977c9adeab23da61c410e1f0a07",
+      "result": "pass"
+    },
+    "native3DAnalogAndFeet": {
+      "file": "game3D/review/joy-walk/3d-native-validation.json",
+      "sha256": "1987d1655aca0b03725021fcc80147c3831cbbb6fb1f6af448876a15ad57deff",
+      "result": "pass"
+    },
+    "webkit3D": {
+      "file": "game3D/review/joy-walk/webkit-3d-validation.json",
+      "sha256": "d9363cc753d598bafa399e3da03cc1d9c677c3875887755474cd0fc4afb17c9d",
+      "result": "pass"
+    },
+    "webkitRobeVisualCheck": {
+      "file": "game3D/review/joy-walk/webkit-3d-visual-check.json",
+      "sha256": "1e9cd8fa845bb312c87d4ec50dbcc6d9657f5d969d4bf3508f9c524ba6f9e8d3",
+      "result": "pass"
+    }
+  },
+  "testedSourceBindings": [
+    {
+      "report": "flat2DDock",
+      "path": "play/game-shell.js",
+      "binding": "exact after only cohort-query normalization",
+      "testedSHA256": "ad6f83941d009de9a2ea221fa5a165beba489f878a5a9072c2c01822016e67a7",
+      "currentSHA256": "c83cb2a7eabc23f15c9abd2ed97218129d722788bcbfaa2720be0244ef025fbb"
+    },
+    {
+      "report": "flat2DDock",
+      "path": "play/game-shell.css",
+      "binding": "exact",
+      "testedSHA256": "ee148772744e9847ead009d3cc5f907220ee38ac040d6779e7cb79a8a337c6b4",
+      "currentSHA256": "ee148772744e9847ead009d3cc5f907220ee38ac040d6779e7cb79a8a337c6b4"
+    },
+    {
+      "report": "flat2DDock",
+      "path": "play/navigation.css",
+      "binding": "exact",
+      "testedSHA256": "74082c9a6736f776fcdf5e9b6e79e1bf684dcb7f6c71a73710f286eeecc6e6e7",
+      "currentSHA256": "74082c9a6736f776fcdf5e9b6e79e1bf684dcb7f6c71a73710f286eeecc6e6e7"
+    },
+    {
+      "report": "flat2DDock",
+      "path": "play/worldmap-v4/worldmap.css",
+      "binding": "exact",
+      "testedSHA256": "a03bd49a84645f102e89e6f43bfa8eee38222569c368c3ca2957fadf5e06b588",
+      "currentSHA256": "a03bd49a84645f102e89e6f43bfa8eee38222569c368c3ca2957fadf5e06b588"
+    },
+    {
+      "report": "firstGestureAudioNoProcessMute",
+      "path": "play/audio/music.js",
+      "binding": "exact",
+      "testedSHA256": "eb767d621e1a1a706c5a887a13776430029de3b94ceb0c26c4f43e9acd057356",
+      "currentSHA256": "eb767d621e1a1a706c5a887a13776430029de3b94ceb0c26c4f43e9acd057356"
+    },
+    {
+      "report": "firstGestureAudioNoProcessMute",
+      "path": "play/prologue/prologue.js",
+      "binding": "exact",
+      "testedSHA256": "75fc2f82e0f432dfaf132e26913ecdd42a4ebe05f22ea01c2ef26ca7622ba6bb",
+      "currentSHA256": "75fc2f82e0f432dfaf132e26913ecdd42a4ebe05f22ea01c2ef26ca7622ba6bb"
+    },
+    {
+      "report": "firstGestureAudioNoProcessMute",
+      "path": "play/prologue/prologue.css",
+      "binding": "exact",
+      "testedSHA256": "b2fe44dc60545115ff5b8ffc7fe13b103d31573bcde1143c8c571c50fa9ef132",
+      "currentSHA256": "b2fe44dc60545115ff5b8ffc7fe13b103d31573bcde1143c8c571c50fa9ef132"
+    },
+    {
+      "report": "audioPreferencesFailureAndSmallScreen",
+      "path": "play/audio/music.js",
+      "binding": "exact after only cohort-query normalization",
+      "testedSHA256": "9458a327f30ab2e29a06d8d8dd3b8200607f87e2da49a45b28ac72f17efac785",
+      "currentSHA256": "eb767d621e1a1a706c5a887a13776430029de3b94ceb0c26c4f43e9acd057356"
+    },
+    {
+      "report": "audioPreferencesFailureAndSmallScreen",
+      "path": "play/prologue/prologue.js",
+      "binding": "exact after only cohort-query normalization",
+      "testedSHA256": "4ab9f722daf2f89dab9a1e0a7b21b491d33e2491c1159f193b6b11cb2005b5b3",
+      "currentSHA256": "75fc2f82e0f432dfaf132e26913ecdd42a4ebe05f22ea01c2ef26ca7622ba6bb"
+    },
+    {
+      "report": "audioPreferencesFailureAndSmallScreen",
+      "path": "play/prologue/prologue.css",
+      "binding": "exact",
+      "testedSHA256": "b2fe44dc60545115ff5b8ffc7fe13b103d31573bcde1143c8c571c50fa9ef132",
+      "currentSHA256": "b2fe44dc60545115ff5b8ffc7fe13b103d31573bcde1143c8c571c50fa9ef132"
+    },
+    {
+      "report": "audioCPU",
+      "path": "play/audio/music.js",
+      "binding": "exact",
+      "testedSHA256": "eb767d621e1a1a706c5a887a13776430029de3b94ceb0c26c4f43e9acd057356",
+      "currentSHA256": "eb767d621e1a1a706c5a887a13776430029de3b94ceb0c26c4f43e9acd057356"
+    },
+    {
+      "report": "audioCPU",
+      "path": "play/prologue/prologue.js",
+      "binding": "exact",
+      "testedSHA256": "75fc2f82e0f432dfaf132e26913ecdd42a4ebe05f22ea01c2ef26ca7622ba6bb",
+      "currentSHA256": "75fc2f82e0f432dfaf132e26913ecdd42a4ebe05f22ea01c2ef26ca7622ba6bb"
+    },
+    {
+      "report": "audioCPU",
+      "path": "play/prologue/prologue.css",
+      "binding": "exact",
+      "testedSHA256": "b2fe44dc60545115ff5b8ffc7fe13b103d31573bcde1143c8c571c50fa9ef132",
+      "currentSHA256": "b2fe44dc60545115ff5b8ffc7fe13b103d31573bcde1143c8c571c50fa9ef132"
+    },
+    {
+      "report": "nonSilentOriginalAudioSignal",
+      "path": "play/audio/assets/story-65bpm.mp3",
+      "binding": "exact",
+      "testedSHA256": "84a6723e3e3bd3eeea94ddb7bee96f3124df20fb919c6170a666546dab13d896",
+      "currentSHA256": "84a6723e3e3bd3eeea94ddb7bee96f3124df20fb919c6170a666546dab13d896"
+    },
+    {
+      "report": "analogJoystickCPU",
+      "path": "game3D/joystick.js",
+      "binding": "exact after only cohort-query normalization",
+      "testedSHA256": "cb0a082cfa14b2b2f4f52cfde67f3d91159e6a2b039ebcfbbfa5b8314cda424c",
+      "currentSHA256": "0e48fb5f4bbf23cd233aed482116c41588253a3b546a12477b715b83f2eb5f93"
+    },
+    {
+      "report": "analogJoystickCPU",
+      "path": "game3D/joystick.css",
+      "binding": "exact",
+      "testedSHA256": "3d53390def9164a4afbdebd52c01235232a73237e3603cc207ec30dc1bbe2540",
+      "currentSHA256": "3d53390def9164a4afbdebd52c01235232a73237e3603cc207ec30dc1bbe2540"
+    },
+    {
+      "report": "analogJoystickCPU",
+      "path": "game3D/exploration.js",
+      "binding": "exact after only cohort-query normalization",
+      "testedSHA256": "c96e140ffae10814d22ba24ba9c7b8cc60b8dd1cf7d5dbc7f3d6c3f2f1542e64",
+      "currentSHA256": "010ab90aa59041104d78e5949b7d197a408424aa36d8c6e4922e56ffd0529fe5"
+    },
+    {
+      "report": "analogJoystickCPU",
+      "path": "game3D/exploration.css",
+      "binding": "exact",
+      "testedSHA256": "626927c4fca2bf0460a2852c78800d51acf8ad5973343fc88607530814d9316d",
+      "currentSHA256": "626927c4fca2bf0460a2852c78800d51acf8ad5973343fc88607530814d9316d"
+    },
+    {
+      "report": "distanceGaitCPU",
+      "path": "game3D/walk-cycle.js",
+      "binding": "exact",
+      "testedSHA256": "48417d06a398725519d885e80a8de460385c88456f85d3911761b57653190e34",
+      "currentSHA256": "48417d06a398725519d885e80a8de460385c88456f85d3911761b57653190e34"
+    },
+    {
+      "report": "distanceGaitCPU",
+      "path": "game3D/kitten.js",
+      "binding": "exact",
+      "testedSHA256": "e9984f413b428fa4d0b9610a916ed1cda5251bca169f4cc912b07fc96bcf5345",
+      "currentSHA256": "e9984f413b428fa4d0b9610a916ed1cda5251bca169f4cc912b07fc96bcf5345"
+    },
+    {
+      "report": "distanceGaitCPU",
+      "path": "game3D/art-study/characters.js",
+      "binding": "exact",
+      "testedSHA256": "a53c221731e1ff23e624bd5bff6c4cedb1358e23791536ec258cc62394d48d0d",
+      "currentSHA256": "a53c221731e1ff23e624bd5bff6c4cedb1358e23791536ec258cc62394d48d0d"
+    },
+    {
+      "report": "distanceGaitCPU",
+      "path": "game3D/exploration.js",
+      "binding": "exact",
+      "testedSHA256": "010ab90aa59041104d78e5949b7d197a408424aa36d8c6e4922e56ffd0529fe5",
+      "currentSHA256": "010ab90aa59041104d78e5949b7d197a408424aa36d8c6e4922e56ffd0529fe5"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "game3D/art-study/actor-shadow.js",
+      "binding": "exact",
+      "testedSHA256": "6471675faa5db8be0f2392951a209699ca5f330db143e644cb1fb98b27ed5404",
+      "currentSHA256": "6471675faa5db8be0f2392951a209699ca5f330db143e644cb1fb98b27ed5404"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "game3D/art-study/boot.js",
+      "binding": "exact",
+      "testedSHA256": "1474a1b361ff6d81e43db526f7bd0cd82e9889952dff474c76ab95b336077ae1",
+      "currentSHA256": "1474a1b361ff6d81e43db526f7bd0cd82e9889952dff474c76ab95b336077ae1"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "game3D/art-study/characters.js",
+      "binding": "exact",
+      "testedSHA256": "a53c221731e1ff23e624bd5bff6c4cedb1358e23791536ec258cc62394d48d0d",
+      "currentSHA256": "a53c221731e1ff23e624bd5bff6c4cedb1358e23791536ec258cc62394d48d0d"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "game3D/art-study/conditions-court.js",
+      "binding": "exact",
+      "testedSHA256": "30cc3c9e0820a67d0607f95c964630699320d01535e1d42277ca09e587149842",
+      "currentSHA256": "30cc3c9e0820a67d0607f95c964630699320d01535e1d42277ca09e587149842"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "game3D/art-study/environment.js",
+      "binding": "exact",
+      "testedSHA256": "0eacd61e1fcbc3f8374f4274a6141c4471e1f2121f81e344664fc24f5d1f3c5d",
+      "currentSHA256": "0eacd61e1fcbc3f8374f4274a6141c4471e1f2121f81e344664fc24f5d1f3c5d"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "game3D/art-study/flora-detail.js",
+      "binding": "exact",
+      "testedSHA256": "676e682bba182018e2ab9f6542a489baa0c1fbe3099c41274bf5eb488c527741",
+      "currentSHA256": "676e682bba182018e2ab9f6542a489baa0c1fbe3099c41274bf5eb488c527741"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "game3D/art-study/grand-architecture.js",
+      "binding": "exact",
+      "testedSHA256": "09afd2f07f7eec7ce9dcc53033d8ec7e408cd43936b0ded54f71c11c57a36c26",
+      "currentSHA256": "09afd2f07f7eec7ce9dcc53033d8ec7e408cd43936b0ded54f71c11c57a36c26"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "game3D/art-study/index.html",
+      "binding": "exact",
+      "testedSHA256": "366b6f91ea20bf9e9175d13f7e359bb586b37dba2849f93b134e1ee6db0915c8",
+      "currentSHA256": "366b6f91ea20bf9e9175d13f7e359bb586b37dba2849f93b134e1ee6db0915c8"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "game3D/art-study/lake-gardens.js",
+      "binding": "exact",
+      "testedSHA256": "79082add26ffe7d2b1a7d636f5c740168c238c7193fd5ccb233dcf0d6e0ba2ee",
+      "currentSHA256": "79082add26ffe7d2b1a7d636f5c740168c238c7193fd5ccb233dcf0d6e0ba2ee"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "game3D/art-study/landmarks.js",
+      "binding": "exact",
+      "testedSHA256": "9104a62d9ff82fc652f72f040c2dc58e867401d63d490b61d9ff8fae31ffcdd4",
+      "currentSHA256": "9104a62d9ff82fc652f72f040c2dc58e867401d63d490b61d9ff8fae31ffcdd4"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "game3D/art-study/materials.js",
+      "binding": "exact",
+      "testedSHA256": "bbe92c7cb09f54c3eb6836ea6dd01214acf401489d951c50647ed757e1153959",
+      "currentSHA256": "bbe92c7cb09f54c3eb6836ea6dd01214acf401489d951c50647ed757e1153959"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "game3D/art-study/presentation.js",
+      "binding": "exact",
+      "testedSHA256": "8f2286127783735503e761876c9127f3ba355a779701b707236a10b8a751ce42",
+      "currentSHA256": "8f2286127783735503e761876c9127f3ba355a779701b707236a10b8a751ce42"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "game3D/art-study/scenic-terrain.js",
+      "binding": "exact",
+      "testedSHA256": "ec90869b506b21be1809cb4119cf5326b46e7f6c907613c42f469e410d864a39",
+      "currentSHA256": "ec90869b506b21be1809cb4119cf5326b46e7f6c907613c42f469e410d864a39"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "game3D/art-study/terrain-channels.js",
+      "binding": "exact",
+      "testedSHA256": "f42555cdb46fd6cb54f7ad53d52d3ac75b624a915e70a582c7a44a237b363fce",
+      "currentSHA256": "f42555cdb46fd6cb54f7ad53d52d3ac75b624a915e70a582c7a44a237b363fce"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "game3D/art-study/world-environment.js",
+      "binding": "exact",
+      "testedSHA256": "fb30e6c1fcccc1c8fa7fc2296f60d73af4978f3bf5fe0cfb9b905b829048c8f0",
+      "currentSHA256": "fb30e6c1fcccc1c8fa7fc2296f60d73af4978f3bf5fe0cfb9b905b829048c8f0"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "game3D/art-study/world-study.css",
+      "binding": "exact",
+      "testedSHA256": "58e981530c5439b2d22f5310ffae754645f1680f395496f08f4d37a83dda114b",
+      "currentSHA256": "58e981530c5439b2d22f5310ffae754645f1680f395496f08f4d37a83dda114b"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "game3D/boot.js",
+      "binding": "exact",
+      "testedSHA256": "78a2118987b533cba771216a0777355261f829a60a1fefb56295877870daad84",
+      "currentSHA256": "78a2118987b533cba771216a0777355261f829a60a1fefb56295877870daad84"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "game3D/exploration.css",
+      "binding": "exact",
+      "testedSHA256": "626927c4fca2bf0460a2852c78800d51acf8ad5973343fc88607530814d9316d",
+      "currentSHA256": "626927c4fca2bf0460a2852c78800d51acf8ad5973343fc88607530814d9316d"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "game3D/exploration.js",
+      "binding": "exact",
+      "testedSHA256": "010ab90aa59041104d78e5949b7d197a408424aa36d8c6e4922e56ffd0529fe5",
+      "currentSHA256": "010ab90aa59041104d78e5949b7d197a408424aa36d8c6e4922e56ffd0529fe5"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "game3D/index.html",
+      "binding": "exact",
+      "testedSHA256": "f30fec9d098b9f2483501b0e5bbe9f94b33359e054b1ef2b9ecb3b1702d00f28",
+      "currentSHA256": "f30fec9d098b9f2483501b0e5bbe9f94b33359e054b1ef2b9ecb3b1702d00f28"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "game3D/journey.js",
+      "binding": "exact",
+      "testedSHA256": "2ed61425c34dc19df46bb4ac8d53da0e3aeaae132d024b75e2de4fccd07cd81a",
+      "currentSHA256": "2ed61425c34dc19df46bb4ac8d53da0e3aeaae132d024b75e2de4fccd07cd81a"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "game3D/joystick.css",
+      "binding": "exact",
+      "testedSHA256": "3d53390def9164a4afbdebd52c01235232a73237e3603cc207ec30dc1bbe2540",
+      "currentSHA256": "3d53390def9164a4afbdebd52c01235232a73237e3603cc207ec30dc1bbe2540"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "game3D/joystick.js",
+      "binding": "exact",
+      "testedSHA256": "0e48fb5f4bbf23cd233aed482116c41588253a3b546a12477b715b83f2eb5f93",
+      "currentSHA256": "0e48fb5f4bbf23cd233aed482116c41588253a3b546a12477b715b83f2eb5f93"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "game3D/kitten.js",
+      "binding": "exact",
+      "testedSHA256": "e9984f413b428fa4d0b9610a916ed1cda5251bca169f4cc912b07fc96bcf5345",
+      "currentSHA256": "e9984f413b428fa4d0b9610a916ed1cda5251bca169f4cc912b07fc96bcf5345"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "game3D/preview.css",
+      "binding": "exact",
+      "testedSHA256": "4e04b6d4c7121c702adae8ac7475e0c820fdda99444effb99cd43e3494e20594",
+      "currentSHA256": "4e04b6d4c7121c702adae8ac7475e0c820fdda99444effb99cd43e3494e20594"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "game3D/preview.js",
+      "binding": "exact",
+      "testedSHA256": "d659c21e71552842d4987004f44382bdaa1257d71671e48bf9388cf9610f8414",
+      "currentSHA256": "d659c21e71552842d4987004f44382bdaa1257d71671e48bf9388cf9610f8414"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "game3D/ruin.js",
+      "binding": "exact",
+      "testedSHA256": "b866b32a226b22550b9a375061771bdf6da57e7853caea262fe9a6204ca2f98d",
+      "currentSHA256": "b866b32a226b22550b9a375061771bdf6da57e7853caea262fe9a6204ca2f98d"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "game3D/running-kitten.js",
+      "binding": "exact",
+      "testedSHA256": "d5959f9b5a5ab5a49d060c53ada951cef336223181978d60aab1f74f739c4b23",
+      "currentSHA256": "d5959f9b5a5ab5a49d060c53ada951cef336223181978d60aab1f74f739c4b23"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "game3D/vendor/OrbitControls.js",
+      "binding": "exact",
+      "testedSHA256": "b97879c748170baadeb3fb84cea1ffdf4674e283dc06042f34e2acb95a76042c",
+      "currentSHA256": "b97879c748170baadeb3fb84cea1ffdf4674e283dc06042f34e2acb95a76042c"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "game3D/vendor/three.core.min.js",
+      "binding": "exact",
+      "testedSHA256": "61ba0df005b05991361d040d8ff670e1aadfd0ce7aeebd1fdb0725957a8957de",
+      "currentSHA256": "61ba0df005b05991361d040d8ff670e1aadfd0ce7aeebd1fdb0725957a8957de"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "game3D/vendor/three.module.min.js",
+      "binding": "exact",
+      "testedSHA256": "e2b5ee6bccd38fd6d8a2428546b83c5f2426d84b152ef82be8055556e3b40eb6",
+      "currentSHA256": "e2b5ee6bccd38fd6d8a2428546b83c5f2426d84b152ef82be8055556e3b40eb6"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "game3D/walk-cycle.js",
+      "binding": "exact",
+      "testedSHA256": "48417d06a398725519d885e80a8de460385c88456f85d3911761b57653190e34",
+      "currentSHA256": "48417d06a398725519d885e80a8de460385c88456f85d3911761b57653190e34"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "game3D/walk-ground.js",
+      "binding": "exact",
+      "testedSHA256": "4025f6d70d8c7083b58ac37fe938377e46b9cc80db42ec7074b440730ed6bd28",
+      "currentSHA256": "4025f6d70d8c7083b58ac37fe938377e46b9cc80db42ec7074b440730ed6bd28"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "game3D/world.js",
+      "binding": "exact",
+      "testedSHA256": "dca51581f3bb5589b331f0e2ef1b87668f435c93ce07de17ac5c2916f9dbc0dd",
+      "currentSHA256": "dca51581f3bb5589b331f0e2ef1b87668f435c93ce07de17ac5c2916f9dbc0dd"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "game/index.html",
+      "binding": "exact",
+      "testedSHA256": "abcbe0cbc4c663878bf86c95e09e13deddd82f6109a8fb149358cf42c3f883c8",
+      "currentSHA256": "abcbe0cbc4c663878bf86c95e09e13deddd82f6109a8fb149358cf42c3f883c8"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/app.js",
+      "binding": "exact",
+      "testedSHA256": "e6b4b64ceea6c9538483f5e3b4fef42e674fd9a53232c1795ce0d1a44b2e72d4",
+      "currentSHA256": "e6b4b64ceea6c9538483f5e3b4fef42e674fd9a53232c1795ce0d1a44b2e72d4"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/audio/music.css",
+      "binding": "exact",
+      "testedSHA256": "b2c360838c337cd14e73a24ccc5a55f16e9ff9c7f49136ba250df75b071f7432",
+      "currentSHA256": "b2c360838c337cd14e73a24ccc5a55f16e9ff9c7f49136ba250df75b071f7432"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/audio/music.js",
+      "binding": "exact",
+      "testedSHA256": "eb767d621e1a1a706c5a887a13776430029de3b94ceb0c26c4f43e9acd057356",
+      "currentSHA256": "eb767d621e1a1a706c5a887a13776430029de3b94ceb0c26c4f43e9acd057356"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/books.js",
+      "binding": "exact",
+      "testedSHA256": "e8d97273d1dcc072f9121c4edebad245a7202b1f249e0c0b3cac22cad11a035a",
+      "currentSHA256": "e8d97273d1dcc072f9121c4edebad245a7202b1f249e0c0b3cac22cad11a035a"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/city/city.css",
+      "binding": "exact",
+      "testedSHA256": "9b670e261c51c6fc08f8c39832c7003bbed361ac72621bce98febf79183f83e7",
+      "currentSHA256": "9b670e261c51c6fc08f8c39832c7003bbed361ac72621bce98febf79183f83e7"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/city/city.js",
+      "binding": "exact",
+      "testedSHA256": "3ee8e327745b76f99178c976f7519efc9d7d90469e3febca62423c9c91dcb34b",
+      "currentSHA256": "3ee8e327745b76f99178c976f7519efc9d7d90469e3febca62423c9c91dcb34b"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/city/explanations.js",
+      "binding": "exact",
+      "testedSHA256": "ddc75bd9bae0edef3715317e956aaec08c999f60ccde5b74f602d46ded1df02c",
+      "currentSHA256": "ddc75bd9bae0edef3715317e956aaec08c999f60ccde5b74f602d46ded1df02c"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/city/index.html",
+      "binding": "exact",
+      "testedSHA256": "3fda72b8c286ba08260d375297db027319fadfc54d1f347485934735ebcd584e",
+      "currentSHA256": "3fda72b8c286ba08260d375297db027319fadfc54d1f347485934735ebcd584e"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/city/inspection.html",
+      "binding": "exact",
+      "testedSHA256": "1f4bffdc92abd3b45c57b234cff53e27db92323604f87075c7c9f19302515dc9",
+      "currentSHA256": "1f4bffdc92abd3b45c57b234cff53e27db92323604f87075c7c9f19302515dc9"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/city/inspection.js",
+      "binding": "exact",
+      "testedSHA256": "7c0eb0adad055d8f30fcb654bf8ecb2f768efa956688e20018ad30b7c4681810",
+      "currentSHA256": "7c0eb0adad055d8f30fcb654bf8ecb2f768efa956688e20018ad30b7c4681810"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/city/modules/art.js",
+      "binding": "exact",
+      "testedSHA256": "60517c26af158e5130f078e65aa1f3c65830727d286c4a384281b3fb6a101cb7",
+      "currentSHA256": "60517c26af158e5130f078e65aa1f3c65830727d286c4a384281b3fb6a101cb7"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/city/modules/catalog.js",
+      "binding": "exact",
+      "testedSHA256": "a1a2d937d1f7842b2fc367e3ae08870c6aece05af76b84d38b6062aa28c9c51f",
+      "currentSHA256": "a1a2d937d1f7842b2fc367e3ae08870c6aece05af76b84d38b6062aa28c9c51f"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/city/modules/growth.js",
+      "binding": "exact",
+      "testedSHA256": "02274880b5533625d2a10dc1461ebb9c2ede678443fdb8cfb70da04e88aa25ae",
+      "currentSHA256": "02274880b5533625d2a10dc1461ebb9c2ede678443fdb8cfb70da04e88aa25ae"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/city/modules/scene.css",
+      "binding": "exact",
+      "testedSHA256": "f661a84889fcdfa010b1dd03f61d1c3f5dc2755fdb2fc4f026678baacab86b58",
+      "currentSHA256": "f661a84889fcdfa010b1dd03f61d1c3f5dc2755fdb2fc4f026678baacab86b58"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/city/modules/scene.js",
+      "binding": "exact",
+      "testedSHA256": "84e2b4833a5129df9ca711a6024d2ba47bbebea6c88f149aab50914a4394a3da",
+      "currentSHA256": "84e2b4833a5129df9ca711a6024d2ba47bbebea6c88f149aab50914a4394a3da"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/city/modules/store.js",
+      "binding": "exact",
+      "testedSHA256": "a04f18139c6fb8afb56f237bc861efe850c59ca22a69a188807697a14195d9a6",
+      "currentSHA256": "a04f18139c6fb8afb56f237bc861efe850c59ca22a69a188807697a14195d9a6"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/city/modules/text.js",
+      "binding": "exact",
+      "testedSHA256": "bce5332d1598b9f95677fc391b86c14c08b6f066543f8591713d595d526baea1",
+      "currentSHA256": "bce5332d1598b9f95677fc391b86c14c08b6f066543f8591713d595d526baea1"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/city/text.js",
+      "binding": "exact",
+      "testedSHA256": "bca7f67210c3aa0680d6143cb44cf25dafaf49df0f55568d845220f99d12a8bd",
+      "currentSHA256": "bca7f67210c3aa0680d6143cb44cf25dafaf49df0f55568d845220f99d12a8bd"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/city/thoughts.css",
+      "binding": "exact",
+      "testedSHA256": "b5c22e63eaca2c7bee948aaaebbd9aef096a9d9c95cd1cfb209a8c528c73eb52",
+      "currentSHA256": "b5c22e63eaca2c7bee948aaaebbd9aef096a9d9c95cd1cfb209a8c528c73eb52"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/city/thoughts.js",
+      "binding": "exact",
+      "testedSHA256": "9915baf9dcbfc672f91e6c7467c099a363ab2068baed413453f94d40c686b2fd",
+      "currentSHA256": "9915baf9dcbfc672f91e6c7467c099a363ab2068baed413453f94d40c686b2fd"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/city.css",
+      "binding": "exact",
+      "testedSHA256": "4fd404eeab6d0f5ce9517bd0ca31d22ab69dd2bc310eeafea41d96dad47222c7",
+      "currentSHA256": "4fd404eeab6d0f5ce9517bd0ca31d22ab69dd2bc310eeafea41d96dad47222c7"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/city.js",
+      "binding": "exact",
+      "testedSHA256": "cb043a29829a9064808b2cc3b527086e4706b02567ff2cafc74923e5cbd7c6ac",
+      "currentSHA256": "cb043a29829a9064808b2cc3b527086e4706b02567ff2cafc74923e5cbd7c6ac"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/collection/catalog.js",
+      "binding": "exact",
+      "testedSHA256": "a2c7bcc11cb7a724765be18f08a0443614bd724945b421fbb7d2dfeda5d1dab4",
+      "currentSHA256": "a2c7bcc11cb7a724765be18f08a0443614bd724945b421fbb7d2dfeda5d1dab4"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/collection/migrations.js",
+      "binding": "exact",
+      "testedSHA256": "6e549c798eec2a9e11c46c75af18e1f6e686db64b636e26cb2df4dd395f0d982",
+      "currentSHA256": "6e549c798eec2a9e11c46c75af18e1f6e686db64b636e26cb2df4dd395f0d982"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/collection/reader-bridge.js",
+      "binding": "exact",
+      "testedSHA256": "42828de795d1fb58779feeb4ef3aac471a278de80dfe1d8dcc169804ee770dfd",
+      "currentSHA256": "42828de795d1fb58779feeb4ef3aac471a278de80dfe1d8dcc169804ee770dfd"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/collection/reader.css",
+      "binding": "exact",
+      "testedSHA256": "3e4f037042c4d5c2e67940370849cbf036d747ac7de0fc1ebb4c0529b6c0dc55",
+      "currentSHA256": "3e4f037042c4d5c2e67940370849cbf036d747ac7de0fc1ebb4c0529b6c0dc55"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/collection/shelf-text.js",
+      "binding": "exact",
+      "testedSHA256": "ebb6341030da55e1323ce3319ea66e6cf3345378012d7aa53335795bd013facb",
+      "currentSHA256": "ebb6341030da55e1323ce3319ea66e6cf3345378012d7aa53335795bd013facb"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/collection/store.js",
+      "binding": "exact",
+      "testedSHA256": "af22d27cbe104fe4e0b8dc613c590d8891a37814d315142769fe90bebfb9c82e",
+      "currentSHA256": "af22d27cbe104fe4e0b8dc613c590d8891a37814d315142769fe90bebfb9c82e"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/ending/ending.css",
+      "binding": "exact",
+      "testedSHA256": "14a509f6a69f71ba51bed38969e8e816f3de100032ee8b896920527a7e6c44ef",
+      "currentSHA256": "14a509f6a69f71ba51bed38969e8e816f3de100032ee8b896920527a7e6c44ef"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/ending/ending.js",
+      "binding": "exact",
+      "testedSHA256": "d51a5c06707f81fe413b179571522ab1f9f93c404586e5ec134c06f5e6321b9b",
+      "currentSHA256": "d51a5c06707f81fe413b179571522ab1f9f93c404586e5ec134c06f5e6321b9b"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/game-shell.css",
+      "binding": "exact",
+      "testedSHA256": "ee148772744e9847ead009d3cc5f907220ee38ac040d6779e7cb79a8a337c6b4",
+      "currentSHA256": "ee148772744e9847ead009d3cc5f907220ee38ac040d6779e7cb79a8a337c6b4"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/game-shell.js",
+      "binding": "exact",
+      "testedSHA256": "c83cb2a7eabc23f15c9abd2ed97218129d722788bcbfaa2720be0244ef025fbb",
+      "currentSHA256": "c83cb2a7eabc23f15c9abd2ed97218129d722788bcbfaa2720be0244ef025fbb"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/game-theme.css",
+      "binding": "exact",
+      "testedSHA256": "009cfa5ea95061b5d277f048255ca31bb2bae40332305f01fd05d2283daf256b",
+      "currentSHA256": "009cfa5ea95061b5d277f048255ca31bb2bae40332305f01fd05d2283daf256b"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/game-ui-text.js",
+      "binding": "exact",
+      "testedSHA256": "c8a7d02b15ac9e025483de710d3f3e8f59ac7d1572cfbe5b0e474147abb9813d",
+      "currentSHA256": "c8a7d02b15ac9e025483de710d3f3e8f59ac7d1572cfbe5b0e474147abb9813d"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/i18n.js",
+      "binding": "exact",
+      "testedSHA256": "8325d6b746278ecd88f396a7b342610ccdbb10757884a49167b4e2cb2c39ab09",
+      "currentSHA256": "8325d6b746278ecd88f396a7b342610ccdbb10757884a49167b4e2cb2c39ab09"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/index.html",
+      "binding": "exact",
+      "testedSHA256": "484a3497a02ed1762482daacf3e562e0440e0abc80c89bd44c73213c340f04a9",
+      "currentSHA256": "484a3497a02ed1762482daacf3e562e0440e0abc80c89bd44c73213c340f04a9"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/journey-save.js",
+      "binding": "exact",
+      "testedSHA256": "ee8570f1315ef034bf9fd063998802d3b8411bde8069089544fa791b5e21945b",
+      "currentSHA256": "ee8570f1315ef034bf9fd063998802d3b8411bde8069089544fa791b5e21945b"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/map-mode.js",
+      "binding": "exact",
+      "testedSHA256": "c737e3c1f3c3dc955235400665b43fa51f04dbb643cd14048d6494e522c6285f",
+      "currentSHA256": "c737e3c1f3c3dc955235400665b43fa51f04dbb643cd14048d6494e522c6285f"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/navigation.css",
+      "binding": "exact",
+      "testedSHA256": "74082c9a6736f776fcdf5e9b6e79e1bf684dcb7f6c71a73710f286eeecc6e6e7",
+      "currentSHA256": "74082c9a6736f776fcdf5e9b6e79e1bf684dcb7f6c71a73710f286eeecc6e6e7"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/navigation.js",
+      "binding": "exact",
+      "testedSHA256": "53adaac76928d7c8c24b2d505ddefaffecc4df9d7a92843b6b23b96a8c0f2109",
+      "currentSHA256": "53adaac76928d7c8c24b2d505ddefaffecc4df9d7a92843b6b23b96a8c0f2109"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/opening/data.js",
+      "binding": "exact",
+      "testedSHA256": "c7989ffb40729dcfbfbc949f7ce71b721f8e919691080b41d30cf61cff8b020d",
+      "currentSHA256": "c7989ffb40729dcfbfbc949f7ce71b721f8e919691080b41d30cf61cff8b020d"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/opening/opening.css",
+      "binding": "exact",
+      "testedSHA256": "bd54cb8a2950f2e5fb3da2bd7199d0fcc7a22adbf83fc3482d8c88686d4ebd77",
+      "currentSHA256": "bd54cb8a2950f2e5fb3da2bd7199d0fcc7a22adbf83fc3482d8c88686d4ebd77"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/opening/opening.js",
+      "binding": "exact",
+      "testedSHA256": "52d747d40267de725ef330730602c574ecb4443831d5ecf9a7157ee86f357c2f",
+      "currentSHA256": "52d747d40267de725ef330730602c574ecb4443831d5ecf9a7157ee86f357c2f"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/play.css",
+      "binding": "exact",
+      "testedSHA256": "be8ee8ca3fd2285ec29cab6507a12976f960e22bdc087bb3c416413169e5ac6e",
+      "currentSHA256": "be8ee8ca3fd2285ec29cab6507a12976f960e22bdc087bb3c416413169e5ac6e"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/progress.js",
+      "binding": "exact",
+      "testedSHA256": "eed73c2d8ea825530a1146eb4e11ea0fdfe39df55d140046d72afd172131c38b",
+      "currentSHA256": "eed73c2d8ea825530a1146eb4e11ea0fdfe39df55d140046d72afd172131c38b"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/prologue/data.js",
+      "binding": "exact",
+      "testedSHA256": "f263d832a37d7e525a8de9459fc1d24dfe5a970e14ba507bd2c07a41e18921ad",
+      "currentSHA256": "f263d832a37d7e525a8de9459fc1d24dfe5a970e14ba507bd2c07a41e18921ad"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/prologue/prologue.css",
+      "binding": "exact",
+      "testedSHA256": "b2fe44dc60545115ff5b8ffc7fe13b103d31573bcde1143c8c571c50fa9ef132",
+      "currentSHA256": "b2fe44dc60545115ff5b8ffc7fe13b103d31573bcde1143c8c571c50fa9ef132"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/prologue/prologue.js",
+      "binding": "exact",
+      "testedSHA256": "75fc2f82e0f432dfaf132e26913ecdd42a4ebe05f22ea01c2ef26ca7622ba6bb",
+      "currentSHA256": "75fc2f82e0f432dfaf132e26913ecdd42a4ebe05f22ea01c2ef26ca7622ba6bb"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/reader-bridge.css",
+      "binding": "exact",
+      "testedSHA256": "a85ad30614e5685ed9ee48e71a77435715d489238e5f1dffa31aad3230d861f7",
+      "currentSHA256": "a85ad30614e5685ed9ee48e71a77435715d489238e5f1dffa31aad3230d861f7"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/reader-bridge.js",
+      "binding": "exact",
+      "testedSHA256": "10fa4154e029b0a5ab5931655516dce99268885432e0d1bce429219cad45ec3c",
+      "currentSHA256": "10fa4154e029b0a5ab5931655516dce99268885432e0d1bce429219cad45ec3c"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/reader-labels.js",
+      "binding": "exact",
+      "testedSHA256": "89b219cce66c904da6c438f5e9f824558f30a0140d0a9c2d5bcb8ab96a4f9b15",
+      "currentSHA256": "89b219cce66c904da6c438f5e9f824558f30a0140d0a9c2d5bcb8ab96a4f9b15"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/route/data.js",
+      "binding": "exact",
+      "testedSHA256": "40085cfcc88b7062d11add91a3c111d50fe5a8c16d2c447fadd234fa4a072326",
+      "currentSHA256": "40085cfcc88b7062d11add91a3c111d50fe5a8c16d2c447fadd234fa4a072326"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/route/eligibility.js",
+      "binding": "exact",
+      "testedSHA256": "886c969bf75ad09c808e3c2027d7333c2022350162af9027493e459ea7e17229",
+      "currentSHA256": "886c969bf75ad09c808e3c2027d7333c2022350162af9027493e459ea7e17229"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/route/metadata.js",
+      "binding": "exact",
+      "testedSHA256": "47cd585bbf21eebf71e32ed643818d247d5eddee5f0276e95c3b42aa86996943",
+      "currentSHA256": "47cd585bbf21eebf71e32ed643818d247d5eddee5f0276e95c3b42aa86996943"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/route/selectors.js",
+      "binding": "exact",
+      "testedSHA256": "2bd08ec3f509abf437d15e61162c243ed4a13dbc2b09c349befb44266dae66cb",
+      "currentSHA256": "2bd08ec3f509abf437d15e61162c243ed4a13dbc2b09c349befb44266dae66cb"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/source-data.js",
+      "binding": "exact",
+      "testedSHA256": "2408f06e94e9f663280cc264b897b44631561c3fd0e48e617fde0aeb648e81bf",
+      "currentSHA256": "2408f06e94e9f663280cc264b897b44631561c3fd0e48e617fde0aeb648e81bf"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/sources.html",
+      "binding": "exact",
+      "testedSHA256": "17a887b9602b42d6c1e3da5d031b993f3758a9601f0aef4edaf1558485e86945",
+      "currentSHA256": "17a887b9602b42d6c1e3da5d031b993f3758a9601f0aef4edaf1558485e86945"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/story/completion-receipt.js",
+      "binding": "exact",
+      "testedSHA256": "ca4655c3ef6cbd79e9c16a17f9c7839d16235550503b8bc21bd711b599f71421",
+      "currentSHA256": "ca4655c3ef6cbd79e9c16a17f9c7839d16235550503b8bc21bd711b599f71421"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/story/data.js",
+      "binding": "exact",
+      "testedSHA256": "5b77a5099dabf21e28240f3410e75800e8b3d6d825ccc51008f763561dc74826",
+      "currentSHA256": "5b77a5099dabf21e28240f3410e75800e8b3d6d825ccc51008f763561dc74826"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/story/dialogue.css",
+      "binding": "exact",
+      "testedSHA256": "5aad2531344c14278d593534fa98dcf96a557e14bf81104b6e19c0e7236480b5",
+      "currentSHA256": "5aad2531344c14278d593534fa98dcf96a557e14bf81104b6e19c0e7236480b5"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/story/dialogue.js",
+      "binding": "exact",
+      "testedSHA256": "21597efd64ad1a9f34b3e9740f9a460111b88935de69e594adf5c74ea69dcb2a",
+      "currentSHA256": "21597efd64ad1a9f34b3e9740f9a460111b88935de69e594adf5c74ea69dcb2a"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/story/doubt-stage.css",
+      "binding": "exact",
+      "testedSHA256": "451e2d71913688b8b61a0610adbc0782bd7aab807dacd19fa73aaa072b2f6fd0",
+      "currentSHA256": "451e2d71913688b8b61a0610adbc0782bd7aab807dacd19fa73aaa072b2f6fd0"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/story/doubt-stage.js",
+      "binding": "exact",
+      "testedSHA256": "9ef1cce5dec3a1ce30531c5c7fff164d048def2ba41b22c5235282db0f241116",
+      "currentSHA256": "9ef1cce5dec3a1ce30531c5c7fff164d048def2ba41b22c5235282db0f241116"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/story/flow.js",
+      "binding": "exact",
+      "testedSHA256": "cecf44b0752ac2371f6f3e193c361581bf1a00ce69b460efc44d1a9ab56f60e9",
+      "currentSHA256": "cecf44b0752ac2371f6f3e193c361581bf1a00ce69b460efc44d1a9ab56f60e9"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/story/handoff.js",
+      "binding": "exact",
+      "testedSHA256": "4dbab7fa341520977e4be6638b8da2d81442023d889eeab8f4a8b62b3e6f1aaa",
+      "currentSHA256": "4dbab7fa341520977e4be6638b8da2d81442023d889eeab8f4a8b62b3e6f1aaa"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/story/pending.js",
+      "binding": "exact",
+      "testedSHA256": "3835270982aabc881ec59de620e0fb3351110394a0cf06934a00020f9d8f1e9f",
+      "currentSHA256": "3835270982aabc881ec59de620e0fb3351110394a0cf06934a00020f9d8f1e9f"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/story/store.js",
+      "binding": "exact",
+      "testedSHA256": "4ba829c9a868173c54fc0182fa32e276b8c15f3f7b64ef66ccaab1236ed542c3",
+      "currentSHA256": "4ba829c9a868173c54fc0182fa32e276b8c15f3f7b64ef66ccaab1236ed542c3"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/title-review.js",
+      "binding": "exact",
+      "testedSHA256": "8a621eaa224f1c0d337c17d0c9f2c73d1b1a189a2ee95b289865eb1d151c79c5",
+      "currentSHA256": "8a621eaa224f1c0d337c17d0c9f2c73d1b1a189a2ee95b289865eb1d151c79c5"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/title-screen.css",
+      "binding": "exact",
+      "testedSHA256": "2b9fb8d8d7cd4e1215f368713c4399bc2a56f8dfde46fba6318f7a844149516c",
+      "currentSHA256": "2b9fb8d8d7cd4e1215f368713c4399bc2a56f8dfde46fba6318f7a844149516c"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/title-screen.js",
+      "binding": "exact",
+      "testedSHA256": "7498a592b43a786755a236485e1286cd7c5beb4459fd055e493cd0f11f3cc59b",
+      "currentSHA256": "7498a592b43a786755a236485e1286cd7c5beb4459fd055e493cd0f11f3cc59b"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/visual-v2/art-directions.js",
+      "binding": "exact",
+      "testedSHA256": "38226f50b9ff65dfc67932e4b4a1da85f3b3d83aefda682d9b0db0932fe9e60f",
+      "currentSHA256": "38226f50b9ff65dfc67932e4b4a1da85f3b3d83aefda682d9b0db0932fe9e60f"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/visual-v2/city-rewards.js",
+      "binding": "exact",
+      "testedSHA256": "b08095a45cd2ca0f163d78c6456da0ba9223fd8e93f688f030907e468b507fdb",
+      "currentSHA256": "b08095a45cd2ca0f163d78c6456da0ba9223fd8e93f688f030907e468b507fdb"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/visual-v2/city-tactics.css",
+      "binding": "exact",
+      "testedSHA256": "4184384b1e9ff548003be1d6e5c21d05b0ebb4074b3a0636ee40ee8440fe208a",
+      "currentSHA256": "4184384b1e9ff548003be1d6e5c21d05b0ebb4074b3a0636ee40ee8440fe208a"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/visual-v2/city-tactics.js",
+      "binding": "exact",
+      "testedSHA256": "787a772f782f92353f2c3e6625bb8e4cca3b65d836367317b1c1fec8cc5878af",
+      "currentSHA256": "787a772f782f92353f2c3e6625bb8e4cca3b65d836367317b1c1fec8cc5878af"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/visual-v2/data.js",
+      "binding": "exact",
+      "testedSHA256": "cc712c9fe52939239a1b5f0638565b7b3fd4022090530560f80d0b5faf13c5c6",
+      "currentSHA256": "cc712c9fe52939239a1b5f0638565b7b3fd4022090530560f80d0b5faf13c5c6"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/visual-v2/index.html",
+      "binding": "exact",
+      "testedSHA256": "4d72d5867cd6b031106f75c9683dea9ef3b8959358cc7e4595ef5cdddb12373f",
+      "currentSHA256": "4d72d5867cd6b031106f75c9683dea9ef3b8959358cc7e4595ef5cdddb12373f"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/visual-v2/network-data.js",
+      "binding": "exact",
+      "testedSHA256": "36575768f6fd6b7a49cc2d14c2751d5770898fcb7ac1acca36b14f3a712e086a",
+      "currentSHA256": "36575768f6fd6b7a49cc2d14c2751d5770898fcb7ac1acca36b14f3a712e086a"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/visual-v2/network.css",
+      "binding": "exact",
+      "testedSHA256": "712008de410b93549c4b0e20df51f2332e8b0d3d05e6dc50f55d8995e34908ce",
+      "currentSHA256": "712008de410b93549c4b0e20df51f2332e8b0d3d05e6dc50f55d8995e34908ce"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/visual-v2/network.js",
+      "binding": "exact",
+      "testedSHA256": "2cecd4ac73cf19d8a3b46e81f0dd8029faa30886444604b2a9d25bd240dc9327",
+      "currentSHA256": "2cecd4ac73cf19d8a3b46e81f0dd8029faa30886444604b2a9d25bd240dc9327"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/visual-v2/preview.css",
+      "binding": "exact",
+      "testedSHA256": "5d149c9228fa623955fb91a345faaf1d31cd9c0a08f86fcc41d2b3b1887d1480",
+      "currentSHA256": "5d149c9228fa623955fb91a345faaf1d31cd9c0a08f86fcc41d2b3b1887d1480"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/visual-v2/preview.js",
+      "binding": "exact",
+      "testedSHA256": "39e624868ed0585912c734bc2135b29a7d848c0cc88c64b93e0ed50dfa3fde3f",
+      "currentSHA256": "39e624868ed0585912c734bc2135b29a7d848c0cc88c64b93e0ed50dfa3fde3f"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/visual-v2/shelf-copy.js",
+      "binding": "exact",
+      "testedSHA256": "58b327a73582b7b6b8afecac1ea5dd12f612d5547bb3ab35acbd11c41052d842",
+      "currentSHA256": "58b327a73582b7b6b8afecac1ea5dd12f612d5547bb3ab35acbd11c41052d842"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/visual-v2/shelf.css",
+      "binding": "exact",
+      "testedSHA256": "4a36a177cf9342f545ccea90a2cf470801ecbef1f86c822e191d3179f3125fe1",
+      "currentSHA256": "4a36a177cf9342f545ccea90a2cf470801ecbef1f86c822e191d3179f3125fe1"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/visual-v2/shelf.html",
+      "binding": "exact",
+      "testedSHA256": "97de7c71be25226603d5319ef5368256f8a1c644ac3daefb9ce50d0771c801ca",
+      "currentSHA256": "97de7c71be25226603d5319ef5368256f8a1c644ac3daefb9ce50d0771c801ca"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/visual-v2/shelf.js",
+      "binding": "exact",
+      "testedSHA256": "1ddf7881370a223a9c50bc5a2969250c6a98c68a8b7a76c90ce26e064b8fc949",
+      "currentSHA256": "1ddf7881370a223a9c50bc5a2969250c6a98c68a8b7a76c90ce26e064b8fc949"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/worldmap-v4/camera.js",
+      "binding": "exact",
+      "testedSHA256": "1193a86cfb108e72611c1956d8b21c0232f83098ed98f7c2d0d69fa8f079ec45",
+      "currentSHA256": "1193a86cfb108e72611c1956d8b21c0232f83098ed98f7c2d0d69fa8f079ec45"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/worldmap-v4/completion-feedback.js",
+      "binding": "exact",
+      "testedSHA256": "b1b5dd5ede198572fa7ca7ba3df0b15714493282e918861d889052327aba0da9",
+      "currentSHA256": "b1b5dd5ede198572fa7ca7ba3df0b15714493282e918861d889052327aba0da9"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/worldmap-v4/data.js",
+      "binding": "exact",
+      "testedSHA256": "57c7e75fbdc4297b21eb9e6f3eac9b1823032279f99a583aedf5c9165044ef85",
+      "currentSHA256": "57c7e75fbdc4297b21eb9e6f3eac9b1823032279f99a583aedf5c9165044ef85"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/worldmap-v4/harbor-castle.css",
+      "binding": "exact",
+      "testedSHA256": "476e90572d274672146e54789ddaf1c561f416f3177298c99ea5f620421db0c1",
+      "currentSHA256": "476e90572d274672146e54789ddaf1c561f416f3177298c99ea5f620421db0c1"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/worldmap-v4/harbor-castle.js",
+      "binding": "exact",
+      "testedSHA256": "7922519baff271528f66314c69348cd6322989e031a9f37415fef7016b4dd406",
+      "currentSHA256": "7922519baff271528f66314c69348cd6322989e031a9f37415fef7016b4dd406"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/worldmap-v4/index.html",
+      "binding": "exact",
+      "testedSHA256": "6c0a410829b2bf8a57e150e1dfba3d3d67105ebd134116bf9e74b715df97426a",
+      "currentSHA256": "6c0a410829b2bf8a57e150e1dfba3d3d67105ebd134116bf9e74b715df97426a"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/worldmap-v4/ocean-frame.js",
+      "binding": "exact",
+      "testedSHA256": "9609a8c57bafbba73359e8e2526299372a666a3bf4485dd8d139fd1069390f9e",
+      "currentSHA256": "9609a8c57bafbba73359e8e2526299372a666a3bf4485dd8d139fd1069390f9e"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/worldmap-v4/text.js",
+      "binding": "exact",
+      "testedSHA256": "4b1ebd9e1947fd84a539fa0e0c1ab47dea08abdda4f94637ba731c126acd0e23",
+      "currentSHA256": "4b1ebd9e1947fd84a539fa0e0c1ab47dea08abdda4f94637ba731c126acd0e23"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/worldmap-v4/worldmap.css",
+      "binding": "exact",
+      "testedSHA256": "a03bd49a84645f102e89e6f43bfa8eee38222569c368c3ca2957fadf5e06b588",
+      "currentSHA256": "a03bd49a84645f102e89e6f43bfa8eee38222569c368c3ca2957fadf5e06b588"
+    },
+    {
+      "report": "native3DAnalogAndFeet",
+      "path": "play/worldmap-v4/worldmap.js",
+      "binding": "exact",
+      "testedSHA256": "0c00b030ce26ebca6f19c5007facd0e89e280a3bb08620c7d1ba6d644c505572",
+      "currentSHA256": "0c00b030ce26ebca6f19c5007facd0e89e280a3bb08620c7d1ba6d644c505572"
+    },
+    {
+      "report": "webkit3D",
+      "path": "game3D/art-study/actor-shadow.js",
+      "binding": "exact",
+      "testedSHA256": "6471675faa5db8be0f2392951a209699ca5f330db143e644cb1fb98b27ed5404",
+      "currentSHA256": "6471675faa5db8be0f2392951a209699ca5f330db143e644cb1fb98b27ed5404"
+    },
+    {
+      "report": "webkit3D",
+      "path": "game3D/art-study/boot.js",
+      "binding": "exact",
+      "testedSHA256": "1474a1b361ff6d81e43db526f7bd0cd82e9889952dff474c76ab95b336077ae1",
+      "currentSHA256": "1474a1b361ff6d81e43db526f7bd0cd82e9889952dff474c76ab95b336077ae1"
+    },
+    {
+      "report": "webkit3D",
+      "path": "game3D/art-study/characters.js",
+      "binding": "exact",
+      "testedSHA256": "a53c221731e1ff23e624bd5bff6c4cedb1358e23791536ec258cc62394d48d0d",
+      "currentSHA256": "a53c221731e1ff23e624bd5bff6c4cedb1358e23791536ec258cc62394d48d0d"
+    },
+    {
+      "report": "webkit3D",
+      "path": "game3D/art-study/conditions-court.js",
+      "binding": "exact",
+      "testedSHA256": "30cc3c9e0820a67d0607f95c964630699320d01535e1d42277ca09e587149842",
+      "currentSHA256": "30cc3c9e0820a67d0607f95c964630699320d01535e1d42277ca09e587149842"
+    },
+    {
+      "report": "webkit3D",
+      "path": "game3D/art-study/environment.js",
+      "binding": "exact",
+      "testedSHA256": "0eacd61e1fcbc3f8374f4274a6141c4471e1f2121f81e344664fc24f5d1f3c5d",
+      "currentSHA256": "0eacd61e1fcbc3f8374f4274a6141c4471e1f2121f81e344664fc24f5d1f3c5d"
+    },
+    {
+      "report": "webkit3D",
+      "path": "game3D/art-study/flora-detail.js",
+      "binding": "exact",
+      "testedSHA256": "676e682bba182018e2ab9f6542a489baa0c1fbe3099c41274bf5eb488c527741",
+      "currentSHA256": "676e682bba182018e2ab9f6542a489baa0c1fbe3099c41274bf5eb488c527741"
+    },
+    {
+      "report": "webkit3D",
+      "path": "game3D/art-study/grand-architecture.js",
+      "binding": "exact",
+      "testedSHA256": "09afd2f07f7eec7ce9dcc53033d8ec7e408cd43936b0ded54f71c11c57a36c26",
+      "currentSHA256": "09afd2f07f7eec7ce9dcc53033d8ec7e408cd43936b0ded54f71c11c57a36c26"
+    },
+    {
+      "report": "webkit3D",
+      "path": "game3D/art-study/index.html",
+      "binding": "exact",
+      "testedSHA256": "366b6f91ea20bf9e9175d13f7e359bb586b37dba2849f93b134e1ee6db0915c8",
+      "currentSHA256": "366b6f91ea20bf9e9175d13f7e359bb586b37dba2849f93b134e1ee6db0915c8"
+    },
+    {
+      "report": "webkit3D",
+      "path": "game3D/art-study/lake-gardens.js",
+      "binding": "exact",
+      "testedSHA256": "79082add26ffe7d2b1a7d636f5c740168c238c7193fd5ccb233dcf0d6e0ba2ee",
+      "currentSHA256": "79082add26ffe7d2b1a7d636f5c740168c238c7193fd5ccb233dcf0d6e0ba2ee"
+    },
+    {
+      "report": "webkit3D",
+      "path": "game3D/art-study/landmarks.js",
+      "binding": "exact",
+      "testedSHA256": "9104a62d9ff82fc652f72f040c2dc58e867401d63d490b61d9ff8fae31ffcdd4",
+      "currentSHA256": "9104a62d9ff82fc652f72f040c2dc58e867401d63d490b61d9ff8fae31ffcdd4"
+    },
+    {
+      "report": "webkit3D",
+      "path": "game3D/art-study/materials.js",
+      "binding": "exact",
+      "testedSHA256": "bbe92c7cb09f54c3eb6836ea6dd01214acf401489d951c50647ed757e1153959",
+      "currentSHA256": "bbe92c7cb09f54c3eb6836ea6dd01214acf401489d951c50647ed757e1153959"
+    },
+    {
+      "report": "webkit3D",
+      "path": "game3D/art-study/presentation.js",
+      "binding": "exact",
+      "testedSHA256": "8f2286127783735503e761876c9127f3ba355a779701b707236a10b8a751ce42",
+      "currentSHA256": "8f2286127783735503e761876c9127f3ba355a779701b707236a10b8a751ce42"
+    },
+    {
+      "report": "webkit3D",
+      "path": "game3D/art-study/scenic-terrain.js",
+      "binding": "exact",
+      "testedSHA256": "ec90869b506b21be1809cb4119cf5326b46e7f6c907613c42f469e410d864a39",
+      "currentSHA256": "ec90869b506b21be1809cb4119cf5326b46e7f6c907613c42f469e410d864a39"
+    },
+    {
+      "report": "webkit3D",
+      "path": "game3D/art-study/terrain-channels.js",
+      "binding": "exact",
+      "testedSHA256": "f42555cdb46fd6cb54f7ad53d52d3ac75b624a915e70a582c7a44a237b363fce",
+      "currentSHA256": "f42555cdb46fd6cb54f7ad53d52d3ac75b624a915e70a582c7a44a237b363fce"
+    },
+    {
+      "report": "webkit3D",
+      "path": "game3D/art-study/world-environment.js",
+      "binding": "exact",
+      "testedSHA256": "fb30e6c1fcccc1c8fa7fc2296f60d73af4978f3bf5fe0cfb9b905b829048c8f0",
+      "currentSHA256": "fb30e6c1fcccc1c8fa7fc2296f60d73af4978f3bf5fe0cfb9b905b829048c8f0"
+    },
+    {
+      "report": "webkit3D",
+      "path": "game3D/art-study/world-study.css",
+      "binding": "exact",
+      "testedSHA256": "58e981530c5439b2d22f5310ffae754645f1680f395496f08f4d37a83dda114b",
+      "currentSHA256": "58e981530c5439b2d22f5310ffae754645f1680f395496f08f4d37a83dda114b"
+    },
+    {
+      "report": "webkit3D",
+      "path": "game3D/boot.js",
+      "binding": "exact",
+      "testedSHA256": "78a2118987b533cba771216a0777355261f829a60a1fefb56295877870daad84",
+      "currentSHA256": "78a2118987b533cba771216a0777355261f829a60a1fefb56295877870daad84"
+    },
+    {
+      "report": "webkit3D",
+      "path": "game3D/exploration.css",
+      "binding": "exact",
+      "testedSHA256": "626927c4fca2bf0460a2852c78800d51acf8ad5973343fc88607530814d9316d",
+      "currentSHA256": "626927c4fca2bf0460a2852c78800d51acf8ad5973343fc88607530814d9316d"
+    },
+    {
+      "report": "webkit3D",
+      "path": "game3D/exploration.js",
+      "binding": "exact",
+      "testedSHA256": "010ab90aa59041104d78e5949b7d197a408424aa36d8c6e4922e56ffd0529fe5",
+      "currentSHA256": "010ab90aa59041104d78e5949b7d197a408424aa36d8c6e4922e56ffd0529fe5"
+    },
+    {
+      "report": "webkit3D",
+      "path": "game3D/index.html",
+      "binding": "exact",
+      "testedSHA256": "f30fec9d098b9f2483501b0e5bbe9f94b33359e054b1ef2b9ecb3b1702d00f28",
+      "currentSHA256": "f30fec9d098b9f2483501b0e5bbe9f94b33359e054b1ef2b9ecb3b1702d00f28"
+    },
+    {
+      "report": "webkit3D",
+      "path": "game3D/journey.js",
+      "binding": "exact",
+      "testedSHA256": "2ed61425c34dc19df46bb4ac8d53da0e3aeaae132d024b75e2de4fccd07cd81a",
+      "currentSHA256": "2ed61425c34dc19df46bb4ac8d53da0e3aeaae132d024b75e2de4fccd07cd81a"
+    },
+    {
+      "report": "webkit3D",
+      "path": "game3D/joystick.css",
+      "binding": "exact",
+      "testedSHA256": "3d53390def9164a4afbdebd52c01235232a73237e3603cc207ec30dc1bbe2540",
+      "currentSHA256": "3d53390def9164a4afbdebd52c01235232a73237e3603cc207ec30dc1bbe2540"
+    },
+    {
+      "report": "webkit3D",
+      "path": "game3D/joystick.js",
+      "binding": "exact",
+      "testedSHA256": "0e48fb5f4bbf23cd233aed482116c41588253a3b546a12477b715b83f2eb5f93",
+      "currentSHA256": "0e48fb5f4bbf23cd233aed482116c41588253a3b546a12477b715b83f2eb5f93"
+    },
+    {
+      "report": "webkit3D",
+      "path": "game3D/kitten.js",
+      "binding": "exact",
+      "testedSHA256": "e9984f413b428fa4d0b9610a916ed1cda5251bca169f4cc912b07fc96bcf5345",
+      "currentSHA256": "e9984f413b428fa4d0b9610a916ed1cda5251bca169f4cc912b07fc96bcf5345"
+    },
+    {
+      "report": "webkit3D",
+      "path": "game3D/preview.css",
+      "binding": "exact",
+      "testedSHA256": "4e04b6d4c7121c702adae8ac7475e0c820fdda99444effb99cd43e3494e20594",
+      "currentSHA256": "4e04b6d4c7121c702adae8ac7475e0c820fdda99444effb99cd43e3494e20594"
+    },
+    {
+      "report": "webkit3D",
+      "path": "game3D/preview.js",
+      "binding": "exact",
+      "testedSHA256": "d659c21e71552842d4987004f44382bdaa1257d71671e48bf9388cf9610f8414",
+      "currentSHA256": "d659c21e71552842d4987004f44382bdaa1257d71671e48bf9388cf9610f8414"
+    },
+    {
+      "report": "webkit3D",
+      "path": "game3D/ruin.js",
+      "binding": "exact",
+      "testedSHA256": "b866b32a226b22550b9a375061771bdf6da57e7853caea262fe9a6204ca2f98d",
+      "currentSHA256": "b866b32a226b22550b9a375061771bdf6da57e7853caea262fe9a6204ca2f98d"
+    },
+    {
+      "report": "webkit3D",
+      "path": "game3D/running-kitten.js",
+      "binding": "exact",
+      "testedSHA256": "d5959f9b5a5ab5a49d060c53ada951cef336223181978d60aab1f74f739c4b23",
+      "currentSHA256": "d5959f9b5a5ab5a49d060c53ada951cef336223181978d60aab1f74f739c4b23"
+    },
+    {
+      "report": "webkit3D",
+      "path": "game3D/walk-cycle.js",
+      "binding": "exact",
+      "testedSHA256": "48417d06a398725519d885e80a8de460385c88456f85d3911761b57653190e34",
+      "currentSHA256": "48417d06a398725519d885e80a8de460385c88456f85d3911761b57653190e34"
+    },
+    {
+      "report": "webkit3D",
+      "path": "game3D/walk-ground.js",
+      "binding": "exact",
+      "testedSHA256": "4025f6d70d8c7083b58ac37fe938377e46b9cc80db42ec7074b440730ed6bd28",
+      "currentSHA256": "4025f6d70d8c7083b58ac37fe938377e46b9cc80db42ec7074b440730ed6bd28"
+    },
+    {
+      "report": "webkit3D",
+      "path": "game3D/world.js",
+      "binding": "exact",
+      "testedSHA256": "dca51581f3bb5589b331f0e2ef1b87668f435c93ce07de17ac5c2916f9dbc0dd",
+      "currentSHA256": "dca51581f3bb5589b331f0e2ef1b87668f435c93ce07de17ac5c2916f9dbc0dd"
+    }
+  ],
+  "currentRuntimeSHA256": {
+    "play/app.js": "e6b4b64ceea6c9538483f5e3b4fef42e674fd9a53232c1795ce0d1a44b2e72d4",
+    "play/audio/music.css": "b2c360838c337cd14e73a24ccc5a55f16e9ff9c7f49136ba250df75b071f7432",
+    "play/audio/music.js": "eb767d621e1a1a706c5a887a13776430029de3b94ceb0c26c4f43e9acd057356",
+    "play/books.js": "e8d97273d1dcc072f9121c4edebad245a7202b1f249e0c0b3cac22cad11a035a",
+    "play/city/city.css": "9b670e261c51c6fc08f8c39832c7003bbed361ac72621bce98febf79183f83e7",
+    "play/city/city.js": "3ee8e327745b76f99178c976f7519efc9d7d90469e3febca62423c9c91dcb34b",
+    "play/city/explanations.js": "ddc75bd9bae0edef3715317e956aaec08c999f60ccde5b74f602d46ded1df02c",
+    "play/city/index.html": "3fda72b8c286ba08260d375297db027319fadfc54d1f347485934735ebcd584e",
+    "play/city/inspection.html": "1f4bffdc92abd3b45c57b234cff53e27db92323604f87075c7c9f19302515dc9",
+    "play/city/inspection.js": "7c0eb0adad055d8f30fcb654bf8ecb2f768efa956688e20018ad30b7c4681810",
+    "play/city/modules/art.js": "60517c26af158e5130f078e65aa1f3c65830727d286c4a384281b3fb6a101cb7",
+    "play/city/modules/catalog.js": "a1a2d937d1f7842b2fc367e3ae08870c6aece05af76b84d38b6062aa28c9c51f",
+    "play/city/modules/growth.js": "02274880b5533625d2a10dc1461ebb9c2ede678443fdb8cfb70da04e88aa25ae",
+    "play/city/modules/scene.css": "f661a84889fcdfa010b1dd03f61d1c3f5dc2755fdb2fc4f026678baacab86b58",
+    "play/city/modules/scene.js": "84e2b4833a5129df9ca711a6024d2ba47bbebea6c88f149aab50914a4394a3da",
+    "play/city/modules/store.js": "a04f18139c6fb8afb56f237bc861efe850c59ca22a69a188807697a14195d9a6",
+    "play/city/modules/text.js": "bce5332d1598b9f95677fc391b86c14c08b6f066543f8591713d595d526baea1",
+    "play/city/text.js": "bca7f67210c3aa0680d6143cb44cf25dafaf49df0f55568d845220f99d12a8bd",
+    "play/city/thoughts.css": "b5c22e63eaca2c7bee948aaaebbd9aef096a9d9c95cd1cfb209a8c528c73eb52",
+    "play/city/thoughts.js": "9915baf9dcbfc672f91e6c7467c099a363ab2068baed413453f94d40c686b2fd",
+    "play/city.css": "4fd404eeab6d0f5ce9517bd0ca31d22ab69dd2bc310eeafea41d96dad47222c7",
+    "play/city.js": "cb043a29829a9064808b2cc3b527086e4706b02567ff2cafc74923e5cbd7c6ac",
+    "play/collection/catalog.js": "a2c7bcc11cb7a724765be18f08a0443614bd724945b421fbb7d2dfeda5d1dab4",
+    "play/collection/migrations.js": "6e549c798eec2a9e11c46c75af18e1f6e686db64b636e26cb2df4dd395f0d982",
+    "play/collection/reader-bridge.js": "42828de795d1fb58779feeb4ef3aac471a278de80dfe1d8dcc169804ee770dfd",
+    "play/collection/reader.css": "3e4f037042c4d5c2e67940370849cbf036d747ac7de0fc1ebb4c0529b6c0dc55",
+    "play/collection/shelf-text.js": "ebb6341030da55e1323ce3319ea66e6cf3345378012d7aa53335795bd013facb",
+    "play/collection/store.js": "af22d27cbe104fe4e0b8dc613c590d8891a37814d315142769fe90bebfb9c82e",
+    "play/ending/ending.css": "14a509f6a69f71ba51bed38969e8e816f3de100032ee8b896920527a7e6c44ef",
+    "play/ending/ending.js": "d51a5c06707f81fe413b179571522ab1f9f93c404586e5ec134c06f5e6321b9b",
+    "play/game-shell.css": "ee148772744e9847ead009d3cc5f907220ee38ac040d6779e7cb79a8a337c6b4",
+    "play/game-shell.js": "c83cb2a7eabc23f15c9abd2ed97218129d722788bcbfaa2720be0244ef025fbb",
+    "play/game-theme.css": "009cfa5ea95061b5d277f048255ca31bb2bae40332305f01fd05d2283daf256b",
+    "play/game-ui-text.js": "c8a7d02b15ac9e025483de710d3f3e8f59ac7d1572cfbe5b0e474147abb9813d",
+    "play/i18n.js": "8325d6b746278ecd88f396a7b342610ccdbb10757884a49167b4e2cb2c39ab09",
+    "play/index.html": "484a3497a02ed1762482daacf3e562e0440e0abc80c89bd44c73213c340f04a9",
+    "play/journey-save.js": "ee8570f1315ef034bf9fd063998802d3b8411bde8069089544fa791b5e21945b",
+    "play/map-mode.js": "c737e3c1f3c3dc955235400665b43fa51f04dbb643cd14048d6494e522c6285f",
+    "play/navigation.css": "74082c9a6736f776fcdf5e9b6e79e1bf684dcb7f6c71a73710f286eeecc6e6e7",
+    "play/navigation.js": "53adaac76928d7c8c24b2d505ddefaffecc4df9d7a92843b6b23b96a8c0f2109",
+    "play/opening/data.js": "c7989ffb40729dcfbfbc949f7ce71b721f8e919691080b41d30cf61cff8b020d",
+    "play/opening/opening.css": "bd54cb8a2950f2e5fb3da2bd7199d0fcc7a22adbf83fc3482d8c88686d4ebd77",
+    "play/opening/opening.js": "52d747d40267de725ef330730602c574ecb4443831d5ecf9a7157ee86f357c2f",
+    "play/play.css": "be8ee8ca3fd2285ec29cab6507a12976f960e22bdc087bb3c416413169e5ac6e",
+    "play/progress.js": "eed73c2d8ea825530a1146eb4e11ea0fdfe39df55d140046d72afd172131c38b",
+    "play/prologue/data.js": "f263d832a37d7e525a8de9459fc1d24dfe5a970e14ba507bd2c07a41e18921ad",
+    "play/prologue/prologue.css": "b2fe44dc60545115ff5b8ffc7fe13b103d31573bcde1143c8c571c50fa9ef132",
+    "play/prologue/prologue.js": "75fc2f82e0f432dfaf132e26913ecdd42a4ebe05f22ea01c2ef26ca7622ba6bb",
+    "play/reader-bridge.css": "a85ad30614e5685ed9ee48e71a77435715d489238e5f1dffa31aad3230d861f7",
+    "play/reader-bridge.js": "10fa4154e029b0a5ab5931655516dce99268885432e0d1bce429219cad45ec3c",
+    "play/reader-labels.js": "89b219cce66c904da6c438f5e9f824558f30a0140d0a9c2d5bcb8ab96a4f9b15",
+    "play/route/data.js": "40085cfcc88b7062d11add91a3c111d50fe5a8c16d2c447fadd234fa4a072326",
+    "play/route/eligibility.js": "886c969bf75ad09c808e3c2027d7333c2022350162af9027493e459ea7e17229",
+    "play/route/metadata.js": "47cd585bbf21eebf71e32ed643818d247d5eddee5f0276e95c3b42aa86996943",
+    "play/route/selectors.js": "2bd08ec3f509abf437d15e61162c243ed4a13dbc2b09c349befb44266dae66cb",
+    "play/source-data.js": "2408f06e94e9f663280cc264b897b44631561c3fd0e48e617fde0aeb648e81bf",
+    "play/sources.html": "17a887b9602b42d6c1e3da5d031b993f3758a9601f0aef4edaf1558485e86945",
+    "play/story/completion-receipt.js": "ca4655c3ef6cbd79e9c16a17f9c7839d16235550503b8bc21bd711b599f71421",
+    "play/story/data.js": "5b77a5099dabf21e28240f3410e75800e8b3d6d825ccc51008f763561dc74826",
+    "play/story/dialogue.css": "5aad2531344c14278d593534fa98dcf96a557e14bf81104b6e19c0e7236480b5",
+    "play/story/dialogue.js": "21597efd64ad1a9f34b3e9740f9a460111b88935de69e594adf5c74ea69dcb2a",
+    "play/story/doubt-stage.css": "451e2d71913688b8b61a0610adbc0782bd7aab807dacd19fa73aaa072b2f6fd0",
+    "play/story/doubt-stage.js": "9ef1cce5dec3a1ce30531c5c7fff164d048def2ba41b22c5235282db0f241116",
+    "play/story/flow.js": "cecf44b0752ac2371f6f3e193c361581bf1a00ce69b460efc44d1a9ab56f60e9",
+    "play/story/handoff.js": "4dbab7fa341520977e4be6638b8da2d81442023d889eeab8f4a8b62b3e6f1aaa",
+    "play/story/pending.js": "3835270982aabc881ec59de620e0fb3351110394a0cf06934a00020f9d8f1e9f",
+    "play/story/store.js": "4ba829c9a868173c54fc0182fa32e276b8c15f3f7b64ef66ccaab1236ed542c3",
+    "play/title-review.js": "8a621eaa224f1c0d337c17d0c9f2c73d1b1a189a2ee95b289865eb1d151c79c5",
+    "play/title-screen.css": "2b9fb8d8d7cd4e1215f368713c4399bc2a56f8dfde46fba6318f7a844149516c",
+    "play/title-screen.js": "7498a592b43a786755a236485e1286cd7c5beb4459fd055e493cd0f11f3cc59b",
+    "play/visual-v2/art-directions.js": "38226f50b9ff65dfc67932e4b4a1da85f3b3d83aefda682d9b0db0932fe9e60f",
+    "play/visual-v2/city-rewards.js": "b08095a45cd2ca0f163d78c6456da0ba9223fd8e93f688f030907e468b507fdb",
+    "play/visual-v2/city-tactics.css": "4184384b1e9ff548003be1d6e5c21d05b0ebb4074b3a0636ee40ee8440fe208a",
+    "play/visual-v2/city-tactics.js": "787a772f782f92353f2c3e6625bb8e4cca3b65d836367317b1c1fec8cc5878af",
+    "play/visual-v2/data.js": "cc712c9fe52939239a1b5f0638565b7b3fd4022090530560f80d0b5faf13c5c6",
+    "play/visual-v2/index.html": "4d72d5867cd6b031106f75c9683dea9ef3b8959358cc7e4595ef5cdddb12373f",
+    "play/visual-v2/network-data.js": "36575768f6fd6b7a49cc2d14c2751d5770898fcb7ac1acca36b14f3a712e086a",
+    "play/visual-v2/network.css": "712008de410b93549c4b0e20df51f2332e8b0d3d05e6dc50f55d8995e34908ce",
+    "play/visual-v2/network.js": "2cecd4ac73cf19d8a3b46e81f0dd8029faa30886444604b2a9d25bd240dc9327",
+    "play/visual-v2/preview.css": "5d149c9228fa623955fb91a345faaf1d31cd9c0a08f86fcc41d2b3b1887d1480",
+    "play/visual-v2/preview.js": "39e624868ed0585912c734bc2135b29a7d848c0cc88c64b93e0ed50dfa3fde3f",
+    "play/visual-v2/shelf-copy.js": "58b327a73582b7b6b8afecac1ea5dd12f612d5547bb3ab35acbd11c41052d842",
+    "play/visual-v2/shelf.css": "4a36a177cf9342f545ccea90a2cf470801ecbef1f86c822e191d3179f3125fe1",
+    "play/visual-v2/shelf.html": "97de7c71be25226603d5319ef5368256f8a1c644ac3daefb9ce50d0771c801ca",
+    "play/visual-v2/shelf.js": "1ddf7881370a223a9c50bc5a2969250c6a98c68a8b7a76c90ce26e064b8fc949",
+    "play/worldmap-v4/camera.js": "1193a86cfb108e72611c1956d8b21c0232f83098ed98f7c2d0d69fa8f079ec45",
+    "play/worldmap-v4/completion-feedback.js": "b1b5dd5ede198572fa7ca7ba3df0b15714493282e918861d889052327aba0da9",
+    "play/worldmap-v4/data.js": "57c7e75fbdc4297b21eb9e6f3eac9b1823032279f99a583aedf5c9165044ef85",
+    "play/worldmap-v4/harbor-castle.css": "476e90572d274672146e54789ddaf1c561f416f3177298c99ea5f620421db0c1",
+    "play/worldmap-v4/harbor-castle.js": "7922519baff271528f66314c69348cd6322989e031a9f37415fef7016b4dd406",
+    "play/worldmap-v4/index.html": "6c0a410829b2bf8a57e150e1dfba3d3d67105ebd134116bf9e74b715df97426a",
+    "play/worldmap-v4/ocean-frame.js": "9609a8c57bafbba73359e8e2526299372a666a3bf4485dd8d139fd1069390f9e",
+    "play/worldmap-v4/text.js": "4b1ebd9e1947fd84a539fa0e0c1ab47dea08abdda4f94637ba731c126acd0e23",
+    "play/worldmap-v4/worldmap.css": "a03bd49a84645f102e89e6f43bfa8eee38222569c368c3ca2957fadf5e06b588",
+    "play/worldmap-v4/worldmap.js": "0c00b030ce26ebca6f19c5007facd0e89e280a3bb08620c7d1ba6d644c505572",
+    "game/index.html": "abcbe0cbc4c663878bf86c95e09e13deddd82f6109a8fb149358cf42c3f883c8",
+    "game3D/art-study/actor-shadow.js": "6471675faa5db8be0f2392951a209699ca5f330db143e644cb1fb98b27ed5404",
+    "game3D/art-study/boot.js": "1474a1b361ff6d81e43db526f7bd0cd82e9889952dff474c76ab95b336077ae1",
+    "game3D/art-study/characters.js": "a53c221731e1ff23e624bd5bff6c4cedb1358e23791536ec258cc62394d48d0d",
+    "game3D/art-study/conditions-court.js": "30cc3c9e0820a67d0607f95c964630699320d01535e1d42277ca09e587149842",
+    "game3D/art-study/environment.js": "0eacd61e1fcbc3f8374f4274a6141c4471e1f2121f81e344664fc24f5d1f3c5d",
+    "game3D/art-study/flora-detail.js": "676e682bba182018e2ab9f6542a489baa0c1fbe3099c41274bf5eb488c527741",
+    "game3D/art-study/grand-architecture.js": "09afd2f07f7eec7ce9dcc53033d8ec7e408cd43936b0ded54f71c11c57a36c26",
+    "game3D/art-study/index.html": "366b6f91ea20bf9e9175d13f7e359bb586b37dba2849f93b134e1ee6db0915c8",
+    "game3D/art-study/lake-gardens.js": "79082add26ffe7d2b1a7d636f5c740168c238c7193fd5ccb233dcf0d6e0ba2ee",
+    "game3D/art-study/landmarks.js": "9104a62d9ff82fc652f72f040c2dc58e867401d63d490b61d9ff8fae31ffcdd4",
+    "game3D/art-study/materials.js": "bbe92c7cb09f54c3eb6836ea6dd01214acf401489d951c50647ed757e1153959",
+    "game3D/art-study/presentation.js": "8f2286127783735503e761876c9127f3ba355a779701b707236a10b8a751ce42",
+    "game3D/art-study/scenic-terrain.js": "ec90869b506b21be1809cb4119cf5326b46e7f6c907613c42f469e410d864a39",
+    "game3D/art-study/terrain-channels.js": "f42555cdb46fd6cb54f7ad53d52d3ac75b624a915e70a582c7a44a237b363fce",
+    "game3D/art-study/world-environment.js": "fb30e6c1fcccc1c8fa7fc2296f60d73af4978f3bf5fe0cfb9b905b829048c8f0",
+    "game3D/art-study/world-study.css": "58e981530c5439b2d22f5310ffae754645f1680f395496f08f4d37a83dda114b",
+    "game3D/boot.js": "78a2118987b533cba771216a0777355261f829a60a1fefb56295877870daad84",
+    "game3D/exploration.css": "626927c4fca2bf0460a2852c78800d51acf8ad5973343fc88607530814d9316d",
+    "game3D/exploration.js": "010ab90aa59041104d78e5949b7d197a408424aa36d8c6e4922e56ffd0529fe5",
+    "game3D/index.html": "f30fec9d098b9f2483501b0e5bbe9f94b33359e054b1ef2b9ecb3b1702d00f28",
+    "game3D/journey.js": "2ed61425c34dc19df46bb4ac8d53da0e3aeaae132d024b75e2de4fccd07cd81a",
+    "game3D/joystick.css": "3d53390def9164a4afbdebd52c01235232a73237e3603cc207ec30dc1bbe2540",
+    "game3D/joystick.js": "0e48fb5f4bbf23cd233aed482116c41588253a3b546a12477b715b83f2eb5f93",
+    "game3D/kitten.js": "e9984f413b428fa4d0b9610a916ed1cda5251bca169f4cc912b07fc96bcf5345",
+    "game3D/preview.css": "4e04b6d4c7121c702adae8ac7475e0c820fdda99444effb99cd43e3494e20594",
+    "game3D/preview.js": "d659c21e71552842d4987004f44382bdaa1257d71671e48bf9388cf9610f8414",
+    "game3D/ruin.js": "b866b32a226b22550b9a375061771bdf6da57e7853caea262fe9a6204ca2f98d",
+    "game3D/running-kitten.js": "d5959f9b5a5ab5a49d060c53ada951cef336223181978d60aab1f74f739c4b23",
+    "game3D/vendor/OrbitControls.js": "b97879c748170baadeb3fb84cea1ffdf4674e283dc06042f34e2acb95a76042c",
+    "game3D/vendor/three.core.min.js": "61ba0df005b05991361d040d8ff670e1aadfd0ce7aeebd1fdb0725957a8957de",
+    "game3D/vendor/three.module.min.js": "e2b5ee6bccd38fd6d8a2428546b83c5f2426d84b152ef82be8055556e3b40eb6",
+    "game3D/walk-cycle.js": "48417d06a398725519d885e80a8de460385c88456f85d3911761b57653190e34",
+    "game3D/walk-ground.js": "4025f6d70d8c7083b58ac37fe938377e46b9cc80db42ec7074b440730ed6bd28",
+    "game3D/world.js": "dca51581f3bb5589b331f0e2ef1b87668f435c93ce07de17ac5c2916f9dbc0dd"
+  },
+  "evidence": {
+    "game3D/review/joy-walk/2d-3d-side-1180x820.png": {
+      "bytes": 1147664,
+      "sha256": "5d2019659b6d1ac4ff9b6052c4a889e401841137b5a94300951b2e5e547f4f8a"
+    },
+    "game3D/review/joy-walk/2d-3d-side-390x844.png": {
+      "bytes": 358220,
+      "sha256": "9658cb9783895f229f0ac9d59c86d4cad5e53b87850b13522c1dc5a093435764"
+    },
+    "game3D/review/joy-walk/2d-3d-side-844x390.png": {
+      "bytes": 451799,
+      "sha256": "dff449d616c9ad7a3d2abc5b9a8f82244ae94e423a19c45da066559e8083ee52"
+    },
+    "game3D/review/joy-walk/2d-dock-1024x768.png": {
+      "bytes": 1328307,
+      "sha256": "668d7430aa299c7312eb098bc20983d392eb576e2719d573fda6bbba2b36969d"
+    },
+    "game3D/review/joy-walk/2d-dock-1180x820.png": {
+      "bytes": 1648744,
+      "sha256": "bf1d5292c4888f851a7a05448c1b96eb26ea9f46d310f1b8b9e44be99588e2d6"
+    },
+    "game3D/review/joy-walk/2d-dock-360x640.png": {
+      "bytes": 373129,
+      "sha256": "0f6ca73321b6c43c583be2f0395980413cd04827e45d3cbbe25f3919878f3caa"
+    },
+    "game3D/review/joy-walk/2d-dock-390x844.png": {
+      "bytes": 547584,
+      "sha256": "9e810003f7fcb2701e3d66b7118164f8d80a372682420bc59d4b46201b9e2be5"
+    },
+    "game3D/review/joy-walk/2d-dock-844x390.png": {
+      "bytes": 546190,
+      "sha256": "ca96bc0a530db4f949f1abdbf03bfc24bcfe7d2d14de30028188756078395a20"
+    },
+    "game3D/review/joy-walk/2d-validation.json": {
+      "bytes": 20531,
+      "sha256": "ace84ea1c9183e626f7d427e9b123bec018d70446ecd91acd115fa9367d03262"
+    },
+    "game3D/review/joy-walk/3d-desktop-half-noncardinal.png": {
+      "bytes": 1151747,
+      "sha256": "40802bd4c91678dc0e6d7a620585b2e786039d303ac6940f1298afa80cb3468a"
+    },
+    "game3D/review/joy-walk/3d-desktop-rest-joystick.png": {
+      "bytes": 1147697,
+      "sha256": "8557749c78a96b26670c8b6ddf55be97dfad3b4c3baee051d2ca345f61a85b37"
+    },
+    "game3D/review/joy-walk/3d-desktop-walking-full.png": {
+      "bytes": 1177265,
+      "sha256": "ebffcac0489f088c7aa13c89493b1453c313ce3c7508b17fce20fa3f1f985ae7"
+    },
+    "game3D/review/joy-walk/3d-native-validation.json": {
+      "bytes": 167120,
+      "sha256": "1987d1655aca0b03725021fcc80147c3831cbbb6fb1f6af448876a15ad57deff"
+    },
+    "game3D/review/joy-walk/3d-phone-analog-held.png": {
+      "bytes": 695212,
+      "sha256": "c1d532cc0beea61899bcd827e49623792b32725f86d81ffbcf3eee0b5a553bf5"
+    },
+    "game3D/review/joy-walk/3d-short-landscape-analog-held.png": {
+      "bytes": 452113,
+      "sha256": "27613f0274404401c763c7896b233a76409c76a9a54366b37baa17286b57c898"
+    },
+    "game3D/review/joy-walk/audio-cases-first-history-landscape.png": {
+      "bytes": 342417,
+      "sha256": "1c76acd0e8e31e283c0d829642ae2bf5de2704abe51430f985f4fd1e040f3282"
+    },
+    "game3D/review/joy-walk/audio-cases-history-first-paragraph.png": {
+      "bytes": 1034890,
+      "sha256": "67f0d0fdcd4639c2e60eabbd006ded5b8d19b53782e7bd029798ce35f451c47b"
+    },
+    "game3D/review/joy-walk/audio-cases-media-failure-fallback.png": {
+      "bytes": 956574,
+      "sha256": "58770fc89319d09fa61d438e990cc37e4dd0e204786ea9c408c3cd6ff6593a5e"
+    },
+    "game3D/review/joy-walk/audio-cases-same-track-train.png": {
+      "bytes": 131944,
+      "sha256": "c56ca332e4ec13a628beba078d6101cca17707787669ed4a7f85b6c2ef7f67f2"
+    },
+    "game3D/review/joy-walk/audio-cases-saved-music-off.png": {
+      "bytes": 1034890,
+      "sha256": "67f0d0fdcd4639c2e60eabbd006ded5b8d19b53782e7bd029798ce35f451c47b"
+    },
+    "game3D/review/joy-walk/audio-cases-start-gate-desktop.png": {
+      "bytes": 946254,
+      "sha256": "a74b5d1e75a4914c2fd34ffe3f93bc7a5d1f1bf20a2d78147080a34d939c142b"
+    },
+    "game3D/review/joy-walk/audio-cases-start-gate-landscape.png": {
+      "bytes": 181409,
+      "sha256": "1b75208e1622935fa1cf5bb88f0042645eba615684ff16ec5cf278faee683b00"
+    },
+    "game3D/review/joy-walk/audio-cases-validation.json": {
+      "bytes": 20746,
+      "sha256": "b6da6dbb0dff2f70ea75bba5d6f738bf44f630c142427a591beff3f263b8d252"
+    },
+    "game3D/review/joy-walk/audio-cpu.json": {
+      "bytes": 1693,
+      "sha256": "fa97876f9e29cc33f606577b1d441ccd53b69166bb6e141c4567eec104ee4668"
+    },
+    "game3D/review/joy-walk/audio-history-first-paragraph.png": {
+      "bytes": 1034890,
+      "sha256": "67f0d0fdcd4639c2e60eabbd006ded5b8d19b53782e7bd029798ce35f451c47b"
+    },
+    "game3D/review/joy-walk/audio-same-track-train.png": {
+      "bytes": 131944,
+      "sha256": "c56ca332e4ec13a628beba078d6101cca17707787669ed4a7f85b6c2ef7f67f2"
+    },
+    "game3D/review/joy-walk/audio-signal.json": {
+      "bytes": 427,
+      "sha256": "889080290be57ab60a0fcf97f049aaa31799d8e6dbc4eefabfad59c95d884720"
+    },
+    "game3D/review/joy-walk/audio-start-gate-desktop.png": {
+      "bytes": 946254,
+      "sha256": "a74b5d1e75a4914c2fd34ffe3f93bc7a5d1f1bf20a2d78147080a34d939c142b"
+    },
+    "game3D/review/joy-walk/audio-validation.json": {
+      "bytes": 9429,
+      "sha256": "00d1ab0022680d5d52c802e638cdc00454f49be274d53e255a825b5b7de9e96b"
+    },
+    "game3D/review/joy-walk/gait-cpu.json": {
+      "bytes": 1319,
+      "sha256": "9307c1d84da02f9e0a3a3a3094864eb778429977c9adeab23da61c410e1f0a07"
+    },
+    "game3D/review/joy-walk/joystick-cpu.json": {
+      "bytes": 835,
+      "sha256": "8d8ff1b6c7528035b69201f98100726d00ac98fd20806631544f0c52ff690b97"
+    },
+    "game3D/review/joy-walk/source-guard.json": {
+      "bytes": 6242,
+      "sha256": "15e584f781c079f060632b6fedfb9f7988e6b311cbeff4155454acee3fd5f689"
+    },
+    "game3D/review/joy-walk/webkit-3d-390x724.png": {
+      "bytes": 341273,
+      "sha256": "c14e705ba79ca33d328c5dbb289486e1a8bd50545d5f1fe7ecfb66f55df8a80f"
+    },
+    "game3D/review/joy-walk/webkit-3d-844x390.png": {
+      "bytes": 449275,
+      "sha256": "0a25a31a4650324a7f212f9a95514c792fa208312f883a702c8df309c289ad09"
+    },
+    "game3D/review/joy-walk/webkit-3d-initial.png": {
+      "bytes": 1161801,
+      "sha256": "461cdfb23dfe4d5c24b8427ecddc1121ffda3cf09cb05336754aec841909c152"
+    },
+    "game3D/review/joy-walk/webkit-3d-native-step.png": {
+      "bytes": 1163638,
+      "sha256": "46b3f73e613c9f7b523fd0f9c43efcd999359f640eec2ad99cca5fbcbc9c82b5"
+    },
+    "game3D/review/joy-walk/webkit-3d-stopped.png": {
+      "bytes": 1167291,
+      "sha256": "db6014ce3808f5886be858f9fc37a917cfc8c0647836f4d65e68c0ba8e10e157"
+    },
+    "game3D/review/joy-walk/webkit-3d-validation.json": {
+      "bytes": 52781,
+      "sha256": "d9363cc753d598bafa399e3da03cc1d9c677c3875887755474cd0fc4afb17c9d"
+    },
+    "game3D/review/joy-walk/webkit-3d-visual-check.json": {
+      "bytes": 1147,
+      "sha256": "1e9cd8fa845bb312c87d4ec50dbcc6d9657f5d969d4bf3508f9c524ba6f9e8d3"
+    }
+  },
+  "verificationSummary": {
+    "flat2DViewports": 5,
+    "minimumChangedControlTouchTargetCSSPx": 44,
+    "compactDockCSSHeight": 51,
+    "native3DPassedCases": 17,
+    "native3DLayouts": 3,
+    "approximateHalfFullWorldUnitsPerEffectiveSecond": [
+      1.7,
+      3.4
+    ],
+    "analogCPUVectorCases": 1092,
+    "gaitCPUPoseSamples": 200,
+    "gaitCPUResetCycles": 1000,
+    "actorMeshes": 37,
+    "geometryUVMaterialsAndPaintUnchanged": true,
+    "firstAudioGestureActualLaunchHasNoMuteAudioFlag": true,
+    "musicAssetSilentLeadIn": false,
+    "webkit3DActualNativeInputPassed": true,
+    "sourceStableAcrossEachRecordedRun": true
+  },
+  "limitations": [
+    "Physical iPhone/iPad Safari, installedPWA, actual speaker routing/output and deviceFPS were not tested.",
+    "Headless Chromium BringToFront did not establish a real window-blur event while captured; this assertion is not counted aspassed. Native release/cancel/lost-capture/modal stops and CPU blur/visibility lifecycle are separate completed checks. Visible WebKit windowblur was not exercised.",
+    "Some component reports predate only the exact cache-query sweep. Bindings above distinguish byte-exact current sources from explicit cohort-normalized equivalence.",
+    "The first4-case audio run used Playwright default process mute and is labelled accordingly; a separate final cold run removes --mute-audio and verifies the actual process command line, while still not claiming physical speaker output."
+  ]
+}

@@ -1,4 +1,4 @@
-import {createWorldGeography} from './world-environment.js?v=integrated-world-1';
+import {createWorldGeography} from './world-environment.js?v=joy-walk-world-1';
 
 /** A continuous sculpted hillside at the original Four Fruits landmark.
  * The original mainland, shoreline, lake holes and anchors are read-only.

@@ -1,0 +1,24 @@
+{
+  "result": "pass",
+  "scope": "CPU radial analog math and reusable component lifecycle fixture; no native browser/Safari/rendering claim",
+  "vectorCases": 1092,
+  "nonCardinalAnalogAngle": 0.8902751021276822,
+  "deadzone": 0.13,
+  "magnitudeHalfInput": 0.565,
+  "componentStops": [
+    "release",
+    "pointercancel",
+    "lostpointercapture",
+    "blur",
+    "disabled",
+    "modal",
+    "visibility",
+    "dispose"
+  ],
+  "sourceSHA256": {
+    "game3D/joystick.js": "cb0a082cfa14b2b2f4f52cfde67f3d91159e6a2b039ebcfbbfa5b8314cda424c",
+    "game3D/joystick.css": "3d53390def9164a4afbdebd52c01235232a73237e3603cc207ec30dc1bbe2540",
+    "game3D/exploration.js": "c96e140ffae10814d22ba24ba9c7b8cc60b8dd1cf7d5dbc7f3d6c3f2f1542e64",
+    "game3D/exploration.css": "626927c4fca2bf0460a2852c78800d51acf8ad5973343fc88607530814d9316d"
+  }
+}
