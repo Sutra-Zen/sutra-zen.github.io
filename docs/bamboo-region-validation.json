@@ -1,0 +1,180 @@
+{
+  "version": 1,
+  "baselineCommit": "c6e61fc11b9cde6f2ad1f4df76d4dee7527678ce",
+  "result": "pass",
+  "scope": "Approved Meditation Bamboo painting made walkable and connected to the existing Wisdom Capital. A physical western exit is reserved for the future Effort Rainforest.",
+  "versions": {
+    "region": "bamboo-region-1",
+    "wisdomGeography": "wisdom-city-3"
+  },
+  "sourceSHA256": {
+    "game25D/bamboo/terrain.js": "b92828bf9fe51215e95baba38d697355d7e1608b56c22fda32314730ed0cae7d",
+    "game25D/bamboo/routes.js": "5e3c5d2eec96217ecc67fcc8a80e4d767b774c340d1c52502d6fc903dfc7d1cd",
+    "game25D/bamboo/occlusion.js": "2f2a49e6bdb382dc0eae225e5252761ffa687582a88a6ca5a994861f1c5e4c3a",
+    "game25D/bamboo/bamboo.css": "cc291bba09bad1e70f467fb6494d681fe9bef85c34fea96b0d16103f71bcb60f",
+    "game25D/bamboo/index.html": "0ecff963692470a1002beff1a8b45241d8fcf2f9a41ea28c5923c79c4114a66b",
+    "game25D/bamboo/geography.js": "22e0d104182c96107d4e08782c59b0158f5ac87d34ce25151723f04f3abc8429",
+    "game25D/bamboo/bamboo.js": "d01f1a36e3d0c97224bc0d2558d574c44fe7ad2da3e5496fa58ba05094035819",
+    "game25D/wisdom/terrain.js": "1ecf13b1c1c69b91683faf39031e74e4d1d7ddc296c5ebfb5ca37e8994a755e2",
+    "game25D/wisdom/routes.js": "519b07614e2025578ee413500d93431f1f8f4d0d865f612d2ca7c382a95a2158",
+    "game25D/wisdom/occlusion.js": "ed58f78b55b4c049ef9b41225f9a24dd914b181b1abc305eefb2c9f91480efae",
+    "game25D/wisdom/wisdom.js": "60326b62b77cabc689d77a52af45efd9ba69c04b24f122184ddd97a6be3a7ea1",
+    "game25D/wisdom/navigation.js": "67ebbc04a697ab86775f22c99f43e18245ed94a0ef5cb0f7089de4b1531bb9bc",
+    "game25D/wisdom/index.html": "f149e47de7303fb4d8fdd31324d0aba166531738c569d7e2333078e286bd3213",
+    "game25D/wisdom/geography.js": "f65ac687c7bd3ca8de8f37e461763e86f6ca2cf0a6c937e968e92aee2dff9e73",
+    "game25D/wisdom/wisdom.css": "9d04196fdc7a78424da721cb4ce7ad68f490fe4f1006305723c4a65dc298e30c",
+    "game25D/region-scene.js": "e389f52a3aaca49f613a326f65eb89f7dbb4548826f642cf974c881a1251f5d0",
+    "game25D/region.css": "e0871b8ed93bd93047c85a21349d523a4050ec809e04d1d2ec2d2d6b38a22c1a",
+    "game25D/regions.js": "ccba11cf635b05224484c87c8cb5ee87f1f6ab444757ca9ef3e78c64da72ad72",
+    "game25D/world/world.js": "0f95f26bab5e6e989dedfacdc1a073902c045f24f9db9416212cab4c92d872d9",
+    "game25D/world/world.css": "8f942a816ed65437d2cb39051b8cfc3de359b55b04cec82d2cb93c8708a23fd2",
+    "game25D/world/index.html": "acbbfcc5cfa4b3d09f41c152e74e539dd5f7d0b562e19f7bc39790b58bcc4e0f"
+  },
+  "art": {
+    "native": [
+      1672,
+      941
+    ],
+    "logical": [
+      2090,
+      1176.25
+    ],
+    "sourceScale": 1.25,
+    "sha256": "d070f8dc8670f9e35bdc1f220a1e6a6f53c18e00c46c59196073d62a7d77fc8c",
+    "provenance": "../game25D/bamboo/assets/provenance.json",
+    "changes": "Imagegen edit removes baked kitten and adds the western dry branch; original approved draft preserved. Not4K."
+  },
+  "bookPolicy": {
+    "landmarks": {
+      "breathing_grove": "anapana",
+      "calm_insight_streams": "anapana",
+      "endeavor_boathouse": "iddhipada",
+      "jhana_water_garden": "four-jhanas"
+    },
+    "readingAlias": {
+      "calm_insight_streams": "breathing_grove"
+    },
+    "mainlineBookCountUnchanged": 14,
+    "localBookCount": 3,
+    "requiredDialogueRewardsEndingFirst": true,
+    "arrivalDoesNotReadOrAward": true
+  },
+  "connections": {
+    "east": "Real walking to Wisdom/Bamboo road mouths, explicit enter or map exit walking; next-chapter auto can walk across and continue.",
+    "west": "Physical dry route and safe endpoint, marked reserved, disabled action and no fabricated destination URL.",
+    "return": "Original25d world gateway uses current-book region; same-book city/shelf returns preserve the visited region and walking position.",
+    "arrival": "Only allowlisted named entry, consumed after successful ready; reload keeps actual position, no repeated entry/auto."
+  },
+  "cachedContinuationFix": {
+    "observed": "After a full bamboo→wisdom→bamboo session with warmed artwork, incoming auto was canceled by initial page/layout lifecycle callbacks without manual input.",
+    "fix": "Unchanged first RO/VV/pageshow no longer cancel intent; real size/scale, persisted return, progress change, blur, manual input and mandatory story still cancel.",
+    "evidence": [
+      "../game25D/bamboo/review/cached-lifecycle-cpu.json",
+      "../game25D/bamboo/review/native-cached-arrival.json"
+    ],
+    "methodLimit": "First load in a new automated session and repeat load with the same session cache; no physical-device cache benchmark claimed."
+  },
+  "verification": [
+    {
+      "kind": "CPU real geometry/gates/planner",
+      "passed": true,
+      "checks": 261,
+      "offCentreFans": 360,
+      "realSolverMotions": 7812,
+      "plannerPaths": 13,
+      "evidence": "../game25D/bamboo/review/terrain-summary.json"
+    },
+    {
+      "kind": "CPU production-origin region whitelist and original world/progress",
+      "passed": true,
+      "pureCases": 68,
+      "worldCases": 42,
+      "evidence": [
+        "../game25D/bamboo/review/regional-pure.json",
+        "../game25D/bamboo/review/world-router.json"
+      ]
+    },
+    {
+      "kind": "CPU controller and lifecycle",
+      "passed": true,
+      "independentEventCases": 27,
+      "cachedLifecycleCases": 24,
+      "evidence": [
+        "../game25D/bamboo/review/controller-events.json",
+        "../game25D/bamboo/review/cached-lifecycle-cpu.json"
+      ]
+    },
+    {
+      "kind": "CPU foreground contours",
+      "passed": true,
+      "masks": 7,
+      "evidence": "../game25D/bamboo/review/occlusion.json"
+    },
+    {
+      "kind": "Actual desktop WebKitGTK native input",
+      "passed": true,
+      "reportCaseCounts": {
+        "tour": 25,
+        "originalDialogueAndWesternRoad": 9,
+        "incomingCacheRegression": 4,
+        "wisdomStairsAndAutowalkRegression": 23
+      },
+      "coverage": [
+        "Analog walking with original gait/paint",
+        "Automatic arrival at all3 original books",
+        "Physical two-way connection and cached cross-region automatic continuation",
+        "City/shelf return and reload position retention",
+        "Original anapana entry, explicit continue, same pending scene after reload",
+        "Physical west road ending with unavailable future exit",
+        "All14 complete can still use map exits",
+        "Original reported wisdom stairs, palace stairs, manual takeover and no fog"
+      ],
+      "evidence": [
+        "../game25D/bamboo/review/native-tour.json",
+        "../game25D/bamboo/review/native-story-west-exit.json",
+        "../game25D/bamboo/review/native-cached-arrival.json",
+        "../game25D/bamboo/review/native-wisdom-regression.json"
+      ]
+    },
+    {
+      "kind": "Chromium viewport/touch emulation",
+      "passed": true,
+      "viewports": [
+        [
+          390,
+          724
+        ],
+        [
+          375,
+          667
+        ],
+        [
+          844,
+          390
+        ],
+        [
+          1180,
+          820
+        ]
+      ],
+      "cases": 8,
+      "consoleErrors": 0,
+      "httpErrors": 0,
+      "hitTargetIssues": 0,
+      "evidence": "../game25D/bamboo/review/chromium-layout.json"
+    }
+  ],
+  "protected": "Original 2D/3D, fourteen readers, authored dialogue, audio, eligibility, original stores and save/backup schemas and PWA inputs are unchanged. Shared controller extraction is confined to game25D.",
+  "newWalkingKeys": [
+    "sutrazen.play.bamboo-position.v1",
+    "sutrazen.play.painted-region.v1"
+  ],
+  "limits": [
+    "Desktop WebKitGTK/Chromium are not physical iPad/iPhone Safari or installed-PWA tests.",
+    "CPU build measurements and software-GPU observations are not device performance guarantees.",
+    "Isolated geometry fixtures use original completed prefixes and authored scenes marked seen; original-entry story fixture specifically leaves anapana entry unseen. No real player save was reset.",
+    "Effort Rainforest is not built; only its dry approach is reserved.",
+    "Regional transitions use named road mouths and a loading handoff, not a claim of a single seamless world canvas."
+  ],
+  "release": "Exact main merge SHA, managed Pages success and normal-TLS public verification are recorded in the release PR."
+}

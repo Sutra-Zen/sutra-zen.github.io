@@ -1,0 +1,401 @@
+{
+  "generatedAt": "2026-12-01T15:36:36.411Z",
+  "scope": "Node VM execution of the actual current world/title controller with minimal DOM, actor/canvas/image and navigation substitutes. Real original eligibility/terrain/module JSON are used. Not browser/visual/device QA.",
+  "sourceHashes": {
+    "world": "0f95f26bab5e6e989dedfacdc1a073902c045f24f9db9416212cab4c92d872d9",
+    "registry": "ccba11cf635b05224484c87c8cb5ee87f1f6ab444757ca9ef3e78c64da72ad72",
+    "worldAfter": "0f95f26bab5e6e989dedfacdc1a073902c045f24f9db9416212cab4c92d872d9",
+    "registryAfter": "ccba11cf635b05224484c87c8cb5ee87f1f6ab444757ca9ef3e78c64da72ad72"
+  },
+  "checks": [
+    {
+      "name": "world-load-progress-prefix-1",
+      "passed": true,
+      "detail": {
+        "completedPrefix": 1,
+        "current": "five-aggregates",
+        "region": "wisdom",
+        "noWrites": true
+      }
+    },
+    {
+      "name": "world-load-progress-prefix-2",
+      "passed": true,
+      "detail": {
+        "completedPrefix": 2,
+        "current": "six-senses",
+        "region": "wisdom",
+        "noWrites": true
+      }
+    },
+    {
+      "name": "world-load-progress-prefix-3",
+      "passed": true,
+      "detail": {
+        "completedPrefix": 3,
+        "current": "twelve-links",
+        "region": "wisdom",
+        "noWrites": true
+      }
+    },
+    {
+      "name": "world-load-progress-prefix-4",
+      "passed": true,
+      "detail": {
+        "completedPrefix": 4,
+        "current": "eightfold-path",
+        "region": "wisdom",
+        "noWrites": true
+      }
+    },
+    {
+      "name": "world-load-progress-prefix-5",
+      "passed": true,
+      "detail": {
+        "completedPrefix": 5,
+        "current": "four-purities-six-recollections",
+        "region": "world",
+        "noWrites": true
+      }
+    },
+    {
+      "name": "world-load-progress-prefix-6",
+      "passed": true,
+      "detail": {
+        "completedPrefix": 6,
+        "current": "mindfulness",
+        "region": "world",
+        "noWrites": true
+      }
+    },
+    {
+      "name": "world-load-progress-prefix-7",
+      "passed": true,
+      "detail": {
+        "completedPrefix": 7,
+        "current": "right-effort",
+        "region": "world",
+        "noWrites": true
+      }
+    },
+    {
+      "name": "world-load-progress-prefix-8",
+      "passed": true,
+      "detail": {
+        "completedPrefix": 8,
+        "current": "anapana",
+        "region": "bamboo",
+        "noWrites": true
+      }
+    },
+    {
+      "name": "world-load-progress-prefix-9",
+      "passed": true,
+      "detail": {
+        "completedPrefix": 9,
+        "current": "iddhipada",
+        "region": "bamboo",
+        "noWrites": true
+      }
+    },
+    {
+      "name": "world-load-progress-prefix-10",
+      "passed": true,
+      "detail": {
+        "completedPrefix": 10,
+        "current": "four-jhanas",
+        "region": "bamboo",
+        "noWrites": true
+      }
+    },
+    {
+      "name": "world-load-progress-prefix-11",
+      "passed": true,
+      "detail": {
+        "completedPrefix": 11,
+        "current": "five-roots-powers",
+        "region": "world",
+        "noWrites": true
+      }
+    },
+    {
+      "name": "world-load-progress-prefix-12",
+      "passed": true,
+      "detail": {
+        "completedPrefix": 12,
+        "current": "seven-factors",
+        "region": "world",
+        "noWrites": true
+      }
+    },
+    {
+      "name": "world-load-progress-prefix-13",
+      "passed": true,
+      "detail": {
+        "completedPrefix": 13,
+        "current": "four-fruits-ten-fetters",
+        "region": "wisdom",
+        "noWrites": true
+      }
+    },
+    {
+      "name": "world-load-progress-prefix-14",
+      "passed": true,
+      "detail": {
+        "completedPrefix": 14,
+        "current": null,
+        "region": "wisdom",
+        "noWrites": true
+      }
+    },
+    {
+      "name": "explicit-full-world-overrides-region-and-visit-1",
+      "passed": true,
+      "detail": {
+        "explicitWorld": true,
+        "lastVisitIgnored": true
+      }
+    },
+    {
+      "name": "explicit-full-world-overrides-region-and-visit-8",
+      "passed": true,
+      "detail": {
+        "explicitWorld": true,
+        "lastVisitIgnored": true
+      }
+    },
+    {
+      "name": "explicit-full-world-overrides-region-and-visit-9",
+      "passed": true,
+      "detail": {
+        "explicitWorld": true,
+        "lastVisitIgnored": true
+      }
+    },
+    {
+      "name": "explicit-full-world-overrides-region-and-visit-10",
+      "passed": true,
+      "detail": {
+        "explicitWorld": true,
+        "lastVisitIgnored": true
+      }
+    },
+    {
+      "name": "explicit-full-world-overrides-region-and-visit-14",
+      "passed": true,
+      "detail": {
+        "explicitWorld": true,
+        "lastVisitIgnored": true
+      }
+    },
+    {
+      "name": "same-book-visit-return-1-bamboo",
+      "passed": true,
+      "detail": {
+        "bookAtVisit": "five-aggregates",
+        "region": "bamboo"
+      }
+    },
+    {
+      "name": "same-book-visit-return-8-wisdom",
+      "passed": true,
+      "detail": {
+        "bookAtVisit": "anapana",
+        "region": "wisdom"
+      }
+    },
+    {
+      "name": "same-book-visit-return-9-wisdom",
+      "passed": true,
+      "detail": {
+        "bookAtVisit": "iddhipada",
+        "region": "wisdom"
+      }
+    },
+    {
+      "name": "same-book-visit-return-14-bamboo",
+      "passed": true,
+      "detail": {
+        "bookAtVisit": null,
+        "region": "bamboo"
+      }
+    },
+    {
+      "name": "changed-current-book-rejects-visit-8",
+      "passed": true,
+      "detail": {
+        "completedPrefix": 8,
+        "previousBook": "right-effort",
+        "actualRegion": "bamboo"
+      }
+    },
+    {
+      "name": "changed-current-book-rejects-visit-9",
+      "passed": true,
+      "detail": {
+        "completedPrefix": 9,
+        "previousBook": "anapana",
+        "actualRegion": "bamboo"
+      }
+    },
+    {
+      "name": "changed-current-book-rejects-visit-10",
+      "passed": true,
+      "detail": {
+        "completedPrefix": 10,
+        "previousBook": "iddhipada",
+        "actualRegion": "bamboo"
+      }
+    },
+    {
+      "name": "changed-current-book-rejects-visit-11",
+      "passed": true,
+      "detail": {
+        "completedPrefix": 11,
+        "previousBook": "four-jhanas",
+        "actualRegion": "world"
+      }
+    },
+    {
+      "name": "changed-current-book-rejects-visit-13",
+      "passed": true,
+      "detail": {
+        "completedPrefix": 13,
+        "previousBook": "seven-factors",
+        "actualRegion": "wisdom"
+      }
+    },
+    {
+      "name": "mandatory-before-visit-and-regional-routing-fresh-train",
+      "passed": true,
+      "detail": {
+        "requiredFirst": true,
+        "target": "/game/?v=painted-world-game-1"
+      }
+    },
+    {
+      "name": "mandatory-before-visit-and-regional-routing-partial-train",
+      "passed": true,
+      "detail": {
+        "requiredFirst": true,
+        "target": "/game/?v=painted-world-game-1#opening"
+      }
+    },
+    {
+      "name": "mandatory-before-visit-and-regional-routing-first-entry",
+      "passed": true,
+      "detail": {
+        "requiredFirst": true,
+        "target": "/game/?v=painted-world-game-1&story=required&focus=current#map"
+      }
+    },
+    {
+      "name": "mandatory-before-visit-and-regional-routing-unread-right-effort-outro",
+      "passed": true,
+      "detail": {
+        "requiredFirst": true,
+        "target": "/game/?v=painted-world-game-1&story=required&focus=current#map"
+      }
+    },
+    {
+      "name": "mandatory-before-visit-and-regional-routing-pending-anapana-entry",
+      "passed": true,
+      "detail": {
+        "requiredFirst": true,
+        "target": "/game/?v=painted-world-game-1&story=required&focus=current#map"
+      }
+    },
+    {
+      "name": "mandatory-before-visit-and-regional-routing-pending-iddhipada-outro",
+      "passed": true,
+      "detail": {
+        "requiredFirst": true,
+        "target": "/game/?v=painted-world-game-1&story=required&focus=current#map"
+      }
+    },
+    {
+      "name": "mandatory-before-visit-and-regional-routing-masked-ending",
+      "passed": true,
+      "detail": {
+        "requiredFirst": true,
+        "target": "/game/?v=painted-world-game-1&story=required&focus=current#map"
+      }
+    },
+    {
+      "name": "mandatory-before-visit-and-regional-routing-pending-ending",
+      "passed": true,
+      "detail": {
+        "requiredFirst": true,
+        "target": "/game/?v=painted-world-game-1&story=required&focus=current#map"
+      }
+    },
+    {
+      "name": "manual-bamboo-early-exploration-only-no-reading-award",
+      "passed": true,
+      "detail": {
+        "navigationOnly": true,
+        "readerOpened": false,
+        "writeKeys": [
+          "sutrazen.play.painted-position.v1"
+        ]
+      }
+    },
+    {
+      "name": "manual-bamboo-rechecks-new-required-checkpoint",
+      "passed": true,
+      "detail": {
+        "newPendingWins": true,
+        "readerOpened": false
+      }
+    },
+    {
+      "name": "last-visit-only-own-cosmetic-key-and-book-stamp",
+      "passed": true,
+      "detail": {
+        "onlyKey": "sutrazen.play.painted-region.v1",
+        "noCollectionStoryWrites": true
+      }
+    },
+    {
+      "name": "secondary-double-streams-original-book-qualification-alias",
+      "passed": true,
+      "detail": {
+        "sameBook": "anapana",
+        "canonicalAccess": "breathing_grove",
+        "noFourthChapter": true
+      }
+    },
+    {
+      "name": "future-bookmark-and-record-do-not-grant-reading",
+      "passed": true,
+      "detail": {
+        "cosmeticDestination": "bamboo",
+        "booksStillLocked": true
+      }
+    },
+    {
+      "name": "shared-original-policies-readers-stores-mode-byte-unchanged",
+      "passed": true,
+      "detail": {
+        "protectedFiles": [
+          "play/map-mode.js",
+          "play/worldmap-v4/data.js",
+          "play/worldmap-v4/text.js",
+          "game3D/journey.js",
+          "play/route/eligibility.js",
+          "play/story/flow.js",
+          "play/story/data.js",
+          "play/story/handoff.js",
+          "play/collection/store.js",
+          "play/collection/reader-bridge.js",
+          "game25D/world/progression.js"
+        ]
+      }
+    }
+  ],
+  "failures": [],
+  "observations": [],
+  "sourcesStable": true,
+  "passed": true,
+  "archiveNote": "Focused task evidence copied from /tmp/bamboo-world-registry-review.json; no test modifies real player saves."
+}

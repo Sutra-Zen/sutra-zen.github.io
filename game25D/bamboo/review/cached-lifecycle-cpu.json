@@ -1,0 +1,45 @@
+{
+  "result": "pass",
+  "sourceAtStart": "e389f52a3aaca49f613a326f65eb89f7dbb4548826f642cf974c881a1251f5d0",
+  "sourceAtEnd": "e389f52a3aaca49f613a326f65eb89f7dbb4548826f642cf974c881a1251f5d0",
+  "sourceChanged": false,
+  "engine": "Node VM with fake DOM, injected dependencies and deterministic CPU movement. No browser, GPU or repository edits.",
+  "cases": [
+    "Ready/API-snapshot/alias-progress-queries/portal-separation",
+    "Named arrival overrides saved position, persists regional point and consumes entry/auto query",
+    "Reserved/invalid arrival cannot override storage, consume query or start auto",
+    "Auto query alone cannot start movement",
+    "Incoming auto delegates newly-required presentation before planning",
+    "All-complete overview portal walks then hands off without auto=next",
+    "Reserved rainforest portal stays disabled and has no fake URL",
+    "Cross-region next-book auto walks to mouth before handing off with next intent",
+    "Alias reads original anapana journey only",
+    "Missing landmark terrain access fails closed for reading",
+    "Fresh direct entry delegates original train gate",
+    "Original Wisdom global, state attribute and protected API field/nested shape retained",
+    "Native keyboard takes over and cancels auto",
+    "Blur stops movement and prevents later frame continuation",
+    "Opening overview cancels auto rather than pausing a hidden continuation",
+    "Journey event interrupts auto and hands off mandatory presentation with inert controls",
+    "Cached first same-size RO/VV and unchanged initial pageshow preserve incoming continuation, before and during auto",
+    "Actual stage ResizeObserver size change still cancels continuation",
+    "Actual visualViewport height change still cancels continuation",
+    "Fractional visualViewport scale gesture still cancels continuation",
+    "Persisted pageshow return still stops auto",
+    "Collection position change on nonpersisted pageshow still refreshes and cancels auto",
+    "Mandatory checkpoint on initial pageshow wins before incoming auto frame",
+    {
+      "test": "Blur between overview-close and deferred portal-auto",
+      "actual": {
+        "active": false,
+        "planning": false,
+        "target": null,
+        "index": 0,
+        "waypoints": 0
+      },
+      "expected": "inactive"
+    }
+  ],
+  "failure": null,
+  "archiveNote": "Focused task evidence copied from /tmp/region-cached-lifecycle-cpu.json; no test modifies real player saves."
+}

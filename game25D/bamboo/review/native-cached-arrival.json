@@ -1,0 +1,1339 @@
+{
+  "result": "pass",
+  "engine": "Actual Linux WebKitGTK; native trusted WebDriver pointer/key input. Not physical iPad/iPhone Safari or installed PWA.",
+  "transport": "Local HTTP 3041; no public HTTPS claim",
+  "acceptInsecureCerts": false,
+  "physicalSafari": false,
+  "installedPWA": false,
+  "fixtureNotice": "Isolated QA profile only. Initial bookmark0 has first-book entry and authored train events seen. Full14 and prefix geometry/return fixtures use all dialogue IDs seen; not a claim of normal narrative completion.",
+  "sourceSHA256": {
+    "game25D/bamboo/terrain.js": "b92828bf9fe51215e95baba38d697355d7e1608b56c22fda32314730ed0cae7d",
+    "game25D/bamboo/routes.js": "5e3c5d2eec96217ecc67fcc8a80e4d767b774c340d1c52502d6fc903dfc7d1cd",
+    "game25D/bamboo/occlusion.js": "2f2a49e6bdb382dc0eae225e5252761ffa687582a88a6ca5a994861f1c5e4c3a",
+    "game25D/bamboo/bamboo.css": "cc291bba09bad1e70f467fb6494d681fe9bef85c34fea96b0d16103f71bcb60f",
+    "game25D/bamboo/index.html": "0ecff963692470a1002beff1a8b45241d8fcf2f9a41ea28c5923c79c4114a66b",
+    "game25D/bamboo/geography.js": "22e0d104182c96107d4e08782c59b0158f5ac87d34ce25151723f04f3abc8429",
+    "game25D/bamboo/bamboo.js": "d01f1a36e3d0c97224bc0d2558d574c44fe7ad2da3e5496fa58ba05094035819",
+    "game25D/bamboo/assets/bamboo-region.png": "d070f8dc8670f9e35bdc1f220a1e6a6f53c18e00c46c59196073d62a7d77fc8c",
+    "game25D/bamboo/assets/bamboo-approved-draft-v1.png": "b6fd2aef3451dbf4cf33fd7c1c1e5e9b02699cadd2528d50702809ff6dab94ba",
+    "game25D/wisdom/terrain.js": "1ecf13b1c1c69b91683faf39031e74e4d1d7ddc296c5ebfb5ca37e8994a755e2",
+    "game25D/wisdom/routes.js": "519b07614e2025578ee413500d93431f1f8f4d0d865f612d2ca7c382a95a2158",
+    "game25D/wisdom/occlusion.js": "ed58f78b55b4c049ef9b41225f9a24dd914b181b1abc305eefb2c9f91480efae",
+    "game25D/wisdom/wisdom.js": "60326b62b77cabc689d77a52af45efd9ba69c04b24f122184ddd97a6be3a7ea1",
+    "game25D/wisdom/navigation.js": "67ebbc04a697ab86775f22c99f43e18245ed94a0ef5cb0f7089de4b1531bb9bc",
+    "game25D/wisdom/index.html": "f149e47de7303fb4d8fdd31324d0aba166531738c569d7e2333078e286bd3213",
+    "game25D/wisdom/geography.js": "f65ac687c7bd3ca8de8f37e461763e86f6ca2cf0a6c937e968e92aee2dff9e73",
+    "game25D/wisdom/wisdom.css": "9d04196fdc7a78424da721cb4ce7ad68f490fe4f1006305723c4a65dc298e30c",
+    "game25D/wisdom/assets/wisdom-capital-coast.png": "eb9448d673921ca7c7ffc64320560997825e20ed16bb0e7030445dedc5e67571",
+    "game25D/wisdom/assets/wisdom-capital.png": "c27caea19cf47aca64f6297b83d6fb7c900825e05fb9dc3dc79ed971649b1ade",
+    "game25D/region-scene.js": "e389f52a3aaca49f613a326f65eb89f7dbb4548826f642cf974c881a1251f5d0",
+    "game25D/region.css": "e0871b8ed93bd93047c85a21349d523a4050ec809e04d1d2ec2d2d6b38a22c1a",
+    "game25D/regions.js": "ccba11cf635b05224484c87c8cb5ee87f1f6ab444757ca9ef3e78c64da72ad72",
+    "game25D/world/world.js": "0f95f26bab5e6e989dedfacdc1a073902c045f24f9db9416212cab4c92d872d9",
+    "game25D/world/index.html": "acbbfcc5cfa4b3d09f41c152e74e539dd5f7d0b562e19f7bc39790b58bcc4e0f",
+    "game25D/world/world.css": "8f942a816ed65437d2cb39051b8cfc3de359b55b04cec82d2cb93c8708a23fd2"
+  },
+  "cases": [
+    {
+      "kind": "ready-wall-seconds",
+      "region": "/game25D/bamboo/",
+      "seconds": 1.786
+    },
+    {
+      "kind": "incoming-auto-cold-then-stop",
+      "samples": [
+        {
+          "position": {
+            "x": 35.338541666666664,
+            "height": 0.0512784961147305,
+            "y": 0.0512784961147305,
+            "z": 18.193268224278878
+          },
+          "projectedFoot": {
+            "x": 1893.125,
+            "y": 896.0047750640374
+          },
+          "autoWalk": {
+            "index": 0,
+            "target": null,
+            "waypoints": 0,
+            "planning": true,
+            "active": false
+          },
+          "selected": "breathing_grove",
+          "currentBookId": "anapana",
+          "totalDistance": 0,
+          "moving": false,
+          "blocked": false,
+          "gait": {
+            "phase": 0.31000000000000005,
+            "weight": 0,
+            "moving": false,
+            "distance": 0,
+            "footLifts": [
+              0,
+              0
+            ]
+          },
+          "surface": {
+            "walkable": true,
+            "pathId": "bamboo-main-road",
+            "kind": "path",
+            "height": 0.0512784961147305,
+            "blockedReason": null,
+            "lockedLandmark": null
+          }
+        },
+        {
+          "position": {
+            "x": 35.07810454688968,
+            "height": 0.0512784961147305,
+            "y": 0.05361949489760931,
+            "z": 18.09044552910761
+          },
+          "projectedFoot": {
+            "x": 1886.8745091253525,
+            "y": 894.2200879969268
+          },
+          "autoWalk": {
+            "index": 0,
+            "target": "breathing_grove",
+            "waypoints": 69,
+            "planning": false,
+            "active": true
+          },
+          "selected": "breathing_grove",
+          "currentBookId": "anapana",
+          "totalDistance": 0.28000000000002373,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.47969696969698417,
+            "weight": 0.5555555555555556,
+            "moving": true,
+            "distance": 0.28000000000002373,
+            "footLifts": [
+              0,
+              0.003411316051618106
+            ]
+          },
+          "surface": {
+            "walkable": true,
+            "pathId": "bamboo-main-road",
+            "kind": "path",
+            "height": 0.05361949489760931,
+            "blockedReason": null,
+            "lockedLandmark": null
+          }
+        },
+        {
+          "position": {
+            "x": 34.32283689953651,
+            "height": 0.0512784961147305,
+            "y": 0.06040839136795756,
+            "z": 17.792259713110905
+          },
+          "projectedFoot": {
+            "x": 1868.7480855888762,
+            "y": 889.044495502306
+          },
+          "autoWalk": {
+            "index": 2,
+            "target": "breathing_grove",
+            "waypoints": 69,
+            "planning": false,
+            "active": true
+          },
+          "selected": "breathing_grove",
+          "currentBookId": "anapana",
+          "totalDistance": 1.092000000000033,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.9718181818182019,
+            "weight": 1,
+            "moving": true,
+            "distance": 1.092000000000033,
+            "footLifts": [
+              0.011727909089089317,
+              0
+            ]
+          },
+          "surface": {
+            "walkable": true,
+            "pathId": "bamboo-main-road",
+            "kind": "path",
+            "height": 0.06040839136795756,
+            "blockedReason": null,
+            "lockedLandmark": null
+          }
+        },
+        {
+          "position": {
+            "x": 33.3279671019885,
+            "height": 0.0512784961147305,
+            "y": 0.06935100671855428,
+            "z": 17.39947701755666
+          },
+          "projectedFoot": {
+            "x": 1844.871210447724,
+            "y": 882.2269909059439
+          },
+          "autoWalk": {
+            "index": 3,
+            "target": "breathing_grove",
+            "waypoints": 69,
+            "planning": false,
+            "active": true
+          },
+          "selected": "breathing_grove",
+          "currentBookId": "anapana",
+          "totalDistance": 2.161600000000072,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.6200606060606497,
+            "weight": 1,
+            "moving": true,
+            "distance": 2.161600000000072,
+            "footLifts": [
+              5.523155986111115e-08,
+              0
+            ]
+          },
+          "surface": {
+            "walkable": true,
+            "pathId": "bamboo-main-road",
+            "kind": "path",
+            "height": 0.06935100671855428,
+            "blockedReason": null,
+            "lockedLandmark": null
+          }
+        },
+        {
+          "position": {
+            "x": 32.704572189017476,
+            "height": 0.0512784961147305,
+            "y": 0.07495453487063869,
+            "z": 17.153355630702748
+          },
+          "projectedFoot": {
+            "x": 1829.9097325364194,
+            "y": 877.9550774404795
+          },
+          "autoWalk": {
+            "index": 5,
+            "target": "breathing_grove",
+            "waypoints": 69,
+            "planning": false,
+            "active": true
+          },
+          "selected": "breathing_grove",
+          "currentBookId": "anapana",
+          "totalDistance": 2.8318215712621746,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.02625549773465119,
+            "weight": 1,
+            "moving": true,
+            "distance": 2.8318215712621746,
+            "footLifts": [
+              0,
+              0
+            ]
+          },
+          "surface": {
+            "walkable": true,
+            "pathId": "bamboo-main-road",
+            "kind": "path",
+            "height": 0.07495453487063869,
+            "blockedReason": null,
+            "lockedLandmark": null
+          }
+        },
+        {
+          "position": {
+            "x": 31.640625,
+            "height": 0.0512784961147305,
+            "y": 0.08451806819749394,
+            "z": 16.733300618620103
+          },
+          "projectedFoot": {
+            "x": 1804.375,
+            "y": 870.6642089576981
+          },
+          "autoWalk": {
+            "index": 7,
+            "target": "breathing_grove",
+            "waypoints": 69,
+            "planning": false,
+            "active": true
+          },
+          "selected": "breathing_grove",
+          "currentBookId": "anapana",
+          "totalDistance": 3.975687749708736,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.7195077270962038,
+            "weight": 1,
+            "moving": true,
+            "distance": 3.975687749708736,
+            "footLifts": [
+              0.11819114080640555,
+              0
+            ]
+          },
+          "surface": {
+            "walkable": true,
+            "pathId": "bamboo-main-road",
+            "kind": "path",
+            "height": 0.08451806819749394,
+            "blockedReason": null,
+            "lockedLandmark": null
+          }
+        },
+        {
+          "position": {
+            "x": 30.65617268724312,
+            "height": 0.0512784961147305,
+            "y": 0.09336704359677503,
+            "z": 16.34463083087272
+          },
+          "projectedFoot": {
+            "x": 1780.7481444938348,
+            "y": 863.9180918440206
+          },
+          "autoWalk": {
+            "index": 9,
+            "target": "breathing_grove",
+            "waypoints": 69,
+            "planning": false,
+            "active": true
+          },
+          "selected": "breathing_grove",
+          "currentBookId": "anapana",
+          "totalDistance": 5.0340877497087195,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.36096227255073954,
+            "weight": 1,
+            "moving": true,
+            "distance": 5.0340877497087195,
+            "footLifts": [
+              0,
+              0.18320393507663088
+            ]
+          },
+          "surface": {
+            "walkable": true,
+            "pathId": "bamboo-main-road",
+            "kind": "path",
+            "height": 0.09336704359677503,
+            "blockedReason": null,
+            "lockedLandmark": null
+          }
+        },
+        {
+          "position": {
+            "x": 29.805783936442673,
+            "height": 0.0512784961147305,
+            "y": 0.10155629759434584,
+            "z": 16.008890428830515
+          },
+          "projectedFoot": {
+            "x": 1760.338814474624,
+            "y": 858.0814120351355
+          },
+          "autoWalk": {
+            "index": 10,
+            "target": "breathing_grove",
+            "waypoints": 69,
+            "planning": false,
+            "active": true
+          },
+          "selected": "breathing_grove",
+          "currentBookId": "anapana",
+          "totalDistance": 5.948353928155352,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.9150629867608195,
+            "weight": 1,
+            "moving": true,
+            "distance": 5.948353928155352,
+            "footLifts": [
+              0.09178160599775766,
+              0
+            ]
+          },
+          "surface": {
+            "walkable": true,
+            "pathId": "bamboo-main-road",
+            "kind": "path",
+            "height": 0.10155629759434584,
+            "blockedReason": null,
+            "lockedLandmark": null
+          }
+        },
+        {
+          "position": {
+            "x": 28.826540366081275,
+            "height": 0.0512784961147305,
+            "y": 0.1142232771482237,
+            "z": 15.622277094986512
+          },
+          "projectedFoot": {
+            "x": 1736.8369687859506,
+            "y": 851.3054004223851
+          },
+          "autoWalk": {
+            "index": 12,
+            "target": "breathing_grove",
+            "waypoints": 69,
+            "planning": false,
+            "active": true
+          },
+          "selected": "breathing_grove",
+          "currentBookId": "anapana",
+          "totalDistance": 7.0011539281554045,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.5531235928214571,
+            "weight": 1,
+            "moving": true,
+            "distance": 7.0011539281554045,
+            "footLifts": [
+              0,
+              0
+            ]
+          },
+          "surface": {
+            "walkable": true,
+            "pathId": "bamboo-main-road",
+            "kind": "path",
+            "height": 0.1142232771482237,
+            "blockedReason": null,
+            "lockedLandmark": null
+          }
+        },
+        {
+          "position": {
+            "x": 28.00740406965416,
+            "height": 0.0512784961147305,
+            "y": 0.12259861593905318,
+            "z": 15.298875416364861
+          },
+          "projectedFoot": {
+            "x": 1717.1776976717,
+            "y": 845.674957729884
+          },
+          "autoWalk": {
+            "index": 14,
+            "target": "breathing_grove",
+            "waypoints": 69,
+            "planning": false,
+            "active": true
+          },
+          "selected": "breathing_grove",
+          "currentBookId": "anapana",
+          "totalDistance": 7.8818201066019435,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.08686067066784453,
+            "weight": 1,
+            "moving": true,
+            "distance": 7.8818201066019435,
+            "footLifts": [
+              0,
+              0
+            ]
+          },
+          "surface": {
+            "walkable": true,
+            "pathId": "bamboo-main-road",
+            "kind": "path",
+            "height": 0.12259861593905318,
+            "blockedReason": null,
+            "lockedLandmark": null
+          }
+        },
+        {
+          "position": {
+            "x": 27.053004951840624,
+            "height": 0.0512784961147305,
+            "y": 0.12620207645878687,
+            "z": 14.73568105376338
+          },
+          "projectedFoot": {
+            "x": 1694.272118844175,
+            "y": 836.0560797069052
+          },
+          "autoWalk": {
+            "index": 15,
+            "target": "breathing_grove",
+            "waypoints": 69,
+            "planning": false,
+            "active": true
+          },
+          "selected": "breathing_grove",
+          "currentBookId": "anapana",
+          "totalDistance": 8.990045163887924,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.7585122205381358,
+            "weight": 1,
+            "moving": true,
+            "distance": 8.990045163887924,
+            "footLifts": [
+              0.18248776469631933,
+              0
+            ]
+          },
+          "surface": {
+            "walkable": true,
+            "pathId": "bamboo-main-road",
+            "kind": "path",
+            "height": 0.12620207645878687,
+            "blockedReason": null,
+            "lockedLandmark": null
+          }
+        },
+        {
+          "position": {
+            "x": 26.280093357558332,
+            "height": 0.0512784961147305,
+            "y": 0.1344282077711757,
+            "z": 14.268606923669042
+          },
+          "projectedFoot": {
+            "x": 1675.7222405814,
+            "y": 827.9899667963348
+          },
+          "autoWalk": {
+            "index": 17,
+            "target": "breathing_grove",
+            "waypoints": 69,
+            "planning": false,
+            "active": true
+          },
+          "selected": "breathing_grove",
+          "currentBookId": "anapana",
+          "totalDistance": 9.893123552279198,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.30583245592678665,
+            "weight": 1,
+            "moving": true,
+            "distance": 9.893123552279198,
+            "footLifts": [
+              0,
+              0.21973893793059252
+            ]
+          },
+          "surface": {
+            "walkable": true,
+            "pathId": "bamboo-main-road",
+            "kind": "path",
+            "height": 0.1344282077711757,
+            "blockedReason": null,
+            "lockedLandmark": null
+          }
+        },
+        {
+          "position": {
+            "x": 25.51021082948266,
+            "height": 0.0512784961147305,
+            "y": 0.14366315085992232,
+            "z": 13.80336327260223
+          },
+          "projectedFoot": {
+            "x": 1657.2450599075837,
+            "y": 819.9377980414087
+          },
+          "autoWalk": {
+            "index": 19,
+            "target": "breathing_grove",
+            "waypoints": 69,
+            "planning": false,
+            "active": true
+          },
+          "selected": "breathing_grove",
+          "currentBookId": "anapana",
+          "totalDistance": 10.792662746474852,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.8510077251362738,
+            "weight": 1,
+            "moving": true,
+            "distance": 10.792662746474852,
+            "footLifts": [
+              0.19566768775599228,
+              0
+            ]
+          },
+          "surface": {
+            "walkable": true,
+            "pathId": "bamboo-main-road",
+            "kind": "path",
+            "height": 0.14366315085992232,
+            "blockedReason": null,
+            "lockedLandmark": null
+          }
+        },
+        {
+          "position": {
+            "x": 24.59351421109988,
+            "height": 0.0512784961147305,
+            "y": 0.15593387959812288,
+            "z": 13.249399172750511
+          },
+          "projectedFoot": {
+            "x": 1635.244341066397,
+            "y": 810.3284743524503
+          },
+          "autoWalk": {
+            "index": 20,
+            "target": "breathing_grove",
+            "waypoints": 69,
+            "planning": false,
+            "active": true
+          },
+          "selected": "breathing_grove",
+          "currentBookId": "anapana",
+          "totalDistance": 11.86374113486617,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.5001461423431337,
+            "weight": 1,
+            "moving": true,
+            "distance": 11.86374113486617,
+            "footLifts": [
+              0,
+              0
+            ]
+          },
+          "surface": {
+            "walkable": true,
+            "pathId": "bamboo-main-road",
+            "kind": "path",
+            "height": 0.15593387959812288,
+            "blockedReason": null,
+            "lockedLandmark": null
+          }
+        }
+      ],
+      "stopped": {
+        "position": {
+          "x": 22.766274345922476,
+          "height": 0.0512784961147305,
+          "y": 0.17777911642828598,
+          "z": 12.356689366793587
+        },
+        "projectedFoot": {
+          "x": 1591.3905843021394,
+          "y": 794.8079606118957
+        },
+        "autoWalk": {
+          "index": 0,
+          "target": null,
+          "waypoints": 0,
+          "planning": false,
+          "active": false
+        },
+        "selected": "breathing_grove",
+        "currentBookId": "anapana",
+        "totalDistance": 13.909219523257473,
+        "moving": false,
+        "blocked": false,
+        "gait": {
+          "phase": 0.739830014095439,
+          "weight": 0,
+          "moving": false,
+          "distance": 13.909219523257473,
+          "footLifts": [
+            0,
+            0
+          ]
+        },
+        "surface": {
+          "walkable": true,
+          "pathId": "bamboo-main-road",
+          "kind": "path",
+          "height": 0.17777911642828598,
+          "blockedReason": null,
+          "lockedLandmark": null
+        }
+      }
+    },
+    {
+      "kind": "ready-wall-seconds",
+      "region": "/game25D/bamboo/",
+      "seconds": 0.152
+    },
+    {
+      "kind": "incoming-auto-cached-then-stop",
+      "samples": [
+        {
+          "position": {
+            "x": 35.338541666666664,
+            "height": 0.0512784961147305,
+            "y": 0.0512784961147305,
+            "z": 18.193268224278878
+          },
+          "projectedFoot": {
+            "x": 1893.125,
+            "y": 896.0047750640374
+          },
+          "autoWalk": {
+            "index": 0,
+            "target": null,
+            "waypoints": 0,
+            "planning": true,
+            "active": false
+          },
+          "selected": "breathing_grove",
+          "currentBookId": "anapana",
+          "totalDistance": 0,
+          "moving": false,
+          "blocked": false,
+          "gait": {
+            "phase": 0.31000000000000005,
+            "weight": 0,
+            "moving": false,
+            "distance": 0,
+            "footLifts": [
+              0,
+              0
+            ]
+          },
+          "surface": {
+            "walkable": true,
+            "pathId": "bamboo-main-road",
+            "kind": "path",
+            "height": 0.0512784961147305,
+            "blockedReason": null,
+            "lockedLandmark": null
+          }
+        },
+        {
+          "position": {
+            "x": 35.07810454688968,
+            "height": 0.0512784961147305,
+            "y": 0.05361949489760931,
+            "z": 18.09044552910761
+          },
+          "projectedFoot": {
+            "x": 1886.8745091253525,
+            "y": 894.2200879969268
+          },
+          "autoWalk": {
+            "index": 0,
+            "target": "breathing_grove",
+            "waypoints": 69,
+            "planning": false,
+            "active": true
+          },
+          "selected": "breathing_grove",
+          "currentBookId": "anapana",
+          "totalDistance": 0.28000000000002373,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.47969696969698417,
+            "weight": 0.5555555555555556,
+            "moving": true,
+            "distance": 0.28000000000002373,
+            "footLifts": [
+              0,
+              0.003411316051618106
+            ]
+          },
+          "surface": {
+            "walkable": true,
+            "pathId": "bamboo-main-road",
+            "kind": "path",
+            "height": 0.05361949489760931,
+            "blockedReason": null,
+            "lockedLandmark": null
+          }
+        },
+        {
+          "position": {
+            "x": 34.08323474934169,
+            "height": 0.0512784961147305,
+            "y": 0.06256211024820645,
+            "z": 17.69766283355331
+          },
+          "projectedFoot": {
+            "x": 1862.9976339842005,
+            "y": 887.4025834005638
+          },
+          "autoWalk": {
+            "index": 2,
+            "target": "breathing_grove",
+            "waypoints": 69,
+            "planning": false,
+            "active": true
+          },
+          "selected": "breathing_grove",
+          "currentBookId": "anapana",
+          "totalDistance": 1.3496000000000625,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.12793939393943177,
+            "weight": 1,
+            "moving": true,
+            "distance": 1.3496000000000625,
+            "footLifts": [
+              0,
+              0.0009464684772355976
+            ]
+          },
+          "surface": {
+            "walkable": true,
+            "pathId": "bamboo-main-road",
+            "kind": "path",
+            "height": 0.06256211024820645,
+            "blockedReason": null,
+            "lockedLandmark": null
+          }
+        },
+        {
+          "position": {
+            "x": 33.2745159377056,
+            "height": 0.0512784961147305,
+            "y": 0.06983146476784009,
+            "z": 17.37837406273857
+          },
+          "projectedFoot": {
+            "x": 1843.5883825049345,
+            "y": 881.8607082435517
+          },
+          "autoWalk": {
+            "index": 4,
+            "target": "breathing_grove",
+            "waypoints": 69,
+            "planning": false,
+            "active": true
+          },
+          "selected": "breathing_grove",
+          "currentBookId": "anapana",
+          "totalDistance": 2.21906617844663,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.6548885929979578,
+            "weight": 1,
+            "moving": true,
+            "distance": 2.21906617844663,
+            "footLifts": [
+              0.017801016175341314,
+              0
+            ]
+          },
+          "surface": {
+            "walkable": true,
+            "pathId": "bamboo-main-road",
+            "kind": "path",
+            "height": 0.06983146476784009,
+            "blockedReason": null,
+            "lockedLandmark": null
+          }
+        },
+        {
+          "position": {
+            "x": 32.197133349075834,
+            "height": 0.0512784961147305,
+            "y": 0.07951576526554595,
+            "z": 16.95301464550805
+          },
+          "projectedFoot": {
+            "x": 1817.73120037782,
+            "y": 874.4777715335142
+          },
+          "autoWalk": {
+            "index": 6,
+            "target": "breathing_grove",
+            "waypoints": 69,
+            "planning": false,
+            "active": true
+          },
+          "selected": "breathing_grove",
+          "currentBookId": "anapana",
+          "totalDistance": 3.3773769640777003,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.356895129744061,
+            "weight": 1,
+            "moving": true,
+            "distance": 3.3773769640777003,
+            "footLifts": [
+              0,
+              0.18855576509946886
+            ]
+          },
+          "surface": {
+            "walkable": true,
+            "pathId": "bamboo-main-road",
+            "kind": "path",
+            "height": 0.07951576526554595,
+            "blockedReason": null,
+            "lockedLandmark": null
+          }
+        },
+        {
+          "position": {
+            "x": 31.401022849805173,
+            "height": 0.0512784961147305,
+            "y": 0.08667178707774222,
+            "z": 16.638703739062557
+          },
+          "projectedFoot": {
+            "x": 1798.6245483953242,
+            "y": 869.0222968559568
+          },
+          "autoWalk": {
+            "index": 7,
+            "target": "breathing_grove",
+            "waypoints": 69,
+            "planning": false,
+            "active": true
+          },
+          "selected": "breathing_grove",
+          "currentBookId": "anapana",
+          "totalDistance": 4.2332877497087535,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.8756289392174268,
+            "weight": 1,
+            "moving": true,
+            "distance": 4.2332877497087535,
+            "footLifts": [
+              0.16134534824771865,
+              0
+            ]
+          },
+          "surface": {
+            "walkable": true,
+            "pathId": "bamboo-main-road",
+            "kind": "path",
+            "height": 0.08667178707774222,
+            "blockedReason": null,
+            "lockedLandmark": null
+          }
+        },
+        {
+          "position": {
+            "x": 30.584077380952372,
+            "height": 0.0512784961147305,
+            "y": 0.09401508879256912,
+            "z": 16.316167017003316
+          },
+          "projectedFoot": {
+            "x": 1779.0178571428569,
+            "y": 863.4240472130299
+          },
+          "autoWalk": {
+            "index": 9,
+            "target": "breathing_grove",
+            "waypoints": 69,
+            "planning": false,
+            "active": true
+          },
+          "selected": "breathing_grove",
+          "currentBookId": "anapana",
+          "totalDistance": 5.11159853533981,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.4079385062665515,
+            "weight": 1,
+            "moving": true,
+            "distance": 5.11159853533981,
+            "footLifts": [
+              0,
+              0.1046574980477236
+            ]
+          },
+          "surface": {
+            "walkable": true,
+            "pathId": "bamboo-main-road",
+            "kind": "path",
+            "height": 0.09401508879256912,
+            "blockedReason": null,
+            "lockedLandmark": null
+          }
+        },
+        {
+          "position": {
+            "x": 29.527529761904752,
+            "height": 0.0512784961147305,
+            "y": 0.10513588491466862,
+            "z": 15.899033415386512
+          },
+          "projectedFoot": {
+            "x": 1753.660714285714,
+            "y": 856.1563290838906
+          },
+          "autoWalk": {
+            "index": 11,
+            "target": "breathing_grove",
+            "waypoints": 69,
+            "planning": false,
+            "active": true
+          },
+          "selected": "breathing_grove",
+          "currentBookId": "anapana",
+          "totalDistance": 6.247509320970884,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.09636928543689915,
+            "weight": 1,
+            "moving": true,
+            "distance": 6.247509320970884,
+            "footLifts": [
+              0,
+              0
+            ]
+          },
+          "surface": {
+            "walkable": true,
+            "pathId": "bamboo-main-road",
+            "kind": "path",
+            "height": 0.10513588491466862,
+            "blockedReason": null,
+            "lockedLandmark": null
+          }
+        },
+        {
+          "position": {
+            "x": 28.582556560737835,
+            "height": 0.0512784961147305,
+            "y": 0.11763674118963999,
+            "z": 15.525950302304082
+          },
+          "projectedFoot": {
+            "x": 1730.981357457708,
+            "y": 849.6127521371038
+          },
+          "autoWalk": {
+            "index": 12,
+            "target": "breathing_grove",
+            "waypoints": 69,
+            "planning": false,
+            "active": true
+          },
+          "selected": "breathing_grove",
+          "currentBookId": "anapana",
+          "totalDistance": 7.2634647137864,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.7120998265372114,
+            "weight": 1,
+            "moving": true,
+            "distance": 7.2634647137864,
+            "footLifts": [
+              0.10472713718446666,
+              0
+            ]
+          },
+          "surface": {
+            "walkable": true,
+            "pathId": "bamboo-main-road",
+            "kind": "path",
+            "height": 0.11763674118963999,
+            "blockedReason": null,
+            "lockedLandmark": null
+          }
+        },
+        {
+          "position": {
+            "x": 27.746202133729376,
+            "height": 0.0512784961147305,
+            "y": 0.12367718841211232,
+            "z": 15.154583387626268
+          },
+          "projectedFoot": {
+            "x": 1710.908851209505,
+            "y": 843.2079368202378
+          },
+          "autoWalk": {
+            "index": 14,
+            "target": "breathing_grove",
+            "waypoints": 69,
+            "planning": false,
+            "active": true
+          },
+          "selected": "breathing_grove",
+          "currentBookId": "anapana",
+          "totalDistance": 8.180975499417492,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.2681669693439348,
+            "weight": 1,
+            "moving": true,
+            "distance": 8.180975499417492,
+            "footLifts": [
+              0,
+              0.19471814972903273
+            ]
+          },
+          "surface": {
+            "walkable": true,
+            "pathId": "bamboo-main-road",
+            "kind": "path",
+            "height": 0.12367718841211232,
+            "blockedReason": null,
+            "lockedLandmark": null
+          }
+        },
+        {
+          "position": {
+            "x": 27.45081018518518,
+            "height": 0.0512784961147305,
+            "y": 0.12468319799023016,
+            "z": 14.976076636758759
+          },
+          "projectedFoot": {
+            "x": 1703.8194444444443,
+            "y": 840.161504254943
+          },
+          "autoWalk": {
+            "index": 15,
+            "target": "breathing_grove",
+            "waypoints": 69,
+            "planning": false,
+            "active": true
+          },
+          "selected": "breathing_grove",
+          "currentBookId": "anapana",
+          "totalDistance": 8.526114693613128,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.47734223855341096,
+            "weight": 1,
+            "moving": true,
+            "distance": 8.526114693613128,
+            "footLifts": [
+              0,
+              0.007629633515099961
+            ]
+          },
+          "surface": {
+            "walkable": true,
+            "pathId": "bamboo-main-road",
+            "kind": "path",
+            "height": 0.12468319799023016,
+            "blockedReason": null,
+            "lockedLandmark": null
+          }
+        },
+        {
+          "position": {
+            "x": 26.53058603094238,
+            "height": 0.0512784961147305,
+            "y": 0.1314234823767293,
+            "z": 14.419980830311617
+          },
+          "projectedFoot": {
+            "x": 1681.7340647426172,
+            "y": 830.6098590583431
+          },
+          "autoWalk": {
+            "index": 17,
+            "target": "breathing_grove",
+            "waypoints": 69,
+            "planning": false,
+            "active": true
+          },
+          "selected": "breathing_grove",
+          "currentBookId": "anapana",
+          "totalDistance": 9.601314693613114,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.12897860218976565,
+            "weight": 1,
+            "moving": true,
+            "distance": 9.601314693613114,
+            "footLifts": [
+              0,
+              0.0012099708147666056
+            ]
+          },
+          "surface": {
+            "walkable": true,
+            "pathId": "bamboo-main-road",
+            "kind": "path",
+            "height": 0.1314234823767293,
+            "blockedReason": null,
+            "lockedLandmark": null
+          }
+        },
+        {
+          "position": {
+            "x": 25.74026686804333,
+            "height": 0.0512784961147305,
+            "y": 0.14090356826666492,
+            "z": 13.942387224214025
+          },
+          "projectedFoot": {
+            "x": 1662.7664048330398,
+            "y": 822.3439444053363
+          },
+          "autoWalk": {
+            "index": 18,
+            "target": "breathing_grove",
+            "waypoints": 69,
+            "planning": false,
+            "active": true
+          },
+          "selected": "breathing_grove",
+          "currentBookId": "anapana",
+          "totalDistance": 10.52473227620008,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.6886256219394422,
+            "weight": 1,
+            "moving": true,
+            "distance": 10.52473227620008,
+            "footLifts": [
+              0.06353591230941096,
+              0
+            ]
+          },
+          "surface": {
+            "walkable": true,
+            "pathId": "bamboo-main-road",
+            "kind": "path",
+            "height": 0.14090356826666492,
+            "blockedReason": null,
+            "lockedLandmark": null
+          }
+        },
+        {
+          "position": {
+            "x": 24.791285708980453,
+            "height": 0.0512784961147305,
+            "y": 0.15306339394902346,
+            "z": 13.368913423815385
+          },
+          "projectedFoot": {
+            "x": 1639.9908570155308,
+            "y": 812.4054122063105
+          },
+          "autoWalk": {
+            "index": 20,
+            "target": "breathing_grove",
+            "waypoints": 69,
+            "planning": false,
+            "active": true
+          },
+          "selected": "breathing_grove",
+          "currentBookId": "anapana",
+          "totalDistance": 11.633532276200071,
+          "moving": true,
+          "blocked": false,
+          "gait": {
+            "phase": 0.3606256219394375,
+            "weight": 1,
+            "moving": true,
+            "distance": 11.633532276200071,
+            "footLifts": [
+              0,
+              0.18365982761609737
+            ]
+          },
+          "surface": {
+            "walkable": true,
+            "pathId": "bamboo-main-road",
+            "kind": "path",
+            "height": 0.15306339394902346,
+            "blockedReason": null,
+            "lockedLandmark": null
+          }
+        }
+      ],
+      "stopped": {
+        "position": {
+          "x": 22.990056818181817,
+          "height": 0.0512784961147305,
+          "y": 0.17593377026010673,
+          "z": 12.428472821164217
+        },
+        "projectedFoot": {
+          "x": 1596.7613636363635,
+          "y": 796.0574827915348
+        },
+        "autoWalk": {
+          "index": 0,
+          "target": null,
+          "waypoints": 0,
+          "planning": false,
+          "active": false
+        },
+        "selected": "breathing_grove",
+        "currentBookId": "anapana",
+        "totalDistance": 13.674878693140444,
+        "moving": false,
+        "blocked": false,
+        "gait": {
+          "phase": 0.5978052685699673,
+          "weight": 0,
+          "moving": false,
+          "distance": 13.674878693140444,
+          "footLifts": [
+            0,
+            0
+          ]
+        },
+        "surface": {
+          "walkable": true,
+          "pathId": "bamboo-main-road",
+          "kind": "path",
+          "height": 0.17593377026010673,
+          "blockedReason": null,
+          "lockedLandmark": null
+        }
+      }
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "/tmp/bamboo-cached-auto-native/incoming-auto-attempt-1.png",
+      "jpeg": "/tmp/bamboo-cached-auto-native/incoming-auto-attempt-1.jpg",
+      "viewport": [
+        1024,
+        730
+      ]
+    },
+    {
+      "file": "/tmp/bamboo-cached-auto-native/incoming-auto-attempt-2.png",
+      "jpeg": "/tmp/bamboo-cached-auto-native/incoming-auto-attempt-2.jpg",
+      "viewport": [
+        1024,
+        730
+      ]
+    }
+  ],
+  "sourceStable": true,
+  "browserClosed": true,
+  "archiveNote": "Focused task evidence copied from /tmp/bamboo-cached-auto-native/validation.json; no test modifies real player saves."
+}

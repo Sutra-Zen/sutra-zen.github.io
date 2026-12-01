@@ -1,0 +1,408 @@
+{
+  "passed": true,
+  "buildMs": 460.649591,
+  "hashes": {
+    "bamboo/terrain.js": "b92828bf9fe51215e95baba38d697355d7e1608b56c22fda32314730ed0cae7d",
+    "bamboo/geography.js": "22e0d104182c96107d4e08782c59b0158f5ac87d34ce25151723f04f3abc8429",
+    "wisdom/terrain.js": "1ecf13b1c1c69b91683faf39031e74e4d1d7ddc296c5ebfb5ca37e8994a755e2",
+    "wisdom/geography.js": "f65ac687c7bd3ca8de8f37e461763e86f6ca2cf0a6c937e968e92aee2dff9e73"
+  },
+  "checks": [
+    {
+      "id": "route-bamboo-main-road-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "route-bamboo-main-road-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "route-woodland-footbridge-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "route-woodland-footbridge-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "route-bamboo-cave-path-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "route-bamboo-cave-path-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "route-future-forest-path-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "route-future-forest-path-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "route-dock-public-stairs-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "route-dock-public-stairs-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "route-dock-public-boardwalk-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "route-dock-public-boardwalk-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "route-stream-stone-bridge-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "route-stream-stone-bridge-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "route-lower-stream-path-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "route-lower-stream-path-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "route-cave-reading-steps-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "route-cave-reading-steps-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "route-dock-reading-platform-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "route-dock-reading-platform-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "route-breathing-stone-steps-false",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "route-breathing-stone-steps-true",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "reject-west-stream",
+      "pass": true,
+      "detail": {
+        "x": -11.25,
+        "z": 3.6460193404931354,
+        "height": 0,
+        "gradient": {
+          "x": 0,
+          "z": 0
+        },
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "slope": 0,
+        "walkable": false,
+        "surfaceId": null,
+        "y": 0,
+        "kind": "water",
+        "pathId": null,
+        "pixel": {
+          "x": 775,
+          "y": 650
+        },
+        "lockedLandmark": null,
+        "gateId": null,
+        "blockedReason": "water"
+      }
+    },
+    {
+      "id": "reject-upper-stream",
+      "pass": true,
+      "detail": {
+        "x": 0.20833333333333334,
+        "z": -13.295080625434563,
+        "height": 0,
+        "gradient": {
+          "x": 0,
+          "z": 0
+        },
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "slope": 0,
+        "walkable": false,
+        "surfaceId": null,
+        "y": 0,
+        "kind": "water",
+        "pathId": null,
+        "pixel": {
+          "x": 1050,
+          "y": 362.5
+        },
+        "lockedLandmark": null,
+        "gateId": null,
+        "blockedReason": "water"
+      }
+    },
+    {
+      "id": "reject-east-stream",
+      "pass": true,
+      "detail": {
+        "x": 24.166666666666668,
+        "z": -2.983106733130747,
+        "height": 0,
+        "gradient": {
+          "x": 0,
+          "z": 0
+        },
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "slope": 0,
+        "walkable": false,
+        "surfaceId": null,
+        "y": 0,
+        "kind": "water",
+        "pathId": null,
+        "pixel": {
+          "x": 1625,
+          "y": 537.5
+        },
+        "lockedLandmark": null,
+        "gateId": null,
+        "blockedReason": "water"
+      }
+    },
+    {
+      "id": "reject-lower-stream",
+      "pass": true,
+      "detail": {
+        "x": -22.708333333333332,
+        "z": 19.850549742684848,
+        "height": 0,
+        "gradient": {
+          "x": 0,
+          "z": 0
+        },
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "slope": 0,
+        "walkable": false,
+        "surfaceId": null,
+        "y": 0,
+        "kind": "water",
+        "pathId": null,
+        "pixel": {
+          "x": 500,
+          "y": 925
+        },
+        "lockedLandmark": null,
+        "gateId": null,
+        "blockedReason": "water"
+      }
+    },
+    {
+      "id": "reject-dock-boat",
+      "pass": true,
+      "detail": {
+        "x": -25.572916666666668,
+        "z": 17.0042714877409,
+        "height": 0,
+        "gradient": {
+          "x": 0,
+          "z": 0
+        },
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "slope": 0,
+        "walkable": false,
+        "surfaceId": null,
+        "y": 0,
+        "kind": "water",
+        "pathId": null,
+        "pixel": {
+          "x": 431.25,
+          "y": 876.6970562748477
+        },
+        "lockedLandmark": null,
+        "gateId": null,
+        "blockedReason": "water"
+      }
+    },
+    {
+      "id": "reject-boathouse-roof",
+      "pass": true,
+      "detail": {
+        "x": -32.083333333333336,
+        "z": 0.7997410855491875,
+        "height": 0,
+        "gradient": {
+          "x": 0,
+          "z": 0
+        },
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "slope": 0,
+        "walkable": false,
+        "surfaceId": null,
+        "y": 0,
+        "kind": "water",
+        "pathId": null,
+        "pixel": {
+          "x": 275,
+          "y": 601.6970562748477
+        },
+        "lockedLandmark": null,
+        "gateId": null,
+        "blockedReason": "water"
+      }
+    },
+    {
+      "id": "reject-cave-rock-wall",
+      "pass": true,
+      "detail": {
+        "x": -20.104166666666668,
+        "z": -19.297345826530417,
+        "height": 2.1,
+        "gradient": {
+          "x": 0,
+          "z": 0
+        },
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "slope": 0,
+        "walkable": false,
+        "surfaceId": null,
+        "y": 2.1,
+        "kind": "water",
+        "pathId": null,
+        "pixel": {
+          "x": 562.5,
+          "y": 225
+        },
+        "lockedLandmark": null,
+        "gateId": null,
+        "blockedReason": "water"
+      }
+    },
+    {
+      "id": "portal-supported-wisdom",
+      "pass": true,
+      "detail": {
+        "id": "wisdom",
+        "label": "前往智慧王都",
+        "routeId": "bamboo-main-road",
+        "point": {
+          "x": 41.614583333333336,
+          "z": 21.618316695651217,
+          "y": 0,
+          "height": 0
+        },
+        "arrival": {
+          "x": 35.338541666666664,
+          "z": 18.193268224278878,
+          "y": 0.0512784961147305,
+          "height": 0.0512784961147305
+        },
+        "available": true
+      }
+    },
+    {
+      "id": "portal-arrival-separated-wisdom",
+      "pass": true,
+      "detail": {
+        "distance": 7.149801118421838
+      }
+    },
+    {
+      "id": "portal-supported-effort",
+      "pass": true,
+      "detail": {
+        "id": "effort",
+        "label": "森林方向",
+        "routeId": "future-forest-path",
+        "point": {
+          "x": -40.9375,
+          "z": -7.804692373897847,
+          "y": 0.8500000000000001,
+          "height": 0.8500000000000001
+        },
+        "arrival": {
+          "x": -31.5625,
+          "z": -6.847151941041064,
+          "y": 0.8498567582556321,
+          "height": 0.8498567582556321
+        },
+        "available": false
+      }
+    },
+    {
+      "id": "portal-arrival-separated-effort",
+      "pass": true,
+      "detail": {
+        "distance": 9.42377359026391
+      }
+    },
+    {
+      "id": "all-route-projected-floor-inverse",
+      "pass": true,
+      "detail": {
+        "points": 66,
+        "worst": 5.195324437323734e-08,
+        "fail": []
+      }
+    }
+  ],
+  "failure": [],
+  "archiveNote": "Focused task evidence copied from /tmp/bamboo-own-focused.json; no test modifies real player saves."
+}

@@ -1,0 +1,172 @@
+{
+  "pass": true,
+  "sourceSHA": "d070f8dc8670f9e35bdc1f220a1e6a6f53c18e00c46c59196073d62a7d77fc8c",
+  "moduleSHA": "2f2a49e6bdb382dc0eae225e5252761ffa687582a88a6ca5a994861f1c5e4c3a",
+  "nativeSize": [
+    1672,
+    941
+  ],
+  "logicalSize": [
+    2090,
+    1176.25
+  ],
+  "sourceScale": 1.25,
+  "projection": {
+    "width": 2090,
+    "height": 1176.25,
+    "sourceScale": 1.25,
+    "origin": {
+      "x": 1045,
+      "y": 588.125
+    },
+    "pixelsPerWorldUnit": 24,
+    "pitch": 0.7853981633974483
+  },
+  "cases": [
+    {
+      "id": "wood-bridge-near-rail-west",
+      "vertices": 13,
+      "holes": 0,
+      "height": 0.66,
+      "sourceFoot": {
+        "x": 613,
+        "y": 428
+      },
+      "inBounds": true,
+      "behind": true,
+      "front": true,
+      "css": "polygon(702.5px 506.25px,758.7"
+    },
+    {
+      "id": "wood-bridge-near-rail-middle",
+      "vertices": 13,
+      "holes": 0,
+      "height": 0.67,
+      "sourceFoot": {
+        "x": 667,
+        "y": 439
+      },
+      "inBounds": true,
+      "behind": true,
+      "front": true,
+      "css": "polygon(767.5px 490px,826.25px"
+    },
+    {
+      "id": "wood-bridge-near-rail-east",
+      "vertices": 13,
+      "holes": 0,
+      "height": 0.59,
+      "sourceFoot": {
+        "x": 714,
+        "y": 455
+      },
+      "inBounds": true,
+      "behind": true,
+      "front": true,
+      "css": "polygon(836.25px 502.5px,888.7"
+    },
+    {
+      "id": "boathouse-front-post-west",
+      "vertices": 11,
+      "holes": 0,
+      "height": 0.1,
+      "sourceFoot": {
+        "x": 177,
+        "y": 634
+      },
+      "inBounds": true,
+      "behind": true,
+      "front": true,
+      "css": "polygon(210px 661.25px,223.75p"
+    },
+    {
+      "id": "boathouse-front-post-east",
+      "vertices": 11,
+      "holes": 0,
+      "height": 0.1,
+      "sourceFoot": {
+        "x": 279,
+        "y": 588
+      },
+      "inBounds": true,
+      "behind": true,
+      "front": true,
+      "css": "polygon(343.75px 636.25px,356."
+    },
+    {
+      "id": "cave-natural-portal-rim",
+      "vertices": 27,
+      "holes": 0,
+      "height": 2,
+      "sourceFoot": {
+        "x": 335,
+        "y": 218
+      },
+      "inBounds": true,
+      "behind": true,
+      "front": true,
+      "css": "polygon(230px 256.25px,235px 2"
+    },
+    {
+      "id": "west-exit-front-bamboo-cane",
+      "vertices": 54,
+      "holes": 0,
+      "height": 0.85,
+      "sourceFoot": {
+        "x": 50,
+        "y": 365
+      },
+      "inBounds": true,
+      "behind": true,
+      "front": true,
+      "css": "polygon(217.5px 0px,211.25px 3"
+    }
+  ],
+  "roomPoints": [
+    {
+      "x": 270,
+      "y": 190,
+      "covered": false
+    },
+    {
+      "x": 300,
+      "y": 180,
+      "covered": false
+    },
+    {
+      "x": 335,
+      "y": 190,
+      "covered": false
+    },
+    {
+      "x": 360,
+      "y": 170,
+      "covered": false
+    },
+    {
+      "x": 380,
+      "y": 190,
+      "covered": false
+    }
+  ],
+  "underRails": [
+    {
+      "x": 600,
+      "y": 411,
+      "covered": false
+    },
+    {
+      "x": 647,
+      "y": 417,
+      "covered": false
+    },
+    {
+      "x": 693,
+      "y": 437,
+      "covered": false
+    }
+  ],
+  "maxDepthError": 2.2737367544323206e-13,
+  "browser": false,
+  "archiveNote": "Focused task evidence copied from /tmp/bamboo-occlusion/validation.json; no test modifies real player saves."
+}
