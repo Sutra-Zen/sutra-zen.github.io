@@ -1,7 +1,7 @@
 // Pure presentation routing. It never grants book access or completion.
-import {routeOrder} from '../route/data.js?v=scenic-game-1';
-import {BOOK_FLOWS,ENDING_EVENTS,ENDING_TRIGGER_ID} from './handoff.js?v=scenic-game-1';
-import {STORY_SCENES,canonicalStoryId} from './data.js?v=scenic-game-1';
+import {routeOrder} from '../route/data.js?v=integrated-game-1';
+import {BOOK_FLOWS,ENDING_EVENTS,ENDING_TRIGGER_ID} from './handoff.js?v=integrated-game-1';
+import {STORY_SCENES,canonicalStoryId} from './data.js?v=integrated-game-1';
 export const ENDING_FINISHED_ID=ENDING_EVENTS.at(-1).id;
 export function getRequiredStoryEvent(saved,seenIds=[],pending=null,{includeEntry=true}={}){
  const done=new Set(saved?.completed||[]),seen=new Set(seenIds.map(canonicalStoryId));

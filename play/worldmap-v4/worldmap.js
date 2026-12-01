@@ -1,28 +1,31 @@
-import {store} from '../collection/store.js?v=scenic-game-1';
-import {routeStatus,routeBooks} from '../route/selectors.js?v=scenic-game-1';
-import {canStartGameBook,canReviewGameBook,getGameBookAccess} from '../route/eligibility.js?v=scenic-game-1';
-import {routeMetadata} from '../route/metadata.js?v=scenic-game-1';
-import {initializeGameShell,GAME_URLS} from '../game-shell.js?v=scenic-game-1';
-import {initializeTitleScreen} from '../title-screen.js?v=scenic-game-1';
-import {initializeTrainOpening} from '../opening/opening.js?v=scenic-game-1';
-import {createMapCamera} from './camera.js?v=scenic-game-1';
-import {initializeStoryDialogue} from '../story/dialogue.js?v=scenic-game-1';
-import {storyStore} from '../story/store.js?v=scenic-game-1';
-import {pendingStory} from '../story/pending.js?v=scenic-game-1';
-import {consumeFirstCompletionReceipt} from '../story/completion-receipt.js?v=scenic-game-1';
-import {getRequiredStoryEvent,ENDING_FINISHED_ID} from '../story/flow.js?v=scenic-game-1';
-import {BOOK_FLOWS,ENDING_EVENTS} from '../story/handoff.js?v=scenic-game-1';
-import {initializeJourneyEnding} from '../ending/ending.js?v=scenic-game-1';
-import {initializeDoubtStage} from '../story/doubt-stage.js?v=scenic-game-1';
-import {STORY_UI,STORY_SCENES} from '../story/data.js?v=scenic-game-1';
-import {compactCompletionFeedback} from './completion-feedback.js?v=scenic-game-1';
-import {WORLD,LANDMARKS,MEMBERS,NODES,EDGES,GEOGRAPHIC_ROAD,MAP_CONNECTIONS,conceptAnchor,sourceGroupAnchor,PRIMARY_BOOK_LANDMARK} from './data.js?v=scenic-game-1';
-import {T} from './text.js?v=scenic-game-1';
+import {store} from '../collection/store.js?v=integrated-game-1';
+import {routeStatus,routeBooks} from '../route/selectors.js?v=integrated-game-1';
+import {canStartGameBook,canReviewGameBook,getGameBookAccess} from '../route/eligibility.js?v=integrated-game-1';
+import {routeMetadata} from '../route/metadata.js?v=integrated-game-1';
+import {initializeGameShell,GAME_URLS} from '../game-shell.js?v=integrated-game-1';
+import {initializeTitleScreen} from '../title-screen.js?v=integrated-game-1';
+import {initializeTrainOpening} from '../opening/opening.js?v=integrated-game-1';
+import {createMapCamera} from './camera.js?v=integrated-game-1';
+import {initializeStoryDialogue} from '../story/dialogue.js?v=integrated-game-1';
+import {storyStore} from '../story/store.js?v=integrated-game-1';
+import {pendingStory} from '../story/pending.js?v=integrated-game-1';
+import {consumeFirstCompletionReceipt} from '../story/completion-receipt.js?v=integrated-game-1';
+import {getRequiredStoryEvent,ENDING_FINISHED_ID} from '../story/flow.js?v=integrated-game-1';
+import {BOOK_FLOWS,ENDING_EVENTS} from '../story/handoff.js?v=integrated-game-1';
+import {initializeJourneyEnding} from '../ending/ending.js?v=integrated-game-1';
+import {initializeDoubtStage} from '../story/doubt-stage.js?v=integrated-game-1';
+import {STORY_UI,STORY_SCENES} from '../story/data.js?v=integrated-game-1';
+import {compactCompletionFeedback} from './completion-feedback.js?v=integrated-game-1';
+import {WORLD,LANDMARKS,MEMBERS,NODES,EDGES,GEOGRAPHIC_ROAD,MAP_CONNECTIONS,conceptAnchor,sourceGroupAnchor,PRIMARY_BOOK_LANDMARK} from './data.js?v=integrated-game-1';
+import {T} from './text.js?v=integrated-game-1';
+import {getMapMode,getMapURL,setMapMode} from '../map-mode.js?v=integrated-game-1';
 
 const $=s=>document.querySelector(s);
 const books=new Map(routeBooks.map(b=>[b.id,b]));
 const nodes=new Map(NODES.map(n=>[n.id,n]));
 const params=new URLSearchParams(location.search);
+// The explicit 2D fallback must not send a failed WebGL browser back into 3D.
+if(params.get('mapMode')==='2d')setMapMode('2d');
 const gameEntry=/^\/game(?:\/|$)/.test(location.pathname);
 const catalogURL=new URL('../collection/catalog.js',import.meta.url);
 const asset=p=>new URL(p,import.meta.url).href;
@@ -65,6 +68,7 @@ function syncDoubtStage(){
 }
 function returnToFreeMap(){
  clearCompletionNotice();render();
+ if(resumeEntryStory({includeEntry:false})||returnToPreferredMap())return;
  const book=currentBook();if(book){const l=landmarkFor(book.id);selected=l.id;camera?.focus({x:l.x,y:l.y});}
  $('[data-wm-next]').focus({preventScroll:true});
 }
@@ -95,7 +99,7 @@ function recoverMapExploration(){
  if(camera.getState().overview){const l=landmarkFor(currentBook()?.id||'four-truths');selected=l.id;camera.focus({x:l.x,y:l.y});render();}
 }
 function mapInsets(){
- const bottom=$('.game-dock').getBoundingClientRect().height;
+ const bottom=parseFloat(getComputedStyle(document.body).getPropertyValue('--game-dock-height'))||0;
  const panel=$('.story-dialogue'),top=activeStoryScene?.doubtState&&panel&&!panel.hidden?Math.max(0,panel.getBoundingClientRect().bottom+8):0;
  return {top:Math.min(top,Math.max(0,innerHeight-bottom-100)),left:0,right:0,bottom};
 }
@@ -190,7 +194,7 @@ function openReader(id,{bypassStory=false}={}){
  if(!a.canReview&&!bypassStory&&resumeEntryStory({includeEntry:true}))return;
  if(a.canStart)routeMetadata.markOpened(id);
  const u=new URL(b.reader,catalogURL);
- u.searchParams.set('collection','1');u.searchParams.set('collectionReturn','game');u.searchParams.set('collectionStory','scenic-game-1');
+ u.searchParams.set('collection','1');u.searchParams.set('collectionReturn','game');u.searchParams.set('collectionStory','integrated-game-1');
  if(a.canReview)u.searchParams.set('collectionReview','1');
  u.searchParams.set('collectionPage',String(a.canReview&&a.resumePosition===b.totalSteps-1?0:(a.resumePosition??0)));
  location.assign(u.href);
@@ -213,10 +217,16 @@ function completedFeedback(id){
  if(!ids.length||storyStore.hasSeen(ids.at(-1)))return false;
  dialog.close();return story.show(ids[0],{context:'chapter-outro'});
 }
-function clearCompletionNotice(){history.replaceState(null,'',GAME_URLS.map);}
+function clearCompletionNotice(){history.replaceState(null,'',GAME_URLS.map2D);}
+function returnToPreferredMap(){
+ if(getMapMode()!=='3d'||story.isOpen||ending.isPlaying||opening.isPlaying||document.querySelector('dialog[open]'))return false;
+ // The original presentation engine owns pending dialogue, rewards and ending.
+ if(getRequiredStoryEvent(store.get(),storyStore.get().seenSceneIds,pendingStory.get(),{includeEntry:false}))return false;
+ window.SutraZenGameMusic?.prepareNavigation?.();location.replace(getMapURL('3d'));return true;
+}
 function activateMap(){
  $('#game-content').hidden=false;shell.setVisible(true);
- if(active){camera?.refresh();recoverMapExploration();if(!story.isOpen)resumeEntryStory();return;}
+ if(active){camera?.refresh();recoverMapExploration();if(!story.isOpen&&!resumeEntryStory())returnToPreferredMap();return;}
  active=true;mountWorld();render();
  const book=currentBook(),l=book?landmarkFor(book.id):landmarkFor('four-truths');
  camera=createMapCamera($('.wm-viewport'),$('.wm-world'),{width:WORLD.width,height:WORLD.height,initialCenter:{x:l.x,y:l.y},getInsets:mapInsets});
@@ -243,10 +253,12 @@ function activateMap(){
  });
  if(params.get('focus')==='current')locateNext();
  consumeFirstCompletionReceipt();
- if(completed){const id=completed;completed=null;history.replaceState(null,'',GAME_URLS.map);if(!pendingStory.get())completedFeedback(id);}
+ if(completed){const id=completed;completed=null;history.replaceState(null,'',GAME_URLS.map2D);if(!pendingStory.get())completedFeedback(id);}
  const requestedStory=params.get('story')==='required';
  if(requestedStory){params.delete('story');const clean=new URL(location.href);clean.searchParams.delete('story');history.replaceState(null,'',clean);}
  if(!story.isOpen)resumeEntryStory({includeEntry:requestedStory});
+ if(!story.isOpen&&params.get('enterBook')===currentBook()?.id){openReader(currentBook().id,{bypassStory:true});return;}
+ if(returnToPreferredMap())return;
  let taught=false;try{taught=sessionStorage.getItem('sutrazen.play.map-tip.v1')==='1';}catch{}
  if(!taught){
   const tip=document.createElement('p');tip.className='wm-once-tip';tip.textContent=T.cameraTip;$('#wm-host').append(tip);
@@ -284,7 +296,7 @@ document.addEventListener('click',e=>{
 for(const event of ['sutrazen:collection-progress','sutrazen:route-metadata'])window.addEventListener(event,()=>{if(active)render();});
 // Reset restarts at the title: do not consume the arrival before its train scene.
 window.addEventListener('sutrazen:journey-state',event=>{ending.cancel();story.close();dialog.close();toolsDialog.close();completed=null;if(new URL(location.href).searchParams.has('completed'))clearCompletionNotice();if(active){render();locateNext();const saved=store.get();if(event.detail?.reason!=='reset')resumeEntryStory();}});
-window.addEventListener('pageshow',()=>{if(active){render();camera?.refresh();recoverMapExploration();if(!story.isOpen)resumeEntryStory();}});
+window.addEventListener('pageshow',()=>{if(active){render();camera?.refresh();recoverMapExploration();if(!story.isOpen&&!resumeEntryStory())returnToPreferredMap();}});
 const alias=location.hash==='#city'?'city':location.hash==='#shelf'?'shelf':null;
 if(alias)location.replace(GAME_URLS[alias]);
 else initializeTitleScreen({shell,opening,enabled:gameEntry,onEnterMap:activateMap});

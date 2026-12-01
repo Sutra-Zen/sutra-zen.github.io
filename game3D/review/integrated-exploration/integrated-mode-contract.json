@@ -1,0 +1,15 @@
+{
+  "result": "pass",
+  "environment": "Node VM contract tests; no browser/physical Safari claim",
+  "checks": [
+    "Separate persistent mode preference and invalid-value fallback",
+    "Local-storage-denied session preference survives fresh document realm",
+    "Both-storage-denied memory preference",
+    "Preference reloaded into fresh realm and cross-tab notification",
+    "Dynamic GAME_URLS.map/NAV_ITEMS without stale captured mode",
+    "Original title anchor becomes non-bypass button",
+    "Both suitability descriptions and settings note",
+    "3D selection waits for original train completion before onEnterMap",
+    "Reading/story raw fixture bytes preserved"
+  ]
+}

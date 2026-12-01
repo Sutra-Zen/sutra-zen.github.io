@@ -1,0 +1,320 @@
+{
+  "result": "pass",
+  "scope": "Pure original presentation graph and required-event functions; no DOM navigation/browser/3D rendering claim",
+  "sourceStable": true,
+  "sourceSHA256": {
+    "play/story/flow.js": "dd5f44993b2e9a037bc3afaac74a5a3486bd22caa0da7cf5a4bfbf406524cdfe",
+    "play/story/data.js": "61b21b7a12f390742249292b686838660f4a7a62c0daeae982aa183717ac0520",
+    "play/story/handoff.js": "4dbab7fa341520977e4be6638b8da2d81442023d889eeab8f4a8b62b3e6f1aaa",
+    "play/route/data.js": "40085cfcc88b7062d11add91a3c111d50fe5a8c16d2c447fadd234fa4a072326"
+  },
+  "cases": [
+    {
+      "case": "explicit-current-reader-needs-enterBook",
+      "book": "four-truths",
+      "authoredEntryLines": 4,
+      "requiredScene": null
+    },
+    {
+      "case": "entry-checkpoint-and-original-terminal",
+      "book": "four-truths",
+      "checkpoint": "four-truths.doubt-at-gate.02",
+      "terminalAction": "enter-book"
+    },
+    {
+      "case": "reward-checkpoint-before-free-map",
+      "book": "four-truths",
+      "reward": "reward.four-truths",
+      "nextEntryAutomatic": false
+    },
+    {
+      "case": "explicit-current-reader-needs-enterBook",
+      "book": "five-aggregates",
+      "authoredEntryLines": 5,
+      "requiredScene": null
+    },
+    {
+      "case": "free-map-does-not-open-next-entry",
+      "book": "five-aggregates",
+      "requiredScene": null
+    },
+    {
+      "case": "entry-checkpoint-and-original-terminal",
+      "book": "five-aggregates",
+      "checkpoint": "five-aggregates.aside-ill-will.01",
+      "terminalAction": "enter-book"
+    },
+    {
+      "case": "reward-checkpoint-before-free-map",
+      "book": "five-aggregates",
+      "reward": "reward.five-aggregates",
+      "nextEntryAutomatic": false
+    },
+    {
+      "case": "explicit-current-reader-needs-enterBook",
+      "book": "six-senses",
+      "authoredEntryLines": 0,
+      "requiredScene": null
+    },
+    {
+      "case": "free-map-does-not-open-next-entry",
+      "book": "six-senses",
+      "requiredScene": null
+    },
+    {
+      "case": "reward-checkpoint-before-free-map",
+      "book": "six-senses",
+      "reward": "reward.six-senses",
+      "nextEntryAutomatic": false
+    },
+    {
+      "case": "explicit-current-reader-needs-enterBook",
+      "book": "twelve-links",
+      "authoredEntryLines": 0,
+      "requiredScene": null
+    },
+    {
+      "case": "free-map-does-not-open-next-entry",
+      "book": "twelve-links",
+      "requiredScene": null
+    },
+    {
+      "case": "reward-checkpoint-before-free-map",
+      "book": "twelve-links",
+      "reward": "reward.twelve-links",
+      "nextEntryAutomatic": false
+    },
+    {
+      "case": "explicit-current-reader-needs-enterBook",
+      "book": "eightfold-path",
+      "authoredEntryLines": 1,
+      "requiredScene": null
+    },
+    {
+      "case": "free-map-does-not-open-next-entry",
+      "book": "eightfold-path",
+      "requiredScene": null
+    },
+    {
+      "case": "entry-checkpoint-and-original-terminal",
+      "book": "eightfold-path",
+      "checkpoint": "eightfold-path.enter.01",
+      "terminalAction": "enter-book"
+    },
+    {
+      "case": "reward-checkpoint-before-free-map",
+      "book": "eightfold-path",
+      "reward": "reward.eightfold-path",
+      "nextEntryAutomatic": false
+    },
+    {
+      "case": "explicit-current-reader-needs-enterBook",
+      "book": "four-purities-six-recollections",
+      "authoredEntryLines": 2,
+      "requiredScene": null
+    },
+    {
+      "case": "free-map-does-not-open-next-entry",
+      "book": "four-purities-six-recollections",
+      "requiredScene": null
+    },
+    {
+      "case": "entry-checkpoint-and-original-terminal",
+      "book": "four-purities-six-recollections",
+      "checkpoint": "four-purities-six-recollections.enter.02",
+      "terminalAction": "enter-book"
+    },
+    {
+      "case": "reward-checkpoint-before-free-map",
+      "book": "four-purities-six-recollections",
+      "reward": "reward.four-purities-six-recollections",
+      "nextEntryAutomatic": false
+    },
+    {
+      "case": "explicit-current-reader-needs-enterBook",
+      "book": "mindfulness",
+      "authoredEntryLines": 5,
+      "requiredScene": null
+    },
+    {
+      "case": "free-map-does-not-open-next-entry",
+      "book": "mindfulness",
+      "requiredScene": null
+    },
+    {
+      "case": "entry-checkpoint-and-original-terminal",
+      "book": "mindfulness",
+      "checkpoint": "mindfulness.aside-restlessness.01",
+      "terminalAction": "enter-book"
+    },
+    {
+      "case": "reward-checkpoint-before-free-map",
+      "book": "mindfulness",
+      "reward": "reward.mindfulness",
+      "nextEntryAutomatic": false
+    },
+    {
+      "case": "explicit-current-reader-needs-enterBook",
+      "book": "right-effort",
+      "authoredEntryLines": 1,
+      "requiredScene": null
+    },
+    {
+      "case": "free-map-does-not-open-next-entry",
+      "book": "right-effort",
+      "requiredScene": null
+    },
+    {
+      "case": "entry-checkpoint-and-original-terminal",
+      "book": "right-effort",
+      "checkpoint": "right-effort.enter.01",
+      "terminalAction": "enter-book"
+    },
+    {
+      "case": "reward-checkpoint-before-free-map",
+      "book": "right-effort",
+      "reward": "reward.right-effort",
+      "nextEntryAutomatic": false
+    },
+    {
+      "case": "explicit-current-reader-needs-enterBook",
+      "book": "anapana",
+      "authoredEntryLines": 4,
+      "requiredScene": null
+    },
+    {
+      "case": "free-map-does-not-open-next-entry",
+      "book": "anapana",
+      "requiredScene": null
+    },
+    {
+      "case": "entry-checkpoint-and-original-terminal",
+      "book": "anapana",
+      "checkpoint": "anapana.aside-sloth.01",
+      "terminalAction": "enter-book"
+    },
+    {
+      "case": "reward-checkpoint-before-free-map",
+      "book": "anapana",
+      "reward": "reward.anapana",
+      "nextEntryAutomatic": false
+    },
+    {
+      "case": "explicit-current-reader-needs-enterBook",
+      "book": "iddhipada",
+      "authoredEntryLines": 1,
+      "requiredScene": null
+    },
+    {
+      "case": "free-map-does-not-open-next-entry",
+      "book": "iddhipada",
+      "requiredScene": null
+    },
+    {
+      "case": "entry-checkpoint-and-original-terminal",
+      "book": "iddhipada",
+      "checkpoint": "iddhipada.enter.01",
+      "terminalAction": "enter-book"
+    },
+    {
+      "case": "reward-checkpoint-before-free-map",
+      "book": "iddhipada",
+      "reward": "reward.iddhipada",
+      "nextEntryAutomatic": false
+    },
+    {
+      "case": "explicit-current-reader-needs-enterBook",
+      "book": "four-jhanas",
+      "authoredEntryLines": 1,
+      "requiredScene": null
+    },
+    {
+      "case": "free-map-does-not-open-next-entry",
+      "book": "four-jhanas",
+      "requiredScene": null
+    },
+    {
+      "case": "entry-checkpoint-and-original-terminal",
+      "book": "four-jhanas",
+      "checkpoint": "four-jhanas.enter.01",
+      "terminalAction": "enter-book"
+    },
+    {
+      "case": "reward-checkpoint-before-free-map",
+      "book": "four-jhanas",
+      "reward": "reward.four-jhanas",
+      "nextEntryAutomatic": false
+    },
+    {
+      "case": "explicit-current-reader-needs-enterBook",
+      "book": "five-roots-powers",
+      "authoredEntryLines": 1,
+      "requiredScene": null
+    },
+    {
+      "case": "free-map-does-not-open-next-entry",
+      "book": "five-roots-powers",
+      "requiredScene": null
+    },
+    {
+      "case": "entry-checkpoint-and-original-terminal",
+      "book": "five-roots-powers",
+      "checkpoint": "five-roots-powers.enter.01",
+      "terminalAction": "enter-book"
+    },
+    {
+      "case": "reward-checkpoint-before-free-map",
+      "book": "five-roots-powers",
+      "reward": "reward.five-roots-powers",
+      "nextEntryAutomatic": false
+    },
+    {
+      "case": "explicit-current-reader-needs-enterBook",
+      "book": "seven-factors",
+      "authoredEntryLines": 1,
+      "requiredScene": null
+    },
+    {
+      "case": "free-map-does-not-open-next-entry",
+      "book": "seven-factors",
+      "requiredScene": null
+    },
+    {
+      "case": "entry-checkpoint-and-original-terminal",
+      "book": "seven-factors",
+      "checkpoint": "seven-factors.enter.01",
+      "terminalAction": "enter-book"
+    },
+    {
+      "case": "reward-checkpoint-before-free-map",
+      "book": "seven-factors",
+      "reward": "reward.seven-factors",
+      "nextEntryAutomatic": false
+    },
+    {
+      "case": "explicit-current-reader-needs-enterBook",
+      "book": "four-fruits-ten-fetters",
+      "authoredEntryLines": 1,
+      "requiredScene": null
+    },
+    {
+      "case": "free-map-does-not-open-next-entry",
+      "book": "four-fruits-ten-fetters",
+      "requiredScene": null
+    },
+    {
+      "case": "entry-checkpoint-and-original-terminal",
+      "book": "four-fruits-ten-fetters",
+      "checkpoint": "four-fruits-ten-fetters.enter.01",
+      "terminalAction": "enter-book"
+    },
+    {
+      "case": "all-complete-masked-explicit-ending-gate",
+      "masked": "four-fruits-ten-fetters.ending-mara.01",
+      "explicitAction": "start-ending",
+      "allowMapReturn": false,
+      "firstEnding": "four-fruits-ten-fetters.ending-mara.02",
+      "finishedScene": "four-fruits-ten-fetters.ending-verse.01"
+    }
+  ]
+}

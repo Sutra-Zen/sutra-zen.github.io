@@ -1,6 +1,6 @@
-import { BOOKS, store } from './progress.js?v=scenic-game-1';
-import { t } from './i18n.js?v=scenic-game-1';
-import { renderCity } from './city.js?v=scenic-game-1';
+import { BOOKS, store } from './progress.js?v=integrated-game-1';
+import { t } from './i18n.js?v=integrated-game-1';
+import { renderCity } from './city.js?v=integrated-game-1';
 const app = document.querySelector('#journey-app');
 const dialog = document.querySelector('#journey-dialog');
 const body = document.querySelector('#dialog-body');

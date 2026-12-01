@@ -1,6 +1,8 @@
-import {T} from '../../play/worldmap-v4/text.js?v=scenic-game-1';
-import {createWorldGeography} from './world-environment.js?v=scenic-world-1';
-import {buildGrandArchitecture} from './grand-architecture.js?v=scenic-world-1';
+import {T} from '../../play/worldmap-v4/text.js?v=integrated-game-1';
+import {createWorldGeography} from './world-environment.js?v=integrated-world-1';
+import {buildGrandArchitecture} from './grand-architecture.js?v=integrated-world-1';
+import {buildLakeGarden} from './lake-gardens.js?v=integrated-world-1';
+import {buildConditionsCourt} from './conditions-court.js?v=integrated-world-1';
 
 /** Complete-map architecture for the opt-in study. All models are true volume;
  * the original map IDs/1600×900 coordinates remain the authority. Geometry is
@@ -10,7 +12,7 @@ export function createWorldLandmarks(THREE,{world,landmarks,phone=false,scenicTe
   const group=new THREE.Group();group.name='手繪山海・完整地標建築';group.userData.artLandmarks=true;
   const V=(x=0,y=0,z=0)=>new THREE.Vector3(x,y,z),M=new THREE.Matrix4(),N=new THREE.Matrix3(),dummy=new THREE.Object3D();
   let seed=73291;const rnd=()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296;};
-  const batches=new Map(),stats={},anchors={},descriptions={},grandArchitecture={},geography=createWorldGeography(THREE,world,{landmarks});let center=V(),heading=0,station='';
+  const batches=new Map(),stats={},anchors={},descriptions={},grandArchitecture={},lakeGardens={},geography=createWorldGeography(THREE,world,{landmarks});let center=V(),heading=0,station='',conditionsCourt=null;
   const sides=phone?8:12;
   function paint(base,kind){
     const c=document.createElement('canvas');c.width=c.height=256;const g=c.getContext('2d');g.fillStyle=base;g.fillRect(0,0,256,256);
@@ -37,6 +39,9 @@ export function createWorldLandmarks(THREE,{world,landmarks,phone=false,scenicTe
     teal:material('#6b9c94'),soil:material('#9c8161'),water:material('#86b9ad',{roughness:.45,metalness:.05}),glass:material('#efd8a2',{emissive:'#e4b569',emissiveIntensity:.12,roughness:.5}),
     mirror:material('#ffffff',{map:mirrorPaint(),roughness:.23,metalness:.08}),cloth:material('#eee1bd',{side:THREE.DoubleSide}),
     slateRoof:material('#ffffff',{map:paint('#537b89','wood')}),copperRoof:material('#ffffff',{map:paint('#d77938','wood')}),warmWall:material('#f5d99b',{map:stoneTex}),bannerRed:material('#d6684c',{side:THREE.DoubleSide}),
+    lotusLeaf:material('#3b995c'),lotusLeafLight:material('#64b96e'),lotusLeafDark:material('#26764b'),lotusVein:material('#90c578'),lotusStem:material('#46854f'),lotusReed:material('#62a84e',{side:THREE.DoubleSide}),
+    lotusRose:material('#e978a2',{side:THREE.DoubleSide}),lotusBlush:material('#f6b3c9',{side:THREE.DoubleSide}),lotusCream:material('#fff4d5',{side:THREE.DoubleSide}),lotusPeach:material('#f4c27d',{side:THREE.DoubleSide}),lotusGold:material('#e5bb59'),
+    lotusRipple:material('#b4e0d0',{transparent:true,opacity:.32,depthWrite:false,side:THREE.DoubleSide,roughness:.55}),
   };
   for(const [key,m]of Object.entries(mats)){m.name='art-landmark:'+key;const role=({stone:'stone',pale:'stone',darkStone:'stone',wood:'wood',darkWood:'wood',roof:'roof',terra:'roof',slateRoof:'roof',copperRoof:'roof',warmWall:'stone',leaf:'leaf',lightLeaf:'leaf',water:'water'})[key];if(role)m.userData.artRole=role;}
   const geo={box:new THREE.BoxGeometry(1,1,1),sphere:new THREE.SphereGeometry(1,phone?8:12,phone?6:8),cylinder:new THREE.CylinderGeometry(1,1,1,sides),cone:new THREE.ConeGeometry(1,1,sides),disc:new THREE.CircleGeometry(1,phone?24:40),torus:new THREE.TorusGeometry(1,.065,6,phone?32:48)};
@@ -157,9 +162,7 @@ export function createWorldLandmarks(THREE,{world,landmarks,phone=false,scenicTe
   function harbor(){grandArchitecture.harbor=grand('harbor');}
   function stationBuilding(){grandArchitecture.path_station=grand('station');}
   function court(){
-    const g=new THREE.RingGeometry(2.72,3.18,phone?48:72);g.rotateX(-Math.PI/2);append(g,'stone',0,.08,0);g.dispose();post('pale',.58,.15,0,.04,0);post('gold',.24,.20,0,.18,0);
-    for(let j=0;j<12;j++){const a=j/12*6.28,tx=Math.sin(a),tz=Math.cos(a);beam('pale',[tx*.60,.09,tz*.60],[tx*2.80,.09,tz*2.80],.058);for(let k=0;k<4;k++){const aa=a+(k%2?.10:-.10),r=1.50+Math.floor(k/2)*.6;flower(j%2?'blossom':'ivory',Math.sin(aa)*r,Math.cos(aa)*r,.75,.08);}}
-    for(let j=0;j<3;j++){const a=j/3*6.28;box('pale',.70,.15,.5,Math.sin(a)*3.5,.10,Math.cos(a)*3.5,a);}
+    conditionsCourt=buildConditionsCourt(THREE,{append,box,ball,post,beam,curve,ring,slab,flower,phone});
   }
   function garden(){
     // Four broad curved fields retain the original garden's fourfold layout.
@@ -192,14 +195,14 @@ export function createWorldLandmarks(THREE,{world,landmarks,phone=false,scenicTe
     const lake=kind==='confidence'?{rx:11.2,rz:5.7}:kind==='senses'?{rx:6.5,rz:3.8}:kind==='jhana'?{rx:6.7,rz:2.8}:{rx:9.8,rz:3.4};
     if(kind==='confidence'){
       for(let j=0;j<26;j++){const a=Math.PI+j/25*Math.PI,x=Math.cos(a)*lake.rx*.88,z=Math.sin(a)*lake.rz*.88;box('wood',.54,.10,.85,x,.16,z,-a);if(j%4===0){post('darkWood',.06,.70,x,.16,z-.38);ball('gold',.08,.07,.08,x,.90,z-.38);}}
-      pavilion(-9.5,-3.3,1.24,6,'roof',.05);for(let j=0;j<10;j++)lotus(-5+rnd()*10,-1+rnd()*3,.70,j%3?'blossom':'ivory',-.40);
+      pavilion(-9.5,-3.3,1.24,6,'roof',.05);
     }else if(kind==='senses'){
       for(let j=0;j<6;j++){const a=(j+ .3)/6*Math.PI*2,x=Math.cos(a)*lake.rx*.82,z=Math.sin(a)*lake.rz*.82;for(let k=0;k<4;k++)box('wood',.84,.08,.18,x+Math.cos(a)*k*.18,.18,z+Math.sin(a)*k*.18,a+Math.PI/2);post('gold',.055,.55,x,.16,z);}
-      for(let j=0;j<8;j++)lotus((rnd()-.5)*7,(rnd()-.5)*3,.5,'ivory',-.40);
     }else if(kind==='jhana'){
-      for(let j=0;j<12;j++)lotus((rnd()-.5)*8,(rnd()-.5)*2.5,.65,j%3?'blossom':'ivory',-.40);for(const x of [-4.3,0,4.3]){box('pale',1.25,.18,.45,x,.1,3.3);box('stone',.16,.36,.25,x-.45,-.08,3.3);box('stone',.16,.36,.25,x+.45,-.08,3.3);}
-    }else{for(let j=0;j<14;j++)lotus((rnd()-.5)*12,(rnd()-.5)*3.2,.6,j%2?'ivory':'yellow',-.40);deck(-4.6,-3.5,2.8,1.2,.13);lantern(-5.7,.14,-3.9,.8);}
+      for(const x of [-4.3,0,4.3]){box('pale',1.25,.18,.45,x,.1,3.3);box('stone',.16,.36,.25,x-.45,-.08,3.3);box('stone',.16,.36,.25,x+.45,-.08,3.3);}
+    }else{deck(-4.6,-3.5,2.8,1.2,.13);lantern(-5.7,.14,-3.9,.8);}
   }
+  function lakeGarden(){const savedSeed=seed;lakeGardens[station]=buildLakeGarden(THREE,{id:station,center,world,geography,append,ball,curve,phone});seed=savedSeed;}
   function fruition(){
     // Continuous rolling ground, winding trail and four resting clearings come
     // from scenic-terrain.js. The old rectangular stacks/rings/pines are retired.
@@ -210,15 +213,15 @@ export function createWorldLandmarks(THREE,{world,landmarks,phone=false,scenicTe
   world.group.traverse(n=>{if(!n.isMesh||n.isInstancedMesh||n.geometry.type!=='SphereGeometry'||n.geometry.parameters.widthSegments!==10||n.geometry.parameters.heightSegments!==7)return;if(islandXY.some(([x,y])=>Math.abs(n.position.x-(x-800)/10)<.001&&Math.abs(n.position.z-(y-450)/10)<.001&&Math.abs(n.position.y-1.15)<.001)){n.visible=false;hiddenMounds++;}});
   const copy={
     harbor:'重簷港樓與雙塔迎向海面，長廊、石階與有支柱的木碼頭連起陸路和帆船。',awakening_overview:'北方四座島嶼，以花木、燈亭與靜坐小庭連起七覺支。',faculties_overview:'沿近岸的五座島，走近信、念、勤、定、慧的地景。',
-    mindfulness_pavilion:'木亭立在石階上，四周草木留出一處安靜的觀照空間。',inversion_grove:'圓鏡映著天色，粉色花木在鏡邊輕輕圍合。',effort_garden:'大片四方花田沿著細水道展開，粉紅、紫、金黃和白花圍著照料花圃的小木屋。',breathing_grove:'大片高低錯落的竹林圍著六角亭，竹節、細葉與小徑留出可以慢慢行走的空間。',endeavor_boathouse:'木船停在淡水湖的船屋旁，帆布、木板和欄杆各有厚度。',dependent_origination_court:'十二條石輻連起環形花庭，從不同方向看，仍能看見完整的輪形。',fruition_valley:'花海沿著連綿山坡起伏，彎曲石徑經過四處開闊的小平台，向山脊延伸。',path_station:'重簷驛樓、雙翼廊亭與石階庭院迎接旅人，溫暖的窗光和候車長椅連著八正道公路。',path_road:'沿著南方海岸的石路，走近一座座木橋與驛站。',
+    mindfulness_pavilion:'木亭立在石階上，四周草木留出一處安靜的觀照空間。',inversion_grove:'圓鏡映著天色，粉色花木在鏡邊輕輕圍合。',effort_garden:'大片四方花田沿著細水道展開，粉紅、紫、金黃和白花圍著照料花圃的小木屋。',breathing_grove:'大片高低錯落的竹林圍著六角亭，竹節、細葉與小徑留出可以慢慢行走的空間。',endeavor_boathouse:'荷葉與花苞圍著船屋旁的淡水，木船前方留出清楚的航道。',dependent_origination_court:'十二段浮雕石環連起厚實輪輻，中央花瓣圓章與石紋在側光下浮現。',fruition_valley:'花海沿著連綿山坡起伏，彎曲石徑經過四處開闊的小平台，向山脊延伸。',path_station:'重簷驛樓、雙翼廊亭與石階庭院迎接旅人，溫暖的窗光和候車長椅連著八正道公路。',path_road:'沿著南方海岸的石路，走近一座座木橋與驛站。',
   };
   for(const mark of landmarks.filter(m=>m.label!==false)){
     station=mark.id;stats[station]=0;heading=0;const px=(mark.x-800)/10,pz=(mark.y-450)/10,h=geography.heightAt(px,pz)??(mark.type==='island'?.98:mark.id.startsWith('path_')?1.045:1.02);center=V(px,h,pz);
     anchors[mark.id]={x:center.x,y:world.anchors[mark.id]?.y??h,z:center.z};
     const channel=world.terrainChannels?.channels.find(c=>c.id===mark.id);if(channel){center.z=channel.z;heading=channel.heading;}
-    descriptions[mark.id]={title:T.names[mark.id]?.replace(/\n/g,' ')||mark.id,kicker:mark.type==='island'?'北方群島':mark.id.startsWith('path_')?'南方・八正道半島':mark.overview?'山海旅程':'修學海岸',copy:copy[mark.id]||'走近原地圖上的這處風景，再由下方按鈕接續原有的對話與繪本。',height:4.4};
+    descriptions[mark.id]={title:T.names[mark.id]?.replace(/\n/g,' ')||mark.id,kicker:mark.type==='island'?'北方群島':mark.id.startsWith('path_')?'南方・八正道半島':mark.overview?'山海旅程':'修學海岸',copy:copy[mark.id]||'走近原地圖上的這處風景，再接續這一站的對話與繪本。',height:4.4};
     if(mark.id==='truth_wheel_ruin')Object.assign(descriptions[mark.id],{kicker:'第一站・四聖諦',copy:'小貓在法輪旁等你，一起走近旅程的起點。',height:5.7});
-    if(mark.id==='aggregates_lake')Object.assign(descriptions[mark.id],{kicker:'四諦之地・五陰',copy:'石頭與草叢圍著清澈的湖水，在岸邊停一停。',height:2.2});
+    if(mark.id==='aggregates_lake')Object.assign(descriptions[mark.id],{kicker:'四諦之地・五陰',copy:'舒展的荷葉、粉白荷花與花苞高低錯落，細波輕繞岸石和草叢。',height:2.2});
     if(mark.id==='recollection_lighthouse')Object.assign(descriptions[mark.id],{copy:'循著木棧道走向海邊，燈室為旅人留下一點暖光。',height:6.4});
     switch(mark.id){
       case 'harbor':harbor();Object.assign(descriptions[mark.id],{height:8.5,pickRadius:7.2,fitRadius:9.3,targetElevation:3});break;
@@ -236,12 +239,12 @@ export function createWorldLandmarks(THREE,{world,landmarks,phone=false,scenicTe
       case 'inversion_grove':mirror(-1.6,0,.95,-.22);mirror(0,-.4,1.12,.05);mirror(1.7,0,.95,.20);maple(-3,-1.5,.78,true);maple(3,-1.7,.75,true);break;
       case 'effort_garden':garden();Object.assign(descriptions[mark.id],{pickRadius:7.8,fitRadius:9.0,targetElevation:1.5});break;
       case 'breathing_grove':bamboo();Object.assign(descriptions[mark.id],{height:7.0,pickRadius:8.3,fitRadius:10.0,targetElevation:2.8});break;
-      case 'endeavor_boathouse':boatHouse();break;
-      case 'confidence_lagoon':lakeEdge('confidence');break;
-      case 'senses_lake':lakeEdge('senses');break;
-      case 'wholesome_lake':lakeEdge('wholesome');break;
-      case 'jhana_water_garden':lakeEdge('jhana');break;
-      case 'aggregates_lake':for(let j=0;j<5;j++){const a=j/5*6.28,x=Math.sin(a)*2.4,z=Math.cos(a)*1.3;ball('pale',.43,.20,.37,x,-.27,z);for(let k=0;k<3;k++)leaf('lightLeaf',x,-.06,z,.42,a+k);}break;
+      case 'endeavor_boathouse':boatHouse();lakeGarden();break;
+      case 'confidence_lagoon':lakeEdge('confidence');lakeGarden();break;
+      case 'senses_lake':lakeEdge('senses');lakeGarden();break;
+      case 'wholesome_lake':lakeEdge('wholesome');lakeGarden();break;
+      case 'jhana_water_garden':lakeEdge('jhana');lakeGarden();break;
+      case 'aggregates_lake':lakeGarden();break;
       case 'dependent_origination_court':court();descriptions[mark.id].height=2.0;break;
       case 'fruition_valley':fruition();Object.assign(descriptions[mark.id],{height:7.7,pickRadius:9.2,fitRadius:10.5,targetElevation:1.5});break;
       case 'path_station':stationBuilding();Object.assign(descriptions[mark.id],{height:8.5,pickRadius:7.1,fitRadius:8.7,targetElevation:3});break;
@@ -252,7 +255,7 @@ export function createWorldLandmarks(THREE,{world,landmarks,phone=false,scenicTe
   // Batched surfaces retain UVs, normals, individual pigment tints and true gaps.
   for(const [key,b]of batches){const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(b.p,3));g.setAttribute('normal',new THREE.Float32BufferAttribute(b.n,3));g.setAttribute('uv',new THREE.Float32BufferAttribute(b.uv,2));g.setAttribute('color',new THREE.Float32BufferAttribute(b.c,3));g.computeBoundingSphere();const mesh=new THREE.Mesh(g,mats[key]);mesh.name='手繪地標・'+key;mesh.castShadow=!['water','mirror','glass'].includes(key);mesh.receiveShadow=true;mesh.userData.landmarkFaceRanges=b.ranges.map(range=>({...range}));group.add(mesh);}
   for(const g of Object.values(geo))g.dispose();
-  const inspect=()=>({kind:'complete world sculpted architecture',landmarks:Object.keys(anchors).length,originalCoordinates:true,hiddenIslandPlaceholders:hiddenMounds,drawObjects:group.children.length,triangles:Object.values(stats).reduce((a,b)=>a+b,0),byLandmark:{...stats},materials:Object.keys(mats).length,externalAssets:false,grandArchitecture:{...grandArchitecture},expandedGarden:{beds:4,bedCenters:[[-3.6,-2.7],[-3.6,2.7],[3.6,-2.7],[3.6,2.7]],soilTopLocalY:.10,bedRadii:[3,2],hut:[5.8,2.2]},fruitionTerracesOmitted:true,localBambooRingOmitted:true});
+  const inspect=()=>({kind:'complete world sculpted architecture',landmarks:Object.keys(anchors).length,originalCoordinates:true,hiddenIslandPlaceholders:hiddenMounds,drawObjects:group.children.length,triangles:Object.values(stats).reduce((a,b)=>a+b,0),byLandmark:{...stats},materials:Object.keys(mats).length,externalAssets:false,grandArchitecture:{...grandArchitecture},lakeGardens:{...lakeGardens},conditionsCourt,expandedGarden:{beds:4,bedCenters:[[-3.6,-2.7],[-3.6,2.7],[3.6,-2.7],[3.6,2.7]],soilTopLocalY:.10,bedRadii:[3,2],hut:[5.8,2.2]},fruitionTerracesOmitted:true,localBambooRingOmitted:true});
   function pickLandmark(hit){
     const ranges=hit?.object?.userData?.landmarkFaceRanges,face=hit?.faceIndex;if(!ranges||!Number.isInteger(face))return null;
     let low=0,high=ranges.length-1;while(low<=high){const at=(low+high)>>1,range=ranges[at];if(face<range.start)high=at-1;else if(face>=range.end)low=at+1;else return range.id;}return null;

@@ -1,7 +1,8 @@
-import {PROLOGUE_VERSION,PROLOGUE_PARAGRAPHS,PROLOGUE_UI as T,PROLOGUE_TIMING as C} from './data.js?v=scenic-game-1';
+import {PROLOGUE_VERSION,PROLOGUE_PARAGRAPHS,PROLOGUE_UI as T,PROLOGUE_TIMING as C} from './data.js?v=integrated-game-1';
+import {initializeGameMusic} from '../audio/music.js?v=integrated-game-1';
 export {PROLOGUE_VERSION};
 const clamp=(n,min,max)=>Math.max(min,Math.min(max,n));
-// No storage, book data, route selectors or completion records are used here.
+// No story/reading state, route selectors or completion records are used here.
 export function initializePrologue({host,onComplete}={}){
  if(!host?.append||!host.querySelector)throw Error('A title host is required for the prologue.');
  const href=new URL(`./prologue.css?v=${PROLOGUE_VERSION}`,import.meta.url).href;
@@ -42,6 +43,9 @@ export function initializePrologue({host,onComplete}={}){
   viewport=document.createElement('div');viewport.className='prologue-viewport';viewport.dataset.prologueViewport='';copy=document.createElement('div');copy.className='prologue-copy';copy.dataset.prologueCopy='';copy.setAttribute('aria-live','off');
   PROLOGUE_PARAGRAPHS.forEach((paragraph,index)=>{const p=document.createElement('p');p.dataset.prologueParagraph=String(index+1);paragraph.split('\n').forEach((line,lineIndex)=>{if(lineIndex)p.append(document.createElement('br'));const span=document.createElement('span');span.dataset.prologueLine=`${index+1}-${lineIndex+1}`;span.textContent=line;p.append(span);});copy.append(p);});viewport.append(copy);
   action=document.createElement('button');action.type='button';action.className='prologue-hint';action.dataset.prologueSkip='';action.textContent=T.enterMenu;overlay.append(viewport,action);host.append(overlay);
+  // Create the document's existing music owner before the first prologue touch.
+  // The menu and train retain this same 65 BPM decoder and playback position.
+  initializeGameMusic();
   listen(overlay,'click',event=>{const explicit=Boolean(event.target.closest('[data-prologue-skip]'));if(staticMode&&!explicit)return;if(!explicit&&window.getSelection?.()?.toString())return;eat(event);finish('skip');});
   listen(overlay,'keydown',event=>{if(event.key==='Escape'||(event.target.closest('[data-prologue-skip]')&&['Enter',' ','Spacebar'].includes(event.key))){eat(event);finish('skip');}});
   listen(window,'resize',scheduleLayout);listen(document,'visibilitychange',()=>{if(!animation||phase!=='playing')return;if(document.hidden)animation.pause();else animation.play();});

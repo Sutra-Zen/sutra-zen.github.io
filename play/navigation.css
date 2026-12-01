@@ -8,3 +8,10 @@
 
 /* The map choice trigger keeps the original navigation slot and hit area. */
 .sz-game-nav__map{position:relative;font:inherit;cursor:pointer}.sz-game-nav__map::after{content:"⌃";position:absolute;right:4px;top:4px;font:10px/1 sans-serif;opacity:.85}.sz-game-nav__map[aria-expanded=true]::after{transform:rotate(180deg)}
+
+.game-side-controls .game-side-left .sz-game-nav{width:100%;flex-direction:column;gap:6px}
+.game-side-controls .game-side-left .sz-game-nav__link{width:100%;height:auto;min-width:0;min-height:54px;padding:6px 4px;flex-direction:column;gap:3px;border:1px solid #b6d9dc66;background:rgba(27,43,57,.88)}
+.game-side-controls .game-side-left .sz-game-nav__link span{font-size:13px;letter-spacing:0}
+.game-side-controls .game-side-left .sz-game-nav__link.is-active{background:var(--game-button,#8bdae4);color:var(--game-action-ink,#163f52)}
+@media(max-width:600px){.game-side-controls .game-side-left .sz-game-nav__link{min-height:48px}.game-side-controls .game-side-left .sz-game-nav__link span{font-size:12px}.game-side-controls .game-side-left .sz-game-nav__icon{width:22px;height:22px}}
+@media(max-height:450px){.game-side-controls .game-side-left .sz-game-nav{gap:4px}.game-side-controls .game-side-left .sz-game-nav__link{min-height:44px;flex-direction:row;gap:4px}.game-side-controls .game-side-left .sz-game-nav__icon{width:20px;height:20px}.game-side-controls .game-side-left .sz-game-nav__link span{font-size:12px}}

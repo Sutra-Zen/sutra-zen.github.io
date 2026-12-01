@@ -26,3 +26,30 @@ body.game-shell>main{position:absolute;inset:var(--game-content-top) 0 var(--gam
 .game-map-menu [role=menuitem]:hover{background:var(--game-button-hover,#b3f6f3);color:var(--game-action-ink,#173d50)}
 .game-map-menu [role=menuitem][aria-current=page]{background:var(--game-button,#95e4e4);color:var(--game-action-ink,#173d50);border-color:var(--game-action-border,#9bd9e4)}
 .game-map-menu [role=menuitem]:focus-visible{outline:3px solid var(--game-focus,#ffe0a0);outline-offset:2px}
+
+/* The zero-height host retains the original inert boundary without reserving a
+   bottom strip. Each rail is a separate pointer target over the full map. */
+body.game-shell{--game-content-bottom:0px;--game-dock-height:0px}
+.game-shell .game-dock.game-side-controls{position:fixed;inset:auto 0 0;height:0;min-height:0;max-height:0;display:block;padding:0;border:0;background:none;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none;pointer-events:none;overflow:visible}
+.game-side-controls .game-dock__scroll{display:contents;overflow:visible;mask-image:none!important;touch-action:auto}
+.game-side-controls .game-dock__arrow{display:none!important}
+.game-side-left,.game-side-right{position:fixed;z-index:1;display:flex;flex-direction:column;gap:7px;pointer-events:auto}
+.game-side-left{left:calc(10px + env(safe-area-inset-left,0px));top:50%;transform:translateY(-50%);width:76px;max-height:calc(100dvh - 28px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px))}
+.game-side-right{right:calc(10px + env(safe-area-inset-right,0px));bottom:calc(12px + env(safe-area-inset-bottom,0px));width:148px;max-height:calc(100dvh - 170px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));align-items:stretch;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin}
+.game-side-right>*{flex:none;min-width:0;max-width:100%}
+.game-side-controls .game-hud{padding:7px 4px;border:0;border-radius:10px;min-height:44px;background:rgba(18,30,43,.88);text-align:center;white-space:normal;line-height:1.35}
+.game-side-controls .game-hud__progress{font-size:13px;line-height:1.4}
+.game-side-controls .game-hud__settings{min-width:0;width:100%;min-height:48px;flex-direction:row;border:1px solid #b6d9dc77}
+.game-side-controls .game-side-right :is(.wm-main-action,.wm-actions,.wm-tools,.wm-menu-action,.p3d-journey,.city-read-action){width:100%;margin:0;display:flex;flex-direction:column;align-items:stretch;gap:6px}
+.game-side-controls .game-side-right :is(.primary,.wm-next,.wm-current,.wm-menu-action>button,.p3d-journey button,.wm-actions>button,.wm-tools>button){min-height:48px;min-width:0;width:100%;max-width:100%;padding:9px 7px;white-space:normal;font-size:14px;line-height:1.35;text-wrap:balance}
+.game-side-controls .game-side-right .wm-tools{display:grid;grid-template-columns:1fr;gap:5px}
+.game-side-controls .game-side-right .wm-tools>button{padding:5px;min-height:44px;font-size:13px}
+.game-side-controls .game-map-menu{position:fixed;bottom:auto;z-index:3;pointer-events:auto;--map-menu-safe-bottom:env(safe-area-inset-bottom,0px);max-height:calc(100dvh - 16px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px))}
+.game-map-settings{display:grid;gap:8px}
+.game-map-settings label{display:flex;align-items:flex-start;gap:10px;min-height:64px;padding:11px;border:1px solid var(--game-line,#b6c8bf);border-radius:11px;cursor:pointer;touch-action:manipulation}
+.game-map-settings label:has(input:checked){border-color:var(--game-button,#86dce6);background:rgba(74,148,160,.16)}
+.game-map-settings input{flex:none;width:20px;height:20px;margin:3px 0 0;accent-color:#65c9d7}
+.game-map-settings strong,.game-map-settings small{display:block;line-height:1.5}.game-map-settings small{font-size:13px;font-weight:400}
+.game-map-settings label:focus-within{outline:3px solid var(--game-focus,#b8f1f5);outline-offset:2px}
+@media(max-width:600px){.game-side-left{width:56px;left:calc(8px + env(safe-area-inset-left,0px))}.game-side-right{width:100px;right:calc(8px + env(safe-area-inset-right,0px));gap:6px}.game-side-controls .game-side-right :is(.primary,.wm-next,.wm-current,.p3d-journey button,.wm-actions>button){font-size:12px;padding:8px 5px}.game-side-controls .game-hud__progress{font-size:12px}}
+@media(max-height:450px){.game-side-left{top:calc(62px + env(safe-area-inset-top,0px));transform:none;gap:4px}.game-side-right{bottom:calc(8px + env(safe-area-inset-bottom,0px));max-height:calc(100dvh - 120px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));width:132px;gap:5px}.game-side-controls .game-hud,.game-side-controls .game-hud__settings{min-height:44px}.game-side-controls .game-side-right :is(.primary,.wm-next,.wm-current,.p3d-journey button,.wm-actions>button){min-height:44px;font-size:12px;padding:7px 5px}}

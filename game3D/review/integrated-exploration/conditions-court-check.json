@@ -1,0 +1,281 @@
+{
+  "result": "pass",
+  "cases": [
+    {
+      "phone": false,
+      "detail": {
+        "segments": 12,
+        "spokes": 12,
+        "carvedPanels": 12,
+        "medallionPetals": 12,
+        "outerRadius": 3.36,
+        "reliefHeight": 0.69,
+        "externalAssets": false
+      },
+      "triangles": 23780,
+      "geometries": 122,
+      "finite": true,
+      "uv": true,
+      "frontSideTopRays": [
+        {
+          "segment": 0,
+          "radius": 1.8,
+          "y": 0.367216294468191
+        },
+        {
+          "segment": 0,
+          "radius": 3.15,
+          "y": 0.35999999880790756
+        },
+        {
+          "segment": 1,
+          "radius": 1.8,
+          "y": 0.36721629466328143
+        },
+        {
+          "segment": 1,
+          "radius": 3.15,
+          "y": 0.3599999988079067
+        },
+        {
+          "segment": 2,
+          "radius": 1.8,
+          "y": 0.3672162944681897
+        },
+        {
+          "segment": 2,
+          "radius": 3.15,
+          "y": 0.3599999988079067
+        },
+        {
+          "segment": 3,
+          "radius": 1.8,
+          "y": 0.36721629446819043
+        },
+        {
+          "segment": 3,
+          "radius": 3.15,
+          "y": 0.35999999880790756
+        },
+        {
+          "segment": 4,
+          "radius": 1.8,
+          "y": 0.3672162946632811
+        },
+        {
+          "segment": 4,
+          "radius": 3.15,
+          "y": 0.3599999988079067
+        },
+        {
+          "segment": 5,
+          "radius": 1.8,
+          "y": 0.3672162944681908
+        },
+        {
+          "segment": 5,
+          "radius": 3.15,
+          "y": 0.3599999988079067
+        },
+        {
+          "segment": 6,
+          "radius": 1.8,
+          "y": 0.3672162944681916
+        },
+        {
+          "segment": 6,
+          "radius": 3.15,
+          "y": 0.35999999880790756
+        },
+        {
+          "segment": 7,
+          "radius": 1.8,
+          "y": 0.3672162946632811
+        },
+        {
+          "segment": 7,
+          "radius": 3.15,
+          "y": 0.3599999988079067
+        },
+        {
+          "segment": 8,
+          "radius": 1.8,
+          "y": 0.36721629446819015
+        },
+        {
+          "segment": 8,
+          "radius": 3.15,
+          "y": 0.3599999988079067
+        },
+        {
+          "segment": 9,
+          "radius": 1.8,
+          "y": 0.3672162944681915
+        },
+        {
+          "segment": 9,
+          "radius": 3.15,
+          "y": 0.35999999880790756
+        },
+        {
+          "segment": 10,
+          "radius": 1.8,
+          "y": 0.3672162946632811
+        },
+        {
+          "segment": 10,
+          "radius": 3.15,
+          "y": 0.3599999988079067
+        },
+        {
+          "segment": 11,
+          "radius": 1.8,
+          "y": 0.36721629446819015
+        },
+        {
+          "segment": 11,
+          "radius": 3.15,
+          "y": 0.3599999988079067
+        }
+      ]
+    },
+    {
+      "phone": true,
+      "detail": {
+        "segments": 12,
+        "spokes": 12,
+        "carvedPanels": 12,
+        "medallionPetals": 12,
+        "outerRadius": 3.36,
+        "reliefHeight": 0.69,
+        "externalAssets": false
+      },
+      "triangles": 10884,
+      "geometries": 122,
+      "finite": true,
+      "uv": true,
+      "frontSideTopRays": [
+        {
+          "segment": 0,
+          "radius": 1.8,
+          "y": 0.36643258767051073
+        },
+        {
+          "segment": 0,
+          "radius": 3.15,
+          "y": 0.3599999988079071
+        },
+        {
+          "segment": 1,
+          "radius": 1.8,
+          "y": 0.3679999988477288
+        },
+        {
+          "segment": 1,
+          "radius": 3.15,
+          "y": 0.35999999880790756
+        },
+        {
+          "segment": 2,
+          "radius": 1.8,
+          "y": 0.3664325876705108
+        },
+        {
+          "segment": 2,
+          "radius": 3.15,
+          "y": 0.3599999988079071
+        },
+        {
+          "segment": 3,
+          "radius": 1.8,
+          "y": 0.36643258767051107
+        },
+        {
+          "segment": 3,
+          "radius": 3.15,
+          "y": 0.3599999988079071
+        },
+        {
+          "segment": 4,
+          "radius": 1.8,
+          "y": 0.3679999988477285
+        },
+        {
+          "segment": 4,
+          "radius": 3.15,
+          "y": 0.35999999880790756
+        },
+        {
+          "segment": 5,
+          "radius": 1.8,
+          "y": 0.366432587670511
+        },
+        {
+          "segment": 5,
+          "radius": 3.15,
+          "y": 0.3599999988079071
+        },
+        {
+          "segment": 6,
+          "radius": 1.8,
+          "y": 0.36643258767051046
+        },
+        {
+          "segment": 6,
+          "radius": 3.15,
+          "y": 0.3599999988079071
+        },
+        {
+          "segment": 7,
+          "radius": 1.8,
+          "y": 0.36799999884772816
+        },
+        {
+          "segment": 7,
+          "radius": 3.15,
+          "y": 0.35999999880790756
+        },
+        {
+          "segment": 8,
+          "radius": 1.8,
+          "y": 0.3664325876705103
+        },
+        {
+          "segment": 8,
+          "radius": 3.15,
+          "y": 0.3599999988079071
+        },
+        {
+          "segment": 9,
+          "radius": 1.8,
+          "y": 0.36643258767051073
+        },
+        {
+          "segment": 9,
+          "radius": 3.15,
+          "y": 0.3599999988079071
+        },
+        {
+          "segment": 10,
+          "radius": 1.8,
+          "y": 0.36799999884772816
+        },
+        {
+          "segment": 10,
+          "radius": 3.15,
+          "y": 0.35999999880790756
+        },
+        {
+          "segment": 11,
+          "radius": 1.8,
+          "y": 0.3664325876705103
+        },
+        {
+          "segment": 11,
+          "radius": 3.15,
+          "y": 0.3599999988079071
+        }
+      ]
+    }
+  ]
+}

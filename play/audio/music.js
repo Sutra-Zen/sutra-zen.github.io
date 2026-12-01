@@ -1,5 +1,5 @@
 // One media element per game document. Reading/story progress never enters here.
-import {GAME_UI as T} from '../game-ui-text.js?v=scenic-game-1';
+import {GAME_UI as T} from '../game-ui-text.js?v=integrated-game-1';
 
 export const MUSIC_SETTINGS_KEY='sutrazen.play.music.settings.v1';
 export const MUSIC_POSITION_KEY='sutrazen.play.music.position.v1';
@@ -16,9 +16,10 @@ export function initializeGameMusic({scene='explore',settingsHost=null}={}){
  if(window.SutraZenGameMusic){
   const existing=window.SutraZenGameMusic;
   if(settingsHost)existing.attachSettings(settingsHost);
+  existing.syncScene?.();
   return existing;
  }
- const style=document.createElement('link');style.rel='stylesheet';style.href=new URL('./music.css?v=scenic-game-1',import.meta.url).href;
+ const style=document.createElement('link');style.rel='stylesheet';style.href=new URL('./music.css?v=integrated-game-1',import.meta.url).href;
  document.head.append(style);
  const preference=read('localStorage',MUSIC_SETTINGS_KEY),saved=read('sessionStorage',MUSIC_POSITION_KEY);
  let enabled=typeof preference?.enabled==='boolean'?preference.enabled:true;
@@ -78,17 +79,18 @@ export function initializeGameMusic({scene='explore',settingsHost=null}={}){
   if(scene==='reader')return {mode:'story',reason:'reader'};
   if(document.querySelector('[data-journey-ending]'))return {mode:'story',reason:'ending'};
   if(document.querySelector('[data-train-opening]'))return {mode:'story',reason:'train'};
+  if(document.querySelector('[data-prologue]'))return {mode:'story',reason:'prologue'};
   if(document.querySelector('#game-title-screen:not([hidden])'))return {mode:'story',reason:'title'};
   return {mode:scene==='shelf'?'story':'explore',reason:scene};
  }
- function sync(){
+ function sync({gesture=false}={}){
   syncQueued=false;if(destroyed||leaving)return;
   const next=sceneNow();reason=next.reason;
   if(mode!==next.mode){
    if(mode)save();pause();mode=next.mode;blocked=false;failed=false;
    pendingSeek={mode,time:positions[mode]};media.preload=enabled?'auto':'none';media.src=MUSIC_TRACKS[mode];media.load();
   }
-  updateControls();play();
+  updateControls();play({gesture});
  }
  function schedule(){if(syncQueued||destroyed)return;syncQueued=true;queueMicrotask(sync);}
  function setEnabled(value){
@@ -116,7 +118,7 @@ export function initializeGameMusic({scene='explore',settingsHost=null}={}){
  listen(media,'timeupdate',()=>{if(Date.now()-lastSaved>2000)save();});
  listen(media,'error',()=>{if(!destroyed&&media.error){pendingPlay=false;failed=true;blocked=false;updateControls();}});
  // Calling play within the trusted interaction also unlocks iPad/Safari audio.
- const gesture=event=>{if(!event.isTrusted||event.target.closest?.('[data-game-music-toggle]'))return;play({gesture:true});};
+ const gesture=event=>{if(!event.isTrusted||event.target.closest?.('[data-game-music-toggle]'))return;sync({gesture:true});};
  listen(document,'pointerdown',gesture,true);listen(document,'keydown',gesture,true);
  listen(document,'visibilitychange',()=>{if(document.hidden){save();pause();}else sync();});
  listen(window,'pagehide',()=>{leaving=true;save();pause();});
@@ -140,8 +142,8 @@ export function initializeGameMusic({scene='explore',settingsHost=null}={}){
  });
  listen(window,'storage',event=>{if(event.key!==MUSIC_SETTINGS_KEY)return;const value=read('localStorage',MUSIC_SETTINGS_KEY);if(typeof value?.enabled==='boolean'){enabled=value.enabled;if(enabled)play();else{save();pause();}updateControls();}});
  const observer=new MutationObserver(schedule);observer.observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['hidden']});
- const api={getState:snapshot,setEnabled,toggle:()=>setEnabled(!enabled),attachSettings,prepareNavigation(){leaving=true;save();pause();},destroy(){if(destroyed)return;save();pause();destroyed=true;observer.disconnect();for(const off of listeners)off();for(const button of toggles)button.remove();media.remove();style.remove();delete document.body.dataset.gameMusic;delete window.SutraZenGameMusic;}};
+ const api={getState:snapshot,setEnabled,toggle:()=>setEnabled(!enabled),attachSettings,syncScene:sync,prepareNavigation(){leaving=true;save();pause();},destroy(){if(destroyed)return;save();pause();destroyed=true;observer.disconnect();for(const off of listeners)off();for(const button of toggles)button.remove();media.remove();style.remove();delete document.body.dataset.gameMusic;delete window.SutraZenGameMusic;}};
  window.SutraZenGameMusic=api;
  if(settingsHost)attachSettings(settingsHost);
- schedule();return api;
+ sync();return api;
 }
