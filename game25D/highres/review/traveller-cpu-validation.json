@@ -1,0 +1,81 @@
+{
+  "result": "pass",
+  "engine": "Node CPU, no browser/WebGL renderer; real render pending GPU slot",
+  "projection": {
+    "origin": {
+      "x": 768,
+      "y": 512
+    },
+    "pixelsPerWorldUnit": 64,
+    "pitch": 0.7853981633974483,
+    "samples": 1000,
+    "maximumInverseError": 2.5121479338940403e-15,
+    "maximumComposedError": 4.547473508864641e-13
+  },
+  "cases": [
+    {
+      "name": "continuous-inclined-plane",
+      "walkingFrames": 480,
+      "stanceSamples": 577,
+      "peakLift": 0.22,
+      "minimumSoleClearance": 0.005208166547586934,
+      "maximumContactError": 2.220446049250313e-16,
+      "maximumStanceXZDrift": 3.66205343881779e-15,
+      "finalRoot": [
+        4.339385183579519,
+        3.447889814355025,
+        11.18792814727239
+      ],
+      "idleFrames": 1000,
+      "idlePoseStable": true,
+      "blockedDistanceZeroDoesNotAdvancePhase": true
+    },
+    {
+      "name": "raised-2.2-unit-terrace",
+      "walkingFrames": 480,
+      "stanceSamples": 577,
+      "peakLift": 0.22,
+      "minimumSoleClearance": 0.0050005556626819825,
+      "maximumContactError": 1.1102230246251565e-16,
+      "maximumStanceXZDrift": 1.1443916996305594e-16,
+      "finalRoot": [
+        10.000000000000071,
+        2.2,
+        7.34788079488405e-16
+      ],
+      "idleFrames": 1000,
+      "idlePoseStable": true,
+      "blockedDistanceZeroDoesNotAdvancePhase": true
+    },
+    {
+      "name": "0.2-unit-stone-steps",
+      "walkingFrames": 280,
+      "stanceSamples": 333,
+      "peakLift": 0.22,
+      "minimumSoleClearance": 0.004999999888241291,
+      "maximumContactError": 0,
+      "maximumStanceXZDrift": 5.551115123125783e-17,
+      "finalRoot": [
+        7.000000000000032,
+        1.6,
+        4.28626379701571e-16
+      ],
+      "idleFrames": 1000,
+      "idlePoseStable": true,
+      "blockedDistanceZeroDoesNotAdvancePhase": true
+    }
+  ],
+  "protectedMeshes": 37,
+  "protectedTriangles": 38744,
+  "geometryAndMaterialReferencesPreserved": true,
+  "allPositionsAndUVByteExact": true,
+  "shared3DFilesByteExactAgainstHEAD": true,
+  "sourceSHA256": {
+    "game25D/painted-traveller.js": "f13ef4fd3e4683be065c5ba4a5378bf5ac80ef80b953a6c5e845ea05e84f519d",
+    "game3D/kitten.js": "e9984f413b428fa4d0b9610a916ed1cda5251bca169f4cc912b07fc96bcf5345",
+    "game3D/walk-cycle.js": "48417d06a398725519d885e80a8de460385c88456f85d3911761b57653190e34",
+    "game3D/art-study/characters.js": "a53c221731e1ff23e624bd5bff6c4cedb1358e23791536ec258cc62394d48d0d",
+    "game3D/art-study/materials.js": "bbe92c7cb09f54c3eb6836ea6dd01214acf401489d951c50647ed757e1153959",
+    "game3D/art-study/actor-shadow.js": "6471675faa5db8be0f2392951a209699ca5f330db143e644cb1fb98b27ed5404"
+  }
+}

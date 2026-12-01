@@ -1,0 +1,135 @@
+{
+  "version": "hires-ruin-1",
+  "published": false,
+  "singleHtml": "SutraZen-hires-ruin-preview.html",
+  "embeddedPngCount": 3,
+  "newHelperModulesEmbedded": [
+    "game25D/highres/scene.js",
+    "game25D/painted-traveller.js",
+    "game25D/terrain-path.js"
+  ],
+  "publishedModulesRemainRemote": [
+    "https://sutra-zen.github.io/game3D/art-study/actor-shadow.js?v=joy-walk-world-1",
+    "https://sutra-zen.github.io/game3D/art-study/characters.js?v=joy-walk-world-1",
+    "https://sutra-zen.github.io/game3D/art-study/materials.js?v=joy-walk-world-1",
+    "https://sutra-zen.github.io/game3D/journey.js?v=joy-walk-game-1",
+    "https://sutra-zen.github.io/game3D/joystick.js?v=joy-walk-world-1",
+    "https://sutra-zen.github.io/game3D/kitten.js?v=dot-eyes-1",
+    "https://sutra-zen.github.io/game3D/walk-cycle.js?v=joy-walk-world-1"
+  ],
+  "threeImportMap": "https://sutra-zen.github.io/game3D/vendor/three.module.min.js",
+  "sourceFiles": {
+    "game25D/highres/assets/ruin-terrain.png": {
+      "bytes": 3447786,
+      "sha256": "4a2876062f0278a02ec4abe757d96131fcd42921a87fd3ca8332d7d587abb0fa"
+    },
+    "game25D/highres/assets/dharma-wheel.png": {
+      "bytes": 1944844,
+      "sha256": "d422e3ceae84dbd4092384eb1bf9543cad4a573785563b469c42b2887e6b70c7"
+    },
+    "game25D/highres/assets/broken-pillar.png": {
+      "bytes": 1474672,
+      "sha256": "7f43520b650cb49fe3aa7c0e156bc0ed27978dd5ef28a3a8d8a51598f1229bd3"
+    },
+    "game25D/highres/index.html": {
+      "bytes": 1726,
+      "sha256": "30bc8d40acb5914c29746f18f0cf14b1a65dae76eb36a37a1a74c2e7f53a0d3a"
+    },
+    "game25D/highres/preview.css": {
+      "bytes": 5202,
+      "sha256": "55e03be7184c6f46df4277dcfa2dc0195278248ac13c7c7045f1e48e32673492"
+    },
+    "game25D/highres/preview.js": {
+      "bytes": 8966,
+      "sha256": "25dae4e88a6b04398f98f1f1931b33cf725ffdc8a8465169c484b9832547c7c4"
+    },
+    "game25D/painted-traveller.js": {
+      "bytes": 15995,
+      "sha256": "f13ef4fd3e4683be065c5ba4a5378bf5ac80ef80b953a6c5e845ea05e84f519d"
+    },
+    "game25D/highres/scene.js": {
+      "bytes": 3186,
+      "sha256": "fcbe5a589e85d041cc35788254c335644894b98df1bb6b6129e1729f69715be5"
+    },
+    "game25D/terrain-path.js": {
+      "bytes": 11624,
+      "sha256": "0553041ac279c57e031f89332bdee33c81d7a8bacef19c200d1f6b406697b39e"
+    }
+  },
+  "artwork": {
+    "terrain": {
+      "path": "game25D/highres/assets/ruin-terrain.png",
+      "bytes": 3447786,
+      "sha256": "4a2876062f0278a02ec4abe757d96131fcd42921a87fd3ca8332d7d587abb0fa",
+      "nativeSize": [
+        1536,
+        1024
+      ]
+    },
+    "wheel": {
+      "path": "game25D/highres/assets/dharma-wheel.png",
+      "bytes": 1944844,
+      "sha256": "d422e3ceae84dbd4092384eb1bf9543cad4a573785563b469c42b2887e6b70c7",
+      "nativeSize": [
+        1254,
+        1254
+      ]
+    },
+    "pillar": {
+      "path": "game25D/highres/assets/broken-pillar.png",
+      "bytes": 1474672,
+      "sha256": "7f43520b650cb49fe3aa7c0e156bc0ed27978dd5ef28a3a8d8a51598f1229bd3",
+      "nativeSize": [
+        1254,
+        1254
+      ]
+    }
+  },
+  "embeddedModules": {
+    "game25D/painted-traveller.js": {
+      "bytes": 16120,
+      "sha256": "d521b50916844984bb4e569c5a789d919d2a94ca7354c853e92e620061c4d4de"
+    },
+    "game25D/terrain-path.js": {
+      "bytes": 11624,
+      "sha256": "0553041ac279c57e031f89332bdee33c81d7a8bacef19c200d1f6b406697b39e"
+    },
+    "game25D/highres/scene.js": {
+      "bytes": 18646,
+      "sha256": "88647ed67128cceaa13533c6ebb76c4da8a844c49c03ca4beae62bb419344a8f"
+    }
+  },
+  "checks": {
+    "javascriptSyntax": true,
+    "relativeModuleReferencesAbsent": true,
+    "pngBytesPreserved": true,
+    "sceneCpuCheck": {
+      "embeddedSceneImported": true,
+      "assetsAbsolute": true,
+      "entryWalkable": true,
+      "waypoints": 14,
+      "nativeSizes": {
+        "terrain": [
+          1536,
+          1024
+        ],
+        "wheel": [
+          1254,
+          1254
+        ],
+        "pillar": [
+          1254,
+          1254
+        ]
+      }
+    },
+    "browserStartedByPackager": false
+  },
+  "unverifiedByPackager": [
+    "file-origin browser execution",
+    "physical iPhone/iPad Safari",
+    "installed PWA",
+    "device FPS",
+    "speaker output"
+  ]
+}

@@ -1,5 +1,11 @@
 # SutraZen project context
 
+## Unpublished high-resolution2.5D terrain-module study (2026-12-01)
+
+`feat/hires-wheel-module` adds `/game25D/highres/` after the author approved a high-resolution wheel station and one raised path as the next step. Purpose-drawn1536×1024 terrain and two1254×1254 transparent wheel/pillar modules replace the small-atlas-crop approach only in this new study. Fixed45-degree world/height projection, continuous low stairs, terrain feet/mesh shadows and camera-space sprite depth make the station actually walkable and layered. It retains the approved robed kitten, analog controls and explicit original journey eligibility/dialogue handoff.
+
+See [the focused validation](hires-ruin-validation.json) and [scene documentation](../game25D/highres/README.md). Production2D/3D and the previous preview remain unchanged; no production mode or publication is added. Full-world modules/streaming and progression-unlocked shortcuts are future work after author review. Physical Safari/PWA/deviceFPS remain unverified.
+
 ## Unpublished fixed-view2.5D wheel-station study (2026-12-01)
 
 The independent `feat/painted-ruin-preview` draft adds `/game25D/` only for review. It reuses the approved single robed kitten and circular analog controls over a region of the unchanged actual2D atlas, with translation-only follow, ground/plinth/water collision, source-pixel pillar depth sorting and an explicit original story/eligibility handoff. The two newly mentioned attachments were not delivered, so this is a provisional composition/mechanism study, not final forest-scene art or exact broken-pillar alignment. It does not replace3D, add a title/settings mode or change production source files.
