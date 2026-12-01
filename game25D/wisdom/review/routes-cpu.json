@@ -1,0 +1,378 @@
+{
+  "generatedAt": "2026-12-01T13:23:11.162Z",
+  "scope": "Pure regional routing and actual world controller in Node VM; original eligibility/progress fixtures; no browser/GPU, no awards or actual saved progress.",
+  "sourceHashes": {
+    "world": "ef4394c7b396f0d655a35d4cbdf011386166e3286fe168fa7a7471a10b53a253",
+    "title": "d7619c1930b310fad88392224f5c5920ba8c75615f3ffe892158ac92de3c5cfe",
+    "worldAfter": "ef4394c7b396f0d655a35d4cbdf011386166e3286fe168fa7a7471a10b53a253"
+  },
+  "checks": [
+    {
+      "name": "six-original-ID-book-concept-mapping",
+      "passed": true,
+      "detail": [
+        {
+          "id": "truth_wheel_ruin",
+          "label": "法輪遺跡",
+          "originalLabel": "四聖諦法輪遺跡",
+          "bookId": "four-truths"
+        },
+        {
+          "id": "aggregates_lake",
+          "label": "五陰湖",
+          "originalLabel": "苦諦-五陰湖",
+          "bookId": "five-aggregates"
+        },
+        {
+          "id": "senses_lake",
+          "label": "六處瀑布",
+          "originalLabel": "苦諦-六處湖",
+          "bookId": "six-senses"
+        },
+        {
+          "id": "dependent_origination_court",
+          "label": "十二因緣輪庭",
+          "originalLabel": "集諦-十二因緣輪庭",
+          "bookId": "twelve-links"
+        },
+        {
+          "id": "path_station",
+          "label": "八正道驛站",
+          "originalLabel": "道諦-八正道驛站",
+          "bookId": "eightfold-path"
+        },
+        {
+          "id": "fruition_valley",
+          "label": "滅諦山花海",
+          "originalLabel": "滅諦-四向四果與十結",
+          "bookId": "four-fruits-ten-fetters"
+        }
+      ]
+    },
+    {
+      "name": "prefix-regional-routing-0",
+      "passed": true,
+      "detail": {
+        "completed": 0,
+        "current": "truth_wheel_ruin",
+        "region": "wisdom",
+        "explicitFullWorldStays": true
+      }
+    },
+    {
+      "name": "prefix-regional-routing-1",
+      "passed": true,
+      "detail": {
+        "completed": 1,
+        "current": "aggregates_lake",
+        "region": "wisdom",
+        "explicitFullWorldStays": true
+      }
+    },
+    {
+      "name": "prefix-regional-routing-2",
+      "passed": true,
+      "detail": {
+        "completed": 2,
+        "current": "senses_lake",
+        "region": "wisdom",
+        "explicitFullWorldStays": true
+      }
+    },
+    {
+      "name": "prefix-regional-routing-3",
+      "passed": true,
+      "detail": {
+        "completed": 3,
+        "current": "dependent_origination_court",
+        "region": "wisdom",
+        "explicitFullWorldStays": true
+      }
+    },
+    {
+      "name": "prefix-regional-routing-4",
+      "passed": true,
+      "detail": {
+        "completed": 4,
+        "current": "path_station",
+        "region": "wisdom",
+        "explicitFullWorldStays": true
+      }
+    },
+    {
+      "name": "prefix-regional-routing-5",
+      "passed": true,
+      "detail": {
+        "completed": 5,
+        "current": "confidence_lagoon",
+        "region": "world",
+        "explicitFullWorldStays": true
+      }
+    },
+    {
+      "name": "prefix-regional-routing-6",
+      "passed": true,
+      "detail": {
+        "completed": 6,
+        "current": "mindfulness_pavilion",
+        "region": "world",
+        "explicitFullWorldStays": true
+      }
+    },
+    {
+      "name": "prefix-regional-routing-7",
+      "passed": true,
+      "detail": {
+        "completed": 7,
+        "current": "effort_garden",
+        "region": "world",
+        "explicitFullWorldStays": true
+      }
+    },
+    {
+      "name": "prefix-regional-routing-8",
+      "passed": true,
+      "detail": {
+        "completed": 8,
+        "current": "breathing_grove",
+        "region": "world",
+        "explicitFullWorldStays": true
+      }
+    },
+    {
+      "name": "prefix-regional-routing-9",
+      "passed": true,
+      "detail": {
+        "completed": 9,
+        "current": "endeavor_boathouse",
+        "region": "world",
+        "explicitFullWorldStays": true
+      }
+    },
+    {
+      "name": "prefix-regional-routing-10",
+      "passed": true,
+      "detail": {
+        "completed": 10,
+        "current": "jhana_water_garden",
+        "region": "world",
+        "explicitFullWorldStays": true
+      }
+    },
+    {
+      "name": "prefix-regional-routing-11",
+      "passed": true,
+      "detail": {
+        "completed": 11,
+        "current": "faculties_overview",
+        "region": "world",
+        "explicitFullWorldStays": true
+      }
+    },
+    {
+      "name": "prefix-regional-routing-12",
+      "passed": true,
+      "detail": {
+        "completed": 12,
+        "current": "awakening_overview",
+        "region": "world",
+        "explicitFullWorldStays": true
+      }
+    },
+    {
+      "name": "prefix-regional-routing-13",
+      "passed": true,
+      "detail": {
+        "completed": 13,
+        "current": "fruition_valley",
+        "region": "wisdom",
+        "explicitFullWorldStays": true
+      }
+    },
+    {
+      "name": "prefix-regional-routing-14",
+      "passed": true,
+      "detail": {
+        "completed": 14,
+        "current": null,
+        "region": "wisdom",
+        "explicitFullWorldStays": true
+      }
+    },
+    {
+      "name": "whitelist-and-no-arbitrary-URL-target",
+      "passed": true,
+      "detail": {
+        "unknownTargetsRejected": true,
+        "worldViewOverride": true
+      }
+    },
+    {
+      "name": "entry-selection-preserves-eligibility-and-flower-hill-gate",
+      "passed": true,
+      "detail": {
+        "earlyFlowerHill": false,
+        "lateFlowerHill": true
+      }
+    },
+    {
+      "name": "future-bookmark-does-not-unlock-flower-hill",
+      "passed": true,
+      "detail": {
+        "futureBookmarkIgnored": true
+      }
+    },
+    {
+      "name": "actual-world-fresh-train-first",
+      "passed": true,
+      "detail": {
+        "navigation": {
+          "kind": "replace",
+          "href": "/game/?v=painted-world-game-1"
+        },
+        "ready": false,
+        "noWrites": true
+      }
+    },
+    {
+      "name": "actual-world-mandatory-entry-before-region",
+      "passed": true,
+      "detail": {
+        "navigation": {
+          "kind": "replace",
+          "href": "/game/?v=painted-world-game-1&story=required&focus=current#map"
+        },
+        "ready": false,
+        "noWrites": true
+      }
+    },
+    {
+      "name": "actual-world-mandatory-outro-before-region",
+      "passed": true,
+      "detail": {
+        "navigation": {
+          "kind": "replace",
+          "href": "/game/?v=painted-world-game-1&story=required&focus=current#map"
+        },
+        "ready": false,
+        "noWrites": true
+      }
+    },
+    {
+      "name": "actual-world-final-mara-before-region",
+      "passed": true,
+      "detail": {
+        "navigation": {
+          "kind": "replace",
+          "href": "/game/?v=painted-world-game-1&story=required&focus=current#map"
+        },
+        "ready": false,
+        "noWrites": true
+      }
+    },
+    {
+      "name": "actual-world-automatic-regional-entry-1",
+      "passed": true,
+      "detail": {
+        "target": "aggregates_lake",
+        "href": "file:///workspace/sutrazen-map/game25D/wisdom/?v=wisdom-region-1&landmark=aggregates_lake",
+        "mode": "25d"
+      }
+    },
+    {
+      "name": "actual-world-automatic-regional-entry-4",
+      "passed": true,
+      "detail": {
+        "target": "path_station",
+        "href": "file:///workspace/sutrazen-map/game25D/wisdom/?v=wisdom-region-1&landmark=path_station",
+        "mode": "25d"
+      }
+    },
+    {
+      "name": "actual-world-automatic-regional-entry-13",
+      "passed": true,
+      "detail": {
+        "target": "fruition_valley",
+        "href": "file:///workspace/sutrazen-map/game25D/wisdom/?v=wisdom-region-1&landmark=fruition_valley",
+        "mode": "25d"
+      }
+    },
+    {
+      "name": "actual-world-explicit-full-view-and-manual-return-to-wisdom",
+      "passed": true,
+      "detail": {
+        "explicitViewPreserved": true,
+        "manualTarget": "aggregates_lake",
+        "writeKeys": [
+          "sutrazen.play.painted-position.v1"
+        ]
+      }
+    },
+    {
+      "name": "actual-world-other-chapter-stays-and-manual-review-uses-wheel",
+      "passed": true,
+      "detail": {
+        "currentBook": "four-purities-six-recollections",
+        "manualTarget": "truth_wheel_ruin"
+      }
+    },
+    {
+      "name": "manual-regional-action-rechecks-new-required-story",
+      "passed": true,
+      "detail": {
+        "requiredWins": true,
+        "noPositionOrProgressWrites": true
+      }
+    },
+    {
+      "name": "actual-world-after-finished-ending-default-opens-wisdom-wheel",
+      "passed": true,
+      "detail": {
+        "afterFinishedEnding": true,
+        "target": "truth_wheel_ruin",
+        "noNewStorage": true
+      }
+    },
+    {
+      "name": "actual-world-after-finished-ending-explicit-world-stays",
+      "passed": true,
+      "detail": {
+        "explicitWorld": true,
+        "noAutomaticRedirect": true
+      }
+    },
+    {
+      "name": "missing-currentBookId-is-not-a-completed-journey",
+      "passed": true,
+      "detail": {
+        "undefinedIsNotNull": true,
+        "eligibilityStillRequired": true
+      }
+    },
+    {
+      "name": "shared-progress-story-mode-reader-files-unchanged",
+      "passed": true,
+      "detail": {
+        "protectedFiles": [
+          "play/map-mode.js",
+          "play/worldmap-v4/data.js",
+          "play/worldmap-v4/text.js",
+          "game3D/journey.js",
+          "play/route/eligibility.js",
+          "play/story/flow.js",
+          "play/story/data.js",
+          "play/story/handoff.js",
+          "play/collection/store.js",
+          "play/collection/reader-bridge.js",
+          "game25D/world/progression.js",
+          "game25D/world/painter.js"
+        ]
+      }
+    }
+  ],
+  "failures": [],
+  "observations": [],
+  "sourcesStable": true,
+  "routesSha256": "a076fa66dfca56a305f25941466327b853736dc7dca6c6b1c9b2d43f0c8f9aa9",
+  "passed": true
+}

@@ -1,0 +1,1849 @@
+{
+  "result": "pass",
+  "engine": "Chromium software WebGL",
+  "physicalSafari": false,
+  "cases": [
+    {
+      "kind": "controls",
+      "viewport": [
+        390,
+        724
+      ],
+      "issues": []
+    },
+    {
+      "kind": "controls",
+      "viewport": [
+        844,
+        390
+      ],
+      "issues": []
+    },
+    {
+      "kind": "controls",
+      "viewport": [
+        1180,
+        820
+      ],
+      "issues": []
+    }
+  ],
+  "errors": [],
+  "httpErrors": [],
+  "initial": {
+    "version": "wisdom-region-1",
+    "ready": true,
+    "moving": false,
+    "blocked": false,
+    "totalDistance": 0,
+    "position": {
+      "x": -1.375,
+      "z": 20.77126169735483,
+      "y": 0
+    },
+    "projectedFoot": {
+      "x": 803,
+      "y": 822.9999999999999
+    },
+    "view": {
+      "x": -232.04744069912613,
+      "y": -235,
+      "width": 1180,
+      "height": 820,
+      "scale": 1.0237203495630463
+    },
+    "selected": "truth_wheel_ruin",
+    "currentBookId": null,
+    "currentLandmarkId": null,
+    "completedIds": [
+      "four-truths",
+      "five-aggregates",
+      "six-senses",
+      "twelve-links",
+      "eightfold-path",
+      "four-purities-six-recollections",
+      "mindfulness",
+      "right-effort",
+      "anapana",
+      "iddhipada",
+      "four-jhanas",
+      "five-roots-powers",
+      "seven-factors",
+      "four-fruits-ten-fetters"
+    ],
+    "joystick": {
+      "x": 0,
+      "y": 0,
+      "magnitude": 0,
+      "active": false
+    },
+    "actor": {
+      "kind": "approved single 3D traveller projected over painted terrain",
+      "position": [
+        -1.375,
+        0,
+        20.77126169735483
+      ],
+      "yaw": 0.22,
+      "projectedFoot": {
+        "x": 803,
+        "y": 822.9999999999999
+      },
+      "projection": {
+        "origin": {
+          "x": 836,
+          "y": 470.5
+        },
+        "pixelsPerWorldUnit": 24,
+        "pitch": 0.7853981633974483
+      },
+      "camera": {
+        "fixed": true,
+        "position": [
+          -1.375,
+          13.777922061357856,
+          33.49918375871269
+        ],
+        "quaternion": [
+          -0.38268343236508967,
+          0,
+          0,
+          0.9238795325112867
+        ],
+        "frustum": [
+          -6.666666666666667,
+          6.666666666666667,
+          6.666666666666667,
+          -6.666666666666667
+        ]
+      },
+      "canvas": {
+        "width": 320,
+        "height": 320,
+        "pixelRatio": 1.0237203495630463,
+        "displayScale": 1.0237203495630463,
+        "offset": {
+          "x": -160,
+          "y": -177.819
+        }
+      },
+      "composedRootProjectionError": 9.088590115879924e-05,
+      "gait": {
+        "distance": 0,
+        "phase": 0.31000000000000005,
+        "weight": 0,
+        "moving": false,
+        "frames": 2,
+        "strideLength": 1.65,
+        "lift": 0.22,
+        "lockFeet": true,
+        "feet": [
+          {
+            "side": -1,
+            "contact": true,
+            "lift": 0,
+            "swing": -0.0,
+            "pitch": 0,
+            "local": [
+              -0.22499999217689037,
+              0.09500000113621354,
+              0.20000000018627162
+            ],
+            "world": [
+              -1.5509309938080096,
+              0.09500000113621354,
+              21.015542850888696
+            ]
+          },
+          {
+            "side": 1,
+            "contact": false,
+            "lift": 0,
+            "swing": 0,
+            "pitch": 0,
+            "local": [
+              0.22499999217688949,
+              0.09500000113621354,
+              0.20000000018626807
+            ],
+            "world": [
+              -1.1117771568783443,
+              0.09500000113621354,
+              20.91733952391677
+            ]
+          }
+        ],
+        "body": {
+          "bob": 0,
+          "sway": 0,
+          "lean": 0
+        },
+        "rig": {
+          "body": "walking-body-pivot",
+          "head": "walking-head-counterbalance",
+          "robe": "walking-robe-pivot",
+          "arms": [
+            "walking-left-arm",
+            "walking-right-arm"
+          ],
+          "tail": "walking-tail-pivot"
+        },
+        "geometryAndPaintChanged": false
+      },
+      "terrainContacts": {
+        "updates": 5,
+        "terrainFootCorrection": true,
+        "basePoseRestoredBeforeGait": true,
+        "phase": 0.31000000000000005,
+        "feet": [
+          {
+            "name": "walking-left-foot",
+            "contact": true,
+            "world": [
+              -1.5509309938080111,
+              0.09500000113621354,
+              21.01554285088869
+            ],
+            "normal": [
+              -0.0,
+              1,
+              -0.0
+            ],
+            "clearance": 0,
+            "terrainHeight": 0
+          },
+          {
+            "name": "walking-right-foot",
+            "contact": true,
+            "world": [
+              -1.111777156878344,
+              0.09500000113621354,
+              20.917339523916766
+            ],
+            "normal": [
+              -0.0,
+              1,
+              -0.0
+            ],
+            "clearance": 0,
+            "terrainHeight": 0
+          }
+        ]
+      },
+      "shadow": {
+        "kind": "actual animated-mesh directional projection",
+        "resolution": 512,
+        "maximumUpdatesPerSecond": 20,
+        "actorMeshes": 37,
+        "updates": 2,
+        "lastDrawCalls": 37,
+        "lastTriangles": 38744,
+        "worldShadowSettingsUnchanged": true,
+        "usesBlob": false,
+        "receiverY": 0.008,
+        "terrainReceiver": true,
+        "vertices": 625,
+        "opacity": 0.24,
+        "softness": 2.4,
+        "sunDirection": [
+          -4,
+          16,
+          6
+        ]
+      },
+      "art": {
+        "characters": {
+          "style": "round storybook toy-like kitten proportions",
+          "defaultSourcesUntouched": true,
+          "changedMeshCount": 26,
+          "standing": {
+            "meshes": 37,
+            "vertices": 40617,
+            "triangles": 38744,
+            "finite": true,
+            "min": [
+              -0.9221775531768799,
+              0.004999999888241291,
+              -0.5776038765907288
+            ],
+            "max": [
+              0.9221775531768799,
+              2.481735183096126,
+              0.6033847127118832
+            ],
+            "size": [
+              1.8443551063537598,
+              2.4767351832078845,
+              1.180988589302612
+            ]
+          },
+          "companion": null,
+          "replacements": [
+            {
+              "name": "left rounded ear shell",
+              "reason": "new broad rounded-triangle ear"
+            },
+            {
+              "name": "recessed rose ear",
+              "reason": "new broad rounded-triangle ear"
+            },
+            {
+              "name": "soft ivory inner-ear tuft",
+              "reason": "soft rounded inner-ear fur"
+            },
+            {
+              "name": "right rounded ear shell",
+              "reason": "new broad rounded-triangle ear"
+            },
+            {
+              "name": "recessed rose ear",
+              "reason": "new broad rounded-triangle ear"
+            },
+            {
+              "name": "soft ivory inner-ear tuft",
+              "reason": "soft rounded inner-ear fur"
+            },
+            {
+              "name": "continuous folded golden robe",
+              "reason": "compact continuous robe with a round hem"
+            },
+            {
+              "name": "ivory inner V collar",
+              "reason": "collar follows compact torso"
+            },
+            {
+              "name": "overlapping diagonal robe lapel",
+              "reason": "collar follows compact torso"
+            },
+            {
+              "name": "underlapping robe collar",
+              "reason": "collar follows compact torso"
+            },
+            {
+              "name": "stitched lapel edge",
+              "reason": "collar follows compact torso"
+            },
+            {
+              "name": "curved tapering ringed tail",
+              "reason": "short fluffy cat tail with a soft lofted silhouette and rounded end"
+            },
+            {
+              "name": "soft tapered robe sleeve",
+              "reason": "short bent sleeve, shoulder to abdomen"
+            },
+            {
+              "name": "soft tapered robe sleeve",
+              "reason": "short bent sleeve, shoulder to abdomen"
+            },
+            {
+              "name": "gently folded paw",
+              "reason": "short round paw held before the torso"
+            },
+            {
+              "name": "gently folded paw",
+              "reason": "short round paw held before the torso"
+            },
+            {
+              "name": "fine paw crease",
+              "reason": "small crease follows raised paw"
+            },
+            {
+              "name": "fine paw crease",
+              "reason": "small crease follows raised paw"
+            },
+            {
+              "name": "fine paw crease",
+              "reason": "small crease follows raised paw"
+            },
+            {
+              "name": "fine paw crease",
+              "reason": "small crease follows raised paw"
+            },
+            {
+              "name": "small tapered bare foot",
+              "reason": "short softly tapered foot"
+            },
+            {
+              "name": "small tapered bare foot",
+              "reason": "short softly tapered foot"
+            },
+            {
+              "name": "rounded toe crease",
+              "reason": "toe detail follows short foot"
+            },
+            {
+              "name": "rounded toe crease",
+              "reason": "toe detail follows short foot"
+            },
+            {
+              "name": "rounded toe crease",
+              "reason": "toe detail follows short foot"
+            },
+            {
+              "name": "rounded toe crease",
+              "reason": "toe detail follows short foot"
+            }
+          ],
+          "faces": [
+            {
+              "name": "sculpted continuous cheek-and-chin head",
+              "faceGeometryAndUVUnchanged": true,
+              "originalPaintTexture": "a53f7b87-6eb0-4c11-a3ca-73dbcbb5d83a",
+              "eyeStyle": "original solid painted coffee dots"
+            }
+          ]
+        },
+        "materials": {
+          "style": "vivid-sunny-storybook-surfaces",
+          "generatedTextures": 12,
+          "textureObjects": 12,
+          "clonedMaterials": 13,
+          "replacedMaterialSlots": 37,
+          "geometryChanged": false,
+          "externalAssets": false,
+          "eyeChecks": [
+            {
+              "role": "fur original paint retained",
+              "sourceTexture": "a53f7b87-6eb0-4c11-a3ca-73dbcbb5d83a",
+              "protectedPixels": 524288,
+              "changedProtectedPixels": 0,
+              "bumpNeutralAtEyes": true,
+              "method": "original face CanvasTexture unchanged; detail modulation masked in face UV window"
+            }
+          ],
+          "allProtectedEyePixelsExact": true,
+          "coastDepthAtlas": null,
+          "landmarkMaterialSlots": 0,
+          "biomeMaterialSlots": {
+            "islands": 0,
+            "mainland": 0,
+            "south": 0,
+            "harbor": 0
+          },
+          "uvlessHeroMeshes": [
+            "overlapping diagonal robe lapel",
+            "underlapping robe collar"
+          ],
+          "roughness": "matte fur/cloth/sandstone; softly reflective blue water",
+          "grassAverage": "#58b72a",
+          "palette": {
+            "grass": "#58b72a",
+            "ocean": "#087bc8",
+            "shallows": "#24c8da",
+            "freshwater": "#0fa1b1",
+            "road": "#e4b654"
+          },
+          "retainedOriginalPaintMaps": 2,
+          "sharedFurTemplates": 2,
+          "textureMemoryEstimateMiB": 14.7
+        }
+      },
+      "render": {
+        "frames": 2,
+        "drawCalls": 38,
+        "triangles": 39896
+      },
+      "distance": 0,
+      "moving": false,
+      "disposed": false
+    },
+    "surface": {
+      "x": -1.375,
+      "z": 20.77126169735483,
+      "height": 0,
+      "gradient": {
+        "x": 0,
+        "z": 0
+      },
+      "normal": {
+        "x": -0.0,
+        "y": 1,
+        "z": -0.0
+      },
+      "slope": 0,
+      "walkable": true,
+      "surfaceId": "lake-loop-0",
+      "y": 0,
+      "kind": "path",
+      "pathId": "lake-loop",
+      "blockedReason": null,
+      "lockedLandmark": null,
+      "gateId": null,
+      "pixel": {
+        "x": 803,
+        "y": 823
+      }
+    },
+    "terrain": {
+      "version": "wisdom-city-1",
+      "projection": {
+        "origin": {
+          "x": 836,
+          "y": 470.5
+        },
+        "pixelsPerWorldUnit": 24,
+        "pitch": 0.7853981633974483
+      },
+      "nativeSize": [
+        2455,
+        1001.25
+      ],
+      "footRadius": 0.2,
+      "speed": 4,
+      "routes": 13,
+      "loopPoints": 70,
+      "visibleArchedBridges": 5,
+      "publicLoopAlwaysOpen": true,
+      "precinctGates": [
+        {
+          "id": "dependent_origination_court",
+          "pathId": "court-stairs",
+          "open": true
+        },
+        {
+          "id": "aggregates_lake",
+          "pathId": "lake-observation-bay",
+          "open": true
+        },
+        {
+          "id": "senses_lake",
+          "pathId": "waterfall-observation-bay",
+          "open": true
+        },
+        {
+          "id": "fruition_valley",
+          "pathId": "flower-climb",
+          "open": true
+        },
+        {
+          "id": "path_station",
+          "pathId": "station-veranda",
+          "open": true
+        }
+      ],
+      "heightSampler": "shared continuous bilinear field with blended authored paths and true bridge arches",
+      "terrain": {
+        "coordinateSpace": "world-XZ-height-H",
+        "projection": {
+          "origin": {
+            "u": 836,
+            "v": 470.5
+          },
+          "basisX": [
+            24,
+            0
+          ],
+          "basisZ": [
+            0,
+            16.97056274847714
+          ],
+          "basisHeight": [
+            0,
+            -16.970562748477143
+          ]
+        },
+        "footRadius": 0.2,
+        "maxStep": 0.3,
+        "maxSlope": 0.72,
+        "heightGrid": {
+          "originX": -36,
+          "originZ": -29,
+          "stepX": 0.15987933634992457,
+          "stepZ": 0.1598984771573604,
+          "columns": 664,
+          "rows": 395,
+          "minHeight": -0.8999999985957088,
+          "maxHeight": 3.2499856034626586
+        },
+        "groundRegionCount": 417,
+        "blockedRegionCount": 13,
+        "boundarySegmentCount": 1309
+      },
+      "counters": {
+        "samples": 50,
+        "motions": 0
+      }
+    },
+    "occluders": [
+      {
+        "id": "wheel-upright",
+        "foot": {
+          "x": 792,
+          "y": 724
+        },
+        "depth": "back"
+      },
+      {
+        "id": "column-left-front",
+        "foot": {
+          "x": 601,
+          "y": 792
+        },
+        "depth": "back"
+      },
+      {
+        "id": "column-left-rear",
+        "foot": {
+          "x": 650,
+          "y": 722
+        },
+        "depth": "back"
+      },
+      {
+        "id": "column-right-rear",
+        "foot": {
+          "x": 950,
+          "y": 731
+        },
+        "depth": "back"
+      }
+    ],
+    "overviewOpen": false,
+    "landmarks": [
+      {
+        "id": "truth_wheel_ruin",
+        "label": "四聖諦法輪遺跡",
+        "bookId": "four-truths",
+        "access": {
+          "id": "truth_wheel_ruin",
+          "known": true,
+          "canStart": false,
+          "canReview": true,
+          "canRead": true,
+          "canComplete": false,
+          "isCurrent": false,
+          "status": "completed",
+          "hasBookmark": false,
+          "resumePosition": null,
+          "totalSteps": 29,
+          "landmarkId": "truth_wheel_ruin",
+          "bookId": "four-truths",
+          "knownLandmark": true,
+          "canEnter": true,
+          "fogged": false,
+          "revealed": true
+        },
+        "point": {
+          "x": -1.8333333333333333,
+          "z": 17.942834572608643,
+          "height": 0,
+          "gradient": {
+            "x": 0,
+            "z": 0
+          },
+          "normal": {
+            "x": -0.0,
+            "y": 1,
+            "z": -0.0
+          },
+          "slope": 0,
+          "walkable": true,
+          "surfaceId": "wheel-approach-1",
+          "y": 0,
+          "kind": "path",
+          "pathId": "wheel-approach",
+          "blockedReason": null,
+          "lockedLandmark": null,
+          "gateId": null,
+          "pixel": {
+            "x": 792,
+            "y": 775
+          },
+          "distance": 0
+        },
+        "pixel": {
+          "x": 792,
+          "y": 775
+        }
+      },
+      {
+        "id": "aggregates_lake",
+        "label": "苦諦-五陰湖",
+        "bookId": "five-aggregates",
+        "access": {
+          "id": "aggregates_lake",
+          "known": true,
+          "canStart": false,
+          "canReview": true,
+          "canRead": true,
+          "canComplete": false,
+          "isCurrent": false,
+          "status": "completed",
+          "hasBookmark": false,
+          "resumePosition": null,
+          "totalSteps": 54,
+          "landmarkId": "aggregates_lake",
+          "bookId": "five-aggregates",
+          "knownLandmark": true,
+          "canEnter": true,
+          "fogged": false,
+          "revealed": true
+        },
+        "point": {
+          "x": -18.25,
+          "z": -9.278957719161104,
+          "height": 0.65,
+          "gradient": {
+            "x": 0,
+            "z": 0
+          },
+          "normal": {
+            "x": -0.0,
+            "y": 1,
+            "z": -0.0
+          },
+          "slope": 0,
+          "walkable": true,
+          "surfaceId": "lake-observation-bay-1",
+          "y": 0.65,
+          "kind": "precinct",
+          "pathId": "lake-observation-bay",
+          "blockedReason": null,
+          "lockedLandmark": null,
+          "gateId": null,
+          "pixel": {
+            "x": 398,
+            "y": 302
+          },
+          "distance": 0
+        },
+        "pixel": {
+          "x": 398,
+          "y": 302
+        }
+      },
+      {
+        "id": "senses_lake",
+        "label": "苦諦-六處湖",
+        "bookId": "six-senses",
+        "access": {
+          "id": "senses_lake",
+          "known": true,
+          "canStart": false,
+          "canReview": true,
+          "canRead": true,
+          "canComplete": false,
+          "isCurrent": false,
+          "status": "completed",
+          "hasBookmark": false,
+          "resumePosition": null,
+          "totalSteps": 115,
+          "landmarkId": "senses_lake",
+          "bookId": "six-senses",
+          "knownLandmark": true,
+          "canEnter": true,
+          "fogged": false,
+          "revealed": true
+        },
+        "point": {
+          "x": 0.375,
+          "z": -9.573585544655497,
+          "height": 0.65,
+          "gradient": {
+            "x": 0,
+            "z": 0
+          },
+          "normal": {
+            "x": -0.0,
+            "y": 1,
+            "z": -0.0
+          },
+          "slope": 0,
+          "walkable": true,
+          "surfaceId": "waterfall-observation-bay-1",
+          "y": 0.65,
+          "kind": "precinct",
+          "pathId": "waterfall-observation-bay",
+          "blockedReason": null,
+          "lockedLandmark": null,
+          "gateId": null,
+          "pixel": {
+            "x": 845,
+            "y": 297
+          },
+          "distance": 0
+        },
+        "pixel": {
+          "x": 845,
+          "y": 297.00000000000006
+        }
+      },
+      {
+        "id": "dependent_origination_court",
+        "label": "集諦-十二因緣輪庭",
+        "bookId": "twelve-links",
+        "access": {
+          "id": "dependent_origination_court",
+          "known": true,
+          "canStart": false,
+          "canReview": true,
+          "canRead": true,
+          "canComplete": false,
+          "isCurrent": false,
+          "status": "completed",
+          "hasBookmark": false,
+          "resumePosition": null,
+          "totalSteps": 77,
+          "landmarkId": "dependent_origination_court",
+          "bookId": "twelve-links",
+          "knownLandmark": true,
+          "canEnter": true,
+          "fogged": false,
+          "revealed": true
+        },
+        "point": {
+          "x": -23.75,
+          "z": 11.123585544655498,
+          "height": 0.9000000000000001,
+          "gradient": {
+            "x": 0,
+            "z": 0
+          },
+          "normal": {
+            "x": -0.0,
+            "y": 1,
+            "z": -0.0
+          },
+          "slope": 0,
+          "walkable": true,
+          "surfaceId": "court-stairs-4",
+          "y": 0.9000000000000001,
+          "kind": "precinct",
+          "pathId": "court-stairs",
+          "blockedReason": null,
+          "lockedLandmark": null,
+          "gateId": null,
+          "pixel": {
+            "x": 266,
+            "y": 644
+          },
+          "distance": 0
+        },
+        "pixel": {
+          "x": 266,
+          "y": 644
+        }
+      },
+      {
+        "id": "path_station",
+        "label": "道諦-八正道驛站",
+        "bookId": "eightfold-path",
+        "access": {
+          "id": "path_station",
+          "known": true,
+          "canStart": false,
+          "canReview": true,
+          "canRead": true,
+          "canComplete": false,
+          "isCurrent": false,
+          "status": "completed",
+          "hasBookmark": false,
+          "resumePosition": null,
+          "totalSteps": 110,
+          "landmarkId": "path_station",
+          "bookId": "eightfold-path",
+          "knownLandmark": true,
+          "canEnter": true,
+          "fogged": false,
+          "revealed": true
+        },
+        "point": {
+          "x": 27.25,
+          "z": 18.882090223597434,
+          "height": 0.3493729132159107,
+          "gradient": {
+            "x": 0.010078959540573137,
+            "z": -0.001083441914412321
+          },
+          "normal": {
+            "x": -0.010078441727208932,
+            "y": 0.9999486243235604,
+            "z": 0.001083386251851085
+          },
+          "slope": 0.010137024800325573,
+          "walkable": true,
+          "surfaceId": "station-veranda-3",
+          "y": 0.3493729132159107,
+          "kind": "precinct",
+          "pathId": "station-veranda",
+          "blockedReason": null,
+          "lockedLandmark": null,
+          "gateId": null,
+          "pixel": {
+            "x": 1490,
+            "y": 785.0106420156181
+          },
+          "distance": 0
+        },
+        "pixel": {
+          "x": 1490,
+          "y": 785.0106420156181
+        }
+      },
+      {
+        "id": "fruition_valley",
+        "label": "滅諦-四向四果與十結",
+        "bookId": "four-fruits-ten-fetters",
+        "access": {
+          "id": "fruition_valley",
+          "known": true,
+          "canStart": false,
+          "canReview": true,
+          "canRead": true,
+          "canComplete": false,
+          "isCurrent": false,
+          "status": "completed",
+          "hasBookmark": false,
+          "resumePosition": null,
+          "totalSteps": 75,
+          "landmarkId": "fruition_valley",
+          "bookId": "four-fruits-ten-fetters",
+          "knownLandmark": true,
+          "canEnter": true,
+          "fogged": false,
+          "revealed": true
+        },
+        "point": {
+          "x": -23.875,
+          "z": -16.31423909339967,
+          "height": 2.097986173601298,
+          "gradient": {
+            "x": 0.07069831654135465,
+            "z": -0.00650006482331924
+          },
+          "normal": {
+            "x": -0.07052080977132626,
+            "y": 0.997489236254663,
+            "z": 0.0064837446962185095
+          },
+          "slope": 0.07099649853682174,
+          "walkable": true,
+          "surfaceId": "flower-climb-7",
+          "y": 2.097986173601298,
+          "kind": "precinct",
+          "pathId": "flower-climb",
+          "blockedReason": null,
+          "lockedLandmark": null,
+          "gateId": null,
+          "pixel": {
+            "x": 263,
+            "y": 158.03417576726372
+          },
+          "distance": 0
+        },
+        "pixel": {
+          "x": 263,
+          "y": 158.03417576726378
+        }
+      }
+    ]
+  },
+  "afterKeyboard": {
+    "version": "wisdom-region-1",
+    "ready": true,
+    "moving": false,
+    "blocked": false,
+    "totalDistance": 0.9328000000000003,
+    "position": {
+      "x": -2.3078000000000003,
+      "z": 20.77126169735483,
+      "y": 0
+    },
+    "projectedFoot": {
+      "x": 780.6128,
+      "y": 822.9999999999999
+    },
+    "view": {
+      "x": -209.12920848938825,
+      "y": -235,
+      "width": 1180,
+      "height": 820,
+      "scale": 1.0237203495630463
+    },
+    "selected": "truth_wheel_ruin",
+    "currentBookId": null,
+    "currentLandmarkId": null,
+    "completedIds": [
+      "four-truths",
+      "five-aggregates",
+      "six-senses",
+      "twelve-links",
+      "eightfold-path",
+      "four-purities-six-recollections",
+      "mindfulness",
+      "right-effort",
+      "anapana",
+      "iddhipada",
+      "four-jhanas",
+      "five-roots-powers",
+      "seven-factors",
+      "four-fruits-ten-fetters"
+    ],
+    "joystick": {
+      "x": 0,
+      "y": 0,
+      "magnitude": 0,
+      "active": false
+    },
+    "actor": {
+      "kind": "approved single 3D traveller projected over painted terrain",
+      "position": [
+        -2.3078000000000003,
+        0,
+        20.77126169735483
+      ],
+      "yaw": -1.5622495739361473,
+      "projectedFoot": {
+        "x": 780.6128,
+        "y": 822.9999999999999
+      },
+      "projection": {
+        "origin": {
+          "x": 836,
+          "y": 470.5
+        },
+        "pixelsPerWorldUnit": 24,
+        "pitch": 0.7853981633974483
+      },
+      "camera": {
+        "fixed": true,
+        "position": [
+          -2.3078000000000003,
+          13.777922061357856,
+          33.49918375871269
+        ],
+        "quaternion": [
+          -0.38268343236508967,
+          0,
+          0,
+          0.9238795325112867
+        ],
+        "frustum": [
+          -6.666666666666667,
+          6.666666666666667,
+          6.666666666666667,
+          -6.666666666666667
+        ]
+      },
+      "canvas": {
+        "width": 320,
+        "height": 320,
+        "pixelRatio": 1.0237203495630463,
+        "displayScale": 1.0237203495630463,
+        "offset": {
+          "x": -160,
+          "y": -177.819
+        }
+      },
+      "composedRootProjectionError": 9.088590115879924e-05,
+      "gait": {
+        "distance": 0.9328000000000003,
+        "phase": 0.8753333333333335,
+        "weight": 0.6428571428571428,
+        "moving": false,
+        "frames": 9,
+        "strideLength": 1.65,
+        "lift": 0.22,
+        "lockFeet": true,
+        "feet": [
+          {
+            "side": -1,
+            "contact": false,
+            "lift": 0.10402728441413532,
+            "swing": 0.19347105992127184,
+            "pitch": 0.1264452794478044,
+            "local": [
+              -0.2415497874245922,
+              0.19902728555034888,
+              0.39347106010753663
+            ],
+            "world": [
+              -2.703321130460269,
+              0.19902728555034888,
+              20.533083591084658
+            ]
+          },
+          {
+            "side": 1,
+            "contact": true,
+            "lift": 0,
+            "swing": -0.06930000000000021,
+            "pitch": 0,
+            "local": [
+              0.22499999217689037,
+              0.09500000113621354,
+              0.13070000018626438
+            ],
+            "world": [
+              -2.4365722306802353,
+              0.09500000113621354,
+              20.99737051879691
+            ]
+          }
+        ],
+        "body": {
+          "bob": 1.0151578255022148e-07,
+          "sway": -0.010433158855669006,
+          "lean": 0.02057142857142857
+        },
+        "rig": {
+          "body": "walking-body-pivot",
+          "head": "walking-head-counterbalance",
+          "robe": "walking-robe-pivot",
+          "arms": [
+            "walking-left-arm",
+            "walking-right-arm"
+          ],
+          "tail": "walking-tail-pivot"
+        },
+        "geometryAndPaintChanged": false
+      },
+      "terrainContacts": {
+        "updates": 20,
+        "terrainFootCorrection": true,
+        "basePoseRestoredBeforeGait": true,
+        "phase": 0.8753333333333335,
+        "feet": [
+          {
+            "name": "walking-left-foot",
+            "contact": false,
+            "world": [
+              -2.7033211304602687,
+              0.19902728555034888,
+              20.533083591084658
+            ],
+            "normal": [
+              0,
+              1,
+              0
+            ],
+            "clearance": 0.10402728441413533,
+            "terrainHeight": 0
+          },
+          {
+            "name": "walking-right-foot",
+            "contact": true,
+            "world": [
+              -2.4365722306802353,
+              0.09500000113621354,
+              20.99737051879691
+            ],
+            "normal": [
+              -0.0,
+              1,
+              -0.0
+            ],
+            "clearance": 0,
+            "terrainHeight": 0
+          }
+        ]
+      },
+      "shadow": {
+        "kind": "actual animated-mesh directional projection",
+        "resolution": 512,
+        "maximumUpdatesPerSecond": 20,
+        "actorMeshes": 37,
+        "updates": 7,
+        "lastDrawCalls": 37,
+        "lastTriangles": 38744,
+        "worldShadowSettingsUnchanged": true,
+        "usesBlob": false,
+        "receiverY": 0.008,
+        "terrainReceiver": true,
+        "vertices": 625,
+        "opacity": 0.24,
+        "softness": 2.4,
+        "sunDirection": [
+          -4,
+          16,
+          6
+        ]
+      },
+      "art": {
+        "characters": {
+          "style": "round storybook toy-like kitten proportions",
+          "defaultSourcesUntouched": true,
+          "changedMeshCount": 26,
+          "standing": {
+            "meshes": 37,
+            "vertices": 40617,
+            "triangles": 38744,
+            "finite": true,
+            "min": [
+              -0.9221775531768799,
+              0.004999999888241291,
+              -0.5776038765907288
+            ],
+            "max": [
+              0.9221775531768799,
+              2.481735183096126,
+              0.6033847127118832
+            ],
+            "size": [
+              1.8443551063537598,
+              2.4767351832078845,
+              1.180988589302612
+            ]
+          },
+          "companion": null,
+          "replacements": [
+            {
+              "name": "left rounded ear shell",
+              "reason": "new broad rounded-triangle ear"
+            },
+            {
+              "name": "recessed rose ear",
+              "reason": "new broad rounded-triangle ear"
+            },
+            {
+              "name": "soft ivory inner-ear tuft",
+              "reason": "soft rounded inner-ear fur"
+            },
+            {
+              "name": "right rounded ear shell",
+              "reason": "new broad rounded-triangle ear"
+            },
+            {
+              "name": "recessed rose ear",
+              "reason": "new broad rounded-triangle ear"
+            },
+            {
+              "name": "soft ivory inner-ear tuft",
+              "reason": "soft rounded inner-ear fur"
+            },
+            {
+              "name": "continuous folded golden robe",
+              "reason": "compact continuous robe with a round hem"
+            },
+            {
+              "name": "ivory inner V collar",
+              "reason": "collar follows compact torso"
+            },
+            {
+              "name": "overlapping diagonal robe lapel",
+              "reason": "collar follows compact torso"
+            },
+            {
+              "name": "underlapping robe collar",
+              "reason": "collar follows compact torso"
+            },
+            {
+              "name": "stitched lapel edge",
+              "reason": "collar follows compact torso"
+            },
+            {
+              "name": "curved tapering ringed tail",
+              "reason": "short fluffy cat tail with a soft lofted silhouette and rounded end"
+            },
+            {
+              "name": "soft tapered robe sleeve",
+              "reason": "short bent sleeve, shoulder to abdomen"
+            },
+            {
+              "name": "soft tapered robe sleeve",
+              "reason": "short bent sleeve, shoulder to abdomen"
+            },
+            {
+              "name": "gently folded paw",
+              "reason": "short round paw held before the torso"
+            },
+            {
+              "name": "gently folded paw",
+              "reason": "short round paw held before the torso"
+            },
+            {
+              "name": "fine paw crease",
+              "reason": "small crease follows raised paw"
+            },
+            {
+              "name": "fine paw crease",
+              "reason": "small crease follows raised paw"
+            },
+            {
+              "name": "fine paw crease",
+              "reason": "small crease follows raised paw"
+            },
+            {
+              "name": "fine paw crease",
+              "reason": "small crease follows raised paw"
+            },
+            {
+              "name": "small tapered bare foot",
+              "reason": "short softly tapered foot"
+            },
+            {
+              "name": "small tapered bare foot",
+              "reason": "short softly tapered foot"
+            },
+            {
+              "name": "rounded toe crease",
+              "reason": "toe detail follows short foot"
+            },
+            {
+              "name": "rounded toe crease",
+              "reason": "toe detail follows short foot"
+            },
+            {
+              "name": "rounded toe crease",
+              "reason": "toe detail follows short foot"
+            },
+            {
+              "name": "rounded toe crease",
+              "reason": "toe detail follows short foot"
+            }
+          ],
+          "faces": [
+            {
+              "name": "sculpted continuous cheek-and-chin head",
+              "faceGeometryAndUVUnchanged": true,
+              "originalPaintTexture": "a53f7b87-6eb0-4c11-a3ca-73dbcbb5d83a",
+              "eyeStyle": "original solid painted coffee dots"
+            }
+          ]
+        },
+        "materials": {
+          "style": "vivid-sunny-storybook-surfaces",
+          "generatedTextures": 12,
+          "textureObjects": 12,
+          "clonedMaterials": 13,
+          "replacedMaterialSlots": 37,
+          "geometryChanged": false,
+          "externalAssets": false,
+          "eyeChecks": [
+            {
+              "role": "fur original paint retained",
+              "sourceTexture": "a53f7b87-6eb0-4c11-a3ca-73dbcbb5d83a",
+              "protectedPixels": 524288,
+              "changedProtectedPixels": 0,
+              "bumpNeutralAtEyes": true,
+              "method": "original face CanvasTexture unchanged; detail modulation masked in face UV window"
+            }
+          ],
+          "allProtectedEyePixelsExact": true,
+          "coastDepthAtlas": null,
+          "landmarkMaterialSlots": 0,
+          "biomeMaterialSlots": {
+            "islands": 0,
+            "mainland": 0,
+            "south": 0,
+            "harbor": 0
+          },
+          "uvlessHeroMeshes": [
+            "overlapping diagonal robe lapel",
+            "underlapping robe collar"
+          ],
+          "roughness": "matte fur/cloth/sandstone; softly reflective blue water",
+          "grassAverage": "#58b72a",
+          "palette": {
+            "grass": "#58b72a",
+            "ocean": "#087bc8",
+            "shallows": "#24c8da",
+            "freshwater": "#0fa1b1",
+            "road": "#e4b654"
+          },
+          "retainedOriginalPaintMaps": 2,
+          "sharedFurTemplates": 2,
+          "textureMemoryEstimateMiB": 14.7
+        }
+      },
+      "render": {
+        "frames": 11,
+        "drawCalls": 38,
+        "triangles": 39896
+      },
+      "distance": 0,
+      "moving": false,
+      "disposed": false
+    },
+    "surface": {
+      "x": -2.3078000000000003,
+      "z": 20.77126169735483,
+      "height": 0,
+      "gradient": {
+        "x": 0,
+        "z": 0
+      },
+      "normal": {
+        "x": -0.0,
+        "y": 1,
+        "z": -0.0
+      },
+      "slope": 0,
+      "walkable": true,
+      "surfaceId": "lake-loop-0",
+      "y": 0,
+      "kind": "path",
+      "pathId": "lake-loop",
+      "blockedReason": null,
+      "lockedLandmark": null,
+      "gateId": null,
+      "pixel": {
+        "x": 780.6128,
+        "y": 823
+      }
+    },
+    "terrain": {
+      "version": "wisdom-city-1",
+      "projection": {
+        "origin": {
+          "x": 836,
+          "y": 470.5
+        },
+        "pixelsPerWorldUnit": 24,
+        "pitch": 0.7853981633974483
+      },
+      "nativeSize": [
+        2455,
+        1001.25
+      ],
+      "footRadius": 0.2,
+      "speed": 4,
+      "routes": 13,
+      "loopPoints": 70,
+      "visibleArchedBridges": 5,
+      "publicLoopAlwaysOpen": true,
+      "precinctGates": [
+        {
+          "id": "dependent_origination_court",
+          "pathId": "court-stairs",
+          "open": true
+        },
+        {
+          "id": "aggregates_lake",
+          "pathId": "lake-observation-bay",
+          "open": true
+        },
+        {
+          "id": "senses_lake",
+          "pathId": "waterfall-observation-bay",
+          "open": true
+        },
+        {
+          "id": "fruition_valley",
+          "pathId": "flower-climb",
+          "open": true
+        },
+        {
+          "id": "path_station",
+          "pathId": "station-veranda",
+          "open": true
+        }
+      ],
+      "heightSampler": "shared continuous bilinear field with blended authored paths and true bridge arches",
+      "terrain": {
+        "coordinateSpace": "world-XZ-height-H",
+        "projection": {
+          "origin": {
+            "u": 836,
+            "v": 470.5
+          },
+          "basisX": [
+            24,
+            0
+          ],
+          "basisZ": [
+            0,
+            16.97056274847714
+          ],
+          "basisHeight": [
+            0,
+            -16.970562748477143
+          ]
+        },
+        "footRadius": 0.2,
+        "maxStep": 0.3,
+        "maxSlope": 0.72,
+        "heightGrid": {
+          "originX": -36,
+          "originZ": -29,
+          "stepX": 0.15987933634992457,
+          "stepZ": 0.1598984771573604,
+          "columns": 664,
+          "rows": 395,
+          "minHeight": -0.8999999985957088,
+          "maxHeight": 3.2499856034626586
+        },
+        "groundRegionCount": 417,
+        "blockedRegionCount": 13,
+        "boundarySegmentCount": 1309
+      },
+      "counters": {
+        "samples": 83,
+        "motions": 6
+      }
+    },
+    "occluders": [
+      {
+        "id": "wheel-upright",
+        "foot": {
+          "x": 792,
+          "y": 724
+        },
+        "depth": "back"
+      },
+      {
+        "id": "column-left-front",
+        "foot": {
+          "x": 601,
+          "y": 792
+        },
+        "depth": "back"
+      },
+      {
+        "id": "column-left-rear",
+        "foot": {
+          "x": 650,
+          "y": 722
+        },
+        "depth": "back"
+      },
+      {
+        "id": "column-right-rear",
+        "foot": {
+          "x": 950,
+          "y": 731
+        },
+        "depth": "back"
+      }
+    ],
+    "overviewOpen": false,
+    "landmarks": [
+      {
+        "id": "truth_wheel_ruin",
+        "label": "四聖諦法輪遺跡",
+        "bookId": "four-truths",
+        "access": {
+          "id": "truth_wheel_ruin",
+          "known": true,
+          "canStart": false,
+          "canReview": true,
+          "canRead": true,
+          "canComplete": false,
+          "isCurrent": false,
+          "status": "completed",
+          "hasBookmark": false,
+          "resumePosition": null,
+          "totalSteps": 29,
+          "landmarkId": "truth_wheel_ruin",
+          "bookId": "four-truths",
+          "knownLandmark": true,
+          "canEnter": true,
+          "fogged": false,
+          "revealed": true
+        },
+        "point": {
+          "x": -1.8333333333333333,
+          "z": 17.942834572608643,
+          "height": 0,
+          "gradient": {
+            "x": 0,
+            "z": 0
+          },
+          "normal": {
+            "x": -0.0,
+            "y": 1,
+            "z": -0.0
+          },
+          "slope": 0,
+          "walkable": true,
+          "surfaceId": "wheel-approach-1",
+          "y": 0,
+          "kind": "path",
+          "pathId": "wheel-approach",
+          "blockedReason": null,
+          "lockedLandmark": null,
+          "gateId": null,
+          "pixel": {
+            "x": 792,
+            "y": 775
+          },
+          "distance": 0
+        },
+        "pixel": {
+          "x": 792,
+          "y": 775
+        }
+      },
+      {
+        "id": "aggregates_lake",
+        "label": "苦諦-五陰湖",
+        "bookId": "five-aggregates",
+        "access": {
+          "id": "aggregates_lake",
+          "known": true,
+          "canStart": false,
+          "canReview": true,
+          "canRead": true,
+          "canComplete": false,
+          "isCurrent": false,
+          "status": "completed",
+          "hasBookmark": false,
+          "resumePosition": null,
+          "totalSteps": 54,
+          "landmarkId": "aggregates_lake",
+          "bookId": "five-aggregates",
+          "knownLandmark": true,
+          "canEnter": true,
+          "fogged": false,
+          "revealed": true
+        },
+        "point": {
+          "x": -18.25,
+          "z": -9.278957719161104,
+          "height": 0.65,
+          "gradient": {
+            "x": 0,
+            "z": 0
+          },
+          "normal": {
+            "x": -0.0,
+            "y": 1,
+            "z": -0.0
+          },
+          "slope": 0,
+          "walkable": true,
+          "surfaceId": "lake-observation-bay-1",
+          "y": 0.65,
+          "kind": "precinct",
+          "pathId": "lake-observation-bay",
+          "blockedReason": null,
+          "lockedLandmark": null,
+          "gateId": null,
+          "pixel": {
+            "x": 398,
+            "y": 302
+          },
+          "distance": 0
+        },
+        "pixel": {
+          "x": 398,
+          "y": 302
+        }
+      },
+      {
+        "id": "senses_lake",
+        "label": "苦諦-六處湖",
+        "bookId": "six-senses",
+        "access": {
+          "id": "senses_lake",
+          "known": true,
+          "canStart": false,
+          "canReview": true,
+          "canRead": true,
+          "canComplete": false,
+          "isCurrent": false,
+          "status": "completed",
+          "hasBookmark": false,
+          "resumePosition": null,
+          "totalSteps": 115,
+          "landmarkId": "senses_lake",
+          "bookId": "six-senses",
+          "knownLandmark": true,
+          "canEnter": true,
+          "fogged": false,
+          "revealed": true
+        },
+        "point": {
+          "x": 0.375,
+          "z": -9.573585544655497,
+          "height": 0.65,
+          "gradient": {
+            "x": 0,
+            "z": 0
+          },
+          "normal": {
+            "x": -0.0,
+            "y": 1,
+            "z": -0.0
+          },
+          "slope": 0,
+          "walkable": true,
+          "surfaceId": "waterfall-observation-bay-1",
+          "y": 0.65,
+          "kind": "precinct",
+          "pathId": "waterfall-observation-bay",
+          "blockedReason": null,
+          "lockedLandmark": null,
+          "gateId": null,
+          "pixel": {
+            "x": 845,
+            "y": 297
+          },
+          "distance": 0
+        },
+        "pixel": {
+          "x": 845,
+          "y": 297.00000000000006
+        }
+      },
+      {
+        "id": "dependent_origination_court",
+        "label": "集諦-十二因緣輪庭",
+        "bookId": "twelve-links",
+        "access": {
+          "id": "dependent_origination_court",
+          "known": true,
+          "canStart": false,
+          "canReview": true,
+          "canRead": true,
+          "canComplete": false,
+          "isCurrent": false,
+          "status": "completed",
+          "hasBookmark": false,
+          "resumePosition": null,
+          "totalSteps": 77,
+          "landmarkId": "dependent_origination_court",
+          "bookId": "twelve-links",
+          "knownLandmark": true,
+          "canEnter": true,
+          "fogged": false,
+          "revealed": true
+        },
+        "point": {
+          "x": -23.75,
+          "z": 11.123585544655498,
+          "height": 0.9000000000000001,
+          "gradient": {
+            "x": 0,
+            "z": 0
+          },
+          "normal": {
+            "x": -0.0,
+            "y": 1,
+            "z": -0.0
+          },
+          "slope": 0,
+          "walkable": true,
+          "surfaceId": "court-stairs-4",
+          "y": 0.9000000000000001,
+          "kind": "precinct",
+          "pathId": "court-stairs",
+          "blockedReason": null,
+          "lockedLandmark": null,
+          "gateId": null,
+          "pixel": {
+            "x": 266,
+            "y": 644
+          },
+          "distance": 0
+        },
+        "pixel": {
+          "x": 266,
+          "y": 644
+        }
+      },
+      {
+        "id": "path_station",
+        "label": "道諦-八正道驛站",
+        "bookId": "eightfold-path",
+        "access": {
+          "id": "path_station",
+          "known": true,
+          "canStart": false,
+          "canReview": true,
+          "canRead": true,
+          "canComplete": false,
+          "isCurrent": false,
+          "status": "completed",
+          "hasBookmark": false,
+          "resumePosition": null,
+          "totalSteps": 110,
+          "landmarkId": "path_station",
+          "bookId": "eightfold-path",
+          "knownLandmark": true,
+          "canEnter": true,
+          "fogged": false,
+          "revealed": true
+        },
+        "point": {
+          "x": 27.25,
+          "z": 18.882090223597434,
+          "height": 0.3493729132159107,
+          "gradient": {
+            "x": 0.010078959540573137,
+            "z": -0.001083441914412321
+          },
+          "normal": {
+            "x": -0.010078441727208932,
+            "y": 0.9999486243235604,
+            "z": 0.001083386251851085
+          },
+          "slope": 0.010137024800325573,
+          "walkable": true,
+          "surfaceId": "station-veranda-3",
+          "y": 0.3493729132159107,
+          "kind": "precinct",
+          "pathId": "station-veranda",
+          "blockedReason": null,
+          "lockedLandmark": null,
+          "gateId": null,
+          "pixel": {
+            "x": 1490,
+            "y": 785.0106420156181
+          },
+          "distance": 0
+        },
+        "pixel": {
+          "x": 1490,
+          "y": 785.0106420156181
+        }
+      },
+      {
+        "id": "fruition_valley",
+        "label": "滅諦-四向四果與十結",
+        "bookId": "four-fruits-ten-fetters",
+        "access": {
+          "id": "fruition_valley",
+          "known": true,
+          "canStart": false,
+          "canReview": true,
+          "canRead": true,
+          "canComplete": false,
+          "isCurrent": false,
+          "status": "completed",
+          "hasBookmark": false,
+          "resumePosition": null,
+          "totalSteps": 75,
+          "landmarkId": "fruition_valley",
+          "bookId": "four-fruits-ten-fetters",
+          "knownLandmark": true,
+          "canEnter": true,
+          "fogged": false,
+          "revealed": true
+        },
+        "point": {
+          "x": -23.875,
+          "z": -16.31423909339967,
+          "height": 2.097986173601298,
+          "gradient": {
+            "x": 0.07069831654135465,
+            "z": -0.00650006482331924
+          },
+          "normal": {
+            "x": -0.07052080977132626,
+            "y": 0.997489236254663,
+            "z": 0.0064837446962185095
+          },
+          "slope": 0.07099649853682174,
+          "walkable": true,
+          "surfaceId": "flower-climb-7",
+          "y": 2.097986173601298,
+          "kind": "precinct",
+          "pathId": "flower-climb",
+          "blockedReason": null,
+          "lockedLandmark": null,
+          "gateId": null,
+          "pixel": {
+            "x": 263,
+            "y": 158.03417576726372
+          },
+          "distance": 0
+        },
+        "pixel": {
+          "x": 263,
+          "y": 158.03417576726378
+        }
+      }
+    ]
+  }
+}

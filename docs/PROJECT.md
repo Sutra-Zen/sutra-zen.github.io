@@ -1,5 +1,12 @@
 # SutraZen project context
 
+## Wisdom Capital painted walking region (2026-12-01)
+
+`/game25D/wisdom/` turns the approved regional artwork into a walkable fixed-view scene. The whole painting gives coherent trees, terrain, water and city architecture; authored route/elevation, original landmark eligibility, collision and foreground masks stay separate. The eastern coast now includes a promenade, overlook and dry beach, with northern sea hidden by mountains. West and east lake routes connect across the visible northern bridges; the flower climb has its own gate.
+
+The original six IDs/book relations, robed dot-eye traveller, analog movement, story/reader flow and mode25d remain. `/world/` routes eligible wisdom chapters and the completed journey to the region after mandatory presentation; `view=world` keeps the complete map reachable. Other chapters continue on the existing whole world. Only a separate regional walking-position key is new. The original2D/3D, readers, dialogue, audio and PWA inputs remain protected. See [the region notes](../game25D/wisdom/README.md) and [focused validation](wisdom-region-validation.json) for exact completed checks and limitations.
+
+
 ## Modular2.5D world and three entry choices (2026-12-01)
 
 The author approved the whole fixed-view2.5D world and a new2.5D choice in the existing game entry for PWA testing. `/game25D/world/` contains32 independently configured landmarks, real elevation/foot collision, northern ferry islands, six lakes, four southern bridge channels and a progression-gated north/south boardwalk. Per-station JSON owns image overrides, display size, position, ground anchor and collision; moving a station also relocates its interaction/lock/base without changing the other31. Terrain, paths, water, sprites and flora remain separate layers. The author-only gallery shows all32 assets without game-progress actions.

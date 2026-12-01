@@ -1,0 +1,168 @@
+{
+  "startHashes": {
+    "/workspace/sutrazen-map/game25D/wisdom/terrain.js": "0b29d19c2533b52b918cc1e498bb35cfa9fa33b4d636ee02ecd5fc47071323d5",
+    "/workspace/sutrazen-map/game25D/wisdom/geography.js": "82c14e7c8101083696382d494c1b973a193fa6f313dc549293bb8aa62322e4bc",
+    "/workspace/sutrazen-map/game25D/terrain-path.js": "0553041ac279c57e031f89332bdee33c81d7a8bacef19c200d1f6b406697b39e"
+  },
+  "endHashes": {
+    "/workspace/sutrazen-map/game25D/wisdom/terrain.js": "0b29d19c2533b52b918cc1e498bb35cfa9fa33b4d636ee02ecd5fc47071323d5",
+    "/workspace/sutrazen-map/game25D/wisdom/geography.js": "82c14e7c8101083696382d494c1b973a193fa6f313dc549293bb8aa62322e4bc",
+    "/workspace/sutrazen-map/game25D/terrain-path.js": "0553041ac279c57e031f89332bdee33c81d7a8bacef19c200d1f6b406697b39e"
+  },
+  "explicitCount": 1000,
+  "maxExplicitError": 1.1368683772161603e-13,
+  "physicalCount": 10676,
+  "maxGroundError": 5.650139911494989e-9,
+  "maxPixelError": 9.719008176034549e-8,
+  "maxNormalError": 2.220446049250313e-16,
+  "failureCount": 0,
+  "failures": [],
+  "bridges": [
+    {
+      "id": "rear-bridge-1",
+      "authoredRise": 0.5,
+      "endpoints": [
+        0.6511833856779542,
+        0.6505000918347906
+      ],
+      "middle": 1.1474384237284374,
+      "observedRise": 0.496596684972065,
+      "maxSlope": 0.4854041746064863,
+      "unwalkable": []
+    },
+    {
+      "id": "rear-bridge-2",
+      "authoredRise": 0.48,
+      "endpoints": [
+        0.6509174621901059,
+        0.650063741642873
+      ],
+      "middle": 1.1285771631950503,
+      "observedRise": 0.47808656127856086,
+      "maxSlope": 0.42915745922976767,
+      "unwalkable": []
+    },
+    {
+      "id": "rear-bridge-3",
+      "authoredRise": 0.46,
+      "endpoints": [
+        0.6510668274399001,
+        0.6501543231048127
+      ],
+      "middle": 1.1077326030203904,
+      "observedRise": 0.4571220277480341,
+      "maxSlope": 0.45290970559520816,
+      "unwalkable": []
+    },
+    {
+      "id": "rear-bridge-4",
+      "authoredRise": 0.48,
+      "endpoints": [
+        0.6510705380310112,
+        0.650745814810061
+      ],
+      "middle": 1.127158027608678,
+      "observedRise": 0.4762498511881418,
+      "maxSlope": 0.4677900350802941,
+      "unwalkable": []
+    },
+    {
+      "id": "rear-bridge-5",
+      "authoredRise": 0.46,
+      "endpoints": [
+        0.650287945979287,
+        0.6500252382501553
+      ],
+      "middle": 1.1090484734781547,
+      "observedRise": 0.4588918813634335,
+      "maxSlope": 0.44094457917155006,
+      "unwalkable": []
+    }
+  ],
+  "palaceSupportedEdgeSamples": 48,
+  "palaceMaxJump": 3.482099071305811e-7,
+  "palaceMaxNormalAngle": 7.371181372423122e-7,
+  "palaceMaxSlope": 0.25069269432180424,
+  "palaceEdges": [
+    {
+      "edge": 3,
+      "t": 0.85,
+      "x": 26.395833333333332,
+      "z": -9.651752478399546,
+      "jump": 3.3548551803264104e-7,
+      "slope": 0.25069269432180424,
+      "normalAngle": 3.417535108679465e-7,
+      "walkableBoth": true
+    },
+    {
+      "edge": 3,
+      "t": 0.8,
+      "x": 26.458333333333332,
+      "z": -9.6016657480655,
+      "jump": 3.417598386512566e-7,
+      "slope": 0.24263155161504418,
+      "normalAngle": 3.427267074584978e-7,
+      "walkableBoth": true
+    },
+    {
+      "edge": 0,
+      "t": 0.15,
+      "x": 26.364583333333332,
+      "z": -9.881562182285174,
+      "jump": 1.2923655567931291e-7,
+      "slope": 0.23800675538880414,
+      "normalAngle": 7.330402062087726e-7,
+      "walkableBoth": true
+    },
+    {
+      "edge": 0,
+      "t": 0.05,
+      "x": 26.260416666666664,
+      "z": -9.828529173696182,
+      "jump": 1.1061531557388093e-7,
+      "slope": 0.23264714930098507,
+      "normalAngle": 5.372690074837192e-8,
+      "walkableBoth": true
+    },
+    {
+      "edge": 0,
+      "t": 0.1,
+      "x": 26.3125,
+      "z": -9.85504567799068,
+      "jump": 1.1242465491889675e-7,
+      "slope": 0.23165736957479574,
+      "normalAngle": 4.942156062059701e-8,
+      "walkableBoth": true
+    },
+    {
+      "edge": 3,
+      "t": 0.95,
+      "x": 26.270833333333332,
+      "z": -9.75192593906764,
+      "jump": 3.461950459637819e-7,
+      "slope": 0.22748240777345846,
+      "normalAngle": 1.1151007970493862e-7,
+      "walkableBoth": true
+    },
+    {
+      "edge": 3,
+      "t": 0.9,
+      "x": 26.333333333333332,
+      "z": -9.701839208733594,
+      "jump": 3.482099071305811e-7,
+      "slope": 0.22535780588792353,
+      "normalAngle": 1.1050996910178164e-7,
+      "walkableBoth": true
+    },
+    {
+      "edge": 0,
+      "t": 0.2,
+      "x": 26.416666666666664,
+      "z": -9.90807868657967,
+      "jump": 1.5558733545972814e-7,
+      "slope": 0.2248441120578555,
+      "normalAngle": 7.354594873936977e-7,
+      "walkableBoth": true
+    }
+  ]
+}

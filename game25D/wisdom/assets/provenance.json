@@ -1,0 +1,36 @@
+{
+  "title": "智慧王都可行走區域",
+  "created": "2026-12-01",
+  "nativeSize": [
+    1672,
+    941
+  ],
+  "artwork": "AI imagegen edit of author-approved regional concept, preserving painterly art while adding left footpath and northern footbridges.",
+  "approvedConcept": {
+    "source": "/workspace/generated_images/exec-79e45b3d-6029-45e7-94b4-d7007ff9f4b3.png",
+    "sha256": "93969bf4635a257fe679e3f8c856d85b865afc998aa7f24ce405cc4f1112b2b6"
+  },
+  "walkableArtwork": {
+    "file": "wisdom-capital.png",
+    "source": "/workspace/generated_images/exec-6380e41b-9c60-4166-909d-e5f621fa6657.png",
+    "sha256": "c27caea19cf47aca64f6297b83d6fb7c900825e05fb9dc3dc79ed971649b1ade"
+  },
+  "resolutionNote": "Final native1964x801; logical coordinate display2455x1001.25 at1.25. No4K or lossless-upscale claim.",
+  "scope": "Eastern wisdom capital only; no adjacent meditation region or southern peninsula.",
+  "characters": "No baked characters; approved standing robed kitten rendered independently.",
+  "coastArtwork": {
+    "file": "wisdom-capital-coast.png",
+    "nativeSize": [
+      1964,
+      801
+    ],
+    "source": "/workspace/generated_images/exec-19704c9f-47db-4a55-8768-fafd5d1e4814.png",
+    "sha256": "eb9448d673921ca7c7ffc64320560997825e20ed16bb0e7030445dedc5e67571",
+    "logicalDisplaySize": [
+      2455,
+      1001.25
+    ],
+    "sourceToLogicalScale": 1.25,
+    "note": "Right coast completed through imagegen; existing regional composition retained with minor feature shifts; authored collision/foreground is aligned to this final image."
+  }
+}
