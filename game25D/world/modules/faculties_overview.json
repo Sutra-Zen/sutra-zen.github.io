@@ -1,0 +1,30 @@
+{
+  "id": "faculties_overview",
+  "bookId": "five-roots-powers",
+  "conceptId": "roots-powers-overview",
+  "label": "五根五力群島",
+  "x": 168,
+  "y": 243,
+  "kind": "wayfinding",
+  "art": {
+    "asset": "landmarks-7",
+    "sourceRect": [
+      0,
+      627,
+      627,
+      627
+    ],
+    "width": 400,
+    "height": 400.0,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    },
+    "override": null,
+    "nativeMetadataPending": false,
+    "atlasSlot": 2
+  },
+  "obstacle": {
+    "radius": 0.65
+  }
+}

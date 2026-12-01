@@ -1,25 +1,26 @@
 import {store} from './collection/store.js?v=joy-walk-game-1';
-import {GAME_UI as T} from './game-ui-text.js?v=joy-walk-game-1';
-import {initializePrologue} from './prologue/prologue.js?v=joy-walk-game-1';
+import {GAME_UI as T} from './game-ui-text.js?v=painted-world-game-1';
+import {initializePrologue} from './prologue/prologue.js?v=painted-world-game-1';
 import {authorReviewEnabled,resetAuthorJourney} from './title-review.js?v=joy-walk-game-1';
-import {getMapMode,setMapMode} from './map-mode.js?v=joy-walk-game-1';
+import {getMapMode,setMapMode} from './map-mode.js?v=painted-world-game-1';
 // Only the author's specified attachment is accepted; no substitute illustration.
 export const TITLE_ART_FILENAME='CC1A7C32-0620-4DB2-BCD2-A9457A83C259.jpeg';
 export function initializeTitleScreen({onEnterMap,shell,opening,enabled=/^\/game(?:\/|$)/.test(location.pathname)}={}){
  const host=document.querySelector('#game-title-screen'),content=document.querySelector('#game-content');if(!host||!content)throw Error('Missing title/game content hosts.');
- const href=new URL('./title-screen.css?v=joy-walk-game-1',import.meta.url).href;if(![...document.querySelectorAll('link[rel="stylesheet"]')].some(n=>n.href===href)){const link=document.createElement('link');link.rel='stylesheet';link.href=href;document.head.append(link);}
+ const href=new URL('./title-screen.css?v=painted-world-game-1',import.meta.url).href;if(![...document.querySelectorAll('link[rel="stylesheet"]')].some(n=>n.href===href)){const link=document.createElement('link');link.rel='stylesheet';link.href=href;document.head.append(link);}
  host.querySelector('[data-title-brand]').textContent=T.brand;host.querySelector('[data-title-heading]').textContent=T.title;host.querySelector('[data-title-subtitle]').textContent=T.subtitle;host.querySelector('[data-title-tagline]').textContent=T.tagline;host.querySelector('[data-title-settings]').textContent=T.settings;
  let entered=false,prologue=null;
  const start=host.querySelector('[data-title-start]');
  let start3D=host.querySelector('[data-title-3d]');
- // Both choices run the same original opening and story gate. A legacy anchor
+ const start25D=host.querySelector('[data-title-25d]');
+ // All choices run the same original opening and story gate. A legacy anchor
  // is replaced so modified clicks cannot jump around that gate.
  if(start3D.tagName!=='BUTTON'){const button=document.createElement('button');button.className=start3D.className;button.setAttribute('data-title-3d','');start3D.replaceWith(button);start3D=button;}
- const choices=[['2d',start,T.mode2DHint],['3d',start3D,T.mode3DHint]];
+ const choices=[['2d',start,T.mode2DHint],['25d',start25D,T.mode25DHint],['3d',start3D,T.mode3DHint]];
  const modeNote=document.createElement('p');modeNote.className='game-title-mode-note';modeNote.id='game-title-mode-note';modeNote.textContent=T.mapModeNote;start3D.after(modeNote);
  for(const [mode,button,hint] of choices){button.type='button';button.dataset.titleMode=mode;button.setAttribute('aria-describedby',modeNote.id);const label=document.createElement('span');label.className='game-title-mode-label';const copy=document.createElement('span');copy.className='game-title-mode-hint';copy.textContent=hint;button.replaceChildren(label,copy);button.addEventListener('click',()=>startJourney({mode}));}
  function refresh(){const s=store.get(),resume=Boolean(s.completed.length||Object.keys(s.positions).length),mode=getMapMode();host.dataset.mapMode=mode;for(const [id,button] of choices){button.querySelector('.game-title-mode-label').textContent=T.modeEnter(id,resume);button.dataset.selected=String(mode===id);}}
- function focusChoice(){(getMapMode()==='3d'?start3D:start).focus({preventScroll:true});}
+ function focusChoice(){(choices.find(([mode])=>mode===getMapMode())?.[1]||start).focus({preventScroll:true});}
  function enterMap({updateHash=true}={}){if(prologue?.isPlaying)return;if(updateHash&&enabled){const url=new URL(location.href);url.searchParams.delete('screen');url.hash='map';history.replaceState(null,'',url.href);}host.hidden=true;content.hidden=false;shell?.setVisible(true);if(!entered){entered=true;onEnterMap?.({mode:getMapMode()});}}
  function startJourney({resume=false,mode}={}){
   if(prologue?.isPlaying||opening?.isPlaying)return;

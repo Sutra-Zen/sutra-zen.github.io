@@ -1,5 +1,25 @@
 # SutraZen project context
 
+## Modular2.5D world and three entry choices (2026-12-01)
+
+The author approved the whole fixed-view2.5D world and a new2.5D choice in the existing game entry for PWA testing. `/game25D/world/` contains32 independently configured landmarks, real elevation/foot collision, northern ferry islands, six lakes, four southern bridge channels and a progression-gated north/south boardwalk. Per-station JSON owns image overrides, display size, position, ground anchor and collision; moving a station also relocates its interaction/lock/base without changing the other31. Terrain, paths, water, sprites and flora remain separate layers. The author-only gallery shows all32 assets without game-progress actions.
+
+The original2D white-fog atlas is the modal overview, retaining the walking position; actual locked areas also reject walking. Original book eligibility, mandatory dialogue/reward notices, train/prologue and masked-Mara ending remain authoritative. Entry/settings/city/shelf/reader returns honor2d/25d/3d through the shared map preference. Only the separate walking-position key is new. The2D/3D art and original fourteen-book/scripture/media payloads stay protected; changed shared modules use a limited cache-cohort closure.
+
+See [the world notes](../game25D/world/README.md), [module index](../game25D/world/MODULES.md) and [focused validation](modular-world-validation.json). Release proof belongs to the exact merge-SHA Pages/live record in the release PR. Physical Safari/installed-PWA/deviceFPS remain separate device checks. Prior single-station/unpublished sections below are retained as historical snapshots, not current whole-world scope.
+
+## Unpublished high-resolution2.5D terrain-module study (2026-12-01)
+
+`feat/hires-wheel-module` adds `/game25D/highres/` after the author approved a high-resolution wheel station and one raised path as the next step. Purpose-drawn1536×1024 terrain and two1254×1254 transparent wheel/pillar modules replace the small-atlas-crop approach only in this new study. Fixed45-degree world/height projection, continuous low stairs, terrain feet/mesh shadows and camera-space sprite depth make the station actually walkable and layered. It retains the approved robed kitten, analog controls and explicit original journey eligibility/dialogue handoff.
+
+See [the focused validation](hires-ruin-validation.json) and [scene documentation](../game25D/highres/README.md). Production2D/3D and the previous preview remain unchanged; no production mode or publication is added. Full-world modules/streaming and progression-unlocked shortcuts are future work after author review. Physical Safari/PWA/deviceFPS remain unverified.
+
+## Unpublished fixed-view2.5D wheel-station study (2026-12-01)
+
+The independent `feat/painted-ruin-preview` draft adds `/game25D/` only for review. It reuses the approved single robed kitten and circular analog controls over a region of the unchanged actual2D atlas, with translation-only follow, ground/plinth/water collision, source-pixel pillar depth sorting and an explicit original story/eligibility handoff. The two newly mentioned attachments were not delivered, so this is a provisional composition/mechanism study, not final forest-scene art or exact broken-pillar alignment. It does not replace3D, add a title/settings mode or change production source files.
+
+Actual native joystick route recording, front/back pillar images, portrait follow, original Four Truths dialogue, CPU ground checks and final WebKit rendering are recorded in [the preview validation](painted-ruin-validation.json). A download HTML also runs from file origin using the published shared components; its local storage is separate from the production origin and its explicit button delegates back to the original game. The prototype remains unmerged/unpublished pending the supplied art and author review. Physical Safari/PWA/deviceFPS remain untested.
+
 ## First-gesture music, flat2D dock and analog walking (2026-12-01, current)
 
 An ordinary「開始旅程」gesture now precedes the group-kitten history. The65BPM player is preloaded but deferred while that gate is present; successful native playback/decoded/nonmuted output is checked before the historical text starts. Saved music-off remains off; an actual media failure provides retry/read access. The same decoder continues through the mode choices and train without a restart. This addresses first-load browser autoplay policy instead of assuming initialization produces sound.

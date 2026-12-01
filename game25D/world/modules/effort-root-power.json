@@ -1,0 +1,30 @@
+{
+  "id": "effort-root-power",
+  "bookId": "five-roots-powers",
+  "conceptId": "effort-root-power",
+  "label": "勤根・勤力",
+  "x": 912,
+  "y": 243,
+  "kind": "tree",
+  "art": {
+    "asset": "landmarks-6",
+    "sourceRect": [
+      0,
+      627,
+      627,
+      627
+    ],
+    "width": 520,
+    "height": 520.0,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    },
+    "override": null,
+    "nativeMetadataPending": false,
+    "atlasSlot": 2
+  },
+  "obstacle": {
+    "radius": 0.8
+  }
+}

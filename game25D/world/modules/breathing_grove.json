@@ -1,0 +1,30 @@
+{
+  "id": "breathing_grove",
+  "bookId": "anapana",
+  "conceptId": "anapana",
+  "label": "安那般那與止觀竹林",
+  "x": 1152,
+  "y": 405,
+  "kind": "grove",
+  "art": {
+    "asset": "landmarks-3",
+    "sourceRect": [
+      0,
+      627,
+      627,
+      627
+    ],
+    "width": 620,
+    "height": 620.0,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    },
+    "override": null,
+    "nativeMetadataPending": false,
+    "atlasSlot": 2
+  },
+  "obstacle": {
+    "radius": 1.2
+  }
+}

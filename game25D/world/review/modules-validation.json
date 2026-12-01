@@ -1,0 +1,868 @@
+{
+  "generatedAt": "2026-12-01T04:32:19.302Z",
+  "scope": "Local module/PNG/terrain contracts only; no browser, visual or device QA.",
+  "coordinates": {
+    "width": 1600,
+    "height": 900,
+    "movable": true
+  },
+  "readingFixture": {
+    "description": "All original route IDs supplied to the unchanged eligibility API for geometry QA only. No store is imported or written.",
+    "completedIds": [
+      "four-truths",
+      "five-aggregates",
+      "six-senses",
+      "twelve-links",
+      "eightfold-path",
+      "four-purities-six-recollections",
+      "mindfulness",
+      "right-effort",
+      "anapana",
+      "iddhipada",
+      "four-jhanas",
+      "five-roots-powers",
+      "seven-factors",
+      "four-fruits-ten-fetters"
+    ]
+  },
+  "modules": [
+    {
+      "id": "harbor",
+      "file": "game25D/world/modules/harbor.json",
+      "sha256": "f10eb9dae52710eb11a0c9539e31396877a975d9a318bdcd3b907eb96f77e5cd",
+      "bookId": null,
+      "conceptId": "road-overview",
+      "sourceAnchor": {
+        "x": 128,
+        "y": 423
+      },
+      "effectivePNG": {
+        "path": "game25D/world/assets/landmarks-1.png",
+        "width": 1254,
+        "height": 1254
+      },
+      "approach": {
+        "x": -67.2,
+        "z": -0.5400000000000005,
+        "height": 0.10201770119540401,
+        "supported": true,
+        "radius": 0.32,
+        "surfaceId": "harbor"
+      }
+    },
+    {
+      "id": "recollection_lighthouse",
+      "file": "game25D/world/modules/recollection_lighthouse.json",
+      "sha256": "428357e6d05090a5e7740a4cd225b81e100610fc017dca6207884b11626b270b",
+      "bookId": "four-purities-six-recollections",
+      "conceptId": "six-recollections",
+      "sourceAnchor": {
+        "x": 432,
+        "y": 405
+      },
+      "effectivePNG": {
+        "path": "game25D/world/assets/lighthouse.png",
+        "width": 1199,
+        "height": 1312
+      },
+      "approach": {
+        "x": -36.8,
+        "z": -3.0600000000000005,
+        "height": 0.08360831498992066,
+        "supported": true,
+        "radius": 0.32,
+        "surfaceId": "mainland"
+      }
+    },
+    {
+      "id": "confidence_lagoon",
+      "file": "game25D/world/modules/confidence_lagoon.json",
+      "sha256": "14f96b858541a2d69130955b757df49a7e06afed3aae24456b88075c80698866",
+      "bookId": "four-purities-six-recollections",
+      "conceptId": "four-purities",
+      "sourceAnchor": {
+        "x": 432,
+        "y": 540
+      },
+      "effectivePNG": {
+        "path": "game25D/world/assets/landmarks-1.png",
+        "width": 1254,
+        "height": 1254
+      },
+      "approach": {
+        "x": -36.8,
+        "z": 14.759999999999998,
+        "height": 0.024681122291391522,
+        "supported": true,
+        "radius": 0.32,
+        "surfaceId": "mainland"
+      }
+    },
+    {
+      "id": "endeavor_boathouse",
+      "file": "game25D/world/modules/endeavor_boathouse.json",
+      "sha256": "6c56695623ac70e69bf9532b776b8055c244e6d4f94ed265888a1b4df793e555",
+      "bookId": "iddhipada",
+      "conceptId": "iddhipada",
+      "sourceAnchor": {
+        "x": 1152,
+        "y": 531
+      },
+      "effectivePNG": {
+        "path": "game25D/world/assets/landmarks-1.png",
+        "width": 1254,
+        "height": 1254
+      },
+      "approach": {
+        "x": 35.2,
+        "z": 11.34,
+        "height": 0.024899817911248106,
+        "supported": true,
+        "radius": 0.32,
+        "surfaceId": "mainland"
+      }
+    },
+    {
+      "id": "aggregates_lake",
+      "file": "game25D/world/modules/aggregates_lake.json",
+      "sha256": "d865832d9702e0a7281c7a44badde478903b143042827d4e92fbf878bc3ce33a",
+      "bookId": "five-aggregates",
+      "conceptId": "five-aggregates",
+      "sourceAnchor": {
+        "x": 1312,
+        "y": 414
+      },
+      "effectivePNG": {
+        "path": "game25D/world/assets/landmarks-2.png",
+        "width": 1254,
+        "height": 1254
+      },
+      "approach": {
+        "x": 51.2,
+        "z": 0.3600000000000012,
+        "height": 0.028320034855564117,
+        "supported": true,
+        "radius": 0.32,
+        "surfaceId": "mainland"
+      }
+    },
+    {
+      "id": "senses_lake",
+      "file": "game25D/world/modules/senses_lake.json",
+      "sha256": "71d07bd8c37b63e06fd8083d63f27b2c238c07d493c9cc262ccf06f76234e79b",
+      "bookId": "six-senses",
+      "conceptId": "six-senses",
+      "sourceAnchor": {
+        "x": 1496,
+        "y": 414
+      },
+      "effectivePNG": {
+        "path": "game25D/world/assets/landmarks-2.png",
+        "width": 1254,
+        "height": 1254
+      },
+      "approach": {
+        "x": 69.6,
+        "z": 0.3600000000000012,
+        "height": 0.04277998355153991,
+        "supported": true,
+        "radius": 0.32,
+        "surfaceId": "mainland"
+      }
+    },
+    {
+      "id": "dependent_origination_court",
+      "file": "game25D/world/modules/dependent_origination_court.json",
+      "sha256": "aafd4f860795d311ba4cc1281f954b36a3d57078d6b2c3ad61a934e0cf3b1cdb",
+      "bookId": "twelve-links",
+      "conceptId": "twelve-links",
+      "sourceAnchor": {
+        "x": 1376,
+        "y": 504
+      },
+      "effectivePNG": {
+        "path": "game25D/world/assets/landmarks-2.png",
+        "width": 1254,
+        "height": 1254
+      },
+      "approach": {
+        "x": 57.6,
+        "z": 5.4,
+        "height": 0.09590827561697074,
+        "supported": true,
+        "radius": 0.32,
+        "surfaceId": "mainland"
+      }
+    },
+    {
+      "id": "truth_wheel_ruin",
+      "file": "game25D/world/modules/truth_wheel_ruin.json",
+      "sha256": "50768b34f36e387dc5f645cbcfb1b179e968848d843f202c9d0b67afcff9905e",
+      "bookId": "four-truths",
+      "conceptId": "four-truths",
+      "sourceAnchor": {
+        "x": 1312,
+        "y": 630
+      },
+      "effectivePNG": {
+        "path": "game25D/highres/assets/dharma-wheel.png",
+        "width": 1254,
+        "height": 1254
+      },
+      "approach": {
+        "x": 51.2,
+        "z": 19.259999999999998,
+        "height": 0.08184905574660445,
+        "supported": true,
+        "radius": 0.32,
+        "surfaceId": "mainland"
+      }
+    },
+    {
+      "id": "mindfulness_pavilion",
+      "file": "game25D/world/modules/mindfulness_pavilion.json",
+      "sha256": "819ad0900eb5865b4baeb3f282e3046be45ddd0ff8e8d34a74c5832d5b93fd30",
+      "bookId": "mindfulness",
+      "conceptId": "four-mindfulness",
+      "sourceAnchor": {
+        "x": 672,
+        "y": 423
+      },
+      "effectivePNG": {
+        "path": "game25D/world/assets/landmarks-3.png",
+        "width": 1254,
+        "height": 1254
+      },
+      "approach": {
+        "x": -12.8,
+        "z": -1.2600000000000005,
+        "height": 0.04887673870729281,
+        "supported": true,
+        "radius": 0.32,
+        "surfaceId": "mainland"
+      }
+    },
+    {
+      "id": "inversion_grove",
+      "file": "game25D/world/modules/inversion_grove.json",
+      "sha256": "be1a495790be649363459e20241ab3715288b97fef225d4b1c97e730cea2753c",
+      "bookId": "mindfulness",
+      "conceptId": "four-inversions",
+      "sourceAnchor": {
+        "x": 672,
+        "y": 585
+      },
+      "effectivePNG": {
+        "path": "game25D/world/assets/landmarks-3.png",
+        "width": 1254,
+        "height": 1254
+      },
+      "approach": {
+        "x": -12.8,
+        "z": 14.4,
+        "height": 0.09966884670324018,
+        "supported": true,
+        "radius": 0.32,
+        "surfaceId": "mainland"
+      }
+    },
+    {
+      "id": "breathing_grove",
+      "file": "game25D/world/modules/breathing_grove.json",
+      "sha256": "1e6bac91a917f34da14d6c9a8e9745238f4e3c3269a8e30be1ca343a0bc1dc62",
+      "bookId": "anapana",
+      "conceptId": "anapana",
+      "sourceAnchor": {
+        "x": 1152,
+        "y": 405
+      },
+      "effectivePNG": {
+        "path": "game25D/world/assets/landmarks-3.png",
+        "width": 1254,
+        "height": 1254
+      },
+      "approach": {
+        "x": 35.2,
+        "z": -3.42,
+        "height": 0.13349318902687046,
+        "supported": true,
+        "radius": 0.32,
+        "surfaceId": "mainland"
+      }
+    },
+    {
+      "id": "jhana_water_garden",
+      "file": "game25D/world/modules/jhana_water_garden.json",
+      "sha256": "a90a554401d03814b227d4d1794daca9f47d110cdbd3d5d4f3807cf1f50504b6",
+      "bookId": "four-jhanas",
+      "conceptId": "four-jhanas",
+      "sourceAnchor": {
+        "x": 1152,
+        "y": 630
+      },
+      "effectivePNG": {
+        "path": "game25D/world/assets/landmarks-3.png",
+        "width": 1254,
+        "height": 1254
+      },
+      "approach": {
+        "x": 35.2,
+        "z": 21.060000000000002,
+        "height": 0.03513776310907387,
+        "supported": true,
+        "radius": 0.32,
+        "surfaceId": "mainland"
+      }
+    },
+    {
+      "id": "effort_garden",
+      "file": "game25D/world/modules/effort_garden.json",
+      "sha256": "b22f54a88800f14eecf9a92194c49eb26a19922d56a8d99006329f1389ab35c8",
+      "bookId": "right-effort",
+      "conceptId": "right-effort",
+      "sourceAnchor": {
+        "x": 912,
+        "y": 486
+      },
+      "effectivePNG": {
+        "path": "game25D/world/assets/landmarks-4.png",
+        "width": 1254,
+        "height": 1254
+      },
+      "approach": {
+        "x": 11.2,
+        "z": 5.3999999999999995,
+        "height": 0.10668675975441615,
+        "supported": true,
+        "radius": 0.32,
+        "surfaceId": "mainland"
+      }
+    },
+    {
+      "id": "wholesome_lake",
+      "file": "game25D/world/modules/wholesome_lake.json",
+      "sha256": "87cf8287e1817d837b7f754c0f3063ae0a16b106741c1081bdc95be75b3fccba",
+      "bookId": "eightfold-path",
+      "conceptId": "ten-wholesome",
+      "sourceAnchor": {
+        "x": 912,
+        "y": 630
+      },
+      "effectivePNG": {
+        "path": "game25D/world/assets/landmarks-4.png",
+        "width": 1254,
+        "height": 1254
+      },
+      "approach": {
+        "x": 11.2,
+        "z": 21.6,
+        "height": 0.0164752673132953,
+        "supported": true,
+        "radius": 0.32,
+        "surfaceId": "mainland"
+      }
+    },
+    {
+      "id": "fruition_valley",
+      "file": "game25D/world/modules/fruition_valley.json",
+      "sha256": "e1ce0526ad2cd2b47ab5f916b3733b1556f4dcf6d5fe5c0dcb781062dce7d558",
+      "bookId": "four-fruits-ten-fetters",
+      "conceptId": "four-fruits",
+      "sourceAnchor": {
+        "x": 1512,
+        "y": 585
+      },
+      "effectivePNG": {
+        "path": "game25D/world/assets/fruition-hills.png",
+        "width": 1671,
+        "height": 941
+      },
+      "approach": {
+        "x": 71.2,
+        "z": 13.5,
+        "height": 3.2644272233733,
+        "supported": true,
+        "radius": 0.32,
+        "surfaceId": "mainland"
+      }
+    },
+    {
+      "id": "path_station",
+      "file": "game25D/world/modules/path_station.json",
+      "sha256": "c5d36f59d30c43845224b2b15f1c1b901a9aff84c54e27fbcc222c0eaeb1cb07",
+      "bookId": "eightfold-path",
+      "conceptId": "eightfold-overview",
+      "sourceAnchor": {
+        "x": 1480,
+        "y": 693
+      },
+      "effectivePNG": {
+        "path": "game25D/world/assets/landmarks-4.png",
+        "width": 1254,
+        "height": 1254
+      },
+      "approach": {
+        "x": 68,
+        "z": 26.46,
+        "height": 0.11054435456280695,
+        "supported": true,
+        "radius": 0.32,
+        "surfaceId": "peninsula-bank-4"
+      }
+    },
+    {
+      "id": "awakening_overview",
+      "file": "game25D/world/modules/awakening_overview.json",
+      "sha256": "eb87cee2e76033a66af5e58d680feb87ba68349ea9683e502f5dea38473cbc82",
+      "bookId": "seven-factors",
+      "conceptId": "awakening-overview",
+      "sourceAnchor": {
+        "x": 168,
+        "y": 108
+      },
+      "effectivePNG": {
+        "path": "game25D/world/assets/landmarks-5.png",
+        "width": 1254,
+        "height": 1254
+      },
+      "approach": {
+        "x": -63.2,
+        "z": -33.660000000000004,
+        "height": 0.15,
+        "supported": true,
+        "radius": 0.32,
+        "surfaceId": "platform-awakening_overview"
+      }
+    },
+    {
+      "id": "mindfulness-awakening",
+      "file": "game25D/world/modules/mindfulness-awakening.json",
+      "sha256": "652067736ed9268b7743a1dc51fbafe8ac0040ff1126461f7944fff3e6d65d88",
+      "bookId": "seven-factors",
+      "conceptId": "mindfulness-awakening",
+      "sourceAnchor": {
+        "x": 672,
+        "y": 108
+      },
+      "effectivePNG": {
+        "path": "game25D/world/assets/landmarks-5.png",
+        "width": 1254,
+        "height": 1254
+      },
+      "approach": {
+        "x": -12.8,
+        "z": -32.760000000000005,
+        "height": 0.575483967147027,
+        "supported": true,
+        "radius": 0.32,
+        "surfaceId": "north-island-0"
+      }
+    },
+    {
+      "id": "effort-awakening",
+      "file": "game25D/world/modules/effort-awakening.json",
+      "sha256": "b2b0c209961dc6606f247ed6d125f38588793cc9717ed09895c9ff05fe607aa3",
+      "bookId": "seven-factors",
+      "conceptId": "effort-awakening",
+      "sourceAnchor": {
+        "x": 912,
+        "y": 108
+      },
+      "effectivePNG": {
+        "path": "game25D/world/assets/landmarks-5.png",
+        "width": 1254,
+        "height": 1254
+      },
+      "approach": {
+        "x": 11.2,
+        "z": -33.480000000000004,
+        "height": 0.6304521668051317,
+        "supported": true,
+        "radius": 0.32,
+        "surfaceId": "north-island-1"
+      }
+    },
+    {
+      "id": "discrimination-awakening",
+      "file": "game25D/world/modules/discrimination-awakening.json",
+      "sha256": "dde3cf7ca5eb04c3d06daf01f175d0a36592ec25054bdeb326d4da35e3c23183",
+      "bookId": "seven-factors",
+      "conceptId": "discrimination-awakening",
+      "sourceAnchor": {
+        "x": 1392,
+        "y": 108
+      },
+      "effectivePNG": {
+        "path": "game25D/world/assets/landmarks-5.png",
+        "width": 1254,
+        "height": 1254
+      },
+      "approach": {
+        "x": 59.2,
+        "z": -32.760000000000005,
+        "height": 0.5584996504159213,
+        "supported": true,
+        "radius": 0.32,
+        "surfaceId": "north-island-3"
+      }
+    },
+    {
+      "id": "faith-root-power",
+      "file": "game25D/world/modules/faith-root-power.json",
+      "sha256": "a3ef4ed7a059820088a64851605800fb898d3965157c47715cd9fbc2ea5f3f59",
+      "bookId": "five-roots-powers",
+      "conceptId": "faith-root-power",
+      "sourceAnchor": {
+        "x": 432,
+        "y": 243
+      },
+      "effectivePNG": {
+        "path": "game25D/world/assets/landmarks-6.png",
+        "width": 1254,
+        "height": 1254
+      },
+      "approach": {
+        "x": -36.8,
+        "z": -20.16,
+        "height": 0.6211489972102642,
+        "supported": true,
+        "radius": 0.32,
+        "surfaceId": "north-island-4"
+      }
+    },
+    {
+      "id": "mindfulness-root-power",
+      "file": "game25D/world/modules/mindfulness-root-power.json",
+      "sha256": "37503c90bbf539fb1f93fc1dc04c09c178c2e4c5f8f83d54b37362d6d5a66c93",
+      "bookId": "five-roots-powers",
+      "conceptId": "mindfulness-root-power",
+      "sourceAnchor": {
+        "x": 672,
+        "y": 243
+      },
+      "effectivePNG": {
+        "path": "game25D/world/assets/landmarks-6.png",
+        "width": 1254,
+        "height": 1254
+      },
+      "approach": {
+        "x": -12.8,
+        "z": -19.8,
+        "height": 0.6107177413035391,
+        "supported": true,
+        "radius": 0.32,
+        "surfaceId": "north-island-5"
+      }
+    },
+    {
+      "id": "effort-root-power",
+      "file": "game25D/world/modules/effort-root-power.json",
+      "sha256": "2c921312b39beff557f1d81c2f032a3e43118edab4b0dad78cdaa8f929718dbd",
+      "bookId": "five-roots-powers",
+      "conceptId": "effort-root-power",
+      "sourceAnchor": {
+        "x": 912,
+        "y": 243
+      },
+      "effectivePNG": {
+        "path": "game25D/world/assets/landmarks-6.png",
+        "width": 1254,
+        "height": 1254
+      },
+      "approach": {
+        "x": 11.2,
+        "z": -19.98,
+        "height": 0.6270223067195964,
+        "supported": true,
+        "radius": 0.32,
+        "surfaceId": "north-island-6"
+      }
+    },
+    {
+      "id": "concentration-root-power",
+      "file": "game25D/world/modules/concentration-root-power.json",
+      "sha256": "66e73e4acb97859b9e9d6dbc94971b9427afbf43c392cd3577278925c3a6e244",
+      "bookId": "five-roots-powers",
+      "conceptId": "concentration-root-power",
+      "sourceAnchor": {
+        "x": 1152,
+        "y": 243
+      },
+      "effectivePNG": {
+        "path": "game25D/world/assets/landmarks-6.png",
+        "width": 1254,
+        "height": 1254
+      },
+      "approach": {
+        "x": 35.2,
+        "z": -19.259999999999998,
+        "height": 0.5760594875146426,
+        "supported": true,
+        "radius": 0.32,
+        "surfaceId": "north-island-7"
+      }
+    },
+    {
+      "id": "wisdom-root-power",
+      "file": "game25D/world/modules/wisdom-root-power.json",
+      "sha256": "0566699cd393d66ae3bab3c603be0ede4124c1da011c9d267f2dde81e3bbf9e6",
+      "bookId": "five-roots-powers",
+      "conceptId": "wisdom-root-power",
+      "sourceAnchor": {
+        "x": 1392,
+        "y": 243
+      },
+      "effectivePNG": {
+        "path": "game25D/world/assets/landmarks-7.png",
+        "width": 1254,
+        "height": 1254
+      },
+      "approach": {
+        "x": 59.2,
+        "z": -19.62,
+        "height": 0.6058742612084332,
+        "supported": true,
+        "radius": 0.32,
+        "surfaceId": "north-island-8"
+      }
+    },
+    {
+      "id": "concentration-awakening-group",
+      "file": "game25D/world/modules/concentration-awakening-group.json",
+      "sha256": "ae7ad6613d779496345092f33688ad846bf430b417cfbccef3898b68fb905895",
+      "bookId": "seven-factors",
+      "conceptId": "concentration-awakening-group",
+      "sourceAnchor": {
+        "x": 1152,
+        "y": 108
+      },
+      "effectivePNG": {
+        "path": "game25D/world/assets/landmarks-7.png",
+        "width": 1254,
+        "height": 1254
+      },
+      "approach": {
+        "x": 35.2,
+        "z": -32.400000000000006,
+        "height": 0.5289124287753518,
+        "supported": true,
+        "radius": 0.32,
+        "surfaceId": "north-island-2"
+      }
+    },
+    {
+      "id": "faculties_overview",
+      "file": "game25D/world/modules/faculties_overview.json",
+      "sha256": "8aac69815b1ff3a3cd0dfb5660bad583a3762f182f52c118336ff89ff97288d9",
+      "bookId": "five-roots-powers",
+      "conceptId": "roots-powers-overview",
+      "sourceAnchor": {
+        "x": 168,
+        "y": 243
+      },
+      "effectivePNG": {
+        "path": "game25D/world/assets/landmarks-7.png",
+        "width": 1254,
+        "height": 1254
+      },
+      "approach": {
+        "x": -63.2,
+        "z": -20.16,
+        "height": 0.15,
+        "supported": true,
+        "radius": 0.32,
+        "surfaceId": "platform-faculties_overview"
+      }
+    },
+    {
+      "id": "path_road",
+      "file": "game25D/world/modules/path_road.json",
+      "sha256": "b43166b6bc185ff16497979c8eede331f1066b0e06390cd0fb08428215d3c9da",
+      "bookId": "eightfold-path",
+      "conceptId": "eightfold-overview",
+      "sourceAnchor": {
+        "x": 368,
+        "y": 760
+      },
+      "effectivePNG": {
+        "path": "game25D/world/assets/landmarks-7.png",
+        "width": 1254,
+        "height": 1254
+      },
+      "approach": {
+        "x": -43.2,
+        "z": 32.8,
+        "height": 0.01973762601996777,
+        "supported": true,
+        "radius": 0.32,
+        "surfaceId": "peninsula-bank-0"
+      }
+    },
+    {
+      "id": "path_bridge_mindfulness",
+      "file": "game25D/world/modules/path_bridge_mindfulness.json",
+      "sha256": "a46772bddf63e2962221aaaf1699b5ead1cd85cfadd8d951600cc2c98e88f1e1",
+      "bookId": "eightfold-path",
+      "conceptId": "right-mindfulness",
+      "sourceAnchor": {
+        "x": 672,
+        "y": 810
+      },
+      "effectivePNG": {
+        "path": "game25D/world/assets/landmarks-8.png",
+        "width": 1254,
+        "height": 1254
+      },
+      "approach": {
+        "x": -12.8,
+        "z": 36,
+        "height": 0.7197075038311507,
+        "supported": true,
+        "radius": 0.32,
+        "surfaceId": "path_bridge_mindfulness"
+      }
+    },
+    {
+      "id": "path_bridge_effort_ethics",
+      "file": "game25D/world/modules/path_bridge_effort_ethics.json",
+      "sha256": "1f9cedfcaae0083d0997491c09cbd952be4f0bf568df90519ff1af2c5359585a",
+      "bookId": "eightfold-path",
+      "conceptId": "eightfold-action-group",
+      "sourceAnchor": {
+        "x": 912,
+        "y": 810
+      },
+      "effectivePNG": {
+        "path": "game25D/world/assets/landmarks-8.png",
+        "width": 1254,
+        "height": 1254
+      },
+      "approach": {
+        "x": 11.2,
+        "z": 36,
+        "height": 0.7618010728764418,
+        "supported": true,
+        "radius": 0.32,
+        "surfaceId": "path_bridge_effort_ethics"
+      }
+    },
+    {
+      "id": "path_bridge_concentration",
+      "file": "game25D/world/modules/path_bridge_concentration.json",
+      "sha256": "9d4551c5f09ed43d1e3aa5a96f58742bdd759e3a73f318cbbe36b40ea4f601e6",
+      "bookId": "eightfold-path",
+      "conceptId": "right-concentration",
+      "sourceAnchor": {
+        "x": 1152,
+        "y": 810
+      },
+      "effectivePNG": {
+        "path": "game25D/world/assets/landmarks-8.png",
+        "width": 1254,
+        "height": 1254
+      },
+      "approach": {
+        "x": 35.2,
+        "z": 36,
+        "height": 0.7222957474100178,
+        "supported": true,
+        "radius": 0.32,
+        "surfaceId": "path_bridge_concentration"
+      }
+    },
+    {
+      "id": "path_bridge_wisdom",
+      "file": "game25D/world/modules/path_bridge_wisdom.json",
+      "sha256": "9be0badde4ff025e4a9a6838a7bf1c01fbc5b50809da1723ed7bba4510c4900b",
+      "bookId": "eightfold-path",
+      "conceptId": "right-view-intention",
+      "sourceAnchor": {
+        "x": 1392,
+        "y": 810
+      },
+      "effectivePNG": {
+        "path": "game25D/world/assets/landmarks-8.png",
+        "width": 1254,
+        "height": 1254
+      },
+      "approach": {
+        "x": 59.2,
+        "z": 36,
+        "height": 0.7552430227528466,
+        "supported": true,
+        "radius": 0.32,
+        "surfaceId": "path_bridge_wisdom"
+      }
+    }
+  ],
+  "assets": [
+    {
+      "path": "game25D/world/assets/landmarks-1.png",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "path": "game25D/world/assets/landmarks-2.png",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "path": "game25D/world/assets/landmarks-3.png",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "path": "game25D/world/assets/landmarks-4.png",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "path": "game25D/world/assets/landmarks-5.png",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "path": "game25D/world/assets/landmarks-6.png",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "path": "game25D/world/assets/landmarks-7.png",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "path": "game25D/world/assets/landmarks-8.png",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "path": "game25D/world/assets/terrain-kit.png",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "path": "game25D/world/assets/lighthouse.png",
+      "width": 1199,
+      "height": 1312
+    },
+    {
+      "path": "game25D/highres/assets/dharma-wheel.png",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "path": "game25D/world/assets/fruition-hills.png",
+      "width": 1671,
+      "height": 941
+    }
+  ],
+  "failures": [],
+  "terrain": {
+    "managedModules": 32,
+    "moduleObstacles": 21,
+    "supportedApproaches": 32,
+    "footRadius": 0.32
+  },
+  "passed": true
+}

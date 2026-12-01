@@ -2,9 +2,9 @@ import {store} from '../collection/store.js?v=joy-walk-game-1';
 import {routeStatus,routeBooks} from '../route/selectors.js?v=joy-walk-game-1';
 import {canStartGameBook,canReviewGameBook,getGameBookAccess} from '../route/eligibility.js?v=joy-walk-game-1';
 import {routeMetadata} from '../route/metadata.js?v=joy-walk-game-1';
-import {initializeGameShell,GAME_URLS} from '../game-shell.js?v=joy-walk-game-1';
-import {initializeTitleScreen} from '../title-screen.js?v=joy-walk-game-1';
-import {initializeTrainOpening} from '../opening/opening.js?v=joy-walk-game-1';
+import {initializeGameShell,GAME_URLS} from '../game-shell.js?v=painted-world-game-1';
+import {initializeTitleScreen} from '../title-screen.js?v=painted-world-game-1';
+import {initializeTrainOpening} from '../opening/opening.js?v=painted-world-game-1';
 import {createMapCamera} from './camera.js?v=joy-walk-game-1';
 import {initializeStoryDialogue} from '../story/dialogue.js?v=joy-walk-game-1';
 import {storyStore} from '../story/store.js?v=joy-walk-game-1';
@@ -18,7 +18,7 @@ import {STORY_UI,STORY_SCENES} from '../story/data.js?v=joy-walk-game-1';
 import {compactCompletionFeedback} from './completion-feedback.js?v=joy-walk-game-1';
 import {WORLD,LANDMARKS,MEMBERS,NODES,EDGES,GEOGRAPHIC_ROAD,MAP_CONNECTIONS,conceptAnchor,sourceGroupAnchor,PRIMARY_BOOK_LANDMARK} from './data.js?v=joy-walk-game-1';
 import {T} from './text.js?v=joy-walk-game-1';
-import {getMapMode,getMapURL,setMapMode} from '../map-mode.js?v=joy-walk-game-1';
+import {getMapMode,getMapURL,setMapMode} from '../map-mode.js?v=painted-world-game-1';
 
 const $=s=>document.querySelector(s);
 const books=new Map(routeBooks.map(b=>[b.id,b]));
@@ -219,10 +219,11 @@ function completedFeedback(id){
 }
 function clearCompletionNotice(){history.replaceState(null,'',GAME_URLS.map2D);}
 function returnToPreferredMap(){
- if(getMapMode()!=='3d'||story.isOpen||ending.isPlaying||opening.isPlaying||document.querySelector('dialog[open]'))return false;
+ const mode=getMapMode();
+ if(mode==='2d'||story.isOpen||ending.isPlaying||opening.isPlaying||document.querySelector('dialog[open]'))return false;
  // The original presentation engine owns pending dialogue, rewards and ending.
  if(getRequiredStoryEvent(store.get(),storyStore.get().seenSceneIds,pendingStory.get(),{includeEntry:false}))return false;
- window.SutraZenGameMusic?.prepareNavigation?.();location.replace(getMapURL('3d'));return true;
+ window.SutraZenGameMusic?.prepareNavigation?.();location.replace(getMapURL(mode));return true;
 }
 function activateMap(){
  $('#game-content').hidden=false;shell.setVisible(true);

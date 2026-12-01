@@ -1,0 +1,109 @@
+{
+  "status": "unpublished-independent-preview",
+  "branch": "feat/hires-wheel-module",
+  "predecessor": "7cb703bb3e1dbe09bfcfcb1fadd800e08153078e",
+  "route": "/game25D/highres/",
+  "art": {
+    "terrainNative": [
+      1536,
+      1024
+    ],
+    "wheelAndPillarNative": [
+      1254,
+      1254
+    ],
+    "separateRGBAObjects": true,
+    "newPurposeDrawnGround": true,
+    "upscaledOriginalCrop": false
+  },
+  "scope": {
+    "productionFilesChanged": 0,
+    "newTitleOrSettingsMode": false,
+    "previousPreviewPreserved": true,
+    "wholeWorldImplemented": false,
+    "shortcutUnlockImplemented": false
+  },
+  "checks": {
+    "nativeChromium": "pass",
+    "nativeInputRoute": "entry -> column front -> column back -> low stairs -> raised terrace -> explicit original dialogue button",
+    "storyScene": "four-truths.enter.01",
+    "ChromiumViewports": [
+      [
+        1180,
+        820
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        390,
+        724
+      ],
+      [
+        844,
+        390
+      ],
+      [
+        1180,
+        720
+      ]
+    ],
+    "WebKitGTK": "pass",
+    "WebKitActualViewports": [
+      [
+        447,
+        724
+      ],
+      [
+        844,
+        390
+      ],
+      [
+        1180,
+        820
+      ]
+    ],
+    "downloadFileOrigin": "normal TLS remote shared modules, native keyboard movement",
+    "physicalSafari": false,
+    "installedPWA": false,
+    "deviceFPS": false,
+    "progressUnchangedWhileExploring": true,
+    "terrainCPU": true,
+    "existingSourceGuard": {
+      "base": "7cb703bb3e1dbe09bfcfcb1fadd800e08153078e",
+      "result": "pass",
+      "checkedExistingFiles": 2641,
+      "changedExistingFiles": [],
+      "allowedContextDocs": [
+        "docs/HANDOFF.md",
+        "docs/PROJECT.md"
+      ],
+      "meaning": "All pre-existing blobs except the two context documents match original Git blob hashes, including production2D/3D, readers, art, audio, story, stores, routes, PWA, original low-resolution prototype and old evidence."
+    }
+  },
+  "recording": {
+    "path": "../game25D/highres/review/entrance-pillar-stairs-wheel-dialogue.mp4",
+    "durationSeconds": 42.72,
+    "bytes": 2324590,
+    "sha256": "2a33914f66f260de70511e27f4e218ae148193031eaf83d409b3d36510e7b60f",
+    "source": "Native joystick and original button input, actual CDP compositor frames encoded in timestamp order",
+    "generatedFrames": false,
+    "audio": false
+  },
+  "download": {
+    "name": "SutraZen-hires-ruin-preview.html",
+    "bytes": 9218921,
+    "sha256": "ff5a2923b129cd65868bbf8b472a9158f21d2c958ccd31f5d23fadd5ae7bc860",
+    "needsNetworkForPublishedSharedModules": true,
+    "fileOriginStorageSeparateFromProduction": true
+  },
+  "evidenceDirectory": "../game25D/highres/review/",
+  "limitations": [
+    "Single-station modular study only; no whole-world streaming or progression shortcuts.",
+    "Artwork stair treads use one continuous low-rise height surface.",
+    "WebKitGTK has a447px minimum native window width; the390px phone layout is verified separately in Chromium.",
+    "Physical iPhone/iPad Safari, installed PWA and device performance are unverified.",
+    "Cloud has no configured HTTP preview portal; deliver HTML/ZIP and draft PR, never invent a localhost public URL."
+  ]
+}

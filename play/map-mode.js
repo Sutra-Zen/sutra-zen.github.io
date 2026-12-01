@@ -2,7 +2,7 @@
 export const MAP_MODE_KEY='sutrazen.play.map-mode.v1';
 export const MAP_MODE_SESSION_KEY='sutrazen.play.map-mode.session.v1';
 export const MAP_MODE_EVENT='sutrazen:map-mode';
-const valid=mode=>mode==='2d'||mode==='3d';
+const valid=mode=>mode==='2d'||mode==='25d'||mode==='3d';
 let current='2d',temporary=false;
 
 export function getMapMode(){
@@ -34,7 +34,8 @@ export function setMapMode(mode){
 
 export function getMapURL(mode=getMapMode()){
  if(!valid(mode))throw new TypeError('Unknown game map mode.');
- return new URL(mode==='3d'?'../game3D/?v=joy-walk-world-1':'../game/?v=joy-walk-game-1#map',import.meta.url).href;
+ const path=mode==='25d'?'../game25D/world/?v=painted-world-1':mode==='3d'?'../game3D/?v=painted-world-game-1':'../game/?v=painted-world-game-1#map';
+ return new URL(path,import.meta.url).href;
 }
 
 // An explicit choice in another tab also updates the current document's links.

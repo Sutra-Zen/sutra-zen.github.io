@@ -1,0 +1,74 @@
+{
+  "result": "pass",
+  "firstDrawMs": 712.9746319999999,
+  "cachedDrawMs": 8.556257000000187,
+  "painter": {
+    "kind": "height-matched textured Canvas2D world with alpha depth layers",
+    "draws": 2,
+    "logicalSize": {
+      "width": 10240,
+      "height": 4073
+    },
+    "viewport": {
+      "x": 0,
+      "y": 175.3251953125,
+      "scale": 0.115234375,
+      "width": 1180,
+      "height": 820
+    },
+    "dpr": 1,
+    "regions": 18,
+    "lakes": 6,
+    "terrainCells": 2992,
+    "decorations": 637,
+    "moduleCount": 32,
+    "coast": {
+      "visualBottom": -1.08,
+      "physicalSeaHeight": -0.28,
+      "waterPatternOpacityRange": [
+        0.055,
+        0.2
+      ],
+      "physicsUnchanged": true
+    },
+    "cache": {
+      "entries": 1,
+      "chunkEntries": 0,
+      "bytes": 6676480,
+      "chunkBytes": 0,
+      "coarseBytes": 6676480,
+      "coarseSize": [
+        2048,
+        815
+      ],
+      "coarseBakeMs": 265.0978459999999,
+      "maximumBytes": 25165824,
+      "hits": 1,
+      "misses": 1,
+      "evictions": 0,
+      "chunkSize": 512,
+      "fullWorldBackingCanvas": false
+    },
+    "kits": {
+      "terrain": true,
+      "flora": true,
+      "gutterProtected": true
+    },
+    "lastDraw": {
+      "tiles": 1,
+      "spritesBehind": 650,
+      "spritesForeground": 19,
+      "visibleSprites": 669,
+      "fogCount": 0,
+      "lod": 0.125,
+      "coarseOverview": true,
+      "now": 180
+    },
+    "bakeTimings": [],
+    "sourceGeometryUnchanged": true
+  },
+  "sourceSHA256": {
+    "game25D/world/painter.js": "65cf5744a0eafe0f400c6f12245d1b7ac6ca6d4daa008d7f40a7b9a36eb6ac18"
+  },
+  "engine": "Native Skia Canvas2D CPU only; no browser or GPU"
+}

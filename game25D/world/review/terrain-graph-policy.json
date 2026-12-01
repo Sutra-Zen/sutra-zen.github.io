@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "checks": [
+    [
+      "closed-road-graph",
+      true
+    ],
+    [
+      "open-path-road-graph",
+      true
+    ],
+    [
+      "closed-ferry-graph",
+      true
+    ],
+    [
+      "open-ferry-graph",
+      true
+    ],
+    [
+      "closed-shortcut-graph",
+      true
+    ],
+    [
+      "open-shortcut-graph",
+      true
+    ]
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 1,
+  "checkedOn": "2026-12-01",
+  "scope": "Native PNG source/provenance and independent static visual review only. Reviewer did not launch a browser, edit source PNGs, or test gameplay for this record.",
+  "sourceAttribution": "Purpose-drawn scene artwork supplied by the parent implementation task. Original output paths below were compared directly with repository PNG bytes. No generation prompt or provider metadata is inferred.",
+  "assets": {
+    "terrain": {
+      "path": "ruin-terrain.png",
+      "originalOutput": "/workspace/generated_images/exec-fa536eeb-5293-4290-ad01-3d812aeda2cd.png",
+      "bytes": 3447786,
+      "sha256": "4a2876062f0278a02ec4abe757d96131fcd42921a87fd3ca8332d7d587abb0fa",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGB",
+      "originalOutputByteExact": true,
+      "nativePixelCount": 1572864,
+      "alpha": null
+    },
+    "wheel": {
+      "path": "dharma-wheel.png",
+      "originalOutput": "/workspace/generated_images/exec-19c13319-840c-47e5-8557-9ea1e3fbeff5.png",
+      "bytes": 1944844,
+      "sha256": "d422e3ceae84dbd4092384eb1bf9543cad4a573785563b469c42b2887e6b70c7",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "originalOutputByteExact": true,
+      "nativePixelCount": 1572516,
+      "alpha": {
+        "extrema": [
+          0,
+          255
+        ],
+        "fullyTransparentPixels": 831387,
+        "alpha1To7Pixels": 65338,
+        "alpha8To31Pixels": 10670,
+        "alpha32To254Pixels": 664697,
+        "fullyOpaquePixels": 424,
+        "boundsByMinimumAlpha": {
+          "1": [
+            0,
+            3,
+            1253,
+            1254
+          ],
+          "8": [
+            183,
+            26,
+            1031,
+            1235
+          ],
+          "32": [
+            193,
+            28,
+            1031,
+            1227
+          ],
+          "128": [
+            202,
+            29,
+            1031,
+            1221
+          ],
+          "224": [
+            205,
+            29,
+            1030,
+            1214
+          ]
+        },
+        "cornerAlpha": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "enclosedTransparentRegions": {
+          "method": "Four-neighbour components with alpha <32, excluding every component touching an image border; report components with at least500 pixels.",
+          "count": 8,
+          "regions": [
+            {
+              "pixels": 11999,
+              "bounds": [
+                482,
+                155,
+                586,
+                343
+              ]
+            },
+            {
+              "pixels": 13269,
+              "bounds": [
+                651,
+                174,
+                775,
+                356
+              ]
+            },
+            {
+              "pixels": 11192,
+              "bounds": [
+                365,
+                285,
+                506,
+                420
+              ]
+            },
+            {
+              "pixels": 13094,
+              "bounds": [
+                729,
+                326,
+                877,
+                460
+              ]
+            },
+            {
+              "pixels": 10452,
+              "bounds": [
+                355,
+                483,
+                493,
+                598
+              ]
+            },
+            {
+              "pixels": 12260,
+              "bounds": [
+                721,
+                527,
+                873,
+                664
+              ]
+            },
+            {
+              "pixels": 11437,
+              "bounds": [
+                450,
+                582,
+                563,
+                750
+              ]
+            },
+            {
+              "pixels": 11775,
+              "bounds": [
+                637,
+                595,
+                750,
+                768
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "pillar": {
+      "path": "broken-pillar.png",
+      "originalOutput": "/workspace/generated_images/exec-de6a382e-189c-4591-84da-0ca1d4027995.png",
+      "bytes": 1474672,
+      "sha256": "7f43520b650cb49fe3aa7c0e156bc0ed27978dd5ef28a3a8d8a51598f1229bd3",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "originalOutputByteExact": true,
+      "nativePixelCount": 1572516,
+      "alpha": {
+        "extrema": [
+          0,
+          255
+        ],
+        "fullyTransparentPixels": 971114,
+        "alpha1To7Pixels": 18203,
+        "alpha8To31Pixels": 6664,
+        "alpha32To254Pixels": 576419,
+        "fullyOpaquePixels": 116,
+        "boundsByMinimumAlpha": {
+          "1": [
+            0,
+            25,
+            1240,
+            1235
+          ],
+          "8": [
+            212,
+            64,
+            1032,
+            1224
+          ],
+          "32": [
+            220,
+            65,
+            1025,
+            1219
+          ],
+          "128": [
+            228,
+            65,
+            1013,
+            1210
+          ],
+          "224": [
+            229,
+            66,
+            1003,
+            1205
+          ]
+        },
+        "cornerAlpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "enclosedTransparentRegions": {
+          "method": "Four-neighbour components with alpha <32, excluding every component touching an image border; report components with at least500 pixels.",
+          "count": 0,
+          "regions": []
+        }
+      }
+    }
+  },
+  "measuredChecks": {
+    "allThreeRepositoryPNGsByteExactToRecordedOriginalOutputs": true,
+    "terrainNativeDimensions": [
+      1536,
+      1024
+    ],
+    "separateWheelAndPillarUseRGBA": true,
+    "wheelLargeEnclosedTransparentOpenings": 8,
+    "sourcePNGsUnchangedDuringThisCheck": true
+  },
+  "staticVisualReview": {
+    "capture": {
+      "pathAtReview": "/tmp/highres-entry.png",
+      "sha256": "67eada35e6e9d25cc4ad599dff6e5f0ce362ba9406cfc0c3ab1bed6a58c1cfd6",
+      "width": 1180,
+      "height": 820,
+      "provenance": "Actual Chromium screenshot supplied by parent; reviewer inspected the file, not an independently launched browser session."
+    },
+    "nativeImagesInspected": [
+      "ruin-terrain.png",
+      "dharma-wheel.png",
+      "broken-pillar.png"
+    ],
+    "transparencyInspection": "Wheel and pillar were also composited onto a grey checkerboard for temporary diagnostic viewing. Native PNG bytes remained unchanged. The outer backgrounds are transparent and no rectangular opaque matte was observed.",
+    "observations": [
+      "Terrain shows a broad lower grass clearing, a winding stone approach, stairs and an empty raised paved terrace beside blue water and planting. No character, wheel, foreground pillar, or UI text was observed baked into terrain.",
+      "Wheel has eight visually distinct open spoke gaps, a visible thick side edge and a complete stepped base. The computed transparency regions confirm eight large enclosed openings.",
+      "Pillar has a fractured upper silhouette, a visible top plane, carved cylindrical courses and a complete stone base. Its exterior and the wheel exterior contain very faint alpha1–7 residuals; bounds using any alpha>0 therefore exceed the meaningful silhouettes.",
+      "In the supplied 1180×820 composition, the wheel and its base sit on the upper paved terrace, and the broken pillar stands separately on the lower grass. The landmark, stair route and walking clearing remain distinguishable.",
+      "At the supplied composition size, the wheel is visibly taller than the existing character and the broken pillar is also taller than the character. Neither source cutout is visibly cropped or grossly floating above its painted contact/shadow in this one static view.",
+      "The shared warm stone and upper-left highlights are visually consistent with the terrain. No asset regeneration or mandatory relative-size correction was identified from this static composition."
+    ],
+    "limits": [
+      "This record does not verify walking, pillar front/back sorting, raised-trail collision, dialogue, portrait follow, Safari/PWA, or device performance.",
+      "These files are native1536×1024 and1254×1254 assets; the review does not claim detail beyond their native pixel resolution.",
+      "Use thresholded meaningful-alpha bounds for fitting or collision estimates; alpha>0 bounds include very faint residual pixels. Final foot/blocker alignment still requires runtime walking verification."
+    ]
+  }
+}

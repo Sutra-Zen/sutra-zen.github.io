@@ -1,0 +1,30 @@
+{
+  "id": "path_bridge_mindfulness",
+  "bookId": "eightfold-path",
+  "conceptId": "right-mindfulness",
+  "label": "正念橋",
+  "x": 672,
+  "y": 810,
+  "kind": "bridge",
+  "art": {
+    "asset": "landmarks-8",
+    "sourceRect": [
+      0,
+      0,
+      627,
+      627
+    ],
+    "width": 280,
+    "height": 280.0,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.6
+    },
+    "override": null,
+    "nativeMetadataPending": false,
+    "atlasSlot": 0
+  },
+  "obstacle": {
+    "radius": 0
+  }
+}

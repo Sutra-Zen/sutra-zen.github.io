@@ -1,0 +1,108 @@
+{
+  "result": "pass",
+  "engine": "Native WebKitGTK file-origin download preview; not physical Safari",
+  "TLSVerification": true,
+  "acceptInsecureCerts": false,
+  "URL": "file:///qa/painted-download-preview.html",
+  "physicalSafari": false,
+  "installedPWA": false,
+  "before": {
+    "position": {
+      "x": 96,
+      "y": 171
+    },
+    "version": "painted-ruin-1",
+    "source": {
+      "path": "../play/worldmap-v4/assets/worldmap-master-concept.png",
+      "crop": {
+        "width": 504,
+        "x": 1152,
+        "height": 284,
+        "y": 468
+      },
+      "provenance": {
+        "note": "Missing standalone worn-stone-wheel/forest attachment. This demo reuses an unchanged region of the actual 2D atlas; it does not claim to reproduce that missing scene.",
+        "geometry": "Manual conservative path and foot masks; the small patch concealed by the pillar is inferred ground, not visible-image segmentation.",
+        "status": "provisional-original-master-region",
+        "imageEditing": "Original PNG unchanged. Foreground occlusion uses the same image with a render-time polygon, not a newly generated pillar asset.",
+        "requestedAttachmentAvailable": false,
+        "manifest": "../docs/play/worldmap-v4/generated-assets.json"
+      }
+    }
+  },
+  "after": {
+    "position": {
+      "x": 108.84400000000007,
+      "y": 171
+    },
+    "distance": 12.844000000000065,
+    "gait": {
+      "lockFeet": false,
+      "rig": {
+        "tail": "walking-tail-pivot",
+        "head": "walking-head-counterbalance",
+        "body": "walking-body-pivot",
+        "robe": "walking-robe-pivot",
+        "arms": [
+          "walking-left-arm",
+          "walking-right-arm"
+        ]
+      },
+      "distance": 0.7135555555555592,
+      "moving": false,
+      "geometryAndPaintChanged": false,
+      "phase": 0.7424579124579147,
+      "feet": [
+        {
+          "swing": 0,
+          "side": -1,
+          "pitch": 0,
+          "world": [
+            0.19826953069475087,
+            0.09500000113621354,
+            0.22652635553548683
+          ],
+          "local": [
+            -0.2249999921768904,
+            0.09500000113621354,
+            0.20000000018626451
+          ],
+          "contact": false,
+          "lift": 0
+        },
+        {
+          "swing": 0,
+          "side": 1,
+          "pitch": 0,
+          "world": [
+            0.20171871947646305,
+            0.09500000113621354,
+            -0.22346040984228635
+          ],
+          "local": [
+            0.22499999217689043,
+            0.09500000113621354,
+            0.20000000018626457
+          ],
+          "contact": true,
+          "lift": 0
+        }
+      ],
+      "frames": 17,
+      "strideLength": 1.65,
+      "weight": 0,
+      "body": {
+        "lean": 0,
+        "bob": 0,
+        "sway": 0
+      },
+      "lift": 0.22
+    }
+  },
+  "screenshot": {
+    "file": "/tmp/painted-download/download-walking.png",
+    "sha256": "cd7eb5a6de57dc0b63b989583478d593c58d6acfbcdbe774085021ec68d40c88"
+  },
+  "htmlSHA256": "359228448c81f23fbf4ced1f8faefa43f32a68aff573eff9b356f4abc87bc991",
+  "browserClosed": true
+}

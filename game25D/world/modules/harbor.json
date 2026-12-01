@@ -1,0 +1,30 @@
+{
+  "id": "harbor",
+  "bookId": null,
+  "conceptId": "road-overview",
+  "label": "三十七道品海陸港口",
+  "x": 128,
+  "y": 423,
+  "kind": "building",
+  "art": {
+    "asset": "landmarks-1",
+    "sourceRect": [
+      0,
+      0,
+      627,
+      627
+    ],
+    "width": 650,
+    "height": 650.0,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    },
+    "override": null,
+    "nativeMetadataPending": false,
+    "atlasSlot": 0
+  },
+  "obstacle": {
+    "radius": 2.2
+  }
+}

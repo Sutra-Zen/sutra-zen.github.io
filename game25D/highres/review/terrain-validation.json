@@ -1,0 +1,656 @@
+{
+  "generatedAt": "2026-12-01T03:05:50.448Z",
+  "passed": true,
+  "scope": "CPU geometry of the independent high-resolution ruin scene; no browser or visual QA claim.",
+  "sources": [
+    {
+      "path": "/workspace/sutrazen-map/game25D/highres/scene.js",
+      "sha256Before": "fcbe5a589e85d041cc35788254c335644894b98df1bb6b6129e1729f69715be5",
+      "sha256After": "fcbe5a589e85d041cc35788254c335644894b98df1bb6b6129e1729f69715be5"
+    },
+    {
+      "path": "/workspace/sutrazen-map/game25D/terrain-path.js",
+      "sha256Before": "0553041ac279c57e031f89332bdee33c81d7a8bacef19c200d1f6b406697b39e",
+      "sha256After": "0553041ac279c57e031f89332bdee33c81d7a8bacef19c200d1f6b406697b39e"
+    }
+  ],
+  "terrain": {
+    "coordinateSpace": "world-XZ-height-H",
+    "projection": {
+      "origin": {
+        "u": 768,
+        "v": 512
+      },
+      "basisX": [
+        64,
+        0
+      ],
+      "basisZ": [
+        0,
+        45.25483399593904
+      ],
+      "basisHeight": [
+        0,
+        -45.254833995939045
+      ]
+    },
+    "footRadius": 0.32,
+    "maxStep": 0.35,
+    "maxSlope": 0.42,
+    "heightGrid": {
+      "originX": -13,
+      "originZ": -11,
+      "stepX": 0.06989247311827956,
+      "stepZ": 0.06990881458966565,
+      "columns": 373,
+      "rows": 330,
+      "minHeight": 0,
+      "maxHeight": 0.7
+    },
+    "groundRegionCount": 3,
+    "blockedRegionCount": 2,
+    "boundarySegmentCount": 27
+  },
+  "checks": [
+    {
+      "name": "all-route-waypoints",
+      "count": 14,
+      "radius": 0.32,
+      "waypoints": [
+        {
+          "id": "entry",
+          "x": -8.171875,
+          "z": 7.800271679964103,
+          "height": 0,
+          "pixel": {
+            "u": 245,
+            "v": 865,
+            "height": 0
+          },
+          "walkable": true,
+          "slope": 0
+        },
+        {
+          "id": "trail-bend",
+          "x": -6.921875,
+          "z": 6.4744464652393265,
+          "height": 0,
+          "pixel": {
+            "u": 325,
+            "v": 805,
+            "height": 0
+          },
+          "walkable": true,
+          "slope": 0
+        },
+        {
+          "id": "pillar-front",
+          "x": -4.65625,
+          "z": 5.70104842331654,
+          "height": 0,
+          "pixel": {
+            "u": 470,
+            "v": 770,
+            "height": 0
+          },
+          "walkable": true,
+          "slope": 0
+        },
+        {
+          "id": "pillar-right",
+          "x": -2.703125,
+          "z": 4.485708643152162,
+          "height": 0,
+          "pixel": {
+            "u": 595,
+            "v": 715,
+            "height": 0
+          },
+          "walkable": true,
+          "slope": 0
+        },
+        {
+          "id": "pillar-behind",
+          "x": -4.34375,
+          "z": 2.7179416901857922,
+          "height": 0,
+          "pixel": {
+            "u": 490,
+            "v": 635,
+            "height": 0
+          },
+          "walkable": true,
+          "slope": 0
+        },
+        {
+          "id": "pillar-left",
+          "x": -6.375000000000001,
+          "z": 3.2703688629877825,
+          "height": 0,
+          "pixel": {
+            "u": 359.99999999999994,
+            "v": 660,
+            "height": 0
+          },
+          "walkable": true,
+          "slope": 0
+        },
+        {
+          "id": "pillar-front-again",
+          "x": -5.125,
+          "z": 5.70104842331654,
+          "height": 0,
+          "pixel": {
+            "u": 440,
+            "v": 770,
+            "height": 0
+          },
+          "walkable": true,
+          "slope": 0
+        },
+        {
+          "id": "pillar-right-again",
+          "x": -2.703125,
+          "z": 4.485708643152162,
+          "height": 0,
+          "pixel": {
+            "u": 595,
+            "v": 715,
+            "height": 0
+          },
+          "walkable": true,
+          "slope": 0
+        },
+        {
+          "id": "clearing",
+          "x": -2.9375,
+          "z": 2.386485386504598,
+          "height": 0,
+          "pixel": {
+            "u": 580,
+            "v": 620,
+            "height": 0
+          },
+          "walkable": true,
+          "slope": 0
+        },
+        {
+          "id": "stairs-bottom",
+          "x": -1.921875,
+          "z": 0.06629126073623884,
+          "height": 0,
+          "pixel": {
+            "u": 645,
+            "v": 515,
+            "height": 0
+          },
+          "walkable": true,
+          "slope": 0
+        },
+        {
+          "id": "stairs-middle",
+          "x": -0.7812499999999999,
+          "z": -1.061974274458542,
+          "height": 0.263850940266235,
+          "pixel": {
+            "u": 718,
+            "v": 452,
+            "height": 0.263850940266235
+          },
+          "walkable": true,
+          "slope": 0.38282269349424525
+        },
+        {
+          "id": "stairs-top",
+          "x": 0.65625,
+          "z": -1.7748737341529164,
+          "height": 0.7,
+          "pixel": {
+            "u": 810,
+            "v": 400,
+            "height": 0.7
+          },
+          "walkable": true,
+          "slope": 0
+        },
+        {
+          "id": "terrace",
+          "x": 2.71875,
+          "z": -1.4434174304717222,
+          "height": 0.7,
+          "pixel": {
+            "u": 942,
+            "v": 415,
+            "height": 0.7
+          },
+          "walkable": true,
+          "slope": 0
+        },
+        {
+          "id": "wheel-front",
+          "x": 5.265625,
+          "z": -1.3329319959113242,
+          "height": 0.7000000000000001,
+          "pixel": {
+            "u": 1105,
+            "v": 420,
+            "height": 0.7000000000000001
+          },
+          "walkable": true,
+          "slope": 0
+        }
+      ]
+    },
+    {
+      "name": "sequential-route-motion",
+      "count": 13,
+      "maxMiss": 8.343678738167854e-14,
+      "segments": [
+        {
+          "to": "trail-bend",
+          "distance": 1.8221724671391564,
+          "miss": 5.626454312132926e-14,
+          "blocked": false,
+          "slid": false,
+          "substeps": 131,
+          "height": 0
+        },
+        {
+          "to": "pillar-front",
+          "distance": 2.3939927259444342,
+          "miss": 4.833845261553825e-14,
+          "blocked": false,
+          "slid": false,
+          "substeps": 172,
+          "height": 0
+        },
+        {
+          "to": "pillar-right",
+          "distance": 2.3003799788024626,
+          "miss": 4.4096962836115984e-14,
+          "blocked": false,
+          "slid": false,
+          "substeps": 165,
+          "height": 0
+        },
+        {
+          "to": "pillar-behind",
+          "distance": 2.411773287567637,
+          "miss": 4.803559250984066e-15,
+          "blocked": false,
+          "slid": false,
+          "substeps": 173,
+          "height": 0
+        },
+        {
+          "to": "pillar-left",
+          "distance": 2.105030247704296,
+          "miss": 6.192457396122591e-14,
+          "blocked": false,
+          "slid": false,
+          "substeps": 151,
+          "height": 0
+        },
+        {
+          "to": "pillar-front-again",
+          "distance": 2.7332587007087157,
+          "miss": 5.0242958677880804e-14,
+          "blocked": false,
+          "slid": false,
+          "substeps": 196,
+          "height": 0
+        },
+        {
+          "to": "pillar-right-again",
+          "distance": 2.7097101868788886,
+          "miss": 8.343678738167854e-14,
+          "blocked": false,
+          "slid": false,
+          "substeps": 194,
+          "height": 0
+        },
+        {
+          "to": "clearing",
+          "distance": 2.1122665366555124,
+          "miss": 2.2925500607478546e-14,
+          "blocked": false,
+          "slid": false,
+          "substeps": 152,
+          "height": 0
+        },
+        {
+          "to": "stairs-bottom",
+          "distance": 2.532744543351126,
+          "miss": 8.110816066302817e-15,
+          "blocked": false,
+          "slid": false,
+          "substeps": 182,
+          "height": 0
+        },
+        {
+          "to": "stairs-middle",
+          "distance": 1.6043716865282007,
+          "miss": 5.88837006095849e-15,
+          "blocked": false,
+          "slid": false,
+          "substeps": 115,
+          "height": 0.2638509402662332
+        },
+        {
+          "to": "stairs-top",
+          "distance": 1.6045659505400665,
+          "miss": 3.904766597855097e-15,
+          "blocked": false,
+          "slid": false,
+          "substeps": 115,
+          "height": 0.7
+        },
+        {
+          "to": "terrace",
+          "distance": 2.0889637457959864,
+          "miss": 1.3911054626160788e-14,
+          "blocked": false,
+          "slid": false,
+          "substeps": 150,
+          "height": 0.7
+        },
+        {
+          "to": "wheel-front",
+          "distance": 2.5492703459764776,
+          "miss": 1.7517616622445346e-14,
+          "blocked": false,
+          "slid": false,
+          "substeps": 183,
+          "height": 0.6999999999999998
+        }
+      ]
+    },
+    {
+      "name": "real-height-climb-with-controller-frames",
+      "frameCount": 464,
+      "minHeight": 0,
+      "maxHeight": 0.7000000000000001,
+      "intermediateHeight": 0.263850940266235,
+      "maxFrameRise": 0.023949643449051705,
+      "maxRisePerRun": 0.37815226498503024,
+      "raisedSurfacePixelOffset": 31.67838379715733
+    },
+    {
+      "name": "pillar-front-and-back",
+      "pillarDepth": 3.2812500000000004,
+      "frontDepth": 4.031250000000001,
+      "behindDepth": 1.9218750000000002,
+      "bothWaypointsTraversed": true,
+      "pillarFoot": {
+        "x": -4.65625,
+        "z": 4.640388251536718,
+        "height": 0,
+        "pixel": {
+          "u": 470,
+          "v": 722,
+          "height": 0
+        },
+        "walkable": false
+      }
+    },
+    {
+      "name": "obstacle-water-and-cliff-blocking",
+      "collisions": [
+        {
+          "name": "pillar-front-to-back-no-tunnelling",
+          "start": {
+            "x": -4.65625,
+            "z": 5.70104842331654,
+            "height": 0,
+            "pixel": {
+              "u": 470,
+              "v": 770,
+              "height": 0
+            },
+            "walkable": true
+          },
+          "target": {
+            "x": -4.34375,
+            "z": 2.7179416901857922,
+            "height": 0,
+            "pixel": {
+              "u": 490,
+              "v": 635,
+              "height": 0
+            },
+            "walkable": true
+          },
+          "result": {
+            "x": -4.560319767441882,
+            "z": 5.0766772466147545,
+            "height": 0,
+            "pixel": {
+              "u": 476.13953488371953,
+              "v": 741.7441860465116,
+              "height": 0
+            },
+            "walkable": true
+          },
+          "miss": 2.3686569800906327,
+          "blocked": true,
+          "slid": true,
+          "substeps": 67
+        },
+        {
+          "name": "pillar-back-to-front-no-tunnelling",
+          "start": {
+            "x": -4.34375,
+            "z": 2.7179416901857922,
+            "height": 0,
+            "pixel": {
+              "u": 490,
+              "v": 635,
+              "height": 0
+            },
+            "walkable": true
+          },
+          "target": {
+            "x": -4.65625,
+            "z": 5.70104842331654,
+            "height": 0,
+            "pixel": {
+              "u": 470,
+              "v": 770,
+              "height": 0
+            },
+            "walkable": true
+          },
+          "result": {
+            "x": -4.4454941860464885,
+            "z": 3.370062696963213,
+            "height": 0,
+            "pixel": {
+              "u": 483.48837209302474,
+              "v": 664.5116279069769,
+              "height": 0
+            },
+            "walkable": true
+          },
+          "miss": 2.340494065273005,
+          "blocked": true,
+          "slid": true,
+          "substeps": 71
+        },
+        {
+          "name": "wheel-plinth",
+          "start": {
+            "x": 5.265625,
+            "z": -1.3329319959113242,
+            "height": 0.7000000000000001,
+            "pixel": {
+              "u": 1105,
+              "v": 420,
+              "height": 0.7000000000000001
+            },
+            "walkable": true
+          },
+          "target": {
+            "x": 5.265625,
+            "z": -2.437786341515305,
+            "height": 0.7,
+            "pixel": {
+              "u": 1105,
+              "v": 370,
+              "height": 0.7
+            },
+            "walkable": false
+          },
+          "result": {
+            "x": 5.265625,
+            "z": -1.5953349029922717,
+            "height": 0.7,
+            "pixel": {
+              "u": 1105,
+              "v": 408.12499999999994,
+              "height": 0.7
+            },
+            "walkable": true
+          },
+          "miss": 0.8424514385230333,
+          "blocked": true,
+          "slid": false,
+          "substeps": 20
+        },
+        {
+          "name": "lake-shore",
+          "start": {
+            "x": -6.375000000000001,
+            "z": 3.2703688629877825,
+            "height": 0,
+            "pixel": {
+              "u": 359.99999999999994,
+              "v": 660,
+              "height": 0
+            },
+            "walkable": true
+          },
+          "target": {
+            "x": -7.312499999999999,
+            "z": -5.568465901844062,
+            "height": 0,
+            "pixel": {
+              "u": 300.00000000000006,
+              "v": 260,
+              "height": 0
+            },
+            "walkable": false
+          },
+          "result": {
+            "x": -6.469339622641486,
+            "z": 2.408721448806063,
+            "height": 0,
+            "pixel": {
+              "u": 353.9622641509449,
+              "v": 621.0062893081762,
+              "height": 0
+            },
+            "walkable": true
+          },
+          "miss": 8.021623118130128,
+          "blocked": true,
+          "slid": true,
+          "substeps": 65
+        },
+        {
+          "name": "cliff-shortcut-without-stairs",
+          "start": {
+            "x": 3.625,
+            "z": 1.9445436482630059,
+            "height": 0,
+            "pixel": {
+              "u": 1000,
+              "v": 600,
+              "height": 0
+            },
+            "walkable": true
+          },
+          "target": {
+            "x": 3.625,
+            "z": -1.3329319959113242,
+            "height": 0.7,
+            "pixel": {
+              "u": 1000,
+              "v": 420,
+              "height": 0.7
+            },
+            "walkable": true
+          },
+          "result": {
+            "x": 3.625,
+            "z": 1.372728748641104,
+            "height": 0,
+            "pixel": {
+              "u": 1000,
+              "v": 574.1226116412063,
+              "height": 0
+            },
+            "walkable": true
+          },
+          "miss": 2.705660744552428,
+          "blocked": true,
+          "slid": false,
+          "substeps": 42
+        },
+        {
+          "name": "large-outside-world-delta",
+          "start": {
+            "x": -8.171875,
+            "z": 7.800271679964103,
+            "height": 0,
+            "pixel": {
+              "u": 245,
+              "v": 865,
+              "height": 0
+            },
+            "walkable": true
+          },
+          "target": {
+            "x": -50,
+            "z": 50,
+            "height": 0,
+            "pixel": {
+              "u": -2432,
+              "v": 2774.7416997969517,
+              "height": 0
+            },
+            "walkable": false
+          },
+          "result": {
+            "x": -9.608456098565146,
+            "z": 9.229761418398576,
+            "height": 0,
+            "pixel": {
+              "u": 153.05880969183067,
+              "v": 929.6913208117504,
+              "height": 0
+            },
+            "walkable": true
+          },
+          "miss": 57.390671478405274,
+          "blocked": true,
+          "slid": true,
+          "substeps": 147
+        }
+      ]
+    },
+    {
+      "name": "seeded-random-foot-circle-boundaries",
+      "seed": "0x51a72e19",
+      "motions": 1800,
+      "radius": 0.32,
+      "samplesPerCircle": 128,
+      "blockedCount": 1270,
+      "slidingCount": 985,
+      "maximumSubsteps": 645,
+      "oracle": "Independent winding containment of actual scene polygons; dense radius circumference. Centre slope checked separately."
+    }
+  ],
+  "totalCheckedFootprints": 2297,
+  "totalCircumferenceSamples": 294016,
+  "failures": []
+}

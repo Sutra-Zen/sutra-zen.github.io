@@ -1,0 +1,337 @@
+{
+  "result": "pass",
+  "scope": "CPU geometry only; crop-local manual provisional atlas path masks. Does not establish exact missing-attachment art, actual image segmentation, browser composition or physical Safari.",
+  "source": "../play/worldmap-v4/assets/worldmap-master-concept.png",
+  "crop": {
+    "x": 1152,
+    "y": 468,
+    "width": 504,
+    "height": 284
+  },
+  "radii": [
+    3,
+    3.5,
+    4
+  ],
+  "routes": [
+    {
+      "radius": 3,
+      "waypoint": "entrance",
+      "x": 96,
+      "y": 171,
+      "reached": true
+    },
+    {
+      "radius": 3,
+      "waypoint": "west-approach",
+      "x": 120,
+      "y": 166,
+      "reached": true
+    },
+    {
+      "radius": 3,
+      "waypoint": "before-pillar",
+      "x": 133,
+      "y": 167,
+      "reached": true
+    },
+    {
+      "radius": 3,
+      "waypoint": "pillar-front",
+      "x": 151,
+      "y": 168,
+      "reached": true
+    },
+    {
+      "radius": 3,
+      "waypoint": "pillar-east-front",
+      "x": 168,
+      "y": 163,
+      "reached": true
+    },
+    {
+      "radius": 3,
+      "waypoint": "pillar-east-back",
+      "x": 169,
+      "y": 141,
+      "reached": true
+    },
+    {
+      "radius": 3,
+      "waypoint": "pillar-behind",
+      "x": 151,
+      "y": 139,
+      "reached": true
+    },
+    {
+      "radius": 3,
+      "waypoint": "pillar-west-back",
+      "x": 134,
+      "y": 141,
+      "reached": true
+    },
+    {
+      "radius": 3,
+      "waypoint": "pillar-west-front",
+      "x": 132,
+      "y": 162,
+      "reached": true
+    },
+    {
+      "radius": 3,
+      "waypoint": "pillar-front-again",
+      "x": 151,
+      "y": 168,
+      "reached": true
+    },
+    {
+      "radius": 3,
+      "waypoint": "wheel-approach",
+      "x": 169,
+      "y": 166,
+      "reached": true
+    },
+    {
+      "radius": 3.5,
+      "waypoint": "entrance",
+      "x": 96,
+      "y": 171,
+      "reached": true
+    },
+    {
+      "radius": 3.5,
+      "waypoint": "west-approach",
+      "x": 120,
+      "y": 166,
+      "reached": true
+    },
+    {
+      "radius": 3.5,
+      "waypoint": "before-pillar",
+      "x": 133,
+      "y": 167,
+      "reached": true
+    },
+    {
+      "radius": 3.5,
+      "waypoint": "pillar-front",
+      "x": 151,
+      "y": 168,
+      "reached": true
+    },
+    {
+      "radius": 3.5,
+      "waypoint": "pillar-east-front",
+      "x": 168,
+      "y": 163,
+      "reached": true
+    },
+    {
+      "radius": 3.5,
+      "waypoint": "pillar-east-back",
+      "x": 169,
+      "y": 141,
+      "reached": true
+    },
+    {
+      "radius": 3.5,
+      "waypoint": "pillar-behind",
+      "x": 151,
+      "y": 139,
+      "reached": true
+    },
+    {
+      "radius": 3.5,
+      "waypoint": "pillar-west-back",
+      "x": 134,
+      "y": 141,
+      "reached": true
+    },
+    {
+      "radius": 3.5,
+      "waypoint": "pillar-west-front",
+      "x": 132,
+      "y": 162,
+      "reached": true
+    },
+    {
+      "radius": 3.5,
+      "waypoint": "pillar-front-again",
+      "x": 151,
+      "y": 168,
+      "reached": true
+    },
+    {
+      "radius": 3.5,
+      "waypoint": "wheel-approach",
+      "x": 169,
+      "y": 166,
+      "reached": true
+    },
+    {
+      "radius": 4,
+      "waypoint": "entrance",
+      "x": 96,
+      "y": 171,
+      "reached": true
+    },
+    {
+      "radius": 4,
+      "waypoint": "west-approach",
+      "x": 120,
+      "y": 166,
+      "reached": true
+    },
+    {
+      "radius": 4,
+      "waypoint": "before-pillar",
+      "x": 133,
+      "y": 167,
+      "reached": true
+    },
+    {
+      "radius": 4,
+      "waypoint": "pillar-front",
+      "x": 151,
+      "y": 168,
+      "reached": true
+    },
+    {
+      "radius": 4,
+      "waypoint": "pillar-east-front",
+      "x": 168,
+      "y": 163,
+      "reached": true
+    },
+    {
+      "radius": 4,
+      "waypoint": "pillar-east-back",
+      "x": 169,
+      "y": 141,
+      "reached": true
+    },
+    {
+      "radius": 4,
+      "waypoint": "pillar-behind",
+      "x": 151,
+      "y": 139,
+      "reached": true
+    },
+    {
+      "radius": 4,
+      "waypoint": "pillar-west-back",
+      "x": 134,
+      "y": 141,
+      "reached": true
+    },
+    {
+      "radius": 4,
+      "waypoint": "pillar-west-front",
+      "x": 132,
+      "y": 162,
+      "reached": true
+    },
+    {
+      "radius": 4,
+      "waypoint": "pillar-front-again",
+      "x": 151,
+      "y": 168,
+      "reached": true
+    },
+    {
+      "radius": 4,
+      "waypoint": "wheel-approach",
+      "x": 169,
+      "y": 166,
+      "reached": true
+    }
+  ],
+  "obstacles": [
+    {
+      "id": "front-cannot-tunnel-to-valid-behind",
+      "pass": true,
+      "result": {
+        "x": 151,
+        "y": 164.28205128205124,
+        "blocked": true,
+        "slid": false,
+        "substeps": 6
+      }
+    },
+    {
+      "id": "behind-cannot-tunnel-to-valid-front",
+      "pass": true,
+      "result": {
+        "x": 151,
+        "y": 144.948717948718,
+        "blocked": true,
+        "slid": false,
+        "substeps": 9
+      }
+    },
+    {
+      "id": "diagonal-column-slide",
+      "pass": true,
+      "result": {
+        "x": 135.8947368421052,
+        "y": 160.15789473684205,
+        "blocked": true,
+        "slid": true,
+        "substeps": 7
+      }
+    },
+    {
+      "id": "stone-pedestal-blocks",
+      "pass": true,
+      "result": {
+        "x": 170.33333333333331,
+        "y": 159.6666666666665,
+        "blocked": true,
+        "slid": true,
+        "substeps": 20
+      }
+    },
+    {
+      "id": "roof-blocks",
+      "pass": true,
+      "result": {
+        "x": 156.4545454545455,
+        "y": 170.12121212121218,
+        "blocked": true,
+        "slid": true,
+        "substeps": 9
+      }
+    },
+    {
+      "id": "huge-right-delta-stays-on-path",
+      "pass": true,
+      "result": {
+        "x": 107.2499437502813,
+        "y": 171,
+        "blocked": true,
+        "slid": false,
+        "substeps": 16
+      }
+    },
+    {
+      "id": "huge-north-delta-stays-on-path",
+      "pass": true,
+      "result": {
+        "x": 96,
+        "y": 163.5000374998126,
+        "blocked": true,
+        "slid": false,
+        "substeps": 11
+      }
+    }
+  ],
+  "randomMotion": {
+    "seed": 14864,
+    "cases": 4000,
+    "circumferenceSamplesPerFoot": 256,
+    "collisions": 3819,
+    "slides": 3278,
+    "allEndFootDisksInsideGroundAndOutsideObstacles": true
+  },
+  "moduleSHA256": "8b47d0bfee859dc988607bee6120fed2e91f11876515922c2ce5056ccd1751ab"
+}

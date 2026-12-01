@@ -1,0 +1,2386 @@
+{
+  "result": "pass",
+  "engine": "Actual Linux WebKitGTK native WebDriver pointer actions; not physical Safari",
+  "transport": "Local HTTP on 127.0.0.1:3041; not a public preview URL or HTTPS proof",
+  "acceptInsecureCerts": false,
+  "physicalSafari": false,
+  "installedPWA": false,
+  "fixtureNotice": "Isolated QA profile: every authored dialogue event and ending marked seen; initial completed[] and separately routeOrder completed. This tests geometry/UI only, not normal narrative completion. Root tests native beginning separately.",
+  "sourceSHA256": {
+    "game25D/world/world.js": "77a38bde0f65c2379b79c8292562cd5f3753095c32957a2cb4e7b5cd341e88f0",
+    "game25D/world/validate-modules.mjs": "83389cd8143bcbb2f24ce27082afc9d0f54520a9f8592dfbda9312cfa594ea47",
+    "game25D/world/terrain.js": "48470ad051a65eec8aa358b64a6bb82cc9e07d8f2ca71800fd9df92681989490",
+    "game25D/world/gallery.js": "c34ca730a463ea9c0c2b28f05272527a9db15f1ae395261e798b91debb405784",
+    "game25D/world/README.md": "0c87daff249bcba56edbccc59664c30bd523cb3b3243c4be172c95506d8f3061",
+    "game25D/world/world.css": "b6e9d2b889ce5b3a7afefa30b347598485a86c4e131d7a0c4e63451ce0090d02",
+    "game25D/world/painter.js": "65cf5744a0eafe0f400c6f12245d1b7ac6ca6d4daa008d7f40a7b9a36eb6ac18",
+    "game25D/world/progression.js": "36d5cca382e65920d9e5bf35724c8811534c8cae4a38f458e5b394e4a84b3ecb",
+    "game25D/world/gallery.css": "c1565e444175bd51454bffda5e085dd039818df0dd3712cb1ddafb49fb522202",
+    "game25D/world/index.html": "303eaf0eba06b473ac6a8cf9a7210deb55d3db0df0fe2c8e34c04b8ac1fae389",
+    "game25D/world/geography.js": "22437f9558ea4ab452d2b8556e8583c44953558d00ce6d705a1390ae2213e803",
+    "game25D/world/manifest.js": "a84fba130898ee8e83ece5c6897754b24dc992fb605fe437a4d6369143f75108",
+    "game25D/world/MODULES.md": "de06f46a578e8eb0d8c73a0395aca4b37c209fed94e8fe1614df85880b3888ba",
+    "game25D/world/gallery.html": "f07bb50fc44daacafe38e09249a7886af3ab259ff1a3c996cb0a00fbc4e8dcb2",
+    "game25D/world/modules/effort_garden.json": "b22f54a88800f14eecf9a92194c49eb26a19922d56a8d99006329f1389ab35c8",
+    "game25D/world/modules/senses_lake.json": "71d07bd8c37b63e06fd8083d63f27b2c238c07d493c9cc262ccf06f76234e79b",
+    "game25D/world/modules/mindfulness-awakening.json": "652067736ed9268b7743a1dc51fbafe8ac0040ff1126461f7944fff3e6d65d88",
+    "game25D/world/modules/discrimination-awakening.json": "dde3cf7ca5eb04c3d06daf01f175d0a36592ec25054bdeb326d4da35e3c23183",
+    "game25D/world/modules/confidence_lagoon.json": "14f96b858541a2d69130955b757df49a7e06afed3aae24456b88075c80698866",
+    "game25D/world/modules/path_station.json": "c5d36f59d30c43845224b2b15f1c1b901a9aff84c54e27fbcc222c0eaeb1cb07",
+    "game25D/world/modules/jhana_water_garden.json": "a90a554401d03814b227d4d1794daca9f47d110cdbd3d5d4f3807cf1f50504b6",
+    "game25D/world/modules/awakening_overview.json": "eb87cee2e76033a66af5e58d680feb87ba68349ea9683e502f5dea38473cbc82",
+    "game25D/world/modules/faculties_overview.json": "8aac69815b1ff3a3cd0dfb5660bad583a3762f182f52c118336ff89ff97288d9",
+    "game25D/world/modules/dependent_origination_court.json": "aafd4f860795d311ba4cc1281f954b36a3d57078d6b2c3ad61a934e0cf3b1cdb",
+    "game25D/world/modules/mindfulness_pavilion.json": "819ad0900eb5865b4baeb3f282e3046be45ddd0ff8e8d34a74c5832d5b93fd30",
+    "game25D/world/modules/aggregates_lake.json": "d865832d9702e0a7281c7a44badde478903b143042827d4e92fbf878bc3ce33a",
+    "game25D/world/modules/wisdom-root-power.json": "0566699cd393d66ae3bab3c603be0ede4124c1da011c9d267f2dde81e3bbf9e6",
+    "game25D/world/modules/path_bridge_concentration.json": "9d4551c5f09ed43d1e3aa5a96f58742bdd759e3a73f318cbbe36b40ea4f601e6",
+    "game25D/world/modules/effort-awakening.json": "b2b0c209961dc6606f247ed6d125f38588793cc9717ed09895c9ff05fe607aa3",
+    "game25D/world/modules/path_road.json": "b43166b6bc185ff16497979c8eede331f1066b0e06390cd0fb08428215d3c9da",
+    "game25D/world/modules/path_bridge_effort_ethics.json": "1f9cedfcaae0083d0997491c09cbd952be4f0bf568df90519ff1af2c5359585a",
+    "game25D/world/modules/mindfulness-root-power.json": "37503c90bbf539fb1f93fc1dc04c09c178c2e4c5f8f83d54b37362d6d5a66c93",
+    "game25D/world/modules/recollection_lighthouse.json": "428357e6d05090a5e7740a4cd225b81e100610fc017dca6207884b11626b270b",
+    "game25D/world/modules/fruition_valley.json": "e1ce0526ad2cd2b47ab5f916b3733b1556f4dcf6d5fe5c0dcb781062dce7d558",
+    "game25D/world/modules/concentration-awakening-group.json": "ae7ad6613d779496345092f33688ad846bf430b417cfbccef3898b68fb905895",
+    "game25D/world/modules/faith-root-power.json": "a3ef4ed7a059820088a64851605800fb898d3965157c47715cd9fbc2ea5f3f59",
+    "game25D/world/modules/path_bridge_wisdom.json": "9be0badde4ff025e4a9a6838a7bf1c01fbc5b50809da1723ed7bba4510c4900b",
+    "game25D/world/modules/endeavor_boathouse.json": "6c56695623ac70e69bf9532b776b8055c244e6d4f94ed265888a1b4df793e555",
+    "game25D/world/modules/effort-root-power.json": "2c921312b39beff557f1d81c2f032a3e43118edab4b0dad78cdaa8f929718dbd",
+    "game25D/world/modules/breathing_grove.json": "1e6bac91a917f34da14d6c9a8e9745238f4e3c3269a8e30be1ca343a0bc1dc62",
+    "game25D/world/modules/concentration-root-power.json": "66e73e4acb97859b9e9d6dbc94971b9427afbf43c392cd3577278925c3a6e244",
+    "game25D/world/modules/inversion_grove.json": "be1a495790be649363459e20241ab3715288b97fef225d4b1c97e730cea2753c",
+    "game25D/world/modules/truth_wheel_ruin.json": "50768b34f36e387dc5f645cbcfb1b179e968848d843f202c9d0b67afcff9905e",
+    "game25D/world/modules/harbor.json": "f10eb9dae52710eb11a0c9539e31396877a975d9a318bdcd3b907eb96f77e5cd",
+    "game25D/world/modules/wholesome_lake.json": "87cf8287e1817d837b7f754c0f3063ae0a16b106741c1081bdc95be75b3fccba",
+    "game25D/world/modules/path_bridge_mindfulness.json": "a46772bddf63e2962221aaaf1699b5ead1cd85cfadd8d951600cc2c98e88f1e1",
+    "game25D/world/assets/landmarks-1.png": "d3d7dfdb283bebd1dbcb374ada5f7a731f67857f55aa36e372e01dad3fa469fb",
+    "game25D/world/assets/landmarks-3.png": "42b1367a7512b66e90ebd6a04eee2deedb5aca2f790dbb96674b914ea97dd452",
+    "game25D/world/assets/flora-kit.png": "07c1c3b08ae48fd4607fd806cbf7f9e2bb95c51a7bbac4649826518aaa9debb9",
+    "game25D/world/assets/landmarks-2.png": "6ec4fda360c6e9a9f91b4427ff932813cccc786b23dd915aace966770bd9258b",
+    "game25D/world/assets/landmarks-6.png": "3cc4af0d726aa1ea0fd1ff68d02158109d1c1dad468bc2d88c02576e3ef1d252",
+    "game25D/world/assets/landmarks-8.png": "bc84dab1e384b72b11bf5a912a6cd2238e55bcbe14c6194d4fac35d5d874f57b",
+    "game25D/world/assets/terrain-kit.png": "87a6f5429c5027384dde5ce8fd6f2bf51b72999e5c4b39561548660648432756",
+    "game25D/world/assets/lighthouse.png": "6caa2de019dd75bc27b1476aae9c6dcbea7319e6d5f156c3e161bed9708b3a95",
+    "game25D/world/assets/landmarks-7.png": "68c7ed229ef1923e5cd5fc0df9fb7b43679d89c28082e60173fe159c40f7afc5",
+    "game25D/world/assets/fruition-hills.png": "f0e694a31d468b8f0a60722cda20e966ee6adb1be3cf318c0b3ab417627c4a42",
+    "game25D/world/assets/landmarks-4.png": "495bc5af3ba3f04a0ffd86ea365356164b5deb0b9f432a6d89990e298b123ee3",
+    "game25D/world/assets/landmarks-5.png": "f88efa09865300c470594ce9997f22d6f275762b86ceaa1a5b332ff495d33ce2"
+  },
+  "cases": [
+    {
+      "kind": "ready-wall-time",
+      "seconds": 5.99,
+      "note": "Desktop software-rendering startup wall time; not device FPS."
+    },
+    {
+      "kind": "completed-ferry-follow-up-fixture-ready",
+      "state": {
+        "currentLandmarkId": null,
+        "totalDistance": 0,
+        "moving": false,
+        "position": {
+          "x": 51.2,
+          "y": 0.08184905574660445,
+          "z": 19.259999999999998
+        },
+        "actor": {
+          "projectedFoot": {
+            "x": 8396.8,
+            "y": 2904.371567131249
+          },
+          "art": {
+            "materials": {
+              "generatedTextures": 12,
+              "coastDepthAtlas": null,
+              "clonedMaterials": 13,
+              "landmarkMaterialSlots": 0,
+              "uvlessHeroMeshes": [
+                "overlapping diagonal robe lapel",
+                "underlapping robe collar"
+              ],
+              "grassAverage": "#58b72a",
+              "palette": {
+                "grass": "#58b72a",
+                "ocean": "#087bc8",
+                "shallows": "#24c8da",
+                "freshwater": "#0fa1b1",
+                "road": "#e4b654"
+              },
+              "style": "vivid-sunny-storybook-surfaces",
+              "sharedFurTemplates": 2,
+              "textureObjects": 12,
+              "biomeMaterialSlots": {
+                "islands": 0,
+                "mainland": 0,
+                "south": 0,
+                "harbor": 0
+              },
+              "roughness": "matte fur/cloth/sandstone; softly reflective blue water",
+              "eyeChecks": [
+                {
+                  "sourceTexture": "93c27966-c57e-49a4-9517-db8536391c81",
+                  "changedProtectedPixels": 0,
+                  "role": "fur original paint retained",
+                  "protectedPixels": 524288,
+                  "method": "original face CanvasTexture unchanged; detail modulation masked in face UV window",
+                  "bumpNeutralAtEyes": true
+                }
+              ],
+              "externalAssets": false,
+              "retainedOriginalPaintMaps": 2,
+              "textureMemoryEstimateMiB": 14.7,
+              "allProtectedEyePixelsExact": true,
+              "geometryChanged": false,
+              "replacedMaterialSlots": 37
+            },
+            "characters": {
+              "companion": null,
+              "faces": [
+                {
+                  "eyeStyle": "original solid painted coffee dots",
+                  "faceGeometryAndUVUnchanged": true,
+                  "name": "sculpted continuous cheek-and-chin head",
+                  "originalPaintTexture": "93c27966-c57e-49a4-9517-db8536391c81"
+                }
+              ],
+              "replacements": [
+                {
+                  "reason": "new broad rounded-triangle ear",
+                  "name": "left rounded ear shell"
+                },
+                {
+                  "reason": "new broad rounded-triangle ear",
+                  "name": "recessed rose ear"
+                },
+                {
+                  "reason": "soft rounded inner-ear fur",
+                  "name": "soft ivory inner-ear tuft"
+                },
+                {
+                  "reason": "new broad rounded-triangle ear",
+                  "name": "right rounded ear shell"
+                },
+                {
+                  "reason": "new broad rounded-triangle ear",
+                  "name": "recessed rose ear"
+                },
+                {
+                  "reason": "soft rounded inner-ear fur",
+                  "name": "soft ivory inner-ear tuft"
+                },
+                {
+                  "reason": "compact continuous robe with a round hem",
+                  "name": "continuous folded golden robe"
+                },
+                {
+                  "reason": "collar follows compact torso",
+                  "name": "ivory inner V collar"
+                },
+                {
+                  "reason": "collar follows compact torso",
+                  "name": "overlapping diagonal robe lapel"
+                },
+                {
+                  "reason": "collar follows compact torso",
+                  "name": "underlapping robe collar"
+                },
+                {
+                  "reason": "collar follows compact torso",
+                  "name": "stitched lapel edge"
+                },
+                {
+                  "reason": "short fluffy cat tail with a soft lofted silhouette and rounded end",
+                  "name": "curved tapering ringed tail"
+                },
+                {
+                  "reason": "short bent sleeve, shoulder to abdomen",
+                  "name": "soft tapered robe sleeve"
+                },
+                {
+                  "reason": "short bent sleeve, shoulder to abdomen",
+                  "name": "soft tapered robe sleeve"
+                },
+                {
+                  "reason": "short round paw held before the torso",
+                  "name": "gently folded paw"
+                },
+                {
+                  "reason": "short round paw held before the torso",
+                  "name": "gently folded paw"
+                },
+                {
+                  "reason": "small crease follows raised paw",
+                  "name": "fine paw crease"
+                },
+                {
+                  "reason": "small crease follows raised paw",
+                  "name": "fine paw crease"
+                },
+                {
+                  "reason": "small crease follows raised paw",
+                  "name": "fine paw crease"
+                },
+                {
+                  "reason": "small crease follows raised paw",
+                  "name": "fine paw crease"
+                },
+                {
+                  "reason": "short softly tapered foot",
+                  "name": "small tapered bare foot"
+                },
+                {
+                  "reason": "short softly tapered foot",
+                  "name": "small tapered bare foot"
+                },
+                {
+                  "reason": "toe detail follows short foot",
+                  "name": "rounded toe crease"
+                },
+                {
+                  "reason": "toe detail follows short foot",
+                  "name": "rounded toe crease"
+                },
+                {
+                  "reason": "toe detail follows short foot",
+                  "name": "rounded toe crease"
+                },
+                {
+                  "reason": "toe detail follows short foot",
+                  "name": "rounded toe crease"
+                }
+              ],
+              "standing": {
+                "finite": true,
+                "size": [
+                  1.8443551063537598,
+                  2.4767351832078845,
+                  1.180988589302612
+                ],
+                "triangles": 38744,
+                "vertices": 40617,
+                "min": [
+                  -0.9221775531768799,
+                  0.004999999888241291,
+                  -0.5776038765907288
+                ],
+                "max": [
+                  0.9221775531768799,
+                  2.481735183096126,
+                  0.6033847127118832
+                ],
+                "meshes": 37
+              },
+              "changedMeshCount": 26,
+              "style": "round storybook toy-like kitten proportions",
+              "defaultSourcesUntouched": true
+            }
+          },
+          "composedRootProjectionError": 3.0426417652051896e-07,
+          "camera": {
+            "frustum": [
+              -2.5,
+              2.5,
+              2.5,
+              -2.5
+            ],
+            "quaternion": [
+              -0.38268343236508967,
+              0,
+              0,
+              0.9238795325112867
+            ],
+            "position": [
+              51.2,
+              13.85977111710446,
+              31.987922061357857
+            ],
+            "fixed": true
+          },
+          "position": [
+            51.2,
+            0.08184905574660445,
+            19.259999999999998
+          ],
+          "distance": 0,
+          "gait": {
+            "lockFeet": true,
+            "rig": {
+              "tail": "walking-tail-pivot",
+              "head": "walking-head-counterbalance",
+              "body": "walking-body-pivot",
+              "robe": "walking-robe-pivot",
+              "arms": [
+                "walking-left-arm",
+                "walking-right-arm"
+              ]
+            },
+            "distance": 0,
+            "moving": false,
+            "geometryAndPaintChanged": false,
+            "phase": 0.31000000000000005,
+            "feet": [
+              {
+                "swing": 0,
+                "side": -1,
+                "pitch": 0,
+                "world": [
+                  51.02406900619199,
+                  0.17663680777513924,
+                  19.504281153533856
+                ],
+                "local": [
+                  -0.22499999217689037,
+                  0.09478775202853479,
+                  0.20000000018626451
+                ],
+                "contact": true,
+                "lift": 0
+              },
+              {
+                "swing": 0,
+                "side": 1,
+                "pitch": 0,
+                "world": [
+                  51.463222843121656,
+                  0.176581001079187,
+                  19.406077826561933
+                ],
+                "local": [
+                  0.22499999217689037,
+                  0.09473194533258256,
+                  0.20000000018626451
+                ],
+                "contact": false,
+                "lift": 0
+              }
+            ],
+            "frames": 2,
+            "strideLength": 1.65,
+            "weight": 0,
+            "body": {
+              "lean": 0,
+              "bob": 0,
+              "sway": 0
+            },
+            "lift": 0.22
+          },
+          "moving": false,
+          "canvas": {
+            "offset": {
+              "x": -160,
+              "y": -207.517576
+            },
+            "width": 320,
+            "height": 320,
+            "pixelRatio": 1,
+            "displayScale": 1
+          },
+          "terrainContacts": {
+            "phase": 0.31000000000000005,
+            "feet": [
+              {
+                "terrainHeight": 0.081636718741443,
+                "world": [
+                  51.02406900619199,
+                  0.17663680777513924,
+                  19.504281153533856
+                ],
+                "normal": [
+                  0.00010975657062105571,
+                  0.999999074764207,
+                  0.0013558850339808266
+                ],
+                "contact": true,
+                "clearance": -1.3877787807814457e-17,
+                "name": "walking-left-foot"
+              },
+              {
+                "terrainHeight": 0.08158097545822218,
+                "world": [
+                  51.463222843121656,
+                  0.176581001079187,
+                  19.406077826561933
+                ],
+                "normal": [
+                  0.0005370627780203534,
+                  0.9999997422658453,
+                  0.000476478557064977
+                ],
+                "contact": true,
+                "clearance": -1.3877787807814457e-17,
+                "name": "walking-right-foot"
+              }
+            ],
+            "updates": 2,
+            "terrainFootCorrection": true,
+            "basePoseRestoredBeforeGait": true
+          },
+          "yaw": 0.22,
+          "projection": {
+            "origin": {
+              "x": 5120,
+              "y": 2036.4675298
+            },
+            "pixelsPerWorldUnit": 64,
+            "pitch": 0.7853981633974483
+          },
+          "kind": "approved single 3D traveller projected over painted terrain",
+          "shadow": {
+            "opacity": 0.24,
+            "softness": 2.4,
+            "resolution": 512,
+            "maximumUpdatesPerSecond": 20,
+            "lastDrawCalls": 37,
+            "terrainReceiver": true,
+            "lastTriangles": 38744,
+            "updates": 1,
+            "worldShadowSettingsUnchanged": true,
+            "actorMeshes": 37,
+            "usesBlob": false,
+            "kind": "actual animated-mesh directional projection",
+            "vertices": 625,
+            "receiverY": 0.08984905574660446,
+            "sunDirection": [
+              -4,
+              16,
+              6
+            ]
+          },
+          "disposed": false,
+          "render": {
+            "frames": 1,
+            "triangles": 39896,
+            "drawCalls": 38
+          }
+        },
+        "version": "painted-world-1",
+        "currentBookId": null,
+        "modules": [
+          {
+            "bookId": null,
+            "asset": "landmarks-1",
+            "label": "三十七道品海陸港口",
+            "foot": {
+              "x": -67.2,
+              "y": 0.10771538322255883,
+              "z": -2.7
+            },
+            "approach": {
+              "lockedLandmark": null,
+              "regionId": "harbor",
+              "normal": {
+                "x": -0.00023942136342061077,
+                "y": 0.9999999203860325,
+                "z": -0.0003192261568494576
+              },
+              "distance": 0,
+              "waterKind": null,
+              "blockedReason": null,
+              "gradient": {
+                "x": 0.00023942138248189693,
+                "z": 0.00031922618226432053
+              },
+              "waterHeight": null,
+              "obstacleId": null,
+              "lockedGate": null,
+              "y": 0.10201770119540401,
+              "z": -0.5400000000000005,
+              "gateId": null,
+              "x": -67.2,
+              "walkable": true,
+              "surfaceId": "harbor",
+              "height": 0.10201770119540401,
+              "bridgeId": null,
+              "slope": 0.0003990337753030387,
+              "kind": "path"
+            },
+            "id": "harbor",
+            "sourceRect": [
+              0,
+              0,
+              627,
+              627
+            ],
+            "canEnter": true
+          },
+          {
+            "bookId": "four-purities-six-recollections",
+            "asset": "override-recollection_lighthouse",
+            "label": "六念燈塔",
+            "foot": {
+              "x": -36.8,
+              "y": 0.07107499303581538,
+              "z": -4.5
+            },
+            "approach": {
+              "lockedLandmark": null,
+              "regionId": "mainland",
+              "normal": {
+                "x": 0.0004182367066789353,
+                "y": 0.9999599508959007,
+                "z": -0.008939892746824343
+              },
+              "distance": 0,
+              "waterKind": null,
+              "blockedReason": null,
+              "gradient": {
+                "x": -0.0004182534573551888,
+                "z": 0.00894025079585914
+              },
+              "waterHeight": null,
+              "obstacleId": null,
+              "lockedGate": null,
+              "y": 0.08360831498992066,
+              "z": -3.0600000000000005,
+              "gateId": null,
+              "x": -36.8,
+              "walkable": true,
+              "surfaceId": "mainland",
+              "height": 0.08360831498992066,
+              "bridgeId": null,
+              "slope": 0.008950029064056135,
+              "kind": "path"
+            },
+            "id": "recollection_lighthouse",
+            "sourceRect": [
+              0,
+              0,
+              1199,
+              1312
+            ],
+            "canEnter": true
+          },
+          {
+            "bookId": "four-purities-six-recollections",
+            "asset": "landmarks-1",
+            "label": "四不壞淨湖",
+            "foot": {
+              "x": -36.8,
+              "y": 0,
+              "z": 9
+            },
+            "approach": {
+              "lockedLandmark": null,
+              "regionId": "mainland",
+              "normal": {
+                "x": -0.0010660753382540696,
+                "y": 0.9907549246644337,
+                "z": -0.1356596577341456
+              },
+              "distance": 0,
+              "waterKind": null,
+              "blockedReason": null,
+              "gradient": {
+                "x": 0.0010760232543029213,
+                "z": 0.13692554471035628
+              },
+              "waterHeight": null,
+              "obstacleId": null,
+              "lockedGate": null,
+              "y": 0.024681122291391522,
+              "z": 14.759999999999998,
+              "gateId": null,
+              "x": -36.8,
+              "walkable": true,
+              "surfaceId": "mainland",
+              "height": 0.024681122291391522,
+              "bridgeId": null,
+              "slope": 0.13692977258533506,
+              "kind": "ground"
+            },
+            "id": "confidence_lagoon",
+            "sourceRect": [
+              0,
+              627,
+              627,
+              627
+            ],
+            "canEnter": true
+          },
+          {
+            "bookId": "iddhipada",
+            "asset": "landmarks-1",
+            "label": "四如意足船塢",
+            "foot": {
+              "x": 35.2,
+              "y": 0,
+              "z": 8.1
+            },
+            "approach": {
+              "lockedLandmark": null,
+              "regionId": "mainland",
+              "normal": {
+                "x": -0.00020105806534741154,
+                "y": 0.9933109378606145,
+                "z": -0.11547008401365579
+              },
+              "distance": 0,
+              "waterKind": null,
+              "blockedReason": null,
+              "gradient": {
+                "x": 0.00020241201187258528,
+                "z": 0.11624767191465178
+              },
+              "waterHeight": null,
+              "obstacleId": null,
+              "lockedGate": null,
+              "y": 0.024899817911248106,
+              "z": 11.34,
+              "gateId": null,
+              "x": 35.2,
+              "walkable": true,
+              "surfaceId": "mainland",
+              "height": 0.024899817911248106,
+              "bridgeId": null,
+              "slope": 0.11624784813577871,
+              "kind": "ground"
+            },
+            "id": "endeavor_boathouse",
+            "sourceRect": [
+              627,
+              627,
+              627,
+              627
+            ],
+            "canEnter": true
+          },
+          {
+            "bookId": "five-aggregates",
+            "asset": "landmarks-2",
+            "label": "苦諦-五陰湖",
+            "foot": {
+              "x": 51.2,
+              "y": 0,
+              "z": -3.6
+            },
+            "approach": {
+              "lockedLandmark": null,
+              "regionId": "mainland",
+              "normal": {
+                "x": 0.0014350293157418148,
+                "y": 0.9938924786556761,
+                "z": -0.11034347086501958
+              },
+              "distance": 0,
+              "waterKind": null,
+              "blockedReason": null,
+              "gradient": {
+                "x": -0.0014438476460580663,
+                "z": 0.11102153727359773
+              },
+              "waterHeight": null,
+              "obstacleId": null,
+              "lockedGate": null,
+              "y": 0.028320034855564117,
+              "z": 0.3600000000000012,
+              "gateId": null,
+              "x": 51.2,
+              "walkable": true,
+              "surfaceId": "mainland",
+              "height": 0.028320034855564117,
+              "bridgeId": null,
+              "slope": 0.11103092557759697,
+              "kind": "path"
+            },
+            "id": "aggregates_lake",
+            "sourceRect": [
+              0,
+              0,
+              627,
+              627
+            ],
+            "canEnter": true
+          },
+          {
+            "bookId": "six-senses",
+            "asset": "landmarks-2",
+            "label": "苦諦-六處湖",
+            "foot": {
+              "x": 69.6,
+              "y": 0,
+              "z": -3.6
+            },
+            "approach": {
+              "lockedLandmark": null,
+              "regionId": "mainland",
+              "normal": {
+                "x": -0.0020955658571158377,
+                "y": 0.9715260358178984,
+                "z": -0.23692355377146018
+              },
+              "distance": 0,
+              "waterKind": null,
+              "blockedReason": null,
+              "gradient": {
+                "x": 0.0021569837347196197,
+                "z": 0.2438674261282163
+              },
+              "waterHeight": null,
+              "obstacleId": null,
+              "lockedGate": null,
+              "y": 0.042779983551539925,
+              "z": 0.3600000000000012,
+              "gateId": null,
+              "x": 69.6,
+              "walkable": true,
+              "surfaceId": "mainland",
+              "height": 0.042779983551539925,
+              "bridgeId": null,
+              "slope": 0.2438769650976346,
+              "kind": "path"
+            },
+            "id": "senses_lake",
+            "sourceRect": [
+              627,
+              0,
+              627,
+              627
+            ],
+            "canEnter": true
+          },
+          {
+            "bookId": "twelve-links",
+            "asset": "landmarks-2",
+            "label": "集諦-十二因緣輪庭",
+            "foot": {
+              "x": 57.6,
+              "y": 0.09590827561697074,
+              "z": 5.4
+            },
+            "approach": {
+              "lockedLandmark": null,
+              "regionId": "mainland",
+              "normal": {
+                "x": -0.023211997844679814,
+                "y": 0.9997231528826678,
+                "z": -0.003849772252568225
+              },
+              "distance": 0,
+              "waterKind": null,
+              "blockedReason": null,
+              "gradient": {
+                "x": 0.02321842579893124,
+                "z": 0.0038508383460636453
+              },
+              "waterHeight": null,
+              "obstacleId": null,
+              "lockedGate": null,
+              "y": 0.09590827561697074,
+              "z": 5.4,
+              "gateId": null,
+              "x": 57.6,
+              "walkable": true,
+              "surfaceId": "mainland",
+              "height": 0.09590827561697074,
+              "bridgeId": null,
+              "slope": 0.02353559543644456,
+              "kind": "path"
+            },
+            "id": "dependent_origination_court",
+            "sourceRect": [
+              0,
+              627,
+              627,
+              627
+            ],
+            "canEnter": true
+          },
+          {
+            "bookId": "four-truths",
+            "asset": "override-truth_wheel_ruin",
+            "label": "四聖諦法輪遺跡",
+            "foot": {
+              "x": 51.2,
+              "y": 0.08292141329949779,
+              "z": 18
+            },
+            "approach": {
+              "lockedLandmark": null,
+              "regionId": "mainland",
+              "normal": {
+                "x": 0.0006953456903431718,
+                "y": 0.9999992920062243,
+                "z": 0.0009656507759815459
+              },
+              "distance": 0,
+              "waterKind": null,
+              "blockedReason": null,
+              "gradient": {
+                "x": -0.0006953461826439411,
+                "z": -0.0009656514596567689
+              },
+              "waterHeight": null,
+              "obstacleId": null,
+              "lockedGate": null,
+              "y": 0.08184905574660445,
+              "z": 19.259999999999998,
+              "gateId": null,
+              "x": 51.2,
+              "walkable": true,
+              "surfaceId": "mainland",
+              "height": 0.08184905574660445,
+              "bridgeId": null,
+              "slope": 0.0011899533836477584,
+              "kind": "path"
+            },
+            "id": "truth_wheel_ruin",
+            "sourceRect": [
+              0,
+              0,
+              1254,
+              1254
+            ],
+            "canEnter": true
+          },
+          {
+            "bookId": "mindfulness",
+            "asset": "landmarks-3",
+            "label": "四念處觀照亭",
+            "foot": {
+              "x": -12.8,
+              "y": 0.054312928459556466,
+              "z": -2.7
+            },
+            "approach": {
+              "lockedLandmark": null,
+              "regionId": "mainland",
+              "normal": {
+                "x": 0.008769439013390985,
+                "y": 0.9999586632052705,
+                "z": 0.002401836821801479
+              },
+              "distance": 0,
+              "waterKind": null,
+              "blockedReason": null,
+              "gradient": {
+                "x": -0.008769801528876603,
+                "z": -0.002401936110141417
+              },
+              "waterHeight": null,
+              "obstacleId": null,
+              "lockedGate": null,
+              "y": 0.04887673870729281,
+              "z": -1.2600000000000005,
+              "gateId": null,
+              "x": -12.8,
+              "walkable": true,
+              "surfaceId": "mainland",
+              "height": 0.04887673870729281,
+              "bridgeId": null,
+              "slope": 0.009092783728489736,
+              "kind": "path"
+            },
+            "id": "mindfulness_pavilion",
+            "sourceRect": [
+              0,
+              0,
+              627,
+              627
+            ],
+            "canEnter": true
+          },
+          {
+            "bookId": "mindfulness",
+            "asset": "landmarks-3",
+            "label": "四顛倒鏡影林",
+            "foot": {
+              "x": -12.8,
+              "y": 0.09631604261939472,
+              "z": 13.5
+            },
+            "approach": {
+              "lockedLandmark": null,
+              "regionId": "mainland",
+              "normal": {
+                "x": -0.0073741853811180895,
+                "y": 0.9999665276381348,
+                "z": -0.0035447134293803578
+              },
+              "distance": 0,
+              "waterKind": null,
+              "blockedReason": null,
+              "gradient": {
+                "x": 0.007374432220781935,
+                "z": 0.003544832083282601
+              },
+              "waterHeight": null,
+              "obstacleId": null,
+              "lockedGate": null,
+              "y": 0.09966884670324018,
+              "z": 14.4,
+              "gateId": null,
+              "x": -12.8,
+              "walkable": true,
+              "surfaceId": "mainland",
+              "height": 0.09966884670324018,
+              "bridgeId": null,
+              "slope": 0.008182180948718773,
+              "kind": "path"
+            },
+            "id": "inversion_grove",
+            "sourceRect": [
+              627,
+              0,
+              627,
+              627
+            ],
+            "canEnter": true
+          },
+          {
+            "bookId": "anapana",
+            "asset": "landmarks-3",
+            "label": "安那般那與止觀竹林",
+            "foot": {
+              "x": 35.2,
+              "y": 0.16430800888006375,
+              "z": -4.5
+            },
+            "approach": {
+              "lockedLandmark": null,
+              "regionId": "mainland",
+              "normal": {
+                "x": -0.004782564269574308,
+                "y": 0.9997008120255508,
+                "z": 0.023987778439487465
+              },
+              "distance": 0,
+              "waterKind": null,
+              "blockedReason": null,
+              "gradient": {
+                "x": 0.0047839955835227155,
+                "z": -0.023994957442201592
+              },
+              "waterHeight": null,
+              "obstacleId": null,
+              "lockedGate": null,
+              "y": 0.13349318902687046,
+              "z": -3.42,
+              "gateId": null,
+              "x": 35.2,
+              "walkable": true,
+              "surfaceId": "mainland",
+              "height": 0.13349318902687046,
+              "bridgeId": null,
+              "slope": 0.024467214724938152,
+              "kind": "path"
+            },
+            "id": "breathing_grove",
+            "sourceRect": [
+              0,
+              627,
+              627,
+              627
+            ],
+            "canEnter": true
+          },
+          {
+            "bookId": "four-jhanas",
+            "asset": "landmarks-3",
+            "label": "四禪靜水庭園",
+            "foot": {
+              "x": 35.2,
+              "y": 0,
+              "z": 18
+            },
+            "approach": {
+              "lockedLandmark": null,
+              "regionId": "mainland",
+              "normal": {
+                "x": 0.0023333838396063207,
+                "y": 0.9878068469262004,
+                "z": -0.1556669151925845
+              },
+              "distance": 0,
+              "waterKind": null,
+              "blockedReason": null,
+              "gradient": {
+                "x": -0.002362186339229383,
+                "z": 0.15758841485760067
+              },
+              "waterHeight": null,
+              "obstacleId": null,
+              "lockedGate": null,
+              "y": 0.03513776310907387,
+              "z": 21.060000000000002,
+              "gateId": null,
+              "x": 35.2,
+              "walkable": true,
+              "surfaceId": "mainland",
+              "height": 0.03513776310907387,
+              "bridgeId": null,
+              "slope": 0.15760611797018698,
+              "kind": "ground"
+            },
+            "id": "jhana_water_garden",
+            "sourceRect": [
+              627,
+              627,
+              627,
+              627
+            ],
+            "canEnter": true
+          },
+          {
+            "bookId": "right-effort",
+            "asset": "landmarks-4",
+            "label": "四正勤花田",
+            "foot": {
+              "x": 11.2,
+              "y": 0.11228861145382844,
+              "z": 3.6
+            },
+            "approach": {
+              "lockedLandmark": null,
+              "regionId": "mainland",
+              "normal": {
+                "x": 0.01042914037943583,
+                "y": 0.9999434111009275,
+                "z": 0.0020994348732930245
+              },
+              "distance": 0,
+              "waterKind": null,
+              "blockedReason": null,
+              "gradient": {
+                "x": -0.010429730586407338,
+                "z": -0.0020995536847245866
+              },
+              "waterHeight": null,
+              "obstacleId": null,
+              "lockedGate": null,
+              "y": 0.10668675975441615,
+              "z": 5.3999999999999995,
+              "gateId": null,
+              "x": 11.2,
+              "walkable": true,
+              "surfaceId": "mainland",
+              "height": 0.10668675975441615,
+              "bridgeId": null,
+              "slope": 0.0106389569874157,
+              "kind": "path"
+            },
+            "id": "effort_garden",
+            "sourceRect": [
+              0,
+              0,
+              627,
+              627
+            ],
+            "canEnter": true
+          },
+          {
+            "bookId": "eightfold-path",
+            "asset": "landmarks-4",
+            "label": "十善業道湖",
+            "foot": {
+              "x": 11.2,
+              "y": 0,
+              "z": 18
+            },
+            "approach": {
+              "lockedLandmark": null,
+              "regionId": "mainland",
+              "normal": {
+                "x": 0.00035368511675801706,
+                "y": 0.9967254045954292,
+                "z": -0.08086001942193638
+              },
+              "distance": 0,
+              "waterKind": null,
+              "blockedReason": null,
+              "gradient": {
+                "x": -0.0003548470974325951,
+                "z": 0.08112567317851947
+              },
+              "waterHeight": null,
+              "obstacleId": null,
+              "lockedGate": null,
+              "y": 0.0164752673132953,
+              "z": 21.6,
+              "gateId": null,
+              "x": 11.2,
+              "walkable": true,
+              "surfaceId": "mainland",
+              "height": 0.0164752673132953,
+              "bridgeId": null,
+              "slope": 0.08112644923285198,
+              "kind": "ground"
+            },
+            "id": "wholesome_lake",
+            "sourceRect": [
+              627,
+              0,
+              627,
+              627
+            ],
+            "canEnter": true
+          },
+          {
+            "bookId": "four-fruits-ten-fetters",
+            "asset": "override-fruition_valley",
+            "label": "滅諦-四向四果與十結",
+            "foot": {
+              "x": 71.2,
+              "y": 3.2644272233733,
+              "z": 13.5
+            },
+            "approach": {
+              "lockedLandmark": null,
+              "regionId": "mainland",
+              "normal": {
+                "x": 0.013566275072622902,
+                "y": 0.9992607821455904,
+                "z": 0.03597006319756283
+              },
+              "distance": 0,
+              "waterKind": null,
+              "blockedReason": null,
+              "gradient": {
+                "x": -0.01357631092405498,
+                "z": -0.03599667258063377
+              },
+              "waterHeight": null,
+              "obstacleId": null,
+              "lockedGate": null,
+              "y": 3.2644272233733,
+              "z": 13.5,
+              "gateId": null,
+              "x": 71.2,
+              "walkable": true,
+              "surfaceId": "mainland",
+              "height": 3.2644272233733,
+              "bridgeId": null,
+              "slope": 0.03847176438875615,
+              "kind": "path"
+            },
+            "id": "fruition_valley",
+            "sourceRect": [
+              0,
+              0,
+              1671,
+              941
+            ],
+            "canEnter": true
+          },
+          {
+            "bookId": "eightfold-path",
+            "asset": "landmarks-4",
+            "label": "道諦-八正道驛站",
+            "foot": {
+              "x": 68,
+              "y": 0.13560895160995945,
+              "z": 24.3
+            },
+            "approach": {
+              "lockedLandmark": null,
+              "regionId": "peninsula-bank-4",
+              "normal": {
+                "x": 0.0019321059366229436,
+                "y": 0.9999978465631979,
+                "z": -0.0007575193836435299
+              },
+              "distance": 0,
+              "waterKind": null,
+              "blockedReason": null,
+              "gradient": {
+                "x": -0.0019321100972999328,
+                "z": 0.0007575210149171618
+              },
+              "waterHeight": null,
+              "obstacleId": null,
+              "lockedGate": null,
+              "y": 0.11054435456280695,
+              "z": 26.46,
+              "gateId": null,
+              "x": 68,
+              "walkable": true,
+              "surfaceId": "peninsula-bank-4",
+              "height": 0.11054435456280695,
+              "bridgeId": null,
+              "slope": 0.002075304198456092,
+              "kind": "path"
+            },
+            "id": "path_station",
+            "sourceRect": [
+              627,
+              627,
+              627,
+              627
+            ],
+            "canEnter": true
+          },
+          {
+            "bookId": "seven-factors",
+            "asset": "landmarks-5",
+            "label": "七覺支群島",
+            "foot": {
+              "x": -63.2,
+              "y": 0.15,
+              "z": -34.2
+            },
+            "approach": {
+              "lockedLandmark": null,
+              "regionId": "platform-awakening_overview",
+              "normal": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+              },
+              "distance": 0,
+              "waterKind": null,
+              "blockedReason": null,
+              "gradient": {
+                "x": 0,
+                "z": 0
+              },
+              "waterHeight": null,
+              "obstacleId": null,
+              "lockedGate": null,
+              "y": 0.15,
+              "z": -33.660000000000004,
+              "gateId": null,
+              "x": -63.2,
+              "walkable": true,
+              "surfaceId": "platform-awakening_overview",
+              "height": 0.15,
+              "bridgeId": null,
+              "slope": 0,
+              "kind": "platform"
+            },
+            "id": "awakening_overview",
+            "sourceRect": [
+              0,
+              0,
+              627,
+              627
+            ],
+            "canEnter": true
+          },
+          {
+            "bookId": "seven-factors",
+            "asset": "landmarks-5",
+            "label": "念覺支",
+            "foot": {
+              "x": -12.8,
+              "y": 0.6577227960380416,
+              "z": -34.2
+            },
+            "approach": {
+              "lockedLandmark": null,
+              "regionId": "north-island-0",
+              "normal": {
+                "x": -0.008108662679804476,
+                "y": 0.9956189350191808,
+                "z": 0.0931514134128821
+              },
+              "distance": 0,
+              "waterKind": null,
+              "blockedReason": null,
+              "gradient": {
+                "x": 0.008144343578246893,
+                "z": -0.09356131159868664
+              },
+              "waterHeight": null,
+              "obstacleId": null,
+              "lockedGate": null,
+              "y": 0.575483967147027,
+              "z": -32.760000000000005,
+              "gateId": null,
+              "x": -12.8,
+              "walkable": true,
+              "surfaceId": "north-island-0",
+              "height": 0.575483967147027,
+              "bridgeId": null,
+              "slope": 0.09391511784791129,
+              "kind": "ground"
+            },
+            "id": "mindfulness-awakening",
+            "sourceRect": [
+              627,
+              0,
+              627,
+              627
+            ],
+            "canEnter": true
+          },
+          {
+            "bookId": "seven-factors",
+            "asset": "landmarks-5",
+            "label": "精進覺支",
+            "foot": {
+              "x": 11.2,
+              "y": 0.6593075671463318,
+              "z": -34.2
+            },
+            "approach": {
+              "lockedLandmark": null,
+              "regionId": "north-island-1",
+              "normal": {
+                "x": -0.008681797495277404,
+                "y": 0.9980096595152667,
+                "z": 0.06246075493037443
+              },
+              "distance": 0,
+              "waterKind": null,
+              "blockedReason": null,
+              "gradient": {
+                "x": 0.008699111689454142,
+                "z": -0.06258532102856762
+              },
+              "waterHeight": null,
+              "obstacleId": null,
+              "lockedGate": null,
+              "y": 0.6304521668051317,
+              "z": -33.480000000000004,
+              "gateId": null,
+              "x": 11.2,
+              "walkable": true,
+              "surfaceId": "north-island-1",
+              "height": 0.6304521668051317,
+              "bridgeId": null,
+              "slope": 0.0631869998689166,
+              "kind": "ground"
+            },
+            "id": "effort-awakening",
+            "sourceRect": [
+              0,
+              627,
+              627,
+              627
+            ],
+            "canEnter": true
+          },
+          {
+            "bookId": "seven-factors",
+            "asset": "landmarks-5",
+            "label": "擇法覺支",
+            "foot": {
+              "x": 59.2,
+              "y": 0.6535371876765659,
+              "z": -34.2
+            },
+            "approach": {
+              "lockedLandmark": null,
+              "regionId": "north-island-3",
+              "normal": {
+                "x": 0.0065942700268988175,
+                "y": 0.9949217509341545,
+                "z": 0.10043517870212954
+              },
+              "distance": 0,
+              "waterKind": null,
+              "blockedReason": null,
+              "gradient": {
+                "x": -0.006627928297584518,
+                "z": -0.10094781685879184
+              },
+              "waterHeight": null,
+              "obstacleId": null,
+              "lockedGate": null,
+              "y": 0.5584996504159213,
+              "z": -32.760000000000005,
+              "gateId": null,
+              "x": 59.2,
+              "walkable": true,
+              "surfaceId": "north-island-3",
+              "height": 0.5584996504159213,
+              "bridgeId": null,
+              "slope": 0.1011651677311618,
+              "kind": "ground"
+            },
+            "id": "discrimination-awakening",
+            "sourceRect": [
+              627,
+              627,
+              627,
+              627
+            ],
+            "canEnter": true
+          },
+          {
+            "bookId": "five-roots-powers",
+            "asset": "landmarks-6",
+            "label": "信根・信力",
+            "foot": {
+              "x": -36.8,
+              "y": 0.6337861252884336,
+              "z": -20.7
+            },
+            "approach": {
+              "lockedLandmark": null,
+              "regionId": "north-island-4",
+              "normal": {
+                "x": -0.03412022216239665,
+                "y": 0.9986209352049922,
+                "z": 0.03990035350589623
+              },
+              "distance": 0,
+              "waterKind": null,
+              "blockedReason": null,
+              "gradient": {
+                "x": 0.034167341139701435,
+                "z": -0.03995545466679573
+              },
+              "waterHeight": null,
+              "obstacleId": null,
+              "lockedGate": null,
+              "y": 0.6211489972102642,
+              "z": -20.16,
+              "gateId": null,
+              "x": -36.8,
+              "walkable": true,
+              "surfaceId": "north-island-4",
+              "height": 0.6211489972102642,
+              "bridgeId": null,
+              "slope": 0.05257228888099797,
+              "kind": "ground"
+            },
+            "id": "faith-root-power",
+            "sourceRect": [
+              0,
+              0,
+              627,
+              627
+            ],
+            "canEnter": true
+          },
+          {
+            "bookId": "five-roots-powers",
+            "asset": "landmarks-6",
+            "label": "念根・念力",
+            "foot": {
+              "x": -12.8,
+              "y": 0.6423988632238044,
+              "z": -20.7
+            },
+            "approach": {
+              "lockedLandmark": null,
+              "regionId": "north-island-5",
+              "normal": {
+                "x": -0.029225014951412834,
+                "y": 0.9976948283429521,
+                "z": 0.061244820179480915
+              },
+              "distance": 0,
+              "waterKind": null,
+              "blockedReason": null,
+              "gradient": {
+                "x": 0.029292539282730345,
+                "z": -0.06138632619876461
+              },
+              "waterHeight": null,
+              "obstacleId": null,
+              "lockedGate": null,
+              "y": 0.6107177413035391,
+              "z": -19.8,
+              "gateId": null,
+              "x": -12.8,
+              "walkable": true,
+              "surfaceId": "north-island-5",
+              "height": 0.6107177413035391,
+              "bridgeId": null,
+              "slope": 0.06801715887782607,
+              "kind": "ground"
+            },
+            "id": "mindfulness-root-power",
+            "sourceRect": [
+              627,
+              0,
+              627,
+              627
+            ],
+            "canEnter": true
+          },
+          {
+            "bookId": "five-roots-powers",
+            "asset": "landmarks-6",
+            "label": "勤根・勤力",
+            "foot": {
+              "x": 11.2,
+              "y": 0.6500281168385428,
+              "z": -20.7
+            },
+            "approach": {
+              "lockedLandmark": null,
+              "regionId": "north-island-6",
+              "normal": {
+                "x": -0.025525812795522886,
+                "y": 0.9982118159885863,
+                "z": 0.05405185752494117
+              },
+              "distance": 0,
+              "waterKind": null,
+              "blockedReason": null,
+              "gradient": {
+                "x": 0.02557153941344925,
+                "z": -0.054148685338302194
+              },
+              "waterHeight": null,
+              "obstacleId": null,
+              "lockedGate": null,
+              "y": 0.6270223067195964,
+              "z": -19.98,
+              "gateId": null,
+              "x": 11.2,
+              "walkable": true,
+              "surfaceId": "north-island-6",
+              "height": 0.6270223067195964,
+              "bridgeId": null,
+              "slope": 0.05988308402078212,
+              "kind": "ground"
+            },
+            "id": "effort-root-power",
+            "sourceRect": [
+              0,
+              627,
+              627,
+              627
+            ],
+            "canEnter": true
+          },
+          {
+            "bookId": "five-roots-powers",
+            "asset": "landmarks-6",
+            "label": "定根・定力",
+            "foot": {
+              "x": 35.2,
+              "y": 0.6557464793533179,
+              "z": -20.7
+            },
+            "approach": {
+              "lockedLandmark": null,
+              "regionId": "north-island-7",
+              "normal": {
+                "x": -0.011705792604860942,
+                "y": 0.9957486300480919,
+                "z": 0.091365421122218
+              },
+              "distance": 0,
+              "waterKind": null,
+              "blockedReason": null,
+              "gradient": {
+                "x": 0.011755770735326632,
+                "z": -0.0917555077307064
+              },
+              "waterHeight": null,
+              "obstacleId": null,
+              "lockedGate": null,
+              "y": 0.5760594875146426,
+              "z": -19.259999999999998,
+              "gateId": null,
+              "x": 35.2,
+              "walkable": true,
+              "surfaceId": "north-island-7",
+              "height": 0.5760594875146426,
+              "bridgeId": null,
+              "slope": 0.09250552061634637,
+              "kind": "ground"
+            },
+            "id": "concentration-root-power",
+            "sourceRect": [
+              627,
+              627,
+              627,
+              627
+            ],
+            "canEnter": true
+          },
+          {
+            "bookId": "five-roots-powers",
+            "asset": "landmarks-7",
+            "label": "慧根・慧力",
+            "foot": {
+              "x": 59.2,
+              "y": 0.6588588305859102,
+              "z": -20.7
+            },
+            "approach": {
+              "lockedLandmark": null,
+              "regionId": "north-island-8",
+              "normal": {
+                "x": -0.008619680693589819,
+                "y": 0.996785372886782,
+                "z": 0.07965313241611498
+              },
+              "distance": 0,
+              "waterKind": null,
+              "blockedReason": null,
+              "gradient": {
+                "x": 0.008647479114411993,
+                "z": -0.07991001331152381
+              },
+              "waterHeight": null,
+              "obstacleId": null,
+              "lockedGate": null,
+              "y": 0.6058742612084332,
+              "z": -19.62,
+              "gateId": null,
+              "x": 59.2,
+              "walkable": true,
+              "surfaceId": "north-island-8",
+              "height": 0.6058742612084332,
+              "bridgeId": null,
+              "slope": 0.08037654584816459,
+              "kind": "ground"
+            },
+            "id": "wisdom-root-power",
+            "sourceRect": [
+              0,
+              0,
+              627,
+              627
+            ],
+            "canEnter": true
+          },
+          {
+            "bookId": "seven-factors",
+            "asset": "landmarks-7",
+            "label": "喜・息・定・捨覺支",
+            "foot": {
+              "x": 35.2,
+              "y": 0.6584497867269665,
+              "z": -34.2
+            },
+            "approach": {
+              "lockedLandmark": null,
+              "regionId": "north-island-2",
+              "normal": {
+                "x": 0.007027833499933276,
+                "y": 0.9939903406807652,
+                "z": 0.10924198913253838
+              },
+              "distance": 0,
+              "waterKind": null,
+              "blockedReason": null,
+              "gradient": {
+                "x": -0.007070323736868556,
+                "z": -0.10990246550858895
+              },
+              "waterHeight": null,
+              "obstacleId": null,
+              "lockedGate": null,
+              "y": 0.5289124287753517,
+              "z": -32.400000000000006,
+              "gateId": null,
+              "x": 35.2,
+              "walkable": true,
+              "surfaceId": "north-island-2",
+              "height": 0.5289124287753517,
+              "bridgeId": null,
+              "slope": 0.11012965723460104,
+              "kind": "ground"
+            },
+            "id": "concentration-awakening-group",
+            "sourceRect": [
+              627,
+              0,
+              627,
+              627
+            ],
+            "canEnter": true
+          },
+          {
+            "bookId": "five-roots-powers",
+            "asset": "landmarks-7",
+            "label": "五根五力群島",
+            "foot": {
+              "x": -63.2,
+              "y": 0.15,
+              "z": -20.7
+            },
+            "approach": {
+              "lockedLandmark": null,
+              "regionId": "platform-faculties_overview",
+              "normal": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+              },
+              "distance": 0,
+              "waterKind": null,
+              "blockedReason": null,
+              "gradient": {
+                "x": 0,
+                "z": 0
+              },
+              "waterHeight": null,
+              "obstacleId": null,
+              "lockedGate": null,
+              "y": 0.15,
+              "z": -20.16,
+              "gateId": null,
+              "x": -63.2,
+              "walkable": true,
+              "surfaceId": "platform-faculties_overview",
+              "height": 0.15,
+              "bridgeId": null,
+              "slope": 0,
+              "kind": "platform"
+            },
+            "id": "faculties_overview",
+            "sourceRect": [
+              0,
+              627,
+              627,
+              627
+            ],
+            "canEnter": true
+          },
+          {
+            "bookId": "eightfold-path",
+            "asset": "landmarks-7",
+            "label": "八正道公路",
+            "foot": {
+              "x": -43.2,
+              "y": 0,
+              "z": 31
+            },
+            "approach": {
+              "lockedLandmark": null,
+              "regionId": "peninsula-bank-0",
+              "normal": {
+                "x": 0.0007698788746840859,
+                "y": 0.9942387710428535,
+                "z": -0.10718522958745069
+              },
+              "distance": 0,
+              "waterKind": null,
+              "blockedReason": null,
+              "gradient": {
+                "x": -0.0007743400248579752,
+                "z": 0.10780632651754718
+              },
+              "waterHeight": null,
+              "obstacleId": null,
+              "lockedGate": null,
+              "y": 0.01973762601996777,
+              "z": 32.8,
+              "gateId": null,
+              "x": -43.2,
+              "walkable": true,
+              "surfaceId": "peninsula-bank-0",
+              "height": 0.01973762601996777,
+              "bridgeId": null,
+              "slope": 0.10780910740601693,
+              "kind": "ground"
+            },
+            "id": "path_road",
+            "sourceRect": [
+              627,
+              627,
+              627,
+              627
+            ],
+            "canEnter": true
+          },
+          {
+            "bookId": "eightfold-path",
+            "asset": "landmarks-8",
+            "label": "正念橋",
+            "foot": {
+              "x": -12.8,
+              "y": 0.7197075038311507,
+              "z": 36
+            },
+            "approach": {
+              "lockedLandmark": null,
+              "regionId": "path_bridge_mindfulness",
+              "normal": {
+                "x": 0.003199904050612768,
+                "y": 0.9999865876827537,
+                "z": -0.004072476969730936
+              },
+              "distance": 0,
+              "waterKind": null,
+              "blockedReason": null,
+              "gradient": {
+                "x": -0.0031999469693166915,
+                "z": 0.004072531591816642
+              },
+              "waterHeight": null,
+              "obstacleId": null,
+              "lockedGate": null,
+              "y": 0.7197075038311507,
+              "z": 36,
+              "gateId": null,
+              "x": -12.8,
+              "walkable": true,
+              "surfaceId": "path_bridge_mindfulness",
+              "height": 0.7197075038311507,
+              "bridgeId": "path_bridge_mindfulness",
+              "slope": 0.005179302479367629,
+              "kind": "bridge"
+            },
+            "id": "path_bridge_mindfulness",
+            "sourceRect": [
+              0,
+              0,
+              627,
+              627
+            ],
+            "canEnter": true
+          },
+          {
+            "bookId": "eightfold-path",
+            "asset": "landmarks-8",
+            "label": "正精進・正語\n正業・正命橋群",
+            "foot": {
+              "x": 11.2,
+              "y": 0.7618010728764418,
+              "z": 36
+            },
+            "approach": {
+              "lockedLandmark": null,
+              "regionId": "path_bridge_effort_ethics",
+              "normal": {
+                "x": -0.0009426693839718255,
+                "y": 0.999991916995056,
+                "z": -0.003908621110546241
+              },
+              "distance": 0,
+              "waterKind": null,
+              "blockedReason": null,
+              "gradient": {
+                "x": 0.0009426770036347065,
+                "z": 0.003908652704205373
+              },
+              "waterHeight": null,
+              "obstacleId": null,
+              "lockedGate": null,
+              "y": 0.7618010728764418,
+              "z": 36,
+              "gateId": null,
+              "x": 11.2,
+              "walkable": true,
+              "surfaceId": "path_bridge_effort_ethics",
+              "height": 0.7618010728764418,
+              "bridgeId": "path_bridge_effort_ethics",
+              "slope": 0.004020722061430469,
+              "kind": "bridge"
+            },
+            "id": "path_bridge_effort_ethics",
+            "sourceRect": [
+              627,
+              0,
+              627,
+              627
+            ],
+            "canEnter": true
+          },
+          {
+            "bookId": "eightfold-path",
+            "asset": "landmarks-8",
+            "label": "正定橋",
+            "foot": {
+              "x": 35.2,
+              "y": 0.7222957474100178,
+              "z": 36
+            },
+            "approach": {
+              "lockedLandmark": null,
+              "regionId": "path_bridge_concentration",
+              "normal": {
+                "x": 0.00192168904785991,
+                "y": 0.9999905241299082,
+                "z": -0.003906246484129028
+              },
+              "distance": 0,
+              "waterKind": null,
+              "blockedReason": null,
+              "gradient": {
+                "x": -0.0019217072577082384,
+                "z": 0.003906283499564012
+              },
+              "waterHeight": null,
+              "obstacleId": null,
+              "lockedGate": null,
+              "y": 0.7222957474100178,
+              "z": 36,
+              "gateId": null,
+              "x": 35.2,
+              "walkable": true,
+              "surfaceId": "path_bridge_concentration",
+              "height": 0.7222957474100178,
+              "bridgeId": "path_bridge_concentration",
+              "slope": 0.0043533905824419865,
+              "kind": "bridge"
+            },
+            "id": "path_bridge_concentration",
+            "sourceRect": [
+              0,
+              627,
+              627,
+              627
+            ],
+            "canEnter": true
+          },
+          {
+            "bookId": "eightfold-path",
+            "asset": "landmarks-8",
+            "label": "正見／正志橋",
+            "foot": {
+              "x": 59.2,
+              "y": 0.7552430227528466,
+              "z": 36
+            },
+            "approach": {
+              "lockedLandmark": null,
+              "regionId": "path_bridge_wisdom",
+              "normal": {
+                "x": -0.008501841569977374,
+                "y": 0.9999488884984773,
+                "z": -0.005471661592120991
+              },
+              "distance": 0,
+              "waterKind": null,
+              "blockedReason": null,
+              "gradient": {
+                "x": 0.008502276134076947,
+                "z": 0.005471941271255609
+              },
+              "waterHeight": null,
+              "obstacleId": null,
+              "lockedGate": null,
+              "y": 0.7552430227528466,
+              "z": 36,
+              "gateId": null,
+              "x": 59.2,
+              "walkable": true,
+              "surfaceId": "path_bridge_wisdom",
+              "height": 0.7552430227528466,
+              "bridgeId": "path_bridge_wisdom",
+              "slope": 0.010110926799070642,
+              "kind": "bridge"
+            },
+            "id": "path_bridge_wisdom",
+            "sourceRect": [
+              627,
+              627,
+              627,
+              627
+            ],
+            "canEnter": true
+          }
+        ],
+        "ready": true,
+        "completedIds": [
+          "four-truths",
+          "five-aggregates",
+          "six-senses",
+          "twelve-links",
+          "eightfold-path",
+          "four-purities-six-recollections",
+          "mindfulness",
+          "right-effort",
+          "anapana",
+          "iddhipada",
+          "four-jhanas",
+          "five-roots-powers",
+          "seven-factors",
+          "four-fruits-ten-fetters"
+        ],
+        "selected": "truth_wheel_ruin",
+        "view": {
+          "width": 1024,
+          "x": -7884.799999999999,
+          "height": 730,
+          "scale": 1,
+          "y": -2488.271567131249
+        },
+        "surface": {
+          "lockedLandmark": null,
+          "regionId": "mainland",
+          "normal": {
+            "x": 0.0006953456903431718,
+            "y": 0.9999992920062243,
+            "z": 0.0009656507759815459
+          },
+          "waterKind": null,
+          "blockedReason": null,
+          "gradient": {
+            "x": -0.0006953461826439411,
+            "z": -0.0009656514596567689
+          },
+          "waterHeight": null,
+          "obstacleId": null,
+          "lockedGate": null,
+          "y": 0.08184905574660445,
+          "z": 19.259999999999998,
+          "gateId": null,
+          "x": 51.2,
+          "walkable": true,
+          "surfaceId": "mainland",
+          "height": 0.08184905574660445,
+          "bridgeId": null,
+          "slope": 0.0011899533836477584,
+          "kind": "path"
+        },
+        "painter": {
+          "bakeTimings": [
+            {
+              "grass": 3,
+              "path": 2,
+              "sea": 4,
+              "coast": 8,
+              "bridge": 7,
+              "lake": 1
+            },
+            {
+              "grass": 1,
+              "path": 2,
+              "sea": 0,
+              "coast": 2,
+              "bridge": 2,
+              "lake": 0
+            },
+            {
+              "grass": 1,
+              "path": 1,
+              "sea": 0,
+              "coast": 2,
+              "bridge": 1,
+              "lake": 1
+            },
+            {
+              "grass": 0,
+              "path": 1,
+              "sea": 0,
+              "coast": 2,
+              "bridge": 1,
+              "lake": 1
+            },
+            {
+              "grass": 1,
+              "path": 1,
+              "sea": 1,
+              "coast": 1,
+              "bridge": 1,
+              "lake": 0
+            },
+            {
+              "grass": 1,
+              "path": 0,
+              "sea": 0,
+              "coast": 2,
+              "bridge": 1,
+              "lake": 1
+            },
+            {
+              "grass": 1,
+              "path": 0,
+              "sea": 0,
+              "coast": 3,
+              "bridge": 2,
+              "lake": 0
+            },
+            {
+              "grass": 0,
+              "path": 1,
+              "sea": 1,
+              "coast": 2,
+              "bridge": 2,
+              "lake": 0
+            },
+            {
+              "grass": 1,
+              "path": 0,
+              "sea": 0,
+              "coast": 2,
+              "bridge": 2,
+              "lake": 0
+            }
+          ],
+          "moduleCount": 32,
+          "regions": 18,
+          "kits": {
+            "gutterProtected": true,
+            "flora": true,
+            "terrain": true
+          },
+          "logicalSize": {
+            "width": 10240,
+            "height": 4073
+          },
+          "terrainCells": 2992,
+          "decorations": 637,
+          "draws": 1,
+          "viewport": {
+            "width": 1024,
+            "x": -7884.799999999999,
+            "height": 730,
+            "scale": 1,
+            "y": -2488.271567131249
+          },
+          "sourceGeometryUnchanged": true,
+          "lastDraw": {
+            "fogCount": 0,
+            "coarseOverview": false,
+            "now": 4817,
+            "spritesBehind": 13,
+            "lod": 1,
+            "spritesForeground": 2,
+            "tiles": 9,
+            "visibleSprites": 15
+          },
+          "kind": "height-matched textured Canvas2D world with alpha depth layers",
+          "coast": {
+            "physicalSeaHeight": -0.28,
+            "waterPatternOpacityRange": [
+              0.055,
+              0.2
+            ],
+            "visualBottom": -1.08,
+            "physicsUnchanged": true
+          },
+          "dpr": 1,
+          "cache": {
+            "bytes": 12278016,
+            "misses": 9,
+            "chunkEntries": 9,
+            "chunkBytes": 12278016,
+            "evictions": 0,
+            "hits": 0,
+            "entries": 9,
+            "coarseBytes": 0,
+            "coarseSize": null,
+            "maximumBytes": 25165824,
+            "coarseBakeMs": 0,
+            "fullWorldBackingCanvas": false,
+            "chunkSize": 512
+          },
+          "lakes": 6
+        },
+        "joystick": {
+          "x": 0,
+          "magnitude": 0,
+          "y": 0,
+          "active": false
+        },
+        "overviewOpen": false,
+        "terrain": {
+          "lakes": 6,
+          "maxStep": 0.35,
+          "landmarks": 32,
+          "closedRegionPolicy": "local landmarks; existing transit paths stay connected",
+          "counters": {
+            "samples": 1248,
+            "motions": 0,
+            "substeps": 0
+          },
+          "waterNeverWalkable": true,
+          "regions": 18,
+          "managedModuleCount": 32,
+          "footRadius": 0.32,
+          "version": "world25d-1",
+          "coordinateSystem": "X=(sourceX-800)/10,Z=(sourceY-450)/10,Y=physical height",
+          "ferryLinks": 11,
+          "terrainHeightRange": [
+            0,
+            3.5
+          ],
+          "originalBridges": 4,
+          "maxSlope": 0.5,
+          "moduleObstacleCount": 21,
+          "overviewFloatingPlatforms": 2,
+          "moduleObstacleCallback": false,
+          "bounds": {
+            "minZ": -45,
+            "minX": -80,
+            "maxX": 80,
+            "maxZ": 45
+          },
+          "projection": {
+            "origin": {
+              "x": 5120,
+              "y": 2036.4675298
+            },
+            "pixelsPerWorldUnit": 64,
+            "pitch": 0.7853981633974483
+          },
+          "heightSamplerSharedWithPainter": true,
+          "gates": [
+            {
+              "routeContinuation": [
+                "path_bridge_mindfulness",
+                "path_bridge_effort_ethics",
+                "path_bridge_concentration"
+              ],
+              "sourcePoints": [
+                [
+                  672,
+                  690
+                ],
+                [
+                  672,
+                  814.77380429
+                ]
+              ],
+              "width": 2.2,
+              "ultimateDestination": "path_bridge_concentration",
+              "id": "mindfulness-to-concentration",
+              "kind": "unlockable-bridge",
+              "open": true
+            }
+          ],
+          "paths": 19
+        },
+        "blocked": false
+      }
+    },
+    {
+      "kind": "native-32-option-destination-select",
+      "wanted": "mindfulness-awakening",
+      "actual": "mindfulness-awakening",
+      "options": 32,
+      "events": [
+        {
+          "trusted": true,
+          "value": "harbor"
+        },
+        {
+          "trusted": true,
+          "value": "recollection_lighthouse"
+        },
+        {
+          "trusted": true,
+          "value": "confidence_lagoon"
+        },
+        {
+          "trusted": true,
+          "value": "endeavor_boathouse"
+        },
+        {
+          "trusted": true,
+          "value": "aggregates_lake"
+        },
+        {
+          "trusted": true,
+          "value": "senses_lake"
+        },
+        {
+          "trusted": true,
+          "value": "dependent_origination_court"
+        },
+        {
+          "trusted": true,
+          "value": "truth_wheel_ruin"
+        },
+        {
+          "trusted": true,
+          "value": "mindfulness_pavilion"
+        },
+        {
+          "trusted": true,
+          "value": "inversion_grove"
+        },
+        {
+          "trusted": true,
+          "value": "breathing_grove"
+        },
+        {
+          "trusted": true,
+          "value": "jhana_water_garden"
+        },
+        {
+          "trusted": true,
+          "value": "effort_garden"
+        },
+        {
+          "trusted": true,
+          "value": "wholesome_lake"
+        },
+        {
+          "trusted": true,
+          "value": "fruition_valley"
+        },
+        {
+          "trusted": true,
+          "value": "path_station"
+        },
+        {
+          "trusted": true,
+          "value": "awakening_overview"
+        },
+        {
+          "trusted": true,
+          "value": "mindfulness-awakening"
+        }
+      ]
+    },
+    {
+      "kind": "native-marker-after-reopened-overview",
+      "wanted": "mindfulness-awakening",
+      "actual": "mindfulness-awakening",
+      "scroll": {
+        "markerScrollMarginTop": "82px",
+        "dialogScrollTop": 0,
+        "scrollPaddingTop": "82px"
+      }
+    },
+    {
+      "kind": "native-completed-overview-island-then-ferry-harbor-and-back",
+      "island": {
+        "x": -12.8,
+        "y": 0.575483967147027,
+        "z": -32.760000000000005
+      },
+      "harbor": {
+        "x": -67.2,
+        "y": 0.10201770119540401,
+        "z": -0.5400000000000005
+      },
+      "islandAgain": {
+        "x": -12.8,
+        "y": 0.575483967147027,
+        "z": -32.760000000000005
+      },
+      "progressNotGranted": true
+    },
+    {
+      "kind": "gallery-independent-32-module-load",
+      "state": {
+        "total": 32,
+        "loaded": 32,
+        "state": "ready",
+        "failed": 0
+      },
+      "readingAndStoryUnchanged": true
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "/tmp/world25d-webkit/completed-mindfulness-island.png",
+      "sha256": "9182ece77b9ef42203c8d9e14eeec520e0c0a872ddfdd2e1eee2cf78222fb353",
+      "viewport": [
+        1180,
+        820
+      ]
+    },
+    {
+      "file": "/tmp/world25d-webkit/island-returned-harbor.png",
+      "sha256": "08f9b06d6b8b50b8e795004a2087cf2db7b37a3c0b21fee6480e39c7eed62cc8",
+      "viewport": [
+        1180,
+        820
+      ]
+    },
+    {
+      "file": "/tmp/world25d-webkit/harbor-ferry-island-again.png",
+      "sha256": "9182ece77b9ef42203c8d9e14eeec520e0c0a872ddfdd2e1eee2cf78222fb353",
+      "viewport": [
+        1180,
+        820
+      ]
+    },
+    {
+      "file": "/tmp/world25d-webkit/gallery-32-loaded.png",
+      "sha256": "14d578c36142bbf68efe94947d5da4c4e9ddc20ae035710f68df888d86a922dd",
+      "viewport": [
+        1180,
+        820
+      ]
+    }
+  ],
+  "completedGeometryReadingAndStoryUnchanged": true,
+  "sourceStable": true,
+  "browserClosed": true
+}

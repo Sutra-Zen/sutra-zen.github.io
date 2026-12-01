@@ -1,5 +1,5 @@
 // One media element per game document. Reading/story progress never enters here.
-import {GAME_UI as T} from '../game-ui-text.js?v=joy-walk-game-1';
+import {GAME_UI as T} from '../game-ui-text.js?v=painted-world-game-1';
 
 export const MUSIC_SETTINGS_KEY='sutrazen.play.music.settings.v1';
 export const MUSIC_POSITION_KEY='sutrazen.play.music.position.v1';

@@ -1,0 +1,1708 @@
+{
+  "result": "pass",
+  "engine": "Chromium software WebGL; native pointer/touch/keyboard and actual CDP compositor recording",
+  "physicalSafari": false,
+  "installedPWA": false,
+  "fixture": "Isolated empty book progress, only existing train/prologue marked seen to exercise original first Four Truths dialogue. No reading rewards granted.",
+  "cases": [
+    {
+      "case": "native analog route",
+      "id": "trail-bend",
+      "target": {
+        "id": "trail-bend",
+        "x": -6.921875,
+        "z": 6.4744464652393265,
+        "y": 0,
+        "pixel": {
+          "x": 325,
+          "y": 805
+        }
+      },
+      "actual": {
+        "id": "entry",
+        "x": -6.979747952022149,
+        "z": 6.535829872287364,
+        "y": 0,
+        "pixel": {
+          "x": 245,
+          "y": 865
+        }
+      },
+      "samples": 21,
+      "footLifts": [
+        0.2155001475061745,
+        0.21879385333786877
+      ],
+      "distance": 1.7378089605944962,
+      "sprites": [
+        {
+          "id": "pillar",
+          "foot": {
+            "id": "pillar-anchor",
+            "x": -4.65625,
+            "z": 4.640388251536718,
+            "y": 0,
+            "pixel": {
+              "x": 470,
+              "y": 722
+            }
+          },
+          "depth": "back"
+        },
+        {
+          "id": "wheel",
+          "foot": {
+            "id": "wheel-anchor",
+            "x": 5.265625,
+            "z": -1.8853591687133149,
+            "y": 0.7,
+            "pixel": {
+              "x": 1105,
+              "y": 395
+            }
+          },
+          "depth": "back"
+        }
+      ],
+      "terrainContacts": {
+        "updates": 79,
+        "terrainFootCorrection": true,
+        "basePoseRestoredBeforeGait": true,
+        "phase": 0.36321755187545235,
+        "feet": [
+          {
+            "name": "walking-left-foot",
+            "contact": true,
+            "world": [
+              -6.678837532504289,
+              0.09500000113621354,
+              6.544656875158801
+            ],
+            "normal": [
+              -0.0,
+              1,
+              -0.0
+            ],
+            "clearance": 0,
+            "terrainHeight": 0
+          },
+          {
+            "name": "walking-right-foot",
+            "contact": true,
+            "world": [
+              -7.006260967033972,
+              0.09500000113621354,
+              6.235959806110212
+            ],
+            "normal": [
+              -0.0,
+              1,
+              -0.0
+            ],
+            "clearance": 0,
+            "terrainHeight": 0
+          }
+        ]
+      }
+    },
+    {
+      "case": "native analog route",
+      "id": "pillar-front",
+      "target": {
+        "id": "pillar-front",
+        "x": -4.65625,
+        "z": 5.70104842331654,
+        "y": 0,
+        "pixel": {
+          "x": 470,
+          "y": 770
+        }
+      },
+      "actual": {
+        "id": "entry",
+        "x": -4.706502894614253,
+        "z": 5.719103331485561,
+        "y": 0,
+        "pixel": {
+          "x": 245,
+          "y": 865
+        }
+      },
+      "samples": 24,
+      "footLifts": [
+        0.2198089866910063,
+        0.21541244777146176
+      ],
+      "distance": 4.1533182926985965,
+      "sprites": [
+        {
+          "id": "pillar",
+          "foot": {
+            "id": "pillar-anchor",
+            "x": -4.65625,
+            "z": 4.640388251536718,
+            "y": 0,
+            "pixel": {
+              "x": 470,
+              "y": 722
+            }
+          },
+          "depth": "back"
+        },
+        {
+          "id": "wheel",
+          "foot": {
+            "id": "wheel-anchor",
+            "x": 5.265625,
+            "z": -1.8853591687133149,
+            "y": 0.7,
+            "pixel": {
+              "x": 1105,
+              "y": 395
+            }
+          },
+          "depth": "back"
+        }
+      ],
+      "terrainContacts": {
+        "updates": 111,
+        "terrainFootCorrection": true,
+        "basePoseRestoredBeforeGait": true,
+        "phase": 0.8271626016355134,
+        "feet": [
+          {
+            "name": "walking-left-foot",
+            "contact": true,
+            "world": [
+              -4.442205476724056,
+              0.09500000113621354,
+              5.863227831313596
+            ],
+            "normal": [
+              -0.0,
+              1,
+              -0.0
+            ],
+            "clearance": 0,
+            "terrainHeight": 0
+          },
+          {
+            "name": "walking-right-foot",
+            "contact": true,
+            "world": [
+              -4.594358940770615,
+              0.09500000113621354,
+              5.439731303232154
+            ],
+            "normal": [
+              -0.0,
+              1,
+              -0.0
+            ],
+            "clearance": 0,
+            "terrainHeight": 0
+          }
+        ]
+      }
+    },
+    {
+      "case": "native analog route",
+      "id": "pillar-right",
+      "target": {
+        "id": "pillar-right",
+        "x": -2.703125,
+        "z": 4.485708643152162,
+        "y": 0,
+        "pixel": {
+          "x": 595,
+          "y": 715
+        }
+      },
+      "actual": {
+        "id": "entry",
+        "x": -2.766972694304225,
+        "z": 4.5250171419360585,
+        "y": 0,
+        "pixel": {
+          "x": 245,
+          "y": 865
+        }
+      },
+      "samples": 24,
+      "footLifts": [
+        0.21156460025678742,
+        0.21265159306385958
+      ],
+      "distance": 6.4309528608393665,
+      "sprites": [
+        {
+          "id": "pillar",
+          "foot": {
+            "id": "pillar-anchor",
+            "x": -4.65625,
+            "z": 4.640388251536718,
+            "y": 0,
+            "pixel": {
+              "x": 470,
+              "y": 722
+            }
+          },
+          "depth": "front"
+        },
+        {
+          "id": "wheel",
+          "foot": {
+            "id": "wheel-anchor",
+            "x": 5.265625,
+            "z": -1.8853591687133149,
+            "y": 0.7,
+            "pixel": {
+              "x": 1105,
+              "y": 395
+            }
+          },
+          "depth": "back"
+        }
+      ],
+      "terrainContacts": {
+        "updates": 173,
+        "terrainFootCorrection": true,
+        "basePoseRestoredBeforeGait": true,
+        "phase": 0.20754718838749486,
+        "feet": [
+          {
+            "name": "walking-left-foot",
+            "contact": true,
+            "world": [
+              -2.478702007974168,
+              0.09500000113621354,
+              4.611763945663369
+            ],
+            "normal": [
+              -0.0,
+              1,
+              -0.0
+            ],
+            "clearance": 0,
+            "terrainHeight": 0
+          },
+          {
+            "name": "walking-right-foot",
+            "contact": true,
+            "world": [
+              -2.714621386765213,
+              0.09500000113621354,
+              4.228564216241164
+            ],
+            "normal": [
+              -0.0,
+              1,
+              -0.0
+            ],
+            "clearance": 0,
+            "terrainHeight": 0
+          }
+        ]
+      }
+    },
+    {
+      "case": "native analog route",
+      "id": "pillar-behind",
+      "target": {
+        "id": "pillar-behind",
+        "x": -4.34375,
+        "z": 2.7179416901857922,
+        "y": 0,
+        "pixel": {
+          "x": 490,
+          "y": 635
+        }
+      },
+      "actual": {
+        "id": "entry",
+        "x": -4.29457926303984,
+        "z": 2.774293958782605,
+        "y": 0,
+        "pixel": {
+          "x": 245,
+          "y": 865
+        }
+      },
+      "samples": 25,
+      "footLifts": [
+        0.2094569955426918,
+        0.21810413460642325
+      ],
+      "distance": 8.75444452057858,
+      "sprites": [
+        {
+          "id": "pillar",
+          "foot": {
+            "id": "pillar-anchor",
+            "x": -4.65625,
+            "z": 4.640388251536718,
+            "y": 0,
+            "pixel": {
+              "x": 470,
+              "y": 722
+            }
+          },
+          "depth": "front"
+        },
+        {
+          "id": "wheel",
+          "foot": {
+            "id": "wheel-anchor",
+            "x": 5.265625,
+            "z": -1.8853591687133149,
+            "y": 0.7,
+            "pixel": {
+              "x": 1105,
+              "y": 395
+            }
+          },
+          "depth": "back"
+        }
+      ],
+      "terrainContacts": {
+        "updates": 201,
+        "terrainFootCorrection": true,
+        "basePoseRestoredBeforeGait": true,
+        "phase": 0.6157239518658066,
+        "feet": [
+          {
+            "name": "walking-left-foot",
+            "contact": true,
+            "world": [
+              -4.256536691831912,
+              0.09500000113621354,
+              2.475667504277991
+            ],
+            "normal": [
+              -0.0,
+              1,
+              -0.0
+            ],
+            "clearance": 0,
+            "terrainHeight": 0
+          },
+          {
+            "name": "walking-right-foot",
+            "contact": true,
+            "world": [
+              -4.595606388177529,
+              0.09500000113621354,
+              2.771525116886648
+            ],
+            "normal": [
+              -0.0,
+              1,
+              -0.0
+            ],
+            "clearance": 0,
+            "terrainHeight": 0
+          }
+        ]
+      }
+    },
+    {
+      "case": "native analog route",
+      "id": "pillar-left",
+      "target": {
+        "id": "pillar-left",
+        "x": -6.375000000000001,
+        "z": 3.2703688629877825,
+        "y": 0,
+        "pixel": {
+          "x": 360,
+          "y": 660
+        }
+      },
+      "actual": {
+        "id": "entry",
+        "x": -6.315525843820202,
+        "z": 3.2561875277407393,
+        "y": 0,
+        "pixel": {
+          "x": 245,
+          "y": 865
+        }
+      },
+      "samples": 24,
+      "footLifts": [
+        0.2198906262989428,
+        0.20630295616379832
+      ],
+      "distance": 10.832050473152956,
+      "sprites": [
+        {
+          "id": "pillar",
+          "foot": {
+            "id": "pillar-anchor",
+            "x": -4.65625,
+            "z": 4.640388251536718,
+            "y": 0,
+            "pixel": {
+              "x": 470,
+              "y": 722
+            }
+          },
+          "depth": "front"
+        },
+        {
+          "id": "wheel",
+          "foot": {
+            "id": "wheel-anchor",
+            "x": 5.265625,
+            "z": -1.8853591687133149,
+            "y": 0.7,
+            "pixel": {
+              "x": 1105,
+              "y": 395
+            }
+          },
+          "depth": "back"
+        }
+      ],
+      "terrainContacts": {
+        "updates": 260,
+        "terrainFootCorrection": true,
+        "basePoseRestoredBeforeGait": true,
+        "phase": 0.8748790746381552,
+        "feet": [
+          {
+            "name": "walking-left-foot",
+            "contact": true,
+            "world": [
+              -6.562259571799593,
+              0.09500000113621354,
+              3.083712996196228
+            ],
+            "normal": [
+              -0.0,
+              1,
+              -0.0
+            ],
+            "clearance": 0,
+            "terrainHeight": 0
+          },
+          {
+            "name": "walking-right-foot",
+            "contact": true,
+            "world": [
+              -6.457883502650552,
+              0.09500000113621354,
+              3.521440790729997
+            ],
+            "normal": [
+              -0.0,
+              1,
+              -0.0
+            ],
+            "clearance": 0,
+            "terrainHeight": 0
+          }
+        ]
+      }
+    },
+    {
+      "case": "native analog route",
+      "id": "pillar-front-again",
+      "target": {
+        "id": "pillar-front-again",
+        "x": -5.125,
+        "z": 5.70104842331654,
+        "y": 0,
+        "pixel": {
+          "x": 440,
+          "y": 770
+        }
+      },
+      "actual": {
+        "id": "entry",
+        "x": -5.15686693255823,
+        "z": 5.635606470620568,
+        "y": 0,
+        "pixel": {
+          "x": 245,
+          "y": 865
+        }
+      },
+      "samples": 25,
+      "footLifts": [
+        0.20625140661918165,
+        0.21976056598479818
+      ],
+      "distance": 13.478581217048466,
+      "sprites": [
+        {
+          "id": "pillar",
+          "foot": {
+            "id": "pillar-anchor",
+            "x": -4.65625,
+            "z": 4.640388251536718,
+            "y": 0,
+            "pixel": {
+              "x": 470,
+              "y": 722
+            }
+          },
+          "depth": "back"
+        },
+        {
+          "id": "wheel",
+          "foot": {
+            "id": "wheel-anchor",
+            "x": 5.265625,
+            "z": -1.8853591687133149,
+            "y": 0.7,
+            "pixel": {
+              "x": 1105,
+              "y": 395
+            }
+          },
+          "depth": "back"
+        }
+      ],
+      "terrainContacts": {
+        "updates": 290,
+        "terrainFootCorrection": true,
+        "basePoseRestoredBeforeGait": true,
+        "phase": 0.4788371012414956,
+        "feet": [
+          {
+            "name": "walking-left-foot",
+            "contact": true,
+            "world": [
+              -5.271597116211313,
+              0.09500000113621354,
+              5.913926397167405
+            ],
+            "normal": [
+              -0.0,
+              1,
+              -0.0
+            ],
+            "clearance": 0,
+            "terrainHeight": 0
+          },
+          {
+            "name": "walking-right-foot",
+            "contact": true,
+            "world": [
+              -4.867015331683411,
+              0.09500000113621354,
+              5.716914809826404
+            ],
+            "normal": [
+              -0.0,
+              1,
+              -0.0
+            ],
+            "clearance": 0,
+            "terrainHeight": 0
+          }
+        ]
+      }
+    },
+    {
+      "case": "native analog route",
+      "id": "pillar-right-again",
+      "target": {
+        "id": "pillar-right-again",
+        "x": -2.703125,
+        "z": 4.485708643152162,
+        "y": 0,
+        "pixel": {
+          "x": 595,
+          "y": 715
+        }
+      },
+      "actual": {
+        "id": "entry",
+        "x": -2.7595481865612004,
+        "z": 4.512150298090419,
+        "y": 0,
+        "pixel": {
+          "x": 245,
+          "y": 865
+        }
+      },
+      "samples": 27,
+      "footLifts": [
+        0.21943967221801114,
+        0.20884101687334897
+      ],
+      "distance": 16.126087768789343,
+      "sprites": [
+        {
+          "id": "pillar",
+          "foot": {
+            "id": "pillar-anchor",
+            "x": -4.65625,
+            "z": 4.640388251536718,
+            "y": 0,
+            "pixel": {
+              "x": 470,
+              "y": 722
+            }
+          },
+          "depth": "front"
+        },
+        {
+          "id": "wheel",
+          "foot": {
+            "id": "wheel-anchor",
+            "x": 5.265625,
+            "z": -1.8853591687133149,
+            "y": 0.7,
+            "pixel": {
+              "x": 1105,
+              "y": 395
+            }
+          },
+          "depth": "back"
+        }
+      ],
+      "terrainContacts": {
+        "updates": 355,
+        "terrainFootCorrection": true,
+        "basePoseRestoredBeforeGait": true,
+        "phase": 0.08338652653899636,
+        "feet": [
+          {
+            "name": "walking-left-foot",
+            "contact": true,
+            "world": [
+              -2.4829701062605234,
+              0.09500000113621354,
+              4.631018132475079
+            ],
+            "normal": [
+              -0.0,
+              1,
+              -0.0
+            ],
+            "clearance": 0,
+            "terrainHeight": 0
+          },
+          {
+            "name": "walking-right-foot",
+            "contact": true,
+            "world": [
+              -2.673926515733761,
+              0.09500000113621354,
+              4.223543427003079
+            ],
+            "normal": [
+              -0.0,
+              1,
+              -0.0
+            ],
+            "clearance": 0,
+            "terrainHeight": 0
+          }
+        ]
+      }
+    },
+    {
+      "case": "native analog route",
+      "id": "clearing",
+      "target": {
+        "id": "clearing",
+        "x": -2.9375,
+        "z": 2.386485386504598,
+        "y": 0,
+        "pixel": {
+          "x": 580,
+          "y": 620
+        }
+      },
+      "actual": {
+        "id": "entry",
+        "x": -2.932473337601853,
+        "z": 2.4465293141427167,
+        "y": 0,
+        "pixel": {
+          "x": 245,
+          "y": 865
+        }
+      },
+      "samples": 23,
+      "footLifts": [
+        0.2198308644362954,
+        0.21979537846504762
+      ],
+      "distance": 18.198934400160702,
+      "sprites": [
+        {
+          "id": "pillar",
+          "foot": {
+            "id": "pillar-anchor",
+            "x": -4.65625,
+            "z": 4.640388251536718,
+            "y": 0,
+            "pixel": {
+              "x": 470,
+              "y": 722
+            }
+          },
+          "depth": "front"
+        },
+        {
+          "id": "wheel",
+          "foot": {
+            "id": "wheel-anchor",
+            "x": 5.265625,
+            "z": -1.8853591687133149,
+            "y": 0.7,
+            "pixel": {
+              "x": 1105,
+              "y": 395
+            }
+          },
+          "depth": "back"
+        }
+      ],
+      "terrainContacts": {
+        "updates": 382,
+        "terrainFootCorrection": true,
+        "basePoseRestoredBeforeGait": true,
+        "phase": 0.3396572122186079,
+        "feet": [
+          {
+            "name": "walking-left-foot",
+            "contact": true,
+            "world": [
+              -2.724942425625443,
+              0.09500000113621354,
+              2.228456122006805
+            ],
+            "normal": [
+              -0.0,
+              1,
+              -0.0
+            ],
+            "clearance": 0,
+            "terrainHeight": 0
+          },
+          {
+            "name": "walking-right-foot",
+            "contact": true,
+            "world": [
+              -3.173373780657513,
+              0.09500000113621354,
+              2.265996843130732
+            ],
+            "normal": [
+              -0.0,
+              1,
+              -0.0
+            ],
+            "clearance": 0,
+            "terrainHeight": 0
+          }
+        ]
+      }
+    },
+    {
+      "case": "native analog route",
+      "id": "stairs-bottom",
+      "target": {
+        "id": "stairs-bottom",
+        "x": -1.921875,
+        "z": 0.06629126073623884,
+        "y": 0,
+        "pixel": {
+          "x": 645,
+          "y": 515
+        }
+      },
+      "actual": {
+        "id": "entry",
+        "x": -1.9497895749147065,
+        "z": 0.1320380078654836,
+        "y": 0,
+        "pixel": {
+          "x": 245,
+          "y": 865
+        }
+      },
+      "samples": 24,
+      "footLifts": [
+        0.21888821681389795,
+        0.2127322803440012
+      ],
+      "distance": 20.713400026150186,
+      "sprites": [
+        {
+          "id": "pillar",
+          "foot": {
+            "id": "pillar-anchor",
+            "x": -4.65625,
+            "z": 4.640388251536718,
+            "y": 0,
+            "pixel": {
+              "x": 470,
+              "y": 722
+            }
+          },
+          "depth": "front"
+        },
+        {
+          "id": "wheel",
+          "foot": {
+            "id": "wheel-anchor",
+            "x": 5.265625,
+            "z": -1.8853591687133149,
+            "y": 0.7,
+            "pixel": {
+              "x": 1105,
+              "y": 395
+            }
+          },
+          "depth": "back"
+        }
+      ],
+      "terrainContacts": {
+        "updates": 413,
+        "terrainFootCorrection": true,
+        "basePoseRestoredBeforeGait": true,
+        "phase": 0.8635757734243565,
+        "feet": [
+          {
+            "name": "walking-left-foot",
+            "contact": true,
+            "world": [
+              -1.6645213065297826,
+              0.09500000113621354,
+              0.03587662472872996
+            ],
+            "normal": [
+              -0.0,
+              1,
+              -0.0
+            ],
+            "clearance": 0,
+            "terrainHeight": 0
+          },
+          {
+            "name": "walking-right-foot",
+            "contact": true,
+            "world": [
+              -2.078733011713144,
+              0.09500000113621354,
+              -0.1399888045275487
+            ],
+            "normal": [
+              -0.0,
+              1,
+              -0.0
+            ],
+            "clearance": 0,
+            "terrainHeight": 0
+          }
+        ]
+      }
+    },
+    {
+      "case": "native analog route",
+      "id": "stairs-middle",
+      "target": {
+        "id": "stairs-middle",
+        "x": -0.7812499999999999,
+        "z": -1.061974274458542,
+        "y": 0.263850940266235,
+        "pixel": {
+          "x": 718,
+          "y": 452
+        }
+      },
+      "actual": {
+        "id": "entry",
+        "x": -0.8207866777560293,
+        "z": -1.021575668654184,
+        "y": 0.24253298467713233,
+        "pixel": {
+          "x": 245,
+          "y": 865
+        }
+      },
+      "samples": 20,
+      "footLifts": [
+        0.21814594427653047,
+        0.2196851258469385
+      ],
+      "distance": 22.327547496627478,
+      "sprites": [
+        {
+          "id": "pillar",
+          "foot": {
+            "id": "pillar-anchor",
+            "x": -4.65625,
+            "z": 4.640388251536718,
+            "y": 0,
+            "pixel": {
+              "x": 470,
+              "y": 722
+            }
+          },
+          "depth": "front"
+        },
+        {
+          "id": "wheel",
+          "foot": {
+            "id": "wheel-anchor",
+            "x": 5.265625,
+            "z": -1.8853591687133149,
+            "y": 0.7,
+            "pixel": {
+              "x": 1105,
+              "y": 395
+            }
+          },
+          "depth": "back"
+        }
+      ],
+      "terrainContacts": {
+        "updates": 441,
+        "terrainFootCorrection": true,
+        "basePoseRestoredBeforeGait": true,
+        "phase": 0.8418469676530176,
+        "feet": [
+          {
+            "name": "walking-left-foot",
+            "contact": true,
+            "world": [
+              -0.5200931970470711,
+              0.4344758747939886,
+              -1.0071386601954357
+            ],
+            "normal": [
+              -0.2902310227711923,
+              0.9339054113214322,
+              0.20877412705058543
+            ],
+            "clearance": 0,
+            "terrainHeight": 0.332752509681677
+          },
+          {
+            "name": "walking-right-foot",
+            "contact": true,
+            "world": [
+              -0.8417029426533851,
+              0.4048908623164582,
+              -1.3218880167467162
+            ],
+            "normal": [
+              -0.29023102277119267,
+              0.9339054113214327,
+              0.20877412705058387
+            ],
+            "clearance": 0,
+            "terrainHeight": 0.3031674972041467
+          }
+        ]
+      }
+    },
+    {
+      "case": "native analog route",
+      "id": "stairs-top",
+      "target": {
+        "id": "stairs-top",
+        "x": 0.65625,
+        "z": -1.7748737341529164,
+        "y": 0.7,
+        "pixel": {
+          "x": 810,
+          "y": 400
+        }
+      },
+      "actual": {
+        "id": "entry",
+        "x": 0.6097581681113128,
+        "z": -1.751162402533049,
+        "y": 0.7,
+        "pixel": {
+          "x": 245,
+          "y": 865
+        }
+      },
+      "samples": 21,
+      "footLifts": [
+        0.2196107153543198,
+        0.21218331763490209
+      ],
+      "distance": 23.93339785026912,
+      "sprites": [
+        {
+          "id": "pillar",
+          "foot": {
+            "id": "pillar-anchor",
+            "x": -4.65625,
+            "z": 4.640388251536718,
+            "y": 0,
+            "pixel": {
+              "x": 470,
+              "y": 722
+            }
+          },
+          "depth": "front"
+        },
+        {
+          "id": "wheel",
+          "foot": {
+            "id": "wheel-anchor",
+            "x": 5.265625,
+            "z": -1.8853591687133149,
+            "y": 0.7,
+            "pixel": {
+              "x": 1105,
+              "y": 395
+            }
+          },
+          "depth": "back"
+        }
+      ],
+      "terrainContacts": {
+        "updates": 498,
+        "terrainFootCorrection": true,
+        "basePoseRestoredBeforeGait": true,
+        "phase": 0.8150896062237099,
+        "feet": [
+          {
+            "name": "walking-left-foot",
+            "contact": true,
+            "world": [
+              0.8901491703907489,
+              0.7950000011362135,
+              -1.641591044985377
+            ],
+            "normal": [
+              -0.0,
+              1,
+              -0.0
+            ],
+            "clearance": 0,
+            "terrainHeight": 0.7
+          },
+          {
+            "name": "walking-right-foot",
+            "contact": true,
+            "world": [
+              0.6857004435987408,
+              0.7950000011362136,
+              -2.0424659681615838
+            ],
+            "normal": [
+              -5.046468293750712e-16,
+              1,
+              -0.0
+            ],
+            "clearance": 0,
+            "terrainHeight": 0.7000000000000001
+          }
+        ]
+      }
+    },
+    {
+      "case": "native analog route",
+      "id": "terrace",
+      "target": {
+        "id": "terrace",
+        "x": 2.71875,
+        "z": -1.4434174304717222,
+        "y": 0.7,
+        "pixel": {
+          "x": 942,
+          "y": 415
+        }
+      },
+      "actual": {
+        "id": "entry",
+        "x": 2.657654709424985,
+        "z": -1.4523325900754,
+        "y": 0.7,
+        "pixel": {
+          "x": 245,
+          "y": 865
+        }
+      },
+      "samples": 21,
+      "footLifts": [
+        0.21593087238426956,
+        0.1999570534630732
+      ],
+      "distance": 26.002982229013472,
+      "sprites": [
+        {
+          "id": "pillar",
+          "foot": {
+            "id": "pillar-anchor",
+            "x": -4.65625,
+            "z": 4.640388251536718,
+            "y": 0,
+            "pixel": {
+              "x": 470,
+              "y": 722
+            }
+          },
+          "depth": "front"
+        },
+        {
+          "id": "wheel",
+          "foot": {
+            "id": "wheel-anchor",
+            "x": 5.265625,
+            "z": -1.8853591687133149,
+            "y": 0.7,
+            "pixel": {
+              "x": 1105,
+              "y": 395
+            }
+          },
+          "depth": "back"
+        }
+      ],
+      "terrainContacts": {
+        "updates": 525,
+        "terrainFootCorrection": true,
+        "basePoseRestoredBeforeGait": true,
+        "phase": 0.06938316909907627,
+        "feet": [
+          {
+            "name": "walking-left-foot",
+            "contact": true,
+            "world": [
+              2.8230711018830905,
+              0.7950000011362135,
+              -1.2008123848030352
+            ],
+            "normal": [
+              1.0092936587501424e-15,
+              1,
+              -0.0
+            ],
+            "clearance": 0,
+            "terrainHeight": 0.7
+          },
+          {
+            "name": "walking-right-foot",
+            "contact": true,
+            "world": [
+              2.8880466534495026,
+              0.7950000011362134,
+              -1.646096747449023
+            ],
+            "normal": [
+              -0.0,
+              1,
+              -0.0
+            ],
+            "clearance": 0,
+            "terrainHeight": 0.6999999999999998
+          }
+        ]
+      }
+    },
+    {
+      "case": "native analog route",
+      "id": "wheel-front",
+      "target": {
+        "id": "wheel-front",
+        "x": 5.265625,
+        "z": -1.3329319959113242,
+        "y": 0.7000000000000001,
+        "pixel": {
+          "x": 1105,
+          "y": 420
+        }
+      },
+      "actual": {
+        "id": "entry",
+        "x": 5.186583824325863,
+        "z": -1.3365508897084166,
+        "y": 0.7,
+        "pixel": {
+          "x": 245,
+          "y": 865
+        }
+      },
+      "samples": 26,
+      "footLifts": [
+        0.1848911883261341,
+        0.21840434163743433
+      ],
+      "distance": 28.534560367316946,
+      "sprites": [
+        {
+          "id": "pillar",
+          "foot": {
+            "id": "pillar-anchor",
+            "x": -4.65625,
+            "z": 4.640388251536718,
+            "y": 0,
+            "pixel": {
+              "x": 470,
+              "y": 722
+            }
+          },
+          "depth": "front"
+        },
+        {
+          "id": "wheel",
+          "foot": {
+            "id": "wheel-anchor",
+            "x": 5.265625,
+            "z": -1.8853591687133149,
+            "y": 0.7,
+            "pixel": {
+              "x": 1105,
+              "y": 395
+            }
+          },
+          "depth": "back"
+        }
+      ],
+      "terrainContacts": {
+        "updates": 554,
+        "terrainFootCorrection": true,
+        "basePoseRestoredBeforeGait": true,
+        "phase": 0.6036729498890594,
+        "feet": [
+          {
+            "name": "walking-left-foot",
+            "contact": true,
+            "world": [
+              5.376084294310595,
+              0.7950000011362135,
+              -1.1026394354577274
+            ],
+            "normal": [
+              -0.0,
+              1,
+              -5.046468293750712e-16
+            ],
+            "clearance": 0,
+            "terrainHeight": 0.7
+          },
+          {
+            "name": "walking-right-foot",
+            "contact": true,
+            "world": [
+              5.39666480729709,
+              0.7950000011362135,
+              -1.5521685539846763
+            ],
+            "normal": [
+              -0.0,
+              1,
+              -0.0
+            ],
+            "clearance": 0,
+            "terrainHeight": 0.7
+          }
+        ]
+      }
+    },
+    {
+      "case": "native trusted analog controls",
+      "events": 331,
+      "allTrusted": true
+    },
+    {
+      "case": "height traversal uses same world elevation for root, soles and shadow",
+      "initialHeight": 0,
+      "finalHeight": 0.7,
+      "finalContact": {
+        "updates": 554,
+        "terrainFootCorrection": true,
+        "basePoseRestoredBeforeGait": true,
+        "phase": 0.6036729498890594,
+        "feet": [
+          {
+            "name": "walking-left-foot",
+            "contact": true,
+            "world": [
+              5.376084294310595,
+              0.7950000011362135,
+              -1.1026394354577274
+            ],
+            "normal": [
+              -0.0,
+              1,
+              -5.046468293750712e-16
+            ],
+            "clearance": 0,
+            "terrainHeight": 0.7
+          },
+          {
+            "name": "walking-right-foot",
+            "contact": true,
+            "world": [
+              5.39666480729709,
+              0.7950000011362135,
+              -1.5521685539846763
+            ],
+            "normal": [
+              -0.0,
+              1,
+              -0.0
+            ],
+            "clearance": 0,
+            "terrainHeight": 0.7
+          }
+        ]
+      },
+      "receiver": {
+        "kind": "actual animated-mesh directional projection",
+        "resolution": 512,
+        "maximumUpdatesPerSecond": 20,
+        "actorMeshes": 37,
+        "updates": 343,
+        "lastDrawCalls": 37,
+        "lastTriangles": 38744,
+        "worldShadowSettingsUnchanged": true,
+        "usesBlob": false,
+        "receiverY": 0.708,
+        "terrainReceiver": true,
+        "vertices": 625,
+        "opacity": 0.24,
+        "softness": 2.4,
+        "sunDirection": [
+          -4,
+          16,
+          6
+        ]
+      },
+      "gaitDistance": 28.534560367316946,
+      "totalDistance": 28.534560367316946,
+      "maxGroundHeight": 0.7000000000000001,
+      "minGroundHeight": 0
+    },
+    {
+      "case": "explicit interaction opens original mainline first dialogue",
+      "scene": "four-truths.enter.01",
+      "URL": "http://127.0.0.1:3040/game/?v=joy-walk-game-1&focus=current&enterBook=four-truths#map",
+      "mode": "2d",
+      "noBookCompletion": true
+    },
+    {
+      "case": "phone native touch/cancel and fixed direction camera-follow",
+      "before": {
+        "id": "entry",
+        "x": -8.171875,
+        "z": 7.800271679964103,
+        "y": 0,
+        "pixel": {
+          "x": 245,
+          "y": 865
+        }
+      },
+      "after": {
+        "id": "entry",
+        "x": -6.5372167365202385,
+        "z": 7.297299906585728,
+        "y": 0,
+        "pixel": {
+          "x": 245,
+          "y": 865
+        }
+      },
+      "scale": 0.88,
+      "stopped": true
+    },
+    {
+      "case": "layout safe buttons",
+      "layout": {
+        "viewport": [
+          390,
+          724
+        ],
+        "controls": [
+          {
+            "text": "完整構圖",
+            "x": 172.21875,
+            "y": 119,
+            "width": 68.015625,
+            "height": 44,
+            "top": 119,
+            "right": 240.234375,
+            "bottom": 163,
+            "left": 172.21875,
+            "hit": true
+          },
+          {
+            "text": "回到入口",
+            "x": 245.234375,
+            "y": 119,
+            "width": 68.015625,
+            "height": 44,
+            "top": 119,
+            "right": 313.25,
+            "bottom": 163,
+            "left": 245.234375,
+            "hit": true
+          },
+          {
+            "text": "比較 3D",
+            "x": 318.25,
+            "y": 119,
+            "width": 62.75,
+            "height": 44,
+            "top": 119,
+            "right": 381,
+            "bottom": 163,
+            "left": 318.25,
+            "hit": true
+          },
+          {
+            "text": "拖曳圓盤行走，也可使用方向鍵或 W A S D。",
+            "x": 12,
+            "y": 538,
+            "width": 146,
+            "height": 146,
+            "top": 538,
+            "right": 158,
+            "bottom": 684,
+            "left": 12,
+            "hit": true
+          },
+          {
+            "text": "走近法輪",
+            "x": 192,
+            "y": 639,
+            "width": 178,
+            "height": 48,
+            "top": 639,
+            "right": 370,
+            "bottom": 687,
+            "left": 192,
+            "hit": true
+          }
+        ]
+      }
+    },
+    {
+      "case": "layout safe buttons",
+      "layout": {
+        "viewport": [
+          844,
+          390
+        ],
+        "controls": [
+          {
+            "text": "完整構圖",
+            "x": 613.21875,
+            "y": 12,
+            "width": 70.015625,
+            "height": 44,
+            "top": 12,
+            "right": 683.234375,
+            "bottom": 56,
+            "left": 613.21875,
+            "hit": true
+          },
+          {
+            "text": "回到入口",
+            "x": 690.234375,
+            "y": 12,
+            "width": 70.015625,
+            "height": 44,
+            "top": 12,
+            "right": 760.25,
+            "bottom": 56,
+            "left": 690.234375,
+            "hit": true
+          },
+          {
+            "text": "比較 3D",
+            "x": 767.25,
+            "y": 12,
+            "width": 64.75,
+            "height": 44,
+            "top": 12,
+            "right": 832,
+            "bottom": 56,
+            "left": 767.25,
+            "hit": true
+          },
+          {
+            "text": "拖曳圓盤行走，也可使用方向鍵或 W A S D。",
+            "x": 14,
+            "y": 237,
+            "width": 128,
+            "height": 128,
+            "top": 237,
+            "right": 142,
+            "bottom": 365,
+            "left": 14,
+            "hit": true
+          },
+          {
+            "text": "走近法輪",
+            "x": 600,
+            "y": 313,
+            "width": 216,
+            "height": 44,
+            "top": 313,
+            "right": 816,
+            "bottom": 357,
+            "left": 600,
+            "hit": true
+          }
+        ]
+      }
+    },
+    {
+      "case": "layout safe buttons",
+      "layout": {
+        "viewport": [
+          1180,
+          720
+        ],
+        "controls": [
+          {
+            "text": "完整構圖",
+            "x": 908.125,
+            "y": 12,
+            "width": 84,
+            "height": 44,
+            "top": 12,
+            "right": 992.125,
+            "bottom": 56,
+            "left": 908.125,
+            "hit": true
+          },
+          {
+            "text": "回到入口",
+            "x": 999.125,
+            "y": 12,
+            "width": 84,
+            "height": 44,
+            "top": 12,
+            "right": 1083.125,
+            "bottom": 56,
+            "left": 999.125,
+            "hit": true
+          },
+          {
+            "text": "比較 3D",
+            "x": 1090.125,
+            "y": 12,
+            "width": 77.875,
+            "height": 44,
+            "top": 12,
+            "right": 1168,
+            "bottom": 56,
+            "left": 1090.125,
+            "hit": true
+          },
+          {
+            "text": "拖曳圓盤行走，也可使用方向鍵或 W A S D。",
+            "x": 20,
+            "y": 534,
+            "width": 154,
+            "height": 154,
+            "top": 534,
+            "right": 174,
+            "bottom": 688,
+            "left": 20,
+            "hit": true
+          },
+          {
+            "text": "走近法輪",
+            "x": 899,
+            "y": 639,
+            "width": 250,
+            "height": 48,
+            "top": 639,
+            "right": 1149,
+            "bottom": 687,
+            "left": 899,
+            "hit": true
+          }
+        ]
+      }
+    },
+    {
+      "case": "native reset restores keyboard control and progress remains unchanged",
+      "pass": true
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "ipad-entry.png",
+      "sha256": "0487e83271835742fc18f4f1aa4987fa723af6b4066b6c4f5f11c782f49fa87b",
+      "actualUnmodifiedPNG": true
+    },
+    {
+      "file": "pillar-front.png",
+      "sha256": "cdc85d687ba0974e73b13ae6117f6c1cfdbd58fa50835e6a32ef226bb8b5f343",
+      "actualUnmodifiedPNG": true
+    },
+    {
+      "file": "pillar-behind.png",
+      "sha256": "418bd89b04fc7c5a6753c3bbf2a3b987dc5c176c6214e694e09445e40a81d64b",
+      "actualUnmodifiedPNG": true
+    },
+    {
+      "file": "pillar-front-again.png",
+      "sha256": "54bc5645204eb33399bba064f02ef507dbc632fd6f178e2b9022b4260d551161",
+      "actualUnmodifiedPNG": true
+    },
+    {
+      "file": "stairs-middle.png",
+      "sha256": "371ffe79fe6eea5807168ee4992297b40d88f8d53c762cdf365ae3597644543d",
+      "actualUnmodifiedPNG": true
+    },
+    {
+      "file": "wheel-front.png",
+      "sha256": "3a21fe154fa6823bef16da9f8269519079c59ff735f5f6b2d8060332d129c576",
+      "actualUnmodifiedPNG": true
+    },
+    {
+      "file": "original-dialogue.png",
+      "sha256": "6aad1fd8c4a32f95e33c98c9326e61d1389f2c86b86be2aa1fef59e6a9084feb",
+      "actualUnmodifiedPNG": true
+    },
+    {
+      "file": "iphone-entry.png",
+      "sha256": "7606eb1f52d5b69f8149a7aa4aca8807a2ee472553a8058eb310de983f6b61f0",
+      "actualUnmodifiedPNG": true
+    },
+    {
+      "file": "iphone-after-walk.png",
+      "sha256": "6685ea88d10ef66a0eeae7d5aaea138bba4c1f878d5bc66fc000711bbc8a6b2d",
+      "actualUnmodifiedPNG": true
+    },
+    {
+      "file": "layout-390x724.png",
+      "sha256": "fc7706e55a0101bcf5d19947f2b4707f3a2d231b00709255a9e205c217a2c810",
+      "actualUnmodifiedPNG": true
+    },
+    {
+      "file": "layout-844x390.png",
+      "sha256": "3840b155e49711fd040d21d2cf67cf17ecea0b82ebe7327dae7d657bbb788487",
+      "actualUnmodifiedPNG": true
+    },
+    {
+      "file": "layout-1180x720.png",
+      "sha256": "db3a54e03bfa0c9e10dd80c079f8fdd056ebbb97cf6bd44469683cb115d85068",
+      "actualUnmodifiedPNG": true
+    }
+  ],
+  "javascriptErrors": [],
+  "httpErrors": [],
+  "recording": {
+    "frames": 432,
+    "framesDirectory": "/tmp/hires-ruin/frames",
+    "actualCompositorFrames": true,
+    "noSyntheticFrames": true,
+    "sourceDurationSeconds": 42.653241872787476,
+    "encodedVideo": "entrance-pillar-stairs-wheel-dialogue.mp4",
+    "audioTrack": false,
+    "encoding": "Actual CDP frames sorted by recorded timestamps, FFmpeg concat durations, H264 CRF20 VFR; no generated walking frames."
+  },
+  "sourceStable": true
+}

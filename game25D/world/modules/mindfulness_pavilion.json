@@ -1,0 +1,30 @@
+{
+  "id": "mindfulness_pavilion",
+  "bookId": "mindfulness",
+  "conceptId": "four-mindfulness",
+  "label": "四念處觀照亭",
+  "x": 672,
+  "y": 423,
+  "kind": "building",
+  "art": {
+    "asset": "landmarks-3",
+    "sourceRect": [
+      0,
+      0,
+      627,
+      627
+    ],
+    "width": 580,
+    "height": 580.0,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    },
+    "override": null,
+    "nativeMetadataPending": false,
+    "atlasSlot": 0
+  },
+  "obstacle": {
+    "radius": 1.5
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "effort-awakening",
+  "bookId": "seven-factors",
+  "conceptId": "effort-awakening",
+  "label": "精進覺支",
+  "x": 912,
+  "y": 108,
+  "kind": "tree",
+  "art": {
+    "asset": "landmarks-5",
+    "sourceRect": [
+      0,
+      627,
+      627,
+      627
+    ],
+    "width": 520,
+    "height": 520.0,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    },
+    "override": null,
+    "nativeMetadataPending": false,
+    "atlasSlot": 2
+  },
+  "obstacle": {
+    "radius": 0.8
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "checks": [
+    "persist and route 2d",
+    "persist and route 25d",
+    "persist and route 3d",
+    "blocked localStorage keeps session 25d",
+    "blocked local + session keep in-memory 25d",
+    "cross-tab explicit mode update clears temporary session",
+    "invalid mode rejected",
+    "18 mandatory-story, opening, ending, dialog return guard combinations"
+  ],
+  "gateCases": 18,
+  "browserRun": false,
+  "modeKey": "sutrazen.play.map-mode.v1",
+  "saveSchemaChanged": false
+}

@@ -1,0 +1,350 @@
+{
+  "result": "pass",
+  "scope": "Final render-only coarse LOD and mobile overview dropdown/wrapper after prior full32 native functional run",
+  "cases": [
+    {
+      "case": "final native whole overview",
+      "painter": {
+        "kind": "height-matched textured Canvas2D world with alpha depth layers",
+        "draws": 25,
+        "logicalSize": {
+          "width": 10240,
+          "height": 4073
+        },
+        "viewport": {
+          "x": 14.609523809523807,
+          "y": 181.13619047619048,
+          "scale": 0.11238095238095239,
+          "width": 1180,
+          "height": 820
+        },
+        "dpr": 1,
+        "regions": 18,
+        "lakes": 6,
+        "terrainCells": 2992,
+        "decorations": 637,
+        "moduleCount": 32,
+        "coast": {
+          "visualBottom": -1.08,
+          "physicalSeaHeight": -0.28,
+          "waterPatternOpacityRange": [
+            0.055,
+            0.2
+          ],
+          "physicsUnchanged": true
+        },
+        "cache": {
+          "entries": 142,
+          "chunkEntries": 141,
+          "bytes": 24837712,
+          "chunkBytes": 18161232,
+          "coarseBytes": 6676480,
+          "coarseSize": [
+            2048,
+            815
+          ],
+          "coarseBakeMs": 11.199999999254942,
+          "maximumBytes": 25165824,
+          "hits": 471,
+          "misses": 187,
+          "evictions": 45,
+          "chunkSize": 512,
+          "fullWorldBackingCanvas": false
+        },
+        "kits": {
+          "terrain": true,
+          "flora": true,
+          "gutterProtected": true
+        },
+        "lastDraw": {
+          "tiles": 1,
+          "spritesBehind": 629,
+          "spritesForeground": 40,
+          "visibleSprites": 669,
+          "fogCount": 0,
+          "lod": 0.125,
+          "coarseOverview": true,
+          "now": 35845.1
+        },
+        "bakeTimings": [
+          {
+            "sea": 1.199999999254942,
+            "coast": 2,
+            "grass": 0.19999999925494194,
+            "path": 0,
+            "lake": 0,
+            "bridge": 1.199999999254942
+          },
+          {
+            "sea": 0.19999999925494194,
+            "coast": 0,
+            "grass": 0,
+            "path": 0,
+            "lake": 0,
+            "bridge": 0.8999999985098839
+          },
+          {
+            "sea": 0.30000000074505806,
+            "coast": 0,
+            "grass": 0,
+            "path": 0.10000000149011612,
+            "lake": 0,
+            "bridge": 0.8999999985098839
+          },
+          {
+            "sea": 0.19999999925494194,
+            "coast": 0,
+            "grass": 0,
+            "path": 0,
+            "lake": 0,
+            "bridge": 0.8999999985098839
+          },
+          {
+            "sea": 0.10000000149011612,
+            "coast": 0,
+            "grass": 0,
+            "path": 0.09999999776482582,
+            "lake": 0,
+            "bridge": 0.8000000007450581
+          },
+          {
+            "sea": 0,
+            "coast": 2.599999997764826,
+            "grass": 0.5,
+            "path": 0,
+            "lake": 0,
+            "bridge": 0.7000000029802322
+          },
+          {
+            "sea": 0.10000000149011612,
+            "coast": 0,
+            "grass": 0,
+            "path": 0,
+            "lake": 0,
+            "bridge": 0.8999999985098839
+          },
+          {
+            "sea": 0.09999999776482582,
+            "coast": 2.5,
+            "grass": 0.6000000014901161,
+            "path": 0.09999999776482582,
+            "lake": 0,
+            "bridge": 1.1000000014901161
+          },
+          {
+            "sea": 8.5,
+            "coast": 0,
+            "grass": 0,
+            "path": 0,
+            "lake": 0,
+            "bridge": 0.8999999985098839
+          },
+          {
+            "sea": 0.9000000022351742,
+            "coast": 2.5,
+            "grass": 0.5,
+            "path": 0.19999999925494194,
+            "lake": 0,
+            "bridge": 0.6999999992549419
+          },
+          {
+            "sea": 1.7999999970197678,
+            "coast": 0,
+            "grass": 0,
+            "path": 0.10000000149011612,
+            "lake": 0,
+            "bridge": 0.8000000007450581
+          },
+          {
+            "sea": 1.7000000029802322,
+            "coast": 0.7999999970197678,
+            "grass": 0.4000000022351742,
+            "path": 0.09999999776482582,
+            "lake": 0.19999999925494194,
+            "bridge": 0.8000000007450581
+          },
+          {
+            "sea": 3.699999999254942,
+            "coast": 0,
+            "grass": 0,
+            "path": 0,
+            "lake": 0,
+            "bridge": 0.6000000014901161
+          },
+          {
+            "sea": 0.8000000007450581,
+            "coast": 1.199999999254942,
+            "grass": 0.3999999985098839,
+            "path": 0.19999999925494194,
+            "lake": 0.20000000298023224,
+            "bridge": 0.7999999970197678
+          },
+          {
+            "sea": 5.300000000745058,
+            "coast": 0.09999999776482582,
+            "grass": 0,
+            "path": 0,
+            "lake": 0,
+            "bridge": 1
+          },
+          {
+            "sea": 1.300000000745058,
+            "coast": 0.29999999701976776,
+            "grass": 0.30000000074505806,
+            "path": 0.19999999925494194,
+            "lake": 0,
+            "bridge": 0.8000000007450581
+          },
+          {
+            "sea": 0.10000000149011612,
+            "coast": 0,
+            "grass": 0,
+            "path": 0,
+            "lake": 0,
+            "bridge": 0.8999999985098839
+          },
+          {
+            "sea": 0.10000000149011612,
+            "coast": 0.19999999925494194,
+            "grass": 0,
+            "path": 0,
+            "lake": 0,
+            "bridge": 0.8000000007450581
+          },
+          {
+            "sea": 1.6000000014901161,
+            "coast": 0,
+            "grass": 0.10000000149011612,
+            "path": 0,
+            "lake": 0,
+            "bridge": 0.8999999985098839
+          },
+          {
+            "sea": 0.19999999925494194,
+            "coast": 0,
+            "grass": 0,
+            "path": 0,
+            "lake": 0,
+            "bridge": 0.8000000007450581
+          },
+          {
+            "sea": 0.09999999776482582,
+            "coast": 0,
+            "grass": 0,
+            "path": 0,
+            "lake": 0,
+            "bridge": 0.9000000022351742
+          },
+          {
+            "sea": 0,
+            "coast": 0,
+            "grass": 0,
+            "path": 0.10000000149011612,
+            "lake": 0,
+            "bridge": 0.8000000007450581
+          },
+          {
+            "sea": 0.10000000149011612,
+            "coast": 0,
+            "grass": 0,
+            "path": 0,
+            "lake": 0,
+            "bridge": 0.8999999985098839
+          },
+          {
+            "sea": 0,
+            "coast": 0,
+            "grass": 0,
+            "path": 0.10000000149011612,
+            "lake": 0,
+            "bridge": 0.8000000007450581
+          },
+          {
+            "sea": 0,
+            "coast": 0.8000000007450581,
+            "grass": 0,
+            "path": 0,
+            "lake": 0,
+            "bridge": 0.8000000007450581
+          },
+          {
+            "sea": 0.3999999985098839,
+            "coast": 0,
+            "grass": 0.10000000149011612,
+            "path": 0,
+            "lake": 0,
+            "bridge": 0.8000000007450581
+          },
+          {
+            "sea": 0.19999999925494194,
+            "coast": 0,
+            "grass": 0,
+            "path": 0.10000000149011612,
+            "lake": 0,
+            "bridge": 0.6999999992549419
+          },
+          {
+            "sea": 0.30000000074505806,
+            "coast": 0,
+            "grass": 0,
+            "path": 0.09999999776482582,
+            "lake": 0,
+            "bridge": 0.8000000007450581
+          },
+          {
+            "sea": 0.10000000149011612,
+            "coast": 0.09999999776482582,
+            "grass": 0,
+            "path": 0,
+            "lake": 0,
+            "bridge": 0.6000000014901161
+          },
+          {
+            "sea": 0.10000000149011612,
+            "coast": 0,
+            "grass": 0,
+            "path": 0,
+            "lake": 0,
+            "bridge": 0.5
+          },
+          {
+            "sea": 0.09999999776482582,
+            "coast": 0,
+            "grass": 0,
+            "path": 0,
+            "lake": 0,
+            "bridge": 0.5
+          },
+          {
+            "sea": 0.09999999776482582,
+            "coast": 0,
+            "grass": 0,
+            "path": 0,
+            "lake": 0,
+            "bridge": 0.9000000022351742
+          }
+        ],
+        "sourceGeometryUnchanged": true
+      }
+    },
+    {
+      "case": "native mobile overview dropdown has32, close remains onscreen, no travel/progress change",
+      "closeBox": {
+        "x": 267.984375,
+        "y": 32.71875,
+        "width": 92.015625,
+        "height": 44
+      }
+    },
+    {
+      "case": "final gallery32 native sourceRect render",
+      "state": {
+        "total": 32,
+        "loaded": 32,
+        "failed": 0,
+        "state": "ready"
+      }
+    }
+  ],
+  "physicalSafari": false
+}

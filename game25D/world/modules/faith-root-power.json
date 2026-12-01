@@ -1,0 +1,30 @@
+{
+  "id": "faith-root-power",
+  "bookId": "five-roots-powers",
+  "conceptId": "faith-root-power",
+  "label": "信根・信力",
+  "x": 432,
+  "y": 243,
+  "kind": "stones",
+  "art": {
+    "asset": "landmarks-6",
+    "sourceRect": [
+      0,
+      0,
+      627,
+      627
+    ],
+    "width": 480,
+    "height": 480.0,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.82
+    },
+    "override": null,
+    "nativeMetadataPending": false,
+    "atlasSlot": 0
+  },
+  "obstacle": {
+    "radius": 0.6
+  }
+}

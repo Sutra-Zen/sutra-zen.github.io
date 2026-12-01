@@ -1,4 +1,4 @@
-import {initializeGameShell,GAME_URLS} from '../game-shell.js?v=joy-walk-game-1';
+import {initializeGameShell,GAME_URLS} from '../game-shell.js?v=painted-world-game-1';
 import {store} from '../collection/store.js?v=joy-walk-game-1';
 import {routeMetadata} from '../route/metadata.js?v=joy-walk-game-1';
 import {routeStatus,routeBooks} from '../route/selectors.js?v=joy-walk-game-1';

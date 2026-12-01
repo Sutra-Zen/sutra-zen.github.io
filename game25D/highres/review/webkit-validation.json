@@ -1,0 +1,3696 @@
+{
+  "result": "pass",
+  "engine": "Actual Linux WebKitGTK with native WebDriver pointer/keyboard actions; not physical Safari",
+  "TLSVerification": true,
+  "acceptInsecureCerts": false,
+  "physicalSafari": false,
+  "installedPWA": false,
+  "sourceSHA256": {
+    "game25D/painted-traveller.js": "f13ef4fd3e4683be065c5ba4a5378bf5ac80ef80b953a6c5e845ea05e84f519d",
+    "game25D/terrain-path.js": "0553041ac279c57e031f89332bdee33c81d7a8bacef19c200d1f6b406697b39e",
+    "game25D/preview.css": "a2a75aefef03aef5570d93a23457f756662f5f76827dd27d0134e8dc8c11c939",
+    "game25D/ruin-ground.js": "8b47d0bfee859dc988607bee6120fed2e91f11876515922c2ce5056ccd1751ab",
+    "game25D/index.html": "f0cd5689a48c69587fa559a84905aabc81d317fcf83a4015c360b92bceedc0c0",
+    "game25D/preview.js": "736fdd4dcacfec387ada7a1bbe5257eee25558fbd94e2d07de1572d6f002cf2a",
+    "game25D/highres/preview.css": "55e03be7184c6f46df4277dcfa2dc0195278248ac13c7c7045f1e48e32673492",
+    "game25D/highres/scene.js": "fcbe5a589e85d041cc35788254c335644894b98df1bb6b6129e1729f69715be5",
+    "game25D/highres/index.html": "30bc8d40acb5914c29746f18f0cf14b1a65dae76eb36a37a1a74c2e7f53a0d3a",
+    "game25D/highres/preview.js": "25dae4e88a6b04398f98f1f1931b33cf725ffdc8a8465169c484b9832547c7c4"
+  },
+  "downloadHTMLSHA256": "ff5a2923b129cd65868bbf8b472a9158f21d2c958ccd31f5d23fadd5ae7bc860",
+  "cases": [
+    {
+      "kind": "local-ready",
+      "state": {
+        "projectedFoot": {
+          "x": 245,
+          "y": 865
+        },
+        "totalDistance": 0,
+        "sprites": [
+          {
+            "depth": "back",
+            "id": "pillar",
+            "foot": {
+              "pixel": {
+                "x": 470,
+                "y": 722
+              },
+              "id": "pillar-anchor",
+              "x": -4.65625,
+              "y": 0,
+              "z": 4.640388251536718
+            }
+          },
+          {
+            "depth": "back",
+            "id": "wheel",
+            "foot": {
+              "pixel": {
+                "x": 1105,
+                "y": 395
+              },
+              "id": "wheel-anchor",
+              "x": 5.265625,
+              "y": 0.7,
+              "z": -1.8853591687133149
+            }
+          }
+        ],
+        "moving": false,
+        "position": {
+          "pixel": {
+            "x": 245,
+            "y": 865
+          },
+          "id": "entry",
+          "x": -8.171875,
+          "y": 0,
+          "z": 7.800271679964103
+        },
+        "actor": {
+          "projectedFoot": {
+            "x": 245,
+            "y": 865
+          },
+          "art": {
+            "materials": {
+              "generatedTextures": 12,
+              "coastDepthAtlas": null,
+              "clonedMaterials": 13,
+              "landmarkMaterialSlots": 0,
+              "uvlessHeroMeshes": [
+                "overlapping diagonal robe lapel",
+                "underlapping robe collar"
+              ],
+              "grassAverage": "#58b72a",
+              "palette": {
+                "grass": "#58b72a",
+                "ocean": "#087bc8",
+                "shallows": "#24c8da",
+                "freshwater": "#0fa1b1",
+                "road": "#e4b654"
+              },
+              "style": "vivid-sunny-storybook-surfaces",
+              "sharedFurTemplates": 2,
+              "textureObjects": 12,
+              "biomeMaterialSlots": {
+                "islands": 0,
+                "mainland": 0,
+                "south": 0,
+                "harbor": 0
+              },
+              "roughness": "matte fur/cloth/sandstone; softly reflective blue water",
+              "eyeChecks": [
+                {
+                  "sourceTexture": "b76e66f3-faf9-49de-9eed-091bf4e6b993",
+                  "changedProtectedPixels": 0,
+                  "role": "fur original paint retained",
+                  "protectedPixels": 524288,
+                  "method": "original face CanvasTexture unchanged; detail modulation masked in face UV window",
+                  "bumpNeutralAtEyes": true
+                }
+              ],
+              "externalAssets": false,
+              "retainedOriginalPaintMaps": 2,
+              "textureMemoryEstimateMiB": 14.7,
+              "allProtectedEyePixelsExact": true,
+              "geometryChanged": false,
+              "replacedMaterialSlots": 37
+            },
+            "characters": {
+              "companion": null,
+              "faces": [
+                {
+                  "eyeStyle": "original solid painted coffee dots",
+                  "faceGeometryAndUVUnchanged": true,
+                  "name": "sculpted continuous cheek-and-chin head",
+                  "originalPaintTexture": "b76e66f3-faf9-49de-9eed-091bf4e6b993"
+                }
+              ],
+              "replacements": [
+                {
+                  "reason": "new broad rounded-triangle ear",
+                  "name": "left rounded ear shell"
+                },
+                {
+                  "reason": "new broad rounded-triangle ear",
+                  "name": "recessed rose ear"
+                },
+                {
+                  "reason": "soft rounded inner-ear fur",
+                  "name": "soft ivory inner-ear tuft"
+                },
+                {
+                  "reason": "new broad rounded-triangle ear",
+                  "name": "right rounded ear shell"
+                },
+                {
+                  "reason": "new broad rounded-triangle ear",
+                  "name": "recessed rose ear"
+                },
+                {
+                  "reason": "soft rounded inner-ear fur",
+                  "name": "soft ivory inner-ear tuft"
+                },
+                {
+                  "reason": "compact continuous robe with a round hem",
+                  "name": "continuous folded golden robe"
+                },
+                {
+                  "reason": "collar follows compact torso",
+                  "name": "ivory inner V collar"
+                },
+                {
+                  "reason": "collar follows compact torso",
+                  "name": "overlapping diagonal robe lapel"
+                },
+                {
+                  "reason": "collar follows compact torso",
+                  "name": "underlapping robe collar"
+                },
+                {
+                  "reason": "collar follows compact torso",
+                  "name": "stitched lapel edge"
+                },
+                {
+                  "reason": "short fluffy cat tail with a soft lofted silhouette and rounded end",
+                  "name": "curved tapering ringed tail"
+                },
+                {
+                  "reason": "short bent sleeve, shoulder to abdomen",
+                  "name": "soft tapered robe sleeve"
+                },
+                {
+                  "reason": "short bent sleeve, shoulder to abdomen",
+                  "name": "soft tapered robe sleeve"
+                },
+                {
+                  "reason": "short round paw held before the torso",
+                  "name": "gently folded paw"
+                },
+                {
+                  "reason": "short round paw held before the torso",
+                  "name": "gently folded paw"
+                },
+                {
+                  "reason": "small crease follows raised paw",
+                  "name": "fine paw crease"
+                },
+                {
+                  "reason": "small crease follows raised paw",
+                  "name": "fine paw crease"
+                },
+                {
+                  "reason": "small crease follows raised paw",
+                  "name": "fine paw crease"
+                },
+                {
+                  "reason": "small crease follows raised paw",
+                  "name": "fine paw crease"
+                },
+                {
+                  "reason": "short softly tapered foot",
+                  "name": "small tapered bare foot"
+                },
+                {
+                  "reason": "short softly tapered foot",
+                  "name": "small tapered bare foot"
+                },
+                {
+                  "reason": "toe detail follows short foot",
+                  "name": "rounded toe crease"
+                },
+                {
+                  "reason": "toe detail follows short foot",
+                  "name": "rounded toe crease"
+                },
+                {
+                  "reason": "toe detail follows short foot",
+                  "name": "rounded toe crease"
+                },
+                {
+                  "reason": "toe detail follows short foot",
+                  "name": "rounded toe crease"
+                }
+              ],
+              "standing": {
+                "finite": true,
+                "size": [
+                  1.8443551063537598,
+                  2.4767351832078845,
+                  1.180988589302612
+                ],
+                "triangles": 38744,
+                "vertices": 40617,
+                "min": [
+                  -0.9221775531768799,
+                  0.004999999888241291,
+                  -0.5776038765907288
+                ],
+                "max": [
+                  0.9221775531768799,
+                  2.481735183096126,
+                  0.6033847127118832
+                ],
+                "meshes": 37
+              },
+              "changedMeshCount": 26,
+              "style": "round storybook toy-like kitten proportions",
+              "defaultSourcesUntouched": true
+            }
+          },
+          "composedRootProjectionError": 3.042639491468435e-07,
+          "camera": {
+            "frustum": [
+              -2.5,
+              2.5,
+              2.5,
+              -2.5
+            ],
+            "quaternion": [
+              -0.3826834323650898,
+              0,
+              0,
+              0.9238795325112867
+            ],
+            "position": [
+              -8.171875,
+              13.777922061357856,
+              20.52819374132196
+            ],
+            "fixed": true
+          },
+          "position": [
+            -8.171875,
+            0,
+            7.800271679964103
+          ],
+          "distance": 0,
+          "gait": {
+            "lockFeet": true,
+            "rig": {
+              "tail": "walking-tail-pivot",
+              "head": "walking-head-counterbalance",
+              "body": "walking-body-pivot",
+              "robe": "walking-robe-pivot",
+              "arms": [
+                "walking-left-arm",
+                "walking-right-arm"
+              ]
+            },
+            "distance": 0,
+            "moving": false,
+            "geometryAndPaintChanged": false,
+            "phase": 0.31000000000000005,
+            "feet": [
+              {
+                "swing": 0,
+                "side": -1,
+                "pitch": 0,
+                "world": [
+                  -8.34780599380801,
+                  0.09500000113621354,
+                  8.04455283349796
+                ],
+                "local": [
+                  -0.2249999921768886,
+                  0.09500000113621354,
+                  0.20000000018626451
+                ],
+                "contact": true,
+                "lift": 0
+              },
+              {
+                "swing": 0,
+                "side": 1,
+                "pitch": 0,
+                "world": [
+                  -7.908652156878344,
+                  0.09500000113621354,
+                  7.946349506526038
+                ],
+                "local": [
+                  0.22499999217689037,
+                  0.09500000113621354,
+                  0.20000000018626451
+                ],
+                "contact": false,
+                "lift": 0
+              }
+            ],
+            "frames": 2,
+            "strideLength": 1.65,
+            "weight": 0,
+            "body": {
+              "lean": 0,
+              "bob": 0,
+              "sway": 0
+            },
+            "lift": 0.22
+          },
+          "moving": false,
+          "canvas": {
+            "offset": {
+              "x": -160,
+              "y": -207.517576
+            },
+            "width": 320,
+            "height": 320,
+            "pixelRatio": 1,
+            "displayScale": 0.7682291666666666
+          },
+          "terrainContacts": {
+            "phase": 0.31000000000000005,
+            "feet": [
+              {
+                "terrainHeight": 0,
+                "world": [
+                  -8.347805993808011,
+                  0.09500000113621354,
+                  8.04455283349796
+                ],
+                "normal": [
+                  0,
+                  1,
+                  0
+                ],
+                "contact": true,
+                "clearance": 0,
+                "name": "walking-left-foot"
+              },
+              {
+                "terrainHeight": 0,
+                "world": [
+                  -7.908652156878344,
+                  0.09500000113621354,
+                  7.946349506526038
+                ],
+                "normal": [
+                  0,
+                  1,
+                  0
+                ],
+                "contact": true,
+                "clearance": 0,
+                "name": "walking-right-foot"
+              }
+            ],
+            "updates": 7,
+            "terrainFootCorrection": true,
+            "basePoseRestoredBeforeGait": true
+          },
+          "yaw": 0.22,
+          "projection": {
+            "origin": {
+              "x": 768,
+              "y": 512
+            },
+            "pixelsPerWorldUnit": 64,
+            "pitch": 0.7853981633974483
+          },
+          "kind": "approved single 3D traveller projected over painted terrain",
+          "shadow": {
+            "opacity": 0.24,
+            "softness": 2.4,
+            "resolution": 512,
+            "maximumUpdatesPerSecond": 20,
+            "lastDrawCalls": 37,
+            "terrainReceiver": true,
+            "lastTriangles": 38744,
+            "updates": 2,
+            "worldShadowSettingsUnchanged": true,
+            "actorMeshes": 37,
+            "usesBlob": false,
+            "kind": "actual animated-mesh directional projection",
+            "vertices": 625,
+            "receiverY": 0.008,
+            "sunDirection": [
+              -4,
+              16,
+              6
+            ]
+          },
+          "disposed": false,
+          "render": {
+            "frames": 3,
+            "triangles": 39896,
+            "drawCalls": 38
+          }
+        },
+        "nearWheel": false,
+        "version": "hires-ruin-1",
+        "routeWaypoints": [
+          {
+            "pixel": {
+              "x": 245,
+              "y": 865
+            },
+            "id": "entry",
+            "x": -8.171875,
+            "y": 0,
+            "z": 7.800271679964103
+          },
+          {
+            "pixel": {
+              "x": 325,
+              "y": 805
+            },
+            "id": "trail-bend",
+            "x": -6.921875,
+            "y": 0,
+            "z": 6.4744464652393265
+          },
+          {
+            "pixel": {
+              "x": 470,
+              "y": 770
+            },
+            "id": "pillar-front",
+            "x": -4.65625,
+            "y": 0,
+            "z": 5.70104842331654
+          },
+          {
+            "pixel": {
+              "x": 595,
+              "y": 715
+            },
+            "id": "pillar-right",
+            "x": -2.703125,
+            "y": 0,
+            "z": 4.485708643152162
+          },
+          {
+            "pixel": {
+              "x": 490,
+              "y": 635
+            },
+            "id": "pillar-behind",
+            "x": -4.34375,
+            "y": 0,
+            "z": 2.7179416901857922
+          },
+          {
+            "pixel": {
+              "x": 360,
+              "y": 660
+            },
+            "id": "pillar-left",
+            "x": -6.375000000000001,
+            "y": 0,
+            "z": 3.2703688629877825
+          },
+          {
+            "pixel": {
+              "x": 440,
+              "y": 770
+            },
+            "id": "pillar-front-again",
+            "x": -5.125,
+            "y": 0,
+            "z": 5.70104842331654
+          },
+          {
+            "pixel": {
+              "x": 595,
+              "y": 715
+            },
+            "id": "pillar-right-again",
+            "x": -2.703125,
+            "y": 0,
+            "z": 4.485708643152162
+          },
+          {
+            "pixel": {
+              "x": 580,
+              "y": 620
+            },
+            "id": "clearing",
+            "x": -2.9375,
+            "y": 0,
+            "z": 2.386485386504598
+          },
+          {
+            "pixel": {
+              "x": 645,
+              "y": 515
+            },
+            "id": "stairs-bottom",
+            "x": -1.921875,
+            "y": 0,
+            "z": 0.06629126073623884
+          },
+          {
+            "pixel": {
+              "x": 718,
+              "y": 452
+            },
+            "id": "stairs-middle",
+            "x": -0.7812499999999999,
+            "y": 0.263850940266235,
+            "z": -1.061974274458542
+          },
+          {
+            "pixel": {
+              "x": 810,
+              "y": 400
+            },
+            "id": "stairs-top",
+            "x": 0.65625,
+            "y": 0.7,
+            "z": -1.7748737341529164
+          },
+          {
+            "pixel": {
+              "x": 942,
+              "y": 415
+            },
+            "id": "terrace",
+            "x": 2.71875,
+            "y": 0.7,
+            "z": -1.4434174304717222
+          },
+          {
+            "pixel": {
+              "x": 1105,
+              "y": 420
+            },
+            "id": "wheel-front",
+            "x": 5.265625,
+            "y": 0.7000000000000001,
+            "z": -1.3329319959113242
+          }
+        ],
+        "ready": true,
+        "source": {
+          "assetKinds": {
+            "pillar": "http://127.0.0.1:3041/game25D/highres/assets/broken-pillar.png",
+            "terrain": "http://127.0.0.1:3041/game25D/highres/assets/ruin-terrain.png",
+            "wheel": "http://127.0.0.1:3041/game25D/highres/assets/dharma-wheel.png"
+          },
+          "newPurposeDrawnModules": true,
+          "nativeSizes": {
+            "pillar": [
+              1254,
+              1254
+            ],
+            "terrain": [
+              1536,
+              1024
+            ],
+            "wheel": [
+              1254,
+              1254
+            ]
+          }
+        },
+        "view": {
+          "width": 1180,
+          "height": 820,
+          "x": 0,
+          "scale": 0.7682291666666666,
+          "y": 16.666666666666686
+        },
+        "surface": {
+          "x": -8.171875,
+          "height": 0,
+          "walkable": true,
+          "normal": {
+            "x": 0,
+            "y": 1,
+            "z": 0
+          },
+          "surfaceId": "lower-clearing",
+          "gradient": {
+            "x": 0,
+            "z": 0
+          },
+          "slope": 0,
+          "z": 7.800271679964103
+        },
+        "joystick": {
+          "x": 0,
+          "magnitude": 0,
+          "y": 0,
+          "active": false
+        },
+        "terrain": {
+          "maxSlope": 0.42,
+          "maxStep": 0.35,
+          "coordinateSpace": "world-XZ-height-H",
+          "heightGrid": {
+            "originX": -13,
+            "minHeight": 0,
+            "originZ": -11,
+            "stepZ": 0.06990881458966565,
+            "maxHeight": 0.7,
+            "stepX": 0.06989247311827956,
+            "rows": 330,
+            "columns": 373
+          },
+          "blockedRegionCount": 2,
+          "footRadius": 0.32,
+          "boundarySegmentCount": 27,
+          "projection": {
+            "origin": {
+              "u": 768,
+              "v": 512
+            },
+            "basisZ": [
+              0,
+              45.25483399593904
+            ],
+            "basisHeight": [
+              0,
+              -45.254833995939045
+            ],
+            "basisX": [
+              64,
+              0
+            ]
+          },
+          "groundRegionCount": 3
+        },
+        "blocked": false
+      }
+    },
+    {
+      "kind": "layout",
+      "requestedViewport": [
+        1180,
+        820
+      ],
+      "actual": {
+        "controls": [
+          {
+            "hit": true,
+            "x": 906,
+            "label": "完整構圖",
+            "top": 12,
+            "height": 44,
+            "left": 906,
+            "right": 990,
+            "width": 84,
+            "bottom": 56,
+            "y": 12
+          },
+          {
+            "hit": true,
+            "x": 997,
+            "label": "回到入口",
+            "top": 12,
+            "height": 44,
+            "left": 997,
+            "right": 1081,
+            "width": 84,
+            "bottom": 56,
+            "y": 12
+          },
+          {
+            "hit": true,
+            "x": 1088,
+            "label": "比較 3D",
+            "top": 12,
+            "height": 44,
+            "left": 1088,
+            "right": 1168,
+            "width": 80,
+            "bottom": 56,
+            "y": 12
+          },
+          {
+            "hit": true,
+            "x": 20,
+            "label": "拖曳圓盤行走，也可使用方向鍵或 W A S D。",
+            "top": 634,
+            "height": 154,
+            "left": 20,
+            "right": 174,
+            "width": 154,
+            "bottom": 788,
+            "y": 634
+          },
+          {
+            "hit": true,
+            "x": 899,
+            "label": "走近法輪",
+            "top": 739,
+            "height": 48,
+            "left": 899,
+            "right": 1149,
+            "width": 250,
+            "bottom": 787,
+            "y": 739
+          }
+        ],
+        "actorCanvas": {
+          "x": 65.29947662353516,
+          "height": 245.8333740234375,
+          "top": 521.7653198242188,
+          "left": 65.29947662353516,
+          "right": 311.13282012939453,
+          "width": 245.83334350585938,
+          "bottom": 767.5986938476562,
+          "y": 521.7653198242188
+        },
+        "viewport": [
+          1180,
+          820
+        ]
+      },
+      "issues": []
+    },
+    {
+      "kind": "native-noncardinal-joystick-footsteps-release",
+      "before": {
+        "pixel": {
+          "x": 245,
+          "y": 865
+        },
+        "id": "entry",
+        "x": -8.171875,
+        "y": 0,
+        "z": 7.800271679964103
+      },
+      "after": {
+        "pixel": {
+          "x": 245,
+          "y": 865
+        },
+        "id": "entry",
+        "x": -4.388581929621038,
+        "y": 0,
+        "z": 5.435713510977273
+      },
+      "samples": [
+        {
+          "position": {
+            "pixel": {
+              "x": 245,
+              "y": 865
+            },
+            "id": "entry",
+            "x": -8.032915183433946,
+            "y": 0,
+            "z": 7.713421794610319
+          },
+          "totalDistance": 0.16386803594977492,
+          "joystick": {
+            "x": 0.5898124642022551,
+            "magnitude": 0.6955349573419857,
+            "y": 0.3686327901264094,
+            "active": true
+          },
+          "gait": {
+            "lockFeet": true,
+            "rig": {
+              "tail": "walking-tail-pivot",
+              "head": "walking-head-counterbalance",
+              "body": "walking-body-pivot",
+              "robe": "walking-robe-pivot",
+              "arms": [
+                "walking-left-arm",
+                "walking-right-arm"
+              ]
+            },
+            "distance": 0.16386803594977492,
+            "moving": true,
+            "geometryAndPaintChanged": false,
+            "phase": 0.40931396118168184,
+            "feet": [
+              {
+                "swing": -0.11288686920984504,
+                "side": -1,
+                "pitch": 0,
+                "world": [
+                  -7.938843959013197,
+                  0.09500000113621354,
+                  7.935602574166285
+                ],
+                "local": [
+                  -0.22499999217688949,
+                  0.09500000113621354,
+                  0.08711313097642126
+                ],
+                "contact": true,
+                "lift": 0
+              },
+              {
+                "swing": 0.2921362780447675,
+                "side": 1,
+                "pitch": 0.12174372591960356,
+                "world": [
+                  -7.54836576035404,
+                  0.16537712898188653,
+                  7.462028297647248
+                ],
+                "local": [
+                  0.23619635342506573,
+                  0.16537712898188653,
+                  0.49213627823103323
+                ],
+                "contact": false,
+                "lift": 0.07037712784567299
+              }
+            ],
+            "frames": 4,
+            "strideLength": 1.65,
+            "weight": 0.6888888888888889,
+            "body": {
+              "lean": 0.022044444444444446,
+              "bob": 0.0011350459795630352,
+              "sway": 0.008547464421842168
+            },
+            "lift": 0.22
+          },
+          "terrainContacts": {
+            "phase": 0.40931396118168184,
+            "feet": [
+              {
+                "terrainHeight": 0,
+                "world": [
+                  -7.938843959013199,
+                  0.09500000113621354,
+                  7.9356025741662855
+                ],
+                "normal": [
+                  0,
+                  1,
+                  0
+                ],
+                "contact": true,
+                "clearance": 0,
+                "name": "walking-left-foot"
+              },
+              {
+                "terrainHeight": 0,
+                "world": [
+                  -7.5483657603540415,
+                  0.16537712898188653,
+                  7.462028297647248
+                ],
+                "normal": [
+                  0,
+                  1,
+                  0
+                ],
+                "contact": false,
+                "clearance": 0.07037712784567299,
+                "name": "walking-right-foot"
+              }
+            ],
+            "updates": 61,
+            "terrainFootCorrection": true,
+            "basePoseRestoredBeforeGait": true
+          },
+          "composedRootProjectionError": 3.042638354600058e-07
+        },
+        {
+          "position": {
+            "pixel": {
+              "x": 245,
+              "y": 865
+            },
+            "id": "entry",
+            "x": -7.344839962695595,
+            "y": 0,
+            "z": 7.283374781648852
+          },
+          "totalDistance": 0.9752791171849352,
+          "joystick": {
+            "x": 0.5898124642022551,
+            "magnitude": 0.6955349573419857,
+            "y": 0.3686327901264094,
+            "active": true
+          },
+          "gait": {
+            "lockFeet": true,
+            "rig": {
+              "tail": "walking-tail-pivot",
+              "head": "walking-head-counterbalance",
+              "body": "walking-body-pivot",
+              "robe": "walking-robe-pivot",
+              "arms": [
+                "walking-left-arm",
+                "walking-right-arm"
+              ]
+            },
+            "distance": 0.9752791171849352,
+            "moving": true,
+            "geometryAndPaintChanged": false,
+            "phase": 0.9010782528393546,
+            "feet": [
+              {
+                "swing": 0.3974911781853379,
+                "side": -1,
+                "pitch": 0.18931217660469704,
+                "world": [
+                  -6.708974552279061,
+                  0.2121279429685064,
+                  7.173700693083708
+                ],
+                "local": [
+                  -0.2436339829229368,
+                  0.2121279429685064,
+                  0.5974911783716035
+                ],
+                "contact": false,
+                "lift": 0.11712794183229286
+              },
+              {
+                "swing": -0.15027911718493514,
+                "side": 1,
+                "pitch": 0,
+                "world": [
+                  -7.377875010098976,
+                  0.09500000113621354,
+                  7.104521234062937
+                ],
+                "local": [
+                  0.16921743446952586,
+                  0.09500000113621354,
+                  0.06667357581952871
+                ],
+                "contact": true,
+                "lift": 0
+              }
+            ],
+            "frames": 11,
+            "strideLength": 1.65,
+            "weight": 1,
+            "body": {
+              "lean": 0.032,
+              "bob": 0.0009579195739808609,
+              "sway": -0.013392689001468606
+            },
+            "lift": 0.22
+          },
+          "terrainContacts": {
+            "phase": 0.9010782528393546,
+            "feet": [
+              {
+                "terrainHeight": 0,
+                "world": [
+                  -6.708974552279062,
+                  0.2121279429685064,
+                  7.173700693083709
+                ],
+                "normal": [
+                  0,
+                  1,
+                  0
+                ],
+                "contact": false,
+                "clearance": 0.11712794183229286,
+                "name": "walking-left-foot"
+              },
+              {
+                "terrainHeight": 0,
+                "world": [
+                  -7.377875010098976,
+                  0.09500000113621354,
+                  7.104521234062937
+                ],
+                "normal": [
+                  0,
+                  1,
+                  0
+                ],
+                "contact": true,
+                "clearance": 0,
+                "name": "walking-right-foot"
+              }
+            ],
+            "updates": 68,
+            "terrainFootCorrection": true,
+            "basePoseRestoredBeforeGait": true
+          },
+          "composedRootProjectionError": 3.0426406283368124e-07
+        },
+        {
+          "position": {
+            "pixel": {
+              "x": 245,
+              "y": 865
+            },
+            "id": "entry",
+            "x": -7.152089249394304,
+            "y": 0,
+            "z": 7.162905585835545
+          },
+          "totalDistance": 1.202579941244289,
+          "joystick": {
+            "x": 0.5898124642022551,
+            "magnitude": 0.6955349573419857,
+            "y": 0.3686327901264094,
+            "active": true
+          },
+          "gait": {
+            "lockFeet": true,
+            "rig": {
+              "tail": "walking-tail-pivot",
+              "head": "walking-head-counterbalance",
+              "body": "walking-body-pivot",
+              "robe": "walking-robe-pivot",
+              "arms": [
+                "walking-left-arm",
+                "walking-right-arm"
+              ]
+            },
+            "distance": 1.202579941244289,
+            "moving": true,
+            "geometryAndPaintChanged": false,
+            "phase": 0.03883632802684178,
+            "feet": [
+              {
+                "swing": 0.447420058755711,
+                "side": -1,
+                "pitch": 0,
+                "world": [
+                  -6.483813711925907,
+                  0.09500000113621354,
+                  7.01063761408391
+                ],
+                "local": [
+                  -0.22499999217688904,
+                  0.09500000113621354,
+                  0.6474200589419752
+                ],
+                "contact": true,
+                "lift": 0
+              },
+              {
+                "swing": -0.37757994124428895,
+                "side": 1,
+                "pitch": 0,
+                "world": [
+                  -7.377875010098977,
+                  0.09500000113621354,
+                  7.104521234062936
+                ],
+                "local": [
+                  0.16916058430654024,
+                  0.09500000113621354,
+                  -0.16053859033256046
+                ],
+                "contact": true,
+                "lift": 0
+              }
+            ],
+            "frames": 13,
+            "strideLength": 1.65,
+            "weight": 1,
+            "body": {
+              "lean": 0.032,
+              "bob": 0.02643998893524136,
+              "sway": 0.0055568331798540645
+            },
+            "lift": 0.22
+          },
+          "terrainContacts": {
+            "phase": 0.03883632802684178,
+            "feet": [
+              {
+                "terrainHeight": 0,
+                "world": [
+                  -6.483813711925907,
+                  0.09500000113621354,
+                  7.010637614083911
+                ],
+                "normal": [
+                  0,
+                  1,
+                  0
+                ],
+                "contact": true,
+                "clearance": 0,
+                "name": "walking-left-foot"
+              },
+              {
+                "terrainHeight": 0,
+                "world": [
+                  -7.377875010098977,
+                  0.09500000113621354,
+                  7.104521234062937
+                ],
+                "normal": [
+                  0,
+                  1,
+                  0
+                ],
+                "contact": true,
+                "clearance": 0,
+                "name": "walking-right-foot"
+              }
+            ],
+            "updates": 70,
+            "terrainFootCorrection": true,
+            "basePoseRestoredBeforeGait": true
+          },
+          "composedRootProjectionError": 3.0426406283368653e-07
+        },
+        {
+          "position": {
+            "pixel": {
+              "x": 245,
+              "y": 865
+            },
+            "id": "entry",
+            "x": -6.876410903626166,
+            "y": 0,
+            "z": 6.99060661973046
+          },
+          "totalDistance": 1.5276729803059366,
+          "joystick": {
+            "x": 0.5898124642022551,
+            "magnitude": 0.6955349573419857,
+            "y": 0.3686327901264094,
+            "active": true
+          },
+          "gait": {
+            "lockFeet": true,
+            "rig": {
+              "tail": "walking-tail-pivot",
+              "head": "walking-head-counterbalance",
+              "body": "walking-body-pivot",
+              "robe": "walking-robe-pivot",
+              "arms": [
+                "walking-left-arm",
+                "walking-right-arm"
+              ]
+            },
+            "distance": 1.5276729803059366,
+            "moving": true,
+            "geometryAndPaintChanged": false,
+            "phase": 0.2358624123066282,
+            "feet": [
+              {
+                "swing": 0.12232701969406345,
+                "side": -1,
+                "pitch": 0,
+                "world": [
+                  -6.483813711925908,
+                  0.09500000113621354,
+                  7.010637614083914
+                ],
+                "local": [
+                  -0.22506012198831193,
+                  0.09500000113621354,
+                  0.3223068990206741
+                ],
+                "contact": true,
+                "lift": 0
+              },
+              {
+                "swing": -0.33603645219832845,
+                "side": 1,
+                "pitch": -0.20014416084179404,
+                "world": [
+                  -7.123429731176759,
+                  0.24219684173666778,
+                  6.852046327593288
+                ],
+                "local": [
+                  0.24841767136332615,
+                  0.24219684173666778,
+                  -0.13603645201206405
+                ],
+                "contact": false,
+                "lift": 0.14719684060045424
+              }
+            ],
+            "frames": 16,
+            "strideLength": 1.65,
+            "weight": 1,
+            "body": {
+              "lean": 0.032,
+              "bob": 0.021181051557810422,
+              "sway": 0.02290931768233024
+            },
+            "lift": 0.22
+          },
+          "terrainContacts": {
+            "phase": 0.2358624123066282,
+            "feet": [
+              {
+                "terrainHeight": 0,
+                "world": [
+                  -6.483813711925907,
+                  0.09500000113621354,
+                  7.010637614083913
+                ],
+                "normal": [
+                  0,
+                  1,
+                  0
+                ],
+                "contact": true,
+                "clearance": 0,
+                "name": "walking-left-foot"
+              },
+              {
+                "terrainHeight": 0,
+                "world": [
+                  -7.123429731176759,
+                  0.24219684173666778,
+                  6.852046327593288
+                ],
+                "normal": [
+                  0,
+                  1,
+                  0
+                ],
+                "contact": false,
+                "clearance": 0.14719684060045424,
+                "name": "walking-right-foot"
+              }
+            ],
+            "updates": 73,
+            "terrainFootCorrection": true,
+            "basePoseRestoredBeforeGait": true
+          },
+          "composedRootProjectionError": 3.042639491468435e-07
+        },
+        {
+          "position": {
+            "pixel": {
+              "x": 245,
+              "y": 865
+            },
+            "id": "entry",
+            "x": -6.701590489236616,
+            "y": 0,
+            "z": 6.881343860736988
+          },
+          "totalDistance": 1.7338295416621048,
+          "joystick": {
+            "x": 0.5898124642022551,
+            "magnitude": 0.6955349573419857,
+            "y": 0.3686327901264094,
+            "active": true
+          },
+          "gait": {
+            "lockFeet": true,
+            "rig": {
+              "tail": "walking-tail-pivot",
+              "head": "walking-head-counterbalance",
+              "body": "walking-body-pivot",
+              "robe": "walking-robe-pivot",
+              "arms": [
+                "walking-left-arm",
+                "walking-right-arm"
+              ]
+            },
+            "distance": 1.7338295416621048,
+            "moving": true,
+            "geometryAndPaintChanged": false,
+            "phase": 0.36080578282551823,
+            "feet": [
+              {
+                "swing": -0.0838295416621051,
+                "side": -1,
+                "pitch": 0,
+                "world": [
+                  -6.483813711925908,
+                  0.09500000113621354,
+                  7.010637614083912
+                ],
+                "local": [
+                  -0.22506218524337251,
+                  0.09500000113621354,
+                  0.11614909454597999
+                ],
+                "contact": true,
+                "lift": 0
+              },
+              {
+                "swing": 0.23918971180093213,
+                "side": 1,
+                "pitch": 0.17678753781325754,
+                "world": [
+                  -6.463872784481373,
+                  0.27841613771461,
+                  6.433030038731559
+                ],
+                "local": [
+                  0.25417983208708916,
+                  0.27841613771461,
+                  0.43918971198719525
+                ],
+                "contact": false,
+                "lift": 0.18341613657839645
+              }
+            ],
+            "frames": 18,
+            "strideLength": 1.65,
+            "weight": 1,
+            "body": {
+              "lean": 0.032,
+              "bob": 0.00028558367103237794,
+              "sway": 0.017647352103759957
+            },
+            "lift": 0.22
+          },
+          "terrainContacts": {
+            "phase": 0.36080578282551823,
+            "feet": [
+              {
+                "terrainHeight": 0,
+                "world": [
+                  -6.483813711925907,
+                  0.09500000113621354,
+                  7.010637614083912
+                ],
+                "normal": [
+                  0,
+                  1,
+                  0
+                ],
+                "contact": true,
+                "clearance": 0,
+                "name": "walking-left-foot"
+              },
+              {
+                "terrainHeight": 0,
+                "world": [
+                  -6.463872784481372,
+                  0.27841613771461,
+                  6.433030038731558
+                ],
+                "normal": [
+                  0,
+                  1,
+                  0
+                ],
+                "contact": false,
+                "clearance": 0.18341613657839645,
+                "name": "walking-right-foot"
+              }
+            ],
+            "updates": 75,
+            "terrainFootCorrection": true,
+            "basePoseRestoredBeforeGait": true
+          },
+          "composedRootProjectionError": 3.042638354600058e-07
+        },
+        {
+          "position": {
+            "pixel": {
+              "x": 245,
+              "y": 865
+            },
+            "id": "entry",
+            "x": -6.493150764387536,
+            "y": 0,
+            "z": 6.751069032706315
+          },
+          "totalDistance": 1.9796315955867645,
+          "joystick": {
+            "x": 0.5898124642022551,
+            "magnitude": 0.6955349573419857,
+            "y": 0.3686327901264094,
+            "active": true
+          },
+          "gait": {
+            "lockFeet": true,
+            "rig": {
+              "tail": "walking-tail-pivot",
+              "head": "walking-head-counterbalance",
+              "body": "walking-body-pivot",
+              "robe": "walking-robe-pivot",
+              "arms": [
+                "walking-left-arm",
+                "walking-right-arm"
+              ]
+            },
+            "distance": 1.9796315955867645,
+            "moving": true,
+            "geometryAndPaintChanged": false,
+            "phase": 0.5097767245980391,
+            "feet": [
+              {
+                "swing": -0.3296315955867646,
+                "side": -1,
+                "pitch": 0,
+                "world": [
+                  -6.483813711925907,
+                  0.09500000113621354,
+                  7.0106376140839135
+                ],
+                "local": [
+                  -0.22506236628870546,
+                  0.09500000113621354,
+                  -0.12965323084126545
+                ],
+                "contact": true,
+                "lift": 0
+              },
+              {
+                "swing": 0.4953684044132354,
+                "side": 1,
+                "pitch": 0,
+                "world": [
+                  -6.0227292007968485,
+                  0.09500000113621354,
+                  6.191724981961389
+                ],
+                "local": [
+                  0.22499999217688815,
+                  0.09500000113621354,
+                  0.6953684045994972
+                ],
+                "contact": true,
+                "lift": 0
+              }
+            ],
+            "frames": 20,
+            "strideLength": 1.65,
+            "weight": 1,
+            "body": {
+              "lean": 0.032,
+              "bob": 0.02020588392066518,
+              "sway": -0.001411977952019331
+            },
+            "lift": 0.22
+          },
+          "terrainContacts": {
+            "phase": 0.5097767245980391,
+            "feet": [
+              {
+                "terrainHeight": 0,
+                "world": [
+                  -6.483813711925908,
+                  0.09500000113621354,
+                  7.010637614083913
+                ],
+                "normal": [
+                  0,
+                  1,
+                  0
+                ],
+                "contact": true,
+                "clearance": 0,
+                "name": "walking-left-foot"
+              },
+              {
+                "terrainHeight": 0,
+                "world": [
+                  -6.0227292007968485,
+                  0.09500000113621354,
+                  6.191724981961388
+                ],
+                "normal": [
+                  0,
+                  1,
+                  0
+                ],
+                "contact": true,
+                "clearance": 0,
+                "name": "walking-right-foot"
+              }
+            ],
+            "updates": 77,
+            "terrainFootCorrection": true,
+            "basePoseRestoredBeforeGait": true
+          },
+          "composedRootProjectionError": 3.042639491468435e-07
+        },
+        {
+          "position": {
+            "pixel": {
+              "x": 245,
+              "y": 865
+            },
+            "id": "entry",
+            "x": -6.30936520054211,
+            "y": 0,
+            "z": 6.636203055302924
+          },
+          "totalDistance": 2.1963602882945317,
+          "joystick": {
+            "x": 0.5898124642022551,
+            "magnitude": 0.6955349573419857,
+            "y": 0.3686327901264094,
+            "active": true
+          },
+          "gait": {
+            "lockFeet": true,
+            "rig": {
+              "tail": "walking-tail-pivot",
+              "head": "walking-head-counterbalance",
+              "body": "walking-body-pivot",
+              "robe": "walking-robe-pivot",
+              "arms": [
+                "walking-left-arm",
+                "walking-right-arm"
+              ]
+            },
+            "distance": 2.1963602882945317,
+            "moving": true,
+            "geometryAndPaintChanged": false,
+            "phase": 0.6411274474512314,
+            "feet": [
+              {
+                "swing": -0.531626014898254,
+                "side": -1,
+                "pitch": -0.015465000986715247,
+                "world": [
+                  -6.470773545131873,
+                  0.10164397900007263,
+                  7.00366042977025
+                ],
+                "local": [
+                  -0.22605698865523172,
+                  0.10164397900007263,
+                  -0.3316260147119898
+                ],
+                "contact": false,
+                "lift": 0.006643977863859098
+              },
+              {
+                "swing": 0.27863971170546814,
+                "side": 1,
+                "pitch": 0,
+                "world": [
+                  -6.022729200796848,
+                  0.09500000113621354,
+                  6.191724981961386
+                ],
+                "local": [
+                  0.2249998905503121,
+                  0.09500000113621354,
+                  0.4786397426914313
+                ],
+                "contact": true,
+                "lift": 0
+              }
+            ],
+            "frames": 22,
+            "strideLength": 1.65,
+            "weight": 1,
+            "body": {
+              "lean": 0.032,
+              "bob": 0.03563161109950727,
+              "sway": -0.017825215252328015
+            },
+            "lift": 0.22
+          },
+          "terrainContacts": {
+            "phase": 0.6411274474512314,
+            "feet": [
+              {
+                "terrainHeight": 0,
+                "world": [
+                  -6.470773545131873,
+                  0.10164397900007263,
+                  7.00366042977025
+                ],
+                "normal": [
+                  0,
+                  1,
+                  0
+                ],
+                "contact": false,
+                "clearance": 0.006643977863859091,
+                "name": "walking-left-foot"
+              },
+              {
+                "terrainHeight": 0,
+                "world": [
+                  -6.022729200796847,
+                  0.09500000113621354,
+                  6.191724981961386
+                ],
+                "normal": [
+                  0,
+                  1,
+                  0
+                ],
+                "contact": true,
+                "clearance": 0,
+                "name": "walking-right-foot"
+              }
+            ],
+            "updates": 79,
+            "terrainFootCorrection": true,
+            "basePoseRestoredBeforeGait": true
+          },
+          "composedRootProjectionError": 3.042639491468488e-07
+        },
+        {
+          "position": {
+            "pixel": {
+              "x": 245,
+              "y": 865
+            },
+            "id": "entry",
+            "x": -6.049375866321753,
+            "y": 0,
+            "z": 6.473709721415201
+          },
+          "totalDistance": 2.502952097490882,
+          "joystick": {
+            "x": 0.5898124642022551,
+            "magnitude": 0.6955349573419857,
+            "y": 0.3686327901264094,
+            "active": true
+          },
+          "gait": {
+            "lockFeet": true,
+            "rig": {
+              "tail": "walking-tail-pivot",
+              "head": "walking-head-counterbalance",
+              "body": "walking-body-pivot",
+              "robe": "walking-robe-pivot",
+              "arms": [
+                "walking-left-arm",
+                "walking-right-arm"
+              ]
+            },
+            "distance": 2.502952097490882,
+            "moving": true,
+            "geometryAndPaintChanged": false,
+            "phase": 0.8269406651459892,
+            "feet": [
+              {
+                "swing": 0.08209274482658513,
+                "side": -1,
+                "pitch": 0.07117583436003709,
+                "world": [
+                  -5.6727234658896135,
+                  0.31071279175332683,
+                  6.544102036626654
+                ],
+                "local": [
+                  -0.25931793613870324,
+                  0.31071279175332683,
+                  0.2820927450128501
+                ],
+                "contact": false,
+                "lift": 0.2157127906171133
+              },
+              {
+                "swing": -0.027952097490882122,
+                "side": 1,
+                "pitch": 0,
+                "world": [
+                  -6.022729200796848,
+                  0.09500000113621354,
+                  6.191724981961386
+                ],
+                "local": [
+                  0.22499987678937128,
+                  0.09500000113621354,
+                  0.1720479395784782
+                ],
+                "contact": true,
+                "lift": 0
+              }
+            ],
+            "frames": 25,
+            "strideLength": 1.65,
+            "weight": 1,
+            "body": {
+              "lean": 0.032,
+              "bob": 0.0031840308083865253,
+              "sway": -0.020364307264159918
+            },
+            "lift": 0.22
+          },
+          "terrainContacts": {
+            "phase": 0.8269406651459892,
+            "feet": [
+              {
+                "terrainHeight": 0,
+                "world": [
+                  -5.6727234658896135,
+                  0.31071279175332683,
+                  6.544102036626654
+                ],
+                "normal": [
+                  0,
+                  1,
+                  0
+                ],
+                "contact": false,
+                "clearance": 0.2157127906171133,
+                "name": "walking-left-foot"
+              },
+              {
+                "terrainHeight": 0,
+                "world": [
+                  -6.022729200796848,
+                  0.09500000113621354,
+                  6.191724981961386
+                ],
+                "normal": [
+                  0,
+                  1,
+                  0
+                ],
+                "contact": true,
+                "clearance": 0,
+                "name": "walking-right-foot"
+              }
+            ],
+            "updates": 82,
+            "terrainFootCorrection": true,
+            "basePoseRestoredBeforeGait": true
+          },
+          "composedRootProjectionError": 3.042639491468435e-07
+        },
+        {
+          "position": {
+            "pixel": {
+              "x": 245,
+              "y": 865
+            },
+            "id": "entry",
+            "x": -5.8050755436491785,
+            "y": 0,
+            "z": 6.321022019744846
+          },
+          "totalDistance": 2.7910426768219314,
+          "joystick": {
+            "x": 0.5898124642022551,
+            "magnitude": 0.6955349573419857,
+            "y": 0.3686327901264094,
+            "active": true
+          },
+          "gait": {
+            "lockFeet": true,
+            "rig": {
+              "tail": "walking-tail-pivot",
+              "head": "walking-head-counterbalance",
+              "body": "walking-body-pivot",
+              "robe": "walking-robe-pivot",
+              "arms": [
+                "walking-left-arm",
+                "walking-right-arm"
+              ]
+            },
+            "distance": 2.7910426768219314,
+            "moving": true,
+            "geometryAndPaintChanged": false,
+            "phase": 0.001541016255715899,
+            "feet": [
+              {
+                "swing": 0.5089573231780687,
+                "side": -1,
+                "pitch": 0,
+                "world": [
+                  -5.084631178411216,
+                  0.09500000113621354,
+                  6.1360750018494805
+                ],
+                "local": [
+                  -0.22499999217688993,
+                  0.09500000113621354,
+                  0.7089573233643316
+                ],
+                "contact": true,
+                "lift": 0
+              },
+              {
+                "swing": -0.3160426768219312,
+                "side": 1,
+                "pitch": 0,
+                "world": [
+                  -6.022729200796848,
+                  0.09500000113621354,
+                  6.191724981961387
+                ],
+                "local": [
+                  0.2249998762926011,
+                  0.09500000113621354,
+                  -0.11604263922216873
+                ],
+                "contact": true,
+                "lift": 0
+              }
+            ],
+            "frames": 28,
+            "strideLength": 1.65,
+            "weight": 1,
+            "body": {
+              "lean": 0.032,
+              "bob": 0.01834854787971633,
+              "sway": 0.0002226938063568773
+            },
+            "lift": 0.22
+          },
+          "terrainContacts": {
+            "phase": 0.001541016255715899,
+            "feet": [
+              {
+                "terrainHeight": 0,
+                "world": [
+                  -5.084631178411216,
+                  0.09500000113621354,
+                  6.1360750018494805
+                ],
+                "normal": [
+                  0,
+                  1,
+                  0
+                ],
+                "contact": true,
+                "clearance": 0,
+                "name": "walking-left-foot"
+              },
+              {
+                "terrainHeight": 0,
+                "world": [
+                  -6.022729200796848,
+                  0.09500000113621354,
+                  6.191724981961387
+                ],
+                "normal": [
+                  0,
+                  1,
+                  0
+                ],
+                "contact": true,
+                "clearance": 0,
+                "name": "walking-right-foot"
+              }
+            ],
+            "updates": 85,
+            "terrainFootCorrection": true,
+            "basePoseRestoredBeforeGait": true
+          },
+          "composedRootProjectionError": 3.042638354600111e-07
+        },
+        {
+          "position": {
+            "pixel": {
+              "x": 245,
+              "y": 865
+            },
+            "id": "entry",
+            "x": -5.549568784156762,
+            "y": 0,
+            "z": 6.16133029506209
+          },
+          "totalDistance": 3.0923484203424767,
+          "joystick": {
+            "x": 0.5898124642022551,
+            "magnitude": 0.6955349573419857,
+            "y": 0.3686327901264094,
+            "active": true
+          },
+          "gait": {
+            "lockFeet": true,
+            "rig": {
+              "tail": "walking-tail-pivot",
+              "head": "walking-head-counterbalance",
+              "body": "walking-body-pivot",
+              "robe": "walking-robe-pivot",
+              "arms": [
+                "walking-left-arm",
+                "walking-right-arm"
+              ]
+            },
+            "distance": 3.0923484203424767,
+            "moving": true,
+            "geometryAndPaintChanged": false,
+            "phase": 0.18415055778331935,
+            "feet": [
+              {
+                "swing": 0.20765157965752307,
+                "side": -1,
+                "pitch": 0,
+                "world": [
+                  -5.0846311784112155,
+                  0.09500000113621354,
+                  6.1360750018494805
+                ],
+                "local": [
+                  -0.22499999238827018,
+                  0.09500000113621354,
+                  0.40765157977975974
+                ],
+                "contact": true,
+                "lift": 0
+              },
+              {
+                "swing": -0.4921539061567887,
+                "side": 1,
+                "pitch": -0.11477634680490753,
+                "world": [
+                  -5.921311006947502,
+                  0.15129222728162312,
+                  6.117777625899297
+                ],
+                "local": [
+                  0.2339555736091148,
+                  0.15129222728162312,
+                  -0.29215390597052515
+                ],
+                "contact": false,
+                "lift": 0.056292226145409574
+              }
+            ],
+            "frames": 31,
+            "strideLength": 1.65,
+            "weight": 1,
+            "body": {
+              "lean": 0.032,
+              "bob": 0.03125221365912652,
+              "sway": 0.02105930382570206
+            },
+            "lift": 0.22
+          },
+          "terrainContacts": {
+            "phase": 0.18415055778331935,
+            "feet": [
+              {
+                "terrainHeight": 0,
+                "world": [
+                  -5.0846311784112155,
+                  0.09500000113621354,
+                  6.1360750018494805
+                ],
+                "normal": [
+                  0,
+                  1,
+                  0
+                ],
+                "contact": true,
+                "clearance": 0,
+                "name": "walking-left-foot"
+              },
+              {
+                "terrainHeight": 0,
+                "world": [
+                  -5.9213110069475015,
+                  0.15129222728162312,
+                  6.117777625899296
+                ],
+                "normal": [
+                  0,
+                  1,
+                  0
+                ],
+                "contact": false,
+                "clearance": 0.056292226145409574,
+                "name": "walking-right-foot"
+              }
+            ],
+            "updates": 88,
+            "terrainFootCorrection": true,
+            "basePoseRestoredBeforeGait": true
+          },
+          "composedRootProjectionError": 3.0426406283368124e-07
+        },
+        {
+          "position": {
+            "pixel": {
+              "x": 245,
+              "y": 865
+            },
+            "id": "entry",
+            "x": -5.314233610940057,
+            "y": 0,
+            "z": 6.014245811801654
+          },
+          "totalDistance": 3.3698668683219317,
+          "joystick": {
+            "x": 0.5898124642022551,
+            "magnitude": 0.6955349573419857,
+            "y": 0.3686327901264094,
+            "active": true
+          },
+          "gait": {
+            "lockFeet": true,
+            "rig": {
+              "tail": "walking-tail-pivot",
+              "head": "walking-head-counterbalance",
+              "body": "walking-body-pivot",
+              "robe": "walking-robe-pivot",
+              "arms": [
+                "walking-left-arm",
+                "walking-right-arm"
+              ]
+            },
+            "distance": 3.3698668683219317,
+            "moving": true,
+            "geometryAndPaintChanged": false,
+            "phase": 0.3523435565587465,
+            "feet": [
+              {
+                "swing": -0.06986686832193179,
+                "side": -1,
+                "pitch": 0,
+                "world": [
+                  -5.0846311784112155,
+                  0.09500000113621354,
+                  6.1360750018494805
+                ],
+                "local": [
+                  -0.22499999240076152,
+                  0.09500000113621354,
+                  0.13013313179405195
+                ],
+                "contact": true,
+                "lift": 0
+              },
+              {
+                "swing": 0.2013575144791282,
+                "side": 1,
+                "pitch": 0.1573635361148954,
+                "world": [
+                  -5.109500930907474,
+                  0.2891228668553284,
+                  5.584538255739272
+                ],
+                "local": [
+                  0.25588317535947747,
+                  0.2891228668553284,
+                  0.40135751466539205
+                ],
+                "contact": false,
+                "lift": 0.19412286571911486
+              }
+            ],
+            "frames": 34,
+            "strideLength": 1.65,
+            "weight": 1,
+            "body": {
+              "lean": 0.032,
+              "bob": 0.000724619621068262,
+              "sway": 0.018406312649062374
+            },
+            "lift": 0.22
+          },
+          "terrainContacts": {
+            "phase": 0.3523435565587465,
+            "feet": [
+              {
+                "terrainHeight": 0,
+                "world": [
+                  -5.0846311784112155,
+                  0.09500000113621354,
+                  6.1360750018494805
+                ],
+                "normal": [
+                  0,
+                  1,
+                  0
+                ],
+                "contact": true,
+                "clearance": 0,
+                "name": "walking-left-foot"
+              },
+              {
+                "terrainHeight": 0,
+                "world": [
+                  -5.1095009309074735,
+                  0.2891228668553284,
+                  5.584538255739272
+                ],
+                "normal": [
+                  0,
+                  1,
+                  0
+                ],
+                "contact": false,
+                "clearance": 0.19412286571911486,
+                "name": "walking-right-foot"
+              }
+            ],
+            "updates": 91,
+            "terrainFootCorrection": true,
+            "basePoseRestoredBeforeGait": true
+          },
+          "composedRootProjectionError": 3.042639491468435e-07
+        },
+        {
+          "position": {
+            "pixel": {
+              "x": 245,
+              "y": 865
+            },
+            "id": "entry",
+            "x": -5.029590115716044,
+            "y": 0,
+            "z": 5.836343627286644
+          },
+          "totalDistance": 3.705532038735181,
+          "joystick": {
+            "x": 0.5898124642022551,
+            "magnitude": 0.6955349573419857,
+            "y": 0.3686327901264094,
+            "active": true
+          },
+          "gait": {
+            "lockFeet": true,
+            "rig": {
+              "tail": "walking-tail-pivot",
+              "head": "walking-head-counterbalance",
+              "body": "walking-body-pivot",
+              "robe": "walking-robe-pivot",
+              "arms": [
+                "walking-left-arm",
+                "walking-right-arm"
+              ]
+            },
+            "distance": 3.705532038735181,
+            "moving": true,
+            "geometryAndPaintChanged": false,
+            "phase": 0.5557769931728371,
+            "feet": [
+              {
+                "swing": -0.4055320387351813,
+                "side": -1,
+                "pitch": 0,
+                "world": [
+                  -5.0846311784112155,
+                  0.09500000113621354,
+                  6.1360750018494805
+                ],
+                "local": [
+                  -0.22499999240136237,
+                  0.09500000113621354,
+                  -0.20553203862008473
+                ],
+                "contact": true,
+                "lift": 0
+              },
+              {
+                "swing": 0.41946796126481867,
+                "side": 1,
+                "pitch": 0,
+                "world": [
+                  -4.623532092374253,
+                  0.09500000113621354,
+                  5.317226652584697
+                ],
+                "local": [
+                  0.22499999217672695,
+                  0.09500000113621354,
+                  0.6194679614511287
+                ],
+                "contact": true,
+                "lift": 0
+              }
+            ],
+            "frames": 37,
+            "strideLength": 1.65,
+            "weight": 1,
+            "body": {
+              "lean": 0.032,
+              "bob": 0.029608501770522502,
+              "sway": -0.00789652646853466
+            },
+            "lift": 0.22
+          },
+          "terrainContacts": {
+            "phase": 0.5557769931728371,
+            "feet": [
+              {
+                "terrainHeight": 0,
+                "world": [
+                  -5.0846311784112155,
+                  0.09500000113621354,
+                  6.1360750018494805
+                ],
+                "normal": [
+                  0,
+                  1,
+                  0
+                ],
+                "contact": true,
+                "clearance": 0,
+                "name": "walking-left-foot"
+              },
+              {
+                "terrainHeight": 0,
+                "world": [
+                  -4.623532092374253,
+                  0.09500000113621354,
+                  5.317226652584697
+                ],
+                "normal": [
+                  0,
+                  1,
+                  0
+                ],
+                "contact": true,
+                "clearance": 0,
+                "name": "walking-right-foot"
+              }
+            ],
+            "updates": 94,
+            "terrainFootCorrection": true,
+            "basePoseRestoredBeforeGait": true
+          },
+          "composedRootProjectionError": 3.0426406283368124e-07
+        },
+        {
+          "position": {
+            "pixel": {
+              "x": 245,
+              "y": 865
+            },
+            "id": "entry",
+            "x": -4.7763246435876,
+            "y": 0,
+            "z": 5.678052707206372
+          },
+          "totalDistance": 4.004194749417822,
+          "joystick": {
+            "x": 0.5898124642022551,
+            "magnitude": 0.6955349573419857,
+            "y": 0.3686327901264094,
+            "active": true
+          },
+          "gait": {
+            "lockFeet": true,
+            "rig": {
+              "tail": "walking-tail-pivot",
+              "head": "walking-head-counterbalance",
+              "body": "walking-body-pivot",
+              "robe": "walking-robe-pivot",
+              "arms": [
+                "walking-left-arm",
+                "walking-right-arm"
+              ]
+            },
+            "distance": 4.004194749417822,
+            "moving": true,
+            "geometryAndPaintChanged": false,
+            "phase": 0.7367846966168621,
+            "feet": [
+              {
+                "swing": -0.33245449682808226,
+                "side": -1,
+                "pitch": -0.20008568339045632,
+                "world": [
+                  -4.756851990927047,
+                  0.24377110404483587,
+                  5.95912359589827
+                ],
+                "local": [
+                  -0.24866812218508105,
+                  0.24377110404483587,
+                  -0.1324544966418193
+                ],
+                "contact": false,
+                "lift": 0.14877110290862233
+              },
+              {
+                "swing": 0.12080525058217756,
+                "side": 1,
+                "pitch": 0,
+                "world": [
+                  -4.623532092374257,
+                  0.09500000113621354,
+                  5.317226652584699
+                ],
+                "local": [
+                  0.22499999217658484,
+                  0.09500000113621354,
+                  0.32080525076853306
+                ],
+                "contact": true,
+                "lift": 0
+              }
+            ],
+            "frames": 40,
+            "strideLength": 1.65,
+            "weight": 1,
+            "body": {
+              "lean": 0.032,
+              "bob": 0.02097551027714404,
+              "sway": -0.022920756744089856
+            },
+            "lift": 0.22
+          },
+          "terrainContacts": {
+            "phase": 0.7367846966168621,
+            "feet": [
+              {
+                "terrainHeight": 0,
+                "world": [
+                  -4.756851990927046,
+                  0.24377110404483587,
+                  5.959123595898269
+                ],
+                "normal": [
+                  0,
+                  1,
+                  0
+                ],
+                "contact": false,
+                "clearance": 0.14877110290862233,
+                "name": "walking-left-foot"
+              },
+              {
+                "terrainHeight": 0,
+                "world": [
+                  -4.623532092374255,
+                  0.09500000113621354,
+                  5.317226652584698
+                ],
+                "normal": [
+                  0,
+                  1,
+                  0
+                ],
+                "contact": true,
+                "clearance": 0,
+                "name": "walking-right-foot"
+              }
+            ],
+            "updates": 97,
+            "terrainFootCorrection": true,
+            "basePoseRestoredBeforeGait": true
+          },
+          "composedRootProjectionError": 3.042639491468435e-07
+        },
+        {
+          "position": {
+            "pixel": {
+              "x": 245,
+              "y": 865
+            },
+            "id": "entry",
+            "x": -4.576850068194394,
+            "y": 0,
+            "z": 5.553381097585619
+          },
+          "totalDistance": 4.239424671990885,
+          "joystick": {
+            "x": 0.5898124642022551,
+            "magnitude": 0.6955349573419857,
+            "y": 0.3686327901264094,
+            "active": true
+          },
+          "gait": {
+            "lockFeet": true,
+            "rig": {
+              "tail": "walking-tail-pivot",
+              "head": "walking-head-counterbalance",
+              "body": "walking-body-pivot",
+              "robe": "walking-robe-pivot",
+              "arms": [
+                "walking-left-arm",
+                "walking-right-arm"
+              ]
+            },
+            "distance": 4.239424671990885,
+            "moving": true,
+            "geometryAndPaintChanged": false,
+            "phase": 0.8793482860550821,
+            "feet": [
+              {
+                "swing": 0.31719446293248954,
+                "side": -1,
+                "pitch": 0.19907191856311648,
+                "world": [
+                  -4.005928274222017,
+                  0.2502694217292518,
+                  5.491015406608133
+                ],
+                "local": [
+                  -0.2497019454530558,
+                  0.2502694217292518,
+                  0.5171944631187539
+                ],
+                "contact": false,
+                "lift": 0.15526942059303828
+              },
+              {
+                "swing": -0.11442467199088546,
+                "side": 1,
+                "pitch": 0,
+                "world": [
+                  -4.623532092374253,
+                  0.09500000113621354,
+                  5.317226652584696
+                ],
+                "local": [
+                  0.22499999217657374,
+                  0.09500000113621354,
+                  0.08557532819548097
+                ],
+                "contact": true,
+                "lift": 0
+              }
+            ],
+            "frames": 42,
+            "strideLength": 1.65,
+            "weight": 1,
+            "body": {
+              "lean": 0.032,
+              "bob": 2.6865219279807034e-05,
+              "sway": -0.015813106463275852
+            },
+            "lift": 0.22
+          },
+          "terrainContacts": {
+            "phase": 0.8793482860550821,
+            "feet": [
+              {
+                "terrainHeight": 0,
+                "world": [
+                  -4.005928274222017,
+                  0.2502694217292518,
+                  5.491015406608133
+                ],
+                "normal": [
+                  0,
+                  1,
+                  0
+                ],
+                "contact": false,
+                "clearance": 0.15526942059303828,
+                "name": "walking-left-foot"
+              },
+              {
+                "terrainHeight": 0,
+                "world": [
+                  -4.623532092374253,
+                  0.09500000113621354,
+                  5.317226652584696
+                ],
+                "normal": [
+                  0,
+                  1,
+                  0
+                ],
+                "contact": true,
+                "clearance": 0,
+                "name": "walking-right-foot"
+              }
+            ],
+            "updates": 99,
+            "terrainFootCorrection": true,
+            "basePoseRestoredBeforeGait": true
+          },
+          "composedRootProjectionError": 3.042638354600058e-07
+        }
+      ],
+      "rest": {
+        "lockFeet": true,
+        "rig": {
+          "tail": "walking-tail-pivot",
+          "head": "walking-head-counterbalance",
+          "body": "walking-body-pivot",
+          "robe": "walking-robe-pivot",
+          "arms": [
+            "walking-left-arm",
+            "walking-right-arm"
+          ]
+        },
+        "distance": 4.461439430374441,
+        "moving": false,
+        "geometryAndPaintChanged": false,
+        "phase": 0.013902685075419363,
+        "feet": [
+          {
+            "swing": 0,
+            "side": -1,
+            "pitch": 0,
+            "world": [
+              -4.099732511307594,
+              0.09500000113621354,
+              5.520513334645081
+            ],
+            "local": [
+              -0.22499999217689037,
+              0.09500000113621354,
+              0.20000000018626451
+            ],
+            "contact": true,
+            "lift": 0
+          },
+          {
+            "swing": 0,
+            "side": 1,
+            "pitch": 0,
+            "world": [
+              -4.3382320260165415,
+              0.09500000113621354,
+              5.138914111110756
+            ],
+            "local": [
+              0.22499999217689037,
+              0.09500000113621354,
+              0.20000000018626451
+            ],
+            "contact": true,
+            "lift": 0
+          }
+        ],
+        "frames": 48,
+        "strideLength": 1.65,
+        "weight": 0,
+        "body": {
+          "lean": 0,
+          "bob": 0,
+          "sway": 0
+        },
+        "lift": 0.22
+      },
+      "nativeEvents": [
+        {
+          "type": "pointermove",
+          "x": 97,
+          "trusted": true,
+          "y": 711
+        },
+        {
+          "type": "pointerdown",
+          "x": 97,
+          "trusted": true,
+          "y": 711
+        },
+        {
+          "type": "pointermove",
+          "x": 121,
+          "trusted": true,
+          "y": 696
+        },
+        {
+          "type": "pointerup",
+          "x": 121,
+          "trusted": true,
+          "y": 696
+        }
+      ],
+      "projectionToleranceLogicalPixels": 0.001
+    },
+    {
+      "kind": "layout",
+      "requestedViewport": [
+        390,
+        724
+      ],
+      "actual": {
+        "controls": [
+          {
+            "hit": true,
+            "x": 227,
+            "label": "完整構圖",
+            "top": 119,
+            "height": 44,
+            "left": 227,
+            "right": 295,
+            "width": 68,
+            "bottom": 163,
+            "y": 119
+          },
+          {
+            "hit": true,
+            "x": 300,
+            "label": "回到入口",
+            "top": 119,
+            "height": 44,
+            "left": 300,
+            "right": 368,
+            "width": 68,
+            "bottom": 163,
+            "y": 119
+          },
+          {
+            "hit": true,
+            "x": 373,
+            "label": "比較 3D",
+            "top": 119,
+            "height": 44,
+            "left": 373,
+            "right": 438,
+            "width": 65,
+            "bottom": 163,
+            "y": 119
+          },
+          {
+            "hit": true,
+            "x": 12,
+            "label": "拖曳圓盤行走，也可使用方向鍵或 W A S D。",
+            "top": 538,
+            "height": 146,
+            "left": 12,
+            "right": 158,
+            "width": 146,
+            "bottom": 684,
+            "y": 538
+          },
+          {
+            "hit": true,
+            "x": 192.015625,
+            "label": "走近法輪",
+            "top": 639,
+            "height": 48,
+            "left": 192.015625,
+            "right": 427,
+            "width": 234.984375,
+            "bottom": 687,
+            "y": 639
+          }
+        ],
+        "actorCanvas": {
+          "x": 82.70001220703125,
+          "height": 281.5999755859375,
+          "top": 307.29949951171875,
+          "left": 82.70001220703125,
+          "right": 364.3000183105469,
+          "width": 281.6000061035156,
+          "bottom": 588.8994750976562,
+          "y": 307.29949951171875
+        },
+        "viewport": [
+          447,
+          724
+        ]
+      },
+      "issues": []
+    },
+    {
+      "kind": "layout",
+      "requestedViewport": [
+        844,
+        390
+      ],
+      "actual": {
+        "controls": [
+          {
+            "hit": true,
+            "x": 611,
+            "label": "完整構圖",
+            "top": 12,
+            "height": 44,
+            "left": 611,
+            "right": 681,
+            "width": 70,
+            "bottom": 56,
+            "y": 12
+          },
+          {
+            "hit": true,
+            "x": 688,
+            "label": "回到入口",
+            "top": 12,
+            "height": 44,
+            "left": 688,
+            "right": 758,
+            "width": 70,
+            "bottom": 56,
+            "y": 12
+          },
+          {
+            "hit": true,
+            "x": 765,
+            "label": "比較 3D",
+            "top": 12,
+            "height": 44,
+            "left": 765,
+            "right": 832,
+            "width": 67,
+            "bottom": 56,
+            "y": 12
+          },
+          {
+            "hit": true,
+            "x": 14,
+            "label": "拖曳圓盤行走，也可使用方向鍵或 W A S D。",
+            "top": 237,
+            "height": 128,
+            "left": 14,
+            "right": 142,
+            "width": 128,
+            "bottom": 365,
+            "y": 237
+          },
+          {
+            "hit": true,
+            "x": 600,
+            "label": "走近法輪",
+            "top": 313,
+            "height": 44,
+            "left": 600,
+            "right": 816,
+            "width": 216,
+            "bottom": 357,
+            "y": 313
+          }
+        ],
+        "actorCanvas": {
+          "x": 254.0908203125,
+          "height": 121.875,
+          "top": 209.65420532226562,
+          "left": 254.0908203125,
+          "right": 375.9658203125,
+          "width": 121.875,
+          "bottom": 331.5292053222656,
+          "y": 209.65420532226562
+        },
+        "viewport": [
+          844,
+          390
+        ]
+      },
+      "issues": []
+    },
+    {
+      "kind": "file-origin-ready",
+      "state": {
+        "projectedFoot": {
+          "x": 245,
+          "y": 865
+        },
+        "totalDistance": 0,
+        "sprites": [
+          {
+            "depth": "back",
+            "id": "pillar",
+            "foot": {
+              "pixel": {
+                "x": 470,
+                "y": 722
+              },
+              "id": "pillar-anchor",
+              "x": -4.65625,
+              "y": 0,
+              "z": 4.640388251536718
+            }
+          },
+          {
+            "depth": "back",
+            "id": "wheel",
+            "foot": {
+              "pixel": {
+                "x": 1105,
+                "y": 395
+              },
+              "id": "wheel-anchor",
+              "x": 5.265625,
+              "y": 0.7,
+              "z": -1.8853591687133149
+            }
+          }
+        ],
+        "moving": false,
+        "position": {
+          "pixel": {
+            "x": 245,
+            "y": 865
+          },
+          "id": "entry",
+          "x": -8.171875,
+          "y": 0,
+          "z": 7.800271679964103
+        },
+        "actor": {
+          "projectedFoot": {
+            "x": 245,
+            "y": 865
+          },
+          "art": {
+            "materials": {
+              "generatedTextures": 12,
+              "coastDepthAtlas": null,
+              "clonedMaterials": 13,
+              "landmarkMaterialSlots": 0,
+              "uvlessHeroMeshes": [
+                "overlapping diagonal robe lapel",
+                "underlapping robe collar"
+              ],
+              "grassAverage": "#58b72a",
+              "palette": {
+                "grass": "#58b72a",
+                "ocean": "#087bc8",
+                "shallows": "#24c8da",
+                "freshwater": "#0fa1b1",
+                "road": "#e4b654"
+              },
+              "style": "vivid-sunny-storybook-surfaces",
+              "sharedFurTemplates": 2,
+              "textureObjects": 12,
+              "biomeMaterialSlots": {
+                "islands": 0,
+                "mainland": 0,
+                "south": 0,
+                "harbor": 0
+              },
+              "roughness": "matte fur/cloth/sandstone; softly reflective blue water",
+              "eyeChecks": [
+                {
+                  "sourceTexture": "59bc4328-2de7-45a4-9b24-bd89aefc1a7b",
+                  "changedProtectedPixels": 0,
+                  "role": "fur original paint retained",
+                  "protectedPixels": 524288,
+                  "method": "original face CanvasTexture unchanged; detail modulation masked in face UV window",
+                  "bumpNeutralAtEyes": true
+                }
+              ],
+              "externalAssets": false,
+              "retainedOriginalPaintMaps": 2,
+              "textureMemoryEstimateMiB": 14.7,
+              "allProtectedEyePixelsExact": true,
+              "geometryChanged": false,
+              "replacedMaterialSlots": 37
+            },
+            "characters": {
+              "companion": null,
+              "faces": [
+                {
+                  "eyeStyle": "original solid painted coffee dots",
+                  "faceGeometryAndUVUnchanged": true,
+                  "name": "sculpted continuous cheek-and-chin head",
+                  "originalPaintTexture": "59bc4328-2de7-45a4-9b24-bd89aefc1a7b"
+                }
+              ],
+              "replacements": [
+                {
+                  "reason": "new broad rounded-triangle ear",
+                  "name": "left rounded ear shell"
+                },
+                {
+                  "reason": "new broad rounded-triangle ear",
+                  "name": "recessed rose ear"
+                },
+                {
+                  "reason": "soft rounded inner-ear fur",
+                  "name": "soft ivory inner-ear tuft"
+                },
+                {
+                  "reason": "new broad rounded-triangle ear",
+                  "name": "right rounded ear shell"
+                },
+                {
+                  "reason": "new broad rounded-triangle ear",
+                  "name": "recessed rose ear"
+                },
+                {
+                  "reason": "soft rounded inner-ear fur",
+                  "name": "soft ivory inner-ear tuft"
+                },
+                {
+                  "reason": "compact continuous robe with a round hem",
+                  "name": "continuous folded golden robe"
+                },
+                {
+                  "reason": "collar follows compact torso",
+                  "name": "ivory inner V collar"
+                },
+                {
+                  "reason": "collar follows compact torso",
+                  "name": "overlapping diagonal robe lapel"
+                },
+                {
+                  "reason": "collar follows compact torso",
+                  "name": "underlapping robe collar"
+                },
+                {
+                  "reason": "collar follows compact torso",
+                  "name": "stitched lapel edge"
+                },
+                {
+                  "reason": "short fluffy cat tail with a soft lofted silhouette and rounded end",
+                  "name": "curved tapering ringed tail"
+                },
+                {
+                  "reason": "short bent sleeve, shoulder to abdomen",
+                  "name": "soft tapered robe sleeve"
+                },
+                {
+                  "reason": "short bent sleeve, shoulder to abdomen",
+                  "name": "soft tapered robe sleeve"
+                },
+                {
+                  "reason": "short round paw held before the torso",
+                  "name": "gently folded paw"
+                },
+                {
+                  "reason": "short round paw held before the torso",
+                  "name": "gently folded paw"
+                },
+                {
+                  "reason": "small crease follows raised paw",
+                  "name": "fine paw crease"
+                },
+                {
+                  "reason": "small crease follows raised paw",
+                  "name": "fine paw crease"
+                },
+                {
+                  "reason": "small crease follows raised paw",
+                  "name": "fine paw crease"
+                },
+                {
+                  "reason": "small crease follows raised paw",
+                  "name": "fine paw crease"
+                },
+                {
+                  "reason": "short softly tapered foot",
+                  "name": "small tapered bare foot"
+                },
+                {
+                  "reason": "short softly tapered foot",
+                  "name": "small tapered bare foot"
+                },
+                {
+                  "reason": "toe detail follows short foot",
+                  "name": "rounded toe crease"
+                },
+                {
+                  "reason": "toe detail follows short foot",
+                  "name": "rounded toe crease"
+                },
+                {
+                  "reason": "toe detail follows short foot",
+                  "name": "rounded toe crease"
+                },
+                {
+                  "reason": "toe detail follows short foot",
+                  "name": "rounded toe crease"
+                }
+              ],
+              "standing": {
+                "finite": true,
+                "size": [
+                  1.8443551063537598,
+                  2.4767351832078845,
+                  1.180988589302612
+                ],
+                "triangles": 38744,
+                "vertices": 40617,
+                "min": [
+                  -0.9221775531768799,
+                  0.004999999888241291,
+                  -0.5776038765907288
+                ],
+                "max": [
+                  0.9221775531768799,
+                  2.481735183096126,
+                  0.6033847127118832
+                ],
+                "meshes": 37
+              },
+              "changedMeshCount": 26,
+              "style": "round storybook toy-like kitten proportions",
+              "defaultSourcesUntouched": true
+            }
+          },
+          "composedRootProjectionError": 3.042639491468435e-07,
+          "camera": {
+            "frustum": [
+              -2.5,
+              2.5,
+              2.5,
+              -2.5
+            ],
+            "quaternion": [
+              -0.3826834323650898,
+              0,
+              0,
+              0.9238795325112867
+            ],
+            "position": [
+              -8.171875,
+              13.777922061357856,
+              20.52819374132196
+            ],
+            "fixed": true
+          },
+          "position": [
+            -8.171875,
+            0,
+            7.800271679964103
+          ],
+          "distance": 0,
+          "gait": {
+            "lockFeet": true,
+            "rig": {
+              "tail": "walking-tail-pivot",
+              "head": "walking-head-counterbalance",
+              "body": "walking-body-pivot",
+              "robe": "walking-robe-pivot",
+              "arms": [
+                "walking-left-arm",
+                "walking-right-arm"
+              ]
+            },
+            "distance": 0,
+            "moving": false,
+            "geometryAndPaintChanged": false,
+            "phase": 0.31000000000000005,
+            "feet": [
+              {
+                "swing": 0,
+                "side": -1,
+                "pitch": 0,
+                "world": [
+                  -8.34780599380801,
+                  0.09500000113621354,
+                  8.04455283349796
+                ],
+                "local": [
+                  -0.2249999921768886,
+                  0.09500000113621354,
+                  0.20000000018626451
+                ],
+                "contact": true,
+                "lift": 0
+              },
+              {
+                "swing": 0,
+                "side": 1,
+                "pitch": 0,
+                "world": [
+                  -7.908652156878344,
+                  0.09500000113621354,
+                  7.946349506526038
+                ],
+                "local": [
+                  0.22499999217689037,
+                  0.09500000113621354,
+                  0.20000000018626451
+                ],
+                "contact": false,
+                "lift": 0
+              }
+            ],
+            "frames": 2,
+            "strideLength": 1.65,
+            "weight": 0,
+            "body": {
+              "lean": 0,
+              "bob": 0,
+              "sway": 0
+            },
+            "lift": 0.22
+          },
+          "moving": false,
+          "canvas": {
+            "offset": {
+              "x": -160,
+              "y": -207.517576
+            },
+            "width": 320,
+            "height": 320,
+            "pixelRatio": 1,
+            "displayScale": 0.7682291666666666
+          },
+          "terrainContacts": {
+            "phase": 0.31000000000000005,
+            "feet": [
+              {
+                "terrainHeight": 0,
+                "world": [
+                  -8.347805993808011,
+                  0.09500000113621354,
+                  8.04455283349796
+                ],
+                "normal": [
+                  0,
+                  1,
+                  0
+                ],
+                "contact": true,
+                "clearance": 0,
+                "name": "walking-left-foot"
+              },
+              {
+                "terrainHeight": 0,
+                "world": [
+                  -7.908652156878344,
+                  0.09500000113621354,
+                  7.946349506526038
+                ],
+                "normal": [
+                  0,
+                  1,
+                  0
+                ],
+                "contact": true,
+                "clearance": 0,
+                "name": "walking-right-foot"
+              }
+            ],
+            "updates": 13,
+            "terrainFootCorrection": true,
+            "basePoseRestoredBeforeGait": true
+          },
+          "yaw": 0.22,
+          "projection": {
+            "origin": {
+              "x": 768,
+              "y": 512
+            },
+            "pixelsPerWorldUnit": 64,
+            "pitch": 0.7853981633974483
+          },
+          "kind": "approved single 3D traveller projected over painted terrain",
+          "shadow": {
+            "opacity": 0.24,
+            "softness": 2.4,
+            "resolution": 512,
+            "maximumUpdatesPerSecond": 20,
+            "lastDrawCalls": 37,
+            "terrainReceiver": true,
+            "lastTriangles": 38744,
+            "updates": 2,
+            "worldShadowSettingsUnchanged": true,
+            "actorMeshes": 37,
+            "usesBlob": false,
+            "kind": "actual animated-mesh directional projection",
+            "vertices": 625,
+            "receiverY": 0.008,
+            "sunDirection": [
+              -4,
+              16,
+              6
+            ]
+          },
+          "disposed": false,
+          "render": {
+            "frames": 2,
+            "triangles": 39896,
+            "drawCalls": 38
+          }
+        },
+        "nearWheel": false,
+        "version": "hires-ruin-1",
+        "routeWaypoints": [
+          {
+            "pixel": {
+              "x": 245,
+              "y": 865
+            },
+            "id": "entry",
+            "x": -8.171875,
+            "y": 0,
+            "z": 7.800271679964103
+          },
+          {
+            "pixel": {
+              "x": 325,
+              "y": 805
+            },
+            "id": "trail-bend",
+            "x": -6.921875,
+            "y": 0,
+            "z": 6.4744464652393265
+          },
+          {
+            "pixel": {
+              "x": 470,
+              "y": 770
+            },
+            "id": "pillar-front",
+            "x": -4.65625,
+            "y": 0,
+            "z": 5.70104842331654
+          },
+          {
+            "pixel": {
+              "x": 595,
+              "y": 715
+            },
+            "id": "pillar-right",
+            "x": -2.703125,
+            "y": 0,
+            "z": 4.485708643152162
+          },
+          {
+            "pixel": {
+              "x": 490,
+              "y": 635
+            },
+            "id": "pillar-behind",
+            "x": -4.34375,
+            "y": 0,
+            "z": 2.7179416901857922
+          },
+          {
+            "pixel": {
+              "x": 360,
+              "y": 660
+            },
+            "id": "pillar-left",
+            "x": -6.375000000000001,
+            "y": 0,
+            "z": 3.2703688629877825
+          },
+          {
+            "pixel": {
+              "x": 440,
+              "y": 770
+            },
+            "id": "pillar-front-again",
+            "x": -5.125,
+            "y": 0,
+            "z": 5.70104842331654
+          },
+          {
+            "pixel": {
+              "x": 595,
+              "y": 715
+            },
+            "id": "pillar-right-again",
+            "x": -2.703125,
+            "y": 0,
+            "z": 4.485708643152162
+          },
+          {
+            "pixel": {
+              "x": 580,
+              "y": 620
+            },
+            "id": "clearing",
+            "x": -2.9375,
+            "y": 0,
+            "z": 2.386485386504598
+          },
+          {
+            "pixel": {
+              "x": 645,
+              "y": 515
+            },
+            "id": "stairs-bottom",
+            "x": -1.921875,
+            "y": 0,
+            "z": 0.06629126073623884
+          },
+          {
+            "pixel": {
+              "x": 718,
+              "y": 452
+            },
+            "id": "stairs-middle",
+            "x": -0.7812499999999999,
+            "y": 0.263850940266235,
+            "z": -1.061974274458542
+          },
+          {
+            "pixel": {
+              "x": 810,
+              "y": 400
+            },
+            "id": "stairs-top",
+            "x": 0.65625,
+            "y": 0.7,
+            "z": -1.7748737341529164
+          },
+          {
+            "pixel": {
+              "x": 942,
+              "y": 415
+            },
+            "id": "terrace",
+            "x": 2.71875,
+            "y": 0.7,
+            "z": -1.4434174304717222
+          },
+          {
+            "pixel": {
+              "x": 1105,
+              "y": 420
+            },
+            "id": "wheel-front",
+            "x": 5.265625,
+            "y": 0.7000000000000001,
+            "z": -1.3329319959113242
+          }
+        ],
+        "ready": true,
+        "source": {
+          "assetKinds": {
+            "pillar": "embedded data URL",
+            "terrain": "embedded data URL",
+            "wheel": "embedded data URL"
+          },
+          "newPurposeDrawnModules": true,
+          "nativeSizes": {
+            "pillar": [
+              1254,
+              1254
+            ],
+            "terrain": [
+              1536,
+              1024
+            ],
+            "wheel": [
+              1254,
+              1254
+            ]
+          }
+        },
+        "view": {
+          "width": 1180,
+          "height": 820,
+          "x": 0,
+          "scale": 0.7682291666666666,
+          "y": 16.666666666666686
+        },
+        "surface": {
+          "x": -8.171875,
+          "height": 0,
+          "walkable": true,
+          "normal": {
+            "x": 0,
+            "y": 1,
+            "z": 0
+          },
+          "surfaceId": "lower-clearing",
+          "gradient": {
+            "x": 0,
+            "z": 0
+          },
+          "slope": 0,
+          "z": 7.800271679964103
+        },
+        "joystick": {
+          "x": 0,
+          "magnitude": 0,
+          "y": 0,
+          "active": false
+        },
+        "terrain": {
+          "maxSlope": 0.42,
+          "maxStep": 0.35,
+          "coordinateSpace": "world-XZ-height-H",
+          "heightGrid": {
+            "originX": -13,
+            "minHeight": 0,
+            "originZ": -11,
+            "stepZ": 0.06990881458966565,
+            "maxHeight": 0.7,
+            "stepX": 0.06989247311827956,
+            "rows": 330,
+            "columns": 373
+          },
+          "blockedRegionCount": 2,
+          "footRadius": 0.32,
+          "boundarySegmentCount": 27,
+          "projection": {
+            "origin": {
+              "u": 768,
+              "v": 512
+            },
+            "basisZ": [
+              0,
+              45.25483399593904
+            ],
+            "basisHeight": [
+              0,
+              -45.254833995939045
+            ],
+            "basisX": [
+              64,
+              0
+            ]
+          },
+          "groundRegionCount": 3
+        },
+        "blocked": false
+      },
+      "origin": "file://"
+    },
+    {
+      "kind": "file-origin-normal-TLS-native-keyboard",
+      "before": {
+        "pixel": {
+          "x": 245,
+          "y": 865
+        },
+        "id": "entry",
+        "x": -8.171875,
+        "y": 0,
+        "z": 7.800271679964103
+      },
+      "after": {
+        "pixel": {
+          "x": 245,
+          "y": 865
+        },
+        "id": "entry",
+        "x": -5.154674999999995,
+        "y": 0,
+        "z": 7.800271679964103
+      },
+      "totalDistance": 3.017200000000005,
+      "gait": {
+        "lockFeet": true,
+        "rig": {
+          "tail": "walking-tail-pivot",
+          "head": "walking-head-counterbalance",
+          "body": "walking-body-pivot",
+          "robe": "walking-robe-pivot",
+          "arms": [
+            "walking-left-arm",
+            "walking-right-arm"
+          ]
+        },
+        "distance": 3.017200000000005,
+        "moving": false,
+        "geometryAndPaintChanged": false,
+        "phase": 0.13860606060606395,
+        "feet": [
+          {
+            "swing": 0,
+            "side": -1,
+            "pitch": 0,
+            "world": [
+              -4.954675004905196,
+              0.09500000113621354,
+              8.025271676666742
+            ],
+            "local": [
+              -0.22499999217689126,
+              0.09500000113621354,
+              0.20000000018626451
+            ],
+            "contact": true,
+            "lift": 0
+          },
+          {
+            "swing": 0,
+            "side": 1,
+            "pitch": 0,
+            "world": [
+              -4.954674994722264,
+              0.09500000113621354,
+              7.575271692312961
+            ],
+            "local": [
+              0.22499999217689037,
+              0.09500000113621354,
+              0.20000000018626451
+            ],
+            "contact": false,
+            "lift": 0
+          }
+        ],
+        "frames": 24,
+        "strideLength": 1.65,
+        "weight": 0,
+        "body": {
+          "lean": 0,
+          "bob": 0,
+          "sway": 0
+        },
+        "lift": 0.22
+      },
+      "events": [
+        {
+          "type": "keydown",
+          "trusted": true,
+          "code": "ArrowRight"
+        },
+        {
+          "type": "keyup",
+          "trusted": true,
+          "code": "ArrowRight"
+        }
+      ],
+      "remoteResources": [
+        {
+          "responseEnd": 410,
+          "url": "https://sutra-zen.github.io/game3D/journey.js?v=joy-walk-game-1",
+          "duration": 268
+        },
+        {
+          "responseEnd": 433,
+          "url": "https://sutra-zen.github.io/game3D/joystick.js?v=joy-walk-world-1",
+          "duration": 291
+        },
+        {
+          "responseEnd": 464,
+          "url": "https://sutra-zen.github.io/game3D/vendor/three.module.min.js",
+          "duration": 322
+        },
+        {
+          "responseEnd": 411,
+          "url": "https://sutra-zen.github.io/game3D/art-study/characters.js?v=joy-walk-world-1",
+          "duration": 264
+        },
+        {
+          "responseEnd": 411,
+          "url": "https://sutra-zen.github.io/game3D/kitten.js?v=dot-eyes-1",
+          "duration": 264
+        },
+        {
+          "responseEnd": 462,
+          "url": "https://sutra-zen.github.io/game3D/art-study/materials.js?v=joy-walk-world-1",
+          "duration": 315
+        },
+        {
+          "responseEnd": 556,
+          "url": "https://sutra-zen.github.io/game3D/art-study/actor-shadow.js?v=joy-walk-world-1",
+          "duration": 409
+        },
+        {
+          "responseEnd": 496,
+          "url": "https://sutra-zen.github.io/game3D/walk-cycle.js?v=joy-walk-world-1",
+          "duration": 348
+        },
+        {
+          "responseEnd": 555,
+          "url": "https://sutra-zen.github.io/play/collection/store.js?v=joy-walk-game-1",
+          "duration": 144
+        },
+        {
+          "responseEnd": 558,
+          "url": "https://sutra-zen.github.io/play/collection/catalog.js?v=joy-walk-game-1",
+          "duration": 147
+        },
+        {
+          "responseEnd": 576,
+          "url": "https://sutra-zen.github.io/play/route/eligibility.js?v=joy-walk-game-1",
+          "duration": 165
+        },
+        {
+          "responseEnd": 597,
+          "url": "https://sutra-zen.github.io/play/story/store.js?v=joy-walk-game-1",
+          "duration": 186
+        },
+        {
+          "responseEnd": 618,
+          "url": "https://sutra-zen.github.io/play/story/pending.js?v=joy-walk-game-1",
+          "duration": 207
+        },
+        {
+          "responseEnd": 636,
+          "url": "https://sutra-zen.github.io/play/story/flow.js?v=joy-walk-game-1",
+          "duration": 225
+        },
+        {
+          "responseEnd": 665,
+          "url": "https://sutra-zen.github.io/play/worldmap-v4/data.js?v=joy-walk-game-1",
+          "duration": 254
+        },
+        {
+          "responseEnd": 732,
+          "url": "https://sutra-zen.github.io/game3D/vendor/three.core.min.js",
+          "duration": 262
+        },
+        {
+          "responseEnd": 650,
+          "url": "https://sutra-zen.github.io/play/collection/migrations.js?v=joy-walk-game-1",
+          "duration": 94
+        },
+        {
+          "responseEnd": 658,
+          "url": "https://sutra-zen.github.io/play/route/data.js?v=joy-walk-game-1",
+          "duration": 82
+        },
+        {
+          "responseEnd": 687,
+          "url": "https://sutra-zen.github.io/play/story/data.js?v=joy-walk-game-1",
+          "duration": 90
+        },
+        {
+          "responseEnd": 731,
+          "url": "https://sutra-zen.github.io/play/story/handoff.js?v=joy-walk-game-1",
+          "duration": 94
+        },
+        {
+          "responseEnd": 731,
+          "url": "https://sutra-zen.github.io/play/visual-v2/network-data.js?v=joy-walk-game-1",
+          "duration": 65
+        },
+        {
+          "responseEnd": 1006,
+          "url": "https://sutra-zen.github.io/game3D/joystick.css?v=joy-walk-world-1",
+          "duration": 72
+        }
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "/tmp/hires-ruin-webkit/local-initial.png",
+      "sha256": "15fccc8d9472b172dae2fe76557f021c0788a4cf7ac9b5cc99f443d625b29324",
+      "viewport": [
+        1180,
+        820
+      ]
+    },
+    {
+      "file": "/tmp/hires-ruin-webkit/local-1180x820.png",
+      "sha256": "bec350931f77367f53d296dee6f62ee9c09773598415baf806985f74173a4540",
+      "viewport": [
+        1180,
+        820
+      ]
+    },
+    {
+      "file": "/tmp/hires-ruin-webkit/local-native-step.png",
+      "sha256": "aba3bfedb8c6ca7c200983316eca0d73371fb0167abb1301768fc7d323f4990b",
+      "viewport": [
+        1180,
+        820
+      ]
+    },
+    {
+      "file": "/tmp/hires-ruin-webkit/local-stopped.png",
+      "sha256": "28f37d6898e91c6cc2b3b8af7dca54eaf316408cbd7ad4bff2d70989e8ba354c",
+      "viewport": [
+        1180,
+        820
+      ]
+    },
+    {
+      "file": "/tmp/hires-ruin-webkit/local-390x724.png",
+      "sha256": "3802c48941e50ceec65443bcb4b36808776c69f41d5f39c4b3675d87fd89b17f",
+      "viewport": [
+        447,
+        724
+      ]
+    },
+    {
+      "file": "/tmp/hires-ruin-webkit/local-844x390.png",
+      "sha256": "34c42a9c3d477f4f015a6a8779ce1b1104adfe78400648b4ef8c97034babd782",
+      "viewport": [
+        844,
+        390
+      ]
+    },
+    {
+      "file": "/tmp/hires-ruin-webkit/file-initial.png",
+      "sha256": "15fccc8d9472b172dae2fe76557f021c0788a4cf7ac9b5cc99f443d625b29324",
+      "viewport": [
+        1180,
+        820
+      ]
+    },
+    {
+      "file": "/tmp/hires-ruin-webkit/file-after-keyboard.png",
+      "sha256": "06e65c8bfa3b5dcea9f3e58fc0de5ba8d18ecfbc48a7b43381b203c9f8136780",
+      "viewport": [
+        1180,
+        820
+      ]
+    }
+  ],
+  "sameOriginProgressUnchanged": true,
+  "sourceStable": true,
+  "downloadFileStable": true,
+  "browserClosed": true
+}
