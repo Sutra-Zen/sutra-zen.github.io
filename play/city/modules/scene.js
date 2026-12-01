@@ -1,8 +1,8 @@
-import { createMapCamera } from '../../worldmap-v4/camera.js?v=integrated-game-1';
-import { MODULES, BASE_PLINTH, WORLD } from './catalog.js?v=integrated-game-1';
-import {CITY_NPCS,cityGrowthStage,cityNpcPosition} from './growth.js?v=integrated-game-1';
-import { MODULE_UI as T } from './text.js?v=integrated-game-1';
-import { CITY_MODULE_ART } from './art.js?v=integrated-game-1';
+import { createMapCamera } from '../../worldmap-v4/camera.js?v=joy-walk-game-1';
+import { MODULES, BASE_PLINTH, WORLD } from './catalog.js?v=joy-walk-game-1';
+import {CITY_NPCS,cityGrowthStage,cityNpcPosition} from './growth.js?v=joy-walk-game-1';
+import { MODULE_UI as T } from './text.js?v=joy-walk-game-1';
+import { CITY_MODULE_ART } from './art.js?v=joy-walk-game-1';
 
 const escape = value => String(value ?? '').replace(/[&<>"']/g, character =>
   ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[character]));

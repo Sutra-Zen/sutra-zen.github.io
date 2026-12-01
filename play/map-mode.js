@@ -34,7 +34,7 @@ export function setMapMode(mode){
 
 export function getMapURL(mode=getMapMode()){
  if(!valid(mode))throw new TypeError('Unknown game map mode.');
- return new URL(mode==='3d'?'../game3D/?v=integrated-world-1':'../game/?v=integrated-game-1#map',import.meta.url).href;
+ return new URL(mode==='3d'?'../game3D/?v=joy-walk-world-1':'../game/?v=joy-walk-game-1#map',import.meta.url).href;
 }
 
 // An explicit choice in another tab also updates the current document's links.

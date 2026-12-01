@@ -1,0 +1,33 @@
+{
+  "result": "pass",
+  "method": "Offline actual WebKit screenshot visual inspection and PIL crop pixel counts; no additional browser/GPU session",
+  "inspected": [
+    "3d-initial.png",
+    "3d-native-step.png",
+    "3d-844x390.png",
+    "3d-390x724.png"
+  ],
+  "findings": [
+    "Existing single robed dot-eye kitten remains readable, with preserved round face, nose and robe.",
+    "Native walking screenshot visibly separates the swinging foot from the planted sole; original scene hierarchy and actual shadows remain.",
+    "Both front-facing initial views show gold collar/lapel surfaces; no UV-less pure-black chest panels are visible."
+  ],
+  "pixelChecks": [
+    {
+      "file": "3d-initial.png",
+      "robePixelCrop": [
+        555,
+        430,
+        629,
+        477
+      ],
+      "exactBlackPixels": 0,
+      "nearBlackPixelsBelow8": 0,
+      "pixels": 3478
+    }
+  ],
+  "physicalSafari": false,
+  "installedPWA": false,
+  "actualWindowBlur": "Not exercised; container has no xdotool or wmctrl and no focus workaround was added.",
+  "sourceMixedReportSHA256": "6063b6eabda643def6b40dd145536744fde1b34c24fe7ad11678078be42d2236"
+}

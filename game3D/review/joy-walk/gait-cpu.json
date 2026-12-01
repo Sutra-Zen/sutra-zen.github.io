@@ -1,0 +1,41 @@
+{
+  "result": "pass",
+  "engine": "Node CPU only; no WebGL renderer or physical Safari",
+  "sourceSHA256": {
+    "game3D/walk-cycle.js": "48417d06a398725519d885e80a8de460385c88456f85d3911761b57653190e34",
+    "game3D/kitten.js": "e9984f413b428fa4d0b9610a916ed1cda5251bca169f4cc912b07fc96bcf5345",
+    "game3D/art-study/characters.js": "a53c221731e1ff23e624bd5bff6c4cedb1358e23791536ec258cc62394d48d0d",
+    "game3D/exploration.js": "010ab90aa59041104d78e5949b7d197a408424aa36d8c6e4922e56ffd0529fe5"
+  },
+  "originalMeshes": 37,
+  "originalTriangles": 38744,
+  "geometryReferencesUnchanged": true,
+  "positionsAndUVByteExact": true,
+  "materialAndPaintReferencesUnchanged": true,
+  "attentionRotationsPreserved": true,
+  "poseSamples": 200,
+  "contactStates": [
+    "CS",
+    "CC",
+    "SC"
+  ],
+  "peakLift": 0.22,
+  "minSoleY": 0.004999999888241291,
+  "simulatedWalkingFrames": 240,
+  "stanceSamples": 278,
+  "maxStanceWorldDrift": 2.5121479338940403e-15,
+  "resetCycles": 1000,
+  "maxRestMatrixError": 2.220446049250313e-16,
+  "waterBlocked": {
+    "x": 0,
+    "y": 0,
+    "z": 0,
+    "moved": false,
+    "blocked": true,
+    "distance": 0,
+    "steps": 8,
+    "phaseUnchanged": true,
+    "settlesToExactRest": true
+  },
+  "scope": "Only game3D/walk-cycle.js added by this agent; parent integrations are separate."
+}

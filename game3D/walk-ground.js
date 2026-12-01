@@ -1,4 +1,4 @@
-import {createWorldGeography} from './art-study/world-environment.js?v=integrated-world-1';
+import {createWorldGeography} from './art-study/world-environment.js?v=joy-walk-world-1';
 
 // Walking uses existing shore holes and the actual discrete bridge planks.
 // A separate sampler keeps decoration/roof triangles out of the walking floor.

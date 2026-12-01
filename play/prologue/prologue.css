@@ -1,7 +1,14 @@
 /* This overlay uses the existing title's cat artwork; no image is replaced. */
 .game-prologue{position:absolute;z-index:25;inset:0;overflow:hidden;isolation:isolate;color:#fff5da;background:linear-gradient(180deg,#27271ee0,#30291bc9 35%,#30291bce 70%,#20241ce8);font-family:"Noto Serif TC","Songti TC","PingFang TC",serif;touch-action:auto}
 .game-prologue[hidden]{display:none!important}
+.game-prologue [hidden]{display:none!important}
 .is-prologue-active .game-title-paper{visibility:hidden!important;pointer-events:none!important}
+.prologue-start-gate{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;padding:calc(24px + env(safe-area-inset-top,0px)) calc(24px + env(safe-area-inset-right,0px)) calc(24px + env(safe-area-inset-bottom,0px)) calc(24px + env(safe-area-inset-left,0px));text-align:center;overflow-y:auto}
+.prologue-start-title{margin:0;max-width:100%;color:#fff8e7;font:700 clamp(27px,4vw,45px)/1.4 "Noto Serif TC","Songti TC",serif;letter-spacing:.06em;text-wrap:balance;text-shadow:0 2px 8px #071d25}
+.game-prologue .prologue-start,.game-prologue .prologue-read{min-height:52px;max-width:100%;padding:12px 32px;border:1px solid #b9eeed;border-radius:13px;background:#163b48ed;color:#ddffff;font:700 20px/1.4 "PingFang TC","Microsoft JhengHei",sans-serif;box-shadow:0 5px 24px #071d2566;cursor:pointer;touch-action:manipulation}
+.game-prologue .prologue-start:is(:hover,:active){background:#285d69}.game-prologue .prologue-start:disabled{opacity:.65;cursor:wait}
+.game-prologue .prologue-start:focus-visible,.game-prologue .prologue-read:focus-visible{outline:3px solid #a4fff1;outline-offset:4px}
+.game-prologue .prologue-read{font-size:16px;background:#163b4877;box-shadow:none}.prologue-start-notice{margin:0;max-width:28em;color:#f2f5ed;font:400 16px/1.6 "PingFang TC","Microsoft JhengHei",sans-serif;text-wrap:pretty}
 .prologue-viewport{position:absolute;top:calc(26px + env(safe-area-inset-top,0px));bottom:calc(82px + env(safe-area-inset-bottom,0px));left:0;right:0;overflow:hidden;mask-image:linear-gradient(transparent,#000 8%,#000 91%,transparent);-webkit-mask-image:linear-gradient(transparent,#000 8%,#000 91%,transparent)}
 .prologue-copy{position:absolute;top:0;left:0;right:0;width:min(860px,calc(100% - 48px));margin:0 auto;transform:translateY(calc(100vh + 24px));will-change:transform;font-size:clamp(20px,2.15vw,31px);line-height:1.9;letter-spacing:.045em;text-align:center;text-wrap:pretty;text-shadow:0 2px 6px #080d07,0 0 18px #1a2114;user-select:text}
 .prologue-copy p{margin:0 0 1.65em;white-space:pre-line}.prologue-copy p:last-child{margin-bottom:0}

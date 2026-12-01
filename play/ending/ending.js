@@ -1,4 +1,4 @@
-import {EVENT_BY_ID, ENDING_EVENTS} from '../story/handoff.js?v=integrated-game-1';
+import {EVENT_BY_ID, ENDING_EVENTS} from '../story/handoff.js?v=joy-walk-game-1';
 
 // Presentation only: the caller owns all durable checkpoints and achievements.
 export const ENDING_CRAWL_IDS = Object.freeze([
@@ -18,7 +18,7 @@ const getEvent = id => EVENT_BY_ID instanceof Map ? EVENT_BY_ID.get(id) : EVENT_
 const paragraphList = id => String(getEvent(id)?.text || '').split(/\n[ \t]*\n/).filter(Boolean);
 
 export function initializeJourneyEnding({host=document.body,onCheckpoint,onComplete,onShelf}={}) {
- const styleURL=new URL('./ending.css?v=integrated-game-1',import.meta.url).href;
+ const styleURL=new URL('./ending.css?v=joy-walk-game-1',import.meta.url).href;
  if(![...document.querySelectorAll('link[rel=stylesheet]')].some(n=>n.href===styleURL)) {
   const link=document.createElement('link');link.rel='stylesheet';link.href=styleURL;document.head.append(link);
  }

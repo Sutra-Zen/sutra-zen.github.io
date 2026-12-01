@@ -1,7 +1,7 @@
-import {STORY_ACTORS,STORY_SCENES,STORY_UI as T,canonicalStoryId} from './data.js?v=integrated-game-1';
-import {storyStore} from './store.js?v=integrated-game-1';
-import {pendingStory} from './pending.js?v=integrated-game-1';
-import {renderSprite} from '../city/modules/scene.js?v=integrated-game-1';
+import {STORY_ACTORS,STORY_SCENES,STORY_UI as T,canonicalStoryId} from './data.js?v=joy-walk-game-1';
+import {storyStore} from './store.js?v=joy-walk-game-1';
+import {pendingStory} from './pending.js?v=joy-walk-game-1';
+import {renderSprite} from '../city/modules/scene.js?v=joy-walk-game-1';
 
 export function initializeStoryDialogue({host,onAction,onClose,onDismiss,onScene,getCompletionFeedback}={}){
  if(!host)throw Error('Missing story dialogue host.');
