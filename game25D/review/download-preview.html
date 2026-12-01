@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#204e50">
+  <title>法輪遺跡・2.5D 構圖樣板｜SutraZen</title>
+  <style>
+:root{font-family:system-ui,-apple-system,"Noto Sans TC",sans-serif;color:#fff9df;background:#204e50;color-scheme:dark;--painted-safe-top:env(safe-area-inset-top,0px);--painted-safe-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}body{margin:0;overflow:hidden}button,a{-webkit-tap-highlight-color:transparent}button,a{font:inherit;touch-action:manipulation}button:focus-visible,a:focus-visible{outline:3px solid #9feee4;outline-offset:3px}button,a{min-height:44px;border:1px solid #b8e2d5;border-radius:12px;background:#244f50ed;color:#fffbe8;padding:9px 13px;text-decoration:none;cursor:pointer}button:hover,a:hover{background:#356968}button:disabled{cursor:default;opacity:.65}button[hidden],[hidden]{display:none!important}
+#painted-stage{position:relative;width:100%;height:100dvh;min-height:300px;overflow:hidden;isolation:isolate;background:#167ca2;touch-action:auto}#painted-stage:focus{outline:none}
+#painted-stage::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,#2d9da9,#146d97);z-index:-1}
+#painted-world{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform;overflow:hidden;pointer-events:none}
+.painted-background,.painted-occluder{position:absolute;inset:0;background-repeat:no-repeat;background-size:1672px 941px}
+.painted-background{z-index:0}.painted-occluder{pointer-events:none}#painted-foreground{position:absolute;inset:0;pointer-events:none}
+#painted-actor{position:absolute;width:0;height:0;z-index:2;pointer-events:none;will-change:transform}#painted-actor canvas{position:absolute;display:block;pointer-events:none}
+.painted-heading{position:absolute;top:calc(12px + var(--painted-safe-top));left:max(12px,env(safe-area-inset-left,0px));max-width:min(390px,calc(100vw - 28px));padding:12px 18px;border-radius:16px;background:#163d3cd9;border:1px solid #c2dfc499;box-shadow:0 8px 24px #17393224;backdrop-filter:blur(8px);pointer-events:none}
+.painted-heading p{margin:0;font-size:13px;line-height:1.55;letter-spacing:.04em}.painted-heading h1{font-size:25px;line-height:1.3;margin:2px 0 4px;font-weight:700}.painted-heading #painted-task{font-size:15px;letter-spacing:0}
+.painted-views{position:absolute;top:calc(12px + var(--painted-safe-top));right:max(12px,env(safe-area-inset-right,0px));display:flex;gap:7px}.painted-views button,.painted-views a{background:#fff8e9ed;color:#234e4b;border-color:#faf1d7;font-size:14px}
+.painted-interaction{position:absolute;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(20px + var(--painted-safe-bottom));width:min(280px,calc(100vw - 210px));min-width:165px;padding:12px 14px;border:1px solid #c7e5d08c;border-radius:16px;background:#1d4748e8;box-shadow:0 8px 24px #17393230;backdrop-filter:blur(8px)}
+.painted-interaction p{margin:0 0 9px;font-size:14px;line-height:1.5}.painted-interaction button{width:100%;min-height:48px;background:#9fe1d5;color:#163f40;font-weight:700;border-color:#c3eee0}.painted-interaction button:disabled{background:#537e76;color:#e9f4df}
+.painted-provenance{position:absolute;bottom:calc(3px + var(--painted-safe-bottom));left:50%;transform:translateX(-50%);margin:0;max-width:calc(100vw - 24px);padding:2px 8px;background:#163e3bbd;border-radius:5px;color:#fff4dc;font-size:11px;line-height:1.4;text-align:center;pointer-events:none;white-space:nowrap}
+#painted-movement{position:absolute;left:max(20px,env(safe-area-inset-left,0px));bottom:calc(32px + var(--painted-safe-bottom));width:154px;height:154px;z-index:5}#painted-movement .sz-joystick{position:relative;inset:auto;width:100%;height:100%}
+#painted-loading{position:absolute;inset:0;display:grid;place-content:center;background:#204e50f5;text-align:center;padding:24px;z-index:10}#painted-loading p{font-size:18px}#painted-loading a{display:inline-flex;align-items:center;justify-content:center;margin:8px}
+@media(max-width:650px){.painted-heading{top:calc(9px + var(--painted-safe-top));left:9px;padding:9px 13px;max-width:calc(100vw - 18px)}.painted-heading h1{font-size:22px}.painted-heading p{font-size:11px}.painted-heading #painted-task{font-size:13px}.painted-views{top:calc(119px + var(--painted-safe-top));right:9px;gap:5px}.painted-views button,.painted-views a{font-size:12px;padding:8px 9px;min-height:44px}.painted-interaction{right:9px;bottom:calc(27px + var(--painted-safe-bottom));width:calc(100vw - 190px);min-width:170px;padding:9px 10px}.painted-interaction p{font-size:12px}.painted-interaction button{font-size:14px}.painted-provenance{font-size:10px;white-space:normal;width:calc(100vw - 18px)}#painted-movement{left:12px;bottom:calc(40px + var(--painted-safe-bottom));width:146px;height:146px}}
+@media(max-height:520px) and (min-width:651px){.painted-heading{padding:7px 12px}.painted-heading h1{font-size:20px}.painted-heading p{font-size:11px}.painted-heading #painted-task{font-size:12px}.painted-views button,.painted-views a{font-size:12px;padding:7px 10px}#painted-movement{left:14px;bottom:calc(25px + var(--painted-safe-bottom));width:128px;height:128px}.painted-interaction{bottom:calc(24px + var(--painted-safe-bottom));width:240px;padding:8px 11px}.painted-interaction p{font-size:12px;margin-bottom:5px}.painted-interaction button{min-height:44px}.painted-provenance{font-size:10px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+
+</style>
+  <script type="importmap">{"imports":{"three":"https://sutra-zen.github.io/game3D/vendor/three.module.min.js"}}</script>
+  <script type="module">
+import * as THREE from 'three';
+import {createKitten} from 'https://sutra-zen.github.io/game3D/kitten.js?v=dot-eyes-1';
+import {applyArtCharacters} from 'https://sutra-zen.github.io/game3D/art-study/characters.js?v=joy-walk-world-1';
+import {applyArtMaterials} from 'https://sutra-zen.github.io/game3D/art-study/materials.js?v=joy-walk-world-1';
+import {createActorShadow} from 'https://sutra-zen.github.io/game3D/art-study/actor-shadow.js?v=joy-walk-world-1';
+import {createWalkCycle} from 'https://sutra-zen.github.io/game3D/walk-cycle.js?v=joy-walk-world-1';
+import {createJoystick} from 'https://sutra-zen.github.io/game3D/joystick.js?v=joy-walk-world-1';
+import {journeyFor} from 'https://sutra-zen.github.io/game3D/journey.js?v=joy-walk-game-1';
+import {RUIN_CONFIG as C,solveRuinMotion,isWalkable,routeWaypoints} from 'data:text/javascript;base64,Ly8gUHJvdmlzaW9uYWwgMi41RCBncm91bmQgb3ZlciB0aGUgb3JpZ2luYWwgMkQgYXRsYXMsIG5vdCB0aGUgbWlzc2luZyBzdGFuZGFsb25lCi8vIHN0b25lLXdoZWVsIGF0dGFjaG1lbnQuIEFsbCBnZW9tZXRyeSBiZWxvdyBpcyBDUk9QLUxPQ0FMIFNPVVJDRSBQSVhFTFMuCi8vIE9ubHkgdGhlIG5hcnJvdyBzdG9uZS1wYXRoIGZvb3RwcmludCBpcyBvZmZlcmVkIGFzIHdhbGthYmxlLiBHcm91bmQgaGlkZGVuCi8vIGJlaGluZCB0aGUgbGVmdCBwaWxsYXIgaXMgYW4gZXhwbGljaXQgY29uc2VydmF0aXZlIGluZmVyZW5jZSBmb3IgdGhpcyBkZW1vLgpjb25zdCBwb2ludCA9ICh4LCB5LCBpZCkgPT4gT2JqZWN0LmZyZWV6ZSh7eCwgeSwgLi4uKGlkID8ge2lkfSA6IHt9KX0pOwpjb25zdCBwb2x5Z29uID0gdmVydGljZXMgPT4gT2JqZWN0LmZyZWV6ZSh2ZXJ0aWNlcy5tYXAodiA9PiBPYmplY3QuZnJlZXplKHYpKSk7CmNvbnN0IHJlZ2lvbiA9IChpZCwgdmVydGljZXMpID0+IE9iamVjdC5mcmVlemUoe2lkLCBwb2x5Z29uOnBvbHlnb24odmVydGljZXMpfSk7Cgpjb25zdCBsZWZ0UGlsbGFyRm9vdHByaW50ID0gcG9seWdvbihbWzE0MiwxNTBdLFsxNTgsMTQ5XSxbMTY0LDE1NF0sWzE1OCwxNjBdLFsxNDAsMTU5XSxbMTM3LDE1NF1dKTsKY29uc3Qgd2Fsa2FibGVQb2x5Z29ucyA9IE9iamVjdC5mcmVlemUoWwogIHJlZ2lvbignc291dGgtc3RvbmUtYXBwcm9hY2gnLCBbWzc4LDE2NV0sWzExMCwxNTRdLFsxMzIsMTUzXSxbMTQyLDE1N10sWzE3MiwxNTddLFsxNzcsMTY1XSxbMTY4LDE3Nl0sWzEzMywxNzhdLFsxMTEsMTc0XSxbODksMTgyXSxbNzcsMTc1XV0pLAogIHJlZ2lvbignd2VzdC1waWxsYXItcGFzc2FnZScsIFtbMTI0LDEzMl0sWzEzOSwxMzBdLFsxNDYsMTQwXSxbMTQzLDE1OV0sWzEzNiwxNjldLFsxMjIsMTYzXV0pLAogIHJlZ2lvbignaW5mZXJyZWQtZ3JvdW5kLWJlaGluZC1waWxsYXInLCBbWzEyOSwxMjZdLFsxNTksMTI3XSxbMTc1LDEzMl0sWzE3OCwxNDRdLFsxNjksMTUxXSxbMTM3LDE0OV0sWzEyNSwxNDNdXSksCiAgcmVnaW9uKCdlYXN0LXBpbGxhci1wYXNzYWdlJywgW1sxNjMsMTMzXSxbMTc2LDEzM10sWzE3OCwxNTNdLFsxNzQsMTcwXSxbMTY0LDE3Ml0sWzE2MSwxNTddXSksCl0pOwpjb25zdCBibG9ja2VkUG9seWdvbnMgPSBPYmplY3QuZnJlZXplKFsKICBPYmplY3QuZnJlZXplKHtpZDonbGVmdC1waWxsYXItZm9vdHByaW50JywgcG9seWdvbjpsZWZ0UGlsbGFyRm9vdHByaW50fSksCiAgcmVnaW9uKCd3aGVlbC1hbmQtc3RvbmUtcGVkZXN0YWwnLCBbWzE3OSwxNDRdLFsyMTUsMTQ0XSxbMjI0LDE1N10sWzIxOSwxNjVdLFsxNzUsMTY2XSxbMTc0LDE1Nl1dKSwKICAvLyBUaGlzIGJyb2FkIGV4Y2x1c2lvbiBpbmNsdWRlcyB0aGUgcGFpbnRlZCByb29mOyBubyB3YWxrIHJvdXRlIGNyb3NzZXMgaXQuCiAgcmVnaW9uKCdpbm4tcm9vZi1hbmQtYnVpbGRpbmcnLCBbWzE1OCwxNzRdLFsyMjIsMTYyXSxbMjkxLDE3N10sWzMzOSwxNzldLFszNTYsMjAwXSxbMzQxLDIzMV0sWzE1MSwyMzBdLFsxMzQsMjAyXV0pLAogIHJlZ2lvbignd2VzdGVybi1wb25kJywgW1swLDEyXSxbNzIsMjRdLFsxMDcsNjddLFs5NSwxMDZdLFs1NSwxMzRdLFswLDE1MF1dKSwKICByZWdpb24oJ3NvdXRoZXJuLXNlYScsIFtbMCwyNDZdLFsyNTAsMjUyXSxbNTA0LDI0Nl0sWzUwNCwyODRdLFswLDI4NF1dKSwKXSk7CmNvbnN0IHBpbGxhck9jY2x1ZGVycyA9IE9iamVjdC5mcmVlemUoWwogIE9iamVjdC5mcmVlemUoewogICAgaWQ6J2xlZnQtYnJva2VuLXBpbGxhcicsCiAgICBwb2x5Z29uOnBvbHlnb24oW1sxNDMsMTE2XSxbMTU1LDExM10sWzE2MCwxMjBdLFsxNjAsMTQ5XSxbMTU0LDE1Nl0sWzE0MSwxNTNdLFsxNDAsMTIxXV0pLAogICAgZm9vdEJhc2VZOjE1NiwKICAgIGZvb3RwcmludDpsZWZ0UGlsbGFyRm9vdHByaW50LAogICAgc291cmNlOidzYW1lIG9yaWdpbmFsIG1hc3RlciBpbWFnZSwgY2xpcHBlZCBhdCByZW5kZXIgdGltZScsCiAgfSksCl0pOwoKZXhwb3J0IGNvbnN0IFJVSU5fQ09ORklHID0gT2JqZWN0LmZyZWV6ZSh7CiAgc291cmNlUGF0aDonLi4vcGxheS93b3JsZG1hcC12NC9hc3NldHMvd29ybGRtYXAtbWFzdGVyLWNvbmNlcHQucG5nJywKICBzb3VyY2VVUkw6Imh0dHBzOi8vc3V0cmEtemVuLmdpdGh1Yi5pby9wbGF5L3dvcmxkbWFwLXY0L2Fzc2V0cy93b3JsZG1hcC1tYXN0ZXItY29uY2VwdC5wbmciLAogIHNvdXJjZVNpemU6T2JqZWN0LmZyZWV6ZSh7d2lkdGg6MTY3MixoZWlnaHQ6OTQxfSksCiAgc291cmNlU0hBMjU2OidhNDViODMzMTIyODY3MzA4MzAzMTBlMDAzNWRjYTZkY2ZkOGQ5OTRkMzBjMjQ4ZDExZTlhODg0Nzk5YWZiNWE3JywKICBjcm9wOk9iamVjdC5mcmVlemUoe3g6MTE1Mix5OjQ2OCx3aWR0aDo1MDQsaGVpZ2h0OjI4NH0pLAogIGNvb3JkaW5hdGVTcGFjZTonY3JvcC1sb2NhbC1zb3VyY2UtcGl4ZWxzJywKICBlbnRyeTpwb2ludCg5NiwxNzEpLAogIGludGVyYWN0aW9uUG9pbnQ6cG9pbnQoMTk1LDE1NCksCiAgbmVhclJhZGl1czozMywKICBkZWZhdWx0Rm9vdFJhZGl1czozLjUsCiAgcGlsbGFyT2NjbHVkZXJzLAogIGJsb2NrZWRQb2x5Z29ucywKICB3YWxrYWJsZVBvbHlnb25zLAogIC8vIEEgY29uc2VydmF0aXZlIExBTkQtU0lERSBiYXJyaWVyLCBkZWxpYmVyYXRlbHkgaW5zZXQgZnJvbSB0aGUgcGFpbnRlZAogIC8vIHNob3JlbGluZS4gSXQgaXMgbm90IGEgcGl4ZWwtcGVyZmVjdCBleHRyYWN0aW9uIG9mIHRoZSBhdXRob3IncyBjb2FzdGxpbmUuCiAgc2hvcmVCb3VuZGFyeTpwb2x5Z29uKFtbMCwyMTBdLFsxNDAsMjI4XSxbMjYwLDI0MF0sWzQxMCwyMzhdLFs1MDQsMjA1XV0pLAogIHByb3ZlbmFuY2U6T2JqZWN0LmZyZWV6ZSh7CiAgICBzdGF0dXM6J3Byb3Zpc2lvbmFsLW9yaWdpbmFsLW1hc3Rlci1yZWdpb24nLAogICAgbWFuaWZlc3Q6Jy4uL2RvY3MvcGxheS93b3JsZG1hcC12NC9nZW5lcmF0ZWQtYXNzZXRzLmpzb24nLAogICAgcmVxdWVzdGVkQXR0YWNobWVudEF2YWlsYWJsZTpmYWxzZSwKICAgIG5vdGU6J01pc3Npbmcgc3RhbmRhbG9uZSB3b3JuLXN0b25lLXdoZWVsL2ZvcmVzdCBhdHRhY2htZW50LiBUaGlzIGRlbW8gcmV1c2VzIGFuIHVuY2hhbmdlZCByZWdpb24gb2YgdGhlIGFjdHVhbCAyRCBhdGxhczsgaXQgZG9lcyBub3QgY2xhaW0gdG8gcmVwcm9kdWNlIHRoYXQgbWlzc2luZyBzY2VuZS4nLAogICAgZ2VvbWV0cnk6J01hbnVhbCBjb25zZXJ2YXRpdmUgcGF0aCBhbmQgZm9vdCBtYXNrczsgdGhlIHNtYWxsIHBhdGNoIGNvbmNlYWxlZCBieSB0aGUgcGlsbGFyIGlzIGluZmVycmVkIGdyb3VuZCwgbm90IHZpc2libGUtaW1hZ2Ugc2VnbWVudGF0aW9uLicsCiAgICBpbWFnZUVkaXRpbmc6J09yaWdpbmFsIFBORyB1bmNoYW5nZWQuIEZvcmVncm91bmQgb2NjbHVzaW9uIHVzZXMgdGhlIHNhbWUgaW1hZ2Ugd2l0aCBhIHJlbmRlci10aW1lIHBvbHlnb24sIG5vdCBhIG5ld2x5IGdlbmVyYXRlZCBwaWxsYXIgYXNzZXQuJywKICB9KSwKfSk7CgpleHBvcnQgY29uc3Qgcm91dGVXYXlwb2ludHMgPSBPYmplY3QuZnJlZXplKFsKICBwb2ludCg5NiwxNzEsJ2VudHJhbmNlJyksCiAgcG9pbnQoMTIwLDE2Niwnd2VzdC1hcHByb2FjaCcpLAogIHBvaW50KDEzMywxNjcsJ2JlZm9yZS1waWxsYXInKSwKICBwb2ludCgxNTEsMTY4LCdwaWxsYXItZnJvbnQnKSwKICBwb2ludCgxNjgsMTYzLCdwaWxsYXItZWFzdC1mcm9udCcpLAogIHBvaW50KDE2OSwxNDEsJ3BpbGxhci1lYXN0LWJhY2snKSwKICBwb2ludCgxNTEsMTM5LCdwaWxsYXItYmVoaW5kJyksCiAgcG9pbnQoMTM0LDE0MSwncGlsbGFyLXdlc3QtYmFjaycpLAogIHBvaW50KDEzMiwxNjIsJ3BpbGxhci13ZXN0LWZyb250JyksCiAgcG9pbnQoMTUxLDE2OCwncGlsbGFyLWZyb250LWFnYWluJyksCiAgcG9pbnQoMTY5LDE2Niwnd2hlZWwtYXBwcm9hY2gnKSwKXSk7Cgpjb25zdCBFUFNJTE9OID0gMWUtODsKY29uc3QgZ3JvdW5kQm91bmRhcnlTZWdtZW50cyA9IGJ1aWxkR3JvdW5kQm91bmRhcnlTZWdtZW50cygpOwpmdW5jdGlvbiBzZWdtZW50RGlzdGFuY2VTcXVhcmVkKHgseSxhLGIpIHsKICBjb25zdCBkeD1iWzBdLWFbMF0sZHk9YlsxXS1hWzFdLGxlbmd0aD1keCpkeCtkeSpkeTsKICBjb25zdCB0PWxlbmd0aD9NYXRoLm1heCgwLE1hdGgubWluKDEsKCh4LWFbMF0pKmR4Kyh5LWFbMV0pKmR5KS9sZW5ndGgpKTowOwogIGNvbnN0IHB4PWFbMF0rdCpkeCxweT1hWzFdK3QqZHk7CiAgcmV0dXJuICh4LXB4KSoqMisoeS1weSkqKjI7Cn0KZnVuY3Rpb24gcG9pbnRJblBvbHlnb24oeCx5LHZlcnRpY2VzKSB7CiAgbGV0IGluc2lkZT1mYWxzZTsKICBmb3IobGV0IGk9MCxqPXZlcnRpY2VzLmxlbmd0aC0xO2k8dmVydGljZXMubGVuZ3RoO2o9aSsrKSB7CiAgICBjb25zdCBhPXZlcnRpY2VzW2pdLGI9dmVydGljZXNbaV07CiAgICBpZihzZWdtZW50RGlzdGFuY2VTcXVhcmVkKHgseSxhLGIpPD1FUFNJTE9OKXJldHVybiB0cnVlOwogICAgaWYoKGFbMV0+eSkhPT0oYlsxXT55KSYmeDwoYlswXS1hWzBdKSooeS1hWzFdKS8oYlsxXS1hWzFdKSthWzBdKWluc2lkZT0haW5zaWRlOwogIH0KICByZXR1cm4gaW5zaWRlOwp9CmZ1bmN0aW9uIGluc2lkZUdyb3VuZCh4LHkpIHsKICByZXR1cm4gd2Fsa2FibGVQb2x5Z29ucy5zb21lKHI9PnBvaW50SW5Qb2x5Z29uKHgseSxyLnBvbHlnb24pKTsKfQpmdW5jdGlvbiBidWlsZEdyb3VuZEJvdW5kYXJ5U2VnbWVudHMoKSB7CiAgLy8gU3BsaXQgc291cmNlIGVkZ2VzIGF0IGludGVyc2VjdGlvbnMgYW5kIHJldGFpbiBvbmx5IHBpZWNlcyBzZXBhcmF0aW5nIGxhbmQKICAvLyBmcm9tIG5vbi1sYW5kLiBUaGlzIGlzIHRoZSBib3VuZGFyeSBvZiB0aGUgVU5JT04sIHdpdGhvdXQgYXJ0aWZpY2lhbCB3YWxscwogIC8vIGF0IHRoZSBzZWFtcyBiZXR3ZWVuIG91ciBvdmVybGFwcGluZyBwYXRoIHJlZ2lvbnMuCiAgY29uc3QgZWRnZXM9d2Fsa2FibGVQb2x5Z29ucy5mbGF0TWFwKCh7cG9seWdvbjpwfSk9PnAubWFwKChhLGkpPT5bYSxwWyhpKzEpJXAubGVuZ3RoXV0pKTsKICBjb25zdCBjcm9zcz0oYSxiKT0+YVswXSpiWzFdLWFbMV0qYlswXSxzZWdtZW50cz1bXTsKICBmb3IoY29uc3QgW2EsYl0gb2YgZWRnZXMpIHsKICAgIGNvbnN0IHI9W2JbMF0tYVswXSxiWzFdLWFbMV1dLGxlbmd0aD1NYXRoLmh5cG90KC4uLnIpLGN1dHM9WzAsMV07CiAgICBpZighbGVuZ3RoKWNvbnRpbnVlOwogICAgZm9yKGNvbnN0IFtjLGRdIG9mIGVkZ2VzKSB7CiAgICAgIGNvbnN0IHM9W2RbMF0tY1swXSxkWzFdLWNbMV1dLHE9W2NbMF0tYVswXSxjWzFdLWFbMV1dLGRlbm9taW5hdG9yPWNyb3NzKHIscyk7CiAgICAgIGlmKE1hdGguYWJzKGRlbm9taW5hdG9yKT5FUFNJTE9OKSB7CiAgICAgICAgY29uc3QgdD1jcm9zcyhxLHMpL2Rlbm9taW5hdG9yLHU9Y3Jvc3MocSxyKS9kZW5vbWluYXRvcjsKICAgICAgICBpZih0Pj0wJiZ0PD0xJiZ1Pj0wJiZ1PD0xKWN1dHMucHVzaCh0KTsKICAgICAgfSBlbHNlIGlmKE1hdGguYWJzKGNyb3NzKHEscikpPD1FUFNJTE9OKSB7CiAgICAgICAgZm9yKGNvbnN0IHAgb2YgW2MsZF0pIHsKICAgICAgICAgIGNvbnN0IHQ9KChwWzBdLWFbMF0pKnJbMF0rKHBbMV0tYVsxXSkqclsxXSkvKGxlbmd0aCpsZW5ndGgpOwogICAgICAgICAgaWYodD4wJiZ0PDEpY3V0cy5wdXNoKHQpOwogICAgICAgIH0KICAgICAgfQogICAgfQogICAgY3V0cy5zb3J0KCh4LHkpPT54LXkpOwogICAgZm9yKGxldCBpPTE7aTxjdXRzLmxlbmd0aDtpKyspIHsKICAgICAgY29uc3QgZnJvbT1jdXRzW2ktMV0sdG89Y3V0c1tpXTtpZih0by1mcm9tPEVQU0lMT04pY29udGludWU7CiAgICAgIGNvbnN0IHQ9KGZyb20rdG8pLzIseD1hWzBdK3JbMF0qdCx5PWFbMV0rclsxXSp0OwogICAgICBjb25zdCBueD0tclsxXS9sZW5ndGgqLjAwMSxueT1yWzBdL2xlbmd0aCouMDAxOwogICAgICBpZihpbnNpZGVHcm91bmQoeCtueCx5K255KT09PWluc2lkZUdyb3VuZCh4LW54LHktbnkpKWNvbnRpbnVlOwogICAgICBzZWdtZW50cy5wdXNoKFtbYVswXStyWzBdKmZyb20sYVsxXStyWzFdKmZyb21dLFthWzBdK3JbMF0qdG8sYVsxXStyWzFdKnRvXV0pOwogICAgfQogIH0KICByZXR1cm4gc2VnbWVudHM7Cn0KZnVuY3Rpb24gb3ZlcmxhcHNCbG9ja2VkKHgseSxyYWRpdXMpIHsKICBmb3IoY29uc3Qge3BvbHlnb246dmVydGljZXN9IG9mIGJsb2NrZWRQb2x5Z29ucykgewogICAgaWYocG9pbnRJblBvbHlnb24oeCx5LHZlcnRpY2VzKSlyZXR1cm4gdHJ1ZTsKICAgIGlmKHJhZGl1cz4wKWZvcihsZXQgaT0wO2k8dmVydGljZXMubGVuZ3RoO2krKykKICAgICAgaWYoc2VnbWVudERpc3RhbmNlU3F1YXJlZCh4LHksdmVydGljZXNbaV0sdmVydGljZXNbKGkrMSkldmVydGljZXMubGVuZ3RoXSk8PXJhZGl1cypyYWRpdXMrRVBTSUxPTilyZXR1cm4gdHJ1ZTsKICB9CiAgcmV0dXJuIGZhbHNlOwp9CgpleHBvcnQgZnVuY3Rpb24gaXNXYWxrYWJsZSh4LHkscmFkaXVzPVJVSU5fQ09ORklHLmRlZmF1bHRGb290UmFkaXVzKSB7CiAgaWYoIVt4LHkscmFkaXVzXS5ldmVyeShOdW1iZXIuaXNGaW5pdGUpfHxyYWRpdXM8MHx8IWluc2lkZUdyb3VuZCh4LHkpfHxvdmVybGFwc0Jsb2NrZWQoeCx5LHJhZGl1cykpcmV0dXJuIGZhbHNlOwogIC8vIEV4YWN0IGNpcmNsZS10by11bmlvbi1ib3VuZGFyeSBkaXN0YW5jZSwgcmF0aGVyIHRoYW4gc3BhcnNlIGNpcmNsZSBzYW1wbGVzCiAgLy8gd2hpY2ggY2FuIG1pc3MgYSBuYXJyb3cgY29ybmVyIGJldHdlZW4gdHdvIHNhbXBsZWQgYW5nbGVzLgogIGlmKHJhZGl1cz4wKWZvcihjb25zdCBbYSxiXSBvZiBncm91bmRCb3VuZGFyeVNlZ21lbnRzKQogICAgaWYoc2VnbWVudERpc3RhbmNlU3F1YXJlZCh4LHksYSxiKTwocmFkaXVzKzFlLTYpKioyKXJldHVybiBmYWxzZTsKICByZXR1cm4gdHJ1ZTsKfQoKZXhwb3J0IGZ1bmN0aW9uIHNvbHZlUnVpbk1vdGlvbihzdGFydCxkZWx0YSx7cmFkaXVzPVJVSU5fQ09ORklHLmRlZmF1bHRGb290UmFkaXVzfT17fSkgewogIGlmKCFbc3RhcnQ/Lngsc3RhcnQ/LnksZGVsdGE/LngsZGVsdGE/LnkscmFkaXVzXS5ldmVyeShOdW1iZXIuaXNGaW5pdGUpfHxyYWRpdXM8MCkKICAgIHRocm93IG5ldyBUeXBlRXJyb3IoJ1J1aW4gbW90aW9uIG5lZWRzIGZpbml0ZSBjcm9wLWxvY2FsIHBvaW50cyBhbmQgYSBub25uZWdhdGl2ZSBmb290IHJhZGl1cy4nKTsKICBsZXQgeD1zdGFydC54LHk9c3RhcnQueSxibG9ja2VkPWZhbHNlLHNsaWQ9ZmFsc2Usc3Vic3RlcHM9MDsKICBpZighaXNXYWxrYWJsZSh4LHkscmFkaXVzKSlyZXR1cm4ge3gseSxibG9ja2VkOnRydWUsc2xpZDpmYWxzZSxzdWJzdGVwcyxpbnZhbGlkU3RhcnQ6dHJ1ZX07CiAgY29uc3QgZGlzdGFuY2U9TWF0aC5oeXBvdChkZWx0YS54LGRlbHRhLnkpOwogIGlmKCFkaXN0YW5jZSlyZXR1cm4ge3gseSxibG9ja2VkLHNsaWQsc3Vic3RlcHN9OwogIGNvbnN0IHN0ZXBMZW5ndGg9TWF0aC5taW4oLjc1LE1hdGgubWF4KC4yNSxyYWRpdXMqLjM1KSk7CiAgY29uc3QgY291bnQ9TWF0aC5jZWlsKGRpc3RhbmNlL3N0ZXBMZW5ndGgpOwogIGlmKCFOdW1iZXIuaXNGaW5pdGUoY291bnQpKXRocm93IG5ldyBSYW5nZUVycm9yKCdSdWluIG1vdGlvbiBpcyBsYXJnZXIgdGhhbiB0aGUgZmluaXRlIHNvdXJjZS1waXhlbCBzY2VuZS4nKTsKICBjb25zdCBkeD1kZWx0YS54L2NvdW50LGR5PWRlbHRhLnkvY291bnQ7CiAgZm9yKGxldCBpPTA7aTxjb3VudDtpKyspIHsKICAgIHN1YnN0ZXBzKys7CiAgICBpZihpc1dhbGthYmxlKHgrZHgseStkeSxyYWRpdXMpKXt4Kz1keDt5Kz1keTtjb250aW51ZTt9CiAgICBibG9ja2VkPXRydWU7Y29uc3QgYmVmb3JlWD14LGJlZm9yZVk9eTsKICAgIC8vIFNsaWRpbmcga2VlcHMgdGhlIHJlcXVlc3RlZCBheGlzIGNvbXBvbmVudCwgbmV2ZXIgdGVsZXBvcnRzIHRvIGEgbmVhcmVzdAogICAgLy8gcGF0aCBvciBub3JtYWxpemVzIGEgY29sbGlzaW9uIGludG8gYW4gdW5yZWxhdGVkIHBvc2l0aW9uLgogICAgY29uc3QgYXhlcz1NYXRoLmFicyhkeCk+PU1hdGguYWJzKGR5KT9bJ3gnLCd5J106Wyd5JywneCddOwogICAgZm9yKGNvbnN0IGF4aXMgb2YgYXhlcykgewogICAgICBjb25zdCBueD14KyhheGlzPT09J3gnP2R4OjApLG55PXkrKGF4aXM9PT0neSc/ZHk6MCk7CiAgICAgIGlmKGlzV2Fsa2FibGUobngsbnkscmFkaXVzKSl7eD1ueDt5PW55O30KICAgIH0KICAgIGlmKHghPT1iZWZvcmVYfHx5IT09YmVmb3JlWSlzbGlkPXRydWU7CiAgICBlbHNlIGJyZWFrOwogIH0KICByZXR1cm4ge3gseSxibG9ja2VkLHNsaWQsc3Vic3RlcHN9Owp9Cg==';
+
+const stage=document.querySelector('#painted-stage'),world=document.querySelector('#painted-world'),actor=document.querySelector('#painted-actor'),foreground=document.querySelector('#painted-foreground'),loading=document.querySelector('#painted-loading'),talk=document.querySelector('#painted-talk'),nearby=document.querySelector('#painted-nearby');
+const reduced=matchMedia('(prefers-reduced-motion:reduce)'),position={...C.entry},keys=new Set();
+let disposed=false,ready=false,lastTime=0,totalDistance=0,blocked=false,moving=false,overview=false,frame=0,view={x:0,y:0,scale:1,width:0,height:0},visibleLastFrame=true;
+const sourceURL=C.sourceURL||new URL(C.sourcePath,import.meta.url).href;
+world.style.width=C.crop.width+'px';world.style.height=C.crop.height+'px';
+const background=document.querySelector('.painted-background');
+const paint=node=>{node.style.backgroundImage='url("'+sourceURL+'")';node.style.backgroundPosition=(-C.crop.x)+'px '+(-C.crop.y)+'px';node.style.backgroundSize=C.sourceSize.width+'px '+C.sourceSize.height+'px';};paint(background);
+const columns=C.pillarOccluders.map(column=>{
+  const element=document.createElement('div');element.className='painted-occluder';element.dataset.occluder=column.id;
+  element.style.clipPath='polygon('+column.polygon.map(([x,y])=>x+'px '+y+'px').join(',')+')';paint(element);foreground.append(element);
+  return {...column,element};
+});
+const modalOpen=()=>Boolean(document.querySelector('dialog[open]'));
+const canMove=()=>ready&&!disposed&&!document.hidden&&!modalOpen();
+const joystick=createJoystick({host:document.querySelector('#painted-movement'),enabled:canMove,onStart:()=>{overview=false;},label:'拖曳圓盤讓小貓行走；也可使用方向鍵或 W A S D。'});
+function stop(){keys.clear();joystick.stop();moving=false;}
+const keyMap={ArrowLeft:'left',KeyA:'left',ArrowRight:'right',KeyD:'right',ArrowUp:'up',KeyW:'up',ArrowDown:'down',KeyS:'down'};
+const inputTarget=node=>Boolean(node?.closest?.('input,textarea,select,button,a,[contenteditable="true"]'));
+window.addEventListener('keydown',event=>{
+  if(!keyMap[event.code]||!canMove()||inputTarget(event.target)||event.ctrlKey||event.altKey||event.metaKey)return;
+  event.preventDefault();overview=false;keys.add(event.code);
+});
+window.addEventListener('keyup',event=>{if(keyMap[event.code])keys.delete(event.code);});
+window.addEventListener('blur',stop);document.addEventListener('visibilitychange',stop);
+document.addEventListener('focusin',event=>{if(inputTarget(event.target))stop();});
+stage.addEventListener('pointerdown',event=>{if(!event.target.closest('button,a,.sz-joystick'))stage.focus({preventScroll:true});});
+function input(){
+  const down=new Set([...keys].map(k=>keyMap[k])),stick=joystick.getVector();
+  let x=Number(down.has('right'))-Number(down.has('left'))+stick.x,y=Number(down.has('up'))-Number(down.has('down'))+stick.y;
+  const length=Math.hypot(x,y);if(length>1){x/=length;y/=length;}
+  return {x,y,magnitude:Math.min(1,length)};
+}
+function updateWorldTransform(instant=false){
+  const width=stage.clientWidth,height=stage.clientHeight,portrait=width<height;
+  // Landscape keeps the complete provisional composition. Portrait keeps the
+  // traveller readable and follows only by translation; the view never rotates.
+  const scale=portrait&&!overview?Math.max(width/C.crop.width,height/C.crop.height,2.65):Math.min(width/C.crop.width,height/C.crop.height);
+  const extentX=C.crop.width*scale,extentY=C.crop.height*scale;
+  const clamp=(n,a,b)=>Math.max(a,Math.min(b,n));
+  const x=extentX<=width?(width-extentX)/2:clamp(width*.5-position.x*scale,width-extentX,0);
+  const y=extentY<=height?(height-extentY)/2:clamp(height*.58-position.y*scale,height-extentY,0);
+  view={width,height,scale,x,y};world.style.transform='translate('+x+'px,'+y+'px) scale('+scale+')';
+}
+function placeActor(){
+  actor.style.transform='translate('+position.x+'px,'+position.y+'px)';
+  for(const column of columns){const behind=position.y<column.footBaseY;column.element.style.zIndex=behind?'3':'1';column.element.dataset.depth=behind?'front':'back';}
+}
+function updateInteraction(){
+  const distance=Math.hypot(position.x-C.interactionPoint.x,position.y-C.interactionPoint.y);
+  const near=distance<=C.nearRadius;
+  talk.disabled=!near;
+  talk.textContent=near?'與旅人對話':'走近法輪';
+  nearby.textContent=near?'已到法輪前，準備接續旅程。':'循著石徑，繞過石柱，走到法輪前。';
+  stage.dataset.nearWheel=String(near);return near;
+}
+talk.addEventListener('click',()=>{
+  stop();if(!updateInteraction())return;
+  const entry=journeyFor('four-truths');window.SutraZenGameMusic?.prepareNavigation?.();location.assign(entry.href);
+});
+document.querySelector('[data-painted-overview]').addEventListener('click',()=>{stop();overview=!overview;updateWorldTransform(true);stage.focus({preventScroll:true});});
+document.querySelector('[data-painted-reset]').addEventListener('click',()=>{stop();Object.assign(position,C.entry);totalDistance=0;overview=false;gait?.reset();placeActor();updateWorldTransform(true);updateInteraction();stage.focus({preventScroll:true});});
+new ResizeObserver(()=>{stop();updateWorldTransform(true);}).observe(stage);
+window.visualViewport?.addEventListener('resize',()=>{stop();updateWorldTransform(true);});
+
+let renderer=null,scene=null,camera=null,kitten=null,gait=null,shadow=null,artCharacters=null,artMaterials=null;
+const canvasSize={width:60,height:76},pixelsPerWorldUnit=18;
+async function start(){
+  const image=new Image();image.src=sourceURL;await image.decode();
+  if(image.naturalWidth!==C.sourceSize.width||image.naturalHeight!==C.sourceSize.height)throw Error('場景原圖尺寸不符，請重新載入。');
+  if(!isWalkable(position.x,position.y,3.5))throw Error('入口不在安全石徑上。');
+  renderer=new THREE.WebGLRenderer({alpha:true,antialias:true,powerPreference:'high-performance'});
+  renderer.setPixelRatio(Math.min(devicePixelRatio||1,2));renderer.setSize(canvasSize.width*3,canvasSize.height*3,false);
+  renderer.domElement.style.width=canvasSize.width+'px';renderer.domElement.style.height=canvasSize.height+'px';renderer.domElement.setAttribute('aria-hidden','true');
+  renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.NeutralToneMapping;renderer.toneMappingExposure=1;
+  renderer.setClearColor(0x000000,0);renderer.shadowMap.enabled=false;actor.append(renderer.domElement);
+  scene=new THREE.Scene();
+  camera=new THREE.OrthographicCamera(-1.65,1.65,2.09,-2.09,.1,40);camera.position.set(0,6,10);camera.lookAt(0,1.07,0);camera.updateMatrixWorld();
+  const foot=new THREE.Vector3(0,0,0).project(camera);renderer.domElement.style.left=(-(foot.x*.5+.5)*canvasSize.width)+'px';renderer.domElement.style.top=(-(1-(foot.y*.5+.5))*canvasSize.height)+'px';
+  scene.add(new THREE.HemisphereLight('#fff6d9','#58724f',2.3));
+  const sun=new THREE.DirectionalLight('#fff0c5',2.6);sun.position.set(-4,8,6);scene.add(sun,sun.target);
+  const fill=new THREE.DirectionalLight('#bfe0d4',.65);fill.position.set(4,2,4);scene.add(fill);
+  kitten=createKitten(THREE);kitten.rotation.y=.22;scene.add(kitten);
+  artCharacters=applyArtCharacters(THREE,{kitten,companionGroup:null});
+  artMaterials=applyArtMaterials(THREE,{scene,kitten,world:null,ruin:null,companionGroup:null,phone:stage.clientWidth<650});
+  const artInfo={characters:artCharacters.inspect(),materials:artMaterials.inspect()};
+  gait=createWalkCycle(THREE,{kitten,strideLength:1.65,lift:.22,lockFeet:false});
+  kitten.traverse(node=>{if(node.isMesh){node.castShadow=false;node.receiveShadow=false;}});
+  shadow=createActorShadow(THREE,{scene,renderer,sun,companionGroup:kitten,phone:stage.clientWidth<650});
+  renderer.domElement.addEventListener('webglcontextlost',event=>{event.preventDefault();stop();disposed=true;cancelAnimationFrame(frame);showError('角色繪圖暫時中斷，請重新載入預覽。');});
+  placeActor();updateWorldTransform(true);updateInteraction();ready=true;loading.hidden=true;document.body.dataset.previewState='ready';stage.focus({preventScroll:true});
+  let lastDraw=-Infinity,draws=0;
+  function tick(now){
+    if(disposed)return;frame=requestAnimationFrame(tick);
+    if(document.hidden){visibleLastFrame=false;return;}
+    if(!visibleLastFrame){lastTime=now;visibleLastFrame=true;}
+    const dt=Math.max(0,Math.min(.05,lastTime?(now-lastTime)/1000:0));lastTime=now;
+    let travelled=0;const control=input();
+    if(canMove()&&control.magnitude>.0001){
+      const step={x:control.x*52*dt,y:-control.y*52*.72*dt};
+      const solved=solveRuinMotion(position,step,{radius:3.5});blocked=solved.blocked;
+      travelled=Math.hypot(solved.x-position.x,(solved.y-position.y)/.72);
+      if(travelled>1e-7){
+        Object.assign(position,{x:solved.x,y:solved.y});totalDistance+=travelled;
+        const yaw=Math.atan2(control.x,-control.y),angle=THREE.MathUtils.euclideanModulo(yaw-kitten.rotation.y+Math.PI,Math.PI*2)-Math.PI;
+        kitten.rotation.y+=angle*Math.min(1,dt*14);placeActor();updateWorldTransform();updateInteraction();
+      }
+    }else blocked=false;
+    moving=travelled>1e-7;
+    const gaitChanged=gait.update({distance:travelled/pixelsPerWorldUnit,moving,dt});
+    if(moving||gaitChanged||now-lastDraw>250){
+      shadow.tick(now,moving||gaitChanged);scene.getObjectByName('actual moving-kitten ground shadow').position.y=.008;
+      renderer.render(scene,camera);lastDraw=now;draws++;
+    }
+    stage.dataset.moving=String(moving);
+  }
+  window.SutraZen25D=Object.freeze({
+    getState:()=>({version:'painted-ruin-1',ready,position:{...position},moving,blocked,totalDistance,view:{...view},camera:{fixed:true,yaw:0,quaternion:camera.quaternion.toArray()},joystick:joystick.getVector(),gait:gait.inspect(),shadow:shadow.inspect(),nearWheel:Math.hypot(position.x-C.interactionPoint.x,position.y-C.interactionPoint.y)<=C.nearRadius,occluders:columns.map(column=>({id:column.id,footBaseY:column.footBaseY,depth:column.element.dataset.depth,polygon:column.polygon})),source:{path:C.sourcePath,crop:C.crop,provenance:C.provenance},art:artInfo,render:{draws,triangles:renderer.info.render.triangles},routeWaypoints}),
+    reset:()=>document.querySelector('[data-painted-reset]').click(),
+  });
+  frame=requestAnimationFrame(tick);
+}
+function showError(message){
+  loading.hidden=false;loading.replaceChildren();const p=document.createElement('p');p.textContent=message;
+  const retry=document.createElement('button');retry.type='button';retry.textContent='重新載入';retry.addEventListener('click',()=>location.reload());
+  const back=document.createElement('a');back.href='https://sutra-zen.github.io/game/';back.textContent='回到原遊戲';loading.append(p,retry,back);
+  document.body.dataset.previewState='unavailable';
+}
+start().catch(error=>{console.error(error);showError('法輪遺跡暫時無法載入。'+error.message);});
+
+</script>
+</head>
+<body>
+  <main id="painted-stage" tabindex="0" aria-label="法輪遺跡，固定視角探索">
+    <div id="painted-world" aria-hidden="true">
+      <div class="painted-background"></div>
+      <div id="painted-actor"></div>
+      <div id="painted-foreground"></div>
+    </div>
+    <header class="painted-heading">
+      <p>SutraZen・2.5D 構圖樣板</p>
+      <h1>法輪遺跡</h1>
+      <p id="painted-task">循著石徑，走到法輪前。</p>
+    </header>
+    <nav class="painted-views" aria-label="構圖與比較">
+      <button type="button" data-painted-overview>完整構圖</button>
+      <button type="button" data-painted-reset>回到入口</button>
+      <a href="https://sutra-zen.github.io/game3D/?v=joy-walk-world-1">比較 3D</a>
+    </nav>
+    <div id="painted-movement"></div>
+    <section class="painted-interaction" aria-label="法輪前的對話">
+      <p id="painted-nearby" aria-live="polite">走近法輪，與旅人對話。</p>
+      <button type="button" id="painted-talk" disabled>走近法輪</button>
+    </section>
+    <p class="painted-provenance">暫用遊戲原地圖法輪區；待補上你指定的場景原圖。</p>
+    <section id="painted-loading" role="status"><p>正在準備法輪遺跡……</p></section>
+  </main>
+  <noscript>此互動預覽需要 JavaScript。<a href="https://sutra-zen.github.io/game/">回到原遊戲</a></noscript>
+</body>
+</html>

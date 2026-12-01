@@ -1,0 +1,2017 @@
+{
+  "result": "pass",
+  "engine": "Chromium software WebGL; native mouse/touch/keyboard input and actual CDP compositor recording",
+  "physicalSafari": false,
+  "installedPWA": false,
+  "artLimitation": "Requested attachments were absent. The unchanged original2D master region is a provisional composition; foreground/path masks are manual/inferred, not the missing clean stone-wheel scene.",
+  "fixture": "No books completed. Only original train/prologue IDs are marked seen in an isolated browser profile so interaction can exercise original first Four Truths dialogue. Walking never grants progress.",
+  "cases": [
+    {
+      "case": "native analog route waypoint",
+      "id": "west-approach",
+      "target": {
+        "x": 120,
+        "y": 166,
+        "id": "west-approach"
+      },
+      "actual": {
+        "x": 119.45827076690809,
+        "y": 166.11286013288392
+      },
+      "samples": 12,
+      "bothFootLiftsSeen": [
+        0.21978161991880094,
+        0.06400268828272399
+      ],
+      "sourceDistance": 24.42054996799941,
+      "gaitDistance": 1.3566972204444119,
+      "depth": [
+        {
+          "id": "left-broken-pillar",
+          "footBaseY": 156,
+          "depth": "back",
+          "polygon": [
+            [
+              143,
+              116
+            ],
+            [
+              155,
+              113
+            ],
+            [
+              160,
+              120
+            ],
+            [
+              160,
+              149
+            ],
+            [
+              154,
+              156
+            ],
+            [
+              141,
+              153
+            ],
+            [
+              140,
+              121
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "case": "native analog route waypoint",
+      "id": "before-pillar",
+      "target": {
+        "x": 133,
+        "y": 167,
+        "id": "before-pillar"
+      },
+      "actual": {
+        "x": 132.78534170675454,
+        "y": 166.98593721947967
+      },
+      "samples": 7,
+      "bothFootLiftsSeen": [
+        0,
+        0.1897730797565661
+      ],
+      "sourceDistance": 37.80267370562857,
+      "gaitDistance": 2.1001485392015877,
+      "depth": [
+        {
+          "id": "left-broken-pillar",
+          "footBaseY": 156,
+          "depth": "back",
+          "polygon": [
+            [
+              143,
+              116
+            ],
+            [
+              155,
+              113
+            ],
+            [
+              160,
+              120
+            ],
+            [
+              160,
+              149
+            ],
+            [
+              154,
+              156
+            ],
+            [
+              141,
+              153
+            ],
+            [
+              140,
+              121
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "case": "native analog route waypoint",
+      "id": "pillar-front",
+      "target": {
+        "x": 151,
+        "y": 168,
+        "id": "pillar-front"
+      },
+      "actual": {
+        "x": 150.7070488173703,
+        "y": 167.98368953565574
+      },
+      "samples": 8,
+      "bothFootLiftsSeen": [
+        0.20164458795608486,
+        0.06257757589433889
+      ],
+      "sourceDistance": 55.77787707667123,
+      "gaitDistance": 3.098770948703958,
+      "depth": [
+        {
+          "id": "left-broken-pillar",
+          "footBaseY": 156,
+          "depth": "back",
+          "polygon": [
+            [
+              143,
+              116
+            ],
+            [
+              155,
+              113
+            ],
+            [
+              160,
+              120
+            ],
+            [
+              160,
+              149
+            ],
+            [
+              154,
+              156
+            ],
+            [
+              141,
+              153
+            ],
+            [
+              140,
+              121
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "case": "native analog route waypoint",
+      "id": "pillar-east-front",
+      "target": {
+        "x": 168,
+        "y": 163,
+        "id": "pillar-east-front"
+      },
+      "actual": {
+        "x": 167.3514528359673,
+        "y": 163.1869051727572
+      },
+      "samples": 9,
+      "bothFootLiftsSeen": [
+        0.21499547395005011,
+        0.19578309050493964
+      ],
+      "sourceDistance": 73.7060978665363,
+      "gaitDistance": 4.0947832148075705,
+      "depth": [
+        {
+          "id": "left-broken-pillar",
+          "footBaseY": 156,
+          "depth": "back",
+          "polygon": [
+            [
+              143,
+              116
+            ],
+            [
+              155,
+              113
+            ],
+            [
+              160,
+              120
+            ],
+            [
+              160,
+              149
+            ],
+            [
+              154,
+              156
+            ],
+            [
+              141,
+              153
+            ],
+            [
+              140,
+              121
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "case": "native analog route waypoint",
+      "id": "pillar-east-back",
+      "target": {
+        "x": 169,
+        "y": 141,
+        "id": "pillar-east-back"
+      },
+      "actual": {
+        "x": 168.97129154488462,
+        "y": 141.38637035127974
+      },
+      "samples": 13,
+      "bothFootLiftsSeen": [
+        0.21989652550933686,
+        0.21927676326645903
+      ],
+      "sourceDistance": 104.02791651717999,
+      "gaitDistance": 5.779328695398886,
+      "depth": [
+        {
+          "id": "left-broken-pillar",
+          "footBaseY": 156,
+          "depth": "front",
+          "polygon": [
+            [
+              143,
+              116
+            ],
+            [
+              155,
+              113
+            ],
+            [
+              160,
+              120
+            ],
+            [
+              160,
+              149
+            ],
+            [
+              154,
+              156
+            ],
+            [
+              141,
+              153
+            ],
+            [
+              140,
+              121
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "case": "native analog route waypoint",
+      "id": "pillar-behind",
+      "target": {
+        "x": 151,
+        "y": 139,
+        "id": "pillar-behind"
+      },
+      "actual": {
+        "x": 151.29307991653656,
+        "y": 139.03891708912255
+      },
+      "samples": 9,
+      "bothFootLiftsSeen": [
+        0.0659909094730226,
+        0.2199720619904702
+      ],
+      "sourceDistance": 122.00426375264988,
+      "gaitDistance": 6.778014652924989,
+      "depth": [
+        {
+          "id": "left-broken-pillar",
+          "footBaseY": 156,
+          "depth": "front",
+          "polygon": [
+            [
+              143,
+              116
+            ],
+            [
+              155,
+              113
+            ],
+            [
+              160,
+              120
+            ],
+            [
+              160,
+              149
+            ],
+            [
+              154,
+              156
+            ],
+            [
+              141,
+              153
+            ],
+            [
+              140,
+              121
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "case": "native analog route waypoint",
+      "id": "pillar-west-back",
+      "target": {
+        "x": 134,
+        "y": 141,
+        "id": "pillar-west-back"
+      },
+      "actual": {
+        "x": 133.87899377226654,
+        "y": 141.01372334836924
+      },
+      "samples": 9,
+      "bothFootLiftsSeen": [
+        0.2160003521395775,
+        0.003113393041509102
+      ],
+      "sourceDistance": 139.6330264394232,
+      "gaitDistance": 7.757390357745728,
+      "depth": [
+        {
+          "id": "left-broken-pillar",
+          "footBaseY": 156,
+          "depth": "front",
+          "polygon": [
+            [
+              143,
+              116
+            ],
+            [
+              155,
+              113
+            ],
+            [
+              160,
+              120
+            ],
+            [
+              160,
+              149
+            ],
+            [
+              154,
+              156
+            ],
+            [
+              141,
+              153
+            ],
+            [
+              140,
+              121
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "case": "native analog route waypoint",
+      "id": "pillar-west-front",
+      "target": {
+        "x": 132,
+        "y": 162,
+        "id": "pillar-west-front"
+      },
+      "actual": {
+        "x": 131.97607241114062,
+        "y": 162.26724333859192
+      },
+      "samples": 14,
+      "bothFootLiftsSeen": [
+        0.19690354734889504,
+        0.21255562667528805
+      ],
+      "sourceDistance": 172.18562225363547,
+      "gaitDistance": 9.565867902979747,
+      "depth": [
+        {
+          "id": "left-broken-pillar",
+          "footBaseY": 156,
+          "depth": "back",
+          "polygon": [
+            [
+              143,
+              116
+            ],
+            [
+              155,
+              113
+            ],
+            [
+              160,
+              120
+            ],
+            [
+              160,
+              149
+            ],
+            [
+              154,
+              156
+            ],
+            [
+              141,
+              153
+            ],
+            [
+              140,
+              121
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "case": "native analog route waypoint",
+      "id": "pillar-front-again",
+      "target": {
+        "x": 151,
+        "y": 168,
+        "id": "pillar-front-again"
+      },
+      "actual": {
+        "x": 150.59558703134323,
+        "y": 167.87813174589576
+      },
+      "samples": 10,
+      "bothFootLiftsSeen": [
+        0.21221491579182652,
+        0.21995936958652093
+      ],
+      "sourceDistance": 192.37016148342732,
+      "gaitDistance": 10.687231193523738,
+      "depth": [
+        {
+          "id": "left-broken-pillar",
+          "footBaseY": 156,
+          "depth": "back",
+          "polygon": [
+            [
+              143,
+              116
+            ],
+            [
+              155,
+              113
+            ],
+            [
+              160,
+              120
+            ],
+            [
+              160,
+              149
+            ],
+            [
+              154,
+              156
+            ],
+            [
+              141,
+              153
+            ],
+            [
+              140,
+              121
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "case": "native analog route waypoint",
+      "id": "wheel-approach",
+      "target": {
+        "x": 169,
+        "y": 166,
+        "id": "wheel-approach"
+      },
+      "actual": {
+        "x": 168.81310025070937,
+        "y": 166.01907175370383
+      },
+      "samples": 9,
+      "bothFootLiftsSeen": [
+        0.07477855487340922,
+        0.21991609561833136
+      ],
+      "sourceDistance": 210.7697445028151,
+      "gaitDistance": 11.70943025015639,
+      "depth": [
+        {
+          "id": "left-broken-pillar",
+          "footBaseY": 156,
+          "depth": "back",
+          "polygon": [
+            [
+              143,
+              116
+            ],
+            [
+              155,
+              113
+            ],
+            [
+              160,
+              120
+            ],
+            [
+              160,
+              149
+            ],
+            [
+              154,
+              156
+            ],
+            [
+              141,
+              153
+            ],
+            [
+              140,
+              121
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "case": "original first dialogue via explicit wheel interaction",
+      "scene": "four-truths.enter.01",
+      "mode": "2d",
+      "URL": "http://127.0.0.1:3040/game/?v=joy-walk-game-1&focus=current&enterBook=four-truths#map",
+      "noBookCompletion": true
+    },
+    {
+      "case": "native phone analog drag/cancel and translation-only follow",
+      "before": {
+        "x": 96,
+        "y": 171
+      },
+      "after": {
+        "x": 100.89688213080606,
+        "y": 170.34708238255917
+      },
+      "scale": 2.971830985915493,
+      "cameraYaw": 0,
+      "stopped": true
+    },
+    {
+      "case": "native reset button returns keyboard control to scene",
+      "keyboardArrowMoves": true,
+      "progressExact": true
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "ipad-entry.png",
+      "sha256": "404715e9948914235ecfb52099072a3239db0e812c7c69f1ec473add96fd3df1",
+      "actualUnmodifiedPNG": true
+    },
+    {
+      "file": "pillar-front.png",
+      "sha256": "198af486211c2309408e828d27eee0e7e694412982db07e152486bd6b3d3f0c9",
+      "actualUnmodifiedPNG": true
+    },
+    {
+      "file": "pillar-behind.png",
+      "sha256": "c6b53f5b18d095bb0cc7a5c73810a8e51a06f7bf50dc2425a41d159c0cad8a5c",
+      "actualUnmodifiedPNG": true
+    },
+    {
+      "file": "pillar-front-again.png",
+      "sha256": "cc02508422653361f774d5e56fe464cf63bfab4fb25839c39b2b3b672e5c8f0d",
+      "actualUnmodifiedPNG": true
+    },
+    {
+      "file": "wheel-front.png",
+      "sha256": "a6e8ad556849290326a2fec4ca3d5ebea911fdc752ae3197d939ea03c690805f",
+      "actualUnmodifiedPNG": true
+    },
+    {
+      "file": "original-dialogue.png",
+      "sha256": "d11799b8cbbce29e2d608ab5aec84826b9917423b9e39b0f88fcbf0b869cbaee",
+      "actualUnmodifiedPNG": true
+    },
+    {
+      "file": "iphone-entry.png",
+      "sha256": "0473150e5f0bc9bcc3e6d742690941fcdf95a7eb1fc9f49c4904bf1a8e761b26",
+      "actualUnmodifiedPNG": true
+    },
+    {
+      "file": "iphone-after-walk.png",
+      "sha256": "135155840246ba32f6b2c652ff5532f9fecc897733d29b7da8323e28e7544299",
+      "actualUnmodifiedPNG": true
+    }
+  ],
+  "javascriptErrors": [],
+  "httpErrors": [],
+  "sourceAtStart": {
+    "play/app.js": "e6b4b64ceea6c9538483f5e3b4fef42e674fd9a53232c1795ce0d1a44b2e72d4",
+    "play/audio/music.css": "b2c360838c337cd14e73a24ccc5a55f16e9ff9c7f49136ba250df75b071f7432",
+    "play/audio/music.js": "eb767d621e1a1a706c5a887a13776430029de3b94ceb0c26c4f43e9acd057356",
+    "play/books.js": "e8d97273d1dcc072f9121c4edebad245a7202b1f249e0c0b3cac22cad11a035a",
+    "play/city/city.css": "9b670e261c51c6fc08f8c39832c7003bbed361ac72621bce98febf79183f83e7",
+    "play/city/city.js": "3ee8e327745b76f99178c976f7519efc9d7d90469e3febca62423c9c91dcb34b",
+    "play/city/explanations.js": "ddc75bd9bae0edef3715317e956aaec08c999f60ccde5b74f602d46ded1df02c",
+    "play/city/index.html": "3fda72b8c286ba08260d375297db027319fadfc54d1f347485934735ebcd584e",
+    "play/city/inspection.html": "1f4bffdc92abd3b45c57b234cff53e27db92323604f87075c7c9f19302515dc9",
+    "play/city/inspection.js": "7c0eb0adad055d8f30fcb654bf8ecb2f768efa956688e20018ad30b7c4681810",
+    "play/city/modules/art.js": "60517c26af158e5130f078e65aa1f3c65830727d286c4a384281b3fb6a101cb7",
+    "play/city/modules/catalog.js": "a1a2d937d1f7842b2fc367e3ae08870c6aece05af76b84d38b6062aa28c9c51f",
+    "play/city/modules/growth.js": "02274880b5533625d2a10dc1461ebb9c2ede678443fdb8cfb70da04e88aa25ae",
+    "play/city/modules/scene.css": "f661a84889fcdfa010b1dd03f61d1c3f5dc2755fdb2fc4f026678baacab86b58",
+    "play/city/modules/scene.js": "84e2b4833a5129df9ca711a6024d2ba47bbebea6c88f149aab50914a4394a3da",
+    "play/city/modules/store.js": "a04f18139c6fb8afb56f237bc861efe850c59ca22a69a188807697a14195d9a6",
+    "play/city/modules/text.js": "bce5332d1598b9f95677fc391b86c14c08b6f066543f8591713d595d526baea1",
+    "play/city/text.js": "bca7f67210c3aa0680d6143cb44cf25dafaf49df0f55568d845220f99d12a8bd",
+    "play/city/thoughts.css": "b5c22e63eaca2c7bee948aaaebbd9aef096a9d9c95cd1cfb209a8c528c73eb52",
+    "play/city/thoughts.js": "9915baf9dcbfc672f91e6c7467c099a363ab2068baed413453f94d40c686b2fd",
+    "play/city.css": "4fd404eeab6d0f5ce9517bd0ca31d22ab69dd2bc310eeafea41d96dad47222c7",
+    "play/city.js": "cb043a29829a9064808b2cc3b527086e4706b02567ff2cafc74923e5cbd7c6ac",
+    "play/collection/catalog.js": "a2c7bcc11cb7a724765be18f08a0443614bd724945b421fbb7d2dfeda5d1dab4",
+    "play/collection/migrations.js": "6e549c798eec2a9e11c46c75af18e1f6e686db64b636e26cb2df4dd395f0d982",
+    "play/collection/reader-bridge.js": "42828de795d1fb58779feeb4ef3aac471a278de80dfe1d8dcc169804ee770dfd",
+    "play/collection/reader.css": "3e4f037042c4d5c2e67940370849cbf036d747ac7de0fc1ebb4c0529b6c0dc55",
+    "play/collection/shelf-text.js": "ebb6341030da55e1323ce3319ea66e6cf3345378012d7aa53335795bd013facb",
+    "play/collection/store.js": "af22d27cbe104fe4e0b8dc613c590d8891a37814d315142769fe90bebfb9c82e",
+    "play/ending/ending.css": "14a509f6a69f71ba51bed38969e8e816f3de100032ee8b896920527a7e6c44ef",
+    "play/ending/ending.js": "d51a5c06707f81fe413b179571522ab1f9f93c404586e5ec134c06f5e6321b9b",
+    "play/game-shell.css": "ee148772744e9847ead009d3cc5f907220ee38ac040d6779e7cb79a8a337c6b4",
+    "play/game-shell.js": "c83cb2a7eabc23f15c9abd2ed97218129d722788bcbfaa2720be0244ef025fbb",
+    "play/game-theme.css": "009cfa5ea95061b5d277f048255ca31bb2bae40332305f01fd05d2283daf256b",
+    "play/game-ui-text.js": "c8a7d02b15ac9e025483de710d3f3e8f59ac7d1572cfbe5b0e474147abb9813d",
+    "play/i18n.js": "8325d6b746278ecd88f396a7b342610ccdbb10757884a49167b4e2cb2c39ab09",
+    "play/index.html": "484a3497a02ed1762482daacf3e562e0440e0abc80c89bd44c73213c340f04a9",
+    "play/journey-save.js": "ee8570f1315ef034bf9fd063998802d3b8411bde8069089544fa791b5e21945b",
+    "play/map-mode.js": "c737e3c1f3c3dc955235400665b43fa51f04dbb643cd14048d6494e522c6285f",
+    "play/navigation.css": "74082c9a6736f776fcdf5e9b6e79e1bf684dcb7f6c71a73710f286eeecc6e6e7",
+    "play/navigation.js": "53adaac76928d7c8c24b2d505ddefaffecc4df9d7a92843b6b23b96a8c0f2109",
+    "play/opening/data.js": "c7989ffb40729dcfbfbc949f7ce71b721f8e919691080b41d30cf61cff8b020d",
+    "play/opening/opening.css": "bd54cb8a2950f2e5fb3da2bd7199d0fcc7a22adbf83fc3482d8c88686d4ebd77",
+    "play/opening/opening.js": "52d747d40267de725ef330730602c574ecb4443831d5ecf9a7157ee86f357c2f",
+    "play/play.css": "be8ee8ca3fd2285ec29cab6507a12976f960e22bdc087bb3c416413169e5ac6e",
+    "play/progress.js": "eed73c2d8ea825530a1146eb4e11ea0fdfe39df55d140046d72afd172131c38b",
+    "play/prologue/data.js": "f263d832a37d7e525a8de9459fc1d24dfe5a970e14ba507bd2c07a41e18921ad",
+    "play/prologue/prologue.css": "b2fe44dc60545115ff5b8ffc7fe13b103d31573bcde1143c8c571c50fa9ef132",
+    "play/prologue/prologue.js": "75fc2f82e0f432dfaf132e26913ecdd42a4ebe05f22ea01c2ef26ca7622ba6bb",
+    "play/reader-bridge.css": "a85ad30614e5685ed9ee48e71a77435715d489238e5f1dffa31aad3230d861f7",
+    "play/reader-bridge.js": "10fa4154e029b0a5ab5931655516dce99268885432e0d1bce429219cad45ec3c",
+    "play/reader-labels.js": "89b219cce66c904da6c438f5e9f824558f30a0140d0a9c2d5bcb8ab96a4f9b15",
+    "play/route/data.js": "40085cfcc88b7062d11add91a3c111d50fe5a8c16d2c447fadd234fa4a072326",
+    "play/route/eligibility.js": "886c969bf75ad09c808e3c2027d7333c2022350162af9027493e459ea7e17229",
+    "play/route/metadata.js": "47cd585bbf21eebf71e32ed643818d247d5eddee5f0276e95c3b42aa86996943",
+    "play/route/selectors.js": "2bd08ec3f509abf437d15e61162c243ed4a13dbc2b09c349befb44266dae66cb",
+    "play/source-data.js": "2408f06e94e9f663280cc264b897b44631561c3fd0e48e617fde0aeb648e81bf",
+    "play/sources.html": "17a887b9602b42d6c1e3da5d031b993f3758a9601f0aef4edaf1558485e86945",
+    "play/story/completion-receipt.js": "ca4655c3ef6cbd79e9c16a17f9c7839d16235550503b8bc21bd711b599f71421",
+    "play/story/data.js": "5b77a5099dabf21e28240f3410e75800e8b3d6d825ccc51008f763561dc74826",
+    "play/story/dialogue.css": "5aad2531344c14278d593534fa98dcf96a557e14bf81104b6e19c0e7236480b5",
+    "play/story/dialogue.js": "21597efd64ad1a9f34b3e9740f9a460111b88935de69e594adf5c74ea69dcb2a",
+    "play/story/doubt-stage.css": "451e2d71913688b8b61a0610adbc0782bd7aab807dacd19fa73aaa072b2f6fd0",
+    "play/story/doubt-stage.js": "9ef1cce5dec3a1ce30531c5c7fff164d048def2ba41b22c5235282db0f241116",
+    "play/story/flow.js": "cecf44b0752ac2371f6f3e193c361581bf1a00ce69b460efc44d1a9ab56f60e9",
+    "play/story/handoff.js": "4dbab7fa341520977e4be6638b8da2d81442023d889eeab8f4a8b62b3e6f1aaa",
+    "play/story/pending.js": "3835270982aabc881ec59de620e0fb3351110394a0cf06934a00020f9d8f1e9f",
+    "play/story/store.js": "4ba829c9a868173c54fc0182fa32e276b8c15f3f7b64ef66ccaab1236ed542c3",
+    "play/title-review.js": "8a621eaa224f1c0d337c17d0c9f2c73d1b1a189a2ee95b289865eb1d151c79c5",
+    "play/title-screen.css": "2b9fb8d8d7cd4e1215f368713c4399bc2a56f8dfde46fba6318f7a844149516c",
+    "play/title-screen.js": "7498a592b43a786755a236485e1286cd7c5beb4459fd055e493cd0f11f3cc59b",
+    "play/visual-v2/art-directions.js": "38226f50b9ff65dfc67932e4b4a1da85f3b3d83aefda682d9b0db0932fe9e60f",
+    "play/visual-v2/city-rewards.js": "b08095a45cd2ca0f163d78c6456da0ba9223fd8e93f688f030907e468b507fdb",
+    "play/visual-v2/city-tactics.css": "4184384b1e9ff548003be1d6e5c21d05b0ebb4074b3a0636ee40ee8440fe208a",
+    "play/visual-v2/city-tactics.js": "787a772f782f92353f2c3e6625bb8e4cca3b65d836367317b1c1fec8cc5878af",
+    "play/visual-v2/data.js": "cc712c9fe52939239a1b5f0638565b7b3fd4022090530560f80d0b5faf13c5c6",
+    "play/visual-v2/index.html": "4d72d5867cd6b031106f75c9683dea9ef3b8959358cc7e4595ef5cdddb12373f",
+    "play/visual-v2/network-data.js": "36575768f6fd6b7a49cc2d14c2751d5770898fcb7ac1acca36b14f3a712e086a",
+    "play/visual-v2/network.css": "712008de410b93549c4b0e20df51f2332e8b0d3d05e6dc50f55d8995e34908ce",
+    "play/visual-v2/network.js": "2cecd4ac73cf19d8a3b46e81f0dd8029faa30886444604b2a9d25bd240dc9327",
+    "play/visual-v2/preview.css": "5d149c9228fa623955fb91a345faaf1d31cd9c0a08f86fcc41d2b3b1887d1480",
+    "play/visual-v2/preview.js": "39e624868ed0585912c734bc2135b29a7d848c0cc88c64b93e0ed50dfa3fde3f",
+    "play/visual-v2/shelf-copy.js": "58b327a73582b7b6b8afecac1ea5dd12f612d5547bb3ab35acbd11c41052d842",
+    "play/visual-v2/shelf.css": "4a36a177cf9342f545ccea90a2cf470801ecbef1f86c822e191d3179f3125fe1",
+    "play/visual-v2/shelf.html": "97de7c71be25226603d5319ef5368256f8a1c644ac3daefb9ce50d0771c801ca",
+    "play/visual-v2/shelf.js": "1ddf7881370a223a9c50bc5a2969250c6a98c68a8b7a76c90ce26e064b8fc949",
+    "play/worldmap-v4/camera.js": "1193a86cfb108e72611c1956d8b21c0232f83098ed98f7c2d0d69fa8f079ec45",
+    "play/worldmap-v4/completion-feedback.js": "b1b5dd5ede198572fa7ca7ba3df0b15714493282e918861d889052327aba0da9",
+    "play/worldmap-v4/data.js": "57c7e75fbdc4297b21eb9e6f3eac9b1823032279f99a583aedf5c9165044ef85",
+    "play/worldmap-v4/harbor-castle.css": "476e90572d274672146e54789ddaf1c561f416f3177298c99ea5f620421db0c1",
+    "play/worldmap-v4/harbor-castle.js": "7922519baff271528f66314c69348cd6322989e031a9f37415fef7016b4dd406",
+    "play/worldmap-v4/index.html": "6c0a410829b2bf8a57e150e1dfba3d3d67105ebd134116bf9e74b715df97426a",
+    "play/worldmap-v4/ocean-frame.js": "9609a8c57bafbba73359e8e2526299372a666a3bf4485dd8d139fd1069390f9e",
+    "play/worldmap-v4/text.js": "4b1ebd9e1947fd84a539fa0e0c1ab47dea08abdda4f94637ba731c126acd0e23",
+    "play/worldmap-v4/worldmap.css": "a03bd49a84645f102e89e6f43bfa8eee38222569c368c3ca2957fadf5e06b588",
+    "play/worldmap-v4/worldmap.js": "0c00b030ce26ebca6f19c5007facd0e89e280a3bb08620c7d1ba6d644c505572",
+    "game/index.html": "abcbe0cbc4c663878bf86c95e09e13deddd82f6109a8fb149358cf42c3f883c8",
+    "game3D/art-study/actor-shadow.js": "6471675faa5db8be0f2392951a209699ca5f330db143e644cb1fb98b27ed5404",
+    "game3D/art-study/boot.js": "1474a1b361ff6d81e43db526f7bd0cd82e9889952dff474c76ab95b336077ae1",
+    "game3D/art-study/characters.js": "a53c221731e1ff23e624bd5bff6c4cedb1358e23791536ec258cc62394d48d0d",
+    "game3D/art-study/conditions-court.js": "30cc3c9e0820a67d0607f95c964630699320d01535e1d42277ca09e587149842",
+    "game3D/art-study/environment.js": "0eacd61e1fcbc3f8374f4274a6141c4471e1f2121f81e344664fc24f5d1f3c5d",
+    "game3D/art-study/flora-detail.js": "676e682bba182018e2ab9f6542a489baa0c1fbe3099c41274bf5eb488c527741",
+    "game3D/art-study/grand-architecture.js": "09afd2f07f7eec7ce9dcc53033d8ec7e408cd43936b0ded54f71c11c57a36c26",
+    "game3D/art-study/index.html": "366b6f91ea20bf9e9175d13f7e359bb586b37dba2849f93b134e1ee6db0915c8",
+    "game3D/art-study/lake-gardens.js": "79082add26ffe7d2b1a7d636f5c740168c238c7193fd5ccb233dcf0d6e0ba2ee",
+    "game3D/art-study/landmarks.js": "9104a62d9ff82fc652f72f040c2dc58e867401d63d490b61d9ff8fae31ffcdd4",
+    "game3D/art-study/materials.js": "bbe92c7cb09f54c3eb6836ea6dd01214acf401489d951c50647ed757e1153959",
+    "game3D/art-study/presentation.js": "8f2286127783735503e761876c9127f3ba355a779701b707236a10b8a751ce42",
+    "game3D/art-study/scenic-terrain.js": "ec90869b506b21be1809cb4119cf5326b46e7f6c907613c42f469e410d864a39",
+    "game3D/art-study/terrain-channels.js": "f42555cdb46fd6cb54f7ad53d52d3ac75b624a915e70a582c7a44a237b363fce",
+    "game3D/art-study/world-environment.js": "fb30e6c1fcccc1c8fa7fc2296f60d73af4978f3bf5fe0cfb9b905b829048c8f0",
+    "game3D/art-study/world-study.css": "58e981530c5439b2d22f5310ffae754645f1680f395496f08f4d37a83dda114b",
+    "game3D/boot.js": "78a2118987b533cba771216a0777355261f829a60a1fefb56295877870daad84",
+    "game3D/exploration.css": "626927c4fca2bf0460a2852c78800d51acf8ad5973343fc88607530814d9316d",
+    "game3D/exploration.js": "010ab90aa59041104d78e5949b7d197a408424aa36d8c6e4922e56ffd0529fe5",
+    "game3D/index.html": "f30fec9d098b9f2483501b0e5bbe9f94b33359e054b1ef2b9ecb3b1702d00f28",
+    "game3D/journey.js": "2ed61425c34dc19df46bb4ac8d53da0e3aeaae132d024b75e2de4fccd07cd81a",
+    "game3D/joystick.css": "3d53390def9164a4afbdebd52c01235232a73237e3603cc207ec30dc1bbe2540",
+    "game3D/joystick.js": "0e48fb5f4bbf23cd233aed482116c41588253a3b546a12477b715b83f2eb5f93",
+    "game3D/kitten.js": "e9984f413b428fa4d0b9610a916ed1cda5251bca169f4cc912b07fc96bcf5345",
+    "game3D/preview.css": "4e04b6d4c7121c702adae8ac7475e0c820fdda99444effb99cd43e3494e20594",
+    "game3D/preview.js": "d659c21e71552842d4987004f44382bdaa1257d71671e48bf9388cf9610f8414",
+    "game3D/ruin.js": "b866b32a226b22550b9a375061771bdf6da57e7853caea262fe9a6204ca2f98d",
+    "game3D/running-kitten.js": "d5959f9b5a5ab5a49d060c53ada951cef336223181978d60aab1f74f739c4b23",
+    "game3D/vendor/OrbitControls.js": "b97879c748170baadeb3fb84cea1ffdf4674e283dc06042f34e2acb95a76042c",
+    "game3D/vendor/three.core.min.js": "61ba0df005b05991361d040d8ff670e1aadfd0ce7aeebd1fdb0725957a8957de",
+    "game3D/vendor/three.module.min.js": "e2b5ee6bccd38fd6d8a2428546b83c5f2426d84b152ef82be8055556e3b40eb6",
+    "game3D/walk-cycle.js": "48417d06a398725519d885e80a8de460385c88456f85d3911761b57653190e34",
+    "game3D/walk-ground.js": "4025f6d70d8c7083b58ac37fe938377e46b9cc80db42ec7074b440730ed6bd28",
+    "game3D/world.js": "dca51581f3bb5589b331f0e2ef1b87668f435c93ce07de17ac5c2916f9dbc0dd",
+    "game25D/index.html": "f0cd5689a48c69587fa559a84905aabc81d317fcf83a4015c360b92bceedc0c0",
+    "game25D/preview.css": "a2a75aefef03aef5570d93a23457f756662f5f76827dd27d0134e8dc8c11c939",
+    "game25D/preview.js": "736fdd4dcacfec387ada7a1bbe5257eee25558fbd94e2d07de1572d6f002cf2a",
+    "game25D/ruin-ground.js": "8b47d0bfee859dc988607bee6120fed2e91f11876515922c2ce5056ccd1751ab"
+  },
+  "recording": {
+    "frames": 217,
+    "framesDirectory": "/tmp/painted-ruin/frames",
+    "actualCompositorFrames": true,
+    "noSyntheticFrames": true,
+    "format": "CDP JPEG92 source frames with native input; timestamps retained for MP4 encoding",
+    "frameManifest": [
+      {
+        "file": "/tmp/painted-ruin/frames/00000.jpg",
+        "timestamp": 1796088619.727826,
+        "sha256": "344c790c2993fb25fd56f7c013e8417cac73204ee05f73aca7836f8bf911bdf0"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00001.jpg",
+        "timestamp": 1796088619.816886,
+        "sha256": "344c790c2993fb25fd56f7c013e8417cac73204ee05f73aca7836f8bf911bdf0"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00002.jpg",
+        "timestamp": 1796088620.083543,
+        "sha256": "344c790c2993fb25fd56f7c013e8417cac73204ee05f73aca7836f8bf911bdf0"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00003.jpg",
+        "timestamp": 1796088620.3002,
+        "sha256": "529f96139ab7fae0aa845ef83409d7154a8e6f95cdb87102cb1644750dbe1cc8"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00004.jpg",
+        "timestamp": 1796088620.433528,
+        "sha256": "90e6f391e66056e34592f667892b38062cf9538b3f3e3abec619fed33cecaca6"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00005.jpg",
+        "timestamp": 1796088620.533524,
+        "sha256": "9be569481eb7ab610b4b25277ee29875b98e591b53704098be9015d36f334e55"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00006.jpg",
+        "timestamp": 1796088620.616855,
+        "sha256": "4d5e892eb88a208fa16679f703f409dbb97a587b467ee61c389984295d410dbb"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00007.jpg",
+        "timestamp": 1796088620.700184,
+        "sha256": "eea4423e3a4a36cb0362975d48101fb0f43fdee4214ac3a033e7d058bbcf7619"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00008.jpg",
+        "timestamp": 1796088620.800181,
+        "sha256": "7def3f949cd690c4e4a03fff09816565dd44bfa3846fa96c77493fdde8283c3a"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00009.jpg",
+        "timestamp": 1796088620.88351,
+        "sha256": "7c286d2d05320c57c5f8023e977c6802e52879b4b266bb8ad598a7a7ae1ba8a5"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00010.jpg",
+        "timestamp": 1796088620.983507,
+        "sha256": "6a25e54cf8277cdcea4605a7acce413e4212f6a7d5cc0593c2dc9fc1804042ba"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00011.jpg",
+        "timestamp": 1796088621.05017,
+        "sha256": "21f107fcaf51c6f3530dcb6a984f4acfed3d8dd883edd8a9b915a00c325f48c3"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00012.jpg",
+        "timestamp": 1796088621.116835,
+        "sha256": "d351d4e2754202122e08b34a0e9c67ea48a1511cda99fb287b5a0d07668758ea"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00013.jpg",
+        "timestamp": 1796088621.200165,
+        "sha256": "68a773a956013c98da245f5ca3252669196e3fe9d792e75155a269c1775fbac8"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00014.jpg",
+        "timestamp": 1796088621.30016,
+        "sha256": "ae529e6e584e329b3fa3707f198a00967947342d0f7fae46eee82885b590cb77"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00015.jpg",
+        "timestamp": 1796088621.383491,
+        "sha256": "33a7da53f7449e3128c241082a5e1436000de3957af8f5b10543338160b120d3"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00016.jpg",
+        "timestamp": 1796088621.466821,
+        "sha256": "28d2610ec81d0d113c4a0cf6bf3f57c224d2fef15fbbb5de8e8faa4f01df26af"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00017.jpg",
+        "timestamp": 1796088621.566817,
+        "sha256": "b7fc1d10487c7a1bd185494b078ddb38bdb842eee5a22f598d9395ae429a4db9"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00018.jpg",
+        "timestamp": 1796088621.600149,
+        "sha256": "26679c6c3fae10c8d06e95aadd579a6aa7ba4ad1ca135a2c8d99cd53f17a2c4b"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00019.jpg",
+        "timestamp": 1796088621.683478,
+        "sha256": "203ba3c980120b820a5681b8c6fe49d88a2915b6dd40aaf4aa7c8cc2bb98513d"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00020.jpg",
+        "timestamp": 1796088621.716811,
+        "sha256": "5c2331f80fdb52a471e137f157d77ed63312aad29152029514391185cd72eef0"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00021.jpg",
+        "timestamp": 1796088621.80014,
+        "sha256": "c0d490ee790df8a2201ceb74d249ed2c9d81dd87d32f063328bd5efb61cc3e37"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00022.jpg",
+        "timestamp": 1796088621.900137,
+        "sha256": "90385dc5605faf5c1702557522661b94a10de8587b385505400205300332e3c1"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00023.jpg",
+        "timestamp": 1796088621.983467,
+        "sha256": "584983fc0b3630d732a626e0a764864f8833487c24b69114e41cdefb33cd352b"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00024.jpg",
+        "timestamp": 1796088622.066797,
+        "sha256": "02d25616e8b30a5d187d706469ba264b2767770e6f13e4b99bbf5bb1ee8fbfb4"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00025.jpg",
+        "timestamp": 1796088622.150127,
+        "sha256": "361cc43867e5ee2e3a5551fb19b781a69f9e4340bb7dcc8a4df89a378aa6a09d"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00026.jpg",
+        "timestamp": 1796088622.21679,
+        "sha256": "de2cc14100b52b1dac9740c7ed9c69036cf0affb7750938b59acdbbb73c70068"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00027.jpg",
+        "timestamp": 1796088622.300121,
+        "sha256": "10c3f178d30db31448ad7c08c4d1f270d07c74e501c68ab9251ea10efa5e3dc2"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00028.jpg",
+        "timestamp": 1796088622.383451,
+        "sha256": "a26e7d31e61aea49a5f209ca7d56b9b60d0e1b356c6d17d9a9fedc99c722e34c"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00029.jpg",
+        "timestamp": 1796088622.483447,
+        "sha256": "de7ba15547ca851f0fc11c62b628e59d374022f70f58de87e34bfe8ee642439b"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00030.jpg",
+        "timestamp": 1796088622.616775,
+        "sha256": "09ec4e91bb9c97145b2caed12603fb04d62a4e86d9952ada6172575d4a6deb04"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00031.jpg",
+        "timestamp": 1796088622.666773,
+        "sha256": "09ec4e91bb9c97145b2caed12603fb04d62a4e86d9952ada6172575d4a6deb04"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00032.jpg",
+        "timestamp": 1796088622.766768,
+        "sha256": "0fb071199b1044d95fd019f8b41c4d11854d62dc2c2a5934c1c9ce02c91f0976"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00033.jpg",
+        "timestamp": 1796088622.850099,
+        "sha256": "cc4c9628d01b6e9d0f8aa4d7a7e6900d8b8f4741ed8a7ab055dcd46b2873c53d"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00034.jpg",
+        "timestamp": 1796088622.883413,
+        "sha256": "cffb0ed52984bdabe0f68af11cb1d0ef56e929a97e5a8e3786bae8449ea3bad3"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00035.jpg",
+        "timestamp": 1796088622.966761,
+        "sha256": "ffd11f2a7469744bf2d89e4c9bee4d63cd62ddd14e27d23fd24acf627f58f755"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00036.jpg",
+        "timestamp": 1796088623.066756,
+        "sha256": "d03c5b495deb67f566c224aa11ecadd611a34c866b26a9400b688ccef9f5cd72"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00037.jpg",
+        "timestamp": 1796088623.116755,
+        "sha256": "6b965749fdbad74b6c1f9f3f955378c181127eadbf2bb396a7f536a211d11e1a"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00038.jpg",
+        "timestamp": 1796088623.200084,
+        "sha256": "9dfe76d68532e3c225c187910786161f097e8690ca21940287360d6ae8b4e5e0"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00039.jpg",
+        "timestamp": 1796088623.300081,
+        "sha256": "630ccf0f5af1097fe318ca93ae629f733b15458586dc46ce45ac409262e2f56d"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00040.jpg",
+        "timestamp": 1796088623.450075,
+        "sha256": "bea46277f82e8b54158292c685bfc7745b56fc70ec47d65f4a3276dd3bc47c19"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00041.jpg",
+        "timestamp": 1796088623.500073,
+        "sha256": "bbd4dcc2110302957e574c943abffd8427b175cf90c2ec271ea4b64f81e1f800"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00042.jpg",
+        "timestamp": 1796088623.583403,
+        "sha256": "5549b50af2b8ca3835722bc934f22f04ffcc981088f83e406569d7eedd614422"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00043.jpg",
+        "timestamp": 1796088623.700064,
+        "sha256": "5549b50af2b8ca3835722bc934f22f04ffcc981088f83e406569d7eedd614422"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00044.jpg",
+        "timestamp": 1796088623.766728,
+        "sha256": "5549b50af2b8ca3835722bc934f22f04ffcc981088f83e406569d7eedd614422"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00045.jpg",
+        "timestamp": 1796088624.033384,
+        "sha256": "5549b50af2b8ca3835722bc934f22f04ffcc981088f83e406569d7eedd614422"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00046.jpg",
+        "timestamp": 1796088624.300041,
+        "sha256": "5549b50af2b8ca3835722bc934f22f04ffcc981088f83e406569d7eedd614422"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00047.jpg",
+        "timestamp": 1796088624.383371,
+        "sha256": "0fe97d045ae15ce85a6e709e57eb44c85095ef5a1f93e07fefdc0458d85e988e"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00048.jpg",
+        "timestamp": 1796088624.450035,
+        "sha256": "7ae4358383f5dd8a4ed56b4359298054f00bcfe32d786a701c99538bc78f6152"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00049.jpg",
+        "timestamp": 1796088624.500032,
+        "sha256": "aea03c937171d7c4cc1c01878efc195eb1ea11d9c1bca93b449bd4ea4ed0b874"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00050.jpg",
+        "timestamp": 1796088624.583363,
+        "sha256": "9bdcad1fb69231955a13510e255428770162541e12530bd34aaefe2255111fb5"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00051.jpg",
+        "timestamp": 1796088624.666692,
+        "sha256": "887203ac2a78ce6bdf65e4c868e8d8b1ec3b7a3891c212c1eacb97e4e9798c45"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00052.jpg",
+        "timestamp": 1796088624.71669,
+        "sha256": "2b519ff68dec3733f06884f7288504bc3fd12c6338dc6c2b900c9d9e2c401fa8"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00053.jpg",
+        "timestamp": 1796088624.800021,
+        "sha256": "b8d7808b941b2f266094824142e533c46ac0e14a34a9e49a00b4f1ae5aa0fe8b"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00054.jpg",
+        "timestamp": 1796088624.866685,
+        "sha256": "16c8db29c72265b2a8e5ea4efeb241df0066a8b6081b838eacf5d5c47b715997"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00055.jpg",
+        "timestamp": 1796088624.933348,
+        "sha256": "f05c4bab6d893da37e7125546ad5d4eb2f07b697943b8b56f21c0aed63a9d05f"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00056.jpg",
+        "timestamp": 1796088625.016679,
+        "sha256": "d31288e58d9b8d126f09ca756e99ed9fdd649c8022ccf6fb034a24f2d939b4c7"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00057.jpg",
+        "timestamp": 1796088625.083343,
+        "sha256": "5cc65e78aec8011254d57db711279babba7957790cd7385069b46e836d757cf5"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00058.jpg",
+        "timestamp": 1796088625.183338,
+        "sha256": "432126c890cd169a085d923887c23fd4235455680c53e0662896828c78fb8fdd"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00059.jpg",
+        "timestamp": 1796088625.266669,
+        "sha256": "75719a0e4ae43f435adb3fe93986ca48827e65afb3154aa8ecf06eff45e79d19"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00060.jpg",
+        "timestamp": 1796088625.333333,
+        "sha256": "75719a0e4ae43f435adb3fe93986ca48827e65afb3154aa8ecf06eff45e79d19"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00061.jpg",
+        "timestamp": 1796088625.366665,
+        "sha256": "526543960952754d280e5f1dd73a61739566ae0a20913e5b55e62d7dfe4ce7f6"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00062.jpg",
+        "timestamp": 1796088625.466661,
+        "sha256": "10c0bf84ce98eb782699cc74049143824d27dac51d620610867c8e5ecafbb327"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00063.jpg",
+        "timestamp": 1796088625.566657,
+        "sha256": "fdd6fcfaee89ed828a7fdc3fbfd214b618b4c4b9a344b0b38a523c43f0794004"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00064.jpg",
+        "timestamp": 1796088625.63332,
+        "sha256": "0a90e1e078f3cb5fcb37770e2ec0aa2438cc5abb8f10de5d9532d215d7ce1787"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00065.jpg",
+        "timestamp": 1796088625.749983,
+        "sha256": "5b308e76fb88f8f5e4297f9c90d7037cf5e4245f40dbf8f796f7e2d8edae7470"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00066.jpg",
+        "timestamp": 1796088625.816647,
+        "sha256": "18db5e39d06db35a405a613c6a520733b78f942f9532c97d44c551be2edfc5cc"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00067.jpg",
+        "timestamp": 1796088625.88331,
+        "sha256": "55abc92afe3be84ad56d140598b9da7487ecf3d901d13ef83ca74d2b2118a36d"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00068.jpg",
+        "timestamp": 1796088625.966641,
+        "sha256": "501a2887cda3111e162ede020ad0690086ed42127cb11cf7b27438f98f7b4622"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00069.jpg",
+        "timestamp": 1796088626.016639,
+        "sha256": "6a6dd9de18e343c2a4aafbada84b540cac083f16ec98fdea88e06cd405b2d20e"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00070.jpg",
+        "timestamp": 1796088626.099969,
+        "sha256": "dfd2388eba49d8a7b5635277d78515a05dc1139ce7c3c550a224e2433153bcf3"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00071.jpg",
+        "timestamp": 1796088626.183298,
+        "sha256": "08b1e95553c2ad3683ba8fa2fa48911a859441a63e09e99f4df9c883c1e91057"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00072.jpg",
+        "timestamp": 1796088626.266628,
+        "sha256": "969a9fedbba528f0409fd174ad32340d7f0acaeef1c6b526fafb81c5745f08e7"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00073.jpg",
+        "timestamp": 1796088626.349958,
+        "sha256": "29dbcc2879a46b9060f080de5d4bdd8eb07a68aec20a12a0ce41b7d0d585c886"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00074.jpg",
+        "timestamp": 1796088626.416623,
+        "sha256": "c4aa99796f5b69d3751b89d59bed8b478daa234964a8d2a0329eb1726841e49f"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00075.jpg",
+        "timestamp": 1796088626.516619,
+        "sha256": "f0f056fb6487544d80e2b4ca6032f3eb0a14f92af2bc049ff1c07f1e8d6a3b53"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00076.jpg",
+        "timestamp": 1796088626.583283,
+        "sha256": "7abd6c4174c2ea743cf440372e96eff954561f5a82503b8ed155227ef9861dd4"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00077.jpg",
+        "timestamp": 1796088626.666612,
+        "sha256": "7abd6c4174c2ea743cf440372e96eff954561f5a82503b8ed155227ef9861dd4"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00078.jpg",
+        "timestamp": 1796088626.699944,
+        "sha256": "771505884c241592ed0c622501ca3b61d1be8c600eee3ed0a23757732387a3ee"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00079.jpg",
+        "timestamp": 1796088626.799941,
+        "sha256": "ec72f844dc9fc697159ce73dc1e1e49f933c6248e77c02371b727aa6ccc9b920"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00080.jpg",
+        "timestamp": 1796088626.88327,
+        "sha256": "4167613dacef68c6b24bb544126b7ea4379f8f37aafedbdbb3acf2d90670cf86"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00081.jpg",
+        "timestamp": 1796088626.949934,
+        "sha256": "aac61a41e9ecafc1ccc207031c8d1c30e24eee6290607655daefe78a31d15054"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00082.jpg",
+        "timestamp": 1796088627.016599,
+        "sha256": "464cb129d2b7653efdd1d6a4eff6c9e7b7f01b6ce9be870934316b2737fea92e"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00083.jpg",
+        "timestamp": 1796088627.099928,
+        "sha256": "d3f14ebc75df0810cd613fe1e76168c18f07292f260c6bb57274e68b58e7444d"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00084.jpg",
+        "timestamp": 1796088627.199924,
+        "sha256": "07d9c745c50d06604dd4a01aa48f7b5ccef20de64010f5e47f528ed9fc78f092"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00085.jpg",
+        "timestamp": 1796088627.266588,
+        "sha256": "25f8057dc25a6069b6e7e6e84e9bcc782f4e8c909bcb3ebaa2a987721caaf640"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00086.jpg",
+        "timestamp": 1796088627.349919,
+        "sha256": "6450ff844aaf2ef0d6fb181064fb9ee7399caa2fbf705c51661b2b5d6ccdc0a6"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00087.jpg",
+        "timestamp": 1796088627.433248,
+        "sha256": "dc9be3e6ebc59d6aef12d01af47321d545cede8ff12a8aa5ec9f43c0d1b00fce"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00088.jpg",
+        "timestamp": 1796088627.516579,
+        "sha256": "ade4ebbecb18fca82edda3fed6d622aaa8a9437f1877ad63751259aad1308aca"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00089.jpg",
+        "timestamp": 1796088627.583243,
+        "sha256": "a6a28e05541583e553557cf7ce9b7d64541a980ccdfa1a39631ac67d009cc944"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00090.jpg",
+        "timestamp": 1796088627.683239,
+        "sha256": "a6a28e05541583e553557cf7ce9b7d64541a980ccdfa1a39631ac67d009cc944"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00091.jpg",
+        "timestamp": 1796088627.716571,
+        "sha256": "a6a28e05541583e553557cf7ce9b7d64541a980ccdfa1a39631ac67d009cc944"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00092.jpg",
+        "timestamp": 1796088627.966561,
+        "sha256": "a6a28e05541583e553557cf7ce9b7d64541a980ccdfa1a39631ac67d009cc944"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00093.jpg",
+        "timestamp": 1796088628.21655,
+        "sha256": "a6a28e05541583e553557cf7ce9b7d64541a980ccdfa1a39631ac67d009cc944"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00094.jpg",
+        "timestamp": 1796088628.366544,
+        "sha256": "45a805a363a86b008a0412473a9bfda79694c856c0aab408a52e24f1bcd9ac81"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00095.jpg",
+        "timestamp": 1796088628.466541,
+        "sha256": "5767416e0dac357788b1ae2672bbf96972229ae202b7972fbee06a002a1a2833"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00096.jpg",
+        "timestamp": 1796088628.533205,
+        "sha256": "e4a8992714dc65cf943349b3196a939e71a913ae8140459e6e71a63abbe5f565"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00097.jpg",
+        "timestamp": 1796088628.6332,
+        "sha256": "bcd214daaf4f849d7cadfe3053feb17c804268679358b712d47af68112f91ee3"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00098.jpg",
+        "timestamp": 1796088628.716531,
+        "sha256": "714913ccc70d46cf9570864ba96037938b13e89a256a2c10b72c29680d46bd4e"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00099.jpg",
+        "timestamp": 1796088628.799861,
+        "sha256": "d94a92a39ba6511812b7c669275b6f465ddba7950901276051c37a0dad0fb3c5"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00100.jpg",
+        "timestamp": 1796088628.899857,
+        "sha256": "6af4f2f5fe3853e30c58a0a3bba9b1ae8cde360a872f64fbdea71192d2f1daa6"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00101.jpg",
+        "timestamp": 1796088629.016519,
+        "sha256": "a5ab11d620e0ba87f82953b1e1b7fa45d8022d96845baa83ff17c1b23ae152be"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00102.jpg",
+        "timestamp": 1796088629.066517,
+        "sha256": "f4b615bf00dc8b387ff67d26bf5bd07857324fe6b2b2952761c37c44a0cc09ca"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00103.jpg",
+        "timestamp": 1796088629.166513,
+        "sha256": "858cd70f19cd7efa658e02d047caa61d1a9d159089920938a36b7cecafd98882"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00104.jpg",
+        "timestamp": 1796088629.266509,
+        "sha256": "76d0b5ea4cc0c8a992edc8708d8a46c3f85db0c8e0c476124725a0a3dcb4b069"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00105.jpg",
+        "timestamp": 1796088629.316506,
+        "sha256": "ebbf090a988108e56639196ae79cde01b900b1d800542ceeb24ac5c116c9acf3"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00106.jpg",
+        "timestamp": 1796088629.416503,
+        "sha256": "0626d090b28b78bb210145cea218c497f9322b14603bed853f03ccc180d31dd9"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00107.jpg",
+        "timestamp": 1796088629.499832,
+        "sha256": "174888c953d4645cebc85440f085ad18658cd886f2b7fb19bca73d9d1f59d36f"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00108.jpg",
+        "timestamp": 1796088629.566497,
+        "sha256": "174888c953d4645cebc85440f085ad18658cd886f2b7fb19bca73d9d1f59d36f"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00109.jpg",
+        "timestamp": 1796088629.599829,
+        "sha256": "7874497a77d00de3feafe8a6d053abc8257e53b629443ef9d0321246f5ec3241"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00110.jpg",
+        "timestamp": 1796088629.683159,
+        "sha256": "3c1059fb19c8e90f04f77029ff653b31316d834a1c8546d37359441f24e4629d"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00111.jpg",
+        "timestamp": 1796088629.749823,
+        "sha256": "176a651cd279c28b1d89d1309aba280c49533febb5ee482311da2f07e43ab798"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00112.jpg",
+        "timestamp": 1796088629.849819,
+        "sha256": "01832ca42276a61208ac009b260d7fa78ae938b958ce2da157b30d934ade0736"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00113.jpg",
+        "timestamp": 1796088629.916482,
+        "sha256": "5f42eb0c3ec715d6e6b0c1cd5cc1d18aa8ef7ea28eb16242ddeff5982a6f3b44"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00114.jpg",
+        "timestamp": 1796088629.966481,
+        "sha256": "bc00e5f517dc3325e26214b0937bab759e47f7ec8a461eb08491788c02f2f120"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00115.jpg",
+        "timestamp": 1796088630.016479,
+        "sha256": "f12f8a64d058ea57cee63cf1067081cf8a07fa7dd256562695004ed87bf1b413"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00116.jpg",
+        "timestamp": 1796088630.099808,
+        "sha256": "e2d358f1b4438392c28e49ade853773700a47c72fe3e13f4c8cc4576bf6ee9a5"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00117.jpg",
+        "timestamp": 1796088630.199804,
+        "sha256": "3c14cbb811b4fa9e21318883dc9562a1070a5238b40b079a0da6b4df1e782bf6"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00118.jpg",
+        "timestamp": 1796088630.249802,
+        "sha256": "f0545c5b7b2396a93b9a64b17ae76c1d7e5f9ccfea7b95830dd01bb96b1db349"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00119.jpg",
+        "timestamp": 1796088630.366465,
+        "sha256": "56c1779ef3b47cce6775feef24d5825e023178853501a31b856513f4e495a290"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00120.jpg",
+        "timestamp": 1796088630.399797,
+        "sha256": "796af009afb547105c947bbd2d411b96f260763e61cdf9c4c73e520e60be1070"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00121.jpg",
+        "timestamp": 1796088630.466461,
+        "sha256": "1242860862eea4472dde62ac29bb3dcbda527324d157b33cb0a9f90f86f02478"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00122.jpg",
+        "timestamp": 1796088630.533125,
+        "sha256": "4c0e21fca7fcaf294fec2fa3a67d5cd32ae8a51b94d66f09e0216c8faa30ec0d"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00123.jpg",
+        "timestamp": 1796088630.616455,
+        "sha256": "0fdb1618e051dbc89f2578570c1ad4ba9b3e3118ec6e4b92442146a1edc570c9"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00124.jpg",
+        "timestamp": 1796088630.683119,
+        "sha256": "cb6811ea5d41ba3fdfdfd201a86ed61dc3b7cfb2302983c10ace32693eaa6645"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00125.jpg",
+        "timestamp": 1796088630.766449,
+        "sha256": "199ccf6e9c8352c5911b85749a8d9b673b505ba7a4b095ed63a89e140c762516"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00126.jpg",
+        "timestamp": 1796088630.833112,
+        "sha256": "bf61d311cf7dc3e6b121a9cc4d6d6cc91ba576068641caa955a1aee1f41ef19b"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00127.jpg",
+        "timestamp": 1796088630.966441,
+        "sha256": "e5818483edb3d67965caf98ff37915772b956d25291316d7e3d2fd287018d022"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00128.jpg",
+        "timestamp": 1796088630.999772,
+        "sha256": "e5818483edb3d67965caf98ff37915772b956d25291316d7e3d2fd287018d022"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00129.jpg",
+        "timestamp": 1796088631.033105,
+        "sha256": "9b7bf716a7a2c2b62fd4b80c772258502190b4a381017581e4e7f87a8a60748b"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00130.jpg",
+        "timestamp": 1796088631.116435,
+        "sha256": "5fd06f11ca5a43e7f80e1a265547750a2f969d538bc794391222d2f0c640ab1d"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00131.jpg",
+        "timestamp": 1796088631.183099,
+        "sha256": "241b76e729284fe627a617ef4e4e35156d13bc8ea7857a22d4ab9301b18fdb59"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00132.jpg",
+        "timestamp": 1796088631.266428,
+        "sha256": "cafcd660c2cba90ab107f0737df9ab45b97e93ffff95a2813d185bbee660011f"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00133.jpg",
+        "timestamp": 1796088631.333093,
+        "sha256": "dcd6af33c47f3b8f9e3119100b619b5310605c840858319fea3d2c02d345e617"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00134.jpg",
+        "timestamp": 1796088631.416423,
+        "sha256": "845bd1f6a1b68660e4e2584b4bf295e27f2afca1988e82b434108667f9eb0e14"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00135.jpg",
+        "timestamp": 1796088631.533085,
+        "sha256": "f78d53c095d88da91c7fdbebd3c07b0801805edd2114f7af7b02f08ae7ee97e6"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00136.jpg",
+        "timestamp": 1796088631.616415,
+        "sha256": "25a9f0517709b9ef6e5027382da83a23ebda04dd1c8e9d6581535088de422ca2"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00137.jpg",
+        "timestamp": 1796088631.716411,
+        "sha256": "a20c5bde932d05b5d16fa8b1e0d5e2c87fcef8206553730ba1a854522ade4b06"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00138.jpg",
+        "timestamp": 1796088631.79974,
+        "sha256": "a904238caf239f1fe00050781bda52ba9f1213133fa74740b75be546ffefa371"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00139.jpg",
+        "timestamp": 1796088631.883071,
+        "sha256": "e9691b4162d8643d212427dd0d5d7ef2dce149422c72decee197639a78140dbb"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00140.jpg",
+        "timestamp": 1796088631.9664,
+        "sha256": "e014dfb72a8910687c2c1091ad13238784bc14e1e2ad062777a554ad3c19d40e"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00141.jpg",
+        "timestamp": 1796088632.083062,
+        "sha256": "a412e328848512b05749b6ead34a54464496c2b5a12791647fdf7e5db4b93ca4"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00142.jpg",
+        "timestamp": 1796088632.116394,
+        "sha256": "a412e328848512b05749b6ead34a54464496c2b5a12791647fdf7e5db4b93ca4"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00143.jpg",
+        "timestamp": 1796088632.166393,
+        "sha256": "a412e328848512b05749b6ead34a54464496c2b5a12791647fdf7e5db4b93ca4"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00144.jpg",
+        "timestamp": 1796088632.416383,
+        "sha256": "a412e328848512b05749b6ead34a54464496c2b5a12791647fdf7e5db4b93ca4"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00145.jpg",
+        "timestamp": 1796088632.683038,
+        "sha256": "a412e328848512b05749b6ead34a54464496c2b5a12791647fdf7e5db4b93ca4"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00146.jpg",
+        "timestamp": 1796088632.799701,
+        "sha256": "c9c80510fe992f852a34b13af380fca77545220f3730aec3f6900dd12196efc1"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00147.jpg",
+        "timestamp": 1796088632.866364,
+        "sha256": "21658eaa4d2fd267389d9b0ee00fa2f6edaba0bd4831b98556475db68a4cf5b3"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00148.jpg",
+        "timestamp": 1796088632.916362,
+        "sha256": "d486160eb92934a675c4d0e1ffa959d2adbbbc10c3aaecb443fda72e689f2a7f"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00149.jpg",
+        "timestamp": 1796088632.999693,
+        "sha256": "48df73ad819d95baa6cc7181a174b3e7159ebc67aaae91ad702db8fecb0390c8"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00150.jpg",
+        "timestamp": 1796088633.066357,
+        "sha256": "d4ba49716c42a44e8fa6869590e98d32d4048ce8f2cc4b342776ec053b938c7d"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00151.jpg",
+        "timestamp": 1796088633.116355,
+        "sha256": "c8b7e34c14751ec66c54f362f7f1f0192c50417bd6de763b46b125902dbd5cc9"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00152.jpg",
+        "timestamp": 1796088633.21635,
+        "sha256": "d24b6788fc217def58f389b2f66e6796dee2f631a1094a942549dba96c01e18a"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00153.jpg",
+        "timestamp": 1796088633.299681,
+        "sha256": "7e5c629b891d1e5ffd2bfd005db38b3330ce37f16c102b69d28ae89a70712cff"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00154.jpg",
+        "timestamp": 1796088633.333012,
+        "sha256": "7d41f802b771533e5e6dcfee84c596e6e2c7d874ffc787b31412c5bb9a47ebdb"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00155.jpg",
+        "timestamp": 1796088633.433009,
+        "sha256": "acf5471d3dbc3a3e4c5648ad320d52b667803bdaca4126bd4f1987b55e7487cb"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00156.jpg",
+        "timestamp": 1796088633.499673,
+        "sha256": "31017309f6e25a57ef58c77629e17732bc4ff0ced857539d1ba6529d42276075"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00157.jpg",
+        "timestamp": 1796088633.566337,
+        "sha256": "edcf766127d08c64ebd6ed392bb82b9c073b025f29e9a1e0fb9d391d865bc786"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00158.jpg",
+        "timestamp": 1796088633.649667,
+        "sha256": "bd941c7b1ae31dec214c90c1aeb7858b8c591263a354e335a9a2c66ac3a1baca"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00159.jpg",
+        "timestamp": 1796088633.782995,
+        "sha256": "bd941c7b1ae31dec214c90c1aeb7858b8c591263a354e335a9a2c66ac3a1baca"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00160.jpg",
+        "timestamp": 1796088633.832993,
+        "sha256": "bd941c7b1ae31dec214c90c1aeb7858b8c591263a354e335a9a2c66ac3a1baca"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00161.jpg",
+        "timestamp": 1796088634.099649,
+        "sha256": "bd941c7b1ae31dec214c90c1aeb7858b8c591263a354e335a9a2c66ac3a1baca"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00162.jpg",
+        "timestamp": 1796088634.349639,
+        "sha256": "bd941c7b1ae31dec214c90c1aeb7858b8c591263a354e335a9a2c66ac3a1baca"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00163.jpg",
+        "timestamp": 1796088634.582962,
+        "sha256": "bd941c7b1ae31dec214c90c1aeb7858b8c591263a354e335a9a2c66ac3a1baca"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00164.jpg",
+        "timestamp": 1796088634.716291,
+        "sha256": "301aa80986592464cb6582da53afdc528abfed95e236f674b002d824680abfe0"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00165.jpg",
+        "timestamp": 1796088635.199604,
+        "sha256": "327e2016b1095a5d31c631825e0eaf55ba0e8a6ee7c0cbd010bd23625123dcda"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00166.jpg",
+        "timestamp": 1796088635.96624,
+        "sha256": "0a1164bede9ef676dd30112483f3ab2f6ecbfebc171547e8b1a6859a5713eb58"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00167.jpg",
+        "timestamp": 1796088636.499553,
+        "sha256": "d39afaa6d1bb460d7dc704e71367f71994407c912d3da46b950e536a14b23dee"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00168.jpg",
+        "timestamp": 1796088636.866204,
+        "sha256": "c5fafe29af3bae734aa2cf943bf582c5866fdedd523c0c25c97e32b1db973a37"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00169.jpg",
+        "timestamp": 1796088637.066197,
+        "sha256": "510884e88b55a125ddbeb5adc87bf97d2e818219f2c4f06430571a9459f54b3c"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00170.jpg",
+        "timestamp": 1796088637.249522,
+        "sha256": "04d212fae5b10c8bad8a94641e5779543cca5482cfc7e02bb4b78321e1fa10a2"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00171.jpg",
+        "timestamp": 1796088637.416183,
+        "sha256": "b91e7b67e74b7904d9ce3e3169a4170c6918d6136e48fd600c5665e467a96f58"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00172.jpg",
+        "timestamp": 1796088637.582843,
+        "sha256": "49a175bd58bff206bfb8b9f6f9706d0b6a0a83d987fa240094aa3a811ff50c8e"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00173.jpg",
+        "timestamp": 1796088637.682839,
+        "sha256": "f08d8947de9ff63096a961aa9e601cf8dfc6d21addf95d76d9fc06d8453fc537"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00174.jpg",
+        "timestamp": 1796088637.732837,
+        "sha256": "980145768154b5acf8266dad556bcf26f67c74d5da8d3e30fd975d94f70dadcd"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00175.jpg",
+        "timestamp": 1796088637.799501,
+        "sha256": "8c93a4c253f6e97bb76846a36a4c79aadb5e9f14339fae49825b1ddc963d94f2"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00176.jpg",
+        "timestamp": 1796088637.816167,
+        "sha256": "6df1857f7413e6d914df4256e2a0cca9a6811dfe851d936f83c20318f219af5d"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00177.jpg",
+        "timestamp": 1796088637.849498,
+        "sha256": "43c0b5188136a93fbb632170b36223797c87a5eef89b962b704e59131cb5486f"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00178.jpg",
+        "timestamp": 1796088637.88283,
+        "sha256": "a137a2358b548a769b33d4c864c2d80aeb1127831c5adcff13fa7db5bd965461"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00179.jpg",
+        "timestamp": 1796088637.916162,
+        "sha256": "48767e15b04dbb9640d2570051b98f00505c28bd6b2fe227173a858a2b860194"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00180.jpg",
+        "timestamp": 1796088637.932828,
+        "sha256": "fc227362b3cb8bff184197766cf8fa56871a4c3f28d5370da8f99fcd5719d0ad"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00181.jpg",
+        "timestamp": 1796088637.96616,
+        "sha256": "578f39d68ed458b3dc116a7d38532ded44e97716560ad72e58980e9ae26a43a9"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00182.jpg",
+        "timestamp": 1796088637.999493,
+        "sha256": "0cd745d47c0aca1adc75a3ea6fb2935d5a199f992ef926d50dfb5c96715ab061"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00183.jpg",
+        "timestamp": 1796088638.016159,
+        "sha256": "0f0a041a72f8642709bd0870e504c061a8e63db89d39de1b5c27c9ccc98d2edc"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00184.jpg",
+        "timestamp": 1796088638.049491,
+        "sha256": "d939d0561dbf6c794ed892e2abcb6f5a72d0c72e6a40ed829a3caece2a9a7730"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00185.jpg",
+        "timestamp": 1796088638.082823,
+        "sha256": "e38f4007a0cf1a3c8d00d085c8f91ef6ef03b85bf751e0dfa170f2b3360e64b7"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00186.jpg",
+        "timestamp": 1796088638.116155,
+        "sha256": "82af9883dd5abc08dcbab2809ba9d9db3eb71ed8afeef2fdbdb7f2a8b1d84add"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00187.jpg",
+        "timestamp": 1796088638.132821,
+        "sha256": "94a22b7fdd384aa980f5fe627ccdbe5812b515ac9383717316e75f08a2ea47d6"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00188.jpg",
+        "timestamp": 1796088638.166152,
+        "sha256": "b1f11ac3b6f39133051a352b670fe837d49619c7f2dab68f0acf08da12cf4e8b"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00189.jpg",
+        "timestamp": 1796088638.182819,
+        "sha256": "236ee933eba180e33c03870f390c39888b717716db4eac6e054b7bd8f9216001"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00190.jpg",
+        "timestamp": 1796088638.216151,
+        "sha256": "533f980c1a5b16ffdb0865498bbfa6f6671b5f63237692f34401d8297356b304"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00191.jpg",
+        "timestamp": 1796088638.249483,
+        "sha256": "24a03f77a237b863ca6ea4a05b439e6dc4ae8a415153358da2fa8fd40bcd6df1"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00192.jpg",
+        "timestamp": 1796088638.282814,
+        "sha256": "e75da0baf7fa71b4f8798296971e229d6ae52bd69e9bb3f286da010f0585e376"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00193.jpg",
+        "timestamp": 1796088638.299481,
+        "sha256": "c773c3bc783fbedc3087e7083ef9ac290c518f288d1d25de160c67ecdc0aa98f"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00194.jpg",
+        "timestamp": 1796088638.332813,
+        "sha256": "415be8c2730cfa5e648c4c4b00fb0d414f201da7413bdb6b80cfe4969b1205b6"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00195.jpg",
+        "timestamp": 1796088638.366144,
+        "sha256": "b386ab221600626a49eafa13f5ba5179fde096fd307aebc9092ac7b8fe0ede30"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00196.jpg",
+        "timestamp": 1796088638.399476,
+        "sha256": "d944fc1d3aa44b9e682b789cfc7d8e3ece2211ebaa782725e8a55af8e377f352"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00197.jpg",
+        "timestamp": 1796088638.432809,
+        "sha256": "3da3d16e16b213ed4faea233ddf3b9d6dcd80797977dc1733b3aab063a9e911b"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00198.jpg",
+        "timestamp": 1796088638.46614,
+        "sha256": "eadc1779069d92fadfdd7c9f97a86f5dd803ec2548c90eb8f972cb6e4c62cdca"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00199.jpg",
+        "timestamp": 1796088638.499473,
+        "sha256": "bef28af28f393665f7644a3aaff495ccdd91edf68f59c238a31db62b1df56cea"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00200.jpg",
+        "timestamp": 1796088638.516139,
+        "sha256": "3c33c86c278c570a541cdd5472876664e8958e5085dea73a968ecab57373b7c4"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00201.jpg",
+        "timestamp": 1796088638.549471,
+        "sha256": "c8500a597dabe7bf3da78a0bc48b587b290c3d8e8c1fc3068a6a6353a64965ba"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00202.jpg",
+        "timestamp": 1796088638.582802,
+        "sha256": "d740bf18256958964307ee65e03145f96e710ecb2f123f00200519dda3c12f4e"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00203.jpg",
+        "timestamp": 1796088638.599469,
+        "sha256": "2fcfbd310ba2711d218b0ccc3c0b5bb6ccfb4eb6a5ec89c82db47bca4436882b"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00204.jpg",
+        "timestamp": 1796088638.632801,
+        "sha256": "d95fe4511aa78ac25cdf8ff4a790a58b332a8cd3c05422247bb9bf34e1c7769d"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00205.jpg",
+        "timestamp": 1796088638.682798,
+        "sha256": "bfb73e054176a2d7a48cb076597c31086498534c5b396f8eb51bef193a1b7dcb"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00206.jpg",
+        "timestamp": 1796088638.699465,
+        "sha256": "bf6371602e93f6afcd3054b756f4959df10de8c11006c773e52707e976eea8be"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00207.jpg",
+        "timestamp": 1796088638.732797,
+        "sha256": "b31959f5bd4a648c7400b7fe94dd747534cce330bdff7df4806f7908c3e88a4e"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00208.jpg",
+        "timestamp": 1796088638.766128,
+        "sha256": "66da2e7bd74de28e952e0688d545439f5821e136a9714cfab2876ad096c610d7"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00209.jpg",
+        "timestamp": 1796088638.816126,
+        "sha256": "b40a2f2523954e1dcb14e6cc4320ce56165aa6a2ef1f0b32dd7be83ab8e4cd7a"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00210.jpg",
+        "timestamp": 1796088638.849458,
+        "sha256": "21f41e7a69887d9a6181e476db1988fdd225c68021bd429b5b52ef31930167b5"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00211.jpg",
+        "timestamp": 1796088638.882791,
+        "sha256": "0d2501f58c7cad95f83d7aee9eebed3e8ef0793e4ca1e3a3ce00b61dd63d3bfd"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00212.jpg",
+        "timestamp": 1796088638.916122,
+        "sha256": "0ccb6431fbb5495c609ef392d0bfb308a76b4eb29689a55b98ff68df608482fc"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00213.jpg",
+        "timestamp": 1796088638.966121,
+        "sha256": "9c55bc7eaf9380abbf225985084e49f99aacfb5457852da8976850a49c342e25"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00214.jpg",
+        "timestamp": 1796088638.982787,
+        "sha256": "2446cb07b3edde19e029245b879bee4fc876f58a2a7122950d979e1ed04701fc"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00215.jpg",
+        "timestamp": 1796088639.016119,
+        "sha256": "39c3217e54604d2317b9b5fccbb6ab28ccde77245bf6ef50d85f065e31b61416"
+      },
+      {
+        "file": "/tmp/painted-ruin/frames/00216.jpg",
+        "timestamp": 1796088639.066117,
+        "sha256": "96da69eac1a7224b9d709f1e562d0f0624ad177be3d20f05196aa19a23b7755d"
+      }
+    ]
+  },
+  "sourceAtEnd": {
+    "play/app.js": "e6b4b64ceea6c9538483f5e3b4fef42e674fd9a53232c1795ce0d1a44b2e72d4",
+    "play/audio/music.css": "b2c360838c337cd14e73a24ccc5a55f16e9ff9c7f49136ba250df75b071f7432",
+    "play/audio/music.js": "eb767d621e1a1a706c5a887a13776430029de3b94ceb0c26c4f43e9acd057356",
+    "play/books.js": "e8d97273d1dcc072f9121c4edebad245a7202b1f249e0c0b3cac22cad11a035a",
+    "play/city/city.css": "9b670e261c51c6fc08f8c39832c7003bbed361ac72621bce98febf79183f83e7",
+    "play/city/city.js": "3ee8e327745b76f99178c976f7519efc9d7d90469e3febca62423c9c91dcb34b",
+    "play/city/explanations.js": "ddc75bd9bae0edef3715317e956aaec08c999f60ccde5b74f602d46ded1df02c",
+    "play/city/index.html": "3fda72b8c286ba08260d375297db027319fadfc54d1f347485934735ebcd584e",
+    "play/city/inspection.html": "1f4bffdc92abd3b45c57b234cff53e27db92323604f87075c7c9f19302515dc9",
+    "play/city/inspection.js": "7c0eb0adad055d8f30fcb654bf8ecb2f768efa956688e20018ad30b7c4681810",
+    "play/city/modules/art.js": "60517c26af158e5130f078e65aa1f3c65830727d286c4a384281b3fb6a101cb7",
+    "play/city/modules/catalog.js": "a1a2d937d1f7842b2fc367e3ae08870c6aece05af76b84d38b6062aa28c9c51f",
+    "play/city/modules/growth.js": "02274880b5533625d2a10dc1461ebb9c2ede678443fdb8cfb70da04e88aa25ae",
+    "play/city/modules/scene.css": "f661a84889fcdfa010b1dd03f61d1c3f5dc2755fdb2fc4f026678baacab86b58",
+    "play/city/modules/scene.js": "84e2b4833a5129df9ca711a6024d2ba47bbebea6c88f149aab50914a4394a3da",
+    "play/city/modules/store.js": "a04f18139c6fb8afb56f237bc861efe850c59ca22a69a188807697a14195d9a6",
+    "play/city/modules/text.js": "bce5332d1598b9f95677fc391b86c14c08b6f066543f8591713d595d526baea1",
+    "play/city/text.js": "bca7f67210c3aa0680d6143cb44cf25dafaf49df0f55568d845220f99d12a8bd",
+    "play/city/thoughts.css": "b5c22e63eaca2c7bee948aaaebbd9aef096a9d9c95cd1cfb209a8c528c73eb52",
+    "play/city/thoughts.js": "9915baf9dcbfc672f91e6c7467c099a363ab2068baed413453f94d40c686b2fd",
+    "play/city.css": "4fd404eeab6d0f5ce9517bd0ca31d22ab69dd2bc310eeafea41d96dad47222c7",
+    "play/city.js": "cb043a29829a9064808b2cc3b527086e4706b02567ff2cafc74923e5cbd7c6ac",
+    "play/collection/catalog.js": "a2c7bcc11cb7a724765be18f08a0443614bd724945b421fbb7d2dfeda5d1dab4",
+    "play/collection/migrations.js": "6e549c798eec2a9e11c46c75af18e1f6e686db64b636e26cb2df4dd395f0d982",
+    "play/collection/reader-bridge.js": "42828de795d1fb58779feeb4ef3aac471a278de80dfe1d8dcc169804ee770dfd",
+    "play/collection/reader.css": "3e4f037042c4d5c2e67940370849cbf036d747ac7de0fc1ebb4c0529b6c0dc55",
+    "play/collection/shelf-text.js": "ebb6341030da55e1323ce3319ea66e6cf3345378012d7aa53335795bd013facb",
+    "play/collection/store.js": "af22d27cbe104fe4e0b8dc613c590d8891a37814d315142769fe90bebfb9c82e",
+    "play/ending/ending.css": "14a509f6a69f71ba51bed38969e8e816f3de100032ee8b896920527a7e6c44ef",
+    "play/ending/ending.js": "d51a5c06707f81fe413b179571522ab1f9f93c404586e5ec134c06f5e6321b9b",
+    "play/game-shell.css": "ee148772744e9847ead009d3cc5f907220ee38ac040d6779e7cb79a8a337c6b4",
+    "play/game-shell.js": "c83cb2a7eabc23f15c9abd2ed97218129d722788bcbfaa2720be0244ef025fbb",
+    "play/game-theme.css": "009cfa5ea95061b5d277f048255ca31bb2bae40332305f01fd05d2283daf256b",
+    "play/game-ui-text.js": "c8a7d02b15ac9e025483de710d3f3e8f59ac7d1572cfbe5b0e474147abb9813d",
+    "play/i18n.js": "8325d6b746278ecd88f396a7b342610ccdbb10757884a49167b4e2cb2c39ab09",
+    "play/index.html": "484a3497a02ed1762482daacf3e562e0440e0abc80c89bd44c73213c340f04a9",
+    "play/journey-save.js": "ee8570f1315ef034bf9fd063998802d3b8411bde8069089544fa791b5e21945b",
+    "play/map-mode.js": "c737e3c1f3c3dc955235400665b43fa51f04dbb643cd14048d6494e522c6285f",
+    "play/navigation.css": "74082c9a6736f776fcdf5e9b6e79e1bf684dcb7f6c71a73710f286eeecc6e6e7",
+    "play/navigation.js": "53adaac76928d7c8c24b2d505ddefaffecc4df9d7a92843b6b23b96a8c0f2109",
+    "play/opening/data.js": "c7989ffb40729dcfbfbc949f7ce71b721f8e919691080b41d30cf61cff8b020d",
+    "play/opening/opening.css": "bd54cb8a2950f2e5fb3da2bd7199d0fcc7a22adbf83fc3482d8c88686d4ebd77",
+    "play/opening/opening.js": "52d747d40267de725ef330730602c574ecb4443831d5ecf9a7157ee86f357c2f",
+    "play/play.css": "be8ee8ca3fd2285ec29cab6507a12976f960e22bdc087bb3c416413169e5ac6e",
+    "play/progress.js": "eed73c2d8ea825530a1146eb4e11ea0fdfe39df55d140046d72afd172131c38b",
+    "play/prologue/data.js": "f263d832a37d7e525a8de9459fc1d24dfe5a970e14ba507bd2c07a41e18921ad",
+    "play/prologue/prologue.css": "b2fe44dc60545115ff5b8ffc7fe13b103d31573bcde1143c8c571c50fa9ef132",
+    "play/prologue/prologue.js": "75fc2f82e0f432dfaf132e26913ecdd42a4ebe05f22ea01c2ef26ca7622ba6bb",
+    "play/reader-bridge.css": "a85ad30614e5685ed9ee48e71a77435715d489238e5f1dffa31aad3230d861f7",
+    "play/reader-bridge.js": "10fa4154e029b0a5ab5931655516dce99268885432e0d1bce429219cad45ec3c",
+    "play/reader-labels.js": "89b219cce66c904da6c438f5e9f824558f30a0140d0a9c2d5bcb8ab96a4f9b15",
+    "play/route/data.js": "40085cfcc88b7062d11add91a3c111d50fe5a8c16d2c447fadd234fa4a072326",
+    "play/route/eligibility.js": "886c969bf75ad09c808e3c2027d7333c2022350162af9027493e459ea7e17229",
+    "play/route/metadata.js": "47cd585bbf21eebf71e32ed643818d247d5eddee5f0276e95c3b42aa86996943",
+    "play/route/selectors.js": "2bd08ec3f509abf437d15e61162c243ed4a13dbc2b09c349befb44266dae66cb",
+    "play/source-data.js": "2408f06e94e9f663280cc264b897b44631561c3fd0e48e617fde0aeb648e81bf",
+    "play/sources.html": "17a887b9602b42d6c1e3da5d031b993f3758a9601f0aef4edaf1558485e86945",
+    "play/story/completion-receipt.js": "ca4655c3ef6cbd79e9c16a17f9c7839d16235550503b8bc21bd711b599f71421",
+    "play/story/data.js": "5b77a5099dabf21e28240f3410e75800e8b3d6d825ccc51008f763561dc74826",
+    "play/story/dialogue.css": "5aad2531344c14278d593534fa98dcf96a557e14bf81104b6e19c0e7236480b5",
+    "play/story/dialogue.js": "21597efd64ad1a9f34b3e9740f9a460111b88935de69e594adf5c74ea69dcb2a",
+    "play/story/doubt-stage.css": "451e2d71913688b8b61a0610adbc0782bd7aab807dacd19fa73aaa072b2f6fd0",
+    "play/story/doubt-stage.js": "9ef1cce5dec3a1ce30531c5c7fff164d048def2ba41b22c5235282db0f241116",
+    "play/story/flow.js": "cecf44b0752ac2371f6f3e193c361581bf1a00ce69b460efc44d1a9ab56f60e9",
+    "play/story/handoff.js": "4dbab7fa341520977e4be6638b8da2d81442023d889eeab8f4a8b62b3e6f1aaa",
+    "play/story/pending.js": "3835270982aabc881ec59de620e0fb3351110394a0cf06934a00020f9d8f1e9f",
+    "play/story/store.js": "4ba829c9a868173c54fc0182fa32e276b8c15f3f7b64ef66ccaab1236ed542c3",
+    "play/title-review.js": "8a621eaa224f1c0d337c17d0c9f2c73d1b1a189a2ee95b289865eb1d151c79c5",
+    "play/title-screen.css": "2b9fb8d8d7cd4e1215f368713c4399bc2a56f8dfde46fba6318f7a844149516c",
+    "play/title-screen.js": "7498a592b43a786755a236485e1286cd7c5beb4459fd055e493cd0f11f3cc59b",
+    "play/visual-v2/art-directions.js": "38226f50b9ff65dfc67932e4b4a1da85f3b3d83aefda682d9b0db0932fe9e60f",
+    "play/visual-v2/city-rewards.js": "b08095a45cd2ca0f163d78c6456da0ba9223fd8e93f688f030907e468b507fdb",
+    "play/visual-v2/city-tactics.css": "4184384b1e9ff548003be1d6e5c21d05b0ebb4074b3a0636ee40ee8440fe208a",
+    "play/visual-v2/city-tactics.js": "787a772f782f92353f2c3e6625bb8e4cca3b65d836367317b1c1fec8cc5878af",
+    "play/visual-v2/data.js": "cc712c9fe52939239a1b5f0638565b7b3fd4022090530560f80d0b5faf13c5c6",
+    "play/visual-v2/index.html": "4d72d5867cd6b031106f75c9683dea9ef3b8959358cc7e4595ef5cdddb12373f",
+    "play/visual-v2/network-data.js": "36575768f6fd6b7a49cc2d14c2751d5770898fcb7ac1acca36b14f3a712e086a",
+    "play/visual-v2/network.css": "712008de410b93549c4b0e20df51f2332e8b0d3d05e6dc50f55d8995e34908ce",
+    "play/visual-v2/network.js": "2cecd4ac73cf19d8a3b46e81f0dd8029faa30886444604b2a9d25bd240dc9327",
+    "play/visual-v2/preview.css": "5d149c9228fa623955fb91a345faaf1d31cd9c0a08f86fcc41d2b3b1887d1480",
+    "play/visual-v2/preview.js": "39e624868ed0585912c734bc2135b29a7d848c0cc88c64b93e0ed50dfa3fde3f",
+    "play/visual-v2/shelf-copy.js": "58b327a73582b7b6b8afecac1ea5dd12f612d5547bb3ab35acbd11c41052d842",
+    "play/visual-v2/shelf.css": "4a36a177cf9342f545ccea90a2cf470801ecbef1f86c822e191d3179f3125fe1",
+    "play/visual-v2/shelf.html": "97de7c71be25226603d5319ef5368256f8a1c644ac3daefb9ce50d0771c801ca",
+    "play/visual-v2/shelf.js": "1ddf7881370a223a9c50bc5a2969250c6a98c68a8b7a76c90ce26e064b8fc949",
+    "play/worldmap-v4/camera.js": "1193a86cfb108e72611c1956d8b21c0232f83098ed98f7c2d0d69fa8f079ec45",
+    "play/worldmap-v4/completion-feedback.js": "b1b5dd5ede198572fa7ca7ba3df0b15714493282e918861d889052327aba0da9",
+    "play/worldmap-v4/data.js": "57c7e75fbdc4297b21eb9e6f3eac9b1823032279f99a583aedf5c9165044ef85",
+    "play/worldmap-v4/harbor-castle.css": "476e90572d274672146e54789ddaf1c561f416f3177298c99ea5f620421db0c1",
+    "play/worldmap-v4/harbor-castle.js": "7922519baff271528f66314c69348cd6322989e031a9f37415fef7016b4dd406",
+    "play/worldmap-v4/index.html": "6c0a410829b2bf8a57e150e1dfba3d3d67105ebd134116bf9e74b715df97426a",
+    "play/worldmap-v4/ocean-frame.js": "9609a8c57bafbba73359e8e2526299372a666a3bf4485dd8d139fd1069390f9e",
+    "play/worldmap-v4/text.js": "4b1ebd9e1947fd84a539fa0e0c1ab47dea08abdda4f94637ba731c126acd0e23",
+    "play/worldmap-v4/worldmap.css": "a03bd49a84645f102e89e6f43bfa8eee38222569c368c3ca2957fadf5e06b588",
+    "play/worldmap-v4/worldmap.js": "0c00b030ce26ebca6f19c5007facd0e89e280a3bb08620c7d1ba6d644c505572",
+    "game/index.html": "abcbe0cbc4c663878bf86c95e09e13deddd82f6109a8fb149358cf42c3f883c8",
+    "game3D/art-study/actor-shadow.js": "6471675faa5db8be0f2392951a209699ca5f330db143e644cb1fb98b27ed5404",
+    "game3D/art-study/boot.js": "1474a1b361ff6d81e43db526f7bd0cd82e9889952dff474c76ab95b336077ae1",
+    "game3D/art-study/characters.js": "a53c221731e1ff23e624bd5bff6c4cedb1358e23791536ec258cc62394d48d0d",
+    "game3D/art-study/conditions-court.js": "30cc3c9e0820a67d0607f95c964630699320d01535e1d42277ca09e587149842",
+    "game3D/art-study/environment.js": "0eacd61e1fcbc3f8374f4274a6141c4471e1f2121f81e344664fc24f5d1f3c5d",
+    "game3D/art-study/flora-detail.js": "676e682bba182018e2ab9f6542a489baa0c1fbe3099c41274bf5eb488c527741",
+    "game3D/art-study/grand-architecture.js": "09afd2f07f7eec7ce9dcc53033d8ec7e408cd43936b0ded54f71c11c57a36c26",
+    "game3D/art-study/index.html": "366b6f91ea20bf9e9175d13f7e359bb586b37dba2849f93b134e1ee6db0915c8",
+    "game3D/art-study/lake-gardens.js": "79082add26ffe7d2b1a7d636f5c740168c238c7193fd5ccb233dcf0d6e0ba2ee",
+    "game3D/art-study/landmarks.js": "9104a62d9ff82fc652f72f040c2dc58e867401d63d490b61d9ff8fae31ffcdd4",
+    "game3D/art-study/materials.js": "bbe92c7cb09f54c3eb6836ea6dd01214acf401489d951c50647ed757e1153959",
+    "game3D/art-study/presentation.js": "8f2286127783735503e761876c9127f3ba355a779701b707236a10b8a751ce42",
+    "game3D/art-study/scenic-terrain.js": "ec90869b506b21be1809cb4119cf5326b46e7f6c907613c42f469e410d864a39",
+    "game3D/art-study/terrain-channels.js": "f42555cdb46fd6cb54f7ad53d52d3ac75b624a915e70a582c7a44a237b363fce",
+    "game3D/art-study/world-environment.js": "fb30e6c1fcccc1c8fa7fc2296f60d73af4978f3bf5fe0cfb9b905b829048c8f0",
+    "game3D/art-study/world-study.css": "58e981530c5439b2d22f5310ffae754645f1680f395496f08f4d37a83dda114b",
+    "game3D/boot.js": "78a2118987b533cba771216a0777355261f829a60a1fefb56295877870daad84",
+    "game3D/exploration.css": "626927c4fca2bf0460a2852c78800d51acf8ad5973343fc88607530814d9316d",
+    "game3D/exploration.js": "010ab90aa59041104d78e5949b7d197a408424aa36d8c6e4922e56ffd0529fe5",
+    "game3D/index.html": "f30fec9d098b9f2483501b0e5bbe9f94b33359e054b1ef2b9ecb3b1702d00f28",
+    "game3D/journey.js": "2ed61425c34dc19df46bb4ac8d53da0e3aeaae132d024b75e2de4fccd07cd81a",
+    "game3D/joystick.css": "3d53390def9164a4afbdebd52c01235232a73237e3603cc207ec30dc1bbe2540",
+    "game3D/joystick.js": "0e48fb5f4bbf23cd233aed482116c41588253a3b546a12477b715b83f2eb5f93",
+    "game3D/kitten.js": "e9984f413b428fa4d0b9610a916ed1cda5251bca169f4cc912b07fc96bcf5345",
+    "game3D/preview.css": "4e04b6d4c7121c702adae8ac7475e0c820fdda99444effb99cd43e3494e20594",
+    "game3D/preview.js": "d659c21e71552842d4987004f44382bdaa1257d71671e48bf9388cf9610f8414",
+    "game3D/ruin.js": "b866b32a226b22550b9a375061771bdf6da57e7853caea262fe9a6204ca2f98d",
+    "game3D/running-kitten.js": "d5959f9b5a5ab5a49d060c53ada951cef336223181978d60aab1f74f739c4b23",
+    "game3D/vendor/OrbitControls.js": "b97879c748170baadeb3fb84cea1ffdf4674e283dc06042f34e2acb95a76042c",
+    "game3D/vendor/three.core.min.js": "61ba0df005b05991361d040d8ff670e1aadfd0ce7aeebd1fdb0725957a8957de",
+    "game3D/vendor/three.module.min.js": "e2b5ee6bccd38fd6d8a2428546b83c5f2426d84b152ef82be8055556e3b40eb6",
+    "game3D/walk-cycle.js": "48417d06a398725519d885e80a8de460385c88456f85d3911761b57653190e34",
+    "game3D/walk-ground.js": "4025f6d70d8c7083b58ac37fe938377e46b9cc80db42ec7074b440730ed6bd28",
+    "game3D/world.js": "dca51581f3bb5589b331f0e2ef1b87668f435c93ce07de17ac5c2916f9dbc0dd",
+    "game25D/index.html": "f0cd5689a48c69587fa559a84905aabc81d317fcf83a4015c360b92bceedc0c0",
+    "game25D/preview.css": "a2a75aefef03aef5570d93a23457f756662f5f76827dd27d0134e8dc8c11c939",
+    "game25D/preview.js": "736fdd4dcacfec387ada7a1bbe5257eee25558fbd94e2d07de1572d6f002cf2a",
+    "game25D/ruin-ground.js": "8b47d0bfee859dc988607bee6120fed2e91f11876515922c2ce5056ccd1751ab"
+  },
+  "sourceStable": true
+}

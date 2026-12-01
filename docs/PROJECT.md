@@ -1,5 +1,11 @@
 # SutraZen project context
 
+## Unpublished fixed-view2.5D wheel-station study (2026-12-01)
+
+The independent `feat/painted-ruin-preview` draft adds `/game25D/` only for review. It reuses the approved single robed kitten and circular analog controls over a region of the unchanged actual2D atlas, with translation-only follow, ground/plinth/water collision, source-pixel pillar depth sorting and an explicit original story/eligibility handoff. The two newly mentioned attachments were not delivered, so this is a provisional composition/mechanism study, not final forest-scene art or exact broken-pillar alignment. It does not replace3D, add a title/settings mode or change production source files.
+
+Actual native joystick route recording, front/back pillar images, portrait follow, original Four Truths dialogue, CPU ground checks and final WebKit rendering are recorded in [the preview validation](painted-ruin-validation.json). A download HTML also runs from file origin using the published shared components; its local storage is separate from the production origin and its explicit button delegates back to the original game. The prototype remains unmerged/unpublished pending the supplied art and author review. Physical Safari/PWA/deviceFPS remain untested.
+
 ## First-gesture music, flat2D dock and analog walking (2026-12-01, current)
 
 An ordinary「開始旅程」gesture now precedes the group-kitten history. The65BPM player is preloaded but deferred while that gate is present; successful native playback/decoded/nonmuted output is checked before the historical text starts. Saved music-off remains off; an actual media failure provides retry/read access. The same decoder continues through the mode choices and train without a restart. This addresses first-load browser autoplay policy instead of assuming initialization produces sound.
