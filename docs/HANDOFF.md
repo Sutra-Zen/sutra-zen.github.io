@@ -1,3 +1,17 @@
+# 智慧王都可行走區域與右側海岸（2026-12-01）
+
+作者核可智慧王都概念畫後，要求讓小貓在區內行走，並補上右側城鎮如何接到海岸；北面海岸可由山脊隱藏。分支`feat/wisdom-walkable-region`接續main`d2872f5`，新增`/game25D/wisdom/`，保留完整世界`?view=world`。
+
+美術使用imagegen依核可區域母圖補通左側山腳與北岸小橋，再延伸東側坡地、岩岸、海水、觀景台與乾沙灘。最終原生1964×801，邏輯2455×1001.25／1.25顯示；不是4K素材。原畫／本輪原圖與SHA記於assets/provenance.json。左側禪定區與南方半島沒有擴畫。地面、互動、碰撞及精準前景遮擋分別設定，避免重新貼相同樹木。
+
+沿用原37mesh禪袍墨點眼小貓、圓盤／方向鍵、步態與實際mesh陰影，本區PPU24、固定45度。具名路點由畫中像素與高度逆投影，共享連續高度場，左右環湖路、橋拱、宮殿階梯、海側步道均有真地面；湖水／外海／牆／底座不授予行走。公共路連通，花丘與其他原地標內區維持原資格實體gate；不以拜訪授予閱讀／完成。
+
+world原流程先處理歷史／電車／mandatory dialogue、獎勵與結局，再依前五關／末關轉本區，其餘中段仍完整世界。結局看完後預設回本區；world右上「智慧王都」可明確進入，`view=world`可留全圖，無redirect loop。讀本／城池／書架沿原map-mode返回，再由router選擇區域。原collection/story/pending／備份schema及底層singleton URL不變，僅新增wisdom-position步行位置key。
+
+精確來源、完成檢查與尚未驗證項目見[本輪驗證](wisdom-region-validation.json)和區域README。實體Safari／PWA／裝置FPS與桌面模擬分開，不預先宣稱通過；exact merge-SHA Pages與正常TLS正式站結果記於發布PR。以下保留先前發布與樣板紀錄。
+
+---
+
 # 2.5D綠底空白與首幀載入修正（2026-12-01）
 
 作者於PR138發布後回報，進入2.5D只看到綠底與按鍵，沒有載入或錯誤文字。本輪分支`fix/painted-world-startup`接續main `1e04e2c`，只修改`game25D/world/index.html`、`world.js`與`painter.js`的載入／顯示處理。

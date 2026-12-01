@@ -1,0 +1,486 @@
+{
+  "result": "pass",
+  "engine": "Actual Linux WebKitGTK; native trusted WebDriver pointer/key input. Not physical iPad/iPhone Safari or installed PWA.",
+  "transport": "Local HTTP 3041; no public HTTPS claim",
+  "acceptInsecureCerts": false,
+  "physicalSafari": false,
+  "installedPWA": false,
+  "fixtureNotice": "Isolated QA profile only. Initial bookmark0 has first-book entry and authored train events seen. Full14 and prefix geometry/return fixtures use all dialogue IDs seen; not a claim of normal narrative completion.",
+  "sourceSHA256": {
+    "game25D/wisdom/terrain.js": "0b29d19c2533b52b918cc1e498bb35cfa9fa33b4d636ee02ecd5fc47071323d5",
+    "game25D/wisdom/routes.js": "a076fa66dfca56a305f25941466327b853736dc7dca6c6b1c9b2d43f0c8f9aa9",
+    "game25D/wisdom/occlusion.js": "ed58f78b55b4c049ef9b41225f9a24dd914b181b1abc305eefb2c9f91480efae",
+    "game25D/wisdom/wisdom.js": "6257d0d5370e6e161eeae4c73079be3d6c70d6f85ab7accb90739bf0f518428d",
+    "game25D/wisdom/index.html": "c9bd42714ec2bf960cf1fbda4bd049383f15456ab0c9313783243da5cc417bf1",
+    "game25D/wisdom/geography.js": "bdc9a32c63df2df03664a94cf84789a39504b3178d08f4e6ed91066b2b6b196e",
+    "game25D/wisdom/wisdom.css": "69ac01e0010e2cedc7bf3cfc39079b80b9fcdb2628b6fd794b9e392b0e7617e2",
+    "game25D/wisdom/assets/wisdom-capital-coast.png": "eb9448d673921ca7c7ffc64320560997825e20ed16bb0e7030445dedc5e67571",
+    "game25D/wisdom/assets/wisdom-capital.png": "c27caea19cf47aca64f6297b83d6fb7c900825e05fb9dc3dc79ed971649b1ade"
+  },
+  "cases": [
+    {
+      "kind": "ready-wall-seconds",
+      "seconds": 1.953,
+      "note": "Desktop startup observation, not device FPS."
+    },
+    {
+      "kind": "native-wheel-approach-original-entry-continue-and-reload",
+      "first": {
+        "completed": [],
+        "text": "咦？我剛才明明還在電車上滑手機……怎麼一抬頭，就到了法輪遺跡？進去看看！",
+        "button": "繼續",
+        "scene": "four-truths.enter.01",
+        "pending": {
+          "version": 2,
+          "context": "chapter-entry",
+          "sceneId": "four-truths.enter.01",
+          "paragraphIndex": 0
+        }
+      },
+      "afterNativeStep": {
+        "seen": [
+          "prologue.crawl.04",
+          "prologue.crawl.05",
+          "four-truths.enter.01"
+        ],
+        "button": "繼續",
+        "scene": "four-truths.doubt-at-gate.01",
+        "pending": {
+          "version": 2,
+          "context": "chapter-entry",
+          "sceneId": "four-truths.doubt-at-gate.01",
+          "paragraphIndex": 0
+        }
+      },
+      "afterReload": {
+        "collection": "{\"version\":1,\"positionsRevision\":2,\"positions\":{\"four-truths\":0},\"completed\":[],\"activeBook\":\"four-truths\"}",
+        "scene": "four-truths.doubt-at-gate.01",
+        "pending": {
+          "version": 2,
+          "context": "chapter-entry",
+          "sceneId": "four-truths.doubt-at-gate.01",
+          "paragraphIndex": 0
+        }
+      },
+      "movementSamples": [
+        {
+          "position": {
+            "x": -1.375,
+            "y": 0,
+            "z": 20.77126169735483
+          },
+          "surface": {
+            "lockedLandmark": null,
+            "normal": {
+              "x": 0,
+              "y": 1,
+              "z": 0
+            },
+            "blockedReason": null,
+            "gradient": {
+              "x": 0,
+              "z": 0
+            },
+            "y": 0,
+            "pathId": "lake-loop",
+            "z": 20.77126169735483,
+            "pixel": {
+              "x": 803,
+              "y": 823
+            },
+            "gateId": null,
+            "x": -1.375,
+            "height": 0,
+            "walkable": true,
+            "surfaceId": "lake-loop-0",
+            "slope": 0,
+            "kind": "path"
+          }
+        },
+        {
+          "position": {
+            "x": -1.401604092587874,
+            "y": 0,
+            "z": 20.579712230722137
+          },
+          "surface": {
+            "lockedLandmark": null,
+            "normal": {
+              "x": 0,
+              "y": 1,
+              "z": 0
+            },
+            "blockedReason": null,
+            "gradient": {
+              "x": 0,
+              "z": 0
+            },
+            "y": 0,
+            "pathId": "wheel-approach",
+            "z": 20.579712230722137,
+            "pixel": {
+              "x": 802.361501777891,
+              "y": 819.7492977570726
+            },
+            "gateId": null,
+            "x": -1.401604092587874,
+            "height": 0,
+            "walkable": true,
+            "surfaceId": "wheel-approach-0",
+            "slope": 0,
+            "kind": "path"
+          }
+        },
+        {
+          "position": {
+            "x": -1.4282081851757482,
+            "y": 0,
+            "z": 20.388162764089444
+          },
+          "surface": {
+            "lockedLandmark": null,
+            "normal": {
+              "x": 0,
+              "y": 1,
+              "z": 0
+            },
+            "blockedReason": null,
+            "gradient": {
+              "x": 0,
+              "z": 0
+            },
+            "y": 0,
+            "pathId": "wheel-approach",
+            "z": 20.388162764089444,
+            "pixel": {
+              "x": 801.723003555782,
+              "y": 816.4985955141451
+            },
+            "gateId": null,
+            "x": -1.4282081851757482,
+            "height": 0,
+            "walkable": true,
+            "surfaceId": "wheel-approach-0",
+            "slope": 0,
+            "kind": "path"
+          }
+        },
+        {
+          "position": {
+            "x": -1.4814163703514964,
+            "y": 0,
+            "z": 20.005063830824056
+          },
+          "surface": {
+            "lockedLandmark": null,
+            "normal": {
+              "x": 0,
+              "y": 1,
+              "z": 0
+            },
+            "blockedReason": null,
+            "gradient": {
+              "x": 0,
+              "z": 0
+            },
+            "y": 0,
+            "pathId": "wheel-approach",
+            "z": 20.005063830824056,
+            "pixel": {
+              "x": 800.4460071115641,
+              "y": 809.9971910282902
+            },
+            "gateId": null,
+            "x": -1.4814163703514964,
+            "height": 0,
+            "walkable": true,
+            "surfaceId": "wheel-approach-0",
+            "slope": 0,
+            "kind": "path"
+          }
+        },
+        {
+          "position": {
+            "x": -1.533020886523114,
+            "y": 0,
+            "z": 19.695436733794367
+          },
+          "surface": {
+            "lockedLandmark": null,
+            "normal": {
+              "x": 0,
+              "y": 1,
+              "z": 0
+            },
+            "blockedReason": null,
+            "gradient": {
+              "x": 0,
+              "z": 0
+            },
+            "y": 0,
+            "pathId": "wheel-approach",
+            "z": 19.695436733794367,
+            "pixel": {
+              "x": 799.2074987234453,
+              "y": 804.742644949519
+            },
+            "gateId": null,
+            "x": -1.533020886523114,
+            "height": 0,
+            "walkable": true,
+            "surfaceId": "wheel-approach-0",
+            "slope": 0,
+            "kind": "path"
+          }
+        },
+        {
+          "position": {
+            "x": -1.5600531376790139,
+            "y": 0,
+            "z": 19.533243226858957
+          },
+          "surface": {
+            "lockedLandmark": null,
+            "normal": {
+              "x": 0,
+              "y": 1,
+              "z": 0
+            },
+            "blockedReason": null,
+            "gradient": {
+              "x": 0,
+              "z": 0
+            },
+            "y": 0,
+            "pathId": "wheel-approach",
+            "z": 19.533243226858957,
+            "pixel": {
+              "x": 798.5587246957036,
+              "y": 801.9901298626761
+            },
+            "gateId": null,
+            "x": -1.5600531376790139,
+            "height": 0,
+            "walkable": true,
+            "surfaceId": "wheel-approach-0",
+            "slope": 0,
+            "kind": "path"
+          }
+        },
+        {
+          "position": {
+            "x": -1.6236709460758627,
+            "y": 0,
+            "z": 19.162139344543988
+          },
+          "surface": {
+            "lockedLandmark": null,
+            "normal": {
+              "x": 0,
+              "y": 1,
+              "z": 0
+            },
+            "blockedReason": null,
+            "gradient": {
+              "x": 0,
+              "z": 0
+            },
+            "y": 0,
+            "pathId": "wheel-approach",
+            "z": 19.162139344543988,
+            "pixel": {
+              "x": 797.0318972941793,
+              "y": 795.6922881416465
+            },
+            "gateId": null,
+            "x": -1.6236709460758627,
+            "height": 0,
+            "walkable": true,
+            "surfaceId": "wheel-approach-1",
+            "slope": 0,
+            "kind": "path"
+          }
+        },
+        {
+          "position": {
+            "x": -1.6872887544727115,
+            "y": 0,
+            "z": 18.79103546222902
+          },
+          "surface": {
+            "lockedLandmark": null,
+            "normal": {
+              "x": 0,
+              "y": 1,
+              "z": 0
+            },
+            "blockedReason": null,
+            "gradient": {
+              "x": 0,
+              "z": 0
+            },
+            "y": 0,
+            "pathId": "wheel-approach",
+            "z": 18.79103546222902,
+            "pixel": {
+              "x": 795.5050698926549,
+              "y": 789.3944464206168
+            },
+            "gateId": null,
+            "x": -1.6872887544727115,
+            "height": 0,
+            "walkable": true,
+            "surfaceId": "wheel-approach-1",
+            "slope": 0,
+            "kind": "path"
+          }
+        },
+        {
+          "position": {
+            "x": -1.719097658671136,
+            "y": 0,
+            "z": 18.605483521071534
+          },
+          "surface": {
+            "lockedLandmark": null,
+            "normal": {
+              "x": 0,
+              "y": 1,
+              "z": 0
+            },
+            "blockedReason": null,
+            "gradient": {
+              "x": 0,
+              "z": 0
+            },
+            "y": 0,
+            "pathId": "wheel-approach",
+            "z": 18.605483521071534,
+            "pixel": {
+              "x": 794.7416561918927,
+              "y": 786.2455255601019
+            },
+            "gateId": null,
+            "x": -1.719097658671136,
+            "height": 0,
+            "walkable": true,
+            "surfaceId": "wheel-approach-1",
+            "slope": 0,
+            "kind": "path"
+          }
+        },
+        {
+          "position": {
+            "x": -1.7710109800393035,
+            "y": 0,
+            "z": 18.28362092858889
+          },
+          "surface": {
+            "lockedLandmark": null,
+            "normal": {
+              "x": 0,
+              "y": 1,
+              "z": 0
+            },
+            "blockedReason": null,
+            "gradient": {
+              "x": 0,
+              "z": 0
+            },
+            "y": 0,
+            "pathId": "wheel-approach",
+            "z": 18.28362092858889,
+            "pixel": {
+              "x": 793.4957364790567,
+              "y": 780.7833362379877
+            },
+            "gateId": null,
+            "x": -1.7710109800393035,
+            "height": 0,
+            "walkable": true,
+            "surfaceId": "wheel-approach-1",
+            "slope": 0,
+            "kind": "path"
+          }
+        }
+      ],
+      "nativeEvents": [
+        {
+          "type": "pointermove",
+          "trusted": true
+        },
+        {
+          "type": "pointerdown",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "trusted": true
+        },
+        {
+          "type": "pointerup",
+          "trusted": true
+        }
+      ],
+      "bookCompleted": false,
+      "collectionRawUnchanged": true
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "/tmp/wisdom-webkit/story-near-wheel-cta.png",
+      "jpeg": "/tmp/wisdom-webkit/story-near-wheel-cta.jpg",
+      "viewport": [
+        1180,
+        820
+      ]
+    },
+    {
+      "file": "/tmp/wisdom-webkit/story-original-four-truths-enter-01.png",
+      "jpeg": "/tmp/wisdom-webkit/story-original-four-truths-enter-01.jpg",
+      "viewport": [
+        1180,
+        820
+      ]
+    },
+    {
+      "file": "/tmp/wisdom-webkit/story-one-native-continue-step.png",
+      "jpeg": "/tmp/wisdom-webkit/story-one-native-continue-step.jpg",
+      "viewport": [
+        1180,
+        820
+      ]
+    },
+    {
+      "file": "/tmp/wisdom-webkit/story-reload-restores-checkpoint.png",
+      "jpeg": "/tmp/wisdom-webkit/story-reload-restores-checkpoint.jpg",
+      "viewport": [
+        1180,
+        820
+      ]
+    }
+  ],
+  "storyFixtureNotice": "Book four-truths bookmark0; authored train seen; first chapter entry intentionally UNSEEN. No completion writes or product APIs used to advance progress.",
+  "sourceStable": true,
+  "browserClosed": true
+}

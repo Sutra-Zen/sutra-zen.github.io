@@ -1,0 +1,877 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "closed-precinct-main-loop-forward",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "closed-precinct-main-loop-reverse",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "open-route-lake-loop",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "open-route-wheel-approach",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "open-route-court-stairs",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "open-route-lake-observation-bay",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "open-route-waterfall-observation-bay",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "open-route-flower-climb",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "open-route-station-veranda",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "open-route-fountain-public-loop",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "open-route-palace-main-stairs",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "open-route-east-coast-link",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "open-route-coastal-upper-promenade",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "open-route-coastal-lower-promenade",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "open-route-coast-to-beach-stairs",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "interaction-truth_wheel_ruin",
+      "pass": true,
+      "detail": {
+        "id": "truth_wheel_ruin",
+        "label": "四聖諦法輪遺跡",
+        "bookId": "four-truths",
+        "pathId": "wheel-approach",
+        "pixel": {
+          "x": 792,
+          "y": 775
+        },
+        "anchor": {
+          "x": -1.8333333333333333,
+          "z": 17.942834572608643,
+          "y": 0,
+          "height": 0
+        },
+        "interaction": {
+          "x": -1.8333333333333333,
+          "z": 17.942834572608643,
+          "height": 0,
+          "gradient": {
+            "x": 0,
+            "z": 0
+          },
+          "normal": {
+            "x": 0,
+            "y": 1,
+            "z": 0
+          },
+          "slope": 0,
+          "walkable": true,
+          "surfaceId": "wheel-approach-1",
+          "y": 0,
+          "kind": "path",
+          "pathId": "wheel-approach",
+          "blockedReason": null,
+          "lockedLandmark": null,
+          "gateId": null,
+          "pixel": {
+            "x": 792,
+            "y": 775
+          },
+          "distance": 0
+        },
+        "approach": {
+          "x": -1.375,
+          "z": 20.77126169735483,
+          "height": 0,
+          "gradient": {
+            "x": 0,
+            "z": 0
+          },
+          "normal": {
+            "x": 0,
+            "y": 1,
+            "z": 0
+          },
+          "slope": 0,
+          "walkable": true,
+          "surfaceId": "lake-loop-0",
+          "y": 0,
+          "kind": "path",
+          "pathId": "lake-loop",
+          "blockedReason": null,
+          "lockedLandmark": null,
+          "gateId": null,
+          "pixel": {
+            "x": 803,
+            "y": 823
+          },
+          "distance": 0
+        },
+        "unlocked": true,
+        "accessible": true
+      }
+    },
+    {
+      "name": "pixel-anchor-truth_wheel_ruin",
+      "pass": true
+    },
+    {
+      "name": "interaction-aggregates_lake",
+      "pass": true,
+      "detail": {
+        "id": "aggregates_lake",
+        "label": "五陰湖觀察處",
+        "bookId": "five-aggregates",
+        "pathId": "lake-observation-bay",
+        "pixel": {
+          "x": 398,
+          "y": 302
+        },
+        "anchor": {
+          "x": -18.25,
+          "z": -9.278957719161104,
+          "y": 0.65,
+          "height": 0.65
+        },
+        "interaction": {
+          "x": -18.25,
+          "z": -9.278957719161104,
+          "height": 0.65,
+          "gradient": {
+            "x": 0,
+            "z": 0
+          },
+          "normal": {
+            "x": 0,
+            "y": 1,
+            "z": 0
+          },
+          "slope": 0,
+          "walkable": true,
+          "surfaceId": "lake-observation-bay-1",
+          "y": 0.65,
+          "kind": "precinct",
+          "pathId": "lake-observation-bay",
+          "blockedReason": null,
+          "lockedLandmark": null,
+          "gateId": null,
+          "pixel": {
+            "x": 398,
+            "y": 302
+          },
+          "distance": 0
+        },
+        "approach": {
+          "x": -18.125,
+          "z": -11.75383145331402,
+          "height": 0.6495861591376305,
+          "gradient": {
+            "x": 0.013143784035973929,
+            "z": -0.0014562569180090169
+          },
+          "normal": {
+            "x": -0.013142634895905623,
+            "y": 0.9999125715954278,
+            "z": 0.0014561295997900282
+          },
+          "slope": 0.013224210486663173,
+          "walkable": true,
+          "surfaceId": "lake-loop-24",
+          "y": 0.6495861591376305,
+          "kind": "path",
+          "pathId": "lake-loop",
+          "blockedReason": null,
+          "lockedLandmark": null,
+          "gateId": null,
+          "pixel": {
+            "x": 401,
+            "y": 260.0070231123227
+          },
+          "distance": 0
+        },
+        "unlocked": true,
+        "accessible": true
+      }
+    },
+    {
+      "name": "pixel-anchor-aggregates_lake",
+      "pass": true
+    },
+    {
+      "name": "gate-aggregates_lake",
+      "pass": true,
+      "detail": {
+        "x": -18.25,
+        "z": -9.278957719161104,
+        "height": 0.65,
+        "gradient": {
+          "x": 0,
+          "z": 0
+        },
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "slope": 0,
+        "walkable": false,
+        "surfaceId": "lake-observation-bay-1",
+        "y": 0.65,
+        "kind": "precinct",
+        "pathId": "lake-observation-bay",
+        "blockedReason": "locked-landmark",
+        "lockedLandmark": "aggregates_lake",
+        "gateId": "aggregates_lake",
+        "pixel": {
+          "x": 398,
+          "y": 302
+        }
+      }
+    },
+    {
+      "name": "interaction-senses_lake",
+      "pass": true,
+      "detail": {
+        "id": "senses_lake",
+        "label": "六處瀑布觀察處",
+        "bookId": "six-senses",
+        "pathId": "waterfall-observation-bay",
+        "pixel": {
+          "x": 845,
+          "y": 297
+        },
+        "anchor": {
+          "x": 0.375,
+          "z": -9.573585544655497,
+          "y": 0.65,
+          "height": 0.65
+        },
+        "interaction": {
+          "x": 0.375,
+          "z": -9.573585544655497,
+          "height": 0.65,
+          "gradient": {
+            "x": 0,
+            "z": 0
+          },
+          "normal": {
+            "x": 0,
+            "y": 1,
+            "z": 0
+          },
+          "slope": 0,
+          "walkable": true,
+          "surfaceId": "waterfall-observation-bay-1",
+          "y": 0.65,
+          "kind": "precinct",
+          "pathId": "waterfall-observation-bay",
+          "blockedReason": null,
+          "lockedLandmark": null,
+          "gateId": null,
+          "pixel": {
+            "x": 845,
+            "y": 297
+          },
+          "distance": 0
+        },
+        "approach": {
+          "x": -0.25,
+          "z": -11.341352497621866,
+          "height": 0.65,
+          "gradient": {
+            "x": 9.976083362646213e-16,
+            "z": -9.678042534294029e-16
+          },
+          "normal": {
+            "x": -9.976083362646213e-16,
+            "y": 1,
+            "z": 9.678042534294029e-16
+          },
+          "slope": 1.3899163519941441e-15,
+          "walkable": true,
+          "surfaceId": "lake-loop-33",
+          "y": 0.65,
+          "kind": "path",
+          "pathId": "lake-loop",
+          "blockedReason": null,
+          "lockedLandmark": null,
+          "gateId": null,
+          "pixel": {
+            "x": 830,
+            "y": 267
+          },
+          "distance": 0
+        },
+        "unlocked": true,
+        "accessible": true
+      }
+    },
+    {
+      "name": "pixel-anchor-senses_lake",
+      "pass": true
+    },
+    {
+      "name": "gate-senses_lake",
+      "pass": true,
+      "detail": {
+        "x": 0.375,
+        "z": -9.573585544655497,
+        "height": 0.65,
+        "gradient": {
+          "x": 0,
+          "z": 0
+        },
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "slope": 0,
+        "walkable": false,
+        "surfaceId": "waterfall-observation-bay-1",
+        "y": 0.65,
+        "kind": "precinct",
+        "pathId": "waterfall-observation-bay",
+        "blockedReason": "locked-landmark",
+        "lockedLandmark": "senses_lake",
+        "gateId": "senses_lake",
+        "pixel": {
+          "x": 845,
+          "y": 297
+        }
+      }
+    },
+    {
+      "name": "interaction-dependent_origination_court",
+      "pass": true,
+      "detail": {
+        "id": "dependent_origination_court",
+        "label": "十二因緣輪庭",
+        "bookId": "twelve-links",
+        "pathId": "court-stairs",
+        "pixel": {
+          "x": 266,
+          "y": 644
+        },
+        "anchor": {
+          "x": -23.75,
+          "z": 11.123585544655498,
+          "y": 0.9,
+          "height": 0.9
+        },
+        "interaction": {
+          "x": -23.75,
+          "z": 11.123585544655498,
+          "height": 0.9000000000000001,
+          "gradient": {
+            "x": 0,
+            "z": 0
+          },
+          "normal": {
+            "x": 0,
+            "y": 1,
+            "z": 0
+          },
+          "slope": 0,
+          "walkable": true,
+          "surfaceId": "court-stairs-4",
+          "y": 0.9000000000000001,
+          "kind": "precinct",
+          "pathId": "court-stairs",
+          "blockedReason": null,
+          "lockedLandmark": null,
+          "gateId": null,
+          "pixel": {
+            "x": 266,
+            "y": 644
+          },
+          "distance": 0
+        },
+        "approach": {
+          "x": -17.583333333333332,
+          "z": 19.828452655772768,
+          "height": 5.017196511653289e-8,
+          "gradient": {
+            "x": -3.8791851746078414e-7,
+            "z": 8.444024680246888e-7
+          },
+          "normal": {
+            "x": 3.879185174606167e-7,
+            "y": 0.9999999999995683,
+            "z": -8.444024680243242e-7
+          },
+          "slope": 9.292450183859789e-7,
+          "walkable": true,
+          "surfaceId": "lake-loop-2",
+          "y": 5.017196511653289e-8,
+          "kind": "path",
+          "pathId": "lake-loop",
+          "blockedReason": null,
+          "lockedLandmark": null,
+          "gateId": null,
+          "pixel": {
+            "x": 414,
+            "y": 806.9999991485536
+          },
+          "distance": 0
+        },
+        "unlocked": true,
+        "accessible": true
+      }
+    },
+    {
+      "name": "pixel-anchor-dependent_origination_court",
+      "pass": true
+    },
+    {
+      "name": "gate-dependent_origination_court",
+      "pass": true,
+      "detail": {
+        "x": -23.75,
+        "z": 11.123585544655498,
+        "height": 0.9000000000000001,
+        "gradient": {
+          "x": 0,
+          "z": 0
+        },
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "slope": 0,
+        "walkable": false,
+        "surfaceId": "court-stairs-4",
+        "y": 0.9000000000000001,
+        "kind": "precinct",
+        "pathId": "court-stairs",
+        "blockedReason": "locked-landmark",
+        "lockedLandmark": "dependent_origination_court",
+        "gateId": "dependent_origination_court",
+        "pixel": {
+          "x": 266,
+          "y": 644
+        }
+      }
+    },
+    {
+      "name": "interaction-path_station",
+      "pass": true,
+      "detail": {
+        "id": "path_station",
+        "label": "八正道驛站",
+        "bookId": "eightfold-path",
+        "pathId": "station-veranda",
+        "pixel": {
+          "x": 1490,
+          "y": 785
+        },
+        "anchor": {
+          "x": 27.25,
+          "z": 18.882090223597434,
+          "y": 0.35,
+          "height": 0.35
+        },
+        "interaction": {
+          "x": 27.25,
+          "z": 18.882090223597434,
+          "height": 0.3493729132159107,
+          "gradient": {
+            "x": 0.010078959540573137,
+            "z": -0.001083441914412321
+          },
+          "normal": {
+            "x": -0.010078441727208932,
+            "y": 0.9999486243235604,
+            "z": 0.001083386251851085
+          },
+          "slope": 0.010137024800325573,
+          "walkable": true,
+          "surfaceId": "station-veranda-3",
+          "y": 0.3493729132159107,
+          "kind": "precinct",
+          "pathId": "station-veranda",
+          "blockedReason": null,
+          "lockedLandmark": null,
+          "gateId": null,
+          "pixel": {
+            "x": 1490,
+            "y": 785.0106420156181
+          },
+          "distance": 0
+        },
+        "approach": {
+          "x": 11.5,
+          "z": 17.707132312213126,
+          "height": 0,
+          "gradient": {
+            "x": 0,
+            "z": 0
+          },
+          "normal": {
+            "x": 0,
+            "y": 1,
+            "z": 0
+          },
+          "slope": 0,
+          "walkable": true,
+          "surfaceId": "lake-loop-65",
+          "y": 0,
+          "kind": "path",
+          "pathId": "lake-loop",
+          "blockedReason": null,
+          "lockedLandmark": null,
+          "gateId": null,
+          "pixel": {
+            "x": 1112,
+            "y": 771
+          },
+          "distance": 0
+        },
+        "unlocked": true,
+        "accessible": true
+      }
+    },
+    {
+      "name": "pixel-anchor-path_station",
+      "pass": true
+    },
+    {
+      "name": "gate-path_station",
+      "pass": true,
+      "detail": {
+        "x": 27.25,
+        "z": 18.882090223597434,
+        "height": 0.3493729132159107,
+        "gradient": {
+          "x": 0.010078959540573137,
+          "z": -0.001083441914412321
+        },
+        "normal": {
+          "x": -0.010078441727208932,
+          "y": 0.9999486243235604,
+          "z": 0.001083386251851085
+        },
+        "slope": 0.010137024800325573,
+        "walkable": false,
+        "surfaceId": "station-veranda-3",
+        "y": 0.3493729132159107,
+        "kind": "precinct",
+        "pathId": "station-veranda",
+        "blockedReason": "locked-landmark",
+        "lockedLandmark": "path_station",
+        "gateId": "path_station",
+        "pixel": {
+          "x": 1490,
+          "y": 785.0106420156181
+        }
+      }
+    },
+    {
+      "name": "interaction-fruition_valley",
+      "pass": true,
+      "detail": {
+        "id": "fruition_valley",
+        "label": "四向四果花丘",
+        "bookId": "four-fruits-ten-fetters",
+        "pathId": "flower-climb",
+        "pixel": {
+          "x": 263,
+          "y": 158
+        },
+        "anchor": {
+          "x": -23.875,
+          "z": -16.31423909339967,
+          "y": 2.1,
+          "height": 2.1
+        },
+        "interaction": {
+          "x": -23.875,
+          "z": -16.31423909339967,
+          "height": 2.097986173601298,
+          "gradient": {
+            "x": 0.07069831654135465,
+            "z": -0.00650006482331924
+          },
+          "normal": {
+            "x": -0.07052080977132626,
+            "y": 0.997489236254663,
+            "z": 0.0064837446962185095
+          },
+          "slope": 0.07099649853682174,
+          "walkable": true,
+          "surfaceId": "flower-climb-7",
+          "y": 2.097986173601298,
+          "kind": "precinct",
+          "pathId": "flower-climb",
+          "blockedReason": null,
+          "lockedLandmark": null,
+          "gateId": null,
+          "pixel": {
+            "x": 263,
+            "y": 158.03417576726372
+          },
+          "distance": 0
+        },
+        "approach": {
+          "x": -24.75,
+          "z": -9.841436674853256,
+          "height": 0.500959796209953,
+          "gradient": {
+            "x": -0.003532502522123512,
+            "z": -0.021954863110841712
+          },
+          "normal": {
+            "x": 0.0035316294442192505,
+            "y": 0.9997528443649244,
+            "z": 0.021949436842706557
+          },
+          "slope": 0.022237234276874615,
+          "walkable": true,
+          "surfaceId": "lake-loop-22",
+          "y": 0.500959796209953,
+          "kind": "path",
+          "pathId": "lake-loop",
+          "blockedReason": null,
+          "lockedLandmark": null,
+          "gateId": null,
+          "pixel": {
+            "x": 242,
+            "y": 294.98371171819326
+          },
+          "distance": 0
+        },
+        "unlocked": true,
+        "accessible": true
+      }
+    },
+    {
+      "name": "pixel-anchor-fruition_valley",
+      "pass": true
+    },
+    {
+      "name": "gate-fruition_valley",
+      "pass": true,
+      "detail": {
+        "x": -23.875,
+        "z": -16.31423909339967,
+        "height": 2.097986173601298,
+        "gradient": {
+          "x": 0.07069831654135465,
+          "z": -0.00650006482331924
+        },
+        "normal": {
+          "x": -0.07052080977132626,
+          "y": 0.997489236254663,
+          "z": 0.0064837446962185095
+        },
+        "slope": 0.07099649853682174,
+        "walkable": false,
+        "surfaceId": "flower-climb-7",
+        "y": 2.097986173601298,
+        "kind": "precinct",
+        "pathId": "flower-climb",
+        "blockedReason": "locked-landmark",
+        "lockedLandmark": "fruition_valley",
+        "gateId": "fruition_valley",
+        "pixel": {
+          "x": 263,
+          "y": 158.03417576726372
+        }
+      }
+    },
+    {
+      "name": "lake-block-700",
+      "pass": true,
+      "detail": {
+        "x": -5.666666666666667,
+        "z": -1.1472297355158072,
+        "height": 0.6499999999999999,
+        "gradient": {
+          "x": 4.3006249358391946e-16,
+          "z": -3.1441356456593063e-16
+        },
+        "normal": {
+          "x": -4.3006249358391946e-16,
+          "y": 1,
+          "z": 3.1441356456593063e-16
+        },
+        "slope": 5.327378698484588e-16,
+        "walkable": false,
+        "surfaceId": null,
+        "y": 0.6499999999999999,
+        "kind": "water",
+        "pathId": null,
+        "blockedReason": "water",
+        "lockedLandmark": null,
+        "gateId": null,
+        "pixel": {
+          "x": 700,
+          "y": 440
+        }
+      }
+    },
+    {
+      "name": "lake-block-900",
+      "pass": true,
+      "detail": {
+        "x": 2.6666666666666665,
+        "z": 3.1447798598131445,
+        "height": 1.406475689396213,
+        "gradient": {
+          "x": 0.0020885641682192937,
+          "z": 0.0027044169487977924
+        },
+        "normal": {
+          "x": -0.002088551975318405,
+          "y": 0.9999941620654638,
+          "z": -0.002704401160588687
+        },
+        "slope": 0.0034170120452983936,
+        "walkable": false,
+        "surfaceId": null,
+        "y": 1.406475689396213,
+        "kind": "water",
+        "pathId": null,
+        "blockedReason": "water",
+        "lockedLandmark": null,
+        "gateId": null,
+        "pixel": {
+          "x": 900,
+          "y": 500.00000000000006
+        }
+      }
+    },
+    {
+      "name": "lake-block-500",
+      "pass": true,
+      "detail": {
+        "x": -14,
+        "z": -3.5042523394709653,
+        "height": 0.6500000000000001,
+        "gradient": {
+          "x": 3.1220567675027856e-16,
+          "z": -9.69441824078194e-16
+        },
+        "normal": {
+          "x": -3.1220567675027856e-16,
+          "y": 1,
+          "z": 9.69441824078194e-16
+        },
+        "slope": 1.0184742681418884e-15,
+        "walkable": false,
+        "surfaceId": null,
+        "y": 0.6500000000000001,
+        "kind": "water",
+        "pathId": null,
+        "blockedReason": "water",
+        "lockedLandmark": null,
+        "gateId": null,
+        "pixel": {
+          "x": 500,
+          "y": 400
+        }
+      }
+    },
+    {
+      "name": "lake-block-1040",
+      "pass": true,
+      "detail": {
+        "x": 8.5,
+        "z": 3.2590234594177283,
+        "height": 1.5207192890007994,
+        "gradient": {
+          "x": 0.0069115773798728835,
+          "z": 0.004187682473758729
+        },
+        "normal": {
+          "x": -0.006911351705163771,
+          "y": 0.9999673483060799,
+          "z": -0.004187545738832362
+        },
+        "slope": 0.008081249060572044,
+        "walkable": false,
+        "surfaceId": null,
+        "y": 1.5207192890007994,
+        "kind": "water",
+        "pathId": null,
+        "blockedReason": "water",
+        "lockedLandmark": null,
+        "gateId": null,
+        "pixel": {
+          "x": 1040,
+          "y": 500
+        }
+      }
+    },
+    {
+      "name": "finite-undefined",
+      "pass": true
+    },
+    {
+      "name": "finite-nan",
+      "pass": true
+    },
+    {
+      "name": "finite-string",
+      "pass": true
+    },
+    {
+      "name": "finite-infinity",
+      "pass": true
+    },
+    {
+      "name": "roundtrip-safe-waypoints",
+      "pass": true,
+      "detail": {
+        "count": 150,
+        "maxRound": 9.565974336450908e-15,
+        "maxSlope": 0.21709715619555575
+      }
+    }
+  ],
+  "problems": []
+}

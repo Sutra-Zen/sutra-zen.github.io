@@ -1,0 +1,459 @@
+{
+  "generatedAt": "2026-12-01T13:31:46.443Z",
+  "scope": "Actual wisdom controller in NodeVM with original eligibility/terrain/projection/routes; DOM, image decode, actor and navigation substituted. No browser/GPU or actual progress mutation.",
+  "sourceSha256": "6257d0d5370e6e161eeae4c73079be3d6c70d6f85ab7accb90739bf0f518428d",
+  "checks": [
+    {
+      "name": "qualified-getState-and-gates-stage-0",
+      "passed": true,
+      "detail": {
+        "completed": 0,
+        "current": "four-truths",
+        "selected": "truth_wheel_ruin",
+        "gateStates": [
+          {
+            "id": "dependent_origination_court",
+            "pathId": "court-stairs",
+            "open": false
+          },
+          {
+            "id": "aggregates_lake",
+            "pathId": "lake-observation-bay",
+            "open": false
+          },
+          {
+            "id": "senses_lake",
+            "pathId": "waterfall-observation-bay",
+            "open": false
+          },
+          {
+            "id": "fruition_valley",
+            "pathId": "flower-climb",
+            "open": false
+          },
+          {
+            "id": "path_station",
+            "pathId": "station-veranda",
+            "open": false
+          }
+        ],
+        "localWrites": 0
+      }
+    },
+    {
+      "name": "qualified-getState-and-gates-stage-1",
+      "passed": true,
+      "detail": {
+        "completed": 1,
+        "current": "five-aggregates",
+        "selected": "aggregates_lake",
+        "gateStates": [
+          {
+            "id": "dependent_origination_court",
+            "pathId": "court-stairs",
+            "open": false
+          },
+          {
+            "id": "aggregates_lake",
+            "pathId": "lake-observation-bay",
+            "open": true
+          },
+          {
+            "id": "senses_lake",
+            "pathId": "waterfall-observation-bay",
+            "open": false
+          },
+          {
+            "id": "fruition_valley",
+            "pathId": "flower-climb",
+            "open": false
+          },
+          {
+            "id": "path_station",
+            "pathId": "station-veranda",
+            "open": false
+          }
+        ],
+        "localWrites": 0
+      }
+    },
+    {
+      "name": "qualified-getState-and-gates-stage-2",
+      "passed": true,
+      "detail": {
+        "completed": 2,
+        "current": "six-senses",
+        "selected": "senses_lake",
+        "gateStates": [
+          {
+            "id": "dependent_origination_court",
+            "pathId": "court-stairs",
+            "open": false
+          },
+          {
+            "id": "aggregates_lake",
+            "pathId": "lake-observation-bay",
+            "open": true
+          },
+          {
+            "id": "senses_lake",
+            "pathId": "waterfall-observation-bay",
+            "open": true
+          },
+          {
+            "id": "fruition_valley",
+            "pathId": "flower-climb",
+            "open": false
+          },
+          {
+            "id": "path_station",
+            "pathId": "station-veranda",
+            "open": false
+          }
+        ],
+        "localWrites": 0
+      }
+    },
+    {
+      "name": "qualified-getState-and-gates-stage-3",
+      "passed": true,
+      "detail": {
+        "completed": 3,
+        "current": "twelve-links",
+        "selected": "dependent_origination_court",
+        "gateStates": [
+          {
+            "id": "dependent_origination_court",
+            "pathId": "court-stairs",
+            "open": true
+          },
+          {
+            "id": "aggregates_lake",
+            "pathId": "lake-observation-bay",
+            "open": true
+          },
+          {
+            "id": "senses_lake",
+            "pathId": "waterfall-observation-bay",
+            "open": true
+          },
+          {
+            "id": "fruition_valley",
+            "pathId": "flower-climb",
+            "open": false
+          },
+          {
+            "id": "path_station",
+            "pathId": "station-veranda",
+            "open": false
+          }
+        ],
+        "localWrites": 0
+      }
+    },
+    {
+      "name": "qualified-getState-and-gates-stage-4",
+      "passed": true,
+      "detail": {
+        "completed": 4,
+        "current": "eightfold-path",
+        "selected": "path_station",
+        "gateStates": [
+          {
+            "id": "dependent_origination_court",
+            "pathId": "court-stairs",
+            "open": true
+          },
+          {
+            "id": "aggregates_lake",
+            "pathId": "lake-observation-bay",
+            "open": true
+          },
+          {
+            "id": "senses_lake",
+            "pathId": "waterfall-observation-bay",
+            "open": true
+          },
+          {
+            "id": "fruition_valley",
+            "pathId": "flower-climb",
+            "open": false
+          },
+          {
+            "id": "path_station",
+            "pathId": "station-veranda",
+            "open": true
+          }
+        ],
+        "localWrites": 0
+      }
+    },
+    {
+      "name": "qualified-getState-and-gates-stage-5",
+      "passed": true,
+      "detail": {
+        "completed": 5,
+        "current": "four-purities-six-recollections",
+        "selected": "truth_wheel_ruin",
+        "gateStates": [
+          {
+            "id": "dependent_origination_court",
+            "pathId": "court-stairs",
+            "open": true
+          },
+          {
+            "id": "aggregates_lake",
+            "pathId": "lake-observation-bay",
+            "open": true
+          },
+          {
+            "id": "senses_lake",
+            "pathId": "waterfall-observation-bay",
+            "open": true
+          },
+          {
+            "id": "fruition_valley",
+            "pathId": "flower-climb",
+            "open": false
+          },
+          {
+            "id": "path_station",
+            "pathId": "station-veranda",
+            "open": true
+          }
+        ],
+        "localWrites": 0
+      }
+    },
+    {
+      "name": "qualified-getState-and-gates-stage-12",
+      "passed": true,
+      "detail": {
+        "completed": 12,
+        "current": "seven-factors",
+        "selected": "truth_wheel_ruin",
+        "gateStates": [
+          {
+            "id": "dependent_origination_court",
+            "pathId": "court-stairs",
+            "open": true
+          },
+          {
+            "id": "aggregates_lake",
+            "pathId": "lake-observation-bay",
+            "open": true
+          },
+          {
+            "id": "senses_lake",
+            "pathId": "waterfall-observation-bay",
+            "open": true
+          },
+          {
+            "id": "fruition_valley",
+            "pathId": "flower-climb",
+            "open": false
+          },
+          {
+            "id": "path_station",
+            "pathId": "station-veranda",
+            "open": true
+          }
+        ],
+        "localWrites": 0
+      }
+    },
+    {
+      "name": "qualified-getState-and-gates-stage-13",
+      "passed": true,
+      "detail": {
+        "completed": 13,
+        "current": "four-fruits-ten-fetters",
+        "selected": "fruition_valley",
+        "gateStates": [
+          {
+            "id": "dependent_origination_court",
+            "pathId": "court-stairs",
+            "open": true
+          },
+          {
+            "id": "aggregates_lake",
+            "pathId": "lake-observation-bay",
+            "open": true
+          },
+          {
+            "id": "senses_lake",
+            "pathId": "waterfall-observation-bay",
+            "open": true
+          },
+          {
+            "id": "fruition_valley",
+            "pathId": "flower-climb",
+            "open": true
+          },
+          {
+            "id": "path_station",
+            "pathId": "station-veranda",
+            "open": true
+          }
+        ],
+        "localWrites": 0
+      }
+    },
+    {
+      "name": "qualified-getState-and-gates-stage-14",
+      "passed": true,
+      "detail": {
+        "completed": 14,
+        "current": null,
+        "selected": "truth_wheel_ruin",
+        "gateStates": [
+          {
+            "id": "dependent_origination_court",
+            "pathId": "court-stairs",
+            "open": true
+          },
+          {
+            "id": "aggregates_lake",
+            "pathId": "lake-observation-bay",
+            "open": true
+          },
+          {
+            "id": "senses_lake",
+            "pathId": "waterfall-observation-bay",
+            "open": true
+          },
+          {
+            "id": "fruition_valley",
+            "pathId": "flower-climb",
+            "open": true
+          },
+          {
+            "id": "path_station",
+            "pathId": "station-veranda",
+            "open": true
+          }
+        ],
+        "localWrites": 0
+      }
+    },
+    {
+      "name": "mandatory-fresh-history",
+      "passed": true,
+      "detail": {
+        "target": "/game/?v=painted-world-game-1",
+        "noWrites": true
+      }
+    },
+    {
+      "name": "mandatory-fresh-train-partial",
+      "passed": true,
+      "detail": {
+        "target": "/game/?v=painted-world-game-1#opening",
+        "noWrites": true
+      }
+    },
+    {
+      "name": "mandatory-entry-after-train",
+      "passed": true,
+      "detail": {
+        "target": "/game/?v=painted-world-game-1&story=required&focus=current#map",
+        "noWrites": true
+      }
+    },
+    {
+      "name": "mandatory-unread-outro",
+      "passed": true,
+      "detail": {
+        "target": "/game/?v=painted-world-game-1&story=required&focus=current#map",
+        "noWrites": true
+      }
+    },
+    {
+      "name": "mandatory-masked-mara",
+      "passed": true,
+      "detail": {
+        "target": "/game/?v=painted-world-game-1&story=required&focus=current#map",
+        "noWrites": true
+      }
+    },
+    {
+      "name": "mandatory-pending-ending",
+      "passed": true,
+      "detail": {
+        "target": "/game/?v=painted-world-game-1&story=required&focus=current#map",
+        "noWrites": true
+      }
+    },
+    {
+      "name": "locked-flower-URL-and-forced-read-do-not-grant",
+      "passed": true,
+      "detail": {
+        "URLDoesNotUnlock": true,
+        "forcedReaderRejected": true
+      }
+    },
+    {
+      "name": "current-reader-needs-proximity-and-original-journey",
+      "passed": true,
+      "detail": {
+        "bookId": "five-aggregates",
+        "writeKeys": [
+          "sutrazen.play.wisdom-position.v1"
+        ]
+      }
+    },
+    {
+      "name": "pending-arrives-at-reader-action-freezes-scene",
+      "passed": true,
+      "detail": {
+        "requiredWins": true,
+        "frozenDuringNavigation": true
+      }
+    },
+    {
+      "name": "full-world-return-keeps25D-and-view-override",
+      "passed": true,
+      "detail": {
+        "target": "file:///workspace/sutrazen-map/game25D/world/?v=wisdom-region-1&view=world",
+        "mode": "25d",
+        "writeKeys": [
+          "sutrazen.play.wisdom-position.v1"
+        ]
+      }
+    },
+    {
+      "name": "locked-regional-walking-save-not-restored",
+      "passed": true,
+      "detail": {
+        "restoredIntoLockedBranch": false
+      }
+    },
+    {
+      "name": "local-map-does-not-teleport-or-read",
+      "passed": true,
+      "detail": {
+        "sixMarks": true,
+        "lockedTrackDisabled": true,
+        "noWrites": true
+      }
+    },
+    {
+      "name": "original2D3Dreaders-dialogue-audio-stores-PWA-unchanged",
+      "passed": true,
+      "detail": {
+        "baseline": "d2872f551d3ca26279b153e589cdd2750d214822",
+        "changedOriginalTrackedFiles": [
+          "docs/HANDOFF.md",
+          "docs/PROJECT.md",
+          "game25D/world/index.html",
+          "game25D/world/world.js"
+        ],
+        "allOtherTrackedFilesByteUnchanged": true
+      }
+    }
+  ],
+  "failures": [],
+  "sourceSha256After": "6257d0d5370e6e161eeae4c73079be3d6c70d6f85ab7accb90739bf0f518428d",
+  "sourceStable": true,
+  "passed": true
+}

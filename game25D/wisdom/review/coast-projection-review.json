@@ -1,0 +1,155 @@
+{
+  "startHashes": {
+    "/workspace/sutrazen-map/game25D/wisdom/terrain.js": "0b29d19c2533b52b918cc1e498bb35cfa9fa33b4d636ee02ecd5fc47071323d5",
+    "/workspace/sutrazen-map/game25D/wisdom/geography.js": "82c14e7c8101083696382d494c1b973a193fa6f313dc549293bb8aa62322e4bc"
+  },
+  "endHashes": {
+    "/workspace/sutrazen-map/game25D/wisdom/terrain.js": "0b29d19c2533b52b918cc1e498bb35cfa9fa33b4d636ee02ecd5fc47071323d5",
+    "/workspace/sutrazen-map/game25D/wisdom/geography.js": "82c14e7c8101083696382d494c1b973a193fa6f313dc549293bb8aa62322e4bc"
+  },
+  "coastRoutes": 4,
+  "coastNodes": 34,
+  "negativeSamples": 210,
+  "maxNegativeError": 1.5888218580782548e-14,
+  "maxCoastSlope": 0.16492821586206144,
+  "maxJunctionHeightDifference": 1.7675385849402758e-7,
+  "maxJunctionNormalAngle": 5.76349485093772e-7,
+  "overlookSupportedEdgeSamples": 33,
+  "overlookMaxHeightDifference": 2.0163265840311695e-7,
+  "overlookMaxSlope": 0.10109969413796109,
+  "failureCount": 0,
+  "failures": [],
+  "beachNodes": [
+    {
+      "route": "coast-to-beach-stairs",
+      "id": "beach-stairs-1",
+      "source": {
+        "x": 1700,
+        "y": 733,
+        "height": -0.3
+      },
+      "world": {
+        "x": 36,
+        "z": 15.167960838455725,
+        "height": -0.30076373245339455
+      },
+      "projected": {
+        "x": 1700,
+        "y": 733.0129609695234
+      },
+      "walkable": true,
+      "roundtripError": 7.105427357601002e-15,
+      "explicitPixelError": 0
+    },
+    {
+      "route": "coast-to-beach-stairs",
+      "id": "beach-stairs-2",
+      "source": {
+        "x": 1737,
+        "y": 771,
+        "height": -0.65
+      },
+      "world": {
+        "x": 37.541666666666664,
+        "z": 17.057132312213128,
+        "height": -0.6498963808559088
+      },
+      "projected": {
+        "x": 1737,
+        "y": 770.9982415248132
+      },
+      "walkable": true,
+      "roundtripError": 7.105427357601002e-15,
+      "explicitPixelError": 0
+    },
+    {
+      "route": "coast-to-beach-stairs",
+      "id": "beach-stairs-bottom",
+      "source": {
+        "x": 1781,
+        "y": 822,
+        "height": -0.9
+      },
+      "world": {
+        "x": 39.375,
+        "z": 19.812336132255954,
+        "height": -0.8986495410453896
+      },
+      "projected": {
+        "x": 1781,
+        "y": 821.9770819515716
+      },
+      "walkable": true,
+      "roundtripError": 3.552713678800501e-15,
+      "explicitPixelError": 0
+    },
+    {
+      "route": "coast-to-beach-stairs",
+      "id": "beach-sand",
+      "source": {
+        "x": 1795,
+        "y": 841,
+        "height": -0.9
+      },
+      "world": {
+        "x": 39.958333333333336,
+        "z": 20.931921869134655,
+        "height": -0.8999999982326288
+      },
+      "projected": {
+        "x": 1795,
+        "y": 840.9999999700068
+      },
+      "walkable": true,
+      "roundtripError": 7.944109290391274e-15,
+      "explicitPixelError": 0
+    },
+    {
+      "route": "coast-to-beach-stairs",
+      "id": "beach-rest",
+      "source": {
+        "x": 1808,
+        "y": 847,
+        "height": -0.9
+      },
+      "world": {
+        "x": 40.5,
+        "z": 21.285475259727928,
+        "height": -0.8999999978336845
+      },
+      "projected": {
+        "x": 1808,
+        "y": 846.9999999632364
+      },
+      "walkable": true,
+      "roundtripError": 3.552713678800501e-15,
+      "explicitPixelError": 0
+    }
+  ],
+  "overlookWorstEdges": [
+    {
+      "x": 45.510654235573696,
+      "z": 7.107263550986094,
+      "jump": 2.0163265840311695e-7,
+      "slope": 0.10109969413796109
+    },
+    {
+      "x": 45.4913207727487,
+      "z": 7.141729096086275,
+      "jump": 1.667344233236001e-7,
+      "slope": 0.09222255798842333
+    },
+    {
+      "x": 45.471987309923705,
+      "z": 7.176194641186456,
+      "jump": 1.611449441107915e-7,
+      "slope": 0.08778927318213865
+    },
+    {
+      "x": 45.452653847098716,
+      "z": 7.210660186286636,
+      "jump": 1.5555546473144943e-7,
+      "slope": 0.0834649360319067
+    }
+  ]
+}

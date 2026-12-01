@@ -1,0 +1,138 @@
+{
+  "status": "local checks pass; exact merge-SHA Pages and normal-TLS public proof belong to release PR",
+  "baseCommit": "d2872f551d3ca26279b153e589cdd2750d214822",
+  "branch": "feat/wisdom-walkable-region",
+  "scope": "One walkable Wisdom Capital region plus eastern coastal finish; original world remains reachable.",
+  "art": {
+    "nativeSize": [
+      1964,
+      801
+    ],
+    "logicalSize": [
+      2455,
+      1001.25
+    ],
+    "scale": 1.25,
+    "description": "Author-approved coherent painting, imagegen-edited lake circulation and eastern coast. No4K claim.",
+    "source": "../game25D/wisdom/assets/provenance.json"
+  },
+  "implementation": {
+    "sourceFilesSHA256": {
+      "game25D/wisdom/terrain.js": "0b29d19c2533b52b918cc1e498bb35cfa9fa33b4d636ee02ecd5fc47071323d5",
+      "game25D/wisdom/routes.js": "a076fa66dfca56a305f25941466327b853736dc7dca6c6b1c9b2d43f0c8f9aa9",
+      "game25D/wisdom/README.md": "21c7a492736659945f2506c3be3d2694ce206b18dcb1be631204d6e9bf4865a3",
+      "game25D/wisdom/occlusion.js": "ed58f78b55b4c049ef9b41225f9a24dd914b181b1abc305eefb2c9f91480efae",
+      "game25D/wisdom/wisdom.js": "6257d0d5370e6e161eeae4c73079be3d6c70d6f85ab7accb90739bf0f518428d",
+      "game25D/wisdom/index.html": "c9bd42714ec2bf960cf1fbda4bd049383f15456ab0c9313783243da5cc417bf1",
+      "game25D/wisdom/geography.js": "bdc9a32c63df2df03664a94cf84789a39504b3178d08f4e6ed91066b2b6b196e",
+      "game25D/wisdom/wisdom.css": "69ac01e0010e2cedc7bf3cfc39079b80b9fcdb2628b6fd794b9e392b0e7617e2",
+      "game25D/wisdom/assets/wisdom-capital-coast.png": "eb9448d673921ca7c7ffc64320560997825e20ed16bb0e7030445dedc5e67571",
+      "game25D/wisdom/assets/wisdom-capital.png": "c27caea19cf47aca64f6297b83d6fb7c900825e05fb9dc3dc79ed971649b1ade",
+      "game25D/wisdom/assets/provenance.json": "fc997b7bd4da353ae05ec59868bfcbb35de1dbca4f4f73f73ea288a769475880",
+      "game25D/world/index.html": "708aaf12945544dc58ce047cd6d650a603f9a5872c623bcacf06ff15705bbfe5",
+      "game25D/world/world.js": "ef4394c7b396f0d655a35d4cbdf011386166e3286fe168fa7a7471a10b53a253"
+    },
+    "projection": {
+      "origin": [
+        836,
+        470.5
+      ],
+      "pitchDegrees": 45,
+      "pixelsPerWorldUnit": 24
+    },
+    "routes": 13,
+    "publicLoopWaypoints": 70,
+    "originalLandmarks": 6,
+    "physicalPrecinctGates": 5,
+    "newSaveKey": "sutrazen.play.wisdom-position.v1",
+    "mode": "25d",
+    "controllerPolicy": "Original mandatory train/story/outro/reward/ending first. Explicit nearby eligible CTA uses original journeyFor. Selection/movement never award progress.",
+    "navigation": "Current first5/final chapter and completed ending enter wisdom; middle chapters retain whole world. Explicit view=world always retains whole map."
+  },
+  "checks": {
+    "terrain": {
+      "passed": true,
+      "coreChecks": 41,
+      "columnChecks": 152,
+      "notes": "Extra projection/foot-circle and bridge reviews also retained. Large independent foot-circle review preceded only the3column obstacles; those additions have dedicated152 checks and a repeated41 core pass."
+    },
+    "routing": {
+      "passed": true,
+      "checks": 33
+    },
+    "controller": {
+      "passed": true,
+      "checks": 22
+    },
+    "WebKitGTK": {
+      "passed": true,
+      "nativeCases": 27,
+      "storyCases": 2,
+      "sourceStable": true,
+      "includes": [
+        "native noncardinal analog stepping/release",
+        "both full70-point lake-loop directions",
+        "every13 route native out/back plus connectors",
+        "city/shelf original map-menu return",
+        "view=world and localregion return",
+        "447x724 and1180x820 controls",
+        "original first-entry CTA, authored continue, reload same pending"
+      ],
+      "fixtures": "Geometry uses validated initial bookmark/allseen and full14/allseen isolated profiles; story uses trainseen+bookmark0 with chapterentryUNSEEN. No actual user save changed; geometry is not a claim of narrative completion."
+    },
+    "Chromium": {
+      "passed": true,
+      "viewports": [
+        [
+          390,
+          724
+        ],
+        [
+          844,
+          390
+        ],
+        [
+          1180,
+          820
+        ]
+      ],
+      "includes": [
+        "first frame and visible actor",
+        "native keys",
+        "overview keeps position",
+        "44px UI controls"
+      ],
+      "note": "First browser functional/layout pass preceded final foreground additions and shortened local names; final WebKit verifies final sources."
+    },
+    "generatedGameEntry": true,
+    "JSSyntax": true,
+    "diffWhitespace": true
+  },
+  "preserved": "All original tracked files except world/index.html/world.js and docs/HANDOFF.md/docs/PROJECT.md match base, including2D/3D code/art,14 readers, dialogue, audio, progress/stores/backups, PWA manifest/icons and Google verification.",
+  "limits": {
+    "physicalIPadSafari": false,
+    "physicalIPhoneSafari": false,
+    "installedPWA": false,
+    "hardwareFPS": false
+  },
+  "evidenceSHA256": {
+    "game25D/wisdom/review/terrain-cpu.json": "bc4c6c82831c9cfc34b48e662573eaf6fbff3a9106ee21ab20636a7e5ad54cd7",
+    "game25D/wisdom/review/native-waterfalls.jpg": "b5dd4388e82ced9f1a3f0fd445439d62747785dfd99b5e42790c4a04aa740ab7",
+    "game25D/wisdom/review/column-collision-cpu.json": "37a15a35cbd02e324086eac9d53a5e2a70172b4f182407fe56696b17e4f29310",
+    "game25D/wisdom/review/terrain-projection-review.json": "c9302a653dc58f091a5f40a0e300a1088a891dd1fb2281a97a1428556e4350d0",
+    "game25D/wisdom/review/native-first.jpg": "522536f13cb527d8ae49789dcd4cf51e728a1e34da7f926165967b8cb8e93be4",
+    "game25D/wisdom/review/native-station.jpg": "89d2142029579ece330472c86a0420b781ee8ba28dd4e1dd9145d387ec76950f",
+    "game25D/wisdom/review/coast-projection-review.json": "fdab83552ced50b4d01bd03cd2afa1abbdb045a6544e26f1bd59a01a88bf73e2",
+    "game25D/wisdom/review/native-coast-beach.jpg": "a536b0101e2fc2d4f18f8cf1da4414267932ca5a3fba67107fa1a08c384705da",
+    "game25D/wisdom/review/story-webkit.json": "174fff2c5dd51739fc64645b84cbd1fdd9f34952bf0219b4efb29ace09d566ac",
+    "game25D/wisdom/review/terrain-additional-review.json": "eb0e5eba33d91c552efe162f7034cf10eaaa7563a326a419aa5f8a18fc48fec6",
+    "game25D/wisdom/review/native-phone-447.jpg": "31c6945e04b38677de5728f98193481b050650dddcdbc346a779e1451d5adc62",
+    "game25D/wisdom/review/routes-cpu.json": "89704848c9192d6c119b5c33c794c209e59a3024ccddce0d2e889dc608b2d451",
+    "game25D/wisdom/review/controller-cpu.json": "1f00fdbd82bbec4314fc1f6c30f4d96e5efbbaae57e939824177c739c77753cc",
+    "game25D/wisdom/review/native-webkit.json": "932d8934895c45cc78f6f73620d008f17c6acf172abdb05e906b82983aa0127d",
+    "game25D/wisdom/review/occlusion-cpu.json": "7162f9f0d6a359a06191dc8b2d72b19cdcea8febd32781b55d145db144a947f5",
+    "game25D/wisdom/review/native-palace.jpg": "0523b5ef17c520e1879f7dc954b97b0d28410806dbae17351988775f9edee7e0",
+    "game25D/wisdom/review/first-chromium.json": "e3c3a5c9022c021f632d188945d1bdd24b672c002039849967603f2c4d9d5e05",
+    "game25D/wisdom/review/native-court.jpg": "9d1a63bd54035fdc8943c1f0289decefd98dc1248ec18044471e633ab90205ec"
+  }
+}

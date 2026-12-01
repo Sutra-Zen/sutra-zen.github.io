@@ -1,0 +1,1147 @@
+{
+  "startHash": {
+    "terrain.js": "0b29d19c2533b52b918cc1e498bb35cfa9fa33b4d636ee02ecd5fc47071323d5",
+    "geography.js": "82c14e7c8101083696382d494c1b973a193fa6f313dc549293bb8aa62322e4bc"
+  },
+  "endHash": {
+    "terrain.js": "0b29d19c2533b52b918cc1e498bb35cfa9fa33b4d636ee02ecd5fc47071323d5",
+    "geography.js": "82c14e7c8101083696382d494c1b973a193fa6f313dc549293bb8aa62322e4bc"
+  },
+  "elapsedMs": 14122.347814,
+  "checks": [
+    {
+      "name": "scene-native-projection",
+      "pass": true
+    },
+    {
+      "name": "closed-loop-false-step0.027",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "closed-loop-false-step0.083",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "closed-loop-false-step0.23",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "closed-loop-true-step0.027",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "closed-loop-true-step0.083",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "closed-loop-true-step0.23",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "closed-large-diagonal-dependent_origination_court",
+      "pass": true,
+      "detail": {
+        "tried": 5,
+        "failures": []
+      }
+    },
+    {
+      "name": "closed-branch-reason-dependent_origination_court",
+      "pass": true,
+      "detail": {
+        "x": -18.569819819819816,
+        "z": 19.283455467835978,
+        "height": 0.045397429529774616,
+        "gradient": {
+          "x": 0.1938284882850093,
+          "z": -0.44110116187949483
+        },
+        "normal": {
+          "x": -0.17461744526153528,
+          "y": 0.9008863805653495,
+          "z": 0.39738202918878845
+        },
+        "slope": 0.48180879805405413,
+        "walkable": true,
+        "surfaceId": "lake-loop-3",
+        "y": 0.045397429529774616,
+        "kind": "path",
+        "pathId": "lake-loop",
+        "blockedReason": "locked-landmark",
+        "lockedLandmark": "dependent_origination_court",
+        "gateId": null,
+        "pixel": {
+          "x": 390.3243243243244,
+          "y": 796.9806710979205
+        },
+        "blocked": true,
+        "slid": true,
+        "substeps": 37
+      }
+    },
+    {
+      "name": "closed-large-diagonal-aggregates_lake",
+      "pass": true,
+      "detail": {
+        "tried": 5,
+        "failures": []
+      }
+    },
+    {
+      "name": "closed-branch-reason-aggregates_lake",
+      "pass": true,
+      "detail": {
+        "x": -18.250000000000036,
+        "z": -11.16837745168644,
+        "height": 0.6499524864780807,
+        "gradient": {
+          "x": 0.00022933447461886335,
+          "z": 0.00037941768284575753
+        },
+        "normal": {
+          "x": -0.00022933445208078273,
+          "y": 0.9999999017239748,
+          "z": -0.00037941764555809575
+        },
+        "slope": 0.0004433419439944228,
+        "walkable": true,
+        "surfaceId": "lake-observation-bay-0",
+        "y": 0.6499524864780807,
+        "kind": "precinct",
+        "pathId": "lake-observation-bay",
+        "blockedReason": "locked-landmark",
+        "lockedLandmark": "aggregates_lake",
+        "gateId": null,
+        "pixel": {
+          "x": 397.99999999999915,
+          "y": 269.93629020217304
+        },
+        "blocked": true,
+        "slid": true,
+        "substeps": 31
+      }
+    },
+    {
+      "name": "closed-large-diagonal-senses_lake",
+      "pass": true,
+      "detail": {
+        "tried": 5,
+        "failures": []
+      }
+    },
+    {
+      "name": "closed-branch-reason-senses_lake",
+      "pass": true,
+      "detail": {
+        "x": -0.020833333333333422,
+        "z": -10.840485194281388,
+        "height": 0.65,
+        "gradient": {
+          "x": -6.944130804966782e-16,
+          "z": 6.943299550830344e-16
+        },
+        "normal": {
+          "x": 6.944130804966782e-16,
+          "y": 1,
+          "z": -6.943299550830344e-16
+        },
+        "slope": 9.81989619543147e-16,
+        "walkable": true,
+        "surfaceId": "waterfall-observation-bay-0",
+        "y": 0.65,
+        "kind": "precinct",
+        "pathId": "waterfall-observation-bay",
+        "blockedReason": "locked-landmark",
+        "lockedLandmark": "senses_lake",
+        "gateId": null,
+        "pixel": {
+          "x": 835.5,
+          "y": 275.5000000000001
+        },
+        "blocked": true,
+        "slid": true,
+        "substeps": 12
+      }
+    },
+    {
+      "name": "closed-large-diagonal-fruition_valley",
+      "pass": true,
+      "detail": {
+        "tried": 5,
+        "failures": []
+      }
+    },
+    {
+      "name": "closed-branch-reason-fruition_valley",
+      "pass": true,
+      "detail": {
+        "x": -25.1346153846154,
+        "z": -10.272799871225015,
+        "height": 0.540222073582826,
+        "gradient": {
+          "x": -0.048988819442765216,
+          "z": -0.05281680230313944
+        },
+        "normal": {
+          "x": 0.04886219785352564,
+          "y": 0.997415296170027,
+          "z": 0.05268028651193959
+        },
+        "slope": 0.07203831644288174,
+        "walkable": true,
+        "surfaceId": "flower-climb-0",
+        "y": 0.540222073582826,
+        "kind": "precinct",
+        "pathId": "flower-climb",
+        "blockedReason": "locked-landmark",
+        "lockedLandmark": "fruition_valley",
+        "gateId": null,
+        "pixel": {
+          "x": 232.76923076923038,
+          "y": 286.9969325849782
+        },
+        "blocked": true,
+        "slid": true,
+        "substeps": 12
+      }
+    },
+    {
+      "name": "closed-large-diagonal-path_station",
+      "pass": true,
+      "detail": {
+        "tried": 5,
+        "failures": []
+      }
+    },
+    {
+      "name": "closed-branch-reason-path_station",
+      "pass": true,
+      "detail": {
+        "x": 12.05235042735044,
+        "z": 17.948122764348255,
+        "height": 0,
+        "gradient": {
+          "x": 0,
+          "z": 0
+        },
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "slope": 0,
+        "walkable": true,
+        "surfaceId": "station-veranda-0",
+        "y": 0,
+        "kind": "precinct",
+        "pathId": "station-veranda",
+        "blockedReason": "locked-landmark",
+        "lockedLandmark": "path_station",
+        "gateId": null,
+        "pixel": {
+          "x": 1125.2564102564106,
+          "y": 775.0897435897431
+        },
+        "blocked": true,
+        "slid": false,
+        "substeps": 12
+      }
+    },
+    {
+      "name": "full-circle-lake-edge-wall",
+      "pass": true,
+      "detail": {
+        "candidateCount": 10536,
+        "accepted": 5131,
+        "edgePointChecks": 1847160,
+        "problems": []
+      }
+    },
+    {
+      "name": "lake-interior-blocks",
+      "pass": true,
+      "detail": [
+        {
+          "pixel": [
+            700,
+            440
+          ],
+          "w": {
+            "x": -5.666666666666667,
+            "z": -1.797229735515808,
+            "y": 0,
+            "height": 0
+          },
+          "q": {
+            "x": -5.666666666666667,
+            "z": -1.797229735515808,
+            "height": 0.65,
+            "gradient": {
+              "x": 1.2148594988436446e-15,
+              "z": -3.1441356456593063e-16
+            },
+            "normal": {
+              "x": -1.2148594988436446e-15,
+              "y": 1,
+              "z": 3.1441356456593063e-16
+            },
+            "slope": 1.2548862464437506e-15,
+            "walkable": false,
+            "surfaceId": null,
+            "y": 0.65,
+            "kind": "water",
+            "pathId": null,
+            "blockedReason": "water",
+            "lockedLandmark": null,
+            "gateId": null,
+            "pixel": {
+              "x": 700,
+              "y": 428.96913421348984
+            }
+          }
+        },
+        {
+          "pixel": [
+            900,
+            500
+          ],
+          "w": {
+            "x": 2.6666666666666665,
+            "z": 1.738304170416929,
+            "y": 0,
+            "height": 0
+          },
+          "q": {
+            "x": 2.6666666666666665,
+            "z": 1.738304170416929,
+            "height": 1.402194981745081,
+            "gradient": {
+              "x": 0.0017280464966411796,
+              "z": 0.0033254844447399724
+            },
+            "normal": {
+              "x": -0.0017280343615698399,
+              "y": 0.9999929775782288,
+              "z": -0.003325461091785608
+            },
+            "slope": 0.0037476648044831038,
+            "walkable": false,
+            "surfaceId": null,
+            "y": 1.402194981745081,
+            "kind": "water",
+            "pathId": null,
+            "blockedReason": "water",
+            "lockedLandmark": null,
+            "gateId": null,
+            "pixel": {
+              "x": 900,
+              "y": 476.20396207669535
+            }
+          }
+        },
+        {
+          "pixel": [
+            500,
+            400
+          ],
+          "w": {
+            "x": -14,
+            "z": -4.1542523394709665,
+            "y": 0,
+            "height": 0
+          },
+          "q": {
+            "x": -14,
+            "z": -4.1542523394709665,
+            "height": 0.65,
+            "gradient": {
+              "x": 2.670137143687551e-16,
+              "z": -2.7511186899515973e-16
+            },
+            "normal": {
+              "x": -2.670137143687551e-16,
+              "y": 1,
+              "z": 2.7511186899515973e-16
+            },
+            "slope": 3.8338344268239993e-16,
+            "walkable": false,
+            "surfaceId": null,
+            "y": 0.65,
+            "kind": "water",
+            "pathId": null,
+            "blockedReason": "water",
+            "lockedLandmark": null,
+            "gateId": null,
+            "pixel": {
+              "x": 500,
+              "y": 388.96913421348984
+            }
+          }
+        },
+        {
+          "pixel": [
+            1040,
+            500
+          ],
+          "w": {
+            "x": 8.5,
+            "z": 1.738304170416929,
+            "y": 0,
+            "height": 0
+          },
+          "q": {
+            "x": 8.5,
+            "z": 1.738304170416929,
+            "height": 1.4614834795456217,
+            "gradient": {
+              "x": 0.030478788265238935,
+              "z": 0.015053156255122784
+            },
+            "normal": {
+              "x": -0.03046119356891906,
+              "y": 0.9994227232340485,
+              "z": -0.015044466417762465
+            },
+            "slope": 0.03399344124031,
+            "walkable": false,
+            "surfaceId": null,
+            "y": 1.4614834795456217,
+            "kind": "water",
+            "pathId": null,
+            "blockedReason": "water",
+            "lockedLandmark": null,
+            "gateId": null,
+            "pixel": {
+              "x": 1040,
+              "y": 475.1978029045083
+            }
+          }
+        },
+        {
+          "pixel": [
+            800,
+            600
+          ],
+          "w": {
+            "x": -1.5,
+            "z": 7.630860680304824,
+            "y": 0,
+            "height": 0
+          },
+          "q": {
+            "x": -1.5,
+            "z": 7.630860680304824,
+            "height": 0,
+            "gradient": {
+              "x": 0,
+              "z": 0
+            },
+            "normal": {
+              "x": 0,
+              "y": 1,
+              "z": 0
+            },
+            "slope": 0,
+            "walkable": false,
+            "surfaceId": null,
+            "y": 0,
+            "kind": "water",
+            "pathId": null,
+            "blockedReason": "water",
+            "lockedLandmark": null,
+            "gateId": null,
+            "pixel": {
+              "x": 800,
+              "y": 600
+            }
+          }
+        },
+        {
+          "pixel": [
+            600,
+            600
+          ],
+          "w": {
+            "x": -9.833333333333334,
+            "z": 7.630860680304824,
+            "y": 0,
+            "height": 0
+          },
+          "q": {
+            "x": -9.833333333333334,
+            "z": 7.630860680304824,
+            "height": 0.5821814856459931,
+            "gradient": {
+              "x": -0.12646646252316682,
+              "z": -0.054900311574603726
+            },
+            "normal": {
+              "x": 0.12528140476164992,
+              "y": 0.9906294701545889,
+              "z": 0.054385866566471534
+            },
+            "slope": 0.13786881574203835,
+            "walkable": false,
+            "surfaceId": null,
+            "y": 0.5821814856459931,
+            "kind": "water",
+            "pathId": null,
+            "blockedReason": "water",
+            "lockedLandmark": null,
+            "gateId": null,
+            "pixel": {
+              "x": 600,
+              "y": 590.120052566843
+            }
+          }
+        },
+        {
+          "pixel": [
+            1000,
+            400
+          ],
+          "w": {
+            "x": 6.833333333333333,
+            "z": -4.1542523394709665,
+            "y": 0,
+            "height": 0
+          },
+          "q": {
+            "x": 6.833333333333333,
+            "z": -4.1542523394709665,
+            "height": 1.342401910333503,
+            "gradient": {
+              "x": 0.010769613371078842,
+              "z": 0.048941369730476365
+            },
+            "normal": {
+              "x": -0.01075611623268324,
+              "y": 0.9987467388168412,
+              "z": -0.04888003341154253
+            },
+            "slope": 0.05011229632792444,
+            "walkable": false,
+            "surfaceId": null,
+            "y": 1.342401910333503,
+            "kind": "water",
+            "pathId": null,
+            "blockedReason": "water",
+            "lockedLandmark": null,
+            "gateId": null,
+            "pixel": {
+              "x": 1000,
+              "y": 377.2186841470097
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "solid-centre-wheel-plinth",
+      "pass": true,
+      "detail": {
+        "x": -1.8541666666666667,
+        "z": 14.220703043862786,
+        "height": 0,
+        "gradient": {
+          "x": 0,
+          "z": 0
+        },
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "slope": 0,
+        "walkable": false,
+        "surfaceId": null,
+        "y": 0,
+        "kind": "edge",
+        "pathId": null,
+        "blockedReason": "wall",
+        "lockedLandmark": null,
+        "gateId": null,
+        "pixel": {
+          "x": 791.5,
+          "y": 711.8333333333333
+        }
+      }
+    },
+    {
+      "name": "solid-centre-fountain-basin",
+      "pass": true,
+      "detail": {
+        "x": 22.583333333333332,
+        "z": -3.614912511250787,
+        "height": 1.6,
+        "gradient": {
+          "x": 1.0102407094909894e-15,
+          "z": 1.0185689435415542e-15
+        },
+        "normal": {
+          "x": -1.0102407094909894e-15,
+          "y": 1,
+          "z": -1.0185689435415542e-15
+        },
+        "slope": 1.4345971503736564e-15,
+        "walkable": false,
+        "surfaceId": null,
+        "y": 1.6,
+        "kind": "edge",
+        "pathId": null,
+        "blockedReason": "wall",
+        "lockedLandmark": null,
+        "gateId": null,
+        "pixel": {
+          "x": 1378,
+          "y": 382
+        }
+      }
+    },
+    {
+      "name": "solid-centre-court-marker-0",
+      "pass": true,
+      "detail": {
+        "x": -29.583333333333332,
+        "z": 10.65218102386447,
+        "height": 0.9,
+        "gradient": {
+          "x": 0,
+          "z": 0
+        },
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "slope": 0,
+        "walkable": false,
+        "surfaceId": "court-platform",
+        "y": 0.9,
+        "kind": "path",
+        "pathId": null,
+        "blockedReason": "wall",
+        "lockedLandmark": null,
+        "gateId": null,
+        "pixel": {
+          "x": 126,
+          "y": 636
+        }
+      }
+    },
+    {
+      "name": "solid-centre-court-marker-1",
+      "pass": true,
+      "detail": {
+        "x": -27.375000000000004,
+        "z": 8.354083985008188,
+        "height": 0.5859205278830943,
+        "gradient": {
+          "x": 0.3459831344111668,
+          "z": 0.2029571231661154
+        },
+        "normal": {
+          "x": -0.3211132941441621,
+          "y": 0.9281183451056625,
+          "z": -0.18836822928034114
+        },
+        "slope": 0.40111834056901613,
+        "walkable": false,
+        "surfaceId": null,
+        "y": 0.5859205278830943,
+        "kind": "edge",
+        "pathId": null,
+        "blockedReason": "wall",
+        "lockedLandmark": null,
+        "gateId": null,
+        "pixel": {
+          "x": 178.9999999999999,
+          "y": 602.3301053895685
+        }
+      }
+    },
+    {
+      "name": "solid-centre-court-marker-2",
+      "pass": true,
+      "detail": {
+        "x": -24.958333333333332,
+        "z": 6.998795987733971,
+        "height": 0.8535454396708522,
+        "gradient": {
+          "x": 0.046386376425644,
+          "z": 0.06108318896762597
+        },
+        "normal": {
+          "x": -0.046250533399810716,
+          "y": 0.9970714887365467,
+          "z": -0.06090430616072663
+        },
+        "slope": 0.07669975157949499,
+        "walkable": false,
+        "surfaceId": null,
+        "y": 0.8535454396708522,
+        "kind": "edge",
+        "pathId": null,
+        "blockedReason": "wall",
+        "lockedLandmark": null,
+        "gateId": null,
+        "pixel": {
+          "x": 237,
+          "y": 574.7883600310187
+        }
+      }
+    },
+    {
+      "name": "solid-centre-court-marker-3",
+      "pass": true,
+      "detail": {
+        "x": -21.791666666666668,
+        "z": 7.234498248129487,
+        "height": 0.897372586097184,
+        "gradient": {
+          "x": -0.0017189758980781249,
+          "z": 0.0014851015597906678
+        },
+        "normal": {
+          "x": 0.0017189714627895694,
+          "y": 0.9999974198075957,
+          "z": -0.0014850977279429035
+        },
+        "slope": 0.0022716524340369876,
+        "walkable": false,
+        "surfaceId": null,
+        "y": 0.897372586097184,
+        "kind": "edge",
+        "pathId": null,
+        "blockedReason": "wall",
+        "lockedLandmark": null,
+        "gateId": null,
+        "pixel": {
+          "x": 313,
+          "y": 578.0445886925039
+        }
+      }
+    },
+    {
+      "name": "solid-centre-court-marker-4",
+      "pass": true,
+      "detail": {
+        "x": -19.375,
+        "z": 8.766562940700341,
+        "height": 0.9,
+        "gradient": {
+          "x": 0,
+          "z": 0
+        },
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "slope": 0,
+        "walkable": false,
+        "surfaceId": "court-platform",
+        "y": 0.9,
+        "kind": "path",
+        "pathId": null,
+        "blockedReason": "wall",
+        "lockedLandmark": null,
+        "gateId": null,
+        "pixel": {
+          "x": 371,
+          "y": 604
+        }
+      }
+    },
+    {
+      "name": "solid-centre-court-marker-5",
+      "pass": true,
+      "detail": {
+        "x": -17.541666666666668,
+        "z": 10.887883284259983,
+        "height": 0.9,
+        "gradient": {
+          "x": 0,
+          "z": 0
+        },
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "slope": 0,
+        "walkable": false,
+        "surfaceId": "court-platform",
+        "y": 0.9,
+        "kind": "path",
+        "pathId": null,
+        "blockedReason": "wall",
+        "lockedLandmark": null,
+        "gateId": null,
+        "pixel": {
+          "x": 415,
+          "y": 640
+        }
+      }
+    },
+    {
+      "name": "solid-centre-court-marker-6",
+      "pass": true,
+      "detail": {
+        "x": -17.666666666666668,
+        "z": 12.77350136742411,
+        "height": 0.8406074726043339,
+        "gradient": {
+          "x": -0.025540729002783473,
+          "z": -0.017521999947799384
+        },
+        "normal": {
+          "x": 0.025528486570154007,
+          "y": 0.9995206701959004,
+          "z": 0.01751360113099697
+        },
+        "slope": 0.03097336468910516,
+        "walkable": false,
+        "surfaceId": null,
+        "y": 0.8406074726043339,
+        "kind": "edge",
+        "pathId": null,
+        "blockedReason": "wall",
+        "lockedLandmark": null,
+        "gateId": null,
+        "pixel": {
+          "x": 412,
+          "y": 673.0079246129588
+        }
+      }
+    },
+    {
+      "name": "solid-centre-court-marker-7",
+      "pass": true,
+      "detail": {
+        "x": -20.166666666666668,
+        "z": 14.069863799599448,
+        "height": 0.8985495400800019,
+        "gradient": {
+          "x": -0.0069315983893579155,
+          "z": 0.002347572389708886
+        },
+        "normal": {
+          "x": 0.006931412775012449,
+          "y": 0.9999732219994523,
+          "z": -0.0023475095264141486
+        },
+        "slope": 0.007318343552763338,
+        "walkable": false,
+        "surfaceId": null,
+        "y": 0.8985495400800019,
+        "kind": "edge",
+        "pathId": null,
+        "blockedReason": "wall",
+        "lockedLandmark": null,
+        "gateId": null,
+        "pixel": {
+          "x": 352,
+          "y": 694.0246151210865
+        }
+      }
+    },
+    {
+      "name": "solid-centre-court-marker-8",
+      "pass": true,
+      "detail": {
+        "x": -23.083333333333332,
+        "z": 14.89482171098375,
+        "height": 0.8987374235667469,
+        "gradient": {
+          "x": 0.001018936469222043,
+          "z": -0.0038473458384993805
+        },
+        "normal": {
+          "x": -0.0010189283991874608,
+          "y": 0.9999920799433273,
+          "z": 0.0038473153673022997
+        },
+        "slope": 0.003979987629293485,
+        "walkable": false,
+        "surfaceId": null,
+        "y": 0.8987374235667469,
+        "kind": "edge",
+        "pathId": null,
+        "blockedReason": "wall",
+        "lockedLandmark": null,
+        "gateId": null,
+        "pixel": {
+          "x": 282,
+          "y": 708.0214266325852
+        }
+      }
+    },
+    {
+      "name": "solid-centre-court-marker-9",
+      "pass": true,
+      "detail": {
+        "x": -26.04166666666666,
+        "z": 14.36449162509384,
+        "height": 0.3917308274747776,
+        "gradient": {
+          "x": 0.6507274569375203,
+          "z": -0.9190973588681483
+        },
+        "normal": {
+          "x": -0.4320756401108283,
+          "y": 0.6639886414879127,
+          "z": 0.6102702067099903
+        },
+        "slope": 1.1261377261644236,
+        "walkable": false,
+        "surfaceId": null,
+        "y": 0.3917308274747776,
+        "kind": "edge",
+        "pathId": null,
+        "blockedReason": "wall",
+        "lockedLandmark": null,
+        "gateId": null,
+        "pixel": {
+          "x": 211.0000000000001,
+          "y": 707.6256138854558
+        }
+      }
+    },
+    {
+      "name": "solid-centre-court-marker-10",
+      "pass": true,
+      "detail": {
+        "x": -28.29166666666666,
+        "z": 13.127054758017385,
+        "height": 0.9,
+        "gradient": {
+          "x": 0,
+          "z": 0
+        },
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "slope": 0,
+        "walkable": false,
+        "surfaceId": "court-platform",
+        "y": 0.9,
+        "kind": "path",
+        "pathId": null,
+        "blockedReason": "wall",
+        "lockedLandmark": null,
+        "gateId": null,
+        "pixel": {
+          "x": 157.0000000000001,
+          "y": 678
+        }
+      }
+    },
+    {
+      "name": "four-public-coast-routes",
+      "pass": true
+    },
+    {
+      "name": "public-coast-east-coast-link-false-step0.029",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "public-coast-east-coast-link-false-step0.17",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "public-coast-east-coast-link-true-step0.029",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "public-coast-east-coast-link-true-step0.17",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "public-coast-coastal-upper-promenade-false-step0.029",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "public-coast-coastal-upper-promenade-false-step0.17",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "public-coast-coastal-upper-promenade-true-step0.029",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "public-coast-coastal-upper-promenade-true-step0.17",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "public-coast-coastal-lower-promenade-false-step0.029",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "public-coast-coastal-lower-promenade-false-step0.17",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "public-coast-coastal-lower-promenade-true-step0.029",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "public-coast-coastal-lower-promenade-true-step0.17",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "public-coast-coast-to-beach-stairs-false-step0.029",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "public-coast-coast-to-beach-stairs-false-step0.17",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "public-coast-coast-to-beach-stairs-true-step0.029",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "public-coast-coast-to-beach-stairs-true-step0.17",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "beach-negative-height",
+      "pass": true,
+      "detail": {
+        "x": 40.5,
+        "z": 21.285475259727928,
+        "height": -0.8999999978336845,
+        "gradient": {
+          "x": 3.4657228616569596e-9,
+          "z": 2.4894834444206075e-9
+        },
+        "normal": {
+          "x": -3.4657228616569596e-9,
+          "y": 1,
+          "z": -2.4894834444206075e-9
+        },
+        "slope": 4.267172690887492e-9,
+        "walkable": true,
+        "surfaceId": "coast-to-beach-stairs-10",
+        "y": -0.8999999978336845,
+        "kind": "path",
+        "pathId": "coast-to-beach-stairs",
+        "blockedReason": null,
+        "lockedLandmark": null,
+        "gateId": null,
+        "pixel": {
+          "x": 1808,
+          "y": 846.9999999632364
+        }
+      }
+    },
+    {
+      "name": "beach-large-delta-stops-at-shore",
+      "pass": true,
+      "detail": {
+        "x": 40.90134830216108,
+        "z": 21.532428236911258,
+        "height": -0.8999998441827745,
+        "gradient": {
+          "x": 7.182861684525063e-7,
+          "z": 0.0000012434880088901287
+        },
+        "normal": {
+          "x": -7.182861684517655e-7,
+          "y": 0.9999999999989688,
+          "z": -0.0000012434880088888465
+        },
+        "slope": 0.0000014360353227005662,
+        "walkable": true,
+        "surfaceId": "coast-to-beach-stairs-10",
+        "y": -0.8999998441827745,
+        "kind": "path",
+        "pathId": "coast-to-beach-stairs",
+        "blockedReason": "edge-or-wall",
+        "lockedLandmark": null,
+        "gateId": null,
+        "pixel": {
+          "x": 1817.632359251866,
+          "y": 851.1909283509069
+        },
+        "blocked": true,
+        "slid": true,
+        "substeps": 22
+      }
+    },
+    {
+      "name": "overlook-sea-edge-stops",
+      "pass": true,
+      "detail": {
+        "x": 51.50057077625562,
+        "z": 7.491605029316035,
+        "height": 0.45000000000000007,
+        "gradient": {
+          "x": 0,
+          "z": 0
+        },
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "slope": 0,
+        "walkable": true,
+        "surfaceId": "ocean-overlook-platform",
+        "y": 0.45000000000000007,
+        "kind": "path",
+        "pathId": null,
+        "blockedReason": "edge-or-wall",
+        "lockedLandmark": null,
+        "gateId": null,
+        "pixel": {
+          "x": 2072.013698630135,
+          "y": 590
+        },
+        "blocked": true,
+        "slid": false,
+        "substeps": 55
+      }
+    },
+    {
+      "name": "source-frozen",
+      "pass": true,
+      "detail": {
+        "startHash": {
+          "terrain.js": "0b29d19c2533b52b918cc1e498bb35cfa9fa33b4d636ee02ecd5fc47071323d5",
+          "geography.js": "82c14e7c8101083696382d494c1b973a193fa6f313dc549293bb8aa62322e4bc"
+        },
+        "endHash": {
+          "terrain.js": "0b29d19c2533b52b918cc1e498bb35cfa9fa33b4d636ee02ecd5fc47071323d5",
+          "geography.js": "82c14e7c8101083696382d494c1b973a193fa6f313dc549293bb8aa62322e4bc"
+        }
+      }
+    }
+  ],
+  "failures": []
+}

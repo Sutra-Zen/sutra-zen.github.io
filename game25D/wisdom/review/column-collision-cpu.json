@@ -1,0 +1,1378 @@
+{
+  "passed": true,
+  "checks": 152,
+  "columnSolids": [
+    {
+      "id": "column-left-front-base",
+      "height": 0,
+      "polygon": [
+        [
+          623,
+          792
+        ],
+        [
+          622.2503681783595,
+          794.5881904510252
+        ],
+        [
+          620.0525588832577,
+          797
+        ],
+        [
+          616.5563491861041,
+          799.0710678118654
+        ],
+        [
+          612,
+          800.6602540378444
+        ],
+        [
+          606.6940189922555,
+          801.6592582628907
+        ],
+        [
+          601,
+          802
+        ],
+        [
+          595.3059810077445,
+          801.6592582628907
+        ],
+        [
+          590,
+          800.6602540378444
+        ],
+        [
+          585.4436508138959,
+          799.0710678118655
+        ],
+        [
+          581.9474411167423,
+          797
+        ],
+        [
+          579.7496318216405,
+          794.5881904510252
+        ],
+        [
+          579,
+          792
+        ],
+        [
+          579.7496318216405,
+          789.4118095489748
+        ],
+        [
+          581.9474411167423,
+          787
+        ],
+        [
+          585.4436508138959,
+          784.9289321881346
+        ],
+        [
+          590,
+          783.3397459621556
+        ],
+        [
+          595.3059810077445,
+          782.3407417371093
+        ],
+        [
+          601,
+          782
+        ],
+        [
+          606.6940189922555,
+          782.3407417371093
+        ],
+        [
+          612,
+          783.3397459621556
+        ],
+        [
+          616.5563491861041,
+          784.9289321881345
+        ],
+        [
+          620.0525588832577,
+          787
+        ],
+        [
+          622.2503681783595,
+          789.4118095489748
+        ]
+      ]
+    },
+    {
+      "id": "column-left-rear-base",
+      "height": 0,
+      "polygon": [
+        [
+          668,
+          722
+        ],
+        [
+          667.3866648732032,
+          724.3293714059226
+        ],
+        [
+          665.5884572681199,
+          726.5
+        ],
+        [
+          662.7279220613578,
+          728.363961030679
+        ],
+        [
+          659,
+          729.7942286340599
+        ],
+        [
+          654.6587428118454,
+          730.6933324366016
+        ],
+        [
+          650,
+          731
+        ],
+        [
+          645.3412571881546,
+          730.6933324366016
+        ],
+        [
+          641,
+          729.7942286340599
+        ],
+        [
+          637.2720779386422,
+          728.363961030679
+        ],
+        [
+          634.4115427318801,
+          726.5
+        ],
+        [
+          632.6133351267968,
+          724.3293714059226
+        ],
+        [
+          632,
+          722
+        ],
+        [
+          632.6133351267968,
+          719.6706285940774
+        ],
+        [
+          634.4115427318801,
+          717.5
+        ],
+        [
+          637.2720779386422,
+          715.636038969321
+        ],
+        [
+          641,
+          714.2057713659401
+        ],
+        [
+          645.3412571881546,
+          713.3066675633984
+        ],
+        [
+          650,
+          713
+        ],
+        [
+          654.6587428118454,
+          713.3066675633984
+        ],
+        [
+          659,
+          714.2057713659401
+        ],
+        [
+          662.7279220613578,
+          715.636038969321
+        ],
+        [
+          665.5884572681199,
+          717.5
+        ],
+        [
+          667.3866648732032,
+          719.6706285940774
+        ]
+      ]
+    },
+    {
+      "id": "column-right-rear-base",
+      "height": 0,
+      "polygon": [
+        [
+          968,
+          731
+        ],
+        [
+          967.3866648732032,
+          733.3293714059226
+        ],
+        [
+          965.5884572681199,
+          735.5
+        ],
+        [
+          962.7279220613578,
+          737.363961030679
+        ],
+        [
+          959,
+          738.7942286340599
+        ],
+        [
+          954.6587428118454,
+          739.6933324366016
+        ],
+        [
+          950,
+          740
+        ],
+        [
+          945.3412571881546,
+          739.6933324366016
+        ],
+        [
+          941,
+          738.7942286340599
+        ],
+        [
+          937.2720779386422,
+          737.363961030679
+        ],
+        [
+          934.4115427318801,
+          735.5
+        ],
+        [
+          932.6133351267968,
+          733.3293714059226
+        ],
+        [
+          932,
+          731
+        ],
+        [
+          932.6133351267968,
+          728.6706285940774
+        ],
+        [
+          934.4115427318801,
+          726.5
+        ],
+        [
+          937.2720779386422,
+          724.636038969321
+        ],
+        [
+          941,
+          723.2057713659401
+        ],
+        [
+          945.3412571881546,
+          722.3066675633984
+        ],
+        [
+          950,
+          722
+        ],
+        [
+          954.6587428118454,
+          722.3066675633984
+        ],
+        [
+          959,
+          723.2057713659401
+        ],
+        [
+          962.7279220613578,
+          724.636038969321
+        ],
+        [
+          965.5884572681199,
+          726.5
+        ],
+        [
+          967.3866648732032,
+          728.6706285940774
+        ]
+      ]
+    }
+  ],
+  "results": [
+    {
+      "name": "column-center-blocked-column-left-front-base",
+      "pass": true,
+      "detail": {
+        "surface": null,
+        "reason": "wall"
+      }
+    },
+    {
+      "name": "foot-radius-blocked-column-left-front-base--1",
+      "pass": true,
+      "detail": {
+        "reason": "edge-or-wall"
+      }
+    },
+    {
+      "name": "foot-radius-blocked-column-left-front-base-1",
+      "pass": true,
+      "detail": {
+        "reason": "edge-or-wall"
+      }
+    },
+    {
+      "name": "column-center-blocked-column-left-rear-base",
+      "pass": true,
+      "detail": {
+        "surface": null,
+        "reason": "wall"
+      }
+    },
+    {
+      "name": "foot-radius-blocked-column-left-rear-base--1",
+      "pass": true,
+      "detail": {
+        "reason": "edge-or-wall"
+      }
+    },
+    {
+      "name": "foot-radius-blocked-column-left-rear-base-1",
+      "pass": true,
+      "detail": {
+        "reason": "edge-or-wall"
+      }
+    },
+    {
+      "name": "column-center-blocked-column-right-rear-base",
+      "pass": true,
+      "detail": {
+        "surface": null,
+        "reason": "wall"
+      }
+    },
+    {
+      "name": "foot-radius-blocked-column-right-rear-base--1",
+      "pass": true,
+      "detail": {
+        "reason": "edge-or-wall"
+      }
+    },
+    {
+      "name": "foot-radius-blocked-column-right-rear-base-1",
+      "pass": true,
+      "detail": {
+        "reason": "edge-or-wall"
+      }
+    },
+    {
+      "name": "front-path-644838-stays-open",
+      "pass": true
+    },
+    {
+      "name": "lake-loop-forward-front-west",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-front-bend",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-court-fork",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-outer-low-garden",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-outer-court-south",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-outer-court-southwest",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-outer-court-west",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-left-lower",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-left-bottom-turn",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-left-turn",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-left-arch-south",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-left-arch",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-left-arch-north",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-left-lower-lake",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-left-lake-turn",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-left-lake-mid",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-left-lake-upper",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-left-turn-north",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-left-tree-south",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-left-tree",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-left-shore",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-left-upper",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-flower-fork",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-upper-left-path",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-lake-bay-fork",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-bridge-1-west",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-bridge-1-east",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-rear-left-landing",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-bridge-2-west",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-bridge-2-east",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-rear-mid-left",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-bridge-3-west",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-bridge-3-east",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-waterfall-bay-fork",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-bridge-4-west",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-bridge-4-east",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-rear-mid-right",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-bridge-5-west",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-bridge-5-east",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-east-gazebo",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-east-path",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-city-west-top",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-city-west-steps-1",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-city-west-steps-2",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-city-west-steps-3",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-city-west-steps-4",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-city-west-steps-5",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-city-west-landing",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-city-west-apron",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-city-public-west",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-fountain-fork",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-city-south-stairs-top",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-city-south-stairs-1",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-city-south-stairs-2",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-city-south-stairs-3",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-city-south-turn",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-city-south-stairs-4",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-city-south-stairs-5",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-city-south-stairs-6",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-city-south-stairs-bottom",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-station-north",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-station-west-upper",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-station-west",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-station-west-lower",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-station-turn",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-station-fork",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-front-east",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-front-right",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-forward-entry-close",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-front-right",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-front-east",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-station-fork",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-station-turn",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-station-west-lower",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-station-west",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-station-west-upper",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-station-north",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-city-south-stairs-bottom",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-city-south-stairs-6",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-city-south-stairs-5",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-city-south-stairs-4",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-city-south-turn",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-city-south-stairs-3",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-city-south-stairs-2",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-city-south-stairs-1",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-city-south-stairs-top",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-fountain-fork",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-city-public-west",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-city-west-apron",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-city-west-landing",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-city-west-steps-5",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-city-west-steps-4",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-city-west-steps-3",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-city-west-steps-2",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-city-west-steps-1",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-city-west-top",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-east-path",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-east-gazebo",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-bridge-5-east",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-bridge-5-west",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-rear-mid-right",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-bridge-4-east",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-bridge-4-west",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-waterfall-bay-fork",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-bridge-3-east",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-bridge-3-west",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-rear-mid-left",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-bridge-2-east",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-bridge-2-west",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-rear-left-landing",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-bridge-1-east",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-bridge-1-west",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-lake-bay-fork",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-upper-left-path",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-flower-fork",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-left-upper",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-left-shore",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-left-tree",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-left-tree-south",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-left-turn-north",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-left-lake-upper",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-left-lake-mid",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-left-lake-turn",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-left-lower-lake",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-left-arch-north",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-left-arch",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-left-arch-south",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-left-turn",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-left-bottom-turn",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-left-lower",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-outer-court-west",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-outer-court-southwest",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-outer-court-south",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-outer-low-garden",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-court-fork",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-front-bend",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-front-west",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "lake-loop-reverse-entry",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "wheel-approach-forward-wheel-path",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "wheel-approach-forward-wheel-front",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "wheel-approach-reverse-wheel-path",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    },
+    {
+      "name": "wheel-approach-reverse-entry",
+      "pass": true,
+      "detail": {
+        "reason": null
+      }
+    }
+  ]
+}
