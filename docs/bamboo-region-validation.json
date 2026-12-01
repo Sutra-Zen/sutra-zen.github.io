@@ -176,5 +176,25 @@
     "Effort Rainforest is not built; only its dry approach is reserved.",
     "Regional transitions use named road mouths and a loading handoff, not a claim of a single seamless world canvas."
   ],
-  "release": "Exact main merge SHA, managed Pages success and normal-TLS public verification are recorded in the release PR."
+  "release": "Exact main merge SHA, managed Pages success and normal-TLS public verification are recorded in the release PR.",
+  "completedTravelStopFollowup": {
+    "baselineFeatureMerge": "da48e7d41d9da08c13e1ff81acf6f183e2570f6f",
+    "problem": "After all14 books, map exits could start walking but the stop button inherited the idle no-next-book disabled state.",
+    "change": "Only disable for no current book while neither planning nor walking. Stop remains available during portal travel.",
+    "cohort": "bamboo-stop-2 for shared controller and both scene entry scripts; unchanged geography/styles keep their cohort.",
+    "sourceSHA256": {
+      "game25D/region-scene.js": "14bbe428d0a3708e1153b7cb76649979dde843f7f01a4e9a1a1ce1ec13b5fd0c",
+      "game25D/bamboo/bamboo.js": "592ecd1ce60d96a86480795db9e9a4260d2976cae1eaf453e6bf2c17c9a12bae",
+      "game25D/bamboo/index.html": "750961ed6cac6adfcdde07e143536d95198cfc84b8ab3151842e779012ee6142",
+      "game25D/wisdom/wisdom.js": "8b113f75bb065e1ac594ebe11e4623fd89a6afbd6f1ef449868e1dbc75ae56aa",
+      "game25D/wisdom/index.html": "4bb098afb6d2b8a9981738868ebb66c80594481014674723b2b4a4ae670971ea"
+    },
+    "independentControllerChecks": 29,
+    "nativeStopCase": "Real all-complete map exit walk, stop button enabled and trusted native click stops; idle disabled again, collection/story unchanged.",
+    "evidence": [
+      "../game25D/bamboo/review/controller-events-completed-stop.json",
+      "../game25D/bamboo/review/native-completed-stop.json"
+    ],
+    "coverageNotice": "The full local tour/layout suites above retain their tested feature-source hashes. This one-condition followup is separately covered here and by the final public cross-region smoke test; no claim that every old suite was rerun after it."
+  }
 }

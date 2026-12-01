@@ -109,7 +109,7 @@ function destinationForNext(){
 }
 function updateAutoButton(){
  const button=$('#wisdom-auto');if(!button)return;
- button.disabled=!ready||navigating||disposed||!progress.currentBookId;
+ button.disabled=!ready||navigating||disposed||(!progress.currentBookId&&!autoWalk&&!autoPlanning);
  button.setAttribute('aria-pressed',String(Boolean(autoWalk||autoPlanning)));
  const dest=progress.currentBookId?destinationForNext():null;
  button.textContent=autoPlanning?'正在找路…':autoWalk?'停止自動行走':!progress.currentBookId?'旅程已完成':dest?.type==='world'?'下一關在大地圖':'自動前往下一關';

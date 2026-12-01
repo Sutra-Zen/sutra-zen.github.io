@@ -1,0 +1,274 @@
+{
+  "generatedAt": "2026-12-01T16:12:28.656Z",
+  "scope": "Actual common region controller with original journeyFor/progress/registry/aliases and actual generic navigation, on a deliberately flat CPU event fixture. DOM, terrain geometry, rendering and navigation effects substituted; no geometry/browser/GPU claim or real store mutation.",
+  "sourceSha256": "14bbe428d0a3708e1153b7cb76649979dde843f7f01a4e9a1a1ce1ec13b5fd0c",
+  "checks": [
+    {
+      "name": "common-controller-book-qualification-1",
+      "passed": true,
+      "detail": {
+        "current": "five-aggregates",
+        "readable": [],
+        "visitStoredAfterReady": true
+      }
+    },
+    {
+      "name": "common-controller-book-qualification-8",
+      "passed": true,
+      "detail": {
+        "current": "anapana",
+        "readable": [
+          "breathing_grove",
+          "calm_insight_streams"
+        ],
+        "visitStoredAfterReady": true
+      }
+    },
+    {
+      "name": "common-controller-book-qualification-9",
+      "passed": true,
+      "detail": {
+        "current": "iddhipada",
+        "readable": [
+          "breathing_grove",
+          "calm_insight_streams",
+          "endeavor_boathouse"
+        ],
+        "visitStoredAfterReady": true
+      }
+    },
+    {
+      "name": "common-controller-book-qualification-10",
+      "passed": true,
+      "detail": {
+        "current": "four-jhanas",
+        "readable": [
+          "breathing_grove",
+          "calm_insight_streams",
+          "endeavor_boathouse",
+          "jhana_water_garden"
+        ],
+        "visitStoredAfterReady": true
+      }
+    },
+    {
+      "name": "common-controller-book-qualification-11",
+      "passed": true,
+      "detail": {
+        "current": "five-roots-powers",
+        "readable": [
+          "breathing_grove",
+          "calm_insight_streams",
+          "endeavor_boathouse",
+          "jhana_water_garden"
+        ],
+        "visitStoredAfterReady": true
+      }
+    },
+    {
+      "name": "early-streams-forced-reader-still-blocked",
+      "passed": true,
+      "detail": {
+        "aliasDoesNotUnlock": true
+      }
+    },
+    {
+      "name": "current-streams-reader-uses-original-anapana-entry",
+      "passed": true,
+      "detail": {
+        "book": "anapana",
+        "originalMainline": true
+      }
+    },
+    {
+      "name": "common-start-mandatory-before-scene-or-visit-unread-previous-outro",
+      "passed": true,
+      "detail": {
+        "mandatoryFirst": true,
+        "noVisitWrite": true
+      }
+    },
+    {
+      "name": "common-start-mandatory-before-scene-or-visit-pending-entry",
+      "passed": true,
+      "detail": {
+        "mandatoryFirst": true,
+        "noVisitWrite": true
+      }
+    },
+    {
+      "name": "common-start-mandatory-before-scene-or-visit-pending-reward",
+      "passed": true,
+      "detail": {
+        "mandatoryFirst": true,
+        "noVisitWrite": true
+      }
+    },
+    {
+      "name": "common-start-mandatory-before-scene-or-visit-masked-ending",
+      "passed": true,
+      "detail": {
+        "mandatoryFirst": true,
+        "noVisitWrite": true
+      }
+    },
+    {
+      "name": "portal-map-track-close-starts-auto-once",
+      "passed": true,
+      "detail": {
+        "closeThenAuto": true
+      }
+    },
+    {
+      "name": "portal-close-queued-auto-respects-manual-cancel",
+      "passed": true,
+      "detail": {
+        "manualWins": true
+      }
+    },
+    {
+      "name": "arrival-queued-auto-respects-manual-cancel",
+      "passed": true,
+      "detail": {
+        "manualWins": true
+      }
+    },
+    {
+      "name": "valid-arrival-consumed-only-after-ready-and-saves-position",
+      "passed": true,
+      "detail": {
+        "consumedAfterReady": true,
+        "positionStored": true
+      }
+    },
+    {
+      "name": "invalid-arrival-never-consumes-or-starts-auto",
+      "passed": true,
+      "detail": {
+        "unknownNeighbourIgnored": true,
+        "noAuto": true
+      }
+    },
+    {
+      "name": "auto-current-book-arrives-but-does-not-read-or-award",
+      "passed": true,
+      "detail": {
+        "arrived": true,
+        "readerOpened": false,
+        "noAwards": true,
+        "frames": 80
+      }
+    },
+    {
+      "name": "auto-neighbour-portal-crosses-region-without-reading",
+      "passed": true,
+      "detail": {
+        "crossedViaPortal": true,
+        "readerOpened": false,
+        "frames": 97
+      }
+    },
+    {
+      "name": "pending-during-portal-walk-wins-before-crossing",
+      "passed": true,
+      "detail": {
+        "pendingFirst": true,
+        "portalNotEntered": true
+      }
+    },
+    {
+      "name": "mandatory-created-during-art-decode-stops-before-actor-or-visit",
+      "passed": true,
+      "detail": {
+        "mandatoryFirst": true,
+        "noActor": true,
+        "noVisitWrite": true,
+        "noArrivalConsumption": true
+      }
+    },
+    {
+      "name": "handoff-during-art-decode-cannot-resume-ready-after-resolution",
+      "passed": true,
+      "detail": {
+        "handoffRemainsFinal": true,
+        "noActor": true,
+        "noVisitWrite": true,
+        "noDuplicateNavigation": true
+      }
+    },
+    {
+      "name": "cached-initial-layout-and-pageshow-retain-incoming-auto",
+      "passed": true,
+      "detail": {
+        "sameSizeResizeIgnored": true,
+        "sameStateInitialPageshowRetainsAuto": true
+      }
+    },
+    {
+      "name": "initial-event-distinction-still-cancels-actual-stage-resize",
+      "passed": true,
+      "detail": {
+        "realEventCancels": true,
+        "qualificationRechecked": false
+      }
+    },
+    {
+      "name": "initial-event-distinction-still-cancels-actual-viewport-scale",
+      "passed": true,
+      "detail": {
+        "realEventCancels": true,
+        "qualificationRechecked": false
+      }
+    },
+    {
+      "name": "initial-event-distinction-still-cancels-persisted-pageshow",
+      "passed": true,
+      "detail": {
+        "realEventCancels": true,
+        "qualificationRechecked": false
+      }
+    },
+    {
+      "name": "initial-event-distinction-still-cancels-changed-progress-pageshow",
+      "passed": true,
+      "detail": {
+        "realEventCancels": true,
+        "qualificationRechecked": true
+      }
+    },
+    {
+      "name": "initial-pageshow-never-skips-new-mandatory",
+      "passed": true,
+      "detail": {
+        "requiredHandoffWinsInitialPageshow": true,
+        "staleAutoRejected": true
+      }
+    },
+    {
+      "name": "all-complete-portal-planning-native-auto-button-stops",
+      "passed": true,
+      "detail": {
+        "phase": "planning",
+        "completeIdleDisabled": true,
+        "portalStopEnabled": true,
+        "nativeClickStopped": true,
+        "noReaderOrCompletionWrites": true
+      }
+    },
+    {
+      "name": "all-complete-portal-active-native-auto-button-stops",
+      "passed": true,
+      "detail": {
+        "phase": "active",
+        "completeIdleDisabled": true,
+        "portalStopEnabled": true,
+        "nativeClickStopped": true,
+        "noReaderOrCompletionWrites": true
+      }
+    }
+  ],
+  "failures": [],
+  "sourceSha256After": "14bbe428d0a3708e1153b7cb76649979dde843f7f01a4e9a1a1ce1ec13b5fd0c",
+  "sourceStable": true,
+  "passed": true
+}

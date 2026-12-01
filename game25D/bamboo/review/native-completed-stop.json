@@ -1,0 +1,282 @@
+{
+  "result": "pass",
+  "engine": "Actual Linux WebKitGTK; native trusted WebDriver pointer/key input. Not physical iPad/iPhone Safari or installed PWA.",
+  "transport": "Local HTTP 3041; no public HTTPS claim",
+  "acceptInsecureCerts": false,
+  "physicalSafari": false,
+  "installedPWA": false,
+  "fixtureNotice": "Isolated QA profile only. Initial bookmark0 has first-book entry and authored train events seen. Full14 and prefix geometry/return fixtures use all dialogue IDs seen; not a claim of normal narrative completion.",
+  "sourceSHA256": {
+    "game25D/bamboo/terrain.js": "b92828bf9fe51215e95baba38d697355d7e1608b56c22fda32314730ed0cae7d",
+    "game25D/bamboo/routes.js": "5e3c5d2eec96217ecc67fcc8a80e4d767b774c340d1c52502d6fc903dfc7d1cd",
+    "game25D/bamboo/occlusion.js": "2f2a49e6bdb382dc0eae225e5252761ffa687582a88a6ca5a994861f1c5e4c3a",
+    "game25D/bamboo/bamboo.css": "cc291bba09bad1e70f467fb6494d681fe9bef85c34fea96b0d16103f71bcb60f",
+    "game25D/bamboo/index.html": "750961ed6cac6adfcdde07e143536d95198cfc84b8ab3151842e779012ee6142",
+    "game25D/bamboo/geography.js": "22e0d104182c96107d4e08782c59b0158f5ac87d34ce25151723f04f3abc8429",
+    "game25D/bamboo/bamboo.js": "592ecd1ce60d96a86480795db9e9a4260d2976cae1eaf453e6bf2c17c9a12bae",
+    "game25D/bamboo/assets/bamboo-region.png": "d070f8dc8670f9e35bdc1f220a1e6a6f53c18e00c46c59196073d62a7d77fc8c",
+    "game25D/bamboo/assets/bamboo-approved-draft-v1.png": "b6fd2aef3451dbf4cf33fd7c1c1e5e9b02699cadd2528d50702809ff6dab94ba",
+    "game25D/wisdom/terrain.js": "1ecf13b1c1c69b91683faf39031e74e4d1d7ddc296c5ebfb5ca37e8994a755e2",
+    "game25D/wisdom/routes.js": "519b07614e2025578ee413500d93431f1f8f4d0d865f612d2ca7c382a95a2158",
+    "game25D/wisdom/occlusion.js": "ed58f78b55b4c049ef9b41225f9a24dd914b181b1abc305eefb2c9f91480efae",
+    "game25D/wisdom/wisdom.js": "8b113f75bb065e1ac594ebe11e4623fd89a6afbd6f1ef449868e1dbc75ae56aa",
+    "game25D/wisdom/navigation.js": "67ebbc04a697ab86775f22c99f43e18245ed94a0ef5cb0f7089de4b1531bb9bc",
+    "game25D/wisdom/index.html": "4bb098afb6d2b8a9981738868ebb66c80594481014674723b2b4a4ae670971ea",
+    "game25D/wisdom/geography.js": "f65ac687c7bd3ca8de8f37e461763e86f6ca2cf0a6c937e968e92aee2dff9e73",
+    "game25D/wisdom/wisdom.css": "9d04196fdc7a78424da721cb4ce7ad68f490fe4f1006305723c4a65dc298e30c",
+    "game25D/wisdom/assets/wisdom-capital-coast.png": "eb9448d673921ca7c7ffc64320560997825e20ed16bb0e7030445dedc5e67571",
+    "game25D/wisdom/assets/wisdom-capital.png": "c27caea19cf47aca64f6297b83d6fb7c900825e05fb9dc3dc79ed971649b1ade",
+    "game25D/region-scene.js": "14bbe428d0a3708e1153b7cb76649979dde843f7f01a4e9a1a1ce1ec13b5fd0c",
+    "game25D/region.css": "e0871b8ed93bd93047c85a21349d523a4050ec809e04d1d2ec2d2d6b38a22c1a",
+    "game25D/regions.js": "ccba11cf635b05224484c87c8cb5ee87f1f6ab444757ca9ef3e78c64da72ad72",
+    "game25D/world/world.js": "0f95f26bab5e6e989dedfacdc1a073902c045f24f9db9416212cab4c92d872d9",
+    "game25D/world/index.html": "acbbfcc5cfa4b3d09f41c152e74e539dd5f7d0b562e19f7bc39790b58bcc4e0f",
+    "game25D/world/world.css": "8f942a816ed65437d2cb39051b8cfc3de359b55b04cec82d2cb93c8708a23fd2"
+  },
+  "cases": [
+    {
+      "kind": "ready-wall-seconds",
+      "region": "/game25D/wisdom/",
+      "seconds": 2.023
+    },
+    {
+      "kind": "native-all-complete-portal-walk-stop-enabled",
+      "moving": {
+        "position": {
+          "x": -1.65254079199409,
+          "y": 0,
+          "z": 20.808290183406697
+        },
+        "projectedFoot": {
+          "x": 796.3390209921419,
+          "y": 823.6283942460243
+        },
+        "autoWalk": {
+          "index": 0,
+          "target": "bamboo",
+          "waypoints": 70,
+          "planning": false,
+          "active": true
+        },
+        "selected": "bamboo",
+        "currentBookId": null,
+        "totalDistance": 0.28,
+        "moving": true,
+        "blocked": false,
+        "gait": {
+          "lockFeet": true,
+          "rig": {
+            "tail": "walking-tail-pivot",
+            "head": "walking-head-counterbalance",
+            "body": "walking-body-pivot",
+            "robe": "walking-robe-pivot",
+            "arms": [
+              "walking-left-arm",
+              "walking-right-arm"
+            ]
+          },
+          "distance": 0.28,
+          "moving": true,
+          "geometryAndPaintChanged": false,
+          "phase": 0.47969696969696973,
+          "feet": [
+            {
+              "swing": -0.15555555555555559,
+              "side": -1,
+              "pitch": 0,
+              "world": [
+                -1.8210234651285573,
+                0.09500000113621354,
+                20.65268204097322
+              ],
+              "local": [
+                -0.22499999217689037,
+                0.09500000113621354,
+                0.044444444630707736
+              ],
+              "contact": true,
+              "lift": 0
+            },
+            {
+              "swing": 0.2952070834181045,
+              "side": 1,
+              "pitch": 0.007949790554548485,
+              "world": [
+                -1.9197655298428913,
+                0.09841131718783645,
+                21.28230548416764
+              ],
+              "local": [
+                0.2255427015487399,
+                0.09841131718783645,
+                0.4952070836043685
+              ],
+              "contact": false,
+              "lift": 0.0034113160516229153
+            }
+          ],
+          "frames": 3,
+          "strideLength": 1.65,
+          "weight": 0.5555555555555556,
+          "body": {
+            "lean": 0.017777777777777778,
+            "bob": 0.00747623568795063,
+            "sway": 0.0016256142811205774
+          },
+          "lift": 0.22
+        },
+        "surface": {
+          "lockedLandmark": null,
+          "normal": {
+            "x": 0,
+            "y": 1,
+            "z": 0
+          },
+          "blockedReason": null,
+          "gradient": {
+            "x": 0,
+            "z": 0
+          },
+          "y": 0,
+          "pathId": "lake-loop",
+          "z": 20.808290183406697,
+          "pixel": {
+            "x": 796.3390209921419,
+            "y": 823.6283942460243
+          },
+          "gateId": null,
+          "x": -1.65254079199409,
+          "height": 0,
+          "walkable": true,
+          "surfaceId": "lake-loop-0",
+          "slope": 0,
+          "kind": "path"
+        }
+      },
+      "stopped": {
+        "position": {
+          "x": -2.479166666666668,
+          "y": 0,
+          "z": 20.91857561010204
+        },
+        "projectedFoot": {
+          "x": 776.5,
+          "y": 825.5000000000001
+        },
+        "autoWalk": {
+          "index": 0,
+          "target": null,
+          "waypoints": 0,
+          "planning": false,
+          "active": false
+        },
+        "selected": "bamboo",
+        "currentBookId": null,
+        "totalDistance": 1.1139503654412402,
+        "moving": false,
+        "blocked": false,
+        "gait": {
+          "lockFeet": true,
+          "rig": {
+            "tail": "walking-tail-pivot",
+            "head": "walking-head-counterbalance",
+            "body": "walking-body-pivot",
+            "robe": "walking-robe-pivot",
+            "arms": [
+              "walking-left-arm",
+              "walking-right-arm"
+            ]
+          },
+          "distance": 1.1139503654412402,
+          "moving": false,
+          "geometryAndPaintChanged": false,
+          "phase": 0.9851214336007517,
+          "feet": [
+            {
+              "swing": 0,
+              "side": -1,
+              "pitch": 0,
+              "world": [
+                -2.70978469992224,
+                0.09500000113621354,
+                20.72508059907737
+              ],
+              "local": [
+                -0.22499999217688682,
+                0.09500000113621354,
+                0.2000000001862654
+              ],
+              "contact": false,
+              "lift": 0
+            },
+            {
+              "swing": 0,
+              "side": 1,
+              "pitch": 0,
+              "world": [
+                -2.6442892619510876,
+                0.09500000113621354,
+                21.17028879029061
+              ],
+              "local": [
+                0.22499999217689037,
+                0.09500000113621354,
+                0.2000000001862654
+              ],
+              "contact": true,
+              "lift": 0
+            }
+          ],
+          "frames": 9,
+          "strideLength": 1.65,
+          "weight": 0,
+          "body": {
+            "lean": 0,
+            "bob": 0,
+            "sway": 0
+          },
+          "lift": 0.22
+        },
+        "surface": {
+          "lockedLandmark": null,
+          "normal": {
+            "x": 0,
+            "y": 1,
+            "z": 0
+          },
+          "blockedReason": null,
+          "gradient": {
+            "x": 0,
+            "z": 0
+          },
+          "y": 0,
+          "pathId": "lake-loop",
+          "z": 20.91857561010204,
+          "pixel": {
+            "x": 776.5,
+            "y": 825.5000000000002
+          },
+          "gateId": null,
+          "x": -2.479166666666668,
+          "height": 0,
+          "walkable": true,
+          "surfaceId": "lake-loop-0",
+          "slope": 0,
+          "kind": "path"
+        }
+      }
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "/tmp/bamboo-completed-stop-native/completed-portal-walk-stopped.png",
+      "jpeg": "/tmp/bamboo-completed-stop-native/completed-portal-walk-stopped.jpg",
+      "viewport": [
+        1180,
+        820
+      ]
+    }
+  ],
+  "sourceStable": true,
+  "browserClosed": true
+}
