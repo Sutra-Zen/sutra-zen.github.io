@@ -1,0 +1,283 @@
+{
+  "generatedAt": "2026-12-01T05:30:08.534Z",
+  "scope": "Actual fixed painter/terrain/32JSON/12PNG with native Skia CPU Canvas2D and injected browser canvas capabilities; no browser, GPU or physical Safari test.",
+  "releasedEvidence": {
+    "path": "/tmp/world25d-offscreen-2d-repro-released.json",
+    "sha256": "a3ff5b5e66978c629ffc87c9a8cbde8d71cffdf72f95dda0d481d7a222d7862b",
+    "sources": {
+      "world.js": "77a38bde0f65c2379b79c8292562cd5f3753095c32957a2cb4e7b5cd341e88f0",
+      "painter.js": "65cf5744a0eafe0f400c6f12245d1b7ac6ca6d4daa008d7f40a7b9a36eb6ac18",
+      "world.css": "b6e9d2b889ce5b3a7afefa30b347598485a86c4e131d7a0c4e63451ce0090d02",
+      "index.html": "303eaf0eba06b473ac6a8cf9a7210deb55d3db0df0fe2c8e34c04b8ac1fae389"
+    },
+    "cases": [
+      {
+        "name": "no-offscreen-constructor-html-fallback",
+        "constructionSucceeded": true,
+        "draws": 1
+      },
+      {
+        "name": "offscreen-constructor-and-working-2d",
+        "constructionSucceeded": true,
+        "draws": 1
+      },
+      {
+        "name": "offscreen-constructor-present-2d-null",
+        "constructionSucceeded": true,
+        "draws": 0,
+        "error": "TypeError: Cannot read properties of null (reading 'scale')"
+      },
+      {
+        "name": "offscreen-constructor-present-but-throws",
+        "constructionSucceeded": true,
+        "draws": 0,
+        "error": "Error: OffscreenCanvas construction unavailable."
+      }
+    ]
+  },
+  "fixedSources": {
+    "world.js": "e98cf79f927fddf56f32f1f4dd5197ba4b257f71cd4813731b7a0a581950fa16",
+    "painter.js": "66d33d1afaa8a3cbcbbef99f393868fed2f536064d7fe59b9d9d46d59e780d73",
+    "index.html": "43f88392a257aaf069f8bdf51824a09cfe5a07ebb19fc2f04ac81a2832dbbcab"
+  },
+  "cases": [
+    {
+      "name": "no-offscreen-constructor-html-fallback",
+      "draws": 1,
+      "visibleSprites": 23,
+      "htmlScratchCount": 13,
+      "offscreenCount": 0,
+      "error": null,
+      "firstDrawMs": 4690.877695
+    },
+    {
+      "name": "offscreen-constructor-and-working-2d",
+      "draws": 1,
+      "visibleSprites": 23,
+      "htmlScratchCount": 13,
+      "offscreenCount": 0,
+      "error": null,
+      "firstDrawMs": 784.8467879999998
+    },
+    {
+      "name": "offscreen-constructor-present-2d-null",
+      "draws": 1,
+      "visibleSprites": 23,
+      "htmlScratchCount": 13,
+      "offscreenCount": 0,
+      "error": null,
+      "firstDrawMs": 772.9360340000003
+    },
+    {
+      "name": "offscreen-constructor-present-but-throws",
+      "draws": 1,
+      "visibleSprites": 23,
+      "htmlScratchCount": 13,
+      "offscreenCount": 0,
+      "error": null,
+      "firstDrawMs": 763.3997280000003
+    }
+  ],
+  "checks": [
+    {
+      "name": "no-offscreen-constructor-html-fallback",
+      "passed": true,
+      "detail": {
+        "name": "no-offscreen-constructor-html-fallback",
+        "draws": 1,
+        "visibleSprites": 23,
+        "htmlScratchCount": 13,
+        "offscreenCount": 0,
+        "error": null,
+        "firstDrawMs": 4690.877695
+      }
+    },
+    {
+      "name": "offscreen-constructor-and-working-2d",
+      "passed": true,
+      "detail": {
+        "name": "offscreen-constructor-and-working-2d",
+        "draws": 1,
+        "visibleSprites": 23,
+        "htmlScratchCount": 13,
+        "offscreenCount": 0,
+        "error": null,
+        "firstDrawMs": 784.8467879999998
+      }
+    },
+    {
+      "name": "offscreen-constructor-present-2d-null",
+      "passed": true,
+      "detail": {
+        "name": "offscreen-constructor-present-2d-null",
+        "draws": 1,
+        "visibleSprites": 23,
+        "htmlScratchCount": 13,
+        "offscreenCount": 0,
+        "error": null,
+        "firstDrawMs": 772.9360340000003
+      }
+    },
+    {
+      "name": "offscreen-constructor-present-but-throws",
+      "passed": true,
+      "detail": {
+        "name": "offscreen-constructor-present-but-throws",
+        "draws": 1,
+        "visibleSprites": 23,
+        "htmlScratchCount": 13,
+        "offscreenCount": 0,
+        "error": null,
+        "firstDrawMs": 763.3997280000003
+      }
+    },
+    {
+      "name": "viewport-null-context-fails-construction",
+      "passed": true,
+      "detail": {
+        "error": "Error: 無法建立地圖畫布。"
+      }
+    },
+    {
+      "name": "scratch-null-context-fails-first-draw",
+      "passed": true,
+      "detail": {
+        "error": "Error: 無法建立地景畫布。",
+        "draws": 0
+      }
+    },
+    {
+      "name": "only-three-runtime-files-changed",
+      "passed": true,
+      "detail": {
+        "changed": [
+          "game25D/world/index.html",
+          "game25D/world/painter.js",
+          "game25D/world/world.js"
+        ]
+      }
+    },
+    {
+      "name": "only-painter-import-query-changed",
+      "passed": true,
+      "detail": {
+        "importChanges": [
+          {
+            "before": "./painter.js?v=painted-world-1",
+            "after": "./painter.js?v=painted-world-startup-2"
+          }
+        ]
+      }
+    },
+    {
+      "name": "first-paint-precedes-ready-state",
+      "passed": true,
+      "detail": {
+        "firstPaintIndex": 15253,
+        "readyIndex": 15350
+      }
+    },
+    {
+      "name": "released-before-report-preserved",
+      "passed": true,
+      "detail": {
+        "sha256": "a3ff5b5e66978c629ffc87c9a8cbde8d71cffdf72f95dda0d481d7a222d7862b"
+      }
+    },
+    {
+      "name": "fixed-sources-stable-during-run",
+      "passed": true,
+      "detail": {
+        "world.js": "e98cf79f927fddf56f32f1f4dd5197ba4b257f71cd4813731b7a0a581950fa16",
+        "painter.js": "66d33d1afaa8a3cbcbbef99f393868fed2f536064d7fe59b9d9d46d59e780d73",
+        "index.html": "4943e855d84c3d446085cc86ccec35ad729b9ef132cf81209cf56ac16e977e6b"
+      }
+    },
+    {
+      "name": "actual-world-startup-viewport-null",
+      "passed": true,
+      "detail": {
+        "name": "viewport-null",
+        "ready": false,
+        "state": "unavailable",
+        "loadingVisible": true,
+        "scheduledAnimationFrames": 0,
+        "error": "Error: 無法建立地圖畫布。",
+        "fallbackActions": [
+          "重新載入",
+          "開啟2D地圖"
+        ],
+        "passed": true
+      }
+    },
+    {
+      "name": "actual-world-startup-scratch-null",
+      "passed": true,
+      "detail": {
+        "name": "scratch-null",
+        "ready": false,
+        "state": "unavailable",
+        "loadingVisible": true,
+        "scheduledAnimationFrames": 0,
+        "error": "Error: 無法建立地景畫布。",
+        "fallbackActions": [
+          "重新載入",
+          "開啟2D地圖"
+        ],
+        "passed": true
+      }
+    }
+  ],
+  "failures": [],
+  "sourceStable": true,
+  "passed": true,
+  "actualWorldStartup": {
+    "scope": "Actual fixed world controller in NodeVM with real painter/terrain and native CPU viewport canvases; actor, image loading and DOM are substituted. Injected null contexts fail before ready. No browser/GPU.",
+    "sourceHashes": {
+      "world": "e98cf79f927fddf56f32f1f4dd5197ba4b257f71cd4813731b7a0a581950fa16",
+      "title": "d7619c1930b310fad88392224f5c5920ba8c75615f3ffe892158ac92de3c5cfe"
+    },
+    "results": [
+      {
+        "name": "viewport-null",
+        "ready": false,
+        "state": "unavailable",
+        "loadingVisible": true,
+        "scheduledAnimationFrames": 0,
+        "error": "Error: 無法建立地圖畫布。",
+        "fallbackActions": [
+          "重新載入",
+          "開啟2D地圖"
+        ],
+        "passed": true
+      },
+      {
+        "name": "scratch-null",
+        "ready": false,
+        "state": "unavailable",
+        "loadingVisible": true,
+        "scheduledAnimationFrames": 0,
+        "error": "Error: 無法建立地景畫布。",
+        "fallbackActions": [
+          "重新載入",
+          "開啟2D地圖"
+        ],
+        "passed": true
+      }
+    ]
+  },
+  "scripts": {
+    "nativeCPU": "/tmp/verify-world25d-startup-cpu.mjs",
+    "worldVM": "/tmp/verify-world25d-startup-vm.mjs"
+  },
+  "postValidationIndexUpdate": {
+    "verifiedAt": "2026-12-01T05:34:18.861Z",
+    "scope": "Loading/error section inline text color only; prior13 CPU/VM behavior checks remain applicable because world/painter bytes match exactly.",
+    "beforeReport": "/tmp/world25d-startup-cpu-before-loading-colour.json",
+    "beforeReportSha256": "bd2a164c82e7634da59701617e200de13865026b0397600930f738ae2bc7315c",
+    "oldIndexSha256": "4943e855d84c3d446085cc86ccec35ad729b9ef132cf81209cf56ac16e977e6b",
+    "newIndexSha256": "43f88392a257aaf069f8bdf51824a09cfe5a07ebb19fc2f04ac81a2832dbbcab",
+    "inlineLoadingTextColor": "#fff9e6",
+    "worldAndPainterUnchanged": true
+  }
+}

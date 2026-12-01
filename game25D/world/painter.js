@@ -23,10 +23,16 @@ export function createWorldPainter({background,foreground,terrain,modules=[],ima
   const sin=Math.sin(geography.projection?.pitch??Math.PI/4),cos=Math.cos(geography.projection?.pitch??Math.PI/4);
   const origin=geography.projection?.origin||{x:5120,y:2036.4675298};
   const makeCanvas=(w,h)=>{
-    let canvas;if(canvasFactory)canvas=canvasFactory(w,h);else if(typeof OffscreenCanvas!=='undefined')canvas=new OffscreenCanvas(w,h);else canvas=(background.ownerDocument||document).createElement('canvas');
-    canvas.width=Math.max(1,Math.ceil(w));canvas.height=Math.max(1,Math.ceil(h));return canvas;
+    // Safari can expose OffscreenCanvas without a usable 2D context. These
+    // small, detached HTML canvases work with the same drawImage/pattern path
+    // as the visible canvases and do not depend on OffscreenCanvas support.
+    const canvas=canvasFactory?canvasFactory(w,h):(background.ownerDocument||document).createElement('canvas');
+    canvas.width=Math.max(1,Math.ceil(w));canvas.height=Math.max(1,Math.ceil(h));
+    if(!canvas.getContext('2d'))throw Error('無法建立地景畫布。');
+    return canvas;
   };
   const back=background.getContext('2d',{alpha:false}),front=foreground.getContext('2d'),dpr=clamp(pixelRatio,1,2);
+  if(!back||!front)throw Error('無法建立地圖畫布。');
   const imageFor=asset=>typeof asset==='string'?(images instanceof Map?images.get(asset):images[asset]):asset;
   const sourceToWorld=source=>{
     const p=point(source);return terrain.sourceToWorld?terrain.sourceToWorld(p):{x:(p.x-800)/10,z:(p.y-450)/10};

@@ -1,0 +1,98 @@
+{
+  "status": "local validation complete; exact merge-SHA Pages/public evidence is recorded in release PR",
+  "baseCommit": "1e04e2cbc78a1df1610d60d60f0d5ed7b6bc4758",
+  "branch": "fix/painted-world-startup",
+  "scope": "2.5D startup/rendering failure only",
+  "authorReport": "Green background and controls after entering 2.5D, without visible loading/error text.",
+  "confirmedDefect": "Released painter chooses OffscreenCanvas by constructor existence only. A null2D context throws on the first frame after loading UI has already been hidden; the controller did not catch frame errors. This is a reproduced code defect, not a confirmed physical iPad diagnostic.",
+  "fixes": [
+    "Use detached HTMLCanvasElement for small terrain scratch buffers; require usable2D contexts.",
+    "Render terrain and approved traveller successfully before ready/hiding loading.",
+    "Catch frame errors, stop movement/RAF, clean up, show readable retry and2D return controls.",
+    "Ignore non-finite walking-position coordinates without changing book/story state.",
+    "Fresh world/painter script queries; shared-store dependency URLs unchanged."
+  ],
+  "runtimeFiles": {
+    "game25D/world/index.html": "43f88392a257aaf069f8bdf51824a09cfe5a07ebb19fc2f04ac81a2832dbbcab",
+    "game25D/world/world.js": "e98cf79f927fddf56f32f1f4dd5197ba4b257f71cd4813731b7a0a581950fa16",
+    "game25D/world/painter.js": "66d33d1afaa8a3cbcbbef99f393868fed2f536064d7fe59b9d9d46d59e780d73"
+  },
+  "checks": {
+    "CPU_VM": {
+      "passed": true,
+      "count": 13,
+      "report": "../game25D/world/review/startup-fix/fixed-cpu.json"
+    },
+    "WebKitGTK": {
+      "passed": true,
+      "cases": 6,
+      "includes": [
+        "normal first paint",
+        "Offscreen2D null",
+        "Offscreen constructor throws",
+        "HTML2D context null",
+        "native2D fallback",
+        "post-startup RAF draw failure",
+        "readable light loading/error text"
+      ],
+      "report": "../game25D/world/review/startup-fix/fixed-webkit.json"
+    },
+    "Chromium": {
+      "passed": true,
+      "cases": 4,
+      "viewports": [
+        [
+          1366,
+          1024,
+          2
+        ],
+        [
+          390,
+          724,
+          3
+        ],
+        [
+          1180,
+          820,
+          2
+        ]
+      ],
+      "includes": [
+        "actual original2D map menu to2.5D",
+        "first painted frame/actor",
+        "native keyboard walking",
+        "overview fog/close/locate",
+        "invalid walking saves",
+        "book/story progress unchanged"
+      ],
+      "report": "../game25D/world/review/startup-fix/entry-chromium.json",
+      "sourceNote": "world.js/painter.js final bytes throughout; two initial viewport cases preceded the index-only loading text colour adjustment; final WebKit repeated all6 cases after that adjustment."
+    },
+    "moduleValidation": {
+      "passed": true,
+      "modules": 32,
+      "PNGs": 12,
+      "supportedApproaches": 32
+    },
+    "generatedGameEntryCheck": true,
+    "JSSyntax": true,
+    "diffWhitespace": true
+  },
+  "preserved": "All files outside the3 runtime files and new docs/review evidence match base, including32 JSON/12PNG/world geometry/progression/2D/3D/readers/dialogue/audio/PWA manifest/icons.",
+  "limits": {
+    "physicalIPadSafari": false,
+    "physicalIPhoneSafari": false,
+    "installedPWA": false,
+    "hardwareFPS": false
+  },
+  "evidenceSHA256": {
+    "game25D/world/review/startup-fix/webkit-error.jpg": "0aee17e9a9a0861a74d117b3f8ac45188a002bddec65d0f54de26f16b3ac334b",
+    "game25D/world/review/startup-fix/fixed-cpu.json": "2db7709b0b618761d91e3562a1782282722571cc5c27fb6c3472a36b261e0157",
+    "game25D/world/review/startup-fix/released-cpu.json": "a3ff5b5e66978c629ffc87c9a8cbde8d71cffdf72f95dda0d481d7a222d7862b",
+    "game25D/world/review/startup-fix/webkit-offscreen-null.jpg": "45a5c95c2b2b144dcac31de1b2c87ca3ea5edc4a16e37729c3a3f5e32aa614bf",
+    "game25D/world/review/startup-fix/webkit-world.jpg": "ac96f2b71e5e357a49328775ad7caaea12ac20dcd39658d38ed3de09dff3b569",
+    "game25D/world/review/startup-fix/fixed-webkit.json": "3be6a6889b88776f07a483abe9495d135d72231eea103eba55183b4f45997bf8",
+    "game25D/world/review/startup-fix/entry-chromium.json": "7da29e4fd58d9014792519eb58be50d8e0bfe50a75d23e8f134f471f505f6ad8",
+    "game25D/world/review/startup-fix/chromium-phone.jpg": "c0345cb2c694c0f29bf06c449c4c7ae631e2a0796b6bb8a8042a7547d2336cb3"
+  }
+}

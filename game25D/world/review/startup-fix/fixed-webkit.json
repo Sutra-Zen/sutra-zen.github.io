@@ -1,0 +1,248 @@
+{
+  "result": "pass",
+  "engine": "Actual Linux WebKitGTK desktop; not physical iPad Safari/PWA",
+  "origin": "http://127.0.0.1:3041",
+  "acceptInsecureCerts": false,
+  "trustModified": false,
+  "physicalSafari": false,
+  "installedPWA": false,
+  "fixture": "Isolated WebDriver profile only; validated full14/allseen collection; no normal story-completion claim.",
+  "sourceSHA256": {
+    "game25D/world/world.js": "e98cf79f927fddf56f32f1f4dd5197ba4b257f71cd4813731b7a0a581950fa16",
+    "game25D/world/painter.js": "66d33d1afaa8a3cbcbbef99f393868fed2f536064d7fe59b9d9d46d59e780d73",
+    "game25D/world/index.html": "43f88392a257aaf069f8bdf51824a09cfe5a07ebb19fc2f04ac81a2832dbbcab"
+  },
+  "cases": [
+    {
+      "kind": "normal-direct",
+      "result": "pass",
+      "elapsedSeconds": 6.921,
+      "pixels": {
+        "samples": 15244,
+        "height": 820,
+        "dominantFraction": 0.09216741012857518,
+        "width": 1180,
+        "uniqueQuantizedColors": 614,
+        "paintedAlphaSamples": 15244
+      },
+      "qa": null,
+      "ready": true,
+      "painterDraws": 2,
+      "contextBackend": null,
+      "eyesProtected": true
+    },
+    {
+      "kind": "offscreen-null",
+      "result": "pass",
+      "elapsedSeconds": 4.292,
+      "pixels": {
+        "samples": 15244,
+        "height": 820,
+        "dominantFraction": 0.09216741012857518,
+        "width": 1180,
+        "uniqueQuantizedColors": 614,
+        "paintedAlphaSamples": 15244
+      },
+      "qa": {
+        "mode": "offscreen-null",
+        "nullInjected": false,
+        "offscreenStacks": [
+          "@http://127.0.0.1:3041/googlee0c995331ec518ae.html:7:77\nta@http://127.0.0.1:3041/game3D/vendor/three.module.min.js:6:252761\nNe@http://127.0.0.1:3041/game3D/vendor/three.module.min.js:6:305477\nca@http://127.0.0.1:3041/game3D/vendor/three.module.min.js:6:305948\ncreatePaintedTraveller@http://127.0.0.1:3041/game25D/painted-traveller.js:99:41\nload@http://127.0.0.1:3041/game25D/world/world.js:57:34",
+          "getContext@http://127.0.0.1:3041/googlee0c995331ec518ae.html:8:75\nta@http://127.0.0.1:3041/game3D/vendor/three.module.min.js:6:252777\nNe@http://127.0.0.1:3041/game3D/vendor/three.module.min.js:6:305477\nca@http://127.0.0.1:3041/game3D/vendor/three.module.min.js:6:305948\ncreatePaintedTraveller@http://127.0.0.1:3041/game25D/painted-traveller.js:99:41\nload@http://127.0.0.1:3041/game25D/world/world.js:57:34"
+        ],
+        "offscreenConstructs": 1,
+        "html2dCalls": 0,
+        "errors": [],
+        "offscreenContexts": 1,
+        "rafArmed": false,
+        "drawFailureInjected": false
+      },
+      "ready": true,
+      "painterDraws": 2,
+      "contextBackend": null,
+      "eyesProtected": true
+    },
+    {
+      "kind": "offscreen-throw",
+      "result": "pass",
+      "elapsedSeconds": 4.309,
+      "pixels": {
+        "samples": 15244,
+        "height": 820,
+        "dominantFraction": 0.09216741012857518,
+        "width": 1180,
+        "uniqueQuantizedColors": 614,
+        "paintedAlphaSamples": 15244
+      },
+      "qa": {
+        "mode": "offscreen-throw",
+        "nullInjected": false,
+        "offscreenStacks": [
+          "@http://127.0.0.1:3041/googlee0c995331ec518ae.html:7:77\nta@http://127.0.0.1:3041/game3D/vendor/three.module.min.js:6:252761\nNe@http://127.0.0.1:3041/game3D/vendor/three.module.min.js:6:305477\nca@http://127.0.0.1:3041/game3D/vendor/three.module.min.js:6:305948\ncreatePaintedTraveller@http://127.0.0.1:3041/game25D/painted-traveller.js:99:41\nload@http://127.0.0.1:3041/game25D/world/world.js:57:34"
+        ],
+        "offscreenConstructs": 1,
+        "html2dCalls": 0,
+        "errors": [],
+        "offscreenContexts": 0,
+        "rafArmed": false,
+        "drawFailureInjected": false
+      },
+      "ready": true,
+      "painterDraws": 2,
+      "contextBackend": null,
+      "eyesProtected": true
+    },
+    {
+      "kind": "first-html-2d-null",
+      "result": "pass",
+      "elapsedSeconds": 1.47,
+      "failureUI": {
+        "qa": {
+          "mode": "first-html-2d-null",
+          "nullInjected": true,
+          "offscreenStacks": [],
+          "offscreenConstructs": 0,
+          "html2dCalls": 1,
+          "errors": [
+            {
+              "type": "console.error",
+              "message": "furPaint@http://127.0.0.1:3041/game3D/kitten.js:38:57\ncreateKitten@http://127.0.0.1:3041/game3D/kitten.js:124:50\ncreatePaintedTraveller@http://127.0.0.1:3041/game25D/painted-traveller.js:109:28\nload@http://127.0.0.1:3041/game25D/world/world.js:57:34",
+              "at": 139
+            }
+          ],
+          "offscreenContexts": 0,
+          "rafArmed": false,
+          "drawFailureInjected": false
+        },
+        "loadingColor": "rgb(255, 249, 230)",
+        "loadingHidden": false,
+        "links": [
+          {
+            "text": "開啟2D地圖",
+            "href": "/game/?mapMode=2d#map",
+            "visible": true
+          }
+        ],
+        "headingColor": "rgb(255, 249, 230)",
+        "text": "繪本山海暫時無法載入，請重新載入。\n重新載入\n開啟2D地圖",
+        "state": "unavailable",
+        "retry": [
+          {
+            "text": "重新載入",
+            "visible": true
+          }
+        ],
+        "ready": false
+      },
+      "errorsAfterWait": 1,
+      "repeatedErrors": false
+    },
+    {
+      "kind": "native-failure-link-real-2D-return",
+      "result": "pass",
+      "state": {
+        "shellMode": "2d",
+        "storedMode": "2d",
+        "shellLayout": "bottom",
+        "url": "http://127.0.0.1:3041/game/?mapMode=2d#map"
+      }
+    },
+    {
+      "kind": "first-raf-draw-failure",
+      "result": "pass",
+      "elapsedSeconds": 4.691,
+      "failureUI": {
+        "qa": {
+          "mode": "first-raf-draw-failure",
+          "nullInjected": false,
+          "offscreenStacks": [],
+          "offscreenConstructs": 0,
+          "html2dCalls": 0,
+          "errors": [
+            {
+              "type": "console.error",
+              "message": "@http://127.0.0.1:3041/googlee0c995331ec518ae.html:17:102\ndraw@http://127.0.0.1:3041/game25D/world/painter.js:361:47\ntick@http://127.0.0.1:3041/game25D/world/world.js:79:44\n@http://127.0.0.1:3041/googlee0c995331ec518ae.html:18:12",
+              "at": 3311
+            }
+          ],
+          "offscreenContexts": 0,
+          "rafArmed": true,
+          "drawFailureInjected": true
+        },
+        "loadingColor": "rgb(255, 249, 230)",
+        "loadingHidden": false,
+        "links": [
+          {
+            "text": "開啟2D地圖",
+            "href": "/game/?mapMode=2d#map",
+            "visible": true
+          }
+        ],
+        "headingColor": "rgb(255, 249, 230)",
+        "text": "地景顯示中斷，請重新載入。\n重新載入\n開啟2D地圖",
+        "state": "unavailable",
+        "retry": [
+          {
+            "text": "重新載入",
+            "visible": true
+          }
+        ],
+        "ready": false
+      },
+      "errorsAfterWait": 1,
+      "repeatedErrors": false
+    }
+  ],
+  "screenshots": [
+    {
+      "png": "/tmp/world25d-green-qa/normal-direct.png",
+      "smallJPEG": "/tmp/world25d-green-qa/normal-direct.jpg",
+      "viewport": [
+        1180,
+        820
+      ]
+    },
+    {
+      "png": "/tmp/world25d-green-qa/offscreen-null.png",
+      "smallJPEG": "/tmp/world25d-green-qa/offscreen-null.jpg",
+      "viewport": [
+        1180,
+        820
+      ]
+    },
+    {
+      "png": "/tmp/world25d-green-qa/offscreen-throw.png",
+      "smallJPEG": "/tmp/world25d-green-qa/offscreen-throw.jpg",
+      "viewport": [
+        1180,
+        820
+      ]
+    },
+    {
+      "png": "/tmp/world25d-green-qa/first-html-2d-null.png",
+      "smallJPEG": "/tmp/world25d-green-qa/first-html-2d-null.jpg",
+      "viewport": [
+        1180,
+        820
+      ]
+    },
+    {
+      "png": "/tmp/world25d-green-qa/native-fallback-to-2d.png",
+      "smallJPEG": "/tmp/world25d-green-qa/native-fallback-to-2d.jpg",
+      "viewport": [
+        1180,
+        820
+      ]
+    },
+    {
+      "png": "/tmp/world25d-green-qa/first-raf-draw-failure.png",
+      "smallJPEG": "/tmp/world25d-green-qa/first-raf-draw-failure.jpg",
+      "viewport": [
+        1180,
+        820
+      ]
+    }
+  ],
+  "sourceStable": true,
+  "browserClosed": true
+}

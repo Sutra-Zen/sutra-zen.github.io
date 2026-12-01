@@ -1,0 +1,75 @@
+{
+  "result": "pass",
+  "physicalSafari": false,
+  "installedPWA": false,
+  "engine": "Chromium software WebGL, iPad/iPhone viewport and native pointer/keyboard",
+  "cases": [
+    {
+      "case": "2D map choice ->2.5D actual paint, native walking, fog/close/locate and progress exact",
+      "viewport": [
+        1366,
+        1024
+      ],
+      "dpr": 2,
+      "invalidWalkingSave": null,
+      "groundSamples": {
+        "colors": 804,
+        "opaque": 55952
+      },
+      "firstPaintReady": true,
+      "screenshot": "world-1366x1024-0.jpg"
+    },
+    {
+      "case": "2D map choice ->2.5D actual paint, native walking, fog/close/locate and progress exact",
+      "viewport": [
+        390,
+        724
+      ],
+      "dpr": 3,
+      "invalidWalkingSave": null,
+      "groundSamples": {
+        "colors": 458,
+        "opaque": 11295
+      },
+      "firstPaintReady": true,
+      "screenshot": "world-390x724-1.jpg"
+    },
+    {
+      "case": "2D map choice ->2.5D actual paint, native walking, fog/close/locate and progress exact",
+      "viewport": [
+        1180,
+        820
+      ],
+      "dpr": 2,
+      "invalidWalkingSave": {
+        "version": 1
+      },
+      "groundSamples": {
+        "colors": 662,
+        "opaque": 38704
+      },
+      "firstPaintReady": true,
+      "screenshot": "world-1180x820-2.jpg"
+    },
+    {
+      "case": "2D map choice ->2.5D actual paint, native walking, fog/close/locate and progress exact",
+      "viewport": [
+        1180,
+        820
+      ],
+      "dpr": 2,
+      "invalidWalkingSave": {
+        "version": 1,
+        "x": null,
+        "z": 0
+      },
+      "groundSamples": {
+        "colors": 662,
+        "opaque": 38704
+      },
+      "firstPaintReady": true,
+      "screenshot": "world-1180x820-3.jpg"
+    }
+  ],
+  "errors": []
+}

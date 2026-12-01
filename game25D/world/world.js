@@ -9,7 +9,7 @@ import {TRAIN_SCENE_IDS} from '../../play/opening/data.js?v=joy-walk-game-1';
 import {storyStore} from '../../play/story/store.js?v=joy-walk-game-1';
 import {getLiveWorldProgress} from './progression.js?v=painted-world-1';
 import {WORLD25D_MANIFEST as manifest} from './manifest.js?v=painted-world-1';
-import {createWorldPainter} from './painter.js?v=painted-world-1';
+import {createWorldPainter} from './painter.js?v=painted-world-startup-2';
 
 const $=s=>document.querySelector(s),stage=$('#world-stage'),host=$('#world-actor'),overview=$('#world-overview'),labels=$('#world-labels');
 const landmarkAccessCache=new Map();
@@ -53,14 +53,43 @@ async function load(){if(delegateRequired())return;shell=initializeGameShell({ac
  modules=entries.map(m=>{const a=m.art,foot=terrain.sourceToWorld(m);foot.y=terrain.heightAt(foot.x,foot.z)??0;return {...m,width:a.width,height:a.height,asset:a.override?'override-'+m.id:a.asset,sourceRect:a.sourceRect,anchor:a.anchor,foot};});
  terrain.setObstacles(modules.filter(m=>m.obstacle?.radius>0).map(m=>({id:m.id,...m.foot,z:m.foot.z-.5,radius:m.obstacle.radius})));
  for(const m of modules){const b=document.createElement('button');b.type='button';b.className='landmark-label';b.addEventListener('click',()=>{stop();select(m.id);});labels.append(b);labelEntries.set(m.id,b);}
- let restored=null;try{restored=JSON.parse(localStorage.getItem(POSITION_KEY)||'null');}catch{}const origin=landmarkAccess(progress.currentLandmarkId||'truth_wheel_ruin')?.approach;if(restored?.version===1&&terrain.isWalkable(restored.x,restored.z)){Object.assign(position,{x:restored.x,z:restored.z,y:terrain.heightAt(restored.x,restored.z)});if(modules.some(m=>m.id===restored.selected))selected=restored.selected;}else if(origin)Object.assign(position,{x:origin.x,z:origin.z,y:origin.height??origin.y??0});
- traveller=createPaintedTraveller(THREE,{host,projection,heightAt:(x,z)=>terrain.heightAt(x,z)??position.y,initialPosition:position,phone:innerWidth<650});traveller.element.addEventListener('webglcontextlost',e=>{e.preventDefault();disposed=true;stop();fail('小貓暫時無法顯示，請重新載入。');});
- painter=createWorldPainter({background:$('#world-ground'),foreground:$('#world-front'),terrain,modules,images,textureKit:manifest.textures,floraKit:manifest.flora});ready=true;follow();updateQuest();updatePlace();placeActor();$('#world-loading').hidden=true;document.body.dataset.worldState='ready';stage.focus({preventScroll:true});
+ let restored=null;try{restored=JSON.parse(localStorage.getItem(POSITION_KEY)||'null');}catch{}const origin=landmarkAccess(progress.currentLandmarkId||'truth_wheel_ruin')?.approach;if(restored?.version===1&&Number.isFinite(restored.x)&&Number.isFinite(restored.z)&&terrain.isWalkable(restored.x,restored.z)){Object.assign(position,{x:restored.x,z:restored.z,y:terrain.heightAt(restored.x,restored.z)});if(modules.some(m=>m.id===restored.selected))selected=restored.selected;}else if(origin)Object.assign(position,{x:origin.x,z:origin.z,y:origin.height??origin.y??0});
+ traveller=createPaintedTraveller(THREE,{host,projection,heightAt:(x,z)=>terrain.heightAt(x,z)??position.y,initialPosition:position,phone:innerWidth<650});traveller.element.addEventListener('webglcontextlost',e=>{e.preventDefault();if(!disposed)fail('小貓暫時無法顯示，請重新載入。');});
+ painter=createWorldPainter({background:$('#world-ground'),foreground:$('#world-front'),terrain,modules,images,textureKit:manifest.textures,floraKit:manifest.flora});
+ follow();updateQuest();updatePlace();placeActor();
+ // First paint belongs to load(), so a failed renderer cannot announce ready
+ // and leave an empty green page with working controls.
+ const firstDraw=performance.now();
+ traveller.update({position,distance:0,moving:false,dt:0,now:firstDraw,displayScale:view.scale});
+ traveller.render(firstDraw);painter.draw({view,position,progress,now:firstDraw});placeLabels();
+ ready=true;dirty=false;$('#world-loading').hidden=true;document.body.dataset.worldState='ready';stage.focus({preventScroll:true});
  window.SutraZen25DWorld=Object.freeze({getState:()=>({version:manifest.version,ready,position:{...position},moving,blocked,totalDistance,selected,currentBookId:progress.currentBookId,currentLandmarkId:progress.currentLandmarkId,completedIds:progress.completedIds,view:{...view},surface:terrain.sample(position.x,position.z),joystick:joystick.getVector(),actor:traveller.inspect(),painter:painter.inspect(),terrain:terrain.inspect(),overviewOpen:overview.open,modules:modules.map(m=>({id:m.id,label:m.label,bookId:m.bookId,asset:m.asset,sourceRect:m.sourceRect,foot:m.foot,approach:landmarkAccess(m.id)?.approach,canEnter:progress.canEnter(m.id)}))}),openOverview});
- let lastSave=0,lastDraw=0;
- function tick(now){if(disposed)return;frame=requestAnimationFrame(tick);if(document.hidden){lastTime=0;return;}const dt=Math.min(.05,Math.max(0,lastTime?(now-lastTime)/1000:0));lastTime=now;let distance=0;const c=input();if(ready&&!navigating&&!document.querySelector('dialog[open]')&&c.magnitude>.001){const step=terrain.solveMotion(position,{x:c.x*5.5*dt,z:c.z*5.5*dt});blocked=step.blocked;distance=Math.hypot(step.x-position.x,step.z-position.z);if(distance>1e-8){Object.assign(position,{x:step.x,z:step.z,y:step.height});totalDistance+=distance;dirty=true;follow();updatePlace();}else if(step.lockedLandmark&&now>statusUntil)toast(progress.lockedReason(step.lockedLandmark));}else blocked=false;moving=distance>1e-8;traveller.update({position,distance,moving,dt,now,displayScale:view.scale});placeActor();traveller.render(now);if(dirty||now-lastDraw>180){painter.draw({view,position,progress,now});placeLabels();dirty=false;lastDraw=now;}if(statusUntil&&now>statusUntil){$('#world-status').hidden=true;statusUntil=0;}if(moving&&now-lastSave>1500){savePosition();lastSave=now;}}
+ let lastSave=0,lastDraw=firstDraw;
+ function tick(now){
+  if(disposed||navigating)return;
+  try{
+   if(document.hidden){lastTime=0;frame=requestAnimationFrame(tick);return;}
+   const dt=Math.min(.05,Math.max(0,lastTime?(now-lastTime)/1000:0));lastTime=now;let distance=0;const c=input();
+   if(ready&&!document.querySelector('dialog[open]')&&c.magnitude>.001){
+    const step=terrain.solveMotion(position,{x:c.x*5.5*dt,z:c.z*5.5*dt});blocked=step.blocked;distance=Math.hypot(step.x-position.x,step.z-position.z);
+    if(distance>1e-8){Object.assign(position,{x:step.x,z:step.z,y:step.height});totalDistance+=distance;dirty=true;follow();updatePlace();}
+    else if(step.lockedLandmark&&now>statusUntil)toast(progress.lockedReason(step.lockedLandmark));
+   }else blocked=false;
+   moving=distance>1e-8;traveller.update({position,distance,moving,dt,now,displayScale:view.scale});placeActor();traveller.render(now);
+   if(dirty||now-lastDraw>180){painter.draw({view,position,progress,now});placeLabels();dirty=false;lastDraw=now;}
+   if(statusUntil&&now>statusUntil){$('#world-status').hidden=true;statusUntil=0;}
+   if(moving&&now-lastSave>1500){savePosition();lastSave=now;}
+   frame=requestAnimationFrame(tick);
+  }catch(error){console.error(error);fail('地景顯示中斷，請重新載入。');}
+ }
  frame=requestAnimationFrame(tick);
 }
-function fail(message){$('#world-loading').hidden=false;$('#world-loading').replaceChildren();const h=document.createElement('h2');h.textContent=message;const retry=document.createElement('button');retry.textContent='重新載入';retry.addEventListener('click',()=>location.reload());const back=document.createElement('a');back.href='/game/?mapMode=2d';back.textContent='開啟2D地圖';$('#world-loading').append(h,retry,back);document.body.dataset.worldState='unavailable';}
+function fail(message){
+ disposed=true;ready=false;cancelAnimationFrame(frame);stop();painter?.dispose();traveller?.dispose();
+ $('#world-loading').hidden=false;$('#world-loading').replaceChildren();const h=document.createElement('h2');h.textContent=message;
+ const retry=document.createElement('button');retry.textContent='重新載入';retry.addEventListener('click',()=>location.reload());
+ const back=document.createElement('a');back.href='/game/?mapMode=2d#map';back.textContent='開啟2D地圖';back.addEventListener('click',()=>setMapMode('2d'));
+ $('#world-loading').append(h,retry,back);document.body.dataset.worldState='unavailable';
+}
 new ResizeObserver(()=>{stop();if(ready){follow();dirty=true;}}).observe(stage);window.visualViewport?.addEventListener('resize',()=>{stop();follow();dirty=true;});
-load().catch(error=>{console.error(error);fail('繪本山海暫時無法載入。'+error.message);});
+load().catch(error=>{console.error(error);fail('繪本山海暫時無法載入，請重新載入。');});
