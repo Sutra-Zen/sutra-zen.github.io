@@ -1,0 +1,277 @@
+{
+  "result": "pass",
+  "dateTaipei": "2026-12-02",
+  "baselineMainSHA": "a028ca675e5010310f7e71ea07dd64ffc95716d1",
+  "branch": "feat/sand-sea-walkable-region",
+  "sourceSHA256": {
+    "game25D/bamboo/bamboo.css": "7dadd1912c5faa41ad2fbcd9efe4116edf8f219019724435b858e67cdbedb1ac",
+    "game25D/bamboo/bamboo.js": "830c1edf01493d6774d13645143c44476c5ac4e0b04e7802e2bb683b0a41e328",
+    "game25D/bamboo/index.html": "f1205dd7a06e5d0c04dd88db38a6edb73d8e43f9384b55c79284245f8df84352",
+    "game25D/bamboo/routes.js": "75b7636ffd088de6b198c2e23fe4f9e19c5518817a6390e0631ee9562b241b61",
+    "game25D/effort/effort.css": "eaa2b0540409e2785b5357cc877fe979110325a4cc088f0a7df002fff2581cb5",
+    "game25D/effort/effort.js": "ff4526cfc9b6e25955ecd9dee65df619674652c50fd13b3613ff6edf05399e62",
+    "game25D/effort/geography.js": "fc708897e0d6031bcd2ea7aba36ccf571c78c8bfe0e4c4eacb3264fc77f21c43",
+    "game25D/effort/index.html": "fe42e1a0efb560bf68db0a11de1030b003c793c5c5763679814598f2606e2f48",
+    "game25D/effort/occlusion.js": "341e615d16d125e70aaae320089704b95acfee56110c4cff87012e33060740de",
+    "game25D/effort/routes.js": "04775a3ac5b87ceb2f38d6a46d42ce18596da736ee47b59d907407b895197bea",
+    "game25D/effort/terrain.js": "25c6dc037dbc8056d7f64b8c92c4e294edeb8dcfff48d37ef116bac1572a3bcb",
+    "game25D/region-scene.js": "a26eec62ec6652b3bba025b44a908d5c72e2da71ad82be51cd87504256206948",
+    "game25D/region.css": "cefdd521364f16d4523397f87dc68e07755f894ec0d209a692fb12a288a1f283",
+    "game25D/regions.js": "3f72e368a1f55cd370b98b30de2c9f96c3bed65df30043e12a49e5e0a81f1993",
+    "game25D/sandsea/assets/sand-sea-region.png": "164bd2b81cb61c4deb2a1852655bb174459b3dfdc817d17bf25c5ac894b03fa2",
+    "game25D/sandsea/assets/sand-sea-region.prompt.txt": "bfd36968e9919d218a21743b6fd795953cf5c67e197e23b35f3c2d9c9b0a4f04",
+    "game25D/sandsea/assets/sand-sea-region.provenance.json": "69b99e71eada15963d81fa03351fcd9ab4831fc3407532f5488b248328c060ee",
+    "game25D/sandsea/geography.js": "f963b18902674f6d585fb77d2f4e9303c51d965f6ba2f7c849ceaa1c3adefdb5",
+    "game25D/sandsea/index.html": "3e3c49919feed049381e8d846c95f8933a158593a5fd553f451f1b0ab6b1f569",
+    "game25D/sandsea/occlusion.js": "7f0197c26e4f6180f42026f5b10842d20556bae82fd080478529580a23247f2f",
+    "game25D/sandsea/routes.js": "ed4a2de0070ccb23f8287576519ac32a6f81d3d62f0521d62ac1daac18954fe5",
+    "game25D/sandsea/sandsea.css": "a5e5ac22a60ba4bac18982cfbd55c60acf6f6c756e53663320933be2c2ee6974",
+    "game25D/sandsea/sandsea.js": "f0533e788f5eb73b5a6060cc323410d3de04db0fa8c162021d9a7ab78d8363c2",
+    "game25D/sandsea/terrain.js": "4d11b2c5ef40d686364b4acd2f25a200769ff097059cd6a171deac133d824589",
+    "game25D/water-shimmer.js": "128e3a47cb6a61fa9211a0d805ea849706478ff0399f4b1858dcc3a05d7faed4",
+    "game25D/wisdom/index.html": "a52985612d4364f8b4e203abdd897555ccbe541e2f9d62764971682baf716e19",
+    "game25D/wisdom/routes.js": "5597c14e35444efc07905d96db38364653db33dc608ac73535edf6a7348d9373",
+    "game25D/wisdom/wisdom.css": "ac318945fbec0bb49fa98036f3f8d33bc9b29d1438a572d071b344860fe4c701",
+    "game25D/wisdom/wisdom.js": "989a75dab2cd99f5c61911f8b9bea286da3723195435b9eb5ab07a5802601187",
+    "game25D/world/index.html": "34b0d49acd43a8dc0f62870afdbceb472470850e23287d2f0a7c9bae918cae71",
+    "game25D/world/world.js": "2247868862afa5a4f33fd28f39b9780a97bd07aada9f4b4c0fdafacce6bd5c7e"
+  },
+  "scope": [
+    "New walkable Sand Sea region: complete central oasis, four nonfigurative antique mirrors, broad side-to-side roads; only east Effort connection active; west Faith Fjord reserved",
+    "Original mindfulness_pavilion and inversion_grove share the original mindfulness book and eligibility; route still fourteen books",
+    "Optional original-atlas sloth/restlessness companions at road encounter; original five entry scenes and explicit final book action remain owned by existing story engine",
+    "Full floors and continuous physical heights, water/stone collisions,22 foreground contours,38 existing-style CSS water glints; no new animation/render loop",
+    "Adjacent walking, automatic next through W/B/E/S, yaw, city/shelf/reader returns and whole-world shortcut retain existing flows"
+  ],
+  "artwork": {
+    "file": "game25D/sandsea/assets/sand-sea-region.png",
+    "native": [
+      1672,
+      941
+    ],
+    "logical": [
+      2090,
+      1176.25
+    ],
+    "sourceScale": 1.25,
+    "sha256": "164bd2b81cb61c4deb2a1852655bb174459b3dfdc817d17bf25c5ac894b03fa2",
+    "operation": "Imagegen edit of approved v2 concept; old concepts/generated originals retained; no upsampling",
+    "mirrors": "No figurative picture or narrative character inside the four mirrors. Nonfigurative frosted bronze/silver reflection and simplified frames."
+  },
+  "cpu": {
+    "terrain": {
+      "checks": 123,
+      "result": "pass",
+      "artifact": "/workspace/artifacts/sutrazen-sand-sea-release/sandsea-terrain-validation.json"
+    },
+    "canonicalOriginalStory": {
+      "checks": 49,
+      "result": "pass",
+      "artifact": "/workspace/artifacts/sutrazen-sand-sea-release/sandsea-route-story-review.json"
+    },
+    "regionalRegistry": {
+      "checks": 13,
+      "result": "pass",
+      "artifact": "/workspace/artifacts/sutrazen-sand-sea-release/sandsea-registry-review.json"
+    },
+    "water": {
+      "checks": 7,
+      "result": "pass",
+      "artifact": "/workspace/artifacts/sutrazen-sand-sea-release/sandsea-water-shimmer-review.json"
+    },
+    "decorationsAndCache": {
+      "result": "pass",
+      "references": 451,
+      "missing": 0,
+      "staleChangedTargets": 0,
+      "artifact": "/workspace/artifacts/sutrazen-sand-sea-release/sandsea-decoration-cache-review.json"
+    },
+    "static": {
+      "changedJavaScriptSyntaxChecks": 18,
+      "newHTMLUniqueIds": 25,
+      "nativeImgDimensions": [
+        1672,
+        941
+      ],
+      "imageElements": 2,
+      "buildGameEntryCheck": "pass",
+      "gitDiffCheck": "pass"
+    }
+  },
+  "chromium": {
+    "completedObservations": 63,
+    "engine": "Desktop Chromium software WebGL/touch+viewport emulation, not physical Safari or installed PWA",
+    "phases": {
+      "layout": {
+        "result": "pass",
+        "count": 23,
+        "sourceStable": true,
+        "errors": [],
+        "httpErrors": [],
+        "artifact": "/workspace/artifacts/sutrazen-sand-sea-release/chromium-layout/validation.json",
+        "caseNames": [
+          "cover-and-avatar-clear-sandsea-entry-375x667",
+          "cover-and-avatar-clear-sandsea-entry-844x390",
+          "cover-and-avatar-clear-sandsea-entry-1180x820",
+          "cover-and-avatar-clear-sandsea-left-375x667",
+          "cover-and-avatar-clear-sandsea-left-844x390",
+          "cover-and-avatar-clear-sandsea-left-1180x820",
+          "cover-and-avatar-clear-sandsea-right-375x667",
+          "cover-and-avatar-clear-sandsea-right-844x390",
+          "cover-and-avatar-clear-sandsea-right-1180x820",
+          "cover-and-avatar-clear-sandsea-top-375x667",
+          "cover-and-avatar-clear-sandsea-top-844x390",
+          "cover-and-avatar-clear-sandsea-top-1180x820",
+          "cover-and-avatar-clear-sandsea-bottom-375x667",
+          "cover-and-avatar-clear-sandsea-bottom-844x390",
+          "cover-and-avatar-clear-sandsea-bottom-1180x820",
+          "cover-and-avatar-clear-sandsea-near-mindfulness_pavilion-375x667",
+          "cover-and-avatar-clear-sandsea-near-mindfulness_pavilion-844x390",
+          "cover-and-avatar-clear-sandsea-near-mindfulness_pavilion-1180x820",
+          "cover-and-avatar-clear-sandsea-near-inversion_grove-375x667",
+          "cover-and-avatar-clear-sandsea-near-inversion_grove-844x390",
+          "cover-and-avatar-clear-sandsea-near-inversion_grove-1180x820",
+          "cover-and-avatar-clear-sandsea-real-env-safe-area-844x390",
+          "real-env-safe-area-insets-emulated"
+        ]
+      },
+      "mechanics": {
+        "result": "pass",
+        "count": 22,
+        "sourceStable": true,
+        "errors": [],
+        "httpErrors": [],
+        "artifact": "/workspace/artifacts/sutrazen-sand-sea-release/chromium-mechanics/validation.json",
+        "caseNames": [
+          "original-shared-mindfulness-eligibility-prefix5",
+          "original-shared-mindfulness-eligibility-prefix6",
+          "original-shared-mindfulness-eligibility-prefix7",
+          "original-shared-mindfulness-eligibility-prefix14",
+          "original-scenic-companion-visibility-prefix5",
+          "original-scenic-companion-visibility-prefix6",
+          "original-scenic-companion-visibility-prefix7",
+          "original-scenic-companion-visibility-prefix14",
+          "trusted-circle-touch-walks-with-lift-and-stops",
+          "foreground-depth-mirror-south-west-curved-frame-front",
+          "foreground-depth-mirror-south-west-curved-frame-behind",
+          "foreground-depth-mirror-north-west-curved-frame-front",
+          "foreground-depth-mirror-north-west-curved-frame-behind",
+          "foreground-depth-oasis-middle-west-palm-trunk-front",
+          "foreground-depth-oasis-middle-west-palm-trunk-behind",
+          "foreground-depth-pavilion-layered-roof-front",
+          "foreground-depth-pavilion-layered-roof-behind",
+          "physical-boundary-stops-freshwater-bank",
+          "physical-boundary-stops-southern-mirror-plinth",
+          "physical-boundary-stops-coastal-cliff",
+          "natural-visible-water-spring-and-oasis",
+          "natural-visible-water-coastal-water"
+        ]
+      },
+      "returns": {
+        "result": "pass",
+        "count": 2,
+        "sourceStable": true,
+        "errors": [],
+        "httpErrors": [],
+        "artifact": "/workspace/artifacts/sutrazen-sand-sea-release/chromium-returns/validation.json",
+        "caseNames": [
+          "shared-city-returns-to-sandsea-same-foot-yaw",
+          "shared-shelf-returns-to-sandsea-same-foot-yaw"
+        ]
+      },
+      "reader": {
+        "result": "pass",
+        "count": 10,
+        "sourceStable": true,
+        "errors": [],
+        "httpErrors": [],
+        "artifact": "/workspace/artifacts/sutrazen-sand-sea-release/chromium-reader/validation.json",
+        "caseNames": [
+          "unseen-original-entry-auto-stops-without-ack-or-reader",
+          "original-entry-reload-keeps-mindfulness.aside-sloth.01",
+          "original-entry-reload-keeps-mindfulness.gate-sloth-reply.01",
+          "original-entry-reload-keeps-mindfulness.aside-restlessness.02",
+          "all-five-original-entry-scenes-before-reader",
+          "original-mindfulness-reader-bookmark-reload",
+          "original-reader-return-keeps-sandsea-foot",
+          "shared-city-returns-to-sandsea-same-foot-yaw",
+          "shared-shelf-returns-to-sandsea-same-foot-yaw",
+          "inversion-alias-opens-same-original-review"
+        ]
+      }
+    },
+    "journey": {
+      "completedSuccessfulObservations": 6,
+      "sourceScopeStable": true,
+      "rawResult": "fail",
+      "reason": "QA helper expected URL object but Playwright callback passed a string (.path AttributeError). Product had navigated to city.",
+      "remediation": "Only short city/shelf returns repeated after correcting helper, both passed; successful long physical walks were not needlessly repeated.",
+      "rawArtifact": "/workspace/artifacts/sutrazen-sand-sea-release/chromium-journey/validation.json",
+      "caseNames": [
+        "actual-physical-portal-sandsea-to-sandsea",
+        "actual-physical-portal-effort-to-effort",
+        "automatic-next-wisdom-prefix6-to-sandsea",
+        "automatic-next-bamboo-prefix6-to-sandsea",
+        "automatic-next-bamboo-prefix7-to-effort",
+        "local-next-stops-at-original-qualification"
+      ]
+    },
+    "viewports": [
+      [
+        375,
+        667
+      ],
+      [
+        844,
+        390
+      ],
+      [
+        1180,
+        820
+      ]
+    ],
+    "actualCDPSafeArea": {
+      "viewport": [
+        844,
+        390
+      ],
+      "leftRight": 59,
+      "bottom": 21
+    },
+    "sourceAndAssetFingerprints": "stable in all completed scopes",
+    "zeroProductJavaScriptAndHTTPFailures": true
+  },
+  "nativeWebKit": {
+    "result": "pass",
+    "observations": 15,
+    "sourceStable": true,
+    "browserClosed": true,
+    "transport": "Local HTTP native Linux WebKitGTK, no claim of production TLS from local run",
+    "navigationStrategy": "none; strict new timeOrigin and intended pathname checks",
+    "artifact": "/workspace/artifacts/sutrazen-sand-sea-release/native-webkit/validation.json",
+    "actualOperations": [
+      "First paint original atlas companions and protected dot-eye traveller",
+      "iPad+phone portrait/landscape controls and circular analogue gait",
+      "Actual automatic walk to story encounter, stop without acknowledging/opening book",
+      "Settings pauses/resumes38 water glints",
+      "Original sloth then traveler scene; actual reload retains second original checkpoint",
+      "Completed exploration hides old road actors",
+      "Actual whole-world new Sand Sea button enters Sand Sea"
+    ]
+  },
+  "preserved": {
+    "game2D3DOriginalReadersStoryProgressionAudioPWAActor": "No tracked changes outside game25D/docs;18 key original sources separately byte-compared by story audit",
+    "oldRegionPhysics": "Only Effort west reserved destination id/available flag and geography version change; all physical road coordinates unchanged",
+    "existingWaterAreasAndCSS": "W/B/E records/layout and CSS bytes unchanged",
+    "sharedSingletonQueryIdentities": "unchanged",
+    "noNewProgressSchemaOrAwards": true
+  },
+  "limitations": [
+    "Desktop Chromium/WebKitGTK and viewport emulation are not physical iPad/iPhone Safari or installed PWA tests.",
+    "No device FPS/battery claim.",
+    "Isolated fixture saves use original validated route prefixes; tests do not claim a complete normal fourteen-book playthrough.",
+    "Six long journey observations succeeded before a test-helper interruption; raw failure retained, only affected returns supplemented.",
+    "West Faith Fjord remains an unavailable reserved path; no upper/lower exit."
+  ],
+  "release": "Exact merge-SHA managed main:/ Pages build and published normal-TLS evidence recorded separately in release PR and artifact release-proof.json."
+}

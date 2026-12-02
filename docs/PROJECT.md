@@ -1,3 +1,19 @@
+# 正念沙海可行走區（2026-12-02）
+
+接續PR147／main `a028ca6`，作者核可中央綠洲v2並要求直接製作關卡。新 `/game25D/sandsea/` 使用原生1672×941、邏輯2090×1176.25／sourceScale1.25 的 production 圖；四面古鏡保留霧銀青銅反光與非具象框飾，移除原花樹／食物／兩隻貓倒影及烘焙NPC。右側赭岩與乾草銜接精進平原，中央完整綠洲，左側漸轉淺灰岩岸與海灣；原v1/v2概念圖與生成來源保留，不宣稱4K。
+
+正規地景仍為 `mindfulness_pavilion`／`inversion_grove`，同原 `mindfulness`、同一資格，主線維持14本。公共大道與綠洲／鏡群乾地可探索，讀本鎖不縮窄道路；泉水、鏡座、柱腳、岩石與椰幹仍實際阻擋。完整路寬、共享連續地面、碰撞與前景分檔；四面曲鏡、細柱、椰幹／葉冠與亭簷依腳點深度遮擋，腳掌與影子共用地面高度。
+
+四念處主入口位於綠洲西南樹蔭與鏡群之間，原透明圖集的惛沉／掉悔以獨立裝飾出現；僅本關為當前主線且 `mindfulness.enter.01` 未看完時顯示，不另寫劇情狀態。原控制器可選裝飾沿既有placeActor深度排序，沒有新增renderer、RAF或計時器。玩家明確按原入口後仍由原引擎播放5段前場，逐段按「接著看」，最後才翻開原繪本；不重建主線、不自動讀書或授予完成。
+
+精進平原西口啟用沙海連接，原西口座標／地面不改，只將原預留id desert改為sandsea並開啟。王都↔竹林↔平原↔沙海可逐區步行／自動前往；第7本prefix6到沙海，第8本prefix7仍到平原。沙海西口淨信峽灣僅預留、無假URL，沒有上下出口。城池／書架返回與讀本返回沿原到訪區域／currentBook規則與optional yaw位置，不改collection/story/pending／備份schema。
+
+沙海新增38個水光（中央泉眼及左上遠海），沿原CSS opacity／transform與分頁、對話、設定、減少動態暫停；原三區71／55／60與水光CSS保持。完整2.5D世界新增沙海入口。局部cache cohort `sand-sea-1`，未改共享單例URL、原2D／3D、十四本圖文、原主線／必經結局、音樂、PWA及角色模型。
+
+本輪來源與實際CPU／瀏覽器證據見 [沙海驗證](sand-sea-validation.json)。exact merge-SHA managed main/root Pages、正常TLS正式站結果另記發布PR；桌面Chromium／WebKitGTK與手機尺寸模擬不等同實體Safari、安裝PWA或裝置FPS。
+
+---
+
 # 區域直路、鏡頭邊界與跨區朝向（2026-12-02）
 
 本輪接續PR146／main `d40cc82`。精進平原東西兩端、禪定竹林東端改成寬直路出畫框；新背景分別為 `effort-plains-straight.png`（原生1671×941，邏輯2088.75×1176.25）及 `bamboo-region-straight.png`（1672×941，邏輯2090×1176.25）。均維持sourceScale1.25，不宣稱4K；原圖、草圖與provenance保留。新畫是imagegen局部重繪，並非逐像素不變，已依新圖對齊道路、入口、原有前景與水面位置。
