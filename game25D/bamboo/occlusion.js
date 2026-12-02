@@ -51,6 +51,79 @@ export const BAMBOO_OCCLUDERS = Object.freeze([
       [668,409],
     ],
   }),
+  // The lower stone crossing is a separate bridge from the woodland bridge
+  // above. Its near parapet and piers used to have no foreground records.
+  // Split the real masonry into local depth sections: the deck and the open
+  // arch over the water never belong to these silhouettes.
+  mask({
+    id: 'stream-stone-bridge-near-west-pier', kind: 'bridge-pier',
+    foot: {x: 704, y: 640}, height: .10, heightKey: 'stream-stone-bridge-west',
+    polygon: [
+      [697,592],[706,590],[715,593],[716,599],[713,605],[713,612],
+      [716,616],[716,629],[709,640],[696,644],[690,638],[692,625],
+      [695,613],[695,605],[694,601],[695,597],
+    ],
+  }),
+  mask({
+    id: 'stream-stone-bridge-near-west-arch', kind: 'bridge-arch',
+    foot: {x: 754, y: 620}, height: .21, heightKey: 'stream-stone-bridge-west-rise',
+    polygon: [
+      [713,615],[727,610],[742,605],[755,602],[763,602],[763,645],
+      [758,651],[752,661],[748,672],[744,686],[734,690],[726,694],
+      [716,699],[711,694],[714,678],[718,659],[721,645],[719,635],
+      [713,632],
+    ],
+  }),
+  mask({
+    id: 'stream-stone-bridge-near-middle-arch', kind: 'bridge-arch',
+    foot: {x: 801, y: 610}, height: .30, heightKey: 'stream-stone-bridge-crown',
+    polygon: [
+      [760,602],[774,601],[787,601],[800,602],[814,606],[828,610],
+      [842,616],[842,641],[831,637],[817,636],[803,638],[788,640],
+      [775,648],[764,656],[760,663],
+    ],
+  }),
+  mask({
+    id: 'stream-stone-bridge-near-east-arch', kind: 'bridge-arch',
+    foot: {x: 884, y: 632}, height: .18, heightKey: 'stream-stone-bridge-east-rise',
+    polygon: [
+      [839,614],[851,618],[867,624],[879,631],[887,635],[901,638],
+      [886,649],[886,666],[887,684],[891,699],[881,691],[877,677],
+      [870,663],[862,654],[851,647],[839,641],
+    ],
+  }),
+  mask({
+    id: 'stream-stone-bridge-near-east-pier', kind: 'bridge-pier',
+    foot: {x: 884, y: 632}, height: .18, heightKey: 'stream-stone-bridge-east-rise',
+    polygon: [
+      [877,621],[887,619],[897,621],[903,624],[902,633],[899,638],
+      [899,645],[897,650],[900,655],[900,668],[904,680],[901,687],
+      [901,701],[895,707],[882,708],[872,706],[871,697],[870,688],
+      [870,675],[872,665],[873,655],[873,647],[871,640],[873,636],
+      [872,628],[873,624],
+    ],
+  }),
+  // Only the near timber posts of the approach boardwalk. The ropes, stream,
+  // horizontal deck and gaps between the posts remain in the base painting.
+  // Depth feet use the deck level, not the lower ends standing in the water.
+  mask({
+    id: 'stream-boardwalk-near-post-west', kind: 'boardwalk-post',
+    foot: {x: 451, y: 600}, height: .10, heightKey: 'dock-public-boardwalk',
+    polygon: [
+      [446,569],[452,567],[460,569],[461,574],[459,580],[460,607],
+      [463,610],[462,627],[455,638],[447,638],[443,634],[443,623],
+      [445,610],[445,580],[444,576],
+    ],
+  }),
+  mask({
+    id: 'stream-boardwalk-near-post-east', kind: 'boardwalk-post',
+    foot: {x: 551, y: 622}, height: .10, heightKey: 'dock-public-boardwalk',
+    polygon: [
+      [545,578],[551,576],[558,579],[560,585],[559,591],[560,616],
+      [563,622],[560,648],[553,652],[545,651],[541,647],[541,625],
+      [543,616],[543,592],[542,587],
+    ],
+  }),
   // Only timber posts and their own stone shoes; roof, cloth, crates, water
   // and the complete open-platform floor stay in the untouched base image.
   mask({
