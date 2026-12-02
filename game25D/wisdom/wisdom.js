@@ -1,15 +1,15 @@
-import {startRegionScene} from '../region-scene.js?v=bamboo-stop-2';
-import {regionPortals,resolveRegionArrival,resolveRegionAutoDestination,rememberRegionVisit,REGION_WORLD_URL} from '../regions.js?v=bamboo-region-1';
-import {WISDOM_LANDMARKS,selectWisdomEntry} from './routes.js?v=bamboo-region-1';
-import {WISDOM_SCENE,createWisdomTerrain} from './terrain.js?v=bamboo-region-1';
-import {WISDOM_OCCLUDERS,occluderClipPath} from './occlusion.js?v=wisdom-region-1';
+import {startRegionScene} from '../region-scene.js?v=wide-paths-1';
+import {regionPortals,resolveRegionArrival,resolveRegionAutoDestination,rememberRegionVisit,REGION_WORLD_URL} from '../regions.js?v=wide-paths-1';
+import {WISDOM_LANDMARKS,selectWisdomEntry} from './routes.js?v=wide-paths-1';
+import {WISDOM_SCENE,createWisdomTerrain} from './terrain.js?v=wide-paths-1';
+import {WISDOM_OCCLUDERS,occluderClipPath} from './occlusion.js?v=wide-paths-1';
 
 startRegionScene({
- title:'智慧王都',version:'bamboo-region-1',apiName:'SutraZenWisdom',stateAttribute:'wisdomState',
+ title:'智慧王都',version:'wide-paths-1',apiName:'SutraZenWisdom',stateAttribute:'wisdomState',
  positionKey:'sutrazen.play.wisdom-position.v1',scene:WISDOM_SCENE,landmarks:WISDOM_LANDMARKS,
  selectEntry:selectWisdomEntry,createTerrain:createWisdomTerrain,
  occluders:WISDOM_OCCLUDERS,occluderClipPath,
- artURL:new URL('./assets/wisdom-capital-coast.png',import.meta.url).href,
+ artURL:new URL('./assets/wisdom-capital-wide.png',import.meta.url).href,
  worldURL:REGION_WORLD_URL,questPrompt:'循著湖岸小徑前進。',explorePrompt:'沿兩側湖岸，可走到瀑布前。',
  portals:({terrain})=>regionPortals('wisdom',terrain),
  resolveArrival:ctx=>resolveRegionArrival('wisdom',ctx),

@@ -1,8 +1,8 @@
 // Regional scenery and walking convenience only. No book/story completion writes.
-import {WISDOM_LANDMARKS} from './wisdom/routes.js?v=bamboo-region-1';
-import {BAMBOO_LANDMARKS, BAMBOO_BOOK_IDS} from './bamboo/routes.js?v=bamboo-region-1';
+import {WISDOM_LANDMARKS} from './wisdom/routes.js?v=wide-paths-1';
+import {BAMBOO_LANDMARKS, BAMBOO_BOOK_IDS} from './bamboo/routes.js?v=wide-paths-1';
 
-export const REGION_WORLD_URL = new URL('./world/?v=bamboo-region-1&view=world', import.meta.url).href;
+export const REGION_WORLD_URL = new URL('./world/?v=wide-paths-1&view=world', import.meta.url).href;
 export const REGION_VISIT_KEY = 'sutrazen.play.painted-region.v1';
 const definitions = Object.freeze({
   wisdom:Object.freeze({title:'智慧王都', landmarks:WISDOM_LANDMARKS, neighbours:['bamboo']}),
@@ -20,7 +20,7 @@ export function regionForBook(bookId) {
 
 export function getRegionURL(id, options = {}) {
   if (!known(id)) throw new TypeError('Unknown painted region.');
-  const url = new URL('./'+id+'/?v=bamboo-region-1',import.meta.url);
+  const url = new URL('./'+id+'/?v=wide-paths-1',import.meta.url);
   if (definitions[id].landmarks.some(m => m.id === options.landmark)) url.searchParams.set('landmark',options.landmark);
   if (definitions[id].neighbours.includes(options.entry)) {
     url.searchParams.set('entry',options.entry);
@@ -66,9 +66,15 @@ export function regionPortals(id,terrain) {
       copy:'沿著相接的小徑，可以前往'+definitions[destination].title+'。',
     };
   });
+  if (id === 'wisdom') portals.push({
+    id:'city',kind:'service',label:'小貓的心靈城池',
+    point:terrain.serviceAccess?.('city')?.point,
+    available:true,href:new URL('/play/city/?v=painted-world-game-1',import.meta.url).href,
+    copy:'走進小貓的心靈城池，看看旅途帶來的變化。',
+  });
   if (id === 'bamboo') portals.push({
-    id:'effort',label:'精進雨林',point:terrain.portalAccess?.('effort')?.point,
-    available:false,href:null,copy:'通往精進雨林的道路已預留；下一區尚未開放。',
+    id:'effort',label:'精進平原',point:terrain.portalAccess?.('effort')?.point,
+    available:false,href:null,copy:'通往精進平原的道路已預留；下一區尚未開放。',
   });
   return portals.filter(p => finitePoint(p.point));
 }

@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "dateUTC": "2026-12-01T23:32:22.967155+00:00",
+  "status": "Artwork-only final edit; terrain and foreground masks must be authored against this final image before integration.",
+  "tool": "image_gen.imagegen",
+  "operation": "EDIT",
+  "original": {
+    "path": "/workspace/sutrazen-map/game25D/wisdom/assets/wisdom-capital-coast.png",
+    "nativeSize": [
+      1964,
+      801
+    ],
+    "mode": "RGB",
+    "bytes": 3634917,
+    "sha256": "eb9448d673921ca7c7ffc64320560997825e20ed16bb0e7030445dedc5e67571"
+  },
+  "final": {
+    "path": "/workspace/sutrazen-map/game25D/wisdom/assets/wisdom-capital-wide.png",
+    "nativeSize": [
+      1964,
+      801
+    ],
+    "mode": "RGB",
+    "bytes": 3756980,
+    "sha256": "d85dfcf950f987a79344350901eedb7eca33f77ad10aa46f84b1e98c3db06eb1",
+    "generationPath": "/workspace/generated_images/exec-31659600-36ba-4554-8a3d-e21d6ab4e4b8.png"
+  },
+  "promptFile": "wisdom-capital-wide.prompt.txt",
+  "requestedChanges": [
+    "Replace thin main roads, public stairs and turning landings with visibly broad warm-stone surfaces for two to three kittens abreast.",
+    "Move the station slightly east and reduce obstructive eaves so its west lake-side promenade is a broad continuous route from the dharma-wheel forecourt to the palace.",
+    "Add a separate descending west staircase from the twelve-link court to the existing western shore path, with the broken arch treated as off-route decoration.",
+    "Reduce obstructing bottom-left foliage and connect the forecourt to a clear broad stone road exiting at the lower-left frame edge toward the future bamboo region.",
+    "Widen the five northern bridges and west-shore promenade, keep visible railings and dry landings, and expose flower-hill path branches.",
+    "Retain lake, flower hill, waterfalls, wheel ruin, twelve-link court, terraced palace, station and eastern coast in the original relationship, without baked characters or writing."
+  ],
+  "inspection": {
+    "nativeDimensionsUnchanged": true,
+    "sameWideFramingAndViewingDirection": true,
+    "stationShiftedEastNativePixelsApproximate": 100,
+    "stationWestPromenadeVisiblyWidened": true,
+    "palaceStairsAndLandingsVisiblyWidened": true,
+    "courtWestStairAndForegroundBambooExitDistinct": true,
+    "northernBridgeCountVisuallyObserved": 5,
+    "visibleCourtStelaeCountOnEnlargedInspection": 11,
+    "courtStelaeNote": "The place retains its authored twelve-link name. Foreground masks follow the eleven visible small stelae and four separate ruined-arch columns rather than inventing an extra stone.",
+    "wheelOpenSpokesRetainedVisually": true,
+    "noBakedCharactersOrTextVisuallyObserved": true,
+    "noObviousWaterCrossingFalseRoadOrDisconnectedExitVisuallyObserved": true,
+    "requiresNewRouteAndMaskCoordinates": true
+  },
+  "processing": "Byte-for-byte copy of the native imagegen output. Original artwork and generated original preserved; no resizing, cropping, upsampling, compositing or other pixel manipulation.",
+  "scope": "New wisdom wide-path artwork and its prompt/provenance only. No game controller, geometry, occlusion, dialogue, audio, reader, progress or release changes performed by this artwork task.",
+  "limitations": [
+    "This image is native 1964×801, not 4K.",
+    "Image inspection establishes visible path layout only; walkability/collision and foreground masking require independent implementation and runtime verification."
+  ]
+}
