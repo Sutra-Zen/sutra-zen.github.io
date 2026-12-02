@@ -1,5 +1,5 @@
 import {buildHeightGrid,createRuinTerrain} from '../terrain-path.js?v=hires-ruin-1';
-import {BAMBOO_GEOGRAPHY,BAMBOO_SCENE} from './geography.js?v=effort-plains-1';
+import {BAMBOO_GEOGRAPHY,BAMBOO_SCENE} from './geography.js?v=region-continuity-1';
 export {BAMBOO_GEOGRAPHY,BAMBOO_SCENE};
 const G=BAMBOO_GEOGRAPHY,P=G.projection,S=Math.SQRT1_2,PPU=P.pixelsPerWorldUnit,EPS=1e-8;
 const clamp=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
@@ -18,7 +18,10 @@ const triangles=surfaces.flatMap(s=>s.triangles);
 const bins=new Map(),BIN=2;
 for(const t of triangles){const xs=t.map(p=>p[0]),zs=t.map(p=>p[1]);for(let x=Math.floor((Math.min(...xs)-1)/BIN);x<=Math.floor((Math.max(...xs)+1)/BIN);x++)for(let z=Math.floor((Math.min(...zs)-1)/BIN);z<=Math.floor((Math.max(...zs)+1)/BIN);z++){const k=x+':'+z;if(!bins.has(k))bins.set(k,[]);bins.get(k).push(t);}}
 function authoredHeight(x,z){for(const s of surfaces)if(s.profile.length&&inside(x,z,s.world)){const p=s.profile;if(z<=p[0].z)return p[0].height;if(z>=p.at(-1).z)return p.at(-1).height;for(let i=1;i<p.length;i++)if(z<=p[i].z){const a=p[i-1],b=p[i];return a.height+(b.height-a.height)*(z-a.z)/(b.z-a.z);}}let best=null;for(const t of bins.get(Math.floor(x/BIN)+':'+Math.floor(z/BIN))||[]){const q=bary(x,z,t);if(q?.inside)return q.height;for(let i=0;i<3;i++){const v=closestEdge(x,z,t[i],t[(i+1)%3]);if(!best||v.distance<best.distance)best=v;}}return best?.height??0;}
-const all=surfaces.flatMap(s=>s.world),minX=Math.min(...all.map(p=>p[0]))-2,maxX=Math.max(...all.map(p=>p[0]))+2,minZ=Math.min(...all.map(p=>p[1]))-2,maxZ=Math.max(...all.map(p=>p[1]))+2;
+const all=surfaces.flatMap(s=>s.world);
+// Preserve the existing sample lattice when reshaping only the eastern road.
+// Otherwise a new floor boundary resamples heights and normals across the region.
+const minX=-43.666666666666664,maxX=45.125,minZ=-21.960258433892808,maxZ=26.564594950595165;
 const minHeight=Math.min(...all.map(p=>p[2])),maxHeight=Math.max(...all.map(p=>p[2]));
 const heightGrid=buildHeightGrid({minX,maxX,minZ,maxZ,cellSize:.12,heightAt:authoredHeight});
 const base=createRuinTerrain({projection:{origin:{u:P.origin.x,v:P.origin.y},pixelsPerUnit:PPU,angleDegrees:45},heightGrid,footRadius:G.footRadius,maxSlope:.72,maxStep:.30,

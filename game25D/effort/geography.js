@@ -1,4 +1,4 @@
-// Full painted foot surfaces on the author-approved native1672×941 plains.
+// Full painted foot surfaces on the native1671×941 straight-exit plains.
 // Every road uses its actual broad surface; guide lines grant no ground.
 const SCALE=1.25;
 export const EFFORT_HEIGHT_PROFILE_NATIVE=Object.freeze([
@@ -23,23 +23,22 @@ function strip(id,sections,{kind='path',routeId=id,guide=true}={}){
  if(guide)route(routeId,sections.map(s=>[(s[0]+s[2])/2,(s[1]+s[3])/2]),{kind});
 }
 
-// Kerb-to-kerb broad east/west village road. The northern contour goes
-// around the fields and the western bend; its middle joins the bridge street.
+// Kerb-to-kerb broad east/west village road. Both outer connections now
+// continue straight to the image edge instead of circling back around a field.
+// The unchanged middle junction still meets the public wooden bridge street.
 floor('east-west-painted-main-road','plains-main-road',[
- [0,201],[78,184],[160,164],[218,163],[249,178],[217,196],[176,219],
- [147,243],[180,264],[253,288],[335,314],[420,338],[538,356],[640,365],
+ [0,227],[100,255],[200,284],[300,313],[400,341],[538,356],[640,365],
  [748,369],[794,364],[808,331],[913,351],[1015,374],[1130,378],
- [1240,379],[1343,370],[1440,350],[1509,320],[1535,288],[1521,269],
- [1475,252],[1438,240],[1438,216],[1480,221],[1550,237],[1620,252],[1672,277],
- [1672,356],[1625,391],[1560,410],[1470,428],[1380,439],[1270,440],
+ [1240,379],[1343,370],[1450,366],[1560,361],[1671,357],
+ [1671,410],[1560,416],[1450,422],[1343,423],[1270,427],
  [1140,434],[1010,426],[940,426],[906,436],[810,436],[775,424],
  [700,414],[610,412],[510,412],[420,407],[360,407],[310,395],
- [230,372],[166,344],[110,324],[60,303],[0,288],
+ [230,372],[180,342],[100,315],[0,285],
 ]);
 route('plains-main-road',[
- [1630,326],[1554,357],[1475,386],[1380,405],[1270,412],[1140,406],
+ [1580,405],[1430,395],[1270,402],[1140,406],
  [1020,401],[920,400],[850,400],[760,399],[640,394],[530,386],
- [420,382],[336,366],[250,337],[162,306],[100,273],[75,242],[100,217],[35,240],
+ [420,382],[336,366],[260,332],[180,310],[100,288],
 ]);
 // Broad dry junction north of the bridge gates, without assigning any field.
 floor('central-farm-and-street-junction','farm-central-lane',[
@@ -112,15 +111,17 @@ const landmarks=[
 ];
 const portal=(id,label,routeId,x,y,ax,ay,available)=>({id,label,routeId,point:{x:x*SCALE,y:y*SCALE,height:h(y)},arrival:{x:ax*SCALE,y:ay*SCALE,height:h(ay)},available});
 const portals=[
- portal('bamboo','禪定竹林','plains-main-road',1630,326,1475,386,true),
- portal('desert','正念沙海','plains-main-road',35,240,250,337,false),
+ // Inset interaction feet keep the kitten on the picture and off side UI.
+ // The near-side east foot turns left/up toward its safe inland landing.
+ portal('bamboo','禪定竹林','plains-main-road',1580,405,1430,395,true),
+ portal('desert','正念沙海','plains-main-road',100,288,260,332,false),
  portal('peninsula','八正道半島・正定區','south-peninsula-road',885,913,825,830,false),
 ];
-const data={version:'effort-plains-1',width:2090,height:1176.25,artworkWidth:1672,artworkHeight:941,sourceScale:SCALE,
+const data={version:'region-continuity-1',width:2088.75,height:1176.25,artworkWidth:1671,artworkHeight:941,sourceScale:SCALE,
  projection:{origin:{x:1045,y:588.125},pixelsPerWorldUnit:24,pitch:Math.PI/4},footRadius:.20,speed:5.6,
  entryPixel:{...portals[0].arrival},routes,surfaces,solids,landmarks,portals,services:[],publicPrecincts:['effort_garden','wholesome_lake'],
  heightProfiles:{'plains-grade':EFFORT_HEIGHT_PROFILE_NATIVE.map(([v,height])=>[v*SCALE,height])},
- notes:{art:'Author-approved native1672×941 wide-exit v2, used without pixel modifications.',support:'Full painted broad roads and middle wooden promenade only. Crops, shop interiors, river and stones grant no ground.',heights:'All floor pieces share the same continuous north/south grade so an overlap cannot create a height seam.',qualification:'Public through-roads never use reading locks. The two original book qualifications remain independent.'},
+ notes:{art:'Native1671×941 imagegen edit with straight outer exit roads. Interior structures were independently checked against the previous artwork; the edited pixels are not claimed identical.',support:'Full painted broad roads and middle wooden promenade only. Crops, shop interiors, river and stones grant no ground.',heights:'All floor pieces share the same continuous north/south grade so an overlap cannot create a height seam.',qualification:'Public through-roads never use reading locks. The two original book qualifications remain independent.'},
 };
 function freeze(v){if(v&&typeof v==='object'&&!Object.isFrozen(v)){Object.freeze(v);for(const c of Object.values(v))freeze(c);}return v;}
 export const EFFORT_GEOGRAPHY=freeze(data);

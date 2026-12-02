@@ -1,0 +1,41 @@
+{
+  "dateTaipei": "2026-12-02",
+  "status": "Imagegen local right-exit edit; runtime alignment delegated to geometry owner.",
+  "source": {
+    "path": "bamboo-region.png",
+    "nativeSize": [
+      1672,
+      941
+    ],
+    "sha256": "d070f8dc8670f9e35bdc1f220a1e6a6f53c18e00c46c59196073d62a7d77fc8c"
+  },
+  "output": {
+    "path": "bamboo-region-straight.png",
+    "nativeSize": [
+      1672,
+      941
+    ],
+    "bytes": 3580617,
+    "sha256": "af2940d198d18aa22adf76437c3955202546ea85a331a365df9d94bf0b284887"
+  },
+  "generatedOriginal": "/workspace/generated_images/exec-de2e3284-fe5c-4255-bc53-0ad5f65241dd.png",
+  "promptFile": "bamboo-region-straight.prompt.txt",
+  "operation": "image_gen edit of the approved existing painting; no subsequent pixel editing, crop, compositing or upsampling.",
+  "visualInspection": "The main outgoing avenue in the right quarter now runs straight right/down through the actual right frame; the old sharp downward exit bend is removed from the main road. Cave, both middle bridges, boathouse, boats and main bamboo/stream positions are preserved closely in composition.",
+  "approximateNativeExits": {
+    "innerRoadJoin": [
+      1180,
+      600
+    ],
+    "eastCenter": [
+      1672,
+      670
+    ]
+  },
+  "limits": [
+    "Whole composition remains close, not pixel-identical; new road floor and any affected water/foreground bounds must be aligned.",
+    "A small former foreground footpath fragment remains in the lower-right decoration, separated from the straight main avenue by vegetation; it does not form its exit.",
+    "Native resolution only; no4K/upscaling claim."
+  ],
+  "cohort": "region-continuity-1"
+}

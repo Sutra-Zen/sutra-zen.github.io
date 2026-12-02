@@ -12,3 +12,6 @@
 @media(max-width:650px){.world-tools{max-width:calc(100vw - 16px);flex-wrap:wrap;justify-content:flex-end}.world-tools button{padding:7px}}
 
 .world-task,.world-place,.world-tools button,.landmark-label{backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+
+/* Map exploration leaves the completed-book count to the shelf. */
+.game-shell--map .game-side-controls .game-hud{display:none}

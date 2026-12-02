@@ -25,7 +25,7 @@
 
 ## 分別修改的檔案
 
-- `assets/bamboo-region.png`：無烘焙角色、有左右道路接縫的區域母圖。原生1672×941，邏輯顯示2090×1176.25（1.25倍），不宣稱4K。核可草圖原檔保留；來源／SHA見 `assets/provenance.json`。
+- `assets/bamboo-region-straight.png`：東側改為寬直路出框的無烘焙角色區域母圖；舊 `bamboo-region.png` 與來源保留。原生1672×941，邏輯顯示2090×1176.25（1.25倍），不宣稱4K。核可草圖原檔保留；來源／SHA見 `assets/provenance.json`。
 - `geography.js`：完整路寬、坡面高度、橋、木道、岩室、柱腳、地標與出口。
 - `terrain.js`：共享地面高度、實際碰撞、資格支線、足圈與投影。
 - `occlusion.js`：橋前欄、船塢柱、洞沿與細竹幹的窄輪廓，依真實高度／腳點深度遮擋，保留洞內及欄下空隙。
@@ -38,3 +38,5 @@
 ## 驗證範圍
 
 完成狀態、來源雜湊、CPU與實際瀏覽器證據見 `../../docs/effort-plains-validation.json`、歷史 `../../docs/bamboo-region-validation.json` 及本輪PR。桌面WebKitGTK／Chromium模擬不代表實體iPad Safari、安裝PWA或裝置效能。
+
+本輪直路與鏡頭修正見 `../../docs/region-continuity-validation.json`。王都入口沿新東路對齊；原高度網格外框固定，保護非東接縫高度／法線，四景、左口、14片前景及55個水光位置保留。三區鏡頭不露圖外底色，控件避開角色；地圖已讀本數隱藏。跨區朝向與可選yaw存檔不改原閱讀資格。

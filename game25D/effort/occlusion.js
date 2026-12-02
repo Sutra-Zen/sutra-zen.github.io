@@ -1,6 +1,6 @@
-// Foreground silhouettes on the approved native1672×941 Effort Plains art.
+// Foreground silhouettes checked on the native1671×941 straight-exit art.
 // Floor/room/water support is owned by geography and terrain, never these masks.
-import {EFFORT_SCENE,effortHeightAtNativeY} from './geography.js?v=effort-plains-1';
+import {EFFORT_SCENE,effortHeightAtNativeY} from './geography.js?v=region-continuity-1';
 export const EFFORT_OCCLUSION_SPACE=Object.freeze({width:EFFORT_SCENE.width,height:EFFORT_SCENE.height,sourceScale:EFFORT_SCENE.sourceScale,...EFFORT_SCENE.projection});
 const S=EFFORT_SCENE.sourceScale;
 const area=p=>p.reduce((sum,a,i)=>{const b=p[(i+1)%p.length];return sum+a[0]*b[1]-b[0]*a[1];},0);
