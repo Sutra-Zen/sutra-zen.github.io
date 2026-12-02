@@ -1,0 +1,141 @@
+{
+  "result": "pass",
+  "dateTaipei": "2026-12-02",
+  "baselineMainSHA": "173c69b18173332a4f00c1bfd446f09f495a9dcc",
+  "branch": "fix/region-edge-wayfinding",
+  "cohort": "edge-wayfinding-1",
+  "sourceSHA256": {
+    "game25D/bamboo/bamboo.js": "7bdb4adbd47b8b007615613c9171277eb3609dc72307d32c63f30e244294dddf",
+    "game25D/bamboo/index.html": "e00b35e94fa67dc4e655aec5eb8c623433b66c44f66460078c19fe2956ab930e",
+    "game25D/bamboo/routes.js": "a9234e726118dc039cfbd60e3001acd9e644af0cd44ff18cd9e951753f12d07d",
+    "game25D/effort/effort.js": "9485edcca07c1bc85acda00056d4a15a0cefb6f8c8fafd98e75fe05a41445ec1",
+    "game25D/effort/index.html": "10934523b2783b03cdd3d8c79d01ad52c8dab308628563bc5370cb3b739e658e",
+    "game25D/effort/routes.js": "f295c9b1359d07b13a98ed9413d670090dc4f3eee84f519e7af5fdfa24faa061",
+    "game25D/fjord/fjord.js": "f6a551159348dad694ad2dc12f202ae057b6327b0b96abbfaa8c5cffb1286f83",
+    "game25D/fjord/index.html": "d01ca4d4878973b611ca71d96f0e74cb962a8f2dd55bcee4f7f8fdf12ddfe85e",
+    "game25D/fjord/routes.js": "73ca9eac7f42bdf5b5e0775b17372a17972ade1b7c897fc5a578939a1740618d",
+    "game25D/region-scene.js": "c935fd9f9f682b4a9a1877140073b9e4bb2c011575d02ff453feae49e207ce45",
+    "game25D/region-wayfinding.js": "469f283ecddb5bf3975ddaed0a9894b41d5e8746c43c87f6d763705e4a9fdaa7",
+    "game25D/regions.js": "e9d05cc79bf4079cc7ec73c065ed325df76df9a816622475a65a482f983cfddc",
+    "game25D/sandsea/index.html": "21ee9300580c056b3ca6eaec47e4388720bf26bd3147a2360ab81f6fb0ee550c",
+    "game25D/sandsea/routes.js": "419e1fdeeaeb6b4f2ce7e481343424df8ba2f82d6e9dc38374b2dbc46a391c53",
+    "game25D/sandsea/sandsea.js": "a745c3615d22c7e8cd60fb7307b00f22dd38228934db154d96ca569efae9ce93",
+    "game25D/wisdom/index.html": "fb7cb4051fe8ee790a6bc0bd9645ca8ea2bb4ae552115eec9a70c28eaffe36c0",
+    "game25D/wisdom/routes.js": "d0ed3c46685cf3ec81543175e8cf3b1c4048910ad5613255ca51837945a9566c",
+    "game25D/wisdom/wisdom.js": "1868f26702f240eed5c5c2d86138531f618ca7e727d22b78a927543937a513ec",
+    "game25D/world/index.html": "19eafb1b58846d162ce6a28dd31dd539bef0562e30af80f86b8a6e09a171a750",
+    "game25D/world/world.js": "d44666ff632209149a51600a1454d9ba987f200b633aa799bbab034ec940c9d1"
+  },
+  "scope": [
+    "Five painted regions and eight active neighbour exits: full-foot supported road apron remains usable beyond inset checkpoint. No ground or checkpoint coordinates changed.",
+    "Actual measured exit labels remain inside CSS env safe-area viewport, avoid UI and prefer clear character pixels. Nearby-only visibility remains.",
+    "Selecting or decorating a label synchronously reapplies placement; no wait for existing200ms layout tick.",
+    "Original reading, ferry, city and reserved-route qualification/radius, progress/pending/audio/PWA/2D/3D sources retain their original contracts."
+  ],
+  "cpu": {
+    "result": "pass",
+    "checks": 56,
+    "sourceStable": true,
+    "protectedOriginalCount": 18,
+    "additionalAudioMapReaderCount": 3,
+    "artifact": "/workspace/artifacts/sutrazen-region-exit-release/region-wayfinding-independent-review.json"
+  },
+  "cacheClosure": {
+    "result": "pass",
+    "files": 156,
+    "edges": 468,
+    "missing": 0,
+    "staleChangedTargetImports": 0,
+    "artifact": "/workspace/artifacts/sutrazen-region-exit-release/region-exit-cache-closure-review.json"
+  },
+  "chromium": {
+    "result": "pass",
+    "recordedObservations": 42,
+    "sourceStable": true,
+    "browserClosed": true,
+    "viewports": [
+      [
+        375,
+        667
+      ],
+      [
+        844,
+        390
+      ],
+      [
+        1180,
+        820
+      ]
+    ],
+    "layoutObservations": 24,
+    "actualNeighbourHandoffs": 8,
+    "realCDPSafeArea": {
+      "left": 59,
+      "right": 59,
+      "bottom": 21
+    },
+    "distantRegionsChecked": 5,
+    "originalBookFerryCityRangeChecks": 3,
+    "trustedEdgeWalkSamples": 20,
+    "opaqueCharacterMaskThreshold": 96,
+    "limitedPlacements": 0,
+    "artifact": "/workspace/artifacts/sutrazen-region-exit-release/chromium-final/report.json",
+    "fixtureNotice": "Desktop Chromium software WebGL and phone/iPad viewport emulation, isolated validated prefix14/all-seen QA saves. No physical Safari or PWA claim. No product teleport API, forced clock or changed player progress.",
+    "characterPixelsCoveredByUIOrLabels": 0,
+    "visiblePixelMaskOnly": true
+  },
+  "nativeWebKitGTK": {
+    "result": "pass",
+    "recordedObservations": 7,
+    "sourceStable": true,
+    "browserClosed": true,
+    "acceptInsecureCerts": false,
+    "scope": "Linux WebKitGTK native trusted pointer: F east, S west, W west at actual supported outer feet; F447x724 to844x390 orientation preserves foot and visible marker, three immediate handoffs without stepping back. Original progress unchanged. Local HTTP only.",
+    "artifact": "/workspace/artifacts/sutrazen-region-exit-release/native-local/report.json"
+  },
+  "rawDiagnosticsRetained": [
+    {
+      "artifact": "/workspace/artifacts/sutrazen-region-exit-release/baseline-chromium/report.json",
+      "status": "intentional baseline: six captures reproduce old lost CTA and clipped marker"
+    },
+    {
+      "artifact": "/workspace/artifacts/sutrazen-region-exit-release/initial-click-interruption/report.initial-interruption.json",
+      "status": "real product click reset found after three layout observations; updateDecorations now synchronously places labels. Final42 includes all eight actual click/handoffs."
+    },
+    {
+      "artifact": "/workspace/artifacts/sutrazen-region-exit-release/native-local-initial-helper-diagnostic/report.json",
+      "status": "zero-case helper-only failure: a loading payload field named error was mistaken for W3C transport error; renamed loadingText, original product unchanged, completed native7 retained."
+    },
+    {
+      "artifact": "/workspace/artifacts/sutrazen-region-exit-release/region-exit-cache-closure-initial-false-positive.json",
+      "status": "historical closure helper initially treated all prior Fjord files as changed; corrected to actual diff/untracked set, final156files/468edges has no stale reference."
+    }
+  ],
+  "artwork": {
+    "status": "author-review concept only; not integrated into game",
+    "file": "/workspace/artifacts/sutrazen-eightfold-peninsula-concept/eightfold-peninsula-v1.png",
+    "nativeSize": [
+      1672,
+      941
+    ],
+    "sha256": "80d8ac7b9385f284de16e7671e13e75e812628d6348f2ca96ce34b98d86a1827",
+    "operation": "Imagegen edit of prior full overview with actual F/E/W references; native byte copy only, no upscale/crop. Original generated file/prompt/provenance retained.",
+    "eastToWest": [
+      "王都八正道驛站",
+      "正見・正志橋",
+      "正定橋",
+      "正精進・正語・正業・正命廣場",
+      "正念橋",
+      "三十七道品海陸港"
+    ],
+    "independentReview": "/workspace/artifacts/sutrazen-eightfold-peninsula-concept/independent-visual-review.json",
+    "carriageNotice": "Wide roads and forecourts are visual provisions; carriage controls, floor/collision and boat/peninsula game integration were not implemented or tested.",
+    "productionFollowUp": "Rightmost tidal cut partly hidden by foreground rock; author proper bridge/water layers when implementing."
+  },
+  "limitations": [
+    "Desktop Chromium/WebKitGTK with mobile viewport emulation are not physical iPhone/iPad Safari or installed PWA tests.",
+    "At the extreme authored5-native-pixel edge fixtures, the unchanged strict-cover camera can clip part of the kitten. Zero covered pixels refers to visible character pixels covered by UI/labels, not a claim that the whole model is inside the viewport.",
+    "No physical-device frame-rate, battery or memory claim.",
+    "Exact merge-SHA managed main/root Pages deployment and normal-TLS live proof are recorded after publication in the PR/external release-proof.json; this local validation is not deployment proof."
+  ]
+}

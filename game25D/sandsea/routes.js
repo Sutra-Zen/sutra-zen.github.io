@@ -10,7 +10,7 @@ const records = [
 export const SANDSEA_LANDMARKS = Object.freeze(records.map(([id, label]) =>
   Object.freeze({id, label, accessLandmarkId:'mindfulness_pavilion', bookId:canonical.get(id).bookId})));
 export const SANDSEA_BOOK_IDS = Object.freeze(['mindfulness']);
-export const SANDSEA_URL = new URL('./?v=faith-fjord-1', import.meta.url).href;
+export const SANDSEA_URL = new URL('./?v=edge-wayfinding-1', import.meta.url).href;
 export const isSandseaLandmark = id => SANDSEA_LANDMARKS.some(m => m.id === id);
 
 export function selectSandseaEntry(progress, preferredId = null) {

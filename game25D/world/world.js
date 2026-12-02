@@ -10,8 +10,8 @@ import {storyStore} from '../../play/story/store.js?v=joy-walk-game-1';
 import {getLiveWorldProgress} from './progression.js?v=painted-world-1';
 import {WORLD25D_MANIFEST as manifest} from './manifest.js?v=painted-world-1';
 import {createWorldPainter} from './painter.js?v=wisdom-traversal-2';
-import {getWisdomEntryURL,selectWisdomEntry} from '../wisdom/routes.js?v=faith-fjord-1';
-import {REGIONAL_LANDMARKS,getWorldRegionRedirect,getRegionURL} from '../regions.js?v=faith-fjord-1';
+import {getWisdomEntryURL,selectWisdomEntry} from '../wisdom/routes.js?v=edge-wayfinding-1';
+import {REGIONAL_LANDMARKS,getWorldRegionRedirect,getRegionURL} from '../regions.js?v=edge-wayfinding-1';
 
 const $=s=>document.querySelector(s),stage=$('#world-stage'),host=$('#world-actor'),overview=$('#world-overview'),labels=$('#world-labels');
 const landmarkAccessCache=new Map();

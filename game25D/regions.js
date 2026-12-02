@@ -1,11 +1,11 @@
 // Regional scenery and walking convenience only. No book/story completion writes.
-import {WISDOM_LANDMARKS} from './wisdom/routes.js?v=faith-fjord-1';
-import {BAMBOO_LANDMARKS, BAMBOO_BOOK_IDS} from './bamboo/routes.js?v=faith-fjord-1';
-import {EFFORT_LANDMARKS, EFFORT_BOOK_IDS} from './effort/routes.js?v=faith-fjord-1';
-import {SANDSEA_LANDMARKS, SANDSEA_BOOK_IDS} from './sandsea/routes.js?v=faith-fjord-1';
-import {FJORD_LANDMARKS, FJORD_BOOK_IDS} from './fjord/routes.js?v=faith-fjord-1';
+import {WISDOM_LANDMARKS} from './wisdom/routes.js?v=edge-wayfinding-1';
+import {BAMBOO_LANDMARKS, BAMBOO_BOOK_IDS} from './bamboo/routes.js?v=edge-wayfinding-1';
+import {EFFORT_LANDMARKS, EFFORT_BOOK_IDS} from './effort/routes.js?v=edge-wayfinding-1';
+import {SANDSEA_LANDMARKS, SANDSEA_BOOK_IDS} from './sandsea/routes.js?v=edge-wayfinding-1';
+import {FJORD_LANDMARKS, FJORD_BOOK_IDS} from './fjord/routes.js?v=edge-wayfinding-1';
 
-export const REGION_WORLD_URL = new URL('./world/?v=faith-fjord-1&view=world', import.meta.url).href;
+export const REGION_WORLD_URL = new URL('./world/?v=edge-wayfinding-1&view=world', import.meta.url).href;
 export const REGION_VISIT_KEY = 'sutrazen.play.painted-region.v1';
 const definitions = Object.freeze({
   wisdom:Object.freeze({title:'智慧王都', landmarks:WISDOM_LANDMARKS, neighbours:['bamboo']}),
@@ -29,7 +29,7 @@ export function regionForBook(bookId) {
 
 export function getRegionURL(id, options = {}) {
   if (!known(id)) throw new TypeError('Unknown painted region.');
-  const url = new URL('./'+id+'/?v=faith-fjord-1',import.meta.url);
+  const url = new URL('./'+id+'/?v=edge-wayfinding-1',import.meta.url);
   if (definitions[id].landmarks.some(m => m.id === options.landmark)) url.searchParams.set('landmark',options.landmark);
   if (definitions[id].neighbours.includes(options.entry)) {
     url.searchParams.set('entry',options.entry);

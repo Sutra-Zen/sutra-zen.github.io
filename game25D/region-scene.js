@@ -13,6 +13,7 @@ import {createRegionFerry} from './ferry-ride.js?v=faith-fjord-1';
 import {getArrivalRegionYaw,getSavedRegionYaw} from './arrival-facing.js?v=region-continuity-1';
 import {createRegionControlLayout} from './region-controls-layout.js?v=region-continuity-1';
 import {getCoveredRegionView} from './region-camera.js?v=faith-fjord-1';
+import {isOnRegionExitApron,getRegionExitLabelPlacement} from './region-wayfinding.js?v=edge-wayfinding-1';
 
 // Shared region controller. Config callbacks own regional routing; original
 // journey, mandatory presentation and storage policies retain their URL identity.
@@ -22,8 +23,8 @@ if(!C||!WISDOM_LANDMARKS?.length||!config.createTerrain)throw new TypeError('Reg
 const $=s=>document.querySelector(s),stage=$('#wisdom-stage'),world=$('#wisdom-world'),actor=$('#wisdom-actor'),loading=$('#wisdom-loading'),overview=$('#wisdom-map');
 const POSITION_KEY=config.positionKey,params=new URLSearchParams(location.search);
 const progressSignature=state=>JSON.stringify({collection:store.get(),story:storyStore.get?.()??null,currentBookId:state.currentBookId,requiredEvent:state.requiredEvent??null});
-const accessCache=new Map();
-let uiBoxes=[],lastUIAt=-Infinity,autoWalk=null,autoPlanning=false,autoToken=0,portals=[],afterOverviewClose=null,lastModalOpen=false;
+const accessCache=new Map(),exitRoadSurfaces=new Map();
+let uiBoxes=[],exitLabelBounds=null,lastUIAt=-Infinity,autoWalk=null,autoPlanning=false,autoToken=0,portals=[],afterOverviewClose=null,lastModalOpen=false;
 let ferry=null,ferryAfterDestination=null,ferrySignature=null;
 let progress=getLiveWorldProgress(),ready=false,disposed=false,navigating=false,shell=null,traveller=null,waterEffects=null,frame=0,lastTime=0,totalDistance=0,moving=false,blocked=false,fitView=false,toastUntil=0;
 let observedProgressSignature=progressSignature(progress);
@@ -34,6 +35,7 @@ const navigation=(config.createNavigation||createWisdomNavigation)(terrain),deco
 const context=extra=>({terrain,progress,landmarks:WISDOM_LANDMARKS,portals,position:{...position},search:location.search,...extra});
 const entity=id=>WISDOM_LANDMARKS.find(m=>m.id===id)||portals.find(p=>p.id===id);
 const isPortal=id=>portals.some(p=>p.id===id);
+const isRegionalExit=id=>portals.some(p=>p.id===id&&!p.kind&&p.available!==false&&Boolean(p.href));
 const finitePoint=p=>Number.isFinite(p?.x)&&Number.isFinite(p?.z)&&Number.isFinite(p?.y??p?.height);
 const entities=()=>[...WISDOM_LANDMARKS,...portals];
 const displayLabel=m=>(m.kind==='service'||m.kind==='ferry')?m.label:isPortal(m.id)?(m.available===false?'通往'+m.label+'（道路預留）':'前往'+m.label):m.label;
@@ -53,6 +55,8 @@ function logicalAccess(id){
 }
 const lockedReason=id=>isPortal(id)?(entity(id).copy||'這段道路仍在準備中。'):progress.lockedReason(accessIdFor(id));
 updatePortals();
+const labelSafeArea=document.createElement('i');labelSafeArea.dataset.regionLabelBounds='';labelSafeArea.setAttribute('aria-hidden','true');
+Object.assign(labelSafeArea.style,{position:'absolute',inset:'max(8px, env(safe-area-inset-top)) max(8px, env(safe-area-inset-right)) max(8px, env(safe-area-inset-bottom)) max(8px, env(safe-area-inset-left))',visibility:'hidden',pointerEvents:'none'});stage.append(labelSafeArea);
 world.style.width=C.width+'px';world.style.height=C.height+'px';world.style.setProperty('--scene-width',C.width+'px');world.style.setProperty('--scene-height',C.height+'px');
 setMapMode('25d');
 if(config.artURL){const url=new URL(config.artURL,location.href).href;$('#wisdom-art').src=url;$('#wisdom-map-image img').src=url;document.documentElement.style.setProperty('--region-art','url('+JSON.stringify(url)+')');}
@@ -100,13 +104,20 @@ function updateView(){
 function placeActor(){const p=ferry?.active?projection.project(position):traveller.getProjectedFoot();actor.style.transform='translate('+p.x+'px,'+p.y+'px)';const actorDepth=position.z*projection.cos+position.y*projection.sin;for(const o of occluders){const foot=terrain.pixelToWorld(o.foot,o.height??0),depth=foot.z*projection.cos+foot.y*projection.sin;const front=actorDepth<depth;o.element.hidden=!front;o.element.dataset.depth=front?'front':'back';}for(const d of decorations)d.element.style.zIndex=actorDepth<d.depth?'4':'1';}
 function labelPoint(id){const p=projection.project(pointFor(id));return {...p,y:p.y-(isPortal(id)?110/Math.max(view.scale,.1):12)};}
 function placeLabels(){
- if(!labels.size)return;
- const now=performance.now();if(now-lastUIAt>250){uiBoxes=[...document.querySelectorAll('.wisdom-task,.wisdom-tools,#wisdom-enter,.game-side-left,.game-side-right .game-hud,#wisdom-stick,#wisdom-auto,.game-hud__settings')].filter(n=>n.getClientRects().length).map(n=>n.getBoundingClientRect());lastUIAt=now;}
+ if(!labels.size||stage.clientWidth<=0||stage.clientHeight<=0)return;
+ const now=performance.now();if(now-lastUIAt>250){const origin=stage.getBoundingClientRect(),local=r=>({left:r.left-origin.left,right:r.right-origin.left,top:r.top-origin.top,bottom:r.bottom-origin.top});uiBoxes=[...document.querySelectorAll('.wisdom-task,.wisdom-tools,#wisdom-enter,.game-side-left,.game-side-right .game-hud,#wisdom-stick,#wisdom-auto,.game-hud__settings')].filter(n=>n.getClientRects().length).map(n=>local(n.getBoundingClientRect()));const safe=labelSafeArea.getBoundingClientRect();exitLabelBounds=safe.width>0&&safe.height>0?local(safe):null;lastUIAt=now;}
  for(const m of entities()){
   const label=labels.get(m.id);if(!label)continue;
   const p=labelPoint(m.id),x=view.x+p.x*view.scale,y=view.y+p.y*view.scale,width=Math.max(44,label.textContent.length*13+26),r={left:x-width/2,right:x+width/2,top:y-44,bottom:y};
   label.style.left=p.x+'px';label.style.top=p.y+'px';
-  const outsideProximity=isPortal(m.id)?distanceTo(m.id)>5.5:distanceTo(m.id)<2.8;
+  const regional=isRegionalExit(m.id),outsideProximity=isPortal(m.id)?distanceTo(m.id)>5.5&&!(regional&&onExitApron(m.id)):distanceTo(m.id)<2.8;
+  if(regional&&!outsideProximity&&exitLabelBounds){
+   label.hidden=false;const measured=label.getBoundingClientRect(),placement=getRegionExitLabelPlacement({anchor:{x,y},width:measured.width,height:measured.height,bounds:exitLabelBounds,obstacles:uiBoxes,avoid:actorScreenRect()});
+   label.dataset.exitPlacement=placement?'visible':'limited';label.hidden=!placement;
+   if(placement){label.style.left=((placement.left+placement.width/2-view.x)/view.scale)+'px';label.style.top=((placement.bottom-view.y)/view.scale)+'px';}
+   continue;
+  }
+  if(regional)label.dataset.exitPlacement='distant';
   label.hidden=outsideProximity||r.left<8||r.right>view.width-8||r.top<8||r.bottom>view.height-8||uiBoxes.some(a=>r.left<a.right+6&&r.right>a.left-6&&r.top<a.bottom+6&&r.bottom>a.top-6);
  }
 }
@@ -115,7 +126,12 @@ function pointFor(id){
  return {...p,y:Number.isFinite(p.y)?p.y:Number.isFinite(p.height)?p.height:terrain.heightAt(p.x,p.z)??terrain.entry.y};
 }
 function distanceTo(id){const p=pointFor(id);return Math.hypot(position.x-p.x,position.z-p.z);}
-function nearPoint(id){return distanceTo(id)<2.0&&Math.abs(position.y-pointFor(id).y)<.8;}
+function onExitApron(id){
+ if(!isRegionalExit(id))return false;const access=regionAccess(id);
+ if(!exitRoadSurfaces.has(id)&&finitePoint(access?.point))exitRoadSurfaces.set(id,terrain.sample(access.point.x,access.point.z,{radius:C.footRadius}));
+ return isOnRegionExitApron({position,access,exitSurface:exitRoadSurfaces.get(id),samplePosition:()=>terrain.sample(position.x,position.z,{radius:C.footRadius})});
+}
+function nearPoint(id){return (distanceTo(id)<2.0||onExitApron(id))&&Math.abs(position.y-pointFor(id).y)<.8;}
 function isNear(id){const a=regionAccess(id);if(isPortal(id))return Boolean(finitePoint(physicalPoint(id))&&logicalAccess(id).canEnter&&nearPoint(id));return Boolean(a&&a.unlocked===true&&logicalAccess(id).canEnter&&nearPoint(id));}
 function select(id){if(!entity(id))return;selected=id;updatePlace();updateDecorations();}
 function updatePlace(){
@@ -131,7 +147,7 @@ function updatePlace(){
  if(available){const actionLabel=isPortal(selected)?enter.textContent:enter.textContent+'：'+m.label;enter.setAttribute('aria-label',actionLabel);enter.setAttribute('title',actionLabel);}
  if(visibilityChanged)updateView();
 }
-function updateDecorations(){for(const m of entities()){const p=labelPoint(m.id),a=logicalAccess(m.id),b=labels.get(m.id);if(!b)continue;b.style.left=p.x+'px';b.style.top=p.y+'px';b.className='wisdom-label'+(isPortal(m.id)?' wayfinding':'')+(m.kind==='service'?' service':'')+(a.canEnter?'':' locked')+(accessIdFor(m.id)===progress.currentLandmarkId?' current':'');b.textContent=a.revealed?displayLabel(m):'尚未揭曉';}for(const d of decorations)d.element.hidden=typeof d.visible==='function'?!d.visible(progress):false;}
+function updateDecorations(){for(const m of entities()){const p=labelPoint(m.id),a=logicalAccess(m.id),b=labels.get(m.id);if(!b)continue;b.style.left=p.x+'px';b.style.top=p.y+'px';b.className='wisdom-label'+(isPortal(m.id)?' wayfinding':'')+(m.kind==='service'?' service':'')+(a.canEnter?'':' locked')+(accessIdFor(m.id)===progress.currentLandmarkId?' current':'');b.textContent=a.revealed?displayLabel(m):'尚未揭曉';}for(const d of decorations)d.element.hidden=typeof d.visible==='function'?!d.visible(progress):false;placeLabels();}
 function toast(message){$('#wisdom-status').textContent=message;$('#wisdom-status').hidden=false;toastUntil=performance.now()+3000;}
 function startFerry(id,afterDestination=null){
  if(!ferry||ferry.active||!ready||disposed||navigating||modalOpen())return false;

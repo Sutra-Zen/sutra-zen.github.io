@@ -1,3 +1,17 @@
+# 八正道半島草圖與出口邊緣標示（2026-12-02）
+
+本輪基於main `173c69b`，程式分支 `fix/region-edge-wayfinding`。作者要求先畫八正道半島，並修正各區走到最外緣時出口標示／換區按鍵消失、退後才出現的共通問題。
+
+半島獨立草圖在 `/workspace/artifacts/sutrazen-eightfold-peninsula-concept/eightfold-peninsula-v1.png`，imagegen原生1672×941，SHA `80d8ac7b9385f284de16e7671e13e75e812628d6348f2ca96ce34b98d86a1827`；原生成檔、實際prompt、四張來源及provenance保留，沒有裁切放大或取代現行遊戲背景。由右至左為王都驛站、正見・正志橋、正定橋、四支廣場、正念橋、三十七道品海陸港。三座石橋各跨真水口，中央四低花園廣場北接十善木橋街，東西端有緩坡、寬路及停靠前庭。僅保留東驛站、中央木橋街、西大港三大連接；沒有另加竹林／沙海南北跨海橋、北方群島或下方出口。這是供作者看過的美術草圖，尚未接入遊戲、建碰撞或實測馬車；右側橋下部分潮道被前景岩岸遮住，正式製作時需分層處理。
+
+原出口採內縮單點與2world換區半徑、5.5world名牌半徑，走過內縮點後反而失效；名牌超出視窗或碰UI又直接hidden。新 `region-wayfinding.js` 僅替已開放的相鄰地區出口辨識「越過出口、仍有完整足圈支承於同一條實際路面」的末段，供nearest／CTA與標示共用。王都的重疊路面以出口實際path／surface作fallback；不擴張地面、讀本資格、渡船／城池服務或預留道路。
+
+附近出口名牌以實際CSS尺寸，在env安全區內向內調整並避開任務、導覽、圓盤、設定及閱讀／換區按鍵，優先讓出小貓位置；離開路口仍不常駐。選取或更新名牌文字／位置後立即同步重放，避免點擊時短暫跳回圖外。沿既有場景更新，不新增RAF、計時器或renderer。地形／碰撞、鏡頭cover、原角色、水光、原2D／3D、十四本圖文、故事必經流程、音樂與PWA維持原來源。
+
+局部cache cohort `edge-wayfinding-1`，只更新受影響入口／模組與路由URL；未改的地形、CSS及共享store/story/audio/map-mode/角色單例URL保持。實際來源與驗證範圍見 [出口驗證](region-exit-validation.json)。Exact merge-SHA managed main/root Pages與正常TLS正式站結果另記發布PR；桌面Chromium／Linux WebKitGTK和手機尺寸模擬不等同實體iPhone／iPad Safari或安裝PWA測試。
+
+---
+
 # 淨信峽灣與雙向渡船（2026-12-02）
 
 本輪以 main `6df1949` 為基礎，在 `feat/faith-fjord-walkable-region` 製作 `/game25D/fjord/?v=faith-fjord-1`。背景 `fjord-region.png` 沿用作者核可的原始1672×941 PNG，逐位元組複製，沒有重繪、放大或宣稱4K；邏輯座標2090×1176.25、sourceScale1.25，原稿與provenance保留。場景、兩岸地理、高程、碰撞、前景、書籍對應及本地交通分檔，可獨立精修本區。
