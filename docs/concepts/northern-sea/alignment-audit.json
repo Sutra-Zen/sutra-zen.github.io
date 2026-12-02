@@ -1,0 +1,365 @@
+{
+  "dateTaipei": "2026-12-03",
+  "scope": "Read-only canonical data and visual-layout audit. No image edits, no game changes, no GPU/browser.",
+  "repositoryBranch": "art/northern-sea-concept",
+  "repositoryHead": "f225b6af1c1a8248f536fbc48e26d65426ba5671",
+  "initialWorktreeClean": true,
+  "sources": {
+    "play/worldmap-v4/data.js": "57c7e75fbdc4297b21eb9e6f3eac9b1823032279f99a583aedf5c9165044ef85",
+    "play/visual-v2/network-data.js": "36575768f6fd6b7a49cc2d14c2751d5770898fcb7ac1acca36b14f3a712e086a"
+  },
+  "columnsLeftToRight": [
+    {
+      "family": "faith",
+      "label": "信",
+      "canonicalWorldX": 432,
+      "canonicalNormalizedWorldX": 0.27,
+      "proposedPaintingAxisNormalizedX": 0.1,
+      "proposedPaintingAxisInB1448": 144.8,
+      "proposedPaintingAxisInV61774": 177.4,
+      "awakeningGroup": null,
+      "facultyLandmarks": [
+        {
+          "id": "faith-root-power",
+          "bookId": "five-roots-powers",
+          "conceptId": "faith-root-power",
+          "x": 432,
+          "y": 243,
+          "type": "island",
+          "family": "faith",
+          "row": "faculties"
+        }
+      ],
+      "mainlandLandmarks": [
+        {
+          "id": "recollection_lighthouse",
+          "bookId": "four-purities-six-recollections",
+          "conceptId": "six-recollections",
+          "x": 432,
+          "y": 405,
+          "family": "faith"
+        },
+        {
+          "id": "confidence_lagoon",
+          "bookId": "four-purities-six-recollections",
+          "conceptId": "four-purities",
+          "x": 432,
+          "y": 540,
+          "family": "faith"
+        }
+      ],
+      "peninsulaTeachingLandmark": null,
+      "mainlandPrimaryVisualAnchor": {
+        "id": "recollection_lighthouse",
+        "label": "六念燈塔",
+        "canonicalX": 432,
+        "canonicalY": 405
+      },
+      "mainlandSameDistrictSecondary": "confidence_lagoon",
+      "excludedAsTeachingAnchor": {
+        "id": "harbor",
+        "reason": "Book-null geographic transport at x128, not the faith family at x432."
+      }
+    },
+    {
+      "family": "mindfulness",
+      "label": "念",
+      "canonicalWorldX": 672,
+      "canonicalNormalizedWorldX": 0.42,
+      "proposedPaintingAxisNormalizedX": 0.315,
+      "proposedPaintingAxisInB1448": 456.12,
+      "proposedPaintingAxisInV61774": 558.81,
+      "awakeningGroup": {
+        "id": "mindfulness-awakening",
+        "bookId": "seven-factors",
+        "conceptId": "mindfulness-awakening",
+        "x": 672,
+        "y": 108,
+        "type": "island",
+        "family": "mindfulness",
+        "row": "awakening"
+      },
+      "facultyLandmarks": [
+        {
+          "id": "mindfulness-root-power",
+          "bookId": "five-roots-powers",
+          "conceptId": "mindfulness-root-power",
+          "x": 672,
+          "y": 243,
+          "type": "island",
+          "family": "mindfulness",
+          "row": "faculties"
+        }
+      ],
+      "mainlandLandmarks": [
+        {
+          "id": "mindfulness_pavilion",
+          "bookId": "mindfulness",
+          "conceptId": "four-mindfulness",
+          "x": 672,
+          "y": 423,
+          "family": "mindfulness"
+        },
+        {
+          "id": "inversion_grove",
+          "bookId": "mindfulness",
+          "conceptId": "four-inversions",
+          "x": 672,
+          "y": 585,
+          "family": "mindfulness"
+        }
+      ],
+      "peninsulaTeachingLandmark": {
+        "id": "path_bridge_mindfulness",
+        "bookId": "eightfold-path",
+        "conceptId": "right-mindfulness",
+        "x": 672,
+        "y": 810,
+        "type": "bridge",
+        "family": "mindfulness"
+      }
+    },
+    {
+      "family": "effort",
+      "label": "勤",
+      "canonicalWorldX": 912,
+      "canonicalNormalizedWorldX": 0.57,
+      "proposedPaintingAxisNormalizedX": 0.5,
+      "proposedPaintingAxisInB1448": 724.0,
+      "proposedPaintingAxisInV61774": 887.0,
+      "awakeningGroup": {
+        "id": "effort-awakening",
+        "bookId": "seven-factors",
+        "conceptId": "effort-awakening",
+        "x": 912,
+        "y": 108,
+        "type": "island",
+        "family": "effort",
+        "row": "awakening"
+      },
+      "facultyLandmarks": [
+        {
+          "id": "effort-root-power",
+          "bookId": "five-roots-powers",
+          "conceptId": "effort-root-power",
+          "x": 912,
+          "y": 243,
+          "type": "island",
+          "family": "effort",
+          "row": "faculties"
+        }
+      ],
+      "mainlandLandmarks": [
+        {
+          "id": "effort_garden",
+          "bookId": "right-effort",
+          "conceptId": "right-effort",
+          "x": 912,
+          "y": 486,
+          "family": "effort"
+        },
+        {
+          "id": "wholesome_lake",
+          "bookId": "eightfold-path",
+          "conceptId": "ten-wholesome",
+          "x": 912,
+          "y": 630,
+          "family": "effort"
+        }
+      ],
+      "peninsulaTeachingLandmark": {
+        "id": "path_bridge_effort_ethics",
+        "bookId": "eightfold-path",
+        "conceptId": "eightfold-action-group",
+        "x": 912,
+        "y": 810,
+        "type": "bridge",
+        "family": "effort"
+      }
+    },
+    {
+      "family": "concentration",
+      "label": "定",
+      "canonicalWorldX": 1152,
+      "canonicalNormalizedWorldX": 0.72,
+      "proposedPaintingAxisNormalizedX": 0.645,
+      "proposedPaintingAxisInB1448": 933.96,
+      "proposedPaintingAxisInV61774": 1144.23,
+      "awakeningGroup": {
+        "id": "concentration-awakening-group",
+        "bookId": "seven-factors",
+        "conceptId": "concentration-awakening-group",
+        "x": 1152,
+        "y": 108,
+        "type": "island",
+        "family": "concentration",
+        "row": "awakening"
+      },
+      "facultyLandmarks": [
+        {
+          "id": "concentration-root-power",
+          "bookId": "five-roots-powers",
+          "conceptId": "concentration-root-power",
+          "x": 1152,
+          "y": 243,
+          "type": "island",
+          "family": "concentration",
+          "row": "faculties"
+        }
+      ],
+      "mainlandLandmarks": [
+        {
+          "id": "breathing_grove",
+          "bookId": "anapana",
+          "conceptId": "anapana",
+          "x": 1152,
+          "y": 405,
+          "family": "concentration"
+        },
+        {
+          "id": "endeavor_boathouse",
+          "bookId": "iddhipada",
+          "conceptId": "iddhipada",
+          "x": 1152,
+          "y": 531,
+          "family": "concentration"
+        },
+        {
+          "id": "jhana_water_garden",
+          "bookId": "four-jhanas",
+          "conceptId": "four-jhanas",
+          "x": 1152,
+          "y": 630,
+          "family": "concentration"
+        }
+      ],
+      "peninsulaTeachingLandmark": {
+        "id": "path_bridge_concentration",
+        "bookId": "eightfold-path",
+        "conceptId": "right-concentration",
+        "x": 1152,
+        "y": 810,
+        "type": "bridge",
+        "family": "concentration"
+      }
+    },
+    {
+      "family": "wisdom",
+      "label": "慧",
+      "canonicalWorldX": 1392,
+      "canonicalNormalizedWorldX": 0.87,
+      "proposedPaintingAxisNormalizedX": 0.835,
+      "proposedPaintingAxisInB1448": 1209.08,
+      "proposedPaintingAxisInV61774": 1481.29,
+      "awakeningGroup": {
+        "id": "discrimination-awakening",
+        "bookId": "seven-factors",
+        "conceptId": "discrimination-awakening",
+        "x": 1392,
+        "y": 108,
+        "type": "island",
+        "family": "wisdom",
+        "row": "awakening"
+      },
+      "facultyLandmarks": [
+        {
+          "id": "wisdom-root-power",
+          "bookId": "five-roots-powers",
+          "conceptId": "wisdom-root-power",
+          "x": 1392,
+          "y": 243,
+          "type": "island",
+          "family": "wisdom",
+          "row": "faculties"
+        }
+      ],
+      "mainlandLandmarks": [
+        {
+          "id": "truth_wheel_ruin",
+          "bookId": "four-truths",
+          "conceptId": "four-truths",
+          "x": 1312,
+          "y": 630,
+          "family": "wisdom"
+        },
+        {
+          "id": "aggregates_lake",
+          "bookId": "five-aggregates",
+          "conceptId": "five-aggregates",
+          "x": 1312,
+          "y": 414,
+          "family": "wisdom"
+        },
+        {
+          "id": "senses_lake",
+          "bookId": "six-senses",
+          "conceptId": "six-senses",
+          "x": 1496,
+          "y": 414,
+          "family": "wisdom"
+        },
+        {
+          "id": "dependent_origination_court",
+          "bookId": "twelve-links",
+          "conceptId": "twelve-links",
+          "x": 1376,
+          "y": 504,
+          "family": "wisdom"
+        }
+      ],
+      "peninsulaTeachingLandmark": {
+        "id": "path_bridge_wisdom",
+        "bookId": "eightfold-path",
+        "conceptId": "right-view-intention",
+        "x": 1392,
+        "y": 810,
+        "type": "bridge",
+        "family": "wisdom"
+      }
+    }
+  ],
+  "sevenPeakLayout": {
+    "mindfulness": {
+      "names": [
+        "念"
+      ],
+      "x": 0.315,
+      "campfireHub": true
+    },
+    "effort": {
+      "names": [
+        "精進"
+      ],
+      "x": 0.5
+    },
+    "concentration": {
+      "names": [
+        "喜",
+        "息",
+        "定",
+        "捨"
+      ],
+      "groupCentreX": 0.645,
+      "note": "Four separate natural summits form a compact group around the SAME concentration family axis. Do not treat them as four independent columns or new chapters."
+    },
+    "wisdom": {
+      "names": [
+        "擇法"
+      ],
+      "x": 0.835
+    },
+    "faith": {
+      "names": [],
+      "note": "No original awakening-factor teaching node on the faith column."
+    }
+  },
+  "alignmentAcceptance": {
+    "proposalToleranceNormalizedX": 0.012,
+    "meaning": "Concept art manual review tolerance for matching named teaching/dock/landmark anchors along a common vertical axis. This is not a computed scientific pixel registration guarantee.",
+    "islandSilhouettes": "Keep nonuniform island size/outline/elevation and optional north/south staggering while keeping each identifiable teaching anchor on its family axis.",
+    "mainlandWisdom": "Original individual Wisdom landmarks span x1312–1512. Preserve within-zone spread; align the Wisdom family anchor / Dharmachakra view with its corresponding peninsula bridge, rather than forcing all Wisdom points onto one line.",
+    "faithHarbor": "Canonical harbor is x128 whereas faith is x432. It is geographic transport, not a source faith/Eightfold teaching node; preserve the western harbor without inventing a faith bridge."
+  },
+  "canvasCaution": "Original COLUMNS /1600 include a large left overview margin. Do not directly paste 27/42/57/72/87 percent onto the new concept: choose new image axes from its already-approved south teaching anchors, retaining relationships.",
+  "authorFaithAnchorClarificationDate": "2026-12-03"
+}

@@ -1,0 +1,112 @@
+{
+  "concept": "SutraZen northern sea aligned regional concept A v2",
+  "localDate": "2026-12-03",
+  "timezone": "Asia/Taipei",
+  "tool": "image_gen.imagegen",
+  "generationCountForThisCandidate": 1,
+  "transparentBackground": false,
+  "promptPath": "/workspace/artifacts/sutrazen-northern-sea-aligned/northern-sea-aligned-v2.prompt.txt",
+  "promptSha256": "70e0b8366038a5427e5f36a7e14ae51d90ae90015cea62dd78fc5317eb8527dc",
+  "referencesInOrder": [
+    {
+      "path": "/workspace/artifacts/sutrazen-northern-sea-aligned/world-with-northern-sea-aligned-v2.png",
+      "bytes": 4297451,
+      "sha256": "3ce7fa26c34da15c9e4eedb0faebf3f698c9897fa9b7a8c0fbbf9d833d1ef0db",
+      "width": 1448,
+      "height": 1086
+    },
+    {
+      "path": "/workspace/sutrazen-map/docs/concepts/northern-sea/northern-sea-v1.png",
+      "bytes": 4324778,
+      "sha256": "81eaf82f8aad26193bb32803cc71d4d38388d48cd35c0f4d6844a352f3578c75",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "path": "/workspace/artifacts/sutrazen-northern-sea-aligned/northern-sea-layout-guide.png",
+      "bytes": 161753,
+      "sha256": "80e538584d79c5a2e940fc159240873eef819dbe7ddd01673714b8618d2693ff",
+      "width": 1800,
+      "height": 1012
+    }
+  ],
+  "generatedOriginal": {
+    "path": "/workspace/generated_images/exec-c706c9ed-8bba-4701-9f8e-663c31c86e16.png",
+    "bytes": 3786484,
+    "sha256": "49d7ad653d18d42f88d2028f84dbc874f0f45405d081800535aebe406f57d862",
+    "width": 1672,
+    "height": 941
+  },
+  "deliverable": {
+    "path": "/workspace/artifacts/sutrazen-northern-sea-aligned/northern-sea-aligned-v2.png",
+    "bytes": 3786484,
+    "sha256": "49d7ad653d18d42f88d2028f84dbc874f0f45405d081800535aebe406f57d862",
+    "width": 1672,
+    "height": 941
+  },
+  "copyMethod": "native byte-for-byte copy; original kept; no resize, crop, compositing or raster manipulation",
+  "scope": "Concept art only; no game/source/repository changes by art worker",
+  "originalFullWorldDraftTargets": {
+    "faith": 0.1,
+    "mindfulness": 0.315,
+    "energy": 0.5,
+    "concentration": 0.645,
+    "wisdom": 0.835
+  },
+  "referenceBMeasuredSharedColumnsApprox": {
+    "faith": 0.101,
+    "mindfulness": 0.303,
+    "energy": 0.486,
+    "concentration": 0.656,
+    "wisdom": 0.845
+  },
+  "requestedAColumns": "Use referenceBMeasuredSharedColumnsApprox as the same frame-wide columns; shoreline shape and island Y may differ",
+  "actualAApproxMeasuredGuideOrLabelAnchorPixels": {
+    "faith": 190,
+    "mindfulness": 507,
+    "energy": 803,
+    "concentration": 1095,
+    "wisdom": 1428
+  },
+  "measurementStatus": "Manual visual approximate estimates only, not pixel-registered game geometry",
+  "namedRelationships": [
+    {
+      "upper": "念覺支／念峰營火",
+      "island": "念根・念力"
+    },
+    {
+      "upper": "精進覺支",
+      "island": "勤根・勤力"
+    },
+    {
+      "upper": "喜・息・定・捨覺支 four-peak group",
+      "island": "定根・定力"
+    },
+    {
+      "upper": "擇法覺支",
+      "island": "慧根・慧力"
+    }
+  ],
+  "faithRelationship": "信根・信力 has island-only marker and no upper awakening-factor line/node. Mainland relationship in B ends at 淨信峽灣; no Faith Eightfold bridge.",
+  "visualReviewNotes": [
+    "Four named factor groups and their corresponding island guides appear vertically straight within A.",
+    "Faith has no guide to northern snowy coast or invented factor label.",
+    "Exactly five distinct island outlines: crescent, kidney/stream, elongated garden, broad tree/lotus pond, high cliff stairs.",
+    "Mainland/peninsula absent from A; use B for four-row proof.",
+    "Wisdom lookout includes a small bright pool in generated art; concept-stage details remain editable.",
+    "Absolute horizontal percentage drift exists compared with prompt and B; not a pixel-registration claim."
+  ],
+  "status": "Root visually reviewed; accepted as a concept alignment candidate for this round",
+  "rootReview": {
+    "status": "accepted for this round of concept alignment review",
+    "reviewer": "root agent; actual images visually inspected",
+    "localDate": "2026-12-03",
+    "scope": "Conceptual teaching-axis correspondence is usable; no pixel-registered geometry or gameplay approval implied",
+    "notes": [
+      "Manual anchor estimates remain approximate.",
+      "Small whole-family X shifts occur between regional A and full-world B.",
+      "B retains one anonymous tiny snow-shore guide point above Faith; it is an unwanted reference-guide artifact, not a Faith awakening-factor node.",
+      "A avoids the upper Faith line/point and retains a small bright pool at the Wisdom lookout as a generated concept detail."
+    ]
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "dateTaipei": "2026-12-03",
+  "reviewer": "north_alignment_audit",
+  "result": "v2-four-full-columns-pass-faith-mainland-physical-anchor-correction-required",
+  "method": "Independent view_image inspection of both native PNGs, compared with actual canonical data previously extracted. Approximate landmark/label/guide x positions estimated visually; no image segmentation, image edits, or pixel-perfect registration claim.",
+  "targetVersusActualMeaning": "The important user requirement is each family column staying vertical inside the same painting. Small shifts of an entire family between the draft target or the two different canvas compositions are not cross-layer misalignment.",
+  "images": [
+    {
+      "id": "world",
+      "name": "world-with-northern-sea-aligned-v2.png",
+      "size": [
+        1448,
+        1086
+      ],
+      "axes": {
+        "faith": 146,
+        "mindfulness": 439,
+        "effort": 704,
+        "concentration": 950,
+        "wisdom": 1223
+      },
+      "scope": "Seven-factor groups, five faculties/powers, mainland family labels and peninsula labels all reviewed.",
+      "path": "/workspace/artifacts/sutrazen-northern-sea-aligned/world-with-northern-sea-aligned-v2.png",
+      "sha256": "3ce7fa26c34da15c9e4eedb0faebf3f698c9897fa9b7a8c0fbbf9d833d1ef0db",
+      "axisNormalizedEstimate": {
+        "faith": 0.10083,
+        "mindfulness": 0.30318,
+        "effort": 0.48619,
+        "concentration": 0.65608,
+        "wisdom": 0.84461
+      },
+      "wholeFamilyShiftFromProposal": {
+        "faith": 0.00083,
+        "mindfulness": -0.01182,
+        "effort": -0.01381,
+        "concentration": 0.01108,
+        "wisdom": 0.00961
+      }
+    },
+    {
+      "id": "north",
+      "name": "northern-sea-aligned-v2.png",
+      "size": [
+        1672,
+        941
+      ],
+      "axes": {
+        "faith": 191,
+        "mindfulness": 507,
+        "effort": 804,
+        "concentration": 1094,
+        "wisdom": 1429
+      },
+      "scope": "Seven-factor groups and five faculties/powers reviewed; no mainland or peninsula in this close view.",
+      "path": "/workspace/artifacts/sutrazen-northern-sea-aligned/northern-sea-aligned-v2.png",
+      "sha256": "49d7ad653d18d42f88d2028f84dbc874f0f45405d081800535aebe406f57d862",
+      "axisNormalizedEstimate": {
+        "faith": 0.11423,
+        "mindfulness": 0.30323,
+        "effort": 0.48086,
+        "concentration": 0.65431,
+        "wisdom": 0.85467
+      },
+      "wholeFamilyShiftFromProposal": {
+        "faith": 0.01423,
+        "mindfulness": -0.01177,
+        "effort": -0.01914,
+        "concentration": 0.00931,
+        "wisdom": 0.01967
+      }
+    }
+  ],
+  "checks": [
+    {
+      "name": "four-full-vertical-teaching-families-in-world",
+      "result": "pass",
+      "detail": "念→念根念力→正念沙海→正念橋；精進→勤根勤力→精進平原→四支廣場；喜息定捨→定根定力→禪定竹林→正定橋；擇法→慧根慧力→智慧王都→正見正志橋。Each named group follows one visible vertical dotted guide."
+    },
+    {
+      "name": "four-awakening-groups-seven-named-factors",
+      "result": "pass",
+      "detail": "Four upper labels are 念覺支、精進覺支、喜・息・定・捨覺支、擇法覺支. The concentration group visibly contains four separately marked main summits 喜／息／定／捨, totalling seven named factors across all groups."
+    },
+    {
+      "name": "all-five-faculty-power-labels",
+      "result": "pass",
+      "detail": "信根・信力／念根・念力／勤根・勤力／定根・定力／慧根・慧力 are visually readable in both images, in left-to-right canonical family order."
+    },
+    {
+      "name": "islands-keep-distinct-silhouettes-and-heights",
+      "result": "pass",
+      "detail": "Faith crescent bay and stupa; Mindfulness low irregular observation/waterfall island; Effort broader low planted terrace; Concentration broad tree-root/lotus-pool island; Wisdom tall angular rock-ridge stair island. They are not five repeated oval islands or five temples."
+    },
+    {
+      "name": "one-connected-snow-continent-and-reading-hub",
+      "result": "pass",
+      "detail": "Both paintings retain a connected snowy mainland with one 念 campfire and lotus lantern at the mindfulness axis near30%, rather than the old canvas midpoint50%. Other summits are visible scenery, not duplicate camps."
+    },
+    {
+      "name": "no-named-faith-awakening-or-faith-peninsula-bridge",
+      "result": "pass-with-caveat",
+      "detail": "Neither painting contains text 信覺支 or a named faith bridge. The close-view A has no line above the Faith label. World B does retain one anonymous small round endpoint at the northern shore about(146,203), with a short continuation of the Faith guide. This is not a source-backed factor and must not be described as one; remove or explicitly mark it as a geographic guide in any production teaching diagram."
+    },
+    {
+      "name": "readable-chinese-mainland-and-peninsula-labels",
+      "result": "pass",
+      "detail": "World labels show 淨信峽灣／正念沙海／精進平原／禪定竹林／智慧王都, and four lower labels 正念橋／四支廣場／正定橋／正見・正志橋. No added faith bridge label."
+    },
+    {
+      "name": "main-objects-and-docks-offsets",
+      "result": "acceptable-for-concept",
+      "detail": "Labels, story-family guides and the lower bridge/plaza anchors establish vertical grouping. Some physical scenery remains offset: Wisdom stair climbs toward the upper-right overlook, Concentration sitting stone is to the right of the tree/pond centre, and Effort dock sits left of its garden centre. The guides are family/teaching anchors, not claims that every prop or dock pixel has identical x. Preserve such natural contour variation; actual walk/interaction positions need later authored geometry."
+    }
+  ],
+  "crossImageWholeFamilyDifferenceApprox": {
+    "faith": 0.0134,
+    "mindfulness": 5e-05,
+    "effort": -0.00533,
+    "concentration": -0.00177,
+    "wisdom": 0.01006
+  },
+  "limits": [
+    "Concept visual correspondence only; not a validated collision/navmesh or a new northern game region.",
+    "Not every unlabelled background ridge is counted as a named teaching peak.",
+    "World B anonymous northern-shore Faith endpoint is a known leftover guide, not a newly invented Faith awakening factor.",
+    "Approximate x values depend on which edge/centre of a hand-painted marker is read; do not claim scientifically exact pixel alignment."
+  ],
+  "ownProductFilesEdited": [],
+  "gameSourceHashesUnchanged": true,
+  "authorCorrection": {
+    "dateTaipei": "2026-12-03",
+    "request": "淨信峽灣應對到前景六念燈塔，v2的牌誤落後方三十七道品大型海港。",
+    "reviewCorrection": "Earlier review checked the labelled family column but did not sufficiently distinguish the rear grand-harbor painting from the near lighthouse/faith-port district. V2 is not a fully accepted five-column physical-anchor result.",
+    "faithMainlandAnchor": {
+      "id": "recollection_lighthouse",
+      "label": "六念燈塔",
+      "x": 432,
+      "y": 405,
+      "bookId": "four-purities-six-recollections"
+    },
+    "sameDistrictSecondary": {
+      "id": "confidence_lagoon",
+      "label": "四不壞淨港",
+      "x": 432,
+      "y": 540
+    },
+    "separateTransportHarbor": {
+      "id": "harbor",
+      "x": 128,
+      "y": 423,
+      "bookId": null,
+      "teachingFaithAnchor": false
+    },
+    "pendingArtworkV3": "Move Faith guide bottom and 淨信峽灣 sign to near-bank lighthouse at approximately(140,775), separately identify rear37grandharbor, remove anonymous northern Faith endpoint, retain other four full columns and A."
+  }
+}

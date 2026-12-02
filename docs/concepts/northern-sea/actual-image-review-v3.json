@@ -1,0 +1,115 @@
+{
+  "dateTaipei": "2026-12-03",
+  "reviewer": "north_alignment_audit",
+  "result": "pass-concept-v3-faith-lighthouse-correction-and-four-full-columns",
+  "method": "Independent view_image inspection of native world v3 PNG, compared against previously viewed world v2 and north A v2. Dimensions and SHA256 read from files. All position values are manual visual estimates; no image edits or pixel-perfect geometry claim.",
+  "image": {
+    "path": "/workspace/artifacts/sutrazen-northern-sea-aligned/world-with-northern-sea-aligned-v3.png",
+    "size": [
+      1448,
+      1086
+    ],
+    "sha256": "f75785b42f507d77b4648a47d7de3f00a90ef26161a7066c61b611dbbeb72fcb"
+  },
+  "unchangedNorthImage": {
+    "path": "/workspace/artifacts/sutrazen-northern-sea-aligned/northern-sea-aligned-v2.png",
+    "size": [
+      1672,
+      941
+    ],
+    "sha256": "49d7ad653d18d42f88d2028f84dbc874f0f45405d081800535aebe406f57d862",
+    "fileHashMatchesEarlierReview": true
+  },
+  "checks": [
+    {
+      "name": "faith-mainland-endpoint-is-foreground-lighthouse",
+      "result": "pass",
+      "detail": "The Faith dotted guide at approximately x146 now terminates at a ring on the foreground six-recollections lighthouse, approximately y744. The adjacent sign reads 淨信峽灣 / 六念燈塔 and sits at the near-bank lighthouse, not on the rear grand harbor.",
+      "approxGuideEndpoint": [
+        146,
+        744
+      ],
+      "canonicalAnchorId": "recollection_lighthouse",
+      "canonicalAnchorWorld": [
+        432,
+        405
+      ]
+    },
+    {
+      "name": "rear-grand-harbor-is-separate-transport-location",
+      "result": "pass",
+      "detail": "A separate sign reading 三十七道品海陸港 is placed over the rear harbor with centre around(289,596), offset right from the Faith teaching column. The Faith guide visually passes through this area but has no labelled teaching endpoint there; it continues down to the lighthouse.",
+      "canonicalTransportId": "harbor",
+      "canonicalBookId": null,
+      "faithTeachingAnchor": false
+    },
+    {
+      "name": "anonymous-faith-north-shore-guide-removed",
+      "result": "pass",
+      "detail": "The snowy shore above the Faith island no longer carries the v2 anonymous ring/short line. The Faith uppermost marker is its 信根・信力 label near y274. No 信覺支 or Faith peninsula bridge is invented."
+    },
+    {
+      "name": "four-complete-named-columns-retained",
+      "result": "pass",
+      "detail": "念覺支→念根・念力→正念沙海→正念橋; 精進覺支→勤根・勤力→精進平原→四支廣場; 喜・息・定・捨覺支→定根・定力→禪定竹林→正定橋; 擇法覺支→慧根・慧力→智慧王都→正見・正志橋. Each complete chain follows its visible vertical dotted guide."
+    },
+    {
+      "name": "seven-factors-four-upper-groups",
+      "result": "pass",
+      "detail": "The four top signs are 念覺支、精進覺支、喜・息・定・捨覺支、擇法覺支. The four concentration-family summits remain individually marked 喜／息／定／捨, totalling seven named factors. The 念 campfire/lantern remains on the mindfulness column near the left third."
+    },
+    {
+      "name": "five-faculty-power-labels-and-island-silhouettes",
+      "result": "pass",
+      "detail": "信根・信力／念根・念力／勤根・勤力／定根・定力／慧根・慧力 remain correctly ordered and readable. The five islands retain distinct crescent-stupa, low observation/waterfall, planted terrace, tree-root lotus pool, and tall rocky stair silhouettes; v3 did not turn them into repeated equal ovals."
+    },
+    {
+      "name": "four-peninsula-anchor-positions-retained",
+      "result": "pass",
+      "detail": "正念橋、四支廣場、正定橋、正見・正志橋 remain under their respective mainland/faculty/factor families. There is no new fifth Faith bridge."
+    }
+  ],
+  "axesApproxPixels": {
+    "faith": 146,
+    "mindfulness": 439,
+    "effort": 704,
+    "concentration": 950,
+    "wisdom": 1223
+  },
+  "axesApproxNormalized": {
+    "faith": 0.10083,
+    "mindfulness": 0.30318,
+    "effort": 0.48619,
+    "concentration": 0.65608,
+    "wisdom": 0.84461
+  },
+  "proposalNormalized": {
+    "faith": 0.1,
+    "mindfulness": 0.315,
+    "effort": 0.5,
+    "concentration": 0.645,
+    "wisdom": 0.835
+  },
+  "targetVersusActualMeaning": "Within-painting family correspondence passes at concept level. Whole-family shifts from proposed axes or the north close-view are small composition differences, not a different teaching mapping. Some natural docks/props remain offset from the teaching guide; their exact collision or interaction positions are not validated by this image.",
+  "canonicalFaithClarification": {
+    "primaryAnchor": "recollection_lighthouse / 六念燈塔",
+    "sameDistrictSecondary": "confidence_lagoon / 四不壞淨港",
+    "excludedTeachingAnchor": "harbor / 三十七道品海陸港 (bookId null; transport)"
+  },
+  "preservedV2ReviewFiles": [
+    "actual-image-review-v2-original.md",
+    "actual-image-review-v2-original.json",
+    "actual-image-review.md",
+    "actual-image-review.json"
+  ],
+  "limits": [
+    "Visual concept audit only; no runnable northern region, navigation mesh, collision, progression, or timing has been implemented or tested.",
+    "Manual estimated positions should not be reported as exact pixel registration.",
+    "Five island reading/teaching anchors share family axes; every scenic prop and dock is not required to occupy the same x."
+  ],
+  "ownRepoOrImageEdits": [],
+  "newArtifactFiles": [
+    "actual-image-review-v3.md",
+    "actual-image-review-v3.json"
+  ]
+}

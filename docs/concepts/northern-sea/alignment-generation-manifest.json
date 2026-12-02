@@ -1,0 +1,257 @@
+{
+  "manifestVersion": 2,
+  "dateTaipei": "2026-12-03",
+  "timezone": "Asia/Taipei",
+  "scope": "Concept-art review only. No game or repository edits by art worker; generated native originals and v1/v2 images preserved.",
+  "latestApprovedCandidates": {
+    "regionalA": "northern-sea-aligned-v2.png",
+    "fullWorldB": "world-with-northern-sea-aligned-v3.png"
+  },
+  "supersededCandidates": {
+    "world-with-northern-sea-aligned-v2.png": {
+      "status": "superseded-by-author-lighthouse-correction",
+      "replacement": "world-with-northern-sea-aligned-v3.png",
+      "history": "Native v2 PNG, exact prompt, provenance and original review retained. Root initially accepted composition; author then clarified Faith teaching anchor must be foreground lighthouse."
+    }
+  },
+  "rootVisualReview": {
+    "regionalA": "Accepted actual-image concept review; unchanged from v2.",
+    "fullWorldB": "Root actually viewed v3; Faith ends at foreground 六念燈塔/淨信峽灣, rear grand-harbor label independent, snowy-coast anonymous Faith point removed; other four columns and five islands retained."
+  },
+  "independentVisualReview": {
+    "result": "pass-concept-v3-faith-lighthouse-correction-and-four-full-columns",
+    "reports": [
+      "actual-image-review-v3.md",
+      "actual-image-review-v3.json"
+    ],
+    "historicalReportsRetained": [
+      "actual-image-review-v2-original.md",
+      "actual-image-review-v2-original.json",
+      "actual-image-review.md",
+      "actual-image-review.json"
+    ]
+  },
+  "coordinateDistinction": {
+    "originalDraftTargets": [
+      0.1,
+      0.315,
+      0.5,
+      0.645,
+      0.835
+    ],
+    "fullWorldBv3ApproxManualColumns": [
+      0.101,
+      0.303,
+      0.486,
+      0.656,
+      0.845
+    ],
+    "regionalAv2ApproxManualColumns": [
+      0.11363636363636363,
+      0.30322966507177035,
+      0.48026315789473684,
+      0.6549043062200957,
+      0.854066985645933
+    ],
+    "columnsOrderedAs": [
+      "faith",
+      "mindfulness",
+      "energy",
+      "concentration",
+      "wisdom"
+    ],
+    "statement": "Four full named teaching axes are internally vertical. Faith ends at foreground 六念燈塔/淨信峽灣, not rear transport harbor, and has no awakening-factor or Eightfold-bridge counterpart. Whole-family cross-image estimates drift slightly; no pixel-registration claim."
+  },
+  "generationRules": {
+    "transparentBackground": false,
+    "rasterPostprocessing": "None: no programmatic crop, resize, repaint or compositing; generation/edit tool outputs copied byte-for-byte.",
+    "generationCount": {
+      "fullWorldBv2": 1,
+      "regionalAv2": 1,
+      "fullWorldBv3LocalCorrection": 1
+    },
+    "nativeGeneratedOriginalsRetained": [
+      "/workspace/generated_images/exec-107f4c5d-7a1b-4d7e-b455-48ec0ed665e4.png",
+      "/workspace/generated_images/exec-c706c9ed-8bba-4701-9f8e-663c31c86e16.png",
+      "/workspace/generated_images/exec-43a99539-f3bf-4a00-a2e3-b1acde6a7b3c.png"
+    ]
+  },
+  "limits": [
+    "Fine brush textures in generative v3 correction may differ from v2; composition preservation is conceptual, not pixel-identical.",
+    "A retains a small bright pool at Wisdom lookout as a concept detail.",
+    "No northern runtime, collision, scripture progression, actual ship acceleration or playable transport implemented in this art task."
+  ],
+  "fileCount": 26,
+  "files": [
+    {
+      "relativePath": "actual-image-review-v2-original.json",
+      "bytes": 6628,
+      "sha256": "38fb5e5b06ab3cca69e6adc516cbd6559609e9f1e0c1565e26044d42f346f6ec",
+      "role": "Independent actual-image review; historical and latest records retained"
+    },
+    {
+      "relativePath": "actual-image-review-v2-original.md",
+      "bytes": 2542,
+      "sha256": "b37470f9ee61f9f2bd3645793839e20e4411427ee8c7d000e7c09448af2cd90b",
+      "role": "Independent actual-image review; historical and latest records retained"
+    },
+    {
+      "relativePath": "actual-image-review-v3.json",
+      "bytes": 5682,
+      "sha256": "1ed2be6fe88ca8eb71fbecfc36ed93337d159c3ae29283cc0c9fd7aa7a82b9f5",
+      "role": "Independent actual-image review; historical and latest records retained"
+    },
+    {
+      "relativePath": "actual-image-review-v3.md",
+      "bytes": 2600,
+      "sha256": "27e1ed8073b1c8c45ef5773cf09b5f3572a6919921afa5716d38d5e6bfaf8487",
+      "role": "Independent actual-image review; historical and latest records retained"
+    },
+    {
+      "relativePath": "actual-image-review.json",
+      "bytes": 7779,
+      "sha256": "448c921ca0d8458aa238fa84dceca062f7aff5cd114f4df1c77f6424c76da699",
+      "role": "Independent actual-image review; historical and latest records retained"
+    },
+    {
+      "relativePath": "actual-image-review.md",
+      "bytes": 3146,
+      "sha256": "ac6e6c7fd577734671ce2dac355b89a53a5817e25b8cbbd6517ec2349188da9c",
+      "role": "Independent actual-image review; historical and latest records retained"
+    },
+    {
+      "relativePath": "alignment-audit.json",
+      "bytes": 10921,
+      "sha256": "cbbd4412514ae5d7656a7d649e00f53ec23d265d4587d5ae47aedd8fe313e1f9",
+      "role": "Read-only canonical alignment audit"
+    },
+    {
+      "relativePath": "alignment-audit.md",
+      "bytes": 2742,
+      "sha256": "96a1c0846c54e4f8849201af9ba89906d1caf481d9f9be6f86be2dcf51519909",
+      "role": "Read-only canonical alignment audit"
+    },
+    {
+      "relativePath": "canonical-extract.json",
+      "bytes": 13157,
+      "sha256": "ab632fa780d5731e0cb344c7fce14c0a10a0e55bc905d91e8084a0a2ad4e1e17",
+      "role": "Read-only canonical alignment audit"
+    },
+    {
+      "relativePath": "make-layout-guide.py",
+      "bytes": 3519,
+      "sha256": "dd377befac3ef095620d571377748e906a939bfaa21e672da2cee7fafe6ffdf9",
+      "role": "New vector spatial guide, source script or native rendered reference"
+    },
+    {
+      "relativePath": "make-north-guide.py",
+      "bytes": 3349,
+      "sha256": "e8b703fe953c47c128c91795ea4bde6af7cd2982de3ef1d5098de00d4c30af83",
+      "role": "New vector spatial guide, source script or native rendered reference"
+    },
+    {
+      "relativePath": "north-shared-axes.json",
+      "bytes": 407,
+      "sha256": "f741ddadb19427ba9e158fb8ea4e802eee6750dec88135aaf61d2e2f7fe0d88e",
+      "role": "Requested or shared approximate concept axes"
+    },
+    {
+      "relativePath": "northern-sea-aligned-v2.png",
+      "bytes": 3786484,
+      "sha256": "49d7ad653d18d42f88d2028f84dbc874f0f45405d081800535aebe406f57d862",
+      "nativePngWidth": 1672,
+      "nativePngHeight": 941,
+      "role": "Native generated concept illustration; byte-for-byte copy, not upscaled"
+    },
+    {
+      "relativePath": "northern-sea-aligned-v2.prompt.txt",
+      "bytes": 7480,
+      "sha256": "70e0b8366038a5427e5f36a7e14ae51d90ae90015cea62dd78fc5317eb8527dc",
+      "role": "Exact image generation prompt"
+    },
+    {
+      "relativePath": "northern-sea-aligned-v2.provenance.json",
+      "bytes": 4713,
+      "sha256": "7db8f781ac3b1cf2a7c3271a998a76206323f3484731c770ffc7e110c276ed8a",
+      "role": "Image provenance and review history"
+    },
+    {
+      "relativePath": "northern-sea-layout-guide.png",
+      "bytes": 161753,
+      "sha256": "80e538584d79c5a2e940fc159240873eef819dbe7ddd01673714b8618d2693ff",
+      "nativePngWidth": 1800,
+      "nativePngHeight": 1012,
+      "role": "New vector spatial guide, source script or native rendered reference"
+    },
+    {
+      "relativePath": "northern-sea-layout-guide.svg",
+      "bytes": 7080,
+      "sha256": "34ca6ecd9a4ca2663099a4415151ca25c555185c3b2bb16cc8085f0e6208cdea",
+      "role": "New vector spatial guide, source script or native rendered reference"
+    },
+    {
+      "relativePath": "target-axes.json",
+      "bytes": 676,
+      "sha256": "c6049dc906ef18fe33858ef34766e17d9ffc4d24f4538392e5b0dace63bb7d9a",
+      "role": "Requested or shared approximate concept axes"
+    },
+    {
+      "relativePath": "teaching-axes-layout-guide.png",
+      "bytes": 190772,
+      "sha256": "72c6239b47ef035921dfc560b186ca5a1564af8f375fa3315d639522cc42066e",
+      "nativePngWidth": 1800,
+      "nativePngHeight": 1350,
+      "role": "New vector spatial guide, source script or native rendered reference"
+    },
+    {
+      "relativePath": "teaching-axes-layout-guide.svg",
+      "bytes": 7796,
+      "sha256": "2959ae3bebd1fce0271fd47f6d342113858555cceb546080edf25aadb4921b6a",
+      "role": "New vector spatial guide, source script or native rendered reference"
+    },
+    {
+      "relativePath": "world-with-northern-sea-aligned-v2.png",
+      "bytes": 4297451,
+      "sha256": "3ce7fa26c34da15c9e4eedb0faebf3f698c9897fa9b7a8c0fbbf9d833d1ef0db",
+      "nativePngWidth": 1448,
+      "nativePngHeight": 1086,
+      "role": "Native generated concept illustration; byte-for-byte copy, not upscaled"
+    },
+    {
+      "relativePath": "world-with-northern-sea-aligned-v2.prompt.txt",
+      "bytes": 9621,
+      "sha256": "a7aa09aba80df9cc2eb63780d028f22ad3efcaeeb95812e0238e81d6d6b74a1e",
+      "role": "Exact image generation prompt"
+    },
+    {
+      "relativePath": "world-with-northern-sea-aligned-v2.provenance.json",
+      "bytes": 4037,
+      "sha256": "16fdc2c847eeaf08d44874345f2335177fe9a034db3b7152bd6dfd4cad1e72ac",
+      "role": "Image provenance and review history"
+    },
+    {
+      "relativePath": "world-with-northern-sea-aligned-v3.png",
+      "bytes": 3817217,
+      "sha256": "f75785b42f507d77b4648a47d7de3f00a90ef26161a7066c61b611dbbeb72fcb",
+      "nativePngWidth": 1448,
+      "nativePngHeight": 1086,
+      "role": "Native generated concept illustration; byte-for-byte copy, not upscaled"
+    },
+    {
+      "relativePath": "world-with-northern-sea-aligned-v3.prompt.txt",
+      "bytes": 3589,
+      "sha256": "328d5cd03b2711fe82763024eacee9dad2c4747894e992542b8df87daee16016",
+      "role": "Exact image generation prompt"
+    },
+    {
+      "relativePath": "world-with-northern-sea-aligned-v3.provenance.json",
+      "bytes": 4838,
+      "sha256": "a74b6d78fdaff51ae012b7d7e74bc802904d474df718f3adb1be608b6ad453be",
+      "role": "Image provenance and review history"
+    }
+  ],
+  "excludedFromHashList": [
+    "alignment-generation-manifest.json"
+  ],
+  "note": "All artifact-directory files except this self-referential manifest are hashed after final audit/provenance updates. PNG dimensions read from IHDR only."
+}

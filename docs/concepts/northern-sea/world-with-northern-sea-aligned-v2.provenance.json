@@ -1,0 +1,90 @@
+{
+  "dateTaipei": "2026-12-03",
+  "tool": "image_gen.imagegen",
+  "operation": "Reference-image repaint for vertical teaching alignment; native PNG byte-copy, no raster editing/crop/rescale. New SVG diagram used as spatial reference.",
+  "scope": "Concept review only; game/repo source not changed by this art worker.",
+  "generatedOriginal": "/workspace/generated_images/exec-107f4c5d-7a1b-4d7e-b455-48ec0ed665e4.png",
+  "artifact": "/workspace/artifacts/sutrazen-northern-sea-aligned/world-with-northern-sea-aligned-v2.png",
+  "nativeSize": [
+    1448,
+    1086
+  ],
+  "sha256": "3ce7fa26c34da15c9e4eedb0faebf3f698c9897fa9b7a8c0fbbf9d833d1ef0db",
+  "bytes": 4297451,
+  "prompt": {
+    "path": "/workspace/artifacts/sutrazen-northern-sea-aligned/world-with-northern-sea-aligned-v2.prompt.txt",
+    "sha256": "a7aa09aba80df9cc2eb63780d028f22ad3efcaeeb95812e0238e81d6d6b74a1e"
+  },
+  "references": [
+    {
+      "order": 1,
+      "path": "/workspace/artifacts/sutrazen-panorama-study/fullmap-mainland-and-eightfold-peninsula-v6.png",
+      "nativeSize": [
+        1774,
+        887
+      ],
+      "sha256": "1f8b36ca25ff6669c53a4f89dfc90b45a134623f2267b1b54e00992756b1771f"
+    },
+    {
+      "order": 2,
+      "path": "/workspace/sutrazen-map/docs/concepts/northern-sea/northern-sea-v1.png",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "sha256": "81eaf82f8aad26193bb32803cc71d4d38388d48cd35c0f4d6844a352f3578c75"
+    },
+    {
+      "order": 3,
+      "path": "/workspace/artifacts/sutrazen-northern-sea-aligned/teaching-axes-layout-guide.png",
+      "nativeSize": [
+        1800,
+        1350
+      ],
+      "sha256": "72c6239b47ef035921dfc560b186ca5a1564af8f375fa3315d639522cc42066e"
+    }
+  ],
+  "requestedAxes": {
+    "faith": 0.1,
+    "mindfulness": 0.315,
+    "energy": 0.5,
+    "concentration": 0.645,
+    "wisdom": 0.835
+  },
+  "previewObservations": {
+    "referenceGuides": "Four full vertical group guides; Faith short guide in art extends a little above island to anonymous snow-shore point, though no Faith awakening or Eightfold bridge is labelled.",
+    "snowGroupPlacement": "Mindfulness fire/lotus hub in Mindfulness column; energy peak in energy column; Joy/rest/concentration/equanimity clustered in concentration column; investigation peak in wisdom column.",
+    "islands": "Exactly five, with varied shore contours and height; distinctive original-book objects retained.",
+    "observedApproxGuideXNorm": [
+      0.101,
+      0.303,
+      0.486,
+      0.656,
+      0.845
+    ],
+    "observedCoordinatesAreManualEstimates": true
+  },
+  "rootReview": {
+    "status": "accepted for this round of concept alignment review",
+    "reviewer": "root agent; actual images visually inspected",
+    "localDate": "2026-12-03",
+    "scope": "Conceptual teaching-axis correspondence is usable; no pixel-registered geometry or gameplay approval implied",
+    "notes": [
+      "Manual anchor estimates remain approximate.",
+      "Small whole-family X shifts occur between regional A and full-world B.",
+      "B retains one anonymous tiny snow-shore guide point above Faith; it is an unwanted reference-guide artifact, not a Faith awakening-factor node.",
+      "A avoids the upper Faith line/point and retains a small bright pool at the Wisdom lookout as a generated concept detail."
+    ]
+  },
+  "generationCount": 1,
+  "transparentBackgroundRequested": false,
+  "limits": [
+    "No pixel-exact registration or playable terrain claim.",
+    "Small generated Traditional Chinese labels require human review.",
+    "No gameplay, progression, chapter or transport implementation added.",
+    "Northern three-times boat speed remains a design intent."
+  ],
+  "currentStatus": "superseded-by-author-lighthouse-correction",
+  "supersededBy": "world-with-northern-sea-aligned-v3.png",
+  "historyNote": "Original root visual review and native v2 source retained as historical facts. Author subsequently clarified that the Faith endpoint belongs at foreground 六念燈塔/淨信峽灣 rather than rear grand harbor."
+}
