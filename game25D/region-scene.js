@@ -30,12 +30,12 @@ const entity=id=>WISDOM_LANDMARKS.find(m=>m.id===id)||portals.find(p=>p.id===id)
 const isPortal=id=>portals.some(p=>p.id===id);
 const finitePoint=p=>Number.isFinite(p?.x)&&Number.isFinite(p?.z)&&Number.isFinite(p?.y??p?.height);
 const entities=()=>[...WISDOM_LANDMARKS,...portals];
-const displayLabel=m=>isPortal(m.id)?(m.available===false?'通往'+m.label+'（道路預留）':'前往'+m.label):m.label;
+const displayLabel=m=>m.kind==='service'?m.label:isPortal(m.id)?(m.available===false?'通往'+m.label+'（道路預留）':'前往'+m.label):m.label;
 function updatePortals(){portals=(typeof config.portals==='function'?config.portals(context()):config.portals||[]).map(p=>({...p}));}
 function regionAccess(id){
  if(!accessCache.has(id)){
   const portal=portals.find(p=>p.id===id);
-  accessCache.set(id,portal?(terrain.portalAccess?.(id)||{interaction:portal.point,unlocked:portal.available!==false}):terrain.landmarkAccess(id));
+  accessCache.set(id,portal?((portal.kind==='service'?terrain.serviceAccess?.(id):null)||terrain.portalAccess?.(id)||{interaction:portal.point,unlocked:portal.available!==false}):terrain.landmarkAccess(id));
  }
  return accessCache.get(id);
 }
@@ -76,10 +76,17 @@ function input(){const down=new Set([...keys].map(k=>keyMap[k])),stick=joystick.
 function defaultScale(){return stage.clientWidth<650?1.35:Math.max(.9,Math.min(1.3,stage.clientHeight/C.height*1.25));}
 function updateView(){view.width=stage.clientWidth;view.height=stage.clientHeight;const fit=Math.min(view.width/C.width,view.height/C.height);if(fitView)view.scale=fit;const p=projection.project(position),w=C.width*view.scale,h=C.height*view.scale;const clamp=(n,a,b)=>Math.max(a,Math.min(b,n));view.x=w<=view.width?(view.width-w)/2:clamp(view.width*.5-p.x*view.scale,view.width-w-96,96);view.y=h<=view.height?(view.height-h)/2:clamp(view.height*.57-p.y*view.scale,view.height-h-30,30);world.style.setProperty('--label-scale',String(1/view.scale));world.style.transform='translate('+view.x+'px,'+view.y+'px) scale('+view.scale+')';traveller?.setDisplayScale(view.scale);placeLabels();}
 function placeActor(){const p=traveller.getProjectedFoot();actor.style.transform='translate('+p.x+'px,'+p.y+'px)';const actorDepth=position.z*projection.cos+position.y*projection.sin;for(const o of occluders){const foot=terrain.pixelToWorld(o.foot,o.height??0),depth=foot.z*projection.cos+foot.y*projection.sin;const front=actorDepth<depth;o.element.hidden=!front;o.element.dataset.depth=front?'front':'back';}}
+function labelPoint(id){const p=projection.project(pointFor(id));return {...p,y:p.y-(isPortal(id)?110/Math.max(view.scale,.1):12)};}
 function placeLabels(){
  if(!labels.size)return;
  const now=performance.now();if(now-lastUIAt>250){uiBoxes=[...document.querySelectorAll('.wisdom-task,.wisdom-tools,.wisdom-place,.game-side-left,.game-side-right,#wisdom-stick,#wisdom-auto')].filter(n=>n.getClientRects().length).map(n=>n.getBoundingClientRect());lastUIAt=now;}
- for(const m of entities()){const label=labels.get(m.id);if(!label)continue;const p=projection.project(pointFor(m.id)),x=view.x+p.x*view.scale,y=view.y+(p.y-12)*view.scale,width=Math.max(44,label.textContent.length*13+26),r={left:x-width/2,right:x+width/2,top:y-44,bottom:y};label.hidden=distanceTo(m.id)<2.8||r.left<8||r.right>view.width-8||r.top<8||r.bottom>view.height-8||uiBoxes.some(a=>r.left<a.right+6&&r.right>a.left-6&&r.top<a.bottom+6&&r.bottom>a.top-6);}
+ for(const m of entities()){
+  const label=labels.get(m.id);if(!label)continue;
+  const p=labelPoint(m.id),x=view.x+p.x*view.scale,y=view.y+p.y*view.scale,width=Math.max(44,label.textContent.length*13+26),r={left:x-width/2,right:x+width/2,top:y-44,bottom:y};
+  label.style.left=p.x+'px';label.style.top=p.y+'px';
+  const outsideProximity=isPortal(m.id)?distanceTo(m.id)>5.5:distanceTo(m.id)<2.8;
+  label.hidden=outsideProximity||r.left<8||r.right>view.width-8||r.top<8||r.bottom>view.height-8||uiBoxes.some(a=>r.left<a.right+6&&r.right>a.left-6&&r.top<a.bottom+6&&r.bottom>a.top-6);
+ }
 }
 function pointFor(id){
  const a=regionAccess(id),p=a?.interaction||a?.approach||a?.point||(Number.isFinite(a?.x)?a:null)||entity(id)?.point||terrain.entry;
@@ -96,14 +103,14 @@ function updatePlace(){
  $('#quest-title').textContent=quest?quest.label:config.title;
  $('#quest-copy').textContent=quest?'下一站：'+quest.label+'。'+(config.questPrompt||'循著小徑前進。'):progress.currentBookId?'下一站在其他區域，可以沿路前往，或從大地圖接續。':(config.explorePrompt||'沿著小徑，繼續探索與複習。');
  $('#place-title').textContent=access.revealed?displayLabel(m):'尚未揭曉的旅程';
- $('#place-copy').textContent=!access.canEnter?lockedReason(selected):isPortal(selected)?(near?'已到道路口，可按下方按鍵換區。':m.copy||'沿路走到道路口，再前往另一區。'):near?'在此停一停，接續這一站。':selected==='fruition_valley'?'花海登山路在左側山腳分岔。':'沿著石徑，走近這處地景。';
+ $('#place-copy').textContent=!access.canEnter?lockedReason(selected):isPortal(selected)?(m.kind==='service'?(m.copy||'走近入口，可以看看城池。'):near?'已到道路口，可按下方按鍵換區。':m.copy||'沿路走到道路口，再前往另一區。'):near?'在此停一停，接續這一站。':selected==='fruition_valley'?'花海登山路在左側山腳分岔。':'沿著石徑，走近這處地景。';
  const enter=$('#wisdom-enter');enter.disabled=!near||!access.canEnter;
- enter.textContent=isPortal(selected)?(access.canEnter?(near?displayLabel(m):'走近道路口'):'道路預留'):near?journeyFor(m.bookId).label:'走近此處';
+ enter.textContent=isPortal(selected)?(access.canEnter?(near?displayLabel(m):m.kind==='service'?'走近此處':'走近道路口'):'道路預留'):near?journeyFor(m.bookId).label:'走近此處';
 }
-function updateDecorations(){for(const m of entities()){const p=projection.project(pointFor(m.id)),a=logicalAccess(m.id),b=labels.get(m.id);if(!b)continue;b.style.left=p.x+'px';b.style.top=(p.y-12)+'px';b.className='wisdom-label'+(a.canEnter?'':' locked')+(accessIdFor(m.id)===progress.currentLandmarkId?' current':'');b.textContent=a.revealed?displayLabel(m):'尚未揭曉';}}
+function updateDecorations(){for(const m of entities()){const p=labelPoint(m.id),a=logicalAccess(m.id),b=labels.get(m.id);if(!b)continue;b.style.left=p.x+'px';b.style.top=p.y+'px';b.className='wisdom-label'+(isPortal(m.id)?' wayfinding':'')+(m.kind==='service'?' service':'')+(a.canEnter?'':' locked')+(accessIdFor(m.id)===progress.currentLandmarkId?' current':'');b.textContent=a.revealed?displayLabel(m):'尚未揭曉';}}
 function toast(message){$('#wisdom-status').textContent=message;$('#wisdom-status').hidden=false;toastUntil=performance.now()+3000;}
 function destinationForNext(){
- if(config.resolveAutoDestination)return config.resolveAutoDestination(context());
+ if(config.resolveAutoDestination){const destination=config.resolveAutoDestination(context());return entity(destination?.id)?.kind==='service'?{type:'world',href:WORLD_URL}:destination;}
  const target=WISDOM_LANDMARKS.find(m=>m.id===progress.currentLandmarkId)||WISDOM_LANDMARKS.find(m=>accessIdFor(m.id)===progress.currentLandmarkId);
  return target?{type:'landmark',id:target.id}:{type:'world',href:WORLD_URL};
 }
@@ -112,7 +119,7 @@ function updateAutoButton(){
  button.disabled=!ready||navigating||disposed||(!progress.currentBookId&&!autoWalk&&!autoPlanning);
  button.setAttribute('aria-pressed',String(Boolean(autoWalk||autoPlanning)));
  const dest=progress.currentBookId?destinationForNext():null;
- button.textContent=autoPlanning?'正在找路…':autoWalk?'停止自動行走':!progress.currentBookId?'旅程已完成':dest?.type==='world'?'下一關在大地圖':'自動前往下一關';
+ button.textContent=autoPlanning?'正在找路…':autoWalk?'停止自動行走':!progress.currentBookId?'旅程已完成':dest?.type==='world'?'前往下一站':'自動前往下一關';
 }
 function cancelAuto(){const active=autoWalk||autoPlanning;autoWalk=null;autoPlanning=false;autoToken++;if(active)updateAutoButton();}
 function finishAuto(destination){
@@ -120,7 +127,7 @@ function finishAuto(destination){
  const id=destination.id;selected=id;updatePlace();updateDecorations();updateAutoButton();savePosition();
  const m=entity(id);
  if(destination.type==='portal'){
-  if(logicalAccess(id).canEnter&&isNear(id)&&destination.href){handoff(destination.href);return;}
+  if(logicalAccess(id).canEnter&&isNear(id)&&destination.href){if(m.kind==='service')config.onRegionVisit?.(progress);handoff(destination.href);return;}
   toast(logicalAccess(id).canEnter?'已到道路口，可按下方按鍵換區。':lockedReason(id));return;
  }
  toast('已抵達'+m.label+'，可按下方按鍵閱讀。');
@@ -151,7 +158,7 @@ $('#wisdom-enter').addEventListener('click',()=>{
  if(!ready||navigating)return;progress=getLiveWorldProgress();accessCache.clear();updatePortals();
  if(delegateRequired()||!isNear(selected)||!logicalAccess(selected).canEnter)return;
  stop();savePosition();const m=entity(selected);
- if(isPortal(selected)){handoff(m.href);return;}
+ if(isPortal(selected)){if(m.kind==='service')config.onRegionVisit?.(progress);handoff(m.href);return;}
  window.SutraZenGameMusic?.prepareNavigation?.();location.assign(journeyFor(m.bookId).href);
 });
 function openOverview(){if(!ready||disposed||navigating)return;afterOverviewClose=null;stop();mapSelected=selected;renderOverview();overview.showModal();overview.scrollTop=0;}
@@ -160,12 +167,12 @@ function renderOverview(){
  for(const m of entities()){const p=projection.project(pointFor(m.id)),a=logicalAccess(m.id),b=document.createElement('button');b.type='button';b.className='map-mark';b.textContent=a.revealed?displayLabel(m):'尚未揭曉';b.style.left=p.x/C.width*100+'%';b.style.top=p.y/C.height*100+'%';b.addEventListener('click',()=>{mapSelected=m.id;mapDetail();});marks.append(b);const opt=document.createElement('option');opt.value=m.id;opt.textContent=(a.revealed?displayLabel(m):'尚未揭曉')+(a.canEnter?'':'（尚未開放）');choices.append(opt);}
  const p=projection.project(position);$('#map-you').style.left=p.x/C.width*100+'%';$('#map-you').style.top=p.y/C.height*100+'%';mapDetail();
 }
-function mapDetail(){const m=entity(mapSelected),a=logicalAccess(mapSelected);$('#map-destination').value=mapSelected;$('#map-place').textContent=a.revealed?displayLabel(m):'尚未揭曉的旅程';$('#map-copy').textContent=a.canEnter?(isPortal(mapSelected)?'沿路走到出口，再前往另一區。':'標示位置後，沿著小徑走近這一站。'):lockedReason(mapSelected);$('#map-track').textContent=isPortal(mapSelected)?'沿路前往':'標示位置';$('#map-track').disabled=!a.canEnter;}
+function mapDetail(){const m=entity(mapSelected),a=logicalAccess(mapSelected);$('#map-destination').value=mapSelected;$('#map-place').textContent=a.revealed?displayLabel(m):'尚未揭曉的旅程';$('#map-copy').textContent=a.canEnter?(isPortal(mapSelected)?(m.kind==='service'?(m.copy||'沿路走到入口，再進入城池。'):'沿路走到出口，再前往另一區。'):'標示位置後，沿著小徑走近這一站。'):lockedReason(mapSelected);$('#map-track').textContent=isPortal(mapSelected)?'沿路前往':'標示位置';$('#map-track').disabled=!a.canEnter;}
 $('#map-destination').addEventListener('change',e=>{mapSelected=e.target.value;mapDetail();});$('#map-close').addEventListener('click',()=>overview.close());
 $('#map-track').addEventListener('click',()=>{if(!logicalAccess(mapSelected).canEnter)return;const id=mapSelected;select(id);if(isPortal(id)){const destination={type:'portal',id,href:entity(id).href};afterOverviewClose=()=>beginAuto(destination);}overview.close();if(!isPortal(id))toast('已標示：'+entity(selected).label);});
 overview.addEventListener('close',()=>{stop();stage.focus({preventScroll:true});const follow=afterOverviewClose;afterOverviewClose=null;const token=autoToken;if(follow)requestAnimationFrame(()=>{if(token===autoToken&&ready&&!disposed&&!navigating)follow();});});
-$('#wisdom-overview').addEventListener('click',openOverview);$('#wisdom-locate').addEventListener('click',()=>{stop();fitView=false;view.scale=defaultScale();updateView();stage.focus({preventScroll:true});});for(const b of document.querySelectorAll('[data-zoom]'))b.addEventListener('click',()=>{stop();fitView=false;view.scale=THREE.MathUtils.clamp(view.scale*(b.dataset.zoom==='in'?1.18:1/1.18),Math.min(view.width/C.width,view.height/C.height),1.7);updateView();stage.focus({preventScroll:true});});
-$('#wisdom-world-link').href=WORLD_URL;for(const a of document.querySelectorAll('a[href*="view=world"]'))a.addEventListener('click',()=>{stop();savePosition();window.SutraZenGameMusic?.prepareNavigation?.();});
+$('#wisdom-overview')?.addEventListener('click',openOverview);$('#wisdom-locate')?.addEventListener('click',()=>{stop();fitView=false;view.scale=defaultScale();updateView();stage.focus({preventScroll:true});});for(const b of document.querySelectorAll('[data-zoom]'))b.addEventListener('click',()=>{stop();fitView=false;view.scale=THREE.MathUtils.clamp(view.scale*(b.dataset.zoom==='in'?1.18:1/1.18),Math.min(view.width/C.width,view.height/C.height),1.7);updateView();stage.focus({preventScroll:true});});
+const worldLink=$('#wisdom-world-link');if(worldLink)worldLink.href=WORLD_URL;for(const a of document.querySelectorAll('a[href*="view=world"]'))a.addEventListener('click',()=>{stop();savePosition();window.SutraZenGameMusic?.prepareNavigation?.();});
 const stageSize=()=>({width:stage.clientWidth,height:stage.clientHeight});
 const viewportSize=()=>({width:window.visualViewport?.width??innerWidth,height:window.visualViewport?.height??innerHeight,scale:window.visualViewport?.scale??1});
 const sizeChanged=(a,b)=>Object.keys(a).some(key=>a[key]!==b[key]);

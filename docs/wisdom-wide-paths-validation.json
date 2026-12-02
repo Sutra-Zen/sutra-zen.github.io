@@ -1,0 +1,283 @@
+{
+  "dateTaipei": "2026-12-02",
+  "baselineMainSHA": "bf0e46f14c7b1c83ce7317248bde3dec2709dc39",
+  "branch": "feat/wisdom-wide-paths",
+  "scope": "Wisdom wide painted roads, full-floor/shared-grade support, precise foreground masks, southwest Bamboo passage, optional city service, nearby-only wayfinding, black translucent UI, and automatic original prologue. Effort Plains is a concept only, not a playable region.",
+  "artwork": {
+    "nativeSize": [
+      1964,
+      801
+    ],
+    "logicalSize": [
+      2455,
+      1001.25
+    ],
+    "sha256": "d85dfcf950f987a79344350901eedb7eca33f77ad10aa46f84b1e98c3db06eb1",
+    "originalPreserved": true,
+    "is4K": false
+  },
+  "geometry": {
+    "floorPolygons": 117,
+    "heightTriangles": 1144,
+    "navigationRoutes": 18,
+    "footRadius": 0.2,
+    "speed": 5.6,
+    "support": "Full-width authored floor union; routes grant no extra support. Shared continuous height profiles at palace/plaza and promenade/front-square seams.",
+    "originalEligibilityAndSaveSchemas": "Preserved; public twelve-link transit and city service do not award reading/completion."
+  },
+  "occlusion": {
+    "physicalRecords": 45,
+    "visibleCourtStelae": 11,
+    "courtRuinedColumns": 4,
+    "northBridges": 5,
+    "wheelTransparentHoles": 8,
+    "bambooMasksUnchanged": true
+  },
+  "CPU": {
+    "prologue": {
+      "checks": 22,
+      "passed": true
+    },
+    "controller": {
+      "cases": 36,
+      "result": "pass"
+    },
+    "registry": {
+      "checks": 72,
+      "result": "pass"
+    },
+    "focusedGeometry": {
+      "checks": 91,
+      "failures": 0,
+      "prefixes": [
+        1,
+        8,
+        14
+      ],
+      "fan": {
+        "seeds": 2,
+        "headings": 1440,
+        "supported": 1318,
+        "boundary": 122,
+        "exposedBoundaryEdges": 573
+      },
+      "sourceStable": true
+    },
+    "fullWidthSweep": {
+      "checks": 83,
+      "fan": {
+        "seeds": 77,
+        "headings": 27720,
+        "supported": 27129,
+        "boundary": 591
+      },
+      "coarse32SampleSupportResidualCandidates": 3,
+      "rawFailures": [
+        "supported-wide-eccentric-360-motion"
+      ],
+      "unsafeFinalSoles": 0,
+      "exactResidualClassification": {
+        "result": "pass",
+        "method": "Exact exposed floor-union edges and solid edges plus 720 sole samples classify the three residual coarse 32-sample candidates; no geometry is changed.",
+        "allThreeCrossTrueFloorBoundaries": true,
+        "allActualStopsSafeByExactEdgesAnd720SoleSamples": true
+      },
+      "note": "Raw coarse-sample sweep is retained with its three candidates; do not call its 83 checks an unqualified pass. Exact independent union/solid-edge classification resolves all three, with no source change."
+    },
+    "cacheAndBuilder": {
+      "result": "pass",
+      "singletonIdentityErrors": [],
+      "generatedEntry": "pass",
+      "protectedFourteenReaders": {
+        "trackedFileCount": 2003,
+        "roots": [
+          "anapana",
+          "eightfold-path",
+          "five-aggregates",
+          "five-roots-powers",
+          "four-fruits-ten-fetters",
+          "four-jhanas",
+          "four-purities-six-recollections",
+          "four-truths",
+          "iddhipada",
+          "mindfulness",
+          "right-effort",
+          "seven-factors",
+          "six-senses",
+          "twelve-links"
+        ],
+        "changedOrDeleted": [],
+        "payloadSHAUnchanged": true
+      },
+      "authorizedSixthCacheSourceException": [
+        "play/worldmap-v4/index.html"
+      ]
+    },
+    "independentSourceReview": "No blocking source findings; raw sweep and exact classification recorded separately."
+  },
+  "browsers": {
+    "prologueWebKit": {
+      "result": "pass",
+      "recordedCases": 5,
+      "sourceStable": true,
+      "engine": "native WebKitGTK MiniBrowser via WebDriver",
+      "evidence": "/workspace/artifacts/sutrazen-wisdom-wide-release/prologueWebKit.json",
+      "audioVerified": true
+    },
+    "wisdomWalkingWebKit": {
+      "result": "pass",
+      "recordedCases": 25,
+      "sourceStable": true,
+      "engine": "Actual Linux WebKitGTK; native trusted WebDriver pointer/key input. Not physical iPad/iPhone Safari or installed PWA.",
+      "evidence": "/workspace/artifacts/sutrazen-wisdom-wide-release/wisdomWalkingWebKit.json"
+    },
+    "occlusionStationBeachWebKit": {
+      "result": "pass",
+      "recordedCases": 13,
+      "sourceStable": true,
+      "engine": "Actual Linux WebKitGTK; native trusted WebDriver pointer/key input. Not physical iPad/iPhone Safari or installed PWA.",
+      "evidence": "/workspace/artifacts/sutrazen-wisdom-wide-release/occlusionStationBeachWebKit.json"
+    },
+    "originalStoryWebKit": {
+      "result": "pass",
+      "recordedCases": 2,
+      "sourceStable": true,
+      "engine": "Actual Linux WebKitGTK; native trusted WebDriver pointer/key input. Not physical iPad/iPhone Safari or installed PWA.",
+      "evidence": "/workspace/artifacts/sutrazen-wisdom-wide-release/originalStoryWebKit.json"
+    },
+    "completedStopWebKit": {
+      "result": "pass",
+      "recordedCases": 2,
+      "sourceStable": true,
+      "engine": "Actual Linux WebKitGTK; native trusted WebDriver pointer/key input. Not physical iPad/iPhone Safari or installed PWA.",
+      "evidence": "/workspace/artifacts/sutrazen-wisdom-wide-release/completedStopWebKit.json"
+    },
+    "bambooWorldChromium": {
+      "result": "pass",
+      "recordedCases": 8,
+      "sourceStable": true,
+      "engine": "Chromium touch/viewport emulation, software WebGL; not physical Safari/PWA",
+      "evidence": "/workspace/artifacts/sutrazen-wisdom-wide-release/bambooWorldChromium.json",
+      "viewports": [
+        [
+          390,
+          724
+        ],
+        [
+          375,
+          667
+        ],
+        [
+          844,
+          390
+        ],
+        [
+          1180,
+          820
+        ],
+        [
+          390,
+          724
+        ],
+        [
+          375,
+          667
+        ],
+        [
+          844,
+          390
+        ],
+        [
+          1180,
+          820
+        ]
+      ]
+    },
+    "wisdomChromium": {
+      "result": "pass",
+      "recordedCases": 4,
+      "sourceStable": true,
+      "engine": "Chromium touch/viewport emulation, software WebGL; not physical Safari/PWA",
+      "evidence": "/workspace/artifacts/sutrazen-wisdom-wide-release/wisdomChromium.json",
+      "viewports": [
+        [
+          390,
+          724
+        ],
+        [
+          375,
+          667
+        ],
+        [
+          844,
+          390
+        ],
+        [
+          1180,
+          820
+        ]
+      ],
+      "mobileCityOverviewEntry": true
+    }
+  },
+  "sourceSHA256": {
+    "game/index.html": "04a7a3613eeed6263c095bd7c09427996a9b7c7f64ca492f7525bf5f55171e91",
+    "game25D/bamboo/bamboo.css": "82194d8f67c024af1958350e7cc0e41349f46e29be17060c32bd608576d7a9a5",
+    "game25D/bamboo/bamboo.js": "ea7080858b6b4df476125ea32c5bf7119ef267720bccfccb5c958a3da7fe932a",
+    "game25D/bamboo/index.html": "e444e48d37ccd44d2883f3456bcc18bd491d12fecff471302bee1c86eb31e88d",
+    "game25D/bamboo/routes.js": "16ed2c6f5452e073d56bdfe732c604489c312feac4d00aaa2d1f74f5ce576ace",
+    "game25D/region-scene.js": "abb438862dac5ae99bc989546c3d959cf37113bbb5a40bf5c7c0994f2bdb3a01",
+    "game25D/region.css": "fb45699f1a1736dc17e89f7d1610b65876996c61c19e87ce38c8e611b1a55927",
+    "game25D/regions.js": "54124f5f8fec197a2c0f6ef7ecacbfeb699ffeb0ada72fadfebfcb08658d752b",
+    "game25D/wisdom/assets/wisdom-capital-wide.png": "d85dfcf950f987a79344350901eedb7eca33f77ad10aa46f84b1e98c3db06eb1",
+    "game25D/wisdom/floor-geometry.js": "6bd24cf7baf8e36362a32305d1070a003d890339b89ad8b808b5750fbb65ae1c",
+    "game25D/wisdom/geography.js": "e13e32ce78cfb24007b7943f01a7ac4b4337e08ed93e4de948d2a0e67187e053",
+    "game25D/wisdom/index.html": "3751520c0353ed8fb4da03c2fbdb741463e1c315bc89dd4cf81fc54348e0ad40",
+    "game25D/wisdom/occlusion.js": "570a5027e0528bce1c2106203f75754ebb86a9fbcb89eaad549f41061eb43cb8",
+    "game25D/wisdom/routes.js": "fce0bbd859b8d5342e5e29bf440396b3824f86eb861f3cf323d83e34cf45f564",
+    "game25D/wisdom/terrain.js": "fcf2195f71b41364e2e7b4ad0a63b1ab8afdca006c14f0939f2812c891fdca7a",
+    "game25D/wisdom/wisdom.css": "9e43689579510e6512b82b09b3a3c477bbbf5ed2f8733a35ee116a9910a11e2f",
+    "game25D/wisdom/wisdom.js": "487c7169fdcd24ed27c0c89e64489c12fc781544bc6bfb86debe579dc481a515",
+    "game25D/world/index.html": "50640782528f3753c3b644550a9365ae9b05a49e93c1524819c6d56975e091b1",
+    "game25D/world/world.css": "93095b4190971d9a1d64316087ada1b72ab81d30658186957fc7b950fcb92ac8",
+    "game25D/world/world.js": "a31258349f0279a3cc021737e5e7f1ed75d693c5312d0db60fe856d595a4f3be",
+    "play/prologue/prologue.css": "a3f48d4e717a56b187e27b3c3f36d0b22640f74b4de5ad4e77b95e716c028d53",
+    "play/prologue/prologue.js": "8b7116229f8b3998aed1f63e88714db39df97924abf6683de6d32dd3c81ddc75",
+    "play/title-screen.js": "9bb37335d64472a1f17a2feb718ce150667c1b21243db5b073129a70cba30c52",
+    "play/worldmap-v4/index.html": "f64d9da9ec3b1282703490133eee0dfb88db563d486e6c744f6aec6f2f954c8a",
+    "play/worldmap-v4/worldmap.js": "6d7734b92fdc11a114aa2f688b93ff69d56df906baf9f08841ffaddefe123c5b"
+  },
+  "limitations": [
+    "Native WebKitGTK runs on the Linux desktop; Chromium uses touch/viewport emulation and software WebGL. These are not physical iPad/iPhone Safari, installed-PWA or device-FPS certification.",
+    "First untrusted audio playback may be blocked by browser policy. Native WebKit verified that text starts anyway, then a real Tab gesture unlocks the same audio; saved music-off stays off.",
+    "Artwork is native1964×801, not4K.",
+    "Walking geometry/return fixtures intentionally use validated isolated profiles with authored dialogue marked seen; the separate original-story test leaves first-book entry unseen and advances one real dialogue step before reload. No user profile is changed.",
+    "Environment reconnect interrupted one prefinal harness stdout (BrokenPipe); final native walking suite was rerun to completion against frozen source.",
+    "One bridge test coordinate350,200 was correctly rejected because its foot circle crossed the floor edge. Final visual walk uses the actual bridge center385,191; no ground was relaxed for the test."
+  ],
+  "effortPlainsConcept": {
+    "status": "Concept only, awaiting author review; no playable scene, route, collision or release integration.",
+    "dateTaipei": "2026-12-02",
+    "region": "精進平原",
+    "tool": "image_gen.imagegen",
+    "original": "/workspace/generated_images/exec-f340770c-e3ff-4193-98fe-21ddbc211c3d.png",
+    "nativeSize": [
+      1672,
+      941
+    ],
+    "sha256": "7184829e3979fb565c4aa5b64e614c7ec7604e7d23376bc4193821d1bc7364f1",
+    "composition": {
+      "north": "Four different cultivated farm and flower fields on gently terraced open plains.",
+      "south": "Wooden bridge street with shops on both sides and a broad central promenade; southward connection reserved for Right Concentration.",
+      "east": "Broad path toward Bamboo, with only a small edge of bamboo.",
+      "west": "Dry meadow, ochre rock and sandy saddle, gradually transitioning toward future desert."
+    },
+    "processing": "Native generated PNG copied byte-for-byte. No resize or pixel editing.",
+    "limits": [
+      "This is a concept painting. Visible roads are not evidence of implemented walking geometry.",
+      "Author review is required before implementing this new region."
+    ]
+  },
+  "evidenceDirectory": "/workspace/artifacts/sutrazen-wisdom-wide-release",
+  "release": "Exact merge-SHA managed main/root Pages and normal-TLS live checks are recorded in the release PR and external release-proof.json after deployment."
+}

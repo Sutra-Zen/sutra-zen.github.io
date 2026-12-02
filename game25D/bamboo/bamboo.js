@@ -1,11 +1,11 @@
-import {startRegionScene} from '../region-scene.js?v=bamboo-stop-2';
-import {regionPortals,resolveRegionArrival,resolveRegionAutoDestination,rememberRegionVisit,REGION_WORLD_URL} from '../regions.js?v=bamboo-region-1';
-import {BAMBOO_LANDMARKS,selectBambooEntry} from './routes.js?v=bamboo-region-1';
+import {startRegionScene} from '../region-scene.js?v=wide-paths-1';
+import {regionPortals,resolveRegionArrival,resolveRegionAutoDestination,rememberRegionVisit,REGION_WORLD_URL} from '../regions.js?v=wide-paths-1';
+import {BAMBOO_LANDMARKS,selectBambooEntry} from './routes.js?v=wide-paths-1';
 import {BAMBOO_SCENE,createBambooTerrain} from './terrain.js?v=bamboo-region-1';
 import {BAMBOO_OCCLUDERS,occluderClipPath} from './occlusion.js?v=bamboo-region-1';
 
 startRegionScene({
- title:'禪定竹林',version:'bamboo-region-1',apiName:'SutraZenBamboo',stateAttribute:'bambooState',
+ title:'禪定竹林',version:'wide-paths-1',apiName:'SutraZenBamboo',stateAttribute:'bambooState',
  positionKey:'sutrazen.play.bamboo-position.v1',scene:BAMBOO_SCENE,landmarks:BAMBOO_LANDMARKS,
  selectEntry:selectBambooEntry,createTerrain:createBambooTerrain,
  occluders:BAMBOO_OCCLUDERS,occluderClipPath,
