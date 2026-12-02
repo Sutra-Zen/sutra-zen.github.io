@@ -1,22 +1,25 @@
 // Regional scenery and walking convenience only. No book/story completion writes.
-import {WISDOM_LANDMARKS} from './wisdom/routes.js?v=sand-sea-1';
-import {BAMBOO_LANDMARKS, BAMBOO_BOOK_IDS} from './bamboo/routes.js?v=sand-sea-1';
-import {EFFORT_LANDMARKS, EFFORT_BOOK_IDS} from './effort/routes.js?v=sand-sea-1';
-import {SANDSEA_LANDMARKS, SANDSEA_BOOK_IDS} from './sandsea/routes.js?v=sand-sea-1';
+import {WISDOM_LANDMARKS} from './wisdom/routes.js?v=faith-fjord-1';
+import {BAMBOO_LANDMARKS, BAMBOO_BOOK_IDS} from './bamboo/routes.js?v=faith-fjord-1';
+import {EFFORT_LANDMARKS, EFFORT_BOOK_IDS} from './effort/routes.js?v=faith-fjord-1';
+import {SANDSEA_LANDMARKS, SANDSEA_BOOK_IDS} from './sandsea/routes.js?v=faith-fjord-1';
+import {FJORD_LANDMARKS, FJORD_BOOK_IDS} from './fjord/routes.js?v=faith-fjord-1';
 
-export const REGION_WORLD_URL = new URL('./world/?v=sand-sea-1&view=world', import.meta.url).href;
+export const REGION_WORLD_URL = new URL('./world/?v=faith-fjord-1&view=world', import.meta.url).href;
 export const REGION_VISIT_KEY = 'sutrazen.play.painted-region.v1';
 const definitions = Object.freeze({
   wisdom:Object.freeze({title:'智慧王都', landmarks:WISDOM_LANDMARKS, neighbours:['bamboo']}),
   bamboo:Object.freeze({title:'禪定竹林', landmarks:BAMBOO_LANDMARKS, neighbours:['wisdom','effort']}),
   effort:Object.freeze({title:'精進平原', landmarks:EFFORT_LANDMARKS, neighbours:['bamboo','sandsea']}),
-  sandsea:Object.freeze({title:'正念沙海', landmarks:SANDSEA_LANDMARKS, neighbours:['effort']}),
+  sandsea:Object.freeze({title:'正念沙海', landmarks:SANDSEA_LANDMARKS, neighbours:['effort','fjord']}),
+  fjord:Object.freeze({title:'淨信峽灣', landmarks:FJORD_LANDMARKS, neighbours:['sandsea']}),
 });
-export const REGIONAL_LANDMARKS = Object.freeze([...WISDOM_LANDMARKS,...BAMBOO_LANDMARKS,...EFFORT_LANDMARKS,...SANDSEA_LANDMARKS]);
+export const REGIONAL_LANDMARKS = Object.freeze([...WISDOM_LANDMARKS,...BAMBOO_LANDMARKS,...EFFORT_LANDMARKS,...SANDSEA_LANDMARKS,...FJORD_LANDMARKS]);
 const known = id => Object.hasOwn(definitions,id);
 const finitePoint = p => Number.isFinite(p?.x) && Number.isFinite(p?.z) && Number.isFinite(p?.y);
 
 export function regionForBook(bookId) {
+  if (FJORD_BOOK_IDS.includes(bookId)) return 'fjord';
   if (SANDSEA_BOOK_IDS.includes(bookId)) return 'sandsea';
   if (EFFORT_BOOK_IDS.includes(bookId)) return 'effort';
   if (BAMBOO_BOOK_IDS.includes(bookId)) return 'bamboo';
@@ -26,7 +29,7 @@ export function regionForBook(bookId) {
 
 export function getRegionURL(id, options = {}) {
   if (!known(id)) throw new TypeError('Unknown painted region.');
-  const url = new URL('./'+id+'/?v=sand-sea-1',import.meta.url);
+  const url = new URL('./'+id+'/?v=faith-fjord-1',import.meta.url);
   if (definitions[id].landmarks.some(m => m.id === options.landmark)) url.searchParams.set('landmark',options.landmark);
   if (definitions[id].neighbours.includes(options.entry)) {
     url.searchParams.set('entry',options.entry);
@@ -81,7 +84,13 @@ export function regionPortals(id,terrain) {
   if (id === 'effort') for (const [destination,label,copy] of [
     ['peninsula','八正道半島・正定區','木橋街南端通往八正道半島的道路已預留。'],
   ]) portals.push({id:destination,label,point:terrain.portalAccess?.(destination)?.point,available:false,href:null,copy});
-  if (id === 'sandsea') portals.push({id:'fjord',label:'淨信峽灣',point:terrain.portalAccess?.('fjord')?.point,available:false,href:null,copy:'沿海岩岸已預留通往淨信峽灣的寬路，下一區尚未開放。'});
+  if (id === 'fjord') for(const [ferryId,label,actionLabel] of [
+    ['faith-ferry','四不壞淨港渡口','搭船前往三十七道品海陸港'],
+    ['harbor','三十七道品海陸港','搭船返回四不壞淨港'],
+  ]){
+    const access=terrain.ferryAccess?.(ferryId);
+    portals.push({id:ferryId,kind:'ferry',label,actionLabel,point:access?.point,available:access?.available===true,copy:'走近碼頭，再搭船往返兩岸。'});
+  }
   return portals.filter(p => finitePoint(p.point));
 }
 

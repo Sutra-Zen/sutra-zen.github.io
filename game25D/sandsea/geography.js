@@ -79,8 +79,8 @@ const landmarks=[
  landmark('inversion_grove','四顛倒古鏡群','mirror-centre-view',370,445,490,519,{aliasOf:'mindfulness_pavilion'}),
 ];
 const portal=(id,label,x,y,ax,ay,available)=>({id,label,routeId:'sandsea-main-road',point:{x:x*SCALE,y:y*SCALE,height:h(y)},arrival:{x:ax*SCALE,y:ay*SCALE,height:h(ay)},available});
-const portals=[portal('effort','精進平原',1580,611,1430,599,true),portal('fjord','淨信峽灣',80,409,240,448,false)];
-const data={version:'sand-sea-1',width:2090,height:1176.25,artworkWidth:1672,artworkHeight:941,sourceScale:SCALE,
+const portals=[portal('effort','精進平原',1580,611,1430,599,true),portal('fjord','淨信峽灣',80,409,240,448,true)];
+const data={version:'faith-fjord-1',width:2090,height:1176.25,artworkWidth:1672,artworkHeight:941,sourceScale:SCALE,
  projection:{origin:{x:1045,y:588.125},pixelsPerWorldUnit:24,pitch:Math.PI/4},footRadius:.20,speed:5.6,
  entryPixel:{...portals[0].arrival},routes,surfaces,solids,landmarks,portals,services:[],publicPrecincts:['mindfulness_pavilion','inversion_grove'],
  heightProfiles:{'sandsea-grade':SANDSEA_HEIGHT_PROFILE_NATIVE.map(([v,height])=>[v*SCALE,height])},

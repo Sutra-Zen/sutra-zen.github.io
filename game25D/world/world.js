@@ -10,8 +10,8 @@ import {storyStore} from '../../play/story/store.js?v=joy-walk-game-1';
 import {getLiveWorldProgress} from './progression.js?v=painted-world-1';
 import {WORLD25D_MANIFEST as manifest} from './manifest.js?v=painted-world-1';
 import {createWorldPainter} from './painter.js?v=wisdom-traversal-2';
-import {getWisdomEntryURL,selectWisdomEntry} from '../wisdom/routes.js?v=sand-sea-1';
-import {REGIONAL_LANDMARKS,getWorldRegionRedirect,getRegionURL} from '../regions.js?v=sand-sea-1';
+import {getWisdomEntryURL,selectWisdomEntry} from '../wisdom/routes.js?v=faith-fjord-1';
+import {REGIONAL_LANDMARKS,getWorldRegionRedirect,getRegionURL} from '../regions.js?v=faith-fjord-1';
 
 const $=s=>document.querySelector(s),stage=$('#world-stage'),host=$('#world-actor'),overview=$('#world-overview'),labels=$('#world-labels');
 const landmarkAccessCache=new Map();
@@ -24,7 +24,7 @@ const terrain=createWorldTerrain({isRegionOpen:id=>progress.canEnter(id),isGateO
 function lockForHandoff(){navigating=true;ready=false;stop();stage.inert=true;if(overview.open)overview.close();overview.inert=true;shell?.setVisible(false);}
 function delegateRequired(){const saved=store.get();if(!saved.completed.length&&!Number.isInteger(saved.positions?.['four-truths'])&&!TRAIN_SCENE_IDS.every(id=>storyStore.hasSeen(id))){lockForHandoff();location.replace('/game/?v=painted-world-game-1'+(TRAIN_SCENE_IDS.some(id=>storyStore.hasSeen(id))?'#opening':''));return true;}if(!progress.requiredEvent)return false;lockForHandoff();window.SutraZenGameMusic?.prepareNavigation?.();location.replace(MAINLINE_URL);return true;}
 function delegateRegionalScene(){const href=getWorldRegionRedirect(progress,location.search);if(!href)return false;lockForHandoff();window.SutraZenGameMusic?.prepareNavigation?.();location.replace(href);return true;}
-function updateWisdomAction(){$('#world-wisdom').disabled=!ready||navigating||!selectWisdomEntry(progress);$('#world-bamboo').disabled=!ready||navigating;$('#world-effort').disabled=!ready||navigating;$('#world-sandsea').disabled=!ready||navigating;}
+function updateWisdomAction(){$('#world-wisdom').disabled=!ready||navigating||!selectWisdomEntry(progress);$('#world-bamboo').disabled=!ready||navigating;$('#world-effort').disabled=!ready||navigating;$('#world-sandsea').disabled=!ready||navigating;$('#world-fjord').disabled=!ready||navigating;}
 setMapMode('25d');
 const joystick=createJoystick({host:$('#world-stick'),enabled:()=>ready&&!disposed&&!document.hidden&&!document.querySelector('dialog[open]'),onStart:()=>stage.focus({preventScroll:true}),label:'拖曳圓盤行走，拖得越遠走得越快。也可使用方向鍵或 W A S D。'});
 function stop(){keys.clear();joystick.stop();moving=false;}
@@ -48,6 +48,7 @@ $('#world-wisdom').addEventListener('click',()=>{if(!ready||navigating)return;pr
 $('#world-bamboo').addEventListener('click',()=>{if(!ready||navigating)return;progress=getLiveWorldProgress();if(delegateRequired())return;savePosition();lockForHandoff();window.SutraZenGameMusic?.prepareNavigation?.();location.assign(getRegionURL('bamboo'));});
 $('#world-effort').addEventListener('click',()=>{if(!ready||navigating)return;progress=getLiveWorldProgress();if(delegateRequired())return;savePosition();lockForHandoff();window.SutraZenGameMusic?.prepareNavigation?.();location.assign(getRegionURL('effort'));});
 $('#world-sandsea').addEventListener('click',()=>{if(!ready||navigating)return;progress=getLiveWorldProgress();if(delegateRequired())return;savePosition();lockForHandoff();window.SutraZenGameMusic?.prepareNavigation?.();location.assign(getRegionURL('sandsea'));});
+$('#world-fjord').addEventListener('click',()=>{if(!ready||navigating)return;progress=getLiveWorldProgress();if(delegateRequired())return;savePosition();lockForHandoff();window.SutraZenGameMusic?.prepareNavigation?.();location.assign(getRegionURL('fjord'));});
 let statusUntil=0;
 function toast(message){$('#world-status').textContent=message;$('#world-status').hidden=false;statusUntil=performance.now()+3200;}
 function travel(id){if(!ready||navigating||!progress.canEnter(id))return;const a=landmarkAccess(id);if(!a?.approach)return;stop();Object.assign(position,{x:a.approach.x,z:a.approach.z,y:a.approach.height??a.approach.y??terrain.heightAt(a.approach.x,a.approach.z)});select(id);traveller.reset(position);follow();placeActor();dirty=true;savePosition();overview.close();stage.focus({preventScroll:true});}

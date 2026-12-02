@@ -1,10 +1,10 @@
-import {startRegionScene} from '../region-scene.js?v=sand-sea-1';
-import {regionPortals,resolveRegionArrival,resolveRegionAutoDestination,rememberRegionVisit,REGION_WORLD_URL} from '../regions.js?v=sand-sea-1';
-import {SANDSEA_LANDMARKS,selectSandseaEntry} from './routes.js?v=sand-sea-1';
-import {SANDSEA_SCENE,createSandseaTerrain} from './terrain.js?v=sand-sea-1';
-import {SANDSEA_OCCLUDERS,occluderClipPath} from './occlusion.js?v=sand-sea-1';
+import {startRegionScene} from '../region-scene.js?v=faith-fjord-1';
+import {regionPortals,resolveRegionArrival,resolveRegionAutoDestination,rememberRegionVisit,REGION_WORLD_URL} from '../regions.js?v=faith-fjord-1';
+import {SANDSEA_LANDMARKS,selectSandseaEntry} from './routes.js?v=faith-fjord-1';
+import {SANDSEA_SCENE,createSandseaTerrain} from './terrain.js?v=faith-fjord-1';
+import {SANDSEA_OCCLUDERS,occluderClipPath} from './occlusion.js?v=faith-fjord-1';
 
-import {sandseaHeightAtNativeY} from './geography.js?v=sand-sea-1';
+import {sandseaHeightAtNativeY} from './geography.js?v=faith-fjord-1';
 import {renderSprite} from '../../play/city/modules/scene.js?v=joy-walk-game-1';
 import {storyStore} from '../../play/story/store.js?v=joy-walk-game-1';
 const S=SANDSEA_SCENE.sourceScale;
@@ -15,7 +15,7 @@ const companions=[['sloth','hindrance_sloth',758,520,72,70.5],['restlessness','h
 
 startRegionScene({
  regionId:'sandsea',
- title:'正念沙海',version:'sand-sea-1',apiName:'SutraZenSandsea',stateAttribute:'sandseaState',
+ title:'正念沙海',version:'faith-fjord-1',apiName:'SutraZenSandsea',stateAttribute:'sandseaState',
  positionKey:'sutrazen.play.sandsea-position.v1',scene:SANDSEA_SCENE,landmarks:SANDSEA_LANDMARKS,
  selectEntry:selectSandseaEntry,createTerrain:createSandseaTerrain,
  occluders:SANDSEA_OCCLUDERS,occluderClipPath,decorations:companions,

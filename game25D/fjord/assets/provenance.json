@@ -1,0 +1,37 @@
+{
+  "dateTaipei": "2026-12-02",
+  "status": "Author-approved Faith Fjord artwork integrated by byte-exact copy for the independent walkable regional implementation. Runtime, routes and publication are reviewed separately.",
+  "authorApproval": "Use the approved concept directly without regenerating or altering this artwork in this round.",
+  "source": {
+    "path": "/workspace/artifacts/sutrazen-faith-fjord-concept/faith-fjord-concept.png",
+    "sha256": "dedc7da18c780180577b47e34de538d279e8d7fd85602ee8a01e2c9e81867120",
+    "nativeSize": [
+      1672,
+      941
+    ],
+    "bytes": 3825644,
+    "preserved": true
+  },
+  "output": {
+    "path": "fjord-region.png",
+    "sha256": "dedc7da18c780180577b47e34de538d279e8d7fd85602ee8a01e2c9e81867120",
+    "nativeSize": [
+      1672,
+      941
+    ],
+    "bytes": 3825644,
+    "byteExactToApprovedSource": true
+  },
+  "operation": "Filesystem byte copy only; no image_gen call, crop, resize, upscale, painting, compositing or post-generation pixel changes in this round.",
+  "originalGenerationRecord": "faith-fjord-concept.provenance.json",
+  "originalPrompt": "faith-fjord-concept.prompt.txt",
+  "verification": [
+    "Pillow PNG decoding/verify passed.",
+    "Destination bytes and SHA-256 match the approved source exactly.",
+    "Original prompt and provenance copied byte-for-byte; original artifact files remain present."
+  ],
+  "limits": [
+    "Native1672x941 only; no 4K claim.",
+    "Artwork copy does not by itself prove walkability, geometry alignment, seam continuity, gameplay or browser/Safari performance."
+  ]
+}

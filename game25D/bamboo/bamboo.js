@@ -1,12 +1,12 @@
-import {startRegionScene} from '../region-scene.js?v=sand-sea-1';
-import {regionPortals,resolveRegionArrival,resolveRegionAutoDestination,rememberRegionVisit,REGION_WORLD_URL} from '../regions.js?v=sand-sea-1';
-import {BAMBOO_LANDMARKS,selectBambooEntry} from './routes.js?v=sand-sea-1';
-import {BAMBOO_SCENE,createBambooTerrain} from './terrain.js?v=sand-sea-1';
-import {BAMBOO_OCCLUDERS,occluderClipPath} from './occlusion.js?v=sand-sea-1';
+import {startRegionScene} from '../region-scene.js?v=faith-fjord-1';
+import {regionPortals,resolveRegionArrival,resolveRegionAutoDestination,rememberRegionVisit,REGION_WORLD_URL} from '../regions.js?v=faith-fjord-1';
+import {BAMBOO_LANDMARKS,selectBambooEntry} from './routes.js?v=faith-fjord-1';
+import {BAMBOO_SCENE,createBambooTerrain} from './terrain.js?v=faith-fjord-1';
+import {BAMBOO_OCCLUDERS,occluderClipPath} from './occlusion.js?v=faith-fjord-1';
 
 startRegionScene({
  regionId:'bamboo',
- title:'禪定竹林',version:'sand-sea-1',apiName:'SutraZenBamboo',stateAttribute:'bambooState',
+ title:'禪定竹林',version:'faith-fjord-1',apiName:'SutraZenBamboo',stateAttribute:'bambooState',
  positionKey:'sutrazen.play.bamboo-position.v1',scene:BAMBOO_SCENE,landmarks:BAMBOO_LANDMARKS,
  selectEntry:selectBambooEntry,createTerrain:createBambooTerrain,
  occluders:BAMBOO_OCCLUDERS,occluderClipPath,

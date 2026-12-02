@@ -12,7 +12,7 @@ const records = [
 export const BAMBOO_LANDMARKS = Object.freeze(records.map(([id, label, accessLandmarkId]) =>
   Object.freeze({id, label, accessLandmarkId, bookId:canonical.get(id).bookId})));
 export const BAMBOO_BOOK_IDS = Object.freeze(['anapana', 'iddhipada', 'four-jhanas']);
-export const BAMBOO_URL = new URL('./?v=sand-sea-1', import.meta.url).href;
+export const BAMBOO_URL = new URL('./?v=faith-fjord-1', import.meta.url).href;
 export const isBambooLandmark = id => BAMBOO_LANDMARKS.some(m => m.id === id);
 
 export function selectBambooEntry(progress, preferredId = null) {
