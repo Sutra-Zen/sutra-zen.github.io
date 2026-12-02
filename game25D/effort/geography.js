@@ -114,10 +114,10 @@ const portals=[
  // Inset interaction feet keep the kitten on the picture and off side UI.
  // The near-side east foot turns left/up toward its safe inland landing.
  portal('bamboo','禪定竹林','plains-main-road',1580,405,1430,395,true),
- portal('desert','正念沙海','plains-main-road',100,288,260,332,false),
+ portal('sandsea','正念沙海','plains-main-road',100,288,260,332,true),
  portal('peninsula','八正道半島・正定區','south-peninsula-road',885,913,825,830,false),
 ];
-const data={version:'region-continuity-1',width:2088.75,height:1176.25,artworkWidth:1671,artworkHeight:941,sourceScale:SCALE,
+const data={version:'sand-sea-1',width:2088.75,height:1176.25,artworkWidth:1671,artworkHeight:941,sourceScale:SCALE,
  projection:{origin:{x:1045,y:588.125},pixelsPerWorldUnit:24,pitch:Math.PI/4},footRadius:.20,speed:5.6,
  entryPixel:{...portals[0].arrival},routes,surfaces,solids,landmarks,portals,services:[],publicPrecincts:['effort_garden','wholesome_lake'],
  heightProfiles:{'plains-grade':EFFORT_HEIGHT_PROFILE_NATIVE.map(([v,height])=>[v*SCALE,height])},

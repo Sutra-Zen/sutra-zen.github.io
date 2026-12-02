@@ -8,7 +8,7 @@ import {TRAIN_SCENE_IDS} from '../play/opening/data.js?v=joy-walk-game-1';
 import {storyStore} from '../play/story/store.js?v=joy-walk-game-1';
 import {getLiveWorldProgress} from './world/progression.js?v=painted-world-1';
 import {createWisdomNavigation} from './wisdom/navigation.js?v=wisdom-traversal-2';
-import {createWaterShimmer} from './water-shimmer.js?v=region-continuity-1';
+import {createWaterShimmer} from './water-shimmer.js?v=sand-sea-1';
 import {getArrivalRegionYaw,getSavedRegionYaw} from './arrival-facing.js?v=region-continuity-1';
 import {createRegionControlLayout} from './region-controls-layout.js?v=region-continuity-1';
 import {getCoveredRegionView} from './region-camera.js?v=region-continuity-1';
@@ -28,7 +28,7 @@ let observedProgressSignature=progressSignature(progress);
 let selected=config.selectEntry(progress,params.get('landmark'))||WISDOM_LANDMARKS[0].id,mapSelected=selected,view={x:0,y:0,width:innerWidth,height:innerHeight,scale:1};
 const accessIdFor=id=>{const m=WISDOM_LANDMARKS.find(m=>m.id===id);return m?.accessLandmarkId||m?.alias||id;};
 const terrain=config.createTerrain({isRegionOpen:id=>progress.canEnter(accessIdFor(id)),isGateOpen:id=>progress.canEnter(accessIdFor(id))}),projection=createPaintedProjection(C.projection),position={...terrain.entry},keys=new Set(),labels=new Map(),occluders=[];
-const navigation=(config.createNavigation||createWisdomNavigation)(terrain);
+const navigation=(config.createNavigation||createWisdomNavigation)(terrain),decorations=[];
 const context=extra=>({terrain,progress,landmarks:WISDOM_LANDMARKS,portals,search:location.search,...extra});
 const entity=id=>WISDOM_LANDMARKS.find(m=>m.id===id)||portals.find(p=>p.id===id);
 const isPortal=id=>portals.some(p=>p.id===id);
@@ -94,7 +94,7 @@ function updateView(){
  world.style.transform='translate('+view.x+'px,'+view.y+'px) scale('+view.scale+')';
  traveller?.setDisplayScale(view.scale);controlLayout.update();placeLabels();
 }
-function placeActor(){const p=traveller.getProjectedFoot();actor.style.transform='translate('+p.x+'px,'+p.y+'px)';const actorDepth=position.z*projection.cos+position.y*projection.sin;for(const o of occluders){const foot=terrain.pixelToWorld(o.foot,o.height??0),depth=foot.z*projection.cos+foot.y*projection.sin;const front=actorDepth<depth;o.element.hidden=!front;o.element.dataset.depth=front?'front':'back';}}
+function placeActor(){const p=traveller.getProjectedFoot();actor.style.transform='translate('+p.x+'px,'+p.y+'px)';const actorDepth=position.z*projection.cos+position.y*projection.sin;for(const o of occluders){const foot=terrain.pixelToWorld(o.foot,o.height??0),depth=foot.z*projection.cos+foot.y*projection.sin;const front=actorDepth<depth;o.element.hidden=!front;o.element.dataset.depth=front?'front':'back';}for(const d of decorations)d.element.style.zIndex=actorDepth<d.depth?'4':'1';}
 function labelPoint(id){const p=projection.project(pointFor(id));return {...p,y:p.y-(isPortal(id)?110/Math.max(view.scale,.1):12)};}
 function placeLabels(){
  if(!labels.size)return;
@@ -128,7 +128,7 @@ function updatePlace(){
  if(available){const actionLabel=isPortal(selected)?enter.textContent:enter.textContent+'：'+m.label;enter.setAttribute('aria-label',actionLabel);enter.setAttribute('title',actionLabel);}
  if(visibilityChanged)updateView();
 }
-function updateDecorations(){for(const m of entities()){const p=labelPoint(m.id),a=logicalAccess(m.id),b=labels.get(m.id);if(!b)continue;b.style.left=p.x+'px';b.style.top=p.y+'px';b.className='wisdom-label'+(isPortal(m.id)?' wayfinding':'')+(m.kind==='service'?' service':'')+(a.canEnter?'':' locked')+(accessIdFor(m.id)===progress.currentLandmarkId?' current':'');b.textContent=a.revealed?displayLabel(m):'尚未揭曉';}}
+function updateDecorations(){for(const m of entities()){const p=labelPoint(m.id),a=logicalAccess(m.id),b=labels.get(m.id);if(!b)continue;b.style.left=p.x+'px';b.style.top=p.y+'px';b.className='wisdom-label'+(isPortal(m.id)?' wayfinding':'')+(m.kind==='service'?' service':'')+(a.canEnter?'':' locked')+(accessIdFor(m.id)===progress.currentLandmarkId?' current':'');b.textContent=a.revealed?displayLabel(m):'尚未揭曉';}for(const d of decorations)d.element.hidden=typeof d.visible==='function'?!d.visible(progress):false;}
 function toast(message){$('#wisdom-status').textContent=message;$('#wisdom-status').hidden=false;toastUntil=performance.now()+3000;}
 function destinationForNext(){
  if(config.resolveAutoDestination){const destination=config.resolveAutoDestination(context());return entity(destination?.id)?.kind==='service'?{type:'world',href:WORLD_URL}:destination;}
@@ -211,6 +211,13 @@ async function start(){
   const p=arrival.point;if(terrain.isWalkable(p.x,p.z,C.footRadius)){Object.assign(position,{x:p.x,z:p.z,y:terrain.heightAt(p.x,p.z)});initialYaw=getArrivalRegionYaw(terrain.portalAccess(params.get('entry')),position);autoOnReady=arrival.autoNext===true;arrivedViaPortal=true;}else Object.assign(position,terrain.entry);
   if(arrival.selected&&entity(arrival.selected))selected=arrival.selected;
  }else if(restored?.version===1&&Number.isFinite(restored.x)&&Number.isFinite(restored.z)&&terrain.isWalkable(restored.x,restored.z,C.footRadius)){Object.assign(position,{x:restored.x,z:restored.z,y:terrain.heightAt(restored.x,restored.z)});initialYaw=getSavedRegionYaw(restored);}
+ // Optional existing atlas actors are scenic only: no new story/progress state.
+ for(const d of config.decorations||[]){
+  const foot=terrain.pixelToWorld(d.foot,d.baseHeight??0),p=projection.project(foot),e=document.createElement('div');
+  e.className='region-companion';e.dataset.regionCompanion=d.id;e.setAttribute('aria-hidden','true');e.innerHTML=d.markup;
+  Object.assign(e.style,{left:p.x+'px',top:p.y+'px',width:d.width+'px',height:d.height+'px'});world.append(e);
+  decorations.push({...d,element:e,depth:foot.z*projection.cos+foot.y*projection.sin});
+ }
  for(const o of (config.occluders||[]).filter(o=>o.enabled!==false)){const e=document.createElement('div');e.className='wisdom-occluder';e.dataset.occluder=o.id;e.style.clipPath=config.occluderClipPath(o);if(o.opacity!==undefined)e.style.opacity=String(o.opacity);$('#wisdom-foreground').append(e);occluders.push({...o,element:e});}
  for(const m of entities()){const b=document.createElement('button');b.type='button';b.className='wisdom-label';b.addEventListener('click',()=>{stop();select(m.id);});$('#wisdom-labels').append(b);labels.set(m.id,b);}
  traveller=createPaintedTraveller(THREE,{host:actor,projection,heightAt:(x,z)=>terrain.heightAt(x,z)??position.y,initialPosition:position,initialYaw,phone:innerWidth<650,maxPixelRatio:2});traveller.element.addEventListener('webglcontextlost',e=>{e.preventDefault();if(!disposed)fail('小貓暫時無法顯示，請重新載入。');});

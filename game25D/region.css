@@ -21,3 +21,8 @@
 #wisdom-auto{left:auto;right:calc(12px + env(safe-area-inset-right));bottom:calc(80px + env(safe-area-inset-bottom))}
 @media(max-width:650px){#wisdom-auto{left:auto;right:calc(8px + env(safe-area-inset-right));bottom:calc(72px + env(safe-area-inset-bottom));width:150px;min-height:48px}}
 @media(max-height:500px) and (min-width:651px){#wisdom-auto{left:auto;right:calc(10px + env(safe-area-inset-right));bottom:calc(72px + env(safe-area-inset-bottom));width:176px;min-height:44px}}
+
+/* Optional atlas companions share the ground/depth, with no extra renderer. */
+.region-companion{position:absolute;transform:translate(-50%,-100%);pointer-events:none}
+.region-companion::before{content:"";position:absolute;left:16%;bottom:0;width:68%;height:12%;border-radius:50%;background:#463a2c38;filter:blur(3px)}
+.region-companion>svg{position:relative;display:block;width:100%;height:100%}

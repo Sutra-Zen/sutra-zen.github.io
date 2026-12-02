@@ -1,0 +1,51 @@
+{
+  "dateTaipei": "2026-12-02",
+  "status": "Production regional background based on author-approved v2; mirror-picture and baked-character cleanup only. Runtime geometry, masks and water sparkles are aligned independently.",
+  "source": {
+    "path": "/workspace/artifacts/sutrazen-sand-sea-concept/mindfulness-sand-sea-concept-v2.png",
+    "nativeSize": [
+      1672,
+      941
+    ],
+    "bytes": 3844283,
+    "sha256": "2f2edaacd9ae335ad880f8ff2aef4ba040cf8be5654f75c25977ef8d61969960"
+  },
+  "output": {
+    "path": "sand-sea-region.png",
+    "nativeSize": [
+      1672,
+      941
+    ],
+    "bytes": 3376207,
+    "sha256": "164bd2b81cb61c4deb2a1852655bb174459b3dfdc817d17bf25c5ac894b03fa2"
+  },
+  "generatedOriginal": "/workspace/generated_images/exec-98459af2-b5f8-4ce5-bf34-ff79704028ff.png",
+  "promptFile": "sand-sea-region.prompt.txt",
+  "operation": "image_gen edit of the approved existing full painting. Original PNG copied without pixel manipulation, resizing, upsampling, cropping or external compositing.",
+  "visualInspection": [
+    "Exactly four antique oval mirrors remain in their original approximate footprints and viewing angles. All faces are abstract misty silver-bronze surfaces without cats, plants, food, buildings or other figurative reflections.",
+    "Fish, crown and rose frame motifs replaced with abstract nonfigurative bronze scrollwork/beading/geometric carving.",
+    "Baked sleepy sloth and purple restless creature removed; their small roadside areas contain matching natural stones, sand and low grass.",
+    "Central date-palm oasis, real turquoise spring, pavilion, broad left-right stone avenue and both frame-edge exits retained. No bottom portal/stairs, text, UI or baked playable character."
+  ],
+  "approximateNativeRoadExits": {
+    "westFrameCenter": [
+      0,
+      411
+    ],
+    "eastFrameCenter": [
+      1672,
+      579
+    ]
+  },
+  "verification": [
+    "Local PNG decodes and passes Pillow verify().",
+    "Native dimensions, byte count and SHA-256 checked.",
+    "Approved v2 source SHA-256 unchanged.",
+    "Full generated image visually inspected; no browser/GPU testing performed by artwork agent."
+  ],
+  "limits": [
+    "Generated editing preserves the overall composition but does not guarantee pixel-exact agreement elsewhere in the painting. Align runtime routes, collision, foreground masks and water areas against this final file.",
+    "Native 1672 by 941 artwork only; no 4K or upscaling claim."
+  ]
+}

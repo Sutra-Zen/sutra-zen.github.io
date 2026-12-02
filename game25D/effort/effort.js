@@ -1,12 +1,12 @@
-import {startRegionScene} from '../region-scene.js?v=region-continuity-1';
-import {regionPortals,resolveRegionArrival,resolveRegionAutoDestination,rememberRegionVisit,REGION_WORLD_URL} from '../regions.js?v=region-continuity-1';
-import {EFFORT_LANDMARKS,selectEffortEntry} from './routes.js?v=region-continuity-1';
-import {EFFORT_SCENE,createEffortTerrain} from './terrain.js?v=region-continuity-1';
-import {EFFORT_OCCLUDERS,occluderClipPath} from './occlusion.js?v=region-continuity-1';
+import {startRegionScene} from '../region-scene.js?v=sand-sea-1';
+import {regionPortals,resolveRegionArrival,resolveRegionAutoDestination,rememberRegionVisit,REGION_WORLD_URL} from '../regions.js?v=sand-sea-1';
+import {EFFORT_LANDMARKS,selectEffortEntry} from './routes.js?v=sand-sea-1';
+import {EFFORT_SCENE,createEffortTerrain} from './terrain.js?v=sand-sea-1';
+import {EFFORT_OCCLUDERS,occluderClipPath} from './occlusion.js?v=sand-sea-1';
 
 startRegionScene({
  regionId:'effort',
- title:'精進平原',version:'region-continuity-1',apiName:'SutraZenEffort',stateAttribute:'effortState',
+ title:'精進平原',version:'sand-sea-1',apiName:'SutraZenEffort',stateAttribute:'effortState',
  positionKey:'sutrazen.play.effort-position.v1',scene:EFFORT_SCENE,landmarks:EFFORT_LANDMARKS,
  selectEntry:selectEffortEntry,createTerrain:createEffortTerrain,
  occluders:EFFORT_OCCLUDERS,occluderClipPath,
