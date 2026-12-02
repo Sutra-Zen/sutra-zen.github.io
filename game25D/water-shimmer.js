@@ -1,43 +1,85 @@
-// Small, intermittent highlights on the two regional paintings. No scene,
+// Soft, visible water highlights on the three regional paintings. No scene,
 // animation loop, timers, reading state or save writes are created here.
-const STYLE_URL=new URL('./water-shimmer.css?v=bamboo-water-ui-1',import.meta.url).href;
+const STYLE_URL=new URL('./water-shimmer.css?v=effort-plains-1',import.meta.url).href;
 const REGIONS={
- wisdom:{width:1964,height:801,areas:[
-  {id:'inner-lake',count:16,polygon:[[360,270],[700,260],[760,285],[735,315],[805,345],[850,365],[855,420],[810,445],[735,455],[650,445],[600,430],[540,425],[490,430],[450,430],[410,410],[380,380],[350,340]],exclude:[[[575,309],[628,302],[672,306],[714,304],[742,319],[737,342],[696,350],[657,341],[615,335],[575,325]],[[324,376],[377,369],[424,372],[462,386],[489,402],[474,416],[434,411],[390,402],[348,400]],[[780,361],[811,354],[850,357],[876,371],[884,390],[849,399],[807,392],[780,377]],[[432,439],[494,426],[538,418],[572,424],[601,448],[600,486],[559,508],[491,502],[441,471]],[[754,252],[813,249],[855,273],[857,300],[829,316],[775,316],[741,299]]]},
-  {id:'open-sea',count:4,polygon:[[1855,325],[1964,305],[1964,790],[1830,790],[1825,698],[1842,620],[1830,552],[1850,478],[1835,407]],exclude:[]},
+ wisdom:{width:1964,height:801,seed:371241,areas:[
+  {id:'main-lake',count:28,polygon:[[360,270],[700,260],[760,285],[735,315],[805,345],[850,365],[855,420],[810,445],[735,455],[650,445],[600,430],[540,425],[490,430],[450,430],[410,410],[380,380],[350,340]],exclude:[[[315,264],[397,268],[414,283],[409,299],[373,303],[349,323],[325,327]],[[575,309],[628,302],[672,306],[714,304],[742,319],[737,342],[696,350],[657,341],[615,335],[575,325]],[[324,376],[377,369],[424,372],[462,386],[489,402],[474,416],[434,411],[390,402],[348,400]],[[780,361],[811,354],[850,357],[876,371],[884,390],[849,399],[807,392],[780,377]],[[432,439],[494,426],[538,418],[572,424],[601,448],[600,486],[559,508],[491,502],[441,471]],[[754,252],[813,249],[855,273],[857,300],[829,316],[775,316],[741,299]],[[545,390],[720,390],[720,590],[545,590]]]},
+  {id:'north-lake',count:5,polygon:[[380,236],[530,233],[680,236],[742,244],[700,264],[530,258],[400,262]],exclude:[[[438,242],[466,242],[467,254],[439,254]]]},
+  {id:'east-lake',count:5,polygon:[[817,432],[861,418],[917,427],[926,444],[912,468],[881,490],[842,513],[798,518],[795,499],[810,473]],exclude:[[[844,478],[872,478],[891,487],[886,503],[858,506],[842,494]],[[895,416],[950,416],[955,480],[910,500],[880,485],[896,466]],[[852,448],[895,447],[913,463],[899,484],[854,480],[838,470]]]},
+  {id:'falls-west',count:2,type:'fall',polygon:[[421,62],[435,62],[434,148],[424,163],[412,158],[408,142],[415,116]]},
+  {id:'falls-west-terrace',count:2,type:'fall',polygon:[[524,91],[541,90],[539,108],[531,114],[521,109]]},
+  {id:'falls-west-lower',count:2,type:'fall',polygon:[[509,148],[527,144],[533,155],[529,174],[515,176],[506,165]]},
+  {id:'falls-central-upper',count:2,type:'fall',polygon:[[632,95],[643,96],[644,111],[637,125],[628,126],[624,115]]},
+  {id:'falls-central-lower',count:2,type:'fall',polygon:[[630,141],[646,140],[638,172],[624,181],[616,173],[621,160]]},
+  {id:'falls-main',count:4,type:'fall',polygon:[[737,79],[775,76],[778,95],[768,126],[759,155],[744,171],[730,165],[731,141]]},
+  {id:'falls-east-terrace',count:2,type:'fall',polygon:[[849,126],[862,125],[864,142],[858,150],[845,149],[842,138]]},
+  {id:'falls-east',count:2,type:'fall',polygon:[[938,98],[952,93],[954,144],[947,169],[936,164],[934,138]]},
+  {id:'fountain-water',count:3,minWidth:8,maxWidth:14,starRate:0,spacing:10,polygon:[[1091,295],[1105,289],[1120,289],[1134,294],[1137,301],[1127,305],[1109,305],[1093,302]],exclude:[[[1106,287],[1118,287],[1119,305],[1108,306]]]},
+  {id:'open-sea',count:12,polygon:[[1855,325],[1964,305],[1964,790],[1830,790],[1825,698],[1842,620],[1830,552],[1850,478],[1835,407]],exclude:[[[1827,532],[1850,523],[1880,532],[1888,550],[1873,559],[1844,560],[1825,549]]]},
+  {id:'west-shore-lake',count:2,minWidth:10,maxWidth:19,starRate:0,spacing:14,polygon:[[264,371],[290,372],[312,377],[333,377],[337,384],[315,389],[291,388],[268,381]]},
+  {id:'south-shore-lake',count:3,minWidth:11,maxWidth:21,starRate:0,polygon:[[402,456],[425,449],[449,448],[452,461],[443,480],[446,492],[425,497],[410,491],[402,477]]},
  ]},
- bamboo:{width:1672,height:941,areas:[
-  {id:'upper-stream',count:2,anchors:[[710,323,6],[734,320,6]],polygon:[[695,314],[746,310],[743,326],[735,338],[716,338],[698,331]],exclude:[]},
-  {id:'middle-stream',count:5,polygon:[[624,469],[654,462],[682,479],[704,505],[709,531],[723,553],[709,569],[683,552],[657,540],[625,517],[612,497]],exclude:[[[628,475],[651,469],[664,478],[660,491],[640,494],[626,485]]]},
-  {id:'lower-pool',count:6,polygon:[[380,768],[435,760],[500,742],[575,741],[636,720],[668,725],[685,746],[661,772],[625,794],[605,817],[566,840],[516,859],[465,872],[411,884],[363,883],[334,872],[348,844],[367,810]],exclude:[[[264,645],[320,636],[420,658],[495,697],[501,724],[472,741],[418,743],[354,729],[303,708],[273,684]],[[233,794],[300,795],[351,828],[329,861],[269,857],[231,831]],[[401,802],[456,793],[489,803],[477,829],[441,838],[413,824]],[[568,818],[608,791],[652,778],[700,790],[731,820],[729,856],[691,877],[639,890],[595,873],[570,849]],[[503,773],[521,766],[535,773],[531,785],[512,790],[501,782]]]},
-  {id:'right-upper-cascade',count:1,anchors:[[1338,308,5.5]],polygon:[[1324,301],[1350,302],[1363,307],[1354,314],[1330,315],[1319,310]],exclude:[]},
-  {id:'right-lower-cascade',count:2,anchors:[[1242,473,6],[1262,473,6]],polygon:[[1229,466],[1264,465],[1274,470],[1269,481],[1247,485],[1229,479]],exclude:[]},
+ bamboo:{width:1672,height:941,seed:624130,areas:[
+  {id:'upper-left-stream',count:5,minWidth:9,maxWidth:17,starRate:0,spacing:12,polygon:[[682,296],[718,291],[751,300],[746,315],[738,329],[729,336],[708,334],[685,323]]},
+  {id:'middle-stream',count:9,minWidth:12,maxWidth:22,polygon:[[615,449],[646,443],[676,456],[685,478],[704,505],[709,531],[723,553],[709,569],[683,552],[657,540],[625,517],[605,493]],exclude:[[[628,475],[651,469],[664,478],[660,491],[640,494],[626,485]]]},
+  {id:'lower-pool',count:19,polygon:[[320,743],[376,754],[435,749],[500,739],[575,735],[636,715],[676,722],[695,743],[661,772],[625,794],[605,817],[566,840],[516,859],[465,872],[411,892],[363,899],[319,883],[294,867],[310,839],[322,807]],exclude:[[[264,645],[320,636],[420,658],[495,697],[501,724],[472,741],[418,743],[354,729],[303,708],[273,684]],[[233,794],[300,795],[351,828],[329,861],[269,857],[231,831]],[[401,802],[456,793],[489,803],[477,829],[441,838],[413,824]],[[568,818],[608,791],[652,778],[700,790],[731,820],[729,856],[691,877],[639,890],[595,873],[570,849]],[[503,773],[521,766],[535,773],[531,785],[512,790],[501,782]]]},
+  {id:'lower-main-pool',count:7,minWidth:12,maxWidth:24,polygon:[[465,634],[530,635],[575,644],[599,665],[612,690],[595,713],[555,726],[517,714],[506,697],[481,683]],exclude:[[[531,617],[566,617],[567,654],[547,668],[536,656]]]},
+  {id:'lower-left-water',count:4,minWidth:10,maxWidth:18,starRate:0,spacing:12,polygon:[[251,861],[282,858],[289,874],[282,895],[270,903],[258,886]]},
+  {id:'right-upper-pool',count:3,minWidth:10,maxWidth:18,starRate:0,spacing:12,polygon:[[1324,301],[1350,302],[1363,307],[1354,314],[1330,315],[1319,310]]},
+  {id:'right-upper-fall',count:2,type:'fall',polygon:[[1301,266],[1314,270],[1319,286],[1315,295],[1305,292],[1300,280]]},
+  {id:'right-middle-fall',count:2,type:'fall',polygon:[[1320,329],[1330,327],[1333,341],[1328,350],[1318,346],[1317,337]]},
+  {id:'right-lower-fall',count:3,type:'fall',polygon:[[1244,437],[1260,435],[1265,446],[1261,459],[1251,466],[1242,458]]},
+  {id:'right-lower-pool',count:4,minWidth:10,maxWidth:19,starRate:0,spacing:12,polygon:[[1229,466],[1264,465],[1274,470],[1269,481],[1247,485],[1229,479]]},
+  {id:'right-low-water',count:4,minWidth:10,maxWidth:20,polygon:[[1199,500],[1224,497],[1258,503],[1277,515],[1270,529],[1237,535],[1206,526],[1189,514]],exclude:[[[1202,518],[1222,514],[1236,522],[1229,534],[1210,533]]]},
+ ]},
+ effort:{width:1672,height:941,seed:837153,areas:[
+  {id:'west-upper-creek',count:5,minWidth:9,maxWidth:16,starRate:0,polygon:[[203,435],[224,424],[259,421],[279,425],[277,440],[256,452],[231,464],[211,465],[193,455]]},
+  {id:'west-middle-creek',count:6,minWidth:9,maxWidth:17,starRate:0,polygon:[[200,490],[221,493],[229,518],[227,543],[219,567],[206,586],[188,594],[177,586],[189,564],[191,536],[194,515]],exclude:[[[222,510],[251,511],[264,541],[252,568],[227,568],[211,551],[213,530]]]},
+  {id:'west-wide-bend',count:7,minWidth:12,maxWidth:23,polygon:[[23,611],[66,612],[106,607],[154,602],[196,590],[216,603],[207,623],[174,639],[129,643],[91,635],[46,637],[22,630]]},
+  {id:'west-lower-channel',count:4,minWidth:10,maxWidth:18,starRate:0,polygon:[[174,670],[195,663],[221,670],[236,687],[244,716],[228,733],[207,729],[191,707],[179,694]]},
+  {id:'west-bridge-pool',count:7,minWidth:12,maxWidth:22,polygon:[[300,733],[334,730],[353,737],[365,750],[389,750],[412,742],[452,748],[468,770],[498,774],[529,765],[556,769],[570,789],[547,811],[498,810],[459,796],[417,794],[399,780],[360,775],[334,767],[308,760]],exclude:[[[350,728],[383,724],[410,744],[406,765],[377,774],[351,758]],[[469,733],[496,729],[516,746],[518,765],[495,774],[475,767]],[[283,725],[314,721],[350,731],[367,746],[358,770],[330,773],[297,756]]]},
+  {id:'west-warm-pond',count:3,minWidth:9,maxWidth:16,starRate:0,spacing:12,polygon:[[324,457],[348,449],[377,450],[399,458],[397,469],[372,475],[345,470],[325,466]]},
+  {id:'east-upper-creek',count:6,minWidth:12,maxWidth:23,polygon:[[1540,491],[1576,491],[1627,502],[1630,519],[1610,537],[1573,544],[1539,551],[1509,539],[1512,520],[1533,511]],exclude:[[[1502,521],[1523,514],[1543,523],[1548,539],[1535,549],[1515,544]]]},
+  {id:'east-warm-pond',count:3,minWidth:9,maxWidth:16,starRate:0,spacing:12,polygon:[[1370,499],[1398,492],[1435,498],[1456,509],[1437,517],[1401,516],[1376,510]]},
+  {id:'east-pond-fall',count:2,type:'fall',polygon:[[1415,535],[1428,536],[1437,554],[1432,564],[1420,559],[1414,546]]},
+  {id:'east-middle-creek',count:7,minWidth:12,maxWidth:23,polygon:[[1371,576],[1407,566],[1463,569],[1514,561],[1544,567],[1557,585],[1540,600],[1507,608],[1469,616],[1430,627],[1401,630],[1378,614],[1358,602]]},
+  {id:'east-bridge-pool',count:8,minWidth:12,maxWidth:23,polygon:[[1074,748],[1099,740],[1130,750],[1155,750],[1178,739],[1232,736],[1270,730],[1294,739],[1296,759],[1328,761],[1349,774],[1330,786],[1282,797],[1237,795],[1199,802],[1162,809],[1130,804],[1100,793],[1085,776]],exclude:[[[1100,771],[1130,762],[1170,774],[1180,784],[1164,792],[1120,792]],[[1070,738],[1094,735],[1110,748],[1118,764],[1108,775],[1089,774],[1076,761]]]},
+  {id:'east-lower-river',count:4,minWidth:10,maxWidth:20,starRate:0,spacing:14,polygon:[[1348,758],[1380,751],[1420,751],[1451,759],[1445,770],[1400,774],[1360,772],[1342,765]]},
  ]},
 };
 function freeze(value){if(value&&typeof value==='object'&&!Object.isFrozen(value)){Object.freeze(value);for(const child of Object.values(value))freeze(child);}return value;}
 freeze(REGIONS);
 function inside(p,polygon){let yes=false;for(let i=0,j=polygon.length-1;i<polygon.length;j=i++){const a=polygon[i],b=polygon[j];if((a[1]>p.y)!==(b[1]>p.y)&&p.x<(b[0]-a[0])*(p.y-a[1])/(b[1]-a[1])+a[0])yes=!yes;}return yes;}
-function edgeDistance(p,polygon){let min=Infinity;for(let i=0;i<polygon.length;i++){const a=polygon[i],b=polygon[(i+1)%polygon.length],dx=b[0]-a[0],dy=b[1]-a[1],length=dx*dx+dy*dy,t=length?Math.max(0,Math.min(1,((p.x-a[0])*dx+(p.y-a[1])*dy)/length)):0;min=Math.min(min,Math.hypot(p.x-a[0]-dx*t,p.y-a[1]-dy*t));}return min;}
-// The enclosing circle includes every corner at the largest animated scale,
-// plus one native pixel for antialiasing. Thus no highlight can cross a shore
-// or excluded boat/leaf/rock edge, without a large animated clipping surface.
-function fits(p,area){return inside(p,area.polygon)&&edgeDistance(p,area.polygon)>=p.radius&&!(area.exclude||[]).some(hole=>inside(p,hole)||edgeDistance(p,hole)<p.radius);}
+function segmentHitsBox(a,b,p){
+ let lo=0,hi=1;for(const [index,center,extent]of [[0,p.x,p.extentX],[1,p.y,p.extentY]]){const delta=b[index]-a[index],min=center-extent,max=center+extent;if(Math.abs(delta)<1e-10){if(a[index]<min||a[index]>max)return false;}else{let near=(min-a[index])/delta,far=(max-a[index])/delta;if(near>far)[near,far]=[far,near];lo=Math.max(lo,near);hi=Math.min(hi,far);if(lo>hi)return false;}}return true;
+}
+function edgesHitBox(p,polygon){return polygon.some((a,i)=>segmentHitsBox(a,polygon[(i+1)%polygon.length],p));}
+// Exact maximum animated rectangles (plus one native pixel of antialiasing)
+// fit the painted water and miss all excluded edges. A long thin reflection
+// can therefore fit a narrow creek without a large clipping/rendering layer.
+function fits(p,area){const corners=[[-1,-1],[1,-1],[1,1],[-1,1]].map(([x,y])=>({x:p.x+x*p.extentX,y:p.y+y*p.extentY}));return inside(p,area.polygon)&&corners.every(c=>inside(c,area.polygon))&&!edgesHitBox(p,area.polygon)&&!(area.exclude||[]).some(hole=>inside(p,hole)||corners.some(c=>inside(c,hole))||edgesHitBox(p,hole));}
+
 function random(seed){let value=seed>>>0;return()=>{value=(Math.imul(value,1664525)+1013904223)>>>0;return value/4294967296;};}
 const layouts=new Map();
 function layoutFor(region){
  if(layouts.has(region))return layouts.get(region);
  const data=Object.hasOwn(REGIONS,region)?REGIONS[region]:null;if(!data)return null;
- const rand=random(region==='wisdom'?371241:624130),points=[];
+ const rand=random(data.seed),points=[];
  for(const area of data.areas){
   const xs=area.polygon.map(p=>p[0]),ys=area.polygon.map(p=>p[1]),minX=Math.min(...xs),maxX=Math.max(...xs),minY=Math.min(...ys),maxY=Math.max(...ys);let accepted=0;
-  function addPoint(x,y,size){
-   const p={area:area.id,x,y,size,radius:size*Math.SQRT2*.5*1.12+1};
-   if(!fits(p,area)||points.some(q=>Math.hypot(p.x-q.x,p.y-q.y)<Math.max(20,p.radius+q.radius+8)))return false;
-   p.duration=5600+rand()*4000;p.delay=-rand()*p.duration;p.strength=.4+rand()*.22;points.push(p);accepted++;return true;
+  function addPoint(x,y,type,width,height){
+   const extentX=width*.5*1.12+1,extentY=height*.5*1.12+1,p={area:area.id,x,y,type,width,height,size:Math.max(width,height),extentX,extentY,radius:Math.hypot(extentX,extentY)};
+   if(!fits(p,area)||points.some(q=>Math.hypot(p.x-q.x,p.y-q.y)<(area.spacing??16)))return false;
+   p.duration=3400+rand()*2700;p.delay=-rand()*p.duration;p.strength=.76+rand()*.22;points.push(p);accepted++;return true;
   }
-  for(const anchor of area.anchors||[])if(accepted<area.count)addPoint(...anchor);
-  for(let attempt=0;attempt<3000&&accepted<area.count;attempt++)addPoint(minX+rand()*(maxX-minX),minY+rand()*(maxY-minY),5.5+rand()*4.5);
+  for(let attempt=0;attempt<4000&&accepted<area.count;attempt++){
+   const type=area.type==='fall'?'fall':rand()<(area.starRate??.18)?'star':'ripple';
+   const width=type==='fall'?2.4+rand()*1.8:type==='star'?8+rand()*4.5:(area.minWidth??14)+rand()*((area.maxWidth??28)-(area.minWidth??14));
+   const height=type==='fall'?10+rand()*9:type==='star'?width:2.2+rand()*1.5;
+   addPoint(minX+rand()*(maxX-minX),minY+rand()*(maxY-minY),type,width,height);
+  }
  }
+
  const layout=freeze({...data,points});layouts.set(region,layout);return layout;
 }
 const noEffect=(region,reason)=>Object.freeze({destroy(){},setPaused(){},inspect:()=>({region,particleCount:0,areaCount:0,active:false,paused:true,reducedMotion:false,hidden:true,destroyed:false,reason,positions:[]})});
@@ -50,16 +92,17 @@ export function createWaterShimmer({host,scene,region}={}){
  if(!(Number.isFinite(scale)&&scale>0&&width===layout.width&&height===layout.height&&scene.width===width*scale&&scene.height===height*scale))return noEffect(region,'scene-size');
  if(![...doc.querySelectorAll('link[data-water-shimmer-style]')].some(link=>link.href===STYLE_URL)){const link=doc.createElement('link');link.rel='stylesheet';link.href=STYLE_URL;link.dataset.waterShimmerStyle='';doc.head?.append(link);}
  const root=doc.createElement('div');root.className='sz-water-shimmer';root.dataset.waterRegion=region;root.setAttribute('aria-hidden','true');root.setAttribute('role','presentation');
- for(const point of layout.points){const glint=doc.createElement('span');glint.className='sz-water-glint';glint.style.left=point.x/layout.width*100+'%';glint.style.top=point.y/layout.height*100+'%';glint.style.width=point.size*scale+'px';glint.style.height=point.size*scale+'px';glint.style.setProperty('--glint-duration',point.duration+'ms');glint.style.setProperty('--glint-delay',point.delay+'ms');glint.style.setProperty('--glint-strength',String(point.strength));root.append(glint);}
+ for(const point of layout.points){const glint=doc.createElement('span');glint.className='sz-water-glint is-'+point.type;glint.style.left=point.x/layout.width*100+'%';glint.style.top=point.y/layout.height*100+'%';glint.style.width=point.width*scale+'px';glint.style.height=point.height*scale+'px';glint.style.setProperty('--glint-duration',point.duration+'ms');glint.style.setProperty('--glint-delay',point.delay+'ms');glint.style.setProperty('--glint-strength',String(point.strength));root.append(glint);}
  host.append(root);
- const media=doc.defaultView?.matchMedia?.('(prefers-reduced-motion: reduce)');let destroyed=false,requestedPause=false,paused=null,reduced=false;
- function sync(){if(destroyed)return;reduced=Boolean(media?.matches);const next=requestedPause||Boolean(doc.hidden)||reduced;root.hidden=Boolean(doc.hidden)||reduced;if(next!==paused){paused=next;root.classList.toggle('is-paused',paused);}}
+ const media=doc.defaultView?.matchMedia?.('(prefers-reduced-motion: reduce)');let destroyed=false,requestedPause=false,paused=null,reduced=Boolean(media?.matches);
+ function sync(){if(destroyed)return;const next=requestedPause||Boolean(doc.hidden)||reduced;root.hidden=Boolean(doc.hidden)||reduced;if(next!==paused){paused=next;root.classList.toggle('is-paused',paused);}}
+ function motionChange(event){reduced=typeof event?.matches==='boolean'?event.matches:Boolean(media?.matches);sync();}
  doc.addEventListener('visibilitychange',sync);
- if(media?.addEventListener)media.addEventListener('change',sync);else media?.addListener?.(sync);
+ if(media?.addEventListener)media.addEventListener('change',motionChange);else media?.addListener?.(motionChange);
  sync();
  return Object.freeze({
   setPaused(value){if(destroyed)return;const next=Boolean(value);if(next!==requestedPause){requestedPause=next;sync();}},
-  destroy(){if(destroyed)return;destroyed=true;doc.removeEventListener('visibilitychange',sync);if(media?.removeEventListener)media.removeEventListener('change',sync);else media?.removeListener?.(sync);root.remove();},
+  destroy(){if(destroyed)return;destroyed=true;doc.removeEventListener('visibilitychange',sync);if(media?.removeEventListener)media.removeEventListener('change',motionChange);else media?.removeListener?.(motionChange);root.remove();},
   inspect(){return{region,particleCount:destroyed?0:layout.points.length,areaCount:layout.areas.length,active:!destroyed&&!paused,paused:destroyed||Boolean(paused),reducedMotion:reduced,hidden:destroyed||root.hidden,destroyed,nativeSize:[layout.width,layout.height],positions:destroyed?[]:layout.points,waterAreas:layout.areas,animationOwner:'CSS opacity and transform only; no loop or timer'};},
  });
 }

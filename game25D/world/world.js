@@ -10,21 +10,21 @@ import {storyStore} from '../../play/story/store.js?v=joy-walk-game-1';
 import {getLiveWorldProgress} from './progression.js?v=painted-world-1';
 import {WORLD25D_MANIFEST as manifest} from './manifest.js?v=painted-world-1';
 import {createWorldPainter} from './painter.js?v=wisdom-traversal-2';
-import {getWisdomEntryURL,selectWisdomEntry} from '../wisdom/routes.js?v=bamboo-water-ui-1';
-import {REGIONAL_LANDMARKS,getWorldRegionRedirect,getRegionURL} from '../regions.js?v=bamboo-water-ui-1';
+import {getWisdomEntryURL,selectWisdomEntry} from '../wisdom/routes.js?v=effort-plains-1';
+import {REGIONAL_LANDMARKS,getWorldRegionRedirect,getRegionURL} from '../regions.js?v=effort-plains-1';
 
 const $=s=>document.querySelector(s),stage=$('#world-stage'),host=$('#world-actor'),overview=$('#world-overview'),labels=$('#world-labels');
 const landmarkAccessCache=new Map();
 function landmarkAccess(id){if(!landmarkAccessCache.has(id))landmarkAccessCache.set(id,terrain.landmarkAccess(id));return landmarkAccessCache.get(id);}
 const POSITION_KEY='sutrazen.play.painted-position.v1';
-const wisdomNames=new Map(REGIONAL_LANDMARKS.map(m=>[m.id,m.label]));
+const wisdomNames=new Map(REGIONAL_LANDMARKS.filter(m=>m.id!=='wholesome_lake').map(m=>[m.id,m.label]));
 let navigating=false;
 let progress=getLiveWorldProgress(),position={x:51.2,z:21,y:0},modules=[],selected=progress.currentLandmarkId||'truth_wheel_ruin',mapSelected=selected,traveller,painter,shell,ready=false,disposed=false,lastTime=0,totalDistance=0,moving=false,blocked=false,frame=0,dirty=true,view={x:0,y:0,scale:innerWidth<650?.88:1,width:innerWidth,height:innerHeight};
 const terrain=createWorldTerrain({isRegionOpen:id=>progress.canEnter(id),isGateOpen:id=>progress.isGateOpen(id)}),projection=createPaintedProjection(WORLD_PROJECTION),keys=new Set(),labelEntries=new Map();
 function lockForHandoff(){navigating=true;ready=false;stop();stage.inert=true;if(overview.open)overview.close();overview.inert=true;shell?.setVisible(false);}
 function delegateRequired(){const saved=store.get();if(!saved.completed.length&&!Number.isInteger(saved.positions?.['four-truths'])&&!TRAIN_SCENE_IDS.every(id=>storyStore.hasSeen(id))){lockForHandoff();location.replace('/game/?v=painted-world-game-1'+(TRAIN_SCENE_IDS.some(id=>storyStore.hasSeen(id))?'#opening':''));return true;}if(!progress.requiredEvent)return false;lockForHandoff();window.SutraZenGameMusic?.prepareNavigation?.();location.replace(MAINLINE_URL);return true;}
 function delegateRegionalScene(){const href=getWorldRegionRedirect(progress,location.search);if(!href)return false;lockForHandoff();window.SutraZenGameMusic?.prepareNavigation?.();location.replace(href);return true;}
-function updateWisdomAction(){$('#world-wisdom').disabled=!ready||navigating||!selectWisdomEntry(progress);$('#world-bamboo').disabled=!ready||navigating;}
+function updateWisdomAction(){$('#world-wisdom').disabled=!ready||navigating||!selectWisdomEntry(progress);$('#world-bamboo').disabled=!ready||navigating;$('#world-effort').disabled=!ready||navigating;}
 setMapMode('25d');
 const joystick=createJoystick({host:$('#world-stick'),enabled:()=>ready&&!disposed&&!document.hidden&&!document.querySelector('dialog[open]'),onStart:()=>stage.focus({preventScroll:true}),label:'拖曳圓盤行走，拖得越遠走得越快。也可使用方向鍵或 W A S D。'});
 function stop(){keys.clear();joystick.stop();moving=false;}
@@ -46,6 +46,7 @@ function updatePlace(){const m=modules.find(m=>m.id===selected);if(!m)return;con
 $('#world-enter').addEventListener('click',()=>{if(!ready||navigating)return;stop();progress=getLiveWorldProgress();if(delegateRequired()||!near(selected)||!progress.canEnter(selected))return;const m=modules.find(m=>m.id===selected);if(!m?.bookId)return;savePosition();window.SutraZenGameMusic?.prepareNavigation?.();location.assign(journeyFor(m.bookId).href);});
 $('#world-wisdom').addEventListener('click',()=>{if(!ready||navigating)return;progress=getLiveWorldProgress();if(delegateRequired())return;const id=selectWisdomEntry(progress);if(!id)return;savePosition();lockForHandoff();window.SutraZenGameMusic?.prepareNavigation?.();location.assign(getWisdomEntryURL(id));});
 $('#world-bamboo').addEventListener('click',()=>{if(!ready||navigating)return;progress=getLiveWorldProgress();if(delegateRequired())return;savePosition();lockForHandoff();window.SutraZenGameMusic?.prepareNavigation?.();location.assign(getRegionURL('bamboo'));});
+$('#world-effort').addEventListener('click',()=>{if(!ready||navigating)return;progress=getLiveWorldProgress();if(delegateRequired())return;savePosition();lockForHandoff();window.SutraZenGameMusic?.prepareNavigation?.();location.assign(getRegionURL('effort'));});
 let statusUntil=0;
 function toast(message){$('#world-status').textContent=message;$('#world-status').hidden=false;statusUntil=performance.now()+3200;}
 function travel(id){if(!ready||navigating||!progress.canEnter(id))return;const a=landmarkAccess(id);if(!a?.approach)return;stop();Object.assign(position,{x:a.approach.x,z:a.approach.z,y:a.approach.height??a.approach.y??terrain.heightAt(a.approach.x,a.approach.z)});select(id);traveller.reset(position);follow();placeActor();dirty=true;savePosition();overview.close();stage.focus({preventScroll:true});}

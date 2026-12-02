@@ -1,0 +1,37 @@
+{
+  "dateTaipei": "2026-12-02",
+  "status": "Author-approved v2 integrated byte-for-byte; no new image generation.",
+  "source": {
+    "path": "/workspace/artifacts/sutrazen-effort-plains-concept/effort-plains-wide-exits-v2.png",
+    "nativeSize": [
+      1672,
+      941
+    ],
+    "sha256": "237bb570ad955300ae51ca011333cb9971882222ffb6bc7a0cc96e093a5f2be7"
+  },
+  "artwork": {
+    "path": "effort-plains.png",
+    "nativeSize": [
+      1672,
+      941
+    ],
+    "sha256": "237bb570ad955300ae51ca011333cb9971882222ffb6bc7a0cc96e093a5f2be7",
+    "bytes": 3556564
+  },
+  "approvedDraft": {
+    "path": "effort-approved-draft-v2.png",
+    "sha256": "237bb570ad955300ae51ca011333cb9971882222ffb6bc7a0cc96e093a5f2be7"
+  },
+  "sourceScale": 1.25,
+  "logicalSize": [
+    2090,
+    1176.25
+  ],
+  "operation": "Copy of the approved native generated PNG. Original source and original generated file are preserved. No resize, crop, pixel changes, upsampling, compositing or new generation.",
+  "originalGeneration": "/workspace/generated_images/exec-1d20bbb0-93aa-4229-950b-0e6298e3294f.png",
+  "generationPrompt": "EDIT the provided approved SutraZen 'Effort Plains' regional painting. Preserve the same whole-scene composition, warm afternoon light, exquisite painterly details, colors, oblique/isometric RPG view and landscape framing. Keep the upper FOUR agricultural/flower fields (dark soil, green seedlings, coral/pink flowers, mature yellow grain and flowers), scattered irregular meadow trees and farm buildings; keep the lower wooden bridge shopping street with LEFT and RIGHT shop rows and its already very broad CENTRAL wooden promenade across turquoise water; keep the broad southbound entrance. No characters, cats, writing, logos or UI.\n\nMake one focused but very visible improvement: the EAST/RIGHT and WEST/LEFT connecting roads are currently too narrow for players and must become generous unmistakable main roads. Redesign both sides so each is AT LEAST as wide as the central ochre-earth lane between the fields, and stays fully this wide all the way to the actual left/right frame edge. They should comfortably hold THREE TO FIVE little standing kitten characters side by side, visually around a wagon road or broad village avenue, never a little side path. At the right edge, the road must exit as a clearly visible large opening, avoiding or reducing bamboo trunks, grass and rock crowding. It must have an equally generous sweeping turn from the central crossroads to the right, with an open landing beside the farm, connected directly without stairs so narrow they pinch. Move some right-edge plants and shorten small retaining walls or fence corners as needed to maintain full width. The road must connect continuously into the picture's central earth crossroads ABOVE the bridge town and BELOW the fields.\n\nAt the left side, the broad central road should branch WEST past the lower edge of the pink flower field toward the ochre dry-grass/rock saddle and beyond the left image boundary. Move a little of the small shed, fence, grassy verge or stream-side stones as needed to expose one continuous very broad clear earth road; no narrow switchback, hidden crossing, flower-pot blockage or unconnected sandy patch. Keep a believable gradual change from green meadow to golden dry grass, sparse hardy shrubs and warm terracotta rock so the future desert can join naturally. If the small irrigation stream crosses this route, give it a broad, flat, open stone bridge the same generous width as the road, with short low side parapets that never cover the visible center path. Both junctions should feel walkable, welcoming and easy for elderly players to understand at a glance.\n\nPreserve the refinement of the image and as much of its actual existing buildings/fields/water as practical; this is a route-width correction, not a new location or a new arrangement of the four fields. Maintain real height changes in terraces and the river banks, gentle soft shadows, distinct tree silhouettes, hand-painted materials and delicate bright water reflections. Show the expanded road surfaces cleanly, no gigantic foreground leaves, buildings or overlapping crowns covering either main connection. Keep native landscape composition and image detail, no blur, no frame, no diagram, no added map labels. Entire painting remains a polished coherent fixed-view 2.5D concept artwork.\n",
+  "limitations": [
+    "Native1672×941 artwork, not4K.",
+    "Ground, route guidance, foreground silhouettes and water effects are separate authored data."
+  ]
+}

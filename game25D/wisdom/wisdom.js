@@ -1,12 +1,12 @@
-import {startRegionScene} from '../region-scene.js?v=bamboo-water-ui-1';
-import {regionPortals,resolveRegionArrival,resolveRegionAutoDestination,rememberRegionVisit,REGION_WORLD_URL} from '../regions.js?v=bamboo-water-ui-1';
-import {WISDOM_LANDMARKS,selectWisdomEntry} from './routes.js?v=bamboo-water-ui-1';
+import {startRegionScene} from '../region-scene.js?v=effort-plains-1';
+import {regionPortals,resolveRegionArrival,resolveRegionAutoDestination,rememberRegionVisit,REGION_WORLD_URL} from '../regions.js?v=effort-plains-1';
+import {WISDOM_LANDMARKS,selectWisdomEntry} from './routes.js?v=effort-plains-1';
 import {WISDOM_SCENE,createWisdomTerrain} from './terrain.js?v=wide-paths-1';
 import {WISDOM_OCCLUDERS,occluderClipPath} from './occlusion.js?v=wide-paths-1';
 
 startRegionScene({
  regionId:'wisdom',
- title:'智慧王都',version:'bamboo-water-ui-1',apiName:'SutraZenWisdom',stateAttribute:'wisdomState',
+ title:'智慧王都',version:'effort-plains-1',apiName:'SutraZenWisdom',stateAttribute:'wisdomState',
  positionKey:'sutrazen.play.wisdom-position.v1',scene:WISDOM_SCENE,landmarks:WISDOM_LANDMARKS,
  selectEntry:selectWisdomEntry,createTerrain:createWisdomTerrain,
  occluders:WISDOM_OCCLUDERS,occluderClipPath,

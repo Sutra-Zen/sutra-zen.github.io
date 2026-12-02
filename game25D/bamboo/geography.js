@@ -96,9 +96,9 @@ for(const floor of surfaces)if(['bamboo-cave-path','cave-reading-steps'].include
 const mainRoute=routes.find(r=>r.id==='bamboo-main-road');mainRoute.nodes=[n('bamboo-main-road-0',1635,764,0),n('bamboo-main-road-1',1514.5,717.5,0),n('bamboo-main-road-2',1372.5,676.5,.10),n('bamboo-main-road-3',1287.5,639.5,.15),n('bamboo-main-road-4',1176.5,613.5,.20),n('bamboo-main-road-5',1117,578.5,.25),n('bamboo-main-road-6',1080,540,.33),n('bamboo-main-road-7',1050,504,.40),n('bamboo-main-road-8',1008.5,485,.48),n('bamboo-main-road-9',899,468.5,.52),n('bamboo-main-road-10',773.5,453.5,.55),n('bamboo-main-road-11',740,444.5,.55)];
 const portals=[
  {id:'wisdom',label:'前往智慧王都',routeId:'bamboo-main-road',point:{x:1635*SCALE,y:764*SCALE,height:0},arrival:{x:1514.5*SCALE,y:717.5*SCALE,height:0},available:true},
- {id:'effort',label:'森林方向',routeId:'future-forest-path',point:{x:50*SCALE,y:353*SCALE,height:.85},arrival:{x:230*SCALE,y:366*SCALE,height:.85},available:false},
+ {id:'effort',label:'前往精進平原',routeId:'future-forest-path',point:{x:50*SCALE,y:353*SCALE,height:.85},arrival:{x:230*SCALE,y:366*SCALE,height:.85},available:true},
 ];
-const data={version:'bamboo-region-1',width:2090,height:1176.25,artworkWidth:1672,artworkHeight:941,sourceScale:SCALE,
+const data={version:'effort-plains-1',width:2090,height:1176.25,artworkWidth:1672,artworkHeight:941,sourceScale:SCALE,
  projection:{origin:{x:1045,y:588.125},pixelsPerWorldUnit:24,pitch:Math.PI/4},footRadius:.20,speed:5.6,
  entryPixel:{...portals[0].arrival},routes,surfaces,heightProfiles,solids,landmarks,portals,
  notes:{art:'Approved1672×941 bamboo painting with no baked traveller. No water, boat, roof or rock-wall surface is walkable.',transit:'The main road, both true bridges, dock-side public boardwalk and future west footpath stay public. Optional dock interior and cave chamber retain the original book gates.'}};
