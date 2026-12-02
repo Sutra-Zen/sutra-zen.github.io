@@ -1,0 +1,405 @@
+{
+  "result": "pass",
+  "baselineMainSHA": "4a47b30501458378ce6e66e61441f067c746fed2",
+  "generatedUTC": "2026-12-02T01:50:32.467035+00:00",
+  "scope": "Approved Effort Plains becomes a walkable modular third painted region, connected to Bamboo and original books; clearer bounded highlights cover water features in all three regional paintings.",
+  "sourceSHA256": {
+    "game25D/bamboo/bamboo.css": "3b4e51261381bd8f7625380671c0a7e078d4537b284c910a3d4906e7905d61d5",
+    "game25D/bamboo/bamboo.js": "161f9f478fd8fa021c7241dbaff7b6f0f9dbfa52b9d8bad56be4a5890f3fea83",
+    "game25D/bamboo/geography.js": "85c7f8d3c88f1b49ae4063dce002a43ec5cdf52a60ee6b65a84338ffb1e9dd84",
+    "game25D/bamboo/index.html": "9ae578a26a3e0e4b749eb58eacc374c0722aaaa290e7d656df5e63bee5e39ee2",
+    "game25D/bamboo/routes.js": "4c7a586d5a243db86901cee7b17d58872861c1eb7b191e14aad4a237298db78d",
+    "game25D/bamboo/terrain.js": "54000d2580a0ef483cb3bd5275156c2e29ea3cb01b809c471be4ea5cd5ec3f38",
+    "game25D/region-scene.js": "e0f87c51b02f50b7da496684c7e1c21fe954ac5b39e1d3f8b0c6ba3befd116a2",
+    "game25D/regions.js": "d5fe7af0be3399a8fb6345da349b1af0ce31f37f67854a0fedce8cf6a3a5604d",
+    "game25D/water-shimmer.css": "1efe4295e750a23cda5aa266a53248434a827fa7398deafa24d49ceb89402fe5",
+    "game25D/water-shimmer.js": "7fddd888ea882a2d41a2913839d891ab6957e8aaa7bd919c12c6c572c68c7e46",
+    "game25D/wisdom/index.html": "bf38a66371fceafaa5bd003661443ac1e95fbfd768ac5c2edab260f4952208a1",
+    "game25D/wisdom/routes.js": "8ad083e343c320d4aa6e9bf4aeec42ecc9a630011d7a2a25e0355d212cc8ad8c",
+    "game25D/wisdom/wisdom.css": "5ebc3602880741529930c0f486a0d64110d1e92940b80fea2b77f6d7fbd167c5",
+    "game25D/wisdom/wisdom.js": "34daf4cede6795ac7f5b856eb1fc80a3dfc83aed2acd01b56a94d6caf164b29e",
+    "game25D/world/index.html": "4edd1b5086ac6effcfb1cadc8471ecdb8ed133e56f43c3475ea749f6bb108cb4",
+    "game25D/world/world.js": "a53630ae4affd78d9a18e018f0e94493c6401edc5e28a8925038cf35b25cdebd",
+    "game25D/effort/assets/effort-approved-draft-v2.png": "237bb570ad955300ae51ca011333cb9971882222ffb6bc7a0cc96e093a5f2be7",
+    "game25D/effort/assets/effort-plains.png": "237bb570ad955300ae51ca011333cb9971882222ffb6bc7a0cc96e093a5f2be7",
+    "game25D/effort/assets/provenance.json": "550264ff25de3422a721baf2c684b33242b460bd0a431794b61212b3cad0001f",
+    "game25D/effort/effort.css": "ac0e28fc8fa661e9658cfaaa2b43757dc2982c845675299b3d3385f8822625a7",
+    "game25D/effort/effort.js": "14742015cec36d2ba5504c74db5e9b59071ad9f843550f9b4fa93ac3f5ddd3da",
+    "game25D/effort/geography.js": "c40be187485c512146897cac6611d4730668876917e0260a9eb90eaa52271fca",
+    "game25D/effort/index.html": "6b7abb7b6ead1fdfb8ba8a60ec5326e72ed1846cf9877dfd46602df8bc65c496",
+    "game25D/effort/occlusion.js": "c3545a59ea278e3cde9b01e634f08e21a440a33f3262976f616afee52f829c10",
+    "game25D/effort/routes.js": "e163727d7159722c7cc40db50097b1fbd40a6137a607b25320fd8c59d4b3953f",
+    "game25D/effort/terrain.js": "9993e7cbacb2512decad082d8468d2ab827f6aa8b3be987f4c061a498b2dd9f0",
+    "game25D/bamboo/assets/bamboo-region.png": "d070f8dc8670f9e35bdc1f220a1e6a6f53c18e00c46c59196073d62a7d77fc8c",
+    "game25D/wisdom/assets/wisdom-capital-wide.png": "d85dfcf950f987a79344350901eedb7eca33f77ad10aa46f84b1e98c3db06eb1"
+  },
+  "checks": [
+    {
+      "name": "full-width-floor-height-foot-collision-and-real-navigation",
+      "result": "pass",
+      "checks": 186,
+      "evidence": "/workspace/artifacts/sutrazen-effort-plains-release/effort-geometry-review.json"
+    },
+    {
+      "name": "canonical-books-three-region-routing-and-required-presentation",
+      "result": "pass",
+      "checks": 66,
+      "evidence": "/workspace/artifacts/sutrazen-effort-plains-release/effort-world-registry-review.json"
+    },
+    {
+      "name": "real-foreground-silhouettes-and-transparent-gaps",
+      "result": "pass",
+      "checks": 92,
+      "evidence": "/workspace/artifacts/sutrazen-effort-plains-release/effort-occlusion-review.json"
+    },
+    {
+      "name": "bounded-visible-water-lifecycle-and-maximum-extents",
+      "result": "pass",
+      "checks": 25,
+      "evidence": "/workspace/artifacts/sutrazen-effort-plains-release/water-shimmer-v2-review.json"
+    },
+    {
+      "name": "source-queries-dependencies-and-protected-byte-checks",
+      "result": "pass",
+      "checks": 52,
+      "evidence": "/workspace/artifacts/sutrazen-effort-plains-release/effort-source-cache-review.json"
+    },
+    {
+      "name": "chromium-final-three-region-mobile-and-natural-water",
+      "result": "pass",
+      "recordedCases": 40,
+      "sourceStable": true,
+      "evidence": "/workspace/artifacts/sutrazen-effort-plains-release/chromium-final.json"
+    },
+    {
+      "name": "native-integration-features-before-reader-reload-protocol-timeout",
+      "result": "pass-for-recorded-feature-assertions",
+      "recordedCases": 38,
+      "sourceStableVerifiedAfterRun": true,
+      "rawSuiteResult": "fail at subsequent WebDriver eager-navigation wait",
+      "evidence": "/workspace/artifacts/sutrazen-effort-plains-release/native-integration-raw.json"
+    },
+    {
+      "name": "native-silent-reader-page-reload-and-return-with-explicit-new-document-sync",
+      "result": "pass",
+      "recordedCases": 4,
+      "sourceStable": true,
+      "evidence": "/workspace/artifacts/sutrazen-effort-plains-release/native-reader-explicit-document-sync.json"
+    }
+  ],
+  "terrain": {
+    "nativeSize": [
+      1672,
+      941
+    ],
+    "logicalSize": [
+      2090,
+      1176.25
+    ],
+    "sourceScale": 1.25,
+    "approvedArtSHA256": "237bb570ad955300ae51ca011333cb9971882222ffb6bc7a0cc96e093a5f2be7",
+    "artPixelsUnmodified": true,
+    "fullWidthFloorPolygons": 35,
+    "navigationRoutes": 8,
+    "foregroundRecords": 61,
+    "originalTravellerReused": true,
+    "speed": 5.6,
+    "footRadius": 0.2,
+    "publicThroughRoads": true,
+    "physicalObstacles": [
+      "water",
+      "crop and flower plots",
+      "shop interiors",
+      "lantern stone bases"
+    ]
+  },
+  "navigation": {
+    "regions": [
+      "wisdom",
+      "bamboo",
+      "effort"
+    ],
+    "connections": [
+      [
+        "wisdom",
+        "bamboo"
+      ],
+      [
+        "bamboo",
+        "effort"
+      ]
+    ],
+    "twoHopAutoWalkingUsesActualAdjacentPortals": true,
+    "entryAutoParametersConsumedOnce": true,
+    "reservedExits": [
+      "desert",
+      "peninsula"
+    ],
+    "reservedLinksAreNull": true,
+    "books": {
+      "effort_garden": "right-effort",
+      "wholesome_lake": "eightfold-path"
+    },
+    "eightfoldPrimaryRemains": "wisdom/path_station",
+    "rightEffortEntry": "Original silent right-effort.enter.01; explicit action delegates through original engine into original reader.",
+    "newPositionKey": "sutrazen.play.effort-position.v1",
+    "noOriginalProgressSchemaChange": true
+  },
+  "water": {
+    "counts": {
+      "wisdom": 71,
+      "bamboo": 55,
+      "effort": 60
+    },
+    "perAreaCounts": {
+      "wisdom": {
+        "main-lake": 28,
+        "north-lake": 5,
+        "east-lake": 5,
+        "falls-west": 2,
+        "falls-west-terrace": 1,
+        "falls-west-lower": 2,
+        "falls-central-upper": 1,
+        "falls-central-lower": 1,
+        "falls-main": 4,
+        "falls-east-terrace": 1,
+        "falls-east": 2,
+        "fountain-water": 2,
+        "open-sea": 12,
+        "west-shore-lake": 2,
+        "south-shore-lake": 3
+      },
+      "bamboo": {
+        "upper-left-stream": 5,
+        "middle-stream": 9,
+        "lower-pool": 19,
+        "lower-main-pool": 7,
+        "lower-left-water": 4,
+        "right-upper-pool": 2,
+        "right-upper-fall": 1,
+        "right-middle-fall": 1,
+        "right-lower-fall": 1,
+        "right-lower-pool": 2,
+        "right-low-water": 4
+      },
+      "effort": {
+        "west-upper-creek": 5,
+        "west-middle-creek": 5,
+        "west-wide-bend": 7,
+        "west-lower-channel": 4,
+        "west-bridge-pool": 7,
+        "west-warm-pond": 3,
+        "east-upper-creek": 6,
+        "east-warm-pond": 3,
+        "east-pond-fall": 1,
+        "east-middle-creek": 7,
+        "east-bridge-pool": 8,
+        "east-lower-river": 4
+      }
+    },
+    "periodSeconds": [
+      3.4,
+      6.1
+    ],
+    "types": [
+      "short horizontal ripple",
+      "small star",
+      "vertical fall glint"
+    ],
+    "maximumScale": 1.12,
+    "nativeSafetyMarginPixels": 1,
+    "maximumAnimatedRectangleContainedInPaintedWater": true,
+    "noExtraRAF": true,
+    "noExtraTimers": true,
+    "noExtraCanvasOrShaders": true,
+    "naturalBrowserEvidence": [
+      {
+        "name": "water-natural-visible-change-wisdom",
+        "seconds": 6.357578774658031,
+        "sampleCount": 33,
+        "areaPeakOpacities": {
+          "main-lake": 0.948816,
+          "north-lake": 0.892159,
+          "east-lake": 0.910369,
+          "falls-west": 0.81992,
+          "falls-west-terrace": 0.84328,
+          "falls-west-lower": 0.917747,
+          "falls-central-upper": 0.836564,
+          "falls-central-lower": 0.839257,
+          "falls-main": 0.970472,
+          "falls-east-terrace": 0.956001,
+          "falls-east": 0.923778,
+          "fountain-water": 0.946259,
+          "open-sea": 0.960996,
+          "west-shore-lake": 0.942059,
+          "south-shore-lake": 0.860038
+        },
+        "animationTimeDelta": 6366.4000000000015,
+        "pixelEvidence": {
+          "area": "east-lake",
+          "particle": 37,
+          "native": [
+            860.6623914595693,
+            431.0298809846863
+          ],
+          "times": [
+            0.011919091000891058,
+            3.203524907001338
+          ],
+          "opacity": [
+            0.0629228,
+            0.474327
+          ],
+          "roi": [
+            832,
+            289,
+            887,
+            344
+          ],
+          "maxRGBDifference": 230,
+          "changedPixelsOver3": 253
+        }
+      },
+      {
+        "name": "water-natural-visible-change-bamboo",
+        "seconds": 6.370846999436616,
+        "sampleCount": 36,
+        "areaPeakOpacities": {
+          "upper-left-stream": 0.976286,
+          "middle-stream": 0.939132,
+          "lower-pool": 0.971052,
+          "lower-main-pool": 0.921328,
+          "lower-left-water": 0.871835,
+          "right-upper-pool": 0.892787,
+          "right-upper-fall": 0.792786,
+          "right-middle-fall": 0.924981,
+          "right-lower-fall": 0.87243,
+          "right-lower-pool": 0.815923,
+          "right-low-water": 0.929689
+        },
+        "animationTimeDelta": 6383.199999999999,
+        "pixelEvidence": {
+          "area": "right-upper-pool",
+          "particle": 45,
+          "native": [
+            1329.770180400461,
+            306.3830216624774
+          ],
+          "times": [
+            0.010808208000526065,
+            3.295318398000745
+          ],
+          "opacity": [
+            0.892787,
+            0
+          ],
+          "roi": [
+            680,
+            57,
+            718,
+            96
+          ],
+          "maxRGBDifference": 131,
+          "changedPixelsOver3": 96
+        }
+      },
+      {
+        "name": "water-natural-visible-change-effort",
+        "seconds": 6.419631910091265,
+        "sampleCount": 33,
+        "areaPeakOpacities": {
+          "west-upper-creek": 0.923041,
+          "west-middle-creek": 0.92391,
+          "west-wide-bend": 0.961418,
+          "west-lower-channel": 0.937457,
+          "west-bridge-pool": 0.937874,
+          "west-warm-pond": 0.871444,
+          "east-upper-creek": 0.972368,
+          "east-warm-pond": 0.945192,
+          "east-pond-fall": 0.879357,
+          "east-middle-creek": 0.954045,
+          "east-bridge-pool": 0.976057,
+          "east-lower-river": 0.942499
+        },
+        "animationTimeDelta": 6349.799999999999,
+        "pixelEvidence": {
+          "area": "east-middle-creek",
+          "particle": 47,
+          "native": [
+            1485.0477666484658,
+            600.7904845294543
+          ],
+          "times": [
+            2.1729697070004477,
+            4.3557766230005655
+          ],
+          "opacity": [
+            7.31242e-05,
+            0.794741
+          ],
+          "roi": [
+            851,
+            683,
+            897,
+            729
+          ],
+          "maxRGBDifference": 154,
+          "changedPixelsOver3": 64
+        }
+      }
+    ],
+    "reducedMotionHiddenAndStopped": true,
+    "settingsAndDocumentHiddenPause": true
+  },
+  "protected": {
+    "trackedCodeFilesCompared": 495,
+    "changedProtected": [],
+    "originalRegionalArt": [
+      {
+        "file": "game25D/bamboo/assets/bamboo-region.png",
+        "sha256": "d070f8dc8670f9e35bdc1f220a1e6a6f53c18e00c46c59196073d62a7d77fc8c",
+        "byteExactToBaseline": true
+      },
+      {
+        "file": "game25D/wisdom/assets/wisdom-capital-wide.png",
+        "sha256": "d85dfcf950f987a79344350901eedb7eca33f77ad10aa46f84b1e98c3db06eb1",
+        "byteExactToBaseline": true
+      }
+    ],
+    "twoDThreeDReadersAudioPWAAndActorUnchanged": true,
+    "bambooExistingFloorHeightAndMaskGeometryUnchanged": true,
+    "bambooPortalMetadataEnabled": true
+  },
+  "nativeMethod": {
+    "result": "pass-with-split-browser-evidence",
+    "productSourceChangedForHarness": false,
+    "native38OriginalSnapshotStillMatchesFinal": true,
+    "integrationCompletedRecords": 38,
+    "integrationRawOverallResult": "fail at subsequent reader-reload WebDriver script timeout, not rewritten as pass",
+    "focusReaderRecords": 4,
+    "focusedResult": "pass",
+    "navigationSynchronization": "pageLoadStrategy none; after refresh require performance.timeOrigin to change AND original collection bridge index to equal1 before asserting bookmark/return",
+    "sameProductSource": true,
+    "eagerFailuresRetained": [
+      "native-integration-raw.json",
+      "native-reader-eager-diagnostic.json"
+    ],
+    "legacyCaseLabels": "Two inherited case names say return-to-same-bamboo-position; the actual executed helper asserts ready(effort) and same saved foot. Runner retained for review.",
+    "noPhysicalSafariOrPWAClaim": true
+  },
+  "cacheCohort": "effort-plains-1",
+  "methodNotes": [
+    "CPU geometry tests actually step the same motion/planner API; guides do not create floor.",
+    "Browser tests use isolated validated route-prefix saves; no product teleport or completion API is added. Geometry fixtures mark unrelated authored events seen; reader test deliberately removes the actual silent entry ID.",
+    "Native report case counts include readiness observations and are not additional independent scenarios. Failed eager-driver reports are retained; final focused reader validation uses explicit new-document synchronization on unchanged product source.",
+    "Chrome initial count-cap harness failure confused a maximum area budget with accepted placements; only the harness was corrected, preserving that diagnostic.",
+    "Natural CSS visibility is sampled for a full cycle with actual screenshot pixel differences, without forcing animation time or styles.",
+    "Wisdom71/Bamboo55/Effort60 is a per-loaded-region bound, not186 simultaneous page particles."
+  ],
+  "limitations": [
+    "Desktop Linux WebKitGTK is not physical iPhone/iPad Safari.",
+    "Chromium viewport/touch tests are desktop emulation.",
+    "Installed PWA, actual speaker output and device FPS were not tested in this task."
+  ],
+  "publication": "Exact merge-SHA managed main/root Pages and normal-TLS live verification recorded in the release PR and external release-proof.json after merge."
+}

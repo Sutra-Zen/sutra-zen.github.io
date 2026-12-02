@@ -8,7 +8,7 @@ import {TRAIN_SCENE_IDS} from '../play/opening/data.js?v=joy-walk-game-1';
 import {storyStore} from '../play/story/store.js?v=joy-walk-game-1';
 import {getLiveWorldProgress} from './world/progression.js?v=painted-world-1';
 import {createWisdomNavigation} from './wisdom/navigation.js?v=wisdom-traversal-2';
-import {createWaterShimmer} from './water-shimmer.js?v=bamboo-water-ui-1';
+import {createWaterShimmer} from './water-shimmer.js?v=effort-plains-1';
 
 // Shared region controller. Config callbacks own regional routing; original
 // journey, mandatory presentation and storage policies retain their URL identity.

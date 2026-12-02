@@ -1,5 +1,5 @@
 import {buildHeightGrid,createRuinTerrain} from '../terrain-path.js?v=hires-ruin-1';
-import {BAMBOO_GEOGRAPHY,BAMBOO_SCENE} from './geography.js?v=bamboo-region-1';
+import {BAMBOO_GEOGRAPHY,BAMBOO_SCENE} from './geography.js?v=effort-plains-1';
 export {BAMBOO_GEOGRAPHY,BAMBOO_SCENE};
 const G=BAMBOO_GEOGRAPHY,P=G.projection,S=Math.SQRT1_2,PPU=P.pixelsPerWorldUnit,EPS=1e-8;
 const clamp=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));

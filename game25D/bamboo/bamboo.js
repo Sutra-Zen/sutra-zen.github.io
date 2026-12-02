@@ -1,12 +1,12 @@
-import {startRegionScene} from '../region-scene.js?v=bamboo-water-ui-1';
-import {regionPortals,resolveRegionArrival,resolveRegionAutoDestination,rememberRegionVisit,REGION_WORLD_URL} from '../regions.js?v=bamboo-water-ui-1';
-import {BAMBOO_LANDMARKS,selectBambooEntry} from './routes.js?v=bamboo-water-ui-1';
-import {BAMBOO_SCENE,createBambooTerrain} from './terrain.js?v=bamboo-region-1';
-import {BAMBOO_OCCLUDERS,occluderClipPath} from './occlusion.js?v=bamboo-water-ui-1';
+import {startRegionScene} from '../region-scene.js?v=effort-plains-1';
+import {regionPortals,resolveRegionArrival,resolveRegionAutoDestination,rememberRegionVisit,REGION_WORLD_URL} from '../regions.js?v=effort-plains-1';
+import {BAMBOO_LANDMARKS,selectBambooEntry} from './routes.js?v=effort-plains-1';
+import {BAMBOO_SCENE,createBambooTerrain} from './terrain.js?v=effort-plains-1';
+import {BAMBOO_OCCLUDERS,occluderClipPath} from './occlusion.js?v=effort-plains-1';
 
 startRegionScene({
  regionId:'bamboo',
- title:'禪定竹林',version:'bamboo-water-ui-1',apiName:'SutraZenBamboo',stateAttribute:'bambooState',
+ title:'禪定竹林',version:'effort-plains-1',apiName:'SutraZenBamboo',stateAttribute:'bambooState',
  positionKey:'sutrazen.play.bamboo-position.v1',scene:BAMBOO_SCENE,landmarks:BAMBOO_LANDMARKS,
  selectEntry:selectBambooEntry,createTerrain:createBambooTerrain,
  occluders:BAMBOO_OCCLUDERS,occluderClipPath,
