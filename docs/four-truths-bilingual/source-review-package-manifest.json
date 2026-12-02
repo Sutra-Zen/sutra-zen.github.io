@@ -1,0 +1,98 @@
+{
+  "dateTaipei": "2026-12-03",
+  "status": "final frozen research package allowlist",
+  "scope": "Verified immutable source documents, parallel evidence and licensing; no broad search snapshots",
+  "files": [
+    {
+      "file": "source-research.md",
+      "bytes": 5662,
+      "sha256": "2f62f5ff33cb2201b6ccd0dfdb7c32bcade73f684321a013645d61339f088051"
+    },
+    {
+      "file": "source-research.json",
+      "bytes": 13233,
+      "sha256": "24fdd760e3f78c056a6bf626410dbaf4a8d1928d6053c1f851796313fb580d6a"
+    },
+    {
+      "file": "pinned-source-manifest.json",
+      "bytes": 3492,
+      "sha256": "ef3c859e4377bbb16410f7775d6b58bd77587b5614c133166c191ee1ef521c9b"
+    },
+    {
+      "file": "author-edition.json",
+      "bytes": 44550,
+      "sha256": "08410cfc10bab24a3af50024a9e79cf455e47c71e39031e5c22c17c18c031b44"
+    },
+    {
+      "file": "creator-bio.json",
+      "bytes": 4144,
+      "sha256": "cff837b7c2af88178843eac49575b82ad6488ce8bb143582d4368d2ffd81ca25"
+    },
+    {
+      "file": "bilara-license-pinned.md",
+      "bytes": 322,
+      "sha256": "fb244eaafc121b9f5b14dbecb20ac407b3acf6eec8c5028fc1e3bd0afb1a6f3f"
+    },
+    {
+      "file": "licensing_en.json",
+      "bytes": 4829,
+      "sha256": "bdbb5226b19888b8a1ad00e06ca5dc11f8f3738b101acddfa0c54258a875c187"
+    },
+    {
+      "file": "zhuang-license-official-an4.169.html",
+      "bytes": 3448,
+      "sha256": "90e1f1b9ea5815449a0b26b33bb76c6094b5b4a7a4685b946a1516bbfd82c02e"
+    },
+    {
+      "file": "zhuang-license-thirdparty.md",
+      "bytes": 2109,
+      "sha256": "588c07daae9c72a2c1cdff097faa0cfe46f83cb176509b1ca2a1148644ed176c"
+    },
+    {
+      "file": "sn56.11-sujato.json",
+      "bytes": 7265,
+      "sha256": "8900aeaeb3b922bdb428ee9ef80e05cc395ddcd3dda01ab8d3eef47dd181a3f7"
+    },
+    {
+      "file": "sn56.11-zhuang.html",
+      "bytes": 6135,
+      "sha256": "7c796336255ae429f1ed7da7bc6ac3d0227616c394076eeec5c78b8828b16417"
+    },
+    {
+      "file": "sn56.21-sujato.json",
+      "bytes": 1592,
+      "sha256": "509951aa81a6fa5a02ca752ecad9beb5bd8495bb80a966ef407ebbf06bbc4b02"
+    },
+    {
+      "file": "sn56.21-zhuang.html",
+      "bytes": 1665,
+      "sha256": "b68e762f42950546497a0b92c94b42de95f53fd69fd6a52ee10909cf05bb703c"
+    },
+    {
+      "file": "mn28-sujato.json",
+      "bytes": 17638,
+      "sha256": "7857b23ea36f98c4e1d0771096c415140297bc0393b4aaced44f86b0f7595012"
+    },
+    {
+      "file": "mn28-zhuang.html",
+      "bytes": 14674,
+      "sha256": "c6f52b10db8c97de8530b4ff17d36457a90d472d1c86d7ccfeaeff62189925f4"
+    },
+    {
+      "file": "ea25.1-parallels.json",
+      "bytes": 5121,
+      "sha256": "9f856b987e32d9212c623b1b4a6cc277175f7cdc1ce3603affbc317d6ebc7f79"
+    },
+    {
+      "file": "ma30-parallels.json",
+      "bytes": 5931,
+      "sha256": "7bf2d5059cd2f6c586aa498e19c14aaadf8deb8581a0eb86d1982ea318d37771"
+    },
+    {
+      "file": "sa379-parallels.json",
+      "bytes": 19367,
+      "sha256": "6e655c27117f71adc817fc4da2745daa2a2f1c12e1c1884924b6a5fb4b52da95"
+    }
+  ],
+  "excludeSelf": "source-review-package-manifest.json"
+}

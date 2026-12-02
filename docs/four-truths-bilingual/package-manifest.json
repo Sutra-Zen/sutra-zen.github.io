@@ -1,0 +1,230 @@
+{
+  "dateTaipei": "2026-12-03",
+  "scope": "Four Truths bilingual pilot review package; no production deployment",
+  "baseGameCommit": "0c9c36c329aa30574ba7951b1b6260c2fa3cb22b",
+  "files": [
+    {
+      "file": "four-truths/index.html",
+      "bytes": 82893,
+      "sha256": "3332f0fb8ad741f1cdff5e43c081e13305746a00d80d6fd7c83b6f22ebd37513"
+    },
+    {
+      "file": "four-truths/bilingual.css",
+      "bytes": 3322,
+      "sha256": "cd949d4b614f885bff762b9b14a20a2c510d635ea7df2f508d98ce5186500ff3"
+    },
+    {
+      "file": "four-truths/bilingual.js",
+      "bytes": 2334,
+      "sha256": "637328ca0fa992f6cb69e27310bd40d9c74b06bc3f2faa7f4f18fe45b181ce6c"
+    },
+    {
+      "file": "scripts/build-four-truths-bilingual.py",
+      "bytes": 4309,
+      "sha256": "c5efdd3c1c118bd637fdfcbb5a6731d7d9d5e0101c937ba1f19adfedbb6d6fbf"
+    },
+    {
+      "file": "four-truths/bilingual/LICENSE.md",
+      "bytes": 1043,
+      "sha256": "df848f58ba83ee516f2a7a78afb68975c9fa83eff0734189f4ba1e2e9c2b99ab"
+    },
+    {
+      "file": "four-truths/bilingual/attribution.html",
+      "bytes": 2216,
+      "sha256": "235932ca3c4ab6f6453cd691d1e1b96d4840462f94388b045c517172ee4218a4"
+    },
+    {
+      "file": "four-truths/bilingual/mn28.json",
+      "bytes": 44087,
+      "sha256": "9ee717835b71e769cd806b4e2b97addc7de3add53df08c9918f21e73100661f2"
+    },
+    {
+      "file": "four-truths/bilingual/sn56.11.json",
+      "bytes": 24259,
+      "sha256": "469d227c29f0d7cfd80040d1090d9f32708639f92245da0254c90ec1370c110d"
+    },
+    {
+      "file": "four-truths/bilingual/sn56.21.json",
+      "bytes": 8141,
+      "sha256": "f647e33153baf5f43995742fa68764ad5eef638245cb7ff233a852e92d33eb75"
+    },
+    {
+      "file": "four-truths/bilingual/source-manifest.json",
+      "bytes": 3492,
+      "sha256": "ef3c859e4377bbb16410f7775d6b58bd77587b5614c133166c191ee1ef521c9b"
+    },
+    {
+      "file": "four-truths/bilingual/source-research.json",
+      "bytes": 13233,
+      "sha256": "24fdd760e3f78c056a6bf626410dbaf4a8d1928d6053c1f851796313fb580d6a"
+    },
+    {
+      "file": "docs/four-truths-bilingual/README.md",
+      "bytes": 4403,
+      "sha256": "39c7a5cfdf23727ba2fa62b5432963b9c002a478d45fe125d0c9a20bed93ad00"
+    },
+    {
+      "file": "docs/four-truths-bilingual/alignment-report.json",
+      "bytes": 39808,
+      "sha256": "26924dc226ca4da5fa2fbe3c6d583a108bdee8ba5f69f20611b372afb7756294"
+    },
+    {
+      "file": "docs/four-truths-bilingual/alignment-report.md",
+      "bytes": 7264,
+      "sha256": "4c525eaf73db2b08146c20dca522304c2eec95c80879d9e0c32e203140c188c2"
+    },
+    {
+      "file": "docs/four-truths-bilingual/author-edition.json",
+      "bytes": 44550,
+      "sha256": "08410cfc10bab24a3af50024a9e79cf455e47c71e39031e5c22c17c18c031b44"
+    },
+    {
+      "file": "docs/four-truths-bilingual/bilara-license-pinned.md",
+      "bytes": 322,
+      "sha256": "fb244eaafc121b9f5b14dbecb20ac407b3acf6eec8c5028fc1e3bd0afb1a6f3f"
+    },
+    {
+      "file": "docs/four-truths-bilingual/bilingual-ipad.png",
+      "bytes": 131489,
+      "sha256": "5ceba2e4843dca439f47685f31cf86d69cedfd24473bac6ecfa6396a3852e007"
+    },
+    {
+      "file": "docs/four-truths-bilingual/bilingual-iphone.png",
+      "bytes": 84311,
+      "sha256": "d7753a87aae9aeaf172ea8b13abd08951a6adf86f98f4a298465a8d03b52cd8b"
+    },
+    {
+      "file": "docs/four-truths-bilingual/browser-validation.json",
+      "bytes": 1750,
+      "sha256": "8ba7b0b9410766f6d68d59bf9d4a46926bcd55d24b50ebd91df91fb02a6ed51f"
+    },
+    {
+      "file": "docs/four-truths-bilingual/creator-bio.json",
+      "bytes": 4144,
+      "sha256": "cff837b7c2af88178843eac49575b82ad6488ce8bb143582d4368d2ffd81ca25"
+    },
+    {
+      "file": "docs/four-truths-bilingual/ea25.1-parallels.json",
+      "bytes": 5121,
+      "sha256": "9f856b987e32d9212c623b1b4a6cc277175f7cdc1ce3603affbc317d6ebc7f79"
+    },
+    {
+      "file": "docs/four-truths-bilingual/english-only-ipad.png",
+      "bytes": 107522,
+      "sha256": "fa02020a2231ba1df0230340bd000d0f83510b7ebe89f2123e8a4a869aebd6e8"
+    },
+    {
+      "file": "docs/four-truths-bilingual/fidelity-audit.json",
+      "bytes": 3022,
+      "sha256": "cae403e3e4775be22e7dd69edda014a4aa2cdbdbf1ddb07b42986b5f8ae5e742"
+    },
+    {
+      "file": "docs/four-truths-bilingual/independent-pairing-audit.json",
+      "bytes": 53336,
+      "sha256": "21f8c1f1af76bb3e3fafb251a664d81ccdeb23b68911a983e10dc07886b1eb45"
+    },
+    {
+      "file": "docs/four-truths-bilingual/independent-pairing-audit.md",
+      "bytes": 9647,
+      "sha256": "d76bed1b87d130b5befdfdece4e3afa281e843051152f37cab05de264f2bf291"
+    },
+    {
+      "file": "docs/four-truths-bilingual/licensing_en.json",
+      "bytes": 4829,
+      "sha256": "bdbb5226b19888b8a1ad00e06ca5dc11f8f3738b101acddfa0c54258a875c187"
+    },
+    {
+      "file": "docs/four-truths-bilingual/ma30-parallels.json",
+      "bytes": 5931,
+      "sha256": "7bf2d5059cd2f6c586aa498e19c14aaadf8deb8581a0eb86d1982ea318d37771"
+    },
+    {
+      "file": "docs/four-truths-bilingual/mn28-sujato.json",
+      "bytes": 17638,
+      "sha256": "7857b23ea36f98c4e1d0771096c415140297bc0393b4aaced44f86b0f7595012"
+    },
+    {
+      "file": "docs/four-truths-bilingual/mn28-zhuang.html",
+      "bytes": 14674,
+      "sha256": "c6f52b10db8c97de8530b4ff17d36457a90d472d1c86d7ccfeaeff62189925f4"
+    },
+    {
+      "file": "docs/four-truths-bilingual/pinned-source-manifest.json",
+      "bytes": 3492,
+      "sha256": "ef3c859e4377bbb16410f7775d6b58bd77587b5614c133166c191ee1ef521c9b"
+    },
+    {
+      "file": "docs/four-truths-bilingual/preservation-validation.json",
+      "bytes": 628,
+      "sha256": "1e3d6e708ffba3d20d3382e72a3d88c747159ff99b6a66d92113959bab6a82e1"
+    },
+    {
+      "file": "docs/four-truths-bilingual/preview.html",
+      "bytes": 95194,
+      "sha256": "0202e341c5dc2cda7aa3e183f8deb71b219ab33a33b025b54267a5dc2ecd7b5e"
+    },
+    {
+      "file": "docs/four-truths-bilingual/sa379-parallels.json",
+      "bytes": 19367,
+      "sha256": "6e655c27117f71adc817fc4da2745daa2a2f1c12e1c1884924b6a5fb4b52da95"
+    },
+    {
+      "file": "docs/four-truths-bilingual/sn56.11-sujato.json",
+      "bytes": 7265,
+      "sha256": "8900aeaeb3b922bdb428ee9ef80e05cc395ddcd3dda01ab8d3eef47dd181a3f7"
+    },
+    {
+      "file": "docs/four-truths-bilingual/sn56.11-zhuang.html",
+      "bytes": 6135,
+      "sha256": "7c796336255ae429f1ed7da7bc6ac3d0227616c394076eeec5c78b8828b16417"
+    },
+    {
+      "file": "docs/four-truths-bilingual/sn56.21-sujato.json",
+      "bytes": 1592,
+      "sha256": "509951aa81a6fa5a02ca752ecad9beb5bd8495bb80a966ef407ebbf06bbc4b02"
+    },
+    {
+      "file": "docs/four-truths-bilingual/sn56.21-zhuang.html",
+      "bytes": 1665,
+      "sha256": "b68e762f42950546497a0b92c94b42de95f53fd69fd6a52ee10909cf05bb703c"
+    },
+    {
+      "file": "docs/four-truths-bilingual/source-card-entry.png",
+      "bytes": 152995,
+      "sha256": "bbbeb92a8ca4bd7cf187e48dc62b688e8ff7af695bc7a357eecd2c120985113d"
+    },
+    {
+      "file": "docs/four-truths-bilingual/source-research.json",
+      "bytes": 13233,
+      "sha256": "24fdd760e3f78c056a6bf626410dbaf4a8d1928d6053c1f851796313fb580d6a"
+    },
+    {
+      "file": "docs/four-truths-bilingual/source-research.md",
+      "bytes": 5662,
+      "sha256": "2f62f5ff33cb2201b6ccd0dfdb7c32bcade73f684321a013645d61339f088051"
+    },
+    {
+      "file": "docs/four-truths-bilingual/source-review-package-manifest.json",
+      "bytes": 3078,
+      "sha256": "c06143ae160dada6a2e6f8e9b98ab4cf49a3fc3a546a30d1cf5d99ae45efd1e8"
+    },
+    {
+      "file": "docs/four-truths-bilingual/standalone-preview-validation.json",
+      "bytes": 457,
+      "sha256": "9f66cd52c843efab921d7c79d71bf6f3858764fcebacea6e5994ebaa5eb6bfa8"
+    },
+    {
+      "file": "docs/four-truths-bilingual/zhuang-license-official-an4.169.html",
+      "bytes": 3448,
+      "sha256": "90e1f1b9ea5815449a0b26b33bb76c6094b5b4a7a4685b946a1516bbfd82c02e"
+    },
+    {
+      "file": "docs/four-truths-bilingual/zhuang-license-thirdparty.md",
+      "bytes": 2109,
+      "sha256": "588c07daae9c72a2c1cdff097faa0cfe46f83cb176509b1ca2a1148644ed176c"
+    }
+  ],
+  "excludedFromHashList": [
+    "docs/four-truths-bilingual/package-manifest.json"
+  ]
+}

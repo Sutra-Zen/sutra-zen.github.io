@@ -1,0 +1,247 @@
+{
+  "dateTaipei": "2026-12-03",
+  "scope": "Read-only authoritative-source research for Four Noble Truths guide bilingual pilot; no repository files modified",
+  "actualGuideSources": [
+    "ea25.1",
+    "ma30",
+    "sa379",
+    "sn56.11",
+    "t251"
+  ],
+  "parallelRelations": [
+    {
+      "guideSourceUid": "ea25.1",
+      "chosenPaliUid": "sn56.21",
+      "evidenceUrl": "https://suttacentral.net/api/parallels/ea25.1",
+      "evidenceFile": "ea25.1-parallels.json",
+      "relationshipType": "full",
+      "remark": null,
+      "note": "SC full parallel is a discourse relationship, not a claim of identical sentences across the Chinese Āgama and Pāli versions."
+    },
+    {
+      "guideSourceUid": "ma30",
+      "chosenPaliUid": "mn28",
+      "evidenceUrl": "https://suttacentral.net/api/parallels/ma30",
+      "evidenceFile": "ma30-parallels.json",
+      "relationshipType": "full",
+      "remark": null,
+      "note": "SC full parallel is a discourse relationship, not a claim of identical sentences across the Chinese Āgama and Pāli versions."
+    },
+    {
+      "guideSourceUid": "sa379",
+      "chosenPaliUid": "sn56.11",
+      "evidenceUrl": "https://suttacentral.net/api/parallels/sa379",
+      "evidenceFile": "sa379-parallels.json",
+      "relationshipType": "full",
+      "remark": null,
+      "note": "SC full parallel is a discourse relationship, not a claim of identical sentences across the Chinese Āgama and Pāli versions."
+    }
+  ],
+  "additionalParallelNote": "SA379 also has SN56.12 marked full by SC; SN56.11 chosen because this guide already explicitly cites it. Do not replace the original SA379 link or call the two recensions identical.",
+  "heartSutra": {
+    "uid": "t251",
+    "directPaliParallelAdded": false,
+    "reason": "No verified direct Pāli discourse parallel; preserve original Chinese source without inventing a correspondence."
+  },
+  "pinnedRepositories": {
+    "suttacentral/sc-data": "910f1e62bd588ec449e306bcf75e717398cd000e",
+    "suttacentral/bilara-data": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05"
+  },
+  "discourses": [
+    {
+      "uid": "sn56.11",
+      "chineseTitle": "法輪轉起經",
+      "englishTitle": "Rolling Forth the Wheel of Dhamma",
+      "english": {
+        "translator": "Bhikkhu Sujato",
+        "authorUid": "sujato",
+        "publicUrl": "https://suttacentral.net/sn56.11/en/sujato",
+        "rawSource": {
+          "file": "sn56.11-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn56/sn56.11_translation-en-sujato.json",
+          "bytes": 7265,
+          "sha256": "8900aeaeb3b922bdb428ee9ef80e05cc395ddcd3dda01ab8d3eef47dd181a3f7",
+          "retrievedUtc": "2026-12-02T23:13:45.751680+00:00"
+        },
+        "segmentCountIncludingHeadings": 60,
+        "bodySegmentCount": 57,
+        "headingSegmentIds": [
+          "sn56.11:0.1",
+          "sn56.11:0.2",
+          "sn56.11:0.3"
+        ],
+        "license": "CC0 1.0 Universal"
+      },
+      "chinese": {
+        "translator": "莊春江",
+        "authorUid": "zhuang",
+        "publicUrl": "https://suttacentral.net/sn56.11/zh/zhuang",
+        "originalProvider": "莊春江工作站／莊春江讀經站",
+        "originalProviderUrl": "https://agama.buddhason.org/",
+        "rawSource": {
+          "file": "sn56.11-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn56/sn56.11.html",
+          "bytes": 6135,
+          "sha256": "7c796336255ae429f1ed7da7bc6ac3d0227616c394076eeec5c78b8828b16417",
+          "retrievedUtc": "2026-12-02T23:13:45.799896+00:00"
+        },
+        "rawMatchesScApiTranslationExactly": true,
+        "paragraphCountExcludingFooter": 37,
+        "segmentedInSC": false,
+        "licenseNote": "Selected legacy HTML footer identifies translator/source, but has no explicit license. See separate permission evidence and its limitations."
+      },
+      "extractedBoundariesFile": "sn56.11-paragraphs.json",
+      "fullTextAlignmentPolicy": "Align by reviewed semantic unit; one or more intact English segments can correspond to a complete Chinese paragraph or contiguous sentence units. Do not zip positional indices. Preserve omissions/abbreviations in each version and keep headings/colophons separate."
+    },
+    {
+      "uid": "sn56.21",
+      "chineseTitle": "拘利村經第一",
+      "englishTitle": "At the Village of Koṭi (1st)",
+      "english": {
+        "translator": "Bhikkhu Sujato",
+        "authorUid": "sujato",
+        "publicUrl": "https://suttacentral.net/sn56.21/en/sujato",
+        "rawSource": {
+          "file": "sn56.21-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn56/sn56.21_translation-en-sujato.json",
+          "bytes": 1592,
+          "sha256": "509951aa81a6fa5a02ca752ecad9beb5bd8495bb80a966ef407ebbf06bbc4b02",
+          "retrievedUtc": "2026-12-02T23:13:45.814441+00:00"
+        },
+        "segmentCountIncludingHeadings": 23,
+        "bodySegmentCount": 20,
+        "headingSegmentIds": [
+          "sn56.21:0.1",
+          "sn56.21:0.2",
+          "sn56.21:0.3"
+        ],
+        "license": "CC0 1.0 Universal"
+      },
+      "chinese": {
+        "translator": "莊春江",
+        "authorUid": "zhuang",
+        "publicUrl": "https://suttacentral.net/sn56.21/zh/zhuang",
+        "originalProvider": "莊春江工作站／莊春江讀經站",
+        "originalProviderUrl": "https://agama.buddhason.org/",
+        "rawSource": {
+          "file": "sn56.21-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn56/sn56.21.html",
+          "bytes": 1665,
+          "sha256": "b68e762f42950546497a0b92c94b42de95f53fd69fd6a52ee10909cf05bb703c",
+          "retrievedUtc": "2026-12-02T23:13:45.798776+00:00"
+        },
+        "rawMatchesScApiTranslationExactly": true,
+        "paragraphCountExcludingFooter": 7,
+        "segmentedInSC": false,
+        "licenseNote": "Selected legacy HTML footer identifies translator/source, but has no explicit license. See separate permission evidence and its limitations."
+      },
+      "extractedBoundariesFile": "sn56.21-paragraphs.json",
+      "fullTextAlignmentPolicy": "Align by reviewed semantic unit; one or more intact English segments can correspond to a complete Chinese paragraph or contiguous sentence units. Do not zip positional indices. Preserve omissions/abbreviations in each version and keep headings/colophons separate."
+    },
+    {
+      "uid": "mn28",
+      "chineseTitle": "象足跡譬喻大經",
+      "englishTitle": "The Longer Simile of the Elephant’s Footprint",
+      "english": {
+        "translator": "Bhikkhu Sujato",
+        "authorUid": "sujato",
+        "publicUrl": "https://suttacentral.net/mn28/en/sujato",
+        "rawSource": {
+          "file": "mn28-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/mn/mn28_translation-en-sujato.json",
+          "bytes": 17638,
+          "sha256": "7857b23ea36f98c4e1d0771096c415140297bc0393b4aaced44f86b0f7595012",
+          "retrievedUtc": "2026-12-02T23:13:45.767963+00:00"
+        },
+        "segmentCountIncludingHeadings": 166,
+        "bodySegmentCount": 164,
+        "headingSegmentIds": [
+          "mn28:0.1",
+          "mn28:0.2"
+        ],
+        "license": "CC0 1.0 Universal"
+      },
+      "chinese": {
+        "translator": "莊春江",
+        "authorUid": "zhuang",
+        "publicUrl": "https://suttacentral.net/mn28/zh/zhuang",
+        "originalProvider": "莊春江工作站／莊春江讀經站",
+        "originalProviderUrl": "https://agama.buddhason.org/",
+        "rawSource": {
+          "file": "mn28-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/mn/mn28.html",
+          "bytes": 14674,
+          "sha256": "c6f52b10db8c97de8530b4ff17d36457a90d472d1c86d7ccfeaeff62189925f4",
+          "retrievedUtc": "2026-12-02T23:13:45.771251+00:00"
+        },
+        "rawMatchesScApiTranslationExactly": true,
+        "paragraphCountExcludingFooter": 30,
+        "segmentedInSC": false,
+        "licenseNote": "Selected legacy HTML footer identifies translator/source, but has no explicit license. See separate permission evidence and its limitations."
+      },
+      "extractedBoundariesFile": "mn28-paragraphs.json",
+      "fullTextAlignmentPolicy": "Align by reviewed semantic unit; one or more intact English segments can correspond to a complete Chinese paragraph or contiguous sentence units. Do not zip positional indices. Preserve omissions/abbreviations in each version and keep headings/colophons separate."
+    }
+  ],
+  "licensing": {
+    "english": {
+      "license": "CC0 1.0 Universal",
+      "notice": "English translation by Bhikkhu Sujato, SuttaCentral",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "chinese": {
+      "proposedLicense": "CC BY-NC-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+      "credit": "莊春江譯；來源：莊春江工作站／SuttaCentral鏡本。",
+      "adaptationNotice": "本頁僅重排中英對讀，未改寫譯文；中譯與對讀重排依CC BY-NC-SA 4.0分享。",
+      "evidenceStatus": "Original station HTTP/HTTPS blocked in this environment. Official SC AN4.169 same-translator footer directly confirms family CC BY-NC-SA4 terms for that text. A separate print-project file quotes station-wide terms, corroborating the scope but is not direct access to the station. Selected three legacy HTML texts have no license notice themselves. Do not claim direct original-site verification or blanket SC CC0.",
+      "implementationDecision": "For this non-commercial pilot, retain attribution and both source links, mark Chinese text and bilingual reformatting CC BY-NC-SA4, clearly distinguish English CC0. Evidence scope/limitations remain in developer documentation."
+    },
+    "evidence": [
+      {
+        "file": "bilara-license-pinned.md",
+        "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/LICENSE.md",
+        "sha256": "fb244eaafc121b9f5b14dbecb20ac407b3acf6eec8c5028fc1e3bd0afb1a6f3f",
+        "bytes": 322,
+        "role": "Direct official license for Bilara-supported translations including Sujato"
+      },
+      {
+        "file": "licensing_en.json",
+        "url": "https://suttacentral.net/localization/elements/licensing_en.json",
+        "sha256": "bdbb5226b19888b8a1ad00e06ca5dc11f8f3738b101acddfa0c54258a875c187",
+        "bytes": 4829,
+        "role": "Official general licensing page source: legacy third-party material is governed by its own terms, not automatically CC0"
+      },
+      {
+        "file": "zhuang-license-official-an4.169.html",
+        "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/an/an4/an4.169.html",
+        "sha256": "90e1f1b9ea5815449a0b26b33bb76c6094b5b4a7a4685b946a1516bbfd82c02e",
+        "bytes": 3448,
+        "role": "Official SC same-translator text footer directly states family decision and CC BY-NC-SA 4.0 for that discourse"
+      },
+      {
+        "file": "zhuang-license-thirdparty.md",
+        "url": "https://raw.githubusercontent.com/LZong-tw/buddhason-a4-print/821cab23af94f422b90aced332ce23ea0357781f/LICENSE-CONTENT.md",
+        "sha256": "588c07daae9c72a2c1cdff097faa0cfe46f83cb176509b1ca2a1148644ed176c",
+        "bytes": 2109,
+        "role": "Independent print-project license records verbatim station-wide notice from original menu.js/show_foot, December 2026; original website not directly accessible here"
+      }
+    ]
+  },
+  "sourceAccess": {
+    "suttacentralApi": "verified HTTP200",
+    "suttacentralOfficialGithub": "verified HTTP200, immutable commits saved",
+    "originalZhuangHttps": "network tunnel403; no claim about public availability",
+    "originalZhuangHttp": "HTTP403",
+    "fallback": "Authoritative SC mirror provides exact original translator text and author/source footers."
+  },
+  "alignmentNotes": [
+    "Chinese is legacy unsegmented HTML, no matching SC segment IDs.",
+    "English Bilara headings remain separate from body; body segments stay in original order.",
+    "MN28 Chinese includes final discourse colophon among 30 paragraphs; rendering must retain it as paratext and not force an English body match.",
+    "Use grouping metadata and explicit source references rather than auto-generated translations.",
+    "English repeated passage may be expanded or abbreviated differently from Chinese; preserve both source forms and add a concise editorial note where needed.",
+    "No reader/story/progress/game/SEO files changed by this researcher."
+  ],
+  "researchStatus": "final; frozen for this pilot; no further site searches required"
+}
