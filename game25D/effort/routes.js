@@ -9,7 +9,7 @@ export const EFFORT_LANDMARKS=Object.freeze([
 // The street reviews Eightfold Path; its primary arrival remains the station
 // in Wisdom Capital, so it does not move that chapter's mainline entrance.
 export const EFFORT_BOOK_IDS=Object.freeze(['right-effort']);
-export const EFFORT_URL=new URL('./?v=sand-sea-1',import.meta.url).href;
+export const EFFORT_URL=new URL('./?v=faith-fjord-1',import.meta.url).href;
 export const isEffortLandmark=id=>EFFORT_LANDMARKS.some(m=>m.id===id);
 export function selectEffortEntry(progress,preferredId=null){
   for(const id of [preferredId,progress?.currentLandmarkId,...EFFORT_LANDMARKS.map(m=>m.id)]){

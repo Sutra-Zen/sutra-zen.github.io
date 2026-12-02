@@ -1,0 +1,49 @@
+{
+  "dateTaipei": "2026-12-02",
+  "status": "Author-requested concept only. Not added to the game, no runtime map/terrain/foreground/navigation changes and no publication.",
+  "concept": "Faith Fjord: near-bank Four Unshakable Confidences Harbor and Wooden Recollection Lighthouse; opposite-bank Thirty-Seven Factors sea-and-land harbor across open water, with separate ferry landings.",
+  "visualReference": {
+    "path": "/workspace/sutrazen-map/game25D/sandsea/assets/sand-sea-region.png",
+    "nativeSize": [
+      1672,
+      941
+    ],
+    "sha256": "164bd2b81cb61c4deb2a1852655bb174459b3dfdc817d17bf25c5ac894b03fa2",
+    "use": "Inspected for neighboring pale gray coastal cliffs, turquoise bay, warm road and dry-grass eastern seam. This is a newly generated image from an explicit text description, not a pixel edit or stitched composite of the reference."
+  },
+  "output": {
+    "path": "faith-fjord-concept.png",
+    "nativeSize": [
+      1672,
+      941
+    ],
+    "bytes": 3825644,
+    "sha256": "dedc7da18c780180577b47e34de538d279e8d7fd85602ee8a01e2c9e81867120"
+  },
+  "generatedOriginal": "/workspace/generated_images/exec-875424b2-f9cd-4ee3-8da7-5e14ef7f0eac.png",
+  "promptFile": "faith-fjord-concept.prompt.txt",
+  "operation": "image_gen new image. Copied generated original unchanged; no crop, upscale, resize, compositing or post-generation pixel manipulation.",
+  "visualInspection": [
+    "Near shore right contains a smaller warm-stone harbor square, timber-roof pavilion, substantial pier and covered ferry. Near shore lower middle contains a separately recognizable wooden lighthouse connected by broad dry coastal road.",
+    "Opposite upper-left shore has a larger layered timber-and-stone port: gate, warehouses, piers, sailing boats, a timber hoist and another ferry landing. Open fjord water clearly separates the two ports; no bridge spans the channel.",
+    "Pale layered cliffs, varied pines, warm coastal grass and shallow cyan-to-deep-blue water maintain the requested coastal palette.",
+    "Dry rightward road extends to actual frame edge; no bottom stairs/portal and no baked playable/NPC characters or deliberate UI labels."
+  ],
+  "approximateNativeSeam": {
+    "eastRoadCenter": [
+      1672,
+      465
+    ],
+    "note": "Draft east-road height differs from Sand Sea west-road center around y410 by about55nativepixels. This requires panorama composition adjustment or future production-art refinement; not certified as seamless."
+  },
+  "verification": [
+    "Local PNG decodes and passes Pillow verify().",
+    "Native1672x941, byte count and SHA256 recorded.",
+    "No browser/GPU testing, repository edits, commit, deployment or runtime playability claim."
+  ],
+  "limits": [
+    "Concept composition only; it does not prove a traversable game region or pixel-perfect stitching to existing maps.",
+    "Some tiny architectural decorative marks may resemble ornamental plaque glyphs; there are no authored readable labels.",
+    "Native resolution only; no4K/upscaling claim."
+  ]
+}

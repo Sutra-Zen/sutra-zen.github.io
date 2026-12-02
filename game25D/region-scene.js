@@ -8,10 +8,11 @@ import {TRAIN_SCENE_IDS} from '../play/opening/data.js?v=joy-walk-game-1';
 import {storyStore} from '../play/story/store.js?v=joy-walk-game-1';
 import {getLiveWorldProgress} from './world/progression.js?v=painted-world-1';
 import {createWisdomNavigation} from './wisdom/navigation.js?v=wisdom-traversal-2';
-import {createWaterShimmer} from './water-shimmer.js?v=sand-sea-1';
+import {createWaterShimmer} from './water-shimmer.js?v=faith-fjord-1';
+import {createRegionFerry} from './ferry-ride.js?v=faith-fjord-1';
 import {getArrivalRegionYaw,getSavedRegionYaw} from './arrival-facing.js?v=region-continuity-1';
 import {createRegionControlLayout} from './region-controls-layout.js?v=region-continuity-1';
-import {getCoveredRegionView} from './region-camera.js?v=region-continuity-1';
+import {getCoveredRegionView} from './region-camera.js?v=faith-fjord-1';
 
 // Shared region controller. Config callbacks own regional routing; original
 // journey, mandatory presentation and storage policies retain their URL identity.
@@ -23,30 +24,31 @@ const POSITION_KEY=config.positionKey,params=new URLSearchParams(location.search
 const progressSignature=state=>JSON.stringify({collection:store.get(),story:storyStore.get?.()??null,currentBookId:state.currentBookId,requiredEvent:state.requiredEvent??null});
 const accessCache=new Map();
 let uiBoxes=[],lastUIAt=-Infinity,autoWalk=null,autoPlanning=false,autoToken=0,portals=[],afterOverviewClose=null,lastModalOpen=false;
+let ferry=null,ferryAfterDestination=null,ferrySignature=null;
 let progress=getLiveWorldProgress(),ready=false,disposed=false,navigating=false,shell=null,traveller=null,waterEffects=null,frame=0,lastTime=0,totalDistance=0,moving=false,blocked=false,fitView=false,toastUntil=0;
 let observedProgressSignature=progressSignature(progress);
 let selected=config.selectEntry(progress,params.get('landmark'))||WISDOM_LANDMARKS[0].id,mapSelected=selected,view={x:0,y:0,width:innerWidth,height:innerHeight,scale:1};
 const accessIdFor=id=>{const m=WISDOM_LANDMARKS.find(m=>m.id===id);return m?.accessLandmarkId||m?.alias||id;};
 const terrain=config.createTerrain({isRegionOpen:id=>progress.canEnter(accessIdFor(id)),isGateOpen:id=>progress.canEnter(accessIdFor(id))}),projection=createPaintedProjection(C.projection),position={...terrain.entry},keys=new Set(),labels=new Map(),occluders=[];
 const navigation=(config.createNavigation||createWisdomNavigation)(terrain),decorations=[];
-const context=extra=>({terrain,progress,landmarks:WISDOM_LANDMARKS,portals,search:location.search,...extra});
+const context=extra=>({terrain,progress,landmarks:WISDOM_LANDMARKS,portals,position:{...position},search:location.search,...extra});
 const entity=id=>WISDOM_LANDMARKS.find(m=>m.id===id)||portals.find(p=>p.id===id);
 const isPortal=id=>portals.some(p=>p.id===id);
 const finitePoint=p=>Number.isFinite(p?.x)&&Number.isFinite(p?.z)&&Number.isFinite(p?.y??p?.height);
 const entities=()=>[...WISDOM_LANDMARKS,...portals];
-const displayLabel=m=>m.kind==='service'?m.label:isPortal(m.id)?(m.available===false?'通往'+m.label+'（道路預留）':'前往'+m.label):m.label;
+const displayLabel=m=>(m.kind==='service'||m.kind==='ferry')?m.label:isPortal(m.id)?(m.available===false?'通往'+m.label+'（道路預留）':'前往'+m.label):m.label;
 function updatePortals(){portals=(typeof config.portals==='function'?config.portals(context()):config.portals||[]).map(p=>({...p}));}
 function regionAccess(id){
  if(!accessCache.has(id)){
   const portal=portals.find(p=>p.id===id);
-  accessCache.set(id,portal?((portal.kind==='service'?terrain.serviceAccess?.(id):null)||terrain.portalAccess?.(id)||{interaction:portal.point,unlocked:portal.available!==false}):terrain.landmarkAccess(id));
+  accessCache.set(id,portal?((portal.kind==='ferry'?terrain.ferryAccess?.(id):portal.kind==='service'?terrain.serviceAccess?.(id):null)||terrain.portalAccess?.(id)||{interaction:portal.point,unlocked:portal.available!==false}):terrain.landmarkAccess(id));
  }
  return accessCache.get(id);
 }
 function physicalPoint(id){const a=regionAccess(id);return a?.interaction||a?.approach||a?.point||(Number.isFinite(a?.x)?a:null)||(isPortal(id)?entity(id)?.point:null);}
 function logicalAccess(id){
  const portal=portals.find(p=>p.id===id);
- if(portal)return {revealed:true,canEnter:portal.available!==false&&Boolean(portal.href)&&finitePoint(physicalPoint(id))&&regionAccess(id)?.unlocked!==false,status:portal.available===false?'locked':'available'};
+ if(portal)return {revealed:true,canEnter:portal.available!==false&&(portal.kind==='ferry'?Boolean(config.ferryEnabled&&terrain.ferryAccess?.(id)?.available):Boolean(portal.href))&&finitePoint(physicalPoint(id))&&regionAccess(id)?.unlocked!==false,status:portal.available===false?'locked':'available'};
  return progress.accessFor(accessIdFor(id));
 }
 const lockedReason=id=>isPortal(id)?(entity(id).copy||'這段道路仍在準備中。'):progress.lockedReason(accessIdFor(id));
@@ -56,12 +58,12 @@ setMapMode('25d');
 if(config.artURL){const url=new URL(config.artURL,location.href).href;$('#wisdom-art').src=url;$('#wisdom-map-image img').src=url;document.documentElement.style.setProperty('--region-art','url('+JSON.stringify(url)+')');}
 $('#wisdom-map-image').style.aspectRatio=(C.artworkWidth||C.width)+' / '+(C.artworkHeight||C.height);
 const modalOpen=()=>Boolean(document.querySelector('dialog[open]'));
-const joystick=createJoystick({host:$('#wisdom-stick'),enabled:()=>ready&&!disposed&&!navigating&&!document.hidden&&!modalOpen(),onStart:()=>{cancelAuto();fitView=false;stage.focus({preventScroll:true});},label:'拖曳圓盤行走，拖得越遠走得越快。也可使用方向鍵或 W A S D。'});
+const joystick=createJoystick({host:$('#wisdom-stick'),enabled:()=>ready&&!disposed&&!navigating&&!ferry?.active&&!document.hidden&&!modalOpen(),onStart:()=>{cancelAuto();fitView=false;stage.focus({preventScroll:true});},label:'拖曳圓盤行走，拖得越遠走得越快。也可使用方向鍵或 W A S D。'});
 function stop(){keys.clear();joystick.stop();moving=false;cancelAuto();}
-function savePosition(){if(!ready||navigating)return;try{const yaw=traveller?.inspect().yaw;localStorage.setItem(POSITION_KEY,JSON.stringify({version:1,x:position.x,z:position.z,selected,...(Number.isFinite(yaw)?{yaw}:{} )}));}catch{}}
+function savePosition(){if(!ready||navigating)return;try{const safe=ferry?.active?ferry.boardingCheckpoint:position;if(!safe)return;const yaw=traveller?.inspect().yaw;localStorage.setItem(POSITION_KEY,JSON.stringify({version:1,x:safe.x,z:safe.z,selected,...(Number.isFinite(yaw)?{yaw}:{} )}));}catch{}}
 function handoff(href){savePosition();navigating=true;ready=false;stop();stage.inert=true;if(overview.open)overview.close();overview.inert=true;shell?.setVisible(false);window.SutraZenGameMusic?.prepareNavigation?.();location.replace(href);}
 function delegateRequired(){const saved=store.get();if(!saved.completed.length&&!Number.isInteger(saved.positions?.['four-truths'])&&!TRAIN_SCENE_IDS.every(id=>storyStore.hasSeen(id))){handoff('/game/?v=painted-world-game-1'+(TRAIN_SCENE_IDS.some(id=>storyStore.hasSeen(id))?'#opening':''));return true;}if(progress.requiredEvent){handoff(MAINLINE_URL);return true;}return false;}
-function refresh(){if(disposed||navigating)return;stop();progress=getLiveWorldProgress();observedProgressSignature=progressSignature(progress);accessCache.clear();if(delegateRequired())return;updatePortals();if(!isPortal(selected)&&!logicalAccess(selected).canEnter)selected=config.selectEntry(progress)||WISDOM_LANDMARKS[0].id;if(ready&&!terrain.isWalkable(position.x,position.z,C.footRadius)){Object.assign(position,terrain.entry);traveller.reset(position);}if(ready){updatePlace();updateDecorations();updateView();updateAutoButton();}if(overview.open)renderOverview();}
+function refresh(){if(disposed||navigating)return;stop();progress=getLiveWorldProgress();observedProgressSignature=progressSignature(progress);accessCache.clear();if(delegateRequired())return;updatePortals();if(!isPortal(selected)&&!logicalAccess(selected).canEnter)selected=config.selectEntry(progress)||WISDOM_LANDMARKS[0].id;if(ready&&!ferry?.active&&!terrain.isWalkable(position.x,position.z,C.footRadius)){Object.assign(position,terrain.entry);traveller.reset(position);}if(ready){updatePlace();updateDecorations();updateView();updateAutoButton();}if(overview.open)renderOverview();}
 for(const name of ['sutrazen:collection-progress','sutrazen:journey-state'])window.addEventListener(name,refresh);
 window.addEventListener('pageshow',event=>{
  if(disposed||navigating)return;
@@ -74,11 +76,12 @@ window.addEventListener('pageshow',event=>{
 });
 const keyMap={ArrowLeft:'left',KeyA:'left',ArrowRight:'right',KeyD:'right',ArrowUp:'up',KeyW:'up',ArrowDown:'down',KeyS:'down'};
 const inputTarget=node=>node?.closest?.('input,textarea,select,button,a,[contenteditable="true"]');
-window.addEventListener('keydown',e=>{if(!keyMap[e.code]||!ready||disposed||navigating||modalOpen()||inputTarget(e.target)||e.ctrlKey||e.altKey||e.metaKey)return;e.preventDefault();cancelAuto();fitView=false;keys.add(e.code);});window.addEventListener('keyup',e=>keys.delete(e.code));
+window.addEventListener('keydown',e=>{if(!keyMap[e.code]||!ready||disposed||navigating||ferry?.active||modalOpen()||inputTarget(e.target)||e.ctrlKey||e.altKey||e.metaKey)return;e.preventDefault();cancelAuto();fitView=false;keys.add(e.code);});window.addEventListener('keyup',e=>keys.delete(e.code));
 window.addEventListener('blur',()=>{stop();savePosition();});document.addEventListener('visibilitychange',()=>{stop();savePosition();lastTime=0;});window.addEventListener('pagehide',()=>{savePosition();waterEffects?.setPaused(true);});document.addEventListener('focusin',e=>{if(inputTarget(e.target)&&e.target.id!=='wisdom-auto')stop();});stage.addEventListener('pointerdown',e=>{if(!e.target.closest('button,a,.sz-joystick'))stage.focus({preventScroll:true});});
 function input(){const down=new Set([...keys].map(k=>keyMap[k])),stick=joystick.getVector();let x=Number(down.has('right'))-Number(down.has('left'))+stick.x,z=Number(down.has('down'))-Number(down.has('up'))-stick.y;const length=Math.hypot(x,z);if(length>1){x/=length;z/=length;}return{x,z,magnitude:Math.min(length,1)};}
 function defaultScale(){return stage.clientWidth<650?1.35:Math.max(.9,Math.min(1.3,stage.clientHeight/C.height*1.25));}
-function actorScreenRect(){const p=projection.project(position),x=view.x+p.x*view.scale,y=view.y+p.y*view.scale,s=C.projection.pixelsPerWorldUnit*view.scale;return{left:x-1.1*s,right:x+1.1*s,top:y-2.5*s,bottom:y+.2*s};}
+function actorFootprint(){return ferry?.active?{halfWidth:3,above:4,below:.25}:{halfWidth:1.1,above:2.5,below:.2};}
+function actorScreenRect(){const p=projection.project(position),x=view.x+p.x*view.scale,y=view.y+p.y*view.scale,s=C.projection.pixelsPerWorldUnit*view.scale,f=actorFootprint();return{left:x-f.halfWidth*s,right:x+f.halfWidth*s,top:y-f.above*s,bottom:y+f.below*s};}
 const controlLayout=createRegionControlLayout({stage,getActorRect:actorScreenRect});
 function updateView(){
  const width=stage.clientWidth,height=stage.clientHeight;
@@ -88,13 +91,13 @@ function updateView(){
  // the existing overview dialog rather than exposing blurred outside strips.
  const box=stage.getBoundingClientRect();
  const obstacles=[...document.querySelectorAll('#wisdom-stick,.wisdom-tools,.game-hud__settings,#wisdom-enter')].filter(e=>e.getClientRects().length).map(e=>{const r=e.getBoundingClientRect();return{left:r.left-box.left,right:r.right-box.left,top:r.top-box.top,bottom:r.bottom-box.top};});
- const next=getCoveredRegionView({width:view.width,height:view.height,sceneWidth:C.width,sceneHeight:C.height,scale:view.scale,foot:projection.project(position),pixelsPerWorldUnit:C.projection.pixelsPerWorldUnit,obstacles});
+ const next=getCoveredRegionView({width:view.width,height:view.height,sceneWidth:C.width,sceneHeight:C.height,scale:view.scale,foot:projection.project(position),pixelsPerWorldUnit:C.projection.pixelsPerWorldUnit,obstacles,footprint:actorFootprint()});
  Object.assign(view,{x:next.x,y:next.y,scale:next.scale});
  world.style.setProperty('--label-scale',String(1/view.scale));
  world.style.transform='translate('+view.x+'px,'+view.y+'px) scale('+view.scale+')';
  traveller?.setDisplayScale(view.scale);controlLayout.update();placeLabels();
 }
-function placeActor(){const p=traveller.getProjectedFoot();actor.style.transform='translate('+p.x+'px,'+p.y+'px)';const actorDepth=position.z*projection.cos+position.y*projection.sin;for(const o of occluders){const foot=terrain.pixelToWorld(o.foot,o.height??0),depth=foot.z*projection.cos+foot.y*projection.sin;const front=actorDepth<depth;o.element.hidden=!front;o.element.dataset.depth=front?'front':'back';}for(const d of decorations)d.element.style.zIndex=actorDepth<d.depth?'4':'1';}
+function placeActor(){const p=ferry?.active?projection.project(position):traveller.getProjectedFoot();actor.style.transform='translate('+p.x+'px,'+p.y+'px)';const actorDepth=position.z*projection.cos+position.y*projection.sin;for(const o of occluders){const foot=terrain.pixelToWorld(o.foot,o.height??0),depth=foot.z*projection.cos+foot.y*projection.sin;const front=actorDepth<depth;o.element.hidden=!front;o.element.dataset.depth=front?'front':'back';}for(const d of decorations)d.element.style.zIndex=actorDepth<d.depth?'4':'1';}
 function labelPoint(id){const p=projection.project(pointFor(id));return {...p,y:p.y-(isPortal(id)?110/Math.max(view.scale,.1):12)};}
 function placeLabels(){
  if(!labels.size)return;
@@ -117,19 +120,40 @@ function isNear(id){const a=regionAccess(id);if(isPortal(id))return Boolean(fini
 function select(id){if(!entity(id))return;selected=id;updatePlace();updateDecorations();}
 function updatePlace(){
  let nearest=null;for(const m of entities())if((isPortal(m.id)?nearPoint(m.id):isNear(m.id))&&(!nearest||distanceTo(m.id)<distanceTo(nearest)))nearest=m.id;
- if(nearest&&!autoWalk&&!autoPlanning)selected=nearest;
+ if(nearest&&!autoWalk&&!autoPlanning&&!ferry?.active)selected=nearest;
  const m=entity(selected),access=logicalAccess(selected),near=isNear(selected),quest=WISDOM_LANDMARKS.find(m=>m.id===progress.currentLandmarkId)||WISDOM_LANDMARKS.find(m=>accessIdFor(m.id)===progress.currentLandmarkId);
  $('#quest-title').textContent=quest?quest.label:config.title;
  $('#quest-copy').textContent=quest?'下一站：'+quest.label+'。'+(config.questPrompt||'循著小徑前進。'):progress.currentBookId?'下一站在其他區域，可按下方按鍵接續旅程。':(config.explorePrompt||'沿著小徑，繼續探索與複習。');
- const enter=$('#wisdom-enter'),available=near&&access.canEnter&&!autoWalk&&!autoPlanning&&!modalOpen()&&!navigating&&!disposed;
+ const enter=$('#wisdom-enter'),available=near&&access.canEnter&&!autoWalk&&!autoPlanning&&!ferry?.active&&!modalOpen()&&!navigating&&!disposed;
  const visibilityChanged=enter.hidden===available;if(visibilityChanged)lastUIAt=-Infinity;
  enter.hidden=!available;enter.disabled=!available;
- enter.textContent=available?(isPortal(selected)?displayLabel(m):journeyFor(m.bookId).label):'';
+ enter.textContent=available?(m.kind==='ferry'?m.actionLabel:isPortal(selected)?displayLabel(m):journeyFor(m.bookId).label):'';
  if(available){const actionLabel=isPortal(selected)?enter.textContent:enter.textContent+'：'+m.label;enter.setAttribute('aria-label',actionLabel);enter.setAttribute('title',actionLabel);}
  if(visibilityChanged)updateView();
 }
 function updateDecorations(){for(const m of entities()){const p=labelPoint(m.id),a=logicalAccess(m.id),b=labels.get(m.id);if(!b)continue;b.style.left=p.x+'px';b.style.top=p.y+'px';b.className='wisdom-label'+(isPortal(m.id)?' wayfinding':'')+(m.kind==='service'?' service':'')+(a.canEnter?'':' locked')+(accessIdFor(m.id)===progress.currentLandmarkId?' current':'');b.textContent=a.revealed?displayLabel(m):'尚未揭曉';}for(const d of decorations)d.element.hidden=typeof d.visible==='function'?!d.visible(progress):false;}
 function toast(message){$('#wisdom-status').textContent=message;$('#wisdom-status').hidden=false;toastUntil=performance.now()+3000;}
+function startFerry(id,afterDestination=null){
+ if(!ferry||ferry.active||!ready||disposed||navigating||modalOpen())return false;
+ progress=getLiveWorldProgress();accessCache.clear();updatePortals();if(delegateRequired()||!logicalAccess(id).canEnter||!isNear(id))return false;
+ stop();savePosition();
+ if(!ferry.start(id,position)){toast('請先走近渡口，再搭船前往對岸。');return false;}
+ Object.assign(position,ferry.getState().position);
+ ferryAfterDestination=afterDestination?{...afterDestination}:null;ferrySignature=progressSignature(progress);
+ actor.style.visibility='hidden';selected=id;updatePlace();updateAutoButton();updateView();
+ toast('正在搭船，抵達碼頭後就能繼續行走。');return true;
+}
+function finishFerry(sailing,now){
+ const next=ferryAfterDestination,signature=ferrySignature;ferryAfterDestination=null;ferrySignature=null;
+ Object.assign(position,sailing.arrival);actor.style.visibility='';
+ const from=sailing.waterPosition||sailing.arrival,dx=position.x-from.x,dz=position.z-from.z;
+ const yaw=Math.hypot(dx,dz)>1e-8?Math.atan2(dx,dz):traveller.inspect().yaw;
+ traveller.update({position,yaw,teleport:true,dt:0,now,displayScale:view.scale});
+ progress=getLiveWorldProgress();accessCache.clear();updatePortals();if(delegateRequired())return;
+ updatePlace();updateDecorations();updateAutoButton();updateView();savePosition();
+ toast(sailing.toBank==='far'?'已抵達三十七道品海陸港。':'已回到四不壞淨港。');
+ if(next&&signature===progressSignature(progress)&&!modalOpen()&&!document.hidden)beginAuto(next);
+}
 function destinationForNext(){
  if(config.resolveAutoDestination){const destination=config.resolveAutoDestination(context());return entity(destination?.id)?.kind==='service'?{type:'world',href:WORLD_URL}:destination;}
  const target=WISDOM_LANDMARKS.find(m=>m.id===progress.currentLandmarkId)||WISDOM_LANDMARKS.find(m=>accessIdFor(m.id)===progress.currentLandmarkId);
@@ -137,16 +161,17 @@ function destinationForNext(){
 }
 function updateAutoButton(){
  const button=$('#wisdom-auto');if(!button)return;
- button.disabled=!ready||navigating||disposed||(!progress.currentBookId&&!autoWalk&&!autoPlanning);
+ button.disabled=!ready||navigating||disposed||Boolean(ferry?.active)||(!progress.currentBookId&&!autoWalk&&!autoPlanning);
  button.setAttribute('aria-pressed',String(Boolean(autoWalk||autoPlanning)));
  const dest=progress.currentBookId?destinationForNext():null;
- button.textContent=autoPlanning?'正在找路…':autoWalk?'停止自動行走':!progress.currentBookId?'旅程已完成':dest?.type==='world'?'前往下一站':'自動前往下一關';
+ button.textContent=ferry?.active?'渡船航行中…':autoPlanning?'正在找路…':autoWalk?'停止自動行走':!progress.currentBookId?'旅程已完成':dest?.type==='world'?'前往下一站':'自動前往下一關';
 }
 function cancelAuto(){const active=autoWalk||autoPlanning;autoWalk=null;autoPlanning=false;autoToken++;if(active){updateAutoButton();if(ready&&!navigating&&!disposed)updatePlace();}}
 function finishAuto(destination){
  cancelAuto();progress=getLiveWorldProgress();accessCache.clear();updatePortals();if(delegateRequired())return;
  const id=destination.id;selected=id;updatePlace();updateDecorations();updateAutoButton();savePosition();
  const m=entity(id);
+ if(destination.type==='ferry'||m?.kind==='ferry'){startFerry(id,destination.afterDestination);return;}
  if(destination.type==='portal'){
   if(logicalAccess(id).canEnter&&isNear(id)&&destination.href){if(m.kind==='service')config.onRegionVisit?.(progress);handoff(destination.href);return;}
   toast(logicalAccess(id).canEnter?'已到道路口，可按下方按鍵換區。':lockedReason(id));return;
@@ -154,9 +179,10 @@ function finishAuto(destination){
  toast('已抵達'+m.label+'，可按下方按鍵閱讀。');
 }
 function beginAuto(destination){
- if(!destination||!ready||disposed||navigating||modalOpen())return;
+ if(!destination||!ready||disposed||navigating||ferry?.active||modalOpen())return;
  if(destination.type==='world'){handoff(destination.href||WORLD_URL);return;}
  progress=getLiveWorldProgress();accessCache.clear();updatePortals();if(delegateRequired())return;
+ destination=config.resolveLocalDestination?.(destination,context())||destination;
  const id=destination.id;if(!entity(id)||!logicalAccess(id).canEnter)return;
  stop();if(isNear(id)){finishAuto(destination);return;}
  const token=++autoToken;autoPlanning=true;select(id);updateAutoButton();stage.focus({preventScroll:true});
@@ -169,7 +195,7 @@ function beginAuto(destination){
  },0));
 }
 function startAutoNext(){
- if(!ready||disposed||navigating||modalOpen())return;
+ if(!ready||disposed||navigating||ferry?.active||modalOpen())return;
  if(autoWalk||autoPlanning){stop();toast('已停止自動行走。');stage.focus({preventScroll:true});return;}
  progress=getLiveWorldProgress();accessCache.clear();updatePortals();if(delegateRequired()||!progress.currentBookId)return;
  beginAuto(destinationForNext());
@@ -179,6 +205,7 @@ $('#wisdom-enter').addEventListener('click',()=>{
  if(!ready||navigating)return;progress=getLiveWorldProgress();accessCache.clear();updatePortals();
  if(delegateRequired()||!isNear(selected)||!logicalAccess(selected).canEnter)return;
  stop();savePosition();const m=entity(selected);
+ if(m.kind==='ferry'){startFerry(m.id);return;}
  if(isPortal(selected)){if(m.kind==='service')config.onRegionVisit?.(progress);handoff(m.href);return;}
  window.SutraZenGameMusic?.prepareNavigation?.();location.assign(journeyFor(m.bookId).href);
 });
@@ -188,9 +215,9 @@ function renderOverview(){
  for(const m of entities()){const p=projection.project(pointFor(m.id)),a=logicalAccess(m.id),b=document.createElement('button');b.type='button';b.className='map-mark';b.textContent=a.revealed?displayLabel(m):'尚未揭曉';b.style.left=p.x/C.width*100+'%';b.style.top=p.y/C.height*100+'%';b.addEventListener('click',()=>{mapSelected=m.id;mapDetail();});marks.append(b);const opt=document.createElement('option');opt.value=m.id;opt.textContent=(a.revealed?displayLabel(m):'尚未揭曉')+(a.canEnter?'':'（尚未開放）');choices.append(opt);}
  const p=projection.project(position);$('#map-you').style.left=p.x/C.width*100+'%';$('#map-you').style.top=p.y/C.height*100+'%';mapDetail();
 }
-function mapDetail(){const m=entity(mapSelected),a=logicalAccess(mapSelected);$('#map-destination').value=mapSelected;$('#map-place').textContent=a.revealed?displayLabel(m):'尚未揭曉的旅程';$('#map-copy').textContent=a.canEnter?(isPortal(mapSelected)?(m.kind==='service'?(m.copy||'沿路走到入口，再進入城池。'):'沿路走到出口，再前往另一區。'):'標示位置後，沿著小徑走近這一站。'):lockedReason(mapSelected);$('#map-track').textContent=isPortal(mapSelected)?'沿路前往':'標示位置';$('#map-track').disabled=!a.canEnter;}
+function mapDetail(){const m=entity(mapSelected),a=logicalAccess(mapSelected);$('#map-destination').value=mapSelected;$('#map-place').textContent=a.revealed?displayLabel(m):'尚未揭曉的旅程';$('#map-copy').textContent=a.canEnter?(isPortal(mapSelected)?((m.kind==='service'||m.kind==='ferry')?(m.copy||'沿路走到入口。'):'沿路走到出口，再前往另一區。'):'標示位置後，沿著小徑走近這一站。'):lockedReason(mapSelected);$('#map-track').textContent=isPortal(mapSelected)?'沿路前往':'標示位置';$('#map-track').disabled=!a.canEnter||Boolean(ferry?.active);}
 $('#map-destination').addEventListener('change',e=>{mapSelected=e.target.value;mapDetail();});$('#map-close').addEventListener('click',()=>overview.close());
-$('#map-track').addEventListener('click',()=>{if(!logicalAccess(mapSelected).canEnter)return;const id=mapSelected;select(id);if(isPortal(id)){const destination={type:'portal',id,href:entity(id).href};afterOverviewClose=()=>beginAuto(destination);}overview.close();if(!isPortal(id))toast('已標示：'+entity(selected).label);});
+$('#map-track').addEventListener('click',()=>{if(ferry?.active||!logicalAccess(mapSelected).canEnter)return;const id=mapSelected;select(id);if(isPortal(id)){const destination={type:entity(id).kind==='ferry'?'ferry':'portal',id,href:entity(id).href};afterOverviewClose=()=>beginAuto(destination);}overview.close();if(!isPortal(id))toast('已標示：'+entity(selected).label);});
 overview.addEventListener('close',()=>{stop();updatePlace();stage.focus({preventScroll:true});const follow=afterOverviewClose;afterOverviewClose=null;const token=autoToken;if(follow)requestAnimationFrame(()=>{if(token===autoToken&&ready&&!disposed&&!navigating)follow();});});
 $('#wisdom-overview')?.addEventListener('click',openOverview);$('#wisdom-locate')?.addEventListener('click',()=>{stop();fitView=false;view.scale=defaultScale();updateView();stage.focus({preventScroll:true});});for(const b of document.querySelectorAll('[data-zoom]'))b.addEventListener('click',()=>{stop();fitView=false;view.scale=THREE.MathUtils.clamp(view.scale*(b.dataset.zoom==='in'?1.18:1/1.18),Math.min(view.width/C.width,view.height/C.height),1.7);updateView();stage.focus({preventScroll:true});});
 const worldLink=$('#wisdom-world-link');if(worldLink)worldLink.href=WORLD_URL;for(const a of document.querySelectorAll('a[href*="view=world"]'))a.addEventListener('click',()=>{stop();savePosition();window.SutraZenGameMusic?.prepareNavigation?.();});
@@ -206,6 +233,7 @@ async function start(){
  const art=$('#wisdom-art');await art.decode();if(art.naturalWidth!==(C.artworkWidth||C.width)||art.naturalHeight!==(C.artworkHeight||C.height))throw Error(config.title+'圖像尺寸不符。');
  if(disposed||navigating)return;progress=getLiveWorldProgress();accessCache.clear();updatePortals();if(delegateRequired())return;
  if(config.regionId)waterEffects=createWaterShimmer({host:world,scene:C,region:config.regionId});
+ if(config.ferryEnabled){ferry=createRegionFerry({host:world,scene:C,terrain,boatURL:config.boatURL});if(!(await ferry.ready))throw Error('渡船圖像無法載入。');}
  const arrival=config.resolveArrival?.(context());let autoOnReady=false,arrivedViaPortal=false,initialYaw=.22;
  let restored=null;try{restored=JSON.parse(localStorage.getItem(POSITION_KEY)||'null');}catch{}if(arrival?.point&&Number.isFinite(arrival.point.x)&&Number.isFinite(arrival.point.z)){
   const p=arrival.point;if(terrain.isWalkable(p.x,p.z,C.footRadius)){Object.assign(position,{x:p.x,z:p.z,y:terrain.heightAt(p.x,p.z)});initialYaw=getArrivalRegionYaw(terrain.portalAccess(params.get('entry')),position);autoOnReady=arrival.autoNext===true;arrivedViaPortal=true;}else Object.assign(position,terrain.entry);
@@ -224,7 +252,7 @@ async function start(){
  view.scale=defaultScale();updateView();updatePlace();updateDecorations();placeActor();placeLabels();const now=performance.now();traveller.update({position,distance:0,moving:false,dt:0,now,displayScale:view.scale});traveller.render(now);ready=true;updateAutoButton();loading.hidden=true;document.body.dataset[config.stateAttribute]='ready';
  if(arrivedViaPortal){savePosition();try{const url=new URL(location.href);url.searchParams.delete('entry');url.searchParams.delete('auto');history.replaceState(history.state,'',url.href);}catch{}}
  config.onRegionVisit?.(progress);stage.focus({preventScroll:true});
- window[config.apiName]=Object.freeze({getState:()=>({version:config.version,ready,moving,blocked,totalDistance,position:{...position},projectedFoot:projection.project(position),view:{...view},uiLayout:controlLayout.inspect(),selected,currentBookId:progress.currentBookId,currentLandmarkId:progress.currentLandmarkId,completedIds:progress.completedIds,joystick:joystick.getVector(),actor:traveller.inspect(),water:waterEffects?.inspect()??null,surface:terrain.sample(position.x,position.z,{radius:C.footRadius}),terrain:terrain.inspect(),occluders:occluders.map(o=>({id:o.id,foot:o.foot,depth:o.element.dataset.depth})),overviewOpen:overview.open,autoWalk:{active:Boolean(autoWalk),planning:autoPlanning,target:autoWalk?.target??null,index:autoWalk?.index??0,waypoints:autoWalk?.waypoints.length??0},landmarks:WISDOM_LANDMARKS.map(m=>({...m,access:logicalAccess(m.id),point:pointFor(m.id),pixel:projection.project(pointFor(m.id))})),portals:portals.map(p=>({...p,access:logicalAccess(p.id),point:pointFor(p.id)}))}),openOverview});
+ window[config.apiName]=Object.freeze({getState:()=>({version:config.version,ready,moving,blocked,totalDistance,position:{...position},projectedFoot:projection.project(position),view:{...view},uiLayout:controlLayout.inspect(),selected,currentBookId:progress.currentBookId,currentLandmarkId:progress.currentLandmarkId,completedIds:progress.completedIds,joystick:joystick.getVector(),actor:traveller.inspect(),ferry:ferry?.getState()??null,water:waterEffects?.inspect()??null,surface:terrain.sample(position.x,position.z,{radius:C.footRadius}),terrain:terrain.inspect(),occluders:occluders.map(o=>({id:o.id,foot:o.foot,depth:o.element.dataset.depth})),overviewOpen:overview.open,autoWalk:{active:Boolean(autoWalk),planning:autoPlanning,target:autoWalk?.target??null,index:autoWalk?.index??0,waypoints:autoWalk?.waypoints.length??0},landmarks:WISDOM_LANDMARKS.map(m=>({...m,access:logicalAccess(m.id),point:pointFor(m.id),pixel:projection.project(pointFor(m.id))})),portals:portals.map(p=>({...p,access:logicalAccess(p.id),point:pointFor(p.id)}))}),openOverview});
  let lastSave=0,lastControlLayout=0;
  function tick(now){
   if(disposed||navigating)return;
@@ -234,7 +262,9 @@ async function start(){
    waterEffects?.setPaused(modal);
    if(now-lastControlLayout>200){controlLayout.update();lastUIAt=-Infinity;placeLabels();lastControlLayout=now;}
    const dt=Math.min(.05,Math.max(0,lastTime?(now-lastTime)/1000:0));lastTime=now;let distance=0;const c=input();
-   if(ready&&!modal&&c.magnitude>.001){
+   if(ready&&!modal&&ferry?.active){
+    const sailing=ferry.step(dt);if(sailing){Object.assign(position,sailing.position);updateView();if(sailing.arrived)finishFerry(sailing,now);}
+   }else if(ready&&!modal&&c.magnitude>.001){
     if(autoWalk||autoPlanning)cancelAuto();
     const step=terrain.solveMotion(position,{x:c.x*C.speed*dt,z:c.z*C.speed*dt},{radius:C.footRadius});blocked=step.blocked;distance=Math.hypot(step.x-position.x,step.z-position.z);
     if(distance>1e-8){Object.assign(position,{x:step.x,z:step.z,y:step.height});totalDistance+=distance;}
@@ -246,7 +276,7 @@ async function start(){
     if(step.arrived){autoWalk.index++;autoWalk.stuck=0;if(autoWalk.index>=autoWalk.waypoints.length)finishAuto(autoWalk.destination);}
     else{autoWalk.stuck=distance<1e-7?autoWalk.stuck+dt:0;if(autoWalk.stuck>.8){cancelAuto();updateAutoButton();toast('這段路暫時無法通過，請拖曳圓盤接手。');}}
    }else blocked=false;
-   if(navigating||disposed)return;moving=distance>1e-8;traveller.update({position,distance,moving,dt,now,displayScale:view.scale});placeActor();if(moving){updateView();updatePlace();}traveller.render(now);
+   if(navigating||disposed)return;moving=distance>1e-8;actor.style.visibility=ferry?.active?'hidden':'';if(!ferry?.active)traveller.update({position,distance,moving,dt,now,displayScale:view.scale});placeActor();if(moving){updateView();updatePlace();}if(!ferry?.active)traveller.render(now);
    if(toastUntil&&now>toastUntil){$('#wisdom-status').hidden=true;toastUntil=0;}if(moving&&now-lastSave>1500){savePosition();lastSave=now;}
    frame=requestAnimationFrame(tick);
   }catch(error){console.error(error);fail(config.title+'顯示中斷，請重新載入。');}
@@ -254,7 +284,7 @@ async function start(){
  frame=requestAnimationFrame(tick);
  if(autoOnReady){const token=autoToken;requestAnimationFrame(()=>{if(token===autoToken&&ready&&!disposed&&!navigating){progress=getLiveWorldProgress();if(!delegateRequired())startAutoNext();}});}
 }
-function fail(message){disposed=true;ready=false;stop();waterEffects?.destroy();cancelAnimationFrame(frame);loading.hidden=false;loading.replaceChildren();const h=document.createElement('h2');h.textContent=message;const retry=document.createElement('button');retry.type='button';retry.textContent='重新載入';retry.addEventListener('click',()=>location.reload());const back=document.createElement('a');back.href='/game/?mapMode=2d#map';back.textContent='開啟2D地圖';back.addEventListener('click',()=>setMapMode('2d'));loading.append(h,retry,back);document.body.dataset[config.stateAttribute]='unavailable';try{traveller?.dispose();}catch(error){console.error(error);}}
+function fail(message){disposed=true;ready=false;stop();waterEffects?.destroy();ferry?.dispose();cancelAnimationFrame(frame);loading.hidden=false;loading.replaceChildren();const h=document.createElement('h2');h.textContent=message;const retry=document.createElement('button');retry.type='button';retry.textContent='重新載入';retry.addEventListener('click',()=>location.reload());const back=document.createElement('a');back.href='/game/?mapMode=2d#map';back.textContent='開啟2D地圖';back.addEventListener('click',()=>setMapMode('2d'));loading.append(h,retry,back);document.body.dataset[config.stateAttribute]='unavailable';try{traveller?.dispose();}catch(error){console.error(error);}}
 start().catch(error=>{console.error(error);fail(config.title+'暫時無法載入，請重新載入。');});
 
 return Object.freeze({openOverview});

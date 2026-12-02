@@ -29,7 +29,7 @@ function createFloorGeometry(G){
  return{base,surfaces,solids,physicalAt,heightAt,project,pixelToWorld,pixelAtHeight,foot,triangleCount:triangles.length};
 }
 
-import {SANDSEA_GEOGRAPHY,SANDSEA_SCENE} from './geography.js?v=sand-sea-1';
+import {SANDSEA_GEOGRAPHY,SANDSEA_SCENE} from './geography.js?v=faith-fjord-1';
 export {SANDSEA_GEOGRAPHY,SANDSEA_SCENE};
 const G=SANDSEA_GEOGRAPHY,geometry=createFloorGeometry(G),{base,surfaces,solids,physicalAt,heightAt,project,pixelToWorld,pixelAtHeight,foot}=geometry;
 export function createSandseaTerrain({isRegionOpen=()=>true}={}){
