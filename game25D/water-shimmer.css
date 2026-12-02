@@ -1,0 +1,6 @@
+.sz-water-shimmer{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+.sz-water-glint{position:absolute;display:block;pointer-events:none;opacity:0;transform:translate(-50%,-50%) scale(.7);transform-origin:center;background:linear-gradient(90deg,#f1ffff00,#fffde9e6 48%,#fffde9e6 52%,#f1ffff00) center/100% 1px no-repeat,linear-gradient(0deg,#f1ffff00,#efffffc9 47%,#efffffc9 53%,#f1ffff00) center/1px 75% no-repeat,radial-gradient(ellipse at center,#f5ffffa6 0,#efffff33 18%,#f1ffff00 56%);animation:sz-water-glimmer var(--glint-duration,7000ms) ease-in-out var(--glint-delay,0ms) infinite}
+.sz-water-shimmer.is-paused .sz-water-glint{animation-play-state:paused}
+.sz-water-shimmer[hidden]{display:none}
+@keyframes sz-water-glimmer{0%,66%,100%{opacity:0;transform:translate(-50%,-50%) scale(.7)}74%{opacity:var(--glint-strength,.5);transform:translate(-50%,-50%) scale(1.12)}84%{opacity:.12;transform:translate(-50%,-50%) scale(.92)}92%{opacity:0;transform:translate(-50%,-50%) scale(.7)}}
+@media(prefers-reduced-motion:reduce){.sz-water-shimmer{display:none}.sz-water-glint{animation:none}}

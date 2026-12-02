@@ -1,0 +1,173 @@
+{
+  "result": "pass",
+  "scope": "Two painted 2.5D regions: Bamboo lower stone bridge foreground, compact near-only explicit action, icon settings, bounded intermittent water glints. Plains remains concept-only.",
+  "baselineMainSHA": "ba7bd2100a1e669ad2dfa00e95858d2b20b608d1",
+  "generatedUTC": "2026-12-02T01:09:33.438256+00:00",
+  "sourceSHA256": {
+    "game25D/bamboo/bamboo.css": "07b6d70c97a648b92ffc0f050d59b4fe3ddfa4167218963a7acd5456aa0f3189",
+    "game25D/bamboo/bamboo.js": "4138b9a6b24119a04f9f78e4d9822ca435fd18bc8d961a5bb8e0ffb79eae45e6",
+    "game25D/bamboo/index.html": "ec92618598caf7d640a5412a026daab3bd6e6b439e5fe787b06df93d6e10cea1",
+    "game25D/bamboo/occlusion.js": "1ff93088d497571878380e33743baf362d169186ab4a5e0b27edfc16097f867f",
+    "game25D/bamboo/routes.js": "3927dd60f3b8ac4fb0d506cf56ee389d4cdc304481e56bb710ac6460e86bc6a9",
+    "game25D/region-scene.js": "5f39d7f79461f690c6170739259aab4b20c7774d33e9056a440fef10f5729df4",
+    "game25D/region.css": "801ec2fdd9e287ae24d0219e0179d5f0fd1ad3046a35abd681ffa0b791804ed0",
+    "game25D/regions.js": "221732ee57db64e38b222a6e4cfff47dcf0de40d6b36dc14c36013b52b22744f",
+    "game25D/wisdom/index.html": "c04c1e76829c0a57bc899ae913d147e6a662623c2b69556e4e27b11b262ec802",
+    "game25D/wisdom/routes.js": "973ef65deb1e0616f7bc0dd5b349c83ee79c74ea10fb7762528f29fae26762fc",
+    "game25D/wisdom/wisdom.css": "283a48eecbce2a6eec1a8711f4c925eebb15bb7e56140ac21359436400d45384",
+    "game25D/wisdom/wisdom.js": "7f3a85dd4c690e5882ac27be53d32e87f7dee2ebd917027f87a0e102a7a38889",
+    "game25D/world/index.html": "e37b22c70304c4cb7f05453d6f98a5bbd029bd1b26efe20bb25e723861ec864c",
+    "game25D/world/world.js": "934624e1e3fd80262deac45e9180d7e378cc536322aff88013514ed5ed4c973f",
+    "game25D/water-shimmer.js": "b5c0020dde2494f9fdb202b611e68c86e77f63e7dbf0a759d241b2d754ef91f7",
+    "game25D/water-shimmer.css": "74135d29767cf962133fb96bd213ae0347b3d172cf3ab21280b56c77f0c19fed",
+    "game25D/bamboo/assets/bamboo-region.png": "d070f8dc8670f9e35bdc1f220a1e6a6f53c18e00c46c59196073d62a7d77fc8c",
+    "game25D/wisdom/assets/wisdom-capital-wide.png": "d85dfcf950f987a79344350901eedb7eca33f77ad10aa46f84b1e98c3db06eb1"
+  },
+  "checks": [
+    {
+      "name": "stone-bridge-silhouettes-and-transparent-openings",
+      "result": "pass",
+      "checks": 42,
+      "evidence": "/workspace/artifacts/sutrazen-bamboo-water-ui-release/bridge-cpu.json"
+    },
+    {
+      "name": "near-explicit-action-and-modal-lifecycle",
+      "result": "pass",
+      "checks": 50,
+      "evidence": "/workspace/artifacts/sutrazen-bamboo-water-ui-release/compact-ui-cpu.json"
+    },
+    {
+      "name": "final-water-points-geometry-lifecycle-no-extra-loop",
+      "result": "pass",
+      "checks": 22,
+      "evidence": "/workspace/artifacts/sutrazen-bamboo-water-ui-release/water-cpu-final.json"
+    },
+    {
+      "name": "original-region-routing-and-return-contract",
+      "result": "pass",
+      "checks": 72,
+      "evidence": "/workspace/artifacts/sutrazen-bamboo-water-ui-release/registry-cpu.json"
+    },
+    {
+      "name": "native-bridge-ui",
+      "result": "pass",
+      "recordedCases": 27,
+      "evidence": "/workspace/artifacts/sutrazen-bamboo-water-ui-release/native-bridge-ui.json",
+      "sourceSHA256": {
+        "game25D/bamboo/occlusion.js": "1ff93088d497571878380e33743baf362d169186ab4a5e0b27edfc16097f867f",
+        "game25D/water-shimmer.js": "6ad6473c117f7a9e9150b7825733578523c30fc14ef9adcfd2c27d2f04abe507",
+        "game25D/water-shimmer.css": "74135d29767cf962133fb96bd213ae0347b3d172cf3ab21280b56c77f0c19fed",
+        "game25D/region-scene.js": "5f39d7f79461f690c6170739259aab4b20c7774d33e9056a440fef10f5729df4"
+      }
+    },
+    {
+      "name": "native-cold-cached-auto",
+      "result": "pass",
+      "recordedCases": 4,
+      "evidence": "/workspace/artifacts/sutrazen-bamboo-water-ui-release/native-cold-cached-auto.json",
+      "sourceSHA256": {
+        "game25D/bamboo/occlusion.js": "1ff93088d497571878380e33743baf362d169186ab4a5e0b27edfc16097f867f",
+        "game25D/water-shimmer.js": "b5c0020dde2494f9fdb202b611e68c86e77f63e7dbf0a759d241b2d754ef91f7",
+        "game25D/water-shimmer.css": "74135d29767cf962133fb96bd213ae0347b3d172cf3ab21280b56c77f0c19fed",
+        "game25D/region-scene.js": "5f39d7f79461f690c6170739259aab4b20c7774d33e9056a440fef10f5729df4"
+      }
+    },
+    {
+      "name": "native-all-completed-stop",
+      "result": "pass",
+      "recordedCases": 2,
+      "evidence": "/workspace/artifacts/sutrazen-bamboo-water-ui-release/native-all-completed-stop.json",
+      "sourceSHA256": {
+        "game25D/bamboo/occlusion.js": "1ff93088d497571878380e33743baf362d169186ab4a5e0b27edfc16097f867f",
+        "game25D/water-shimmer.js": "b5c0020dde2494f9fdb202b611e68c86e77f63e7dbf0a759d241b2d754ef91f7",
+        "game25D/water-shimmer.css": "74135d29767cf962133fb96bd213ae0347b3d172cf3ab21280b56c77f0c19fed",
+        "game25D/region-scene.js": "5f39d7f79461f690c6170739259aab4b20c7774d33e9056a440fef10f5729df4"
+      }
+    },
+    {
+      "name": "native-original-story-reload",
+      "result": "pass",
+      "recordedCases": 2,
+      "evidence": "/workspace/artifacts/sutrazen-bamboo-water-ui-release/native-original-story-reload.json",
+      "sourceSHA256": {}
+    },
+    {
+      "name": "chromium-mobile-water",
+      "result": "pass",
+      "recordedCases": 23,
+      "evidence": "/workspace/artifacts/sutrazen-bamboo-water-ui-release/chromium-mobile-water.json",
+      "sourceSHA256": {
+        "game25D/region-scene.js": "5f39d7f79461f690c6170739259aab4b20c7774d33e9056a440fef10f5729df4",
+        "game25D/bamboo/occlusion.js": "1ff93088d497571878380e33743baf362d169186ab4a5e0b27edfc16097f867f",
+        "game25D/water-shimmer.js": "b5c0020dde2494f9fdb202b611e68c86e77f63e7dbf0a759d241b2d754ef91f7",
+        "game25D/water-shimmer.css": "74135d29767cf962133fb96bd213ae0347b3d172cf3ab21280b56c77f0c19fed"
+      }
+    }
+  ],
+  "nativeSourceDistinction": {
+    "native27WaterSHA256": "6ad6473c117f7a9e9150b7825733578523c30fc14ef9adcfd2c27d2f04abe507",
+    "finalWaterSHA256": "b5c0020dde2494f9fdb202b611e68c86e77f63e7dbf0a759d241b2d754ef91f7",
+    "subsequentChanges": "Unknown inherited region-key guard and pure inspection of cached applied media-query state. Authored known-region layouts are exactly equal. Final Chromium23, native cold/cached-auto4, completed-stop2 and original-story/reload2 run on final water source. Native27 report is retained with its own earlier source hash.",
+    "knownRegionLayoutsExactlyEqual": true
+  },
+  "water": {
+    "wisdomGlints": 20,
+    "bambooGlints": 16,
+    "maximumAnimatedScale": 1.12,
+    "nativeSafetyMarginPixels": 1,
+    "timingSeconds": [
+      5.6,
+      9.6
+    ],
+    "additionalRAF": 0,
+    "additionalTimers": 0,
+    "additionalCanvas": 0,
+    "animation": "CSS opacity/transform only",
+    "pausedWhen": [
+      "settings/story/overview modal",
+      "document hidden"
+    ],
+    "reducedMotion": "hidden with no animation",
+    "geometry": "Maximum highlight circle stays inside conservative painted-water polygon and outside shore/boat/bridge/rock/leaf exclusions. No animated whole-water surface."
+  },
+  "protected": {
+    "fourteenReaderFilesCompared": 2004,
+    "fourteenReadersChanged": [],
+    "otherProtectedCodeFilesCompared": 476,
+    "protectedCodeChanged": [],
+    "twoRegionalPaintingsByteExact": true,
+    "noGameEntrySharedShellAudioPWAOr3DChange": true
+  },
+  "cache": {
+    "cohort": "bamboo-water-ui-1",
+    "changedEdges": 22,
+    "identityErrors": [],
+    "missing": {},
+    "staleReferences": [],
+    "originalSingletonQueryIdentitiesPreserved": true
+  },
+  "conceptOnly": {
+    "name": "精進平原：東西寬出口 v2",
+    "file": "/workspace/artifacts/sutrazen-effort-plains-concept/effort-plains-wide-exits-v2.png",
+    "nativeSize": [
+      1672,
+      941
+    ],
+    "SHA256": "237bb570ad955300ae51ca011333cb9971882222ffb6bc7a0cc96e093a5f2be7",
+    "playableRegionAdded": false,
+    "changes": "Wide east road to Bamboo; equally wide west low stone bridge and dry grass/ochre-rock approach to the future desert. Four fields, two rows of shops, wide central wooden bridge and south exit retained."
+  },
+  "methodNotes": [
+    "Browser tests seed only isolated automation profiles with original validated route-prefix saves. Geometry fixtures mark authored dialogue seen; original-story tests separately preserve unseen first entry. No product teleport API or fabricated reading completion is added.",
+    "Native cases include readiness observations; counts are report records, not additional independent test scenarios.",
+    "Small glints use browser CSS animation; this establishes implementation cost constraints, not measured device FPS.",
+    "Initial Chromium harness precision and immediate-media-inspection diagnostics are preserved in artifact evidence; final23 pass uses immediate polling and no CSS-first or artificial delay workaround.",
+    "README nonblocking future-region name corrected after read-only review."
+  ],
+  "limitations": [
+    "Desktop Linux WebKitGTK is not physical iPhone/iPad Safari.",
+    "Chromium phone/tablet dimensions are desktop emulation.",
+    "Installed PWA, actual speaker output and device FPS were not tested in this task."
+  ],
+  "publication": "Exact merge-SHA managed main/root Pages build and normal-TLS live checks recorded in release PR and external release-proof.json after merge."
+}
