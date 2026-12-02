@@ -1,0 +1,79 @@
+{
+  "dateTaipei": "2026-12-02",
+  "tool": "image_gen.imagegen",
+  "purpose": "Whole-world concept B: approved southern mainland/Eightfold peninsula plus new Northern Sea and connected Seven-Factor Snowland. Concept only, no game integration.",
+  "operation": "Two-reference generative northward canvas/composition expansion on a new4:3 overview. Native generated PNG byte-copy only, no manual crop/resize/upscale/composite.",
+  "generatedOriginal": "/workspace/generated_images/exec-0452eb76-430b-40f8-858a-32e7bd128bfc.png",
+  "generatedOriginalRetained": true,
+  "output": "/workspace/artifacts/sutrazen-northern-sea-concept/world-with-northern-sea-v1.png",
+  "nativeSize": [
+    1448,
+    1086
+  ],
+  "aspectRatio": 1.3333333333333333,
+  "bytes": 4329513,
+  "sha256": "7833df329cdcf3563241cedeb7fea1c6cd4b9545d0573877b83b080070a4bad4",
+  "prompt": {
+    "path": "/workspace/artifacts/sutrazen-northern-sea-concept/world-with-northern-sea-v1.prompt.txt",
+    "sha256": "ff08d368fd8dc627dabf607bf97b1fd2724ba85464e0b909e46539de1478fad5"
+  },
+  "references": [
+    {
+      "order": 1,
+      "path": "/workspace/artifacts/sutrazen-panorama-study/fullmap-mainland-and-eightfold-peninsula-v6.png",
+      "nativeSize": [
+        1774,
+        887
+      ],
+      "sha256": "1f8b36ca25ff6669c53a4f89dfc90b45a134623f2267b1b54e00992756b1771f",
+      "role": "Approved v6 southern mainland and peninsula geography to retain."
+    },
+    {
+      "order": 2,
+      "path": "/workspace/artifacts/sutrazen-northern-sea-concept/northern-sea-v1.png",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "sha256": "81eaf82f8aad26193bb32803cc71d4d38388d48cd35c0f4d6844a352f3578c75",
+      "role": "Parent-approved Northern Sea concept A, five island identities and one snowland hub."
+    }
+  ],
+  "parentApprovedA": {
+    "imageSHA256": "81eaf82f8aad26193bb32803cc71d4d38388d48cd35c0f4d6844a352f3578c75",
+    "note": "Root approved A as v1 concept after direct visual review; principal massifs read as six flanking peaks plus central massif with forward campfire spur. Minor subordinate crags are natural scenery."
+  },
+  "review": {
+    "status": "Root independently viewed and accepted complete-world concept B v1.",
+    "visibleChecks": [
+      "Native4:3 canvas adds Northern Sea and connected snowland above the original southern world.",
+      "Exactly five separate irregular green northern islands retain original stupa, garden tools, observation deck, rooted-tree lotus pool and bright ridge-route object groups.",
+      "One continuous snowy landmass has one central balanced fire/lotus-lamp hub with broad shore-to-hub path.",
+      "Five southern mainland biomes remain west-to-east Faith Fjord/Sand Sea/Effort Plains/Bamboo/Wisdom Capital, with four mirrors, four fields, wharf and enclosed lake/falls/flower hill.",
+      "Southern road retains three tidal-cut bridges and compact four-garden plaza at the same relative left-to-right group positions, central market T and station/west-grand-harbor approaches.",
+      "Grand harbor stays at the western peninsula terminus. Small roofed boats/natural wakes show nearby fjord travel and a north-leading open channel around the headland. No land causeway joins the facing harbor banks."
+    ],
+    "limits": [
+      "This is a generative overview recomposition, not a pixel-exact pasted/outpainted preservation of source v6.",
+      "The northern sailing region occupies roughly45% of this new compositional overview; root explicitly accepted this balance as appropriate. The approved southern geography remains readable, but this is not a pixel-exact runtime composite.",
+      "No north-sea navigation,3x travel, terrain, collision, PWA or browser implementation/test.",
+      "Native size only, no4K or artificial upscaling claim."
+    ]
+  },
+  "futureTravelDesignNote": "A future grand-harbor choice between near Faith Fjord and Northern Sea is geographically illustrated; proposed north-sea boat speed3x remains a design note, not implemented functionality.",
+  "generationCount": 1,
+  "productFilesChanged": false,
+  "published": false,
+  "rootConceptApproval": {
+    "approved": true,
+    "dateTaipei": "2026-12-02",
+    "scope": "Full-world concept B v1 only; no northern runtime implementation or publication approval implied.",
+    "reviewedFacts": [
+      "Five distinct and countable warm-green islands with original object identities.",
+      "One connected snowy mainland and one central campfire/lotus-lamp hub.",
+      "Southern Faith/Sand Sea/Effort/Bamboo/Wisdom order, three teaching bridges plus compact plaza, station/east and37 harbor/west connections readable and correctly placed.",
+      "North taking about45% of composition is appropriate for the requested sailing region; no reroll required."
+    ],
+    "pixelExactRuntimeComposite": false
+  }
+}

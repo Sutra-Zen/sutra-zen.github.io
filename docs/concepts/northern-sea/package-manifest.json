@@ -1,0 +1,64 @@
+{
+  "scope": "Concept review package only; no northern gameplay implementation.",
+  "baseGameCommit": "0c9c36c329aa30574ba7951b1b6260c2fa3cb22b",
+  "generationManifest": "generation-manifest.json",
+  "generationManifestScope": "The original artifact work directory, including its original README; this package has an independently prepared review README.",
+  "nativePNGsUnmodified": true,
+  "files": [
+    {
+      "file": "README.md",
+      "bytes": 2461,
+      "sha256": "b4fa4149b3c5e1c86d99034886cda3a0d4369d76c843b130febf4c2e683d5b03"
+    },
+    {
+      "file": "design-brief.md",
+      "bytes": 2392,
+      "sha256": "81d5b83a8ea4cb2308796871bee2ec0c0007689b718563a83a30760b0805d751"
+    },
+    {
+      "file": "generation-manifest.json",
+      "bytes": 2652,
+      "sha256": "c0451a870567938e6b18f212eaaf664746f919b0fab2fb64177b3324def16741"
+    },
+    {
+      "file": "northern-sea-v1.png",
+      "bytes": 4324778,
+      "sha256": "81eaf82f8aad26193bb32803cc71d4d38388d48cd35c0f4d6844a352f3578c75"
+    },
+    {
+      "file": "northern-sea-v1.prompt.txt",
+      "bytes": 9590,
+      "sha256": "f652d7d9f5e2dda499f73d5b12a2cb544d1f2f6b619aaee63e79bff239c132c3"
+    },
+    {
+      "file": "northern-sea-v1.provenance.json",
+      "bytes": 6267,
+      "sha256": "39784a0846fb81b45e5005718a7bef9f4eb1525ef119f39c18db75139e57239e"
+    },
+    {
+      "file": "research.json",
+      "bytes": 2115,
+      "sha256": "cda0e99817ccbc33eb743821279fc21b5595fd83ae11ee1837d9d41ca89a5f41"
+    },
+    {
+      "file": "research.md",
+      "bytes": 11638,
+      "sha256": "e4796e15080a77a9fb43f583b6c2dc36894e0ee909d6d6ba1a2518a8ea2a674d"
+    },
+    {
+      "file": "world-with-northern-sea-v1.png",
+      "bytes": 4329513,
+      "sha256": "7833df329cdcf3563241cedeb7fea1c6cd4b9545d0573877b83b080070a4bad4"
+    },
+    {
+      "file": "world-with-northern-sea-v1.prompt.txt",
+      "bytes": 9302,
+      "sha256": "ff08d368fd8dc627dabf607bf97b1fd2724ba85464e0b909e46539de1478fad5"
+    },
+    {
+      "file": "world-with-northern-sea-v1.provenance.json",
+      "bytes": 4829,
+      "sha256": "b36ba6baf357db7c58d952850319c9fd374e2b27a08c4655f356f31894f0091c"
+    }
+  ]
+}

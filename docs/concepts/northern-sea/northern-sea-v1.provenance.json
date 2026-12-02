@@ -1,0 +1,135 @@
+{
+  "dateTaipei": "2026-12-02",
+  "tool": "image_gen.imagegen",
+  "purpose": "Northern Sea concept A only: five warm-green Faculty/Power islands plus one connected Seven-Factor snowy mainland.",
+  "operation": "Reference-image recomposition from canonical original book object groups and new ferry style; generated native PNG byte-copy, not crop/resize/upscale/composite.",
+  "generatedOriginal": "/workspace/generated_images/exec-74d3f1e2-8a22-4bb2-8eca-7f2667719b90.png",
+  "generatedOriginalRetained": true,
+  "output": "/workspace/artifacts/sutrazen-northern-sea-concept/northern-sea-v1.png",
+  "nativeSize": [
+    1672,
+    941
+  ],
+  "bytes": 4324778,
+  "sha256": "81eaf82f8aad26193bb32803cc71d4d38388d48cd35c0f4d6844a352f3578c75",
+  "prompt": {
+    "path": "/workspace/artifacts/sutrazen-northern-sea-concept/northern-sea-v1.prompt.txt",
+    "sha256": "f652d7d9f5e2dda499f73d5b12a2cb544d1f2f6b619aaee63e79bff239c132c3"
+  },
+  "references": [
+    {
+      "order": 1,
+      "path": "/workspace/sutrazen-map/five-roots-powers/assets/S03.webp",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "sha256": "ab46922ccd6141831c7534361fd7aba1c2ad4478d20d78a4be750fa994ca2bd7"
+    },
+    {
+      "order": 2,
+      "path": "/workspace/sutrazen-map/five-roots-powers/assets/S05.webp",
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "sha256": "e1a174ef4653f63bb0af8583243f5240d7de8f8fd302f889baf53016b906b9a6"
+    },
+    {
+      "order": 3,
+      "path": "/workspace/sutrazen-map/five-roots-powers/assets/S06.webp",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "sha256": "d4601d490593867bfd5b07a61b3063f3f6858609dec15243c2ddc43d76bda935"
+    },
+    {
+      "order": 4,
+      "path": "/workspace/sutrazen-map/docs/seven-factors/images/11.jpeg",
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "sha256": "dbe2aa45013fe78e576cc6a8318fb19de41b076a41be326ec5306405207819c1"
+    },
+    {
+      "order": 5,
+      "path": "/workspace/sutrazen-map/game25D/fjord/assets/ferry-landscape.png",
+      "nativeSize": [
+        1536,
+        1024
+      ],
+      "sha256": "ad9a0e9fa26d213827ad91954e3abd8dde79f9cf1073432c934d3dde2066f982"
+    }
+  ],
+  "additionalCanonicalImagesViewed": [
+    {
+      "path": "/workspace/sutrazen-map/five-roots-powers/assets/S04.webp",
+      "sha256": "7ed09302314b5139f83214c43a7ced4d96984c62a182e44c76aba1c6f2758dd9"
+    },
+    {
+      "path": "/workspace/sutrazen-map/five-roots-powers/assets/S07.webp",
+      "sha256": "0cc5c8e052ee47e791acbc1c2e77dc5ad646bafd84fb294b43f7c1dc08bd0d79"
+    },
+    {
+      "path": "/workspace/sutrazen-map/five-roots-powers/assets/S08.webp",
+      "sha256": "d56643a005963bf076de6eb00daf4d099380d2d74e362cbf90cb925151f3a2b9"
+    },
+    {
+      "path": "/workspace/sutrazen-map/docs/seven-factors/images/12.jpeg",
+      "sha256": "89f72daad01766dbeca4a3bf0b6b338728da3a7ee7af5012ca22033cfa990db1"
+    }
+  ],
+  "canonicalResearch": {
+    "files": [
+      "/workspace/artifacts/sutrazen-northern-sea-concept/research.md",
+      "/workspace/artifacts/sutrazen-northern-sea-concept/research.json"
+    ],
+    "fiveFacultiesPowers": "The same five qualities serve as faculties and powers, not ten different objects or ten islands. Five book precincts are newly translated into five game islands.",
+    "originalObjects": {
+      "信島": "Golden stupa/shrine and stone approach/courtyard.",
+      "精進島": "Fenced seedlings, metal watering can, small shovel/hoe and uprooted thorn weed.",
+      "念島": "Open wooden observation platform, hanging lamp, binoculars, open flower/leaf notebook and flask.",
+      "定島": "Mature rooted tree, still enclosed lotus pool and sitting stone.",
+      "慧島": "Bright ascending stone route to high view/pond, contrasted lower shadowed rock hollow."
+    },
+    "sevenFactors": "Original central Mindfulness figure carries a lotus lantern. Original small/large fires illustrate dullness/agitation. Central snowland balanced campfire is a new geographic interpretation with lotus-lamp cue; original text is not rewritten.",
+    "userPeakNames": [
+      "念",
+      "擇法",
+      "精進",
+      "喜",
+      "息",
+      "定",
+      "捨"
+    ],
+    "息Meaning": "Corresponds to original輕安/猗息; not an eighth factor.",
+    "snowHub": "One central Mindfulness fire lookout and one landing-to-hub path; six other peaks scenic/optional, not six extra camps or seven required summit missions."
+  },
+  "review": {
+    "status": "Root independently viewed and accepted concept A v1.",
+    "visibleChecks": [
+      "Five distinct warm-green islands separated by navigable water: crescent Faith, longer raised Effort, smaller low Mindfulness deck island, broad wooded Concentration, high rocky Wisdom ridge.",
+      "Each uses the original book object group rather than five identical pavilions or altars.",
+      "One connected snowy northern landmass; loose ice leaves open approach to a shore landing and broad snow path.",
+      "One balanced central fire/lotus-lamp lookout; no repeated camps, giant character icons or baked labels."
+    ],
+    "limits": [
+      "Seven principal massifs are read as six flanking peaks plus a central massif whose forward spur contains the Mindfulness fire lookout; subordinate rock ridges are natural scenery and were accepted in root review.",
+      "Concept imagery is not a pixel-perfect expansion of a source book page.",
+      "No navigation/terrain/collision/boat-speed, PWA or browser implementation/test.",
+      "Native dimensions only, no4K claim."
+    ]
+  },
+  "futureTravelDesignNote": "From Thirty-Seven Factors grand harbor choose nearby Faith Fjord or open-sea Northern Sea; intended north-sea boat travel3x is design context only, not implemented here.",
+  "generationCount": 1,
+  "productFilesChanged": false,
+  "published": false,
+  "rootConceptApproval": {
+    "approved": true,
+    "dateTaipei": "2026-12-02",
+    "scope": "Concept A v1 only; no gameplay approval implied.",
+    "note": "Root visually approved five distinct original-object islands and one connected northland with central fire/lotus lamp. Read seven principal massifs as six flanking summits plus central massif/forward fire spur; do not reroll A merely to remove minor ridges."
+  }
+}

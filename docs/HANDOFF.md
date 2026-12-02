@@ -1,3 +1,13 @@
+# 北境之海美術草圖（2026-12-02，待作者回饋）
+
+`art/northern-sea-concept` 從正式 main `0c9c36c329aa30574ba7951b1b6260c2fa3cb22b` 分出，僅保存兩張原生概念PNG、prompt/provenance及原繪本研究。圖稿與位置說明在 [北境之海草圖](concepts/northern-sea/README.md)：五島岸線／大小／高低錯落，保留信佛塔、精進苗圃、念觀察台、定樹蔭蓮池、慧登高石階；北方是一體雪山，中央念峰營火與蓮燈眺望其餘六峰。全景把北境加到原大陸和八正道半島上方，保留半島西端海陸港與往峽灣／北海的水路方向。
+
+北海三倍船速只記錄為後續設計，北境尚未新增遊戲入口、船控、碰撞或章節；圖稿供回饋後精修。PNG A1672×941、B1448×1086，沒有放大；B為新生成構圖，並非逐像素沿用南方底圖。原生成檔及artifact鏡存 `/workspace/artifacts/sutrazen-northern-sea-concept/`。原書物件／經文與新地理轉譯清楚分開，五島沿原《五根五力》一冊，七峰沿原《七覺支》一冊，不增加逐島／逐峰重複閱讀。
+
+前一輪遊戲更新已由 [PR151](https://github.com/Sutra-Zen/sutra-zen.github.io/pull/151) 正式發布：managed Pages run `46914187443` 成功，feature/merge tree同為 `4cdb93e7e47e043803f4e9f246f22c49782a2c12`；正常TLS核對59變更runtime檔案逐byte相同，公開站Linux WebKitGTK smoke通過。完整發布證明在 `/workspace/artifacts/sutrazen-peninsula-integration/release-proof.json`。實體iPhone／iPad Safari與安裝PWA仍未測。
+
+---
+
 # 八正道半島、最快路線與道路安全（2026-12-02）
 
 本輪基於 main `1ea8497e27de79213fb96b0b3c4698c3f0a88194`，分支 `feat/peninsula-travel-and-atmosphere`。新增 `/game25D/peninsula/?v=peninsula-journey-1`：三座跨真潮道石橋、中央四支廣場，東接王都驛站、中央木橋街接精進平原、西接峽灣對岸三十七道品海陸港。半島手動／自動速度16.8，為大陸5.6的三倍，沿用原依距離驅動的腳步；不加入馬車。四個原橋／廣場ID仍同《八正道與十善業道》，主線入口仍是王都 `path_station`。
