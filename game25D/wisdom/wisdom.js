@@ -1,12 +1,12 @@
-import {startRegionScene} from '../region-scene.js?v=faith-fjord-1';
-import {regionPortals,resolveRegionArrival,resolveRegionAutoDestination,rememberRegionVisit,REGION_WORLD_URL} from '../regions.js?v=faith-fjord-1';
-import {WISDOM_LANDMARKS,selectWisdomEntry} from './routes.js?v=faith-fjord-1';
+import {startRegionScene} from '../region-scene.js?v=edge-wayfinding-1';
+import {regionPortals,resolveRegionArrival,resolveRegionAutoDestination,rememberRegionVisit,REGION_WORLD_URL} from '../regions.js?v=edge-wayfinding-1';
+import {WISDOM_LANDMARKS,selectWisdomEntry} from './routes.js?v=edge-wayfinding-1';
 import {WISDOM_SCENE,createWisdomTerrain} from './terrain.js?v=wide-paths-1';
 import {WISDOM_OCCLUDERS,occluderClipPath} from './occlusion.js?v=wide-paths-1';
 
 startRegionScene({
  regionId:'wisdom',
- title:'智慧王都',version:'faith-fjord-1',apiName:'SutraZenWisdom',stateAttribute:'wisdomState',
+ title:'智慧王都',version:'edge-wayfinding-1',apiName:'SutraZenWisdom',stateAttribute:'wisdomState',
  positionKey:'sutrazen.play.wisdom-position.v1',scene:WISDOM_SCENE,landmarks:WISDOM_LANDMARKS,
  selectEntry:selectWisdomEntry,createTerrain:createWisdomTerrain,
  occluders:WISDOM_OCCLUDERS,occluderClipPath,
