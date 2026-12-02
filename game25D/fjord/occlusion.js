@@ -1,11 +1,23 @@
 // Precise painted foreground, separate from physical floors and banks.
-import {FJORD_SCENE,fjordHeightAtNativeY} from './geography.js?v=faith-fjord-1';
+import {FJORD_SCENE,fjordHeightAtNativeY} from './geography.js?v=peninsula-journey-1';
 export const FJORD_OCCLUSION_SPACE=Object.freeze({width:FJORD_SCENE.width,height:FJORD_SCENE.height,sourceScale:FJORD_SCENE.sourceScale,...FJORD_SCENE.projection});
 const S=FJORD_SCENE.sourceScale;
 const area=p=>p.reduce((sum,a,i)=>{const b=p[(i+1)%p.length];return sum+a[0]*b[1]-b[0]*a[1];},0);
 const contour=(p,positive=true)=>Object.freeze(((area(p)>=0)===positive?p:[...p].reverse()).map(([x,y])=>Object.freeze([x*S,y*S])));
-const mask=({polygon,islands=[],holes=[],foot,bank,...record})=>Object.freeze({...record,bank,enabled:true,polygon:contour(polygon),islands:Object.freeze(islands.map(p=>contour(p))),holes:Object.freeze(holes.map(p=>contour(p,false))),sourceFoot:Object.freeze({x:foot[0],y:foot[1]}),foot:Object.freeze({x:foot[0]*S,y:foot[1]*S}),baseY:foot[1]*S,height:fjordHeightAtNativeY(foot[1],bank)});
+const mask=({polygon,islands=[],holes=[],foot,bank,height,...record})=>{const register=p=>p.map(([x,y])=>[bank==='near'&&x>=900?x-1:x,y]),f=register([foot])[0];return Object.freeze({...record,bank,enabled:true,polygon:contour(register(polygon)),islands:Object.freeze(islands.map(p=>contour(register(p)))),holes:Object.freeze(holes.map(p=>contour(register(p),false))),sourceFoot:Object.freeze({x:f[0],y:f[1]}),foot:Object.freeze({x:f[0]*S,y:f[1]*S}),baseY:f[1]*S,height:height??fjordHeightAtNativeY(f[1],bank)});};
 export const FJORD_OCCLUDERS=Object.freeze([
+ // The new attached ramp has three local retaining-wall depth segments. Only
+ // their painted masonry is composited; the broad road remains unobstructed.
+ mask({id:'far-coastal-wall-west',kind:'retaining-wall',bank:'far',foot:[60,359],polygon:[[0,331],[49,331],[95,325],[122,319],[122,346],[78,358],[34,366],[0,366]]}),
+ mask({id:'far-coastal-wall-middle',kind:'retaining-wall',bank:'far',foot:[174,331],polygon:[[120,319],[151,309],[187,292],[223,277],[223,307],[194,323],[154,340],[120,347]]}),
+ mask({id:'far-coastal-wall-east',kind:'retaining-wall',bank:'far',foot:[265,292],polygon:[[221,278],[249,266],[278,258],[311,252],[311,278],[280,287],[249,298],[221,308]]}),
+ mask({id:'far-west-stall-roof',kind:'roof',bank:'far',foot:[182,239],polygon:[[132,181],[148,176],[163,160],[171,157],[177,163],[214,168],[224,166],[233,177],[228,185],[212,186],[189,180],[172,171],[162,179],[143,188],[134,187]]}),
+ mask({id:'far-west-stall-front-post',kind:'stall-column',bank:'far',foot:[151,247],polygon:[[147,189],[153,189],[154,228],[160,233],[159,247],[149,251],[141,245],[143,233],[147,229]]}),
+ mask({id:'far-harbor-crane',kind:'harbor-crane',bank:'far',foot:[784,236],polygon:[[767,155],[775,153],[768,226],[775,231],[775,238],[751,236],[750,229],[757,226]],islands:[[[775,153],[781,156],[805,224],[815,227],[815,235],[800,237],[796,228]],[[766,152],[829,106],[835,108],[833,116],[778,165]],[[754,224],[814,223],[820,234],[815,240],[750,238],[745,230]]]}),
+ // This moored vessel floats outside the floor. Separate hull/sail islands
+ // retain transparent rigging gaps instead of painting a solid bounding box.
+ mask({id:'far-moored-sailing-boat',kind:'moored-boat',bank:'far',height:0,foot:[402,312],polygon:[[355,280],[378,284],[404,281],[429,274],[455,270],[449,288],[433,302],[406,313],[377,313],[361,305],[356,295]],islands:[[[393,196],[392,253],[380,272],[412,269],[408,238],[405,210],[400,181],[397,179],[395,187]],[[384,201],[372,197],[378,227],[374,252],[363,274],[388,269]],[[405,209],[415,229],[432,253],[444,265],[419,268],[411,244]],[[398,178],[401,179],[404,288],[400,290]]]}),
+
  mask({"id":"lighthouse-tower","kind":"lighthouse","bank":"near","foot":[622,656],"polygon":[[615,365],[622,367],[626,376],[624,382],[635,391],[657,404],[680,412],[691,410],[689,420],[676,429],[659,435],[659,461],[673,469],[679,478],[680,488],[674,496],[657,502],[661,533],[668,562],[674,591],[678,611],[690,625],[693,649],[681,661],[655,675],[575,677],[550,666],[534,651],[534,632],[544,615],[556,603],[565,569],[570,534],[574,502],[562,494],[558,483],[563,472],[578,462],[578,435],[557,430],[541,421],[532,408],[540,409],[558,404],[583,393],[605,384],[610,378],[610,369]],"islands":[]}),
  mask({"id":"near-pavilion-layered-roof","kind":"roof","bank":"near","foot":[1325,475],"polygon":[[1130,365],[1160,357],[1190,337],[1207,316],[1215,319],[1224,325],[1342,334],[1354,333],[1360,324],[1368,328],[1373,338],[1380,350],[1400,363],[1430,375],[1449,377],[1451,383],[1440,389],[1419,390],[1397,384],[1374,371],[1358,356],[1345,353],[1323,375],[1304,398],[1284,413],[1252,409],[1227,403],[1200,397],[1175,391],[1153,384],[1136,378],[1130,371]],"islands":[]}),
  mask({"id":"near-pavilion-front-west-column","kind":"pavilion-column","bank":"near","foot":[1170,450],"polygon":[[1162.8,382],[1177.2,382],[1177.2,434],[1186,440],[1186,454],[1170,459],[1154,454],[1154,440],[1162.8,434]],"islands":[]}),

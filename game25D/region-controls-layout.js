@@ -1,8 +1,8 @@
-// Three small overlays may move around the traveller; their actions and the
+// Small overlays may move around the traveller; their actions and the
 // fixed joystick, settings and reading controls are owned by the scene/shell.
 // update() is called by the existing scene loop. No observer or timer is added.
-const MOVABLE=[['task','.wisdom-task'],['navigation','.game-side-left'],['auto','#wisdom-auto']];
-const FIXED='#wisdom-stick,.wisdom-tools,.game-hud__settings,#wisdom-enter';
+const MOVABLE=[['task','.wisdom-task'],['navigation','.game-side-left'],['auto','#wisdom-auto'],['overview','.wisdom-tools']];
+const FIXED='#wisdom-stick,.game-hud__settings,#wisdom-enter';
 const PROPERTIES=['left','right','top','bottom','transform'];
 const GAP=8,EPS=.5;
 const finite=Number.isFinite;
@@ -43,7 +43,7 @@ export function createRegionControlLayout({stage,getActorRect}={}){
   const actor=getActorRect(),actorBox=valid(actor)?actor:null,byId=id=>entries.get(id)?.base;
   const task=byId('task'),nav=byId('navigation');
   const toolNode=doc.querySelector('.wisdom-tools'),gearNode=doc.querySelector('.game-hud__settings');
-  const toolBox=visible(toolNode)?localBox(toolNode,origin):null,gearBox=visible(gearNode)?localBox(gearNode,origin):null;
+  const toolBox=byId('overview')||(visible(toolNode)?localBox(toolNode,origin):null),gearBox=visible(gearNode)?localBox(gearNode,origin):null;
   // Retain the original CSS safe-area margins, even after an overlay moves.
   const left=Math.max(GAP,nav?.left??task?.left??GAP),right=Math.max(GAP,toolBox?width-toolBox.right:GAP,gearBox?width-gearBox.right:GAP);
   const top=Math.max(GAP,Math.min(task?.top??GAP,toolBox?.top??Infinity)),bottom=Math.max(GAP,gearBox?height-gearBox.bottom:GAP);
@@ -55,6 +55,7 @@ export function createRegionControlLayout({stage,getActorRect}={}){
    let points;
    if(e.id==='task')points=[[e.base.left,e.base.top],[x1,y0],[xc,y0],[x0,belowTools],[x1,belowTools],[xc,yc],[xc,y1]];
    else if(e.id==='navigation')points=[[e.base.left,e.base.top],[x0,belowTask],[x0,y0],[x0,y1],[x1,yc],[x1,belowTools],[xc,y1]];
+   else if(e.id==='overview')points=[[e.base.left,e.base.top],[x1,belowTools],[xc,y0],[x1,yc],[x1,y1],[x0,y0],[xc,y1],[x0,yc]];
    else points=[[e.base.left,e.base.top],[x1,y1],[xc,y1],[x0,y1],[x1,belowTools],[x0,belowTask],[xc,yc],[x1,yc],[x0,yc]];
    const out=[];if(e.current)points.unshift([e.current.left,e.current.top]);
    for(const [x,y]of points){const r=rect(x,y,w,h);if(free(r)&&!out.some(q=>same(q,r)))out.push(r);}

@@ -1,0 +1,70 @@
+{
+  "dateTaipei": "2026-12-02",
+  "tool": "image_gen.imagegen",
+  "asset": "Wisdom Capital stationary malformed station pushcart cleanup",
+  "operation": "Single-reference tightly prompted generative inpainting edit of actual runtime W scene. Native PNG byte-copy only; no manual image compositing/cropping/resize/upscale.",
+  "generatedOriginal": "/workspace/generated_images/exec-bfe1617a-e31c-48e8-9727-0439b5ddafb7.png",
+  "generatedOriginalRetained": true,
+  "artifact": "/workspace/artifacts/sutrazen-peninsula-integration/art/wisdom-capital-station-clear.png",
+  "runtimeAsset": "/workspace/sutrazen-map/game25D/wisdom/assets/wisdom-capital-station-clear.png",
+  "nativeSize": [
+    1964,
+    801
+  ],
+  "mode": "RGB",
+  "bytes": 3493465,
+  "sha256": "9bcce9a5e00e564f7d917a126f4180c5dc7358a591ab780397b9b1bb7c5867f2",
+  "prompt": {
+    "path": "/workspace/artifacts/sutrazen-peninsula-integration/art/wisdom-capital-station-clear.prompt.txt",
+    "runtimeCopy": "/workspace/sutrazen-map/game25D/wisdom/assets/wisdom-capital-station-clear.prompt.txt",
+    "sha256": "4f5fe94710388023f466cf7256aa7e9ec2f2880bf2d666a938c6a6a1df5d2550"
+  },
+  "reference": {
+    "path": "/workspace/sutrazen-map/game25D/wisdom/assets/wisdom-capital-wide.png",
+    "nativeSize": [
+      1964,
+      801
+    ],
+    "sha256": "d85dfcf950f987a79344350901eedb7eca33f77ad10aa46f84b1e98c3db06eb1",
+    "verifiedActualRuntimeIn": "game25D/wisdom/wisdom.js artURL"
+  },
+  "requestedEdit": "Remove only malformed little cart chassis/two wheels under front-right orange station awning; restore continuous platform edge/paving, retain awning, posts and fixed goods table.",
+  "review": {
+    "status": "First generated correction candidate, root independent station/platform review pending.",
+    "observations": [
+      "Two cart wheels and malformed vehicle frame removed.",
+      "Orange fabric awning, fixed wooden table with goods and stall/building supports remain.",
+      "Continuous warm-stone paving and platform masonry restored beneath the stall.",
+      "All11 fixed-landmark template searches have best native displacement[0,0], including station roof, court, wheel, palace/fountain, falls and coast."
+    ],
+    "registrationReview": "/workspace/artifacts/sutrazen-peninsula-integration/art/wisdom-capital-station-clear.registration-review.json",
+    "registrationReviewSHA256": "bd463f8865305af8ff30619419ee90140b49b0b780ecf11fa8cc555d499d369a",
+    "registrationSummary": {
+      "anchors": 11,
+      "maxBestShiftPixels": 0,
+      "minNcc": 0.8726039528846741,
+      "outsideIntendedRoiMeanAbsoluteRGBDelta": 12.924277305603027,
+      "outsideIntendedRoiChangedPixelFraction": 0.9993411552172873
+    },
+    "limits": [
+      "Generative edit is not pixel-exact outside the intended region: colors/texture values differ broadly despite matched geometric registration.",
+      "11-anchor read-only correlation is not a full runtime foreground/collision audit.",
+      "No4K, enlargement, vehicle or movement claim; root must check existing station masks/obstacles if they cover the removed cart."
+    ]
+  },
+  "generationCount": 1,
+  "oldRuntimeImagePreserved": true,
+  "oldAssetsA_B_CChanged": false,
+  "applicationSourceFilesChanged": false,
+  "publishedByThisAgent": false,
+  "integrationReview": {
+    "reviewer": "root",
+    "dateTaipei": "2026-12-02",
+    "result": "accepted for regional runtime integration",
+    "observations": [
+      "Root viewed complete native image; broken pushcart and wheels removed, orange awning and fixed stall preserved, stone platform continuous.",
+      "Artist registration report retained; eleven reference anchors have zero best offset. Generative color/texture changes are not pixel-identical. Actual Chromium station screenshot checked separately."
+    ],
+    "limits": "Desktop screenshots and CPU geometry checks do not establish physical Safari/PWA performance."
+  }
+}

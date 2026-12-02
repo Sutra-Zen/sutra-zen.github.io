@@ -20,8 +20,8 @@ const labels = Object.freeze({
 export const WISDOM_LANDMARKS = Object.freeze(ids.map(id => Object.freeze({
   id, label: labels[id], originalLabel: T.names[id], bookId: canonical.get(id).bookId,
 })));
-export const WISDOM_URL = new URL('./?v=edge-wayfinding-1', import.meta.url).href;
-export const WORLD_URL = new URL('../world/?v=edge-wayfinding-1&view=world', import.meta.url).href;
+export const WISDOM_URL = new URL('./?v=peninsula-journey-1', import.meta.url).href;
+export const WORLD_URL = new URL('../world/?v=peninsula-journey-1&view=world', import.meta.url).href;
 export const isWisdomLandmark = id => known.has(id);
 
 export function getWisdomEntryURL(id = 'truth_wheel_ruin') {

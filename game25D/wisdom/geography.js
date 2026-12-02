@@ -31,9 +31,10 @@ route('flower-climb',[[210,245,.95],[175,222,1.10],[145,205,1.30],[150,188,1.45]
 route('station-veranda',[[1090,655,0],[1160,655,0],[1182,637,.20],[1230,618,.35],[1260,625,.35]],{gateId:'path_station',transit:false});
 route('station-approach-road',[[1010,575,.30],[1090,655,0]]);
 route('station-south-apron',[[1090,655,0],[1160,673,0],[1260,682,0],[1365,676,0],[1445,655,0]]);
+route('station-peninsula-link',[[1260,682,0],[1160,700,0],[1100,715,0],[1060,730,0],[1030,750,0],[1010,780,0]]);
 route('fountain-public-loop',[[985,320,1.60],[1025,293,1.60],[1090,278,1.60],[1165,281,1.60],[1210,302,1.60],[1215,332,1.60],[1160,355,1.60],[1080,350,1.60],[1020,350,1.60],[985,320,1.60]],{kind:'loop',closed:true});
 route('palace-main-stairs',[[1090,278,1.60],[1115,260,2],[1132,240,2.35],[1147,220,2.70],[1175,202,3.10]]);
-route('city-service-walk',[[985,320,1.60],[980,325,1.60]]);
+route('city-service-walk',[[1090,278,1.60],[1115,260,2]]);
 route('east-coast-link',[[1445,655,0],[1490,637,0],[1482,600,.12],[1483,560,.22],[1500,520,.35],[1560,483,.45],[1630,466,.45]]);
 route('coastal-upper-promenade',[[1630,466,.45],[1540,460,.45],[1515,425,.65],[1475,392,.85],[1445,365,1.05],[1445,342,1.25],[1460,325,1.40],[1495,307,1.55],[1520,280,1.75],[1535,258,1.90],[1565,235,2.10],[1615,220,2.10],[1655,190,2.10],[1660,178,2.10]]);
 route('coast-to-beach-stairs',[[1445,655,0],[1490,637,0],[1510,663,0],[1520,678,-.35],[1510,693,-.70],[1500,704,-.70]]);
@@ -124,9 +125,12 @@ const landmarks=[
  landmark('path_station','eightfold-path','道諦八正道驛站','station-veranda',1260,625,.35,1090,655,0),
  landmark('fruition_valley','four-fruits-ten-fetters','四向四果花丘','flower-climb',190,111,2.10,210,245,.95),
 ];
-const portals=[{id:'bamboo',label:'前往禪定竹林',routeId:'bamboo-west-exit',point:{x:24*SCALE,y:765*SCALE,height:0},arrival:{x:200*SCALE,y:690*SCALE,height:0},available:true}];
-const services=[{id:'city',label:'小貓的心靈城池',routeId:'city-service-walk',pathId:'city-service-walk',point:{x:980*SCALE,y:325*SCALE,height:1.60},arrival:{x:1000*SCALE,y:360*SCALE,height:1.60},available:true}];
-const data={version:'wide-paths-1',width:2455,height:1001.25,artworkWidth:1964,artworkHeight:801,sourceScale:SCALE,projection:{origin:{x:836,y:470.5},pixelsPerWorldUnit:24,pitch:Math.PI/4},footRadius:.20,speed:5.6,entryPixel:{x:650*SCALE,y:675*SCALE,height:0},routes,surfaces,solids,heightProfiles,profileAxes:{},landmarks,portals,services,publicPrecincts:['dependent_origination_court'],arches:bridges.map(b=>({id:b.id,kind:'painted-arched-deck'})),lakePolygon:poly([[210,270],[310,240],[460,236],[700,238],[870,235],[870,300],[935,350],[975,400],[950,450],[975,490],[895,530],[755,570],[630,570],[500,565],[400,560],[375,520],[330,480],[270,445],[215,410],[180,370],[150,325]]).map(([x,y])=>[x,y]),notes:{art:'Purpose-edited wide painted roads; no invisible centre corridor grants support.',court:'Public west stair joins the broad western shore road. Ruined arch passage is removed.',service:'City is a public service access, not a book or canonical teaching relation.'}};
+const portals=[
+ {id:'bamboo',label:'前往禪定竹林',routeId:'bamboo-west-exit',point:{x:24*SCALE,y:765*SCALE,height:0},arrival:{x:200*SCALE,y:690*SCALE,height:0},available:true},
+ {id:'peninsula',label:'八正道半島',routeId:'station-peninsula-link',point:{x:1010*SCALE,y:780*SCALE,height:0},arrival:{x:1100*SCALE,y:715*SCALE,height:0},available:true},
+];
+const services=[{id:'city',label:'小貓的心靈城池',routeId:'city-service-walk',pathId:'city-service-walk',point:{x:1115*SCALE,y:260*SCALE,height:2},labelPoint:{x:1132*SCALE,y:240*SCALE,height:2.35},arrival:{x:1090*SCALE,y:278*SCALE,height:1.60},alwaysLabel:true,interactionSurfaceIds:['fountain-public-plaza','palace-full-width-stairs'],available:true}];
+const data={version:'peninsula-journey-1',width:2455,height:1001.25,artworkWidth:1964,artworkHeight:801,sourceScale:SCALE,projection:{origin:{x:836,y:470.5},pixelsPerWorldUnit:24,pitch:Math.PI/4},footRadius:.20,speed:5.6,entryPixel:{x:650*SCALE,y:675*SCALE,height:0},routes,surfaces,solids,heightProfiles,profileAxes:{},landmarks,portals,services,publicPrecincts:['dependent_origination_court'],arches:bridges.map(b=>({id:b.id,kind:'painted-arched-deck'})),lakePolygon:poly([[210,270],[310,240],[460,236],[700,238],[870,235],[870,300],[935,350],[975,400],[950,450],[975,490],[895,530],[755,570],[630,570],[500,565],[400,560],[375,520],[330,480],[270,445],[215,410],[180,370],[150,325]]).map(([x,y])=>[x,y]),notes:{art:'Purpose-edited wide painted roads; no invisible centre corridor grants support.',court:'Public west stair joins the broad western shore road. Ruined arch passage is removed.',service:'City is a public service access, not a book or canonical teaching relation.',peninsula:'The station apron follows existing supported foreground paving to the lower-edge peninsula exit; no floor was added.'}};
 function freeze(v){if(v&&typeof v==='object'&&!Object.isFrozen(v)){Object.freeze(v);for(const c of Object.values(v))freeze(c);}return v;}
 export const WISDOM_GEOGRAPHY=freeze(data);
 export const WISDOM_SCENE=Object.freeze({version:data.version,width:data.width,height:data.height,artworkWidth:data.artworkWidth,artworkHeight:data.artworkHeight,sourceScale:data.sourceScale,projection:data.projection,footRadius:data.footRadius,speed:data.speed});

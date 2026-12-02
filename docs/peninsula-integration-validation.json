@@ -1,0 +1,1749 @@
+{
+  "schemaVersion": 1,
+  "cohort": "peninsula-journey-1",
+  "generatedUTC": "2026-12-02T15:23:25.518805+00:00",
+  "result": "pass-with-explicit-source-scopes",
+  "scope": "Recorded CPU and desktop-browser evidence aggregation only; no test reruns, renderer, game state mutation or publication performed by this script.",
+  "worktree": {
+    "head": "1ea8497e27de79213fb96b0b3c4698c3f0a88194",
+    "baseline": "1ea8497e27de79213fb96b0b3c4698c3f0a88194",
+    "branch": "feat/peninsula-travel-and-atmosphere",
+    "headIsReleaseProof": false
+  },
+  "currentRuntimeSourceSHA256": {
+    "anapana/book/index.html": "4bd0715ba8a6230d66c1e735bcb11ce182500726cc95717bae78da253dee9bd7",
+    "anapana/index.html": "c196ef73f1ef9205a1e35a8841bd5c2549f4a08d3f8813ee65c57d6ba09154b4",
+    "eightfold-path/book/index.html": "7e4bb7f63a292c763829916006e1028585fbda32469ad71fc3cb30f9714f8022",
+    "eightfold-path/index.html": "e26a0ce8a0510d0ae66e4c789e088afae6e7c883eea899e0eb2f59fbd32e5476",
+    "five-aggregates/book/index.html": "6032147ac2fbf6f14c2f20cfb10411d04ca4c6ac23ff47e54db467622a8f111d",
+    "five-aggregates/index.html": "6e9f2f9299a0910a381331646755417553cc92583b8804dc633e1a8ce36f80f8",
+    "five-roots-powers/book/index.html": "b687088cc2171b4ad940a818a9fbe254b1de22ebf1f1964dfd224413fd912f62",
+    "five-roots-powers/index.html": "3ccc229cf250643e233c7ef2ea9caac803b4515fe0a98f5c4c883419c1c0302e",
+    "four-fruits-ten-fetters/book/index.html": "371cfda40ed4b2d275f2e76715165a02cbd965e016c7a79cc90c735fb218d98e",
+    "four-fruits-ten-fetters/index.html": "dbdacd1882a3a06f6fe6e85b73290c93b9a4dbba6f41715afe720f114e7b1df0",
+    "four-jhanas/book/index.html": "b921d7ac9e8a9e049d2a2566ec6be69b1456fbdfaba6c3283f4a33ae9016df89",
+    "four-jhanas/index.html": "c5305f0eb42b9a7c9667b981c7a6666dbb2a664ccbc187f9f8cc948709bfa673",
+    "four-purities-six-recollections/book/index.html": "9b7e1a0e4567a7ddfd069d6d40ce31dcafd42232fe225ba722835776aa9a4f58",
+    "four-purities-six-recollections/index.html": "cb871f401e5c0695810050b854c2f4d9397c765619ae64f96e74c2a77c7d980d",
+    "four-truths/book/index.html": "378d1dd1ae60ccdeb2ed18f5b6a8c6632d77b30510a85f0a23f2be497f45f0b0",
+    "four-truths/index.html": "27ec53b3ae0dda67fca38c30bb47391f31b4124989eda8abf1e50bbc7572d0db",
+    "game/index.html": "04a7a3613eeed6263c095bd7c09427996a9b7c7f64ca492f7525bf5f55171e91",
+    "game25D/ambient-drift.css": "016e961a649f0d8d67ca693e2d1f0d19f466e395abc5f60c3ccf8356d5b74c85",
+    "game25D/ambient-drift.js": "03fa856148c1074ea2dfc1b213f8060762c6d01b85e06d8ff125456ccbeb434f",
+    "game25D/arrival-facing.js": "56ae975e22dade23288718c7abd21184bd2c3950e9cbb3799c3fb3bc4f4e2c6b",
+    "game25D/bamboo/assets/bamboo-approved-draft-v1.png": "b6fd2aef3451dbf4cf33fd7c1c1e5e9b02699cadd2528d50702809ff6dab94ba",
+    "game25D/bamboo/assets/bamboo-region-straight.png": "af2940d198d18aa22adf76437c3955202546ea85a331a365df9d94bf0b284887",
+    "game25D/bamboo/assets/bamboo-region.png": "d070f8dc8670f9e35bdc1f220a1e6a6f53c18e00c46c59196073d62a7d77fc8c",
+    "game25D/bamboo/bamboo.css": "089aeb6b55ae7817029d741c8352cd4d44af73afaf8f8972a0e9dec0ed01a446",
+    "game25D/bamboo/bamboo.js": "6ef2968d32aa8381a81576c32db35ac526974fa231e81e927f4c5d1b3fb9e755",
+    "game25D/bamboo/geography.js": "e87cf4efc5afd5f06c3f19843b51e064d1efcb9eec27224df5f0ae75387e88ca",
+    "game25D/bamboo/index.html": "15408f86f5627a20d4211804511411b3f59dfdb5e4c54b60f4a07f1d5a628dbd",
+    "game25D/bamboo/occlusion.js": "fe27bbd7c6f7377b6bde9f1e9d0fa28d434659933252ba9c80b3b1d4aa45bd8b",
+    "game25D/bamboo/routes.js": "1608d041321ce4e8350407d5574fe85101aa86ded80f0e4514e1651bf50404d1",
+    "game25D/bamboo/terrain.js": "de0da6e0a752f54885f806910478f5d436661c9d5653b1eca6cda36bf1f05083",
+    "game25D/effort/assets/effort-approved-draft-v2.png": "237bb570ad955300ae51ca011333cb9971882222ffb6bc7a0cc96e093a5f2be7",
+    "game25D/effort/assets/effort-plains-straight.png": "bb3b3e41da80e3aef0543b26370b36070b1d6e32c4091d25945092096e49e245",
+    "game25D/effort/assets/effort-plains.png": "237bb570ad955300ae51ca011333cb9971882222ffb6bc7a0cc96e093a5f2be7",
+    "game25D/effort/effort.css": "c85b13232e2dc7643d7c455cd9e8d2e927f2b40d069c25b1f485f84c45ec376a",
+    "game25D/effort/effort.js": "97e41f6270e107a7bfd3fa5c2e80d8e20651e78eae01a1128ee4c8c51495391f",
+    "game25D/effort/geography.js": "805e49fd2a24ba32341c805c781f3521e7e9bbb5c45566f60ceae9275453e043",
+    "game25D/effort/index.html": "2d38fd0a35128641e9c96a5e4ede966a87a2ef5ed124abe677dc9b07af1d4836",
+    "game25D/effort/occlusion.js": "7fa34523d480610d03a2da12f009c7f47e262fd2d630e4a8f5fd994be1191fe7",
+    "game25D/effort/routes.js": "f875cb6d9436ebd720c5a56c1e1509fe0d3f0b0e3a13ab4167439995bc30bca4",
+    "game25D/effort/terrain.js": "94c63a2ef9ae59af261de80136a61355257a3f7df87e5c7209717e77d52ffe3f",
+    "game25D/ferry-ride.js": "b8ca6a0adbd13a7f37fd26a6f0e21b2ff2bc0b3eff4169eacdc3083230bb6252",
+    "game25D/fjord/assets/ferry-landscape.png": "ad9a0e9fa26d213827ad91954e3abd8dde79f9cf1073432c934d3dde2066f982",
+    "game25D/fjord/assets/fjord-region-connected.png": "5008f67ee576a5ce5a3aa70df752fca14fe1fcc8b9d9c8e6db9c3ba85f241dff",
+    "game25D/fjord/assets/fjord-region.png": "dedc7da18c780180577b47e34de538d279e8d7fd85602ee8a01e2c9e81867120",
+    "game25D/fjord/fjord.css": "076fc94a5c8a3fceeb81b871c09456d258515c6312c284f5f56e2004d86e0932",
+    "game25D/fjord/fjord.js": "d53a2881ee513e09a87ba033231242b77a550e526b62312879d2ae54e8cd08e1",
+    "game25D/fjord/geography.js": "2a8019a702d6ac781262b9e7b2c41d8e12c9b6d081aa35545c18e50bab6d4ed4",
+    "game25D/fjord/index.html": "7d392bef1bb28113576b78cdcee3ff06907b254163d8f88e6530d944fca493e7",
+    "game25D/fjord/occlusion.js": "0d1d5a8e4dd1fb679a7270336c008900ab31262f530ac60b6ed5beaae268874a",
+    "game25D/fjord/routes.js": "354e1cc295481a8b8cc41474fa8870e702e13c108d9c07ccc085d6ca3e548436",
+    "game25D/fjord/terrain.js": "d609bce709624deb32deb2d7dfa7b39f6b63a6a5cfc993706fc8436ce6261afb",
+    "game25D/fjord/travel.js": "9caf1f72e00684cc13749fabd3109a521668a94ad11880bd19da5ed504acbe79",
+    "game25D/highres/assets/broken-pillar.png": "7f43520b650cb49fe3aa7c0e156bc0ed27978dd5ef28a3a8d8a51598f1229bd3",
+    "game25D/highres/assets/dharma-wheel.png": "d422e3ceae84dbd4092384eb1bf9543cad4a573785563b469c42b2887e6b70c7",
+    "game25D/highres/assets/ruin-terrain.png": "4a2876062f0278a02ec4abe757d96131fcd42921a87fd3ca8332d7d587abb0fa",
+    "game25D/highres/index.html": "30bc8d40acb5914c29746f18f0cf14b1a65dae76eb36a37a1a74c2e7f53a0d3a",
+    "game25D/highres/preview.css": "55e03be7184c6f46df4277dcfa2dc0195278248ac13c7c7045f1e48e32673492",
+    "game25D/highres/preview.js": "25dae4e88a6b04398f98f1f1931b33cf725ffdc8a8465169c484b9832547c7c4",
+    "game25D/highres/scene.js": "fcbe5a589e85d041cc35788254c335644894b98df1bb6b6129e1729f69715be5",
+    "game25D/highres/validate-terrain.mjs": "74f4055c7260a41ffd1aebbe8d3cb5890966c3c3e5a4c3247166ce72795b1788",
+    "game25D/index.html": "f0cd5689a48c69587fa559a84905aabc81d317fcf83a4015c360b92bceedc0c0",
+    "game25D/painted-traveller.js": "f13ef4fd3e4683be065c5ba4a5378bf5ac80ef80b953a6c5e845ea05e84f519d",
+    "game25D/peninsula/assets/peninsula-region.png": "3d8451023b2034313251352ba0313546f2d442247173f1baa10483ecc490c72c",
+    "game25D/peninsula/geography.js": "2577a829d1acf377486f32f6b1d26faec3dc513c054a865a153ca83114b6264c",
+    "game25D/peninsula/index.html": "9fa0869b3bbb1d174b40fa07893139b04a8b4128ab7305bb7ed6df3f515759b6",
+    "game25D/peninsula/occlusion.js": "a32254d991dd4528130a1efe2f286697be4e8eaaf79c5fc4c852c95326a94afe",
+    "game25D/peninsula/peninsula.css": "06f06ba8b7245dd4cc633e897fac2aacb1011027fdc5f27c860e9a0e7a8a3ec0",
+    "game25D/peninsula/peninsula.js": "64fa5d0b8449d30cb7073892ba2658e6f614aa8b5c212994580124a0ac406233",
+    "game25D/peninsula/routes.js": "243d4c3dcb5ebd63b142d4cef284e14e71e4e52490b1065f7d625b1638adefc3",
+    "game25D/peninsula/terrain.js": "2f77dd7ae876a17bf1a687811d4472383caf859ceff57b48188830a6fa52f0ee",
+    "game25D/preview.css": "a2a75aefef03aef5570d93a23457f756662f5f76827dd27d0134e8dc8c11c939",
+    "game25D/preview.js": "736fdd4dcacfec387ada7a1bbe5257eee25558fbd94e2d07de1572d6f002cf2a",
+    "game25D/region-camera.js": "958d2ffb4b6b9e6d5babb90b56f316dc3a7aeb29f8606844c9ff654109d4f024",
+    "game25D/region-controls-layout.js": "68884c7de9d186fb4146ab50fcc39d74da2aa16c6bbdff19fb9e24da76331cbf",
+    "game25D/region-fast-travel.js": "c777e9412640fd77da123033401d5d32953d827537568eb9aa58e7c932ed849c",
+    "game25D/region-scene.js": "c5bb0b64201569738afeea39617b6791dfa12c99e3b2692cea25f89a549a0043",
+    "game25D/region-wayfinding.js": "469f283ecddb5bf3975ddaed0a9894b41d5e8746c43c87f6d763705e4a9fdaa7",
+    "game25D/region.css": "cefdd521364f16d4523397f87dc68e07755f894ec0d209a692fb12a288a1f283",
+    "game25D/regions.js": "90cadac5beb22fa71209cc04d7b348791eddbda1f0d78ef8414cea02f3077d51",
+    "game25D/ruin-ground.js": "8b47d0bfee859dc988607bee6120fed2e91f11876515922c2ce5056ccd1751ab",
+    "game25D/sandsea/assets/sand-sea-region.png": "164bd2b81cb61c4deb2a1852655bb174459b3dfdc817d17bf25c5ac894b03fa2",
+    "game25D/sandsea/geography.js": "8a8edcd88c200fd4e158ea30c9f195db4830d83fd87f3f7eed812527b48d2ac8",
+    "game25D/sandsea/index.html": "2d51d299889e635fcdac455970c0202935120f6c3232f51a69d319bb8cc12e9f",
+    "game25D/sandsea/occlusion.js": "d2424825f9068db1a3ee7a30d36894ef38ff980ed7855a64bbaf4082293b5ac3",
+    "game25D/sandsea/routes.js": "c107b93464dadfc4a959e55a04231a4bb1d4f9091f4b4fed0fd88966451cff2a",
+    "game25D/sandsea/sandsea.css": "dbf774c4f084da97c0c2dc237ba472c2347e2072d1332a9ecfc7a035e3360842",
+    "game25D/sandsea/sandsea.js": "a20656775881033a967533d12f1874a5d1ace348799dbce61d9dfc3624ead721",
+    "game25D/sandsea/terrain.js": "3dffab1c2a89a1d7357f37637c0d1ab153329caa7e76d71fdaaba8613eb6fb92",
+    "game25D/terrain-path.js": "0553041ac279c57e031f89332bdee33c81d7a8bacef19c200d1f6b406697b39e",
+    "game25D/water-shimmer.css": "1efe4295e750a23cda5aa266a53248434a827fa7398deafa24d49ceb89402fe5",
+    "game25D/water-shimmer.js": "da4716ca045bb9ccfad8e6f56cab53475d2d48a5957f9267333de49fc55f346b",
+    "game25D/wisdom/assets/wisdom-capital-coast.png": "eb9448d673921ca7c7ffc64320560997825e20ed16bb0e7030445dedc5e67571",
+    "game25D/wisdom/assets/wisdom-capital-station-clear.png": "9bcce9a5e00e564f7d917a126f4180c5dc7358a591ab780397b9b1bb7c5867f2",
+    "game25D/wisdom/assets/wisdom-capital-wide.png": "d85dfcf950f987a79344350901eedb7eca33f77ad10aa46f84b1e98c3db06eb1",
+    "game25D/wisdom/assets/wisdom-capital.png": "c27caea19cf47aca64f6297b83d6fb7c900825e05fb9dc3dc79ed971649b1ade",
+    "game25D/wisdom/floor-geometry.js": "6bd24cf7baf8e36362a32305d1070a003d890339b89ad8b808b5750fbb65ae1c",
+    "game25D/wisdom/geography.js": "1bd0f043f1147e11661d15a8a43bc53f71837a7432ecff9e4fe832453742be27",
+    "game25D/wisdom/index.html": "9c5099a6a37a3cf9e0cf50365387838bbe702f247686e8608f2336cbc455f845",
+    "game25D/wisdom/navigation.js": "67ebbc04a697ab86775f22c99f43e18245ed94a0ef5cb0f7089de4b1531bb9bc",
+    "game25D/wisdom/occlusion.js": "e949d7859e8a73f007d3d39dfa1146c5b253052b4f1dfbc0167e4ba7009958a0",
+    "game25D/wisdom/routes.js": "4957d94d7072f4a7604694c1bc4697ce88994ad3e83d61094bf16cee7c9e699f",
+    "game25D/wisdom/terrain.js": "f8b8a97770f1325a1015650a684adca3eba94fca2daddacff2038bdc27434060",
+    "game25D/wisdom/wisdom.css": "4c2c89b732db426765495e03c32aed9febeff67e0d9677825bef84ad1e9f0112",
+    "game25D/wisdom/wisdom.js": "b3b6ceaec23ce89787251aacfa742b4dc3563e0f6ee760b7960dcad3f7e41cdd",
+    "game25D/world/assets/flora-kit.png": "07c1c3b08ae48fd4607fd806cbf7f9e2bb95c51a7bbac4649826518aaa9debb9",
+    "game25D/world/assets/fruition-hills.png": "f0e694a31d468b8f0a60722cda20e966ee6adb1be3cf318c0b3ab417627c4a42",
+    "game25D/world/assets/landmarks-1.png": "d3d7dfdb283bebd1dbcb374ada5f7a731f67857f55aa36e372e01dad3fa469fb",
+    "game25D/world/assets/landmarks-2.png": "6ec4fda360c6e9a9f91b4427ff932813cccc786b23dd915aace966770bd9258b",
+    "game25D/world/assets/landmarks-3.png": "42b1367a7512b66e90ebd6a04eee2deedb5aca2f790dbb96674b914ea97dd452",
+    "game25D/world/assets/landmarks-4.png": "495bc5af3ba3f04a0ffd86ea365356164b5deb0b9f432a6d89990e298b123ee3",
+    "game25D/world/assets/landmarks-5.png": "f88efa09865300c470594ce9997f22d6f275762b86ceaa1a5b332ff495d33ce2",
+    "game25D/world/assets/landmarks-6.png": "3cc4af0d726aa1ea0fd1ff68d02158109d1c1dad468bc2d88c02576e3ef1d252",
+    "game25D/world/assets/landmarks-7.png": "68c7ed229ef1923e5cd5fc0df9fb7b43679d89c28082e60173fe159c40f7afc5",
+    "game25D/world/assets/landmarks-8.png": "bc84dab1e384b72b11bf5a912a6cd2238e55bcbe14c6194d4fac35d5d874f57b",
+    "game25D/world/assets/lighthouse.png": "6caa2de019dd75bc27b1476aae9c6dcbea7319e6d5f156c3e161bed9708b3a95",
+    "game25D/world/assets/terrain-kit.png": "87a6f5429c5027384dde5ce8fd6f2bf51b72999e5c4b39561548660648432756",
+    "game25D/world/gallery.css": "c1565e444175bd51454bffda5e085dd039818df0dd3712cb1ddafb49fb522202",
+    "game25D/world/gallery.html": "f07bb50fc44daacafe38e09249a7886af3ab259ff1a3c996cb0a00fbc4e8dcb2",
+    "game25D/world/gallery.js": "c34ca730a463ea9c0c2b28f05272527a9db15f1ae395261e798b91debb405784",
+    "game25D/world/geography.js": "22437f9558ea4ab452d2b8556e8583c44953558d00ce6d705a1390ae2213e803",
+    "game25D/world/index.html": "59aa99832cefe6bc29609338d4267675ced143b61a3d36323e943878bdb98902",
+    "game25D/world/manifest.js": "a84fba130898ee8e83ece5c6897754b24dc992fb605fe437a4d6369143f75108",
+    "game25D/world/painter.js": "10e57934c855ae33703f1b99e2249441d3b450a5c84cd859f4cb13f70b36fc92",
+    "game25D/world/progression.js": "36d5cca382e65920d9e5bf35724c8811534c8cae4a38f458e5b394e4a84b3ecb",
+    "game25D/world/terrain.js": "48470ad051a65eec8aa358b64a6bb82cc9e07d8f2ca71800fd9df92681989490",
+    "game25D/world/validate-modules.mjs": "83389cd8143bcbb2f24ce27082afc9d0f54520a9f8592dfbda9312cfa594ea47",
+    "game25D/world/world.css": "1c92562a653e3a05ff3506fdc1941f00ec882314927b88ddc55893ab30d1d1fb",
+    "game25D/world/world.js": "3a68de3d473bef542c020bfce8eff160d31e68f29480a04350700157317a6353",
+    "game3D/art-study/actor-shadow.js": "6471675faa5db8be0f2392951a209699ca5f330db143e644cb1fb98b27ed5404",
+    "game3D/art-study/characters.js": "a53c221731e1ff23e624bd5bff6c4cedb1358e23791536ec258cc62394d48d0d",
+    "game3D/art-study/conditions-court.js": "30cc3c9e0820a67d0607f95c964630699320d01535e1d42277ca09e587149842",
+    "game3D/art-study/environment.js": "0eacd61e1fcbc3f8374f4274a6141c4471e1f2121f81e344664fc24f5d1f3c5d",
+    "game3D/art-study/flora-detail.js": "676e682bba182018e2ab9f6542a489baa0c1fbe3099c41274bf5eb488c527741",
+    "game3D/art-study/grand-architecture.js": "09afd2f07f7eec7ce9dcc53033d8ec7e408cd43936b0ded54f71c11c57a36c26",
+    "game3D/art-study/lake-gardens.js": "79082add26ffe7d2b1a7d636f5c740168c238c7193fd5ccb233dcf0d6e0ba2ee",
+    "game3D/art-study/landmarks.js": "9104a62d9ff82fc652f72f040c2dc58e867401d63d490b61d9ff8fae31ffcdd4",
+    "game3D/art-study/materials.js": "bbe92c7cb09f54c3eb6836ea6dd01214acf401489d951c50647ed757e1153959",
+    "game3D/art-study/presentation.js": "8f2286127783735503e761876c9127f3ba355a779701b707236a10b8a751ce42",
+    "game3D/art-study/scenic-terrain.js": "ec90869b506b21be1809cb4119cf5326b46e7f6c907613c42f469e410d864a39",
+    "game3D/art-study/terrain-channels.js": "f42555cdb46fd6cb54f7ad53d52d3ac75b624a915e70a582c7a44a237b363fce",
+    "game3D/art-study/world-environment.js": "fb30e6c1fcccc1c8fa7fc2296f60d73af4978f3bf5fe0cfb9b905b829048c8f0",
+    "game3D/art-study/world-study.css": "58e981530c5439b2d22f5310ffae754645f1680f395496f08f4d37a83dda114b",
+    "game3D/boot.js": "5d8d1a5cbcb3733b57582ce1950db24441028911d43e1e170bcf39f8f1bfac31",
+    "game3D/exploration.css": "626927c4fca2bf0460a2852c78800d51acf8ad5973343fc88607530814d9316d",
+    "game3D/exploration.js": "010ab90aa59041104d78e5949b7d197a408424aa36d8c6e4922e56ffd0529fe5",
+    "game3D/index.html": "a2ca7f29ff93398534ec84627162ebf6ad530c19486387fbca1e0e5fbd8fae61",
+    "game3D/journey.js": "a9857055abb9bf2a6bb656af943427923832f756c2bbdee4c9833a21983af961",
+    "game3D/joystick.css": "3d53390def9164a4afbdebd52c01235232a73237e3603cc207ec30dc1bbe2540",
+    "game3D/joystick.js": "0e48fb5f4bbf23cd233aed482116c41588253a3b546a12477b715b83f2eb5f93",
+    "game3D/kitten.js": "e9984f413b428fa4d0b9610a916ed1cda5251bca169f4cc912b07fc96bcf5345",
+    "game3D/preview.css": "4e04b6d4c7121c702adae8ac7475e0c820fdda99444effb99cd43e3494e20594",
+    "game3D/preview.js": "350de4dfe5fb8582bd1ce60878a1a5fdd9bd34aa1747ac5cc7baa3f02a5768be",
+    "game3D/ruin.js": "b866b32a226b22550b9a375061771bdf6da57e7853caea262fe9a6204ca2f98d",
+    "game3D/vendor/OrbitControls.js": "b97879c748170baadeb3fb84cea1ffdf4674e283dc06042f34e2acb95a76042c",
+    "game3D/walk-cycle.js": "48417d06a398725519d885e80a8de460385c88456f85d3911761b57653190e34",
+    "game3D/walk-ground.js": "4025f6d70d8c7083b58ac37fe938377e46b9cc80db42ec7074b440730ed6bd28",
+    "game3D/world.js": "dca51581f3bb5589b331f0e2ef1b87668f435c93ce07de17ac5c2916f9dbc0dd",
+    "guide-header.css": "b2699b337f8c884c2a553a7ab58ed67434bd72009d242873e2b92e3203cd1316",
+    "guide-ui.css": "e1bec9e98c61f65f409fd2ced6c9de115c7c7696b93effb7ff41fbfd5d15e0f0",
+    "iddhipada/book/index.html": "218843a7e7469700c84c6970f9fc0345986c2950268fa953291b0c0841ab4128",
+    "iddhipada/index.html": "d1489181141c560fe58694f612b74bc105db53658275a3e7581a7de71d524418",
+    "index.html": "eacf73c0d1333114ab7c436089657d401dd07e3a941b2415793387966a657bc0",
+    "map-topic-resources.css": "23805c8ec8910605256baa6c1a3179a573e1511c7b0b241beca033dde6f839c6",
+    "mindfulness/book/index.html": "abc9fa846077c6189fd0a1195adcc7669b1b3460e33a1e90c877c92facd429bb",
+    "mindfulness/index.html": "ff1dac184bca048bad1265091c9574d73a6e8440be7ca1629f19985392b45799",
+    "picture-panel-focus.css": "c163c926cea647699b3df7687cbe3fcd28695d88b603f27a203769a1acdd3bca",
+    "picture-panel-focus.js": "d09baa9cb8d321b619583a69e774dbcdb82925bef45fc1d5c5286bc2553057a6",
+    "play/audio/music.css": "b2c360838c337cd14e73a24ccc5a55f16e9ff9c7f49136ba250df75b071f7432",
+    "play/audio/music.js": "ce17208cd9700a2ec341833c9f8d31cb8c2f73c95cda90e017a95672875704d1",
+    "play/books.js": "e8d97273d1dcc072f9121c4edebad245a7202b1f249e0c0b3cac22cad11a035a",
+    "play/city/city.css": "8e959686fa70db05e9cc9ab538728e17d685286d6a917e1926de2cb6dde58d60",
+    "play/city/city.js": "c9974806960dbbff638cce178e4086327f78bb33a42d89f57de01f0ba7d9f731",
+    "play/city/index.html": "99935cfe628276ca47416d51e8ef05b2755fe4416448d508c6df35877d9385fe",
+    "play/city/modules/art.js": "60517c26af158e5130f078e65aa1f3c65830727d286c4a384281b3fb6a101cb7",
+    "play/city/modules/catalog.js": "a1a2d937d1f7842b2fc367e3ae08870c6aece05af76b84d38b6062aa28c9c51f",
+    "play/city/modules/growth.js": "02274880b5533625d2a10dc1461ebb9c2ede678443fdb8cfb70da04e88aa25ae",
+    "play/city/modules/scene.js": "84e2b4833a5129df9ca711a6024d2ba47bbebea6c88f149aab50914a4394a3da",
+    "play/city/modules/store.js": "a04f18139c6fb8afb56f237bc861efe850c59ca22a69a188807697a14195d9a6",
+    "play/city/modules/text.js": "bce5332d1598b9f95677fc391b86c14c08b6f066543f8591713d595d526baea1",
+    "play/city/text.js": "db5312e04738a08470420035d0aca52d7a47806b103f5f44278fd0afb85133f8",
+    "play/collection/catalog.js": "a2c7bcc11cb7a724765be18f08a0443614bd724945b421fbb7d2dfeda5d1dab4",
+    "play/collection/migrations.js": "6e549c798eec2a9e11c46c75af18e1f6e686db64b636e26cb2df4dd395f0d982",
+    "play/collection/reader-bridge.js": "f581918799bad1effa2801b7cb1647002e04b8d786ee7d8d008f3106eb05d6ef",
+    "play/collection/reader.css": "3e4f037042c4d5c2e67940370849cbf036d747ac7de0fc1ebb4c0529b6c0dc55",
+    "play/collection/store.js": "af22d27cbe104fe4e0b8dc613c590d8891a37814d315142769fe90bebfb9c82e",
+    "play/ending/ending.css": "14a509f6a69f71ba51bed38969e8e816f3de100032ee8b896920527a7e6c44ef",
+    "play/ending/ending.js": "d51a5c06707f81fe413b179571522ab1f9f93c404586e5ec134c06f5e6321b9b",
+    "play/game-shell.css": "ee148772744e9847ead009d3cc5f907220ee38ac040d6779e7cb79a8a337c6b4",
+    "play/game-shell.js": "c6ccc5bceae2bbea44c31e3a3cc2866a6cf9d88ebc69fa0c638b43fa48b4f068",
+    "play/game-theme.css": "009cfa5ea95061b5d277f048255ca31bb2bae40332305f01fd05d2283daf256b",
+    "play/game-ui-text.js": "d893977f5e2651cd38cdbf35d3e68539d73e12829279be51035761d524a589ec",
+    "play/index.html": "484a3497a02ed1762482daacf3e562e0440e0abc80c89bd44c73213c340f04a9",
+    "play/journey-save.js": "ee8570f1315ef034bf9fd063998802d3b8411bde8069089544fa791b5e21945b",
+    "play/map-mode.js": "b33db364462d2d3cf4c44a0b66e64714c6cf02ce0a0ddf3a11c3b388d67e4ec7",
+    "play/navigation.css": "74082c9a6736f776fcdf5e9b6e79e1bf684dcb7f6c71a73710f286eeecc6e6e7",
+    "play/navigation.js": "daa8d1ebce9902726acb3b6fa41230fe59bddf6227c34b74a77d525345a96c0a",
+    "play/opening/data.js": "c7989ffb40729dcfbfbc949f7ce71b721f8e919691080b41d30cf61cff8b020d",
+    "play/opening/opening.css": "bd54cb8a2950f2e5fb3da2bd7199d0fcc7a22adbf83fc3482d8c88686d4ebd77",
+    "play/opening/opening.js": "121796bbe7f2d0711d84acd892aa092944537308ba76e182eee9d95e9d51d1b3",
+    "play/progress.js": "eed73c2d8ea825530a1146eb4e11ea0fdfe39df55d140046d72afd172131c38b",
+    "play/prologue/data.js": "f263d832a37d7e525a8de9459fc1d24dfe5a970e14ba507bd2c07a41e18921ad",
+    "play/prologue/prologue.css": "a3f48d4e717a56b187e27b3c3f36d0b22640f74b4de5ad4e77b95e716c028d53",
+    "play/prologue/prologue.js": "8b7116229f8b3998aed1f63e88714db39df97924abf6683de6d32dd3c81ddc75",
+    "play/reader-bridge.css": "a85ad30614e5685ed9ee48e71a77435715d489238e5f1dffa31aad3230d861f7",
+    "play/reader-bridge.js": "10fa4154e029b0a5ab5931655516dce99268885432e0d1bce429219cad45ec3c",
+    "play/reader-labels.js": "89b219cce66c904da6c438f5e9f824558f30a0140d0a9c2d5bcb8ab96a4f9b15",
+    "play/route/data.js": "40085cfcc88b7062d11add91a3c111d50fe5a8c16d2c447fadd234fa4a072326",
+    "play/route/eligibility.js": "886c969bf75ad09c808e3c2027d7333c2022350162af9027493e459ea7e17229",
+    "play/route/metadata.js": "47cd585bbf21eebf71e32ed643818d247d5eddee5f0276e95c3b42aa86996943",
+    "play/route/selectors.js": "2bd08ec3f509abf437d15e61162c243ed4a13dbc2b09c349befb44266dae66cb",
+    "play/sources.html": "17a887b9602b42d6c1e3da5d031b993f3758a9601f0aef4edaf1558485e86945",
+    "play/story/completion-receipt.js": "ca4655c3ef6cbd79e9c16a17f9c7839d16235550503b8bc21bd711b599f71421",
+    "play/story/data.js": "5b77a5099dabf21e28240f3410e75800e8b3d6d825ccc51008f763561dc74826",
+    "play/story/dialogue.css": "5aad2531344c14278d593534fa98dcf96a557e14bf81104b6e19c0e7236480b5",
+    "play/story/dialogue.js": "21597efd64ad1a9f34b3e9740f9a460111b88935de69e594adf5c74ea69dcb2a",
+    "play/story/doubt-stage.css": "451e2d71913688b8b61a0610adbc0782bd7aab807dacd19fa73aaa072b2f6fd0",
+    "play/story/doubt-stage.js": "9ef1cce5dec3a1ce30531c5c7fff164d048def2ba41b22c5235282db0f241116",
+    "play/story/flow.js": "cecf44b0752ac2371f6f3e193c361581bf1a00ce69b460efc44d1a9ab56f60e9",
+    "play/story/handoff.js": "4dbab7fa341520977e4be6638b8da2d81442023d889eeab8f4a8b62b3e6f1aaa",
+    "play/story/pending.js": "3835270982aabc881ec59de620e0fb3351110394a0cf06934a00020f9d8f1e9f",
+    "play/story/store.js": "4ba829c9a868173c54fc0182fa32e276b8c15f3f7b64ef66ccaab1236ed542c3",
+    "play/title-review.js": "8a621eaa224f1c0d337c17d0c9f2c73d1b1a189a2ee95b289865eb1d151c79c5",
+    "play/title-screen.css": "6e30634090b47044132d728ff6ad30eec9d33381bf28e0457fcd72aa9286dbb0",
+    "play/title-screen.js": "9bb37335d64472a1f17a2feb718ce150667c1b21243db5b073129a70cba30c52",
+    "play/visual-v2/city-tactics.css": "4184384b1e9ff548003be1d6e5c21d05b0ebb4074b3a0636ee40ee8440fe208a",
+    "play/visual-v2/index.html": "4d72d5867cd6b031106f75c9683dea9ef3b8959358cc7e4595ef5cdddb12373f",
+    "play/visual-v2/network-data.js": "36575768f6fd6b7a49cc2d14c2751d5770898fcb7ac1acca36b14f3a712e086a",
+    "play/visual-v2/preview.css": "5d149c9228fa623955fb91a345faaf1d31cd9c0a08f86fcc41d2b3b1887d1480",
+    "play/visual-v2/shelf.html": "de3ba494e6d45051fc3ca043513a46d0e5c7fe645b2f99525425877b3686472e",
+    "play/worldmap-v4/camera.js": "1193a86cfb108e72611c1956d8b21c0232f83098ed98f7c2d0d69fa8f079ec45",
+    "play/worldmap-v4/completion-feedback.js": "b1b5dd5ede198572fa7ca7ba3df0b15714493282e918861d889052327aba0da9",
+    "play/worldmap-v4/data.js": "57c7e75fbdc4297b21eb9e6f3eac9b1823032279f99a583aedf5c9165044ef85",
+    "play/worldmap-v4/text.js": "4b1ebd9e1947fd84a539fa0e0c1ab47dea08abdda4f94637ba731c126acd0e23",
+    "play/worldmap-v4/worldmap.css": "a03bd49a84645f102e89e6f43bfa8eee38222569c368c3ca2957fadf5e06b588",
+    "play/worldmap-v4/worldmap.js": "6d7734b92fdc11a114aa2f688b93ff69d56df906baf9f08841ffaddefe123c5b",
+    "reader-controls.css": "e9ddec6a1ed1c15c323bdcbfc0ef5398298a2918bbf9d4a8985bf84304d8699e",
+    "reader-layout.js": "8e0c073bee8eda4f66651e24800b3dee17da3a6f38daecc47ce1c9ecb2234574",
+    "reader-restart.js": "e641e13609324f3192f6fe97d7901375d375c7abb137fe322506bb0198f8bda1",
+    "right-effort/book/index.html": "14ea992dd33369bdd78c181748c03c9162b16c6d0d2805c707cd8c90a1e05b08",
+    "right-effort/index.html": "ac3c0738d9c06a94addcb01362a51eabf6596d7dcedc9a21733d4b3cee48bf5f",
+    "scripts/check-game25d-peninsula.mjs": "653aab698b7c3a5cbb9740beb737727ec3b7352cde46e4e8646a5798ed48bbd0",
+    "seven-factors/book/index.html": "44515407d6437ce0fd8261e0124d5d7b7a5dc111aeba2b2cb3163e2fd8829ce8",
+    "seven-factors/index.html": "a072842e9586b03b2c8416b399a0259a85582284b2c60a69b542a2b18e4c6c17",
+    "shelf.css": "c4bdb8e705e0d8216687893a08f4228bb8c1d49a6698f8a7c9d5fff7e609a7bb",
+    "six-senses/book/index.html": "ed8d4c916433bcd2d751c0c56268def84909cd3c13730eda1a85f3feb934bd6e",
+    "six-senses/index.html": "c59ad8fa761f7c6d1b710d05a4b369f294aa0624fe85710a6119b71ec7130e04",
+    "twelve-links/book/index.html": "64bd69134a5d8d1f8f724a55383483553e7c3e0485ede3c159150bf13c4fee4f",
+    "twelve-links/index.html": "bbe193f16c59f131a4d4f41260ab1ba25afc88bc53abf735e8dd2edf75be2dc1"
+  },
+  "currentRuntimeSnapshotStableDuringAggregation": true,
+  "protectedOriginals": {
+    "baseline": "1ea8497e27de79213fb96b0b3c4698c3f0a88194",
+    "originalSourceCount": 18,
+    "originalSources": {
+      "play/worldmap-v4/data.js": {
+        "recordedBaselineSHA256": "57c7e75fbdc4297b21eb9e6f3eac9b1823032279f99a583aedf5c9165044ef85",
+        "baselineSHA256": "57c7e75fbdc4297b21eb9e6f3eac9b1823032279f99a583aedf5c9165044ef85",
+        "currentSHA256": "57c7e75fbdc4297b21eb9e6f3eac9b1823032279f99a583aedf5c9165044ef85",
+        "unchanged": true
+      },
+      "play/worldmap-v4/worldmap.js": {
+        "recordedBaselineSHA256": "6d7734b92fdc11a114aa2f688b93ff69d56df906baf9f08841ffaddefe123c5b",
+        "baselineSHA256": "6d7734b92fdc11a114aa2f688b93ff69d56df906baf9f08841ffaddefe123c5b",
+        "currentSHA256": "6d7734b92fdc11a114aa2f688b93ff69d56df906baf9f08841ffaddefe123c5b",
+        "unchanged": true
+      },
+      "play/route/data.js": {
+        "recordedBaselineSHA256": "40085cfcc88b7062d11add91a3c111d50fe5a8c16d2c447fadd234fa4a072326",
+        "baselineSHA256": "40085cfcc88b7062d11add91a3c111d50fe5a8c16d2c447fadd234fa4a072326",
+        "currentSHA256": "40085cfcc88b7062d11add91a3c111d50fe5a8c16d2c447fadd234fa4a072326",
+        "unchanged": true
+      },
+      "play/route/eligibility.js": {
+        "recordedBaselineSHA256": "886c969bf75ad09c808e3c2027d7333c2022350162af9027493e459ea7e17229",
+        "baselineSHA256": "886c969bf75ad09c808e3c2027d7333c2022350162af9027493e459ea7e17229",
+        "currentSHA256": "886c969bf75ad09c808e3c2027d7333c2022350162af9027493e459ea7e17229",
+        "unchanged": true
+      },
+      "play/collection/store.js": {
+        "recordedBaselineSHA256": "af22d27cbe104fe4e0b8dc613c590d8891a37814d315142769fe90bebfb9c82e",
+        "baselineSHA256": "af22d27cbe104fe4e0b8dc613c590d8891a37814d315142769fe90bebfb9c82e",
+        "currentSHA256": "af22d27cbe104fe4e0b8dc613c590d8891a37814d315142769fe90bebfb9c82e",
+        "unchanged": true
+      },
+      "play/collection/catalog.js": {
+        "recordedBaselineSHA256": "a2c7bcc11cb7a724765be18f08a0443614bd724945b421fbb7d2dfeda5d1dab4",
+        "baselineSHA256": "a2c7bcc11cb7a724765be18f08a0443614bd724945b421fbb7d2dfeda5d1dab4",
+        "currentSHA256": "a2c7bcc11cb7a724765be18f08a0443614bd724945b421fbb7d2dfeda5d1dab4",
+        "unchanged": true
+      },
+      "play/collection/migrations.js": {
+        "recordedBaselineSHA256": "6e549c798eec2a9e11c46c75af18e1f6e686db64b636e26cb2df4dd395f0d982",
+        "baselineSHA256": "6e549c798eec2a9e11c46c75af18e1f6e686db64b636e26cb2df4dd395f0d982",
+        "currentSHA256": "6e549c798eec2a9e11c46c75af18e1f6e686db64b636e26cb2df4dd395f0d982",
+        "unchanged": true
+      },
+      "play/story/handoff.js": {
+        "recordedBaselineSHA256": "4dbab7fa341520977e4be6638b8da2d81442023d889eeab8f4a8b62b3e6f1aaa",
+        "baselineSHA256": "4dbab7fa341520977e4be6638b8da2d81442023d889eeab8f4a8b62b3e6f1aaa",
+        "currentSHA256": "4dbab7fa341520977e4be6638b8da2d81442023d889eeab8f4a8b62b3e6f1aaa",
+        "unchanged": true
+      },
+      "play/story/data.js": {
+        "recordedBaselineSHA256": "5b77a5099dabf21e28240f3410e75800e8b3d6d825ccc51008f763561dc74826",
+        "baselineSHA256": "5b77a5099dabf21e28240f3410e75800e8b3d6d825ccc51008f763561dc74826",
+        "currentSHA256": "5b77a5099dabf21e28240f3410e75800e8b3d6d825ccc51008f763561dc74826",
+        "unchanged": true
+      },
+      "play/story/flow.js": {
+        "recordedBaselineSHA256": "cecf44b0752ac2371f6f3e193c361581bf1a00ce69b460efc44d1a9ab56f60e9",
+        "baselineSHA256": "cecf44b0752ac2371f6f3e193c361581bf1a00ce69b460efc44d1a9ab56f60e9",
+        "currentSHA256": "cecf44b0752ac2371f6f3e193c361581bf1a00ce69b460efc44d1a9ab56f60e9",
+        "unchanged": true
+      },
+      "play/story/pending.js": {
+        "recordedBaselineSHA256": "3835270982aabc881ec59de620e0fb3351110394a0cf06934a00020f9d8f1e9f",
+        "baselineSHA256": "3835270982aabc881ec59de620e0fb3351110394a0cf06934a00020f9d8f1e9f",
+        "currentSHA256": "3835270982aabc881ec59de620e0fb3351110394a0cf06934a00020f9d8f1e9f",
+        "unchanged": true
+      },
+      "play/story/store.js": {
+        "recordedBaselineSHA256": "4ba829c9a868173c54fc0182fa32e276b8c15f3f7b64ef66ccaab1236ed542c3",
+        "baselineSHA256": "4ba829c9a868173c54fc0182fa32e276b8c15f3f7b64ef66ccaab1236ed542c3",
+        "currentSHA256": "4ba829c9a868173c54fc0182fa32e276b8c15f3f7b64ef66ccaab1236ed542c3",
+        "unchanged": true
+      },
+      "play/story/dialogue.js": {
+        "recordedBaselineSHA256": "21597efd64ad1a9f34b3e9740f9a460111b88935de69e594adf5c74ea69dcb2a",
+        "baselineSHA256": "21597efd64ad1a9f34b3e9740f9a460111b88935de69e594adf5c74ea69dcb2a",
+        "currentSHA256": "21597efd64ad1a9f34b3e9740f9a460111b88935de69e594adf5c74ea69dcb2a",
+        "unchanged": true
+      },
+      "game3D/journey.js": {
+        "recordedBaselineSHA256": "a9857055abb9bf2a6bb656af943427923832f756c2bbdee4c9833a21983af961",
+        "baselineSHA256": "a9857055abb9bf2a6bb656af943427923832f756c2bbdee4c9833a21983af961",
+        "currentSHA256": "a9857055abb9bf2a6bb656af943427923832f756c2bbdee4c9833a21983af961",
+        "unchanged": true
+      },
+      "game25D/world/progression.js": {
+        "recordedBaselineSHA256": "36d5cca382e65920d9e5bf35724c8811534c8cae4a38f458e5b394e4a84b3ecb",
+        "baselineSHA256": "36d5cca382e65920d9e5bf35724c8811534c8cae4a38f458e5b394e4a84b3ecb",
+        "currentSHA256": "36d5cca382e65920d9e5bf35724c8811534c8cae4a38f458e5b394e4a84b3ecb",
+        "unchanged": true
+      },
+      "game25D/painted-traveller.js": {
+        "recordedBaselineSHA256": "f13ef4fd3e4683be065c5ba4a5378bf5ac80ef80b953a6c5e845ea05e84f519d",
+        "baselineSHA256": "f13ef4fd3e4683be065c5ba4a5378bf5ac80ef80b953a6c5e845ea05e84f519d",
+        "currentSHA256": "f13ef4fd3e4683be065c5ba4a5378bf5ac80ef80b953a6c5e845ea05e84f519d",
+        "unchanged": true
+      },
+      "play/city/modules/scene.js": {
+        "recordedBaselineSHA256": "84e2b4833a5129df9ca711a6024d2ba47bbebea6c88f149aab50914a4394a3da",
+        "baselineSHA256": "84e2b4833a5129df9ca711a6024d2ba47bbebea6c88f149aab50914a4394a3da",
+        "currentSHA256": "84e2b4833a5129df9ca711a6024d2ba47bbebea6c88f149aab50914a4394a3da",
+        "unchanged": true
+      },
+      "play/city/modules/art.js": {
+        "recordedBaselineSHA256": "60517c26af158e5130f078e65aa1f3c65830727d286c4a384281b3fb6a101cb7",
+        "baselineSHA256": "60517c26af158e5130f078e65aa1f3c65830727d286c4a384281b3fb6a101cb7",
+        "currentSHA256": "60517c26af158e5130f078e65aa1f3c65830727d286c4a384281b3fb6a101cb7",
+        "unchanged": true
+      }
+    },
+    "all18OriginalSourcesUnchanged": true,
+    "googleVerification": {
+      "googlee0c995331ec518ae.html": {
+        "baselineSHA256": "05359eab14af74d4d9e757d4c4c179ee57c1c455986e09c0bebbdee637f86225",
+        "currentSHA256": "05359eab14af74d4d9e757d4c4c179ee57c1c455986e09c0bebbdee637f86225",
+        "unchanged": true
+      }
+    },
+    "googleVerificationUnchanged": true,
+    "formal2DEntry": {
+      "path": "game/index.html",
+      "baselineSHA256": "04a7a3613eeed6263c095bd7c09427996a9b7c7f64ca492f7525bf5f55171e91",
+      "currentSHA256": "04a7a3613eeed6263c095bd7c09427996a9b7c7f64ca492f7525bf5f55171e91",
+      "unchanged": true
+    }
+  },
+  "productDiffScope": {
+    "allowedPrefixes": [
+      "game25D/",
+      "docs/",
+      "scripts/"
+    ],
+    "allowedCityUIFiles": [
+      "play/city/city.css",
+      "play/city/city.js",
+      "play/city/index.html",
+      "play/city/text.js"
+    ],
+    "changedPaths": [
+      "docs/HANDOFF.md",
+      "docs/PROJECT.md",
+      "game25D/ambient-drift.css",
+      "game25D/ambient-drift.js",
+      "game25D/bamboo/bamboo.js",
+      "game25D/bamboo/index.html",
+      "game25D/bamboo/routes.js",
+      "game25D/effort/effort.js",
+      "game25D/effort/geography.js",
+      "game25D/effort/index.html",
+      "game25D/effort/occlusion.js",
+      "game25D/effort/routes.js",
+      "game25D/effort/terrain.js",
+      "game25D/ferry-ride.js",
+      "game25D/fjord/README.md",
+      "game25D/fjord/assets/ferry-landscape.png",
+      "game25D/fjord/assets/ferry-landscape.prompt.txt",
+      "game25D/fjord/assets/ferry-landscape.provenance.json",
+      "game25D/fjord/assets/fjord-region-connected.png",
+      "game25D/fjord/assets/fjord-region-connected.prompt.txt",
+      "game25D/fjord/assets/fjord-region-connected.provenance.json",
+      "game25D/fjord/fjord.css",
+      "game25D/fjord/fjord.js",
+      "game25D/fjord/geography.js",
+      "game25D/fjord/index.html",
+      "game25D/fjord/occlusion.js",
+      "game25D/fjord/routes.js",
+      "game25D/fjord/terrain.js",
+      "game25D/fjord/travel.js",
+      "game25D/peninsula/README.md",
+      "game25D/peninsula/assets/peninsula-region.png",
+      "game25D/peninsula/assets/peninsula-region.prompt.txt",
+      "game25D/peninsula/assets/peninsula-region.provenance.json",
+      "game25D/peninsula/geography.js",
+      "game25D/peninsula/index.html",
+      "game25D/peninsula/occlusion.js",
+      "game25D/peninsula/peninsula.css",
+      "game25D/peninsula/peninsula.js",
+      "game25D/peninsula/routes.js",
+      "game25D/peninsula/terrain.js",
+      "game25D/region-controls-layout.js",
+      "game25D/region-fast-travel.js",
+      "game25D/region-scene.js",
+      "game25D/regions.js",
+      "game25D/sandsea/README.md",
+      "game25D/sandsea/geography.js",
+      "game25D/sandsea/index.html",
+      "game25D/sandsea/occlusion.js",
+      "game25D/sandsea/routes.js",
+      "game25D/sandsea/sandsea.js",
+      "game25D/sandsea/terrain.js",
+      "game25D/water-shimmer.js",
+      "game25D/wisdom/README.md",
+      "game25D/wisdom/assets/wisdom-capital-station-clear.png",
+      "game25D/wisdom/assets/wisdom-capital-station-clear.prompt.txt",
+      "game25D/wisdom/assets/wisdom-capital-station-clear.provenance.json",
+      "game25D/wisdom/geography.js",
+      "game25D/wisdom/index.html",
+      "game25D/wisdom/occlusion.js",
+      "game25D/wisdom/routes.js",
+      "game25D/wisdom/terrain.js",
+      "game25D/wisdom/wisdom.css",
+      "game25D/wisdom/wisdom.js",
+      "game25D/world/index.html",
+      "game25D/world/world.js",
+      "play/city/city.css",
+      "play/city/city.js",
+      "play/city/index.html",
+      "play/city/text.js",
+      "scripts/check-game25d-peninsula.mjs"
+    ],
+    "outsideAllowedScope": [],
+    "result": "pass"
+  },
+  "cpu": {
+    "allRecordedReportsPass": true,
+    "reports": [
+      {
+        "id": "peninsula-terrain-final",
+        "path": "/tmp/peninsula-terrain-validation.json",
+        "rawSHA256": "6c3dde63c93ba8a71acec99f6eb363e6c8cb3a52002f9bf224cf51487de87b11",
+        "result": "pass",
+        "recordedCaseCount": 149,
+        "scope": "Full peninsula geometry after the final northern portal cap; do not substitute the older 132-check run.",
+        "sourceComparison": {
+          "recordedFileCount": 4,
+          "matchesCurrentForRecordedFiles": true,
+          "changedSinceRun": [],
+          "missingNow": [],
+          "interpretation": "Only listed files are source-bound; an older passing run is not relabelled as a run of the whole final tree."
+        },
+        "sourceStable": true,
+        "expectedRecordedCheckCount": 149,
+        "runner": "/tmp/check-peninsula-terrain.mjs",
+        "mirroredRawReport": "/workspace/artifacts/sutrazen-peninsula-integration/cpu/peninsula-terrain-final.json",
+        "recordedCountMatchesExpected": true
+      },
+      {
+        "id": "wisdom-effort-links-final",
+        "path": "/tmp/peninsula-mainland-links-final-validation.json",
+        "rawSHA256": "00637cdb867b72f47bf1e4d0d109ea9cb3e3bcbd29bc5cf17632c87c1fd4ce53",
+        "result": "pass",
+        "recordedCaseCount": 47,
+        "scope": "Final authored mainland connections; initial 47-check copies are not additional coverage.",
+        "sourceComparison": {
+          "recordedFileCount": 9,
+          "matchesCurrentForRecordedFiles": true,
+          "changedSinceRun": [],
+          "missingNow": [],
+          "interpretation": "Only listed files are source-bound; an older passing run is not relabelled as a run of the whole final tree."
+        },
+        "sourceStable": true,
+        "expectedRecordedCheckCount": 47,
+        "runner": "/tmp/check-peninsula-mainland-links-final.mjs",
+        "mirroredRawReport": "/workspace/artifacts/sutrazen-peninsula-integration/cpu/wisdom-effort-links-final.json",
+        "recordedCountMatchesExpected": true
+      },
+      {
+        "id": "fjord-terrain",
+        "path": "/workspace/artifacts/sutrazen-peninsula-integration/fjord-geometry/final-terrain-validation.json",
+        "rawSHA256": "4681bcbf4cfe028438e5e2423da22cf8ccb74e4b476ae83454ae8d2e038aa947",
+        "result": "pass",
+        "recordedCaseCount": 149,
+        "scope": "Two disconnected banks, western peninsula ramp, both ferries, physical routes and foreground.",
+        "sourceComparison": {
+          "recordedFileCount": 4,
+          "matchesCurrentForRecordedFiles": true,
+          "changedSinceRun": [],
+          "missingNow": [],
+          "interpretation": "Only listed files are source-bound; an older passing run is not relabelled as a run of the whole final tree."
+        },
+        "sourceStable": true,
+        "expectedRecordedCheckCount": 149,
+        "runner": "/workspace/artifacts/sutrazen-peninsula-integration/fjord-geometry/check-terrain.mjs",
+        "mirroredRawReport": "/workspace/artifacts/sutrazen-peninsula-integration/cpu/fjord-terrain.json",
+        "recordedCountMatchesExpected": true
+      },
+      {
+        "id": "fjord-water-and-cargo-clearance",
+        "path": "/workspace/artifacts/sutrazen-peninsula-integration/fjord-geometry/water-clearance-validation.json",
+        "rawSHA256": "05cb41aa247dc537d241737750a8ef62ba6dce761f29d2858dccebe306a0ab8c",
+        "result": "pass",
+        "recordedCaseCount": 71,
+        "scope": "Animated glint rectangles, full large-ferry bitmap sweep and open cargo bypass.",
+        "sourceComparison": {
+          "recordedFileCount": 5,
+          "matchesCurrentForRecordedFiles": false,
+          "changedSinceRun": [
+            {
+              "path": "game25D/water-shimmer.js",
+              "recordedSHA256": "6da0ebecac0c4da5bcaec7556db4c561af1bb90f92b8dc4eeee2cfa4712eb85a",
+              "currentSHA256": "da4716ca045bb9ccfad8e6f56cab53475d2d48a5957f9267333de49fc55f346b"
+            }
+          ],
+          "missingNow": [],
+          "interpretation": "Only listed files are source-bound; an older passing run is not relabelled as a run of the whole final tree."
+        },
+        "expectedRecordedCheckCount": 71,
+        "runner": "/workspace/artifacts/sutrazen-peninsula-integration/fjord-geometry/check-water-and-clearance.mjs",
+        "mirroredRawReport": "/workspace/artifacts/sutrazen-peninsula-integration/cpu/fjord-water-and-cargo-clearance.json",
+        "recordedCountMatchesExpected": true
+      },
+      {
+        "id": "sandsea-road-only-final",
+        "path": "/tmp/sandsea-road-only-validation.json",
+        "rawSHA256": "d68a70c59c318335323fb506d0a6d181c2504fab0d641771c04dcbeadf720b06",
+        "result": "pass",
+        "recordedCaseCount": 31,
+        "scope": "Final road-only restrictions supersede the older 54-check mirror/depth scope; those 54 were intentionally not rerun.",
+        "sourceComparison": {
+          "recordedFileCount": 4,
+          "matchesCurrentForRecordedFiles": true,
+          "changedSinceRun": [],
+          "missingNow": [],
+          "interpretation": "Only listed files are source-bound; an older passing run is not relabelled as a run of the whole final tree."
+        },
+        "expectedRecordedCheckCount": 31,
+        "runner": "/tmp/check-sandsea-road-only.mjs",
+        "mirroredRawReport": "/workspace/artifacts/sutrazen-peninsula-integration/cpu/sandsea-road-only-final.json",
+        "recordedCountMatchesExpected": true
+      },
+      {
+        "id": "wisdom-city-entry",
+        "path": "/tmp/wisdom-city-entry-validation.json",
+        "rawSHA256": "ec4a03d7c458643395c8bba97add2d29813688e01a2cdb6cf8a7cd0ba542d32e",
+        "result": "pass",
+        "recordedCaseCount": 40,
+        "scope": "Authorized palace/city service entry and original full-width floor preservation.",
+        "sourceComparison": {
+          "recordedFileCount": 6,
+          "matchesCurrentForRecordedFiles": true,
+          "changedSinceRun": [],
+          "missingNow": [],
+          "interpretation": "Only listed files are source-bound; an older passing run is not relabelled as a run of the whole final tree."
+        },
+        "sourceStable": true,
+        "expectedRecordedCheckCount": 40,
+        "runner": "/tmp/check-wisdom-city-entry.mjs",
+        "mirroredRawReport": "/workspace/artifacts/sutrazen-peninsula-integration/cpu/wisdom-city-entry.json",
+        "recordedCountMatchesExpected": true
+      },
+      {
+        "id": "fast-travel-real-geometry-original",
+        "path": "/tmp/peninsula-fast-travel-review.json",
+        "rawSHA256": "078d4636cd57437c5a2c02ad3105bd480b623b0ac1a5e444d2f94c277632714e",
+        "result": "pass",
+        "recordedCaseCount": 20,
+        "scope": "Original real-geometry elapsed-time review. Same 20 cases as the portable reproduction; not summed twice.",
+        "sourceComparison": {
+          "recordedFileCount": 22,
+          "matchesCurrentForRecordedFiles": true,
+          "changedSinceRun": [],
+          "missingNow": [],
+          "interpretation": "Only listed files are source-bound; an older passing run is not relabelled as a run of the whole final tree."
+        },
+        "sourceStable": true,
+        "expectedRecordedCheckCount": 20,
+        "runner": "/tmp/peninsula-fast-travel-review.mjs",
+        "mirroredRawReport": "/workspace/artifacts/sutrazen-peninsula-integration/cpu/fast-travel-real-geometry-original.json",
+        "recordedCountMatchesExpected": true
+      },
+      {
+        "id": "fast-travel-algorithm-fixture",
+        "path": "/tmp/peninsula-fastest-graph-review.json",
+        "rawSHA256": "10de39e7bbaa50e372fcf721da23adefbd45e725cb3f9d333b7c8d84d55354f7",
+        "result": "pass",
+        "recordedCaseCount": 5,
+        "scope": "Algorithm/cache/cancellation fixture; distinct from real-geometry coverage.",
+        "sourceComparison": {
+          "recordedFileCount": 0,
+          "matchesCurrentForRecordedFiles": true,
+          "changedSinceRun": [],
+          "missingNow": [],
+          "interpretation": "Only listed files are source-bound; an older passing run is not relabelled as a run of the whole final tree."
+        },
+        "expectedRecordedCheckCount": 5,
+        "runner": "/tmp/peninsula-fastest-graph-review.mjs",
+        "mirroredRawReport": "/workspace/artifacts/sutrazen-peninsula-integration/cpu/fast-travel-algorithm-fixture.json",
+        "recordedCountMatchesExpected": true
+      },
+      {
+        "id": "fast-travel-portable-reproduction",
+        "path": "/tmp/sutrazen-peninsula-cpu/validation.json",
+        "rawSHA256": "893f8104075d94606d9d7a2c45533395b7b1509cede6adc5a940b42cf2441c3e",
+        "result": "pass",
+        "recordedCaseCount": 20,
+        "scope": "Portable repository reproduction of the same 20 real-geometry checks; confirms reproducibility, not 20 extra unique cases.",
+        "sourceComparison": {
+          "recordedFileCount": 22,
+          "matchesCurrentForRecordedFiles": true,
+          "changedSinceRun": [],
+          "missingNow": [],
+          "interpretation": "Only listed files are source-bound; an older passing run is not relabelled as a run of the whole final tree."
+        },
+        "sourceStable": true,
+        "expectedRecordedCheckCount": 20,
+        "runner": "/workspace/sutrazen-map/scripts/check-game25d-peninsula.mjs",
+        "mirroredRawReport": "/workspace/artifacts/sutrazen-peninsula-integration/cpu/fast-travel-portable-reproduction.json",
+        "recordedCountMatchesExpected": true
+      },
+      {
+        "id": "routes-story-original-protection",
+        "path": "/tmp/peninsula-route-story-review.json",
+        "rawSHA256": "3b8f9c376652ec2ffa9824b023517925b56a702251de657309486d7968eb2716",
+        "result": "pass",
+        "recordedCaseCount": 15,
+        "scope": "15 route/story source checks plus 18 original source hashes. The 18 hashes are not another 18 test cases.",
+        "sourceComparison": {
+          "recordedFileCount": 1,
+          "matchesCurrentForRecordedFiles": true,
+          "changedSinceRun": [],
+          "missingNow": [],
+          "interpretation": "Only listed files are source-bound; an older passing run is not relabelled as a run of the whole final tree."
+        },
+        "sourceStable": true,
+        "expectedRecordedCheckCount": 15,
+        "runner": "/tmp/peninsula-route-story-review.mjs",
+        "mirroredRawReport": "/workspace/artifacts/sutrazen-peninsula-integration/cpu/routes-story-original-protection.json",
+        "recordedCountMatchesExpected": true
+      },
+      {
+        "id": "ambient-effects",
+        "path": "/tmp/ambient-drift-validation.json",
+        "rawSHA256": "080174675a09df35d8456c0ac03084268336992514d72113557441a272fff774",
+        "result": "pass",
+        "recordedCaseCount": 16,
+        "scope": "CSS particle lifecycle, hidden/reduced-motion behavior and no progression writes.",
+        "sourceComparison": {
+          "recordedFileCount": 2,
+          "matchesCurrentForRecordedFiles": true,
+          "changedSinceRun": [],
+          "missingNow": [],
+          "interpretation": "Only listed files are source-bound; an older passing run is not relabelled as a run of the whole final tree."
+        },
+        "expectedRecordedCheckCount": 16,
+        "runner": "/tmp/check-ambient-drift.mjs",
+        "mirroredRawReport": "/workspace/artifacts/sutrazen-peninsula-integration/cpu/ambient-effects.json",
+        "recordedCountMatchesExpected": true
+      },
+      {
+        "id": "peninsula-water",
+        "path": "/tmp/peninsula-water-validation.json",
+        "rawSHA256": "a8aae22ae8a422d1c3c0320d012713f03156b4c053f763d15b6f671c017195e5",
+        "result": "pass",
+        "recordedCaseCount": 10,
+        "scope": "Ten water/highlight placement and lifecycle checks.",
+        "sourceComparison": {
+          "recordedFileCount": 0,
+          "matchesCurrentForRecordedFiles": true,
+          "changedSinceRun": [],
+          "missingNow": [],
+          "interpretation": "Only listed files are source-bound; an older passing run is not relabelled as a run of the whole final tree."
+        },
+        "expectedRecordedCheckCount": 10,
+        "runner": "/tmp/check-peninsula-water.mjs",
+        "mirroredRawReport": "/workspace/artifacts/sutrazen-peninsula-integration/cpu/peninsula-water.json",
+        "recordedCountMatchesExpected": true
+      },
+      {
+        "id": "ferry-default-contract",
+        "path": "/tmp/peninsula-ferry-default-validation.json",
+        "rawSHA256": "da18ec224891c4b717247a676649f944adb74442d678ad0718549361e8ee76bb",
+        "result": "pass",
+        "recordedCaseCount": 29,
+        "scope": "Original default ferry API, checkpoint, cancellation, rejection and landing invariants.",
+        "sourceComparison": {
+          "recordedFileCount": 0,
+          "matchesCurrentForRecordedFiles": true,
+          "changedSinceRun": [],
+          "missingNow": [],
+          "interpretation": "Only listed files are source-bound; an older passing run is not relabelled as a run of the whole final tree."
+        },
+        "sourceStable": true,
+        "expectedRecordedCheckCount": 29,
+        "runner": "/tmp/check-fjord-ferry.mjs",
+        "mirroredRawReport": "/workspace/artifacts/sutrazen-peninsula-integration/cpu/ferry-default-contract.json",
+        "recordedCountMatchesExpected": true
+      },
+      {
+        "id": "ferry-landscape-appearance",
+        "path": "/tmp/ferry-appearance-validation.json",
+        "rawSHA256": "3ee5ab31a1d8d11b7673715e8878d9b141a19dac418612d4e514bb67b96181eb",
+        "result": "pass",
+        "recordedCaseCount": 13,
+        "scope": "Opt-in natural image ratio, anchor, dimensions and conservative footprint.",
+        "sourceComparison": {
+          "recordedFileCount": 0,
+          "matchesCurrentForRecordedFiles": true,
+          "changedSinceRun": [],
+          "missingNow": [],
+          "interpretation": "Only listed files are source-bound; an older passing run is not relabelled as a run of the whole final tree."
+        },
+        "sourceStable": true,
+        "expectedRecordedCheckCount": 13,
+        "runner": "/tmp/check-ferry-appearance.mjs",
+        "mirroredRawReport": "/workspace/artifacts/sutrazen-peninsula-integration/cpu/ferry-landscape-appearance.json",
+        "recordedCountMatchesExpected": true
+      },
+      {
+        "id": "controls-overview-layout",
+        "path": "/tmp/peninsula-overview-controls-validation.json",
+        "rawSHA256": "d4b1e6d2a070e259da00e78abbc6945949614bc64d2f910bc1cb37622df41364",
+        "result": "pass",
+        "recordedCaseCount": 407,
+        "scope": "CPU mock layout cases; these do not replace actual browser pixels or physical-device checks.",
+        "sourceComparison": {
+          "recordedFileCount": 0,
+          "matchesCurrentForRecordedFiles": true,
+          "changedSinceRun": [],
+          "missingNow": [],
+          "interpretation": "Only listed files are source-bound; an older passing run is not relabelled as a run of the whole final tree."
+        },
+        "sourceStable": true,
+        "expectedRecordedCheckCount": 407,
+        "runner": "/tmp/check-peninsula-overview-controls-layout.mjs",
+        "mirroredRawReport": "/workspace/artifacts/sutrazen-peninsula-integration/cpu/controls-overview-layout.json",
+        "recordedCountMatchesExpected": true
+      },
+      {
+        "id": "cache-import-closure",
+        "path": "/tmp/peninsula-cache-closure-review.json",
+        "rawSHA256": "f95a57c3a892c77a555c3ebd6173daff0153f25298e624beeb4d3a824aa5fe0d",
+        "result": "pass",
+        "recordedCaseCount": null,
+        "scope": "Static closure: 205 files and 600 import/reference edges in the final recorded run; these are not test-case counts.",
+        "sourceComparison": {
+          "recordedFileCount": 205,
+          "matchesCurrentForRecordedFiles": true,
+          "changedSinceRun": [],
+          "missingNow": [],
+          "interpretation": "Only listed files are source-bound; an older passing run is not relabelled as a run of the whole final tree."
+        },
+        "cohort": "peninsula-journey-1",
+        "expectedRecordedCheckCount": null,
+        "runner": "/tmp/check-peninsula-cache-closure.py",
+        "mirroredRawReport": "/workspace/artifacts/sutrazen-peninsula-integration/cpu/cache-import-closure.json",
+        "closure": {
+          "files": 205,
+          "edges": 600,
+          "missing": [],
+          "staleChangedTargetImports": [],
+          "expectedRecordedFiles": 205,
+          "expectedRecordedEdges": 600
+        }
+      }
+    ],
+    "countingPolicy": "No grand total across heterogeneous assertions, hash checks, import edges or duplicated reproductions. In particular fast original20 and portable20 cover the same checks; algorithm5 is separate. Route15 and protected18 hashes are distinct units.",
+    "portableReproduction": {
+      "command": "node scripts/check-game25d-peninsula.mjs",
+      "report": "/tmp/sutrazen-peninsula-cpu/validation.json",
+      "recordedChecks": 20,
+      "duplicateOf": "fast-travel-real-geometry-original",
+      "environment": "Pure Node CPU; no window/document/storage/Three.js/GPU"
+    }
+  },
+  "browser": {
+    "finalChromium": [
+      {
+        "id": "chromium-integration",
+        "path": "/workspace/artifacts/sutrazen-peninsula-integration/chromium-integration-aggregate.json",
+        "rawSHA256": "bc69191a10e42d02e1cbbf9f5db324d6c869e60ea597cf8a16bc123e6361707c",
+        "result": "pass-for-executed-scopes-with-explicit-limitations",
+        "recordedCaseCount": null,
+        "scope": null,
+        "sourceComparison": {
+          "recordedFileCount": 95,
+          "matchesCurrentForRecordedFiles": true,
+          "changedSinceRun": [],
+          "missingNow": [],
+          "interpretation": "Only listed files are source-bound; an older passing run is not relabelled as a run of the whole final tree."
+        },
+        "engine": "Desktop Chromium software WebGL with trusted CDP touch and desktop keyboard; viewport and CSS env emulation, not physical Safari/PWA.",
+        "finalSourceStable": true,
+        "protectedSourcesMatchBaseline": true,
+        "gpuReleased": true,
+        "reports": {
+          "critical61": "/workspace/artifacts/sutrazen-peninsula-integration/chromium-batch-3-critical/validation.json",
+          "criticalPhases": "/workspace/artifacts/sutrazen-peninsula-integration/phases",
+          "originalLayout": "/workspace/artifacts/sutrazen-peninsula-integration/chromium-batch-2/validation.json",
+          "finalEndpoints10": "/workspace/artifacts/sutrazen-peninsula-integration/chromium-final-endpoints-depth/validation.json",
+          "sandMirrors4": "/workspace/artifacts/sutrazen-peninsula-integration/chromium-final-narrow/validation.json",
+          "sandRoadBarriers4AndEastTraversal": "/workspace/artifacts/sutrazen-peninsula-integration/chromium-final-narrow-2/validation.json",
+          "finalPhysicalAccess35": "/workspace/artifacts/sutrazen-peninsula-integration/chromium-final-physical-links/validation.json"
+        },
+        "reusedCriticalEvidence": {
+          "completedCases": 61,
+          "pageErrors": [],
+          "httpErrors": [],
+          "sourceStableDuringCritical": true,
+          "onlyProductSourceChangesSinceCritical": [
+            "game25D/peninsula/geography.js",
+            "game25D/sandsea/geography.js",
+            "game25D/sandsea/terrain.js"
+          ],
+          "reasonReused": "Only physical P top endcaps and Sand Sea road support changed; other shared controls/reader/story/ferry/effects/city/painted art sources are byte-equal. New exact-source CPU confirms fastest forward used legs/cost unchanged, and final narrow covers changed physical endpoints/roads/reading/exit accesses."
+        },
+        "coverage": {
+          "originalPAndFLayoutCases": 31,
+          "viewportSizes": [
+            [
+              375,
+              667
+            ],
+            [
+              844,
+              390
+            ],
+            [
+              1180,
+              820
+            ]
+          ],
+          "finalPTopEndpointAndCapCases": 10,
+          "safeAreaEmulation": [
+            59,
+            21
+          ],
+          "finalManualCaps": [
+            {
+              "name": "final-wisdom-road-cap-stops-before-full-head-clips",
+              "nativeStoppedY": 97.92372947065091,
+              "opaquePixelsOutsideViewport": 0,
+              "portalCTA": "前往智慧王都",
+              "portalCTAHit": true
+            },
+            {
+              "name": "final-effort-road-cap-stops-before-full-head-clips",
+              "nativeStoppedY": 98.07666385162938,
+              "opaquePixelsOutsideViewport": 0,
+              "portalCTA": "前往精進平原",
+              "portalCTAHit": true
+            }
+          ],
+          "finalPAndFDepthCollisionAndAccessCases": 35,
+          "sandSeaRoadAndMirrorBarrierStopAndReleaseCases": 8,
+          "sandSeaTouch": {
+            "eastFullBetweenRows": "passed natural trusted CDP touch traversal on final road geometry",
+            "westFullBetweenRows": "QA-controller-unverified; preserved failed full traversal before measured thumb-radius correction. No product path failure inferred. Exact reverse full-foot CPU sweep passed.",
+            "finiteHalfStrength": "passed measured-thumb-radius short trusted touch, real movement and release"
+          },
+          "criticalScopes": [
+            "city service three fountain feet and 0/1 completed hints; same-foot return",
+            "realistic transparent ferry phone footprint, settings pause, dry reload, natural roundtrip",
+            "actual fastest W/E→P→Ffar legs, then ferry→near canonical book6",
+            "three P bridge-channel natural water-glint views",
+            "four natural ambient regions and settings/overview/reduced-motion lifecycle",
+            "original eightfold aliases/current/review/reload/reader-return",
+            "city and shelf return to same P foot/yaw",
+            "all three portal pairs and F target-bank continuation"
+          ]
+        },
+        "motionEvidence": {
+          "configuredPeninsulaSpeed": 16.8,
+          "configuredMainlandSpeed": 5.6,
+          "earlierNaturalFrameDistanceRatio": 3.1997600479901616,
+          "unchangedControllerAndRig": true,
+          "finalFiniteTouchScope": "Final 120ms requested holds validate trusted input, nonzero movement, measured thumb travel and release. Two sparse RPC poses are not a gait-peak or hardware-FPS measurement. Original positive gait/foot-lift natural evidence remains valid on unchanged rig."
+        },
+        "limitations": [
+          "No physical iPhone/iPad Safari or installed-PWA run is claimed.",
+          "Headless Chromium did not genuinely become document.hidden; real minimize/hidden lifecycle is pending native WebKit verification.",
+          "Complete westbound Sand Sea manual touch traversal remains QA-controller-unverified; no repeated long follower was run after root reduced scope.",
+          "P/F barrier reverse-after-contact continuity can be supplemented by the native held/release test; Chromium verified contact during held input, legal stopped feet, and independent trusted short movement/release."
+        ],
+        "rawFailureInterpretation": [
+          {
+            "report": "/workspace/artifacts/sutrazen-peninsula-integration/chromium-batch-1/validation.json",
+            "kind": "real-product-defect-resolved",
+            "reason": "P→W overview occluded avatar; movable tool fix validated in batch2 and final endpoints."
+          },
+          {
+            "report": "/workspace/artifacts/sutrazen-peninsula-integration/chromium-batch-2/validation.json",
+            "kind": "real-product-defect-resolved",
+            "reason": "P→E top edge clipped face; final physical cap95 verified full opaque silhouette and usable CTA at manual stop."
+          },
+          {
+            "report": "/workspace/artifacts/sutrazen-peninsula-integration/chromium-batch-3-critical/validation.json",
+            "kind": "QA-input-hold-fixture",
+            "reason": "Repeated full-strength wall-time gesture reached finite clear-lane boundary after CDP latency; 61 critical completed cases retained."
+          },
+          {
+            "report": "/workspace/artifacts/sutrazen-peninsula-integration/chromium-final-narrow/validation.json",
+            "kind": "QA-fixed-duration-sampling",
+            "reason": "Fixed wall-time barrier input missed transient held blocked event; held-until-contact protocol subsequently passed all four road/mirror barriers."
+          },
+          {
+            "report": "/workspace/artifacts/sutrazen-peninsula-integration/chromium-final-narrow-2/validation.json",
+            "kind": "QA-waypoint-controller",
+            "reason": "Incorrect use of whole disc width saturated thumb magnitude and caused waypoint orbiting. Product stayed walkable and movable; full reverse manual traversal marked unverified."
+          },
+          {
+            "report": "/workspace/artifacts/sutrazen-peninsula-integration/chromium-final-endpoints-depth/validation.json",
+            "kind": "QA-sparse-peak-sampling",
+            "reason": "Two 120ms RPC samples caught low step phases despite real lift/movement/release; no rig defect inferred. All 10 endpoint/cap cases passed."
+          }
+        ]
+      }
+    ],
+    "nativeDesktopWebKit": [
+      {
+        "id": "native-local",
+        "path": "/workspace/artifacts/sutrazen-peninsula-integration/native-local-aggregate.json",
+        "rawSHA256": "3777571cf58d78024aaaf673412622b37b20dd408f82059b25a09def16a6478b",
+        "result": "pass",
+        "recordedCaseCount": 23,
+        "scope": null,
+        "sourceComparison": {
+          "recordedFileCount": 77,
+          "matchesCurrentForRecordedFiles": true,
+          "changedSinceRun": [],
+          "missingNow": [],
+          "interpretation": "Only listed files are source-bound; an older passing run is not relabelled as a run of the whole final tree."
+        },
+        "engine": "Actual native Linux WebKitGTK with trusted native WebDriver pointer drags/clicks. iPad/iPhone dimensions are desktop window simulations. Not physical Safari, touch hardware, installed PWA or device FPS.",
+        "cohort": "peninsula-journey-1",
+        "transport": "Local original site HTTP in existing WebKitGTK container; acceptInsecureCerts false; pageLoadStrategy none.",
+        "sourceStable": true,
+        "limitations": [
+          "Native desktop WebKitGTK does not establish actual iPhone/iPad Safari or installedPWA behavior.",
+          "The first QA CSS-time/scroll helper diagnostics are retained; targeted corrected tests passed with identical source bytes.",
+          "No original fullbookmatrix was repeated; fixtures use validated prefixes and allauthored events seen forgeometry QA.",
+          "Public normalTLS smoke is pending root Pages exactmergeSHA instruction."
+        ],
+        "executedScopes": [
+          "P exact art/cat/controls at1180×820 and447×724",
+          "P natural circular joystick, walking feet and release; configured16.8speed",
+          "P60 natural water CSS animations and browser-observed settings pause/resume",
+          "Supported P→F far-bank and F far-bank→P actual walks with unchanged collection/story/pending",
+          "City/shelf return to visited P at current prefix, same dry foot",
+          "New F art registration1671×941 and transparent1536×1024 boat atphone/iPad",
+          "Natural ten-second far→near ferry ride; full bitmap stays in frame atbothsizes, settings pause, genuine minimize hidden pause, dry checkpoint save and dry arrival",
+          "Four final road-only S held-input barriers, snapshot whileblocked, release/stop andreverse escape",
+          "W fountain city service from0completed books; exact empty hint andsamefoot/yaw return;1completed book hasnohint",
+          "P W/E manually pushed north tophysicalcap; nativeY98.052/97.981, whole realopaque cat insideviewport andzero overview overlap; exitlabel/CTA remainhit-tested andtrusted navigation works",
+          "W1964×801 station-clear painting and same844×390 realopaque-avatar/overview clearance"
+        ],
+        "passedNativeObservations": [
+          {
+            "kind": "native-p-ipad-first-paint",
+            "report": "/workspace/artifacts/sutrazen-peninsula-integration/native-local-final/report.json",
+            "status": "pass"
+          },
+          {
+            "kind": "native-p-portrait-first-paint",
+            "report": "/workspace/artifacts/sutrazen-peninsula-integration/native-local-final/report.json",
+            "status": "pass"
+          },
+          {
+            "kind": "native-p-joystick-natural-gait-fast-speed-release",
+            "report": "/workspace/artifacts/sutrazen-peninsula-integration/native-local-final/report.json",
+            "status": "pass"
+          },
+          {
+            "kind": "native-p-water-natural-and-modal-pause",
+            "report": "/workspace/artifacts/sutrazen-peninsula-integration/native-local-water/report.json",
+            "status": "pass"
+          },
+          {
+            "kind": "native-supported-portal-peninsula-to-fjord",
+            "report": "/workspace/artifacts/sutrazen-peninsula-integration/native-local-remaining-v2/report.json",
+            "status": "pass"
+          },
+          {
+            "kind": "native-supported-portal-fjord-to-peninsula",
+            "report": "/workspace/artifacts/sutrazen-peninsula-integration/native-local-remaining-v2/report.json",
+            "status": "pass"
+          },
+          {
+            "kind": "native-city-returns-to-visited-peninsula-at-current-prefix",
+            "report": "/workspace/artifacts/sutrazen-peninsula-integration/native-local-remaining-v2/report.json",
+            "status": "pass"
+          },
+          {
+            "kind": "native-shelf-returns-to-visited-peninsula-at-current-prefix",
+            "report": "/workspace/artifacts/sutrazen-peninsula-integration/native-local-remaining-v2/report.json",
+            "status": "pass"
+          },
+          {
+            "kind": "native-f-portrait-realistic-boat-ready",
+            "report": "/workspace/artifacts/sutrazen-peninsula-integration/native-local-remaining-v2/report.json",
+            "status": "pass"
+          },
+          {
+            "kind": "native-f-ipad-connected-painting",
+            "report": "/workspace/artifacts/sutrazen-peninsula-integration/native-local-remaining-v2/report.json",
+            "status": "pass"
+          },
+          {
+            "kind": "native-genuine-hidden-ferry-pause",
+            "report": "/workspace/artifacts/sutrazen-peninsula-integration/native-local-remaining-v2/report.json",
+            "status": "pass"
+          },
+          {
+            "kind": "native-realistic-ferry-natural-frames-bounds-pause-and-dry-arrival",
+            "report": "/workspace/artifacts/sutrazen-peninsula-integration/native-local-remaining-v2/report.json",
+            "status": "pass"
+          },
+          {
+            "kind": "native-sand-road-or-mirror-stop-while-held-release-and-walk-away",
+            "report": "/workspace/artifacts/sutrazen-peninsula-integration/native-local-remaining-v2/report.json",
+            "status": "pass"
+          },
+          {
+            "kind": "native-sand-road-or-mirror-stop-while-held-release-and-walk-away",
+            "report": "/workspace/artifacts/sutrazen-peninsula-integration/native-local-remaining-v2/report.json",
+            "status": "pass"
+          },
+          {
+            "kind": "native-sand-road-or-mirror-stop-while-held-release-and-walk-away",
+            "report": "/workspace/artifacts/sutrazen-peninsula-integration/native-local-remaining-v2/report.json",
+            "status": "pass"
+          },
+          {
+            "kind": "native-sand-road-or-mirror-stop-while-held-release-and-walk-away",
+            "report": "/workspace/artifacts/sutrazen-peninsula-integration/native-local-remaining-v2/report.json",
+            "status": "pass"
+          },
+          {
+            "kind": "native-zero-city-service-hint-and-same-foot-return",
+            "report": "/workspace/artifacts/sutrazen-peninsula-integration/native-local-remaining-v2/report.json",
+            "status": "pass"
+          },
+          {
+            "kind": "native-one-city-service-no-empty-hint",
+            "report": "/workspace/artifacts/sutrazen-peninsula-integration/native-local-remaining-v2/report.json",
+            "status": "pass"
+          },
+          {
+            "kind": "native-p-wisdom-manual-cap-844x390-overview-clear",
+            "report": "/workspace/artifacts/sutrazen-peninsula-integration/native-local-remaining-v2/report.json",
+            "status": "pass"
+          },
+          {
+            "kind": "native-w-station-arrival-844x390-overview-clear",
+            "report": "/workspace/artifacts/sutrazen-peninsula-integration/native-local-remaining-v2/report.json",
+            "status": "pass"
+          },
+          {
+            "kind": "native-p-manual-cap-retains-working-exit-wisdom",
+            "report": "/workspace/artifacts/sutrazen-peninsula-integration/native-local-remaining-v2/report.json",
+            "status": "pass"
+          },
+          {
+            "kind": "native-p-effort-manual-cap-844x390-overview-clear",
+            "report": "/workspace/artifacts/sutrazen-peninsula-integration/native-local-remaining-v2/report.json",
+            "status": "pass"
+          },
+          {
+            "kind": "native-p-manual-cap-retains-working-exit-effort",
+            "report": "/workspace/artifacts/sutrazen-peninsula-integration/native-local-remaining-v2/report.json",
+            "status": "pass"
+          }
+        ],
+        "naturalCaseCount": 23,
+        "rawReports": {
+          "native-local-final": "/workspace/artifacts/sutrazen-peninsula-integration/native-local-final/report.json",
+          "native-local-water": "/workspace/artifacts/sutrazen-peninsula-integration/native-local-water/report.json",
+          "native-local-remaining": "/workspace/artifacts/sutrazen-peninsula-integration/native-local-remaining/report.json",
+          "native-local-remaining-v2": "/workspace/artifacts/sutrazen-peninsula-integration/native-local-remaining-v2/report.json"
+        },
+        "helperDiagnostics": [
+          {
+            "report": "/workspace/artifacts/sutrazen-peninsula-integration/native-local-final/report.json",
+            "diagnostic": "First paused WAAPI currentTime was read before CSS pause style committed. P layout/portrait/gait already passed; those were retained and not repeated.",
+            "resolution": "Wait for controller paused AND browser-observed CSSplayState paused, then capture currentTime/state together afterstylecommit. Targeted native-local-water passed; raw stable samples retained."
+          },
+          {
+            "report": "/workspace/artifacts/sutrazen-peninsula-integration/native-local-remaining/report.json",
+            "diagnostic": "Native click helper tried overview button belowthe scrollable dialog viewport (y944–988 in820window).",
+            "resolution": "Scroll real dialog target into view with nearest before hit-testing and trusted pointer. Remaining-v2 passed; no product change."
+          }
+        ],
+        "hiddenMinimize": {
+          "result": "pass",
+          "hiddenObserved": true,
+          "capabilityError": null,
+          "usedRealNativeMinimize": true,
+          "fakeVisibility": false
+        },
+        "navigation": "Strict new performance.timeOrigin and intended pathname; loadingText payload. No forcedscene tick, clock, animationseek, directDOMclick or positionwrite aftereachfixturestart.",
+        "allSessionsClosed": true,
+        "driverAfter": {
+          "value": {
+            "ready": true,
+            "message": "No sessions"
+          }
+        },
+        "executedScopeCount": 11
+      }
+    ],
+    "nativeNotRunReason": null,
+    "historicalAttemptsPreserved": [
+      {
+        "id": "initial-overview-occlusion",
+        "path": "/workspace/artifacts/sutrazen-peninsula-integration/chromium-batch-1/validation.json",
+        "rawSHA256": "f31b9545a887ee2a651c51c9b556f987e935536982354d514ce931b1ced74462",
+        "result": "fail",
+        "recordedCaseCount": 16,
+        "scope": "Initial actual-avatar/overview overlap; preserve failed report. Its correction is only claimed by supplied passing follow-up evidence.",
+        "sourceComparison": {
+          "recordedFileCount": 91,
+          "matchesCurrentForRecordedFiles": false,
+          "changedSinceRun": [
+            {
+              "path": "game25D/peninsula/geography.js",
+              "recordedSHA256": "957b2dd911433ad6571349c86e844dd29e525b2708b05c4418d197f4a7f7f5dc",
+              "currentSHA256": "2577a829d1acf377486f32f6b1d26faec3dc513c054a865a153ca83114b6264c"
+            },
+            {
+              "path": "game25D/region-controls-layout.js",
+              "recordedSHA256": "9ce395f3727325dc55fb14dfd00e243ca6e8b7f9c43c4df104c82ca0887ae08f",
+              "currentSHA256": "68884c7de9d186fb4146ab50fcc39d74da2aa16c6bbdff19fb9e24da76331cbf"
+            },
+            {
+              "path": "game25D/region-scene.js",
+              "recordedSHA256": "cfb4e7da6092653942f9d78845ad0091e16da850b55832a340cc8a1e6cc59d7e",
+              "currentSHA256": "c5bb0b64201569738afeea39617b6791dfa12c99e3b2692cea25f89a549a0043"
+            },
+            {
+              "path": "game25D/regions.js",
+              "recordedSHA256": "e9f09f596a63d096b8235cb648aa03afc13ad37e6fffd77be501f70475a81f3f",
+              "currentSHA256": "90cadac5beb22fa71209cc04d7b348791eddbda1f0d78ef8414cea02f3077d51"
+            },
+            {
+              "path": "game25D/sandsea/geography.js",
+              "recordedSHA256": "91b604f0c2a15c3bdeed9d7eaf0782da8db796e9734bcb9b2d19af767813ed42",
+              "currentSHA256": "8a8edcd88c200fd4e158ea30c9f195db4830d83fd87f3f7eed812527b48d2ac8"
+            },
+            {
+              "path": "game25D/sandsea/sandsea.js",
+              "recordedSHA256": "c7578618d20f67adf5ff4edca9cff885499f3ece2625bd060587cb513208a8ce",
+              "currentSHA256": "a20656775881033a967533d12f1874a5d1ace348799dbce61d9dfc3624ead721"
+            },
+            {
+              "path": "game25D/sandsea/terrain.js",
+              "recordedSHA256": "1e7e5e36223aac5e629fa75abe46810ae5385a9e4528ac6dfdc7bf4e8b33ae9d",
+              "currentSHA256": "3dffab1c2a89a1d7357f37637c0d1ab153329caa7e76d71fdaaba8613eb6fb92"
+            },
+            {
+              "path": "game25D/wisdom/geography.js",
+              "recordedSHA256": "aa66bfaaea9528c9cf31dee70f6af884e89923460fce304b821a07cad22e7040",
+              "currentSHA256": "1bd0f043f1147e11661d15a8a43bc53f71837a7432ecff9e4fe832453742be27"
+            },
+            {
+              "path": "game25D/wisdom/index.html",
+              "recordedSHA256": "a66752d9fa2c69a1b56b28da0ad2db1fee42d14ae4deba8a3575954f1311837e",
+              "currentSHA256": "9c5099a6a37a3cf9e0cf50365387838bbe702f247686e8608f2336cbc455f845"
+            },
+            {
+              "path": "game25D/wisdom/terrain.js",
+              "recordedSHA256": "a239d2fec13a772988d5778c955d7c4511a89d1b90c833de51a925f40e8abaf3",
+              "currentSHA256": "f8b8a97770f1325a1015650a684adca3eba94fca2daddacff2038bdc27434060"
+            },
+            {
+              "path": "game25D/wisdom/wisdom.css",
+              "recordedSHA256": "9a5aafb1c99a0d9add7d0f1ac524b646607a768b2d4ec7b58c59d655c425218d",
+              "currentSHA256": "4c2c89b732db426765495e03c32aed9febeff67e0d9677825bef84ad1e9f0112"
+            },
+            {
+              "path": "game25D/wisdom/wisdom.js",
+              "recordedSHA256": "50b35fc15867f8e6fe8dc03540a68e84190ae40080cc436f324c99a218ba383b",
+              "currentSHA256": "b3b6ceaec23ce89787251aacfa742b4dc3563e0f6ee760b7960dcad3f7e41cdd"
+            }
+          ],
+          "missingNow": [],
+          "interpretation": "Only listed files are source-bound; an older passing run is not relabelled as a run of the whole final tree."
+        },
+        "phase": "all",
+        "engine": "Desktop Chromium software WebGL with trusted CDP touch and desktop keyboard; viewport and CSS env emulation, not physical Safari/PWA.",
+        "cohort": "peninsula-journey-1",
+        "gpuReleased": true,
+        "failure": {
+          "phase": "layout",
+          "fixture": "peninsula-wisdom-portal-844x390",
+          "message": "1400 true opaque avatar pixels overlap right-top overview at far portal foot; actual map cover and hit targets pass.",
+          "evidence": "peninsula-wisdom-portal-844x390-layout.json",
+          "runnerCleanupError": "Playwright event loop closed during outer finally context.close; browser context ended and process exited. Original per-case JSON and partial report retained."
+        },
+        "pageErrors": [],
+        "httpErrors": []
+      },
+      {
+        "id": "pre-endcap-layout",
+        "path": "/workspace/artifacts/sutrazen-peninsula-integration/phases/layout-before-endcap.json",
+        "rawSHA256": "7e31a608bb21a7a4d8f18093c3936f88629e4b66a99e3cf3c11872b9a479c3f8",
+        "result": "known-defect",
+        "recordedCaseCount": 31,
+        "scope": "Known peninsula head/edge clipping before the northern cap. Historical layout coverage is not a final geometry pass.",
+        "sourceComparison": {
+          "recordedFileCount": 95,
+          "matchesCurrentForRecordedFiles": false,
+          "changedSinceRun": [
+            {
+              "path": "game25D/peninsula/geography.js",
+              "recordedSHA256": "957b2dd911433ad6571349c86e844dd29e525b2708b05c4418d197f4a7f7f5dc",
+              "currentSHA256": "2577a829d1acf377486f32f6b1d26faec3dc513c054a865a153ca83114b6264c"
+            },
+            {
+              "path": "game25D/sandsea/geography.js",
+              "recordedSHA256": "91b604f0c2a15c3bdeed9d7eaf0782da8db796e9734bcb9b2d19af767813ed42",
+              "currentSHA256": "8a8edcd88c200fd4e158ea30c9f195db4830d83fd87f3f7eed812527b48d2ac8"
+            },
+            {
+              "path": "game25D/sandsea/terrain.js",
+              "recordedSHA256": "1e7e5e36223aac5e629fa75abe46810ae5385a9e4528ac6dfdc7bf4e8b33ae9d",
+              "currentSHA256": "3dffab1c2a89a1d7357f37637c0d1ab153329caa7e76d71fdaaba8613eb6fb92"
+            }
+          ],
+          "missingNow": [],
+          "interpretation": "Only listed files are source-bound; an older passing run is not relabelled as a run of the whole final tree."
+        },
+        "phase": "layout",
+        "sourceStable": true,
+        "knownDefect": {
+          "fixture": "peninsula-effort-portal-844x390",
+          "issue": "Kitten upper face clipped by viewport. Parent accepted as a defect; final physical endcap pending.",
+          "evidence": "/workspace/artifacts/sutrazen-peninsula-integration/chromium-batch-2/peninsula-effort-portal-844x390.jpg"
+        }
+      },
+      {
+        "id": "critical-before-final-geometry",
+        "path": "/workspace/artifacts/sutrazen-peninsula-integration/chromium-batch-3-critical/validation.json",
+        "rawSHA256": "c1f98cdf5136bb0047dcb6298e280b3e9a4d8a78eba97beaa2c793651d4a5ada",
+        "result": "fail",
+        "recordedCaseCount": 61,
+        "scope": "Recorded 61 critical cases before final P cap/S road-only geometry; aggregate stopped at finite-lane speed sampling diagnostic. Passing phase extracts retain their own source hashes.",
+        "sourceComparison": {
+          "recordedFileCount": 95,
+          "matchesCurrentForRecordedFiles": false,
+          "changedSinceRun": [
+            {
+              "path": "game25D/peninsula/geography.js",
+              "recordedSHA256": "957b2dd911433ad6571349c86e844dd29e525b2708b05c4418d197f4a7f7f5dc",
+              "currentSHA256": "2577a829d1acf377486f32f6b1d26faec3dc513c054a865a153ca83114b6264c"
+            },
+            {
+              "path": "game25D/sandsea/geography.js",
+              "recordedSHA256": "91b604f0c2a15c3bdeed9d7eaf0782da8db796e9734bcb9b2d19af767813ed42",
+              "currentSHA256": "8a8edcd88c200fd4e158ea30c9f195db4830d83fd87f3f7eed812527b48d2ac8"
+            },
+            {
+              "path": "game25D/sandsea/terrain.js",
+              "recordedSHA256": "1e7e5e36223aac5e629fa75abe46810ae5385a9e4528ac6dfdc7bf4e8b33ae9d",
+              "currentSHA256": "3dffab1c2a89a1d7357f37637c0d1ab153329caa7e76d71fdaaba8613eb6fb92"
+            }
+          ],
+          "missingNow": [],
+          "interpretation": "Only listed files are source-bound; an older passing run is not relabelled as a run of the whole final tree."
+        },
+        "phase": "all",
+        "engine": "Desktop Chromium software WebGL with trusted CDP touch and desktop keyboard; viewport and CSS env emulation, not physical Safari/PWA.",
+        "cohort": "peninsula-journey-1",
+        "sourceStable": true,
+        "protectedSourcesMatchBaseline": true,
+        "gpuReleased": true,
+        "failure": {
+          "type": "AssertionError",
+          "message": "",
+          "traceback": "Traceback (most recent call last):\n  File \"/tmp/check-peninsula-integration-chromium.py\", line 233, in <module>\n    p=circle(G['speed'],'peninsula');f=circle(FG['speed'],'fjord');ratio=(p['activeTravel']/p['activeNaturalFrames'])/(f['activeTravel']/f['activeNaturalFrames']);assert p['configuredSpeed']==16.8 and f['configuredSpeed']==5.6;assert ratio>=1.8,{'speedByNaturalFrameRatio':ratio,'peninsula':p,'fjord':f};assert p['samples'][0]['gait']['strideLength']==f['samples'][0]['gait']['strideLength'];record('peninsula-threefold-speed-same-gait-natural-input',ratioPerNaturalFrame=ratio,peninsula=p,fjord=f)\n      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/check-peninsula-integration-chromium.py\", line 88, in circle\n    after=rest();events=page.evaluate('()=>window.__qaTrusted');result={'region':region,'initial':initial,'samples':samples,'after':sample(),'events':events,'elapsedSeconds':time.monotonic()-start,'travel':after['totalDistance']-initial['totalDistance'],'naturalFrames':after['actor']['render']['frames']-initial['renderFrames'],'activeNaturalFrames':samples[-1]['renderFrames']-samples[0]['renderFrames'],'activeTravel':samples[-1]['totalDistance']-samples[0]['totalDistance'],'configuredSpeed':F['regions'][region]['inspect']['speed']};assert events and all(e['trusted'] and e['pointer']=='touch' for e in events);assert result['travel']>.2 and not any(s['blocked'] for s in samples);assert any(f['lift']>.05 for s in samples for f in s['gait']['feet']);assert any(s['gait']['weight']>.1 for s in samples);assert progress()==before;snap('trusted-circle-'+region);record('trusted-circle-'+region,**result);return result\n                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+          "url": "http://127.0.0.1:3040/game25D/peninsula/?v=peninsula-journey-1",
+          "body": "正念橋\n\n繪本山海・八正道半島\n\n八正道半島\n\n半島行走較快；東接王都、中央接平原、西到海陸港。\n\n看全區\n旅程已完成\n地圖\n城池\n書架"
+        },
+        "pageErrors": [],
+        "httpErrors": []
+      },
+      {
+        "id": "narrow-late-blocked-sampling",
+        "path": "/workspace/artifacts/sutrazen-peninsula-integration/chromium-final-narrow/validation.json",
+        "rawSHA256": "4370b0246583d280f1975477d6913cced9f92e535186fe9e86d1b76482b4c2c0",
+        "result": "fail",
+        "recordedCaseCount": 4,
+        "scope": "Failed narrow attempt sampled the late settled blocked flag; retain raw diagnostic and require actual revised final input evidence.",
+        "sourceComparison": {
+          "recordedFileCount": 95,
+          "matchesCurrentForRecordedFiles": true,
+          "changedSinceRun": [],
+          "missingNow": [],
+          "interpretation": "Only listed files are source-bound; an older passing run is not relabelled as a run of the whole final tree."
+        },
+        "phase": "final",
+        "engine": "Desktop Chromium software WebGL with trusted CDP touch and desktop keyboard; viewport and CSS env emulation, not physical Safari/PWA.",
+        "cohort": "peninsula-journey-1",
+        "sourceStable": true,
+        "protectedSourcesMatchBaseline": true,
+        "gpuReleased": true,
+        "failure": {
+          "type": "AssertionError",
+          "message": "",
+          "traceback": "Traceback (most recent call last):\n  File \"/tmp/check-peninsula-integration-chromium.py\", line 238, in <module>\n    seed('sandsea',14,spec['start']);before=progress();initial=sample();samples,final=keyboard_hold(spec['keys'],1800);assert any(s['blocked'] for s in samples) and all(s['surface']['walkable'] for s in samples);assert final['surface']['walkable'] and progress()==before;snap('sandsea-depth-stop-'+spec['id']);record('sandsea-mirror-blocks-real-input-'+spec['id'],fixture=spec,initial=initial,samples=samples,after=sample());opposite={'ArrowLeft':'ArrowRight','ArrowRight':'ArrowLeft','ArrowUp':'ArrowDown','ArrowDown':'ArrowUp'};old_distance=final['totalDistance'];back,returned=keyboard_hold([opposite[k] for k in spec['keys']],500);assert returned['totalDistance']>old_distance+.2 and returned['surface']['walkable'];record('sandsea-mirror-input-releases-'+spec['id'],after=sample(),samples=back)\n                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+          "url": "http://127.0.0.1:3040/game25D/sandsea/?v=peninsula-journey-1",
+          "body": "四念處綠洲\n\n繪本山海・正念沙海\n\n正念沙海\n\n走出樹蔭，看看古鏡與沙海。\n\n看全區\n旅程已完成\n地圖\n城池\n書架"
+        },
+        "pageErrors": [],
+        "httpErrors": []
+      }
+    ],
+    "criticalPassingPhasesBeforeFinalGeometry": [
+      {
+        "id": "pre-final-geometry-water",
+        "path": "/workspace/artifacts/sutrazen-peninsula-integration/phases/water.json",
+        "rawSHA256": "c65ccdc726bc2c8f257db04fb9d7dbd48ab63fef82d35047c55fadf8f19f00e7",
+        "result": "pass",
+        "recordedCaseCount": 3,
+        "scope": "Passing critical phase at its own recorded source; before final P-cap/S-floor follow-up unless its actual hash comparison says otherwise.",
+        "sourceComparison": {
+          "recordedFileCount": 95,
+          "matchesCurrentForRecordedFiles": false,
+          "changedSinceRun": [
+            {
+              "path": "game25D/peninsula/geography.js",
+              "recordedSHA256": "957b2dd911433ad6571349c86e844dd29e525b2708b05c4418d197f4a7f7f5dc",
+              "currentSHA256": "2577a829d1acf377486f32f6b1d26faec3dc513c054a865a153ca83114b6264c"
+            },
+            {
+              "path": "game25D/sandsea/geography.js",
+              "recordedSHA256": "91b604f0c2a15c3bdeed9d7eaf0782da8db796e9734bcb9b2d19af767813ed42",
+              "currentSHA256": "8a8edcd88c200fd4e158ea30c9f195db4830d83fd87f3f7eed812527b48d2ac8"
+            },
+            {
+              "path": "game25D/sandsea/terrain.js",
+              "recordedSHA256": "1e7e5e36223aac5e629fa75abe46810ae5385a9e4528ac6dfdc7bf4e8b33ae9d",
+              "currentSHA256": "3dffab1c2a89a1d7357f37637c0d1ab153329caa7e76d71fdaaba8613eb6fb92"
+            }
+          ],
+          "missingNow": [],
+          "interpretation": "Only listed files are source-bound; an older passing run is not relabelled as a run of the whole final tree."
+        },
+        "phase": "water",
+        "engine": "Desktop Chromium software WebGL with trusted CDP touch and desktop keyboard; viewport and CSS env emulation, not physical Safari/PWA.",
+        "cohort": "peninsula-journey-1",
+        "sourceStable": true,
+        "protectedSourcesMatchBaseline": true,
+        "gpuReleased": true,
+        "pageErrors": [],
+        "httpErrors": []
+      },
+      {
+        "id": "pre-final-geometry-city",
+        "path": "/workspace/artifacts/sutrazen-peninsula-integration/phases/city.json",
+        "rawSHA256": "3bc443c3c0cf59fe0ef38f9622ee4ce2e04d1115117e8b20ef77e3d321d29973",
+        "result": "pass",
+        "recordedCaseCount": 8,
+        "scope": "Passing critical phase at its own recorded source; before final P-cap/S-floor follow-up unless its actual hash comparison says otherwise.",
+        "sourceComparison": {
+          "recordedFileCount": 95,
+          "matchesCurrentForRecordedFiles": false,
+          "changedSinceRun": [
+            {
+              "path": "game25D/peninsula/geography.js",
+              "recordedSHA256": "957b2dd911433ad6571349c86e844dd29e525b2708b05c4418d197f4a7f7f5dc",
+              "currentSHA256": "2577a829d1acf377486f32f6b1d26faec3dc513c054a865a153ca83114b6264c"
+            },
+            {
+              "path": "game25D/sandsea/geography.js",
+              "recordedSHA256": "91b604f0c2a15c3bdeed9d7eaf0782da8db796e9734bcb9b2d19af767813ed42",
+              "currentSHA256": "8a8edcd88c200fd4e158ea30c9f195db4830d83fd87f3f7eed812527b48d2ac8"
+            },
+            {
+              "path": "game25D/sandsea/terrain.js",
+              "recordedSHA256": "1e7e5e36223aac5e629fa75abe46810ae5385a9e4528ac6dfdc7bf4e8b33ae9d",
+              "currentSHA256": "3dffab1c2a89a1d7357f37637c0d1ab153329caa7e76d71fdaaba8613eb6fb92"
+            }
+          ],
+          "missingNow": [],
+          "interpretation": "Only listed files are source-bound; an older passing run is not relabelled as a run of the whole final tree."
+        },
+        "phase": "city",
+        "engine": "Desktop Chromium software WebGL with trusted CDP touch and desktop keyboard; viewport and CSS env emulation, not physical Safari/PWA.",
+        "cohort": "peninsula-journey-1",
+        "sourceStable": true,
+        "protectedSourcesMatchBaseline": true,
+        "gpuReleased": true,
+        "pageErrors": [],
+        "httpErrors": []
+      },
+      {
+        "id": "pre-final-geometry-ambient",
+        "path": "/workspace/artifacts/sutrazen-peninsula-integration/phases/ambient.json",
+        "rawSHA256": "bebd878b463eb189b8183711a7f52147622abc4254aa04ff6e22ab1c4977eba5",
+        "result": "pass",
+        "recordedCaseCount": 20,
+        "scope": "Passing critical phase at its own recorded source; before final P-cap/S-floor follow-up unless its actual hash comparison says otherwise.",
+        "sourceComparison": {
+          "recordedFileCount": 95,
+          "matchesCurrentForRecordedFiles": false,
+          "changedSinceRun": [
+            {
+              "path": "game25D/peninsula/geography.js",
+              "recordedSHA256": "957b2dd911433ad6571349c86e844dd29e525b2708b05c4418d197f4a7f7f5dc",
+              "currentSHA256": "2577a829d1acf377486f32f6b1d26faec3dc513c054a865a153ca83114b6264c"
+            },
+            {
+              "path": "game25D/sandsea/geography.js",
+              "recordedSHA256": "91b604f0c2a15c3bdeed9d7eaf0782da8db796e9734bcb9b2d19af767813ed42",
+              "currentSHA256": "8a8edcd88c200fd4e158ea30c9f195db4830d83fd87f3f7eed812527b48d2ac8"
+            },
+            {
+              "path": "game25D/sandsea/terrain.js",
+              "recordedSHA256": "1e7e5e36223aac5e629fa75abe46810ae5385a9e4528ac6dfdc7bf4e8b33ae9d",
+              "currentSHA256": "3dffab1c2a89a1d7357f37637c0d1ab153329caa7e76d71fdaaba8613eb6fb92"
+            }
+          ],
+          "missingNow": [],
+          "interpretation": "Only listed files are source-bound; an older passing run is not relabelled as a run of the whole final tree."
+        },
+        "phase": "ambient",
+        "engine": "Desktop Chromium software WebGL with trusted CDP touch and desktop keyboard; viewport and CSS env emulation, not physical Safari/PWA.",
+        "cohort": "peninsula-journey-1",
+        "sourceStable": true,
+        "protectedSourcesMatchBaseline": true,
+        "gpuReleased": true,
+        "validationLimit": "Headless tab did not genuinely become document.hidden. Native minimized-window evidence is required for that part; natural visibility/modal/reduced-motion cases passed.",
+        "infrastructureUnverified": [
+          {
+            "name": "ambient-hidden-infrastructure-unverified",
+            "status": "unverified",
+            "reason": "This headless Chromium tab did not become document.hidden; no getter override or fake visibility event used."
+          },
+          {
+            "name": "ambient-hidden-infrastructure-unverified",
+            "status": "unverified",
+            "reason": "This headless Chromium tab did not become document.hidden; no getter override or fake visibility event used."
+          },
+          {
+            "name": "ambient-hidden-infrastructure-unverified",
+            "status": "unverified",
+            "reason": "This headless Chromium tab did not become document.hidden; no getter override or fake visibility event used."
+          },
+          {
+            "name": "ambient-hidden-infrastructure-unverified",
+            "status": "unverified",
+            "reason": "This headless Chromium tab did not become document.hidden; no getter override or fake visibility event used."
+          }
+        ],
+        "pageErrors": [],
+        "httpErrors": []
+      },
+      {
+        "id": "pre-final-geometry-reader",
+        "path": "/workspace/artifacts/sutrazen-peninsula-integration/phases/reader.json",
+        "rawSHA256": "a83a2e6771603e367fd2b04dbfcf785c9f9af8d2a5a5461b1db79909d3706f00",
+        "result": "pass",
+        "recordedCaseCount": 8,
+        "scope": "Passing critical phase at its own recorded source; before final P-cap/S-floor follow-up unless its actual hash comparison says otherwise.",
+        "sourceComparison": {
+          "recordedFileCount": 95,
+          "matchesCurrentForRecordedFiles": false,
+          "changedSinceRun": [
+            {
+              "path": "game25D/peninsula/geography.js",
+              "recordedSHA256": "957b2dd911433ad6571349c86e844dd29e525b2708b05c4418d197f4a7f7f5dc",
+              "currentSHA256": "2577a829d1acf377486f32f6b1d26faec3dc513c054a865a153ca83114b6264c"
+            },
+            {
+              "path": "game25D/sandsea/geography.js",
+              "recordedSHA256": "91b604f0c2a15c3bdeed9d7eaf0782da8db796e9734bcb9b2d19af767813ed42",
+              "currentSHA256": "8a8edcd88c200fd4e158ea30c9f195db4830d83fd87f3f7eed812527b48d2ac8"
+            },
+            {
+              "path": "game25D/sandsea/terrain.js",
+              "recordedSHA256": "1e7e5e36223aac5e629fa75abe46810ae5385a9e4528ac6dfdc7bf4e8b33ae9d",
+              "currentSHA256": "3dffab1c2a89a1d7357f37637c0d1ab153329caa7e76d71fdaaba8613eb6fb92"
+            }
+          ],
+          "missingNow": [],
+          "interpretation": "Only listed files are source-bound; an older passing run is not relabelled as a run of the whole final tree."
+        },
+        "phase": "reader",
+        "engine": "Desktop Chromium software WebGL with trusted CDP touch and desktop keyboard; viewport and CSS env emulation, not physical Safari/PWA.",
+        "cohort": "peninsula-journey-1",
+        "sourceStable": true,
+        "protectedSourcesMatchBaseline": true,
+        "gpuReleased": true,
+        "pageErrors": [],
+        "httpErrors": []
+      },
+      {
+        "id": "pre-final-geometry-fastest",
+        "path": "/workspace/artifacts/sutrazen-peninsula-integration/phases/fastest.json",
+        "rawSHA256": "f2e0d910d7915199aa40adf17a06c8fd3e6ffc32b8b20410c15f74beb30b43b0",
+        "result": "pass",
+        "recordedCaseCount": 5,
+        "scope": "Passing critical phase at its own recorded source; before final P-cap/S-floor follow-up unless its actual hash comparison says otherwise.",
+        "sourceComparison": {
+          "recordedFileCount": 95,
+          "matchesCurrentForRecordedFiles": false,
+          "changedSinceRun": [
+            {
+              "path": "game25D/peninsula/geography.js",
+              "recordedSHA256": "957b2dd911433ad6571349c86e844dd29e525b2708b05c4418d197f4a7f7f5dc",
+              "currentSHA256": "2577a829d1acf377486f32f6b1d26faec3dc513c054a865a153ca83114b6264c"
+            },
+            {
+              "path": "game25D/sandsea/geography.js",
+              "recordedSHA256": "91b604f0c2a15c3bdeed9d7eaf0782da8db796e9734bcb9b2d19af767813ed42",
+              "currentSHA256": "8a8edcd88c200fd4e158ea30c9f195db4830d83fd87f3f7eed812527b48d2ac8"
+            },
+            {
+              "path": "game25D/sandsea/terrain.js",
+              "recordedSHA256": "1e7e5e36223aac5e629fa75abe46810ae5385a9e4528ac6dfdc7bf4e8b33ae9d",
+              "currentSHA256": "3dffab1c2a89a1d7357f37637c0d1ab153329caa7e76d71fdaaba8613eb6fb92"
+            }
+          ],
+          "missingNow": [],
+          "interpretation": "Only listed files are source-bound; an older passing run is not relabelled as a run of the whole final tree."
+        },
+        "phase": "fastest",
+        "engine": "Desktop Chromium software WebGL with trusted CDP touch and desktop keyboard; viewport and CSS env emulation, not physical Safari/PWA.",
+        "cohort": "peninsula-journey-1",
+        "sourceStable": true,
+        "protectedSourcesMatchBaseline": true,
+        "gpuReleased": true,
+        "pageErrors": [],
+        "httpErrors": []
+      },
+      {
+        "id": "pre-final-geometry-travel",
+        "path": "/workspace/artifacts/sutrazen-peninsula-integration/phases/travel.json",
+        "rawSHA256": "3ca0b3c518e82f99b933ac9742c418695dd09e7a74f2e84070b7176460d2b72a",
+        "result": "pass",
+        "recordedCaseCount": 9,
+        "scope": "Passing critical phase at its own recorded source; before final P-cap/S-floor follow-up unless its actual hash comparison says otherwise.",
+        "sourceComparison": {
+          "recordedFileCount": 95,
+          "matchesCurrentForRecordedFiles": false,
+          "changedSinceRun": [
+            {
+              "path": "game25D/peninsula/geography.js",
+              "recordedSHA256": "957b2dd911433ad6571349c86e844dd29e525b2708b05c4418d197f4a7f7f5dc",
+              "currentSHA256": "2577a829d1acf377486f32f6b1d26faec3dc513c054a865a153ca83114b6264c"
+            },
+            {
+              "path": "game25D/sandsea/geography.js",
+              "recordedSHA256": "91b604f0c2a15c3bdeed9d7eaf0782da8db796e9734bcb9b2d19af767813ed42",
+              "currentSHA256": "8a8edcd88c200fd4e158ea30c9f195db4830d83fd87f3f7eed812527b48d2ac8"
+            },
+            {
+              "path": "game25D/sandsea/terrain.js",
+              "recordedSHA256": "1e7e5e36223aac5e629fa75abe46810ae5385a9e4528ac6dfdc7bf4e8b33ae9d",
+              "currentSHA256": "3dffab1c2a89a1d7357f37637c0d1ab153329caa7e76d71fdaaba8613eb6fb92"
+            }
+          ],
+          "missingNow": [],
+          "interpretation": "Only listed files are source-bound; an older passing run is not relabelled as a run of the whole final tree."
+        },
+        "phase": "travel",
+        "engine": "Desktop Chromium software WebGL with trusted CDP touch and desktop keyboard; viewport and CSS env emulation, not physical Safari/PWA.",
+        "cohort": "peninsula-journey-1",
+        "sourceStable": true,
+        "protectedSourcesMatchBaseline": true,
+        "gpuReleased": true,
+        "pageErrors": [],
+        "httpErrors": []
+      },
+      {
+        "id": "pre-final-geometry-ferry",
+        "path": "/workspace/artifacts/sutrazen-peninsula-integration/phases/ferry.json",
+        "rawSHA256": "01835355eba2385ad3ccf89973f5a701e17c8aaf3e78883a69eb1e7f4171230a",
+        "result": "pass",
+        "recordedCaseCount": 6,
+        "scope": "Passing critical phase at its own recorded source; before final P-cap/S-floor follow-up unless its actual hash comparison says otherwise.",
+        "sourceComparison": {
+          "recordedFileCount": 95,
+          "matchesCurrentForRecordedFiles": false,
+          "changedSinceRun": [
+            {
+              "path": "game25D/peninsula/geography.js",
+              "recordedSHA256": "957b2dd911433ad6571349c86e844dd29e525b2708b05c4418d197f4a7f7f5dc",
+              "currentSHA256": "2577a829d1acf377486f32f6b1d26faec3dc513c054a865a153ca83114b6264c"
+            },
+            {
+              "path": "game25D/sandsea/geography.js",
+              "recordedSHA256": "91b604f0c2a15c3bdeed9d7eaf0782da8db796e9734bcb9b2d19af767813ed42",
+              "currentSHA256": "8a8edcd88c200fd4e158ea30c9f195db4830d83fd87f3f7eed812527b48d2ac8"
+            },
+            {
+              "path": "game25D/sandsea/terrain.js",
+              "recordedSHA256": "1e7e5e36223aac5e629fa75abe46810ae5385a9e4528ac6dfdc7bf4e8b33ae9d",
+              "currentSHA256": "3dffab1c2a89a1d7357f37637c0d1ab153329caa7e76d71fdaaba8613eb6fb92"
+            }
+          ],
+          "missingNow": [],
+          "interpretation": "Only listed files are source-bound; an older passing run is not relabelled as a run of the whole final tree."
+        },
+        "phase": "ferry",
+        "engine": "Desktop Chromium software WebGL with trusted CDP touch and desktop keyboard; viewport and CSS env emulation, not physical Safari/PWA.",
+        "cohort": "peninsula-journey-1",
+        "sourceStable": true,
+        "protectedSourcesMatchBaseline": true,
+        "gpuReleased": true,
+        "validationLimit": "Headless tab did not genuinely become document.hidden. Native minimized-window evidence is required for that part; natural visibility/modal/reduced-motion cases passed.",
+        "infrastructureUnverified": [
+          {
+            "name": "ferry-hidden-infrastructure-unverified",
+            "status": "unverified",
+            "reason": "This headless Chromium tab did not become document.hidden; no getter override or fake visibility event used."
+          }
+        ],
+        "pageErrors": [],
+        "httpErrors": []
+      },
+      {
+        "id": "pre-final-geometry-returns",
+        "path": "/workspace/artifacts/sutrazen-peninsula-integration/phases/returns.json",
+        "rawSHA256": "47ee8cca191484a9af6e725108889bc7e5250f69b7820114c6d3efd9a85ce148",
+        "result": "pass",
+        "recordedCaseCount": 2,
+        "scope": "Passing critical phase at its own recorded source; before final P-cap/S-floor follow-up unless its actual hash comparison says otherwise.",
+        "sourceComparison": {
+          "recordedFileCount": 95,
+          "matchesCurrentForRecordedFiles": false,
+          "changedSinceRun": [
+            {
+              "path": "game25D/peninsula/geography.js",
+              "recordedSHA256": "957b2dd911433ad6571349c86e844dd29e525b2708b05c4418d197f4a7f7f5dc",
+              "currentSHA256": "2577a829d1acf377486f32f6b1d26faec3dc513c054a865a153ca83114b6264c"
+            },
+            {
+              "path": "game25D/sandsea/geography.js",
+              "recordedSHA256": "91b604f0c2a15c3bdeed9d7eaf0782da8db796e9734bcb9b2d19af767813ed42",
+              "currentSHA256": "8a8edcd88c200fd4e158ea30c9f195db4830d83fd87f3f7eed812527b48d2ac8"
+            },
+            {
+              "path": "game25D/sandsea/terrain.js",
+              "recordedSHA256": "1e7e5e36223aac5e629fa75abe46810ae5385a9e4528ac6dfdc7bf4e8b33ae9d",
+              "currentSHA256": "3dffab1c2a89a1d7357f37637c0d1ab153329caa7e76d71fdaaba8613eb6fb92"
+            }
+          ],
+          "missingNow": [],
+          "interpretation": "Only listed files are source-bound; an older passing run is not relabelled as a run of the whole final tree."
+        },
+        "phase": "returns",
+        "engine": "Desktop Chromium software WebGL with trusted CDP touch and desktop keyboard; viewport and CSS env emulation, not physical Safari/PWA.",
+        "cohort": "peninsula-journey-1",
+        "sourceStable": true,
+        "protectedSourcesMatchBaseline": true,
+        "gpuReleased": true,
+        "pageErrors": [],
+        "httpErrors": []
+      }
+    ],
+    "criticalPhaseCaseCount": 61,
+    "sourceCoveragePolicy": "Retain every report at its recorded hashes. The earlier 61 passing critical cases are not represented as all rerun on the final P portal-cap/S road-only tree; supplied final narrow and native follow-ups describe those changes separately. Actual changedSinceRun lists are authoritative.",
+    "finalFollowUpChangesExpected": [
+      "game25D/peninsula/geography.js (portal cap and corresponding terrain boundaries)",
+      "game25D/sandsea/geography.js (road-only floor/route policy)",
+      "game25D/sandsea/terrain.js (matching road-only terrain contract)"
+    ],
+    "diagnosticPolicy": "Keep failed overview overlap/head clipping attempts and finite-lane/late-blocked sampling attempts as diagnostics. They are not counted as final passes; only supplied passing follow-ups establish the correction.",
+    "crossEngineHiddenPause": {
+      "chromium": "Genuine document.hidden was not established in headless Chromium; do not relabel it as a pass.",
+      "nativeWebKitGTK": [
+        {
+          "id": "native-local",
+          "hiddenMinimize": {
+            "result": "pass",
+            "hiddenObserved": true,
+            "capabilityError": null,
+            "usedRealNativeMinimize": true,
+            "fakeVisibility": false
+          },
+          "sourceStable": true
+        }
+      ],
+      "interpretation": "The supplied native minimize observation resolves this lifecycle scope only for desktop WebKitGTK; physical iOS Safari/PWA remains untested."
+    }
+  },
+  "limitations": {
+    "physicalSafari": "not-tested",
+    "physicalIPadIPhonePWA": "not-tested",
+    "nativeGTKMeaning": "Desktop WebKitGTK engine and emulated viewport only; not physical iOS Safari or an installed PWA.",
+    "framesPerSecond": "not-measured; natural software-rendered input samples are not device FPS benchmarks",
+    "resolution": "Native source pixels and actual supplied screenshots only; no 4K or universally lossless claim",
+    "publication": "No deployed SHA or TLS success is inferred from local state."
+  },
+  "release": {
+    "status": "awaiting-external-release-proof",
+    "pullRequest": null,
+    "mergeSHA": null,
+    "pagesDeployment": null,
+    "normalTLSVerification": null,
+    "note": "Worktree HEAD is not a published merge or deployment. Exact PR/merge/Pages/TLS evidence is appended only after release."
+  }
+}

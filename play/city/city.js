@@ -8,7 +8,7 @@ import {cityStore,CITY_LAYOUT_EVENT} from './modules/store.js?v=joy-walk-game-1'
 import {MODULE_UI as U} from './modules/text.js?v=joy-walk-game-1';
 import {initializeModularCity} from './modules/scene.js?v=joy-walk-game-1';
 import {initializeCityThoughts} from './thoughts.js?v=joy-walk-game-1';
-import {T} from './text.js?v=joy-walk-game-1';
+import {T} from './text.js?v=peninsula-journey-1';
 
 const main=document.querySelector('#city-main'),dialog=document.querySelector('#city-dialog'),content=document.querySelector('#city-dialog-content');
 const catalogURL=new URL('../collection/catalog.js',import.meta.url),books=new Map(routeBooks.map(book=>[book.id,book]));
@@ -20,7 +20,7 @@ document.body.classList.add('modular-city','auto-city');
 const actualRoute=()=>{const saved=store.get();return routeStatus(saved.completed,saved.positions,routeMetadata.get());};
 const layout=()=>({...cityStore.get(store.get().completed),labels:true});
 const moduleFor=id=>layout().modules.find(module=>module.id===id);
-main.innerHTML=`<h1 class="city-visually-hidden">${T.scene}</h1><section id="city-scene-host" aria-label="${T.scene}"></section><p id="city-storage-notice" role="status" hidden></p>`;
+main.innerHTML=`<h1 class="city-visually-hidden">${T.scene}</h1><section id="city-scene-host" aria-label="${T.scene}"></section><p id="city-empty-hint" role="status" hidden>${escape(T.emptyCity)}</p><p id="city-storage-notice" role="status" hidden></p>`;
 const shell=initializeGameShell({active:'city'});
 const continuation=document.createElement('div');continuation.id='city-primary-action';continuation.className='city-read-action';
 shell.mountMapControls({primary:continuation});
@@ -29,6 +29,7 @@ function updateChrome(){
  const resume=book&&Number.isInteger(at)&&at>=0&&at<book.totalSteps;
  const markup=resume?`<button id="city-continue" class="primary" data-city-primary-book="${book.id}">${T.continue(escape(book.title),at)}</button>`:`<a id="city-back-map" class="primary" href="${GAME_URLS.map}">${book?T.currentBook(escape(book.title)):T.allComplete}</a>`;
  if(continuation.innerHTML!==markup)continuation.innerHTML=markup;
+ document.querySelector('#city-empty-hint').hidden=store.get().completed.length!==0;
  const issue=document.querySelector('#city-storage-notice');issue.hidden=!city.issue&&!store.issue;
  issue.textContent=city.issue==='corrupt'?U.corruptStorage:city.persistence==='session'?U.sessionIssue:city.issue?U.storageIssue:T.issue;
  shell.setProgress(store.get().completed.length,14);

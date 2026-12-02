@@ -29,7 +29,7 @@ function createFloorGeometry(G){
  return{base,surfaces,solids,physicalAt,heightAt,project,pixelToWorld,pixelAtHeight,foot,triangleCount:triangles.length};
 }
 
-import {SANDSEA_GEOGRAPHY,SANDSEA_SCENE} from './geography.js?v=faith-fjord-1';
+import {SANDSEA_GEOGRAPHY,SANDSEA_SCENE} from './geography.js?v=peninsula-journey-1';
 export {SANDSEA_GEOGRAPHY,SANDSEA_SCENE};
 const G=SANDSEA_GEOGRAPHY,geometry=createFloorGeometry(G),{base,surfaces,solids,physicalAt,heightAt,project,pixelToWorld,pixelAtHeight,foot}=geometry;
 export function createSandseaTerrain({isRegionOpen=()=>true}={}){
@@ -62,7 +62,7 @@ export function createSandseaTerrain({isRegionOpen=()=>true}={}){
  const routes=G.routes.map(r=>({...r,sourcePoints:r.nodes.map(n=>[n.x,n.y]),points:r.nodes.map(n=>({...foot(n),id:n.id,pixel:{x:n.x,y:n.y}}))}));
  const gateIds=new Set([...surfaces.filter(s=>s.gateId).map(s=>s.gateId),...publicPrecincts]);
  const gates=[...gateIds].map(id=>({id,pathId:G.landmarks.find(m=>m.id===id)?.pathId,approach:landmarkAccess(id)?.approach,open:()=>physicalOpen(id),readingUnlocked:()=>readingOpen(id)}));
- function inspect(){return{version:G.version,projection:G.projection,nativeSize:[G.artworkWidth,G.artworkHeight],logicalSize:[G.width,G.height],footRadius:G.footRadius,speed:G.speed,routes:routes.length,floorPolygons:surfaces.length,heightTriangles:geometry.triangleCount,heightSampler:'shared bilinear field from full-width authored floor triangles',publicMainRoad:true,publicThroughRoads:true,publicOasisPaths:true,publicReadingPrecincts:[...publicPrecincts],serviceIds:(G.services||[]).map(s=>s.id),portalIds:(G.portals||[]).map(p=>p.id),precinctGates:gates.map(g=>({id:g.id,open:g.open(),readingUnlocked:g.readingUnlocked()})),terrain:base.inspect(),counters:{...counters}};}
+ function inspect(){return{version:G.version,projection:G.projection,nativeSize:[G.artworkWidth,G.artworkHeight],logicalSize:[G.width,G.height],footRadius:G.footRadius,speed:G.speed,routes:routes.length,floorPolygons:surfaces.length,heightTriangles:geometry.triangleCount,heightSampler:'shared bilinear field from full-width authored floor triangles',publicMainRoad:true,publicThroughRoads:true,publicOasisPaths:false,roadOnly:G.roadOnly===true,publicReadingForecourts:['mirror-reading-forecourt'],publicReadingPrecincts:[...publicPrecincts],serviceIds:(G.services||[]).map(s=>s.id),portalIds:(G.portals||[]).map(p=>p.id),precinctGates:gates.map(g=>({id:g.id,open:g.open(),readingUnlocked:g.readingUnlocked()})),terrain:base.inspect(),counters:{...counters}};}
  return{entry,arrivals,portalAccess,serviceAccess,paths:routes,routes,gates,sample,heightAt,normalAt,heightAtPixel,pixelToWorld,worldToPixel,project,unprojectGround:pixelToWorld,isWalkable,nearestWalkable,solveMotion,landmarkAccess,isGateOpen:physicalOpen,inspect,geography:G};
 }
 export const createTerrain=createSandseaTerrain;

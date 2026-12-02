@@ -1,0 +1,17 @@
+.sz-ambient-drift{position:absolute;inset:0;z-index:4;overflow:hidden;pointer-events:none;contain:paint}
+.sz-ambient-drift[hidden]{display:none}
+.sz-ambient-particle{position:absolute;display:block;pointer-events:none;opacity:0;transform:translate3d(0,-14vh,0);animation:sz-ambient-fall var(--ambient-duration,22000ms) linear var(--ambient-delay,0ms) infinite}
+.sz-ambient-fragment{position:relative;display:block;width:100%;height:100%;pointer-events:none;border-radius:70% 25% 70% 35%;background:linear-gradient(135deg,var(--ambient-light,#ffe9f0),var(--ambient-color,#f6a5c1) 46%,var(--ambient-shade,#d7769b));box-shadow:inset 1px 1px 1px #fff7,0 1px 1px #463b3520;animation:sz-ambient-tumble var(--ambient-flutter-duration,5000ms) ease-in-out var(--ambient-flutter-delay,0ms) infinite}
+.sz-ambient-fragment::after{content:"";position:absolute;left:20%;top:22%;width:52%;height:1px;border-radius:50%;background:#fff8;transform:rotate(36deg);opacity:.48}
+.sz-ambient-drift.is-petal .variant-1 .sz-ambient-fragment{border-radius:35% 70% 25% 75%}
+.sz-ambient-drift.is-petal .variant-2 .sz-ambient-fragment{border-radius:60% 30% 75% 35%}
+.sz-ambient-drift.is-leaf .sz-ambient-fragment{border-radius:100% 0 100% 0;box-shadow:inset 0 1px 1px #f2f5c955,0 1px 1px #213b2320}
+.sz-ambient-drift.is-leaf .sz-ambient-fragment::after{left:10%;top:45%;width:80%;background:#e5ecb4;transform:none;opacity:.55}
+.sz-ambient-drift.is-sand .sz-ambient-particle{transform:translate3d(0,0,0);animation-name:sz-ambient-sweep}
+.sz-ambient-drift.is-sand .sz-ambient-fragment{border-radius:50%;background:radial-gradient(ellipse at 16% 35%,#fbe2ac 0 1px,#fbe2ac00 2px),radial-gradient(ellipse at 43% 70%,#b78953 0 .7px,#b7895300 1.5px),radial-gradient(ellipse at 70% 25%,#ffe8b8 0 .8px,#ffe8b800 1.6px),linear-gradient(90deg,#e4bd7f00,#d5a66e55 17%,#f5dba6c4 46%,#c48e5366 70%,#dfb57800);box-shadow:none;transform:rotate(var(--ambient-angle,-7deg));animation:none}
+.sz-ambient-drift.is-sand .sz-ambient-fragment::after{display:none}
+.sz-ambient-drift.is-paused :is(.sz-ambient-particle,.sz-ambient-fragment){animation-play-state:paused}
+@keyframes sz-ambient-fall{0%{opacity:0;transform:translate3d(0,-14vh,0)}10%{opacity:var(--ambient-strength,.7)}28%{transform:translate3d(var(--ambient-x1,8vw),22vh,0)}54%{opacity:var(--ambient-strength,.7);transform:translate3d(var(--ambient-x2,14vw),55vh,0)}79%{transform:translate3d(var(--ambient-x3,22vw),87vh,0)}94%{opacity:var(--ambient-strength,.7)}100%{opacity:0;transform:translate3d(var(--ambient-travel-x,28vw),114vh,0)}}
+@keyframes sz-ambient-tumble{0%,100%{transform:rotate(var(--ambient-angle,30deg)) scaleX(.78)}46%{transform:rotate(var(--ambient-angle-mid,160deg)) scaleX(.42)}72%{transform:rotate(var(--ambient-angle-end,280deg)) scaleX(1)}}
+@keyframes sz-ambient-sweep{0%{opacity:0;transform:translate3d(0,0,0)}12%{opacity:var(--ambient-strength,.32)}48%{opacity:var(--ambient-strength,.32);transform:translate3d(var(--ambient-x2,65vw),-3vh,0)}83%{opacity:var(--ambient-strength,.32)}100%{opacity:0;transform:translate3d(var(--ambient-travel-x,128vw),var(--ambient-travel-y,-6vh),0)}}
+@media(prefers-reduced-motion:reduce){.sz-ambient-drift{display:none}.sz-ambient-particle,.sz-ambient-fragment{animation:none}}

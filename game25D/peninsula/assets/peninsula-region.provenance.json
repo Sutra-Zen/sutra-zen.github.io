@@ -1,0 +1,79 @@
+{
+  "dateTaipei": "2026-12-02",
+  "tool": "image_gen.imagegen",
+  "asset": "Dedicated Eightfold Path peninsula runtime background candidate",
+  "operation": "Reference-image edit/repaint of prior dedicated scene using latest global v6 geography and actual Fjord materials. Native PNG byte-copy only; no crop, resize, upsample or raster editing.",
+  "generatedOriginal": "/workspace/generated_images/exec-8bc82362-456b-4615-b845-1c470cc4f4b3.png",
+  "generatedOriginalRetained": true,
+  "artifact": "/workspace/artifacts/sutrazen-peninsula-integration/art/peninsula-region.png",
+  "runtimeAsset": "/workspace/sutrazen-map/game25D/peninsula/assets/peninsula-region.png",
+  "nativeSize": [
+    1672,
+    941
+  ],
+  "mode": "RGB",
+  "bytes": 3926631,
+  "sha256": "3d8451023b2034313251352ba0313546f2d442247173f1baa10483ecc490c72c",
+  "prompt": {
+    "path": "/workspace/artifacts/sutrazen-peninsula-integration/art/peninsula-region.prompt.txt",
+    "runtimeCopy": "/workspace/sutrazen-map/game25D/peninsula/assets/peninsula-region.prompt.txt",
+    "sha256": "5cb62de6fc7998329ab3e52c6cdfeadd789c0190fb168ab67f1b9c265c337321"
+  },
+  "references": [
+    {
+      "order": 1,
+      "path": "/workspace/artifacts/sutrazen-eightfold-peninsula-concept/eightfold-peninsula-v1.png",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "sha256": "80d8ac7b9385f284de16e7671e13e75e812628d6348f2ca96ce34b98d86a1827"
+    },
+    {
+      "order": 2,
+      "path": "/workspace/artifacts/sutrazen-panorama-study/fullmap-mainland-and-eightfold-peninsula-v6.png",
+      "nativeSize": [
+        1774,
+        887
+      ],
+      "sha256": "1f8b36ca25ff6669c53a4f89dfc90b45a134623f2267b1b54e00992756b1771f"
+    },
+    {
+      "order": 3,
+      "path": "/workspace/sutrazen-map/game25D/fjord/assets/fjord-region.png",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "sha256": "dedc7da18c780180577b47e34de538d279e8d7fd85602ee8a01e2c9e81867120"
+    }
+  ],
+  "review": {
+    "status": "First generated candidate, root independent runtime-layout review pending.",
+    "observations": [
+      "Three stone teaching bridges over actual tidal cuts and central four-edge-garden open plaza.",
+      "Wide east-west path, clear north timber-market T, east station ramp leaves top-right edge, west grand-harbor stone promenade leaves left edge.",
+      "Substantial lower grass/rock dry land with visible outer coastline; upper sea belt open.",
+      "No baked player, horse or carriage, game UI, extra lower exit or added Bamboo/Sand-Sea cross-sea connector."
+    ],
+    "limits": [
+      "Generative edit; reference areas are not guaranteed pixel-identical.",
+      "Geometry, collisions, foreground layers, walking and high-speed movement are not created or validated by this asset task.",
+      "Native size only; no4K or artificial enlargement claim."
+    ]
+  },
+  "generationCount": 1,
+  "transparentBackgroundRequested": false,
+  "applicationSourceFilesChanged": false,
+  "publishedByThisAgent": false,
+  "integrationReview": {
+    "reviewer": "root",
+    "dateTaipei": "2026-12-02",
+    "result": "accepted for regional runtime integration",
+    "observations": [
+      "Root viewed complete native image; three tidal bridges, compact four-garden plaza and three broad connectors match requested region layout.",
+      "Authored dry-floor and foreground integration verified separately; no enlargement."
+    ],
+    "limits": "Desktop screenshots and CPU geometry checks do not establish physical Safari/PWA performance."
+  }
+}

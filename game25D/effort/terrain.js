@@ -29,7 +29,7 @@ function createFloorGeometry(G){
  return{base,surfaces,solids,physicalAt,heightAt,project,pixelToWorld,pixelAtHeight,foot,triangleCount:triangles.length};
 }
 
-import {EFFORT_GEOGRAPHY,EFFORT_SCENE} from './geography.js?v=sand-sea-1';
+import {EFFORT_GEOGRAPHY,EFFORT_SCENE} from './geography.js?v=peninsula-journey-1';
 export {EFFORT_GEOGRAPHY,EFFORT_SCENE};
 const G=EFFORT_GEOGRAPHY,geometry=createFloorGeometry(G),{base,surfaces,solids,physicalAt,heightAt,project,pixelToWorld,pixelAtHeight,foot}=geometry;
 export function createEffortTerrain({isRegionOpen=()=>true}={}){

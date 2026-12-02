@@ -2,6 +2,7 @@
 export const T = {
   pageTitle: '六門城池｜佛陀的解憂之旅',
   scene: '六門城池',
+  emptyCity: '完成關卡後，城池會逐漸增加擺飾。',
   sceneVisible:'場景已顯現',sceneWaiting:'完成相關讀本後顯現',
   labels: '城內標牌',
   enlarge: '放大查看',

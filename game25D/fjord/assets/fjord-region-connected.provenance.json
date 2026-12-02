@@ -1,0 +1,80 @@
+{
+  "dateTaipei": "2026-12-02",
+  "tool": "image_gen.imagegen",
+  "asset": "Faith Fjord far-bank peninsula access background candidate",
+  "operation": "Local generative reference-image edit of actual Fjord scene to remove far-left foreground junk and connect western dry approach. Native PNG byte-copy only, no crop, resize, upsample, painting or compositing.",
+  "generatedOriginal": "/workspace/generated_images/exec-06d02340-fcf8-4a70-8803-7f2df1cbc5bd.png",
+  "generatedOriginalRetained": true,
+  "artifact": "/workspace/artifacts/sutrazen-peninsula-integration/art/fjord-region-connected.png",
+  "runtimeAsset": "/workspace/sutrazen-map/game25D/fjord/assets/fjord-region-connected.png",
+  "nativeSize": [
+    1671,
+    941
+  ],
+  "mode": "RGB",
+  "bytes": 3524350,
+  "sha256": "5008f67ee576a5ce5a3aa70df752fca14fe1fcc8b9d9c8e6db9c3ba85f241dff",
+  "prompt": {
+    "path": "/workspace/artifacts/sutrazen-peninsula-integration/art/fjord-region-connected.prompt.txt",
+    "runtimeCopy": "/workspace/sutrazen-map/game25D/fjord/assets/fjord-region-connected.prompt.txt",
+    "sha256": "4bdf44f8892ba8a609724cd5421e8d4bd56e9b2e05ee1be209f7b4178d0eea37"
+  },
+  "references": [
+    {
+      "order": 1,
+      "path": "/workspace/sutrazen-map/game25D/fjord/assets/fjord-region.png",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "sha256": "dedc7da18c780180577b47e34de538d279e8d7fd85602ee8a01e2c9e81867120"
+    },
+    {
+      "order": 2,
+      "path": "/workspace/artifacts/sutrazen-panorama-study/fullmap-mainland-and-eightfold-peninsula-v6.png",
+      "nativeSize": [
+        1774,
+        887
+      ],
+      "sha256": "1f8b36ca25ff6669c53a4f89dfc90b45a134623f2267b1b54e00992756b1771f"
+    },
+    {
+      "order": 3,
+      "path": "/workspace/sutrazen-map/game25D/peninsula/assets/peninsula-region.png",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "sha256": "3d8451023b2034313251352ba0313546f2d442247173f1baa10483ecc490c72c"
+    }
+  ],
+  "review": {
+    "status": "First generated candidate, root/F-geometry independent review pending.",
+    "observations": [
+      "Large far-bank left foreground junk removed; its old area is attached warm-stone quay and a clearly open wide path through the left frame edge.",
+      "Broad curved far-bank road connects the grand-harbor forecourt and front quayside to the right projecting stone boarding pier.",
+      "Smaller central sailboat and covered far-side passenger ferry remain in water.",
+      "Near pavilion/right coastal path, lighthouse/promontory and far-to-near open fjord keep their recognizable relationships."
+    ],
+    "limits": [
+      "Generative local edit, not a guarantee that visually retained regions are pixel-identical.",
+      "Old and new Fjord PNGs are both preserved; actual floors, masks, docking coordinates and portals require separate source updates/verification.",
+      "Native size only, no4K/upscale claim."
+    ]
+  },
+  "generationCount": 1,
+  "transparentBackgroundRequested": false,
+  "originalFjordPreserved": true,
+  "applicationSourceFilesChanged": false,
+  "publishedByThisAgent": false,
+  "integrationReview": {
+    "reviewer": "root",
+    "dateTaipei": "2026-12-02",
+    "result": "accepted for regional runtime integration",
+    "observations": [
+      "Root viewed complete native image; west grand-harbor dry approach reaches the boarding pier while the near port and lighthouse remain separated by water.",
+      "Use actual native1671 width; no one-pixel rescale."
+    ],
+    "limits": "Desktop screenshots and CPU geometry checks do not establish physical Safari/PWA performance."
+  }
+}

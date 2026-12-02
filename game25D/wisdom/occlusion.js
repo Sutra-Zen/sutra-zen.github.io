@@ -1,7 +1,7 @@
 // Foreground silhouettes on wisdom-capital-wide.png. These are not floors.
 // Authoring records use native1964×801 pixels; exports share terrain's scale
 // and true physical elevations. No platform, road, room or bridge rectangle.
-import {WISDOM_SCENE} from './geography.js?v=wide-paths-1';
+import {WISDOM_SCENE} from './geography.js?v=peninsula-journey-1';
 
 export const WISDOM_OCCLUSION_SPACE = Object.freeze({
   width: WISDOM_SCENE.width, height: WISDOM_SCENE.height,
