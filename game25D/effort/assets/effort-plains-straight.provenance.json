@@ -1,0 +1,40 @@
+{
+  "dateTaipei": "2026-12-02",
+  "status": "Imagegen local edit for author-requested straight lateral map exits; not yet runtime alignment or browser proof.",
+  "source": {
+    "path": "effort-plains.png",
+    "nativeSize": [
+      1672,
+      941
+    ],
+    "sha256": "237bb570ad955300ae51ca011333cb9971882222ffb6bc7a0cc96e093a5f2be7"
+  },
+  "output": {
+    "path": "effort-plains-straight.png",
+    "nativeSize": [
+      1671,
+      941
+    ],
+    "bytes": 3456407,
+    "sha256": "bb3b3e41da80e3aef0543b26370b36070b1d6e32c4091d25945092096e49e245"
+  },
+  "generatedOriginal": "/workspace/generated_images/exec-75399944-0a21-45c5-a6a8-89e8fe081f67.png",
+  "promptFile": "effort-plains-straight.prompt.txt",
+  "operation": "image_gen edit of the approved existing full painting; no pixel manipulation, upsampling, crop or external compositing was performed afterward.",
+  "visualInspection": "Both left and right corridors now run in clear straight stretches to their real frame edges, with no outer U-turns. Four upper plots, stone bridge, lower wooden shops/street, pools and main interior composition are retained as closely as generated editing permits.",
+  "approximateNativeExits": {
+    "westCenter": [
+      0,
+      250
+    ],
+    "eastCenter": [
+      1671,
+      385
+    ]
+  },
+  "limits": [
+    "Generated output preserves overall composition but is not pixel-exact to the former painting. Geometry, foreground masks and water-area alignment require independent inspection.",
+    "Native resolution only; no4K/upscaling claim."
+  ],
+  "cohort": "region-continuity-1"
+}

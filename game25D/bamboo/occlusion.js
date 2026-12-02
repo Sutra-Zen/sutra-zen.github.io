@@ -1,7 +1,7 @@
-// Tight foreground outlines on bamboo-region.png, not floor/collision areas.
+// Tight foreground outlines checked on bamboo-region-straight.png, not floors.
 // Authoring coordinates below are native1672×941 pixels. The exported masks
 // use the same logical scale/projection and true physical heights as terrain.
-import {BAMBOO_SCENE} from './geography.js?v=bamboo-region-1';
+import {BAMBOO_SCENE} from './geography.js?v=region-continuity-1';
 
 export const BAMBOO_OCCLUSION_SPACE = Object.freeze({
   width: BAMBOO_SCENE.width, height: BAMBOO_SCENE.height,

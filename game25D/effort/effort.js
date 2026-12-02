@@ -1,16 +1,16 @@
-import {startRegionScene} from '../region-scene.js?v=effort-plains-1';
-import {regionPortals,resolveRegionArrival,resolveRegionAutoDestination,rememberRegionVisit,REGION_WORLD_URL} from '../regions.js?v=effort-plains-1';
-import {EFFORT_LANDMARKS,selectEffortEntry} from './routes.js?v=effort-plains-1';
-import {EFFORT_SCENE,createEffortTerrain} from './terrain.js?v=effort-plains-1';
-import {EFFORT_OCCLUDERS,occluderClipPath} from './occlusion.js?v=effort-plains-1';
+import {startRegionScene} from '../region-scene.js?v=region-continuity-1';
+import {regionPortals,resolveRegionArrival,resolveRegionAutoDestination,rememberRegionVisit,REGION_WORLD_URL} from '../regions.js?v=region-continuity-1';
+import {EFFORT_LANDMARKS,selectEffortEntry} from './routes.js?v=region-continuity-1';
+import {EFFORT_SCENE,createEffortTerrain} from './terrain.js?v=region-continuity-1';
+import {EFFORT_OCCLUDERS,occluderClipPath} from './occlusion.js?v=region-continuity-1';
 
 startRegionScene({
  regionId:'effort',
- title:'精進平原',version:'effort-plains-1',apiName:'SutraZenEffort',stateAttribute:'effortState',
+ title:'精進平原',version:'region-continuity-1',apiName:'SutraZenEffort',stateAttribute:'effortState',
  positionKey:'sutrazen.play.effort-position.v1',scene:EFFORT_SCENE,landmarks:EFFORT_LANDMARKS,
  selectEntry:selectEffortEntry,createTerrain:createEffortTerrain,
  occluders:EFFORT_OCCLUDERS,occluderClipPath,
- artURL:new URL('./assets/effort-plains.png',import.meta.url).href,
+ artURL:new URL('./assets/effort-plains-straight.png',import.meta.url).href,
  worldURL:REGION_WORLD_URL,questPrompt:'沿著寬路，走向農田與花田。',explorePrompt:'沿田邊寬路與木橋街，看看平原的生活。',
  portals:({terrain})=>regionPortals('effort',terrain),
  resolveArrival:ctx=>resolveRegionArrival('effort',ctx),

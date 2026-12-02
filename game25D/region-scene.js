@@ -8,7 +8,10 @@ import {TRAIN_SCENE_IDS} from '../play/opening/data.js?v=joy-walk-game-1';
 import {storyStore} from '../play/story/store.js?v=joy-walk-game-1';
 import {getLiveWorldProgress} from './world/progression.js?v=painted-world-1';
 import {createWisdomNavigation} from './wisdom/navigation.js?v=wisdom-traversal-2';
-import {createWaterShimmer} from './water-shimmer.js?v=effort-plains-1';
+import {createWaterShimmer} from './water-shimmer.js?v=region-continuity-1';
+import {getArrivalRegionYaw,getSavedRegionYaw} from './arrival-facing.js?v=region-continuity-1';
+import {createRegionControlLayout} from './region-controls-layout.js?v=region-continuity-1';
+import {getCoveredRegionView} from './region-camera.js?v=region-continuity-1';
 
 // Shared region controller. Config callbacks own regional routing; original
 // journey, mandatory presentation and storage policies retain their URL identity.
@@ -55,7 +58,7 @@ $('#wisdom-map-image').style.aspectRatio=(C.artworkWidth||C.width)+' / '+(C.artw
 const modalOpen=()=>Boolean(document.querySelector('dialog[open]'));
 const joystick=createJoystick({host:$('#wisdom-stick'),enabled:()=>ready&&!disposed&&!navigating&&!document.hidden&&!modalOpen(),onStart:()=>{cancelAuto();fitView=false;stage.focus({preventScroll:true});},label:'拖曳圓盤行走，拖得越遠走得越快。也可使用方向鍵或 W A S D。'});
 function stop(){keys.clear();joystick.stop();moving=false;cancelAuto();}
-function savePosition(){if(!ready||navigating)return;try{localStorage.setItem(POSITION_KEY,JSON.stringify({version:1,x:position.x,z:position.z,selected}));}catch{}}
+function savePosition(){if(!ready||navigating)return;try{const yaw=traveller?.inspect().yaw;localStorage.setItem(POSITION_KEY,JSON.stringify({version:1,x:position.x,z:position.z,selected,...(Number.isFinite(yaw)?{yaw}:{} )}));}catch{}}
 function handoff(href){savePosition();navigating=true;ready=false;stop();stage.inert=true;if(overview.open)overview.close();overview.inert=true;shell?.setVisible(false);window.SutraZenGameMusic?.prepareNavigation?.();location.replace(href);}
 function delegateRequired(){const saved=store.get();if(!saved.completed.length&&!Number.isInteger(saved.positions?.['four-truths'])&&!TRAIN_SCENE_IDS.every(id=>storyStore.hasSeen(id))){handoff('/game/?v=painted-world-game-1'+(TRAIN_SCENE_IDS.some(id=>storyStore.hasSeen(id))?'#opening':''));return true;}if(progress.requiredEvent){handoff(MAINLINE_URL);return true;}return false;}
 function refresh(){if(disposed||navigating)return;stop();progress=getLiveWorldProgress();observedProgressSignature=progressSignature(progress);accessCache.clear();if(delegateRequired())return;updatePortals();if(!isPortal(selected)&&!logicalAccess(selected).canEnter)selected=config.selectEntry(progress)||WISDOM_LANDMARKS[0].id;if(ready&&!terrain.isWalkable(position.x,position.z,C.footRadius)){Object.assign(position,terrain.entry);traveller.reset(position);}if(ready){updatePlace();updateDecorations();updateView();updateAutoButton();}if(overview.open)renderOverview();}
@@ -75,7 +78,22 @@ window.addEventListener('keydown',e=>{if(!keyMap[e.code]||!ready||disposed||navi
 window.addEventListener('blur',()=>{stop();savePosition();});document.addEventListener('visibilitychange',()=>{stop();savePosition();lastTime=0;});window.addEventListener('pagehide',()=>{savePosition();waterEffects?.setPaused(true);});document.addEventListener('focusin',e=>{if(inputTarget(e.target)&&e.target.id!=='wisdom-auto')stop();});stage.addEventListener('pointerdown',e=>{if(!e.target.closest('button,a,.sz-joystick'))stage.focus({preventScroll:true});});
 function input(){const down=new Set([...keys].map(k=>keyMap[k])),stick=joystick.getVector();let x=Number(down.has('right'))-Number(down.has('left'))+stick.x,z=Number(down.has('down'))-Number(down.has('up'))-stick.y;const length=Math.hypot(x,z);if(length>1){x/=length;z/=length;}return{x,z,magnitude:Math.min(length,1)};}
 function defaultScale(){return stage.clientWidth<650?1.35:Math.max(.9,Math.min(1.3,stage.clientHeight/C.height*1.25));}
-function updateView(){view.width=stage.clientWidth;view.height=stage.clientHeight;const fit=Math.min(view.width/C.width,view.height/C.height);if(fitView)view.scale=fit;const p=projection.project(position),w=C.width*view.scale,h=C.height*view.scale;const clamp=(n,a,b)=>Math.max(a,Math.min(b,n));view.x=w<=view.width?(view.width-w)/2:clamp(view.width*.5-p.x*view.scale,view.width-w-96,96);view.y=h<=view.height?(view.height-h)/2:clamp(view.height*.57-p.y*view.scale,view.height-h-30,30);world.style.setProperty('--label-scale',String(1/view.scale));world.style.transform='translate('+view.x+'px,'+view.y+'px) scale('+view.scale+')';traveller?.setDisplayScale(view.scale);placeLabels();}
+function actorScreenRect(){const p=projection.project(position),x=view.x+p.x*view.scale,y=view.y+p.y*view.scale,s=C.projection.pixelsPerWorldUnit*view.scale;return{left:x-1.1*s,right:x+1.1*s,top:y-2.5*s,bottom:y+.2*s};}
+const controlLayout=createRegionControlLayout({stage,getActorRect:actorScreenRect});
+function updateView(){
+ const width=stage.clientWidth,height=stage.clientHeight;
+ if(width<=0||height<=0)return;
+ view.width=width;view.height=height;
+ // Exploration always covers the viewport; the complete painting stays in
+ // the existing overview dialog rather than exposing blurred outside strips.
+ const box=stage.getBoundingClientRect();
+ const obstacles=[...document.querySelectorAll('#wisdom-stick,.wisdom-tools,.game-hud__settings,#wisdom-enter')].filter(e=>e.getClientRects().length).map(e=>{const r=e.getBoundingClientRect();return{left:r.left-box.left,right:r.right-box.left,top:r.top-box.top,bottom:r.bottom-box.top};});
+ const next=getCoveredRegionView({width:view.width,height:view.height,sceneWidth:C.width,sceneHeight:C.height,scale:view.scale,foot:projection.project(position),pixelsPerWorldUnit:C.projection.pixelsPerWorldUnit,obstacles});
+ Object.assign(view,{x:next.x,y:next.y,scale:next.scale});
+ world.style.setProperty('--label-scale',String(1/view.scale));
+ world.style.transform='translate('+view.x+'px,'+view.y+'px) scale('+view.scale+')';
+ traveller?.setDisplayScale(view.scale);controlLayout.update();placeLabels();
+}
 function placeActor(){const p=traveller.getProjectedFoot();actor.style.transform='translate('+p.x+'px,'+p.y+'px)';const actorDepth=position.z*projection.cos+position.y*projection.sin;for(const o of occluders){const foot=terrain.pixelToWorld(o.foot,o.height??0),depth=foot.z*projection.cos+foot.y*projection.sin;const front=actorDepth<depth;o.element.hidden=!front;o.element.dataset.depth=front?'front':'back';}}
 function labelPoint(id){const p=projection.project(pointFor(id));return {...p,y:p.y-(isPortal(id)?110/Math.max(view.scale,.1):12)};}
 function placeLabels(){
@@ -108,7 +126,7 @@ function updatePlace(){
  enter.hidden=!available;enter.disabled=!available;
  enter.textContent=available?(isPortal(selected)?displayLabel(m):journeyFor(m.bookId).label):'';
  if(available){const actionLabel=isPortal(selected)?enter.textContent:enter.textContent+'：'+m.label;enter.setAttribute('aria-label',actionLabel);enter.setAttribute('title',actionLabel);}
- if(visibilityChanged)placeLabels();
+ if(visibilityChanged)updateView();
 }
 function updateDecorations(){for(const m of entities()){const p=labelPoint(m.id),a=logicalAccess(m.id),b=labels.get(m.id);if(!b)continue;b.style.left=p.x+'px';b.style.top=p.y+'px';b.className='wisdom-label'+(isPortal(m.id)?' wayfinding':'')+(m.kind==='service'?' service':'')+(a.canEnter?'':' locked')+(accessIdFor(m.id)===progress.currentLandmarkId?' current':'');b.textContent=a.revealed?displayLabel(m):'尚未揭曉';}}
 function toast(message){$('#wisdom-status').textContent=message;$('#wisdom-status').hidden=false;toastUntil=performance.now()+3000;}
@@ -188,25 +206,26 @@ async function start(){
  const art=$('#wisdom-art');await art.decode();if(art.naturalWidth!==(C.artworkWidth||C.width)||art.naturalHeight!==(C.artworkHeight||C.height))throw Error(config.title+'圖像尺寸不符。');
  if(disposed||navigating)return;progress=getLiveWorldProgress();accessCache.clear();updatePortals();if(delegateRequired())return;
  if(config.regionId)waterEffects=createWaterShimmer({host:world,scene:C,region:config.regionId});
- const arrival=config.resolveArrival?.(context());let autoOnReady=false,arrivedViaPortal=false;
+ const arrival=config.resolveArrival?.(context());let autoOnReady=false,arrivedViaPortal=false,initialYaw=.22;
  let restored=null;try{restored=JSON.parse(localStorage.getItem(POSITION_KEY)||'null');}catch{}if(arrival?.point&&Number.isFinite(arrival.point.x)&&Number.isFinite(arrival.point.z)){
-  const p=arrival.point;if(terrain.isWalkable(p.x,p.z,C.footRadius)){Object.assign(position,{x:p.x,z:p.z,y:terrain.heightAt(p.x,p.z)});autoOnReady=arrival.autoNext===true;arrivedViaPortal=true;}else Object.assign(position,terrain.entry);
+  const p=arrival.point;if(terrain.isWalkable(p.x,p.z,C.footRadius)){Object.assign(position,{x:p.x,z:p.z,y:terrain.heightAt(p.x,p.z)});initialYaw=getArrivalRegionYaw(terrain.portalAccess(params.get('entry')),position);autoOnReady=arrival.autoNext===true;arrivedViaPortal=true;}else Object.assign(position,terrain.entry);
   if(arrival.selected&&entity(arrival.selected))selected=arrival.selected;
- }else if(restored?.version===1&&Number.isFinite(restored.x)&&Number.isFinite(restored.z)&&terrain.isWalkable(restored.x,restored.z,C.footRadius))Object.assign(position,{x:restored.x,z:restored.z,y:terrain.heightAt(restored.x,restored.z)});
+ }else if(restored?.version===1&&Number.isFinite(restored.x)&&Number.isFinite(restored.z)&&terrain.isWalkable(restored.x,restored.z,C.footRadius)){Object.assign(position,{x:restored.x,z:restored.z,y:terrain.heightAt(restored.x,restored.z)});initialYaw=getSavedRegionYaw(restored);}
  for(const o of (config.occluders||[]).filter(o=>o.enabled!==false)){const e=document.createElement('div');e.className='wisdom-occluder';e.dataset.occluder=o.id;e.style.clipPath=config.occluderClipPath(o);if(o.opacity!==undefined)e.style.opacity=String(o.opacity);$('#wisdom-foreground').append(e);occluders.push({...o,element:e});}
  for(const m of entities()){const b=document.createElement('button');b.type='button';b.className='wisdom-label';b.addEventListener('click',()=>{stop();select(m.id);});$('#wisdom-labels').append(b);labels.set(m.id,b);}
- traveller=createPaintedTraveller(THREE,{host:actor,projection,heightAt:(x,z)=>terrain.heightAt(x,z)??position.y,initialPosition:position,phone:innerWidth<650,maxPixelRatio:2});traveller.element.addEventListener('webglcontextlost',e=>{e.preventDefault();if(!disposed)fail('小貓暫時無法顯示，請重新載入。');});
+ traveller=createPaintedTraveller(THREE,{host:actor,projection,heightAt:(x,z)=>terrain.heightAt(x,z)??position.y,initialPosition:position,initialYaw,phone:innerWidth<650,maxPixelRatio:2});traveller.element.addEventListener('webglcontextlost',e=>{e.preventDefault();if(!disposed)fail('小貓暫時無法顯示，請重新載入。');});
  view.scale=defaultScale();updateView();updatePlace();updateDecorations();placeActor();placeLabels();const now=performance.now();traveller.update({position,distance:0,moving:false,dt:0,now,displayScale:view.scale});traveller.render(now);ready=true;updateAutoButton();loading.hidden=true;document.body.dataset[config.stateAttribute]='ready';
  if(arrivedViaPortal){savePosition();try{const url=new URL(location.href);url.searchParams.delete('entry');url.searchParams.delete('auto');history.replaceState(history.state,'',url.href);}catch{}}
  config.onRegionVisit?.(progress);stage.focus({preventScroll:true});
- window[config.apiName]=Object.freeze({getState:()=>({version:config.version,ready,moving,blocked,totalDistance,position:{...position},projectedFoot:projection.project(position),view:{...view},selected,currentBookId:progress.currentBookId,currentLandmarkId:progress.currentLandmarkId,completedIds:progress.completedIds,joystick:joystick.getVector(),actor:traveller.inspect(),water:waterEffects?.inspect()??null,surface:terrain.sample(position.x,position.z,{radius:C.footRadius}),terrain:terrain.inspect(),occluders:occluders.map(o=>({id:o.id,foot:o.foot,depth:o.element.dataset.depth})),overviewOpen:overview.open,autoWalk:{active:Boolean(autoWalk),planning:autoPlanning,target:autoWalk?.target??null,index:autoWalk?.index??0,waypoints:autoWalk?.waypoints.length??0},landmarks:WISDOM_LANDMARKS.map(m=>({...m,access:logicalAccess(m.id),point:pointFor(m.id),pixel:projection.project(pointFor(m.id))})),portals:portals.map(p=>({...p,access:logicalAccess(p.id),point:pointFor(p.id)}))}),openOverview});
- let lastSave=0;
+ window[config.apiName]=Object.freeze({getState:()=>({version:config.version,ready,moving,blocked,totalDistance,position:{...position},projectedFoot:projection.project(position),view:{...view},uiLayout:controlLayout.inspect(),selected,currentBookId:progress.currentBookId,currentLandmarkId:progress.currentLandmarkId,completedIds:progress.completedIds,joystick:joystick.getVector(),actor:traveller.inspect(),water:waterEffects?.inspect()??null,surface:terrain.sample(position.x,position.z,{radius:C.footRadius}),terrain:terrain.inspect(),occluders:occluders.map(o=>({id:o.id,foot:o.foot,depth:o.element.dataset.depth})),overviewOpen:overview.open,autoWalk:{active:Boolean(autoWalk),planning:autoPlanning,target:autoWalk?.target??null,index:autoWalk?.index??0,waypoints:autoWalk?.waypoints.length??0},landmarks:WISDOM_LANDMARKS.map(m=>({...m,access:logicalAccess(m.id),point:pointFor(m.id),pixel:projection.project(pointFor(m.id))})),portals:portals.map(p=>({...p,access:logicalAccess(p.id),point:pointFor(p.id)}))}),openOverview});
+ let lastSave=0,lastControlLayout=0;
  function tick(now){
   if(disposed||navigating)return;
   try{
    if(document.hidden){lastTime=0;frame=requestAnimationFrame(tick);return;}
    const modal=modalOpen();if(modal!==lastModalOpen){lastModalOpen=modal;updatePlace();}
    waterEffects?.setPaused(modal);
+   if(now-lastControlLayout>200){controlLayout.update();lastUIAt=-Infinity;placeLabels();lastControlLayout=now;}
    const dt=Math.min(.05,Math.max(0,lastTime?(now-lastTime)/1000:0));lastTime=now;let distance=0;const c=input();
    if(ready&&!modal&&c.magnitude>.001){
     if(autoWalk||autoPlanning)cancelAuto();

@@ -1,0 +1,1063 @@
+{
+  "result": "pass",
+  "date": "2026-12-02",
+  "baselineMainSHA": "d40cc82a49648a3b8b9193f02b6f55a69a7c1f2e",
+  "branch": "fix/region-edges-and-straight-exits",
+  "scope": [
+    "Effort east/west straight exits and Bamboo east straight exit; authored walkable floors align to new native PNGs",
+    "Strict covered regional camera and control avoidance; reproduce reported Wisdom arrival with actual emulated safe-area insets",
+    "Hide book count only on 2.5D regional and whole-world maps",
+    "Preserve actual incoming kitten yaw and optional version1 position yaw across reload/returns"
+  ],
+  "sourceSHA256": {
+    "game25D/arrival-facing.js": "56ae975e22dade23288718c7abd21184bd2c3950e9cbb3799c3fb3bc4f4e2c6b",
+    "game25D/bamboo/assets/bamboo-region-straight.png": "af2940d198d18aa22adf76437c3955202546ea85a331a365df9d94bf0b284887",
+    "game25D/bamboo/assets/bamboo-region-straight.prompt.txt": "5280e85d053241a1b06017499d33316d6b786e3d703b4433e441a6dc41a6790e",
+    "game25D/bamboo/assets/bamboo-region-straight.provenance.json": "ee452ac7cfe19ed49843a24258b47a6a1045d75081ed1e3309d9c61c8a83a34d",
+    "game25D/bamboo/bamboo.css": "285e38a16fdaccb274aa6a55e6d0156e107b8d2b4cd79e3250d7c2830d563753",
+    "game25D/bamboo/bamboo.js": "d1591492f807f5ae64ca980a9a1bec2c57b8e76105275d26809d766aa34a9065",
+    "game25D/bamboo/geography.js": "e87cf4efc5afd5f06c3f19843b51e064d1efcb9eec27224df5f0ae75387e88ca",
+    "game25D/bamboo/index.html": "b5bf19a290cb4ab88fd17630b25ac80000a55be05cb2ef887739ba88e98e9ed2",
+    "game25D/bamboo/occlusion.js": "fe27bbd7c6f7377b6bde9f1e9d0fa28d434659933252ba9c80b3b1d4aa45bd8b",
+    "game25D/bamboo/routes.js": "a6da95caddaee15387dcdd302715213f2bca7c7e5f14e88c0a44b8c48827294b",
+    "game25D/bamboo/terrain.js": "de0da6e0a752f54885f806910478f5d436661c9d5653b1eca6cda36bf1f05083",
+    "game25D/effort/assets/effort-plains-straight.png": "bb3b3e41da80e3aef0543b26370b36070b1d6e32c4091d25945092096e49e245",
+    "game25D/effort/assets/effort-plains-straight.prompt.txt": "9054ba585560b9ef2f6e27957429a2ac1212d4566cc15be16f166190b71adf22",
+    "game25D/effort/assets/effort-plains-straight.provenance.json": "2d588a0308e6a39ec88f2911298b3defff491cc12e1d8040131a2908197437d2",
+    "game25D/effort/effort.css": "8ed696d30b8c7e08c590e0ae7cd8736145feb29da0e83358a62f384418864dee",
+    "game25D/effort/effort.js": "b7d67a4d9261c168d1ae27ca2cf8c4252a99af5974ad9758949560095df824b6",
+    "game25D/effort/geography.js": "ebcc56fc4b0799577d452013a06648d9fc110b745458e19a7bb8fab02451e21c",
+    "game25D/effort/index.html": "0e0646536ee304b78e023c7f2131122344a1cbaae6c7a233b3b148ede9adc9e5",
+    "game25D/effort/occlusion.js": "82c3142230cc03063eadedaaa6aa911c67c8a010475bd41eb3d0fd6801a9b8e9",
+    "game25D/effort/routes.js": "080f133d27cee9a49858bc39a3268ac37204594245cb594acb181b466a9d2fd4",
+    "game25D/effort/terrain.js": "6b5c403fdd5136a6294bbf08757dadd466eba7cb6902dd7394704ee96c80742c",
+    "game25D/region-camera.js": "d45eddda569060ba4e6ef43e6077bb404d684464158903f179607b885f203891",
+    "game25D/region-controls-layout.js": "9ce395f3727325dc55fb14dfd00e243ca6e8b7f9c43c4df104c82ca0887ae08f",
+    "game25D/region-scene.js": "86097ed8300adeffffccc764ac29855fd611f93db49b1028358c8842eb0448eb",
+    "game25D/region.css": "7d2c6415162c6b1691b7cc20549e03a9f44df9ee8e57c4b9ffde8e2a90f3decb",
+    "game25D/regions.js": "17c92a3a9fd272f25167c2e51297d9cd95b30973019295684c9f86178902917e",
+    "game25D/water-shimmer.js": "d91c656c1dc29f3881c769d2cf0c7e3bd348ea0679a4c091238c9d08eaad5a70",
+    "game25D/wisdom/index.html": "7d669998d7d47e63964da3b31cf62f91babad02addb1e17771a4f5f70573293e",
+    "game25D/wisdom/routes.js": "8e14d28832d77b845481a46da166d14fe30d2d1e67d922080364bba77a98c03f",
+    "game25D/wisdom/wisdom.css": "0bde4c512de94fe289bdef0ae3384ddd848915870c681c9d7cae952c3d7b5ed6",
+    "game25D/wisdom/wisdom.js": "6a44eb0f6cd7dcc1a48bf2b10bb28e3ec1048eab9508e297776d95318968e69c",
+    "game25D/world/index.html": "15e1d39005373f2644d1721b948949b930e0491a6661f03e074f8120c2575ab2",
+    "game25D/world/world.css": "1c92562a653e3a05ff3506fdc1941f00ec882314927b88ddc55893ab30d1d1fb",
+    "game25D/world/world.js": "fe4bcdc06a3d922f2c7af716f5f5ac4d393ad4161cb9b1fd9bb22b5ac6026360"
+  },
+  "artwork": [
+    {
+      "path": "game25D/effort/assets/effort-plains-straight.png",
+      "native": [
+        1671,
+        941
+      ],
+      "sha256": "bb3b3e41da80e3aef0543b26370b36070b1d6e32c4091d25945092096e49e245",
+      "notice": "Imagegen localized redraw, not pixel-exact preservation. Old PNGs and provenance retained."
+    },
+    {
+      "path": "game25D/bamboo/assets/bamboo-region-straight.png",
+      "native": [
+        1672,
+        941
+      ],
+      "sha256": "af2940d198d18aa22adf76437c3955202546ea85a331a365df9d94bf0b284887",
+      "notice": "Imagegen localized redraw, not pixel-exact preservation. Old PNGs and provenance retained."
+    }
+  ],
+  "cpu": {
+    "camera": 18,
+    "controls": 53,
+    "facing": 39,
+    "finalSourceAndFacingAudit": 77,
+    "terrainAndWater": {
+      "result": "pass",
+      "base": "d40cc82a49648a3b8b9193f02b6f55a69a7c1f2e",
+      "method": "Read-only CPU terrain support, physical movement, real qualification/planner calls, native-art diagnostic comparison. No browser or device tests by this worker.",
+      "checks": {
+        "effortGeometry": {
+          "path": "/tmp/effort-straight-geometry-review.json",
+          "result": "pass",
+          "checks": 204,
+          "failures": []
+        },
+        "effortOcclusion": {
+          "path": "/tmp/effort-straight-occlusion-review.json",
+          "result": "pass",
+          "checks": 92,
+          "failures": []
+        },
+        "bambooAlignment": {
+          "path": "/tmp/bamboo-straight-alignment-review.json",
+          "result": "pass",
+          "checks": 75,
+          "failures": []
+        },
+        "bambooQualificationAndPlanner": {
+          "path": "/tmp/bamboo-straight-gates-planner-review.json",
+          "result": "pass",
+          "checks": 152,
+          "failures": []
+        },
+        "bambooFocused": {
+          "path": "/tmp/bamboo-straight-own-focused.json",
+          "result": "pass",
+          "checks": 34,
+          "failures": []
+        },
+        "water": {
+          "path": "/tmp/water-shimmer-straight-final-review.json",
+          "result": "pass",
+          "checks": 25,
+          "failures": []
+        }
+      },
+      "sourceSHA256": {
+        "game25D/effort/geography.js": "ebcc56fc4b0799577d452013a06648d9fc110b745458e19a7bb8fab02451e21c",
+        "game25D/effort/terrain.js": "6b5c403fdd5136a6294bbf08757dadd466eba7cb6902dd7394704ee96c80742c",
+        "game25D/effort/occlusion.js": "82c3142230cc03063eadedaaa6aa911c67c8a010475bd41eb3d0fd6801a9b8e9",
+        "game25D/effort/assets/effort-plains-straight.png": "bb3b3e41da80e3aef0543b26370b36070b1d6e32c4091d25945092096e49e245",
+        "game25D/bamboo/geography.js": "e87cf4efc5afd5f06c3f19843b51e064d1efcb9eec27224df5f0ae75387e88ca",
+        "game25D/bamboo/terrain.js": "de0da6e0a752f54885f806910478f5d436661c9d5653b1eca6cda36bf1f05083",
+        "game25D/bamboo/occlusion.js": "fe27bbd7c6f7377b6bde9f1e9d0fa28d434659933252ba9c80b3b1d4aa45bd8b",
+        "game25D/bamboo/assets/bamboo-region-straight.png": "af2940d198d18aa22adf76437c3955202546ea85a331a365df9d94bf0b284887",
+        "game25D/water-shimmer.js": "d91c656c1dc29f3881c769d2cf0c7e3bd348ea0679a4c091238c9d08eaad5a70",
+        "game25D/water-shimmer.css": "1efe4295e750a23cda5aa266a53248434a827fa7398deafa24d49ceb89402fe5"
+      },
+      "effort": {
+        "nativeSize": [
+          1671,
+          941
+        ],
+        "logicalSize": [
+          2088.75,
+          1176.25
+        ],
+        "portalBambooNative": {
+          "point": [
+            1580,
+            405
+          ],
+          "arrival": [
+            1430,
+            395
+          ]
+        },
+        "portalDesertNative": {
+          "point": [
+            100,
+            288
+          ],
+          "arrival": [
+            260,
+            332
+          ],
+          "available": false
+        },
+        "mainChange": "Eastern/western painted floor outer contours and monotonic main route; other34 floors,7 routes,2 landmarks,8 solids and height profiles are structurally exact to baseline.",
+        "masks": {
+          "count": 61,
+          "allRecordsExact": true,
+          "checkedOnNewPainting": true
+        },
+        "diagnostics": [
+          "/tmp/effort-straight-alignment/exit-grid.png",
+          "/tmp/effort-straight-alignment/water-new-art-review.png",
+          "/tmp/effort-straight-alignment/occlusion-new-art-review.png",
+          "/tmp/effort-straight-alignment/water-color-placement-review.json"
+        ]
+      },
+      "bamboo": {
+        "nativeSize": [
+          1672,
+          941
+        ],
+        "logicalSize": [
+          2090,
+          1176.25
+        ],
+        "portalWisdomNative": {
+          "point": [
+            1585,
+            670
+          ],
+          "arrival": [
+            1430,
+            635
+          ]
+        },
+        "portalEffortNative": {
+          "point": [
+            50,
+            353
+          ],
+          "arrival": [
+            230,
+            366
+          ],
+          "exactBaseline": true
+        },
+        "protectedHeightAndNormals": {
+          "samples": 3060,
+          "totalOriginalSamples": 3288,
+          "explicitEditedEasternJoin": {
+            "xGreaterThan": 1100,
+            "yGreaterThan": 540
+          },
+          "maxHeight": 0,
+          "maxNormal": 0
+        },
+        "editedEastJoinHeightAndNormals": {
+          "samples": 228,
+          "changedSamples": 194,
+          "maxHeight": 0.01865464208435702,
+          "maxNormal": 0.1464227010878484,
+          "reason": "Actual wide east-road joins were re-triangulated; no claim these local heights are identical."
+        },
+        "preservedRecords": "All4 POIs, nonmain floor/routes, original height profiles, all7 solids, western portal and mainroute nodes5 onward.",
+        "masks": {
+          "count": 14,
+          "allRecordsExact": true,
+          "checkedOnNewPainting": true
+        },
+        "diagnostics": [
+          "/tmp/bamboo-straight-alignment/final-east-road-on-new-art.png",
+          "/tmp/bamboo-straight-alignment/masks-and-water-new-art-review.png",
+          "/tmp/bamboo-straight-alignment/all-water-new-art-review.png",
+          "/tmp/bamboo-straight-alignment/water-color-placement-review.json"
+        ]
+      },
+      "water": {
+        "counts": {
+          "wisdom": 71,
+          "bamboo": 55,
+          "effort": 60
+        },
+        "originalPositionsAndAreasByteEquivalentStructuredRecords": {
+          "wisdom": {
+            "positions": true,
+            "areas": true
+          },
+          "bamboo": {
+            "positions": true,
+            "areas": true
+          },
+          "effort": {
+            "positions": true,
+            "areas": true
+          }
+        },
+        "cssBytesUnchanged": true,
+        "stylesheetQueryRetained": "effort-plains-1",
+        "moduleChange": "Only Effort width metadata1672→1671. Bamboo remains1672.",
+        "nativePaintingComparison": "All55 Bamboo and60 Effort maximum glint rectangles manually examined on new painting diagnostics; RGB ROI heuristic flagged0 possible water-to-land transitions in each. This is separate from mathematical polygon checks."
+      },
+      "honestyAndLimits": {
+        "imagegenInteriorPixelsClaimedIdentical": false,
+        "newBambooMeanAbsoluteRGBDifference": 14.624958898792727,
+        "allBambooPhysicalHeightSamplesClaimedIdentical": false,
+        "gpuOrBrowserExecuted": false,
+        "physicalSafariExecuted": false,
+        "durableProgressWrites": false,
+        "commitMade": false
+      },
+      "initialDiagnosticsRetained": [
+        "/tmp/effort-straight-alignment/initial-wide-grid-diagnostic.json",
+        "/tmp/bamboo-straight-alignment/initial-grid-and-join-diagnostic.json",
+        "/tmp/bamboo-straight-alignment/grid-fixed-east-join-diagnostic.json"
+      ]
+    },
+    "integrationReview": {
+      "result": "pass",
+      "scope": "Read-only source integration review; existing 18 camera and 53 control CPU checks rerun after the two narrow fixes. No browser, GPU, Safari, or physical device claim. No product source edits. Artwork alignment remains outside this review.",
+      "checks": [
+        {
+          "name": "nonpositive viewport returns before mutating previous view",
+          "result": "pass"
+        },
+        {
+          "name": "existing 200ms layout cadence invalidates UI rect cache and places labels",
+          "result": "pass"
+        },
+        {
+          "name": "counter hide keeps settings sibling visible",
+          "result": "pass",
+          "evidence": "play/game-shell.js:28 appends settingsButton outside hud; game25D/region.css:20 and world/world.css:17 hide only .game-hud"
+        },
+        {
+          "name": "existing 2D and 3D game sources unchanged",
+          "result": "pass",
+          "modifiedFiles": []
+        }
+      ],
+      "reports": {
+        "camera": {
+          "result": "pass",
+          "checks": 18,
+          "report": "/tmp/region-camera-review.json"
+        },
+        "controls": {
+          "result": "pass",
+          "checks": 53,
+          "report": "/tmp/region-controls-layout-review.json"
+        }
+      },
+      "sourceSHA256": {
+        "game25D/region-scene.js": "86097ed8300adeffffccc764ac29855fd611f93db49b1028358c8842eb0448eb",
+        "game25D/region-camera.js": "d45eddda569060ba4e6ef43e6077bb404d684464158903f179607b885f203891",
+        "game25D/region-controls-layout.js": "9ce395f3727325dc55fb14dfd00e243ca6e8b7f9c43c4df104c82ca0887ae08f",
+        "game25D/region.css": "7d2c6415162c6b1691b7cc20549e03a9f44df9ee8e57c4b9ffde8e2a90f3decb",
+        "game25D/world/world.css": "1c92562a653e3a05ff3506fdc1941f00ec882314927b88ddc55893ab30d1d1fb"
+      },
+      "findingsRemaining": []
+    }
+  },
+  "chromium": {
+    "result": "pass",
+    "observations": 82,
+    "sourceStable": true,
+    "errors": [],
+    "httpErrors": [],
+    "viewports": [
+      [
+        375,
+        667
+      ],
+      [
+        844,
+        390
+      ],
+      [
+        1180,
+        820
+      ],
+      [
+        2048,
+        945
+      ]
+    ],
+    "safeArea": {
+      "viewport": [
+        844,
+        390
+      ],
+      "left": 59,
+      "right": 59,
+      "bottom": 21,
+      "method": "Actual CDP emulated env(safe-area-inset-*) override, not approximate screen-size assertion"
+    },
+    "artifact": "/workspace/artifacts/sutrazen-region-continuity-release/chromium/validation.json",
+    "cases": [
+      {
+        "name": "cover-and-avatar-clear-wisdom-entry-375x667",
+        "region": "wisdom",
+        "viewport": [
+          375,
+          667
+        ],
+        "fixture": "entry"
+      },
+      {
+        "name": "cover-and-avatar-clear-wisdom-entry-844x390",
+        "region": "wisdom",
+        "viewport": [
+          844,
+          390
+        ],
+        "fixture": "entry"
+      },
+      {
+        "name": "cover-and-avatar-clear-wisdom-entry-1180x820",
+        "region": "wisdom",
+        "viewport": [
+          1180,
+          820
+        ],
+        "fixture": "entry"
+      },
+      {
+        "name": "cover-and-avatar-clear-wisdom-entry-2048x945",
+        "region": "wisdom",
+        "viewport": [
+          2048,
+          945
+        ],
+        "fixture": "entry"
+      },
+      {
+        "name": "cover-and-avatar-clear-wisdom-left-375x667",
+        "region": "wisdom",
+        "viewport": [
+          375,
+          667
+        ],
+        "fixture": "left"
+      },
+      {
+        "name": "cover-and-avatar-clear-wisdom-left-844x390",
+        "region": "wisdom",
+        "viewport": [
+          844,
+          390
+        ],
+        "fixture": "left"
+      },
+      {
+        "name": "cover-and-avatar-clear-wisdom-left-1180x820",
+        "region": "wisdom",
+        "viewport": [
+          1180,
+          820
+        ],
+        "fixture": "left"
+      },
+      {
+        "name": "cover-and-avatar-clear-wisdom-left-2048x945",
+        "region": "wisdom",
+        "viewport": [
+          2048,
+          945
+        ],
+        "fixture": "left"
+      },
+      {
+        "name": "cover-and-avatar-clear-wisdom-right-375x667",
+        "region": "wisdom",
+        "viewport": [
+          375,
+          667
+        ],
+        "fixture": "right"
+      },
+      {
+        "name": "cover-and-avatar-clear-wisdom-right-844x390",
+        "region": "wisdom",
+        "viewport": [
+          844,
+          390
+        ],
+        "fixture": "right"
+      },
+      {
+        "name": "cover-and-avatar-clear-wisdom-right-1180x820",
+        "region": "wisdom",
+        "viewport": [
+          1180,
+          820
+        ],
+        "fixture": "right"
+      },
+      {
+        "name": "cover-and-avatar-clear-wisdom-right-2048x945",
+        "region": "wisdom",
+        "viewport": [
+          2048,
+          945
+        ],
+        "fixture": "right"
+      },
+      {
+        "name": "cover-and-avatar-clear-wisdom-top-375x667",
+        "region": "wisdom",
+        "viewport": [
+          375,
+          667
+        ],
+        "fixture": "top"
+      },
+      {
+        "name": "cover-and-avatar-clear-wisdom-top-844x390",
+        "region": "wisdom",
+        "viewport": [
+          844,
+          390
+        ],
+        "fixture": "top"
+      },
+      {
+        "name": "cover-and-avatar-clear-wisdom-top-1180x820",
+        "region": "wisdom",
+        "viewport": [
+          1180,
+          820
+        ],
+        "fixture": "top"
+      },
+      {
+        "name": "cover-and-avatar-clear-wisdom-top-2048x945",
+        "region": "wisdom",
+        "viewport": [
+          2048,
+          945
+        ],
+        "fixture": "top"
+      },
+      {
+        "name": "cover-and-avatar-clear-wisdom-bottom-375x667",
+        "region": "wisdom",
+        "viewport": [
+          375,
+          667
+        ],
+        "fixture": "bottom"
+      },
+      {
+        "name": "cover-and-avatar-clear-wisdom-bottom-844x390",
+        "region": "wisdom",
+        "viewport": [
+          844,
+          390
+        ],
+        "fixture": "bottom"
+      },
+      {
+        "name": "cover-and-avatar-clear-wisdom-bottom-1180x820",
+        "region": "wisdom",
+        "viewport": [
+          1180,
+          820
+        ],
+        "fixture": "bottom"
+      },
+      {
+        "name": "cover-and-avatar-clear-wisdom-bottom-2048x945",
+        "region": "wisdom",
+        "viewport": [
+          2048,
+          945
+        ],
+        "fixture": "bottom"
+      },
+      {
+        "name": "cover-and-avatar-clear-wisdom-near-375x667",
+        "region": "wisdom",
+        "viewport": [
+          375,
+          667
+        ],
+        "fixture": "near"
+      },
+      {
+        "name": "cover-and-avatar-clear-wisdom-near-844x390",
+        "region": "wisdom",
+        "viewport": [
+          844,
+          390
+        ],
+        "fixture": "near"
+      },
+      {
+        "name": "near-action-retains-original-eligibility-wisdom"
+      },
+      {
+        "name": "existing-water-still-naturally-animates-wisdom"
+      },
+      {
+        "name": "cover-and-avatar-clear-bamboo-entry-375x667",
+        "region": "bamboo",
+        "viewport": [
+          375,
+          667
+        ],
+        "fixture": "entry"
+      },
+      {
+        "name": "cover-and-avatar-clear-bamboo-entry-844x390",
+        "region": "bamboo",
+        "viewport": [
+          844,
+          390
+        ],
+        "fixture": "entry"
+      },
+      {
+        "name": "cover-and-avatar-clear-bamboo-entry-1180x820",
+        "region": "bamboo",
+        "viewport": [
+          1180,
+          820
+        ],
+        "fixture": "entry"
+      },
+      {
+        "name": "cover-and-avatar-clear-bamboo-entry-2048x945",
+        "region": "bamboo",
+        "viewport": [
+          2048,
+          945
+        ],
+        "fixture": "entry"
+      },
+      {
+        "name": "cover-and-avatar-clear-bamboo-left-375x667",
+        "region": "bamboo",
+        "viewport": [
+          375,
+          667
+        ],
+        "fixture": "left"
+      },
+      {
+        "name": "cover-and-avatar-clear-bamboo-left-844x390",
+        "region": "bamboo",
+        "viewport": [
+          844,
+          390
+        ],
+        "fixture": "left"
+      },
+      {
+        "name": "cover-and-avatar-clear-bamboo-left-1180x820",
+        "region": "bamboo",
+        "viewport": [
+          1180,
+          820
+        ],
+        "fixture": "left"
+      },
+      {
+        "name": "cover-and-avatar-clear-bamboo-left-2048x945",
+        "region": "bamboo",
+        "viewport": [
+          2048,
+          945
+        ],
+        "fixture": "left"
+      },
+      {
+        "name": "cover-and-avatar-clear-bamboo-right-375x667",
+        "region": "bamboo",
+        "viewport": [
+          375,
+          667
+        ],
+        "fixture": "right"
+      },
+      {
+        "name": "cover-and-avatar-clear-bamboo-right-844x390",
+        "region": "bamboo",
+        "viewport": [
+          844,
+          390
+        ],
+        "fixture": "right"
+      },
+      {
+        "name": "cover-and-avatar-clear-bamboo-right-1180x820",
+        "region": "bamboo",
+        "viewport": [
+          1180,
+          820
+        ],
+        "fixture": "right"
+      },
+      {
+        "name": "cover-and-avatar-clear-bamboo-right-2048x945",
+        "region": "bamboo",
+        "viewport": [
+          2048,
+          945
+        ],
+        "fixture": "right"
+      },
+      {
+        "name": "cover-and-avatar-clear-bamboo-top-375x667",
+        "region": "bamboo",
+        "viewport": [
+          375,
+          667
+        ],
+        "fixture": "top"
+      },
+      {
+        "name": "cover-and-avatar-clear-bamboo-top-844x390",
+        "region": "bamboo",
+        "viewport": [
+          844,
+          390
+        ],
+        "fixture": "top"
+      },
+      {
+        "name": "cover-and-avatar-clear-bamboo-top-1180x820",
+        "region": "bamboo",
+        "viewport": [
+          1180,
+          820
+        ],
+        "fixture": "top"
+      },
+      {
+        "name": "cover-and-avatar-clear-bamboo-top-2048x945",
+        "region": "bamboo",
+        "viewport": [
+          2048,
+          945
+        ],
+        "fixture": "top"
+      },
+      {
+        "name": "cover-and-avatar-clear-bamboo-bottom-375x667",
+        "region": "bamboo",
+        "viewport": [
+          375,
+          667
+        ],
+        "fixture": "bottom"
+      },
+      {
+        "name": "cover-and-avatar-clear-bamboo-bottom-844x390",
+        "region": "bamboo",
+        "viewport": [
+          844,
+          390
+        ],
+        "fixture": "bottom"
+      },
+      {
+        "name": "cover-and-avatar-clear-bamboo-bottom-1180x820",
+        "region": "bamboo",
+        "viewport": [
+          1180,
+          820
+        ],
+        "fixture": "bottom"
+      },
+      {
+        "name": "cover-and-avatar-clear-bamboo-bottom-2048x945",
+        "region": "bamboo",
+        "viewport": [
+          2048,
+          945
+        ],
+        "fixture": "bottom"
+      },
+      {
+        "name": "cover-and-avatar-clear-bamboo-near-375x667",
+        "region": "bamboo",
+        "viewport": [
+          375,
+          667
+        ],
+        "fixture": "near"
+      },
+      {
+        "name": "cover-and-avatar-clear-bamboo-near-844x390",
+        "region": "bamboo",
+        "viewport": [
+          844,
+          390
+        ],
+        "fixture": "near"
+      },
+      {
+        "name": "near-action-retains-original-eligibility-bamboo"
+      },
+      {
+        "name": "existing-water-still-naturally-animates-bamboo"
+      },
+      {
+        "name": "cover-and-avatar-clear-effort-entry-375x667",
+        "region": "effort",
+        "viewport": [
+          375,
+          667
+        ],
+        "fixture": "entry"
+      },
+      {
+        "name": "cover-and-avatar-clear-effort-entry-844x390",
+        "region": "effort",
+        "viewport": [
+          844,
+          390
+        ],
+        "fixture": "entry"
+      },
+      {
+        "name": "cover-and-avatar-clear-effort-entry-1180x820",
+        "region": "effort",
+        "viewport": [
+          1180,
+          820
+        ],
+        "fixture": "entry"
+      },
+      {
+        "name": "cover-and-avatar-clear-effort-entry-2048x945",
+        "region": "effort",
+        "viewport": [
+          2048,
+          945
+        ],
+        "fixture": "entry"
+      },
+      {
+        "name": "cover-and-avatar-clear-effort-left-375x667",
+        "region": "effort",
+        "viewport": [
+          375,
+          667
+        ],
+        "fixture": "left"
+      },
+      {
+        "name": "cover-and-avatar-clear-effort-left-844x390",
+        "region": "effort",
+        "viewport": [
+          844,
+          390
+        ],
+        "fixture": "left"
+      },
+      {
+        "name": "cover-and-avatar-clear-effort-left-1180x820",
+        "region": "effort",
+        "viewport": [
+          1180,
+          820
+        ],
+        "fixture": "left"
+      },
+      {
+        "name": "cover-and-avatar-clear-effort-left-2048x945",
+        "region": "effort",
+        "viewport": [
+          2048,
+          945
+        ],
+        "fixture": "left"
+      },
+      {
+        "name": "cover-and-avatar-clear-effort-right-375x667",
+        "region": "effort",
+        "viewport": [
+          375,
+          667
+        ],
+        "fixture": "right"
+      },
+      {
+        "name": "cover-and-avatar-clear-effort-right-844x390",
+        "region": "effort",
+        "viewport": [
+          844,
+          390
+        ],
+        "fixture": "right"
+      },
+      {
+        "name": "cover-and-avatar-clear-effort-right-1180x820",
+        "region": "effort",
+        "viewport": [
+          1180,
+          820
+        ],
+        "fixture": "right"
+      },
+      {
+        "name": "cover-and-avatar-clear-effort-right-2048x945",
+        "region": "effort",
+        "viewport": [
+          2048,
+          945
+        ],
+        "fixture": "right"
+      },
+      {
+        "name": "cover-and-avatar-clear-effort-top-375x667",
+        "region": "effort",
+        "viewport": [
+          375,
+          667
+        ],
+        "fixture": "top"
+      },
+      {
+        "name": "cover-and-avatar-clear-effort-top-844x390",
+        "region": "effort",
+        "viewport": [
+          844,
+          390
+        ],
+        "fixture": "top"
+      },
+      {
+        "name": "cover-and-avatar-clear-effort-top-1180x820",
+        "region": "effort",
+        "viewport": [
+          1180,
+          820
+        ],
+        "fixture": "top"
+      },
+      {
+        "name": "cover-and-avatar-clear-effort-top-2048x945",
+        "region": "effort",
+        "viewport": [
+          2048,
+          945
+        ],
+        "fixture": "top"
+      },
+      {
+        "name": "cover-and-avatar-clear-effort-bottom-375x667",
+        "region": "effort",
+        "viewport": [
+          375,
+          667
+        ],
+        "fixture": "bottom"
+      },
+      {
+        "name": "cover-and-avatar-clear-effort-bottom-844x390",
+        "region": "effort",
+        "viewport": [
+          844,
+          390
+        ],
+        "fixture": "bottom"
+      },
+      {
+        "name": "cover-and-avatar-clear-effort-bottom-1180x820",
+        "region": "effort",
+        "viewport": [
+          1180,
+          820
+        ],
+        "fixture": "bottom"
+      },
+      {
+        "name": "cover-and-avatar-clear-effort-bottom-2048x945",
+        "region": "effort",
+        "viewport": [
+          2048,
+          945
+        ],
+        "fixture": "bottom"
+      },
+      {
+        "name": "cover-and-avatar-clear-effort-near-375x667",
+        "region": "effort",
+        "viewport": [
+          375,
+          667
+        ],
+        "fixture": "near"
+      },
+      {
+        "name": "cover-and-avatar-clear-effort-near-844x390",
+        "region": "effort",
+        "viewport": [
+          844,
+          390
+        ],
+        "fixture": "near"
+      },
+      {
+        "name": "near-action-retains-original-eligibility-effort"
+      },
+      {
+        "name": "existing-water-still-naturally-animates-effort"
+      },
+      {
+        "name": "cover-and-avatar-clear-wisdom-reported-bamboo-arrival-375x667",
+        "region": "wisdom",
+        "viewport": [
+          375,
+          667
+        ],
+        "fixture": "reported-bamboo-arrival"
+      },
+      {
+        "name": "cover-and-avatar-clear-wisdom-reported-bamboo-arrival-844x390",
+        "region": "wisdom",
+        "viewport": [
+          844,
+          390
+        ],
+        "fixture": "reported-bamboo-arrival"
+      },
+      {
+        "name": "cover-and-avatar-clear-wisdom-reported-bamboo-arrival-1024x473",
+        "region": "wisdom",
+        "viewport": [
+          1024,
+          473
+        ],
+        "fixture": "reported-bamboo-arrival"
+      },
+      {
+        "name": "cover-and-avatar-clear-wisdom-reported-bamboo-arrival-2048x945",
+        "region": "wisdom",
+        "viewport": [
+          2048,
+          945
+        ],
+        "fixture": "reported-bamboo-arrival"
+      },
+      {
+        "name": "cover-and-avatar-clear-wisdom-reported-safe-area-844x390",
+        "region": "wisdom",
+        "viewport": [
+          844,
+          390
+        ],
+        "fixture": "reported-safe-area"
+      },
+      {
+        "name": "actual-env-safe-area-insets-emulated"
+      },
+      {
+        "name": "incoming-bamboo-from-wisdom-prefix0",
+        "yaw": -1.8742687010144654
+      },
+      {
+        "name": "incoming-effort-from-bamboo-prefix7",
+        "yaw": -1.6609918440050295
+      },
+      {
+        "name": "incoming-effort-from-bamboo-prefix14",
+        "yaw": -1.6609918440050295
+      },
+      {
+        "name": "yaw-reload-keeps-foot-and-heading"
+      }
+    ]
+  },
+  "nativeWebKit": {
+    "result": "pass",
+    "observations": 20,
+    "sourceStable": true,
+    "browserClosed": true,
+    "strategy": "none; strict new timeOrigin and intended pathname checks",
+    "transport": "Local HTTP in native Linux WebKitGTK; not a production HTTPS claim",
+    "actualOperations": [
+      "Trusted overview click and actual walking Wisdom→Bamboo, Bamboo→Effort",
+      "Upper-left incoming yaw; original optional position yaw kept after actual reload",
+      "Native analogue joystick pointer input, visible gait and release",
+      "Phone controls, settings icon and hidden counter",
+      "City and shelf return to the same actual Effort position",
+      "Automatic walk to Right Effort; explicit click enters original /right-effort/book/ and original collection bridge without awarding completion"
+    ],
+    "rawLabelNote": "Two reused helper case names say same-bamboo-position; their assertions and ready region actually check Effort. Verbatim raw evidence retained.",
+    "artifact": "/workspace/artifacts/sutrazen-region-continuity-release/native-webkit/validation.json"
+  },
+  "preserved": {
+    "sourceAudit": "/workspace/artifacts/sutrazen-region-continuity-release/region-continuity-source-review.json",
+    "protectedTrackedFiles": 483,
+    "criticalByteComparisons": 18,
+    "sharedSingletonQueryURLs": "unchanged",
+    "waterStylesheetURL": "effort-plains-1 intentionally retained; CSS bytes unchanged",
+    "originalReadersDialogueAudioPWAActor": "unchanged"
+  },
+  "limitations": [
+    "Chromium touch/viewport emulation and Linux WebKitGTK are not physical iPad/iPhone Safari or installed PWA tests.",
+    "No device FPS or battery claim.",
+    "Native browser fixtures seed isolated original validated route-prefix saves; walking/reading tests do not claim a complete normal playthrough.",
+    "Camera fully covers exploration viewport; complete composition remains in the overview.",
+    "New Bamboo eastern seam intentionally has local height changes; protected 3060 samples are exact, remaining 228 seam samples checked separately.",
+    "Sand Sea is only a separate concept, not a shipped playable region."
+  ],
+  "release": "Exact managed Pages merge SHA and published normal-TLS proof recorded separately in release PR and artifact release-proof.json."
+}

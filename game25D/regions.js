@@ -1,9 +1,9 @@
 // Regional scenery and walking convenience only. No book/story completion writes.
-import {WISDOM_LANDMARKS} from './wisdom/routes.js?v=effort-plains-1';
-import {BAMBOO_LANDMARKS, BAMBOO_BOOK_IDS} from './bamboo/routes.js?v=effort-plains-1';
-import {EFFORT_LANDMARKS, EFFORT_BOOK_IDS} from './effort/routes.js?v=effort-plains-1';
+import {WISDOM_LANDMARKS} from './wisdom/routes.js?v=region-continuity-1';
+import {BAMBOO_LANDMARKS, BAMBOO_BOOK_IDS} from './bamboo/routes.js?v=region-continuity-1';
+import {EFFORT_LANDMARKS, EFFORT_BOOK_IDS} from './effort/routes.js?v=region-continuity-1';
 
-export const REGION_WORLD_URL = new URL('./world/?v=effort-plains-1&view=world', import.meta.url).href;
+export const REGION_WORLD_URL = new URL('./world/?v=region-continuity-1&view=world', import.meta.url).href;
 export const REGION_VISIT_KEY = 'sutrazen.play.painted-region.v1';
 const definitions = Object.freeze({
   wisdom:Object.freeze({title:'智慧王都', landmarks:WISDOM_LANDMARKS, neighbours:['bamboo']}),
@@ -23,7 +23,7 @@ export function regionForBook(bookId) {
 
 export function getRegionURL(id, options = {}) {
   if (!known(id)) throw new TypeError('Unknown painted region.');
-  const url = new URL('./'+id+'/?v=effort-plains-1',import.meta.url);
+  const url = new URL('./'+id+'/?v=region-continuity-1',import.meta.url);
   if (definitions[id].landmarks.some(m => m.id === options.landmark)) url.searchParams.set('landmark',options.landmark);
   if (definitions[id].neighbours.includes(options.entry)) {
     url.searchParams.set('entry',options.entry);
