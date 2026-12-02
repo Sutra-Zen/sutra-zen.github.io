@@ -21,18 +21,31 @@ function atDistance(path,d){
  return copy(path.points.at(-1));
 }
 
-export function createRegionFerry({host,scene,terrain,boatURL,reducedMotion=globalThis.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches??false}={}){
+export function createRegionFerry({host,scene,terrain,boatURL,appearance,reducedMotion=globalThis.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches??false}={}){
  if(!host?.append||!host.ownerDocument?.createElement||typeof terrain?.ferryAccess!=='function'||typeof terrain?.isWalkable!=='function'||typeof terrain?.bankForPoint!=='function')throw new TypeError('A ferry requires its scene host and authored shore access.');
  const P=scene?.projection,S=scene?.sourceScale??1,R=scene?.footRadius??.2;
  if(!P||![P.origin?.x,P.origin?.y,P.pixelsPerWorldUnit,P.pitch,S,R].every(Number.isFinite)||P.pixelsPerWorldUnit<=0||S<=0||R<0||P.pitch<=0||P.pitch>=Math.PI/2)throw new TypeError('A ferry requires a finite painted projection.');
- const sin=Math.sin(P.pitch),cos=Math.cos(P.pitch),width=110*S,height=width*2/3,anchorY=1008/1024;
+ const custom=appearance!==undefined;
+ if(custom&&(!appearance||typeof appearance!=='object'||Array.isArray(appearance)||![Object.prototype,null].includes(Object.getPrototypeOf(appearance))||Reflect.ownKeys(appearance).some(k=>!['widthNative','aspectRatio','anchorY'].includes(k))))throw new TypeError('Ferry appearance must contain only widthNative, aspectRatio and anchorY.');
+ const own=(key,fallback)=>custom&&Object.hasOwn(appearance,key)?appearance[key]:fallback;
+ const widthNative=own('widthNative',110),aspectRatio=own('aspectRatio',custom?'natural':1.5),anchorY=own('anchorY',1008/1024),naturalAspect=aspectRatio==='natural';
+ if(!Number.isFinite(widthNative)||widthNative<=0||!Number.isFinite(anchorY)||anchorY<=0||anchorY>1||(!naturalAspect&&(!Number.isFinite(aspectRatio)||aspectRatio<=0)))throw new TypeError('Ferry appearance requires positive finite dimensions and a normalized bottom anchor.');
+ const sin=Math.sin(P.pitch),cos=Math.cos(P.pitch),width=widthNative*S;let height=custom?width/(naturalAspect?1.5:aspectRatio):width*2/3;
+ const padding=(h=height)=>2*S+(reducedMotion?0:.65*S+(width/2+h)*Math.sin(.45*Math.PI/180));
+ const measuredFootprint=(h=height)=>({halfWidth:(width/2+padding(h))/P.pixelsPerWorldUnit,height:(h*anchorY+padding(h))/P.pixelsPerWorldUnit,bottom:(h*(1-anchorY)+padding(h))/P.pixelsPerWorldUnit});
+ const finiteSize=(h=height)=>Number.isFinite(width)&&width>0&&Number.isFinite(h)&&h>0&&Object.values(measuredFootprint(h)).every(v=>Number.isFinite(v)&&v>=0);
+ if(!finiteSize())throw new TypeError('Ferry appearance exceeds finite scene dimensions.');
  const project=p=>({x:P.origin.x+p.x*P.pixelsPerWorldUnit,y:P.origin.y+(p.z*sin-p.y*cos)*P.pixelsPerWorldUnit});
  const image=host.ownerDocument.createElement('img');
  image.className='region-ferry';image.dataset.regionFerry='';image.alt='';image.setAttribute('aria-hidden','true');image.draggable=false;image.hidden=true;
  Object.assign(image.style,{position:'absolute',left:'0px',top:'0px',width:width+'px',height:height+'px',pointerEvents:'none',zIndex:'2',transformOrigin:'50% '+anchorY*100+'%',filter:'drop-shadow(0 2px 2px #16465335)'});
  image.src=String(boatURL||new URL('../play/visual-v2/assets/kitten-rowboat-concept.png',import.meta.url));host.append(image);
  let disposed=false,imageReady=false,imageFailed=false,ride=null,last=null,completedTrips=0,lastRejection=null;
- const ready=Promise.resolve().then(()=>typeof image.decode==='function'?image.decode():image.complete&&image.naturalWidth>0?undefined:Promise.reject(new Error('Ferry image decoding is unavailable.'))).then(()=>{imageReady=!disposed;return imageReady;},()=>{imageFailed=true;return false;});
+ const ready=Promise.resolve().then(()=>typeof image.decode==='function'?image.decode():image.complete&&image.naturalWidth>0?undefined:Promise.reject(new Error('Ferry image decoding is unavailable.'))).then(()=>{
+  if(disposed)return false;
+  if(naturalAspect){const w=image.naturalWidth,h=image.naturalHeight;if(!Number.isFinite(w)||w<=0||!Number.isFinite(h)||h<=0){imageFailed=true;return false;}const decodedHeight=width/(w/h);if(!finiteSize(decodedHeight)){imageFailed=true;return false;}height=decodedHeight;image.style.height=height+'px';}
+  imageReady=true;return true;
+ },()=>{imageFailed=true;return false;});
  const validDry=p=>{try{return Boolean(p&&terrain.isWalkable(p.x,p.z,R));}catch{return false;}};
  const bank=p=>{try{return terrain.bankForPoint(p);}catch{return null;}};
  const reject=reason=>{lastRejection=reason;return false;};
@@ -79,6 +92,9 @@ export function createRegionFerry({host,scene,terrain,boatURL,reducedMotion=glob
   const r=ride;r.position=copy(r.checkpoint);r.cancelled=true;last={...r};ride=null;image.hidden=true;return{...snapshot(last,false),position:copy(r.checkpoint)};
  }
  function dispose(){if(disposed)return;cancel();disposed=true;imageReady=false;image.hidden=true;image.removeAttribute('src');image.remove();}
- return Object.freeze({ready,start,step,cancel,dispose,getState:()=>snapshot(ride||last),get active(){return Boolean(ride);},get boardingCheckpoint(){return copy(ride?.checkpoint);},
-  footprint:Object.freeze({halfWidth:width/2/P.pixelsPerWorldUnit,height:height*anchorY/P.pixelsPerWorldUnit,bottom:2*S/P.pixelsPerWorldUnit}),element:image});
+ // Omitted appearance retains the original sprite and footprint exactly.
+ // Custom dimensions can be resolved by decoding; getters keep this stable
+ // readonly footprint current, including the complete image and bob/roll.
+ const footprint=custom?Object.freeze({get halfWidth(){return measuredFootprint().halfWidth;},get height(){return measuredFootprint().height;},get bottom(){return measuredFootprint().bottom;}}):Object.freeze({halfWidth:width/2/P.pixelsPerWorldUnit,height:height*anchorY/P.pixelsPerWorldUnit,bottom:2*S/P.pixelsPerWorldUnit});
+ return Object.freeze({ready,start,step,cancel,dispose,getState:()=>snapshot(ride||last),get active(){return Boolean(ride);},get boardingCheckpoint(){return copy(ride?.checkpoint);},footprint,element:image});
 }

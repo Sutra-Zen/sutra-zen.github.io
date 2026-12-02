@@ -1,6 +1,6 @@
-// Native production contours. Only the mirror feet are physical obstacles;
-// these curved glass/frame silhouettes control paint order, never walking.
-import {SANDSEA_SCENE,sandseaHeightAtNativeY} from './geography.js?v=faith-fjord-1';
+// Native production contours control paint order. Geography separately
+// protects mirror display setbacks so feet cannot enter behind clipped glass.
+import {SANDSEA_SCENE,sandseaHeightAtNativeY} from './geography.js?v=peninsula-journey-1';
 export const SANDSEA_OCCLUSION_SPACE=Object.freeze({width:SANDSEA_SCENE.width,height:SANDSEA_SCENE.height,sourceScale:SANDSEA_SCENE.sourceScale,...SANDSEA_SCENE.projection});
 const S=SANDSEA_SCENE.sourceScale;
 const area=p=>p.reduce((sum,a,i)=>{const b=p[(i+1)%p.length];return sum+a[0]*b[1]-b[0]*a[1];},0);

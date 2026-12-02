@@ -1,4 +1,4 @@
-import {WISDOM_GEOGRAPHY,WISDOM_SCENE} from './geography.js?v=wide-paths-1';
+import {WISDOM_GEOGRAPHY,WISDOM_SCENE} from './geography.js?v=peninsula-journey-1';
 import {createFloorGeometry,insidePolygon} from './floor-geometry.js?v=wide-paths-1';
 export {WISDOM_GEOGRAPHY,WISDOM_SCENE};
 const G=WISDOM_GEOGRAPHY,geometry=createFloorGeometry(G),{base,surfaces,solids,physicalAt,heightAt,project,pixelToWorld,pixelAtHeight,foot}=geometry,EPS=1e-8;
@@ -27,7 +27,7 @@ export function createWisdomTerrain({isRegionOpen=()=>true}={}){
   return finish();
  }
  function landmarkAccess(id){const m=G.landmarks.find(m=>m.id===id);if(!m)return null;const anchor=pixelAtHeight(m.pixel,m.height),interaction=nearestWalkable(foot({...m.pixel,height:m.height}),{ignoreLocks:true}),approach=nearestWalkable(foot(m.approach)),unlocked=eligible(id);return{id,label:m.label,bookId:m.bookId,pathId:m.pathId,pixel:{...m.pixel},anchor,interaction,approach:approach??foot(m.approach),unlocked,accessible:Boolean(unlocked&&interaction)};}
- function serviceAccess(id){const s=G.services?.find(s=>s.id===id);if(!s)return null;const point=foot(s.point),arrival=foot(s.arrival);return{...s,point,interaction:point,approach:arrival,arrival,available:s.available!==false,accessible:s.available!==false,unlocked:s.available!==false};}
+ function serviceAccess(id){const s=G.services?.find(s=>s.id===id);if(!s)return null;const point=foot(s.point),arrival=foot(s.arrival),surfaceIds=new Set(s.interactionSurfaceIds||[]);const containsPosition=p=>Boolean(Number.isFinite(p?.x)&&Number.isFinite(p?.z)&&isWalkable(p.x,p.z,G.footRadius)&&physicalAt(p.x,p.z).some(surface=>surfaceIds.has(surface.id)));return{...s,point,interaction:point,approach:arrival,arrival,...(s.labelPoint?{labelPoint:foot(s.labelPoint)}:{}),...(surfaceIds.size?{containsPosition}:{}),available:s.available!==false,accessible:s.available!==false,unlocked:s.available!==false};}
  function portalAccess(id){const p=G.portals?.find(p=>p.id===id);return p?{...p,point:foot(p.point),arrival:foot(p.arrival),available:p.available!==false}:serviceAccess(id);}
  const arrivals=Object.fromEntries((G.portals||[]).map(p=>[p.id,portalAccess(p.id).arrival])),entry=foot(G.entryPixel);
  const routes=G.routes.map(r=>({...r,sourcePoints:r.nodes.map(n=>[n.x,n.y]),points:r.nodes.map(n=>({...foot(n),id:n.id,pixel:{x:n.x,y:n.y}}))}));

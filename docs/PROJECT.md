@@ -1,3 +1,19 @@
+# 八正道半島、最快路線與道路安全（2026-12-02）
+
+本輪基於 main `1ea8497e27de79213fb96b0b3c4698c3f0a88194`，分支 `feat/peninsula-travel-and-atmosphere`。新增 `/game25D/peninsula/?v=peninsula-journey-1`：三座跨真潮道石橋、中央四支廣場，東接王都驛站、中央木橋街接精進平原、西接峽灣對岸三十七道品海陸港。半島手動／自動速度16.8，為大陸5.6的三倍，沿用原依距離驅動的腳步；不加入馬車。四個原橋／廣場ID仍同《八正道與十善業道》，主線入口仍是王都 `path_station`。
+
+自動下一關以實際完整腳底路徑距離／各區速度與渡船10秒做成本搜尋，而非區域跳數。依當下腳點選首個出口；王都可經加速半島和渡船到近岸原關卡，平原靠沙海時仍可能走大陸更快。計算只在玩家按鈕時開始，保留找路提示、接手取消、必經劇情與進度簽章檢查；跨區與靠岸接續移動，不自行閱讀或授予完成。可用 `node scripts/check-game25d-peninsula.mjs` 重現20項真地形／最快路線CPU檢查。
+
+峽灣新背景 `fjord-region-connected.png` 為原生1671×941；左側大港補寬石道至突出碼頭，兩岸水面仍無步行支承。新透明 `ferry-landscape.png` 為木造棚頂客渡船與正常小比例乘客，原生1536×1024，125native寬、自然比例、水線錨974/1024；攝影機包含全圖框／搖動幅度。近岸貨物與石柱加安全間距，登船與導航改走開闊鋪面；目的地依實際岸別決定是否搭船。中途重載仍回出發岸的合法腳點。
+
+王都與平原有斜落粉紅花瓣，竹林落葉、沙海飛沙；採視窗內CSS transform／opacity，保留原水光並新增半島60個水光，沒有新增場景renderer或動畫RAF。設定／全區對話暫停，減少動態與背景分頁依原規則停用。沙海只保留鋪石主路和有限古鏡閱讀前庭，裸沙、綠洲草地與花圃不可走；鏡面後方保留不可走緩衝，原閱讀點與左右出口保持。半島兩個頂端出口與真道路內縮，避免頭耳走出畫面；「看全區」必要時會避讓角色。
+
+王都新 `wisdom-capital-station-clear.png` 保持1964×801構圖，修除卡進月台的推車，保留橘棚與固定攤位。心靈城池標示移到噴水池後階梯，在畫面內保持顯示並避開UI／角色；噴泉廣場與主階合法腳點即可進城。零本完成時顯示「完成關卡後，城池會逐漸增加擺飾。」城池、書架及閱讀沿用當下模式／區域／腳點返回。新圖原生檔、prompt、provenance與舊圖都保留，沒有放大或宣稱4K。
+
+局部cache cohort `peninsula-journey-1`；共享collection/story/pending/audio/map-mode與角色單例URL保持，原十四本圖文、2D／3D、主線對話／結局及PWA來源維持。十八個原主線／角色／城池渲染來源逐位元組同基準。驗證、來源雜湊、初輪真缺陷與測試工具修正範圍見 [本輪驗證](peninsula-integration-validation.json)。Exact merge-SHA的 managed main/root Pages與正常TLS正式站結果記錄於本輪發布PR及 `/workspace/artifacts/sutrazen-peninsula-integration/release-proof.json`；桌面Chromium／Linux WebKitGTK、手機尺寸與safe-area模擬不等同實體iPhone／iPad Safari或安裝PWA測試。
+
+---
+
 # 八正道半島草圖與出口邊緣標示（2026-12-02）
 
 本輪基於main `173c69b`，程式分支 `fix/region-edge-wayfinding`。作者要求先畫八正道半島，並修正各區走到最外緣時出口標示／換區按鍵消失、退後才出現的共通問題。

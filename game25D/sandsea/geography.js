@@ -21,40 +21,30 @@ floor('full-width-east-west-stone-road','sandsea-main-road',[
  [1672,614],[1560,640],[1400,663],[1220,679],[1080,679],
  [920,668],[730,643],[600,620],[420,577],[300,548],[200,512],[100,481],[0,452],
 ]);
-route('sandsea-main-road',[[1580,611],[1430,599],[1280,628],[1130,631],[970,620],[810,595],[650,561],[490,519],[340,477],[190,433],[80,409]]);
-// Sand aprons around the four mirrors: only their small feet and nearby
-// fallen columns are solid. Their tall glass faces are foreground, not walls.
-floor('mirrors-north-dry-apron','mirror-north-loop',[
- [90,274],[165,241],[270,230],[385,250],[540,275],[614,310],
- [641,371],[668,470],[651,536],[550,528],[425,495],[255,451],[135,415],[85,339],
-],'sand');
-floor('mirrors-south-dry-apron','mirror-south-loop',[
- [82,455],[205,458],[330,491],[470,535],[588,577],[632,630],
- [602,692],[535,718],[405,730],[293,727],[182,706],[96,688],[68,590],
-],'sand');
-route('mirror-north-loop',[[650,561],[612,490],[600,420],[610,345],[565,308],[430,290],[365,305],[300,300],[180,285],[155,340],[150,390],[190,433]]);
-route('mirror-south-loop',[[490,519],[595,583],[600,650],[554,700],[420,697],[350,690],[235,693],[130,680],[100,640],[110,555],[190,500],[190,433]]);
-route('mirror-centre-view',[[340,477],[370,445],[370,405]]);
-route('mirror-south-gap',[[340,477],[367,540],[367,610],[375,650],[375,690],[420,697]]);
-// The shaded oasis is a continuous dry precinct around a genuinely blocked
-// freshwater basin. North/east approaches connect the steps to the broad road.
-floor('oasis-shaded-dry-grounds','oasis-ring',[
- [621,465],[641,352],[734,301],[913,286],[1040,285],
- [1215,308],[1345,331],[1415,423],[1441,515],[1385,576],
- [1240,596],[1040,581],[852,563],[711,537],
-],'grass');
-floor('oasis-east-sandy-approach','oasis-east-path',[
- [1340,365],[1390,386],[1445,445],[1478,489],[1500,535],
- [1460,592],[1390,625],[1315,619],[1320,570],[1370,521],[1375,460],[1335,411],
-],'sand');
-route('oasis-east-path',[[1430,607],[1442,548],[1424,490],[1390,435],[1330,382],[1265,350],[1265,330],[1185,320],[1115,336]]);
-route('oasis-front-path',[[1130,631],[1100,579],[1055,536],[1010,519],[951,519],[900,510],[847,507],[792,520],[780,540],[711,540],[650,561]]);
+route('sandsea-main-road',[[1580,611],[1430,599],[1280,628],[1130,631],[970,620],[810,595],[650,561],[620,500],[600,450],[560,430],[480,425],[380,425],[280,425],[190,425],[80,409]]);
+// This bounded reading forecourt is the only off-road standing space.
+// Keep the clear gap between mirror rows, not their surrounding bare sand.
+// The mirrors' display setbacks still own their physical no-entry boundaries.
+floor('mirror-reading-forecourt','mirror-centre-view',[
+ [170,408],[235,414],[380,414],[480,414],[560,416],[610,433],
+ [630,468],[650,512],[668,550],[655,584],[625,566],[607,520],
+ [580,470],[550,450],[430,450],[390,455],[365,455],[285,450],
+ [190,445],[150,436],
+],'plaza');
+route('mirror-centre-view',[[380,425],[370,435],[370,445]]);
+// The original oasis reading point is already on the painted paved road.
+// Grass, palm beds, open desert and the water-side gardens have no foot floor.
 route('oasis-story-approach',[[810,595],[830,578]]);
-route('oasis-west-path',[[711,510],[644,473],[630,416],[650,361],[722,328],[777,329],[812,331],[870,316],[950,311],[1030,320],[1115,336]]);
-route('oasis-east-bank',[[1055,536],[1178,534],[1300,548],[1385,558],[1400,510],[1330,441],[1310,400],[1265,350]]);
 const ellipse=(x,y,rx,ry,count=24)=>Array.from({length:count},(_,i)=>[x+Math.cos(i/count*Math.PI*2)*rx,y+Math.sin(i/count*Math.PI*2)*ry]);
 const solid=(id,p,kind='stone')=>({id,kind,polygon:poly(p)});
 const solids=[
+ // Screen-aligned display setbacks are intentional no-entry ground. The old
+ // plinth-only footprint admitted feet behind the glass and exposed clipped
+ // ears at its ornate edge. Wide north/east and outer-south bypasses stay open.
+ solid('mirror-north-west-display-setback',[[192,188],[372,188],[372,414],[192,414]],'display-setback'),
+ solid('mirror-north-east-display-setback',[[382,200],[568,200],[568,411],[382,411]],'display-setback'),
+ solid('mirror-south-west-display-setback',[[132,443],[358,443],[358,681],[132,681]],'display-setback'),
+ solid('mirror-south-east-display-setback',[[373,452],[576,452],[576,687],[373,687]],'display-setback'),
  solid('oasis-freshwater-basin',[[848,350],[900,343],[956,350],[1005,355],[1030,372],[1102,380],[1168,400],[1197,437],[1185,463],[1144,487],[1086,503],[1014,495],[966,479],[927,457],[879,446],[850,423],[837,391]],'water'),
  solid('mirror-north-west-plinth',[[216,368],[334,368],[347,383],[340,395],[216,397],[204,386]]),
  solid('mirror-north-east-plinth',[[407,370],[539,368],[552,381],[540,393],[404,392],[397,382]]),
@@ -76,15 +66,16 @@ const solids=[
 const landmark=(id,label,pathId,x,y,ax,ay,extra={})=>({id,bookId:'mindfulness',label,pathId,pixel:{x:x*SCALE,y:y*SCALE},height:h(y),approach:{x:ax*SCALE,y:ay*SCALE,height:h(ay)},...extra});
 const landmarks=[
  landmark('mindfulness_pavilion','四念處綠洲','oasis-story-approach',830,578,970,620),
- landmark('inversion_grove','四顛倒古鏡群','mirror-centre-view',370,445,490,519,{aliasOf:'mindfulness_pavilion'}),
+ landmark('inversion_grove','四顛倒古鏡群','mirror-centre-view',370,445,480,425,{aliasOf:'mindfulness_pavilion'}),
 ];
 const portal=(id,label,x,y,ax,ay,available)=>({id,label,routeId:'sandsea-main-road',point:{x:x*SCALE,y:y*SCALE,height:h(y)},arrival:{x:ax*SCALE,y:ay*SCALE,height:h(ay)},available});
-const portals=[portal('effort','精進平原',1580,611,1430,599,true),portal('fjord','淨信峽灣',80,409,240,448,true)];
-const data={version:'faith-fjord-1',width:2090,height:1176.25,artworkWidth:1672,artworkHeight:941,sourceScale:SCALE,
+const portals=[portal('effort','精進平原',1580,611,1430,599,true),portal('fjord','淨信峽灣',80,409,240,430,true)];
+const data={version:'peninsula-journey-1',width:2090,height:1176.25,artworkWidth:1672,artworkHeight:941,sourceScale:SCALE,
  projection:{origin:{x:1045,y:588.125},pixelsPerWorldUnit:24,pitch:Math.PI/4},footRadius:.20,speed:5.6,
  entryPixel:{...portals[0].arrival},routes,surfaces,solids,landmarks,portals,services:[],publicPrecincts:['mindfulness_pavilion','inversion_grove'],
+ roadOnly:true,walkableDistricts:['full-width-east-west-stone-road','mirror-reading-forecourt'],
  heightProfiles:{'sandsea-grade':SANDSEA_HEIGHT_PROFILE_NATIVE.map(([v,height])=>[v*SCALE,height])},
- notes:{art:'Production native1672×941 sand-sea-region.png without baked travellers or literal mirror stories. Original concept and edit provenance are retained separately.',support:'The entire broad main road and clear dry mirror/oasis precincts are public. Fresh water, plinths, columns, palm feet, benches and visible rock bases remain physical obstructions.',heights:'All connected dry surfaces share one continuous north/south grade. Projected feet, foreground depth and shadow use the same physical height.',qualification:'Both original mindfulness landmarks share the existing book qualification. Exploration never grants reading or completion.',exits:'Only the east Effort connection is available. Western Fjord road is reserved, with no upper/lower exit.'},
+ notes:{art:'Production native1672×941 sand-sea-region.png without baked travellers or literal mirror stories. Original concept and edit provenance are retained separately.',support:'Only the full painted east/west road and bounded mirror reading forecourt support walking. Bare desert, grass, palm beds and water-side gardens have no walking floor. Fresh water, mirror setbacks and visible object bases stay blocked.',heights:'All connected dry surfaces share one continuous north/south grade. Projected feet, foreground depth and shadow use the same physical height.',qualification:'Both original mindfulness landmarks share the existing book qualification. Exploration never grants reading or completion.',exits:'The broad east/west road links Effort and Fjord, with no upper/lower exit. Mirror setbacks do not close this through route.'},
 };
 function freeze(v){if(v&&typeof v==='object'&&!Object.isFrozen(v)){Object.freeze(v);for(const c of Object.values(v))freeze(c);}return v;}
 export const SANDSEA_GEOGRAPHY=freeze(data);

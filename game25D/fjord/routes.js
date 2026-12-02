@@ -10,7 +10,7 @@ const records = [
 export const FJORD_LANDMARKS = Object.freeze(records.map(([id, label]) =>
   Object.freeze({id, label, accessLandmarkId:'confidence_lagoon', bookId:canonical.get(id).bookId})));
 export const FJORD_BOOK_IDS = Object.freeze(['four-purities-six-recollections']);
-export const FJORD_URL = new URL('./?v=edge-wayfinding-1', import.meta.url).href;
+export const FJORD_URL = new URL('./?v=peninsula-journey-1', import.meta.url).href;
 export const isFjordLandmark = id => FJORD_LANDMARKS.some(m => m.id === id);
 
 export function selectFjordEntry(progress, preferredId = null) {

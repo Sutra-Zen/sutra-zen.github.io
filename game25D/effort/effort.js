@@ -1,12 +1,12 @@
-import {startRegionScene} from '../region-scene.js?v=edge-wayfinding-1';
-import {regionPortals,resolveRegionArrival,resolveRegionAutoDestination,rememberRegionVisit,REGION_WORLD_URL} from '../regions.js?v=edge-wayfinding-1';
-import {EFFORT_LANDMARKS,selectEffortEntry} from './routes.js?v=edge-wayfinding-1';
-import {EFFORT_SCENE,createEffortTerrain} from './terrain.js?v=faith-fjord-1';
-import {EFFORT_OCCLUDERS,occluderClipPath} from './occlusion.js?v=faith-fjord-1';
+import {startRegionScene} from '../region-scene.js?v=peninsula-journey-1';
+import {regionPortals,resolveRegionArrival,resolveRegionAutoDestination,rememberRegionVisit,REGION_WORLD_URL} from '../regions.js?v=peninsula-journey-1';
+import {EFFORT_LANDMARKS,selectEffortEntry} from './routes.js?v=peninsula-journey-1';
+import {EFFORT_SCENE,createEffortTerrain} from './terrain.js?v=peninsula-journey-1';
+import {EFFORT_OCCLUDERS,occluderClipPath} from './occlusion.js?v=peninsula-journey-1';
 
 startRegionScene({
  regionId:'effort',
- title:'精進平原',version:'edge-wayfinding-1',apiName:'SutraZenEffort',stateAttribute:'effortState',
+ title:'精進平原',version:'peninsula-journey-1',apiName:'SutraZenEffort',stateAttribute:'effortState',
  positionKey:'sutrazen.play.effort-position.v1',scene:EFFORT_SCENE,landmarks:EFFORT_LANDMARKS,
  selectEntry:selectEffortEntry,createTerrain:createEffortTerrain,
  occluders:EFFORT_OCCLUDERS,occluderClipPath,

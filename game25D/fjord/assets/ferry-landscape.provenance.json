@@ -1,0 +1,154 @@
+{
+  "dateTaipei": "2026-12-02",
+  "tool": "image_gen.imagegen",
+  "asset": "Landscape-scale roofed wooden passenger ferry with small seated orange kitten",
+  "operation": "Generative repaint/extraction of landscape ferry design into isolated transparent sprite, one style/reference image. Native PNG byte-copy only; no raster edit, crop, resize, upsample, background-removal script or compositing.",
+  "generatedOriginal": "/workspace/generated_images/exec-ec72d92c-f560-480b-8f1a-0f952bfa1273.png",
+  "generatedOriginalRetained": true,
+  "artifact": "/workspace/artifacts/sutrazen-peninsula-integration/art/ferry-landscape.png",
+  "runtimeAsset": "/workspace/sutrazen-map/game25D/fjord/assets/ferry-landscape.png",
+  "nativeSize": [
+    1536,
+    1024
+  ],
+  "mode": "RGBA",
+  "bytes": 2577249,
+  "sha256": "ad9a0e9fa26d213827ad91954e3abd8dde79f9cf1073432c934d3dde2066f982",
+  "prompt": {
+    "path": "/workspace/artifacts/sutrazen-peninsula-integration/art/ferry-landscape.prompt.txt",
+    "runtimeCopy": "/workspace/sutrazen-map/game25D/fjord/assets/ferry-landscape.prompt.txt",
+    "sha256": "e9d0ed6340187768df6436e87613474ee17d946180fe53905ceb3941154699f4"
+  },
+  "references": [
+    {
+      "order": 1,
+      "path": "/workspace/sutrazen-map/game25D/fjord/assets/fjord-region-connected.png",
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "sha256": "5008f67ee576a5ce5a3aa70df752fca14fe1fcc8b9d9c8e6db9c3ba85f241dff"
+    }
+  ],
+  "alpha": {
+    "range": [
+      0,
+      254
+    ],
+    "nonzeroBBox": [
+      0,
+      9,
+      1516,
+      1024
+    ],
+    "thresholdBounds": {
+      "1": {
+        "bbox": [
+          0,
+          9,
+          1516,
+          1024
+        ],
+        "pixels": 823116
+      },
+      "8": {
+        "bbox": [
+          60,
+          35,
+          1499,
+          975
+        ],
+        "pixels": 788199
+      },
+      "32": {
+        "bbox": [
+          61,
+          37,
+          1498,
+          974
+        ],
+        "pixels": 784775
+      },
+      "128": {
+        "bbox": [
+          61,
+          37,
+          1497,
+          974
+        ],
+        "pixels": 779654
+      },
+      "240": {
+        "bbox": [
+          62,
+          38,
+          1497,
+          973
+        ],
+        "pixels": 771276
+      }
+    },
+    "fullyTransparentPixels": 749748,
+    "fullyOpaquePixels255": 0,
+    "partialAlphaPixels1to254": 823116,
+    "veryFaintAlphaPixels1to7": 34917,
+    "totalPixels": 1572864,
+    "outsideAlphaSamples": {
+      "(0, 0)": 0,
+      "(1535, 0)": 0,
+      "(0, 1023)": 0,
+      "(1535, 1023)": 0,
+      "(100, 100)": 0,
+      "(100, 500)": 0,
+      "(300, 50)": 0,
+      "(1500, 50)": 0,
+      "(1500, 900)": 0,
+      "(500, 1000)": 0,
+      "(800, 1000)": 0,
+      "(1200, 950)": 0
+    },
+    "openCanopyWindowAlphaSamples": {
+      "(680, 450)": 0,
+      "(700, 450)": 0,
+      "(780, 430)": 0,
+      "(900, 400)": 0,
+      "(1050, 350)": 0,
+      "(400, 470)": 0,
+      "(340, 500)": 0,
+      "(550, 500)": 0,
+      "(700, 490)": 0
+    },
+    "measuredStrongBottomYExclusive": 974,
+    "strongBottomRatioExclusive": 0.951171875,
+    "note": "Native alpha is retained without editing. Faint alpha1–7 pixels extend beyond strong silhouette; use strong-alpha bounds when choosing a visual hull-bottom anchor. This is measured metadata, not a claim that a chosen world anchor or shore clearance is already validated."
+  },
+  "transparentBackgroundRequested": true,
+  "actualTransparencyVerified": true,
+  "review": {
+    "status": "First generated candidate, root/runtime renderer independent review pending.",
+    "observations": [
+      "Long wooden ferry with muted blue-green curved canopy, timber posts/plank deck/benches/gunwales and resting oars.",
+      "One naturally proportioned small orange kitten in saffron robe sits on a bench and occupies far less than one-quarter of boat length.",
+      "Full bow/stern silhouette is uncropped, camera is oblique/downward with bow lower-left and stern upper-right.",
+      "Exterior and open canopy bays are true alpha0 at all checked points; no opaque sea, floor, rectangle or white circle."
+    ],
+    "limits": [
+      "Inspecting alpha/size is read-only; native faint alpha pixels were not cleaned or altered.",
+      "Scene-scale80–120px readability, actual water placement/clearance, world anchor and live movement must be validated by root/QA.",
+      "Native1536×1024 only; no4K or upscaling claim."
+    ]
+  },
+  "generationCount": 1,
+  "applicationSourceFilesChanged": false,
+  "publishedByThisAgent": false,
+  "integrationReview": {
+    "reviewer": "root",
+    "dateTaipei": "2026-12-02",
+    "result": "accepted for regional runtime integration",
+    "observations": [
+      "Root viewed the native boat and read alpha-only samples: outside and open-window samples have alpha0; wood hull and canopy dominate, with a normal small seated kitten.",
+      "Actual Chromium phone sailing screenshot independently viewed; transparent boat has no white backing."
+    ],
+    "limits": "Desktop screenshots and CPU geometry checks do not establish physical Safari/PWA performance."
+  }
+}

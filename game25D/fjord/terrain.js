@@ -29,7 +29,7 @@ function createFloorGeometry(G){
  return{base,surfaces,solids,physicalAt,heightAt,project,pixelToWorld,pixelAtHeight,foot,triangleCount:triangles.length};
 }
 
-import {FJORD_GEOGRAPHY,FJORD_SCENE} from './geography.js?v=faith-fjord-1';
+import {FJORD_GEOGRAPHY,FJORD_SCENE} from './geography.js?v=peninsula-journey-1';
 export {FJORD_GEOGRAPHY,FJORD_SCENE};
 const G=FJORD_GEOGRAPHY,geometry=createFloorGeometry(G),{base,surfaces,solids,physicalAt,heightAt,project,pixelToWorld,pixelAtHeight,foot}=geometry;
 export function createFjordTerrain({isRegionOpen=()=>true}={}){

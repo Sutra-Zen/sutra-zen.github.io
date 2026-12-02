@@ -1,10 +1,10 @@
 # 正念沙海
 
-可操作區域 `/game25D/sandsea/?v=faith-fjord-1`。第7本《四念處與四顛倒》主線沿原 `mindfulness_pavilion` 到四念處綠洲；`inversion_grove` 是四顛倒古鏡群，同一本書、同一資格，不增加主線本數。
+可操作區域 `/game25D/sandsea/?v=peninsula-journey-1`。第7本《四念處與四顛倒》主線沿原 `mindfulness_pavilion` 到四念處綠洲；`inversion_grove` 是四顛倒古鏡群，同一本書、同一資格，不增加主線本數。
 
 原生1672×941背景 `assets/sand-sea-region.png` 使用核可中央綠洲v2清理：四面古鏡無具象圖案，移除烘焙角色，保留中央泉眼、棗椰、小亭及左右寬路。邏輯2090×1176.25、sourceScale1.25；原圖與草圖、prompt／provenance保留，不宣稱4K。
 
-右側暖赭岩地接精進平原，左側沙地逐漸轉為淺灰岩岸、海灣，通往淨信峽灣。只有左右道路，沒有上下入口。東西道路均已開放；公共路面不受讀本鎖影響，水、鏡座、柱腳、棕櫚與岩石仍實際阻擋。
+右側暖赭岩地接精進平原，左側沙地逐漸轉為淺灰岩岸、海灣，通往淨信峽灣。只有左右道路，沒有上下入口。東西道路均已開放；公共路面不受讀本鎖影響。可走範圍只保留寬鋪石路與有限的古鏡閱讀前庭；裸沙、草地、棗椰花圃與鏡面後方不提供步行支承，避免小貓走入鏡面、植被與物品造成遮擋。水、鏡座、柱腳、棕櫚與岩石仍實際阻擋。
 
 修改單位：
 
@@ -18,4 +18,4 @@
 
 抵達四念處綠洲路旁後，玩家明確按原入口，才由原故事引擎逐段播放惛沉、掉悔、小貓共5個場景，再翻開原繪本。移動與探索不授予完成，不自動開書。重載對話、讀本書籤、回地圖、城池／書架沿原collection/story/pending與2.5D設定處理。
 
-本輪來源、CPU／實際操作及限制見 `../../docs/sand-sea-validation.json`。桌面Chromium／WebKitGTK與手機尺寸模擬不等同實體Safari／安裝PWA。Exact merge-SHA Pages與正常TLS正式站結果另記發布PR。
+本輪道路限定、鏡群緩衝與飛沙來源、CPU／實際操作及限制見 `../../docs/peninsula-integration-validation.json`；原區域製作見 `sand-sea-validation.json`。桌面Chromium／WebKitGTK與手機尺寸模擬不等同實體Safari／安裝PWA。Exact merge-SHA Pages與正常TLS正式站結果另記發布PR。
