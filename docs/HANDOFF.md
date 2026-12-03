@@ -1,3 +1,13 @@
+# 竹林至王都暖黃土路樣段（2026-12-03）
+
+基準 main `54d3a3a42301c16fa4c3264e63c04ab74d595bb1`，分支 `feat/bamboo-earth-road`。作者核可先改截圖的一段；實際位置是竹林東口至王都西口 `bamboo-wisdom`。本輪只統一路材，保留其他道路。新圖原生1536×1024、非4K；以left8520／top2660／scale1配準，從竹林下行彎道轉入東向寬路的起點（atlas x8525）至王都廣場x9935，暖黃夯土接單一城前石鋪面。
+
+遮罩覆蓋原完整道路、較寬舊接縫石帶與花草邊緣；舊接縫仍作植被底景。初始化Gaussian sigma8 alpha與RGB一次合成原生RGBA PNG，普通IMG無場景CSS mask／filter，世界與總覽共用，暫用canvas完成後reset1×1。無新renderer／RAF，原floor／碰撞／高度／路點／速度／前景及讀本進度保持。第一輪移除整張舊接縫露出草tile、較窄v2低側腳踩花、窄mask露出舊石帶，均保留失敗候選並撤回；最終採較寬v1加完整覆蓋，左端對齊彎道起點。
+
+局部cache cohort `bamboo-earth-road-1`只更新index→controller→artwork→新圖層，原terrain與前輪木橋query保持；2D／自由3D、十四本／中英專頁、主線、音樂及PWA來源不改。周遭既有植被融合仍有小幅筆觸／色差，不宣稱全圖無縫。來源、幾何保護與最終實際瀏覽器結果見[本輪紀錄](bamboo-earth-road/README.md)。正常TLS正式檔案及實際WebKit畫面、exact merge-SHA main/root managed Pages記於發布PR與 `/workspace/artifacts/sutrazen-earth-road-release/`；LinuxWebKitGTK／Chrome高DPI模擬不等於實體Safari或安裝PWA。
+
+---
+
 # WebKit 大地圖橋景整張消失（2026-12-03）
 
 基準已發布 main `a894ffbe5199d4e4fb99a7963ddb371273918227`，分支 `fix/visible-bridge-mask`。作者在iPad看到十善業道街末端只有草海岸。前輪Chromium與正式檔案核對未涵蓋此WebKit合成缺陷，不能證明實機橋景可見。

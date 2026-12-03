@@ -1,0 +1,147 @@
+{
+  "result": "pass",
+  "date": "2026-12-03",
+  "baselineCommit": "54d3a3a42301c16fa4c3264e63c04ab74d595bb1",
+  "scope": "Only bamboo east approach to wisdom capital west plaza; continuous 2.5D road-material sample.",
+  "runtimeSHA256": {
+    "game25D/continuous/earth-road-art.js": "abbdb29c67326f35f434e5debd1fc73552c4982589fe0ad6e908a901365b4f9f",
+    "game25D/continuous/artwork.js": "42b0c6427aa2752a0afe6963de8e1a0c45236a868ec6bf89df1459be2b989f32",
+    "game25D/continuous/continuous.js": "ff68dea65b223a810393efc2d2a21170e5cd57e61eea2ac9eda98c84fe37eb13",
+    "game25D/continuous/index.html": "1cb4c342a86e5eb6d342c003cc6ae9cc1f05782a455dc6bac4613e3f1e05d54d",
+    "game25D/continuous/assets/bamboo-wisdom-earth-road-v1.png": "7525cbb4fd2b9cb7f1c7529fbca047ff76554452842ebbd9d48952120af83614"
+  },
+  "static": {
+    "javascriptSyntax": [
+      "game25D/continuous/earth-road-art.js",
+      "game25D/continuous/artwork.js",
+      "game25D/continuous/continuous.js"
+    ],
+    "gitDiffCheck": "pass",
+    "jsonParse": "pass",
+    "independentGeometryByteGuard": "36 original sources identical; see geometry-art-scope.json",
+    "browserProtectedSources": [
+      {
+        "path": "game25D/continuous/terrain.js",
+        "sha256": "2f8d22d6aa5846cf62093c0d95d02dead57f2ad8cc56ab28ea79f0f22a6e9aeb"
+      },
+      {
+        "path": "game25D/continuous/layout.js",
+        "sha256": "1e7a00267637e39ae9723d6bf4b446ce7b7aa6ea618e653d79557cd5f2a60c5f"
+      },
+      {
+        "path": "game25D/continuous/navigation.js",
+        "sha256": "5721ddebe1010f44cb8b0ee4963592d98d569b41e9b09ed3dc7130a30ec0eebc"
+      },
+      {
+        "path": "game25D/bamboo/geography.js",
+        "sha256": "e87cf4efc5afd5f06c3f19843b51e064d1efcb9eec27224df5f0ae75387e88ca"
+      },
+      {
+        "path": "game25D/wisdom/geography.js",
+        "sha256": "ed55c477a346dfd2568bf6d99ff6ab29f9768773b5fb6052bdb657d2b8830ba4"
+      },
+      {
+        "path": "game25D/bamboo/terrain.js",
+        "sha256": "de0da6e0a752f54885f806910478f5d436661c9d5653b1eca6cda36bf1f05083"
+      },
+      {
+        "path": "game25D/wisdom/terrain.js",
+        "sha256": "0e2a5a6341426298f87d96aa46e49a5cf79f7e6beb8a4ca134a5488d3aebbbe9"
+      },
+      {
+        "path": "game25D/continuous/assets/seam-bamboo-wisdom.png",
+        "sha256": "461933bd2d73069a3172ca77b4f2c26549c7d0354847b5c3c3a929c21e678884"
+      },
+      {
+        "path": "game25D/continuous/unified-bridge-art.js",
+        "sha256": "6e22489fe9dbf4078f2b7cfdf00c0f349598cbba01bfb4f6adb8f4a7d157ab09"
+      },
+      {
+        "path": "game25D/continuous/assets/unified-effort-bridge.png",
+        "sha256": "a7239b33dd8500acccd65902f684abb0d5c329cb09dda8f3d90d4316278d9154"
+      }
+    ]
+  },
+  "chromium": {
+    "result": "pass",
+    "artifact": "/workspace/artifacts/sutrazen-earth-road-qa/candidate-chromium.json",
+    "sourceStable": true,
+    "viewports": [
+      {
+        "css": [
+          1024,
+          472
+        ],
+        "dpr": 2
+      },
+      {
+        "css": [
+          390,
+          844
+        ],
+        "dpr": 3
+      }
+    ],
+    "cases": [
+      "dpr2-full-road-roundtrip",
+      "dpr2-authored-road-endpoints",
+      "dpr2-full-floor-low-side",
+      "dpr2-overview-same-native-road",
+      "dpr3-phone-both-approaches"
+    ],
+    "trustedTouchSegments": 16,
+    "observed": "14 desktop and 2 phone original-circle touch segments, same document/canvas/progress; no post-ready document/image reload; authored endpoints and legal low-side feet; same prepared image in overview; actual screenshot pixels compared with opaque native road pixels.",
+    "javascriptErrors": [],
+    "httpErrors": []
+  },
+  "webkitGTK": {
+    "engine": "Native Linux WebKitGTK 2.54.3, real driver/browser; not Chromium emulation",
+    "runs": [
+      {
+        "artifact": "/workspace/artifacts/sutrazen-earth-road-qa/webkit-local-1024/report.json",
+        "result": "pass",
+        "viewport": [
+          1024,
+          472
+        ],
+        "dpr": 1,
+        "cases": [
+          "bamboo-left",
+          "middle",
+          "wisdom-right"
+        ],
+        "sourceStable": true,
+        "acceptInsecureCerts": false
+      },
+      {
+        "artifact": "/workspace/artifacts/sutrazen-earth-road-qa/webkit-local-2048/report.json",
+        "result": "pass",
+        "viewport": [
+          2048,
+          945
+        ],
+        "dpr": 1,
+        "cases": [
+          "bamboo-left",
+          "middle",
+          "wisdom-right"
+        ],
+        "sourceStable": true,
+        "acceptInsecureCerts": false
+      }
+    ],
+    "observed": "Ordinary decoded RGBA IMG, no scene CSS mask/filter; native road pixels visible in real transformed large world, overview and original joystick.",
+    "tlsPolicy": "Driver acceptInsecureCerts=false; public verification separately follows successful exact-SHA Pages."
+  },
+  "iterationsRetained": {
+    "first": "Removing old full-scene seam exposed bare grass underpainting; restored painted vegetation context.",
+    "second": "V2 lane was narrower than the whole authored floor, and the initial mask exposed retained seam stone strips. V1 plus expanded mask fixed this.",
+    "phoneSampling": "First mobile capture had no opaque unoccluded sample because eight points were too sparse. Kept initial report, interpolated samples along the same centreline and reran only phone; desktop evidence retained, no runtime changes.",
+    "artifactRoot": "/workspace/artifacts/sutrazen-earth-road-qa"
+  },
+  "limitations": [
+    "Existing surrounding vegetation still has small blend/brushwork differences; no claim of a completely seamless whole world.",
+    "Linux WebKitGTK and Chromium DPR2/3 are not physical iPad/iPhone Safari or installed-PWA tests.",
+    "Normal-TLS public bytes and actual public WebKit rendering are verified after publication and recorded in the PR and workspace release artifacts."
+  ]
+}

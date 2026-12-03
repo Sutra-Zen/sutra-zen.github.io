@@ -1,0 +1,84 @@
+{
+  "project": "SutraZen",
+  "created_date": "2026-12-03",
+  "scope": "本輪僅處理禪定竹林東口至智慧王都西口的跨區道路，統一為暖黃色夯土路；不代表全地圖改稿。",
+  "production_source": {
+    "image": "game25D/continuous/assets/bamboo-wisdom-earth-road-v1.png",
+    "native_width": 1536,
+    "native_height": 1024,
+    "native_pixels": 1572864,
+    "format": "PNG",
+    "bytes": 3817998,
+    "sha256": "7525cbb4fd2b9cb7f1c7529fbca047ff76554452842ebbd9d48952120af83614",
+    "generator": "OpenAI image_gen.imagegen",
+    "generation_mode": "以既有竹林與王都接縫、竹林區及王都區三張原圖作為參考，生成完整連續的暖黃色夯土路景。",
+    "original_generated_png": "/workspace/generated_images/exec-ca396344-1d45-4d09-84ce-99d34738b5fe.png",
+    "source_prompt": "game25D/continuous/assets/bamboo-wisdom-earth-road-v1.prompt.txt",
+    "source_prompt_sha256": "80e8a514230ddac403ce9a30284a75a572414967c17f2bade8f4687c12e2faf3",
+    "source_provenance": "game25D/continuous/assets/bamboo-wisdom-earth-road-v1.provenance.json",
+    "source_processing": "此來源 PNG 與 imagegen 原檔逐位元相同，未重採樣、放大或編修 RGB。執行階段的定位及透明路緣衍生處理由整合程式另外記錄。",
+    "selection_reason": "實際行走 QA 發現，較窄的 v2 清楚土路無法完整涵蓋竹林合法 floor，角色在合法道路低側會踩入所畫的花草。正式整合因此回用 v1 較寬的原生土路，並擴大透明植被路緣的覆蓋範圍以遮住舊接縫鋪面；完整通行範圍仍須由執行階段 QA 驗證，不能只依中央 connector 寬度決定畫面。",
+    "resolution_claim": "原生 1536 × 1024，約 157 萬像素；不宣稱為 4K，亦未以放大檔冒充更高原生解析度。"
+  },
+  "generation_lineage": [
+    {
+      "revision": "v1",
+      "selection": "production",
+      "generator": "OpenAI image_gen.imagegen",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "original_generated_png": "/workspace/generated_images/exec-ca396344-1d45-4d09-84ce-99d34738b5fe.png",
+      "production_image": "game25D/continuous/assets/bamboo-wisdom-earth-road-v1.png",
+      "source_prompt": "game25D/continuous/assets/bamboo-wisdom-earth-road-v1.prompt.txt",
+      "source_provenance": "game25D/continuous/assets/bamboo-wisdom-earth-road-v1.provenance.json",
+      "image_sha256": "7525cbb4fd2b9cb7f1c7529fbca047ff76554452842ebbd9d48952120af83614",
+      "workspace_archive": {
+        "image": "/workspace/artifacts/sutrazen-earth-road-art/bamboo-wisdom-earth-road-v1.png",
+        "prompt": "/workspace/artifacts/sutrazen-earth-road-art/bamboo-wisdom-earth-road-v1.prompt.txt",
+        "provenance": "/workspace/artifacts/sutrazen-earth-road-art/bamboo-wisdom-earth-road-v1.provenance.json"
+      },
+      "references": [
+        {
+          "file": "game25D/continuous/assets/seam-bamboo-wisdom.png",
+          "sha256": "461933bd2d73069a3172ca77b4f2c26549c7d0354847b5c3c3a929c21e678884"
+        },
+        {
+          "file": "game25D/bamboo/assets/bamboo-region-straight.png",
+          "sha256": "af2940d198d18aa22adf76437c3955202546ea85a331a365df9d94bf0b284887"
+        },
+        {
+          "file": "game25D/wisdom/assets/wisdom-capital-station-clear.png",
+          "sha256": "9bcce9a5e00e564f7d917a126f4180c5dc7358a591ab780397b9b1bb7c5867f2"
+        }
+      ],
+      "selection_history": "曾嘗試 v2 收窄中段，但實際合法 floor 行走 QA 顯示畫面路寬不足，最終改回 v1 較寬的連續夯土路。",
+      "publishing": "v1 原生 PNG、精確 prompt 與 provenance 為正式來源三件；workspace artifacts 另有完整備份。"
+    },
+    {
+      "revision": "v2",
+      "selection": "not_selected_after_full_floor_qa",
+      "generator": "OpenAI image_gen.imagegen",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "original_generated_png": "/workspace/generated_images/exec-d5a8edd6-ad87-4c46-ac8f-c8b5967d7278.png",
+      "workspace_archive": {
+        "image": "/workspace/artifacts/sutrazen-earth-road-art/bamboo-wisdom-earth-road-v2.png",
+        "prompt": "/workspace/artifacts/sutrazen-earth-road-art/bamboo-wisdom-earth-road-v2.prompt.txt",
+        "provenance": "/workspace/artifacts/sutrazen-earth-road-art/bamboo-wisdom-earth-road-v2.provenance.json"
+      },
+      "image_sha256": "2ed84d18466eb89bb379583e0b941fc3beba92e713a30d453f03c8ae94457c7e",
+      "reference_image": "game25D/continuous/assets/bamboo-wisdom-earth-road-v1.png",
+      "reference_sha256": "7525cbb4fd2b9cb7f1c7529fbca047ff76554452842ebbd9d48952120af83614",
+      "revision_goal": "保留 v1 筆觸、構圖、道路彎向與原生尺寸，將中段清楚土路收窄；此嘗試只參考中央 connector 投影寬度，未充分涵蓋竹林兩側合法 floor。",
+      "not_selected_reason": "實際 QA 發現 v2 的清楚土路比 Bamboo 合法 floor 窄。小貓走在合法 floor 的低側時，腳底會踩到 v2 新種回的花草，因此無法作為這段完整通行帶的正式美術。已回用 v1，並以較完整路緣覆蓋舊接縫。",
+      "measurement_limits": "先前估測的 v2 中段暖土色帶約 98–117 像素只是唯讀色帶分析，包含部分軟土肩；不能據此認定完整合法地板都有清楚道路。",
+      "publishing": "未採用版本 PNG、精確 prompt 與 provenance 完整移至 workspace artifacts，不放入正式 runtime assets。"
+    }
+  ],
+  "preservation": "v1 為正式來源，原生 PNG、精確 prompt 與 provenance 保留於 production assets，另有 workspace archive 備份。v2 未採用三件亦完整保留於 workspace artifacts；未刪除迭代來源。",
+  "references_note": "來源列出的 game25D 路徑皆相對 repository root，SHA-256 已與實際檔案驗證；workspace 與 generated_images 路徑是本次工作環境中的稽核檔案位置。"
+}

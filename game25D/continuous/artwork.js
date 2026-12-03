@@ -1,3 +1,4 @@
+import {mountBambooEarthRoad} from './earth-road-art.js?v=bamboo-earth-road-1';
 import {mountSandseaMirrors} from '../sandsea/mirror-art.js?v=half-mirrors-1';
 import {mountUnifiedEffortBridge,replacesBridgeForeground} from './unified-bridge-art.js?v=visible-bridge-2';
 import {CONTINUOUS_LAYOUT as L,CONTINUOUS_SCENE as C,sourcePiece,sourceToAtlas} from './layout.js?v=continuous-world-1';
@@ -135,7 +136,10 @@ export async function mountContinuousArtwork({worldHost,overviewHost,terrain,bri
    }
    if(['fjord-sandsea','sandsea-effort','effort-bamboo','bamboo-wisdom'].includes(c.id)){
     const a=points[0],b=points.at(-1),patch=doc.createElement('div');patch.className='continuous-painted-join';patch.dataset.connection=c.id;
-    Object.assign(patch.style,{position:'absolute',left:((a.x+b.x)/2-332.8)+'px',top:((a.y+b.y)/2-494)+'px',width:'665.6px',height:'998.4px',backgroundImage:'url("'+url('./assets/seam-'+c.id+'.png')+'")',backgroundSize:'100% 100%',maskImage:'linear-gradient(to right,transparent,#000 100px,#000 calc(100% - 100px),transparent),linear-gradient(to bottom,transparent,#000 110px,#000 calc(100% - 110px),transparent)',webkitMaskImage:'linear-gradient(to right,transparent,#000 100px,#000 calc(100% - 100px),transparent),linear-gradient(to bottom,transparent,#000 110px,#000 calc(100% - 110px),transparent)',maskComposite:'intersect',webkitMaskComposite:'source-in'});root.append(patch);seams.push({e:patch,map,c});continue;
+    Object.assign(patch.style,{position:'absolute',left:((a.x+b.x)/2-332.8)+'px',top:((a.y+b.y)/2-494)+'px',width:'665.6px',height:'998.4px',backgroundImage:'url("'+url('./assets/seam-'+c.id+'.png')+'")',backgroundSize:'100% 100%',maskImage:'linear-gradient(to right,transparent,#000 100px,#000 calc(100% - 100px),transparent),linear-gradient(to bottom,transparent,#000 110px,#000 calc(100% - 110px),transparent)',webkitMaskImage:'linear-gradient(to right,transparent,#000 100px,#000 calc(100% - 100px),transparent),linear-gradient(to bottom,transparent,#000 110px,#000 calc(100% - 110px),transparent)',maskComposite:'intersect',webkitMaskComposite:'source-in'});root.append(patch);seams.push({e:patch,map,c});
+    // Keep the existing painted vegetation beneath the local road sample.
+    if(c.id==='bamboo-wisdom'){const result=await mountBambooEarthRoad({host:root});if(result)patches.push(result);}
+    continue;
    }
    const roadWidth=c.pixelWidth||100,asset=c.kind==='coastal-road'?EXTRA[2]:(c.fromRegion==='sandsea'||c.toRegion==='sandsea'||c.fromRegion==='fjord'||c.toRegion==='fjord')?EXTRA[1]:EXTRA[0];
    const nominalBand=asset===EXTRA[2]?225:195,scale=Math.max(.25,roadWidth/nominalBand),fullHeight=941*scale,h=roadWidth+80,tileW=1672*scale,roadCenter=(asset===EXTRA[2]?467.5:472.5)*scale,anchorY=h/2;

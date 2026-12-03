@@ -1,0 +1,1585 @@
+{
+  "title": "Bamboo east approach to Wisdom west plaza: source, derivation and independent scope review",
+  "date": "2026-12-03",
+  "baseline": "54d3a3a42301c16fa4c3264e63c04ab74d595bb1",
+  "authorizedScope": "Only the stretch in the user screenshot: replace the three mismatched stone materials with one warm-yellow compacted-earth road sample. No whole-map road/material/geometry replacement.",
+  "screenshotIdentification": "bamboo-wisdom",
+  "sourceArtwork": {
+    "file": "game25D/continuous/assets/bamboo-wisdom-earth-road-v1.png",
+    "nativeSize": [
+      1536,
+      1024
+    ],
+    "sha256": "7525cbb4fd2b9cb7f1c7529fbca047ff76554452842ebbd9d48952120af83614",
+    "matchesProvenance": true,
+    "promptFile": "game25D/continuous/assets/bamboo-wisdom-earth-road-v1.prompt.txt",
+    "promptSHA256": "80e8a514230ddac403ce9a30284a75a572414967c17f2bade8f4687c12e2faf3",
+    "provenanceFile": "game25D/continuous/assets/bamboo-wisdom-earth-road-v1.provenance.json",
+    "generator": "OpenAI image_gen.imagegen",
+    "processing": "Exact original PNG copied without RGB editing, resizing or upscaling. Runtime registration and organic alpha integration are separate work owned by parent.",
+    "note": "Final uses original v1 wider clear soil lane. Native PNG remains unchanged; no source resizing/upscaling or RGB retouch.",
+    "selectionRationale": "The narrower v2 candidate left supported foot positions visually on flowers. V1 restores a broader clear soil lane; collision/route/support were kept unchanged rather than made wider to match artwork."
+  },
+  "originalAssets": [
+    {
+      "file": "game25D/bamboo/assets/bamboo-region-straight.png",
+      "sha256": "af2940d198d18aa22adf76437c3955202546ea85a331a365df9d94bf0b284887",
+      "baselineByteIdentical": true
+    },
+    {
+      "file": "game25D/wisdom/assets/wisdom-capital-station-clear.png",
+      "sha256": "9bcce9a5e00e564f7d917a126f4180c5dc7358a591ab780397b9b1bb7c5867f2",
+      "baselineByteIdentical": true
+    },
+    {
+      "file": "game25D/continuous/assets/seam-bamboo-wisdom.png",
+      "sha256": "461933bd2d73069a3172ca77b4f2c26549c7d0354847b5c3c3a929c21e678884",
+      "baselineByteIdentical": true
+    },
+    {
+      "file": "game25D/continuous/assets/seam-effort-bamboo.png",
+      "sha256": "175820339ac3f164d58054ce7a538cf73e6e312ba54c325a62aeb853957c6ee6",
+      "baselineByteIdentical": true
+    }
+  ],
+  "roadDerivation": {
+    "routeAtlas": [
+      [
+        8598,
+        3116
+      ],
+      [
+        8735,
+        3144
+      ],
+      [
+        8915,
+        3164
+      ],
+      [
+        9108.75,
+        3207.5
+      ],
+      [
+        9268,
+        3207
+      ],
+      [
+        9427.5,
+        3207.5
+      ],
+      [
+        9504,
+        3173
+      ],
+      [
+        9598,
+        3133
+      ],
+      [
+        9710,
+        3114
+      ],
+      [
+        9935,
+        3095
+      ]
+    ],
+    "preciseNativeRouteOverrides": [
+      {
+        "atlas": [
+          8915,
+          3163.75
+        ],
+        "nativeRegion": "bamboo",
+        "native": [
+          1430,
+          635
+        ]
+      },
+      {
+        "atlas": [
+          9503.75,
+          3172.5
+        ],
+        "nativeRegion": "wisdom",
+        "native": [
+          85,
+          737
+        ]
+      },
+      {
+        "atlas": [
+          9597.5,
+          3132.5
+        ],
+        "nativeRegion": "wisdom",
+        "native": [
+          160,
+          705
+        ]
+      },
+      {
+        "atlas": [
+          9710,
+          3113.75
+        ],
+        "nativeRegion": "wisdom",
+        "native": [
+          250,
+          690
+        ]
+      },
+      {
+        "atlas": [
+          9935,
+          3095
+        ],
+        "nativeRegion": "wisdom",
+        "native": [
+          430,
+          675
+        ]
+      }
+    ],
+    "actualFloorPolygons": [
+      {
+        "id": "bamboo-main-painted-floor",
+        "pathId": "bamboo-main-road",
+        "kind": "path",
+        "atlasPolygon": [
+          [
+            9217.5,
+            3151.25
+          ],
+          [
+            9021.25,
+            3123.75
+          ],
+          [
+            8843.75,
+            3093.75
+          ],
+          [
+            8736.25,
+            3073.75
+          ],
+          [
+            8616.25,
+            3057.5
+          ],
+          [
+            8567.5,
+            3048.75
+          ],
+          [
+            8530,
+            3072.5
+          ],
+          [
+            8518.75,
+            3036.25
+          ],
+          [
+            8497.5,
+            2996.25
+          ],
+          [
+            8448.75,
+            2963.75
+          ],
+          [
+            8371.25,
+            2941.25
+          ],
+          [
+            8285,
+            2936.25
+          ],
+          [
+            8163.75,
+            2922.5
+          ],
+          [
+            8052.5,
+            2911.25
+          ],
+          [
+            8052.5,
+            2940
+          ],
+          [
+            8152.5,
+            2963.75
+          ],
+          [
+            8252.5,
+            2977.5
+          ],
+          [
+            8352.5,
+            2987.5
+          ],
+          [
+            8401.25,
+            3001.25
+          ],
+          [
+            8438.75,
+            3026.25
+          ],
+          [
+            8452.5,
+            3056.25
+          ],
+          [
+            8471.25,
+            3093.75
+          ],
+          [
+            8508.75,
+            3123.75
+          ],
+          [
+            8562.5,
+            3151.25
+          ],
+          [
+            8620,
+            3173.75
+          ],
+          [
+            8732.5,
+            3188.75
+          ],
+          [
+            8840,
+            3215
+          ],
+          [
+            9021.25,
+            3247.5
+          ],
+          [
+            9217.5,
+            3283.75
+          ]
+        ],
+        "heightRange": [
+          0,
+          0.55
+        ]
+      },
+      {
+        "id": "bamboo-road-1",
+        "pathId": "bamboo-west-exit",
+        "kind": "path",
+        "atlasPolygon": [
+          [
+            9935,
+            3056.25
+          ],
+          [
+            9710,
+            3072.5
+          ],
+          [
+            9710,
+            3155
+          ],
+          [
+            9935,
+            3128.75
+          ]
+        ],
+        "heightRange": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "bamboo-road-2",
+        "pathId": "bamboo-west-exit",
+        "kind": "path",
+        "atlasPolygon": [
+          [
+            9710,
+            3072.5
+          ],
+          [
+            9588.75,
+            3095
+          ],
+          [
+            9607.5,
+            3172.5
+          ],
+          [
+            9710,
+            3155
+          ]
+        ],
+        "heightRange": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "bamboo-road-3",
+        "pathId": "bamboo-west-exit",
+        "kind": "path",
+        "atlasPolygon": [
+          [
+            9588.75,
+            3095
+          ],
+          [
+            9485,
+            3138.75
+          ],
+          [
+            9522.5,
+            3207.5
+          ],
+          [
+            9607.5,
+            3172.5
+          ]
+        ],
+        "heightRange": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "bamboo-road-4",
+        "pathId": "bamboo-west-exit",
+        "kind": "path",
+        "atlasPolygon": [
+          [
+            9485,
+            3138.75
+          ],
+          [
+            9407.5,
+            3177.5
+          ],
+          [
+            9447.5,
+            3238.75
+          ],
+          [
+            9522.5,
+            3207.5
+          ]
+        ],
+        "heightRange": [
+          0,
+          0
+        ]
+      }
+    ],
+    "kerbAllowanceEachSide": 14,
+    "outerContourAtlas": [
+      [
+        8598,
+        3026.2244
+      ],
+      [
+        8616.25,
+        3029.5
+      ],
+      [
+        8736.25,
+        3045.75
+      ],
+      [
+        8843.75,
+        3065.75
+      ],
+      [
+        9021.25,
+        3095.75
+      ],
+      [
+        9217.5,
+        3123.25
+      ],
+      [
+        9407.5,
+        3149.5
+      ],
+      [
+        9485,
+        3110.75
+      ],
+      [
+        9588.75,
+        3067
+      ],
+      [
+        9710,
+        3044.5
+      ],
+      [
+        9935,
+        3028.25
+      ],
+      [
+        9935,
+        3156.75
+      ],
+      [
+        9710,
+        3183
+      ],
+      [
+        9607.5,
+        3200.5
+      ],
+      [
+        9522.5,
+        3235.5
+      ],
+      [
+        9447.5,
+        3266.75
+      ],
+      [
+        9217.5,
+        3311.75
+      ],
+      [
+        9021.25,
+        3275.5
+      ],
+      [
+        8840,
+        3243
+      ],
+      [
+        8732.5,
+        3216.75
+      ],
+      [
+        8620,
+        3201.75
+      ],
+      [
+        8598,
+        3193.1413
+      ]
+    ],
+    "maximumCoverDistanceToRoute": 90.591,
+    "derivation": "Exact full road-floor boundary clipped at x8598 and x9935. Bamboo end and Wisdom end are joined across the existing gap by the two straight verge edges. This is an art contour, not new collision geometry.",
+    "notes": [
+      "A uniform ±85 corridor is narrower than the complete Bamboo stone-floor +14 kerb envelope near x9217.5. Follow the actual floor contour instead of clipping all road coverage to ±85.",
+      "The outer feather remains local to road/verges; no whole-forest rectangle.",
+      "Use original foreground layers unchanged. No old foreground object intersects this recommended outer mask.",
+      "Do not union the broad Wisdom front-square or the circular wheel-front-court into this repaint."
+    ],
+    "initialGeometryContour": [
+      [
+        8598,
+        3040.2244
+      ],
+      [
+        8616.25,
+        3043.5
+      ],
+      [
+        8736.25,
+        3059.75
+      ],
+      [
+        8843.75,
+        3079.75
+      ],
+      [
+        9021.25,
+        3109.75
+      ],
+      [
+        9217.5,
+        3137.25
+      ],
+      [
+        9407.5,
+        3163.5
+      ],
+      [
+        9485,
+        3124.75
+      ],
+      [
+        9588.75,
+        3081
+      ],
+      [
+        9710,
+        3058.5
+      ],
+      [
+        9935,
+        3042.25
+      ],
+      [
+        9935,
+        3142.75
+      ],
+      [
+        9710,
+        3169
+      ],
+      [
+        9607.5,
+        3186.5
+      ],
+      [
+        9522.5,
+        3221.5
+      ],
+      [
+        9447.5,
+        3252.75
+      ],
+      [
+        9217.5,
+        3297.75
+      ],
+      [
+        9021.25,
+        3261.5
+      ],
+      [
+        8840,
+        3229
+      ],
+      [
+        8732.5,
+        3202.75
+      ],
+      [
+        8620,
+        3187.75
+      ],
+      [
+        8598,
+        3179.1413
+      ]
+    ],
+    "initialContourStatus": "Reference derivation only. Final alpha is expanded for retained-seam paving and flower verges, with a new left cap at8525.",
+    "finalContourAtlas": [
+      [
+        8525,
+        3042
+      ],
+      [
+        8598,
+        3020
+      ],
+      [
+        8616,
+        3020
+      ],
+      [
+        8736,
+        3040
+      ],
+      [
+        8844,
+        3060
+      ],
+      [
+        9021,
+        3085
+      ],
+      [
+        9217,
+        3100
+      ],
+      [
+        9407,
+        3100
+      ],
+      [
+        9485,
+        3090
+      ],
+      [
+        9589,
+        3050
+      ],
+      [
+        9710,
+        3030
+      ],
+      [
+        9935,
+        3040
+      ],
+      [
+        9935,
+        3150
+      ],
+      [
+        9710,
+        3215
+      ],
+      [
+        9608,
+        3250
+      ],
+      [
+        9523,
+        3305
+      ],
+      [
+        9447,
+        3350
+      ],
+      [
+        9217,
+        3370
+      ],
+      [
+        9021,
+        3320
+      ],
+      [
+        8840,
+        3285
+      ],
+      [
+        8732,
+        3255
+      ],
+      [
+        8620,
+        3210
+      ],
+      [
+        8598,
+        3185
+      ],
+      [
+        8525,
+        3146
+      ]
+    ],
+    "finalContourImage": [
+      [
+        5,
+        382
+      ],
+      [
+        78,
+        360
+      ],
+      [
+        96,
+        360
+      ],
+      [
+        216,
+        380
+      ],
+      [
+        324,
+        400
+      ],
+      [
+        501,
+        425
+      ],
+      [
+        697,
+        440
+      ],
+      [
+        887,
+        440
+      ],
+      [
+        965,
+        430
+      ],
+      [
+        1069,
+        390
+      ],
+      [
+        1190,
+        370
+      ],
+      [
+        1415,
+        380
+      ],
+      [
+        1415,
+        490
+      ],
+      [
+        1190,
+        555
+      ],
+      [
+        1088,
+        590
+      ],
+      [
+        1003,
+        645
+      ],
+      [
+        927,
+        690
+      ],
+      [
+        697,
+        710
+      ],
+      [
+        501,
+        660
+      ],
+      [
+        320,
+        625
+      ],
+      [
+        212,
+        595
+      ],
+      [
+        100,
+        550
+      ],
+      [
+        78,
+        525
+      ],
+      [
+        5,
+        486
+      ]
+    ],
+    "finalCoreBounds": {
+      "left": 8525,
+      "right": 9935,
+      "top": 3020,
+      "bottom": 3370
+    },
+    "leftThreshold": {
+      "capAtlasX": 8525,
+      "capImageX": 5,
+      "capAtlasY": [
+        3042,
+        3146
+      ],
+      "capImageY": [
+        382,
+        486
+      ],
+      "description": "The start of the Bamboo descending bend becoming the eastbound broad road. It is not the actual end of a creek bridge or staircase.",
+      "originalRouteNode": {
+        "native": [
+          1117,
+          578.5
+        ],
+        "atlas": [
+          8523.75,
+          3093.125
+        ],
+        "height": 0.25
+      },
+      "originalFloorAtCap": {
+        "atlasX": 8525,
+        "top": 3056.3889,
+        "bottom": 3132.064,
+        "method": "Vertical intersection with full authored Bamboo main-floor polygon."
+      },
+      "v1NativeSoilBandAtImageX5": {
+        "approximateY": [
+          358,
+          504
+        ],
+        "approximateCentreY": 431,
+        "registeredCentreAtlasY": 3091,
+        "routeCentreDifference": 2.125,
+        "method": "Read-only7-column median warm-soil RGB classification with short gap closure; includes soft dirt shoulder, not a physics guarantee."
+      },
+      "unchangedNearbyThresholds": {
+        "stoneCreekBridgeEastEndNative": [
+          927,
+          624
+        ],
+        "stoneCreekBridgeEastEndAtlas": [
+          8286.25,
+          3150
+        ],
+        "breathingStairMouthNative": [
+          1050,
+          504
+        ],
+        "breathingStairMouthAtlas": [
+          8440,
+          3000
+        ]
+      },
+      "rationale": "Moving the cap73logical left from8598 reaches the existing bend/landing transition instead of cutting across the middle of its large rectangular pavers. The left local alpha begins at5 and blends into the previously widened flower verge at78. No bridge, stair floor, route or height changed."
+    }
+  },
+  "foregroundCheck": {
+    "roundCapped85Hits": [
+      {
+        "regionId": "wisdom",
+        "id": "column-left-front",
+        "kind": "column",
+        "atlasFoot": [
+          9997.5,
+          3040
+        ],
+        "bbox": {
+          "left": 9976.25,
+          "top": 2926.25,
+          "right": 10021.25,
+          "bottom": 3037.5
+        },
+        "distanceToRoute": 77.0146,
+        "distanceToRecommendedOuterMask": 41.6488,
+        "withinRoundCapped85": true,
+        "intersectsRecommendedOuterMask": false
+      }
+    ],
+    "recommendedOuterMaskHits": [],
+    "nearest": [
+      {
+        "regionId": "wisdom",
+        "id": "column-left-front",
+        "kind": "column",
+        "atlasFoot": [
+          9997.5,
+          3040
+        ],
+        "bbox": {
+          "left": 9976.25,
+          "top": 2926.25,
+          "right": 10021.25,
+          "bottom": 3037.5
+        },
+        "distanceToRoute": 77.0146,
+        "distanceToRecommendedOuterMask": 41.6488,
+        "withinRoundCapped85": true,
+        "intersectsRecommendedOuterMask": false
+      },
+      {
+        "regionId": "wisdom",
+        "id": "court-stela-08",
+        "kind": "court-stela",
+        "atlasFoot": [
+          9690,
+          2967.5
+        ],
+        "bbox": {
+          "left": 9671.25,
+          "top": 2921.75,
+          "right": 9708.75,
+          "bottom": 2968.75
+        },
+        "distanceToRoute": 145.9231,
+        "distanceToRecommendedOuterMask": 77.0329,
+        "withinRoundCapped85": false,
+        "intersectsRecommendedOuterMask": false
+      },
+      {
+        "regionId": "wisdom",
+        "id": "court-stela-07",
+        "kind": "court-stela",
+        "atlasFoot": [
+          9765,
+          2956.25
+        ],
+        "bbox": {
+          "left": 9746.875,
+          "top": 2908,
+          "right": 9783.125,
+          "bottom": 2957.5
+        },
+        "distanceToRoute": 150.829,
+        "distanceToRecommendedOuterMask": 82.3943,
+        "withinRoundCapped85": false,
+        "intersectsRecommendedOuterMask": false
+      },
+      {
+        "regionId": "wisdom",
+        "id": "column-left-rear",
+        "kind": "column",
+        "atlasFoot": [
+          10046.25,
+          2973.75
+        ],
+        "bbox": {
+          "left": 10020,
+          "top": 2866.25,
+          "right": 10070,
+          "bottom": 2973.75
+        },
+        "distanceToRoute": 155.0454,
+        "distanceToRecommendedOuterMask": 107.89,
+        "withinRoundCapped85": false,
+        "intersectsRecommendedOuterMask": false
+      }
+    ],
+    "note": "The sole 85-radius round-capped hit is column-left-front beyond the right threshold. Ending at x9935 leaves its westernmost x9976.25 untouched. Do not remove this column.",
+    "originalFloorContourAssessment": [],
+    "finalCoreIntersections": [],
+    "finalThreeSigmaIntersections": [],
+    "nearestFinalCore": [
+      {
+        "regionId": "wisdom",
+        "id": "column-left-front",
+        "distanceToFinalMaskCore": 44.7682,
+        "intersectsFinalMaskCore": false,
+        "insideThreeSigmaBlur": false
+      },
+      {
+        "regionId": "wisdom",
+        "id": "court-stela-08",
+        "distanceToFinalMaskCore": 62.7131,
+        "intersectsFinalMaskCore": false,
+        "insideThreeSigmaBlur": false
+      },
+      {
+        "regionId": "wisdom",
+        "id": "court-stela-07",
+        "distanceToFinalMaskCore": 75.1281,
+        "intersectsFinalMaskCore": false,
+        "insideThreeSigmaBlur": false
+      },
+      {
+        "regionId": "wisdom",
+        "id": "court-stela-09",
+        "distanceToFinalMaskCore": 84.2535,
+        "intersectsFinalMaskCore": false,
+        "insideThreeSigmaBlur": false
+      },
+      {
+        "regionId": "wisdom",
+        "id": "court-stela-06",
+        "distanceToFinalMaskCore": 101.2412,
+        "intersectsFinalMaskCore": false,
+        "insideThreeSigmaBlur": false
+      }
+    ],
+    "finalConclusion": "No Bamboo/Wisdom foreground silhouette intersects the final mask core or its effective3-sigma24logical Gaussian fringe. Keep original foreground objects and depths unchanged."
+  },
+  "adjacentCourtBranch": {
+    "surfaces": [
+      {
+        "id": "court-west-lower-3",
+        "pathId": "court-west-lower-stairs",
+        "kind": "stairs",
+        "atlasPolygon": [
+          [
+            9462.5,
+            2957.5
+          ],
+          [
+            9491.25,
+            3003.75
+          ],
+          [
+            9588.75,
+            3005
+          ],
+          [
+            9562.5,
+            2957.5
+          ]
+        ],
+        "heightRange": [
+          0,
+          0.45
+        ]
+      },
+      {
+        "id": "court-west-lower-4",
+        "pathId": "court-west-lower-stairs",
+        "kind": "stairs",
+        "atlasPolygon": [
+          [
+            9491.25,
+            3003.75
+          ],
+          [
+            9565,
+            3041.25
+          ],
+          [
+            9650,
+            3083.75
+          ],
+          [
+            9588.75,
+            3005
+          ]
+        ],
+        "heightRange": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "court-west-lower-5",
+        "pathId": "court-west-lower-stairs",
+        "kind": "stairs",
+        "atlasPolygon": [
+          [
+            9565,
+            3041.25
+          ],
+          [
+            9672.5,
+            3073.75
+          ],
+          [
+            9747.5,
+            3153.75
+          ],
+          [
+            9650,
+            3083.75
+          ]
+        ],
+        "heightRange": [
+          0,
+          0
+        ]
+      }
+    ],
+    "note": "court-west-lower-4/5 remain flat height0 branch floors despite kind=stairs; no route/height changed. The expanded paint is local to road and flower verge; the elevated court/markers are kept."
+  },
+  "exclusions": [
+    "Original Bamboo creek bridge and breathing staircase remain unchanged. The new left cap is their downstream road bend, not the bridge tail.",
+    "Original Wisdom wheel, court, waterfall, city architecture and foreground layers remain unchanged.",
+    "Original full-scene B-W seam remains as the vegetation underpainting; final RGBA road and flower verge cover its central paving.",
+    "City-square endpoint remains atx9935, before the old left-front column."
+  ],
+  "originalScopeSuperseded": [
+    "Originally planned omission of the old full-scene B-W seam exposed a bare grass tile and was rejected after preview. Final runtime retains it as the vegetation underpainting.",
+    "Original floor-derived22-point mask is retained as derivation evidence; final24-point mask is wider to erase the retained stone strip and preserve a clear soil lane for supported foot positions.",
+    "Initial left capx8598 was moved to8525 after independent native-art/route review.",
+    "Final v1 wider soil source replaces the rejected v2 narrow-lane trial; originalv1 source bytes are unchanged."
+  ],
+  "runtimeReview": {
+    "sourceFile": "game25D/continuous/earth-road-art.js",
+    "sourceSHA256": "abbdb29c67326f35f434e5debd1fc73552c4982589fe0ad6e908a901365b4f9f",
+    "actualPlacement": {
+      "nativeWidth": 1536,
+      "nativeHeight": 1024,
+      "scale": 1,
+      "left": 8520,
+      "top": 2660
+    },
+    "registrationCompensation": {
+      "actualTop": 2660,
+      "originalRequestedTop": 2710,
+      "reason": "Native image road centres registered50logical higher after inspection; final alpha separately traces actual atlas art coverage.",
+      "finalPointCount": 24,
+      "intentionallyExpandedBeyondInitialScope": true,
+      "exactOriginalContourMatchClaimed": false
+    },
+    "actualMask": {
+      "nativePath": "M5 382 L78 360 L96 360 L216 380 L324 400 L501 425 L697 440 L887 440 L965 430 L1069 390 L1190 370 L1415 380 L1415 490 L1190 555 L1088 590 L1003 645 L927 690 L697 710 L501 660 L320 625 L212 595 L100 550 L78 525 L5 486 Z",
+      "imageContour": [
+        [
+          5,
+          382
+        ],
+        [
+          78,
+          360
+        ],
+        [
+          96,
+          360
+        ],
+        [
+          216,
+          380
+        ],
+        [
+          324,
+          400
+        ],
+        [
+          501,
+          425
+        ],
+        [
+          697,
+          440
+        ],
+        [
+          887,
+          440
+        ],
+        [
+          965,
+          430
+        ],
+        [
+          1069,
+          390
+        ],
+        [
+          1190,
+          370
+        ],
+        [
+          1415,
+          380
+        ],
+        [
+          1415,
+          490
+        ],
+        [
+          1190,
+          555
+        ],
+        [
+          1088,
+          590
+        ],
+        [
+          1003,
+          645
+        ],
+        [
+          927,
+          690
+        ],
+        [
+          697,
+          710
+        ],
+        [
+          501,
+          660
+        ],
+        [
+          320,
+          625
+        ],
+        [
+          212,
+          595
+        ],
+        [
+          100,
+          550
+        ],
+        [
+          78,
+          525
+        ],
+        [
+          5,
+          486
+        ]
+      ],
+      "atlasContour": [
+        [
+          8525,
+          3042
+        ],
+        [
+          8598,
+          3020
+        ],
+        [
+          8616,
+          3020
+        ],
+        [
+          8736,
+          3040
+        ],
+        [
+          8844,
+          3060
+        ],
+        [
+          9021,
+          3085
+        ],
+        [
+          9217,
+          3100
+        ],
+        [
+          9407,
+          3100
+        ],
+        [
+          9485,
+          3090
+        ],
+        [
+          9589,
+          3050
+        ],
+        [
+          9710,
+          3030
+        ],
+        [
+          9935,
+          3040
+        ],
+        [
+          9935,
+          3150
+        ],
+        [
+          9710,
+          3215
+        ],
+        [
+          9608,
+          3250
+        ],
+        [
+          9523,
+          3305
+        ],
+        [
+          9447,
+          3350
+        ],
+        [
+          9217,
+          3370
+        ],
+        [
+          9021,
+          3320
+        ],
+        [
+          8840,
+          3285
+        ],
+        [
+          8732,
+          3255
+        ],
+        [
+          8620,
+          3210
+        ],
+        [
+          8598,
+          3185
+        ],
+        [
+          8525,
+          3146
+        ]
+      ],
+      "pointCount": 24,
+      "gaussianStdDeviation": 8,
+      "cssMask": false,
+      "preparation": "SVG alpha rendered once at1536x1024, destination-in composite, ordinary decoded RGBA PNG IMG in world and overview; temporary canvas reset to1x1.",
+      "alphaProbe": {
+        "roadLocal": [
+          748,
+          547
+        ],
+        "roadAtlas": [
+          9268,
+          3207
+        ],
+        "minimum": 250,
+        "cornerLocal": [
+          0,
+          0
+        ],
+        "maximum": 5
+      }
+    },
+    "onlyBambooWisdomReplaced": {
+      "passed": true,
+      "evidence": "Only bamboo-wisdom mounts the new overlay, after the old generic seam has been appended. The old full-scene seam stays as a vegetation underpainting; all other seam and foreground logic stays intact.",
+      "otherTrackedEdits": [
+        "game25D/continuous/artwork.js",
+        "game25D/continuous/continuous.js",
+        "game25D/continuous/index.html"
+      ],
+      "controllerChanges": "Only cache query from artwork.js?v=visible-bridge-2 to artwork.js?v=bamboo-earth-road-1; no controller movement/progress behavior changed."
+    },
+    "defects": [],
+    "visualDifferencesToSuggestedScope": [
+      {
+        "item": "Endpoint blending follows real thresholds, without90logical gradient",
+        "status": "Final uses Gaussian8 edge softness and a left bend threshold; exact endpoint appearance belongs to browser QA.",
+        "details": "The finalcap is at8525 and has3-sigma fringe24logical; original suggested90logical fade is superseded. Right endpoint is the painted native city-square threshold."
+      }
+    ],
+    "limitations": [
+      "Independent static native-art/coordinate/hash review. Browser QA is recorded separately; no physical iPad Safari assertion.",
+      "RGB soil-band classification is approximate and not a walkability guarantee. Existing physical floor and navigation retain authority.",
+      "Gaussian fringe is not mathematically compact;3-sigma24logical is the effective visual support used in silhouette-distance checks.",
+      "A single road-material sample does not claim every old whole-world scenery seam is invisible."
+    ],
+    "resolvedDefects": [
+      {
+        "id": "retained-seam-road-outside-new-mask",
+        "status": "Resolved in final artwork source by expanding alpha; browser result recorded separately by QA",
+        "originalFailure": "The first floor-derived contour assumed the old full-scene seam was removed. Restoring its vegetation also restored a horizontal stone band outside the sloping contour near the central/right connection.",
+        "correction": "Final24-point mask covers the native module floor AND wider retained seam paving with v1 flower/grass verges; the old full-scene seam remains beneath it.",
+        "points": [
+          {
+            "atlas": [
+              9400,
+              3148
+            ],
+            "insideFinalMask": true
+          },
+          {
+            "atlas": [
+              9400,
+              3280
+            ],
+            "insideFinalMask": true
+          }
+        ],
+        "note": "Final alpha intentionally differs from the original geometry-derived22-point scope. No claim of exact original-contour correspondence or complete whole-map seamlessness."
+      }
+    ]
+  },
+  "geometryByteInvariant": {
+    "checkedCount": 36,
+    "allByteIdentical": true,
+    "files": [
+      {
+        "file": "game25D/arrival-facing.js",
+        "baselineSHA256": "56ae975e22dade23288718c7abd21184bd2c3950e9cbb3799c3fb3bc4f4e2c6b",
+        "currentSHA256": "56ae975e22dade23288718c7abd21184bd2c3950e9cbb3799c3fb3bc4f4e2c6b",
+        "byteIdentical": true
+      },
+      {
+        "file": "game25D/bamboo/geography.js",
+        "baselineSHA256": "e87cf4efc5afd5f06c3f19843b51e064d1efcb9eec27224df5f0ae75387e88ca",
+        "currentSHA256": "e87cf4efc5afd5f06c3f19843b51e064d1efcb9eec27224df5f0ae75387e88ca",
+        "byteIdentical": true
+      },
+      {
+        "file": "game25D/bamboo/occlusion.js",
+        "baselineSHA256": "fe27bbd7c6f7377b6bde9f1e9d0fa28d434659933252ba9c80b3b1d4aa45bd8b",
+        "currentSHA256": "fe27bbd7c6f7377b6bde9f1e9d0fa28d434659933252ba9c80b3b1d4aa45bd8b",
+        "byteIdentical": true
+      },
+      {
+        "file": "game25D/bamboo/terrain.js",
+        "baselineSHA256": "de0da6e0a752f54885f806910478f5d436661c9d5653b1eca6cda36bf1f05083",
+        "currentSHA256": "de0da6e0a752f54885f806910478f5d436661c9d5653b1eca6cda36bf1f05083",
+        "byteIdentical": true
+      },
+      {
+        "file": "game25D/continuous/layout.js",
+        "baselineSHA256": "1e7a00267637e39ae9723d6bf4b446ce7b7aa6ea618e653d79557cd5f2a60c5f",
+        "currentSHA256": "1e7a00267637e39ae9723d6bf4b446ce7b7aa6ea618e653d79557cd5f2a60c5f",
+        "byteIdentical": true
+      },
+      {
+        "file": "game25D/continuous/navigation.js",
+        "baselineSHA256": "5721ddebe1010f44cb8b0ee4963592d98d569b41e9b09ed3dc7130a30ec0eebc",
+        "currentSHA256": "5721ddebe1010f44cb8b0ee4963592d98d569b41e9b09ed3dc7130a30ec0eebc",
+        "byteIdentical": true
+      },
+      {
+        "file": "game25D/continuous/terrain.js",
+        "baselineSHA256": "2f8d22d6aa5846cf62093c0d95d02dead57f2ad8cc56ab28ea79f0f22a6e9aeb",
+        "currentSHA256": "2f8d22d6aa5846cf62093c0d95d02dead57f2ad8cc56ab28ea79f0f22a6e9aeb",
+        "byteIdentical": true
+      },
+      {
+        "file": "game25D/effort/geography.js",
+        "baselineSHA256": "805e49fd2a24ba32341c805c781f3521e7e9bbb5c45566f60ceae9275453e043",
+        "currentSHA256": "805e49fd2a24ba32341c805c781f3521e7e9bbb5c45566f60ceae9275453e043",
+        "byteIdentical": true
+      },
+      {
+        "file": "game25D/effort/occlusion.js",
+        "baselineSHA256": "7fa34523d480610d03a2da12f009c7f47e262fd2d630e4a8f5fd994be1191fe7",
+        "currentSHA256": "7fa34523d480610d03a2da12f009c7f47e262fd2d630e4a8f5fd994be1191fe7",
+        "byteIdentical": true
+      },
+      {
+        "file": "game25D/effort/terrain.js",
+        "baselineSHA256": "94c63a2ef9ae59af261de80136a61355257a3f7df87e5c7209717e77d52ffe3f",
+        "currentSHA256": "94c63a2ef9ae59af261de80136a61355257a3f7df87e5c7209717e77d52ffe3f",
+        "byteIdentical": true
+      },
+      {
+        "file": "game25D/fjord/geography.js",
+        "baselineSHA256": "977c7d87c23ad027e4cdfeae44af29c5124253898ae69c7a4c20cebcda3bfe8f",
+        "currentSHA256": "977c7d87c23ad027e4cdfeae44af29c5124253898ae69c7a4c20cebcda3bfe8f",
+        "byteIdentical": true
+      },
+      {
+        "file": "game25D/fjord/occlusion.js",
+        "baselineSHA256": "0d1d5a8e4dd1fb679a7270336c008900ab31262f530ac60b6ed5beaae268874a",
+        "currentSHA256": "0d1d5a8e4dd1fb679a7270336c008900ab31262f530ac60b6ed5beaae268874a",
+        "byteIdentical": true
+      },
+      {
+        "file": "game25D/fjord/sailing-terrain.js",
+        "baselineSHA256": "288d0d317fb417c27405a12bd90f932304b42bf96934e2deb46ef336624779b4",
+        "currentSHA256": "288d0d317fb417c27405a12bd90f932304b42bf96934e2deb46ef336624779b4",
+        "byteIdentical": true
+      },
+      {
+        "file": "game25D/fjord/terrain.js",
+        "baselineSHA256": "af7a31ef4c79ad07a8ff6769ed4aae6a2e6493cdf9ed3e5c47722e66d80a8f35",
+        "currentSHA256": "af7a31ef4c79ad07a8ff6769ed4aae6a2e6493cdf9ed3e5c47722e66d80a8f35",
+        "byteIdentical": true
+      },
+      {
+        "file": "game25D/northsea/geography.js",
+        "baselineSHA256": "7f43bf42348d536fc0541f6fa37a489ed9876d25b825ef41d59407cc2c918638",
+        "currentSHA256": "7f43bf42348d536fc0541f6fa37a489ed9876d25b825ef41d59407cc2c918638",
+        "byteIdentical": true
+      },
+      {
+        "file": "game25D/northsea/layout.js",
+        "baselineSHA256": "5ac43a658e32ac3740f52c77aeb77586672a9bddffe7c4689b5ee7d167ce1d34",
+        "currentSHA256": "5ac43a658e32ac3740f52c77aeb77586672a9bddffe7c4689b5ee7d167ce1d34",
+        "byteIdentical": true
+      },
+      {
+        "file": "game25D/northsea/navigation.js",
+        "baselineSHA256": "76eaa6fb6a6f0bc9dd9f6a956d607693a01ba624f12ce0df193d461c9aefbc25",
+        "currentSHA256": "76eaa6fb6a6f0bc9dd9f6a956d607693a01ba624f12ce0df193d461c9aefbc25",
+        "byteIdentical": true
+      },
+      {
+        "file": "game25D/northsea/occlusion.js",
+        "baselineSHA256": "d316d14af2cf0df186d5f323b8d1a6556e4ec214187d1ba505402b40183e6509",
+        "currentSHA256": "d316d14af2cf0df186d5f323b8d1a6556e4ec214187d1ba505402b40183e6509",
+        "byteIdentical": true
+      },
+      {
+        "file": "game25D/northsea/position-migration.js",
+        "baselineSHA256": "0105471a24acaf746debc4cf13e7fe94f86763dba0521ac23b4a505e0091174b",
+        "currentSHA256": "0105471a24acaf746debc4cf13e7fe94f86763dba0521ac23b4a505e0091174b",
+        "byteIdentical": true
+      },
+      {
+        "file": "game25D/northsea/terrain.js",
+        "baselineSHA256": "86a1e379aa2715e3e5629caa9f9abcd3fe85b5522c343d381b7022b725e6c2dc",
+        "currentSHA256": "86a1e379aa2715e3e5629caa9f9abcd3fe85b5522c343d381b7022b725e6c2dc",
+        "byteIdentical": true
+      },
+      {
+        "file": "game25D/northsea/water-layout.js",
+        "baselineSHA256": "7e963fdef722de3e487c4284275f15e3aafd35083e5a42e38ef7afd7f72dc695",
+        "currentSHA256": "7e963fdef722de3e487c4284275f15e3aafd35083e5a42e38ef7afd7f72dc695",
+        "byteIdentical": true
+      },
+      {
+        "file": "game25D/peninsula/geography.js",
+        "baselineSHA256": "2577a829d1acf377486f32f6b1d26faec3dc513c054a865a153ca83114b6264c",
+        "currentSHA256": "2577a829d1acf377486f32f6b1d26faec3dc513c054a865a153ca83114b6264c",
+        "byteIdentical": true
+      },
+      {
+        "file": "game25D/peninsula/occlusion.js",
+        "baselineSHA256": "a32254d991dd4528130a1efe2f286697be4e8eaaf79c5fc4c852c95326a94afe",
+        "currentSHA256": "a32254d991dd4528130a1efe2f286697be4e8eaaf79c5fc4c852c95326a94afe",
+        "byteIdentical": true
+      },
+      {
+        "file": "game25D/peninsula/terrain.js",
+        "baselineSHA256": "8fe59552a91ed025d867b85a1ba8f96ca9ec651c7152654d89cbe5e68ccc55bf",
+        "currentSHA256": "8fe59552a91ed025d867b85a1ba8f96ca9ec651c7152654d89cbe5e68ccc55bf",
+        "byteIdentical": true
+      },
+      {
+        "file": "game25D/region-controls-layout.js",
+        "baselineSHA256": "68884c7de9d186fb4146ab50fcc39d74da2aa16c6bbdff19fb9e24da76331cbf",
+        "currentSHA256": "68884c7de9d186fb4146ab50fcc39d74da2aa16c6bbdff19fb9e24da76331cbf",
+        "byteIdentical": true
+      },
+      {
+        "file": "game25D/regions.js",
+        "baselineSHA256": "0a37a426b067bb95e7c566840bdfe64b142f1032bfa4a6e6e258fc3d5c2d26df",
+        "currentSHA256": "0a37a426b067bb95e7c566840bdfe64b142f1032bfa4a6e6e258fc3d5c2d26df",
+        "byteIdentical": true
+      },
+      {
+        "file": "game25D/sandsea/geography.js",
+        "baselineSHA256": "8b2bf760267eb8b0e084f45fe2acd8b687eb4ff214ff8a58b3efa8c737d66dce",
+        "currentSHA256": "8b2bf760267eb8b0e084f45fe2acd8b687eb4ff214ff8a58b3efa8c737d66dce",
+        "byteIdentical": true
+      },
+      {
+        "file": "game25D/sandsea/mirror-layout.js",
+        "baselineSHA256": "30769b0a6c37df4d6c0c1bb2d8dab3bd8e39b7085282e4b6b0d3fa66aa55f6cc",
+        "currentSHA256": "30769b0a6c37df4d6c0c1bb2d8dab3bd8e39b7085282e4b6b0d3fa66aa55f6cc",
+        "byteIdentical": true
+      },
+      {
+        "file": "game25D/sandsea/occlusion.js",
+        "baselineSHA256": "1b7564bdca35ed29fb243d1b90c0e212099973a9cbb9340e1cf6f0c6ceeea7f1",
+        "currentSHA256": "1b7564bdca35ed29fb243d1b90c0e212099973a9cbb9340e1cf6f0c6ceeea7f1",
+        "byteIdentical": true
+      },
+      {
+        "file": "game25D/sandsea/terrain.js",
+        "baselineSHA256": "d936800e9b74f180c89a569d37e431f26f985754d8ddab9220448649984a02f9",
+        "currentSHA256": "d936800e9b74f180c89a569d37e431f26f985754d8ddab9220448649984a02f9",
+        "byteIdentical": true
+      },
+      {
+        "file": "game25D/wisdom/geography.js",
+        "baselineSHA256": "ed55c477a346dfd2568bf6d99ff6ab29f9768773b5fb6052bdb657d2b8830ba4",
+        "currentSHA256": "ed55c477a346dfd2568bf6d99ff6ab29f9768773b5fb6052bdb657d2b8830ba4",
+        "byteIdentical": true
+      },
+      {
+        "file": "game25D/wisdom/navigation.js",
+        "baselineSHA256": "67ebbc04a697ab86775f22c99f43e18245ed94a0ef5cb0f7089de4b1531bb9bc",
+        "currentSHA256": "67ebbc04a697ab86775f22c99f43e18245ed94a0ef5cb0f7089de4b1531bb9bc",
+        "byteIdentical": true
+      },
+      {
+        "file": "game25D/wisdom/occlusion.js",
+        "baselineSHA256": "5cb1aa743577b1f74b3f2142893afff3c1d1ca738ccd8fb0a254a0c3b7da32d9",
+        "currentSHA256": "5cb1aa743577b1f74b3f2142893afff3c1d1ca738ccd8fb0a254a0c3b7da32d9",
+        "byteIdentical": true
+      },
+      {
+        "file": "game25D/wisdom/terrain.js",
+        "baselineSHA256": "0e2a5a6341426298f87d96aa46e49a5cf79f7e6beb8a4ca134a5488d3aebbbe9",
+        "currentSHA256": "0e2a5a6341426298f87d96aa46e49a5cf79f7e6beb8a4ca134a5488d3aebbbe9",
+        "byteIdentical": true
+      },
+      {
+        "file": "game25D/world/geography.js",
+        "baselineSHA256": "22437f9558ea4ab452d2b8556e8583c44953558d00ce6d705a1390ae2213e803",
+        "currentSHA256": "22437f9558ea4ab452d2b8556e8583c44953558d00ce6d705a1390ae2213e803",
+        "byteIdentical": true
+      },
+      {
+        "file": "game25D/world/terrain.js",
+        "baselineSHA256": "48470ad051a65eec8aa358b64a6bb82cc9e07d8f2ca71800fd9df92681989490",
+        "currentSHA256": "48470ad051a65eec8aa358b64a6bb82cc9e07d8f2ca71800fd9df92681989490",
+        "byteIdentical": true
+      }
+    ]
+  }
+}

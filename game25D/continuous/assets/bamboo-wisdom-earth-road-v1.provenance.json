@@ -1,0 +1,141 @@
+{
+  "project": "SutraZen",
+  "created_date": "2026-12-03",
+  "asset_scope": "Only bamboo east exit to wisdom capital west approach; continuous packed-earth road sample approved from user screenshot. No whole-map road replacement.",
+  "generator": "OpenAI image_gen.imagegen",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "transparent_background": false,
+  "processing": "Exact original PNG copied without RGB editing, resizing or upscaling. Runtime registration and organic alpha integration are separate work owned by parent.",
+  "requested_runtime_registration": {
+    "left": 8520,
+    "top": 2710,
+    "scale": 1,
+    "requested_world_rectangle": [
+      8520,
+      2710,
+      10056,
+      3734
+    ],
+    "note": "Parent may adjust top to 2660 based on observed road centres; this is not a change to native image."
+  },
+  "requested_road_centres": [
+    [
+      78,
+      406
+    ],
+    [
+      215,
+      434
+    ],
+    [
+      395,
+      454
+    ],
+    [
+      589,
+      498
+    ],
+    [
+      748,
+      498
+    ],
+    [
+      908,
+      498
+    ],
+    [
+      984,
+      463
+    ],
+    [
+      1078,
+      423
+    ],
+    [
+      1190,
+      404
+    ],
+    [
+      1415,
+      385
+    ]
+  ],
+  "measurement_method": "Read-only approximate RGB warm-soil-band analysis over 7-column median, short gap closure, longest band in y300..719. Includes some soft soil shoulder; not an exact clear-lane measurement and not a physics guarantee.",
+  "design_limits": "Native painting is opaque. Compose only road and narrow organic verge; preserve original bamboo stream bridge, waterfall, lake, dependent-origination court and royal city architecture. Actual rendered road must be checked against unchanged physical corridor.",
+  "revision": "v1",
+  "file": "bamboo-wisdom-earth-road-v1.png",
+  "bytes": 3817998,
+  "sha256": "7525cbb4fd2b9cb7f1c7529fbca047ff76554452842ebbd9d48952120af83614",
+  "original_generated_png": "/workspace/generated_images/exec-ca396344-1d45-4d09-84ce-99d34738b5fe.png",
+  "prompt_file": "bamboo-wisdom-earth-road-v1.prompt.txt",
+  "references": [
+    {
+      "file": "game25D/continuous/assets/seam-bamboo-wisdom.png",
+      "sha256": "461933bd2d73069a3172ca77b4f2c26549c7d0354847b5c3c3a929c21e678884"
+    },
+    {
+      "file": "game25D/bamboo/assets/bamboo-region-straight.png",
+      "sha256": "af2940d198d18aa22adf76437c3955202546ea85a331a365df9d94bf0b284887"
+    },
+    {
+      "file": "game25D/wisdom/assets/wisdom-capital-station-clear.png",
+      "sha256": "9bcce9a5e00e564f7d917a126f4180c5dc7358a591ab780397b9b1bb7c5867f2"
+    }
+  ],
+  "observed_warm_soil_bands": [
+    [
+      78,
+      370,
+      536
+    ],
+    [
+      215,
+      400,
+      565
+    ],
+    [
+      395,
+      434,
+      606
+    ],
+    [
+      589,
+      463,
+      639
+    ],
+    [
+      748,
+      464,
+      645
+    ],
+    [
+      908,
+      445,
+      619
+    ],
+    [
+      984,
+      418,
+      612
+    ],
+    [
+      1078,
+      373,
+      572
+    ],
+    [
+      1190,
+      355,
+      523
+    ],
+    [
+      1415,
+      343,
+      478
+    ]
+  ],
+  "review": "Inspected native image. Cohesive fine-grained warm-yellow packed earth, bamboo-to-garden habitats and only far-right flush stone threshold. Parent liked quality but requested narrower middle due physical connector."
+}
