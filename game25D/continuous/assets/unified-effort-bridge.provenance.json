@@ -1,0 +1,155 @@
+{
+  "dateTaipei": "2026-12-03",
+  "generator": "image_gen__imagegen",
+  "purpose": "One continuous warm timber bridge from Effort Plains south street to Eightfold Peninsula shore, replacing incompatible upper/lower bridges and old midspan market remnants.",
+  "generatedOriginal": "/workspace/generated_images/exec-cee6777b-dd7b-4ccc-a603-9559c96259a3.png",
+  "output": {
+    "path": "unified-effort-bridge.png",
+    "nativeSize": [
+      1024,
+      1536
+    ],
+    "bytes": 2660290,
+    "sha256": "a7239b33dd8500acccd65902f684abb0d5c329cb09dda8f3d90d4316278d9154"
+  },
+  "prompt": {
+    "path": "unified-effort-bridge.prompt.txt",
+    "sha256": "3695564ae1cfb059dc07dc3cc942b5a85a5217016ecbc9462d665a73346ec16f"
+  },
+  "references": [
+    {
+      "path": "game25D/continuous/assets/effort-south-landing.png",
+      "sha256": "81e211d6cffa793e0de633b32d57da10da0e14a0ef20840b37e967e68c3bd49c",
+      "nativeSize": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "path": "game25D/continuous/assets/wood-sea-link.png",
+      "sha256": "66875fe3ccf7019200b776271d4dd2c50e689c08fd4c24923c7f3d9b6b8233cb",
+      "nativeSize": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "path": "game25D/peninsula/assets/peninsula-region.png",
+      "sha256": "3d8451023b2034313251352ba0313546f2d442247173f1baa10483ecc490c72c",
+      "nativeSize": [
+        1672,
+        941
+      ]
+    }
+  ],
+  "processing": "Original imagegen PNG copied byte-for-byte; no raster resizing, upscaling, cropping, compositing or retouching. Runtime may position and uniformly scale this one local painting. Original source maps retained.",
+  "requestedRegistration": {
+    "logicalScale": 0.75,
+    "left": 5519.125,
+    "top": 3350,
+    "sourceCenterlinePrompt": [
+      [
+        594,
+        128
+      ],
+      [
+        550,
+        600
+      ],
+      [
+        520,
+        850
+      ],
+      [
+        512,
+        1100
+      ],
+      [
+        512,
+        1350
+      ]
+    ],
+    "note": "Imagegen does not guarantee pixel coordinates. Actual bridge centerline and lower stone join require runtime registration using measured native output."
+  },
+  "nativeVisualReview": {
+    "result": "one complete scene: uninterrupted same golden timber from north taper to south shore; no middle platform, shops, tall rails or lamp posts",
+    "registrationFinding": "Generated centreline is approximately56–60native pixels left of the requested line. Recommended uniform placement shifts left origin right44logical pixels to5563.125; final runtime geometry/alpha requires QA.",
+    "limits": [
+      "No claim of 4K or pixel identity to references.",
+      "Native artwork review does not verify final runtime compositing, passage geometry or physical Safari/PWA behavior."
+    ]
+  },
+  "actualNativeRegistration": {
+    "measurementMethod": "Read-only RGB row inspection used to locate the longest warm-timber run; approximate painted deck centre, not a collision oracle. No pixels altered.",
+    "deckCenterSamples": [
+      [
+        128,
+        538
+      ],
+      [
+        320,
+        512
+      ],
+      [
+        480,
+        495.5
+      ],
+      [
+        600,
+        484
+      ],
+      [
+        850,
+        470.5
+      ],
+      [
+        1100,
+        454.5
+      ],
+      [
+        1280,
+        452
+      ],
+      [
+        1350,
+        452
+      ]
+    ],
+    "recommendedLogicalScale": 0.75,
+    "recommendedLeft": 5563.125,
+    "recommendedTop": 3350,
+    "logicalEndpointEstimates": {
+      "north": {
+        "x": 5966.625,
+        "y": 3446
+      },
+      "southShore": {
+        "x": 5902.125,
+        "y": 4387.25
+      }
+    },
+    "minimumObservedContinuousWarmTimberRunNative": [
+      159,
+      170
+    ],
+    "safetyNote": "Low outer beams and dark plank details require visual/geometric confirmation. A100–105logical safe deck width is more conservative than initially requested120."
+  },
+  "runtimeIntegration": {
+    "logicalScale": 0.75,
+    "left": 5563.125,
+    "top": 3350,
+    "safeLogicalDeckWidth": 100,
+    "composition": "One full native painting replaces both old bridge sections in world and overview; organic perimeter contracts around the existing south stone approach before its cross street.",
+    "alpha": "One vector-only organic mask is rasterized to PNG alpha at initialization and reused by both copies; source artwork RGB is never rewritten.",
+    "foreground": "Retired peninsula market eave/bridge rails/lanterns and covered Effort south ground-rail tails are excluded only in continuous mode.",
+    "retainedSources": "Original regional PNGs and previous bridge/landing PNGs remain byte-identical.",
+    "preflightFindings": [
+      "Initial broad south matte showed a rectangular new flowerbank/brick patch; narrowed the alpha to preserve original south gardens.",
+      "A detached old Effort tail-rail foreground post remained above the new painting; covered tail foregrounds were excluded before final testing."
+    ],
+    "visualLimits": [
+      "Mild soft sea-color variation persists along the new painting.",
+      "Original distant peninsula brick-band and source-cut shore joins are outside this bridge fix and remain pre-existing."
+    ]
+  }
+}

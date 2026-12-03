@@ -29,10 +29,50 @@ function createFloorGeometry(G){
  return{base,surfaces,solids,physicalAt,heightAt,project,pixelToWorld,pixelAtHeight,foot,triangleCount:triangles.length};
 }
 
-import {PENINSULA_GEOGRAPHY,PENINSULA_SCENE} from './geography.js?v=peninsula-journey-1';
+import {PENINSULA_GEOGRAPHY,PENINSULA_SCENE,peninsulaHeightAtNativeY} from './geography.js?v=peninsula-journey-1';
 export {PENINSULA_GEOGRAPHY,PENINSULA_SCENE};
-const G=PENINSULA_GEOGRAPHY,geometry=createFloorGeometry(G),{base,surfaces,solids,physicalAt,heightAt,project,pixelToWorld,pixelAtHeight,foot}=geometry;
-export function createPeninsulaTerrain({isRegionOpen=()=>true}={}){
+const originalGeometry=createFloorGeometry(PENINSULA_GEOGRAPHY);
+// Continuous mode replaces the cut-out side market with open sea and one
+// consistent timber bridge. The untouched native painting / standalone scene
+// still uses its original geometry and foregrounds.
+export const UNIFIED_EFFORT_BRIDGE_LOGICAL_WIDTH=100;
+// Measured centre of the native unified-effort-bridge.png. Its rigid placement
+// is left5563.125/top3350/scale.75; Peninsula source offset is4853.125/3850.
+const paintedTimberCentre=[[128,538],[320,512],[480,495.5],[600,484],[850,470.5],[1100,454.5],[1280,452],[1367,452]];
+export function unifiedEffortBridgeNativeCentreAt(y){
+ const imageY=(500+PENINSULA_SCENE.sourceScale*Math.min(y,411))/.75;
+ let imageX=paintedTimberCentre[0][1];
+ for(let i=1;i<paintedTimberCentre.length;i++)if(imageY<=paintedTimberCentre[i][0]){const a=paintedTimberCentre[i-1],b=paintedTimberCentre[i];imageX=a[1]+(b[1]-a[1])*clamp((imageY-a[0])/(b[0]-a[0]));break;}else imageX=paintedTimberCentre[i][1];
+ const nativeX=(710+.75*imageX)/PENINSULA_SCENE.sourceScale;
+ return nativeX+(841-nativeX)*clamp((y-411)/(439-411));
+}
+const timberCentre=[95,110,143,187,242,300,360,368,411,439,452].map(y=>[y,unifiedEffortBridgeNativeCentreAt(y)]);
+export function unifiedEffortBridgeNativeWidthAt(y){
+ const body=UNIFIED_EFFORT_BRIDGE_LOGICAL_WIDTH/PENINSULA_SCENE.sourceScale;
+ if(y<=411)return body;
+ if(y<=439)return body+(80-body)*(y-411)/(439-411);
+ return 80+(64-80)*clamp((y-439)/(452-439));
+}
+const removedMarketFloors=new Set(['north-market-west-apron','north-market-east-apron']);
+const removedMarketRoutes=new Set(['market-west-apron','market-east-apron']);
+const removedMarketPosts=new Set(['market-west-front-post','market-east-front-post','market-west-mid-post','market-east-mid-post','market-west-upper-post','market-east-upper-post']);
+const unifiedTimberPolygon=()=>{
+ const left=timberCentre.map(([y,x])=>[(x-unifiedEffortBridgeNativeWidthAt(y)/2)*PENINSULA_SCENE.sourceScale,y*PENINSULA_SCENE.sourceScale,peninsulaHeightAtNativeY(y)]);
+ const right=[...timberCentre].reverse().map(([y,x])=>[(x+unifiedEffortBridgeNativeWidthAt(y)/2)*PENINSULA_SCENE.sourceScale,y*PENINSULA_SCENE.sourceScale,peninsulaHeightAtNativeY(y)]);
+ return Object.freeze(left.concat(right).map(p=>Object.freeze(p)));
+};
+function unifiedBridgeGeography(){
+ return Object.freeze({...PENINSULA_GEOGRAPHY,
+  surfaces:Object.freeze(PENINSULA_GEOGRAPHY.surfaces.filter(s=>!removedMarketFloors.has(s.id)).map(s=>s.id==='north-timber-street'?Object.freeze({...s,polygon:unifiedTimberPolygon()}):s)),
+  solids:Object.freeze(PENINSULA_GEOGRAPHY.solids.filter(s=>!removedMarketPosts.has(s.id))),
+  routes:Object.freeze(PENINSULA_GEOGRAPHY.routes.filter(r=>!removedMarketRoutes.has(r.id))),
+ });
+}
+let unifiedGeometry=null,unifiedGeography=null;
+export function createPeninsulaTerrain({isRegionOpen=()=>true,unifiedEffortBridge=false}={}){
+ if(unifiedEffortBridge&&!unifiedGeometry){unifiedGeography=unifiedBridgeGeography();unifiedGeometry=createFloorGeometry(unifiedGeography);}
+ const G=unifiedEffortBridge?unifiedGeography:PENINSULA_GEOGRAPHY,geometry=unifiedEffortBridge?unifiedGeometry:originalGeometry;
+ const {base,surfaces,solids,physicalAt,heightAt,project,pixelToWorld,pixelAtHeight,foot}=geometry;
  const counters={samples:0,motions:0},eligible=id=>{try{return Boolean(isRegionOpen(id));}catch{return false;}};
  const publicPrecincts=new Set(G.publicPrecincts||[]),canonical=id=>G.landmarks.find(m=>m.id===id)?.aliasOf??id,readingOpen=id=>eligible(canonical(id)),physicalOpen=id=>publicPrecincts.has(id)||readingOpen(id);
  function normalAt(x,z){finite(x,'x');finite(z,'z');return base.sample(x,z).normal;}
@@ -64,7 +104,7 @@ export function createPeninsulaTerrain({isRegionOpen=()=>true}={}){
  const routes=G.routes.map(r=>({...r,sourcePoints:r.nodes.map(n=>[n.x,n.y]),points:r.nodes.map(n=>({...foot(n),id:n.id,pixel:{x:n.x,y:n.y}}))}));
  const gateIds=new Set([...surfaces.filter(s=>s.gateId).map(s=>s.gateId),...publicPrecincts]);
  const gates=[...gateIds].map(id=>({id,pathId:G.landmarks.find(m=>m.id===id)?.pathId,approach:landmarkAccess(id)?.approach,open:()=>physicalOpen(id),readingUnlocked:()=>readingOpen(id)}));
- function inspect(){return{version:G.version,projection:G.projection,nativeSize:[G.artworkWidth,G.artworkHeight],logicalSize:[G.width,G.height],footRadius:G.footRadius,speed:G.speed,routes:routes.length,floorPolygons:surfaces.length,heightTriangles:geometry.triangleCount,heightSampler:'shared bilinear field from full-width authored floor triangles',publicMainRoad:true,publicThroughRoads:true,publicShorePaths:true,publicReadingPrecincts:[...publicPrecincts],serviceIds:(G.services||[]).map(s=>s.id),portalIds:(G.portals||[]).map(p=>p.id),precinctGates:gates.map(g=>({id:g.id,open:g.open(),readingUnlocked:g.readingUnlocked()})),terrain:base.inspect(),counters:{...counters}};}
+ function inspect(){return{version:G.version,unifiedEffortBridge:Boolean(unifiedEffortBridge),...(unifiedEffortBridge?{unifiedTimberWidthLogical:UNIFIED_EFFORT_BRIDGE_LOGICAL_WIDTH}:{}),projection:G.projection,nativeSize:[G.artworkWidth,G.artworkHeight],logicalSize:[G.width,G.height],footRadius:G.footRadius,speed:G.speed,routes:routes.length,floorPolygons:surfaces.length,heightTriangles:geometry.triangleCount,heightSampler:'shared bilinear field from full-width authored floor triangles',publicMainRoad:true,publicThroughRoads:true,publicShorePaths:true,publicReadingPrecincts:[...publicPrecincts],serviceIds:(G.services||[]).map(s=>s.id),portalIds:(G.portals||[]).map(p=>p.id),precinctGates:gates.map(g=>({id:g.id,open:g.open(),readingUnlocked:g.readingUnlocked()})),terrain:base.inspect(),counters:{...counters}};}
  return{entry,arrivals,portalAccess,serviceAccess,ferryAccess,bankForPoint,paths:routes,routes,gates,sample,heightAt,normalAt,heightAtPixel,pixelToWorld,worldToPixel,project,unprojectGround:pixelToWorld,isWalkable,nearestWalkable,solveMotion,landmarkAccess,isGateOpen:physicalOpen,inspect,geography:G};
 }
 export const createTerrain=createPeninsulaTerrain;

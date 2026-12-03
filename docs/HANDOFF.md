@@ -1,3 +1,15 @@
+# 精進平原至半島整段同款木橋（2026-12-03）
+
+基準 main `1e1c33a244d9aef1442e431a7838050e67ff8f0b`，分支 `fix/unified-effort-bridge`。作者指出上段新增寬木橋與半島原細欄橋硬接、露出半截屋樹。本輪用一張 imagegen 原生 1024×1536 完整長橋畫，整段同木板／木紋／尺度，中途無市場平台或欄燈，南岸才接石徑。原 PNG 與前輪素材留存，continuous 不再掛上兩座舊橋；世界與總覽一致。
+
+新圖以 left5563.125／top3350／scale0.75 配準，安全橋身100 logical，北口260於140長度內漸縮。南岸alpha沿中間石徑收小、在T橫磚前交回原花園；初始化僅將向量有機遮罩準備一次PNG alpha，原畫RGB不經canvas，沒有新增renderer／RAF。被覆蓋的舊P屋簷／欄杆／燈及E橋頭尾段欄杆前景只在連續圖退場。
+
+P地形以optional `unifiedEffortBridge:true` 僅連續圖啟用：兩舊側平台、兩導航支線、六柱刪除，橋中心依原畫量測對齊，岸末接原石徑花圃淨空；原單區比較保持原地形。只有新版失去支承、舊版確實合法的本橋平台／木橋肩／北口收窄肩存檔會回附近橋中心並保朝向，一般合法／其他地區不遷移。原讀點／資格／高度、加速／腳步／尋路及進度來源保持。
+
+初輪南岸新矩形與舊孤立前景柱皆留證補正；原半島大磚帶與裁片花圃拼接仍是既存的後續精修範圍，新海面保留輕微柔和色差，不宣稱全圖完全無縫。最終凍結7組功能CPU／6組實際browser通過、來源穩定且零JS／HTTP錯誤。聚焦來源、幾何／舊位置及真觸控／手機／全景結果見[本輪紀錄](unified-effort-bridge/README.md)。實體Safari／安裝PWA未測。局部cache cohort `unified-effort-bridge-1`，原單例、2D／3D、十四本／專頁中英、配樂／PWA保持；沿原PR/main-root managed Pages，精確SHA／run／正常TLS核對記於本輪PR與 `/workspace/artifacts/sutrazen-unified-bridge-release/release-proof.json`。
+
+---
+
 # 古鏡縮半與精進平原南橋頭（2026-12-03）
 
 基準 main `97f6eb3323fbc31744332404a036d0f0dd7bb7a6`，分支 `fix/mirror-clear-road`。四面古鏡的完整鏡組寬高精確乘 0.5，東南鏡另向下退 45 原生像素讓開斜路；原沙海圖不改，以新原生清地圖的局部有機遮罩移除舊大鏡，再從原 PNG 取出半尺寸玻璃／框／石座／短柱。底畫、碰撞、前景共用 `sandsea/mirror-layout.js`；連續圖、總覽及單區比較一致，原石路／閱讀前庭、其他物件與原書籍資格保持。

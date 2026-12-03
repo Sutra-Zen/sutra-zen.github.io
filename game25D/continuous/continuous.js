@@ -1,11 +1,11 @@
 import {startRegionScene} from '../region-scene.js?v=continuous-world-1';
 import {REGIONAL_LANDMARKS} from '../regions.js?v=continuous-world-1';
 import {CONTINUOUS_SCENE as C,REGION_IDS,sourceToAtlas} from './layout.js?v=continuous-world-1';
-import {createContinuousTerrain} from './terrain.js?v=half-mirrors-1';
+import {createContinuousTerrain} from './terrain.js?v=unified-effort-bridge-1';
 import {createContinuousNavigation} from './navigation.js?v=continuous-world-1';
 import {createNorthseaTraveller} from '../northsea/traveller.js?v=continuous-world-1';
 import {mountWisdomBridgePatch} from '../wisdom/bridge-art.js?v=continuous-world-1';
-import {mountContinuousArtwork} from './artwork.js?v=half-mirrors-1';
+import {mountContinuousArtwork} from './artwork.js?v=unified-effort-bridge-1';
 import {migrateNorthseaPosition} from '../northsea/position-migration.js?v=northern-sea-row-2';
 import {getArrivalRegionYaw} from '../arrival-facing.js?v=region-continuity-1';
 import {NORTHSEA_CHART} from '../northsea/layout.js?v=northern-sea-row-2';
@@ -17,6 +17,10 @@ const read=key=>{try{return JSON.parse(localStorage.getItem(key)||'null');}catch
 function arrival({terrain,search,progress}){
  const params=new URLSearchParams(search),region=REGION_IDS.includes(params.get('region'))?params.get('region'):'wisdom',saved=read(POSITION_KEY);
  if(saved?.version===1&&Number.isFinite(saved.x)&&Number.isFinite(saved.z)&&terrain.isWalkable(saved.x,saved.z,C.footRadius)&&params.get('jump')!=='1'&&!params.has('entry'))return null;
+ if(saved?.version===1&&Number.isFinite(saved.x)&&Number.isFinite(saved.z)&&params.get('jump')!=='1'&&!params.has('entry')){
+  const recovered=terrain.recoverRetiredBridgePosition?.(saved);
+  if(recovered)return{point:recovered,...(Number.isFinite(saved.yaw)?{yaw:saved.yaw}:{})};
+ }
  const local=terrain.regionTerrain(region);let raw=read('sutrazen.play.'+region+'-position.v1'),point,yaw;
  if(params.has('entry')){const access=local.portalAccess?.(params.get('entry'));point=access?.arrival;if(point)yaw=getArrivalRegionYaw(access,point);}
  if(!point&&raw?.version===1){

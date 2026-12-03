@@ -1,5 +1,5 @@
 import {mountSandseaMirrors} from '../sandsea/mirror-art.js?v=half-mirrors-1';
-import {mountEffortSouthLanding} from './effort-landing-art.js?v=half-mirrors-1';
+import {mountUnifiedEffortBridge,replacesBridgeForeground} from './unified-bridge-art.js?v=unified-effort-bridge-1';
 import {CONTINUOUS_LAYOUT as L,CONTINUOUS_SCENE as C,sourcePiece,sourceToAtlas} from './layout.js?v=continuous-world-1';
 import {NORTHSEA_PEAK_COLUMNS} from '../northsea/layout.js?v=northern-sea-row-2';
 import {mountNorthseaChart} from '../northsea/chart-art.js?v=northern-sea-row-2';
@@ -11,7 +11,7 @@ import {BAMBOO_SCENE} from '../bamboo/terrain.js?v=peninsula-journey-1';
 import {EFFORT_SCENE} from '../effort/terrain.js?v=peninsula-journey-1';
 import {SANDSEA_SCENE} from '../sandsea/terrain.js?v=half-mirrors-1';
 import {FJORD_SCENE} from '../fjord/terrain.js?v=northern-sea-row-2';
-import {PENINSULA_SCENE} from '../peninsula/terrain.js?v=peninsula-journey-1';
+import {PENINSULA_SCENE} from '../peninsula/terrain.js?v=unified-effort-bridge-1';
 import {NORTHSEA_SCENE} from '../northsea/terrain.js?v=northern-sea-row-2';
 import {WISDOM_OCCLUDERS,occluderClipPath as wisdomClip} from '../wisdom/occlusion.js?v=continuous-world-1';
 import {BAMBOO_OCCLUDERS,occluderClipPath as bambooClip} from '../bamboo/occlusion.js?v=peninsula-journey-1';
@@ -30,7 +30,7 @@ const SPECS={
  peninsula:{scene:PENINSULA_SCENE,art:url('../peninsula/assets/peninsula-region.png'),occluders:PENINSULA_OCCLUDERS,clip:peninsulaClip,title:'八正道半島'},
  northsea:{scene:NORTHSEA_SCENE,art:url('../northsea/assets/northsea-region.png'),occluders:NORTHSEA_OCCLUDERS,clip:northseaClip,title:'北境之海'},
 };
-const EXTRA=['./assets/green-path-seam.png','./assets/dry-path-seam.png','./assets/coastal-road-seam.png','../northsea/assets/ocean-water-tile.png','../northsea/assets/northern-coast-tile.png','./assets/fjord-water-channel.png','./assets/grass-ground-tile.png','./assets/northern-ground-coast.png','./assets/sand-ground-tile.png','./assets/seam-fjord-sandsea.png','./assets/seam-sandsea-effort.png','./assets/seam-effort-bamboo.png','./assets/seam-bamboo-wisdom.png','./assets/wood-sea-link.png','./assets/stone-sea-link.png'];
+const EXTRA=['./assets/green-path-seam.png','./assets/dry-path-seam.png','./assets/coastal-road-seam.png','../northsea/assets/ocean-water-tile.png','../northsea/assets/northern-coast-tile.png','./assets/fjord-water-channel.png','./assets/grass-ground-tile.png','./assets/northern-ground-coast.png','./assets/sand-ground-tile.png','./assets/seam-fjord-sandsea.png','./assets/seam-sandsea-effort.png','./assets/seam-effort-bamboo.png','./assets/seam-bamboo-wisdom.png','./assets/stone-sea-link.png'];
 const rect=(e,r)=>Object.assign(e.style,{left:r.left+'px',top:r.top+'px',width:r.width+'px',height:r.height+'px'});
 const overlaps=(a,b)=>a.left<b.right&&a.right>b.left&&a.top<b.bottom&&a.bottom>b.top;
 const polylineLength=points=>points.slice(1).reduce((sum,p,i)=>sum+Math.hypot(p.x-points[i].x,p.y-points[i].y),0);
@@ -91,7 +91,7 @@ export async function mountContinuousArtwork({worldHost,overviewHost,terrain,bri
    if(!map){
     const water=createWaterShimmer({host:content,scene:spec.scene,region:p.regionId});waters.push({water,outer,p});
     const layer=doc.createElement('div');layer.className='continuous-piece';rect(layer,p.atlasRect);layer.style.zIndex='3';worldHost.append(layer);
-    for(const o of spec.occluders.filter(o=>o.enabled!==false&&!(p.regionId==='bamboo'&&o.id==='west-exit-front-bamboo-cane')&&sourcePiece(p.regionId,o.foot)?.id===p.id)){
+    for(const o of spec.occluders.filter(o=>o.enabled!==false&&!(p.regionId==='bamboo'&&o.id==='west-exit-front-bamboo-cane')&&!replacesBridgeForeground(p.regionId,p.id,o)&&sourcePiece(p.regionId,o.foot)?.id===p.id)){
      const e=doc.createElement('div');e.className='continuous-occluder';e.dataset.occluder=p.regionId+':'+o.id;
      rect(e,{left:-p.sourceRect.left,top:-p.sourceRect.top,width:spec.scene.width,height:spec.scene.height});
      Object.assign(e.style,{backgroundImage:'url("'+spec.art+'")',backgroundSize:(o.artSize?.width||spec.scene.width)+'px '+(o.artSize?.height||spec.scene.height)+'px',backgroundPosition:(o.artOffset?.x||0)+'px '+(o.artOffset?.y||0)+'px',clipPath:spec.clip(o)});
@@ -104,11 +104,12 @@ export async function mountContinuousArtwork({worldHost,overviewHost,terrain,bri
   for(const c of terrain.connections||[]){
    if(c.kind==='sea'||c.kind==='coastal-road')continue;
    const points=c.pixels||c.points;if(!points?.length)continue;
+   if(c.id==='effort-peninsula'){const result=await mountUnifiedEffortBridge({host:root});if(result)patches.push(result);continue;}
    if(c.toRegion==='peninsula'&&c.fromRegion!=='peninsula'){
     for(let i=1;i<points.length;i++){
      const a=points[i-1],b=points[i],dx=b.x-a.x,dy=b.y-a.y,length=Math.hypot(dx,dy),angle=Math.atan2(dy,dx),horizontal=Math.abs(dx)>Math.abs(dy);
-     const wooden=c.fromRegion==='effort',scale=horizontal?.30:wooden?.25:.28;
-     const w=(horizontal?1672:1024)*scale,h=(horizontal?941:1536)*scale,src=horizontal?'./assets/coastal-road-seam.png':wooden?'./assets/wood-sea-link.png':'./assets/stone-sea-link.png',strip=doc.createElement('div');strip.className='continuous-south-link';strip.dataset.connection=c.id;
+     const scale=horizontal?.30:.28;
+     const w=(horizontal?1672:1024)*scale,h=(horizontal?941:1536)*scale,src=horizontal?'./assets/coastal-road-seam.png':'./assets/stone-sea-link.png',strip=doc.createElement('div');strip.className='continuous-south-link';strip.dataset.connection=c.id;
      if(horizontal){
       const centre=467.5*scale;Object.assign(strip.style,{position:'absolute',left:(a.x-30)+'px',top:(a.y-centre)+'px',width:(length+60)+'px',height:h+'px',overflow:'hidden',transformOrigin:'30px '+centre+'px',transform:'rotate('+angle+'rad)'});
       for(let x=-20;x<length+60;x+=w-60){const tile=doc.createElement('div');Object.assign(tile.style,{position:'absolute',left:x+'px',top:'0',width:w+'px',height:h+'px',backgroundImage:'url("'+url(src)+'")',backgroundSize:'100% 100%',maskImage:'linear-gradient(to right,transparent,#000 25px,#000 calc(100% - 25px),transparent),linear-gradient(to bottom,transparent,#000 22px,#000 calc(100% - 22px),transparent)',webkitMaskImage:'linear-gradient(to right,transparent,#000 25px,#000 calc(100% - 25px),transparent),linear-gradient(to bottom,transparent,#000 22px,#000 calc(100% - 22px),transparent)',maskComposite:'intersect',webkitMaskComposite:'source-in'});strip.append(tile);}
@@ -130,7 +131,6 @@ export async function mountContinuousArtwork({worldHost,overviewHost,terrain,bri
       root.append(core);
      }
     }
-    if(c.id==='effort-peninsula'){const result=await mountEffortSouthLanding({host:root,connection:c});if(result)patches.push(result);}
     continue;
    }
    if(['fjord-sandsea','sandsea-effort','effort-bamboo','bamboo-wisdom'].includes(c.id)){
