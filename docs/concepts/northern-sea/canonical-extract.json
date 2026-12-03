@@ -1,0 +1,472 @@
+{
+  "WORLD": {
+    "width": 1600,
+    "height": 900
+  },
+  "COLUMNS": {
+    "faith": 432,
+    "mindfulness": 672,
+    "effort": 912,
+    "concentration": 1152,
+    "wisdom": 1392
+  },
+  "landmarks": [
+    {
+      "id": "harbor",
+      "bookId": null,
+      "conceptId": "road-overview",
+      "x": 128,
+      "y": 423,
+      "type": "harbor",
+      "alwaysClear": true
+    },
+    {
+      "id": "mindfulness-awakening",
+      "bookId": "seven-factors",
+      "conceptId": "mindfulness-awakening",
+      "x": 672,
+      "y": 108,
+      "type": "island",
+      "family": "mindfulness",
+      "row": "awakening"
+    },
+    {
+      "id": "effort-awakening",
+      "bookId": "seven-factors",
+      "conceptId": "effort-awakening",
+      "x": 912,
+      "y": 108,
+      "type": "island",
+      "family": "effort",
+      "row": "awakening"
+    },
+    {
+      "id": "concentration-awakening-group",
+      "bookId": "seven-factors",
+      "conceptId": "concentration-awakening-group",
+      "x": 1152,
+      "y": 108,
+      "type": "island",
+      "family": "concentration",
+      "row": "awakening"
+    },
+    {
+      "id": "discrimination-awakening",
+      "bookId": "seven-factors",
+      "conceptId": "discrimination-awakening",
+      "x": 1392,
+      "y": 108,
+      "type": "island",
+      "family": "wisdom",
+      "row": "awakening"
+    },
+    {
+      "id": "faith-root-power",
+      "bookId": "five-roots-powers",
+      "conceptId": "faith-root-power",
+      "x": 432,
+      "y": 243,
+      "type": "island",
+      "family": "faith",
+      "row": "faculties"
+    },
+    {
+      "id": "mindfulness-root-power",
+      "bookId": "five-roots-powers",
+      "conceptId": "mindfulness-root-power",
+      "x": 672,
+      "y": 243,
+      "type": "island",
+      "family": "mindfulness",
+      "row": "faculties"
+    },
+    {
+      "id": "effort-root-power",
+      "bookId": "five-roots-powers",
+      "conceptId": "effort-root-power",
+      "x": 912,
+      "y": 243,
+      "type": "island",
+      "family": "effort",
+      "row": "faculties"
+    },
+    {
+      "id": "concentration-root-power",
+      "bookId": "five-roots-powers",
+      "conceptId": "concentration-root-power",
+      "x": 1152,
+      "y": 243,
+      "type": "island",
+      "family": "concentration",
+      "row": "faculties"
+    },
+    {
+      "id": "wisdom-root-power",
+      "bookId": "five-roots-powers",
+      "conceptId": "wisdom-root-power",
+      "x": 1392,
+      "y": 243,
+      "type": "island",
+      "family": "wisdom",
+      "row": "faculties"
+    },
+    {
+      "id": "recollection_lighthouse",
+      "bookId": "four-purities-six-recollections",
+      "conceptId": "six-recollections",
+      "x": 432,
+      "y": 405,
+      "family": "faith"
+    },
+    {
+      "id": "confidence_lagoon",
+      "bookId": "four-purities-six-recollections",
+      "conceptId": "four-purities",
+      "x": 432,
+      "y": 540,
+      "family": "faith"
+    },
+    {
+      "id": "mindfulness_pavilion",
+      "bookId": "mindfulness",
+      "conceptId": "four-mindfulness",
+      "x": 672,
+      "y": 423,
+      "family": "mindfulness"
+    },
+    {
+      "id": "inversion_grove",
+      "bookId": "mindfulness",
+      "conceptId": "four-inversions",
+      "x": 672,
+      "y": 585,
+      "family": "mindfulness"
+    },
+    {
+      "id": "effort_garden",
+      "bookId": "right-effort",
+      "conceptId": "right-effort",
+      "x": 912,
+      "y": 486,
+      "family": "effort"
+    },
+    {
+      "id": "wholesome_lake",
+      "bookId": "eightfold-path",
+      "conceptId": "ten-wholesome",
+      "x": 912,
+      "y": 630,
+      "family": "effort"
+    },
+    {
+      "id": "breathing_grove",
+      "bookId": "anapana",
+      "conceptId": "anapana",
+      "x": 1152,
+      "y": 405,
+      "family": "concentration"
+    },
+    {
+      "id": "endeavor_boathouse",
+      "bookId": "iddhipada",
+      "conceptId": "iddhipada",
+      "x": 1152,
+      "y": 531,
+      "family": "concentration"
+    },
+    {
+      "id": "jhana_water_garden",
+      "bookId": "four-jhanas",
+      "conceptId": "four-jhanas",
+      "x": 1152,
+      "y": 630,
+      "family": "concentration"
+    },
+    {
+      "id": "aggregates_lake",
+      "bookId": "five-aggregates",
+      "conceptId": "five-aggregates",
+      "x": 1312,
+      "y": 414,
+      "family": "wisdom"
+    },
+    {
+      "id": "senses_lake",
+      "bookId": "six-senses",
+      "conceptId": "six-senses",
+      "x": 1496,
+      "y": 414,
+      "family": "wisdom"
+    },
+    {
+      "id": "dependent_origination_court",
+      "bookId": "twelve-links",
+      "conceptId": "twelve-links",
+      "x": 1376,
+      "y": 504,
+      "family": "wisdom"
+    },
+    {
+      "id": "truth_wheel_ruin",
+      "bookId": "four-truths",
+      "conceptId": "four-truths",
+      "x": 1312,
+      "y": 630,
+      "family": "wisdom"
+    },
+    {
+      "id": "path_station",
+      "bookId": "eightfold-path",
+      "conceptId": "eightfold-overview",
+      "x": 1480,
+      "y": 693,
+      "type": "station",
+      "family": "wisdom",
+      "alwaysAccessible": true
+    },
+    {
+      "id": "path_bridge_mindfulness",
+      "bookId": "eightfold-path",
+      "conceptId": "right-mindfulness",
+      "x": 672,
+      "y": 810,
+      "type": "bridge",
+      "family": "mindfulness"
+    },
+    {
+      "id": "path_bridge_effort_ethics",
+      "bookId": "eightfold-path",
+      "conceptId": "eightfold-action-group",
+      "x": 912,
+      "y": 810,
+      "type": "bridge",
+      "family": "effort"
+    },
+    {
+      "id": "path_bridge_concentration",
+      "bookId": "eightfold-path",
+      "conceptId": "right-concentration",
+      "x": 1152,
+      "y": 810,
+      "type": "bridge",
+      "family": "concentration"
+    },
+    {
+      "id": "path_bridge_wisdom",
+      "bookId": "eightfold-path",
+      "conceptId": "right-view-intention",
+      "x": 1392,
+      "y": 810,
+      "type": "bridge",
+      "family": "wisdom"
+    }
+  ],
+  "landscapeGroups": [
+    {
+      "id": "faith-landscape",
+      "family": "faith",
+      "x": 432,
+      "y": 540
+    },
+    {
+      "id": "mindfulness-landscape",
+      "family": "mindfulness",
+      "x": 672,
+      "y": 540
+    },
+    {
+      "id": "effort-landscape",
+      "family": "effort",
+      "x": 912,
+      "y": 540
+    },
+    {
+      "id": "concentration-landscape",
+      "family": "concentration",
+      "x": 1152,
+      "y": 540
+    },
+    {
+      "id": "wisdom-landscape",
+      "family": "wisdom",
+      "x": 1392,
+      "y": 540
+    }
+  ],
+  "members": [
+    {
+      "id": "concentration-awakening-group--joy",
+      "key": "joy",
+      "sourceParentId": "concentration-awakening-group",
+      "provenance": "member-of-source-aggregate"
+    },
+    {
+      "id": "concentration-awakening-group--tranquility",
+      "key": "tranquility",
+      "sourceParentId": "concentration-awakening-group",
+      "provenance": "member-of-source-aggregate"
+    },
+    {
+      "id": "concentration-awakening-group--concentration",
+      "key": "concentration",
+      "sourceParentId": "concentration-awakening-group",
+      "provenance": "member-of-source-aggregate"
+    },
+    {
+      "id": "concentration-awakening-group--equanimity",
+      "key": "equanimity",
+      "sourceParentId": "concentration-awakening-group",
+      "provenance": "member-of-source-aggregate"
+    }
+  ],
+  "verticalEdges": [
+    {
+      "id": "vertical-faith-root-power-four-purities",
+      "from": "faith-root-power",
+      "to": "four-purities",
+      "kind": "vertical",
+      "directed": false,
+      "provenance": "index.html main family-column faith; absolute left-1/2 top-8 bottom-8 vertical line",
+      "family": "faith",
+      "fromInstance": "faith-root-power-main",
+      "toInstance": "four-purities-main",
+      "toGroup": "faith-related"
+    },
+    {
+      "id": "vertical-mindfulness-root-power-mindfulness-awakening",
+      "from": "mindfulness-root-power",
+      "to": "mindfulness-awakening",
+      "kind": "vertical",
+      "directed": false,
+      "provenance": "index.html main family-column mindfulness; absolute left-1/2 top-8 bottom-8 vertical line",
+      "family": "mindfulness",
+      "fromInstance": "mindfulness-root-power-main",
+      "toInstance": "mindfulness-awakening-main"
+    },
+    {
+      "id": "vertical-mindfulness-awakening-right-mindfulness",
+      "from": "mindfulness-awakening",
+      "to": "right-mindfulness",
+      "kind": "vertical",
+      "directed": false,
+      "provenance": "index.html main family-column mindfulness; absolute left-1/2 top-8 bottom-8 vertical line",
+      "family": "mindfulness",
+      "fromInstance": "mindfulness-awakening-main",
+      "toInstance": "right-mindfulness-main"
+    },
+    {
+      "id": "vertical-right-mindfulness-four-mindfulness",
+      "from": "right-mindfulness",
+      "to": "four-mindfulness",
+      "kind": "vertical",
+      "directed": false,
+      "provenance": "index.html main family-column mindfulness; absolute left-1/2 top-8 bottom-8 vertical line",
+      "family": "mindfulness",
+      "fromInstance": "right-mindfulness-main",
+      "toInstance": "four-mindfulness-main",
+      "toGroup": "mindfulness-related"
+    },
+    {
+      "id": "vertical-effort-root-power-effort-awakening",
+      "from": "effort-root-power",
+      "to": "effort-awakening",
+      "kind": "vertical",
+      "directed": false,
+      "provenance": "index.html main family-column effort; absolute left-1/2 top-8 bottom-8 vertical line",
+      "family": "effort",
+      "fromInstance": "effort-root-power-main",
+      "toInstance": "effort-awakening-main"
+    },
+    {
+      "id": "vertical-effort-awakening-eightfold-action-group",
+      "from": "effort-awakening",
+      "to": "eightfold-action-group",
+      "kind": "vertical",
+      "directed": false,
+      "provenance": "index.html main family-column effort; absolute left-1/2 top-8 bottom-8 vertical line",
+      "family": "effort",
+      "fromInstance": "effort-awakening-main",
+      "toInstance": "eightfold-action-group-main"
+    },
+    {
+      "id": "vertical-eightfold-action-group-right-effort",
+      "from": "eightfold-action-group",
+      "to": "right-effort",
+      "kind": "vertical",
+      "directed": false,
+      "provenance": "index.html main family-column effort; absolute left-1/2 top-8 bottom-8 vertical line",
+      "family": "effort",
+      "fromInstance": "eightfold-action-group-main",
+      "toInstance": "right-effort-main",
+      "toGroup": "effort-related"
+    },
+    {
+      "id": "vertical-concentration-root-power-concentration-awakening-group",
+      "from": "concentration-root-power",
+      "to": "concentration-awakening-group",
+      "kind": "vertical",
+      "directed": false,
+      "provenance": "index.html main family-column concentration; absolute left-1/2 top-8 bottom-8 vertical line",
+      "family": "concentration",
+      "fromInstance": "concentration-root-power-main",
+      "toInstance": "concentration-awakening-group-main"
+    },
+    {
+      "id": "vertical-concentration-awakening-group-right-concentration",
+      "from": "concentration-awakening-group",
+      "to": "right-concentration",
+      "kind": "vertical",
+      "directed": false,
+      "provenance": "index.html main family-column concentration; absolute left-1/2 top-8 bottom-8 vertical line",
+      "family": "concentration",
+      "fromInstance": "concentration-awakening-group-main",
+      "toInstance": "right-concentration-main"
+    },
+    {
+      "id": "vertical-right-concentration-anapana",
+      "from": "right-concentration",
+      "to": "anapana",
+      "kind": "vertical",
+      "directed": false,
+      "provenance": "index.html main family-column concentration; absolute left-1/2 top-8 bottom-8 vertical line",
+      "family": "concentration",
+      "fromInstance": "right-concentration-main",
+      "toInstance": "anapana-main",
+      "toGroup": "concentration-related"
+    },
+    {
+      "id": "vertical-wisdom-root-power-discrimination-awakening",
+      "from": "wisdom-root-power",
+      "to": "discrimination-awakening",
+      "kind": "vertical",
+      "directed": false,
+      "provenance": "index.html main family-column wisdom; absolute left-1/2 top-8 bottom-8 vertical line",
+      "family": "wisdom",
+      "fromInstance": "wisdom-root-power-main",
+      "toInstance": "discrimination-awakening-main"
+    },
+    {
+      "id": "vertical-discrimination-awakening-right-view-intention",
+      "from": "discrimination-awakening",
+      "to": "right-view-intention",
+      "kind": "vertical",
+      "directed": false,
+      "provenance": "index.html main family-column wisdom; absolute left-1/2 top-8 bottom-8 vertical line",
+      "family": "wisdom",
+      "fromInstance": "discrimination-awakening-main",
+      "toInstance": "right-view-intention-main"
+    },
+    {
+      "id": "vertical-right-view-intention-four-truths",
+      "from": "right-view-intention",
+      "to": "four-truths",
+      "kind": "vertical",
+      "directed": false,
+      "provenance": "index.html main family-column wisdom; absolute left-1/2 top-8 bottom-8 vertical line",
+      "family": "wisdom",
+      "fromInstance": "right-view-intention-main",
+      "toInstance": "four-truths-main",
+      "toGroup": "four-truths-related"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "status": "pass_with_documented_visual_deviations",
+  "method": "Direct visual inspection with view_image; coordinates are approximate visual estimates.",
+  "images_reviewed": [
+    {
+      "role": "B_world",
+      "path": "/workspace/artifacts/sutrazen-northern-sea-purity-port/world-with-northern-sea-purity-port-v4.png",
+      "width": 1448,
+      "height": 1086
+    },
+    {
+      "role": "A_closeup_final",
+      "path": "/workspace/artifacts/sutrazen-northern-sea-purity-port/northern-sea-purity-port-v3.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "f7d596a69e7f782732321e0e35884aba4d9179169624aa2024714868b89cacc2"
+    }
+  ],
+  "checks": {
+    "faith_separate_from_37_port_column": {"result": "pass", "observation": "37道品港大型建築在畫面左緣，信島碼頭到淨港港亭的直線約x260，沒有穿過37港建築。"},
+    "faith_dock_to_purity_pavilion": {"result": "pass", "approx_x": 260, "approx_normalized_x": 0.180, "observation": "信島木碼頭向下連至四不壞淨港港亭；六念燈塔位於其左，不是主落點。"},
+    "two_port_names_legible": {"result": "pass", "labels": ["三十七道品海陸港", "四不壞淨港／淨信峽灣"]},
+    "five_distinct_islands_and_channels": {"result": "pass", "observation": "佛塔、瀑布水灣、田圃台地、巨樹低平、階梯山五種岸形可辨，相鄰島嶼間仍可見水道。"},
+    "four_other_vertical_routes": {"result": "pass", "approx_axis_x": {"mindfulness": 439, "effort": 705, "concentration": 951, "wisdom": 1224}},
+    "seven_awakening_factors": {"result": "pass", "group_counts": [1, 1, 4, 1], "groups": [["念"], ["精進"], ["喜", "息", "定", "捨"], ["擇法"]]},
+    "no_faith_awakening_factor_or_bridge": {"result": "pass"},
+    "a_closeup_alignment": {"result": "pass_with_deviation", "approx_a_axis_x": 322, "approx_a_normalized_x": 0.193, "approx_b_normalized_x": 0.180, "approx_difference_percentage_points": 1.3, "observation": "A信島佛塔、碼頭、牌約x322，與B碼頭落點軸大致相近，但不能聲稱精準共軸。"},
+    "a_faith_mindfulness_islands_separate": {"result": "pass", "observation": "A信島位於念島西北側，岸形、碼頭及名牌未撞上念島建築，兩島間可見海水。"},
+    "a_other_four_routes_and_seven_factors": {"result": "pass", "observation": "A念、勤、定、慧四條北岸至根力島虛線清楚，1+1+4+1分組保留，沒有信覺支。"}
+  },
+  "acceptable_deviations": [
+    "信島佛塔與上方名牌約x238，比碼頭與港亭約x260的落點軸偏左約22px；此為自然構圖，不能聲稱像素精準對齊。",
+    "四不壞淨港銘牌隨前景地形安置；主落點核對以港亭而非銘牌或燈塔中心為準。",
+    "A信碼頭約.193畫寬，B信碼頭/港亭約.180畫寬，跨圖約相差1.3個百分點；只可稱大致相近，不能聲稱精準共軸。"
+  ],
+  "not_tested": ["舊版Bv3前後比較", "A未採用候選圖比較", "遊戲執行", "碰撞", "觸發", "導航", "互動", "執行時畫面"],
+  "repo_or_image_mutated": false
+}

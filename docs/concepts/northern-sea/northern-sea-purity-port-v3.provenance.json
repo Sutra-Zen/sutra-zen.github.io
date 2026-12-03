@@ -1,0 +1,77 @@
+{
+  "dateTaipei": "2026-12-03",
+  "tool": "image_gen.imagegen",
+  "scope": "Concept art only; no game source, Git branch or production publication changed by art worker",
+  "operation": "Reference-image edit, native byte-copy; no raster crop, resize, compositing or programmatic map editing",
+  "transparentBackground": false,
+  "generatedOriginal": {
+    "path": "/workspace/generated_images/exec-5e7afa0e-b3ac-483d-b1b0-2f60b7609ef0.png",
+    "bytes": 3399627,
+    "sha256": "f7d596a69e7f782732321e0e35884aba4d9179169624aa2024714868b89cacc2",
+    "nativeWidth": 1672,
+    "nativeHeight": 941
+  },
+  "deliverable": {
+    "path": "/workspace/artifacts/sutrazen-northern-sea-purity-port/northern-sea-purity-port-v3.png",
+    "bytes": 3399627,
+    "sha256": "f7d596a69e7f782732321e0e35884aba4d9179169624aa2024714868b89cacc2",
+    "nativeWidth": 1672,
+    "nativeHeight": 941
+  },
+  "actualPromptFile": {
+    "path": "/workspace/artifacts/sutrazen-northern-sea-purity-port/northern-sea-purity-port-v3.prompt.txt",
+    "bytes": 2027,
+    "sha256": "b36e199a4e82d1cbada113a0bc2b9deaa23214a005afae68119eef3838ac3959"
+  },
+  "referencesInOrder": [
+    {
+      "path": "/workspace/artifacts/sutrazen-northern-sea-purity-port/northern-sea-purity-port-v3-attempt1.png",
+      "bytes": 3511566,
+      "sha256": "367602a4ee5256928fa921ed8693bc5a2d36a1071e2201f2dde77ec34f9d4391",
+      "nativeWidth": 1672,
+      "nativeHeight": 941
+    },
+    {
+      "path": "/workspace/artifacts/sutrazen-northern-sea-purity-port/northern-sea-purity-port-v3-attempt2.png",
+      "bytes": 3412389,
+      "sha256": "d914ec1bf6a0671ffa02de73c11e4cc75745cb7680116880e42e44e1288e6de2",
+      "nativeWidth": 1671,
+      "nativeHeight": 941
+    }
+  ],
+  "visualObservations": [
+    "Final selected A after three candidates; Faith plaque, stupa and landing approx322/1672 (.1926). B Faith landing is .1796: cross-image shift about1.30 percentage points, not zero.",
+    "Faith island is farther north and separated by visible blue water from Mindfulness island; no land/tree overlap.",
+    "Mindfulness/Energy/Concentration/Wisdom teaching guides remain straight in A, with seven factors grouped as念1/精進1/喜息定捨4/擇法1.",
+    "Exactly five varied islands; no southern mainland, port or Faith snowy counterpart is drawn in this regional close view."
+  ],
+  "status": "Selected final concept, root and independent visual review passed",
+  "limits": [
+    "Concept guide anchors are manual visual estimates, not measured gameplay geometry.",
+    "Natural buildings/shore contours may sit off a teaching landing anchor.",
+    "Cross-image column percentages drift slightly; no pixel-perfect registration claim."
+  ],
+  "generationCountForRegionalRevision": 3,
+  "approximateManualColumns": {
+    "faithLanding": 0.19258373205741627,
+    "mindfulness": 0.30322966507177035,
+    "energy": 0.48026315789473684,
+    "concentration": 0.6549043062200957,
+    "wisdom": 0.854066985645933
+  },
+  "unselectedAttemptsKeptInArtifactOnly": [
+    "northern-sea-purity-port-v3-attempt1.png",
+    "northern-sea-purity-port-v3-attempt2.png"
+  ],
+  "rootReview": {
+    "status": "accepted for this round of concept-art review",
+    "reviewer": "root agent, actually inspected the selected native PNG",
+    "dateTaipei": "2026-12-03",
+    "independentVisualAudit": "visual-audit.json",
+    "notes": [
+      "B Faith teaching endpoint is confidence_lagoon / 四不壞淨港, not Thirty-seven Factors transport harbor.",
+      "A Faith axis .193 vs B landing axis .180 is approx1.3 percentage-point cross-image generation drift, recorded and accepted for northern object close view.",
+      "No pixel-perfect geometry or gameplay acceptance implied."
+    ]
+  }
+}

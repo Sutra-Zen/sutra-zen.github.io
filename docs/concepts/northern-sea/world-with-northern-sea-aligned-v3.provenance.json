@@ -1,0 +1,107 @@
+{
+  "dateTaipei": "2026-12-03",
+  "tool": "image_gen.imagegen",
+  "operation": "Reference-image local correction of Faith-family lighthouse endpoint and labels; same native 1448x1086 full-world composition; byte-copy with no programmatic raster edit, crop or resize.",
+  "scope": "Concept review only; game/repository source unchanged by art worker.",
+  "generatedOriginal": {
+    "path": "/workspace/generated_images/exec-43a99539-f3bf-4a00-a2e3-b1acde6a7b3c.png",
+    "bytes": 3817217,
+    "sha256": "f75785b42f507d77b4648a47d7de3f00a90ef26161a7066c61b611dbbeb72fcb",
+    "nativeSize": [
+      1448,
+      1086
+    ]
+  },
+  "artifact": {
+    "path": "/workspace/artifacts/sutrazen-northern-sea-aligned/world-with-northern-sea-aligned-v3.png",
+    "bytes": 3817217,
+    "sha256": "f75785b42f507d77b4648a47d7de3f00a90ef26161a7066c61b611dbbeb72fcb",
+    "nativeSize": [
+      1448,
+      1086
+    ]
+  },
+  "prompt": {
+    "path": "/workspace/artifacts/sutrazen-northern-sea-aligned/world-with-northern-sea-aligned-v3.prompt.txt",
+    "bytes": 3589,
+    "sha256": "328d5cd03b2711fe82763024eacee9dad2c4747894e992542b8df87daee16016"
+  },
+  "references": [
+    {
+      "order": 1,
+      "path": "/workspace/artifacts/sutrazen-northern-sea-aligned/world-with-northern-sea-aligned-v2.png",
+      "bytes": 4297451,
+      "sha256": "3ce7fa26c34da15c9e4eedb0faebf3f698c9897fa9b7a8c0fbbf9d833d1ef0db",
+      "nativeSize": [
+        1448,
+        1086
+      ]
+    }
+  ],
+  "parentPromptReview": "Root read the full exact prompt and authorized generation before the tool call.",
+  "generationCount": 1,
+  "transparentBackgroundRequested": false,
+  "authorCorrection": "淨信峽灣 should correspond to the foreground 六念燈塔/nearshore fjord, not the rear 三十七道品海陸港. Correct label/guide endpoint; do not move real geography.",
+  "editInstructions": [
+    "Move 淨信峽灣 plaque from rear harbor to foreground lighthouse, labelled 淨信峽灣 / 六念燈塔.",
+    "Extend Faith guide on x approximately146 down to foreground lighthouse, ending there, never at peninsula.",
+    "Rear grand harbor receives independent 三十七道品海陸港 plaque offset right from Faith line.",
+    "Remove anonymous upper Faith snow-shore guide point/short line.",
+    "Keep existing four named full axes, five islands, all seven peaks, mainland/peninsula/bridge geometry and regionalA v2."
+  ],
+  "visualObservationsByArtWorker": {
+    "faithGuideEndpointApproxPx": [
+      145,
+      744
+    ],
+    "lighthousePlaqueApproxPx": [
+      224,
+      787
+    ],
+    "grandHarborPlaqueApproxPx": [
+      290,
+      597
+    ],
+    "sourceOtherFamilyGuideApproxXNorm": [
+      0.303,
+      0.486,
+      0.656,
+      0.845
+    ],
+    "valuesAreManualVisualEstimates": true,
+    "faith": "Marker now reaches foreground lighthouse; plaque nearby reads 淨信峽灣 / 六念燈塔. The line passes over rear harbor at the same X but does not end there.",
+    "grandHarbor": "Separate cream plaque 三十七道品海陸港 offset right from the Faith line.",
+    "upperFaith": "Anonymous snowy-coast circle/short guide absent.",
+    "preservation": "Existing named four-family axes, five island silhouettes and peninsula bridge layout appear retained in this generative edit."
+  },
+  "rootReview": {
+    "status": "accepted for this round of corrected full-world concept review",
+    "reviewer": "root agent; actual v3 image visually inspected",
+    "dateTaipei": "2026-12-03",
+    "verified": [
+      "Faith-family line ends at foreground 六念燈塔/淨信峽灣.",
+      "Rear 三十七道品海陸港 has separate plaque, offset from Faith guide.",
+      "Anonymous upper Faith snowy-coast guide point removed.",
+      "Other four teaching columns and five varied island silhouettes retained."
+    ],
+    "scope": "Concept art approval only. Native source preserved; generative fine brush-texture differences remain documented."
+  },
+  "limitations": [
+    "Generative edit is composition-preserving, not pixel-identical to v2; fine brush textures may change.",
+    "Manual measured anchors are approximate concept coordinates, not gameplay collision or actual registered terrain.",
+    "Small Traditional Chinese labels still require human visual review.",
+    "No game, progression or transport-speed implementation supplied."
+  ],
+  "supersedes": "world-with-northern-sea-aligned-v2.png for full-world concept review only",
+  "regionalAUnchanged": "northern-sea-aligned-v2.png",
+  "independentAudit": {
+    "result": "pass-concept-v3-faith-lighthouse-correction-and-four-full-columns",
+    "reviewer": "north_alignment_audit",
+    "method": "Independent actual view_image inspection of native v3 PNG",
+    "reports": [
+      "actual-image-review-v3.md",
+      "actual-image-review-v3.json"
+    ],
+    "completedDateTaipei": "2026-12-03"
+  }
+}

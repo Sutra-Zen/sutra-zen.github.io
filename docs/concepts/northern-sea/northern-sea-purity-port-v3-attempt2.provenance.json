@@ -1,0 +1,45 @@
+{
+  "dateTaipei": "2026-12-03",
+  "tool": "image_gen.imagegen",
+  "scope": "Concept art only; no game source, Git branch or production publication changed by art worker",
+  "operation": "Reference-image edit, native byte-copy; no raster crop, resize, compositing or programmatic map editing",
+  "transparentBackground": false,
+  "generatedOriginal": {
+    "path": "/workspace/generated_images/exec-f553d7ca-b817-43e5-a29b-e7b03df14b6f.png",
+    "bytes": 3412389,
+    "sha256": "d914ec1bf6a0671ffa02de73c11e4cc75745cb7680116880e42e44e1288e6de2",
+    "nativeWidth": 1671,
+    "nativeHeight": 941
+  },
+  "deliverable": {
+    "path": "/workspace/artifacts/sutrazen-northern-sea-purity-port/northern-sea-purity-port-v3-attempt2.png",
+    "bytes": 3412389,
+    "sha256": "d914ec1bf6a0671ffa02de73c11e4cc75745cb7680116880e42e44e1288e6de2",
+    "nativeWidth": 1671,
+    "nativeHeight": 941
+  },
+  "actualPromptFile": {
+    "path": "/workspace/artifacts/sutrazen-northern-sea-purity-port/northern-sea-purity-port-v3-attempt2.prompt.txt",
+    "bytes": 2227,
+    "sha256": "4d2b8236b3ef3c327efc1ebb97c52abcba7c08ee2ebbfdaed8e5ecc255b9a643"
+  },
+  "referencesInOrder": [
+    {
+      "path": "/workspace/artifacts/sutrazen-northern-sea-purity-port/northern-sea-purity-port-v3-attempt1.png",
+      "bytes": 3511566,
+      "sha256": "367602a4ee5256928fa921ed8693bc5a2d36a1071e2201f2dde77ec34f9d4391",
+      "nativeWidth": 1672,
+      "nativeHeight": 941
+    }
+  ],
+  "visualObservations": [
+    "Faith landing/plaque approx347/1671 (.2077), shifted too far right compared with B .1796.",
+    "Native generation produced1671px width; no rescaling was performed."
+  ],
+  "status": "Unselected attempt2; preserved in artifact archive only",
+  "limits": [
+    "Concept guide anchors are manual visual estimates, not measured gameplay geometry.",
+    "Natural buildings/shore contours may sit off a teaching landing anchor.",
+    "Cross-image column percentages drift slightly; no pixel-perfect registration claim."
+  ]
+}

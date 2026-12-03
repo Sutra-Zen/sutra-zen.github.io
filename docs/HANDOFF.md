@@ -1,3 +1,13 @@
+# 信島對四不壞淨港；四聖諦已發布（2026-12-03）
+
+作者最新指定信根信力島對四不壞淨港，不要和三十七道品海陸港同列。北境美術仍在獨立draft PR152：全景v4實際將37整組港區西移，信島木碼頭／下端四不壞淨港港亭共用約x260/1448（18.0%），信線沿水道而不穿37建築；六念燈塔留旁景。信島佛塔／上名牌約x238，與碼頭軸偏22px；近覽v3信島軸約19.3%，與全景差1.3個百分點，誠實記為手繪物件／跨圖偏移。念勤定慧四個完整教學對位、五島不同岸形、七支1+1+4+1分組保留；不新增信覺支或信橋。最新圖與獨立實圖審核見[北境草圖](concepts/northern-sea/README.md)，舊圖及生成來源保留，未將北境玩法併入正式遊戲。
+
+四聖諦作者已授權正式發布，PR153合併SHA `40a17d053768e9676854d655a6ba35da860d97e3`，與final feature `9829d8d9e50122604acaec2695115f5a1e5bfcb2` tree同為 `433ba36d82787a3a71c76ae5c9d424814b90fa2f`。既有main/root legacy Pages run `47002302360`成功，公開 `https://sutra-zen.github.io/four-truths/` 及10個runtime檔正常TLS逐byte同merge。完整證據 `/workspace/artifacts/sutrazen-four-truths-bilingual-release/release-proof.json`，發布摘要已寫PR153。
+
+三份完整中英譯文與切換維持先前70單元／6case本機Chromium驗證；本輪不改實作。公開站自動點擊遭此環境Chromium的proxy CA信任錯誤，替代引擎安裝網域亦受限，因此不宣稱已完成公開瀏覽器互動；未停用TLS驗證。正常TLS urllib公開檔案核對與此限制分開記錄；實體Safari／PWA未測。原十四讀本、2D／3D／2.5D遊戲來源保持。
+
+---
+
 # 四聖諦專頁中英對照試版與發布授權（2026-12-03）
 
 分支 `feat/four-truths-bilingual` 自正式main `0c9c36c329aa30574ba7951b1b6260c2fa3cb22b` 分出。四聖諦專頁原經卡新增本地完整中英對照：EA25.1→SN56.21、MA30→MN28、SA379與原SN卡共用SN56.11；T251維持漢譯，不虛構南傳平行。英文是SuttaCentral Bhikkhu Sujato，中文為莊春江；原五張卡、漢譯／註解／巴利節錄與深層連結保留。逐段英文在上中文在下，每經可隱藏／恢復中文；靜態全文不需跨站抓文，無JS也可用原生details展開。
@@ -7,6 +17,26 @@
 Chromium桌面／iPad橫向／iPhone直橫向4尺寸、4入口、70組HTML全文、中文切換／鍵盤／直接定位／無溢出與例外、無JS／載入後離線共6case通過。生成同步、語法、SEO15頁與原頁保留檢查通過。實體Safari／PWA未測。作者於本輪明確授權「四聖諦的中英文對照可上線發佈供確認」；沿PR153合併到main/root的既有Pages流程，exact merge SHA、Pages run與正常TLS正式站／切換驗證另記PR153發布紀錄及 `/workspace/artifacts/sutrazen-four-truths-bilingual-release/`。單HTML試閱於localhost載入並離線切換通過，file scheme受管理瀏覽器政策限制，未冒稱測通。
 
 前一任務的北境全景已於獨立美術draft PR152修正：commit `422f0c3549e7b814d847b8b2474db61b4a76d41e`，全景v3信列落前景六念燈塔，37海陸港獨立標示；其餘四列上下對位、五島異形保留。該美術分支未合併，圖片raw網址200並逐byte核對。此專頁分支不夾帶美術檔。最新北境構圖另依作者要求改為信島明確對四不壞淨港，並與三十七道品大港分開軸線；在獨立美術分支處理，不隨本次專頁發布。
+
+---
+
+# 北境／群島／大陸／半島縱向對位草稿（2026-12-03）
+
+接作者最新截圖，沿用 `art/northern-sea-concept` 與 draft [PR152](https://github.com/Sutra-Zen/sutra-zen.github.io/pull/152)，修正北方構圖；正式 main 仍為 `0c9c36c329aa30574ba7951b1b6260c2fa3cb22b`。最新圖與表格在[北境之海 v2](concepts/northern-sea/README.md)。以原 `play/worldmap-v4/data.js` 的信／念／勤／定／慧五列為準，七覺支保留原四組：念→念島→正念沙海→正念橋；精進→勤島→精進平原→四支廣場；喜息定捨同組→定島→禪定竹林→正定橋；擇法→慧島→智慧王都→正見正志橋。信島對淨信峽灣近岸六念燈塔／四不壞淨港，原資料無信覺支或信橋；海陸港為交通地標。
+
+念營火／蓮燈仍是閱讀中心，改到念列，不採 v1 幾何中央六峰環列。五島保留不同岸線、高低與南北錯落。全景v3為1448×1086、近覽v2為1672×941，均為原生 imagegen 檔案逐位元組複本；全景內的四條命名對位線連續上下同列，近覽依同一組列重畫，兩張整列有小幅生成偏移，未宣稱像素註冊或可行走碰撞。配置目標與人工讀圖值分別記錄。作者進一步指出全景v2「淨信峽灣」牌誤落後方37大港；v3將信線延伸至前景六念燈塔並移牌到此，後方大港獨立標名，亦移除信島上方匿名北岸小圈／短線。A慧島高處另有小亮池，留供美術回饋。
+
+v1圖片／原prompt／provenance保留，後續縱向構圖以近覽v2／全景v3為準；全景v2保留追溯。來源原地標ID、經書物件、四組關係、向量配置參考及新圖生成記錄分檔保存；圖片經root實際視覺檢視，獨立審核與原生檔案hash見套件內記錄。此輪僅概念圖與文件，不改遊戲、原2D／3D、主線、閱讀、存檔或正式發布；北海船控與三倍航速仍待作者決定實作。
+
+---
+
+# 北境之海美術草圖（2026-12-02，待作者回饋）
+
+`art/northern-sea-concept` 從正式 main `0c9c36c329aa30574ba7951b1b6260c2fa3cb22b` 分出，僅保存兩張原生概念PNG、prompt/provenance及原繪本研究。圖稿與位置說明在 [北境之海草圖](concepts/northern-sea/README.md)：五島岸線／大小／高低錯落，保留信佛塔、精進苗圃、念觀察台、定樹蔭蓮池、慧登高石階；北方是一體雪山，中央念峰營火與蓮燈眺望其餘六峰。全景把北境加到原大陸和八正道半島上方，保留半島西端海陸港與往峽灣／北海的水路方向。
+
+北海三倍船速只記錄為後續設計，北境尚未新增遊戲入口、船控、碰撞或章節；圖稿供回饋後精修。PNG A1672×941、B1448×1086，沒有放大；B為新生成構圖，並非逐像素沿用南方底圖。原生成檔及artifact鏡存 `/workspace/artifacts/sutrazen-northern-sea-concept/`。原書物件／經文與新地理轉譯清楚分開，五島沿原《五根五力》一冊，七峰沿原《七覺支》一冊，不增加逐島／逐峰重複閱讀。
+
+前一輪遊戲更新已由 [PR151](https://github.com/Sutra-Zen/sutra-zen.github.io/pull/151) 正式發布：managed Pages run `46914187443` 成功，feature/merge tree同為 `4cdb93e7e47e043803f4e9f246f22c49782a2c12`；正常TLS核對59變更runtime檔案逐byte相同，公開站Linux WebKitGTK smoke通過。完整發布證明在 `/workspace/artifacts/sutrazen-peninsula-integration/release-proof.json`。實體iPhone／iPad Safari與安裝PWA仍未測。
 
 ---
 

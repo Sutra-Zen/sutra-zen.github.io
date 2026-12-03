@@ -1,0 +1,291 @@
+{
+  "scope": "Northern concept art review only; latest Faith island maps to Four Purities Harbor. Four Truths pilot has already published separately via PR153.",
+  "dateTaipei": "2026-12-03",
+  "baseProductionCommit": "40a17d053768e9676854d655a6ba35da860d97e3",
+  "generationManifests": [
+    "generation-manifest.json",
+    "alignment-generation-manifest.json",
+    "purity-port-generation-manifest.json"
+  ],
+  "generationManifestScope": "Native generation artifact packages with prompts/provenance; rejected candidate PNGs remain only in Cloud artifact archive as recorded.",
+  "latestReviewImages": [
+    "world-with-northern-sea-purity-port-v4.png",
+    "northern-sea-purity-port-v3.png"
+  ],
+  "nativePNGsUnmodified": true,
+  "files": [
+    {
+      "file": "README.md",
+      "bytes": 4758,
+      "sha256": "ac5ae53fbbbb418f47ea1791c304007a20a542731e17732479e4beead227c15e"
+    },
+    {
+      "file": "actual-image-review-v2-original.json",
+      "bytes": 6628,
+      "sha256": "38fb5e5b06ab3cca69e6adc516cbd6559609e9f1e0c1565e26044d42f346f6ec"
+    },
+    {
+      "file": "actual-image-review-v2-original.md",
+      "bytes": 2542,
+      "sha256": "b37470f9ee61f9f2bd3645793839e20e4411427ee8c7d000e7c09448af2cd90b"
+    },
+    {
+      "file": "actual-image-review-v3.json",
+      "bytes": 5682,
+      "sha256": "1ed2be6fe88ca8eb71fbecfc36ed93337d159c3ae29283cc0c9fd7aa7a82b9f5"
+    },
+    {
+      "file": "actual-image-review-v3.md",
+      "bytes": 2600,
+      "sha256": "27e1ed8073b1c8c45ef5773cf09b5f3572a6919921afa5716d38d5e6bfaf8487"
+    },
+    {
+      "file": "actual-image-review.json",
+      "bytes": 7779,
+      "sha256": "448c921ca0d8458aa238fa84dceca062f7aff5cd114f4df1c77f6424c76da699"
+    },
+    {
+      "file": "actual-image-review.md",
+      "bytes": 3146,
+      "sha256": "ac6e6c7fd577734671ce2dac355b89a53a5817e25b8cbbd6517ec2349188da9c"
+    },
+    {
+      "file": "alignment-audit.json",
+      "bytes": 10921,
+      "sha256": "cbbd4412514ae5d7656a7d649e00f53ec23d265d4587d5ae47aedd8fe313e1f9"
+    },
+    {
+      "file": "alignment-audit.md",
+      "bytes": 2742,
+      "sha256": "96a1c0846c54e4f8849201af9ba89906d1caf481d9f9be6f86be2dcf51519909"
+    },
+    {
+      "file": "alignment-generation-manifest.json",
+      "bytes": 10347,
+      "sha256": "e3714f2fa1d5ed248a44339c5104e3398446264c14f4da13db96c266d338d69e"
+    },
+    {
+      "file": "canonical-extract.json",
+      "bytes": 13157,
+      "sha256": "ab632fa780d5731e0cb344c7fce14c0a10a0e55bc905d91e8084a0a2ad4e1e17"
+    },
+    {
+      "file": "design-brief.md",
+      "bytes": 4272,
+      "sha256": "308bcb8c798d81d9267cebdf0eac228409567b6969609d26bb36f96e07ffafbf"
+    },
+    {
+      "file": "generation-manifest.json",
+      "bytes": 2652,
+      "sha256": "c0451a870567938e6b18f212eaaf664746f919b0fab2fb64177b3324def16741"
+    },
+    {
+      "file": "make-layout-guide.py",
+      "bytes": 3519,
+      "sha256": "dd377befac3ef095620d571377748e906a939bfaa21e672da2cee7fafe6ffdf9"
+    },
+    {
+      "file": "make-north-guide.py",
+      "bytes": 3349,
+      "sha256": "e8b703fe953c47c128c91795ea4bde6af7cd2982de3ef1d5098de00d4c30af83"
+    },
+    {
+      "file": "north-shared-axes.json",
+      "bytes": 407,
+      "sha256": "f741ddadb19427ba9e158fb8ea4e802eee6750dec88135aaf61d2e2f7fe0d88e"
+    },
+    {
+      "file": "northern-sea-aligned-v2.png",
+      "bytes": 3786484,
+      "sha256": "49d7ad653d18d42f88d2028f84dbc874f0f45405d081800535aebe406f57d862"
+    },
+    {
+      "file": "northern-sea-aligned-v2.prompt.txt",
+      "bytes": 7480,
+      "sha256": "70e0b8366038a5427e5f36a7e14ae51d90ae90015cea62dd78fc5317eb8527dc"
+    },
+    {
+      "file": "northern-sea-aligned-v2.provenance.json",
+      "bytes": 4713,
+      "sha256": "7db8f781ac3b1cf2a7c3271a998a76206323f3484731c770ffc7e110c276ed8a"
+    },
+    {
+      "file": "northern-sea-layout-guide.png",
+      "bytes": 161753,
+      "sha256": "80e538584d79c5a2e940fc159240873eef819dbe7ddd01673714b8618d2693ff"
+    },
+    {
+      "file": "northern-sea-layout-guide.svg",
+      "bytes": 7080,
+      "sha256": "34ca6ecd9a4ca2663099a4415151ca25c555185c3b2bb16cc8085f0e6208cdea"
+    },
+    {
+      "file": "northern-sea-purity-port-v3-attempt1.prompt.txt",
+      "bytes": 3337,
+      "sha256": "9c570d4ee15e4f8d06d105298121467cfff6653bd670698f2b281747f79b0659"
+    },
+    {
+      "file": "northern-sea-purity-port-v3-attempt1.provenance.json",
+      "bytes": 2261,
+      "sha256": "ae163b0be23c7a057a0def74a3a3b816897a3968f3c02dc2adc7591a2341b798"
+    },
+    {
+      "file": "northern-sea-purity-port-v3-attempt2.prompt.txt",
+      "bytes": 2227,
+      "sha256": "4d2b8236b3ef3c327efc1ebb97c52abcba7c08ee2ebbfdaed8e5ecc255b9a643"
+    },
+    {
+      "file": "northern-sea-purity-port-v3-attempt2.provenance.json",
+      "bytes": 2002,
+      "sha256": "6190d93822397e3c20e26bfe9cae54c29815077fde6c6a59189cdd79861fe69e"
+    },
+    {
+      "file": "northern-sea-purity-port-v3.png",
+      "bytes": 3399627,
+      "sha256": "f7d596a69e7f782732321e0e35884aba4d9179169624aa2024714868b89cacc2"
+    },
+    {
+      "file": "northern-sea-purity-port-v3.prompt.txt",
+      "bytes": 2027,
+      "sha256": "b36e199a4e82d1cbada113a0bc2b9deaa23214a005afae68119eef3838ac3959"
+    },
+    {
+      "file": "northern-sea-purity-port-v3.provenance.json",
+      "bytes": 3719,
+      "sha256": "a8ff483eafdb0a3b29106c65d68a1a9cda6600d5743867ddb1a27fb8d43825e1"
+    },
+    {
+      "file": "northern-sea-v1.png",
+      "bytes": 4324778,
+      "sha256": "81eaf82f8aad26193bb32803cc71d4d38388d48cd35c0f4d6844a352f3578c75"
+    },
+    {
+      "file": "northern-sea-v1.prompt.txt",
+      "bytes": 9590,
+      "sha256": "f652d7d9f5e2dda499f73d5b12a2cb544d1f2f6b619aaee63e79bff239c132c3"
+    },
+    {
+      "file": "northern-sea-v1.provenance.json",
+      "bytes": 6267,
+      "sha256": "39784a0846fb81b45e5005718a7bef9f4eb1525ef119f39c18db75139e57239e"
+    },
+    {
+      "file": "purity-port-alignment.json",
+      "bytes": 888,
+      "sha256": "08195f11be386ada0091a6d29e72ea3b8fce7cf099f122634550f842a12e6e90"
+    },
+    {
+      "file": "purity-port-attempt-history.json",
+      "bytes": 2001,
+      "sha256": "c38fd40b9be3e41c8abb79ec179ab6f28af9c91928a69beab99e6f21de2124f0"
+    },
+    {
+      "file": "purity-port-design-notes.md",
+      "bytes": 1995,
+      "sha256": "f55265a4f7c1bc12af69f20206dcdc61810f8b69851f0134b6f5f5a17fbc7200"
+    },
+    {
+      "file": "purity-port-generation-manifest.json",
+      "bytes": 3941,
+      "sha256": "60265647af3f98668209a8438457fb53d4a399c6be7d272470bea189ddf3f003"
+    },
+    {
+      "file": "research.json",
+      "bytes": 2115,
+      "sha256": "cda0e99817ccbc33eb743821279fc21b5595fd83ae11ee1837d9d41ca89a5f41"
+    },
+    {
+      "file": "research.md",
+      "bytes": 11638,
+      "sha256": "e4796e15080a77a9fb43f583b6c2dc36894e0ee909d6d6ba1a2518a8ea2a674d"
+    },
+    {
+      "file": "target-axes.json",
+      "bytes": 676,
+      "sha256": "c6049dc906ef18fe33858ef34766e17d9ffc4d24f4538392e5b0dace63bb7d9a"
+    },
+    {
+      "file": "teaching-axes-layout-guide.png",
+      "bytes": 190772,
+      "sha256": "72c6239b47ef035921dfc560b186ca5a1564af8f375fa3315d639522cc42066e"
+    },
+    {
+      "file": "teaching-axes-layout-guide.svg",
+      "bytes": 7796,
+      "sha256": "2959ae3bebd1fce0271fd47f6d342113858555cceb546080edf25aadb4921b6a"
+    },
+    {
+      "file": "visual-audit.json",
+      "bytes": 3091,
+      "sha256": "d21459330d4df0cb7f5e5b085cf3f275da1e4b5d2516433944f4fb2b5e0ab678"
+    },
+    {
+      "file": "visual-audit.md",
+      "bytes": 3426,
+      "sha256": "77457b04cbec9ee0297d164f37898eb3d5881d8cbb3996c8cd594c86a8bf45d6"
+    },
+    {
+      "file": "world-with-northern-sea-aligned-v2.png",
+      "bytes": 4297451,
+      "sha256": "3ce7fa26c34da15c9e4eedb0faebf3f698c9897fa9b7a8c0fbbf9d833d1ef0db"
+    },
+    {
+      "file": "world-with-northern-sea-aligned-v2.prompt.txt",
+      "bytes": 9621,
+      "sha256": "a7aa09aba80df9cc2eb63780d028f22ad3efcaeeb95812e0238e81d6d6b74a1e"
+    },
+    {
+      "file": "world-with-northern-sea-aligned-v2.provenance.json",
+      "bytes": 4037,
+      "sha256": "16fdc2c847eeaf08d44874345f2335177fe9a034db3b7152bd6dfd4cad1e72ac"
+    },
+    {
+      "file": "world-with-northern-sea-aligned-v3.png",
+      "bytes": 3817217,
+      "sha256": "f75785b42f507d77b4648a47d7de3f00a90ef26161a7066c61b611dbbeb72fcb"
+    },
+    {
+      "file": "world-with-northern-sea-aligned-v3.prompt.txt",
+      "bytes": 3589,
+      "sha256": "328d5cd03b2711fe82763024eacee9dad2c4747894e992542b8df87daee16016"
+    },
+    {
+      "file": "world-with-northern-sea-aligned-v3.provenance.json",
+      "bytes": 4838,
+      "sha256": "a74b6d78fdaff51ae012b7d7e74bc802904d474df718f3adb1be608b6ad453be"
+    },
+    {
+      "file": "world-with-northern-sea-purity-port-v4.png",
+      "bytes": 3742721,
+      "sha256": "4e988295a764cd456b866ec7d4e47ca492683baa98915ee4ef9f7d90129a2d31"
+    },
+    {
+      "file": "world-with-northern-sea-purity-port-v4.prompt.txt",
+      "bytes": 5688,
+      "sha256": "942d0775120e25e835b0d63e67d4a5117e3e0f418ce1f9d982f220409526f30d"
+    },
+    {
+      "file": "world-with-northern-sea-purity-port-v4.provenance.json",
+      "bytes": 3993,
+      "sha256": "a2b12ebfa66ca979282861085da0ee2a828339477cd713414c318a5fcf578b34"
+    },
+    {
+      "file": "world-with-northern-sea-v1.png",
+      "bytes": 4329513,
+      "sha256": "7833df329cdcf3563241cedeb7fea1c6cd4b9545d0573877b83b080070a4bad4"
+    },
+    {
+      "file": "world-with-northern-sea-v1.prompt.txt",
+      "bytes": 9302,
+      "sha256": "ff08d368fd8dc627dabf607bf97b1fd2724ba85464e0b909e46539de1478fad5"
+    },
+    {
+      "file": "world-with-northern-sea-v1.provenance.json",
+      "bytes": 4829,
+      "sha256": "b36ba6baf357db7c58d952850319c9fd374e2b27a08c4655f356f31894f0091c"
+    }
+  ],
+  "excludedFromHashList": [
+    "package-manifest.json"
+  ]
+}

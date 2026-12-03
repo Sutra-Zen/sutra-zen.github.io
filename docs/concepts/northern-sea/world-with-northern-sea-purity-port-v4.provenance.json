@@ -1,0 +1,76 @@
+{
+  "dateTaipei": "2026-12-03",
+  "tool": "image_gen.imagegen",
+  "scope": "Concept art only; no game source, Git branch or production publication changed by art worker",
+  "operation": "Reference-image edit, native byte-copy; no raster crop, resize, compositing or programmatic map editing",
+  "transparentBackground": false,
+  "generatedOriginal": {
+    "path": "/workspace/generated_images/exec-e349fb6a-59da-492e-b8c3-67fafcbd22b2.png",
+    "bytes": 3742721,
+    "sha256": "4e988295a764cd456b866ec7d4e47ca492683baa98915ee4ef9f7d90129a2d31",
+    "nativeWidth": 1448,
+    "nativeHeight": 1086
+  },
+  "deliverable": {
+    "path": "/workspace/artifacts/sutrazen-northern-sea-purity-port/world-with-northern-sea-purity-port-v4.png",
+    "bytes": 3742721,
+    "sha256": "4e988295a764cd456b866ec7d4e47ca492683baa98915ee4ef9f7d90129a2d31",
+    "nativeWidth": 1448,
+    "nativeHeight": 1086
+  },
+  "actualPromptFile": {
+    "path": "/workspace/artifacts/sutrazen-northern-sea-purity-port/world-with-northern-sea-purity-port-v4.prompt.txt",
+    "bytes": 5688,
+    "sha256": "942d0775120e25e835b0d63e67d4a5117e3e0f418ce1f9d982f220409526f30d"
+  },
+  "referencesInOrder": [
+    {
+      "path": "/workspace/artifacts/sutrazen-northern-sea-aligned/world-with-northern-sea-aligned-v3.png",
+      "bytes": 3817217,
+      "sha256": "f75785b42f507d77b4648a47d7de3f00a90ef26161a7066c61b611dbbeb72fcb",
+      "nativeWidth": 1448,
+      "nativeHeight": 1086
+    }
+  ],
+  "visualObservations": [
+    "Faith root/power island landing axis now approx260/1448 (.1796), aligned vertically with nearshore Four Purities Port pavilion/landing.",
+    "Mainland teaching anchor is confidence_lagoon (四不壞淨港); recollection_lighthouse (六念燈塔) remains nearby on the left as a distinct companion landmark, not the sole endpoint.",
+    "Thirty-seven Factors harbor primary roofs, gate and label have moved far west, outside the Faith guide; blue channel separates the far transport port and nearshore teaching port.",
+    "Faith stupa and upper Faith plaque are approx238/1448 (.1644), 22px left of the landing guide. This is a natural-object offset, not a claim every object is on one exact X.",
+    "Mindfulness/Energy/Concentration/Wisdom full teaching columns and peninsula bridges remain; exactly five islands with different outlines and seven named factors in four groups.",
+    "No Faith awakening factor, northern upper guide or Eightfold Faith bridge is added."
+  ],
+  "status": "Selected final concept, root and independent visual review passed",
+  "limits": [
+    "Concept guide anchors are manual visual estimates, not measured gameplay geometry.",
+    "Natural buildings/shore contours may sit off a teaching landing anchor.",
+    "Cross-image column percentages drift slightly; no pixel-perfect registration claim."
+  ],
+  "teachingAnchorChange": {
+    "family": "faith",
+    "mainlandId": "confidence_lagoon",
+    "mainlandName": "四不壞淨港",
+    "formerMainAnchor": "recollection_lighthouse",
+    "excludedTransportAnchorId": "harbor",
+    "excludedTransportName": "三十七道品海陸港"
+  },
+  "approximateManualColumns": {
+    "faithLanding": 0.17955801104972377,
+    "faithStupaAndUpperPlaque": 0.1643646408839779,
+    "mindfulness": 0.30248618784530384,
+    "energy": 0.4861878453038674,
+    "concentration": 0.6560773480662984,
+    "wisdom": 0.8446132596685083
+  },
+  "rootReview": {
+    "status": "accepted for this round of concept-art review",
+    "reviewer": "root agent, actually inspected the selected native PNG",
+    "dateTaipei": "2026-12-03",
+    "independentVisualAudit": "visual-audit.json",
+    "notes": [
+      "B Faith teaching endpoint is confidence_lagoon / 四不壞淨港, not Thirty-seven Factors transport harbor.",
+      "A Faith axis .193 vs B landing axis .180 is approx1.3 percentage-point cross-image generation drift, recorded and accepted for northern object close view.",
+      "No pixel-perfect geometry or gameplay acceptance implied."
+    ]
+  }
+}
