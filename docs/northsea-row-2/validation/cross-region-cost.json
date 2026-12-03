@@ -1,0 +1,185 @@
+{
+  "result": "pass",
+  "scope": "Two directed real seven-region planner checks from the grand harbor; no browser/GPU or progress writes.",
+  "cases": [
+    {
+      "prefix": 11,
+      "bookId": "five-roots-powers",
+      "route": {
+        "destination": {
+          "type": "portal",
+          "id": "northsea",
+          "href": "file:///workspace/sutrazen-map/game25D/northsea/?v=northern-sea-row-2&entry=fjord&auto=next"
+        },
+        "seconds": 4.684143102232066,
+        "legs": [
+          {
+            "type": "walk",
+            "regionId": "fjord",
+            "id": "northsea",
+            "from": {
+              "x": -13.072916666666666,
+              "y": 0.2833333335915012,
+              "z": -15.221456005870056
+            },
+            "to": {
+              "x": -13.072916666666666,
+              "y": 0.2833333335915012,
+              "z": -15.221456005870056
+            },
+            "distance": 0,
+            "speed": 5.6,
+            "seconds": 0,
+            "routeIds": [],
+            "radius": 0.2
+          },
+          {
+            "type": "portal",
+            "regionId": "fjord",
+            "toRegionId": "northsea",
+            "id": "northsea",
+            "seconds": 0
+          },
+          {
+            "type": "walk",
+            "regionId": "northsea",
+            "id": "faculties_overview",
+            "from": {
+              "x": -148.4375,
+              "y": 0,
+              "z": 35.35533905932738
+            },
+            "to": {
+              "x": -97.91666666666667,
+              "y": 0.055,
+              "z": 6.6472975954370845
+            },
+            "distance": 77.77240672826812,
+            "speed": 5.6,
+            "seconds": 4.684143102232066,
+            "routeIds": [
+              "south-sea-lane",
+              "faith-sea-approach",
+              "faith-wet-dock-approach"
+            ],
+            "radius": 0.2
+          }
+        ],
+        "regionPath": [
+          "fjord",
+          "northsea"
+        ],
+        "targetRegion": "northsea",
+        "targetLandmarkId": "faculties_overview"
+      },
+      "physical": {
+        "seconds": 4.684143102232066,
+        "seaDistance": 77.31180803365294,
+        "landDistance": 0.4605986946151912
+      },
+      "wrapped": {
+        "type": "portal",
+        "id": "northsea",
+        "href": "file:///workspace/sutrazen-map/game25D/northsea/?v=northern-sea-row-2&entry=fjord&auto=next",
+        "routeEstimate": {
+          "seconds": 4.684143102232066,
+          "regionPath": [
+            "fjord",
+            "northsea"
+          ]
+        }
+      }
+    },
+    {
+      "prefix": 12,
+      "bookId": "seven-factors",
+      "route": {
+        "destination": {
+          "type": "portal",
+          "id": "northsea",
+          "href": "file:///workspace/sutrazen-map/game25D/northsea/?v=northern-sea-row-2&entry=fjord&auto=next"
+        },
+        "seconds": 10.369393036560702,
+        "legs": [
+          {
+            "type": "walk",
+            "regionId": "fjord",
+            "id": "northsea",
+            "from": {
+              "x": -13.072916666666666,
+              "y": 0.2833333335915012,
+              "z": -15.221456005870056
+            },
+            "to": {
+              "x": -13.072916666666666,
+              "y": 0.2833333335915012,
+              "z": -15.221456005870056
+            },
+            "distance": 0,
+            "speed": 5.6,
+            "seconds": 0,
+            "routeIds": [],
+            "radius": 0.2
+          },
+          {
+            "type": "portal",
+            "regionId": "fjord",
+            "toRegionId": "northsea",
+            "id": "northsea",
+            "seconds": 0
+          },
+          {
+            "type": "walk",
+            "regionId": "northsea",
+            "id": "awakening_overview",
+            "from": {
+              "x": -148.4375,
+              "y": 0,
+              "z": 35.35533905932738
+            },
+            "to": {
+              "x": -46.875,
+              "y": 0.725,
+              "z": -27.485614291088307
+            },
+            "distance": 160.8997331328454,
+            "speed": 5.6,
+            "seconds": 10.369393036560702,
+            "routeIds": [
+              "south-sea-lane",
+              "row-channel-1600",
+              "north-sea-lane",
+              "snow-sea-approach",
+              "snow-wet-dock-approach",
+              "snow-coastal-dock"
+            ],
+            "radius": 0.2
+          }
+        ],
+        "regionPath": [
+          "fjord",
+          "northsea"
+        ],
+        "targetRegion": "northsea",
+        "targetLandmarkId": "awakening_overview"
+      },
+      "physical": {
+        "seconds": 10.369393036560702,
+        "seaDistance": 154.24669819215816,
+        "landDistance": 6.653034940687154
+      },
+      "wrapped": {
+        "type": "portal",
+        "id": "northsea",
+        "href": "file:///workspace/sutrazen-map/game25D/northsea/?v=northern-sea-row-2&entry=fjord&auto=next",
+        "routeEstimate": {
+          "seconds": 10.369393036560702,
+          "regionPath": [
+            "fjord",
+            "northsea"
+          ]
+        }
+      }
+    }
+  ]
+}

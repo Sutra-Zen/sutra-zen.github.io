@@ -1,0 +1,221 @@
+{
+  "result": "pass",
+  "portableCPU": {
+    "result": "pass",
+    "checks": 9,
+    "legalPoints": 14,
+    "routeEdges": 326,
+    "allPairs": 64,
+    "report": "portable-cpu/validation.json"
+  },
+  "crossRegionCPU": {
+    "result": "pass",
+    "cases": 2,
+    "report": "cross-region-cost.json"
+  },
+  "compatibilityAudit": {
+    "report": "compatibility-audit.json",
+    "result": "pass",
+    "note": "Latest shared overview metadata/CSS source adjustment was independently checked after the main renderer review."
+  },
+  "browserFunctional": {
+    "assertionsResult": "pass",
+    "cases": 47,
+    "originalReportedResult": "fail",
+    "originalSourceStable": false,
+    "pageErrors": [],
+    "httpErrors": [],
+    "report": "browser/report.json",
+    "knownSourceChanges": [
+      {
+        "path": "game25D/northsea/README.md",
+        "before": "8e7a7d2d0a2743d5d6679d4d5d48b7a2231cbef83211232be53bfc82dbdf6803",
+        "after": "3a5e6934430490b01763cd312f0510c7a848c52b6753adc42545f3ffd6ecba00"
+      },
+      {
+        "path": "game25D/northsea/northsea.css",
+        "before": "fbc1fbb975c4fa71a2d4ff147babf65ca77593de34d2ab71a9d2967a97267726",
+        "after": "4b8209854eb31941dc9699158185bded89fc75e82a2c5a3001a5b2d46d19095e"
+      },
+      {
+        "path": "game25D/region-scene.js",
+        "before": "3f65d37f2965f2884212ac81e016a6cfd04feb4eb7e695b4080e292438c18ee6",
+        "after": "f0ac73cad02002c5c8c3b9071a29ed959d17be54a936ac837c5048c89f9a32de"
+      }
+    ],
+    "scope": "All 47 functional assertion cases completed; original report remains fail due known source changes. Later source-stable scoped retests cover affected overview/rendering paths. No claim of one unchanged full-run source snapshot."
+  },
+  "finalScopedRetest": {
+    "result": "pass",
+    "cases": 14,
+    "sourceStable": true,
+    "pageErrors": [],
+    "httpErrors": [],
+    "report": "browser-final/report.json",
+    "scope": "Source-stable 14-case snapshot: cold 3D entry, five prepared masks shared across both charts, water coverage, phone/iPad overview, all five island/camp render snapshots, shortest-heading wrap and settings pause. Energy/Wisdom-only visual remnants were subsequently resolved by the scoped retests below."
+  },
+  "findings": [
+    {
+      "id": "Q1",
+      "type": "test-oracle",
+      "summary": "Sequential diagonal keydown/keyup intervals skewed the aggregate displacement oracle for northwest.",
+      "evidence": "browser/initial-direction-oracle-report.json",
+      "resolution": "Oracle samples while both keys are held, and idle heading after release separately. Eight directions plus real trusted joystick pass in the subsequent 47-case matrix.",
+      "status": "resolved"
+    },
+    {
+      "id": "U1",
+      "type": "product-ui",
+      "summary": "Overview faculties primary and faith-root child markers overlapped.",
+      "evidence": "Root independently inspected horizontal-overview-ipad.png.",
+      "resolution": "North-only overview hides redundant faculties marker while retaining its dropdown option; shared marker gets data-destination metadata.",
+      "status": "resolved",
+      "finalEvidence": [
+        "browser-final/horizontal-overview-ipad-final.png",
+        "browser-final/report.json#overview-faith-readable-and-ferry-label-unclipped"
+      ]
+    },
+    {
+      "id": "U2",
+      "type": "product-ui",
+      "summary": "Overview far-left grand-harbor exit marker was clipped by map-scroll.",
+      "evidence": "Root independently inspected horizontal-overview-ipad.png.",
+      "resolution": "North-only exit marker opens rightwards.",
+      "status": "resolved",
+      "finalEvidence": [
+        "browser-final/horizontal-overview-ipad-final.png",
+        "browser-final/report.json#overview-faith-readable-and-ferry-label-unclipped"
+      ]
+    },
+    {
+      "id": "A1",
+      "type": "product-art",
+      "summary": "Faith island retained visible polygon water-patch seams against the new ocean.",
+      "evidence": "browser/land-faith.png",
+      "status": "resolved",
+      "finalEvidence": [
+        "browser-final/faith-near-final.png"
+      ]
+    },
+    {
+      "id": "A2",
+      "type": "product-art",
+      "summary": "Small pale triangle remains above faith stupa tip.",
+      "evidence": "browser/land-faith.png",
+      "status": "resolved",
+      "finalEvidence": [
+        "browser-final/faith-near-final.png"
+      ]
+    },
+    {
+      "id": "A3",
+      "type": "product-art",
+      "summary": "Camp mountain has a large hard diagonal collage boundary against the new sky and coast; configured feather did not visually remove it.",
+      "evidence": "browser/land-snow.png",
+      "status": "resolved",
+      "finalEvidence": [
+        "browser-final/camp-near-final.png"
+      ],
+      "resolution": "Replaced hard camp collage with authored transparent-alpha snow cutout and registered source windows. The source-stable actual game capture was inspected and the hard diagonal is absent."
+    },
+    {
+      "id": "A4",
+      "type": "product-rendering",
+      "summary": "The transformed game chart composited the concentration SVG/filter alpha incorrectly, exposing other parts of the source picture although the static art page and isolated SVG alpha were correct.",
+      "evidence": [
+        "occlusion-debug/tree-after-two-seconds.png",
+        "occlusion-debug/report.json",
+        "occlusion-debug/mask-pixels.json",
+        "occlusion-debug/diagnostic-png-mask.png"
+      ],
+      "diagnosis": "Foreground was hidden and had correct2090px×1176.25px source size/3756.88px,-121.25px offset. Isolated mask samples had zero alpha at faith/mindfulness and opaque at the tree. Reversible will-change:transform and PNG-alpha CSS mask diagnostics both eliminated the wrong-source fragments.",
+      "status": "resolved",
+      "finalEvidence": [
+        "browser-final/tree-near-final.png",
+        "browser-final/report.json#five-prepared-alpha-masks-shared-by-both-charts"
+      ],
+      "resolution": "Prepared five vector-alpha masks as decoded PNGs once before chart mounting, shared across world/overview. No source RGB resampling, appended canvas, renderer or animation loop. Cold source-stable game snapshots confirm correct tree and all island fragments."
+    },
+    {
+      "id": "A5",
+      "type": "product-loading",
+      "summary": "Prepared-alpha loader passed CSS url(\"data:...\") wrapper to Image.src, so the new chart failed closed instead of reaching ready.",
+      "evidence": [
+        "browser-final/initial-alpha-loader-failure-report.json",
+        "browser-final/initial-alpha-loader-failure.png"
+      ],
+      "resolution": "Root strips only the CSS wrapper before SVG Image.decode; CSS PNG wrapper at use remains unchanged.",
+      "status": "resolved",
+      "finalEvidence": [
+        "browser-final/report.json#final-source-3d-boat-entry"
+      ]
+    },
+    {
+      "id": "A6",
+      "type": "product-art",
+      "summary": "Two small gold-leaf pieces from the old concentration canopy remained in the energy/wisdom source windows after separating the islands.",
+      "evidence": [
+        "browser-final/energy-near-final.png",
+        "browser-final/wisdom-near-final.png"
+      ],
+      "location": "Energy sea below/right of the garden; Wisdom sea just left of its pier.",
+      "status": "resolved",
+      "resolution": "Energy/Wisdom-only vector-alpha exclusions remove confirmed foreign canopy overlap. A second Wisdom-only ellipse removes the final detached yellow leaf dots. QA inspected the final cold Wisdom screenshot: dots absent; shore, cliffs, stairs and pier intact. Original RGB remains unchanged.",
+      "finalEvidence": [
+        "browser-retouch/energy-near-retouch.png",
+        "browser-retouch/report.json",
+        "browser-wisdom-final/wisdom-near-retouch.png",
+        "browser-wisdom-final/report.json"
+      ],
+      "finalVisualReview": "pass"
+    }
+  ],
+  "deviceLimits": "Local software Chromium + viewport/CDP touch; no physical Safari or installed PWA test claimed. No public deployment performed by QA.",
+  "unresolvedFindings": [],
+  "finalMaskRetouch": {
+    "result": "pass",
+    "cases": 2,
+    "sourceStable": true,
+    "pageErrors": [],
+    "httpErrors": [],
+    "report": "browser-retouch/report.json",
+    "scope": "Energy/Wisdom-only alpha cleanup. Energy final visual accepted. Initial Wisdom residual dots were retained as evidence and prompted one final scoped fix."
+  },
+  "finalWisdomRetest": {
+    "result": "pass",
+    "cases": 1,
+    "sourceStable": true,
+    "pageErrors": [],
+    "httpErrors": [],
+    "report": "browser-wisdom-final/report.json",
+    "scope": "Cold latest source, prepared PNG alpha cache 5 and scene ready. QA visually confirmed no detached gold leaf dots, complete island shore/cliff/stairs/pier. Browser closed after this case.",
+    "visualReview": "pass"
+  },
+  "finalRuntimeSHA256": {
+    "game25D/northsea/boat-model.js": "557b677044e4c8e739d194739f428887b2be1d6f108252ec853dbbb64257958c",
+    "game25D/northsea/chart-art.css": "af90a26d63a046a7e8566a073313d1a99f2cacc284485e74a6e8b05f2bce80c0",
+    "game25D/northsea/chart-art.js": "637d8466f95dc2db7958000a857cf485994c647225de93ab3bd7f45d7810e079",
+    "game25D/northsea/geography.js": "7f43bf42348d536fc0541f6fa37a489ed9876d25b825ef41d59407cc2c918638",
+    "game25D/northsea/index.html": "ca961256f6f4e45c2803a91c6ed365181a8fd1e9c45a70ae4ffe46e0be157033",
+    "game25D/northsea/layout.js": "5ac43a658e32ac3740f52c77aeb77586672a9bddffe7c4689b5ee7d167ce1d34",
+    "game25D/northsea/navigation.js": "76eaa6fb6a6f0bc9dd9f6a956d607693a01ba624f12ce0df193d461c9aefbc25",
+    "game25D/northsea/northsea.css": "4b8209854eb31941dc9699158185bded89fc75e82a2c5a3001a5b2d46d19095e",
+    "game25D/northsea/northsea.js": "2715f76be741bcec7ab1b340ebb725374164c53fcea400947901b8a54ff5fe60",
+    "game25D/northsea/occlusion.js": "d316d14af2cf0df186d5f323b8d1a6556e4ec214187d1ba505402b40183e6509",
+    "game25D/northsea/position-migration.js": "0105471a24acaf746debc4cf13e7fe94f86763dba0521ac23b4a505e0091174b",
+    "game25D/northsea/routes.js": "903433d81027b5981db9a602c765d36880771709b4e6d398dd2e26c07bd510e7",
+    "game25D/northsea/terrain.js": "86a1e379aa2715e3e5629caa9f9abcd3fe85b5522c343d381b7022b725e6c2dc",
+    "game25D/northsea/traveller.js": "bc8ff9380dfd8332c10dc01cf4394dbd583be4d94e1fa8769f2a23c64faa2970",
+    "game25D/northsea/water-layout.js": "7e963fdef722de3e487c4284275f15e3aafd35083e5a42e38ef7afd7f72dc695",
+    "game25D/northsea/assets/northern-coast-tile.png": "f2f9aed5f9a4ce4a46c82881bbb11423ea54398458dda21a97dd70fbe240d1e4",
+    "game25D/northsea/assets/northern-peaks-cutout.png": "e5475d489b2123bcc9b830a3c07947acdd9fd3f11112ec9b55b022415f83b204",
+    "game25D/northsea/assets/northsea-region.png": "69270859867f6c5b09cb2b69874b4ad1717eee5198e12cdc294d9adedd86ba17",
+    "game25D/northsea/assets/ocean-water-tile.png": "30ac43b0dff2e7c9c1ec419f140ae005bdfbd834261a750f4d8130db8db627b9",
+    "game25D/painted-traveller.js": "af91d9f9eb40acc2b13cba770679fd623d3a5c3cfb7ca25de66c081f141d0cee",
+    "game25D/region-scene.js": "f0ac73cad02002c5c8c3b9071a29ed959d17be54a936ac837c5048c89f9a32de",
+    "game25D/regions.js": "65f98ef25dd708e39e66547be36be9607479f5f016e4123116f1370e781e1b1a",
+    "game25D/region-fast-travel.js": "82d5b1e8864cc57e214cfe22105c55dc1c359e6fd21b8f7f34de465b8480d2b6"
+  },
+  "countingRule": "47 functional cases, 14 scoped final cases, 2 mask-retouch cases, and 1 final Wisdom case are separate snapshots/retests, not a count of unique checks on one frozen source.",
+  "sourceChangeRule": "Original reports and first failures are preserved. Later changes after the functional matrix were scoped to overview metadata/CSS and artwork preparation/alpha masks; geometry and boat model remained frozen."
+}

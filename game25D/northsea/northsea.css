@@ -1,6 +1,9 @@
+@import url("./chart-art.css?v=northern-sea-row-2");
 @import url("../region.css?v=faith-fjord-1");
 :root{--region-art:url("/game25D/northsea/assets/northsea-region.png")}
-.northsea-player-boat{position:absolute;left:0;top:0;pointer-events:none;object-fit:contain;transform-origin:50% 95%;filter:drop-shadow(0 3px 2px #113d593d)}
-.northsea-player-boat[hidden]{display:none!important}
 .northsea-peaks{position:absolute;inset:0;pointer-events:none;z-index:1}
 .northsea-peaks span{position:absolute;transform:translate(-50%,-50%);padding:4px 9px;border-radius:9px;color:#f8fbff;background:#0c233b8a;font:700 15px/1.45 system-ui,-apple-system,"Noto Sans TC",sans-serif;text-shadow:0 1px 2px #102b4f;white-space:nowrap}
+
+/* The Faith island already represents this shared book; keep its dock entry in the selector. */
+.northsea-chart-host #map-marks [data-destination="faculties_overview"]{display:none}
+.northsea-chart-host #map-marks [data-destination="fjord"]{transform:translate(0,-100%)}

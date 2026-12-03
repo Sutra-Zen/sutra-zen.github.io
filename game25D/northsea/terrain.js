@@ -1,6 +1,6 @@
-import {NORTHSEA_GEOGRAPHY,NORTHSEA_SCENE} from './geography.js?v=northern-sea-1';
+import {NORTHSEA_GEOGRAPHY,NORTHSEA_SCENE} from './geography.js?v=northern-sea-row-2';
 export {NORTHSEA_GEOGRAPHY,NORTHSEA_SCENE};
-export {createNorthseaNavigation as createNavigation} from './navigation.js?v=northern-sea-1';
+export {createNorthseaNavigation as createNavigation} from './navigation.js?v=northern-sea-row-2';
 const G=NORTHSEA_GEOGRAPHY,P=G.projection,S=Math.sin(P.pitch),C=Math.cos(P.pitch),EPS=1e-8;
 const finite=(v,name)=>{if(!Number.isFinite(v))throw new TypeError('Finite '+name+' required');return v;};
 function inside(x,y,poly){let yes=false;for(let i=0,j=poly.length-1;i<poly.length;j=i++){const a=poly[i],b=poly[j];if((a[1]>y)!==(b[1]>y)&&x<(b[0]-a[0])*(y-a[1])/(b[1]-a[1])+a[0])yes=!yes;}return yes;}
@@ -16,7 +16,9 @@ const masses=G.landMasses.map(s=>{const polygon=worldPoly(s.polygon);return{...s
 const wetDocks=G.wetDockCorridors.map(s=>{const polygon=worldPoly(s.polygon);return{...s,world:polygon,bounds:bounds(polygon)};});
 const nativeAt=p=>{const q=project(p);return{x:q.x/G.sourceScale,y:q.y/G.sourceScale};};
 const dockWater=G.docks.map(d=>fromPixel(d.point));
-function isDockApron(x,z){return dockWater.some(d=>Math.hypot(d.x-x,d.z-z)<3.6);}
+// The authored wet strip reaches every actual dock edge, including the long
+// concentration pier. It relaxes hull clearance only for this boarding strip.
+function isDockApron(x,z){return dockWater.some(d=>Math.hypot(d.x-x,d.z-z)<3.6)||wetDocks.some(d=>inBounds(x,z,d.bounds)&&inside(x,z,d.world));}
 function rawAt(x,z){
  let match=null;
  for(const surface of surfaces){if(!inBounds(x,z,surface.bounds))continue;for(const t of surface.triangles){const height=bary(x,z,t);if(height!==null&&(!match||height>match.height))match={surface,height};}}

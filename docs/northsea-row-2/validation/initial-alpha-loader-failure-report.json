@@ -1,0 +1,43 @@
+{
+  "result": "fail",
+  "scope": "Local software Chromium, trusted keyboard/CDP touch, viewport emulation; not physical Safari/PWA or production interaction.",
+  "fixtureNotice": "Temporary isolated context seeded with original validated progress prefixes and authored seen IDs. No product tick API, internal teleport, renderer replacement or progress grants.",
+  "cases": [],
+  "errors": [],
+  "http": [
+    [
+      404,
+      "http://127.0.0.1:3041/game25D/northsea/url(%22data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221672%22%20height%3D%22941%22%20viewBox%3D%220%200%201672%20941%22%3E%3Cdefs%3E%3Cfilter%20id%3D%22edge%22%20x%3D%22-10%25%22%20y%3D%22-10%25%22%20width%3D%22120%25%22%20height%3D%22120%25%22%3E%3CfeGaussianBlur%20stdDeviation%3D%229%22%2F%3E%3C%2Ffilter%3E%3Cfilter%20id%3D%22crisp%22%20x%3D%22-5%25%22%20y%3D%22-5%25%22%20width%3D%22110%25%22%20height%3D%22110%25%22%3E%3CfeGaussianBlur%20stdDeviation%3D%221.15%22%2F%3E%3C%2Ffilter%3E%3Cmask%20id%3D%22outline%22%20maskUnits%3D%22userSpaceOnUse%22%20x%3D%220%22%20y%3D%220%22%20width%3D%221672%22%20height%3D%22941%22%3E%3Cpolygon%20fill%3D%22white%22%20points%3D%22144%2C456%20158%2C408%20181%2C371%20216%2C343%20264%2C324%20304%2C319%20320%2C320%20334%2C329%20375%2C330%20419%2C355%20459%2C387%20482%2C428%20494%2C454%20481%2C482%20443%2C498%20411%2C521%20404%2C569%20380%2C588%20311%2C595%20241%2C586%20189%2C558%20159%2C529%20144%2C488%22%2F%3E%3C%2Fmask%3E%3Cmask%20id%3D%22detail%22%20maskUnits%3D%22userSpaceOnUse%22%20x%3D%220%22%20y%3D%220%22%20width%3D%221672%22%20height%3D%22941%22%3E%3Cpolygon%20fill%3D%22white%22%20points%3D%22169%2C399%20181%2C369%20236%2C336%20295%2C328%20356%2C341%20413%2C366%20463%2C410%20478%2C444%20454%2C474%20421%2C484%20394%2C504%20389%2C545%20365%2C574%20299%2C579%20235%2C566%20190%2C539%20163%2C508%20150%2C469%20155%2C435%22%2F%3E%3Cpolygon%20fill%3D%22white%22%20points%3D%22317%2C321%20323%2C321%20327%2C347%20342%2C367%20364%2C375%20371%2C405%20349%2C424%20291%2C423%20270%2C405%20275%2C370%20293%2C356%20306%2C343%22%2F%3E%3C%2Fmask%3E%3Cmask%20id%3D%22clean%22%20maskUnits%3D%22userSpaceOnUse%22%20x%3D%220%22%20y%3D%220%22%20width%3D%221672%22%20height%3D%22941%22%3E%3Crect%20width%3D%221672%22%20height%3D%22941%22%20fill%3D%22white%22%2F%3E%3Cpath%20fill%3D%22black%22%20d%3D%22M418%2C328%20L448%2C328%20L482%2C334%20L493%2C342%20L491%2C360%20L474%2C374%20L440%2C377%20L420%2C373%20L410%2C365%20L410%2C339%20Z%22%2F%3E%3Cpath%20fill%3D%22black%22%20d%3D%22M302%2C296%20H343%20V316%20H302%20Z%22%2F%3E%3C%2Fmask%3E%3C%2Fdefs%3E%3Cg%20mask%3D%22url(%23clean)%22%3E%3Cg%20filter%3D%22url(%23edge)%22%3E%3Crect%20width%3D%221672%22%20height%3D%22941%22%20fill%3D%22white%22%20mask%3D%22url(%23outline)%22%2F%3E%3C%2Fg%3E%3Cg%20filter%3D%22url(%23crisp)%22%3E%3Crect%20width%3D%221672%22%20height%3D%22941%22%20fill%3D%22white%22%20mask%3D%22url(%23detail)%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fsvg%3E%22)"
+    ]
+  ],
+  "screenshots": [
+    "/workspace/artifacts/sutrazen-northsea-row2/browser-final/failure.png"
+  ],
+  "sourceSHA256": {
+    "game25D/northsea/boat-model.js": "557b677044e4c8e739d194739f428887b2be1d6f108252ec853dbbb64257958c",
+    "game25D/northsea/chart-art.css": "af90a26d63a046a7e8566a073313d1a99f2cacc284485e74a6e8b05f2bce80c0",
+    "game25D/northsea/chart-art.js": "2a16b81f7995aea776f3b21d05b0714342bc5555bba54c22baef73007c0ffed1",
+    "game25D/northsea/geography.js": "7f43bf42348d536fc0541f6fa37a489ed9876d25b825ef41d59407cc2c918638",
+    "game25D/northsea/index.html": "ca961256f6f4e45c2803a91c6ed365181a8fd1e9c45a70ae4ffe46e0be157033",
+    "game25D/northsea/layout.js": "5ac43a658e32ac3740f52c77aeb77586672a9bddffe7c4689b5ee7d167ce1d34",
+    "game25D/northsea/navigation.js": "76eaa6fb6a6f0bc9dd9f6a956d607693a01ba624f12ce0df193d461c9aefbc25",
+    "game25D/northsea/northsea.css": "4b8209854eb31941dc9699158185bded89fc75e82a2c5a3001a5b2d46d19095e",
+    "game25D/northsea/northsea.js": "2715f76be741bcec7ab1b340ebb725374164c53fcea400947901b8a54ff5fe60",
+    "game25D/northsea/occlusion.js": "d316d14af2cf0df186d5f323b8d1a6556e4ec214187d1ba505402b40183e6509",
+    "game25D/northsea/position-migration.js": "0105471a24acaf746debc4cf13e7fe94f86763dba0521ac23b4a505e0091174b",
+    "game25D/northsea/routes.js": "903433d81027b5981db9a602c765d36880771709b4e6d398dd2e26c07bd510e7",
+    "game25D/northsea/terrain.js": "86a1e379aa2715e3e5629caa9f9abcd3fe85b5522c343d381b7022b725e6c2dc",
+    "game25D/northsea/traveller.js": "bc8ff9380dfd8332c10dc01cf4394dbd583be4d94e1fa8769f2a23c64faa2970",
+    "game25D/northsea/water-layout.js": "7e963fdef722de3e487c4284275f15e3aafd35083e5a42e38ef7afd7f72dc695",
+    "game25D/northsea/assets/northern-coast-tile.png": "f2f9aed5f9a4ce4a46c82881bbb11423ea54398458dda21a97dd70fbe240d1e4",
+    "game25D/northsea/assets/northern-peaks-cutout.png": "e5475d489b2123bcc9b830a3c07947acdd9fd3f11112ec9b55b022415f83b204",
+    "game25D/northsea/assets/northsea-region.png": "69270859867f6c5b09cb2b69874b4ad1717eee5198e12cdc294d9adedd86ba17",
+    "game25D/northsea/assets/ocean-water-tile.png": "30ac43b0dff2e7c9c1ec419f140ae005bdfbd834261a750f4d8130db8db627b9",
+    "game25D/painted-traveller.js": "af91d9f9eb40acc2b13cba770679fd623d3a5c3cfb7ca25de66c081f141d0cee",
+    "game25D/region-scene.js": "f0ac73cad02002c5c8c3b9071a29ed959d17be54a936ac837c5048c89f9a32de",
+    "game25D/regions.js": "65f98ef25dd708e39e66547be36be9607479f5f016e4123116f1370e781e1b1a",
+    "game25D/region-fast-travel.js": "82d5b1e8864cc57e214cfe22105c55dc1c359e6fd21b8f7f34de465b8480d2b6"
+  },
+  "error": "page.waitForFunction: Timeout 120000ms exceeded.\n    at ready (/workspace/artifacts/sutrazen-northsea-row2/check-final-visual.mjs:18:13)\n    at seed (/workspace/artifacts/sutrazen-northsea-row2/check-final-visual.mjs:28:77)\n    at async file:///workspace/artifacts/sutrazen-northsea-row2/check-final-visual.mjs:64:2",
+  "sourceStable": true
+}

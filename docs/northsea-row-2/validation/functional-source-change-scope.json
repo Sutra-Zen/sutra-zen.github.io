@@ -1,0 +1,23 @@
+{
+  "functionalAssertions": "pass",
+  "originalResultPreserved": "fail",
+  "sourceStable": false,
+  "sourceChanged": [
+    {
+      "path": "game25D/northsea/README.md",
+      "before": "8e7a7d2d0a2743d5d6679d4d5d48b7a2231cbef83211232be53bfc82dbdf6803",
+      "after": "3a5e6934430490b01763cd312f0510c7a848c52b6753adc42545f3ffd6ecba00"
+    },
+    {
+      "path": "game25D/northsea/northsea.css",
+      "before": "fbc1fbb975c4fa71a2d4ff147babf65ca77593de34d2ab71a9d2967a97267726",
+      "after": "4b8209854eb31941dc9699158185bded89fc75e82a2c5a3001a5b2d46d19095e"
+    },
+    {
+      "path": "game25D/region-scene.js",
+      "before": "3f65d37f2965f2884212ac81e016a6cfd04feb4eb7e695b4080e292438c18ee6",
+      "after": "f0ac73cad02002c5c8c3b9071a29ed959d17be54a936ac837c5048c89f9a32de"
+    }
+  ],
+  "knownReviewScope": "Root added marker data-destination and North-only overview CSS while interactions ran; final source-stable targeted UI/artwork retest remains required."
+}

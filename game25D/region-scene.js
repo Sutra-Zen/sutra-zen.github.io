@@ -8,7 +8,7 @@ import {TRAIN_SCENE_IDS} from '../play/opening/data.js?v=joy-walk-game-1';
 import {storyStore} from '../play/story/store.js?v=joy-walk-game-1';
 import {getLiveWorldProgress} from './world/progression.js?v=painted-world-1';
 import {createWisdomNavigation} from './wisdom/navigation.js?v=wisdom-traversal-2';
-import {createWaterShimmer} from './water-shimmer.js?v=northern-sea-1';
+import {createWaterShimmer} from './water-shimmer.js?v=northern-sea-row-2';
 import {createAmbientDrift} from './ambient-drift.js?v=peninsula-journey-1';
 import {createRegionFerry} from './ferry-ride.js?v=peninsula-journey-1';
 import {getArrivalRegionYaw,getSavedRegionYaw} from './arrival-facing.js?v=region-continuity-1';
@@ -22,11 +22,11 @@ export function startRegionScene(config){
 const C=config.scene,WISDOM_LANDMARKS=config.landmarks,WORLD_URL=config.worldURL;
 if(!C||!WISDOM_LANDMARKS?.length||!config.createTerrain)throw new TypeError('Region scene, landmarks and terrain are required.');
 const $=s=>document.querySelector(s),stage=$('#wisdom-stage'),world=$('#wisdom-world'),actor=$('#wisdom-actor'),loading=$('#wisdom-loading'),overview=$('#wisdom-map');
-const POSITION_KEY=config.positionKey,params=new URLSearchParams(location.search);
+const POSITION_KEY=config.positionKey,POSITION_LAYOUT=typeof config.positionLayout==='string'?config.positionLayout:null,params=new URLSearchParams(location.search);
 const progressSignature=state=>JSON.stringify({collection:store.get(),story:storyStore.get?.()??null,currentBookId:state.currentBookId,requiredEvent:state.requiredEvent??null});
 const accessCache=new Map(),exitRoadSurfaces=new Map();
 let uiBoxes=[],exitLabelBounds=null,lastUIAt=-Infinity,autoWalk=null,autoPlanning=false,autoToken=0,autoRequest=null,portals=[],afterOverviewClose=null,lastModalOpen=false;
-let ferry=null,ferryAfterDestination=null,ferrySignature=null,autoRoute=null;
+let ferry=null,ferryAfterDestination=null,ferrySignature=null,autoRoute=null,artwork=null;
 let progress=getLiveWorldProgress(),ready=false,disposed=false,navigating=false,shell=null,traveller=null,waterEffects=null,ambientEffects=null,frame=0,lastTime=0,totalDistance=0,moving=false,blocked=false,fitView=false,toastUntil=0;
 let observedProgressSignature=progressSignature(progress);
 let selected=config.selectEntry(progress,params.get('landmark'))||WISDOM_LANDMARKS[0].id,mapSelected=selected,view={x:0,y:0,width:innerWidth,height:innerHeight,scale:1};
@@ -66,7 +66,7 @@ $('#wisdom-map-image').style.aspectRatio=(C.artworkWidth||C.width)+' / '+(C.artw
 const modalOpen=()=>Boolean(document.querySelector('dialog[open]'));
 const joystick=createJoystick({host:$('#wisdom-stick'),enabled:()=>ready&&!disposed&&!navigating&&!ferry?.active&&!document.hidden&&!modalOpen(),onStart:()=>{cancelAuto();fitView=false;stage.focus({preventScroll:true});},label:'拖曳圓盤行走，拖得越遠走得越快。也可使用方向鍵或 W A S D。'});
 function stop(){keys.clear();joystick.stop();moving=false;cancelAuto();}
-function savePosition(){if(!ready||navigating)return;try{const safe=ferry?.active?ferry.boardingCheckpoint:position;if(!safe)return;const yaw=traveller?.inspect().yaw;localStorage.setItem(POSITION_KEY,JSON.stringify({version:1,x:safe.x,z:safe.z,selected,...(Number.isFinite(yaw)?{yaw}:{} )}));}catch{}}
+function savePosition(){if(!ready||navigating)return;try{const safe=ferry?.active?ferry.boardingCheckpoint:position;if(!safe)return;const yaw=traveller?.inspect().yaw;localStorage.setItem(POSITION_KEY,JSON.stringify({version:1,x:safe.x,z:safe.z,selected,...(POSITION_LAYOUT?{layoutVersion:POSITION_LAYOUT}:{}),...(Number.isFinite(yaw)?{yaw}:{} )}));}catch{}}
 function handoff(href){savePosition();navigating=true;ready=false;stop();stage.inert=true;if(overview.open)overview.close();overview.inert=true;shell?.setVisible(false);window.SutraZenGameMusic?.prepareNavigation?.();location.replace(href);}
 function delegateRequired(){const saved=store.get();if(!saved.completed.length&&!Number.isInteger(saved.positions?.['four-truths'])&&!TRAIN_SCENE_IDS.every(id=>storyStore.hasSeen(id))){handoff('/game/?v=painted-world-game-1'+(TRAIN_SCENE_IDS.some(id=>storyStore.hasSeen(id))?'#opening':''));return true;}if(progress.requiredEvent){handoff(MAINLINE_URL);return true;}return false;}
 function refresh(){if(disposed||navigating)return;stop();progress=getLiveWorldProgress();observedProgressSignature=progressSignature(progress);accessCache.clear();if(delegateRequired())return;updatePortals();if(!isPortal(selected)&&!logicalAccess(selected).canEnter)selected=config.selectEntry(progress)||WISDOM_LANDMARKS[0].id;if(ready&&!ferry?.active&&!terrain.isWalkable(position.x,position.z,C.footRadius)){Object.assign(position,terrain.entry);traveller.reset(position);}if(ready){updatePlace();updateDecorations();updateView();updateAutoButton();}if(overview.open)renderOverview();}
@@ -255,7 +255,7 @@ $('#wisdom-enter').addEventListener('click',async()=>{
 function openOverview(){if(!ready||disposed||navigating)return;afterOverviewClose=null;stop();mapSelected=selected;renderOverview();overview.showModal();overview.scrollTop=0;updatePlace();}
 function renderOverview(){
  const marks=$('#map-marks'),choices=$('#map-destination');marks.replaceChildren();choices.replaceChildren();
- for(const m of entities()){const p=projection.project(pointFor(m.id)),a=logicalAccess(m.id),b=document.createElement('button');b.type='button';b.className='map-mark';b.textContent=a.revealed?displayLabel(m):'尚未揭曉';b.style.left=p.x/C.width*100+'%';b.style.top=p.y/C.height*100+'%';b.addEventListener('click',()=>{mapSelected=m.id;mapDetail();});marks.append(b);const opt=document.createElement('option');opt.value=m.id;opt.textContent=(a.revealed?displayLabel(m):'尚未揭曉')+(a.canEnter?'':'（尚未開放）');choices.append(opt);}
+ for(const m of entities()){const p=projection.project(pointFor(m.id)),a=logicalAccess(m.id),b=document.createElement('button');b.type='button';b.className='map-mark';b.dataset.destination=m.id;b.textContent=a.revealed?displayLabel(m):'尚未揭曉';b.style.left=p.x/C.width*100+'%';b.style.top=p.y/C.height*100+'%';b.addEventListener('click',()=>{mapSelected=m.id;mapDetail();});marks.append(b);const opt=document.createElement('option');opt.value=m.id;opt.textContent=(a.revealed?displayLabel(m):'尚未揭曉')+(a.canEnter?'':'（尚未開放）');choices.append(opt);}
  const p=projection.project(position);$('#map-you').style.left=p.x/C.width*100+'%';$('#map-you').style.top=p.y/C.height*100+'%';mapDetail();
 }
 function mapDetail(){const m=entity(mapSelected),a=logicalAccess(mapSelected);$('#map-destination').value=mapSelected;$('#map-place').textContent=a.revealed?displayLabel(m):'尚未揭曉的旅程';$('#map-copy').textContent=a.canEnter?(isPortal(mapSelected)?((m.kind==='service'||m.kind==='ferry')?(m.copy||'沿路走到入口。'):'沿路走到出口，再前往另一區。'):'標示位置後，沿著小徑走近這一站。'):lockedReason(mapSelected);$('#map-track').textContent=isPortal(mapSelected)?'沿路前往':'標示位置';$('#map-track').disabled=!a.canEnter||Boolean(ferry?.active);}
@@ -273,12 +273,15 @@ window.visualViewport?.addEventListener('resize',()=>{const size=viewportSize(),
 async function start(){
  if(delegateRequired())return;shell=initializeGameShell({active:'map',mapMode:'25d',onMap:openOverview});
  const settingsButton=$('.game-hud__settings');if(settingsButton){settingsButton.setAttribute('aria-label','設定');settingsButton.setAttribute('title','設定');}
- const art=$('#wisdom-art');await art.decode();if(art.naturalWidth!==(C.artworkWidth||C.width)||art.naturalHeight!==(C.artworkHeight||C.height))throw Error(config.title+'圖像尺寸不符。');
+ const art=$('#wisdom-art');await art.decode();const assetSize=config.assetNativeSize||{width:C.artworkWidth||C.width,height:C.artworkHeight||C.height};if(art.naturalWidth!==assetSize.width||art.naturalHeight!==assetSize.height)throw Error(config.title+'圖像尺寸不符。');
+ if(config.prepareArtwork)artwork=await config.prepareArtwork(context({worldHost:world,overviewHost:$('#wisdom-map-image'),sourceImage:art}));
  if(disposed||navigating)return;progress=getLiveWorldProgress();accessCache.clear();updatePortals();if(delegateRequired())return;
  if(config.regionId){waterEffects=createWaterShimmer({host:world,scene:C,region:config.regionId});ambientEffects=createAmbientDrift({host:stage,region:config.regionId});}
  if(config.ferryEnabled){ferry=createRegionFerry({host:world,scene:C,terrain,boatURL:config.boatURL,appearance:config.ferryAppearance});if(!(await ferry.ready))throw Error('渡船圖像無法載入。');}
  const arrival=config.resolveArrival?.(context());let autoOnReady=false,arrivedViaPortal=false,initialYaw=.22;
- let restored=null;try{restored=JSON.parse(localStorage.getItem(POSITION_KEY)||'null');}catch{}if(arrival?.point&&Number.isFinite(arrival.point.x)&&Number.isFinite(arrival.point.z)){
+ let restored=null,positionLayoutChanged=false;try{restored=JSON.parse(localStorage.getItem(POSITION_KEY)||'null');}catch{}
+ if(POSITION_LAYOUT&&restored&&restored.layoutVersion!==POSITION_LAYOUT){positionLayoutChanged=true;restored=typeof config.migratePosition==='function'?config.migratePosition(restored,context()):null;}
+ if(arrival?.point&&Number.isFinite(arrival.point.x)&&Number.isFinite(arrival.point.z)){
   const p=arrival.point;if(terrain.isWalkable(p.x,p.z,C.footRadius)){Object.assign(position,{x:p.x,z:p.z,y:terrain.heightAt(p.x,p.z)});initialYaw=getArrivalRegionYaw(terrain.portalAccess(params.get('entry')),position);autoOnReady=arrival.autoNext===true;arrivedViaPortal=true;}else Object.assign(position,terrain.entry);
   if(arrival.selected&&entity(arrival.selected))selected=arrival.selected;
  }else if(restored?.version===1&&Number.isFinite(restored.x)&&Number.isFinite(restored.z)&&terrain.isWalkable(restored.x,restored.z,C.footRadius)){Object.assign(position,{x:restored.x,z:restored.z,y:terrain.heightAt(restored.x,restored.z)});initialYaw=getSavedRegionYaw(restored);}
@@ -289,13 +292,14 @@ async function start(){
   Object.assign(e.style,{left:p.x+'px',top:p.y+'px',width:d.width+'px',height:d.height+'px'});world.append(e);
   decorations.push({...d,element:e,depth:foot.z*projection.cos+foot.y*projection.sin});
  }
- for(const o of (config.occluders||[]).filter(o=>o.enabled!==false)){const e=document.createElement('div');e.className='wisdom-occluder';e.dataset.occluder=o.id;e.style.clipPath=config.occluderClipPath(o);if(o.opacity!==undefined)e.style.opacity=String(o.opacity);$('#wisdom-foreground').append(e);occluders.push({...o,element:e});}
+ for(const o of (config.occluders||[]).filter(o=>o.enabled!==false)){const e=document.createElement('div');e.className='wisdom-occluder';e.dataset.occluder=o.id;e.style.clipPath=config.occluderClipPath(o);if(o.opacity!==undefined)e.style.opacity=String(o.opacity);if(o.artSize&&['width','height'].every(k=>Number.isFinite(o.artSize[k])&&o.artSize[k]>0))e.style.backgroundSize=o.artSize.width+'px '+o.artSize.height+'px';if(o.artOffset&&['x','y'].every(k=>Number.isFinite(o.artOffset[k])))e.style.backgroundPosition=o.artOffset.x+'px '+o.artOffset.y+'px';$('#wisdom-foreground').append(e);occluders.push({...o,element:e});}
  for(const m of entities().filter(m=>!m.manualHidden)){const b=document.createElement('button');b.type='button';b.className='wisdom-label';b.addEventListener('click',()=>{stop();select(m.id);});$('#wisdom-labels').append(b);labels.set(m.id,b);}
  traveller=(config.createTraveller||createPaintedTraveller)(THREE,{host:actor,projection,heightAt:(x,z)=>terrain.heightAt(x,z)??position.y,initialPosition:position,initialYaw,phone:innerWidth<650,maxPixelRatio:2},{terrain,scene:C});traveller.element.addEventListener('webglcontextlost',e=>{e.preventDefault();if(!disposed)fail('小貓暫時無法顯示，請重新載入。');});
  view.scale=defaultScale();updateView();updatePlace();updateDecorations();placeActor();placeLabels();const now=performance.now();traveller.update({position,distance:0,moving:false,dt:0,now,displayScale:view.scale});traveller.render(now);ready=true;updateAutoButton();loading.hidden=true;document.body.dataset[config.stateAttribute]='ready';
+ if(positionLayoutChanged)savePosition();
  if(arrivedViaPortal){savePosition();try{const url=new URL(location.href);url.searchParams.delete('entry');url.searchParams.delete('auto');history.replaceState(history.state,'',url.href);}catch{}}
  config.onRegionVisit?.(progress);stage.focus({preventScroll:true});
- window[config.apiName]=Object.freeze({getState:()=>({version:config.version,ready,moving,blocked,totalDistance,position:{...position},projectedFoot:projection.project(position),view:{...view},uiLayout:controlLayout.inspect(),selected,currentBookId:progress.currentBookId,currentLandmarkId:progress.currentLandmarkId,completedIds:progress.completedIds,joystick:joystick.getVector(),actor:traveller.inspect(),ferry:ferry?.getState()??null,water:waterEffects?.inspect()??null,ambient:ambientEffects?.inspect()??null,movementSpeed:movementSpeed(),surface:terrain.sample(position.x,position.z,{radius:C.footRadius}),terrain:terrain.inspect(),occluders:occluders.map(o=>({id:o.id,foot:o.foot,depth:o.element.dataset.depth})),overviewOpen:overview.open,autoRoute,autoWalk:{active:Boolean(autoWalk),planning:autoPlanning,target:autoWalk?.target??null,index:autoWalk?.index??0,waypoints:autoWalk?.waypoints.length??0},landmarks:WISDOM_LANDMARKS.map(m=>({...m,access:logicalAccess(m.id),point:pointFor(m.id),pixel:projection.project(pointFor(m.id))})),portals:portals.map(p=>({...p,access:logicalAccess(p.id),point:pointFor(p.id)}))}),openOverview});
+ window[config.apiName]=Object.freeze({getState:()=>({version:config.version,ready,moving,blocked,totalDistance,position:{...position},projectedFoot:projection.project(position),view:{...view},uiLayout:controlLayout.inspect(),selected,currentBookId:progress.currentBookId,currentLandmarkId:progress.currentLandmarkId,completedIds:progress.completedIds,joystick:joystick.getVector(),actor:traveller.inspect(),ferry:ferry?.getState()??null,artwork:artwork?.inspect?.()??null,water:waterEffects?.inspect()??null,ambient:ambientEffects?.inspect()??null,movementSpeed:movementSpeed(),surface:terrain.sample(position.x,position.z,{radius:C.footRadius}),terrain:terrain.inspect(),occluders:occluders.map(o=>({id:o.id,foot:o.foot,depth:o.element.dataset.depth})),overviewOpen:overview.open,autoRoute,autoWalk:{active:Boolean(autoWalk),planning:autoPlanning,target:autoWalk?.target??null,index:autoWalk?.index??0,waypoints:autoWalk?.waypoints.length??0},landmarks:WISDOM_LANDMARKS.map(m=>({...m,access:logicalAccess(m.id),point:pointFor(m.id),pixel:projection.project(pointFor(m.id))})),portals:portals.map(p=>({...p,access:logicalAccess(p.id),point:pointFor(p.id)}))}),openOverview});
  let lastSave=0,lastControlLayout=0;
  function tick(now){
   if(disposed||navigating)return;
@@ -327,7 +331,7 @@ async function start(){
  frame=requestAnimationFrame(tick);
  if(autoOnReady){const token=autoToken;requestAnimationFrame(()=>{if(token===autoToken&&ready&&!disposed&&!navigating){progress=getLiveWorldProgress();if(!delegateRequired())startAutoNext();}});}
 }
-function fail(message){disposed=true;ready=false;stop();waterEffects?.destroy();ambientEffects?.destroy();ferry?.dispose();cancelAnimationFrame(frame);loading.hidden=false;loading.replaceChildren();const h=document.createElement('h2');h.textContent=message;const retry=document.createElement('button');retry.type='button';retry.textContent='重新載入';retry.addEventListener('click',()=>location.reload());const back=document.createElement('a');back.href='/game/?mapMode=2d#map';back.textContent='開啟2D地圖';back.addEventListener('click',()=>setMapMode('2d'));loading.append(h,retry,back);document.body.dataset[config.stateAttribute]='unavailable';try{traveller?.dispose();}catch(error){console.error(error);}}
+function fail(message){disposed=true;ready=false;stop();waterEffects?.destroy();ambientEffects?.destroy();ferry?.dispose();artwork?.dispose?.();cancelAnimationFrame(frame);loading.hidden=false;loading.replaceChildren();const h=document.createElement('h2');h.textContent=message;const retry=document.createElement('button');retry.type='button';retry.textContent='重新載入';retry.addEventListener('click',()=>location.reload());const back=document.createElement('a');back.href='/game/?mapMode=2d#map';back.textContent='開啟2D地圖';back.addEventListener('click',()=>setMapMode('2d'));loading.append(h,retry,back);document.body.dataset[config.stateAttribute]='unavailable';try{traveller?.dispose();}catch(error){console.error(error);}}
 start().catch(error=>{console.error(error);fail(config.title+'暫時無法載入，請重新載入。');});
 
 return Object.freeze({openOverview});

@@ -1,0 +1,59 @@
+{
+  "dateTaipei": "2026-12-03",
+  "tool": "image_gen.imagegen",
+  "operation": "Transparent background isolation requested for the northern mountain and original camp; output retained the full connected seven-peak coastline. Runtime windows reflow the four original peak groups using true alpha.",
+  "nativeSize": [
+    1671,
+    941
+  ],
+  "bytes": 995042,
+  "sha256": "e5475d489b2123bcc9b830a3c07947acdd9fd3f11112ec9b55b022415f83b204",
+  "generatedOriginal": "/workspace/generated_images/exec-21f38780-e661-48d6-9512-4aad3da6b488.png",
+  "reference": "northsea-region.png",
+  "referenceSHA256": "69270859867f6c5b09cb2b69874b4ad1717eee5198e12cdc294d9adedd86ba17",
+  "transparentBackground": true,
+  "prompt": "northern-peaks-cutout.prompt.txt",
+  "anchors": [
+    {
+      "name": "dock",
+      "sourceTemplateCenter": [
+        480,
+        291
+      ],
+      "sourceCanonicalAnchor": [
+        480,
+        299
+      ],
+      "templateSquareNativePixels": 19,
+      "bestTranslation": {
+        "dx": 0,
+        "dy": 0,
+        "meanSquaredRGBError": 1911.72945521699
+      },
+      "method": "Read-only local RGB template translation search +/-12 native pixels; original and generated PNG unchanged."
+    },
+    {
+      "name": "camp",
+      "sourceTemplateCenter": [
+        545,
+        217
+      ],
+      "sourceCanonicalAnchor": [
+        545,
+        217
+      ],
+      "templateSquareNativePixels": 19,
+      "bestTranslation": {
+        "dx": 0,
+        "dy": 0,
+        "meanSquaredRGBError": 642.1745152354571
+      },
+      "method": "Read-only local RGB template translation search +/-12 native pixels; original and generated PNG unchanged."
+    }
+  ],
+  "limits": [
+    "AI extraction may repaint local pixels; not claimed pixel-identical.",
+    "No raster resize/crop/compositing performed. Native PNG preserved.",
+    "Runtime source windows preserve uniform scale and use explicit anchor registration."
+  ]
+}

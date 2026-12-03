@@ -1,0 +1,2327 @@
+{
+  "result": "fail",
+  "scope": "Local software Chromium, trusted keyboard/CDP touch, viewport emulation; not physical Safari/PWA or production interaction.",
+  "fixtureNotice": "Temporary isolated context seeded with original validated progress prefixes and authored seen IDs. No product tick API, internal teleport, renderer replacement or progress grants.",
+  "cases": [
+    {
+      "name": "3d-boat-first-paint-single-renderer",
+      "actor": {
+        "kind": "approved single 3D traveller projected over painted terrain",
+        "position": [
+          -148.4375,
+          0,
+          35.35533905932738
+        ],
+        "yaw": 0.22,
+        "projectedFoot": {
+          "x": 187.5,
+          "y": 1350
+        },
+        "projection": {
+          "origin": {
+            "x": 3750,
+            "y": 750
+          },
+          "pixelsPerWorldUnit": 24,
+          "pitch": 0.7853981633974483
+        },
+        "camera": {
+          "fixed": true,
+          "position": [
+            -148.4375,
+            13.777922061357856,
+            48.083261120685236
+          ],
+          "quaternion": [
+            -0.38268343236508967,
+            0,
+            0,
+            0.9238795325112867
+          ],
+          "frustum": [
+            -6.666666666666667,
+            6.666666666666667,
+            6.666666666666667,
+            -6.666666666666667
+          ]
+        },
+        "canvas": {
+          "width": 320,
+          "height": 320,
+          "pixelRatio": 1,
+          "displayScale": 0.9,
+          "offset": {
+            "x": -160,
+            "y": -177.819
+          }
+        },
+        "composedRootProjectionError": 0.0000908859010451124,
+        "gait": {
+          "distance": 0,
+          "phase": 0.31000000000000005,
+          "weight": 0,
+          "moving": false,
+          "frames": 2,
+          "strideLength": 1.65,
+          "lift": 0.22,
+          "lockFeet": true,
+          "feet": [
+            {
+              "side": -1,
+              "contact": true,
+              "lift": 0,
+              "swing": 0,
+              "pitch": 0,
+              "local": [
+                -0.22499999217689037,
+                0.09500000113621354,
+                0.20000000018626451
+              ],
+              "world": [
+                -148.613430993808,
+                0.09500000113621354,
+                35.59962021286123
+              ]
+            },
+            {
+              "side": 1,
+              "contact": false,
+              "lift": 0,
+              "swing": 0,
+              "pitch": 0,
+              "local": [
+                0.2249999921769188,
+                0.09500000113621354,
+                0.20000000018627162
+              ],
+              "world": [
+                -148.1742771568783,
+                0.09500000113621354,
+                35.50141688588931
+              ]
+            }
+          ],
+          "body": {
+            "bob": 0,
+            "sway": 0,
+            "lean": 0
+          },
+          "rig": {
+            "body": "walking-body-pivot",
+            "head": "walking-head-counterbalance",
+            "robe": "walking-robe-pivot",
+            "arms": [
+              "walking-left-arm",
+              "walking-right-arm"
+            ],
+            "tail": "walking-tail-pivot"
+          },
+          "geometryAndPaintChanged": false
+        },
+        "terrainContacts": {
+          "updates": 5,
+          "terrainFootCorrection": true,
+          "basePoseRestoredBeforeGait": true,
+          "phase": 0.31000000000000005,
+          "feet": [
+            {
+              "name": "walking-left-foot",
+              "contact": true,
+              "world": [
+                -148.613430993808,
+                0.09500000113621354,
+                35.59962021286123
+              ],
+              "normal": [
+                0,
+                1,
+                0
+              ],
+              "clearance": 0,
+              "terrainHeight": 0
+            },
+            {
+              "name": "walking-right-foot",
+              "contact": true,
+              "world": [
+                -148.17427715687833,
+                0.09500000113621354,
+                35.50141688588931
+              ],
+              "normal": [
+                0,
+                1,
+                0
+              ],
+              "clearance": 0,
+              "terrainHeight": 0
+            }
+          ]
+        },
+        "shadow": {
+          "kind": "actual animated-mesh directional projection",
+          "resolution": 512,
+          "maximumUpdatesPerSecond": 20,
+          "actorMeshes": 37,
+          "updates": 0,
+          "lastDrawCalls": 0,
+          "lastTriangles": 0,
+          "worldShadowSettingsUnchanged": true,
+          "usesBlob": false,
+          "receiverY": 0,
+          "terrainReceiver": true,
+          "vertices": 625,
+          "opacity": 0.24,
+          "softness": 2.4,
+          "sunDirection": [
+            -4,
+            16,
+            6
+          ]
+        },
+        "art": {
+          "characters": {
+            "style": "round storybook toy-like kitten proportions",
+            "defaultSourcesUntouched": true,
+            "changedMeshCount": 26,
+            "standing": {
+              "meshes": 37,
+              "vertices": 40617,
+              "triangles": 38744,
+              "finite": true,
+              "min": [
+                -0.9221775531768799,
+                0.004999999888241291,
+                -0.5776038765907288
+              ],
+              "max": [
+                0.9221775531768799,
+                2.481735183096126,
+                0.6033847127118832
+              ],
+              "size": [
+                1.8443551063537598,
+                2.4767351832078845,
+                1.180988589302612
+              ]
+            },
+            "companion": null,
+            "replacements": [
+              {
+                "name": "left rounded ear shell",
+                "reason": "new broad rounded-triangle ear"
+              },
+              {
+                "name": "recessed rose ear",
+                "reason": "new broad rounded-triangle ear"
+              },
+              {
+                "name": "soft ivory inner-ear tuft",
+                "reason": "soft rounded inner-ear fur"
+              },
+              {
+                "name": "right rounded ear shell",
+                "reason": "new broad rounded-triangle ear"
+              },
+              {
+                "name": "recessed rose ear",
+                "reason": "new broad rounded-triangle ear"
+              },
+              {
+                "name": "soft ivory inner-ear tuft",
+                "reason": "soft rounded inner-ear fur"
+              },
+              {
+                "name": "continuous folded golden robe",
+                "reason": "compact continuous robe with a round hem"
+              },
+              {
+                "name": "ivory inner V collar",
+                "reason": "collar follows compact torso"
+              },
+              {
+                "name": "overlapping diagonal robe lapel",
+                "reason": "collar follows compact torso"
+              },
+              {
+                "name": "underlapping robe collar",
+                "reason": "collar follows compact torso"
+              },
+              {
+                "name": "stitched lapel edge",
+                "reason": "collar follows compact torso"
+              },
+              {
+                "name": "curved tapering ringed tail",
+                "reason": "short fluffy cat tail with a soft lofted silhouette and rounded end"
+              },
+              {
+                "name": "soft tapered robe sleeve",
+                "reason": "short bent sleeve, shoulder to abdomen"
+              },
+              {
+                "name": "soft tapered robe sleeve",
+                "reason": "short bent sleeve, shoulder to abdomen"
+              },
+              {
+                "name": "gently folded paw",
+                "reason": "short round paw held before the torso"
+              },
+              {
+                "name": "gently folded paw",
+                "reason": "short round paw held before the torso"
+              },
+              {
+                "name": "fine paw crease",
+                "reason": "small crease follows raised paw"
+              },
+              {
+                "name": "fine paw crease",
+                "reason": "small crease follows raised paw"
+              },
+              {
+                "name": "fine paw crease",
+                "reason": "small crease follows raised paw"
+              },
+              {
+                "name": "fine paw crease",
+                "reason": "small crease follows raised paw"
+              },
+              {
+                "name": "small tapered bare foot",
+                "reason": "short softly tapered foot"
+              },
+              {
+                "name": "small tapered bare foot",
+                "reason": "short softly tapered foot"
+              },
+              {
+                "name": "rounded toe crease",
+                "reason": "toe detail follows short foot"
+              },
+              {
+                "name": "rounded toe crease",
+                "reason": "toe detail follows short foot"
+              },
+              {
+                "name": "rounded toe crease",
+                "reason": "toe detail follows short foot"
+              },
+              {
+                "name": "rounded toe crease",
+                "reason": "toe detail follows short foot"
+              }
+            ],
+            "faces": [
+              {
+                "name": "sculpted continuous cheek-and-chin head",
+                "faceGeometryAndUVUnchanged": true,
+                "originalPaintTexture": "759bcca7-6a20-4dd0-9b39-cc6bfb52e14d",
+                "eyeStyle": "original solid painted coffee dots"
+              }
+            ]
+          },
+          "materials": {
+            "style": "vivid-sunny-storybook-surfaces",
+            "generatedTextures": 12,
+            "textureObjects": 12,
+            "clonedMaterials": 13,
+            "replacedMaterialSlots": 37,
+            "geometryChanged": false,
+            "externalAssets": false,
+            "eyeChecks": [
+              {
+                "role": "fur original paint retained",
+                "sourceTexture": "759bcca7-6a20-4dd0-9b39-cc6bfb52e14d",
+                "protectedPixels": 524288,
+                "changedProtectedPixels": 0,
+                "bumpNeutralAtEyes": true,
+                "method": "original face CanvasTexture unchanged; detail modulation masked in face UV window"
+              }
+            ],
+            "allProtectedEyePixelsExact": true,
+            "coastDepthAtlas": null,
+            "landmarkMaterialSlots": 0,
+            "biomeMaterialSlots": {
+              "islands": 0,
+              "mainland": 0,
+              "south": 0,
+              "harbor": 0
+            },
+            "uvlessHeroMeshes": [
+              "overlapping diagonal robe lapel",
+              "underlapping robe collar"
+            ],
+            "roughness": "matte fur/cloth/sandstone; softly reflective blue water",
+            "grassAverage": "#58b72a",
+            "palette": {
+              "grass": "#58b72a",
+              "ocean": "#087bc8",
+              "shallows": "#24c8da",
+              "freshwater": "#0fa1b1",
+              "road": "#e4b654"
+            },
+            "retainedOriginalPaintMaps": 2,
+            "sharedFurTemplates": 2,
+            "textureMemoryEstimateMiB": 14.7
+          }
+        },
+        "attachment": {
+          "kind": "North Sea boat in the original traveller scene",
+          "transport": "boat",
+          "groundShadow": false,
+          "renderers": 1,
+          "canvasCount": 1,
+          "boat": {
+            "kind": "solid Three.js wooden boat",
+            "bowAxis": "+Z",
+            "yaw": 0.22,
+            "forward": [
+              0.21822962308086932,
+              0,
+              0.9758974493306055
+            ],
+            "position": [
+              -148.4375,
+              0,
+              35.35533905932738
+            ],
+            "moving": false,
+            "reducedMotion": false,
+            "bob": 0.003062489157884684,
+            "roll": 0.0011601924116450082,
+            "passenger": {
+              "approvedKittenClone": true,
+              "scale": 0.48,
+              "sharedGeometryAndMaterials": true
+            },
+            "localBounds": {
+              "min": [
+                -1.041905403137207,
+                -0.013000000268220901,
+                -2.652047872543335
+              ],
+              "max": [
+                1.041905403137207,
+                1.6491028346265453,
+                1.985927700996399
+              ]
+            },
+            "bodySize": [
+              1.7250969409942627,
+              1.604102832838406,
+              3.745927701741457
+            ],
+            "sprite": false,
+            "negativeScale": false
+          }
+        },
+        "render": {
+          "frames": 3,
+          "drawCalls": 49,
+          "triangles": 39700
+        },
+        "distance": 0,
+        "moving": false,
+        "disposed": false,
+        "transport": "boat",
+        "sailing": true,
+        "boat": {
+          "kind": "solid Three.js wooden boat",
+          "bowAxis": "+Z",
+          "yaw": 0.22,
+          "forward": [
+            0.21822962308086932,
+            0,
+            0.9758974493306055
+          ],
+          "position": [
+            -148.4375,
+            0,
+            35.35533905932738
+          ],
+          "moving": false,
+          "reducedMotion": false,
+          "bob": 0.003062489157884684,
+          "roll": 0.0011601924116450082,
+          "passenger": {
+            "approvedKittenClone": true,
+            "scale": 0.48,
+            "sharedGeometryAndMaterials": true
+          },
+          "localBounds": {
+            "min": [
+              -1.041905403137207,
+              -0.013000000268220901,
+              -2.652047872543335
+            ],
+            "max": [
+              1.041905403137207,
+              1.6491028346265453,
+              1.985927700996399
+            ]
+          },
+          "bodySize": [
+            1.7250969409942627,
+            1.604102832838406,
+            3.745927701741457
+          ],
+          "sprite": false,
+          "negativeScale": false,
+          "targetYaw": 0.22,
+          "bodyAtSea": true
+        }
+      },
+      "artwork": {
+        "version": "northern-sea-row-2",
+        "kind": "native painted fragments on a wider horizontal chart",
+        "nativeChart": {
+          "width": 6000,
+          "height": 1200
+        },
+        "sourceArtwork": {
+          "width": 1672,
+          "height": 941
+        },
+        "logicalScale": 1.25,
+        "islandsPerCopy": 5,
+        "copies": 2,
+        "components": [
+          {
+            "id": "faith",
+            "center": {
+              "x": 1100,
+              "y": 600
+            },
+            "offset": {
+              "x": 786,
+              "y": 146.5
+            },
+            "sourceSize": {
+              "width": 1672,
+              "height": 941
+            },
+            "sourceBounds": {
+              "left": 150,
+              "right": 478,
+              "top": 328,
+              "bottom": 579
+            },
+            "visualBounds": {
+              "left": 144,
+              "right": 494,
+              "top": 308,
+              "bottom": 595
+            },
+            "worldVisualBounds": {
+              "left": 930,
+              "right": 1280,
+              "top": 454.5,
+              "bottom": 741.5
+            }
+          },
+          {
+            "id": "mindfulness",
+            "center": {
+              "x": 2100,
+              "y": 600
+            },
+            "offset": {
+              "x": 1605.5,
+              "y": -103
+            },
+            "sourceSize": {
+              "width": 1672,
+              "height": 941
+            },
+            "sourceBounds": {
+              "left": 240,
+              "right": 749,
+              "top": 567,
+              "bottom": 839
+            },
+            "visualBounds": {
+              "left": 229,
+              "right": 763,
+              "top": 560,
+              "bottom": 855
+            },
+            "worldVisualBounds": {
+              "left": 1834.5,
+              "right": 2368.5,
+              "top": 457,
+              "bottom": 752
+            }
+          },
+          {
+            "id": "energy",
+            "center": {
+              "x": 3100,
+              "y": 600
+            },
+            "offset": {
+              "x": 2288,
+              "y": 154.5
+            },
+            "sourceSize": {
+              "width": 1672,
+              "height": 941
+            },
+            "sourceBounds": {
+              "left": 558,
+              "right": 1066,
+              "top": 331,
+              "bottom": 560
+            },
+            "visualBounds": {
+              "left": 545,
+              "right": 1084,
+              "top": 326,
+              "bottom": 575
+            },
+            "worldVisualBounds": {
+              "left": 2833,
+              "right": 3372,
+              "top": 480.5,
+              "bottom": 729.5
+            }
+          },
+          {
+            "id": "concentration",
+            "center": {
+              "x": 4100,
+              "y": 600
+            },
+            "offset": {
+              "x": 3005.5,
+              "y": -97
+            },
+            "sourceSize": {
+              "width": 1672,
+              "height": 941
+            },
+            "sourceBounds": {
+              "left": 795,
+              "right": 1394,
+              "top": 533,
+              "bottom": 861
+            },
+            "visualBounds": {
+              "left": 779,
+              "right": 1422,
+              "top": 509,
+              "bottom": 879
+            },
+            "worldVisualBounds": {
+              "left": 3784.5,
+              "right": 4427.5,
+              "top": 412,
+              "bottom": 782
+            }
+          },
+          {
+            "id": "wisdom",
+            "center": {
+              "x": 5100,
+              "y": 600
+            },
+            "offset": {
+              "x": 3677.5,
+              "y": 133.5
+            },
+            "sourceSize": {
+              "width": 1672,
+              "height": 941
+            },
+            "sourceBounds": {
+              "left": 1193,
+              "right": 1652,
+              "top": 322,
+              "bottom": 611
+            },
+            "visualBounds": {
+              "left": 1175,
+              "right": 1662,
+              "top": 306,
+              "bottom": 628
+            },
+            "worldVisualBounds": {
+              "left": 4852.5,
+              "right": 5339.5,
+              "top": 439.5,
+              "bottom": 761.5
+            }
+          }
+        ],
+        "snowGroups": [
+          {
+            "id": "mindfulness",
+            "offset": {
+              "x": 1555,
+              "y": 0
+            },
+            "camp": true
+          },
+          {
+            "id": "effort",
+            "offset": {
+              "x": 2300,
+              "y": 0
+            },
+            "camp": false
+          },
+          {
+            "id": "calm-four",
+            "offset": {
+              "x": 3000,
+              "y": 0
+            },
+            "camp": false
+          },
+          {
+            "id": "discrimination",
+            "offset": {
+              "x": 3670,
+              "y": 0
+            },
+            "camp": false
+          }
+        ],
+        "campCopies": 2,
+        "softCampAlphaEdge": 12,
+        "campDockRetainsCrispMask": true,
+        "assets": [
+          {
+            "url": "http://127.0.0.1:3041/game25D/northsea/assets/northsea-region.png",
+            "width": 1672,
+            "height": 941
+          },
+          {
+            "url": "http://127.0.0.1:3041/game25D/northsea/assets/ocean-water-tile.png",
+            "width": 1254,
+            "height": 1254
+          },
+          {
+            "url": "http://127.0.0.1:3041/game25D/northsea/assets/northern-coast-tile.png",
+            "width": 2172,
+            "height": 724
+          }
+        ],
+        "noRasterResampling": true,
+        "disposed": false
+      },
+      "bounds": {
+        "left": 39.33615816756872,
+        "right": 105.12391130682505,
+        "top": 616.19889840143,
+        "bottom": 718.8833027417555,
+        "foot": {
+          "x": 73.80000000000001,
+          "y": 685
+        },
+        "insideViewport": true
+      }
+    },
+    {
+      "name": "phone-entry-first-model-and-controls",
+      "view": {
+        "x": 0,
+        "y": -456.72,
+        "width": 390,
+        "height": 844,
+        "scale": 0.9
+      },
+      "bounds": {
+        "left": 134.28615816756871,
+        "right": 200.07391130682504,
+        "top": 689.47889840143,
+        "bottom": 792.1633027417555,
+        "foot": {
+          "x": 168.75,
+          "y": 758.28
+        },
+        "insideViewport": true
+      },
+      "uiLayout": {
+        "placements": [
+          {
+            "id": "task",
+            "rect": {
+              "left": 8,
+              "top": 8,
+              "right": 382,
+              "bottom": 111.59375,
+              "width": 374,
+              "height": 103.59375
+            },
+            "moved": false
+          },
+          {
+            "id": "navigation",
+            "rect": {
+              "left": 8,
+              "top": 335,
+              "right": 64,
+              "bottom": 509,
+              "width": 56,
+              "height": 174
+            },
+            "moved": false
+          },
+          {
+            "id": "auto",
+            "rect": {
+              "left": 232,
+              "top": 164,
+              "right": 382,
+              "bottom": 212,
+              "width": 150,
+              "height": 48
+            },
+            "moved": true
+          },
+          {
+            "id": "overview",
+            "rect": {
+              "left": 325.984375,
+              "top": 400,
+              "right": 382,
+              "bottom": 444,
+              "width": 56.015625,
+              "height": 44
+            },
+            "moved": true
+          }
+        ],
+        "missing": [],
+        "actor": {
+          "left": 103.94999999999999,
+          "right": 233.55,
+          "top": 687,
+          "bottom": 803.64
+        }
+      }
+    },
+    {
+      "name": "horizontal-chart-world-overview-five-modules-one-camp",
+      "composition": [
+        {
+          "copy": "world",
+          "islands": [
+            {
+              "id": "faith",
+              "offsetX": "786",
+              "offsetY": "146.5"
+            },
+            {
+              "id": "mindfulness",
+              "offsetX": "1605.5",
+              "offsetY": "-103"
+            },
+            {
+              "id": "energy",
+              "offsetX": "2288",
+              "offsetY": "154.5"
+            },
+            {
+              "id": "concentration",
+              "offsetX": "3005.5",
+              "offsetY": "-97"
+            },
+            {
+              "id": "wisdom",
+              "offsetX": "3677.5",
+              "offsetY": "133.5"
+            }
+          ],
+          "campCopies": 1
+        },
+        {
+          "copy": "overview",
+          "islands": [
+            {
+              "id": "faith",
+              "offsetX": "786",
+              "offsetY": "146.5"
+            },
+            {
+              "id": "mindfulness",
+              "offsetX": "1605.5",
+              "offsetY": "-103"
+            },
+            {
+              "id": "energy",
+              "offsetX": "2288",
+              "offsetY": "154.5"
+            },
+            {
+              "id": "concentration",
+              "offsetX": "3005.5",
+              "offsetY": "-97"
+            },
+            {
+              "id": "wisdom",
+              "offsetX": "3677.5",
+              "offsetY": "133.5"
+            }
+          ],
+          "campCopies": 1
+        }
+      ],
+      "artwork": {
+        "version": "northern-sea-row-2",
+        "kind": "native painted fragments on a wider horizontal chart",
+        "nativeChart": {
+          "width": 6000,
+          "height": 1200
+        },
+        "sourceArtwork": {
+          "width": 1672,
+          "height": 941
+        },
+        "logicalScale": 1.25,
+        "islandsPerCopy": 5,
+        "copies": 2,
+        "components": [
+          {
+            "id": "faith",
+            "center": {
+              "x": 1100,
+              "y": 600
+            },
+            "offset": {
+              "x": 786,
+              "y": 146.5
+            },
+            "sourceSize": {
+              "width": 1672,
+              "height": 941
+            },
+            "sourceBounds": {
+              "left": 150,
+              "right": 478,
+              "top": 328,
+              "bottom": 579
+            },
+            "visualBounds": {
+              "left": 144,
+              "right": 494,
+              "top": 308,
+              "bottom": 595
+            },
+            "worldVisualBounds": {
+              "left": 930,
+              "right": 1280,
+              "top": 454.5,
+              "bottom": 741.5
+            }
+          },
+          {
+            "id": "mindfulness",
+            "center": {
+              "x": 2100,
+              "y": 600
+            },
+            "offset": {
+              "x": 1605.5,
+              "y": -103
+            },
+            "sourceSize": {
+              "width": 1672,
+              "height": 941
+            },
+            "sourceBounds": {
+              "left": 240,
+              "right": 749,
+              "top": 567,
+              "bottom": 839
+            },
+            "visualBounds": {
+              "left": 229,
+              "right": 763,
+              "top": 560,
+              "bottom": 855
+            },
+            "worldVisualBounds": {
+              "left": 1834.5,
+              "right": 2368.5,
+              "top": 457,
+              "bottom": 752
+            }
+          },
+          {
+            "id": "energy",
+            "center": {
+              "x": 3100,
+              "y": 600
+            },
+            "offset": {
+              "x": 2288,
+              "y": 154.5
+            },
+            "sourceSize": {
+              "width": 1672,
+              "height": 941
+            },
+            "sourceBounds": {
+              "left": 558,
+              "right": 1066,
+              "top": 331,
+              "bottom": 560
+            },
+            "visualBounds": {
+              "left": 545,
+              "right": 1084,
+              "top": 326,
+              "bottom": 575
+            },
+            "worldVisualBounds": {
+              "left": 2833,
+              "right": 3372,
+              "top": 480.5,
+              "bottom": 729.5
+            }
+          },
+          {
+            "id": "concentration",
+            "center": {
+              "x": 4100,
+              "y": 600
+            },
+            "offset": {
+              "x": 3005.5,
+              "y": -97
+            },
+            "sourceSize": {
+              "width": 1672,
+              "height": 941
+            },
+            "sourceBounds": {
+              "left": 795,
+              "right": 1394,
+              "top": 533,
+              "bottom": 861
+            },
+            "visualBounds": {
+              "left": 779,
+              "right": 1422,
+              "top": 509,
+              "bottom": 879
+            },
+            "worldVisualBounds": {
+              "left": 3784.5,
+              "right": 4427.5,
+              "top": 412,
+              "bottom": 782
+            }
+          },
+          {
+            "id": "wisdom",
+            "center": {
+              "x": 5100,
+              "y": 600
+            },
+            "offset": {
+              "x": 3677.5,
+              "y": 133.5
+            },
+            "sourceSize": {
+              "width": 1672,
+              "height": 941
+            },
+            "sourceBounds": {
+              "left": 1193,
+              "right": 1652,
+              "top": 322,
+              "bottom": 611
+            },
+            "visualBounds": {
+              "left": 1175,
+              "right": 1662,
+              "top": 306,
+              "bottom": 628
+            },
+            "worldVisualBounds": {
+              "left": 4852.5,
+              "right": 5339.5,
+              "top": 439.5,
+              "bottom": 761.5
+            }
+          }
+        ],
+        "snowGroups": [
+          {
+            "id": "mindfulness",
+            "offset": {
+              "x": 1555,
+              "y": 0
+            },
+            "camp": true
+          },
+          {
+            "id": "effort",
+            "offset": {
+              "x": 2300,
+              "y": 0
+            },
+            "camp": false
+          },
+          {
+            "id": "calm-four",
+            "offset": {
+              "x": 3000,
+              "y": 0
+            },
+            "camp": false
+          },
+          {
+            "id": "discrimination",
+            "offset": {
+              "x": 3670,
+              "y": 0
+            },
+            "camp": false
+          }
+        ],
+        "campCopies": 2,
+        "softCampAlphaEdge": 12,
+        "campDockRetainsCrispMask": true,
+        "assets": [
+          {
+            "url": "http://127.0.0.1:3041/game25D/northsea/assets/northsea-region.png",
+            "width": 1672,
+            "height": 941
+          },
+          {
+            "url": "http://127.0.0.1:3041/game25D/northsea/assets/ocean-water-tile.png",
+            "width": 1254,
+            "height": 1254
+          },
+          {
+            "url": "http://127.0.0.1:3041/game25D/northsea/assets/northern-coast-tile.png",
+            "width": 2172,
+            "height": 724
+          }
+        ],
+        "noRasterResampling": true,
+        "disposed": false
+      }
+    },
+    {
+      "name": "boat-eight-way-north",
+      "beforeYaw": 0.22,
+      "yaw": 3.1395656031901527,
+      "stoppedYaw": 3.1395656031901527,
+      "expectedFromXZ": 3.141592653589793,
+      "from": {
+        "x": 130.20833333333334,
+        "z": 30.935921676911455,
+        "y": 0,
+        "height": 0
+      },
+      "to": {
+        "x": 130.20833333333334,
+        "z": 25.617041676911423,
+        "y": 0,
+        "height": 0
+      },
+      "dx": 0,
+      "dz": -5.318880000000032,
+      "forward": [
+        0.002027049011471714,
+        0,
+        -0.9999979455340422
+      ],
+      "targetYaw": 3.141592653589793,
+      "frames": 10,
+      "boatBounds": {
+        "left": 594.8787715783169,
+        "right": 640.0920628438016,
+        "top": 480.09925398353687,
+        "bottom": 577.6097924096704,
+        "foot": {
+          "x": 617.5,
+          "y": 536.2620518875415
+        },
+        "insideViewport": true
+      }
+    },
+    {
+      "name": "boat-eight-way-northeast",
+      "beforeYaw": 3.1395656031901527,
+      "yaw": 2.3571590501480957,
+      "stoppedYaw": 2.3571590501480957,
+      "expectedFromXZ": 2.3561944901923675,
+      "from": {
+        "x": 130.20833333333334,
+        "z": 25.617041676911423,
+        "y": 0,
+        "height": 0
+      },
+      "to": {
+        "x": 133.7721515105134,
+        "z": 22.05322349973121,
+        "y": 0,
+        "height": 0
+      },
+      "dx": 3.5638181771800532,
+      "dz": -3.563818177180213,
+      "forward": [
+        0.7064244054692038,
+        0,
+        -0.7077884990288288
+      ],
+      "targetYaw": 2.3561944901923852,
+      "frames": 37,
+      "boatBounds": {
+        "left": 638.082600561128,
+        "right": 740.7101720960807,
+        "top": 423.3211123831085,
+        "bottom": 522.5509978036085,
+        "foot": {
+          "x": 694.47847262709,
+          "y": 481.83005188754123
+        },
+        "insideViewport": true
+      }
+    },
+    {
+      "name": "boat-eight-way-east",
+      "beforeYaw": 2.3571590501480957,
+      "yaw": 1.5717626070886286,
+      "stoppedYaw": 1.5717626070886286,
+      "expectedFromXZ": 1.5707963267948966,
+      "from": {
+        "x": 133.7721515105134,
+        "z": 22.05322349973121,
+        "y": 0,
+        "height": 0
+      },
+      "to": {
+        "x": 138.81215151051296,
+        "z": 22.05322349973121,
+        "y": 0,
+        "height": 0
+      },
+      "dx": 5.039999999999566,
+      "dz": 0,
+      "forward": [
+        0.9999995331512332,
+        0,
+        -0.0009662801433629742
+      ],
+      "targetYaw": 1.5707963267948966,
+      "frames": 67,
+      "boatBounds": {
+        "left": 746.0365190371676,
+        "right": 846.2602372286892,
+        "top": 440.08867803152015,
+        "bottom": 498.5922294367097,
+        "foot": {
+          "x": 803.3424726270796,
+          "y": 481.83005188754123
+        },
+        "insideViewport": true
+      }
+    },
+    {
+      "name": "boat-eight-way-southeast",
+      "beforeYaw": 1.5717626070886286,
+      "yaw": 0.7864298176396699,
+      "stoppedYaw": 0.7857076596700645,
+      "expectedFromXZ": 0.7853981633974372,
+      "from": {
+        "x": 138.81215151051296,
+        "z": 22.05322349973121,
+        "y": 0,
+        "height": 0
+      },
+      "to": {
+        "x": 142.17520793037863,
+        "z": 25.416279919596956,
+        "y": 0,
+        "height": 0
+      },
+      "dx": 3.3630564198656714,
+      "dz": 3.363056419865746,
+      "forward": [
+        0.7078358944771178,
+        0,
+        0.7063769153148896
+      ],
+      "targetYaw": 0.7853981633974843,
+      "frames": 95,
+      "boatBounds": {
+        "left": 819.5395310762211,
+        "right": 922.2449701390833,
+        "top": 467.5204586492231,
+        "bottom": 566.6952736896866,
+        "foot": {
+          "x": 875.9844912961789,
+          "y": 533.1957158875416
+        },
+        "insideViewport": true
+      }
+    },
+    {
+      "name": "boat-eight-way-south",
+      "beforeYaw": 0.7857076596700645,
+      "yaw": 0.0013894575802395111,
+      "stoppedYaw": 0.0004168372740715072,
+      "expectedFromXZ": 0,
+      "from": {
+        "x": 142.76917762657524,
+        "z": 26.01024961579365,
+        "y": 0,
+        "height": 0
+      },
+      "to": {
+        "x": 142.76917762657524,
+        "z": 30.769689615793688,
+        "y": 0,
+        "height": 0
+      },
+      "dx": 0,
+      "dz": 4.759440000000037,
+      "forward": [
+        0.001389457133160188,
+        0,
+        0.9999990347039717
+      ],
+      "targetYaw": 0,
+      "frames": 123,
+      "boatBounds": {
+        "left": 866.2295077627857,
+        "right": 911.3789739241083,
+        "top": 548.6343880157212,
+        "bottom": 646.1247108975449,
+        "foot": {
+          "x": 888.8142367340251,
+          "y": 614.9610535383929
+        },
+        "insideViewport": true
+      }
+    },
+    {
+      "name": "boat-eight-way-southwest",
+      "beforeYaw": 0.0004168372740715072,
+      "yaw": -0.7848529516584888,
+      "stoppedYaw": -0.7848529516584888,
+      "expectedFromXZ": -0.7853981633974181,
+      "from": {
+        "x": 142.76917762657524,
+        "z": 31.60968961579369,
+        "y": 0,
+        "height": 0
+      },
+      "to": {
+        "x": 139.00816151025796,
+        "z": 35.3707057321112,
+        "y": 0,
+        "height": 0
+      },
+      "dx": -3.761016116317279,
+      "dz": 3.7610161163175064,
+      "forward": [
+        -0.7067211531920389,
+        0,
+        0.7074921989894409
+      ],
+      "targetYaw": -0.7853981633974483,
+      "frames": 152,
+      "boatBounds": {
+        "left": 761.3385281297034,
+        "right": 863.9824913747226,
+        "top": 619.532009468915,
+        "bottom": 718.7503501616039,
+        "foot": {
+          "x": 807.5762886215716,
+          "y": 685.2347029762418
+        },
+        "insideViewport": true
+      }
+    },
+    {
+      "name": "boat-eight-way-west",
+      "beforeYaw": -0.7848529516584888,
+      "yaw": -1.5700152059126655,
+      "stoppedYaw": -1.5700152059126655,
+      "expectedFromXZ": -1.5707963267948966,
+      "from": {
+        "x": 139.00816151025796,
+        "z": 35.3707057321112,
+        "y": 0,
+        "height": 0
+      },
+      "to": {
+        "x": 133.9681615102583,
+        "z": 35.3707057321112,
+        "y": 0,
+        "height": 0
+      },
+      "dx": -5.039999999999651,
+      "dz": 0,
+      "forward": [
+        -0.9999996949250991,
+        0,
+        0.0007811208027976857
+      ],
+      "targetYaw": -1.5707963267948966,
+      "frames": 181,
+      "boatBounds": {
+        "left": 655.7986841204871,
+        "right": 756.0140844386079,
+        "top": 643.4909956978565,
+        "bottom": 701.9814359067077,
+        "foot": {
+          "x": 698.7122886215793,
+          "y": 685.2347029762418
+        },
+        "insideViewport": true
+      }
+    },
+    {
+      "name": "boat-eight-way-northwest",
+      "beforeYaw": -1.5700152059126655,
+      "yaw": -2.3544755683586502,
+      "stoppedYaw": -2.3544755683586502,
+      "expectedFromXZ": -2.356194490192383,
+      "from": {
+        "x": 133.9681615102583,
+        "z": 35.3707057321112,
+        "y": 0,
+        "height": 0
+      },
+      "to": {
+        "x": 130.6027292116081,
+        "z": 32.00527343346074,
+        "y": 0,
+        "height": 0
+      },
+      "dx": -3.365432298650205,
+      "dz": -3.365432298650461,
+      "forward": [
+        -0.7083211972317173,
+        0,
+        -0.7058902758589514
+      ],
+      "targetYaw": -2.3561944901922014,
+      "frames": 210,
+      "boatBounds": {
+        "left": 579.7486064594783,
+        "right": 682.4807594900551,
+        "top": 575.3512038395887,
+        "bottom": 674.5069920195548,
+        "foot": {
+          "x": 626.0189509707352,
+          "y": 633.8327509762426
+        },
+        "insideViewport": true
+      }
+    },
+    {
+      "name": "trusted-circular-touch-diagonal",
+      "touches": [
+        {
+          "type": "pointerdown",
+          "trusted": true,
+          "pointerType": "touch"
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointerType": "touch"
+        },
+        {
+          "type": "pointerup",
+          "trusted": true,
+          "pointerType": "touch"
+        }
+      ],
+      "expected": -2.356194490192414,
+      "yaw": -2.356181134263646
+    },
+    {
+      "name": "overview-pauses-boat-bob",
+      "bob": 0.012601234989986948,
+      "roll": -0.0029431227224594046
+    },
+    {
+      "name": "reduced-motion-stops-boat-bob",
+      "boat": {
+        "kind": "solid Three.js wooden boat",
+        "bowAxis": "+Z",
+        "yaw": -2.356181134263646,
+        "forward": [
+          -0.7071162251912322,
+          0,
+          -0.7070973370557285
+        ],
+        "position": [
+          128.03321630586152,
+          0,
+          29.43576052771379
+        ],
+        "moving": false,
+        "reducedMotion": true,
+        "bob": 0,
+        "roll": 0,
+        "passenger": {
+          "approvedKittenClone": true,
+          "scale": 0.48,
+          "sharedGeometryAndMaterials": true
+        },
+        "localBounds": {
+          "min": [
+            -1.041905403137207,
+            -0.013000000268220901,
+            -2.652047872543335
+          ],
+          "max": [
+            1.041905403137207,
+            1.6491028346265453,
+            1.985927700996399
+          ]
+        },
+        "bodySize": [
+          1.7250969409942627,
+          1.604102832838406,
+          3.745927701741457
+        ],
+        "sprite": false,
+        "negativeScale": false,
+        "targetYaw": -2.356194490192489,
+        "bodyAtSea": true
+      }
+    },
+    {
+      "name": "legacy-dry-migration-faith",
+      "position": {
+        "x": -97.76041666666666,
+        "z": -0.3707119546699835,
+        "y": 0.5500000000000004,
+        "height": 0
+      },
+      "saved": {
+        "version": 1,
+        "x": -97.76041666666666,
+        "z": -0.3707119546699835,
+        "selected": "faith-root-power",
+        "layoutVersion": "northern-sea-row-2",
+        "yaw": 1.02
+      }
+    },
+    {
+      "name": "legacy-dry-migration-mindfulness",
+      "position": {
+        "x": -43.671875,
+        "z": 3.8355339059327385,
+        "y": 0.3,
+        "height": 0
+      },
+      "saved": {
+        "version": 1,
+        "x": -43.671875,
+        "z": 3.8355339059327385,
+        "selected": "mindfulness-root-power",
+        "layoutVersion": "northern-sea-row-2",
+        "yaw": 1.02
+      }
+    },
+    {
+      "name": "legacy-dry-migration-energy",
+      "position": {
+        "x": 0.05208333333333304,
+        "z": 0.1922006526924045,
+        "y": 0.45000000000000007,
+        "height": 0
+      },
+      "saved": {
+        "version": 1,
+        "x": 0.05208333333333304,
+        "z": 0.1922006526924045,
+        "selected": "effort-root-power",
+        "layoutVersion": "northern-sea-row-2",
+        "yaw": 1.02
+      }
+    },
+    {
+      "name": "legacy-dry-migration-concentration",
+      "position": {
+        "x": 64.86979166666667,
+        "z": 3.5199352113175486,
+        "y": 0.5,
+        "height": 0
+      },
+      "saved": {
+        "version": 1,
+        "x": 64.86979166666667,
+        "z": 3.5199352113175486,
+        "selected": "concentration-root-power",
+        "layoutVersion": "northern-sea-row-2",
+        "yaw": 1.02
+      }
+    },
+    {
+      "name": "legacy-dry-migration-wisdom",
+      "position": {
+        "x": 110.96354166666666,
+        "z": -3.077216729723517,
+        "y": 1.6,
+        "height": 0
+      },
+      "saved": {
+        "version": 1,
+        "x": 110.96354166666666,
+        "z": -3.077216729723517,
+        "selected": "wisdom-root-power",
+        "layoutVersion": "northern-sea-row-2",
+        "yaw": 1.02
+      }
+    },
+    {
+      "name": "legacy-dry-migration-snow",
+      "position": {
+        "x": -46.875,
+        "z": -27.485614291088304,
+        "y": 0.725,
+        "height": 0
+      },
+      "saved": {
+        "version": 1,
+        "x": -46.875,
+        "z": -27.485614291088304,
+        "selected": "faculties_overview",
+        "layoutVersion": "northern-sea-row-2",
+        "yaw": 1.02
+      }
+    },
+    {
+      "name": "legacy-ocean-resets-to-safe-new-entry",
+      "position": {
+        "x": -148.4375,
+        "z": 35.35533905932738,
+        "y": 0,
+        "height": 0
+      }
+    },
+    {
+      "name": "tagged-layout-reload-preserves-foot-and-yaw",
+      "position": {
+        "x": 130.20833333333334,
+        "z": 30.935921676911455,
+        "y": 0,
+        "height": 0
+      },
+      "yaw": -1.7
+    },
+    {
+      "name": "dock-land-faith",
+      "position": {
+        "x": -97.91666666666667,
+        "z": 6.915103243018626,
+        "y": 0.06,
+        "height": 0
+      },
+      "surface": {
+        "walkable": true,
+        "height": 0.06,
+        "kind": "dock",
+        "surfaceId": "faith-dock-join-1",
+        "pathId": "faith-dock",
+        "transport": "walk",
+        "blockedReason": null,
+        "x": -97.91666666666667,
+        "z": 6.915103243018626,
+        "y": 0.06,
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "pixel": {
+          "x": 1400,
+          "y": 866.3349597329367
+        },
+        "lockedLandmark": null,
+        "gateId": null
+      },
+      "shadow": {
+        "kind": "actual animated-mesh directional projection",
+        "resolution": 512,
+        "maximumUpdatesPerSecond": 20,
+        "actorMeshes": 37,
+        "updates": 2,
+        "lastDrawCalls": 37,
+        "lastTriangles": 38744,
+        "worldShadowSettingsUnchanged": true,
+        "usesBlob": false,
+        "receiverY": 0.068,
+        "terrainReceiver": true,
+        "vertices": 625,
+        "opacity": 0.24,
+        "softness": 2.4,
+        "sunDirection": [
+          -4,
+          16,
+          6
+        ]
+      },
+      "groundShadow": true
+    },
+    {
+      "name": "dock-board-faith",
+      "position": {
+        "x": -97.91666666666667,
+        "z": 7.195103243018627,
+        "y": 0,
+        "height": 0
+      }
+    },
+    {
+      "name": "dock-land-mindfulness",
+      "position": {
+        "x": -46.536458333333336,
+        "z": 7.113355630545405,
+        "y": 0.15000000000000002,
+        "height": 0
+      },
+      "surface": {
+        "walkable": true,
+        "height": 0.15000000000000002,
+        "kind": "dock",
+        "surfaceId": "mindfulness-dock-join-2",
+        "pathId": "mindfulness-dock",
+        "transport": "walk",
+        "blockedReason": null,
+        "x": -46.536458333333336,
+        "z": 7.113355630545405,
+        "y": 0.15000000000000002,
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "pixel": {
+          "x": 2633.125,
+          "y": 868.1720636681324
+        },
+        "lockedLandmark": null,
+        "gateId": null
+      },
+      "shadow": {
+        "kind": "actual animated-mesh directional projection",
+        "resolution": 512,
+        "maximumUpdatesPerSecond": 20,
+        "actorMeshes": 37,
+        "updates": 3,
+        "lastDrawCalls": 37,
+        "lastTriangles": 38744,
+        "worldShadowSettingsUnchanged": true,
+        "usesBlob": false,
+        "receiverY": 0.15800000000000003,
+        "terrainReceiver": true,
+        "vertices": 625,
+        "opacity": 0.24,
+        "softness": 2.4,
+        "sunDirection": [
+          -4,
+          16,
+          6
+        ]
+      },
+      "groundShadow": true
+    },
+    {
+      "name": "dock-board-mindfulness",
+      "position": {
+        "x": -46.536458333333336,
+        "z": 8.046875630545411,
+        "y": 0,
+        "height": 0
+      }
+    },
+    {
+      "name": "dock-land-energy",
+      "position": {
+        "x": -0.6770833333333334,
+        "z": 6.459135850381021,
+        "y": 0.07945726766079078,
+        "height": 0
+      },
+      "surface": {
+        "walkable": true,
+        "height": 0.07945726766079078,
+        "kind": "dock",
+        "surfaceId": "energy-dock-segment-2",
+        "pathId": "energy-dock",
+        "transport": "walk",
+        "blockedReason": null,
+        "x": -0.6770833333333334,
+        "z": 6.459135850381021,
+        "y": 0.07945726766079078,
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "pixel": {
+          "x": 3733.75,
+          "y": 858.2667357031694
+        },
+        "lockedLandmark": null,
+        "gateId": null
+      },
+      "shadow": {
+        "kind": "actual animated-mesh directional projection",
+        "resolution": 512,
+        "maximumUpdatesPerSecond": 20,
+        "actorMeshes": 37,
+        "updates": 3,
+        "lastDrawCalls": 37,
+        "lastTriangles": 38744,
+        "worldShadowSettingsUnchanged": true,
+        "usesBlob": false,
+        "receiverY": 0.08745726766079079,
+        "terrainReceiver": true,
+        "vertices": 625,
+        "opacity": 0.24,
+        "softness": 2.4,
+        "sunDirection": [
+          -4,
+          16,
+          6
+        ]
+      },
+      "groundShadow": true
+    },
+    {
+      "name": "dock-board-energy",
+      "position": {
+        "x": -0.6770833333333334,
+        "z": 7.299135850381021,
+        "y": 0,
+        "height": 0
+      }
+    },
+    {
+      "name": "dock-land-concentration",
+      "position": {
+        "x": 57.057291666666664,
+        "z": 8.705715190874143,
+        "y": 0.125,
+        "height": 0
+      },
+      "surface": {
+        "walkable": true,
+        "height": 0.125,
+        "kind": "dock",
+        "surfaceId": "concentration-dock-join-1",
+        "pathId": "concentration-dock",
+        "transport": "walk",
+        "blockedReason": null,
+        "x": 57.057291666666664,
+        "z": 8.705715190874143,
+        "y": 0.125,
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "pixel": {
+          "x": 5119.375,
+          "y": 895.6195655735406
+        },
+        "lockedLandmark": null,
+        "gateId": null
+      },
+      "shadow": {
+        "kind": "actual animated-mesh directional projection",
+        "resolution": 512,
+        "maximumUpdatesPerSecond": 20,
+        "actorMeshes": 37,
+        "updates": 2,
+        "lastDrawCalls": 37,
+        "lastTriangles": 38744,
+        "worldShadowSettingsUnchanged": true,
+        "usesBlob": false,
+        "receiverY": 0.133,
+        "terrainReceiver": true,
+        "vertices": 625,
+        "opacity": 0.24,
+        "softness": 2.4,
+        "sunDirection": [
+          -4,
+          16,
+          6
+        ]
+      },
+      "groundShadow": true
+    },
+    {
+      "name": "dock-board-concentration",
+      "position": {
+        "x": 57.057291666666664,
+        "z": 9.73163519087415,
+        "y": 0,
+        "height": 0
+      }
+    },
+    {
+      "name": "dock-land-wisdom",
+      "position": {
+        "x": 103.828125,
+        "z": 6.869581937633826,
+        "y": 0.075,
+        "height": 0
+      },
+      "surface": {
+        "walkable": true,
+        "height": 0.075,
+        "kind": "dock",
+        "surfaceId": "wisdom-dock-join-1",
+        "pathId": "wisdom-dock",
+        "transport": "walk",
+        "blockedReason": null,
+        "x": 103.828125,
+        "z": 6.869581937633826,
+        "y": 0.075,
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "pixel": {
+          "x": 6241.875,
+          "y": 865.3078791222842
+        },
+        "lockedLandmark": null,
+        "gateId": null
+      },
+      "shadow": {
+        "kind": "actual animated-mesh directional projection",
+        "resolution": 512,
+        "maximumUpdatesPerSecond": 20,
+        "actorMeshes": 37,
+        "updates": 2,
+        "lastDrawCalls": 37,
+        "lastTriangles": 38744,
+        "worldShadowSettingsUnchanged": true,
+        "usesBlob": false,
+        "receiverY": 0.08299999999999999,
+        "terrainReceiver": true,
+        "vertices": 625,
+        "opacity": 0.24,
+        "softness": 2.4,
+        "sunDirection": [
+          -4,
+          16,
+          6
+        ]
+      },
+      "groundShadow": true
+    },
+    {
+      "name": "dock-board-wisdom",
+      "position": {
+        "x": 103.828125,
+        "z": 7.336061937633832,
+        "y": 0,
+        "height": 0
+      }
+    },
+    {
+      "name": "dock-land-snow",
+      "position": {
+        "x": -50.260416666666664,
+        "z": -22.540624308124457,
+        "y": 0.1,
+        "height": 0
+      },
+      "surface": {
+        "walkable": true,
+        "height": 0.1,
+        "kind": "dock",
+        "surfaceId": "snow-coastal-dock-join-2",
+        "pathId": "snow-coastal-dock",
+        "transport": "walk",
+        "blockedReason": null,
+        "x": -50.260416666666664,
+        "z": -22.540624308124457,
+        "y": 0.1,
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "pixel": {
+          "x": 2543.75,
+          "y": 365.77586451427703
+        },
+        "lockedLandmark": null,
+        "gateId": null
+      },
+      "shadow": {
+        "kind": "actual animated-mesh directional projection",
+        "resolution": 512,
+        "maximumUpdatesPerSecond": 20,
+        "actorMeshes": 37,
+        "updates": 2,
+        "lastDrawCalls": 37,
+        "lastTriangles": 38744,
+        "worldShadowSettingsUnchanged": true,
+        "usesBlob": false,
+        "receiverY": 0.10800000000000001,
+        "terrainReceiver": true,
+        "vertices": 625,
+        "opacity": 0.24,
+        "softness": 2.4,
+        "sunDirection": [
+          -4,
+          16,
+          6
+        ]
+      },
+      "groundShadow": true
+    },
+    {
+      "name": "dock-board-snow",
+      "position": {
+        "x": -50.260416666666664,
+        "z": -21.887664308124464,
+        "y": 0,
+        "height": 0
+      }
+    },
+    {
+      "name": "land-cat-original-gait",
+      "before": {
+        "distance": 0,
+        "phase": 0.31000000000000005,
+        "weight": 0,
+        "moving": false,
+        "frames": 2,
+        "strideLength": 1.65,
+        "lift": 0.22,
+        "lockFeet": true,
+        "feet": [
+          {
+            "side": -1,
+            "contact": true,
+            "lift": 0,
+            "swing": 0,
+            "pitch": 0,
+            "local": [
+              -0.22499999217689037,
+              0.09572976394569058,
+              0.20000000018626451
+            ],
+            "world": [
+              -98.09259766047468,
+              0.15572976394569057,
+              6.891578748970942
+            ]
+          },
+          {
+            "side": 1,
+            "contact": false,
+            "lift": 0,
+            "swing": 0,
+            "pitch": 0,
+            "local": [
+              0.22499999217689037,
+              0.09500000113621354,
+              0.20000000018626096
+            ],
+            "world": [
+              -97.65344382354502,
+              0.15500000113621354,
+              6.793375421999016
+            ]
+          }
+        ],
+        "body": {
+          "bob": 0,
+          "sway": 0,
+          "lean": 0
+        },
+        "rig": {
+          "body": "walking-body-pivot",
+          "head": "walking-head-counterbalance",
+          "robe": "walking-robe-pivot",
+          "arms": [
+            "walking-left-arm",
+            "walking-right-arm"
+          ],
+          "tail": "walking-tail-pivot"
+        },
+        "geometryAndPaintChanged": false
+      },
+      "after": {
+        "distance": 0.5599999999999454,
+        "phase": 0.6493939393939063,
+        "weight": 1,
+        "moving": true,
+        "frames": 4,
+        "strideLength": 1.65,
+        "lift": 0.22,
+        "lockFeet": true,
+        "feet": [
+          {
+            "side": -1,
+            "contact": false,
+            "lift": 0.012738110479084491,
+            "swing": -0.5319094883948032,
+            "pitch": -0.029223623242141828,
+            "local": [
+              -0.22702650975310767,
+              0.10894398816628105,
+              -0.33190948820853805
+            ],
+            "world": [
+              -98.18549078014077,
+              0.20894398816628107,
+              6.369950254365604
+            ]
+          },
+          {
+            "side": 1,
+            "contact": true,
+            "lift": 0,
+            "swing": 0.2650000000000545,
+            "pitch": 0,
+            "local": [
+              0.22499999217689215,
+              0.09500000113621355,
+              0.4650000001863219
+            ],
+            "world": [
+              -98.89953340882319,
+              0.19500000113621357,
+              6.944002356151795
+            ]
+          }
+        ],
+        "body": {
+          "bob": 0.03516088283009198,
+          "sway": -0.018555775621057542,
+          "lean": 0.032
+        },
+        "rig": {
+          "body": "walking-body-pivot",
+          "head": "walking-head-counterbalance",
+          "robe": "walking-robe-pivot",
+          "arms": [
+            "walking-left-arm",
+            "walking-right-arm"
+          ],
+          "tail": "walking-tail-pivot"
+        },
+        "geometryAndPaintChanged": false
+      }
+    },
+    {
+      "name": "original-reading-lock-separate-from-public-dock",
+      "access": {
+        "id": "faculties_overview",
+        "known": true,
+        "canStart": false,
+        "canReview": false,
+        "canRead": false,
+        "canComplete": false,
+        "isCurrent": false,
+        "status": "locked",
+        "hasBookmark": false,
+        "resumePosition": null,
+        "totalSteps": 75,
+        "landmarkId": "faculties_overview",
+        "bookId": "five-roots-powers",
+        "knownLandmark": true,
+        "canEnter": false,
+        "fogged": true,
+        "revealed": true
+      }
+    },
+    {
+      "name": "original-auto-next-faculties_overview",
+      "position": {
+        "x": -97.91666666666667,
+        "z": 6.6472975954370845,
+        "y": 0.06,
+        "height": 0
+      },
+      "route": {
+        "seconds": 4.684143102232066,
+        "regionPath": [
+          "northsea"
+        ]
+      }
+    },
+    {
+      "name": "original-auto-next-awakening_overview",
+      "position": {
+        "x": -46.90484505513925,
+        "z": -27.452030904346813,
+        "y": 0.7250000000000001,
+        "height": 0
+      },
+      "route": {
+        "seconds": 10.369393036560702,
+        "regionPath": [
+          "northsea"
+        ]
+      }
+    },
+    {
+      "name": "phone-3d-boat-full-bounds",
+      "view": {
+        "x": -21.325000000000045,
+        "y": -1055.5400000000002,
+        "width": 390,
+        "height": 844,
+        "scale": 1.35
+      },
+      "bounds": {
+        "left": 180.10423725135303,
+        "right": 278.78586696023757,
+        "top": 663.7583476021451,
+        "bottom": 817.7849541126333,
+        "foot": {
+          "x": 231.79999999999998,
+          "y": 766.96
+        },
+        "insideViewport": true
+      }
+    },
+    {
+      "name": "phone-overview-horizontal-scroll",
+      "overview": {
+        "clientWidth": 330,
+        "scrollWidth": 1100
+      }
+    },
+    {
+      "name": "phone-snow-camp-auto-arrival",
+      "view": {
+        "x": -3347.7830202134887,
+        "y": 0,
+        "width": 390,
+        "height": 844,
+        "scale": 1.35
+      },
+      "position": {
+        "x": -46.90484505513924,
+        "z": -27.452030904346813,
+        "y": 0.7250000000000001,
+        "height": 0
+      }
+    },
+    {
+      "name": "original-entry-dialogue-five-roots-powers",
+      "scene": "five-roots-powers.enter.01",
+      "path": "/game/"
+    },
+    {
+      "name": "original-entry-dialogue-seven-factors",
+      "scene": "seven-factors.enter.01",
+      "path": "/game/"
+    },
+    {
+      "name": "37port-choice-to-northsea",
+      "url": "http://127.0.0.1:3041/game25D/northsea/?v=northern-sea-row-2"
+    },
+    {
+      "name": "northsea-return-to-37port",
+      "url": "http://127.0.0.1:3041/game25D/fjord/?v=northern-sea-row-2",
+      "position": {
+        "x": -14.895833333333334,
+        "z": -16.31381036301865,
+        "y": 0.29583333372360826,
+        "height": 0.3999999995553138,
+        "converged": true
+      }
+    },
+    {
+      "name": "return-城池",
+      "path": "/play/city/",
+      "back": "http://127.0.0.1:3041/game25D/northsea/?v=northern-sea-row-2&landmark=awakening_overview",
+      "position": {
+        "x": -46.875,
+        "z": -27.485614291088307,
+        "y": 0.7250000000000001,
+        "height": 0
+      }
+    },
+    {
+      "name": "return-書架",
+      "path": "/play/visual-v2/shelf.html",
+      "back": "http://127.0.0.1:3041/game25D/northsea/?v=northern-sea-row-2&landmark=awakening_overview",
+      "position": {
+        "x": -46.875,
+        "z": -27.485614291088307,
+        "y": 0.7250000000000001,
+        "height": 0
+      }
+    }
+  ],
+  "errors": [],
+  "http": [],
+  "screenshots": [
+    "/workspace/artifacts/sutrazen-northsea-row2/browser/sea-entry-ipad.png",
+    "/workspace/artifacts/sutrazen-northsea-row2/browser/sea-entry-phone-early.png",
+    "/workspace/artifacts/sutrazen-northsea-row2/browser/horizontal-overview-ipad.png",
+    "/workspace/artifacts/sutrazen-northsea-row2/browser/heading-north.png",
+    "/workspace/artifacts/sutrazen-northsea-row2/browser/heading-northeast.png",
+    "/workspace/artifacts/sutrazen-northsea-row2/browser/heading-east.png",
+    "/workspace/artifacts/sutrazen-northsea-row2/browser/heading-southeast.png",
+    "/workspace/artifacts/sutrazen-northsea-row2/browser/heading-south.png",
+    "/workspace/artifacts/sutrazen-northsea-row2/browser/heading-southwest.png",
+    "/workspace/artifacts/sutrazen-northsea-row2/browser/heading-west.png",
+    "/workspace/artifacts/sutrazen-northsea-row2/browser/heading-northwest.png",
+    "/workspace/artifacts/sutrazen-northsea-row2/browser/land-faith.png",
+    "/workspace/artifacts/sutrazen-northsea-row2/browser/land-mindfulness.png",
+    "/workspace/artifacts/sutrazen-northsea-row2/browser/land-energy.png",
+    "/workspace/artifacts/sutrazen-northsea-row2/browser/land-concentration.png",
+    "/workspace/artifacts/sutrazen-northsea-row2/browser/land-wisdom.png",
+    "/workspace/artifacts/sutrazen-northsea-row2/browser/land-snow.png",
+    "/workspace/artifacts/sutrazen-northsea-row2/browser/auto-faculties_overview.png",
+    "/workspace/artifacts/sutrazen-northsea-row2/browser/auto-awakening_overview.png",
+    "/workspace/artifacts/sutrazen-northsea-row2/browser/sea-entry-phone.png",
+    "/workspace/artifacts/sutrazen-northsea-row2/browser/horizontal-overview-phone.png",
+    "/workspace/artifacts/sutrazen-northsea-row2/browser/snow-camp-phone.png",
+    "/workspace/artifacts/sutrazen-northsea-row2/browser/original-entry-five-roots-powers.png",
+    "/workspace/artifacts/sutrazen-northsea-row2/browser/original-entry-seven-factors.png"
+  ],
+  "sourceSHA256": {
+    "game25D/northsea/README.md": "8e7a7d2d0a2743d5d6679d4d5d48b7a2231cbef83211232be53bfc82dbdf6803",
+    "game25D/northsea/boat-model.js": "557b677044e4c8e739d194739f428887b2be1d6f108252ec853dbbb64257958c",
+    "game25D/northsea/chart-art.css": "af90a26d63a046a7e8566a073313d1a99f2cacc284485e74a6e8b05f2bce80c0",
+    "game25D/northsea/chart-art.js": "85203649719eaa0d7238ad0b645427e92f0f7f5355a406efbb3d5d4fbfefa44e",
+    "game25D/northsea/geography.js": "7f43bf42348d536fc0541f6fa37a489ed9876d25b825ef41d59407cc2c918638",
+    "game25D/northsea/index.html": "ca961256f6f4e45c2803a91c6ed365181a8fd1e9c45a70ae4ffe46e0be157033",
+    "game25D/northsea/layout.js": "5ac43a658e32ac3740f52c77aeb77586672a9bddffe7c4689b5ee7d167ce1d34",
+    "game25D/northsea/navigation.js": "76eaa6fb6a6f0bc9dd9f6a956d607693a01ba624f12ce0df193d461c9aefbc25",
+    "game25D/northsea/northsea.css": "fbc1fbb975c4fa71a2d4ff147babf65ca77593de34d2ab71a9d2967a97267726",
+    "game25D/northsea/northsea.js": "2715f76be741bcec7ab1b340ebb725374164c53fcea400947901b8a54ff5fe60",
+    "game25D/northsea/occlusion.js": "d316d14af2cf0df186d5f323b8d1a6556e4ec214187d1ba505402b40183e6509",
+    "game25D/northsea/position-migration.js": "0105471a24acaf746debc4cf13e7fe94f86763dba0521ac23b4a505e0091174b",
+    "game25D/northsea/routes.js": "903433d81027b5981db9a602c765d36880771709b4e6d398dd2e26c07bd510e7",
+    "game25D/northsea/terrain.js": "86a1e379aa2715e3e5629caa9f9abcd3fe85b5522c343d381b7022b725e6c2dc",
+    "game25D/northsea/traveller.js": "bc8ff9380dfd8332c10dc01cf4394dbd583be4d94e1fa8769f2a23c64faa2970",
+    "game25D/northsea/water-layout.js": "7e963fdef722de3e487c4284275f15e3aafd35083e5a42e38ef7afd7f72dc695",
+    "game25D/northsea/assets/northern-coast-tile.png": "f2f9aed5f9a4ce4a46c82881bbb11423ea54398458dda21a97dd70fbe240d1e4",
+    "game25D/northsea/assets/northern-coast-tile.prompt.txt": "15c25e28dc10a281e429902ded007eab27c4dd8d40788d444139a184009ab227",
+    "game25D/northsea/assets/northern-coast-tile.provenance.json": "2e491b316552a6b085c1e2ef42a5c50e8ce0ad2b2e05069e1ad464abf5feb502",
+    "game25D/northsea/assets/northsea-region.png": "69270859867f6c5b09cb2b69874b4ad1717eee5198e12cdc294d9adedd86ba17",
+    "game25D/northsea/assets/northsea-region.prompt.txt": "f3ea5c44f06aa0195259353c14e69887837c70d5a1e4da042f10bc4c35c8e937",
+    "game25D/northsea/assets/northsea-region.provenance.json": "9c57198abc5bb78a57ae4cea5e37a91f297bd1f9073d398fc407a6db22d95c23",
+    "game25D/northsea/assets/ocean-water-tile.png": "30ac43b0dff2e7c9c1ec419f140ae005bdfbd834261a750f4d8130db8db627b9",
+    "game25D/northsea/assets/ocean-water-tile.prompt.txt": "42a121537857fde5473347b67e906c6635fdfca307b299a93aee94d2cf1e6fbd",
+    "game25D/northsea/assets/ocean-water-tile.provenance.json": "ef9f462a8e9ac7510df1fcadff44860d073dd0c2cf5b61e68c4290082c5a1508",
+    "game25D/painted-traveller.js": "af91d9f9eb40acc2b13cba770679fd623d3a5c3cfb7ca25de66c081f141d0cee",
+    "game25D/region-scene.js": "3f65d37f2965f2884212ac81e016a6cfd04feb4eb7e695b4080e292438c18ee6",
+    "game25D/regions.js": "65f98ef25dd708e39e66547be36be9607479f5f016e4123116f1370e781e1b1a",
+    "game25D/region-fast-travel.js": "82d5b1e8864cc57e214cfe22105c55dc1c359e6fd21b8f7f34de465b8480d2b6"
+  },
+  "sourceStable": false
+}

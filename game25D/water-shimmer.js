@@ -1,4 +1,4 @@
-import {NORTHSEA_WATER_LAYOUT} from './northsea/water-layout.js?v=northern-sea-1';
+import {NORTHSEA_WATER_LAYOUT} from './northsea/water-layout.js?v=northern-sea-row-2';
 // Soft, visible water highlights on the three regional paintings. No scene,
 // animation loop, timers, reading state or save writes are created here.
 const STYLE_URL=new URL('./water-shimmer.css?v=effort-plains-1',import.meta.url).href;

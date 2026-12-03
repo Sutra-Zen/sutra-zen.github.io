@@ -1,0 +1,20 @@
+{
+  "dateTaipei": "2026-12-03",
+  "tool": "image_gen.imagegen",
+  "operation": "Generate native repeatable painted ocean-water material for wide North Sea chart",
+  "nativeSize": [
+    1254,
+    1254
+  ],
+  "bytes": 2072585,
+  "sha256": "30ac43b0dff2e7c9c1ec419f140ae005bdfbd834261a750f4d8130db8db627b9",
+  "generatedOriginal": "/workspace/generated_images/exec-d61d878f-94b6-4c70-95ba-1e5302c4a053.png",
+  "reference": {
+    "path": "/workspace/sutrazen-map/game25D/northsea/assets/northsea-region.png",
+    "sha256": "69270859867f6c5b09cb2b69874b4ad1717eee5198e12cdc294d9adedd86ba17"
+  },
+  "prompt": "ocean-water-tile.prompt.txt",
+  "transparentBackground": false,
+  "noRasterResizeOrEditing": true,
+  "usage": "Game background material, native resolution retained; CSS repetition by chart renderer, no claim of a 6000-pixel generated panorama."
+}

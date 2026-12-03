@@ -1,0 +1,17 @@
+{
+  "dateTaipei": "2026-12-03",
+  "tool": "image_gen.imagegen",
+  "nativeSize": [
+    2172,
+    724
+  ],
+  "bytes": 1697670,
+  "sha256": "f2f9aed5f9a4ce4a46c82881bbb11423ea54398458dda21a97dd70fbe240d1e4",
+  "generatedOriginal": "/workspace/generated_images/exec-00c6cfb7-15a0-4d8a-886d-6f5f48e89a87.png",
+  "reference": "northsea-region.png",
+  "referenceSHA256": "69270859867f6c5b09cb2b69874b4ad1717eee5198e12cdc294d9adedd86ba17",
+  "transparentBackground": true,
+  "prompt": "northern-coast-tile.prompt.txt",
+  "operation": "New native transparent low-coast tile for repeated chart display; no raster resize, crop or compositing",
+  "scopeNote": "Low coast only; the original unique mountain groups and single camp are separate display layers. Native source unchanged."
+}

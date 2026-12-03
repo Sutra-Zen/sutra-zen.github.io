@@ -1,0 +1,641 @@
+{
+  "result": "pass",
+  "scope": "Local software Chromium, trusted keyboard/CDP touch, viewport emulation; not physical Safari/PWA or production interaction.",
+  "fixtureNotice": "Temporary isolated context seeded with original validated progress prefixes and authored seen IDs. No product tick API, internal teleport, renderer replacement or progress grants.",
+  "cases": [
+    {
+      "name": "cold-alpha-retouch-energy",
+      "position": {
+        "x": 0.052083333333333336,
+        "z": 0.19220065269240463,
+        "y": 0.45,
+        "height": 0
+      },
+      "maskCacheCount": 5,
+      "artwork": {
+        "version": "northern-sea-row-2",
+        "kind": "native painted fragments on a wider horizontal chart",
+        "nativeChart": {
+          "width": 6000,
+          "height": 1200
+        },
+        "sourceArtwork": {
+          "width": 1672,
+          "height": 941
+        },
+        "logicalScale": 1.25,
+        "islandsPerCopy": 5,
+        "copies": 2,
+        "components": [
+          {
+            "id": "faith",
+            "center": {
+              "x": 1100,
+              "y": 600
+            },
+            "offset": {
+              "x": 786,
+              "y": 146.5
+            },
+            "sourceSize": {
+              "width": 1672,
+              "height": 941
+            },
+            "sourceBounds": {
+              "left": 150,
+              "right": 478,
+              "top": 328,
+              "bottom": 579
+            },
+            "visualBounds": {
+              "left": 144,
+              "right": 494,
+              "top": 319,
+              "bottom": 595
+            },
+            "worldVisualBounds": {
+              "left": 930,
+              "right": 1280,
+              "top": 465.5,
+              "bottom": 741.5
+            }
+          },
+          {
+            "id": "mindfulness",
+            "center": {
+              "x": 2100,
+              "y": 600
+            },
+            "offset": {
+              "x": 1605.5,
+              "y": -103
+            },
+            "sourceSize": {
+              "width": 1672,
+              "height": 941
+            },
+            "sourceBounds": {
+              "left": 240,
+              "right": 749,
+              "top": 567,
+              "bottom": 839
+            },
+            "visualBounds": {
+              "left": 229,
+              "right": 763,
+              "top": 560,
+              "bottom": 855
+            },
+            "worldVisualBounds": {
+              "left": 1834.5,
+              "right": 2368.5,
+              "top": 457,
+              "bottom": 752
+            }
+          },
+          {
+            "id": "energy",
+            "center": {
+              "x": 3100,
+              "y": 600
+            },
+            "offset": {
+              "x": 2288,
+              "y": 154.5
+            },
+            "sourceSize": {
+              "width": 1672,
+              "height": 941
+            },
+            "sourceBounds": {
+              "left": 558,
+              "right": 1066,
+              "top": 331,
+              "bottom": 560
+            },
+            "visualBounds": {
+              "left": 545,
+              "right": 1084,
+              "top": 326,
+              "bottom": 575
+            },
+            "worldVisualBounds": {
+              "left": 2833,
+              "right": 3372,
+              "top": 480.5,
+              "bottom": 729.5
+            }
+          },
+          {
+            "id": "concentration",
+            "center": {
+              "x": 4100,
+              "y": 600
+            },
+            "offset": {
+              "x": 3005.5,
+              "y": -97
+            },
+            "sourceSize": {
+              "width": 1672,
+              "height": 941
+            },
+            "sourceBounds": {
+              "left": 795,
+              "right": 1394,
+              "top": 533,
+              "bottom": 861
+            },
+            "visualBounds": {
+              "left": 779,
+              "right": 1422,
+              "top": 509,
+              "bottom": 879
+            },
+            "worldVisualBounds": {
+              "left": 3784.5,
+              "right": 4427.5,
+              "top": 412,
+              "bottom": 782
+            }
+          },
+          {
+            "id": "wisdom",
+            "center": {
+              "x": 5100,
+              "y": 600
+            },
+            "offset": {
+              "x": 3677.5,
+              "y": 133.5
+            },
+            "sourceSize": {
+              "width": 1672,
+              "height": 941
+            },
+            "sourceBounds": {
+              "left": 1193,
+              "right": 1652,
+              "top": 322,
+              "bottom": 611
+            },
+            "visualBounds": {
+              "left": 1175,
+              "right": 1662,
+              "top": 306,
+              "bottom": 628
+            },
+            "worldVisualBounds": {
+              "left": 4852.5,
+              "right": 5339.5,
+              "top": 439.5,
+              "bottom": 761.5
+            }
+          }
+        ],
+        "snowGroups": [
+          {
+            "id": "mindfulness",
+            "offset": {
+              "x": 1555,
+              "y": 0
+            },
+            "camp": true,
+            "window": {
+              "left": 0,
+              "right": 750,
+              "fadeLeft": 60,
+              "fadeRight": 80
+            }
+          },
+          {
+            "id": "effort",
+            "offset": {
+              "x": 2300,
+              "y": 0
+            },
+            "camp": false,
+            "window": {
+              "left": 730,
+              "right": 930,
+              "fadeLeft": 18,
+              "fadeRight": 24
+            }
+          },
+          {
+            "id": "calm-four",
+            "offset": {
+              "x": 3000,
+              "y": 0
+            },
+            "camp": false,
+            "window": {
+              "left": 930,
+              "right": 1320,
+              "fadeLeft": 20,
+              "fadeRight": 30
+            }
+          },
+          {
+            "id": "discrimination",
+            "offset": {
+              "x": 3670,
+              "y": 0
+            },
+            "camp": false,
+            "window": {
+              "left": 1320,
+              "right": 1671,
+              "fadeLeft": 28,
+              "fadeRight": 48
+            }
+          }
+        ],
+        "campCopies": 2,
+        "campNaturalAlpha": true,
+        "snowArtwork": {
+          "width": 1671,
+          "height": 941,
+          "uniformScale": 1,
+          "registration": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "islandHaloAlphaEdge": 9,
+        "islandInteriorsRetainCrispMask": true,
+        "campDockRetainsCrispMask": true,
+        "assets": [
+          {
+            "url": "http://127.0.0.1:3041/game25D/northsea/assets/northsea-region.png",
+            "width": 1672,
+            "height": 941
+          },
+          {
+            "url": "http://127.0.0.1:3041/game25D/northsea/assets/ocean-water-tile.png",
+            "width": 1254,
+            "height": 1254
+          },
+          {
+            "url": "http://127.0.0.1:3041/game25D/northsea/assets/northern-coast-tile.png",
+            "width": 2172,
+            "height": 724
+          },
+          {
+            "url": "http://127.0.0.1:3041/game25D/northsea/assets/northern-peaks-cutout.png",
+            "width": 1671,
+            "height": 941
+          }
+        ],
+        "originalArtworkNotResampled": true,
+        "maskBackend": "prepared-png-alpha",
+        "maskCacheCount": 5,
+        "alphaMaskRender": {
+          "source": "runtime SVG vector alpha only",
+          "format": "PNG",
+          "nativeSize": {
+            "width": 1672,
+            "height": 941
+          },
+          "cacheCount": 5,
+          "canvasAppended": false,
+          "perFrameWork": false
+        },
+        "disposed": false
+      }
+    },
+    {
+      "name": "cold-alpha-retouch-wisdom",
+      "position": {
+        "x": 110.96354166666667,
+        "z": -3.0772167297235176,
+        "y": 1.600000000000001,
+        "height": 0
+      },
+      "maskCacheCount": 5,
+      "artwork": {
+        "version": "northern-sea-row-2",
+        "kind": "native painted fragments on a wider horizontal chart",
+        "nativeChart": {
+          "width": 6000,
+          "height": 1200
+        },
+        "sourceArtwork": {
+          "width": 1672,
+          "height": 941
+        },
+        "logicalScale": 1.25,
+        "islandsPerCopy": 5,
+        "copies": 2,
+        "components": [
+          {
+            "id": "faith",
+            "center": {
+              "x": 1100,
+              "y": 600
+            },
+            "offset": {
+              "x": 786,
+              "y": 146.5
+            },
+            "sourceSize": {
+              "width": 1672,
+              "height": 941
+            },
+            "sourceBounds": {
+              "left": 150,
+              "right": 478,
+              "top": 328,
+              "bottom": 579
+            },
+            "visualBounds": {
+              "left": 144,
+              "right": 494,
+              "top": 319,
+              "bottom": 595
+            },
+            "worldVisualBounds": {
+              "left": 930,
+              "right": 1280,
+              "top": 465.5,
+              "bottom": 741.5
+            }
+          },
+          {
+            "id": "mindfulness",
+            "center": {
+              "x": 2100,
+              "y": 600
+            },
+            "offset": {
+              "x": 1605.5,
+              "y": -103
+            },
+            "sourceSize": {
+              "width": 1672,
+              "height": 941
+            },
+            "sourceBounds": {
+              "left": 240,
+              "right": 749,
+              "top": 567,
+              "bottom": 839
+            },
+            "visualBounds": {
+              "left": 229,
+              "right": 763,
+              "top": 560,
+              "bottom": 855
+            },
+            "worldVisualBounds": {
+              "left": 1834.5,
+              "right": 2368.5,
+              "top": 457,
+              "bottom": 752
+            }
+          },
+          {
+            "id": "energy",
+            "center": {
+              "x": 3100,
+              "y": 600
+            },
+            "offset": {
+              "x": 2288,
+              "y": 154.5
+            },
+            "sourceSize": {
+              "width": 1672,
+              "height": 941
+            },
+            "sourceBounds": {
+              "left": 558,
+              "right": 1066,
+              "top": 331,
+              "bottom": 560
+            },
+            "visualBounds": {
+              "left": 545,
+              "right": 1084,
+              "top": 326,
+              "bottom": 575
+            },
+            "worldVisualBounds": {
+              "left": 2833,
+              "right": 3372,
+              "top": 480.5,
+              "bottom": 729.5
+            }
+          },
+          {
+            "id": "concentration",
+            "center": {
+              "x": 4100,
+              "y": 600
+            },
+            "offset": {
+              "x": 3005.5,
+              "y": -97
+            },
+            "sourceSize": {
+              "width": 1672,
+              "height": 941
+            },
+            "sourceBounds": {
+              "left": 795,
+              "right": 1394,
+              "top": 533,
+              "bottom": 861
+            },
+            "visualBounds": {
+              "left": 779,
+              "right": 1422,
+              "top": 509,
+              "bottom": 879
+            },
+            "worldVisualBounds": {
+              "left": 3784.5,
+              "right": 4427.5,
+              "top": 412,
+              "bottom": 782
+            }
+          },
+          {
+            "id": "wisdom",
+            "center": {
+              "x": 5100,
+              "y": 600
+            },
+            "offset": {
+              "x": 3677.5,
+              "y": 133.5
+            },
+            "sourceSize": {
+              "width": 1672,
+              "height": 941
+            },
+            "sourceBounds": {
+              "left": 1193,
+              "right": 1652,
+              "top": 322,
+              "bottom": 611
+            },
+            "visualBounds": {
+              "left": 1175,
+              "right": 1662,
+              "top": 306,
+              "bottom": 628
+            },
+            "worldVisualBounds": {
+              "left": 4852.5,
+              "right": 5339.5,
+              "top": 439.5,
+              "bottom": 761.5
+            }
+          }
+        ],
+        "snowGroups": [
+          {
+            "id": "mindfulness",
+            "offset": {
+              "x": 1555,
+              "y": 0
+            },
+            "camp": true,
+            "window": {
+              "left": 0,
+              "right": 750,
+              "fadeLeft": 60,
+              "fadeRight": 80
+            }
+          },
+          {
+            "id": "effort",
+            "offset": {
+              "x": 2300,
+              "y": 0
+            },
+            "camp": false,
+            "window": {
+              "left": 730,
+              "right": 930,
+              "fadeLeft": 18,
+              "fadeRight": 24
+            }
+          },
+          {
+            "id": "calm-four",
+            "offset": {
+              "x": 3000,
+              "y": 0
+            },
+            "camp": false,
+            "window": {
+              "left": 930,
+              "right": 1320,
+              "fadeLeft": 20,
+              "fadeRight": 30
+            }
+          },
+          {
+            "id": "discrimination",
+            "offset": {
+              "x": 3670,
+              "y": 0
+            },
+            "camp": false,
+            "window": {
+              "left": 1320,
+              "right": 1671,
+              "fadeLeft": 28,
+              "fadeRight": 48
+            }
+          }
+        ],
+        "campCopies": 2,
+        "campNaturalAlpha": true,
+        "snowArtwork": {
+          "width": 1671,
+          "height": 941,
+          "uniformScale": 1,
+          "registration": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "islandHaloAlphaEdge": 9,
+        "islandInteriorsRetainCrispMask": true,
+        "campDockRetainsCrispMask": true,
+        "assets": [
+          {
+            "url": "http://127.0.0.1:3041/game25D/northsea/assets/northsea-region.png",
+            "width": 1672,
+            "height": 941
+          },
+          {
+            "url": "http://127.0.0.1:3041/game25D/northsea/assets/ocean-water-tile.png",
+            "width": 1254,
+            "height": 1254
+          },
+          {
+            "url": "http://127.0.0.1:3041/game25D/northsea/assets/northern-coast-tile.png",
+            "width": 2172,
+            "height": 724
+          },
+          {
+            "url": "http://127.0.0.1:3041/game25D/northsea/assets/northern-peaks-cutout.png",
+            "width": 1671,
+            "height": 941
+          }
+        ],
+        "originalArtworkNotResampled": true,
+        "maskBackend": "prepared-png-alpha",
+        "maskCacheCount": 5,
+        "alphaMaskRender": {
+          "source": "runtime SVG vector alpha only",
+          "format": "PNG",
+          "nativeSize": {
+            "width": 1672,
+            "height": 941
+          },
+          "cacheCount": 5,
+          "canvasAppended": false,
+          "perFrameWork": false
+        },
+        "disposed": false
+      }
+    }
+  ],
+  "errors": [],
+  "http": [],
+  "screenshots": [
+    "/workspace/artifacts/sutrazen-northsea-row2/browser-retouch/energy-near-retouch.png",
+    "/workspace/artifacts/sutrazen-northsea-row2/browser-retouch/wisdom-near-retouch.png"
+  ],
+  "sourceSHA256": {
+    "game25D/northsea/boat-model.js": "557b677044e4c8e739d194739f428887b2be1d6f108252ec853dbbb64257958c",
+    "game25D/northsea/chart-art.css": "af90a26d63a046a7e8566a073313d1a99f2cacc284485e74a6e8b05f2bce80c0",
+    "game25D/northsea/chart-art.js": "08d77f0aafa6897ced90d7dd89c901b0326815e902acd3f5cc2300f6eb57aaf7",
+    "game25D/northsea/geography.js": "7f43bf42348d536fc0541f6fa37a489ed9876d25b825ef41d59407cc2c918638",
+    "game25D/northsea/index.html": "ca961256f6f4e45c2803a91c6ed365181a8fd1e9c45a70ae4ffe46e0be157033",
+    "game25D/northsea/layout.js": "5ac43a658e32ac3740f52c77aeb77586672a9bddffe7c4689b5ee7d167ce1d34",
+    "game25D/northsea/navigation.js": "76eaa6fb6a6f0bc9dd9f6a956d607693a01ba624f12ce0df193d461c9aefbc25",
+    "game25D/northsea/northsea.css": "4b8209854eb31941dc9699158185bded89fc75e82a2c5a3001a5b2d46d19095e",
+    "game25D/northsea/northsea.js": "2715f76be741bcec7ab1b340ebb725374164c53fcea400947901b8a54ff5fe60",
+    "game25D/northsea/occlusion.js": "d316d14af2cf0df186d5f323b8d1a6556e4ec214187d1ba505402b40183e6509",
+    "game25D/northsea/position-migration.js": "0105471a24acaf746debc4cf13e7fe94f86763dba0521ac23b4a505e0091174b",
+    "game25D/northsea/routes.js": "903433d81027b5981db9a602c765d36880771709b4e6d398dd2e26c07bd510e7",
+    "game25D/northsea/terrain.js": "86a1e379aa2715e3e5629caa9f9abcd3fe85b5522c343d381b7022b725e6c2dc",
+    "game25D/northsea/traveller.js": "bc8ff9380dfd8332c10dc01cf4394dbd583be4d94e1fa8769f2a23c64faa2970",
+    "game25D/northsea/water-layout.js": "7e963fdef722de3e487c4284275f15e3aafd35083e5a42e38ef7afd7f72dc695",
+    "game25D/northsea/assets/northern-coast-tile.png": "f2f9aed5f9a4ce4a46c82881bbb11423ea54398458dda21a97dd70fbe240d1e4",
+    "game25D/northsea/assets/northern-peaks-cutout.png": "e5475d489b2123bcc9b830a3c07947acdd9fd3f11112ec9b55b022415f83b204",
+    "game25D/northsea/assets/northsea-region.png": "69270859867f6c5b09cb2b69874b4ad1717eee5198e12cdc294d9adedd86ba17",
+    "game25D/northsea/assets/ocean-water-tile.png": "30ac43b0dff2e7c9c1ec419f140ae005bdfbd834261a750f4d8130db8db627b9",
+    "game25D/painted-traveller.js": "af91d9f9eb40acc2b13cba770679fd623d3a5c3cfb7ca25de66c081f141d0cee",
+    "game25D/region-scene.js": "f0ac73cad02002c5c8c3b9071a29ed959d17be54a936ac837c5048c89f9a32de",
+    "game25D/regions.js": "65f98ef25dd708e39e66547be36be9607479f5f016e4123116f1370e781e1b1a",
+    "game25D/region-fast-travel.js": "82d5b1e8864cc57e214cfe22105c55dc1c359e6fd21b8f7f34de465b8480d2b6"
+  },
+  "sourceStable": true
+}
