@@ -1,0 +1,33 @@
+{
+  "asset": "northern-ground-coast.png",
+  "source": "/workspace/generated_images/exec-4373006e-22e2-45c0-82df-cac80d1496bf.png",
+  "method": "Native imagegen edit; byte-for-byte copy; no raster resize, crop, compositing or post-generation image editing.",
+  "generatedDate": "2026-12-03",
+  "nativeWidth": 2172,
+  "nativeHeight": 724,
+  "bytes": 1787246,
+  "sha256": "a7c90115418ce93490b0c9274dd8f6ca6bfded7523b17742fd1a2391c0263098",
+  "prompt": "northern-ground-coast.prompt.txt",
+  "transparentBackground": true,
+  "references": [
+    {
+      "path": "game25D/northsea/assets/northern-coast-tile.png",
+      "sha256": "f2f9aed5f9a4ce4a46c82881bbb11423ea54398458dda21a97dd70fbe240d1e4"
+    }
+  ],
+  "alphaEvidence": {
+    "transparentPixels": 782962,
+    "opaquePixels": 31,
+    "partialPixels": 789535,
+    "topEdgeAlphaExtrema": [
+      228,
+      252
+    ],
+    "bottomEdgeAlphaExtrema": [
+      0,
+      0
+    ]
+  },
+  "visualInspection": "Viewed native image: former entire sky band is now blue-white snow ground seen from above; no pink sky, sun, clouds or horizon. Existing snowy coastal pines/boulders are retained in corresponding coastal positions, but not asserted pixel-identical. Jagged lower coastline has real alpha, all bottom-edge alpha0. Top snow edge has soft alpha228–252, not empty transparency.",
+  "integrationNotes": "Continuous-world-only coastal ground asset. Standalone original remains byte-identical. Native2172x724 wide composition retained. Soft top edge should overlay snow ground if upper backing is required. Final world tiling join still needs in-scene verification."
+}

@@ -11,7 +11,7 @@ import {getLiveWorldProgress} from './progression.js?v=painted-world-1';
 import {WORLD25D_MANIFEST as manifest} from './manifest.js?v=painted-world-1';
 import {createWorldPainter} from './painter.js?v=wisdom-traversal-2';
 import {getWisdomEntryURL,selectWisdomEntry} from '../wisdom/routes.js?v=peninsula-journey-1';
-import {REGIONAL_LANDMARKS,getWorldRegionRedirect,getRegionURL} from '../regions.js?v=northern-sea-row-2';
+import {REGIONAL_LANDMARKS,getWorldRegionRedirect,getRegionURL} from '../regions.js?v=continuous-world-1';
 
 const $=s=>document.querySelector(s),stage=$('#world-stage'),host=$('#world-actor'),overview=$('#world-overview'),labels=$('#world-labels');
 const landmarkAccessCache=new Map();

@@ -1,5 +1,5 @@
 import {createPaintedTraveller} from '../painted-traveller.js?v=northern-sea-row-2';
-import {createNorthseaBoatModel} from './boat-model.js?v=northern-sea-row-2';
+import {createNorthseaBoatModel} from './boat-model.js?v=continuous-world-1';
 
 // Kept as the region controller's preparation contract. The boat is now local
 // geometry and shares the traveller renderer; there is no sprite to fetch.

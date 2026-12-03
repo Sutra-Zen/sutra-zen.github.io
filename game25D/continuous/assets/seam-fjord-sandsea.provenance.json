@@ -1,0 +1,33 @@
+{
+  "asset": "seam-fjord-sandsea.png",
+  "source": "/workspace/generated_images/exec-ab3f32fa-e4a0-4fb7-9950-8218c75b47b6.png",
+  "method": "Native imagegen transition composition using two inspected original regional paintings as references. Byte-for-byte copy; no post-generation raster edits, cropping or resizing.",
+  "generatedDate": "2026-12-03",
+  "nativeWidth": 1024,
+  "nativeHeight": 1536,
+  "bytes": 3936362,
+  "sha256": "78b72f48b6789fa6bbd6f0173feda7d48e6c0e6ce76c56715eeeddbc56ee8a76",
+  "prompt": "seam-fjord-sandsea.prompt.txt",
+  "references": [
+    {
+      "path": "/workspace/sutrazen-map/game25D/fjord/assets/fjord-region-connected.png",
+      "sha256": "5008f67ee576a5ce5a3aa70df752fca14fe1fcc8b9d9c8e6db9c3ba85f241dff"
+    },
+    {
+      "path": "/workspace/sutrazen-map/game25D/sandsea/assets/sand-sea-region.png",
+      "sha256": "164bd2b81cb61c4deb2a1852655bb174459b3dfdc817d17bf25c5ac894b03fa2"
+    }
+  ],
+  "requestedRoadCentreNativeY": 768,
+  "observedRoadBandApproxNativeY": [
+    665,
+    880
+  ],
+  "conservativeUnobstructedRoadBandNativeY": [
+    700,
+    820
+  ],
+  "suggestedRoadCentreNativeY": 760,
+  "visualInspection": "Viewed native portrait image. Horizontal road spans left/right edges. Left and right roadside ecosystems blend across connected land. No sky/horizon/buildings/landmarks/characters/UI. Fine verge foliage can approach outer road edges, so the central700–820 band is the conservative safe guide.",
+  "integrationNotes": "Uniform scale only. At .45 the guaranteed clear band is54logicalpx; use .65–.75 for78–90logicalpx safe lane if the collision corridor is that wide. Native full road visually spans roughly200px, but do not treat full requested band as proven obstacle-free. Place a large feathered landscape patch centered on the connector, not just a cut road rectangle. Verify actual scene art/floor alignment."
+}

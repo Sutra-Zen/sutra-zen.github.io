@@ -1,5 +1,5 @@
-import {startRegionScene} from '../region-scene.js?v=northern-sea-row-2';
-import {regionPortals,resolveRegionArrival,resolveRegionAutoDestination,rememberRegionVisit,REGION_WORLD_URL} from '../regions.js?v=northern-sea-row-2';
+import {startRegionScene} from '../region-scene.js?v=continuous-world-1';
+import {regionPortals,resolveRegionArrival,resolveRegionAutoDestination,rememberRegionVisit,REGION_WORLD_URL} from '../regions.js?v=continuous-world-1';
 import {SANDSEA_LANDMARKS,selectSandseaEntry} from './routes.js?v=peninsula-journey-1';
 import {SANDSEA_SCENE,createSandseaTerrain} from './terrain.js?v=peninsula-journey-1';
 import {SANDSEA_OCCLUDERS,occluderClipPath} from './occlusion.js?v=peninsula-journey-1';

@@ -1,0 +1,82 @@
+{
+  "dateUTC": "2026-12-03",
+  "tool": "image_gen.imagegen",
+  "asset": "Five widened rail-free wooden waterfall bridge decks, runtime registered narrow patches",
+  "operation": "Native imagegen file copied byte-for-byte. Runtime CSS uses nine separately registered affine bridge/landing patches only; no composited PNG, crop, image resize/upscale or overwrite of approved mother painting.",
+  "generatedOriginal": "/workspace/generated_images/exec-5726fc6d-0506-456c-b123-a3a63a957ca2.png",
+  "generatedOriginalRetained": true,
+  "nativeSize": [
+    1964,
+    801
+  ],
+  "mode": "RGB",
+  "bytes": 3389449,
+  "sha256": "73d2b72dba72f6d2025d98fc0f8aceb6c430b35d66aa5188d128e42e89445fdb",
+  "runtimeAsset": "/workspace/sutrazen-map/game25D/wisdom/assets/wisdom-wood-bridges-source.png",
+  "prompt": {
+    "path": "/workspace/sutrazen-map/game25D/wisdom/assets/wisdom-wood-bridges-source.prompt.txt",
+    "sha256": "28f6d9bb01b895813e632081f32f9e2290da433b8459b723976d07cb0d284edb"
+  },
+  "reference": {
+    "path": "/workspace/sutrazen-map/game25D/wisdom/assets/wisdom-capital-station-clear.png",
+    "nativeSize": [
+      1964,
+      801
+    ],
+    "sha256": "9bcce9a5e00e564f7d917a126f4180c5dc7358a591ab780397b9b1bb7c5867f2"
+  },
+  "registration": {
+    "module": "game25D/wisdom/bridge-art.js",
+    "pieces": 9,
+    "bridgePieces": 5,
+    "landingPieces": 4,
+    "method": "Three independently chosen source/target points per individual deck/landing, CSS affine transform. Unrelated source pixels clipped/masked at runtime.",
+    "nativeTargetDecks": [
+      [
+        348,
+        188,
+        425,
+        234
+      ],
+      [
+        478,
+        188,
+        554,
+        234
+      ],
+      [
+        598,
+        188,
+        675,
+        234
+      ],
+      [
+        699,
+        188,
+        781,
+        234
+      ],
+      [
+        805,
+        188,
+        880,
+        234
+      ]
+    ],
+    "mask": "CSS alpha feathers at individual piece boundaries; solid at the former rail/pier contours.",
+    "basePaintingChanged": false,
+    "decodedSourceShared": true,
+    "newRAF": 0,
+    "newRenderer": 0
+  },
+  "review": {
+    "firstFullCandidate": "Not used as replacement map: generation shifted unrelated vertical geometry. Only individual bridge/landing pixels are used.",
+    "secondFullCandidate": "/workspace/generated_images/exec-ba83336d-6f06-4f2a-a61b-2414a5bf5808.png; rejected because unrelated landmarks moved. Original retained.",
+    "sourceStripBrowser": "/workspace/artifacts/sutrazen-continuous-world/bridge/generated-bridge-strip-browser.png",
+    "registeredBridgeBrowser": "/workspace/artifacts/sutrazen-continuous-world/bridge/wooden-bridge-patch-strip-browser.png",
+    "geometry": "/workspace/artifacts/sutrazen-continuous-world/bridge/wide-bridge-geometry.json",
+    "limits": "Native patch imagery is optically reprojected to the approved original painting. This is not a pixel-exact full-map imagegen edit; initial broad bridge proof predates four stone-landing refinements; final in-game integration screenshot remains root QA responsibility."
+  },
+  "oldAssetsPreserved": true,
+  "publishedByThisAgent": false
+}

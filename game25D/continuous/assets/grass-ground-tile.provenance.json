@@ -1,0 +1,28 @@
+{
+  "asset": "grass-ground-tile.png",
+  "source": "/workspace/generated_images/exec-292ed50a-55ae-4037-ae56-99438c593cae.png",
+  "method": "Native imagegen generation; byte-for-byte copy; no raster resize, crop, compositing or post-generation image editing.",
+  "generatedDate": "2026-12-03",
+  "nativeWidth": 1254,
+  "nativeHeight": 1254,
+  "bytes": 3050046,
+  "sha256": "03a6b8e6e6ed185f7ff806f67495ec8b17c78df0f7313195247e3cb26c896aac",
+  "prompt": "grass-ground-tile.prompt.txt",
+  "transparentBackground": false,
+  "alphaEvidence": {
+    "transparentPixels": 0,
+    "opaquePixels": 1572516,
+    "partialPixels": 0,
+    "topEdgeAlphaExtrema": [
+      255,
+      255
+    ],
+    "bottomEdgeAlphaExtrema": [
+      255,
+      255
+    ]
+  },
+  "references": [],
+  "visualInspection": "Viewed native square: fine low meadow grass, creeping leaves, tiny flowers, no tall trees/landmarks/roads/water/sky. Distribution stays consistent to all edges; generation targets tileability, final repeated display still needs in-scene review.",
+  "integrationNotes": "Use uniform native texture scale under organic land mask, not as new walkable floor. Does not grant traversal outside original authored road geometry."
+}

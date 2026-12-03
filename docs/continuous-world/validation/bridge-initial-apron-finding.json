@@ -1,0 +1,24 @@
+{
+  "result": "fail",
+  "tests": [
+    {
+      "name": "five-flat-rail-free-decks-share-all-46-native-pixels-and-their-height",
+      "result": "pass"
+    },
+    {
+      "name": "full-foot-supported-across-both-bridge-margins-all-five-and-four-landings",
+      "result": "pass"
+    },
+    {
+      "name": "no-old-bridge-rail-pier-overlay-remains",
+      "result": "pass"
+    }
+  ],
+  "nativeDeckDepth": 46,
+  "oldNativeDeckDepth": 17,
+  "oldBaseArtUnchanged": true,
+  "scope": "Pure Node actual physics, full-foot geometry and route checks; not physical Safari.",
+  "fullWidthSamples": 655,
+  "remainingOccluders": 30,
+  "error": "AssertionError [ERR_ASSERTION]: lake-loop blocked 40 1 edge-or-wall\n    at file:///tmp/check-wisdom-wide-bridges.mjs:12:361\n    at check (file:///tmp/check-wisdom-wide-bridges.mjs:7:26)\n    at file:///tmp/check-wisdom-wide-bridges.mjs:12:1\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\n    at async node:internal/modules/esm/loader:647:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)"
+}

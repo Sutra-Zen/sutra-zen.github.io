@@ -1,0 +1,4903 @@
+{
+  "result": "fail",
+  "baseline": "d433ae2f843ed2bb6f03e4d6610f5eaad28e4df5",
+  "scope": "Actual authored geometry and original eligibility in Node. No DOM/GPU/physical Safari or rendered seam claim.",
+  "tests": [
+    {
+      "name": "original-fourteen-books-scripture-and-progress-source-stays-identical",
+      "result": "pass",
+      "evidence": {
+        "count": 311,
+        "baseline": "d433ae2f843ed2bb6f03e4d6610f5eaad28e4df5"
+      }
+    },
+    {
+      "name": "original-reading-prefixes-remain-read-only-and-not-geography-unlocks",
+      "result": "pass",
+      "evidence": {
+        "prefixes": 15,
+        "bookInstances": 210
+      }
+    },
+    {
+      "name": "seven-original-scale-modules-and-five-un-staggered-islands",
+      "result": "pass",
+      "evidence": {
+        "centers": [
+          {
+            "id": "faith",
+            "x": 1931.25,
+            "y": 750,
+            "pieceId": "faith"
+          },
+          {
+            "id": "mindfulness",
+            "x": 3633.75,
+            "y": 750,
+            "pieceId": "mindfulness"
+          },
+          {
+            "id": "energy",
+            "x": 5903.125,
+            "y": 750,
+            "pieceId": "energy"
+          },
+          {
+            "id": "concentration",
+            "x": 8172.5,
+            "y": 750,
+            "pieceId": "concentration"
+          },
+          {
+            "id": "wisdom",
+            "x": 10625,
+            "y": 750,
+            "pieceId": "wisdom"
+          }
+        ],
+        "pieces": 15,
+        "worldSize": [
+          11920,
+          5100
+        ]
+      }
+    },
+    {
+      "name": "same-real-boat-has-no-wake-and-retains-a-solid-turning-hull",
+      "result": "pass",
+      "evidence": {
+        "parts": [
+          {
+            "name": "solid rounded wood hull",
+            "vertices": 96,
+            "transparent": false
+          },
+          {
+            "name": "teal curved gunwale",
+            "vertices": 203,
+            "transparent": false
+          },
+          {
+            "name": "teal curved gunwale",
+            "vertices": 203,
+            "transparent": false
+          },
+          {
+            "name": "stern transom",
+            "vertices": 24,
+            "transparent": false
+          },
+          {
+            "name": "stern seat",
+            "vertices": 24,
+            "transparent": false
+          },
+          {
+            "name": "passenger seat",
+            "vertices": 24,
+            "transparent": false
+          },
+          {
+            "name": "bow seat",
+            "vertices": 24,
+            "transparent": false
+          },
+          {
+            "name": "quiet deck plank seam",
+            "vertices": 24,
+            "transparent": false
+          },
+          {
+            "name": "quiet deck plank seam",
+            "vertices": 24,
+            "transparent": false
+          },
+          {
+            "name": "quiet deck plank seam",
+            "vertices": 24,
+            "transparent": false
+          },
+          {
+            "name": "folded cream travel cloth",
+            "vertices": 24,
+            "transparent": false
+          }
+        ],
+        "headings": [
+          {
+            "angle": 0,
+            "forward": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "angle": 0.7853981633974483,
+            "forward": [
+              0.7071067811865476,
+              0,
+              0.7071067811865475
+            ]
+          },
+          {
+            "angle": 1.5707963267948966,
+            "forward": [
+              1,
+              0,
+              2.220446049250313e-16
+            ]
+          },
+          {
+            "angle": 2.356194490192345,
+            "forward": [
+              0.7071067811865477,
+              0,
+              -0.7071067811865475
+            ]
+          },
+          {
+            "angle": 3.141592653589793,
+            "forward": [
+              1.2246467991473532e-16,
+              0,
+              -1
+            ]
+          },
+          {
+            "angle": 3.9269908169872414,
+            "forward": [
+              -0.7071067811865475,
+              0,
+              -0.7071067811865475
+            ]
+          },
+          {
+            "angle": 4.71238898038469,
+            "forward": [
+              -1,
+              0,
+              -2.220446049250313e-16
+            ]
+          },
+          {
+            "angle": 5.497787143782138,
+            "forward": [
+              -0.7071067811865477,
+              0,
+              0.7071067811865474
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "both-fjord-ports-automatically-board-and-land-on-real-physical-steps",
+      "result": "pass",
+      "evidence": [
+        {
+          "id": "faith-ferry",
+          "reverse": false,
+          "steps": 35,
+          "changes": 1,
+          "error": 1.9860273225978185e-15
+        },
+        {
+          "id": "faith-ferry",
+          "reverse": true,
+          "steps": 34,
+          "changes": 1,
+          "error": 1.784146017590271e-15
+        },
+        {
+          "id": "harbor",
+          "reverse": false,
+          "steps": 39,
+          "changes": 1,
+          "error": 0
+        },
+        {
+          "id": "harbor",
+          "reverse": true,
+          "steps": 38,
+          "changes": 1,
+          "error": 0
+        }
+      ]
+    },
+    {
+      "name": "every-visible-seam-has-full-foot-bidirectional-physical-support",
+      "result": "pass",
+      "evidence": {
+        "connections": 12,
+        "directedLegs": 32
+      }
+    },
+    {
+      "name": "all-original-landmark-feet-survive-rigid-module-translation",
+      "result": "pass",
+      "evidence": {
+        "count": 27
+      }
+    },
+    {
+      "name": "all-fourteen-primary-chapters-have-real-continuous-walk-or-sail-plans",
+      "result": "pass",
+      "evidence": {
+        "books": 14,
+        "steps": 9773
+      }
+    },
+    {
+      "name": "fastest-route-can-use-fast-peninsula-and-real-boat-without-teleporting",
+      "result": "pass",
+      "evidence": {
+        "seconds": 69.52258917621677,
+        "independentMidpointSeconds": 69.48528443426963,
+        "routes": [
+          "wisdom:station-veranda",
+          "wisdom:station-south-apron",
+          "wisdom:station-peninsula-link",
+          "wisdom-peninsula",
+          "peninsula:wisdom-approach",
+          "peninsula:wisdom-bridge",
+          "peninsula:east-garden-avenue",
+          "peninsula:concentration-bridge",
+          "peninsula:east-plaza-avenue",
+          "peninsula:west-plaza-avenue",
+          "peninsula:mindfulness-bridge",
+          "peninsula:fjord-approach",
+          "fjord-peninsula",
+          "fjord:far-peninsula-road",
+          "fjord:far-harbor-quay",
+          "fjord:harbor-automatic-boarding",
+          "fjord:fjord-safe-bay-lane",
+          "fjord:faith-ferry-automatic-boarding",
+          "fjord:near-pier-walk"
+        ]
+      }
+    }
+  ],
+  "sourceSHA256": {
+    "game25D/ambient-drift.css": "016e961a649f0d8d67ca693e2d1f0d19f466e395abc5f60c3ccf8356d5b74c85",
+    "game25D/ambient-drift.js": "03fa856148c1074ea2dfc1b213f8060762c6d01b85e06d8ff125456ccbeb434f",
+    "game25D/arrival-facing.js": "56ae975e22dade23288718c7abd21184bd2c3950e9cbb3799c3fb3bc4f4e2c6b",
+    "game25D/ferry-ride.js": "b8ca6a0adbd13a7f37fd26a6f0e21b2ff2bc0b3eff4169eacdc3083230bb6252",
+    "game25D/index.html": "f0cd5689a48c69587fa559a84905aabc81d317fcf83a4015c360b92bceedc0c0",
+    "game25D/painted-traveller.js": "af91d9f9eb40acc2b13cba770679fd623d3a5c3cfb7ca25de66c081f141d0cee",
+    "game25D/preview.css": "a2a75aefef03aef5570d93a23457f756662f5f76827dd27d0134e8dc8c11c939",
+    "game25D/preview.js": "736fdd4dcacfec387ada7a1bbe5257eee25558fbd94e2d07de1572d6f002cf2a",
+    "game25D/region-camera.js": "958d2ffb4b6b9e6d5babb90b56f316dc3a7aeb29f8606844c9ff654109d4f024",
+    "game25D/region-controls-layout.js": "68884c7de9d186fb4146ab50fcc39d74da2aa16c6bbdff19fb9e24da76331cbf",
+    "game25D/region-fast-travel.js": "82d5b1e8864cc57e214cfe22105c55dc1c359e6fd21b8f7f34de465b8480d2b6",
+    "game25D/region-scene.js": "84a0fdffe1b3fbb595ae60958c7a9f0fef257b5a666f76517d52221a6cfed81e",
+    "game25D/region-wayfinding.js": "469f283ecddb5bf3975ddaed0a9894b41d5e8746c43c87f6d763705e4a9fdaa7",
+    "game25D/region.css": "cefdd521364f16d4523397f87dc68e07755f894ec0d209a692fb12a288a1f283",
+    "game25D/regions.js": "0a37a426b067bb95e7c566840bdfe64b142f1032bfa4a6e6e258fc3d5c2d26df",
+    "game25D/ruin-ground.js": "8b47d0bfee859dc988607bee6120fed2e91f11876515922c2ce5056ccd1751ab",
+    "game25D/terrain-path.js": "0553041ac279c57e031f89332bdee33c81d7a8bacef19c200d1f6b406697b39e",
+    "game25D/water-shimmer.css": "1efe4295e750a23cda5aa266a53248434a827fa7398deafa24d49ceb89402fe5",
+    "game25D/water-shimmer.js": "4101440bb1bfcd3415bc3fe691e0ac8bb5dc4e74fd9d519ce9668c6a19c178e9",
+    "game25D/bamboo/bamboo.css": "089aeb6b55ae7817029d741c8352cd4d44af73afaf8f8972a0e9dec0ed01a446",
+    "game25D/bamboo/bamboo.js": "1d872297f6e21e5ce71a1c7a769a95ee740fa21e3303ca9bc8a5982caae12f36",
+    "game25D/bamboo/geography.js": "e87cf4efc5afd5f06c3f19843b51e064d1efcb9eec27224df5f0ae75387e88ca",
+    "game25D/bamboo/index.html": "26ea06f7ce064669ffbbf17ed55aebda89d65e1e61c95f442ad744c1e1e4af17",
+    "game25D/bamboo/occlusion.js": "fe27bbd7c6f7377b6bde9f1e9d0fa28d434659933252ba9c80b3b1d4aa45bd8b",
+    "game25D/bamboo/routes.js": "1608d041321ce4e8350407d5574fe85101aa86ded80f0e4514e1651bf50404d1",
+    "game25D/bamboo/terrain.js": "de0da6e0a752f54885f806910478f5d436661c9d5653b1eca6cda36bf1f05083",
+    "game25D/continuous/artwork.js": "4e814896318b2117cd4163db286c4be4309933215bb6884753ddee39841c8525",
+    "game25D/continuous/continuous.css": "3654c7ef7b1b765b0460b30225cec540fbdd144f25f2f0fa353ab23bf2e5971f",
+    "game25D/continuous/continuous.js": "8b8a2c7c3eb2d704f0c1260f0114e5deeaf8dc27a4289c3b70a95b80b8be9fdf",
+    "game25D/continuous/entry.js": "ed735dc524612927fce3dc459ba8f7781c71689e9829a27fdea68c9001537ffa",
+    "game25D/continuous/index.html": "b902381f02daf34fd01ac65b974de45ea9a513ca74a23ad55bc08919a1b7b35b",
+    "game25D/continuous/layout.js": "1e7a00267637e39ae9723d6bf4b446ce7b7aa6ea618e653d79557cd5f2a60c5f",
+    "game25D/continuous/legacy-entry.js": "6733c6ccec04237235980a80041c3cdd6a4d85b7e4a387fff54bb2c40a23bcf1",
+    "game25D/continuous/navigation.js": "5721ddebe1010f44cb8b0ee4963592d98d569b41e9b09ed3dc7130a30ec0eebc",
+    "game25D/continuous/terrain.js": "b37a91106bfab56e378e5ea9ca47182421bafb8a708cc0ef79ca940625e11c48",
+    "game25D/effort/effort.css": "c85b13232e2dc7643d7c455cd9e8d2e927f2b40d069c25b1f485f84c45ec376a",
+    "game25D/effort/effort.js": "2389ca700005ba92f5e4d40ba37f490f974dbef01f6d5abe2cbaca5976554eb3",
+    "game25D/effort/geography.js": "805e49fd2a24ba32341c805c781f3521e7e9bbb5c45566f60ceae9275453e043",
+    "game25D/effort/index.html": "ea7a3d290b1e39332319a0eae5e1b62b64c35a07cb9b97cf82073d80a9a97108",
+    "game25D/effort/occlusion.js": "7fa34523d480610d03a2da12f009c7f47e262fd2d630e4a8f5fd994be1191fe7",
+    "game25D/effort/routes.js": "f875cb6d9436ebd720c5a56c1e1509fe0d3f0b0e3a13ab4167439995bc30bca4",
+    "game25D/effort/terrain.js": "94c63a2ef9ae59af261de80136a61355257a3f7df87e5c7209717e77d52ffe3f",
+    "game25D/fjord/ferry-destinations.js": "df47d478aa720e12aacb280c5ae52d68bee24908ea01a479ec3128f7d903c492",
+    "game25D/fjord/fjord.css": "375fbcbf9916ca4da357302ab66db81ab028bf153fe5ea1e84ffc57cf6e0ebaa",
+    "game25D/fjord/fjord.js": "cb54997490cfa68843711a8784423a6d2fcff3efa595409f3ff03ea6df7b3140",
+    "game25D/fjord/geography.js": "977c7d87c23ad027e4cdfeae44af29c5124253898ae69c7a4c20cebcda3bfe8f",
+    "game25D/fjord/index.html": "6b147d2ac5e44423dbf2b6bc77d38f9632be64cd46a5f77ffa8aa3480d54aeb5",
+    "game25D/fjord/occlusion.js": "0d1d5a8e4dd1fb679a7270336c008900ab31262f530ac60b6ed5beaae268874a",
+    "game25D/fjord/routes.js": "354e1cc295481a8b8cc41474fa8870e702e13c108d9c07ccc085d6ca3e548436",
+    "game25D/fjord/sailing-terrain.js": "288d0d317fb417c27405a12bd90f932304b42bf96934e2deb46ef336624779b4",
+    "game25D/fjord/terrain.js": "af7a31ef4c79ad07a8ff6769ed4aae6a2e6493cdf9ed3e5c47722e66d80a8f35",
+    "game25D/fjord/travel.js": "9caf1f72e00684cc13749fabd3109a521668a94ad11880bd19da5ed504acbe79",
+    "game25D/highres/index.html": "30bc8d40acb5914c29746f18f0cf14b1a65dae76eb36a37a1a74c2e7f53a0d3a",
+    "game25D/highres/preview.css": "55e03be7184c6f46df4277dcfa2dc0195278248ac13c7c7045f1e48e32673492",
+    "game25D/highres/preview.js": "25dae4e88a6b04398f98f1f1931b33cf725ffdc8a8465169c484b9832547c7c4",
+    "game25D/highres/scene.js": "fcbe5a589e85d041cc35788254c335644894b98df1bb6b6129e1729f69715be5",
+    "game25D/northsea/boat-model.js": "55fb84c229638e21592618f24c510aeaf98a8034dc63631cfc0cab297717f88e",
+    "game25D/northsea/chart-art.css": "af90a26d63a046a7e8566a073313d1a99f2cacc284485e74a6e8b05f2bce80c0",
+    "game25D/northsea/chart-art.js": "637d8466f95dc2db7958000a857cf485994c647225de93ab3bd7f45d7810e079",
+    "game25D/northsea/geography.js": "7f43bf42348d536fc0541f6fa37a489ed9876d25b825ef41d59407cc2c918638",
+    "game25D/northsea/index.html": "c98f8e98d50338b2550ec2eb9eb8d77f295f0b8a498806b9408a5ed3936b033f",
+    "game25D/northsea/layout.js": "5ac43a658e32ac3740f52c77aeb77586672a9bddffe7c4689b5ee7d167ce1d34",
+    "game25D/northsea/navigation.js": "76eaa6fb6a6f0bc9dd9f6a956d607693a01ba624f12ce0df193d461c9aefbc25",
+    "game25D/northsea/northsea.css": "4b8209854eb31941dc9699158185bded89fc75e82a2c5a3001a5b2d46d19095e",
+    "game25D/northsea/northsea.js": "2715f76be741bcec7ab1b340ebb725374164c53fcea400947901b8a54ff5fe60",
+    "game25D/northsea/occlusion.js": "d316d14af2cf0df186d5f323b8d1a6556e4ec214187d1ba505402b40183e6509",
+    "game25D/northsea/position-migration.js": "0105471a24acaf746debc4cf13e7fe94f86763dba0521ac23b4a505e0091174b",
+    "game25D/northsea/routes.js": "903433d81027b5981db9a602c765d36880771709b4e6d398dd2e26c07bd510e7",
+    "game25D/northsea/terrain.js": "86a1e379aa2715e3e5629caa9f9abcd3fe85b5522c343d381b7022b725e6c2dc",
+    "game25D/northsea/traveller.js": "e8edf9db9703a4e25efa665c72870fd6a6af9ad3b327c02ff50328ae1df79db9",
+    "game25D/northsea/water-layout.js": "7e963fdef722de3e487c4284275f15e3aafd35083e5a42e38ef7afd7f72dc695",
+    "game25D/peninsula/geography.js": "2577a829d1acf377486f32f6b1d26faec3dc513c054a865a153ca83114b6264c",
+    "game25D/peninsula/index.html": "582dd266729b116fbb819e8064d7892c4fec8ec4d6d685cd1f06187499f99060",
+    "game25D/peninsula/occlusion.js": "a32254d991dd4528130a1efe2f286697be4e8eaaf79c5fc4c852c95326a94afe",
+    "game25D/peninsula/peninsula.css": "06f06ba8b7245dd4cc633e897fac2aacb1011027fdc5f27c860e9a0e7a8a3ec0",
+    "game25D/peninsula/peninsula.js": "d8fb16bf67d71845055069cee50c2a92264b6b2352c5746612b16f7906133594",
+    "game25D/peninsula/routes.js": "243d4c3dcb5ebd63b142d4cef284e14e71e4e52490b1065f7d625b1638adefc3",
+    "game25D/peninsula/terrain.js": "2f77dd7ae876a17bf1a687811d4472383caf859ceff57b48188830a6fa52f0ee",
+    "game25D/review/download-preview.html": "359228448c81f23fbf4ced1f8faefa43f32a68aff573eff9b356f4abc87bc991",
+    "game25D/review/download-walking.png": "cd7eb5a6de57dc0b63b989583478d593c58d6acfbcdbe774085021ec68d40c88",
+    "game25D/review/ipad-entry.png": "404715e9948914235ecfb52099072a3239db0e812c7c69f1ec473add96fd3df1",
+    "game25D/review/iphone-after-walk.png": "135155840246ba32f6b2c652ff5532f9fecc897733d29b7da8323e28e7544299",
+    "game25D/review/iphone-entry.png": "0473150e5f0bc9bcc3e6d742690941fcdf95a7eb1fc9f49c4904bf1a8e761b26",
+    "game25D/review/original-dialogue.png": "d11799b8cbbce29e2d608ab5aec84826b9917423b9e39b0f88fcbf0b869cbaee",
+    "game25D/review/pillar-behind.png": "c6b53f5b18d095bb0cc7a5c73810a8e51a06f7bf50dc2425a41d159c0cad8a5c",
+    "game25D/review/pillar-front-again.png": "cc02508422653361f774d5e56fe464cf63bfab4fb25839c39b2b3b672e5c8f0d",
+    "game25D/review/pillar-front.png": "198af486211c2309408e828d27eee0e7e694412982db07e152486bd6b3d3f0c9",
+    "game25D/review/webkit-25d-390x724.png": "5806a7ab13348f1a86e6cede2febd69f233c639670188138ab6f9c4d76c6af74",
+    "game25D/review/webkit-25d-844x390.png": "1fa52b9a3f4a7c61730af3c615f22601e92dfdabf2a1fead55f2ade0a1bebd58",
+    "game25D/review/webkit-25d-initial.png": "4fe0b4dc3e1c11aa13f956f0f237d4d15c246943f94a09898b58878517113490",
+    "game25D/review/webkit-25d-native-step.png": "276c322d6f5dd203ec5c12a2216f7d3dd2ea631c045004f177324a4354229f1f",
+    "game25D/review/webkit-25d-stopped.png": "110339b4fe428d04ec7a8fdbaacc8a0dc2a5379c12e12635857ab3f1dfef8c69",
+    "game25D/review/wheel-front.png": "a6e8ad556849290326a2fec4ca3d5ebea911fdc752ae3197d939ea03c690805f",
+    "game25D/sandsea/geography.js": "8a8edcd88c200fd4e158ea30c9f195db4830d83fd87f3f7eed812527b48d2ac8",
+    "game25D/sandsea/index.html": "4c7278cba45b93bf637c8c630cb7687db98113ddcaf003357bd5aa1e30af1225",
+    "game25D/sandsea/occlusion.js": "d2424825f9068db1a3ee7a30d36894ef38ff980ed7855a64bbaf4082293b5ac3",
+    "game25D/sandsea/routes.js": "c107b93464dadfc4a959e55a04231a4bb1d4f9091f4b4fed0fd88966451cff2a",
+    "game25D/sandsea/sandsea.css": "dbf774c4f084da97c0c2dc237ba472c2347e2072d1332a9ecfc7a035e3360842",
+    "game25D/sandsea/sandsea.js": "295627766528622de5dcbcf655f0d989642d7a1785f2f1f0a0a10fb1554e1c89",
+    "game25D/sandsea/terrain.js": "3dffab1c2a89a1d7357f37637c0d1ab153329caa7e76d71fdaaba8613eb6fb92",
+    "game25D/wisdom/bridge-art.js": "b459c2efa1fecbe61bf443f6c61f3bbb18f02e93ab6a89c0c1d022f161be6518",
+    "game25D/wisdom/floor-geometry.js": "6bd24cf7baf8e36362a32305d1070a003d890339b89ad8b808b5750fbb65ae1c",
+    "game25D/wisdom/geography.js": "ed55c477a346dfd2568bf6d99ff6ab29f9768773b5fb6052bdb657d2b8830ba4",
+    "game25D/wisdom/index.html": "36d9ce45ad6363f1409078f29630b67932fbfeeb0f6ed0aed0a311dcdcf497af",
+    "game25D/wisdom/navigation.js": "67ebbc04a697ab86775f22c99f43e18245ed94a0ef5cb0f7089de4b1531bb9bc",
+    "game25D/wisdom/occlusion.js": "bef893c369670294fbffb09481688cb33ac2e86b1c926e4741eeb09e555238fe",
+    "game25D/wisdom/routes.js": "4957d94d7072f4a7604694c1bc4697ce88994ad3e83d61094bf16cee7c9e699f",
+    "game25D/wisdom/terrain.js": "f8b8a97770f1325a1015650a684adca3eba94fca2daddacff2038bdc27434060",
+    "game25D/wisdom/wisdom.css": "4c2c89b732db426765495e03c32aed9febeff67e0d9677825bef84ad1e9f0112",
+    "game25D/wisdom/wisdom.js": "346a44784e55bce0c10271630ac3a00cc41673d1c3a28747ee9fb6747898edd1",
+    "game25D/world/gallery.css": "c1565e444175bd51454bffda5e085dd039818df0dd3712cb1ddafb49fb522202",
+    "game25D/world/gallery.html": "f07bb50fc44daacafe38e09249a7886af3ab259ff1a3c996cb0a00fbc4e8dcb2",
+    "game25D/world/gallery.js": "c34ca730a463ea9c0c2b28f05272527a9db15f1ae395261e798b91debb405784",
+    "game25D/world/geography.js": "22437f9558ea4ab452d2b8556e8583c44953558d00ce6d705a1390ae2213e803",
+    "game25D/world/index.html": "32a942ecb902e0ca9cf6ef1a61b70be025c43fe4e05002e1581e6f80aecc6607",
+    "game25D/world/manifest.js": "a84fba130898ee8e83ece5c6897754b24dc992fb605fe437a4d6369143f75108",
+    "game25D/world/painter.js": "10e57934c855ae33703f1b99e2249441d3b450a5c84cd859f4cb13f70b36fc92",
+    "game25D/world/progression.js": "36d5cca382e65920d9e5bf35724c8811534c8cae4a38f458e5b394e4a84b3ecb",
+    "game25D/world/terrain.js": "48470ad051a65eec8aa358b64a6bb82cc9e07d8f2ca71800fd9df92681989490",
+    "game25D/world/world.css": "1c92562a653e3a05ff3506fdc1941f00ec882314927b88ddc55893ab30d1d1fb",
+    "game25D/world/world.js": "89a02dcf3abed44dc3707c1bf8ab418d18af6ea2a0c5be23fab3526128e41647",
+    "game25D/bamboo/assets/bamboo-approved-draft-v1.png": "b6fd2aef3451dbf4cf33fd7c1c1e5e9b02699cadd2528d50702809ff6dab94ba",
+    "game25D/bamboo/assets/bamboo-region-straight.png": "af2940d198d18aa22adf76437c3955202546ea85a331a365df9d94bf0b284887",
+    "game25D/bamboo/assets/bamboo-region.png": "d070f8dc8670f9e35bdc1f220a1e6a6f53c18e00c46c59196073d62a7d77fc8c",
+    "game25D/continuous/assets/coastal-road-seam.png": "603b579fbb7bdd44f3a8aa6a60e9335679286d9d4c61bd367687ac124673fdff",
+    "game25D/continuous/assets/dry-path-seam.png": "1db5be2e4d72b17408c22f95e3758989e57362a1ac3af6dff19366d9c2053b2d",
+    "game25D/continuous/assets/fjord-water-channel.png": "afa9266df974bfedb607b3160642c561d24e65f68a5a21606e4855981a930450",
+    "game25D/continuous/assets/green-path-seam.png": "d3a697d9971e6a48c4936fb5629609606e3194be9aa2227a2ee006bec827c683",
+    "game25D/effort/assets/effort-approved-draft-v2.png": "237bb570ad955300ae51ca011333cb9971882222ffb6bc7a0cc96e093a5f2be7",
+    "game25D/effort/assets/effort-plains-straight.png": "bb3b3e41da80e3aef0543b26370b36070b1d6e32c4091d25945092096e49e245",
+    "game25D/effort/assets/effort-plains.png": "237bb570ad955300ae51ca011333cb9971882222ffb6bc7a0cc96e093a5f2be7",
+    "game25D/fjord/assets/ferry-landscape.png": "ad9a0e9fa26d213827ad91954e3abd8dde79f9cf1073432c934d3dde2066f982",
+    "game25D/fjord/assets/fjord-region-connected.png": "5008f67ee576a5ce5a3aa70df752fca14fe1fcc8b9d9c8e6db9c3ba85f241dff",
+    "game25D/fjord/assets/fjord-region.png": "dedc7da18c780180577b47e34de538d279e8d7fd85602ee8a01e2c9e81867120",
+    "game25D/highres/assets/broken-pillar.png": "7f43520b650cb49fe3aa7c0e156bc0ed27978dd5ef28a3a8d8a51598f1229bd3",
+    "game25D/highres/assets/dharma-wheel.png": "d422e3ceae84dbd4092384eb1bf9543cad4a573785563b469c42b2887e6b70c7",
+    "game25D/highres/assets/ruin-terrain.png": "4a2876062f0278a02ec4abe757d96131fcd42921a87fd3ca8332d7d587abb0fa",
+    "game25D/highres/review/ipad-entry.png": "0487e83271835742fc18f4f1aa4987fa723af6b4066b6c4f5f11c782f49fa87b",
+    "game25D/highres/review/iphone-after-walk.png": "6685ea88d10ef66a0eeae7d5aaea138bba4c1f878d5bc66fc000711bbc8a6b2d",
+    "game25D/highres/review/iphone-entry.png": "7606eb1f52d5b69f8149a7aa4aca8807a2ee472553a8058eb310de983f6b61f0",
+    "game25D/highres/review/layout-390x724.png": "fc7706e55a0101bcf5d19947f2b4707f3a2d231b00709255a9e205c217a2c810",
+    "game25D/highres/review/layout-844x390.png": "3840b155e49711fd040d21d2cf67cf17ecea0b82ebe7327dae7d657bbb788487",
+    "game25D/highres/review/original-dialogue.png": "6aad1fd8c4a32f95e33c98c9326e61d1389f2c86b86be2aa1fef59e6a9084feb",
+    "game25D/highres/review/pillar-behind.png": "418bd89b04fc7c5a6753c3bbf2a3b987dc5c176c6214e694e09445e40a81d64b",
+    "game25D/highres/review/pillar-front-again.png": "54bc5645204eb33399bba064f02ef507dbc632fd6f178e2b9022b4260d551161",
+    "game25D/highres/review/pillar-front.png": "cdc85d687ba0974e73b13ae6117f6c1cfdbd58fa50835e6a32ef226bb8b5f343",
+    "game25D/highres/review/stairs-middle.png": "371ffe79fe6eea5807168ee4992297b40d88f8d53c762cdf365ae3597644543d",
+    "game25D/highres/review/webkit-447x724.png": "3802c48941e50ceec65443bcb4b36808776c69f41d5f39c4b3675d87fd89b17f",
+    "game25D/highres/review/webkit-file-walking.png": "06e65c8bfa3b5dcea9f3e58fc0de5ba8d18ecfbc48a7b43381b203c9f8136780",
+    "game25D/highres/review/webkit-native-step.png": "aba3bfedb8c6ca7c200983316eca0d73371fb0167abb1301768fc7d323f4990b",
+    "game25D/highres/review/wheel-front.png": "3a21fe154fa6823bef16da9f8269519079c59ff735f5f6b2d8060332d129c576",
+    "game25D/northsea/assets/northern-coast-tile.png": "f2f9aed5f9a4ce4a46c82881bbb11423ea54398458dda21a97dd70fbe240d1e4",
+    "game25D/northsea/assets/northern-peaks-cutout.png": "e5475d489b2123bcc9b830a3c07947acdd9fd3f11112ec9b55b022415f83b204",
+    "game25D/northsea/assets/northsea-region.png": "69270859867f6c5b09cb2b69874b4ad1717eee5198e12cdc294d9adedd86ba17",
+    "game25D/northsea/assets/ocean-water-tile.png": "30ac43b0dff2e7c9c1ec419f140ae005bdfbd834261a750f4d8130db8db627b9",
+    "game25D/peninsula/assets/peninsula-region.png": "3d8451023b2034313251352ba0313546f2d442247173f1baa10483ecc490c72c",
+    "game25D/sandsea/assets/sand-sea-region.png": "164bd2b81cb61c4deb2a1852655bb174459b3dfdc817d17bf25c5ac894b03fa2",
+    "game25D/wisdom/assets/wisdom-capital-coast.png": "eb9448d673921ca7c7ffc64320560997825e20ed16bb0e7030445dedc5e67571",
+    "game25D/wisdom/assets/wisdom-capital-station-clear.png": "9bcce9a5e00e564f7d917a126f4180c5dc7358a591ab780397b9b1bb7c5867f2",
+    "game25D/wisdom/assets/wisdom-capital-wide.png": "d85dfcf950f987a79344350901eedb7eca33f77ad10aa46f84b1e98c3db06eb1",
+    "game25D/wisdom/assets/wisdom-capital.png": "c27caea19cf47aca64f6297b83d6fb7c900825e05fb9dc3dc79ed971649b1ade",
+    "game25D/wisdom/assets/wisdom-wood-bridges-source.png": "73d2b72dba72f6d2025d98fc0f8aceb6c430b35d66aa5188d128e42e89445fdb",
+    "game25D/world/assets/flora-kit.png": "07c1c3b08ae48fd4607fd806cbf7f9e2bb95c51a7bbac4649826518aaa9debb9",
+    "game25D/world/assets/fruition-hills.png": "f0e694a31d468b8f0a60722cda20e966ee6adb1be3cf318c0b3ab417627c4a42",
+    "game25D/world/assets/landmarks-1.png": "d3d7dfdb283bebd1dbcb374ada5f7a731f67857f55aa36e372e01dad3fa469fb",
+    "game25D/world/assets/landmarks-2.png": "6ec4fda360c6e9a9f91b4427ff932813cccc786b23dd915aace966770bd9258b",
+    "game25D/world/assets/landmarks-3.png": "42b1367a7512b66e90ebd6a04eee2deedb5aca2f790dbb96674b914ea97dd452",
+    "game25D/world/assets/landmarks-4.png": "495bc5af3ba3f04a0ffd86ea365356164b5deb0b9f432a6d89990e298b123ee3",
+    "game25D/world/assets/landmarks-5.png": "f88efa09865300c470594ce9997f22d6f275762b86ceaa1a5b332ff495d33ce2",
+    "game25D/world/assets/landmarks-6.png": "3cc4af0d726aa1ea0fd1ff68d02158109d1c1dad468bc2d88c02576e3ef1d252",
+    "game25D/world/assets/landmarks-7.png": "68c7ed229ef1923e5cd5fc0df9fb7b43679d89c28082e60173fe159c40f7afc5",
+    "game25D/world/assets/landmarks-8.png": "bc84dab1e384b72b11bf5a912a6cd2238e55bcbe14c6194d4fac35d5d874f57b",
+    "game25D/world/assets/lighthouse.png": "6caa2de019dd75bc27b1476aae9c6dcbea7319e6d5f156c3e161bed9708b3a95",
+    "game25D/world/assets/terrain-kit.png": "87a6f5429c5027384dde5ce8fd6f2bf51b72999e5c4b39561548660648432756",
+    "game25D/world/review/first-station.png": "afb2e0079f741abbc99238d8b55f9cb24c9cf120fb07da9a3e8a18e6efaef21a",
+    "game25D/world/review/five-aggregates-lake.png": "3a065573b0c141ac11ccdeb3fcb4a06faea8ea51a23f9f3a50a02ef79c5d5963",
+    "game25D/world/review/flower-hills.png": "996435caa24ef843e3274860d8333aab63b31cd5539bb016b9486d082a76e0b8",
+    "game25D/world/review/gallery.png": "97a512e944dcac9b479385da913363274df004329e4d1b58e5bba59640d5c8c2",
+    "game25D/world/review/original-first-dialogue.png": "7f95393105982a5e0d3fe53253fda5c40d5c65a35c4663b001509e421fc6d4d1",
+    "game25D/world/review/phone-390x844.png": "0fce73e304408f1190c39aef1acfdc06c7520ed6ab1946bffe8124b9479337d6",
+    "game25D/world/review/phone-overview.png": "7e84e05978da1a9e970a72ddf1b795ad629371d632af3b8f8cb66258f6518fc5",
+    "game25D/world/review/three-entry-choices.png": "2a13dbbcc61ac7c592af5709da90166205a548fc08a0d98dca599e0557a773c0",
+    "game25D/world/review/webkit-447x724.png": "bc55f1847b8dfc0798d3da0f0a5f6aea86ce28105e96cc49b22c40b337c9e9dc",
+    "game25D/world/review/webkit-ferry.png": "9182ece77b9ef42203c8d9e14eeec520e0c0a872ddfdd2e1eee2cf78222fb353",
+    "game25D/world/review/webkit-native-step.png": "43da79fe98caa86cae80830d28d6a7068571f312728904ed338bf499ea60f927",
+    "game25D/world/review/webkit-return-city.png": "7e4195ce37b077ff3f258e1218ded5f1e4a78b15b5dec545f991c9cfb6b5ede4",
+    "game25D/world/review/whole-world.png": "115bd51b0305341ca60a4bbf3f2cfcec8361cfb37015194cb24378291a7374b7",
+    "game25D/world/review/wood-lighthouse.png": "1e1c53dd0deb1c11bc1c2cd2ab6e0857e7df5542ebfd999a4ac495041f05f9a6"
+  },
+  "protectedSources": [
+    {
+      "file": "anapana/assets/S01.webp",
+      "sha256": "073e2a3fb52cf3d644825d6768ccd890cb34311083b4d3f722f503bd96243ea8"
+    },
+    {
+      "file": "anapana/assets/S02.webp",
+      "sha256": "b2cd603f9f634096a379e146f5bb771f66cf4dc6dfd891a760a4d980aad60265"
+    },
+    {
+      "file": "anapana/assets/S03.webp",
+      "sha256": "d5b29a3f8f7371fba1ca35b70247d24a3cf55fafed8aacb64794a75d897bcec3"
+    },
+    {
+      "file": "anapana/assets/S04.webp",
+      "sha256": "1dcf8e306c0f769ea2ae8483ab01abf5f486cd1f9d011279619b18cb89302687"
+    },
+    {
+      "file": "anapana/assets/S05.webp",
+      "sha256": "edf13e5571d49b7e7bb8b34f191d914be59e3bb5dfa8f011bef551dfa893d179"
+    },
+    {
+      "file": "anapana/assets/S06.webp",
+      "sha256": "2f33af53e7528f5d5ee8b51e333a9853f72536ee40d176e52f21b79b2056ee9f"
+    },
+    {
+      "file": "anapana/assets/S07.webp",
+      "sha256": "6628391c69f94f7e2d97dd4acf68907f3fd43f18faca60a2444508bd968bf6d4"
+    },
+    {
+      "file": "anapana/assets/S08.webp",
+      "sha256": "02fbb5efe103ca0dc4e1394a3dec6732bb3d40321fe42859dd356837d0b0389f"
+    },
+    {
+      "file": "anapana/assets/S09.webp",
+      "sha256": "305d8dafe3f991bcc200aa51008b6bb7e79e4819973796e254d1ba6d87c0677c"
+    },
+    {
+      "file": "anapana/assets/S10.webp",
+      "sha256": "14b1f6f2c9283a879225e913ab0cba237681c704f83a59f806f4ad47eefe3294"
+    },
+    {
+      "file": "anapana/assets/S11.webp",
+      "sha256": "07ebec392a27577e0424d3a0bd8cf54ff6865cf23343ee454ba4e1066e494740"
+    },
+    {
+      "file": "anapana/book/book-data.js",
+      "sha256": "d3ad8fc7dfb35683ae5e64f1df3767da807d96d1d882d4ea5f4aa9c4f1aca941"
+    },
+    {
+      "file": "anapana/book/book.css",
+      "sha256": "7c84ebbcb5875aaec4c7449f4ea8dc6d065c49314bcfd114983419757ead7ada"
+    },
+    {
+      "file": "anapana/book/book.js",
+      "sha256": "fb7c440b51e7b9f2a3ce4eb8f350f6a50a50371441c1c815f00008e430b55520"
+    },
+    {
+      "file": "anapana/book/index.html",
+      "sha256": "4bd0715ba8a6230d66c1e735bcb11ce182500726cc95717bae78da253dee9bd7"
+    },
+    {
+      "file": "anapana/book/panel-focus-data.js",
+      "sha256": "66c042707d2efea8d111f0635cea6a32a45b001dce145aa638fa35a2d01c3081"
+    },
+    {
+      "file": "anapana/guide.css",
+      "sha256": "acf065ad8f78be123020c318def9cb850c22dff7fe26f0e648a2f27e9d2d227e"
+    },
+    {
+      "file": "anapana/index.html",
+      "sha256": "3cca63f40dbb2b83225715be70ac2360826a5d8c59abeb9c48a4c605e0bd017d"
+    },
+    {
+      "file": "anapana/study-flow.css",
+      "sha256": "9e087e5421dd57ed3780d038707252f1a03fafc63a7760a752478fbdf24afa54"
+    },
+    {
+      "file": "eightfold-path/book/book-data.js",
+      "sha256": "f4f89531646ff5603609e61d1a510fb30d450aea2dfe621a906e8fd0a3196aca"
+    },
+    {
+      "file": "eightfold-path/book/book.css",
+      "sha256": "66e1ab0069d087a1d2178dc3aef260fc5e6058c84d6626e9178f1b82dc111f74"
+    },
+    {
+      "file": "eightfold-path/book/book.js",
+      "sha256": "f64ce7a1fddc64a519c5799fde248f12ea5789ba602e5ed1dbcea484509923a6"
+    },
+    {
+      "file": "eightfold-path/book/index.html",
+      "sha256": "7e4bb7f63a292c763829916006e1028585fbda32469ad71fc3cb30f9714f8022"
+    },
+    {
+      "file": "eightfold-path/guide.css",
+      "sha256": "3a69eb630ec0f33bc7b24fe0564364e6de99f93cbe26a2815e59381adbea1d75"
+    },
+    {
+      "file": "eightfold-path/index.html",
+      "sha256": "ce22458ac6b7561649afc4657d129e124d0db62121253563be205639261d9fff"
+    },
+    {
+      "file": "five-aggregates/ASSET_MANIFEST.txt",
+      "sha256": "04bd61d067cc5e977590cd771110a712d25487258da1ba0695d9b889fb83cc50"
+    },
+    {
+      "file": "five-aggregates/book/images/a01.webp",
+      "sha256": "58a0e427b37893cdea69edd2c302966cfdef39250c6c4d17e2ba7880bd5814e2"
+    },
+    {
+      "file": "five-aggregates/book/images/a02.webp",
+      "sha256": "c7deed7c47f07720d55da062a13105f8c4040ce25d05f27eaa40f606a6c87eb6"
+    },
+    {
+      "file": "five-aggregates/book/images/a03.webp",
+      "sha256": "a4ccf51130220914540cc5419b6666df3ad137728fc4a0d3eee7975897c0ed22"
+    },
+    {
+      "file": "five-aggregates/book/images/a04.webp",
+      "sha256": "f2ad65147c0393cf33cafd770b733d03ef01284cce87505760c7775ebf8b1fbd"
+    },
+    {
+      "file": "five-aggregates/book/images/a05.webp",
+      "sha256": "fe7897ae8943149775146aae084220e7ed281b4011626ef30f6f3e3631fe1cc3"
+    },
+    {
+      "file": "five-aggregates/book/images/a06.webp",
+      "sha256": "db5e480f5642243855ce1b512eb6d08feabbdb9e086bca3959f6ba85fc145cd8"
+    },
+    {
+      "file": "five-aggregates/book/images/a07.webp",
+      "sha256": "2aac4ee059355b682d0075328a5f1c46fe9cfd8f9994e877404737e6b69b9b13"
+    },
+    {
+      "file": "five-aggregates/book/images/a08.webp",
+      "sha256": "aafd0db8a108f43689c4676ec4bb5bd1903105d013bb8dd36db532d8ca4826b4"
+    },
+    {
+      "file": "five-aggregates/book/images/a09.webp",
+      "sha256": "3d1046c34159456f9a9df2c199530ae9cdf8d1537a77c599f8bbee7ebd6f779c"
+    },
+    {
+      "file": "five-aggregates/book/images/a10.webp",
+      "sha256": "5b8566426796b3a1d4eb1a825c5a275d5a6c6505e3402f2271d4a8c5833a41c9"
+    },
+    {
+      "file": "five-aggregates/book/images/a11.webp",
+      "sha256": "1e90fa31c10f4b076a5478437a051fa1a772c53b0552343fe0337c1a8fe07852"
+    },
+    {
+      "file": "five-aggregates/book/images/a12.webp",
+      "sha256": "add7b011d006aa370b728a902817b850174118f1f70a422a26990432dd711f03"
+    },
+    {
+      "file": "five-aggregates/book/images/a13.webp",
+      "sha256": "125cba0f6cb0f61e95126469a7b61e0d6f1129f3b3aae73e6cbbf10e887d5565"
+    },
+    {
+      "file": "five-aggregates/book/index.html",
+      "sha256": "6032147ac2fbf6f14c2f20cfb10411d04ca4c6ac23ff47e54db467622a8f111d"
+    },
+    {
+      "file": "five-aggregates/book/panel-focus-data.js",
+      "sha256": "05980286214db4bc5c2fe3ba8cff3f9ce1c3464b0e5b69b7b9f1e472cfa696f1"
+    },
+    {
+      "file": "five-aggregates/index.html",
+      "sha256": "990ce438a3bc54edf27b6a88ba8ab8f8b8c1646c7557a4e98a17a4d1bd5ddd57"
+    },
+    {
+      "file": "five-aggregates/storyboard.csv",
+      "sha256": "282097b0172bb67b3391ce371d43f01f3e0424ac6afd735b0c5e1e51f88b9456"
+    },
+    {
+      "file": "five-roots-powers/assets/S01.webp",
+      "sha256": "90d0e68d1eb7642dbc327d83542e14f35044d8e9c46fc69d79086d204e4a3096"
+    },
+    {
+      "file": "five-roots-powers/assets/S02.webp",
+      "sha256": "218dc69b3e2d6386690de87c8319a141737037e5c7c86e86d837e2ba7ff6f8f5"
+    },
+    {
+      "file": "five-roots-powers/assets/S03.webp",
+      "sha256": "ab46922ccd6141831c7534361fd7aba1c2ad4478d20d78a4be750fa994ca2bd7"
+    },
+    {
+      "file": "five-roots-powers/assets/S04.webp",
+      "sha256": "7ed09302314b5139f83214c43a7ced4d96984c62a182e44c76aba1c6f2758dd9"
+    },
+    {
+      "file": "five-roots-powers/assets/S05.webp",
+      "sha256": "e1a174ef4653f63bb0af8583243f5240d7de8f8fd302f889baf53016b906b9a6"
+    },
+    {
+      "file": "five-roots-powers/assets/S06.webp",
+      "sha256": "d4601d490593867bfd5b07a61b3063f3f6858609dec15243c2ddc43d76bda935"
+    },
+    {
+      "file": "five-roots-powers/assets/S07.webp",
+      "sha256": "0cc5c8e052ee47e791acbc1c2e77dc5ad646bafd84fb294b43f7c1dc08bd0d79"
+    },
+    {
+      "file": "five-roots-powers/assets/S08.webp",
+      "sha256": "d56643a005963bf076de6eb00daf4d099380d2d74e362cbf90cb925151f3a2b9"
+    },
+    {
+      "file": "five-roots-powers/assets/S09.webp",
+      "sha256": "1d6abe13a8ce1b763c7318723b7ab5f2198a394bd57bd871deaebb96b177afc1"
+    },
+    {
+      "file": "five-roots-powers/assets/S10.webp",
+      "sha256": "9f82ef48d95ea712b41209c1aef483572c6dc34b327841a362f0e42b9f7a4de9"
+    },
+    {
+      "file": "five-roots-powers/assets/sources.png",
+      "sha256": "6766f51628ccd4b9bf2f4c22813ea84c12eac3fff603f1fd5f914758284108a4"
+    },
+    {
+      "file": "five-roots-powers/book/book-data.js",
+      "sha256": "ee2021d479d9c2f98c0e75b98a73e40ceaf69ad23bfb01fad1d38c29fd2ed5ea"
+    },
+    {
+      "file": "five-roots-powers/book/book.css",
+      "sha256": "7c84ebbcb5875aaec4c7449f4ea8dc6d065c49314bcfd114983419757ead7ada"
+    },
+    {
+      "file": "five-roots-powers/book/book.js",
+      "sha256": "d7b9cb9dd15a0f5d15e9c44ddcec9e138b0d2b94e714081d502022eb0935a883"
+    },
+    {
+      "file": "five-roots-powers/book/index.html",
+      "sha256": "b687088cc2171b4ad940a818a9fbe254b1de22ebf1f1964dfd224413fd912f62"
+    },
+    {
+      "file": "five-roots-powers/guide.css",
+      "sha256": "acf065ad8f78be123020c318def9cb850c22dff7fe26f0e648a2f27e9d2d227e"
+    },
+    {
+      "file": "five-roots-powers/index.html",
+      "sha256": "c302f3497a9cec3bc1d72f6a056b0a6e148ff4e4118022416fc808a166ba4d2c"
+    },
+    {
+      "file": "four-fruits-ten-fetters/book/book-data.js",
+      "sha256": "abdf5286fe0a174ffb687c72ed901a06fe13171546b1a42c20a8732c3e3aaf3c"
+    },
+    {
+      "file": "four-fruits-ten-fetters/book/book.css",
+      "sha256": "dfe377ee1b344fbf3b25ab1d87a8e6884575a33d95406a1ba2b4d76a7537ea33"
+    },
+    {
+      "file": "four-fruits-ten-fetters/book/book.js",
+      "sha256": "51f47c7bb3f0f7fe6e502df08ba9cb0842458931a886b18e890134d09c57981b"
+    },
+    {
+      "file": "four-fruits-ten-fetters/book/index.html",
+      "sha256": "371cfda40ed4b2d275f2e76715165a02cbd965e016c7a79cc90c735fb218d98e"
+    },
+    {
+      "file": "four-fruits-ten-fetters/guide.css",
+      "sha256": "3a69eb630ec0f33bc7b24fe0564364e6de99f93cbe26a2815e59381adbea1d75"
+    },
+    {
+      "file": "four-fruits-ten-fetters/index.html",
+      "sha256": "16f13f9b3df30beba67ec1b82c981df8bc6802e3837d67e6691510a49943e118"
+    },
+    {
+      "file": "four-jhanas/assets/S01.webp",
+      "sha256": "7ebabaa3ba3ec7e2f019117c0f13601cc47b6f9c773382a2395554449ba9541c"
+    },
+    {
+      "file": "four-jhanas/assets/S02.webp",
+      "sha256": "37dc5c6c0d00774a0aa3c99b9df278a0b6c9fc17757e1f4ec0c0166d39baa9a6"
+    },
+    {
+      "file": "four-jhanas/assets/S03.webp",
+      "sha256": "bbb81a8949e65fb0784752ff3d14c4f08a24fb06640c5c3176777a80eeed8401"
+    },
+    {
+      "file": "four-jhanas/assets/S04.webp",
+      "sha256": "07beab457d9c38dac503ab211995ee66ece41ce4b2a2979736634fa1bac732e8"
+    },
+    {
+      "file": "four-jhanas/assets/S05.webp",
+      "sha256": "89d07e4dae346934066180ba9a83be9ec0fc7d3b7828fe308bbc838dfaef675f"
+    },
+    {
+      "file": "four-jhanas/assets/S06.webp",
+      "sha256": "b7e50b3540cbdc7c9ad1212a2adeb684bbfddc6a276e615faf35baab9e29bfa2"
+    },
+    {
+      "file": "four-jhanas/assets/S07.webp",
+      "sha256": "ce702f6dee74545c48419aed7883687141787fb6fcb57b729ebf8364cb27a559"
+    },
+    {
+      "file": "four-jhanas/assets/S08.webp",
+      "sha256": "481239558846018fa065c23bc1f8aed6140705a4022b70d744e7f20897cee34d"
+    },
+    {
+      "file": "four-jhanas/assets/S09.webp",
+      "sha256": "dcf48a2e2c3b5524a7e1559d2fa0edbbfa0bc80178e4f52280fea8870a0078ad"
+    },
+    {
+      "file": "four-jhanas/assets/S10.webp",
+      "sha256": "4cff30d0a4c0431d556e72328e526896bddb5a00f9bfc3ee87125730dfd012c4"
+    },
+    {
+      "file": "four-jhanas/assets/credits.webp",
+      "sha256": "07554e51effc5c9970fbecece5eda510e25cbbdaf8721ee4ed1226bf7999f253"
+    },
+    {
+      "file": "four-jhanas/book/book-data.js",
+      "sha256": "e191c0cb4231ed63b62640077e90266843fa83815701c2c64948a3bd5f111418"
+    },
+    {
+      "file": "four-jhanas/book/book.css",
+      "sha256": "719edf1c0687620f9020faca530e5829c55cdd5b894084eb7279da3b60fd6267"
+    },
+    {
+      "file": "four-jhanas/book/book.js",
+      "sha256": "035daaa9a77eb3cd5c45017e7e20c24216fe3f64aff3a5184c134f2bcfbe7d4d"
+    },
+    {
+      "file": "four-jhanas/book/index.html",
+      "sha256": "b921d7ac9e8a9e049d2a2566ec6be69b1456fbdfaba6c3283f4a33ae9016df89"
+    },
+    {
+      "file": "four-jhanas/book/panel-focus-data.js",
+      "sha256": "0444dc4cf705fa335137d56682df633785c27ac2203412a79d56f346f2b16a5c"
+    },
+    {
+      "file": "four-jhanas/guide.css",
+      "sha256": "acf065ad8f78be123020c318def9cb850c22dff7fe26f0e648a2f27e9d2d227e"
+    },
+    {
+      "file": "four-jhanas/index.html",
+      "sha256": "cd1a3b373c1520ba165e24b9c48d9917d7ea4928da5113f22badb7233dda1d93"
+    },
+    {
+      "file": "four-purities-six-recollections/book/book-data.js",
+      "sha256": "950a158f0ac2c67697a8aace531399ac64d0637551bf5f1feb3c0753a35c16ce"
+    },
+    {
+      "file": "four-purities-six-recollections/book/book.css",
+      "sha256": "f6f3e8778573a57f9283bc19773df1a5e6f64f352755aee68c9019f3e039ed6c"
+    },
+    {
+      "file": "four-purities-six-recollections/book/book.js",
+      "sha256": "8579c4dda96496c6ac5f8f82e50c411a993860927777fee311c67cb8f1f3de71"
+    },
+    {
+      "file": "four-purities-six-recollections/book/index.html",
+      "sha256": "9b7e1a0e4567a7ddfd069d6d40ce31dcafd42232fe225ba722835776aa9a4f58"
+    },
+    {
+      "file": "four-purities-six-recollections/guide.css",
+      "sha256": "3a69eb630ec0f33bc7b24fe0564364e6de99f93cbe26a2815e59381adbea1d75"
+    },
+    {
+      "file": "four-purities-six-recollections/index.html",
+      "sha256": "b9a4ef7bbc0083443adedf134ef0a746244582eb306f531e1a6737aaef143857"
+    },
+    {
+      "file": "four-truths/assets/dharma-wheel.svg",
+      "sha256": "09d619aab57a72b922cd166e0d9fa7f79ce3a3143093d6fe094cb60c0dfe141a"
+    },
+    {
+      "file": "four-truths/bilingual.css",
+      "sha256": "cd949d4b614f885bff762b9b14a20a2c510d635ea7df2f508d98ce5186500ff3"
+    },
+    {
+      "file": "four-truths/bilingual.js",
+      "sha256": "637328ca0fa992f6cb69e27310bd40d9c74b06bc3f2faa7f4f18fe45b181ce6c"
+    },
+    {
+      "file": "four-truths/bilingual/LICENSE.md",
+      "sha256": "df848f58ba83ee516f2a7a78afb68975c9fa83eff0734189f4ba1e2e9c2b99ab"
+    },
+    {
+      "file": "four-truths/bilingual/attribution.html",
+      "sha256": "235932ca3c4ab6f6453cd691d1e1b96d4840462f94388b045c517172ee4218a4"
+    },
+    {
+      "file": "four-truths/bilingual/mn28.json",
+      "sha256": "9ee717835b71e769cd806b4e2b97addc7de3add53df08c9918f21e73100661f2"
+    },
+    {
+      "file": "four-truths/bilingual/sn56.11.json",
+      "sha256": "469d227c29f0d7cfd80040d1090d9f32708639f92245da0254c90ec1370c110d"
+    },
+    {
+      "file": "four-truths/bilingual/sn56.21.json",
+      "sha256": "f647e33153baf5f43995742fa68764ad5eef638245cb7ff233a852e92d33eb75"
+    },
+    {
+      "file": "four-truths/bilingual/source-manifest.json",
+      "sha256": "ef3c859e4377bbb16410f7775d6b58bd77587b5614c133166c191ee1ef521c9b"
+    },
+    {
+      "file": "four-truths/bilingual/source-research.json",
+      "sha256": "24fdd760e3f78c056a6bf626410dbaf4a8d1928d6053c1f851796313fb580d6a"
+    },
+    {
+      "file": "four-truths/book/book.css",
+      "sha256": "97c81fad2ce485c750dca952d13e81cb998562a57205c1e34450b29e4ad75ef3"
+    },
+    {
+      "file": "four-truths/book/book.js",
+      "sha256": "e8c5eb883353df056520d88cd6e123c480e6f088a824b95bbe3a50e868fa05c8"
+    },
+    {
+      "file": "four-truths/book/images/burden.jpg",
+      "sha256": "0dcac282af5e2929569152d6a7c83b3184429d25199cb06fdb5ed53bf2345f79"
+    },
+    {
+      "file": "four-truths/book/images/chains.jpg",
+      "sha256": "e75c976a022d34a8c1373c66fdb5bfad5695990b099092408a70ecf52348db91"
+    },
+    {
+      "file": "four-truths/book/images/chase.jpg",
+      "sha256": "2d949a68ef16371c8b4a65d14e3b6aadb89f7066f6aedd1fba32b5d8868267ce"
+    },
+    {
+      "file": "four-truths/book/images/footprints.jpg",
+      "sha256": "b78ad61297fc303abbd2f81f9ed14ae112d85b66339f26957a8bdf19fd9452af"
+    },
+    {
+      "file": "four-truths/book/images/footprints.webp",
+      "sha256": "c4b3fe8efc7e7604d6e274beb0495c921ca91fbd0f302bc4cc162e327879fa16"
+    },
+    {
+      "file": "four-truths/book/images/insight.jpg",
+      "sha256": "ba3a8a866d6f6e591373c41c27c8f5f83f494c9fee49bab79c42b3d63e8497b1"
+    },
+    {
+      "file": "four-truths/book/images/path.jpg",
+      "sha256": "196a274fa41814df190d0591f3b5edaf57d53386fbcea0e52532deccf348c627"
+    },
+    {
+      "file": "four-truths/book/images/peace.jpg",
+      "sha256": "1878a42ff570020559db291168ae845d11c3de851a2b4b700740389f189c4589"
+    },
+    {
+      "file": "four-truths/book/images/rain.jpg",
+      "sha256": "b55502db127616000937739feffb9966691997acaef753efeeb7440eda787bfe"
+    },
+    {
+      "file": "four-truths/book/images/related.jpg",
+      "sha256": "cc71b275383a5a0cde2a967f6bb3dc4eb38d3d602fe9c6140a9000cacf30ed9c"
+    },
+    {
+      "file": "four-truths/book/index.html",
+      "sha256": "378d1dd1ae60ccdeb2ed18f5b6a8c6632d77b30510a85f0a23f2be497f45f0b0"
+    },
+    {
+      "file": "four-truths/book/scenes.js",
+      "sha256": "7d95d06172875a3ebc042b34e97f97131264b4a8f9dbadf7140914403bf627a0"
+    },
+    {
+      "file": "four-truths/index.html",
+      "sha256": "3332f0fb8ad741f1cdff5e43c081e13305746a00d80d6fd7c83b6f22ebd37513"
+    },
+    {
+      "file": "game3D/journey.js",
+      "sha256": "a9857055abb9bf2a6bb656af943427923832f756c2bbdee4c9833a21983af961"
+    },
+    {
+      "file": "game3D/kitten.js",
+      "sha256": "e9984f413b428fa4d0b9610a916ed1cda5251bca169f4cc912b07fc96bcf5345"
+    },
+    {
+      "file": "game3D/walk-cycle.js",
+      "sha256": "48417d06a398725519d885e80a8de460385c88456f85d3911761b57653190e34"
+    },
+    {
+      "file": "googlee0c995331ec518ae.html",
+      "sha256": "05359eab14af74d4d9e757d4c4c179ee57c1c455986e09c0bebbdee637f86225"
+    },
+    {
+      "file": "iddhipada/assets/S01.webp",
+      "sha256": "48175f1e92133f0ab59319fa3decf50a88d65d57b863a7c3280fcfd5316ef36a"
+    },
+    {
+      "file": "iddhipada/assets/S02.webp",
+      "sha256": "4659aa6fa66a062ff598ba55ed0513686f33c90567e9020dc8006a146e81c795"
+    },
+    {
+      "file": "iddhipada/assets/S03.webp",
+      "sha256": "bc84006b8b688c6694c46f2639c8b7bab5248006673dcd73d52d43f1d46d0d55"
+    },
+    {
+      "file": "iddhipada/assets/S04.webp",
+      "sha256": "198f901b16b723ef4be82c62b86d000cb73c738fd61d6fdc51d191fef2be1d94"
+    },
+    {
+      "file": "iddhipada/assets/S05.webp",
+      "sha256": "8f2ac9674eb0c48ff24b09fc784deb8de9cbfc09fc1a4d3544a8e3ec24e14cfe"
+    },
+    {
+      "file": "iddhipada/assets/S06.webp",
+      "sha256": "835d8e0494143817d59ecfc6728a5cb57d34b9a25a48c7dd1476a9fa06d0913d"
+    },
+    {
+      "file": "iddhipada/assets/S07.webp",
+      "sha256": "97519f87ba6b0e214295880bebb00381c96bb1c57b3bb62312efa1e8239ea38e"
+    },
+    {
+      "file": "iddhipada/assets/S08.webp",
+      "sha256": "0545877ef14e6def2b300d1e0877ee7d53018a4fed7c590a508c327f9620228a"
+    },
+    {
+      "file": "iddhipada/assets/S09.webp",
+      "sha256": "713905c2196934028dbf1100a4a0bdf0e24eeb065c0e254a700a9f0c934cbf2e"
+    },
+    {
+      "file": "iddhipada/book/book-data.js",
+      "sha256": "316f5ead74a4123855f26d606a2aacd898dd10486363faf2aa0ae5e83e755773"
+    },
+    {
+      "file": "iddhipada/book/book.css",
+      "sha256": "a5409c2da25cadbde529001a8045703121d01b7110e04043d2d92dfdc4749917"
+    },
+    {
+      "file": "iddhipada/book/book.js",
+      "sha256": "7d5f4c01fb66b468e732b80dd981a4dbfa3cf2d63bf730c8a7cab72c74ff33bf"
+    },
+    {
+      "file": "iddhipada/book/index.html",
+      "sha256": "218843a7e7469700c84c6970f9fc0345986c2950268fa953291b0c0841ab4128"
+    },
+    {
+      "file": "iddhipada/book/panel-focus-data.js",
+      "sha256": "a3632869a9191506e5186eef88700e25b51e8b6f3e9bec046db8409b372c3bf3"
+    },
+    {
+      "file": "iddhipada/guide.css",
+      "sha256": "acf065ad8f78be123020c318def9cb850c22dff7fe26f0e648a2f27e9d2d227e"
+    },
+    {
+      "file": "iddhipada/index.html",
+      "sha256": "88297b506f34952d1150b363ee135404029a8a762bd8dc68288fc09112452fed"
+    },
+    {
+      "file": "mindfulness/book/book-data.js",
+      "sha256": "fb5da07846899eb0825958accf6569c1be2efcc6415dd601f65a010692d24c01"
+    },
+    {
+      "file": "mindfulness/book/book.css",
+      "sha256": "dddcdef55f64e2f2cbf4abe762312f24f24b793598c07e28e652a71478fa271d"
+    },
+    {
+      "file": "mindfulness/book/book.js",
+      "sha256": "5da6b0d241f6ec970b0be946190daba8f8aad4b27bd73c78aecd9592e132ed43"
+    },
+    {
+      "file": "mindfulness/book/index.html",
+      "sha256": "abc9fa846077c6189fd0a1195adcc7669b1b3460e33a1e90c877c92facd429bb"
+    },
+    {
+      "file": "mindfulness/book/panel-focus-data.js",
+      "sha256": "4b1397c042f0061b19d0298cd16eb14e3f56fc822b03c2d00eb90ff7eb60f994"
+    },
+    {
+      "file": "mindfulness/guide.css",
+      "sha256": "acf065ad8f78be123020c318def9cb850c22dff7fe26f0e648a2f27e9d2d227e"
+    },
+    {
+      "file": "mindfulness/index.html",
+      "sha256": "0b843c29ebbacdcde353d349d655bea3c4336f362d648fafa08e57c5b0c33d52"
+    },
+    {
+      "file": "play/collection/catalog.js",
+      "sha256": "a2c7bcc11cb7a724765be18f08a0443614bd724945b421fbb7d2dfeda5d1dab4"
+    },
+    {
+      "file": "play/collection/migrations.js",
+      "sha256": "6e549c798eec2a9e11c46c75af18e1f6e686db64b636e26cb2df4dd395f0d982"
+    },
+    {
+      "file": "play/collection/reader-bridge.js",
+      "sha256": "f581918799bad1effa2801b7cb1647002e04b8d786ee7d8d008f3106eb05d6ef"
+    },
+    {
+      "file": "play/collection/reader.css",
+      "sha256": "3e4f037042c4d5c2e67940370849cbf036d747ac7de0fc1ebb4c0529b6c0dc55"
+    },
+    {
+      "file": "play/collection/shelf-text.js",
+      "sha256": "ebb6341030da55e1323ce3319ea66e6cf3345378012d7aa53335795bd013facb"
+    },
+    {
+      "file": "play/collection/store.js",
+      "sha256": "af22d27cbe104fe4e0b8dc613c590d8891a37814d315142769fe90bebfb9c82e"
+    },
+    {
+      "file": "play/route/README.md",
+      "sha256": "674bbf2d1408d3289a25ef932906e74768ba2582bee1712bd053ca00d7eeae44"
+    },
+    {
+      "file": "play/route/check-eligibility-recovery.mjs",
+      "sha256": "6e6a5da47e97b94a2853f0c5aec43bd0167355a3dddd1c385911c9640205e395"
+    },
+    {
+      "file": "play/route/check-eligibility.mjs",
+      "sha256": "be7b917fae7bcbbe38af92545af04457c396d365f346b7c740b1e0c0ed06a2c2"
+    },
+    {
+      "file": "play/route/check-route.mjs",
+      "sha256": "3360b4a063ab1d516f1f5b2dea74d3fd229bd345fadd8be58c4651beb008d661"
+    },
+    {
+      "file": "play/route/data.js",
+      "sha256": "40085cfcc88b7062d11add91a3c111d50fe5a8c16d2c447fadd234fa4a072326"
+    },
+    {
+      "file": "play/route/eligibility.js",
+      "sha256": "886c969bf75ad09c808e3c2027d7333c2022350162af9027493e459ea7e17229"
+    },
+    {
+      "file": "play/route/metadata.js",
+      "sha256": "47cd585bbf21eebf71e32ed643818d247d5eddee5f0276e95c3b42aa86996943"
+    },
+    {
+      "file": "play/route/selectors.js",
+      "sha256": "2bd08ec3f509abf437d15e61162c243ed4a13dbc2b09c349befb44266dae66cb"
+    },
+    {
+      "file": "play/story/DIALOGUE.md",
+      "sha256": "7dd7a40a2429ba17b820dccaeb65fecd5e8f13688cfa473ff184c9ffb91c65a7"
+    },
+    {
+      "file": "play/story/assets/DOUBT.md",
+      "sha256": "7bf7668e73218943f157782b243193bc2cd1768e60cc93492a852a4c17e0094a"
+    },
+    {
+      "file": "play/story/assets/MARA.md",
+      "sha256": "9d910660ea54431ba6ddfb04c290f1b464ce41bf875cd35963735936206b88ba"
+    },
+    {
+      "file": "play/story/assets/README.md",
+      "sha256": "083cfbd9f6b14bb704fe9f23b4664892498ef28191ce8e86b3abbac4af422226"
+    },
+    {
+      "file": "play/story/assets/doubt-creature-concept.png",
+      "sha256": "49f418241e4969e5c7d1da625620bd4aa5a2d1c0177b94f5c1be0c8e26dbc361"
+    },
+    {
+      "file": "play/story/assets/faith-grandmother-rabbit-portrait-concept.png",
+      "sha256": "4b2f1a2e8bc72d5442a5a0d4c5f772d7d681681a96084a04c2e5a5f40a7c47f9"
+    },
+    {
+      "file": "play/story/assets/faith-grandmother-rabbit-portrait-concept.provenance.json",
+      "sha256": "643a5de2f7520b20ad2fa2839bbf8661c33bfceb35f61924b6639e3de8f895b0"
+    },
+    {
+      "file": "play/story/assets/kitten-traveler-portrait-concept.png",
+      "sha256": "63c4983bae65b1982ef66b7b0b4606d48003c04d76851cf7440ec7f770d14cc2"
+    },
+    {
+      "file": "play/story/assets/mara-masked-portrait.png",
+      "sha256": "a67cc7a605afb0def6b748c855fa1e3ed6f79dd6d4e66203df46e9fcf3f1fd5b"
+    },
+    {
+      "file": "play/story/assets/mara-portrait-concept.png",
+      "sha256": "8e8067e3b67ae6037f2e9562b91d9ae14a9d667b92b6d7a2de389ba36d48f63c"
+    },
+    {
+      "file": "play/story/assets/mara-unmasked-portrait.png",
+      "sha256": "548172fae7562d31792aaf937e3ef2dbf372c59595d941b972b5b15db13df626"
+    },
+    {
+      "file": "play/story/completion-receipt.js",
+      "sha256": "ca4655c3ef6cbd79e9c16a17f9c7839d16235550503b8bc21bd711b599f71421"
+    },
+    {
+      "file": "play/story/data.js",
+      "sha256": "5b77a5099dabf21e28240f3410e75800e8b3d6d825ccc51008f763561dc74826"
+    },
+    {
+      "file": "play/story/dialogue.css",
+      "sha256": "5aad2531344c14278d593534fa98dcf96a557e14bf81104b6e19c0e7236480b5"
+    },
+    {
+      "file": "play/story/dialogue.js",
+      "sha256": "21597efd64ad1a9f34b3e9740f9a460111b88935de69e594adf5c74ea69dcb2a"
+    },
+    {
+      "file": "play/story/dialogue.json",
+      "sha256": "4ba48943f8de5bb9626ba12362e7e2e647772a61b310a407234c02d54a29b0a0"
+    },
+    {
+      "file": "play/story/doubt-stage.css",
+      "sha256": "451e2d71913688b8b61a0610adbc0782bd7aab807dacd19fa73aaa072b2f6fd0"
+    },
+    {
+      "file": "play/story/doubt-stage.js",
+      "sha256": "9ef1cce5dec3a1ce30531c5c7fff164d048def2ba41b22c5235282db0f241116"
+    },
+    {
+      "file": "play/story/flow.js",
+      "sha256": "cecf44b0752ac2371f6f3e193c361581bf1a00ce69b460efc44d1a9ab56f60e9"
+    },
+    {
+      "file": "play/story/handoff.js",
+      "sha256": "4dbab7fa341520977e4be6638b8da2d81442023d889eeab8f4a8b62b3e6f1aaa"
+    },
+    {
+      "file": "play/story/pending.js",
+      "sha256": "3835270982aabc881ec59de620e0fb3351110394a0cf06934a00020f9d8f1e9f"
+    },
+    {
+      "file": "play/story/store.js",
+      "sha256": "4ba829c9a868173c54fc0182fa32e276b8c15f3f7b64ef66ccaab1236ed542c3"
+    },
+    {
+      "file": "right-effort/book/book-data.js",
+      "sha256": "7913fc95eba497b2ac36bbbea45ed5bac577d51325890b0728d72c18df5feec6"
+    },
+    {
+      "file": "right-effort/book/book.css",
+      "sha256": "9c1c7318cceabd1295ed42ec57802d347108875ba82dd86df1b012f57f6788a0"
+    },
+    {
+      "file": "right-effort/book/book.js",
+      "sha256": "35dd169edfc6cab1ff8c165d3dda7bb6eca7a4fd32e6c68463f3a03ad15d254b"
+    },
+    {
+      "file": "right-effort/book/index.html",
+      "sha256": "14ea992dd33369bdd78c181748c03c9162b16c6d0d2805c707cd8c90a1e05b08"
+    },
+    {
+      "file": "right-effort/book/panel-focus-data.js",
+      "sha256": "0b7359d6f3b246d9d4ef1e89a0df8114111c73357142722d457026227fea9da6"
+    },
+    {
+      "file": "right-effort/guide.css",
+      "sha256": "acf065ad8f78be123020c318def9cb850c22dff7fe26f0e648a2f27e9d2d227e"
+    },
+    {
+      "file": "right-effort/index.html",
+      "sha256": "6f277ec37a53eeae4a94f5ac98f1643542dccb6dfb87e72e6f7f656560452698"
+    },
+    {
+      "file": "scripture-bilingual/LICENSE.md",
+      "sha256": "3e0902e5fc6a09231b01438fa85cd374527c068d7c293329a9c91f14aea37f5f"
+    },
+    {
+      "file": "scripture-bilingual/README.md",
+      "sha256": "c210f958d0b2997c942da9fc8caab9ec7fb9ee5d54d993b365b5d5b1892f903e"
+    },
+    {
+      "file": "scripture-bilingual/attribution.html",
+      "sha256": "53631e62f14196b505a418114fa3acc15dfcfb0d58426ae090e4f788b2c36dd9"
+    },
+    {
+      "file": "scripture-bilingual/bilingual.css",
+      "sha256": "a59e0def479b99768d3eb1b0ec15b8207ea230b820a9fe3a715d37a2ecf62210"
+    },
+    {
+      "file": "scripture-bilingual/bilingual.js",
+      "sha256": "637328ca0fa992f6cb69e27310bd40d9c74b06bc3f2faa7f4f18fe45b181ce6c"
+    },
+    {
+      "file": "scripture-bilingual/data/an10.176.json",
+      "sha256": "bab54cb098261e966202c80215c6020b39786aa2e58138e8448ca15d1f74fefc"
+    },
+    {
+      "file": "scripture-bilingual/data/an10.53.json",
+      "sha256": "7dde4ecc60ed37d55d5bd13ce33a97ce570c49b7903e78aa5bdd6fb504a25b70"
+    },
+    {
+      "file": "scripture-bilingual/data/an11.1.json",
+      "sha256": "516b003fe9192123fb6264f5c9fca801da24dd8865b1c4c745a622858688d3d0"
+    },
+    {
+      "file": "scripture-bilingual/data/an3.65.json",
+      "sha256": "de942412e514f897ca2d99874817a5f949eb44c06e5b3738b99f797278cce28b"
+    },
+    {
+      "file": "scripture-bilingual/data/an4.14.json",
+      "sha256": "6b9494e34b431ee4e0cf2c94e17ff23f2a58e593440719078badefdaf6599a7d"
+    },
+    {
+      "file": "scripture-bilingual/data/an4.170.json",
+      "sha256": "db76f3cb5406bc85f5c919f703a3388eb063d59a0b5d68d1e16687eb4d3f9dd7"
+    },
+    {
+      "file": "scripture-bilingual/data/an4.49.json",
+      "sha256": "3e3fc5cbee3523595dce995649ef8fcfc498d33960f8fb9bea0cffdc7b567447"
+    },
+    {
+      "file": "scripture-bilingual/data/an4.88.json",
+      "sha256": "1cbd2cc22a5a21eaa431b2fc3baefb946f6eb992d709b72bc407d43c7743cf0c"
+    },
+    {
+      "file": "scripture-bilingual/data/an5.15.json",
+      "sha256": "534302421b964b10eb6cf3242ca364c8dd677b9b921560c39373f7449aae8cbb"
+    },
+    {
+      "file": "scripture-bilingual/data/an5.98.json",
+      "sha256": "1cecbf6a8395ef85f484298f83ccff031b15d3df265b896fec94e321bf17f533"
+    },
+    {
+      "file": "scripture-bilingual/data/an6.55.json",
+      "sha256": "4deb44ece39994b6e2f4be976d3f66b7f28d089d202f8ed0dd1aa947a9e4b772"
+    },
+    {
+      "file": "scripture-bilingual/data/dn2.json",
+      "sha256": "2d82b8a740985228a6a0aa4cfc178e084714882b1602974e2211491f8c5033bd"
+    },
+    {
+      "file": "scripture-bilingual/data/dn27.json",
+      "sha256": "61ed29a0e04b725d9f3349b1ed4b1148d071de1fb64514079078bea0eab855f1"
+    },
+    {
+      "file": "scripture-bilingual/data/dn33.json",
+      "sha256": "55f408703269b7d2e574161894b49a529e014dc2f7718ad7b1ea7c85899e4ede"
+    },
+    {
+      "file": "scripture-bilingual/data/mn10.json",
+      "sha256": "0c921219cd64f939ad53596cab4e4fb7006eb49e93abffebfd64bca9263eee69"
+    },
+    {
+      "file": "scripture-bilingual/data/mn117.json",
+      "sha256": "c0c99f6e0ffb032273dea1c23ba36f0c86a9c5d618981de7994ac0b694fa21ca"
+    },
+    {
+      "file": "scripture-bilingual/data/mn118.json",
+      "sha256": "54517fce42c970f393db31731a5a660e3561a96bae50e45a0e7a5cf4123cf52f"
+    },
+    {
+      "file": "scripture-bilingual/data/mn148.json",
+      "sha256": "1304fddc84d739150a786934fb782cd110f35e6e279b0af1e420d7c503de3a1e"
+    },
+    {
+      "file": "scripture-bilingual/data/mn19.json",
+      "sha256": "beeef9a47dc590e05e68d6dcfa37dcc4534129be910663d6846618e4fd15cdb2"
+    },
+    {
+      "file": "scripture-bilingual/data/mn22.json",
+      "sha256": "6aef57bdef865ac11bfc3ac35eb40b325652ae7b7b7100ac3e081632b9c8c4e7"
+    },
+    {
+      "file": "scripture-bilingual/data/sn12.2.json",
+      "sha256": "5b6403c27f4ca1a4d5467250a3f75eae121bf4f142851abca399cdbed127a831"
+    },
+    {
+      "file": "scripture-bilingual/data/sn12.35.json",
+      "sha256": "98f40d502d0be8048ca5d64f9111f28f268bbaf579a7587599eaac4fcf2857e3"
+    },
+    {
+      "file": "scripture-bilingual/data/sn12.39.json",
+      "sha256": "6b48dc7beabe0b0401611ab93bedf8f67f8a3006c70ad3a753b213b3a22f153a"
+    },
+    {
+      "file": "scripture-bilingual/data/sn12.51.json",
+      "sha256": "dbcb90755a637948943dcac94486956c848d713d52c2c42e0afd84e348437e95"
+    },
+    {
+      "file": "scripture-bilingual/data/sn12.61.json",
+      "sha256": "bae42aa8aaebac297940720ac458aedb4fd56f86ba7309ffbf9807e76924aaca"
+    },
+    {
+      "file": "scripture-bilingual/data/sn12.65.json",
+      "sha256": "addb3a885c43422e00ed55c089e368b369e49d55bd9da8f6748682d6ebbf5004"
+    },
+    {
+      "file": "scripture-bilingual/data/sn12.66.json",
+      "sha256": "c7d4d5215c41b0dee4c4180f647f187bb4626bbb143f424413f9655f3ad6f850"
+    },
+    {
+      "file": "scripture-bilingual/data/sn14.9.json",
+      "sha256": "b1a0ef83bd43140b50fee27db90a2344fa7557c2827ef942a0d3b41757eeb961"
+    },
+    {
+      "file": "scripture-bilingual/data/sn22.105.json",
+      "sha256": "480dc037671d96fe1e393faedb37c8055902173e660af926b2a96e77bf9222a0"
+    },
+    {
+      "file": "scripture-bilingual/data/sn22.47.json",
+      "sha256": "ccc04675c58d02fbb5545861dd5da11ea36b2a9b25bd7b26e34e6795461c2921"
+    },
+    {
+      "file": "scripture-bilingual/data/sn22.48.json",
+      "sha256": "d8a42b05061445a9109b58767395b5f2fb645297e34caa38436ddba05c5ff523"
+    },
+    {
+      "file": "scripture-bilingual/data/sn22.56.json",
+      "sha256": "3aac7f6327b5148a1968d679c2924fc9fea5c84058ea175f41602ee42c09d20a"
+    },
+    {
+      "file": "scripture-bilingual/data/sn22.79.json",
+      "sha256": "5cd2586cda454b0dd946f3d73975490fc06466cddac8b4c2286fdb21b648495f"
+    },
+    {
+      "file": "scripture-bilingual/data/sn22.82.json",
+      "sha256": "6dd599389adb03d251e23cd385e12e60386203cac3435d955b8e563fb77b9266"
+    },
+    {
+      "file": "scripture-bilingual/data/sn22.90.json",
+      "sha256": "639337600358aff573d87f68e18ec745538ec0f768925cc32f1599446015a893"
+    },
+    {
+      "file": "scripture-bilingual/data/sn22.91.json",
+      "sha256": "6b657b898e73a6377df4fb44fbbdc7a1c692dfa1fcccf6baa034587698cf3344"
+    },
+    {
+      "file": "scripture-bilingual/data/sn22.99.json",
+      "sha256": "519815863b109aebef6af37d3386213c4b404dc9f99b3915342831e94b512b73"
+    },
+    {
+      "file": "scripture-bilingual/data/sn35.230.json",
+      "sha256": "b6e0807a37290c495d4c99773c393bb996ff73d1eb90d8fcd9cb6c9f735b60c0"
+    },
+    {
+      "file": "scripture-bilingual/data/sn35.232.json",
+      "sha256": "daf84e15872ef6cef137855819af7824a709b73fa304ecf59ad4044d02b7def5"
+    },
+    {
+      "file": "scripture-bilingual/data/sn35.235.json",
+      "sha256": "8323dd466e97bfbe57ab4f37372b87ddeb856cb02d928001e130e5bdd7ec4e57"
+    },
+    {
+      "file": "scripture-bilingual/data/sn36.3.json",
+      "sha256": "5d528b66b219b0b0162ba2f00d0da914741047855cbc36746378638486c45ee9"
+    },
+    {
+      "file": "scripture-bilingual/data/sn36.31.json",
+      "sha256": "f1b9e9d020b29f55c77d1e1e8ba0c94a319da44c50b35ffc0c19953ad36b18b2"
+    },
+    {
+      "file": "scripture-bilingual/data/sn38.16.json",
+      "sha256": "fbfdbca8b6b441546a90ed5d4a086b414bcc233d88f27bee88610e6eeb77df46"
+    },
+    {
+      "file": "scripture-bilingual/data/sn45.1.json",
+      "sha256": "72229d036a6c378964a61550a62f6af12a575c53830d72cf73587a40dbeb8c99"
+    },
+    {
+      "file": "scripture-bilingual/data/sn45.21.json",
+      "sha256": "d0cbc14ef391d0bd49586c0c9f5545d14fec93f87cf5e7dcfb43a762ff5dec7f"
+    },
+    {
+      "file": "scripture-bilingual/data/sn45.34.json",
+      "sha256": "ea9c57af1d1701460fcc7036e1c7c88317af6e51d62802f3a88e318392dbe6f9"
+    },
+    {
+      "file": "scripture-bilingual/data/sn46.51.json",
+      "sha256": "3c3e033106a7b026b8a160915af89d17403b4ac452bcf659310d7e06e4a2cc09"
+    },
+    {
+      "file": "scripture-bilingual/data/sn46.52.json",
+      "sha256": "e3f52c7c3ac2a69b14639bac8bf5839e8292f592e6bbfe0361aa17567d6a1ea1"
+    },
+    {
+      "file": "scripture-bilingual/data/sn46.53.json",
+      "sha256": "062def57412dcf5d35421b820f68c01f70a2ca524bb0fffba591934308b9fc6c"
+    },
+    {
+      "file": "scripture-bilingual/data/sn46.55.json",
+      "sha256": "b15c69e1aa5a2aae1edd058c2765648144563022d045d9b8b2cd9ed235ed5918"
+    },
+    {
+      "file": "scripture-bilingual/data/sn47.4.json",
+      "sha256": "1ce56cf45b5c190ce4886ae2e8ca4a3a2999e41b4d03b41861a63d8b7369c283"
+    },
+    {
+      "file": "scripture-bilingual/data/sn48.10.json",
+      "sha256": "f77c3fcfd18c1b8df8d99db2fc6e49a2efbe525a467c2d424cc3a648886cfc5d"
+    },
+    {
+      "file": "scripture-bilingual/data/sn48.43.json",
+      "sha256": "873b4cd652b41d652ea8753141221dc1afdfd4046be05d8861353343f80a1345"
+    },
+    {
+      "file": "scripture-bilingual/data/sn48.52.json",
+      "sha256": "2745ea68dd417de6a6c8c7091546e4b854fa4f3dde33e1f5422a199f5724f444"
+    },
+    {
+      "file": "scripture-bilingual/data/sn48.8.json",
+      "sha256": "c0227f236e3117d780a30b33f1188fcdb3a7c8fb567ed2006ee65feb3852d409"
+    },
+    {
+      "file": "scripture-bilingual/data/sn49.1-12.json",
+      "sha256": "72e413f2081b152187f3d4fcfcaabe4bf2b05c47561574b406ee2996799998bd"
+    },
+    {
+      "file": "scripture-bilingual/data/sn49.23-34.json",
+      "sha256": "b86bb6b5f66c949636a40c3d4f5c61e1a5f4e55bad2a14e06fcd51cd71061efb"
+    },
+    {
+      "file": "scripture-bilingual/data/sn51.11.json",
+      "sha256": "70bd4eaab38eac2929f47f3e26db84627c2c35fc692a958efd503c9c5f89d33d"
+    },
+    {
+      "file": "scripture-bilingual/data/sn51.13.json",
+      "sha256": "6601097ac12b4648c067631a3c0442be8f541411c5869d9533cbd91d4abdfa20"
+    },
+    {
+      "file": "scripture-bilingual/data/sn51.15.json",
+      "sha256": "e4a6cd45b80a7e2461ed3f1ca2877df93172e59e510098301a3ab2ba4ca4c2f0"
+    },
+    {
+      "file": "scripture-bilingual/data/sn51.20.json",
+      "sha256": "f8153199a30b9bdc9d7187f5f8942841006569a5669decf60f889f351b9611d6"
+    },
+    {
+      "file": "scripture-bilingual/data/sn51.22.json",
+      "sha256": "0cd6e036b1e2c625eeed8621adea5e4af9545037304d635f88c3d8b8bc10fc9a"
+    },
+    {
+      "file": "scripture-bilingual/data/sn54.13.json",
+      "sha256": "cbb42109d3bfcf125f137becd8e13219dc1b44f6ad453747c7f89ddf33d9b7c3"
+    },
+    {
+      "file": "scripture-bilingual/data/sn55.1.json",
+      "sha256": "2425b144ea687187c9af43250acdc7567d7a33047fdbffce835d03965cddce79"
+    },
+    {
+      "file": "scripture-bilingual/data/sn55.5.json",
+      "sha256": "5398869520d5a099014beaafdcede1d93b7a562f600bafc6c78f8582d66494f6"
+    },
+    {
+      "file": "scripture-bilingual/data/ud1.10.json",
+      "sha256": "b07ab0bfc71fe9a3dedb5adf0607fe41e1475cfc4f801041da2ab2f7015856c2"
+    },
+    {
+      "file": "scripture-bilingual/guide-map.json",
+      "sha256": "79ae2f2fa65be090e0f11d48e3b149c80fc34c8e36e400cba2587e30cd1379f5"
+    },
+    {
+      "file": "seven-factors/assets/01.webp",
+      "sha256": "d55e4039907d30b4e6c489774ff513151440882083767c56c54e28fc8b8e5b71"
+    },
+    {
+      "file": "seven-factors/assets/02.webp",
+      "sha256": "03ce8b915d26a7ecdb9ce35da3e0e84e3755c2eeb1b3b128759a34bdee1dea0a"
+    },
+    {
+      "file": "seven-factors/assets/03.webp",
+      "sha256": "c1babbbc1265e717463d7b9c87500a743902979421a20105f5fb6031a595d1ab"
+    },
+    {
+      "file": "seven-factors/assets/04.webp",
+      "sha256": "17cbca01b556f43640ba1ed9299c330e9f57e6708e69f0a846b5eb5fc9ca53b5"
+    },
+    {
+      "file": "seven-factors/assets/05.webp",
+      "sha256": "3b9d0534ed02bd36924386514cb22a02770d4e4ed459f6e05f2987c69fdf39db"
+    },
+    {
+      "file": "seven-factors/assets/06.webp",
+      "sha256": "bbd87056bda0f162ef62919e8a5fb677f9e44e8ba6e84b6933c678458f9c6270"
+    },
+    {
+      "file": "seven-factors/assets/07.webp",
+      "sha256": "1e592f5645a2691657064dcbe1496e9f074655ee9db0da0d32e73e87d1c821b3"
+    },
+    {
+      "file": "seven-factors/assets/08.webp",
+      "sha256": "7ebe8f0ec21fab423dd1a2279a71b9b0f47b4d4a2f9a02926474d8dec324a665"
+    },
+    {
+      "file": "seven-factors/assets/09.webp",
+      "sha256": "f930e1e0cc89a4b1ca61321945775a40feee7114275d9bf2ecd6829d8e15000d"
+    },
+    {
+      "file": "seven-factors/assets/10.webp",
+      "sha256": "5ffa08b79b1e96755f28c6311a2e40de8f2553e01d91a9a1fabc52fb436f03b9"
+    },
+    {
+      "file": "seven-factors/assets/11.webp",
+      "sha256": "42df54718fe2bc0ac714654cf628070b987aac5c91519d5c93449dc15177b97e"
+    },
+    {
+      "file": "seven-factors/assets/12.webp",
+      "sha256": "0f2719034e01ec879e6af050db5ae1ea1e8714dcb7af85a5785a09d82fcdd66e"
+    },
+    {
+      "file": "seven-factors/assets/13.jpeg",
+      "sha256": "4ee97b8a294eb0b38f41636a793917d8c74404a10cf266fa3c34818acec1a695"
+    },
+    {
+      "file": "seven-factors/book/book-data.js",
+      "sha256": "136dc707236dedc0e3a3a022c1df702d7bcbbc7e577eae41fad3b5788c3805cc"
+    },
+    {
+      "file": "seven-factors/book/book.css",
+      "sha256": "f4a1e57f3a6c564eb5339a37612267dc56cb12eacd9a3b94691dc6b6f3af8bd4"
+    },
+    {
+      "file": "seven-factors/book/book.js",
+      "sha256": "9417f687445120e6cea67549ea7276c2f8ea6eb3856b1a92c7895c4b66063365"
+    },
+    {
+      "file": "seven-factors/book/index.html",
+      "sha256": "44515407d6437ce0fd8261e0124d5d7b7a5dc111aeba2b2cb3163e2fd8829ce8"
+    },
+    {
+      "file": "seven-factors/book/panel-focus-data.js",
+      "sha256": "db13784dd964c60fce38683d56d080d362e0347e906b6e21823b24218541a657"
+    },
+    {
+      "file": "seven-factors/guide.css",
+      "sha256": "acf065ad8f78be123020c318def9cb850c22dff7fe26f0e648a2f27e9d2d227e"
+    },
+    {
+      "file": "seven-factors/index.html",
+      "sha256": "dbc8132d638dda34214a738ce967c91c5830500b8ede3ada865c69fe051c6edb"
+    },
+    {
+      "file": "six-senses/book/index.html",
+      "sha256": "ed8d4c916433bcd2d751c0c56268def84909cd3c13730eda1a85f3feb934bd6e"
+    },
+    {
+      "file": "six-senses/book/panel-focus-data.js",
+      "sha256": "4d45968efaf2bfdc5e9e66eee1663c2f5257a82f4ad76dea58c056a4ce41de90"
+    },
+    {
+      "file": "six-senses/cover.webp",
+      "sha256": "241d0ad99ec6074a94cd4affd2fadd5bd7e4617f6f114b141dbc065d9d63d98a"
+    },
+    {
+      "file": "six-senses/index.html",
+      "sha256": "6289dee88b87891f6db5a5ac811e95da6024d9b3b439d54e13057f3662d7f39c"
+    },
+    {
+      "file": "twelve-links/assets/manifest.json",
+      "sha256": "9b87ad99a2ab145708e16a8ccdd13d18c1da9eb9e938931829909ba11bcd7d6a"
+    },
+    {
+      "file": "twelve-links/assets/scene-01.webp",
+      "sha256": "4f51c8d834a0e487660fdfa4edbd130157e283b7f9b344fd0e840ae54c511843"
+    },
+    {
+      "file": "twelve-links/assets/scene-02.webp",
+      "sha256": "ff6111acfe31de50d8043d40c1192221feda203d8846e165804108afea0406a7"
+    },
+    {
+      "file": "twelve-links/assets/scene-03.webp",
+      "sha256": "38a6e7d1d07b83ed331116a0d7f50305c0aa2341d6b8f5aed809b57bb587643d"
+    },
+    {
+      "file": "twelve-links/assets/scene-04.webp",
+      "sha256": "9a65c3269c9307bfeff38268c60e6371a7a265e850a91fbdfbf910d665a86279"
+    },
+    {
+      "file": "twelve-links/assets/scene-05.webp",
+      "sha256": "2cc88db7e69d0fd37e5fb5c09c3d5478c27e7c447b0aa3475908d37d3504e705"
+    },
+    {
+      "file": "twelve-links/assets/scene-06.webp",
+      "sha256": "fa68670819f4be98334eaaabe9d3b93e59de6cdc804d22e3eff603a89f9a1d29"
+    },
+    {
+      "file": "twelve-links/assets/scene-07.webp",
+      "sha256": "2f2441648ded164c88547797aee3c18657849003c05dc029346405132886f86d"
+    },
+    {
+      "file": "twelve-links/assets/scene-08.webp",
+      "sha256": "3b60969a6a3a3c7df30e3bf28cbc84dd1e7e51fecbb8fb60319c35e83977c84e"
+    },
+    {
+      "file": "twelve-links/assets/scene-09.webp",
+      "sha256": "233fdbd3913421e277ba4e90edd7bc2f32e13ed5d1c5e9e20473cb3425e322ac"
+    },
+    {
+      "file": "twelve-links/assets/scene-10.webp",
+      "sha256": "d331bef405e0765b3206db291d801ad52e65052d5f1627fca908f002e660ffe2"
+    },
+    {
+      "file": "twelve-links/assets/scene-11-right-dark.webp",
+      "sha256": "fe9be537d29856200bed7474da5781b99e229417cb1a28eb16e1f06185bd806b"
+    },
+    {
+      "file": "twelve-links/assets/scene-11.webp",
+      "sha256": "9caac3bb8ccc464903ec8f9194c5bc2c2d0ab81fcbbd33ebb641d456e6103b95"
+    },
+    {
+      "file": "twelve-links/assets/scene-12.webp",
+      "sha256": "e123b4465f767cfa635ea448ea8ea1453a7775558a179a944001b315ce64c348"
+    },
+    {
+      "file": "twelve-links/assets/scene-13.webp",
+      "sha256": "8fdee53fe1415f058d7fd6efca5e2b4545dcd5b66485a2c42d29e52eed26f8ca"
+    },
+    {
+      "file": "twelve-links/assets/scene-14.webp",
+      "sha256": "386c322718203f9975c71ccf49fe4f643ae7204214dd6e2ae25ea74b1a448fdc"
+    },
+    {
+      "file": "twelve-links/assets/scene-15.webp",
+      "sha256": "0b3388a102bef755628f8c3cd8e6c3d6c0a6e3bd363284d78861f9b2e2c487ee"
+    },
+    {
+      "file": "twelve-links/assets/scene-16-corrected.png",
+      "sha256": "37eac77c6d3c56c29a28da1ff53a08ab319d30bedfade602c82f7d0f2e4d54f2"
+    },
+    {
+      "file": "twelve-links/assets/scene-16.webp",
+      "sha256": "3b5b655250fbc5e3093d7c7dd4e647fb556eefe866f6214ea91c7d324a721455"
+    },
+    {
+      "file": "twelve-links/assets/scene-17.webp",
+      "sha256": "ec2668b7f5f1faf46c1fbb5e335b4e3a07e6f893b39c1e2c03b870170cfb9104"
+    },
+    {
+      "file": "twelve-links/assets/wheel-labels.json",
+      "sha256": "04f7560ba16d8663cfdf5d8b84051d9ebcb787088a564225b2d4b4b59c7fc7ec"
+    },
+    {
+      "file": "twelve-links/assets/wheel-of-life.jpg",
+      "sha256": "6ccfe4350f8be1aee6adadb783fb8baa31468be44b9f19900bae2a43e5aaa5f8"
+    },
+    {
+      "file": "twelve-links/book/book-data.js",
+      "sha256": "e8c5cca8860b07b067f2f73a9669fbfa378c41bce4b97ffb7a6f7c39140e4582"
+    },
+    {
+      "file": "twelve-links/book/book.css",
+      "sha256": "bf00b3566d069d1835d1b2e6a862c98d4fd49c6c02bf675ddd807c21558f5587"
+    },
+    {
+      "file": "twelve-links/book/book.js",
+      "sha256": "eb30b9f909e168044a8b9b112223e7c6e6138bd29632c5ec7b68d0d2065c6faa"
+    },
+    {
+      "file": "twelve-links/book/index.html",
+      "sha256": "64bd69134a5d8d1f8f724a55383483553e7c3e0485ede3c159150bf13c4fee4f"
+    },
+    {
+      "file": "twelve-links/cover.webp",
+      "sha256": "4f51c8d834a0e487660fdfa4edbd130157e283b7f9b344fd0e840ae54c511843"
+    },
+    {
+      "file": "twelve-links/guide.css",
+      "sha256": "ff4c1d1f13d358e81580de706b4755542fed956278d349602cf1c1ea755f0dd2"
+    },
+    {
+      "file": "twelve-links/index.html",
+      "sha256": "30e58655c94891bbeeebc3ae98b3936c17246854034393634430a99f7d00e17d"
+    },
+    {
+      "file": "twelve-links/storyboard.csv",
+      "sha256": "e7fa96f415be52d7262a057ca4c8f5686576381c82f6ea1e9378b4af69f3178d"
+    }
+  ],
+  "readingPrefixes": [
+    {
+      "prefix": 0,
+      "book": "four-truths",
+      "canRead": true,
+      "canComplete": true
+    },
+    {
+      "prefix": 0,
+      "book": "five-aggregates",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 0,
+      "book": "six-senses",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 0,
+      "book": "twelve-links",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 0,
+      "book": "eightfold-path",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 0,
+      "book": "four-purities-six-recollections",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 0,
+      "book": "mindfulness",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 0,
+      "book": "right-effort",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 0,
+      "book": "anapana",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 0,
+      "book": "iddhipada",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 0,
+      "book": "four-jhanas",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 0,
+      "book": "five-roots-powers",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 0,
+      "book": "seven-factors",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 0,
+      "book": "four-fruits-ten-fetters",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 1,
+      "book": "four-truths",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 1,
+      "book": "five-aggregates",
+      "canRead": true,
+      "canComplete": true
+    },
+    {
+      "prefix": 1,
+      "book": "six-senses",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 1,
+      "book": "twelve-links",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 1,
+      "book": "eightfold-path",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 1,
+      "book": "four-purities-six-recollections",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 1,
+      "book": "mindfulness",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 1,
+      "book": "right-effort",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 1,
+      "book": "anapana",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 1,
+      "book": "iddhipada",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 1,
+      "book": "four-jhanas",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 1,
+      "book": "five-roots-powers",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 1,
+      "book": "seven-factors",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 1,
+      "book": "four-fruits-ten-fetters",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 2,
+      "book": "four-truths",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 2,
+      "book": "five-aggregates",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 2,
+      "book": "six-senses",
+      "canRead": true,
+      "canComplete": true
+    },
+    {
+      "prefix": 2,
+      "book": "twelve-links",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 2,
+      "book": "eightfold-path",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 2,
+      "book": "four-purities-six-recollections",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 2,
+      "book": "mindfulness",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 2,
+      "book": "right-effort",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 2,
+      "book": "anapana",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 2,
+      "book": "iddhipada",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 2,
+      "book": "four-jhanas",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 2,
+      "book": "five-roots-powers",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 2,
+      "book": "seven-factors",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 2,
+      "book": "four-fruits-ten-fetters",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 3,
+      "book": "four-truths",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 3,
+      "book": "five-aggregates",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 3,
+      "book": "six-senses",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 3,
+      "book": "twelve-links",
+      "canRead": true,
+      "canComplete": true
+    },
+    {
+      "prefix": 3,
+      "book": "eightfold-path",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 3,
+      "book": "four-purities-six-recollections",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 3,
+      "book": "mindfulness",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 3,
+      "book": "right-effort",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 3,
+      "book": "anapana",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 3,
+      "book": "iddhipada",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 3,
+      "book": "four-jhanas",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 3,
+      "book": "five-roots-powers",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 3,
+      "book": "seven-factors",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 3,
+      "book": "four-fruits-ten-fetters",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 4,
+      "book": "four-truths",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 4,
+      "book": "five-aggregates",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 4,
+      "book": "six-senses",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 4,
+      "book": "twelve-links",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 4,
+      "book": "eightfold-path",
+      "canRead": true,
+      "canComplete": true
+    },
+    {
+      "prefix": 4,
+      "book": "four-purities-six-recollections",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 4,
+      "book": "mindfulness",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 4,
+      "book": "right-effort",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 4,
+      "book": "anapana",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 4,
+      "book": "iddhipada",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 4,
+      "book": "four-jhanas",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 4,
+      "book": "five-roots-powers",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 4,
+      "book": "seven-factors",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 4,
+      "book": "four-fruits-ten-fetters",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 5,
+      "book": "four-truths",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 5,
+      "book": "five-aggregates",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 5,
+      "book": "six-senses",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 5,
+      "book": "twelve-links",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 5,
+      "book": "eightfold-path",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 5,
+      "book": "four-purities-six-recollections",
+      "canRead": true,
+      "canComplete": true
+    },
+    {
+      "prefix": 5,
+      "book": "mindfulness",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 5,
+      "book": "right-effort",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 5,
+      "book": "anapana",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 5,
+      "book": "iddhipada",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 5,
+      "book": "four-jhanas",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 5,
+      "book": "five-roots-powers",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 5,
+      "book": "seven-factors",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 5,
+      "book": "four-fruits-ten-fetters",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 6,
+      "book": "four-truths",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 6,
+      "book": "five-aggregates",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 6,
+      "book": "six-senses",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 6,
+      "book": "twelve-links",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 6,
+      "book": "eightfold-path",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 6,
+      "book": "four-purities-six-recollections",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 6,
+      "book": "mindfulness",
+      "canRead": true,
+      "canComplete": true
+    },
+    {
+      "prefix": 6,
+      "book": "right-effort",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 6,
+      "book": "anapana",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 6,
+      "book": "iddhipada",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 6,
+      "book": "four-jhanas",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 6,
+      "book": "five-roots-powers",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 6,
+      "book": "seven-factors",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 6,
+      "book": "four-fruits-ten-fetters",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 7,
+      "book": "four-truths",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 7,
+      "book": "five-aggregates",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 7,
+      "book": "six-senses",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 7,
+      "book": "twelve-links",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 7,
+      "book": "eightfold-path",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 7,
+      "book": "four-purities-six-recollections",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 7,
+      "book": "mindfulness",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 7,
+      "book": "right-effort",
+      "canRead": true,
+      "canComplete": true
+    },
+    {
+      "prefix": 7,
+      "book": "anapana",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 7,
+      "book": "iddhipada",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 7,
+      "book": "four-jhanas",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 7,
+      "book": "five-roots-powers",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 7,
+      "book": "seven-factors",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 7,
+      "book": "four-fruits-ten-fetters",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 8,
+      "book": "four-truths",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 8,
+      "book": "five-aggregates",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 8,
+      "book": "six-senses",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 8,
+      "book": "twelve-links",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 8,
+      "book": "eightfold-path",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 8,
+      "book": "four-purities-six-recollections",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 8,
+      "book": "mindfulness",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 8,
+      "book": "right-effort",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 8,
+      "book": "anapana",
+      "canRead": true,
+      "canComplete": true
+    },
+    {
+      "prefix": 8,
+      "book": "iddhipada",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 8,
+      "book": "four-jhanas",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 8,
+      "book": "five-roots-powers",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 8,
+      "book": "seven-factors",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 8,
+      "book": "four-fruits-ten-fetters",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 9,
+      "book": "four-truths",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 9,
+      "book": "five-aggregates",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 9,
+      "book": "six-senses",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 9,
+      "book": "twelve-links",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 9,
+      "book": "eightfold-path",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 9,
+      "book": "four-purities-six-recollections",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 9,
+      "book": "mindfulness",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 9,
+      "book": "right-effort",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 9,
+      "book": "anapana",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 9,
+      "book": "iddhipada",
+      "canRead": true,
+      "canComplete": true
+    },
+    {
+      "prefix": 9,
+      "book": "four-jhanas",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 9,
+      "book": "five-roots-powers",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 9,
+      "book": "seven-factors",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 9,
+      "book": "four-fruits-ten-fetters",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 10,
+      "book": "four-truths",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 10,
+      "book": "five-aggregates",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 10,
+      "book": "six-senses",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 10,
+      "book": "twelve-links",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 10,
+      "book": "eightfold-path",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 10,
+      "book": "four-purities-six-recollections",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 10,
+      "book": "mindfulness",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 10,
+      "book": "right-effort",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 10,
+      "book": "anapana",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 10,
+      "book": "iddhipada",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 10,
+      "book": "four-jhanas",
+      "canRead": true,
+      "canComplete": true
+    },
+    {
+      "prefix": 10,
+      "book": "five-roots-powers",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 10,
+      "book": "seven-factors",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 10,
+      "book": "four-fruits-ten-fetters",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 11,
+      "book": "four-truths",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 11,
+      "book": "five-aggregates",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 11,
+      "book": "six-senses",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 11,
+      "book": "twelve-links",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 11,
+      "book": "eightfold-path",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 11,
+      "book": "four-purities-six-recollections",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 11,
+      "book": "mindfulness",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 11,
+      "book": "right-effort",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 11,
+      "book": "anapana",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 11,
+      "book": "iddhipada",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 11,
+      "book": "four-jhanas",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 11,
+      "book": "five-roots-powers",
+      "canRead": true,
+      "canComplete": true
+    },
+    {
+      "prefix": 11,
+      "book": "seven-factors",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 11,
+      "book": "four-fruits-ten-fetters",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 12,
+      "book": "four-truths",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 12,
+      "book": "five-aggregates",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 12,
+      "book": "six-senses",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 12,
+      "book": "twelve-links",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 12,
+      "book": "eightfold-path",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 12,
+      "book": "four-purities-six-recollections",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 12,
+      "book": "mindfulness",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 12,
+      "book": "right-effort",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 12,
+      "book": "anapana",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 12,
+      "book": "iddhipada",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 12,
+      "book": "four-jhanas",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 12,
+      "book": "five-roots-powers",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 12,
+      "book": "seven-factors",
+      "canRead": true,
+      "canComplete": true
+    },
+    {
+      "prefix": 12,
+      "book": "four-fruits-ten-fetters",
+      "canRead": false,
+      "canComplete": false
+    },
+    {
+      "prefix": 13,
+      "book": "four-truths",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 13,
+      "book": "five-aggregates",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 13,
+      "book": "six-senses",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 13,
+      "book": "twelve-links",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 13,
+      "book": "eightfold-path",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 13,
+      "book": "four-purities-six-recollections",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 13,
+      "book": "mindfulness",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 13,
+      "book": "right-effort",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 13,
+      "book": "anapana",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 13,
+      "book": "iddhipada",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 13,
+      "book": "four-jhanas",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 13,
+      "book": "five-roots-powers",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 13,
+      "book": "seven-factors",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 13,
+      "book": "four-fruits-ten-fetters",
+      "canRead": true,
+      "canComplete": true
+    },
+    {
+      "prefix": 14,
+      "book": "four-truths",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 14,
+      "book": "five-aggregates",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 14,
+      "book": "six-senses",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 14,
+      "book": "twelve-links",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 14,
+      "book": "eightfold-path",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 14,
+      "book": "four-purities-six-recollections",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 14,
+      "book": "mindfulness",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 14,
+      "book": "right-effort",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 14,
+      "book": "anapana",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 14,
+      "book": "iddhipada",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 14,
+      "book": "four-jhanas",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 14,
+      "book": "five-roots-powers",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 14,
+      "book": "seven-factors",
+      "canRead": true,
+      "canComplete": false
+    },
+    {
+      "prefix": 14,
+      "book": "four-fruits-ten-fetters",
+      "canRead": true,
+      "canComplete": false
+    }
+  ],
+  "connectionEdges": [
+    {
+      "id": "fjord-sandsea",
+      "leg": 1,
+      "reverse": false,
+      "error": 1.4114605500974343e-12,
+      "transport": "walk"
+    },
+    {
+      "id": "fjord-sandsea",
+      "leg": 1,
+      "reverse": true,
+      "error": 1.4114605500974343e-12,
+      "transport": "walk"
+    },
+    {
+      "id": "sandsea-effort",
+      "leg": 1,
+      "reverse": false,
+      "error": 3.179803779711421e-12,
+      "transport": "walk"
+    },
+    {
+      "id": "sandsea-effort",
+      "leg": 1,
+      "reverse": true,
+      "error": 3.179803779711421e-12,
+      "transport": "walk"
+    },
+    {
+      "id": "effort-bamboo",
+      "leg": 1,
+      "reverse": false,
+      "error": 1.4559018921847493e-12,
+      "transport": "walk"
+    },
+    {
+      "id": "effort-bamboo",
+      "leg": 1,
+      "reverse": true,
+      "error": 1.4559018921847493e-12,
+      "transport": "walk"
+    },
+    {
+      "id": "bamboo-wisdom",
+      "leg": 1,
+      "reverse": false,
+      "error": 2.6147972675971687e-12,
+      "transport": "walk"
+    },
+    {
+      "id": "bamboo-wisdom",
+      "leg": 1,
+      "reverse": true,
+      "error": 2.6147972675971687e-12,
+      "transport": "walk"
+    },
+    {
+      "id": "wisdom-peninsula",
+      "leg": 1,
+      "reverse": false,
+      "error": 9.996202490509049e-12,
+      "transport": "walk"
+    },
+    {
+      "id": "wisdom-peninsula",
+      "leg": 1,
+      "reverse": true,
+      "error": 9.996202490509049e-12,
+      "transport": "walk"
+    },
+    {
+      "id": "effort-peninsula",
+      "leg": 1,
+      "reverse": false,
+      "error": 8.699318382457652e-12,
+      "transport": "walk"
+    },
+    {
+      "id": "effort-peninsula",
+      "leg": 1,
+      "reverse": true,
+      "error": 8.699318382457652e-12,
+      "transport": "walk"
+    },
+    {
+      "id": "fjord-peninsula",
+      "leg": 1,
+      "reverse": false,
+      "error": 3.2862601528904634e-14,
+      "transport": "walk"
+    },
+    {
+      "id": "fjord-peninsula",
+      "leg": 1,
+      "reverse": true,
+      "error": 3.197442310920451e-14,
+      "transport": "walk"
+    },
+    {
+      "id": "fjord-peninsula",
+      "leg": 2,
+      "reverse": false,
+      "error": 8.355982572538778e-12,
+      "transport": "walk"
+    },
+    {
+      "id": "fjord-peninsula",
+      "leg": 2,
+      "reverse": true,
+      "error": 8.355982572538778e-12,
+      "transport": "walk"
+    },
+    {
+      "id": "fjord-peninsula",
+      "leg": 3,
+      "reverse": false,
+      "error": 2.8421709430404007e-13,
+      "transport": "walk"
+    },
+    {
+      "id": "fjord-peninsula",
+      "leg": 3,
+      "reverse": true,
+      "error": 2.859934511434403e-13,
+      "transport": "walk"
+    },
+    {
+      "id": "peninsula-harbor-mindfulness",
+      "leg": 1,
+      "reverse": false,
+      "error": 5.144329406903125e-12,
+      "transport": "walk"
+    },
+    {
+      "id": "peninsula-harbor-mindfulness",
+      "leg": 1,
+      "reverse": true,
+      "error": 5.137223979545524e-12,
+      "transport": "walk"
+    },
+    {
+      "id": "peninsula-mindfulness-ethics",
+      "leg": 1,
+      "reverse": false,
+      "error": 1.7621459846850485e-11,
+      "transport": "walk"
+    },
+    {
+      "id": "peninsula-mindfulness-ethics",
+      "leg": 1,
+      "reverse": true,
+      "error": 1.7621459846850485e-11,
+      "transport": "walk"
+    },
+    {
+      "id": "peninsula-ethics-concentration",
+      "leg": 1,
+      "reverse": false,
+      "error": 1.0402345651527867e-11,
+      "transport": "walk"
+    },
+    {
+      "id": "peninsula-ethics-concentration",
+      "leg": 1,
+      "reverse": true,
+      "error": 1.0402345651527867e-11,
+      "transport": "walk"
+    },
+    {
+      "id": "peninsula-concentration-wisdom",
+      "leg": 1,
+      "reverse": false,
+      "error": 3.956301952712238e-11,
+      "transport": "walk"
+    },
+    {
+      "id": "peninsula-concentration-wisdom",
+      "leg": 1,
+      "reverse": true,
+      "error": 3.956301952712238e-11,
+      "transport": "walk"
+    },
+    {
+      "id": "fjord-northsea",
+      "leg": 1,
+      "reverse": false,
+      "error": 7.105427357601002e-14,
+      "transport": "boat"
+    },
+    {
+      "id": "fjord-northsea",
+      "leg": 1,
+      "reverse": true,
+      "error": 7.105427357601002e-14,
+      "transport": "boat"
+    },
+    {
+      "id": "fjord-northsea",
+      "leg": 2,
+      "reverse": false,
+      "error": 3.970605375266e-12,
+      "transport": "boat"
+    },
+    {
+      "id": "fjord-northsea",
+      "leg": 2,
+      "reverse": true,
+      "error": 3.970605375266e-12,
+      "transport": "boat"
+    },
+    {
+      "id": "fjord-northsea",
+      "leg": 3,
+      "reverse": false,
+      "error": 5.684341886080802e-14,
+      "transport": "boat"
+    },
+    {
+      "id": "fjord-northsea",
+      "leg": 3,
+      "reverse": true,
+      "error": 5.684341886080802e-14,
+      "transport": "boat"
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "truth_wheel_ruin",
+      "regionId": "wisdom",
+      "point": {
+        "x": 424.7916666666667,
+        "y": 0,
+        "z": 177.95520659861444,
+        "regionId": "wisdom",
+        "pieceId": "wisdom"
+      },
+      "canonicalBookId": "four-truths"
+    },
+    {
+      "id": "aggregates_lake",
+      "regionId": "wisdom",
+      "point": {
+        "x": 407.96875,
+        "y": 0.95,
+        "z": 150.25265056928455,
+        "regionId": "wisdom",
+        "pieceId": "wisdom"
+      },
+      "canonicalBookId": "five-aggregates"
+    },
+    {
+      "id": "senses_lake",
+      "regionId": "wisdom",
+      "point": {
+        "x": 432.7083333333333,
+        "y": 0.95,
+        "z": 149.66339491829575,
+        "regionId": "wisdom",
+        "pieceId": "wisdom"
+      },
+      "canonicalBookId": "six-senses"
+    },
+    {
+      "id": "dependent_origination_court",
+      "regionId": "wisdom",
+      "point": {
+        "x": 403.28125,
+        "y": 0.8999999999999999,
+        "z": 171.26854009213378,
+        "regionId": "wisdom",
+        "pieceId": "wisdom"
+      },
+      "canonicalBookId": "twelve-links"
+    },
+    {
+      "id": "path_station",
+      "regionId": "wisdom",
+      "point": {
+        "x": 457.1875,
+        "y": 0.35,
+        "z": 179.04177616235046,
+        "regionId": "wisdom",
+        "pieceId": "wisdom"
+      },
+      "canonicalBookId": "eightfold-path"
+    },
+    {
+      "id": "fruition_valley",
+      "regionId": "wisdom",
+      "point": {
+        "x": 401.4583333333333,
+        "y": 2.1,
+        "z": 142.9321005863207,
+        "regionId": "wisdom",
+        "pieceId": "wisdom"
+      },
+      "canonicalBookId": "four-fruits-ten-fetters"
+    },
+    {
+      "id": "breathing_grove",
+      "regionId": "bamboo",
+      "point": {
+        "x": 355.3125,
+        "y": 0.9199999999999999,
+        "z": 169.00517444455224,
+        "regionId": "bamboo",
+        "pieceId": "bamboo"
+      },
+      "canonicalBookId": "anapana"
+    },
+    {
+      "id": "calm_insight_streams",
+      "regionId": "bamboo",
+      "point": {
+        "x": 358.2552083333333,
+        "y": 0.20529370300669142,
+        "z": 185.0421320195459,
+        "regionId": "bamboo",
+        "pieceId": "bamboo"
+      }
+    },
+    {
+      "id": "endeavor_boathouse",
+      "regionId": "bamboo",
+      "point": {
+        "x": 315.625,
+        "y": 0.1,
+        "z": 183.13753658839275,
+        "regionId": "bamboo",
+        "pieceId": "bamboo"
+      },
+      "canonicalBookId": "iddhipada"
+    },
+    {
+      "id": "jhana_water_garden",
+      "regionId": "bamboo",
+      "point": {
+        "x": 314.4270833333333,
+        "y": 2.0972117604121236,
+        "z": 155.74841099532688,
+        "regionId": "bamboo",
+        "pieceId": "bamboo"
+      },
+      "canonicalBookId": "four-jhanas"
+    },
+    {
+      "id": "effort_garden",
+      "regionId": "effort",
+      "point": {
+        "x": 246.71875,
+        "y": 1.1624999993106613,
+        "z": 160.18786883022008,
+        "regionId": "effort",
+        "pieceId": "effort"
+      },
+      "canonicalBookId": "right-effort"
+    },
+    {
+      "id": "wholesome_lake",
+      "regionId": "effort",
+      "point": {
+        "x": 246.45833333333334,
+        "y": 0.57,
+        "z": 179.11446224960324,
+        "regionId": "effort",
+        "pieceId": "effort"
+      },
+      "canonicalBookId": "eightfold-path"
+    },
+    {
+      "id": "mindfulness_pavilion",
+      "regionId": "sandsea",
+      "point": {
+        "x": 151.09375,
+        "y": 0.5354999985771329,
+        "z": 155.14145146487135,
+        "regionId": "sandsea",
+        "pieceId": "sandsea"
+      },
+      "canonicalBookId": "mindfulness"
+    },
+    {
+      "id": "inversion_grove",
+      "regionId": "sandsea",
+      "point": {
+        "x": 127.13541666666667,
+        "y": 0.90125,
+        "z": 145.71082623049503,
+        "regionId": "sandsea",
+        "pieceId": "sandsea"
+      },
+      "canonicalBookId": "mindfulness"
+    },
+    {
+      "id": "confidence_lagoon",
+      "regionId": "fjord",
+      "point": {
+        "x": 80.46875,
+        "y": 0.32500000174633725,
+        "z": 142.85121055893381,
+        "regionId": "fjord",
+        "pieceId": "fjord"
+      },
+      "canonicalBookId": "four-purities-six-recollections"
+    },
+    {
+      "id": "recollection_lighthouse",
+      "regionId": "fjord",
+      "point": {
+        "x": 51.770833333333336,
+        "y": 0.3781250004804128,
+        "z": 154.68944854655248,
+        "regionId": "fjord",
+        "pieceId": "fjord"
+      },
+      "canonicalBookId": "four-purities-six-recollections"
+    },
+    {
+      "id": "path_bridge_mindfulness",
+      "regionId": "peninsula",
+      "point": {
+        "x": 151.40625,
+        "y": 0.8949999999176312,
+        "z": 264.80787469016195,
+        "regionId": "peninsula",
+        "pieceId": "mindfulness"
+      },
+      "canonicalBookId": "eightfold-path"
+    },
+    {
+      "id": "path_bridge_effort_ethics",
+      "regionId": "peninsula",
+      "point": {
+        "x": 245.96354166666666,
+        "y": 0.8683333333333332,
+        "z": 265.95971932191503,
+        "regionId": "peninsula",
+        "pieceId": "ethics"
+      },
+      "canonicalBookId": "eightfold-path"
+    },
+    {
+      "id": "path_bridge_concentration",
+      "regionId": "peninsula",
+      "point": {
+        "x": 340.5208333333333,
+        "y": 0.8816666666224864,
+        "z": 265.3837970061679,
+        "regionId": "peninsula",
+        "pieceId": "concentration"
+      },
+      "canonicalBookId": "eightfold-path"
+    },
+    {
+      "id": "path_bridge_wisdom",
+      "regionId": "peninsula",
+      "point": {
+        "x": 442.7083333333333,
+        "y": 0.9028571410760415,
+        "z": 264.5211040481024,
+        "regionId": "peninsula",
+        "pieceId": "wisdom"
+      },
+      "canonicalBookId": "eightfold-path"
+    },
+    {
+      "id": "faculties_overview",
+      "regionId": "northsea",
+      "point": {
+        "x": 81.51041666666667,
+        "y": 0.055,
+        "z": 50.8414714195963,
+        "regionId": "northsea",
+        "pieceId": "faith"
+      },
+      "canonicalBookId": "five-roots-powers"
+    },
+    {
+      "id": "faith-root-power",
+      "regionId": "northsea",
+      "point": {
+        "x": 81.66666666666667,
+        "y": 0.55,
+        "z": 43.823461869489236,
+        "regionId": "northsea",
+        "pieceId": "faith"
+      },
+      "canonicalBookId": "five-roots-powers"
+    },
+    {
+      "id": "mindfulness-root-power",
+      "regionId": "northsea",
+      "point": {
+        "x": 154.609375,
+        "y": 0.3,
+        "z": 48.02970773009196,
+        "regionId": "northsea",
+        "pieceId": "mindfulness"
+      },
+      "canonicalBookId": "five-roots-powers"
+    },
+    {
+      "id": "effort-root-power",
+      "regionId": "northsea",
+      "point": {
+        "x": 240.80729166666666,
+        "y": 0.45,
+        "z": 44.38637447685162,
+        "regionId": "northsea",
+        "pieceId": "energy"
+      },
+      "canonicalBookId": "five-roots-powers"
+    },
+    {
+      "id": "concentration-root-power",
+      "regionId": "northsea",
+      "point": {
+        "x": 348.0989583333333,
+        "y": 0.5,
+        "z": 47.71410903547677,
+        "regionId": "northsea",
+        "pieceId": "concentration"
+      },
+      "canonicalBookId": "five-roots-powers"
+    },
+    {
+      "id": "wisdom-root-power",
+      "regionId": "northsea",
+      "point": {
+        "x": 444.296875,
+        "y": 1.6,
+        "z": 41.1169570944357,
+        "regionId": "northsea",
+        "pieceId": "wisdom"
+      },
+      "canonicalBookId": "five-roots-powers"
+    },
+    {
+      "id": "awakening_overview",
+      "regionId": "northsea",
+      "point": {
+        "x": 151.40625,
+        "y": 0.725,
+        "z": 16.70855953307092,
+        "regionId": "northsea",
+        "pieceId": "mindfulness"
+      },
+      "canonicalBookId": "seven-factors"
+    }
+  ],
+  "primaryJourneys": [
+    {
+      "bookId": "four-truths",
+      "id": "truth_wheel_ruin",
+      "steps": 16,
+      "modeChanges": 0,
+      "error": 1.2710574864626038e-13,
+      "seconds": 0.7970344228284492,
+      "distance": 4.463392767839316,
+      "routesUsed": [],
+      "elapsedMs": 356
+    },
+    {
+      "bookId": "five-aggregates",
+      "id": "aggregates_lake",
+      "steps": 255,
+      "modeChanges": 0,
+      "error": 0.036056242341632905,
+      "seconds": 12.123281505847517,
+      "distance": 67.89037643274618,
+      "routesUsed": [
+        "wisdom:lake-loop"
+      ],
+      "elapsedMs": 653
+    },
+    {
+      "bookId": "six-senses",
+      "id": "senses_lake",
+      "steps": 239,
+      "modeChanges": 0,
+      "error": 5.684341886080802e-14,
+      "seconds": 11.101546224114164,
+      "distance": 62.16865885503934,
+      "routesUsed": [
+        "wisdom:lake-loop"
+      ],
+      "elapsedMs": 606
+    },
+    {
+      "bookId": "twelve-links",
+      "id": "dependent_origination_court",
+      "steps": 102,
+      "modeChanges": 0,
+      "error": 5.684341886080802e-14,
+      "seconds": 4.8692508724263375,
+      "distance": 27.267804885587495,
+      "routesUsed": [
+        "wisdom:lake-loop"
+      ],
+      "elapsedMs": 395
+    },
+    {
+      "bookId": "eightfold-path",
+      "id": "path_station",
+      "steps": 141,
+      "modeChanges": 0,
+      "error": 1.1718571004216928e-13,
+      "seconds": 6.654802346832277,
+      "distance": 37.26689314226075,
+      "routesUsed": [
+        "wisdom:lake-loop",
+        "wisdom:station-approach-road",
+        "wisdom:station-veranda"
+      ],
+      "elapsedMs": 438
+    },
+    {
+      "bookId": "four-purities-six-recollections",
+      "id": "confidence_lagoon",
+      "steps": 1365,
+      "modeChanges": 0,
+      "error": 3.1776437161565096e-14,
+      "seconds": 64.60709956730489,
+      "distance": 361.7997575769083,
+      "routesUsed": [
+        "wisdom:lake-loop",
+        "wisdom:bamboo-west-exit",
+        "bamboo-wisdom",
+        "bamboo:bamboo-main-road",
+        "bamboo:woodland-footbridge",
+        "bamboo:bamboo-cave-path",
+        "bamboo:future-forest-path",
+        "effort-bamboo",
+        "effort:plains-main-road",
+        "sandsea-effort",
+        "sandsea:sandsea-main-road",
+        "fjord-sandsea",
+        "fjord:near-coastal-road"
+      ],
+      "elapsedMs": 1895
+    },
+    {
+      "bookId": "mindfulness",
+      "id": "mindfulness_pavilion",
+      "steps": 1073,
+      "modeChanges": 0,
+      "error": 5.684341886080802e-14,
+      "seconds": 50.928791910677575,
+      "distance": 285.201234699795,
+      "routesUsed": [
+        "wisdom:lake-loop",
+        "wisdom:bamboo-west-exit",
+        "bamboo-wisdom",
+        "bamboo:bamboo-main-road",
+        "bamboo:woodland-footbridge",
+        "bamboo:bamboo-cave-path",
+        "bamboo:future-forest-path",
+        "effort-bamboo",
+        "effort:plains-main-road",
+        "sandsea-effort",
+        "sandsea:sandsea-main-road"
+      ],
+      "elapsedMs": 1498
+    },
+    {
+      "bookId": "right-effort",
+      "id": "effort_garden",
+      "steps": 724,
+      "modeChanges": 0,
+      "error": 2.842170943040401e-14,
+      "seconds": 34.278581386591846,
+      "distance": 191.96005576491459,
+      "routesUsed": [
+        "wisdom:lake-loop",
+        "wisdom:bamboo-west-exit",
+        "bamboo-wisdom",
+        "bamboo:bamboo-main-road",
+        "bamboo:woodland-footbridge",
+        "bamboo:bamboo-cave-path",
+        "bamboo:future-forest-path",
+        "effort-bamboo",
+        "effort:plains-main-road",
+        "effort:farm-central-lane"
+      ],
+      "elapsedMs": 1045
+    },
+    {
+      "bookId": "anapana",
+      "id": "breathing_grove",
+      "steps": 330,
+      "modeChanges": 0,
+      "error": 0.05587342353257952,
+      "seconds": 15.756013364774105,
+      "distance": 88.23367484273496,
+      "routesUsed": [
+        "wisdom:lake-loop",
+        "wisdom:bamboo-west-exit",
+        "bamboo-wisdom",
+        "bamboo:bamboo-main-road",
+        "bamboo:breathing-stone-steps"
+      ],
+      "elapsedMs": 660
+    },
+    {
+      "bookId": "iddhipada",
+      "id": "endeavor_boathouse",
+      "steps": 467,
+      "modeChanges": 0,
+      "error": 2.842170943040401e-14,
+      "seconds": 22.151168674973377,
+      "distance": 124.04654457985086,
+      "routesUsed": [
+        "wisdom:lake-loop",
+        "wisdom:bamboo-west-exit",
+        "bamboo-wisdom",
+        "bamboo:bamboo-main-road",
+        "bamboo:woodland-footbridge",
+        "bamboo:bamboo-cave-path",
+        "bamboo:dock-public-stairs"
+      ],
+      "elapsedMs": 867
+    },
+    {
+      "bookId": "four-jhanas",
+      "id": "jhana_water_garden",
+      "steps": 505,
+      "modeChanges": 0,
+      "error": 0.02222876192404263,
+      "seconds": 23.85414486695322,
+      "distance": 133.583211254938,
+      "routesUsed": [
+        "wisdom:lake-loop",
+        "wisdom:bamboo-west-exit",
+        "bamboo-wisdom",
+        "bamboo:bamboo-main-road",
+        "bamboo:woodland-footbridge",
+        "bamboo:bamboo-cave-path"
+      ],
+      "elapsedMs": 795
+    },
+    {
+      "bookId": "five-roots-powers",
+      "id": "faculties_overview",
+      "steps": 2037,
+      "modeChanges": 2,
+      "error": 1.5888218580782548e-14,
+      "seconds": 79.16481613389465,
+      "distance": 957.1830338417707,
+      "routesUsed": [
+        "wisdom:lake-loop",
+        "wisdom:station-approach-road",
+        "wisdom:station-south-apron",
+        "wisdom:station-peninsula-link",
+        "wisdom-peninsula",
+        "peninsula:wisdom-approach",
+        "peninsula:wisdom-bridge",
+        "peninsula:east-garden-avenue",
+        "peninsula:concentration-bridge",
+        "peninsula:east-plaza-avenue",
+        "peninsula:west-plaza-avenue",
+        "peninsula:mindfulness-bridge",
+        "peninsula:fjord-approach",
+        "fjord-peninsula",
+        "fjord:far-peninsula-road",
+        "fjord:far-harbor-quay",
+        "fjord:harbor-automatic-boarding",
+        "fjord:fjord-safe-bay-lane",
+        "fjord:fjord-northern-sea-lane",
+        "fjord-northsea",
+        "northsea:fjord-approach",
+        "northsea:south-sea-lane",
+        "northsea:faith-sea-approach",
+        "northsea:faith-wet-dock-approach"
+      ],
+      "elapsedMs": 3082
+    },
+    {
+      "bookId": "seven-factors",
+      "id": "awakening_overview",
+      "steps": 2226,
+      "modeChanges": 2,
+      "error": 0.04492851189711469,
+      "seconds": 85.98680622433649,
+      "distance": 1059.1645269130076,
+      "routesUsed": [
+        "wisdom:lake-loop",
+        "wisdom:station-approach-road",
+        "wisdom:station-south-apron",
+        "wisdom:station-peninsula-link",
+        "wisdom-peninsula",
+        "peninsula:wisdom-approach",
+        "peninsula:wisdom-bridge",
+        "peninsula:east-garden-avenue",
+        "peninsula:concentration-bridge",
+        "peninsula:east-plaza-avenue",
+        "peninsula:west-plaza-avenue",
+        "peninsula:mindfulness-bridge",
+        "peninsula:fjord-approach",
+        "fjord-peninsula",
+        "fjord:far-peninsula-road",
+        "fjord:far-harbor-quay",
+        "fjord:harbor-automatic-boarding",
+        "fjord:fjord-safe-bay-lane",
+        "fjord:fjord-northern-sea-lane",
+        "fjord-northsea",
+        "northsea:fjord-approach",
+        "northsea:south-sea-lane",
+        "northsea:row-channel-1600",
+        "northsea:north-sea-lane",
+        "northsea:snow-sea-approach",
+        "northsea:snow-wet-dock-approach",
+        "northsea:snow-coastal-dock"
+      ],
+      "elapsedMs": 3345
+    },
+    {
+      "bookId": "four-fruits-ten-fetters",
+      "id": "fruition_valley",
+      "steps": 293,
+      "modeChanges": 0,
+      "error": 6.355287432313019e-14,
+      "seconds": 13.791024628631035,
+      "distance": 77.22973792033386,
+      "routesUsed": [
+        "wisdom:lake-loop",
+        "wisdom:flower-climb"
+      ],
+      "elapsedMs": 778
+    }
+  ],
+  "composite": {
+    "version": "continuous-world-1",
+    "nativeModules": 7,
+    "pieces": 15,
+    "logicalSize": [
+      11920,
+      5100
+    ],
+    "sharedCoordinates": true,
+    "projection": {
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "pixelsPerWorldUnit": 24,
+      "pitch": 0.7853981633974483
+    },
+    "footRadius": 0.2,
+    "speed": 5.6,
+    "seaSpeed": 16.8,
+    "connections": [
+      {
+        "id": "fjord-sandsea",
+        "kind": "road",
+        "fromRegion": "fjord",
+        "toRegion": "sandsea",
+        "width": 3.6,
+        "points": [
+          {
+            "x": 2293.75,
+            "y": 2412.499999278518
+          },
+          {
+            "x": 2688.75,
+            "y": 2412.4999999999995
+          }
+        ]
+      },
+      {
+        "id": "sandsea-effort",
+        "kind": "road",
+        "fromRegion": "sandsea",
+        "toRegion": "effort",
+        "width": 3.6,
+        "points": [
+          {
+            "x": 4563.75,
+            "y": 2664.9999992175385
+          },
+          {
+            "x": 4983.75,
+            "y": 2664.9999998561925
+          }
+        ]
+      },
+      {
+        "id": "effort-bamboo",
+        "kind": "road",
+        "fromRegion": "effort",
+        "toRegion": "bamboo",
+        "width": 3.6,
+        "points": [
+          {
+            "x": 6833.75,
+            "y": 2811.250000372357
+          },
+          {
+            "x": 7190,
+            "y": 2811.2500000000005
+          }
+        ]
+      },
+      {
+        "id": "bamboo-wisdom",
+        "kind": "road",
+        "fromRegion": "bamboo",
+        "toRegion": "wisdom",
+        "width": 3.6,
+        "points": [
+          {
+            "x": 9108.75,
+            "y": 3207.5
+          },
+          {
+            "x": 9427.5,
+            "y": 3207.5
+          }
+        ]
+      },
+      {
+        "id": "wisdom-peninsula",
+        "kind": "road",
+        "fromRegion": "wisdom",
+        "toRegion": "peninsula",
+        "width": 4.2,
+        "points": [
+          {
+            "x": 10660,
+            "y": 3226.25
+          },
+          {
+            "x": 10951.25,
+            "y": 3987.5000003914793
+          }
+        ]
+      },
+      {
+        "id": "effort-peninsula",
+        "kind": "road",
+        "fromRegion": "effort",
+        "toRegion": "peninsula",
+        "width": 4.2,
+        "points": [
+          {
+            "x": 5965,
+            "y": 3446.25
+          },
+          {
+            "x": 5909.375,
+            "y": 3987.5000005606535
+          }
+        ]
+      },
+      {
+        "id": "fjord-peninsula",
+        "kind": "road",
+        "fromRegion": "fjord",
+        "toRegion": "peninsula",
+        "width": 3.6,
+        "points": [
+          {
+            "x": 360,
+            "y": 2193.75
+          },
+          {
+            "x": 160,
+            "y": 2193.75
+          },
+          {
+            "x": 160,
+            "y": 4079.9999997134464
+          },
+          {
+            "x": 865,
+            "y": 4079.9999997134464
+          }
+        ]
+      },
+      {
+        "id": "peninsula-harbor-mindfulness",
+        "kind": "coastal-road",
+        "fromRegion": "peninsula",
+        "toRegion": "peninsula",
+        "width": 4.2,
+        "points": [
+          {
+            "x": 1305.75,
+            "y": 4512.5
+          },
+          {
+            "x": 3476.75,
+            "y": 4512.5
+          }
+        ]
+      },
+      {
+        "id": "peninsula-mindfulness-ethics",
+        "kind": "coastal-road",
+        "fromRegion": "peninsula",
+        "toRegion": "peninsula",
+        "width": 4.2,
+        "points": [
+          {
+            "x": 3785.75,
+            "y": 4512.5
+          },
+          {
+            "x": 5673.625,
+            "y": 4512.5
+          }
+        ]
+      },
+      {
+        "id": "peninsula-ethics-concentration",
+        "kind": "coastal-road",
+        "fromRegion": "peninsula",
+        "toRegion": "peninsula",
+        "width": 4.2,
+        "points": [
+          {
+            "x": 6032.625,
+            "y": 4512.5
+          },
+          {
+            "x": 7993,
+            "y": 4512.5
+          }
+        ]
+      },
+      {
+        "id": "peninsula-concentration-wisdom",
+        "kind": "coastal-road",
+        "fromRegion": "peninsula",
+        "toRegion": "peninsula",
+        "width": 4.2,
+        "points": [
+          {
+            "x": 8339.5,
+            "y": 4512.5
+          },
+          {
+            "x": 10454.25,
+            "y": 4512.5
+          }
+        ]
+      },
+      {
+        "id": "fjord-northsea",
+        "kind": "sea",
+        "fromRegion": "fjord",
+        "toRegion": "northsea",
+        "width": 6,
+        "points": [
+          {
+            "x": 1795,
+            "y": 2025
+          },
+          {
+            "x": 1795,
+            "y": 1475
+          },
+          {
+            "x": 743.75,
+            "y": 1400.0000000000002
+          },
+          {
+            "x": 743.75,
+            "y": 1349.9999999999998
+          }
+        ]
+      }
+    ],
+    "routes": 114,
+    "regionModules": {
+      "wisdom": {
+        "version": "continuous-painted-1",
+        "projection": {
+          "origin": {
+            "x": 836,
+            "y": 470.5
+          },
+          "pixelsPerWorldUnit": 24,
+          "pitch": 0.7853981633974483
+        },
+        "nativeSize": [
+          1964,
+          801
+        ],
+        "logicalSize": [
+          2455,
+          1001.25
+        ],
+        "footRadius": 0.2,
+        "speed": 5.6,
+        "routes": 19,
+        "floorPolygons": 118,
+        "heightTriangles": 1148,
+        "heightSampler": "shared bilinear field from full-width authored floor triangles",
+        "publicMainRoad": true,
+        "publicCourtTraversal": true,
+        "archPassageRemoved": true,
+        "serviceIds": [
+          "city"
+        ],
+        "portalIds": [
+          "bamboo",
+          "peninsula"
+        ],
+        "precinctGates": [
+          {
+            "id": "fruition_valley",
+            "open": true,
+            "readingUnlocked": true
+          },
+          {
+            "id": "path_station",
+            "open": true,
+            "readingUnlocked": true
+          },
+          {
+            "id": "dependent_origination_court",
+            "open": true,
+            "readingUnlocked": true
+          }
+        ],
+        "terrain": {
+          "coordinateSpace": "world-XZ-height-H",
+          "projection": {
+            "origin": {
+              "u": 836,
+              "v": 470.5
+            },
+            "basisX": [
+              24,
+              0
+            ],
+            "basisZ": [
+              0,
+              16.97056274847714
+            ],
+            "basisHeight": [
+              0,
+              -16.970562748477143
+            ]
+          },
+          "footRadius": 0.2,
+          "maxStep": 0.3,
+          "maxSlope": 0.72,
+          "heightGrid": {
+            "originX": -36.833333333333336,
+            "originZ": -20.553410567157073,
+            "stepX": 0.1199462365591398,
+            "stepZ": 0.1198845306088799,
+            "columns": 776,
+            "rows": 450,
+            "minHeight": -0.7,
+            "maxHeight": 3.2
+          },
+          "groundRegionCount": 118,
+          "blockedRegionCount": 25,
+          "boundarySegmentCount": 554
+        },
+        "counters": {
+          "samples": 208465,
+          "motions": 0
+        }
+      },
+      "bamboo": {
+        "version": "region-continuity-1",
+        "projection": {
+          "origin": {
+            "x": 1045,
+            "y": 588.125
+          },
+          "pixelsPerWorldUnit": 24,
+          "pitch": 0.7853981633974483
+        },
+        "nativeSize": [
+          1672,
+          941
+        ],
+        "logicalSize": [
+          2090,
+          1176.25
+        ],
+        "footRadius": 0.2,
+        "speed": 5.6,
+        "routes": 11,
+        "floorPolygons": 43,
+        "heightTriangles": 189,
+        "heightSampler": "shared bilinear field from full-width authored floor triangles",
+        "publicMainRoad": true,
+        "publicBridgeDecks": 2,
+        "portalIds": [
+          "wisdom",
+          "effort"
+        ],
+        "precinctGates": [
+          {
+            "id": "endeavor_boathouse",
+            "open": true
+          },
+          {
+            "id": "jhana_water_garden",
+            "open": true
+          }
+        ],
+        "terrain": {
+          "coordinateSpace": "world-XZ-height-H",
+          "projection": {
+            "origin": {
+              "u": 1045,
+              "v": 588.125
+            },
+            "basisX": [
+              24,
+              0
+            ],
+            "basisZ": [
+              0,
+              16.97056274847714
+            ],
+            "basisHeight": [
+              0,
+              -16.970562748477143
+            ]
+          },
+          "footRadius": 0.2,
+          "maxStep": 0.3,
+          "maxSlope": 0.72,
+          "heightGrid": {
+            "originX": -43.666666666666664,
+            "originZ": -21.960258433892808,
+            "stepX": 0.11998873873873872,
+            "stepZ": 0.11981445280120487,
+            "columns": 741,
+            "rows": 406,
+            "minHeight": 0,
+            "maxHeight": 2.1
+          },
+          "groundRegionCount": 43,
+          "blockedRegionCount": 7,
+          "boundarySegmentCount": 162
+        },
+        "counters": {
+          "samples": 92234,
+          "motions": 0
+        }
+      },
+      "effort": {
+        "version": "peninsula-journey-1",
+        "projection": {
+          "origin": {
+            "x": 1045,
+            "y": 588.125
+          },
+          "pixelsPerWorldUnit": 24,
+          "pitch": 0.7853981633974483
+        },
+        "nativeSize": [
+          1671,
+          941
+        ],
+        "logicalSize": [
+          2088.75,
+          1176.25
+        ],
+        "footRadius": 0.2,
+        "speed": 5.6,
+        "routes": 8,
+        "floorPolygons": 35,
+        "heightTriangles": 200,
+        "heightSampler": "shared bilinear field from full-width authored floor triangles",
+        "publicMainRoad": true,
+        "publicThroughRoads": true,
+        "publicBridgeStreet": true,
+        "publicReadingPrecincts": [
+          "effort_garden",
+          "wholesome_lake"
+        ],
+        "serviceIds": [],
+        "portalIds": [
+          "bamboo",
+          "sandsea",
+          "peninsula"
+        ],
+        "precinctGates": [
+          {
+            "id": "effort_garden",
+            "open": true,
+            "readingUnlocked": true
+          },
+          {
+            "id": "wholesome_lake",
+            "open": true,
+            "readingUnlocked": true
+          }
+        ],
+        "terrain": {
+          "coordinateSpace": "world-XZ-height-H",
+          "projection": {
+            "origin": {
+              "u": 1045,
+              "v": 588.125
+            },
+            "basisX": [
+              24,
+              0
+            ],
+            "basisZ": [
+              0,
+              16.97056274847714
+            ],
+            "basisHeight": [
+              0,
+              -16.970562748477143
+            ]
+          },
+          "footRadius": 0.2,
+          "maxStep": 0.3,
+          "maxSlope": 0.72,
+          "heightGrid": {
+            "originX": -45.541666666666664,
+            "originZ": -24.160339299606374,
+            "stepX": 0.11993577075098814,
+            "stepZ": 0.1199525390007585,
+            "columns": 760,
+            "rows": 508,
+            "minHeight": 0,
+            "maxHeight": 1.815
+          },
+          "groundRegionCount": 35,
+          "blockedRegionCount": 8,
+          "boundarySegmentCount": 154
+        },
+        "counters": {
+          "samples": 67264,
+          "motions": 0
+        }
+      },
+      "sandsea": {
+        "version": "peninsula-journey-1",
+        "projection": {
+          "origin": {
+            "x": 1045,
+            "y": 588.125
+          },
+          "pixelsPerWorldUnit": 24,
+          "pitch": 0.7853981633974483
+        },
+        "nativeSize": [
+          1672,
+          941
+        ],
+        "logicalSize": [
+          2090,
+          1176.25
+        ],
+        "footRadius": 0.2,
+        "speed": 5.6,
+        "routes": 3,
+        "floorPolygons": 2,
+        "heightTriangles": 40,
+        "heightSampler": "shared bilinear field from full-width authored floor triangles",
+        "publicMainRoad": true,
+        "publicThroughRoads": true,
+        "publicOasisPaths": false,
+        "roadOnly": true,
+        "publicReadingForecourts": [
+          "mirror-reading-forecourt"
+        ],
+        "publicReadingPrecincts": [
+          "mindfulness_pavilion",
+          "inversion_grove"
+        ],
+        "serviceIds": [],
+        "portalIds": [
+          "effort",
+          "fjord"
+        ],
+        "precinctGates": [
+          {
+            "id": "mindfulness_pavilion",
+            "open": true,
+            "readingUnlocked": true
+          },
+          {
+            "id": "inversion_grove",
+            "open": true,
+            "readingUnlocked": true
+          }
+        ],
+        "terrain": {
+          "coordinateSpace": "world-XZ-height-H",
+          "projection": {
+            "origin": {
+              "u": 1045,
+              "v": 588.125
+            },
+            "basisX": [
+              24,
+              0
+            ],
+            "basisZ": [
+              0,
+              16.97056274847714
+            ],
+            "basisHeight": [
+              0,
+              -16.970562748477143
+            ]
+          },
+          "footRadius": 0.2,
+          "maxStep": 0.3,
+          "maxSlope": 0.72,
+          "heightGrid": {
+            "originX": -45.541666666666664,
+            "originZ": -8.436838028293867,
+            "stepX": 0.11984649122807017,
+            "stepZ": 0.11967402950545501,
+            "columns": 761,
+            "rows": 219,
+            "minHeight": 0,
+            "maxHeight": 1.113
+          },
+          "groundRegionCount": 2,
+          "blockedRegionCount": 29,
+          "boundarySegmentCount": 36
+        },
+        "counters": {
+          "samples": 30976,
+          "motions": 0
+        }
+      },
+      "fjord": {
+        "version": "peninsula-journey-1",
+        "projection": {
+          "origin": {
+            "x": 1045,
+            "y": 588.125
+          },
+          "pixelsPerWorldUnit": 24,
+          "pitch": 0.7853981633974483
+        },
+        "nativeSize": [
+          1671,
+          941
+        ],
+        "logicalSize": [
+          2088.75,
+          1176.25
+        ],
+        "footRadius": 0.2,
+        "speed": 5.6,
+        "routes": 9,
+        "floorPolygons": 9,
+        "heightTriangles": 108,
+        "heightSampler": "shared bilinear field from full-width authored floor triangles",
+        "publicMainRoad": true,
+        "publicThroughRoads": true,
+        "publicShorePaths": true,
+        "publicReadingPrecincts": [
+          "confidence_lagoon",
+          "recollection_lighthouse"
+        ],
+        "serviceIds": [
+          "faith-ferry",
+          "harbor"
+        ],
+        "portalIds": [
+          "northsea",
+          "sandsea",
+          "peninsula"
+        ],
+        "precinctGates": [
+          {
+            "id": "confidence_lagoon",
+            "open": true,
+            "readingUnlocked": true
+          },
+          {
+            "id": "recollection_lighthouse",
+            "open": true,
+            "readingUnlocked": true
+          }
+        ],
+        "terrain": {
+          "coordinateSpace": "world-XZ-height-H",
+          "projection": {
+            "origin": {
+              "u": 1045,
+              "v": 588.125
+            },
+            "basisX": [
+              24,
+              0
+            ],
+            "basisZ": [
+              0,
+              16.97056274847714
+            ],
+            "basisHeight": [
+              0,
+              -16.970562748477143
+            ]
+          },
+          "footRadius": 0.2,
+          "maxStep": 0.3,
+          "maxSlope": 0.72,
+          "heightGrid": {
+            "originX": -45.541666666666664,
+            "originZ": -24.36025031528425,
+            "stepX": 0.11993577075098814,
+            "stepZ": 0.11989547637569924,
+            "columns": 760,
+            "rows": 380,
+            "minHeight": 0,
+            "maxHeight": 1.0374999999999999
+          },
+          "groundRegionCount": 9,
+          "blockedRegionCount": 29,
+          "boundarySegmentCount": 92
+        },
+        "counters": {
+          "samples": 95947,
+          "motions": 0
+        },
+        "transport": "automatic walk/boat through two authored dock ramps",
+        "seaSpeed": 16.8,
+        "boatClearance": 2.15,
+        "waterOutlineNative": [
+          [
+            12,
+            445
+          ],
+          [
+            145,
+            410
+          ],
+          [
+            280,
+            377
+          ],
+          [
+            360,
+            340
+          ],
+          [
+            520,
+            318
+          ],
+          [
+            665,
+            304
+          ],
+          [
+            800,
+            272
+          ],
+          [
+            1030,
+            220
+          ],
+          [
+            1100,
+            192
+          ],
+          [
+            1135,
+            152
+          ],
+          [
+            1180,
+            145
+          ],
+          [
+            1240,
+            165
+          ],
+          [
+            1320,
+            200
+          ],
+          [
+            1380,
+            235
+          ],
+          [
+            1418,
+            270
+          ],
+          [
+            1410,
+            290
+          ],
+          [
+            1370,
+            310
+          ],
+          [
+            1310,
+            330
+          ],
+          [
+            1230,
+            340
+          ],
+          [
+            1160,
+            355
+          ],
+          [
+            1075,
+            382
+          ],
+          [
+            1030,
+            417
+          ],
+          [
+            1008,
+            453
+          ],
+          [
+            975,
+            484
+          ],
+          [
+            960,
+            514
+          ],
+          [
+            1000,
+            544
+          ],
+          [
+            1090,
+            566
+          ],
+          [
+            1150,
+            584
+          ],
+          [
+            1158,
+            602
+          ],
+          [
+            1090,
+            618
+          ],
+          [
+            1010,
+            622
+          ],
+          [
+            910,
+            612
+          ],
+          [
+            830,
+            590
+          ],
+          [
+            780,
+            568
+          ],
+          [
+            730,
+            558
+          ],
+          [
+            680,
+            549
+          ],
+          [
+            620,
+            543
+          ],
+          [
+            550,
+            547
+          ],
+          [
+            480,
+            565
+          ],
+          [
+            412,
+            610
+          ],
+          [
+            360,
+            665
+          ],
+          [
+            330,
+            725
+          ],
+          [
+            300,
+            800
+          ],
+          [
+            235,
+            850
+          ],
+          [
+            180,
+            872
+          ],
+          [
+            112,
+            842
+          ],
+          [
+            36,
+            792
+          ],
+          [
+            12,
+            760
+          ]
+        ],
+        "docks": [
+          {
+            "id": "faith-ferry",
+            "bank": "near",
+            "land": {
+              "x": 8.489583333333334,
+              "z": 0.14354370953912204,
+              "y": 0.47499999877420684,
+              "height": 0.47499999877420684,
+              "converged": true
+            },
+            "water": {
+              "x": 6.979166666666667,
+              "z": 6.592297595437083,
+              "y": 0,
+              "height": 0
+            },
+            "radius": 1.25
+          },
+          {
+            "id": "harbor",
+            "bank": "far",
+            "land": {
+              "x": -13.072916666666666,
+              "z": -15.221456005870056,
+              "y": 0.2833333335915012,
+              "height": 0.2833333335915012,
+              "converged": true
+            },
+            "water": {
+              "x": -13.072916666666666,
+              "z": -8.139093679282656,
+              "y": 0,
+              "height": 0
+            },
+            "radius": 1.25
+          }
+        ],
+        "northseaApproach": {
+          "point": {
+            "x": 17.916666666666668,
+            "z": -21.39734582653042,
+            "y": 0,
+            "height": 0
+          },
+          "arrival": {
+            "x": 13.75,
+            "z": -16.977928444114497,
+            "y": 0,
+            "height": 0
+          }
+        },
+        "routeCount": 13
+      },
+      "peninsula": {
+        "version": "peninsula-journey-1",
+        "projection": {
+          "origin": {
+            "x": 1045,
+            "y": 588.125
+          },
+          "pixelsPerWorldUnit": 24,
+          "pitch": 0.7853981633974483
+        },
+        "nativeSize": [
+          1672,
+          941
+        ],
+        "logicalSize": [
+          2090,
+          1176.25
+        ],
+        "footRadius": 0.2,
+        "speed": 16.8,
+        "routes": 14,
+        "floorPolygons": 14,
+        "heightTriangles": 197,
+        "heightSampler": "shared bilinear field from full-width authored floor triangles",
+        "publicMainRoad": true,
+        "publicThroughRoads": true,
+        "publicShorePaths": true,
+        "publicReadingPrecincts": [
+          "path_bridge_mindfulness",
+          "path_bridge_effort_ethics",
+          "path_bridge_concentration",
+          "path_bridge_wisdom"
+        ],
+        "serviceIds": [],
+        "portalIds": [
+          "wisdom",
+          "effort",
+          "fjord"
+        ],
+        "precinctGates": [
+          {
+            "id": "path_bridge_mindfulness",
+            "open": true,
+            "readingUnlocked": true
+          },
+          {
+            "id": "path_bridge_effort_ethics",
+            "open": true,
+            "readingUnlocked": true
+          },
+          {
+            "id": "path_bridge_concentration",
+            "open": true,
+            "readingUnlocked": true
+          },
+          {
+            "id": "path_bridge_wisdom",
+            "open": true,
+            "readingUnlocked": true
+          }
+        ],
+        "terrain": {
+          "coordinateSpace": "world-XZ-height-H",
+          "projection": {
+            "origin": {
+              "u": 1045,
+              "v": 588.125
+            },
+            "basisX": [
+              24,
+              0
+            ],
+            "basisZ": [
+              0,
+              16.97056274847714
+            ],
+            "basisHeight": [
+              0,
+              -16.970562748477143
+            ]
+          },
+          "footRadius": 0.2,
+          "maxStep": 0.3,
+          "maxSlope": 0.72,
+          "heightGrid": {
+            "originX": -45.541666666666664,
+            "originZ": -26.93318711828631,
+            "stepX": 0.11984649122807017,
+            "stepZ": 0.11989326086238737,
+            "columns": 761,
+            "rows": 328,
+            "minHeight": 0,
+            "maxHeight": 2.725
+          },
+          "groundRegionCount": 14,
+          "blockedRegionCount": 38,
+          "boundarySegmentCount": 219
+        },
+        "counters": {
+          "samples": 160641,
+          "motions": 0
+        }
+      },
+      "northsea": {
+        "version": "northern-sea-row-2",
+        "nativeSize": [
+          6000,
+          1200
+        ],
+        "logicalSize": [
+          7500,
+          1500
+        ],
+        "speed": 5.6,
+        "seaSpeed": 16.8,
+        "transport": "automatic only through authored dock corridors",
+        "floorPolygons": 85,
+        "landMasses": 6,
+        "physicalObjects": 9,
+        "routeCount": 34,
+        "portalIds": [
+          "fjord"
+        ],
+        "bookIds": [
+          "five-roots-powers",
+          "seven-factors"
+        ],
+        "readingGatesSeparate": true,
+        "counters": {
+          "samples": 195959,
+          "motions": 0
+        }
+      }
+    },
+    "counters": {
+      "samples": 453052,
+      "motions": 12739
+    }
+  },
+  "count": 9,
+  "sourceStable": false,
+  "sourceChanges": [
+    "game25D/continuous/artwork.js",
+    "game25D/continuous/continuous.js"
+  ]
+}

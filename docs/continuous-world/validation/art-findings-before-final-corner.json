@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-03T10:07:13.119282+00:00",
+  "reviewer": "/root/continuous_seam_art",
+  "result": "blocked-by-obsolete-bamboo-cane-visual-occlusion",
+  "scope": "Supplement to first six frozen seam screenshots. Read-only native PNG inspection, no browser/GPU or application edits.",
+  "screens": [
+    {
+      "name": "seam-effort-bamboo-center",
+      "path": "/workspace/artifacts/sutrazen-continuous-qa/browser-final/seam-effort-bamboo-center.png",
+      "sha256": "fdc7d32f4ab591a82b061f66e9703b810ece353f8b349fae2ec0146d7ee5880b",
+      "viewedNative": true
+    },
+    {
+      "name": "seam-effort-bamboo-shoulder--1",
+      "path": "/workspace/artifacts/sutrazen-continuous-qa/browser-final/seam-effort-bamboo-shoulder--1.png",
+      "sha256": "1eb5fdb978d494212348f32b95b8d014c4d4039f546771a89d6d6a370983c7ca",
+      "viewedNative": true
+    },
+    {
+      "name": "seam-effort-bamboo-shoulder-1",
+      "path": "/workspace/artifacts/sutrazen-continuous-qa/browser-final/seam-effort-bamboo-shoulder-1.png",
+      "sha256": "43c84c62418969574ffa3c989c356ce30bb9ead5c0b91e2ef6f321b436c28fcb",
+      "viewedNative": true
+    },
+    {
+      "name": "seam-bamboo-wisdom-center",
+      "path": "/workspace/artifacts/sutrazen-continuous-qa/browser-final/seam-bamboo-wisdom-center.png",
+      "sha256": "64088f64b93a896c55d04af86d85e2ac1a81a2ae518d1cc17bbac41b63b5dd0d",
+      "viewedNative": true
+    },
+    {
+      "name": "seam-bamboo-wisdom-shoulder--1",
+      "path": "/workspace/artifacts/sutrazen-continuous-qa/browser-final/seam-bamboo-wisdom-shoulder--1.png",
+      "sha256": "e6206e65826b707ee3567488c77fe8d0db859c7cab7767884dcfc0878d901d00",
+      "viewedNative": true
+    },
+    {
+      "name": "seam-bamboo-wisdom-shoulder-1",
+      "path": "/workspace/artifacts/sutrazen-continuous-qa/browser-final/seam-bamboo-wisdom-shoulder-1.png",
+      "sha256": "ae7bdb5a05460e4f2e7b85525da08dd72c85e8a5be7dfb874bbd426132555e7b",
+      "viewedNative": true
+    },
+    {
+      "name": "seam-effort-bamboo",
+      "path": "/workspace/artifacts/sutrazen-continuous-qa/browser-final/seam-effort-bamboo.png",
+      "sha256": "5a595ecf1620d17371440f57772b5b10521fceab9cca9e4a5424e02e50def2c1",
+      "viewedNative": true
+    }
+  ],
+  "sourceHashesAtReview": {
+    "game25D/continuous/artwork.js": "cb4600b04a7edbb8d782e5f7673f5545646c305531c0da03938e3d513a78dd51",
+    "game25D/bamboo/occlusion.js": "fe27bbd7c6f7377b6bde9f1e9d0fa28d434659933252ba9c80b3b1d4aa45bd8b"
+  },
+  "passedScopes": [
+    "Bamboo-to-wisdom centre and both shoulder screenshots show an unobstructed connected golden stone avenue with coherent bamboo/flowering-garden context.",
+    "New effort-to-bamboo transition painting itself has clear, coherent farm-soil-to-stone road and foliage context."
+  ],
+  "blockingFinding": {
+    "id": "continuous-obsolete-west-bamboo-cane",
+    "evidence": [
+      "seam-effort-bamboo-center.png",
+      "seam-effort-bamboo-shoulder--1.png",
+      "seam-effort-bamboo.png"
+    ],
+    "observation": "An old thick diagonal bamboo-cane foreground is repainted over the new clear stone avenue with an abruptly clipped bottom. It is present at centre/upper shoulder but disappears at lower shoulder. At the actual crossing endpoint the kitten is wholly hidden by the cane.",
+    "source": "BAMBOO_OCCLUDERS west-exit-front-bamboo-cane, original source foot50,365. The new transition covers the original base cane but the old foreground still redraws it.",
+    "qaRuntimeContext": "QA independently confirmed legal crossing endpoint source native50,353 and cat hidden. Reviewer saw the endpoint PNG but does not claim a separate runtime traversal.",
+    "recommendedNarrowCorrection": "Omit only obsolete west-exit-front-bamboo-cane in continuous compositor; preserve standalone bamboo artwork, terrain and occlusion exports.",
+    "status": "unresolved pending actual focused retouch evidence; root will finish frozen suite unchanged first"
+  },
+  "requiredFollowup": [
+    "Fresh source-stable centre/shoulder screenshots for effort-bamboo after narrow continuous-only correction.",
+    "Actual manual crossing endpoint screenshot showing whole kitten and no hanging cane.",
+    "Keep this frozen finding and original source report; do not relabel all frozen visual tests pass after correction."
+  ],
+  "pendingOtherRegions": "Await actual seven-region landmarks, ports, island and snow close-ups. No perfect pixel-seamless single9K atlas claim."
+}
