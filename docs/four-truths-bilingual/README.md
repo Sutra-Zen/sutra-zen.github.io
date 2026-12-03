@@ -58,4 +58,4 @@
 ![關閉中文](english-only-ipad.png)
 ![手機直向](bilingual-iphone.png)
 
-本輪保持獨立分支供審閱，未更新正式站。另匯出[單一HTML試閱檔](preview.html)（CSS、正文及切換程式內含），於localhost載入並離線切換驗證；受管理瀏覽器禁止直接file URL，未宣稱該scheme或實體Safari已測。
+作者於2026-12-03授權發布此試版，沿[PR153](https://github.com/Sutra-Zen/sutra-zen.github.io/pull/153)與既有main/root Pages流程上線；exact合併SHA、Pages與正式站功能驗證記錄於該PR的發布紀錄。另匯出[單一HTML試閱檔](preview.html)（CSS、正文及切換程式內含），於localhost載入並離線切換驗證；受管理瀏覽器禁止直接file URL，未宣稱該scheme或實體Safari已測。
