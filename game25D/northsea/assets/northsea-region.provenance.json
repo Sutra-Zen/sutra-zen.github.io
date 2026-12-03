@@ -1,0 +1,22 @@
+{
+  "dateTaipei": "2026-12-03",
+  "tool": "image_gen.imagegen",
+  "operation": "Remove baked labels, markers and dotted teaching guides; modest widening of existing dock-to-forecourt paths; no raster resize/crop/compositing",
+  "nativeSize": [
+    1672,
+    941
+  ],
+  "sha256": "69270859867f6c5b09cb2b69874b4ad1717eee5198e12cdc294d9adedd86ba17",
+  "bytes": 3433865,
+  "generatedOriginal": "/workspace/generated_images/exec-264e959f-df19-4fce-bc4f-2cd4d12dd052.png",
+  "reference": {
+    "path": "/workspace/artifacts/sutrazen-northern-sea-purity-port/northern-sea-purity-port-v3.png",
+    "sha256": "f7d596a69e7f782732321e0e35884aba4d9179169624aa2024714868b89cacc2"
+  },
+  "prompt": "northsea-region.prompt.txt",
+  "scope": "Dedicated North Sea production background; original approved concept and generated original retained",
+  "limits": [
+    "Local imagegen repaint; broad positions retained but not claimed pixel-identical.",
+    "Authored physical navigation follows this actual output."
+  ]
+}

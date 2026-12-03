@@ -1,0 +1,760 @@
+{
+  "id": "sn12.51",
+  "titleZh": "審慮經",
+  "titleEn": "An Inquiry",
+  "authors": {
+    "en": "Bhikkhu Sujato",
+    "zh": "莊春江"
+  },
+  "sources": {
+    "en": {
+      "uid": "sn12.51",
+      "language": "en",
+      "file": "sources/sn12.51-sujato.json",
+      "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn12/sn12.51_translation-en-sujato.json",
+      "repository": "https://github.com/suttacentral/bilara-data",
+      "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+      "path": "translation/en/sujato/sutta/sn/sn12/sn12.51_translation-en-sujato.json",
+      "bytes": 9111,
+      "sha256": "9054a3371da5c400f9abcace4ab306ef5758a84368fae16c24a162947e43aa01",
+      "retrievedUtc": "2026-12-03T00:53:54.158139+00:00",
+      "author": "Bhikkhu Sujato",
+      "license": "CC0-1.0",
+      "displayUrl": "https://suttacentral.net/sn12.51/en/sujato"
+    },
+    "zh": {
+      "uid": "sn12.51",
+      "language": "zh",
+      "file": "sources/sn12.51-zhuang.html",
+      "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn12/sn12.51.html",
+      "repository": "https://github.com/suttacentral/sc-data",
+      "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+      "path": "html_text/zh/pli/sutta/sn/sn12/sn12.51.html",
+      "bytes": 7043,
+      "sha256": "47f32e5823f0b777ff53b1b4808fd520db214bccf1cd95190022dccbfcebcfe6",
+      "retrievedUtc": "2026-12-03T00:53:54.261530+00:00",
+      "author": "莊春江",
+      "license": "CC-BY-NC-SA-4.0",
+      "displayUrl": "https://suttacentral.net/sn12.51/zh/zhuang",
+      "sourceFooter": [
+        "莊春江譯。",
+        "Retrieved from http://agama.buddhason.org/",
+        "Prepared for SuttaCentral by Bhikkhu Sujato."
+      ]
+    }
+  },
+  "idPolicy": "Unit IDs and zhParagraphIds are local stable artifact IDs; enSegmentIds are original Bilara keys.",
+  "rendering": {
+    "format": "plain-text",
+    "order": [
+      "en",
+      "zh"
+    ],
+    "paragraphBreak": "\n\n",
+    "verseLineBreak": "\n"
+  },
+  "units": [
+    {
+      "id": "sn12.51-u001",
+      "en": "So I have heard.",
+      "zh": "我聽到這樣：",
+      "enSegmentIds": [
+        "sn12.51:1.1"
+      ],
+      "zhParagraphIds": [
+        "sn12.51-zh-p001"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.51-u002",
+      "en": "At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery.",
+      "zh": "有一次，世尊住在舍衛城祇樹林給孤獨園。",
+      "enSegmentIds": [
+        "sn12.51:1.2"
+      ],
+      "zhParagraphIds": [
+        "sn12.51-zh-p002"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.51-u003",
+      "en": "There the Buddha addressed the mendicants, “Mendicants!”",
+      "zh": "在那裡，世尊召喚比丘們：「比丘們！」",
+      "enSegmentIds": [
+        "sn12.51:1.3",
+        "sn12.51:1.4"
+      ],
+      "zhParagraphIds": [
+        "sn12.51-zh-p003"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.51-u004",
+      "en": "“Venerable sir,” they replied.",
+      "zh": "「尊師！」那些比丘回答世尊。",
+      "enSegmentIds": [
+        "sn12.51:1.5"
+      ],
+      "zhParagraphIds": [
+        "sn12.51-zh-p004"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.51-u005",
+      "en": "The Buddha said this:",
+      "zh": "世尊這麼說：",
+      "enSegmentIds": [
+        "sn12.51:1.6"
+      ],
+      "zhParagraphIds": [
+        "sn12.51-zh-p005"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.51-u006",
+      "en": "“Mendicants, when a mendicant is inquiring, how do you define when they are inquiring for the complete ending of suffering?”",
+      "zh": "「比丘們！當比丘審慮時，為了從一切苦的完全滅盡，應該怎樣審慮？」",
+      "enSegmentIds": [
+        "sn12.51:2.1"
+      ],
+      "zhParagraphIds": [
+        "sn12.51-zh-p006"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.51-u007",
+      "en": "“Our teachings are rooted in the Buddha. He is our guide and our refuge. Sir, may the Buddha himself please clarify the meaning of this. The mendicants will listen and remember it.”",
+      "zh": "「大德！我們的法以世尊為根本，以世尊為導引，以世尊為依歸，大德！如果世尊能說明這所說的義理，那就好了！聽聞世尊的［教說］後，比丘們將會憶持的。」",
+      "enSegmentIds": [
+        "sn12.51:2.2"
+      ],
+      "zhParagraphIds": [
+        "sn12.51-zh-p007"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.51-u008",
+      "en": "“Well then, mendicants, listen and apply your mind well, I will speak.”",
+      "zh": "「那樣的話，比丘們！你們要聽！你們要好好作意！我要說了。」",
+      "enSegmentIds": [
+        "sn12.51:2.3"
+      ],
+      "zhParagraphIds": [
+        "sn12.51-zh-p008"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.51-u009",
+      "en": "“Yes, sir,” they replied.",
+      "zh": "「是的，大德！」那些比丘回答世尊。",
+      "enSegmentIds": [
+        "sn12.51:2.4"
+      ],
+      "zhParagraphIds": [
+        "sn12.51-zh-p009"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.51-u010",
+      "en": "The Buddha said this:",
+      "zh": "世尊這麼說：",
+      "enSegmentIds": [
+        "sn12.51:2.5"
+      ],
+      "zhParagraphIds": [
+        "sn12.51-zh-p010"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.51-u011",
+      "en": "“Mendicants, take a mendicant who makes an inquiry: ‘The suffering that arises in the world starting with old age and death takes many and diverse forms. What is the source, origin, birthplace, and inception of this suffering? When what exists do old age and death come to be? When what does not exist do old age and death not come to be?’ While making an inquiry they understand: ‘The suffering that arises in the world starting with old age and death takes many and diverse forms. The source of this suffering is rebirth. When rebirth exists, old age and death come to be. When rebirth doesn’t exist, old age and death don’t come to be.’ They understand old age and death, their origin, their cessation, and the fitting practice for their cessation. And they practice in line with that path. This is called a mendicant who is practicing for the complete ending of suffering, for the cessation of old age and death.",
+      "zh": "「比丘們！這裡，當審慮時，比丘審慮：『凡在世間生起老死等這種種不同種類的苦，這苦，什麼是其因？什麼是其集？什麼是其生？什麼是其根源？當什麼存在了，則有老死？當什麼不存在了，則沒有老死？』當他審慮時，他知道這樣：『凡在世間生起老死等這種種不同種類的苦，這苦，生是因，生是集，生所生，生是根源，當生存在了，則有老死；當生不存在了，則沒有老死。』他了知老死，了知老死的集，了知老死的滅，以及了知那適合導向老死滅道跡，像這樣的修學是隨法而行。比丘們！這被稱為，為了從一切苦的完全滅盡，為了老死滅而修學的比丘。",
+      "enSegmentIds": [
+        "sn12.51:3.1",
+        "sn12.51:3.2",
+        "sn12.51:3.3",
+        "sn12.51:3.4",
+        "sn12.51:3.5",
+        "sn12.51:3.6",
+        "sn12.51:3.7",
+        "sn12.51:4.1",
+        "sn12.51:4.2"
+      ],
+      "zhParagraphIds": [
+        "sn12.51-zh-p011"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.51-u012",
+      "en": "Then they inquire further: ‘But what is the source of this rebirth? When what exists does rebirth come to be? And when what does not exist does rebirth not come to be?’ While making an inquiry they understand: ‘Continued existence is the source of rebirth. When continued existence exists, rebirth comes to be. When continued existence does not exist, rebirth doesn’t come to be.’ They understand rebirth, its origin, its cessation, and the fitting practice for its cessation. And they practice in line with that path. This is called a mendicant who is practicing for the complete ending of suffering, for the cessation of rebirth.",
+      "zh": "又，更進一步審慮時，他審慮：『那麼，這生，什麼是其因？什麼是其集？什麼是其生？什麼是其根源？當什麼存在了，則有生？當什麼不存在了，則沒有生？』當他審慮時，他知道這樣：『生，有是因，有是集，有所生，有是根源，當有存在了，則有生；當有不存在了，則沒有生。』他了知生，了知生的集，了知生的滅，以及了知那適合導向生之滅道跡，像這樣的修學是隨法而行。比丘們！這被稱為，為了從一切苦的完全滅盡，為了生之滅而修學的比丘。",
+      "enSegmentIds": [
+        "sn12.51:5.1",
+        "sn12.51:5.2",
+        "sn12.51:5.3",
+        "sn12.51:5.4",
+        "sn12.51:5.5",
+        "sn12.51:6.1",
+        "sn12.51:6.2"
+      ],
+      "zhParagraphIds": [
+        "sn12.51-zh-p012"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.51-u013",
+      "en": "Then they inquire further: ‘But what is the source of this continued existence? …’ … ‘But what is the source of this grasping? …’ … ‘But what is the source of this craving? …’ … ‘But what is the source of this feeling? …’ … ‘But what is the source of this contact? …’ … ‘But what is the source of these six sense fields? …’ … ‘But what is the source of this name and form? …’ … ‘But what is the source of this consciousness? …’ … ‘But what is the source of these choices? When what exists do choices come to be? When what does not exist do choices not come to be?’ While making an inquiry they understand: ‘Ignorance is the source of choices. When ignorance exists, choices come to be. When ignorance does not exist, choices don’t come to be.’ They understand choices, their origin, their cessation, and the fitting practice for their cessation. And they practice in line with that path. This is called a mendicant who is practicing for the complete ending of suffering, for the cessation of choices.",
+      "zh": "又，更進一步審慮時，他審慮：『那麼，這有，什麼是其因？……（中略）那麼，這取，什麼是其因？……那麼，這渴愛，什麼是其因？……受……觸……那麼，這六處，什麼是其因？……那麼，這名色……那麼，這識……那麼，這行，什麼是其因？什麼是其集？什麼是其生？什麼是其根源？當什麼存在了，則有行？當什麼不存在了，則沒有行？』當他審慮時，他知道這樣：『行，無明是因，無明是集，無明所生，無明是根源，當無明存在了，則有行；當無明不存在了，則沒有行。』他了知行，了知行的集，了知行的滅，以及了知那適合導向行滅道跡，像這樣的修學是隨法而行。比丘們！這被稱為，為了從一切徹底地滅盡苦，為了行滅而修學的比丘。",
+      "enSegmentIds": [
+        "sn12.51:7.1",
+        "sn12.51:7.2",
+        "sn12.51:7.3",
+        "sn12.51:7.4",
+        "sn12.51:7.5",
+        "sn12.51:7.6",
+        "sn12.51:7.7",
+        "sn12.51:7.8",
+        "sn12.51:7.9",
+        "sn12.51:7.10",
+        "sn12.51:7.11",
+        "sn12.51:7.12",
+        "sn12.51:7.13",
+        "sn12.51:7.14",
+        "sn12.51:8.1",
+        "sn12.51:8.2"
+      ],
+      "zhParagraphIds": [
+        "sn12.51-zh-p013"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.51-u014",
+      "en": "If an ignoramus makes a good choice, consciousness passes on by means of goodness. If they make a bad choice, consciousness passes on by means of badness. If they make an imperturbable choice, consciousness passes on by means of imperturbability.",
+      "zh": "比丘們！如果一個進入了無明的人造作福行，則識有福的轉生；如果造作非福行，則識有非福的轉生；如果造作不動行，則識有不動的轉生。",
+      "enSegmentIds": [
+        "sn12.51:9.1",
+        "sn12.51:9.2",
+        "sn12.51:9.3"
+      ],
+      "zhParagraphIds": [
+        "sn12.51-zh-p014"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.51-u015",
+      "en": "When a mendicant has given up ignorance and given rise to knowledge, with the fading away of ignorance and the arising of knowledge they don’t make a good choice, a bad choice, or an imperturbable choice. Not choosing or intending, they don’t grasp at anything in the world. Not grasping, they’re not anxious. Not being anxious, they personally become extinguished. They understand: ‘Rebirth is ended, the spiritual journey has been completed, what had to be done has been done, there is nothing further for this place.’",
+      "zh": "比丘們！當比丘的無明已被捨斷，明已被生起；以無明的褪去，明的生起，他不造作福行，不造作非福行，不造作不動行，當不造作、不製造思時，他在世間中不執取任何事物。不執取則不戰慄，不戰慄就獨自地證涅槃，他了知：『出生已盡，梵行已完成，應該作的已作，不再有這樣［輪迴］的狀態了。』",
+      "enSegmentIds": [
+        "sn12.51:9.4",
+        "sn12.51:9.5",
+        "sn12.51:9.6",
+        "sn12.51:9.7"
+      ],
+      "zhParagraphIds": [
+        "sn12.51-zh-p015"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.51-u016",
+      "en": "If they feel a pleasant feeling, they understand that it’s impermanent, that they’re not attached to it, and that they don’t take pleasure in it.",
+      "zh": "如果他感受樂受，他了知：『它是無常的。』他了知：『它是不被固執的。』他了知：『它是不被歡喜的。』",
+      "enSegmentIds": [
+        "sn12.51:10.1"
+      ],
+      "zhParagraphIds": [
+        "sn12.51-zh-p016"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.51-u017",
+      "en": "If they feel a painful feeling, they understand that it’s impermanent, that they’re not attached to it, and that they don’t take pleasure in it.",
+      "zh": "如果他感受苦受，他了知：『它是無常的。』他了知：『它是不被固執的。』他了知：『它是不被歡喜的。』",
+      "enSegmentIds": [
+        "sn12.51:10.2"
+      ],
+      "zhParagraphIds": [
+        "sn12.51-zh-p017"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.51-u018",
+      "en": "If they feel a neutral feeling, they understand that it’s impermanent, that they’re not attached to it, and that they don’t take pleasure in it.",
+      "zh": "如果他感受不苦不樂受，他了知：『它是無常的。』他了知：『它是不被固執的。』他了知：『它是不被歡喜的。』",
+      "enSegmentIds": [
+        "sn12.51:10.3"
+      ],
+      "zhParagraphIds": [
+        "sn12.51-zh-p018"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.51-u019",
+      "en": "If they feel a pleasant feeling, they feel it detached. If they feel a painful feeling, they feel it detached. If they feel a neutral feeling, they feel it detached.",
+      "zh": "如果他感受樂受，他離繫地感受它；如果他感受苦受，他離繫地感受它；如果他感受不苦不樂受，他離繫地感受它。",
+      "enSegmentIds": [
+        "sn12.51:10.4",
+        "sn12.51:10.5",
+        "sn12.51:10.6"
+      ],
+      "zhParagraphIds": [
+        "sn12.51-zh-p019"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.51-u020",
+      "en": "Feeling the end of the body draw close, they understand: ‘I feel the end of the body draw close.’ Feeling the end of life draw close, they understand: ‘I feel the end of life draw close.’ They understand: ‘When my body breaks up and my life has come to an end, everything that’s felt, since I no longer take pleasure in it, will become cool right here. Only bodily remains will be left.’",
+      "zh": "當他感受身體終了的感受時，他了知：『我感受身體終了的感受。』當感受生命終了的感受時，他了知：『我感受生命終了的感受。』他了知：『以身體的崩解，隨後生命耗盡，就在這裡，一切被感受的、不被歡喜的都將成為清涼，將只剩下遺骸。』",
+      "enSegmentIds": [
+        "sn12.51:11.1",
+        "sn12.51:11.2"
+      ],
+      "zhParagraphIds": [
+        "sn12.51-zh-p020"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.51-u021",
+      "en": "Suppose a person were to remove a hot clay pot from a potter’s kiln and place it down on level ground. Its heat would dissipate right there, and the shards would be left behind. In the same way, feeling the end of the body draw close, they understand: ‘I feel the end of the body draw close.’ Feeling the end of life draw close, they understand: ‘I feel the end of life draw close.’ They understand: ‘When my body breaks up and my life has come to an end, everything that’s felt, since I no longer take pleasure in it, will become cool right here. Only bodily remains will be left.’",
+      "zh": "比丘們！猶如一個人從陶匠的窯拿出熱陶壺後，會放在平整的地上，那樣，就在那裡，熱會平息，會剩下陶瓷碎片。同樣地，比丘們！當比丘感受身體終了的感受時，他了知：『我感受身體終了的感受。』當他感受生命終了的感受時，他了知：『我感受生命終了的感受。』他了知：『以身體的崩解，隨後生命耗盡，就在這裡，一切被感受的、不被歡喜的都將成為清涼，將只剩下遺骸。』",
+      "enSegmentIds": [
+        "sn12.51:12.1",
+        "sn12.51:12.2",
+        "sn12.51:12.3",
+        "sn12.51:12.4"
+      ],
+      "zhParagraphIds": [
+        "sn12.51-zh-p021"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.51-u022",
+      "en": "What do you think, mendicants? Would a mendicant who has ended the defilements still make good choices, bad choices, or imperturbable choices?”",
+      "zh": "比丘們！你們怎麼想：煩惱已盡的比丘會造作福行、造作非福行、造作不動行嗎？」",
+      "enSegmentIds": [
+        "sn12.51:13.1",
+        "sn12.51:13.2"
+      ],
+      "zhParagraphIds": [
+        "sn12.51-zh-p022"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.51-u023",
+      "en": "“No, sir.”",
+      "zh": "「不，大德！」",
+      "enSegmentIds": [
+        "sn12.51:13.3"
+      ],
+      "zhParagraphIds": [
+        "sn12.51-zh-p023"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.51-u024",
+      "en": "“And when there are no choices at all, with the cessation of choices, would consciousness still be found?”",
+      "zh": "「當沒有了一切行，由行滅，識會被你們了知嗎？」",
+      "enSegmentIds": [
+        "sn12.51:14.1"
+      ],
+      "zhParagraphIds": [
+        "sn12.51-zh-p024"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.51-u025",
+      "en": "“No, sir.”",
+      "zh": "「不，大德！」",
+      "enSegmentIds": [
+        "sn12.51:14.2"
+      ],
+      "zhParagraphIds": [
+        "sn12.51-zh-p025"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.51-u026",
+      "en": "“And when there’s no consciousness at all, would name and form still be found?”",
+      "zh": "「當沒有了一切識，由識滅，名色會被你們了知嗎？」",
+      "enSegmentIds": [
+        "sn12.51:15.1"
+      ],
+      "zhParagraphIds": [
+        "sn12.51-zh-p026"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.51-u027",
+      "en": "“No, sir.”",
+      "zh": "「不，大德！」",
+      "enSegmentIds": [
+        "sn12.51:15.2"
+      ],
+      "zhParagraphIds": [
+        "sn12.51-zh-p027"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.51-u028",
+      "en": "“And when there are no name and form at all, would the six sense fields still be found?”",
+      "zh": "「當沒有了一切名色，由名色滅，六處會被你們了知嗎？」",
+      "enSegmentIds": [
+        "sn12.51:16.1"
+      ],
+      "zhParagraphIds": [
+        "sn12.51-zh-p028"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.51-u029",
+      "en": "“No, sir.”",
+      "zh": "「不，大德！」",
+      "enSegmentIds": [
+        "sn12.51:16.2"
+      ],
+      "zhParagraphIds": [
+        "sn12.51-zh-p029"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.51-u030",
+      "en": "“And when there are no six sense fields at all, would contact still be found?”",
+      "zh": "「當沒有了一切六處，由六處滅，觸會被你們了知嗎？」",
+      "enSegmentIds": [
+        "sn12.51:17.1"
+      ],
+      "zhParagraphIds": [
+        "sn12.51-zh-p030"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.51-u031",
+      "en": "“No, sir.”",
+      "zh": "「不，大德！」",
+      "enSegmentIds": [
+        "sn12.51:17.2"
+      ],
+      "zhParagraphIds": [
+        "sn12.51-zh-p031"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.51-u032",
+      "en": "“And when there’s no contact at all, would feeling still be found?”",
+      "zh": "「當沒有了一切觸，由觸滅，受會被你們了知嗎？」",
+      "enSegmentIds": [
+        "sn12.51:18.1"
+      ],
+      "zhParagraphIds": [
+        "sn12.51-zh-p032"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.51-u033",
+      "en": "“No, sir.”",
+      "zh": "「不，大德！」",
+      "enSegmentIds": [
+        "sn12.51:18.2"
+      ],
+      "zhParagraphIds": [
+        "sn12.51-zh-p033"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.51-u034",
+      "en": "“And when there’s no feeling at all, would craving still be found?”",
+      "zh": "「當沒有了一切受，由受滅，渴愛會被你們了知嗎？」",
+      "enSegmentIds": [
+        "sn12.51:19.1"
+      ],
+      "zhParagraphIds": [
+        "sn12.51-zh-p034"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.51-u035",
+      "en": "“No, sir.”",
+      "zh": "「不，大德！」",
+      "enSegmentIds": [
+        "sn12.51:19.2"
+      ],
+      "zhParagraphIds": [
+        "sn12.51-zh-p035"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.51-u036",
+      "en": "“And when there’s no craving at all, would grasping still be found?”",
+      "zh": "「當沒有了一切渴愛，由渴愛滅，取會被你們了知嗎？」",
+      "enSegmentIds": [
+        "sn12.51:20.1"
+      ],
+      "zhParagraphIds": [
+        "sn12.51-zh-p036"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.51-u037",
+      "en": "“No, sir.”",
+      "zh": "「不，大德！」",
+      "enSegmentIds": [
+        "sn12.51:20.2"
+      ],
+      "zhParagraphIds": [
+        "sn12.51-zh-p037"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.51-u038",
+      "en": "“And when there’s no grasping at all, would continued existence still be found?”",
+      "zh": "「當沒有了一切取，由取滅，有會被你們了知嗎？」",
+      "enSegmentIds": [
+        "sn12.51:21.1"
+      ],
+      "zhParagraphIds": [
+        "sn12.51-zh-p038"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.51-u039",
+      "en": "“No, sir.”",
+      "zh": "「不，大德！」",
+      "enSegmentIds": [
+        "sn12.51:21.2"
+      ],
+      "zhParagraphIds": [
+        "sn12.51-zh-p039"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.51-u040",
+      "en": "“And when there’s no continued existence at all, would rebirth still be found?”",
+      "zh": "「當沒有了一切有，由有滅，生會被你們了知嗎？」",
+      "enSegmentIds": [
+        "sn12.51:22.1"
+      ],
+      "zhParagraphIds": [
+        "sn12.51-zh-p040"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.51-u041",
+      "en": "“No, sir.”",
+      "zh": "「不，大德！」",
+      "enSegmentIds": [
+        "sn12.51:22.2"
+      ],
+      "zhParagraphIds": [
+        "sn12.51-zh-p041"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.51-u042",
+      "en": "“And when there’s no rebirth at all, would old age and death still be found?”",
+      "zh": "「當沒有了一切生，由生滅，老死會被你們了知嗎？」",
+      "enSegmentIds": [
+        "sn12.51:23.1"
+      ],
+      "zhParagraphIds": [
+        "sn12.51-zh-p042"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.51-u043",
+      "en": "“No, sir.”",
+      "zh": "「不，大德！」",
+      "enSegmentIds": [
+        "sn12.51:23.2"
+      ],
+      "zhParagraphIds": [
+        "sn12.51-zh-p043"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.51-u044",
+      "en": "“Good, good, mendicants! That’s how it is, not otherwise. Trust me on this, mendicants; be convinced. Have no doubts or uncertainties in this matter. Just this is the end of suffering.”",
+      "zh": "「比丘們！好！好！比丘們！正是這樣，沒有其它的了！比丘們！這件事你們要信賴我，你們要信解，對此要無疑無惑，這就是苦的結束。」",
+      "enSegmentIds": [
+        "sn12.51:24.1",
+        "sn12.51:24.2",
+        "sn12.51:24.3",
+        "sn12.51:24.4"
+      ],
+      "zhParagraphIds": [
+        "sn12.51-zh-p044"
+      ],
+      "kind": "prose"
+    }
+  ],
+  "paratext": {
+    "englishHeaders": [
+      {
+        "id": "sn12.51:0.1",
+        "text": "Linked Discourses 12.51 "
+      },
+      {
+        "id": "sn12.51:0.2",
+        "text": "6. Suffering "
+      },
+      {
+        "id": "sn12.51:0.3",
+        "text": "An Inquiry "
+      }
+    ],
+    "colophons": []
+  },
+  "alignmentNotes": [
+    "依老死、生與行的審慮段落、三受、陶壺譬喻及逐問答分段；中間緣起鏈各譯中略照錄。"
+  ],
+  "licenses": {
+    "en": {
+      "spdx": "CC0-1.0",
+      "name": "CC0 1.0 Universal",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Bhikkhu Sujato"
+    },
+    "zh": {
+      "spdx": "CC-BY-NC-SA-4.0",
+      "name": "CC BY-NC-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+      "author": "莊春江"
+    },
+    "alignment": {
+      "spdx": "CC-BY-NC-SA-4.0",
+      "author": "SutraZen",
+      "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+    }
+  },
+  "sourceAudit": {
+    "artifactBase": "/workspace/artifacts/sutrazen-all-guides-bilingual",
+    "ownerGroup": "group-a",
+    "reports": [
+      {
+        "path": "group-a/fidelity-audit.json",
+        "sha256": "e1c24b9a3c51ff5c0cdc868bb2f3d315ef0280386ac06d70b5b578e109574c54",
+        "bytes": 17433
+      },
+      {
+        "path": "group-a/independent-fidelity-audit.json",
+        "sha256": "6cd1ba4d82536d68f669fecbad75bf8f36b1736896528c02cf2b40a8c7005d74",
+        "bytes": 8354
+      },
+      {
+        "path": "group-a/paratext-order-fix.json",
+        "sha256": "bf9dca5ef87996f9565e5908c0fd23c7e5fd6106e76d5011039dc9bc803b3977",
+        "bytes": 877
+      },
+      {
+        "path": "group-a/report.md",
+        "sha256": "3d128a313513149625e5eb75a84e319702da8a382283474ef37e45fe78070950",
+        "bytes": 9288
+      }
+    ],
+    "alignmentDataset": {
+      "path": "group-a/aligned-sn12.51.json",
+      "sha256": "9823bb19235617e07b956623aa726da5a15fb086ec0f58f9bb7011a3cb82f871"
+    }
+  },
+  "coverage": {
+    "importedDisplaySummary": {
+      "unitCount": 44,
+      "englishBodySegmentAssignments": 89,
+      "chineseBodyParagraphAssignments": 44,
+      "oneSidedUnits": [],
+      "supplementaryEnglishUnits": [],
+      "completeSourceSequenceDisplayWithoutUnicodeWhitespace": {
+        "en": {
+          "codePoints": 5598,
+          "sha256": "1e80433699e411a8fe0b885950eae5ac2657081815e75fa2b79ad627288e044f"
+        },
+        "zh": {
+          "codePoints": 2054,
+          "sha256": "c0ac5c633e7004a76774226be2f92e1b2112b97a15917de351ab138346699e6b"
+        }
+      },
+      "bodyDisplayWithoutUnicodeWhitespace": {
+        "en": {
+          "codePoints": 5598,
+          "sha256": "1e80433699e411a8fe0b885950eae5ac2657081815e75fa2b79ad627288e044f"
+        },
+        "zh": {
+          "codePoints": 2054,
+          "sha256": "c0ac5c633e7004a76774226be2f92e1b2112b97a15917de351ab138346699e6b"
+        }
+      },
+      "normalization": "HTML source markup to plain display text; br/j to line breaks; remove Unicode whitespace only for these summary hashes."
+    },
+    "sourceAudit": {
+      "artifactBase": "/workspace/artifacts/sutrazen-all-guides-bilingual",
+      "ownerGroup": "group-a",
+      "reports": [
+        {
+          "path": "group-a/fidelity-audit.json",
+          "sha256": "e1c24b9a3c51ff5c0cdc868bb2f3d315ef0280386ac06d70b5b578e109574c54",
+          "bytes": 17433
+        },
+        {
+          "path": "group-a/independent-fidelity-audit.json",
+          "sha256": "6cd1ba4d82536d68f669fecbad75bf8f36b1736896528c02cf2b40a8c7005d74",
+          "bytes": 8354
+        },
+        {
+          "path": "group-a/paratext-order-fix.json",
+          "sha256": "bf9dca5ef87996f9565e5908c0fd23c7e5fd6106e76d5011039dc9bc803b3977",
+          "bytes": 877
+        },
+        {
+          "path": "group-a/report.md",
+          "sha256": "3d128a313513149625e5eb75a84e319702da8a382283474ef37e45fe78070950",
+          "bytes": 9288
+        }
+      ],
+      "alignmentDataset": {
+        "path": "group-a/aligned-sn12.51.json",
+        "sha256": "9823bb19235617e07b956623aa726da5a15fb086ec0f58f9bb7011a3cb82f871"
+      }
+    }
+  }
+}

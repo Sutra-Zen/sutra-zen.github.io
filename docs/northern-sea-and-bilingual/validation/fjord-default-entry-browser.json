@@ -1,0 +1,62 @@
+{
+  "result": "pass",
+  "scope": "Targeted local Chromium software WebGL default-entry regression. Isolated validated prefix5/all-authored-scene-seen fixture, not natural narrative completion. No product API writes or forced ticks. Not physical Safari/PWA.",
+  "errors": [],
+  "http": [],
+  "cases": [
+    {
+      "name": "fjord-no-entry-no-position-starts-on-original-near-shore",
+      "position": {
+        "x": 30.885416666666668,
+        "z": 1.0997410916553498,
+        "y": 0.3999999995553138,
+        "height": 0.3999999995553138,
+        "converged": true
+      },
+      "projectedFoot": {
+        "x": 1786.25,
+        "y": 600.0000001111716
+      },
+      "bank": "near",
+      "surface": {
+        "x": 30.885416666666668,
+        "z": 1.0997410916553498,
+        "height": 0.3999999995553138,
+        "gradient": {
+          "x": 0,
+          "z": -0.07282583242974519
+        },
+        "normal": {
+          "x": 0,
+          "y": 0.9973587007340868,
+          "z": 0.07263347761200899
+        },
+        "slope": 0.07282583242974519,
+        "walkable": true,
+        "surfaceId": "near-full-painted-coastal-road",
+        "y": 0.3999999995553138,
+        "kind": "path",
+        "pathId": "near-coastal-road",
+        "pixel": {
+          "x": 1786.25,
+          "y": 600.0000001111716
+        },
+        "lockedLandmark": null,
+        "gateId": null,
+        "blockedReason": null
+      },
+      "screenshot": "/workspace/artifacts/sutrazen-northsea-region/browser/fjord-default-near-entry.png"
+    },
+    {
+      "name": "far-port-northsea-choice-still-enters-boat-scene",
+      "url": "http://127.0.0.1:3041/game25D/northsea/?v=northern-sea-1",
+      "position": {
+        "x": -35.208333333333336,
+        "z": 32.37223232619663,
+        "y": 0,
+        "height": 0
+      },
+      "transport": "boat"
+    }
+  ]
+}

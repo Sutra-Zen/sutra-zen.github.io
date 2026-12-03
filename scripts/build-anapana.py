@@ -3,6 +3,7 @@
 import argparse,json,re,subprocess
 from pathlib import Path
 from site_seo import apply_page_seo
+from guide_bilingual import apply_guide_bilingual, strip_guide_bilingual
 from lxml import html
 ROOT=Path(__file__).resolve().parents[1];DOCS=ROOT/'docs/anapana'
 def commentary_quotes(sources):
@@ -22,7 +23,7 @@ def commentary_quotes(sources):
  return updates
 def compile_guide(sources):
  """Keep the two guide cards and the reader on the same source records."""
- content=(ROOT/'anapana/index.html').read_text()
+ content=strip_guide_bilingual((ROOT/'anapana/index.html').read_text())
  for source in sources['commentarialSources']:
   pattern=r'<article class="source-entry" id="'+re.escape(source['id'])+r'">.*?</article>'
   match=re.search(pattern,content,re.S);assert match
@@ -31,7 +32,7 @@ def compile_guide(sources):
   paragraphs=card.xpath('.//blockquote/p');assert len(paragraphs)==len(source['excerpts'])
   for paragraph,text in zip(paragraphs,source['excerpts']):paragraph.text=text
   content=content[:match.start()]+html.tostring(card,encoding='unicode')+content[match.end():]
- return apply_page_seo(content, "anapana/index.html")
+ return apply_guide_bilingual(apply_page_seo(content, "anapana/index.html"), "anapana/index.html")
 def compile_book():
  subprocess.run(['python3',str(DOCS/'scripts/validate.py')],check=True)
  story=json.loads((DOCS/'storyboard.json').read_text());quotes=json.loads((DOCS/'scripture-catalog.json').read_text());overlays=json.loads((DOCS/'overlays.json').read_text())

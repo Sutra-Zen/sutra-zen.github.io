@@ -1,0 +1,68 @@
+{
+  "createdUtc": "2026-12-03T01:43:41.161873+00:00",
+  "intendedCopyDirectory": "docs/northern-sea-and-bilingual/sources/",
+  "allowlist": [
+    "README.md",
+    "cross-group-audits.md",
+    "audit-status.json",
+    "source-pins.json",
+    "license-evidence.md",
+    "parallel-mapping-evidence.json",
+    "mn10-source-choice.md",
+    "mn10-supplement-provenance.json",
+    "corrections-verification.json",
+    "package-manifest.json"
+  ],
+  "files": [
+    {
+      "file": "README.md",
+      "bytes": 2010,
+      "sha256": "18a2e51297c6a6c01debaf9be9c1822a68b2d1b97961ff012e6bcd0926790c33"
+    },
+    {
+      "file": "cross-group-audits.md",
+      "bytes": 2998,
+      "sha256": "eea31f06bf8c40b19170766a13daeeef1ab4baf6ef9fa87112c4cdfdcb36d621"
+    },
+    {
+      "file": "audit-status.json",
+      "bytes": 64274,
+      "sha256": "1a523d3eee8ad16ff7324a58a1ac89862d13bf34885021f082b478aa10f808fb"
+    },
+    {
+      "file": "source-pins.json",
+      "bytes": 193171,
+      "sha256": "659f4c1e4beea3352feb3ba70f3da0f1befa48c44392172c698338fbf407a004"
+    },
+    {
+      "file": "license-evidence.md",
+      "bytes": 4999,
+      "sha256": "5c424fb2b662a9fd0e884f831fc59bc6b80c8e8124ee59d3f239c2b9459e00ff"
+    },
+    {
+      "file": "parallel-mapping-evidence.json",
+      "bytes": 83967,
+      "sha256": "2e00c16c0a4410f28bc2820d530a480b12878c1dae16673fb6d03e171b2a9f85"
+    },
+    {
+      "file": "mn10-source-choice.md",
+      "bytes": 1816,
+      "sha256": "37bf565e7c651c4a0a331c414fb4b8b654c5e3fbfdb3325ade4b1bded3a260db"
+    },
+    {
+      "file": "mn10-supplement-provenance.json",
+      "bytes": 34240,
+      "sha256": "5242520536538fddf227f15b4c1fddea55ca0665352601f0db4c7368726c61f1"
+    },
+    {
+      "file": "corrections-verification.json",
+      "bytes": 31196,
+      "sha256": "4a31a5797eed3997e9fe848a74ac0d6d0228f0d0f8d3385e006124f0de849ea5"
+    }
+  ],
+  "selfHashOmitted": true,
+  "sourceReviewStatus": "Source/cross-group corrections and MN10 source-locator/rendering fix verified. Root effective browser56/56 and targeted12/12 evidence recorded; physical Safari/PWA/publicTLS not claimed.",
+  "noDuplicateTranslationData": true,
+  "noExecutableFiles": true,
+  "packagingNote": "The quoted JavaScript snippet has trailing whitespace removed for repository formatting; underlying cited raw source and its SHA are unchanged."
+}

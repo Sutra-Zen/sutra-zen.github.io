@@ -1,0 +1,194 @@
+{
+  "result": "pass",
+  "allRouteEdges": {
+    "result": "pass",
+    "routes": 29,
+    "checkedEdges": 226,
+    "directions": "forward and reverse with live same-foot terrain solver",
+    "byRoute": [
+      {
+        "id": "faith-dock",
+        "checkedEdges": 4
+      },
+      {
+        "id": "faith-stone-path",
+        "checkedEdges": 12
+      },
+      {
+        "id": "mindfulness-dock",
+        "checkedEdges": 4
+      },
+      {
+        "id": "mindfulness-observation-forecourt",
+        "checkedEdges": 4
+      },
+      {
+        "id": "energy-dock",
+        "checkedEdges": 4
+      },
+      {
+        "id": "energy-garden-path",
+        "checkedEdges": 8
+      },
+      {
+        "id": "concentration-dock",
+        "checkedEdges": 2
+      },
+      {
+        "id": "concentration-pool-east-path",
+        "checkedEdges": 10
+      },
+      {
+        "id": "wisdom-dock",
+        "checkedEdges": 4
+      },
+      {
+        "id": "wisdom-stone-stairs",
+        "checkedEdges": 10
+      },
+      {
+        "id": "snow-coastal-dock",
+        "checkedEdges": 4
+      },
+      {
+        "id": "snow-camp-stairs",
+        "checkedEdges": 8
+      },
+      {
+        "id": "snow-reading-terrace",
+        "checkedEdges": 4
+      },
+      {
+        "id": "south-sea-lane",
+        "checkedEdges": 22
+      },
+      {
+        "id": "west-sea-lane",
+        "checkedEdges": 22
+      },
+      {
+        "id": "north-sea-lane",
+        "checkedEdges": 16
+      },
+      {
+        "id": "east-sea-lane",
+        "checkedEdges": 22
+      },
+      {
+        "id": "faith-sea-approach",
+        "checkedEdges": 16
+      },
+      {
+        "id": "mindfulness-sea-approach",
+        "checkedEdges": 4
+      },
+      {
+        "id": "energy-west-channel",
+        "checkedEdges": 14
+      },
+      {
+        "id": "concentration-south-approach",
+        "checkedEdges": 4
+      },
+      {
+        "id": "wisdom-south-approach",
+        "checkedEdges": 10
+      },
+      {
+        "id": "snow-harbor-approach",
+        "checkedEdges": 6
+      },
+      {
+        "id": "faith-wet-dock-approach",
+        "checkedEdges": 2
+      },
+      {
+        "id": "mindfulness-wet-dock-approach",
+        "checkedEdges": 2
+      },
+      {
+        "id": "energy-wet-dock-approach",
+        "checkedEdges": 2
+      },
+      {
+        "id": "concentration-wet-dock-approach",
+        "checkedEdges": 2
+      },
+      {
+        "id": "wisdom-wet-dock-approach",
+        "checkedEdges": 2
+      },
+      {
+        "id": "snow-wet-dock-approach",
+        "checkedEdges": 2
+      }
+    ],
+    "failed": []
+  },
+  "allPairs": {
+    "result": "pass",
+    "count": 64
+  },
+  "browser": {
+    "result": "pass",
+    "records": 32,
+    "uniqueCases": 29,
+    "pageErrors": [],
+    "httpErrors": [],
+    "screenshots": [
+      "/workspace/artifacts/sutrazen-northsea-region/browser/sea-entry-ipad.png",
+      "/workspace/artifacts/sutrazen-northsea-region/browser/full-overview-ipad.png",
+      "/workspace/artifacts/sutrazen-northsea-region/browser/roots-auto-arrival.png",
+      "/workspace/artifacts/sutrazen-northsea-region/browser/land-faith.png",
+      "/workspace/artifacts/sutrazen-northsea-region/browser/land-mindfulness.png",
+      "/workspace/artifacts/sutrazen-northsea-region/browser/land-energy.png",
+      "/workspace/artifacts/sutrazen-northsea-region/browser/land-concentration.png",
+      "/workspace/artifacts/sutrazen-northsea-region/browser/land-wisdom.png",
+      "/workspace/artifacts/sutrazen-northsea-region/browser/land-snow.png",
+      "/workspace/artifacts/sutrazen-northsea-region/browser/failure.png",
+      "/workspace/artifacts/sutrazen-northsea-region/browser/snow-camp-ipad.png",
+      "/workspace/artifacts/sutrazen-northsea-region/browser/failure.png",
+      "/workspace/artifacts/sutrazen-northsea-region/browser/sea-entry-phone.png",
+      "/workspace/artifacts/sutrazen-northsea-region/browser/snow-camp-phone.png",
+      "/workspace/artifacts/sutrazen-northsea-region/browser/original-entry-five-roots-powers.png",
+      "/workspace/artifacts/sutrazen-northsea-region/browser/original-entry-seven-factors.png",
+      "/workspace/artifacts/sutrazen-northsea-region/browser/failure.png",
+      "/workspace/artifacts/sutrazen-northsea-region/browser/sea-entry-phone.png",
+      "/workspace/artifacts/sutrazen-northsea-region/browser/snow-camp-phone.png"
+    ]
+  },
+  "sourceSHA256": {
+    "game25D/northsea/README.md": "8e7a7d2d0a2743d5d6679d4d5d48b7a2231cbef83211232be53bfc82dbdf6803",
+    "game25D/northsea/geography.js": "d93755599258026a1ad9ef2fecc93478a594c2e6287bd12fd7420d2a97aca11c",
+    "game25D/northsea/index.html": "132cabde9dcb2c8c1561f761c71d4ceed058c0b5515d7a6119d089484b92d009",
+    "game25D/northsea/navigation.js": "76eaa6fb6a6f0bc9dd9f6a956d607693a01ba624f12ce0df193d461c9aefbc25",
+    "game25D/northsea/northsea.css": "b99aaf86f4dc1e38d5cafb3e59e3cd00f659385eca53ad862198802070117912",
+    "game25D/northsea/northsea.js": "a48943ec9f652ae4407fb74602b2c8e8f186d65ac887aa3d312b27c364026068",
+    "game25D/northsea/occlusion.js": "f833c1a858a2cec679a4b07ce4860904312679afdb496da0497f318163a3d259",
+    "game25D/northsea/routes.js": "a44a49db2968c7dd8697ef8ef73f3540b3e625d2b0693e917adc0529cac142e4",
+    "game25D/northsea/terrain.js": "77e025c9de9f50dc80f8d62121ccb87fa5a73def46bb0475836a6d2e4f3c1687",
+    "game25D/northsea/traveller.js": "027b6d3947467dff0000b64b0d937e826d92469f987b78003b3a4d0b376ccbf9",
+    "game25D/northsea/water-layout.js": "5e8a354116459cda2934004740e4ba6956ac95f804b35ea6b38ac9fa902fb86c"
+  },
+  "limitations": "Local software Chromium + viewport/CDP touch emulation. Physical Safari, installed PWA, and production deployment are not claimed by this regional report.",
+  "cpuValidation": {
+    "result": "pass",
+    "report": "cpu-validation.json",
+    "entryWorld": {
+      "x": -35.208333333333336,
+      "z": 32.37223232619663,
+      "y": 0,
+      "height": 0
+    },
+    "entryLogicalPixel": {
+      "x": 200,
+      "y": 1137.5
+    },
+    "entryNativePixel": {
+      "x": 160,
+      "y": 910
+    },
+    "legalPoints": 14,
+    "plannedTargets": 7
+  }
+}

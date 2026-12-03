@@ -1,0 +1,213 @@
+{
+  "id": "sn45.21",
+  "titleZh": "邪性經",
+  "titleEn": "The Wrong Way",
+  "authors": {
+    "en": "Bhikkhu Sujato",
+    "zh": "莊春江"
+  },
+  "units": [
+    {
+      "id": "sn45.21-u001",
+      "en": "At Sāvatthī. ",
+      "zh": "起源於舍衛城。",
+      "enSegmentIds": [
+        "sn45.21:1.1"
+      ],
+      "zhParagraphIds": [
+        "sn45.21-zh-p001"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn45.21-u002",
+      "en": "“Mendicants, I will teach you the wrong way and the right way.  Listen … ",
+      "zh": "「比丘們！我將教導你們邪性與正性，你們要聽！",
+      "enSegmentIds": [
+        "sn45.21:1.2",
+        "sn45.21:1.3"
+      ],
+      "zhParagraphIds": [
+        "sn45.21-zh-p002"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn45.21-u003",
+      "en": "And what is the wrong way?  It is wrong view, wrong purpose, wrong speech, wrong action, wrong livelihood, wrong effort, wrong mindfulness, and wrong immersion.  This is called the wrong way.  And what is the right way?  It is right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, and right immersion.  This is called the right way.”  ",
+      "zh": "比丘們！什麼是邪性呢？即：邪見、……（中略）邪定，比丘們！這被稱為邪性。比丘們！什麼是正性呢？即：正見、……（中略）正定，比丘們！這被稱為正性。」",
+      "enSegmentIds": [
+        "sn45.21:1.4",
+        "sn45.21:1.5",
+        "sn45.21:1.6",
+        "sn45.21:1.7",
+        "sn45.21:1.8",
+        "sn45.21:1.9",
+        "sn45.21:1.10"
+      ],
+      "zhParagraphIds": [
+        "sn45.21-zh-p003"
+      ],
+      "kind": "prose"
+    }
+  ],
+  "paratext": {
+    "colophons": [],
+    "enHeaders": [
+      {
+        "id": "sn45.21:0.1",
+        "text": "Linked Discourses 45.21 "
+      },
+      {
+        "id": "sn45.21:0.2",
+        "text": "3. The Wrong Way "
+      },
+      {
+        "id": "sn45.21:0.3",
+        "text": "The Wrong Way "
+      }
+    ],
+    "zhHeaders": [
+      {
+        "tag": "header",
+        "text": "相應部45相應21經\n道相應／大篇／修多羅\n\n邪性經",
+        "sourceChildIndex": 0,
+        "afterZhParagraphId": null
+      }
+    ]
+  },
+  "sources": {
+    "en": {
+      "uid": "sn45.21",
+      "language": "en",
+      "author": "Bhikkhu Sujato",
+      "repository": "https://github.com/suttacentral/bilara-data",
+      "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+      "path": "translation/en/sujato/sutta/sn/sn45/sn45.21_translation-en-sujato.json",
+      "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn45/sn45.21_translation-en-sujato.json",
+      "file": "raw/sn45.21-sujato.json",
+      "bytes": 805,
+      "sha256": "47f6c179d417d987fff4d93e277f701db43e0d543ee74b8dfb752a858bb9bb18",
+      "displayUrl": "https://suttacentral.net/sn45.21/en/sujato"
+    },
+    "zh": {
+      "uid": "sn45.21",
+      "language": "zh",
+      "author": "莊春江",
+      "repository": "https://github.com/suttacentral/sc-data",
+      "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+      "path": "html_text/zh/pli/sutta/sn/sn45/sn45.21.html",
+      "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn45/sn45.21.html",
+      "file": "raw/sn45.21-zhuang.html",
+      "bytes": 853,
+      "sha256": "120c11a5d2744aa80efdf349120fdeb60d127a63e86c176941c2f2c7afa211a7",
+      "displayUrl": "https://suttacentral.net/sn45.21/zh/zhuang",
+      "sourceFooter": [
+        "莊春江譯。",
+        "Retrieved from http://agama.buddhason.org/",
+        "Prepared for SuttaCentral by Bhikkhu Sujato."
+      ]
+    }
+  },
+  "coverage": {
+    "counts": {
+      "units": 3,
+      "enHeaderSegments": 3,
+      "enBodySegments": 10,
+      "enColophonSegments": 0,
+      "zhBodyParagraphs": 3,
+      "zhColophons": 0,
+      "enNormalizedCharacters": 388,
+      "zhNormalizedCharacters": 102
+    },
+    "enIdsExactlyOnceInSourceOrder": true,
+    "zhIdsExactlyOnceInSourceOrder": true,
+    "enNormalizedTextEqualsSource": true,
+    "zhNormalizedTextEqualsSource": true,
+    "allEnIdsIncludingParatextExactlyOnceInSourceOrder": true,
+    "enColophonNormalizedTextEqualsSource": true,
+    "paratextPreserved": true,
+    "importedDisplaySummary": {
+      "unitCount": 3,
+      "englishBodySegmentAssignments": 10,
+      "chineseBodyParagraphAssignments": 3,
+      "oneSidedUnits": [],
+      "supplementaryEnglishUnits": [],
+      "completeSourceSequenceDisplayWithoutUnicodeWhitespace": {
+        "en": {
+          "codePoints": 388,
+          "sha256": "7ef88a370e04e98b8b6e0364b6002a0e07cb439a334a15830668a483578d2372"
+        },
+        "zh": {
+          "codePoints": 102,
+          "sha256": "24cd5c5808f9065ca0c8a5146f7722c41d306f0aa47745ab60c76f076de5496f"
+        }
+      },
+      "bodyDisplayWithoutUnicodeWhitespace": {
+        "en": {
+          "codePoints": 388,
+          "sha256": "7ef88a370e04e98b8b6e0364b6002a0e07cb439a334a15830668a483578d2372"
+        },
+        "zh": {
+          "codePoints": 102,
+          "sha256": "24cd5c5808f9065ca0c8a5146f7722c41d306f0aa47745ab60c76f076de5496f"
+        }
+      },
+      "normalization": "HTML source markup to plain display text; br/j to line breaks; remove Unicode whitespace only for these summary hashes."
+    },
+    "sourceAudit": {
+      "artifactBase": "/workspace/artifacts/sutrazen-all-guides-bilingual",
+      "ownerGroup": "group-c",
+      "reports": [
+        {
+          "path": "group-c/validation.json",
+          "sha256": "6011dca491cd2b73b7db1bc028ff6440b18399ecb020640c3e5f1f0df6249808",
+          "bytes": 16593
+        }
+      ],
+      "alignmentDataset": {
+        "path": "group-c/aligned-sn45.21.json",
+        "sha256": "1f3275a15aa3d73a436e7f721cfb2882adb4be2f61be1fc8143e436ce7e80089"
+      }
+    }
+  },
+  "licenses": {
+    "en": {
+      "name": "CC0 1.0 Universal",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Bhikkhu Sujato",
+      "spdx": "CC0-1.0"
+    },
+    "zh": {
+      "name": "CC BY-NC-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+      "author": "莊春江",
+      "attribution": "莊春江譯；來源：莊春江工作站／SuttaCentral 鏡本。本頁僅重排中英對讀，未改寫譯文；中譯與對讀重排依 CC BY-NC-SA 4.0 分享。",
+      "spdx": "CC-BY-NC-SA-4.0"
+    },
+    "alignment": {
+      "spdx": "CC-BY-NC-SA-4.0",
+      "author": "SutraZen",
+      "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+    }
+  },
+  "idPolicy": "Unit IDs and zhParagraphIds are local stable artifact IDs, not SuttaCentral bilingual alignment IDs. enSegmentIds are original Bilara keys.",
+  "alignmentNotes": [
+    "按連續語義段落配對；保留兩譯各自的省略／展開，沒有增補自譯。中文標題、章末／經末題記及footer另存paratext或sources；英文正文內的小標仍依原序保存，英文完成題記另存帶原segment IDs及afterUnitId的colophons。"
+  ],
+  "sourceAudit": {
+    "artifactBase": "/workspace/artifacts/sutrazen-all-guides-bilingual",
+    "ownerGroup": "group-c",
+    "reports": [
+      {
+        "path": "group-c/validation.json",
+        "sha256": "6011dca491cd2b73b7db1bc028ff6440b18399ecb020640c3e5f1f0df6249808",
+        "bytes": 16593
+      }
+    ],
+    "alignmentDataset": {
+      "path": "group-c/aligned-sn45.21.json",
+      "sha256": "1f3275a15aa3d73a436e7f721cfb2882adb4be2f61be1fc8143e436ce7e80089"
+    }
+  }
+}

@@ -1,0 +1,367 @@
+{
+  "id": "sn48.10",
+  "titleZh": "解析經第二",
+  "titleEn": "Analysis (2nd)",
+  "authors": {
+    "en": "Bhikkhu Sujato",
+    "zh": "莊春江"
+  },
+  "sources": {
+    "en": {
+      "uid": "sn48.10",
+      "language": "en",
+      "file": "sources/sn48.10-sujato.json",
+      "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn48/sn48.10_translation-en-sujato.json",
+      "repository": "https://github.com/suttacentral/bilara-data",
+      "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+      "path": "translation/en/sujato/sutta/sn/sn48/sn48.10_translation-en-sujato.json",
+      "bytes": 4411,
+      "sha256": "b8dabfae8a413d4ae73a094335988bddd215efb88e916299e81aba733a4df426",
+      "retrievedUtc": "2026-12-03T00:50:53.748157+00:00",
+      "author": "Bhikkhu Sujato",
+      "license": "CC0-1.0",
+      "displayUrl": "https://suttacentral.net/sn48.10/en/sujato"
+    },
+    "zh": {
+      "uid": "sn48.10",
+      "language": "zh",
+      "file": "sources/sn48.10-zhuang.html",
+      "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn48/sn48.10.html",
+      "repository": "https://github.com/suttacentral/sc-data",
+      "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+      "path": "html_text/zh/pli/sutta/sn/sn48/sn48.10.html",
+      "bytes": 3353,
+      "sha256": "cf895027bb8e6257661636ae413575e283561d6c69e79bc7f006e44552a4324f",
+      "retrievedUtc": "2026-12-03T00:50:53.752647+00:00",
+      "author": "莊春江",
+      "license": "CC-BY-NC-SA-4.0",
+      "displayUrl": "https://suttacentral.net/sn48.10/zh/zhuang",
+      "sourceFooter": [
+        "莊春江譯。",
+        "Retrieved from http://agama.buddhason.org/",
+        "Prepared for SuttaCentral by Bhikkhu Sujato."
+      ]
+    }
+  },
+  "idPolicy": "Unit IDs and zhParagraphIds are local stable artifact IDs; enSegmentIds are original Bilara keys.",
+  "rendering": {
+    "format": "plain-text",
+    "order": [
+      "en",
+      "zh"
+    ],
+    "paragraphBreak": "\n\n",
+    "verseLineBreak": "\n"
+  },
+  "units": [
+    {
+      "id": "sn48.10-u001",
+      "en": "“Mendicants, there are these five faculties. What five? The faculties of faith, energy, mindfulness, immersion, and wisdom.",
+      "zh": "「比丘們！有這五根，哪五個呢？信根、……（中略）慧根。",
+      "enSegmentIds": [
+        "sn48.10:1.1",
+        "sn48.10:1.2",
+        "sn48.10:1.3"
+      ],
+      "zhParagraphIds": [
+        "sn48.10-zh-p001"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn48.10-u002",
+      "en": "And what is the faculty of faith? It’s when a noble disciple has faith in the Realized One’s awakening: ‘That Blessed One is perfected, a fully awakened Buddha, accomplished in knowledge and conduct, holy, knower of the world, supreme guide for those fit for training, teacher of gods and humans, awakened, blessed.’ This is called the faculty of faith.",
+      "zh": "比丘們！什麼是信根？比丘們！這裡，聖弟子是有信者，他信如來的覺：『像這樣，那世尊是阿羅漢、遍正覺者、明與行具足者、善逝、世間知者、被調伏人的無上調御者、人天之師、佛陀、世尊。』比丘們！這被稱為信根。",
+      "enSegmentIds": [
+        "sn48.10:1.4",
+        "sn48.10:1.5",
+        "sn48.10:1.6",
+        "sn48.10:1.7"
+      ],
+      "zhParagraphIds": [
+        "sn48.10-zh-p002"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn48.10-u003",
+      "en": "And what is the faculty of energy? It’s when a noble disciple lives with energy roused up for giving up unskillful qualities and embracing skillful qualities. They’re strong, staunchly vigorous, not slacking off when it comes to developing skillful qualities.",
+      "zh": "比丘們！什麼是活力根？比丘們！這裡，聖弟子住於為了不善法的捨斷、為了善法的具足而活力已被發動的，剛毅、堅固的努力，不輕忽在善法上的責任。",
+      "enSegmentIds": [
+        "sn48.10:2.1",
+        "sn48.10:2.2"
+      ],
+      "zhParagraphIds": [
+        "sn48.10-zh-p003"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn48.10-u004",
+      "en": "They generate enthusiasm, try, make an effort, exert the mind, and strive so that bad, unskillful qualities don’t arise. They generate enthusiasm, try, make an effort, exert the mind, and strive so that bad, unskillful qualities that have arisen are given up. They generate enthusiasm, try, make an effort, exert the mind, and strive so that skillful qualities arise. They generate enthusiasm, try, make an effort, exert the mind, and strive so that skillful qualities that have arisen remain, are not lost, but increase, mature, and are fully developed. This is called the faculty of energy.",
+      "zh": "他為了未生起的惡不善法之不生起而生欲、努力、生起活力、發心、勤奮；為了已生起的惡不善法之捨斷而生欲、努力、生起活力、發心、勤奮；為了未生起的善法之生起而生欲、努力、生起活力、發心、勤奮；為了已生起的善法之存續、不消失、增加、擴大、圓滿修習而生欲、努力、生起活力、發心、勤奮。比丘們！這被稱為活力根。",
+      "enSegmentIds": [
+        "sn48.10:2.3",
+        "sn48.10:2.4",
+        "sn48.10:2.5",
+        "sn48.10:2.6",
+        "sn48.10:2.7"
+      ],
+      "zhParagraphIds": [
+        "sn48.10-zh-p004"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn48.10-u005",
+      "en": "And what is the faculty of mindfulness? It’s when a noble disciple is mindful. They have utmost mindfulness and alertness, and can remember and recall what was said and done long ago.",
+      "zh": "比丘們！什麼是念根？比丘們！這裡，聖弟子是有念者，具備最高的念與聰敏，是很久以前做過的、很久以前說過的記憶者與回憶者。",
+      "enSegmentIds": [
+        "sn48.10:3.1",
+        "sn48.10:3.2"
+      ],
+      "zhParagraphIds": [
+        "sn48.10-zh-p005"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn48.10-u006",
+      "en": "They meditate observing an aspect of the body—keen, aware, and mindful, rid of covetousness and displeasure for the world. They meditate observing an aspect of feelings … mind … principles—keen, aware, and mindful, rid of covetousness and displeasure for the world. This is called the faculty of mindfulness.",
+      "zh": "他住於在身上隨觀身，熱心、正知、有念，能調伏對於世間的貪與憂；在受上……（中略）在心上……（中略）住於在法上隨觀法，熱心、正知、有念，能調伏對於世間的貪與憂。比丘們！這被稱為念根。",
+      "enSegmentIds": [
+        "sn48.10:3.3",
+        "sn48.10:3.4",
+        "sn48.10:3.5",
+        "sn48.10:3.6",
+        "sn48.10:3.7"
+      ],
+      "zhParagraphIds": [
+        "sn48.10-zh-p006"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn48.10-u007",
+      "en": "And what is the faculty of immersion? It’s when a noble disciple, relying on letting go, gains immersion, gains unification of mind.",
+      "zh": "比丘們！什麼是定根？比丘們！這裡，聖弟子作棄捨所緣後，得到定、得到心一境性。",
+      "enSegmentIds": [
+        "sn48.10:4.1",
+        "sn48.10:4.2"
+      ],
+      "zhParagraphIds": [
+        "sn48.10-zh-p007"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn48.10-u008",
+      "en": "Quite secluded from sensual pleasures, secluded from unskillful qualities, they enter and remain in the first absorption, which has the rapture and bliss born of seclusion, while placing the mind and keeping it connected. As the placing of the mind and keeping it connected are stilled, they enter and remain in the second absorption, which has the rapture and bliss born of immersion, with internal clarity and mind at one, without placing the mind and keeping it connected. And with the fading away of rapture, they enter and remain in the third absorption, where they meditate with equanimity, mindful and aware, experiencing for themselves the bliss of which the noble ones declare, ‘Equanimous and mindful, one meditates in bliss.’ With the giving up of pleasure and pain and the disappearance of former happiness and sadness, they enter and remain in the fourth absorption, without pleasure or pain, with pure equanimity and mindfulness. This is called the faculty of immersion.",
+      "zh": "他從離欲、離不善法後，進入後住於有尋、有伺，離而生喜、樂的初禪；以尋與伺的平息，自信，一心，進入後住於無尋、無伺，定而生喜、樂的第二禪；以喜的褪去與住於平靜，正念、正知，以身體感受樂，進入後住於這聖弟子宣說：『他是平靜、專注、住於樂者』的第三禪；以樂的捨斷與苦的捨斷，及以之前喜悅與憂的滅沒，進入後住於不苦不樂，由平靜而正念遍淨的第四禪。比丘們！這被稱為定根。",
+      "enSegmentIds": [
+        "sn48.10:4.3",
+        "sn48.10:4.4",
+        "sn48.10:4.5",
+        "sn48.10:4.6",
+        "sn48.10:4.7"
+      ],
+      "zhParagraphIds": [
+        "sn48.10-zh-p008"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn48.10-u009",
+      "en": "And what is the faculty of wisdom? It’s when a noble disciple is wise. They have the wisdom of arising and passing away which is noble, penetrative, and leads to the complete ending of suffering.",
+      "zh": "比丘們！什麼是慧根？比丘們！這裡，聖弟子是有慧者，具備導向生起與滅沒之慧；聖、洞察，導向苦的完全滅盡［之慧］。",
+      "enSegmentIds": [
+        "sn48.10:5.1",
+        "sn48.10:5.2"
+      ],
+      "zhParagraphIds": [
+        "sn48.10-zh-p009"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn48.10-u010",
+      "en": "They truly understand: ‘This is suffering’ … ‘This is the origin of suffering’ … ‘This is the cessation of suffering’ … ‘This is the practice that leads to the cessation of suffering’. This is called the faculty of wisdom.",
+      "zh": "他如實了知『這是苦』，如實了知『這是苦集』，如實了知『這是苦滅』，如實了知『這是導向苦滅道跡』。比丘們！這被稱為慧根。",
+      "enSegmentIds": [
+        "sn48.10:5.3",
+        "sn48.10:5.4"
+      ],
+      "zhParagraphIds": [
+        "sn48.10-zh-p010"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn48.10-u011",
+      "en": "These are the five faculties.”",
+      "zh": "比丘們！這些被稱為五根。」",
+      "enSegmentIds": [
+        "sn48.10:5.5"
+      ],
+      "zhParagraphIds": [
+        "sn48.10-zh-p011"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn48.10-u012",
+      "en": "",
+      "zh": "「單純的、流二則，阿羅漢二則在後，\n\n沙門婆羅門、應該被見，解析二則在後。」",
+      "enSegmentIds": [
+        "sn48.10:5.6",
+        "sn48.10:5.7",
+        "sn48.10:6.0",
+        "sn48.10:6.1",
+        "sn48.10:6.2",
+        "sn48.10:6.3",
+        "sn48.10:6.4"
+      ],
+      "zhParagraphIds": [
+        "sn48.10-zh-p012"
+      ],
+      "kind": "prose"
+    }
+  ],
+  "paratext": {
+    "englishHeaders": [
+      {
+        "id": "sn48.10:0.1",
+        "text": "Linked Discourses 48.10 "
+      },
+      {
+        "id": "sn48.10:0.2",
+        "text": "1. Plain Version "
+      },
+      {
+        "id": "sn48.10:0.3",
+        "text": "Analysis (2nd) "
+      }
+    ],
+    "colophons": [
+      {
+        "id": "sn48.10-zh-colophon-001",
+        "text": "單純品第一，其攝頌：",
+        "afterUnitId": "sn48.10-u011"
+      }
+    ]
+  },
+  "alignmentNotes": [
+    "末尾中文攝頌在英文原始segments皆為空白，保留攝頌原文與英文空白ID，不補譯。"
+  ],
+  "licenses": {
+    "en": {
+      "spdx": "CC0-1.0",
+      "name": "CC0 1.0 Universal",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Bhikkhu Sujato"
+    },
+    "zh": {
+      "spdx": "CC-BY-NC-SA-4.0",
+      "name": "CC BY-NC-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+      "author": "莊春江"
+    },
+    "alignment": {
+      "spdx": "CC-BY-NC-SA-4.0",
+      "author": "SutraZen",
+      "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+    }
+  },
+  "sourceAudit": {
+    "artifactBase": "/workspace/artifacts/sutrazen-all-guides-bilingual",
+    "ownerGroup": "group-a",
+    "reports": [
+      {
+        "path": "group-a/fidelity-audit.json",
+        "sha256": "e1c24b9a3c51ff5c0cdc868bb2f3d315ef0280386ac06d70b5b578e109574c54",
+        "bytes": 17433
+      },
+      {
+        "path": "group-a/independent-fidelity-audit.json",
+        "sha256": "6cd1ba4d82536d68f669fecbad75bf8f36b1736896528c02cf2b40a8c7005d74",
+        "bytes": 8354
+      },
+      {
+        "path": "group-a/paratext-order-fix.json",
+        "sha256": "bf9dca5ef87996f9565e5908c0fd23c7e5fd6106e76d5011039dc9bc803b3977",
+        "bytes": 877
+      },
+      {
+        "path": "group-a/report.md",
+        "sha256": "3d128a313513149625e5eb75a84e319702da8a382283474ef37e45fe78070950",
+        "bytes": 9288
+      }
+    ],
+    "alignmentDataset": {
+      "path": "group-a/aligned-sn48.10.json",
+      "sha256": "c590a90b51c1fa34f2a018cd254ba2917566c37d790eaaafdda6020af654b9f3"
+    }
+  },
+  "coverage": {
+    "importedDisplaySummary": {
+      "unitCount": 12,
+      "englishBodySegmentAssignments": 40,
+      "chineseBodyParagraphAssignments": 12,
+      "oneSidedUnits": [
+        "sn48.10-u012"
+      ],
+      "supplementaryEnglishUnits": [],
+      "completeSourceSequenceDisplayWithoutUnicodeWhitespace": {
+        "en": {
+          "codePoints": 2840,
+          "sha256": "8ea783c90614dbb0a1cd006229a7ce246a7727665b8b9f2329360ce053018d30"
+        },
+        "zh": {
+          "codePoints": 883,
+          "sha256": "907d5c18b7636ae791710aef260baeece509602e510813a295e41f49abada8f5"
+        }
+      },
+      "bodyDisplayWithoutUnicodeWhitespace": {
+        "en": {
+          "codePoints": 2840,
+          "sha256": "8ea783c90614dbb0a1cd006229a7ce246a7727665b8b9f2329360ce053018d30"
+        },
+        "zh": {
+          "codePoints": 873,
+          "sha256": "4a08e2cce3b971bad2bebad1667b52dcdc5ea092f381c72d953f93444100ab78"
+        }
+      },
+      "normalization": "HTML source markup to plain display text; br/j to line breaks; remove Unicode whitespace only for these summary hashes."
+    },
+    "sourceAudit": {
+      "artifactBase": "/workspace/artifacts/sutrazen-all-guides-bilingual",
+      "ownerGroup": "group-a",
+      "reports": [
+        {
+          "path": "group-a/fidelity-audit.json",
+          "sha256": "e1c24b9a3c51ff5c0cdc868bb2f3d315ef0280386ac06d70b5b578e109574c54",
+          "bytes": 17433
+        },
+        {
+          "path": "group-a/independent-fidelity-audit.json",
+          "sha256": "6cd1ba4d82536d68f669fecbad75bf8f36b1736896528c02cf2b40a8c7005d74",
+          "bytes": 8354
+        },
+        {
+          "path": "group-a/paratext-order-fix.json",
+          "sha256": "bf9dca5ef87996f9565e5908c0fd23c7e5fd6106e76d5011039dc9bc803b3977",
+          "bytes": 877
+        },
+        {
+          "path": "group-a/report.md",
+          "sha256": "3d128a313513149625e5eb75a84e319702da8a382283474ef37e45fe78070950",
+          "bytes": 9288
+        }
+      ],
+      "alignmentDataset": {
+        "path": "group-a/aligned-sn48.10.json",
+        "sha256": "c590a90b51c1fa34f2a018cd254ba2917566c37d790eaaafdda6020af654b9f3"
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "result": "pass",
+  "gameCriticalSourcesStable": true,
+  "resolvedFindings": [
+    "NORTHSEA-ENTRY"
+  ],
+  "files": [
+    {
+      "file": "final-integration-review.md",
+      "sha256": "c73878e9845a19981d89a97b49896a5b83eb1cc5250c1214ad2a1b9f8ebb670e",
+      "bytes": 3476
+    },
+    {
+      "file": "final-northsea-integration-audit.json",
+      "sha256": "3f820521c79273612eed42739cb121ee847ebb88e377b94b3fa72367175d580f",
+      "bytes": 19909
+    },
+    {
+      "file": "final-northsea-fast-travel-audit.json",
+      "sha256": "178ad0bdacf9132da88466186c106d3deb9b2fb0d3a006d1cce228f6cb920302",
+      "bytes": 17629
+    },
+    {
+      "file": "final-guide-integration-audit.md",
+      "sha256": "65f2f46f305a7886838df7d3e55495ca3521c55cf5ca08a05c66ea00f0047a0f",
+      "bytes": 2290
+    },
+    {
+      "file": "final-guide-integration-audit.json",
+      "sha256": "4c19dfd67976f35f14a310d50975321c1968061a339498795e233dcaa7f93ff6",
+      "bytes": 8044
+    }
+  ]
+}

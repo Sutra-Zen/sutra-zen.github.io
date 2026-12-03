@@ -1,0 +1,516 @@
+{
+  "id": "ud1.10",
+  "titleZh": "婆醯雅經",
+  "titleEn": "With Bāhiya",
+  "authors": {
+    "en": "Bhikkhu Sujato",
+    "zh": "莊春江"
+  },
+  "sources": {
+    "en": {
+      "uid": "ud1.10",
+      "language": "en",
+      "file": "sources/ud1.10-sujato.json",
+      "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/kn/ud/vagga1/ud1.10_translation-en-sujato.json",
+      "repository": "https://github.com/suttacentral/bilara-data",
+      "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+      "path": "translation/en/sujato/sutta/kn/ud/vagga1/ud1.10_translation-en-sujato.json",
+      "bytes": 6633,
+      "sha256": "3fda91e7a1c42764173b3b20e88f919c1a755d82be9e07c36917c9c85bda730b",
+      "retrievedUtc": "2026-12-03T00:53:54.914719+00:00",
+      "author": "Bhikkhu Sujato",
+      "license": "CC0-1.0",
+      "displayUrl": "https://suttacentral.net/ud1.10/en/sujato"
+    },
+    "zh": {
+      "uid": "ud1.10",
+      "language": "zh",
+      "file": "sources/ud1.10-zhuang-backup.html",
+      "url": "https://raw.githubusercontent.com/Yoshikichi99/zcj-reader/ef4308bccd3f3683d8e89d75d26f9571fd963753/01_%E6%97%A7%E9%A1%B9%E7%9B%AE_%E5%BA%84%E6%98%A5%E6%B1%9F%E9%95%9C%E5%83%8F/%E7%AB%99%E7%82%B9_%E7%BA%AF%E5%87%80%E7%89%88/agama.buddhason.org/Ud/Ud10.htm",
+      "repository": "https://github.com/Yoshikichi99/zcj-reader",
+      "commit": "ef4308bccd3f3683d8e89d75d26f9571fd963753",
+      "path": "01_旧项目_庄春江镜像/站点_纯净版/agama.buddhason.org/Ud/Ud10.htm",
+      "bytes": 15925,
+      "sha256": "32df53cbbc6bb8268bd111a2291dcd559d1187563343d278c1a42ca0f006982b",
+      "gitBlobSha": "e8a63aaa98da91a52ffae2d8ccbc26ff05fb1c54",
+      "retrievedUtc": "2026-12-03T00:59:24.298924+00:00",
+      "provider": "莊春江工作站公開備份（Yoshikichi99/zcj-reader；非SuttaCentral鏡本）",
+      "originalUrl": "https://agama.buddhason.org/Ud/Ud10.htm",
+      "author": "莊春江",
+      "license": "CC-BY-NC-SA-4.0",
+      "displayUrl": "https://agama.buddhason.org/Ud/Ud10.htm",
+      "sourceFooter": [
+        "優陀那10經/婆醯雅經(1.覺品)(莊春江譯)"
+      ],
+      "backupUrl": "https://raw.githubusercontent.com/Yoshikichi99/zcj-reader/ef4308bccd3f3683d8e89d75d26f9571fd963753/01_%E6%97%A7%E9%A1%B9%E7%9B%AE_%E5%BA%84%E6%98%A5%E6%B1%9F%E9%95%9C%E5%83%8F/%E7%AB%99%E7%82%B9_%E7%BA%AF%E5%87%80%E7%89%88/agama.buddhason.org/Ud/Ud10.htm",
+      "authorEvidence": "Original nikaya heading explicitly states (莊春江譯)."
+    }
+  },
+  "idPolicy": "Unit IDs and zhParagraphIds are local stable artifact IDs; enSegmentIds are original Bilara keys.",
+  "rendering": {
+    "format": "plain-text",
+    "order": [
+      "en",
+      "zh"
+    ],
+    "paragraphBreak": "\n\n",
+    "verseLineBreak": "\n"
+  },
+  "units": [
+    {
+      "id": "ud1.10-u001",
+      "en": "So I have heard.",
+      "zh": "被我這麼聽聞：",
+      "enSegmentIds": [
+        "ud1.10:1.1"
+      ],
+      "zhParagraphIds": [
+        "ud1.10-zh-p001"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "ud1.10-u002",
+      "en": "At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery. Now at that time Bāhiya of the Bark Cloth was residing by Suppāraka on the ocean shore, where he was honored, respected, revered, venerated, and esteemed. And he received robes, almsfood, lodgings, and medicines and supplies for the sick. Then as he was in private retreat this thought came to his mind, “I am one of those in the world who are perfected or on the path to perfection.”",
+      "zh": "有一次，世尊住在舍衛城祇樹林給孤獨園。當時，穿樹皮衣的婆醯雅住在蘇播樂葛海岸，被恭敬、尊重、尊敬、禮拜、崇拜，為衣服、施食、臥坐處、病人需物、醫藥必需品的利得者。那時，獨處、獨坐的穿樹皮衣的婆醯雅這樣心的深思生起：「凡任何世間中的阿羅漢，或阿羅漢道到達者，我是他們中之一。」",
+      "enSegmentIds": [
+        "ud1.10:1.2",
+        "ud1.10:1.3",
+        "ud1.10:1.4",
+        "ud1.10:1.5"
+      ],
+      "zhParagraphIds": [
+        "ud1.10-zh-p002"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "ud1.10-u003",
+      "en": "Then a deity who was a former relative of Bāhiya, having sympathy and wanting what’s best for him, approached him and said: “Bāhiya, you’re not a perfected one, nor on the path to perfection. You don’t have the practice by which you might become a perfected one or one on the path to perfection.”",
+      "zh": "那時，穿樹皮衣的婆醯雅的前血親、有憐愍的、想要利益的天神，以心了知穿樹皮衣的婆醯雅心中的深思後，去見穿樹皮衣的婆醯雅。抵達後，對穿樹皮衣的婆醯雅說這個：「婆醯雅！你既不是阿羅漢，或也不是阿羅漢道到達者，或甚至你的那個道跡也沒有在凡你會成為阿羅漢，或阿羅漢道到達者中。」",
+      "enSegmentIds": [
+        "ud1.10:2.1",
+        "ud1.10:2.2",
+        "ud1.10:2.3"
+      ],
+      "zhParagraphIds": [
+        "ud1.10-zh-p003"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "ud1.10-u004",
+      "en": "“So who then are those in the world who are perfected or on the path to perfection?” “In the northern lands there is a city named Sāvatthī. There that Blessed One is now staying, the perfected one, the fully awakened Buddha. He is a perfected one and teaches the Dhamma for the sake of perfection.”",
+      "zh": "「那麼，那樣的話，在包括天神的世間中，誰是阿羅漢，或阿羅漢道到達者？」「婆醯雅！在北邊國土有個名叫舍衛城的城市，那位世尊、阿羅漢、遍正覺者現在住在那裡，婆醯雅！那位世尊確實是阿羅漢，同時也為阿羅漢境界教導法。」",
+      "enSegmentIds": [
+        "ud1.10:3.1",
+        "ud1.10:3.2",
+        "ud1.10:3.3",
+        "ud1.10:3.4"
+      ],
+      "zhParagraphIds": [
+        "ud1.10-zh-p004"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "ud1.10-u005",
+      "en": "Impelled by that deity, Bāhiya left Suppāraka right away. Sojourning no more than a single night in any place, he made his way to Anāthapiṇḍika’s monastery in the Jeta Grove at Sāvatthī. At that time several mendicants were walking mindfully in the open air. Bāhiya approached them and said, “Sirs, where is the Blessed One at present, the perfected one, the fully awakened Buddha? For I want to see him.” “He has entered an inhabited area for almsfood, Bāhiya.”",
+      "zh": "那時，穿樹皮衣的婆醯雅被那位天神激起急迫感，就立刻從蘇播樂葛出發，在一切處只別住一晚地前往舍衛城祇樹林給孤獨園。當時，眾多比丘在露天處經行。那時，穿樹皮衣的婆醯雅去見那些比丘，抵達後對那些比丘說這個：「大德！現在世尊、阿羅漢、遍正覺者住在哪裡呢？我們想要見那位世尊、阿羅漢、遍正覺者。」「婆醯雅！世尊已為了托鉢進入俗家中。」",
+      "enSegmentIds": [
+        "ud1.10:4.1",
+        "ud1.10:4.2",
+        "ud1.10:4.3",
+        "ud1.10:4.4",
+        "ud1.10:4.5",
+        "ud1.10:4.6",
+        "ud1.10:4.7"
+      ],
+      "zhParagraphIds": [
+        "ud1.10-zh-p005"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "ud1.10-u006",
+      "en": "Then Bāhiya rushed out of the Jeta Grove and entered Sāvatthī, where he saw the Buddha walking for alms. He was impressive and inspiring, with peaceful faculties and heart, attained to the highest self-control and serenity, like an elephant with tamed, guarded, and controlled faculties. Bāhiya went up to the Buddha, bowed down with his head to the Buddha’s feet, and said, “Sir, let the Blessed One teach me the Dhamma! Let the Holy One teach me the Dhamma! That would be for my lasting welfare and happiness.” The Buddha said this: “It’s not the time, Bāhiya, so long as I have entered an inhabited area for almsfood.”",
+      "zh": "那時，穿樹皮衣的婆醯雅形色匆匆地從祇樹林出發、進入舍衛城後，看見在舍衛城為了托鉢行走的世尊：端正的、能被歡喜的、根寂靜的、意寂靜的、到達最高調御寂止的、已調御-已守護-已自制根的龍象。看見後，去見世尊。抵達後，以頭禮拜世尊的足後，對世尊說這個：「大德！請世尊為我教導法，請善逝教導法：凡會有我的長久的利益、安樂。」在這麼說時，世尊對穿樹皮衣的婆醯雅說這個：「婆醯雅！大致上是非適當時機，我們為了托鉢進入俗家中。」",
+      "enSegmentIds": [
+        "ud1.10:5.1",
+        "ud1.10:5.2",
+        "ud1.10:5.3",
+        "ud1.10:5.4",
+        "ud1.10:5.5",
+        "ud1.10:5.6"
+      ],
+      "zhParagraphIds": [
+        "ud1.10-zh-p006"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "ud1.10-u007",
+      "en": "For a second time, Bāhiya said, “But you never know, sir, when life is at risk, either the Buddha’s or my own. Let the Blessed One teach me the Dhamma! Let the Holy One teach me the Dhamma! That would be for my lasting welfare and happiness.” For a second time, the Buddha said, “It’s not the time, Bāhiya, so long as I have entered an inhabited area for almsfood.”",
+      "zh": "第二次，穿樹皮衣的婆醯雅又對世尊說這個：「大德！但，這是難知的：世尊有活命障礙，或我有活命障礙，大德！請世尊為我教導法，請善逝教導法：凡會有我的長久的利益、安樂。」第二次，世尊又對穿樹皮衣的婆醯雅說這個：「婆醯雅！大致上是非適當時機，我們為了托鉢進入俗家中。」",
+      "enSegmentIds": [
+        "ud1.10:6.1",
+        "ud1.10:6.2",
+        "ud1.10:6.3",
+        "ud1.10:6.4",
+        "ud1.10:6.5",
+        "ud1.10:6.6"
+      ],
+      "zhParagraphIds": [
+        "ud1.10-zh-p007"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "ud1.10-u008",
+      "en": "For a third time, Bāhiya said, “But you never know, sir, when life is at risk, either the Buddha’s or my own. Let the Blessed One teach me the Dhamma! Let the Holy One teach me the Dhamma! That would be for my lasting welfare and happiness.”",
+      "zh": "第三次，穿樹皮衣的婆醯雅又對世尊說這個：「大德！但，這是難知的：世尊有活命障礙，或我有活命障礙，大德！請世尊為我教導法，請善逝教導法：凡會有我的長久的利益、安樂。」",
+      "enSegmentIds": [
+        "ud1.10:7.1",
+        "ud1.10:7.2",
+        "ud1.10:7.3",
+        "ud1.10:7.4"
+      ],
+      "zhParagraphIds": [
+        "ud1.10-zh-p008"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "ud1.10-u009",
+      "en": "“In that case, Bāhiya, you should train like this: ‘In the seen will be merely the seen; in the heard will be merely the heard; in the thought will be merely the thought; in the known will be merely the known.’ That’s how you should train. When you have trained in this way, you won’t be ‘by that’. When you’re not ‘by that’, you won’t be ‘in that’. When you’re not ‘in that’, you won’t be in this life or the next or between the two. Just this is the end of suffering.”",
+      "zh": "「婆醯雅！因此，在這裡，應該被你這麼學：『在所見的中將只有所見的這麼多；在所聽聞的中將只有所聽聞的這麼多；在所覺知的中將只有所覺知的這麼多；在所識知的中將只有所識知的這麼多。』婆醯雅！應該被你這麼學。當你的[所見的、所聽聞的、所覺知的，在能被識知的諸法上，]在所見的中將只有所見的這麼多；在所聽聞的中將只有所聽聞的這麼多；在所覺知的中將只有所覺知的這麼多；在所識知的中將只有所識知的這麼多時，婆醯雅！從那裡，你不以那個，婆醯雅！當你不以那個，婆醯雅！從那裡，你不在那裡，婆醯雅！當你不在那裡，婆醯雅！從那裡，你既不在此世(這裡)、也不在他世、也不在兩者的中間，這就是苦的終結。[SN.35.95]」",
+      "enSegmentIds": [
+        "ud1.10:8.1",
+        "ud1.10:8.2",
+        "ud1.10:8.3",
+        "ud1.10:8.4",
+        "ud1.10:8.5",
+        "ud1.10:8.6",
+        "ud1.10:8.7",
+        "ud1.10:8.8",
+        "ud1.10:8.9",
+        "ud1.10:8.10"
+      ],
+      "zhParagraphIds": [
+        "ud1.10-zh-p009"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "ud1.10-u010",
+      "en": "Then, due to this brief Dhamma teaching of the Buddha, Bāhiya’s mind was right away freed from defilements by not grasping.",
+      "zh": "那時，穿樹皮衣的婆醯雅的心以世尊的這簡要法的教說，就立刻不執取後從諸漏被解脫。",
+      "enSegmentIds": [
+        "ud1.10:9.1"
+      ],
+      "zhParagraphIds": [
+        "ud1.10-zh-p010"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "ud1.10-u011",
+      "en": "And when the Buddha had given Bāhiya this brief advice he left. But soon after the Buddha had left, a cow with a baby calf charged at Bāhiya and took his life.",
+      "zh": "那時，世尊以這簡要教誡教誡穿樹皮衣的婆醯雅後離開。那時，當世尊離開不久，有幼仔牛的母牛攻擊穿樹皮衣的婆醯雅後奪命。",
+      "enSegmentIds": [
+        "ud1.10:10.1",
+        "ud1.10:10.2"
+      ],
+      "zhParagraphIds": [
+        "ud1.10-zh-p011"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "ud1.10-u012",
+      "en": "Then the Buddha wandered for alms in Sāvatthī. After the meal, on his return from almsround, he exited the city together with several mendicants and saw that Bāhiya had passed away. He said to the monks, “Mendicants, pick up Bāhiya’s corpse. Having lifted it onto a cot and carried it, cremate it and build a monument. Mendicants, one of your spiritual companions has passed away.”",
+      "zh": "那時，世尊在舍衛城為了托鉢行走後，餐後已從施食返回，與眾多比丘一起從城市出去後，看見命終的穿樹皮衣的婆醯雅。看見後召喚比丘們：「比丘們！請你們取穿樹皮衣的婆醯雅的遺體，使登上小床、帶走後，請你們火葬，以及請你們為他建塔，比丘們！你們的同梵行者已命終。」",
+      "enSegmentIds": [
+        "ud1.10:11.1",
+        "ud1.10:11.2",
+        "ud1.10:11.3",
+        "ud1.10:11.4"
+      ],
+      "zhParagraphIds": [
+        "ud1.10-zh-p012"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "ud1.10-u013",
+      "en": "“Yes, sir,” replied those mendicants. They did as the Buddha asked, then returned to the Buddha and said, “Sir, Bāhiya’s corpse has been cremated and a monument built for him. Where has he been reborn in his next life?” “Mendicants, Bāhiya was astute. He practiced in line with the teaching, and did not trouble me about the teachings. Bāhiya of the Bark Cloth has become fully quenched.”",
+      "zh": "「是的，大德！」那些比丘回答世尊後，使穿樹皮衣的婆醯雅的遺體登上小床、帶走、火葬、為他建塔後，去見世尊。抵達後，向世尊問訊後，在一旁坐下。在一旁坐下的那些比丘對世尊說這個：「大德！穿樹皮衣的婆醯雅的遺體已火葬，以及為他建塔。他的趣處是什麼？來世是什麼？」「比丘們！穿樹皮衣的婆醯雅是賢智者，實行法的隨法，且不因為法困擾我。比丘們！穿樹皮衣的婆醯雅已般涅槃。」",
+      "enSegmentIds": [
+        "ud1.10:12.1",
+        "ud1.10:12.2",
+        "ud1.10:12.3",
+        "ud1.10:12.4",
+        "ud1.10:12.5",
+        "ud1.10:12.6"
+      ],
+      "zhParagraphIds": [
+        "ud1.10-zh-p013"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "ud1.10-u014",
+      "en": "Then, understanding this matter, on that occasion the Buddha expressed this heartfelt sentiment:",
+      "zh": "那時，世尊知道這件事後，在那時候吟出這個優陀那：",
+      "enSegmentIds": [
+        "ud1.10:13.1"
+      ],
+      "zhParagraphIds": [
+        "ud1.10-zh-p014"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "ud1.10-u015",
+      "en": "“Where water and earth, fire and air have no footing—",
+      "zh": "「於該處水與地，火、風不堅立，",
+      "enSegmentIds": [
+        "ud1.10:14.1",
+        "ud1.10:14.2"
+      ],
+      "zhParagraphIds": [
+        "ud1.10-zh-p015"
+      ],
+      "kind": "verse"
+    },
+    {
+      "id": "ud1.10-u016",
+      "en": "there no star does shine, nor does the sun shed its light;",
+      "zh": "在那裡諸星不發光，太陽不輝耀，",
+      "enSegmentIds": [
+        "ud1.10:14.3",
+        "ud1.10:14.4"
+      ],
+      "zhParagraphIds": [
+        "ud1.10-zh-p016"
+      ],
+      "kind": "verse"
+    },
+    {
+      "id": "ud1.10-u017",
+      "en": "there the moon glows not, yet no darkness is found.",
+      "zh": "在那裡月亮不照耀，在那裡黑暗不被發現。",
+      "enSegmentIds": [
+        "ud1.10:14.5",
+        "ud1.10:14.6"
+      ],
+      "zhParagraphIds": [
+        "ud1.10-zh-p017"
+      ],
+      "kind": "verse"
+    },
+    {
+      "id": "ud1.10-u018",
+      "en": "And when a sage, a brahmin, finds understanding through their own sagacity,",
+      "zh": "而當牟尼婆羅門，依牟那以自己感知時，",
+      "enSegmentIds": [
+        "ud1.10:15.1",
+        "ud1.10:15.2"
+      ],
+      "zhParagraphIds": [
+        "ud1.10-zh-p018"
+      ],
+      "kind": "verse"
+    },
+    {
+      "id": "ud1.10-u019",
+      "en": "then, from forms and formless, from pleasure and pain they are released.”",
+      "zh": "那時色與無色，苦、樂被脫離。」",
+      "enSegmentIds": [
+        "ud1.10:15.3",
+        "ud1.10:15.4",
+        "ud1.10:15.5"
+      ],
+      "zhParagraphIds": [
+        "ud1.10-zh-p019"
+      ],
+      "kind": "verse"
+    },
+    {
+      "id": "ud1.10-u020",
+      "en": "This too is a heartfelt saying that was spoken by the Blessed One: that is what I heard.",
+      "zh": "(這也是優陀那被世尊說，像這樣被我聽聞) [(  )泰國經卷沒有]",
+      "enSegmentIds": [
+        "ud1.10:16.1",
+        "ud1.10:16.2",
+        "ud1.10:17.0",
+        "ud1.10:17.1",
+        "ud1.10:17.2",
+        "ud1.10:17.3",
+        "ud1.10:17.4"
+      ],
+      "zhParagraphIds": [
+        "ud1.10-zh-p020"
+      ],
+      "kind": "prose"
+    }
+  ],
+  "paratext": {
+    "englishHeaders": [
+      {
+        "id": "ud1.10:0.1",
+        "text": "Heartfelt Sayings 1.10 "
+      },
+      {
+        "id": "ud1.10:0.2",
+        "text": "With Bāhiya "
+      }
+    ],
+    "colophons": [
+      {
+        "id": "ud1.10-zh-colophon-001",
+        "text": "覺品第一終了。"
+      },
+      {
+        "id": "ud1.10-zh-colophon-002",
+        "text": "其攝頌："
+      },
+      {
+        "id": "ud1.10-zh-colophon-003",
+        "text": "「三則覺與傲慢者，婆羅門與以迦葉，"
+      },
+      {
+        "id": "ud1.10-zh-colophon-004",
+        "text": "阿若、僧額嘛、結髮者，以『婆醯雅』它們為十。」"
+      }
+    ],
+    "editorialNotes": [
+      "參考：",
+      "1.見以見為量(SA.312-非從四諦直入離染)vs.非自作自受(SA.302-另則攔路問法-從緣起無我進入)。",
+      "2.橫死(SA.302,Ud.33,Ud.43,Ud.70)vs.善終。",
+      "3.形容涅槃-識滅四大滅,於此名色滅(DA.24)~四識住(SA.39)~四大無立足之處(SN.1.27)。",
+      "4.出曜經泥洹品(T.4p.735)/法集要頌經圓寂品(T.4p.791)",
+      "地種及水火，是時風無吹，",
+      "光焰所不照，亦不見其實。",
+      "非月非有光，非日非有明/非日非有照，",
+      "審諦觀此者，乃應梵志行/乃應真圓寂。",
+      "端正色縱容，得脫一切苦，",
+      "非色非不色/非色非無色，得脫一切苦。",
+      "3/11/2021"
+    ]
+  },
+  "alignmentNotes": [
+    "中文採莊春江工作站公開備份Yoshikichi99/zcj-reader固定commit，非SuttaCentral中文鏡本。",
+    "中文原始nikaya區以br分段，zhParagraphIds為這些原文行段的本地ID，並非原HTML的p或SuttaCentral IDs。",
+    "正文內譯者的方括號增註、[SN.35.95]及泰國經卷異文註原樣保留；品末題記與攝頌另存paratext.colophons，參考段另存paratext.editorialNotes。"
+  ],
+  "licenses": {
+    "en": {
+      "spdx": "CC0-1.0",
+      "name": "CC0 1.0 Universal",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Bhikkhu Sujato"
+    },
+    "zh": {
+      "spdx": "CC-BY-NC-SA-4.0",
+      "name": "CC BY-NC-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+      "author": "莊春江"
+    },
+    "alignment": {
+      "spdx": "CC-BY-NC-SA-4.0",
+      "author": "SutraZen",
+      "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+    }
+  },
+  "sourceAudit": {
+    "artifactBase": "/workspace/artifacts/sutrazen-all-guides-bilingual",
+    "ownerGroup": "group-a",
+    "reports": [
+      {
+        "path": "group-a/fidelity-audit.json",
+        "sha256": "e1c24b9a3c51ff5c0cdc868bb2f3d315ef0280386ac06d70b5b578e109574c54",
+        "bytes": 17433
+      },
+      {
+        "path": "group-a/independent-fidelity-audit.json",
+        "sha256": "6cd1ba4d82536d68f669fecbad75bf8f36b1736896528c02cf2b40a8c7005d74",
+        "bytes": 8354
+      },
+      {
+        "path": "group-a/paratext-order-fix.json",
+        "sha256": "bf9dca5ef87996f9565e5908c0fd23c7e5fd6106e76d5011039dc9bc803b3977",
+        "bytes": 877
+      },
+      {
+        "path": "group-a/report.md",
+        "sha256": "3d128a313513149625e5eb75a84e319702da8a382283474ef37e45fe78070950",
+        "bytes": 9288
+      }
+    ],
+    "alignmentDataset": {
+      "path": "group-a/aligned-ud1.10.json",
+      "sha256": "8f0f98af54e0d3d2e9dc2cdb377aefd205d344f8a16d30acc07bcab6cb2a5449"
+    }
+  },
+  "coverage": {
+    "importedDisplaySummary": {
+      "unitCount": 20,
+      "englishBodySegmentAssignments": 77,
+      "chineseBodyParagraphAssignments": 20,
+      "oneSidedUnits": [],
+      "supplementaryEnglishUnits": [],
+      "completeSourceSequenceDisplayWithoutUnicodeWhitespace": {
+        "en": {
+          "codePoints": 3946,
+          "sha256": "43b89f0fdcf3970b63e9a6f4386e0a22e597861285c3d503ea70196444189f8f"
+        },
+        "zh": {
+          "codePoints": 1850,
+          "sha256": "06da40ef5bc5b4e066b8aa2f3b9a3d2354908f399314e119976a4c9d064baf50"
+        }
+      },
+      "bodyDisplayWithoutUnicodeWhitespace": {
+        "en": {
+          "codePoints": 3946,
+          "sha256": "43b89f0fdcf3970b63e9a6f4386e0a22e597861285c3d503ea70196444189f8f"
+        },
+        "zh": {
+          "codePoints": 1799,
+          "sha256": "6af6e94ba5b9239c1a892fbfe71d54c685132f073ef73bc405202b3bf0d54e60"
+        }
+      },
+      "normalization": "HTML source markup to plain display text; br/j to line breaks; remove Unicode whitespace only for these summary hashes."
+    },
+    "sourceAudit": {
+      "artifactBase": "/workspace/artifacts/sutrazen-all-guides-bilingual",
+      "ownerGroup": "group-a",
+      "reports": [
+        {
+          "path": "group-a/fidelity-audit.json",
+          "sha256": "e1c24b9a3c51ff5c0cdc868bb2f3d315ef0280386ac06d70b5b578e109574c54",
+          "bytes": 17433
+        },
+        {
+          "path": "group-a/independent-fidelity-audit.json",
+          "sha256": "6cd1ba4d82536d68f669fecbad75bf8f36b1736896528c02cf2b40a8c7005d74",
+          "bytes": 8354
+        },
+        {
+          "path": "group-a/paratext-order-fix.json",
+          "sha256": "bf9dca5ef87996f9565e5908c0fd23c7e5fd6106e76d5011039dc9bc803b3977",
+          "bytes": 877
+        },
+        {
+          "path": "group-a/report.md",
+          "sha256": "3d128a313513149625e5eb75a84e319702da8a382283474ef37e45fe78070950",
+          "bytes": 9288
+        }
+      ],
+      "alignmentDataset": {
+        "path": "group-a/aligned-ud1.10.json",
+        "sha256": "8f0f98af54e0d3d2e9dc2cdb377aefd205d344f8a16d30acc07bcab6cb2a5449"
+      }
+    }
+  }
+}

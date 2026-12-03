@@ -1,0 +1,940 @@
+{
+  "checkedUtc": "2026-12-03T01:43:41.161873+00:00",
+  "selectedDataset": "scripture-bilingual/data/mn10.json",
+  "selectedDatasetSha256": "0c921219cd64f939ad53596cab4e4fb7006eb49e93abffebfd64bca9263eee69",
+  "reviewStatus": {
+    "status": "selected-for-publication-with-attributed-dn22-supplement",
+    "publicationSelected": true,
+    "noteZh": "完整保留MN10兩個固定版本；莊譯較長版的32段四諦詳解，採明確逐段標源的DN22英文補讀。這是跨經補讀，不冒充MN10原譯。",
+    "parentArtifact": "aligned-mn10.json",
+    "researchReport": "mn10-source-variant-report.md",
+    "selectionBasis": "Optional source preference received no answer; recommended editorial default selected and disclosed before publication."
+  },
+  "selectionBasis": "Optional source preference question received no answer; recommended editorial option 1 selected under the existing complete bilingual task. This does not record explicit author approval.",
+  "primarySources": {
+    "en": {
+      "pageUrl": "https://suttacentral.net/mn10/en/sujato",
+      "displayUrl": "https://suttacentral.net/mn10/en/sujato",
+      "rawUrl": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/mn/mn10_translation-en-sujato.json",
+      "repositoryCommit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+      "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+      "file": "raw/mn10-sujato.json",
+      "bytes": 23950,
+      "sha256": "42978efcb72b20be12180a9f76d22431016f19fdcc3c5962f9db27de0684f50e",
+      "translator": "Bhikkhu Sujato",
+      "author": "Bhikkhu Sujato"
+    },
+    "zh": {
+      "pageUrl": "https://suttacentral.net/mn10/zh/zhuang",
+      "displayUrl": "https://suttacentral.net/mn10/zh/zhuang",
+      "rawUrl": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/mn/mn10.html",
+      "repositoryCommit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+      "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+      "file": "raw/mn10-zhuang.html",
+      "bytes": 34497,
+      "sha256": "96383879dcaffc8aaf9c0f6c25ecbdba6e047ca0dba519f610f86b01f5276e21",
+      "translator": "莊春江",
+      "author": "莊春江"
+    }
+  },
+  "supplementalSources": {
+    "dn22": {
+      "id": "dn22",
+      "titleEn": "The Longer Discourse on Mindfulness Meditation",
+      "author": "Bhikkhu Sujato",
+      "language": "en",
+      "pageUrl": "https://suttacentral.net/dn22/en/sujato",
+      "displayUrl": "https://suttacentral.net/dn22/en/sujato",
+      "rawUrl": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/dn/dn22_translation-en-sujato.json",
+      "repositoryCommit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+      "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+      "file": "raw/dn22-sujato.json",
+      "bytes": 39252,
+      "sha256": "c5a8f449251ed64cc34a9eb4b2e20ed1d9982fcecd217c992bced884d465b004",
+      "selectedSegmentRange": {
+        "from": "dn22:18.0",
+        "to": "dn22:21.37"
+      },
+      "license": {
+        "spdx": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "scopeNote": "此詳解的英文補讀來自 Bhikkhu Sujato 譯 DN22〈念住大經〉相應段落；不是 Sujato MN10 原文。莊譯中文仍取固定版 MN10，未改譯或刪節。"
+    }
+  },
+  "coverage": {
+    "primaryMn10EnglishSegments": 233,
+    "chineseBodyParagraphs": 59,
+    "chineseColophons": 18,
+    "supplementedUnits": 32,
+    "dn22SelectedSegments": 225,
+    "selectedDn22Range": [
+      "dn22:18.0",
+      "dn22:21.37"
+    ],
+    "primaryEnglishExact": true,
+    "supplementalEnglishExact": true,
+    "isCompleteDN22": false,
+    "allEnglishIsMN10": false
+  },
+  "units": [
+    {
+      "unitId": "mn10-u023",
+      "enSourceUid": "dn22",
+      "zhSourceUid": "mn10",
+      "enSegmentIds": [
+        "dn22:18.0",
+        "dn22:18.1",
+        "dn22:18.2"
+      ],
+      "zhParagraphIds": [
+        "mn10-zh-p038"
+      ],
+      "sourceNote": "此詳解的英文補讀來自 Bhikkhu Sujato 譯 DN22〈念住大經〉相應段落；不是 Sujato MN10 原文。莊譯中文仍取固定版 MN10，未改譯或刪節。",
+      "enWhitespaceRemovedSha256": "cce9686af5d9f86cb5f14fd0ba84c42ccf1fc42f6cccd105966a82a781892247",
+      "zhWhitespaceRemovedSha256": "54e354b717e9e2654ce39a2444f67cc94ed269f7542c17d207f50da73eb15947"
+    },
+    {
+      "unitId": "mn10-u024",
+      "enSourceUid": "dn22",
+      "zhSourceUid": "mn10",
+      "enSegmentIds": [
+        "dn22:18.3",
+        "dn22:18.4",
+        "dn22:18.5"
+      ],
+      "zhParagraphIds": [
+        "mn10-zh-p039"
+      ],
+      "sourceNote": "此詳解的英文補讀來自 Bhikkhu Sujato 譯 DN22〈念住大經〉相應段落；不是 Sujato MN10 原文。莊譯中文仍取固定版 MN10，未改譯或刪節。",
+      "enWhitespaceRemovedSha256": "b6cec58659e3f3ce8b4c1071f046a593a7b700ca9f66f8c97830b6da2cd49218",
+      "zhWhitespaceRemovedSha256": "d0ecb6d72221a25c16104c06d3e740d9a54017abf4388d9be2acaadaf646c191"
+    },
+    {
+      "unitId": "mn10-u025",
+      "enSourceUid": "dn22",
+      "zhSourceUid": "mn10",
+      "enSegmentIds": [
+        "dn22:18.6",
+        "dn22:18.7",
+        "dn22:18.8"
+      ],
+      "zhParagraphIds": [
+        "mn10-zh-p040"
+      ],
+      "sourceNote": "此詳解的英文補讀來自 Bhikkhu Sujato 譯 DN22〈念住大經〉相應段落；不是 Sujato MN10 原文。莊譯中文仍取固定版 MN10，未改譯或刪節。",
+      "enWhitespaceRemovedSha256": "d1848fef62bfd3ca0e82df229099fc6b98141d9d2d7dc6a5df290847f3e6d57c",
+      "zhWhitespaceRemovedSha256": "2a0f6d8ada7439e2266e9d7747ea4e52d0db0ecfa6f9af7dee86896343727ada"
+    },
+    {
+      "unitId": "mn10-u026",
+      "enSourceUid": "dn22",
+      "zhSourceUid": "mn10",
+      "enSegmentIds": [
+        "dn22:18.9",
+        "dn22:18.10",
+        "dn22:18.11"
+      ],
+      "zhParagraphIds": [
+        "mn10-zh-p041"
+      ],
+      "sourceNote": "此詳解的英文補讀來自 Bhikkhu Sujato 譯 DN22〈念住大經〉相應段落；不是 Sujato MN10 原文。莊譯中文仍取固定版 MN10，未改譯或刪節。",
+      "enWhitespaceRemovedSha256": "d9411160c58cbb0ac987f32539fc50b0dd608433c54f826b35978504a15c922c",
+      "zhWhitespaceRemovedSha256": "c22a5700ce4032167d29675a75c0a8cd9987d7941b32bb1bbefdfe89982e475a"
+    },
+    {
+      "unitId": "mn10-u027",
+      "enSourceUid": "dn22",
+      "zhSourceUid": "mn10",
+      "enSegmentIds": [
+        "dn22:18.12",
+        "dn22:18.13",
+        "dn22:18.14"
+      ],
+      "zhParagraphIds": [
+        "mn10-zh-p042"
+      ],
+      "sourceNote": "此詳解的英文補讀來自 Bhikkhu Sujato 譯 DN22〈念住大經〉相應段落；不是 Sujato MN10 原文。莊譯中文仍取固定版 MN10，未改譯或刪節。",
+      "enWhitespaceRemovedSha256": "0b6e0ecb52ffc46842a852eaba51fa55641cc715af88cc2d0e384372364596c8",
+      "zhWhitespaceRemovedSha256": "28abf38617f7fb806840e535e2e17207261ed8db420737fa01bb0a10680990be"
+    },
+    {
+      "unitId": "mn10-u028",
+      "enSourceUid": "dn22",
+      "zhSourceUid": "mn10",
+      "enSegmentIds": [
+        "dn22:18.15",
+        "dn22:18.16",
+        "dn22:18.17"
+      ],
+      "zhParagraphIds": [
+        "mn10-zh-p043"
+      ],
+      "sourceNote": "此詳解的英文補讀來自 Bhikkhu Sujato 譯 DN22〈念住大經〉相應段落；不是 Sujato MN10 原文。莊譯中文仍取固定版 MN10，未改譯或刪節。",
+      "enWhitespaceRemovedSha256": "aec09a0a2411fffc06de28961b8a9103f381cf64a8ef3b780cf8ee874aeaa2c8",
+      "zhWhitespaceRemovedSha256": "45f6d1c47e9e122f468ea68d43b5183c9fa01aa651baa5278e9956c52a9081bf"
+    },
+    {
+      "unitId": "mn10-u029",
+      "enSourceUid": "dn22",
+      "zhSourceUid": "mn10",
+      "enSegmentIds": [
+        "dn22:18.18",
+        "dn22:18.19",
+        "dn22:18.20"
+      ],
+      "zhParagraphIds": [
+        "mn10-zh-p044"
+      ],
+      "sourceNote": "此詳解的英文補讀來自 Bhikkhu Sujato 譯 DN22〈念住大經〉相應段落；不是 Sujato MN10 原文。莊譯中文仍取固定版 MN10，未改譯或刪節。",
+      "enWhitespaceRemovedSha256": "ac8ce39b62fb4c982925796b7ec611ad5f25adc76a2e7015c79313893b6e97a1",
+      "zhWhitespaceRemovedSha256": "60cd98ad48575543584747102a310ccb3cac61e7b43f6f708152f51e6eb76ab5"
+    },
+    {
+      "unitId": "mn10-u030",
+      "enSourceUid": "dn22",
+      "zhSourceUid": "mn10",
+      "enSegmentIds": [
+        "dn22:18.21",
+        "dn22:18.22",
+        "dn22:18.23"
+      ],
+      "zhParagraphIds": [
+        "mn10-zh-p045"
+      ],
+      "sourceNote": "此詳解的英文補讀來自 Bhikkhu Sujato 譯 DN22〈念住大經〉相應段落；不是 Sujato MN10 原文。莊譯中文仍取固定版 MN10，未改譯或刪節。",
+      "enWhitespaceRemovedSha256": "2c43ed175a0d2582097ee71a93f78677694f831eaecbbe0aaf6e77ff51b6150b",
+      "zhWhitespaceRemovedSha256": "5d2153eb85c3455862efd0af14f9aa87bf60ee2349edd3b5afd1ef00dae9cc49"
+    },
+    {
+      "unitId": "mn10-u031",
+      "enSourceUid": "dn22",
+      "zhSourceUid": "mn10",
+      "enSegmentIds": [
+        "dn22:18.24",
+        "dn22:18.25",
+        "dn22:18.26"
+      ],
+      "zhParagraphIds": [
+        "mn10-zh-p046"
+      ],
+      "sourceNote": "此詳解的英文補讀來自 Bhikkhu Sujato 譯 DN22〈念住大經〉相應段落；不是 Sujato MN10 原文。莊譯中文仍取固定版 MN10，未改譯或刪節。",
+      "enWhitespaceRemovedSha256": "55a4374c9040d3bb5439e0dfba77a4406cd1611388dd13aaa7d223f60809050f",
+      "zhWhitespaceRemovedSha256": "8a63bb02e382b27dec6aadca76614f40371b41fcb66b2b4e6b930890b2bb6576"
+    },
+    {
+      "unitId": "mn10-u032",
+      "enSourceUid": "dn22",
+      "zhSourceUid": "mn10",
+      "enSegmentIds": [
+        "dn22:18.27",
+        "dn22:18.28",
+        "dn22:18.29"
+      ],
+      "zhParagraphIds": [
+        "mn10-zh-p047"
+      ],
+      "sourceNote": "此詳解的英文補讀來自 Bhikkhu Sujato 譯 DN22〈念住大經〉相應段落；不是 Sujato MN10 原文。莊譯中文仍取固定版 MN10，未改譯或刪節。",
+      "enWhitespaceRemovedSha256": "eb0279deb741cc0801f3bcb50fa4dff8c2fa8fd3549d9639d5d37070f52b7bdf",
+      "zhWhitespaceRemovedSha256": "ef94053c7b150e53efa4717b07ac0fd5806a0dfd1b473292bf36a3d366e979a3"
+    },
+    {
+      "unitId": "mn10-u033",
+      "enSourceUid": "dn22",
+      "zhSourceUid": "mn10",
+      "enSegmentIds": [
+        "dn22:18.30",
+        "dn22:18.31",
+        "dn22:18.32"
+      ],
+      "zhParagraphIds": [
+        "mn10-zh-p048"
+      ],
+      "sourceNote": "此詳解的英文補讀來自 Bhikkhu Sujato 譯 DN22〈念住大經〉相應段落；不是 Sujato MN10 原文。莊譯中文仍取固定版 MN10，未改譯或刪節。",
+      "enWhitespaceRemovedSha256": "de8a3878e034b97c6ebe834d70503f1de7aa8064f8432efd5e78919cf764e3f3",
+      "zhWhitespaceRemovedSha256": "9587700b5c00c12171d7fec1ad20a107eb6b1243efd93b99aa787fc846659155"
+    },
+    {
+      "unitId": "mn10-u034",
+      "enSourceUid": "dn22",
+      "zhSourceUid": "mn10",
+      "enSegmentIds": [
+        "dn22:18.33",
+        "dn22:18.34",
+        "dn22:18.35",
+        "dn22:18.36",
+        "dn22:18.37",
+        "dn22:18.38",
+        "dn22:18.39",
+        "dn22:18.40",
+        "dn22:18.41",
+        "dn22:18.42",
+        "dn22:18.43",
+        "dn22:18.44",
+        "dn22:18.45",
+        "dn22:18.46",
+        "dn22:18.47"
+      ],
+      "zhParagraphIds": [
+        "mn10-zh-p049"
+      ],
+      "sourceNote": "此詳解的英文補讀來自 Bhikkhu Sujato 譯 DN22〈念住大經〉相應段落；不是 Sujato MN10 原文。莊譯中文仍取固定版 MN10，未改譯或刪節。",
+      "enWhitespaceRemovedSha256": "98c5e3794a6aa0dbbf7062299c2eed7ec54a0d40359a531d60787ae1242afa83",
+      "zhWhitespaceRemovedSha256": "2d4aa6bcdae130245262721b1ae7acacd3a09995a4196c50e2adac368de19a03"
+    },
+    {
+      "unitId": "mn10-u035",
+      "enSourceUid": "dn22",
+      "zhSourceUid": "mn10",
+      "enSegmentIds": [
+        "dn22:18.48",
+        "dn22:18.49",
+        "dn22:18.50"
+      ],
+      "zhParagraphIds": [
+        "mn10-zh-p050"
+      ],
+      "sourceNote": "此詳解的英文補讀來自 Bhikkhu Sujato 譯 DN22〈念住大經〉相應段落；不是 Sujato MN10 原文。莊譯中文仍取固定版 MN10，未改譯或刪節。",
+      "enWhitespaceRemovedSha256": "b5a9d8597bed8dc134fdf27f493cbaf69bd67795f14b0c402cbbe57e7faca2fc",
+      "zhWhitespaceRemovedSha256": "471eec17c54abeec26e24f8df030795915fcdf4cb4dd2f78ec2e957d92f0dc04"
+    },
+    {
+      "unitId": "mn10-u036",
+      "enSourceUid": "dn22",
+      "zhSourceUid": "mn10",
+      "enSegmentIds": [
+        "dn22:18.51"
+      ],
+      "zhParagraphIds": [
+        "mn10-zh-p051"
+      ],
+      "sourceNote": "此詳解的英文補讀來自 Bhikkhu Sujato 譯 DN22〈念住大經〉相應段落；不是 Sujato MN10 原文。莊譯中文仍取固定版 MN10，未改譯或刪節。",
+      "enWhitespaceRemovedSha256": "1da504d6e6a1bb884c8182c54aaf288e5af07466542975fbd576faf547a5bc54",
+      "zhWhitespaceRemovedSha256": "580e4add90eb0a2f6c45ef8ac7d4c1641e4544fc8678404b02401099c204f3f3"
+    },
+    {
+      "unitId": "mn10-u037",
+      "enSourceUid": "dn22",
+      "zhSourceUid": "mn10",
+      "enSegmentIds": [
+        "dn22:19.0",
+        "dn22:19.1",
+        "dn22:19.2",
+        "dn22:19.3"
+      ],
+      "zhParagraphIds": [
+        "mn10-zh-p052"
+      ],
+      "sourceNote": "此詳解的英文補讀來自 Bhikkhu Sujato 譯 DN22〈念住大經〉相應段落；不是 Sujato MN10 原文。莊譯中文仍取固定版 MN10，未改譯或刪節。",
+      "enWhitespaceRemovedSha256": "fefe27c286ec613324a0bad1070614c9c4e90712f94692cc2a47cab5bca82aaa",
+      "zhWhitespaceRemovedSha256": "959ed576b3b98a73fc3d3652b9e097d08790851a53b618e38c46cdfcb7b037df"
+    },
+    {
+      "unitId": "mn10-u038",
+      "enSourceUid": "dn22",
+      "zhSourceUid": "mn10",
+      "enSegmentIds": [
+        "dn22:19.4",
+        "dn22:19.5"
+      ],
+      "zhParagraphIds": [
+        "mn10-zh-p053"
+      ],
+      "sourceNote": "此詳解的英文補讀來自 Bhikkhu Sujato 譯 DN22〈念住大經〉相應段落；不是 Sujato MN10 原文。莊譯中文仍取固定版 MN10，未改譯或刪節。",
+      "enWhitespaceRemovedSha256": "923ac1199035a6586d42d6fbdeb1df411db8329f9c7253620954a1c46b192cae",
+      "zhWhitespaceRemovedSha256": "d1fabe16e6e359cea2f7a160d381a165e0725235963c4a70c6fe91b0ea516941"
+    },
+    {
+      "unitId": "mn10-u039",
+      "enSourceUid": "dn22",
+      "zhSourceUid": "mn10",
+      "enSegmentIds": [
+        "dn22:19.6",
+        "dn22:19.7",
+        "dn22:19.8",
+        "dn22:19.9",
+        "dn22:19.10",
+        "dn22:19.11",
+        "dn22:19.12",
+        "dn22:19.13",
+        "dn22:19.14",
+        "dn22:19.15",
+        "dn22:19.16",
+        "dn22:19.17",
+        "dn22:19.18",
+        "dn22:19.19",
+        "dn22:19.20",
+        "dn22:19.21",
+        "dn22:19.22",
+        "dn22:19.23",
+        "dn22:19.24",
+        "dn22:19.25",
+        "dn22:19.26",
+        "dn22:19.27",
+        "dn22:19.28",
+        "dn22:19.29",
+        "dn22:19.30",
+        "dn22:19.31",
+        "dn22:19.32",
+        "dn22:19.33",
+        "dn22:19.34",
+        "dn22:19.35",
+        "dn22:19.36",
+        "dn22:19.37",
+        "dn22:19.38",
+        "dn22:19.39",
+        "dn22:19.40",
+        "dn22:19.41",
+        "dn22:19.42",
+        "dn22:19.43",
+        "dn22:19.44",
+        "dn22:19.45",
+        "dn22:19.46",
+        "dn22:19.47",
+        "dn22:19.48",
+        "dn22:19.49",
+        "dn22:19.50",
+        "dn22:19.51",
+        "dn22:19.52",
+        "dn22:19.53",
+        "dn22:19.54",
+        "dn22:19.55",
+        "dn22:19.56",
+        "dn22:19.57",
+        "dn22:19.58",
+        "dn22:19.59",
+        "dn22:19.60",
+        "dn22:19.61",
+        "dn22:19.62",
+        "dn22:19.63",
+        "dn22:19.64",
+        "dn22:19.65",
+        "dn22:19.66"
+      ],
+      "zhParagraphIds": [
+        "mn10-zh-p054"
+      ],
+      "sourceNote": "此詳解的英文補讀來自 Bhikkhu Sujato 譯 DN22〈念住大經〉相應段落；不是 Sujato MN10 原文。莊譯中文仍取固定版 MN10，未改譯或刪節。",
+      "enWhitespaceRemovedSha256": "954f6f03f228f37b397b0779a4c6b224557c1af8d8cbb0a374f35642ec08477b",
+      "zhWhitespaceRemovedSha256": "a1514e6f428e3bf57ec7cec53bcfd9ef44392dd1f88bb047f9bfc61909b3e017"
+    },
+    {
+      "unitId": "mn10-u040",
+      "enSourceUid": "dn22",
+      "zhSourceUid": "mn10",
+      "enSegmentIds": [
+        "dn22:19.67"
+      ],
+      "zhParagraphIds": [
+        "mn10-zh-p055"
+      ],
+      "sourceNote": "此詳解的英文補讀來自 Bhikkhu Sujato 譯 DN22〈念住大經〉相應段落；不是 Sujato MN10 原文。莊譯中文仍取固定版 MN10，未改譯或刪節。",
+      "enWhitespaceRemovedSha256": "6dcee99cae4a1d204539cadfcbdd6754c457e6df039070d14930aaa45d37e4d1",
+      "zhWhitespaceRemovedSha256": "bbd446059f8945d9dcda6fb5f5fcf12f67cc971bdc077ec2406581a10a56e985"
+    },
+    {
+      "unitId": "mn10-u041",
+      "enSourceUid": "dn22",
+      "zhSourceUid": "mn10",
+      "enSegmentIds": [
+        "dn22:20.0",
+        "dn22:20.1",
+        "dn22:20.2"
+      ],
+      "zhParagraphIds": [
+        "mn10-zh-p056"
+      ],
+      "sourceNote": "此詳解的英文補讀來自 Bhikkhu Sujato 譯 DN22〈念住大經〉相應段落；不是 Sujato MN10 原文。莊譯中文仍取固定版 MN10，未改譯或刪節。",
+      "enWhitespaceRemovedSha256": "d907c1b5df01afaa90b86b2da11d41cd3382c681ffe7d05490b9b0cdafc00bca",
+      "zhWhitespaceRemovedSha256": "b5f95b2ce68e125d9a17e92b38a7c364c4642387f94e5d2fedd094fa2fe0de58"
+    },
+    {
+      "unitId": "mn10-u042",
+      "enSourceUid": "dn22",
+      "zhSourceUid": "mn10",
+      "enSegmentIds": [
+        "dn22:20.3",
+        "dn22:20.4"
+      ],
+      "zhParagraphIds": [
+        "mn10-zh-p057"
+      ],
+      "sourceNote": "此詳解的英文補讀來自 Bhikkhu Sujato 譯 DN22〈念住大經〉相應段落；不是 Sujato MN10 原文。莊譯中文仍取固定版 MN10，未改譯或刪節。",
+      "enWhitespaceRemovedSha256": "823be9d95672782ff53cde87e9907d65c85e21d89aa031a5064dbdfdca78ee31",
+      "zhWhitespaceRemovedSha256": "8eb551a7c7353e4aed87b395d0719f05df9d895f35873404f8798589c3c2a6fb"
+    },
+    {
+      "unitId": "mn10-u043",
+      "enSourceUid": "dn22",
+      "zhSourceUid": "mn10",
+      "enSegmentIds": [
+        "dn22:20.5",
+        "dn22:20.6",
+        "dn22:20.7",
+        "dn22:20.8",
+        "dn22:20.9",
+        "dn22:20.10",
+        "dn22:20.11",
+        "dn22:20.12",
+        "dn22:20.13",
+        "dn22:20.14",
+        "dn22:20.15",
+        "dn22:20.16",
+        "dn22:20.17",
+        "dn22:20.18",
+        "dn22:20.19",
+        "dn22:20.20",
+        "dn22:20.21",
+        "dn22:20.22",
+        "dn22:20.23",
+        "dn22:20.24",
+        "dn22:20.25",
+        "dn22:20.26",
+        "dn22:20.27",
+        "dn22:20.28",
+        "dn22:20.29",
+        "dn22:20.30",
+        "dn22:20.31",
+        "dn22:20.32",
+        "dn22:20.33",
+        "dn22:20.34",
+        "dn22:20.35",
+        "dn22:20.36",
+        "dn22:20.37",
+        "dn22:20.38",
+        "dn22:20.39",
+        "dn22:20.40",
+        "dn22:20.41",
+        "dn22:20.42",
+        "dn22:20.43",
+        "dn22:20.44",
+        "dn22:20.45",
+        "dn22:20.46",
+        "dn22:20.47",
+        "dn22:20.48",
+        "dn22:20.49",
+        "dn22:20.50",
+        "dn22:20.51",
+        "dn22:20.52",
+        "dn22:20.53",
+        "dn22:20.54",
+        "dn22:20.55",
+        "dn22:20.56",
+        "dn22:20.57",
+        "dn22:20.58",
+        "dn22:20.59",
+        "dn22:20.60",
+        "dn22:20.61",
+        "dn22:20.62",
+        "dn22:20.63",
+        "dn22:20.64",
+        "dn22:20.65"
+      ],
+      "zhParagraphIds": [
+        "mn10-zh-p058"
+      ],
+      "sourceNote": "此詳解的英文補讀來自 Bhikkhu Sujato 譯 DN22〈念住大經〉相應段落；不是 Sujato MN10 原文。莊譯中文仍取固定版 MN10，未改譯或刪節。",
+      "enWhitespaceRemovedSha256": "e1e090fa25aff75f4859961e21030c917c00194c760638b35828a8652d566daf",
+      "zhWhitespaceRemovedSha256": "279dc2404f93d0dd0b76b0605ab93208f04150603418d0cee334628578c63b43"
+    },
+    {
+      "unitId": "mn10-u044",
+      "enSourceUid": "dn22",
+      "zhSourceUid": "mn10",
+      "enSegmentIds": [
+        "dn22:20.66"
+      ],
+      "zhParagraphIds": [
+        "mn10-zh-p059"
+      ],
+      "sourceNote": "此詳解的英文補讀來自 Bhikkhu Sujato 譯 DN22〈念住大經〉相應段落；不是 Sujato MN10 原文。莊譯中文仍取固定版 MN10，未改譯或刪節。",
+      "enWhitespaceRemovedSha256": "edfa0cd022b2edc6b142ea4f1e1db01d129734918f60c6ba527741da7ffd2376",
+      "zhWhitespaceRemovedSha256": "9b17a3b5b0acab92478ddfa601707d76989a5a5031f5d9941b43c692e3f4dee5"
+    },
+    {
+      "unitId": "mn10-u045",
+      "enSourceUid": "dn22",
+      "zhSourceUid": "mn10",
+      "enSegmentIds": [
+        "dn22:21.0",
+        "dn22:21.1",
+        "dn22:21.2",
+        "dn22:21.3"
+      ],
+      "zhParagraphIds": [
+        "mn10-zh-p060"
+      ],
+      "sourceNote": "此詳解的英文補讀來自 Bhikkhu Sujato 譯 DN22〈念住大經〉相應段落；不是 Sujato MN10 原文。莊譯中文仍取固定版 MN10，未改譯或刪節。",
+      "enWhitespaceRemovedSha256": "ddd51807d43c46dbf97851b498845601859f0061bdad9f4cf2e5bb192bb229a1",
+      "zhWhitespaceRemovedSha256": "b4c12b37f505b979c86701817a96e7fffb428b16e95495da109d7937ee1dc9b9"
+    },
+    {
+      "unitId": "mn10-u046",
+      "enSourceUid": "dn22",
+      "zhSourceUid": "mn10",
+      "enSegmentIds": [
+        "dn22:21.4",
+        "dn22:21.5",
+        "dn22:21.6"
+      ],
+      "zhParagraphIds": [
+        "mn10-zh-p061"
+      ],
+      "sourceNote": "此詳解的英文補讀來自 Bhikkhu Sujato 譯 DN22〈念住大經〉相應段落；不是 Sujato MN10 原文。莊譯中文仍取固定版 MN10，未改譯或刪節。",
+      "enWhitespaceRemovedSha256": "23218be11e5d966210062d2f231eccdc2a8896bb7b15e68938bae17807c21a0c",
+      "zhWhitespaceRemovedSha256": "1d4ec296cf46301836ea97200cf8cd5ab91f36aa5aa81e58eeaaa8a54fa8a84c"
+    },
+    {
+      "unitId": "mn10-u047",
+      "enSourceUid": "dn22",
+      "zhSourceUid": "mn10",
+      "enSegmentIds": [
+        "dn22:21.7",
+        "dn22:21.8",
+        "dn22:21.9"
+      ],
+      "zhParagraphIds": [
+        "mn10-zh-p062"
+      ],
+      "sourceNote": "此詳解的英文補讀來自 Bhikkhu Sujato 譯 DN22〈念住大經〉相應段落；不是 Sujato MN10 原文。莊譯中文仍取固定版 MN10，未改譯或刪節。",
+      "enWhitespaceRemovedSha256": "f03d57d1390a71e6ee3af8c1858ab96a7563126fe73224c8f4c7486955a4c499",
+      "zhWhitespaceRemovedSha256": "f7b51e8e58bd318b28684195b06aeb6d07b2ed3769847a05c3ebbf8d226451a6"
+    },
+    {
+      "unitId": "mn10-u048",
+      "enSourceUid": "dn22",
+      "zhSourceUid": "mn10",
+      "enSegmentIds": [
+        "dn22:21.10",
+        "dn22:21.11",
+        "dn22:21.12"
+      ],
+      "zhParagraphIds": [
+        "mn10-zh-p063"
+      ],
+      "sourceNote": "此詳解的英文補讀來自 Bhikkhu Sujato 譯 DN22〈念住大經〉相應段落；不是 Sujato MN10 原文。莊譯中文仍取固定版 MN10，未改譯或刪節。",
+      "enWhitespaceRemovedSha256": "7803dd9ebcb5b197188fea72400606b452b0d74b5999eee1c43976be2006a167",
+      "zhWhitespaceRemovedSha256": "0a2469185771160ae9511a2105658563d9599d9950192f7ab5f21ef6ca855431"
+    },
+    {
+      "unitId": "mn10-u049",
+      "enSourceUid": "dn22",
+      "zhSourceUid": "mn10",
+      "enSegmentIds": [
+        "dn22:21.13",
+        "dn22:21.14",
+        "dn22:21.15"
+      ],
+      "zhParagraphIds": [
+        "mn10-zh-p064"
+      ],
+      "sourceNote": "此詳解的英文補讀來自 Bhikkhu Sujato 譯 DN22〈念住大經〉相應段落；不是 Sujato MN10 原文。莊譯中文仍取固定版 MN10，未改譯或刪節。",
+      "enWhitespaceRemovedSha256": "04f813668461cc61b56063e7b50a41e96c8b07e26cc715dbda8b31ca731170aa",
+      "zhWhitespaceRemovedSha256": "4abd14e9abd55411f51328b8e1f90023a75baa81b4670e05b42193b1418430ff"
+    },
+    {
+      "unitId": "mn10-u050",
+      "enSourceUid": "dn22",
+      "zhSourceUid": "mn10",
+      "enSegmentIds": [
+        "dn22:21.16",
+        "dn22:21.17",
+        "dn22:21.18"
+      ],
+      "zhParagraphIds": [
+        "mn10-zh-p065"
+      ],
+      "sourceNote": "此詳解的英文補讀來自 Bhikkhu Sujato 譯 DN22〈念住大經〉相應段落；不是 Sujato MN10 原文。莊譯中文仍取固定版 MN10，未改譯或刪節。",
+      "enWhitespaceRemovedSha256": "bf52f27e587de659272acd620c9379f5075eca69530cb0c0cac96977196bc415",
+      "zhWhitespaceRemovedSha256": "9ad8634fade8c56e898cdc1411606d45ff47b65c3782854155ae091fbf164be3"
+    },
+    {
+      "unitId": "mn10-u051",
+      "enSourceUid": "dn22",
+      "zhSourceUid": "mn10",
+      "enSegmentIds": [
+        "dn22:21.19",
+        "dn22:21.20",
+        "dn22:21.21",
+        "dn22:21.22",
+        "dn22:21.23",
+        "dn22:21.24"
+      ],
+      "zhParagraphIds": [
+        "mn10-zh-p066"
+      ],
+      "sourceNote": "此詳解的英文補讀來自 Bhikkhu Sujato 譯 DN22〈念住大經〉相應段落；不是 Sujato MN10 原文。莊譯中文仍取固定版 MN10，未改譯或刪節。",
+      "enWhitespaceRemovedSha256": "7d3bbfa9f66295a5c13079cb2d1a6117218d8b1f80246737fe4b21b7ab21e80d",
+      "zhWhitespaceRemovedSha256": "71ffb4e5a51f6bcb1cbe154b85ad9451557dbe6609631ea93a4b18962f7451ab"
+    },
+    {
+      "unitId": "mn10-u052",
+      "enSourceUid": "dn22",
+      "zhSourceUid": "mn10",
+      "enSegmentIds": [
+        "dn22:21.25",
+        "dn22:21.26",
+        "dn22:21.27",
+        "dn22:21.28",
+        "dn22:21.29",
+        "dn22:21.30"
+      ],
+      "zhParagraphIds": [
+        "mn10-zh-p067"
+      ],
+      "sourceNote": "此詳解的英文補讀來自 Bhikkhu Sujato 譯 DN22〈念住大經〉相應段落；不是 Sujato MN10 原文。莊譯中文仍取固定版 MN10，未改譯或刪節。",
+      "enWhitespaceRemovedSha256": "10ba80f1689c9581b9bfe897eb5ba832f66a735ec95ef57a02a0f8b473f62298",
+      "zhWhitespaceRemovedSha256": "7bdf9fd92f5de6844eca8942fb17a7c1cef48edf4d0ec088e3a9d9b76113fa2d"
+    },
+    {
+      "unitId": "mn10-u053",
+      "enSourceUid": "dn22",
+      "zhSourceUid": "mn10",
+      "enSegmentIds": [
+        "dn22:21.31",
+        "dn22:21.32",
+        "dn22:21.33",
+        "dn22:21.34",
+        "dn22:21.35",
+        "dn22:21.36"
+      ],
+      "zhParagraphIds": [
+        "mn10-zh-p068"
+      ],
+      "sourceNote": "此詳解的英文補讀來自 Bhikkhu Sujato 譯 DN22〈念住大經〉相應段落；不是 Sujato MN10 原文。莊譯中文仍取固定版 MN10，未改譯或刪節。",
+      "enWhitespaceRemovedSha256": "72a715ef388fa7e2e1a214cba91d7ce4a54f2020d5301347008730dfe0e08b91",
+      "zhWhitespaceRemovedSha256": "dd340bb6bc2ab6bacfe6e6be870984b1ab0950996cd552f3212e927c608014f2"
+    },
+    {
+      "unitId": "mn10-u054",
+      "enSourceUid": "dn22",
+      "zhSourceUid": "mn10",
+      "enSegmentIds": [
+        "dn22:21.37"
+      ],
+      "zhParagraphIds": [
+        "mn10-zh-p069"
+      ],
+      "sourceNote": "此詳解的英文補讀來自 Bhikkhu Sujato 譯 DN22〈念住大經〉相應段落；不是 Sujato MN10 原文。莊譯中文仍取固定版 MN10，未改譯或刪節。",
+      "enWhitespaceRemovedSha256": "5fe61fcff95d3a011a238c648c4914eb35f49058c0b84aa08c12cbf0910ad882",
+      "zhWhitespaceRemovedSha256": "88d000f08e03207090a658fb43b92432b5595cf3b23e40034f1a76a079da1362"
+    }
+  ],
+  "sourceVariantWitnesses": {
+    "checkedAtUtc": "2026-12-03T00:59:37.017532+00:00",
+    "conclusion": "verified-long-MN10-source-variant; does not justify describing the Chinese as an SC misfiling",
+    "sources": {
+      "mn10EnglishCommit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+      "mn10ChineseCommit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+      "scDataMainCommitAtCheck": "910f1e62bd588ec449e306bcf75e717398cd000e",
+      "originalSiteBackup": {
+        "repository": "https://github.com/Yoshikichi99/zcj-reader",
+        "commit": "ef4308bccd3f3683d8e89d75d26f9571fd963753",
+        "path": "01_旧项目_庄春江镜像/站点_纯净版/agama.buddhason.org/MN/MN010.htm",
+        "role": "nonofficial original-site mirror; research evidence only; not replacement translation source"
+      },
+      "vriPaliWitness": {
+        "repository": "https://github.com/VipassanaTech/tipitaka-xml",
+        "repositoryDescription": "tipitaka.org public xml files",
+        "commit": "539a6e4afe9f2daa08946dc6289bd04ae44b07fc",
+        "path": "romn/s0201m.mul.xml",
+        "title": "10. Mahāsatipaṭṭhānasuttaṃ"
+      }
+    },
+    "checks": {
+      "pinnedChineseEqualsOfficialAPITranslationText": true,
+      "pinnedChineseEqualsCurrentMainRaw": true,
+      "mn10ChineseDirectPCount": 77,
+      "dn22ChineseDirectPCount": 77,
+      "mn10Dn22IdenticalDirectPCount": 65,
+      "mn10Dn22DifferentDirectPIndices": [
+        10,
+        12,
+        14,
+        18,
+        19,
+        20,
+        28,
+        30,
+        32,
+        39,
+        70,
+        77
+      ],
+      "originalBackupPaliHasLongMN10Title": true,
+      "originalBackupPaliExpositionMarkers": {
+        "Dukkhasaccaniddeso": true,
+        "Samudayasaccaniddeso": true,
+        "Nirodhasaccaniddeso": true,
+        "Maggasaccaniddeso": true
+      },
+      "vriPaliExpositionMarkers": {
+        "Dukkhasaccaniddeso": true,
+        "Samudayasaccaniddeso": true,
+        "Nirodhasaccaniddeso": true,
+        "Maggasaccaniddeso": true
+      },
+      "vriPaliConclusion": true
+    },
+    "retrievalLimits": [
+      {
+        "url": "https://agama.buddhason.org/MN/MN010.htm",
+        "result": "403 Tunnel connection failed"
+      },
+      {
+        "url": "https://agama.buddhason.org/MN/MN10.htm",
+        "result": "403 Tunnel connection failed"
+      },
+      {
+        "url": "http://agama.buddhason.org/MN/MN010.htm",
+        "result": "HTTP 403"
+      }
+    ],
+    "files": {
+      "mn10-sujato.json": {
+        "bytes": 23950,
+        "sha256": "42978efcb72b20be12180a9f76d22431016f19fdcc3c5962f9db27de0684f50e"
+      },
+      "mn10-zhuang.html": {
+        "bytes": 34497,
+        "sha256": "96383879dcaffc8aaf9c0f6c25ecbdba6e047ca0dba519f610f86b01f5276e21"
+      },
+      "dn22-zhuang.html": {
+        "bytes": 34326,
+        "sha256": "c5bcba054a3f1f1a2149a91a81db3c9385dabc7709bfda3ca7d8c17ce02a598a"
+      },
+      "mn10-zhuang-current.html": {
+        "bytes": 34497,
+        "sha256": "96383879dcaffc8aaf9c0f6c25ecbdba6e047ca0dba519f610f86b01f5276e21"
+      },
+      "mn10-zhuang-api.json": {
+        "bytes": 87038,
+        "sha256": "37e3f838ebe348e3f94ca9016cd27ce0d7e87fb88c87a9c4f8a2f3c125d3a66b"
+      },
+      "mn10-zhuang-backup-zcj-reader.htm": {
+        "bytes": 84837,
+        "sha256": "4169539a6108aa9835ccfe2db11142f023aa2b58662b6cbd4c5a3ca135ff724b"
+      },
+      "mn10-zhuang-backup-pali-excerpt.txt": {
+        "bytes": 42114,
+        "sha256": "e06c73faaaf501ee258ef20a8109adededbd9ab38aa0ccb85f59434a677b9593"
+      },
+      "mn10-zhuang-backup-zh-excerpt.txt": {
+        "bytes": 35567,
+        "sha256": "6e87cd82166b657fb65cf6cd77bf782ded88e42e200140a221e9a9aae8bf3f5a"
+      },
+      "vri-romn-s0201m.mul.xml": {
+        "bytes": 1786586,
+        "sha256": "92246ecbf18e1625ca43835eab2e62064dfd50d7fc20c5238b8d91779e633144"
+      },
+      "vri-mn10-excerpt.txt": {
+        "bytes": 42783,
+        "sha256": "6c17b48822c68cff5965b6b425003e504375e036171669b45378c30548c8714c"
+      },
+      "dn22-sujato.json": {
+        "bytes": 39252,
+        "sha256": "c5a8f449251ed64cc34a9eb4b2e20ed1d9982fcecd217c992bced884d465b004"
+      },
+      "zcj-reader-readme.md": {
+        "bytes": 6142,
+        "sha256": "36db811a118af7572042a6c10a4e43691064a6ad70833b88da5b289121c82a40"
+      },
+      "zcj-reader-license-content.txt": {
+        "bytes": 2427,
+        "sha256": "adcb864db4fc590f3329cb678da46e5e7cb2b9cbd45832b8da148fcbedfb35a1"
+      }
+    }
+  },
+  "colophonPositions": [
+    {
+      "id": "mn10-zh-colophon007",
+      "sourceParagraphIndex": 7,
+      "afterUnitId": "mn10-u006"
+    },
+    {
+      "id": "mn10-zh-colophon009",
+      "sourceParagraphIndex": 9,
+      "afterUnitId": "mn10-u007"
+    },
+    {
+      "id": "mn10-zh-colophon011",
+      "sourceParagraphIndex": 11,
+      "afterUnitId": "mn10-u008"
+    },
+    {
+      "id": "mn10-zh-colophon013",
+      "sourceParagraphIndex": 13,
+      "afterUnitId": "mn10-u009"
+    },
+    {
+      "id": "mn10-zh-colophon015",
+      "sourceParagraphIndex": 15,
+      "afterUnitId": "mn10-u010"
+    },
+    {
+      "id": "mn10-zh-colophon017",
+      "sourceParagraphIndex": 17,
+      "afterUnitId": "mn10-u011"
+    },
+    {
+      "id": "mn10-zh-colophon022",
+      "sourceParagraphIndex": 22,
+      "afterUnitId": "mn10-u015"
+    },
+    {
+      "id": "mn10-zh-colophon023",
+      "sourceParagraphIndex": 23,
+      "afterUnitId": "mn10-u015"
+    },
+    {
+      "id": "mn10-zh-colophon025",
+      "sourceParagraphIndex": 25,
+      "afterUnitId": "mn10-u016"
+    },
+    {
+      "id": "mn10-zh-colophon027",
+      "sourceParagraphIndex": 27,
+      "afterUnitId": "mn10-u017"
+    },
+    {
+      "id": "mn10-zh-colophon029",
+      "sourceParagraphIndex": 29,
+      "afterUnitId": "mn10-u018"
+    },
+    {
+      "id": "mn10-zh-colophon031",
+      "sourceParagraphIndex": 31,
+      "afterUnitId": "mn10-u019"
+    },
+    {
+      "id": "mn10-zh-colophon033",
+      "sourceParagraphIndex": 33,
+      "afterUnitId": "mn10-u020"
+    },
+    {
+      "id": "mn10-zh-colophon035",
+      "sourceParagraphIndex": 35,
+      "afterUnitId": "mn10-u021"
+    },
+    {
+      "id": "mn10-zh-colophon037",
+      "sourceParagraphIndex": 37,
+      "afterUnitId": "mn10-u022"
+    },
+    {
+      "id": "mn10-zh-colophon071",
+      "sourceParagraphIndex": 71,
+      "afterUnitId": "mn10-u055"
+    },
+    {
+      "id": "mn10-zh-colophon072",
+      "sourceParagraphIndex": 72,
+      "afterUnitId": "mn10-u055"
+    },
+    {
+      "id": "mn10-zh-colophon077",
+      "sourceParagraphIndex": 77,
+      "afterUnitId": "mn10-u059"
+    }
+  ]
+}
