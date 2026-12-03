@@ -1,5 +1,7 @@
 // Native1672×941 painted Sand Sea. Full dry surfaces own physical support;
 // routes only guide navigation and never grant floor through water or stone.
+import {MIRROR_LAYOUT,transformMirrorNativePoint} from './mirror-layout.js?v=half-mirrors-1';
+export {MIRROR_LAYOUT as SANDSEA_MIRROR_LAYOUT};
 const SCALE=1.25;
 export const SANDSEA_HEIGHT_PROFILE_NATIVE=Object.freeze([
  [0,2],[180,1.65],[300,1.30],[380,1.08],[460,.86],
@@ -24,7 +26,7 @@ floor('full-width-east-west-stone-road','sandsea-main-road',[
 route('sandsea-main-road',[[1580,611],[1430,599],[1280,628],[1130,631],[970,620],[810,595],[650,561],[620,500],[600,450],[560,430],[480,425],[380,425],[280,425],[190,425],[80,409]]);
 // This bounded reading forecourt is the only off-road standing space.
 // Keep the clear gap between mirror rows, not their surrounding bare sand.
-// The mirrors' display setbacks still own their physical no-entry boundaries.
+// The half-size mirrors' display setbacks still own their no-entry boundaries.
 floor('mirror-reading-forecourt','mirror-centre-view',[
  [170,408],[235,414],[380,414],[480,414],[560,416],[610,433],
  [630,468],[650,512],[668,550],[655,584],[625,566],[607,520],
@@ -37,20 +39,24 @@ route('mirror-centre-view',[[380,425],[370,435],[370,445]]);
 route('oasis-story-approach',[[810,595],[830,578]]);
 const ellipse=(x,y,rx,ry,count=24)=>Array.from({length:count},(_,i)=>[x+Math.cos(i/count*Math.PI*2)*rx,y+Math.sin(i/count*Math.PI*2)*ry]);
 const solid=(id,p,kind='stone')=>({id,kind,polygon:poly(p)});
+// Artwork, foreground contours, plinths and display setbacks share this one
+// native transform. Keep the original road and bounded forecourt as the only
+// walking floor: shrinking a mirror must not open bare desert or garden beds.
+const mirrorSolid=(id,p,kind)=>solid(id,p.map(v=>transformMirrorNativePoint(id,v)),kind);
 const solids=[
- // Screen-aligned display setbacks are intentional no-entry ground. The old
- // plinth-only footprint admitted feet behind the glass and exposed clipped
- // ears at its ornate edge. Wide north/east and outer-south bypasses stay open.
- solid('mirror-north-west-display-setback',[[192,188],[372,188],[372,414],[192,414]],'display-setback'),
- solid('mirror-north-east-display-setback',[[382,200],[568,200],[568,411],[382,411]],'display-setback'),
- solid('mirror-south-west-display-setback',[[132,443],[358,443],[358,681],[132,681]],'display-setback'),
- solid('mirror-south-east-display-setback',[[373,452],[576,452],[576,687],[373,687]],'display-setback'),
+ // Keep screen-aligned protection around the now half-size ornate glass so
+ // neither feet nor ears enter the frame. Scaling the old full-height setback
+ // as well as the base releases the paved through road between the rows.
+ mirrorSolid('mirror-north-west-display-setback',[[192,188],[372,188],[372,414],[192,414]],'display-setback'),
+ mirrorSolid('mirror-north-east-display-setback',[[382,200],[568,200],[568,411],[382,411]],'display-setback'),
+ mirrorSolid('mirror-south-west-display-setback',[[132,443],[358,443],[358,681],[132,681]],'display-setback'),
+ mirrorSolid('mirror-south-east-display-setback',[[373,452],[576,452],[576,687],[373,687]],'display-setback'),
  solid('oasis-freshwater-basin',[[848,350],[900,343],[956,350],[1005,355],[1030,372],[1102,380],[1168,400],[1197,437],[1185,463],[1144,487],[1086,503],[1014,495],[966,479],[927,457],[879,446],[850,423],[837,391]],'water'),
- solid('mirror-north-west-plinth',[[216,368],[334,368],[347,383],[340,395],[216,397],[204,386]]),
- solid('mirror-north-east-plinth',[[407,370],[539,368],[552,381],[540,393],[404,392],[397,382]]),
- solid('mirror-south-west-plinth',[[174,637],[323,635],[333,651],[323,668],[175,669],[165,657]]),
- solid('mirror-south-east-plinth',[[401,639],[554,639],[567,655],[556,678],[400,675],[390,657]]),
- ...[['mirror-nw-column-west',192,370,15,20],['mirror-nw-column-east',377,366,12,16],['mirror-ne-column-east',551,371,11,15],['mirror-sw-column-west',133,631,16,20],['mirror-sw-column-east',347,648,14,20],['mirror-se-column-east',579,638,12,17]].map(([id,x,y,rx,ry])=>solid(id,ellipse(x,y,rx,ry))),
+ mirrorSolid('mirror-north-west-plinth',[[216,368],[334,368],[347,383],[340,395],[216,397],[204,386]]),
+ mirrorSolid('mirror-north-east-plinth',[[407,370],[539,368],[552,381],[540,393],[404,392],[397,382]]),
+ mirrorSolid('mirror-south-west-plinth',[[174,637],[323,635],[333,651],[323,668],[175,669],[165,657]]),
+ mirrorSolid('mirror-south-east-plinth',[[401,639],[554,639],[567,655],[556,678],[400,675],[390,657]]),
+ ...[['mirror-nw-column-west',192,370,15,20],['mirror-nw-column-east',377,366,12,16],['mirror-ne-column-east',551,371,11,15],['mirror-sw-column-west',133,631,16,20],['mirror-sw-column-east',347,648,14,20],['mirror-se-column-east',579,638,12,17]].map(([id,x,y,rx,ry])=>mirrorSolid(id,ellipse(x,y,rx,ry))),
  ...[['oasis-west-palm-foot',695,449,16,12],['oasis-middle-palm-west-foot',823,472,15,11],['oasis-middle-palm-east-foot',899,473,15,11],['oasis-east-palm-foot',1257,515,17,12]].map(([id,x,y,rx,ry])=>solid(id,ellipse(x,y,rx,ry),'palm')),
  solid('oasis-west-low-seat',[[712,391],[789,390],[803,405],[794,424],[714,427],[705,411]]),
  solid('oasis-east-low-seat',[[1165,451],[1215,448],[1235,461],[1230,481],[1163,484],[1154,469]]),
@@ -72,7 +78,7 @@ const portal=(id,label,x,y,ax,ay,available)=>({id,label,routeId:'sandsea-main-ro
 const portals=[portal('effort','精進平原',1580,611,1430,599,true),portal('fjord','淨信峽灣',80,409,240,430,true)];
 const data={version:'peninsula-journey-1',width:2090,height:1176.25,artworkWidth:1672,artworkHeight:941,sourceScale:SCALE,
  projection:{origin:{x:1045,y:588.125},pixelsPerWorldUnit:24,pitch:Math.PI/4},footRadius:.20,speed:5.6,
- entryPixel:{...portals[0].arrival},routes,surfaces,solids,landmarks,portals,services:[],publicPrecincts:['mindfulness_pavilion','inversion_grove'],
+ entryPixel:{...portals[0].arrival},routes,surfaces,solids,landmarks,portals,services:[],publicPrecincts:['mindfulness_pavilion','inversion_grove'],mirrorLayout:MIRROR_LAYOUT,
  roadOnly:true,walkableDistricts:['full-width-east-west-stone-road','mirror-reading-forecourt'],
  heightProfiles:{'sandsea-grade':SANDSEA_HEIGHT_PROFILE_NATIVE.map(([v,height])=>[v*SCALE,height])},
  notes:{art:'Production native1672×941 sand-sea-region.png without baked travellers or literal mirror stories. Original concept and edit provenance are retained separately.',support:'Only the full painted east/west road and bounded mirror reading forecourt support walking. Bare desert, grass, palm beds and water-side gardens have no walking floor. Fresh water, mirror setbacks and visible object bases stay blocked.',heights:'All connected dry surfaces share one continuous north/south grade. Projected feet, foreground depth and shadow use the same physical height.',qualification:'Both original mindfulness landmarks share the existing book qualification. Exploration never grants reading or completion.',exits:'The broad east/west road links Effort and Fjord, with no upper/lower exit. Mirror setbacks do not close this through route.'},

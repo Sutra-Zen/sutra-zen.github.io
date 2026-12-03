@@ -1,0 +1,73 @@
+{
+  "kind": "one localized native imagegen painting, not a full map replacement",
+  "date": "2026-12-03",
+  "generator": "image_gen__imagegen",
+  "original": {
+    "path": "/workspace/generated_images/exec-e2afb7da-bbab-4b20-9d1a-a13fabddf178.png",
+    "sha256": "81e211d6cffa793e0de633b32d57da10da0e14a0ef20840b37e967e68c3bd49c",
+    "bytes": 2823109,
+    "nativeWidth": 1024,
+    "nativeHeight": 1536
+  },
+  "retainedAsset": {
+    "path": "/workspace/sutrazen-map/game25D/continuous/assets/effort-south-landing.png",
+    "sha256": "81e211d6cffa793e0de633b32d57da10da0e14a0ef20840b37e967e68c3bd49c",
+    "bytes": 2823109,
+    "nativeWidth": 1024,
+    "nativeHeight": 1536
+  },
+  "prompt": "effort-south-landing.prompt.txt",
+  "references": [
+    {
+      "path": "/workspace/sutrazen-map/game25D/effort/assets/effort-plains-straight.png",
+      "sha256": "bb3b3e41da80e3aef0543b26370b36070b1d6e32c4091d25945092096e49e245",
+      "bytes": 3456407,
+      "nativeWidth": 1671,
+      "nativeHeight": 941
+    },
+    {
+      "path": "/workspace/sutrazen-map/game25D/continuous/assets/wood-sea-link.png",
+      "sha256": "66875fe3ccf7019200b776271d4dd2c50e689c08fd4c24923c7f3d9b6b8233cb",
+      "bytes": 2519537,
+      "nativeWidth": 1024,
+      "nativeHeight": 1536
+    }
+  ],
+  "processing": "Original imagegen PNG copied byte-for-byte; no upscaling, raster cropping or retouching. Runtime only uniformly scales / rotates the local patch and feathers its perimeter.",
+  "registration": {
+    "connection": "effort-peninsula",
+    "sourceCenterX": 512,
+    "scale": 0.4,
+    "approachOverlap": 85,
+    "existingAtlasEndpoints": [
+      {
+        "x": 5965,
+        "y": 3446.25
+      },
+      {
+        "x": 5909.375,
+        "y": 3987.5000005606535
+      }
+    ]
+  },
+  "scope": "One Effort Plains south bridgehead sample. Original module paintings and all other seams retained; source decor does not grant walkability.",
+  "review": "Native image inspected. Existing-endpoint actual-game Chromium before / first-composite / final-short-alpha screenshots reviewed. Parent accepted the short-alpha version as the first localized junction refinement; other seams remain unchanged. No physical Safari or PWA assertion.",
+  "evidence": {
+    "before": "/workspace/artifacts/sutrazen-effort-landing/before.png",
+    "firstComposite": "/workspace/artifacts/sutrazen-effort-landing/after.png",
+    "finalShortAlpha": "/workspace/artifacts/sutrazen-effort-landing/after-narrow.png",
+    "finalBrowserInspection": "/workspace/artifacts/sutrazen-effort-landing/inspection-narrow.json"
+  },
+  "runtimeAlpha": {
+    "upper": "Original street retained through local y=30 logical pixels; linear handover y=30..42, replacing previous y=0..64 blend.",
+    "sides": "42 logical pixels at left and right.",
+    "lower": "48 logical pixels.",
+    "registrationChanged": false,
+    "rationale": "Short handover reduces simultaneous old large-plank / new fine-plank texture overlay; the native image itself is not blurred."
+  },
+  "limitations": [
+    "The generated bridgehead wood grain is finer than the original merchant street texture; the source material scales do not exactly match.",
+    "The bridgehead right-hand curve remains slightly fuller than the upstream street perspective; this is a localized improvement, not a claim of a perfectly seamless whole atlas.",
+    "Other mainland joins retain their existing paintings and should be refined individually."
+  ]
+}

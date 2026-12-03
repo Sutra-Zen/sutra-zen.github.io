@@ -1,17 +1,17 @@
 import {startRegionScene} from '../region-scene.js?v=continuous-world-1';
 import {REGIONAL_LANDMARKS} from '../regions.js?v=continuous-world-1';
 import {CONTINUOUS_SCENE as C,REGION_IDS,sourceToAtlas} from './layout.js?v=continuous-world-1';
-import {createContinuousTerrain} from './terrain.js?v=continuous-world-1';
+import {createContinuousTerrain} from './terrain.js?v=half-mirrors-1';
 import {createContinuousNavigation} from './navigation.js?v=continuous-world-1';
 import {createNorthseaTraveller} from '../northsea/traveller.js?v=continuous-world-1';
 import {mountWisdomBridgePatch} from '../wisdom/bridge-art.js?v=continuous-world-1';
-import {mountContinuousArtwork} from './artwork.js?v=continuous-world-1';
+import {mountContinuousArtwork} from './artwork.js?v=half-mirrors-1';
 import {migrateNorthseaPosition} from '../northsea/position-migration.js?v=northern-sea-row-2';
 import {getArrivalRegionYaw} from '../arrival-facing.js?v=region-continuity-1';
 import {NORTHSEA_CHART} from '../northsea/layout.js?v=northern-sea-row-2';
 import {renderSprite} from '../../play/city/modules/scene.js?v=joy-walk-game-1';
 import {storyStore} from '../../play/story/store.js?v=joy-walk-game-1';
-import {sandseaHeightAtNativeY} from '../sandsea/geography.js?v=peninsula-journey-1';
+import {sandseaHeightAtNativeY} from '../sandsea/geography.js?v=half-mirrors-1';
 const POSITION_KEY='sutrazen.play.continuous-position.v1';
 const read=key=>{try{return JSON.parse(localStorage.getItem(key)||'null');}catch{return null;}};
 function arrival({terrain,search,progress}){

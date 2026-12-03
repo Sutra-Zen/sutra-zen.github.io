@@ -4,4 +4,4 @@ const parts=location.pathname.split('/').filter(Boolean);
 if(parts.at(-1)==='index.html')parts.pop();
 const region=parts.at(-1);
 if(!regions.has(region))throw Error('未知的山海區域。');
-if(!enterContinuousRegion(region))await import('../'+region+'/'+region+'.js?v=continuous-world-1');
+if(!enterContinuousRegion(region))await import('../'+region+'/'+region+'.js?v=half-mirrors-1');

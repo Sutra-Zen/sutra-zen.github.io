@@ -1,11 +1,28 @@
 // Native production contours control paint order. Geography separately
 // protects mirror display setbacks so feet cannot enter behind clipped glass.
-import {SANDSEA_SCENE,sandseaHeightAtNativeY} from './geography.js?v=peninsula-journey-1';
+import {SANDSEA_SCENE,sandseaHeightAtNativeY} from './geography.js?v=half-mirrors-1';
+import {MIRROR_SOURCE_SILHOUETTES,mirrorGroupById,transformMirrorNativePoint} from './mirror-layout.js?v=half-mirrors-1';
 export const SANDSEA_OCCLUSION_SPACE=Object.freeze({width:SANDSEA_SCENE.width,height:SANDSEA_SCENE.height,sourceScale:SANDSEA_SCENE.sourceScale,...SANDSEA_SCENE.projection});
 const S=SANDSEA_SCENE.sourceScale;
 const area=p=>p.reduce((sum,a,i)=>{const b=p[(i+1)%p.length];return sum+a[0]*b[1]-b[0]*a[1];},0);
 const contour=(p,positive=true)=>Object.freeze(((area(p)>=0)===positive?p:[...p].reverse()).map(([x,y])=>Object.freeze([x*S,y*S])));
-const mask=({polygon,islands=[],holes=[],foot,...record})=>Object.freeze({...record,enabled:true,polygon:contour(polygon),islands:Object.freeze(islands.map(p=>contour(p))),holes:Object.freeze(holes.map(p=>contour(p,false))),sourceFoot:Object.freeze({x:foot[0],y:foot[1]}),foot:Object.freeze({x:foot[0]*S,y:foot[1]*S}),baseY:foot[1]*S,height:sandseaHeightAtNativeY(foot[1])});
+const nativeContour=p=>Object.freeze(p.map(v=>Object.freeze([...v])));
+const mask=({polygon,islands=[],holes=[],foot,...record})=>{
+ const group=record.id.startsWith('mirror-')?mirrorGroupById(record.id):null;
+ if(group&&record.kind==='mirror')polygon=MIRROR_SOURCE_SILHOUETTES[group.id];
+ const transform=p=>group?transformMirrorNativePoint(group.id,p):p;
+ const actualFoot=transform(foot);
+ // A smaller clip alone would still show the original large mirror pixels.
+ // Scale its source background and offset it about the same ground anchor as
+ // the base artwork and collision geometry, preserving the native RGB detail.
+ const artwork=group?{
+  mirrorGroupId:group.id,visualScale:group.scale,
+  artSize:Object.freeze({width:SANDSEA_SCENE.width*group.scale,height:SANDSEA_SCENE.height*group.scale}),
+  artOffset:Object.freeze({x:S*(group.targetAnchor.x-group.sourceAnchor.x*group.scale),y:S*(group.targetAnchor.y-group.sourceAnchor.y*group.scale)}),
+  sourcePolygon:nativeContour(polygon),sourceIslands:Object.freeze(islands.map(nativeContour)),sourceHoles:Object.freeze(holes.map(nativeContour)),
+ }:{};
+ return Object.freeze({...record,...artwork,enabled:true,polygon:contour(polygon.map(transform)),islands:Object.freeze(islands.map(p=>contour(p.map(transform)))),holes:Object.freeze(holes.map(p=>contour(p.map(transform),false))),sourceFoot:Object.freeze({x:foot[0],y:foot[1]}),foot:Object.freeze({x:actualFoot[0]*S,y:actualFoot[1]*S}),baseY:actualFoot[1]*S,height:sandseaHeightAtNativeY(actualFoot[1])});
+};
 export const SANDSEA_OCCLUDERS=Object.freeze([
  mask({id:'mirror-north-west-curved-frame',kind:'mirror',foot:[279,389],polygon:[[208,299],[212,273],[220,253],[215,243],[221,235],[229,235],[238,220],[250,218],[258,203],[269,198],[279,204],[283,215],[299,211],[309,218],[323,224],[333,238],[340,252],[350,259],[347,271],[356,288],[358,309],[354,329],[349,347],[339,362],[345,375],[339,389],[320,393],[238,394],[219,387],[224,371],[214,354],[215,339],[207,325]]}),
  mask({id:'mirror-north-east-curved-frame',kind:'mirror',foot:[475,385],polygon:[[397,304],[401,283],[407,263],[417,247],[432,235],[448,225],[457,214],[469,214],[478,220],[492,216],[506,223],[520,233],[533,247],[541,264],[548,282],[552,304],[549,324],[542,344],[532,359],[536,374],[529,385],[511,390],[418,391],[400,383],[405,370],[399,355],[393,335]]}),
@@ -13,6 +30,7 @@ export const SANDSEA_OCCLUDERS=Object.freeze([
  mask({id:'mirror-south-east-curved-frame',kind:'mirror',foot:[476,668],polygon:[[388,553],[393,529],[405,504],[420,487],[438,474],[459,467],[483,466],[506,472],[525,484],[540,501],[552,524],[559,549],[560,573],[553,598],[543,622],[551,640],[558,651],[552,667],[532,678],[416,677],[398,669],[396,651],[404,631],[394,610],[387,582]]}),
  mask({id:'mirror-north-west-left-column',kind:'stone-column',foot:[192,386],polygon:[[179,324],[191,321],[203,326],[201,338],[201,376],[206,383],[200,389],[179,387],[173,381],[178,373]]}),
  mask({id:'mirror-north-west-right-column',kind:'stone-column',foot:[377,381],polygon:[[368,332],[379,329],[389,333],[387,346],[387,375],[390,381],[385,387],[367,384],[363,378],[367,371]]}),
+ mask({id:'mirror-north-east-right-column',kind:'stone-column',foot:[551,384],polygon:[[542,356],[552,354],[562,358],[562,369],[566,378],[563,386],[543,386],[539,380],[542,370]]}),
  mask({id:'mirror-south-west-left-column',kind:'stone-column',foot:[132,646],polygon:[[121,598],[133,594],[147,599],[145,610],[146,633],[152,642],[145,651],[123,650],[116,644],[120,635]]}),
  mask({id:'mirror-south-west-right-column',kind:'stone-column',foot:[346,668],polygon:[[334,630],[347,627],[359,631],[357,642],[358,655],[367,665],[362,679],[334,680],[322,672],[326,662],[334,657]]}),
  mask({id:'mirror-south-east-right-column',kind:'stone-column',foot:[579,654],polygon:[[571,606],[581,604],[591,609],[588,620],[589,644],[594,651],[589,658],[571,657],[565,652],[570,642]]}),

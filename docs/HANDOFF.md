@@ -1,3 +1,13 @@
+# 古鏡縮半與精進平原南橋頭（2026-12-03）
+
+基準 main `97f6eb3323fbc31744332404a036d0f0dd7bb7a6`，分支 `fix/mirror-clear-road`。四面古鏡的完整鏡組寬高精確乘 0.5，東南鏡另向下退 45 原生像素讓開斜路；原沙海圖不改，以新原生清地圖的局部有機遮罩移除舊大鏡，再從原 PNG 取出半尺寸玻璃／框／石座／短柱。底畫、碰撞、前景共用 `sandsea/mirror-layout.js`；連續圖、總覽及單區比較一致，原石路／閱讀前庭、其他物件與原書籍資格保持。
+
+接縫只先修作者截圖中的十善業道街南端：一張原生 1024×1536 的局部橋頭畫，把寬街以弧形石緣／漸窄木鋪面接回舊橋。該連線起始鋪面寬 260 logical，180 logical 內收回原 100.8；中心線、坡高與其他連線保持，不讓水草岸變成地板。其餘接縫仍待逐處調整。
+
+局部 cache cohort `half-mirrors-1`，沙海依賴鏈同步；原 story／collection／audio／map-mode／角色單例 URL、十四本／專頁中英、原 2D／3D 及 PWA 來源保持。原版阻路已重現，最終凍結 7 組功能 CPU／6 組實際 browser 通過、來源穩定／零 JS／HTTP 錯誤；聚焦幾何與實際圓盤／閱讀／總覽／單區比較／手機視窗結果見[本輪紀錄](half-mirrors-and-landing/README.md)。實體 Safari／已安裝 PWA 未測。沿原 main/root managed Pages 流程，精確 merge SHA、建置及正常 TLS 正式位元組驗證記於本輪 PR 與 `/workspace/artifacts/sutrazen-half-mirrors-release/release-proof.json`。
+
+---
+
 # 連續繪本大地圖、無欄木橋與自動上下船（2026-12-03）
 
 基準main `d433ae2f843ed2bb6f03e4d6610f5eaad28e4df5`，分支 `feat/continuous-painted-world`。接續作者已授權的2.5D遊戲，依本輪要求拓寬六處瀑布通路、把七區接成不重載文件的連續大圖、取消船尾白線，並使兩港都能自動上下船。
