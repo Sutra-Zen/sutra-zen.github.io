@@ -1,0 +1,19 @@
+{
+  "asset": "fjord-water-channel.png",
+  "source": "/workspace/generated_images/exec-053a723b-f231-4d19-af36-2662bfdd5e93.png",
+  "method": "Native imagegen generation. Byte-for-byte copy; no upscaling, cropping, compositing or post-generation image editing.",
+  "generatedDate": "2026-12-03",
+  "nativeWidth": 1024,
+  "nativeHeight": 1536,
+  "sha256": "afa9266df974bfedb607b3160642c561d24e65f68a5a21606e4855981a930450",
+  "prompt": "fjord-water-channel.prompt.txt",
+  "references": [],
+  "styleReferenceInspected": "game25D/fjord/assets/fjord-region-connected.png (visual inspection only; no reference image passed to generation tool)",
+  "visualInspection": "Viewed native PNG: open blue water channel continues across both full top and bottom edges, no sky/horizon/boats/land barriers. Limestone cliffs and a few pines stay on outer side shoulders.",
+  "conservativeUnobstructedWaterBandNativeX": [
+    260,
+    750
+  ],
+  "suggestedCentreNativeX": 505,
+  "integrationNotes": "Use uniform scale; at .7 clear water band is343logical pixels. Collision and clip aperture must stay within this conservative band. No claim of pixel-seamless join against existing fjord painting; final placement needs in-scene verification."
+}

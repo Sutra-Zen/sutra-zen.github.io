@@ -1,0 +1,33 @@
+{
+  "asset": "seam-sandsea-effort.png",
+  "source": "/workspace/generated_images/exec-4598c8d5-165c-47c5-b7c4-7c3e347c3b96.png",
+  "method": "Native imagegen transition composition using two inspected original regional paintings as references. Byte-for-byte copy; no post-generation raster edits, cropping or resizing.",
+  "generatedDate": "2026-12-03",
+  "nativeWidth": 1024,
+  "nativeHeight": 1536,
+  "bytes": 3713693,
+  "sha256": "ae6f84817364d5add534571ddb6b05e14da7f6478543a3f49b9153a567d77953",
+  "prompt": "seam-sandsea-effort.prompt.txt",
+  "references": [
+    {
+      "path": "/workspace/sutrazen-map/game25D/sandsea/assets/sand-sea-region.png",
+      "sha256": "164bd2b81cb61c4deb2a1852655bb174459b3dfdc817d17bf25c5ac894b03fa2"
+    },
+    {
+      "path": "/workspace/sutrazen-map/game25D/effort/assets/effort-plains-straight.png",
+      "sha256": "bb3b3e41da80e3aef0543b26370b36070b1d6e32c4091d25945092096e49e245"
+    }
+  ],
+  "requestedRoadCentreNativeY": 768,
+  "observedRoadBandApproxNativeY": [
+    665,
+    880
+  ],
+  "conservativeUnobstructedRoadBandNativeY": [
+    700,
+    820
+  ],
+  "suggestedRoadCentreNativeY": 760,
+  "visualInspection": "Viewed native portrait image. Horizontal road spans left/right edges. Left and right roadside ecosystems blend across connected land. No sky/horizon/buildings/landmarks/characters/UI. Fine verge foliage can approach outer road edges, so the central700–820 band is the conservative safe guide.",
+  "integrationNotes": "Uniform scale only. At .45 the guaranteed clear band is54logicalpx; use .65–.75 for78–90logicalpx safe lane if the collision corridor is that wide. Native full road visually spans roughly200px, but do not treat full requested band as proven obstacle-free. Place a large feathered landscape patch centered on the connector, not just a cut road rectangle. Verify actual scene art/floor alignment."
+}

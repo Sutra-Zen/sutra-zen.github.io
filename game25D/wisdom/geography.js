@@ -1,4 +1,5 @@
-// Full-width foot surfaces on wisdom-capital-wide.png (native1964×801).
+// Full-width foot surfaces on the unchanged native1964×801 wisdom painting.
+// Northern wooden decks are registered separately by bridge-art.js (46px depth).
 // The scene displays at1.25; heights stay in physical world units.
 const SCALE=1.25,n=(id,x,y,height=0)=>({id,x:x*SCALE,y:y*SCALE,height});
 const poly=p=>p.map(([x,y,h=0])=>[x*SCALE,y*SCALE,h]);
@@ -11,9 +12,9 @@ const loop=[
  [650,675,0],[430,675,0],[347,644,0],[313,602,.45],[288,580,.90],[225,512,.90],
  [175,512,.90],[150,504,.90],[120,498,.90],[90,503,.90],[80,518,.90],[60,500,.90],[50,470,.95],[35,435,.95],
  [55,405,.95],[55,375,.95],[35,340,.95],[30,320,.95],[70,295,.95],[130,270,.95],[210,245,.95],[300,225,.95],
- [348,201,.95],[385,191,1.12],[425,201,.95],[450,214,.95],[478,201,.95],[514,193,1.12],[554,202,.95],[576,211,.95],
- [598,199,.95],[635,188,1.12],[675,201,.95],[687,211,.95],[699,201,.95],[739,194,1.12],[781,203,.95],[793,214,.95],
- [805,203,.95],[840,195,1.12],[880,205,.95],[925,216,.95],[945,232,1.10],[920,258,1.30],[895,285,1.50],[925,310,1.60],
+ [348,211,.95],[385,211,.95],[425,211,.95],[450,211,.95],[478,211,.95],[514,211,.95],[554,211,.95],[576,211,.95],
+ [598,211,.95],[635,211,.95],[675,211,.95],[687,211,.95],[699,211,.95],[739,211,.95],[781,211,.95],[793,211,.95],
+ [805,211,.95],[840,211,.95],[880,211,.95],[925,216,.95],[945,232,1.10],[920,258,1.30],[895,285,1.50],[925,310,1.60],
  [985,320,1.60],[1000,340,1.60],[1080,350,1.60],[1080,375,1.60],[1075,410,1.40],[1050,445,1.10],[1050,485,.80],
  [1045,530,.50],[1010,575,.30],[960,615,.15],[850,650,0],[650,675,0],
 ];
@@ -56,18 +57,23 @@ strip('court-west-lower','court-west-lower-stairs',[[35,500,105,500,.90],[42,534
 // All western curves use their complete kerb-to-kerb painted width.
 strip('west-shore-road','lake-loop',[[20,496,103,510,.90],[15,465,91,475,.95],[8,432,75,438,.95],[15,400,91,410,.95],[22,368,88,382,.95],[5,336,75,344,.95],[5,312,65,328,.95],[48,280,91,310,.95],[115,252,145,288,.95],[197,228,223,262,.95],[286,209,314,241,.95],[335,185,365,215,.95]]);
 for(const [i,[x,y,rx,ry]]of [[35,435,32,18],[55,405,32,18],[55,375,30,18],[35,340,30,19],[30,320,27,18],[70,295,25,20],[130,270,25,19],[210,245,25,18],[300,225,27,18]].entries())surfaces.push({id:'west-road-turn-'+i,pathId:'lake-loop',kind:'path',polygon:ellipse(x,y,rx,ry,.95)});
+// Flat plank decks with no rails/posts: the full painted 46-native-pixel
+// depth is physical floor. Both ends and all four stone pads share height.95.
 const bridges=[
- {id:'rear-bridge-1',sections:[[348,193,348,210,.95],[385,183,385,199,1.12],[425,193,425,210,.95]]},
- {id:'rear-bridge-2',sections:[[478,193,478,210,.95],[514,185,514,201,1.12],[554,194,554,211,.95]]},
- {id:'rear-bridge-3',sections:[[598,191,598,208,.95],[635,180,635,196,1.12],[675,193,675,210,.95]]},
- {id:'rear-bridge-4',sections:[[699,193,699,210,.95],[739,186,739,202,1.12],[781,195,781,212,.95]]},
- {id:'rear-bridge-5',sections:[[805,195,805,212,.95],[840,187,840,203,1.12],[880,197,880,214,.95]]},
+ {id:'rear-bridge-1',sections:[[348,188,348,234,.95],[385,188,385,234,.95],[425,188,425,234,.95]]},
+ {id:'rear-bridge-2',sections:[[478,188,478,234,.95],[514,188,514,234,.95],[554,188,554,234,.95]]},
+ {id:'rear-bridge-3',sections:[[598,188,598,234,.95],[635,188,635,234,.95],[675,188,675,234,.95]]},
+ {id:'rear-bridge-4',sections:[[699,188,699,234,.95],[739,188,739,234,.95],[781,188,781,234,.95]]},
+ {id:'rear-bridge-5',sections:[[805,188,805,234,.95],[840,188,840,234,.95],[880,188,880,234,.95]]},
 ];
 for(const b of bridges)strip(b.id,'lake-loop',b.sections,{kind:'bridge'});
-strip('north-landing-1','lake-loop',[[425,193,425,222,.95],[450,199,450,229,.95],[478,193,478,220,.95]]);
-strip('north-landing-2','lake-loop',[[554,194,554,224,.95],[576,197,576,226,.95],[598,191,598,220,.95]]);
-strip('north-landing-3','lake-loop',[[675,193,675,224,.95],[687,196,687,226,.95],[699,193,699,223,.95]]);
-strip('north-landing-4','lake-loop',[[781,195,781,226,.95],[793,198,793,230,.95],[805,195,805,224,.95]]);
+strip('north-landing-1','lake-loop',[[425,188,425,234,.95],[450,188,450,234,.95],[478,188,478,234,.95]]);
+strip('north-landing-2','lake-loop',[[554,188,554,234,.95],[576,188,576,234,.95],[598,188,598,234,.95]]);
+strip('north-landing-3','lake-loop',[[675,188,675,234,.95],[687,188,687,234,.95],[699,188,699,234,.95]]);
+strip('north-landing-4','lake-loop',[[781,188,781,234,.95],[793,188,793,234,.95],[805,188,805,234,.95]]);
+// Broad existing east-bank paving joins the flat fifth deck without leaving
+// the last foot-circle balanced on the old213px shore edge.
+floor('north-bridge-east-apron','lake-loop',[[870,188,.95],[918,188,.95],[942,206,.95],[937,225,.95],[915,230,.95],[880,234,.95]],{kind:'plaza',heightProfile:'north-town-grade'});
 // Optional final flower walk and the station's interior keep their old gates.
 strip('flower-stair','flower-climb',[[197,228,223,262,.95],[165,210,187,234,1.10],[132,196,158,214,1.30],[136,180,165,195,1.45],[184,160,206,182,1.65],[225,140,250,160,1.85],[231,124,258,141,2.05],[211,103,228,128,2.10],[178,101,203,121,2.10]],{kind:'stairs',gateId:'fruition_valley',heightProfile:'flower-grade'});
 strip('station-front-steps','station-veranda',[[1090,635,1090,677,0],[1160,634,1160,678,0],[1170,627,1195,648,.20],[1210,615,1230,637,.35],[1250,614,1270,637,.35]],{kind:'stairs',gateId:'path_station'});
@@ -130,7 +136,7 @@ const portals=[
  {id:'peninsula',label:'八正道半島',routeId:'station-peninsula-link',point:{x:1010*SCALE,y:780*SCALE,height:0},arrival:{x:1100*SCALE,y:715*SCALE,height:0},available:true},
 ];
 const services=[{id:'city',label:'小貓的心靈城池',routeId:'city-service-walk',pathId:'city-service-walk',point:{x:1115*SCALE,y:260*SCALE,height:2},labelPoint:{x:1132*SCALE,y:240*SCALE,height:2.35},arrival:{x:1090*SCALE,y:278*SCALE,height:1.60},alwaysLabel:true,interactionSurfaceIds:['fountain-public-plaza','palace-full-width-stairs'],available:true}];
-const data={version:'peninsula-journey-1',width:2455,height:1001.25,artworkWidth:1964,artworkHeight:801,sourceScale:SCALE,projection:{origin:{x:836,y:470.5},pixelsPerWorldUnit:24,pitch:Math.PI/4},footRadius:.20,speed:5.6,entryPixel:{x:650*SCALE,y:675*SCALE,height:0},routes,surfaces,solids,heightProfiles,profileAxes:{},landmarks,portals,services,publicPrecincts:['dependent_origination_court'],arches:bridges.map(b=>({id:b.id,kind:'painted-arched-deck'})),lakePolygon:poly([[210,270],[310,240],[460,236],[700,238],[870,235],[870,300],[935,350],[975,400],[950,450],[975,490],[895,530],[755,570],[630,570],[500,565],[400,560],[375,520],[330,480],[270,445],[215,410],[180,370],[150,325]]).map(([x,y])=>[x,y]),notes:{art:'Purpose-edited wide painted roads; no invisible centre corridor grants support.',court:'Public west stair joins the broad western shore road. Ruined arch passage is removed.',service:'City is a public service access, not a book or canonical teaching relation.',peninsula:'The station apron follows existing supported foreground paving to the lower-edge peninsula exit; no floor was added.'}};
+const data={version:'continuous-painted-1',width:2455,height:1001.25,artworkWidth:1964,artworkHeight:801,sourceScale:SCALE,projection:{origin:{x:836,y:470.5},pixelsPerWorldUnit:24,pitch:Math.PI/4},footRadius:.20,speed:5.6,entryPixel:{x:650*SCALE,y:675*SCALE,height:0},routes,surfaces,solids,heightProfiles,profileAxes:{},landmarks,portals,services,publicPrecincts:['dependent_origination_court'],arches:bridges.map(b=>({id:b.id,kind:'painted-flat-wooden-deck',nativeDepth:46,handrails:false})),lakePolygon:poly([[210,270],[310,240],[460,236],[700,238],[870,235],[870,300],[935,350],[975,400],[950,450],[975,490],[895,530],[755,570],[630,570],[500,565],[400,560],[375,520],[330,480],[270,445],[215,410],[180,370],[150,325]]).map(([x,y])=>[x,y]),notes:{art:'The approved map stays unchanged; nine separately registered wooden-deck and landing patches provide the widened north route. No invisible centre corridor grants support.',court:'Public west stair joins the broad western shore road. Ruined arch passage is removed.',service:'City is a public service access, not a book or canonical teaching relation.',peninsula:'The station apron follows existing supported foreground paving to the lower-edge peninsula exit; no floor was added.'}};
 function freeze(v){if(v&&typeof v==='object'&&!Object.isFrozen(v)){Object.freeze(v);for(const c of Object.values(v))freeze(c);}return v;}
 export const WISDOM_GEOGRAPHY=freeze(data);
 export const WISDOM_SCENE=Object.freeze({version:data.version,width:data.width,height:data.height,artworkWidth:data.artworkWidth,artworkHeight:data.artworkHeight,sourceScale:data.sourceScale,projection:data.projection,footRadius:data.footRadius,speed:data.speed});

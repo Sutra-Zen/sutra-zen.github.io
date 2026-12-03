@@ -36,7 +36,8 @@ export function regionForBook(bookId) {
 
 export function getRegionURL(id, options = {}) {
   if (!known(id)) throw new TypeError('Unknown painted region.');
-  const url = new URL('./'+id+'/?v=northern-sea-row-2',import.meta.url);
+  const url = new URL('./continuous/?v=continuous-world-1',import.meta.url);
+  url.searchParams.set('region',id);
   if (definitions[id].landmarks.some(m => m.id === options.landmark)) url.searchParams.set('landmark',options.landmark);
   if (definitions[id].neighbours.includes(options.entry)) {
     url.searchParams.set('entry',options.entry);

@@ -1,0 +1,51 @@
+{
+  "result": "pass",
+  "cpu": {
+    "checks": 11,
+    "sourceStable": true,
+    "protectedFiles": 311,
+    "solidCentres": 145,
+    "primarySteps": 9773
+  },
+  "browser": [
+    {
+      "scope": "browser-final",
+      "checks": 47,
+      "sourceStable": true,
+      "errors": 0,
+      "httpErrors": 0,
+      "sourceDelta": []
+    },
+    {
+      "scope": "browser-retouch",
+      "checks": 17,
+      "sourceStable": true,
+      "errors": 0,
+      "httpErrors": 0,
+      "sourceDelta": [
+        "game25D/region-scene.js",
+        "game25D/continuous/artwork.js",
+        "game25D/continuous/continuous.js",
+        "game25D/continuous/legacy-entry.js",
+        "game25D/continuous/assets/stone-sea-link.png",
+        "game25D/continuous/assets/wood-sea-link.png"
+      ]
+    },
+    {
+      "scope": "browser-corner",
+      "checks": 7,
+      "sourceStable": true,
+      "errors": 0,
+      "httpErrors": 0,
+      "sourceDelta": [
+        "game25D/continuous/artwork.js"
+      ]
+    }
+  ],
+  "unresolvedFunctionalOrVisibilityBlockers": [],
+  "limitations": [
+    "Local viewport/CDP touch emulation does not establish physical iPhone/iPad Safari or installed-PWA behavior.",
+    "The atlas retains modular native paintings and repeated distant/coastal decoration; it is not claimed to be a single newly painted native9280x4080 image or a pixel-identical edge stitch."
+  ],
+  "notice": "47 frozen functional cases,17 retouch checks and7 final corner checks are separately scoped snapshots, not71 distinct player scenarios. Initial source-drift/preparation/art findings are retained."
+}

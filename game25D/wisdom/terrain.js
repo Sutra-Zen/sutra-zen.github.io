@@ -1,4 +1,4 @@
-import {WISDOM_GEOGRAPHY,WISDOM_SCENE} from './geography.js?v=peninsula-journey-1';
+import {WISDOM_GEOGRAPHY,WISDOM_SCENE} from './geography.js?v=continuous-world-1';
 import {createFloorGeometry,insidePolygon} from './floor-geometry.js?v=wide-paths-1';
 export {WISDOM_GEOGRAPHY,WISDOM_SCENE};
 const G=WISDOM_GEOGRAPHY,geometry=createFloorGeometry(G),{base,surfaces,solids,physicalAt,heightAt,project,pixelToWorld,pixelAtHeight,foot}=geometry,EPS=1e-8;

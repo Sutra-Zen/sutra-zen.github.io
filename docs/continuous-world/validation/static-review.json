@@ -1,0 +1,25 @@
+{
+  "result": "pass",
+  "checks": {
+    "protectedApplicationSourcesUnchanged": true,
+    "originalMandatoryDelegateExact": true,
+    "originalExplicitBookLaunchPresent": true,
+    "controllerNoDirectProgressWrites": true,
+    "boatNoWakeGeometry": true,
+    "coastalRoad9_2Taper5": true
+  },
+  "protectedChangedPaths": [],
+  "sourceSHA256": {
+    "game25D/continuous/continuous.js": "d09b2a3977cfc42496346cf21a6170e6b947e47afd041e42008f8d904138fbb1",
+    "game25D/continuous/terrain.js": "f467abedcd918b5f2ee79a5b141b3a94a8cf2a1f19d7ea76425b14b46c479e00",
+    "game25D/continuous/navigation.js": "5721ddebe1010f44cb8b0ee4963592d98d569b41e9b09ed3dc7130a30ec0eebc",
+    "game25D/continuous/artwork.js": "cb4600b04a7edbb8d782e5f7673f5545646c305531c0da03938e3d513a78dd51",
+    "game25D/continuous/entry.js": "ed735dc524612927fce3dc459ba8f7781c71689e9829a27fdea68c9001537ffa",
+    "game25D/regions.js": "0a37a426b067bb95e7c566840bdfe64b142f1032bfa4a6e6e258fc3d5c2d26df",
+    "game25D/region-scene.js": "3631c1d6a5c467938ab982fa16b0b847d4b6308bddc545e460fa114522f307ee",
+    "game25D/fjord/sailing-terrain.js": "288d0d317fb417c27405a12bd90f932304b42bf96934e2deb46ef336624779b4",
+    "game25D/northsea/boat-model.js": "55fb84c229638e21592618f24c510aeaf98a8034dc63631cfc0cab297717f88e",
+    "game25D/northsea/traveller.js": "e8edf9db9703a4e25efa665c72870fd6a6af9ad3b327c02ff50328ae1df79db9"
+  },
+  "limits": "Independent read-only static review and separate CPU migration fixtures; no browser/device/production interaction assertion."
+}

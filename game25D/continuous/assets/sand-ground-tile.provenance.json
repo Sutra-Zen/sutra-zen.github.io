@@ -1,0 +1,38 @@
+{
+  "dateUTC": "2026-12-03",
+  "tool": "image_gen.imagegen",
+  "operation": "New native square generated material texture, no image reference submitted. Palette visually reviewed against existing sandsea painting before generation. Native PNG copied byte-for-byte; no cropping, resizing, upscaling or manual image editing.",
+  "asset": "Warm golden/orange wind-ripple desert ground tile, sand-only continuous-world terrain filler",
+  "generatedOriginal": "/workspace/generated_images/exec-c386cb65-7293-4874-9bcb-f03b4c04bf22.png",
+  "generatedOriginalRetained": true,
+  "runtimeAsset": "game25D/continuous/assets/sand-ground-tile.png",
+  "nativeSize": [
+    1254,
+    1254
+  ],
+  "mode": "RGB",
+  "bytes": 2959801,
+  "sha256": "66d68fd11d6557d1a01b8620e3bd8fa09d9289f995558b056a0a644cb4a80535",
+  "prompt": {
+    "path": "game25D/continuous/assets/sand-ground-tile.prompt.txt",
+    "sha256": "c7f28b929d25431e1190a5187197aa3b5557d900f27c5df4ac7ac2ba6ebfd6d7"
+  },
+  "paletteReferenceViewed": {
+    "path": "game25D/sandsea/assets/sand-sea-region.png",
+    "sha256": "164bd2b81cb61c4deb2a1852655bb174459b3dfdc817d17bf25c5ac894b03fa2",
+    "submittedAsReference": false
+  },
+  "visualReview": {
+    "result": "pass",
+    "observations": [
+      "Only hand-painted golden-orange sand, small granules and soft fine wind ripples; no trees, rocks, paths, horizons, sky, objects, UI or transparent gaps.",
+      "Native1254×1254 RGB confirmed; original retained.",
+      "Square edge-to-edge diffuse warm light, no central scene or vignette."
+    ],
+    "limits": [
+      "Intended repeating material tile; visual source review does not establish a mathematically identical opposite-edge seam. No claim that every edge pixel matches.",
+      "Browser/GPU integration is root QA responsibility."
+    ]
+  },
+  "publishedByThisAgent": false
+}

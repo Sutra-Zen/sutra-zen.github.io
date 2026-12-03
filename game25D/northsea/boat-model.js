@@ -46,19 +46,13 @@ export function createNorthseaBoatModel(THREE,{kitten}={}){
  const rider=kitten.clone(true);rider.name='approved dot-eyed kitten boat passenger';rider.position.set(0,.44,-.22);rider.rotation.set(0,0,0);rider.scale.setScalar(.48);rider.visible=true;
  const oldContact=rider.getObjectByName('running-kitten-contact-shadow');if(oldContact)oldContact.visible=false;
  body.add(rider);
- // A restrained, translucent wake sits on the sea surface behind the stern.
- const wake=new THREE.Group();wake.name='short boat wake';root.add(wake);
- const wakeMaterial=new THREE.MeshBasicMaterial({color:'#e1f7e9',transparent:true,opacity:.22,depthWrite:false,toneMapped:false,side:THREE.DoubleSide});
- for(const side of [-1,1]){
-  const curve=new THREE.CatmullRomCurve3([new THREE.Vector3(side*.43,.012,-1.61),new THREE.Vector3(side*.69,.012,-2.04),new THREE.Vector3(side*1.02,.012,-2.64)]);
-  const mesh=new THREE.Mesh(new THREE.TubeGeometry(curve,12,.025,4,false),wakeMaterial);mesh.name='subtle wake edge';wake.add(mesh);
- }
+ // The user prefers a clean silhouette: no trailing wake lines or water geometry.
  root.traverse(node=>{if(node.isMesh){node.castShadow=false;node.receiveShadow=false;}});
  root.updateWorldMatrix(true,true);
  const bounds=new THREE.Box3().setFromObject(root),bodyBounds=new THREE.Box3().setFromObject(body),bodySize=bodyBounds.getSize(new THREE.Vector3());
  let elapsed=0,lastYaw=0,moving=false,reducedMotion=false;
  function update({position,yaw=lastYaw,moving:nextMoving=false,dt=0,reducedMotion:reduced=false,paused=false}={}){
-  const before={x:root.position.x,y:root.position.y,z:root.position.z,yaw:root.rotation.y,bob:body.position.y,roll:body.rotation.z,pitch:body.rotation.x,wake:wake.visible,opacity:wakeMaterial.opacity};
+  const before={x:root.position.x,y:root.position.y,z:root.position.z,yaw:root.rotation.y,bob:body.position.y,roll:body.rotation.z,pitch:body.rotation.x};
   if(position)root.position.set(position.x,position.y??0,position.z);
   if(Number.isFinite(yaw)){root.rotation.y=yaw;lastYaw=yaw;}
   reducedMotion=Boolean(reduced);moving=Boolean(nextMoving);
@@ -66,13 +60,11 @@ export function createNorthseaBoatModel(THREE,{kitten}={}){
   body.position.y=reducedMotion?0:Math.sin(elapsed*2.05)*.018;
   body.rotation.z=reducedMotion?0:Math.sin(elapsed*1.55)*.009;
   body.rotation.x=reducedMotion?0:Math.sin(elapsed*1.81)*.007;
-  wake.visible=moving&&!reducedMotion;
-  wakeMaterial.opacity=.16+Math.sin(elapsed*3.1)*.035;
-  return before.x!==root.position.x||before.y!==root.position.y||before.z!==root.position.z||before.yaw!==root.rotation.y||before.bob!==body.position.y||before.roll!==body.rotation.z||before.pitch!==body.rotation.x||before.wake!==wake.visible||before.opacity!==wakeMaterial.opacity;
+  return before.x!==root.position.x||before.y!==root.position.y||before.z!==root.position.z||before.yaw!==root.rotation.y||before.bob!==body.position.y||before.roll!==body.rotation.z||before.pitch!==body.rotation.x;
  }
  function inspect(){
   root.updateWorldMatrix(true,true);const forward=new THREE.Vector3(0,0,1).applyQuaternion(root.quaternion);
-  return{kind:'solid Three.js wooden boat',bowAxis:'+Z',yaw:root.rotation.y,forward:forward.toArray(),position:root.position.toArray(),moving,reducedMotion,bob:body.position.y,roll:body.rotation.z,passenger:{approvedKittenClone:true,scale:.48,sharedGeometryAndMaterials:true},localBounds:{min:bounds.min.toArray(),max:bounds.max.toArray()},bodySize:bodySize.toArray(),sprite:false,negativeScale:false};
+  return{kind:'solid Three.js wooden boat',bowAxis:'+Z',yaw:root.rotation.y,forward:forward.toArray(),position:root.position.toArray(),moving,reducedMotion,bob:body.position.y,roll:body.rotation.z,passenger:{approvedKittenClone:true,scale:.48,sharedGeometryAndMaterials:true},localBounds:{min:bounds.min.toArray(),max:bounds.max.toArray()},bodySize:bodySize.toArray(),sprite:false,negativeScale:false,wake:false};
  }
- return{root,body,wake,rider,update,inspect};
+ return{root,body,rider,update,inspect};
 }

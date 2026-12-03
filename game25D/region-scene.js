@@ -8,7 +8,7 @@ import {TRAIN_SCENE_IDS} from '../play/opening/data.js?v=joy-walk-game-1';
 import {storyStore} from '../play/story/store.js?v=joy-walk-game-1';
 import {getLiveWorldProgress} from './world/progression.js?v=painted-world-1';
 import {createWisdomNavigation} from './wisdom/navigation.js?v=wisdom-traversal-2';
-import {createWaterShimmer} from './water-shimmer.js?v=northern-sea-row-2';
+import {createWaterShimmer} from './water-shimmer.js?v=continuous-world-1';
 import {createAmbientDrift} from './ambient-drift.js?v=peninsula-journey-1';
 import {createRegionFerry} from './ferry-ride.js?v=peninsula-journey-1';
 import {getArrivalRegionYaw,getSavedRegionYaw} from './arrival-facing.js?v=region-continuity-1';
@@ -103,7 +103,7 @@ function updateView(){
  world.style.transform='translate('+view.x+'px,'+view.y+'px) scale('+view.scale+')';
  traveller?.setDisplayScale(view.scale);controlLayout.update();placeLabels();
 }
-function placeActor(){const p=ferry?.active?projection.project(position):traveller.getProjectedFoot();actor.style.transform='translate('+p.x+'px,'+p.y+'px)';const actorDepth=position.z*projection.cos+position.y*projection.sin;for(const o of occluders){const foot=terrain.pixelToWorld(o.foot,o.height??0),depth=foot.z*projection.cos+foot.y*projection.sin;const front=actorDepth<depth;o.element.hidden=!front;o.element.dataset.depth=front?'front':'back';}for(const d of decorations)d.element.style.zIndex=actorDepth<d.depth?'4':'1';}
+function placeActor(){const p=ferry?.active?projection.project(position):traveller.getProjectedFoot();actor.style.transform='translate('+p.x+'px,'+p.y+'px)';const actorDepth=position.z*projection.cos+position.y*projection.sin;for(const o of occluders){const foot=terrain.pixelToWorld(o.foot,o.height??0),depth=foot.z*projection.cos+foot.y*projection.sin;const front=actorDepth<depth;o.element.hidden=!front;o.element.dataset.depth=front?'front':'back';}for(const d of decorations)d.element.style.zIndex=actorDepth<d.depth?'4':'1';artwork?.update?.(context({view:{...view},modal:modalOpen(),now:performance.now()}));}
 function labelPoint(id){const a=regionAccess(id),custom=entity(id)?.kind==='service'&&finitePoint(a?.labelPoint),p=projection.project(custom?a.labelPoint:pointFor(id));return {...p,y:p.y-(custom?12:isPortal(id)?110/Math.max(view.scale,.1):12)};}
 function placeLabels(){
  if(!labels.size||stage.clientWidth<=0||stage.clientHeight<=0)return;
@@ -282,7 +282,7 @@ async function start(){
  let restored=null,positionLayoutChanged=false;try{restored=JSON.parse(localStorage.getItem(POSITION_KEY)||'null');}catch{}
  if(POSITION_LAYOUT&&restored&&restored.layoutVersion!==POSITION_LAYOUT){positionLayoutChanged=true;restored=typeof config.migratePosition==='function'?config.migratePosition(restored,context()):null;}
  if(arrival?.point&&Number.isFinite(arrival.point.x)&&Number.isFinite(arrival.point.z)){
-  const p=arrival.point;if(terrain.isWalkable(p.x,p.z,C.footRadius)){Object.assign(position,{x:p.x,z:p.z,y:terrain.heightAt(p.x,p.z)});initialYaw=getArrivalRegionYaw(terrain.portalAccess(params.get('entry')),position);autoOnReady=arrival.autoNext===true;arrivedViaPortal=true;}else Object.assign(position,terrain.entry);
+  const p=arrival.point;if(terrain.isWalkable(p.x,p.z,C.footRadius)){Object.assign(position,{x:p.x,z:p.z,y:terrain.heightAt(p.x,p.z)});initialYaw=Number.isFinite(arrival.yaw)?arrival.yaw:getArrivalRegionYaw(terrain.portalAccess(params.get('entry')),position);autoOnReady=arrival.autoNext===true;arrivedViaPortal=true;}else Object.assign(position,terrain.entry);
   if(arrival.selected&&entity(arrival.selected))selected=arrival.selected;
  }else if(restored?.version===1&&Number.isFinite(restored.x)&&Number.isFinite(restored.z)&&terrain.isWalkable(restored.x,restored.z,C.footRadius)){Object.assign(position,{x:restored.x,z:restored.z,y:terrain.heightAt(restored.x,restored.z)});initialYaw=getSavedRegionYaw(restored);}
  // Optional existing atlas actors are scenic only: no new story/progress state.
@@ -297,7 +297,7 @@ async function start(){
  traveller=(config.createTraveller||createPaintedTraveller)(THREE,{host:actor,projection,heightAt:(x,z)=>terrain.heightAt(x,z)??position.y,initialPosition:position,initialYaw,phone:innerWidth<650,maxPixelRatio:2},{terrain,scene:C});traveller.element.addEventListener('webglcontextlost',e=>{e.preventDefault();if(!disposed)fail('小貓暫時無法顯示，請重新載入。');});
  view.scale=defaultScale();updateView();updatePlace();updateDecorations();placeActor();placeLabels();const now=performance.now();traveller.update({position,distance:0,moving:false,dt:0,now,displayScale:view.scale});traveller.render(now);ready=true;updateAutoButton();loading.hidden=true;document.body.dataset[config.stateAttribute]='ready';
  if(positionLayoutChanged)savePosition();
- if(arrivedViaPortal){savePosition();try{const url=new URL(location.href);url.searchParams.delete('entry');url.searchParams.delete('auto');history.replaceState(history.state,'',url.href);}catch{}}
+ if(arrivedViaPortal){savePosition();try{const url=new URL(location.href);for(const key of ['entry','auto',...(config.consumeArrivalParams||[])])if(typeof key==='string')url.searchParams.delete(key);history.replaceState(history.state,'',url.href);}catch{}}
  config.onRegionVisit?.(progress);stage.focus({preventScroll:true});
  window[config.apiName]=Object.freeze({getState:()=>({version:config.version,ready,moving,blocked,totalDistance,position:{...position},projectedFoot:projection.project(position),view:{...view},uiLayout:controlLayout.inspect(),selected,currentBookId:progress.currentBookId,currentLandmarkId:progress.currentLandmarkId,completedIds:progress.completedIds,joystick:joystick.getVector(),actor:traveller.inspect(),ferry:ferry?.getState()??null,artwork:artwork?.inspect?.()??null,water:waterEffects?.inspect()??null,ambient:ambientEffects?.inspect()??null,movementSpeed:movementSpeed(),surface:terrain.sample(position.x,position.z,{radius:C.footRadius}),terrain:terrain.inspect(),occluders:occluders.map(o=>({id:o.id,foot:o.foot,depth:o.element.dataset.depth})),overviewOpen:overview.open,autoRoute,autoWalk:{active:Boolean(autoWalk),planning:autoPlanning,target:autoWalk?.target??null,index:autoWalk?.index??0,waypoints:autoWalk?.waypoints.length??0},landmarks:WISDOM_LANDMARKS.map(m=>({...m,access:logicalAccess(m.id),point:pointFor(m.id),pixel:projection.project(pointFor(m.id))})),portals:portals.map(p=>({...p,access:logicalAccess(p.id),point:pointFor(p.id)}))}),openOverview});
  let lastSave=0,lastControlLayout=0;

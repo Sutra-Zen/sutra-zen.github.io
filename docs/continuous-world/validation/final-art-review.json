@@ -1,0 +1,274 @@
+{
+  "date": "2026-12-03T10:43:16.529919+00:00",
+  "reviewer": "/root/continuous_seam_art",
+  "result": "pass-for-reviewed-first-version-art-scope",
+  "mode": "Read-only independent review of actual QA PNG files. No reviewer-owned browser/GPU, runtime code edits or physical-device tests.",
+  "frozenQAContext": {
+    "report": "/workspace/artifacts/sutrazen-continuous-qa/browser-final/report.json",
+    "sha256": "8c38cb7677bbd137a8cc0ab3f4db367382d73b9e3bd0410df6a3093399fc21ca",
+    "result": "pass",
+    "sourceStable": true,
+    "functionalCases": 47,
+    "note": "47 source-stable functional cases passing does not erase the separately observed visual findings below."
+  },
+  "frozenReviewedScreens": [
+    {
+      "name": "seam-fjord-sandsea-center",
+      "path": "/workspace/artifacts/sutrazen-continuous-qa/browser-final/seam-fjord-sandsea-center.png",
+      "sha256": "82688653ae96bb56d47b669431b01ef506f317ef5b328938e981d62e4cbb890b",
+      "viewedNative": true
+    },
+    {
+      "name": "seam-fjord-sandsea-shoulder--1",
+      "path": "/workspace/artifacts/sutrazen-continuous-qa/browser-final/seam-fjord-sandsea-shoulder--1.png",
+      "sha256": "6c8daca19f71d147c2b43929d65df45482d71685ae93ba46b913955b4dc6c2d3",
+      "viewedNative": true
+    },
+    {
+      "name": "seam-fjord-sandsea-shoulder-1",
+      "path": "/workspace/artifacts/sutrazen-continuous-qa/browser-final/seam-fjord-sandsea-shoulder-1.png",
+      "sha256": "2082521632edb3985e6e56903c70699845362657be10934703821e7cb6ad98a8",
+      "viewedNative": true
+    },
+    {
+      "name": "seam-sandsea-effort-center",
+      "path": "/workspace/artifacts/sutrazen-continuous-qa/browser-final/seam-sandsea-effort-center.png",
+      "sha256": "68ac9f68cb637d5ebe12a36c628032a92f60618b987650828d49dca8caf77dea",
+      "viewedNative": true
+    },
+    {
+      "name": "seam-sandsea-effort-shoulder--1",
+      "path": "/workspace/artifacts/sutrazen-continuous-qa/browser-final/seam-sandsea-effort-shoulder--1.png",
+      "sha256": "fbac8ac974499989107d9908796584c31eaacaacff4062f35e45d5a4a81c18b4",
+      "viewedNative": true
+    },
+    {
+      "name": "seam-sandsea-effort-shoulder-1",
+      "path": "/workspace/artifacts/sutrazen-continuous-qa/browser-final/seam-sandsea-effort-shoulder-1.png",
+      "sha256": "1c98966e9f19841820d4887cfc5ebc84b632abad9a756210771e21c3cf1b8e02",
+      "viewedNative": true
+    },
+    {
+      "name": "seam-effort-bamboo-center",
+      "path": "/workspace/artifacts/sutrazen-continuous-qa/browser-final/seam-effort-bamboo-center.png",
+      "sha256": "fdc7d32f4ab591a82b061f66e9703b810ece353f8b349fae2ec0146d7ee5880b",
+      "viewedNative": true
+    },
+    {
+      "name": "seam-effort-bamboo-shoulder--1",
+      "path": "/workspace/artifacts/sutrazen-continuous-qa/browser-final/seam-effort-bamboo-shoulder--1.png",
+      "sha256": "1eb5fdb978d494212348f32b95b8d014c4d4039f546771a89d6d6a370983c7ca",
+      "viewedNative": true
+    },
+    {
+      "name": "seam-effort-bamboo-shoulder-1",
+      "path": "/workspace/artifacts/sutrazen-continuous-qa/browser-final/seam-effort-bamboo-shoulder-1.png",
+      "sha256": "43c84c62418969574ffa3c989c356ce30bb9ead5c0b91e2ef6f321b436c28fcb",
+      "viewedNative": true
+    },
+    {
+      "name": "seam-bamboo-wisdom-center",
+      "path": "/workspace/artifacts/sutrazen-continuous-qa/browser-final/seam-bamboo-wisdom-center.png",
+      "sha256": "64088f64b93a896c55d04af86d85e2ac1a81a2ae518d1cc17bbac41b63b5dd0d",
+      "viewedNative": true
+    },
+    {
+      "name": "seam-bamboo-wisdom-shoulder--1",
+      "path": "/workspace/artifacts/sutrazen-continuous-qa/browser-final/seam-bamboo-wisdom-shoulder--1.png",
+      "sha256": "e6206e65826b707ee3567488c77fe8d0db859c7cab7767884dcfc0878d901d00",
+      "viewedNative": true
+    },
+    {
+      "name": "seam-bamboo-wisdom-shoulder-1",
+      "path": "/workspace/artifacts/sutrazen-continuous-qa/browser-final/seam-bamboo-wisdom-shoulder-1.png",
+      "sha256": "ae7bdb5a05460e4f2e7b85525da08dd72c85e8a5be7dfb874bbd426132555e7b",
+      "viewedNative": true
+    },
+    {
+      "name": "seam-effort-bamboo",
+      "path": "/workspace/artifacts/sutrazen-continuous-qa/browser-final/seam-effort-bamboo.png",
+      "sha256": "5a595ecf1620d17371440f57772b5b10521fceab9cca9e4a5424e02e50def2c1",
+      "viewedNative": true
+    },
+    {
+      "name": "seam-wisdom-peninsula",
+      "path": "/workspace/artifacts/sutrazen-continuous-qa/browser-final/seam-wisdom-peninsula.png",
+      "sha256": "85f481e7cd0912c7994322ee1f7cee59570e94393f923f7bd61ad61352726714",
+      "viewedNative": true
+    },
+    {
+      "name": "seam-effort-peninsula",
+      "path": "/workspace/artifacts/sutrazen-continuous-qa/browser-final/seam-effort-peninsula.png",
+      "sha256": "f54392bb52356ae655aaab4365ea45622c93da822fcd8c0c45478be8e272b3ef",
+      "viewedNative": true
+    },
+    {
+      "name": "seam-fjord-peninsula",
+      "path": "/workspace/artifacts/sutrazen-continuous-qa/browser-final/seam-fjord-peninsula.png",
+      "sha256": "e44a44579105788788f15f4d10a9ba8eacc213aa126f3002b54310d260fcf9c6",
+      "viewedNative": true
+    },
+    {
+      "name": "auto-seven-factors",
+      "path": "/workspace/artifacts/sutrazen-continuous-qa/browser-final/auto-seven-factors.png",
+      "sha256": "a2fda86c13f164a64668878401117534eae733a5da189bb5bcccdfa9ce35e739",
+      "viewedNative": true
+    },
+    {
+      "name": "auto-five-roots-powers",
+      "path": "/workspace/artifacts/sutrazen-continuous-qa/browser-final/auto-five-roots-powers.png",
+      "sha256": "92ce0fdc671ca91f19e623ebd95e37cefabb657c74d0649e412e6e2423936ef1",
+      "viewedNative": true
+    },
+    {
+      "name": "phone-boat",
+      "path": "/workspace/artifacts/sutrazen-continuous-qa/browser-final/phone-boat.png",
+      "sha256": "772c8e28478594d50d473103846896b03ef748c282e840dca6f54e65cd9029c0",
+      "viewedNative": true
+    },
+    {
+      "name": "faith-ferry-manual-land",
+      "path": "/workspace/artifacts/sutrazen-continuous-qa/browser-final/faith-ferry-manual-land.png",
+      "sha256": "8921a471c16347aa14d1b377bf7c06846e93c7b4eda2fca97bb05da0ebab034c",
+      "viewedNative": true
+    },
+    {
+      "name": "harbor-manual-land",
+      "path": "/workspace/artifacts/sutrazen-continuous-qa/browser-final/harbor-manual-land.png",
+      "sha256": "a674aaf579a385bb4b1bbe47a6275fb6c9312cb1bbac26b164a316ea2773853a",
+      "viewedNative": true
+    },
+    {
+      "name": "faith-ferry-manual-board",
+      "path": "/workspace/artifacts/sutrazen-continuous-qa/browser-final/faith-ferry-manual-board.png",
+      "sha256": "1e05eeb23f8d8da765fd96a33ee5f4254066b6df6cc01331c747aef0e7991ba0",
+      "viewedNative": true
+    },
+    {
+      "name": "harbor-manual-board",
+      "path": "/workspace/artifacts/sutrazen-continuous-qa/browser-final/harbor-manual-board.png",
+      "sha256": "abe0420e502c3f10ff76e2a7882ba1013bb9f711799c59a9c13df89e4e64832e",
+      "viewedNative": true
+    },
+    {
+      "name": "cold-wisdom-ipad",
+      "path": "/workspace/artifacts/sutrazen-continuous-qa/browser-final/cold-wisdom-ipad.png",
+      "sha256": "57396061f4850fd708607549654572c26cce0ae8bfe3920ecaa9d853d3a95c82",
+      "viewedNative": true
+    },
+    {
+      "name": "bridges-middle",
+      "path": "/workspace/artifacts/sutrazen-continuous-qa/browser-final/bridges-middle.png",
+      "sha256": "ed943d6eac099a4875fe255edabb0590a38a3f334037e6092f13373921844f7b",
+      "viewedNative": true
+    },
+    {
+      "name": "seam-peninsula-ethics-concentration",
+      "path": "/workspace/artifacts/sutrazen-continuous-qa/browser-final/seam-peninsula-ethics-concentration.png",
+      "sha256": "53581d3cde473c65ad2469322716b251f1f10fb6ca43357e423117279b00ed56",
+      "viewedNative": true
+    }
+  ],
+  "representativeRegionCoverage": {
+    "wisdom": [
+      "cold-wisdom-ipad",
+      "bridges-middle"
+    ],
+    "bamboo": [
+      "seam-effort-bamboo",
+      "seam-bamboo-wisdom-center"
+    ],
+    "effort": [
+      "seam-sandsea-effort-center",
+      "seam-effort-bamboo-center"
+    ],
+    "sandsea": [
+      "seam-fjord-sandsea-center",
+      "seam-sandsea-effort-center"
+    ],
+    "fjord": [
+      "faith-ferry-manual-board",
+      "faith-ferry-manual-land",
+      "harbor-manual-board",
+      "harbor-manual-land"
+    ],
+    "peninsula": [
+      "seam-peninsula-ethics-concentration"
+    ],
+    "northsea": [
+      "auto-five-roots-powers",
+      "auto-seven-factors",
+      "phone-boat"
+    ]
+  },
+  "resolvedEarlierFindings": [
+    "Initial floating rectangular mainland paintings now have connected organic ground and native shore context.",
+    "Pink northern sunset sky replaced by top-down snow ground in actual overview.",
+    "Oversized leaf-carpet underpaint corrected to fine ground texture.",
+    "Generic flat ochre bamboo/wisdom strip replaced by contextual bamboo/flower-garden stone avenue.",
+    "Double parallel peninsula road/verge bands replaced by one clear avenue."
+  ],
+  "remainingFirstVersionDifferences": [
+    "Meadow extensions are flatter than original landmark compositions.",
+    "Repeated coastal decorations and faint snow fragment joins remain recognizable in some backgrounds.",
+    "New long peninsula paving slabs differ in scale from original small bridge slabs.",
+    "Some southern endpoint andL-corner paving joins remain geometrically regular or softly distinguishable from retained original painting."
+  ],
+  "findings": [
+    {
+      "id": "obsolete-bamboo-cane",
+      "status": "resolved-in-reviewed-retouch",
+      "severity": "visual blocker: kitten fully hidden at legal endpoint",
+      "evidence": "frozen-art-findings.json",
+      "plannedFix": "Root omit only west-exit-front-bamboo-cane in continuous compositor; standalone preserved.",
+      "resolutionEvidence": "first-retouch-art-review.json: bamboo-entry-cat-visible plus centre/shoulders"
+    },
+    {
+      "id": "southern-dirt-ribbons",
+      "status": "resolved-in-reviewed-retouch",
+      "severity": "integration-art followup: flat dirt strips floating over sea without construction/shore support",
+      "evidence": "frozen-southern-links-art-review.json",
+      "plannedFix": "Native vertical timber boardwalk/rock causeway and horizontal coastal art, with real support context; no original physical centreline change.",
+      "resolutionEvidence": "first-retouch-art-review.json: actual native wood/stone structure and full-centre/shoulder/endpoints; finalF overlap separately closed"
+    },
+    {
+      "id": "fjord-L-water-context-overwrites-paving",
+      "status": "resolved-in-reviewed-retouch",
+      "severity": "visual mismatch: walking kitten foot on blue water at supported road approach",
+      "evidence": "first-retouch-art-review.json",
+      "plannedFix": "Full road-only top cores for all threeF arms; no-water crop and projected round caps, no geometry changes.",
+      "resolutionEvidence": "final-corner-art-review.json: all seven actual source-stable F-only screenshots"
+    }
+  ],
+  "retouchReview": {
+    "firstRetouchReport": "first-retouch-art-review.json",
+    "firstRetouchScreensActuallyViewed": 18,
+    "finalCornerReport": "final-corner-art-review.json",
+    "finalCornerScreensActuallyViewed": 7,
+    "caneResolved": true,
+    "nativeSouthernConstructionContextResolved": true,
+    "newFCornerFinding": "resolved-by-final-seven-screens",
+    "qaContextsKeptSeparate": {
+      "frozenFunctionalCases": 47,
+      "firstRetouchCases": 17,
+      "finalFOnlyCases": 7
+    },
+    "note": "Case counts refer to separate QA source snapshots. They are not relabeled as one combined full-suite pass on latest source."
+  },
+  "claimsNotMade": [
+    "Pixel-perfect seamless full world or new single9K/4K painting.",
+    "Exhaustive review of every point on every island/landmark.",
+    "Independent runtime collision/touch/storage/story verification from still images.",
+    "Physical Safari, installed PWA or production-browser pass."
+  ],
+  "priorPhaseReports": [
+    "review-2.json",
+    "candidate-3-art-review.json",
+    "browser-frozen-art-review.json",
+    "frozen-art-findings.json",
+    "frozen-southern-links-art-review.json",
+    "first-retouch-art-review.json",
+    "final-corner-art-review.json"
+  ],
+  "unresolvedMaterialFindings": []
+}

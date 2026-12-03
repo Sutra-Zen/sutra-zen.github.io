@@ -1,0 +1,805 @@
+{
+  "result": "pass",
+  "scope": "Actual pure CPU mixed-terrain movement, docking, collision and navigation. No browser/renderer/device assertion.",
+  "checks": [
+    {
+      "name": "two automatic docks retain original dry boarding and enter true boat water",
+      "result": "pass"
+    },
+    {
+      "name": "32 directional authored dock/sea edges use the manual motion solver without snapping",
+      "result": "pass"
+    },
+    {
+      "name": "dry objects and shore margins remain blocked; no blanket water floor",
+      "result": "pass"
+    },
+    {
+      "name": "old dry landmark/portal points preserve their coordinates and book gates",
+      "result": "pass"
+    },
+    {
+      "name": "14 coast-to-port-to-north actual navigation plans traverse and return",
+      "result": "pass"
+    },
+    {
+      "name": "boat source contains no wake geometry or trailing white lines",
+      "result": "pass"
+    }
+  ],
+  "routes": [
+    {
+      "id": "faith-ferry-automatic-boarding",
+      "from": {
+        "x": 1248.75,
+        "y": 582.5000002451586,
+        "u": 1248.75,
+        "v": 582.5000002451586,
+        "height": 0.47499999877420684
+      },
+      "to": {
+        "x": 1230.625,
+        "y": 641.2500001225793,
+        "u": 1230.625,
+        "v": 641.2500001225793,
+        "height": 0.23749999938710342
+      },
+      "distance": 3.311638008139948
+    },
+    {
+      "id": "faith-ferry-automatic-boarding",
+      "from": {
+        "x": 1230.625,
+        "y": 641.2500001225793,
+        "u": 1230.625,
+        "v": 641.2500001225793,
+        "height": 0.23749999938710342
+      },
+      "to": {
+        "x": 1248.75,
+        "y": 582.5000002451586,
+        "u": 1248.75,
+        "v": 582.5000002451586,
+        "height": 0.47499999877420684
+      },
+      "distance": 3.311638008139948
+    },
+    {
+      "id": "faith-ferry-automatic-boarding",
+      "from": {
+        "x": 1230.625,
+        "y": 641.2500001225793,
+        "u": 1230.625,
+        "v": 641.2500001225793,
+        "height": 0.23749999938710342
+      },
+      "to": {
+        "x": 1212.5,
+        "y": 700,
+        "u": 1212.5,
+        "v": 700,
+        "height": 0
+      },
+      "distance": 3.311638008139948
+    },
+    {
+      "id": "faith-ferry-automatic-boarding",
+      "from": {
+        "x": 1212.5,
+        "y": 700,
+        "u": 1212.5,
+        "v": 700,
+        "height": 0
+      },
+      "to": {
+        "x": 1230.625,
+        "y": 641.2500001225793,
+        "u": 1230.625,
+        "v": 641.2500001225793,
+        "height": 0.23749999938710342
+      },
+      "distance": 3.311638008139948
+    },
+    {
+      "id": "harbor-automatic-boarding",
+      "from": {
+        "x": 731.25,
+        "y": 324.9999996127482,
+        "u": 731.25,
+        "v": 324.9999996127482,
+        "height": 0.2833333335915012
+      },
+      "to": {
+        "x": 731.25,
+        "y": 387.4999998063741,
+        "u": 731.25,
+        "v": 387.4999998063741,
+        "height": 0.1416666667957506
+      },
+      "distance": 3.5411811632937003
+    },
+    {
+      "id": "harbor-automatic-boarding",
+      "from": {
+        "x": 731.25,
+        "y": 387.4999998063741,
+        "u": 731.25,
+        "v": 387.4999998063741,
+        "height": 0.1416666667957506
+      },
+      "to": {
+        "x": 731.25,
+        "y": 324.9999996127482,
+        "u": 731.25,
+        "v": 324.9999996127482,
+        "height": 0.2833333335915012
+      },
+      "distance": 3.5411811632937003
+    },
+    {
+      "id": "harbor-automatic-boarding",
+      "from": {
+        "x": 731.25,
+        "y": 387.4999998063741,
+        "u": 731.25,
+        "v": 387.4999998063741,
+        "height": 0.1416666667957506
+      },
+      "to": {
+        "x": 731.25,
+        "y": 450,
+        "u": 731.25,
+        "v": 450,
+        "height": 0
+      },
+      "distance": 3.5411811632937003
+    },
+    {
+      "id": "harbor-automatic-boarding",
+      "from": {
+        "x": 731.25,
+        "y": 450,
+        "u": 731.25,
+        "v": 450,
+        "height": 0
+      },
+      "to": {
+        "x": 731.25,
+        "y": 387.4999998063741,
+        "u": 731.25,
+        "v": 387.4999998063741,
+        "height": 0.1416666667957506
+      },
+      "distance": 3.5411811632937003
+    },
+    {
+      "id": "fjord-safe-bay-lane",
+      "from": {
+        "x": 1212.5,
+        "y": 700,
+        "u": 1212.5,
+        "v": 700,
+        "height": 0
+      },
+      "to": {
+        "x": 1125,
+        "y": 700,
+        "u": 1125,
+        "v": 700,
+        "height": 0
+      },
+      "distance": 3.6458333333333335
+    },
+    {
+      "id": "fjord-safe-bay-lane",
+      "from": {
+        "x": 1125,
+        "y": 700,
+        "u": 1125,
+        "v": 700,
+        "height": 0
+      },
+      "to": {
+        "x": 1212.5,
+        "y": 700,
+        "u": 1212.5,
+        "v": 700,
+        "height": 0
+      },
+      "distance": 3.6458333333333335
+    },
+    {
+      "id": "fjord-safe-bay-lane",
+      "from": {
+        "x": 1125,
+        "y": 700,
+        "u": 1125,
+        "v": 700,
+        "height": 0
+      },
+      "to": {
+        "x": 1000,
+        "y": 675,
+        "u": 1000,
+        "v": 675,
+        "height": 0
+      },
+      "distance": 5.412658773652743
+    },
+    {
+      "id": "fjord-safe-bay-lane",
+      "from": {
+        "x": 1000,
+        "y": 675,
+        "u": 1000,
+        "v": 675,
+        "height": 0
+      },
+      "to": {
+        "x": 1125,
+        "y": 700,
+        "u": 1125,
+        "v": 700,
+        "height": 0
+      },
+      "distance": 5.412658773652743
+    },
+    {
+      "id": "fjord-safe-bay-lane",
+      "from": {
+        "x": 1000,
+        "y": 675,
+        "u": 1000,
+        "v": 675,
+        "height": 0
+      },
+      "to": {
+        "x": 1000,
+        "y": 562.5,
+        "u": 1000,
+        "v": 562.5,
+        "height": 0
+      },
+      "distance": 6.629126073623882
+    },
+    {
+      "id": "fjord-safe-bay-lane",
+      "from": {
+        "x": 1000,
+        "y": 562.5,
+        "u": 1000,
+        "v": 562.5,
+        "height": 0
+      },
+      "to": {
+        "x": 1000,
+        "y": 675,
+        "u": 1000,
+        "v": 675,
+        "height": 0
+      },
+      "distance": 6.629126073623882
+    },
+    {
+      "id": "fjord-safe-bay-lane",
+      "from": {
+        "x": 1000,
+        "y": 562.5,
+        "u": 1000,
+        "v": 562.5,
+        "height": 0
+      },
+      "to": {
+        "x": 925,
+        "y": 512.5,
+        "u": 925,
+        "v": 512.5,
+        "height": 0
+      },
+      "distance": 4.294901693351729
+    },
+    {
+      "id": "fjord-safe-bay-lane",
+      "from": {
+        "x": 925,
+        "y": 512.5,
+        "u": 925,
+        "v": 512.5,
+        "height": 0
+      },
+      "to": {
+        "x": 1000,
+        "y": 562.5,
+        "u": 1000,
+        "v": 562.5,
+        "height": 0
+      },
+      "distance": 4.294901693351729
+    },
+    {
+      "id": "fjord-safe-bay-lane",
+      "from": {
+        "x": 925,
+        "y": 512.5,
+        "u": 925,
+        "v": 512.5,
+        "height": 0
+      },
+      "to": {
+        "x": 812.5,
+        "y": 487.5,
+        "u": 812.5,
+        "v": 487.5,
+        "height": 0
+      },
+      "distance": 4.913531839612815
+    },
+    {
+      "id": "fjord-safe-bay-lane",
+      "from": {
+        "x": 812.5,
+        "y": 487.5,
+        "u": 812.5,
+        "v": 487.5,
+        "height": 0
+      },
+      "to": {
+        "x": 925,
+        "y": 512.5,
+        "u": 925,
+        "v": 512.5,
+        "height": 0
+      },
+      "distance": 4.913531839612815
+    },
+    {
+      "id": "fjord-safe-bay-lane",
+      "from": {
+        "x": 812.5,
+        "y": 487.5,
+        "u": 812.5,
+        "v": 487.5,
+        "height": 0
+      },
+      "to": {
+        "x": 731.25,
+        "y": 450,
+        "u": 731.25,
+        "v": 450,
+        "height": 0
+      },
+      "distance": 4.0427538271510475
+    },
+    {
+      "id": "fjord-safe-bay-lane",
+      "from": {
+        "x": 731.25,
+        "y": 450,
+        "u": 731.25,
+        "v": 450,
+        "height": 0
+      },
+      "to": {
+        "x": 812.5,
+        "y": 487.5,
+        "u": 812.5,
+        "v": 487.5,
+        "height": 0
+      },
+      "distance": 4.0427538271510475
+    },
+    {
+      "id": "fjord-northern-sea-lane",
+      "from": {
+        "x": 731.25,
+        "y": 450,
+        "u": 731.25,
+        "v": 450,
+        "height": 0
+      },
+      "to": {
+        "x": 812.5,
+        "y": 487.5,
+        "u": 812.5,
+        "v": 487.5,
+        "height": 0
+      },
+      "distance": 4.0427538271510475
+    },
+    {
+      "id": "fjord-northern-sea-lane",
+      "from": {
+        "x": 812.5,
+        "y": 487.5,
+        "u": 812.5,
+        "v": 487.5,
+        "height": 0
+      },
+      "to": {
+        "x": 731.25,
+        "y": 450,
+        "u": 731.25,
+        "v": 450,
+        "height": 0
+      },
+      "distance": 4.0427538271510475
+    },
+    {
+      "id": "fjord-northern-sea-lane",
+      "from": {
+        "x": 812.5,
+        "y": 487.5,
+        "u": 812.5,
+        "v": 487.5,
+        "height": 0
+      },
+      "to": {
+        "x": 937.5,
+        "y": 462.5,
+        "u": 937.5,
+        "v": 462.5,
+        "height": 0
+      },
+      "distance": 5.412658773652742
+    },
+    {
+      "id": "fjord-northern-sea-lane",
+      "from": {
+        "x": 937.5,
+        "y": 462.5,
+        "u": 937.5,
+        "v": 462.5,
+        "height": 0
+      },
+      "to": {
+        "x": 812.5,
+        "y": 487.5,
+        "u": 812.5,
+        "v": 487.5,
+        "height": 0
+      },
+      "distance": 5.412658773652742
+    },
+    {
+      "id": "fjord-northern-sea-lane",
+      "from": {
+        "x": 937.5,
+        "y": 462.5,
+        "u": 937.5,
+        "v": 462.5,
+        "height": 0
+      },
+      "to": {
+        "x": 1062.5,
+        "y": 418.75,
+        "u": 1062.5,
+        "v": 418.75,
+        "height": 0
+      },
+      "distance": 5.811435834484739
+    },
+    {
+      "id": "fjord-northern-sea-lane",
+      "from": {
+        "x": 1062.5,
+        "y": 418.75,
+        "u": 1062.5,
+        "v": 418.75,
+        "height": 0
+      },
+      "to": {
+        "x": 937.5,
+        "y": 462.5,
+        "u": 937.5,
+        "v": 462.5,
+        "height": 0
+      },
+      "distance": 5.811435834484739
+    },
+    {
+      "id": "fjord-northern-sea-lane",
+      "from": {
+        "x": 1062.5,
+        "y": 418.75,
+        "u": 1062.5,
+        "v": 418.75,
+        "height": 0
+      },
+      "to": {
+        "x": 1250,
+        "y": 356.25,
+        "u": 1250,
+        "v": 356.25,
+        "height": 0
+      },
+      "distance": 8.637043724883853
+    },
+    {
+      "id": "fjord-northern-sea-lane",
+      "from": {
+        "x": 1250,
+        "y": 356.25,
+        "u": 1250,
+        "v": 356.25,
+        "height": 0
+      },
+      "to": {
+        "x": 1062.5,
+        "y": 418.75,
+        "u": 1062.5,
+        "v": 418.75,
+        "height": 0
+      },
+      "distance": 8.637043724883853
+    },
+    {
+      "id": "fjord-northern-sea-lane",
+      "from": {
+        "x": 1250,
+        "y": 356.25,
+        "u": 1250,
+        "v": 356.25,
+        "height": 0
+      },
+      "to": {
+        "x": 1375,
+        "y": 300.00000000000006,
+        "u": 1375,
+        "v": 300.00000000000006,
+        "height": 0
+      },
+      "distance": 6.173577912046717
+    },
+    {
+      "id": "fjord-northern-sea-lane",
+      "from": {
+        "x": 1375,
+        "y": 300.00000000000006,
+        "u": 1375,
+        "v": 300.00000000000006,
+        "height": 0
+      },
+      "to": {
+        "x": 1250,
+        "y": 356.25,
+        "u": 1250,
+        "v": 356.25,
+        "height": 0
+      },
+      "distance": 6.173577912046717
+    },
+    {
+      "id": "fjord-northern-sea-lane",
+      "from": {
+        "x": 1375,
+        "y": 300.00000000000006,
+        "u": 1375,
+        "v": 300.00000000000006,
+        "height": 0
+      },
+      "to": {
+        "x": 1475,
+        "y": 225,
+        "u": 1475,
+        "v": 225,
+        "height": 0
+      },
+      "distance": 6.073908223797189
+    },
+    {
+      "id": "fjord-northern-sea-lane",
+      "from": {
+        "x": 1475,
+        "y": 225,
+        "u": 1475,
+        "v": 225,
+        "height": 0
+      },
+      "to": {
+        "x": 1375,
+        "y": 300.00000000000006,
+        "u": 1375,
+        "v": 300.00000000000006,
+        "height": 0
+      },
+      "distance": 6.073908223797189
+    }
+  ],
+  "plans": [
+    {
+      "from": "entry",
+      "to": "faith-ferry",
+      "seconds": 4.1241927761163435,
+      "distance": 23.09547954625152,
+      "seaDistance": 0,
+      "landDistance": 23.09547954625152,
+      "routesUsed": [
+        "near-coastal-road",
+        "near-pier-walk"
+      ]
+    },
+    {
+      "from": "entry",
+      "to": "harbor",
+      "seconds": 7.494960854289144,
+      "distance": 68.11713698260328,
+      "seaDistance": 39.21803429787604,
+      "landDistance": 28.89910268472719,
+      "routesUsed": [
+        "near-coastal-road",
+        "near-pier-walk",
+        "faith-ferry-automatic-boarding",
+        "fjord-safe-bay-lane",
+        "harbor-automatic-boarding",
+        "far-harbor-quay"
+      ]
+    },
+    {
+      "from": "faith-book",
+      "to": "faith-ferry",
+      "seconds": 2.7203893546834945,
+      "distance": 15.234180386227566,
+      "seaDistance": 0,
+      "landDistance": 15.234180386227566,
+      "routesUsed": []
+    },
+    {
+      "from": "faith-book",
+      "to": "harbor",
+      "seconds": 6.103189189807674,
+      "distance": 60.323215661507,
+      "seaDistance": 39.21803429787604,
+      "landDistance": 21.105181363630983,
+      "routesUsed": [
+        "near-pier-walk",
+        "faith-ferry-automatic-boarding",
+        "fjord-safe-bay-lane",
+        "harbor-automatic-boarding",
+        "far-harbor-quay"
+      ]
+    },
+    {
+      "from": "lighthouse-book",
+      "to": "faith-ferry",
+      "seconds": 9.190519236044652,
+      "distance": 51.46690772185008,
+      "seaDistance": 0,
+      "landDistance": 51.46690772185008,
+      "routesUsed": [
+        "near-coastal-road",
+        "near-pier-walk"
+      ]
+    },
+    {
+      "from": "lighthouse-book",
+      "to": "harbor",
+      "seconds": 12.561287314217441,
+      "distance": 96.48856515820174,
+      "seaDistance": 39.21803429787604,
+      "landDistance": 57.27053086032577,
+      "routesUsed": [
+        "near-coastal-road",
+        "near-pier-walk",
+        "faith-ferry-automatic-boarding",
+        "fjord-safe-bay-lane",
+        "harbor-automatic-boarding",
+        "far-harbor-quay"
+      ]
+    },
+    {
+      "from": "peninsula",
+      "to": "faith-ferry",
+      "seconds": 7.935080696507527,
+      "distance": 70.5818080990262,
+      "seaDistance": 39.21803429787601,
+      "landDistance": 31.36377380115016,
+      "routesUsed": [
+        "far-peninsula-road",
+        "far-harbor-quay",
+        "harbor-automatic-boarding",
+        "fjord-safe-bay-lane",
+        "faith-ferry-automatic-boarding"
+      ]
+    },
+    {
+      "from": "peninsula",
+      "to": "harbor",
+      "seconds": 4.848058610787787,
+      "distance": 27.149128220411612,
+      "seaDistance": 0,
+      "landDistance": 27.149128220411612,
+      "routesUsed": [
+        "far-peninsula-road",
+        "far-harbor-quay"
+      ]
+    },
+    {
+      "from": "northsea",
+      "to": "faith-ferry",
+      "seconds": 3.984499417074977,
+      "distance": 63.62795219871964,
+      "seaDistance": 61.97213319464967,
+      "landDistance": 1.655819004069974,
+      "routesUsed": [
+        "fjord-northern-sea-lane",
+        "fjord-safe-bay-lane",
+        "faith-ferry-automatic-boarding"
+      ]
+    },
+    {
+      "from": "northsea",
+      "to": "harbor",
+      "seconds": 2.784221534874845,
+      "distance": 43.23374062260367,
+      "seaDistance": 41.46315004095682,
+      "landDistance": 1.7705905816468501,
+      "routesUsed": [
+        "fjord-northern-sea-lane",
+        "fjord-safe-bay-lane",
+        "harbor-automatic-boarding",
+        "far-harbor-quay"
+      ]
+    },
+    {
+      "from": "faith-ferry",
+      "to": "faith-ferry",
+      "seconds": 0,
+      "distance": 0,
+      "seaDistance": 0,
+      "landDistance": 0,
+      "routesUsed": []
+    },
+    {
+      "from": "faith-ferry",
+      "to": "harbor",
+      "seconds": 2.94626565803729,
+      "distance": 42.64444388359287,
+      "seaDistance": 39.21803429787604,
+      "landDistance": 3.426409585716824,
+      "routesUsed": [
+        "faith-ferry-automatic-boarding",
+        "fjord-safe-bay-lane",
+        "harbor-automatic-boarding",
+        "far-harbor-quay"
+      ]
+    },
+    {
+      "from": "harbor",
+      "to": "faith-ferry",
+      "seconds": 2.9462656580372903,
+      "distance": 42.64444388359284,
+      "seaDistance": 39.21803429787601,
+      "landDistance": 3.426409585716824,
+      "routesUsed": [
+        "far-harbor-quay",
+        "harbor-automatic-boarding",
+        "fjord-safe-bay-lane",
+        "faith-ferry-automatic-boarding"
+      ]
+    },
+    {
+      "from": "harbor",
+      "to": "harbor",
+      "seconds": 0,
+      "distance": 0,
+      "seaDistance": 0,
+      "landDistance": 0,
+      "routesUsed": []
+    }
+  ],
+  "initialFindings": [
+    {
+      "finding": "Native north1180,180 replaces1140,180, which failed full hull clearance",
+      "resolution": "Legal actual mixed solver at full hull radius with authored bay outline."
+    },
+    {
+      "finding": "Initial shorter wet endpoints nearshore could not transition to open-water clearance",
+      "resolution": "Faithwet970,560 andharborwet585,360, both ends now join physically to full-clearance open sea."
+    }
+  ],
+  "sourceSHA256": {
+    "game25D/fjord/sailing-terrain.js": "288d0d317fb417c27405a12bd90f932304b42bf96934e2deb46ef336624779b4",
+    "game25D/northsea/boat-model.js": "55fb84c229638e21592618f24c510aeaf98a8034dc63631cfc0cab297717f88e",
+    "game25D/northsea/traveller.js": "e8edf9db9703a4e25efa665c72870fd6a6af9ad3b327c02ff50328ae1df79db9"
+  }
+}

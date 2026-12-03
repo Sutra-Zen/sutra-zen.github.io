@@ -1,0 +1,37 @@
+{
+  "asset": "stone-sea-link.png",
+  "source": "/workspace/generated_images/exec-4ac54cd5-e0d3-4c2c-aa19-78e6f2e2d864.png",
+  "dateUTC": "2026-12-03",
+  "tool": "image_gen.imagegen",
+  "operation": "Native portrait terrain-link painting. Byte-for-byte copy; no post-generation raster edits, resize or crop.",
+  "nativeSize": [
+    1024,
+    1536
+  ],
+  "nativeWidth": 1024,
+  "nativeHeight": 1536,
+  "bytes": 3200389,
+  "sha256": "9afe2758163b8f9d4b829e81be4cb0352f5191b6168a6cce28756b34591d564f",
+  "prompt": "stone-sea-link.prompt.txt",
+  "references": [],
+  "styleReferencesVisuallyInspected": [
+    "game25D/continuous/assets/coastal-road-seam.png",
+    "game25D/effort/assets/effort-plains-straight.png"
+  ],
+  "conservativeUnobstructedWalkingBandNativeX": [
+    350,
+    675
+  ],
+  "clearBandNativeY": [
+    0,
+    1536
+  ],
+  "suggestedCentreNativeX": 512,
+  "observedPavingBandApproxNativeX": [
+    315,
+    710
+  ],
+  "visualInspection": "Viewed native PNG. Constant-width north-south route extends through full top/bottom edges. Entire centralX350–675 is clear. No sky/horizon/characters/boats/objects/railings/tallposts. Side structure/rock shoulders and blue/turquoise water supply physical crossing context.",
+  "integrationNotes": "Saved outside application during QA source freeze. Root must copy after frozen suite ends, then align physical corridor with final displayed road and retest actual scene. At .36 guaranteed clear band is117logicalpx, but actual visible road is wider than requested central band: wood roughly520nativepx, stone roughly395nativepx. Match visual lane or use smaller uniform scale if narrow native ends cannot widen. Do not claim integrated art resolved before retouch screenshots.",
+  "runtimeAsset": "game25D/continuous/assets/stone-sea-link.png"
+}

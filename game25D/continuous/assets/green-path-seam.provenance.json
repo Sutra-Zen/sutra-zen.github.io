@@ -1,0 +1,26 @@
+{
+  "asset": "green-path-seam.png",
+  "source": "/workspace/generated_images/exec-8ab97542-1e08-4fdd-b0fd-7fe83703f0af.png",
+  "method": "Native imagegen generation. Byte-for-byte copy; no upscaling, cropping, compositing or post-generation image editing.",
+  "generatedDate": "2026-12-03",
+  "nativeWidth": 1672,
+  "nativeHeight": 941,
+  "sha256": "d3a697d9971e6a48c4936fb5629609606e3194be9aa2227a2ee006bec827c683",
+  "prompt": "green-path-seam.prompt.txt",
+  "references": [],
+  "requestedRoadBand": [
+    0.38,
+    0.62
+  ],
+  "visualInspection": "Viewed native PNG after generation: wide horizontal avenue spans both image edges; no characters, text, buildings or objects on the walking lane. Road bands below are conservative hand-reviewed source-pixel guidance, not an assertion that game collision has been integrated.",
+  "observedRoadBandApproxNativeY": [
+    349,
+    597
+  ],
+  "conservativeUnobstructedBandNativeY": [
+    375,
+    570
+  ],
+  "suggestedCentreNativeY": 472.5,
+  "integrationNotes": "Use uniform artwork scale and a clipped road corridor; avoid non-uniform texture stretching. Match collision to final displayed road polygon. This asset was generated as an independent connector and has not been verified as a pixel-seamless tile against existing artwork."
+}

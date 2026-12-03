@@ -1,0 +1,88 @@
+{
+  "result": "pass",
+  "tests": [
+    {
+      "name": "five-flat-rail-free-decks-share-all-46-native-pixels-and-their-height",
+      "result": "pass"
+    },
+    {
+      "name": "full-foot-supported-across-both-bridge-margins-all-five-and-four-landings",
+      "result": "pass"
+    },
+    {
+      "name": "no-old-bridge-rail-pier-overlay-remains",
+      "result": "pass"
+    },
+    {
+      "name": "every-authored-wisdom-route-edge-still-solves-in-both-directions",
+      "result": "pass"
+    },
+    {
+      "name": "left-bank-and-city-approaches-reach-six-senses-and-return-by-real-waypoints",
+      "result": "pass"
+    }
+  ],
+  "nativeDeckDepth": 46,
+  "oldNativeDeckDepth": 17,
+  "oldBaseArtUnchanged": true,
+  "scope": "Pure Node actual physics, full-foot geometry and route checks; not physical Safari.",
+  "fullWidthSamples": 655,
+  "remainingOccluders": 30,
+  "bidirectionalRouteEdges": 280,
+  "actualPlans": [
+    {
+      "from": "west",
+      "to": "west",
+      "steps": 0,
+      "distance": 0
+    },
+    {
+      "from": "west",
+      "to": "east",
+      "steps": 494,
+      "distance": 32.685887325041364
+    },
+    {
+      "from": "west",
+      "to": "senses",
+      "steps": 389,
+      "distance": 25.66406565976863
+    },
+    {
+      "from": "east",
+      "to": "west",
+      "steps": 494,
+      "distance": 32.685887325041364
+    },
+    {
+      "from": "east",
+      "to": "east",
+      "steps": 0,
+      "distance": 0
+    },
+    {
+      "from": "east",
+      "to": "senses",
+      "steps": 108,
+      "distance": 7.032793040562823
+    },
+    {
+      "from": "senses",
+      "to": "west",
+      "steps": 389,
+      "distance": 25.66406565976863
+    },
+    {
+      "from": "senses",
+      "to": "east",
+      "steps": 108,
+      "distance": 7.032793040562823
+    },
+    {
+      "from": "senses",
+      "to": "senses",
+      "steps": 0,
+      "distance": 0
+    }
+  ]
+}

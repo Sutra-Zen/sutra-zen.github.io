@@ -1,0 +1,26 @@
+{
+  "asset": "coastal-road-seam.png",
+  "source": "/workspace/generated_images/exec-73afc360-8c22-415f-b6e3-16a21ef93091.png",
+  "method": "Native imagegen generation. Byte-for-byte copy; no upscaling, cropping, compositing or post-generation image editing.",
+  "generatedDate": "2026-12-03",
+  "nativeWidth": 1672,
+  "nativeHeight": 941,
+  "sha256": "603b579fbb7bdd44f3a8aa6a60e9335679286d9d4c61bd367687ac124673fdff",
+  "prompt": "coastal-road-seam.prompt.txt",
+  "references": [],
+  "requestedRoadBand": [
+    0.37,
+    0.63
+  ],
+  "visualInspection": "Viewed native PNG after generation: wide horizontal avenue spans both image edges; no characters, text, buildings or objects on the walking lane. Road bands below are conservative hand-reviewed source-pixel guidance, not an assertion that game collision has been integrated.",
+  "observedRoadBandApproxNativeY": [
+    341,
+    595
+  ],
+  "conservativeUnobstructedBandNativeY": [
+    355,
+    580
+  ],
+  "suggestedCentreNativeY": 467.5,
+  "integrationNotes": "Use uniform artwork scale and a clipped road corridor; avoid non-uniform texture stretching. Match collision to final displayed road polygon. This asset was generated as an independent connector and has not been verified as a pixel-seamless tile against existing artwork."
+}

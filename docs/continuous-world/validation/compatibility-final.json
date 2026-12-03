@@ -1,0 +1,205 @@
+{
+  "result": "pass",
+  "checks": [
+    {
+      "name": "all original fourteen books and27regionalbindings remain the same",
+      "result": "pass"
+    },
+    {
+      "name": "seven original region positionkeys migrate tosamephysicalfoot withstoredyaw",
+      "result": "pass"
+    },
+    {
+      "name": "old Northsea dry records migrateonce without readingprogress changes",
+      "result": "pass"
+    },
+    {
+      "name": "same-regionglobalreload preservespositionkeyandversionone",
+      "result": "pass"
+    },
+    {
+      "name": "normal cityreturn differing bookregion is audited againstsavedglobalfoot",
+      "result": "pass"
+    },
+    {
+      "name": "explicit oldregional entryheading is audited againstlocalphysicaltangent",
+      "result": "pass"
+    },
+    {
+      "name": "explicit region jump overrides globalposition but normal newchapterreturn resumes it",
+      "result": "pass"
+    },
+    {
+      "name": "old Northsea water fallback is validnewseaentry and no stale localfoot",
+      "result": "pass"
+    }
+  ],
+  "localMigrations": [
+    {
+      "region": "wisdom",
+      "point": {
+        "x": 425.4166666666667,
+        "y": 0,
+        "z": 182.3746239810304,
+        "regionId": "wisdom",
+        "pieceId": "wisdom"
+      },
+      "yaw": 1.07
+    },
+    {
+      "region": "bamboo",
+      "point": {
+        "x": 371.4583333333333,
+        "y": 0.10084943143939798,
+        "z": 186.4757565815783,
+        "regionId": "bamboo",
+        "pieceId": "bamboo"
+      },
+      "yaw": 1.07
+    },
+    {
+      "region": "effort",
+      "point": {
+        "x": 276.9270833333333,
+        "y": 0.9549999986827085,
+        "z": 165.87292535151275,
+        "regionId": "effort",
+        "pieceId": "effort"
+      },
+      "yaw": 1.07
+    },
+    {
+      "region": "sandsea",
+      "point": {
+        "x": 182.34375,
+        "y": 0.47775,
+        "z": 156.63049751202925,
+        "regionId": "sandsea",
+        "pieceId": "sandsea"
+      },
+      "yaw": 1.07
+    },
+    {
+      "region": "fjord",
+      "point": {
+        "x": 87.76041666666667,
+        "y": 0.3999999995553138,
+        "z": 141.82135624341566,
+        "regionId": "fjord",
+        "pieceId": "fjord"
+      },
+      "yaw": 1.07
+    },
+    {
+      "region": "peninsula",
+      "point": {
+        "x": 455.6770833333333,
+        "y": 2.3624999970004255,
+        "z": 240.56909694456897,
+        "regionId": "peninsula",
+        "pieceId": "wisdom"
+      },
+      "yaw": 1.07
+    },
+    {
+      "region": "northsea",
+      "point": {
+        "x": 30.989583333333332,
+        "y": 0,
+        "z": 79.54951288348659,
+        "regionId": "northsea",
+        "pieceId": "faith"
+      },
+      "yaw": 1.07
+    }
+  ],
+  "legacyNorth": [
+    {
+      "id": "faith-root-power",
+      "found": {
+        "point": {
+          "x": 81.66666666666667,
+          "y": 0.5500000000000004,
+          "z": 43.823461869489236,
+          "regionId": "northsea",
+          "pieceId": "faith"
+        },
+        "yaw": -1.23,
+        "autoNext": false
+      }
+    },
+    {
+      "id": "mindfulness-root-power",
+      "found": {
+        "point": {
+          "x": 154.609375,
+          "y": 0.3,
+          "z": 48.02970773009196,
+          "regionId": "northsea",
+          "pieceId": "mindfulness"
+        },
+        "yaw": -1.23,
+        "autoNext": false
+      }
+    },
+    {
+      "id": "effort-root-power",
+      "found": {
+        "point": {
+          "x": 240.80729166666666,
+          "y": 0.45000000000000007,
+          "z": 44.38637447685162,
+          "regionId": "northsea",
+          "pieceId": "energy"
+        },
+        "yaw": -1.23,
+        "autoNext": false
+      }
+    },
+    {
+      "id": "concentration-root-power",
+      "found": {
+        "point": {
+          "x": 348.0989583333333,
+          "y": 0.5,
+          "z": 47.71410903547677,
+          "regionId": "northsea",
+          "pieceId": "concentration"
+        },
+        "yaw": -1.23,
+        "autoNext": false
+      }
+    },
+    {
+      "id": "wisdom-root-power",
+      "found": {
+        "point": {
+          "x": 444.296875,
+          "y": 1.6,
+          "z": 41.1169570944357,
+          "regionId": "northsea",
+          "pieceId": "wisdom"
+        },
+        "yaw": -1.23,
+        "autoNext": false
+      }
+    },
+    {
+      "id": "awakening_overview",
+      "found": {
+        "point": {
+          "x": 151.40625,
+          "y": 0.725,
+          "z": 16.708559533070922,
+          "regionId": "northsea",
+          "pieceId": "mindfulness"
+        },
+        "yaw": -1.23,
+        "autoNext": false
+      }
+    }
+  ],
+  "findings": [],
+  "sourceSHA256": "d09b2a3977cfc42496346cf21a6170e6b947e47afd041e42008f8d904138fbb1",
+  "sourceStable": true
+}
