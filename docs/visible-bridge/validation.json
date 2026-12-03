@@ -1,0 +1,130 @@
+{
+  "result": "pass",
+  "baseline": "a894ffbe5199d4e4fb99a7963ddb371273918227",
+  "branch": "fix/visible-bridge-mask",
+  "defect": {
+    "engine": "WebKitGTK2.54.3",
+    "viewportCSS": [
+      2048,
+      945
+    ],
+    "observed": "Native bridge PNG decoded, scene ready and rectangle present, but entire CSS-masked bridge is absent in the actual world. Removing CSS mask restores it at the same position.",
+    "counterEvidence": "The same old alpha is nontransparent and works in isolated probes; baseline1024x472 is visible. Do not describe this as proven download failure or universally transparent SVG alpha.",
+    "evidence": [
+      {
+        "path": "/workspace/artifacts/sutrazen-missing-bridge-webkit/world-webkit.json",
+        "sha256": "0655474276c3a69937871c549d903b80561e86377bf7e6b071d5f927051cfc43"
+      },
+      {
+        "path": "/workspace/artifacts/sutrazen-missing-bridge-webkit/world-candidates-webkit.json",
+        "sha256": "243af41e06d6995e824c1b6d99ca72a0b77e2cb67ee4b8bdbde96260a47842c8"
+      }
+    ]
+  },
+  "fix": {
+    "alpha": "Original Gaussian SVG alpha literal exactly identical to baseline; only applied during native initialization, never as CSS mask.",
+    "rendering": "One native RGBA PNG prepared at initialization and shown as ordinary IMG without CSS mask or SVG filter. World and overview reuse the result; temporary buffers reset to1x1.",
+    "nativeSize": [
+      1024,
+      1536
+    ],
+    "bridgeAlphaMinimum": 250,
+    "cornerAlphaMaximum": 5,
+    "sourcePNGUnchanged": true,
+    "geometryUnchanged": true,
+    "noNewAnimationLoop": true,
+    "cohort": "visible-bridge-2"
+  },
+  "webkit": {
+    "result": "pass",
+    "nativeInteraction": "Original circle pointer movement and overview, preserving learning progress.",
+    "views": [
+      {
+        "viewportCSS": [
+          2048,
+          945
+        ],
+        "cases": 3,
+        "sourceStable": true,
+        "evidence": {
+          "path": "/workspace/artifacts/sutrazen-missing-bridge-webkit/final-gaussian-2048/report.json",
+          "sha256": "add653498b4b22e60cafa7bebe676cb1224c0a76874c2a6d1d0b26e33b173ef5"
+        }
+      },
+      {
+        "viewportCSS": [
+          1024,
+          472
+        ],
+        "cases": 3,
+        "sourceStable": true,
+        "evidence": {
+          "path": "/workspace/artifacts/sutrazen-missing-bridge-webkit/final-gaussian-1024/report.json",
+          "sha256": "72980e1364346a737c380fe59d0612e60a48289a2bd9cd35eff92d156f84efcf"
+        }
+      }
+    ],
+    "pixelEvidence": "Screenshot road RGB compared against the original painted deck, maximum observed delta7.",
+    "highDPILimit": "GDK_SCALE2 driver window calibration failed with HTTP400; retained separately as runner failure, not passed WebKit DPR2 coverage.",
+    "summary": {
+      "path": "/workspace/artifacts/sutrazen-missing-bridge-webkit/qa-summary.json",
+      "sha256": "9324da42413b14cf3b748cd846d60d3bbbe06e3512eb2c7c014b698ac5f95539"
+    }
+  },
+  "chromium": {
+    "result": "pass",
+    "scope": "Targeted final feather revision: actual native RGBA IMG bridge pixels at real DPR2 and DPR3 north/middle/shore plus scrolled overview. Movement/input/geometry sources unchanged from completed prior full roundtrip; not physical Safari/PWA.",
+    "sourceStable": true,
+    "groups": [
+      "final-feather-real-DPR2-bridge-visible",
+      "final-feather-real-DPR2-overview",
+      "final-feather-real-DPR3-bridge-visible"
+    ],
+    "errors": [],
+    "http": [],
+    "evidence": {
+      "path": "/workspace/artifacts/sutrazen-visible-bridge-chromium/gaussian-final/report.json",
+      "sha256": "33abadd3ef5b8d0ce13e5ce4b1aada938d22c5ee1833d9472a42cde99eb6415a"
+    },
+    "limits": "Real browser deviceScaleFactor2/3 is not physical iPad Safari."
+  },
+  "earlierRGBAFunctionalCoverage": {
+    "note": "First ordinary-image Shadow alpha variant completed the actual full roundtrip and overview with unchanged terrain/input/character/progress. It introduced harder sea edges, so only its alpha was replaced by the exact original Gaussian. Final Gaussian has its own source-stable cross-engine pixel/view checks, not a second claimed full roundtrip.",
+    "result": "pass",
+    "sourceStable": true,
+    "groups": [
+      "real-DPR2-complete-bridge-roundtrip",
+      "real-DPR2-overview-same-ordinary-image",
+      "real-DPR3-north-middle-shore-visible"
+    ],
+    "evidence": {
+      "path": "/workspace/artifacts/sutrazen-visible-bridge-chromium/report.json",
+      "sha256": "78830bdd02ce0184ced5746c31a87ee3bc4205c10d46c289ffa656023c111aca"
+    }
+  },
+  "sourceReview": {
+    "result": "pass",
+    "checks": 18,
+    "evidence": {
+      "path": "/workspace/artifacts/sutrazen-missing-bridge/source-review-gaussian.json",
+      "sha256": "890b9d236e6537040878ea330b4340b6f4b7946d81e149fd1d6132cbec4dae1c"
+    }
+  },
+  "protectedSource": {
+    "result": "pass",
+    "files": 54,
+    "evidence": {
+      "path": "/workspace/artifacts/sutrazen-visible-bridge-release/protected-local.json",
+      "sha256": "2959fcc05c80f8dba37272c8fc719df0b74104593400287e1703f9a287c886bc"
+    }
+  },
+  "initialFixture": "First high-DPI automation stopped0.47world past a strict0.25 target while staying on the bridge. Kept initial result; test now returns circle to centre before releasing pointer, without runtime changes.",
+  "runtimeSHA256": {
+    "game25D/continuous/artwork.js": "9bb9942290efce7835288071f1c0e27f4362d2e4fd4f3446492217d09d284269",
+    "game25D/continuous/continuous.js": "bbee17b3844d6237713d22fc9aec84925e5664c5be934ba024e6372320e2acac",
+    "game25D/continuous/index.html": "5235bbfdbf79bc7fd2280f43166186ee6608e6a5a3a285186ad0cb2be55c44f1",
+    "game25D/continuous/unified-bridge-art.js": "6e22489fe9dbf4078f2b7cfdf00c0f349598cbba01bfb4f6adb8f4a7d157ab09"
+  },
+  "deviceLimit": "Linux WebKitGTK and Chromium viewport/DPR simulations do not prove physical iPad Safari or installed PWA testing.",
+  "release": "Exact merge Pages run and normalTLS byte proof, followed by normalTLS public WebKit visual check, are recorded separately after deployment."
+}

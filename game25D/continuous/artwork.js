@@ -1,5 +1,5 @@
 import {mountSandseaMirrors} from '../sandsea/mirror-art.js?v=half-mirrors-1';
-import {mountUnifiedEffortBridge,replacesBridgeForeground} from './unified-bridge-art.js?v=unified-effort-bridge-1';
+import {mountUnifiedEffortBridge,replacesBridgeForeground} from './unified-bridge-art.js?v=visible-bridge-2';
 import {CONTINUOUS_LAYOUT as L,CONTINUOUS_SCENE as C,sourcePiece,sourceToAtlas} from './layout.js?v=continuous-world-1';
 import {NORTHSEA_PEAK_COLUMNS} from '../northsea/layout.js?v=northern-sea-row-2';
 import {mountNorthseaChart} from '../northsea/chart-art.js?v=northern-sea-row-2';
