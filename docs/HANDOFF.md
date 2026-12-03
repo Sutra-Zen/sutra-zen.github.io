@@ -1,3 +1,13 @@
+# 信島對四不壞淨港；四聖諦已發布（2026-12-03）
+
+作者最新指定信根信力島對四不壞淨港，不要和三十七道品海陸港同列。北境美術仍在獨立draft PR152：全景v4實際將37整組港區西移，信島木碼頭／下端四不壞淨港港亭共用約x260/1448（18.0%），信線沿水道而不穿37建築；六念燈塔留旁景。信島佛塔／上名牌約x238，與碼頭軸偏22px；近覽v3信島軸約19.3%，與全景差1.3個百分點，誠實記為手繪物件／跨圖偏移。念勤定慧四個完整教學對位、五島不同岸形、七支1+1+4+1分組保留；不新增信覺支或信橋。最新圖與獨立實圖審核見[北境草圖](concepts/northern-sea/README.md)，舊圖及生成來源保留，未將北境玩法併入正式遊戲。
+
+四聖諦作者已授權正式發布，PR153合併SHA `40a17d053768e9676854d655a6ba35da860d97e3`，與final feature `9829d8d9e50122604acaec2695115f5a1e5bfcb2` tree同為 `433ba36d82787a3a71c76ae5c9d424814b90fa2f`。既有main/root legacy Pages run `47002302360`成功，公開 `https://sutra-zen.github.io/four-truths/` 及10個runtime檔正常TLS逐byte同merge。完整證據 `/workspace/artifacts/sutrazen-four-truths-bilingual-release/release-proof.json`，發布摘要已寫PR153。
+
+三份完整中英譯文與切換維持先前70單元／6case本機Chromium驗證；本輪不改實作。公開站自動點擊遭此環境Chromium的proxy CA信任錯誤，替代引擎安裝網域亦受限，因此不宣稱已完成公開瀏覽器互動；未停用TLS驗證。正常TLS urllib公開檔案核對與此限制分開記錄；實體Safari／PWA未測。原十四讀本、2D／3D／2.5D遊戲來源保持。
+
+---
+
 # 四聖諦專頁中英對照試版與發布授權（2026-12-03）
 
 分支 `feat/four-truths-bilingual` 自正式main `0c9c36c329aa30574ba7951b1b6260c2fa3cb22b` 分出。四聖諦專頁原經卡新增本地完整中英對照：EA25.1→SN56.21、MA30→MN28、SA379與原SN卡共用SN56.11；T251維持漢譯，不虛構南傳平行。英文是SuttaCentral Bhikkhu Sujato，中文為莊春江；原五張卡、漢譯／註解／巴利節錄與深層連結保留。逐段英文在上中文在下，每經可隱藏／恢復中文；靜態全文不需跨站抓文，無JS也可用原生details展開。

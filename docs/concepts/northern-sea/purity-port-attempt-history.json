@@ -1,0 +1,54 @@
+{
+  "dateTaipei": "2026-12-03",
+  "scope": "All native art generation candidates; unselected image PNGs are archive-only and need not be copied into review repository",
+  "selected": {
+    "fullWorld": "world-with-northern-sea-purity-port-v4.png",
+    "regional": "northern-sea-purity-port-v3.png"
+  },
+  "attempts": [
+    {
+      "selected": false,
+      "image": {
+        "path": "/workspace/artifacts/sutrazen-northern-sea-purity-port/northern-sea-purity-port-v3-attempt1.png",
+        "bytes": 3511566,
+        "sha256": "367602a4ee5256928fa921ed8693bc5a2d36a1071e2201f2dde77ec34f9d4391",
+        "nativeWidth": 1672,
+        "nativeHeight": 941
+      },
+      "provenance": "northern-sea-purity-port-v3-attempt1.provenance.json"
+    },
+    {
+      "selected": false,
+      "image": {
+        "path": "/workspace/artifacts/sutrazen-northern-sea-purity-port/northern-sea-purity-port-v3-attempt2.png",
+        "bytes": 3412389,
+        "sha256": "d914ec1bf6a0671ffa02de73c11e4cc75745cb7680116880e42e44e1288e6de2",
+        "nativeWidth": 1671,
+        "nativeHeight": 941
+      },
+      "provenance": "northern-sea-purity-port-v3-attempt2.provenance.json"
+    },
+    {
+      "selected": true,
+      "image": {
+        "path": "/workspace/artifacts/sutrazen-northern-sea-purity-port/northern-sea-purity-port-v3.png",
+        "bytes": 3399627,
+        "sha256": "f7d596a69e7f782732321e0e35884aba4d9179169624aa2024714868b89cacc2",
+        "nativeWidth": 1672,
+        "nativeHeight": 941
+      },
+      "provenance": "northern-sea-purity-port-v3.provenance.json"
+    },
+    {
+      "selected": true,
+      "image": {
+        "path": "/workspace/artifacts/sutrazen-northern-sea-purity-port/world-with-northern-sea-purity-port-v4.png",
+        "bytes": 3742721,
+        "sha256": "4e988295a764cd456b866ec7d4e47ca492683baa98915ee4ef9f7d90129a2d31",
+        "nativeWidth": 1448,
+        "nativeHeight": 1086
+      },
+      "provenance": "world-with-northern-sea-purity-port-v4.provenance.json"
+    }
+  ]
+}

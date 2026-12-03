@@ -1,0 +1,52 @@
+{
+  "dateTaipei": "2026-12-03",
+  "tool": "image_gen.imagegen",
+  "scope": "Concept art only; no game source, Git branch or production publication changed by art worker",
+  "operation": "Reference-image edit, native byte-copy; no raster crop, resize, compositing or programmatic map editing",
+  "transparentBackground": false,
+  "generatedOriginal": {
+    "path": "/workspace/generated_images/exec-67132207-b78b-4bf9-abd9-c4f10a684dd6.png",
+    "bytes": 3511566,
+    "sha256": "367602a4ee5256928fa921ed8693bc5a2d36a1071e2201f2dde77ec34f9d4391",
+    "nativeWidth": 1672,
+    "nativeHeight": 941
+  },
+  "deliverable": {
+    "path": "/workspace/artifacts/sutrazen-northern-sea-purity-port/northern-sea-purity-port-v3-attempt1.png",
+    "bytes": 3511566,
+    "sha256": "367602a4ee5256928fa921ed8693bc5a2d36a1071e2201f2dde77ec34f9d4391",
+    "nativeWidth": 1672,
+    "nativeHeight": 941
+  },
+  "actualPromptFile": {
+    "path": "/workspace/artifacts/sutrazen-northern-sea-purity-port/northern-sea-purity-port-v3-attempt1.prompt.txt",
+    "bytes": 3337,
+    "sha256": "9c570d4ee15e4f8d06d105298121467cfff6653bd670698f2b281747f79b0659"
+  },
+  "referencesInOrder": [
+    {
+      "path": "/workspace/artifacts/sutrazen-northern-sea-aligned/northern-sea-aligned-v2.png",
+      "bytes": 3786484,
+      "sha256": "49d7ad653d18d42f88d2028f84dbc874f0f45405d081800535aebe406f57d862",
+      "nativeWidth": 1672,
+      "nativeHeight": 941
+    },
+    {
+      "path": "/workspace/artifacts/sutrazen-northern-sea-purity-port/world-with-northern-sea-purity-port-v4.png",
+      "bytes": 3742721,
+      "sha256": "4e988295a764cd456b866ec7d4e47ca492683baa98915ee4ef9f7d90129a2d31",
+      "nativeWidth": 1448,
+      "nativeHeight": 1086
+    }
+  ],
+  "visualObservations": [
+    "Faith landing and plaque approx242/1672 (.1447), still too far left compared with B landing .1796.",
+    "Other four teaching relationships preserved."
+  ],
+  "status": "Unselected attempt1; preserved in artifact archive only",
+  "limits": [
+    "Concept guide anchors are manual visual estimates, not measured gameplay geometry.",
+    "Natural buildings/shore contours may sit off a teaching landing anchor.",
+    "Cross-image column percentages drift slightly; no pixel-perfect registration claim."
+  ]
+}
