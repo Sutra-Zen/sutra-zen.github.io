@@ -5,7 +5,7 @@ import {createBambooTerrain} from '../bamboo/terrain.js?v=peninsula-journey-1';
 import {createEffortTerrain} from '../effort/terrain.js?v=peninsula-journey-1';
 import {createSandseaTerrain} from '../sandsea/terrain.js?v=half-mirrors-1';
 import {createFjordSailingTerrain} from '../fjord/sailing-terrain.js?v=continuous-world-1';
-import {createPeninsulaTerrain} from '../peninsula/terrain.js?v=peninsula-journey-1';
+import {createPeninsulaTerrain,UNIFIED_EFFORT_BRIDGE_LOGICAL_WIDTH} from '../peninsula/terrain.js?v=unified-effort-bridge-1';
 import {createNorthseaTerrain} from '../northsea/terrain.js?v=northern-sea-row-2';
 import {CONTINUOUS_LAYOUT,CONTINUOUS_SCENE,CONTINUOUS_PIECES,sourceToAtlas,sourcePiece,atlasToSourceCandidates} from './layout.js?v=continuous-world-1';
 export {CONTINUOUS_LAYOUT,CONTINUOUS_SCENE,sourceToAtlas};
@@ -18,7 +18,7 @@ const unproject=(p,h=0)=>({x:p.x/PPU,y:h,z:(p.y/PPU+h*COS)/SIN});
 const inside=(p,r,margin=0)=>p.x>=r.left-margin&&p.x<=r.right+margin&&p.y>=r.top-margin&&p.y<=r.bottom+margin;
 function closest(p,a,b){const dx=b.x-a.x,dz=b.z-a.z,length=dx*dx+dz*dz,t=length?clamp(((p.x-a.x)*dx+(p.z-a.z)*dz)/length):0;return{t,distance:Math.hypot(p.x-a.x-dx*t,p.z-a.z-dz*t)};}
 export function createContinuousTerrain(options={}){
- const regions=Object.fromEntries(Object.entries(factories).map(([id,create])=>[id,create(options)])),counters={samples:0,motions:0},connections=[];
+ const regions=Object.fromEntries(Object.entries(factories).map(([id,create])=>[id,create(id==='peninsula'?{...options,unifiedEffortBridge:true}:options)])),counters={samples:0,motions:0},connections=[];
  function localToWorld(regionId,p){
   const terrain=regions[regionId];if(!terrain||!p)return null;
   const source=terrain.project({...p,y:p.y??p.height??0}),atlas=sourceToAtlas(regionId,source);
@@ -50,13 +50,12 @@ export function createContinuousTerrain(options={}){
  for(const [west,east]of[['fjord','sandsea'],['sandsea','effort'],['effort','bamboo'],['bamboo','wisdom']])addConnection(west+'-'+east,'road',west,east,[endpoint(west,east),endpoint(east,west)],3.6);
  for(const regionId of ['wisdom','effort']){
   const connection=addConnection(regionId+'-peninsula','road',regionId,'peninsula',[endpoint(regionId,'peninsula'),endpoint('peninsula',regionId)],4.2);
-  if(regionId==='effort')connection.landingProfile=Object.freeze({
-   // Native effort-south-landing.png starts 85 logical pixels inland. Its
-   // unobstructed board surface is broad at this existing endpoint, then
-   // narrows within 180 logical pixels to the original 100.8-pixel bridge.
+  if(regionId==='effort'){connection.width=UNIFIED_EFFORT_BRIDGE_LOGICAL_WIDTH/PPU;connection.pixelWidth=UNIFIED_EFFORT_BRIDGE_LOGICAL_WIDTH;connection.landingProfile=Object.freeze({
+   // The north street keeps its broad unobstructed painted mouth, then
+   // narrows within 140 logical pixels to the consistent full timber deck.
    // These are clear paving widths, excluding the stone kerbs and flowers.
-   artwork:'effort-south-landing-1',startPixelWidth:260,taperPixelLength:180,
-  });
+   artwork:'effort-unified-timber-1',startPixelWidth:260,taperPixelLength:140,
+  });}
  }
  const far=endpoint('fjord','peninsula'),west=endpoint('peninsula','fjord'),farPixel=project(far),westPixel=project(west);
  addConnection('fjord-peninsula','road','fjord','peninsula',[far,unproject({x:160,y:farPixel.y},far.y),unproject({x:160,y:westPixel.y},west.y),west],3.6);
@@ -148,9 +147,55 @@ export function createContinuousTerrain(options={}){
  const landmarkRegion=new Map(Object.entries(regions).flatMap(([id,t])=>(t.geography.landmarks||[]).map(m=>[m.id,id])));
  const landmarkAccess=id=>{const regionId=landmarkRegion.get(id);return regionId?mapAccess(regionId,regions[regionId].landmarkAccess(id)):null;};
  const serviceAccess=id=>{for(const[regionId,t]of Object.entries(regions)){const a=t.serviceAccess?.(id);if(a)return mapAccess(regionId,a);}return null;};
+ let legacyPeninsula=null;
+ // Only this bridge's retired market / shifted timber shoulders are eligible.
+ // A position already supported by the new drawing never moves on reload.
+ function recoverRetiredBridgePosition(saved){
+  if(!Number.isFinite(saved?.x)||!Number.isFinite(saved?.z)||isWalkable(saved.x,saved.z,.2))return null;
+  legacyPeninsula??=createPeninsulaTerrain({...options,unifiedEffortBridge:false});
+  const local=worldToLocal('peninsula',saved);
+  if(local){
+   const previous=legacyPeninsula.sample(local.x,local.z,{radius:.2});
+   const apron=['market-west-apron','market-east-apron'].includes(previous.pathId);
+   const shiftedTimber=previous.surfaceId==='north-timber-street'&&previous.pathId==='effort-approach';
+   if(previous.walkable&&(apron||shiftedTimber)){
+    const bridge=regions.peninsula.geography.surfaces.find(s=>s.id==='north-timber-street'),v=previous.pixel.y,xs=[];
+    for(let i=0;i<bridge.polygon.length;i++){
+     const a=bridge.polygon[i],b=bridge.polygon[(i+1)%bridge.polygon.length];
+     if((a[1]<=v&&v<b[1])||(b[1]<=v&&v<a[1]))xs.push(a[0]+(b[0]-a[0])*(v-a[1])/(b[1]-a[1]));
+    }
+    if(xs.length>=2){
+     const target=localToWorld('peninsula',regions.peninsula.pixelToWorld({x:(Math.min(...xs)+Math.max(...xs))/2,y:v}));
+     if(target&&isWalkable(target.x,target.z,.2))return{...sample(target.x,target.z,{radius:.2}),recoveredFrom:apron?'retired-peninsula-market-apron':'realigned-peninsula-timber-shoulder'};
+    }
+   }
+  }
+  const c=connections.find(v=>v.id==='effort-peninsula');if(!c)return null;
+  const a=c.from,b=c.to,pixelLength=Math.hypot(c.points[1].x-c.points[0].x,c.points[1].y-c.points[0].y);
+  const oldBand=(x,z,radius=0)=>{
+   const q=closest({x,z},a,b),width=(100.8+(260-100.8)*(1-clamp(q.t*pixelLength/180)))/PPU;
+   return q.distance+radius<=width/2+EPS?{...q,height:a.y+(b.y-a.y)*q.t}:null;
+  };
+  const q=oldBand(saved.x,saved.z,.2);if(!q)return null;
+  // Reproduce the original complete-foot clearance within that one old band;
+  // old building walls / locked ground cannot turn into a migration shortcut.
+  const oldSupport=(x,z,radius=0)=>{
+   const records=candidates(x,z).map(r=>({regionId:r.regionId,sample:(r.regionId==='peninsula'?legacyPeninsula:regions[r.regionId]).sample(r.local.x,r.local.z,{radius})}));
+   const valid=records.find(r=>r.sample.walkable);if(valid)return{walkable:true,height:valid.sample.height};
+   if(records.some(r=>r.sample.lockedLandmark||r.sample.blockedReason==='wall'))return null;
+   const band=oldBand(x,z,radius);return band?{walkable:true,height:band.height}:null;
+  };
+  const old=oldSupport(saved.x,saved.z,.2);if(!old)return null;
+  for(let i=0;i<12;i++){
+   const angle=i*Math.PI/6,tip=oldSupport(saved.x+Math.cos(angle)*.2,saved.z+Math.sin(angle)*.2);
+   if(!tip||Math.abs(tip.height-old.height)>.34)return null;
+  }
+  const target={x:a.x+(b.x-a.x)*q.t,z:a.z+(b.z-a.z)*q.t};
+  return isWalkable(target.x,target.z,.2)?{...sample(target.x,target.z,{radius:.2}),recoveredFrom:'retired-effort-connector-shoulder'}:null;
+ }
  const entry=localToWorld('wisdom',regions.wisdom.entry);
  function locate(p){const q=sample(p.x,p.z,{radius:0});const local=q.localPosition||worldToLocal(q.regionId,p);return{regionId:q.regionId,localPosition:local,pieceId:q.pieceId??null,connectionId:q.connectionId??null,transport:q.transport};}
  function inspect(){return{version:CONTINUOUS_LAYOUT.version,nativeModules:7,pieces:CONTINUOUS_PIECES.length,logicalSize:[CONTINUOUS_SCENE.width,CONTINUOUS_SCENE.height],sharedCoordinates:true,projection:CONTINUOUS_SCENE.projection,footRadius:.2,speed:5.6,seaSpeed:16.8,connections:connections.map(c=>({id:c.id,kind:c.kind,fromRegion:c.fromRegion,toRegion:c.toRegion,width:c.width,points:c.points,...(c.landingProfile?{landingProfile:c.landingProfile}:{})})),routes:routes.length,regionModules:Object.fromEntries(Object.entries(regions).map(([id,t])=>[id,t.inspect()])),counters:{...counters}};}
- return{entry,routes,paths:routes,connections,sourceToAtlas,localToWorld,worldToLocal,locate,regionTerrain:id=>regions[id],sample,heightAt,normalAt:(x,z)=>rawAt(x,z).normal??{x:0,y:1,z:0},pixelToWorld:unproject,unprojectGround:unproject,worldToPixel:project,project,landmarkAccess,serviceAccess,portalAccess:id=>serviceAccess(id),isWalkable,nearestWalkable,solveMotion,isSailing:p=>rawAt(p.x,p.z).transport==='boat',speedAt:p=>{const q=rawAt(p.x,p.z);return q.transport==='boat'||q.regionId==='peninsula'?16.8:5.6;},isGateOpen:id=>regions[landmarkRegion.get(id)]?.isGateOpen?.(id)??true,inspect,geography:{...CONTINUOUS_SCENE,version:CONTINUOUS_LAYOUT.version,landmarks:[...landmarkRegion.keys()].map(id=>({id})),portals:[],services:[],seaSpeed:16.8,notes:{support:'Original full authored floors plus visible connection roads; ocean support always uses the boat.'}}};
+ return{entry,routes,paths:routes,connections,recoverRetiredBridgePosition,sourceToAtlas,localToWorld,worldToLocal,locate,regionTerrain:id=>regions[id],sample,heightAt,normalAt:(x,z)=>rawAt(x,z).normal??{x:0,y:1,z:0},pixelToWorld:unproject,unprojectGround:unproject,worldToPixel:project,project,landmarkAccess,serviceAccess,portalAccess:id=>serviceAccess(id),isWalkable,nearestWalkable,solveMotion,isSailing:p=>rawAt(p.x,p.z).transport==='boat',speedAt:p=>{const q=rawAt(p.x,p.z);return q.transport==='boat'||q.regionId==='peninsula'?16.8:5.6;},isGateOpen:id=>regions[landmarkRegion.get(id)]?.isGateOpen?.(id)??true,inspect,geography:{...CONTINUOUS_SCENE,version:CONTINUOUS_LAYOUT.version,landmarks:[...landmarkRegion.keys()].map(id=>({id})),portals:[],services:[],seaSpeed:16.8,notes:{support:'Original full authored floors plus visible connection roads; ocean support always uses the boat.'}}};
 }
 export const createTerrain=createContinuousTerrain;

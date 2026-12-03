@@ -1,0 +1,185 @@
+{
+  "result": "pass",
+  "baseline": "1e1c33a244d9aef1442e431a7838050e67ff8f0b",
+  "branch": "fix/unified-effort-bridge",
+  "scope": "One complete Effort Plains to Eightfold Peninsula timber crossing, including both old halves and their landings. Other module joins are subsequent local work.",
+  "art": {
+    "source": "game25D/continuous/assets/unified-effort-bridge.png",
+    "nativeSize": [
+      1024,
+      1536
+    ],
+    "sha256": "a7239b33dd8500acccd65902f684abb0d5c329cb09dda8f3d90d4316278d9154",
+    "nativeRGBCopiedUnchanged": true,
+    "logicalPlacement": {
+      "left": 5563.125,
+      "top": 3350,
+      "scale": 0.75
+    },
+    "composition": "One complete original painting in both world and overview. Organic vector-only alpha prepared once as PNG, no source-RGB canvas work, no new renderer or animation loop."
+  },
+  "functionalCPU": {
+    "result": "pass",
+    "groups": [
+      "standalone-original-painting-geography-and-side-decks-retained",
+      "complete-foot-on-centre-and-both-inner-bridge-shoulders",
+      "both-directions-real-dt-step-through-connector-and-native-joint",
+      "removed-market-platforms-and-bridge-side-sea-are-not-walking-floor",
+      "four-original-eightfold-landmarks-reading-qualification-and-plaza-retained",
+      "retired-platform-and-realigned-or-narrowed-bridge-saves-recover-locally",
+      "physical-automatic-plans-still-cross-entire-bridge-both-directions"
+    ],
+    "evidence": {
+      "path": "/workspace/artifacts/sutrazen-unified-bridge-qa/final-cpu.json",
+      "sha256": "c4d90659b6f6ed986a5b99767e727a9e0fdcc3929908eb8431420369569c1fe7"
+    }
+  },
+  "geometry": {
+    "result": "pass",
+    "groups": [
+      "default standalone keeps exact original surfaces solids routes and terrain samples",
+      "only two old market aprons routes and six posts removed for continuous mode",
+      "constant timber body shoulders and the narrow dry shore remain full-sole walkable",
+      "centreline and approach reading points keep original heights and atlas alignment",
+      "cleared old market platforms and outside ocean have no invisible floor",
+      "old saved positions recover only from retired aprons onto same-height bridge centre",
+      "full bridge three physical lanes step both ways at 60 and 30fps"
+    ],
+    "parameters": {
+      "bodyWidthLogical": 100,
+      "northMouthLogical": 260,
+      "northTaperLogicalLength": 140,
+      "shoreNativeY": [
+        411,
+        439,
+        452
+      ],
+      "shoreWidthLogical": [
+        100,
+        100,
+        80
+      ],
+      "actualNativePaintPlacement": {
+        "left": 5563.125,
+        "top": 3350,
+        "scale": 0.75
+      },
+      "paintedCentreSamplesNative": [
+        [
+          128,
+          538
+        ],
+        [
+          320,
+          512
+        ],
+        [
+          480,
+          495.5
+        ],
+        [
+          600,
+          484
+        ],
+        [
+          850,
+          470.5
+        ],
+        [
+          1100,
+          454.5
+        ],
+        [
+          1280,
+          452
+        ],
+        [
+          1367,
+          452
+        ]
+      ]
+    },
+    "walks": 12,
+    "evidence": {
+      "path": "/workspace/artifacts/sutrazen-unified-effort-bridge/geometry-validation.json",
+      "sha256": "a5740a4f2c68cd6fbdfd40d685b66286b1f2b4cb158e81ae46c4f1ea41647492"
+    }
+  },
+  "savedShoulders": {
+    "result": "pass",
+    "groups": [
+      "realigned old Peninsula timber shoulders restore at the same projected y",
+      "old taper shoulder positions restore only after original full-sole support is confirmed",
+      "outside the original corridor and all unrelated invalid points are rejected"
+    ],
+    "evidence": {
+      "path": "/workspace/artifacts/sutrazen-unified-effort-bridge/saved-shoulders-validation.json",
+      "sha256": "e78a6853f69e4c3e6da7a324a923582d402ff9761275c5b6c0e86708be1e832c"
+    }
+  },
+  "rasterSoleCrosscheck": {
+    "result": "pass",
+    "points": 9696,
+    "waterContacts": [],
+    "limit": "RGB sample is supplementary evidence that these foot-ring tips do not hit painted blue water; brown color alone does not prove a walkable board. The physical floor tests remain separate.",
+    "evidence": {
+      "path": "/workspace/artifacts/sutrazen-unified-effort-bridge/raster-foot-validation.json",
+      "sha256": "60aa815c66c741ea68b888e7b36fa67d0eae828f2afe2f222326dbaafb08b043"
+    }
+  },
+  "browser": {
+    "result": "pass",
+    "groups": [
+      "complete-bridge-mainland-to-peninsula",
+      "complete-bridge-peninsula-to-mainland",
+      "bridge-inner-shoulders-and-overview",
+      "legacy-bridge-saves-recover-with-yaw",
+      "iphone-size-portrait-joint",
+      "iphone-size-landscape-coast"
+    ],
+    "sourceStable": true,
+    "javascriptErrors": [],
+    "httpErrors": [],
+    "input": "Trusted circular touch via browser input; actual scene ticks and state, no teleport during traversal.",
+    "cacheCohort": "unified-effort-bridge-1",
+    "evidence": {
+      "path": "/workspace/artifacts/sutrazen-unified-bridge-qa/browser-final/report.json",
+      "sha256": "099b0d9f81035b5311125fdf763ef75175b672dd6532ee8f7a54a301102e5e0b"
+    }
+  },
+  "protectedSource": {
+    "result": "pass",
+    "files": 49,
+    "evidence": {
+      "path": "/workspace/artifacts/sutrazen-unified-bridge-release/protected-local.json",
+      "sha256": "d2603d16b82321c99197305e02c82803a46171569f3946ffe99fd340dbe89dde"
+    }
+  },
+  "initialEvidence": [
+    "/workspace/artifacts/sutrazen-unified-bridge-qa/baseline.json",
+    "/workspace/artifacts/sutrazen-unified-bridge-qa/preflight-static/",
+    "/workspace/artifacts/sutrazen-unified-bridge-qa/preflight-coast-refine/"
+  ],
+  "resolvedFindings": [
+    "One native full-length painting removes the original midway board/grain/rail/platform/half-building discontinuity.",
+    "Initial broad southern alpha displayed a rectangular flowerbank and mismatched horizontal stone row. Contracted alpha to the central landing before that row, restoring original gardens.",
+    "A covered old Effort ground-rail foreground post floated above the new north landing. Retired covered sourceFoot.y>=840 ground-rail tails only in continuous rendering.",
+    "Measured source deck is narrower and shifted from the prompt: adjusted physical width to100logical and aligned centres to actual PNG; north taper reduced to140logical.",
+    "Retired market and newly realigned bridge/neck shoulders require scoped saved-position recovery; legal saves and all outside areas are kept unchanged."
+  ],
+  "visualLimits": [
+    "Mild soft sea-color variation remains around the complete painting; no claim of every world seam being invisible.",
+    "Existing peninsula east/west large brick bands and source-cut shore/flower borders are outside this crossing fix."
+  ],
+  "deviceLimits": "Chromium software GL with phone-size portrait/landscape and trusted touch is not physical iPad/iPhone Safari or installed PWA testing.",
+  "runtimeSHA256": {
+    "game25D/continuous/artwork.js": "d855c3fd4cf87d03d0cb7f2438b9aa27d6e391046edcb93d0979a781cae90389",
+    "game25D/continuous/assets/unified-effort-bridge.png": "a7239b33dd8500acccd65902f684abb0d5c329cb09dda8f3d90d4316278d9154",
+    "game25D/continuous/continuous.js": "f6e345f280b8dfa7644af54e5b248ba8d1e1f86962c0707a88ef68a9a29a4ff5",
+    "game25D/continuous/index.html": "2bdedff1f749d69804bbfe126ce95eaec81d9acb220fab0c04a6a18333528301",
+    "game25D/continuous/terrain.js": "2f8d22d6aa5846cf62093c0d95d02dead57f2ad8cc56ab28ea79f0f22a6e9aeb",
+    "game25D/continuous/unified-bridge-art.js": "aae5ca1497a3a91252fa321380b7e695c3c741ab17c5301a97019be45d8eeb1a",
+    "game25D/peninsula/terrain.js": "8fe59552a91ed025d867b85a1ba8f96ca9ec651c7152654d89cbe5e68ccc55bf"
+  },
+  "release": "PR/main-root managed Pages; exact merge/run and normal-TLS public-byte proof is stored separately after publication."
+}
