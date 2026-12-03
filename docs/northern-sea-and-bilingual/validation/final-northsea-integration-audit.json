@@ -1,0 +1,828 @@
+{
+  "result": "pass",
+  "findings": [],
+  "scope": "Independent final read-only diff/static invariants and pure Node module checks. No browser/GPU or production claim.",
+  "originMain": "40a17d053768e9676854d655a6ba35da860d97e3",
+  "tests": [
+    {
+      "name": "original-route-still-exactly-fourteen-books",
+      "result": "pass"
+    },
+    {
+      "name": "all-seven-northsea-landmarks-retain-original-book-access-at-every-prefix",
+      "result": "pass",
+      "cases": 105
+    },
+    {
+      "name": "only-original-roots-and-seven-factors-books-map-northsea",
+      "result": "pass"
+    },
+    {
+      "name": "original-fjord-geometry-ferries-landmarks-surfaces-unchanged-apart-from-added-northsea-portal-and-audited-entry",
+      "result": "pass"
+    },
+    {
+      "name": "harbor-choice-and-hidden-voyage-share-the-existing-safe-far-bank-boarding-point",
+      "result": "pass"
+    },
+    {
+      "name": "both-region-arrivals-are-physical-and-retain-no-unlock-writes",
+      "result": "pass"
+    },
+    {
+      "name": "qualification-story-opening-music-journey-original-actor-ferry-2d-3d-and-four-truths-byte-identical",
+      "result": "pass",
+      "files": 16
+    },
+    {
+      "name": "all-seven-entry-modules-use-one-new-regions-and-controller-cohort",
+      "result": "pass",
+      "regions": [
+        "wisdom",
+        "bamboo",
+        "effort",
+        "sandsea",
+        "fjord",
+        "peninsula",
+        "northsea"
+      ]
+    },
+    {
+      "name": "async-ferry-choice-rechecks-progress-required-story-nearness-and-access-before-action",
+      "result": "pass"
+    }
+  ],
+  "originalFiles": [
+    {
+      "file": "play/route/data.js",
+      "unchanged": true,
+      "sha256": "40085cfcc88b7062d11add91a3c111d50fe5a8c16d2c447fadd234fa4a072326"
+    },
+    {
+      "file": "play/route/eligibility.js",
+      "unchanged": true,
+      "sha256": "886c969bf75ad09c808e3c2027d7333c2022350162af9027493e459ea7e17229"
+    },
+    {
+      "file": "play/story/flow.js",
+      "unchanged": true,
+      "sha256": "cecf44b0752ac2371f6f3e193c361581bf1a00ce69b460efc44d1a9ab56f60e9"
+    },
+    {
+      "file": "play/story/data.js",
+      "unchanged": true,
+      "sha256": "5b77a5099dabf21e28240f3410e75800e8b3d6d825ccc51008f763561dc74826"
+    },
+    {
+      "file": "play/story/store.js",
+      "unchanged": true,
+      "sha256": "4ba829c9a868173c54fc0182fa32e276b8c15f3f7b64ef66ccaab1236ed542c3"
+    },
+    {
+      "file": "play/story/pending.js",
+      "unchanged": true,
+      "sha256": "3835270982aabc881ec59de620e0fb3351110394a0cf06934a00020f9d8f1e9f"
+    },
+    {
+      "file": "play/opening/data.js",
+      "unchanged": true,
+      "sha256": "c7989ffb40729dcfbfbc949f7ce71b721f8e919691080b41d30cf61cff8b020d"
+    },
+    {
+      "file": "play/audio/music.js",
+      "unchanged": true,
+      "sha256": "ce17208cd9700a2ec341833c9f8d31cb8c2f73c95cda90e017a95672875704d1"
+    },
+    {
+      "file": "game3D/journey.js",
+      "unchanged": true,
+      "sha256": "a9857055abb9bf2a6bb656af943427923832f756c2bbdee4c9833a21983af961"
+    },
+    {
+      "file": "game25D/world/progression.js",
+      "unchanged": true,
+      "sha256": "36d5cca382e65920d9e5bf35724c8811534c8cae4a38f458e5b394e4a84b3ecb"
+    },
+    {
+      "file": "game25D/painted-traveller.js",
+      "unchanged": true,
+      "sha256": "f13ef4fd3e4683be065c5ba4a5378bf5ac80ef80b953a6c5e845ea05e84f519d"
+    },
+    {
+      "file": "game25D/ferry-ride.js",
+      "unchanged": true,
+      "sha256": "b8ca6a0adbd13a7f37fd26a6f0e21b2ff2bc0b3eff4169eacdc3083230bb6252"
+    },
+    {
+      "file": "play/worldmap-v4/data.js",
+      "unchanged": true,
+      "sha256": "57c7e75fbdc4297b21eb9e6f3eac9b1823032279f99a583aedf5c9165044ef85"
+    },
+    {
+      "file": "game/index.html",
+      "unchanged": true,
+      "sha256": "04a7a3613eeed6263c095bd7c09427996a9b7c7f64ca492f7525bf5f55171e91"
+    },
+    {
+      "file": "game3D/index.html",
+      "unchanged": true,
+      "sha256": "a2ca7f29ff93398534ec84627162ebf6ad530c19486387fbca1e0e5fbd8fae61"
+    },
+    {
+      "file": "four-truths/index.html",
+      "unchanged": true,
+      "sha256": "3332f0fb8ad741f1cdff5e43c081e13305746a00d80d6fd7c83b6f22ebd37513"
+    }
+  ],
+  "gateChecks": [
+    {
+      "prefix": 0,
+      "id": "faculties_overview",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 0,
+      "id": "faith-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 0,
+      "id": "mindfulness-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 0,
+      "id": "effort-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 0,
+      "id": "concentration-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 0,
+      "id": "wisdom-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 0,
+      "id": "awakening_overview",
+      "alias": "awakening_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 1,
+      "id": "faculties_overview",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 1,
+      "id": "faith-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 1,
+      "id": "mindfulness-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 1,
+      "id": "effort-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 1,
+      "id": "concentration-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 1,
+      "id": "wisdom-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 1,
+      "id": "awakening_overview",
+      "alias": "awakening_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 2,
+      "id": "faculties_overview",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 2,
+      "id": "faith-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 2,
+      "id": "mindfulness-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 2,
+      "id": "effort-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 2,
+      "id": "concentration-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 2,
+      "id": "wisdom-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 2,
+      "id": "awakening_overview",
+      "alias": "awakening_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 3,
+      "id": "faculties_overview",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 3,
+      "id": "faith-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 3,
+      "id": "mindfulness-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 3,
+      "id": "effort-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 3,
+      "id": "concentration-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 3,
+      "id": "wisdom-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 3,
+      "id": "awakening_overview",
+      "alias": "awakening_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 4,
+      "id": "faculties_overview",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 4,
+      "id": "faith-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 4,
+      "id": "mindfulness-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 4,
+      "id": "effort-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 4,
+      "id": "concentration-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 4,
+      "id": "wisdom-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 4,
+      "id": "awakening_overview",
+      "alias": "awakening_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 5,
+      "id": "faculties_overview",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 5,
+      "id": "faith-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 5,
+      "id": "mindfulness-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 5,
+      "id": "effort-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 5,
+      "id": "concentration-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 5,
+      "id": "wisdom-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 5,
+      "id": "awakening_overview",
+      "alias": "awakening_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 6,
+      "id": "faculties_overview",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 6,
+      "id": "faith-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 6,
+      "id": "mindfulness-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 6,
+      "id": "effort-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 6,
+      "id": "concentration-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 6,
+      "id": "wisdom-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 6,
+      "id": "awakening_overview",
+      "alias": "awakening_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 7,
+      "id": "faculties_overview",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 7,
+      "id": "faith-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 7,
+      "id": "mindfulness-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 7,
+      "id": "effort-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 7,
+      "id": "concentration-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 7,
+      "id": "wisdom-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 7,
+      "id": "awakening_overview",
+      "alias": "awakening_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 8,
+      "id": "faculties_overview",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 8,
+      "id": "faith-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 8,
+      "id": "mindfulness-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 8,
+      "id": "effort-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 8,
+      "id": "concentration-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 8,
+      "id": "wisdom-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 8,
+      "id": "awakening_overview",
+      "alias": "awakening_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 9,
+      "id": "faculties_overview",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 9,
+      "id": "faith-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 9,
+      "id": "mindfulness-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 9,
+      "id": "effort-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 9,
+      "id": "concentration-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 9,
+      "id": "wisdom-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 9,
+      "id": "awakening_overview",
+      "alias": "awakening_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 10,
+      "id": "faculties_overview",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 10,
+      "id": "faith-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 10,
+      "id": "mindfulness-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 10,
+      "id": "effort-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 10,
+      "id": "concentration-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 10,
+      "id": "wisdom-root-power",
+      "alias": "faculties_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 10,
+      "id": "awakening_overview",
+      "alias": "awakening_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 11,
+      "id": "faculties_overview",
+      "alias": "faculties_overview",
+      "canRead": true
+    },
+    {
+      "prefix": 11,
+      "id": "faith-root-power",
+      "alias": "faculties_overview",
+      "canRead": true
+    },
+    {
+      "prefix": 11,
+      "id": "mindfulness-root-power",
+      "alias": "faculties_overview",
+      "canRead": true
+    },
+    {
+      "prefix": 11,
+      "id": "effort-root-power",
+      "alias": "faculties_overview",
+      "canRead": true
+    },
+    {
+      "prefix": 11,
+      "id": "concentration-root-power",
+      "alias": "faculties_overview",
+      "canRead": true
+    },
+    {
+      "prefix": 11,
+      "id": "wisdom-root-power",
+      "alias": "faculties_overview",
+      "canRead": true
+    },
+    {
+      "prefix": 11,
+      "id": "awakening_overview",
+      "alias": "awakening_overview",
+      "canRead": false
+    },
+    {
+      "prefix": 12,
+      "id": "faculties_overview",
+      "alias": "faculties_overview",
+      "canRead": true
+    },
+    {
+      "prefix": 12,
+      "id": "faith-root-power",
+      "alias": "faculties_overview",
+      "canRead": true
+    },
+    {
+      "prefix": 12,
+      "id": "mindfulness-root-power",
+      "alias": "faculties_overview",
+      "canRead": true
+    },
+    {
+      "prefix": 12,
+      "id": "effort-root-power",
+      "alias": "faculties_overview",
+      "canRead": true
+    },
+    {
+      "prefix": 12,
+      "id": "concentration-root-power",
+      "alias": "faculties_overview",
+      "canRead": true
+    },
+    {
+      "prefix": 12,
+      "id": "wisdom-root-power",
+      "alias": "faculties_overview",
+      "canRead": true
+    },
+    {
+      "prefix": 12,
+      "id": "awakening_overview",
+      "alias": "awakening_overview",
+      "canRead": true
+    },
+    {
+      "prefix": 13,
+      "id": "faculties_overview",
+      "alias": "faculties_overview",
+      "canRead": true
+    },
+    {
+      "prefix": 13,
+      "id": "faith-root-power",
+      "alias": "faculties_overview",
+      "canRead": true
+    },
+    {
+      "prefix": 13,
+      "id": "mindfulness-root-power",
+      "alias": "faculties_overview",
+      "canRead": true
+    },
+    {
+      "prefix": 13,
+      "id": "effort-root-power",
+      "alias": "faculties_overview",
+      "canRead": true
+    },
+    {
+      "prefix": 13,
+      "id": "concentration-root-power",
+      "alias": "faculties_overview",
+      "canRead": true
+    },
+    {
+      "prefix": 13,
+      "id": "wisdom-root-power",
+      "alias": "faculties_overview",
+      "canRead": true
+    },
+    {
+      "prefix": 13,
+      "id": "awakening_overview",
+      "alias": "awakening_overview",
+      "canRead": true
+    },
+    {
+      "prefix": 14,
+      "id": "faculties_overview",
+      "alias": "faculties_overview",
+      "canRead": true
+    },
+    {
+      "prefix": 14,
+      "id": "faith-root-power",
+      "alias": "faculties_overview",
+      "canRead": true
+    },
+    {
+      "prefix": 14,
+      "id": "mindfulness-root-power",
+      "alias": "faculties_overview",
+      "canRead": true
+    },
+    {
+      "prefix": 14,
+      "id": "effort-root-power",
+      "alias": "faculties_overview",
+      "canRead": true
+    },
+    {
+      "prefix": 14,
+      "id": "concentration-root-power",
+      "alias": "faculties_overview",
+      "canRead": true
+    },
+    {
+      "prefix": 14,
+      "id": "wisdom-root-power",
+      "alias": "faculties_overview",
+      "canRead": true
+    },
+    {
+      "prefix": 14,
+      "id": "awakening_overview",
+      "alias": "awakening_overview",
+      "canRead": true
+    }
+  ],
+  "limitations": [
+    "No browser, GPU, manual touch, FPS, installed PWA or physical Safari test performed.",
+    "This is not a fresh full 64-route matrix; existing regional CPU/browser reports were read as prior evidence only.",
+    "Read-only audit; production deployment and untracked-file staging remain release-owner work."
+  ],
+  "resolvedFindings": [
+    {
+      "id": "NORTHSEA-ENTRY",
+      "severity": "medium",
+      "status": "resolved-and-rechecked",
+      "file": "game25D/fjord/geography.js:103",
+      "problem": "Adding the northsea portal at array index zero changed entryPixel derived from portals[0].arrival, moving default fresh fjord entry from the original near shore to the far shore.",
+      "beforeFix": {
+        "originalEntry": {
+          "x": 1786.25,
+          "y": 600,
+          "height": 0.4
+        },
+        "regressedEntry": {
+          "x": 687.5,
+          "y": 306.25,
+          "height": 0.29583333333333334
+        }
+      },
+      "fix": "Root explicitly derives default entryPixel from the sandsea portal by ID; the new northsea portal and its far-bank arrival remain available.",
+      "recheck": "Fresh Node import compared entryPixel exactly to origin/main and all remaining original geography fields after excluding the single new portal; both pass."
+    }
+  ],
+  "checkedUtc": "2026-12-03T01:40:24.672060+00:00",
+  "changedSources": [
+    {
+      "file": "game25D/region-scene.js",
+      "sha256": "6aca5501311d5489178389b66292445ddc004407e7779123c866607331116402"
+    },
+    {
+      "file": "game25D/regions.js",
+      "sha256": "a03e9ec5c3ec3f8df6a9801a403da9ee6259b71c311f8440a6ec9ed93811aea1"
+    },
+    {
+      "file": "game25D/region-fast-travel.js",
+      "sha256": "9f016f090f466aed17e8b775bb3af2411bc7abf37d729378083ad1fa02f4aa07"
+    },
+    {
+      "file": "game25D/fjord/geography.js",
+      "sha256": "977c7d87c23ad027e4cdfeae44af29c5124253898ae69c7a4c20cebcda3bfe8f"
+    },
+    {
+      "file": "game25D/fjord/ferry-destinations.js",
+      "sha256": "df47d478aa720e12aacb280c5ae52d68bee24908ea01a479ec3128f7d903c492"
+    },
+    {
+      "file": "game25D/northsea/navigation.js",
+      "sha256": "76eaa6fb6a6f0bc9dd9f6a956d607693a01ba624f12ce0df193d461c9aefbc25"
+    },
+    {
+      "file": "game25D/northsea/terrain.js",
+      "sha256": "77e025c9de9f50dc80f8d62121ccb87fa5a73def46bb0475836a6d2e4f3c1687"
+    }
+  ]
+}

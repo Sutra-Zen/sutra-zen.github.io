@@ -1,2 +1,12 @@
 @import url("../region.css?v=faith-fjord-1");
 :root{--region-art:url("/game25D/fjord/assets/fjord-region-connected.png")}
+
+.fjord-ferry-destinations{width:min(94vw,560px);max-height:calc(100dvh - 32px);padding:22px;border:1px solid #aabfb2;border-radius:18px;background:#f9f7ed;color:#234b48;overflow:auto}
+.fjord-ferry-destinations::backdrop{background:#071d26b8}
+.fjord-ferry-destinations header{display:flex;align-items:center;justify-content:space-between;gap:18px}
+.fjord-ferry-destinations h2{margin:0;font-size:1.2rem;line-height:1.5}
+.fjord-ferry-destinations header button{flex:0 0 44px;min-height:44px;border:1px solid #92aea5;border-radius:50%;background:#fffdf7;color:#234b48;font-size:1.6rem;cursor:pointer}
+.fjord-ferry-options{display:grid;gap:12px}
+.fjord-ferry-options button{display:grid;gap:7px;min-height:84px;padding:16px;border:1px solid #86aaa5;border-radius:12px;background:#e3f4ee;color:#234b48;text-align:left;cursor:pointer;font:inherit;touch-action:manipulation}
+.fjord-ferry-options strong{font-size:1.12rem}.fjord-ferry-options span{line-height:1.6}
+.fjord-ferry-destinations button:focus-visible{outline:3px solid #2e7e86;outline-offset:3px}

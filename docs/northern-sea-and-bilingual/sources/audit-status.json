@@ -1,0 +1,1565 @@
+{
+  "checkedUtc": "2026-12-03T01:43:41.161873+00:00",
+  "currentScope": {
+    "guides": 13,
+    "sourceCards": 91,
+    "selectedUniqueDatasets": 66,
+    "selectedUniqueUnits": 1853,
+    "renderedUnitInstances": 2003
+  },
+  "currentConclusion": "Source text/IDs/provenance checks and stated manual samples pass. Reported A/C source-card/paratext corrections are verified resolved. MN10 selected source data retains explicit DN22 supplementation; its18 colophons are independently source-located and final targeted rendering QA passes. No claim of all2003 instances manually read for semantic equivalence.",
+  "manualCoverage": {
+    "A": {
+      "reviewedUnits": 159,
+      "totalUnits": 449,
+      "completeDatasets": [
+        "mn148",
+        "ud1.10",
+        "sn22.48",
+        "sn22.56"
+      ],
+      "sampledOtherDatasets": 21,
+      "notFullyManuallyReviewed": true
+    },
+    "B": {
+      "mechanicalDatasetsPass": 17,
+      "fullyReadSemanticDatasets": [
+        "mn118",
+        "sn51.20",
+        "sn51.22",
+        "an6.55",
+        "an10.53",
+        "an5.98",
+        "sn49.23-34"
+      ],
+      "fullyReadBodyUnits": 150,
+      "sampledSemanticDatasets": [
+        "an4.14",
+        "an4.170",
+        "an4.49",
+        "mn19",
+        "sn22.90",
+        "sn47.4",
+        "sn49.1-12",
+        "sn51.11",
+        "sn51.13",
+        "sn51.15"
+      ],
+      "sampledBodyUnits": 57,
+      "directFullMappingsVerifiedExcludingPendingMN10": 12,
+      "originalGuideCardIdsVerified": 27,
+      "blockingIssuesFound": 0
+    },
+    "C": {
+      "dn2FullReadUnits": 49,
+      "dn33BoundaryUnits": 152,
+      "mn117FullReadUnits": 46,
+      "otherBoundarySamples": 63,
+      "sn45_21PostCorrectionFullReadUnits": 3,
+      "limits": "DN33 is a heading/boundary audit; long interior passages not all read. No claim that all 1088 C units or all 2003 rendered instances received full manual semantic review."
+    }
+  },
+  "historicalSnapshotsMaySayOpenOrPending": true,
+  "resolutionRecord": "corrections-verification.json",
+  "auditRecords": [
+    {
+      "sourceMarkdownFilename": "independent-a-audit.md",
+      "sourceMarkdownSha256": "56a8ce3c82cad22ffb7fd915a67115b44c6fe19b1941f34b898d53fca8d49c0a",
+      "sourceJsonFilename": "independent-a-audit.json",
+      "sourceJsonSha256": "626cd593c0ba32c82653133a536fc0d31f4b4d343b97485ce0beed89cb028f36",
+      "originalMarkdownSnapshot": "# Group A 獨立來源及配對審核\n\n原文保真及已人工核對的配對通過；發現一項確定的題記顯示順序問題。只讀 repository 與 Group A，未修改經文、UI 或發布。\n\n## 待修：A-F2 品攝頌標頭倒置\n\nSN22.82、SN48.10 原 HTML 是「被食品第八，其攝頌：／單純品第一，其攝頌：」接 uddanagatha。資料把標頭存未定位 colophon，攝頌存末尾中文單側單元；生成器先輸出攝頌，才附標頭。直接讀目前生成 HTML 已確認倒置：SN22.82 攝頌／標頭字位置9812／9850；SN48.10 為4564／4603。文字沒有遺失。應補 afterUnitId 或將整個品末段存有序 paratext；SN22.82 十問總結 gatha 仍屬本經正文。\n\n## 全文與來源核驗\n\n獨立用 lxml DOM 擷取，未調用 A 的 alignment_tools 或既有 audit parser。25經449單元全檢：兩語正文去Unicode空白後原字符序列精確相同；英文原segment與中文本地段ID依序恰一次；標題、題記、footer、UD參考註和譯者證據保留；原來源SHA匹配。共享資料的units、paratext、sources與artifacts完全一致。\n\n初查25經缺頂層coverage與licenses，已回報root由整合層依核驗結果補齊；原sources內分語授權及UI授權連結正確。此schema觀察仍須最終整合再確認，並非經文遺失。\n\n## 人工實際覆蓋\n\n**159／449單元；未宣稱人工逐段讀完全部449單元。** 完整讀MN148全部36、UD1.10全部20、SN22.48全部10、SN22.56全部30（共96）；其餘21經各抽3單元（共63）。每個確切unit ID列在JSON的manualReview。\n\nMN148完整檢視六組六法、眼等六項無我、有身集滅、樂苦捨與貪/瞋/無明隨眠、反面捨斷、厭離解脫與六十比丘結語。意處論證中文展開、英文部分省略，保持各自原文。SN22.48五蘊與五取蘊區別、SN22.56逐蘊集滅道與原英文空白重複段正確；沒有補譯。\n\nUD1.10完整核對敘事、三請法、核心教誡、解脫、死亡、建塔、涅槃偈與尾句。方括譯註、[SN.35.95]及泰國經卷註原樣保留；參考段另外保存，未當經文。SN22.91「所有色」確是原鏡本字樣，A已有不校改說明。\n\n## 映射、備份與授權\n\n獨立helper讀五專頁DOM全部36卡，與inventory、mapping及共享guide-map一致，原href保留。重抓全部28個SA官方API：23張掛讀卡均full且resembling=false；2張related的候選resembling=true，未掛對讀；4張same為同經；7張none誠實保留。SA455回應key是sa454-455，需展平values查證。\n\n51個來源manifest檔案bytes/SHA全檢；另新抓7個immutable URL（MN148中英、SN22.48中英、UD1.10中英與備份menu.js），均同保存hash。\n\nUD1.10中文明列Yoshikichi99/zcj-reader公開備份，commit ef4308bccd3f3683d8e89d75d26f9571fd963753，**不是SC中文鏡本**；原網址與backupURL分存，標題載莊春江譯，原卡引句與巴利題名存在。menu.js備份直接載莊家開放、署名／非商業／相同方式分享4.0；英文另標CC0。其他24中文採SC pinned legacy；英文均為Bilara pinned Sujato。\n\n詳證：[映射審核](independent-a-mapping-audit.md)、[完整JSON](independent-a-audit.json)。未用browser/GPU、未測正式站或原莊站即時可達性。本報告記錄修正前快照；F2修正後需定向重查。\n",
+      "manualReview": [
+        {
+          "id": "an5.15",
+          "reviewType": "sample",
+          "unitIds": [
+            "an5.15-u003",
+            "an5.15-u005",
+            "an5.15-u007"
+          ],
+          "reviewedUnits": 3,
+          "totalUnits": 7,
+          "result": "No meaning-boundary misalignment or synthetic translation found in reviewed units."
+        },
+        {
+          "id": "mn148",
+          "reviewType": "complete",
+          "unitIds": [
+            "mn148-u001",
+            "mn148-u002",
+            "mn148-u003",
+            "mn148-u004",
+            "mn148-u005",
+            "mn148-u006",
+            "mn148-u007",
+            "mn148-u008",
+            "mn148-u009",
+            "mn148-u010",
+            "mn148-u011",
+            "mn148-u012",
+            "mn148-u013",
+            "mn148-u014",
+            "mn148-u015",
+            "mn148-u016",
+            "mn148-u017",
+            "mn148-u018",
+            "mn148-u019",
+            "mn148-u020",
+            "mn148-u021",
+            "mn148-u022",
+            "mn148-u023",
+            "mn148-u024",
+            "mn148-u025",
+            "mn148-u026",
+            "mn148-u027",
+            "mn148-u028",
+            "mn148-u029",
+            "mn148-u030",
+            "mn148-u031",
+            "mn148-u032",
+            "mn148-u033",
+            "mn148-u034",
+            "mn148-u035",
+            "mn148-u036"
+          ],
+          "reviewedUnits": 36,
+          "totalUnits": 36,
+          "result": "No meaning-boundary misalignment or synthetic translation found in reviewed units."
+        },
+        {
+          "id": "sn12.2",
+          "reviewType": "sample",
+          "unitIds": [
+            "sn12.2-u007",
+            "sn12.2-u013",
+            "sn12.2-u018"
+          ],
+          "reviewedUnits": 3,
+          "totalUnits": 18,
+          "result": "No meaning-boundary misalignment or synthetic translation found in reviewed units."
+        },
+        {
+          "id": "sn12.39",
+          "reviewType": "sample",
+          "unitIds": [
+            "sn12.39-u002",
+            "sn12.39-u003",
+            "sn12.39-u004"
+          ],
+          "reviewedUnits": 3,
+          "totalUnits": 4,
+          "result": "No meaning-boundary misalignment or synthetic translation found in reviewed units."
+        },
+        {
+          "id": "sn12.51",
+          "reviewType": "sample",
+          "unitIds": [
+            "sn12.51-u015",
+            "sn12.51-u030",
+            "sn12.51-u044"
+          ],
+          "reviewedUnits": 3,
+          "totalUnits": 44,
+          "result": "No meaning-boundary misalignment or synthetic translation found in reviewed units."
+        },
+        {
+          "id": "sn12.61",
+          "reviewType": "sample",
+          "unitIds": [
+            "sn12.61-u003",
+            "sn12.61-u006",
+            "sn12.61-u008"
+          ],
+          "reviewedUnits": 3,
+          "totalUnits": 8,
+          "result": "No meaning-boundary misalignment or synthetic translation found in reviewed units."
+        },
+        {
+          "id": "sn12.65",
+          "reviewType": "sample",
+          "unitIds": [
+            "sn12.65-u010",
+            "sn12.65-u019",
+            "sn12.65-u028"
+          ],
+          "reviewedUnits": 3,
+          "totalUnits": 28,
+          "result": "No meaning-boundary misalignment or synthetic translation found in reviewed units."
+        },
+        {
+          "id": "sn12.66",
+          "reviewType": "sample",
+          "unitIds": [
+            "sn12.66-u013",
+            "sn12.66-u025",
+            "sn12.66-u037"
+          ],
+          "reviewedUnits": 3,
+          "totalUnits": 37,
+          "result": "No meaning-boundary misalignment or synthetic translation found in reviewed units."
+        },
+        {
+          "id": "sn14.9",
+          "reviewType": "sample",
+          "unitIds": [
+            "sn14.9-u003",
+            "sn14.9-u006",
+            "sn14.9-u008"
+          ],
+          "reviewedUnits": 3,
+          "totalUnits": 8,
+          "result": "No meaning-boundary misalignment or synthetic translation found in reviewed units."
+        },
+        {
+          "id": "sn22.47",
+          "reviewType": "sample",
+          "unitIds": [
+            "sn22.47-u003",
+            "sn22.47-u005",
+            "sn22.47-u007"
+          ],
+          "reviewedUnits": 3,
+          "totalUnits": 7,
+          "result": "No meaning-boundary misalignment or synthetic translation found in reviewed units."
+        },
+        {
+          "id": "sn22.48",
+          "reviewType": "complete",
+          "unitIds": [
+            "sn22.48-u001",
+            "sn22.48-u002",
+            "sn22.48-u003",
+            "sn22.48-u004",
+            "sn22.48-u005",
+            "sn22.48-u006",
+            "sn22.48-u007",
+            "sn22.48-u008",
+            "sn22.48-u009",
+            "sn22.48-u010"
+          ],
+          "reviewedUnits": 10,
+          "totalUnits": 10,
+          "result": "No meaning-boundary misalignment or synthetic translation found in reviewed units."
+        },
+        {
+          "id": "sn22.56",
+          "reviewType": "complete",
+          "unitIds": [
+            "sn22.56-u001",
+            "sn22.56-u002",
+            "sn22.56-u003",
+            "sn22.56-u004",
+            "sn22.56-u005",
+            "sn22.56-u006",
+            "sn22.56-u007",
+            "sn22.56-u008",
+            "sn22.56-u009",
+            "sn22.56-u010",
+            "sn22.56-u011",
+            "sn22.56-u012",
+            "sn22.56-u013",
+            "sn22.56-u014",
+            "sn22.56-u015",
+            "sn22.56-u016",
+            "sn22.56-u017",
+            "sn22.56-u018",
+            "sn22.56-u019",
+            "sn22.56-u020",
+            "sn22.56-u021",
+            "sn22.56-u022",
+            "sn22.56-u023",
+            "sn22.56-u024",
+            "sn22.56-u025",
+            "sn22.56-u026",
+            "sn22.56-u027",
+            "sn22.56-u028",
+            "sn22.56-u029",
+            "sn22.56-u030"
+          ],
+          "reviewedUnits": 30,
+          "totalUnits": 30,
+          "result": "No meaning-boundary misalignment or synthetic translation found in reviewed units."
+        },
+        {
+          "id": "sn22.79",
+          "reviewType": "sample",
+          "unitIds": [
+            "sn22.79-u015",
+            "sn22.79-u029",
+            "sn22.79-u042"
+          ],
+          "reviewedUnits": 3,
+          "totalUnits": 42,
+          "result": "No meaning-boundary misalignment or synthetic translation found in reviewed units."
+        },
+        {
+          "id": "sn22.82",
+          "reviewType": "sample",
+          "unitIds": [
+            "sn22.82-u020",
+            "sn22.82-u039",
+            "sn22.82-u058"
+          ],
+          "reviewedUnits": 3,
+          "totalUnits": 58,
+          "result": "No meaning-boundary misalignment or synthetic translation found in reviewed units."
+        },
+        {
+          "id": "sn22.91",
+          "reviewType": "sample",
+          "unitIds": [
+            "sn22.91-u003",
+            "sn22.91-u005",
+            "sn22.91-u006"
+          ],
+          "reviewedUnits": 3,
+          "totalUnits": 6,
+          "result": "No meaning-boundary misalignment or synthetic translation found in reviewed units."
+        },
+        {
+          "id": "sn35.230",
+          "reviewType": "sample",
+          "unitIds": [
+            "sn35.230-u002",
+            "sn35.230-u004",
+            "sn35.230-u005"
+          ],
+          "reviewedUnits": 3,
+          "totalUnits": 5,
+          "result": "No meaning-boundary misalignment or synthetic translation found in reviewed units."
+        },
+        {
+          "id": "sn35.232",
+          "reviewType": "sample",
+          "unitIds": [
+            "sn35.232-u006",
+            "sn35.232-u011",
+            "sn35.232-u016"
+          ],
+          "reviewedUnits": 3,
+          "totalUnits": 16,
+          "result": "No meaning-boundary misalignment or synthetic translation found in reviewed units."
+        },
+        {
+          "id": "sn36.3",
+          "reviewType": "sample",
+          "unitIds": [
+            "sn36.3-u003",
+            "sn36.3-u006",
+            "sn36.3-u008"
+          ],
+          "reviewedUnits": 3,
+          "totalUnits": 8,
+          "result": "No meaning-boundary misalignment or synthetic translation found in reviewed units."
+        },
+        {
+          "id": "sn48.10",
+          "reviewType": "sample",
+          "unitIds": [
+            "sn48.10-u005",
+            "sn48.10-u009",
+            "sn48.10-u012"
+          ],
+          "reviewedUnits": 3,
+          "totalUnits": 12,
+          "result": "No meaning-boundary misalignment or synthetic translation found in reviewed units."
+        },
+        {
+          "id": "sn48.43",
+          "reviewType": "sample",
+          "unitIds": [
+            "sn48.43-u004",
+            "sn48.43-u008",
+            "sn48.43-u011"
+          ],
+          "reviewedUnits": 3,
+          "totalUnits": 11,
+          "result": "No meaning-boundary misalignment or synthetic translation found in reviewed units."
+        },
+        {
+          "id": "sn48.52",
+          "reviewType": "sample",
+          "unitIds": [
+            "sn48.52-u003",
+            "sn48.52-u005",
+            "sn48.52-u007"
+          ],
+          "reviewedUnits": 3,
+          "totalUnits": 7,
+          "result": "No meaning-boundary misalignment or synthetic translation found in reviewed units."
+        },
+        {
+          "id": "sn48.8",
+          "reviewType": "sample",
+          "unitIds": [
+            "sn48.8-u003",
+            "sn48.8-u005",
+            "sn48.8-u007"
+          ],
+          "reviewedUnits": 3,
+          "totalUnits": 7,
+          "result": "No meaning-boundary misalignment or synthetic translation found in reviewed units."
+        },
+        {
+          "id": "sn55.1",
+          "reviewType": "sample",
+          "unitIds": [
+            "sn55.1-u004",
+            "sn55.1-u007",
+            "sn55.1-u010"
+          ],
+          "reviewedUnits": 3,
+          "totalUnits": 10,
+          "result": "No meaning-boundary misalignment or synthetic translation found in reviewed units."
+        },
+        {
+          "id": "sn55.5",
+          "reviewType": "sample",
+          "unitIds": [
+            "sn55.5-u004",
+            "sn55.5-u007",
+            "sn55.5-u010"
+          ],
+          "reviewedUnits": 3,
+          "totalUnits": 10,
+          "result": "No meaning-boundary misalignment or synthetic translation found in reviewed units."
+        },
+        {
+          "id": "ud1.10",
+          "reviewType": "complete",
+          "unitIds": [
+            "ud1.10-u001",
+            "ud1.10-u002",
+            "ud1.10-u003",
+            "ud1.10-u004",
+            "ud1.10-u005",
+            "ud1.10-u006",
+            "ud1.10-u007",
+            "ud1.10-u008",
+            "ud1.10-u009",
+            "ud1.10-u010",
+            "ud1.10-u011",
+            "ud1.10-u012",
+            "ud1.10-u013",
+            "ud1.10-u014",
+            "ud1.10-u015",
+            "ud1.10-u016",
+            "ud1.10-u017",
+            "ud1.10-u018",
+            "ud1.10-u019",
+            "ud1.10-u020"
+          ],
+          "reviewedUnits": 20,
+          "totalUnits": 20,
+          "result": "No meaning-boundary misalignment or synthetic translation found in reviewed units."
+        }
+      ],
+      "otherBoundarySamples": null,
+      "originalFindings": [
+        {
+          "id": "A-F2",
+          "severity": "medium",
+          "status": "open-at-audit-snapshot",
+          "scope": [
+            "sn22.82",
+            "sn48.10"
+          ],
+          "finding": "The chapter colophon heading renders after its uddanagatha, reversing original source order.",
+          "evidence": [
+            {
+              "guide": "five-aggregates",
+              "uid": "sn22.82",
+              "heading": "被食品第八，其攝頌：",
+              "headingTextOffset": 9850,
+              "verseStart": "樂味、二則集",
+              "verseTextOffset": 9812
+            },
+            {
+              "guide": "five-roots-powers",
+              "uid": "sn48.10",
+              "heading": "單純品第一，其攝頌：",
+              "headingTextOffset": 4603,
+              "verseStart": "單純的、流二則",
+              "verseTextOffset": 4564
+            }
+          ],
+          "cause": "Source endsection heading has no afterUnitId, whereas following uddanagatha is a final ZH-only unit; renderer appends unpositioned colophons after all units.",
+          "requiredChange": "Preserve heading-before-verse order via afterUnitId or move the complete chapter colophon and uddanagatha into ordered paratext; preserve source strings and IDs."
+        }
+      ]
+    },
+    {
+      "sourceMarkdownFilename": "independent-a-mapping-audit.md",
+      "sourceMarkdownSha256": "79cc38ea4bce8d7f9c581a5688714438cb70c7a972cd1bca1a12da38ecba42b9",
+      "sourceJsonFilename": "independent-a-mapping-audit.json",
+      "sourceJsonSha256": "1e08985591a1d08e6d7b762d14ab41b3295bae133100c36608142b57d9a30cf8",
+      "originalMarkdownSnapshot": "# Group A 映射與來源獨立審核\n\n結果：passed。實查五專頁 DOM 的 36 張卡，與 artifact inventory、card-mapping 及共享 guide-map 全數相符；原來源連結保留。\n\n官方映射：23 parallel 均可反查 full 且 resembling=false；2 related 候選均 resembling=true，未掛對讀；4 same 為同經；7 none 包括尚無核實平行與論書／心經。對全部 28 個 SA source UID 重新讀取官方 API，巴利候選 UID、type、resembling 與保存證據一致。\n\n來源：本地 manifest 共 51 檔 SHA/bytes 全檢；另重新下載 7 個 immutable URL（UD1.10中英、備份menu、MN148中英、SN22.48中英），均與 manifest SHA 完全相同。\n\nUD1.10 中文明列「莊春江工作站公開備份」及「非SuttaCentral鏡本」，repository、commit、path、SHA-256、Git blob SHA 與原網址俱在。原標題明列莊春江譯，原卡引句及婆醯雅巴利題名存在。menu.js 備份直接載家屬開放與 CC BY-NC-SA 4.0（署名／非商業／相同方式分享）；英文單獨 CC0，未混標。共享資料完整保留這些來源與授權欄位。\n\n範圍限制：此 helper 沒有逐一人工看449個語義單元，不宣稱完整語義審查；未開瀏覽器、未改 repository、未測正式站或直接莊站可達性。父代理另審MN148、UD1.10與關鍵SN義段。\n",
+      "manualReview": null,
+      "otherBoundarySamples": null,
+      "originalFindings": []
+    },
+    {
+      "sourceMarkdownFilename": "independent-b-audit.md",
+      "sourceMarkdownSha256": "310bfc2741ff7d5ca5d5964c2c91f5a44c20711d876293902cd80c07798b4d03",
+      "sourceJsonFilename": "independent-b-audit.json",
+      "sourceJsonSha256": "edcb0f1462dfe830dbe768d507e4c8d25ccb78a36bb02def758189f01bd19601",
+      "originalMarkdownSnapshot": "# Group B 獨立跨組審核\n\n本審核由group-a代理重讀group-b的raw與shared data，沒有使用B builder的結果作保真證明，也未執行其會覆寫JSON的verify腳本。只寫本報告及同名JSON，未改repo、未啟browser／GPU、未發布。\n\n結果：**本次已審範圍通過，未發現阻擋整合的缺字、順序、來源或語義錯配。MN10仍為pending，不包含在通過結論。**\n\n## 機械保真與來源\n\n排除MN10，17份B owner資料集全部以獨立stdlib HTMLParser／JSON重取raw正文及題記，核對：英文原ID逐一恰一次原順序；兩語可見正文移除Unicode空白後完全相等；中文本地ID唯一且連續；作者meta為莊春江；來源宣告SHA-256與raw bytes一致；英文／中文license分別CC0與BY-NC-SA4.0。17份shared資料與group-b artifact逐位元組相同。\n\n27張原卡ID逐一核對實際專頁DOM存在；除MN10兩卡pending，所有選用的阿含平行均以保存的官方API證據核對full且resembling=false，同經卡uid相同。SA802／SA464與論書／論文等例外有明載理由，不假造對應。這些「未核實」不等於證明世界上沒有平行。\n\nAN5.98的原中文只有1個p，本地7塊的原codepoint ranges再次獨立重算，精確、連續、無重疊亦無缺口。\n\n## 人工逐義範圍\n\n完整逐單元讀了以下7份、共150個正文單元：\n\n| 經 | 單元 | 審核重點 |\n| --- | ---: | --- |\n| MN118 | 60 | 序與僧眾、十六勝行、四念住、七覺支、明解脫次第；u056原譯中略差異 |\n| SN51.20 | 21 | 四神足鬆緊內外解析；u012／u013英略中詳；品攝頌另列 |\n| SN51.22 | 12 | 意生身／四大身問答、鐵球與木棉花絨譬喻 |\n| AN6.55 | 40 | 琴弦與精進平衡、六傾心、岩山譬喻及結偈 |\n| AN10.53 | 8 | 停滯／衰退／增長，u004缺中文的真實來源差異 |\n| AN5.98 | 7 | 五法及單段切分ranges |\n| SN49.23–34 | 2 | 依戒與四正勤、原經集略文 |\n\n另抽樣10份，具體單元見JSON：AN4.14、AN4.170、AN4.49、MN19、SN22.90、SN47.4、SN49.1–12、SN51.11、SN51.13、SN51.15。抽樣未見語義錯移，沒有宣稱人工看完這10份全部語義。\n\n## 特殊文字與空值\n\nAN10.53-u004原中文確實缺善法增長段；英文完整保留，ZH空字串、有missing-zh及alignmentNote，沒有用停滯／衰退的中文冒配。品攝頌／題記的單側單元也有說明。\n\nMN118-u056、SN51.20-u012／u013、SN51.11-u003／u004及SN22.90-u011的短英長中，均與raw來源的中略／重述差異相符，有註記且沒有自行展開英文。MN118「寧靜著著」等原生字樣保留，不當作本輪輸入錯字擅改。\n\nAN6.55結偈u039／u040的ideas與中文「念頭」各依原段跨行，連讀完整，屬偈頌段界差異；不構成漏文或跨主題配對。\n\nSN49.1–12的原英文anchor標記不算可見經文，對讀保留可見字，原標記仍存immutable raw。保真比較採可見文字，不把HTML標籤誤當正文。\n\n## Pending與界限\n\nMN10原artifact、DN22補讀候選及當前shared mn10均排除本次通過結論，來源版本選擇仍pending。SN12.61由A owner提供，本次只核對B的映射，沒有把A自己的經文算入B獨立複審。\n\n本次未重新連線下載網路原文或另作授權法理推論；作者／license及固定來源URL、hash與既有pilot規範一致。瀏覽器、實體裝置及發布皆不在本次範圍。\n",
+      "manualReview": [
+        {
+          "uid": "mn118",
+          "scope": "all-body-units",
+          "reviewedUnitIds": [
+            "mn118-u001",
+            "mn118-u002",
+            "mn118-u003",
+            "mn118-u004",
+            "mn118-u005",
+            "mn118-u006",
+            "mn118-u007",
+            "mn118-u008",
+            "mn118-u009",
+            "mn118-u010",
+            "mn118-u011",
+            "mn118-u012",
+            "mn118-u013",
+            "mn118-u014",
+            "mn118-u015",
+            "mn118-u016",
+            "mn118-u017",
+            "mn118-u018",
+            "mn118-u019",
+            "mn118-u020",
+            "mn118-u021",
+            "mn118-u022",
+            "mn118-u023",
+            "mn118-u024",
+            "mn118-u025",
+            "mn118-u026",
+            "mn118-u027",
+            "mn118-u028",
+            "mn118-u029",
+            "mn118-u030",
+            "mn118-u031",
+            "mn118-u032",
+            "mn118-u033",
+            "mn118-u034",
+            "mn118-u035",
+            "mn118-u036",
+            "mn118-u037",
+            "mn118-u038",
+            "mn118-u039",
+            "mn118-u040",
+            "mn118-u041",
+            "mn118-u042",
+            "mn118-u043",
+            "mn118-u044",
+            "mn118-u045",
+            "mn118-u046",
+            "mn118-u047",
+            "mn118-u048",
+            "mn118-u049",
+            "mn118-u050",
+            "mn118-u051",
+            "mn118-u052",
+            "mn118-u053",
+            "mn118-u054",
+            "mn118-u055",
+            "mn118-u056",
+            "mn118-u057",
+            "mn118-u058",
+            "mn118-u059",
+            "mn118-u060"
+          ],
+          "result": "pass-with-original-source-differences-preserved",
+          "note": "60個正文單元全部逐段審讀；序、僧眾、十六勝行、四念住、七覺支、明解脫次第相符。u056保留原英中略與中文七覺支詳述，無自行補譯。"
+        },
+        {
+          "uid": "sn51.20",
+          "scope": "all-body-units",
+          "reviewedUnitIds": [
+            "sn51.20-u001",
+            "sn51.20-u002",
+            "sn51.20-u003",
+            "sn51.20-u004",
+            "sn51.20-u005",
+            "sn51.20-u006",
+            "sn51.20-u007",
+            "sn51.20-u008",
+            "sn51.20-u009",
+            "sn51.20-u010",
+            "sn51.20-u011",
+            "sn51.20-u012",
+            "sn51.20-u013",
+            "sn51.20-u014",
+            "sn51.20-u015",
+            "sn51.20-u016",
+            "sn51.20-u017",
+            "sn51.20-u018",
+            "sn51.20-u019",
+            "sn51.20-u020",
+            "sn51.20-u021"
+          ],
+          "result": "pass-with-original-source-differences-preserved",
+          "note": "21個正文單元及品攝頌全部逐段審讀；欲、活力、心、考察四組鬆緊內外解析順序相符；u012/u013保留空segments及原譯展開差異，註記清楚。"
+        },
+        {
+          "uid": "sn51.22",
+          "scope": "all-body-units",
+          "reviewedUnitIds": [
+            "sn51.22-u001",
+            "sn51.22-u002",
+            "sn51.22-u003",
+            "sn51.22-u004",
+            "sn51.22-u005",
+            "sn51.22-u006",
+            "sn51.22-u007",
+            "sn51.22-u008",
+            "sn51.22-u009",
+            "sn51.22-u010",
+            "sn51.22-u011",
+            "sn51.22-u012"
+          ],
+          "result": "pass-with-original-source-differences-preserved",
+          "note": "12個單元全部逐段審讀；阿難問答、意生身／四大身、鐵球、木棉花絨譬喻各對應正確。"
+        },
+        {
+          "uid": "an6.55",
+          "scope": "all-body-units",
+          "reviewedUnitIds": [
+            "an6.55-u001",
+            "an6.55-u002",
+            "an6.55-u003",
+            "an6.55-u004",
+            "an6.55-u005",
+            "an6.55-u006",
+            "an6.55-u007",
+            "an6.55-u008",
+            "an6.55-u009",
+            "an6.55-u010",
+            "an6.55-u011",
+            "an6.55-u012",
+            "an6.55-u013",
+            "an6.55-u014",
+            "an6.55-u015",
+            "an6.55-u016",
+            "an6.55-u017",
+            "an6.55-u018",
+            "an6.55-u019",
+            "an6.55-u020",
+            "an6.55-u021",
+            "an6.55-u022",
+            "an6.55-u023",
+            "an6.55-u024",
+            "an6.55-u025",
+            "an6.55-u026",
+            "an6.55-u027",
+            "an6.55-u028",
+            "an6.55-u029",
+            "an6.55-u030",
+            "an6.55-u031",
+            "an6.55-u032",
+            "an6.55-u033",
+            "an6.55-u034",
+            "an6.55-u035",
+            "an6.55-u036",
+            "an6.55-u037",
+            "an6.55-u038",
+            "an6.55-u039",
+            "an6.55-u040"
+          ],
+          "result": "pass-with-original-source-differences-preserved",
+          "note": "40個單元全部逐段審讀；受那還俗念、琴弦譬喻、精進平衡、六傾心、岩山譬喻及結偈相符。最後兩單元是跨行偈，ideas與「念頭」各依原段跨界，連讀語義完整，無漏文。"
+        },
+        {
+          "uid": "an10.53",
+          "scope": "all-body-units",
+          "reviewedUnitIds": [
+            "an10.53-u001",
+            "an10.53-u002",
+            "an10.53-u003",
+            "an10.53-u004",
+            "an10.53-u005",
+            "an10.53-u006",
+            "an10.53-u007",
+            "an10.53-u008"
+          ],
+          "result": "pass-with-original-source-differences-preserved",
+          "note": "8個單元全部審讀；u004英文善法增長段原中文缺段，空ZH配missing-zh及明確alignmentNote，沒有硬配附近的停滯／衰退段。"
+        },
+        {
+          "uid": "an5.98",
+          "scope": "all-body-units",
+          "reviewedUnitIds": [
+            "an5.98-u001",
+            "an5.98-u002",
+            "an5.98-u003",
+            "an5.98-u004",
+            "an5.98-u005",
+            "an5.98-u006",
+            "an5.98-u007"
+          ],
+          "result": "pass-with-original-source-differences-preserved",
+          "note": "7個單元全部審讀；單一原中文段按五法切成7塊，原codepoint範圍逐段精確、連續、無重疊無缺口。"
+        },
+        {
+          "uid": "sn49.23-34",
+          "scope": "all-body-units",
+          "reviewedUnitIds": [
+            "sn49.23-34-u001",
+            "sn49.23-34-u002"
+          ],
+          "result": "pass-with-original-source-differences-preserved",
+          "note": "2個正文單元全部審讀；依戒及四正勤相符，經集略文依來源保留。"
+        },
+        {
+          "uid": "an4.14",
+          "scope": "sampled-body-units-only",
+          "reviewedUnitIds": [
+            "an4.14-u002",
+            "an4.14-u004",
+            "an4.14-u005",
+            "an4.14-u007"
+          ],
+          "result": "no-misalignment-found-in-sample",
+          "note": "抽樣單元語義對應未見錯移；此結論不延伸至未人工逐段閱讀的單元。"
+        },
+        {
+          "uid": "an4.170",
+          "scope": "sampled-body-units-only",
+          "reviewedUnitIds": [
+            "an4.170-u002",
+            "an4.170-u003",
+            "an4.170-u004",
+            "an4.170-u006",
+            "an4.170-u008",
+            "an4.170-u010",
+            "an4.170-u012"
+          ],
+          "result": "no-misalignment-found-in-sample",
+          "note": "抽樣單元語義對應未見錯移；此結論不延伸至未人工逐段閱讀的單元。"
+        },
+        {
+          "uid": "an4.49",
+          "scope": "sampled-body-units-only",
+          "reviewedUnitIds": [
+            "an4.49-u001",
+            "an4.49-u002",
+            "an4.49-u003",
+            "an4.49-u006"
+          ],
+          "result": "no-misalignment-found-in-sample",
+          "note": "抽樣單元語義對應未見錯移；此結論不延伸至未人工逐段閱讀的單元。"
+        },
+        {
+          "uid": "mn19",
+          "scope": "sampled-body-units-only",
+          "reviewedUnitIds": [
+            "mn19-u003",
+            "mn19-u004",
+            "mn19-u005",
+            "mn19-u006",
+            "mn19-u010",
+            "mn19-u011",
+            "mn19-u016",
+            "mn19-u017",
+            "mn19-u018",
+            "mn19-u019",
+            "mn19-u020"
+          ],
+          "result": "no-misalignment-found-in-sample",
+          "note": "抽樣單元語義對應未見錯移；此結論不延伸至未人工逐段閱讀的單元。"
+        },
+        {
+          "uid": "sn22.90",
+          "scope": "sampled-body-units-only",
+          "reviewedUnitIds": [
+            "sn22.90-u005",
+            "sn22.90-u007",
+            "sn22.90-u011",
+            "sn22.90-u012",
+            "sn22.90-u017",
+            "sn22.90-u021"
+          ],
+          "result": "no-misalignment-found-in-sample",
+          "note": "抽樣單元語義對應未見錯移；此結論不延伸至未人工逐段閱讀的單元。 u011原英概述told him what had happened，中譯完整重述前事，原中略差異有明註。"
+        },
+        {
+          "uid": "sn47.4",
+          "scope": "sampled-body-units-only",
+          "reviewedUnitIds": [
+            "sn47.4-u003",
+            "sn47.4-u004",
+            "sn47.4-u005",
+            "sn47.4-u006",
+            "sn47.4-u007"
+          ],
+          "result": "no-misalignment-found-in-sample",
+          "note": "抽樣單元語義對應未見錯移；此結論不延伸至未人工逐段閱讀的單元。"
+        },
+        {
+          "uid": "sn49.1-12",
+          "scope": "sampled-body-units-only",
+          "reviewedUnitIds": [
+            "sn49.1-12-u001",
+            "sn49.1-12-u002",
+            "sn49.1-12-u003",
+            "sn49.1-12-u006"
+          ],
+          "result": "no-misalignment-found-in-sample",
+          "note": "抽樣單元語義對應未見錯移；此結論不延伸至未人工逐段閱讀的單元。 原英文內嵌anchor只取可見文字，raw仍保留標記；略文不自行展開。"
+        },
+        {
+          "uid": "sn51.11",
+          "scope": "sampled-body-units-only",
+          "reviewedUnitIds": [
+            "sn51.11-u002",
+            "sn51.11-u003",
+            "sn51.11-u004",
+            "sn51.11-u005",
+            "sn51.11-u008",
+            "sn51.11-u011"
+          ],
+          "result": "no-misalignment-found-in-sample",
+          "note": "抽樣單元語義對應未見錯移；此結論不延伸至未人工逐段閱讀的單元。 u003/u004英文原生縮寫、中文完整展開，有明註。"
+        },
+        {
+          "uid": "sn51.13",
+          "scope": "sampled-body-units-only",
+          "reviewedUnitIds": [
+            "sn51.13-u002",
+            "sn51.13-u003",
+            "sn51.13-u006",
+            "sn51.13-u010",
+            "sn51.13-u012"
+          ],
+          "result": "no-misalignment-found-in-sample",
+          "note": "抽樣單元語義對應未見錯移；此結論不延伸至未人工逐段閱讀的單元。"
+        },
+        {
+          "uid": "sn51.15",
+          "scope": "sampled-body-units-only",
+          "reviewedUnitIds": [
+            "sn51.15-u009",
+            "sn51.15-u010",
+            "sn51.15-u011",
+            "sn51.15-u019",
+            "sn51.15-u022"
+          ],
+          "result": "no-misalignment-found-in-sample",
+          "note": "抽樣單元語義對應未見錯移；此結論不延伸至未人工逐段閱讀的單元。"
+        }
+      ],
+      "otherBoundarySamples": null,
+      "originalFindings": []
+    },
+    {
+      "sourceMarkdownFilename": "independent-c-audit.md",
+      "sourceMarkdownSha256": "36fdac8e452c310b6fe2dfbf6ec0a4a0382889f9b6426633af1b57663eebdcf1",
+      "sourceJsonFilename": "independent-c-audit.json",
+      "sourceJsonSha256": "38bba1b248bc7f8eda662208eb9d840bc55f188c44d73698393868635c442d2e",
+      "originalMarkdownSnapshot": "# Group C 獨立唯讀審核\n\n2026-12-03T01:12:43.784290+00:00\n\n24份C owner經文／1085單元的來源字符、ID、題記與共享副本／已生成HTML文字檢查通過。實際人工範圍內未發現語義配錯；另發現3張卡的相似關係分類漏標，以及5條英文題記未分入附記。MN10待決定屬B異本處理，不作阻擋整個C corpus的原因。\n\n## 需處理發現\n\n1. **三個 `resembling=true` 邊未披露。** SA784→SN45.8、SA785→MN117、SA748→SN45.55，API 的 `type` 雖為 `full`，同時明載 `resembling:true`。C映射備註一律寫「整經平行」，共享映射也直接標 `parallel`，未保留這個差別。SA784另有SN45.21的 `full/resembling:false` 可用；SA785僅MN117相似邊；SA748的SN45.55與AN10.111均屬相似邊。應選真平行或清楚標相關／相似，不默稱直接整經平行。原回應在 `group-c/raw/{sa784,sa785,sa748}-parallels.json`。\n2. **五條英文題記仍在正文單元。** 文字完整，沒有漏譯文；但「題記另外保留」分類尚未一致。DN2 `45.21`／`55.3`／`63.6` 在u093／u103／u111；DN33 `1.11.221`／`2.3.53` 在u183／u273。內容為短／中／長戒段與第一／第二誦段終了。相應中文題記已獨立。建議將這五個英文原seg移至paratext並標afterUnitId，原順序核對採依位置插回。\n\n上述發現已直接通知root及C代理。本報告記錄審核當時狀態；未修改其來源或repo。\n\n## 完整機器覆蓋\n\n- 24經、1085義段；3552個英文正文原ID、1100個中文原段。每單元的文字直接按所引ID反查原文，全部通過。\n- 英文連同標題／已分題記共3634個原ID依序恰一次；兩語正文去Unicode空白後字符序列完全相同。\n- 原HTML的標題、小標、footer、14條中文題記及2組已分出的英文末題記，文字／次序／掛載位置皆保留。上列5條英文題記仍在正文，故不把「完整保留」誤說成「分類全完成」。\n- 48個翻譯raw檔SHA符合固定commit記錄。所有24份共享 `scripture-bilingual/data/{uid}.json` 在審核時逐位元組同C artifacts，包括正文、來源、授權、題記。\n- 四專頁28卡對到唯一原卡；已發布選定卡的action、details、unit數目／順序、兩語渲染文字、全部已分題記ID／文字均正確。SA777無映射仍無假入口；MN10為pending且未生成入口。\n\n## 實際人工語義範圍\n\n| 經／範圍 | 已實際看過的內容 | 結果 |\n| --- | --- | --- |\n| DN2 u066–085、u111–115、u121–144，共49單元 | 逐段完整讀兩語：奴僕／農夫兩種沙門果問答、佛陀回答開首、戒到定過渡、五蓋結語、四禪公式／譬喻／回說／果結語、八明及王懺悔與佛陀結語 | 未見跨段錯配 |\n| DN33 u059–183、u342–368，共152單元邊界 | 三法60主項、四法50主項、十法6主項；四法11個展開子段、十法19個展開子段，以及六段總說／結語。逐項看標題與段首末，長項內文只作邊界審核 | 未見小節滑位 |\n| MN117 u001–046，共46單元 | 兩語完整逐段讀：七支助伴之聖正定、正邪與世間／出世間各支、精進與正念環繞、八支／十支與大四十結語 | 未見語義分組錯誤 |\n| 其餘21經，每經首／中／末各1單元，共63個樣本 | 比較題目、段首末與短段全文；長段使用節錄，JSON列實際unit IDs | 未見抽樣錯配 |\n\n沒有聲稱人工讀完全部1085單元，也沒有把機器原文一致性當成整部經語義已逐句校對。DN33四法展開子段正確數字為11，已訂正進度訊息一度口述的13。\n\n## 每經機器結果\n\n| 經 | units | 英文正文ID | 中文原段 | 已分題記（中／英） | 結果 |\n| --- | ---: | ---: | ---: | ---: | --- |\n| an10.176 | 53 | 85 | 53 | 0／0 | passed |\n| an11.1 | 24 | 35 | 24 | 0／0 | passed |\n| an3.65 | 53 | 105 | 53 | 0／0 | passed |\n| an4.88 | 6 | 17 | 6 | 0／0 | passed |\n| dn2 | 144 | 648 | 144 | 3／0 | passed |\n| dn27 | 52 | 321 | 52 | 1／0 | passed |\n| dn33 | 372 | 1165 | 372 | 3／0 | passed |\n| mn117 | 46 | 150 | 46 | 1／0 | passed |\n| mn22 | 100 | 357 | 103 | 1／0 | passed |\n| sn12.35 | 24 | 55 | 28 | 0／0 | passed |\n| sn22.105 | 6 | 19 | 6 | 0／0 | passed |\n| sn22.99 | 9 | 29 | 9 | 0／0 | passed |\n| sn35.235 | 21 | 54 | 27 | 0／0 | passed |\n| sn36.31 | 13 | 51 | 13 | 3／1 | passed |\n| sn38.16 | 8 | 9 | 8 | 2／1 | passed |\n| sn45.1 | 9 | 25 | 9 | 0／0 | passed |\n| sn45.34 | 4 | 30 | 4 | 0／0 | passed |\n| sn45.55 | 4 | 7 | 4 | 0／0 | passed |\n| sn45.8 | 13 | 41 | 13 | 0／0 | passed |\n| sn46.51 | 26 | 100 | 26 | 0／0 | passed |\n| sn46.52 | 26 | 62 | 27 | 0／0 | passed |\n| sn46.53 | 17 | 51 | 17 | 0／0 | passed |\n| sn46.55 | 28 | 55 | 28 | 0／0 | passed |\n| sn54.13 | 27 | 81 | 28 | 0／0 | passed |\n\n本輪不涉及瀏覽器互動、GPU、正式站可達性或發布驗證。只寫此獨立md／json與 `/tmp` 暫存審核程式；未改repo、原資料、Git或產品介面。\n",
+      "manualReview": [
+        {
+          "uid": "dn2",
+          "method": "Read both translations of all listed units in full: first two fruits/entry to the Buddha answer, ethics-to-concentration transition, hindrance conclusion, all four jhanas including similes/reprise/fruit conclusion, all eight knowledges and final royal confession/Buddha response.",
+          "unitIds": [
+            "dn2-u066",
+            "dn2-u067",
+            "dn2-u068",
+            "dn2-u069",
+            "dn2-u070",
+            "dn2-u071",
+            "dn2-u072",
+            "dn2-u073",
+            "dn2-u074",
+            "dn2-u075",
+            "dn2-u076",
+            "dn2-u077",
+            "dn2-u078",
+            "dn2-u079",
+            "dn2-u080",
+            "dn2-u081",
+            "dn2-u082",
+            "dn2-u083",
+            "dn2-u084",
+            "dn2-u085",
+            "dn2-u111",
+            "dn2-u112",
+            "dn2-u113",
+            "dn2-u114",
+            "dn2-u115",
+            "dn2-u121",
+            "dn2-u122",
+            "dn2-u123",
+            "dn2-u124",
+            "dn2-u125",
+            "dn2-u126",
+            "dn2-u127",
+            "dn2-u128",
+            "dn2-u129",
+            "dn2-u130",
+            "dn2-u131",
+            "dn2-u132",
+            "dn2-u133",
+            "dn2-u134",
+            "dn2-u135",
+            "dn2-u136",
+            "dn2-u137",
+            "dn2-u138",
+            "dn2-u139",
+            "dn2-u140",
+            "dn2-u141",
+            "dn2-u142",
+            "dn2-u143",
+            "dn2-u144"
+          ],
+          "count": 49,
+          "finding": "No cross-paragraph misalignment found. Source repetition/ellipsis differences remain intact."
+        },
+        {
+          "uid": "dn33",
+          "method": "Inspected all topic headings and boundaries in Threes, Fours, and Tens, including the starts/ends of the long subparagraphs and six group introductions/conclusions. This is a boundary audit, not a full reading of every long interior passage.",
+          "unitIds": [
+            "dn33-u059",
+            "dn33-u060",
+            "dn33-u061",
+            "dn33-u062",
+            "dn33-u063",
+            "dn33-u064",
+            "dn33-u065",
+            "dn33-u066",
+            "dn33-u067",
+            "dn33-u068",
+            "dn33-u069",
+            "dn33-u070",
+            "dn33-u071",
+            "dn33-u072",
+            "dn33-u073",
+            "dn33-u074",
+            "dn33-u075",
+            "dn33-u076",
+            "dn33-u077",
+            "dn33-u078",
+            "dn33-u079",
+            "dn33-u080",
+            "dn33-u081",
+            "dn33-u082",
+            "dn33-u083",
+            "dn33-u084",
+            "dn33-u085",
+            "dn33-u086",
+            "dn33-u087",
+            "dn33-u088",
+            "dn33-u089",
+            "dn33-u090",
+            "dn33-u091",
+            "dn33-u092",
+            "dn33-u093",
+            "dn33-u094",
+            "dn33-u095",
+            "dn33-u096",
+            "dn33-u097",
+            "dn33-u098",
+            "dn33-u099",
+            "dn33-u100",
+            "dn33-u101",
+            "dn33-u102",
+            "dn33-u103",
+            "dn33-u104",
+            "dn33-u105",
+            "dn33-u106",
+            "dn33-u107",
+            "dn33-u108",
+            "dn33-u109",
+            "dn33-u110",
+            "dn33-u111",
+            "dn33-u112",
+            "dn33-u113",
+            "dn33-u114",
+            "dn33-u115",
+            "dn33-u116",
+            "dn33-u117",
+            "dn33-u118",
+            "dn33-u119",
+            "dn33-u120",
+            "dn33-u121",
+            "dn33-u122",
+            "dn33-u123",
+            "dn33-u124",
+            "dn33-u125",
+            "dn33-u126",
+            "dn33-u127",
+            "dn33-u128",
+            "dn33-u129",
+            "dn33-u130",
+            "dn33-u131",
+            "dn33-u132",
+            "dn33-u133",
+            "dn33-u134",
+            "dn33-u135",
+            "dn33-u136",
+            "dn33-u137",
+            "dn33-u138",
+            "dn33-u139",
+            "dn33-u140",
+            "dn33-u141",
+            "dn33-u142",
+            "dn33-u143",
+            "dn33-u144",
+            "dn33-u145",
+            "dn33-u146",
+            "dn33-u147",
+            "dn33-u148",
+            "dn33-u149",
+            "dn33-u150",
+            "dn33-u151",
+            "dn33-u152",
+            "dn33-u153",
+            "dn33-u154",
+            "dn33-u155",
+            "dn33-u156",
+            "dn33-u157",
+            "dn33-u158",
+            "dn33-u159",
+            "dn33-u160",
+            "dn33-u161",
+            "dn33-u162",
+            "dn33-u163",
+            "dn33-u164",
+            "dn33-u165",
+            "dn33-u166",
+            "dn33-u167",
+            "dn33-u168",
+            "dn33-u169",
+            "dn33-u170",
+            "dn33-u171",
+            "dn33-u172",
+            "dn33-u173",
+            "dn33-u174",
+            "dn33-u175",
+            "dn33-u176",
+            "dn33-u177",
+            "dn33-u178",
+            "dn33-u179",
+            "dn33-u180",
+            "dn33-u181",
+            "dn33-u182",
+            "dn33-u183",
+            "dn33-u342",
+            "dn33-u343",
+            "dn33-u344",
+            "dn33-u345",
+            "dn33-u346",
+            "dn33-u347",
+            "dn33-u348",
+            "dn33-u349",
+            "dn33-u350",
+            "dn33-u351",
+            "dn33-u352",
+            "dn33-u353",
+            "dn33-u354",
+            "dn33-u355",
+            "dn33-u356",
+            "dn33-u357",
+            "dn33-u358",
+            "dn33-u359",
+            "dn33-u360",
+            "dn33-u361",
+            "dn33-u362",
+            "dn33-u363",
+            "dn33-u364",
+            "dn33-u365",
+            "dn33-u366",
+            "dn33-u367",
+            "dn33-u368"
+          ],
+          "count": 152,
+          "topicHeadingCounts": {
+            "threes": 60,
+            "fours": 50,
+            "tens": 6
+          },
+          "expandedSubparagraphCounts": {
+            "fours": 11,
+            "tens": 19
+          },
+          "finding": "No shifted topic boundaries found. Threefold/fourfold/tenfold labels and ordered listed subtopics correspond across languages."
+        },
+        {
+          "uid": "mn117",
+          "method": "Read all 46 units in both translations, emphasizing seven conditions of right concentration, mundane/transcendent right factors, wrong/right contrast, right effort and mindfulness circling each factor, the eight/ten-factor progression and Great Forty conclusion.",
+          "unitIds": [
+            "mn117-u001",
+            "mn117-u002",
+            "mn117-u003",
+            "mn117-u004",
+            "mn117-u005",
+            "mn117-u006",
+            "mn117-u007",
+            "mn117-u008",
+            "mn117-u009",
+            "mn117-u010",
+            "mn117-u011",
+            "mn117-u012",
+            "mn117-u013",
+            "mn117-u014",
+            "mn117-u015",
+            "mn117-u016",
+            "mn117-u017",
+            "mn117-u018",
+            "mn117-u019",
+            "mn117-u020",
+            "mn117-u021",
+            "mn117-u022",
+            "mn117-u023",
+            "mn117-u024",
+            "mn117-u025",
+            "mn117-u026",
+            "mn117-u027",
+            "mn117-u028",
+            "mn117-u029",
+            "mn117-u030",
+            "mn117-u031",
+            "mn117-u032",
+            "mn117-u033",
+            "mn117-u034",
+            "mn117-u035",
+            "mn117-u036",
+            "mn117-u037",
+            "mn117-u038",
+            "mn117-u039",
+            "mn117-u040",
+            "mn117-u041",
+            "mn117-u042",
+            "mn117-u043",
+            "mn117-u044",
+            "mn117-u045",
+            "mn117-u046"
+          ],
+          "count": 46,
+          "finding": "No semantic grouping error found."
+        }
+      ],
+      "otherBoundarySamples": [
+        {
+          "uid": "an10.176",
+          "unitIds": [
+            "an10.176-u001",
+            "an10.176-u027",
+            "an10.176-u053"
+          ],
+          "method": "Manual inspection of first/middle/final unit topics and visible opening/ending passages; long units were excerpted, not read in full."
+        },
+        {
+          "uid": "an11.1",
+          "unitIds": [
+            "an11.1-u001",
+            "an11.1-u013",
+            "an11.1-u024"
+          ],
+          "method": "Manual inspection of first/middle/final unit topics and visible opening/ending passages; long units were excerpted, not read in full."
+        },
+        {
+          "uid": "an3.65",
+          "unitIds": [
+            "an3.65-u001",
+            "an3.65-u027",
+            "an3.65-u053"
+          ],
+          "method": "Manual inspection of first/middle/final unit topics and visible opening/ending passages; long units were excerpted, not read in full."
+        },
+        {
+          "uid": "an4.88",
+          "unitIds": [
+            "an4.88-u001",
+            "an4.88-u004",
+            "an4.88-u006"
+          ],
+          "method": "Manual inspection of first/middle/final unit topics and visible opening/ending passages; long units were excerpted, not read in full."
+        },
+        {
+          "uid": "dn27",
+          "unitIds": [
+            "dn27-u001",
+            "dn27-u027",
+            "dn27-u052"
+          ],
+          "method": "Manual inspection of first/middle/final unit topics and visible opening/ending passages; long units were excerpted, not read in full."
+        },
+        {
+          "uid": "mn22",
+          "unitIds": [
+            "mn22-u001",
+            "mn22-u051",
+            "mn22-u100"
+          ],
+          "method": "Manual inspection of first/middle/final unit topics and visible opening/ending passages; long units were excerpted, not read in full."
+        },
+        {
+          "uid": "sn12.35",
+          "unitIds": [
+            "sn12.35-u001",
+            "sn12.35-u013",
+            "sn12.35-u024"
+          ],
+          "method": "Manual inspection of first/middle/final unit topics and visible opening/ending passages; long units were excerpted, not read in full."
+        },
+        {
+          "uid": "sn22.105",
+          "unitIds": [
+            "sn22.105-u001",
+            "sn22.105-u004",
+            "sn22.105-u006"
+          ],
+          "method": "Manual inspection of first/middle/final unit topics and visible opening/ending passages; long units were excerpted, not read in full."
+        },
+        {
+          "uid": "sn22.99",
+          "unitIds": [
+            "sn22.99-u001",
+            "sn22.99-u005",
+            "sn22.99-u009"
+          ],
+          "method": "Manual inspection of first/middle/final unit topics and visible opening/ending passages; long units were excerpted, not read in full."
+        },
+        {
+          "uid": "sn35.235",
+          "unitIds": [
+            "sn35.235-u001",
+            "sn35.235-u011",
+            "sn35.235-u021"
+          ],
+          "method": "Manual inspection of first/middle/final unit topics and visible opening/ending passages; long units were excerpted, not read in full."
+        },
+        {
+          "uid": "sn36.31",
+          "unitIds": [
+            "sn36.31-u001",
+            "sn36.31-u007",
+            "sn36.31-u013"
+          ],
+          "method": "Manual inspection of first/middle/final unit topics and visible opening/ending passages; long units were excerpted, not read in full."
+        },
+        {
+          "uid": "sn38.16",
+          "unitIds": [
+            "sn38.16-u001",
+            "sn38.16-u005",
+            "sn38.16-u008"
+          ],
+          "method": "Manual inspection of first/middle/final unit topics and visible opening/ending passages; long units were excerpted, not read in full."
+        },
+        {
+          "uid": "sn45.1",
+          "unitIds": [
+            "sn45.1-u001",
+            "sn45.1-u005",
+            "sn45.1-u009"
+          ],
+          "method": "Manual inspection of first/middle/final unit topics and visible opening/ending passages; long units were excerpted, not read in full."
+        },
+        {
+          "uid": "sn45.34",
+          "unitIds": [
+            "sn45.34-u001",
+            "sn45.34-u003",
+            "sn45.34-u004"
+          ],
+          "method": "Manual inspection of first/middle/final unit topics and visible opening/ending passages; long units were excerpted, not read in full."
+        },
+        {
+          "uid": "sn45.55",
+          "unitIds": [
+            "sn45.55-u001",
+            "sn45.55-u003",
+            "sn45.55-u004"
+          ],
+          "method": "Manual inspection of first/middle/final unit topics and visible opening/ending passages; long units were excerpted, not read in full."
+        },
+        {
+          "uid": "sn45.8",
+          "unitIds": [
+            "sn45.8-u001",
+            "sn45.8-u007",
+            "sn45.8-u013"
+          ],
+          "method": "Manual inspection of first/middle/final unit topics and visible opening/ending passages; long units were excerpted, not read in full."
+        },
+        {
+          "uid": "sn46.51",
+          "unitIds": [
+            "sn46.51-u001",
+            "sn46.51-u014",
+            "sn46.51-u026"
+          ],
+          "method": "Manual inspection of first/middle/final unit topics and visible opening/ending passages; long units were excerpted, not read in full."
+        },
+        {
+          "uid": "sn46.52",
+          "unitIds": [
+            "sn46.52-u001",
+            "sn46.52-u014",
+            "sn46.52-u026"
+          ],
+          "method": "Manual inspection of first/middle/final unit topics and visible opening/ending passages; long units were excerpted, not read in full."
+        },
+        {
+          "uid": "sn46.53",
+          "unitIds": [
+            "sn46.53-u001",
+            "sn46.53-u009",
+            "sn46.53-u017"
+          ],
+          "method": "Manual inspection of first/middle/final unit topics and visible opening/ending passages; long units were excerpted, not read in full."
+        },
+        {
+          "uid": "sn46.55",
+          "unitIds": [
+            "sn46.55-u001",
+            "sn46.55-u015",
+            "sn46.55-u028"
+          ],
+          "method": "Manual inspection of first/middle/final unit topics and visible opening/ending passages; long units were excerpted, not read in full."
+        },
+        {
+          "uid": "sn54.13",
+          "unitIds": [
+            "sn54.13-u001",
+            "sn54.13-u014",
+            "sn54.13-u027"
+          ],
+          "method": "Manual inspection of first/middle/final unit topics and visible opening/ending passages; long units were excerpted, not read in full."
+        }
+      ],
+      "originalFindings": [
+        {
+          "id": "C-AUDIT-01",
+          "severity": "mapping classification correction",
+          "status": "open at audit snapshot; reported to root and content C",
+          "summary": "Three selected official API edges have resembling=true, but artifact/shared mappings label them as ordinary full/parallel without disclosing resemblance.",
+          "cards": [
+            {
+              "guide": "eightfold-path",
+              "cardId": "sa784",
+              "suttaId": "sn45.8",
+              "warning": "API resembling=true is not disclosed by selected full/parallel classification"
+            },
+            {
+              "guide": "eightfold-path",
+              "cardId": "sa785",
+              "suttaId": "mn117",
+              "warning": "API resembling=true is not disclosed by selected full/parallel classification"
+            },
+            {
+              "guide": "eightfold-path",
+              "cardId": "sa748",
+              "suttaId": "sn45.55",
+              "warning": "API resembling=true is not disclosed by selected full/parallel classification"
+            }
+          ],
+          "recommendation": "SA784 has a non-resembling full edge to SN45.21. SA785 has only the resembling MN117 edge; SA748 has only resembling SN45.55/AN10.111 edges. Preserve the exact API fields and label resemblance as related rather than silently advertising a direct parallel."
+        },
+        {
+          "id": "C-AUDIT-02",
+          "severity": "paratext classification correction; source text is intact",
+          "status": "open at audit snapshot; reported to root and content C",
+          "summary": "Five English completion notices remain inside body units, whereas corresponding Chinese notices are separately preserved as paratext.",
+          "passages": [
+            {
+              "uid": "dn2",
+              "segmentId": "dn2:45.21",
+              "unitId": "dn2-u093",
+              "text": "The shorter section on ethics is complete."
+            },
+            {
+              "uid": "dn2",
+              "segmentId": "dn2:55.3",
+              "unitId": "dn2-u103",
+              "text": "The middle section on ethics is complete."
+            },
+            {
+              "uid": "dn2",
+              "segmentId": "dn2:63.6",
+              "unitId": "dn2-u111",
+              "text": "The longer section on ethics is complete."
+            },
+            {
+              "uid": "dn33",
+              "segmentId": "dn33:1.11.221",
+              "unitId": "dn33-u183",
+              "text": "The first recitation section is complete."
+            },
+            {
+              "uid": "dn33",
+              "segmentId": "dn33:2.3.53",
+              "unitId": "dn33-u273",
+              "text": "The second recitation section is complete."
+            }
+          ],
+          "recommendation": "For the requirement to keep colophons separately, retain these five source segments under paratext.colophons with afterUnitId/segment provenance and reconstruct English source order by insertion position. There is no missing source text to repair."
+        }
+      ]
+    }
+  ],
+  "sourceContentVsUI": "This evidence package is for source review. Final interactive/browser/publication evidence belongs to root release QA, not inferred from these source checks.",
+  "finalQaResolutionSummary": {
+    "rootReportedEffectiveBrowserCases": {
+      "passed": 56,
+      "total": 56,
+      "basis": "Initial56-case run54 pass plus targeted3-guide12/12 retest after fixes; do not add the12 retests to the total56."
+    },
+    "targetedRetest": {
+      "sourceFilename": "browser-qa-fixed/report.json",
+      "sha256": "9dfff091f4c4fc5c848e3e93b1603b0fd3f60814bb44d081fdf68155df95acf0",
+      "result": "pass",
+      "cases": 12,
+      "sourceStable": true,
+      "engine": "System Chromium via Playwright headless; local HTTP",
+      "guides": [
+        "four-truths",
+        "mindfulness",
+        "seven-factors"
+      ],
+      "physicalSafari": false,
+      "installedPWA": false,
+      "normalPublicTLSInteractionClaim": false
+    },
+    "initialRun": {
+      "sourceFilename": "browser-qa/report.json",
+      "sha256": "c35556c013c5615b85dd6983bf88a59421d12eb6f5e3c82773337a2a1bbf6d26",
+      "result": "fail",
+      "cases": 54
+    },
+    "sourceChecker": {
+      "sourceFilename": "mn10-colophon-independent-check.json",
+      "sha256": "b973dd32b6c487d94218b8e4a706565fe3ce5e0fc487371d4a4ee3a22cbac8e9",
+      "result": {
+        "result": "pass",
+        "independentMethod": "lxml article direct paragraphs; no shared renderer or alignment parser used",
+        "rawSHA256": "96383879dcaffc8aaf9c0f6c25ecbdba6e047ca0dba519f610f86b01f5276e21",
+        "articleParagraphs": 77,
+        "colophons": [
+          {
+            "sourceParagraphIndex": 7,
+            "text": "總說終了。",
+            "matches": true
+          },
+          {
+            "sourceParagraphIndex": 9,
+            "text": "入出息節終了。",
+            "matches": true
+          },
+          {
+            "sourceParagraphIndex": 11,
+            "text": "舉止行為節終了。",
+            "matches": true
+          },
+          {
+            "sourceParagraphIndex": 13,
+            "text": "正知節終了。",
+            "matches": true
+          },
+          {
+            "sourceParagraphIndex": 15,
+            "text": "厭拒作意節終了。",
+            "matches": true
+          },
+          {
+            "sourceParagraphIndex": 17,
+            "text": "四界作意節終了。",
+            "matches": true
+          },
+          {
+            "sourceParagraphIndex": 22,
+            "text": "九墓地節終了。",
+            "matches": true
+          },
+          {
+            "sourceParagraphIndex": 23,
+            "text": "十四隨觀身終了。",
+            "matches": true
+          },
+          {
+            "sourceParagraphIndex": 25,
+            "text": "隨觀受終了。",
+            "matches": true
+          },
+          {
+            "sourceParagraphIndex": 27,
+            "text": "隨觀心終了。",
+            "matches": true
+          },
+          {
+            "sourceParagraphIndex": 29,
+            "text": "蓋節終了。",
+            "matches": true
+          },
+          {
+            "sourceParagraphIndex": 31,
+            "text": "蘊節終了。",
+            "matches": true
+          },
+          {
+            "sourceParagraphIndex": 33,
+            "text": "處節終了。",
+            "matches": true
+          },
+          {
+            "sourceParagraphIndex": 35,
+            "text": "覺支節終了。",
+            "matches": true
+          },
+          {
+            "sourceParagraphIndex": 37,
+            "text": "初誦品終了。",
+            "matches": true
+          },
+          {
+            "sourceParagraphIndex": 71,
+            "text": "諦節終了。",
+            "matches": true
+          },
+          {
+            "sourceParagraphIndex": 72,
+            "text": "隨觀法終了。",
+            "matches": true
+          },
+          {
+            "sourceParagraphIndex": 77,
+            "text": "念住大經第十終了。",
+            "matches": true
+          }
+        ],
+        "targetedLocations": [
+          {
+            "sourceParagraphIndex": 37,
+            "previousBodyParagraph": 36,
+            "afterUnitId": "mn10-u022"
+          },
+          {
+            "sourceParagraphIndex": 71,
+            "previousBodyParagraph": 70,
+            "afterUnitId": "mn10-u055"
+          },
+          {
+            "sourceParagraphIndex": 72,
+            "previousBodyParagraph": 70,
+            "afterUnitId": "mn10-u055"
+          }
+        ],
+        "scope": "All18 colophon source locators checked; targeted independent surrounding-body correspondence at37/71/72. Final rendered ordering is covered by final browser QA."
+      }
+    },
+    "orderFix": {
+      "sourceFilename": "mn10-colophon-order-fix.json",
+      "sha256": "179efd5eeaef7a2ee1491b75003d5b177d64856b5290266a720066d4d7f70ecd",
+      "allBodyAndTitleTextUnchanged": true
+    },
+    "rootReportedCPUCoverage": {
+      "guides": 13,
+      "renderedUnitInstances": 2003,
+      "renderedColophonInstances": 74,
+      "textAndOrderExact": true
+    }
+  }
+}

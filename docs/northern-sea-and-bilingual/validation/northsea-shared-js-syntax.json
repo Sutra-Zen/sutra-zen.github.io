@@ -1,0 +1,31 @@
+{
+  "check": "node --check",
+  "files": [
+    "game25D/bamboo/bamboo.js",
+    "game25D/effort/effort.js",
+    "game25D/fjord/ferry-destinations.js",
+    "game25D/fjord/fjord.js",
+    "game25D/fjord/geography.js",
+    "game25D/fjord/terrain.js",
+    "game25D/northsea/geography.js",
+    "game25D/northsea/navigation.js",
+    "game25D/northsea/northsea.js",
+    "game25D/northsea/occlusion.js",
+    "game25D/northsea/routes.js",
+    "game25D/northsea/terrain.js",
+    "game25D/northsea/traveller.js",
+    "game25D/northsea/water-layout.js",
+    "game25D/peninsula/peninsula.js",
+    "game25D/region-fast-travel.js",
+    "game25D/region-scene.js",
+    "game25D/regions.js",
+    "game25D/sandsea/sandsea.js",
+    "game25D/water-shimmer.js",
+    "game25D/wisdom/wisdom.js",
+    "game25D/world/world.js",
+    "scripture-bilingual/bilingual.js"
+  ],
+  "count": 23,
+  "result": "pass",
+  "failed": []
+}

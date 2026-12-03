@@ -1,0 +1,4427 @@
+{
+  "checkedUtc": "2026-12-03T01:43:41.161873+00:00",
+  "bilaraPublishedCommit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+  "scDataCommit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+  "backupCommit": "ef4308bccd3f3683d8e89d75d26f9571fd963753",
+  "scope": {
+    "guides": 13,
+    "sourceCards": 91,
+    "selectedUniqueDatasets": 66,
+    "selectedUniqueUnits": 1853,
+    "renderedUnitInstancesAcrossGuides": 2003
+  },
+  "rawFilesNotDuplicated": "Raw translation files remain in research artifacts; immutable upstream URLs and hashes are preserved here and in existing repository data. File fields inside upstream source objects are historical artifact-relative locators.",
+  "datasets": [
+    {
+      "uid": "an10.176",
+      "datasetPath": "scripture-bilingual/data/an10.176.json",
+      "datasetSha256": "bab54cb098261e966202c80215c6020b39786aa2e58138e8448ca15d1f74fefc",
+      "units": 53,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "an10.176",
+          "language": "en",
+          "author": "Bhikkhu Sujato",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/an/an10/an10.176_translation-en-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/an/an10/an10.176_translation-en-sujato.json",
+          "file": "raw/an10.176-sujato.json",
+          "bytes": 10770,
+          "sha256": "20607dfa1901f35bacb6710870935a0b0b5279e72708483550e0ec86a58ed506",
+          "displayUrl": "https://suttacentral.net/an10.176/en/sujato"
+        },
+        "zh": {
+          "uid": "an10.176",
+          "language": "zh",
+          "author": "莊春江",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/an/an10/an10.176.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/an/an10/an10.176.html",
+          "file": "raw/an10.176-zhuang.html",
+          "bytes": 9651,
+          "sha256": "e332123a1797cf1ec66f6b658f1204f749b567f5f15a592508905deed22f7654",
+          "displayUrl": "https://suttacentral.net/an10.176/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato",
+          "spdx": "CC0-1.0"
+        },
+        "zh": {
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江",
+          "attribution": "莊春江譯；來源：莊春江工作站／SuttaCentral 鏡本。本頁僅重排中英對讀，未改寫譯文；中譯與對讀重排依 CC BY-NC-SA 4.0 分享。",
+          "spdx": "CC-BY-NC-SA-4.0"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "an10.53",
+      "datasetPath": "scripture-bilingual/data/an10.53.json",
+      "datasetSha256": "7dde4ecc60ed37d55d5bd13ce33a97ce570c49b7903e78aa5bdd6fb504a25b70",
+      "units": 8,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "language": "en",
+          "file": "raw/an10.53-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/an/an10/an10.53_translation-en-sujato.json",
+          "sha256": "67a4628e8c1bed2009687f0bb414603f21bebbd85a934bfce7f446652ab593f3",
+          "bytes": 4100,
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "author": "Bhikkhu Sujato",
+          "displayUrl": "https://suttacentral.net/an10.53/en/sujato",
+          "repository": "https://github.com/suttacentral/bilara-data"
+        },
+        "zh": {
+          "language": "zh",
+          "file": "raw/an10.53-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/an/an10/an10.53.html",
+          "sha256": "38f0f97e43d6774e9e504461edf2cc182218f24cbe668893469caf1fa0bfe9d5",
+          "bytes": 3758,
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "author": "莊春江",
+          "displayUrl": "https://suttacentral.net/an10.53/zh/zhuang",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "sourceFooter": [
+            {
+              "tag": "p",
+              "text": "莊春江譯。"
+            },
+            {
+              "tag": "p",
+              "text": "Retrieved from http://agama.buddhason.org/"
+            },
+            {
+              "tag": "p",
+              "text": "Prepared for SuttaCentral by Bhikkhu Sujato."
+            }
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "spdx": "CC0-1.0",
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato"
+        },
+        "zh": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "name": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "attribution": "莊春江譯；來源：莊春江工作站／SuttaCentral 鏡本。本頁僅重排中英對讀，未改寫譯文；中譯與對讀重排依 CC BY-NC-SA 4.0 分享。",
+          "author": "莊春江"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "an11.1",
+      "datasetPath": "scripture-bilingual/data/an11.1.json",
+      "datasetSha256": "516b003fe9192123fb6264f5c9fca801da24dd8865b1c4c745a622858688d3d0",
+      "units": 24,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "an11.1",
+          "language": "en",
+          "author": "Bhikkhu Sujato",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/an/an11/an11.1_translation-en-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/an/an11/an11.1_translation-en-sujato.json",
+          "file": "raw/an11.1-sujato.json",
+          "bytes": 2609,
+          "sha256": "64ee31c4e3209f4aaab1c0653be62b9419f895d8a39ef671eaed1a998daa297e",
+          "displayUrl": "https://suttacentral.net/an11.1/en/sujato"
+        },
+        "zh": {
+          "uid": "an11.1",
+          "language": "zh",
+          "author": "莊春江",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/an/an11/an11.1.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/an/an11/an11.1.html",
+          "file": "raw/an11.1-zhuang.html",
+          "bytes": 2737,
+          "sha256": "0229b90fcad264358e8fff70bab7bd11206b11289219450f908cb80290977f7e",
+          "displayUrl": "https://suttacentral.net/an11.1/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato",
+          "spdx": "CC0-1.0"
+        },
+        "zh": {
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江",
+          "attribution": "莊春江譯；來源：莊春江工作站／SuttaCentral 鏡本。本頁僅重排中英對讀，未改寫譯文；中譯與對讀重排依 CC BY-NC-SA 4.0 分享。",
+          "spdx": "CC-BY-NC-SA-4.0"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "an3.65",
+      "datasetPath": "scripture-bilingual/data/an3.65.json",
+      "datasetSha256": "de942412e514f897ca2d99874817a5f949eb44c06e5b3738b99f797278cce28b",
+      "units": 53,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "an3.65",
+          "language": "en",
+          "author": "Bhikkhu Sujato",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/an/an3/an3.65_translation-en-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/an/an3/an3.65_translation-en-sujato.json",
+          "file": "raw/an3.65-sujato.json",
+          "bytes": 11572,
+          "sha256": "bd6d82e806eaf07f3d6e65a0a6a900002e620ade400b8fc81ff3d300b312f5b2",
+          "displayUrl": "https://suttacentral.net/an3.65/en/sujato"
+        },
+        "zh": {
+          "uid": "an3.65",
+          "language": "zh",
+          "author": "莊春江",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/an/an3/an3.65.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/an/an3/an3.65.html",
+          "file": "raw/an3.65-zhuang.html",
+          "bytes": 10283,
+          "sha256": "90f509587fc2fba7623ebf4597703e7e3603091808f5f64c1e8d7e70435a01c9",
+          "displayUrl": "https://suttacentral.net/an3.65/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato",
+          "spdx": "CC0-1.0"
+        },
+        "zh": {
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江",
+          "attribution": "莊春江譯；來源：莊春江工作站／SuttaCentral 鏡本。本頁僅重排中英對讀，未改寫譯文；中譯與對讀重排依 CC BY-NC-SA 4.0 分享。",
+          "spdx": "CC-BY-NC-SA-4.0"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "an4.14",
+      "datasetPath": "scripture-bilingual/data/an4.14.json",
+      "datasetSha256": "6b9494e34b431ee4e0cf2c94e17ff23f2a58e593440719078badefdaf6599a7d",
+      "units": 7,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "language": "en",
+          "file": "raw/an4.14-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/an/an4/an4.14_translation-en-sujato.json",
+          "sha256": "a2b64707b1c801d0cc06d533f3e19e3820cec2dc3e87d124e2c3fab401487428",
+          "bytes": 3169,
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "author": "Bhikkhu Sujato",
+          "displayUrl": "https://suttacentral.net/an4.14/en/sujato",
+          "repository": "https://github.com/suttacentral/bilara-data"
+        },
+        "zh": {
+          "language": "zh",
+          "file": "raw/an4.14-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/an/an4/an4.14.html",
+          "sha256": "b878eb8e2d633dcb1028a0d0daf3c627a1dcf6025dc5780b1cebcefcf7778ba9",
+          "bytes": 2460,
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "author": "莊春江",
+          "displayUrl": "https://suttacentral.net/an4.14/zh/zhuang",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "sourceFooter": [
+            {
+              "tag": "p",
+              "text": "莊春江譯。"
+            },
+            {
+              "tag": "p",
+              "text": "Retrieved from http://agama.buddhason.org/"
+            },
+            {
+              "tag": "p",
+              "text": "Prepared for SuttaCentral by Bhikkhu Sujato."
+            }
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "spdx": "CC0-1.0",
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato"
+        },
+        "zh": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "name": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "attribution": "莊春江譯；來源：莊春江工作站／SuttaCentral 鏡本。本頁僅重排中英對讀，未改寫譯文；中譯與對讀重排依 CC BY-NC-SA 4.0 分享。",
+          "author": "莊春江"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "an4.170",
+      "datasetPath": "scripture-bilingual/data/an4.170.json",
+      "datasetSha256": "db76f3cb5406bc85f5c919f703a3388eb063d59a0b5d68d1e16687eb4d3f9dd7",
+      "units": 12,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "language": "en",
+          "file": "raw/an4.170-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/an/an4/an4.170_translation-en-sujato.json",
+          "sha256": "19fcc97cd598559cd0c3bee829df5d3d1e490272679ac8172e112c5d616cbdc5",
+          "bytes": 2345,
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "author": "Bhikkhu Sujato",
+          "displayUrl": "https://suttacentral.net/an4.170/en/sujato",
+          "repository": "https://github.com/suttacentral/bilara-data"
+        },
+        "zh": {
+          "language": "zh",
+          "file": "raw/an4.170-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/an/an4/an4.170.html",
+          "sha256": "55e320e532828e7a692ca1f9ceeea62ff530fc706870818d91b70668b0ce4943",
+          "bytes": 2452,
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "author": "莊春江",
+          "displayUrl": "https://suttacentral.net/an4.170/zh/zhuang",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "sourceFooter": [
+            {
+              "tag": "p",
+              "text": "莊春江譯。"
+            },
+            {
+              "tag": "p",
+              "text": "Retrieved from http://agama.buddhason.org/"
+            },
+            {
+              "tag": "p",
+              "text": "Prepared for SuttaCentral by Bhikkhu Sujato."
+            }
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "spdx": "CC0-1.0",
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato"
+        },
+        "zh": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "name": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "attribution": "莊春江譯；來源：莊春江工作站／SuttaCentral 鏡本。本頁僅重排中英對讀，未改寫譯文；中譯與對讀重排依 CC BY-NC-SA 4.0 分享。",
+          "author": "莊春江"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "an4.49",
+      "datasetPath": "scripture-bilingual/data/an4.49.json",
+      "datasetSha256": "3e3fc5cbee3523595dce995649ef8fcfc498d33960f8fb9bea0cffdc7b567447",
+      "units": 6,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "language": "en",
+          "file": "raw/an4.49-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/an/an4/an4.49_translation-en-sujato.json",
+          "sha256": "bd62d89e703b52b51cf00de86130919f16d4dd6075c8fddfd92f8cb5dfd4329d",
+          "bytes": 2070,
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "author": "Bhikkhu Sujato",
+          "displayUrl": "https://suttacentral.net/an4.49/en/sujato",
+          "repository": "https://github.com/suttacentral/bilara-data"
+        },
+        "zh": {
+          "language": "zh",
+          "file": "raw/an4.49-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/an/an4/an4.49.html",
+          "sha256": "080131578375b865512b942486e5dc2cf29001baee386dd06f6c1e6945dd327c",
+          "bytes": 1919,
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "author": "莊春江",
+          "displayUrl": "https://suttacentral.net/an4.49/zh/zhuang",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "sourceFooter": [
+            {
+              "tag": "p",
+              "text": "莊春江譯。"
+            },
+            {
+              "tag": "p",
+              "text": "Retrieved from http://agama.buddhason.org/"
+            },
+            {
+              "tag": "p",
+              "text": "Prepared for SuttaCentral by Bhikkhu Sujato."
+            }
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "spdx": "CC0-1.0",
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato"
+        },
+        "zh": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "name": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "attribution": "莊春江譯；來源：莊春江工作站／SuttaCentral 鏡本。本頁僅重排中英對讀，未改寫譯文；中譯與對讀重排依 CC BY-NC-SA 4.0 分享。",
+          "author": "莊春江"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "an4.88",
+      "datasetPath": "scripture-bilingual/data/an4.88.json",
+      "datasetSha256": "1cbd2cc22a5a21eaa431b2fc3baefb946f6eb992d709b72bc407d43c7743cf0c",
+      "units": 6,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "an4.88",
+          "language": "en",
+          "author": "Bhikkhu Sujato",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/an/an4/an4.88_translation-en-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/an/an4/an4.88_translation-en-sujato.json",
+          "file": "raw/an4.88-sujato.json",
+          "bytes": 1825,
+          "sha256": "bcfbd98b1006ca4f053d75a958bd3b3fbb0b24c678ee171c4ac23336e4954b0a",
+          "displayUrl": "https://suttacentral.net/an4.88/en/sujato"
+        },
+        "zh": {
+          "uid": "an4.88",
+          "language": "zh",
+          "author": "莊春江",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/an/an4/an4.88.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/an/an4/an4.88.html",
+          "file": "raw/an4.88-zhuang.html",
+          "bytes": 1609,
+          "sha256": "74def73bd8a9a71caa4aee8853cc58fb2f84a2ea61cedd93d75c0c81217d3ffb",
+          "displayUrl": "https://suttacentral.net/an4.88/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato",
+          "spdx": "CC0-1.0"
+        },
+        "zh": {
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江",
+          "attribution": "莊春江譯；來源：莊春江工作站／SuttaCentral 鏡本。本頁僅重排中英對讀，未改寫譯文；中譯與對讀重排依 CC BY-NC-SA 4.0 分享。",
+          "spdx": "CC-BY-NC-SA-4.0"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "an5.15",
+      "datasetPath": "scripture-bilingual/data/an5.15.json",
+      "datasetSha256": "534302421b964b10eb6cf3242ca364c8dd677b9b921560c39373f7449aae8cbb",
+      "units": 7,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "an5.15",
+          "language": "en",
+          "file": "sources/an5.15-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/an/an5/an5.15_translation-en-sujato.json",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/an/an5/an5.15_translation-en-sujato.json",
+          "bytes": 1070,
+          "sha256": "68ed2402b67665374c54b5325789fbb12f69da1db2b89b5a8e2a0ff461ca7efa",
+          "retrievedUtc": "2026-12-03T00:50:53.276168+00:00",
+          "author": "Bhikkhu Sujato",
+          "license": "CC0-1.0",
+          "displayUrl": "https://suttacentral.net/an5.15/en/sujato"
+        },
+        "zh": {
+          "uid": "an5.15",
+          "language": "zh",
+          "file": "sources/an5.15-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/an/an5/an5.15.html",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/an/an5/an5.15.html",
+          "bytes": 1116,
+          "sha256": "625d8c2a7929bddb5724acd40fab75ff9ccd57cf3b314b33f7ac92b12e6f2d4b",
+          "retrievedUtc": "2026-12-03T00:50:53.200148+00:00",
+          "author": "莊春江",
+          "license": "CC-BY-NC-SA-4.0",
+          "displayUrl": "https://suttacentral.net/an5.15/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "spdx": "CC0-1.0",
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato"
+        },
+        "zh": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "an5.98",
+      "datasetPath": "scripture-bilingual/data/an5.98.json",
+      "datasetSha256": "1cecbf6a8395ef85f484298f83ccff031b15d3df265b896fec94e321bf17f533",
+      "units": 7,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "language": "en",
+          "file": "raw/an5.98-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/an/an5/an5.98_translation-en-sujato.json",
+          "sha256": "e11f40078543b1c215a3c9f6d00a50a68c338a0f3f82897695f7418a138988f1",
+          "bytes": 874,
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "author": "Bhikkhu Sujato",
+          "displayUrl": "https://suttacentral.net/an5.98/en/sujato",
+          "repository": "https://github.com/suttacentral/bilara-data"
+        },
+        "zh": {
+          "language": "zh",
+          "file": "raw/an5.98-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/an/an5/an5.98.html",
+          "sha256": "84e16954a05efb20bd9017ae739b33d8ad26043443ca4e86a1b7ef87cfd26942",
+          "bytes": 927,
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "author": "莊春江",
+          "displayUrl": "https://suttacentral.net/an5.98/zh/zhuang",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "sourceFooter": [
+            {
+              "tag": "p",
+              "text": "莊春江譯。"
+            },
+            {
+              "tag": "p",
+              "text": "Retrieved from http://agama.buddhason.org/"
+            },
+            {
+              "tag": "p",
+              "text": "Prepared for SuttaCentral by Bhikkhu Sujato."
+            }
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "spdx": "CC0-1.0",
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato"
+        },
+        "zh": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "name": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "attribution": "莊春江譯；來源：莊春江工作站／SuttaCentral 鏡本。本頁僅重排中英對讀，未改寫譯文；中譯與對讀重排依 CC BY-NC-SA 4.0 分享。",
+          "author": "莊春江"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "an6.55",
+      "datasetPath": "scripture-bilingual/data/an6.55.json",
+      "datasetSha256": "4deb44ece39994b6e2f4be976d3f66b7f28d089d202f8ed0dd1aa947a9e4b772",
+      "units": 40,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "language": "en",
+          "file": "raw/an6.55-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/an/an6/an6.55_translation-en-sujato.json",
+          "sha256": "bd9e6bb5849dfd2223247ae4a0af0a3a54f0e709ece147b3cee1bbd63e7c2dff",
+          "bytes": 8377,
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "author": "Bhikkhu Sujato",
+          "displayUrl": "https://suttacentral.net/an6.55/en/sujato",
+          "repository": "https://github.com/suttacentral/bilara-data"
+        },
+        "zh": {
+          "language": "zh",
+          "file": "raw/an6.55-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/an/an6/an6.55.html",
+          "sha256": "e9184378a3ffed7a4a944ca87161180487bd6036728d5070865c8008a05261cd",
+          "bytes": 7664,
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "author": "莊春江",
+          "displayUrl": "https://suttacentral.net/an6.55/zh/zhuang",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "sourceFooter": [
+            {
+              "tag": "p",
+              "text": "莊春江譯。"
+            },
+            {
+              "tag": "p",
+              "text": "Retrieved from http://agama.buddhason.org/"
+            },
+            {
+              "tag": "p",
+              "text": "Prepared for SuttaCentral by Bhikkhu Sujato."
+            }
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "spdx": "CC0-1.0",
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato"
+        },
+        "zh": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "name": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "attribution": "莊春江譯；來源：莊春江工作站／SuttaCentral 鏡本。本頁僅重排中英對讀，未改寫譯文；中譯與對讀重排依 CC BY-NC-SA 4.0 分享。",
+          "author": "莊春江"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "dn2",
+      "datasetPath": "scripture-bilingual/data/dn2.json",
+      "datasetSha256": "2d82b8a740985228a6a0aa4cfc178e084714882b1602974e2211491f8c5033bd",
+      "units": 144,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "dn2",
+          "language": "en",
+          "author": "Bhikkhu Sujato",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/dn/dn2_translation-en-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/dn/dn2_translation-en-sujato.json",
+          "file": "raw/dn2-sujato.json",
+          "bytes": 75923,
+          "sha256": "3f2b3bde74dfc129a5693f3e63bfe95d01093c9a0b866b744ff0642fc7584643",
+          "displayUrl": "https://suttacentral.net/dn2/en/sujato"
+        },
+        "zh": {
+          "uid": "dn2",
+          "language": "zh",
+          "author": "莊春江",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/dn/dn2.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/dn/dn2.html",
+          "file": "raw/dn2-zhuang.html",
+          "bytes": 63943,
+          "sha256": "b66af8483b393560360a0195ce84f7d198b3904c69a3eba498340e28aa4f2718",
+          "displayUrl": "https://suttacentral.net/dn2/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato",
+          "spdx": "CC0-1.0"
+        },
+        "zh": {
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江",
+          "attribution": "莊春江譯；來源：莊春江工作站／SuttaCentral 鏡本。本頁僅重排中英對讀，未改寫譯文；中譯與對讀重排依 CC BY-NC-SA 4.0 分享。",
+          "spdx": "CC-BY-NC-SA-4.0"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "dn27",
+      "datasetPath": "scripture-bilingual/data/dn27.json",
+      "datasetSha256": "61ed29a0e04b725d9f3349b1ed4b1148d071de1fb64514079078bea0eab855f1",
+      "units": 52,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "dn27",
+          "language": "en",
+          "author": "Bhikkhu Sujato",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/dn/dn27_translation-en-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/dn/dn27_translation-en-sujato.json",
+          "file": "raw/dn27-sujato.json",
+          "bytes": 28212,
+          "sha256": "760011f798dd670408c341b213a1c99d277276d4d9572517a8a7234fb8dd92aa",
+          "displayUrl": "https://suttacentral.net/dn27/en/sujato"
+        },
+        "zh": {
+          "uid": "dn27",
+          "language": "zh",
+          "author": "莊春江",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/dn/dn27.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/dn/dn27.html",
+          "file": "raw/dn27-zhuang.html",
+          "bytes": 28034,
+          "sha256": "08082c4d318cf6bdcf707a3df06628008ac4690c99a04251f2d19122e86c7271",
+          "displayUrl": "https://suttacentral.net/dn27/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato",
+          "spdx": "CC0-1.0"
+        },
+        "zh": {
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江",
+          "attribution": "莊春江譯；來源：莊春江工作站／SuttaCentral 鏡本。本頁僅重排中英對讀，未改寫譯文；中譯與對讀重排依 CC BY-NC-SA 4.0 分享。",
+          "spdx": "CC-BY-NC-SA-4.0"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "dn33",
+      "datasetPath": "scripture-bilingual/data/dn33.json",
+      "datasetSha256": "55f408703269b7d2e574161894b49a529e014dc2f7718ad7b1ea7c85899e4ede",
+      "units": 372,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "dn33",
+          "language": "en",
+          "author": "Bhikkhu Sujato",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/dn/dn33_translation-en-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/dn/dn33_translation-en-sujato.json",
+          "file": "raw/dn33-sujato.json",
+          "bytes": 112892,
+          "sha256": "98c343fc82378222786d5ea0773a2ab62f593a73b947cc677eca51bb3d058405",
+          "displayUrl": "https://suttacentral.net/dn33/en/sujato"
+        },
+        "zh": {
+          "uid": "dn33",
+          "language": "zh",
+          "author": "莊春江",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/dn/dn33.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/dn/dn33.html",
+          "file": "raw/dn33-zhuang.html",
+          "bytes": 83356,
+          "sha256": "0362f5337a82825a679d6af960699746be010fc09e7c416f6d677479f155ae94",
+          "displayUrl": "https://suttacentral.net/dn33/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato",
+          "spdx": "CC0-1.0"
+        },
+        "zh": {
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江",
+          "attribution": "莊春江譯；來源：莊春江工作站／SuttaCentral 鏡本。本頁僅重排中英對讀，未改寫譯文；中譯與對讀重排依 CC BY-NC-SA 4.0 分享。",
+          "spdx": "CC-BY-NC-SA-4.0"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "mn10",
+      "datasetPath": "scripture-bilingual/data/mn10.json",
+      "datasetSha256": "0c921219cd64f939ad53596cab4e4fb7006eb49e93abffebfd64bca9263eee69",
+      "units": 59,
+      "authors": {
+        "en": {
+          "name": "Bhikkhu Sujato",
+          "uid": "sujato"
+        },
+        "zh": {
+          "name": "莊春江",
+          "uid": "zhuang"
+        }
+      },
+      "sources": {
+        "en": {
+          "pageUrl": "https://suttacentral.net/mn10/en/sujato",
+          "displayUrl": "https://suttacentral.net/mn10/en/sujato",
+          "rawUrl": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/mn/mn10_translation-en-sujato.json",
+          "repositoryCommit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "file": "raw/mn10-sujato.json",
+          "bytes": 23950,
+          "sha256": "42978efcb72b20be12180a9f76d22431016f19fdcc3c5962f9db27de0684f50e",
+          "translator": "Bhikkhu Sujato",
+          "author": "Bhikkhu Sujato"
+        },
+        "zh": {
+          "pageUrl": "https://suttacentral.net/mn10/zh/zhuang",
+          "displayUrl": "https://suttacentral.net/mn10/zh/zhuang",
+          "rawUrl": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/mn/mn10.html",
+          "repositoryCommit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "file": "raw/mn10-zhuang.html",
+          "bytes": 34497,
+          "sha256": "96383879dcaffc8aaf9c0f6c25ecbdba6e047ca0dba519f610f86b01f5276e21",
+          "translator": "莊春江",
+          "author": "莊春江"
+        }
+      },
+      "supplementalSources": {
+        "dn22": {
+          "id": "dn22",
+          "titleEn": "The Longer Discourse on Mindfulness Meditation",
+          "author": "Bhikkhu Sujato",
+          "language": "en",
+          "pageUrl": "https://suttacentral.net/dn22/en/sujato",
+          "displayUrl": "https://suttacentral.net/dn22/en/sujato",
+          "rawUrl": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/dn/dn22_translation-en-sujato.json",
+          "repositoryCommit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "file": "raw/dn22-sujato.json",
+          "bytes": 39252,
+          "sha256": "c5a8f449251ed64cc34a9eb4b2e20ed1d9982fcecd217c992bced884d465b004",
+          "selectedSegmentRange": {
+            "from": "dn22:18.0",
+            "to": "dn22:21.37"
+          },
+          "license": {
+            "spdx": "CC0-1.0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+          },
+          "scopeNote": "此詳解的英文補讀來自 Bhikkhu Sujato 譯 DN22〈念住大經〉相應段落；不是 Sujato MN10 原文。莊譯中文仍取固定版 MN10，未改譯或刪節。"
+        }
+      },
+      "licenses": {
+        "en": {
+          "author": "Bhikkhu Sujato",
+          "license": "CC0-1.0",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "spdx": "CC0-1.0",
+          "name": "CC0 1.0 Universal"
+        },
+        "zh": {
+          "author": "莊春江",
+          "license": "CC-BY-NC-SA-4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "spdx": "CC-BY-NC-SA-4.0",
+          "name": "CC BY-NC-SA 4.0"
+        },
+        "alignment": {
+          "author": "SutraZen",
+          "license": "CC-BY-NC-SA-4.0",
+          "notice": "只重排閱讀版面與語義段落，未改寫譯文；兩譯原有的分句、重複與省略各自保留。"
+        }
+      }
+    },
+    {
+      "uid": "mn117",
+      "datasetPath": "scripture-bilingual/data/mn117.json",
+      "datasetSha256": "c0c99f6e0ffb032273dea1c23ba36f0c86a9c5d618981de7994ac0b694fa21ca",
+      "units": 46,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "mn117",
+          "language": "en",
+          "author": "Bhikkhu Sujato",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/mn/mn117_translation-en-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/mn/mn117_translation-en-sujato.json",
+          "file": "raw/mn117-sujato.json",
+          "bytes": 14968,
+          "sha256": "935da410c2de459a2c42d500bd925ebbb6aa2686ecc995394f88222d29750df8",
+          "displayUrl": "https://suttacentral.net/mn117/en/sujato"
+        },
+        "zh": {
+          "uid": "mn117",
+          "language": "zh",
+          "author": "莊春江",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/mn/mn117.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/mn/mn117.html",
+          "file": "raw/mn117-zhuang.html",
+          "bytes": 10331,
+          "sha256": "d745b31aa3a450096a8abc348593cad50ae8d4bcd9dad21449e557a4ffa2b38c",
+          "displayUrl": "https://suttacentral.net/mn117/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato",
+          "spdx": "CC0-1.0"
+        },
+        "zh": {
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江",
+          "attribution": "莊春江譯；來源：莊春江工作站／SuttaCentral 鏡本。本頁僅重排中英對讀，未改寫譯文；中譯與對讀重排依 CC BY-NC-SA 4.0 分享。",
+          "spdx": "CC-BY-NC-SA-4.0"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "mn118",
+      "datasetPath": "scripture-bilingual/data/mn118.json",
+      "datasetSha256": "54517fce42c970f393db31731a5a660e3561a96bae50e45a0e7a5cf4123cf52f",
+      "units": 60,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "language": "en",
+          "file": "raw/mn118-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/mn/mn118_translation-en-sujato.json",
+          "sha256": "4caea28260de3b8b3943d29441519ac25480cfe54fcd5684d0dce1b5759d3568",
+          "bytes": 15582,
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "author": "Bhikkhu Sujato",
+          "displayUrl": "https://suttacentral.net/mn118/en/sujato",
+          "repository": "https://github.com/suttacentral/bilara-data"
+        },
+        "zh": {
+          "language": "zh",
+          "file": "raw/mn118-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/mn/mn118.html",
+          "sha256": "2628cbd83d6538765843b79cafc8060507f1a0d5b643219159712f0b5f689279",
+          "bytes": 15633,
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "author": "莊春江",
+          "displayUrl": "https://suttacentral.net/mn118/zh/zhuang",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "sourceFooter": [
+            {
+              "tag": "p",
+              "text": "莊春江譯。"
+            },
+            {
+              "tag": "p",
+              "text": "Retrieved from http://agama.buddhason.org/"
+            },
+            {
+              "tag": "p",
+              "text": "Prepared for SuttaCentral by Bhikkhu Sujato."
+            }
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "spdx": "CC0-1.0",
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato"
+        },
+        "zh": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "name": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "attribution": "莊春江譯；來源：莊春江工作站／SuttaCentral 鏡本。本頁僅重排中英對讀，未改寫譯文；中譯與對讀重排依 CC BY-NC-SA 4.0 分享。",
+          "author": "莊春江"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "mn148",
+      "datasetPath": "scripture-bilingual/data/mn148.json",
+      "datasetSha256": "1304fddc84d739150a786934fb782cd110f35e6e279b0af1e420d7c503de3a1e",
+      "units": 36,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "mn148",
+          "language": "en",
+          "file": "sources/mn148-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/mn/mn148_translation-en-sujato.json",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/mn/mn148_translation-en-sujato.json",
+          "bytes": 18221,
+          "sha256": "a91b0e1663a968db5496ee4b1d4b3886d30c36501972031a45ba72ee12d5c0fd",
+          "retrievedUtc": "2026-12-03T00:53:54.240648+00:00",
+          "author": "Bhikkhu Sujato",
+          "license": "CC0-1.0",
+          "displayUrl": "https://suttacentral.net/mn148/en/sujato"
+        },
+        "zh": {
+          "uid": "mn148",
+          "language": "zh",
+          "file": "sources/mn148-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/mn/mn148.html",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/mn/mn148.html",
+          "bytes": 14757,
+          "sha256": "506c33c93a1a2308c10f930d3ed579583091a3d86175ea79f2746c8d7123f141",
+          "retrievedUtc": "2026-12-03T00:53:54.228656+00:00",
+          "author": "莊春江",
+          "license": "CC-BY-NC-SA-4.0",
+          "displayUrl": "https://suttacentral.net/mn148/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "spdx": "CC0-1.0",
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato"
+        },
+        "zh": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "mn19",
+      "datasetPath": "scripture-bilingual/data/mn19.json",
+      "datasetSha256": "beeef9a47dc590e05e68d6dcfa37dcc4534129be910663d6846618e4fd15cdb2",
+      "units": 20,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "language": "en",
+          "file": "raw/mn19-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/mn/mn19_translation-en-sujato.json",
+          "sha256": "9e490c450402083fbcf82626c3d031cd57bf1fa75e5509c14d2d2beb81881cd1",
+          "bytes": 13046,
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "author": "Bhikkhu Sujato",
+          "displayUrl": "https://suttacentral.net/mn19/en/sujato",
+          "repository": "https://github.com/suttacentral/bilara-data"
+        },
+        "zh": {
+          "language": "zh",
+          "file": "raw/mn19-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/mn/mn19.html",
+          "sha256": "dd6d97c37429891f560af12e2d6b27acd418e14b0967299698671eb169109f97",
+          "bytes": 10799,
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "author": "莊春江",
+          "displayUrl": "https://suttacentral.net/mn19/zh/zhuang",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "sourceFooter": [
+            {
+              "tag": "p",
+              "text": "莊春江譯。"
+            },
+            {
+              "tag": "p",
+              "text": "Retrieved from http://agama.buddhason.org/"
+            },
+            {
+              "tag": "p",
+              "text": "Prepared for SuttaCentral by Bhikkhu Sujato."
+            }
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "spdx": "CC0-1.0",
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato"
+        },
+        "zh": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "name": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "attribution": "莊春江譯；來源：莊春江工作站／SuttaCentral 鏡本。本頁僅重排中英對讀，未改寫譯文；中譯與對讀重排依 CC BY-NC-SA 4.0 分享。",
+          "author": "莊春江"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "mn22",
+      "datasetPath": "scripture-bilingual/data/mn22.json",
+      "datasetSha256": "6aef57bdef865ac11bfc3ac35eb40b325652ae7b7b7100ac3e081632b9c8c4e7",
+      "units": 100,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "mn22",
+          "language": "en",
+          "author": "Bhikkhu Sujato",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/mn/mn22_translation-en-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/mn/mn22_translation-en-sujato.json",
+          "file": "raw/mn22-sujato.json",
+          "bytes": 29633,
+          "sha256": "28be395adcf6b1ac28facd1067d221c3078281c1a53bfec01574a0e4ca96300a",
+          "displayUrl": "https://suttacentral.net/mn22/en/sujato"
+        },
+        "zh": {
+          "uid": "mn22",
+          "language": "zh",
+          "author": "莊春江",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/mn/mn22.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/mn/mn22.html",
+          "file": "raw/mn22-zhuang.html",
+          "bytes": 27818,
+          "sha256": "9dad4a789d79425342407db87e5dff607b841fcc2e7fd1557853ce74b72f9a99",
+          "displayUrl": "https://suttacentral.net/mn22/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato",
+          "spdx": "CC0-1.0"
+        },
+        "zh": {
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江",
+          "attribution": "莊春江譯；來源：莊春江工作站／SuttaCentral 鏡本。本頁僅重排中英對讀，未改寫譯文；中譯與對讀重排依 CC BY-NC-SA 4.0 分享。",
+          "spdx": "CC-BY-NC-SA-4.0"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "sn12.2",
+      "datasetPath": "scripture-bilingual/data/sn12.2.json",
+      "datasetSha256": "5b6403c27f4ca1a4d5467250a3f75eae121bf4f142851abca399cdbed127a831",
+      "units": 18,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "sn12.2",
+          "language": "en",
+          "file": "sources/sn12.2-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn12/sn12.2_translation-en-sujato.json",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/sn/sn12/sn12.2_translation-en-sujato.json",
+          "bytes": 5336,
+          "sha256": "dabc193317e21be622b274104242778112cd6818b1cb6a6fad6b9f29080ab470",
+          "retrievedUtc": "2026-12-03T00:53:54.290733+00:00",
+          "author": "Bhikkhu Sujato",
+          "license": "CC0-1.0",
+          "displayUrl": "https://suttacentral.net/sn12.2/en/sujato"
+        },
+        "zh": {
+          "uid": "sn12.2",
+          "language": "zh",
+          "file": "sources/sn12.2-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn12/sn12.2.html",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/sn/sn12/sn12.2.html",
+          "bytes": 3590,
+          "sha256": "ff7ed847a217c7aa0f31827656f6d1ac92e71291a554d38f4d62ce0c20e41001",
+          "retrievedUtc": "2026-12-03T00:53:54.188072+00:00",
+          "author": "莊春江",
+          "license": "CC-BY-NC-SA-4.0",
+          "displayUrl": "https://suttacentral.net/sn12.2/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "spdx": "CC0-1.0",
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato"
+        },
+        "zh": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "sn12.35",
+      "datasetPath": "scripture-bilingual/data/sn12.35.json",
+      "datasetSha256": "98f40d502d0be8048ca5d64f9111f28f268bbaf579a7587599eaac4fcf2857e3",
+      "units": 24,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "sn12.35",
+          "language": "en",
+          "author": "Bhikkhu Sujato",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/sn/sn12/sn12.35_translation-en-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn12/sn12.35_translation-en-sujato.json",
+          "file": "raw/sn12.35-sujato.json",
+          "bytes": 6392,
+          "sha256": "3695f5c0744fe24af67fe84cdc42c7a80587a988bd3cea1741e58c87fa4885be",
+          "displayUrl": "https://suttacentral.net/sn12.35/en/sujato"
+        },
+        "zh": {
+          "uid": "sn12.35",
+          "language": "zh",
+          "author": "莊春江",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/sn/sn12/sn12.35.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn12/sn12.35.html",
+          "file": "raw/sn12.35-zhuang.html",
+          "bytes": 4932,
+          "sha256": "749735912f2ccd9d5dec112a8b4262c3d23c55de9448376ca3781dd88f78729d",
+          "displayUrl": "https://suttacentral.net/sn12.35/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato",
+          "spdx": "CC0-1.0"
+        },
+        "zh": {
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江",
+          "attribution": "莊春江譯；來源：莊春江工作站／SuttaCentral 鏡本。本頁僅重排中英對讀，未改寫譯文；中譯與對讀重排依 CC BY-NC-SA 4.0 分享。",
+          "spdx": "CC-BY-NC-SA-4.0"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "sn12.39",
+      "datasetPath": "scripture-bilingual/data/sn12.39.json",
+      "datasetSha256": "6b48dc7beabe0b0401611ab93bedf8f67f8a3006c70ad3a753b213b3a22f153a",
+      "units": 4,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "sn12.39",
+          "language": "en",
+          "file": "sources/sn12.39-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn12/sn12.39_translation-en-sujato.json",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/sn/sn12/sn12.39_translation-en-sujato.json",
+          "bytes": 2064,
+          "sha256": "6cb36b7368522be0fde28c8883bc8bc41c7e97ce7e79c665ae7821a9ac3b18db",
+          "retrievedUtc": "2026-12-03T00:53:54.175663+00:00",
+          "author": "Bhikkhu Sujato",
+          "license": "CC0-1.0",
+          "displayUrl": "https://suttacentral.net/sn12.39/en/sujato"
+        },
+        "zh": {
+          "uid": "sn12.39",
+          "language": "zh",
+          "file": "sources/sn12.39-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn12/sn12.39.html",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/sn/sn12/sn12.39.html",
+          "bytes": 1638,
+          "sha256": "0bdb285d8c5a818d1b93f097164d45c484a2d19199f2bcde6e987cc0fe7a43b8",
+          "retrievedUtc": "2026-12-03T00:53:54.184856+00:00",
+          "author": "莊春江",
+          "license": "CC-BY-NC-SA-4.0",
+          "displayUrl": "https://suttacentral.net/sn12.39/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "spdx": "CC0-1.0",
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato"
+        },
+        "zh": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "sn12.51",
+      "datasetPath": "scripture-bilingual/data/sn12.51.json",
+      "datasetSha256": "dbcb90755a637948943dcac94486956c848d713d52c2c42e0afd84e348437e95",
+      "units": 44,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "sn12.51",
+          "language": "en",
+          "file": "sources/sn12.51-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn12/sn12.51_translation-en-sujato.json",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/sn/sn12/sn12.51_translation-en-sujato.json",
+          "bytes": 9111,
+          "sha256": "9054a3371da5c400f9abcace4ab306ef5758a84368fae16c24a162947e43aa01",
+          "retrievedUtc": "2026-12-03T00:53:54.158139+00:00",
+          "author": "Bhikkhu Sujato",
+          "license": "CC0-1.0",
+          "displayUrl": "https://suttacentral.net/sn12.51/en/sujato"
+        },
+        "zh": {
+          "uid": "sn12.51",
+          "language": "zh",
+          "file": "sources/sn12.51-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn12/sn12.51.html",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/sn/sn12/sn12.51.html",
+          "bytes": 7043,
+          "sha256": "47f32e5823f0b777ff53b1b4808fd520db214bccf1cd95190022dccbfcebcfe6",
+          "retrievedUtc": "2026-12-03T00:53:54.261530+00:00",
+          "author": "莊春江",
+          "license": "CC-BY-NC-SA-4.0",
+          "displayUrl": "https://suttacentral.net/sn12.51/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "spdx": "CC0-1.0",
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato"
+        },
+        "zh": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "sn12.61",
+      "datasetPath": "scripture-bilingual/data/sn12.61.json",
+      "datasetSha256": "bae42aa8aaebac297940720ac458aedb4fd56f86ba7309ffbf9807e76924aaca",
+      "units": 8,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "sn12.61",
+          "language": "en",
+          "file": "sources/sn12.61-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn12/sn12.61_translation-en-sujato.json",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/sn/sn12/sn12.61_translation-en-sujato.json",
+          "bytes": 3556,
+          "sha256": "f1b3bb6efa9c75291e78a02cc190221da9a5739790c454cf8006fe4e9759da35",
+          "retrievedUtc": "2026-12-03T00:53:54.269116+00:00",
+          "author": "Bhikkhu Sujato",
+          "license": "CC0-1.0",
+          "displayUrl": "https://suttacentral.net/sn12.61/en/sujato"
+        },
+        "zh": {
+          "uid": "sn12.61",
+          "language": "zh",
+          "file": "sources/sn12.61-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn12/sn12.61.html",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/sn/sn12/sn12.61.html",
+          "bytes": 2834,
+          "sha256": "c5bfcbdc72678c1d31ea5cb1a8723675d0a08652728a24cdb1adaf4dbe57efcb",
+          "retrievedUtc": "2026-12-03T00:53:54.235479+00:00",
+          "author": "莊春江",
+          "license": "CC-BY-NC-SA-4.0",
+          "displayUrl": "https://suttacentral.net/sn12.61/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "spdx": "CC0-1.0",
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato"
+        },
+        "zh": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "sn12.65",
+      "datasetPath": "scripture-bilingual/data/sn12.65.json",
+      "datasetSha256": "addb3a885c43422e00ed55c089e368b369e49d55bd9da8f6748682d6ebbf5004",
+      "units": 28,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "sn12.65",
+          "language": "en",
+          "file": "sources/sn12.65-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn12/sn12.65_translation-en-sujato.json",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/sn/sn12/sn12.65_translation-en-sujato.json",
+          "bytes": 7867,
+          "sha256": "147d6427a8f4cb14d88f68ed0819f345040ed5cc59b06ae4fd90abb9823885b9",
+          "retrievedUtc": "2026-12-03T00:53:54.290141+00:00",
+          "author": "Bhikkhu Sujato",
+          "license": "CC0-1.0",
+          "displayUrl": "https://suttacentral.net/sn12.65/en/sujato"
+        },
+        "zh": {
+          "uid": "sn12.65",
+          "language": "zh",
+          "file": "sources/sn12.65-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn12/sn12.65.html",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/sn/sn12/sn12.65.html",
+          "bytes": 5248,
+          "sha256": "35953b2d48a9c2bd96f076b2f5c49dbcef720deaae0a5f25501629249df8690f",
+          "retrievedUtc": "2026-12-03T00:53:54.276191+00:00",
+          "author": "莊春江",
+          "license": "CC-BY-NC-SA-4.0",
+          "displayUrl": "https://suttacentral.net/sn12.65/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "spdx": "CC0-1.0",
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato"
+        },
+        "zh": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "sn12.66",
+      "datasetPath": "scripture-bilingual/data/sn12.66.json",
+      "datasetSha256": "c7d4d5215c41b0dee4c4180f647f187bb4626bbb143f424413f9655f3ad6f850",
+      "units": 37,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "sn12.66",
+          "language": "en",
+          "file": "sources/sn12.66-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn12/sn12.66_translation-en-sujato.json",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/sn/sn12/sn12.66_translation-en-sujato.json",
+          "bytes": 10990,
+          "sha256": "f5389d0c6783247ec71fac45b779d16da2663538318545c445821ad496e2c4a4",
+          "retrievedUtc": "2026-12-03T00:53:54.291694+00:00",
+          "author": "Bhikkhu Sujato",
+          "license": "CC0-1.0",
+          "displayUrl": "https://suttacentral.net/sn12.66/en/sujato"
+        },
+        "zh": {
+          "uid": "sn12.66",
+          "language": "zh",
+          "file": "sources/sn12.66-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn12/sn12.66.html",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/sn/sn12/sn12.66.html",
+          "bytes": 9039,
+          "sha256": "4677a50b479945a7b76b76fa5dd70bbdaaf601fa0294ffc2fcfbaea1acc3463b",
+          "retrievedUtc": "2026-12-03T00:53:54.313197+00:00",
+          "author": "莊春江",
+          "license": "CC-BY-NC-SA-4.0",
+          "displayUrl": "https://suttacentral.net/sn12.66/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "spdx": "CC0-1.0",
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato"
+        },
+        "zh": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "sn14.9",
+      "datasetPath": "scripture-bilingual/data/sn14.9.json",
+      "datasetSha256": "b1a0ef83bd43140b50fee27db90a2344fa7557c2827ef942a0d3b41757eeb961",
+      "units": 8,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "sn14.9",
+          "language": "en",
+          "file": "sources/sn14.9-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn14/sn14.9_translation-en-sujato.json",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/sn/sn14/sn14.9_translation-en-sujato.json",
+          "bytes": 2206,
+          "sha256": "8f85d15334e19b4712769d06e751120177724dae26f30fdbdbefdf6f67628364",
+          "retrievedUtc": "2026-12-03T00:53:54.322715+00:00",
+          "author": "Bhikkhu Sujato",
+          "license": "CC0-1.0",
+          "displayUrl": "https://suttacentral.net/sn14.9/en/sujato"
+        },
+        "zh": {
+          "uid": "sn14.9",
+          "language": "zh",
+          "file": "sources/sn14.9-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn14/sn14.9.html",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/sn/sn14/sn14.9.html",
+          "bytes": 1779,
+          "sha256": "81605560096caa93cdc078e9e5d60b032032015797e32f4f499804c330b5eb43",
+          "retrievedUtc": "2026-12-03T00:53:54.546558+00:00",
+          "author": "莊春江",
+          "license": "CC-BY-NC-SA-4.0",
+          "displayUrl": "https://suttacentral.net/sn14.9/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "spdx": "CC0-1.0",
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato"
+        },
+        "zh": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "sn22.105",
+      "datasetPath": "scripture-bilingual/data/sn22.105.json",
+      "datasetSha256": "480dc037671d96fe1e393faedb37c8055902173e660af926b2a96e77bf9222a0",
+      "units": 6,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "sn22.105",
+          "language": "en",
+          "author": "Bhikkhu Sujato",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/sn/sn22/sn22.105_translation-en-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn22/sn22.105_translation-en-sujato.json",
+          "file": "raw/sn22.105-sujato.json",
+          "bytes": 1911,
+          "sha256": "ead0279f075fd57744714c84564490cb1eaf5251d50b389efdca63f0c17ce7c2",
+          "displayUrl": "https://suttacentral.net/sn22.105/en/sujato"
+        },
+        "zh": {
+          "uid": "sn22.105",
+          "language": "zh",
+          "author": "莊春江",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/sn/sn22/sn22.105.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn22/sn22.105.html",
+          "file": "raw/sn22.105-zhuang.html",
+          "bytes": 1368,
+          "sha256": "f1b37e418db6fa3302a0d164c66a3c70646e958ac33730e0d1983258b72ee5bc",
+          "displayUrl": "https://suttacentral.net/sn22.105/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato",
+          "spdx": "CC0-1.0"
+        },
+        "zh": {
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江",
+          "attribution": "莊春江譯；來源：莊春江工作站／SuttaCentral 鏡本。本頁僅重排中英對讀，未改寫譯文；中譯與對讀重排依 CC BY-NC-SA 4.0 分享。",
+          "spdx": "CC-BY-NC-SA-4.0"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "sn22.47",
+      "datasetPath": "scripture-bilingual/data/sn22.47.json",
+      "datasetSha256": "ccc04675c58d02fbb5545861dd5da11ea36b2a9b25bd7b26e34e6795461c2921",
+      "units": 7,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "sn22.47",
+          "language": "en",
+          "file": "sources/sn22.47-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn22/sn22.47_translation-en-sujato.json",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/sn/sn22/sn22.47_translation-en-sujato.json",
+          "bytes": 2541,
+          "sha256": "13863776b92611bb82c2d80b8002ae1c423bda44de32acaaf329f28ad9df1d49",
+          "retrievedUtc": "2026-12-03T00:50:53.474506+00:00",
+          "author": "Bhikkhu Sujato",
+          "license": "CC0-1.0",
+          "displayUrl": "https://suttacentral.net/sn22.47/en/sujato"
+        },
+        "zh": {
+          "uid": "sn22.47",
+          "language": "zh",
+          "file": "sources/sn22.47-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn22/sn22.47.html",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/sn/sn22/sn22.47.html",
+          "bytes": 2076,
+          "sha256": "316880c1f75537909c4f7460f51c4ceb38a1553b5ef9a6dedcd24446e4492953",
+          "retrievedUtc": "2026-12-03T00:50:53.424008+00:00",
+          "author": "莊春江",
+          "license": "CC-BY-NC-SA-4.0",
+          "displayUrl": "https://suttacentral.net/sn22.47/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "spdx": "CC0-1.0",
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato"
+        },
+        "zh": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "sn22.48",
+      "datasetPath": "scripture-bilingual/data/sn22.48.json",
+      "datasetSha256": "d8a42b05061445a9109b58767395b5f2fb645297e34caa38436ddba05c5ff523",
+      "units": 10,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "sn22.48",
+          "language": "en",
+          "file": "sources/sn22.48-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn22/sn22.48_translation-en-sujato.json",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/sn/sn22/sn22.48_translation-en-sujato.json",
+          "bytes": 1792,
+          "sha256": "94dcd4ecc8a8fb13a1d2d344642f260ede0c9dda7a8521da0daadf432e8c1f1b",
+          "retrievedUtc": "2026-12-03T00:50:53.523982+00:00",
+          "author": "Bhikkhu Sujato",
+          "license": "CC0-1.0",
+          "displayUrl": "https://suttacentral.net/sn22.48/en/sujato"
+        },
+        "zh": {
+          "uid": "sn22.48",
+          "language": "zh",
+          "file": "sources/sn22.48-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn22/sn22.48.html",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/sn/sn22/sn22.48.html",
+          "bytes": 1896,
+          "sha256": "593300b3ff069682c3c27eefd6dcbfc8952b8bf6387cea78de2fdef28254dbcb",
+          "retrievedUtc": "2026-12-03T00:50:53.465196+00:00",
+          "author": "莊春江",
+          "license": "CC-BY-NC-SA-4.0",
+          "displayUrl": "https://suttacentral.net/sn22.48/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "spdx": "CC0-1.0",
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato"
+        },
+        "zh": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "sn22.56",
+      "datasetPath": "scripture-bilingual/data/sn22.56.json",
+      "datasetSha256": "3aac7f6327b5148a1968d679c2924fc9fea5c84058ea175f41602ee42c09d20a",
+      "units": 30,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "sn22.56",
+          "language": "en",
+          "file": "sources/sn22.56-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn22/sn22.56_translation-en-sujato.json",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/sn/sn22/sn22.56_translation-en-sujato.json",
+          "bytes": 5931,
+          "sha256": "2671c2d8e91a6077ae36b30e50fb64ae5432c7e17e811db3fec00c7f39d4fc96",
+          "retrievedUtc": "2026-12-03T00:53:54.453586+00:00",
+          "author": "Bhikkhu Sujato",
+          "license": "CC0-1.0",
+          "displayUrl": "https://suttacentral.net/sn22.56/en/sujato"
+        },
+        "zh": {
+          "uid": "sn22.56",
+          "language": "zh",
+          "file": "sources/sn22.56-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn22/sn22.56.html",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/sn/sn22/sn22.56.html",
+          "bytes": 5161,
+          "sha256": "3435e485ab94153f66ef20a4cfe5d7c01ecddb84ee3d60cdc2f5c5e91c34fce7",
+          "retrievedUtc": "2026-12-03T00:53:54.431060+00:00",
+          "author": "莊春江",
+          "license": "CC-BY-NC-SA-4.0",
+          "displayUrl": "https://suttacentral.net/sn22.56/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "spdx": "CC0-1.0",
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato"
+        },
+        "zh": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "sn22.79",
+      "datasetPath": "scripture-bilingual/data/sn22.79.json",
+      "datasetSha256": "5cd2586cda454b0dd946f3d73975490fc06466cddac8b4c2286fdb21b648495f",
+      "units": 42,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "sn22.79",
+          "language": "en",
+          "file": "sources/sn22.79-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn22/sn22.79_translation-en-sujato.json",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/sn/sn22/sn22.79_translation-en-sujato.json",
+          "bytes": 10673,
+          "sha256": "9d1c948c778cfcc62e704f5c094f942aa714e41a0600a4012651d47843d40dc0",
+          "retrievedUtc": "2026-12-03T00:53:54.438102+00:00",
+          "author": "Bhikkhu Sujato",
+          "license": "CC0-1.0",
+          "displayUrl": "https://suttacentral.net/sn22.79/en/sujato"
+        },
+        "zh": {
+          "uid": "sn22.79",
+          "language": "zh",
+          "file": "sources/sn22.79-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn22/sn22.79.html",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/sn/sn22/sn22.79.html",
+          "bytes": 7288,
+          "sha256": "dfcdd4a7c9612f25a3bc49579e45fc6ca798ecc0709237ff607019646e3aad03",
+          "retrievedUtc": "2026-12-03T00:53:54.461312+00:00",
+          "author": "莊春江",
+          "license": "CC-BY-NC-SA-4.0",
+          "displayUrl": "https://suttacentral.net/sn22.79/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "spdx": "CC0-1.0",
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato"
+        },
+        "zh": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "sn22.82",
+      "datasetPath": "scripture-bilingual/data/sn22.82.json",
+      "datasetSha256": "6dd599389adb03d251e23cd385e12e60386203cac3435d955b8e563fb77b9266",
+      "units": 58,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "sn22.82",
+          "language": "en",
+          "file": "sources/sn22.82-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn22/sn22.82_translation-en-sujato.json",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/sn/sn22/sn22.82_translation-en-sujato.json",
+          "bytes": 10108,
+          "sha256": "fc37c0000635bf34c41dac31e4f40ac221c0d692088cd186cc56e3131f937281",
+          "retrievedUtc": "2026-12-03T00:53:54.460234+00:00",
+          "author": "Bhikkhu Sujato",
+          "license": "CC0-1.0",
+          "displayUrl": "https://suttacentral.net/sn22.82/en/sujato"
+        },
+        "zh": {
+          "uid": "sn22.82",
+          "language": "zh",
+          "file": "sources/sn22.82-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn22/sn22.82.html",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/sn/sn22/sn22.82.html",
+          "bytes": 7977,
+          "sha256": "5ae5b3ca7a84c73226891538a8b8d5ee423544ce4a40fb9e235d15cd9f0a8677",
+          "retrievedUtc": "2026-12-03T00:53:54.494692+00:00",
+          "author": "莊春江",
+          "license": "CC-BY-NC-SA-4.0",
+          "displayUrl": "https://suttacentral.net/sn22.82/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "spdx": "CC0-1.0",
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato"
+        },
+        "zh": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "sn22.90",
+      "datasetPath": "scripture-bilingual/data/sn22.90.json",
+      "datasetSha256": "639337600358aff573d87f68e18ec745538ec0f768925cc32f1599446015a893",
+      "units": 21,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "language": "en",
+          "file": "raw/sn22.90-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn22/sn22.90_translation-en-sujato.json",
+          "sha256": "fda475855c85851bb76c490fc3a431a44a147187f8452d90293965e7168556a3",
+          "bytes": 6049,
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "author": "Bhikkhu Sujato",
+          "displayUrl": "https://suttacentral.net/sn22.90/en/sujato",
+          "repository": "https://github.com/suttacentral/bilara-data"
+        },
+        "zh": {
+          "language": "zh",
+          "file": "raw/sn22.90-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn22/sn22.90.html",
+          "sha256": "2dd6911127bd70cc274d93de617984a2cc953b47269b71ac240fde93f0da8743",
+          "bytes": 5422,
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "author": "莊春江",
+          "displayUrl": "https://suttacentral.net/sn22.90/zh/zhuang",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "sourceFooter": [
+            {
+              "tag": "p",
+              "text": "莊春江譯。"
+            },
+            {
+              "tag": "p",
+              "text": "Retrieved from http://agama.buddhason.org/"
+            },
+            {
+              "tag": "p",
+              "text": "Prepared for SuttaCentral by Bhikkhu Sujato."
+            }
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "spdx": "CC0-1.0",
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato"
+        },
+        "zh": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "name": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "attribution": "莊春江譯；來源：莊春江工作站／SuttaCentral 鏡本。本頁僅重排中英對讀，未改寫譯文；中譯與對讀重排依 CC BY-NC-SA 4.0 分享。",
+          "author": "莊春江"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "sn22.91",
+      "datasetPath": "scripture-bilingual/data/sn22.91.json",
+      "datasetSha256": "6b657b898e73a6377df4fb44fbbdc7a1c692dfa1fcccf6baa034587698cf3344",
+      "units": 6,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "sn22.91",
+          "language": "en",
+          "file": "sources/sn22.91-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn22/sn22.91_translation-en-sujato.json",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/sn/sn22/sn22.91_translation-en-sujato.json",
+          "bytes": 1352,
+          "sha256": "4ecd90d520a2a7e9e6cfd1b2ec4a5bb2b2bfecf54b4ea168b51737137e6428c4",
+          "retrievedUtc": "2026-12-03T00:50:53.594334+00:00",
+          "author": "Bhikkhu Sujato",
+          "license": "CC0-1.0",
+          "displayUrl": "https://suttacentral.net/sn22.91/en/sujato"
+        },
+        "zh": {
+          "uid": "sn22.91",
+          "language": "zh",
+          "file": "sources/sn22.91-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn22/sn22.91.html",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/sn/sn22/sn22.91.html",
+          "bytes": 1537,
+          "sha256": "9c290703355994d5636e29611cabbe3873c92e8416859413737e25ee9f18576a",
+          "retrievedUtc": "2026-12-03T00:50:53.624009+00:00",
+          "author": "莊春江",
+          "license": "CC-BY-NC-SA-4.0",
+          "displayUrl": "https://suttacentral.net/sn22.91/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "spdx": "CC0-1.0",
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato"
+        },
+        "zh": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "sn22.99",
+      "datasetPath": "scripture-bilingual/data/sn22.99.json",
+      "datasetSha256": "519815863b109aebef6af37d3386213c4b404dc9f99b3915342831e94b512b73",
+      "units": 9,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "sn22.99",
+          "language": "en",
+          "author": "Bhikkhu Sujato",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/sn/sn22/sn22.99_translation-en-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn22/sn22.99_translation-en-sujato.json",
+          "file": "raw/sn22.99-sujato.json",
+          "bytes": 3225,
+          "sha256": "165d6a3d9abee86b1239ea81552e4ac9087a2755fe10b5cd5387d5adc7c0c6bc",
+          "displayUrl": "https://suttacentral.net/sn22.99/en/sujato"
+        },
+        "zh": {
+          "uid": "sn22.99",
+          "language": "zh",
+          "author": "莊春江",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/sn/sn22/sn22.99.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn22/sn22.99.html",
+          "file": "raw/sn22.99-zhuang.html",
+          "bytes": 2878,
+          "sha256": "00d3b066f5a90177c892b0961242b2d6716c71bd28c9dd10793beb46844ddcee",
+          "displayUrl": "https://suttacentral.net/sn22.99/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato",
+          "spdx": "CC0-1.0"
+        },
+        "zh": {
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江",
+          "attribution": "莊春江譯；來源：莊春江工作站／SuttaCentral 鏡本。本頁僅重排中英對讀，未改寫譯文；中譯與對讀重排依 CC BY-NC-SA 4.0 分享。",
+          "spdx": "CC-BY-NC-SA-4.0"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "sn35.230",
+      "datasetPath": "scripture-bilingual/data/sn35.230.json",
+      "datasetSha256": "b6e0807a37290c495d4c99773c393bb996ff73d1eb90d8fcd9cb6c9f735b60c0",
+      "units": 5,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "sn35.230",
+          "language": "en",
+          "file": "sources/sn35.230-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn35/sn35.230_translation-en-sujato.json",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/sn/sn35/sn35.230_translation-en-sujato.json",
+          "bytes": 2413,
+          "sha256": "44db0ecc37a0cf769b9218bf15470ae435b23089f64d3dd9b0ce54940c808728",
+          "retrievedUtc": "2026-12-03T00:50:53.674532+00:00",
+          "author": "Bhikkhu Sujato",
+          "license": "CC0-1.0",
+          "displayUrl": "https://suttacentral.net/sn35.230/en/sujato"
+        },
+        "zh": {
+          "uid": "sn35.230",
+          "language": "zh",
+          "file": "sources/sn35.230-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn35/sn35.230.html",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/sn/sn35/sn35.230.html",
+          "bytes": 2254,
+          "sha256": "01db3d9d1a17c89f1146380b279428e8cb8777334384e782c8983fdc79958ed3",
+          "retrievedUtc": "2026-12-03T00:50:53.644106+00:00",
+          "author": "莊春江",
+          "license": "CC-BY-NC-SA-4.0",
+          "displayUrl": "https://suttacentral.net/sn35.230/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "spdx": "CC0-1.0",
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato"
+        },
+        "zh": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "sn35.232",
+      "datasetPath": "scripture-bilingual/data/sn35.232.json",
+      "datasetSha256": "daf84e15872ef6cef137855819af7824a709b73fa304ecf59ad4044d02b7def5",
+      "units": 16,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "sn35.232",
+          "language": "en",
+          "file": "sources/sn35.232-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn35/sn35.232_translation-en-sujato.json",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/sn/sn35/sn35.232_translation-en-sujato.json",
+          "bytes": 4977,
+          "sha256": "f8e5cfe825ed572f4417ad1317506232429760772150ddd0982e45858bab0b71",
+          "retrievedUtc": "2026-12-03T00:50:53.643435+00:00",
+          "author": "Bhikkhu Sujato",
+          "license": "CC0-1.0",
+          "displayUrl": "https://suttacentral.net/sn35.232/en/sujato"
+        },
+        "zh": {
+          "uid": "sn35.232",
+          "language": "zh",
+          "file": "sources/sn35.232-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn35/sn35.232.html",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/sn/sn35/sn35.232.html",
+          "bytes": 4720,
+          "sha256": "0fe18663cdb434b4afc2675bf0cc294167717eb2b9a0a9f6217d15e486f70ed6",
+          "retrievedUtc": "2026-12-03T00:50:53.596869+00:00",
+          "author": "莊春江",
+          "license": "CC-BY-NC-SA-4.0",
+          "displayUrl": "https://suttacentral.net/sn35.232/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "spdx": "CC0-1.0",
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato"
+        },
+        "zh": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "sn35.235",
+      "datasetPath": "scripture-bilingual/data/sn35.235.json",
+      "datasetSha256": "8323dd466e97bfbe57ab4f37372b87ddeb856cb02d928001e130e5bdd7ec4e57",
+      "units": 21,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "sn35.235",
+          "language": "en",
+          "author": "Bhikkhu Sujato",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/sn/sn35/sn35.235_translation-en-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn35/sn35.235_translation-en-sujato.json",
+          "file": "raw/sn35.235-sujato.json",
+          "bytes": 5366,
+          "sha256": "ca89a6511870d2ec426c714aeef795b37d89356261cd800612e3df12721b079b",
+          "displayUrl": "https://suttacentral.net/sn35.235/en/sujato"
+        },
+        "zh": {
+          "uid": "sn35.235",
+          "language": "zh",
+          "author": "莊春江",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/sn/sn35/sn35.235.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn35/sn35.235.html",
+          "file": "raw/sn35.235-zhuang.html",
+          "bytes": 5313,
+          "sha256": "3fc697efbf7bc67aa6654b893ffa8c3a16dcaf6101bf5f636c540851207fe74e",
+          "displayUrl": "https://suttacentral.net/sn35.235/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato",
+          "spdx": "CC0-1.0"
+        },
+        "zh": {
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江",
+          "attribution": "莊春江譯；來源：莊春江工作站／SuttaCentral 鏡本。本頁僅重排中英對讀，未改寫譯文；中譯與對讀重排依 CC BY-NC-SA 4.0 分享。",
+          "spdx": "CC-BY-NC-SA-4.0"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "sn36.3",
+      "datasetPath": "scripture-bilingual/data/sn36.3.json",
+      "datasetSha256": "5d528b66b219b0b0162ba2f00d0da914741047855cbc36746378638486c45ee9",
+      "units": 8,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "sn36.3",
+          "language": "en",
+          "file": "sources/sn36.3-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn36/sn36.3_translation-en-sujato.json",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/sn/sn36/sn36.3_translation-en-sujato.json",
+          "bytes": 1929,
+          "sha256": "7af69bcd6a2ddfc62e010db4a8f604272f62bcee1d6e93f8966925849d8becb1",
+          "retrievedUtc": "2026-12-03T00:50:53.624915+00:00",
+          "author": "Bhikkhu Sujato",
+          "license": "CC0-1.0",
+          "displayUrl": "https://suttacentral.net/sn36.3/en/sujato"
+        },
+        "zh": {
+          "uid": "sn36.3",
+          "language": "zh",
+          "file": "sources/sn36.3-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn36/sn36.3.html",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/sn/sn36/sn36.3.html",
+          "bytes": 1686,
+          "sha256": "8f9025b6e137d42e3b4899847911976db9ba20e47edb2ba9c4157d281e7cc529",
+          "retrievedUtc": "2026-12-03T00:50:53.693599+00:00",
+          "author": "莊春江",
+          "license": "CC-BY-NC-SA-4.0",
+          "displayUrl": "https://suttacentral.net/sn36.3/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "spdx": "CC0-1.0",
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato"
+        },
+        "zh": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "sn36.31",
+      "datasetPath": "scripture-bilingual/data/sn36.31.json",
+      "datasetSha256": "f1b9e9d020b29f55c77d1e1e8ba0c94a319da44c50b35ffc0c19953ad36b18b2",
+      "units": 13,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "sn36.31",
+          "language": "en",
+          "author": "Bhikkhu Sujato",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/sn/sn36/sn36.31_translation-en-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn36/sn36.31_translation-en-sujato.json",
+          "file": "raw/sn36.31-sujato.json",
+          "bytes": 6403,
+          "sha256": "c1b6d70af77cb605aa307ad6735e1b5cc103e67e69879ee96ede41ed2ea2c950",
+          "displayUrl": "https://suttacentral.net/sn36.31/en/sujato"
+        },
+        "zh": {
+          "uid": "sn36.31",
+          "language": "zh",
+          "author": "莊春江",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/sn/sn36/sn36.31.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn36/sn36.31.html",
+          "file": "raw/sn36.31-zhuang.html",
+          "bytes": 4797,
+          "sha256": "5cb962e818dbd8c0f144584820000b82f61c075bc0f1228cbaf9039054d3daaa",
+          "displayUrl": "https://suttacentral.net/sn36.31/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato",
+          "spdx": "CC0-1.0"
+        },
+        "zh": {
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江",
+          "attribution": "莊春江譯；來源：莊春江工作站／SuttaCentral 鏡本。本頁僅重排中英對讀，未改寫譯文；中譯與對讀重排依 CC BY-NC-SA 4.0 分享。",
+          "spdx": "CC-BY-NC-SA-4.0"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "sn38.16",
+      "datasetPath": "scripture-bilingual/data/sn38.16.json",
+      "datasetSha256": "fbfdbca8b6b441546a90ed5d4a086b414bcc233d88f27bee88610e6eeb77df46",
+      "units": 8,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "sn38.16",
+          "language": "en",
+          "author": "Bhikkhu Sujato",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/sn/sn38/sn38.16_translation-en-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn38/sn38.16_translation-en-sujato.json",
+          "file": "raw/sn38.16-sujato.json",
+          "bytes": 1136,
+          "sha256": "4b59f05b9e31c8033bd8ececc10dfef276f4ad343496aaa7c6c58ef4291068a0",
+          "displayUrl": "https://suttacentral.net/sn38.16/en/sujato"
+        },
+        "zh": {
+          "uid": "sn38.16",
+          "language": "zh",
+          "author": "莊春江",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/sn/sn38/sn38.16.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn38/sn38.16.html",
+          "file": "raw/sn38.16-zhuang.html",
+          "bytes": 1368,
+          "sha256": "215216ea32f885b751aa51cffdeed49c7f64bcf1b1ddc8fc1e2b1970fbec625b",
+          "displayUrl": "https://suttacentral.net/sn38.16/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato",
+          "spdx": "CC0-1.0"
+        },
+        "zh": {
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江",
+          "attribution": "莊春江譯；來源：莊春江工作站／SuttaCentral 鏡本。本頁僅重排中英對讀，未改寫譯文；中譯與對讀重排依 CC BY-NC-SA 4.0 分享。",
+          "spdx": "CC-BY-NC-SA-4.0"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "sn45.1",
+      "datasetPath": "scripture-bilingual/data/sn45.1.json",
+      "datasetSha256": "72229d036a6c378964a61550a62f6af12a575c53830d72cf73587a40dbeb8c99",
+      "units": 9,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "sn45.1",
+          "language": "en",
+          "author": "Bhikkhu Sujato",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/sn/sn45/sn45.1_translation-en-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn45/sn45.1_translation-en-sujato.json",
+          "file": "raw/sn45.1-sujato.json",
+          "bytes": 1731,
+          "sha256": "75e71afddc4d231a7af6379b741403259c6d9fb2b068b41ad455234973567189",
+          "displayUrl": "https://suttacentral.net/sn45.1/en/sujato"
+        },
+        "zh": {
+          "uid": "sn45.1",
+          "language": "zh",
+          "author": "莊春江",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/sn/sn45/sn45.1.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn45/sn45.1.html",
+          "file": "raw/sn45.1-zhuang.html",
+          "bytes": 1397,
+          "sha256": "220ed53b83a20f5899f68928ab9684d6b57ef4545bf564c5609e913eae488eaa",
+          "displayUrl": "https://suttacentral.net/sn45.1/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato",
+          "spdx": "CC0-1.0"
+        },
+        "zh": {
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江",
+          "attribution": "莊春江譯；來源：莊春江工作站／SuttaCentral 鏡本。本頁僅重排中英對讀，未改寫譯文；中譯與對讀重排依 CC BY-NC-SA 4.0 分享。",
+          "spdx": "CC-BY-NC-SA-4.0"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "sn45.21",
+      "datasetPath": "scripture-bilingual/data/sn45.21.json",
+      "datasetSha256": "d0cbc14ef391d0bd49586c0c9f5545d14fec93f87cf5e7dcfb43a762ff5dec7f",
+      "units": 3,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "sn45.21",
+          "language": "en",
+          "author": "Bhikkhu Sujato",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/sn/sn45/sn45.21_translation-en-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn45/sn45.21_translation-en-sujato.json",
+          "file": "raw/sn45.21-sujato.json",
+          "bytes": 805,
+          "sha256": "47f6c179d417d987fff4d93e277f701db43e0d543ee74b8dfb752a858bb9bb18",
+          "displayUrl": "https://suttacentral.net/sn45.21/en/sujato"
+        },
+        "zh": {
+          "uid": "sn45.21",
+          "language": "zh",
+          "author": "莊春江",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/sn/sn45/sn45.21.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn45/sn45.21.html",
+          "file": "raw/sn45.21-zhuang.html",
+          "bytes": 853,
+          "sha256": "120c11a5d2744aa80efdf349120fdeb60d127a63e86c176941c2f2c7afa211a7",
+          "displayUrl": "https://suttacentral.net/sn45.21/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato",
+          "spdx": "CC0-1.0"
+        },
+        "zh": {
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江",
+          "attribution": "莊春江譯；來源：莊春江工作站／SuttaCentral 鏡本。本頁僅重排中英對讀，未改寫譯文；中譯與對讀重排依 CC BY-NC-SA 4.0 分享。",
+          "spdx": "CC-BY-NC-SA-4.0"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "sn45.34",
+      "datasetPath": "scripture-bilingual/data/sn45.34.json",
+      "datasetSha256": "ea9c57af1d1701460fcc7036e1c7c88317af6e51d62802f3a88e318392dbe6f9",
+      "units": 4,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "sn45.34",
+          "language": "en",
+          "author": "Bhikkhu Sujato",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/sn/sn45/sn45.34_translation-en-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn45/sn45.34_translation-en-sujato.json",
+          "file": "raw/sn45.34-sujato.json",
+          "bytes": 1940,
+          "sha256": "c2f13e37ef9ae801c26971f96cd64d7c743753f6d07e647fa3546517df79c657",
+          "displayUrl": "https://suttacentral.net/sn45.34/en/sujato"
+        },
+        "zh": {
+          "uid": "sn45.34",
+          "language": "zh",
+          "author": "莊春江",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/sn/sn45/sn45.34.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn45/sn45.34.html",
+          "file": "raw/sn45.34-zhuang.html",
+          "bytes": 1549,
+          "sha256": "493cc9c0822f1a7b4852de07fc3356de64fbe4a93a793ad030f9ccb1670e27a2",
+          "displayUrl": "https://suttacentral.net/sn45.34/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato",
+          "spdx": "CC0-1.0"
+        },
+        "zh": {
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江",
+          "attribution": "莊春江譯；來源：莊春江工作站／SuttaCentral 鏡本。本頁僅重排中英對讀，未改寫譯文；中譯與對讀重排依 CC BY-NC-SA 4.0 分享。",
+          "spdx": "CC-BY-NC-SA-4.0"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "sn46.51",
+      "datasetPath": "scripture-bilingual/data/sn46.51.json",
+      "datasetSha256": "3c3e033106a7b026b8a160915af89d17403b4ac452bcf659310d7e06e4a2cc09",
+      "units": 26,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "sn46.51",
+          "language": "en",
+          "author": "Bhikkhu Sujato",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/sn/sn46/sn46.51_translation-en-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn46/sn46.51_translation-en-sujato.json",
+          "file": "raw/sn46.51-sujato.json",
+          "bytes": 10307,
+          "sha256": "f5c1f75c7e48d7fcae447d762a1e731de98643e59eac9b75296acec2bf657b3e",
+          "displayUrl": "https://suttacentral.net/sn46.51/en/sujato"
+        },
+        "zh": {
+          "uid": "sn46.51",
+          "language": "zh",
+          "author": "莊春江",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/sn/sn46/sn46.51.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn46/sn46.51.html",
+          "file": "raw/sn46.51-zhuang.html",
+          "bytes": 7775,
+          "sha256": "1c2f12d349d980c765273b936d4892f6affb9370d4cdefb13ba58e71f065142b",
+          "displayUrl": "https://suttacentral.net/sn46.51/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato",
+          "spdx": "CC0-1.0"
+        },
+        "zh": {
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江",
+          "attribution": "莊春江譯；來源：莊春江工作站／SuttaCentral 鏡本。本頁僅重排中英對讀，未改寫譯文；中譯與對讀重排依 CC BY-NC-SA 4.0 分享。",
+          "spdx": "CC-BY-NC-SA-4.0"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "sn46.52",
+      "datasetPath": "scripture-bilingual/data/sn46.52.json",
+      "datasetSha256": "e3f52c7c3ac2a69b14639bac8bf5839e8292f592e6bbfe0361aa17567d6a1ea1",
+      "units": 26,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "sn46.52",
+          "language": "en",
+          "author": "Bhikkhu Sujato",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/sn/sn46/sn46.52_translation-en-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn46/sn46.52_translation-en-sujato.json",
+          "file": "raw/sn46.52-sujato.json",
+          "bytes": 6584,
+          "sha256": "705919ff7e8238e09e40e4f0040f713841c68d7eb919c11609fe7b63e7bd5392",
+          "displayUrl": "https://suttacentral.net/sn46.52/en/sujato"
+        },
+        "zh": {
+          "uid": "sn46.52",
+          "language": "zh",
+          "author": "莊春江",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/sn/sn46/sn46.52.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn46/sn46.52.html",
+          "file": "raw/sn46.52-zhuang.html",
+          "bytes": 6247,
+          "sha256": "b9002dda101183bf059478d3ba00078d1c59c96874e2e438c20b291ddcca1a6d",
+          "displayUrl": "https://suttacentral.net/sn46.52/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato",
+          "spdx": "CC0-1.0"
+        },
+        "zh": {
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江",
+          "attribution": "莊春江譯；來源：莊春江工作站／SuttaCentral 鏡本。本頁僅重排中英對讀，未改寫譯文；中譯與對讀重排依 CC BY-NC-SA 4.0 分享。",
+          "spdx": "CC-BY-NC-SA-4.0"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "sn46.53",
+      "datasetPath": "scripture-bilingual/data/sn46.53.json",
+      "datasetSha256": "062def57412dcf5d35421b820f68c01f70a2ca524bb0fffba591934308b9fc6c",
+      "units": 17,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "sn46.53",
+          "language": "en",
+          "author": "Bhikkhu Sujato",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/sn/sn46/sn46.53_translation-en-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn46/sn46.53_translation-en-sujato.json",
+          "file": "raw/sn46.53-sujato.json",
+          "bytes": 4769,
+          "sha256": "4454d3daf0328a0961f7db965b2644e0777cb0206a11295eb8cdce3c2224368f",
+          "displayUrl": "https://suttacentral.net/sn46.53/en/sujato"
+        },
+        "zh": {
+          "uid": "sn46.53",
+          "language": "zh",
+          "author": "莊春江",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/sn/sn46/sn46.53.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn46/sn46.53.html",
+          "file": "raw/sn46.53-zhuang.html",
+          "bytes": 4396,
+          "sha256": "a8cd9a86cb96804913483e4094e4175c47876cd45a90a16c818c65dd6a4d2fd7",
+          "displayUrl": "https://suttacentral.net/sn46.53/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato",
+          "spdx": "CC0-1.0"
+        },
+        "zh": {
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江",
+          "attribution": "莊春江譯；來源：莊春江工作站／SuttaCentral 鏡本。本頁僅重排中英對讀，未改寫譯文；中譯與對讀重排依 CC BY-NC-SA 4.0 分享。",
+          "spdx": "CC-BY-NC-SA-4.0"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "sn46.55",
+      "datasetPath": "scripture-bilingual/data/sn46.55.json",
+      "datasetSha256": "b15c69e1aa5a2aae1edd058c2765648144563022d045d9b8b2cd9ed235ed5918",
+      "units": 28,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "sn46.55",
+          "language": "en",
+          "author": "Bhikkhu Sujato",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/sn/sn46/sn46.55_translation-en-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn46/sn46.55_translation-en-sujato.json",
+          "file": "raw/sn46.55-sujato.json",
+          "bytes": 8852,
+          "sha256": "cbdf97933da9eaefec050c0652c702681345ed678efcfeacc0b06a86c57c2be6",
+          "displayUrl": "https://suttacentral.net/sn46.55/en/sujato"
+        },
+        "zh": {
+          "uid": "sn46.55",
+          "language": "zh",
+          "author": "莊春江",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/sn/sn46/sn46.55.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn46/sn46.55.html",
+          "file": "raw/sn46.55-zhuang.html",
+          "bytes": 9489,
+          "sha256": "5b096a2b22e055c944081d8e5932507d88351cd8ab6e75cd804f9b0799f22ef7",
+          "displayUrl": "https://suttacentral.net/sn46.55/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato",
+          "spdx": "CC0-1.0"
+        },
+        "zh": {
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江",
+          "attribution": "莊春江譯；來源：莊春江工作站／SuttaCentral 鏡本。本頁僅重排中英對讀，未改寫譯文；中譯與對讀重排依 CC BY-NC-SA 4.0 分享。",
+          "spdx": "CC-BY-NC-SA-4.0"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "sn47.4",
+      "datasetPath": "scripture-bilingual/data/sn47.4.json",
+      "datasetSha256": "1ce56cf45b5c190ce4886ae2e8ca4a3a2999e41b4d03b41861a63d8b7369c283",
+      "units": 7,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "language": "en",
+          "file": "raw/sn47.4-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn47/sn47.4_translation-en-sujato.json",
+          "sha256": "1383b5c550e424d916cca0b9c28a0e7b75e746b1a25ddccd058215c9494bc1cd",
+          "bytes": 3402,
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "author": "Bhikkhu Sujato",
+          "displayUrl": "https://suttacentral.net/sn47.4/en/sujato",
+          "repository": "https://github.com/suttacentral/bilara-data"
+        },
+        "zh": {
+          "language": "zh",
+          "file": "raw/sn47.4-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn47/sn47.4.html",
+          "sha256": "6d5986ac6aabf2ccaf1427e8c33fe5bb9114a976e6ea17f0e3df38080093d910",
+          "bytes": 2956,
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "author": "莊春江",
+          "displayUrl": "https://suttacentral.net/sn47.4/zh/zhuang",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "sourceFooter": [
+            {
+              "tag": "p",
+              "text": "莊春江譯。"
+            },
+            {
+              "tag": "p",
+              "text": "Retrieved from http://agama.buddhason.org/"
+            },
+            {
+              "tag": "p",
+              "text": "Prepared for SuttaCentral by Bhikkhu Sujato."
+            }
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "spdx": "CC0-1.0",
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato"
+        },
+        "zh": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "name": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "attribution": "莊春江譯；來源：莊春江工作站／SuttaCentral 鏡本。本頁僅重排中英對讀，未改寫譯文；中譯與對讀重排依 CC BY-NC-SA 4.0 分享。",
+          "author": "莊春江"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "sn48.10",
+      "datasetPath": "scripture-bilingual/data/sn48.10.json",
+      "datasetSha256": "f77c3fcfd18c1b8df8d99db2fc6e49a2efbe525a467c2d424cc3a648886cfc5d",
+      "units": 12,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "sn48.10",
+          "language": "en",
+          "file": "sources/sn48.10-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn48/sn48.10_translation-en-sujato.json",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/sn/sn48/sn48.10_translation-en-sujato.json",
+          "bytes": 4411,
+          "sha256": "b8dabfae8a413d4ae73a094335988bddd215efb88e916299e81aba733a4df426",
+          "retrievedUtc": "2026-12-03T00:50:53.748157+00:00",
+          "author": "Bhikkhu Sujato",
+          "license": "CC0-1.0",
+          "displayUrl": "https://suttacentral.net/sn48.10/en/sujato"
+        },
+        "zh": {
+          "uid": "sn48.10",
+          "language": "zh",
+          "file": "sources/sn48.10-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn48/sn48.10.html",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/sn/sn48/sn48.10.html",
+          "bytes": 3353,
+          "sha256": "cf895027bb8e6257661636ae413575e283561d6c69e79bc7f006e44552a4324f",
+          "retrievedUtc": "2026-12-03T00:50:53.752647+00:00",
+          "author": "莊春江",
+          "license": "CC-BY-NC-SA-4.0",
+          "displayUrl": "https://suttacentral.net/sn48.10/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "spdx": "CC0-1.0",
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato"
+        },
+        "zh": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "sn48.43",
+      "datasetPath": "scripture-bilingual/data/sn48.43.json",
+      "datasetSha256": "873b4cd652b41d652ea8753141221dc1afdfd4046be05d8861353343f80a1345",
+      "units": 11,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "sn48.43",
+          "language": "en",
+          "file": "sources/sn48.43-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn48/sn48.43_translation-en-sujato.json",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/sn/sn48/sn48.43_translation-en-sujato.json",
+          "bytes": 3299,
+          "sha256": "c21495b3e3137b0bcc3317e341e82d5e3e6c8124ab917ba07f63943e40b1456e",
+          "retrievedUtc": "2026-12-03T00:50:53.790028+00:00",
+          "author": "Bhikkhu Sujato",
+          "license": "CC0-1.0",
+          "displayUrl": "https://suttacentral.net/sn48.43/en/sujato"
+        },
+        "zh": {
+          "uid": "sn48.43",
+          "language": "zh",
+          "file": "sources/sn48.43-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn48/sn48.43.html",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/sn/sn48/sn48.43.html",
+          "bytes": 2678,
+          "sha256": "7b275bee11a7880f716e7267de311c3e6f747d33c56a056948e2bf6e2e459502",
+          "retrievedUtc": "2026-12-03T00:50:53.743927+00:00",
+          "author": "莊春江",
+          "license": "CC-BY-NC-SA-4.0",
+          "displayUrl": "https://suttacentral.net/sn48.43/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "spdx": "CC0-1.0",
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato"
+        },
+        "zh": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "sn48.52",
+      "datasetPath": "scripture-bilingual/data/sn48.52.json",
+      "datasetSha256": "2745ea68dd417de6a6c8c7091546e4b854fa4f3dde33e1f5422a199f5724f444",
+      "units": 7,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "sn48.52",
+          "language": "en",
+          "file": "sources/sn48.52-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn48/sn48.52_translation-en-sujato.json",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/sn/sn48/sn48.52_translation-en-sujato.json",
+          "bytes": 1428,
+          "sha256": "d3650253d1b785b443761bbddd11b8260dcdb33ac42cdcad5ac17722c44c900a",
+          "retrievedUtc": "2026-12-03T00:50:53.791214+00:00",
+          "author": "Bhikkhu Sujato",
+          "license": "CC0-1.0",
+          "displayUrl": "https://suttacentral.net/sn48.52/en/sujato"
+        },
+        "zh": {
+          "uid": "sn48.52",
+          "language": "zh",
+          "file": "sources/sn48.52-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn48/sn48.52.html",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/sn/sn48/sn48.52.html",
+          "bytes": 1587,
+          "sha256": "cbd1e9f3fd94fcd54fcec2fbb46322aed9e4072f169136cb5c6fb9dcec84ba1a",
+          "retrievedUtc": "2026-12-03T00:50:53.791140+00:00",
+          "author": "莊春江",
+          "license": "CC-BY-NC-SA-4.0",
+          "displayUrl": "https://suttacentral.net/sn48.52/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "spdx": "CC0-1.0",
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato"
+        },
+        "zh": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "sn48.8",
+      "datasetPath": "scripture-bilingual/data/sn48.8.json",
+      "datasetSha256": "c0227f236e3117d780a30b33f1188fcdb3a7c8fb567ed2006ee65feb3852d409",
+      "units": 7,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "sn48.8",
+          "language": "en",
+          "file": "sources/sn48.8-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn48/sn48.8_translation-en-sujato.json",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/sn/sn48/sn48.8_translation-en-sujato.json",
+          "bytes": 1094,
+          "sha256": "4a3345aac1135f1894d402f582fdfcbbb255607f784f5acf814cefbba6f54de2",
+          "retrievedUtc": "2026-12-03T00:50:53.822303+00:00",
+          "author": "Bhikkhu Sujato",
+          "license": "CC0-1.0",
+          "displayUrl": "https://suttacentral.net/sn48.8/en/sujato"
+        },
+        "zh": {
+          "uid": "sn48.8",
+          "language": "zh",
+          "file": "sources/sn48.8-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn48/sn48.8.html",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/sn/sn48/sn48.8.html",
+          "bytes": 1138,
+          "sha256": "a7da30e05165055e3d593e9f4e11f322eac2817f89304034d6206e129662d354",
+          "retrievedUtc": "2026-12-03T00:50:53.822387+00:00",
+          "author": "莊春江",
+          "license": "CC-BY-NC-SA-4.0",
+          "displayUrl": "https://suttacentral.net/sn48.8/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "spdx": "CC0-1.0",
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato"
+        },
+        "zh": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "sn49.1-12",
+      "datasetPath": "scripture-bilingual/data/sn49.1-12.json",
+      "datasetSha256": "72e413f2081b152187f3d4fcfcaabe4bf2b05c47561574b406ee2996799998bd",
+      "units": 6,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "language": "en",
+          "file": "raw/sn49.1-12-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn49/sn49.1-12_translation-en-sujato.json",
+          "sha256": "ca445dffd807d25f691e363327342e0c7057c8d6d5b47af0eb902f46a56ae4c1",
+          "bytes": 2640,
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "author": "Bhikkhu Sujato",
+          "displayUrl": "https://suttacentral.net/sn49.1-12/en/sujato",
+          "repository": "https://github.com/suttacentral/bilara-data"
+        },
+        "zh": {
+          "language": "zh",
+          "file": "raw/sn49.1-12-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn49/sn49.1-12.html",
+          "sha256": "8dc1fae4243dfe61f001f363ff6b596af94b9518dea2e85389bc4570b0eb5aaa",
+          "bytes": 2364,
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "author": "莊春江",
+          "displayUrl": "https://suttacentral.net/sn49.1-12/zh/zhuang",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "sourceFooter": [
+            {
+              "tag": "p",
+              "text": "莊春江譯。"
+            },
+            {
+              "tag": "p",
+              "text": "Retrieved from http://agama.buddhason.org/"
+            },
+            {
+              "tag": "p",
+              "text": "Prepared for SuttaCentral by Bhikkhu Sujato."
+            }
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "spdx": "CC0-1.0",
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato"
+        },
+        "zh": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "name": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "attribution": "莊春江譯；來源：莊春江工作站／SuttaCentral 鏡本。本頁僅重排中英對讀，未改寫譯文；中譯與對讀重排依 CC BY-NC-SA 4.0 分享。",
+          "author": "莊春江"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "sn49.23-34",
+      "datasetPath": "scripture-bilingual/data/sn49.23-34.json",
+      "datasetSha256": "b86bb6b5f66c949636a40c3d4f5c61e1a5f4e55bad2a14e06fcd51cd71061efb",
+      "units": 2,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "language": "en",
+          "file": "raw/sn49.23-34-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn49/sn49.23-34_translation-en-sujato.json",
+          "sha256": "89e2e642eb9a278a2183b1ee8a871eb5f4a9c10484fc626c48588fc881165cce",
+          "bytes": 1233,
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "author": "Bhikkhu Sujato",
+          "displayUrl": "https://suttacentral.net/sn49.23-34/en/sujato",
+          "repository": "https://github.com/suttacentral/bilara-data"
+        },
+        "zh": {
+          "language": "zh",
+          "file": "raw/sn49.23-34-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn49/sn49.23-34.html",
+          "sha256": "7887ea6ed4c844493111d1e4fe2e5503aa96196d86385555ac24593706ae5353",
+          "bytes": 1607,
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "author": "莊春江",
+          "displayUrl": "https://suttacentral.net/sn49.23-34/zh/zhuang",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "sourceFooter": [
+            {
+              "tag": "p",
+              "text": "莊春江譯。"
+            },
+            {
+              "tag": "p",
+              "text": "Retrieved from http://agama.buddhason.org/"
+            },
+            {
+              "tag": "p",
+              "text": "Prepared for SuttaCentral by Bhikkhu Sujato."
+            }
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "spdx": "CC0-1.0",
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato"
+        },
+        "zh": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "name": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "attribution": "莊春江譯；來源：莊春江工作站／SuttaCentral 鏡本。本頁僅重排中英對讀，未改寫譯文；中譯與對讀重排依 CC BY-NC-SA 4.0 分享。",
+          "author": "莊春江"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "sn51.11",
+      "datasetPath": "scripture-bilingual/data/sn51.11.json",
+      "datasetSha256": "70bd4eaab38eac2929f47f3e26db84627c2c35fc692a958efd503c9c5f89d33d",
+      "units": 11,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "language": "en",
+          "file": "raw/sn51.11-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn51/sn51.11_translation-en-sujato.json",
+          "sha256": "bfa7efd529c532decf6354b34bb0171a98445222358c3e0ac3b1e77b4dd8d9d7",
+          "bytes": 6363,
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "author": "Bhikkhu Sujato",
+          "displayUrl": "https://suttacentral.net/sn51.11/en/sujato",
+          "repository": "https://github.com/suttacentral/bilara-data"
+        },
+        "zh": {
+          "language": "zh",
+          "file": "raw/sn51.11-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn51/sn51.11.html",
+          "sha256": "83596a110ee85bdb096c3cf030491b7bd0a975cfbcfa59f2530782b02010c95e",
+          "bytes": 5555,
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "author": "莊春江",
+          "displayUrl": "https://suttacentral.net/sn51.11/zh/zhuang",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "sourceFooter": [
+            {
+              "tag": "p",
+              "text": "莊春江譯。"
+            },
+            {
+              "tag": "p",
+              "text": "Retrieved from http://agama.buddhason.org/"
+            },
+            {
+              "tag": "p",
+              "text": "Prepared for SuttaCentral by Bhikkhu Sujato."
+            }
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "spdx": "CC0-1.0",
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato"
+        },
+        "zh": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "name": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "attribution": "莊春江譯；來源：莊春江工作站／SuttaCentral 鏡本。本頁僅重排中英對讀，未改寫譯文；中譯與對讀重排依 CC BY-NC-SA 4.0 分享。",
+          "author": "莊春江"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "sn51.13",
+      "datasetPath": "scripture-bilingual/data/sn51.13.json",
+      "datasetSha256": "6601097ac12b4648c067631a3c0442be8f541411c5869d9533cbd91d4abdfa20",
+      "units": 12,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "language": "en",
+          "file": "raw/sn51.13-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn51/sn51.13_translation-en-sujato.json",
+          "sha256": "d6cab00c04da7c12d49fe47a73699cb838edf5045f5c600769cbf6c76bcfc1c1",
+          "bytes": 3536,
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "author": "Bhikkhu Sujato",
+          "displayUrl": "https://suttacentral.net/sn51.13/en/sujato",
+          "repository": "https://github.com/suttacentral/bilara-data"
+        },
+        "zh": {
+          "language": "zh",
+          "file": "raw/sn51.13-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn51/sn51.13.html",
+          "sha256": "86d24dd73414e7ca00a55df188bf95476465a2fd4727f6a609790db3f7665acf",
+          "bytes": 2683,
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "author": "莊春江",
+          "displayUrl": "https://suttacentral.net/sn51.13/zh/zhuang",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "sourceFooter": [
+            {
+              "tag": "p",
+              "text": "莊春江譯。"
+            },
+            {
+              "tag": "p",
+              "text": "Retrieved from http://agama.buddhason.org/"
+            },
+            {
+              "tag": "p",
+              "text": "Prepared for SuttaCentral by Bhikkhu Sujato."
+            }
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "spdx": "CC0-1.0",
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato"
+        },
+        "zh": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "name": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "attribution": "莊春江譯；來源：莊春江工作站／SuttaCentral 鏡本。本頁僅重排中英對讀，未改寫譯文；中譯與對讀重排依 CC BY-NC-SA 4.0 分享。",
+          "author": "莊春江"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "sn51.15",
+      "datasetPath": "scripture-bilingual/data/sn51.15.json",
+      "datasetSha256": "e4a6cd45b80a7e2461ed3f1ca2877df93172e59e510098301a3ab2ba4ca4c2f0",
+      "units": 22,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "language": "en",
+          "file": "raw/sn51.15-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn51/sn51.15_translation-en-sujato.json",
+          "sha256": "e0c05c957a8eb27e5bf5f35befd8d93b759a1a158409dd4043954227463154d8",
+          "bytes": 4102,
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "author": "Bhikkhu Sujato",
+          "displayUrl": "https://suttacentral.net/sn51.15/en/sujato",
+          "repository": "https://github.com/suttacentral/bilara-data"
+        },
+        "zh": {
+          "language": "zh",
+          "file": "raw/sn51.15-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn51/sn51.15.html",
+          "sha256": "f2c4ec22aa8af469e23e3fd8dd3c98ddc5e2b813b62b0b940f1a9d579b637c23",
+          "bytes": 3414,
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "author": "莊春江",
+          "displayUrl": "https://suttacentral.net/sn51.15/zh/zhuang",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "sourceFooter": [
+            {
+              "tag": "p",
+              "text": "莊春江譯。"
+            },
+            {
+              "tag": "p",
+              "text": "Retrieved from http://agama.buddhason.org/"
+            },
+            {
+              "tag": "p",
+              "text": "Prepared for SuttaCentral by Bhikkhu Sujato."
+            }
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "spdx": "CC0-1.0",
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato"
+        },
+        "zh": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "name": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "attribution": "莊春江譯；來源：莊春江工作站／SuttaCentral 鏡本。本頁僅重排中英對讀，未改寫譯文；中譯與對讀重排依 CC BY-NC-SA 4.0 分享。",
+          "author": "莊春江"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "sn51.20",
+      "datasetPath": "scripture-bilingual/data/sn51.20.json",
+      "datasetSha256": "f8153199a30b9bdc9d7187f5f8942841006569a5669decf60f889f351b9611d6",
+      "units": 21,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "language": "en",
+          "file": "raw/sn51.20-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn51/sn51.20_translation-en-sujato.json",
+          "sha256": "9fb5436994607dfb271d3e62768ab9a365ce103d6fccdca632b6605d9c4da43c",
+          "bytes": 7205,
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "author": "Bhikkhu Sujato",
+          "displayUrl": "https://suttacentral.net/sn51.20/en/sujato",
+          "repository": "https://github.com/suttacentral/bilara-data"
+        },
+        "zh": {
+          "language": "zh",
+          "file": "raw/sn51.20-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn51/sn51.20.html",
+          "sha256": "d9b0e8cbf3cf8d96ac2659fed645806e75f6b65b78268fcb85c668aafb37a1af",
+          "bytes": 7020,
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "author": "莊春江",
+          "displayUrl": "https://suttacentral.net/sn51.20/zh/zhuang",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "sourceFooter": [
+            {
+              "tag": "p",
+              "text": "莊春江譯。"
+            },
+            {
+              "tag": "p",
+              "text": "Retrieved from http://agama.buddhason.org/"
+            },
+            {
+              "tag": "p",
+              "text": "Prepared for SuttaCentral by Bhikkhu Sujato."
+            }
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "spdx": "CC0-1.0",
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato"
+        },
+        "zh": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "name": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "attribution": "莊春江譯；來源：莊春江工作站／SuttaCentral 鏡本。本頁僅重排中英對讀，未改寫譯文；中譯與對讀重排依 CC BY-NC-SA 4.0 分享。",
+          "author": "莊春江"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "sn51.22",
+      "datasetPath": "scripture-bilingual/data/sn51.22.json",
+      "datasetSha256": "0cd6e036b1e2c625eeed8621adea5e4af9545037304d635f88c3d8b8bc10fc9a",
+      "units": 12,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "language": "en",
+          "file": "raw/sn51.22-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn51/sn51.22_translation-en-sujato.json",
+          "sha256": "dfb7c20d2fc9c998f0d452aa85940634911925709a6f4fddd7ad1d3cbbcee591",
+          "bytes": 2925,
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "author": "Bhikkhu Sujato",
+          "displayUrl": "https://suttacentral.net/sn51.22/en/sujato",
+          "repository": "https://github.com/suttacentral/bilara-data"
+        },
+        "zh": {
+          "language": "zh",
+          "file": "raw/sn51.22-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn51/sn51.22.html",
+          "sha256": "385dee1c6c57872164fc92cca402eee362964811af4c32041861f79bf4bcccd3",
+          "bytes": 2650,
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "author": "莊春江",
+          "displayUrl": "https://suttacentral.net/sn51.22/zh/zhuang",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "sourceFooter": [
+            {
+              "tag": "p",
+              "text": "莊春江譯。"
+            },
+            {
+              "tag": "p",
+              "text": "Retrieved from http://agama.buddhason.org/"
+            },
+            {
+              "tag": "p",
+              "text": "Prepared for SuttaCentral by Bhikkhu Sujato."
+            }
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "spdx": "CC0-1.0",
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato"
+        },
+        "zh": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "name": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "attribution": "莊春江譯；來源：莊春江工作站／SuttaCentral 鏡本。本頁僅重排中英對讀，未改寫譯文；中譯與對讀重排依 CC BY-NC-SA 4.0 分享。",
+          "author": "莊春江"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "sn54.13",
+      "datasetPath": "scripture-bilingual/data/sn54.13.json",
+      "datasetSha256": "cbb42109d3bfcf125f137becd8e13219dc1b44f6ad453747c7f89ddf33d9b7c3",
+      "units": 27,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "sn54.13",
+          "language": "en",
+          "author": "Bhikkhu Sujato",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/sn/sn54/sn54.13_translation-en-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn54/sn54.13_translation-en-sujato.json",
+          "file": "raw/sn54.13-sujato.json",
+          "bytes": 8914,
+          "sha256": "e6aafd5126ac19672c7ed719870a82ff8d0b9cdde89b97909f143b5fceb47f98",
+          "displayUrl": "https://suttacentral.net/sn54.13/en/sujato"
+        },
+        "zh": {
+          "uid": "sn54.13",
+          "language": "zh",
+          "author": "莊春江",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/sn/sn54/sn54.13.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn54/sn54.13.html",
+          "file": "raw/sn54.13-zhuang.html",
+          "bytes": 7737,
+          "sha256": "e31360f21139701bb5a3bb24779c29b3c0deca6b2798da50bfb32cf043e46a98",
+          "displayUrl": "https://suttacentral.net/sn54.13/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato",
+          "spdx": "CC0-1.0"
+        },
+        "zh": {
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江",
+          "attribution": "莊春江譯；來源：莊春江工作站／SuttaCentral 鏡本。本頁僅重排中英對讀，未改寫譯文；中譯與對讀重排依 CC BY-NC-SA 4.0 分享。",
+          "spdx": "CC-BY-NC-SA-4.0"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "sn55.1",
+      "datasetPath": "scripture-bilingual/data/sn55.1.json",
+      "datasetSha256": "2425b144ea687187c9af43250acdc7567d7a33047fdbffce835d03965cddce79",
+      "units": 10,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "sn55.1",
+          "language": "en",
+          "file": "sources/sn55.1-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn55/sn55.1_translation-en-sujato.json",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/sn/sn55/sn55.1_translation-en-sujato.json",
+          "bytes": 2657,
+          "sha256": "a057743267395411c2d4bae9d7bddde8b95a9d9bda31feecaf61e6b1b628898e",
+          "retrievedUtc": "2026-12-03T00:50:53.796199+00:00",
+          "author": "Bhikkhu Sujato",
+          "license": "CC0-1.0",
+          "displayUrl": "https://suttacentral.net/sn55.1/en/sujato"
+        },
+        "zh": {
+          "uid": "sn55.1",
+          "language": "zh",
+          "file": "sources/sn55.1-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn55/sn55.1.html",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/sn/sn55/sn55.1.html",
+          "bytes": 2305,
+          "sha256": "f904a2a978af4f814b2a07ab796caefd43b150cafbabdafa33b04078773bddcf",
+          "retrievedUtc": "2026-12-03T00:50:53.834773+00:00",
+          "author": "莊春江",
+          "license": "CC-BY-NC-SA-4.0",
+          "displayUrl": "https://suttacentral.net/sn55.1/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "spdx": "CC0-1.0",
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato"
+        },
+        "zh": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "sn55.5",
+      "datasetPath": "scripture-bilingual/data/sn55.5.json",
+      "datasetSha256": "5398869520d5a099014beaafdcede1d93b7a562f600bafc6c78f8582d66494f6",
+      "units": 10,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "sn55.5",
+          "language": "en",
+          "file": "sources/sn55.5-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn55/sn55.5_translation-en-sujato.json",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/sn/sn55/sn55.5_translation-en-sujato.json",
+          "bytes": 1914,
+          "sha256": "36e72113bff61c2285409bbaa6f5f61fbc29c141015ad194a8b2b41ab7bf1c22",
+          "retrievedUtc": "2026-12-03T00:50:53.859004+00:00",
+          "author": "Bhikkhu Sujato",
+          "license": "CC0-1.0",
+          "displayUrl": "https://suttacentral.net/sn55.5/en/sujato"
+        },
+        "zh": {
+          "uid": "sn55.5",
+          "language": "zh",
+          "file": "sources/sn55.5-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn55/sn55.5.html",
+          "repository": "https://github.com/suttacentral/sc-data",
+          "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+          "path": "html_text/zh/pli/sutta/sn/sn55/sn55.5.html",
+          "bytes": 1795,
+          "sha256": "d604769e7358d30d53cf079de7dfe30792f26175da2261dd8579e5d53789c141",
+          "retrievedUtc": "2026-12-03T00:50:53.859128+00:00",
+          "author": "莊春江",
+          "license": "CC-BY-NC-SA-4.0",
+          "displayUrl": "https://suttacentral.net/sn55.5/zh/zhuang",
+          "sourceFooter": [
+            "莊春江譯。",
+            "Retrieved from http://agama.buddhason.org/",
+            "Prepared for SuttaCentral by Bhikkhu Sujato."
+          ]
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "spdx": "CC0-1.0",
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato"
+        },
+        "zh": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    },
+    {
+      "uid": "ud1.10",
+      "datasetPath": "scripture-bilingual/data/ud1.10.json",
+      "datasetSha256": "b07ab0bfc71fe9a3dedb5adf0607fe41e1475cfc4f801041da2ab2f7015856c2",
+      "units": 20,
+      "authors": {
+        "en": "Bhikkhu Sujato",
+        "zh": "莊春江"
+      },
+      "sources": {
+        "en": {
+          "uid": "ud1.10",
+          "language": "en",
+          "file": "sources/ud1.10-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/kn/ud/vagga1/ud1.10_translation-en-sujato.json",
+          "repository": "https://github.com/suttacentral/bilara-data",
+          "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+          "path": "translation/en/sujato/sutta/kn/ud/vagga1/ud1.10_translation-en-sujato.json",
+          "bytes": 6633,
+          "sha256": "3fda91e7a1c42764173b3b20e88f919c1a755d82be9e07c36917c9c85bda730b",
+          "retrievedUtc": "2026-12-03T00:53:54.914719+00:00",
+          "author": "Bhikkhu Sujato",
+          "license": "CC0-1.0",
+          "displayUrl": "https://suttacentral.net/ud1.10/en/sujato"
+        },
+        "zh": {
+          "uid": "ud1.10",
+          "language": "zh",
+          "file": "sources/ud1.10-zhuang-backup.html",
+          "url": "https://raw.githubusercontent.com/Yoshikichi99/zcj-reader/ef4308bccd3f3683d8e89d75d26f9571fd963753/01_%E6%97%A7%E9%A1%B9%E7%9B%AE_%E5%BA%84%E6%98%A5%E6%B1%9F%E9%95%9C%E5%83%8F/%E7%AB%99%E7%82%B9_%E7%BA%AF%E5%87%80%E7%89%88/agama.buddhason.org/Ud/Ud10.htm",
+          "repository": "https://github.com/Yoshikichi99/zcj-reader",
+          "commit": "ef4308bccd3f3683d8e89d75d26f9571fd963753",
+          "path": "01_旧项目_庄春江镜像/站点_纯净版/agama.buddhason.org/Ud/Ud10.htm",
+          "bytes": 15925,
+          "sha256": "32df53cbbc6bb8268bd111a2291dcd559d1187563343d278c1a42ca0f006982b",
+          "gitBlobSha": "e8a63aaa98da91a52ffae2d8ccbc26ff05fb1c54",
+          "retrievedUtc": "2026-12-03T00:59:24.298924+00:00",
+          "provider": "莊春江工作站公開備份（Yoshikichi99/zcj-reader；非SuttaCentral鏡本）",
+          "originalUrl": "https://agama.buddhason.org/Ud/Ud10.htm",
+          "author": "莊春江",
+          "license": "CC-BY-NC-SA-4.0",
+          "displayUrl": "https://agama.buddhason.org/Ud/Ud10.htm",
+          "sourceFooter": [
+            "優陀那10經/婆醯雅經(1.覺品)(莊春江譯)"
+          ],
+          "backupUrl": "https://raw.githubusercontent.com/Yoshikichi99/zcj-reader/ef4308bccd3f3683d8e89d75d26f9571fd963753/01_%E6%97%A7%E9%A1%B9%E7%9B%AE_%E5%BA%84%E6%98%A5%E6%B1%9F%E9%95%9C%E5%83%8F/%E7%AB%99%E7%82%B9_%E7%BA%AF%E5%87%80%E7%89%88/agama.buddhason.org/Ud/Ud10.htm",
+          "authorEvidence": "Original nikaya heading explicitly states (莊春江譯)."
+        }
+      },
+      "supplementalSources": {},
+      "licenses": {
+        "en": {
+          "spdx": "CC0-1.0",
+          "name": "CC0 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Bhikkhu Sujato"
+        },
+        "zh": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+          "author": "莊春江"
+        },
+        "alignment": {
+          "spdx": "CC-BY-NC-SA-4.0",
+          "author": "SutraZen",
+          "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+        }
+      }
+    }
+  ]
+}

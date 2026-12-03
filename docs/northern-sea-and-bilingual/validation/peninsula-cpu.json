@@ -1,0 +1,1140 @@
+{
+  "result": "pass",
+  "scope": "Pure Node CPU geometry/elapsed-time/source verification; no browser/GPU or physical Safari claim.",
+  "tests": [
+    {
+      "name": "lightweight-import-needs-no-window-dom-storage-or-three",
+      "result": "pass"
+    },
+    {
+      "name": "canonical-primary-eightfold-station-stays-wisdom",
+      "result": "pass"
+    },
+    {
+      "name": "invalid-start-unknown-region-target-and-locked-target-fail-closed",
+      "result": "pass"
+    },
+    {
+      "name": "aborted-request-is-read-only-and-does-not-plan",
+      "result": "pass"
+    },
+    {
+      "name": "wisdom-entry-actual-speed-minimum-of-physical-candidates",
+      "result": "pass"
+    },
+    {
+      "name": "effort-east-actual-speed-minimum-of-physical-candidates",
+      "result": "pass"
+    },
+    {
+      "name": "effort-west-actual-speed-minimum-of-physical-candidates",
+      "result": "pass"
+    },
+    {
+      "name": "effort-south-actual-speed-minimum-of-physical-candidates",
+      "result": "pass"
+    },
+    {
+      "name": "fjord-far-actual-speed-minimum-of-physical-candidates",
+      "result": "pass"
+    },
+    {
+      "name": "fjord-near-reverse-actual-speed-minimum-of-physical-candidates",
+      "result": "pass"
+    },
+    {
+      "name": "peninsula-west-actual-speed-minimum-of-physical-candidates",
+      "result": "pass"
+    },
+    {
+      "name": "same-region-near-goal-actual-speed-minimum-of-physical-candidates",
+      "result": "pass"
+    },
+    {
+      "name": "same-region-far-actual-speed-minimum-of-physical-candidates",
+      "result": "pass"
+    },
+    {
+      "name": "wisdom-and-southern-effort-use-fast-peninsula-with-real-ten-second-ferry",
+      "result": "pass"
+    },
+    {
+      "name": "current-foot-changes-effort-best-exit-without-book-or-unlock-change",
+      "result": "pass"
+    },
+    {
+      "name": "reverse-route-resumes-peninsula-portal-after-docking",
+      "result": "pass"
+    },
+    {
+      "name": "same-region-banks-use-boat-once-while-same-bank-is-direct",
+      "result": "pass"
+    },
+    {
+      "name": "every-returned-walk-is-the-existing-full-foot-route-and-divided-by-live-scene-speed",
+      "result": "pass"
+    },
+    {
+      "name": "real-registry-async-wrapper-produces-same-choice-and-estimate",
+      "result": "pass"
+    },
+    {
+      "name": "original-future-reading-stays-locked-at-prefix-four",
+      "result": "pass"
+    }
+  ],
+  "sources": {
+    "game25D/region-fast-travel.js": "9f016f090f466aed17e8b775bb3af2411bc7abf37d729378083ad1fa02f4aa07",
+    "game25D/regions.js": "a03e9ec5c3ec3f8df6a9801a403da9ee6259b71c311f8440a6ec9ed93811aea1",
+    "game25D/wisdom/navigation.js": "67ebbc04a697ab86775f22c99f43e18245ed94a0ef5cb0f7089de4b1531bb9bc",
+    "game25D/ferry-ride.js": "b8ca6a0adbd13a7f37fd26a6f0e21b2ff2bc0b3eff4169eacdc3083230bb6252",
+    "game25D/wisdom/terrain.js": "f8b8a97770f1325a1015650a684adca3eba94fca2daddacff2038bdc27434060",
+    "game25D/wisdom/geography.js": "1bd0f043f1147e11661d15a8a43bc53f71837a7432ecff9e4fe832453742be27",
+    "game25D/wisdom/routes.js": "4957d94d7072f4a7604694c1bc4697ce88994ad3e83d61094bf16cee7c9e699f",
+    "game25D/bamboo/terrain.js": "de0da6e0a752f54885f806910478f5d436661c9d5653b1eca6cda36bf1f05083",
+    "game25D/bamboo/geography.js": "e87cf4efc5afd5f06c3f19843b51e064d1efcb9eec27224df5f0ae75387e88ca",
+    "game25D/bamboo/routes.js": "1608d041321ce4e8350407d5574fe85101aa86ded80f0e4514e1651bf50404d1",
+    "game25D/effort/terrain.js": "94c63a2ef9ae59af261de80136a61355257a3f7df87e5c7209717e77d52ffe3f",
+    "game25D/effort/geography.js": "805e49fd2a24ba32341c805c781f3521e7e9bbb5c45566f60ceae9275453e043",
+    "game25D/effort/routes.js": "f875cb6d9436ebd720c5a56c1e1509fe0d3f0b0e3a13ab4167439995bc30bca4",
+    "game25D/sandsea/terrain.js": "3dffab1c2a89a1d7357f37637c0d1ab153329caa7e76d71fdaaba8613eb6fb92",
+    "game25D/sandsea/geography.js": "8a8edcd88c200fd4e158ea30c9f195db4830d83fd87f3f7eed812527b48d2ac8",
+    "game25D/sandsea/routes.js": "c107b93464dadfc4a959e55a04231a4bb1d4f9091f4b4fed0fd88966451cff2a",
+    "game25D/fjord/terrain.js": "af7a31ef4c79ad07a8ff6769ed4aae6a2e6493cdf9ed3e5c47722e66d80a8f35",
+    "game25D/fjord/geography.js": "977c7d87c23ad027e4cdfeae44af29c5124253898ae69c7a4c20cebcda3bfe8f",
+    "game25D/fjord/routes.js": "354e1cc295481a8b8cc41474fa8870e702e13c108d9c07ccc085d6ca3e548436",
+    "game25D/peninsula/terrain.js": "2f77dd7ae876a17bf1a687811d4472383caf859ceff57b48188830a6fa52f0ee",
+    "game25D/peninsula/geography.js": "2577a829d1acf377486f32f6b1d26faec3dc513c054a865a153ca83114b6264c",
+    "game25D/peninsula/routes.js": "243d4c3dcb5ebd63b142d4cef284e14e71e4e52490b1065f7d625b1638adefc3"
+  },
+  "results": {
+    "wisdom-entry": {
+      "regionId": "wisdom",
+      "point": {
+        "x": -0.9791666666666666,
+        "z": 21.99396717315657,
+        "y": 0,
+        "height": 0,
+        "converged": true
+      },
+      "prefix": 5,
+      "planningMs": 8836,
+      "seconds": 34.463090433150356,
+      "mainlandSeconds": 47.63330105721227,
+      "peninsulaSeconds": 34.463090433150356,
+      "destination": {
+        "type": "portal",
+        "id": "peninsula",
+        "href": "file:///workspace/sutrazen-map/game25D/peninsula/?v=northern-sea-1&entry=wisdom&auto=next"
+      },
+      "regionPath": [
+        "wisdom",
+        "peninsula",
+        "fjord"
+      ],
+      "legs": [
+        {
+          "type": "walk",
+          "regionId": "wisdom",
+          "id": "peninsula",
+          "from": {
+            "x": -0.9791666666666666,
+            "y": 0,
+            "z": 21.99396717315657
+          },
+          "to": {
+            "x": 17.770833333333332,
+            "y": 0,
+            "z": 29.72794759238443
+          },
+          "distance": 52.283531972774256,
+          "speed": 5.6,
+          "seconds": 9.33634499513826,
+          "routeIds": [
+            "lake-loop",
+            "station-approach-road",
+            "station-south-apron",
+            "station-peninsula-link"
+          ],
+          "radius": 0.2
+        },
+        {
+          "type": "portal",
+          "regionId": "wisdom",
+          "toRegionId": "peninsula",
+          "id": "peninsula",
+          "seconds": 0
+        },
+        {
+          "type": "walk",
+          "regionId": "peninsula",
+          "id": "fjord",
+          "from": {
+            "x": 41.458333333333336,
+            "y": 2.3624999970004255,
+            "z": -20.949926659893233
+          },
+          "to": {
+            "x": -41.927083333333336,
+            "y": 2.1800000011462153,
+            "z": -18.92271801677515
+          },
+          "distance": 126.97939753868563,
+          "speed": 16.8,
+          "seconds": 7.558297472540811,
+          "routeIds": [
+            "wisdom-approach",
+            "wisdom-bridge",
+            "east-garden-avenue",
+            "concentration-bridge",
+            "east-plaza-avenue",
+            "west-plaza-avenue",
+            "mindfulness-bridge",
+            "fjord-approach"
+          ],
+          "radius": 0.2
+        },
+        {
+          "type": "portal",
+          "regionId": "peninsula",
+          "toRegionId": "fjord",
+          "id": "fjord",
+          "seconds": 0
+        },
+        {
+          "type": "walk",
+          "regionId": "fjord",
+          "id": "harbor",
+          "from": {
+            "x": -37.8125,
+            "y": 0.25,
+            "z": -11.792912367083385
+          },
+          "to": {
+            "x": -13.072916666666666,
+            "y": 0.2833333335915012,
+            "z": -15.221456005870056
+          },
+          "distance": 27.149128220411612,
+          "speed": 5.6,
+          "seconds": 4.848058610787788,
+          "routeIds": [
+            "far-peninsula-road",
+            "far-harbor-quay"
+          ],
+          "radius": 0.2
+        },
+        {
+          "type": "ferry",
+          "regionId": "fjord",
+          "id": "harbor",
+          "fromBank": "far",
+          "toBank": "near",
+          "from": {
+            "x": -13.072916666666666,
+            "y": 0.2833333335915012,
+            "z": -15.221456005870056
+          },
+          "to": {
+            "x": 8.489583333333334,
+            "y": 0.47499999877420684,
+            "z": 0.14354370953912204
+          },
+          "seconds": 10
+        },
+        {
+          "type": "walk",
+          "regionId": "fjord",
+          "id": "confidence_lagoon",
+          "from": {
+            "x": 8.489583333333334,
+            "y": 0.47499999877420684,
+            "z": 0.14354370953912204
+          },
+          "to": {
+            "x": 23.59375,
+            "y": 0.32500000174633725,
+            "z": 2.1295954071735244
+          },
+          "distance": 15.234180386227566,
+          "speed": 5.6,
+          "seconds": 2.720389354683494,
+          "routeIds": [],
+          "radius": 0.2
+        }
+      ]
+    },
+    "effort-east": {
+      "regionId": "effort",
+      "point": {
+        "x": 30.9375,
+        "z": -4.606100175181427,
+        "y": 0.9549999986827085,
+        "height": 0.9549999986827085,
+        "converged": true
+      },
+      "prefix": 5,
+      "planningMs": 419,
+      "seconds": 27.767300782160756,
+      "mainlandSeconds": 27.767300782160756,
+      "peninsulaSeconds": 35.42971803627462,
+      "destination": {
+        "type": "portal",
+        "id": "sandsea",
+        "href": "file:///workspace/sutrazen-map/game25D/sandsea/?v=northern-sea-1&entry=effort&auto=next"
+      },
+      "regionPath": [
+        "effort",
+        "sandsea",
+        "fjord"
+      ],
+      "legs": [
+        {
+          "type": "walk",
+          "regionId": "effort",
+          "id": "sandsea",
+          "from": {
+            "x": 30.9375,
+            "y": 0.9549999986827085,
+            "z": -4.606100175181427
+          },
+          "to": {
+            "x": -38.333333333333336,
+            "y": 1.260000000575231,
+            "z": -12.18239454608048
+          },
+          "distance": 70.73169115697712,
+          "speed": 5.6,
+          "seconds": 12.630659135174486,
+          "routeIds": [
+            "plains-main-road"
+          ],
+          "radius": 0.2
+        },
+        {
+          "type": "portal",
+          "regionId": "effort",
+          "toRegionId": "sandsea",
+          "id": "sandsea",
+          "seconds": 0
+        },
+        {
+          "type": "walk",
+          "regionId": "sandsea",
+          "id": "fjord",
+          "from": {
+            "x": 30.9375,
+            "y": 0.47775,
+            "z": 9.942668894007433
+          },
+          "to": {
+            "x": -39.375,
+            "y": 1.00025,
+            "z": -3.529652816976319
+          },
+          "distance": 77.40115882009584,
+          "speed": 5.6,
+          "seconds": 13.821635503588544,
+          "routeIds": [
+            "sandsea-main-road"
+          ],
+          "radius": 0.2
+        },
+        {
+          "type": "portal",
+          "regionId": "sandsea",
+          "toRegionId": "fjord",
+          "id": "fjord",
+          "seconds": 0
+        },
+        {
+          "type": "walk",
+          "regionId": "fjord",
+          "id": "confidence_lagoon",
+          "from": {
+            "x": 30.885416666666668,
+            "y": 0.3999999995553138,
+            "z": 1.0997410916553498
+          },
+          "to": {
+            "x": 23.59375,
+            "y": 0.32500000174633725,
+            "z": 2.1295954071735244
+          },
+          "distance": 7.364034403027272,
+          "speed": 5.6,
+          "seconds": 1.3150061433977274,
+          "routeIds": [],
+          "radius": 0.2
+        }
+      ]
+    },
+    "effort-west": {
+      "regionId": "effort",
+      "point": {
+        "x": -30,
+        "z": -9.081488431143296,
+        "y": 1.119999999065442,
+        "height": 1.119999999065442,
+        "converged": true
+      },
+      "prefix": 5,
+      "planningMs": 375,
+      "seconds": 16.724422467180013,
+      "mainlandSeconds": 16.724422467180013,
+      "peninsulaSeconds": 35.67282043129096,
+      "destination": {
+        "type": "portal",
+        "id": "sandsea",
+        "href": "file:///workspace/sutrazen-map/game25D/sandsea/?v=northern-sea-1&entry=effort&auto=next"
+      },
+      "regionPath": [
+        "effort",
+        "sandsea",
+        "fjord"
+      ],
+      "legs": [
+        {
+          "type": "walk",
+          "regionId": "effort",
+          "id": "sandsea",
+          "from": {
+            "x": -30,
+            "y": 1.119999999065442,
+            "z": -9.081488431143296
+          },
+          "to": {
+            "x": -38.333333333333336,
+            "y": 1.260000000575231,
+            "z": -12.18239454608048
+          },
+          "distance": 8.891572593084945,
+          "speed": 5.6,
+          "seconds": 1.5877808201937402,
+          "routeIds": [],
+          "radius": 0.2
+        },
+        {
+          "type": "portal",
+          "regionId": "effort",
+          "toRegionId": "sandsea",
+          "id": "sandsea",
+          "seconds": 0
+        },
+        {
+          "type": "walk",
+          "regionId": "sandsea",
+          "id": "fjord",
+          "from": {
+            "x": 30.9375,
+            "y": 0.47775,
+            "z": 9.942668894007433
+          },
+          "to": {
+            "x": -39.375,
+            "y": 1.00025,
+            "z": -3.529652816976319
+          },
+          "distance": 77.40115882009584,
+          "speed": 5.6,
+          "seconds": 13.821635503588544,
+          "routeIds": [
+            "sandsea-main-road"
+          ],
+          "radius": 0.2
+        },
+        {
+          "type": "portal",
+          "regionId": "sandsea",
+          "toRegionId": "fjord",
+          "id": "fjord",
+          "seconds": 0
+        },
+        {
+          "type": "walk",
+          "regionId": "fjord",
+          "id": "confidence_lagoon",
+          "from": {
+            "x": 30.885416666666668,
+            "y": 0.3999999995553138,
+            "z": 1.0997410916553498
+          },
+          "to": {
+            "x": 23.59375,
+            "y": 0.32500000174633725,
+            "z": 2.1295954071735244
+          },
+          "distance": 7.364034403027272,
+          "speed": 5.6,
+          "seconds": 1.3150061433977274,
+          "routeIds": [],
+          "radius": 0.2
+        }
+      ]
+    },
+    "effort-south": {
+      "regionId": "effort",
+      "point": {
+        "x": -0.5729166666666666,
+        "z": 26.54967581630873,
+        "y": 0.07000000000000006,
+        "height": 0.07000000000000006,
+        "converged": true
+      },
+      "prefix": 5,
+      "planningMs": 364,
+      "seconds": 23.915225221492495,
+      "mainlandSeconds": 28.48054046117343,
+      "peninsulaSeconds": 23.915225221492495,
+      "destination": {
+        "type": "portal",
+        "id": "peninsula",
+        "href": "file:///workspace/sutrazen-map/game25D/peninsula/?v=northern-sea-1&entry=effort&auto=next"
+      },
+      "regionPath": [
+        "effort",
+        "peninsula",
+        "fjord"
+      ],
+      "legs": [
+        {
+          "type": "walk",
+          "regionId": "effort",
+          "id": "peninsula",
+          "from": {
+            "x": -0.5729166666666666,
+            "y": 0.07000000000000006,
+            "z": 26.54967581630873
+          },
+          "to": {
+            "x": 2.5520833333333335,
+            "y": 0,
+            "z": 32.59320319531742
+          },
+          "distance": 6.8036643201165985,
+          "speed": 5.6,
+          "seconds": 1.2149400571636784,
+          "routeIds": [],
+          "radius": 0.2
+        },
+        {
+          "type": "portal",
+          "regionId": "effort",
+          "toRegionId": "peninsula",
+          "id": "peninsula",
+          "seconds": 0
+        },
+        {
+          "type": "walk",
+          "regionId": "peninsula",
+          "id": "fjord",
+          "from": {
+            "x": 0.052083333333333336,
+            "y": 2.165000003564012,
+            "z": -18.716747180854068
+          },
+          "to": {
+            "x": -41.927083333333336,
+            "y": 2.1800000011462153,
+            "z": -18.92271801677515
+          },
+          "distance": 86.21486494080658,
+          "speed": 16.8,
+          "seconds": 5.131837198857534,
+          "routeIds": [
+            "effort-approach",
+            "ethics-plaza",
+            "west-plaza-avenue",
+            "mindfulness-bridge",
+            "fjord-approach"
+          ],
+          "radius": 0.2
+        },
+        {
+          "type": "portal",
+          "regionId": "peninsula",
+          "toRegionId": "fjord",
+          "id": "fjord",
+          "seconds": 0
+        },
+        {
+          "type": "walk",
+          "regionId": "fjord",
+          "id": "harbor",
+          "from": {
+            "x": -37.8125,
+            "y": 0.25,
+            "z": -11.792912367083385
+          },
+          "to": {
+            "x": -13.072916666666666,
+            "y": 0.2833333335915012,
+            "z": -15.221456005870056
+          },
+          "distance": 27.149128220411612,
+          "speed": 5.6,
+          "seconds": 4.848058610787788,
+          "routeIds": [
+            "far-peninsula-road",
+            "far-harbor-quay"
+          ],
+          "radius": 0.2
+        },
+        {
+          "type": "ferry",
+          "regionId": "fjord",
+          "id": "harbor",
+          "fromBank": "far",
+          "toBank": "near",
+          "from": {
+            "x": -13.072916666666666,
+            "y": 0.2833333335915012,
+            "z": -15.221456005870056
+          },
+          "to": {
+            "x": 8.489583333333334,
+            "y": 0.47499999877420684,
+            "z": 0.14354370953912204
+          },
+          "seconds": 10
+        },
+        {
+          "type": "walk",
+          "regionId": "fjord",
+          "id": "confidence_lagoon",
+          "from": {
+            "x": 8.489583333333334,
+            "y": 0.47499999877420684,
+            "z": 0.14354370953912204
+          },
+          "to": {
+            "x": 23.59375,
+            "y": 0.32500000174633725,
+            "z": 2.1295954071735244
+          },
+          "distance": 15.234180386227566,
+          "speed": 5.6,
+          "seconds": 2.720389354683494,
+          "routeIds": [],
+          "radius": 0.2
+        }
+      ]
+    },
+    "fjord-far": {
+      "regionId": "fjord",
+      "point": {
+        "x": -37.8125,
+        "z": -11.792912367083385,
+        "y": 0.25,
+        "height": 0.25,
+        "converged": true
+      },
+      "prefix": 5,
+      "planningMs": 454,
+      "seconds": 17.568447965471282,
+      "mainlandSeconds": 17.568447965471282,
+      "peninsulaSeconds": 17.568447965471282,
+      "destination": {
+        "type": "ferry",
+        "id": "harbor",
+        "afterDestination": {
+          "type": "landmark",
+          "id": "confidence_lagoon"
+        }
+      },
+      "regionPath": [
+        "fjord"
+      ],
+      "legs": [
+        {
+          "type": "walk",
+          "regionId": "fjord",
+          "id": "harbor",
+          "from": {
+            "x": -37.8125,
+            "y": 0.25,
+            "z": -11.792912367083385
+          },
+          "to": {
+            "x": -13.072916666666666,
+            "y": 0.2833333335915012,
+            "z": -15.221456005870056
+          },
+          "distance": 27.149128220411612,
+          "speed": 5.6,
+          "seconds": 4.848058610787788,
+          "routeIds": [
+            "far-peninsula-road",
+            "far-harbor-quay"
+          ],
+          "radius": 0.2
+        },
+        {
+          "type": "ferry",
+          "regionId": "fjord",
+          "id": "harbor",
+          "fromBank": "far",
+          "toBank": "near",
+          "from": {
+            "x": -13.072916666666666,
+            "y": 0.2833333335915012,
+            "z": -15.221456005870056
+          },
+          "to": {
+            "x": 8.489583333333334,
+            "y": 0.47499999877420684,
+            "z": 0.14354370953912204
+          },
+          "seconds": 10
+        },
+        {
+          "type": "walk",
+          "regionId": "fjord",
+          "id": "confidence_lagoon",
+          "from": {
+            "x": 8.489583333333334,
+            "y": 0.47499999877420684,
+            "z": 0.14354370953912204
+          },
+          "to": {
+            "x": 23.59375,
+            "y": 0.32500000174633725,
+            "z": 2.1295954071735244
+          },
+          "distance": 15.234180386227566,
+          "speed": 5.6,
+          "seconds": 2.720389354683494,
+          "routeIds": [],
+          "radius": 0.2
+        }
+      ]
+    },
+    "fjord-near-reverse": {
+      "regionId": "fjord",
+      "point": {
+        "x": 30.885416666666668,
+        "z": 1.0997410916553498,
+        "y": 0.3999999995553138,
+        "height": 0.3999999995553138,
+        "converged": true
+      },
+      "prefix": 4,
+      "planningMs": 7824,
+      "seconds": 29.3632014388307,
+      "mainlandSeconds": 52.02855706207996,
+      "peninsulaSeconds": 29.3632014388307,
+      "destination": {
+        "type": "ferry",
+        "id": "faith-ferry",
+        "afterDestination": {
+          "type": "portal",
+          "id": "peninsula",
+          "href": "file:///workspace/sutrazen-map/game25D/peninsula/?v=northern-sea-1&entry=fjord&auto=next"
+        }
+      },
+      "regionPath": [
+        "fjord",
+        "peninsula",
+        "wisdom"
+      ],
+      "legs": [
+        {
+          "type": "walk",
+          "regionId": "fjord",
+          "id": "faith-ferry",
+          "from": {
+            "x": 30.885416666666668,
+            "y": 0.3999999995553138,
+            "z": 1.0997410916553498
+          },
+          "to": {
+            "x": 8.489583333333334,
+            "y": 0.47499999877420684,
+            "z": 0.14354370953912204
+          },
+          "distance": 23.09547954625152,
+          "speed": 5.6,
+          "seconds": 4.1241927761163435,
+          "routeIds": [
+            "near-coastal-road",
+            "near-pier-walk"
+          ],
+          "radius": 0.2
+        },
+        {
+          "type": "ferry",
+          "regionId": "fjord",
+          "id": "faith-ferry",
+          "fromBank": "near",
+          "toBank": "far",
+          "from": {
+            "x": 8.489583333333334,
+            "y": 0.47499999877420684,
+            "z": 0.14354370953912204
+          },
+          "to": {
+            "x": -13.072916666666666,
+            "y": 0.2833333335915012,
+            "z": -15.221456005870056
+          },
+          "seconds": 10
+        },
+        {
+          "type": "walk",
+          "regionId": "fjord",
+          "id": "peninsula",
+          "from": {
+            "x": -13.072916666666666,
+            "y": 0.2833333335915012,
+            "z": -15.221456005870056
+          },
+          "to": {
+            "x": -41.875,
+            "y": 0.25,
+            "z": -11.203656716094596
+          },
+          "distance": 31.254140823586194,
+          "speed": 5.6,
+          "seconds": 5.581096575640392,
+          "routeIds": [
+            "far-harbor-quay",
+            "far-peninsula-road"
+          ],
+          "radius": 0.2
+        },
+        {
+          "type": "portal",
+          "regionId": "fjord",
+          "toRegionId": "peninsula",
+          "id": "peninsula",
+          "seconds": 0
+        },
+        {
+          "type": "walk",
+          "regionId": "peninsula",
+          "id": "wisdom",
+          "from": {
+            "x": -39.427083333333336,
+            "y": 2.1300000000000003,
+            "z": -18.236148437300038
+          },
+          "to": {
+            "x": 42.083333333333336,
+            "y": 2.637499998042607,
+            "z": -23.91583275157162
+          },
+          "distance": 127.93988406214324,
+          "speed": 16.8,
+          "seconds": 7.615469289413287,
+          "routeIds": [
+            "fjord-approach",
+            "mindfulness-bridge",
+            "west-plaza-avenue",
+            "east-plaza-avenue",
+            "concentration-bridge",
+            "east-garden-avenue",
+            "wisdom-bridge",
+            "wisdom-approach"
+          ],
+          "radius": 0.2
+        },
+        {
+          "type": "portal",
+          "regionId": "peninsula",
+          "toRegionId": "wisdom",
+          "id": "wisdom",
+          "seconds": 0
+        },
+        {
+          "type": "walk",
+          "regionId": "wisdom",
+          "id": "path_station",
+          "from": {
+            "x": 22.458333333333332,
+            "y": 0,
+            "z": 24.940245428100518
+          },
+          "to": {
+            "x": 30.791666666666668,
+            "y": 0.35,
+            "z": 18.661119354476636
+          },
+          "distance": 11.437679666899788,
+          "speed": 5.6,
+          "seconds": 2.0424427976606765,
+          "routeIds": [
+            "station-veranda"
+          ],
+          "radius": 0.2
+        }
+      ]
+    },
+    "peninsula-west": {
+      "regionId": "peninsula",
+      "point": {
+        "x": -39.427083333333336,
+        "z": -18.236148437300038,
+        "y": 2.1300000000000003,
+        "height": 2.1300000000000003,
+        "converged": true
+      },
+      "prefix": 5,
+      "planningMs": 1262,
+      "seconds": 17.72276713286825,
+      "mainlandSeconds": null,
+      "peninsulaSeconds": 17.72276713286825,
+      "destination": {
+        "type": "portal",
+        "id": "fjord",
+        "href": "file:///workspace/sutrazen-map/game25D/fjord/?v=northern-sea-1&entry=peninsula&auto=next"
+      },
+      "regionPath": [
+        "peninsula",
+        "fjord"
+      ],
+      "legs": [
+        {
+          "type": "walk",
+          "regionId": "peninsula",
+          "id": "fjord",
+          "from": {
+            "x": -39.427083333333336,
+            "y": 2.1300000000000003,
+            "z": -18.236148437300038
+          },
+          "to": {
+            "x": -41.927083333333336,
+            "y": 2.1800000011462153,
+            "z": -18.92271801677515
+          },
+          "distance": 2.5925620122690667,
+          "speed": 16.8,
+          "seconds": 0.15431916739696824,
+          "routeIds": [],
+          "radius": 0.2
+        },
+        {
+          "type": "portal",
+          "regionId": "peninsula",
+          "toRegionId": "fjord",
+          "id": "fjord",
+          "seconds": 0
+        },
+        {
+          "type": "walk",
+          "regionId": "fjord",
+          "id": "harbor",
+          "from": {
+            "x": -37.8125,
+            "y": 0.25,
+            "z": -11.792912367083385
+          },
+          "to": {
+            "x": -13.072916666666666,
+            "y": 0.2833333335915012,
+            "z": -15.221456005870056
+          },
+          "distance": 27.149128220411612,
+          "speed": 5.6,
+          "seconds": 4.848058610787788,
+          "routeIds": [
+            "far-peninsula-road",
+            "far-harbor-quay"
+          ],
+          "radius": 0.2
+        },
+        {
+          "type": "ferry",
+          "regionId": "fjord",
+          "id": "harbor",
+          "fromBank": "far",
+          "toBank": "near",
+          "from": {
+            "x": -13.072916666666666,
+            "y": 0.2833333335915012,
+            "z": -15.221456005870056
+          },
+          "to": {
+            "x": 8.489583333333334,
+            "y": 0.47499999877420684,
+            "z": 0.14354370953912204
+          },
+          "seconds": 10
+        },
+        {
+          "type": "walk",
+          "regionId": "fjord",
+          "id": "confidence_lagoon",
+          "from": {
+            "x": 8.489583333333334,
+            "y": 0.47499999877420684,
+            "z": 0.14354370953912204
+          },
+          "to": {
+            "x": 23.59375,
+            "y": 0.32500000174633725,
+            "z": 2.1295954071735244
+          },
+          "distance": 15.234180386227566,
+          "speed": 5.6,
+          "seconds": 2.720389354683494,
+          "routeIds": [],
+          "radius": 0.2
+        }
+      ]
+    },
+    "same-region-near-goal": {
+      "regionId": "fjord",
+      "point": {
+        "x": 24.114583333333332,
+        "z": 3.214449792960016,
+        "height": 0.3050000001092471,
+        "gradient": {
+          "x": 0,
+          "z": 0.00674245579175397
+        },
+        "normal": {
+          "x": 0,
+          "y": 0.9999772704199222,
+          "z": -0.006742302538565131
+        },
+        "slope": 0.00674245579175397,
+        "walkable": true,
+        "surfaceId": "near-full-painted-coastal-road",
+        "y": 0.3050000001092471,
+        "kind": "path",
+        "pathId": "near-coastal-road",
+        "pixel": {
+          "x": 1623.75,
+          "y": 637.5000002731178
+        },
+        "lockedLandmark": null,
+        "gateId": null,
+        "blockedReason": null,
+        "distance": 0
+      },
+      "prefix": 5,
+      "planningMs": 100,
+      "seconds": 0.2148932162049233,
+      "mainlandSeconds": 0.2148932162049233,
+      "peninsulaSeconds": 0.2148932162049233,
+      "destination": {
+        "type": "landmark",
+        "id": "confidence_lagoon"
+      },
+      "regionPath": [
+        "fjord"
+      ],
+      "legs": [
+        {
+          "type": "walk",
+          "regionId": "fjord",
+          "id": "confidence_lagoon",
+          "from": {
+            "x": 24.114583333333332,
+            "y": 0.3050000001092471,
+            "z": 3.214449792960016
+          },
+          "to": {
+            "x": 23.59375,
+            "y": 0.32500000174633725,
+            "z": 2.1295954071735244
+          },
+          "distance": 1.2034020107475705,
+          "speed": 5.6,
+          "seconds": 0.2148932162049233,
+          "routeIds": [],
+          "radius": 0.2
+        }
+      ]
+    },
+    "same-region-far": {
+      "regionId": "fjord",
+      "point": {
+        "x": -13.072916666666666,
+        "z": -15.221456005870056,
+        "y": 0.2833333335915012,
+        "height": 0.2833333335915012,
+        "converged": true
+      },
+      "prefix": 5,
+      "planningMs": 175,
+      "seconds": 12.720389354683494,
+      "mainlandSeconds": 12.720389354683494,
+      "peninsulaSeconds": 12.720389354683494,
+      "destination": {
+        "type": "ferry",
+        "id": "harbor",
+        "afterDestination": {
+          "type": "landmark",
+          "id": "confidence_lagoon"
+        }
+      },
+      "regionPath": [
+        "fjord"
+      ],
+      "legs": [
+        {
+          "type": "walk",
+          "regionId": "fjord",
+          "id": "harbor",
+          "from": {
+            "x": -13.072916666666666,
+            "y": 0.2833333335915012,
+            "z": -15.221456005870056
+          },
+          "to": {
+            "x": -13.072916666666666,
+            "y": 0.2833333335915012,
+            "z": -15.221456005870056
+          },
+          "distance": 0,
+          "speed": 5.6,
+          "seconds": 0,
+          "routeIds": [],
+          "radius": 0.2
+        },
+        {
+          "type": "ferry",
+          "regionId": "fjord",
+          "id": "harbor",
+          "fromBank": "far",
+          "toBank": "near",
+          "from": {
+            "x": -13.072916666666666,
+            "y": 0.2833333335915012,
+            "z": -15.221456005870056
+          },
+          "to": {
+            "x": 8.489583333333334,
+            "y": 0.47499999877420684,
+            "z": 0.14354370953912204
+          },
+          "seconds": 10
+        },
+        {
+          "type": "walk",
+          "regionId": "fjord",
+          "id": "confidence_lagoon",
+          "from": {
+            "x": 8.489583333333334,
+            "y": 0.47499999877420684,
+            "z": 0.14354370953912204
+          },
+          "to": {
+            "x": 23.59375,
+            "y": 0.32500000174633725,
+            "z": 2.1295954071735244
+          },
+          "distance": 15.234180386227566,
+          "speed": 5.6,
+          "seconds": 2.720389354683494,
+          "routeIds": [],
+          "radius": 0.2
+        }
+      ]
+    }
+  },
+  "count": 20,
+  "sourceStable": true
+}

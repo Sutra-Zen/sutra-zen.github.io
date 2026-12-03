@@ -1,0 +1,260 @@
+{
+  "id": "sn35.230",
+  "titleZh": "像漁夫那樣經",
+  "titleEn": "The Simile of the Angler",
+  "authors": {
+    "en": "Bhikkhu Sujato",
+    "zh": "莊春江"
+  },
+  "sources": {
+    "en": {
+      "uid": "sn35.230",
+      "language": "en",
+      "file": "sources/sn35.230-sujato.json",
+      "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn35/sn35.230_translation-en-sujato.json",
+      "repository": "https://github.com/suttacentral/bilara-data",
+      "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+      "path": "translation/en/sujato/sutta/sn/sn35/sn35.230_translation-en-sujato.json",
+      "bytes": 2413,
+      "sha256": "44db0ecc37a0cf769b9218bf15470ae435b23089f64d3dd9b0ce54940c808728",
+      "retrievedUtc": "2026-12-03T00:50:53.674532+00:00",
+      "author": "Bhikkhu Sujato",
+      "license": "CC0-1.0",
+      "displayUrl": "https://suttacentral.net/sn35.230/en/sujato"
+    },
+    "zh": {
+      "uid": "sn35.230",
+      "language": "zh",
+      "file": "sources/sn35.230-zhuang.html",
+      "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn35/sn35.230.html",
+      "repository": "https://github.com/suttacentral/sc-data",
+      "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+      "path": "html_text/zh/pli/sutta/sn/sn35/sn35.230.html",
+      "bytes": 2254,
+      "sha256": "01db3d9d1a17c89f1146380b279428e8cb8777334384e782c8983fdc79958ed3",
+      "retrievedUtc": "2026-12-03T00:50:53.644106+00:00",
+      "author": "莊春江",
+      "license": "CC-BY-NC-SA-4.0",
+      "displayUrl": "https://suttacentral.net/sn35.230/zh/zhuang",
+      "sourceFooter": [
+        "莊春江譯。",
+        "Retrieved from http://agama.buddhason.org/",
+        "Prepared for SuttaCentral by Bhikkhu Sujato."
+      ]
+    }
+  },
+  "idPolicy": "Unit IDs and zhParagraphIds are local stable artifact IDs; enSegmentIds are original Bilara keys.",
+  "rendering": {
+    "format": "plain-text",
+    "order": [
+      "en",
+      "zh"
+    ],
+    "paragraphBreak": "\n\n",
+    "verseLineBreak": "\n"
+  },
+  "units": [
+    {
+      "id": "sn35.230-u001",
+      "en": "“Mendicants, suppose an angler was to cast a baited hook into a deep lake. Seeing the bait, a fish would swallow it. And so the fish that swallowed the hook would meet with tragedy and disaster, and the angler can do what he wants with it. In the same way, there are these six hooks in the world that mean tragedy and slaughter for living creatures. What six?",
+      "zh": "「比丘們！猶如漁夫如果往深湖中投入有餌的釣鉤，如果有某隻覓食的魚上釣鉤，比丘們！那隻這樣上漁夫釣鉤、遭遇不幸、遭遇災厄的魚被漁夫為所欲為。同樣的，比丘們！在世間中，對不幸的眾生、殺戮的生物類有這六種釣鉤。哪六種呢？",
+      "enSegmentIds": [
+        "sn35.230:1.1",
+        "sn35.230:1.2",
+        "sn35.230:1.3",
+        "sn35.230:2.1",
+        "sn35.230:2.2"
+      ],
+      "zhParagraphIds": [
+        "sn35.230-zh-p001"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn35.230-u002",
+      "en": "There are sights known by the eye, which are likable, desirable, agreeable, pleasant, sensual, and arousing. If a mendicant approves, welcomes, and keeps clinging to them, they’re called a mendicant who has swallowed Māra’s hook. They’ve met with tragedy and disaster, and the Wicked One can do with them what he wants.",
+      "zh": "比丘們！有能被眼識知，令人滿意的、可愛的、合意的、有樂趣的、伴隨欲的、貪染的色，如果比丘歡喜、歡迎、持續固持，比丘們！則他被稱為上魔釣鉤、遭遇不幸、遭遇災厄、被波旬為所欲為的比丘。",
+      "enSegmentIds": [
+        "sn35.230:2.3",
+        "sn35.230:2.4",
+        "sn35.230:2.5"
+      ],
+      "zhParagraphIds": [
+        "sn35.230-zh-p002"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn35.230-u003",
+      "en": "There are sounds … smells … tastes … touches … ideas known by the mind, which are likable, desirable, agreeable, pleasant, sensual, and arousing. If a mendicant approves, welcomes, and keeps clinging to them, they’re called a mendicant who has swallowed Māra’s hook. They’ve met with tragedy and disaster, and the Wicked One can do with them what he wants.",
+      "zh": "……（中略）比丘們！有能被舌識知，……的味道……（中略）比丘們！有能被意識知，令人滿意的、可愛的、合意的、有樂趣的、伴隨欲的、貪染的法，如果比丘歡喜、歡迎、持續固持，比丘們！則他被稱為上魔釣鉤、遭遇不幸、遭遇災厄、被波旬為所欲為的比丘。",
+      "enSegmentIds": [
+        "sn35.230:2.6",
+        "sn35.230:3.1",
+        "sn35.230:3.2",
+        "sn35.230:3.3"
+      ],
+      "zhParagraphIds": [
+        "sn35.230-zh-p003"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn35.230-u004",
+      "en": "There are sights known by the eye, which are likable, desirable, agreeable, pleasant, sensual, and arousing. If a mendicant doesn’t approve, welcome, and keep clinging to them, they’re called a mendicant who hasn’t swallowed Māra’s hook. They’ve broken the hook, destroyed it. They haven’t met with tragedy and disaster, and the Wicked One cannot do with them what he wants.",
+      "zh": "而，比丘們！有能被眼識知，令人滿意的、可愛的、合意的、有樂趣的、伴隨欲的、貪染的色，如果比丘不歡喜、不歡迎、不持續固持，比丘們！則他被稱為不上魔釣鉤、破壞釣鉤、粉碎釣鉤、不遭遇不幸、不遭遇災厄、不被波旬為所欲為的比丘。",
+      "enSegmentIds": [
+        "sn35.230:4.1",
+        "sn35.230:4.2"
+      ],
+      "zhParagraphIds": [
+        "sn35.230-zh-p004"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn35.230-u005",
+      "en": "There are sounds … smells … tastes … touches … ideas known by the mind, which are likable, desirable, agreeable, pleasant, sensual, and arousing. If a mendicant doesn’t approve, welcome, and keep clinging to them, they’re called a mendicant who hasn’t swallowed Māra’s hook. They’ve broken the hook, destroyed it. They haven’t met with tragedy and disaster, and the Wicked One cannot do with them what he wants.”",
+      "zh": "……（中略）比丘們！有能被舌識知，……的味道……（中略）比丘們！有能被意識知，令人滿意的、可愛的、合意的、有樂趣的、伴隨欲的、貪染的法，如果比丘不歡喜、不歡迎、不持續固持，比丘們！則他被稱為不上魔釣鉤、破壞釣鉤、粉碎釣鉤、不遭遇不幸、不遭遇災厄、不被波旬為所欲為的比丘。」",
+      "enSegmentIds": [
+        "sn35.230:5.1",
+        "sn35.230:5.2",
+        "sn35.230:5.3",
+        "sn35.230:5.4"
+      ],
+      "zhParagraphIds": [
+        "sn35.230-zh-p005"
+      ],
+      "kind": "prose"
+    }
+  ],
+  "paratext": {
+    "englishHeaders": [
+      {
+        "id": "sn35.230:0.1",
+        "text": "Linked Discourses 35.230 "
+      },
+      {
+        "id": "sn35.230:0.2",
+        "text": "18. The Ocean "
+      },
+      {
+        "id": "sn35.230:0.3",
+        "text": "The Simile of the Angler "
+      }
+    ],
+    "colophons": []
+  },
+  "alignmentNotes": [
+    "兩譯省略不同感官項目，保留中略。"
+  ],
+  "licenses": {
+    "en": {
+      "spdx": "CC0-1.0",
+      "name": "CC0 1.0 Universal",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Bhikkhu Sujato"
+    },
+    "zh": {
+      "spdx": "CC-BY-NC-SA-4.0",
+      "name": "CC BY-NC-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+      "author": "莊春江"
+    },
+    "alignment": {
+      "spdx": "CC-BY-NC-SA-4.0",
+      "author": "SutraZen",
+      "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+    }
+  },
+  "sourceAudit": {
+    "artifactBase": "/workspace/artifacts/sutrazen-all-guides-bilingual",
+    "ownerGroup": "group-a",
+    "reports": [
+      {
+        "path": "group-a/fidelity-audit.json",
+        "sha256": "e1c24b9a3c51ff5c0cdc868bb2f3d315ef0280386ac06d70b5b578e109574c54",
+        "bytes": 17433
+      },
+      {
+        "path": "group-a/independent-fidelity-audit.json",
+        "sha256": "6cd1ba4d82536d68f669fecbad75bf8f36b1736896528c02cf2b40a8c7005d74",
+        "bytes": 8354
+      },
+      {
+        "path": "group-a/paratext-order-fix.json",
+        "sha256": "bf9dca5ef87996f9565e5908c0fd23c7e5fd6106e76d5011039dc9bc803b3977",
+        "bytes": 877
+      },
+      {
+        "path": "group-a/report.md",
+        "sha256": "3d128a313513149625e5eb75a84e319702da8a382283474ef37e45fe78070950",
+        "bytes": 9288
+      }
+    ],
+    "alignmentDataset": {
+      "path": "group-a/aligned-sn35.230.json",
+      "sha256": "4362b4d85ba56cab661154100e58dcfe77a38828807f53af5c1fb4bd3cbfd2f6"
+    }
+  },
+  "coverage": {
+    "importedDisplaySummary": {
+      "unitCount": 5,
+      "englishBodySegmentAssignments": 18,
+      "chineseBodyParagraphAssignments": 5,
+      "oneSidedUnits": [],
+      "supplementaryEnglishUnits": [],
+      "completeSourceSequenceDisplayWithoutUnicodeWhitespace": {
+        "en": {
+          "codePoints": 1517,
+          "sha256": "633900ea8da255c598656b6473eec5de8fb92a6ed250fba5c74e950a930e8e4c"
+        },
+        "zh": {
+          "codePoints": 560,
+          "sha256": "1dafb45750ad4a9700017db87bd11c4d19c842d972e2f11ea7b4e08659c354db"
+        }
+      },
+      "bodyDisplayWithoutUnicodeWhitespace": {
+        "en": {
+          "codePoints": 1517,
+          "sha256": "633900ea8da255c598656b6473eec5de8fb92a6ed250fba5c74e950a930e8e4c"
+        },
+        "zh": {
+          "codePoints": 560,
+          "sha256": "1dafb45750ad4a9700017db87bd11c4d19c842d972e2f11ea7b4e08659c354db"
+        }
+      },
+      "normalization": "HTML source markup to plain display text; br/j to line breaks; remove Unicode whitespace only for these summary hashes."
+    },
+    "sourceAudit": {
+      "artifactBase": "/workspace/artifacts/sutrazen-all-guides-bilingual",
+      "ownerGroup": "group-a",
+      "reports": [
+        {
+          "path": "group-a/fidelity-audit.json",
+          "sha256": "e1c24b9a3c51ff5c0cdc868bb2f3d315ef0280386ac06d70b5b578e109574c54",
+          "bytes": 17433
+        },
+        {
+          "path": "group-a/independent-fidelity-audit.json",
+          "sha256": "6cd1ba4d82536d68f669fecbad75bf8f36b1736896528c02cf2b40a8c7005d74",
+          "bytes": 8354
+        },
+        {
+          "path": "group-a/paratext-order-fix.json",
+          "sha256": "bf9dca5ef87996f9565e5908c0fd23c7e5fd6106e76d5011039dc9bc803b3977",
+          "bytes": 877
+        },
+        {
+          "path": "group-a/report.md",
+          "sha256": "3d128a313513149625e5eb75a84e319702da8a382283474ef37e45fe78070950",
+          "bytes": 9288
+        }
+      ],
+      "alignmentDataset": {
+        "path": "group-a/aligned-sn35.230.json",
+        "sha256": "4362b4d85ba56cab661154100e58dcfe77a38828807f53af5c1fb4bd3cbfd2f6"
+      }
+    }
+  }
+}

@@ -1,0 +1,1857 @@
+{
+  "result": "pass",
+  "caseCount": 56,
+  "guides": 14,
+  "cases": [
+    {
+      "kind": "viewport",
+      "guide": "five-aggregates",
+      "viewport": "ipad-landscape",
+      "size": [
+        1180,
+        820
+      ],
+      "result": "pass",
+      "sourceEntries": 5,
+      "distinctReaders": 4,
+      "sourceChecks": [
+        {
+          "uid": "sn22.79",
+          "checkedRows": 42,
+          "allRows": 42,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn22.56",
+          "checkedRows": 30,
+          "allRows": 30,
+          "checkedOneSidedRows": 5,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn22.48",
+          "checkedRows": 10,
+          "allRows": 10,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn22.82",
+          "checkedRows": 58,
+          "allRows": 58,
+          "checkedOneSidedRows": 1,
+          "checkedSupplementRows": 0,
+          "colophons": 1
+        }
+      ],
+      "horizontalOverflow": false,
+      "scriptErrors": []
+    },
+    {
+      "kind": "viewport",
+      "guide": "five-aggregates",
+      "viewport": "iphone-portrait",
+      "size": [
+        390,
+        844
+      ],
+      "result": "pass",
+      "sourceEntries": 5,
+      "distinctReaders": 4,
+      "sourceChecks": [
+        {
+          "uid": "sn22.79",
+          "checkedRows": 3,
+          "allRows": 42,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn22.56",
+          "checkedRows": 3,
+          "allRows": 30,
+          "checkedOneSidedRows": 1,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn22.48",
+          "checkedRows": 3,
+          "allRows": 10,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn22.82",
+          "checkedRows": 3,
+          "allRows": 58,
+          "checkedOneSidedRows": 1,
+          "checkedSupplementRows": 0,
+          "colophons": 1
+        }
+      ],
+      "horizontalOverflow": false,
+      "scriptErrors": []
+    },
+    {
+      "kind": "javascript-disabled",
+      "guide": "five-aggregates",
+      "result": "pass",
+      "bothLanguagesStatic": true,
+      "enhancementToggleHidden": true
+    },
+    {
+      "kind": "offline-after-load",
+      "guide": "five-aggregates",
+      "result": "pass",
+      "noRuntimeTextFetching": true
+    },
+    {
+      "kind": "viewport",
+      "guide": "six-senses",
+      "viewport": "ipad-landscape",
+      "size": [
+        1180,
+        820
+      ],
+      "result": "pass",
+      "sourceEntries": 7,
+      "distinctReaders": 7,
+      "sourceChecks": [
+        {
+          "uid": "sn22.56",
+          "checkedRows": 30,
+          "allRows": 30,
+          "checkedOneSidedRows": 5,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "mn148",
+          "checkedRows": 36,
+          "allRows": 36,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 1
+        },
+        {
+          "uid": "sn35.232",
+          "checkedRows": 16,
+          "allRows": 16,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn35.230",
+          "checkedRows": 5,
+          "allRows": 5,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn22.91",
+          "checkedRows": 6,
+          "allRows": 6,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn14.9",
+          "checkedRows": 8,
+          "allRows": 8,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "ud1.10",
+          "checkedRows": 20,
+          "allRows": 20,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 4
+        }
+      ],
+      "horizontalOverflow": false,
+      "scriptErrors": []
+    },
+    {
+      "kind": "viewport",
+      "guide": "six-senses",
+      "viewport": "iphone-portrait",
+      "size": [
+        390,
+        844
+      ],
+      "result": "pass",
+      "sourceEntries": 7,
+      "distinctReaders": 7,
+      "sourceChecks": [
+        {
+          "uid": "sn22.56",
+          "checkedRows": 3,
+          "allRows": 30,
+          "checkedOneSidedRows": 1,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "mn148",
+          "checkedRows": 3,
+          "allRows": 36,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 1
+        },
+        {
+          "uid": "sn35.232",
+          "checkedRows": 3,
+          "allRows": 16,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn35.230",
+          "checkedRows": 3,
+          "allRows": 5,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn22.91",
+          "checkedRows": 3,
+          "allRows": 6,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn14.9",
+          "checkedRows": 3,
+          "allRows": 8,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "ud1.10",
+          "checkedRows": 3,
+          "allRows": 20,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 4
+        }
+      ],
+      "horizontalOverflow": false,
+      "scriptErrors": []
+    },
+    {
+      "kind": "javascript-disabled",
+      "guide": "six-senses",
+      "result": "pass",
+      "bothLanguagesStatic": true,
+      "enhancementToggleHidden": true
+    },
+    {
+      "kind": "offline-after-load",
+      "guide": "six-senses",
+      "result": "pass",
+      "noRuntimeTextFetching": true
+    },
+    {
+      "kind": "viewport",
+      "guide": "twelve-links",
+      "viewport": "ipad-landscape",
+      "size": [
+        1180,
+        820
+      ],
+      "result": "pass",
+      "sourceEntries": 8,
+      "distinctReaders": 8,
+      "sourceChecks": [
+        {
+          "uid": "sn12.2",
+          "checkedRows": 18,
+          "allRows": 18,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn22.47",
+          "checkedRows": 7,
+          "allRows": 7,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn12.65",
+          "checkedRows": 28,
+          "allRows": 28,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn12.61",
+          "checkedRows": 8,
+          "allRows": 8,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn12.66",
+          "checkedRows": 37,
+          "allRows": 37,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn12.51",
+          "checkedRows": 44,
+          "allRows": 44,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn12.39",
+          "checkedRows": 4,
+          "allRows": 4,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn36.3",
+          "checkedRows": 8,
+          "allRows": 8,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        }
+      ],
+      "horizontalOverflow": false,
+      "scriptErrors": []
+    },
+    {
+      "kind": "viewport",
+      "guide": "twelve-links",
+      "viewport": "iphone-portrait",
+      "size": [
+        390,
+        844
+      ],
+      "result": "pass",
+      "sourceEntries": 8,
+      "distinctReaders": 8,
+      "sourceChecks": [
+        {
+          "uid": "sn12.2",
+          "checkedRows": 3,
+          "allRows": 18,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn22.47",
+          "checkedRows": 3,
+          "allRows": 7,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn12.65",
+          "checkedRows": 3,
+          "allRows": 28,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn12.61",
+          "checkedRows": 3,
+          "allRows": 8,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn12.66",
+          "checkedRows": 3,
+          "allRows": 37,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn12.51",
+          "checkedRows": 3,
+          "allRows": 44,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn12.39",
+          "checkedRows": 3,
+          "allRows": 4,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn36.3",
+          "checkedRows": 3,
+          "allRows": 8,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        }
+      ],
+      "horizontalOverflow": false,
+      "scriptErrors": []
+    },
+    {
+      "kind": "javascript-disabled",
+      "guide": "twelve-links",
+      "result": "pass",
+      "bothLanguagesStatic": true,
+      "enhancementToggleHidden": true
+    },
+    {
+      "kind": "offline-after-load",
+      "guide": "twelve-links",
+      "result": "pass",
+      "noRuntimeTextFetching": true
+    },
+    {
+      "kind": "viewport",
+      "guide": "eightfold-path",
+      "viewport": "ipad-landscape",
+      "size": [
+        1180,
+        820
+      ],
+      "result": "pass",
+      "sourceEntries": 9,
+      "distinctReaders": 9,
+      "sourceChecks": [
+        {
+          "uid": "sn45.21",
+          "checkedRows": 3,
+          "allRows": 3,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "an10.176",
+          "checkedRows": 53,
+          "allRows": 53,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn35.235",
+          "checkedRows": 21,
+          "allRows": 21,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn45.1",
+          "checkedRows": 9,
+          "allRows": 9,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn45.34",
+          "checkedRows": 4,
+          "allRows": 4,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "an3.65",
+          "checkedRows": 53,
+          "allRows": 53,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "an11.1",
+          "checkedRows": 24,
+          "allRows": 24,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "mn117",
+          "checkedRows": 46,
+          "allRows": 46,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 1
+        },
+        {
+          "uid": "mn22",
+          "checkedRows": 100,
+          "allRows": 100,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 1
+        }
+      ],
+      "horizontalOverflow": false,
+      "scriptErrors": []
+    },
+    {
+      "kind": "viewport",
+      "guide": "eightfold-path",
+      "viewport": "iphone-portrait",
+      "size": [
+        390,
+        844
+      ],
+      "result": "pass",
+      "sourceEntries": 9,
+      "distinctReaders": 9,
+      "sourceChecks": [
+        {
+          "uid": "sn45.21",
+          "checkedRows": 3,
+          "allRows": 3,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "an10.176",
+          "checkedRows": 3,
+          "allRows": 53,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn35.235",
+          "checkedRows": 3,
+          "allRows": 21,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn45.1",
+          "checkedRows": 3,
+          "allRows": 9,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn45.34",
+          "checkedRows": 3,
+          "allRows": 4,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "an3.65",
+          "checkedRows": 3,
+          "allRows": 53,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "an11.1",
+          "checkedRows": 3,
+          "allRows": 24,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "mn117",
+          "checkedRows": 3,
+          "allRows": 46,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 1
+        },
+        {
+          "uid": "mn22",
+          "checkedRows": 3,
+          "allRows": 100,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 1
+        }
+      ],
+      "horizontalOverflow": false,
+      "scriptErrors": []
+    },
+    {
+      "kind": "javascript-disabled",
+      "guide": "eightfold-path",
+      "result": "pass",
+      "bothLanguagesStatic": true,
+      "enhancementToggleHidden": true
+    },
+    {
+      "kind": "offline-after-load",
+      "guide": "eightfold-path",
+      "result": "pass",
+      "noRuntimeTextFetching": true
+    },
+    {
+      "kind": "viewport",
+      "guide": "four-fruits-ten-fetters",
+      "viewport": "ipad-landscape",
+      "size": [
+        1180,
+        820
+      ],
+      "result": "pass",
+      "sourceEntries": 9,
+      "distinctReaders": 9,
+      "sourceChecks": [
+        {
+          "uid": "an4.88",
+          "checkedRows": 6,
+          "allRows": 6,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn38.16",
+          "checkedRows": 8,
+          "allRows": 8,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 3
+        },
+        {
+          "uid": "dn33",
+          "checkedRows": 372,
+          "allRows": 372,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 5
+        },
+        {
+          "uid": "dn27",
+          "checkedRows": 52,
+          "allRows": 52,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 1
+        },
+        {
+          "uid": "sn22.99",
+          "checkedRows": 9,
+          "allRows": 9,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn46.55",
+          "checkedRows": 28,
+          "allRows": 28,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn22.105",
+          "checkedRows": 6,
+          "allRows": 6,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn12.35",
+          "checkedRows": 24,
+          "allRows": 24,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "an3.65",
+          "checkedRows": 53,
+          "allRows": 53,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        }
+      ],
+      "horizontalOverflow": false,
+      "scriptErrors": []
+    },
+    {
+      "kind": "viewport",
+      "guide": "four-fruits-ten-fetters",
+      "viewport": "iphone-portrait",
+      "size": [
+        390,
+        844
+      ],
+      "result": "pass",
+      "sourceEntries": 9,
+      "distinctReaders": 9,
+      "sourceChecks": [
+        {
+          "uid": "an4.88",
+          "checkedRows": 3,
+          "allRows": 6,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn38.16",
+          "checkedRows": 3,
+          "allRows": 8,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 3
+        },
+        {
+          "uid": "dn33",
+          "checkedRows": 3,
+          "allRows": 372,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 5
+        },
+        {
+          "uid": "dn27",
+          "checkedRows": 3,
+          "allRows": 52,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 1
+        },
+        {
+          "uid": "sn22.99",
+          "checkedRows": 3,
+          "allRows": 9,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn46.55",
+          "checkedRows": 3,
+          "allRows": 28,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn22.105",
+          "checkedRows": 3,
+          "allRows": 6,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn12.35",
+          "checkedRows": 3,
+          "allRows": 24,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "an3.65",
+          "checkedRows": 3,
+          "allRows": 53,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        }
+      ],
+      "horizontalOverflow": false,
+      "scriptErrors": []
+    },
+    {
+      "kind": "javascript-disabled",
+      "guide": "four-fruits-ten-fetters",
+      "result": "pass",
+      "bothLanguagesStatic": true,
+      "enhancementToggleHidden": true
+    },
+    {
+      "kind": "offline-after-load",
+      "guide": "four-fruits-ten-fetters",
+      "result": "pass",
+      "noRuntimeTextFetching": true
+    },
+    {
+      "kind": "viewport",
+      "guide": "four-purities-six-recollections",
+      "viewport": "ipad-landscape",
+      "size": [
+        1180,
+        820
+      ],
+      "result": "pass",
+      "sourceEntries": 2,
+      "distinctReaders": 2,
+      "sourceChecks": [
+        {
+          "uid": "sn55.1",
+          "checkedRows": 10,
+          "allRows": 10,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn55.5",
+          "checkedRows": 10,
+          "allRows": 10,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        }
+      ],
+      "horizontalOverflow": false,
+      "scriptErrors": []
+    },
+    {
+      "kind": "viewport",
+      "guide": "four-purities-six-recollections",
+      "viewport": "iphone-portrait",
+      "size": [
+        390,
+        844
+      ],
+      "result": "pass",
+      "sourceEntries": 2,
+      "distinctReaders": 2,
+      "sourceChecks": [
+        {
+          "uid": "sn55.1",
+          "checkedRows": 3,
+          "allRows": 10,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn55.5",
+          "checkedRows": 3,
+          "allRows": 10,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        }
+      ],
+      "horizontalOverflow": false,
+      "scriptErrors": []
+    },
+    {
+      "kind": "javascript-disabled",
+      "guide": "four-purities-six-recollections",
+      "result": "pass",
+      "bothLanguagesStatic": true,
+      "enhancementToggleHidden": true
+    },
+    {
+      "kind": "offline-after-load",
+      "guide": "four-purities-six-recollections",
+      "result": "pass",
+      "noRuntimeTextFetching": true
+    },
+    {
+      "kind": "viewport",
+      "guide": "right-effort",
+      "viewport": "ipad-landscape",
+      "size": [
+        1180,
+        820
+      ],
+      "result": "pass",
+      "sourceEntries": 6,
+      "distinctReaders": 5,
+      "sourceChecks": [
+        {
+          "uid": "sn49.1-12",
+          "checkedRows": 6,
+          "allRows": 6,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 2
+        },
+        {
+          "uid": "an4.14",
+          "checkedRows": 7,
+          "allRows": 7,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn49.23-34",
+          "checkedRows": 2,
+          "allRows": 2,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 2
+        },
+        {
+          "uid": "an10.53",
+          "checkedRows": 8,
+          "allRows": 8,
+          "checkedOneSidedRows": 1,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "an6.55",
+          "checkedRows": 40,
+          "allRows": 40,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        }
+      ],
+      "horizontalOverflow": false,
+      "scriptErrors": []
+    },
+    {
+      "kind": "viewport",
+      "guide": "right-effort",
+      "viewport": "iphone-portrait",
+      "size": [
+        390,
+        844
+      ],
+      "result": "pass",
+      "sourceEntries": 6,
+      "distinctReaders": 5,
+      "sourceChecks": [
+        {
+          "uid": "sn49.1-12",
+          "checkedRows": 3,
+          "allRows": 6,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 2
+        },
+        {
+          "uid": "an4.14",
+          "checkedRows": 3,
+          "allRows": 7,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn49.23-34",
+          "checkedRows": 2,
+          "allRows": 2,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 2
+        },
+        {
+          "uid": "an10.53",
+          "checkedRows": 3,
+          "allRows": 8,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "an6.55",
+          "checkedRows": 3,
+          "allRows": 40,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        }
+      ],
+      "horizontalOverflow": false,
+      "scriptErrors": []
+    },
+    {
+      "kind": "javascript-disabled",
+      "guide": "right-effort",
+      "result": "pass",
+      "bothLanguagesStatic": true,
+      "enhancementToggleHidden": true
+    },
+    {
+      "kind": "offline-after-load",
+      "guide": "right-effort",
+      "result": "pass",
+      "noRuntimeTextFetching": true
+    },
+    {
+      "kind": "viewport",
+      "guide": "anapana",
+      "viewport": "ipad-landscape",
+      "size": [
+        1180,
+        820
+      ],
+      "result": "pass",
+      "sourceEntries": 4,
+      "distinctReaders": 3,
+      "sourceChecks": [
+        {
+          "uid": "mn118",
+          "checkedRows": 60,
+          "allRows": 60,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 1
+        },
+        {
+          "uid": "an5.98",
+          "checkedRows": 7,
+          "allRows": 7,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "an4.170",
+          "checkedRows": 12,
+          "allRows": 12,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 2
+        }
+      ],
+      "horizontalOverflow": false,
+      "scriptErrors": []
+    },
+    {
+      "kind": "viewport",
+      "guide": "anapana",
+      "viewport": "iphone-portrait",
+      "size": [
+        390,
+        844
+      ],
+      "result": "pass",
+      "sourceEntries": 4,
+      "distinctReaders": 3,
+      "sourceChecks": [
+        {
+          "uid": "mn118",
+          "checkedRows": 3,
+          "allRows": 60,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 1
+        },
+        {
+          "uid": "an5.98",
+          "checkedRows": 3,
+          "allRows": 7,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "an4.170",
+          "checkedRows": 3,
+          "allRows": 12,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 2
+        }
+      ],
+      "horizontalOverflow": false,
+      "scriptErrors": []
+    },
+    {
+      "kind": "javascript-disabled",
+      "guide": "anapana",
+      "result": "pass",
+      "bothLanguagesStatic": true,
+      "enhancementToggleHidden": true
+    },
+    {
+      "kind": "offline-after-load",
+      "guide": "anapana",
+      "result": "pass",
+      "noRuntimeTextFetching": true
+    },
+    {
+      "kind": "viewport",
+      "guide": "iddhipada",
+      "viewport": "ipad-landscape",
+      "size": [
+        1180,
+        820
+      ],
+      "result": "pass",
+      "sourceEntries": 5,
+      "distinctReaders": 5,
+      "sourceChecks": [
+        {
+          "uid": "sn51.22",
+          "checkedRows": 12,
+          "allRows": 12,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn51.13",
+          "checkedRows": 12,
+          "allRows": 12,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn51.20",
+          "checkedRows": 21,
+          "allRows": 21,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 2
+        },
+        {
+          "uid": "sn51.11",
+          "checkedRows": 11,
+          "allRows": 11,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn51.15",
+          "checkedRows": 22,
+          "allRows": 22,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        }
+      ],
+      "horizontalOverflow": false,
+      "scriptErrors": []
+    },
+    {
+      "kind": "viewport",
+      "guide": "iddhipada",
+      "viewport": "iphone-portrait",
+      "size": [
+        390,
+        844
+      ],
+      "result": "pass",
+      "sourceEntries": 5,
+      "distinctReaders": 5,
+      "sourceChecks": [
+        {
+          "uid": "sn51.22",
+          "checkedRows": 3,
+          "allRows": 12,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn51.13",
+          "checkedRows": 3,
+          "allRows": 12,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn51.20",
+          "checkedRows": 3,
+          "allRows": 21,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 2
+        },
+        {
+          "uid": "sn51.11",
+          "checkedRows": 3,
+          "allRows": 11,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn51.15",
+          "checkedRows": 3,
+          "allRows": 22,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        }
+      ],
+      "horizontalOverflow": false,
+      "scriptErrors": []
+    },
+    {
+      "kind": "javascript-disabled",
+      "guide": "iddhipada",
+      "result": "pass",
+      "bothLanguagesStatic": true,
+      "enhancementToggleHidden": true
+    },
+    {
+      "kind": "offline-after-load",
+      "guide": "iddhipada",
+      "result": "pass",
+      "noRuntimeTextFetching": true
+    },
+    {
+      "kind": "viewport",
+      "guide": "four-jhanas",
+      "viewport": "ipad-landscape",
+      "size": [
+        1180,
+        820
+      ],
+      "result": "pass",
+      "sourceEntries": 2,
+      "distinctReaders": 2,
+      "sourceChecks": [
+        {
+          "uid": "dn2",
+          "checkedRows": 144,
+          "allRows": 144,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 6
+        },
+        {
+          "uid": "sn36.31",
+          "checkedRows": 13,
+          "allRows": 13,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 4
+        }
+      ],
+      "horizontalOverflow": false,
+      "scriptErrors": []
+    },
+    {
+      "kind": "viewport",
+      "guide": "four-jhanas",
+      "viewport": "iphone-portrait",
+      "size": [
+        390,
+        844
+      ],
+      "result": "pass",
+      "sourceEntries": 2,
+      "distinctReaders": 2,
+      "sourceChecks": [
+        {
+          "uid": "dn2",
+          "checkedRows": 3,
+          "allRows": 144,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 6
+        },
+        {
+          "uid": "sn36.31",
+          "checkedRows": 3,
+          "allRows": 13,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 4
+        }
+      ],
+      "horizontalOverflow": false,
+      "scriptErrors": []
+    },
+    {
+      "kind": "javascript-disabled",
+      "guide": "four-jhanas",
+      "result": "pass",
+      "bothLanguagesStatic": true,
+      "enhancementToggleHidden": true
+    },
+    {
+      "kind": "offline-after-load",
+      "guide": "four-jhanas",
+      "result": "pass",
+      "noRuntimeTextFetching": true
+    },
+    {
+      "kind": "viewport",
+      "guide": "five-roots-powers",
+      "viewport": "ipad-landscape",
+      "size": [
+        1180,
+        820
+      ],
+      "result": "pass",
+      "sourceEntries": 5,
+      "distinctReaders": 5,
+      "sourceChecks": [
+        {
+          "uid": "sn48.43",
+          "checkedRows": 11,
+          "allRows": 11,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn48.8",
+          "checkedRows": 7,
+          "allRows": 7,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn48.10",
+          "checkedRows": 12,
+          "allRows": 12,
+          "checkedOneSidedRows": 1,
+          "checkedSupplementRows": 0,
+          "colophons": 1
+        },
+        {
+          "uid": "an5.15",
+          "checkedRows": 7,
+          "allRows": 7,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn48.52",
+          "checkedRows": 7,
+          "allRows": 7,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        }
+      ],
+      "horizontalOverflow": false,
+      "scriptErrors": []
+    },
+    {
+      "kind": "viewport",
+      "guide": "five-roots-powers",
+      "viewport": "iphone-portrait",
+      "size": [
+        390,
+        844
+      ],
+      "result": "pass",
+      "sourceEntries": 5,
+      "distinctReaders": 5,
+      "sourceChecks": [
+        {
+          "uid": "sn48.43",
+          "checkedRows": 3,
+          "allRows": 11,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn48.8",
+          "checkedRows": 3,
+          "allRows": 7,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn48.10",
+          "checkedRows": 3,
+          "allRows": 12,
+          "checkedOneSidedRows": 1,
+          "checkedSupplementRows": 0,
+          "colophons": 1
+        },
+        {
+          "uid": "an5.15",
+          "checkedRows": 3,
+          "allRows": 7,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn48.52",
+          "checkedRows": 3,
+          "allRows": 7,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        }
+      ],
+      "horizontalOverflow": false,
+      "scriptErrors": []
+    },
+    {
+      "kind": "javascript-disabled",
+      "guide": "five-roots-powers",
+      "result": "pass",
+      "bothLanguagesStatic": true,
+      "enhancementToggleHidden": true
+    },
+    {
+      "kind": "offline-after-load",
+      "guide": "five-roots-powers",
+      "result": "pass",
+      "noRuntimeTextFetching": true
+    },
+    {
+      "kind": "viewport",
+      "guide": "four-truths",
+      "viewport": "ipad-landscape",
+      "size": [
+        1180,
+        820
+      ],
+      "result": "pass",
+      "sourceEntries": 4,
+      "distinctReaders": 3,
+      "sourceChecks": [
+        {
+          "uid": "sn56.21",
+          "checkedRows": 7,
+          "allRows": 7,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "mn28",
+          "checkedRows": 29,
+          "allRows": 29,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 1
+        },
+        {
+          "uid": "sn56.11",
+          "checkedRows": 34,
+          "allRows": 34,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        }
+      ],
+      "horizontalOverflow": false,
+      "scriptErrors": []
+    },
+    {
+      "kind": "viewport",
+      "guide": "four-truths",
+      "viewport": "iphone-portrait",
+      "size": [
+        390,
+        844
+      ],
+      "result": "pass",
+      "sourceEntries": 4,
+      "distinctReaders": 3,
+      "sourceChecks": [
+        {
+          "uid": "sn56.21",
+          "checkedRows": 3,
+          "allRows": 7,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "mn28",
+          "checkedRows": 3,
+          "allRows": 29,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 1
+        },
+        {
+          "uid": "sn56.11",
+          "checkedRows": 3,
+          "allRows": 34,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        }
+      ],
+      "horizontalOverflow": false,
+      "scriptErrors": []
+    },
+    {
+      "kind": "javascript-disabled",
+      "guide": "four-truths",
+      "result": "pass",
+      "bothLanguagesStatic": true,
+      "enhancementToggleHidden": true
+    },
+    {
+      "kind": "offline-after-load",
+      "guide": "four-truths",
+      "result": "pass",
+      "noRuntimeTextFetching": true
+    },
+    {
+      "kind": "viewport",
+      "guide": "mindfulness",
+      "viewport": "ipad-landscape",
+      "size": [
+        1180,
+        820
+      ],
+      "result": "pass",
+      "sourceEntries": 7,
+      "distinctReaders": 6,
+      "sourceChecks": [
+        {
+          "uid": "mn10",
+          "checkedRows": 59,
+          "allRows": 59,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 32,
+          "colophons": 18
+        },
+        {
+          "uid": "sn47.4",
+          "checkedRows": 7,
+          "allRows": 7,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "an4.49",
+          "checkedRows": 6,
+          "allRows": 6,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn12.61",
+          "checkedRows": 8,
+          "allRows": 8,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn22.90",
+          "checkedRows": 21,
+          "allRows": 21,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "mn19",
+          "checkedRows": 20,
+          "allRows": 20,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 1
+        }
+      ],
+      "horizontalOverflow": false,
+      "scriptErrors": []
+    },
+    {
+      "kind": "viewport",
+      "guide": "mindfulness",
+      "viewport": "iphone-portrait",
+      "size": [
+        390,
+        844
+      ],
+      "result": "pass",
+      "sourceEntries": 7,
+      "distinctReaders": 6,
+      "sourceChecks": [
+        {
+          "uid": "mn10",
+          "checkedRows": 3,
+          "allRows": 59,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 1,
+          "colophons": 18
+        },
+        {
+          "uid": "sn47.4",
+          "checkedRows": 3,
+          "allRows": 7,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "an4.49",
+          "checkedRows": 3,
+          "allRows": 6,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn12.61",
+          "checkedRows": 3,
+          "allRows": 8,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn22.90",
+          "checkedRows": 3,
+          "allRows": 21,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "mn19",
+          "checkedRows": 3,
+          "allRows": 20,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 1
+        }
+      ],
+      "horizontalOverflow": false,
+      "scriptErrors": []
+    },
+    {
+      "kind": "javascript-disabled",
+      "guide": "mindfulness",
+      "result": "pass",
+      "bothLanguagesStatic": true,
+      "enhancementToggleHidden": true
+    },
+    {
+      "kind": "offline-after-load",
+      "guide": "mindfulness",
+      "result": "pass",
+      "noRuntimeTextFetching": true
+    },
+    {
+      "kind": "viewport",
+      "guide": "seven-factors",
+      "viewport": "ipad-landscape",
+      "size": [
+        1180,
+        820
+      ],
+      "result": "pass",
+      "sourceEntries": 5,
+      "distinctReaders": 5,
+      "sourceChecks": [
+        {
+          "uid": "sn46.52",
+          "checkedRows": 26,
+          "allRows": 26,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn46.53",
+          "checkedRows": 17,
+          "allRows": 17,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn46.51",
+          "checkedRows": 26,
+          "allRows": 26,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn54.13",
+          "checkedRows": 27,
+          "allRows": 27,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "mn10",
+          "checkedRows": 59,
+          "allRows": 59,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 32,
+          "colophons": 18
+        }
+      ],
+      "horizontalOverflow": false,
+      "scriptErrors": []
+    },
+    {
+      "kind": "viewport",
+      "guide": "seven-factors",
+      "viewport": "iphone-portrait",
+      "size": [
+        390,
+        844
+      ],
+      "result": "pass",
+      "sourceEntries": 5,
+      "distinctReaders": 5,
+      "sourceChecks": [
+        {
+          "uid": "sn46.52",
+          "checkedRows": 3,
+          "allRows": 26,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn46.53",
+          "checkedRows": 3,
+          "allRows": 17,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn46.51",
+          "checkedRows": 3,
+          "allRows": 26,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "sn54.13",
+          "checkedRows": 3,
+          "allRows": 27,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 0,
+          "colophons": 0
+        },
+        {
+          "uid": "mn10",
+          "checkedRows": 3,
+          "allRows": 59,
+          "checkedOneSidedRows": 0,
+          "checkedSupplementRows": 1,
+          "colophons": 18
+        }
+      ],
+      "horizontalOverflow": false,
+      "scriptErrors": []
+    },
+    {
+      "kind": "javascript-disabled",
+      "guide": "seven-factors",
+      "result": "pass",
+      "bothLanguagesStatic": true,
+      "enhancementToggleHidden": true
+    },
+    {
+      "kind": "offline-after-load",
+      "guide": "seven-factors",
+      "result": "pass",
+      "noRuntimeTextFetching": true
+    }
+  ],
+  "initialRun": {
+    "report": "browser-qa/initial-report.json",
+    "passed": 54,
+    "failed": 2,
+    "failureReason": "Oracle treated null en as bilingual fields and missed MN28 lang/text title. Investigation also identified 18 MN10 titles omitted by shared renderer; those 2 guides were superseded by targeted rerun."
+  },
+  "repair": {
+    "sourceTextAndIdsUnchanged": true,
+    "rendererAcceptsLangTextWithNullEn": true,
+    "mn10TitlesRestored": 18,
+    "mn10TitleOrderSourceVerified": "mn10-colophon-order-fix.json",
+    "targetedGuides": [
+      "four-truths",
+      "mindfulness",
+      "seven-factors"
+    ],
+    "targetedCasesPassed": 12,
+    "targetedReport": "browser-qa-fixed/report.json",
+    "independentParentSamplesVerified": [
+      37,
+      71,
+      72
+    ]
+  },
+  "sourceStableWithinEachRun": true,
+  "sourceChangesBetweenRuns": [
+    "mindfulness/index.html",
+    "scripts/guide_bilingual.py",
+    "scripture-bilingual/data/mn10.json",
+    "scripture-bilingual/guide-map.json",
+    "seven-factors/index.html"
+  ],
+  "visualReview": {
+    "actualFilesInspected": [
+      "/workspace/artifacts/sutrazen-all-guides-bilingual/browser-qa-fixed/mindfulness-iphone-portrait-bilingual.png",
+      "/workspace/artifacts/sutrazen-all-guides-bilingual/browser-qa-fixed/mindfulness-ipad-landscape-english-only.png",
+      "/workspace/artifacts/sutrazen-all-guides-bilingual/browser-qa/twelve-links-ipad-landscape-bilingual.png",
+      "/workspace/artifacts/sutrazen-all-guides-bilingual/browser-qa/four-fruits-ten-fetters-iphone-portrait-bilingual.png",
+      "/workspace/artifacts/sutrazen-all-guides-bilingual/browser-qa-fixed/four-truths-ipad-landscape-bilingual.png",
+      "/workspace/artifacts/sutrazen-all-guides-bilingual/browser-qa-fixed/four-truths-iphone-portrait-english-only.png",
+      "/workspace/artifacts/sutrazen-all-guides-bilingual/browser-qa/twelve-links-iphone-portrait-bilingual.png",
+      "/workspace/artifacts/sutrazen-all-guides-bilingual/browser-qa/four-fruits-ten-fetters-ipad-landscape-bilingual.png"
+    ],
+    "finding": "Readable single-column translations, visible English-only toggle and source/rights attribution; no document horizontal overflow on tested viewports."
+  },
+  "limitations": [
+    "Chromium emulation, not physical iPad/iPhone Safari",
+    "Local HTTP; does not establish normal public TLS interaction",
+    "No installed PWA or service-worker offline claim; only loaded documents tested offline"
+  ],
+  "browserClosed": true,
+  "completedAtUtc": "2026-12-03T01:44:16Z"
+}

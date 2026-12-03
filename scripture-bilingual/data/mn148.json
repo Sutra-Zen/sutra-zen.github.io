@@ -1,0 +1,811 @@
+{
+  "id": "mn148",
+  "titleZh": "六個六經",
+  "titleEn": "Six By Six",
+  "authors": {
+    "en": "Bhikkhu Sujato",
+    "zh": "莊春江"
+  },
+  "sources": {
+    "en": {
+      "uid": "mn148",
+      "language": "en",
+      "file": "sources/mn148-sujato.json",
+      "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/mn/mn148_translation-en-sujato.json",
+      "repository": "https://github.com/suttacentral/bilara-data",
+      "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+      "path": "translation/en/sujato/sutta/mn/mn148_translation-en-sujato.json",
+      "bytes": 18221,
+      "sha256": "a91b0e1663a968db5496ee4b1d4b3886d30c36501972031a45ba72ee12d5c0fd",
+      "retrievedUtc": "2026-12-03T00:53:54.240648+00:00",
+      "author": "Bhikkhu Sujato",
+      "license": "CC0-1.0",
+      "displayUrl": "https://suttacentral.net/mn148/en/sujato"
+    },
+    "zh": {
+      "uid": "mn148",
+      "language": "zh",
+      "file": "sources/mn148-zhuang.html",
+      "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/mn/mn148.html",
+      "repository": "https://github.com/suttacentral/sc-data",
+      "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+      "path": "html_text/zh/pli/sutta/mn/mn148.html",
+      "bytes": 14757,
+      "sha256": "506c33c93a1a2308c10f930d3ed579583091a3d86175ea79f2746c8d7123f141",
+      "retrievedUtc": "2026-12-03T00:53:54.228656+00:00",
+      "author": "莊春江",
+      "license": "CC-BY-NC-SA-4.0",
+      "displayUrl": "https://suttacentral.net/mn148/zh/zhuang",
+      "sourceFooter": [
+        "莊春江譯。",
+        "Retrieved from http://agama.buddhason.org/",
+        "Prepared for SuttaCentral by Bhikkhu Sujato."
+      ]
+    }
+  },
+  "idPolicy": "Unit IDs and zhParagraphIds are local stable artifact IDs; enSegmentIds are original Bilara keys.",
+  "rendering": {
+    "format": "plain-text",
+    "order": [
+      "en",
+      "zh"
+    ],
+    "paragraphBreak": "\n\n",
+    "verseLineBreak": "\n"
+  },
+  "units": [
+    {
+      "id": "mn148-u001",
+      "en": "So I have heard.",
+      "zh": "我聽到這樣：",
+      "enSegmentIds": [
+        "mn148:1.1"
+      ],
+      "zhParagraphIds": [
+        "mn148-zh-p001"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "mn148-u002",
+      "en": "At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery.",
+      "zh": "有一次，世尊住在舍衛城祇樹林給孤獨園。",
+      "enSegmentIds": [
+        "mn148:1.2"
+      ],
+      "zhParagraphIds": [
+        "mn148-zh-p002"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "mn148-u003",
+      "en": "There the Buddha addressed the mendicants, “Mendicants!”",
+      "zh": "在那裡，世尊召喚比丘們：「比丘們！」",
+      "enSegmentIds": [
+        "mn148:1.3",
+        "mn148:1.4"
+      ],
+      "zhParagraphIds": [
+        "mn148-zh-p003"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "mn148-u004",
+      "en": "“Venerable sir,” they replied.",
+      "zh": "「尊師！」那些比丘回答世尊。",
+      "enSegmentIds": [
+        "mn148:1.5"
+      ],
+      "zhParagraphIds": [
+        "mn148-zh-p004"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "mn148-u005",
+      "en": "The Buddha said this:",
+      "zh": "世尊這麼說：",
+      "enSegmentIds": [
+        "mn148:1.6"
+      ],
+      "zhParagraphIds": [
+        "mn148-zh-p005"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "mn148-u006",
+      "en": "“Mendicants, I shall teach you the Dhamma that’s good in the beginning, good in the middle, and good in the end, meaningful and well-phrased. And I shall reveal a spiritual practice that’s entirely full and pure, namely, the six sets of six. Listen and apply your mind well, I will speak.”",
+      "zh": "「比丘們！我將為你們教導法：開頭是善、中間是善、終結是善；意義正確、辭句正確的法，我要說明唯獨圓滿、遍清淨的梵行，即：六個六，你們要聽！你們要好好作意！我要說了。」",
+      "enSegmentIds": [
+        "mn148:2.1",
+        "mn148:2.2",
+        "mn148:2.3"
+      ],
+      "zhParagraphIds": [
+        "mn148-zh-p006"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "mn148-u007",
+      "en": "“Yes, sir,” they replied.",
+      "zh": "「是的，大德！」那些比丘回答世尊。",
+      "enSegmentIds": [
+        "mn148:2.4"
+      ],
+      "zhParagraphIds": [
+        "mn148-zh-p007"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "mn148-u008",
+      "en": "The Buddha said this:",
+      "zh": "世尊這麼說：",
+      "enSegmentIds": [
+        "mn148:2.5"
+      ],
+      "zhParagraphIds": [
+        "mn148-zh-p008"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "mn148-u009",
+      "en": "“The six interior sense fields should be understood. The six exterior sense fields should be understood. The six classes of consciousness should be understood. The six classes of contact should be understood. The six classes of feeling should be understood. The six classes of craving should be understood.",
+      "zh": "「六內處應該體會，六外處應該體會，六識身應該體會，六觸身應該體會，六受身應該體會，六渴愛身應該體會。",
+      "enSegmentIds": [
+        "mn148:3.1"
+      ],
+      "zhParagraphIds": [
+        "mn148-zh-p009"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "mn148-u010",
+      "en": "‘The six interior sense fields should be understood.’ That’s what I said, but why did I say it? There are the sense fields of the eye, ear, nose, tongue, body, and mind. ‘The six interior sense fields should be understood.’ That’s what I said, and this is why I said it. This is the first set of six.",
+      "zh": "而，『六內處應該體會。』當它被像這樣說時，這是緣於什麼而說呢？有眼處、耳處、鼻處、舌處、身處、意處。『六內處應該體會。』當它被像這樣說時，這是緣於此而說，這是第一組六法。",
+      "enSegmentIds": [
+        "mn148:4.1",
+        "mn148:4.2",
+        "mn148:4.3",
+        "mn148:4.4",
+        "mn148:4.5",
+        "mn148:4.6"
+      ],
+      "zhParagraphIds": [
+        "mn148-zh-p010"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "mn148-u011",
+      "en": "‘The six exterior sense fields should be understood.’ That’s what I said, but why did I say it? There are the sense fields of sights, sounds, smells, tastes, touches, and ideas. ‘The six exterior sense fields should be understood.’ That’s what I said, and this is why I said it. This is the second set of six.",
+      "zh": "而，『六外處應該體會。』當它被像這樣說時，這是緣於什麼而說呢？有色處、聲處、氣味處、味道處、所觸處、法處。『六外處應該體會。』當它被像這樣說時，這是緣於此而說，這是第二組六法。",
+      "enSegmentIds": [
+        "mn148:5.1",
+        "mn148:5.2",
+        "mn148:5.3",
+        "mn148:5.4",
+        "mn148:5.5",
+        "mn148:5.6"
+      ],
+      "zhParagraphIds": [
+        "mn148-zh-p011"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "mn148-u012",
+      "en": "‘The six classes of consciousness should be understood.’ That’s what I said, but why did I say it? Eye consciousness arises dependent on the eye and sights. Ear consciousness arises dependent on the ear and sounds. Nose consciousness arises dependent on the nose and smells. Tongue consciousness arises dependent on the tongue and tastes. Body consciousness arises dependent on the body and touches. Mind consciousness arises dependent on the mind and ideas. ‘The six classes of consciousness should be understood.’ That’s what I said, and this is why I said it. This is the third set of six.",
+      "zh": "而，『六識身應該體會。』當它被像這樣說時，這是緣於什麼而說呢？緣眼與色生起眼識，緣耳與聲生起耳識，緣鼻與氣味生起鼻識，緣舌與味道生起舌識，緣身與所觸生起身識，緣意與法生起意識。『六識身應該體會。』當它被像這樣說時，這是緣於此而說，這是第三組六法。",
+      "enSegmentIds": [
+        "mn148:6.1",
+        "mn148:6.2",
+        "mn148:6.3",
+        "mn148:6.4",
+        "mn148:6.5",
+        "mn148:6.6",
+        "mn148:6.7",
+        "mn148:6.8",
+        "mn148:6.9",
+        "mn148:6.10",
+        "mn148:6.11"
+      ],
+      "zhParagraphIds": [
+        "mn148-zh-p012"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "mn148-u013",
+      "en": "‘The six classes of contact should be understood.’ That’s what I said, but why did I say it? Eye consciousness arises dependent on the eye and sights. The meeting of the three is contact. Ear consciousness arises dependent on the ear and sounds. The meeting of the three is contact. Nose consciousness arises dependent on the nose and smells. The meeting of the three is contact. Tongue consciousness arises dependent on the tongue and tastes. The meeting of the three is contact. Body consciousness arises dependent on the body and touches. The meeting of the three is contact. Mind consciousness arises dependent on the mind and ideas. The meeting of the three is contact. ‘The six classes of contact should be understood.’ That’s what I said, and this is why I said it. This is the fourth set of six.",
+      "zh": "而，『六觸身應該體會。』當它被像這樣說時，這是緣於什麼而說呢？緣眼與色生起眼識，三者的會合而有觸。緣耳與聲生起耳識，三者的會合而有觸。緣鼻與氣味生起鼻識，三者的會合而有觸。緣舌與味道生起舌識，三者的會合而有觸。緣身與所觸生起身識，三者的會合而有觸。緣意與法生起意識，三者的會合而有觸。『六觸身應該體會。』當它被像這樣說時，這是緣於此而說，這是第四組六法。",
+      "enSegmentIds": [
+        "mn148:7.1",
+        "mn148:7.2",
+        "mn148:7.3",
+        "mn148:7.4",
+        "mn148:7.5",
+        "mn148:7.6",
+        "mn148:7.7",
+        "mn148:7.8",
+        "mn148:7.9",
+        "mn148:7.10",
+        "mn148:7.11"
+      ],
+      "zhParagraphIds": [
+        "mn148-zh-p013"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "mn148-u014",
+      "en": "‘The six classes of feeling should be understood.’ That’s what I said, but why did I say it? Eye consciousness arises dependent on the eye and sights. The meeting of the three is contact. Contact is a requirement for feeling. Ear consciousness arises dependent on the ear and sounds. The meeting of the three is contact. Contact is a requirement for feeling. Nose consciousness arises dependent on the nose and smells. The meeting of the three is contact. Contact is a requirement for feeling. Tongue consciousness arises dependent on the tongue and tastes. The meeting of the three is contact. Contact is a requirement for feeling. Body consciousness arises dependent on the body and touches. The meeting of the three is contact. Contact is a requirement for feeling. Mind consciousness arises dependent on the mind and ideas. The meeting of the three is contact. Contact is a requirement for feeling. ‘The six classes of feeling should be understood.’ That’s what I said, and this is why I said it. This is the fifth set of six.",
+      "zh": "而，『六受身應該體會。』當它被像這樣說時，這是緣於什麼而說呢？緣眼與色生起眼識，三者的會合而有觸，以觸為緣而有受。緣耳與聲生起耳識，三者的會合而有觸，以觸為緣而有受。緣鼻與氣味生起鼻識，三者的會合而有觸，以觸為緣而有受。緣舌與味道生起舌識，三者的會合而有觸，以觸為緣而有受。緣身與所觸生起身識，三者的會合而有觸，以觸為緣而有受。緣意與法生起意識，三者的會合而有觸，以觸為緣而有受。『六受身應該體會。』當它被像這樣說時，這是緣於此而說，這是第五組六法。",
+      "enSegmentIds": [
+        "mn148:8.1",
+        "mn148:8.2",
+        "mn148:8.3",
+        "mn148:8.4",
+        "mn148:8.5",
+        "mn148:8.6",
+        "mn148:8.7",
+        "mn148:8.8",
+        "mn148:8.9",
+        "mn148:8.10",
+        "mn148:8.11"
+      ],
+      "zhParagraphIds": [
+        "mn148-zh-p014"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "mn148-u015",
+      "en": "‘The six classes of craving should be understood.’ That’s what I said, but why did I say it? Eye consciousness arises dependent on the eye and sights. The meeting of the three is contact. Contact is a requirement for feeling. Feeling is a requirement for craving. Ear consciousness … Nose consciousness … Tongue consciousness … Body consciousness … Mind consciousness arises dependent on the mind and ideas. The meeting of the three is contact. Contact is a requirement for feeling. Feeling is a requirement for craving. ‘The six classes of craving should be understood.’ That’s what I said, and this is why I said it. This is the sixth set of six.",
+      "zh": "而，『六渴愛身應該體會。』當它被像這樣說時，這是緣於什麼而說呢？緣眼與色生起眼識，三者的會合而有觸，以觸為緣而有受，以受為緣而有渴愛。緣耳與聲生起耳識，……（中略）緣鼻與氣味生起鼻識，……緣舌與味道生起舌識，……緣身與所觸生起身識，……緣意與法生起意識，三者的會合而有觸，以觸為緣而有受，以受為緣而有渴愛。『六渴愛身應該體會。』當它被像這樣說時，這是緣於此而說，這是第六組六法。",
+      "enSegmentIds": [
+        "mn148:9.1",
+        "mn148:9.2",
+        "mn148:9.3",
+        "mn148:9.4",
+        "mn148:9.5",
+        "mn148:9.6",
+        "mn148:9.7",
+        "mn148:9.8",
+        "mn148:9.9",
+        "mn148:9.10",
+        "mn148:9.11"
+      ],
+      "zhParagraphIds": [
+        "mn148-zh-p015"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "mn148-u016",
+      "en": "If anyone says, ‘the eye is self,’ that is not tenable. The arising and vanishing of the eye is evident, so it would follow that one’s self arises and vanishes. That’s why it’s not tenable to claim that the eye is self. So the eye is not self.",
+      "zh": "如果說：『眼是我。』那是不成立的。眼的生起與消散被了知，而如果其生起與消散被了知，就形成『我的真我生起、消失了。』因此，如果說：『眼是我。』那是不成立的。這樣，眼無我。",
+      "enSegmentIds": [
+        "mn148:10.1",
+        "mn148:10.2",
+        "mn148:10.3",
+        "mn148:10.4",
+        "mn148:10.5",
+        "mn148:10.6"
+      ],
+      "zhParagraphIds": [
+        "mn148-zh-p016"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "mn148-u017",
+      "en": "If anyone says, ‘sights are self,’ that is not tenable. The arising and vanishing of sights is evident, so it would follow that one’s self arises and vanishes. That’s why it’s not tenable to claim that sights are self. So the eye is not self and sights are not self.",
+      "zh": "如果說：『色是我。』那是不成立的。諸色的生起與消散被了知，而如果其生起與消散被了知，就形成『我的真我生起、消失了。』因此，如果說：『色是我。』那是不成立的。這樣，眼無我，色無我。",
+      "enSegmentIds": [
+        "mn148:10.7",
+        "mn148:10.8",
+        "mn148:10.9",
+        "mn148:10.10",
+        "mn148:10.11",
+        "mn148:10.12"
+      ],
+      "zhParagraphIds": [
+        "mn148-zh-p017"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "mn148-u018",
+      "en": "If anyone says, ‘eye consciousness is self,’ that is not tenable. The arising and vanishing of eye consciousness is evident, so it would follow that one’s self arises and vanishes. That’s why it’s not tenable to claim that eye consciousness is self. So the eye, sights, and eye consciousness are not self.",
+      "zh": "如果說：『眼識是我。』那是不成立的。眼識的生起與消散被了知，而如果其生起與消散被了知，就形成『我的真我生起、消失了。』因此，如果說：『眼識是我。』那是不成立的。這樣，眼無我，色無我，眼識無我。",
+      "enSegmentIds": [
+        "mn148:10.13",
+        "mn148:10.14",
+        "mn148:10.15",
+        "mn148:10.16",
+        "mn148:10.17",
+        "mn148:10.18"
+      ],
+      "zhParagraphIds": [
+        "mn148-zh-p018"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "mn148-u019",
+      "en": "If anyone says, ‘eye contact is self,’ that is not tenable. The arising and vanishing of eye contact is evident, so it would follow that one’s self arises and vanishes. That’s why it’s not tenable to claim that eye contact is self. So the eye, sights, eye consciousness, and eye contact are not self.",
+      "zh": "如果說：『眼觸是我。』那是不成立的。眼觸的生起與消散被了知，而如果其生起與消散被了知，就形成『我的真我生起、消失了。』因此，如果說：『眼觸是我。』那是不成立的。這樣，眼無我，色無我，眼識無我，眼觸無我。",
+      "enSegmentIds": [
+        "mn148:10.19",
+        "mn148:10.20",
+        "mn148:10.21",
+        "mn148:10.22",
+        "mn148:10.23",
+        "mn148:10.24"
+      ],
+      "zhParagraphIds": [
+        "mn148-zh-p019"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "mn148-u020",
+      "en": "If anyone says, ‘feeling is self,’ that is not tenable. The arising and vanishing of feeling is evident, so it would follow that one’s self arises and vanishes. That’s why it’s not tenable to claim that feeling is self. So the eye, sights, eye consciousness, eye contact, and feeling are not self.",
+      "zh": "如果說：『受是我。』那是不成立的。受的生起與消散被了知，而如果其生起與消散被了知，就形成『我的真我生起、消失了。』因此，如果說：『受是我。』那是不成立的。這樣，眼無我，色無我，眼識無我，眼觸無我，受無我。",
+      "enSegmentIds": [
+        "mn148:10.25",
+        "mn148:10.26",
+        "mn148:10.27",
+        "mn148:10.28",
+        "mn148:10.29",
+        "mn148:10.30"
+      ],
+      "zhParagraphIds": [
+        "mn148-zh-p020"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "mn148-u021",
+      "en": "If anyone says, ‘craving is self,’ that is not tenable. The arising and vanishing of craving is evident, so it would follow that one’s self arises and vanishes. That’s why it’s not tenable to claim that craving is self. So the eye, sights, eye consciousness, eye contact, feeling, and craving are not self.",
+      "zh": "如果說：『渴愛是我。』那是不成立的。渴愛的生起與消散被了知，而如果其生起與消散被了知，就形成『我的真我生起、消失了。』因此，如果說：『渴愛是我。』那是不成立的。這樣，眼無我，色無我，眼識無我，眼觸無我，受無我，渴愛無我。",
+      "enSegmentIds": [
+        "mn148:10.31",
+        "mn148:10.32",
+        "mn148:10.33",
+        "mn148:10.34",
+        "mn148:10.35",
+        "mn148:10.36"
+      ],
+      "zhParagraphIds": [
+        "mn148-zh-p021"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "mn148-u022",
+      "en": "If anyone says, ‘the ear is self’ … ‘the nose is self’ … ‘the tongue is self’ … ‘the body is self’ … ‘the mind is self,’ that is not tenable. The arising and vanishing of the mind is evident, so it would follow that one’s self arises and vanishes. That’s why it’s not tenable to claim that the mind is self. So the mind is not self. If anyone says, ‘ideas are self’ …      ‘mind consciousness is self’ …      ‘mind contact is self’ …      ‘feeling is self’ …      ‘craving is self,’ that is not tenable. The arising and vanishing of craving is evident, so it would follow that one’s self arises and vanishes. That’s why it’s not tenable to claim that craving is self. So the mind, ideas, mind consciousness, mind contact, feeling, and craving are not self.",
+      "zh": "如果說：『耳是我。』……（中略）如果說：『鼻是我。』……（中略）如果說：『舌是我。』……（中略）如果說：『身是我。』……（中略）如果說：『意是我。』那是不成立的。意的生起與消散被了知，而如果其生起與消散被了知，就形成『我的真我生起、消失了。』因此，如果說：『意是我。』那是不成立的。這樣，意無我。如果說：『法是我。』那是不成立的。諸法的生起與消散被了知，而如果其生起與消散被了知，就形成『我的真我生起、消失了。』因此，如果說：『法是我。』那是不成立的。這樣，意無我，法無我。如果說：『意識是我。』那是不成立的。意識的生起與消散被了知，而如果其生起與消散被了知，就形成『我的真我生起、消失了。』因此，如果說：『意識是我。』那是不成立的。這樣，意無我，法無我，意識無我。如果說：『意觸是我。』那是不成立的。意觸的生起與消散被了知，而如果其生起與消散被了知，就形成『我的真我生起、消失了。』因此，如果說：『意觸是我。』那是不成立的。這樣，意無我，法無我，意識無我，意觸無我。如果說：『受是我。』那是不成立的。受的生起與消散被了知，而如果其生起與消散被了知，就形成『我的真我生起、消失了。』因此，如果說：『受是我。』那是不成立的。這樣，意無我，法無我，意識無我，意觸無我，受無我。如果說：『渴愛是我。』那是不成立的。渴愛的生起與消散被了知，而如果其生起與消散被了知，就形成『我的真我生起、消失了。』因此，如果說：『渴愛是我。』那是不成立的。這樣，意無我，法無我，意識無我，意觸無我，受無我，渴愛無我。",
+      "enSegmentIds": [
+        "mn148:11.1",
+        "mn148:11.2",
+        "mn148:11.3",
+        "mn148:11.4",
+        "mn148:11.5",
+        "mn148:11.6",
+        "mn148:11.7",
+        "mn148:11.8",
+        "mn148:11.9",
+        "mn148:11.10",
+        "mn148:12.1",
+        "mn148:12.2",
+        "mn148:12.3",
+        "mn148:12.4",
+        "mn148:12.5",
+        "mn148:12.6",
+        "mn148:13.1",
+        "mn148:13.2",
+        "mn148:13.3",
+        "mn148:13.4",
+        "mn148:13.5",
+        "mn148:13.6",
+        "mn148:14.1",
+        "mn148:14.2",
+        "mn148:14.3",
+        "mn148:14.4",
+        "mn148:14.5",
+        "mn148:14.6",
+        "mn148:15.1",
+        "mn148:15.2",
+        "mn148:15.3",
+        "mn148:15.4",
+        "mn148:15.5",
+        "mn148:15.6",
+        "mn148:15.7",
+        "mn148:15.8",
+        "mn148:15.9",
+        "mn148:15.10",
+        "mn148:15.11",
+        "mn148:15.12"
+      ],
+      "zhParagraphIds": [
+        "mn148-zh-p022"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "mn148-u023",
+      "en": "Now, mendicants, this is the practice that leads to the origin of substantial reality.",
+      "zh": "而，比丘們！這是導向有身集之道：",
+      "enSegmentIds": [
+        "mn148:16.1"
+      ],
+      "zhParagraphIds": [
+        "mn148-zh-p023"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "mn148-u024",
+      "en": "You regard the eye like this: ‘This is mine, I am this, this is my self.’ You regard sights … eye consciousness … eye contact … feeling … craving like this: ‘This is mine, I am this, this is my self.’",
+      "zh": "認為眼：『這是我的，我是這個，這是我的真我。』認為色：『這是我的，我是這個，這是我的真我。』認為眼識：『這是我的，我是這個，這是我的真我。』認為眼觸：『這是我的，我是這個，這是我的真我。』認為受：『這是我的，我是這個，這是我的真我。』認為渴愛：『這是我的，我是這個，這是我的真我。』",
+      "enSegmentIds": [
+        "mn148:16.2",
+        "mn148:17-21.1",
+        "mn148:17-21.2",
+        "mn148:17-21.3",
+        "mn148:17-21.4",
+        "mn148:17-21.5"
+      ],
+      "zhParagraphIds": [
+        "mn148-zh-p024"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "mn148-u025",
+      "en": "You regard the ear … nose … tongue … body … mind … ideas … mind consciousness … mind contact … feeling … craving like this: ‘This is mine, I am this, this is my self.’",
+      "zh": "認為耳：『這是我的，我是這個，這是我的真我。』……（中略）認為鼻：『這是我的，我是這個，這是我的真我。』……（中略）認為舌：『這是我的，我是這個，這是我的真我。』……（中略）認為身：『這是我的，我是這個，這是我的真我。』……（中略）認為意：『這是我的，我是這個，這是我的真我。』認為法：『這是我的，我是這個，這是我的真我。』認為意識：『這是我的，我是這個，這是我的真我。』認為意觸：『這是我的，我是這個，這是我的真我。』認為受：『這是我的，我是這個，這是我的真我。』認為渴愛：『這是我的，我是這個，這是我的真我。』",
+      "enSegmentIds": [
+        "mn148:17-21.6",
+        "mn148:17-21.7",
+        "mn148:17-21.8",
+        "mn148:17-21.9",
+        "mn148:17-21.10"
+      ],
+      "zhParagraphIds": [
+        "mn148-zh-p025"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "mn148-u026",
+      "en": "But this is the practice that leads to the cessation of substantial reality.",
+      "zh": "而，比丘們！這是導向有身滅道跡：",
+      "enSegmentIds": [
+        "mn148:22.1"
+      ],
+      "zhParagraphIds": [
+        "mn148-zh-p026"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "mn148-u027",
+      "en": "You regard the eye like this: ‘This is not mine, I am not this, this is not my self.’ You regard sights … eye consciousness … eye contact … feeling … craving like this: ‘This is not mine, I am not this, this is not my self.’",
+      "zh": "認為眼：『這不是我的，我不是這個，這不是我的真我。』認為色：『這不是我的，我不是這個，這不是我的真我。』認為眼識：『這不是我的，我不是這個，這不是我的真我。』認為眼觸：『這不是我的，我不是這個，這不是我的真我。』認為受：『這不是我的，我不是這個，這不是我的真我。』認為渴愛：『這不是我的，我不是這個，這不是我的真我。』",
+      "enSegmentIds": [
+        "mn148:22.2",
+        "mn148:23-27.1",
+        "mn148:23-27.2",
+        "mn148:23-27.3",
+        "mn148:23-27.4",
+        "mn148:23-27.5"
+      ],
+      "zhParagraphIds": [
+        "mn148-zh-p027"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "mn148-u028",
+      "en": "You regard the ear … nose … tongue … body … mind like this: ‘This is not mine, I am not this, this is not my self.’ You regard ideas … mind consciousness … mind contact … feeling … craving like this: ‘This is not mine, I am not this, this is not my self.’",
+      "zh": "認為耳：『這不是我的，我不是這個，這不是我的真我。』……（中略）認為鼻：『這不是我的，我不是這個，這不是我的真我。』……認為舌：『這不是我的，我不是這個，這不是我的真我。』……認為身：『這不是我的，我不是這個，這不是我的真我。』……認為意：『這不是我的，我不是這個，這不是我的真我。』認為法：『這不是我的，我不是這個，這不是我的真我。』認為意識：『這不是我的，我不是這個，這不是我的真我。』認為意觸：『這不是我的，我不是這個，這不是我的真我。』認為受：『這不是我的，我不是這個，這不是我的真我。』認為渴愛：『這不是我的，我不是這個，這不是我的真我。』",
+      "enSegmentIds": [
+        "mn148:23-27.6",
+        "mn148:23-27.7",
+        "mn148:23-27.8",
+        "mn148:23-27.9",
+        "mn148:23-27.10",
+        "mn148:23-27.11",
+        "mn148:23-27.12",
+        "mn148:23-27.13",
+        "mn148:23-27.14",
+        "mn148:23-27.15"
+      ],
+      "zhParagraphIds": [
+        "mn148-zh-p028"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "mn148-u029",
+      "en": "Eye consciousness arises dependent on the eye and sights. The meeting of the three is contact. Contact is a requirement for the arising of what is felt as pleasant, painful, or neutral. When you experience a pleasant feeling, if you approve, welcome, and keep clinging to it, the underlying tendency to greed underlies that. When you experience a painful feeling, if you sorrow and wail and lament, beating your breast and falling into confusion, the underlying tendency to aversion underlies that. When you experience a neutral feeling, if you don’t truly understand that feeling’s origin, disappearance, gratification, drawback, and escape, the underlying tendency to ignorance underlies that.",
+      "zh": "比丘們！緣眼與色生起眼識，三者的會合而有觸，以觸為緣而有或樂、或苦、或不苦不樂受。當被那樂受接觸時，他歡喜、歡迎、持續固持，則對其之貪煩惱潛在趨勢潛伏於其中。當被苦受接觸時，他悲傷、疲累、悲泣、搥胸號哭，來到迷亂，則對其之嫌惡煩惱潛在趨勢潛伏於其中。當被不苦不樂受接觸時，他不如實了知受的集起、滅沒、樂味、過患、出離，則對其之無明煩惱潛在趨勢潛伏於其中。",
+      "enSegmentIds": [
+        "mn148:28.1",
+        "mn148:28.2",
+        "mn148:28.3",
+        "mn148:28.4",
+        "mn148:28.5",
+        "mn148:28.6",
+        "mn148:28.7"
+      ],
+      "zhParagraphIds": [
+        "mn148-zh-p029"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "mn148-u030",
+      "en": "Mendicants, without giving up the underlying tendency to greed for pleasant feeling, without dispelling the underlying tendency to aversion toward painful feeling, without eradicating ignorance in the case of neutral feeling, without giving up ignorance and without giving rise to knowledge, it is quite impossible to make an end of suffering in this very life.",
+      "zh": "比丘們！對樂受未捨斷貪煩惱潛在趨勢；對苦受未去除嫌惡煩惱潛在趨勢；對不苦不樂受未根絕無明煩惱潛在趨勢，未捨斷無明；未生起明，而後，當生將達成苦的結束，這是不可能的。",
+      "enSegmentIds": [
+        "mn148:28.8"
+      ],
+      "zhParagraphIds": [
+        "mn148-zh-p030"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "mn148-u031",
+      "en": "Ear consciousness … Nose consciousness … Tongue consciousness … Body consciousness … Mind consciousness arises dependent on the mind and ideas. The meeting of the three is contact. Contact is a requirement for the arising of what is felt as pleasant, painful, or neutral. When you experience a pleasant feeling, if you approve, welcome, and keep clinging to it, the underlying tendency to greed underlies that. When you experience a painful feeling, if you sorrow and wail and lament, beating your breast and falling into confusion, the underlying tendency to aversion underlies that. When you experience a neutral feeling, if you don’t truly understand that feeling’s origin, disappearance, gratification, drawback, and escape, the underlying tendency to ignorance underlies that. Mendicants, without giving up the underlying tendency to greed for pleasant feeling, without dispelling the underlying tendency to aversion toward painful feeling, without eradicating ignorance in the case of neutral feeling, without giving up ignorance and without giving rise to knowledge, it is quite impossible to make an end of suffering in this very life.",
+      "zh": "比丘們！緣耳與聲生起耳識……（中略）比丘們！緣鼻與氣味生起鼻識……（中略）比丘們！緣舌與味道生起舌識……（中略）比丘們！緣身與所觸生起身識……（中略）比丘們！緣意與法生起意識，三者的會合而有觸，以觸為緣而有或樂、或苦、或不苦不樂受。當被那樂受接觸時，他歡喜、歡迎、持續固持，則對其之貪煩惱潛在趨勢潛伏於其中。當被苦受接觸時，他悲傷、疲累、悲泣、搥胸號哭，來到迷亂，則對其之嫌惡煩惱潛在趨勢潛伏於其中。當被不苦不樂受接觸時，他不如實了知受的集起、滅沒、樂味、過患、出離，則對其之無明煩惱潛在趨勢潛伏於其中。比丘們！對樂受未捨斷貪煩惱潛在趨勢；對苦受未去除嫌惡煩惱潛在趨勢；對不苦不樂受未根絕無明煩惱潛在趨勢，未捨斷無明；未生起明，而後，當生將達成苦的結束，這是不可能的。",
+      "enSegmentIds": [
+        "mn148:29-33.1",
+        "mn148:29-33.2",
+        "mn148:29-33.3",
+        "mn148:29-33.4",
+        "mn148:29-33.5",
+        "mn148:29-33.6",
+        "mn148:29-33.7",
+        "mn148:29-33.8",
+        "mn148:29-33.9",
+        "mn148:29-33.10",
+        "mn148:29-33.11",
+        "mn148:29-33.12"
+      ],
+      "zhParagraphIds": [
+        "mn148-zh-p031"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "mn148-u032",
+      "en": "Eye consciousness arises dependent on the eye and sights. The meeting of the three is contact. Contact is a requirement for the arising of what is felt as pleasant, painful, or neutral. When you experience a pleasant feeling, if you don’t approve, welcome, and keep clinging to it, the underlying tendency to greed does not underlie that. When you experience a painful feeling, if you don’t sorrow or wail or lament, beating your breast and falling into confusion, the underlying tendency to aversion does not underlie that. When you experience a neutral feeling, if you truly understand that feeling’s origin, disappearance, gratification, drawback, and escape, the underlying tendency to ignorance does not underlie that. Mendicants, after giving up the underlying tendency to greed for pleasant feeling, after dispelling the underlying tendency to aversion toward painful feeling, after eradicating ignorance in the case of neutral feeling, after giving up ignorance and giving rise to knowledge, it’s quite possible to make an end of suffering in this very life.",
+      "zh": "比丘們！緣眼與色生眼識，三者的會合而有觸，以觸為緣而有或樂、或苦、或不苦不樂受。當被那樂受接觸時，他不歡喜、不歡迎、不持續固持，則對其之貪煩惱潛在趨勢不潛伏於其中。當被苦受接觸時，他不悲傷、不疲累、不悲泣、不搥胸號哭，不來到迷亂，則對其之嫌惡煩惱潛在趨勢不潛伏於其中。當被不苦不樂受接觸時，他如實了知受的集起、滅沒、樂味、過患、出離，則對其之無明煩惱潛在趨勢不潛伏於其中。比丘們！對樂受捨斷貪煩惱潛在趨勢；對苦受去除嫌惡煩惱潛在趨勢；對不苦不樂受根絕無明煩惱潛在趨勢，捨斷無明；生起明，而後，當生將達成苦的結束，這是可能的。",
+      "enSegmentIds": [
+        "mn148:34.1",
+        "mn148:34.2",
+        "mn148:34.3",
+        "mn148:34.4",
+        "mn148:34.5",
+        "mn148:34.6",
+        "mn148:34.7",
+        "mn148:34.8"
+      ],
+      "zhParagraphIds": [
+        "mn148-zh-p032"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "mn148-u033",
+      "en": "Ear consciousness … Nose consciousness … Tongue consciousness … Body consciousness … Mind consciousness arises dependent on the mind and ideas. The meeting of the three is contact. Contact is a requirement for what is felt as pleasant, painful, or neutral. When you experience a pleasant feeling, if you don’t approve, welcome, and keep clinging to it, the underlying tendency to greed does not underlie that. When you experience a painful feeling, if you don’t sorrow or wail or lament, beating your breast and falling into confusion, the underlying tendency to aversion does not underlie that. When you experience a neutral feeling, if you truly understand that feeling’s origin, disappearance, gratification, drawback, and escape, the underlying tendency to ignorance does not underlie that. Mendicants, after giving up the underlying tendency to greed for pleasant feeling, after dispelling the underlying tendency to aversion toward painful feeling, after eradicating ignorance in the case of neutral feeling, after giving up ignorance and giving rise to knowledge, it’s quite possible to make an end of suffering in this very life.",
+      "zh": "比丘們！緣耳與聲生耳識……（中略）比丘們！緣鼻與氣味生鼻識……（中略）比丘們！緣舌與味道生舌識……（中略）比丘們！緣身與所觸生身識……（中略）比丘們！緣意與法生意識，三者的會合而有觸，以觸為緣而有或樂、或苦、或不苦不樂受。當被那樂受接觸時，他不歡喜、不歡迎、不持續固持，則對其之貪煩惱潛在趨勢不潛伏於其中。當被苦受接觸時，他不悲傷、不疲累、不悲泣、不搥胸號哭，不來到迷亂，則對其之嫌惡煩惱潛在趨勢不潛伏於其中。當被不苦不樂受接觸時，他如實了知受的集起、滅沒、樂味、過患、出離，則對其之無明煩惱潛在趨勢不潛伏於其中。比丘們！對樂受捨斷貪煩惱潛在趨勢；對苦受去除嫌惡煩惱潛在趨勢；對不苦不樂受根絕無明煩惱潛在趨勢，捨斷無明；生起明，而後，當生將達成苦的結束，這是可能的。",
+      "enSegmentIds": [
+        "mn148:35.1",
+        "mn148:36.1",
+        "mn148:37.1",
+        "mn148:38.1",
+        "mn148:39.1",
+        "mn148:39.2",
+        "mn148:39.3",
+        "mn148:39.4",
+        "mn148:39.5",
+        "mn148:39.6",
+        "mn148:39.7",
+        "mn148:39.8"
+      ],
+      "zhParagraphIds": [
+        "mn148-zh-p033"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "mn148-u034",
+      "en": "Seeing this, a learned noble disciple grows disillusioned with the eye, sights, eye consciousness, eye contact, feeling, and craving. They grow disillusioned with the ear … nose … tongue … body … mind, ideas, mind consciousness, mind contact, feeling, and craving. Being disillusioned, desire fades away. When desire fades away they’re freed. When it is freed, they know it is freed. They understand: ‘Rebirth is ended, the spiritual journey has been completed, what had to be done has been done, there is nothing further for this place.’”",
+      "zh": "比丘們！當這麼看時，已受教導的聖弟子在眼上厭，在色上厭，在識上厭，在眼觸上厭，在受上厭，在渴愛上厭。在耳上厭，在聲上厭……（中略）在鼻上厭，在氣味上厭……在舌上厭，在味道上厭……在身上厭，在所觸上厭……在意上厭，在法上厭，在意識上厭，在意觸上厭，在受上厭，在渴愛上厭；厭者離染，經由離貪而解脫，解脫時，有『［這是］解脫』之智，他了知：『出生已盡，梵行已完成，應該作的已作，不再有這樣［輪迴］的狀態了。』」",
+      "enSegmentIds": [
+        "mn148:40.1",
+        "mn148:41.1",
+        "mn148:41.2",
+        "mn148:41.3",
+        "mn148:41.4",
+        "mn148:41.5",
+        "mn148:41.6",
+        "mn148:41.7"
+      ],
+      "zhParagraphIds": [
+        "mn148-zh-p034"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "mn148-u035",
+      "en": "That is what the Buddha said. Satisfied, the mendicants approved what the Buddha said.",
+      "zh": "這就是世尊所說，那些悅意的比丘歡喜世尊所說。",
+      "enSegmentIds": [
+        "mn148:41.8",
+        "mn148:41.9"
+      ],
+      "zhParagraphIds": [
+        "mn148-zh-p035"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "mn148-u036",
+      "en": "And while this discourse was being spoken, the minds of sixty mendicants were freed from defilements by not grasping.",
+      "zh": "而當這個解說被說時，六十位比丘的心以不執取而從諸煩惱解脫。",
+      "enSegmentIds": [
+        "mn148:41.10",
+        "mn148:41.11"
+      ],
+      "zhParagraphIds": [
+        "mn148-zh-p036"
+      ],
+      "kind": "prose"
+    }
+  ],
+  "paratext": {
+    "englishHeaders": [
+      {
+        "id": "mn148:0.1",
+        "text": "Middle Discourses 148 "
+      },
+      {
+        "id": "mn148:0.2",
+        "text": "Six By Six "
+      }
+    ],
+    "colophons": [
+      {
+        "id": "mn148-zh-colophon-001",
+        "text": "六個六經第六終了。"
+      }
+    ]
+  },
+  "alignmentNotes": [
+    "經末「六個六經第六終了。」為中文題記，另存paratext.colophons；正文不混入題記。",
+    "中文p22展開意處六項無我的整組論證，英文相應處部分只有題句及空segments；兩譯均不補譯或刪節。",
+    "耳鼻舌身的各組重複與中略，依來源完整保留。"
+  ],
+  "licenses": {
+    "en": {
+      "spdx": "CC0-1.0",
+      "name": "CC0 1.0 Universal",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Bhikkhu Sujato"
+    },
+    "zh": {
+      "spdx": "CC-BY-NC-SA-4.0",
+      "name": "CC BY-NC-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+      "author": "莊春江"
+    },
+    "alignment": {
+      "spdx": "CC-BY-NC-SA-4.0",
+      "author": "SutraZen",
+      "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+    }
+  },
+  "sourceAudit": {
+    "artifactBase": "/workspace/artifacts/sutrazen-all-guides-bilingual",
+    "ownerGroup": "group-a",
+    "reports": [
+      {
+        "path": "group-a/fidelity-audit.json",
+        "sha256": "e1c24b9a3c51ff5c0cdc868bb2f3d315ef0280386ac06d70b5b578e109574c54",
+        "bytes": 17433
+      },
+      {
+        "path": "group-a/independent-fidelity-audit.json",
+        "sha256": "6cd1ba4d82536d68f669fecbad75bf8f36b1736896528c02cf2b40a8c7005d74",
+        "bytes": 8354
+      },
+      {
+        "path": "group-a/paratext-order-fix.json",
+        "sha256": "bf9dca5ef87996f9565e5908c0fd23c7e5fd6106e76d5011039dc9bc803b3977",
+        "bytes": 877
+      },
+      {
+        "path": "group-a/report.md",
+        "sha256": "3d128a313513149625e5eb75a84e319702da8a382283474ef37e45fe78070950",
+        "bytes": 9288
+      }
+    ],
+    "alignmentDataset": {
+      "path": "group-a/aligned-mn148.json",
+      "sha256": "c19e050cae117098dc4f03b326953ab92d6e1fadf5ab9be26b1868990c53090b"
+    }
+  },
+  "coverage": {
+    "importedDisplaySummary": {
+      "unitCount": 36,
+      "englishBodySegmentAssignments": 225,
+      "chineseBodyParagraphAssignments": 36,
+      "oneSidedUnits": [],
+      "supplementaryEnglishUnits": [],
+      "completeSourceSequenceDisplayWithoutUnicodeWhitespace": {
+        "en": {
+          "codePoints": 10945,
+          "sha256": "af210d5f48ede31f5fcb81baf203b28e972d006cfa8f076c5ded278e2a275a44"
+        },
+        "zh": {
+          "codePoints": 4647,
+          "sha256": "d79c95d135ca5eb34cb025be74aa35b7673ed5e43995ba69b80509157d0a7992"
+        }
+      },
+      "bodyDisplayWithoutUnicodeWhitespace": {
+        "en": {
+          "codePoints": 10945,
+          "sha256": "af210d5f48ede31f5fcb81baf203b28e972d006cfa8f076c5ded278e2a275a44"
+        },
+        "zh": {
+          "codePoints": 4638,
+          "sha256": "47cd7e68fb0b6ac21e2afd3ad5d823fb3076c8fac046e7b7902b09406c15a448"
+        }
+      },
+      "normalization": "HTML source markup to plain display text; br/j to line breaks; remove Unicode whitespace only for these summary hashes."
+    },
+    "sourceAudit": {
+      "artifactBase": "/workspace/artifacts/sutrazen-all-guides-bilingual",
+      "ownerGroup": "group-a",
+      "reports": [
+        {
+          "path": "group-a/fidelity-audit.json",
+          "sha256": "e1c24b9a3c51ff5c0cdc868bb2f3d315ef0280386ac06d70b5b578e109574c54",
+          "bytes": 17433
+        },
+        {
+          "path": "group-a/independent-fidelity-audit.json",
+          "sha256": "6cd1ba4d82536d68f669fecbad75bf8f36b1736896528c02cf2b40a8c7005d74",
+          "bytes": 8354
+        },
+        {
+          "path": "group-a/paratext-order-fix.json",
+          "sha256": "bf9dca5ef87996f9565e5908c0fd23c7e5fd6106e76d5011039dc9bc803b3977",
+          "bytes": 877
+        },
+        {
+          "path": "group-a/report.md",
+          "sha256": "3d128a313513149625e5eb75a84e319702da8a382283474ef37e45fe78070950",
+          "bytes": 9288
+        }
+      ],
+      "alignmentDataset": {
+        "path": "group-a/aligned-mn148.json",
+        "sha256": "c19e050cae117098dc4f03b326953ab92d6e1fadf5ab9be26b1868990c53090b"
+      }
+    }
+  }
+}

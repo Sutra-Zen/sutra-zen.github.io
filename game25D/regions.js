@@ -5,10 +5,11 @@ import {EFFORT_LANDMARKS, EFFORT_BOOK_IDS} from './effort/routes.js?v=peninsula-
 import {SANDSEA_LANDMARKS, SANDSEA_BOOK_IDS} from './sandsea/routes.js?v=peninsula-journey-1';
 import {FJORD_LANDMARKS, FJORD_BOOK_IDS} from './fjord/routes.js?v=peninsula-journey-1';
 
-import {createRegionFastTravel} from './region-fast-travel.js?v=peninsula-journey-1';
+import {createRegionFastTravel} from './region-fast-travel.js?v=northern-sea-1';
 import {PENINSULA_LANDMARKS} from './peninsula/routes.js?v=peninsula-journey-1';
+import {NORTHSEA_LANDMARKS,NORTHSEA_BOOK_IDS} from './northsea/routes.js?v=northern-sea-1';
 
-export const REGION_WORLD_URL = new URL('./world/?v=peninsula-journey-1&view=world', import.meta.url).href;
+export const REGION_WORLD_URL = new URL('./world/?v=northern-sea-1&view=world', import.meta.url).href;
 export const REGION_VISIT_KEY = 'sutrazen.play.painted-region.v1';
 const definitions = Object.freeze({
   wisdom:Object.freeze({title:'智慧王都', landmarks:WISDOM_LANDMARKS, neighbours:['peninsula','bamboo']}),
@@ -16,13 +17,15 @@ const definitions = Object.freeze({
   effort:Object.freeze({title:'精進平原', landmarks:EFFORT_LANDMARKS, neighbours:['peninsula','bamboo','sandsea']}),
   sandsea:Object.freeze({title:'正念沙海', landmarks:SANDSEA_LANDMARKS, neighbours:['effort','fjord']}),
   peninsula:Object.freeze({title:'八正道半島', landmarks:PENINSULA_LANDMARKS, neighbours:['wisdom','effort','fjord']}),
-  fjord:Object.freeze({title:'淨信峽灣', landmarks:FJORD_LANDMARKS, neighbours:['peninsula','sandsea']}),
+  fjord:Object.freeze({title:'淨信峽灣', landmarks:FJORD_LANDMARKS, neighbours:['peninsula','sandsea','northsea']}),
+  northsea:Object.freeze({title:'北境之海', landmarks:NORTHSEA_LANDMARKS, neighbours:['fjord']}),
 });
-export const REGIONAL_LANDMARKS = Object.freeze([...WISDOM_LANDMARKS,...BAMBOO_LANDMARKS,...EFFORT_LANDMARKS,...SANDSEA_LANDMARKS,...FJORD_LANDMARKS,...PENINSULA_LANDMARKS]);
+export const REGIONAL_LANDMARKS = Object.freeze([...WISDOM_LANDMARKS,...BAMBOO_LANDMARKS,...EFFORT_LANDMARKS,...SANDSEA_LANDMARKS,...FJORD_LANDMARKS,...PENINSULA_LANDMARKS,...NORTHSEA_LANDMARKS]);
 const known = id => Object.hasOwn(definitions,id);
 const finitePoint = p => Number.isFinite(p?.x) && Number.isFinite(p?.z) && Number.isFinite(p?.y);
 
 export function regionForBook(bookId) {
+  if (NORTHSEA_BOOK_IDS.includes(bookId)) return 'northsea';
   if (FJORD_BOOK_IDS.includes(bookId)) return 'fjord';
   if (SANDSEA_BOOK_IDS.includes(bookId)) return 'sandsea';
   if (EFFORT_BOOK_IDS.includes(bookId)) return 'effort';
@@ -33,7 +36,7 @@ export function regionForBook(bookId) {
 
 export function getRegionURL(id, options = {}) {
   if (!known(id)) throw new TypeError('Unknown painted region.');
-  const url = new URL('./'+id+'/?v=peninsula-journey-1',import.meta.url);
+  const url = new URL('./'+id+'/?v=northern-sea-1',import.meta.url);
   if (definitions[id].landmarks.some(m => m.id === options.landmark)) url.searchParams.set('landmark',options.landmark);
   if (definitions[id].neighbours.includes(options.entry)) {
     url.searchParams.set('entry',options.entry);
@@ -80,6 +83,8 @@ export function regionPortals(id,terrain) {
       copy:'沿著相接的道路，可以前往'+label+'。',
     };
   });
+  if (id === 'fjord') for (const portal of portals) if (portal.id === 'northsea') Object.assign(portal,{kind:'voyage',manualHidden:true,copy:'從三十七道品海陸港選擇船班，前往五根五力群島與七覺支雪峰。'});
+  if (id === 'northsea') for (const portal of portals) if (portal.id === 'fjord') Object.assign(portal,{kind:'voyage',label:'三十七道品海陸港',copy:'搭船返回三十七道品海陸港，再前往峽灣或八正道半島。'});
   if (id === 'wisdom') portals.push({
     id:'city',kind:'service',label:'小貓的心靈城池',
     point:terrain.serviceAccess?.('city')?.point,
@@ -88,7 +93,7 @@ export function regionPortals(id,terrain) {
   });
   if (id === 'fjord') for(const [ferryId,label,actionLabel] of [
     ['faith-ferry','四不壞淨港渡口','搭船前往三十七道品海陸港'],
-    ['harbor','三十七道品海陸港','搭船返回四不壞淨港'],
+    ['harbor','三十七道品海陸港','選擇船班目的地'],
   ]){
     const access=terrain.ferryAccess?.(ferryId);
     portals.push({id:ferryId,kind:'ferry',label,actionLabel,point:access?.point,available:access?.available===true,copy:'走近碼頭，再搭船往返兩岸。'});

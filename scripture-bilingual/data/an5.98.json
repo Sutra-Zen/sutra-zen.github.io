@@ -1,0 +1,354 @@
+{
+  "id": "an5.98",
+  "titleZh": "住林野者經",
+  "titleEn": "In the Wilderness",
+  "authors": {
+    "en": "Bhikkhu Sujato",
+    "zh": "莊春江"
+  },
+  "units": [
+    {
+      "id": "an5.98-u001",
+      "en": "“Mendicants, a mendicant practicing mindfulness of breathing who has five things will soon penetrate the unshakable. What five?",
+      "zh": "「比丘們！具備五法多修習入出息念的比丘不久就洞察不動的，哪五個呢？",
+      "enSegmentIds": [
+        "an5.98:1.1",
+        "an5.98:1.2"
+      ],
+      "zhParagraphIds": [
+        "an5.98-zh-p001"
+      ],
+      "kind": "prose",
+      "zhSourceRanges": [
+        {
+          "paragraphId": "an5.98-source-zh-p001",
+          "startCodePoint": 0,
+          "endCodePoint": 33
+        }
+      ]
+    },
+    {
+      "id": "an5.98-u002",
+      "en": "It’s when a mendicant has few obligations and duties, and is unburdensome and contented with life’s necessities.",
+      "zh": "比丘們！這裡，比丘是少惱者、少事者，在活命必需品上是易養者、易喜悅者；",
+      "enSegmentIds": [
+        "an5.98:1.3"
+      ],
+      "zhParagraphIds": [
+        "an5.98-zh-p002"
+      ],
+      "kind": "prose",
+      "zhSourceRanges": [
+        {
+          "paragraphId": "an5.98-source-zh-p001",
+          "startCodePoint": 33,
+          "endCodePoint": 68
+        }
+      ]
+    },
+    {
+      "id": "an5.98-u003",
+      "en": "They eat little, not devoted to filling their stomach.",
+      "zh": "是少食者、不飽食的實行者；",
+      "enSegmentIds": [
+        "an5.98:1.4"
+      ],
+      "zhParagraphIds": [
+        "an5.98-zh-p003"
+      ],
+      "kind": "prose",
+      "zhSourceRanges": [
+        {
+          "paragraphId": "an5.98-source-zh-p001",
+          "startCodePoint": 68,
+          "endCodePoint": 81
+        }
+      ]
+    },
+    {
+      "id": "an5.98-u004",
+      "en": "They are rarely drowsy, and are dedicated to wakefulness.",
+      "zh": "是少睡眠者、清醒的實行者；",
+      "enSegmentIds": [
+        "an5.98:1.5"
+      ],
+      "zhParagraphIds": [
+        "an5.98-zh-p004"
+      ],
+      "kind": "prose",
+      "zhSourceRanges": [
+        {
+          "paragraphId": "an5.98-source-zh-p001",
+          "startCodePoint": 81,
+          "endCodePoint": 94
+        }
+      ]
+    },
+    {
+      "id": "an5.98-u005",
+      "en": "They live in the wilderness, in remote lodgings.",
+      "zh": "是住林野者、住邊地者；",
+      "enSegmentIds": [
+        "an5.98:1.6"
+      ],
+      "zhParagraphIds": [
+        "an5.98-zh-p005"
+      ],
+      "kind": "prose",
+      "zhSourceRanges": [
+        {
+          "paragraphId": "an5.98-source-zh-p001",
+          "startCodePoint": 94,
+          "endCodePoint": 105
+        }
+      ]
+    },
+    {
+      "id": "an5.98-u006",
+      "en": "They review the extent of their mind’s freedom.",
+      "zh": "他省察解脫心到什麼程度，",
+      "enSegmentIds": [
+        "an5.98:1.7"
+      ],
+      "zhParagraphIds": [
+        "an5.98-zh-p006"
+      ],
+      "kind": "prose",
+      "zhSourceRanges": [
+        {
+          "paragraphId": "an5.98-source-zh-p001",
+          "startCodePoint": 105,
+          "endCodePoint": 117
+        }
+      ]
+    },
+    {
+      "id": "an5.98-u007",
+      "en": "A mendicant practicing mindfulness of breathing who has these five things will soon penetrate the unshakable.” ",
+      "zh": "比丘們！具備這五法修習入出息念的比丘不久就洞察不動的。」",
+      "enSegmentIds": [
+        "an5.98:1.8",
+        "an5.98:1.9"
+      ],
+      "zhParagraphIds": [
+        "an5.98-zh-p007"
+      ],
+      "kind": "prose",
+      "zhSourceRanges": [
+        {
+          "paragraphId": "an5.98-source-zh-p001",
+          "startCodePoint": 117,
+          "endCodePoint": 145
+        }
+      ]
+    }
+  ],
+  "paratext": {
+    "headings": {
+      "en": [
+        {
+          "id": "an5.98:0.1",
+          "text": "Numbered Discourses 5.98"
+        },
+        {
+          "id": "an5.98:0.2",
+          "text": "10. With Kakudha"
+        },
+        {
+          "id": "an5.98:0.3",
+          "text": "In the Wilderness"
+        }
+      ],
+      "zh": [
+        {
+          "text": "增支部5集98經"
+        },
+        {
+          "text": "住林野者經"
+        }
+      ]
+    },
+    "colophons": []
+  },
+  "sources": {
+    "en": {
+      "language": "en",
+      "file": "raw/an5.98-sujato.json",
+      "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/an/an5/an5.98_translation-en-sujato.json",
+      "sha256": "e11f40078543b1c215a3c9f6d00a50a68c338a0f3f82897695f7418a138988f1",
+      "bytes": 874,
+      "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+      "author": "Bhikkhu Sujato",
+      "displayUrl": "https://suttacentral.net/an5.98/en/sujato",
+      "repository": "https://github.com/suttacentral/bilara-data"
+    },
+    "zh": {
+      "language": "zh",
+      "file": "raw/an5.98-zhuang.html",
+      "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/an/an5/an5.98.html",
+      "sha256": "84e16954a05efb20bd9017ae739b33d8ad26043443ca4e86a1b7ef87cfd26942",
+      "bytes": 927,
+      "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+      "author": "莊春江",
+      "displayUrl": "https://suttacentral.net/an5.98/zh/zhuang",
+      "repository": "https://github.com/suttacentral/sc-data",
+      "sourceFooter": [
+        {
+          "tag": "p",
+          "text": "莊春江譯。"
+        },
+        {
+          "tag": "p",
+          "text": "Retrieved from http://agama.buddhason.org/"
+        },
+        {
+          "tag": "p",
+          "text": "Prepared for SuttaCentral by Bhikkhu Sujato."
+        }
+      ]
+    }
+  },
+  "licenses": {
+    "en": {
+      "spdx": "CC0-1.0",
+      "name": "CC0 1.0 Universal",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Bhikkhu Sujato"
+    },
+    "zh": {
+      "spdx": "CC-BY-NC-SA-4.0",
+      "name": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+      "attribution": "莊春江譯；來源：莊春江工作站／SuttaCentral 鏡本。本頁僅重排中英對讀，未改寫譯文；中譯與對讀重排依 CC BY-NC-SA 4.0 分享。",
+      "author": "莊春江"
+    },
+    "alignment": {
+      "spdx": "CC-BY-NC-SA-4.0",
+      "author": "SutraZen",
+      "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+    }
+  },
+  "idPolicy": "enSegmentIds are original Bilara keys. Unit IDs and zhParagraphIds are local artifact IDs; Chinese source has no SC segment IDs. Chinese ranges retain paragraph boundaries, or explicit source character offsets where split.",
+  "rendering": {
+    "format": "plain-text",
+    "order": [
+      "en",
+      "zh"
+    ],
+    "paragraphBreak": "\n\n"
+  },
+  "coverage": {
+    "enBodySegments": 9,
+    "zhBodyParagraphs": 1,
+    "zhLocalBodyChunks": 7,
+    "zhSourceParagraphsIncludingColophons": 1,
+    "unitCount": 7,
+    "allSourceBodyAndColophonIdsExactlyOnce": true,
+    "originalOrderPreserved": true,
+    "unicodeWhitespaceInsensitiveTextEquality": {
+      "en": true,
+      "zh": true
+    },
+    "semanticAlignment": "manually reviewed consecutive source ranges",
+    "sourceDifferences": [],
+    "bodyAndColophonText": {
+      "en": {
+        "unicodeWhitespaceRemovedSha256": "5e56d159b991d722a839d7445e82084a5605385ba95a5dfe7e1dec770dc1c945",
+        "unicodeWhitespaceRemovedCodePoints": 477
+      },
+      "zh": {
+        "unicodeWhitespaceRemovedSha256": "91935e5a2bc86fe93832bb35739b0e863b4729a138bad099b62c182a72a22fd4",
+        "unicodeWhitespaceRemovedCodePoints": 145
+      }
+    },
+    "normalization": "Rendered source text; remove Unicode whitespace only. Inline HTML anchor tags in one English Bilara value are metadata, as are markup tags in Chinese HTML; their visible text is preserved.",
+    "importedDisplaySummary": {
+      "unitCount": 7,
+      "englishBodySegmentAssignments": 9,
+      "chineseBodyParagraphAssignments": 7,
+      "oneSidedUnits": [],
+      "supplementaryEnglishUnits": [],
+      "completeSourceSequenceDisplayWithoutUnicodeWhitespace": {
+        "en": {
+          "codePoints": 477,
+          "sha256": "5e56d159b991d722a839d7445e82084a5605385ba95a5dfe7e1dec770dc1c945"
+        },
+        "zh": {
+          "codePoints": 145,
+          "sha256": "91935e5a2bc86fe93832bb35739b0e863b4729a138bad099b62c182a72a22fd4"
+        }
+      },
+      "bodyDisplayWithoutUnicodeWhitespace": {
+        "en": {
+          "codePoints": 477,
+          "sha256": "5e56d159b991d722a839d7445e82084a5605385ba95a5dfe7e1dec770dc1c945"
+        },
+        "zh": {
+          "codePoints": 145,
+          "sha256": "91935e5a2bc86fe93832bb35739b0e863b4729a138bad099b62c182a72a22fd4"
+        }
+      },
+      "normalization": "HTML source markup to plain display text; br/j to line breaks; remove Unicode whitespace only for these summary hashes."
+    },
+    "sourceAudit": {
+      "artifactBase": "/workspace/artifacts/sutrazen-all-guides-bilingual",
+      "ownerGroup": "group-b",
+      "reports": [
+        {
+          "path": "group-b/validation-report.json",
+          "sha256": "4d0c3305a2ee6929bc66c4938e34093db15a7c996aae3e2ac7db71e9008678b8",
+          "bytes": 3984
+        },
+        {
+          "path": "group-b/mn10-source-variant-report.md",
+          "sha256": "0cdc9c29bf9d479758e99f267e7a348c3a281aa5f831afbaa07926673cb80959",
+          "bytes": 4940
+        },
+        {
+          "path": "group-b/mn10-report.md",
+          "sha256": "5b00550be31ee64c2a10500925f02129bca63430d3cf63a48938f4fa16d1d17d",
+          "bytes": 2411
+        },
+        {
+          "path": "group-b/report.md",
+          "sha256": "097416028291c2cf37b7b2b9f8b2070589fa8fa93431110f0c43c0373b6532a8",
+          "bytes": 5675
+        }
+      ],
+      "alignmentDataset": {
+        "path": "group-b/aligned-an5.98.json",
+        "sha256": "7377ba90dac78027d9b49bd73f8d61be6934f83fd7e1fb924172713adf013ea6"
+      }
+    }
+  },
+  "sourceAudit": {
+    "artifactBase": "/workspace/artifacts/sutrazen-all-guides-bilingual",
+    "ownerGroup": "group-b",
+    "reports": [
+      {
+        "path": "group-b/validation-report.json",
+        "sha256": "4d0c3305a2ee6929bc66c4938e34093db15a7c996aae3e2ac7db71e9008678b8",
+        "bytes": 3984
+      },
+      {
+        "path": "group-b/mn10-source-variant-report.md",
+        "sha256": "0cdc9c29bf9d479758e99f267e7a348c3a281aa5f831afbaa07926673cb80959",
+        "bytes": 4940
+      },
+      {
+        "path": "group-b/mn10-report.md",
+        "sha256": "5b00550be31ee64c2a10500925f02129bca63430d3cf63a48938f4fa16d1d17d",
+        "bytes": 2411
+      },
+      {
+        "path": "group-b/report.md",
+        "sha256": "097416028291c2cf37b7b2b9f8b2070589fa8fa93431110f0c43c0373b6532a8",
+        "bytes": 5675
+      }
+    ],
+    "alignmentDataset": {
+      "path": "group-b/aligned-an5.98.json",
+      "sha256": "7377ba90dac78027d9b49bd73f8d61be6934f83fd7e1fb924172713adf013ea6"
+    }
+  }
+}

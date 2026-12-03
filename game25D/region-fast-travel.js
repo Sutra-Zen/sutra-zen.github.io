@@ -7,8 +7,9 @@ const loaders=Object.freeze({
   bamboo:()=>import('./bamboo/terrain.js?v=peninsula-journey-1'),
   effort:()=>import('./effort/terrain.js?v=peninsula-journey-1'),
   sandsea:()=>import('./sandsea/terrain.js?v=peninsula-journey-1'),
-  fjord:()=>import('./fjord/terrain.js?v=peninsula-journey-1'),
+  fjord:()=>import('./fjord/terrain.js?v=northern-sea-1'),
   peninsula:()=>import('./peninsula/terrain.js?v=peninsula-journey-1'),
+  northsea:()=>import('./northsea/terrain.js?v=northern-sea-1'),
 });
 const finitePoint=p=>Number.isFinite(p?.x)&&Number.isFinite(p?.z);
 const copy=p=>({x:p.x,y:p.y??p.height??0,z:p.z});
@@ -25,7 +26,7 @@ async function loadAuthoredRegion(id,progress,definition){
   };
   const eligible=id=>{try{return Boolean(progress.canEnter(accessId(id)));}catch{return false;}};
   const terrain=module.createTerrain({isRegionOpen:eligible,isGateOpen:eligible});
-  return {terrain,speed:terrain.geography?.speed};
+  return {terrain,speed:terrain.geography?.speed,...(typeof module.createNavigation==='function'?{navigation:module.createNavigation(terrain)}:{})};
 }
 
 /**
@@ -96,10 +97,10 @@ export function createRegionFastTravel({regions,getRegionURL,regionForBook,loadR
         await new Promise(resolve=>setTimeout(resolve,0));
         if(signal?.aborted)return null;
         const route=navigation.plan(from.point,to);
-        cache.set(key,route&&Number.isFinite(route.distance)&&route.distance>=0?{distance:route.distance,routeIds:[...(route.routesUsed||[])],radius:route.radius??terrain.geography?.footRadius??.2}:null);
+        cache.set(key,route&&Number.isFinite(route.distance)&&route.distance>=0?{distance:route.distance,...(Number.isFinite(route.seconds)&&route.seconds>=0?{seconds:route.seconds}:{}),routeIds:[...(route.routesUsed||[])],radius:route.radius??terrain.geography?.footRadius??.2}:null);
       }
       const route=cache.get(key);
-      return route?{type:'walk',regionId:from.regionId,id:toId,from:copy(from.point),to:copy(to),distance:route.distance,speed,seconds:route.distance/speed,routeIds:[...route.routeIds],radius:route.radius}:null;
+      return route?{type:'walk',regionId:from.regionId,id:toId,from:copy(from.point),to:copy(to),distance:route.distance,speed,seconds:route.seconds??route.distance/speed,routeIds:[...route.routeIds],radius:route.radius}:null;
     }
     function relax(from,key,toRegion,point,legs,action){
       const seconds=from.seconds+legs.reduce((sum,l)=>sum+l.seconds,0),old=records.get(key);

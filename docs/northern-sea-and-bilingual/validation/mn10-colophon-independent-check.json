@@ -1,0 +1,116 @@
+{
+  "result": "pass",
+  "independentMethod": "lxml article direct paragraphs; no shared renderer or alignment parser used",
+  "rawSHA256": "96383879dcaffc8aaf9c0f6c25ecbdba6e047ca0dba519f610f86b01f5276e21",
+  "articleParagraphs": 77,
+  "colophons": [
+    {
+      "sourceParagraphIndex": 7,
+      "text": "總說終了。",
+      "matches": true
+    },
+    {
+      "sourceParagraphIndex": 9,
+      "text": "入出息節終了。",
+      "matches": true
+    },
+    {
+      "sourceParagraphIndex": 11,
+      "text": "舉止行為節終了。",
+      "matches": true
+    },
+    {
+      "sourceParagraphIndex": 13,
+      "text": "正知節終了。",
+      "matches": true
+    },
+    {
+      "sourceParagraphIndex": 15,
+      "text": "厭拒作意節終了。",
+      "matches": true
+    },
+    {
+      "sourceParagraphIndex": 17,
+      "text": "四界作意節終了。",
+      "matches": true
+    },
+    {
+      "sourceParagraphIndex": 22,
+      "text": "九墓地節終了。",
+      "matches": true
+    },
+    {
+      "sourceParagraphIndex": 23,
+      "text": "十四隨觀身終了。",
+      "matches": true
+    },
+    {
+      "sourceParagraphIndex": 25,
+      "text": "隨觀受終了。",
+      "matches": true
+    },
+    {
+      "sourceParagraphIndex": 27,
+      "text": "隨觀心終了。",
+      "matches": true
+    },
+    {
+      "sourceParagraphIndex": 29,
+      "text": "蓋節終了。",
+      "matches": true
+    },
+    {
+      "sourceParagraphIndex": 31,
+      "text": "蘊節終了。",
+      "matches": true
+    },
+    {
+      "sourceParagraphIndex": 33,
+      "text": "處節終了。",
+      "matches": true
+    },
+    {
+      "sourceParagraphIndex": 35,
+      "text": "覺支節終了。",
+      "matches": true
+    },
+    {
+      "sourceParagraphIndex": 37,
+      "text": "初誦品終了。",
+      "matches": true
+    },
+    {
+      "sourceParagraphIndex": 71,
+      "text": "諦節終了。",
+      "matches": true
+    },
+    {
+      "sourceParagraphIndex": 72,
+      "text": "隨觀法終了。",
+      "matches": true
+    },
+    {
+      "sourceParagraphIndex": 77,
+      "text": "念住大經第十終了。",
+      "matches": true
+    }
+  ],
+  "targetedLocations": [
+    {
+      "sourceParagraphIndex": 37,
+      "previousBodyParagraph": 36,
+      "afterUnitId": "mn10-u022"
+    },
+    {
+      "sourceParagraphIndex": 71,
+      "previousBodyParagraph": 70,
+      "afterUnitId": "mn10-u055"
+    },
+    {
+      "sourceParagraphIndex": 72,
+      "previousBodyParagraph": 70,
+      "afterUnitId": "mn10-u055"
+    }
+  ],
+  "scope": "All18 colophon source locators checked; targeted independent surrounding-body correspondence at37/71/72. Final rendered ordering is covered by final browser QA."
+}

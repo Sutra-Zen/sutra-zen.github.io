@@ -1,0 +1,569 @@
+{
+  "result": "pass",
+  "results": [
+    {
+      "id": "entry",
+      "point": {
+        "x": -35.208333333333336,
+        "z": 32.37223232619663,
+        "y": 0,
+        "height": 0
+      },
+      "surface": {
+        "walkable": true,
+        "height": 0,
+        "kind": "sea",
+        "surfaceId": "northsea-open-water",
+        "pathId": "sea-lane",
+        "transport": "boat",
+        "blockedReason": null,
+        "x": -35.208333333333336,
+        "z": 32.37223232619663,
+        "y": 0,
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "pixel": {
+          "x": 200,
+          "y": 1137.5
+        },
+        "lockedLandmark": null,
+        "gateId": null
+      },
+      "legal": true
+    },
+    {
+      "id": "faculties_overview",
+      "point": {
+        "x": -26.145833333333332,
+        "z": 5.395129337085906,
+        "y": 0.055,
+        "height": 0.055
+      },
+      "surface": {
+        "walkable": true,
+        "height": 0.06,
+        "kind": "dock",
+        "surfaceId": "faith-dock-join-1",
+        "pathId": "faith-dock",
+        "transport": "walk",
+        "blockedReason": null,
+        "x": -26.145833333333332,
+        "z": 5.395129337085906,
+        "y": 0.06,
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "pixel": {
+          "x": 417.5,
+          "y": 678.6651471862576
+        },
+        "lockedLandmark": null,
+        "gateId": null
+      },
+      "legal": true
+    },
+    {
+      "id": "faith-root-power",
+      "point": {
+        "x": -25.989583333333332,
+        "z": -1.6228802130211615,
+        "y": 0.55,
+        "height": 0.55
+      },
+      "surface": {
+        "walkable": true,
+        "height": 0.5500000000000002,
+        "kind": "path",
+        "surfaceId": "faith-stone-path-join-6",
+        "pathId": "faith-stone-path",
+        "transport": "walk",
+        "blockedReason": null,
+        "x": -25.989583333333332,
+        "z": -1.6228802130211615,
+        "y": 0.5500000000000002,
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "pixel": {
+          "x": 421.25,
+          "y": 551.25
+        },
+        "lockedLandmark": null,
+        "gateId": null
+      },
+      "legal": true
+    },
+    {
+      "id": "mindfulness-root-power",
+      "point": {
+        "x": -14.583333333333334,
+        "z": 20.960776262794436,
+        "y": 0.3,
+        "height": 0.3
+      },
+      "surface": {
+        "walkable": true,
+        "height": 0.30000000000000004,
+        "kind": "platform",
+        "surfaceId": "mindfulness-observation-forecourt-segment-2",
+        "pathId": "mindfulness-observation-forecourt",
+        "transport": "walk",
+        "blockedReason": null,
+        "x": -14.583333333333334,
+        "z": 20.960776262794436,
+        "y": 0.30000000000000004,
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "pixel": {
+          "x": 695,
+          "y": 938.75
+        },
+        "lockedLandmark": null,
+        "gateId": null
+      },
+      "legal": true
+    },
+    {
+      "id": "effort-root-power",
+      "point": {
+        "x": -6.40625,
+        "z": -1.649223256647563,
+        "y": 0.45,
+        "height": 0.45
+      },
+      "surface": {
+        "walkable": true,
+        "height": 0.45,
+        "kind": "path",
+        "surfaceId": "energy-garden-path-join-4",
+        "pathId": "energy-garden-path",
+        "transport": "walk",
+        "blockedReason": null,
+        "x": -6.40625,
+        "z": -1.649223256647563,
+        "y": 0.45,
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "pixel": {
+          "x": 891.25,
+          "y": 552.5
+        },
+        "lockedLandmark": null,
+        "gateId": null
+      },
+      "legal": true
+    },
+    {
+      "id": "concentration-root-power",
+      "point": {
+        "x": 21.041666666666668,
+        "z": 20.203235829937654,
+        "y": 0.5,
+        "height": 0.5
+      },
+      "surface": {
+        "walkable": true,
+        "height": 0.5,
+        "kind": "path",
+        "surfaceId": "concentration-pool-east-path-join-5",
+        "pathId": "concentration-pool-east-path",
+        "transport": "walk",
+        "blockedReason": null,
+        "x": 21.041666666666668,
+        "z": 20.203235829937654,
+        "y": 0.5,
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "pixel": {
+          "x": 1550,
+          "y": 922.5
+        },
+        "lockedLandmark": null,
+        "gateId": null
+      },
+      "legal": true
+    },
+    {
+      "id": "wisdom-root-power",
+      "point": {
+        "x": 32.135416666666664,
+        "z": -3.371844555217912,
+        "y": 1.6,
+        "height": 1.6
+      },
+      "surface": {
+        "walkable": true,
+        "height": 1.6,
+        "kind": "stairs",
+        "surfaceId": "wisdom-stone-stairs-join-5",
+        "pathId": "wisdom-stone-stairs",
+        "transport": "walk",
+        "blockedReason": null,
+        "x": 32.135416666666664,
+        "z": -3.371844555217912,
+        "y": 1.6,
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "pixel": {
+          "x": 1816.25,
+          "y": 503.75
+        },
+        "lockedLandmark": null,
+        "gateId": null
+      },
+      "legal": true
+    },
+    {
+      "id": "awakening_overview",
+      "point": {
+        "x": -15.15625,
+        "z": -17.94703844070727,
+        "y": 0.725,
+        "height": 0.725
+      },
+      "surface": {
+        "walkable": true,
+        "height": 0.725,
+        "kind": "stairs",
+        "surfaceId": "snow-camp-stairs-segment-4",
+        "pathId": "snow-camp-stairs",
+        "transport": "walk",
+        "blockedReason": null,
+        "x": -15.15625,
+        "z": -17.94703844070727,
+        "y": 0.725,
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "pixel": {
+          "x": 681.25,
+          "y": 271.25000000000006
+        },
+        "lockedLandmark": null,
+        "gateId": null
+      },
+      "legal": true
+    },
+    {
+      "id": "dock-faith",
+      "point": {
+        "x": -26.145833333333332,
+        "z": 7.623494984667466,
+        "y": 0,
+        "height": 0
+      },
+      "surface": {
+        "walkable": true,
+        "height": 0,
+        "kind": "sea",
+        "surfaceId": "northsea-open-water",
+        "pathId": "sea-lane",
+        "transport": "boat",
+        "blockedReason": null,
+        "x": -26.145833333333332,
+        "z": 7.623494984667466,
+        "y": 0,
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "pixel": {
+          "x": 417.5,
+          "y": 717.5
+        },
+        "lockedLandmark": null,
+        "gateId": null
+      },
+      "legal": true
+    },
+    {
+      "id": "dock-mindfulness",
+      "point": {
+        "x": -17.447916666666668,
+        "z": 27.879157987407112,
+        "y": 0,
+        "height": 0
+      },
+      "surface": {
+        "walkable": true,
+        "height": 0,
+        "kind": "sea",
+        "surfaceId": "northsea-open-water",
+        "pathId": "sea-lane",
+        "transport": "boat",
+        "blockedReason": null,
+        "x": -17.447916666666668,
+        "z": 27.879157987407112,
+        "y": 0,
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "pixel": {
+          "x": 626.25,
+          "y": 1061.25
+        },
+        "lockedLandmark": null,
+        "gateId": null
+      },
+      "legal": true
+    },
+    {
+      "id": "dock-energy",
+      "point": {
+        "x": -7.135416666666667,
+        "z": 7.6971519410410645,
+        "y": 0,
+        "height": 0
+      },
+      "surface": {
+        "walkable": true,
+        "height": 0,
+        "kind": "sea",
+        "surfaceId": "northsea-open-water",
+        "pathId": "sea-lane",
+        "transport": "boat",
+        "blockedReason": null,
+        "x": -7.135416666666667,
+        "z": 7.6971519410410645,
+        "y": 0,
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "pixel": {
+          "x": 873.75,
+          "y": 718.75
+        },
+        "lockedLandmark": null,
+        "gateId": null
+      },
+      "legal": true
+    },
+    {
+      "id": "dock-concentration",
+      "point": {
+        "x": 13.229166666666666,
+        "z": 29.86789580949428,
+        "y": 0,
+        "height": 0
+      },
+      "surface": {
+        "walkable": true,
+        "height": 0,
+        "kind": "sea",
+        "surfaceId": "northsea-open-water",
+        "pathId": "sea-lane",
+        "transport": "boat",
+        "blockedReason": null,
+        "x": 13.229166666666666,
+        "z": 29.86789580949428,
+        "y": 0,
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "pixel": {
+          "x": 1362.5,
+          "y": 1095
+        },
+        "lockedLandmark": null,
+        "gateId": null
+      },
+      "legal": true
+    },
+    {
+      "id": "dock-wisdom",
+      "point": {
+        "x": 25,
+        "z": 9.09663411213944,
+        "y": 0,
+        "height": 0
+      },
+      "surface": {
+        "walkable": true,
+        "height": 0,
+        "kind": "sea",
+        "surfaceId": "northsea-open-water",
+        "pathId": "sea-lane",
+        "transport": "boat",
+        "blockedReason": null,
+        "x": 25,
+        "z": 9.09663411213944,
+        "y": 0,
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "pixel": {
+          "x": 1645,
+          "y": 742.5
+        },
+        "lockedLandmark": null,
+        "gateId": null
+      },
+      "legal": true
+    },
+    {
+      "id": "dock-snow",
+      "point": {
+        "x": -18.541666666666668,
+        "z": -10.201488457743421,
+        "y": 0,
+        "height": 0
+      },
+      "surface": {
+        "walkable": true,
+        "height": 0,
+        "kind": "sea",
+        "surfaceId": "northsea-open-water",
+        "pathId": "sea-lane",
+        "transport": "boat",
+        "blockedReason": null,
+        "x": -18.541666666666668,
+        "z": -10.201488457743421,
+        "y": 0,
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "pixel": {
+          "x": 600,
+          "y": 415
+        },
+        "lockedLandmark": null,
+        "gateId": null
+      },
+      "legal": true
+    }
+  ],
+  "plans": [
+    {
+      "id": "faculties_overview",
+      "exists": true,
+      "ms": 41,
+      "distance": 42.59314705512086,
+      "seconds": 2.5901395502590017,
+      "waypoints": 75,
+      "seaDistance": 42.132548360505666,
+      "landDistance": 0.4605986946151912
+    },
+    {
+      "id": "faith-root-power",
+      "exists": true,
+      "ms": 16,
+      "distance": 53.47737523050857,
+      "seconds": 4.5337517244353815,
+      "waypoints": 97,
+      "seaDistance": 42.132548360505666,
+      "landDistance": 11.344826870002912
+    },
+    {
+      "id": "mindfulness-root-power",
+      "exists": true,
+      "ms": 11,
+      "distance": 31.94846972530146,
+      "seconds": 2.4847052715511415,
+      "waypoints": 57,
+      "seaDistance": 27.051180306922614,
+      "landDistance": 4.897289418378848
+    },
+    {
+      "id": "effort-root-power",
+      "exists": true,
+      "ms": 33,
+      "distance": 107.52068281148098,
+      "seconds": 7.350506784693251,
+      "waypoints": 191,
+      "seaDistance": 99.53676722579817,
+      "landDistance": 7.983915585682792
+    },
+    {
+      "id": "concentration-root-power",
+      "exists": true,
+      "ms": 19,
+      "distance": 72.43295002833545,
+      "seconds": 5.775599774776258,
+      "waypoints": 130,
+      "seaDistance": 60.134386934382675,
+      "landDistance": 12.298563093952808
+    },
+    {
+      "id": "wisdom-root-power",
+      "exists": true,
+      "ms": 31,
+      "distance": 116.02105346520203,
+      "seconds": 8.409121441135497,
+      "waypoints": 208,
+      "seaDistance": 103.39496009226502,
+      "landDistance": 12.626093372937031
+    },
+    {
+      "id": "awakening_overview",
+      "exists": true,
+      "ms": 25,
+      "distance": 80.68257732627352,
+      "seconds": 5.594562333788564,
+      "waypoints": 145,
+      "seaDistance": 74.02954238558638,
+      "landDistance": 6.653034940687151
+    }
+  ],
+  "terrain": {
+    "version": "northern-sea-1",
+    "nativeSize": [
+      1672,
+      941
+    ],
+    "logicalSize": [
+      2090,
+      1176.25
+    ],
+    "speed": 5.6,
+    "seaSpeed": 16.8,
+    "transport": "automatic only through authored dock corridors",
+    "floorPolygons": 85,
+    "landMasses": 9,
+    "physicalObjects": 9,
+    "routeCount": 29,
+    "portalIds": [
+      "fjord"
+    ],
+    "bookIds": [
+      "five-roots-powers",
+      "seven-factors"
+    ],
+    "readingGatesSeparate": true,
+    "counters": {
+      "samples": 24467,
+      "motions": 380
+    }
+  }
+}

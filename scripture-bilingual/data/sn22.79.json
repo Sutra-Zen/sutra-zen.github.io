@@ -1,0 +1,800 @@
+{
+  "id": "sn22.79",
+  "titleZh": "被食經",
+  "titleEn": "Bitable",
+  "authors": {
+    "en": "Bhikkhu Sujato",
+    "zh": "莊春江"
+  },
+  "sources": {
+    "en": {
+      "uid": "sn22.79",
+      "language": "en",
+      "file": "sources/sn22.79-sujato.json",
+      "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn22/sn22.79_translation-en-sujato.json",
+      "repository": "https://github.com/suttacentral/bilara-data",
+      "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+      "path": "translation/en/sujato/sutta/sn/sn22/sn22.79_translation-en-sujato.json",
+      "bytes": 10673,
+      "sha256": "9d1c948c778cfcc62e704f5c094f942aa714e41a0600a4012651d47843d40dc0",
+      "retrievedUtc": "2026-12-03T00:53:54.438102+00:00",
+      "author": "Bhikkhu Sujato",
+      "license": "CC0-1.0",
+      "displayUrl": "https://suttacentral.net/sn22.79/en/sujato"
+    },
+    "zh": {
+      "uid": "sn22.79",
+      "language": "zh",
+      "file": "sources/sn22.79-zhuang.html",
+      "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn22/sn22.79.html",
+      "repository": "https://github.com/suttacentral/sc-data",
+      "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+      "path": "html_text/zh/pli/sutta/sn/sn22/sn22.79.html",
+      "bytes": 7288,
+      "sha256": "dfcdd4a7c9612f25a3bc49579e45fc6ca798ecc0709237ff607019646e3aad03",
+      "retrievedUtc": "2026-12-03T00:53:54.461312+00:00",
+      "author": "莊春江",
+      "license": "CC-BY-NC-SA-4.0",
+      "displayUrl": "https://suttacentral.net/sn22.79/zh/zhuang",
+      "sourceFooter": [
+        "莊春江譯。",
+        "Retrieved from http://agama.buddhason.org/",
+        "Prepared for SuttaCentral by Bhikkhu Sujato."
+      ]
+    }
+  },
+  "idPolicy": "Unit IDs and zhParagraphIds are local stable artifact IDs; enSegmentIds are original Bilara keys.",
+  "rendering": {
+    "format": "plain-text",
+    "order": [
+      "en",
+      "zh"
+    ],
+    "paragraphBreak": "\n\n",
+    "verseLineBreak": "\n"
+  },
+  "units": [
+    {
+      "id": "sn22.79-u001",
+      "en": "At Sāvatthī.",
+      "zh": "起源於舍衛城。",
+      "enSegmentIds": [
+        "sn22.79:1.1"
+      ],
+      "zhParagraphIds": [
+        "sn22.79-zh-p001"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn22.79-u002",
+      "en": "“Mendicants, whatever ascetics and brahmins recollect many kinds of past lives, all recollect the five grasping aggregates, or one of them. What five?",
+      "zh": "「比丘們！凡任何沙門或婆羅門回憶種種前世住處之回憶時，都在這五取蘊上回憶，或者其中之一，哪五個呢？",
+      "enSegmentIds": [
+        "sn22.79:1.2",
+        "sn22.79:1.3"
+      ],
+      "zhParagraphIds": [
+        "sn22.79-zh-p002"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn22.79-u003",
+      "en": "‘I had such form in the past.’ Recollecting thus, it’s only form that they recollect.",
+      "zh": "『我過去世有這樣的色』：比丘們！這樣回憶時，就是回憶色。",
+      "enSegmentIds": [
+        "sn22.79:1.4",
+        "sn22.79:1.5"
+      ],
+      "zhParagraphIds": [
+        "sn22.79-zh-p003"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn22.79-u004",
+      "en": "‘I had such feeling …",
+      "zh": "『我過去世有這樣的受』：比丘們！這樣回憶時，就是回憶受。",
+      "enSegmentIds": [
+        "sn22.79:1.6",
+        "sn22.79:1.7"
+      ],
+      "zhParagraphIds": [
+        "sn22.79-zh-p004"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn22.79-u005",
+      "en": "perception … choices … consciousness in the past.’ Recollecting thus, it’s only consciousness that they recollect.",
+      "zh": "『我過去世有這樣的想』……『我過去世有這樣的行』……『我過去世有這樣的識』：比丘們！這樣回憶時，就是回憶識。",
+      "enSegmentIds": [
+        "sn22.79:1.8",
+        "sn22.79:1.9",
+        "sn22.79:1.10",
+        "sn22.79:1.11"
+      ],
+      "zhParagraphIds": [
+        "sn22.79-zh-p005"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn22.79-u006",
+      "en": "And why do you call it form? It’s deformed; that’s why it’s called ‘form’. Deformed by what? Deformed by cold, heat, hunger, and thirst, and deformed by the touch of flies, mosquitoes, wind, sun, and reptiles. It’s deformed; that’s why it’s called ‘form’.",
+      "zh": "又，比丘們！為什麼你們稱它為色？比丘們！『變壞』，因此被稱為『色』，被什麼變壞？被寒、暑、飢、渴變壞，被與蠅、蚊、風、日、蛇的接觸而變壞，比丘們！『變壞』，因此被稱為『色』。",
+      "enSegmentIds": [
+        "sn22.79:2.1",
+        "sn22.79:2.2",
+        "sn22.79:2.3",
+        "sn22.79:2.4",
+        "sn22.79:2.5"
+      ],
+      "zhParagraphIds": [
+        "sn22.79-zh-p006"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn22.79-u007",
+      "en": "And why do you call it feeling? It feels; that’s why it’s called ‘feeling’. And what does it feel? It feels pleasure, pain, and neutral. It feels; that’s why it’s called ‘feeling’.",
+      "zh": "又，比丘們！為什麼你們稱它為受？比丘們！『感受』，因此被稱為『受』，感受什麼呢？感受苦、樂、不苦不樂，比丘們！『感受』，因此被稱為『受』。",
+      "enSegmentIds": [
+        "sn22.79:3.1",
+        "sn22.79:3.2",
+        "sn22.79:3.3",
+        "sn22.79:3.4",
+        "sn22.79:3.5"
+      ],
+      "zhParagraphIds": [
+        "sn22.79-zh-p007"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn22.79-u008",
+      "en": "And why do you call it perception? It perceives; that’s why it’s called ‘perception’. And what does it perceive? It perceives blue, yellow, red, and white. It perceives; that’s why it’s called ‘perception’.",
+      "zh": "又，比丘們！為什麼你們稱它為想？比丘們！『認知』，因此被稱為『想』，認知什麼呢？認知藍、黃、紅、白，比丘們！『認知』，因此被稱為『想』。",
+      "enSegmentIds": [
+        "sn22.79:4.1",
+        "sn22.79:4.2",
+        "sn22.79:4.3",
+        "sn22.79:4.4",
+        "sn22.79:4.5"
+      ],
+      "zhParagraphIds": [
+        "sn22.79-zh-p008"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn22.79-u009",
+      "en": "And why do you call them choices? Choices produce conditioned phenomena; that’s why they’re called ‘choices’. And what are the conditioned phenomena that they produce? Form is a conditioned phenomenon; choices are what make it into form. Feeling is a conditioned phenomenon; choices are what make it into feeling. Perception is a conditioned phenomenon; choices are what make it into perception. Choices are conditioned phenomena; choices are what make them into choices. Consciousness is a conditioned phenomenon; choices are what make it into consciousness. Choices produce conditioned phenomena; that’s why they’re called ‘choices’.",
+      "zh": "又，比丘們！為什麼你們稱它為行？比丘們！『作被作的』，因此被稱為『行』，作什麼被作的呢？以色的特性而作被作的色；以受的特性而作被作的受；以想的特性而作被作的想；以行的特性而作被作的行；以識的特性而作被作的識，比丘們！『作被作的』，因此被稱為『行』。",
+      "enSegmentIds": [
+        "sn22.79:5.1",
+        "sn22.79:5.2",
+        "sn22.79:5.3",
+        "sn22.79:5.4",
+        "sn22.79:5.5"
+      ],
+      "zhParagraphIds": [
+        "sn22.79-zh-p009"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn22.79-u010",
+      "en": "And why do you call it consciousness? It cognizes; that’s why it’s called ‘consciousness’. And what does it cognize? It cognizes sour, bitter, pungent, sweet, hot, mild, salty, and bland. It cognizes; that’s why it’s called ‘consciousness’.",
+      "zh": "又，比丘們！為什麼你們稱它為識？比丘們！『識知』，因此被稱為『識』，識知什麼呢？識知酸、苦、辛、甜，刺激、不刺激，鹹、不鹹，比丘們！『識知』，因此被稱為『識』。",
+      "enSegmentIds": [
+        "sn22.79:6.1",
+        "sn22.79:6.2",
+        "sn22.79:6.3",
+        "sn22.79:6.4",
+        "sn22.79:6.5"
+      ],
+      "zhParagraphIds": [
+        "sn22.79-zh-p010"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn22.79-u011",
+      "en": "A learned noble disciple reflects on this: ‘Currently I’m bitten by form. In the past I was also bitten by form just like now. If I were to look forward to enjoying form in the future, I’d be bitten by form in the future just as I am today.’",
+      "zh": "在那裡，比丘們！已受教導的聖弟子像這樣深慮：『我現在被色所食，過去世也被色所食，猶如現在被色所食一樣，而如果我歡喜未來色，未來世也會被色所食，猶如現在被色所食一樣。』",
+      "enSegmentIds": [
+        "sn22.79:7.1",
+        "sn22.79:7.2",
+        "sn22.79:7.3",
+        "sn22.79:7.4"
+      ],
+      "zhParagraphIds": [
+        "sn22.79-zh-p011"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn22.79-u012",
+      "en": "Reflecting like this they are not concerned with past form, they don’t look forward to enjoying future form, and they practice for disillusionment, dispassion, and cessation regarding present form.",
+      "zh": "他像這樣深慮後，於過去色無期待，不歡喜未來色，對現在色是為了厭、離貪、滅的行者。",
+      "enSegmentIds": [
+        "sn22.79:7.5",
+        "sn22.79:7.6",
+        "sn22.79:7.7"
+      ],
+      "zhParagraphIds": [
+        "sn22.79-zh-p012"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn22.79-u013",
+      "en": "‘Currently I’m bitten by feeling …",
+      "zh": "『我現在被受所食，過去世也被受所食，猶如現在被受所食一樣，而如果我歡喜未來受，未來世也會被受所食，猶如現在被受所食一樣。』",
+      "enSegmentIds": [
+        "sn22.79:8.1",
+        "sn22.79:8.2",
+        "sn22.79:8.3",
+        "sn22.79:8.4"
+      ],
+      "zhParagraphIds": [
+        "sn22.79-zh-p013"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn22.79-u014",
+      "en": "perception … choices …       consciousness. In the past I was also bitten by consciousness just like now. If I were to look forward to enjoying consciousness in the future, I’d be bitten by consciousness in the future just as I am today.’  Reflecting like this they are not concerned with past consciousness, they don’t look forward to enjoying future consciousness, and they practice for disillusionment, dispassion, and cessation regarding present consciousness.",
+      "zh": "他像這樣深慮後，於過去受無期待，不歡喜未來受，對現在受是為了厭、離貪、滅的行者。『我現在被想所食……（中略）』……『我現在被行所食，過去世也被行所食，猶如現在被行所食一樣，而如果我歡喜未來行，未來世也會被行所食，猶如現在被行所食一樣。』他像這樣深慮後，於過去行無期待，不歡喜未來行，對現在行是為了厭、離貪、滅的行者。『我現在被識所食，過去世也被識所食，猶如現在被識所食一樣，而如果我歡喜未來識，未來世也會被識所食，猶如現在被識所食一樣。』他像這樣深慮後，於過去識無期待，不歡喜未來識，對現在識是為了厭、離貪、滅的行者。",
+      "enSegmentIds": [
+        "sn22.79:8.5",
+        "sn22.79:8.6",
+        "sn22.79:8.7",
+        "sn22.79:9.1",
+        "sn22.79:9.2",
+        "sn22.79:9.3",
+        "sn22.79:9.4",
+        "sn22.79:9.5",
+        "sn22.79:9.6",
+        "sn22.79:9.7",
+        "sn22.79:9.8",
+        "sn22.79:10.1",
+        "sn22.79:10.2",
+        "sn22.79:10.3",
+        "sn22.79:10.4",
+        "sn22.79:10.5",
+        "sn22.79:10.6",
+        "sn22.79:10.7"
+      ],
+      "zhParagraphIds": [
+        "sn22.79-zh-p014"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn22.79-u015",
+      "en": "What do you think, mendicants? Is form permanent or impermanent?”",
+      "zh": "比丘們！你們怎麼想：色是常的，還是無常的？」",
+      "enSegmentIds": [
+        "sn22.79:11.1",
+        "sn22.79:11.2"
+      ],
+      "zhParagraphIds": [
+        "sn22.79-zh-p015"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn22.79-u016",
+      "en": "“Impermanent, sir.”",
+      "zh": "「無常的，大德！」",
+      "enSegmentIds": [
+        "sn22.79:11.3"
+      ],
+      "zhParagraphIds": [
+        "sn22.79-zh-p016"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn22.79-u017",
+      "en": "“But if it’s impermanent, is it suffering or happiness?”",
+      "zh": "「而凡為無常的，是苦的，或是樂的呢？」",
+      "enSegmentIds": [
+        "sn22.79:11.4"
+      ],
+      "zhParagraphIds": [
+        "sn22.79-zh-p017"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn22.79-u018",
+      "en": "“Suffering, sir.”",
+      "zh": "「苦的，大德！」",
+      "enSegmentIds": [
+        "sn22.79:11.5"
+      ],
+      "zhParagraphIds": [
+        "sn22.79-zh-p018"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn22.79-u019",
+      "en": "“But if it’s impermanent, suffering, and perishable, is it fit to be regarded thus: ‘This is mine, I am this, this is my self’?”",
+      "zh": "「而凡為無常的、苦的、變易法，適合被這樣認為：『這是我的，我是這個，這是我的真我』嗎？」",
+      "enSegmentIds": [
+        "sn22.79:11.6",
+        "sn22.79:11.7"
+      ],
+      "zhParagraphIds": [
+        "sn22.79-zh-p019"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn22.79-u020",
+      "en": "“No, sir.”",
+      "zh": "「不，大德！」",
+      "enSegmentIds": [
+        "sn22.79:11.8"
+      ],
+      "zhParagraphIds": [
+        "sn22.79-zh-p020"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn22.79-u021",
+      "en": "“Is feeling … perception … choices … consciousness permanent or impermanent?”",
+      "zh": "「受……想……行……識是常的，或是無常的呢？」",
+      "enSegmentIds": [
+        "sn22.79:11.9",
+        "sn22.79:11.10",
+        "sn22.79:11.11",
+        "sn22.79:11.12"
+      ],
+      "zhParagraphIds": [
+        "sn22.79-zh-p021"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn22.79-u022",
+      "en": "“Impermanent, sir.”",
+      "zh": "「無常的，大德！」",
+      "enSegmentIds": [
+        "sn22.79:11.13"
+      ],
+      "zhParagraphIds": [
+        "sn22.79-zh-p022"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn22.79-u023",
+      "en": "“But if it’s impermanent, is it suffering or happiness?”",
+      "zh": "「而凡為無常的，是苦的，或是樂的呢？」",
+      "enSegmentIds": [
+        "sn22.79:11.14"
+      ],
+      "zhParagraphIds": [
+        "sn22.79-zh-p023"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn22.79-u024",
+      "en": "“Suffering, sir.”",
+      "zh": "「苦，大德！」",
+      "enSegmentIds": [
+        "sn22.79:11.15"
+      ],
+      "zhParagraphIds": [
+        "sn22.79-zh-p024"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn22.79-u025",
+      "en": "“But if it’s impermanent, suffering, and perishable, is it fit to be regarded thus: ‘This is mine, I am this, this is my self’?”",
+      "zh": "「而凡為無常的、苦的、變易法，適合被這樣認為：『這是我的，我是這個，這是我的真我』嗎？」",
+      "enSegmentIds": [
+        "sn22.79:11.16",
+        "sn22.79:11.17"
+      ],
+      "zhParagraphIds": [
+        "sn22.79-zh-p025"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn22.79-u026",
+      "en": "“No, sir.”",
+      "zh": "「不，大德！」",
+      "enSegmentIds": [
+        "sn22.79:11.18"
+      ],
+      "zhParagraphIds": [
+        "sn22.79-zh-p026"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn22.79-u027",
+      "en": "“So you should truly see any kind of form at all—past, future, or present; internal or external; solid or subtle; inferior or superior; far or near: <em>all</em> form—with right understanding: ‘This is not mine, I am not this, this is not my self.’",
+      "zh": "「比丘們！因此，在這裡，凡任何色，不論過去、未來、現在，或內、或外，或粗、或細，或下劣、或勝妙，或遠、或近，所有色應該以正確之慧被這樣如實看作：『這不是我的，我不是這個，這不是我的真我。』",
+      "enSegmentIds": [
+        "sn22.79:11.19"
+      ],
+      "zhParagraphIds": [
+        "sn22.79-zh-p027"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn22.79-u028",
+      "en": "You should truly see any kind of feeling … perception … choices … consciousness at all—past, future, or present; internal or external; solid or subtle; inferior or superior; far or near: <em>all</em> consciousness—with right understanding: ‘This is not mine, I am not this, this is not my self.’",
+      "zh": "凡任何受……凡任何想……凡任何行……凡任何識，不論過去、未來、現在，或內、或外，或粗、或細，或下劣、或勝妙，或遠、或近，所有識應該以正確之慧被這樣如實看作：『這不是我的，我不是這個，這不是我的真我。』",
+      "enSegmentIds": [
+        "sn22.79:11.20",
+        "sn22.79:11.21",
+        "sn22.79:11.22",
+        "sn22.79:11.23"
+      ],
+      "zhParagraphIds": [
+        "sn22.79-zh-p028"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn22.79-u029",
+      "en": "This is called a noble disciple who gets rid of and doesn’t accumulate; who gives up and doesn’t grasp; who unmeshes and doesn’t enmesh; who dissipates and doesn’t get clouded.",
+      "zh": "比丘們！這被稱為：聖弟子拆解而不組成；捨斷而不執取；驅散而不積聚；熄滅而不點燃。",
+      "enSegmentIds": [
+        "sn22.79:12.1",
+        "sn22.79:12.2",
+        "sn22.79:12.3",
+        "sn22.79:12.4"
+      ],
+      "zhParagraphIds": [
+        "sn22.79-zh-p029"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn22.79-u030",
+      "en": "And what things do they get rid of and not accumulate? They get rid of form and don’t accumulate it. They get rid of feeling … perception … choices … consciousness and don’t accumulate it.",
+      "zh": "他拆解而不組成什麼？他拆解而不組成色；拆解而不組成受、想、行、識。",
+      "enSegmentIds": [
+        "sn22.79:12.5",
+        "sn22.79:12.6",
+        "sn22.79:12.7",
+        "sn22.79:12.8",
+        "sn22.79:12.9",
+        "sn22.79:12.10"
+      ],
+      "zhParagraphIds": [
+        "sn22.79-zh-p030"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn22.79-u031",
+      "en": "And what things do they give up and not grasp? They give up form and don’t grasp it. They give up feeling … perception … choices … consciousness and don’t grasp it.",
+      "zh": "他捨斷而不執取什麼？他捨斷而不執取色；捨斷而不執取受、想、行、識。",
+      "enSegmentIds": [
+        "sn22.79:12.11",
+        "sn22.79:12.12",
+        "sn22.79:12.13",
+        "sn22.79:12.14",
+        "sn22.79:12.15",
+        "sn22.79:12.16"
+      ],
+      "zhParagraphIds": [
+        "sn22.79-zh-p031"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn22.79-u032",
+      "en": "And what things do they unmesh and not enmesh? They unmesh form and don’t enmesh it. They unmesh feeling … perception … choices … consciousness and don’t enmesh it.",
+      "zh": "他驅散而不積聚什麼？他驅散而不積聚色；驅散而不積聚受、想、行、識。",
+      "enSegmentIds": [
+        "sn22.79:12.17",
+        "sn22.79:12.18",
+        "sn22.79:12.19",
+        "sn22.79:12.20",
+        "sn22.79:12.21",
+        "sn22.79:12.22"
+      ],
+      "zhParagraphIds": [
+        "sn22.79-zh-p032"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn22.79-u033",
+      "en": "And what things do they dissipate and not get clouded by? They dissipate form and don’t get clouded by it. They dissipate feeling … perception … choices … consciousness and don’t get clouded by it.",
+      "zh": "他熄滅而不點燃什麼？他熄滅而不點燃色；熄滅而不點燃受、想、行、識。",
+      "enSegmentIds": [
+        "sn22.79:12.23",
+        "sn22.79:12.24",
+        "sn22.79:12.25",
+        "sn22.79:12.26",
+        "sn22.79:12.27",
+        "sn22.79:12.28"
+      ],
+      "zhParagraphIds": [
+        "sn22.79-zh-p033"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn22.79-u034",
+      "en": "Seeing this, a learned noble disciple grows disillusioned with form, feeling, perception, choices, and consciousness. Being disillusioned, desire fades away. When desire fades away they’re freed. When they’re freed, they know they’re freed. They understand: ‘Rebirth is ended, the spiritual journey has been completed, what had to be done has been done, there is nothing further for this place.’",
+      "zh": "比丘們！當這麼看時，已受教導的聖弟子在色上厭，在受上厭，在想上厭，在行上厭，在識上厭；厭者離染，經由離貪而解脫，當解脫時，有『［這是］解脫』之智，他了知：『出生已盡，梵行已完成，應該作的已作，不再有這樣［輪迴］的狀態了。』",
+      "enSegmentIds": [
+        "sn22.79:13.1",
+        "sn22.79:13.2",
+        "sn22.79:13.3"
+      ],
+      "zhParagraphIds": [
+        "sn22.79-zh-p034"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn22.79-u035",
+      "en": "This is called a mendicant who neither gets rid of nor accumulates, but remains after getting rid. They neither give up nor grasp, but remain after giving up. They neither unmesh nor enmesh, but remain after unmeshing. They neither dissipate nor get clouded, but remain after dissipating.",
+      "zh": "比丘們！這被稱為：比丘既不組成也不拆解，拆解後住立；既不捨斷也不執取，捨斷後住立；既不驅散也不積聚，驅散後住立；既不熄滅也不點燃，熄滅後住立。",
+      "enSegmentIds": [
+        "sn22.79:14.1"
+      ],
+      "zhParagraphIds": [
+        "sn22.79-zh-p035"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn22.79-u036",
+      "en": "And what things do they neither get rid of nor accumulate, but remain after getting rid of them? They neither get rid of nor accumulate form, but remain after getting rid of it. They neither get rid of nor accumulate feeling … perception … choices … consciousness, but remain after getting rid of it.",
+      "zh": "又，他拆解後住立什麼而既不組成也不拆解？他拆解後住立色而既不組成也不拆解；他拆解後住立受……想……行……他拆解後住立識而既不組成也不拆解。",
+      "enSegmentIds": [
+        "sn22.79:14.2",
+        "sn22.79:14.3",
+        "sn22.79:14.4",
+        "sn22.79:14.5",
+        "sn22.79:14.6",
+        "sn22.79:14.7"
+      ],
+      "zhParagraphIds": [
+        "sn22.79-zh-p036"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn22.79-u037",
+      "en": "And what things do they neither give up nor grasp, but remain after giving them up? They neither give up nor grasp form, but remain after giving it up. They neither give up nor grasp feeling … perception … choices … consciousness, but remain after giving it up.",
+      "zh": "又，他捨斷後住立什麼而既不捨斷也不執取？他捨斷後住立色而既不捨斷也不執取；他捨斷後住立受……想……行……他捨斷後住立識而既不捨斷也不執取。",
+      "enSegmentIds": [
+        "sn22.79:14.8",
+        "sn22.79:14.9",
+        "sn22.79:14.10",
+        "sn22.79:14.11",
+        "sn22.79:14.12",
+        "sn22.79:14.13"
+      ],
+      "zhParagraphIds": [
+        "sn22.79-zh-p037"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn22.79-u038",
+      "en": "And what things do they neither discard nor amass, but remain after discarding them? They neither unmesh nor enmesh form, but remain after unmeshing it. They neither unmesh nor enmesh feeling … perception … choices … consciousness, but remain after unmeshing it.",
+      "zh": "又，他驅散後住立什麼而既不驅散也不積聚？他驅散後住立色而既不驅散也不積聚；他驅散後住立受……想……行……他驅散後住立識而既不驅散也不積聚。",
+      "enSegmentIds": [
+        "sn22.79:14.14",
+        "sn22.79:14.15",
+        "sn22.79:14.16",
+        "sn22.79:14.17",
+        "sn22.79:14.18",
+        "sn22.79:14.19"
+      ],
+      "zhParagraphIds": [
+        "sn22.79-zh-p038"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn22.79-u039",
+      "en": "And what things do they neither dissipate nor get clouded by, but remain after dissipating them? They neither dissipate nor get clouded by form, but remain after dissipating it. They neither dissipate nor get clouded by feeling … perception … choices … consciousness, but remain after dissipating it.",
+      "zh": "又，他熄滅後住立什麼而既不熄滅也不點燃？他熄滅後住立色而既不熄滅也不點燃；他熄滅後住立受……想……行……他熄滅後住立識而既不熄滅也不點燃。",
+      "enSegmentIds": [
+        "sn22.79:14.20",
+        "sn22.79:14.21",
+        "sn22.79:14.22",
+        "sn22.79:14.23",
+        "sn22.79:14.24",
+        "sn22.79:14.25"
+      ],
+      "zhParagraphIds": [
+        "sn22.79-zh-p039"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn22.79-u040",
+      "en": "When a mendicant’s mind is freed like this, the gods together with Indra, the Divinity, and the Progenitor worship them from afar:",
+      "zh": "比丘們！這樣心解脫的比丘，帝釋天、梵天與生主神，必遠遠地禮敬：",
+      "enSegmentIds": [
+        "sn22.79:14.26"
+      ],
+      "zhParagraphIds": [
+        "sn22.79-zh-p040"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn22.79-u041",
+      "en": "‘Homage to you, O thoroughbred! Homage to you, supreme among men!",
+      "zh": "『禮敬你，賢駿人！禮敬你，最勝人！",
+      "enSegmentIds": [
+        "sn22.79:15.1",
+        "sn22.79:15.2"
+      ],
+      "zhParagraphIds": [
+        "sn22.79-zh-p041"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn22.79-u042",
+      "en": "We don’t understand the basis of your absorption.’”",
+      "zh": "我們不自證，你依止什麼修禪。』」",
+      "enSegmentIds": [
+        "sn22.79:15.3",
+        "sn22.79:15.4",
+        "sn22.79:15.5"
+      ],
+      "zhParagraphIds": [
+        "sn22.79-zh-p042"
+      ],
+      "kind": "prose"
+    }
+  ],
+  "paratext": {
+    "englishHeaders": [
+      {
+        "id": "sn22.79:0.1",
+        "text": "Linked Discourses 22.79 "
+      },
+      {
+        "id": "sn22.79:0.2",
+        "text": "8. Bitable "
+      },
+      {
+        "id": "sn22.79:0.3",
+        "text": "Bitable "
+      }
+    ],
+    "colophons": []
+  },
+  "alignmentNotes": [
+    "受的省略保留空英文segments；中文p14把受的結語與想、行、識全段合併，按該來源完整段落對齊。",
+    "Sujato英文原生em標記保留。"
+  ],
+  "licenses": {
+    "en": {
+      "spdx": "CC0-1.0",
+      "name": "CC0 1.0 Universal",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Bhikkhu Sujato"
+    },
+    "zh": {
+      "spdx": "CC-BY-NC-SA-4.0",
+      "name": "CC BY-NC-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+      "author": "莊春江"
+    },
+    "alignment": {
+      "spdx": "CC-BY-NC-SA-4.0",
+      "author": "SutraZen",
+      "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+    }
+  },
+  "sourceAudit": {
+    "artifactBase": "/workspace/artifacts/sutrazen-all-guides-bilingual",
+    "ownerGroup": "group-a",
+    "reports": [
+      {
+        "path": "group-a/fidelity-audit.json",
+        "sha256": "e1c24b9a3c51ff5c0cdc868bb2f3d315ef0280386ac06d70b5b578e109574c54",
+        "bytes": 17433
+      },
+      {
+        "path": "group-a/independent-fidelity-audit.json",
+        "sha256": "6cd1ba4d82536d68f669fecbad75bf8f36b1736896528c02cf2b40a8c7005d74",
+        "bytes": 8354
+      },
+      {
+        "path": "group-a/paratext-order-fix.json",
+        "sha256": "bf9dca5ef87996f9565e5908c0fd23c7e5fd6106e76d5011039dc9bc803b3977",
+        "bytes": 877
+      },
+      {
+        "path": "group-a/report.md",
+        "sha256": "3d128a313513149625e5eb75a84e319702da8a382283474ef37e45fe78070950",
+        "bytes": 9288
+      }
+    ],
+    "alignmentDataset": {
+      "path": "group-a/aligned-sn22.79.json",
+      "sha256": "d0d6ebac3dfd748e2944b47a093741f942482f8188aadf0da4a6c398c609326d"
+    }
+  },
+  "coverage": {
+    "importedDisplaySummary": {
+      "unitCount": 42,
+      "englishBodySegmentAssignments": 150,
+      "chineseBodyParagraphAssignments": 42,
+      "oneSidedUnits": [],
+      "supplementaryEnglishUnits": [],
+      "completeSourceSequenceDisplayWithoutUnicodeWhitespace": {
+        "en": {
+          "codePoints": 5793,
+          "sha256": "4109e1734407aa3396a3eae3546ff63d0ea931f1f1b07a04a7065919e95be1c5"
+        },
+        "zh": {
+          "codePoints": 2143,
+          "sha256": "fdcdbe45b837e33cc8e0d1ab66dba5367dce6d09d09d7c11094984a7ddf2d478"
+        }
+      },
+      "bodyDisplayWithoutUnicodeWhitespace": {
+        "en": {
+          "codePoints": 5793,
+          "sha256": "4109e1734407aa3396a3eae3546ff63d0ea931f1f1b07a04a7065919e95be1c5"
+        },
+        "zh": {
+          "codePoints": 2143,
+          "sha256": "fdcdbe45b837e33cc8e0d1ab66dba5367dce6d09d09d7c11094984a7ddf2d478"
+        }
+      },
+      "normalization": "HTML source markup to plain display text; br/j to line breaks; remove Unicode whitespace only for these summary hashes."
+    },
+    "sourceAudit": {
+      "artifactBase": "/workspace/artifacts/sutrazen-all-guides-bilingual",
+      "ownerGroup": "group-a",
+      "reports": [
+        {
+          "path": "group-a/fidelity-audit.json",
+          "sha256": "e1c24b9a3c51ff5c0cdc868bb2f3d315ef0280386ac06d70b5b578e109574c54",
+          "bytes": 17433
+        },
+        {
+          "path": "group-a/independent-fidelity-audit.json",
+          "sha256": "6cd1ba4d82536d68f669fecbad75bf8f36b1736896528c02cf2b40a8c7005d74",
+          "bytes": 8354
+        },
+        {
+          "path": "group-a/paratext-order-fix.json",
+          "sha256": "bf9dca5ef87996f9565e5908c0fd23c7e5fd6106e76d5011039dc9bc803b3977",
+          "bytes": 877
+        },
+        {
+          "path": "group-a/report.md",
+          "sha256": "3d128a313513149625e5eb75a84e319702da8a382283474ef37e45fe78070950",
+          "bytes": 9288
+        }
+      ],
+      "alignmentDataset": {
+        "path": "group-a/aligned-sn22.79.json",
+        "sha256": "d0d6ebac3dfd748e2944b47a093741f942482f8188aadf0da4a6c398c609326d"
+      }
+    }
+  }
+}

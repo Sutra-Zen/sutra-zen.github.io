@@ -1,0 +1,1083 @@
+{
+  "checkedUtc": "2026-12-03T01:43:41.161873+00:00",
+  "scope": "Read-only directed rechecks; no repository or original artifact writes",
+  "fixes": [
+    {
+      "id": "A-F2-sn22.82",
+      "status": "verified-resolved",
+      "dataColophons": [
+        {
+          "id": "sn22.82-zh-colophon-001",
+          "text": "被食品第八，其攝頌：",
+          "afterUnitId": "sn22.82-u057"
+        }
+      ],
+      "guide": "five-aggregates",
+      "headingOffset": 9723,
+      "verseOffset": 9824,
+      "headingPrecedesVerse": true
+    },
+    {
+      "id": "A-F2-sn48.10",
+      "status": "verified-resolved",
+      "dataColophons": [
+        {
+          "id": "sn48.10-zh-colophon-001",
+          "text": "單純品第一，其攝頌：",
+          "afterUnitId": "sn48.10-u011"
+        }
+      ],
+      "guide": "five-roots-powers",
+      "headingOffset": 4475,
+      "verseOffset": 4576,
+      "headingPrecedesVerse": true
+    },
+    {
+      "id": "A-schema",
+      "status": "verified-resolved-at-integration-layer",
+      "datasetsChecked": 25,
+      "allCoverageAndLanguageLicensesPresent": true
+    },
+    {
+      "id": "C-AUDIT-01",
+      "status": "verified-resolved",
+      "sa784": "SN45.21 full/resembling=false selected",
+      "sa785": "related, selected suttaId=null; original card retained",
+      "sa748": "related, selected suttaId=null; original card retained",
+      "directFullEdgesInFinalCMapping": 22,
+      "allNonResembling": true
+    },
+    {
+      "id": "C-AUDIT-02",
+      "status": "verified-resolved",
+      "passages": [
+        {
+          "uid": "dn2",
+          "segmentId": "dn2:45.21",
+          "colophon": {
+            "id": "dn2-en-colophon-45-21",
+            "language": "en",
+            "lang": "en",
+            "text": "The shorter section on ethics is complete. ",
+            "enSegmentIds": [
+              "dn2:45.21"
+            ],
+            "sourceUid": "dn2",
+            "afterUnitId": "dn2-u093"
+          }
+        },
+        {
+          "uid": "dn2",
+          "segmentId": "dn2:55.3",
+          "colophon": {
+            "id": "dn2-en-colophon-55-3",
+            "language": "en",
+            "lang": "en",
+            "text": "The middle section on ethics is complete. ",
+            "enSegmentIds": [
+              "dn2:55.3"
+            ],
+            "sourceUid": "dn2",
+            "afterUnitId": "dn2-u103"
+          }
+        },
+        {
+          "uid": "dn2",
+          "segmentId": "dn2:63.6",
+          "colophon": {
+            "id": "dn2-en-colophon-63-6",
+            "language": "en",
+            "lang": "en",
+            "text": "The longer section on ethics is complete. ",
+            "enSegmentIds": [
+              "dn2:63.6"
+            ],
+            "sourceUid": "dn2",
+            "afterUnitId": "dn2-u111"
+          }
+        },
+        {
+          "uid": "dn33",
+          "segmentId": "dn33:1.11.221",
+          "colophon": {
+            "id": "dn33-en-colophon-1-11-221",
+            "language": "en",
+            "lang": "en",
+            "text": "The first recitation section is complete. ",
+            "enSegmentIds": [
+              "dn33:1.11.221"
+            ],
+            "sourceUid": "dn33",
+            "afterUnitId": "dn33-u183"
+          }
+        },
+        {
+          "uid": "dn33",
+          "segmentId": "dn33:2.3.53",
+          "colophon": {
+            "id": "dn33-en-colophon-2-3-53",
+            "language": "en",
+            "lang": "en",
+            "text": "The second recitation section is complete. ",
+            "enSegmentIds": [
+              "dn33:2.3.53"
+            ],
+            "sourceUid": "dn33",
+            "afterUnitId": "dn33-u273"
+          }
+        }
+      ],
+      "sourceOrderRetest": "Source IDs reconstructed by inserting colophons after afterUnitId; exact original sequence and rendered text pass."
+    },
+    {
+      "id": "B-AN10.53-gap",
+      "status": "verified-source-difference-preserved",
+      "unitId": "an10.53-u004",
+      "explanation": "Original Chinese source omits the independent growth paragraph; English is retained with zh empty and an explicit note. No invented translation."
+    },
+    {
+      "id": "MN10-render-colophons",
+      "status": "verified-resolved-by-root-source-check-and-final-QA",
+      "sourceData": "All18 Chinese colophons complete, now located by afterUnitId from original sourceParagraphIndex.",
+      "rendererIssue": "Fixed: renderer accepts text/lang with en:null and inserts each colophon after its original preceding body unit.",
+      "releaseEvidence": "Root independent18-source-paragraph locator check and targeted3-guide12/12 browser retest pass; effective overall56/56, with physical Safari/PWA/publicTLS not claimed."
+    }
+  ],
+  "cRetest": {
+    "datasetCount": 25,
+    "unitCount": 1088,
+    "machineIssues": [],
+    "classificationWarnings": [],
+    "datasets": [
+      {
+        "uid": "an10.176",
+        "unitCount": 53,
+        "enSourceIds": 88,
+        "enBodyIds": 85,
+        "zhBodyParagraphs": 53,
+        "zhColophons": 0,
+        "enColophons": 0,
+        "checks": "passed",
+        "issues": [],
+        "artifactSha256": "041316de61db49d37c398e2e0c81c9811553e7dc5350479123fa9efd770f3776",
+        "sharedSha256": "bab54cb098261e966202c80215c6020b39786aa2e58138e8448ca15d1f74fefc"
+      },
+      {
+        "uid": "an11.1",
+        "unitCount": 24,
+        "enSourceIds": 38,
+        "enBodyIds": 35,
+        "zhBodyParagraphs": 24,
+        "zhColophons": 0,
+        "enColophons": 0,
+        "checks": "passed",
+        "issues": [],
+        "artifactSha256": "c56e4c06b22f51c9fcd69a1887a9dedf3baf2697fba9a34b3f22627fb4dd7844",
+        "sharedSha256": "516b003fe9192123fb6264f5c9fca801da24dd8865b1c4c745a622858688d3d0"
+      },
+      {
+        "uid": "an3.65",
+        "unitCount": 53,
+        "enSourceIds": 108,
+        "enBodyIds": 105,
+        "zhBodyParagraphs": 53,
+        "zhColophons": 0,
+        "enColophons": 0,
+        "checks": "passed",
+        "issues": [],
+        "artifactSha256": "c2094aa453f6ee36878464a7dd8bc6c3e302b0e669a39d843c9575ac0c55bd77",
+        "sharedSha256": "de942412e514f897ca2d99874817a5f949eb44c06e5b3738b99f797278cce28b"
+      },
+      {
+        "uid": "an4.88",
+        "unitCount": 6,
+        "enSourceIds": 20,
+        "enBodyIds": 17,
+        "zhBodyParagraphs": 6,
+        "zhColophons": 0,
+        "enColophons": 0,
+        "checks": "passed",
+        "issues": [],
+        "artifactSha256": "150108f91666dedf49adc3a9cc0c4b74601c7800b4a5ea8edf83d28043aa63a5",
+        "sharedSha256": "1cbd2cc22a5a21eaa431b2fc3baefb946f6eb992d709b72bc407d43c7743cf0c"
+      },
+      {
+        "uid": "dn2",
+        "unitCount": 144,
+        "enSourceIds": 650,
+        "enBodyIds": 645,
+        "zhBodyParagraphs": 144,
+        "zhColophons": 3,
+        "enColophons": 3,
+        "checks": "passed",
+        "issues": [],
+        "artifactSha256": "32ba8a014b2b63b4411f44ecfe9ea06592e1d6777c7503652c79806c8bea563b",
+        "sharedSha256": "2d82b8a740985228a6a0aa4cfc178e084714882b1602974e2211491f8c5033bd"
+      },
+      {
+        "uid": "dn27",
+        "unitCount": 52,
+        "enSourceIds": 323,
+        "enBodyIds": 321,
+        "zhBodyParagraphs": 52,
+        "zhColophons": 1,
+        "enColophons": 0,
+        "checks": "passed",
+        "issues": [],
+        "artifactSha256": "7e501227dbea50b489addf99d50846c4f56c82fd76526b0212163da37e8446eb",
+        "sharedSha256": "61ed29a0e04b725d9f3349b1ed4b1148d071de1fb64514079078bea0eab855f1"
+      },
+      {
+        "uid": "dn33",
+        "unitCount": 372,
+        "enSourceIds": 1167,
+        "enBodyIds": 1163,
+        "zhBodyParagraphs": 372,
+        "zhColophons": 3,
+        "enColophons": 2,
+        "checks": "passed",
+        "issues": [],
+        "artifactSha256": "64a1a7676c1057dd72aa11b514c2c88f69856b366951caa89a24b593ac22ec63",
+        "sharedSha256": "55f408703269b7d2e574161894b49a529e014dc2f7718ad7b1ea7c85899e4ede"
+      },
+      {
+        "uid": "mn117",
+        "unitCount": 46,
+        "enSourceIds": 152,
+        "enBodyIds": 150,
+        "zhBodyParagraphs": 46,
+        "zhColophons": 1,
+        "enColophons": 0,
+        "checks": "passed",
+        "issues": [],
+        "artifactSha256": "105ca5c69ebc4a9d24db856e2ccbb20e6324bf25f02fee18faad30c112d3e1dc",
+        "sharedSha256": "c0c99f6e0ffb032273dea1c23ba36f0c86a9c5d618981de7994ac0b694fa21ca"
+      },
+      {
+        "uid": "mn22",
+        "unitCount": 100,
+        "enSourceIds": 359,
+        "enBodyIds": 357,
+        "zhBodyParagraphs": 103,
+        "zhColophons": 1,
+        "enColophons": 0,
+        "checks": "passed",
+        "issues": [],
+        "artifactSha256": "cfca6931d63fab8bcc7390a5ea604bbda00b55e2acdf7caaa847678ee0095a37",
+        "sharedSha256": "6aef57bdef865ac11bfc3ac35eb40b325652ae7b7b7100ac3e081632b9c8c4e7"
+      },
+      {
+        "uid": "sn12.35",
+        "unitCount": 24,
+        "enSourceIds": 58,
+        "enBodyIds": 55,
+        "zhBodyParagraphs": 28,
+        "zhColophons": 0,
+        "enColophons": 0,
+        "checks": "passed",
+        "issues": [],
+        "artifactSha256": "10f8011485afa7730d5a84ad37d5af6c335f1e59fe09b6c1bea8d4ee01ab5dbd",
+        "sharedSha256": "98f40d502d0be8048ca5d64f9111f28f268bbaf579a7587599eaac4fcf2857e3"
+      },
+      {
+        "uid": "sn22.105",
+        "unitCount": 6,
+        "enSourceIds": 22,
+        "enBodyIds": 19,
+        "zhBodyParagraphs": 6,
+        "zhColophons": 0,
+        "enColophons": 0,
+        "checks": "passed",
+        "issues": [],
+        "artifactSha256": "804bb95fecd0dc5f4ab20a4028d7c40bb66c5a5acf9877ce7cbf829025aa17eb",
+        "sharedSha256": "480dc037671d96fe1e393faedb37c8055902173e660af926b2a96e77bf9222a0"
+      },
+      {
+        "uid": "sn22.99",
+        "unitCount": 9,
+        "enSourceIds": 32,
+        "enBodyIds": 29,
+        "zhBodyParagraphs": 9,
+        "zhColophons": 0,
+        "enColophons": 0,
+        "checks": "passed",
+        "issues": [],
+        "artifactSha256": "3a14564780510d0badb8639048b1aca9550233479b961db18c55dd2148e3d704",
+        "sharedSha256": "519815863b109aebef6af37d3386213c4b404dc9f99b3915342831e94b512b73"
+      },
+      {
+        "uid": "sn35.235",
+        "unitCount": 21,
+        "enSourceIds": 57,
+        "enBodyIds": 54,
+        "zhBodyParagraphs": 27,
+        "zhColophons": 0,
+        "enColophons": 0,
+        "checks": "passed",
+        "issues": [],
+        "artifactSha256": "cbb7f8c90382327b28d46e3c2651ca2e8a7361e7b55fd0fb7ea3ba6bcaf06401",
+        "sharedSha256": "8323dd466e97bfbe57ab4f37372b87ddeb856cb02d928001e130e5bdd7ec4e57"
+      },
+      {
+        "uid": "sn36.31",
+        "unitCount": 13,
+        "enSourceIds": 60,
+        "enBodyIds": 51,
+        "zhBodyParagraphs": 13,
+        "zhColophons": 3,
+        "enColophons": 1,
+        "checks": "passed",
+        "issues": [],
+        "artifactSha256": "ee009dd8d5d1dd3d6c3e01d14b429ee506304ed472017509169850a47cc553f4",
+        "sharedSha256": "f1b9e9d020b29f55c77d1e1e8ba0c94a319da44c50b35ffc0c19953ad36b18b2"
+      },
+      {
+        "uid": "sn38.16",
+        "unitCount": 8,
+        "enSourceIds": 21,
+        "enBodyIds": 9,
+        "zhBodyParagraphs": 8,
+        "zhColophons": 2,
+        "enColophons": 1,
+        "checks": "passed",
+        "issues": [],
+        "artifactSha256": "aae259b84e970a9adb66d61d6dcf35deb12e38ed6aa315a0eeb7e1291495509c",
+        "sharedSha256": "fbfdbca8b6b441546a90ed5d4a086b414bcc233d88f27bee88610e6eeb77df46"
+      },
+      {
+        "uid": "sn45.1",
+        "unitCount": 9,
+        "enSourceIds": 28,
+        "enBodyIds": 25,
+        "zhBodyParagraphs": 9,
+        "zhColophons": 0,
+        "enColophons": 0,
+        "checks": "passed",
+        "issues": [],
+        "artifactSha256": "98bacba4980f36ffdd3384db64854fa8e362d895dbd5b49af30a9cfcec4745ba",
+        "sharedSha256": "72229d036a6c378964a61550a62f6af12a575c53830d72cf73587a40dbeb8c99"
+      },
+      {
+        "uid": "sn45.21",
+        "unitCount": 3,
+        "enSourceIds": 13,
+        "enBodyIds": 10,
+        "zhBodyParagraphs": 3,
+        "zhColophons": 0,
+        "enColophons": 0,
+        "checks": "passed",
+        "issues": [],
+        "artifactSha256": "1f3275a15aa3d73a436e7f721cfb2882adb4be2f61be1fc8143e436ce7e80089",
+        "sharedSha256": "d0cbc14ef391d0bd49586c0c9f5545d14fec93f87cf5e7dcfb43a762ff5dec7f"
+      },
+      {
+        "uid": "sn45.34",
+        "unitCount": 4,
+        "enSourceIds": 33,
+        "enBodyIds": 30,
+        "zhBodyParagraphs": 4,
+        "zhColophons": 0,
+        "enColophons": 0,
+        "checks": "passed",
+        "issues": [],
+        "artifactSha256": "539d264a44fcbc85d9774a739d1a6e940bfcd7deacdaba4eb3dfc971b39637de",
+        "sharedSha256": "ea9c57af1d1701460fcc7036e1c7c88317af6e51d62802f3a88e318392dbe6f9"
+      },
+      {
+        "uid": "sn45.55",
+        "unitCount": 4,
+        "enSourceIds": 10,
+        "enBodyIds": 7,
+        "zhBodyParagraphs": 4,
+        "zhColophons": 0,
+        "enColophons": 0,
+        "checks": "passed",
+        "issues": [],
+        "artifactSha256": "79db9988fc5f5623f892f91f07af93d3877b322847ff0b3578b42d63d15ffb86",
+        "sharedSha256": null
+      },
+      {
+        "uid": "sn45.8",
+        "unitCount": 13,
+        "enSourceIds": 44,
+        "enBodyIds": 41,
+        "zhBodyParagraphs": 13,
+        "zhColophons": 0,
+        "enColophons": 0,
+        "checks": "passed",
+        "issues": [],
+        "artifactSha256": "56948a8db8885bb65a19569ffbe529ad3e0a141761d9a94e4572937f77b924c9",
+        "sharedSha256": null
+      },
+      {
+        "uid": "sn46.51",
+        "unitCount": 26,
+        "enSourceIds": 103,
+        "enBodyIds": 100,
+        "zhBodyParagraphs": 26,
+        "zhColophons": 0,
+        "enColophons": 0,
+        "checks": "passed",
+        "issues": [],
+        "artifactSha256": "6c59349a4d000520022d66b6de08282ec3ac75253b35f266431b3236a738e39b",
+        "sharedSha256": "3c3e033106a7b026b8a160915af89d17403b4ac452bcf659310d7e06e4a2cc09"
+      },
+      {
+        "uid": "sn46.52",
+        "unitCount": 26,
+        "enSourceIds": 65,
+        "enBodyIds": 62,
+        "zhBodyParagraphs": 27,
+        "zhColophons": 0,
+        "enColophons": 0,
+        "checks": "passed",
+        "issues": [],
+        "artifactSha256": "50974c061fbb4284414f93a277cbbb0ffa80e02d88549426f62d7654df65e4d3",
+        "sharedSha256": "e3f52c7c3ac2a69b14639bac8bf5839e8292f592e6bbfe0361aa17567d6a1ea1"
+      },
+      {
+        "uid": "sn46.53",
+        "unitCount": 17,
+        "enSourceIds": 54,
+        "enBodyIds": 51,
+        "zhBodyParagraphs": 17,
+        "zhColophons": 0,
+        "enColophons": 0,
+        "checks": "passed",
+        "issues": [],
+        "artifactSha256": "f0c8dd507b571115af71830ba9a5a219958e133068850efa79c10ff2d4bb64ae",
+        "sharedSha256": "062def57412dcf5d35421b820f68c01f70a2ca524bb0fffba591934308b9fc6c"
+      },
+      {
+        "uid": "sn46.55",
+        "unitCount": 28,
+        "enSourceIds": 58,
+        "enBodyIds": 55,
+        "zhBodyParagraphs": 28,
+        "zhColophons": 0,
+        "enColophons": 0,
+        "checks": "passed",
+        "issues": [],
+        "artifactSha256": "b8c557bfb129dc9b97c42bf5de63610628a12c39c06ac54138c801ce829a060d",
+        "sharedSha256": "b15c69e1aa5a2aae1edd058c2765648144563022d045d9b8b2cd9ed235ed5918"
+      },
+      {
+        "uid": "sn54.13",
+        "unitCount": 27,
+        "enSourceIds": 84,
+        "enBodyIds": 81,
+        "zhBodyParagraphs": 28,
+        "zhColophons": 0,
+        "enColophons": 0,
+        "checks": "passed",
+        "issues": [],
+        "artifactSha256": "1bd7419378b02482eb7a8221aae94dabd5c10f93cd951dc420a6710c654b19d2",
+        "sharedSha256": "cbb42109d3bfcf125f137becd8e13219dc1b44f6ad453747c7f89ddf33d9b7c3"
+      }
+    ],
+    "cardBindings": [
+      {
+        "guide": "eightfold-path",
+        "cardId": "sa784",
+        "suttaId": "sn45.21",
+        "status": "passed",
+        "issues": [],
+        "apiCandidates": [
+          {
+            "uid": "sn45.21",
+            "type": "full",
+            "resembling": false
+          },
+          {
+            "uid": "sn45.8",
+            "type": "full",
+            "resembling": true
+          }
+        ],
+        "classificationWarning": null
+      },
+      {
+        "guide": "eightfold-path",
+        "cardId": "sa785",
+        "suttaId": null,
+        "status": "passed",
+        "issues": [],
+        "apiCandidates": [
+          {
+            "uid": "mn117",
+            "type": "full",
+            "resembling": true
+          }
+        ],
+        "classificationWarning": null
+      },
+      {
+        "guide": "eightfold-path",
+        "cardId": "sa1039",
+        "suttaId": "an10.176",
+        "status": "passed",
+        "issues": [],
+        "apiCandidates": [
+          {
+            "uid": "an10.176",
+            "type": "full",
+            "resembling": false
+          }
+        ],
+        "classificationWarning": null
+      },
+      {
+        "guide": "eightfold-path",
+        "cardId": "sa241",
+        "suttaId": "sn35.235",
+        "status": "passed",
+        "issues": [],
+        "apiCandidates": [
+          {
+            "uid": "sn35.235",
+            "type": "full",
+            "resembling": false
+          }
+        ],
+        "classificationWarning": null
+      },
+      {
+        "guide": "eightfold-path",
+        "cardId": "sa748",
+        "suttaId": null,
+        "status": "passed",
+        "issues": [],
+        "apiCandidates": [
+          {
+            "uid": "an10.111",
+            "type": "full",
+            "resembling": true
+          },
+          {
+            "uid": "sn45.55",
+            "type": "full",
+            "resembling": true
+          }
+        ],
+        "classificationWarning": null
+      },
+      {
+        "guide": "eightfold-path",
+        "cardId": "sa749",
+        "suttaId": "sn45.1",
+        "status": "passed",
+        "issues": [],
+        "apiCandidates": [
+          {
+            "uid": "sn45.1",
+            "type": "full",
+            "resembling": false
+          }
+        ],
+        "classificationWarning": null
+      },
+      {
+        "guide": "eightfold-path",
+        "cardId": "sa771",
+        "suttaId": "sn45.34",
+        "status": "passed",
+        "issues": [],
+        "apiCandidates": [
+          {
+            "uid": "sn45.34",
+            "type": "full",
+            "resembling": false
+          },
+          {
+            "uid": "an10.117",
+            "type": "full",
+            "resembling": true
+          }
+        ],
+        "classificationWarning": null
+      },
+      {
+        "guide": "eightfold-path",
+        "cardId": "sa777",
+        "suttaId": null,
+        "status": "passed",
+        "issues": [],
+        "apiCandidates": [],
+        "classificationWarning": null
+      },
+      {
+        "guide": "eightfold-path",
+        "cardId": "ma16",
+        "suttaId": "an3.65",
+        "status": "passed",
+        "issues": [],
+        "apiCandidates": [
+          {
+            "uid": "an3.65",
+            "type": "full",
+            "resembling": false
+          }
+        ],
+        "classificationWarning": null
+      },
+      {
+        "guide": "eightfold-path",
+        "cardId": "ma42",
+        "suttaId": "an11.1",
+        "status": "passed",
+        "issues": [],
+        "apiCandidates": [
+          {
+            "uid": "an11.1",
+            "type": "full",
+            "resembling": false
+          },
+          {
+            "uid": "an10.1",
+            "type": "full",
+            "resembling": true
+          }
+        ],
+        "classificationWarning": null
+      },
+      {
+        "guide": "eightfold-path",
+        "cardId": "ma189",
+        "suttaId": "mn117",
+        "status": "passed",
+        "issues": [],
+        "apiCandidates": [
+          {
+            "uid": "mn117",
+            "type": "full",
+            "resembling": false
+          }
+        ],
+        "classificationWarning": null
+      },
+      {
+        "guide": "eightfold-path",
+        "cardId": "ma200",
+        "suttaId": "mn22",
+        "status": "passed",
+        "issues": [],
+        "apiCandidates": [
+          {
+            "uid": "mn22",
+            "type": "full",
+            "resembling": false
+          }
+        ],
+        "classificationWarning": null
+      },
+      {
+        "guide": "four-fruits-ten-fetters",
+        "cardId": "ea28-7",
+        "suttaId": "an4.88",
+        "status": "passed",
+        "issues": [],
+        "apiCandidates": [
+          {
+            "uid": "an4.88",
+            "type": "full",
+            "resembling": false
+          }
+        ],
+        "classificationWarning": null
+      },
+      {
+        "guide": "four-fruits-ten-fetters",
+        "cardId": "sa490",
+        "suttaId": "sn38.16",
+        "status": "passed",
+        "issues": [],
+        "apiCandidates": [
+          {
+            "uid": "sn38.16",
+            "type": "full",
+            "resembling": false
+          }
+        ],
+        "classificationWarning": null
+      },
+      {
+        "guide": "four-fruits-ten-fetters",
+        "cardId": "da9",
+        "suttaId": "dn33",
+        "status": "passed",
+        "issues": [],
+        "apiCandidates": [
+          {
+            "uid": "dn33",
+            "type": "full",
+            "resembling": false
+          },
+          {
+            "uid": "dn34",
+            "type": "full",
+            "resembling": true
+          }
+        ],
+        "classificationWarning": null
+      },
+      {
+        "guide": "four-fruits-ten-fetters",
+        "cardId": "da5",
+        "suttaId": "dn27",
+        "status": "passed",
+        "issues": [],
+        "apiCandidates": [
+          {
+            "uid": "dn27",
+            "type": "full",
+            "resembling": false
+          }
+        ],
+        "classificationWarning": null
+      },
+      {
+        "guide": "four-fruits-ten-fetters",
+        "cardId": "sa266",
+        "suttaId": "sn22.99",
+        "status": "passed",
+        "issues": [],
+        "apiCandidates": [
+          {
+            "uid": "sn22.99",
+            "type": "full",
+            "resembling": false
+          }
+        ],
+        "classificationWarning": null
+      },
+      {
+        "guide": "four-fruits-ten-fetters",
+        "cardId": "sn46-55",
+        "suttaId": "sn46.55",
+        "status": "passed",
+        "issues": [],
+        "apiCandidates": [],
+        "classificationWarning": null
+      },
+      {
+        "guide": "four-fruits-ten-fetters",
+        "cardId": "sa71",
+        "suttaId": "sn22.105",
+        "status": "passed",
+        "issues": [],
+        "apiCandidates": [
+          {
+            "uid": "sn22.105",
+            "type": "full",
+            "resembling": false
+          },
+          {
+            "uid": "an10.20",
+            "type": "full",
+            "resembling": true
+          }
+        ],
+        "classificationWarning": null
+      },
+      {
+        "guide": "four-fruits-ten-fetters",
+        "cardId": "sa297",
+        "suttaId": "sn12.35",
+        "status": "passed",
+        "issues": [],
+        "apiCandidates": [
+          {
+            "uid": "sn12.36",
+            "type": "full",
+            "resembling": false
+          },
+          {
+            "uid": "sn12.35",
+            "type": "full",
+            "resembling": false
+          }
+        ],
+        "classificationWarning": null
+      },
+      {
+        "guide": "four-fruits-ten-fetters",
+        "cardId": "ma16",
+        "suttaId": "an3.65",
+        "status": "passed",
+        "issues": [],
+        "apiCandidates": [
+          {
+            "uid": "an3.65",
+            "type": "full",
+            "resembling": false
+          }
+        ],
+        "classificationWarning": null
+      },
+      {
+        "guide": "four-jhanas",
+        "cardId": "dn2",
+        "suttaId": "dn2",
+        "status": "passed",
+        "issues": [],
+        "apiCandidates": [],
+        "classificationWarning": null
+      },
+      {
+        "guide": "four-jhanas",
+        "cardId": "sa483",
+        "suttaId": "sn36.31",
+        "status": "passed",
+        "issues": [],
+        "apiCandidates": [
+          {
+            "uid": "sn36.31",
+            "type": "full",
+            "resembling": false
+          },
+          {
+            "uid": "sn36.30",
+            "type": "full",
+            "resembling": false
+          }
+        ],
+        "classificationWarning": null
+      },
+      {
+        "guide": "seven-factors",
+        "cardId": "sa713",
+        "suttaId": "sn46.52",
+        "status": "passed",
+        "issues": [],
+        "apiCandidates": [
+          {
+            "uid": "sn46.52",
+            "type": "full",
+            "resembling": false
+          }
+        ],
+        "classificationWarning": null
+      },
+      {
+        "guide": "seven-factors",
+        "cardId": "sa714",
+        "suttaId": "sn46.53",
+        "status": "passed",
+        "issues": [],
+        "apiCandidates": [
+          {
+            "uid": "sn46.53",
+            "type": "full",
+            "resembling": false
+          }
+        ],
+        "classificationWarning": null
+      },
+      {
+        "guide": "seven-factors",
+        "cardId": "sa715",
+        "suttaId": "sn46.51",
+        "status": "passed",
+        "issues": [],
+        "apiCandidates": [
+          {
+            "uid": "sn46.2",
+            "type": "full",
+            "resembling": false
+          },
+          {
+            "uid": "sn46.51",
+            "type": "full",
+            "resembling": false
+          }
+        ],
+        "classificationWarning": null
+      },
+      {
+        "guide": "seven-factors",
+        "cardId": "sa810",
+        "suttaId": "sn54.13",
+        "status": "passed",
+        "issues": [],
+        "apiCandidates": [
+          {
+            "uid": "sn54.13",
+            "type": "full",
+            "resembling": false
+          }
+        ],
+        "classificationWarning": null
+      },
+      {
+        "guide": "seven-factors",
+        "cardId": "mn10",
+        "suttaId": "mn10",
+        "status": "passed",
+        "issues": [],
+        "apiCandidates": [],
+        "classificationWarning": null
+      }
+    ]
+  },
+  "integrationNotes": "Shared licenses may add SPDX identifiers and alignment terms without changing original language-license grants; data/source equality is checked separately.",
+  "mn10FinalResolutionEvidence": {
+    "rootReportedEffectiveBrowserCases": {
+      "passed": 56,
+      "total": 56,
+      "basis": "Initial56-case run54 pass plus targeted3-guide12/12 retest after fixes; do not add the12 retests to the total56."
+    },
+    "targetedRetest": {
+      "sourceFilename": "browser-qa-fixed/report.json",
+      "sha256": "9dfff091f4c4fc5c848e3e93b1603b0fd3f60814bb44d081fdf68155df95acf0",
+      "result": "pass",
+      "cases": 12,
+      "sourceStable": true,
+      "engine": "System Chromium via Playwright headless; local HTTP",
+      "guides": [
+        "four-truths",
+        "mindfulness",
+        "seven-factors"
+      ],
+      "physicalSafari": false,
+      "installedPWA": false,
+      "normalPublicTLSInteractionClaim": false
+    },
+    "initialRun": {
+      "sourceFilename": "browser-qa/report.json",
+      "sha256": "c35556c013c5615b85dd6983bf88a59421d12eb6f5e3c82773337a2a1bbf6d26",
+      "result": "fail",
+      "cases": 54
+    },
+    "sourceChecker": {
+      "sourceFilename": "mn10-colophon-independent-check.json",
+      "sha256": "b973dd32b6c487d94218b8e4a706565fe3ce5e0fc487371d4a4ee3a22cbac8e9",
+      "result": {
+        "result": "pass",
+        "independentMethod": "lxml article direct paragraphs; no shared renderer or alignment parser used",
+        "rawSHA256": "96383879dcaffc8aaf9c0f6c25ecbdba6e047ca0dba519f610f86b01f5276e21",
+        "articleParagraphs": 77,
+        "colophons": [
+          {
+            "sourceParagraphIndex": 7,
+            "text": "總說終了。",
+            "matches": true
+          },
+          {
+            "sourceParagraphIndex": 9,
+            "text": "入出息節終了。",
+            "matches": true
+          },
+          {
+            "sourceParagraphIndex": 11,
+            "text": "舉止行為節終了。",
+            "matches": true
+          },
+          {
+            "sourceParagraphIndex": 13,
+            "text": "正知節終了。",
+            "matches": true
+          },
+          {
+            "sourceParagraphIndex": 15,
+            "text": "厭拒作意節終了。",
+            "matches": true
+          },
+          {
+            "sourceParagraphIndex": 17,
+            "text": "四界作意節終了。",
+            "matches": true
+          },
+          {
+            "sourceParagraphIndex": 22,
+            "text": "九墓地節終了。",
+            "matches": true
+          },
+          {
+            "sourceParagraphIndex": 23,
+            "text": "十四隨觀身終了。",
+            "matches": true
+          },
+          {
+            "sourceParagraphIndex": 25,
+            "text": "隨觀受終了。",
+            "matches": true
+          },
+          {
+            "sourceParagraphIndex": 27,
+            "text": "隨觀心終了。",
+            "matches": true
+          },
+          {
+            "sourceParagraphIndex": 29,
+            "text": "蓋節終了。",
+            "matches": true
+          },
+          {
+            "sourceParagraphIndex": 31,
+            "text": "蘊節終了。",
+            "matches": true
+          },
+          {
+            "sourceParagraphIndex": 33,
+            "text": "處節終了。",
+            "matches": true
+          },
+          {
+            "sourceParagraphIndex": 35,
+            "text": "覺支節終了。",
+            "matches": true
+          },
+          {
+            "sourceParagraphIndex": 37,
+            "text": "初誦品終了。",
+            "matches": true
+          },
+          {
+            "sourceParagraphIndex": 71,
+            "text": "諦節終了。",
+            "matches": true
+          },
+          {
+            "sourceParagraphIndex": 72,
+            "text": "隨觀法終了。",
+            "matches": true
+          },
+          {
+            "sourceParagraphIndex": 77,
+            "text": "念住大經第十終了。",
+            "matches": true
+          }
+        ],
+        "targetedLocations": [
+          {
+            "sourceParagraphIndex": 37,
+            "previousBodyParagraph": 36,
+            "afterUnitId": "mn10-u022"
+          },
+          {
+            "sourceParagraphIndex": 71,
+            "previousBodyParagraph": 70,
+            "afterUnitId": "mn10-u055"
+          },
+          {
+            "sourceParagraphIndex": 72,
+            "previousBodyParagraph": 70,
+            "afterUnitId": "mn10-u055"
+          }
+        ],
+        "scope": "All18 colophon source locators checked; targeted independent surrounding-body correspondence at37/71/72. Final rendered ordering is covered by final browser QA."
+      }
+    },
+    "orderFix": {
+      "sourceFilename": "mn10-colophon-order-fix.json",
+      "sha256": "179efd5eeaef7a2ee1491b75003d5b177d64856b5290266a720066d4d7f70ecd",
+      "allBodyAndTitleTextUnchanged": true
+    },
+    "rootReportedCPUCoverage": {
+      "guides": 13,
+      "renderedUnitInstances": 2003,
+      "renderedColophonInstances": 74,
+      "textAndOrderExact": true
+    }
+  }
+}

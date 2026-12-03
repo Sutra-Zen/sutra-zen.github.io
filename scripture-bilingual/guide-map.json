@@ -1,0 +1,1764 @@
+{
+  "schemaVersion": 1,
+  "scope": "Thirteen topic guides; previously published Four Truths pilot preserved separately.",
+  "guides": {
+    "five-aggregates": {
+      "cards": [
+        {
+          "guide": "five-aggregates",
+          "cardId": "sa46",
+          "sourceUid": "sa46",
+          "suttaUid": "sn22.79",
+          "relation": "parallel",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa46",
+          "note": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。",
+          "datasetPath": "aligned-sn22.79.json",
+          "apiRelation": "full",
+          "suttaId": "sn22.79",
+          "sourceLabel": "《雜阿含經》第 46 經〈三世陰世食〉",
+          "evidence": [
+            {
+              "url": "https://suttacentral.net/api/parallels/sa46",
+              "file": "evidence/sa46-parallels.json",
+              "kind": "SuttaCentral parallels API"
+            }
+          ],
+          "relationNote": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。"
+        },
+        {
+          "guide": "five-aggregates",
+          "cardId": "sa41",
+          "sourceUid": "sa41",
+          "suttaUid": "sn22.56",
+          "relation": "parallel",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa41",
+          "note": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。",
+          "datasetPath": "aligned-sn22.56.json",
+          "apiRelation": "full",
+          "suttaId": "sn22.56",
+          "sourceLabel": "《雜阿含經》第 41 經〈五轉〉",
+          "evidence": [
+            {
+              "url": "https://suttacentral.net/api/parallels/sa41",
+              "file": "evidence/sa41-parallels.json",
+              "kind": "SuttaCentral parallels API"
+            }
+          ],
+          "relationNote": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。"
+        },
+        {
+          "guide": "five-aggregates",
+          "cardId": "sa55",
+          "sourceUid": "sa55",
+          "suttaUid": "sn22.48",
+          "relation": "parallel",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa55",
+          "note": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。",
+          "datasetPath": "aligned-sn22.48.json",
+          "apiRelation": "full",
+          "suttaId": "sn22.48",
+          "sourceLabel": "《雜阿含經》第 55 經〈陰〉",
+          "evidence": [
+            {
+              "url": "https://suttacentral.net/api/parallels/sa55",
+              "file": "evidence/sa55-parallels.json",
+              "kind": "SuttaCentral parallels API"
+            }
+          ],
+          "relationNote": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。"
+        },
+        {
+          "guide": "five-aggregates",
+          "cardId": "sa58",
+          "sourceUid": "sa58",
+          "suttaUid": "sn22.82",
+          "relation": "parallel",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa58",
+          "note": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。",
+          "datasetPath": "aligned-sn22.82.json",
+          "apiRelation": "full",
+          "suttaId": "sn22.82",
+          "sourceLabel": "《雜阿含經》第 58 經〈陰即受〉",
+          "evidence": [
+            {
+              "url": "https://suttacentral.net/api/parallels/sa58",
+              "file": "evidence/sa58-parallels.json",
+              "kind": "SuttaCentral parallels API"
+            }
+          ],
+          "relationNote": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。"
+        },
+        {
+          "guide": "five-aggregates",
+          "cardId": "sn22-48",
+          "sourceUid": "sn22.48",
+          "suttaUid": "sn22.48",
+          "relation": "same",
+          "evidenceUrl": "https://suttacentral.net/sn22.48/zh/zhuang",
+          "note": "專頁原有南傳經；同經英文與莊春江中譯。",
+          "datasetPath": "aligned-sn22.48.json",
+          "apiRelation": "same-sutta",
+          "suttaId": "sn22.48",
+          "sourceLabel": "《相應部》第 22.48 經〈蘊〉",
+          "evidence": [
+            {
+              "url": "https://suttacentral.net/sn22.48/zh/zhuang",
+              "kind": "same sutta, original guide source link"
+            }
+          ],
+          "relationNote": "專頁原有南傳經；同經英文與莊春江中譯。"
+        },
+        {
+          "guide": "five-aggregates",
+          "cardId": "treatises",
+          "sourceUid": "t1558+t1542",
+          "suttaUid": null,
+          "relation": "none",
+          "evidenceUrl": null,
+          "note": "論書或大乘心經；本輪不強加南傳對應，保留原來源。",
+          "datasetPath": null,
+          "apiRelation": "non-agama",
+          "suttaId": null,
+          "sourceLabel": "《阿毘達磨俱舍論》與《阿毘達磨品類足論》",
+          "evidence": [],
+          "relationNote": "論書或大乘心經；本輪不強加南傳對應，保留原來源。"
+        },
+        {
+          "guide": "five-aggregates",
+          "cardId": "heart-sutra",
+          "sourceUid": "t251",
+          "suttaUid": null,
+          "relation": "none",
+          "evidenceUrl": null,
+          "note": "論書或大乘心經；本輪不強加南傳對應，保留原來源。",
+          "datasetPath": null,
+          "apiRelation": "non-agama",
+          "suttaId": null,
+          "sourceLabel": "《般若波羅蜜多心經》",
+          "evidence": [],
+          "relationNote": "論書或大乘心經；本輪不強加南傳對應，保留原來源。"
+        }
+      ]
+    },
+    "six-senses": {
+      "cards": [
+        {
+          "guide": "six-senses",
+          "cardId": "sa41",
+          "sourceUid": "sa41",
+          "suttaUid": "sn22.56",
+          "relation": "parallel",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa41",
+          "note": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。",
+          "datasetPath": "aligned-sn22.56.json",
+          "apiRelation": "full",
+          "suttaId": "sn22.56",
+          "sourceLabel": "《雜阿含經》第 41 經〈五轉〉",
+          "evidence": [
+            {
+              "url": "https://suttacentral.net/api/parallels/sa41",
+              "file": "evidence/sa41-parallels.json",
+              "kind": "SuttaCentral parallels API"
+            }
+          ],
+          "relationNote": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。"
+        },
+        {
+          "guide": "six-senses",
+          "cardId": "sa304",
+          "sourceUid": "sa304",
+          "suttaUid": "mn148",
+          "relation": "parallel",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa304",
+          "note": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。",
+          "datasetPath": "aligned-mn148.json",
+          "apiRelation": "full",
+          "suttaId": "mn148",
+          "sourceLabel": "《雜阿含經》第 304 經〈六六〉",
+          "evidence": [
+            {
+              "url": "https://suttacentral.net/api/parallels/sa304",
+              "file": "evidence/sa304-parallels.json",
+              "kind": "SuttaCentral parallels API"
+            }
+          ],
+          "relationNote": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。"
+        },
+        {
+          "guide": "six-senses",
+          "cardId": "sa273",
+          "sourceUid": "sa273",
+          "suttaUid": null,
+          "relation": "related",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa273",
+          "note": "官方parallels API雖標type=full，但所有巴利候選均resembling=true，屬近似對照，未核實可當直接整經平行；本輪保留原來源，不強加中英對讀。",
+          "datasetPath": null,
+          "apiRelation": "no-direct-parallel",
+          "suttaId": null,
+          "sourceLabel": "《雜阿含經》第 273 經〈手聲喻〉",
+          "evidence": [
+            {
+              "url": "https://suttacentral.net/api/parallels/sa273",
+              "file": "evidence/sa273-parallels.json",
+              "kind": "SuttaCentral parallels API"
+            }
+          ],
+          "relatedSuttaIds": [
+            "sn35.93",
+            "sn35.92"
+          ],
+          "relationNote": "官方parallels API雖標type=full，但所有巴利候選均resembling=true，屬近似對照，未核實可當直接整經平行；本輪保留原來源，不強加中英對讀。"
+        },
+        {
+          "guide": "six-senses",
+          "cardId": "sa322",
+          "sourceUid": "sa322",
+          "suttaUid": null,
+          "relation": "none",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa322",
+          "note": "官方parallels API目前無條目；台大獅子吼原註解站本環境連線403，未能獨立核實直接南傳平行。本輪保留原來源，不表示已證明不存在平行經。",
+          "datasetPath": null,
+          "apiRelation": "no-direct-parallel",
+          "suttaId": null,
+          "sourceLabel": "《雜阿含經》第 322 經",
+          "evidence": [
+            {
+              "url": "https://suttacentral.net/api/parallels/sa322",
+              "file": "evidence/sa322-parallels.json",
+              "kind": "SuttaCentral parallels API"
+            },
+            {
+              "url": "https://buddhaspace.org/agama/sub/322.html",
+              "kind": "secondary source attempt",
+              "status": "Tunnel connection failed: 403 Forbidden"
+            }
+          ],
+          "relationNote": "官方parallels API目前無條目；台大獅子吼原註解站本環境連線403，未能獨立核實直接南傳平行。本輪保留原來源，不表示已證明不存在平行經。"
+        },
+        {
+          "guide": "six-senses",
+          "cardId": "sa250",
+          "sourceUid": "sa250",
+          "suttaUid": "sn35.232",
+          "relation": "parallel",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa250",
+          "note": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。",
+          "datasetPath": "aligned-sn35.232.json",
+          "apiRelation": "full",
+          "suttaId": "sn35.232",
+          "sourceLabel": "《雜阿含經》第 250 經〈拘絺羅〉",
+          "evidence": [
+            {
+              "url": "https://suttacentral.net/api/parallels/sa250",
+              "file": "evidence/sa250-parallels.json",
+              "kind": "SuttaCentral parallels API"
+            }
+          ],
+          "relationNote": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。"
+        },
+        {
+          "guide": "six-senses",
+          "cardId": "sa245",
+          "sourceUid": "sa245",
+          "suttaUid": "sn35.230",
+          "relation": "parallel",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa245",
+          "note": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。",
+          "datasetPath": "aligned-sn35.230.json",
+          "apiRelation": "full",
+          "suttaId": "sn35.230",
+          "sourceLabel": "《雜阿含經》第 245 經〈四品法〉",
+          "evidence": [
+            {
+              "url": "https://suttacentral.net/api/parallels/sa245",
+              "file": "evidence/sa245-parallels.json",
+              "kind": "SuttaCentral parallels API"
+            }
+          ],
+          "relationNote": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。"
+        },
+        {
+          "guide": "six-senses",
+          "cardId": "sa198",
+          "sourceUid": "sa198",
+          "suttaUid": "sn22.91",
+          "relation": "parallel",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa198",
+          "note": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。",
+          "datasetPath": "aligned-sn22.91.json",
+          "apiRelation": "full",
+          "suttaId": "sn22.91",
+          "sourceLabel": "《雜阿含經》第 198 經",
+          "evidence": [
+            {
+              "url": "https://suttacentral.net/api/parallels/sa198",
+              "file": "evidence/sa198-parallels.json",
+              "kind": "SuttaCentral parallels API"
+            }
+          ],
+          "relationNote": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。"
+        },
+        {
+          "guide": "six-senses",
+          "cardId": "sa455",
+          "sourceUid": "sa455",
+          "suttaUid": "sn14.9",
+          "relation": "parallel",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa455",
+          "note": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。",
+          "datasetPath": "aligned-sn14.9.json",
+          "apiRelation": "full",
+          "suttaId": "sn14.9",
+          "sourceLabel": "《雜阿含經》第 455 經",
+          "evidence": [
+            {
+              "url": "https://suttacentral.net/api/parallels/sa455",
+              "file": "evidence/sa455-parallels.json",
+              "kind": "SuttaCentral parallels API"
+            }
+          ],
+          "relationNote": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。"
+        },
+        {
+          "guide": "six-senses",
+          "cardId": "sa892",
+          "sourceUid": "sa892",
+          "suttaUid": null,
+          "relation": "none",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa892",
+          "note": "官方parallels API目前無條目；台大獅子吼原註解站本環境連線403，未能獨立核實直接南傳平行。本輪保留原來源，不表示已證明不存在平行經。",
+          "datasetPath": null,
+          "apiRelation": "no-direct-parallel",
+          "suttaId": null,
+          "sourceLabel": "《雜阿含經》第 892 經",
+          "evidence": [
+            {
+              "url": "https://suttacentral.net/api/parallels/sa892",
+              "file": "evidence/sa892-parallels.json",
+              "kind": "SuttaCentral parallels API"
+            },
+            {
+              "url": "https://buddhaspace.org/agama/sub/892.html",
+              "kind": "secondary source attempt",
+              "status": "Tunnel connection failed: 403 Forbidden"
+            }
+          ],
+          "relationNote": "官方parallels API目前無條目；台大獅子吼原註解站本環境連線403，未能獨立核實直接南傳平行。本輪保留原來源，不表示已證明不存在平行經。"
+        },
+        {
+          "guide": "six-senses",
+          "cardId": "ud1-10",
+          "sourceUid": "ud1.10",
+          "suttaUid": "ud1.10",
+          "relation": "same",
+          "evidenceUrl": "https://suttacentral.net/ud1.10/zh/zhuang",
+          "note": "原卡已說明Ud1.10與莊譯優陀那10經同經；英文Sujato官方SC固定原文，中文採莊春江工作站公開備份（非SC鏡本），原卡「在所見的中將只有所見的這麼多；在所聽聞的中將只有所聽聞的這麼多；」與備份正文逐字一致。",
+          "datasetPath": "aligned-ud1.10.json",
+          "apiRelation": "same-sutta",
+          "suttaId": "ud1.10",
+          "sourceLabel": "《自說經》第 1.10 經〈巴希亞經〉",
+          "evidence": [
+            {
+              "url": "https://agama.buddhason.org/Ud/Ud10.htm",
+              "kind": "original guide source link (site inaccessible in this environment)"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/Yoshikichi99/zcj-reader/ef4308bccd3f3683d8e89d75d26f9571fd963753/01_%E6%97%A7%E9%A1%B9%E7%9B%AE_%E5%BA%84%E6%98%A5%E6%B1%9F%E9%95%9C%E5%83%8F/%E7%AB%99%E7%82%B9_%E7%BA%AF%E5%87%80%E7%89%88/agama.buddhason.org/Ud/Ud10.htm",
+              "file": "sources/ud1.10-zhuang-backup.html",
+              "kind": "immutable public backup of original Zhuang translation",
+              "originalHeading": "優陀那10經/婆醯雅經(1.覺品)(莊春江譯)"
+            }
+          ],
+          "relationNote": "原卡已說明Ud1.10與莊譯優陀那10經同經；英文Sujato官方SC固定原文，中文採莊春江工作站公開備份（非SC鏡本），原卡「在所見的中將只有所見的這麼多；在所聽聞的中將只有所聽聞的這麼多；」與備份正文逐字一致。"
+        },
+        {
+          "guide": "six-senses",
+          "cardId": "heart",
+          "sourceUid": "t251",
+          "suttaUid": null,
+          "relation": "none",
+          "evidenceUrl": null,
+          "note": "論書或大乘心經；本輪不強加南傳對應，保留原來源。",
+          "datasetPath": null,
+          "apiRelation": "non-agama",
+          "suttaId": null,
+          "sourceLabel": "《般若波羅蜜多心經》",
+          "evidence": [],
+          "relationNote": "論書或大乘心經；本輪不強加南傳對應，保留原來源。"
+        }
+      ]
+    },
+    "twelve-links": {
+      "cards": [
+        {
+          "guide": "twelve-links",
+          "cardId": "sa298",
+          "sourceUid": "sa298",
+          "suttaUid": "sn12.2",
+          "relation": "parallel",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa298",
+          "note": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。",
+          "datasetPath": "aligned-sn12.2.json",
+          "apiRelation": "full",
+          "suttaId": "sn12.2",
+          "sourceLabel": "《雜阿含經》第298經",
+          "evidence": [
+            {
+              "url": "https://suttacentral.net/api/parallels/sa298",
+              "file": "evidence/sa298-parallels.json",
+              "kind": "SuttaCentral parallels API"
+            }
+          ],
+          "relationNote": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。"
+        },
+        {
+          "guide": "twelve-links",
+          "cardId": "sa45",
+          "sourceUid": "sa45",
+          "suttaUid": "sn22.47",
+          "relation": "parallel",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa45",
+          "note": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。",
+          "datasetPath": "aligned-sn22.47.json",
+          "apiRelation": "full",
+          "suttaId": "sn22.47",
+          "sourceLabel": "《雜阿含經》第45經",
+          "evidence": [
+            {
+              "url": "https://suttacentral.net/api/parallels/sa45",
+              "file": "evidence/sa45-parallels.json",
+              "kind": "SuttaCentral parallels API"
+            }
+          ],
+          "relationNote": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。"
+        },
+        {
+          "guide": "twelve-links",
+          "cardId": "sa285",
+          "sourceUid": "sa285",
+          "suttaUid": null,
+          "relation": "related",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa285",
+          "note": "官方parallels API雖標type=full，但所有巴利候選均resembling=true，屬近似對照，未核實可當直接整經平行；本輪保留原來源，不強加中英對讀。",
+          "datasetPath": null,
+          "apiRelation": "no-direct-parallel",
+          "suttaId": null,
+          "sourceLabel": "《雜阿含經》第285經",
+          "evidence": [
+            {
+              "url": "https://suttacentral.net/api/parallels/sa285",
+              "file": "evidence/sa285-parallels.json",
+              "kind": "SuttaCentral parallels API"
+            }
+          ],
+          "relatedSuttaIds": [
+            "sn12.10",
+            "sn12.54",
+            "sn12.53"
+          ],
+          "relationNote": "官方parallels API雖標type=full，但所有巴利候選均resembling=true，屬近似對照，未核實可當直接整經平行；本輪保留原來源，不強加中英對讀。"
+        },
+        {
+          "guide": "twelve-links",
+          "cardId": "sa287",
+          "sourceUid": "sa287",
+          "suttaUid": "sn12.65",
+          "relation": "parallel",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa287",
+          "note": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。",
+          "datasetPath": "aligned-sn12.65.json",
+          "apiRelation": "full",
+          "suttaId": "sn12.65",
+          "sourceLabel": "《雜阿含經》第287經",
+          "evidence": [
+            {
+              "url": "https://suttacentral.net/api/parallels/sa287",
+              "file": "evidence/sa287-parallels.json",
+              "kind": "SuttaCentral parallels API"
+            }
+          ],
+          "relationNote": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。"
+        },
+        {
+          "guide": "twelve-links",
+          "cardId": "sa289",
+          "sourceUid": "sa289",
+          "suttaUid": "sn12.61",
+          "relation": "parallel",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa289",
+          "note": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。",
+          "datasetPath": "aligned-sn12.61.json",
+          "apiRelation": "full",
+          "suttaId": "sn12.61",
+          "sourceLabel": "《雜阿含經》第289經",
+          "evidence": [
+            {
+              "url": "https://suttacentral.net/api/parallels/sa289",
+              "file": "evidence/sa289-parallels.json",
+              "kind": "SuttaCentral parallels API"
+            }
+          ],
+          "relationNote": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。"
+        },
+        {
+          "guide": "twelve-links",
+          "cardId": "sa291",
+          "sourceUid": "sa291",
+          "suttaUid": "sn12.66",
+          "relation": "parallel",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa291",
+          "note": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。",
+          "datasetPath": "aligned-sn12.66.json",
+          "apiRelation": "full",
+          "suttaId": "sn12.66",
+          "sourceLabel": "《雜阿含經》第291經",
+          "evidence": [
+            {
+              "url": "https://suttacentral.net/api/parallels/sa291",
+              "file": "evidence/sa291-parallels.json",
+              "kind": "SuttaCentral parallels API"
+            }
+          ],
+          "relationNote": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。"
+        },
+        {
+          "guide": "twelve-links",
+          "cardId": "sa292",
+          "sourceUid": "sa292",
+          "suttaUid": "sn12.51",
+          "relation": "parallel",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa292",
+          "note": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。",
+          "datasetPath": "aligned-sn12.51.json",
+          "apiRelation": "full",
+          "suttaId": "sn12.51",
+          "sourceLabel": "《雜阿含經》第292經",
+          "evidence": [
+            {
+              "url": "https://suttacentral.net/api/parallels/sa292",
+              "file": "evidence/sa292-parallels.json",
+              "kind": "SuttaCentral parallels API"
+            }
+          ],
+          "relationNote": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。"
+        },
+        {
+          "guide": "twelve-links",
+          "cardId": "sa360",
+          "sourceUid": "sa360",
+          "suttaUid": "sn12.39",
+          "relation": "parallel",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa360",
+          "note": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。",
+          "datasetPath": "aligned-sn12.39.json",
+          "apiRelation": "full",
+          "suttaId": "sn12.39",
+          "sourceLabel": "《雜阿含經》第360經",
+          "evidence": [
+            {
+              "url": "https://suttacentral.net/api/parallels/sa360",
+              "file": "evidence/sa360-parallels.json",
+              "kind": "SuttaCentral parallels API"
+            }
+          ],
+          "relationNote": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。"
+        },
+        {
+          "guide": "twelve-links",
+          "cardId": "sa468",
+          "sourceUid": "sa468",
+          "suttaUid": "sn36.3",
+          "relation": "parallel",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa468",
+          "note": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。",
+          "datasetPath": "aligned-sn36.3.json",
+          "apiRelation": "full",
+          "suttaId": "sn36.3",
+          "sourceLabel": "《雜阿含經》第468經",
+          "evidence": [
+            {
+              "url": "https://suttacentral.net/api/parallels/sa468",
+              "file": "evidence/sa468-parallels.json",
+              "kind": "SuttaCentral parallels API"
+            }
+          ],
+          "relationNote": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。"
+        }
+      ]
+    },
+    "eightfold-path": {
+      "cards": [
+        {
+          "guide": "eightfold-path",
+          "cardId": "sa784",
+          "sourceUid": "sa784",
+          "suttaUid": "sn45.21",
+          "relation": "parallel",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa784",
+          "note": "官方 SuttaCentral 列 full 且 resembling=false 的南傳平行經；中英對讀為同一南傳經兩種翻譯，北傳原卡保留。",
+          "datasetPath": "group-c/aligned-sn45.21.json",
+          "apiRelation": "full",
+          "resembling": false,
+          "suttaId": "sn45.21"
+        },
+        {
+          "guide": "eightfold-path",
+          "cardId": "sa785",
+          "sourceUid": "sa785",
+          "suttaUid": null,
+          "relation": "related",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa785",
+          "note": "官方 API 雖列 full，但 resembling=true，屬相關／相似關係，並非已核實直接整經平行；保留原阿含卡，不掛此南傳對讀。",
+          "datasetPath": null,
+          "apiRelation": "full",
+          "resembling": true,
+          "relatedSuttaUids": [
+            "mn117"
+          ],
+          "candidates": [
+            {
+              "suttaUid": "mn117",
+              "type": "full",
+              "resembling": true
+            }
+          ],
+          "suttaId": null
+        },
+        {
+          "guide": "eightfold-path",
+          "cardId": "sa1039",
+          "sourceUid": "sa1039",
+          "suttaUid": "an10.176",
+          "relation": "parallel",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa1039",
+          "note": "官方 SuttaCentral 列 full 且 resembling=false 的南傳平行經；中英對讀為同一南傳經兩種翻譯，北傳原卡保留。",
+          "datasetPath": "group-c/aligned-an10.176.json",
+          "apiRelation": "full",
+          "resembling": false,
+          "suttaId": "an10.176"
+        },
+        {
+          "guide": "eightfold-path",
+          "cardId": "sa241",
+          "sourceUid": "sa241",
+          "suttaUid": "sn35.235",
+          "relation": "parallel",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa241",
+          "note": "官方 SuttaCentral 列 full 且 resembling=false 的南傳平行經；中英對讀為同一南傳經兩種翻譯，北傳原卡保留。",
+          "datasetPath": "group-c/aligned-sn35.235.json",
+          "apiRelation": "full",
+          "resembling": false,
+          "suttaId": "sn35.235"
+        },
+        {
+          "guide": "eightfold-path",
+          "cardId": "sa748",
+          "sourceUid": "sa748",
+          "suttaUid": null,
+          "relation": "related",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa748",
+          "note": "官方 API 雖列 full，但 resembling=true，屬相關／相似關係，並非已核實直接整經平行；保留原阿含卡，不掛此南傳對讀。",
+          "datasetPath": null,
+          "apiRelation": "full",
+          "resembling": true,
+          "relatedSuttaUids": [
+            "sn45.55"
+          ],
+          "candidates": [
+            {
+              "suttaUid": "sn45.55",
+              "type": "full",
+              "resembling": true
+            }
+          ],
+          "suttaId": null
+        },
+        {
+          "guide": "eightfold-path",
+          "cardId": "sa749",
+          "sourceUid": "sa749",
+          "suttaUid": "sn45.1",
+          "relation": "parallel",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa749",
+          "note": "官方 SuttaCentral 列 full 且 resembling=false 的南傳平行經；中英對讀為同一南傳經兩種翻譯，北傳原卡保留。",
+          "datasetPath": "group-c/aligned-sn45.1.json",
+          "apiRelation": "full",
+          "resembling": false,
+          "suttaId": "sn45.1"
+        },
+        {
+          "guide": "eightfold-path",
+          "cardId": "sa771",
+          "sourceUid": "sa771",
+          "suttaUid": "sn45.34",
+          "relation": "parallel",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa771",
+          "note": "官方 SuttaCentral 列 full 且 resembling=false 的南傳平行經；中英對讀為同一南傳經兩種翻譯，北傳原卡保留。",
+          "datasetPath": "group-c/aligned-sn45.34.json",
+          "apiRelation": "full",
+          "resembling": false,
+          "suttaId": "sn45.34"
+        },
+        {
+          "guide": "eightfold-path",
+          "cardId": "sa777",
+          "sourceUid": "sa777",
+          "suttaUid": null,
+          "relation": "none",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa777",
+          "note": "官方 SuttaCentral parallels API 未列可核實巴利平行；保留原阿含卡，不造南傳對應。",
+          "datasetPath": null,
+          "suttaId": null
+        },
+        {
+          "guide": "eightfold-path",
+          "cardId": "ma16",
+          "sourceUid": "ma16",
+          "suttaUid": "an3.65",
+          "relation": "parallel",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/ma16",
+          "note": "官方 SuttaCentral 列 full 且 resembling=false 的南傳平行經；中英對讀為同一南傳經兩種翻譯，北傳原卡保留。",
+          "datasetPath": "group-c/aligned-an3.65.json",
+          "apiRelation": "full",
+          "resembling": false,
+          "suttaId": "an3.65"
+        },
+        {
+          "guide": "eightfold-path",
+          "cardId": "ma42",
+          "sourceUid": "ma42",
+          "suttaUid": "an11.1",
+          "relation": "parallel",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/ma42",
+          "note": "官方 SuttaCentral 列 full 且 resembling=false 的南傳平行經；中英對讀為同一南傳經兩種翻譯，北傳原卡保留。",
+          "datasetPath": "group-c/aligned-an11.1.json",
+          "apiRelation": "full",
+          "resembling": false,
+          "suttaId": "an11.1"
+        },
+        {
+          "guide": "eightfold-path",
+          "cardId": "ma189",
+          "sourceUid": "ma189",
+          "suttaUid": "mn117",
+          "relation": "parallel",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/ma189",
+          "note": "官方 SuttaCentral 列 full 且 resembling=false 的南傳平行經；中英對讀為同一南傳經兩種翻譯，北傳原卡保留。",
+          "datasetPath": "group-c/aligned-mn117.json",
+          "apiRelation": "full",
+          "resembling": false,
+          "suttaId": "mn117"
+        },
+        {
+          "guide": "eightfold-path",
+          "cardId": "ma200",
+          "sourceUid": "ma200",
+          "suttaUid": "mn22",
+          "relation": "parallel",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/ma200",
+          "note": "官方 SuttaCentral 列 full 且 resembling=false 的南傳平行經；中英對讀為同一南傳經兩種翻譯，北傳原卡保留。",
+          "datasetPath": "group-c/aligned-mn22.json",
+          "apiRelation": "full",
+          "resembling": false,
+          "suttaId": "mn22"
+        }
+      ]
+    },
+    "four-fruits-ten-fetters": {
+      "cards": [
+        {
+          "guide": "four-fruits-ten-fetters",
+          "cardId": "ea28-7",
+          "sourceUid": "ea28.7",
+          "suttaUid": "an4.88",
+          "relation": "parallel",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/ea28.7",
+          "note": "官方 SuttaCentral 列 full 且 resembling=false 的南傳平行經；中英對讀為同一南傳經兩種翻譯，北傳原卡保留。",
+          "datasetPath": "group-c/aligned-an4.88.json",
+          "apiRelation": "full",
+          "resembling": false,
+          "suttaId": "an4.88"
+        },
+        {
+          "guide": "four-fruits-ten-fetters",
+          "cardId": "sa490",
+          "sourceUid": "sa490",
+          "suttaUid": "sn38.16",
+          "relation": "parallel",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa490",
+          "note": "官方 SuttaCentral 列 full 且 resembling=false 的南傳平行經；中英對讀為同一南傳經兩種翻譯，北傳原卡保留。",
+          "datasetPath": "group-c/aligned-sn38.16.json",
+          "apiRelation": "full",
+          "resembling": false,
+          "suttaId": "sn38.16"
+        },
+        {
+          "guide": "four-fruits-ten-fetters",
+          "cardId": "da9",
+          "sourceUid": "da9",
+          "suttaUid": "dn33",
+          "relation": "parallel",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/da9",
+          "note": "官方 SuttaCentral 列 full 且 resembling=false 的南傳平行經；中英對讀為同一南傳經兩種翻譯，北傳原卡保留。",
+          "datasetPath": "group-c/aligned-dn33.json",
+          "apiRelation": "full",
+          "resembling": false,
+          "suttaId": "dn33"
+        },
+        {
+          "guide": "four-fruits-ten-fetters",
+          "cardId": "da5",
+          "sourceUid": "da5",
+          "suttaUid": "dn27",
+          "relation": "parallel",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/da5",
+          "note": "官方 SuttaCentral 列 full 且 resembling=false 的南傳平行經；中英對讀為同一南傳經兩種翻譯，北傳原卡保留。",
+          "datasetPath": "group-c/aligned-dn27.json",
+          "apiRelation": "full",
+          "resembling": false,
+          "suttaId": "dn27"
+        },
+        {
+          "guide": "four-fruits-ten-fetters",
+          "cardId": "sa266",
+          "sourceUid": "sa266",
+          "suttaUid": "sn22.99",
+          "relation": "parallel",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa266",
+          "note": "官方 SuttaCentral 列 full 且 resembling=false 的南傳平行經；中英對讀為同一南傳經兩種翻譯，北傳原卡保留。",
+          "datasetPath": "group-c/aligned-sn22.99.json",
+          "apiRelation": "full",
+          "resembling": false,
+          "suttaId": "sn22.99"
+        },
+        {
+          "guide": "four-fruits-ten-fetters",
+          "cardId": "sn46-55",
+          "sourceUid": "sn46.55",
+          "suttaUid": "sn46.55",
+          "relation": "same",
+          "evidenceUrl": "https://suttacentral.net/sn46.55/zh/zhuang",
+          "note": "原卡已為此南傳經；對讀同經英文與莊春江中文。",
+          "datasetPath": "group-c/aligned-sn46.55.json",
+          "suttaId": "sn46.55"
+        },
+        {
+          "guide": "four-fruits-ten-fetters",
+          "cardId": "sa71",
+          "sourceUid": "sa71",
+          "suttaUid": "sn22.105",
+          "relation": "parallel",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa71",
+          "note": "官方 SuttaCentral 列 full 且 resembling=false 的南傳平行經；中英對讀為同一南傳經兩種翻譯，北傳原卡保留。",
+          "datasetPath": "group-c/aligned-sn22.105.json",
+          "apiRelation": "full",
+          "resembling": false,
+          "suttaId": "sn22.105"
+        },
+        {
+          "guide": "four-fruits-ten-fetters",
+          "cardId": "sa297",
+          "sourceUid": "sa297",
+          "suttaUid": "sn12.35",
+          "relation": "parallel",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa297",
+          "note": "官方 SuttaCentral 列 full 且 resembling=false 的南傳平行經；中英對讀為同一南傳經兩種翻譯，北傳原卡保留。",
+          "datasetPath": "group-c/aligned-sn12.35.json",
+          "apiRelation": "full",
+          "resembling": false,
+          "suttaId": "sn12.35"
+        },
+        {
+          "guide": "four-fruits-ten-fetters",
+          "cardId": "ma16",
+          "sourceUid": "ma16",
+          "suttaUid": "an3.65",
+          "relation": "parallel",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/ma16",
+          "note": "官方 SuttaCentral 列 full 且 resembling=false 的南傳平行經；中英對讀為同一南傳經兩種翻譯，北傳原卡保留。",
+          "datasetPath": "group-c/aligned-an3.65.json",
+          "apiRelation": "full",
+          "resembling": false,
+          "suttaId": "an3.65"
+        }
+      ]
+    },
+    "four-purities-six-recollections": {
+      "cards": [
+        {
+          "guide": "four-purities-six-recollections",
+          "cardId": "sn55-1",
+          "sourceUid": "sn55.1",
+          "suttaUid": "sn55.1",
+          "relation": "same",
+          "evidenceUrl": "https://suttacentral.net/sn55.1/zh/zhuang",
+          "note": "專頁原有南傳經；同經英文與莊春江中譯。",
+          "datasetPath": "aligned-sn55.1.json",
+          "apiRelation": "same-sutta",
+          "suttaId": "sn55.1",
+          "sourceLabel": "《相應部》55.1〈轉輪王經〉",
+          "evidence": [
+            {
+              "url": "https://suttacentral.net/sn55.1/zh/zhuang",
+              "kind": "same sutta, original guide source link"
+            }
+          ],
+          "relationNote": "專頁原有南傳經；同經英文與莊春江中譯。"
+        },
+        {
+          "guide": "four-purities-six-recollections",
+          "cardId": "sa61",
+          "sourceUid": "sa61",
+          "suttaUid": null,
+          "relation": "none",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa61",
+          "note": "官方parallels API目前無條目；台大獅子吼原註解站本環境連線403，未能獨立核實直接南傳平行。本輪保留原來源，不表示已證明不存在平行經。",
+          "datasetPath": null,
+          "apiRelation": "no-direct-parallel",
+          "suttaId": null,
+          "sourceLabel": "《雜阿含經》第61經",
+          "evidence": [
+            {
+              "url": "https://suttacentral.net/api/parallels/sa61",
+              "file": "evidence/sa61-parallels.json",
+              "kind": "SuttaCentral parallels API"
+            },
+            {
+              "url": "https://buddhaspace.org/agama/sub/61.html",
+              "kind": "secondary source attempt",
+              "status": "Tunnel connection failed: 403 Forbidden"
+            }
+          ],
+          "relationNote": "官方parallels API目前無條目；台大獅子吼原註解站本環境連線403，未能獨立核實直接南傳平行。本輪保留原來源，不表示已證明不存在平行經。"
+        },
+        {
+          "guide": "four-purities-six-recollections",
+          "cardId": "sa843",
+          "sourceUid": "sa843",
+          "suttaUid": "sn55.5",
+          "relation": "parallel",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa843",
+          "note": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。",
+          "datasetPath": "aligned-sn55.5.json",
+          "apiRelation": "full",
+          "suttaId": "sn55.5",
+          "sourceLabel": "《雜阿含經》第843經",
+          "evidence": [
+            {
+              "url": "https://suttacentral.net/api/parallels/sa843",
+              "file": "evidence/sa843-parallels.json",
+              "kind": "SuttaCentral parallels API"
+            }
+          ],
+          "relationNote": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。"
+        },
+        {
+          "guide": "four-purities-six-recollections",
+          "cardId": "sa554",
+          "sourceUid": "sa554",
+          "suttaUid": null,
+          "relation": "none",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa554",
+          "note": "官方parallels API目前無條目；台大獅子吼原註解站本環境連線403，未能獨立核實直接南傳平行。本輪保留原來源，不表示已證明不存在平行經。",
+          "datasetPath": null,
+          "apiRelation": "no-direct-parallel",
+          "suttaId": null,
+          "sourceLabel": "《雜阿含經》第554經",
+          "evidence": [
+            {
+              "url": "https://suttacentral.net/api/parallels/sa554",
+              "file": "evidence/sa554-parallels.json",
+              "kind": "SuttaCentral parallels API"
+            },
+            {
+              "url": "https://buddhaspace.org/agama/sub/554.html",
+              "kind": "secondary source attempt",
+              "status": "Tunnel connection failed: 403 Forbidden"
+            }
+          ],
+          "relationNote": "官方parallels API目前無條目；台大獅子吼原註解站本環境連線403，未能獨立核實直接南傳平行。本輪保留原來源，不表示已證明不存在平行經。"
+        }
+      ]
+    },
+    "mindfulness": {
+      "cards": [
+        {
+          "guide": "mindfulness",
+          "cardId": "ma98",
+          "sourceUid": "ma98",
+          "suttaUid": "mn10",
+          "suttaId": "mn10",
+          "relation": "parallel",
+          "parallelType": "full",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/ma98",
+          "evidence": [
+            "https://suttacentral.net/api/parallels/ma98"
+          ],
+          "note": "官方 API 將 MN10 與 DN22 列為 full；本輪選 MN10。莊譯依較長 MN10 底本，另有32段四諦詳解，Sujato MN10較短版無此32段。完整兩語原文保留，缺對應段明註；較長詳解採明確標 DN22 英譯來源的補讀，逐段保留真正出處。",
+          "relationNote": "官方 API 將 MN10 與 DN22 列為 full；本輪選 MN10。莊譯依較長 MN10 底本，另有32段四諦詳解，Sujato MN10較短版無此32段。完整兩語原文保留，缺對應段明註；較長詳解採明確標 DN22 英譯來源的補讀，逐段保留真正出處。",
+          "sourceLabel": "《中阿含經》第98經〈念處經〉",
+          "datasetPath": "aligned-mn10-with-dn22-candidate.json",
+          "sourceLinks": [
+            "https://suttacentral.net/ma98/lzh/taisho",
+            "https://buddhaspace.org/agama2/24.html#%E4%B9%9D%E5%85%AB_%E4%B8%AD%E9%98%BF%E5%90%AB%E5%9B%A0%E5%93%81%E5%BF%B5%E8%99%95%E7%B6%93%E7%AC%AC%E4%BA%8C_%E7%AC%AC%E4%BA%8C%E5%B0%8F%E5%9C%9F%E5%9F%8E%E8%AA%A6"
+          ],
+          "sourceReviewStatus": "verified-source-variant; attributed DN22 English supplement selected for publication",
+          "publicationSourceChoice": "MN10 English primary; explicitly attributed DN22 English supplements for the longer Chinese exposition."
+        },
+        {
+          "guide": "mindfulness",
+          "cardId": "sa621",
+          "sourceUid": "sa621",
+          "suttaUid": "sn47.4",
+          "suttaId": "sn47.4",
+          "relation": "parallel",
+          "parallelType": "full",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa621",
+          "evidence": [
+            "https://suttacentral.net/api/parallels/sa621"
+          ],
+          "note": "官方 SuttaCentral parallels API 將 sn47.4 列為 full；此對讀配的是該南傳經的兩種翻譯，原阿含漢譯入口保留。",
+          "relationNote": "官方 SuttaCentral parallels API 將 sn47.4 列為 full；此對讀配的是該南傳經的兩種翻譯，原阿含漢譯入口保留。",
+          "sourceLabel": "《雜阿含經》第621經",
+          "datasetPath": "aligned-sn47.4.json",
+          "sourceLinks": [
+            "https://suttacentral.net/sa621/lzh/taisho",
+            "https://buddhaspace.org/agama/sub/621.html"
+          ]
+        },
+        {
+          "guide": "mindfulness",
+          "cardId": "ea12.1",
+          "sourceUid": "ea12.1",
+          "suttaUid": "mn10",
+          "suttaId": "mn10",
+          "relation": "parallel",
+          "parallelType": "full",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/ea12.1",
+          "evidence": [
+            "https://suttacentral.net/api/parallels/ea12.1"
+          ],
+          "note": "官方 API 將 MN10 與 DN22 列為 full；本輪選 MN10。莊譯依較長 MN10 底本，另有32段四諦詳解，Sujato MN10較短版無此32段。完整兩語原文保留，缺對應段明註；較長詳解採明確標 DN22 英譯來源的補讀，逐段保留真正出處。",
+          "relationNote": "官方 API 將 MN10 與 DN22 列為 full；本輪選 MN10。莊譯依較長 MN10 底本，另有32段四諦詳解，Sujato MN10較短版無此32段。完整兩語原文保留，缺對應段明註；較長詳解採明確標 DN22 英譯來源的補讀，逐段保留真正出處。",
+          "sourceLabel": "《增壹阿含經》〈壹入道品第十二〉第一經",
+          "datasetPath": "aligned-mn10-with-dn22-candidate.json",
+          "sourceLinks": [
+            "https://suttacentral.net/ea12.1/lzh/taisho",
+            "https://buddhaspace.org/agama1/12.html"
+          ],
+          "sourceReviewStatus": "verified-source-variant; attributed DN22 English supplement selected for publication",
+          "publicationSourceChoice": "MN10 English primary; explicitly attributed DN22 English supplements for the longer Chinese exposition."
+        },
+        {
+          "guide": "mindfulness",
+          "cardId": "an4.49",
+          "sourceUid": "an4.49",
+          "suttaUid": "an4.49",
+          "suttaId": "an4.49",
+          "relation": "same",
+          "parallelType": null,
+          "evidenceUrl": "https://suttacentral.net/an4.49/zh/zhuang",
+          "evidence": [
+            "https://suttacentral.net/an4.49/zh/zhuang"
+          ],
+          "note": "同一南傳經的 Bhikkhu Sujato 英譯與莊春江中譯。",
+          "relationNote": "同一南傳經的 Bhikkhu Sujato 英譯與莊春江中譯。",
+          "sourceLabel": "《增支部》4集49經〈顛倒經〉",
+          "datasetPath": "aligned-an4.49.json",
+          "sourceLinks": [
+            "https://suttacentral.net/an4.49/zh/zhuang",
+            "https://suttacentral.net/an4.49/pli/ms"
+          ]
+        },
+        {
+          "guide": "mindfulness",
+          "cardId": "sa289",
+          "sourceUid": "sa289",
+          "suttaUid": "sn12.61",
+          "suttaId": "sn12.61",
+          "relation": "parallel",
+          "parallelType": "full",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa289",
+          "evidence": [
+            "https://suttacentral.net/api/parallels/sa289"
+          ],
+          "note": "官方 SuttaCentral parallels API 將 sn12.61 列為 full；此對讀配的是該南傳經的兩種翻譯，原阿含漢譯入口保留。",
+          "relationNote": "官方 SuttaCentral parallels API 將 sn12.61 列為 full；此對讀配的是該南傳經的兩種翻譯，原阿含漢譯入口保留。",
+          "sourceLabel": "《雜阿含經》第289經",
+          "datasetPath": "../group-a/aligned-sn12.61.json",
+          "sourceLinks": [
+            "https://suttacentral.net/sa289/lzh/taisho",
+            "https://buddhaspace.org/agama/sub/289.html"
+          ]
+        },
+        {
+          "guide": "mindfulness",
+          "cardId": "sa262",
+          "sourceUid": "sa262",
+          "suttaUid": "sn22.90",
+          "suttaId": "sn22.90",
+          "relation": "parallel",
+          "parallelType": "full",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa262",
+          "evidence": [
+            "https://suttacentral.net/api/parallels/sa262"
+          ],
+          "note": "選官方 full 平行 SN22.90；另列 SN12.15 為 resembling，不以主題近似者替代。",
+          "relationNote": "選官方 full 平行 SN22.90；另列 SN12.15 為 resembling，不以主題近似者替代。",
+          "sourceLabel": "《雜阿含經》第262經",
+          "datasetPath": "aligned-sn22.90.json",
+          "sourceLinks": [
+            "https://suttacentral.net/sa262/lzh/taisho",
+            "https://buddhaspace.org/agama/sub/262.html"
+          ]
+        },
+        {
+          "guide": "mindfulness",
+          "cardId": "ma102",
+          "sourceUid": "ma102",
+          "suttaUid": "mn19",
+          "suttaId": "mn19",
+          "relation": "parallel",
+          "parallelType": "full",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/ma102",
+          "evidence": [
+            "https://suttacentral.net/api/parallels/ma102"
+          ],
+          "note": "官方 SuttaCentral parallels API 將 mn19 列為 full；此對讀配的是該南傳經的兩種翻譯，原阿含漢譯入口保留。",
+          "relationNote": "官方 SuttaCentral parallels API 將 mn19 列為 full；此對讀配的是該南傳經的兩種翻譯，原阿含漢譯入口保留。",
+          "sourceLabel": "《中阿含經》第102經〈念經〉",
+          "datasetPath": "aligned-mn19.json",
+          "sourceLinks": [
+            "https://suttacentral.net/ma102/lzh/taisho",
+            "https://buddhaspace.org/agama2/25.html#%E4%B8%80%E3%80%87%E4%BA%8C_%E4%B8%AD%E9%98%BF%E5%90%AB%E5%9B%A0%E5%93%81%E5%BF%B5%E7%B6%93%E7%AC%AC%E5%85%AD_%E7%AC%AC%E4%BA%8C%E5%B0%8F%E5%9C%9F%E5%9F%8E%E8%AA%A6"
+          ]
+        },
+        {
+          "guide": "mindfulness",
+          "cardId": "paper",
+          "sourceUid": "paper",
+          "suttaUid": null,
+          "suttaId": null,
+          "relation": "none",
+          "parallelType": null,
+          "evidenceUrl": null,
+          "evidence": [],
+          "note": "現代科學論文 A Wandering Mind Is an Unhappy Mind，不是阿含或巴利經，無直接南傳經平行。",
+          "relationNote": "現代科學論文 A Wandering Mind Is an Unhappy Mind，不是阿含或巴利經，無直接南傳經平行。",
+          "sourceLabel": "A Wandering Mind Is an Unhappy Mind",
+          "datasetPath": null,
+          "sourceLinks": []
+        }
+      ]
+    },
+    "right-effort": {
+      "cards": [
+        {
+          "guide": "right-effort",
+          "cardId": "sa877",
+          "sourceUid": "sa877",
+          "suttaUid": "sn49.1-12",
+          "suttaId": "sn49.1-12",
+          "relation": "parallel",
+          "parallelType": "full",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa877",
+          "evidence": [
+            "https://suttacentral.net/api/parallels/sa877"
+          ],
+          "note": "官方 SuttaCentral parallels API 將 sn49.1-12 列為 full；此對讀配的是該南傳經的兩種翻譯，原阿含漢譯入口保留。",
+          "relationNote": "官方 SuttaCentral parallels API 將 sn49.1-12 列為 full；此對讀配的是該南傳經的兩種翻譯，原阿含漢譯入口保留。",
+          "sourceLabel": "《雜阿含經》第877經",
+          "datasetPath": "aligned-sn49.1-12.json",
+          "sourceLinks": [
+            "https://suttacentral.net/sa877/lzh/taisho",
+            "https://buddhaspace.org/agama/sub/877.html"
+          ]
+        },
+        {
+          "guide": "right-effort",
+          "cardId": "sa879",
+          "sourceUid": "sa879",
+          "suttaUid": "an4.14",
+          "suttaId": "an4.14",
+          "relation": "parallel",
+          "parallelType": "full",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa879",
+          "evidence": [
+            "https://suttacentral.net/api/parallels/sa879"
+          ],
+          "note": "官方 SuttaCentral parallels API 將 an4.14 列為 full；此對讀配的是該南傳經的兩種翻譯，原阿含漢譯入口保留。",
+          "relationNote": "官方 SuttaCentral parallels API 將 an4.14 列為 full；此對讀配的是該南傳經的兩種翻譯，原阿含漢譯入口保留。",
+          "sourceLabel": "《雜阿含經》第879經",
+          "datasetPath": "aligned-an4.14.json",
+          "sourceLinks": [
+            "https://suttacentral.net/sa879/lzh/taisho",
+            "https://buddhaspace.org/agama/sub/879.html"
+          ]
+        },
+        {
+          "guide": "right-effort",
+          "cardId": "sn49.1-12",
+          "sourceUid": "sn49.1-12",
+          "suttaUid": "sn49.1-12",
+          "suttaId": "sn49.1-12",
+          "relation": "same",
+          "parallelType": null,
+          "evidenceUrl": "https://suttacentral.net/sn49.1-12/zh/zhuang",
+          "evidence": [
+            "https://suttacentral.net/sn49.1-12/zh/zhuang"
+          ],
+          "note": "同一南傳經群的兩種翻譯；保存原來源經群縮寫及攝頌，不把中略補寫為十二篇。",
+          "relationNote": "同一南傳經群的兩種翻譯；保存原來源經群縮寫及攝頌，不把中略補寫為十二篇。",
+          "sourceLabel": "《相應部》49.1–12〈東方等經〉",
+          "datasetPath": "aligned-sn49.1-12.json",
+          "sourceLinks": [
+            "https://suttacentral.net/sn49.1-12/zh/zhuang",
+            "https://suttacentral.net/sn49.1/pli/ms"
+          ]
+        },
+        {
+          "guide": "right-effort",
+          "cardId": "sn49.23-34",
+          "sourceUid": "sn49.23-34",
+          "suttaUid": "sn49.23-34",
+          "suttaId": "sn49.23-34",
+          "relation": "same",
+          "parallelType": null,
+          "evidenceUrl": "https://suttacentral.net/sn49.23-34/zh/zhuang",
+          "evidence": [
+            "https://suttacentral.net/sn49.23-34/zh/zhuang"
+          ],
+          "note": "同一南傳經群的兩種翻譯；卡片雖標節錄，新對讀保存該固定來源整個經群，包括原有中略及攝頌。",
+          "relationNote": "同一南傳經群的兩種翻譯；卡片雖標節錄，新對讀保存該固定來源整個經群，包括原有中略及攝頌。",
+          "sourceLabel": "《相應部》49.23–34（節錄）｜依戒修習四正勤",
+          "datasetPath": "aligned-sn49.23-34.json",
+          "sourceLinks": [
+            "https://suttacentral.net/sn49.23-34/zh/zhuang",
+            "https://suttacentral.net/sn49.23/pli/ms"
+          ]
+        },
+        {
+          "guide": "right-effort",
+          "cardId": "ma95",
+          "sourceUid": "ma95",
+          "suttaUid": "an10.53",
+          "suttaId": "an10.53",
+          "relation": "parallel",
+          "parallelType": "full",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/ma95",
+          "evidence": [
+            "https://suttacentral.net/api/parallels/ma95"
+          ],
+          "note": "官方 API 的非resembling full 平行為 AN10.53；AN10.17、AN10.18 為 resembling。AN10.53 英文多出中文未列的善法增長獨立段，保留單側英文並明註，不補譯。",
+          "relationNote": "官方 API 的非resembling full 平行為 AN10.53；AN10.17、AN10.18 為 resembling。AN10.53 英文多出中文未列的善法增長獨立段，保留單側英文並明註，不補譯。",
+          "sourceLabel": "《中阿含經》〈穢品住法經〉",
+          "datasetPath": "aligned-an10.53.json",
+          "sourceLinks": [
+            "https://suttacentral.net/ma95/lzh/taisho",
+            "https://buddhaspace.org/agama2/23.html#%E4%B9%9D%E4%BA%94_%E4%B8%AD%E9%98%BF%E5%90%AB%E7%A9%A2%E5%93%81%E4%BD%8F%E6%B3%95%E7%B6%93%E7%AC%AC%E4%B9%9D_%E7%AC%AC%E4%BA%8C%E5%B0%8F%E5%9C%9F%E5%9F%8E%E8%AA%A6"
+          ]
+        },
+        {
+          "guide": "right-effort",
+          "cardId": "sa254",
+          "sourceUid": "sa254",
+          "suttaUid": "an6.55",
+          "suttaId": "an6.55",
+          "relation": "parallel",
+          "parallelType": "full",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa254",
+          "evidence": [
+            "https://suttacentral.net/api/parallels/sa254"
+          ],
+          "note": "官方 SuttaCentral parallels API 將 an6.55 列為 full；此對讀配的是該南傳經的兩種翻譯，原阿含漢譯入口保留。",
+          "relationNote": "官方 SuttaCentral parallels API 將 an6.55 列為 full；此對讀配的是該南傳經的兩種翻譯，原阿含漢譯入口保留。",
+          "sourceLabel": "《雜阿含經》第254經",
+          "datasetPath": "aligned-an6.55.json",
+          "sourceLinks": [
+            "https://suttacentral.net/sa254/lzh/taisho",
+            "https://buddhaspace.org/agama/sub/254.html"
+          ]
+        }
+      ]
+    },
+    "anapana": {
+      "cards": [
+        {
+          "guide": "anapana",
+          "cardId": "sa803",
+          "sourceUid": "sa803",
+          "suttaUid": "mn118",
+          "suttaId": "mn118",
+          "relation": "parallel",
+          "parallelType": "full",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa803",
+          "evidence": [
+            "https://suttacentral.net/api/parallels/sa803"
+          ],
+          "note": "官方 API 列 MN118、MN62、SN54.1 及律藏片段為 full；選本專頁已直接列出的 MN118，同時保留其他原始映射證據。",
+          "relationNote": "官方 API 列 MN118、MN62、SN54.1 及律藏片段為 full；選本專頁已直接列出的 MN118，同時保留其他原始映射證據。",
+          "sourceLabel": "《雜阿含經》第803經",
+          "datasetPath": "aligned-mn118.json",
+          "sourceLinks": [
+            "https://suttacentral.net/sa803/lzh/taisho",
+            "https://buddhaspace.org/agama/sub/803.html"
+          ]
+        },
+        {
+          "guide": "anapana",
+          "cardId": "sa801",
+          "sourceUid": "sa801",
+          "suttaUid": "an5.98",
+          "suttaId": "an5.98",
+          "relation": "parallel",
+          "parallelType": "full",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa801",
+          "evidence": [
+            "https://suttacentral.net/api/parallels/sa801"
+          ],
+          "note": "官方 API 同列 AN5.96、AN5.97、AN5.98 為 full；選 AN5.98〈住林野〉，對應本卡遠離憒鬧的修習條件。兩傳五法次序與細節有異，full 不表示逐句相同。",
+          "relationNote": "官方 API 同列 AN5.96、AN5.97、AN5.98 為 full；選 AN5.98〈住林野〉，對應本卡遠離憒鬧的修習條件。兩傳五法次序與細節有異，full 不表示逐句相同。",
+          "sourceLabel": "《雜阿含經》第801經",
+          "datasetPath": "aligned-an5.98.json",
+          "sourceLinks": [
+            "https://suttacentral.net/sa801/lzh/taisho",
+            "https://buddhaspace.org/agama/sub/801.html"
+          ]
+        },
+        {
+          "guide": "anapana",
+          "cardId": "sa802",
+          "sourceUid": "sa802",
+          "suttaUid": null,
+          "suttaId": null,
+          "relation": "none",
+          "parallelType": null,
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa802",
+          "evidence": [
+            "https://suttacentral.net/api/parallels/sa802"
+          ],
+          "note": "已查官方 parallels API，沒有列出任何 root_lang=pli 的直接南傳平行；不以相似安般經硬配。",
+          "relationNote": "已查官方 parallels API，沒有列出任何 root_lang=pli 的直接南傳平行；不以相似安般經硬配。",
+          "sourceLabel": "《雜阿含經》第802經",
+          "datasetPath": null,
+          "sourceLinks": [
+            "https://suttacentral.net/sa802/lzh/taisho",
+            "https://buddhaspace.org/agama/sub/802.html"
+          ]
+        },
+        {
+          "guide": "anapana",
+          "cardId": "mn118",
+          "sourceUid": "mn118",
+          "suttaUid": "mn118",
+          "suttaId": "mn118",
+          "relation": "same",
+          "parallelType": null,
+          "evidenceUrl": "https://suttacentral.net/mn118/zh/zhuang",
+          "evidence": [
+            "https://suttacentral.net/mn118/zh/zhuang"
+          ],
+          "note": "同一南傳經的 Bhikkhu Sujato 英譯與莊春江中譯。",
+          "relationNote": "同一南傳經的 Bhikkhu Sujato 英譯與莊春江中譯。",
+          "sourceLabel": "《中部》118經〈入出息念經〉",
+          "datasetPath": "aligned-mn118.json",
+          "sourceLinks": [
+            "https://suttacentral.net/mn118/zh/zhuang",
+            "https://suttacentral.net/mn118/pli/ms"
+          ]
+        },
+        {
+          "guide": "anapana",
+          "cardId": "sa464",
+          "sourceUid": "sa464",
+          "suttaUid": null,
+          "suttaId": null,
+          "relation": "none",
+          "parallelType": null,
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa464",
+          "evidence": [
+            "https://suttacentral.net/api/parallels/sa464"
+          ],
+          "note": "已查官方 parallels API，沒有列出任何 root_lang=pli 的直接南傳平行；不以止觀相似主題硬配。",
+          "relationNote": "已查官方 parallels API，沒有列出任何 root_lang=pli 的直接南傳平行；不以止觀相似主題硬配。",
+          "sourceLabel": "《雜阿含經》第464經",
+          "datasetPath": null,
+          "sourceLinks": [
+            "https://suttacentral.net/sa464/lzh/taisho",
+            "https://buddhaspace.org/agama/sub/464.html"
+          ]
+        },
+        {
+          "guide": "anapana",
+          "cardId": "sa560",
+          "sourceUid": "sa560",
+          "suttaUid": "an4.170",
+          "suttaId": "an4.170",
+          "relation": "parallel",
+          "parallelType": "full",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa560",
+          "evidence": [
+            "https://suttacentral.net/api/parallels/sa560"
+          ],
+          "note": "官方 SuttaCentral parallels API 將 an4.170 列為 full；此對讀配的是該南傳經的兩種翻譯，原阿含漢譯入口保留。",
+          "relationNote": "官方 SuttaCentral parallels API 將 an4.170 列為 full；此對讀配的是該南傳經的兩種翻譯，原阿含漢譯入口保留。",
+          "sourceLabel": "《雜阿含經》第560經",
+          "datasetPath": "aligned-an4.170.json",
+          "sourceLinks": [
+            "https://suttacentral.net/sa560/lzh/taisho",
+            "https://buddhaspace.org/agama/sub/560.html"
+          ]
+        },
+        {
+          "guide": "anapana",
+          "cardId": "bhavanakrama",
+          "sourceUid": "bhavanakrama",
+          "suttaUid": null,
+          "suttaId": null,
+          "relation": "none",
+          "parallelType": null,
+          "evidenceUrl": "https://cbetaonline.dila.edu.tw/zh-tw/B10n0067_p0715a13",
+          "evidence": [
+            "https://cbetaonline.dila.edu.tw/zh-tw/B10n0067_p0715a13"
+          ],
+          "note": "蓮花戒《修次中編／下編》為後期論書，沒有本輪核實的直接巴利經平行；保留原典卡。",
+          "relationNote": "蓮花戒《修次中編／下編》為後期論書，沒有本輪核實的直接巴利經平行；保留原典卡。",
+          "sourceLabel": "蓮花戒大師《修次中編／下編》",
+          "datasetPath": null,
+          "sourceLinks": [
+            "https://cbetaonline.dila.edu.tw/zh-tw/B10n0067_p0715a13"
+          ]
+        },
+        {
+          "guide": "anapana",
+          "cardId": "anban",
+          "sourceUid": "anban",
+          "suttaUid": null,
+          "suttaId": null,
+          "relation": "none",
+          "parallelType": null,
+          "evidenceUrl": null,
+          "evidence": [],
+          "note": "金剛寺版《安般守意經》為獨立漢譯文獻，沒有本輪核實的直接巴利經平行；保留原典卡。",
+          "relationNote": "金剛寺版《安般守意經》為獨立漢譯文獻，沒有本輪核實的直接巴利經平行；保留原典卡。",
+          "sourceLabel": "《安般守意經》金剛寺版",
+          "datasetPath": null,
+          "sourceLinks": []
+        }
+      ]
+    },
+    "iddhipada": {
+      "cards": [
+        {
+          "guide": "iddhipada",
+          "cardId": "sn51.22",
+          "sourceUid": "sn51.22",
+          "suttaUid": "sn51.22",
+          "suttaId": "sn51.22",
+          "relation": "same",
+          "parallelType": null,
+          "evidenceUrl": "https://suttacentral.net/sn51.22/pli/ms",
+          "evidence": [
+            "https://suttacentral.net/sn51.22/pli/ms"
+          ],
+          "note": "同一南傳經的 Bhikkhu Sujato 英譯與莊春江中譯。",
+          "relationNote": "同一南傳經的 Bhikkhu Sujato 英譯與莊春江中譯。",
+          "sourceLabel": "《相應部》51.22經〈鐵球經〉",
+          "datasetPath": "aligned-sn51.22.json",
+          "sourceLinks": [
+            "https://agama.buddhason.org/SN/SN1563.htm",
+            "https://suttacentral.net/sn51.22/pli/ms"
+          ]
+        },
+        {
+          "guide": "iddhipada",
+          "cardId": "sn51.13",
+          "sourceUid": "sn51.13",
+          "suttaUid": "sn51.13",
+          "suttaId": "sn51.13",
+          "relation": "same",
+          "parallelType": null,
+          "evidenceUrl": "https://suttacentral.net/sn51.13/pli/ms",
+          "evidence": [
+            "https://suttacentral.net/sn51.13/pli/ms"
+          ],
+          "note": "同一南傳經的 Bhikkhu Sujato 英譯與莊春江中譯。",
+          "relationNote": "同一南傳經的 Bhikkhu Sujato 英譯與莊春江中譯。",
+          "sourceLabel": "《相應部》51.13經〈欲定經〉",
+          "datasetPath": "aligned-sn51.13.json",
+          "sourceLinks": [
+            "https://agama.buddhason.org/SN/SN1554.htm",
+            "https://suttacentral.net/sn51.13/pli/ms"
+          ]
+        },
+        {
+          "guide": "iddhipada",
+          "cardId": "sn51.20",
+          "sourceUid": "sn51.20",
+          "suttaUid": "sn51.20",
+          "suttaId": "sn51.20",
+          "relation": "same",
+          "parallelType": null,
+          "evidenceUrl": "https://suttacentral.net/sn51.20/pli/ms",
+          "evidence": [
+            "https://suttacentral.net/sn51.20/pli/ms"
+          ],
+          "note": "同一南傳經的 Bhikkhu Sujato 英譯與莊春江中譯。",
+          "relationNote": "同一南傳經的 Bhikkhu Sujato 英譯與莊春江中譯。",
+          "sourceLabel": "《相應部》51.20經〈解析經〉",
+          "datasetPath": "aligned-sn51.20.json",
+          "sourceLinks": [
+            "https://agama.buddhason.org/SN/SN1561.htm",
+            "https://suttacentral.net/sn51.20/pli/ms"
+          ]
+        },
+        {
+          "guide": "iddhipada",
+          "cardId": "sn51.11",
+          "sourceUid": "sn51.11",
+          "suttaUid": "sn51.11",
+          "suttaId": "sn51.11",
+          "relation": "same",
+          "parallelType": null,
+          "evidenceUrl": "https://suttacentral.net/sn51.11/pli/ms",
+          "evidence": [
+            "https://suttacentral.net/sn51.11/pli/ms"
+          ],
+          "note": "同一南傳經的 Bhikkhu Sujato 英譯與莊春江中譯。",
+          "relationNote": "同一南傳經的 Bhikkhu Sujato 英譯與莊春江中譯。",
+          "sourceLabel": "《相應部》51.11經〈以前經〉",
+          "datasetPath": "aligned-sn51.11.json",
+          "sourceLinks": [
+            "https://agama.buddhason.org/SN/SN1552.htm",
+            "https://suttacentral.net/sn51.11/pli/ms"
+          ]
+        },
+        {
+          "guide": "iddhipada",
+          "cardId": "sa561",
+          "sourceUid": "sa561",
+          "suttaUid": "sn51.15",
+          "suttaId": "sn51.15",
+          "relation": "parallel",
+          "parallelType": "full",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa561",
+          "evidence": [
+            "https://suttacentral.net/api/parallels/sa561"
+          ],
+          "note": "官方 SuttaCentral parallels API 將 sn51.15 列為 full；此對讀配的是該南傳經的兩種翻譯，原阿含漢譯入口保留。",
+          "relationNote": "官方 SuttaCentral parallels API 將 sn51.15 列為 full；此對讀配的是該南傳經的兩種翻譯，原阿含漢譯入口保留。",
+          "sourceLabel": "《雜阿含經》第561經",
+          "datasetPath": "aligned-sn51.15.json",
+          "sourceLinks": [
+            "https://suttacentral.net/sa561/lzh/taisho",
+            "https://buddhaspace.org/agama/sub/561.html"
+          ]
+        }
+      ]
+    },
+    "four-jhanas": {
+      "cards": [
+        {
+          "guide": "four-jhanas",
+          "cardId": "dn2",
+          "sourceUid": "dn2",
+          "suttaUid": "dn2",
+          "relation": "same",
+          "evidenceUrl": "https://suttacentral.net/dn2/zh/zhuang",
+          "note": "原卡已為此南傳經；對讀同經英文與莊春江中文。",
+          "datasetPath": "group-c/aligned-dn2.json",
+          "suttaId": "dn2"
+        },
+        {
+          "guide": "four-jhanas",
+          "cardId": "sa483",
+          "sourceUid": "sa483",
+          "suttaUid": "sn36.31",
+          "relation": "parallel",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa483",
+          "note": "官方 SuttaCentral 列 full 且 resembling=false 的南傳平行經；中英對讀為同一南傳經兩種翻譯，北傳原卡保留。",
+          "datasetPath": "group-c/aligned-sn36.31.json",
+          "apiRelation": "full",
+          "resembling": false,
+          "suttaId": "sn36.31"
+        }
+      ]
+    },
+    "five-roots-powers": {
+      "cards": [
+        {
+          "guide": "five-roots-powers",
+          "cardId": "sn48.43",
+          "sourceUid": "sn48.43",
+          "suttaUid": "sn48.43",
+          "relation": "same",
+          "evidenceUrl": "https://suttacentral.net/sn48.43/zh/zhuang",
+          "note": "專頁原有南傳經；同經英文與莊春江中譯。",
+          "datasetPath": "aligned-sn48.43.json",
+          "apiRelation": "same-sutta",
+          "suttaId": "sn48.43",
+          "sourceLabel": "《相應部》第48.43經〈娑雞多經〉",
+          "evidence": [
+            {
+              "url": "https://suttacentral.net/sn48.43/zh/zhuang",
+              "kind": "same sutta, original guide source link"
+            }
+          ],
+          "relationNote": "專頁原有南傳經；同經英文與莊春江中譯。"
+        },
+        {
+          "guide": "five-roots-powers",
+          "cardId": "sa646",
+          "sourceUid": "sa646",
+          "suttaUid": "sn48.8",
+          "relation": "parallel",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa646",
+          "note": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。",
+          "datasetPath": "aligned-sn48.8.json",
+          "apiRelation": "full",
+          "suttaId": "sn48.8",
+          "sourceLabel": "《雜阿含經》第646經",
+          "evidence": [
+            {
+              "url": "https://suttacentral.net/api/parallels/sa646",
+              "file": "evidence/sa646-parallels.json",
+              "kind": "SuttaCentral parallels API"
+            }
+          ],
+          "relationNote": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。"
+        },
+        {
+          "guide": "five-roots-powers",
+          "cardId": "sa647",
+          "sourceUid": "sa647",
+          "suttaUid": "sn48.10",
+          "relation": "parallel",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa647",
+          "note": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。",
+          "datasetPath": "aligned-sn48.10.json",
+          "apiRelation": "full",
+          "suttaId": "sn48.10",
+          "sourceLabel": "《雜阿含經》第647經",
+          "evidence": [
+            {
+              "url": "https://suttacentral.net/api/parallels/sa647",
+              "file": "evidence/sa647-parallels.json",
+              "kind": "SuttaCentral parallels API"
+            }
+          ],
+          "relationNote": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。"
+        },
+        {
+          "guide": "five-roots-powers",
+          "cardId": "sa675",
+          "sourceUid": "sa675",
+          "suttaUid": "an5.15",
+          "relation": "parallel",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa675",
+          "note": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。",
+          "datasetPath": "aligned-an5.15.json",
+          "apiRelation": "full",
+          "suttaId": "an5.15",
+          "sourceLabel": "《雜阿含經》第675經",
+          "evidence": [
+            {
+              "url": "https://suttacentral.net/api/parallels/sa675",
+              "file": "evidence/sa675-parallels.json",
+              "kind": "SuttaCentral parallels API"
+            }
+          ],
+          "relationNote": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。"
+        },
+        {
+          "guide": "five-roots-powers",
+          "cardId": "sa654",
+          "sourceUid": "sa654",
+          "suttaUid": "sn48.52",
+          "relation": "parallel",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa654",
+          "note": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。",
+          "datasetPath": "aligned-sn48.52.json",
+          "apiRelation": "full",
+          "suttaId": "sn48.52",
+          "sourceLabel": "《雜阿含經》第654經",
+          "evidence": [
+            {
+              "url": "https://suttacentral.net/api/parallels/sa654",
+              "file": "evidence/sa654-parallels.json",
+              "kind": "SuttaCentral parallels API"
+            }
+          ],
+          "relationNote": "SuttaCentral API full（resembling=false）；中英為此南傳平行經的兩種譯文，原阿含入口保留。"
+        }
+      ]
+    },
+    "seven-factors": {
+      "cards": [
+        {
+          "guide": "seven-factors",
+          "cardId": "sa713",
+          "sourceUid": "sa713",
+          "suttaUid": "sn46.52",
+          "relation": "parallel",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa713",
+          "note": "官方 SuttaCentral 列 full 且 resembling=false 的南傳平行經；中英對讀為同一南傳經兩種翻譯，北傳原卡保留。",
+          "datasetPath": "group-c/aligned-sn46.52.json",
+          "apiRelation": "full",
+          "resembling": false,
+          "suttaId": "sn46.52"
+        },
+        {
+          "guide": "seven-factors",
+          "cardId": "sa714",
+          "sourceUid": "sa714",
+          "suttaUid": "sn46.53",
+          "relation": "parallel",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa714",
+          "note": "官方 SuttaCentral 列 full 且 resembling=false 的南傳平行經；中英對讀為同一南傳經兩種翻譯，北傳原卡保留。",
+          "datasetPath": "group-c/aligned-sn46.53.json",
+          "apiRelation": "full",
+          "resembling": false,
+          "suttaId": "sn46.53"
+        },
+        {
+          "guide": "seven-factors",
+          "cardId": "sa715",
+          "sourceUid": "sa715",
+          "suttaUid": "sn46.51",
+          "relation": "parallel",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa715",
+          "note": "官方 SuttaCentral 列 full 且 resembling=false 的南傳平行經；中英對讀為同一南傳經兩種翻譯，北傳原卡保留。",
+          "datasetPath": "group-c/aligned-sn46.51.json",
+          "apiRelation": "full",
+          "resembling": false,
+          "suttaId": "sn46.51"
+        },
+        {
+          "guide": "seven-factors",
+          "cardId": "sa810",
+          "sourceUid": "sa810",
+          "suttaUid": "sn54.13",
+          "relation": "parallel",
+          "evidenceUrl": "https://suttacentral.net/api/parallels/sa810",
+          "note": "官方 SuttaCentral 列 full 且 resembling=false 的南傳平行經；中英對讀為同一南傳經兩種翻譯，北傳原卡保留。",
+          "datasetPath": "group-c/aligned-sn54.13.json",
+          "apiRelation": "full",
+          "resembling": false,
+          "suttaId": "sn54.13"
+        },
+        {
+          "guide": "seven-factors",
+          "cardId": "mn10",
+          "sourceUid": "mn10",
+          "suttaUid": "mn10",
+          "relation": "same",
+          "evidenceUrl": "https://suttacentral.net/mn10/zh/zhuang",
+          "note": "原卡已為此南傳經；對讀同經英文與莊春江中文。",
+          "datasetPath": "aligned-mn10-with-dn22-candidate.json",
+          "suttaId": "mn10",
+          "publicationSourceChoice": "MN10 English primary; explicitly attributed DN22 English supplements for the longer Chinese exposition."
+        }
+      ]
+    }
+  }
+}

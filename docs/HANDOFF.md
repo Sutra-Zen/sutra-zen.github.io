@@ -1,3 +1,17 @@
+# 北境之海與其餘十三專頁中英對照（2026-12-03）
+
+基準main `40a17d053768e9676854d655a6ba35da860d97e3`；分支 `feat/northern-sea-and-bilingual-guides`。作者明確要求「可在遊戲裡面新增北境之海區域」及「在其他13個專頁也都上線現在討論的中英對照」，已授權沿原main/root Pages發布。
+
+新增 `/game25D/northsea/?v=northern-sea-1`，含五座異形五根五力島、連續七覺支雪陸與念峰營火。三十七道品海陸港選「淨信峽灣／北境之海」，北境左下返港。海面用既有寫實棚船速度16.8，六碼頭切原小貓陸速5.6與腳步；真海礁、岸壁及物件不能穿越。五島共讀原《五根五力》、念峰讀原《七覺支》，原14本資格／對話／存檔保留，不逐峰重複通關。跨區最快路線採海陸真秒數，未改原島／橋的佛法對應。背景原生1672×941、prompt與provenance保留；原概念draft PR152未合併。
+
+其餘13主題專頁原經卡加入英文在上／中文在下、每經隱藏中文與本地靜態全文；91原卡、74入口、66份經文資料、70頁內讀器、2003義段實例。無核實直接平行者保留原經，不強配相關經。英文SuttaCentral Sujato CC0、中文莊春江BY-NC-SA4，原文、segment ID、固定版hash、題記與兩譯省略各自保留。UD1.10中譯明載工作站公開備份，未冒稱SC中文。MN10較長版32段四諦詳解採逐段標源DN22英譯補讀，完整MN10原英／中保留；已向作者說明的可選偏好未收到回覆，採建議編輯方案，不冒稱作者另外確認版本。
+
+跨組審核與本地QA修正三卡相似經分類、五英文題記分類、兩品攝頌順序及MN10十八題記漏顯示；不改譯文。整合審核另修峽灣預設entry因新增portal首位而改遠岸的回歸，明指定原sandsea近岸。北境64組物理尋路、29路226雙向邊、29個不同瀏覽器案例；跨區6成本及105資格case通過。對讀56個有效browser case（初輪54/56，修正後受影響三頁12/12）、2003義段與74題記實例、原HTML剝除新增塊後byte保留、4個原builder／試版／SEO檢查通過。原game／game3D／play、十四本book與reader、四聖諦試版、音樂與PWA檔案與基準相同。
+
+來源、範圍、已解發現及可重現檢查見[本輪紀錄](northern-sea-and-bilingual/README.md)。本地Chromium手機／iPad尺寸與觸控模擬不等於實體Safari或安裝PWA；正式站的正常TLS逐byte核對與exact merge SHA managed Pages run將另存發布PR及 `/workspace/artifacts/sutrazen-northsea-bilingual-release/release-proof.json`，未以本地結果冒稱正式站Safari互動測通。
+
+---
+
 # 四聖諦專頁中英對照試版與發布授權（2026-12-03）
 
 分支 `feat/four-truths-bilingual` 自正式main `0c9c36c329aa30574ba7951b1b6260c2fa3cb22b` 分出。四聖諦專頁原經卡新增本地完整中英對照：EA25.1→SN56.21、MA30→MN28、SA379與原SN卡共用SN56.11；T251維持漢譯，不虛構南傳平行。英文是SuttaCentral Bhikkhu Sujato，中文為莊春江；原五張卡、漢譯／註解／巴利節錄與深層連結保留。逐段英文在上中文在下，每經可隱藏／恢復中文；靜態全文不需跨站抓文，無JS也可用原生details展開。

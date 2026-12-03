@@ -1,0 +1,211 @@
+{
+  "auditor": "Independent helper under bilingual_content_c; repository read-only",
+  "checkedUtc": "2026-12-03T01:41:53.667225+00:00",
+  "basis": "Current workspace relative to origin/main at audit time",
+  "result": "passed",
+  "findings": [],
+  "releaseBlockersFoundInThisScope": [],
+  "scope": {
+    "topicGuides": 13,
+    "helper": "scripts/guide_bilingual.py",
+    "buildEntry": "scripts/build-guide-bilingual.py",
+    "modifiedExistingBuilders": [
+      "scripts/build-anapana.py",
+      "scripts/build-five-roots-powers.py",
+      "scripts/build-four-jhanas.py",
+      "scripts/build-seven-factors.py"
+    ],
+    "manualLogicReviewed": [
+      "Reversible generated marker stripping and idempotent insertion",
+      "Static dataset validation and explicit one-sided/source-note checks",
+      "HTML escaping and source inline-markup conversion to safe text",
+      "Distinct same/parallel/partial/related labels",
+      "Chinese toggle target containment, language classes and no-JS fallback",
+      "Language-specific colophons with afterUnitId",
+      "UD backup links and per-language license attribution",
+      "Pending/publish:false publication gate",
+      "Existing guide builders strip generated additions before regeneration and reapply helper after SEO"
+    ]
+  },
+  "preservation": {
+    "guides": [
+      {
+        "guide": "five-aggregates",
+        "baselineArticleCount": 12,
+        "strippedArticleCount": 12,
+        "strippedHtmlByteForByteEqualsOriginMain": true,
+        "helperIdempotent": true,
+        "allOriginalArticleIdsPreserved": true,
+        "allOriginalLinkTargetsPreservedInOrder": true,
+        "allOriginalDocumentTextPreserved": true
+      },
+      {
+        "guide": "six-senses",
+        "baselineArticleCount": 11,
+        "strippedArticleCount": 11,
+        "strippedHtmlByteForByteEqualsOriginMain": true,
+        "helperIdempotent": true,
+        "allOriginalArticleIdsPreserved": true,
+        "allOriginalLinkTargetsPreservedInOrder": true,
+        "allOriginalDocumentTextPreserved": true
+      },
+      {
+        "guide": "twelve-links",
+        "baselineArticleCount": 24,
+        "strippedArticleCount": 24,
+        "strippedHtmlByteForByteEqualsOriginMain": true,
+        "helperIdempotent": true,
+        "allOriginalArticleIdsPreserved": true,
+        "allOriginalLinkTargetsPreservedInOrder": true,
+        "allOriginalDocumentTextPreserved": true
+      },
+      {
+        "guide": "eightfold-path",
+        "baselineArticleCount": 12,
+        "strippedArticleCount": 12,
+        "strippedHtmlByteForByteEqualsOriginMain": true,
+        "helperIdempotent": true,
+        "allOriginalArticleIdsPreserved": true,
+        "allOriginalLinkTargetsPreservedInOrder": true,
+        "allOriginalDocumentTextPreserved": true
+      },
+      {
+        "guide": "four-fruits-ten-fetters",
+        "baselineArticleCount": 9,
+        "strippedArticleCount": 9,
+        "strippedHtmlByteForByteEqualsOriginMain": true,
+        "helperIdempotent": true,
+        "allOriginalArticleIdsPreserved": true,
+        "allOriginalLinkTargetsPreservedInOrder": true,
+        "allOriginalDocumentTextPreserved": true
+      },
+      {
+        "guide": "four-purities-six-recollections",
+        "baselineArticleCount": 4,
+        "strippedArticleCount": 4,
+        "strippedHtmlByteForByteEqualsOriginMain": true,
+        "helperIdempotent": true,
+        "allOriginalArticleIdsPreserved": true,
+        "allOriginalLinkTargetsPreservedInOrder": true,
+        "allOriginalDocumentTextPreserved": true
+      },
+      {
+        "guide": "mindfulness",
+        "baselineArticleCount": 8,
+        "strippedArticleCount": 8,
+        "strippedHtmlByteForByteEqualsOriginMain": true,
+        "helperIdempotent": true,
+        "allOriginalArticleIdsPreserved": true,
+        "allOriginalLinkTargetsPreservedInOrder": true,
+        "allOriginalDocumentTextPreserved": true
+      },
+      {
+        "guide": "right-effort",
+        "baselineArticleCount": 6,
+        "strippedArticleCount": 6,
+        "strippedHtmlByteForByteEqualsOriginMain": true,
+        "helperIdempotent": true,
+        "allOriginalArticleIdsPreserved": true,
+        "allOriginalLinkTargetsPreservedInOrder": true,
+        "allOriginalDocumentTextPreserved": true
+      },
+      {
+        "guide": "anapana",
+        "baselineArticleCount": 12,
+        "strippedArticleCount": 12,
+        "strippedHtmlByteForByteEqualsOriginMain": true,
+        "helperIdempotent": true,
+        "allOriginalArticleIdsPreserved": true,
+        "allOriginalLinkTargetsPreservedInOrder": true,
+        "allOriginalDocumentTextPreserved": true
+      },
+      {
+        "guide": "iddhipada",
+        "baselineArticleCount": 5,
+        "strippedArticleCount": 5,
+        "strippedHtmlByteForByteEqualsOriginMain": true,
+        "helperIdempotent": true,
+        "allOriginalArticleIdsPreserved": true,
+        "allOriginalLinkTargetsPreservedInOrder": true,
+        "allOriginalDocumentTextPreserved": true
+      },
+      {
+        "guide": "four-jhanas",
+        "baselineArticleCount": 2,
+        "strippedArticleCount": 2,
+        "strippedHtmlByteForByteEqualsOriginMain": true,
+        "helperIdempotent": true,
+        "allOriginalArticleIdsPreserved": true,
+        "allOriginalLinkTargetsPreservedInOrder": true,
+        "allOriginalDocumentTextPreserved": true
+      },
+      {
+        "guide": "five-roots-powers",
+        "baselineArticleCount": 5,
+        "strippedArticleCount": 5,
+        "strippedHtmlByteForByteEqualsOriginMain": true,
+        "helperIdempotent": true,
+        "allOriginalArticleIdsPreserved": true,
+        "allOriginalLinkTargetsPreservedInOrder": true,
+        "allOriginalDocumentTextPreserved": true
+      },
+      {
+        "guide": "seven-factors",
+        "baselineArticleCount": 5,
+        "strippedArticleCount": 5,
+        "strippedHtmlByteForByteEqualsOriginMain": true,
+        "helperIdempotent": true,
+        "allOriginalArticleIdsPreserved": true,
+        "allOriginalLinkTargetsPreservedInOrder": true,
+        "allOriginalDocumentTextPreserved": true
+      }
+    ],
+    "fourTruths": {
+      "trackedFiles": 25,
+      "gitDiffOriginMainExitCode": 0,
+      "gitStatusPorcelain": "",
+      "unchanged": true
+    },
+    "readers": {
+      "changedTrackedBookReaderOrSharedReaderFiles": [],
+      "unchangedRelativeToOriginMain": true
+    }
+  },
+  "checks": [
+    {
+      "command": "python3 -B scripts/build-guide-bilingual.py --check",
+      "exitCode": 0,
+      "observed": "13 pages, 70 distinct reader instances, 0 pending cards; check OK"
+    },
+    {
+      "command": "python3 -B scripts/build-anapana.py --check",
+      "exitCode": 0,
+      "observed": "12 scenes /118 paragraphs /41 quotes /12 overlays /all asset hashes;119 reader pages"
+    },
+    {
+      "command": "python3 -B scripts/build-five-roots-powers.py --check",
+      "exitCode": 0,
+      "observed": "Original14 files/11 images;10 scenes/74 timed cues;5 canonical sources;75 reader pages"
+    },
+    {
+      "command": "python3 -B scripts/build-four-jhanas.py --check",
+      "exitCode": 0,
+      "observed": "Original hashes;10 scenes/P001-P130 continuity;131 pages including ending"
+    },
+    {
+      "command": "python3 -B scripts/build-seven-factors.py --check",
+      "exitCode": 0,
+      "observed": "12 scenes/36 intact paragraphs/16 scripture switches/14 centered labels;original hashes passed"
+    },
+    {
+      "command": "python3 -B scripts/build-seo.py --check",
+      "exitCode": 0,
+      "observed": "15 page heads/15 sitemap URLs/robots/original Google file OK"
+    }
+  ],
+  "limits": [
+    "This final integration audit did not reread every scripture source or repeat semantic alignment review.",
+    "No browser, GPU, physical Safari/device, production, Pages deployment, external-source availability or performance verification was performed.",
+    "The reported PASS covers the completed preservation, idempotence, builder/SEO checks and manual helper review; it is not a claim of end-to-end release verification."
+  ]
+}

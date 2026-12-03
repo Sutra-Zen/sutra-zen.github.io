@@ -1,0 +1,599 @@
+{
+  "id": "sn12.65",
+  "titleZh": "城市經",
+  "titleEn": "The City",
+  "authors": {
+    "en": "Bhikkhu Sujato",
+    "zh": "莊春江"
+  },
+  "sources": {
+    "en": {
+      "uid": "sn12.65",
+      "language": "en",
+      "file": "sources/sn12.65-sujato.json",
+      "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn12/sn12.65_translation-en-sujato.json",
+      "repository": "https://github.com/suttacentral/bilara-data",
+      "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+      "path": "translation/en/sujato/sutta/sn/sn12/sn12.65_translation-en-sujato.json",
+      "bytes": 7867,
+      "sha256": "147d6427a8f4cb14d88f68ed0819f345040ed5cc59b06ae4fd90abb9823885b9",
+      "retrievedUtc": "2026-12-03T00:53:54.290141+00:00",
+      "author": "Bhikkhu Sujato",
+      "license": "CC0-1.0",
+      "displayUrl": "https://suttacentral.net/sn12.65/en/sujato"
+    },
+    "zh": {
+      "uid": "sn12.65",
+      "language": "zh",
+      "file": "sources/sn12.65-zhuang.html",
+      "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn12/sn12.65.html",
+      "repository": "https://github.com/suttacentral/sc-data",
+      "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+      "path": "html_text/zh/pli/sutta/sn/sn12/sn12.65.html",
+      "bytes": 5248,
+      "sha256": "35953b2d48a9c2bd96f076b2f5c49dbcef720deaae0a5f25501629249df8690f",
+      "retrievedUtc": "2026-12-03T00:53:54.276191+00:00",
+      "author": "莊春江",
+      "license": "CC-BY-NC-SA-4.0",
+      "displayUrl": "https://suttacentral.net/sn12.65/zh/zhuang",
+      "sourceFooter": [
+        "莊春江譯。",
+        "Retrieved from http://agama.buddhason.org/",
+        "Prepared for SuttaCentral by Bhikkhu Sujato."
+      ]
+    }
+  },
+  "idPolicy": "Unit IDs and zhParagraphIds are local stable artifact IDs; enSegmentIds are original Bilara keys.",
+  "rendering": {
+    "format": "plain-text",
+    "order": [
+      "en",
+      "zh"
+    ],
+    "paragraphBreak": "\n\n",
+    "verseLineBreak": "\n"
+  },
+  "units": [
+    {
+      "id": "sn12.65-u001",
+      "en": "At Sāvatthī.",
+      "zh": "住在舍衛城……（中略）。",
+      "enSegmentIds": [
+        "sn12.65:1.1"
+      ],
+      "zhParagraphIds": [
+        "sn12.65-zh-p001"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.65-u002",
+      "en": "“Mendicants, before my awakening—when I was still unawakened but intent on awakening—I thought: ‘Alas, this world has fallen into trouble. It’s born, grows old, dies, passes away, and is reborn, yet it doesn’t understand how to escape from this suffering, from old age and death. Oh, when will an escape be found from this suffering, from old age and death?’",
+      "zh": "「比丘們！當我正覺以前，還是未現正覺的菩薩時，這麼想：『唉！陷入了苦難的這個世間被生，老去，死去；去世，再生，但對這老、死苦的出離不了知，什麼時候對這老、死苦的出離才將被了知呢？』",
+      "enSegmentIds": [
+        "sn12.65:1.2",
+        "sn12.65:1.3",
+        "sn12.65:1.4",
+        "sn12.65:1.5"
+      ],
+      "zhParagraphIds": [
+        "sn12.65-zh-p002"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.65-u003",
+      "en": "Then it occurred to me: ‘When what exists is there old age and death? What is a requirement for old age and death?’",
+      "zh": "比丘們！我這麼想：『當什麼存在了，則有老死？以什麼為緣而有老死呢？』",
+      "enSegmentIds": [
+        "sn12.65:1.6",
+        "sn12.65:1.7"
+      ],
+      "zhParagraphIds": [
+        "sn12.65-zh-p003"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.65-u004",
+      "en": "Then, through rational application of mind, I penetrated with wisdom: ‘When rebirth exists there’s old age and death. Rebirth is a requirement for old age and death.’",
+      "zh": "比丘們！從如理作意，對它有我的以慧之現觀：『當生存在了，則有老死；以生為緣而有老死。』",
+      "enSegmentIds": [
+        "sn12.65:1.8",
+        "sn12.65:1.9"
+      ],
+      "zhParagraphIds": [
+        "sn12.65-zh-p004"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.65-u005",
+      "en": "Then it occurred to me: ‘When what exists is there rebirth? … continued existence … grasping … craving … feeling … contact … the six sense fields … name and form … What is a requirement for name and form?’",
+      "zh": "比丘們！我這麼想：『當什麼存在了，則有生？……（中略）有有……有取……有渴愛……有受……有觸……有六處……則有名色？以什麼為緣而有名色呢？』",
+      "enSegmentIds": [
+        "sn12.65:2.1",
+        "sn12.65:2.2",
+        "sn12.65:2.3",
+        "sn12.65:2.4",
+        "sn12.65:2.5",
+        "sn12.65:2.6",
+        "sn12.65:2.7",
+        "sn12.65:2.8",
+        "sn12.65:2.9",
+        "sn12.65:2.10"
+      ],
+      "zhParagraphIds": [
+        "sn12.65-zh-p005"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.65-u006",
+      "en": "Then, through rational application of mind, I penetrated with wisdom: ‘When consciousness exists there are name and form. Consciousness is a requirement for name and form.’",
+      "zh": "比丘們！從如理作意，對它有我的以慧之現觀：『當識存在了，則有名色；以識為緣而有名色。』",
+      "enSegmentIds": [
+        "sn12.65:2.11",
+        "sn12.65:2.12"
+      ],
+      "zhParagraphIds": [
+        "sn12.65-zh-p006"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.65-u007",
+      "en": "Then it occurred to me: ‘When what exists is there consciousness? What is a requirement for consciousness?’",
+      "zh": "比丘們！我這麼想：『當什麼存在了，則有識？以什麼為緣而有識呢？』",
+      "enSegmentIds": [
+        "sn12.65:2.13",
+        "sn12.65:2.14"
+      ],
+      "zhParagraphIds": [
+        "sn12.65-zh-p007"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.65-u008",
+      "en": "Then, through rational application of mind, I penetrated with wisdom: ‘When name and form exist there’s consciousness. Name and form are requirements for consciousness.’",
+      "zh": "比丘們！從如理作意，對它有我的以慧之現觀：『當名色存在了，則有識；以名色為緣而有識。』",
+      "enSegmentIds": [
+        "sn12.65:2.15",
+        "sn12.65:2.16"
+      ],
+      "zhParagraphIds": [
+        "sn12.65-zh-p008"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.65-u009",
+      "en": "Then it occurred to me: This consciousness turns back from name and form, and doesn’t go beyond that. This is the extent to which one may be reborn, grow old, die, pass away, or reappear. That is: name and form are requirements for consciousness. Consciousness is a requirement for name and form. Name and form are requirements for the six sense fields. The six sense fields are requirements for contact. … That is how this entire mass of suffering originates.",
+      "zh": "比丘們！我這麼想：『這識轉回，往前不超越名色，就這個範圍，可能被生、老去、死去；可能去世、再生，即：以名色為緣而有識；以識為緣而有名色；以名色為緣而有六處；以六處為緣而有觸……（中略）這樣是這整個苦蘊的集。』",
+      "enSegmentIds": [
+        "sn12.65:3.1",
+        "sn12.65:3.2",
+        "sn12.65:3.3",
+        "sn12.65:3.4",
+        "sn12.65:3.5",
+        "sn12.65:3.6",
+        "sn12.65:3.7"
+      ],
+      "zhParagraphIds": [
+        "sn12.65-zh-p009"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.65-u010",
+      "en": "‘Origination, origination.’ Such was the vision, knowledge, wisdom, realization, and light that arose in me regarding teachings not learned before from another.",
+      "zh": "『集！集！』\n\n比丘們！在以前所不曾聽過的法上，我的眼生起，智生起，慧生起，明生起，光生起。",
+      "enSegmentIds": [
+        "sn12.65:3.8"
+      ],
+      "zhParagraphIds": [
+        "sn12.65-zh-p010",
+        "sn12.65-zh-p011"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.65-u011",
+      "en": "Then it occurred to me: ‘When what doesn’t exist is there no old age and death? When what ceases do old age and death cease?’",
+      "zh": "比丘們！我這麼想：『當什麼不存在了，則沒有老死？以什麼滅而老死滅呢？』",
+      "enSegmentIds": [
+        "sn12.65:4.1",
+        "sn12.65:4.2",
+        "sn12.65:4.3"
+      ],
+      "zhParagraphIds": [
+        "sn12.65-zh-p012"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.65-u012",
+      "en": "Then, through rational application of mind, I penetrated with wisdom: ‘When rebirth doesn’t exist there is no old age and death. When rebirth ceases old age and death cease.’",
+      "zh": "比丘們！從如理作意，對它有我的以慧之現觀：『當生不存在了，則沒有老死；以生滅而老死滅。』",
+      "enSegmentIds": [
+        "sn12.65:4.4",
+        "sn12.65:4.5",
+        "sn12.65:4.6"
+      ],
+      "zhParagraphIds": [
+        "sn12.65-zh-p013"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.65-u013",
+      "en": "Then it occurred to me: ‘When what doesn’t exist is there no rebirth … continued existence … grasping … craving … feeling … contact … six sense fields … name and form? When what ceases do name and form cease?’",
+      "zh": "我這麼想：『當什麼不存在了，則沒有生？……（中略）沒有有……沒有取……沒有渴愛……沒有受……沒有觸……沒有六處……則沒有名色？以什麼滅而名色滅呢？』",
+      "enSegmentIds": [
+        "sn12.65:4.7",
+        "sn12.65:4.8",
+        "sn12.65:4.9",
+        "sn12.65:4.10",
+        "sn12.65:4.11",
+        "sn12.65:4.12",
+        "sn12.65:4.13",
+        "sn12.65:4.14",
+        "sn12.65:4.15",
+        "sn12.65:4.16"
+      ],
+      "zhParagraphIds": [
+        "sn12.65-zh-p014"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.65-u014",
+      "en": "Then, through rational application of mind, I penetrated with wisdom: ‘When consciousness doesn’t exist there is no name and form. When consciousness ceases name and form cease.’",
+      "zh": "比丘們！從如理作意，對它有我的以慧之現觀：『當識不存在了，則沒有名色；以識滅而名色滅。』",
+      "enSegmentIds": [
+        "sn12.65:4.17",
+        "sn12.65:4.18",
+        "sn12.65:4.19"
+      ],
+      "zhParagraphIds": [
+        "sn12.65-zh-p015"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.65-u015",
+      "en": "Then it occurred to me: ‘When what doesn’t exist is there no consciousness? When what ceases does consciousness cease?’",
+      "zh": "我這麼想：『當什麼不存在了，則沒有識？以什麼滅而識滅？』",
+      "enSegmentIds": [
+        "sn12.65:5.1",
+        "sn12.65:5.2",
+        "sn12.65:5.3"
+      ],
+      "zhParagraphIds": [
+        "sn12.65-zh-p016"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.65-u016",
+      "en": "Then, through rational application of mind, I penetrated with wisdom: ‘When name and form don’t exist, there is no consciousness. When name and form cease, consciousness ceases.’",
+      "zh": "比丘們！從如理作意，對它有我的以慧之現觀：『當名色不存在了，則沒有識；以名色滅而識滅。』",
+      "enSegmentIds": [
+        "sn12.65:5.4",
+        "sn12.65:5.5",
+        "sn12.65:5.6"
+      ],
+      "zhParagraphIds": [
+        "sn12.65-zh-p017"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.65-u017",
+      "en": "Then it occurred to me: I have discovered the path to awakening. That is: When name and form cease, consciousness ceases. When consciousness ceases, name and form cease. When name and form cease, the six sense fields cease. When the six sense fields cease, contact ceases. … That is how this entire mass of suffering ceases.",
+      "zh": "比丘們！我這麼想：『我已經證得這通往［正］覺的道路，即：以名色滅而識滅；以識滅而名色滅；以名色滅而六處滅；以六處滅而觸滅……（中略）這樣是這整個苦蘊的滅。』",
+      "enSegmentIds": [
+        "sn12.65:6.1",
+        "sn12.65:6.2",
+        "sn12.65:6.3",
+        "sn12.65:6.4",
+        "sn12.65:6.5",
+        "sn12.65:6.6",
+        "sn12.65:6.7"
+      ],
+      "zhParagraphIds": [
+        "sn12.65-zh-p018"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.65-u018",
+      "en": "‘Cessation, cessation.’ Such was the vision, knowledge, wisdom, realization, and light that arose in me regarding teachings not learned before from another.",
+      "zh": "『滅！滅！』\n\n比丘們！在以前所不曾聽過的法上，我的眼生起，智生起，慧生起，明生起，光生起。",
+      "enSegmentIds": [
+        "sn12.65:6.8"
+      ],
+      "zhParagraphIds": [
+        "sn12.65-zh-p019",
+        "sn12.65-zh-p020"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.65-u019",
+      "en": "Suppose a person was walking through a forest. They’d see an ancient path, an ancient route traveled by humans in the past. Following it along, they’d see an ancient city, an ancient capital, inhabited by humans in the past. It was lovely, complete with parks, groves, lotus ponds, and embankments.",
+      "zh": "比丘們！猶如男子在林野山邊中漫遊，如果見到古道；被過去人們所隨從的古路，他會隨之而行。從隨之而行會見到為過去人們所居住的，林園、森林、蓮花池具足的，有堡壘，令人愉快的古王都之古城。",
+      "enSegmentIds": [
+        "sn12.65:7.1",
+        "sn12.65:7.2",
+        "sn12.65:7.3"
+      ],
+      "zhParagraphIds": [
+        "sn12.65-zh-p021"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.65-u020",
+      "en": "Then that person would inform a king or their chief minister: ‘Please sir, you should know this. While walking through a forest I saw an ancient path, an ancient route traveled by humans in the past. Following it along I saw an ancient city, an ancient capital, inhabited by humans in the past. It was lovely, complete with parks, groves, lotus ponds, and embankments. Sir, you should rebuild that city!’",
+      "zh": "比丘們！那時，那男子會通報國王或國王的大臣：『真的，大德！你應該知道，我在山邊林間漫遊，見到古道；被過去人們所隨從的古路，我隨之而行，從隨之而行見到為過去人們所居住的，林園、森林、蓮花池具足的，有堡壘，令人愉快的古王都之古城。大人！請你建造那座城市吧！』",
+      "enSegmentIds": [
+        "sn12.65:7.4",
+        "sn12.65:7.5",
+        "sn12.65:7.6",
+        "sn12.65:7.7"
+      ],
+      "zhParagraphIds": [
+        "sn12.65-zh-p022"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.65-u021",
+      "en": "Then that king or their chief minister would have that city rebuilt. And after some time that city was successful and prosperous, populous and full of people, attained to growth and expansion. In the same way, I saw an ancient path, an ancient route traveled by fully awakened Buddhas in the past.",
+      "zh": "比丘們！那時，那國王或國王的大臣會建造那座城市。過些時候，這座城市就是成功的、繁榮的、人口眾多的、人群擁擠的，到達增長與廣大。同樣的，比丘們！我確實見到古道；被過去遍正覺者們所隨從的古路。",
+      "enSegmentIds": [
+        "sn12.65:7.8",
+        "sn12.65:7.9",
+        "sn12.65:7.10"
+      ],
+      "zhParagraphIds": [
+        "sn12.65-zh-p023"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.65-u022",
+      "en": "And what is that ancient path, the ancient route traveled by fully awakened Buddhas in the past?",
+      "zh": "比丘們！什麼是那古道；被過去遍正覺者們所隨從的古路呢？",
+      "enSegmentIds": [
+        "sn12.65:8.1"
+      ],
+      "zhParagraphIds": [
+        "sn12.65-zh-p024"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.65-u023",
+      "en": "It is simply this noble eightfold path, that is: right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, and right immersion.",
+      "zh": "就是八支聖道，即：正見……（中略）正定。",
+      "enSegmentIds": [
+        "sn12.65:8.2",
+        "sn12.65:8.3"
+      ],
+      "zhParagraphIds": [
+        "sn12.65-zh-p025"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.65-u024",
+      "en": "This is that ancient path, the ancient route traveled by fully awakened Buddhas in the past. Following it along, I directly knew old age and death, their origin, their cessation, and the practice that leads to their cessation.",
+      "zh": "比丘們！這古道；被過去遍正覺者們所隨從的古路，我隨之而行，從隨之而行我證知老死，證知老死集，證知老死滅，證知導向老死滅道跡。",
+      "enSegmentIds": [
+        "sn12.65:8.4",
+        "sn12.65:8.5",
+        "sn12.65:8.6",
+        "sn12.65:8.7",
+        "sn12.65:8.8",
+        "sn12.65:8.9"
+      ],
+      "zhParagraphIds": [
+        "sn12.65-zh-p026"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.65-u025",
+      "en": "Following it along, I directly knew rebirth … continued existence … grasping … craving … feeling … contact … the six sense fields … name and form … consciousness …",
+      "zh": "我隨之而行，從隨之而行我證知生……（中略）證知有……證知取……證知渴愛……證知受……證知觸……證知六處……證知名色……證知識……。",
+      "enSegmentIds": [
+        "sn12.65:8.10",
+        "sn12.65:8.11",
+        "sn12.65:8.12",
+        "sn12.65:8.13",
+        "sn12.65:8.14",
+        "sn12.65:8.15",
+        "sn12.65:8.16",
+        "sn12.65:8.17",
+        "sn12.65:8.18",
+        "sn12.65:8.19"
+      ],
+      "zhParagraphIds": [
+        "sn12.65-zh-p027"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.65-u026",
+      "en": "Following it along, I directly knew choices, their origin, their cessation, and the practice that leads to their cessation.",
+      "zh": "我隨之而行，從隨之而行我證知行，證知行集，證知行滅，證知導向行滅道跡。",
+      "enSegmentIds": [
+        "sn12.65:8.20",
+        "sn12.65:8.21",
+        "sn12.65:8.22",
+        "sn12.65:8.23"
+      ],
+      "zhParagraphIds": [
+        "sn12.65-zh-p028"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.65-u027",
+      "en": "Having directly known this, I told the monks, nuns, laymen, and laywomen.",
+      "zh": "證知了它們後，為比丘、比丘尼、優婆塞、優婆夷解說。",
+      "enSegmentIds": [
+        "sn12.65:8.24"
+      ],
+      "zhParagraphIds": [
+        "sn12.65-zh-p029"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn12.65-u028",
+      "en": "And that’s how this spiritual life has become successful and prosperous, extensive, popular, widespread, and fully revealed among gods and humans.”",
+      "zh": "比丘們！這梵行成為成功的、繁榮的、廣大流傳的、人多的、廣大的，直到被天、人善知道。」",
+      "enSegmentIds": [
+        "sn12.65:8.25",
+        "sn12.65:8.26"
+      ],
+      "zhParagraphIds": [
+        "sn12.65-zh-p030"
+      ],
+      "kind": "prose"
+    }
+  ],
+  "paratext": {
+    "englishHeaders": [
+      {
+        "id": "sn12.65:0.1",
+        "text": "Linked Discourses 12.65 "
+      },
+      {
+        "id": "sn12.65:0.2",
+        "text": "7. The Great Chapter "
+      },
+      {
+        "id": "sn12.65:0.3",
+        "text": "The City "
+      }
+    ],
+    "colophons": []
+  },
+  "alignmentNotes": [
+    "眼智慧明光的兩句中譯合為一英文segment；古城譬喻與八支古道依義分段。"
+  ],
+  "licenses": {
+    "en": {
+      "spdx": "CC0-1.0",
+      "name": "CC0 1.0 Universal",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Bhikkhu Sujato"
+    },
+    "zh": {
+      "spdx": "CC-BY-NC-SA-4.0",
+      "name": "CC BY-NC-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+      "author": "莊春江"
+    },
+    "alignment": {
+      "spdx": "CC-BY-NC-SA-4.0",
+      "author": "SutraZen",
+      "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+    }
+  },
+  "sourceAudit": {
+    "artifactBase": "/workspace/artifacts/sutrazen-all-guides-bilingual",
+    "ownerGroup": "group-a",
+    "reports": [
+      {
+        "path": "group-a/fidelity-audit.json",
+        "sha256": "e1c24b9a3c51ff5c0cdc868bb2f3d315ef0280386ac06d70b5b578e109574c54",
+        "bytes": 17433
+      },
+      {
+        "path": "group-a/independent-fidelity-audit.json",
+        "sha256": "6cd1ba4d82536d68f669fecbad75bf8f36b1736896528c02cf2b40a8c7005d74",
+        "bytes": 8354
+      },
+      {
+        "path": "group-a/paratext-order-fix.json",
+        "sha256": "bf9dca5ef87996f9565e5908c0fd23c7e5fd6106e76d5011039dc9bc803b3977",
+        "bytes": 877
+      },
+      {
+        "path": "group-a/report.md",
+        "sha256": "3d128a313513149625e5eb75a84e319702da8a382283474ef37e45fe78070950",
+        "bytes": 9288
+      }
+    ],
+    "alignmentDataset": {
+      "path": "group-a/aligned-sn12.65.json",
+      "sha256": "21c9ddcc1e148789b57ad61960c2ea394c8af45113b2ae1e631da28dceb891ee"
+    }
+  },
+  "coverage": {
+    "importedDisplaySummary": {
+      "unitCount": 28,
+      "englishBodySegmentAssignments": 102,
+      "chineseBodyParagraphAssignments": 30,
+      "oneSidedUnits": [],
+      "supplementaryEnglishUnits": [],
+      "completeSourceSequenceDisplayWithoutUnicodeWhitespace": {
+        "en": {
+          "codePoints": 4516,
+          "sha256": "5f35027540ffd7cb2bb2e3aa46d19456e4dc2caf8d18ea5e659e520c73fc5973"
+        },
+        "zh": {
+          "codePoints": 1493,
+          "sha256": "db2d4971af8367db7eebde2724e6d2b2a097965c02921b6cd8d1548b050047ed"
+        }
+      },
+      "bodyDisplayWithoutUnicodeWhitespace": {
+        "en": {
+          "codePoints": 4516,
+          "sha256": "5f35027540ffd7cb2bb2e3aa46d19456e4dc2caf8d18ea5e659e520c73fc5973"
+        },
+        "zh": {
+          "codePoints": 1493,
+          "sha256": "db2d4971af8367db7eebde2724e6d2b2a097965c02921b6cd8d1548b050047ed"
+        }
+      },
+      "normalization": "HTML source markup to plain display text; br/j to line breaks; remove Unicode whitespace only for these summary hashes."
+    },
+    "sourceAudit": {
+      "artifactBase": "/workspace/artifacts/sutrazen-all-guides-bilingual",
+      "ownerGroup": "group-a",
+      "reports": [
+        {
+          "path": "group-a/fidelity-audit.json",
+          "sha256": "e1c24b9a3c51ff5c0cdc868bb2f3d315ef0280386ac06d70b5b578e109574c54",
+          "bytes": 17433
+        },
+        {
+          "path": "group-a/independent-fidelity-audit.json",
+          "sha256": "6cd1ba4d82536d68f669fecbad75bf8f36b1736896528c02cf2b40a8c7005d74",
+          "bytes": 8354
+        },
+        {
+          "path": "group-a/paratext-order-fix.json",
+          "sha256": "bf9dca5ef87996f9565e5908c0fd23c7e5fd6106e76d5011039dc9bc803b3977",
+          "bytes": 877
+        },
+        {
+          "path": "group-a/report.md",
+          "sha256": "3d128a313513149625e5eb75a84e319702da8a382283474ef37e45fe78070950",
+          "bytes": 9288
+        }
+      ],
+      "alignmentDataset": {
+        "path": "group-a/aligned-sn12.65.json",
+        "sha256": "21c9ddcc1e148789b57ad61960c2ea394c8af45113b2ae1e631da28dceb891ee"
+      }
+    }
+  }
+}

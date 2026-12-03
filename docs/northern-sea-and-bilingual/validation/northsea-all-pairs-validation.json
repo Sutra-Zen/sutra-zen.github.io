@@ -1,0 +1,625 @@
+{
+  "result": "pass",
+  "allPairs": 64,
+  "failed": [],
+  "rights": [
+    {
+      "id": "faculties_overview",
+      "unlocked": false,
+      "stillPhysicallyReachable": true
+    },
+    {
+      "id": "faith-root-power",
+      "unlocked": false,
+      "stillPhysicallyReachable": true
+    },
+    {
+      "id": "mindfulness-root-power",
+      "unlocked": false,
+      "stillPhysicallyReachable": true
+    },
+    {
+      "id": "effort-root-power",
+      "unlocked": false,
+      "stillPhysicallyReachable": true
+    },
+    {
+      "id": "concentration-root-power",
+      "unlocked": false,
+      "stillPhysicallyReachable": true
+    },
+    {
+      "id": "wisdom-root-power",
+      "unlocked": false,
+      "stillPhysicallyReachable": true
+    },
+    {
+      "id": "awakening_overview",
+      "unlocked": false,
+      "stillPhysicallyReachable": true
+    }
+  ],
+  "pairs": [
+    {
+      "from": "entry",
+      "to": "entry",
+      "pass": true,
+      "steps": 0,
+      "modeChanges": 0,
+      "error": 0,
+      "seconds": 0
+    },
+    {
+      "from": "entry",
+      "to": "faculties_overview",
+      "pass": true,
+      "steps": 164,
+      "modeChanges": 1,
+      "error": 3.66205343881779e-15,
+      "seconds": 2.5901395502590017
+    },
+    {
+      "from": "entry",
+      "to": "faith-root-power",
+      "pass": true,
+      "steps": 281,
+      "modeChanges": 1,
+      "error": 3.580361673049448e-15,
+      "seconds": 4.5337517244353815
+    },
+    {
+      "from": "entry",
+      "to": "mindfulness-root-power",
+      "pass": true,
+      "steps": 159,
+      "modeChanges": 1,
+      "error": 1.7763568394002505e-15,
+      "seconds": 2.4847052715511415
+    },
+    {
+      "from": "entry",
+      "to": "effort-root-power",
+      "pass": true,
+      "steps": 465,
+      "modeChanges": 1,
+      "error": 0.07983728017520571,
+      "seconds": 7.350506784693251
+    },
+    {
+      "from": "entry",
+      "to": "concentration-root-power",
+      "pass": true,
+      "steps": 362,
+      "modeChanges": 1,
+      "error": 0.03798003857775491,
+      "seconds": 5.775599774776258
+    },
+    {
+      "from": "entry",
+      "to": "wisdom-root-power",
+      "pass": true,
+      "steps": 530,
+      "modeChanges": 1,
+      "error": 0,
+      "seconds": 8.409121441135497
+    },
+    {
+      "from": "entry",
+      "to": "awakening_overview",
+      "pass": true,
+      "steps": 350,
+      "modeChanges": 1,
+      "error": 0.07651589927965241,
+      "seconds": 5.594562333788564
+    },
+    {
+      "from": "faculties_overview",
+      "to": "entry",
+      "pass": true,
+      "steps": 164,
+      "modeChanges": 1,
+      "error": 0.05849389590254887,
+      "seconds": 2.5901395502590026
+    },
+    {
+      "from": "faculties_overview",
+      "to": "faculties_overview",
+      "pass": true,
+      "steps": 0,
+      "modeChanges": 0,
+      "error": 0,
+      "seconds": 0
+    },
+    {
+      "from": "faculties_overview",
+      "to": "faith-root-power",
+      "pass": true,
+      "steps": 114,
+      "modeChanges": 0,
+      "error": 4.440892098500626e-16,
+      "seconds": 1.896914570638349
+    },
+    {
+      "from": "faculties_overview",
+      "to": "mindfulness-root-power",
+      "pass": true,
+      "steps": 310,
+      "modeChanges": 2,
+      "error": 1.7763568394002505e-15,
+      "seconds": 4.897520792219586
+    },
+    {
+      "from": "faculties_overview",
+      "to": "effort-root-power",
+      "pass": true,
+      "steps": 632,
+      "modeChanges": 2,
+      "error": 0.07983728017520571,
+      "seconds": 9.976987965517184
+    },
+    {
+      "from": "faculties_overview",
+      "to": "concentration-root-power",
+      "pass": true,
+      "steps": 514,
+      "modeChanges": 2,
+      "error": 0.03798003857775491,
+      "seconds": 8.188415295444694
+    },
+    {
+      "from": "faculties_overview",
+      "to": "wisdom-root-power",
+      "pass": true,
+      "steps": 682,
+      "modeChanges": 2,
+      "error": 0,
+      "seconds": 10.821936961803942
+    },
+    {
+      "from": "faculties_overview",
+      "to": "awakening_overview",
+      "pass": true,
+      "steps": 517,
+      "modeChanges": 2,
+      "error": 0.07651589927965241,
+      "seconds": 8.221043514612482
+    },
+    {
+      "from": "faith-root-power",
+      "to": "entry",
+      "pass": true,
+      "steps": 282,
+      "modeChanges": 1,
+      "error": 0.05849389590254887,
+      "seconds": 4.533751724435377
+    },
+    {
+      "from": "faith-root-power",
+      "to": "faculties_overview",
+      "pass": true,
+      "steps": 114,
+      "modeChanges": 0,
+      "error": 0.036273753313818526,
+      "seconds": 1.8969145706383495
+    },
+    {
+      "from": "faith-root-power",
+      "to": "faith-root-power",
+      "pass": true,
+      "steps": 0,
+      "modeChanges": 0,
+      "error": 0,
+      "seconds": 0
+    },
+    {
+      "from": "faith-root-power",
+      "to": "mindfulness-root-power",
+      "pass": true,
+      "steps": 428,
+      "modeChanges": 2,
+      "error": 1.7763568394002505e-15,
+      "seconds": 6.841132966395969
+    },
+    {
+      "from": "faith-root-power",
+      "to": "effort-root-power",
+      "pass": true,
+      "steps": 750,
+      "modeChanges": 2,
+      "error": 0.07983728017520571,
+      "seconds": 11.920600139693557
+    },
+    {
+      "from": "faith-root-power",
+      "to": "concentration-root-power",
+      "pass": true,
+      "steps": 632,
+      "modeChanges": 2,
+      "error": 0.03798003857775491,
+      "seconds": 10.132027469621079
+    },
+    {
+      "from": "faith-root-power",
+      "to": "wisdom-root-power",
+      "pass": true,
+      "steps": 800,
+      "modeChanges": 2,
+      "error": 0,
+      "seconds": 12.765549135980324
+    },
+    {
+      "from": "faith-root-power",
+      "to": "awakening_overview",
+      "pass": true,
+      "steps": 635,
+      "modeChanges": 2,
+      "error": 0.07651589927965241,
+      "seconds": 10.16465568878886
+    },
+    {
+      "from": "mindfulness-root-power",
+      "to": "entry",
+      "pass": true,
+      "steps": 160,
+      "modeChanges": 1,
+      "error": 1.0048591735576161e-14,
+      "seconds": 2.4847052715511424
+    },
+    {
+      "from": "mindfulness-root-power",
+      "to": "faculties_overview",
+      "pass": true,
+      "steps": 312,
+      "modeChanges": 2,
+      "error": 3.66205343881779e-15,
+      "seconds": 4.897520792219591
+    },
+    {
+      "from": "mindfulness-root-power",
+      "to": "faith-root-power",
+      "pass": true,
+      "steps": 429,
+      "modeChanges": 2,
+      "error": 3.580361673049448e-15,
+      "seconds": 6.84113296639597
+    },
+    {
+      "from": "mindfulness-root-power",
+      "to": "mindfulness-root-power",
+      "pass": true,
+      "steps": 0,
+      "modeChanges": 0,
+      "error": 0,
+      "seconds": 0
+    },
+    {
+      "from": "mindfulness-root-power",
+      "to": "effort-root-power",
+      "pass": true,
+      "steps": 623,
+      "modeChanges": 2,
+      "error": 0.07983728017520571,
+      "seconds": 9.826872337059994
+    },
+    {
+      "from": "mindfulness-root-power",
+      "to": "concentration-root-power",
+      "pass": true,
+      "steps": 364,
+      "modeChanges": 2,
+      "error": 0.03798003857775491,
+      "seconds": 5.867263471565318
+    },
+    {
+      "from": "mindfulness-root-power",
+      "to": "wisdom-root-power",
+      "pass": true,
+      "steps": 532,
+      "modeChanges": 2,
+      "error": 0,
+      "seconds": 8.500785137924556
+    },
+    {
+      "from": "mindfulness-root-power",
+      "to": "awakening_overview",
+      "pass": true,
+      "steps": 508,
+      "modeChanges": 2,
+      "error": 0.07651589927965241,
+      "seconds": 8.07092788615529
+    },
+    {
+      "from": "effort-root-power",
+      "to": "entry",
+      "pass": true,
+      "steps": 467,
+      "modeChanges": 1,
+      "error": 0.0439283892351397,
+      "seconds": 7.35050678469326
+    },
+    {
+      "from": "effort-root-power",
+      "to": "faculties_overview",
+      "pass": true,
+      "steps": 634,
+      "modeChanges": 2,
+      "error": 3.66205343881779e-15,
+      "seconds": 9.976987965517152
+    },
+    {
+      "from": "effort-root-power",
+      "to": "faith-root-power",
+      "pass": true,
+      "steps": 751,
+      "modeChanges": 2,
+      "error": 3.580361673049448e-15,
+      "seconds": 11.92060013969353
+    },
+    {
+      "from": "effort-root-power",
+      "to": "mindfulness-root-power",
+      "pass": true,
+      "steps": 624,
+      "modeChanges": 2,
+      "error": 1.7763568394002505e-15,
+      "seconds": 9.826872337059982
+    },
+    {
+      "from": "effort-root-power",
+      "to": "effort-root-power",
+      "pass": true,
+      "steps": 0,
+      "modeChanges": 0,
+      "error": 0,
+      "seconds": 0
+    },
+    {
+      "from": "effort-root-power",
+      "to": "concentration-root-power",
+      "pass": true,
+      "steps": 825,
+      "modeChanges": 2,
+      "error": 0.03798003857775491,
+      "seconds": 13.111697837913182
+    },
+    {
+      "from": "effort-root-power",
+      "to": "wisdom-root-power",
+      "pass": true,
+      "steps": 830,
+      "modeChanges": 2,
+      "error": 0,
+      "seconds": 13.198838896912887
+    },
+    {
+      "from": "effort-root-power",
+      "to": "awakening_overview",
+      "pass": true,
+      "steps": 341,
+      "modeChanges": 2,
+      "error": 0.0765158992796574,
+      "seconds": 5.388405708047427
+    },
+    {
+      "from": "concentration-root-power",
+      "to": "entry",
+      "pass": true,
+      "steps": 363,
+      "modeChanges": 1,
+      "error": 1.0048591735576161e-14,
+      "seconds": 5.775599774776267
+    },
+    {
+      "from": "concentration-root-power",
+      "to": "faculties_overview",
+      "pass": true,
+      "steps": 515,
+      "modeChanges": 2,
+      "error": 3.66205343881779e-15,
+      "seconds": 8.188415295444722
+    },
+    {
+      "from": "concentration-root-power",
+      "to": "faith-root-power",
+      "pass": true,
+      "steps": 632,
+      "modeChanges": 2,
+      "error": 3.580361673049448e-15,
+      "seconds": 10.1320274696211
+    },
+    {
+      "from": "concentration-root-power",
+      "to": "mindfulness-root-power",
+      "pass": true,
+      "steps": 364,
+      "modeChanges": 2,
+      "error": 3.972054645195637e-15,
+      "seconds": 5.867263471565319
+    },
+    {
+      "from": "concentration-root-power",
+      "to": "effort-root-power",
+      "pass": true,
+      "steps": 823,
+      "modeChanges": 2,
+      "error": 0.07983728017520571,
+      "seconds": 13.111697837913171
+    },
+    {
+      "from": "concentration-root-power",
+      "to": "concentration-root-power",
+      "pass": true,
+      "steps": 0,
+      "modeChanges": 0,
+      "error": 0,
+      "seconds": 0
+    },
+    {
+      "from": "concentration-root-power",
+      "to": "wisdom-root-power",
+      "pass": true,
+      "steps": 490,
+      "modeChanges": 2,
+      "error": 0,
+      "seconds": 7.9316878592042475
+    },
+    {
+      "from": "concentration-root-power",
+      "to": "awakening_overview",
+      "pass": true,
+      "steps": 709,
+      "modeChanges": 2,
+      "error": 0.0765158992796574,
+      "seconds": 11.355753387008475
+    },
+    {
+      "from": "wisdom-root-power",
+      "to": "entry",
+      "pass": true,
+      "steps": 531,
+      "modeChanges": 1,
+      "error": 1.0048591735576161e-14,
+      "seconds": 8.409121441135477
+    },
+    {
+      "from": "wisdom-root-power",
+      "to": "faculties_overview",
+      "pass": true,
+      "steps": 683,
+      "modeChanges": 2,
+      "error": 3.66205343881779e-15,
+      "seconds": 10.821936961803909
+    },
+    {
+      "from": "wisdom-root-power",
+      "to": "faith-root-power",
+      "pass": true,
+      "steps": 800,
+      "modeChanges": 2,
+      "error": 3.580361673049448e-15,
+      "seconds": 12.765549135980287
+    },
+    {
+      "from": "wisdom-root-power",
+      "to": "mindfulness-root-power",
+      "pass": true,
+      "steps": 532,
+      "modeChanges": 2,
+      "error": 3.972054645195637e-15,
+      "seconds": 8.50078513792454
+    },
+    {
+      "from": "wisdom-root-power",
+      "to": "effort-root-power",
+      "pass": true,
+      "steps": 828,
+      "modeChanges": 2,
+      "error": 0.07983728017520571,
+      "seconds": 13.198838896912878
+    },
+    {
+      "from": "wisdom-root-power",
+      "to": "concentration-root-power",
+      "pass": true,
+      "steps": 490,
+      "modeChanges": 2,
+      "error": 0.03798003857775491,
+      "seconds": 7.931687859204234
+    },
+    {
+      "from": "wisdom-root-power",
+      "to": "wisdom-root-power",
+      "pass": true,
+      "steps": 0,
+      "modeChanges": 0,
+      "error": 0,
+      "seconds": 0
+    },
+    {
+      "from": "wisdom-root-power",
+      "to": "awakening_overview",
+      "pass": true,
+      "steps": 714,
+      "modeChanges": 2,
+      "error": 0.0765158992796574,
+      "seconds": 11.44289444600818
+    },
+    {
+      "from": "awakening_overview",
+      "to": "entry",
+      "pass": true,
+      "steps": 352,
+      "modeChanges": 1,
+      "error": 0.0439283892351397,
+      "seconds": 5.594562333788561
+    },
+    {
+      "from": "awakening_overview",
+      "to": "faculties_overview",
+      "pass": true,
+      "steps": 519,
+      "modeChanges": 2,
+      "error": 3.66205343881779e-15,
+      "seconds": 8.221043514612473
+    },
+    {
+      "from": "awakening_overview",
+      "to": "faith-root-power",
+      "pass": true,
+      "steps": 636,
+      "modeChanges": 2,
+      "error": 3.580361673049448e-15,
+      "seconds": 10.164655688788852
+    },
+    {
+      "from": "awakening_overview",
+      "to": "mindfulness-root-power",
+      "pass": true,
+      "steps": 509,
+      "modeChanges": 2,
+      "error": 1.7763568394002505e-15,
+      "seconds": 8.070927886155275
+    },
+    {
+      "from": "awakening_overview",
+      "to": "effort-root-power",
+      "pass": true,
+      "steps": 340,
+      "modeChanges": 2,
+      "error": 0.07983728017520571,
+      "seconds": 5.3884057080474195
+    },
+    {
+      "from": "awakening_overview",
+      "to": "concentration-root-power",
+      "pass": true,
+      "steps": 710,
+      "modeChanges": 2,
+      "error": 0.03798003857775491,
+      "seconds": 11.35575338700847
+    },
+    {
+      "from": "awakening_overview",
+      "to": "wisdom-root-power",
+      "pass": true,
+      "steps": 715,
+      "modeChanges": 2,
+      "error": 0,
+      "seconds": 11.442894446008196
+    },
+    {
+      "from": "awakening_overview",
+      "to": "awakening_overview",
+      "pass": true,
+      "steps": 0,
+      "modeChanges": 0,
+      "error": 0,
+      "seconds": 0
+    }
+  ],
+  "transportSpeeds": {
+    "sea": 16.8,
+    "land": 5.6
+  },
+  "noNewBookIds": true
+}

@@ -1,0 +1,435 @@
+{
+  "id": "sn35.232",
+  "titleZh": "拘絺羅經",
+  "titleEn": "With Koṭṭhita",
+  "authors": {
+    "en": "Bhikkhu Sujato",
+    "zh": "莊春江"
+  },
+  "sources": {
+    "en": {
+      "uid": "sn35.232",
+      "language": "en",
+      "file": "sources/sn35.232-sujato.json",
+      "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn35/sn35.232_translation-en-sujato.json",
+      "repository": "https://github.com/suttacentral/bilara-data",
+      "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+      "path": "translation/en/sujato/sutta/sn/sn35/sn35.232_translation-en-sujato.json",
+      "bytes": 4977,
+      "sha256": "f8e5cfe825ed572f4417ad1317506232429760772150ddd0982e45858bab0b71",
+      "retrievedUtc": "2026-12-03T00:50:53.643435+00:00",
+      "author": "Bhikkhu Sujato",
+      "license": "CC0-1.0",
+      "displayUrl": "https://suttacentral.net/sn35.232/en/sujato"
+    },
+    "zh": {
+      "uid": "sn35.232",
+      "language": "zh",
+      "file": "sources/sn35.232-zhuang.html",
+      "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn35/sn35.232.html",
+      "repository": "https://github.com/suttacentral/sc-data",
+      "commit": "910f1e62bd588ec449e306bcf75e717398cd000e",
+      "path": "html_text/zh/pli/sutta/sn/sn35/sn35.232.html",
+      "bytes": 4720,
+      "sha256": "0fe18663cdb434b4afc2675bf0cc294167717eb2b9a0a9f6217d15e486f70ed6",
+      "retrievedUtc": "2026-12-03T00:50:53.596869+00:00",
+      "author": "莊春江",
+      "license": "CC-BY-NC-SA-4.0",
+      "displayUrl": "https://suttacentral.net/sn35.232/zh/zhuang",
+      "sourceFooter": [
+        "莊春江譯。",
+        "Retrieved from http://agama.buddhason.org/",
+        "Prepared for SuttaCentral by Bhikkhu Sujato."
+      ]
+    }
+  },
+  "idPolicy": "Unit IDs and zhParagraphIds are local stable artifact IDs; enSegmentIds are original Bilara keys.",
+  "rendering": {
+    "format": "plain-text",
+    "order": [
+      "en",
+      "zh"
+    ],
+    "paragraphBreak": "\n\n",
+    "verseLineBreak": "\n"
+  },
+  "units": [
+    {
+      "id": "sn35.232-u001",
+      "en": "At one time Venerable Sāriputta and Venerable Mahākoṭṭhita were staying near Varanasi in the deer park at Isipatana.",
+      "zh": "有一次，尊者舍利弗與尊者摩訶拘絺羅住在波羅奈鹿野苑的仙人墜落處。",
+      "enSegmentIds": [
+        "sn35.232:1.1"
+      ],
+      "zhParagraphIds": [
+        "sn35.232-zh-p001"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn35.232-u002",
+      "en": "Then in the late afternoon, Venerable Mahākoṭṭhita came out of retreat, went to Venerable Sāriputta, and exchanged greetings with him. When the greetings and polite conversation were over, he sat down to one side and said to Sāriputta:",
+      "zh": "那時，尊者摩訶拘絺羅在傍晚時，從靜坐禪修中起來，去見尊者舍利弗。抵達後，與尊者舍利弗相互歡迎。歡迎與寒暄後，在一旁坐下。在一旁坐好後，尊者摩訶拘絺羅對尊者舍利弗這麼說：",
+      "enSegmentIds": [
+        "sn35.232:1.2",
+        "sn35.232:1.3"
+      ],
+      "zhParagraphIds": [
+        "sn35.232-zh-p002"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn35.232-u003",
+      "en": "“Reverend Sāriputta, which is it? Is the eye the fetter of sights, or are sights the fetter of the eye? Is the ear … nose … tongue … body … mind the fetter of ideas, or are ideas the fetter of the mind?”",
+      "zh": "「怎麼樣，舍利弗學友！眼是諸色的結縛？或者諸色是眼的結縛嗎？……（中略）舌是諸味道的結縛？或者諸味道是舌的結縛嗎？……（中略）意是諸法的結縛？或者諸法是意的結縛嗎？」",
+      "enSegmentIds": [
+        "sn35.232:2.1",
+        "sn35.232:2.2",
+        "sn35.232:2.3"
+      ],
+      "zhParagraphIds": [
+        "sn35.232-zh-p003"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn35.232-u004",
+      "en": "“Reverend Koṭṭhita, the eye is not the fetter of sights, nor are sights the fetter of the eye. The fetter there is the desire and greed that arises from the pair of them.",
+      "zh": "「拘絺羅學友！眼不是諸色的結縛；諸色也不是眼的結縛，緣於這兩者生起的欲貪處，那裡才是結縛。",
+      "enSegmentIds": [
+        "sn35.232:3.1",
+        "sn35.232:3.2"
+      ],
+      "zhParagraphIds": [
+        "sn35.232-zh-p004"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn35.232-u005",
+      "en": "The ear … nose … tongue … body …  mind is not the fetter of ideas, nor are ideas the fetter of the mind. The fetter there is the desire and greed that arises from the pair of them.",
+      "zh": "……（中略）舌不是諸味道的結縛；諸味道也不是舌的結縛，緣於這兩者生起的欲貪處，那裡才是結縛。……（中略）意不是諸法的結縛；諸法也不是意的結縛，緣於這兩者生起的欲貪處，那裡才是結縛。",
+      "enSegmentIds": [
+        "sn35.232:3.3",
+        "sn35.232:3.4",
+        "sn35.232:3.5",
+        "sn35.232:3.6"
+      ],
+      "zhParagraphIds": [
+        "sn35.232-zh-p005"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn35.232-u006",
+      "en": "Suppose there was a black ox and a white ox yoked by a single harness or yoke. Would it be right to say that the black ox is the yoke of the white ox, or the white ox is the yoke of the black ox?”",
+      "zh": "學友！猶如一隻黑牛與一隻白牛，被一條繩子或繩索綁在一起，如果有人說：『黑牛是白牛的結縛；白牛是黑牛的結縛。』當這樣說時，他會正確地說了嗎？」",
+      "enSegmentIds": [
+        "sn35.232:4.1",
+        "sn35.232:4.2",
+        "sn35.232:4.3"
+      ],
+      "zhParagraphIds": [
+        "sn35.232-zh-p006"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn35.232-u007",
+      "en": "“No, reverend.",
+      "zh": "「不，學友！」",
+      "enSegmentIds": [
+        "sn35.232:4.4"
+      ],
+      "zhParagraphIds": [
+        "sn35.232-zh-p007"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn35.232-u008",
+      "en": "The black ox is not the yoke of the white ox, nor is the white ox the yoke of the black ox. The yoke there is the single harness or yoke that they’re yoked by.” “In the same way, the eye is not the fetter of sights, nor are sights the fetter of the eye. The fetter there is the desire and greed that arises from the pair of them.",
+      "zh": "「學友！黑牛不是白牛的結縛；白牛不是黑牛的結縛，牠們在被一條繩子或繩索綁在一起處，那裡才是結縛。同樣的，學友！眼不是諸色的結縛；諸色也不是眼的結縛，緣於這兩者生起的欲貪處，那裡才是結縛。",
+      "enSegmentIds": [
+        "sn35.232:4.5",
+        "sn35.232:4.6",
+        "sn35.232:5.1",
+        "sn35.232:5.2"
+      ],
+      "zhParagraphIds": [
+        "sn35.232-zh-p008"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn35.232-u009",
+      "en": "The ear … nose … tongue … body … mind is not the fetter of ideas, nor are ideas the fetter of the mind. The fetter there is the desire and greed that arises from the pair of them.",
+      "zh": "……（中略）舌不是諸味道的結縛；諸味道也不是舌的結縛，緣於這兩者生起的欲貪處，那裡才是結縛。……（中略）意不是諸法的結縛；諸法也不是意的結縛，緣於這兩者生起的欲貪處，那裡才是結縛。",
+      "enSegmentIds": [
+        "sn35.232:5.3",
+        "sn35.232:5.4",
+        "sn35.232:5.5"
+      ],
+      "zhParagraphIds": [
+        "sn35.232-zh-p009"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn35.232-u010",
+      "en": "If the eye were the fetter of sights, or if sights were the fetter of the eye, this living of the spiritual life for the complete ending of suffering would not be found. However, since this is not the case, but the fetter there is the desire and greed that arises from the pair of them, this living of the spiritual life for the complete ending of suffering is found.",
+      "zh": "學友！如果眼是諸色的結縛，或諸色是眼的結縛，這為了苦的完全滅盡之梵行生活，就不可能被了知。學友！因為眼不是諸色的結縛，諸色不是眼的結縛，緣於這兩者生起的欲貪處，那裡才是結縛，因此，為了苦的完全滅盡之梵行生活，才被了知。",
+      "enSegmentIds": [
+        "sn35.232:6.1",
+        "sn35.232:6.2",
+        "sn35.232:6.3"
+      ],
+      "zhParagraphIds": [
+        "sn35.232-zh-p010"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn35.232-u011",
+      "en": "If the ear … nose … tongue … body …  mind were the fetter of ideas, or if ideas were the fetter of the mind, this living of the spiritual life for the complete ending of suffering would not be found. However, since this is not the case, but the fetter there is the desire and greed that arises from the pair of them, this living of the spiritual life for the complete ending of suffering is found.",
+      "zh": "……（中略）如果舌是諸味道的結縛，或諸味道是舌的結縛，這為了苦的完全滅盡之梵行生活，就不可能被了知。學友！因為舌不是諸味道的結縛，諸味道不是舌的結縛，緣於這兩者生起的欲貪處，那裡才是結縛，因此，為了苦的完全滅盡之梵行生活，才被了知。……（中略）如果意是諸法的結縛，或諸法是意的結縛，這為了苦的完全滅盡之梵行生活，就不可能被了知。學友！因為意不是諸法的結縛，諸法不是意的結縛，緣於這兩者生起的欲貪處，那裡才是結縛，因此，為了苦的完全滅盡之梵行生活，才被了知。",
+      "enSegmentIds": [
+        "sn35.232:7.1",
+        "sn35.232:7.2",
+        "sn35.232:8.1",
+        "sn35.232:8.2",
+        "sn35.232:8.3"
+      ],
+      "zhParagraphIds": [
+        "sn35.232-zh-p011"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn35.232-u012",
+      "en": "This too is a way to understand how this is so.",
+      "zh": "學友！以此法門，這能被體會：『眼不是諸色的結縛；諸色不是眼的結縛，緣於這兩者生起的欲貪處，那裡才是結縛。\n\n……（中略）舌不是諸味的結縛……（中略）意不是諸法的結縛；諸法不是意的結縛，緣於這兩者生起的欲貪處，那裡才是結縛。』",
+      "enSegmentIds": [
+        "sn35.232:9.1",
+        "sn35.232:9.2",
+        "sn35.232:9.3",
+        "sn35.232:9.4",
+        "sn35.232:9.5"
+      ],
+      "zhParagraphIds": [
+        "sn35.232-zh-p012",
+        "sn35.232-zh-p013"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn35.232-u013",
+      "en": "The Buddha has an eye with which he sees a sight. But he has no desire and greed, for his mind is well freed.",
+      "zh": "學友！世尊有眼，世尊以眼見色，世尊無欲貪，世尊心善解脫。",
+      "enSegmentIds": [
+        "sn35.232:10.1",
+        "sn35.232:10.2",
+        "sn35.232:10.3",
+        "sn35.232:10.4"
+      ],
+      "zhParagraphIds": [
+        "sn35.232-zh-p014"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn35.232-u014",
+      "en": "The Buddha has an ear …    nose …    tongue …    The Buddha has a body with which he senses touch. But he has no desire and greed, for his mind is well freed. The Buddha has a mind with which he knows ideas. But he has no desire and greed, for his mind is well freed.",
+      "zh": "學友！世尊有耳，世尊以耳聽聲，世尊無欲貪，世尊心善解脫。學友！世尊有鼻，世尊以鼻聞氣味，世尊無欲貪，世尊心善解脫。學友！世尊有舌，世尊以舌嚐味道，世尊無欲貪，世尊心善解脫。學友！世尊有身，世尊以身觸所觸，世尊無欲貪，世尊心善解脫。學友！世尊有意，世尊以意識知法，世尊無欲貪，世尊心善解脫。",
+      "enSegmentIds": [
+        "sn35.232:10.5",
+        "sn35.232:10.6",
+        "sn35.232:10.7",
+        "sn35.232:10.8",
+        "sn35.232:10.9",
+        "sn35.232:10.10",
+        "sn35.232:10.11",
+        "sn35.232:10.12",
+        "sn35.232:10.13",
+        "sn35.232:10.14",
+        "sn35.232:10.15",
+        "sn35.232:10.16",
+        "sn35.232:10.17",
+        "sn35.232:10.18",
+        "sn35.232:10.19",
+        "sn35.232:10.20",
+        "sn35.232:10.21",
+        "sn35.232:10.22",
+        "sn35.232:10.23",
+        "sn35.232:10.24"
+      ],
+      "zhParagraphIds": [
+        "sn35.232-zh-p015"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn35.232-u015",
+      "en": "This too is a way to understand how the eye is not the fetter of sights, nor are sights the fetter of the eye. The fetter there is the desire and greed that arises from the pair of them.",
+      "zh": "學友！以此法門，這能被體會：『眼不是諸色的結縛；諸色不是眼的結縛，緣於這兩者生起的欲貪處，那裡才是結縛。",
+      "enSegmentIds": [
+        "sn35.232:11.1",
+        "sn35.232:11.2"
+      ],
+      "zhParagraphIds": [
+        "sn35.232-zh-p016"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn35.232-u016",
+      "en": "The ear … nose … tongue …  body … mind is not the fetter of ideas, nor are ideas the fetter of the mind. The fetter there is the desire and greed that arises from the pair of them.”",
+      "zh": "耳不是……鼻不是……舌不是諸味的結縛；諸味道不是舌的結縛，緣於這兩者生起的欲貪處，那裡才是結縛。意不是諸法的結縛；諸法不是意的結縛，緣於這兩者生起的欲貪處，那裡才是結縛。』」",
+      "enSegmentIds": [
+        "sn35.232:11.3",
+        "sn35.232:11.4",
+        "sn35.232:11.5",
+        "sn35.232:11.6",
+        "sn35.232:11.7",
+        "sn35.232:11.8",
+        "sn35.232:11.9",
+        "sn35.232:11.10"
+      ],
+      "zhParagraphIds": [
+        "sn35.232-zh-p017"
+      ],
+      "kind": "prose"
+    }
+  ],
+  "paratext": {
+    "englishHeaders": [
+      {
+        "id": "sn35.232:0.1",
+        "text": "Linked Discourses 35.232 "
+      },
+      {
+        "id": "sn35.232:0.2",
+        "text": "18. The Ocean "
+      },
+      {
+        "id": "sn35.232:0.3",
+        "text": "With Koṭṭhita "
+      }
+    ],
+    "colophons": []
+  },
+  "alignmentNotes": [
+    "中譯p12–13重述六處結縛，英文只保留引導句並有四個原生空白segments；保留兩譯展開差異。",
+    "兩譯在耳鼻舌身的中略與展開不同，不補譯。"
+  ],
+  "licenses": {
+    "en": {
+      "spdx": "CC0-1.0",
+      "name": "CC0 1.0 Universal",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Bhikkhu Sujato"
+    },
+    "zh": {
+      "spdx": "CC-BY-NC-SA-4.0",
+      "name": "CC BY-NC-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+      "author": "莊春江"
+    },
+    "alignment": {
+      "spdx": "CC-BY-NC-SA-4.0",
+      "author": "SutraZen",
+      "notice": "只重排閱讀版面與段落對照，未改寫原譯文字。來源不同的補讀及缺對應段分別註明。"
+    }
+  },
+  "sourceAudit": {
+    "artifactBase": "/workspace/artifacts/sutrazen-all-guides-bilingual",
+    "ownerGroup": "group-a",
+    "reports": [
+      {
+        "path": "group-a/fidelity-audit.json",
+        "sha256": "e1c24b9a3c51ff5c0cdc868bb2f3d315ef0280386ac06d70b5b578e109574c54",
+        "bytes": 17433
+      },
+      {
+        "path": "group-a/independent-fidelity-audit.json",
+        "sha256": "6cd1ba4d82536d68f669fecbad75bf8f36b1736896528c02cf2b40a8c7005d74",
+        "bytes": 8354
+      },
+      {
+        "path": "group-a/paratext-order-fix.json",
+        "sha256": "bf9dca5ef87996f9565e5908c0fd23c7e5fd6106e76d5011039dc9bc803b3977",
+        "bytes": 877
+      },
+      {
+        "path": "group-a/report.md",
+        "sha256": "3d128a313513149625e5eb75a84e319702da8a382283474ef37e45fe78070950",
+        "bytes": 9288
+      }
+    ],
+    "alignmentDataset": {
+      "path": "group-a/aligned-sn35.232.json",
+      "sha256": "783bd304cbd03e1861ecb4872cea77d8c98cba1de50dc60f4f92e6a055eea8f4"
+    }
+  },
+  "coverage": {
+    "importedDisplaySummary": {
+      "unitCount": 16,
+      "englishBodySegmentAssignments": 70,
+      "chineseBodyParagraphAssignments": 17,
+      "oneSidedUnits": [],
+      "supplementaryEnglishUnits": [],
+      "completeSourceSequenceDisplayWithoutUnicodeWhitespace": {
+        "en": {
+          "codePoints": 2536,
+          "sha256": "dcc2bd1e960c8581cdb01985e1640ea48eb92c228cc52558f170c088c8a7fbdf"
+        },
+        "zh": {
+          "codePoints": 1352,
+          "sha256": "466e7cea519c35ed902dc546dbb1565d8b0bfff37b2e90c8033ecfcdecd01d44"
+        }
+      },
+      "bodyDisplayWithoutUnicodeWhitespace": {
+        "en": {
+          "codePoints": 2536,
+          "sha256": "dcc2bd1e960c8581cdb01985e1640ea48eb92c228cc52558f170c088c8a7fbdf"
+        },
+        "zh": {
+          "codePoints": 1352,
+          "sha256": "466e7cea519c35ed902dc546dbb1565d8b0bfff37b2e90c8033ecfcdecd01d44"
+        }
+      },
+      "normalization": "HTML source markup to plain display text; br/j to line breaks; remove Unicode whitespace only for these summary hashes."
+    },
+    "sourceAudit": {
+      "artifactBase": "/workspace/artifacts/sutrazen-all-guides-bilingual",
+      "ownerGroup": "group-a",
+      "reports": [
+        {
+          "path": "group-a/fidelity-audit.json",
+          "sha256": "e1c24b9a3c51ff5c0cdc868bb2f3d315ef0280386ac06d70b5b578e109574c54",
+          "bytes": 17433
+        },
+        {
+          "path": "group-a/independent-fidelity-audit.json",
+          "sha256": "6cd1ba4d82536d68f669fecbad75bf8f36b1736896528c02cf2b40a8c7005d74",
+          "bytes": 8354
+        },
+        {
+          "path": "group-a/paratext-order-fix.json",
+          "sha256": "bf9dca5ef87996f9565e5908c0fd23c7e5fd6106e76d5011039dc9bc803b3977",
+          "bytes": 877
+        },
+        {
+          "path": "group-a/report.md",
+          "sha256": "3d128a313513149625e5eb75a84e319702da8a382283474ef37e45fe78070950",
+          "bytes": 9288
+        }
+      ],
+      "alignmentDataset": {
+        "path": "group-a/aligned-sn35.232.json",
+        "sha256": "783bd304cbd03e1861ecb4872cea77d8c98cba1de50dc60f4f92e6a055eea8f4"
+      }
+    }
+  }
+}

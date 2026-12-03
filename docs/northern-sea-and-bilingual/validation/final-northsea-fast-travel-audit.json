@@ -1,0 +1,663 @@
+{
+  "result": "pass",
+  "scope": "Independent pure Node planner integration audit, real seven-region registry/terrain and original eligibility. No browser/GPU.",
+  "cases": [
+    {
+      "id": "wisdom-entry",
+      "bookId": "five-roots-powers",
+      "result": "pass",
+      "planningMs": 6450,
+      "destination": {
+        "type": "portal",
+        "id": "peninsula",
+        "href": "file:///workspace/sutrazen-map/game25D/peninsula/?v=northern-sea-1&entry=wisdom&auto=next"
+      },
+      "regionPath": [
+        "wisdom",
+        "peninsula",
+        "fjord",
+        "northsea"
+      ],
+      "totalSeconds": 24.33284062872586,
+      "northseaSeconds": 2.5901395502590017,
+      "legs": [
+        {
+          "type": "walk",
+          "regionId": "wisdom",
+          "id": "peninsula",
+          "from": {
+            "x": -0.9791666666666666,
+            "y": 0,
+            "z": 21.99396717315657
+          },
+          "to": {
+            "x": 17.770833333333332,
+            "y": 0,
+            "z": 29.72794759238443
+          },
+          "distance": 52.283531972774256,
+          "speed": 5.6,
+          "seconds": 9.33634499513826,
+          "routeIds": [
+            "lake-loop",
+            "station-approach-road",
+            "station-south-apron",
+            "station-peninsula-link"
+          ],
+          "radius": 0.2
+        },
+        {
+          "type": "portal",
+          "regionId": "wisdom",
+          "toRegionId": "peninsula",
+          "id": "peninsula",
+          "seconds": 0
+        },
+        {
+          "type": "walk",
+          "regionId": "peninsula",
+          "id": "fjord",
+          "from": {
+            "x": 41.458333333333336,
+            "y": 2.3624999970004255,
+            "z": -20.949926659893233
+          },
+          "to": {
+            "x": -41.927083333333336,
+            "y": 2.1800000011462153,
+            "z": -18.92271801677515
+          },
+          "distance": 126.97939753868563,
+          "speed": 16.8,
+          "seconds": 7.558297472540811,
+          "routeIds": [
+            "wisdom-approach",
+            "wisdom-bridge",
+            "east-garden-avenue",
+            "concentration-bridge",
+            "east-plaza-avenue",
+            "west-plaza-avenue",
+            "mindfulness-bridge",
+            "fjord-approach"
+          ],
+          "radius": 0.2
+        },
+        {
+          "type": "portal",
+          "regionId": "peninsula",
+          "toRegionId": "fjord",
+          "id": "fjord",
+          "seconds": 0
+        },
+        {
+          "type": "walk",
+          "regionId": "fjord",
+          "id": "northsea",
+          "from": {
+            "x": -37.8125,
+            "y": 0.25,
+            "z": -11.792912367083385
+          },
+          "to": {
+            "x": -13.072916666666666,
+            "y": 0.2833333335915012,
+            "z": -15.221456005870056
+          },
+          "distance": 27.149128220411612,
+          "speed": 5.6,
+          "seconds": 4.848058610787788,
+          "routeIds": [
+            "far-peninsula-road",
+            "far-harbor-quay"
+          ],
+          "radius": 0.2
+        },
+        {
+          "type": "portal",
+          "regionId": "fjord",
+          "toRegionId": "northsea",
+          "id": "northsea",
+          "seconds": 0
+        },
+        {
+          "type": "walk",
+          "regionId": "northsea",
+          "id": "faculties_overview",
+          "from": {
+            "x": -35.208333333333336,
+            "y": 0,
+            "z": 32.37223232619663
+          },
+          "to": {
+            "x": -26.145833333333332,
+            "y": 0.055,
+            "z": 5.395129337085906
+          },
+          "distance": 42.59314705512086,
+          "speed": 5.6,
+          "seconds": 2.5901395502590017,
+          "routeIds": [
+            "faith-sea-approach",
+            "faith-wet-dock-approach"
+          ],
+          "radius": 0.2
+        }
+      ]
+    },
+    {
+      "id": "fjord-near-ferry",
+      "bookId": "five-roots-powers",
+      "result": "pass",
+      "planningMs": 414,
+      "destination": {
+        "type": "ferry",
+        "id": "faith-ferry",
+        "afterDestination": {
+          "type": "portal",
+          "id": "northsea",
+          "href": "file:///workspace/sutrazen-map/game25D/northsea/?v=northern-sea-1&entry=fjord&auto=next"
+        }
+      },
+      "regionPath": [
+        "fjord",
+        "northsea"
+      ],
+      "totalSeconds": 12.590139550259002,
+      "northseaSeconds": 2.5901395502590017,
+      "legs": [
+        {
+          "type": "walk",
+          "regionId": "fjord",
+          "id": "faith-ferry",
+          "from": {
+            "x": 8.489583333333334,
+            "y": 0.47499999877420684,
+            "z": 0.14354370953912204
+          },
+          "to": {
+            "x": 8.489583333333334,
+            "y": 0.47499999877420684,
+            "z": 0.14354370953912204
+          },
+          "distance": 0,
+          "speed": 5.6,
+          "seconds": 0,
+          "routeIds": [],
+          "radius": 0.2
+        },
+        {
+          "type": "ferry",
+          "regionId": "fjord",
+          "id": "faith-ferry",
+          "fromBank": "near",
+          "toBank": "far",
+          "from": {
+            "x": 8.489583333333334,
+            "y": 0.47499999877420684,
+            "z": 0.14354370953912204
+          },
+          "to": {
+            "x": -13.072916666666666,
+            "y": 0.2833333335915012,
+            "z": -15.221456005870056
+          },
+          "seconds": 10
+        },
+        {
+          "type": "walk",
+          "regionId": "fjord",
+          "id": "northsea",
+          "from": {
+            "x": -13.072916666666666,
+            "y": 0.2833333335915012,
+            "z": -15.221456005870056
+          },
+          "to": {
+            "x": -13.072916666666666,
+            "y": 0.2833333335915012,
+            "z": -15.221456005870056
+          },
+          "distance": 0,
+          "speed": 5.6,
+          "seconds": 0,
+          "routeIds": [],
+          "radius": 0.2
+        },
+        {
+          "type": "portal",
+          "regionId": "fjord",
+          "toRegionId": "northsea",
+          "id": "northsea",
+          "seconds": 0
+        },
+        {
+          "type": "walk",
+          "regionId": "northsea",
+          "id": "faculties_overview",
+          "from": {
+            "x": -35.208333333333336,
+            "y": 0,
+            "z": 32.37223232619663
+          },
+          "to": {
+            "x": -26.145833333333332,
+            "y": 0.055,
+            "z": 5.395129337085906
+          },
+          "distance": 42.59314705512086,
+          "speed": 5.6,
+          "seconds": 2.5901395502590017,
+          "routeIds": [
+            "faith-sea-approach",
+            "faith-wet-dock-approach"
+          ],
+          "radius": 0.2
+        }
+      ]
+    },
+    {
+      "id": "fjord-far-harbor",
+      "bookId": "five-roots-powers",
+      "result": "pass",
+      "planningMs": 378,
+      "destination": {
+        "type": "portal",
+        "id": "northsea",
+        "href": "file:///workspace/sutrazen-map/game25D/northsea/?v=northern-sea-1&entry=fjord&auto=next"
+      },
+      "regionPath": [
+        "fjord",
+        "northsea"
+      ],
+      "totalSeconds": 2.5901395502590017,
+      "northseaSeconds": 2.5901395502590017,
+      "legs": [
+        {
+          "type": "walk",
+          "regionId": "fjord",
+          "id": "northsea",
+          "from": {
+            "x": -13.072916666666666,
+            "y": 0.2833333335915012,
+            "z": -15.221456005870056
+          },
+          "to": {
+            "x": -13.072916666666666,
+            "y": 0.2833333335915012,
+            "z": -15.221456005870056
+          },
+          "distance": 0,
+          "speed": 5.6,
+          "seconds": 0,
+          "routeIds": [],
+          "radius": 0.2
+        },
+        {
+          "type": "portal",
+          "regionId": "fjord",
+          "toRegionId": "northsea",
+          "id": "northsea",
+          "seconds": 0
+        },
+        {
+          "type": "walk",
+          "regionId": "northsea",
+          "id": "faculties_overview",
+          "from": {
+            "x": -35.208333333333336,
+            "y": 0,
+            "z": 32.37223232619663
+          },
+          "to": {
+            "x": -26.145833333333332,
+            "y": 0.055,
+            "z": 5.395129337085906
+          },
+          "distance": 42.59314705512086,
+          "speed": 5.6,
+          "seconds": 2.5901395502590017,
+          "routeIds": [
+            "faith-sea-approach",
+            "faith-wet-dock-approach"
+          ],
+          "radius": 0.2
+        }
+      ]
+    },
+    {
+      "id": "wisdom-entry",
+      "bookId": "seven-factors",
+      "result": "pass",
+      "planningMs": 3911,
+      "destination": {
+        "type": "portal",
+        "id": "peninsula",
+        "href": "file:///workspace/sutrazen-map/game25D/peninsula/?v=northern-sea-1&entry=wisdom&auto=next"
+      },
+      "regionPath": [
+        "wisdom",
+        "peninsula",
+        "fjord",
+        "northsea"
+      ],
+      "totalSeconds": 27.33726341225542,
+      "northseaSeconds": 5.594562333788564,
+      "legs": [
+        {
+          "type": "walk",
+          "regionId": "wisdom",
+          "id": "peninsula",
+          "from": {
+            "x": -0.9791666666666666,
+            "y": 0,
+            "z": 21.99396717315657
+          },
+          "to": {
+            "x": 17.770833333333332,
+            "y": 0,
+            "z": 29.72794759238443
+          },
+          "distance": 52.283531972774256,
+          "speed": 5.6,
+          "seconds": 9.33634499513826,
+          "routeIds": [
+            "lake-loop",
+            "station-approach-road",
+            "station-south-apron",
+            "station-peninsula-link"
+          ],
+          "radius": 0.2
+        },
+        {
+          "type": "portal",
+          "regionId": "wisdom",
+          "toRegionId": "peninsula",
+          "id": "peninsula",
+          "seconds": 0
+        },
+        {
+          "type": "walk",
+          "regionId": "peninsula",
+          "id": "fjord",
+          "from": {
+            "x": 41.458333333333336,
+            "y": 2.3624999970004255,
+            "z": -20.949926659893233
+          },
+          "to": {
+            "x": -41.927083333333336,
+            "y": 2.1800000011462153,
+            "z": -18.92271801677515
+          },
+          "distance": 126.97939753868563,
+          "speed": 16.8,
+          "seconds": 7.558297472540811,
+          "routeIds": [
+            "wisdom-approach",
+            "wisdom-bridge",
+            "east-garden-avenue",
+            "concentration-bridge",
+            "east-plaza-avenue",
+            "west-plaza-avenue",
+            "mindfulness-bridge",
+            "fjord-approach"
+          ],
+          "radius": 0.2
+        },
+        {
+          "type": "portal",
+          "regionId": "peninsula",
+          "toRegionId": "fjord",
+          "id": "fjord",
+          "seconds": 0
+        },
+        {
+          "type": "walk",
+          "regionId": "fjord",
+          "id": "northsea",
+          "from": {
+            "x": -37.8125,
+            "y": 0.25,
+            "z": -11.792912367083385
+          },
+          "to": {
+            "x": -13.072916666666666,
+            "y": 0.2833333335915012,
+            "z": -15.221456005870056
+          },
+          "distance": 27.149128220411612,
+          "speed": 5.6,
+          "seconds": 4.848058610787788,
+          "routeIds": [
+            "far-peninsula-road",
+            "far-harbor-quay"
+          ],
+          "radius": 0.2
+        },
+        {
+          "type": "portal",
+          "regionId": "fjord",
+          "toRegionId": "northsea",
+          "id": "northsea",
+          "seconds": 0
+        },
+        {
+          "type": "walk",
+          "regionId": "northsea",
+          "id": "awakening_overview",
+          "from": {
+            "x": -35.208333333333336,
+            "y": 0,
+            "z": 32.37223232619663
+          },
+          "to": {
+            "x": -15.15625,
+            "y": 0.725,
+            "z": -17.94703844070727
+          },
+          "distance": 80.68257732627352,
+          "speed": 5.6,
+          "seconds": 5.594562333788564,
+          "routeIds": [
+            "west-sea-lane",
+            "snow-harbor-approach",
+            "snow-wet-dock-approach",
+            "snow-coastal-dock"
+          ],
+          "radius": 0.2
+        }
+      ]
+    },
+    {
+      "id": "fjord-near-ferry",
+      "bookId": "seven-factors",
+      "result": "pass",
+      "planningMs": 430,
+      "destination": {
+        "type": "ferry",
+        "id": "faith-ferry",
+        "afterDestination": {
+          "type": "portal",
+          "id": "northsea",
+          "href": "file:///workspace/sutrazen-map/game25D/northsea/?v=northern-sea-1&entry=fjord&auto=next"
+        }
+      },
+      "regionPath": [
+        "fjord",
+        "northsea"
+      ],
+      "totalSeconds": 15.594562333788563,
+      "northseaSeconds": 5.594562333788564,
+      "legs": [
+        {
+          "type": "walk",
+          "regionId": "fjord",
+          "id": "faith-ferry",
+          "from": {
+            "x": 8.489583333333334,
+            "y": 0.47499999877420684,
+            "z": 0.14354370953912204
+          },
+          "to": {
+            "x": 8.489583333333334,
+            "y": 0.47499999877420684,
+            "z": 0.14354370953912204
+          },
+          "distance": 0,
+          "speed": 5.6,
+          "seconds": 0,
+          "routeIds": [],
+          "radius": 0.2
+        },
+        {
+          "type": "ferry",
+          "regionId": "fjord",
+          "id": "faith-ferry",
+          "fromBank": "near",
+          "toBank": "far",
+          "from": {
+            "x": 8.489583333333334,
+            "y": 0.47499999877420684,
+            "z": 0.14354370953912204
+          },
+          "to": {
+            "x": -13.072916666666666,
+            "y": 0.2833333335915012,
+            "z": -15.221456005870056
+          },
+          "seconds": 10
+        },
+        {
+          "type": "walk",
+          "regionId": "fjord",
+          "id": "northsea",
+          "from": {
+            "x": -13.072916666666666,
+            "y": 0.2833333335915012,
+            "z": -15.221456005870056
+          },
+          "to": {
+            "x": -13.072916666666666,
+            "y": 0.2833333335915012,
+            "z": -15.221456005870056
+          },
+          "distance": 0,
+          "speed": 5.6,
+          "seconds": 0,
+          "routeIds": [],
+          "radius": 0.2
+        },
+        {
+          "type": "portal",
+          "regionId": "fjord",
+          "toRegionId": "northsea",
+          "id": "northsea",
+          "seconds": 0
+        },
+        {
+          "type": "walk",
+          "regionId": "northsea",
+          "id": "awakening_overview",
+          "from": {
+            "x": -35.208333333333336,
+            "y": 0,
+            "z": 32.37223232619663
+          },
+          "to": {
+            "x": -15.15625,
+            "y": 0.725,
+            "z": -17.94703844070727
+          },
+          "distance": 80.68257732627352,
+          "speed": 5.6,
+          "seconds": 5.594562333788564,
+          "routeIds": [
+            "west-sea-lane",
+            "snow-harbor-approach",
+            "snow-wet-dock-approach",
+            "snow-coastal-dock"
+          ],
+          "radius": 0.2
+        }
+      ]
+    },
+    {
+      "id": "fjord-far-harbor",
+      "bookId": "seven-factors",
+      "result": "pass",
+      "planningMs": 1221,
+      "destination": {
+        "type": "portal",
+        "id": "northsea",
+        "href": "file:///workspace/sutrazen-map/game25D/northsea/?v=northern-sea-1&entry=fjord&auto=next"
+      },
+      "regionPath": [
+        "fjord",
+        "northsea"
+      ],
+      "totalSeconds": 5.594562333788564,
+      "northseaSeconds": 5.594562333788564,
+      "legs": [
+        {
+          "type": "walk",
+          "regionId": "fjord",
+          "id": "northsea",
+          "from": {
+            "x": -13.072916666666666,
+            "y": 0.2833333335915012,
+            "z": -15.221456005870056
+          },
+          "to": {
+            "x": -13.072916666666666,
+            "y": 0.2833333335915012,
+            "z": -15.221456005870056
+          },
+          "distance": 0,
+          "speed": 5.6,
+          "seconds": 0,
+          "routeIds": [],
+          "radius": 0.2
+        },
+        {
+          "type": "portal",
+          "regionId": "fjord",
+          "toRegionId": "northsea",
+          "id": "northsea",
+          "seconds": 0
+        },
+        {
+          "type": "walk",
+          "regionId": "northsea",
+          "id": "awakening_overview",
+          "from": {
+            "x": -35.208333333333336,
+            "y": 0,
+            "z": 32.37223232619663
+          },
+          "to": {
+            "x": -15.15625,
+            "y": 0.725,
+            "z": -17.94703844070727
+          },
+          "distance": 80.68257732627352,
+          "speed": 5.6,
+          "seconds": 5.594562333788564,
+          "routeIds": [
+            "west-sea-lane",
+            "snow-harbor-approach",
+            "snow-wet-dock-approach",
+            "snow-coastal-dock"
+          ],
+          "radius": 0.2
+        }
+      ]
+    }
+  ],
+  "checks": [
+    "Both northsea books reached from wisdom, near fjord ferry, and far harbor.",
+    "North Sea walk-leg time equals custom navigation.seconds and seaDistance/16.8 + landDistance/5.6.",
+    "Far-harbor voyage connects directly; near fjord includes the original ten-second ferry.",
+    "Route total equals sum of all legs; original progress snapshot unchanged.",
+    "Real regions.js async wrapper chooses northsea portal and same elapsed estimate at far harbor."
+  ]
+}

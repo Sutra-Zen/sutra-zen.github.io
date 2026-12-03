@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Build twelve Seven Factors pages with all original timed narration segments."""
-import argparse,hashlib,json,copy
+import argparse,hashlib,json,copy,io
 from pathlib import Path
 from site_seo import apply_page_seo
+from guide_bilingual import apply_guide_bilingual, strip_guide_bilingual
 from lxml import html,etree
 R=Path(__file__).resolve().parents[1];D=R/'docs/seven-factors';S=R/'seven-factors'
 def read(name):return json.loads((D/name).read_text())
@@ -24,7 +25,7 @@ def book():
  b={'title':'七覺支','timingAccuracy':'one-second sampled timestamps; not audio verified','scenes':pages,'pages':pages}
  return {S/'book/book-data.js':'// Generated from the intact author handoff.\nconst BOOK = '+json.dumps(b,ensure_ascii=False,indent=2)+';\n',S/'book/panel-focus-data.js':'const PANEL_FOCUS = '+json.dumps(f,ensure_ascii=False,indent=2)+';\n'}
 def guide():
- root=html.parse(str(R/'five-roots-powers/index.html'));root.xpath('//title')[0].text='七覺支｜SutraZen 主題導讀';head=root.xpath('//head')[0];root.xpath('//meta[@name="description"]')[0].set('content','看見心的浮動與沉滯，閱讀七覺支十二幕繪本，對讀原經並下載離線閱讀。')
+ root=html.parse(io.StringIO(strip_guide_bilingual((R/'five-roots-powers/index.html').read_text())));root.xpath('//title')[0].text='七覺支｜SutraZen 主題導讀';head=root.xpath('//head')[0];root.xpath('//meta[@name="description"]')[0].set('content','看見心的浮動與沉滯，閱讀七覺支十二幕繪本，對讀原經並下載離線閱讀。')
  main=root.xpath('//main')[0];main.xpath('./h1')[0].text='七覺支';lead=main.xpath('./p[@class="lead"]')[0];lead.clear();lead.set('class','lead');strong=etree.SubElement(lead,'strong');strong.text='先看清自己的心，再調整用功的火候。';strong.tail='跟著小貓認識念、擇法、精進、喜、輕安、定、捨：心太沉時提起精神，心太浮動時安穩下來，念則始終幫助我們看清當下。'
  section=main.xpath('./section')[0];section.xpath('./h2')[0].text='翻頁繪本 · 七覺支篇';cover=section.xpath('.//a[@class="book-cover"]')[0];cover.set('aria-label','開始翻閱七覺支');im=cover.xpath('./img')[0];im.set('src','assets/04.webp');im.set('alt','小貓覺察呼吸與飄過的落葉')
  chapter=main.xpath('./section')[1];chapter.clear();etree.SubElement(chapter,'h2').text='認識覺支，照看心的火候';grid=etree.SubElement(chapter,'div',{'class':'chapter-grid'})
@@ -47,7 +48,7 @@ def guide():
   for p in source['providers']:etree.SubElement(providers,'p').text=p
   body=etree.SubElement(article,'div',{'class':'source-text'})
   for section in source['sections']:etree.SubElement(body,'h4',{'class':'source-text-heading'}).text=section['title'];etree.SubElement(etree.SubElement(body,'blockquote'),'p').text=section['text']
- return S/'index.html',apply_page_seo(html.tostring(root,encoding='unicode',doctype='<!doctype html>')+'\n', 'seven-factors/index.html')
+ return S/'index.html',apply_guide_bilingual(apply_page_seo(html.tostring(root,encoding='unicode',doctype='<!doctype html>')+'\n', 'seven-factors/index.html'), 'seven-factors/index.html')
 if __name__=='__main__':
  p=argparse.ArgumentParser();p.add_argument('--check',action='store_true');a=p.parse_args();validate();outputs=book();path,text=guide();outputs[path]=text
  for path,text in outputs.items():

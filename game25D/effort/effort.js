@@ -1,5 +1,5 @@
-import {startRegionScene} from '../region-scene.js?v=peninsula-journey-1';
-import {regionPortals,resolveRegionArrival,resolveRegionAutoDestination,rememberRegionVisit,REGION_WORLD_URL} from '../regions.js?v=peninsula-journey-1';
+import {startRegionScene} from '../region-scene.js?v=northern-sea-1';
+import {regionPortals,resolveRegionArrival,resolveRegionAutoDestination,rememberRegionVisit,REGION_WORLD_URL} from '../regions.js?v=northern-sea-1';
 import {EFFORT_LANDMARKS,selectEffortEntry} from './routes.js?v=peninsula-journey-1';
 import {EFFORT_SCENE,createEffortTerrain} from './terrain.js?v=peninsula-journey-1';
 import {EFFORT_OCCLUDERS,occluderClipPath} from './occlusion.js?v=peninsula-journey-1';
