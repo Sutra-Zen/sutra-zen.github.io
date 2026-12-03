@@ -1,0 +1,1439 @@
+{
+  "audit": "Four Truths bilingual independent final pairing audit",
+  "createdUtc": "2026-12-02T23:32:32.642678+00:00",
+  "repository": "/workspace/sutrazen-map",
+  "branch": "feat/four-truths-bilingual",
+  "head": "0c9c36c329aa30574ba7951b1b6260c2fa3cb22b",
+  "conclusion": "pass-with-recorded-source-access-and-scope-limitations",
+  "blockingFindings": [],
+  "independence": "Fresh lxml source extraction and direct comparison in a new audit script; did not reuse prior alignment/fidelity validators or their results. MN28 reviewed by this auditor; both short suttas received a fresh delegated read of every unit and original sources.",
+  "method": {
+    "english": "Preserve JSON insertion order; exclude only uid:0.* heading keys. Retain and count every original body key, including empty strings.",
+    "chinese": "Select article descendant p outside header/footer; include SN56.21 blockquote.gatha > p; separate p.endsection as paratext. Assign local uid-zh-pNNN in document order.",
+    "unicodeWhitespace": "Remove exactly U+0009–000D, 0020, 0085, 00A0, 1680, 2000–200A, 2028, 2029, 202F, 205F, 3000. No spelling, punctuation, ellipsis or Unicode composition normalization.",
+    "fidelity": "Compare full concatenated sequences and each individual unit to the original segments/paragraphs named by that unit; verify exact ordered ID coverage with no duplicate or absent IDs.",
+    "staticHtml": "Parse existing four-truths/index.html; each of 70 unique unit DOM IDs contains English/Chinese p text exactly equal to dataset strings. MN28 colophon checked independently."
+  },
+  "totals": {
+    "units": 70,
+    "enBodySegments": 241,
+    "enEmptySegments": 10,
+    "zhBodyParagraphs": 73,
+    "zhColophons": 1
+  },
+  "expectedTotalsMatch": true,
+  "staticHtmlUnitCount": 70,
+  "staticHtmlSha256": "3332f0fb8ad741f1cdff5e43c081e13305746a00d80d6fd7c83b6f22ebd37513",
+  "datasets": [
+    {
+      "uid": "sn56.21",
+      "unitCount": 7,
+      "sourceEnglishBodySegments": 20,
+      "sourceEnglishEmptyBodySegments": [
+        "sn56.21:5.5"
+      ],
+      "sourceChineseBodyParagraphs": 7,
+      "sourceChineseColophons": [],
+      "normalizedEnglishCharacterCount": 834,
+      "normalizedChineseCharacterCount": 342,
+      "wholeEnglishSequenceMatches": true,
+      "wholeChineseSequenceMatches": true,
+      "normalizedEnglishSequenceSha256": "65410e3d0deac794c441ae325e30ab77cafc37c8a17967e238a1e6778a747fdd",
+      "normalizedChineseSequenceSha256": "d2fb8931acc6009893afffc76b84f6a291545634b665232e89dfc35b96407a28",
+      "englishIdsEqualRawSourceOrderExactly": true,
+      "chineseLocalIdsEqualExtractedParagraphOrderExactly": true,
+      "duplicateEnglishIds": [],
+      "duplicateChineseIds": [],
+      "unitIdsAreOrderedUniqueLocalSequence": true,
+      "colophonsKeptSeparateAndMatchSource": true,
+      "sourceHtmlExactlyMatchesSavedApiTranslationText": true,
+      "files": {
+        "dataset": "/workspace/sutrazen-map/four-truths/bilingual/sn56.21.json",
+        "datasetSha256": "f647e33153baf5f43995742fa68764ad5eef638245cb7ff233a852e92d33eb75",
+        "english": "/workspace/artifacts/sutrazen-four-truths-bilingual/sn56.21-sujato.json",
+        "englishSha256": "509951aa81a6fa5a02ca752ecad9beb5bd8495bb80a966ef407ebbf06bbc4b02",
+        "chinese": "/workspace/artifacts/sutrazen-four-truths-bilingual/sn56.21-zhuang.html",
+        "chineseSha256": "b68e762f42950546497a0b92c94b42de95f53fd69fd6a52ee10909cf05bb703c"
+      },
+      "rawSourceHashesMatchDatasetPins": {
+        "en": true,
+        "zh": true
+      },
+      "units": [
+        {
+          "id": "sn56.21-u001",
+          "semanticSubjectZh": "跋耆拘利村住處",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "sn56.21:1.1"
+          ],
+          "zhParagraphIds": [
+            "sn56.21-zh-p001"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "sn56.21-u002",
+          "semanticSubjectZh": "召喚比丘",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "sn56.21:1.2"
+          ],
+          "zhParagraphIds": [
+            "sn56.21-zh-p002"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "sn56.21-u003",
+          "semanticSubjectZh": "不通達四諦而輪迴；總說、問答、四諦清單合組",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "sn56.21:1.3",
+            "sn56.21:2.1",
+            "sn56.21:2.2",
+            "sn56.21:2.3",
+            "sn56.21:2.4",
+            "sn56.21:2.5"
+          ],
+          "zhParagraphIds": [
+            "sn56.21-zh-p003"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "sn56.21-u004",
+          "semanticSubjectZh": "已通達四諦、斷有愛、不再生",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "sn56.21:2.6"
+          ],
+          "zhParagraphIds": [
+            "sn56.21-zh-p004"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "sn56.21-u005",
+          "semanticSubjectZh": "散文轉入偈頌",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "sn56.21:3.1",
+            "sn56.21:3.2"
+          ],
+          "zhParagraphIds": [
+            "sn56.21-zh-p005"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "sn56.21-u006",
+          "semanticSubjectZh": "未見四諦而長時輪迴完整偈",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "sn56.21:4.1",
+            "sn56.21:4.2",
+            "sn56.21:4.3",
+            "sn56.21:4.4"
+          ],
+          "zhParagraphIds": [
+            "sn56.21-zh-p006"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "sn56.21-u007",
+          "semanticSubjectZh": "見諦、除有繫、斷苦根、不再生完整偈",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "sn56.21:5.1",
+            "sn56.21:5.2",
+            "sn56.21:5.3",
+            "sn56.21:5.4",
+            "sn56.21:5.5"
+          ],
+          "zhParagraphIds": [
+            "sn56.21-zh-p007"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        }
+      ]
+    },
+    {
+      "uid": "mn28",
+      "unitCount": 29,
+      "sourceEnglishBodySegments": 164,
+      "sourceEnglishEmptyBodySegments": [
+        "mn28:10.6",
+        "mn28:10.7",
+        "mn28:25.6",
+        "mn28:25.7",
+        "mn28:25.8",
+        "mn28:25.9",
+        "mn28:38.15"
+      ],
+      "sourceChineseBodyParagraphs": 29,
+      "sourceChineseColophons": [
+        "象足跡譬喻大經第八終了。"
+      ],
+      "normalizedEnglishCharacterCount": 11853,
+      "normalizedChineseCharacterCount": 4624,
+      "wholeEnglishSequenceMatches": true,
+      "wholeChineseSequenceMatches": true,
+      "normalizedEnglishSequenceSha256": "c8b56a91cc5616c3639de54fca865c50bd8e8de7b2380b48ee356d1adcce3bab",
+      "normalizedChineseSequenceSha256": "5023808e8b5c0c06e0698e2ee96f99e18d0032d2edd7f6d9f6c5486975f8b9d4",
+      "englishIdsEqualRawSourceOrderExactly": true,
+      "chineseLocalIdsEqualExtractedParagraphOrderExactly": true,
+      "duplicateEnglishIds": [],
+      "duplicateChineseIds": [],
+      "unitIdsAreOrderedUniqueLocalSequence": true,
+      "colophonsKeptSeparateAndMatchSource": true,
+      "sourceHtmlExactlyMatchesSavedApiTranslationText": true,
+      "files": {
+        "dataset": "/workspace/sutrazen-map/four-truths/bilingual/mn28.json",
+        "datasetSha256": "9ee717835b71e769cd806b4e2b97addc7de3add53df08c9918f21e73100661f2",
+        "english": "/workspace/artifacts/sutrazen-four-truths-bilingual/mn28-sujato.json",
+        "englishSha256": "7857b23ea36f98c4e1d0771096c415140297bc0393b4aaced44f86b0f7595012",
+        "chinese": "/workspace/artifacts/sutrazen-four-truths-bilingual/mn28-zhuang.html",
+        "chineseSha256": "c6f52b10db8c97de8530b4ff17d36457a90d472d1c86d7ccfeaeff62189925f4"
+      },
+      "rawSourceHashesMatchDatasetPins": {
+        "en": true,
+        "zh": true
+      },
+      "units": [
+        {
+          "id": "mn28-u001",
+          "semanticSubjectZh": "如是我聞",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "mn28:1.1"
+          ],
+          "zhParagraphIds": [
+            "mn28-zh-p001"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "mn28-u002",
+          "semanticSubjectZh": "舍衛城祇樹林住處",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "mn28:1.2"
+          ],
+          "zhParagraphIds": [
+            "mn28-zh-p002"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "mn28-u003",
+          "semanticSubjectZh": "舍利弗召喚比丘",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "mn28:1.3"
+          ],
+          "zhParagraphIds": [
+            "mn28-zh-p003"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "mn28-u004",
+          "semanticSubjectZh": "召喚語",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "mn28:1.4"
+          ],
+          "zhParagraphIds": [
+            "mn28-zh-p004"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "mn28-u005",
+          "semanticSubjectZh": "比丘回答",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "mn28:1.5"
+          ],
+          "zhParagraphIds": [
+            "mn28-zh-p005"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "mn28-u006",
+          "semanticSubjectZh": "舍利弗說法引言",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "mn28:1.6"
+          ],
+          "zhParagraphIds": [
+            "mn28-zh-p006"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "mn28-u007",
+          "semanticSubjectZh": "象足跡譬喻與善法攝入四聖諦",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "mn28:2.1",
+            "mn28:2.2",
+            "mn28:2.3",
+            "mn28:2.4"
+          ],
+          "zhParagraphIds": [
+            "mn28-zh-p007"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "mn28-u008",
+          "semanticSubjectZh": "苦諦與五取蘊",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "mn28:3.1",
+            "mn28:3.2"
+          ],
+          "zhParagraphIds": [
+            "mn28-zh-p008"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "mn28-u009",
+          "semanticSubjectZh": "五取蘊列名",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "mn28:3.3",
+            "mn28:3.4"
+          ],
+          "zhParagraphIds": [
+            "mn28-zh-p009"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "mn28-u010",
+          "semanticSubjectZh": "色取蘊與四大所造色",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "mn28:4.1",
+            "mn28:4.2"
+          ],
+          "zhParagraphIds": [
+            "mn28-zh-p010"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "mn28-u011",
+          "semanticSubjectZh": "地水火風四大列名",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "mn28:5.1",
+            "mn28:5.2"
+          ],
+          "zhParagraphIds": [
+            "mn28-zh-p011"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "mn28-u012",
+          "semanticSubjectZh": "內外地界、身體硬質清單、非我與厭離",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "mn28:6.1",
+            "mn28:6.2",
+            "mn28:6.3",
+            "mn28:6.4",
+            "mn28:6.5",
+            "mn28:6.6",
+            "mn28:6.7",
+            "mn28:6.8",
+            "mn28:6.9"
+          ],
+          "zhParagraphIds": [
+            "mn28-zh-p012"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "mn28-u013",
+          "semanticSubjectZh": "水界變動使地界消失、地界無常與不執取",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "mn28:7.1",
+            "mn28:7.2",
+            "mn28:7.3",
+            "mn28:7.4"
+          ],
+          "zhParagraphIds": [
+            "mn28-zh-p013"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "mn28-u014",
+          "semanticSubjectZh": "辱罵所生耳觸苦受、觸受想行識無常、心安定",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "mn28:8.1",
+            "mn28:8.2",
+            "mn28:8.3",
+            "mn28:8.4",
+            "mn28:8.5",
+            "mn28:8.6",
+            "mn28:8.7"
+          ],
+          "zhParagraphIds": [
+            "mn28-zh-p014"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "mn28-u015",
+          "semanticSubjectZh": "身受毆擊與鋸喻教誡、精進念定",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "mn28:9.1",
+            "mn28:9.2",
+            "mn28:9.3",
+            "mn28:9.4",
+            "mn28:9.5",
+            "mn28:9.6",
+            "mn28:9.7",
+            "mn28:9.8"
+          ],
+          "zhParagraphIds": [
+            "mn28-zh-p015"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "mn28-u016",
+          "semanticSubjectZh": "三隨念、平靜不確立、媳婦譬喻與平靜確立",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "mn28:10.1",
+            "mn28:10.2",
+            "mn28:10.3",
+            "mn28:10.4",
+            "mn28:10.5",
+            "mn28:10.6",
+            "mn28:10.7",
+            "mn28:10.8",
+            "mn28:10.9"
+          ],
+          "zhParagraphIds": [
+            "mn28-zh-p016"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "mn28-u017",
+          "semanticSubjectZh": "內外水界、身體液質清單、非我與厭離",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "mn28:11.1",
+            "mn28:11.2",
+            "mn28:11.3",
+            "mn28:11.4",
+            "mn28:11.5",
+            "mn28:11.6",
+            "mn28:11.7",
+            "mn28:11.8",
+            "mn28:11.9"
+          ],
+          "zhParagraphIds": [
+            "mn28-zh-p017"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "mn28-u018",
+          "semanticSubjectZh": "外水界變動、海水層級減退、無常、原略文與平靜確立",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "mn28:12.1",
+            "mn28:12.2",
+            "mn28:12.3",
+            "mn28:12.4",
+            "mn28:12.5",
+            "mn28:12.6",
+            "mn28:12.7",
+            "mn28:12.8",
+            "mn28:13.1",
+            "mn28:14.1",
+            "mn28:15.1"
+          ],
+          "zhParagraphIds": [
+            "mn28-zh-p018"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "mn28-u019",
+          "semanticSubjectZh": "內外火界、身體熱能清單、非我與厭離",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "mn28:16.1",
+            "mn28:16.2",
+            "mn28:16.3",
+            "mn28:16.4",
+            "mn28:16.5",
+            "mn28:16.6",
+            "mn28:16.7",
+            "mn28:16.8",
+            "mn28:16.9"
+          ],
+          "zhParagraphIds": [
+            "mn28-zh-p019"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "mn28-u020",
+          "semanticSubjectZh": "外火界燃燒與熄滅、求火、無常、原略文與平靜確立",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "mn28:17.1",
+            "mn28:17.2",
+            "mn28:17.3",
+            "mn28:17.4",
+            "mn28:17.5",
+            "mn28:17.6",
+            "mn28:18-20.1",
+            "mn28:18-20.2"
+          ],
+          "zhParagraphIds": [
+            "mn28-zh-p020"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "mn28-u021",
+          "semanticSubjectZh": "內外風界、各風及呼吸、非我與厭離",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "mn28:21.1",
+            "mn28:21.2",
+            "mn28:21.3",
+            "mn28:21.4",
+            "mn28:21.5",
+            "mn28:21.6",
+            "mn28:21.7",
+            "mn28:21.8",
+            "mn28:21.9"
+          ],
+          "zhParagraphIds": [
+            "mn28-zh-p021"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "mn28-u022",
+          "semanticSubjectZh": "外風界摧毀與無風、無常與不執取",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "mn28:22.1",
+            "mn28:22.2",
+            "mn28:22.3",
+            "mn28:22.4",
+            "mn28:22.5"
+          ],
+          "zhParagraphIds": [
+            "mn28-zh-p022"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "mn28-u023",
+          "semanticSubjectZh": "再述辱罵所生耳觸苦受及觸受想行識無常",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "mn28:23.1",
+            "mn28:23.2",
+            "mn28:23.3",
+            "mn28:23.4",
+            "mn28:23.5",
+            "mn28:23.6",
+            "mn28:23.7"
+          ],
+          "zhParagraphIds": [
+            "mn28-zh-p023"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "mn28-u024",
+          "semanticSubjectZh": "再述身受毆擊與鋸喻教誡、精進念定",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "mn28:24.1",
+            "mn28:24.2",
+            "mn28:24.3",
+            "mn28:24.4",
+            "mn28:24.5"
+          ],
+          "zhParagraphIds": [
+            "mn28-zh-p024"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "mn28-u025",
+          "semanticSubjectZh": "再述三隨念、媳婦譬喻及平靜不確立／確立",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "mn28:25.1",
+            "mn28:25.2",
+            "mn28:25.3",
+            "mn28:25.4",
+            "mn28:25.5",
+            "mn28:25.6",
+            "mn28:25.7",
+            "mn28:25.8",
+            "mn28:25.9",
+            "mn28:25.10",
+            "mn28:25.11"
+          ],
+          "zhParagraphIds": [
+            "mn28-zh-p025"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "mn28-u026",
+          "semanticSubjectZh": "家屋與身體譬喻、眼色注意三條件、識與五取蘊列名",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "mn28:26.1",
+            "mn28:26.2",
+            "mn28:27.1",
+            "mn28:27.2",
+            "mn28:27.3",
+            "mn28:28.1"
+          ],
+          "zhParagraphIds": [
+            "mn28-zh-p026"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "mn28-u027",
+          "semanticSubjectZh": "五取蘊集合、緣起見法、五蘊欲取為苦集及捨斷為苦滅",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "mn28:28.2",
+            "mn28:28.3",
+            "mn28:28.4",
+            "mn28:28.5",
+            "mn28:28.6",
+            "mn28:28.7",
+            "mn28:28.8",
+            "mn28:28.9",
+            "mn28:28.10"
+          ],
+          "zhParagraphIds": [
+            "mn28-zh-p027"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "mn28-u028",
+          "semanticSubjectZh": "耳鼻舌身原略文連意處、識與五取蘊、緣起及苦集苦滅完整句群",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "mn28:29-30.1",
+            "mn28:31-32.1",
+            "mn28:33-34.1",
+            "mn28:35-36.1",
+            "mn28:37.1",
+            "mn28:38.1",
+            "mn28:38.2",
+            "mn28:38.3",
+            "mn28:38.4",
+            "mn28:38.5",
+            "mn28:38.6",
+            "mn28:38.7",
+            "mn28:38.8",
+            "mn28:38.9",
+            "mn28:38.10",
+            "mn28:38.11",
+            "mn28:38.12"
+          ],
+          "zhParagraphIds": [
+            "mn28-zh-p028"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "mn28-u029",
+          "semanticSubjectZh": "舍利弗說竟、比丘歡喜",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "mn28:38.13",
+            "mn28:38.14",
+            "mn28:38.15"
+          ],
+          "zhParagraphIds": [
+            "mn28-zh-p029"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        }
+      ]
+    },
+    {
+      "uid": "sn56.11",
+      "unitCount": 34,
+      "sourceEnglishBodySegments": 57,
+      "sourceEnglishEmptyBodySegments": [
+        "sn56.11:12.4",
+        "sn56.11:14.4"
+      ],
+      "sourceChineseBodyParagraphs": 37,
+      "sourceChineseColophons": [],
+      "normalizedEnglishCharacterCount": 4749,
+      "normalizedChineseCharacterCount": 1770,
+      "wholeEnglishSequenceMatches": true,
+      "wholeChineseSequenceMatches": true,
+      "normalizedEnglishSequenceSha256": "bb39e9545ef683919099edc078af44f236950adb7671a0ea53c1eb5db4779c25",
+      "normalizedChineseSequenceSha256": "4389c0be567f4f4b882291bd7525e6c87c69edcb4ba643c41cf623cd97dad219",
+      "englishIdsEqualRawSourceOrderExactly": true,
+      "chineseLocalIdsEqualExtractedParagraphOrderExactly": true,
+      "duplicateEnglishIds": [],
+      "duplicateChineseIds": [],
+      "unitIdsAreOrderedUniqueLocalSequence": true,
+      "colophonsKeptSeparateAndMatchSource": true,
+      "sourceHtmlExactlyMatchesSavedApiTranslationText": true,
+      "files": {
+        "dataset": "/workspace/sutrazen-map/four-truths/bilingual/sn56.11.json",
+        "datasetSha256": "469d227c29f0d7cfd80040d1090d9f32708639f92245da0254c90ec1370c110d",
+        "english": "/workspace/artifacts/sutrazen-four-truths-bilingual/sn56.11-sujato.json",
+        "englishSha256": "8900aeaeb3b922bdb428ee9ef80e05cc395ddcd3dda01ab8d3eef47dd181a3f7",
+        "chinese": "/workspace/artifacts/sutrazen-four-truths-bilingual/sn56.11-zhuang.html",
+        "chineseSha256": "7c796336255ae429f1ed7da7bc6ac3d0227616c394076eeec5c78b8828b16417"
+      },
+      "rawSourceHashesMatchDatasetPins": {
+        "en": true,
+        "zh": true
+      },
+      "units": [
+        {
+          "id": "sn56.11-u001",
+          "semanticSubjectZh": "波羅奈鹿野苑住處",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "sn56.11:1.1"
+          ],
+          "zhParagraphIds": [
+            "sn56.11-zh-p001"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "sn56.11-u002",
+          "semanticSubjectZh": "召喚五比丘",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "sn56.11:1.2"
+          ],
+          "zhParagraphIds": [
+            "sn56.11-zh-p002"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "sn56.11-u003",
+          "semanticSubjectZh": "二極端及中道功用",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "sn56.11:2.1",
+            "sn56.11:2.2",
+            "sn56.11:2.3",
+            "sn56.11:2.4"
+          ],
+          "zhParagraphIds": [
+            "sn56.11-zh-p003"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "sn56.11-u004",
+          "semanticSubjectZh": "問答及完整八正道",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "sn56.11:3.1",
+            "sn56.11:3.2",
+            "sn56.11:3.3"
+          ],
+          "zhParagraphIds": [
+            "sn56.11-zh-p004"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "sn56.11-u005",
+          "semanticSubjectZh": "重結中道功用",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "sn56.11:3.4"
+          ],
+          "zhParagraphIds": [
+            "sn56.11-zh-p005"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "sn56.11-u006",
+          "semanticSubjectZh": "苦諦與五取蘊",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "sn56.11:4.1",
+            "sn56.11:4.2"
+          ],
+          "zhParagraphIds": [
+            "sn56.11-zh-p006"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "sn56.11-u007",
+          "semanticSubjectZh": "集諦及三種渴愛",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "sn56.11:4.3",
+            "sn56.11:4.4",
+            "sn56.11:4.5"
+          ],
+          "zhParagraphIds": [
+            "sn56.11-zh-p007"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "sn56.11-u008",
+          "semanticSubjectZh": "滅諦、渴愛無餘滅",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "sn56.11:4.6",
+            "sn56.11:4.7"
+          ],
+          "zhParagraphIds": [
+            "sn56.11-zh-p008"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "sn56.11-u009",
+          "semanticSubjectZh": "道諦及八正道",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "sn56.11:4.8",
+            "sn56.11:4.9",
+            "sn56.11:4.10"
+          ],
+          "zhParagraphIds": [
+            "sn56.11-zh-p009"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "sn56.11-u010",
+          "semanticSubjectZh": "苦諦之知",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "sn56.11:5.1"
+          ],
+          "zhParagraphIds": [
+            "sn56.11-zh-p010"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "sn56.11-u011",
+          "semanticSubjectZh": "苦應遍知",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "sn56.11:5.2"
+          ],
+          "zhParagraphIds": [
+            "sn56.11-zh-p011"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "sn56.11-u012",
+          "semanticSubjectZh": "苦已遍知",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "sn56.11:5.3"
+          ],
+          "zhParagraphIds": [
+            "sn56.11-zh-p012"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "sn56.11-u013",
+          "semanticSubjectZh": "集諦之知",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "sn56.11:6.1"
+          ],
+          "zhParagraphIds": [
+            "sn56.11-zh-p013"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "sn56.11-u014",
+          "semanticSubjectZh": "集應捨斷",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "sn56.11:6.2"
+          ],
+          "zhParagraphIds": [
+            "sn56.11-zh-p014"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "sn56.11-u015",
+          "semanticSubjectZh": "集已捨斷",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "sn56.11:6.3"
+          ],
+          "zhParagraphIds": [
+            "sn56.11-zh-p015"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "sn56.11-u016",
+          "semanticSubjectZh": "滅諦之知",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "sn56.11:7.1"
+          ],
+          "zhParagraphIds": [
+            "sn56.11-zh-p016"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "sn56.11-u017",
+          "semanticSubjectZh": "滅應作證",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "sn56.11:7.2"
+          ],
+          "zhParagraphIds": [
+            "sn56.11-zh-p017"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "sn56.11-u018",
+          "semanticSubjectZh": "滅已作證",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "sn56.11:7.3"
+          ],
+          "zhParagraphIds": [
+            "sn56.11-zh-p018"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "sn56.11-u019",
+          "semanticSubjectZh": "道諦之知",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "sn56.11:8.1"
+          ],
+          "zhParagraphIds": [
+            "sn56.11-zh-p019"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "sn56.11-u020",
+          "semanticSubjectZh": "道應修習",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "sn56.11:8.2"
+          ],
+          "zhParagraphIds": [
+            "sn56.11-zh-p020"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "sn56.11-u021",
+          "semanticSubjectZh": "道已修習",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "sn56.11:8.3"
+          ],
+          "zhParagraphIds": [
+            "sn56.11-zh-p021"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "sn56.11-u022",
+          "semanticSubjectZh": "三轉十二行相未清淨前，不自稱正覺",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "sn56.11:9.1"
+          ],
+          "zhParagraphIds": [
+            "sn56.11-zh-p022"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "sn56.11-u023",
+          "semanticSubjectZh": "清淨後自稱正覺、解脫不動、最後生",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "sn56.11:10.1",
+            "sn56.11:10.2",
+            "sn56.11:10.3"
+          ],
+          "zhParagraphIds": [
+            "sn56.11-zh-p023"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "sn56.11-u024",
+          "semanticSubjectZh": "五比丘歡喜",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "sn56.11:10.4",
+            "sn56.11:10.5"
+          ],
+          "zhParagraphIds": [
+            "sn56.11-zh-p024"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "sn56.11-u025",
+          "semanticSubjectZh": "憍陳如法眼生起",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "sn56.11:11.1"
+          ],
+          "zhParagraphIds": [
+            "sn56.11-zh-p025"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "sn56.11-u026",
+          "semanticSubjectZh": "集法皆滅法",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "sn56.11:11.2"
+          ],
+          "zhParagraphIds": [
+            "sn56.11-zh-p026"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "sn56.11-u027",
+          "semanticSubjectZh": "地居天發聲引言",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "sn56.11:12.1"
+          ],
+          "zhParagraphIds": [
+            "sn56.11-zh-p027"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "sn56.11-u028",
+          "semanticSubjectZh": "無上法輪不可反轉宣言",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "sn56.11:12.2"
+          ],
+          "zhParagraphIds": [
+            "sn56.11-zh-p028"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "sn56.11-u029",
+          "semanticSubjectZh": "四天王至梵眾天傳聲，9英seg含1空對4中文p",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "sn56.11:12.3",
+            "sn56.11:12.4",
+            "sn56.11:12.5",
+            "sn56.11:12.6",
+            "sn56.11:12.7",
+            "sn56.11:12.8",
+            "sn56.11:12.9",
+            "sn56.11:12.10",
+            "sn56.11:12.11"
+          ],
+          "zhParagraphIds": [
+            "sn56.11-zh-p029",
+            "sn56.11-zh-p030",
+            "sn56.11-zh-p031",
+            "sn56.11-zh-p032"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "sn56.11-u030",
+          "semanticSubjectZh": "聲音直達梵天",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "sn56.11:13.1"
+          ],
+          "zhParagraphIds": [
+            "sn56.11-zh-p033"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "sn56.11-u031",
+          "semanticSubjectZh": "世界震動及光明",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "sn56.11:13.2"
+          ],
+          "zhParagraphIds": [
+            "sn56.11-zh-p034"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "sn56.11-u032",
+          "semanticSubjectZh": "佛說優陀那引言",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "sn56.11:14.1"
+          ],
+          "zhParagraphIds": [
+            "sn56.11-zh-p035"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "sn56.11-u033",
+          "semanticSubjectZh": "憍陳如確已了知",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "sn56.11:14.2"
+          ],
+          "zhParagraphIds": [
+            "sn56.11-zh-p036"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        },
+        {
+          "id": "sn56.11-u034",
+          "semanticSubjectZh": "阿若憍陳如得名",
+          "semanticReview": "pass-no-mispairing-or-truncation-observed",
+          "enSegmentIds": [
+            "sn56.11:14.3",
+            "sn56.11:14.4"
+          ],
+          "zhParagraphIds": [
+            "sn56.11-zh-p037"
+          ],
+          "enMatchesOwnRawSegmentsAfterWhitespaceRemoval": true,
+          "zhMatchesOwnRawParagraphsAfterWhitespaceRemoval": true,
+          "staticHtmlEqualsJsonTextExactly": true
+        }
+      ]
+    }
+  ],
+  "parallelRelations": [
+    {
+      "agamaUid": "ea25.1",
+      "paliUid": "sn56.21",
+      "savedFile": "/workspace/artifacts/sutrazen-four-truths-bilingual/ea25.1-parallels.json",
+      "sha256": "9f856b987e32d9212c623b1b4a6cc277175f7cdc1ce3603affbc317d6ebc7f79",
+      "matchingRelations": 1,
+      "type": "full",
+      "remark": null
+    },
+    {
+      "agamaUid": "ma30",
+      "paliUid": "mn28",
+      "savedFile": "/workspace/artifacts/sutrazen-four-truths-bilingual/ma30-parallels.json",
+      "sha256": "7bf2d5059cd2f6c586aa498e19c14aaadf8deb8581a0eb86d1982ea318d37771",
+      "matchingRelations": 1,
+      "type": "full",
+      "remark": null
+    },
+    {
+      "agamaUid": "sa379",
+      "paliUid": "sn56.11",
+      "savedFile": "/workspace/artifacts/sutrazen-four-truths-bilingual/sa379-parallels.json",
+      "sha256": "6e655c27117f71adc817fc4da2745daa2a2f1c12e1c1884924b6a5fb4b52da95",
+      "matchingRelations": 1,
+      "type": "full",
+      "remark": null
+    }
+  ],
+  "licenseReview": {
+    "english": "Existing CC0-1.0 label is supported by the saved official pinned Bilara license.",
+    "chineseAndAlignment": "Dataset and attribution page label Chinese text and local bilingual reformatting CC-BY-NC-SA-4.0 and retain 莊春江 attribution; English remains CC0.",
+    "officialSameTranslatorEvidence": "Saved official SC AN4.169 footer directly says the family adopted CC BY-NC-SA4 for that discourse; it does not directly attach a license to these three legacy HTML footers.",
+    "stationWideEvidence": "Saved independent print-project license quotes the station-wide menu.js/show_foot statement. This is corroboration of a general policy, not this auditor directly retrieving the original station.",
+    "evidence": [
+      {
+        "file": "/workspace/artifacts/sutrazen-four-truths-bilingual/bilara-license-pinned.md",
+        "sha256": "fb244eaafc121b9f5b14dbecb20ac407b3acf6eec8c5028fc1e3bd0afb1a6f3f"
+      },
+      {
+        "file": "/workspace/artifacts/sutrazen-four-truths-bilingual/zhuang-license-official-an4.169.html",
+        "sha256": "90e1f1b9ea5815449a0b26b33bb76c6094b5b4a7a4685b946a1516bbfd82c02e"
+      },
+      {
+        "file": "/workspace/artifacts/sutrazen-four-truths-bilingual/zhuang-license-thirdparty.md",
+        "sha256": "588c07daae9c72a2c1cdff097faa0cfe46f83cb176509b1ca2a1148644ed176c"
+      }
+    ],
+    "limit": "No fresh online retrieval or legal determination in this audit. Original station direct-access failure remains the prior HTTP/HTTPS403 record; selected legacy files themselves identify translator/source but contain no explicit license clause."
+  },
+  "preservedSourceDifferences": [
+    {
+      "units": [
+        "sn56.21-u003"
+      ],
+      "note": "中文總說、問答、逐諦重述同一p且有中略；英文以簡短清單表達。整組對齊，未補文。"
+    },
+    {
+      "units": [
+        "sn56.11-u009"
+      ],
+      "note": "中文八正道原有中略保留。"
+    },
+    {
+      "units": [
+        "sn56.11-u011",
+        "sn56.11-u012",
+        "sn56.11-u013",
+        "sn56.11-u014",
+        "sn56.11-u015",
+        "sn56.11-u016",
+        "sn56.11-u017",
+        "sn56.11-u018",
+        "sn56.11-u019",
+        "sn56.11-u020"
+      ],
+      "note": "眼智等公式在兩譯重複詳略不同，未補寫英文。"
+    },
+    {
+      "units": [
+        "sn56.11-u029"
+      ],
+      "note": "四王至梵眾傳聲的9英seg含空12.4對4中文p；中文兩次完整宣言、英文末次完整宣言，原省略差異保留。"
+    },
+    {
+      "units": [
+        "mn28-u016",
+        "mn28-u025"
+      ],
+      "note": "媳婦譬喻後中文重述不確立句群；英文10.6–10.7及25.6–25.9原為空值並完整登錄。"
+    },
+    {
+      "units": [
+        "mn28-u018",
+        "mn28-u020"
+      ],
+      "note": "水火外界變動、無常、略文、平靜確立各合一原中文段；對應英文跨節完整收攏。"
+    },
+    {
+      "units": [
+        "mn28-u026",
+        "mn28-u027"
+      ],
+      "note": "u026到五取蘊列名（28.1）為止；u027從他這麼了知（28.2）起，依原中文p及句義分界。"
+    },
+    {
+      "units": [
+        "mn28-u028"
+      ],
+      "note": "耳鼻舌身四略文seg必須與37.1起的意處完整句群同組；未將片語拆作獨立對照。"
+    },
+    {
+      "units": [
+        "mn28-u013",
+        "mn28-u018",
+        "mn28-u020",
+        "mn28-u022"
+      ],
+      "note": "great age／這麼大的、tip of the toe／手指節高、火熄滅地物列舉等譯法差異原樣保留；段落配對不等於逐詞同義。"
+    },
+    {
+      "units": [
+        "mn28-u029"
+      ],
+      "note": "保留38.15空seg；中文經末題記另列paratext，不創造英文配對。"
+    }
+  ],
+  "limitations": [
+    "This audit verifies fidelity to the saved authoritative-source snapshots; it did not independently refetch the live providers or prove those snapshots remain their latest revisions.",
+    "Semantic review establishes correspondence and intact thought groups between the existing English and Chinese translations; it is not a new translation or a word-level philological judgment against Pali.",
+    "Unit IDs and zhParagraphIds are locally assigned stable IDs. Only enSegmentIds are original SuttaCentral Bilara IDs; the Chinese source has no official segmented alignment IDs.",
+    "Saved SC parallels API marks EA25.1↔SN56.21, MA30↔MN28 and SA379↔SN56.11 full; this is a discourse relationship, not identical sentences between recensions. SA379 also lists SN56.12 full.",
+    "No browser tests rerun. Parent-reported Chromium viewport/no-JS/offline results are outside this independent audit and are not claimed as tests performed by this auditor.",
+    "No physical iPhone/iPad Safari, PWA install, online publication, or production deployment verified."
+  ],
+  "repositoryMutation": "None; only these requested audit artifacts and a temporary audit script were written outside the repository."
+}

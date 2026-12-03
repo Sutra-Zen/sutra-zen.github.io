@@ -1,0 +1,88 @@
+{
+  "engine": "System Chromium via Playwright headless",
+  "physicalSafariTested": false,
+  "results": [
+    {
+      "viewport": "desktop",
+      "size": [
+        1440,
+        1000
+      ],
+      "result": "pass",
+      "unitCounts": {
+        "sn56.21": 7,
+        "mn28": 29,
+        "sn56.11": 34
+      },
+      "horizontalOverflow": {
+        "width": 1440,
+        "document": 1440
+      },
+      "scriptErrors": []
+    },
+    {
+      "viewport": "ipad-landscape",
+      "size": [
+        1180,
+        820
+      ],
+      "result": "pass",
+      "unitCounts": {
+        "sn56.21": 7,
+        "mn28": 29,
+        "sn56.11": 34
+      },
+      "horizontalOverflow": {
+        "width": 1180,
+        "document": 1180
+      },
+      "scriptErrors": []
+    },
+    {
+      "viewport": "iphone-portrait",
+      "size": [
+        390,
+        844
+      ],
+      "result": "pass",
+      "unitCounts": {
+        "sn56.21": 7,
+        "mn28": 29,
+        "sn56.11": 34
+      },
+      "horizontalOverflow": {
+        "width": 390,
+        "document": 390
+      },
+      "scriptErrors": []
+    },
+    {
+      "viewport": "iphone-landscape",
+      "size": [
+        844,
+        390
+      ],
+      "result": "pass",
+      "unitCounts": {
+        "sn56.21": 7,
+        "mn28": 29,
+        "sn56.11": 34
+      },
+      "horizontalOverflow": {
+        "width": 844,
+        "document": 844
+      },
+      "scriptErrors": []
+    },
+    {
+      "case": "javascript-disabled",
+      "result": "pass",
+      "note": "Native details expose both static translations; enhanced toggle stays hidden."
+    },
+    {
+      "case": "offline-after-load",
+      "result": "pass",
+      "note": "No external runtime text fetching; opening and toggling still work."
+    }
+  ]
+}

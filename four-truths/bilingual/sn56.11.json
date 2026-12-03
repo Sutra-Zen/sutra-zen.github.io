@@ -1,0 +1,584 @@
+{
+  "id": "sn56.11",
+  "titleZh": "法輪轉起經",
+  "titleEn": "Rolling Forth the Wheel of Dhamma",
+  "authors": {
+    "en": "Bhikkhu Sujato",
+    "zh": "莊春江"
+  },
+  "sources": {
+    "en": {
+      "author": "Bhikkhu Sujato",
+      "language": "en",
+      "displayUrl": "https://suttacentral.net/sn56.11/en/sujato",
+      "file": "sn56.11-bilara-sujato.json",
+      "repository": "https://github.com/suttacentral/bilara-data",
+      "commit": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05",
+      "path": "translation/en/sujato/sutta/sn/sn56/sn56.11_translation-en-sujato.json"
+    },
+    "zh": {
+      "author": "莊春江",
+      "language": "zh",
+      "displayUrl": "https://suttacentral.net/sn56.11/zh/zhuang",
+      "file": "sn56.11-api-zhuang.json",
+      "jsonPath": "translation.text",
+      "sourceFooter": [
+        {
+          "tag": "p",
+          "text": "莊春江譯。"
+        },
+        {
+          "tag": "p",
+          "text": "Retrieved from http://agama.buddhason.org/"
+        },
+        {
+          "tag": "p",
+          "text": "Prepared for SuttaCentral by Bhikkhu Sujato."
+        }
+      ]
+    }
+  },
+  "idPolicy": "Unit IDs and zhParagraphIds are local stable artifact IDs, not SuttaCentral bilingual alignment IDs. enSegmentIds are original Bilara keys.",
+  "rendering": {
+    "format": "plain-text",
+    "order": [
+      "en",
+      "zh"
+    ],
+    "paragraphBreak": "\n\n",
+    "verseLineBreak": "\n"
+  },
+  "units": [
+    {
+      "id": "sn56.11-u001",
+      "en": "At one time the Buddha was staying near Varanasi in the deer park at Isipatana.",
+      "zh": "有一次，世尊住在波羅奈鹿野苑的仙人墜落處。",
+      "enSegmentIds": [
+        "sn56.11:1.1"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p001"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn56.11-u002",
+      "en": "There the Buddha addressed the group of five mendicants:",
+      "zh": "在那裡，世尊召喚［那］群五比丘們：",
+      "enSegmentIds": [
+        "sn56.11:1.2"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p002"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn56.11-u003",
+      "en": "“Mendicants, these two extremes should not be cultivated by one gone forth. What two? Indulgence in sensual pleasures, which is low, crude, ordinary, ignoble, and pointless. And indulgence in self-mortification, which is painful, ignoble, and pointless. Avoiding these two extremes, the Realized One understood the middle way of practice, which gives vision and knowledge, and leads to peace, direct knowledge, awakening, and extinguishment.",
+      "zh": "「比丘們！有兩個極端，不應該被出家人實行，哪兩個呢？這在欲上之欲樂的實行：下劣的、粗俗的、一般人的、非聖者的、無益的，以及這自我折磨的實行：苦的、非聖者的、無益的。比丘們！不往這兩個極端後，有被如來現正覺、作眼、作智，導向寂靜、證智、正覺、涅槃的中道。",
+      "enSegmentIds": [
+        "sn56.11:2.1",
+        "sn56.11:2.2",
+        "sn56.11:2.3",
+        "sn56.11:2.4"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p003"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn56.11-u004",
+      "en": "And what is that middle way of practice? It is simply this noble eightfold path, that is: right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, and right immersion.",
+      "zh": "比丘們！但什麼是那被如來現正覺、作眼、作智，導向寂靜、證智、正覺、涅槃的中道呢？就是這八支聖道，即：正見、正志、正語、正業、正命、正精進、正念、正定。",
+      "enSegmentIds": [
+        "sn56.11:3.1",
+        "sn56.11:3.2",
+        "sn56.11:3.3"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p004"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn56.11-u005",
+      "en": "This is that middle way of practice, which gives vision and knowledge, and leads to peace, direct knowledge, awakening, and extinguishment.",
+      "zh": "比丘們！這是那被如來現正覺、作眼、作智，導向寂靜、證智、正覺、涅槃的中道。",
+      "enSegmentIds": [
+        "sn56.11:3.4"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p005"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn56.11-u006",
+      "en": "Now this is the noble truth of suffering. Rebirth is suffering; old age is suffering; illness is suffering; death is suffering; being coupled with the disliked is suffering; separation from the liked is suffering; not getting what you wish for is suffering. In brief, the five grasping aggregates are suffering.",
+      "zh": "而，比丘們！這是苦聖諦：生是苦，老也是苦，病也是苦，死也是苦，與不愛的結合是苦，與所愛的別離是苦，所求不得也是苦；總括之，五取蘊是苦。",
+      "enSegmentIds": [
+        "sn56.11:4.1",
+        "sn56.11:4.2"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p006"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn56.11-u007",
+      "en": "Now this is the noble truth of the origin of suffering. It’s the craving that leads to future lives, mixed up with relishing and greed, taking pleasure there wherever it alights. That is, craving for sensual pleasures, craving for continued existence, and craving for nonexistence.",
+      "zh": "而，比丘們！這是苦集聖諦：是這導致再生、伴隨歡喜與貪、到處歡喜的渴愛，即：欲的渴愛、有的渴愛、虛無的渴愛。",
+      "enSegmentIds": [
+        "sn56.11:4.3",
+        "sn56.11:4.4",
+        "sn56.11:4.5"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p007"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn56.11-u008",
+      "en": "Now this is the noble truth of the cessation of suffering. It’s the fading away and cessation of that very same craving no residue left behind; giving it away, letting it go, releasing it, and not clinging to it.",
+      "zh": "而，比丘們！這是苦滅聖諦：就是那渴愛的無餘褪去與滅、捨棄、斷念、解脫、無依住。",
+      "enSegmentIds": [
+        "sn56.11:4.6",
+        "sn56.11:4.7"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p008"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn56.11-u009",
+      "en": "Now this is the noble truth of the practice that leads to the cessation of suffering. It is simply this noble eightfold path, that is: right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, and right immersion.",
+      "zh": "而，比丘們！這是導向苦滅道跡聖諦：就是這八支聖道，即：正見、……（中略）正定。",
+      "enSegmentIds": [
+        "sn56.11:4.8",
+        "sn56.11:4.9",
+        "sn56.11:4.10"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p009"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn56.11-u010",
+      "en": "‘This is the noble truth of suffering.’ Such was the vision, knowledge, wisdom, realization, and light that arose in me regarding teachings not learned before from another.",
+      "zh": "『這是苦聖諦』：比丘們！在以前所不曾聽過的法上，我的眼生起，智生起，慧生起，明生起，光生起。",
+      "enSegmentIds": [
+        "sn56.11:5.1"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p010"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn56.11-u011",
+      "en": "‘This noble truth of suffering should be completely understood.’ Such was the vision that arose in me …",
+      "zh": "『這苦聖諦應該被遍知』：比丘們！在以前所不曾聽過的法上，我的眼生起，智生起，慧生起，明生起，光生起。",
+      "enSegmentIds": [
+        "sn56.11:5.2"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p011"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn56.11-u012",
+      "en": "‘This noble truth of suffering has been completely understood.’ Such was the vision that arose in me …",
+      "zh": "『這苦聖諦已被遍知』：比丘們！在以前所不曾聽過的法上，我的眼生起，智生起，慧生起，明生起，光生起。",
+      "enSegmentIds": [
+        "sn56.11:5.3"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p012"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn56.11-u013",
+      "en": "‘This is the noble truth of the origin of suffering.’ Such was the vision that arose in me …",
+      "zh": "『這是苦集聖諦』：比丘們！在以前所不曾聽過的法上，我的眼生起，智生起，慧生起，明生起，光生起。",
+      "enSegmentIds": [
+        "sn56.11:6.1"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p013"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn56.11-u014",
+      "en": "‘This noble truth of the origin of suffering should be given up.’ Such was the vision that arose in me …",
+      "zh": "『這苦集聖諦應該被捨斷』：比丘們！在以前所不曾聽過的法上，我的眼生起，智生起，慧生起，明生起，光生起。",
+      "enSegmentIds": [
+        "sn56.11:6.2"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p014"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn56.11-u015",
+      "en": "‘This noble truth of the origin of suffering has been given up.’ Such was the vision that arose in me …",
+      "zh": "『這苦集聖諦已被捨斷』：比丘們！在以前所不曾聽過的法上，我的眼生起，智生起，慧生起，明生起，光生起。",
+      "enSegmentIds": [
+        "sn56.11:6.3"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p015"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn56.11-u016",
+      "en": "‘This is the noble truth of the cessation of suffering.’ Such was the vision that arose in me …",
+      "zh": "『這是苦滅聖諦』：比丘們！在以前所不曾聽過的法上，我的眼生起，智生起，慧生起，明生起，光生起。",
+      "enSegmentIds": [
+        "sn56.11:7.1"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p016"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn56.11-u017",
+      "en": "‘This noble truth of the cessation of suffering should be realized.’ Such was the vision that arose in me …",
+      "zh": "『這苦滅聖諦應該被作證』：比丘們！在以前所不曾聽過的法上，我的眼生起，智生起，慧生起，明生起，光生起。",
+      "enSegmentIds": [
+        "sn56.11:7.2"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p017"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn56.11-u018",
+      "en": "‘This noble truth of the cessation of suffering has been realized.’ Such was the vision that arose in me …",
+      "zh": "『這苦滅聖諦已被作證』：比丘們！在以前所不曾聽過的法上，我的眼生起，智生起，慧生起，明生起，光生起。",
+      "enSegmentIds": [
+        "sn56.11:7.3"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p018"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn56.11-u019",
+      "en": "‘This is the noble truth of the practice that leads to the cessation of suffering.’ Such was the vision that arose in me …",
+      "zh": "『這是導向苦滅道跡聖諦』：比丘們！在以前所不曾聽過的法上，我的眼生起，智生起，慧生起，明生起，光生起。",
+      "enSegmentIds": [
+        "sn56.11:8.1"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p019"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn56.11-u020",
+      "en": "‘This noble truth of the practice that leads to the cessation of suffering should be developed.’ Such was the vision that arose in me …",
+      "zh": "『這導向苦滅道跡聖諦應該被修習』：比丘們！在以前所不曾聽過的法上，我的眼生起，智生起，慧生起，明生起，光生起。",
+      "enSegmentIds": [
+        "sn56.11:8.2"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p020"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn56.11-u021",
+      "en": "‘This noble truth of the practice that leads to the cessation of suffering has been developed.’ Such was the vision, knowledge, wisdom, realization, and light that arose in me regarding teachings not learned before from another.",
+      "zh": "『這導向苦滅道跡聖諦已被修習』：比丘們！在以前所不曾聽過的法上，我的眼生起，智生起，慧生起，明生起，光生起。",
+      "enSegmentIds": [
+        "sn56.11:8.3"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p021"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn56.11-u022",
+      "en": "As long as my true knowledge and vision about these four noble truths was not fully purified in these three rounds and twelve aspects, I didn’t announce my supreme perfect awakening in this world with its gods, Māras, and divinities, this population with its ascetics and brahmins, its gods and humans.",
+      "zh": "比丘們！只要我對這四聖諦三轉、十二行相沒有這麼已善清淨的如實智見，我在這包括天、魔、梵的世間；包括沙門、婆羅門、天、人的世代中，不自稱『已現正覺無上遍正覺』。",
+      "enSegmentIds": [
+        "sn56.11:9.1"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p022"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn56.11-u023",
+      "en": "But when my true knowledge and vision about these four noble truths was fully purified in these three rounds and twelve aspects, I announced my supreme perfect awakening in this world with its gods, Māras, and divinities, this population with its ascetics and brahmins, its gods and humans. Knowledge and vision arose in me: ‘My freedom is unshakable; this is my last rebirth; now there’ll be no more future lives.’”",
+      "zh": "比丘們！但自從我對這四聖諦三轉、十二行相有這麼已善清淨的如實智見後，我在這包括天、魔、梵的世間；包括沙門、婆羅門、天、人的世代中，才自稱『已現正覺無上遍正覺』。又，我的智與見生起：『我的解脫不可動搖，這是我最後一次的生，現在，不再有再生了。』」",
+      "enSegmentIds": [
+        "sn56.11:10.1",
+        "sn56.11:10.2",
+        "sn56.11:10.3"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p023"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn56.11-u024",
+      "en": "That is what the Buddha said. Satisfied, the group of five mendicants approved what the Buddha said.",
+      "zh": "這就是世尊所說，悅意的［那］群五比丘們歡喜世尊之所說。",
+      "enSegmentIds": [
+        "sn56.11:10.4",
+        "sn56.11:10.5"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p024"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn56.11-u025",
+      "en": "And while this discourse was being spoken, the stainless, immaculate vision of the Dhamma arose in Venerable Koṇḍañña:",
+      "zh": "而當這個解說被說時，尊者憍陳如的遠塵、離垢之法眼生起：",
+      "enSegmentIds": [
+        "sn56.11:11.1"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p025"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn56.11-u026",
+      "en": "“Everything that is liable to arise is liable to cease.”",
+      "zh": "「凡任何集法都是滅法。」",
+      "enSegmentIds": [
+        "sn56.11:11.2"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p026"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn56.11-u027",
+      "en": "And when the Buddha rolled forth the Wheel of Dhamma, the earth gods raised the cry:",
+      "zh": "而且，當法輪被世尊轉動了，諸地居天發聲道：",
+      "enSegmentIds": [
+        "sn56.11:12.1"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p027"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn56.11-u028",
+      "en": "“Near Varanasi, in the deer park at Isipatana, the Buddha has rolled forth the supreme Wheel of Dhamma. And that wheel cannot be rolled back by any ascetic or brahmin or god or Māra or divinity or by anyone in the world.”",
+      "zh": "「在波羅奈鹿野苑的仙人墜落處，這無上法輪已被世尊轉動了，必將不被任何沙門、婆羅門、天、魔、梵，或世間中任何者反轉。」",
+      "enSegmentIds": [
+        "sn56.11:12.2"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p028"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn56.11-u029",
+      "en": "Hearing the cry of the earth gods, the gods of the four great kings … the gods of the thirty-three … the gods of Yama … the joyful gods … the gods who love to create … the gods who control what is created by others … the gods of the Divinity’s host raised the cry: “Near Varanasi, in the deer park at Isipatana, the Buddha has rolled forth the supreme Wheel of Dhamma. And that wheel cannot be rolled back by any ascetic or brahmin or god or Māra or divinity or by anyone in the world.”",
+      "zh": "聽到諸地居天的聲音後，四大天王之諸天也發聲道：\n\n「在波羅奈鹿野苑的仙人墜落處，這無上法輪已被世尊轉動了，必將不被任何沙門、婆羅門、天、魔、梵，或世間中任何者反轉。」\n\n聽到四大天王諸天的聲音後，三十三天諸天……（中略）焰摩諸天……（中略）兜率諸天……（中略）化樂諸天……（中略）他化自在諸天……（中略）梵眾天諸天發聲道：\n\n「在波羅奈鹿野苑的仙人墜落處，這無上法輪已被世尊轉動了，必將不被任何沙門、婆羅門、天、魔、梵，或世間中任何者反轉。」",
+      "enSegmentIds": [
+        "sn56.11:12.3",
+        "sn56.11:12.4",
+        "sn56.11:12.5",
+        "sn56.11:12.6",
+        "sn56.11:12.7",
+        "sn56.11:12.8",
+        "sn56.11:12.9",
+        "sn56.11:12.10",
+        "sn56.11:12.11"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p029",
+        "sn56.11-zh-p030",
+        "sn56.11-zh-p031",
+        "sn56.11-zh-p032"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn56.11-u030",
+      "en": "And so at that moment, that second, that hour, the cry soared up to the realm of divinity.",
+      "zh": "像這樣，在那剎那，（在那頃刻，）在那片刻，聲音傳出直到梵天世界。",
+      "enSegmentIds": [
+        "sn56.11:13.1"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p033"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn56.11-u031",
+      "en": "And this ten-thousandfold galaxy shook and rocked and trembled. And an immeasurable, magnificent light appeared in the world, surpassing the glory of the gods.",
+      "zh": "這十千世界震動、搖動、顫動，無量偉大的光明出現於世間，勝過了諸天眾的天威。",
+      "enSegmentIds": [
+        "sn56.11:13.2"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p034"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn56.11-u032",
+      "en": "Then the Buddha expressed this heartfelt sentiment:",
+      "zh": "那時，世尊自說這優陀那：",
+      "enSegmentIds": [
+        "sn56.11:14.1"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p035"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn56.11-u033",
+      "en": "“Koṇḍañña has really understood! Koṇḍañña has really understood!”",
+      "zh": "「先生！憍陳如確實已了知，先生！憍陳如確實已了知了。」",
+      "enSegmentIds": [
+        "sn56.11:14.2"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p036"
+      ],
+      "kind": "prose"
+    },
+    {
+      "id": "sn56.11-u034",
+      "en": "And that’s how Venerable Koṇḍañña came to be known as “Koṇḍañña Who Understood”.",
+      "zh": "這樣，因此，尊者憍陳如就有「阿若憍陳如」那樣的名字。",
+      "enSegmentIds": [
+        "sn56.11:14.3",
+        "sn56.11:14.4"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p037"
+      ],
+      "kind": "prose"
+    }
+  ],
+  "alignmentNotes": [
+    {
+      "unitIds": [
+        "sn56.11-u004",
+        "sn56.11-u005"
+      ],
+      "kind": "paragraph-boundary",
+      "note": "英文第3組四seg分屬中文兩段：3.1–3.3為問答及八正道，3.4為重結中道功用。沒有按英段號整組強制對齊。"
+    },
+    {
+      "unitIds": [
+        "sn56.11-u009"
+      ],
+      "kind": "source-abbreviation-difference",
+      "note": "中文道諦八正道列舉原作『正見、……（中略）正定』，英文4.10完整列舉。保留各原譯，不替中文補寫。"
+    },
+    {
+      "unitIds": [
+        "sn56.11-u011",
+        "sn56.11-u012",
+        "sn56.11-u013",
+        "sn56.11-u014",
+        "sn56.11-u015",
+        "sn56.11-u016",
+        "sn56.11-u017",
+        "sn56.11-u018",
+        "sn56.11-u019",
+        "sn56.11-u020"
+      ],
+      "kind": "source-abbreviation-difference",
+      "note": "英文5.2–8.2的『Such was the vision that arose in me …』保留原省略；中文原譯逐次寫出眼、智、慧、明、光生起。每一知諦／應作／已作語義獨立配對，不擴寫英文。"
+    },
+    {
+      "unitIds": [
+        "sn56.11-u029"
+      ],
+      "kind": "many-to-many-source-abbreviation-difference",
+      "note": "英文12.3–12.11由四大天王一路至梵眾天，12.4為空字串，只在12.11完整重述宣言；中文29–32段在四大天王之後、梵眾天之後各有完整宣言。合成一個傳聲句群可完整容納兩譯不同的重複／省略方式，避免複製英文宣言或讓中文一段失配。"
+    }
+  ],
+  "notes": [],
+  "coverage": {
+    "counts": {
+      "units": 34,
+      "enHeaderSegments": 3,
+      "enBodySegments": 57,
+      "enNonemptyBodySegments": 55,
+      "enEmptyBodySegmentIds": [
+        "sn56.11:12.4",
+        "sn56.11:14.4"
+      ],
+      "zhBodyParagraphs": 37,
+      "zhFooterParagraphs": 3,
+      "enNormalizedCharacters": 4749,
+      "zhNormalizedCharacters": 1770
+    },
+    "enIdsExactlyOnceInSourceOrder": true,
+    "zhIdsExactlyOnceInSourceOrder": true,
+    "enNormalizedTextEqualsSource": true,
+    "zhNormalizedTextEqualsSource": true,
+    "enNormalizedSha256": "bb39e9545ef683919099edc078af44f236950adb7671a0ea53c1eb5db4779c25",
+    "zhNormalizedSha256": "4389c0be567f4f4b882291bd7525e6c87c69edcb4ba643c41cf623cd97dad219",
+    "normalization": "Remove Unicode whitespace only; no normalization of spelling, punctuation, ellipses, brackets or wording."
+  },
+  "licenses": {
+    "en": {
+      "author": "Bhikkhu Sujato",
+      "license": "CC0-1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "zh": {
+      "author": "莊春江",
+      "license": "CC-BY-NC-SA-4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant"
+    },
+    "alignment": {
+      "author": "SutraZen",
+      "license": "CC-BY-NC-SA-4.0",
+      "notice": "只重排閱讀版面與語義段落，未改寫譯文；兩譯原有的分句、重複與省略各自保留。"
+    }
+  },
+  "pinnedSources": {
+    "en": {
+      "file": "sn56.11-sujato.json",
+      "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn56/sn56.11_translation-en-sujato.json",
+      "bytes": 7265,
+      "sha256": "8900aeaeb3b922bdb428ee9ef80e05cc395ddcd3dda01ab8d3eef47dd181a3f7",
+      "retrievedUtc": "2026-12-02T23:13:45.751680+00:00"
+    },
+    "zh": {
+      "file": "sn56.11-zhuang.html",
+      "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn56/sn56.11.html",
+      "bytes": 6135,
+      "sha256": "7c796336255ae429f1ed7da7bc6ac3d0227616c394076eeec5c78b8828b16417",
+      "retrievedUtc": "2026-12-02T23:13:45.799896+00:00"
+    }
+  }
+}

@@ -1,0 +1,861 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>試閱 · 四聖諦是什麼？苦集滅道的繪本導讀｜SutraZen</title>
+<meta name="description" content="四聖諦是苦、集、滅、道，說明苦的成因、止息與修行道路。透過生活例子、翻頁繪本及阿含經文對讀，認識知苦、斷集、證滅、修道。">
+<style>
+:root{color-scheme:light;--paper:#f7f3e9;--ink:#24352d;--muted:#4e6055;--forest:#234f41;--line:#d7dacc;--panel:#fffdf7;font-family:system-ui,-apple-system,"Noto Sans TC",sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);line-height:1.75}a{color:var(--forest);text-underline-offset:.22em}a:focus-visible{outline:3px solid #895927;outline-offset:4px}.wrap{width:min(100% - 40px,960px);margin-inline:auto}
+header{border-bottom:1px solid var(--line);background:var(--panel)}header .wrap{min-height:62px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font:700 1.25rem Georgia,serif;color:var(--forest)}header a{font-size:.9rem}
+main{padding-block:48px 56px}.eyebrow{font-weight:700;color:var(--forest);font-size:.9rem;letter-spacing:.12em;margin:0 0 8px}h1,h2,h3{line-height:1.35}h1{font-size:clamp(2.1rem,5vw,3.5rem);margin:0 0 20px;letter-spacing:-.035em}h2{font-size:clamp(1.45rem,3vw,2rem);margin:0 0 14px}h3{font-size:1.12rem;margin:0 0 8px}p{margin:0 0 14px}.lead{font-size:1.125rem;max-width:44em}.intro{max-width:46em}.jump{display:inline-block;margin-top:6px;padding:8px 16px;border-radius:8px;background:var(--forest);color:white;text-decoration:none}.jump:hover{background:#183b31}
+section{margin-top:40px;scroll-margin-top:20px}.truths{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.truths article{padding:18px 16px 14px;border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:10px;background:var(--panel)}.truths article p{font-size:.95rem;margin:0;color:var(--muted)}.truths article:nth-child(1){--accent:#b86d56}.truths article:nth-child(2){--accent:#a37437}.truths article:nth-child(3){--accent:#668575}.truths article:nth-child(4){--accent:#557489}.duty{display:block;font-size:.82rem;color:var(--muted);margin-top:6px}.example{border-left:3px solid #849c83;padding:8px 0 4px 18px;max-width:49em}.example p{margin:0}.example p+p{margin-top:14px}.video{width:min(100%,760px);aspect-ratio:16/9;background:#24352d;border:1px solid var(--line);border-radius:12px;overflow:hidden}.video iframe{display:block;width:100%;height:100%;border:0}.after{margin-top:10px}.refs{border-top:1px solid var(--line);padding-top:23px}.refs ul{padding-left:1.35em;margin:0}footer{padding:20px 0 26px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+@media(max-width:700px){.truths{grid-template-columns:repeat(2,minmax(0,1fr))}main{padding-top:32px}}@media(max-width:370px){.wrap{width:calc(100% - 28px)}.truths article{padding-inline:10px}}
+.source-entry{margin-top:16px;padding:clamp(16px,3vw,26px);background:var(--panel);border:1px solid var(--line);border-radius:10px}.reference-heading{margin:30px 0 0}.source-link{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px}.source-link span{color:var(--muted);font-size:.85rem}.source-entry details{margin-top:14px}.source-entry summary{cursor:pointer;color:var(--forest);font-weight:700;padding:8px 0}.source-entry blockquote{border-left:3px solid #a5b3a0;margin:8px 0 0;padding-left:clamp(12px,2vw,20px);overflow-wrap:anywhere}.source-entry blockquote p:last-child{margin-bottom:0}.source-entry blockquote[lang="pi"]{font-family:Georgia,serif}
+.edition-links{margin-bottom:12px}.translation-pair{margin:18px 0 0;padding-top:14px;border-top:1px solid var(--line)}.translation-pair h4{margin:0 0 10px}.translation-columns{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:16px}.edition-label{font-size:.85rem;font-weight:700;color:var(--muted);margin:0}.translation-columns blockquote{margin-top:4px}@media(max-width:640px){.translation-columns{grid-template-columns:minmax(0,1fr);gap:10px}}
+
+.book-preview { max-width: 760px; }
+.book-cover {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #3d3728;
+  color: #fff;
+  text-decoration: none;
+}
+.book-cover img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.book-cover-action {
+  position: absolute;
+  inset: auto 0 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: clamp(8px, 2vw, 18px);
+  background: linear-gradient(transparent, rgb(23 22 14 / 72%));
+}
+.book-cover-action > span {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  gap: .35em;
+  padding: 5px 18px;
+  border: 1px solid #e8d8b9;
+  border-radius: 999px;
+  background: #233d30;
+  font-weight: 700;
+}
+.book-cover:hover .book-cover-action > span { background: #142c22; }
+
+/* First sermon: Dharma wheel illustration; responsive on small screens. */
+.sermon-with-wheel { display: grid; grid-template-columns: minmax(0,1fr) 185px; gap: clamp(16px,3vw,30px); align-items: center; }
+.sermon-with-wheel .example { max-width: none; }
+.dharma-wheel-figure { margin: 0; text-align: center; }
+.dharma-wheel-figure img { display: block; width: 100%; max-width: 185px; height: auto; margin-inline: auto; }
+.dharma-wheel-figure figcaption { color: var(--muted); font-size: .86rem; line-height: 1.55; margin-top: 6px; }
+@media (max-width: 640px) { .sermon-with-wheel { grid-template-columns: minmax(0,1fr); } .dharma-wheel-figure { width: min(190px,100%); margin-inline: auto; } }
+
+</style>
+<style>
+/* Shared by all picture-book topic guides. Reading controls live in book/. */
+.guide-header {
+  margin: 0;
+  padding: 0;
+  border-bottom: 1px solid #d7dacc;
+  background: #fffdf7;
+  color: #234f41;
+  font-family: system-ui, -apple-system, "Noto Sans TC", sans-serif;
+}
+.guide-header .guide-header-inner {
+  box-sizing: border-box;
+  width: min(calc(100% - 40px), 960px);
+  min-height: 62px;
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.guide-header .guide-brand {
+  flex: none;
+  color: #234f41;
+  font: 700 20px/1.5 Georgia, serif;
+}
+.guide-header .guide-return {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-block: 8px;
+  box-sizing: border-box;
+  color: #234f41;
+  font: 400 14.4px/1.6 system-ui, -apple-system, "Noto Sans TC", sans-serif;
+  text-align: right;
+  text-decoration: underline;
+  text-underline-offset: .22em;
+}
+.guide-header .guide-return:focus-visible {
+  outline: 3px solid #895927;
+  outline-offset: 4px;
+}
+
+</style>
+<style>
+/* Common presentation for the four topic guides; book readers are separate. */
+.topic-guide { color:#24352d; background:#f7f3e9; font-family:system-ui,-apple-system,"Noto Sans TC",sans-serif; line-height:1.75; }
+.topic-guide .wrap, .topic-guide .guide-content { width:min(calc(100% - 40px),960px); margin-inline:auto; }
+.topic-guide main.guide-content { padding:48px 0 56px; }
+.topic-guide h1 { font-family:inherit; font-size:clamp(2.1rem,5vw,3.5rem); line-height:1.35; letter-spacing:-.035em; margin:0 0 20px; }
+.topic-guide h2 { font-family:inherit; font-size:clamp(1.35rem,3vw,1.8rem); line-height:1.35; margin:0 0 16px; }
+.topic-guide .eyebrow { font-weight:700; color:#234f41; font-size:.9rem; letter-spacing:.12em; margin:0 0 8px; }
+.topic-guide .lead { font-family:inherit; font-size:1.125rem; font-weight:400; line-height:1.75; max-width:44em; margin:0 0 1em; }
+.topic-guide .book-preview { max-width:760px; }
+.topic-guide .guide-video { margin-top:40px; padding:0; }
+.topic-guide .guide-video .video { width:min(100%,760px); aspect-ratio:16/9; background:#24352d; border:1px solid #d7dacc; border-radius:12px; overflow:hidden; }
+.topic-guide .guide-video iframe { display:block; width:100%; height:100%; border:0; }
+.topic-guide main#guide-view .wrap { width:100%; margin-inline:0; }
+.topic-guide main#guide-view .page-intro { padding:0; border:0; }
+.topic-guide main#guide-view > section { margin-top:40px; padding-block:0; }
+.topic-guide main#guide-view .book-preview { margin-inline:0; padding:0; }
+.topic-guide main#guide-view .intro h2 { font-size:clamp(1.35rem,3vw,1.8rem); }
+.topic-guide main#guide-view .section-heading { margin:0; }
+.topic-guide #sources-view { padding-top:0; }
+.topic-guide #sources-view .source-intro { margin:0; padding-top:23px; }
+@media(max-width:700px) { .topic-guide main.guide-content { padding-top:32px; } }
+@media(max-width:370px) { .topic-guide .wrap, .topic-guide .guide-content { width:calc(100% - 28px); } .topic-guide main#guide-view .wrap { width:100%; } }
+.topic-guide .source-entry, .topic-guide .sutra-card { margin-top:16px; padding:clamp(16px,3vw,26px); background:#fffdf7; border:1px solid #d7dacc; border-radius:10px; }
+.topic-guide .source-entry h3, .topic-guide .sutra-card h2 { font-family:inherit; font-size:1.12rem; line-height:1.35; margin:0 0 12px; }
+.topic-guide .book-preview > .intro { display:block; padding:0; margin:0 0 18px; border:0; font-size:1rem; line-height:1.75; }
+/* Source roles are distinct: original text, translation and annotated guide. */
+.topic-guide .source-meta { margin:4px 0 6px; color:#526159; font-size:.95rem; }
+.topic-guide .source-location { margin:0 0 16px; color:#526159; font-size:.9rem; overflow-wrap:anywhere; }
+.topic-guide .source-actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:20px; }
+.topic-guide .source-actions .source-button { box-sizing:border-box; flex:1 1 170px; display:inline-flex; align-items:center; justify-content:center; gap:9px; min-height:48px; padding:9px 16px; border:1px solid #c8cec5; border-radius:999px; background:#fffdf7; color:#24352d; font-size:1.05rem; font-weight:700; line-height:1.5; text-align:center; text-decoration:none; }
+.topic-guide .source-actions .source-button--annotation { color:#526159; }
+.topic-guide .source-actions .source-button:hover { background:#f0f2e9; border-color:#849c83; }
+.topic-guide .source-actions .source-button:focus-visible { outline:3px solid #895927; outline-offset:3px; }
+.topic-guide .source-button svg { flex:none; width:22px; height:22px; }
+.topic-guide .source-providers { margin-top:14px; color:#526159; font-size:.9rem; overflow-wrap:anywhere; }
+.topic-guide .source-providers p { margin:5px 0; }
+
+/* Scripture is visible on arrival, matching the common source-card layout. */
+.topic-guide .source-text { margin-top:14px; }
+.topic-guide .source-text-heading { font-size:1rem; color:#234f41; margin:0 0 10px; }
+.topic-guide .source-poem { white-space:pre-line; }
+
+</style>
+<style>
+/* Four Truths pilot: paired translations stay in one reading column. */
+.topic-guide .bilingual-reading {
+  min-width: 0;
+  margin-top: 22px;
+  border: 1px solid #c8cec5;
+  border-radius: 12px;
+  background: #fafbf5;
+  scroll-margin-top: 20px;
+}
+.topic-guide .bilingual-reading > summary {
+  margin: 0;
+  min-height: 48px;
+  padding: 12px 16px;
+  color: #234f41;
+  font-weight: 700;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+.topic-guide .bilingual-reading > summary::marker { color: #54715f; }
+.topic-guide .bilingual-reading > summary:hover { background: #f0f2e9; }
+.topic-guide .bilingual-reading > summary:focus-visible,
+.topic-guide .bilingual-toggle:focus-visible {
+  outline: 3px solid #895927;
+  outline-offset: 3px;
+}
+.topic-guide .bilingual-reading[open] > summary {
+  border-bottom: 1px solid #d7dacc;
+}
+.topic-guide .bilingual-reading-body {
+  min-width: 0;
+  padding: clamp(14px, 2.5vw, 22px);
+}
+.topic-guide .bilingual-heading h4 {
+  margin: 0 0 8px;
+  font-size: 1.12rem;
+  line-height: 1.5;
+  color: #234f41;
+}
+.topic-guide .bilingual-relation,
+.topic-guide .bilingual-attribution {
+  margin: 0 0 10px;
+  color: #526159;
+  font-size: .92rem;
+  overflow-wrap: anywhere;
+}
+.topic-guide .bilingual-heading a { overflow-wrap: anywhere; }
+.topic-guide .bilingual-english-title {
+  margin-bottom: 12px;
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.6;
+}
+.topic-guide .bilingual-note {
+  color: #526159;
+  font-size: .9rem;
+}
+.topic-guide .bilingual-license { font-size: .8rem; }
+.topic-guide .bilingual-toolbar {
+  display: flex;
+  justify-content: flex-end;
+  margin: 14px 0 18px;
+}
+.topic-guide .bilingual-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 108px;
+  min-height: 44px;
+  margin: 0;
+  padding: 8px 16px;
+  border: 1px solid #9dad9c;
+  border-radius: 999px;
+  background: #fffdf7;
+  color: #234f41;
+  font: 700 .96rem/1.5 system-ui, -apple-system, "Noto Sans TC", sans-serif;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.topic-guide .bilingual-toggle:hover { background: #edf2e9; }
+.topic-guide .bilingual-toggle[aria-pressed="false"] {
+  background: #234f41;
+  border-color: #234f41;
+  color: #fffdf7;
+}
+.topic-guide .bilingual-toggle[hidden],
+.topic-guide .bilingual-text [hidden] { display: none !important; }
+.topic-guide .bilingual-text {
+  min-width: 0;
+  max-width: 100%;
+  color: #24352d;
+}
+.topic-guide .bilingual-unit {
+  min-width: 0;
+  padding: 15px 0;
+  border-top: 1px solid #d7dacc;
+  scroll-margin-top: 20px;
+}
+.topic-guide .bilingual-unit:first-child { padding-top: 0; border-top: 0; }
+.topic-guide .bilingual-unit p {
+  max-width: 100%;
+  margin: 0;
+  overflow-wrap: anywhere;
+  white-space: pre-line;
+}
+.topic-guide .bilingual-unit .bilingual-en {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.08rem;
+  line-height: 1.8;
+}
+.topic-guide .bilingual-unit .bilingual-zh {
+  margin-top: 8px;
+  color: #526159;
+  line-height: 1.8;
+}
+.topic-guide .bilingual-colophon {
+  padding-top: 16px;
+  color: #526159;
+  font-size: .92rem;
+}
+@media (max-width: 480px) {
+  .topic-guide .bilingual-reading-body { padding-inline: 12px; }
+  .topic-guide .bilingual-reading > summary { padding-inline: 12px; }
+  .topic-guide .bilingual-unit .bilingual-en { font-size: 1.04rem; }
+}
+
+</style>
+
+
+<link rel="canonical" href="https://sutra-zen.github.io/four-truths/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SutraZen">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="四聖諦是什麼？苦集滅道的繪本導讀｜SutraZen">
+<meta property="og:description" content="四聖諦是苦、集、滅、道，說明苦的成因、止息與修行道路。透過生活例子、翻頁繪本及阿含經文對讀，認識知苦、斷集、證滅、修道。">
+<meta property="og:url" content="https://sutra-zen.github.io/four-truths/">
+<meta property="og:image" content="https://sutra-zen.github.io/four-truths/book/images/footprints.webp">
+<meta property="og:image:alt" content="四聖諦繪本插畫">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="四聖諦是什麼？苦集滅道的繪本導讀｜SutraZen">
+<meta name="twitter:description" content="四聖諦是苦、集、滅、道，說明苦的成因、止息與修行道路。透過生活例子、翻頁繪本及阿含經文對讀，認識知苦、斷集、證滅、修道。">
+<meta name="twitter:image" content="https://sutra-zen.github.io/four-truths/book/images/footprints.webp">
+<meta name="twitter:image:alt" content="四聖諦繪本插畫">
+<script type="application/ld+json" id="sutrazen-seo">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://sutra-zen.github.io/four-truths/#webpage","url":"https://sutra-zen.github.io/four-truths/","name":"四聖諦是什麼？苦集滅道的繪本導讀｜SutraZen","description":"四聖諦是苦、集、滅、道，說明苦的成因、止息與修行道路。透過生活例子、翻頁繪本及阿含經文對讀，認識知苦、斷集、證滅、修道。","inLanguage":"zh-Hant-TW","isPartOf":{"@id":"https://sutra-zen.github.io/#website"}}]}</script></head>
+<body class="topic-guide">
+<header class="guide-header"><div class="guide-header-inner"><span class="guide-brand">SutraZen</span><a class="guide-return" href="https://sutra-zen.github.io/">回三十七道品修道地圖</a></div></header>
+<main class="wrap guide-content">
+<p class="eyebrow">佛法繪本 · 主題導讀</p>
+<h1>四聖諦是什麼？</h1>
+<p class="lead"><strong>四聖諦是苦、集、滅、道。</strong>它們帶我們看清生命中難以滿足與安穩的經驗，理解苦如何生起、如何止息，以及通往止息的修行道路。</p>
+<section class="book-preview" aria-labelledby="book-preview-heading">
+<h2 id="book-preview-heading">翻頁繪本 · 四聖諦篇</h2>
+<p class="intro">跟著小貓一頁一頁讀，慢慢對照插圖、原字幕和經文。</p>
+<a class="book-cover" href="https://sutra-zen.github.io/four-truths/book/">
+  <img src="https://sutra-zen.github.io/four-truths/book/images/footprints.webp" alt="林間的小貓站在大象足印旁" decoding="async">
+  <span class="book-cover-action"><span>開始翻閱 <span aria-hidden="true">→</span></span></span>
+</a>
+</section>
+<section aria-labelledby="first-sermon">
+<h2 id="first-sermon">鹿野苑的故事｜佛陀初轉法輪</h2>
+<div class="sermon-with-wheel">
+<div class="example">
+<p>成道後，佛陀走到波羅奈的鹿野苑，去見五位曾和他一起修行的比丘。五人遠遠看見他，原本說好不去迎接。等佛陀走近，有人上前接過衣缽，有人為他備座，也有人端來洗腳的水。</p>
+<p>佛陀告訴他們，沉溺享樂與自我折磨的苦行，是修行中要避開的兩個極端。他所體悟的中道，就是八正道。接著，他說明苦、集、滅、道，以及如何實踐四聖諦。說法時，憍陳如生起法眼，明白凡是因緣生起的，都會止息。這場說法，後來稱為「初轉法輪」。</p>
+</div>
+<figure class="dharma-wheel-figure">
+  <img src="https://sutra-zen.github.io/four-truths/assets/dharma-wheel.svg" width="320" height="320" loading="lazy" decoding="async" alt="八輻法輪，象徵佛陀教導的八正道">
+  <figcaption>八輻法輪 · 象徵八正道</figcaption>
+</figure>
+</div>
+
+</section>
+<section aria-labelledby="four-truths">
+<h2 id="four-truths">苦、集、滅、道各是什麼？</h2>
+<div class="truths">
+<article><h3>苦諦<span class="duty">理解苦</span></h3><p>看清生老病死、與所愛分離、求而不得等經驗中的苦。</p></article>
+<article><h3>集諦<span class="duty">看見苦的成因</span></h3><p>集諦指出，渴愛會使苦生起。例如，越執著於「事情一定要如願」，結果不如預期時，就越容易感到苦。</p></article>
+<article><h3>滅諦<span class="duty">體證苦的止息</span></h3><p>當渴愛止息、放下執取，苦也能止息。</p></article>
+<article><h3>道諦<span class="duty">修習道路</span></h3><p>修習八正道，從正見、正語到正念、正定，逐步走向苦的止息。</p></article>
+</div>
+</section>
+<section aria-labelledby="example">
+<h2 id="example">用一件生活小事理解</h2>
+<div class="example"><p>等一則重要訊息時，反覆看手機讓自己越來越焦躁。先察覺焦躁，再看見心裡「對方現在就得回覆」的期待。當這個期待鬆開，焦躁也可能減輕。這時可以練習正念，覺察想再看一次的衝動，再決定下一步。這個例子示範如何從日常辨認苦與苦因。</p></div>
+</section>
+<section id="video" class="guide-video" aria-labelledby="video-heading"><h2 id="video-heading">療癒系佛法繪本 · 四聖諦篇</h2><div class="video"><iframe title="療癒系佛法繪本－四聖諦篇" src="https://www.youtube.com/embed/YuZCfbmhla0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div></section>
+<section class="refs" id="sources" aria-labelledby="source-heading">
+<h2 id="source-heading">閱讀原經｜經典出處與原文對讀</h2>
+<article class="source-entry" id="ea25-1">
+<p class="eyebrow">繪本主體 · 全文</p>
+<h3>《增壹阿含經》卷第十七〈四諦品第二十五〉第一經</h3><p class="source-meta">北傳漢譯</p><p class="source-location">大正藏 T125，第 631 頁 a 欄第 7 行起</p>
+<p>經中以「苦、苦習、苦盡、苦出要」表達四諦，對應本頁的「苦、集、滅、道」。</p>
+<div class="source-actions"><a class="source-button source-button--original" href="https://cbetaonline.dila.edu.tw/zh/T0125_017" target="_blank" rel="noopener noreferrer" aria-label="漢譯經文：《增壹阿含經》卷第十七〈四諦品第二十五〉第一經"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 5c-3-2-6-2-9-1v15c3-1 6-1 9 1 3-2 6-2 9-1V4c-3-1-6-1-9 1Z"/><path d="M12 5v15"/></svg><span>漢譯經文</span></a><a class="source-button source-button--annotation" href="https://buddhaspace.org/agama1/25.html" target="_blank" rel="noopener noreferrer" aria-label="註解導讀：《增壹阿含經》卷第十七〈四諦品第二十五〉第一經"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="5" y="3" width="15" height="18" rx="3"/><path d="M2 7h6M2 12h6M2 17h6M11 8h5M11 12h5"/></svg><span>註解導讀</span></a><a class="source-button source-button--bilingual" href="#bilingual-sn56-21" data-bilingual-open aria-label="南傳中英對照：SN 56.21"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 5c-3-2-6-2-9-1v15c3-1 6-1 9 1 3-2 6-2 9-1V4c-3-1-6-1-9 1Z"/><path d="M12 5v15"/></svg><span>南傳中英對照</span></a></div><div class="source-providers"><p>漢譯經文：CBETA 大正藏版</p><p>註解導讀：台大獅子吼佛學專站</p></div>
+<div class="source-text"><h4 class="source-text-heading">《增壹阿含經》原文</h4>
+<blockquote>
+<p>聞如是：一時，佛在舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「當修行四諦之法。云何為四？所謂初苦諦，義不可盡，義不可窮，說法無盡。第二者苦習諦，義不可盡，義不可窮，說法無盡。第三者苦盡諦，義不可盡，義不可窮，說法無盡。第四者苦出要諦，義不可盡，義不可窮，說法無盡。</p>
+<p>「彼云何名為苦諦？所謂苦諦者，生苦、老苦、病苦、死苦、憂悲惱苦、怨憎會苦、恩愛別離苦、所欲不得苦，取要言之，五盛陰苦，是謂名為苦諦。</p>
+<p>「彼云何名為苦習諦？所謂習諦者，愛與欲相應，心恒染著，是謂名為苦習諦。</p>
+<p>「彼云何名為苦盡諦？所謂盡諦者，欲愛永盡無餘，不復更造，是謂名為苦盡諦。</p>
+<p>「彼云何名為苦出要諦？所謂苦出要諦者，謂賢聖八品道，所謂正見、正治、正語、正行、正命、正方便、正念、正三昧，是謂名為苦出要諦。</p>
+<p>「如是，比丘！有此四諦，實有不虛，世尊之所說，故名為諦。諸有眾生，二足、三足、四足，欲者、色者、無色者，有想、無想者，如來最上。然成此四諦，故名為四諦。是謂，比丘！有此四諦。然不覺知，長處生死，輪轉五道。我今以得此四諦，從此岸至彼岸，成就此義，斷生死根本，更不復受有，如實知之。」</p>
+<p>爾時，世尊便說此偈：</p>
+<p>「今有四諦法，如實而不知，<br>輪轉生死中，終不有解脫。<br>如今有四諦，以覺以曉了，<br>以斷生死根，更亦不受有。</p>
+<p>「若有四部之眾，不得此諦，不覺不知，便隨五道。是故，諸比丘！當作方便，成此四諦。如是，諸比丘！當作是學。」爾時，諸比丘聞佛所說，歡喜奉行。</p>
+</blockquote>
+</div>
+
+<details class="bilingual-reading" id="bilingual-sn56-21" data-sutta="sn56.21">
+<summary>南傳中英對照 · SN 56.21</summary>
+<div class="bilingual-reading-body">
+<div class="bilingual-heading">
+<h4 id="bilingual-sn56-21-title">SN 56.21〈拘利村經第一〉</h4>
+<p class="bilingual-relation">對應《增壹阿含經》25.1 的南傳平行經。</p>
+<!-- BILINGUAL-METADATA:sn56.21:START -->
+<p class="bilingual-english-title" lang="en">At the Village of Koṭi (1st)</p>
+<p class="bilingual-attribution">英文：<a href="https://suttacentral.net/sn56.21/en/sujato" target="_blank" rel="noopener noreferrer" lang="en">Bhikkhu Sujato · SuttaCentral</a><br>中文：<a href="https://suttacentral.net/sn56.21/zh/zhuang" target="_blank" rel="noopener noreferrer">莊春江譯 · SuttaCentral 收錄</a></p>
+<p class="bilingual-attribution bilingual-license">英文：<a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">CC0</a>；中文：<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant" target="_blank" rel="noopener noreferrer">CC 姓名標示－非商業性－相同方式分享 4.0</a>。<a href="#preview-license">來源與授權</a></p>
+<p class="bilingual-note">英文在上、中文在下，依經義段落對照；兩譯本的分句、重複與省略各自保留。</p>
+<!-- BILINGUAL-METADATA:sn56.21:END -->
+</div>
+<div class="bilingual-toolbar">
+<button type="button" class="bilingual-toggle" data-bilingual-toggle aria-label="中文對照" aria-pressed="true" aria-controls="bilingual-text-sn56-21" hidden><span class="bilingual-toggle-label" aria-hidden="true">隱藏中文</span></button>
+</div>
+<div class="bilingual-text" id="bilingual-text-sn56-21" role="region" aria-labelledby="bilingual-sn56-21-title">
+<!-- BILINGUAL-CONTENT:sn56.21:START -->
+<div class="bilingual-unit" id="sn56.21-u001">
+<p class="bilingual-en" lang="en">At one time the Buddha was staying in the land of the Vajjis at the village of Koṭi.</p>
+<p class="bilingual-zh" lang="zh-Hant">有一次，世尊住在跋耆族人的拘利村。</p>
+</div>
+<div class="bilingual-unit" id="sn56.21-u002">
+<p class="bilingual-en" lang="en">There the Buddha addressed the mendicants:</p>
+<p class="bilingual-zh" lang="zh-Hant">在那裡，世尊召喚比丘們：</p>
+</div>
+<div class="bilingual-unit" id="sn56.21-u003">
+<p class="bilingual-en" lang="en">“Mendicants, due to not understanding and not penetrating four noble truths, both you and I have wandered and transmigrated for such a very long time. What four? The noble truths of suffering, the origin of suffering, the cessation of suffering, and the practice that leads to the cessation of suffering.</p>
+<p class="bilingual-zh" lang="zh-Hant">「比丘們！因為對四聖諦的不隨覺、不通達，這樣，我與你們就流轉過這長途的輪迴，哪四個呢？比丘們！因為對苦聖諦的不隨覺、不通達，這樣，我與你們就流轉過這長途的輪迴；因為對苦集聖諦……（中略）因為對苦滅聖諦……（中略）因為對導向苦滅道跡聖諦的不隨覺、不通達，這樣，我與你們就流轉過這長途的輪迴。</p>
+</div>
+<div class="bilingual-unit" id="sn56.21-u004">
+<p class="bilingual-en" lang="en">These noble truths of suffering, origin, cessation, and the path have been understood and comprehended. Craving for continued existence has been cut off; the leash to existence is ended; now there’ll be no more future lives.”</p>
+<p class="bilingual-zh" lang="zh-Hant">比丘們！這苦聖諦已隨覺、已通達，苦集聖諦已隨覺、已通達，苦滅聖諦已隨覺、已通達，導向苦滅道跡聖諦已隨覺、已通達，有的渴愛已被切斷，有之管道已盡，現在不再有再生。」</p>
+</div>
+<div class="bilingual-unit" id="sn56.21-u005">
+<p class="bilingual-en" lang="en">That is what the Buddha said. Then the Holy One, the Teacher, went on to say:</p>
+<p class="bilingual-zh" lang="zh-Hant">這就是世尊所說，說了這個後，善逝、大師又更進一步這麼說：</p>
+</div>
+<div class="bilingual-unit" id="sn56.21-u006">
+<p class="bilingual-en" lang="en">“Because of not truly seeing
+the four noble truths,
+we have transmigrated for a long time
+from one rebirth to the next.</p>
+<p class="bilingual-zh" lang="zh-Hant">「由於不如實見四聖諦，
+
+就在種種出生中長途輪迴。</p>
+</div>
+<div class="bilingual-unit" id="sn56.21-u007">
+<p class="bilingual-en" lang="en">But now that these truths have been seen,
+the leash to existence is eradicated.
+The root of suffering is cut off,
+now there’ll be no more future lives.”</p>
+<p class="bilingual-zh" lang="zh-Hant">那些［真理］已被看見，有之管道已被根絕，
+
+苦的根已被切斷，現在不再有再生。」</p>
+</div>
+<!-- BILINGUAL-CONTENT:sn56.21:END -->
+</div>
+</div>
+</details>
+</article>
+<h3 class="reference-heading">其餘參考 · 原文節錄</h3>
+<article class="source-entry" id="ma30">
+<h3>《中阿含經》第 30 經〈象跡喻經〉</h3><p class="source-meta">北傳漢譯</p><p class="source-location">大正藏 T26，第 464 頁 b 欄第 17 行起</p>
+<p>從象跡譬喻理解四聖諦如何總攝善法。</p>
+<div class="source-actions"><a class="source-button source-button--original" href="https://suttacentral.net/ma30/lzh/taisho" target="_blank" rel="noopener noreferrer" aria-label="漢譯經文：《中阿含經》第 30 經〈象跡喻經〉"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 5c-3-2-6-2-9-1v15c3-1 6-1 9 1 3-2 6-2 9-1V4c-3-1-6-1-9 1Z"/><path d="M12 5v15"/></svg><span>漢譯經文</span></a><a class="source-button source-button--annotation" href="https://buddhaspace.org/agama2/7.html#%E4%B8%89%E3%80%87_%E4%B8%AD%E9%98%BF%E5%90%AB%E8%88%8D%E6%A2%A8%E5%AD%90%E7%9B%B8%E6%87%89%E5%93%81%E8%B1%A1%E8%B7%A1%E5%96%BB%E7%B6%93%E7%AC%AC%E5%8D%81_%E5%88%9D%E4%B8%80%E6%97%A5%E8%AA%A6" target="_blank" rel="noopener noreferrer" aria-label="註解導讀：《中阿含經》第 30 經〈象跡喻經〉"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="5" y="3" width="15" height="18" rx="3"/><path d="M2 7h6M2 12h6M2 17h6M11 8h5M11 12h5"/></svg><span>註解導讀</span></a><a class="source-button source-button--bilingual" href="#bilingual-mn28" data-bilingual-open aria-label="南傳中英對照：MN 28"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 5c-3-2-6-2-9-1v15c3-1 6-1 9 1 3-2 6-2 9-1V4c-3-1-6-1-9 1Z"/><path d="M12 5v15"/></svg><span>南傳中英對照</span></a></div><div class="source-providers"><p>漢譯經文：SuttaCentral 大正藏版</p><p>註解導讀：台大獅子吼佛學專站</p></div>
+<blockquote><p>諸賢！若有無量善法，彼一切法皆四聖諦所攝，來入四聖諦中，謂四聖諦於一切法最為第一。所以者何？攝受一切眾善法故。諸賢！猶如諸畜之跡，象跡為第一。所以者何？彼象跡者最廣大故。</p></blockquote>
+
+<details class="bilingual-reading" id="bilingual-mn28" data-sutta="mn28">
+<summary>南傳中英對照 · MN 28</summary>
+<div class="bilingual-reading-body">
+<div class="bilingual-heading">
+<h4 id="bilingual-mn28-title">MN 28〈象足跡譬喻大經〉</h4>
+<p class="bilingual-relation">對應《中阿含經》第30經〈象跡喻經〉的南傳平行經。</p>
+<!-- BILINGUAL-METADATA:mn28:START -->
+<p class="bilingual-english-title" lang="en">The Longer Simile of the Elephant’s Footprint</p>
+<p class="bilingual-attribution">英文：<a href="https://suttacentral.net/mn28/en/sujato" target="_blank" rel="noopener noreferrer" lang="en">Bhikkhu Sujato · SuttaCentral</a><br>中文：<a href="https://suttacentral.net/mn28/zh/zhuang" target="_blank" rel="noopener noreferrer">莊春江譯 · SuttaCentral 收錄</a></p>
+<p class="bilingual-attribution bilingual-license">英文：<a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">CC0</a>；中文：<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant" target="_blank" rel="noopener noreferrer">CC 姓名標示－非商業性－相同方式分享 4.0</a>。<a href="#preview-license">來源與授權</a></p>
+<p class="bilingual-note">英文在上、中文在下，依經義段落對照；兩譯本的分句、重複與省略各自保留。</p>
+<!-- BILINGUAL-METADATA:mn28:END -->
+</div>
+<div class="bilingual-toolbar">
+<button type="button" class="bilingual-toggle" data-bilingual-toggle aria-label="中文對照" aria-pressed="true" aria-controls="bilingual-text-mn28" hidden><span class="bilingual-toggle-label" aria-hidden="true">隱藏中文</span></button>
+</div>
+<div class="bilingual-text" id="bilingual-text-mn28" role="region" aria-labelledby="bilingual-mn28-title">
+<!-- BILINGUAL-CONTENT:mn28:START -->
+<div class="bilingual-unit" id="mn28-u001">
+<p class="bilingual-en" lang="en">So I have heard.</p>
+<p class="bilingual-zh" lang="zh-Hant">我聽到這樣：</p>
+</div>
+<div class="bilingual-unit" id="mn28-u002">
+<p class="bilingual-en" lang="en">At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery.</p>
+<p class="bilingual-zh" lang="zh-Hant">有一次，世尊住在舍衛城祇樹林給孤獨園。</p>
+</div>
+<div class="bilingual-unit" id="mn28-u003">
+<p class="bilingual-en" lang="en">There Sāriputta addressed the mendicants,</p>
+<p class="bilingual-zh" lang="zh-Hant">在那裡，尊者舍利弗召喚比丘們：</p>
+</div>
+<div class="bilingual-unit" id="mn28-u004">
+<p class="bilingual-en" lang="en">“Reverends, mendicants!”</p>
+<p class="bilingual-zh" lang="zh-Hant">「比丘學友們！」</p>
+</div>
+<div class="bilingual-unit" id="mn28-u005">
+<p class="bilingual-en" lang="en">“Reverend,” they replied.</p>
+<p class="bilingual-zh" lang="zh-Hant">「學友！」那些比丘回答尊者舍利弗。</p>
+</div>
+<div class="bilingual-unit" id="mn28-u006">
+<p class="bilingual-en" lang="en">Sāriputta said this:</p>
+<p class="bilingual-zh" lang="zh-Hant">尊者舍利弗這麼說：</p>
+</div>
+<div class="bilingual-unit" id="mn28-u007">
+<p class="bilingual-en" lang="en">“The footprints of all creatures that walk can fit inside an elephant’s footprint, so an elephant’s footprint is said to be the biggest of them all. In the same way, all skillful qualities are included in the four noble truths. What four? The noble truths of suffering, the origin of suffering, the cessation of suffering, and the practice that leads to the cessation of suffering.</p>
+<p class="bilingual-zh" lang="zh-Hant">「學友們！猶如凡任何叢林生物的足跡種類，一切都包含在那些象的足跡中，象的足跡被說為其中之第一，即：以其之大。同樣的，比丘們！凡任何善法，一切都攝入那四聖諦中，哪四個中呢？苦聖諦中、苦集聖諦中、苦滅聖諦中、導向苦滅道跡聖諦中。</p>
+</div>
+<div class="bilingual-unit" id="mn28-u008">
+<p class="bilingual-en" lang="en">And what is the noble truth of suffering? Rebirth is suffering; old age is suffering; death is suffering; sorrow, lamentation, pain, sadness, and distress are suffering; not getting what you wish for is suffering. In brief, the five grasping aggregates are suffering.</p>
+<p class="bilingual-zh" lang="zh-Hant">學友們！什麼是苦聖諦？生是苦，老也是苦，死也是苦，愁、悲、苦、憂、絕望也是苦，所求不得也是苦，總括之，五取蘊是苦。</p>
+</div>
+<div class="bilingual-unit" id="mn28-u009">
+<p class="bilingual-en" lang="en">And what are the five grasping aggregates? They are as follows: the grasping aggregates of form, feeling, perception, choices, and consciousness.</p>
+<p class="bilingual-zh" lang="zh-Hant">學友們！什麼是五取蘊？即色取蘊、受取蘊、想取蘊、行取蘊、識取蘊。</p>
+</div>
+<div class="bilingual-unit" id="mn28-u010">
+<p class="bilingual-en" lang="en">And what is the grasping aggregate of form? The four principal states, and form derived from the four principal states.</p>
+<p class="bilingual-zh" lang="zh-Hant">學友們！什麼是色取蘊？四大與四大之所造色。</p>
+</div>
+<div class="bilingual-unit" id="mn28-u011">
+<p class="bilingual-en" lang="en">And what are the four principal states? The elements of earth, water, fire, and air.</p>
+<p class="bilingual-zh" lang="zh-Hant">學友們！什麼是四大？地界、水界、火界、風界。</p>
+</div>
+<div class="bilingual-unit" id="mn28-u012">
+<p class="bilingual-en" lang="en">And what is the earth element? The earth element may be interior or exterior. And what is the interior earth element? Anything internal, personal, that’s hard, solid, and appropriated. This includes: head hair, body hair, nails, teeth, skin, flesh, sinews, bones, bone marrow, kidneys, heart, liver, diaphragm, spleen, lungs, intestines, mesentery, undigested food, feces; or anything else internal, personal, that’s hard, solid, and appropriated. This is called the interior earth element. The interior earth element and the exterior earth element are just the earth element. This should be truly seen with right understanding like this: ‘This is not mine, I am not this, this is not my self.’ When you truly see with right understanding, you grow disillusioned with the earth element, detaching the mind from the earth element.</p>
+<p class="bilingual-zh" lang="zh-Hant">學友們！什麼是地界？地界會有自身內的，會有外部的。學友們！什麼是自身內的地界？凡自身內、各自的、粗硬的、凝固的、執取的，即：頭髮、體毛、指甲、牙齒、皮膚、肌肉、筋腱、骨骼、骨髓、腎臟、心臟、肝臟、肋膜、脾臟、肺臟、腸子、腸間膜、胃、糞便，或凡任何其它自身內、各自的、粗硬的、凝固的、執取的，學友們！這被稱為自身內的地界。又，凡自身內的地界、外部的地界，都只是地界，它應該以正確之慧被這樣如實看作：『這不是我的，我不是這個，這不是我的真我。』以正確之慧這樣如實看它後，他在地界上厭，他使心在地界上離染。</p>
+</div>
+<div class="bilingual-unit" id="mn28-u013">
+<p class="bilingual-en" lang="en">There comes a time when the exterior water element flares up. At that time the exterior earth element vanishes. So for all its great age, the earth element will be revealed as impermanent, liable to end, vanish, and perish. What then of this ephemeral body appropriated by craving? Rather than ‘I’ or ‘mine’ or ‘I am’, they consider it to be none of these things.</p>
+<p class="bilingual-zh" lang="zh-Hant">學友們！有時，外部的水界發怒，那時，外部的地界消失。學友們！即使像這麼大的外部地界，無常性將被了知；滅盡法的狀態將被了知；消散法的狀態將被了知；變易法的狀態將被了知，何況這只被渴愛執取，存續一下子的身體呢？『我』、『我的』、『我是』是不會存在的。</p>
+</div>
+<div class="bilingual-unit" id="mn28-u014">
+<p class="bilingual-en" lang="en">If others abuse, attack, harass, and trouble that mendicant, they understand: ‘This painful feeling born of ear contact has arisen in me. That’s dependent, not independent. Dependent on what? Dependent on contact.’ They see that contact, feeling, perception, choices, and consciousness are impermanent. Based on that element alone, their mind leaps forth, gains confidence, settles down, and becomes decided.</p>
+<p class="bilingual-zh" lang="zh-Hant">學友們！如果其他人辱罵、誹謗、傷害、騷擾那位比丘，他這麼了知：『我的這耳觸所生苦受已生起，它是有緣的，非無緣的，緣什麼呢？緣觸。』他看見：『觸是無常的。』他看見：『受是無常的。』他看見：『想是無常的。』他看見：『行是無常的。』他看見：『識是無常的。』就以界為所緣，他的心躍入、明淨、住立、勝解。</p>
+</div>
+<div class="bilingual-unit" id="mn28-u015">
+<p class="bilingual-en" lang="en">Others might treat that mendicant with disliking, loathing, and detestation, striking them with fists, stones, sticks, and swords. They understand: ‘This body is such that fists, stones, sticks, and swords strike it. But the Buddha has said in the Advice on the Simile of the Saw: “Even if low-down bandits were to sever you limb from limb with a two-handed saw, anyone who had a malevolent thought on that account would not be following my instructions.” My energy shall be roused up and unflagging, my mindfulness established and lucid, my body tranquil and undisturbed, and my mind immersed and unified in samādhi. Gladly now, let fists, stones, sticks, and swords strike this body! For this is how the instructions of the Buddhas are followed.’</p>
+<p class="bilingual-zh" lang="zh-Hant">學友們！如果其他人以非令人想要、不可愛、不合意地對待那位比丘：以拳觸、以土塊觸、以棍棒觸、以刀觸，他這麼了知：『這個身體有這樣的性質：拳觸、土塊觸、棍棒觸、刀觸來到身體上。又，這鋸子譬喻說為世尊所說：「比丘們！即使盜賊、調查員以兩邊都有木把的鋸子［將你］一個肢體、一個肢體地切開，在那裡會使心惹惱，那樣也非我的教導。」但我的活力已被激發而不退，念已現前而不忘失，身已寧靜而無激情，心已入定而一境，現在，寧願讓拳觸、土塊觸、棍棒觸、刀觸來到身體上，因為，這正是佛陀的教導被執行。』</p>
+</div>
+<div class="bilingual-unit" id="mn28-u016">
+<p class="bilingual-en" lang="en">While recollecting the Buddha, the teaching, and the Saṅgha in this way, equanimity based on the skillful may not become stabilized in them. In that case they stir up a sense of urgency: ‘It’s my loss, my misfortune, that while recollecting the Buddha, the teaching, and the Saṅgha in this way, equanimity based on the skillful does not become stabilized in me.’ They’re like a daughter-in-law who stirs up a sense of urgency when they see their father-in-law. But if, while recollecting the Buddha, the teaching, and the Saṅgha in this way, equanimity based on the skillful does become stabilized in them, they’re happy with that. At this point, much has been done by that mendicant.</p>
+<p class="bilingual-zh" lang="zh-Hant">學友們！當那位比丘這麼回憶佛、這麼回憶法、這麼回憶僧團時，如果他善所依止的平靜不確立，他因為那樣而驚怖、來到畏懼：『這確實是我的損失，確實不是我的獲得；確實是我的惡獲得，確實不是我的好獲得：當我這麼回憶佛、這麼回憶法、這麼回憶僧團時，善所依止的平靜不確立。』學友們！猶如媳婦看見公公後，驚怖、來到畏懼。同樣的，學友們！當那位比丘這麼回憶佛、這麼回憶法、這麼回憶僧團時，如果他善所依止的平靜不確立，他因為那樣而驚怖、來到畏懼：『這確實是我的損失，確實不是我的獲得；確實是我的惡獲得，確實不是我的好獲得：當我這麼回憶佛、這麼回憶法、這麼回憶僧團時，善依止的平靜不確立。』當那位比丘這麼回憶佛、這麼回憶法、這麼回憶僧團時，如果他善依止的平靜確立，他因為那樣而是悅意的。學友們！在這裡，那位比丘確實做了很多。</p>
+</div>
+<div class="bilingual-unit" id="mn28-u017">
+<p class="bilingual-en" lang="en">And what is the water element? The water element may be interior or exterior. And what is the interior water element? Anything internal, personal, that’s water, watery, and appropriated. This includes: bile, phlegm, pus, blood, sweat, fat, tears, grease, saliva, snot, synovial fluid, urine; or anything else internal, personal, that’s water, watery, and appropriated. This is called the interior water element. The interior water element and the exterior water element are just the water element. This should be truly seen with right understanding like this: ‘This is not mine, I am not this, this is not my self.’ When you truly see with right understanding, you grow disillusioned with the water element, detaching the mind from the water element.</p>
+<p class="bilingual-zh" lang="zh-Hant">學友們！什麼是水界？水界會有自身內的，會有外部的。學友們！什麼是自身內的水界？凡自身內、各自的，是水、與水有關的、執取的，即：膽汁、痰、膿、血、汗、脂肪、眼淚、油脂、唾液、鼻涕、關節液、尿，或凡任何其它自身內、各自的，是水、與水有關的、執取的，學友們！這被稱為自身內的水界。又，凡自身內的水界、外部的水界，都只是水界，它應該以正確之慧被這樣如實看作：『這不是我的，我不是這個，這不是我的真我。』以正確之慧這樣如實看它後，他在水界上厭，他使心在水界上離染。</p>
+</div>
+<div class="bilingual-unit" id="mn28-u018">
+<p class="bilingual-en" lang="en">There comes a time when the exterior water element flares up. It sweeps away villages, towns, cities, countries, and regions. There comes a time when the water in the ocean sinks down a hundred leagues, or two, three, four, five, six, up to seven hundred leagues. There comes a time when the water in the ocean stands just seven palm trees deep, or six, five, four, three, two, or even just one palm tree deep. There comes a time when the water in the ocean stands just seven fathoms deep, or six, five, four, three, two, or even just one fathom deep. There comes a time when the water in the ocean stands just half a fathom deep, or waist deep, or knee deep, or even just ankle deep. There comes a time when there’s not even enough water left in the great ocean to wet the tip of the toe. So for all its great age, the water element will be revealed as impermanent, liable to end, vanish, and perish. What then of this ephemeral body appropriated by craving? Rather than ‘I’ or ‘mine’ or ‘I am’, they consider it to be none of these things. … If, while recollecting the Buddha, the teaching, and the Saṅgha in this way, equanimity based on the skillful does become stabilized in them, they’re happy with that. At this point, much has been done by that mendicant.</p>
+<p class="bilingual-zh" lang="zh-Hant">學友們！有時，外部的水界發怒，它沖走村落、城鎮、城市、地方、國土，學友們！有時，大海裡一百由旬的水下沈了，二百由旬的水下沈了，三百由旬的水下沈了，四百由旬的水下沈了，五百由旬的水下沈了，六百由旬的水下沈了，七百由旬的水下沈了，學友們！有時，大海裡的水立於七棵棕櫚樹的高度、六棵棕櫚樹的高度、五棵棕櫚樹的高度、四棵棕櫚樹的高度、三棵棕櫚樹的高度、二棵棕櫚樹的高度，大海裡的水立於一棵棕櫚樹的高度，學友們！有時，大海裡的水立於七人高的高度、六人高的高度、五人高的高度、四人高的高度、三人高的高度、二人高的高度、一人高的高度，學友們！有時，大海裡的水立於半人高的高度、腰部高的高度、膝部高的高度、立於腳踝高的高度，學友們！有時，大海裡的水沒有潤濕手指節高的高度。學友們！即使像這麼大的外部水界，無常性將被了知；滅盡法的狀態將被了知；消散法的狀態將被了知；變易法的狀態將被了知，何況這只被渴愛執取，存續一下子的身體呢？『我』、『我的』、『我是』是不會存在的。……（中略）當那位比丘這麼回憶佛、這麼回憶法、這麼回憶僧團時，如果他善所依止的平靜確立，他因為那樣而是悅意的。學友們！在這裡，那位比丘確實做了很多。</p>
+</div>
+<div class="bilingual-unit" id="mn28-u019">
+<p class="bilingual-en" lang="en">And what is the fire element? The fire element may be interior or exterior. And what is the interior fire element? Anything internal, pertaining to an individual that’s fire, fiery, and appropriated. This includes: that which warms, that which ages, that which heats you up when feverish, that which properly digests food and drink; or anything else internal, personal, that’s fire, fiery, and appropriated. This is called the interior fire element. The interior fire element and the exterior fire element are just the fire element. This should be truly seen with right understanding like this: ‘This is not mine, I am not this, this is not my self.’ When you truly see with right understanding, you grow disillusioned with the fire element, detaching the mind from the fire element.</p>
+<p class="bilingual-zh" lang="zh-Hant">學友們！什麼是火界？火界會有自身內的，會有外部的。學友們！什麼是自身內的火界？凡自身內、各自的，是火、與火有關的、執取的，即：依其而被弄熱、被消化、被遍燒，依其而吃的、喝的、嚼的、嘗的走到完全消化，或凡任何其它自身內、各自的，是火、與火有關的、執取的，學友們！這被稱為自身內的火界。又，凡自身內的火界、外部的火界，都只是火界，它應該以正確之慧被這樣如實看作：『這不是我的，我不是這個，這不是我的真我。』以正確之慧這樣如實看它後，他在火界上厭，他使心在火界上離染。</p>
+</div>
+<div class="bilingual-unit" id="mn28-u020">
+<p class="bilingual-en" lang="en">There comes a time when the exterior fire element flares up. It burns up villages, towns, cities, countries, and regions until it reaches a green field, a roadside, a cliff’s edge, a body of water, or cleared parkland, where it’s extinguished due to not being fed. There comes a time when they go looking for a fire, taking just a chicken feather or a scrap of sinew as kindling. So for all its great age, the fire element will be revealed as impermanent, liable to end, vanish, and perish. What then of this ephemeral body appropriated by craving? Rather than ‘I’ or ‘mine’ or ‘I am’, they consider it to be none of these things. … If, while recollecting the Buddha, the teaching, and the Saṅgha in this way, equanimity based on the skillful does become stabilized in them, they’re happy with that. At this point, much has been done by that mendicant.</p>
+<p class="bilingual-zh" lang="zh-Hant">學友們！有時，外部的火界發怒，它燒掉村落、城鎮、城市、地方、國土，它來到那青草、岩石、水、令人愉快的平坦大地後，無燃料而被熄滅。學友們！有時，他們竟以雞毛、腱片求火。即使像這麼大的外部火界，無常性將被了知；滅盡法的狀態將被了知；消散法的狀態將被了知；變易法的狀態將被了知，何況這只被渴愛執取，存續一下子的身體呢？『我』、『我的』、『我是』是不會存在的。……（中略）當那位比丘這麼回憶佛、這麼回憶法、這麼回憶僧團時，如果他善依止的平靜確立，他因為那樣而是悅意的。學友們！在這裡，那位比丘確實做了很多。</p>
+</div>
+<div class="bilingual-unit" id="mn28-u021">
+<p class="bilingual-en" lang="en">And what is the air element? The air element may be interior or exterior. And what is the interior air element? Anything internal, personal, that’s air, airy, and appropriated. This includes: winds that go up or down, winds in the belly or the bowels, winds that flow through the limbs, in-breaths and out-breaths; or anything else internal, personal, that’s air, airy, and appropriated. This is called the interior air element. The interior air element and the exterior air element are just the air element. This should be truly seen with right understanding like this: ‘This is not mine, I am not this, this is not my self.’ When you truly see with right understanding, you grow disillusioned with the air element, detaching the mind from the air element.</p>
+<p class="bilingual-zh" lang="zh-Hant">學友們！什麼是風界？風界會有自身內的，會有外部的。學友們！什麼是自身內的風界？凡自身內、各自的，是風、與風有關的、執取的，即：上行風、下行風、腹部中的風、腹腔中的風、隨行於四肢中的風、呼吸等，或凡任何其它自身內、各自的，是風、與風有關的、執取的，學友們！這被稱為自身內的風界。又，凡自身內的風界、外部的風界，都只是風界，它應該以正確之慧被這樣如實看作：『這不是我的，我不是這個，這不是我的真我。』以正確之慧這樣如實看它後，他在風界上厭，他使心在風界上離染。</p>
+</div>
+<div class="bilingual-unit" id="mn28-u022">
+<p class="bilingual-en" lang="en">There comes a time when the exterior air element flares up. It sweeps away villages, towns, cities, countries, and regions. There comes a time, in the last month of summer, when they look for wind by using a palm-leaf or fan, and even the grasses in the drip-fringe of a thatch roof don’t stir. So for all its great age, the air element will be revealed as impermanent, liable to end, vanish, and perish. What then of this ephemeral body appropriated by craving? Rather than ‘I’ or ‘mine’ or ‘I am’, they consider it to be none of these things.</p>
+<p class="bilingual-zh" lang="zh-Hant">學友們！有時，外部的風界發怒，它吹走村落、城鎮、城市、地方、國土。學友們！有時，他們在夏季的最後一個月以棕櫚葉、扇子遍求風，連茅草也不動。即使像這麼大的外部風界，無常性將被了知；滅盡法的狀態將被了知；消散法的狀態將被了知；變易法的狀態將被了知，何況這只被渴愛執取，存續一下子的身體呢？『我』、『我的』、『我是』是不會存在的。</p>
+</div>
+<div class="bilingual-unit" id="mn28-u023">
+<p class="bilingual-en" lang="en">If others abuse, attack, harass, and trouble that mendicant, they understand: ‘This painful feeling born of ear contact has arisen in me. That’s dependent, not independent. Dependent on what? Dependent on contact.’ They see that contact, feeling, perception, choices, and consciousness are impermanent. Based on that element alone, their mind leaps forth, gains confidence, settles down, and becomes decided.</p>
+<p class="bilingual-zh" lang="zh-Hant">學友們！如果其他人辱罵、誹謗、傷害、騷擾那位比丘，他這麼了知：『我的這耳觸所生苦受已生起，它是有緣的，非無緣的，緣什麼呢？緣觸。』他看見：『觸是無常的。』他看見：『受是無常的。』他看見：『想是無常的。』他看見：『行是無常的。』他看見：『識是無常的。』就以界為所緣，他的心躍入、明淨、住立、勝解。</p>
+</div>
+<div class="bilingual-unit" id="mn28-u024">
+<p class="bilingual-en" lang="en">Others might treat that mendicant with disliking, loathing, and detestation, striking them with fists, stones, sticks, and swords. They understand: ‘This body is such that fists, stones, sticks, and swords strike it. But the Buddha has said in the Advice on the Simile of the Saw: “Even if low-down bandits were to sever you limb from limb with a two-handed saw, anyone who had a thought of hate on that account would not be following my instructions.” My energy shall be roused up and unflagging, my mindfulness established and lucid, my body tranquil and undisturbed, and my mind immersed and unified in samādhi. Gladly now, let fists, stones, sticks, and swords strike this body! For this is how the instructions of the Buddhas are followed.’</p>
+<p class="bilingual-zh" lang="zh-Hant">學友們！如果其他人以非令人想要、不可愛、不合意地對待那位比丘：以拳觸、以土塊觸、以棍棒觸、以刀觸，他這麼了知：『這個身體有這樣的性質：拳觸、土塊觸、棍棒觸、刀觸來到身體上。又，這鋸子譬喻說為世尊所說：「比丘們！即使盜賊、調查員以兩邊都有木把的鋸子［將你］一個肢體、一個肢體地切開，在那裡會使心惹惱，那樣也非我的教導。」但我的活力已被激發而不退，念已現前而不忘失，身已寧靜而無激情，心已入定而一境，現在，寧願讓拳觸、土塊觸、棍棒觸、刀觸來到身體上，因為，這正是佛陀的教導被執行。』</p>
+</div>
+<div class="bilingual-unit" id="mn28-u025">
+<p class="bilingual-en" lang="en">While recollecting the Buddha, the teaching, and the Saṅgha in this way, equanimity based on the skillful may not become stabilized in them. In that case they stir up a sense of urgency: ‘It’s my loss, my misfortune, that while recollecting the Buddha, the teaching, and the Saṅgha in this way, equanimity based on the skillful does not become stabilized in me.’ They’re like a daughter-in-law who stirs up a sense of urgency when they see their father-in-law. But if, while recollecting the Buddha, the teaching, and the Saṅgha in this way, equanimity based on the skillful does become stabilized in them, they’re happy with that. At this point, much has been done by that mendicant.</p>
+<p class="bilingual-zh" lang="zh-Hant">學友們！當那位比丘這麼回憶佛、這麼回憶法、這麼回憶僧團時，如果他善所依止的平靜不確立，他因為那樣而驚怖、來到畏懼：『這確實是我的損失，確實不是我的獲得；確實是我的惡獲得，確實不是我的好獲得：當我這麼回憶佛、這麼回憶法、這麼回憶僧團時，善所依止的平靜不確立。』學友們！猶如媳婦看見公公後，驚怖、來到畏懼。同樣的，學友們！當那位比丘這麼回憶佛、這麼回憶法、這麼回憶僧團時，如果他善所依止的平靜不確立，他因為那樣而驚怖、來到畏懼：『這確實是我的損失，確實不是我的獲得；確實是我的惡獲得，確實不是我的好獲得：當我這麼回憶佛、這麼回憶法、這麼回憶僧團時，善所依止的平靜不確立。』當那位比丘這麼回憶佛、這麼回憶法、這麼回憶僧團時，如果他善所依止的平靜確立，他因為那樣而是悅意的。學友們！在這裡，那位比丘確實做了很多。</p>
+</div>
+<div class="bilingual-unit" id="mn28-u026">
+<p class="bilingual-en" lang="en">When a space is enclosed by sticks, creepers, grass, and mud it becomes known as a ‘building’. In the same way, when a space is enclosed by bones, sinews, flesh, and skin it becomes known as a ‘form’. Reverends, though the interior eye is intact, so long as exterior sights don’t come into range and there’s no corresponding engagement, there’s no manifestation of the corresponding type of consciousness. Though the interior eye is intact and exterior sights come into range, so long as there’s no corresponding engagement, there’s no manifestation of the corresponding type of consciousness. But when the interior eye is intact and exterior sights come into range and there is corresponding engagement, there is the manifestation of the corresponding type of consciousness. The form produced in this way is included in the grasping aggregate of form. The feeling, perception, choices, and consciousness produced in this way are each included in the corresponding grasping aggregate.</p>
+<p class="bilingual-zh" lang="zh-Hant">學友們！猶如緣於木材、蔓草、茅草、粘土圍繞虛空而被以家屋為名。同樣的，學友們！緣於骨骼、筋腱、肉、皮膚圍繞虛空而被以色為名。學友們！如果自身內的眼不被破壞，但外部的色不來到其領域，以及沒有對應的注意，則沒有對應的識的部分出現。如果自身內的眼不被破壞，而外部的色來到其領域，但沒有對應的注意，則沒有對應的識的部分出現。學友們！因為自身內的眼不被破壞，且外部的色來到其領域，以及有對應的注意，這樣，有對應的識的部分出現。凡像這樣存在的色攝入於色取蘊中；凡像這樣存在的受攝入於受取蘊中；凡像這樣存在的想攝入於想取蘊中；凡像這樣存在的行攝入於行取蘊中；凡像這樣存在的識攝入於識取蘊中。</p>
+</div>
+<div class="bilingual-unit" id="mn28-u027">
+<p class="bilingual-en" lang="en">They understand: ‘So this is how there comes to be inclusion, gathering together, and assimilation into these five grasping aggregates. But the Buddha has said: “One who sees dependent origination sees the teaching. One who sees the teaching sees dependent origination.” And these five grasping aggregates are indeed dependently originated. The desire, clinging, attraction, and attachment for these five grasping aggregates is the origin of suffering. Giving up and getting rid of desire and greed for these five grasping aggregates is the cessation of suffering.’ At this point, much has been done by that mendicant.</p>
+<p class="bilingual-zh" lang="zh-Hant">他這麼了知：『這五取蘊的會合、集合、結合確實是這樣。又，這被世尊所說：「凡見緣起者則見法；凡見法者則見緣起。」而這五取蘊即是緣所生的。凡對於這五取蘊的欲、依住、隨從、取著，那是苦集；凡對於這五取蘊的欲貪的調伏、欲貪的捨斷，那是苦滅。』學友們！在這裡，那位比丘確實做了很多。</p>
+</div>
+<div class="bilingual-unit" id="mn28-u028">
+<p class="bilingual-en" lang="en">Though the ear … nose … tongue … body … mind is intact internally, so long as exterior ideas don’t come into range and there’s no corresponding engagement, there’s no manifestation of the corresponding type of consciousness. Though the mind is intact internally and exterior ideas come into range, so long as there’s no corresponding engagement, there’s no manifestation of the corresponding type of consciousness. But when the mind is intact internally and exterior ideas come into range and there is corresponding engagement, there is the manifestation of the corresponding type of consciousness. The form produced in this way is included in the grasping aggregate of form. The feeling, perception, choices, and consciousness produced in this way are each included in the corresponding grasping aggregate. They understand: ‘So this is how there comes to be inclusion, gathering together, and assimilation into these five grasping aggregates. But the Buddha has also said: “One who sees dependent origination sees the teaching. One who sees the teaching sees dependent origination.” And these five grasping aggregates are indeed dependently originated. The desire, clinging, attraction, and attachment for these five grasping aggregates is the origin of suffering. Giving up and getting rid of desire and greed for these five grasping aggregates is the cessation of suffering.’ At this point, much has been done by that mendicant.”</p>
+<p class="bilingual-zh" lang="zh-Hant">學友們！如果自身內的耳不被破壞，……（中略）鼻不被破壞，……（中略）舌不被破壞，……（中略）身不被破壞，……（中略）意不被破壞，但外部的法不來到其領域，以及沒有對應的注意，則沒有對應的識的部分出現。如果自身內的意不被破壞，而外部的法來到其領域，但沒有對應的注意，則沒有對應的識的部分出現。學友們！因為自身內的意不被破壞，且外部的法來到其領域，以及有對應的注意，這樣，有對應的識的部分出現。凡像這樣存在的色攝入於色取蘊中；凡像這樣存在的受攝入於受取蘊中；凡像這樣存在的想攝入於想取蘊中；凡像這樣存在的行攝入於行取蘊中；凡像這樣存在的識攝入於識取蘊中，他這麼了知：『這五取蘊的會合、集合、結合確實是這樣。又，這被世尊所說：「凡見緣起者則見法；凡見法者則見緣起。」而這五取蘊即是緣所生的。凡對於這五取蘊的欲、依住、隨從、取著，那是苦集；凡對於這五取蘊的欲貪的調伏、欲貪的捨斷，那是苦滅。』學友們！在這裡，那位比丘確實做了很多。」</p>
+</div>
+<div class="bilingual-unit" id="mn28-u029">
+<p class="bilingual-en" lang="en">That is what Venerable Sāriputta said. Satisfied, the mendicants approved what Sāriputta said.</p>
+<p class="bilingual-zh" lang="zh-Hant">這就是尊者舍利弗所說，悅意的那些比丘歡喜尊者舍利弗所說。</p>
+</div>
+<p class="bilingual-zh bilingual-colophon" lang="zh-Hant" id="mn28-zh-colophon001">象足跡譬喻大經第八終了。</p>
+<!-- BILINGUAL-CONTENT:mn28:END -->
+</div>
+</div>
+</details>
+</article>
+<article class="source-entry" id="sa379">
+<h3>《雜阿含經》第 379 經</h3><p class="source-meta">北傳漢譯 · 大正藏 T02，No.99</p><p class="source-location">大正藏 T99，第 103 頁 c 欄第 13 行起</p>
+<p>可對照四諦的實修重點：知苦、斷集、證滅、修道。</p>
+<div class="source-actions"><a class="source-button source-button--original" href="https://suttacentral.net/sa379/lzh/taisho" target="_blank" rel="noopener noreferrer" aria-label="漢譯經文：《雜阿含經》第 379 經"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 5c-3-2-6-2-9-1v15c3-1 6-1 9 1 3-2 6-2 9-1V4c-3-1-6-1-9 1Z"/><path d="M12 5v15"/></svg><span>漢譯經文</span></a><a class="source-button source-button--annotation" href="https://buddhaspace.org/agama/sub/379.html" target="_blank" rel="noopener noreferrer" aria-label="註解導讀：《雜阿含經》第 379 經"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="5" y="3" width="15" height="18" rx="3"/><path d="M2 7h6M2 12h6M2 17h6M11 8h5M11 12h5"/></svg><span>註解導讀</span></a><a class="source-button source-button--bilingual" href="#bilingual-sn56-11" data-bilingual-open aria-label="對應南傳中英對照：SN 56.11"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 5c-3-2-6-2-9-1v15c3-1 6-1 9 1 3-2 6-2 9-1V4c-3-1-6-1-9 1Z"/><path d="M12 5v15"/></svg><span>對應南傳中英對照</span></a></div><div class="source-providers"><p>漢譯經文：SuttaCentral 大正藏版</p><p>註解導讀：台大獅子吼佛學專站</p></div>
+<blockquote><p>復次，苦聖諦知當復知，本所未聞法，當正思惟。時，生眼、智、明、覺。苦集聖諦已知當斷，本所未曾聞法，當正思惟。時，生眼、智、明、覺。</p>
+<p>復次，苦集滅，此苦滅聖諦已知當作證，本所未聞法，當正思惟。時，生眼、智、明、覺。復次，此苦滅道跡聖諦已知當修，本所未曾聞法，當正思惟。時，生眼、智、明、覺。</p></blockquote>
+</article>
+<article class="source-entry" id="sn56-11">
+<h3>《相應部》SN 56.11〈轉法輪經〉</h3><p class="source-meta">南傳經典 · 相應部 · 莊春江中譯</p><p class="source-location">（下方對讀第 4.1–4.10 段）</p>
+<p>依苦、集、滅、道對照巴利原文與莊春江中譯節錄。莊譯經名為〈法輪轉起經〉。</p>
+<div class="source-actions"><a class="source-button source-button--translation" href="https://agama.buddhason.org/SN/SN1708.htm" target="_blank" rel="noopener noreferrer" aria-label="中文譯文：《相應部》SN 56.11〈轉法輪經〉"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 5c-3-2-6-2-9-1v15c3-1 6-1 9 1 3-2 6-2 9-1V4c-3-1-6-1-9 1Z"/><path d="M12 5v15"/></svg><span>中文譯文</span></a><a class="source-button source-button--original" href="https://suttacentral.net/sn56.11/pli/ms#4.1" target="_blank" rel="noopener noreferrer" aria-label="巴利原文：《相應部》SN 56.11〈轉法輪經〉"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 5c-3-2-6-2-9-1v15c3-1 6-1 9 1 3-2 6-2 9-1V4c-3-1-6-1-9 1Z"/><path d="M12 5v15"/></svg><span>巴利原文</span></a><a class="source-button source-button--bilingual" href="#bilingual-sn56-11" data-bilingual-open aria-label="本經中英對照：SN 56.11"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 5c-3-2-6-2-9-1v15c3-1 6-1 9 1 3-2 6-2 9-1V4c-3-1-6-1-9 1Z"/><path d="M12 5v15"/></svg><span>本經中英對照</span></a></div><div class="source-providers"><p>巴利原文：SuttaCentral 巴利本</p><p>中文譯文：莊春江工作站</p></div>
+<section class="translation-pair" aria-label="苦諦">
+<h4>苦諦</h4>
+<div class="translation-columns">
+<div><p class="edition-label">巴利原文</p><blockquote lang="pi"><p>Idaṁ kho pana, bhikkhave, dukkhaṁ ariyasaccaṁ— jātipi dukkhā, jarāpi dukkhā, byādhipi dukkho, maraṇampi dukkhaṁ, appiyehi sampayogo dukkho, piyehi vippayogo dukkho, yampicchaṁ na labhati tampi dukkhaṁ—saṅkhittena pañcupādānakkhandhā dukkhā.</p></blockquote></div>
+<div><p class="edition-label">莊春江譯 · 節錄</p><blockquote><p>「五取蘊是苦」</p></blockquote></div>
+</div>
+</section>
+<section class="translation-pair" aria-label="集諦">
+<h4>集諦</h4>
+<div class="translation-columns">
+<div><p class="edition-label">巴利原文</p><blockquote lang="pi"><p>Idaṁ kho pana, bhikkhave, dukkhasamudayaṁ ariyasaccaṁ— yāyaṁ taṇhā ponobbhavikā nandirāgasahagatā tatratatrābhinandinī, seyyathidaṁ— kāmataṇhā, bhavataṇhā, vibhavataṇhā.</p></blockquote></div>
+<div><p class="edition-label">莊春江譯 · 節錄</p><blockquote><p>「欲的渴愛、有的渴愛、無有的渴愛」</p></blockquote></div>
+</div>
+</section>
+<section class="translation-pair" aria-label="滅諦">
+<h4>滅諦</h4>
+<div class="translation-columns">
+<div><p class="edition-label">巴利原文</p><blockquote lang="pi"><p>Idaṁ kho pana, bhikkhave, dukkhanirodhaṁ ariyasaccaṁ— yo tassāyeva taṇhāya asesavirāganirodho cāgo paṭinissaggo mutti anālayo.</p></blockquote></div>
+<div><p class="edition-label">莊春江譯 · 節錄</p><blockquote><p>「無餘褪去與滅」</p></blockquote></div>
+</div>
+</section>
+<section class="translation-pair" aria-label="道諦">
+<h4>道諦</h4>
+<div class="translation-columns">
+<div><p class="edition-label">巴利原文</p><blockquote lang="pi"><p>Idaṁ kho pana, bhikkhave, dukkhanirodhagāminī paṭipadā ariyasaccaṁ— ayameva ariyo aṭṭhaṅgiko maggo, seyyathidaṁ— sammādiṭṭhi …pe… sammāsamādhi.</p></blockquote></div>
+<div><p class="edition-label">莊春江譯 · 節錄</p><blockquote><p>「就是這八支聖道」</p></blockquote></div>
+</div>
+</section>
+
+<details class="bilingual-reading" id="bilingual-sn56-11" data-sutta="sn56.11">
+<summary>本經中英對照 · SN 56.11</summary>
+<div class="bilingual-reading-body">
+<div class="bilingual-heading">
+<h4 id="bilingual-sn56-11-title">SN 56.11〈法輪轉起經〉</h4>
+<p class="bilingual-relation">本經的英文與莊春江中文譯文，也供《雜阿含經》第379經對照。</p>
+<!-- BILINGUAL-METADATA:sn56.11:START -->
+<p class="bilingual-english-title" lang="en">Rolling Forth the Wheel of Dhamma</p>
+<p class="bilingual-attribution">英文：<a href="https://suttacentral.net/sn56.11/en/sujato" target="_blank" rel="noopener noreferrer" lang="en">Bhikkhu Sujato · SuttaCentral</a><br>中文：<a href="https://suttacentral.net/sn56.11/zh/zhuang" target="_blank" rel="noopener noreferrer">莊春江譯 · SuttaCentral 收錄</a></p>
+<p class="bilingual-attribution bilingual-license">英文：<a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">CC0</a>；中文：<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant" target="_blank" rel="noopener noreferrer">CC 姓名標示－非商業性－相同方式分享 4.0</a>。<a href="#preview-license">來源與授權</a></p>
+<p class="bilingual-note">英文在上、中文在下，依經義段落對照；兩譯本的分句、重複與省略各自保留。</p>
+<!-- BILINGUAL-METADATA:sn56.11:END -->
+</div>
+<div class="bilingual-toolbar">
+<button type="button" class="bilingual-toggle" data-bilingual-toggle aria-label="中文對照" aria-pressed="true" aria-controls="bilingual-text-sn56-11" hidden><span class="bilingual-toggle-label" aria-hidden="true">隱藏中文</span></button>
+</div>
+<div class="bilingual-text" id="bilingual-text-sn56-11" role="region" aria-labelledby="bilingual-sn56-11-title">
+<!-- BILINGUAL-CONTENT:sn56.11:START -->
+<div class="bilingual-unit" id="sn56.11-u001">
+<p class="bilingual-en" lang="en">At one time the Buddha was staying near Varanasi in the deer park at Isipatana.</p>
+<p class="bilingual-zh" lang="zh-Hant">有一次，世尊住在波羅奈鹿野苑的仙人墜落處。</p>
+</div>
+<div class="bilingual-unit" id="sn56.11-u002">
+<p class="bilingual-en" lang="en">There the Buddha addressed the group of five mendicants:</p>
+<p class="bilingual-zh" lang="zh-Hant">在那裡，世尊召喚［那］群五比丘們：</p>
+</div>
+<div class="bilingual-unit" id="sn56.11-u003">
+<p class="bilingual-en" lang="en">“Mendicants, these two extremes should not be cultivated by one gone forth. What two? Indulgence in sensual pleasures, which is low, crude, ordinary, ignoble, and pointless. And indulgence in self-mortification, which is painful, ignoble, and pointless. Avoiding these two extremes, the Realized One understood the middle way of practice, which gives vision and knowledge, and leads to peace, direct knowledge, awakening, and extinguishment.</p>
+<p class="bilingual-zh" lang="zh-Hant">「比丘們！有兩個極端，不應該被出家人實行，哪兩個呢？這在欲上之欲樂的實行：下劣的、粗俗的、一般人的、非聖者的、無益的，以及這自我折磨的實行：苦的、非聖者的、無益的。比丘們！不往這兩個極端後，有被如來現正覺、作眼、作智，導向寂靜、證智、正覺、涅槃的中道。</p>
+</div>
+<div class="bilingual-unit" id="sn56.11-u004">
+<p class="bilingual-en" lang="en">And what is that middle way of practice? It is simply this noble eightfold path, that is: right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, and right immersion.</p>
+<p class="bilingual-zh" lang="zh-Hant">比丘們！但什麼是那被如來現正覺、作眼、作智，導向寂靜、證智、正覺、涅槃的中道呢？就是這八支聖道，即：正見、正志、正語、正業、正命、正精進、正念、正定。</p>
+</div>
+<div class="bilingual-unit" id="sn56.11-u005">
+<p class="bilingual-en" lang="en">This is that middle way of practice, which gives vision and knowledge, and leads to peace, direct knowledge, awakening, and extinguishment.</p>
+<p class="bilingual-zh" lang="zh-Hant">比丘們！這是那被如來現正覺、作眼、作智，導向寂靜、證智、正覺、涅槃的中道。</p>
+</div>
+<div class="bilingual-unit" id="sn56.11-u006">
+<p class="bilingual-en" lang="en">Now this is the noble truth of suffering. Rebirth is suffering; old age is suffering; illness is suffering; death is suffering; being coupled with the disliked is suffering; separation from the liked is suffering; not getting what you wish for is suffering. In brief, the five grasping aggregates are suffering.</p>
+<p class="bilingual-zh" lang="zh-Hant">而，比丘們！這是苦聖諦：生是苦，老也是苦，病也是苦，死也是苦，與不愛的結合是苦，與所愛的別離是苦，所求不得也是苦；總括之，五取蘊是苦。</p>
+</div>
+<div class="bilingual-unit" id="sn56.11-u007">
+<p class="bilingual-en" lang="en">Now this is the noble truth of the origin of suffering. It’s the craving that leads to future lives, mixed up with relishing and greed, taking pleasure there wherever it alights. That is, craving for sensual pleasures, craving for continued existence, and craving for nonexistence.</p>
+<p class="bilingual-zh" lang="zh-Hant">而，比丘們！這是苦集聖諦：是這導致再生、伴隨歡喜與貪、到處歡喜的渴愛，即：欲的渴愛、有的渴愛、虛無的渴愛。</p>
+</div>
+<div class="bilingual-unit" id="sn56.11-u008">
+<p class="bilingual-en" lang="en">Now this is the noble truth of the cessation of suffering. It’s the fading away and cessation of that very same craving no residue left behind; giving it away, letting it go, releasing it, and not clinging to it.</p>
+<p class="bilingual-zh" lang="zh-Hant">而，比丘們！這是苦滅聖諦：就是那渴愛的無餘褪去與滅、捨棄、斷念、解脫、無依住。</p>
+</div>
+<div class="bilingual-unit" id="sn56.11-u009">
+<p class="bilingual-en" lang="en">Now this is the noble truth of the practice that leads to the cessation of suffering. It is simply this noble eightfold path, that is: right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, and right immersion.</p>
+<p class="bilingual-zh" lang="zh-Hant">而，比丘們！這是導向苦滅道跡聖諦：就是這八支聖道，即：正見、……（中略）正定。</p>
+</div>
+<div class="bilingual-unit" id="sn56.11-u010">
+<p class="bilingual-en" lang="en">‘This is the noble truth of suffering.’ Such was the vision, knowledge, wisdom, realization, and light that arose in me regarding teachings not learned before from another.</p>
+<p class="bilingual-zh" lang="zh-Hant">『這是苦聖諦』：比丘們！在以前所不曾聽過的法上，我的眼生起，智生起，慧生起，明生起，光生起。</p>
+</div>
+<div class="bilingual-unit" id="sn56.11-u011">
+<p class="bilingual-en" lang="en">‘This noble truth of suffering should be completely understood.’ Such was the vision that arose in me …</p>
+<p class="bilingual-zh" lang="zh-Hant">『這苦聖諦應該被遍知』：比丘們！在以前所不曾聽過的法上，我的眼生起，智生起，慧生起，明生起，光生起。</p>
+</div>
+<div class="bilingual-unit" id="sn56.11-u012">
+<p class="bilingual-en" lang="en">‘This noble truth of suffering has been completely understood.’ Such was the vision that arose in me …</p>
+<p class="bilingual-zh" lang="zh-Hant">『這苦聖諦已被遍知』：比丘們！在以前所不曾聽過的法上，我的眼生起，智生起，慧生起，明生起，光生起。</p>
+</div>
+<div class="bilingual-unit" id="sn56.11-u013">
+<p class="bilingual-en" lang="en">‘This is the noble truth of the origin of suffering.’ Such was the vision that arose in me …</p>
+<p class="bilingual-zh" lang="zh-Hant">『這是苦集聖諦』：比丘們！在以前所不曾聽過的法上，我的眼生起，智生起，慧生起，明生起，光生起。</p>
+</div>
+<div class="bilingual-unit" id="sn56.11-u014">
+<p class="bilingual-en" lang="en">‘This noble truth of the origin of suffering should be given up.’ Such was the vision that arose in me …</p>
+<p class="bilingual-zh" lang="zh-Hant">『這苦集聖諦應該被捨斷』：比丘們！在以前所不曾聽過的法上，我的眼生起，智生起，慧生起，明生起，光生起。</p>
+</div>
+<div class="bilingual-unit" id="sn56.11-u015">
+<p class="bilingual-en" lang="en">‘This noble truth of the origin of suffering has been given up.’ Such was the vision that arose in me …</p>
+<p class="bilingual-zh" lang="zh-Hant">『這苦集聖諦已被捨斷』：比丘們！在以前所不曾聽過的法上，我的眼生起，智生起，慧生起，明生起，光生起。</p>
+</div>
+<div class="bilingual-unit" id="sn56.11-u016">
+<p class="bilingual-en" lang="en">‘This is the noble truth of the cessation of suffering.’ Such was the vision that arose in me …</p>
+<p class="bilingual-zh" lang="zh-Hant">『這是苦滅聖諦』：比丘們！在以前所不曾聽過的法上，我的眼生起，智生起，慧生起，明生起，光生起。</p>
+</div>
+<div class="bilingual-unit" id="sn56.11-u017">
+<p class="bilingual-en" lang="en">‘This noble truth of the cessation of suffering should be realized.’ Such was the vision that arose in me …</p>
+<p class="bilingual-zh" lang="zh-Hant">『這苦滅聖諦應該被作證』：比丘們！在以前所不曾聽過的法上，我的眼生起，智生起，慧生起，明生起，光生起。</p>
+</div>
+<div class="bilingual-unit" id="sn56.11-u018">
+<p class="bilingual-en" lang="en">‘This noble truth of the cessation of suffering has been realized.’ Such was the vision that arose in me …</p>
+<p class="bilingual-zh" lang="zh-Hant">『這苦滅聖諦已被作證』：比丘們！在以前所不曾聽過的法上，我的眼生起，智生起，慧生起，明生起，光生起。</p>
+</div>
+<div class="bilingual-unit" id="sn56.11-u019">
+<p class="bilingual-en" lang="en">‘This is the noble truth of the practice that leads to the cessation of suffering.’ Such was the vision that arose in me …</p>
+<p class="bilingual-zh" lang="zh-Hant">『這是導向苦滅道跡聖諦』：比丘們！在以前所不曾聽過的法上，我的眼生起，智生起，慧生起，明生起，光生起。</p>
+</div>
+<div class="bilingual-unit" id="sn56.11-u020">
+<p class="bilingual-en" lang="en">‘This noble truth of the practice that leads to the cessation of suffering should be developed.’ Such was the vision that arose in me …</p>
+<p class="bilingual-zh" lang="zh-Hant">『這導向苦滅道跡聖諦應該被修習』：比丘們！在以前所不曾聽過的法上，我的眼生起，智生起，慧生起，明生起，光生起。</p>
+</div>
+<div class="bilingual-unit" id="sn56.11-u021">
+<p class="bilingual-en" lang="en">‘This noble truth of the practice that leads to the cessation of suffering has been developed.’ Such was the vision, knowledge, wisdom, realization, and light that arose in me regarding teachings not learned before from another.</p>
+<p class="bilingual-zh" lang="zh-Hant">『這導向苦滅道跡聖諦已被修習』：比丘們！在以前所不曾聽過的法上，我的眼生起，智生起，慧生起，明生起，光生起。</p>
+</div>
+<div class="bilingual-unit" id="sn56.11-u022">
+<p class="bilingual-en" lang="en">As long as my true knowledge and vision about these four noble truths was not fully purified in these three rounds and twelve aspects, I didn’t announce my supreme perfect awakening in this world with its gods, Māras, and divinities, this population with its ascetics and brahmins, its gods and humans.</p>
+<p class="bilingual-zh" lang="zh-Hant">比丘們！只要我對這四聖諦三轉、十二行相沒有這麼已善清淨的如實智見，我在這包括天、魔、梵的世間；包括沙門、婆羅門、天、人的世代中，不自稱『已現正覺無上遍正覺』。</p>
+</div>
+<div class="bilingual-unit" id="sn56.11-u023">
+<p class="bilingual-en" lang="en">But when my true knowledge and vision about these four noble truths was fully purified in these three rounds and twelve aspects, I announced my supreme perfect awakening in this world with its gods, Māras, and divinities, this population with its ascetics and brahmins, its gods and humans. Knowledge and vision arose in me: ‘My freedom is unshakable; this is my last rebirth; now there’ll be no more future lives.’”</p>
+<p class="bilingual-zh" lang="zh-Hant">比丘們！但自從我對這四聖諦三轉、十二行相有這麼已善清淨的如實智見後，我在這包括天、魔、梵的世間；包括沙門、婆羅門、天、人的世代中，才自稱『已現正覺無上遍正覺』。又，我的智與見生起：『我的解脫不可動搖，這是我最後一次的生，現在，不再有再生了。』」</p>
+</div>
+<div class="bilingual-unit" id="sn56.11-u024">
+<p class="bilingual-en" lang="en">That is what the Buddha said. Satisfied, the group of five mendicants approved what the Buddha said.</p>
+<p class="bilingual-zh" lang="zh-Hant">這就是世尊所說，悅意的［那］群五比丘們歡喜世尊之所說。</p>
+</div>
+<div class="bilingual-unit" id="sn56.11-u025">
+<p class="bilingual-en" lang="en">And while this discourse was being spoken, the stainless, immaculate vision of the Dhamma arose in Venerable Koṇḍañña:</p>
+<p class="bilingual-zh" lang="zh-Hant">而當這個解說被說時，尊者憍陳如的遠塵、離垢之法眼生起：</p>
+</div>
+<div class="bilingual-unit" id="sn56.11-u026">
+<p class="bilingual-en" lang="en">“Everything that is liable to arise is liable to cease.”</p>
+<p class="bilingual-zh" lang="zh-Hant">「凡任何集法都是滅法。」</p>
+</div>
+<div class="bilingual-unit" id="sn56.11-u027">
+<p class="bilingual-en" lang="en">And when the Buddha rolled forth the Wheel of Dhamma, the earth gods raised the cry:</p>
+<p class="bilingual-zh" lang="zh-Hant">而且，當法輪被世尊轉動了，諸地居天發聲道：</p>
+</div>
+<div class="bilingual-unit" id="sn56.11-u028">
+<p class="bilingual-en" lang="en">“Near Varanasi, in the deer park at Isipatana, the Buddha has rolled forth the supreme Wheel of Dhamma. And that wheel cannot be rolled back by any ascetic or brahmin or god or Māra or divinity or by anyone in the world.”</p>
+<p class="bilingual-zh" lang="zh-Hant">「在波羅奈鹿野苑的仙人墜落處，這無上法輪已被世尊轉動了，必將不被任何沙門、婆羅門、天、魔、梵，或世間中任何者反轉。」</p>
+</div>
+<div class="bilingual-unit" id="sn56.11-u029">
+<p class="bilingual-en" lang="en">Hearing the cry of the earth gods, the gods of the four great kings … the gods of the thirty-three … the gods of Yama … the joyful gods … the gods who love to create … the gods who control what is created by others … the gods of the Divinity’s host raised the cry: “Near Varanasi, in the deer park at Isipatana, the Buddha has rolled forth the supreme Wheel of Dhamma. And that wheel cannot be rolled back by any ascetic or brahmin or god or Māra or divinity or by anyone in the world.”</p>
+<p class="bilingual-zh" lang="zh-Hant">聽到諸地居天的聲音後，四大天王之諸天也發聲道：
+
+「在波羅奈鹿野苑的仙人墜落處，這無上法輪已被世尊轉動了，必將不被任何沙門、婆羅門、天、魔、梵，或世間中任何者反轉。」
+
+聽到四大天王諸天的聲音後，三十三天諸天……（中略）焰摩諸天……（中略）兜率諸天……（中略）化樂諸天……（中略）他化自在諸天……（中略）梵眾天諸天發聲道：
+
+「在波羅奈鹿野苑的仙人墜落處，這無上法輪已被世尊轉動了，必將不被任何沙門、婆羅門、天、魔、梵，或世間中任何者反轉。」</p>
+</div>
+<div class="bilingual-unit" id="sn56.11-u030">
+<p class="bilingual-en" lang="en">And so at that moment, that second, that hour, the cry soared up to the realm of divinity.</p>
+<p class="bilingual-zh" lang="zh-Hant">像這樣，在那剎那，（在那頃刻，）在那片刻，聲音傳出直到梵天世界。</p>
+</div>
+<div class="bilingual-unit" id="sn56.11-u031">
+<p class="bilingual-en" lang="en">And this ten-thousandfold galaxy shook and rocked and trembled. And an immeasurable, magnificent light appeared in the world, surpassing the glory of the gods.</p>
+<p class="bilingual-zh" lang="zh-Hant">這十千世界震動、搖動、顫動，無量偉大的光明出現於世間，勝過了諸天眾的天威。</p>
+</div>
+<div class="bilingual-unit" id="sn56.11-u032">
+<p class="bilingual-en" lang="en">Then the Buddha expressed this heartfelt sentiment:</p>
+<p class="bilingual-zh" lang="zh-Hant">那時，世尊自說這優陀那：</p>
+</div>
+<div class="bilingual-unit" id="sn56.11-u033">
+<p class="bilingual-en" lang="en">“Koṇḍañña has really understood! Koṇḍañña has really understood!”</p>
+<p class="bilingual-zh" lang="zh-Hant">「先生！憍陳如確實已了知，先生！憍陳如確實已了知了。」</p>
+</div>
+<div class="bilingual-unit" id="sn56.11-u034">
+<p class="bilingual-en" lang="en">And that’s how Venerable Koṇḍañña came to be known as “Koṇḍañña Who Understood”.</p>
+<p class="bilingual-zh" lang="zh-Hant">這樣，因此，尊者憍陳如就有「阿若憍陳如」那樣的名字。</p>
+</div>
+<!-- BILINGUAL-CONTENT:sn56.11:END -->
+</div>
+</div>
+</details>
+</article>
+<article class="source-entry" id="heart-sutra">
+<p class="eyebrow">分鏡引用</p>
+<h3>《般若波羅蜜多心經》</h3><p class="source-meta">漢譯經典</p><p class="source-location">大正藏 T251</p>
+<div class="source-actions"><a class="source-button source-button--original" href="https://cbetaonline.dila.edu.tw/zh/T0251" target="_blank" rel="noopener noreferrer" aria-label="漢譯經文：《般若波羅蜜多心經》"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 5c-3-2-6-2-9-1v15c3-1 6-1 9 1 3-2 6-2 9-1V4c-3-1-6-1-9 1Z"/><path d="M12 5v15"/></svg><span>漢譯經文</span></a></div><div class="source-providers"><p>漢譯經文：CBETA 大正藏版</p></div>
+<div class="source-text"><h4 class="source-text-heading">繪本所引經文</h4>
+<blockquote><p>觀自在菩薩。行深般若波羅蜜多時。照見五蘊皆空。度一切苦厄。<br>舍利子。色不異空。空不異色。色即是空。空即是色。受想行識。亦復如是。<br>舍利子。是諸法空相。不生不滅。不垢不淨。不增不減。是故空中無色。無受想行識。無眼耳鼻舌身意。無色聲香味觸法。無眼界。乃至無意識界。無無明。亦無無明盡。乃至無老死。亦無老死盡。<br>無苦集滅道。無智亦無得。以無所得故。<br>菩提薩埵。依般若波羅蜜多故。心無罣礙。無罣礙故。無有恐怖。遠離顛倒夢想。究竟涅槃。<br>三世諸佛。依般若波羅蜜多故。得阿耨多羅三藐三菩提。<br>故知般若波羅蜜多。是大神咒。是大明咒。是無上咒。是無等等咒。能除一切苦。真實不虛。故說般若波羅蜜多咒。即說咒曰。<br>揭諦揭諦。波羅揭諦。波羅僧揭諦。菩提薩婆訶。</p></blockquote>
+</div>
+</article>
+</section>
+</main>
+<footer><div class="wrap">SutraZen 佛法繪本 · 四聖諦</div></footer>
+<aside class="wrap" id="preview-license">
+<p><a href="#sources">← 回四聖諦專頁</a></p>
+<h1>中英對照：來源與授權</h1>
+<p>英文由 Bhikkhu Sujato 翻譯，取自 SuttaCentral；中文由莊春江翻譯，採 SuttaCentral 收錄的工作站譯本。</p>
+<ul>
+<li>SN 56.21：<a href="https://suttacentral.net/sn56.21/en/sujato">英文</a>／<a href="https://suttacentral.net/sn56.21/zh/zhuang">莊春江中譯</a>，對應《增壹阿含經》25.1。</li>
+<li>MN 28：<a href="https://suttacentral.net/mn28/en/sujato">英文</a>／<a href="https://suttacentral.net/mn28/zh/zhuang">莊春江中譯</a>，對應《中阿含經》第30經。</li>
+<li>SN 56.11：<a href="https://suttacentral.net/sn56.11/en/sujato">英文</a>／<a href="https://suttacentral.net/sn56.11/zh/zhuang">莊春江中譯</a>，也供《雜阿含經》第379經對照。</li>
+</ul>
+<h2>英文</h2>
+<p>Bhikkhu Sujato 的英文譯文依 <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0 Universal</a> 提供。</p>
+<h2>中文與段落對照</h2>
+<p>署名：莊春江（<a href="https://agama.buddhason.org/">莊春江工作站</a>）。中文與本版段落對照依 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant">創用 CC 姓名標示－非商業性－相同方式分享 4.0 國際</a> 分享。</p>
+<p>本版由 SutraZen 重排閱讀版面並對齊段落，未改寫譯文；兩譯本的分句、重複與省略方式各自保留。英譯各段仍保有原 CC0 授權。</p>
+<p>本聲明只涵蓋此中英對照的譯文與排版，網站其餘內容沿用原授權。</p>
+</aside>
+<script>
+if (!location.hash) history.replaceState(null, "", "#bilingual-sn56-21");
+(() => {
+  'use strict';
+
+  const readers = document.querySelectorAll('details.bilingual-reading[data-sutta]');
+  if (!readers.length) return;
+
+  for (const reader of readers) {
+    const button = reader.querySelector('[data-bilingual-toggle]');
+    const contentId = button?.getAttribute('aria-controls');
+    const content = contentId && document.getElementById(contentId);
+    if (!button || !content || !reader.contains(content)) continue;
+
+    const label = button.querySelector('.bilingual-toggle-label');
+    button.addEventListener('click', () => {
+      const showChinese = button.getAttribute('aria-pressed') !== 'true';
+      for (const row of content.querySelectorAll('.bilingual-zh')) {
+        row.hidden = !showChinese;
+      }
+      button.setAttribute('aria-pressed', String(showChinese));
+      if (label) label.textContent = showChinese ? '隱藏中文' : '顯示中文';
+    });
+    // Without JavaScript, both languages remain readable in native details.
+    button.hidden = false;
+  }
+
+  function targetFromHash(hash) {
+    if (!hash || hash === '#') return null;
+    try {
+      return document.getElementById(decodeURIComponent(hash.slice(1)));
+    } catch {
+      return null;
+    }
+  }
+
+  function revealTarget(target, focusSummary = false) {
+    const reader = target?.closest('details.bilingual-reading[data-sutta]');
+    if (!reader) return false;
+    reader.open = true;
+    requestAnimationFrame(() => {
+      if (focusSummary) reader.querySelector('summary')?.focus({ preventScroll: true });
+      target.scrollIntoView({ block: 'start', behavior: 'auto' });
+    });
+    return true;
+  }
+
+  document.addEventListener('click', (event) => {
+    if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    const link = event.target instanceof Element && event.target.closest('a[data-bilingual-open]');
+    if (!link) return;
+    const target = targetFromHash(link.hash);
+    if (!target?.closest('details.bilingual-reading[data-sutta]')) return;
+    event.preventDefault();
+    if (location.hash !== link.hash) history.pushState(null, '', link.hash);
+    revealTarget(target, true);
+  });
+
+  window.addEventListener('hashchange', () => revealTarget(targetFromHash(location.hash)));
+  revealTarget(targetFromHash(location.hash));
+})();
+
+</script>
+</body>
+</html>

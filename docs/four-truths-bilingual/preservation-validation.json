@@ -1,0 +1,14 @@
+{
+  "result": "pass",
+  "originalGuideAndFiveSourceCards": "Original page matches origin/main after removing pilot details/buttons/CSS/JS and blank lines",
+  "localAssetStatuses": {
+    "four-truths/": 200,
+    "four-truths/bilingual.js": 200,
+    "four-truths/bilingual.css": 200,
+    "four-truths/bilingual/attribution.html": 200
+  },
+  "game2D3D25DAndReaders": "git diff against origin/main is empty for runtime paths",
+  "seo": "15 page heads / 15 sitemap URLs / robots / original Google verification OK",
+  "syntax": "node --check bilingual.js passed",
+  "staticRenderer": "build-four-truths-bilingual.py --check passed"
+}
