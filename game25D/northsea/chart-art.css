@@ -1,0 +1,11 @@
+/* Native island modules retain their source pixel density; the sea expands. */
+.northsea-chart-host > #wisdom-art,
+.northsea-chart-host > img{opacity:0}
+.northsea-chart{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;isolation:isolate;background:#086eb5}
+.northsea-chart-water{position:absolute;inset:0;background-repeat:repeat}
+.northsea-chart-northern-fill{position:absolute;inset:0 0 auto;height:18.333333%;background:linear-gradient(#78a6d8 0%,#bec5e4 42%,#e5e8f5 76%,#d5e4f7 100%)}
+.northsea-chart-coast{position:absolute;background-size:100% 100%;background-repeat:no-repeat;transform-origin:50% 50%;-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 4%,#000 96%,transparent 100%);mask-image:linear-gradient(to right,transparent 0%,#000 4%,#000 96%,transparent 100%)}
+.northsea-chart-fragment{position:absolute;background-size:100% 100%;background-repeat:no-repeat;-webkit-mask-size:100% 100%;mask-size:100% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}
+.northsea-chart-host #map-marks,.northsea-chart-host #map-you{z-index:4}
+#wisdom-map-image.northsea-chart-host{min-width:1100px;aspect-ratio:5/1}
+#wisdom-map-image.northsea-chart-host > img{position:absolute;inset:0}

@@ -1,0 +1,6021 @@
+{
+  "result": "fail",
+  "scope": "Local software Chromium, trusted keyboard/CDP touch, viewport emulation; not physical Safari/PWA or production interaction.",
+  "fixtureNotice": "Temporary isolated context seeded with original validated progress prefixes and authored seen IDs. No product tick API, internal teleport, renderer replacement or progress grants.",
+  "cases": [
+    {
+      "name": "3d-boat-first-paint-single-renderer",
+      "actor": {
+        "kind": "approved single 3D traveller projected over painted terrain",
+        "position": [
+          -148.4375,
+          0,
+          35.35533905932738
+        ],
+        "yaw": 0.22,
+        "projectedFoot": {
+          "x": 187.5,
+          "y": 1350
+        },
+        "projection": {
+          "origin": {
+            "x": 3750,
+            "y": 750
+          },
+          "pixelsPerWorldUnit": 24,
+          "pitch": 0.7853981633974483
+        },
+        "camera": {
+          "fixed": true,
+          "position": [
+            -148.4375,
+            13.777922061357856,
+            48.083261120685236
+          ],
+          "quaternion": [
+            -0.38268343236508967,
+            0,
+            0,
+            0.9238795325112867
+          ],
+          "frustum": [
+            -6.666666666666667,
+            6.666666666666667,
+            6.666666666666667,
+            -6.666666666666667
+          ]
+        },
+        "canvas": {
+          "width": 320,
+          "height": 320,
+          "pixelRatio": 1,
+          "displayScale": 0.9,
+          "offset": {
+            "x": -160,
+            "y": -177.819
+          }
+        },
+        "composedRootProjectionError": 0.0000908859010451124,
+        "gait": {
+          "distance": 0,
+          "phase": 0.31000000000000005,
+          "weight": 0,
+          "moving": false,
+          "frames": 2,
+          "strideLength": 1.65,
+          "lift": 0.22,
+          "lockFeet": true,
+          "feet": [
+            {
+              "side": -1,
+              "contact": true,
+              "lift": 0,
+              "swing": 0,
+              "pitch": 0,
+              "local": [
+                -0.22499999217689037,
+                0.09500000113621354,
+                0.20000000018626451
+              ],
+              "world": [
+                -148.613430993808,
+                0.09500000113621354,
+                35.59962021286123
+              ]
+            },
+            {
+              "side": 1,
+              "contact": false,
+              "lift": 0,
+              "swing": 0,
+              "pitch": 0,
+              "local": [
+                0.2249999921769188,
+                0.09500000113621354,
+                0.20000000018627162
+              ],
+              "world": [
+                -148.1742771568783,
+                0.09500000113621354,
+                35.50141688588931
+              ]
+            }
+          ],
+          "body": {
+            "bob": 0,
+            "sway": 0,
+            "lean": 0
+          },
+          "rig": {
+            "body": "walking-body-pivot",
+            "head": "walking-head-counterbalance",
+            "robe": "walking-robe-pivot",
+            "arms": [
+              "walking-left-arm",
+              "walking-right-arm"
+            ],
+            "tail": "walking-tail-pivot"
+          },
+          "geometryAndPaintChanged": false
+        },
+        "terrainContacts": {
+          "updates": 4,
+          "terrainFootCorrection": true,
+          "basePoseRestoredBeforeGait": true,
+          "phase": 0.31000000000000005,
+          "feet": [
+            {
+              "name": "walking-left-foot",
+              "contact": true,
+              "world": [
+                -148.613430993808,
+                0.09500000113621354,
+                35.59962021286123
+              ],
+              "normal": [
+                0,
+                1,
+                0
+              ],
+              "clearance": 0,
+              "terrainHeight": 0
+            },
+            {
+              "name": "walking-right-foot",
+              "contact": true,
+              "world": [
+                -148.17427715687833,
+                0.09500000113621354,
+                35.50141688588931
+              ],
+              "normal": [
+                0,
+                1,
+                0
+              ],
+              "clearance": 0,
+              "terrainHeight": 0
+            }
+          ]
+        },
+        "shadow": {
+          "kind": "actual animated-mesh directional projection",
+          "resolution": 512,
+          "maximumUpdatesPerSecond": 20,
+          "actorMeshes": 37,
+          "updates": 0,
+          "lastDrawCalls": 0,
+          "lastTriangles": 0,
+          "worldShadowSettingsUnchanged": true,
+          "usesBlob": false,
+          "receiverY": 0,
+          "terrainReceiver": true,
+          "vertices": 625,
+          "opacity": 0.24,
+          "softness": 2.4,
+          "sunDirection": [
+            -4,
+            16,
+            6
+          ]
+        },
+        "art": {
+          "characters": {
+            "style": "round storybook toy-like kitten proportions",
+            "defaultSourcesUntouched": true,
+            "changedMeshCount": 26,
+            "standing": {
+              "meshes": 37,
+              "vertices": 40617,
+              "triangles": 38744,
+              "finite": true,
+              "min": [
+                -0.9221775531768799,
+                0.004999999888241291,
+                -0.5776038765907288
+              ],
+              "max": [
+                0.9221775531768799,
+                2.481735183096126,
+                0.6033847127118832
+              ],
+              "size": [
+                1.8443551063537598,
+                2.4767351832078845,
+                1.180988589302612
+              ]
+            },
+            "companion": null,
+            "replacements": [
+              {
+                "name": "left rounded ear shell",
+                "reason": "new broad rounded-triangle ear"
+              },
+              {
+                "name": "recessed rose ear",
+                "reason": "new broad rounded-triangle ear"
+              },
+              {
+                "name": "soft ivory inner-ear tuft",
+                "reason": "soft rounded inner-ear fur"
+              },
+              {
+                "name": "right rounded ear shell",
+                "reason": "new broad rounded-triangle ear"
+              },
+              {
+                "name": "recessed rose ear",
+                "reason": "new broad rounded-triangle ear"
+              },
+              {
+                "name": "soft ivory inner-ear tuft",
+                "reason": "soft rounded inner-ear fur"
+              },
+              {
+                "name": "continuous folded golden robe",
+                "reason": "compact continuous robe with a round hem"
+              },
+              {
+                "name": "ivory inner V collar",
+                "reason": "collar follows compact torso"
+              },
+              {
+                "name": "overlapping diagonal robe lapel",
+                "reason": "collar follows compact torso"
+              },
+              {
+                "name": "underlapping robe collar",
+                "reason": "collar follows compact torso"
+              },
+              {
+                "name": "stitched lapel edge",
+                "reason": "collar follows compact torso"
+              },
+              {
+                "name": "curved tapering ringed tail",
+                "reason": "short fluffy cat tail with a soft lofted silhouette and rounded end"
+              },
+              {
+                "name": "soft tapered robe sleeve",
+                "reason": "short bent sleeve, shoulder to abdomen"
+              },
+              {
+                "name": "soft tapered robe sleeve",
+                "reason": "short bent sleeve, shoulder to abdomen"
+              },
+              {
+                "name": "gently folded paw",
+                "reason": "short round paw held before the torso"
+              },
+              {
+                "name": "gently folded paw",
+                "reason": "short round paw held before the torso"
+              },
+              {
+                "name": "fine paw crease",
+                "reason": "small crease follows raised paw"
+              },
+              {
+                "name": "fine paw crease",
+                "reason": "small crease follows raised paw"
+              },
+              {
+                "name": "fine paw crease",
+                "reason": "small crease follows raised paw"
+              },
+              {
+                "name": "fine paw crease",
+                "reason": "small crease follows raised paw"
+              },
+              {
+                "name": "small tapered bare foot",
+                "reason": "short softly tapered foot"
+              },
+              {
+                "name": "small tapered bare foot",
+                "reason": "short softly tapered foot"
+              },
+              {
+                "name": "rounded toe crease",
+                "reason": "toe detail follows short foot"
+              },
+              {
+                "name": "rounded toe crease",
+                "reason": "toe detail follows short foot"
+              },
+              {
+                "name": "rounded toe crease",
+                "reason": "toe detail follows short foot"
+              },
+              {
+                "name": "rounded toe crease",
+                "reason": "toe detail follows short foot"
+              }
+            ],
+            "faces": [
+              {
+                "name": "sculpted continuous cheek-and-chin head",
+                "faceGeometryAndUVUnchanged": true,
+                "originalPaintTexture": "e893e484-3c1d-43ea-b1fa-dac90d7ffe3d",
+                "eyeStyle": "original solid painted coffee dots"
+              }
+            ]
+          },
+          "materials": {
+            "style": "vivid-sunny-storybook-surfaces",
+            "generatedTextures": 12,
+            "textureObjects": 12,
+            "clonedMaterials": 13,
+            "replacedMaterialSlots": 37,
+            "geometryChanged": false,
+            "externalAssets": false,
+            "eyeChecks": [
+              {
+                "role": "fur original paint retained",
+                "sourceTexture": "e893e484-3c1d-43ea-b1fa-dac90d7ffe3d",
+                "protectedPixels": 524288,
+                "changedProtectedPixels": 0,
+                "bumpNeutralAtEyes": true,
+                "method": "original face CanvasTexture unchanged; detail modulation masked in face UV window"
+              }
+            ],
+            "allProtectedEyePixelsExact": true,
+            "coastDepthAtlas": null,
+            "landmarkMaterialSlots": 0,
+            "biomeMaterialSlots": {
+              "islands": 0,
+              "mainland": 0,
+              "south": 0,
+              "harbor": 0
+            },
+            "uvlessHeroMeshes": [
+              "overlapping diagonal robe lapel",
+              "underlapping robe collar"
+            ],
+            "roughness": "matte fur/cloth/sandstone; softly reflective blue water",
+            "grassAverage": "#58b72a",
+            "palette": {
+              "grass": "#58b72a",
+              "ocean": "#087bc8",
+              "shallows": "#24c8da",
+              "freshwater": "#0fa1b1",
+              "road": "#e4b654"
+            },
+            "retainedOriginalPaintMaps": 2,
+            "sharedFurTemplates": 2,
+            "textureMemoryEstimateMiB": 14.7
+          }
+        },
+        "attachment": {
+          "kind": "North Sea boat in the original traveller scene",
+          "transport": "boat",
+          "groundShadow": false,
+          "renderers": 1,
+          "canvasCount": 1,
+          "boat": {
+            "kind": "solid Three.js wooden boat",
+            "bowAxis": "+Z",
+            "yaw": 0.22,
+            "forward": [
+              0.21822962308086932,
+              0,
+              0.9758974493306055
+            ],
+            "position": [
+              -148.4375,
+              0,
+              35.35533905932738
+            ],
+            "moving": false,
+            "reducedMotion": false,
+            "bob": 0.0018417710248128504,
+            "roll": 0.0006968019830936807,
+            "passenger": {
+              "approvedKittenClone": true,
+              "scale": 0.48,
+              "sharedGeometryAndMaterials": true
+            },
+            "localBounds": {
+              "min": [
+                -1.041905403137207,
+                -0.013000000268220901,
+                -2.652047872543335
+              ],
+              "max": [
+                1.041905403137207,
+                1.6491028346265453,
+                1.985927700996399
+              ]
+            },
+            "bodySize": [
+              1.7250969409942627,
+              1.604102832838406,
+              3.745927701741457
+            ],
+            "sprite": false,
+            "negativeScale": false
+          }
+        },
+        "render": {
+          "frames": 3,
+          "drawCalls": 49,
+          "triangles": 39700
+        },
+        "distance": 0,
+        "moving": false,
+        "disposed": false,
+        "transport": "boat",
+        "sailing": true,
+        "boat": {
+          "kind": "solid Three.js wooden boat",
+          "bowAxis": "+Z",
+          "yaw": 0.22,
+          "forward": [
+            0.21822962308086932,
+            0,
+            0.9758974493306055
+          ],
+          "position": [
+            -148.4375,
+            0,
+            35.35533905932738
+          ],
+          "moving": false,
+          "reducedMotion": false,
+          "bob": 0.0018417710248128504,
+          "roll": 0.0006968019830936807,
+          "passenger": {
+            "approvedKittenClone": true,
+            "scale": 0.48,
+            "sharedGeometryAndMaterials": true
+          },
+          "localBounds": {
+            "min": [
+              -1.041905403137207,
+              -0.013000000268220901,
+              -2.652047872543335
+            ],
+            "max": [
+              1.041905403137207,
+              1.6491028346265453,
+              1.985927700996399
+            ]
+          },
+          "bodySize": [
+            1.7250969409942627,
+            1.604102832838406,
+            3.745927701741457
+          ],
+          "sprite": false,
+          "negativeScale": false,
+          "targetYaw": 0.22,
+          "bodyAtSea": true
+        }
+      },
+      "artwork": {
+        "version": "northern-sea-row-2",
+        "kind": "native painted fragments on a wider horizontal chart",
+        "nativeChart": {
+          "width": 6000,
+          "height": 1200
+        },
+        "sourceArtwork": {
+          "width": 1672,
+          "height": 941
+        },
+        "logicalScale": 1.25,
+        "islandsPerCopy": 5,
+        "copies": 2,
+        "components": [
+          {
+            "id": "faith",
+            "center": {
+              "x": 1100,
+              "y": 600
+            },
+            "offset": {
+              "x": 786,
+              "y": 146.5
+            },
+            "sourceSize": {
+              "width": 1672,
+              "height": 941
+            },
+            "sourceBounds": {
+              "left": 150,
+              "right": 478,
+              "top": 328,
+              "bottom": 579
+            },
+            "visualBounds": {
+              "left": 144,
+              "right": 494,
+              "top": 308,
+              "bottom": 595
+            },
+            "worldVisualBounds": {
+              "left": 930,
+              "right": 1280,
+              "top": 454.5,
+              "bottom": 741.5
+            }
+          },
+          {
+            "id": "mindfulness",
+            "center": {
+              "x": 2100,
+              "y": 600
+            },
+            "offset": {
+              "x": 1605.5,
+              "y": -103
+            },
+            "sourceSize": {
+              "width": 1672,
+              "height": 941
+            },
+            "sourceBounds": {
+              "left": 240,
+              "right": 749,
+              "top": 567,
+              "bottom": 839
+            },
+            "visualBounds": {
+              "left": 229,
+              "right": 763,
+              "top": 560,
+              "bottom": 855
+            },
+            "worldVisualBounds": {
+              "left": 1834.5,
+              "right": 2368.5,
+              "top": 457,
+              "bottom": 752
+            }
+          },
+          {
+            "id": "energy",
+            "center": {
+              "x": 3100,
+              "y": 600
+            },
+            "offset": {
+              "x": 2288,
+              "y": 154.5
+            },
+            "sourceSize": {
+              "width": 1672,
+              "height": 941
+            },
+            "sourceBounds": {
+              "left": 558,
+              "right": 1066,
+              "top": 331,
+              "bottom": 560
+            },
+            "visualBounds": {
+              "left": 545,
+              "right": 1084,
+              "top": 326,
+              "bottom": 575
+            },
+            "worldVisualBounds": {
+              "left": 2833,
+              "right": 3372,
+              "top": 480.5,
+              "bottom": 729.5
+            }
+          },
+          {
+            "id": "concentration",
+            "center": {
+              "x": 4100,
+              "y": 600
+            },
+            "offset": {
+              "x": 3005.5,
+              "y": -97
+            },
+            "sourceSize": {
+              "width": 1672,
+              "height": 941
+            },
+            "sourceBounds": {
+              "left": 795,
+              "right": 1394,
+              "top": 533,
+              "bottom": 861
+            },
+            "visualBounds": {
+              "left": 779,
+              "right": 1422,
+              "top": 509,
+              "bottom": 879
+            },
+            "worldVisualBounds": {
+              "left": 3784.5,
+              "right": 4427.5,
+              "top": 412,
+              "bottom": 782
+            }
+          },
+          {
+            "id": "wisdom",
+            "center": {
+              "x": 5100,
+              "y": 600
+            },
+            "offset": {
+              "x": 3677.5,
+              "y": 133.5
+            },
+            "sourceSize": {
+              "width": 1672,
+              "height": 941
+            },
+            "sourceBounds": {
+              "left": 1193,
+              "right": 1652,
+              "top": 322,
+              "bottom": 611
+            },
+            "visualBounds": {
+              "left": 1175,
+              "right": 1662,
+              "top": 306,
+              "bottom": 628
+            },
+            "worldVisualBounds": {
+              "left": 4852.5,
+              "right": 5339.5,
+              "top": 439.5,
+              "bottom": 761.5
+            }
+          }
+        ],
+        "snowGroups": [
+          {
+            "id": "mindfulness",
+            "offset": {
+              "x": 1555,
+              "y": 0
+            },
+            "camp": true
+          },
+          {
+            "id": "effort",
+            "offset": {
+              "x": 2300,
+              "y": 0
+            },
+            "camp": false
+          },
+          {
+            "id": "calm-four",
+            "offset": {
+              "x": 3000,
+              "y": 0
+            },
+            "camp": false
+          },
+          {
+            "id": "discrimination",
+            "offset": {
+              "x": 3670,
+              "y": 0
+            },
+            "camp": false
+          }
+        ],
+        "campCopies": 2,
+        "assets": [
+          {
+            "url": "http://127.0.0.1:3041/game25D/northsea/assets/northsea-region.png",
+            "width": 1672,
+            "height": 941
+          },
+          {
+            "url": "http://127.0.0.1:3041/game25D/northsea/assets/ocean-water-tile.png",
+            "width": 1254,
+            "height": 1254
+          },
+          {
+            "url": "http://127.0.0.1:3041/game25D/northsea/assets/northern-coast-tile.png",
+            "width": 2172,
+            "height": 724
+          }
+        ],
+        "noRasterResampling": true,
+        "disposed": false
+      },
+      "bounds": {
+        "left": 39.33615816756872,
+        "right": 105.12391130682505,
+        "top": 616.19889840143,
+        "bottom": 718.8833027417555,
+        "foot": {
+          "x": 73.80000000000001,
+          "y": 685
+        },
+        "insideViewport": true
+      }
+    },
+    {
+      "name": "phone-entry-first-model-and-controls",
+      "view": {
+        "x": 0,
+        "y": -456.72,
+        "width": 390,
+        "height": 844,
+        "scale": 0.9
+      },
+      "bounds": {
+        "left": 134.28615816756871,
+        "right": 200.07391130682504,
+        "top": 689.47889840143,
+        "bottom": 792.1633027417555,
+        "foot": {
+          "x": 168.75,
+          "y": 758.28
+        },
+        "insideViewport": true
+      },
+      "uiLayout": {
+        "placements": [
+          {
+            "id": "task",
+            "rect": {
+              "left": 8,
+              "top": 8,
+              "right": 382,
+              "bottom": 111.59375,
+              "width": 374,
+              "height": 103.59375
+            },
+            "moved": false
+          },
+          {
+            "id": "navigation",
+            "rect": {
+              "left": 8,
+              "top": 335,
+              "right": 64,
+              "bottom": 509,
+              "width": 56,
+              "height": 174
+            },
+            "moved": false
+          },
+          {
+            "id": "auto",
+            "rect": {
+              "left": 232,
+              "top": 164,
+              "right": 382,
+              "bottom": 212,
+              "width": 150,
+              "height": 48
+            },
+            "moved": true
+          },
+          {
+            "id": "overview",
+            "rect": {
+              "left": 325.984375,
+              "top": 400,
+              "right": 382,
+              "bottom": 444,
+              "width": 56.015625,
+              "height": 44
+            },
+            "moved": true
+          }
+        ],
+        "missing": [],
+        "actor": {
+          "left": 103.94999999999999,
+          "right": 233.55,
+          "top": 687,
+          "bottom": 803.64
+        }
+      }
+    },
+    {
+      "name": "horizontal-chart-world-overview-five-modules-one-camp",
+      "composition": [
+        {
+          "copy": "world",
+          "islands": [
+            {
+              "id": "faith",
+              "offsetX": "786",
+              "offsetY": "146.5"
+            },
+            {
+              "id": "mindfulness",
+              "offsetX": "1605.5",
+              "offsetY": "-103"
+            },
+            {
+              "id": "energy",
+              "offsetX": "2288",
+              "offsetY": "154.5"
+            },
+            {
+              "id": "concentration",
+              "offsetX": "3005.5",
+              "offsetY": "-97"
+            },
+            {
+              "id": "wisdom",
+              "offsetX": "3677.5",
+              "offsetY": "133.5"
+            }
+          ],
+          "campCopies": 1
+        },
+        {
+          "copy": "overview",
+          "islands": [
+            {
+              "id": "faith",
+              "offsetX": "786",
+              "offsetY": "146.5"
+            },
+            {
+              "id": "mindfulness",
+              "offsetX": "1605.5",
+              "offsetY": "-103"
+            },
+            {
+              "id": "energy",
+              "offsetX": "2288",
+              "offsetY": "154.5"
+            },
+            {
+              "id": "concentration",
+              "offsetX": "3005.5",
+              "offsetY": "-97"
+            },
+            {
+              "id": "wisdom",
+              "offsetX": "3677.5",
+              "offsetY": "133.5"
+            }
+          ],
+          "campCopies": 1
+        }
+      ],
+      "artwork": {
+        "version": "northern-sea-row-2",
+        "kind": "native painted fragments on a wider horizontal chart",
+        "nativeChart": {
+          "width": 6000,
+          "height": 1200
+        },
+        "sourceArtwork": {
+          "width": 1672,
+          "height": 941
+        },
+        "logicalScale": 1.25,
+        "islandsPerCopy": 5,
+        "copies": 2,
+        "components": [
+          {
+            "id": "faith",
+            "center": {
+              "x": 1100,
+              "y": 600
+            },
+            "offset": {
+              "x": 786,
+              "y": 146.5
+            },
+            "sourceSize": {
+              "width": 1672,
+              "height": 941
+            },
+            "sourceBounds": {
+              "left": 150,
+              "right": 478,
+              "top": 328,
+              "bottom": 579
+            },
+            "visualBounds": {
+              "left": 144,
+              "right": 494,
+              "top": 308,
+              "bottom": 595
+            },
+            "worldVisualBounds": {
+              "left": 930,
+              "right": 1280,
+              "top": 454.5,
+              "bottom": 741.5
+            }
+          },
+          {
+            "id": "mindfulness",
+            "center": {
+              "x": 2100,
+              "y": 600
+            },
+            "offset": {
+              "x": 1605.5,
+              "y": -103
+            },
+            "sourceSize": {
+              "width": 1672,
+              "height": 941
+            },
+            "sourceBounds": {
+              "left": 240,
+              "right": 749,
+              "top": 567,
+              "bottom": 839
+            },
+            "visualBounds": {
+              "left": 229,
+              "right": 763,
+              "top": 560,
+              "bottom": 855
+            },
+            "worldVisualBounds": {
+              "left": 1834.5,
+              "right": 2368.5,
+              "top": 457,
+              "bottom": 752
+            }
+          },
+          {
+            "id": "energy",
+            "center": {
+              "x": 3100,
+              "y": 600
+            },
+            "offset": {
+              "x": 2288,
+              "y": 154.5
+            },
+            "sourceSize": {
+              "width": 1672,
+              "height": 941
+            },
+            "sourceBounds": {
+              "left": 558,
+              "right": 1066,
+              "top": 331,
+              "bottom": 560
+            },
+            "visualBounds": {
+              "left": 545,
+              "right": 1084,
+              "top": 326,
+              "bottom": 575
+            },
+            "worldVisualBounds": {
+              "left": 2833,
+              "right": 3372,
+              "top": 480.5,
+              "bottom": 729.5
+            }
+          },
+          {
+            "id": "concentration",
+            "center": {
+              "x": 4100,
+              "y": 600
+            },
+            "offset": {
+              "x": 3005.5,
+              "y": -97
+            },
+            "sourceSize": {
+              "width": 1672,
+              "height": 941
+            },
+            "sourceBounds": {
+              "left": 795,
+              "right": 1394,
+              "top": 533,
+              "bottom": 861
+            },
+            "visualBounds": {
+              "left": 779,
+              "right": 1422,
+              "top": 509,
+              "bottom": 879
+            },
+            "worldVisualBounds": {
+              "left": 3784.5,
+              "right": 4427.5,
+              "top": 412,
+              "bottom": 782
+            }
+          },
+          {
+            "id": "wisdom",
+            "center": {
+              "x": 5100,
+              "y": 600
+            },
+            "offset": {
+              "x": 3677.5,
+              "y": 133.5
+            },
+            "sourceSize": {
+              "width": 1672,
+              "height": 941
+            },
+            "sourceBounds": {
+              "left": 1193,
+              "right": 1652,
+              "top": 322,
+              "bottom": 611
+            },
+            "visualBounds": {
+              "left": 1175,
+              "right": 1662,
+              "top": 306,
+              "bottom": 628
+            },
+            "worldVisualBounds": {
+              "left": 4852.5,
+              "right": 5339.5,
+              "top": 439.5,
+              "bottom": 761.5
+            }
+          }
+        ],
+        "snowGroups": [
+          {
+            "id": "mindfulness",
+            "offset": {
+              "x": 1555,
+              "y": 0
+            },
+            "camp": true
+          },
+          {
+            "id": "effort",
+            "offset": {
+              "x": 2300,
+              "y": 0
+            },
+            "camp": false
+          },
+          {
+            "id": "calm-four",
+            "offset": {
+              "x": 3000,
+              "y": 0
+            },
+            "camp": false
+          },
+          {
+            "id": "discrimination",
+            "offset": {
+              "x": 3670,
+              "y": 0
+            },
+            "camp": false
+          }
+        ],
+        "campCopies": 2,
+        "assets": [
+          {
+            "url": "http://127.0.0.1:3041/game25D/northsea/assets/northsea-region.png",
+            "width": 1672,
+            "height": 941
+          },
+          {
+            "url": "http://127.0.0.1:3041/game25D/northsea/assets/ocean-water-tile.png",
+            "width": 1254,
+            "height": 1254
+          },
+          {
+            "url": "http://127.0.0.1:3041/game25D/northsea/assets/northern-coast-tile.png",
+            "width": 2172,
+            "height": 724
+          }
+        ],
+        "noRasterResampling": true,
+        "disposed": false
+      }
+    },
+    {
+      "name": "boat-eight-way-north",
+      "beforeYaw": 0.22,
+      "yaw": 3.1319137670300727,
+      "expectedFromXZ": 3.141592653589793,
+      "dx": 0,
+      "dz": -4.200000000000003,
+      "forward": [
+        0.009678735439383036,
+        0,
+        -0.9999531599431517
+      ],
+      "targetYaw": 3.141592653589793,
+      "frames": 12,
+      "boatBounds": {
+        "left": 594.4414584888679,
+        "right": 640.4192819714493,
+        "top": 497.0680678605705,
+        "bottom": 594.8189647308791,
+        "foot": {
+          "x": 617.5,
+          "y": 553.3512728107564
+        },
+        "insideViewport": true
+      }
+    },
+    {
+      "name": "boat-eight-way-northeast",
+      "beforeYaw": 3.1319137670300727,
+      "yaw": 2.358079488035133,
+      "expectedFromXZ": 2.356194490192417,
+      "dx": 2.969848480983046,
+      "dz": -2.9698484809834724,
+      "forward": [
+        0.7057726309672351,
+        0,
+        -0.7084384189028621
+      ],
+      "targetYaw": 2.356194490192417,
+      "frames": 36,
+      "boatBounds": {
+        "left": 625.2755649777756,
+        "right": 727.8670946628106,
+        "top": 449.4729919303947,
+        "bottom": 548.7281723815416,
+        "foot": {
+          "x": 681.6487271892338,
+          "y": 507.99127281075675
+        },
+        "insideViewport": true
+      }
+    },
+    {
+      "name": "boat-eight-way-east",
+      "beforeYaw": 2.358079488035133,
+      "yaw": 1.5742072820439363,
+      "expectedFromXZ": 1.5707963267948966,
+      "dx": 3.9194399999997245,
+      "dz": 0,
+      "forward": [
+        0.9999941826977846,
+        0,
+        -0.003410948634851474
+      ],
+      "targetYaw": 1.5707963267948966,
+      "frames": 58,
+      "boatBounds": {
+        "left": 708.9479664484445,
+        "right": 809.2811839250812,
+        "top": 466.1758322201655,
+        "bottom": 524.8523891291204,
+        "foot": {
+          "x": 766.3086311892284,
+          "y": 507.99127281075675
+        },
+        "insideViewport": true
+      }
+    },
+    {
+      "name": "boat-eight-way-southeast",
+      "beforeYaw": 1.5742072820439363,
+      "yaw": 0.7880113935365304,
+      "expectedFromXZ": 0.785398163397416,
+      "dx": 2.9698484809832735,
+      "dz": 2.9698484809834653,
+      "forward": [
+        0.7089521974308154,
+        0,
+        0.7052565361327878
+      ],
+      "targetYaw": 0.7853981633973766,
+      "frames": 81,
+      "boatBounds": {
+        "left": 773.9736659079074,
+        "right": 876.7405078866084,
+        "top": 487.7036333887433,
+        "bottom": 586.8346115240333,
+        "foot": {
+          "x": 830.4573583784668,
+          "y": 553.3512728107562
+        },
+        "insideViewport": true
+      }
+    },
+    {
+      "name": "boat-eight-way-south",
+      "beforeYaw": 0.7880113935365304,
+      "yaw": 0.003398251853942458,
+      "expectedFromXZ": 0,
+      "dx": 0,
+      "dz": 3.9211200000000126,
+      "forward": [
+        0.0033982453133786575,
+        0,
+        0.9999942259477252
+      ],
+      "targetYaw": 0,
+      "frames": 106,
+      "boatBounds": {
+        "left": 807.7576657367739,
+        "right": 853.1081564015358,
+        "top": 546.882086826806,
+        "bottom": 644.4360029631843,
+        "foot": {
+          "x": 830.4573583784668,
+          "y": 613.2405245146342
+        },
+        "insideViewport": true
+      }
+    },
+    {
+      "name": "boat-eight-way-southwest",
+      "beforeYaw": 0.003398251853942458,
+      "yaw": -0.7819965261844002,
+      "expectedFromXZ": -0.7853981633973861,
+      "dx": -2.7726505418458203,
+      "dz": 2.772650541846165,
+      "forward": [
+        -0.7046973740744522,
+        0,
+        0.7095080062779923
+      ],
+      "targetYaw": -0.7853981633973766,
+      "frames": 131,
+      "boatBounds": {
+        "left": 724.3717922304305,
+        "right": 826.9037448500387,
+        "top": 589.8364800834561,
+        "bottom": 689.1332058191349,
+        "foot": {
+          "x": 770.5681066745974,
+          "y": 655.5886205146339
+        },
+        "insideViewport": true
+      }
+    },
+    {
+      "name": "boat-eight-way-west",
+      "beforeYaw": -0.7819965261844002,
+      "yaw": -1.5688705982896738,
+      "expectedFromXZ": -1.5707963267948966,
+      "dx": -4.19831999999974,
+      "dz": 0,
+      "forward": [
+        -0.999998145785435,
+        0,
+        0.0019257273149848597
+      ],
+      "targetYaw": -1.5707963267948966,
+      "frames": 155,
+      "boatBounds": {
+        "left": 636.9450970765396,
+        "right": 737.2118612992779,
+        "top": 613.798574376653,
+        "bottom": 672.3700470886253,
+        "foot": {
+          "x": 679.8843946746028,
+          "y": 655.5886205146339
+        },
+        "insideViewport": true
+      }
+    }
+  ],
+  "errors": [],
+  "http": [],
+  "screenshots": [
+    "/workspace/artifacts/sutrazen-northsea-row2/browser/sea-entry-ipad.png",
+    "/workspace/artifacts/sutrazen-northsea-row2/browser/sea-entry-phone-early.png",
+    "/workspace/artifacts/sutrazen-northsea-row2/browser/horizontal-overview-ipad.png",
+    "/workspace/artifacts/sutrazen-northsea-row2/browser/heading-north.png",
+    "/workspace/artifacts/sutrazen-northsea-row2/browser/heading-northeast.png",
+    "/workspace/artifacts/sutrazen-northsea-row2/browser/heading-east.png",
+    "/workspace/artifacts/sutrazen-northsea-row2/browser/heading-southeast.png",
+    "/workspace/artifacts/sutrazen-northsea-row2/browser/heading-south.png",
+    "/workspace/artifacts/sutrazen-northsea-row2/browser/heading-southwest.png",
+    "/workspace/artifacts/sutrazen-northsea-row2/browser/heading-west.png",
+    "/workspace/artifacts/sutrazen-northsea-row2/browser/failure.png"
+  ],
+  "sourceSHA256": {
+    "game25D/northsea/README.md": "8e7a7d2d0a2743d5d6679d4d5d48b7a2231cbef83211232be53bfc82dbdf6803",
+    "game25D/northsea/boat-model.js": "557b677044e4c8e739d194739f428887b2be1d6f108252ec853dbbb64257958c",
+    "game25D/northsea/chart-art.css": "af90a26d63a046a7e8566a073313d1a99f2cacc284485e74a6e8b05f2bce80c0",
+    "game25D/northsea/chart-art.js": "9e4f06fe08ade8944aed08aa516b2051d8669c1bf33219023c0530a69e91ee60",
+    "game25D/northsea/geography.js": "7f43bf42348d536fc0541f6fa37a489ed9876d25b825ef41d59407cc2c918638",
+    "game25D/northsea/index.html": "ca961256f6f4e45c2803a91c6ed365181a8fd1e9c45a70ae4ffe46e0be157033",
+    "game25D/northsea/layout.js": "5ac43a658e32ac3740f52c77aeb77586672a9bddffe7c4689b5ee7d167ce1d34",
+    "game25D/northsea/navigation.js": "76eaa6fb6a6f0bc9dd9f6a956d607693a01ba624f12ce0df193d461c9aefbc25",
+    "game25D/northsea/northsea.css": "fbc1fbb975c4fa71a2d4ff147babf65ca77593de34d2ab71a9d2967a97267726",
+    "game25D/northsea/northsea.js": "2715f76be741bcec7ab1b340ebb725374164c53fcea400947901b8a54ff5fe60",
+    "game25D/northsea/occlusion.js": "d316d14af2cf0df186d5f323b8d1a6556e4ec214187d1ba505402b40183e6509",
+    "game25D/northsea/position-migration.js": "0105471a24acaf746debc4cf13e7fe94f86763dba0521ac23b4a505e0091174b",
+    "game25D/northsea/routes.js": "903433d81027b5981db9a602c765d36880771709b4e6d398dd2e26c07bd510e7",
+    "game25D/northsea/terrain.js": "86a1e379aa2715e3e5629caa9f9abcd3fe85b5522c343d381b7022b725e6c2dc",
+    "game25D/northsea/traveller.js": "bc8ff9380dfd8332c10dc01cf4394dbd583be4d94e1fa8769f2a23c64faa2970",
+    "game25D/northsea/water-layout.js": "7e963fdef722de3e487c4284275f15e3aafd35083e5a42e38ef7afd7f72dc695",
+    "game25D/northsea/assets/northern-coast-tile.png": "f2f9aed5f9a4ce4a46c82881bbb11423ea54398458dda21a97dd70fbe240d1e4",
+    "game25D/northsea/assets/northern-coast-tile.prompt.txt": "15c25e28dc10a281e429902ded007eab27c4dd8d40788d444139a184009ab227",
+    "game25D/northsea/assets/northern-coast-tile.provenance.json": "2e491b316552a6b085c1e2ef42a5c50e8ce0ad2b2e05069e1ad464abf5feb502",
+    "game25D/northsea/assets/northsea-region.png": "69270859867f6c5b09cb2b69874b4ad1717eee5198e12cdc294d9adedd86ba17",
+    "game25D/northsea/assets/northsea-region.prompt.txt": "f3ea5c44f06aa0195259353c14e69887837c70d5a1e4da042f10bc4c35c8e937",
+    "game25D/northsea/assets/northsea-region.provenance.json": "9c57198abc5bb78a57ae4cea5e37a91f297bd1f9073d398fc407a6db22d95c23",
+    "game25D/northsea/assets/ocean-water-tile.png": "30ac43b0dff2e7c9c1ec419f140ae005bdfbd834261a750f4d8130db8db627b9",
+    "game25D/northsea/assets/ocean-water-tile.prompt.txt": "42a121537857fde5473347b67e906c6635fdfca307b299a93aee94d2cf1e6fbd",
+    "game25D/northsea/assets/ocean-water-tile.provenance.json": "ef9f462a8e9ac7510df1fcadff44860d073dd0c2cf5b61e68c4290082c5a1508",
+    "game25D/painted-traveller.js": "af91d9f9eb40acc2b13cba770679fd623d3a5c3cfb7ca25de66c081f141d0cee",
+    "game25D/region-scene.js": "3f65d37f2965f2884212ac81e016a6cfd04feb4eb7e695b4080e292438c18ee6",
+    "game25D/regions.js": "65f98ef25dd708e39e66547be36be9607479f5f016e4123116f1370e781e1b1a",
+    "game25D/region-fast-travel.js": "82d5b1e8864cc57e214cfe22105c55dc1c359e6fd21b8f7f34de465b8480d2b6"
+  },
+  "error": "AssertionError [ERR_ASSERTION]: northwest bow must follow world displacement\n    at file:///workspace/artifacts/sutrazen-northsea-row2/check-browser.mjs:72:3",
+  "failedState": {
+    "version": "northern-sea-row-2",
+    "ready": true,
+    "moving": false,
+    "blocked": false,
+    "totalDistance": 32.48111999999836,
+    "position": {
+      "x": 130.0778189078047,
+      "z": 31.251011373108156,
+      "y": 0,
+      "height": 0
+    },
+    "projectedFoot": {
+      "x": 6871.8676537873125,
+      "y": 1280.3472494607047
+    },
+    "view": {
+      "x": -5570,
+      "y": -530,
+      "width": 1180,
+      "height": 820,
+      "scale": 0.9
+    },
+    "uiLayout": {
+      "placements": [
+        {
+          "id": "task",
+          "rect": {
+            "left": 12,
+            "top": 12,
+            "right": 372,
+            "bottom": 130.296875,
+            "width": 360,
+            "height": 118.296875
+          },
+          "moved": false
+        },
+        {
+          "id": "navigation",
+          "rect": {
+            "left": 10,
+            "top": 318.125,
+            "right": 86,
+            "bottom": 501.875,
+            "width": 76,
+            "height": 183.75
+          },
+          "moved": false
+        },
+        {
+          "id": "auto",
+          "rect": {
+            "left": 978,
+            "top": 692,
+            "right": 1168,
+            "bottom": 740,
+            "width": 190,
+            "height": 48
+          },
+          "moved": false
+        },
+        {
+          "id": "overview",
+          "rect": {
+            "left": 1093.984375,
+            "top": 12,
+            "right": 1168,
+            "bottom": 56,
+            "width": 74.015625,
+            "height": 44
+          },
+          "moved": false
+        }
+      ],
+      "missing": [],
+      "actor": {
+        "left": 549.8808884085813,
+        "right": 679.4808884085812,
+        "top": 551.0325245146344,
+        "bottom": 667.6725245146343
+      }
+    },
+    "selected": "faculties_overview",
+    "currentBookId": "five-roots-powers",
+    "currentLandmarkId": "faculties_overview",
+    "completedIds": [
+      "four-truths",
+      "five-aggregates",
+      "six-senses",
+      "twelve-links",
+      "eightfold-path",
+      "four-purities-six-recollections",
+      "mindfulness",
+      "right-effort",
+      "anapana",
+      "iddhipada",
+      "four-jhanas"
+    ],
+    "joystick": {
+      "x": 0,
+      "y": 0,
+      "magnitude": 0,
+      "active": false
+    },
+    "actor": {
+      "kind": "approved single 3D traveller projected over painted terrain",
+      "position": [
+        130.0778189078047,
+        0,
+        31.251011373108156
+      ],
+      "yaw": -2.3448962440845715,
+      "projectedFoot": {
+        "x": 6871.8676537873125,
+        "y": 1280.3472494607047
+      },
+      "projection": {
+        "origin": {
+          "x": 3750,
+          "y": 750
+        },
+        "pixelsPerWorldUnit": 24,
+        "pitch": 0.7853981633974483
+      },
+      "camera": {
+        "fixed": true,
+        "position": [
+          130.0778189078047,
+          13.777922061357856,
+          43.978933434466015
+        ],
+        "quaternion": [
+          -0.38268343236508967,
+          0,
+          0,
+          0.9238795325112867
+        ],
+        "frustum": [
+          -6.666666666666667,
+          6.666666666666667,
+          6.666666666666667,
+          -6.666666666666667
+        ]
+      },
+      "canvas": {
+        "width": 320,
+        "height": 320,
+        "pixelRatio": 1,
+        "displayScale": 0.9,
+        "offset": {
+          "x": -160,
+          "y": -177.819
+        }
+      },
+      "composedRootProjectionError": 0.0000908859010451124,
+      "gait": {
+        "distance": 0,
+        "phase": 0.31000000000000005,
+        "weight": 0,
+        "moving": false,
+        "frames": 2,
+        "strideLength": 1.65,
+        "lift": 0.22,
+        "lockFeet": true,
+        "feet": [
+          {
+            "side": -1,
+            "contact": true,
+            "lift": 0,
+            "swing": 0,
+            "pitch": 0,
+            "local": [
+              -0.22499999217689037,
+              0.09500000113621354,
+              0.2000000001862503
+            ],
+            "world": [
+              130.09210016246337,
+              0.09500000113621354,
+              30.95031045472001
+            ]
+          },
+          {
+            "side": 1,
+            "contact": false,
+            "lift": 0,
+            "swing": 0,
+            "pitch": 0,
+            "local": [
+              0.22499999217689037,
+              0.09500000113621354,
+              0.2000000001862503
+            ],
+            "world": [
+              129.77751743411216,
+              0.09500000113621354,
+              31.272083189645617
+            ]
+          }
+        ],
+        "body": {
+          "bob": 0,
+          "sway": 0,
+          "lean": 0
+        },
+        "rig": {
+          "body": "walking-body-pivot",
+          "head": "walking-head-counterbalance",
+          "robe": "walking-robe-pivot",
+          "arms": [
+            "walking-left-arm",
+            "walking-right-arm"
+          ],
+          "tail": "walking-tail-pivot"
+        },
+        "geometryAndPaintChanged": false
+      },
+      "terrainContacts": {
+        "updates": 178,
+        "terrainFootCorrection": true,
+        "basePoseRestoredBeforeGait": true,
+        "phase": 0.31000000000000005,
+        "feet": [
+          {
+            "name": "walking-left-foot",
+            "contact": true,
+            "world": [
+              130.09210016246337,
+              0.09500000113621354,
+              30.95031045472
+            ],
+            "normal": [
+              0,
+              1,
+              0
+            ],
+            "clearance": 0,
+            "terrainHeight": 0
+          },
+          {
+            "name": "walking-right-foot",
+            "contact": true,
+            "world": [
+              129.77751743411216,
+              0.09500000113621354,
+              31.272083189645606
+            ],
+            "normal": [
+              0,
+              1,
+              0
+            ],
+            "clearance": 0,
+            "terrainHeight": 0
+          }
+        ]
+      },
+      "shadow": {
+        "kind": "actual animated-mesh directional projection",
+        "resolution": 512,
+        "maximumUpdatesPerSecond": 20,
+        "actorMeshes": 37,
+        "updates": 0,
+        "lastDrawCalls": 0,
+        "lastTriangles": 0,
+        "worldShadowSettingsUnchanged": true,
+        "usesBlob": false,
+        "receiverY": 0,
+        "terrainReceiver": true,
+        "vertices": 625,
+        "opacity": 0.24,
+        "softness": 2.4,
+        "sunDirection": [
+          -4,
+          16,
+          6
+        ]
+      },
+      "art": {
+        "characters": {
+          "style": "round storybook toy-like kitten proportions",
+          "defaultSourcesUntouched": true,
+          "changedMeshCount": 26,
+          "standing": {
+            "meshes": 37,
+            "vertices": 40617,
+            "triangles": 38744,
+            "finite": true,
+            "min": [
+              -0.9221775531768799,
+              0.004999999888241291,
+              -0.5776038765907288
+            ],
+            "max": [
+              0.9221775531768799,
+              2.481735183096126,
+              0.6033847127118832
+            ],
+            "size": [
+              1.8443551063537598,
+              2.4767351832078845,
+              1.180988589302612
+            ]
+          },
+          "companion": null,
+          "replacements": [
+            {
+              "name": "left rounded ear shell",
+              "reason": "new broad rounded-triangle ear"
+            },
+            {
+              "name": "recessed rose ear",
+              "reason": "new broad rounded-triangle ear"
+            },
+            {
+              "name": "soft ivory inner-ear tuft",
+              "reason": "soft rounded inner-ear fur"
+            },
+            {
+              "name": "right rounded ear shell",
+              "reason": "new broad rounded-triangle ear"
+            },
+            {
+              "name": "recessed rose ear",
+              "reason": "new broad rounded-triangle ear"
+            },
+            {
+              "name": "soft ivory inner-ear tuft",
+              "reason": "soft rounded inner-ear fur"
+            },
+            {
+              "name": "continuous folded golden robe",
+              "reason": "compact continuous robe with a round hem"
+            },
+            {
+              "name": "ivory inner V collar",
+              "reason": "collar follows compact torso"
+            },
+            {
+              "name": "overlapping diagonal robe lapel",
+              "reason": "collar follows compact torso"
+            },
+            {
+              "name": "underlapping robe collar",
+              "reason": "collar follows compact torso"
+            },
+            {
+              "name": "stitched lapel edge",
+              "reason": "collar follows compact torso"
+            },
+            {
+              "name": "curved tapering ringed tail",
+              "reason": "short fluffy cat tail with a soft lofted silhouette and rounded end"
+            },
+            {
+              "name": "soft tapered robe sleeve",
+              "reason": "short bent sleeve, shoulder to abdomen"
+            },
+            {
+              "name": "soft tapered robe sleeve",
+              "reason": "short bent sleeve, shoulder to abdomen"
+            },
+            {
+              "name": "gently folded paw",
+              "reason": "short round paw held before the torso"
+            },
+            {
+              "name": "gently folded paw",
+              "reason": "short round paw held before the torso"
+            },
+            {
+              "name": "fine paw crease",
+              "reason": "small crease follows raised paw"
+            },
+            {
+              "name": "fine paw crease",
+              "reason": "small crease follows raised paw"
+            },
+            {
+              "name": "fine paw crease",
+              "reason": "small crease follows raised paw"
+            },
+            {
+              "name": "fine paw crease",
+              "reason": "small crease follows raised paw"
+            },
+            {
+              "name": "small tapered bare foot",
+              "reason": "short softly tapered foot"
+            },
+            {
+              "name": "small tapered bare foot",
+              "reason": "short softly tapered foot"
+            },
+            {
+              "name": "rounded toe crease",
+              "reason": "toe detail follows short foot"
+            },
+            {
+              "name": "rounded toe crease",
+              "reason": "toe detail follows short foot"
+            },
+            {
+              "name": "rounded toe crease",
+              "reason": "toe detail follows short foot"
+            },
+            {
+              "name": "rounded toe crease",
+              "reason": "toe detail follows short foot"
+            }
+          ],
+          "faces": [
+            {
+              "name": "sculpted continuous cheek-and-chin head",
+              "faceGeometryAndUVUnchanged": true,
+              "originalPaintTexture": "5882cd41-f048-4e7b-a4ab-e7048ea00702",
+              "eyeStyle": "original solid painted coffee dots"
+            }
+          ]
+        },
+        "materials": {
+          "style": "vivid-sunny-storybook-surfaces",
+          "generatedTextures": 12,
+          "textureObjects": 12,
+          "clonedMaterials": 13,
+          "replacedMaterialSlots": 37,
+          "geometryChanged": false,
+          "externalAssets": false,
+          "eyeChecks": [
+            {
+              "role": "fur original paint retained",
+              "sourceTexture": "5882cd41-f048-4e7b-a4ab-e7048ea00702",
+              "protectedPixels": 524288,
+              "changedProtectedPixels": 0,
+              "bumpNeutralAtEyes": true,
+              "method": "original face CanvasTexture unchanged; detail modulation masked in face UV window"
+            }
+          ],
+          "allProtectedEyePixelsExact": true,
+          "coastDepthAtlas": null,
+          "landmarkMaterialSlots": 0,
+          "biomeMaterialSlots": {
+            "islands": 0,
+            "mainland": 0,
+            "south": 0,
+            "harbor": 0
+          },
+          "uvlessHeroMeshes": [
+            "overlapping diagonal robe lapel",
+            "underlapping robe collar"
+          ],
+          "roughness": "matte fur/cloth/sandstone; softly reflective blue water",
+          "grassAverage": "#58b72a",
+          "palette": {
+            "grass": "#58b72a",
+            "ocean": "#087bc8",
+            "shallows": "#24c8da",
+            "freshwater": "#0fa1b1",
+            "road": "#e4b654"
+          },
+          "retainedOriginalPaintMaps": 2,
+          "sharedFurTemplates": 2,
+          "textureMemoryEstimateMiB": 14.7
+        }
+      },
+      "attachment": {
+        "kind": "North Sea boat in the original traveller scene",
+        "transport": "boat",
+        "groundShadow": false,
+        "renderers": 1,
+        "canvasCount": 1,
+        "boat": {
+          "kind": "solid Three.js wooden boat",
+          "bowAxis": "+Z",
+          "yaw": -2.3448962440845715,
+          "forward": [
+            -0.7150505469187658,
+            0,
+            -0.6990727539757033
+          ],
+          "position": [
+            130.0778189078047,
+            0,
+            31.251011373108156
+          ],
+          "moving": false,
+          "reducedMotion": false,
+          "bob": -0.010500211211533291,
+          "roll": -0.0019525530710285343,
+          "passenger": {
+            "approvedKittenClone": true,
+            "scale": 0.48,
+            "sharedGeometryAndMaterials": true
+          },
+          "localBounds": {
+            "min": [
+              -1.041905403137207,
+              -0.013000000268220901,
+              -2.652047872543335
+            ],
+            "max": [
+              1.041905403137207,
+              1.6491028346265453,
+              1.985927700996399
+            ]
+          },
+          "bodySize": [
+            1.7250969409942627,
+            1.604102832838406,
+            3.745927701741457
+          ],
+          "sprite": false,
+          "negativeScale": false
+        }
+      },
+      "render": {
+        "frames": 177,
+        "drawCalls": 49,
+        "triangles": 39700
+      },
+      "distance": 0,
+      "moving": false,
+      "disposed": false,
+      "transport": "boat",
+      "sailing": true,
+      "boat": {
+        "kind": "solid Three.js wooden boat",
+        "bowAxis": "+Z",
+        "yaw": -2.3448962440845715,
+        "forward": [
+          -0.7150505469187658,
+          0,
+          -0.6990727539757033
+        ],
+        "position": [
+          130.0778189078047,
+          0,
+          31.251011373108156
+        ],
+        "moving": false,
+        "reducedMotion": false,
+        "bob": -0.010500211211533291,
+        "roll": -0.0019525530710285343,
+        "passenger": {
+          "approvedKittenClone": true,
+          "scale": 0.48,
+          "sharedGeometryAndMaterials": true
+        },
+        "localBounds": {
+          "min": [
+            -1.041905403137207,
+            -0.013000000268220901,
+            -2.652047872543335
+          ],
+          "max": [
+            1.041905403137207,
+            1.6491028346265453,
+            1.985927700996399
+          ]
+        },
+        "bodySize": [
+          1.7250969409942627,
+          1.604102832838406,
+          3.745927701741457
+        ],
+        "sprite": false,
+        "negativeScale": false,
+        "targetYaw": -2.356194490192417,
+        "bodyAtSea": true
+      }
+    },
+    "ferry": null,
+    "artwork": {
+      "version": "northern-sea-row-2",
+      "kind": "native painted fragments on a wider horizontal chart",
+      "nativeChart": {
+        "width": 6000,
+        "height": 1200
+      },
+      "sourceArtwork": {
+        "width": 1672,
+        "height": 941
+      },
+      "logicalScale": 1.25,
+      "islandsPerCopy": 5,
+      "copies": 2,
+      "components": [
+        {
+          "id": "faith",
+          "center": {
+            "x": 1100,
+            "y": 600
+          },
+          "offset": {
+            "x": 786,
+            "y": 146.5
+          },
+          "sourceSize": {
+            "width": 1672,
+            "height": 941
+          },
+          "sourceBounds": {
+            "left": 150,
+            "right": 478,
+            "top": 328,
+            "bottom": 579
+          },
+          "visualBounds": {
+            "left": 144,
+            "right": 494,
+            "top": 308,
+            "bottom": 595
+          },
+          "worldVisualBounds": {
+            "left": 930,
+            "right": 1280,
+            "top": 454.5,
+            "bottom": 741.5
+          }
+        },
+        {
+          "id": "mindfulness",
+          "center": {
+            "x": 2100,
+            "y": 600
+          },
+          "offset": {
+            "x": 1605.5,
+            "y": -103
+          },
+          "sourceSize": {
+            "width": 1672,
+            "height": 941
+          },
+          "sourceBounds": {
+            "left": 240,
+            "right": 749,
+            "top": 567,
+            "bottom": 839
+          },
+          "visualBounds": {
+            "left": 229,
+            "right": 763,
+            "top": 560,
+            "bottom": 855
+          },
+          "worldVisualBounds": {
+            "left": 1834.5,
+            "right": 2368.5,
+            "top": 457,
+            "bottom": 752
+          }
+        },
+        {
+          "id": "energy",
+          "center": {
+            "x": 3100,
+            "y": 600
+          },
+          "offset": {
+            "x": 2288,
+            "y": 154.5
+          },
+          "sourceSize": {
+            "width": 1672,
+            "height": 941
+          },
+          "sourceBounds": {
+            "left": 558,
+            "right": 1066,
+            "top": 331,
+            "bottom": 560
+          },
+          "visualBounds": {
+            "left": 545,
+            "right": 1084,
+            "top": 326,
+            "bottom": 575
+          },
+          "worldVisualBounds": {
+            "left": 2833,
+            "right": 3372,
+            "top": 480.5,
+            "bottom": 729.5
+          }
+        },
+        {
+          "id": "concentration",
+          "center": {
+            "x": 4100,
+            "y": 600
+          },
+          "offset": {
+            "x": 3005.5,
+            "y": -97
+          },
+          "sourceSize": {
+            "width": 1672,
+            "height": 941
+          },
+          "sourceBounds": {
+            "left": 795,
+            "right": 1394,
+            "top": 533,
+            "bottom": 861
+          },
+          "visualBounds": {
+            "left": 779,
+            "right": 1422,
+            "top": 509,
+            "bottom": 879
+          },
+          "worldVisualBounds": {
+            "left": 3784.5,
+            "right": 4427.5,
+            "top": 412,
+            "bottom": 782
+          }
+        },
+        {
+          "id": "wisdom",
+          "center": {
+            "x": 5100,
+            "y": 600
+          },
+          "offset": {
+            "x": 3677.5,
+            "y": 133.5
+          },
+          "sourceSize": {
+            "width": 1672,
+            "height": 941
+          },
+          "sourceBounds": {
+            "left": 1193,
+            "right": 1652,
+            "top": 322,
+            "bottom": 611
+          },
+          "visualBounds": {
+            "left": 1175,
+            "right": 1662,
+            "top": 306,
+            "bottom": 628
+          },
+          "worldVisualBounds": {
+            "left": 4852.5,
+            "right": 5339.5,
+            "top": 439.5,
+            "bottom": 761.5
+          }
+        }
+      ],
+      "snowGroups": [
+        {
+          "id": "mindfulness",
+          "offset": {
+            "x": 1555,
+            "y": 0
+          },
+          "camp": true
+        },
+        {
+          "id": "effort",
+          "offset": {
+            "x": 2300,
+            "y": 0
+          },
+          "camp": false
+        },
+        {
+          "id": "calm-four",
+          "offset": {
+            "x": 3000,
+            "y": 0
+          },
+          "camp": false
+        },
+        {
+          "id": "discrimination",
+          "offset": {
+            "x": 3670,
+            "y": 0
+          },
+          "camp": false
+        }
+      ],
+      "campCopies": 2,
+      "assets": [
+        {
+          "url": "http://127.0.0.1:3041/game25D/northsea/assets/northsea-region.png",
+          "width": 1672,
+          "height": 941
+        },
+        {
+          "url": "http://127.0.0.1:3041/game25D/northsea/assets/ocean-water-tile.png",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "url": "http://127.0.0.1:3041/game25D/northsea/assets/northern-coast-tile.png",
+          "width": 2172,
+          "height": 724
+        }
+      ],
+      "noRasterResampling": true,
+      "disposed": false
+    },
+    "water": {
+      "region": "northsea",
+      "particleCount": 206,
+      "areaCount": 11,
+      "active": true,
+      "paused": false,
+      "reducedMotion": false,
+      "hidden": false,
+      "destroyed": false,
+      "nativeSize": [
+        6000,
+        1200
+      ],
+      "positions": [
+        {
+          "area": "southern-ocean",
+          "x": 467.4079888558481,
+          "y": 914.5486227143556,
+          "type": "ripple",
+          "width": 18.873737753834575,
+          "height": 3.0185342624783518,
+          "size": 18.873737753834575,
+          "extentX": 11.569293142147362,
+          "extentY": 2.6903791869878773,
+          "radius": 11.877991580175308,
+          "duration": 5555.859505082481,
+          "delay": -3662.9183797805067,
+          "strength": 0.9041047768341377
+        },
+        {
+          "area": "southern-ocean",
+          "x": 1615.307746969629,
+          "y": 1071.7055150168017,
+          "type": "ripple",
+          "width": 14.279055209830403,
+          "height": 2.808367275563069,
+          "size": 14.279055209830403,
+          "extentX": 8.996270917505026,
+          "extentY": 2.572685674315319,
+          "radius": 9.356901303314787,
+          "duration": 4062.133614346385,
+          "delay": -1943.5104406120652,
+          "strength": 0.7814814213942737
+        },
+        {
+          "area": "southern-ocean",
+          "x": 4287.937782277586,
+          "y": 1001.4863325562328,
+          "type": "star",
+          "width": 10.798848432023078,
+          "height": 10.798848432023078,
+          "size": 10.798848432023078,
+          "extentX": 7.047355121932925,
+          "extentY": 7.047355121932925,
+          "radius": 9.96646519229704,
+          "duration": 5259.633685252629,
+          "delay": -968.8024330632943,
+          "strength": 0.9249234293261543
+        },
+        {
+          "area": "southern-ocean",
+          "x": 1509.8593032092322,
+          "y": 999.681255100295,
+          "type": "ripple",
+          "width": 26.184008840005845,
+          "height": 3.123503108788282,
+          "size": 26.184008840005845,
+          "extentX": 15.663044950403275,
+          "extentY": 2.749161740921438,
+          "radius": 15.90247991340029,
+          "duration": 4880.051641329192,
+          "delay": -1799.5949535156278,
+          "strength": 0.918848933824338
+        },
+        {
+          "area": "southern-ocean",
+          "x": 1380.4783562582452,
+          "y": 1031.1708279605955,
+          "type": "ripple",
+          "width": 14.687056600581855,
+          "height": 3.077825192641467,
+          "size": 14.687056600581855,
+          "extentX": 9.22475169632584,
+          "extentY": 2.7235821078792215,
+          "radius": 9.618416884146074,
+          "duration": 4477.806594199501,
+          "delay": -97.1741264697176,
+          "strength": 0.882343218983151
+        },
+        {
+          "area": "southern-ocean",
+          "x": 183.7995629303623,
+          "y": 915.2119862567633,
+          "type": "ripple",
+          "width": 24.773716683965176,
+          "height": 2.850178080890328,
+          "size": 24.773716683965176,
+          "extentX": 14.8732813430205,
+          "extentY": 2.5960997252985836,
+          "radius": 15.09815325436648,
+          "duration": 5194.47931626346,
+          "delay": -618.1179547040531,
+          "strength": 0.90809164094273
+        },
+        {
+          "area": "southern-ocean",
+          "x": 3948.8504329149146,
+          "y": 1089.7835889365524,
+          "type": "ripple",
+          "width": 22.674270919989794,
+          "height": 3.0687193891964855,
+          "size": 22.674270919989794,
+          "extentX": 13.697591715194287,
+          "extentY": 2.7184828579500318,
+          "radius": 13.964747324786343,
+          "duration": 4539.735296717845,
+          "delay": -2239.859657513677,
+          "strength": 0.7822109523275868
+        },
+        {
+          "area": "southern-ocean",
+          "x": 3020.413785959827,
+          "y": 1090.6879812758416,
+          "type": "ripple",
+          "width": 15.738019693177193,
+          "height": 2.900150434393436,
+          "size": 15.738019693177193,
+          "extentX": 9.81329102817923,
+          "extentY": 2.624084243260324,
+          "radius": 10.15807555196702,
+          "duration": 4370.035679056309,
+          "delay": -1094.2322185552853,
+          "strength": 0.9540539897466078
+        },
+        {
+          "area": "southern-ocean",
+          "x": 2350.541211734526,
+          "y": 1125.938331070356,
+          "type": "star",
+          "width": 11.292031472665258,
+          "height": 11.292031472665258,
+          "size": 11.292031472665258,
+          "extentX": 7.323537624692545,
+          "extentY": 7.323537624692545,
+          "radius": 10.35704623338984,
+          "duration": 5496.6804035473615,
+          "delay": -1600.34465308896,
+          "strength": 0.8692957737669349
+        },
+        {
+          "area": "southern-ocean",
+          "x": 3696.6418447950855,
+          "y": 1117.0516128046438,
+          "type": "ripple",
+          "width": 15.617399419657886,
+          "height": 2.7436383209889756,
+          "size": 15.617399419657886,
+          "extentX": 9.745743675008416,
+          "extentY": 2.5364374597538264,
+          "radius": 10.070403902833739,
+          "duration": 5655.344504723325,
+          "delay": -1359.6037179754262,
+          "strength": 0.843972176834941
+        },
+        {
+          "area": "southern-ocean",
+          "x": 5127.991422316991,
+          "y": 909.3880545673892,
+          "type": "ripple",
+          "width": 17.75966716464609,
+          "height": 2.9813054447760807,
+          "size": 17.75966716464609,
+          "extentX": 10.945413612201811,
+          "extentY": 2.6695310490746054,
+          "radius": 11.266253821219637,
+          "duration": 5403.259355248883,
+          "delay": -431.6187096608034,
+          "strength": 0.8589941616728902
+        },
+        {
+          "area": "southern-ocean",
+          "x": 218.4741358133033,
+          "y": 1041.2294022692367,
+          "type": "ripple",
+          "width": 16.60367267113179,
+          "height": 3.6526286352192985,
+          "size": 16.60367267113179,
+          "extentX": 10.298056695833804,
+          "extentY": 3.0454720357228076,
+          "radius": 10.738941830132848,
+          "duration": 4980.433309311047,
+          "delay": -3673.649689282656,
+          "strength": 0.8278422199189663
+        },
+        {
+          "area": "southern-ocean",
+          "x": 5674.188695218181,
+          "y": 963.5197350569069,
+          "type": "star",
+          "width": 8.443077009404078,
+          "height": 8.443077009404078,
+          "size": 8.443077009404078,
+          "extentX": 5.7281231252662845,
+          "extentY": 5.7281231252662845,
+          "radius": 8.100789410694539,
+          "duration": 5563.876275368966,
+          "delay": -5140.696202149626,
+          "strength": 0.972187357316725
+        },
+        {
+          "area": "southern-ocean",
+          "x": 347.68011018051766,
+          "y": 987.5519702397287,
+          "type": "ripple",
+          "width": 16.28396334545687,
+          "height": 2.5634873086120935,
+          "size": 16.28396334545687,
+          "extentX": 10.119019473455847,
+          "extentY": 2.4355528928227725,
+          "radius": 10.4080004322596,
+          "duration": 5109.733018488623,
+          "delay": -4144.529625654563,
+          "strength": 0.9061372928647324
+        },
+        {
+          "area": "southern-ocean",
+          "x": 2544.407424054807,
+          "y": 1016.2627039290965,
+          "type": "ripple",
+          "width": 27.497090924996883,
+          "height": 2.261808791710064,
+          "size": 27.497090924996883,
+          "extentX": 16.398370917998257,
+          "extentY": 2.266612923357636,
+          "radius": 16.554277480717268,
+          "duration": 4216.5968500310555,
+          "delay": -2669.2330369647984,
+          "strength": 0.9329573339177295
+        },
+        {
+          "area": "southern-ocean",
+          "x": 2931.3634150475264,
+          "y": 991.4881313731894,
+          "type": "ripple",
+          "width": 24.62777526024729,
+          "height": 3.3700015793321656,
+          "size": 24.62777526024729,
+          "extentX": 14.791554145738484,
+          "extentY": 2.887200884426013,
+          "radius": 15.070700149407251,
+          "duration": 3433.7669373955578,
+          "delay": -825.1874406518984,
+          "strength": 0.8489836084656417
+        },
+        {
+          "area": "southern-ocean",
+          "x": 3338.5917538311332,
+          "y": 939.2025911575183,
+          "type": "ripple",
+          "width": 14.068744708783925,
+          "height": 3.1205007337732242,
+          "size": 14.068744708783925,
+          "extentX": 8.878497036918999,
+          "extentY": 2.7474804109130058,
+          "radius": 9.293888219842659,
+          "duration": 6042.096850229427,
+          "delay": -2902.4704036633625,
+          "strength": 0.9618653019703924
+        },
+        {
+          "area": "southern-ocean",
+          "x": 261.306010838598,
+          "y": 907.6200960716233,
+          "type": "ripple",
+          "width": 26.70350018236786,
+          "height": 2.729929373296909,
+          "size": 26.70350018236786,
+          "extentX": 15.953960102126004,
+          "extentY": 2.5287604490462696,
+          "radius": 16.153125776421387,
+          "duration": 4041.6787979658693,
+          "delay": -1105.5752865416057,
+          "strength": 0.8398884337209165
+        },
+        {
+          "area": "southern-ocean",
+          "x": 3540.8110694319475,
+          "y": 1102.2358010988683,
+          "type": "ripple",
+          "width": 16.775345984380692,
+          "height": 2.2085288812406363,
+          "size": 16.775345984380692,
+          "extentX": 10.394193751253189,
+          "extentY": 2.236776173494756,
+          "radius": 10.632141430065003,
+          "duration": 5354.402960999869,
+          "delay": -3026.312189219184,
+          "strength": 0.9571832337463275
+        },
+        {
+          "area": "southern-ocean",
+          "x": 1252.5604676781222,
+          "y": 1009.5530987111852,
+          "type": "star",
+          "width": 10.102472679805942,
+          "height": 10.102472679805942,
+          "size": 10.102472679805942,
+          "extentX": 6.657384700691328,
+          "extentY": 6.657384700691328,
+          "radius": 9.414963733652824,
+          "duration": 4158.179818140343,
+          "delay": -306.7405793043463,
+          "strength": 0.9589792166277766
+        },
+        {
+          "area": "southern-ocean",
+          "x": 1691.7074667150155,
+          "y": 1116.7979293270037,
+          "type": "ripple",
+          "width": 21.897193412296474,
+          "height": 2.539595115161501,
+          "size": 21.897193412296474,
+          "extentX": 13.262428310886026,
+          "extentY": 2.422173264490441,
+          "radius": 13.481799880750472,
+          "duration": 5421.7880769167095,
+          "delay": -4691.078261018032,
+          "strength": 0.8617777443677187
+        },
+        {
+          "area": "southern-ocean",
+          "x": 4358.35274645593,
+          "y": 1016.1629841802642,
+          "type": "ripple",
+          "width": 24.82978298421949,
+          "height": 2.824295668094419,
+          "size": 24.82978298421949,
+          "extentX": 14.904678471162917,
+          "extentY": 2.581605574132875,
+          "radius": 15.126603309042693,
+          "duration": 5815.672628255561,
+          "delay": -256.1709327781903,
+          "strength": 0.9488923433795571
+        },
+        {
+          "area": "southern-ocean",
+          "x": 4505.859258179553,
+          "y": 1084.6360638691112,
+          "type": "ripple",
+          "width": 14.535658779554069,
+          "height": 2.4930345203494655,
+          "size": 14.535658779554069,
+          "extentX": 9.139968916550279,
+          "extentY": 2.3960993313957006,
+          "radius": 9.448826583307591,
+          "duration": 5742.659209156409,
+          "delay": -5439.584197553763,
+          "strength": 0.7908591693639755
+        },
+        {
+          "area": "southern-ocean",
+          "x": 319.5793940825388,
+          "y": 1055.3145881323144,
+          "type": "ripple",
+          "width": 19.53341744747013,
+          "height": 3.5908966252347456,
+          "size": 19.53341744747013,
+          "extentX": 11.938713770583274,
+          "extentY": 3.010902110131458,
+          "radius": 12.312530934487384,
+          "duration": 3983.49714060314,
+          "delay": -3268.4534555930204,
+          "strength": 0.8728713604435325
+        },
+        {
+          "area": "southern-ocean",
+          "x": 5330.517096654512,
+          "y": 992.9134083492681,
+          "type": "ripple",
+          "width": 23.686748410575092,
+          "height": 3.29318544191774,
+          "size": 23.686748410575092,
+          "extentX": 14.264579109922053,
+          "extentY": 2.8441838474739347,
+          "radius": 14.5453634860548,
+          "duration": 5190.414015064016,
+          "delay": -4663.313934247793,
+          "strength": 0.8438024746626616
+        },
+        {
+          "area": "southern-ocean",
+          "x": 4496.177468053065,
+          "y": 985.522620039992,
+          "type": "ripple",
+          "width": 21.24740261491388,
+          "height": 3.072415122925304,
+          "size": 21.24740261491388,
+          "extentX": 12.898545464351775,
+          "extentY": 2.7205524688381706,
+          "radius": 13.182332146917375,
+          "duration": 5274.420383991674,
+          "delay": -248.18544283005028,
+          "strength": 0.9139799274876714
+        },
+        {
+          "area": "southern-ocean",
+          "x": 5138.60387947876,
+          "y": 1112.6153753651306,
+          "type": "ripple",
+          "width": 27.273161279968917,
+          "height": 2.2090527016436683,
+          "size": 27.273161279968917,
+          "extentX": 16.272970316782597,
+          "extentY": 2.2370695129204545,
+          "radius": 16.426017257281988,
+          "duration": 5986.3644453231245,
+          "delay": -5799.534446514621,
+          "strength": 0.9017084293067456
+        },
+        {
+          "area": "southern-ocean",
+          "x": 2474.6025805501267,
+          "y": 909.3056956259534,
+          "type": "ripple",
+          "width": 15.420804648660123,
+          "height": 2.646010279818438,
+          "size": 15.420804648660123,
+          "extentX": 9.63565060324967,
+          "extentY": 2.4817657566983256,
+          "radius": 9.950121799205585,
+          "duration": 4691.7367309797555,
+          "delay": -4551.8840597233975,
+          "strength": 0.8885434229299426
+        },
+        {
+          "area": "southern-ocean",
+          "x": 4719.558020873228,
+          "y": 975.8953758794814,
+          "type": "ripple",
+          "width": 18.087107130791992,
+          "height": 2.7680535528808834,
+          "size": 18.087107130791992,
+          "extentX": 11.128779993243516,
+          "extentY": 2.550109989613295,
+          "radius": 11.41721529520849,
+          "duration": 5808.332154969685,
+          "delay": -4125.280661673852,
+          "strength": 0.7849076696531847
+        },
+        {
+          "area": "southern-ocean",
+          "x": 3171.7881754005793,
+          "y": 942.7175265643746,
+          "type": "ripple",
+          "width": 14.01993984496221,
+          "height": 3.6652200723066928,
+          "size": 14.01993984496221,
+          "extentX": 8.851166313178837,
+          "extentY": 3.052523240491748,
+          "radius": 9.362747632895701,
+          "duration": 5189.08478457015,
+          "delay": -2284.0047954867423,
+          "strength": 0.8168017650069669
+        },
+        {
+          "area": "southern-ocean",
+          "x": 1563.3440902328584,
+          "y": 960.1165655720979,
+          "type": "ripple",
+          "width": 20.269972146954387,
+          "height": 2.7028065219521524,
+          "size": 20.269972146954387,
+          "extentX": 12.351184402294457,
+          "extentY": 2.5135716522932054,
+          "radius": 12.604356333851163,
+          "duration": 5141.360526229255,
+          "delay": -4507.840705816182,
+          "strength": 0.7643923609005288
+        },
+        {
+          "area": "southern-ocean",
+          "x": 5062.396188877756,
+          "y": 1059.1310442332178,
+          "type": "ripple",
+          "width": 17.91727834707126,
+          "height": 3.169172543846071,
+          "size": 17.91727834707126,
+          "extentX": 11.033675874359906,
+          "extentY": 2.7747366245537997,
+          "radius": 11.377221393471784,
+          "duration": 4051.945840823464,
+          "delay": -3283.6972144304805,
+          "strength": 0.8527018496068195
+        },
+        {
+          "area": "southern-ocean",
+          "x": 4680.443447089056,
+          "y": 1126.5331564564258,
+          "type": "ripple",
+          "width": 14.354310685303062,
+          "height": 3.517686324939132,
+          "size": 14.354310685303062,
+          "extentX": 9.038413983769715,
+          "extentY": 2.969904341965914,
+          "radius": 9.51384565475139,
+          "duration": 5722.2939372761175,
+          "delay": -5411.442094698548,
+          "strength": 0.8349691761331632
+        },
+        {
+          "area": "southern-ocean",
+          "x": 1088.8270647416357,
+          "y": 968.3053012285382,
+          "type": "ripple",
+          "width": 17.281993081327528,
+          "height": 3.146998034603894,
+          "size": 17.281993081327528,
+          "extentX": 10.677916125543417,
+          "extentY": 2.762318899378181,
+          "radius": 11.029428747038626,
+          "duration": 3637.86071005743,
+          "delay": -587.1667121206738,
+          "strength": 0.9555795257212594
+        },
+        {
+          "area": "southern-ocean",
+          "x": 5538.681637706468,
+          "y": 1104.3666451144964,
+          "type": "ripple",
+          "width": 16.58081488450989,
+          "height": 2.6500632621347906,
+          "size": 16.58081488450989,
+          "extentX": 10.28525633532554,
+          "extentY": 2.484035426795483,
+          "radius": 10.580970176922776,
+          "duration": 4556.190676684491,
+          "delay": -377.1374676399894,
+          "strength": 0.9467440113471821
+        },
+        {
+          "area": "southern-ocean",
+          "x": 3973.4148628567345,
+          "y": 956.8884412245825,
+          "type": "ripple",
+          "width": 27.526033656671643,
+          "height": 2.4654274628730493,
+          "size": 27.526033656671643,
+          "extentX": 16.414578847736124,
+          "extentY": 2.380639379208908,
+          "radius": 16.586314919305806,
+          "duration": 3753.1498346477747,
+          "delay": -3149.7275978606745,
+          "strength": 0.97646883870475
+        },
+        {
+          "area": "southern-ocean",
+          "x": 3619.7741811932065,
+          "y": 1085.6299793394282,
+          "type": "ripple",
+          "width": 26.548246888443828,
+          "height": 3.0525291337864475,
+          "size": 26.548246888443828,
+          "extentX": 15.867018257528544,
+          "extentY": 2.7094163149204107,
+          "radius": 16.096683048140726,
+          "duration": 5920.736976154149,
+          "delay": -1431.1002618505265,
+          "strength": 0.8198965766187757
+        },
+        {
+          "area": "southern-ocean",
+          "x": 574.6476788178552,
+          "y": 918.5697478335351,
+          "type": "star",
+          "width": 9.333044750150293,
+          "height": 9.333044750150293,
+          "size": 9.333044750150293,
+          "extentX": 6.226505060084165,
+          "extentY": 6.226505060084165,
+          "radius": 8.80560790215573,
+          "duration": 3720.7837590714917,
+          "delay": -1686.6891586828726,
+          "strength": 0.8286402226472274
+        },
+        {
+          "area": "southern-ocean",
+          "x": 4957.037231811555,
+          "y": 1147.0789787825197,
+          "type": "ripple",
+          "width": 20.9426888669841,
+          "height": 3.324064463656396,
+          "size": 20.9426888669841,
+          "extentX": 12.727905765511096,
+          "extentY": 2.861476099647582,
+          "radius": 13.045598132879341,
+          "duration": 5046.331714070402,
+          "delay": -2492.7879918316376,
+          "strength": 0.9013444220134988
+        },
+        {
+          "area": "southern-ocean",
+          "x": 3001.651356725488,
+          "y": 912.6216812105849,
+          "type": "ripple",
+          "width": 15.014857603237033,
+          "height": 2.752533543785103,
+          "size": 15.014857603237033,
+          "extentX": 9.40832025781274,
+          "extentY": 2.5414187845196574,
+          "radius": 9.74552715412968,
+          "duration": 4701.137495972216,
+          "delay": -2137.914847461573,
+          "strength": 0.9084971953090281
+        },
+        {
+          "area": "southern-ocean",
+          "x": 3108.8849974167533,
+          "y": 986.4309027837589,
+          "type": "ripple",
+          "width": 23.618646109476686,
+          "height": 3.295035174977966,
+          "size": 23.618646109476686,
+          "extentX": 14.226441821306945,
+          "extentY": 2.8452196979876607,
+          "radius": 14.508167424759346,
+          "duration": 4852.120327204466,
+          "delay": -4717.38151071107,
+          "strength": 0.9674256062787027
+        },
+        {
+          "area": "southern-ocean",
+          "x": 1919.3726524722297,
+          "y": 967.3850070592016,
+          "type": "star",
+          "width": 11.042103214655071,
+          "height": 11.042103214655071,
+          "size": 11.042103214655071,
+          "extentX": 7.183577800206841,
+          "extentY": 7.183577800206841,
+          "radius": 10.159113151414799,
+          "duration": 4337.241554982029,
+          "delay": -4235.541253711963,
+          "strength": 0.8040180019149556
+        },
+        {
+          "area": "southern-ocean",
+          "x": 323.55645517935045,
+          "y": 904.752552760765,
+          "type": "ripple",
+          "width": 21.76258238730952,
+          "height": 3.244984428677708,
+          "size": 21.76258238730952,
+          "extentX": 13.187046136893333,
+          "extentY": 2.8171912800595167,
+          "radius": 13.484611693519273,
+          "duration": 3859.641615836881,
+          "delay": -140.06841153747723,
+          "strength": 0.9180274464422837
+        },
+        {
+          "area": "southern-ocean",
+          "x": 2001.9167443190236,
+          "y": 962.2199398186058,
+          "type": "ripple",
+          "width": 23.781448505353183,
+          "height": 2.2941062099300327,
+          "size": 23.781448505353183,
+          "extentX": 14.317611162997784,
+          "extentY": 2.2846994775608183,
+          "radius": 14.498753088371613,
+          "duration": 4715.774776390754,
+          "delay": -955.4777043584087,
+          "strength": 0.9341355025628582
+        },
+        {
+          "area": "southern-ocean",
+          "x": 1447.5346794829238,
+          "y": 941.810216633603,
+          "type": "ripple",
+          "width": 21.936989385169,
+          "height": 3.331567862350494,
+          "size": 21.936989385169,
+          "extentX": 13.284714055694641,
+          "extentY": 2.865678002916277,
+          "radius": 13.590281011000803,
+          "duration": 3526.897102012299,
+          "delay": -439.0471555843829,
+          "strength": 0.8209821162605658
+        },
+        {
+          "area": "southern-ocean",
+          "x": 3738.96352719632,
+          "y": 972.7839804347605,
+          "type": "ripple",
+          "width": 25.657484903465956,
+          "height": 3.3104171383194627,
+          "size": 25.657484903465956,
+          "extentX": 15.368191545940936,
+          "extentY": 2.853833597458899,
+          "radius": 15.630920561333413,
+          "duration": 5231.958749867044,
+          "delay": -4409.390134642508,
+          "strength": 0.8911855050036683
+        },
+        {
+          "area": "southern-ocean",
+          "x": 2745.3360827930737,
+          "y": 1063.240939779207,
+          "type": "ripple",
+          "width": 25.826170991640538,
+          "height": 3.1187298663891854,
+          "size": 25.826170991640538,
+          "extentX": 15.462655755318703,
+          "extentY": 2.7464887251779437,
+          "radius": 15.70467838973534,
+          "duration": 5753.814906417392,
+          "delay": -1906.1918600728713,
+          "strength": 0.9286468452448026
+        },
+        {
+          "area": "southern-ocean",
+          "x": 3077.0481742650736,
+          "y": 937.5582109671086,
+          "type": "star",
+          "width": 10.235989996697754,
+          "height": 10.235989996697754,
+          "size": 10.235989996697754,
+          "extentX": 6.732154398150743,
+          "extentY": 6.732154398150743,
+          "radius": 9.520704053854463,
+          "duration": 5087.372262938879,
+          "delay": -3115.265340257389,
+          "strength": 0.8374410059535876
+        },
+        {
+          "area": "southern-ocean",
+          "x": 887.6427417260129,
+          "y": 1133.7275590654463,
+          "type": "ripple",
+          "width": 24.533541559707373,
+          "height": 3.546745378803462,
+          "size": 24.533541559707373,
+          "extentX": 14.73878327343613,
+          "extentY": 2.9861774121299387,
+          "radius": 15.03825082641049,
+          "duration": 4922.707419819199,
+          "delay": -1286.0264610782572,
+          "strength": 0.9712331617483869
+        },
+        {
+          "area": "southern-ocean",
+          "x": 2530.078812413849,
+          "y": 1141.353704254143,
+          "type": "star",
+          "width": 12.291795152355917,
+          "height": 12.291795152355917,
+          "size": 12.291795152355917,
+          "extentX": 7.883405285319314,
+          "extentY": 7.883405285319314,
+          "radius": 11.148818672182314,
+          "duration": 4188.725040713325,
+          "delay": -3856.383643942259,
+          "strength": 0.9057649696618318
+        },
+        {
+          "area": "southern-ocean",
+          "x": 593.8366750592832,
+          "y": 1123.5279384348541,
+          "type": "ripple",
+          "width": 26.280463074799627,
+          "height": 2.961199907399714,
+          "size": 26.280463074799627,
+          "extentX": 15.717059321887792,
+          "extentY": 2.65827194814384,
+          "radius": 15.940274887153873,
+          "duration": 4470.663696411066,
+          "delay": -2196.672455996634,
+          "strength": 0.7614014080585912
+        },
+        {
+          "area": "southern-ocean",
+          "x": 1286.098602192942,
+          "y": 1057.0976993860677,
+          "type": "ripple",
+          "width": 16.5549005176872,
+          "height": 2.530980883096345,
+          "size": 16.5549005176872,
+          "extentX": 10.270744289904833,
+          "extentY": 2.4173492945339534,
+          "radius": 10.551386917386573,
+          "duration": 5367.347390763462,
+          "delay": -3683.5788620053418,
+          "strength": 0.9640599496569484
+        },
+        {
+          "area": "southern-ocean",
+          "x": 3491.879711197689,
+          "y": 986.9207764184102,
+          "type": "ripple",
+          "width": 26.43147931713611,
+          "height": 2.994497243012302,
+          "size": 26.43147931713611,
+          "extentX": 15.801628417596222,
+          "extentY": 2.6769184560868893,
+          "radius": 16.026769888793034,
+          "duration": 5339.280475256965,
+          "delay": -3698.85699930287,
+          "strength": 0.9563904260285199
+        },
+        {
+          "area": "southern-ocean",
+          "x": 1663.8946081709582,
+          "y": 1028.1176727171987,
+          "type": "ripple",
+          "width": 16.110813945066184,
+          "height": 3.259306740295142,
+          "size": 16.110813945066184,
+          "extentX": 10.022055809237063,
+          "extentY": 2.82521177456528,
+          "radius": 10.412656923888575,
+          "duration": 3509.633169299923,
+          "delay": -245.04061314997736,
+          "strength": 0.8557013580808416
+        },
+        {
+          "area": "southern-ocean",
+          "x": 4330.309516030829,
+          "y": 942.2486129635945,
+          "type": "ripple",
+          "width": 25.57816255837679,
+          "height": 3.307582186930813,
+          "size": 25.57816255837679,
+          "extentX": 15.323771032691003,
+          "extentY": 2.8522460246812553,
+          "radius": 15.586958203820588,
+          "duration": 5205.582423787564,
+          "delay": -426.73922901240815,
+          "strength": 0.8447600484732538
+        },
+        {
+          "area": "southern-ocean",
+          "x": 858.6863990651909,
+          "y": 962.200551116839,
+          "type": "ripple",
+          "width": 24.571016249712557,
+          "height": 2.8565719014033677,
+          "size": 24.571016249712557,
+          "extentX": 14.759769099839033,
+          "extentY": 2.599680264785886,
+          "radius": 14.986965048323839,
+          "duration": 4373.302536713891,
+          "delay": -1040.37176872229,
+          "strength": 0.9111899265320972
+        },
+        {
+          "area": "southern-ocean",
+          "x": 5722.4539770244155,
+          "y": 906.6550086159259,
+          "type": "ripple",
+          "width": 15.232348972465843,
+          "height": 3.5905369993299248,
+          "size": 15.232348972465843,
+          "extentX": 9.530115424580872,
+          "extentY": 3.010700719624758,
+          "radius": 9.994369356241709,
+          "duration": 5368.8617766601965,
+          "delay": -1563.2909351615062,
+          "strength": 0.8065600896673277
+        },
+        {
+          "area": "southern-ocean",
+          "x": 495.67620259942487,
+          "y": 1092.6578569458798,
+          "type": "ripple",
+          "width": 19.966733211651444,
+          "height": 3.475436686468311,
+          "size": 19.966733211651444,
+          "extentX": 12.18137059852481,
+          "extentY": 2.946244544422254,
+          "radius": 12.532603343844508,
+          "duration": 4861.224562674761,
+          "delay": -3155.420382787657,
+          "strength": 0.814762989608571
+        },
+        {
+          "area": "southern-ocean",
+          "x": 2211.5865667851176,
+          "y": 1042.9804725013673,
+          "type": "ripple",
+          "width": 27.57124584214762,
+          "height": 3.195394898345694,
+          "size": 27.57124584214762,
+          "extentX": 16.439897671602665,
+          "extentY": 2.789421143073589,
+          "radius": 16.6748644901898,
+          "duration": 6020.744733721949,
+          "delay": -591.5539000771398,
+          "strength": 0.7965439506201074
+        },
+        {
+          "area": "southern-ocean",
+          "x": 945.8058435691055,
+          "y": 1133.8212473131716,
+          "type": "ripple",
+          "width": 19.338741440791637,
+          "height": 3.6894662841688843,
+          "size": 19.338741440791637,
+          "extentX": 11.829695206843317,
+          "extentY": 3.0661011191345753,
+          "radius": 12.220583650528729,
+          "duration": 4366.409233980812,
+          "delay": -2535.065136082022,
+          "strength": 0.9753809460951015
+        },
+        {
+          "area": "southern-ocean",
+          "x": 3027.591206431389,
+          "y": 964.1893933108076,
+          "type": "ripple",
+          "width": 22.313425519503653,
+          "height": 3.691193225490861,
+          "size": 22.313425519503653,
+          "extentX": 13.495518290922046,
+          "extentY": 3.0670682062748824,
+          "radius": 13.839650332380284,
+          "duration": 6009.428967675194,
+          "delay": -199.87600948486178,
+          "strength": 0.7606364169530571
+        },
+        {
+          "area": "southern-ocean",
+          "x": 4061.060115984874,
+          "y": 1001.3751841615885,
+          "type": "ripple",
+          "width": 27.317739467602223,
+          "height": 2.370599522534758,
+          "size": 27.317739467602223,
+          "extentX": 16.297934101857244,
+          "extentY": 2.327535732619465,
+          "radius": 16.463294888177813,
+          "duration": 3709.4017347088084,
+          "delay": -2005.6181598342203,
+          "strength": 0.7737809130782262
+        },
+        {
+          "area": "southern-ocean",
+          "x": 1047.6432788698003,
+          "y": 1039.568179580383,
+          "type": "ripple",
+          "width": 21.655316083692014,
+          "height": 2.661695614620112,
+          "size": 21.655316083692014,
+          "extentX": 13.126977006867529,
+          "extentY": 2.490549544187263,
+          "radius": 13.361151236734061,
+          "duration": 4495.511603401974,
+          "delay": -4477.256824609153,
+          "strength": 0.7936937822028994
+        },
+        {
+          "area": "southern-ocean",
+          "x": 1775.9321022965014,
+          "y": 1124.6914342185482,
+          "type": "ripple",
+          "width": 27.995577798224986,
+          "height": 2.8899509354261683,
+          "size": 27.995577798224986,
+          "extentX": 16.67752356700599,
+          "extentY": 2.618372523838654,
+          "radius": 16.881814683310363,
+          "duration": 3721.095443284139,
+          "delay": -2246.5990504565434,
+          "strength": 0.912303305324167
+        },
+        {
+          "area": "southern-ocean",
+          "x": 2857.6140665705316,
+          "y": 1118.0554307485,
+          "type": "ripple",
+          "width": 23.623700946569443,
+          "height": 3.2846114415908234,
+          "size": 23.623700946569443,
+          "extentX": 14.22927253007889,
+          "extentY": 2.839382407290861,
+          "radius": 14.509799763955755,
+          "duration": 4202.152551617473,
+          "delay": -3600.411467831596,
+          "strength": 0.7804312390182168
+        },
+        {
+          "area": "southern-ocean",
+          "x": 1211.998788646888,
+          "y": 1100.596046098508,
+          "type": "star",
+          "width": 9.512463799561374,
+          "height": 9.512463799561374,
+          "size": 9.512463799561374,
+          "extentX": 6.32697972775437,
+          "extentY": 6.32697972775437,
+          "radius": 8.947700539849864,
+          "duration": 6048.178607877344,
+          "delay": -5005.787485230606,
+          "strength": 0.9319437043461949
+        },
+        {
+          "area": "southern-ocean",
+          "x": 964.9626492417883,
+          "y": 1023.0233459919691,
+          "type": "ripple",
+          "width": 16.615932217333466,
+          "height": 3.0441794936079534,
+          "size": 16.615932217333466,
+          "extentX": 10.304922041706742,
+          "extentY": 2.704740516420454,
+          "radius": 10.653968253510982,
+          "duration": 3569.9437667848542,
+          "delay": -3551.1567210994444,
+          "strength": 0.8858966390183196
+        },
+        {
+          "area": "southern-ocean",
+          "x": 1805.2026523114182,
+          "y": 1020.8373552234843,
+          "type": "star",
+          "width": 9.312014998286031,
+          "height": 9.312014998286031,
+          "size": 9.312014998286031,
+          "extentX": 6.214728399040178,
+          "extentY": 6.214728399040178,
+          "radius": 8.788953188387852,
+          "duration": 4231.61083329469,
+          "delay": -2601.1451156044286,
+          "strength": 0.8702890213485808
+        },
+        {
+          "area": "southern-ocean",
+          "x": 3826.704584363615,
+          "y": 1127.4060203321278,
+          "type": "ripple",
+          "width": 18.174913537222892,
+          "height": 2.3350533093791457,
+          "size": 18.174913537222892,
+          "extentX": 11.177951580844821,
+          "extentY": 2.3076298532523216,
+          "radius": 11.413665365838117,
+          "duration": 5968.852775194682,
+          "delay": -1112.007120708067,
+          "strength": 0.9778125732345506
+        },
+        {
+          "area": "southern-ocean",
+          "x": 674.7295041871257,
+          "y": 944.5193478511646,
+          "type": "ripple",
+          "width": 15.688317323103547,
+          "height": 2.3818418448092418,
+          "size": 15.688317323103547,
+          "extentX": 9.785457700937988,
+          "extentY": 2.3338314330931755,
+          "radius": 10.05991806999144,
+          "duration": 5984.311570972204,
+          "delay": -2338.438532450482,
+          "strength": 0.8727588659804315
+        },
+        {
+          "area": "northern-ocean",
+          "x": 1396.57165173674,
+          "y": 334.2598129552789,
+          "type": "ripple",
+          "width": 21.301850453950465,
+          "height": 3.3187398704933004,
+          "size": 21.301850453950465,
+          "extentX": 12.929036254212262,
+          "extentY": 2.858494327476248,
+          "radius": 13.24126007156981,
+          "duration": 4792.1650951728225,
+          "delay": -607.7637983672817,
+          "strength": 0.9221403282787651
+        },
+        {
+          "area": "northern-ocean",
+          "x": 3562.3081995849498,
+          "y": 343.5818479885347,
+          "type": "ripple",
+          "width": 14.212741273455322,
+          "height": 2.9196632922859864,
+          "size": 14.212741273455322,
+          "extentX": 8.95913511313498,
+          "extentY": 2.6350114436801526,
+          "radius": 9.338596644235873,
+          "duration": 6003.076999261975,
+          "delay": -621.6076534217989,
+          "strength": 0.9267847364675253
+        },
+        {
+          "area": "northern-ocean",
+          "x": 3990.7017872238066,
+          "y": 369.0645326208323,
+          "type": "ripple",
+          "width": 24.931517521617934,
+          "height": 3.269794777547941,
+          "size": 24.931517521617934,
+          "extentX": 14.961649812106044,
+          "extentY": 2.831085075426847,
+          "radius": 15.227147067142862,
+          "duration": 3772.2042544046417,
+          "delay": -2687.9699421975797,
+          "strength": 0.8447645224211737
+        },
+        {
+          "area": "northern-ocean",
+          "x": 1820.3568973427173,
+          "y": 348.668206082657,
+          "type": "ripple",
+          "width": 14.089883778942749,
+          "height": 3.3383878837805243,
+          "size": 14.089883778942749,
+          "extentX": 8.89033491620794,
+          "extentY": 2.869497214917094,
+          "radius": 9.341952108031972,
+          "duration": 5409.275564947166,
+          "delay": -94.41631537597092,
+          "strength": 0.9190768077177927
+        },
+        {
+          "area": "northern-ocean",
+          "x": 2478.318182633957,
+          "y": 375.3416275884956,
+          "type": "ripple",
+          "width": 20.050955622224137,
+          "height": 3.2356884167995306,
+          "size": 20.050955622224137,
+          "extentX": 12.228535148445518,
+          "extentY": 2.8119855134077376,
+          "radius": 12.54768243160395,
+          "duration": 4117.235746444203,
+          "delay": -1781.4418475171392,
+          "strength": 0.8504325154749677
+        },
+        {
+          "area": "northern-ocean",
+          "x": 1999.3480923620518,
+          "y": 407.3870470467955,
+          "type": "ripple",
+          "width": 13.02084305207245,
+          "height": 2.759630908770487,
+          "size": 13.02084305207245,
+          "extentX": 8.291672109160572,
+          "extentY": 2.545393308911473,
+          "radius": 8.673572128188168,
+          "duration": 4471.9505444401875,
+          "delay": -3672.5775087796446,
+          "strength": 0.9738305394304916
+        },
+        {
+          "area": "northern-ocean",
+          "x": 3444.400263237767,
+          "y": 364.58832322387025,
+          "type": "star",
+          "width": 8.48194381792564,
+          "height": 8.48194381792564,
+          "size": 8.48194381792564,
+          "extentX": 5.749888538038358,
+          "extentY": 5.749888538038358,
+          "radius": 8.131570352627454,
+          "duration": 5798.809905396774,
+          "delay": -1922.5505211719271,
+          "strength": 0.89433281224221
+        },
+        {
+          "area": "northern-ocean",
+          "x": 2981.7468920582905,
+          "y": 361.37428597314283,
+          "type": "ripple",
+          "width": 17.808803212363273,
+          "height": 3.1503010719781743,
+          "size": 17.808803212363273,
+          "extentX": 10.972929798923433,
+          "extentY": 2.764168600307778,
+          "radius": 11.315733136789206,
+          "duration": 3838.1668938789517,
+          "delay": -265.0003888061221,
+          "strength": 0.9426260871440172
+        },
+        {
+          "area": "northern-ocean",
+          "x": 5327.4174546590075,
+          "y": 328.53493365226313,
+          "type": "ripple",
+          "width": 22.357679127249867,
+          "height": 2.8828656805446373,
+          "size": 22.357679127249867,
+          "extentX": 13.520300311259927,
+          "extentY": 2.614404781104997,
+          "radius": 13.770752806804714,
+          "duration": 4650.509525509551,
+          "delay": -3626.247397365496,
+          "strength": 0.7848173424974084
+        },
+        {
+          "area": "northern-ocean",
+          "x": 1061.1958007561043,
+          "y": 401.2242465163581,
+          "type": "ripple",
+          "width": 15.361331388819963,
+          "height": 2.799868368706666,
+          "size": 15.361331388819963,
+          "extentX": 9.60234557773918,
+          "extentY": 2.567926286475733,
+          "radius": 9.939782995976334,
+          "duration": 3705.3627560380846,
+          "delay": -2029.5477011400944,
+          "strength": 0.918063827753067
+        },
+        {
+          "area": "northern-ocean",
+          "x": 2775.323970983736,
+          "y": 370.7735729846172,
+          "type": "ripple",
+          "width": 20.87650934094563,
+          "height": 3.559187058522366,
+          "size": 20.87650934094563,
+          "extentX": 12.690845230929554,
+          "extentY": 2.9931447527725252,
+          "radius": 13.039036321233908,
+          "duration": 4384.550125198439,
+          "delay": -1192.8078618051584,
+          "strength": 0.9460547747835517
+        },
+        {
+          "area": "northern-ocean",
+          "x": 5153.164306269027,
+          "y": 382.3674108902924,
+          "type": "ripple",
+          "width": 21.900941331405193,
+          "height": 3.058293177909218,
+          "size": 21.900941331405193,
+          "extentX": 13.264527145586909,
+          "extentY": 2.7126441796291623,
+          "radius": 13.539059008708396,
+          "duration": 3875.7484442088753,
+          "delay": -2894.5816312026336,
+          "strength": 0.908034835383296
+        },
+        {
+          "area": "northern-ocean",
+          "x": 1645.4886513052043,
+          "y": 396.2260387185961,
+          "type": "star",
+          "width": 12.321614058921114,
+          "height": 12.321614058921114,
+          "size": 12.321614058921114,
+          "extentX": 7.900103872995825,
+          "extentY": 7.900103872995825,
+          "radius": 11.17243404134691,
+          "duration": 5150.325661920942,
+          "delay": -4119.864685562926,
+          "strength": 0.8268638588441536
+        },
+        {
+          "area": "northern-ocean",
+          "x": 4778.533983317902,
+          "y": 407.3892647307366,
+          "type": "ripple",
+          "width": 15.921466084895656,
+          "height": 2.592751298611984,
+          "size": 15.921466084895656,
+          "extentX": 9.916021007541568,
+          "extentY": 2.451940727222711,
+          "radius": 10.214670134263717,
+          "duration": 4513.661407516338,
+          "delay": -822.0374759620818,
+          "strength": 0.7639237573323772
+        },
+        {
+          "area": "northern-ocean",
+          "x": 2685.0680554192513,
+          "y": 328.9409078634344,
+          "type": "ripple",
+          "width": 14.290044959168881,
+          "height": 2.910139718721621,
+          "size": 14.290044959168881,
+          "extentX": 9.002425177134574,
+          "extentY": 2.6296782424841076,
+          "radius": 9.378638852674772,
+          "duration": 5677.225021226332,
+          "delay": -2135.9829225171848,
+          "strength": 0.8406578169204295
+        },
+        {
+          "area": "northern-ocean",
+          "x": 647.9456823773216,
+          "y": 354.9737736210227,
+          "type": "star",
+          "width": 10.555190741783008,
+          "height": 10.555190741783008,
+          "size": 10.555190741783008,
+          "extentX": 6.910906815398485,
+          "extentY": 6.910906815398485,
+          "radius": 9.773498146633194,
+          "duration": 4653.479511034675,
+          "delay": -3482.3340464425087,
+          "strength": 0.9139554471662268
+        },
+        {
+          "area": "northern-ocean",
+          "x": 343.6751517641824,
+          "y": 403.7274803780019,
+          "type": "ripple",
+          "width": 23.639418935170397,
+          "height": 3.569840171420947,
+          "size": 23.639418935170397,
+          "extentX": 14.238074603695424,
+          "extentY": 2.9991104959957307,
+          "radius": 14.5505131245461,
+          "duration": 5365.669336472638,
+          "delay": -973.1250332564836,
+          "strength": 0.9220929004764185
+        },
+        {
+          "area": "northern-ocean",
+          "x": 3943.721152272774,
+          "y": 364.0902818739414,
+          "type": "ripple",
+          "width": 16.87366509414278,
+          "height": 2.483812883542851,
+          "size": 16.87366509414278,
+          "extentX": 10.449252452719957,
+          "extentY": 2.3909352147839966,
+          "radius": 10.719302590279288,
+          "duration": 5430.470197019167,
+          "delay": -1693.6567667821469,
+          "strength": 0.9405775901814923
+        },
+        {
+          "area": "northern-ocean",
+          "x": 3027.365023548482,
+          "y": 365.2485222555697,
+          "type": "ripple",
+          "width": 24.875883066793904,
+          "height": 2.5843044734094294,
+          "size": 24.875883066793904,
+          "extentX": 14.930494517404588,
+          "extentY": 2.4472105051092807,
+          "radius": 15.129722594633572,
+          "duration": 3632.607091148384,
+          "delay": -1285.9123565655377,
+          "strength": 0.7788804559176787
+        },
+        {
+          "area": "northern-ocean",
+          "x": 5372.765973889036,
+          "y": 406.60155836492777,
+          "type": "ripple",
+          "width": 16.928202140843496,
+          "height": 2.4004659038502725,
+          "size": 16.928202140843496,
+          "extentX": 10.47979319887236,
+          "extentY": 2.344260906156153,
+          "radius": 10.738790652920999,
+          "duration": 3405.504968506284,
+          "delay": -3399.307515978005,
+          "strength": 0.7770425056805834
+        },
+        {
+          "area": "northern-ocean",
+          "x": 896.0528771195095,
+          "y": 344.57816598936915,
+          "type": "ripple",
+          "width": 20.965888811042532,
+          "height": 2.331778948241845,
+          "size": 20.965888811042532,
+          "extentX": 12.74089773418382,
+          "extentY": 2.3057962110154335,
+          "radius": 12.947863578199438,
+          "duration": 4989.687167410739,
+          "delay": -3270.495788455298,
+          "strength": 0.9639170033251867
+        },
+        {
+          "area": "northern-ocean",
+          "x": 4517.275439756922,
+          "y": 369.97742025880143,
+          "type": "ripple",
+          "width": 18.681609506253153,
+          "height": 2.330647654994391,
+          "size": 18.681609506253153,
+          "extentX": 11.461701323501767,
+          "extentY": 2.305162686796859,
+          "radius": 11.691209186468383,
+          "duration": 5401.071970211342,
+          "delay": -3117.817925924777,
+          "strength": 0.8554255650565028
+        },
+        {
+          "area": "northern-ocean",
+          "x": 1754.8476250155363,
+          "y": 365.0505214603618,
+          "type": "ripple",
+          "width": 13.522980202222243,
+          "height": 2.510383187606931,
+          "size": 13.522980202222243,
+          "extentX": 8.572868913244456,
+          "extentY": 2.4058145850598818,
+          "radius": 8.90404544133508,
+          "duration": 3714.3977873725817,
+          "delay": -2083.3780303977082,
+          "strength": 0.9581238531367853
+        },
+        {
+          "area": "northern-ocean",
+          "x": 3844.943744909251,
+          "y": 389.79806190822273,
+          "type": "ripple",
+          "width": 16.800870744744316,
+          "height": 3.059070674516261,
+          "size": 16.800870744744316,
+          "extentX": 10.408487617056817,
+          "extentY": 2.713079577729106,
+          "radius": 10.756273298383407,
+          "duration": 3407.317060115747,
+          "delay": -462.98206590768115,
+          "strength": 0.9476428512157873
+        },
+        {
+          "area": "northern-ocean",
+          "x": 716.2327668315265,
+          "y": 351.1702658282593,
+          "type": "ripple",
+          "width": 12.873236187035218,
+          "height": 3.299974051117897,
+          "size": 12.873236187035218,
+          "extentX": 8.209012264739723,
+          "extentY": 2.847985468626023,
+          "radius": 8.68901050708032,
+          "duration": 5139.217025483958,
+          "delay": -2201.730438778746,
+          "strength": 0.9474802370416
+        },
+        {
+          "area": "northern-ocean",
+          "x": 1111.633649446303,
+          "y": 371.6641768300906,
+          "type": "ripple",
+          "width": 19.02655457169749,
+          "height": 3.6789236625656487,
+          "size": 19.02655457169749,
+          "extentX": 11.654870560150595,
+          "extentY": 3.0601972510367634,
+          "radius": 12.049930082333177,
+          "duration": 5655.52672247868,
+          "delay": -3257.4102744375946,
+          "strength": 0.9105587935121731
+        },
+        {
+          "area": "northern-ocean",
+          "x": 4601.603381393943,
+          "y": 334.1020638612099,
+          "type": "ripple",
+          "width": 21.616592300124466,
+          "height": 2.819297883589752,
+          "size": 21.616592300124466,
+          "extentX": 13.105291688069702,
+          "extentY": 2.578806814810261,
+          "radius": 13.356605662274404,
+          "duration": 6072.840938903391,
+          "delay": -5625.72621233865,
+          "strength": 0.7789564914163202
+        },
+        {
+          "area": "northern-ocean",
+          "x": 2039.0498583507724,
+          "y": 362.6119677280076,
+          "type": "ripple",
+          "width": 23.237649931572378,
+          "height": 2.5832193260313945,
+          "size": 23.237649931572378,
+          "extentX": 14.013083961680532,
+          "extentY": 2.446602822577581,
+          "radius": 14.225061950253602,
+          "duration": 5404.8573814332485,
+          "delay": -1341.6331440139454,
+          "strength": 0.9314495653193444
+        },
+        {
+          "area": "northern-ocean",
+          "x": 2920.217557887081,
+          "y": 399.7583754104562,
+          "type": "ripple",
+          "width": 21.75708790216595,
+          "height": 2.98568112582434,
+          "size": 21.75708790216595,
+          "extentX": 13.183969225212932,
+          "extentY": 2.6719814304616305,
+          "radius": 13.452008374071637,
+          "duration": 4032.2862153872848,
+          "delay": -3360.3147481788183,
+          "strength": 0.9519802814628929
+        },
+        {
+          "area": "northern-ocean",
+          "x": 2348.072321296204,
+          "y": 334.13597150938585,
+          "type": "ripple",
+          "width": 17.708233314566314,
+          "height": 3.1377090932102876,
+          "size": 17.708233314566314,
+          "extentX": 10.916610656157136,
+          "extentY": 2.7571170921977615,
+          "radius": 11.259399756568403,
+          "duration": 3676.6833413392305,
+          "delay": -3508.0001182418064,
+          "strength": 0.802050066543743
+        },
+        {
+          "area": "northern-ocean",
+          "x": 3491.9336320250295,
+          "y": 389.20762771973386,
+          "type": "star",
+          "width": 11.25703553284984,
+          "height": 11.25703553284984,
+          "size": 11.25703553284984,
+          "extentX": 7.303939898395911,
+          "extentY": 7.303939898395911,
+          "radius": 10.329330863069464,
+          "duration": 3633.2892269827425,
+          "delay": -3213.344206489147,
+          "strength": 0.7834239465463907
+        },
+        {
+          "area": "northern-ocean",
+          "x": 4372.001046657097,
+          "y": 340.5834900983609,
+          "type": "ripple",
+          "width": 19.522148355841637,
+          "height": 2.207025878527202,
+          "size": 19.522148355841637,
+          "extentX": 11.932403079271317,
+          "extentY": 2.2359344919752333,
+          "radius": 12.140084278892306,
+          "duration": 3853.0627532862127,
+          "delay": -880.2068697187917,
+          "strength": 0.7678489732835442
+        },
+        {
+          "area": "northern-ocean",
+          "x": 4615.353048851248,
+          "y": 405.91980992117897,
+          "type": "ripple",
+          "width": 19.558194594457746,
+          "height": 2.7684103952953594,
+          "size": 19.558194594457746,
+          "extentX": 11.952588972896338,
+          "extentY": 2.5503098213654014,
+          "radius": 12.22163914292825,
+          "duration": 4085.655039269477,
+          "delay": -895.2480559504036,
+          "strength": 0.9092825704533607
+        },
+        {
+          "area": "northern-ocean",
+          "x": 4313.170659344178,
+          "y": 339.8027879022993,
+          "type": "ripple",
+          "width": 18.76249097660184,
+          "height": 2.4725052103633063,
+          "size": 18.76249097660184,
+          "extentX": 11.50699494689703,
+          "extentY": 2.3846029178034516,
+          "radius": 11.751479216826727,
+          "duration": 4203.375769685954,
+          "delay": -4032.7810464190884,
+          "strength": 0.805045866901055
+        },
+        {
+          "area": "northern-ocean",
+          "x": 5124.051350046648,
+          "y": 338.28124664723873,
+          "type": "ripple",
+          "width": 24.639634020393714,
+          "height": 3.4561553262639793,
+          "size": 24.639634020393714,
+          "extentX": 14.798195051420482,
+          "extentY": 2.9354469827078287,
+          "radius": 15.086531270248111,
+          "duration": 5599.648378160782,
+          "delay": -526.8680177766425,
+          "strength": 0.8770037408312783
+        },
+        {
+          "area": "northern-ocean",
+          "x": 5285.270827430068,
+          "y": 388.2818050868809,
+          "type": "ripple",
+          "width": 20.321314664324746,
+          "height": 3.0492906300816687,
+          "size": 20.321314664324746,
+          "extentX": 12.379936212021859,
+          "extentY": 2.7076027528457347,
+          "radius": 12.672566167945147,
+          "duration": 4085.750740696676,
+          "delay": -891.3620016542986,
+          "strength": 0.9725742867356166
+        },
+        {
+          "area": "northern-ocean",
+          "x": 1298.0682460102253,
+          "y": 398.85525174671784,
+          "type": "star",
+          "width": 11.796577625791542,
+          "height": 11.796577625791542,
+          "size": 11.796577625791542,
+          "extentX": 7.606083470443265,
+          "extentY": 7.606083470443265,
+          "radius": 10.756626400442684,
+          "duration": 3974.794692080468,
+          "delay": -3345.038183929663,
+          "strength": 0.7747876165155322
+        },
+        {
+          "area": "northern-ocean",
+          "x": 2438.018137270119,
+          "y": 397.11792478570715,
+          "type": "ripple",
+          "width": 18.1982642095536,
+          "height": 2.7541104829171674,
+          "size": 18.1982642095536,
+          "extentX": 11.191027957350016,
+          "extentY": 2.542301870433614,
+          "radius": 11.476166848848091,
+          "duration": 5650.001402292401,
+          "delay": -1509.8776743869478,
+          "strength": 0.8571884611714632
+        },
+        {
+          "area": "northern-ocean",
+          "x": 4056.886399432551,
+          "y": 380.9299339004792,
+          "type": "ripple",
+          "width": 17.274192571640015,
+          "height": 3.522214547195472,
+          "size": 17.274192571640015,
+          "extentX": 10.67354784011841,
+          "extentY": 2.9724401464294647,
+          "radius": 11.079712266995113,
+          "duration": 4584.154382254928,
+          "delay": -2055.240100027635,
+          "strength": 0.810652174660936
+        },
+        {
+          "area": "northern-ocean",
+          "x": 3535.595799245639,
+          "y": 403.11998534947634,
+          "type": "ripple",
+          "width": 22.968478057300672,
+          "height": 2.7777552362997087,
+          "size": 22.968478057300672,
+          "extentX": 13.862347712088377,
+          "extentY": 2.555542932327837,
+          "radius": 14.095938555832763,
+          "duration": 4145.798639697023,
+          "delay": -795.57140930111,
+          "strength": 0.8991949036112055
+        },
+        {
+          "area": "northern-ocean",
+          "x": 5703.605520336423,
+          "y": 384.4080124166794,
+          "type": "star",
+          "width": 11.24420317017939,
+          "height": 11.24420317017939,
+          "size": 11.24420317017939,
+          "extentX": 7.296753775300458,
+          "extentY": 7.296753775300458,
+          "radius": 10.319168150326993,
+          "duration": 4843.419725634158,
+          "delay": -638.9631656768884,
+          "strength": 0.976627513235435
+        },
+        {
+          "area": "northern-ocean",
+          "x": 3208.4700528276153,
+          "y": 341.0090513085015,
+          "type": "ripple",
+          "width": 14.794804139994085,
+          "height": 2.2496162270428615,
+          "size": 14.794804139994085,
+          "extentX": 9.285090318396689,
+          "extentY": 2.2597850871440026,
+          "radius": 9.556125305837213,
+          "duration": 5571.262031048536,
+          "delay": -969.0170160064982,
+          "strength": 0.822366722850129
+        },
+        {
+          "area": "northern-ocean",
+          "x": 1504.9026610096917,
+          "y": 370.44879066525027,
+          "type": "ripple",
+          "width": 14.445270015392452,
+          "height": 3.0239909348776566,
+          "size": 14.445270015392452,
+          "extentX": 9.089351208619775,
+          "extentY": 2.6934349235314876,
+          "radius": 9.480026217312735,
+          "duration": 5035.84579792805,
+          "delay": -119.70338701447045,
+          "strength": 0.8558589512482285
+        },
+        {
+          "area": "northern-ocean",
+          "x": 4761.933196266182,
+          "y": 324.4303560699336,
+          "type": "ripple",
+          "width": 15.584838510025293,
+          "height": 2.7065134804463016,
+          "size": 15.584838510025293,
+          "extentX": 9.727509565614165,
+          "extentY": 2.515647549049929,
+          "radius": 10.047533276389583,
+          "duration": 4590.502714598551,
+          "delay": -626.3497494832841,
+          "strength": 0.9457767602801324
+        },
+        {
+          "area": "northern-ocean",
+          "x": 1972.602358753793,
+          "y": 328.1865163776092,
+          "type": "ripple",
+          "width": 20.241502153221518,
+          "height": 2.7123624646803366,
+          "size": 20.241502153221518,
+          "extentX": 12.335241205804051,
+          "extentY": 2.5189229802209887,
+          "radius": 12.589803357703866,
+          "duration": 4972.586726443842,
+          "delay": -1948.9178183623776,
+          "strength": 0.8707963919267059
+        },
+        {
+          "area": "northern-ocean",
+          "x": 4200.514188618399,
+          "y": 380.168370984029,
+          "type": "ripple",
+          "width": 22.59121194900945,
+          "height": 2.331343299872242,
+          "size": 22.59121194900945,
+          "extentX": 13.651078691445292,
+          "extentY": 2.3055522479284556,
+          "radius": 13.84440394556442,
+          "duration": 4868.749254057184,
+          "delay": -2685.9141585003395,
+          "strength": 0.9615980448573828
+        },
+        {
+          "area": "northern-ocean",
+          "x": 2203.9770106738433,
+          "y": 350.5121999490075,
+          "type": "ripple",
+          "width": 20.565351030323654,
+          "height": 2.3145345916738735,
+          "size": 20.565351030323654,
+          "extentX": 12.516596576981248,
+          "extentY": 2.296139371337369,
+          "radius": 12.7254644663173,
+          "duration": 5825.9871770162135,
+          "delay": -5056.107655453699,
+          "strength": 0.8281282751634718
+        },
+        {
+          "area": "northern-ocean",
+          "x": 2836.540543776937,
+          "y": 374.96524524642155,
+          "type": "ripple",
+          "width": 19.024562784004956,
+          "height": 3.6350303265964614,
+          "size": 19.024562784004956,
+          "extentX": 11.653755159042777,
+          "extentY": 3.0356169828940187,
+          "radius": 12.042631762773066,
+          "duration": 3882.697521382943,
+          "delay": -3061.813972515201,
+          "strength": 0.9361234338581562
+        },
+        {
+          "area": "northern-ocean",
+          "x": 5175.0352361332625,
+          "y": 335.851143298205,
+          "type": "ripple",
+          "width": 19.672321449499577,
+          "height": 2.5380321458680557,
+          "size": 19.672321449499577,
+          "extentX": 12.016500011719764,
+          "extentY": 2.4212980016861114,
+          "radius": 12.25801601176268,
+          "duration": 5366.336866421625,
+          "delay": -3796.114863142216,
+          "strength": 0.8361548347212374
+        },
+        {
+          "area": "northern-ocean",
+          "x": 1115.3837979026139,
+          "y": 323.7754978402518,
+          "type": "ripple",
+          "width": 18.97041913634166,
+          "height": 2.7748233943013476,
+          "size": 18.97041913634166,
+          "extentX": 11.623434716351332,
+          "extentY": 2.553901100808755,
+          "radius": 11.900699367599938,
+          "duration": 3453.6598791833967,
+          "delay": -189.03194197254845,
+          "strength": 0.7645582488738001
+        },
+        {
+          "area": "northern-ocean",
+          "x": 981.3930209714454,
+          "y": 375.2686325274408,
+          "type": "star",
+          "width": 12.302973297191784,
+          "height": 12.302973297191784,
+          "size": 12.302973297191784,
+          "extentX": 7.8896650464274,
+          "extentY": 7.8896650464274,
+          "radius": 11.157671311238584,
+          "duration": 4054.1156779276207,
+          "delay": -2006.3157812462905,
+          "strength": 0.8771922778105363
+        },
+        {
+          "area": "northern-ocean",
+          "x": 484.77314079995267,
+          "y": 389.72369343042374,
+          "type": "ripple",
+          "width": 18.86715556657873,
+          "height": 2.9140395895112308,
+          "size": 18.86715556657873,
+          "extentX": 11.56560711728409,
+          "extentY": 2.6318621701262894,
+          "radius": 11.861280136389757,
+          "duration": 4961.601808783598,
+          "delay": -1448.3265666590355,
+          "strength": 0.9414937609573826
+        },
+        {
+          "area": "northern-ocean",
+          "x": 2245.0656098895706,
+          "y": 393.62567548872903,
+          "type": "star",
+          "width": 12.434397864504717,
+          "height": 12.434397864504717,
+          "size": 12.434397864504717,
+          "extentX": 7.9632628041226425,
+          "extentY": 7.9632628041226425,
+          "radius": 11.261754258331445,
+          "duration": 5162.169827334583,
+          "delay": -3191.420915202692,
+          "strength": 0.8941808529105038
+        },
+        {
+          "area": "northern-ocean",
+          "x": 4253.696426808601,
+          "y": 402.14637943543494,
+          "type": "ripple",
+          "width": 14.985834547085688,
+          "height": 3.1598120904993268,
+          "size": 14.985834547085688,
+          "extentX": 9.392067346367986,
+          "extentY": 2.769494770679623,
+          "radius": 9.791885943143617,
+          "duration": 5304.276546859182,
+          "delay": -503.9933157060961,
+          "strength": 0.8537428982509301
+        },
+        {
+          "area": "northern-ocean",
+          "x": 1886.3153307302855,
+          "y": 383.6673633963801,
+          "type": "star",
+          "width": 8.792501961695962,
+          "height": 8.792501961695962,
+          "size": 8.792501961695962,
+          "extentX": 5.923801098549739,
+          "extentY": 5.923801098549739,
+          "radius": 8.37751985436968,
+          "duration": 4579.104314092547,
+          "delay": -586.4618705430178,
+          "strength": 0.927639300422743
+        },
+        {
+          "area": "western-ocean",
+          "x": 726.0627200268209,
+          "y": 519.6574348281138,
+          "type": "ripple",
+          "width": 21.366131156682968,
+          "height": 3.362049173959531,
+          "size": 21.366131156682968,
+          "extentX": 12.965033447742464,
+          "extentY": 2.8827475374173375,
+          "radius": 13.28165372480274,
+          "duration": 3734.1500810347497,
+          "delay": -2490.8411529495834,
+          "strength": 0.7800904168281704
+        },
+        {
+          "area": "western-ocean",
+          "x": 170.3676731698215,
+          "y": 713.2311872276478,
+          "type": "ripple",
+          "width": 19.45611485093832,
+          "height": 3.1256342226872222,
+          "size": 19.45611485093832,
+          "extentX": 11.89542431652546,
+          "extentY": 2.7503551647048443,
+          "radius": 12.209241303299883,
+          "duration": 5744.7888080962,
+          "delay": -4740.897292509815,
+          "strength": 0.8666974730510265
+        },
+        {
+          "area": "western-ocean",
+          "x": 728.9887440763414,
+          "y": 723.4440691466443,
+          "type": "ripple",
+          "width": 19.655557230114937,
+          "height": 2.728909092419781,
+          "size": 19.655557230114937,
+          "extentX": 12.007112048864366,
+          "extentY": 2.5281890917550776,
+          "radius": 12.27039037022267,
+          "duration": 5602.104594092816,
+          "delay": -1840.1168046824043,
+          "strength": 0.9434974182490259
+        },
+        {
+          "area": "western-ocean",
+          "x": 549.8854511789978,
+          "y": 435.6779127079062,
+          "type": "ripple",
+          "width": 24.826511211693287,
+          "height": 3.000932430312969,
+          "size": 24.826511211693287,
+          "extentX": 14.902846278548243,
+          "extentY": 2.6805221609752627,
+          "radius": 15.141995451641066,
+          "duration": 4399.37269994989,
+          "delay": -1109.2409160921397,
+          "strength": 0.7972095746267587
+        },
+        {
+          "area": "western-ocean",
+          "x": 550.7219027541578,
+          "y": 851.2831779639237,
+          "type": "ripple",
+          "width": 16.91672307252884,
+          "height": 2.988139592506923,
+          "size": 16.91672307252884,
+          "extentX": 10.47336492061615,
+          "extentY": 2.6733581718038772,
+          "radius": 10.809172802538754,
+          "duration": 4802.176736202091,
+          "delay": -1012.3883404041118,
+          "strength": 0.7870715749356896
+        },
+        {
+          "area": "western-ocean",
+          "x": 329.41367192193866,
+          "y": 668.5750466468744,
+          "type": "ripple",
+          "width": 19.701819948852062,
+          "height": 2.9103973316261547,
+          "size": 19.701819948852062,
+          "extentX": 12.033019171357155,
+          "extentY": 2.6298225057106466,
+          "radius": 12.317041722337025,
+          "duration": 4662.275850493461,
+          "delay": -2844.724139410385,
+          "strength": 0.8054252999741585
+        },
+        {
+          "area": "western-ocean",
+          "x": 348.8096320349723,
+          "y": 815.9672484314069,
+          "type": "star",
+          "width": 11.10406150110066,
+          "height": 11.10406150110066,
+          "size": 11.10406150110066,
+          "extentX": 7.21827444061637,
+          "extentY": 7.21827444061637,
+          "radius": 10.208181610850737,
+          "duration": 6010.237658093683,
+          "delay": -3506.4659532787955,
+          "strength": 0.971491521676071
+        },
+        {
+          "area": "western-ocean",
+          "x": 495.08798921480775,
+          "y": 670.2678394853137,
+          "type": "ripple",
+          "width": 20.918785396963358,
+          "height": 2.58696201343555,
+          "size": 20.918785396963358,
+          "extentX": 12.714519822299481,
+          "extentY": 2.448698727523908,
+          "radius": 12.94817129056546,
+          "duration": 4072.039545327425,
+          "delay": -1601.0198632167385,
+          "strength": 0.7822990158479661
+        },
+        {
+          "area": "western-ocean",
+          "x": 405.92960798181593,
+          "y": 447.05153204966336,
+          "type": "star",
+          "width": 10.187965220306069,
+          "height": 10.187965220306069,
+          "size": 10.187965220306069,
+          "extentX": 6.705260523371399,
+          "extentY": 6.705260523371399,
+          "radius": 9.48267037139675,
+          "duration": 4799.568196362816,
+          "delay": -336.74186898457776,
+          "strength": 0.9259431380638853
+        },
+        {
+          "area": "western-ocean",
+          "x": 678.2180176768452,
+          "y": 619.7008425602689,
+          "type": "ripple",
+          "width": 24.105824160389602,
+          "height": 3.299173522088677,
+          "size": 24.105824160389602,
+          "extentX": 14.49926152981818,
+          "extentY": 2.847537172369659,
+          "radius": 14.776232701811798,
+          "duration": 6077.846562652849,
+          "delay": -5148.3485658685395,
+          "strength": 0.9555608456069604
+        },
+        {
+          "area": "western-ocean",
+          "x": 486.81182612665,
+          "y": 602.1669765887782,
+          "type": "ripple",
+          "width": 15.860394678078592,
+          "height": 3.3605430552735926,
+          "size": 15.860394678078592,
+          "extentX": 9.881821019724013,
+          "extentY": 2.881904110953212,
+          "radius": 10.293481333863115,
+          "duration": 5021.354171517305,
+          "delay": -352.84938395959404,
+          "strength": 0.7641267595114186
+        },
+        {
+          "area": "western-ocean",
+          "x": 626.7037750501186,
+          "y": 764.1422262182459,
+          "type": "ripple",
+          "width": 24.27749220933765,
+          "height": 3.519070428609848,
+          "size": 24.27749220933765,
+          "extentX": 14.595395637229085,
+          "extentY": 2.970679440021515,
+          "radius": 14.89464702980948,
+          "duration": 5852.63701423537,
+          "delay": -1438.2392794146206,
+          "strength": 0.7811757732974366
+        },
+        {
+          "area": "western-ocean",
+          "x": 530.3961858898401,
+          "y": 566.2024691631086,
+          "type": "ripple",
+          "width": 23.696424486115575,
+          "height": 3.3000709001673387,
+          "size": 23.696424486115575,
+          "extentX": 14.269997712224724,
+          "extentY": 2.8480397040937095,
+          "radius": 14.551431711793622,
+          "duration": 4508.211557148024,
+          "delay": -1802.5254768679754,
+          "strength": 0.9676048068888485
+        },
+        {
+          "area": "western-ocean",
+          "x": 440.072486102581,
+          "y": 670.0879867863841,
+          "type": "ripple",
+          "width": 24.86665898002684,
+          "height": 2.8714431064901875,
+          "size": 24.86665898002684,
+          "extentX": 14.925329028815032,
+          "extentY": 2.608008139634505,
+          "radius": 15.151473627168697,
+          "duration": 3511.2326809670776,
+          "delay": -540.5611006391897,
+          "strength": 0.781416119467467
+        },
+        {
+          "area": "eastern-ocean",
+          "x": 5508.101267985767,
+          "y": 701.7838043533266,
+          "type": "star",
+          "width": 11.773262749193236,
+          "height": 11.773262749193236,
+          "size": 11.773262749193236,
+          "extentX": 7.593027139548213,
+          "extentY": 7.593027139548213,
+          "radius": 10.738161960216072,
+          "duration": 3892.5958439009264,
+          "delay": -49.670555536289335,
+          "strength": 0.76365367887076
+        },
+        {
+          "area": "eastern-ocean",
+          "x": 5769.285426645074,
+          "y": 712.3684883280657,
+          "type": "star",
+          "width": 9.250414774171077,
+          "height": 9.250414774171077,
+          "size": 9.250414774171077,
+          "extentX": 6.180232273535803,
+          "extentY": 6.180232273535803,
+          "radius": 8.740168299850241,
+          "duration": 4401.7847795039415,
+          "delay": -1218.6216036681014,
+          "strength": 0.8151606165897102
+        },
+        {
+          "area": "eastern-ocean",
+          "x": 5565.675403859932,
+          "y": 668.7561333901249,
+          "type": "ripple",
+          "width": 22.47761068865657,
+          "height": 3.0455439686076717,
+          "size": 22.47761068865657,
+          "extentX": 13.58746198564768,
+          "extentY": 2.705504622420296,
+          "radius": 13.854200751878773,
+          "duration": 4620.905000157654,
+          "delay": -3992.412196082752,
+          "strength": 0.9634244655724615
+        },
+        {
+          "area": "eastern-ocean",
+          "x": 5557.137303317431,
+          "y": 775.7532544224523,
+          "type": "ripple",
+          "width": 15.407156202942133,
+          "height": 3.5139397409977393,
+          "size": 15.407156202942133,
+          "extentX": 9.628007473647596,
+          "extentY": 2.9678062549587345,
+          "radius": 10.075038554744403,
+          "duration": 3571.586637198925,
+          "delay": -2889.8991498007854,
+          "strength": 0.8160313843470067
+        },
+        {
+          "area": "eastern-ocean",
+          "x": 5849.937480532099,
+          "y": 721.417769973632,
+          "type": "ripple",
+          "width": 18.02307614311576,
+          "height": 2.5312419290887194,
+          "size": 18.02307614311576,
+          "extentX": 11.092922640144826,
+          "extentY": 2.4174954802896833,
+          "radius": 11.353291024960944,
+          "duration": 3494.654390029609,
+          "delay": -2764.5920460014927,
+          "strength": 0.788756481250748
+        },
+        {
+          "area": "eastern-ocean",
+          "x": 5497.740667483304,
+          "y": 585.4109921469353,
+          "type": "ripple",
+          "width": 18.398727137595415,
+          "height": 3.590190210309811,
+          "size": 18.398727137595415,
+          "extentX": 11.303287197053434,
+          "extentY": 3.010506517773494,
+          "radius": 11.697326658370654,
+          "duration": 4424.823338910937,
+          "delay": -1484.0927204168242,
+          "strength": 0.8796783314179629
+        },
+        {
+          "area": "eastern-ocean",
+          "x": 5868.358019490261,
+          "y": 470.3062203503214,
+          "type": "ripple",
+          "width": 14.45487792417407,
+          "height": 3.6386939398245888,
+          "size": 14.45487792417407,
+          "extentX": 9.09473163753748,
+          "extentY": 3.0376686063017697,
+          "radius": 9.588616903419206,
+          "duration": 3795.191132463515,
+          "delay": -3453.8310617573347,
+          "strength": 0.9428899142798036
+        },
+        {
+          "area": "eastern-ocean",
+          "x": 5846.432662087027,
+          "y": 804.7723350464366,
+          "type": "ripple",
+          "width": 17.076896850019693,
+          "height": 2.6452618380310016,
+          "size": 17.076896850019693,
+          "extentX": 10.56306223601103,
+          "extentY": 2.481346629297361,
+          "radius": 10.85059283618032,
+          "duration": 4985.480175167322,
+          "delay": -417.2180580505982,
+          "strength": 0.9209595510642976
+        },
+        {
+          "area": "eastern-ocean",
+          "x": 5497.062737897504,
+          "y": 738.6323915026151,
+          "type": "ripple",
+          "width": 20.981939371675253,
+          "height": 2.7581816780613737,
+          "size": 20.981939371675253,
+          "extentX": 12.749886048138142,
+          "extentY": 2.5445817397143697,
+          "radius": 13.00132648888549,
+          "duration": 5114.029814861715,
+          "delay": -3816.517532660273,
+          "strength": 0.816141842296347
+        },
+        {
+          "area": "eastern-ocean",
+          "x": 5840.361953510437,
+          "y": 649.7972135408781,
+          "type": "ripple",
+          "width": 15.336135555058718,
+          "height": 3.0584499732824044,
+          "size": 15.336135555058718,
+          "extentX": 9.588235910832882,
+          "extentY": 2.712731985038147,
+          "radius": 9.964596464706148,
+          "duration": 5273.538530245423,
+          "delay": -2069.258959045524,
+          "strength": 0.8403386052977294
+        },
+        {
+          "area": "eastern-ocean",
+          "x": 5686.957626354415,
+          "y": 593.0739872879349,
+          "type": "ripple",
+          "width": 22.121777575463057,
+          "height": 3.406451664795168,
+          "size": 22.121777575463057,
+          "extentX": 13.388195442259313,
+          "extentY": 2.907612932285294,
+          "radius": 13.700291608725914,
+          "duration": 5410.556118376553,
+          "delay": -2525.5759736411387,
+          "strength": 0.8638098116870969
+        },
+        {
+          "area": "eastern-ocean",
+          "x": 5785.085813690675,
+          "y": 589.4763709511608,
+          "type": "ripple",
+          "width": 22.272919324226677,
+          "height": 3.3088717605452986,
+          "size": 22.272919324226677,
+          "extentX": 13.472834821566941,
+          "extentY": 2.8529681859053673,
+          "radius": 13.771590525390119,
+          "duration": 4516.837476589717,
+          "delay": -900.1957140274229,
+          "strength": 0.8447514229221269
+        },
+        {
+          "area": "eastern-ocean",
+          "x": 5633.889644419542,
+          "y": 518.2719611749053,
+          "type": "star",
+          "width": 9.489355142926797,
+          "height": 9.489355142926797,
+          "size": 9.489355142926797,
+          "extentX": 6.314038880039007,
+          "extentY": 6.314038880039007,
+          "radius": 8.929399417502193,
+          "duration": 6022.666270774789,
+          "delay": -4264.371008844298,
+          "strength": 0.8228479202976451
+        },
+        {
+          "area": "eastern-ocean",
+          "x": 5468.4682430070825,
+          "y": 465.59825256234035,
+          "type": "star",
+          "width": 9.053446059464477,
+          "height": 9.053446059464477,
+          "size": 9.053446059464477,
+          "extentX": 6.0699297933001075,
+          "extentY": 6.0699297933001075,
+          "radius": 8.58417703633753,
+          "duration": 5176.069782115519,
+          "delay": -4201.165399006329,
+          "strength": 0.9009864038880915
+        },
+        {
+          "area": "between-faith-mindfulness",
+          "x": 1397.983998351032,
+          "y": 555.7668199180625,
+          "type": "ripple",
+          "width": 13.798874024301767,
+          "height": 3.402264571678825,
+          "size": 13.798874024301767,
+          "extentX": 8.72736945360899,
+          "extentY": 2.9052681601401424,
+          "radius": 9.19823682355001,
+          "duration": 3760.627957433462,
+          "delay": -122.88960575062963,
+          "strength": 0.8695304268877954
+        },
+        {
+          "area": "between-faith-mindfulness",
+          "x": 1734.2970741495956,
+          "y": 611.2453141412698,
+          "type": "ripple",
+          "width": 13.772029872983694,
+          "height": 2.5571429821895437,
+          "size": 13.772029872983694,
+          "extentX": 8.71233672887087,
+          "extentY": 2.4320000700261444,
+          "radius": 9.045409643451176,
+          "duration": 5396.933973394334,
+          "delay": -2917.2381636553296,
+          "strength": 0.8147424632217735
+        },
+        {
+          "area": "between-faith-mindfulness",
+          "x": 1656.865575013915,
+          "y": 679.2560824914835,
+          "type": "ripple",
+          "width": 21.248965848237276,
+          "height": 2.413919103262015,
+          "size": 21.248965848237276,
+          "extentX": 12.899420875012876,
+          "extentY": 2.3517946978267283,
+          "radius": 13.112055415206413,
+          "duration": 5109.278105571866,
+          "delay": -1847.0239745813724,
+          "strength": 0.8742958145868034
+        },
+        {
+          "area": "between-faith-mindfulness",
+          "x": 1793.105104360613,
+          "y": 734.8120929393917,
+          "type": "ripple",
+          "width": 17.852879469282925,
+          "height": 3.0789279793854805,
+          "size": 17.852879469282925,
+          "extentX": 10.99761250279844,
+          "extentY": 2.724199668455869,
+          "radius": 11.32999314189217,
+          "duration": 4219.476179615594,
+          "delay": -3008.733705523906,
+          "strength": 0.7762559462664649
+        },
+        {
+          "area": "between-faith-mindfulness",
+          "x": 1391.5556417719927,
+          "y": 478.64867352647707,
+          "type": "star",
+          "width": 11.534694733913057,
+          "height": 11.534694733913057,
+          "size": 11.534694733913057,
+          "extentX": 7.459429050991313,
+          "extentY": 7.459429050991313,
+          "radius": 10.54922573147178,
+          "duration": 5251.138131227344,
+          "delay": -3958.317106798556,
+          "strength": 0.78025779963471
+        },
+        {
+          "area": "between-faith-mindfulness",
+          "x": 1356.9790255471598,
+          "y": 762.6910877111368,
+          "type": "ripple",
+          "width": 14.668788246810436,
+          "height": 3.648667226941325,
+          "size": 14.668788246810436,
+          "extentX": 9.214521418213845,
+          "extentY": 3.043253647087142,
+          "radius": 9.704060888475034,
+          "duration": 4933.86126132682,
+          "delay": -2473.1318568355073,
+          "strength": 0.9423675900418311
+        },
+        {
+          "area": "between-faith-mindfulness",
+          "x": 1656.854681826895,
+          "y": 486.33855853928253,
+          "type": "ripple",
+          "width": 18.296826168894768,
+          "height": 3.1264494046801703,
+          "size": 18.296826168894768,
+          "extentX": 11.246222654581072,
+          "extentY": 2.7508116666208955,
+          "radius": 11.577758367733805,
+          "duration": 3780.8998475782573,
+          "delay": -1759.061869290278,
+          "strength": 0.9154452633205801
+        },
+        {
+          "area": "between-faith-mindfulness",
+          "x": 1515.0039028296014,
+          "y": 797.459766343236,
+          "type": "ripple",
+          "width": 13.321645156480372,
+          "height": 2.479613270657137,
+          "size": 13.321645156480372,
+          "extentX": 8.460121287629008,
+          "extentY": 2.388583431567997,
+          "radius": 8.79084654688925,
+          "duration": 5340.745578077622,
+          "delay": -4887.243446626308,
+          "strength": 0.8401683445414528
+        },
+        {
+          "area": "between-faith-mindfulness",
+          "x": 1692.262035040534,
+          "y": 798.7362339161336,
+          "type": "ripple",
+          "width": 22.616555848158896,
+          "height": 2.3819965450558813,
+          "size": 22.616555848158896,
+          "extentX": 13.665271274968983,
+          "extentY": 2.333918065231294,
+          "radius": 13.86314583901163,
+          "duration": 5856.802087952383,
+          "delay": -5711.103217990525,
+          "strength": 0.7762249591713771
+        },
+        {
+          "area": "between-faith-mindfulness",
+          "x": 1309.1632796558551,
+          "y": 694.2359923222102,
+          "type": "ripple",
+          "width": 13.217738902196288,
+          "height": 2.659874243824743,
+          "size": 13.217738902196288,
+          "extentX": 8.401933785229922,
+          "extentY": 2.489529576541856,
+          "radius": 8.763004555736844,
+          "duration": 5262.556416960433,
+          "delay": -111.73107315667377,
+          "strength": 0.8295251807942987
+        },
+        {
+          "area": "between-mindfulness-energy",
+          "x": 2469.7212943886407,
+          "y": 524.4111699820496,
+          "type": "ripple",
+          "width": 12.73043510131538,
+          "height": 2.4899790819501506,
+          "size": 12.73043510131538,
+          "extentX": 8.129043656736613,
+          "extentY": 2.3943882858920844,
+          "radius": 8.474340448480165,
+          "duration": 5498.613298917189,
+          "delay": -4966.5993703123495,
+          "strength": 0.8594381165504456
+        },
+        {
+          "area": "between-mindfulness-energy",
+          "x": 2472.0262407730334,
+          "y": 675.2738198661245,
+          "type": "ripple",
+          "width": 21.359858890995383,
+          "height": 2.4441687205573546,
+          "size": 21.359858890995383,
+          "extentX": 12.961520978957417,
+          "extentY": 2.3687344835121187,
+          "radius": 13.176187959396021,
+          "duration": 4320.021165208891,
+          "delay": -3307.860775947048,
+          "strength": 0.9699219300970435
+        },
+        {
+          "area": "between-mindfulness-energy",
+          "x": 2782.5591369853355,
+          "y": 781.4402406499721,
+          "type": "ripple",
+          "width": 17.57566816918552,
+          "height": 2.9365161500638353,
+          "size": 17.57566816918552,
+          "extentX": 10.842374174743892,
+          "extentY": 2.644449044035748,
+          "radius": 11.160205575689673,
+          "duration": 4266.9958895538,
+          "delay": -743.4735662559694,
+          "strength": 0.7666665857285261
+        },
+        {
+          "area": "between-mindfulness-energy",
+          "x": 2643.14367439365,
+          "y": 448.99828862631693,
+          "type": "ripple",
+          "width": 18.376573568210006,
+          "height": 2.818930054246448,
+          "size": 18.376573568210006,
+          "extentX": 11.290881198197605,
+          "extentY": 2.578600830378011,
+          "radius": 11.58158799449533,
+          "duration": 4454.1613046545535,
+          "delay": -4096.201224879036,
+          "strength": 0.794940905161202
+        },
+        {
+          "area": "between-mindfulness-energy",
+          "x": 2587.399168145377,
+          "y": 492.5972214550711,
+          "type": "ripple",
+          "width": 16.22002595476806,
+          "height": 3.3918969977414237,
+          "size": 16.22002595476806,
+          "extentX": 10.083214534670116,
+          "extentY": 2.8994623187351976,
+          "radius": 10.491810953784288,
+          "duration": 4351.603889698163,
+          "delay": -970.0585090612394,
+          "strength": 0.9261160050332546
+        },
+        {
+          "area": "between-mindfulness-energy",
+          "x": 2578.8301524535054,
+          "y": 716.1722142947838,
+          "type": "ripple",
+          "width": 18.03520581778139,
+          "height": 2.424582280032337,
+          "size": 18.03520581778139,
+          "extentX": 11.099715257957579,
+          "extentY": 2.357766076818109,
+          "radius": 11.347367081430413,
+          "duration": 4885.051822918467,
+          "delay": -4564.677257390123,
+          "strength": 0.8265043840976432
+        },
+        {
+          "area": "between-mindfulness-energy",
+          "x": 2648.4648780195275,
+          "y": 751.9522775476798,
+          "type": "ripple",
+          "width": 20.47692388202995,
+          "height": 3.519693947210908,
+          "size": 20.47692388202995,
+          "extentX": 12.467077373936773,
+          "extentY": 2.9710286104381085,
+          "radius": 12.816201826273181,
+          "duration": 5448.824549536221,
+          "delay": -3270.70800242358,
+          "strength": 0.9728063299553469
+        },
+        {
+          "area": "between-mindfulness-energy",
+          "x": 2668.9627626162255,
+          "y": 834.4411910651252,
+          "type": "ripple",
+          "width": 14.406647345982492,
+          "height": 2.6382983976975085,
+          "size": 14.406647345982492,
+          "extentX": 9.067722513750196,
+          "extentY": 2.477447102710605,
+          "radius": 9.40007104936454,
+          "duration": 4436.466617765836,
+          "delay": -1370.9013853407018,
+          "strength": 0.9618716174783185
+        },
+        {
+          "area": "between-mindfulness-energy",
+          "x": 2795.107004600228,
+          "y": 854.2206008126959,
+          "type": "ripple",
+          "width": 14.737424000166357,
+          "height": 2.8895865723490717,
+          "size": 14.737424000166357,
+          "extentX": 9.25295744009316,
+          "extentY": 2.6181684805154806,
+          "radius": 9.61623770403686,
+          "duration": 4072.343834186904,
+          "delay": -4008.971351670354,
+          "strength": 0.8573615549551323
+        },
+        {
+          "area": "between-mindfulness-energy",
+          "x": 2707.930649740272,
+          "y": 479.2348236544058,
+          "type": "ripple",
+          "width": 23.099830931983888,
+          "height": 2.814359519444406,
+          "size": 23.099830931983888,
+          "extentX": 13.935905321910978,
+          "extentY": 2.5760413308888674,
+          "radius": 14.171995134056262,
+          "duration": 5198.027815925889,
+          "delay": -3826.6871335338237,
+          "strength": 0.8075993159087375
+        },
+        {
+          "area": "between-energy-concentration",
+          "x": 3462.4346576853422,
+          "y": 630.3963161027059,
+          "type": "ripple",
+          "width": 22.80291202571243,
+          "height": 3.1965518321841957,
+          "size": 22.80291202571243,
+          "extentX": 13.769630734398962,
+          "extentY": 2.7900690260231498,
+          "radius": 14.049456065331436,
+          "duration": 3522.88192815613,
+          "delay": -2842.8973577531838,
+          "strength": 0.8947496265964583
+        },
+        {
+          "area": "between-energy-concentration",
+          "x": 3554.08120181493,
+          "y": 576.566143068485,
+          "type": "ripple",
+          "width": 16.545115462504327,
+          "height": 2.3435050861909987,
+          "size": 16.545115462504327,
+          "extentX": 10.265264659002424,
+          "extentY": 2.312362848266959,
+          "radius": 10.522484519418855,
+          "duration": 3593.397221597843,
+          "delay": -2991.388299532129,
+          "strength": 0.7777484535099939
+        },
+        {
+          "area": "between-energy-concentration",
+          "x": 3692.5759105327306,
+          "y": 538.9094466110691,
+          "type": "ripple",
+          "width": 22.875231220386922,
+          "height": 2.334991277009249,
+          "size": 22.875231220386922,
+          "extentX": 13.810129483416677,
+          "extentY": 2.3075951151251797,
+          "radius": 14.001595322108269,
+          "duration": 4581.278370018117,
+          "delay": -1893.9987772904994,
+          "strength": 0.8889826908754185
+        },
+        {
+          "area": "between-energy-concentration",
+          "x": 3431.3046492257854,
+          "y": 502.67415976617485,
+          "type": "star",
+          "width": 8.002403053920716,
+          "height": 8.002403053920716,
+          "size": 8.002403053920716,
+          "extentX": 5.481345710195601,
+          "extentY": 5.481345710195601,
+          "radius": 7.751793443414204,
+          "duration": 3571.381059079431,
+          "delay": -257.599372675845,
+          "strength": 0.8480238054925576
+        },
+        {
+          "area": "between-energy-concentration",
+          "x": 3473.349241741351,
+          "y": 592.736570877023,
+          "type": "ripple",
+          "width": 16.36351407598704,
+          "height": 2.337518500443548,
+          "size": 16.36351407598704,
+          "extentX": 10.163567882552744,
+          "extentY": 2.3090103602483874,
+          "radius": 10.422554434829884,
+          "duration": 5046.0474971449,
+          "delay": -1397.135879201739,
+          "strength": 0.8439958199718968
+        },
+        {
+          "area": "between-energy-concentration",
+          "x": 3650.845758133917,
+          "y": 515.5859324568883,
+          "type": "ripple",
+          "width": 22.307434293441474,
+          "height": 3.3125132930465044,
+          "size": 22.307434293441474,
+          "extentX": 13.492163204327227,
+          "extentY": 2.8550074441060427,
+          "radius": 13.790922211299087,
+          "duration": 4440.642980649136,
+          "delay": -4432.005979049881,
+          "strength": 0.9257280595088377
+        },
+        {
+          "area": "between-energy-concentration",
+          "x": 3464.05459059251,
+          "y": 545.6780970143154,
+          "type": "ripple",
+          "width": 23.692641313187778,
+          "height": 2.776831195037812,
+          "size": 23.692641313187778,
+          "extentX": 14.267879135385156,
+          "extentY": 2.555025469221175,
+          "radius": 14.49484495157944,
+          "duration": 5572.193838632666,
+          "delay": -3480.83302047306,
+          "strength": 0.8065321009466425
+        },
+        {
+          "area": "between-energy-concentration",
+          "x": 3753.573379043024,
+          "y": 455.2759840176441,
+          "type": "star",
+          "width": 8.820195428212173,
+          "height": 8.820195428212173,
+          "size": 8.820195428212173,
+          "extentX": 5.9393094397988175,
+          "extentY": 5.9393094397988175,
+          "radius": 8.399451960894037,
+          "duration": 4145.992401847616,
+          "delay": -2671.9676148592157,
+          "strength": 0.8962490808218717
+        },
+        {
+          "area": "between-energy-concentration",
+          "x": 3540.4398064841516,
+          "y": 456.57391350949183,
+          "type": "ripple",
+          "width": 12.19540680013597,
+          "height": 2.4921014999737965,
+          "size": 12.19540680013597,
+          "extentX": 7.829427808076144,
+          "extentY": 2.395576839985326,
+          "radius": 8.187718131332446,
+          "duration": 4874.913397850469,
+          "delay": -3359.9719100715633,
+          "strength": 0.9517491807416082
+        },
+        {
+          "area": "between-energy-concentration",
+          "x": 3508.1762601858936,
+          "y": 575.4639363498427,
+          "type": "ripple",
+          "width": 22.733710108324885,
+          "height": 3.1563593942439185,
+          "size": 22.733710108324885,
+          "extentX": 13.730877660661937,
+          "extentY": 2.7675612607765947,
+          "radius": 14.007012410368471,
+          "duration": 4594.040152663365,
+          "delay": -4292.016917662012,
+          "strength": 0.8401250366866588
+        },
+        {
+          "area": "between-concentration-wisdom",
+          "x": 4549.396494424203,
+          "y": 487.9531741794199,
+          "type": "star",
+          "width": 10.585875686490908,
+          "height": 10.585875686490908,
+          "size": 10.585875686490908,
+          "extentX": 6.928090384434909,
+          "extentY": 6.928090384434909,
+          "radius": 9.797799383014478,
+          "duration": 4208.494449802674,
+          "delay": -2433.821163856338,
+          "strength": 0.837887806664221
+        },
+        {
+          "area": "between-concentration-wisdom",
+          "x": 4480.368370047305,
+          "y": 802.4338809284382,
+          "type": "star",
+          "width": 10.997865728917532,
+          "height": 10.997865728917532,
+          "size": 10.997865728917532,
+          "extentX": 7.1588048081938185,
+          "extentY": 7.1588048081938185,
+          "radius": 10.124078850129422,
+          "duration": 4637.991673219949,
+          "delay": -2967.0262750820293,
+          "strength": 0.9458496923465282
+        },
+        {
+          "area": "between-concentration-wisdom",
+          "x": 4450.496678427327,
+          "y": 606.7423362727277,
+          "type": "ripple",
+          "width": 19.803406789898872,
+          "height": 2.2649715118343012,
+          "size": 19.803406789898872,
+          "extentX": 12.089907802343369,
+          "extentY": 2.268384046627209,
+          "radius": 12.300871385887907,
+          "duration": 5464.517893176526,
+          "delay": -2192.937712232985,
+          "strength": 0.8141144050005823
+        },
+        {
+          "area": "between-concentration-wisdom",
+          "x": 4694.203912945231,
+          "y": 576.2197504518554,
+          "type": "star",
+          "width": 9.096611256711185,
+          "height": 9.096611256711185,
+          "size": 9.096611256711185,
+          "extentX": 6.094102303758264,
+          "extentY": 6.094102303758264,
+          "radius": 8.61836212846406,
+          "duration": 3912.5611110357568,
+          "delay": -1624.0466166166884,
+          "strength": 0.7822283649863675
+        },
+        {
+          "area": "between-concentration-wisdom",
+          "x": 4774.294523868477,
+          "y": 547.4247793247923,
+          "type": "ripple",
+          "width": 23.54488609638065,
+          "height": 2.4952992096543314,
+          "size": 23.54488609638065,
+          "extentX": 14.185136213973166,
+          "extentY": 2.397367557406426,
+          "radius": 14.386294193233983,
+          "duration": 3916.8605495942757,
+          "delay": -3835.1823122048813,
+          "strength": 0.9623764102207497
+        },
+        {
+          "area": "between-concentration-wisdom",
+          "x": 4802.610001718393,
+          "y": 853.8594333035871,
+          "type": "ripple",
+          "width": 21.269517607055604,
+          "height": 3.5284624880179765,
+          "size": 21.269517607055604,
+          "extentX": 12.910929859951139,
+          "extentY": 2.9759389932900673,
+          "radius": 13.249464998269259,
+          "duration": 3869.227861869149,
+          "delay": -3359.2941131279163,
+          "strength": 0.9700817271741107
+        },
+        {
+          "area": "between-concentration-wisdom",
+          "x": 4464.756244398421,
+          "y": 836.270153275691,
+          "type": "ripple",
+          "width": 18.67600980307907,
+          "height": 2.706285732612014,
+          "size": 18.67600980307907,
+          "extentX": 11.458565489724279,
+          "extentY": 2.515520010262728,
+          "radius": 11.731434865536798,
+          "duration": 4143.381881783716,
+          "delay": -1172.6684835112592,
+          "strength": 0.8774113858537749
+        },
+        {
+          "area": "between-concentration-wisdom",
+          "x": 4663.85288272216,
+          "y": 508.0394885269925,
+          "type": "ripple",
+          "width": 21.380779615603387,
+          "height": 2.3278097378090026,
+          "size": 21.380779615603387,
+          "extentX": 12.973236584737897,
+          "extentY": 2.3035734531730414,
+          "radius": 13.176164773474314,
+          "duration": 3909.544128808193,
+          "delay": -1851.0793470792198,
+          "strength": 0.8900786965014413
+        },
+        {
+          "area": "between-concentration-wisdom",
+          "x": 4707.839293342084,
+          "y": 825.593018096406,
+          "type": "ripple",
+          "width": 12.053631523624063,
+          "height": 2.9305845021037387,
+          "size": 12.053631523624063,
+          "extentX": 7.750033653229476,
+          "extentY": 2.641127321178094,
+          "radius": 8.187708785299023,
+          "duration": 3964.8409327026457,
+          "delay": -1748.774443014901,
+          "strength": 0.790720569845289
+        },
+        {
+          "area": "between-concentration-wisdom",
+          "x": 4601.425910582766,
+          "y": 803.1413847883232,
+          "type": "ripple",
+          "width": 16.000682624056935,
+          "height": 3.0847030055476354,
+          "size": 16.000682624056935,
+          "extentX": 9.960382269471884,
+          "extentY": 2.727433683106676,
+          "radius": 10.327057153407969,
+          "duration": 3933.871703175828,
+          "delay": -778.1959819888693,
+          "strength": 0.8713188165612519
+        },
+        {
+          "area": "faith-turquoise-bay",
+          "x": 1142.941113114357,
+          "y": 662.0620490557048,
+          "type": "ripple",
+          "width": 10.86365954997018,
+          "height": 3.392476412164979,
+          "size": 10.86365954997018,
+          "extentX": 7.083649347983301,
+          "extentY": 2.8997867908123887,
+          "radius": 7.654204825934191,
+          "duration": 4759.2382030095905,
+          "delay": -12.776025688608803,
+          "strength": 0.8922694542817772
+        },
+        {
+          "area": "faith-turquoise-bay",
+          "x": 1179.8027819804847,
+          "y": 643.453450002009,
+          "type": "ripple",
+          "width": 9.474697271827608,
+          "height": 2.870470998506062,
+          "size": 9.474697271827608,
+          "extentX": 6.3058304722234615,
+          "extentY": 2.607463759163395,
+          "radius": 6.823662154574512,
+          "duration": 3858.918146742508,
+          "delay": -93.7432685972926,
+          "strength": 0.9635208701528609
+        },
+        {
+          "area": "faith-turquoise-bay",
+          "x": 1152.4338994845748,
+          "y": 640.3383091597352,
+          "type": "ripple",
+          "width": 12.71157392906025,
+          "height": 2.2528738907305526,
+          "size": 12.71157392906025,
+          "extentX": 8.11848140027374,
+          "extentY": 2.2616093788091094,
+          "radius": 8.427610410365919,
+          "duration": 4113.676114147529,
+          "delay": -3917.5679445233563,
+          "strength": 0.8908698399923742
+        },
+        {
+          "area": "faith-turquoise-bay",
+          "x": 1201.0652345959097,
+          "y": 641.6810925856698,
+          "type": "ripple",
+          "width": 11.14096382400021,
+          "height": 3.3703470911597835,
+          "size": 11.14096382400021,
+          "extentX": 7.2389397414401175,
+          "extentY": 2.8873943710494787,
+          "radius": 7.7935418670954295,
+          "duration": 4436.795119429007,
+          "delay": -3670.2994802219264,
+          "strength": 0.937102342247963
+        },
+        {
+          "area": "faith-turquoise-bay",
+          "x": 1118.7748877424747,
+          "y": 645.3494118892122,
+          "type": "ripple",
+          "width": 11.604395841713995,
+          "height": 3.623051027930342,
+          "size": 11.604395841713995,
+          "extentX": 7.498461671359838,
+          "extentY": 3.0289085756409917,
+          "radius": 8.087101742679147,
+          "duration": 5378.787264088169,
+          "delay": -1410.716221732664,
+          "strength": 0.9621323857456445
+        },
+        {
+          "area": "observation-fall",
+          "x": 2245.7097876917105,
+          "y": 571.8958841534331,
+          "type": "fall",
+          "width": 3.2289672795217483,
+          "height": 11.929341447073966,
+          "size": 11.929341447073966,
+          "extentX": 2.8082216765321792,
+          "extentY": 7.680431210361422,
+          "radius": 8.177721721949153,
+          "duration": 4473.993562930264,
+          "delay": -1446.1273215228912,
+          "strength": 0.7709814524604007
+        },
+        {
+          "area": "observation-fall",
+          "x": 2249.828756814357,
+          "y": 590.1867489211727,
+          "type": "fall",
+          "width": 4.100229415297508,
+          "height": 16.962102180114016,
+          "size": 16.962102180114016,
+          "extentX": 3.296128472566605,
+          "extentY": 10.49877722086385,
+          "radius": 11.00403498908441,
+          "duration": 5323.603157605976,
+          "delay": -4107.648057151015,
+          "strength": 0.9635211181733757
+        },
+        {
+          "area": "observation-fall",
+          "x": 2234.816987717757,
+          "y": 559.9683931912296,
+          "type": "fall",
+          "width": 3.6102567933965473,
+          "height": 13.569753696210682,
+          "size": 13.569753696210682,
+          "extentX": 3.0217438043020666,
+          "extentY": 8.599062069877982,
+          "radius": 9.114538062921902,
+          "duration": 3511.476068175398,
+          "delay": -701.9872191107557,
+          "strength": 0.8126191329071298
+        },
+        {
+          "area": "lotus-pool",
+          "x": 4135.661729932064,
+          "y": 672.0107174459845,
+          "type": "ripple",
+          "width": 9.440443387022242,
+          "height": 2.560269787255675,
+          "size": 9.440443387022242,
+          "extentX": 6.286648296732456,
+          "extentY": 2.433751080863178,
+          "radius": 6.74129743672624,
+          "duration": 4863.140316843055,
+          "delay": -3374.076854876733,
+          "strength": 0.9766010973090307
+        },
+        {
+          "area": "lotus-pool",
+          "x": 4094.6124282674864,
+          "y": 642.8969617420807,
+          "type": "ripple",
+          "width": 11.785095957573503,
+          "height": 2.9502691097324716,
+          "size": 11.785095957573503,
+          "extentX": 7.599653736241162,
+          "extentY": 2.652150701450184,
+          "radius": 8.049139100175058,
+          "duration": 5709.158294508234,
+          "delay": -5386.801971997618,
+          "strength": 0.787867185100913
+        },
+        {
+          "area": "lotus-pool",
+          "x": 4109.869810862932,
+          "y": 664.4285330688581,
+          "type": "ripple",
+          "width": 10.941655245609581,
+          "height": 2.7036087353946643,
+          "size": 10.941655245609581,
+          "extentX": 7.127326937541366,
+          "extentY": 2.514020891821012,
+          "radius": 7.5577172690644705,
+          "duration": 5142.324224859476,
+          "delay": -5080.935817466973,
+          "strength": 0.836999219385907
+        },
+        {
+          "area": "lotus-pool",
+          "x": 4075.0488371744286,
+          "y": 657.3483509011567,
+          "type": "ripple",
+          "width": 11.232381757581607,
+          "height": 3.6780387857463213,
+          "size": 11.232381757581607,
+          "extentX": 7.2901337842457,
+          "extentY": 3.05970172001794,
+          "radius": 7.9061890445195715,
+          "duration": 4883.204414159991,
+          "delay": -117.31118277064952,
+          "strength": 0.9336481274990365
+        },
+        {
+          "area": "lotus-pool",
+          "x": 4171.309249972692,
+          "y": 658.5935857072473,
+          "type": "ripple",
+          "width": 10.093819127650931,
+          "height": 3.6862704949919136,
+          "size": 10.093819127650931,
+          "extentX": 6.652538711484522,
+          "extentY": 3.064311477195472,
+          "radius": 7.32436182456001,
+          "duration": 5893.593992595561,
+          "delay": -4972.247685427853,
+          "strength": 0.9423030388867483
+        }
+      ],
+      "waterAreas": [
+        {
+          "id": "southern-ocean",
+          "count": 70,
+          "minWidth": 14,
+          "maxWidth": 28,
+          "spacing": 55,
+          "polygon": [
+            [
+              90,
+              900
+            ],
+            [
+              5905,
+              900
+            ],
+            [
+              5905,
+              1160
+            ],
+            [
+              90,
+              1160
+            ]
+          ]
+        },
+        {
+          "id": "northern-ocean",
+          "count": 55,
+          "minWidth": 12,
+          "maxWidth": 25,
+          "spacing": 45,
+          "polygon": [
+            [
+              90,
+              320
+            ],
+            [
+              5905,
+              320
+            ],
+            [
+              5905,
+              410
+            ],
+            [
+              90,
+              410
+            ]
+          ],
+          "exclude": [
+            [
+              [
+                1985,
+                290
+              ],
+              [
+                2080,
+                290
+              ],
+              [
+                2080,
+                350
+              ],
+              [
+                1985,
+                350
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "western-ocean",
+          "count": 14,
+          "minWidth": 13,
+          "maxWidth": 25,
+          "spacing": 37,
+          "polygon": [
+            [
+              90,
+              430
+            ],
+            [
+              850,
+              430
+            ],
+            [
+              850,
+              860
+            ],
+            [
+              90,
+              860
+            ]
+          ]
+        },
+        {
+          "id": "eastern-ocean",
+          "count": 14,
+          "minWidth": 13,
+          "maxWidth": 25,
+          "spacing": 37,
+          "polygon": [
+            [
+              5430,
+              430
+            ],
+            [
+              5905,
+              430
+            ],
+            [
+              5905,
+              860
+            ],
+            [
+              5430,
+              860
+            ]
+          ]
+        },
+        {
+          "id": "between-faith-mindfulness",
+          "count": 10,
+          "minWidth": 12,
+          "maxWidth": 24,
+          "spacing": 35,
+          "polygon": [
+            [
+              1299,
+              430
+            ],
+            [
+              1810.5,
+              430
+            ],
+            [
+              1810.5,
+              860
+            ],
+            [
+              1299,
+              860
+            ]
+          ]
+        },
+        {
+          "id": "between-mindfulness-energy",
+          "count": 10,
+          "minWidth": 12,
+          "maxWidth": 24,
+          "spacing": 35,
+          "polygon": [
+            [
+              2389.5,
+              430
+            ],
+            [
+              2811,
+              430
+            ],
+            [
+              2811,
+              860
+            ],
+            [
+              2389.5,
+              860
+            ]
+          ]
+        },
+        {
+          "id": "between-energy-concentration",
+          "count": 10,
+          "minWidth": 12,
+          "maxWidth": 24,
+          "spacing": 35,
+          "polygon": [
+            [
+              3389,
+              430
+            ],
+            [
+              3765.5,
+              430
+            ],
+            [
+              3765.5,
+              860
+            ],
+            [
+              3389,
+              860
+            ]
+          ]
+        },
+        {
+          "id": "between-concentration-wisdom",
+          "count": 10,
+          "minWidth": 12,
+          "maxWidth": 24,
+          "spacing": 35,
+          "polygon": [
+            [
+              4434.5,
+              430
+            ],
+            [
+              4835.5,
+              430
+            ],
+            [
+              4835.5,
+              860
+            ],
+            [
+              4434.5,
+              860
+            ]
+          ]
+        },
+        {
+          "id": "faith-turquoise-bay",
+          "count": 5,
+          "minWidth": 8,
+          "maxWidth": 15,
+          "starRate": 0,
+          "spacing": 17,
+          "polygon": [
+            [
+              1088,
+              642.5
+            ],
+            [
+              1120,
+              634.5
+            ],
+            [
+              1167,
+              632.5
+            ],
+            [
+              1214,
+              624.5
+            ],
+            [
+              1211,
+              651.5
+            ],
+            [
+              1168,
+              672.5
+            ],
+            [
+              1141,
+              679.5
+            ],
+            [
+              1115,
+              666.5
+            ]
+          ]
+        },
+        {
+          "id": "observation-fall",
+          "count": 3,
+          "type": "fall",
+          "polygon": [
+            [
+              2225.5,
+              549
+            ],
+            [
+              2252.5,
+              549
+            ],
+            [
+              2260.5,
+              577
+            ],
+            [
+              2254.5,
+              602
+            ],
+            [
+              2240.5,
+              600
+            ],
+            [
+              2233.5,
+              575
+            ]
+          ]
+        },
+        {
+          "id": "lotus-pool",
+          "count": 5,
+          "minWidth": 8,
+          "maxWidth": 15,
+          "starRate": 0,
+          "spacing": 17,
+          "polygon": [
+            [
+              4035.5,
+              650
+            ],
+            [
+              4076.5,
+              638
+            ],
+            [
+              4155.5,
+              639
+            ],
+            [
+              4198.5,
+              653
+            ],
+            [
+              4183.5,
+              675
+            ],
+            [
+              4112.5,
+              682
+            ],
+            [
+              4050.5,
+              671
+            ]
+          ],
+          "exclude": [
+            [
+              [
+                4023.5,
+                644
+              ],
+              [
+                4062.5,
+                644
+              ],
+              [
+                4068.5,
+                667
+              ],
+              [
+                4031.5,
+                670
+              ]
+            ],
+            [
+              [
+                4117.5,
+                640
+              ],
+              [
+                4156.5,
+                637
+              ],
+              [
+                4163.5,
+                657
+              ],
+              [
+                4125.5,
+                667
+              ]
+            ],
+            [
+              [
+                4085.5,
+                671
+              ],
+              [
+                4125.5,
+                669
+              ],
+              [
+                4129.5,
+                690
+              ],
+              [
+                4087.5,
+                691
+              ]
+            ]
+          ]
+        }
+      ],
+      "animationOwner": "CSS opacity and transform only; no loop or timer"
+    },
+    "ambient": {
+      "region": "northsea",
+      "type": null,
+      "particleCount": 0,
+      "active": false,
+      "paused": true,
+      "reducedMotion": false,
+      "hidden": true,
+      "destroyed": false,
+      "reason": "unknown-region",
+      "positions": [],
+      "descriptors": [],
+      "coordinateSpace": "viewport"
+    },
+    "movementSpeed": 16.8,
+    "surface": {
+      "walkable": true,
+      "height": 0,
+      "kind": "sea",
+      "surfaceId": "northsea-open-water",
+      "pathId": "sea-lane",
+      "transport": "boat",
+      "blockedReason": null,
+      "x": 130.0778189078047,
+      "z": 31.251011373108156,
+      "y": 0,
+      "normal": {
+        "x": 0,
+        "y": 1,
+        "z": 0
+      },
+      "pixel": {
+        "x": 6871.8676537873125,
+        "y": 1280.3472494607047
+      },
+      "lockedLandmark": null,
+      "gateId": null
+    },
+    "terrain": {
+      "version": "northern-sea-row-2",
+      "nativeSize": [
+        6000,
+        1200
+      ],
+      "logicalSize": [
+        7500,
+        1500
+      ],
+      "speed": 5.6,
+      "seaSpeed": 16.8,
+      "transport": "automatic only through authored dock corridors",
+      "floorPolygons": 85,
+      "landMasses": 6,
+      "physicalObjects": 9,
+      "routeCount": 34,
+      "portalIds": [
+        "fjord"
+      ],
+      "bookIds": [
+        "five-roots-powers",
+        "seven-factors"
+      ],
+      "readingGatesSeparate": true,
+      "counters": {
+        "samples": 638,
+        "motions": 42
+      }
+    },
+    "occluders": [
+      {
+        "id": "faith-stupa",
+        "foot": {
+          "x": 1385,
+          "y": 711.875
+        },
+        "depth": "back"
+      },
+      {
+        "id": "observation-roof",
+        "foot": {
+          "x": 2640.625,
+          "y": 792.5
+        },
+        "depth": "back"
+      },
+      {
+        "id": "observation-table",
+        "foot": {
+          "x": 2631.875,
+          "y": 792.5
+        },
+        "depth": "back"
+      },
+      {
+        "id": "concentration-tree",
+        "foot": {
+          "x": 5131.875,
+          "y": 786.25
+        },
+        "depth": "back"
+      }
+    ],
+    "overviewOpen": false,
+    "autoRoute": null,
+    "autoWalk": {
+      "active": false,
+      "planning": false,
+      "target": null,
+      "index": 0,
+      "waypoints": 0
+    },
+    "landmarks": [
+      {
+        "id": "faculties_overview",
+        "label": "五根五力群島",
+        "bookId": "five-roots-powers",
+        "accessLandmarkId": "faculties_overview",
+        "access": {
+          "id": "faculties_overview",
+          "known": true,
+          "canStart": true,
+          "canReview": false,
+          "canRead": true,
+          "canComplete": true,
+          "isCurrent": true,
+          "status": "reading",
+          "hasBookmark": true,
+          "resumePosition": 0,
+          "totalSteps": 75,
+          "landmarkId": "faculties_overview",
+          "bookId": "five-roots-powers",
+          "knownLandmark": true,
+          "canEnter": true,
+          "fogged": false,
+          "revealed": true
+        },
+        "point": {
+          "x": -97.91666666666667,
+          "z": 6.6472975954370845,
+          "y": 0.055,
+          "height": 0.055
+        },
+        "pixel": {
+          "x": 1400,
+          "y": 861.875
+        }
+      },
+      {
+        "id": "faith-root-power",
+        "label": "信島・信根信力",
+        "bookId": "five-roots-powers",
+        "accessLandmarkId": "faculties_overview",
+        "access": {
+          "id": "faculties_overview",
+          "known": true,
+          "canStart": true,
+          "canReview": false,
+          "canRead": true,
+          "canComplete": true,
+          "isCurrent": true,
+          "status": "reading",
+          "hasBookmark": true,
+          "resumePosition": 0,
+          "totalSteps": 75,
+          "landmarkId": "faculties_overview",
+          "bookId": "five-roots-powers",
+          "knownLandmark": true,
+          "canEnter": true,
+          "fogged": false,
+          "revealed": true
+        },
+        "point": {
+          "x": -97.76041666666667,
+          "z": -0.37071195466998363,
+          "y": 0.55,
+          "height": 0.55
+        },
+        "pixel": {
+          "x": 1403.75,
+          "y": 734.375
+        }
+      },
+      {
+        "id": "mindfulness-root-power",
+        "label": "念島・念根念力",
+        "bookId": "five-roots-powers",
+        "accessLandmarkId": "faculties_overview",
+        "access": {
+          "id": "faculties_overview",
+          "known": true,
+          "canStart": true,
+          "canReview": false,
+          "canRead": true,
+          "canComplete": true,
+          "isCurrent": true,
+          "status": "reading",
+          "hasBookmark": true,
+          "resumePosition": 0,
+          "totalSteps": 75,
+          "landmarkId": "faculties_overview",
+          "bookId": "five-roots-powers",
+          "knownLandmark": true,
+          "canEnter": true,
+          "fogged": false,
+          "revealed": true
+        },
+        "point": {
+          "x": -43.671875,
+          "z": 3.835533905932738,
+          "y": 0.3,
+          "height": 0.3
+        },
+        "pixel": {
+          "x": 2701.875,
+          "y": 810
+        }
+      },
+      {
+        "id": "effort-root-power",
+        "label": "精進島・勤根勤力",
+        "bookId": "five-roots-powers",
+        "accessLandmarkId": "faculties_overview",
+        "access": {
+          "id": "faculties_overview",
+          "known": true,
+          "canStart": true,
+          "canReview": false,
+          "canRead": true,
+          "canComplete": true,
+          "isCurrent": true,
+          "status": "reading",
+          "hasBookmark": true,
+          "resumePosition": 0,
+          "totalSteps": 75,
+          "landmarkId": "faculties_overview",
+          "bookId": "five-roots-powers",
+          "knownLandmark": true,
+          "canEnter": true,
+          "fogged": false,
+          "revealed": true
+        },
+        "point": {
+          "x": 0.052083333333333336,
+          "z": 0.19220065269240463,
+          "y": 0.45,
+          "height": 0.45
+        },
+        "pixel": {
+          "x": 3751.25,
+          "y": 745.625
+        }
+      },
+      {
+        "id": "concentration-root-power",
+        "label": "定島・定根定力",
+        "bookId": "five-roots-powers",
+        "accessLandmarkId": "faculties_overview",
+        "access": {
+          "id": "faculties_overview",
+          "known": true,
+          "canStart": true,
+          "canReview": false,
+          "canRead": true,
+          "canComplete": true,
+          "isCurrent": true,
+          "status": "reading",
+          "hasBookmark": true,
+          "resumePosition": 0,
+          "totalSteps": 75,
+          "landmarkId": "faculties_overview",
+          "bookId": "five-roots-powers",
+          "knownLandmark": true,
+          "canEnter": true,
+          "fogged": false,
+          "revealed": true
+        },
+        "point": {
+          "x": 64.86979166666667,
+          "z": 3.5199352113175473,
+          "y": 0.5,
+          "height": 0.5
+        },
+        "pixel": {
+          "x": 5306.875,
+          "y": 801.25
+        }
+      },
+      {
+        "id": "wisdom-root-power",
+        "label": "慧島・慧根慧力",
+        "bookId": "five-roots-powers",
+        "accessLandmarkId": "faculties_overview",
+        "access": {
+          "id": "faculties_overview",
+          "known": true,
+          "canStart": true,
+          "canReview": false,
+          "canRead": true,
+          "canComplete": true,
+          "isCurrent": true,
+          "status": "reading",
+          "hasBookmark": true,
+          "resumePosition": 0,
+          "totalSteps": 75,
+          "landmarkId": "faculties_overview",
+          "bookId": "five-roots-powers",
+          "knownLandmark": true,
+          "canEnter": true,
+          "fogged": false,
+          "revealed": true
+        },
+        "point": {
+          "x": 110.96354166666667,
+          "z": -3.0772167297235176,
+          "y": 1.6,
+          "height": 1.6
+        },
+        "pixel": {
+          "x": 6413.125,
+          "y": 670.625
+        }
+      },
+      {
+        "id": "awakening_overview",
+        "label": "七覺支雪峰・念峰營火",
+        "bookId": "seven-factors",
+        "accessLandmarkId": "awakening_overview",
+        "access": {
+          "id": "awakening_overview",
+          "known": true,
+          "canStart": false,
+          "canReview": false,
+          "canRead": false,
+          "canComplete": false,
+          "isCurrent": false,
+          "status": "locked",
+          "hasBookmark": false,
+          "resumePosition": null,
+          "totalSteps": 37,
+          "landmarkId": "awakening_overview",
+          "bookId": "seven-factors",
+          "knownLandmark": true,
+          "canEnter": false,
+          "fogged": true,
+          "revealed": true
+        },
+        "point": {
+          "x": -46.875,
+          "z": -27.485614291088307,
+          "y": 0.725,
+          "height": 0.725
+        },
+        "pixel": {
+          "x": 2625,
+          "y": 271.25
+        }
+      }
+    ],
+    "portals": [
+      {
+        "id": "fjord",
+        "label": "三十七道品海陸港",
+        "point": {
+          "x": -150.52083333333334,
+          "z": 35.35533905932738,
+          "y": 0,
+          "height": 0
+        },
+        "available": true,
+        "href": "http://127.0.0.1:3041/game25D/fjord/?v=northern-sea-row-2&entry=northsea",
+        "copy": "搭船返回三十七道品海陸港，再前往峽灣或八正道半島。",
+        "kind": "voyage",
+        "access": {
+          "revealed": true,
+          "canEnter": true,
+          "status": "available"
+        }
+      }
+    ]
+  },
+  "sourceStable": true
+}

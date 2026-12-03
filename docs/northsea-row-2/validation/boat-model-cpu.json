@@ -1,0 +1,207 @@
+{
+  "result": "pass",
+  "tests": [
+    {
+      "name": "finite-solid-boat-geometry-with-open-thick-hull-and-only-two-hull-draw-groups",
+      "result": "pass"
+    },
+    {
+      "name": "rider-is-a-private-transform-instance-sharing-approved-kitten-geometry-and-materials",
+      "result": "pass"
+    },
+    {
+      "name": "all-sixteen-real-y-rotations-point-the-bow-in-the-commanded-world-direction-with-positive-scale",
+      "result": "pass"
+    },
+    {
+      "name": "bob-and-wake-are-paused-without-new-clocks-and-reduced-motion-returns-a-static-model",
+      "result": "pass"
+    },
+    {
+      "name": "idle-keeps-the-final-heading-and-exact-root-location",
+      "result": "pass"
+    }
+  ],
+  "meshCount": 50,
+  "sharedPassengerMeshes": 37,
+  "boatOnlyTriangles": 1148,
+  "headings": [
+    {
+      "yaw": 0,
+      "forward": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "yaw": 0.39269908169872414,
+      "forward": [
+        0.3826834323650897,
+        0,
+        0.9238795325112867
+      ]
+    },
+    {
+      "yaw": 0.7853981633974483,
+      "forward": [
+        0.7071067811865476,
+        0,
+        0.7071067811865475
+      ]
+    },
+    {
+      "yaw": 1.1780972450961724,
+      "forward": [
+        0.9238795325112866,
+        0,
+        0.38268343236508984
+      ]
+    },
+    {
+      "yaw": 1.5707963267948966,
+      "forward": [
+        1,
+        0,
+        2.220446049250313e-16
+      ]
+    },
+    {
+      "yaw": 1.9634954084936207,
+      "forward": [
+        0.9238795325112868,
+        0,
+        -0.38268343236508984
+      ]
+    },
+    {
+      "yaw": 2.356194490192345,
+      "forward": [
+        0.7071067811865477,
+        0,
+        -0.7071067811865475
+      ]
+    },
+    {
+      "yaw": 2.748893571891069,
+      "forward": [
+        0.3826834323650899,
+        0,
+        -0.9238795325112867
+      ]
+    },
+    {
+      "yaw": 3.141592653589793,
+      "forward": [
+        1.2246467991473532e-16,
+        0,
+        -1
+      ]
+    },
+    {
+      "yaw": 3.5342917352885173,
+      "forward": [
+        -0.3826834323650896,
+        0,
+        -0.9238795325112867
+      ]
+    },
+    {
+      "yaw": 3.9269908169872414,
+      "forward": [
+        -0.7071067811865475,
+        0,
+        -0.7071067811865475
+      ]
+    },
+    {
+      "yaw": 4.319689898685965,
+      "forward": [
+        -0.9238795325112864,
+        0,
+        -0.38268343236509006
+      ]
+    },
+    {
+      "yaw": 4.71238898038469,
+      "forward": [
+        -1,
+        0,
+        -2.220446049250313e-16
+      ]
+    },
+    {
+      "yaw": 5.105088062083414,
+      "forward": [
+        -0.9238795325112868,
+        0,
+        0.38268343236508984
+      ]
+    },
+    {
+      "yaw": 5.497787143782138,
+      "forward": [
+        -0.7071067811865477,
+        0,
+        0.7071067811865474
+      ]
+    },
+    {
+      "yaw": 5.890486225480862,
+      "forward": [
+        -0.38268343236509045,
+        0,
+        0.9238795325112865
+      ]
+    }
+  ],
+  "conservativeProjectedBounds": {
+    "halfWidth": 2.8488926845551674,
+    "above": 3.180563133360094,
+    "below": 2.0236637244667923
+  },
+  "model": {
+    "kind": "solid Three.js wooden boat",
+    "bowAxis": "+Z",
+    "yaw": -2.9,
+    "forward": [
+      -0.23924932921398243,
+      0,
+      -0.9709581651495904
+    ],
+    "position": [
+      2,
+      0.02,
+      4
+    ],
+    "moving": false,
+    "reducedMotion": false,
+    "bob": -0.016526852499771528,
+    "roll": -0.0010184796878682054,
+    "passenger": {
+      "approvedKittenClone": true,
+      "scale": 0.48,
+      "sharedGeometryAndMaterials": true
+    },
+    "localBounds": {
+      "min": [
+        -1.041905403137207,
+        -0.013000000268220901,
+        -2.652047872543335
+      ],
+      "max": [
+        1.041905403137207,
+        1.6491028346265453,
+        1.985927700996399
+      ]
+    },
+    "bodySize": [
+      1.7250969409942627,
+      1.604102832838406,
+      3.745927701741457
+    ],
+    "sprite": false,
+    "negativeScale": false
+  },
+  "scope": "Pure Three.js CPU geometry and transforms only; no renderer, DOM, browser, physical Safari or published interaction claimed."
+}

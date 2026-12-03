@@ -1,19 +1,14 @@
+import {NORTHSEA_CHART,NORTHSEA_ISLAND_LAYOUT,northseaComponent,translateNorthseaPolygon} from './layout.js?v=northern-sea-row-2';
 // North Sea navigation is deliberately split into real dry paths and boat water.
 // Native painting coordinates stay independent from reading eligibility.
-const SCALE=1.25,VERSION='northern-sea-1';
+const SCALE=NORTHSEA_CHART.sourceScale,VERSION=NORTHSEA_CHART.version;
 const ELEVATION_SCALE=.5;
 const pixel=(x,y,height=0)=>({x:x*SCALE,y:y*SCALE,height:height*ELEVATION_SCALE});
 const boundary=(id,polygon)=>({id,polygon:polygon.map(([x,y])=>[x*SCALE,y*SCALE])});
+const oldSnowCoast=[[0,0],[1672,0],[1672,268],[1560,279],[1430,280],[1290,278],[1160,289],[1020,289],[870,283],[735,285],[620,281],[550,287],[430,286],[330,290],[230,285],[120,283],[0,288]];
 const landMasses=[
- boundary('snow-continent',[[0,0],[1672,0],[1672,268],[1560,279],[1430,280],[1290,278],[1160,289],[1020,289],[870,283],[735,285],[620,281],[550,287],[430,286],[330,290],[230,285],[120,283],[0,288]]),
- boundary('west-sea-rock',[[38,740],[67,724],[88,729],[107,756],[85,768],[53,765]]),
- boundary('southwest-sea-rocks',[[105,837],[122,818],[160,812],[185,825],[198,841],[214,841],[240,848],[250,862],[223,870],[190,865],[167,865],[132,858]]),
- boundary('south-central-sea-rock',[[803,891],[817,877],[843,870],[861,880],[882,891],[870,903],[841,909],[817,903]]),
- boundary('faith-island',[[169,399],[181,369],[236,336],[295,328],[356,341],[413,366],[463,410],[478,444],[454,474],[421,484],[394,504],[389,545],[365,574],[299,579],[235,566],[190,539],[163,508],[150,469],[155,435]]),
- boundary('mindfulness-island',[[392,609],[438,584],[500,567],[582,570],[636,589],[690,632],[728,681],[749,734],[733,782],[680,814],[598,834],[514,839],[413,827],[330,804],[274,777],[240,750],[269,712],[321,687],[354,646]]),
- boundary('energy-island',[[572,425],[602,382],[663,352],[725,331],[793,343],[849,360],[909,371],[964,402],[1021,438],[1066,473],[1044,502],[1005,522],[956,539],[891,545],[834,556],[766,560],[704,556],[644,547],[596,517],[558,478]]),
- boundary('concentration-island',[[802,724],[836,687],[894,651],[927,598],[977,554],[1043,533],[1112,535],[1187,558],[1234,601],[1261,644],[1310,668],[1361,714],[1394,756],[1370,797],[1312,825],[1233,844],[1141,861],[1050,859],[957,850],[877,828],[826,793],[795,757]]),
- boundary('wisdom-island',[[1196,486],[1224,432],[1263,397],[1312,377],[1357,350],[1421,328],[1486,322],[1540,333],[1580,367],[1616,417],[1638,472],[1652,524],[1642,566],[1605,589],[1556,605],[1496,611],[1438,610],[1376,598],[1312,588],[1266,563],[1215,538],[1193,511]]),
+ boundary('snow-continent',oldSnowCoast.map(([x,y])=>[x*NORTHSEA_CHART.width/1672,y])),
+ ...NORTHSEA_ISLAND_LAYOUT.map(component=>boundary(component.id+'-island',translateNorthseaPolygon(component.id,component.sourcePolygon))),
 ];
 const surfaces=[],paths=[];
 function floor(id,pathId,polygon,kind='path'){
@@ -61,19 +56,47 @@ const solids=[
  {id:'snow-lotus-lantern',kind:'lantern',height:1.6,polygon:ellipse(568,185,20,15)},
 ].map(s=>({...s,height:s.height*ELEVATION_SCALE,polygon:s.polygon.map(([x,y])=>[x*SCALE,y*SCALE,s.height*ELEVATION_SCALE])}));
 
-// Ocean lanes are route guides only. They never manufacture floor over land.
-const sea=(id,nodes)=>paths.push({id,kind:'sea',nodes:nodes.map(([x,y],i)=>({id:id+'-'+i,...pixel(x,y)}))});
-sea('south-sea-lane',[[90,900],[180,889],[350,890],[530,895],[740,899],[790,920],[890,922],[920,899],[1130,901],[1340,897],[1540,886],[1605,838]]);
-sea('west-sea-lane',[[90,900],[75,872],[75,802],[130,786],[136,741],[134,692],[118,622],[112,503],[115,395],[105,318],[260,311],[400,318]]);
-sea('north-sea-lane',[[105,318],[260,311],[400,318],[596,314],[810,310],[1024,313],[1220,315],[1400,308],[1575,310]]);
-sea('east-sea-lane',[[1220,315],[1185,340],[1150,405],[1140,470],[1174,505],[1190,525],[1223,571],[1300,629],[1405,650],[1445,730],[1490,840],[1540,886]]);
-sea('faith-sea-approach',[[180,889],[290,895],[280,803],[210,750],[180,700],[156,622],[246,602],[334,601],[334,574]]);
-sea('mindfulness-sea-approach',[[530,895],[501,874],[501,849]]);
-sea('energy-west-channel',[[400,318],[500,322],[517,385],[517,464],[520,544],[688,592],[699,599],[699,575]]);
-sea('concentration-south-approach',[[1130,901],[1090,900],[1090,876]]);
-sea('wisdom-south-approach',[[1540,886],[1513,740],[1434,650],[1342,623],[1316,620],[1316,594]]);
-sea('snow-harbor-approach',[[400,318],[400,347],[480,356],[480,332]]);
-for(const [id,x,dryY,wetY]of [['faith',334,550,574],['mindfulness',501,809,849],['energy',699,542,575],['concentration',1090,825,876],['wisdom',1316,562,594],['snow',480,299,332]])sea(id+'-wet-dock-approach',[[x,wetY],[x,dryY]]);
+// Keep every local painted floor unchanged in size and translate it with its island.
+function componentFor(id){
+ if(id==='faculties_overview'||id.startsWith('faith'))return'faith';
+ if(id.startsWith('mindfulness')||id.startsWith('observation'))return'mindfulness';
+ if(id.startsWith('energy')||id.startsWith('seedling')||id.startsWith('effort'))return'energy';
+ if(id.startsWith('concentration')||id.startsWith('tree')||id.startsWith('sitting'))return'concentration';
+ if(id.startsWith('wisdom'))return'wisdom';
+ if(id.startsWith('snow')||id==='awakening_overview')return'snow';
+ throw new TypeError('Unassigned North Sea physical component: '+id);
+}
+const shiftedPoint=(point,id)=>{const{offset}=northseaComponent(id);return{...point,x:point.x+offset.x*SCALE,y:point.y+offset.y*SCALE};};
+const shiftedPolygon=(polygon,id)=>{const{offset}=northseaComponent(id);return polygon.map(([x,y,...tail])=>[x+offset.x*SCALE,y+offset.y*SCALE,...tail]);};
+export const NORTHSEA_LEGACY_SURFACES=Object.freeze(surfaces.map(surface=>Object.freeze({component:componentFor(surface.pathId),pathId:surface.pathId,polygon:Object.freeze(surface.polygon.map(point=>Object.freeze([...point])))})));
+for(const surface of surfaces)surface.polygon=shiftedPolygon(surface.polygon,componentFor(surface.pathId));
+for(const solid of solids)solid.polygon=shiftedPolygon(solid.polygon,componentFor(solid.id));
+for(const route of paths)route.nodes=route.nodes.map(point=>shiftedPoint(point,componentFor(route.id)));
+
+// Sea route guides do not make floor over islands. A common horizontal channel
+// lies to each side of the row, with broad inter-island north/south passages.
+function sea(id,nodes){
+ const dense=[];
+ for(let i=0;i<nodes.length;i++){
+  const p=nodes[i];if(!i){dense.push(p);continue;}
+  const from=nodes[i-1],count=Math.max(1,Math.ceil(Math.hypot(p[0]-from[0],p[1]-from[1])/180));
+  for(let j=1;j<=count;j++)dense.push([from[0]+(p[0]-from[0])*j/count,from[1]+(p[1]-from[1])*j/count]);
+ }
+ paths.push({id,kind:'sea',nodes:dense.map(([x,y],i)=>({id:id+'-'+i,...pixel(x,y)}))});
+}
+const dockSources=[['faith',334,550,574],['mindfulness',501,809,849],['energy',699,542,575],['concentration',1090,825,876],['wisdom',1316,562,594],['snow',480,299,332]];
+const nativeDock=([id,x,dryY,wetY])=>{const{offset}=northseaComponent(id);return{id,x:x+offset.x,dryY:dryY+offset.y,wetY:wetY+offset.y};};
+const rowDocks=dockSources.map(nativeDock);
+// Shared junction X values are explicit nodes, not merely crossing line art.
+const junctions=[110,300,...NORTHSEA_ISLAND_LAYOUT.flatMap(c=>[c.center.x-500,c.center.x+500]),...rowDocks.map(d=>d.x),5800,5885].filter((x,i,a)=>a.indexOf(x)===i).sort((a,b)=>a-b);
+sea('south-sea-lane',junctions.map(x=>[x,1050]));
+sea('north-sea-lane',junctions.map(x=>[x,360]));
+sea('fjord-approach',[[110,1080],[150,1080],[150,1050],[110,1050]]);
+for(const x of [300,1600,2600,3600,4600,5800])sea('row-channel-'+x,[[x,360],[x,1050]]);
+for(const dock of rowDocks){
+ sea(dock.id+'-sea-approach',dock.id==='snow'?[[dock.x,360],[dock.x,dock.wetY]]:[[dock.x,1050],[dock.x,dock.wetY]]);
+ sea(dock.id+'-wet-dock-approach',[[dock.x,dock.wetY],[dock.x,dock.dryY]]);
+}
 
 const landmarks=[
  {id:'faculties_overview',label:'五根五力群島',bookId:'five-roots-powers',pixel:pixel(334,543,.11),approach:pixel(334,548,.05),pathId:'faith-dock'},
@@ -93,8 +116,11 @@ const docks=[
  {id:'snow',point:pixel(480,332),land:pixel(480,291,.15)},
 ];
 const wetDockCorridors=[['faith',334,550,620],['mindfulness',501,809,887],['energy',699,542,620],['concentration',1090,825,923],['wisdom',1316,562,640],['snow',480,299,377]].map(([id,x,top,bottom])=>({id,polygon:[[x-17,top],[x+17,top],[x+17,bottom],[x-17,bottom]].map(([u,v])=>[u*SCALE,v*SCALE])}));
-const portals=[{id:'fjord',label:'三十七道品海陸港',routeId:'fjord-approach',point:pixel(90,900),arrival:pixel(160,910),available:true}];
-const data={version:VERSION,width:2090,height:1176.25,artworkWidth:1672,artworkHeight:941,sourceScale:SCALE,projection:{origin:{x:1045,y:588.125},pixelsPerWorldUnit:24,pitch:Math.PI/4},footRadius:.2,speed:5.6,seaSpeed:16.8,boatClearance:.55,entryPixel:pixel(160,910),landMasses,wetDockCorridors,surfaces,solids,routes:paths,landmarks,docks,portals,services:[],ferries:[],publicPrecincts:landmarks.map(m=>m.id),seaBounds:{left:58,right:1636,top:280,bottom:933},exitApron:{left:58,right:125,top:868,bottom:928},notes:{navigation:'Sea support is boat navigation only. The existing cat is hidden at sea; only dock corridors connect sea to dry walks.',qualification:'Five islands share the original Five Roots and Powers book; the single snow camp shares the original Seven Factors book. Public exploration does not unlock reading.',movement:'16.8 units/s at sea; 5.6 on dry paths. The same physical path solver checks manual movement and auto routes.'}};
+const rowLandmarks=landmarks.map(mark=>({...mark,pixel:shiftedPoint(mark.pixel,componentFor(mark.id)),approach:shiftedPoint(mark.approach,componentFor(mark.id))}));
+const rowDockDefinitions=docks.map(dock=>({...dock,point:shiftedPoint(dock.point,dock.id),land:shiftedPoint(dock.land,dock.id)}));
+const rowWetDockCorridors=wetDockCorridors.map(dock=>({...dock,polygon:shiftedPolygon(dock.polygon,dock.id)}));
+const rowPortals=[{id:'fjord',label:'三十七道品海陸港',routeId:'fjord-approach',point:pixel(110,1080),arrival:pixel(150,1080),available:true}];
+const data={version:VERSION,width:NORTHSEA_CHART.width*SCALE,height:NORTHSEA_CHART.height*SCALE,artworkWidth:NORTHSEA_CHART.width,artworkHeight:NORTHSEA_CHART.height,sourceScale:SCALE,projection:{origin:{x:NORTHSEA_CHART.width*SCALE/2,y:NORTHSEA_CHART.height*SCALE/2},pixelsPerWorldUnit:24,pitch:Math.PI/4},footRadius:.2,speed:5.6,seaSpeed:16.8,boatClearance:2.15,entryPixel:pixel(150,1080),landMasses,wetDockCorridors:rowWetDockCorridors,surfaces,solids,routes:paths,landmarks:rowLandmarks,docks:rowDockDefinitions,portals:rowPortals,services:[],ferries:[],publicPrecincts:landmarks.map(m=>m.id),seaBounds:{left:58,right:5940,top:280,bottom:1180},exitApron:{left:58,right:125,top:1035,bottom:1120},notes:{layout:'All five island land-mass bounding-box centres share native Y600 and distinct columns X1100/2100/3100/4100/5100. Their original native silhouettes and local dimensions are only translated, never stretched or staggered.',alignment:'Source map X432/672/912/1152/1392 maps affinely to the five North Sea columns. Faith stays on the Four Purities Harbor column; the Thirty-Seven Factors transport harbor has no faith column.',navigation:'Sea support is boat navigation only. Six dry docks connect the ocean to original painted paths. Real island masses and objects remain blocked.',qualification:'Five islands share the original Five Roots and Powers book; one snow camp shares Seven Factors. Public exploration does not unlock reading.',movement:'16.8 units/s at sea; 5.6 on dry paths. The same physical solver checks manual movement and auto routes.'}};
 function freeze(v){if(v&&typeof v==='object'&&!Object.isFrozen(v)){Object.freeze(v);for(const c of Object.values(v))freeze(c);}return v;}
 export const NORTHSEA_GEOGRAPHY=freeze(data);
 export const NORTHSEA_SCENE=Object.freeze({version:VERSION,width:data.width,height:data.height,artworkWidth:data.artworkWidth,artworkHeight:data.artworkHeight,sourceScale:SCALE,projection:data.projection,footRadius:data.footRadius,speed:data.speed});

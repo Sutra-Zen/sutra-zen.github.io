@@ -1,0 +1,1895 @@
+{
+  "result": "pass",
+  "scope": "Pure Node CPU checks with the actual authored terrain, physical navigator and original book eligibility. No browser/GPU, user storage or physical Safari claim.",
+  "tests": [
+    {
+      "name": "cpu-imports-need-no-window-document-or-renderer",
+      "result": "pass"
+    },
+    {
+      "name": "five-islands-share-one-horizontal-row-with-clear-sea-gaps-and-original-columns",
+      "result": "pass"
+    },
+    {
+      "name": "fourteen-legal-points-with-six-wet-docks-and-real-entry",
+      "result": "pass"
+    },
+    {
+      "name": "every-authored-route-edge-passes-the-physical-solver-in-both-directions",
+      "result": "pass"
+    },
+    {
+      "name": "all-64-target-pairs-follow-the-actual-terrain-without-teleporting",
+      "result": "pass"
+    },
+    {
+      "name": "original-two-books-aliases-and-single-snow-reading-entry",
+      "result": "pass"
+    },
+    {
+      "name": "reading-locks-follow-original-prefixes-without-closing-public-paths",
+      "result": "pass"
+    },
+    {
+      "name": "legacy-version-one-land-positions-migrate-once-and-old-sea-returns-to-entry",
+      "result": "pass"
+    },
+    {
+      "name": "sea-is-boat-only-three-times-normal-dry-path-speed",
+      "result": "pass"
+    }
+  ],
+  "sourceSHA256": {
+    "scripts/check-game25d-northsea.mjs": "79ac97ed8b108b552b6d42090ee76b2aa3592125a7e7f2d0ecde3be0b05a87b0",
+    "game25D/northsea/geography.js": "7f43bf42348d536fc0541f6fa37a489ed9876d25b825ef41d59407cc2c918638",
+    "game25D/northsea/terrain.js": "86a1e379aa2715e3e5629caa9f9abcd3fe85b5522c343d381b7022b725e6c2dc",
+    "game25D/northsea/navigation.js": "76eaa6fb6a6f0bc9dd9f6a956d607693a01ba624f12ce0df193d461c9aefbc25",
+    "game25D/northsea/routes.js": "903433d81027b5981db9a602c765d36880771709b4e6d398dd2e26c07bd510e7",
+    "game25D/northsea/layout.js": "5ac43a658e32ac3740f52c77aeb77586672a9bddffe7c4689b5ee7d167ce1d34",
+    "game25D/northsea/position-migration.js": "0105471a24acaf746debc4cf13e7fe94f86763dba0521ac23b4a505e0091174b",
+    "game25D/wisdom/navigation.js": "67ebbc04a697ab86775f22c99f43e18245ed94a0ef5cb0f7089de4b1531bb9bc",
+    "play/worldmap-v4/data.js": "57c7e75fbdc4297b21eb9e6f3eac9b1823032279f99a583aedf5c9165044ef85",
+    "play/route/eligibility.js": "886c969bf75ad09c808e3c2027d7333c2022350162af9027493e459ea7e17229",
+    "play/route/data.js": "40085cfcc88b7062d11add91a3c111d50fe5a8c16d2c447fadd234fa4a072326"
+  },
+  "horizontalLayout": {
+    "islands": [
+      {
+        "id": "faith",
+        "sourceColumnX": 432,
+        "mainlandId": "confidence_lagoon",
+        "bounds": {
+          "left": 936,
+          "right": 1264,
+          "top": 474.5,
+          "bottom": 725.5
+        },
+        "horizontalSeaGap": null
+      },
+      {
+        "id": "mindfulness",
+        "sourceColumnX": 672,
+        "mainlandId": "mindfulness_pavilion",
+        "bounds": {
+          "left": 1845.5,
+          "right": 2354.5,
+          "top": 464,
+          "bottom": 736
+        },
+        "horizontalSeaGap": 581.5
+      },
+      {
+        "id": "energy",
+        "sourceColumnX": 912,
+        "mainlandId": "effort_garden",
+        "bounds": {
+          "left": 2846,
+          "right": 3354,
+          "top": 485.5,
+          "bottom": 714.5
+        },
+        "horizontalSeaGap": 491.5
+      },
+      {
+        "id": "concentration",
+        "sourceColumnX": 1152,
+        "mainlandId": "breathing_grove",
+        "bounds": {
+          "left": 3800.5,
+          "right": 4399.5,
+          "top": 436,
+          "bottom": 764
+        },
+        "horizontalSeaGap": 446.5
+      },
+      {
+        "id": "wisdom",
+        "sourceColumnX": 1392,
+        "mainlandId": "path_bridge_wisdom",
+        "bounds": {
+          "left": 4870.5,
+          "right": 5329.5,
+          "top": 455.5,
+          "bottom": 744.5
+        },
+        "horizontalSeaGap": 471
+      }
+    ],
+    "peakColumns": [
+      {
+        "id": "mindfulness-awakening",
+        "label": "念覺支",
+        "x": 2100,
+        "y": 110
+      },
+      {
+        "id": "effort-awakening",
+        "label": "精進覺支",
+        "x": 3100,
+        "y": 140
+      },
+      {
+        "id": "concentration-awakening-group",
+        "label": "喜・息・定・捨",
+        "x": 4100,
+        "y": 170
+      },
+      {
+        "id": "discrimination-awakening",
+        "label": "擇法覺支",
+        "x": 5100,
+        "y": 130
+      }
+    ],
+    "snowCamp": {
+      "x": 2100,
+      "y": 217
+    }
+  },
+  "points": [
+    {
+      "id": "entry",
+      "point": {
+        "x": -148.4375,
+        "z": 35.35533905932738,
+        "y": 0,
+        "height": 0
+      },
+      "surface": {
+        "walkable": true,
+        "height": 0,
+        "kind": "sea",
+        "surfaceId": "northsea-open-water",
+        "pathId": "sea-lane",
+        "transport": "boat",
+        "blockedReason": null,
+        "x": -148.4375,
+        "z": 35.35533905932738,
+        "y": 0,
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "pixel": {
+          "x": 187.5,
+          "y": 1350
+        },
+        "lockedLandmark": null,
+        "gateId": null
+      }
+    },
+    {
+      "id": "faculties_overview",
+      "point": {
+        "x": -97.91666666666667,
+        "z": 6.6472975954370845,
+        "y": 0.055,
+        "height": 0.055
+      },
+      "surface": {
+        "walkable": true,
+        "height": 0.06,
+        "kind": "dock",
+        "surfaceId": "faith-dock-join-1",
+        "pathId": "faith-dock",
+        "transport": "walk",
+        "blockedReason": null,
+        "x": -97.91666666666667,
+        "z": 6.6472975954370845,
+        "y": 0.06,
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "pixel": {
+          "x": 1400,
+          "y": 861.7901471862576
+        },
+        "lockedLandmark": null,
+        "gateId": null
+      }
+    },
+    {
+      "id": "faith-root-power",
+      "point": {
+        "x": -97.76041666666667,
+        "z": -0.37071195466998363,
+        "y": 0.55,
+        "height": 0.55
+      },
+      "surface": {
+        "walkable": true,
+        "height": 0.5500000000000002,
+        "kind": "path",
+        "surfaceId": "faith-stone-path-join-6",
+        "pathId": "faith-stone-path",
+        "transport": "walk",
+        "blockedReason": null,
+        "x": -97.76041666666667,
+        "z": -0.37071195466998363,
+        "y": 0.5500000000000002,
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "pixel": {
+          "x": 1403.75,
+          "y": 734.375
+        },
+        "lockedLandmark": null,
+        "gateId": null
+      }
+    },
+    {
+      "id": "mindfulness-root-power",
+      "point": {
+        "x": -43.671875,
+        "z": 3.835533905932738,
+        "y": 0.3,
+        "height": 0.3
+      },
+      "surface": {
+        "walkable": true,
+        "height": 0.3,
+        "kind": "platform",
+        "surfaceId": "mindfulness-observation-forecourt-segment-2",
+        "pathId": "mindfulness-observation-forecourt",
+        "transport": "walk",
+        "blockedReason": null,
+        "x": -43.671875,
+        "z": 3.835533905932738,
+        "y": 0.3,
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "pixel": {
+          "x": 2701.875,
+          "y": 810
+        },
+        "lockedLandmark": null,
+        "gateId": null
+      }
+    },
+    {
+      "id": "effort-root-power",
+      "point": {
+        "x": 0.052083333333333336,
+        "z": 0.19220065269240463,
+        "y": 0.45,
+        "height": 0.45
+      },
+      "surface": {
+        "walkable": true,
+        "height": 0.45,
+        "kind": "path",
+        "surfaceId": "energy-garden-path-segment-4",
+        "pathId": "energy-garden-path",
+        "transport": "walk",
+        "blockedReason": null,
+        "x": 0.052083333333333336,
+        "z": 0.19220065269240463,
+        "y": 0.45,
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "pixel": {
+          "x": 3751.25,
+          "y": 745.625
+        },
+        "lockedLandmark": null,
+        "gateId": null
+      }
+    },
+    {
+      "id": "concentration-root-power",
+      "point": {
+        "x": 64.86979166666667,
+        "z": 3.5199352113175473,
+        "y": 0.5,
+        "height": 0.5
+      },
+      "surface": {
+        "walkable": true,
+        "height": 0.5,
+        "kind": "path",
+        "surfaceId": "concentration-pool-east-path-join-5",
+        "pathId": "concentration-pool-east-path",
+        "transport": "walk",
+        "blockedReason": null,
+        "x": 64.86979166666667,
+        "z": 3.5199352113175473,
+        "y": 0.5,
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "pixel": {
+          "x": 5306.875,
+          "y": 801.25
+        },
+        "lockedLandmark": null,
+        "gateId": null
+      }
+    },
+    {
+      "id": "wisdom-root-power",
+      "point": {
+        "x": 110.96354166666667,
+        "z": -3.0772167297235176,
+        "y": 1.6,
+        "height": 1.6
+      },
+      "surface": {
+        "walkable": true,
+        "height": 1.600000000000001,
+        "kind": "stairs",
+        "surfaceId": "wisdom-stone-stairs-segment-5",
+        "pathId": "wisdom-stone-stairs",
+        "transport": "walk",
+        "blockedReason": null,
+        "x": 110.96354166666667,
+        "z": -3.0772167297235176,
+        "y": 1.600000000000001,
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "pixel": {
+          "x": 6413.125,
+          "y": 670.625
+        },
+        "lockedLandmark": null,
+        "gateId": null
+      }
+    },
+    {
+      "id": "awakening_overview",
+      "point": {
+        "x": -46.875,
+        "z": -27.485614291088307,
+        "y": 0.725,
+        "height": 0.725
+      },
+      "surface": {
+        "walkable": true,
+        "height": 0.7250000000000001,
+        "kind": "stairs",
+        "surfaceId": "snow-camp-stairs-segment-4",
+        "pathId": "snow-camp-stairs",
+        "transport": "walk",
+        "blockedReason": null,
+        "x": -46.875,
+        "z": -27.485614291088307,
+        "y": 0.7250000000000001,
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "pixel": {
+          "x": 2625,
+          "y": 271.25
+        },
+        "lockedLandmark": null,
+        "gateId": null
+      }
+    },
+    {
+      "id": "dock-faith",
+      "point": {
+        "x": -97.91666666666667,
+        "z": 8.875663243018645,
+        "y": 0,
+        "height": 0
+      },
+      "surface": {
+        "walkable": true,
+        "height": 0,
+        "kind": "sea",
+        "surfaceId": "northsea-open-water",
+        "pathId": "sea-lane",
+        "transport": "boat",
+        "blockedReason": null,
+        "x": -97.91666666666667,
+        "z": 8.875663243018645,
+        "y": 0,
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "pixel": {
+          "x": 1400,
+          "y": 900.625
+        },
+        "lockedLandmark": null,
+        "gateId": null
+      }
+    },
+    {
+      "id": "dock-mindfulness",
+      "point": {
+        "x": -46.536458333333336,
+        "z": 10.753915630545412,
+        "y": 0,
+        "height": 0
+      },
+      "surface": {
+        "walkable": true,
+        "height": 0,
+        "kind": "sea",
+        "surfaceId": "northsea-open-water",
+        "pathId": "sea-lane",
+        "transport": "boat",
+        "blockedReason": null,
+        "x": -46.536458333333336,
+        "z": 10.753915630545412,
+        "y": 0,
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "pixel": {
+          "x": 2633.125,
+          "y": 932.5
+        },
+        "lockedLandmark": null,
+        "gateId": null
+      }
+    },
+    {
+      "id": "dock-energy",
+      "point": {
+        "x": -0.6770833333333334,
+        "z": 9.538575850381033,
+        "y": 0,
+        "height": 0
+      },
+      "surface": {
+        "walkable": true,
+        "height": 0,
+        "kind": "sea",
+        "surfaceId": "northsea-open-water",
+        "pathId": "sea-lane",
+        "transport": "boat",
+        "blockedReason": null,
+        "x": -0.6770833333333334,
+        "z": 9.538575850381033,
+        "y": 0,
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "pixel": {
+          "x": 3733.75,
+          "y": 911.875
+        },
+        "lockedLandmark": null,
+        "gateId": null
+      }
+    },
+    {
+      "id": "dock-concentration",
+      "point": {
+        "x": 57.057291666666664,
+        "z": 13.184595190874168,
+        "y": 0,
+        "height": 0
+      },
+      "surface": {
+        "walkable": true,
+        "height": 0,
+        "kind": "sea",
+        "surfaceId": "northsea-open-water",
+        "pathId": "sea-lane",
+        "transport": "boat",
+        "blockedReason": null,
+        "x": 57.057291666666664,
+        "z": 13.184595190874168,
+        "y": 0,
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "pixel": {
+          "x": 5119.375,
+          "y": 973.75
+        },
+        "lockedLandmark": null,
+        "gateId": null
+      }
+    },
+    {
+      "id": "dock-wisdom",
+      "point": {
+        "x": 103.828125,
+        "z": 9.391261937633836,
+        "y": 0,
+        "height": 0
+      },
+      "surface": {
+        "walkable": true,
+        "height": 0,
+        "kind": "sea",
+        "surfaceId": "northsea-open-water",
+        "pathId": "sea-lane",
+        "transport": "boat",
+        "blockedReason": null,
+        "x": 103.828125,
+        "z": 9.391261937633836,
+        "y": 0,
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "pixel": {
+          "x": 6241.875,
+          "y": 909.375
+        },
+        "lockedLandmark": null,
+        "gateId": null
+      }
+    },
+    {
+      "id": "dock-snow",
+      "point": {
+        "x": -50.260416666666664,
+        "z": -19.740064308124456,
+        "y": 0,
+        "height": 0
+      },
+      "surface": {
+        "walkable": true,
+        "height": 0,
+        "kind": "sea",
+        "surfaceId": "northsea-open-water",
+        "pathId": "sea-lane",
+        "transport": "boat",
+        "blockedReason": null,
+        "x": -50.260416666666664,
+        "z": -19.740064308124456,
+        "y": 0,
+        "normal": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "pixel": {
+          "x": 2543.75,
+          "y": 414.99999999999994
+        },
+        "lockedLandmark": null,
+        "gateId": null
+      }
+    }
+  ],
+  "entry": {
+    "logicalPixel": {
+      "x": 187.5,
+      "y": 1350
+    },
+    "nativePixel": {
+      "x": 150,
+      "y": 1080
+    }
+  },
+  "routeEdges": {
+    "routes": 34,
+    "checkedEdges": 326,
+    "directions": [
+      "forward",
+      "reverse"
+    ],
+    "byRoute": [
+      {
+        "id": "faith-dock",
+        "checkedEdges": 4
+      },
+      {
+        "id": "faith-stone-path",
+        "checkedEdges": 12
+      },
+      {
+        "id": "mindfulness-dock",
+        "checkedEdges": 4
+      },
+      {
+        "id": "mindfulness-observation-forecourt",
+        "checkedEdges": 4
+      },
+      {
+        "id": "energy-dock",
+        "checkedEdges": 4
+      },
+      {
+        "id": "energy-garden-path",
+        "checkedEdges": 8
+      },
+      {
+        "id": "concentration-dock",
+        "checkedEdges": 2
+      },
+      {
+        "id": "concentration-pool-east-path",
+        "checkedEdges": 10
+      },
+      {
+        "id": "wisdom-dock",
+        "checkedEdges": 4
+      },
+      {
+        "id": "wisdom-stone-stairs",
+        "checkedEdges": 10
+      },
+      {
+        "id": "snow-coastal-dock",
+        "checkedEdges": 4
+      },
+      {
+        "id": "snow-camp-stairs",
+        "checkedEdges": 8
+      },
+      {
+        "id": "snow-reading-terrace",
+        "checkedEdges": 4
+      },
+      {
+        "id": "south-sea-lane",
+        "checkedEdges": 80
+      },
+      {
+        "id": "north-sea-lane",
+        "checkedEdges": 80
+      },
+      {
+        "id": "fjord-approach",
+        "checkedEdges": 6
+      },
+      {
+        "id": "row-channel-300",
+        "checkedEdges": 8
+      },
+      {
+        "id": "row-channel-1600",
+        "checkedEdges": 8
+      },
+      {
+        "id": "row-channel-2600",
+        "checkedEdges": 8
+      },
+      {
+        "id": "row-channel-3600",
+        "checkedEdges": 8
+      },
+      {
+        "id": "row-channel-4600",
+        "checkedEdges": 8
+      },
+      {
+        "id": "row-channel-5800",
+        "checkedEdges": 8
+      },
+      {
+        "id": "faith-sea-approach",
+        "checkedEdges": 4
+      },
+      {
+        "id": "faith-wet-dock-approach",
+        "checkedEdges": 2
+      },
+      {
+        "id": "mindfulness-sea-approach",
+        "checkedEdges": 4
+      },
+      {
+        "id": "mindfulness-wet-dock-approach",
+        "checkedEdges": 2
+      },
+      {
+        "id": "energy-sea-approach",
+        "checkedEdges": 4
+      },
+      {
+        "id": "energy-wet-dock-approach",
+        "checkedEdges": 2
+      },
+      {
+        "id": "concentration-sea-approach",
+        "checkedEdges": 4
+      },
+      {
+        "id": "concentration-wet-dock-approach",
+        "checkedEdges": 2
+      },
+      {
+        "id": "wisdom-sea-approach",
+        "checkedEdges": 4
+      },
+      {
+        "id": "wisdom-wet-dock-approach",
+        "checkedEdges": 2
+      },
+      {
+        "id": "snow-sea-approach",
+        "checkedEdges": 2
+      },
+      {
+        "id": "snow-wet-dock-approach",
+        "checkedEdges": 2
+      }
+    ]
+  },
+  "pairs": [
+    {
+      "from": "entry",
+      "to": "entry",
+      "steps": 0,
+      "modeChanges": 0,
+      "error": 0,
+      "distance": 0,
+      "seconds": 0,
+      "seaDistance": 0,
+      "landDistance": 0
+    },
+    {
+      "from": "entry",
+      "to": "faculties_overview",
+      "steps": 290,
+      "modeChanges": 1,
+      "error": 0.023187678937309997,
+      "distance": 77.77240672826812,
+      "seconds": 4.684143102232066,
+      "seaDistance": 77.31180803365294,
+      "landDistance": 0.4605986946151912
+    },
+    {
+      "from": "entry",
+      "to": "faith-root-power",
+      "steps": 408,
+      "modeChanges": 1,
+      "error": 1.4211288389453755e-14,
+      "distance": 88.65663490365593,
+      "seconds": 6.627755276408444,
+      "seaDistance": 77.31180803365294,
+      "landDistance": 11.344826870002908
+    },
+    {
+      "from": "entry",
+      "to": "mindfulness-root-power",
+      "steps": 538,
+      "modeChanges": 1,
+      "error": 0.07747660204208463,
+      "distance": 132.889564699816,
+      "seconds": 8.493103781938917,
+      "seaDistance": 127.99227528143722,
+      "landDistance": 4.89728941837885
+    },
+    {
+      "from": "entry",
+      "to": "effort-root-power",
+      "steps": 741,
+      "modeChanges": 1,
+      "error": 0.07983728017521126,
+      "distance": 182.53530695266917,
+      "seconds": 11.815662983573533,
+      "seaDistance": 174.55139136698645,
+      "landDistance": 7.983915585682791
+    },
+    {
+      "from": "entry",
+      "to": "concentration-root-power",
+      "steps": 995,
+      "modeChanges": 1,
+      "error": 0.03798003857769219,
+      "distance": 242.2641353351717,
+      "seconds": 15.884598900183125,
+      "seaDistance": 229.9655722412189,
+      "landDistance": 12.29856309395281
+    },
+    {
+      "from": "entry",
+      "to": "wisdom-root-power",
+      "steps": 1186,
+      "modeChanges": 1,
+      "error": 1.4217791915866692e-14,
+      "distance": 291.7563500296321,
+      "seconds": 18.86955576044667,
+      "seaDistance": 279.1302566566953,
+      "landDistance": 12.626093372937039
+    },
+    {
+      "from": "entry",
+      "to": "awakening_overview",
+      "steps": 653,
+      "modeChanges": 1,
+      "error": 0.07651589927958218,
+      "distance": 160.8997331328454,
+      "seconds": 10.369393036560702,
+      "seaDistance": 154.24669819215816,
+      "landDistance": 6.653034940687154
+    },
+    {
+      "from": "faculties_overview",
+      "to": "entry",
+      "steps": 291,
+      "modeChanges": 1,
+      "error": 5.728578676879116e-14,
+      "distance": 77.7724067282682,
+      "seconds": 4.684143102232058,
+      "seaDistance": 77.31180803365301,
+      "landDistance": 0.4605986946151912
+    },
+    {
+      "from": "faculties_overview",
+      "to": "faculties_overview",
+      "steps": 0,
+      "modeChanges": 0,
+      "error": 0,
+      "distance": 0,
+      "seconds": 0,
+      "seaDistance": 0,
+      "landDistance": 0
+    },
+    {
+      "from": "faculties_overview",
+      "to": "faith-root-power",
+      "steps": 114,
+      "modeChanges": 0,
+      "error": 1.1102230246251565e-16,
+      "distance": 10.62272159557475,
+      "seconds": 1.896914570638349,
+      "seaDistance": 0,
+      "landDistance": 10.62272159557475
+    },
+    {
+      "from": "faculties_overview",
+      "to": "mindfulness-root-power",
+      "steps": 456,
+      "modeChanges": 2,
+      "error": 0.07747660204208463,
+      "distance": 108.11382351691252,
+      "seconds": 7.073190460886925,
+      "seaDistance": 102.75593540391849,
+      "landDistance": 5.357888112994041
+    },
+    {
+      "from": "faculties_overview",
+      "to": "effort-root-power",
+      "steps": 659,
+      "modeChanges": 2,
+      "error": 0.07983728017521126,
+      "distance": 157.75956576976515,
+      "seconds": 10.395749662521542,
+      "seaDistance": 149.31505148946727,
+      "landDistance": 8.444514280297982
+    },
+    {
+      "from": "faculties_overview",
+      "to": "concentration-root-power",
+      "steps": 913,
+      "modeChanges": 2,
+      "error": 0.03798003857769219,
+      "distance": 217.4883941522676,
+      "seconds": 14.46468557913112,
+      "seaDistance": 204.72923236369965,
+      "landDistance": 12.759161788568
+    },
+    {
+      "from": "faculties_overview",
+      "to": "wisdom-root-power",
+      "steps": 1104,
+      "modeChanges": 2,
+      "error": 1.4217791915866692e-14,
+      "distance": 266.9806088467271,
+      "seconds": 17.449642439394687,
+      "seaDistance": 253.89391677917513,
+      "landDistance": 13.086692067552228
+    },
+    {
+      "from": "faculties_overview",
+      "to": "awakening_overview",
+      "steps": 572,
+      "modeChanges": 2,
+      "error": 0.07651589927958218,
+      "distance": 136.12399194994188,
+      "seconds": 8.949479715508737,
+      "seaDistance": 129.01035831463946,
+      "landDistance": 7.113633635302345
+    },
+    {
+      "from": "faith-root-power",
+      "to": "entry",
+      "steps": 409,
+      "modeChanges": 1,
+      "error": 5.728578676879116e-14,
+      "distance": 88.65663490365593,
+      "seconds": 6.627755276408433,
+      "seaDistance": 77.31180803365301,
+      "landDistance": 11.344826870002912
+    },
+    {
+      "from": "faith-root-power",
+      "to": "faculties_overview",
+      "steps": 114,
+      "modeChanges": 0,
+      "error": 0.03627375331385117,
+      "distance": 10.622721595574754,
+      "seconds": 1.8969145706383488,
+      "seaDistance": 0,
+      "landDistance": 10.622721595574754
+    },
+    {
+      "from": "faith-root-power",
+      "to": "faith-root-power",
+      "steps": 0,
+      "modeChanges": 0,
+      "error": 0,
+      "distance": 0,
+      "seconds": 0,
+      "seaDistance": 0,
+      "landDistance": 0
+    },
+    {
+      "from": "faith-root-power",
+      "to": "mindfulness-root-power",
+      "steps": 574,
+      "modeChanges": 2,
+      "error": 0.07747660204208463,
+      "distance": 118.99805169230028,
+      "seconds": 9.016802635063337,
+      "seaDistance": 102.75593540391849,
+      "landDistance": 16.242116288381762
+    },
+    {
+      "from": "faith-root-power",
+      "to": "effort-root-power",
+      "steps": 777,
+      "modeChanges": 2,
+      "error": 0.07983728017521126,
+      "distance": 168.64379394515305,
+      "seconds": 12.33936183669795,
+      "seaDistance": 149.31505148946727,
+      "landDistance": 19.3287424556857
+    },
+    {
+      "from": "faith-root-power",
+      "to": "concentration-root-power",
+      "steps": 1031,
+      "modeChanges": 2,
+      "error": 0.03798003857769219,
+      "distance": 228.37262232765553,
+      "seconds": 16.408297753307536,
+      "seaDistance": 204.72923236369965,
+      "landDistance": 23.643389963955716
+    },
+    {
+      "from": "faith-root-power",
+      "to": "wisdom-root-power",
+      "steps": 1222,
+      "modeChanges": 2,
+      "error": 1.4217791915866692e-14,
+      "distance": 277.8648370221153,
+      "seconds": 19.393254613571067,
+      "seaDistance": 253.89391677917513,
+      "landDistance": 23.97092024293995
+    },
+    {
+      "from": "faith-root-power",
+      "to": "awakening_overview",
+      "steps": 690,
+      "modeChanges": 2,
+      "error": 0.07651589927958218,
+      "distance": 147.00822012532947,
+      "seconds": 10.89309188968511,
+      "seaDistance": 129.01035831463946,
+      "landDistance": 17.997861810690065
+    },
+    {
+      "from": "mindfulness-root-power",
+      "to": "entry",
+      "steps": 540,
+      "modeChanges": 1,
+      "error": 5.728578676879116e-14,
+      "distance": 132.88956469981596,
+      "seconds": 8.49310378193891,
+      "seaDistance": 127.99227528143716,
+      "landDistance": 4.897289418378849
+    },
+    {
+      "from": "mindfulness-root-power",
+      "to": "faculties_overview",
+      "steps": 457,
+      "modeChanges": 2,
+      "error": 0.023187678937309997,
+      "distance": 108.11382351691238,
+      "seconds": 7.073190460886962,
+      "seaDistance": 102.75593540391834,
+      "landDistance": 5.35788811299404
+    },
+    {
+      "from": "mindfulness-root-power",
+      "to": "faith-root-power",
+      "steps": 575,
+      "modeChanges": 2,
+      "error": 1.4211288389453755e-14,
+      "distance": 118.99805169230018,
+      "seconds": 9.016802635063337,
+      "seaDistance": 102.75593540391834,
+      "landDistance": 16.242116288381755
+    },
+    {
+      "from": "mindfulness-root-power",
+      "to": "mindfulness-root-power",
+      "steps": 0,
+      "modeChanges": 0,
+      "error": 0,
+      "distance": 0,
+      "seconds": 0,
+      "seaDistance": 0,
+      "landDistance": 0
+    },
+    {
+      "from": "mindfulness-root-power",
+      "to": "effort-root-power",
+      "steps": 509,
+      "modeChanges": 2,
+      "error": 0.07983728017521126,
+      "distance": 110.11630707464641,
+      "seconds": 8.088018873974416,
+      "seaDistance": 97.23510207058479,
+      "landDistance": 12.881205004061632
+    },
+    {
+      "from": "mindfulness-root-power",
+      "to": "concentration-root-power",
+      "steps": 763,
+      "modeChanges": 2,
+      "error": 0.03798003857769219,
+      "distance": 169.84513545714847,
+      "seconds": 12.156954790583999,
+      "seaDistance": 152.64928294481675,
+      "landDistance": 17.195852512331655
+    },
+    {
+      "from": "mindfulness-root-power",
+      "to": "wisdom-root-power",
+      "steps": 954,
+      "modeChanges": 2,
+      "error": 1.4217791915866692e-14,
+      "distance": 219.33735015160815,
+      "seconds": 15.141911650847556,
+      "seaDistance": 201.81396736029222,
+      "landDistance": 17.52338279131589
+    },
+    {
+      "from": "mindfulness-root-power",
+      "to": "awakening_overview",
+      "steps": 624,
+      "modeChanges": 2,
+      "error": 0.07651589927958218,
+      "distance": 141.2411499214896,
+      "seconds": 9.782249919025107,
+      "seaDistance": 129.6908255624236,
+      "landDistance": 11.550324359066003
+    },
+    {
+      "from": "effort-root-power",
+      "to": "entry",
+      "steps": 743,
+      "modeChanges": 1,
+      "error": 5.728578676879116e-14,
+      "distance": 182.53530695266917,
+      "seconds": 11.815662983573516,
+      "seaDistance": 174.5513913669864,
+      "landDistance": 7.983915585682791
+    },
+    {
+      "from": "effort-root-power",
+      "to": "faculties_overview",
+      "steps": 660,
+      "modeChanges": 2,
+      "error": 0.023187678937309997,
+      "distance": 157.7595657697656,
+      "seconds": 10.395749662521549,
+      "seaDistance": 149.31505148946758,
+      "landDistance": 8.444514280297982
+    },
+    {
+      "from": "effort-root-power",
+      "to": "faith-root-power",
+      "steps": 778,
+      "modeChanges": 2,
+      "error": 1.4211288389453755e-14,
+      "distance": 168.64379394515336,
+      "seconds": 12.339361836697927,
+      "seaDistance": 149.31505148946758,
+      "landDistance": 19.328742455685695
+    },
+    {
+      "from": "effort-root-power",
+      "to": "mindfulness-root-power",
+      "steps": 509,
+      "modeChanges": 2,
+      "error": 0.07747660204208463,
+      "distance": 110.11630707464684,
+      "seconds": 8.088018873974395,
+      "seaDistance": 97.23510207058513,
+      "landDistance": 12.881205004061643
+    },
+    {
+      "from": "effort-root-power",
+      "to": "effort-root-power",
+      "steps": 0,
+      "modeChanges": 0,
+      "error": 0,
+      "distance": 0,
+      "seconds": 0,
+      "seaDistance": 0,
+      "landDistance": 0
+    },
+    {
+      "from": "effort-root-power",
+      "to": "concentration-root-power",
+      "steps": 631,
+      "modeChanges": 2,
+      "error": 0.03798003857769219,
+      "distance": 127.7721277100017,
+      "seconds": 10.02006458745669,
+      "seaDistance": 107.48964903036601,
+      "landDistance": 20.282478679635595
+    },
+    {
+      "from": "effort-root-power",
+      "to": "wisdom-root-power",
+      "steps": 822,
+      "modeChanges": 2,
+      "error": 1.4217791915866692e-14,
+      "distance": 177.26434240446102,
+      "seconds": 13.005021447720285,
+      "seaDistance": 156.65433344584113,
+      "landDistance": 20.61000895861983
+    },
+    {
+      "from": "effort-root-power",
+      "to": "awakening_overview",
+      "steps": 653,
+      "modeChanges": 2,
+      "error": 0.07651589927958218,
+      "distance": 145.5743921743427,
+      "seconds": 10.40763650161208,
+      "seaDistance": 130.93744164797286,
+      "landDistance": 14.636950526369947
+    },
+    {
+      "from": "concentration-root-power",
+      "to": "entry",
+      "steps": 996,
+      "modeChanges": 1,
+      "error": 5.728578676879116e-14,
+      "distance": 242.26413533517038,
+      "seconds": 15.884598900183107,
+      "seaDistance": 229.96557224121787,
+      "landDistance": 12.298563093952803
+    },
+    {
+      "from": "concentration-root-power",
+      "to": "faculties_overview",
+      "steps": 913,
+      "modeChanges": 2,
+      "error": 0.023187678937309997,
+      "distance": 217.4883941522668,
+      "seconds": 14.46468557913114,
+      "seaDistance": 204.7292323636991,
+      "landDistance": 12.759161788567994
+    },
+    {
+      "from": "concentration-root-power",
+      "to": "faith-root-power",
+      "steps": 1031,
+      "modeChanges": 2,
+      "error": 1.4211288389453755e-14,
+      "distance": 228.37262232765457,
+      "seconds": 16.408297753307515,
+      "seaDistance": 204.7292323636991,
+      "landDistance": 23.64338996395571
+    },
+    {
+      "from": "concentration-root-power",
+      "to": "mindfulness-root-power",
+      "steps": 762,
+      "modeChanges": 2,
+      "error": 0.07747660204208463,
+      "distance": 169.8451354571476,
+      "seconds": 12.156954790584063,
+      "seaDistance": 152.64928294481632,
+      "landDistance": 17.195852512331655
+    },
+    {
+      "from": "concentration-root-power",
+      "to": "effort-root-power",
+      "steps": 630,
+      "modeChanges": 2,
+      "error": 0.07983728017521126,
+      "distance": 127.77212771000137,
+      "seconds": 10.020064587456726,
+      "seaDistance": 107.48964903036577,
+      "landDistance": 20.282478679635588
+    },
+    {
+      "from": "concentration-root-power",
+      "to": "concentration-root-power",
+      "steps": 0,
+      "modeChanges": 0,
+      "error": 0,
+      "distance": 0,
+      "seconds": 0,
+      "seaDistance": 0,
+      "landDistance": 0
+    },
+    {
+      "from": "concentration-root-power",
+      "to": "wisdom-root-power",
+      "steps": 642,
+      "modeChanges": 2,
+      "error": 1.4217791915866692e-14,
+      "distance": 121.52442078696242,
+      "seconds": 10.20081748337752,
+      "seaDistance": 96.59976432007261,
+      "landDistance": 24.924656466889843
+    },
+    {
+      "from": "concentration-root-power",
+      "to": "awakening_overview",
+      "steps": 905,
+      "modeChanges": 2,
+      "error": 0.07651589927958218,
+      "distance": 205.30322055684363,
+      "seconds": 14.476572418221762,
+      "seaDistance": 186.3516225222036,
+      "landDistance": 18.951598034639954
+    },
+    {
+      "from": "wisdom-root-power",
+      "to": "entry",
+      "steps": 1187,
+      "modeChanges": 1,
+      "error": 5.728578676879116e-14,
+      "distance": 291.7563500296299,
+      "seconds": 18.86955576044675,
+      "seaDistance": 279.13025665669335,
+      "landDistance": 12.626093372937039
+    },
+    {
+      "from": "wisdom-root-power",
+      "to": "faculties_overview",
+      "steps": 1102,
+      "modeChanges": 2,
+      "error": 0.024078367824440505,
+      "distance": 266.98060884672697,
+      "seconds": 17.461129667642325,
+      "seaDistance": 253.79742406189413,
+      "landDistance": 13.183184784832429
+    },
+    {
+      "from": "wisdom-root-power",
+      "to": "faith-root-power",
+      "steps": 1222,
+      "modeChanges": 2,
+      "error": 1.4211288389453755e-14,
+      "distance": 277.8648370221145,
+      "seconds": 19.393254613571052,
+      "seaDistance": 253.89391677917433,
+      "landDistance": 23.970920242939947
+    },
+    {
+      "from": "wisdom-root-power",
+      "to": "mindfulness-root-power",
+      "steps": 953,
+      "modeChanges": 2,
+      "error": 0.07747660204208463,
+      "distance": 219.33735015160732,
+      "seconds": 15.141911650847673,
+      "seaDistance": 201.81396736029154,
+      "landDistance": 17.52338279131589
+    },
+    {
+      "from": "wisdom-root-power",
+      "to": "effort-root-power",
+      "steps": 821,
+      "modeChanges": 2,
+      "error": 0.07983728017521126,
+      "distance": 177.26434240446082,
+      "seconds": 13.005021447720337,
+      "seaDistance": 156.65433344584108,
+      "landDistance": 20.610008958619822
+    },
+    {
+      "from": "wisdom-root-power",
+      "to": "concentration-root-power",
+      "steps": 642,
+      "modeChanges": 2,
+      "error": 0.03798003857769219,
+      "distance": 121.52442078696272,
+      "seconds": 10.200817483377516,
+      "seaDistance": 96.59976432007285,
+      "landDistance": 24.924656466889843
+    },
+    {
+      "from": "wisdom-root-power",
+      "to": "wisdom-root-power",
+      "steps": 0,
+      "modeChanges": 0,
+      "error": 0,
+      "distance": 0,
+      "seconds": 0,
+      "seaDistance": 0,
+      "landDistance": 0
+    },
+    {
+      "from": "wisdom-root-power",
+      "to": "awakening_overview",
+      "steps": 1096,
+      "modeChanges": 2,
+      "error": 0.07651589927958218,
+      "distance": 254.79543525130364,
+      "seconds": 17.46152927848537,
+      "seaDistance": 235.5163069376794,
+      "landDistance": 19.279128313624188
+    },
+    {
+      "from": "awakening_overview",
+      "to": "entry",
+      "steps": 656,
+      "modeChanges": 1,
+      "error": 1.4210854715202004e-14,
+      "distance": 160.89973313284514,
+      "seconds": 10.369393036560725,
+      "seaDistance": 154.246698192158,
+      "landDistance": 6.653034940687155
+    },
+    {
+      "from": "awakening_overview",
+      "to": "faculties_overview",
+      "steps": 573,
+      "modeChanges": 2,
+      "error": 0.023187678937309997,
+      "distance": 136.12399194994182,
+      "seconds": 8.949479715508756,
+      "seaDistance": 129.01035831463957,
+      "landDistance": 7.113633635302346
+    },
+    {
+      "from": "awakening_overview",
+      "to": "faith-root-power",
+      "steps": 691,
+      "modeChanges": 2,
+      "error": 1.4211288389453755e-14,
+      "distance": 147.0082201253296,
+      "seconds": 10.893091889685135,
+      "seaDistance": 129.01035831463957,
+      "landDistance": 17.99786181069006
+    },
+    {
+      "from": "awakening_overview",
+      "to": "mindfulness-root-power",
+      "steps": 624,
+      "modeChanges": 2,
+      "error": 0.07747660204208463,
+      "distance": 141.2411499214897,
+      "seconds": 9.782249919025125,
+      "seaDistance": 129.69082556242387,
+      "landDistance": 11.550324359066005
+    },
+    {
+      "from": "awakening_overview",
+      "to": "effort-root-power",
+      "steps": 653,
+      "modeChanges": 2,
+      "error": 0.07983728017521126,
+      "distance": 145.57439217434236,
+      "seconds": 10.407636501612092,
+      "seaDistance": 130.93744164797252,
+      "landDistance": 14.636950526369938
+    },
+    {
+      "from": "awakening_overview",
+      "to": "concentration-root-power",
+      "steps": 906,
+      "modeChanges": 2,
+      "error": 0.03798003857769219,
+      "distance": 205.30322055684482,
+      "seconds": 14.476572418221673,
+      "seaDistance": 186.35162252220485,
+      "landDistance": 18.951598034639957
+    },
+    {
+      "from": "awakening_overview",
+      "to": "wisdom-root-power",
+      "steps": 1098,
+      "modeChanges": 2,
+      "error": 1.4217791915866692e-14,
+      "distance": 254.79543525130399,
+      "seconds": 17.461529278485305,
+      "seaDistance": 235.51630693767976,
+      "landDistance": 19.279128313624195
+    },
+    {
+      "from": "awakening_overview",
+      "to": "awakening_overview",
+      "steps": 0,
+      "modeChanges": 0,
+      "error": 0,
+      "distance": 0,
+      "seconds": 0,
+      "seaDistance": 0,
+      "landDistance": 0
+    }
+  ],
+  "readingLocks": [
+    {
+      "prefix": 10,
+      "id": "faculties_overview",
+      "canRead": false,
+      "physicallyReachable": true
+    },
+    {
+      "prefix": 10,
+      "id": "faith-root-power",
+      "canRead": false,
+      "physicallyReachable": true
+    },
+    {
+      "prefix": 10,
+      "id": "mindfulness-root-power",
+      "canRead": false,
+      "physicallyReachable": true
+    },
+    {
+      "prefix": 10,
+      "id": "effort-root-power",
+      "canRead": false,
+      "physicallyReachable": true
+    },
+    {
+      "prefix": 10,
+      "id": "concentration-root-power",
+      "canRead": false,
+      "physicallyReachable": true
+    },
+    {
+      "prefix": 10,
+      "id": "wisdom-root-power",
+      "canRead": false,
+      "physicallyReachable": true
+    },
+    {
+      "prefix": 10,
+      "id": "awakening_overview",
+      "canRead": false,
+      "physicallyReachable": true
+    },
+    {
+      "prefix": 11,
+      "id": "faculties_overview",
+      "canRead": true,
+      "physicallyReachable": true
+    },
+    {
+      "prefix": 11,
+      "id": "faith-root-power",
+      "canRead": true,
+      "physicallyReachable": true
+    },
+    {
+      "prefix": 11,
+      "id": "mindfulness-root-power",
+      "canRead": true,
+      "physicallyReachable": true
+    },
+    {
+      "prefix": 11,
+      "id": "effort-root-power",
+      "canRead": true,
+      "physicallyReachable": true
+    },
+    {
+      "prefix": 11,
+      "id": "concentration-root-power",
+      "canRead": true,
+      "physicallyReachable": true
+    },
+    {
+      "prefix": 11,
+      "id": "wisdom-root-power",
+      "canRead": true,
+      "physicallyReachable": true
+    },
+    {
+      "prefix": 11,
+      "id": "awakening_overview",
+      "canRead": false,
+      "physicallyReachable": true
+    },
+    {
+      "prefix": 12,
+      "id": "faculties_overview",
+      "canRead": true,
+      "physicallyReachable": true
+    },
+    {
+      "prefix": 12,
+      "id": "faith-root-power",
+      "canRead": true,
+      "physicallyReachable": true
+    },
+    {
+      "prefix": 12,
+      "id": "mindfulness-root-power",
+      "canRead": true,
+      "physicallyReachable": true
+    },
+    {
+      "prefix": 12,
+      "id": "effort-root-power",
+      "canRead": true,
+      "physicallyReachable": true
+    },
+    {
+      "prefix": 12,
+      "id": "concentration-root-power",
+      "canRead": true,
+      "physicallyReachable": true
+    },
+    {
+      "prefix": 12,
+      "id": "wisdom-root-power",
+      "canRead": true,
+      "physicallyReachable": true
+    },
+    {
+      "prefix": 12,
+      "id": "awakening_overview",
+      "canRead": true,
+      "physicallyReachable": true
+    }
+  ],
+  "legacyMigration": {
+    "baseline": "2d812e7709ac055705be1a7a81ec2a77d0622166",
+    "cases": [
+      {
+        "id": "faculties_overview",
+        "old": {
+          "version": 1,
+          "x": -26.145833333333332,
+          "z": 5.395129337085906,
+          "selected": "unrelated-selected-label",
+          "yaw": 1.02
+        },
+        "migrated": {
+          "version": 1,
+          "x": -97.91666666666666,
+          "z": 6.647297595437084,
+          "selected": "unrelated-selected-label",
+          "yaw": 1.02,
+          "layoutVersion": "northern-sea-row-2"
+        },
+        "surface": {
+          "walkable": true,
+          "height": 0.06,
+          "kind": "dock",
+          "surfaceId": "faith-dock-join-1",
+          "pathId": "faith-dock",
+          "transport": "walk",
+          "blockedReason": null,
+          "x": -97.91666666666666,
+          "z": 6.647297595437084,
+          "y": 0.06,
+          "normal": {
+            "x": 0,
+            "y": 1,
+            "z": 0
+          },
+          "pixel": {
+            "x": 1400,
+            "y": 861.7901471862576
+          },
+          "lockedLandmark": null,
+          "gateId": null
+        }
+      },
+      {
+        "id": "faith-root-power",
+        "old": {
+          "version": 1,
+          "x": -25.989583333333332,
+          "z": -1.6228802130211615,
+          "selected": "unrelated-selected-label",
+          "yaw": 1.02
+        },
+        "migrated": {
+          "version": 1,
+          "x": -97.76041666666666,
+          "z": -0.3707119546699835,
+          "selected": "unrelated-selected-label",
+          "yaw": 1.02,
+          "layoutVersion": "northern-sea-row-2"
+        },
+        "surface": {
+          "walkable": true,
+          "height": 0.5500000000000004,
+          "kind": "path",
+          "surfaceId": "faith-stone-path-segment-6",
+          "pathId": "faith-stone-path",
+          "transport": "walk",
+          "blockedReason": null,
+          "x": -97.76041666666666,
+          "z": -0.3707119546699835,
+          "y": 0.5500000000000004,
+          "normal": {
+            "x": 0,
+            "y": 1,
+            "z": 0
+          },
+          "pixel": {
+            "x": 1403.75,
+            "y": 734.375
+          },
+          "lockedLandmark": null,
+          "gateId": null
+        }
+      },
+      {
+        "id": "mindfulness-root-power",
+        "old": {
+          "version": 1,
+          "x": -14.583333333333334,
+          "z": 20.960776262794436,
+          "selected": "unrelated-selected-label",
+          "yaw": 1.02
+        },
+        "migrated": {
+          "version": 1,
+          "x": -43.671875,
+          "z": 3.8355339059327385,
+          "selected": "unrelated-selected-label",
+          "yaw": 1.02,
+          "layoutVersion": "northern-sea-row-2"
+        },
+        "surface": {
+          "walkable": true,
+          "height": 0.3,
+          "kind": "platform",
+          "surfaceId": "mindfulness-observation-forecourt-segment-2",
+          "pathId": "mindfulness-observation-forecourt",
+          "transport": "walk",
+          "blockedReason": null,
+          "x": -43.671875,
+          "z": 3.8355339059327385,
+          "y": 0.3,
+          "normal": {
+            "x": 0,
+            "y": 1,
+            "z": 0
+          },
+          "pixel": {
+            "x": 2701.875,
+            "y": 810
+          },
+          "lockedLandmark": null,
+          "gateId": null
+        }
+      },
+      {
+        "id": "effort-root-power",
+        "old": {
+          "version": 1,
+          "x": -6.40625,
+          "z": -1.649223256647563,
+          "selected": "unrelated-selected-label",
+          "yaw": 1.02
+        },
+        "migrated": {
+          "version": 1,
+          "x": 0.05208333333333304,
+          "z": 0.1922006526924045,
+          "selected": "unrelated-selected-label",
+          "yaw": 1.02,
+          "layoutVersion": "northern-sea-row-2"
+        },
+        "surface": {
+          "walkable": true,
+          "height": 0.45000000000000007,
+          "kind": "path",
+          "surfaceId": "energy-garden-path-segment-4",
+          "pathId": "energy-garden-path",
+          "transport": "walk",
+          "blockedReason": null,
+          "x": 0.05208333333333304,
+          "z": 0.1922006526924045,
+          "y": 0.45000000000000007,
+          "normal": {
+            "x": 0,
+            "y": 1,
+            "z": 0
+          },
+          "pixel": {
+            "x": 3751.25,
+            "y": 745.625
+          },
+          "lockedLandmark": null,
+          "gateId": null
+        }
+      },
+      {
+        "id": "concentration-root-power",
+        "old": {
+          "version": 1,
+          "x": 21.041666666666668,
+          "z": 20.203235829937654,
+          "selected": "unrelated-selected-label",
+          "yaw": 1.02
+        },
+        "migrated": {
+          "version": 1,
+          "x": 64.86979166666667,
+          "z": 3.5199352113175486,
+          "selected": "unrelated-selected-label",
+          "yaw": 1.02,
+          "layoutVersion": "northern-sea-row-2"
+        },
+        "surface": {
+          "walkable": true,
+          "height": 0.5,
+          "kind": "path",
+          "surfaceId": "concentration-pool-east-path-join-5",
+          "pathId": "concentration-pool-east-path",
+          "transport": "walk",
+          "blockedReason": null,
+          "x": 64.86979166666667,
+          "z": 3.5199352113175486,
+          "y": 0.5,
+          "normal": {
+            "x": 0,
+            "y": 1,
+            "z": 0
+          },
+          "pixel": {
+            "x": 5306.875,
+            "y": 801.25
+          },
+          "lockedLandmark": null,
+          "gateId": null
+        }
+      },
+      {
+        "id": "wisdom-root-power",
+        "old": {
+          "version": 1,
+          "x": 32.135416666666664,
+          "z": -3.371844555217912,
+          "selected": "unrelated-selected-label",
+          "yaw": 1.02
+        },
+        "migrated": {
+          "version": 1,
+          "x": 110.96354166666666,
+          "z": -3.077216729723517,
+          "selected": "unrelated-selected-label",
+          "yaw": 1.02,
+          "layoutVersion": "northern-sea-row-2"
+        },
+        "surface": {
+          "walkable": true,
+          "height": 1.6,
+          "kind": "stairs",
+          "surfaceId": "wisdom-stone-stairs-join-5",
+          "pathId": "wisdom-stone-stairs",
+          "transport": "walk",
+          "blockedReason": null,
+          "x": 110.96354166666666,
+          "z": -3.077216729723517,
+          "y": 1.6,
+          "normal": {
+            "x": 0,
+            "y": 1,
+            "z": 0
+          },
+          "pixel": {
+            "x": 6413.125,
+            "y": 670.625
+          },
+          "lockedLandmark": null,
+          "gateId": null
+        }
+      },
+      {
+        "id": "awakening_overview",
+        "old": {
+          "version": 1,
+          "x": -15.15625,
+          "z": -17.94703844070727,
+          "selected": "unrelated-selected-label",
+          "yaw": 1.02
+        },
+        "migrated": {
+          "version": 1,
+          "x": -46.875,
+          "z": -27.485614291088304,
+          "selected": "unrelated-selected-label",
+          "yaw": 1.02,
+          "layoutVersion": "northern-sea-row-2"
+        },
+        "surface": {
+          "walkable": true,
+          "height": 0.725,
+          "kind": "stairs",
+          "surfaceId": "snow-camp-stairs-segment-4",
+          "pathId": "snow-camp-stairs",
+          "transport": "walk",
+          "blockedReason": null,
+          "x": -46.875,
+          "z": -27.485614291088304,
+          "y": 0.725,
+          "normal": {
+            "x": 0,
+            "y": 1,
+            "z": 0
+          },
+          "pixel": {
+            "x": 2625,
+            "y": 271.25000000000006
+          },
+          "lockedLandmark": null,
+          "gateId": null
+        }
+      }
+    ],
+    "oldSeaReturnsNull": true,
+    "markerKeepsVersionOne": true
+  },
+  "transport": {
+    "seaSpeed": 16.8,
+    "landSpeed": 5.6,
+    "ratio": 3.0000000000000004,
+    "actualEqualTimeDistance": {
+      "dt": 0.1,
+      "sea": 1.6800000000000068,
+      "land": 0.5600000000000023
+    }
+  },
+  "count": 9,
+  "sourceStable": true
+}

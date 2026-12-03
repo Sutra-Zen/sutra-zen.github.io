@@ -1,0 +1,113 @@
+{
+  "files": {
+    "README.md": {
+      "sha256": "d6f5e95c9346ada87285ec1fdf7e27191495218d47b9c2b70b01da9da1a361f7",
+      "bytes": 4501
+    },
+    "screenshots/boat-short-arc-final.png": {
+      "sha256": "a3073060d3f42c76eecce6bdefd9043563de2f66496c3c88a15a18d6ee0758e0",
+      "bytes": 1228500
+    },
+    "screenshots/camp-near-final.png": {
+      "sha256": "5796e6246f93bf59bd72511c33a33c8c8a890d2dc4a982db292da9e029b70042",
+      "bytes": 1559524
+    },
+    "screenshots/horizontal-overview-ipad-final.png": {
+      "sha256": "6e0536db2163214830159a4b73d2f47c57e0c86fa6f15f3e62045fde72f9eca4",
+      "bytes": 767383
+    },
+    "screenshots/sea-entry-phone-final.png": {
+      "sha256": "12f3be0d3dedee69ce83dc772ff8d3b1dca6776a293c3c5633227f956a053512",
+      "bytes": 365486
+    },
+    "screenshots/tree-near-final.png": {
+      "sha256": "b7b156a11f4fa0bc529c6fc8547eca53e1938bc1e6dbcb75acae3070ea051c17",
+      "bytes": 1431290
+    },
+    "screenshots/wisdom-near-final.png": {
+      "sha256": "3771d15b6975fd34e527cd2d58de4efc7c5a0d87eb7693b711cf2576558466c4",
+      "bytes": 1452362
+    },
+    "validation/art-source-freeze.json": {
+      "sha256": "9e3d519d8b44126367e10ab7e8c9b8b2ee0827b6523d2fb158df129c23b1749d",
+      "bytes": 5693
+    },
+    "validation/artwork-summary.md": {
+      "sha256": "c90c61120c7fec973a61d7e7f3976ca35c9beef3fed62a9d2c19501cebbbed81",
+      "bytes": 3047
+    },
+    "validation/boat-model-cpu.json": {
+      "sha256": "f958481a6d169992fdffe656fbd28e22d16dfaa89be573989f3754bc1b840ce8",
+      "bytes": 4096
+    },
+    "validation/combined-final.json": {
+      "sha256": "781bed0c79fd1030c757f31e71a332ed2562acc48010e83572319de0cc0b206b",
+      "bytes": 11769
+    },
+    "validation/compatibility-audit.json": {
+      "sha256": "f4e082a84d306aaca36131780652693218a2f33e21422260e3382113b84e8b74",
+      "bytes": 8713
+    },
+    "validation/compatibility-audit.md": {
+      "sha256": "b1d4b76922e84351e636832ec763e744b9130d307588e2073b14dbd00f8ab569",
+      "bytes": 3865
+    },
+    "validation/cross-region-cost.json": {
+      "sha256": "4b45f0899cc48a1180905201515804f10a9348f7b4b46124228b193f0646be45",
+      "bytes": 5135
+    },
+    "validation/final-evidence-manifest.json": {
+      "sha256": "de72cceee18e6900d07892df8301d103f8b6eb0b91c1df1a53477c75179dde52",
+      "bytes": 1663
+    },
+    "validation/final-source-checks.json": {
+      "sha256": "07176dfca5995de52b681132fe3b924811ff7f6e77d5f3803883875c6457b6f0",
+      "bytes": 8096
+    },
+    "validation/findings.json": {
+      "sha256": "0125778e53df3a036deaa93009ff27bdc7706ffe624a61bb393ec4d1add8f53e",
+      "bytes": 5835
+    },
+    "validation/functional-browser-initial-snapshot.json": {
+      "sha256": "af87059bd4fd71ae9541c617cccf93c155b3f9b757abc5cfaad3b7dad0db1810",
+      "bytes": 63603
+    },
+    "validation/functional-source-change-scope.json": {
+      "sha256": "4fe2af843e46800a87bfa4aaa16e9c9e45407f5cd0d51739af48887fc3aafb5c",
+      "bytes": 970
+    },
+    "validation/initial-alpha-loader-failure-report.json": {
+      "sha256": "fa0bbc5d0c8e0704ed64b94b3f0ba9b3cc1150bc37545c697777b14e9e97a3e4",
+      "bytes": 5933
+    },
+    "validation/initial-direction-oracle-report.json": {
+      "sha256": "615eb1d63f69f3e7915790a8842d863f081b079678a3ec45cb3f1efc5214f303",
+      "bytes": 182641
+    },
+    "validation/peninsula-cpu.json": {
+      "sha256": "966f713b08cb0adff3cb344f0dec6540c6185694c936613faa4d6e390f7de457",
+      "bytes": 31545
+    },
+    "validation/portable-cpu.json": {
+      "sha256": "69245a8c093075b19b0cf3d547e2b1e41a8d1dddfdbd948116f8eca0043ecc2f",
+      "bytes": 48023
+    },
+    "validation/qa-final.md": {
+      "sha256": "0cbfb379d6773bab3b60b9bcccbe4695c8d3bc9aa4936f9748420ed364c2a33d",
+      "bytes": 3385
+    },
+    "validation/residual-retouch.json": {
+      "sha256": "c5fbb900d24690898184913ca416d217f63e44c47bdfe5981bc10606c5d627a4",
+      "bytes": 18206
+    },
+    "validation/visual-browser-scoped.json": {
+      "sha256": "d6c04a88507ef36c2a7972186d09acfde66b52c316c9b7a0024626074419d34c",
+      "bytes": 60149
+    },
+    "validation/wisdom-final.json": {
+      "sha256": "c68156691326ad823a6d5efbd0253461e2eaa07070f62b49e2fdf8ca4d0b371f",
+      "bytes": 10588
+    }
+  },
+  "scope": "Final review package; manifest excludes itself, original reports retain their initial snapshot results."
+}

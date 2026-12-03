@@ -1,10 +1,10 @@
-import {startRegionScene} from '../region-scene.js?v=northern-sea-1';
-import {regionPortals,resolveRegionArrival,resolveRegionAutoDestination,rememberRegionVisit,REGION_WORLD_URL} from '../regions.js?v=northern-sea-1';
+import {startRegionScene} from '../region-scene.js?v=northern-sea-row-2';
+import {regionPortals,resolveRegionArrival,resolveRegionAutoDestination,rememberRegionVisit,REGION_WORLD_URL} from '../regions.js?v=northern-sea-row-2';
 import {FJORD_LANDMARKS,selectFjordEntry} from './routes.js?v=peninsula-journey-1';
-import {FJORD_SCENE,createFjordTerrain} from './terrain.js?v=northern-sea-1';
+import {FJORD_SCENE,createFjordTerrain} from './terrain.js?v=northern-sea-row-2';
 import {FJORD_OCCLUDERS,occluderClipPath} from './occlusion.js?v=peninsula-journey-1';
 import {resolveFjordTravel} from './travel.js?v=peninsula-journey-1';
-import {chooseFjordFerryDestination} from './ferry-destinations.js?v=northern-sea-1';
+import {chooseFjordFerryDestination} from './ferry-destinations.js?v=northern-sea-row-2';
 
 startRegionScene({
  regionId:'fjord',title:'淨信峽灣',version:'peninsula-journey-1',apiName:'SutraZenFjord',stateAttribute:'fjordState',

@@ -1,0 +1,118 @@
+{
+  "updatedUtc": "2026-12-03T05:48:27.158018+00:00",
+  "result": "Runtime frozen after final energy/wisdom neighbouring-crown cleanup. Art owner fresh two-case capture and visual inspection passed; independent QA targeted follow-up pending.",
+  "files": {
+    "game25D/northsea/chart-art.js": {
+      "sha256": "08d77f0aafa6897ced90d7dd89c901b0326815e902acd3f5cc2300f6eb57aaf7",
+      "bytes": 13671
+    },
+    "game25D/northsea/chart-art.css": {
+      "sha256": "af90a26d63a046a7e8566a073313d1a99f2cacc284485e74a6e8b05f2bce80c0",
+      "bytes": 1227
+    },
+    "game25D/northsea/assets/ocean-water-tile.png": {
+      "sha256": "30ac43b0dff2e7c9c1ec419f140ae005bdfbd834261a750f4d8130db8db627b9",
+      "bytes": 2072585
+    },
+    "game25D/northsea/assets/ocean-water-tile.prompt.txt": {
+      "sha256": "42a121537857fde5473347b67e906c6635fdfca307b299a93aee94d2cf1e6fbd",
+      "bytes": 1224
+    },
+    "game25D/northsea/assets/ocean-water-tile.provenance.json": {
+      "sha256": "ef9f462a8e9ac7510df1fcadff44860d073dd0c2cf5b61e68c4290082c5a1508",
+      "bytes": 851
+    },
+    "game25D/northsea/assets/northern-coast-tile.png": {
+      "sha256": "f2f9aed5f9a4ce4a46c82881bbb11423ea54398458dda21a97dd70fbe240d1e4",
+      "bytes": 1697670
+    },
+    "game25D/northsea/assets/northern-coast-tile.prompt.txt": {
+      "sha256": "15c25e28dc10a281e429902ded007eab27c4dd8d40788d444139a184009ab227",
+      "bytes": 1392
+    },
+    "game25D/northsea/assets/northern-coast-tile.provenance.json": {
+      "sha256": "2e491b316552a6b085c1e2ef42a5c50e8ce0ad2b2e05069e1ad464abf5feb502",
+      "bytes": 774
+    },
+    "game25D/northsea/assets/northern-peaks-cutout.png": {
+      "sha256": "e5475d489b2123bcc9b830a3c07947acdd9fd3f11112ec9b55b022415f83b204",
+      "bytes": 995042
+    },
+    "game25D/northsea/assets/northern-peaks-cutout.prompt.txt": {
+      "sha256": "8e913751ca095a06d3d302478269598789731b90e83a89732e72d1c92ed6771a",
+      "bytes": 1750
+    },
+    "game25D/northsea/assets/northern-peaks-cutout.provenance.json": {
+      "sha256": "f202f2f8c2e576a4bc4bae321b3ed7c736c10ade9ea12d0514a9621acb538236",
+      "bytes": 1928
+    }
+  },
+  "assetGroups": [
+    "ocean-water-tile",
+    "northern-coast-tile",
+    "northern-peaks-cutout"
+  ],
+  "alphaCorrection": "Mask a child, then filter its enclosing group; final old-boat/ice exclusions run after filters. Nine native-pixel island water halo has crisp original landmass/object inner masks.",
+  "faithWhiteFragmentSource": "Original source x306..338/y302..312 contains white ice/waves; gold stupa tip begins x319..320/y322. Final exclusion x302..343/y296..316 preserves tip.",
+  "snowModule": "Native imagegen transparent extraction1671x941, runtime uniformScale1 and registration0,0, original camp and dock template best translations0,0. Four horizontal source windows reflow natural alpha; no polygon through mountain faces.",
+  "reports": [
+    "layout-validation.json",
+    "static-browser.json",
+    "game-targeted/report.json"
+  ],
+  "limitations": "Actual game-targeted report pass indicates capture/no JS/HTTP errors only. Parent was explicitly told concentration screenshot is not visual pass.",
+  "maskCompatibilityFix": {
+    "diagnostic": "Independent SVG alpha raster was correct, but filtered SVG masks miscomposed under the wide transformed game scene. Replacing only the mask with a PNG alpha while retaining world transform/RGB/foreground resolved the actual tree image.",
+    "implementation": "prepareArtwork decodes5vector SVG alpha images into detached source-sized2D canvases, serializes PNG alpha caches, awaits PNG decode, then mounts both charts using the same5PNG URIs.",
+    "nativeAlphaSize": [
+      1672,
+      941
+    ],
+    "originalRGBDrawnIntoCanvas": false,
+    "canvasAppended": false,
+    "extraRenderer": false,
+    "extraRAF": false,
+    "cacheDataURLsInInspect": false,
+    "canvasBackingReleasedAfterSerialization": true,
+    "inspectField": "originalArtworkNotResampled / prepared-png-alpha / alphaMaskRender metadata"
+  },
+  "actualGameTargetedReportStatus": "Own original tree capture exposed transformed-SVG defect; QA confirmed PNG-only fix and14targeted checks passed after root URI adapter repair. Two final overlapping-source leaf residuals were then removed and independently freshly captured by art owner; QA will repeat only those2targeted scenes.",
+  "loaderAdapterFix": {
+    "finding": "Initial formal cold start exposed that Image.src received CSS url(\"data...\") instead of the raw SVG data URI.",
+    "fixedBy": "root",
+    "fix": "Preserve maskURL CSS format, unwrap cssMask.slice(5,-2) only for decodeImage during prepareAlphaMasks.",
+    "rootFixSHA256BeforeResidualCleanup": "7de9980efd0a07522158a4eb5ab0889d0928c2d5d7bb4d67a374a369c2130a15",
+    "initialColdFailurePreservedByQA": true,
+    "currentSourceRetainsFix": true
+  },
+  "residualCleanup": {
+    "scope": [
+      "energy",
+      "wisdom"
+    ],
+    "source": "Overlapping original concentration crown edge in the two source-water halos",
+    "energyApproxSourceBounds": [
+      947,
+      530,
+      1070,
+      560
+    ],
+    "wisdomApproxSourceBounds": [
+      1180,
+      535,
+      1210,
+      555
+    ],
+    "method": "Only those two final clean-alpha masks exclude the known native crown contour, with2.5native-pixel edge blending. Original RGB, terrain, boat, other3islands and snow module unchanged.",
+    "freshLocalGameCases": 2,
+    "captureSourceStable": true,
+    "visualInspected": true,
+    "pageErrors": 0,
+    "httpErrors": 0,
+    "report": "game-residual-cleanup/report.json",
+    "screenshots": [
+      "game-residual-cleanup/land-energy.png",
+      "game-residual-cleanup/land-wisdom.png"
+    ]
+  }
+}

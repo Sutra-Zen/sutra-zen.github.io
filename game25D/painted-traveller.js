@@ -92,7 +92,7 @@ export function createPaintedTraveller(THREE,{
   host,projection=createPaintedProjection(),heightAt=()=>0,phone=false,
   canvasSize={width:320,height:320},pixelRatio=globalThis.devicePixelRatio||1,
   maxPixelRatio=3,initialPosition={x:0,z:0},initialYaw=.22,
-  sunDirection={x:-4,y:16,z:6},shadowOpacity=.24,shadowSoftness=2.4,
+  sunDirection={x:-4,y:16,z:6},shadowOpacity=.24,shadowSoftness=2.4,createAttachment=null,
 }={}){
   if(!THREE||!host?.append)throw Error('Painted traveller requires Three.js and a canvas host.');
   const width=Math.max(128,Math.round(finite(canvasSize.width,320))),height=Math.max(128,Math.round(finite(canvasSize.height,320))),ppu=projection.pixelsPerWorldUnit;
@@ -119,6 +119,7 @@ export function createPaintedTraveller(THREE,{
   receiver.material.uniforms.opacity.value=opacity;receiver.material.uniforms.texel.value.multiplyScalar(softness);
   receiver.geometry=new THREE.PlaneGeometry(6,6,phone?16:24,phone?16:24);oldGeometry.dispose();
   const receiverPosition=receiver.geometry.getAttribute('position'),receiverBase=receiverPosition.array.slice();
+  const attachment=typeof createAttachment==='function'?createAttachment({THREE,scene,kitten,receiver,phone}):null;
   const previous=new THREE.Vector3(),cameraAim=new THREE.Vector3(),projectedOrigin=new THREE.Vector3(),localPoint=new THREE.Vector3();
   let disposed=false,dirty=true,active=false,frames=0,lastDraw=-Infinity,lastNow=0,lastDistance=0,lastFootError=0,currentYaw=initialYaw,currentRatio=clamp(pixelRatio,1,maxPixelRatio),displayScale=1;
 
@@ -152,9 +153,10 @@ export function createPaintedTraveller(THREE,{
     lastDistance=teleport?0:Math.max(0,finite(distance,actualXZ));
     active=Boolean(!teleport&&(moving===undefined?lastDistance>1e-8:moving)&&lastDistance>1e-8);
     const gaitChanged=gait.update({distance:lastDistance,moving:active,dt:seconds});contacts.update(gait.inspect());
+    const attachmentChanged=attachment?.update?.({position:kitten.position,yaw:kitten.rotation.y,targetYaw:desiredYaw,actualDistance:actualXZ,distance:lastDistance,moving:active,dt:seconds,now,teleport})===true;
     const translated=previous.distanceToSquared(kitten.position)>1e-14,turned=Math.abs(kitten.rotation.y-previousYaw)>1e-10;
     if(Number.isFinite(nextScale)&&nextScale>0)setDisplayScale(nextScale);
-    fitCamera();lastNow=now;dirty=dirty||translated||turned||gaitChanged||teleport;
+    fitCamera();lastNow=now;dirty=dirty||translated||turned||gaitChanged||attachmentChanged||teleport;
     // Check the composed DOM+canvas projection against the same map projection.
     localPoint.copy(kitten.position).project(camera);const map=getProjectedFoot();
     const composed={x:map.x+parseFloat(element.style.left)+(localPoint.x*.5+.5)*width,y:map.y+parseFloat(element.style.top)+(1-(localPoint.y*.5+.5))*height};
@@ -167,7 +169,8 @@ export function createPaintedTraveller(THREE,{
   }
   function render(now=lastNow){
     if(disposed||(!dirty&&now-lastDraw<250))return false;
-    shadow.tick(now,active||dirty);fitReceiver();renderer.render(scene,camera);frames++;lastDraw=now;dirty=false;return true;
+    if(attachment?.usesGroundShadow?.()!==false){shadow.tick(now,active||dirty);fitReceiver();}else receiver.visible=false;
+    attachment?.beforeRender?.({now});renderer.render(scene,camera);frames++;lastDraw=now;dirty=false;return true;
   }
   function reset(position=initialPosition){return update({position,teleport:true,dt:0,now:lastNow});}
   function inspect(){return {kind:'approved single 3D traveller projected over painted terrain',position:kitten.position.toArray(),yaw:kitten.rotation.y,
@@ -175,12 +178,12 @@ export function createPaintedTraveller(THREE,{
     camera:{fixed:true,position:camera.position.toArray(),quaternion:camera.quaternion.toArray(),frustum:[camera.left,camera.right,camera.top,camera.bottom]},
     canvas:{width,height,pixelRatio:currentRatio,displayScale,offset:{x:parseFloat(element.style.left),y:parseFloat(element.style.top)}},
     composedRootProjectionError:lastFootError,gait:gait.inspect(),terrainContacts:contacts.inspect(),shadow:{...shadow.inspect(),terrainReceiver:true,vertices:receiverPosition.count,opacity,softness,sunDirection:sun.position.toArray()},
-    art:artInfo,render:{frames,drawCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles},distance:lastDistance,moving:active,disposed};}
+    art:artInfo,...(attachment?{attachment:attachment.inspect?.()??null}:{}),render:{frames,drawCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles},distance:lastDistance,moving:active,disposed};}
   function dispose(){
     if(disposed)return;disposed=true;
     const geometries=new Set(),materialSet=new Set(),textures=new Set();
     scene.traverse(node=>{if(node.geometry)geometries.add(node.geometry);for(const material of [].concat(node.material||[])){materialSet.add(material);for(const value of Object.values(material))if(value?.isTexture)textures.add(value);}});
-    textures.add(receiver.material.uniforms.silhouette.value);for(const geometry of geometries)geometry.dispose();for(const material of materialSet)material.dispose();for(const texture of textures)texture.dispose();renderer.dispose();renderer.forceContextLoss();element.remove();
+    textures.add(receiver.material.uniforms.silhouette.value);for(const geometry of geometries)geometry.dispose();for(const material of materialSet)material.dispose();for(const texture of textures)texture.dispose();attachment?.dispose?.();renderer.dispose();renderer.forceContextLoss();element.remove();
   }
   update({position:initialPosition,teleport:true,dt:0,now:0});
   return {element,update,render,reset,getProjectedFoot,setDisplayScale,inspect,dispose};

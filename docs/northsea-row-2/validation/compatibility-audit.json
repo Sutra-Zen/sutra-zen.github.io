@@ -1,0 +1,222 @@
+{
+  "result": "pass",
+  "baselineCommit": "2d812e7709ac055705be1a7a81ec2a77d0622166",
+  "scope": "Read-only compatibility/source audit, plus pure yaw-helper CPU cases. No browser/GPU, no geometry all-pairs, no user-state writes or publication.",
+  "tests": [
+    {
+      "name": "protected-game-guides-readers-and-pwa-tracked-sources-unchanged",
+      "result": "pass",
+      "details": {
+        "pathspecs": [
+          "game",
+          "game3D",
+          "play",
+          "scripture-bilingual",
+          "four-truths",
+          "five-aggregates",
+          "six-senses",
+          "twelve-links",
+          "eightfold-path",
+          "four-fruits-ten-fetters",
+          "four-purities-six-recollections",
+          "mindfulness",
+          "right-effort",
+          "anapana",
+          "iddhipada",
+          "four-jhanas",
+          "five-roots-powers",
+          "seven-factors",
+          "reader-layout.js",
+          "reader-controls.css",
+          "index.html",
+          "shelf.css",
+          ":(glob)**/book/**"
+        ],
+        "trackedDiff": [],
+        "untrackedAdditions": []
+      }
+    },
+    {
+      "name": "original-yaw-helper-byte-identical-and-version1-layout-marker-compatible",
+      "result": "pass",
+      "details": [
+        {
+          "id": "new-marked-v1",
+          "actual": 0.7,
+          "expected": 0.7
+        },
+        {
+          "id": "old-v1",
+          "actual": 0.7,
+          "expected": 0.7
+        },
+        {
+          "id": "wrapped-v1",
+          "actual": -3.141592653589793,
+          "expected": -3.141592653589793
+        },
+        {
+          "id": "wrong-version",
+          "actual": 0.22,
+          "expected": 0.22
+        },
+        {
+          "id": "nan",
+          "actual": 0.22,
+          "expected": 0.22
+        },
+        {
+          "id": "infinite",
+          "actual": 0.22,
+          "expected": 0.22
+        },
+        {
+          "id": "missing",
+          "actual": 0.22,
+          "expected": 0.22
+        },
+        {
+          "id": "null",
+          "actual": 0.22,
+          "expected": 0.22
+        }
+      ]
+    },
+    {
+      "name": "without-optional-attachment-scaffolding-shared-traveller-source-is-baseline",
+      "result": "pass",
+      "details": {
+        "method": "Remove only opt-in hook parameter/creation/update/inspection/disposal and restore the no-hook branch; remaining source is exactly baseline.",
+        "noHookBranch": "attachment null -> shadow branch is true; optional callbacks are absent; attachmentChanged=false."
+      }
+    },
+    {
+      "name": "one-renderer-no-new-raf-no-northsea-sprite",
+      "result": "pass",
+      "details": {
+        "sharedRendererCreations": 1,
+        "northseaRendererCreations": 0,
+        "northseaAnimationLoops": 0,
+        "passenger": "Original kitten cloned with shared geometry/materials; root boat has real +Z bow/Y yaw."
+      }
+    },
+    {
+      "name": "layout-extension-is-opt-in-and-keeps-original-position-key-and-version1",
+      "result": "pass",
+      "details": {
+        "version": 1,
+        "key": "sutrazen.play.northsea-position.v1",
+        "northOnlyMarker": "northern-sea-row-2",
+        "ordinaryControllersWithoutOptIn": [
+          "game25D/wisdom/wisdom.js",
+          "game25D/bamboo/bamboo.js",
+          "game25D/effort/effort.js",
+          "game25D/sandsea/sandsea.js",
+          "game25D/fjord/fjord.js",
+          "game25D/peninsula/peninsula.js"
+        ],
+        "unknownLayoutMigration": "Rejected by pure migrate helper; controller falls back to safe new entry."
+      }
+    },
+    {
+      "name": "singleton-import-url-identities-preserved",
+      "result": "pass",
+      "details": [
+        {
+          "path": "game25D/region-scene.js",
+          "imports": [
+            "../play/game-shell.js?v=painted-world-game-1",
+            "../play/map-mode.js?v=painted-world-game-1",
+            "../game3D/journey.js?v=painted-world-game-1",
+            "../play/opening/data.js?v=joy-walk-game-1",
+            "../play/story/store.js?v=joy-walk-game-1",
+            "./world/progression.js?v=painted-world-1"
+          ]
+        },
+        {
+          "path": "game25D/painted-traveller.js",
+          "imports": [
+            "../game3D/kitten.js?v=dot-eyes-1",
+            "../game3D/art-study/characters.js?v=joy-walk-world-1",
+            "../game3D/art-study/materials.js?v=joy-walk-world-1",
+            "../game3D/art-study/actor-shadow.js?v=joy-walk-world-1",
+            "../game3D/walk-cycle.js?v=joy-walk-world-1"
+          ]
+        },
+        {
+          "path": "game25D/world/world.js",
+          "imports": [
+            "../../play/game-shell.js?v=painted-world-game-1",
+            "../../play/map-mode.js?v=painted-world-game-1",
+            "../../game3D/journey.js?v=painted-world-game-1",
+            "../../play/opening/data.js?v=joy-walk-game-1",
+            "../../play/story/store.js?v=joy-walk-game-1",
+            "./progression.js?v=painted-world-1"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ordinary-region-config-diffs-are-cache-cohort-only",
+      "result": "pass",
+      "details": {
+        "controllers": [
+          "game25D/wisdom/wisdom.js",
+          "game25D/bamboo/bamboo.js",
+          "game25D/effort/effort.js",
+          "game25D/sandsea/sandsea.js",
+          "game25D/fjord/fjord.js",
+          "game25D/peninsula/peninsula.js"
+        ],
+        "onlyChangedText": "northern-sea-1 -> northern-sea-row-2"
+      }
+    },
+    {
+      "name": "optional-art-hooks-have-original-image-size-default-and-error-cleanup",
+      "result": "pass",
+      "details": {
+        "defaultImageSize": "Original artwork dimensions when assetNativeSize absent",
+        "prepare": "Only when config function supplied; original mandatory-story checks remain immediately after await",
+        "cleanup": "New artwork dispose is added to existing scene failure cleanup."
+      }
+    }
+  ],
+  "findings": [
+    {
+      "id": "overview-marker-overlap-and-left-label-clipping",
+      "reportedBy": "main QA/root",
+      "status": "resolved-source-scope-verified",
+      "fix": "Add destination metadata; hide only redundant North Sea faculties_overview overview mark; translate only the North Sea fjord overview mark to the right.",
+      "browserValidation": "Targeted main-QA verification pending at this narrow source review; no browser pass claimed here."
+    }
+  ],
+  "sourceSHA256": {
+    "game25D/painted-traveller.js": "af91d9f9eb40acc2b13cba770679fd623d3a5c3cfb7ca25de66c081f141d0cee",
+    "game25D/region-scene.js": "f0ac73cad02002c5c8c3b9071a29ed959d17be54a936ac837c5048c89f9a32de",
+    "game25D/northsea/traveller.js": "bc8ff9380dfd8332c10dc01cf4394dbd583be4d94e1fa8769f2a23c64faa2970",
+    "game25D/northsea/boat-model.js": "557b677044e4c8e739d194739f428887b2be1d6f108252ec853dbbb64257958c",
+    "game25D/northsea/position-migration.js": "0105471a24acaf746debc4cf13e7fe94f86763dba0521ac23b4a505e0091174b",
+    "game25D/northsea/northsea.js": "2715f76be741bcec7ab1b340ebb725374164c53fcea400947901b8a54ff5fe60",
+    "game25D/regions.js": "65f98ef25dd708e39e66547be36be9607479f5f016e4123116f1370e781e1b1a",
+    "game25D/region-fast-travel.js": "82d5b1e8864cc57e214cfe22105c55dc1c359e6fd21b8f7f34de465b8480d2b6",
+    "game25D/arrival-facing.js": "56ae975e22dade23288718c7abd21184bd2c3950e9cbb3799c3fb3bc4f4e2c6b",
+    "game25D/northsea/northsea.css": "4b8209854eb31941dc9699158185bded89fc75e82a2c5a3001a5b2d46d19095e"
+  },
+  "sourceStable": true,
+  "completedAt": "2026-12-03T05:06:16.684232+00:00",
+  "postFreezeOverviewRevision": {
+    "completedAt": "2026-12-03T05:06:16.684232+00:00",
+    "scope": "Only the stated post-audit overview metadata/CSS change plus cheap protected-source/syntax guards; did not rerun prior renderer/geometry/book tests.",
+    "previousSharedSHA256": "3f65d37f2965f2884212ac81e016a6cfd04feb4eb7e695b4080e292438c18ee6",
+    "currentSharedSHA256": "f0ac73cad02002c5c8c3b9071a29ed959d17be54a936ac837c5048c89f9a32de",
+    "onlySharedDifferenceProvedBy": "Removing the single exact b.dataset.destination=m.id; statement reconstructs the previous audited shared SHA256.",
+    "cssRules": [
+      ".northsea-chart-host #map-marks [data-destination=\"faculties_overview\"]{display:none}",
+      ".northsea-chart-host #map-marks [data-destination=\"fjord\"]{transform:translate(0,-100%)}"
+    ],
+    "protectedSourceGuard": "pass",
+    "sharedSyntax": "pass",
+    "dropdownLogic": "Unchanged in the byte-reconstructed shared source; the added dataset only labels map buttons, not option creation. Actual 8 options/visual placement verified by main QA separately.",
+    "priorSnapshot": "compatibility-audit-before-overview-change.json"
+  }
+}

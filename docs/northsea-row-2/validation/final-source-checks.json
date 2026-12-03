@@ -1,0 +1,166 @@
+{
+  "result": "pass",
+  "baselineCommit": "2d812e7709ac055705be1a7a81ec2a77d0622166",
+  "checks": [
+    {
+      "command": [
+        "python3",
+        "-B",
+        "scripts/build-seo.py",
+        "--check"
+      ],
+      "exitCode": 0,
+      "stdout": "2026-11-21-r2: 15 page heads / 15 sitemap URLs / robots / original Google file: OK\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exitCode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--exit-code",
+        "2d812e7709ac055705be1a7a81ec2a77d0622166",
+        "--",
+        "game",
+        "game3D",
+        "play",
+        "reader-layout.js",
+        "reader-controls.css",
+        "scripture-bilingual",
+        "four-truths",
+        "index.html",
+        "shelf.css",
+        "googlee0c995331ec518ae.html",
+        ":(glob)**/book/**",
+        "five-aggregates/index.html",
+        "six-senses/index.html",
+        "twelve-links/index.html",
+        "eightfold-path/index.html",
+        "four-fruits-ten-fetters/index.html",
+        "four-purities-six-recollections/index.html",
+        "mindfulness/index.html",
+        "right-effort/index.html",
+        "anapana/index.html",
+        "iddhipada/index.html",
+        "four-jhanas/index.html",
+        "five-roots-powers/index.html",
+        "seven-factors/index.html"
+      ],
+      "exitCode": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "javascriptSyntax": [
+    "game25D/bamboo/bamboo.js",
+    "game25D/effort/effort.js",
+    "game25D/fjord/fjord.js",
+    "game25D/northsea/boat-model.js",
+    "game25D/northsea/chart-art.js",
+    "game25D/northsea/geography.js",
+    "game25D/northsea/layout.js",
+    "game25D/northsea/northsea.js",
+    "game25D/northsea/occlusion.js",
+    "game25D/northsea/position-migration.js",
+    "game25D/northsea/routes.js",
+    "game25D/northsea/terrain.js",
+    "game25D/northsea/traveller.js",
+    "game25D/northsea/water-layout.js",
+    "game25D/painted-traveller.js",
+    "game25D/peninsula/peninsula.js",
+    "game25D/region-fast-travel.js",
+    "game25D/region-scene.js",
+    "game25D/regions.js",
+    "game25D/sandsea/sandsea.js",
+    "game25D/water-shimmer.js",
+    "game25D/wisdom/wisdom.js",
+    "game25D/world/world.js",
+    "scripts/check-game25d-northsea.mjs"
+  ],
+  "nativeAssets": [
+    {
+      "path": "game25D/northsea/assets/ocean-water-tile.png",
+      "nativeSize": [
+        1254,
+        1254
+      ],
+      "sha256": "30ac43b0dff2e7c9c1ec419f140ae005bdfbd834261a750f4d8130db8db627b9",
+      "bytes": 2072585
+    },
+    {
+      "path": "game25D/northsea/assets/northern-coast-tile.png",
+      "nativeSize": [
+        2172,
+        724
+      ],
+      "sha256": "f2f9aed5f9a4ce4a46c82881bbb11423ea54398458dda21a97dd70fbe240d1e4",
+      "bytes": 1697670
+    },
+    {
+      "path": "game25D/northsea/assets/northern-peaks-cutout.png",
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "sha256": "e5475d489b2123bcc9b830a3c07947acdd9fd3f11112ec9b55b022415f83b204",
+      "bytes": 995042
+    }
+  ],
+  "originalNorthseaArtworkUnchanged": true,
+  "sourceSHA256": {
+    "game25D/bamboo/bamboo.js": "1d872297f6e21e5ce71a1c7a769a95ee740fa21e3303ca9bc8a5982caae12f36",
+    "game25D/bamboo/index.html": "3d7b13014ef8f428ed5b4c74f2929eaffdf4b80d63fd2a1308943bc6653ba807",
+    "game25D/effort/effort.js": "2389ca700005ba92f5e4d40ba37f490f974dbef01f6d5abe2cbaca5976554eb3",
+    "game25D/effort/index.html": "139b553f6bed8fae5ef7fc6b82725d0fc6ff23e7aec1e0dbc92d930ef6f64041",
+    "game25D/fjord/fjord.js": "cb54997490cfa68843711a8784423a6d2fcff3efa595409f3ff03ea6df7b3140",
+    "game25D/fjord/index.html": "ed79ce7a8a09fdc11e8ff36df0dad1f371a9c2a7074ecf4c45de307d7dc7b265",
+    "game25D/northsea/README.md": "e1b7b9bfb7555cf47c4324a17145dfc53bccbd50f679ffd865f2463fd3e0f8da",
+    "game25D/northsea/assets/northern-coast-tile.png": "f2f9aed5f9a4ce4a46c82881bbb11423ea54398458dda21a97dd70fbe240d1e4",
+    "game25D/northsea/assets/northern-coast-tile.prompt.txt": "15c25e28dc10a281e429902ded007eab27c4dd8d40788d444139a184009ab227",
+    "game25D/northsea/assets/northern-coast-tile.provenance.json": "2e491b316552a6b085c1e2ef42a5c50e8ce0ad2b2e05069e1ad464abf5feb502",
+    "game25D/northsea/assets/northern-peaks-cutout.png": "e5475d489b2123bcc9b830a3c07947acdd9fd3f11112ec9b55b022415f83b204",
+    "game25D/northsea/assets/northern-peaks-cutout.prompt.txt": "8e913751ca095a06d3d302478269598789731b90e83a89732e72d1c92ed6771a",
+    "game25D/northsea/assets/northern-peaks-cutout.provenance.json": "f202f2f8c2e576a4bc4bae321b3ed7c736c10ade9ea12d0514a9621acb538236",
+    "game25D/northsea/assets/ocean-water-tile.png": "30ac43b0dff2e7c9c1ec419f140ae005bdfbd834261a750f4d8130db8db627b9",
+    "game25D/northsea/assets/ocean-water-tile.prompt.txt": "42a121537857fde5473347b67e906c6635fdfca307b299a93aee94d2cf1e6fbd",
+    "game25D/northsea/assets/ocean-water-tile.provenance.json": "ef9f462a8e9ac7510df1fcadff44860d073dd0c2cf5b61e68c4290082c5a1508",
+    "game25D/northsea/boat-model.js": "557b677044e4c8e739d194739f428887b2be1d6f108252ec853dbbb64257958c",
+    "game25D/northsea/chart-art.css": "af90a26d63a046a7e8566a073313d1a99f2cacc284485e74a6e8b05f2bce80c0",
+    "game25D/northsea/chart-art.js": "637d8466f95dc2db7958000a857cf485994c647225de93ab3bd7f45d7810e079",
+    "game25D/northsea/geography.js": "7f43bf42348d536fc0541f6fa37a489ed9876d25b825ef41d59407cc2c918638",
+    "game25D/northsea/index.html": "ca961256f6f4e45c2803a91c6ed365181a8fd1e9c45a70ae4ffe46e0be157033",
+    "game25D/northsea/layout.js": "5ac43a658e32ac3740f52c77aeb77586672a9bddffe7c4689b5ee7d167ce1d34",
+    "game25D/northsea/northsea.css": "4b8209854eb31941dc9699158185bded89fc75e82a2c5a3001a5b2d46d19095e",
+    "game25D/northsea/northsea.js": "2715f76be741bcec7ab1b340ebb725374164c53fcea400947901b8a54ff5fe60",
+    "game25D/northsea/occlusion.js": "d316d14af2cf0df186d5f323b8d1a6556e4ec214187d1ba505402b40183e6509",
+    "game25D/northsea/position-migration.js": "0105471a24acaf746debc4cf13e7fe94f86763dba0521ac23b4a505e0091174b",
+    "game25D/northsea/routes.js": "903433d81027b5981db9a602c765d36880771709b4e6d398dd2e26c07bd510e7",
+    "game25D/northsea/terrain.js": "86a1e379aa2715e3e5629caa9f9abcd3fe85b5522c343d381b7022b725e6c2dc",
+    "game25D/northsea/traveller.js": "bc8ff9380dfd8332c10dc01cf4394dbd583be4d94e1fa8769f2a23c64faa2970",
+    "game25D/northsea/water-layout.js": "7e963fdef722de3e487c4284275f15e3aafd35083e5a42e38ef7afd7f72dc695",
+    "game25D/painted-traveller.js": "af91d9f9eb40acc2b13cba770679fd623d3a5c3cfb7ca25de66c081f141d0cee",
+    "game25D/peninsula/index.html": "79dc7027b6b8c5f0fe243510525e4a7ee095fbb556418cde80bbd71ab9411f25",
+    "game25D/peninsula/peninsula.js": "d8fb16bf67d71845055069cee50c2a92264b6b2352c5746612b16f7906133594",
+    "game25D/region-fast-travel.js": "82d5b1e8864cc57e214cfe22105c55dc1c359e6fd21b8f7f34de465b8480d2b6",
+    "game25D/region-scene.js": "f0ac73cad02002c5c8c3b9071a29ed959d17be54a936ac837c5048c89f9a32de",
+    "game25D/regions.js": "65f98ef25dd708e39e66547be36be9607479f5f016e4123116f1370e781e1b1a",
+    "game25D/sandsea/index.html": "7f579a8a5905ca285b7a06e82b5135372a0506f99ed2480c049c139327481622",
+    "game25D/sandsea/sandsea.js": "295627766528622de5dcbcf655f0d989642d7a1785f2f1f0a0a10fb1554e1c89",
+    "game25D/water-shimmer.js": "4101440bb1bfcd3415bc3fe691e0ac8bb5dc4e74fd9d519ce9668c6a19c178e9",
+    "game25D/wisdom/index.html": "723b61a0dd8a0316ce60a594d18af02ad944ccd96ffbca87faf48f6b6677394f",
+    "game25D/wisdom/wisdom.js": "4aa0e0138a4dbae7df548a1ee296ffb5b27bd1f91c8c6cdedb9fc0fbeccbcf73",
+    "game25D/world/index.html": "35032c2ee2ba9a60afa71097b9e6331cd9ac7b9778a9428f547617e8796d80b2",
+    "game25D/world/world.js": "29a077f7c55b38dec9cf764158e9bcad088c6deca59cd33e01cd7490c0c5bb24",
+    "scripts/check-game25d-northsea.mjs": "79ac97ed8b108b552b6d42090ee76b2aa3592125a7e7f2d0ecde3be0b05a87b0"
+  },
+  "scope": "Final source/provenance/retention checks; functional, physical-path and visual checks are separately scoped in combined-final.json."
+}

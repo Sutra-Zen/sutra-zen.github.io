@@ -1,6 +1,10 @@
-import {NORTHSEA_SCENE} from './geography.js?v=northern-sea-1';
+import {NORTHSEA_SCENE} from './geography.js?v=northern-sea-row-2';
+import {NORTHSEA_CHART,northseaComponent} from './layout.js?v=northern-sea-row-2';
 const S=NORTHSEA_SCENE.sourceScale;
-const mask=(id,polygon,foot,height=0)=>({id,enabled:true,kind:'painted-landmark',polygon:polygon.map(([x,y])=>[x*S,y*S]),foot:{x:foot[0]*S,y:foot[1]*S},height:height*.5});
+const mask=(id,polygon,foot,height=0)=>{
+ const component=id.startsWith('faith')?'faith':id.startsWith('observation')?'mindfulness':'concentration',offset=northseaComponent(component).offset;
+ return{id,enabled:true,kind:'painted-landmark',polygon:polygon.map(([x,y])=>[(x+offset.x)*S,(y+offset.y)*S]),foot:{x:(foot[0]+offset.x)*S,y:(foot[1]+offset.y)*S},height:height*.5,artOffset:{x:offset.x*S,y:offset.y*S},artSize:{width:NORTHSEA_CHART.sourceArtworkWidth*S,height:NORTHSEA_CHART.sourceArtworkHeight*S}};
+};
 // Paths stop in front of these objects; masks also retain natural sea depth
 // when a boat passes behind a landmark's tall silhouette.
 export const NORTHSEA_OCCLUDERS=Object.freeze([

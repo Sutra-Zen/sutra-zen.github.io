@@ -1,3 +1,19 @@
+# 北境五島水平展開與真3D船轉向（2026-12-03）
+
+基準main `2d812e7709ac055705be1a7a81ec2a77d0622166`，分支 `fix/northsea-horizontal-islands-and-boat`。接續作者已授權上線的北境，依本輪反饋修正五島上下交錯／海圖過窄及船圖水平翻轉的問題。
+
+北海組圖改6000×1200、logical7500×1500；五座不同島形保留原圖內尺度，島岸bbox中心同Y600、X1100／2100／3100／4100／5100，與原canonical信念勤定慧五列共用仿射軸線，信對四不壞淨港。原島PNG保持，DOM分層只平移；新海水、低雪岸及透明北峰清稿由imagegen製作，native檔／prompt／來源保留，不宣稱單張6K或清稿像素不變。碼頭／讀點／碰撞／前景／水光全共用layout位移，原海陸讀本資格不變。
+
+船改有厚度的木船與原點眼貓乘客，共用原canvas／renderer；船首world+Z依實際XZ走向用小貓原最短角平滑轉向，不再flip圖片。停止保留yaw，無新RAF，海上跳過地面投影影子；6碼頭切回原貓與腳步，海16.8／陸5.6。非碼頭船體避岸2.15；定島完整濕碼頭通道保留接岸資格。
+
+原position key和version1保留，僅North加layoutVersion標誌。舊乾地依原surface平移且驗合法，舊海回新安全入口；已有tag不二次平移，yaw與原閱讀進度保留。shared traveller attachment、場景assetNativeSize／prepareArtwork與位置遷移都為可選接口，其他區保留原預設。全區圖去掉信島的重複總覽牌（選單仍可選），返港標籤往右展以免裁字。
+
+可重現CPU 9項含5島同排／正海距、34路326雙向邊、64逐步路徑、7舊乾點與舊海遷移、原資格和真3倍速度；原半島20項、船5項及共享兼容8項通過。功能browser47斷言涵蓋8向／圓盤、碼頭、兩書auto與原對話、位置、城池／書架及37港往返。 最後美術／總覽14項、殘片清理2項及慧島1項冷啟定向重測通過，來源hash穩定、零JS／HTTP錯，所有確定發現已解。源範圍與最終定向視覺／總覽檢查、初輪mask與方向oracle發現修正另記 [本輪紀錄](northsea-row-2/README.md)；不把初輪來源一致檢查失敗改寫為整輪同快照通過。
+
+原game／game3D／play、十四本／專頁與中英對照、音樂／PWA及原角色模型來源保持。局部cohort `northern-sea-row-2`；原store/story/audio/map-mode/kitten/gait等import身份維持。沿既有main/root managed Pages發布，exact merge SHA、Pages run與正常TLS正式檔案驗證另存發布PR及 `/workspace/artifacts/sutrazen-northsea-row2-release/release-proof.json`；本地Chromium手機／iPad與觸控模擬不等於實機Safari或PWA。
+
+---
+
 # 北境之海與其餘十三專頁中英對照（2026-12-03）
 
 基準main `40a17d053768e9676854d655a6ba35da860d97e3`；分支 `feat/northern-sea-and-bilingual-guides`。作者明確要求「可在遊戲裡面新增北境之海區域」及「在其他13個專頁也都上線現在討論的中英對照」，已授權沿原main/root Pages發布。

@@ -5,11 +5,11 @@ import {EFFORT_LANDMARKS, EFFORT_BOOK_IDS} from './effort/routes.js?v=peninsula-
 import {SANDSEA_LANDMARKS, SANDSEA_BOOK_IDS} from './sandsea/routes.js?v=peninsula-journey-1';
 import {FJORD_LANDMARKS, FJORD_BOOK_IDS} from './fjord/routes.js?v=peninsula-journey-1';
 
-import {createRegionFastTravel} from './region-fast-travel.js?v=northern-sea-1';
+import {createRegionFastTravel} from './region-fast-travel.js?v=northern-sea-row-2';
 import {PENINSULA_LANDMARKS} from './peninsula/routes.js?v=peninsula-journey-1';
-import {NORTHSEA_LANDMARKS,NORTHSEA_BOOK_IDS} from './northsea/routes.js?v=northern-sea-1';
+import {NORTHSEA_LANDMARKS,NORTHSEA_BOOK_IDS} from './northsea/routes.js?v=northern-sea-row-2';
 
-export const REGION_WORLD_URL = new URL('./world/?v=northern-sea-1&view=world', import.meta.url).href;
+export const REGION_WORLD_URL = new URL('./world/?v=northern-sea-row-2&view=world', import.meta.url).href;
 export const REGION_VISIT_KEY = 'sutrazen.play.painted-region.v1';
 const definitions = Object.freeze({
   wisdom:Object.freeze({title:'智慧王都', landmarks:WISDOM_LANDMARKS, neighbours:['peninsula','bamboo']}),
@@ -36,7 +36,7 @@ export function regionForBook(bookId) {
 
 export function getRegionURL(id, options = {}) {
   if (!known(id)) throw new TypeError('Unknown painted region.');
-  const url = new URL('./'+id+'/?v=northern-sea-1',import.meta.url);
+  const url = new URL('./'+id+'/?v=northern-sea-row-2',import.meta.url);
   if (definitions[id].landmarks.some(m => m.id === options.landmark)) url.searchParams.set('landmark',options.landmark);
   if (definitions[id].neighbours.includes(options.entry)) {
     url.searchParams.set('entry',options.entry);
