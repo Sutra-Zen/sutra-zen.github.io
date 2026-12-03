@@ -1,0 +1,1336 @@
+{
+  "reportVersion": 1,
+  "freezeUtc": "2026-12-02T23:29:25.910701+00:00",
+  "scopeZh": "SutraZen四聖諦pilot的三部南傳經完整既有譯本對讀資料。只在artifact整理資料；本報告不修改repo、UI或已核對的對讀單元。",
+  "status": "frozen",
+  "totals": {
+    "suttas": 3,
+    "units": 70,
+    "enBodySegmentsIncludingEmpty": 241,
+    "enEmptyBodySegments": 10,
+    "zhBodyParagraphs": 73,
+    "zhColophonsPreservedSeparately": 1,
+    "enBodyNormalizedCodePoints": 17436,
+    "zhBodyNormalizedCodePoints": 6736,
+    "recordedUnitDecisions": 70
+  },
+  "methodZh": [
+    "逐段通讀Bhikkhu Sujato英文與莊春江中文，按原文語義段落／完整句群手工指定映射；沒有用陣列位置zip。",
+    "英文保留真正的Bilara segment IDs；中文HTML沒有對應segID，以各經正文p元素順序建立本地zhParagraphIds。unit IDs亦為本地穩定編號，不冒充SuttaCentral雙語配對ID。",
+    "正文以純文字保存，英文在上、中文在下；只清HTML呈現、調整空白與換行，不改字、標點、括號、略號，不自行翻譯、補譯或展開省略。",
+    "所有英文正文seg含空字串均分派一次，所有中文正文段分派一次，均維持來源順序。經名、譯者、來源、編輯註、經末題記與正文分開。",
+    "原始三份中文HTML均沒有a或sup註腳，因此notes為空；未刪除任何正文註腳文字。MN28的endsection經末題記保存在paratext.colophons。",
+    "builder完成逐單元和全經核對，再用不同HTML實作lxml直接讀取另行取得的pinned原檔獨立驗證；只移除Unicode空白後逐字比對，不做NFC/NFKC或其他文字正規化。"
+  ],
+  "pinnedRepositories": {
+    "suttacentral/sc-data": "910f1e62bd588ec449e306bcf75e717398cd000e",
+    "suttacentral/bilara-data": "f6d46478c00fe266557f4520d0ca6cf3af7a9f05"
+  },
+  "suttas": [
+    {
+      "id": "sn56.11",
+      "titleZh": "法輪轉起經",
+      "titleEn": "Rolling Forth the Wheel of Dhamma",
+      "alignedFile": "aligned-sn56.11.json",
+      "alignedFileSha256": "3a1d38a4dd1e014244060fd02e199efb327602b21b966c1f1c8baa4e62d2a831",
+      "extractionFile": "extraction-sn56.11.json",
+      "decisionReportFile": "sn56.11-alignment-report.json",
+      "sources": {
+        "en": {
+          "author": "Bhikkhu Sujato",
+          "publicUrl": "https://suttacentral.net/sn56.11/en/sujato",
+          "file": "sn56.11-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn56/sn56.11_translation-en-sujato.json",
+          "bytes": 7265,
+          "sha256": "8900aeaeb3b922bdb428ee9ef80e05cc395ddcd3dda01ab8d3eef47dd181a3f7",
+          "retrievedUtc": "2026-12-02T23:13:45.751680+00:00"
+        },
+        "zh": {
+          "author": "莊春江",
+          "publicUrl": "https://suttacentral.net/sn56.11/zh/zhuang",
+          "file": "sn56.11-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn56/sn56.11.html",
+          "bytes": 6135,
+          "sha256": "7c796336255ae429f1ed7da7bc6ac3d0227616c394076eeec5c78b8828b16417",
+          "retrievedUtc": "2026-12-02T23:13:45.799896+00:00"
+        }
+      },
+      "coverage": {
+        "id": "sn56.11",
+        "units": 34,
+        "enBodySegmentsIncludingEmpty": 57,
+        "enEmptyBodySegments": 2,
+        "zhBodyParagraphs": 37,
+        "zhColophonsPreservedSeparately": 0,
+        "enBodyNormalizedCodePoints": 4749,
+        "zhBodyNormalizedCodePoints": 1770,
+        "enBodyNormalizedSha256": "bb39e9545ef683919099edc078af44f236950adb7671a0ea53c1eb5db4779c25",
+        "zhBodyNormalizedSha256": "4389c0be567f4f4b882291bd7525e6c87c69edcb4ba643c41cf623cd97dad219",
+        "checks": {
+          "apiChineseHtmlExactlyEqualsPinnedFile": true,
+          "separatelyFetchedEnglishFilesExactlyEqual": true,
+          "englishIdsExactlyOnceInOrder": true,
+          "chineseIdsExactlyOnceInOrder": true,
+          "everyUnitMatchesReferencedSources": true,
+          "wholeEnglishBodyMatchesPinnedSource": true,
+          "wholeChineseBodyMatchesPinnedSource": true,
+          "bodyIsPlainText": true,
+          "colophonsPreservedOutsideBody": true
+        }
+      }
+    },
+    {
+      "id": "sn56.21",
+      "titleZh": "拘利村經第一",
+      "titleEn": "At the Village of Koṭi (1st)",
+      "alignedFile": "aligned-sn56.21.json",
+      "alignedFileSha256": "15d82df299c78c550d297e0c30d7c558f7850f1f584092db873eb3f8eca89ffa",
+      "extractionFile": "extraction-sn56.21.json",
+      "decisionReportFile": "sn56.21-alignment-report.json",
+      "sources": {
+        "en": {
+          "author": "Bhikkhu Sujato",
+          "publicUrl": "https://suttacentral.net/sn56.21/en/sujato",
+          "file": "sn56.21-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/sn/sn56/sn56.21_translation-en-sujato.json",
+          "bytes": 1592,
+          "sha256": "509951aa81a6fa5a02ca752ecad9beb5bd8495bb80a966ef407ebbf06bbc4b02",
+          "retrievedUtc": "2026-12-02T23:13:45.814441+00:00"
+        },
+        "zh": {
+          "author": "莊春江",
+          "publicUrl": "https://suttacentral.net/sn56.21/zh/zhuang",
+          "file": "sn56.21-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/sn/sn56/sn56.21.html",
+          "bytes": 1665,
+          "sha256": "b68e762f42950546497a0b92c94b42de95f53fd69fd6a52ee10909cf05bb703c",
+          "retrievedUtc": "2026-12-02T23:13:45.798776+00:00"
+        }
+      },
+      "coverage": {
+        "id": "sn56.21",
+        "units": 7,
+        "enBodySegmentsIncludingEmpty": 20,
+        "enEmptyBodySegments": 1,
+        "zhBodyParagraphs": 7,
+        "zhColophonsPreservedSeparately": 0,
+        "enBodyNormalizedCodePoints": 834,
+        "zhBodyNormalizedCodePoints": 342,
+        "enBodyNormalizedSha256": "65410e3d0deac794c441ae325e30ab77cafc37c8a17967e238a1e6778a747fdd",
+        "zhBodyNormalizedSha256": "d2fb8931acc6009893afffc76b84f6a291545634b665232e89dfc35b96407a28",
+        "checks": {
+          "apiChineseHtmlExactlyEqualsPinnedFile": true,
+          "separatelyFetchedEnglishFilesExactlyEqual": true,
+          "englishIdsExactlyOnceInOrder": true,
+          "chineseIdsExactlyOnceInOrder": true,
+          "everyUnitMatchesReferencedSources": true,
+          "wholeEnglishBodyMatchesPinnedSource": true,
+          "wholeChineseBodyMatchesPinnedSource": true,
+          "bodyIsPlainText": true,
+          "colophonsPreservedOutsideBody": true
+        }
+      }
+    },
+    {
+      "id": "mn28",
+      "titleZh": "象足跡譬喻大經",
+      "titleEn": "The Longer Simile of the Elephant’s Footprint",
+      "alignedFile": "aligned-mn28.json",
+      "alignedFileSha256": "82a479f38066fd016a6258e1d9f044ae206ff2a6fb53bdc81ee5ff3e4ff31374",
+      "extractionFile": "extraction-mn28.json",
+      "decisionReportFile": "mn28-alignment-report.json",
+      "sources": {
+        "en": {
+          "author": "Bhikkhu Sujato",
+          "publicUrl": "https://suttacentral.net/mn28/en/sujato",
+          "file": "mn28-sujato.json",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/translation/en/sujato/sutta/mn/mn28_translation-en-sujato.json",
+          "bytes": 17638,
+          "sha256": "7857b23ea36f98c4e1d0771096c415140297bc0393b4aaced44f86b0f7595012",
+          "retrievedUtc": "2026-12-02T23:13:45.767963+00:00"
+        },
+        "zh": {
+          "author": "莊春江",
+          "publicUrl": "https://suttacentral.net/mn28/zh/zhuang",
+          "file": "mn28-zhuang.html",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/mn/mn28.html",
+          "bytes": 14674,
+          "sha256": "c6f52b10db8c97de8530b4ff17d36457a90d472d1c86d7ccfeaeff62189925f4",
+          "retrievedUtc": "2026-12-02T23:13:45.771251+00:00"
+        }
+      },
+      "coverage": {
+        "id": "mn28",
+        "units": 29,
+        "enBodySegmentsIncludingEmpty": 164,
+        "enEmptyBodySegments": 7,
+        "zhBodyParagraphs": 29,
+        "zhColophonsPreservedSeparately": 1,
+        "enBodyNormalizedCodePoints": 11853,
+        "zhBodyNormalizedCodePoints": 4624,
+        "enBodyNormalizedSha256": "c8b56a91cc5616c3639de54fca865c50bd8e8de7b2380b48ee356d1adcce3bab",
+        "zhBodyNormalizedSha256": "5023808e8b5c0c06e0698e2ee96f99e18d0032d2edd7f6d9f6c5486975f8b9d4",
+        "checks": {
+          "apiChineseHtmlExactlyEqualsPinnedFile": true,
+          "separatelyFetchedEnglishFilesExactlyEqual": true,
+          "englishIdsExactlyOnceInOrder": true,
+          "chineseIdsExactlyOnceInOrder": true,
+          "everyUnitMatchesReferencedSources": true,
+          "wholeEnglishBodyMatchesPinnedSource": true,
+          "wholeChineseBodyMatchesPinnedSource": true,
+          "bodyIsPlainText": true,
+          "colophonsPreservedOutsideBody": true
+        }
+      }
+    }
+  ],
+  "decisions": [
+    {
+      "suttaId": "sn56.11",
+      "unitId": "sn56.11-u001",
+      "enSegmentIds": [
+        "sn56.11:1.1"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p001"
+      ],
+      "basis": "敘事：鹿野苑住處"
+    },
+    {
+      "suttaId": "sn56.11",
+      "unitId": "sn56.11-u002",
+      "enSegmentIds": [
+        "sn56.11:1.2"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p002"
+      ],
+      "basis": "敘事：召喚五比丘"
+    },
+    {
+      "suttaId": "sn56.11",
+      "unitId": "sn56.11-u003",
+      "enSegmentIds": [
+        "sn56.11:2.1",
+        "sn56.11:2.2",
+        "sn56.11:2.3",
+        "sn56.11:2.4"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p003"
+      ],
+      "basis": "兩極端與如來所覺中道"
+    },
+    {
+      "suttaId": "sn56.11",
+      "unitId": "sn56.11-u004",
+      "enSegmentIds": [
+        "sn56.11:3.1",
+        "sn56.11:3.2",
+        "sn56.11:3.3"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p004"
+      ],
+      "basis": "問中道及列舉八支聖道"
+    },
+    {
+      "suttaId": "sn56.11",
+      "unitId": "sn56.11-u005",
+      "enSegmentIds": [
+        "sn56.11:3.4"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p005"
+      ],
+      "basis": "重結八支聖道即中道"
+    },
+    {
+      "suttaId": "sn56.11",
+      "unitId": "sn56.11-u006",
+      "enSegmentIds": [
+        "sn56.11:4.1",
+        "sn56.11:4.2"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p006"
+      ],
+      "basis": "苦聖諦"
+    },
+    {
+      "suttaId": "sn56.11",
+      "unitId": "sn56.11-u007",
+      "enSegmentIds": [
+        "sn56.11:4.3",
+        "sn56.11:4.4",
+        "sn56.11:4.5"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p007"
+      ],
+      "basis": "集聖諦及三種渴愛"
+    },
+    {
+      "suttaId": "sn56.11",
+      "unitId": "sn56.11-u008",
+      "enSegmentIds": [
+        "sn56.11:4.6",
+        "sn56.11:4.7"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p008"
+      ],
+      "basis": "滅聖諦"
+    },
+    {
+      "suttaId": "sn56.11",
+      "unitId": "sn56.11-u009",
+      "enSegmentIds": [
+        "sn56.11:4.8",
+        "sn56.11:4.9",
+        "sn56.11:4.10"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p009"
+      ],
+      "basis": "道聖諦；中文保留原譯中略"
+    },
+    {
+      "suttaId": "sn56.11",
+      "unitId": "sn56.11-u010",
+      "enSegmentIds": [
+        "sn56.11:5.1"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p010"
+      ],
+      "basis": "苦諦：知諦"
+    },
+    {
+      "suttaId": "sn56.11",
+      "unitId": "sn56.11-u011",
+      "enSegmentIds": [
+        "sn56.11:5.2"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p011"
+      ],
+      "basis": "苦諦：應遍知"
+    },
+    {
+      "suttaId": "sn56.11",
+      "unitId": "sn56.11-u012",
+      "enSegmentIds": [
+        "sn56.11:5.3"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p012"
+      ],
+      "basis": "苦諦：已遍知"
+    },
+    {
+      "suttaId": "sn56.11",
+      "unitId": "sn56.11-u013",
+      "enSegmentIds": [
+        "sn56.11:6.1"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p013"
+      ],
+      "basis": "集諦：知諦"
+    },
+    {
+      "suttaId": "sn56.11",
+      "unitId": "sn56.11-u014",
+      "enSegmentIds": [
+        "sn56.11:6.2"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p014"
+      ],
+      "basis": "集諦：應捨斷"
+    },
+    {
+      "suttaId": "sn56.11",
+      "unitId": "sn56.11-u015",
+      "enSegmentIds": [
+        "sn56.11:6.3"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p015"
+      ],
+      "basis": "集諦：已捨斷"
+    },
+    {
+      "suttaId": "sn56.11",
+      "unitId": "sn56.11-u016",
+      "enSegmentIds": [
+        "sn56.11:7.1"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p016"
+      ],
+      "basis": "滅諦：知諦"
+    },
+    {
+      "suttaId": "sn56.11",
+      "unitId": "sn56.11-u017",
+      "enSegmentIds": [
+        "sn56.11:7.2"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p017"
+      ],
+      "basis": "滅諦：應作證"
+    },
+    {
+      "suttaId": "sn56.11",
+      "unitId": "sn56.11-u018",
+      "enSegmentIds": [
+        "sn56.11:7.3"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p018"
+      ],
+      "basis": "滅諦：已作證"
+    },
+    {
+      "suttaId": "sn56.11",
+      "unitId": "sn56.11-u019",
+      "enSegmentIds": [
+        "sn56.11:8.1"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p019"
+      ],
+      "basis": "道諦：知諦"
+    },
+    {
+      "suttaId": "sn56.11",
+      "unitId": "sn56.11-u020",
+      "enSegmentIds": [
+        "sn56.11:8.2"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p020"
+      ],
+      "basis": "道諦：應修習"
+    },
+    {
+      "suttaId": "sn56.11",
+      "unitId": "sn56.11-u021",
+      "enSegmentIds": [
+        "sn56.11:8.3"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p021"
+      ],
+      "basis": "道諦：已修習"
+    },
+    {
+      "suttaId": "sn56.11",
+      "unitId": "sn56.11-u022",
+      "enSegmentIds": [
+        "sn56.11:9.1"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p022"
+      ],
+      "basis": "三轉十二行相未清淨時不自稱覺悟"
+    },
+    {
+      "suttaId": "sn56.11",
+      "unitId": "sn56.11-u023",
+      "enSegmentIds": [
+        "sn56.11:10.1",
+        "sn56.11:10.2",
+        "sn56.11:10.3"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p023"
+      ],
+      "basis": "三轉十二行相已清淨、自稱覺悟及解脫智見"
+    },
+    {
+      "suttaId": "sn56.11",
+      "unitId": "sn56.11-u024",
+      "enSegmentIds": [
+        "sn56.11:10.4",
+        "sn56.11:10.5"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p024"
+      ],
+      "basis": "世尊所說與五比丘歡喜"
+    },
+    {
+      "suttaId": "sn56.11",
+      "unitId": "sn56.11-u025",
+      "enSegmentIds": [
+        "sn56.11:11.1"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p025"
+      ],
+      "basis": "憍陳如法眼生起的敘事"
+    },
+    {
+      "suttaId": "sn56.11",
+      "unitId": "sn56.11-u026",
+      "enSegmentIds": [
+        "sn56.11:11.2"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p026"
+      ],
+      "basis": "憍陳如法眼內容"
+    },
+    {
+      "suttaId": "sn56.11",
+      "unitId": "sn56.11-u027",
+      "enSegmentIds": [
+        "sn56.11:12.1"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p027"
+      ],
+      "basis": "地居天發聲"
+    },
+    {
+      "suttaId": "sn56.11",
+      "unitId": "sn56.11-u028",
+      "enSegmentIds": [
+        "sn56.11:12.2"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p028"
+      ],
+      "basis": "地居天宣言"
+    },
+    {
+      "suttaId": "sn56.11",
+      "unitId": "sn56.11-u029",
+      "enSegmentIds": [
+        "sn56.11:12.3",
+        "sn56.11:12.4",
+        "sn56.11:12.5",
+        "sn56.11:12.6",
+        "sn56.11:12.7",
+        "sn56.11:12.8",
+        "sn56.11:12.9",
+        "sn56.11:12.10",
+        "sn56.11:12.11"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p029",
+        "sn56.11-zh-p030",
+        "sn56.11-zh-p031",
+        "sn56.11-zh-p032"
+      ],
+      "basis": "從四大天王至梵眾天傳聲的完整句群；兩譯重複宣言省略粒度不同"
+    },
+    {
+      "suttaId": "sn56.11",
+      "unitId": "sn56.11-u030",
+      "enSegmentIds": [
+        "sn56.11:13.1"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p033"
+      ],
+      "basis": "聲音傳至梵天世界"
+    },
+    {
+      "suttaId": "sn56.11",
+      "unitId": "sn56.11-u031",
+      "enSegmentIds": [
+        "sn56.11:13.2"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p034"
+      ],
+      "basis": "世界震動與大光明"
+    },
+    {
+      "suttaId": "sn56.11",
+      "unitId": "sn56.11-u032",
+      "enSegmentIds": [
+        "sn56.11:14.1"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p035"
+      ],
+      "basis": "世尊自說優陀那的敘事"
+    },
+    {
+      "suttaId": "sn56.11",
+      "unitId": "sn56.11-u033",
+      "enSegmentIds": [
+        "sn56.11:14.2"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p036"
+      ],
+      "basis": "憍陳如已了知的優陀那"
+    },
+    {
+      "suttaId": "sn56.11",
+      "unitId": "sn56.11-u034",
+      "enSegmentIds": [
+        "sn56.11:14.3",
+        "sn56.11:14.4"
+      ],
+      "zhParagraphIds": [
+        "sn56.11-zh-p037"
+      ],
+      "basis": "阿若憍陳如名字由來；含末尾空seg"
+    },
+    {
+      "suttaId": "sn56.21",
+      "unitId": "sn56.21-u001",
+      "enSegmentIds": [
+        "sn56.21:1.1"
+      ],
+      "zhParagraphIds": [
+        "sn56.21-zh-p001"
+      ],
+      "basis": "敘事：跋耆拘利村住處"
+    },
+    {
+      "suttaId": "sn56.21",
+      "unitId": "sn56.21-u002",
+      "enSegmentIds": [
+        "sn56.21:1.2"
+      ],
+      "zhParagraphIds": [
+        "sn56.21-zh-p002"
+      ],
+      "basis": "敘事：召喚比丘"
+    },
+    {
+      "suttaId": "sn56.21",
+      "unitId": "sn56.21-u003",
+      "enSegmentIds": [
+        "sn56.21:1.3",
+        "sn56.21:2.1",
+        "sn56.21:2.2",
+        "sn56.21:2.3",
+        "sn56.21:2.4",
+        "sn56.21:2.5"
+      ],
+      "zhParagraphIds": [
+        "sn56.21-zh-p003"
+      ],
+      "basis": "未隨覺四諦而流轉；含『哪四個』及四諦列舉"
+    },
+    {
+      "suttaId": "sn56.21",
+      "unitId": "sn56.21-u004",
+      "enSegmentIds": [
+        "sn56.21:2.6"
+      ],
+      "zhParagraphIds": [
+        "sn56.21-zh-p004"
+      ],
+      "basis": "四諦已通達，渴愛與再生已盡"
+    },
+    {
+      "suttaId": "sn56.21",
+      "unitId": "sn56.21-u005",
+      "enSegmentIds": [
+        "sn56.21:3.1",
+        "sn56.21:3.2"
+      ],
+      "zhParagraphIds": [
+        "sn56.21-zh-p005"
+      ],
+      "basis": "從散文轉入大師重宣的偈頌"
+    },
+    {
+      "suttaId": "sn56.21",
+      "unitId": "sn56.21-u006",
+      "enSegmentIds": [
+        "sn56.21:4.1",
+        "sn56.21:4.2",
+        "sn56.21:4.3",
+        "sn56.21:4.4"
+      ],
+      "zhParagraphIds": [
+        "sn56.21-zh-p006"
+      ],
+      "basis": "第一偈：未如實見四諦而流轉"
+    },
+    {
+      "suttaId": "sn56.21",
+      "unitId": "sn56.21-u007",
+      "enSegmentIds": [
+        "sn56.21:5.1",
+        "sn56.21:5.2",
+        "sn56.21:5.3",
+        "sn56.21:5.4",
+        "sn56.21:5.5"
+      ],
+      "zhParagraphIds": [
+        "sn56.21-zh-p007"
+      ],
+      "basis": "第二偈：已見四諦而斷苦根；含末尾空seg"
+    },
+    {
+      "suttaId": "mn28",
+      "unitId": "mn28-u001",
+      "enSegmentIds": [
+        "mn28:1.1"
+      ],
+      "zhParagraphIds": [
+        "mn28-zh-p001"
+      ],
+      "basisZh": "聞如是",
+      "method": "manual-semantic-paragraph-grouping"
+    },
+    {
+      "suttaId": "mn28",
+      "unitId": "mn28-u002",
+      "enSegmentIds": [
+        "mn28:1.2"
+      ],
+      "zhParagraphIds": [
+        "mn28-zh-p002"
+      ],
+      "basisZh": "舍衛城祇樹給孤獨園的住處",
+      "method": "manual-semantic-paragraph-grouping"
+    },
+    {
+      "suttaId": "mn28",
+      "unitId": "mn28-u003",
+      "enSegmentIds": [
+        "mn28:1.3"
+      ],
+      "zhParagraphIds": [
+        "mn28-zh-p003"
+      ],
+      "basisZh": "舍利弗召喚比丘",
+      "method": "manual-semantic-paragraph-grouping"
+    },
+    {
+      "suttaId": "mn28",
+      "unitId": "mn28-u004",
+      "enSegmentIds": [
+        "mn28:1.4"
+      ],
+      "zhParagraphIds": [
+        "mn28-zh-p004"
+      ],
+      "basisZh": "舍利弗的稱呼",
+      "method": "manual-semantic-paragraph-grouping"
+    },
+    {
+      "suttaId": "mn28",
+      "unitId": "mn28-u005",
+      "enSegmentIds": [
+        "mn28:1.5"
+      ],
+      "zhParagraphIds": [
+        "mn28-zh-p005"
+      ],
+      "basisZh": "比丘的回答",
+      "method": "manual-semantic-paragraph-grouping"
+    },
+    {
+      "suttaId": "mn28",
+      "unitId": "mn28-u006",
+      "enSegmentIds": [
+        "mn28:1.6"
+      ],
+      "zhParagraphIds": [
+        "mn28-zh-p006"
+      ],
+      "basisZh": "引入舍利弗的教說",
+      "method": "manual-semantic-paragraph-grouping"
+    },
+    {
+      "suttaId": "mn28",
+      "unitId": "mn28-u007",
+      "enSegmentIds": [
+        "mn28:2.1",
+        "mn28:2.2",
+        "mn28:2.3",
+        "mn28:2.4"
+      ],
+      "zhParagraphIds": [
+        "mn28-zh-p007"
+      ],
+      "basisZh": "象足跡譬喻、善法攝入四聖諦及四諦列名",
+      "method": "manual-semantic-paragraph-grouping"
+    },
+    {
+      "suttaId": "mn28",
+      "unitId": "mn28-u008",
+      "enSegmentIds": [
+        "mn28:3.1",
+        "mn28:3.2"
+      ],
+      "zhParagraphIds": [
+        "mn28-zh-p008"
+      ],
+      "basisZh": "苦聖諦的問答及五取蘊是苦",
+      "method": "manual-semantic-paragraph-grouping"
+    },
+    {
+      "suttaId": "mn28",
+      "unitId": "mn28-u009",
+      "enSegmentIds": [
+        "mn28:3.3",
+        "mn28:3.4"
+      ],
+      "zhParagraphIds": [
+        "mn28-zh-p009"
+      ],
+      "basisZh": "五取蘊的問答與列名",
+      "method": "manual-semantic-paragraph-grouping"
+    },
+    {
+      "suttaId": "mn28",
+      "unitId": "mn28-u010",
+      "enSegmentIds": [
+        "mn28:4.1",
+        "mn28:4.2"
+      ],
+      "zhParagraphIds": [
+        "mn28-zh-p010"
+      ],
+      "basisZh": "色取蘊的問答",
+      "method": "manual-semantic-paragraph-grouping"
+    },
+    {
+      "suttaId": "mn28",
+      "unitId": "mn28-u011",
+      "enSegmentIds": [
+        "mn28:5.1",
+        "mn28:5.2"
+      ],
+      "zhParagraphIds": [
+        "mn28-zh-p011"
+      ],
+      "basisZh": "四大的問答與列名",
+      "method": "manual-semantic-paragraph-grouping"
+    },
+    {
+      "suttaId": "mn28",
+      "unitId": "mn28-u012",
+      "enSegmentIds": [
+        "mn28:6.1",
+        "mn28:6.2",
+        "mn28:6.3",
+        "mn28:6.4",
+        "mn28:6.5",
+        "mn28:6.6",
+        "mn28:6.7",
+        "mn28:6.8",
+        "mn28:6.9"
+      ],
+      "zhParagraphIds": [
+        "mn28-zh-p012"
+      ],
+      "basisZh": "內外地界、身體各部分、非我及離染",
+      "method": "manual-semantic-paragraph-grouping"
+    },
+    {
+      "suttaId": "mn28",
+      "unitId": "mn28-u013",
+      "enSegmentIds": [
+        "mn28:7.1",
+        "mn28:7.2",
+        "mn28:7.3",
+        "mn28:7.4"
+      ],
+      "zhParagraphIds": [
+        "mn28-zh-p013"
+      ],
+      "basisZh": "外水界令地界消失、無常與身體的比較",
+      "method": "manual-semantic-paragraph-grouping"
+    },
+    {
+      "suttaId": "mn28",
+      "unitId": "mn28-u014",
+      "enSegmentIds": [
+        "mn28:8.1",
+        "mn28:8.2",
+        "mn28:8.3",
+        "mn28:8.4",
+        "mn28:8.5",
+        "mn28:8.6",
+        "mn28:8.7"
+      ],
+      "zhParagraphIds": [
+        "mn28-zh-p014"
+      ],
+      "basisZh": "受辱時觀耳觸苦受、有緣、五法無常與心的安住",
+      "method": "manual-semantic-paragraph-grouping"
+    },
+    {
+      "suttaId": "mn28",
+      "unitId": "mn28-u015",
+      "enSegmentIds": [
+        "mn28:9.1",
+        "mn28:9.2",
+        "mn28:9.3",
+        "mn28:9.4",
+        "mn28:9.5",
+        "mn28:9.6",
+        "mn28:9.7",
+        "mn28:9.8"
+      ],
+      "zhParagraphIds": [
+        "mn28-zh-p015"
+      ],
+      "basisZh": "拳石棍刀、鋸子譬喻及不退精進",
+      "method": "manual-semantic-paragraph-grouping"
+    },
+    {
+      "suttaId": "mn28",
+      "unitId": "mn28-u016",
+      "enSegmentIds": [
+        "mn28:10.1",
+        "mn28:10.2",
+        "mn28:10.3",
+        "mn28:10.4",
+        "mn28:10.5",
+        "mn28:10.6",
+        "mn28:10.7",
+        "mn28:10.8",
+        "mn28:10.9"
+      ],
+      "zhParagraphIds": [
+        "mn28-zh-p016"
+      ],
+      "basisZh": "念三寶時平靜不確立、媳婦譬喻及平靜確立",
+      "method": "manual-semantic-paragraph-grouping"
+    },
+    {
+      "suttaId": "mn28",
+      "unitId": "mn28-u017",
+      "enSegmentIds": [
+        "mn28:11.1",
+        "mn28:11.2",
+        "mn28:11.3",
+        "mn28:11.4",
+        "mn28:11.5",
+        "mn28:11.6",
+        "mn28:11.7",
+        "mn28:11.8",
+        "mn28:11.9"
+      ],
+      "zhParagraphIds": [
+        "mn28-zh-p017"
+      ],
+      "basisZh": "內外水界、體液、非我及離染",
+      "method": "manual-semantic-paragraph-grouping"
+    },
+    {
+      "suttaId": "mn28",
+      "unitId": "mn28-u018",
+      "enSegmentIds": [
+        "mn28:12.1",
+        "mn28:12.2",
+        "mn28:12.3",
+        "mn28:12.4",
+        "mn28:12.5",
+        "mn28:12.6",
+        "mn28:12.7",
+        "mn28:12.8",
+        "mn28:13.1",
+        "mn28:14.1",
+        "mn28:15.1"
+      ],
+      "zhParagraphIds": [
+        "mn28-zh-p018"
+      ],
+      "basisZh": "外水界洪水與海水退降、無常、原有中略及平靜確立",
+      "method": "manual-semantic-paragraph-grouping"
+    },
+    {
+      "suttaId": "mn28",
+      "unitId": "mn28-u019",
+      "enSegmentIds": [
+        "mn28:16.1",
+        "mn28:16.2",
+        "mn28:16.3",
+        "mn28:16.4",
+        "mn28:16.5",
+        "mn28:16.6",
+        "mn28:16.7",
+        "mn28:16.8",
+        "mn28:16.9"
+      ],
+      "zhParagraphIds": [
+        "mn28-zh-p019"
+      ],
+      "basisZh": "內外火界、身內熱與消化、非我及離染",
+      "method": "manual-semantic-paragraph-grouping"
+    },
+    {
+      "suttaId": "mn28",
+      "unitId": "mn28-u020",
+      "enSegmentIds": [
+        "mn28:17.1",
+        "mn28:17.2",
+        "mn28:17.3",
+        "mn28:17.4",
+        "mn28:17.5",
+        "mn28:17.6",
+        "mn28:18-20.1",
+        "mn28:18-20.2"
+      ],
+      "zhParagraphIds": [
+        "mn28-zh-p020"
+      ],
+      "basisZh": "外火界焚燒與熄滅、求火、無常、原有中略及平靜確立",
+      "method": "manual-semantic-paragraph-grouping"
+    },
+    {
+      "suttaId": "mn28",
+      "unitId": "mn28-u021",
+      "enSegmentIds": [
+        "mn28:21.1",
+        "mn28:21.2",
+        "mn28:21.3",
+        "mn28:21.4",
+        "mn28:21.5",
+        "mn28:21.6",
+        "mn28:21.7",
+        "mn28:21.8",
+        "mn28:21.9"
+      ],
+      "zhParagraphIds": [
+        "mn28-zh-p021"
+      ],
+      "basisZh": "內外風界、身內諸風、非我及離染",
+      "method": "manual-semantic-paragraph-grouping"
+    },
+    {
+      "suttaId": "mn28",
+      "unitId": "mn28-u022",
+      "enSegmentIds": [
+        "mn28:22.1",
+        "mn28:22.2",
+        "mn28:22.3",
+        "mn28:22.4",
+        "mn28:22.5"
+      ],
+      "zhParagraphIds": [
+        "mn28-zh-p022"
+      ],
+      "basisZh": "外風界破壞與無風、無常與身體的比較",
+      "method": "manual-semantic-paragraph-grouping"
+    },
+    {
+      "suttaId": "mn28",
+      "unitId": "mn28-u023",
+      "enSegmentIds": [
+        "mn28:23.1",
+        "mn28:23.2",
+        "mn28:23.3",
+        "mn28:23.4",
+        "mn28:23.5",
+        "mn28:23.6",
+        "mn28:23.7"
+      ],
+      "zhParagraphIds": [
+        "mn28-zh-p023"
+      ],
+      "basisZh": "風界後重述受辱時的觀察",
+      "method": "manual-semantic-paragraph-grouping"
+    },
+    {
+      "suttaId": "mn28",
+      "unitId": "mn28-u024",
+      "enSegmentIds": [
+        "mn28:24.1",
+        "mn28:24.2",
+        "mn28:24.3",
+        "mn28:24.4",
+        "mn28:24.5"
+      ],
+      "zhParagraphIds": [
+        "mn28-zh-p024"
+      ],
+      "basisZh": "風界後重述拳石棍刀及鋸子譬喻",
+      "method": "manual-semantic-paragraph-grouping"
+    },
+    {
+      "suttaId": "mn28",
+      "unitId": "mn28-u025",
+      "enSegmentIds": [
+        "mn28:25.1",
+        "mn28:25.2",
+        "mn28:25.3",
+        "mn28:25.4",
+        "mn28:25.5",
+        "mn28:25.6",
+        "mn28:25.7",
+        "mn28:25.8",
+        "mn28:25.9",
+        "mn28:25.10",
+        "mn28:25.11"
+      ],
+      "zhParagraphIds": [
+        "mn28-zh-p025"
+      ],
+      "basisZh": "風界後重述念三寶、媳婦譬喻與平靜確立",
+      "method": "manual-semantic-paragraph-grouping"
+    },
+    {
+      "suttaId": "mn28",
+      "unitId": "mn28-u026",
+      "enSegmentIds": [
+        "mn28:26.1",
+        "mn28:26.2",
+        "mn28:27.1",
+        "mn28:27.2",
+        "mn28:27.3",
+        "mn28:28.1"
+      ],
+      "zhParagraphIds": [
+        "mn28-zh-p026"
+      ],
+      "basisZh": "屋舍譬喻、眼色注意識的條件與五取蘊攝入",
+      "method": "manual-semantic-paragraph-grouping"
+    },
+    {
+      "suttaId": "mn28",
+      "unitId": "mn28-u027",
+      "enSegmentIds": [
+        "mn28:28.2",
+        "mn28:28.3",
+        "mn28:28.4",
+        "mn28:28.5",
+        "mn28:28.6",
+        "mn28:28.7",
+        "mn28:28.8",
+        "mn28:28.9",
+        "mn28:28.10"
+      ],
+      "zhParagraphIds": [
+        "mn28-zh-p027"
+      ],
+      "basisZh": "了知五取蘊會合、緣起與法互見、苦集與苦滅",
+      "method": "manual-semantic-paragraph-grouping"
+    },
+    {
+      "suttaId": "mn28",
+      "unitId": "mn28-u028",
+      "enSegmentIds": [
+        "mn28:29-30.1",
+        "mn28:31-32.1",
+        "mn28:33-34.1",
+        "mn28:35-36.1",
+        "mn28:37.1",
+        "mn28:38.1",
+        "mn28:38.2",
+        "mn28:38.3",
+        "mn28:38.4",
+        "mn28:38.5",
+        "mn28:38.6",
+        "mn28:38.7",
+        "mn28:38.8",
+        "mn28:38.9",
+        "mn28:38.10",
+        "mn28:38.11",
+        "mn28:38.12"
+      ],
+      "zhParagraphIds": [
+        "mn28-zh-p028"
+      ],
+      "basisZh": "耳鼻舌身原有略文、意法注意識的條件、五取蘊、緣起及苦集苦滅",
+      "method": "manual-semantic-paragraph-grouping"
+    },
+    {
+      "suttaId": "mn28",
+      "unitId": "mn28-u029",
+      "enSegmentIds": [
+        "mn28:38.13",
+        "mn28:38.14",
+        "mn28:38.15"
+      ],
+      "zhParagraphIds": [
+        "mn28-zh-p029"
+      ],
+      "basisZh": "舍利弗說法結束、比丘隨喜；末空白segment只作來源覆蓋記錄",
+      "method": "manual-semantic-paragraph-grouping"
+    }
+  ],
+  "difficultAlignments": [
+    {
+      "suttaId": "sn56.11",
+      "unitIds": [
+        "sn56.11-u004",
+        "sn56.11-u005"
+      ],
+      "kind": "paragraph-boundary",
+      "note": "英文第3組四seg分屬中文兩段：3.1–3.3為問答及八正道，3.4為重結中道功用。沒有按英段號整組強制對齊。"
+    },
+    {
+      "suttaId": "sn56.11",
+      "unitIds": [
+        "sn56.11-u009"
+      ],
+      "kind": "source-abbreviation-difference",
+      "note": "中文道諦八正道列舉原作『正見、……（中略）正定』，英文4.10完整列舉。保留各原譯，不替中文補寫。"
+    },
+    {
+      "suttaId": "sn56.11",
+      "unitIds": [
+        "sn56.11-u011",
+        "sn56.11-u012",
+        "sn56.11-u013",
+        "sn56.11-u014",
+        "sn56.11-u015",
+        "sn56.11-u016",
+        "sn56.11-u017",
+        "sn56.11-u018",
+        "sn56.11-u019",
+        "sn56.11-u020"
+      ],
+      "kind": "source-abbreviation-difference",
+      "note": "英文5.2–8.2的『Such was the vision that arose in me …』保留原省略；中文原譯逐次寫出眼、智、慧、明、光生起。每一知諦／應作／已作語義獨立配對，不擴寫英文。"
+    },
+    {
+      "suttaId": "sn56.11",
+      "unitIds": [
+        "sn56.11-u029"
+      ],
+      "kind": "many-to-many-source-abbreviation-difference",
+      "note": "英文12.3–12.11由四大天王一路至梵眾天，12.4為空字串，只在12.11完整重述宣言；中文29–32段在四大天王之後、梵眾天之後各有完整宣言。合成一個傳聲句群可完整容納兩譯不同的重複／省略方式，避免複製英文宣言或讓中文一段失配。"
+    },
+    {
+      "suttaId": "sn56.21",
+      "unitIds": [
+        "sn56.21-u003"
+      ],
+      "kind": "source-abbreviation-difference",
+      "note": "中文第三段把總說、問答、逐諦重述合成一段，並保留『……（中略）』；英文從1.3跨入2.1–2.5，以簡短四諦清單表達。兩方各依原文保留，沒有補足省略公式。"
+    },
+    {
+      "suttaId": "sn56.21",
+      "unitIds": [
+        "sn56.21-u006",
+        "sn56.21-u007"
+      ],
+      "kind": "verse-grouping",
+      "note": "每首偈保留完整句群；英文四個seg合為一首中文雙行偈。中文原HTML的br轉為換行，英文seg以換行相接。"
+    },
+    {
+      "suttaId": "mn28",
+      "id": "mn28-align-01",
+      "unitIds": [
+        "mn28-u016",
+        "mn28-u025"
+      ],
+      "noteZh": "中譯在媳婦譬喻後完整重述平靜不確立的句群；英譯同位置的 mn28:10.6–10.7、25.6–25.9 為原始空字串。兩單元保留各自原文，空seg亦逐一登錄，未補寫英文。"
+    },
+    {
+      "suttaId": "mn28",
+      "id": "mn28-align-02",
+      "unitIds": [
+        "mn28-u018",
+        "mn28-u020"
+      ],
+      "noteZh": "中譯水界與火界各以一個原始HTML段落包含外界變化、無常、略文及平靜確立；英文分成數個節號。按整段語義合併相應英文節號，保留雙方原有省略記號，未展開重複。"
+    },
+    {
+      "suttaId": "mn28",
+      "id": "mn28-align-03",
+      "unitIds": [
+        "mn28-u026",
+        "mn28-u027"
+      ],
+      "noteZh": "中譯第26段在五取蘊列名後才分段，對應英文26.1–28.1；第27段從『他這麼了知』開始，對應28.2–28.10。分界按中譯原始段落及句義判定，未依英文節號整節硬配。"
+    },
+    {
+      "suttaId": "mn28",
+      "id": "mn28-align-04",
+      "unitIds": [
+        "mn28-u028"
+      ],
+      "noteZh": "末六處段，耳鼻舌身四處在兩譯均為原有略文，須連同意處完整句群才構成同一語義段。英譯 mn28:37.1 直接接續『mind』，不可拆離前四個略文seg；整組對中譯第28段。"
+    },
+    {
+      "suttaId": "mn28",
+      "id": "mn28-align-05",
+      "unitIds": [
+        "mn28-u013",
+        "mn28-u018",
+        "mn28-u020",
+        "mn28-u022"
+      ],
+      "noteZh": "對齊表示原典同一段落的兩個既有譯本，並非逐詞等義保證。例如英文『great age』與中文『這麼大的』、水界末英文『tip of the toe』與中文『手指節高』、火界消滅的地物列舉有譯法差異；原文全保留，不校改任一譯本。"
+    },
+    {
+      "suttaId": "mn28",
+      "id": "mn28-align-06",
+      "unitIds": [
+        "mn28-u029"
+      ],
+      "noteZh": "英譯mn28:38.15是原始空字串，併入結尾單元以覆蓋所有正文seg。中文另有class=endsection的『象足跡譬喻大經第八終了。』，按經末題記存於paratext.colophons，不冒充有英文配對的正文。"
+    }
+  ],
+  "independentFidelityAudit": {
+    "file": "fidelity-audit.json",
+    "sha256": "cae403e3e4775be22e7dd69edda014a4aa2cdbdbf1ddb07b42986b5f8ae5e742",
+    "method": "Independent lxml HTML extraction from immutable source copies; compare exact Unicode code points after removing whitespace only."
+  },
+  "sourceRelationsReference": "source-research.json#parallelRelations",
+  "licensingReference": "source-research.json#licensing",
+  "licensing": {
+    "english": {
+      "license": "CC0 1.0 Universal",
+      "notice": "English translation by Bhikkhu Sujato, SuttaCentral",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "chinese": {
+      "proposedLicense": "CC BY-NC-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant",
+      "credit": "莊春江譯；來源：莊春江工作站／SuttaCentral鏡本。",
+      "adaptationNotice": "本頁僅重排中英對讀，未改寫譯文；中譯與對讀重排依CC BY-NC-SA 4.0分享。",
+      "evidenceStatus": "Original station HTTP/HTTPS blocked in this environment. Official SC AN4.169 same-translator footer directly confirms family CC BY-NC-SA4 terms for that text. A separate print-project file quotes station-wide terms, corroborating the scope but is not direct access to the station. Selected three legacy HTML texts have no license notice themselves. Do not claim direct original-site verification or blanket SC CC0.",
+      "implementationDecision": "For this non-commercial pilot, retain attribution and both source links, mark Chinese text and bilingual reformatting CC BY-NC-SA4, clearly distinguish English CC0. Evidence scope/limitations remain in developer documentation."
+    },
+    "evidence": [
+      {
+        "file": "bilara-license-pinned.md",
+        "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/f6d46478c00fe266557f4520d0ca6cf3af7a9f05/LICENSE.md",
+        "sha256": "fb244eaafc121b9f5b14dbecb20ac407b3acf6eec8c5028fc1e3bd0afb1a6f3f",
+        "bytes": 322,
+        "role": "Direct official license for Bilara-supported translations including Sujato"
+      },
+      {
+        "file": "licensing_en.json",
+        "url": "https://suttacentral.net/localization/elements/licensing_en.json",
+        "sha256": "bdbb5226b19888b8a1ad00e06ca5dc11f8f3738b101acddfa0c54258a875c187",
+        "bytes": 4829,
+        "role": "Official general licensing page source: legacy third-party material is governed by its own terms, not automatically CC0"
+      },
+      {
+        "file": "zhuang-license-official-an4.169.html",
+        "url": "https://raw.githubusercontent.com/suttacentral/sc-data/910f1e62bd588ec449e306bcf75e717398cd000e/html_text/zh/pli/sutta/an/an4/an4.169.html",
+        "sha256": "90e1f1b9ea5815449a0b26b33bb76c6094b5b4a7a4685b946a1516bbfd82c02e",
+        "bytes": 3448,
+        "role": "Official SC same-translator text footer directly states family decision and CC BY-NC-SA 4.0 for that discourse"
+      },
+      {
+        "file": "zhuang-license-thirdparty.md",
+        "url": "https://raw.githubusercontent.com/LZong-tw/buddhason-a4-print/821cab23af94f422b90aced332ce23ea0357781f/LICENSE-CONTENT.md",
+        "sha256": "588c07daae9c72a2c1cdff097faa0cfe46f83cb176509b1ca2a1148644ed176c",
+        "bytes": 2109,
+        "role": "Independent print-project license records verbatim station-wide notice from original menu.js/show_foot, December 2026; original website not directly accessible here"
+      }
+    ]
+  },
+  "rebuildCommands": [
+    "python build-short-alignments.py",
+    "python build-mn28-alignment.py",
+    "python validate-alignment-fidelity.py",
+    "python build-alignment-report.py"
+  ],
+  "freezeNoteZh": "aligned三檔的units與正文在本報告產生前已完成；此步只新增總報告。後續若修改aligned檔或原文映射，須重新核對並重建freeze雜湊。"
+}

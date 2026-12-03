@@ -1,0 +1,74 @@
+{
+  "method": "Independent lxml HTML extraction from immutable source copies; compare exact Unicode code points after removing whitespace only.",
+  "suttas": [
+    {
+      "id": "sn56.11",
+      "units": 34,
+      "enBodySegmentsIncludingEmpty": 57,
+      "enEmptyBodySegments": 2,
+      "zhBodyParagraphs": 37,
+      "zhColophonsPreservedSeparately": 0,
+      "enBodyNormalizedCodePoints": 4749,
+      "zhBodyNormalizedCodePoints": 1770,
+      "enBodyNormalizedSha256": "bb39e9545ef683919099edc078af44f236950adb7671a0ea53c1eb5db4779c25",
+      "zhBodyNormalizedSha256": "4389c0be567f4f4b882291bd7525e6c87c69edcb4ba643c41cf623cd97dad219",
+      "checks": {
+        "apiChineseHtmlExactlyEqualsPinnedFile": true,
+        "separatelyFetchedEnglishFilesExactlyEqual": true,
+        "englishIdsExactlyOnceInOrder": true,
+        "chineseIdsExactlyOnceInOrder": true,
+        "everyUnitMatchesReferencedSources": true,
+        "wholeEnglishBodyMatchesPinnedSource": true,
+        "wholeChineseBodyMatchesPinnedSource": true,
+        "bodyIsPlainText": true,
+        "colophonsPreservedOutsideBody": true
+      }
+    },
+    {
+      "id": "sn56.21",
+      "units": 7,
+      "enBodySegmentsIncludingEmpty": 20,
+      "enEmptyBodySegments": 1,
+      "zhBodyParagraphs": 7,
+      "zhColophonsPreservedSeparately": 0,
+      "enBodyNormalizedCodePoints": 834,
+      "zhBodyNormalizedCodePoints": 342,
+      "enBodyNormalizedSha256": "65410e3d0deac794c441ae325e30ab77cafc37c8a17967e238a1e6778a747fdd",
+      "zhBodyNormalizedSha256": "d2fb8931acc6009893afffc76b84f6a291545634b665232e89dfc35b96407a28",
+      "checks": {
+        "apiChineseHtmlExactlyEqualsPinnedFile": true,
+        "separatelyFetchedEnglishFilesExactlyEqual": true,
+        "englishIdsExactlyOnceInOrder": true,
+        "chineseIdsExactlyOnceInOrder": true,
+        "everyUnitMatchesReferencedSources": true,
+        "wholeEnglishBodyMatchesPinnedSource": true,
+        "wholeChineseBodyMatchesPinnedSource": true,
+        "bodyIsPlainText": true,
+        "colophonsPreservedOutsideBody": true
+      }
+    },
+    {
+      "id": "mn28",
+      "units": 29,
+      "enBodySegmentsIncludingEmpty": 164,
+      "enEmptyBodySegments": 7,
+      "zhBodyParagraphs": 29,
+      "zhColophonsPreservedSeparately": 1,
+      "enBodyNormalizedCodePoints": 11853,
+      "zhBodyNormalizedCodePoints": 4624,
+      "enBodyNormalizedSha256": "c8b56a91cc5616c3639de54fca865c50bd8e8de7b2380b48ee356d1adcce3bab",
+      "zhBodyNormalizedSha256": "5023808e8b5c0c06e0698e2ee96f99e18d0032d2edd7f6d9f6c5486975f8b9d4",
+      "checks": {
+        "apiChineseHtmlExactlyEqualsPinnedFile": true,
+        "separatelyFetchedEnglishFilesExactlyEqual": true,
+        "englishIdsExactlyOnceInOrder": true,
+        "chineseIdsExactlyOnceInOrder": true,
+        "everyUnitMatchesReferencedSources": true,
+        "wholeEnglishBodyMatchesPinnedSource": true,
+        "wholeChineseBodyMatchesPinnedSource": true,
+        "bodyIsPlainText": true,
+        "colophonsPreservedOutsideBody": true
+      }
+    }
+  ]
+}
