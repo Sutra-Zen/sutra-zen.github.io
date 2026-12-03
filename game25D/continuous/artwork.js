@@ -1,3 +1,5 @@
+import {mountSandseaMirrors} from '../sandsea/mirror-art.js?v=half-mirrors-1';
+import {mountEffortSouthLanding} from './effort-landing-art.js?v=half-mirrors-1';
 import {CONTINUOUS_LAYOUT as L,CONTINUOUS_SCENE as C,sourcePiece,sourceToAtlas} from './layout.js?v=continuous-world-1';
 import {NORTHSEA_PEAK_COLUMNS} from '../northsea/layout.js?v=northern-sea-row-2';
 import {mountNorthseaChart} from '../northsea/chart-art.js?v=northern-sea-row-2';
@@ -7,14 +9,14 @@ import {rememberRegionVisit} from '../regions.js?v=continuous-world-1';
 import {WISDOM_SCENE} from '../wisdom/terrain.js?v=continuous-world-1';
 import {BAMBOO_SCENE} from '../bamboo/terrain.js?v=peninsula-journey-1';
 import {EFFORT_SCENE} from '../effort/terrain.js?v=peninsula-journey-1';
-import {SANDSEA_SCENE} from '../sandsea/terrain.js?v=peninsula-journey-1';
+import {SANDSEA_SCENE} from '../sandsea/terrain.js?v=half-mirrors-1';
 import {FJORD_SCENE} from '../fjord/terrain.js?v=northern-sea-row-2';
 import {PENINSULA_SCENE} from '../peninsula/terrain.js?v=peninsula-journey-1';
 import {NORTHSEA_SCENE} from '../northsea/terrain.js?v=northern-sea-row-2';
 import {WISDOM_OCCLUDERS,occluderClipPath as wisdomClip} from '../wisdom/occlusion.js?v=continuous-world-1';
 import {BAMBOO_OCCLUDERS,occluderClipPath as bambooClip} from '../bamboo/occlusion.js?v=peninsula-journey-1';
 import {EFFORT_OCCLUDERS,occluderClipPath as effortClip} from '../effort/occlusion.js?v=peninsula-journey-1';
-import {SANDSEA_OCCLUDERS,occluderClipPath as sandseaClip} from '../sandsea/occlusion.js?v=peninsula-journey-1';
+import {SANDSEA_OCCLUDERS,occluderClipPath as sandseaClip} from '../sandsea/occlusion.js?v=half-mirrors-1';
 import {FJORD_OCCLUDERS,occluderClipPath as fjordClip} from '../fjord/occlusion.js?v=peninsula-journey-1';
 import {PENINSULA_OCCLUDERS,occluderClipPath as peninsulaClip} from '../peninsula/occlusion.js?v=peninsula-journey-1';
 import {NORTHSEA_OCCLUDERS,occluderClipPath as northseaClip} from '../northsea/occlusion.js?v=northern-sea-row-2';
@@ -85,6 +87,7 @@ export async function mountContinuousArtwork({worldHost,overviewHost,terrain,bri
    }else content.style.backgroundImage='url("'+spec.art+'")';
    outer.append(content);root.append(outer);pieces.push({outer,p,map,content});
    if(p.regionId==='wisdom'&&bridgePatch){const result=await bridgePatch({worldHost:content,overviewHost:null,scene:spec.scene});if(result)patches.push(result);}
+   if(p.regionId==='sandsea'){const result=await mountSandseaMirrors({worldHost:content,scene:spec.scene});if(result)patches.push(result);}
    if(!map){
     const water=createWaterShimmer({host:content,scene:spec.scene,region:p.regionId});waters.push({water,outer,p});
     const layer=doc.createElement('div');layer.className='continuous-piece';rect(layer,p.atlasRect);layer.style.zIndex='3';worldHost.append(layer);
@@ -127,6 +130,7 @@ export async function mountContinuousArtwork({worldHost,overviewHost,terrain,bri
       root.append(core);
      }
     }
+    if(c.id==='effort-peninsula'){const result=await mountEffortSouthLanding({host:root,connection:c});if(result)patches.push(result);}
     continue;
    }
    if(['fjord-sandsea','sandsea-effort','effort-bamboo','bamboo-wisdom'].includes(c.id)){

@@ -1,0 +1,35 @@
+{
+  "dateTaipei": "2026-12-03",
+  "purpose": "Restore only the ground revealed by shrinking all four ancient mirrors to exactly half their original width and height.",
+  "source": {
+    "path": "sand-sea-region.png",
+    "nativeSize": [1672, 941],
+    "sha256": "164bd2b81cb61c4deb2a1852655bb174459b3dfdc817d17bf25c5ac894b03fa2"
+  },
+  "output": {
+    "path": "mirror-clear-ground.png",
+    "nativeSize": [1672, 941],
+    "bytes": 3202648,
+    "sha256": "6daebcf0851b7bebe7462dedea26f011c1a05e19343606fbd0630a03c501c5e9"
+  },
+  "generatedOriginal": "/workspace/generated_images/exec-1cbc866a-dd3a-4ab4-bbb5-5739706fe35a.png",
+  "promptFile": "mirror-clear-ground.prompt.txt",
+  "promptSHA256": "236944ab5a340d7032b159f6b0e5a7634bba54311a4ac60b0a84a88009a61da7",
+  "operation": "Native image_gen edit of the existing original PNG. Output PNG copied byte-for-byte without raster resizing, upsampling, external compositing or pixel manipulation. Runtime renders this plate only through soft irregular masks surrounding the four old displays and shadows. Runtime small mirrors sample the original unchanged PNG through shared native contours at exact scale 0.5.",
+  "placement": {
+    "northWest": {"sourceAnchor": [279,397], "targetAnchor": [279,397], "scale": 0.5},
+    "northEast": {"sourceAnchor": [475,394], "targetAnchor": [475,394], "scale": 0.5},
+    "southWest": {"sourceAnchor": [246,681], "targetAnchor": [246,681], "scale": 0.5},
+    "southEast": {"sourceAnchor": [476,680], "targetAnchor": [476,725], "scale": 0.5}
+  },
+  "visualInspection": [
+    "Native clean plate visually inspected: no mirrors or display posts remain; warm sand and broad existing paved avenue continue naturally through the cleared areas.",
+    "First actual browser composite revealed two residual old west display-post fragments. Irregular local cleanup contours were expanded around those exact footprints.",
+    "First actual browser composite revealed existing occlusion-only contours trimmed some frame scrollwork. Complete native source silhouettes were added to the shared mirror layout for both base and foreground."
+  ],
+  "limits": [
+    "The generated plate is not pixel-identical to its input. Only localized old-object masks reveal it; the original map is retained elsewhere.",
+    "Native 1672 by 941 artwork only. No upscaling or 4K claim.",
+    "Physical iPad Safari/PWA performance is not covered by static Chromium artwork inspection."
+  ]
+}

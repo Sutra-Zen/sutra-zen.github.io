@@ -3,7 +3,7 @@
 import {createWisdomTerrain} from '../wisdom/terrain.js?v=continuous-world-1';
 import {createBambooTerrain} from '../bamboo/terrain.js?v=peninsula-journey-1';
 import {createEffortTerrain} from '../effort/terrain.js?v=peninsula-journey-1';
-import {createSandseaTerrain} from '../sandsea/terrain.js?v=peninsula-journey-1';
+import {createSandseaTerrain} from '../sandsea/terrain.js?v=half-mirrors-1';
 import {createFjordSailingTerrain} from '../fjord/sailing-terrain.js?v=continuous-world-1';
 import {createPeninsulaTerrain} from '../peninsula/terrain.js?v=peninsula-journey-1';
 import {createNorthseaTerrain} from '../northsea/terrain.js?v=northern-sea-row-2';
@@ -48,7 +48,16 @@ export function createContinuousTerrain(options={}){
  }
  const endpoint=(regionId,other)=>localToWorld(regionId,regions[regionId].portalAccess(other).point);
  for(const [west,east]of[['fjord','sandsea'],['sandsea','effort'],['effort','bamboo'],['bamboo','wisdom']])addConnection(west+'-'+east,'road',west,east,[endpoint(west,east),endpoint(east,west)],3.6);
- for(const regionId of ['wisdom','effort'])addConnection(regionId+'-peninsula','road',regionId,'peninsula',[endpoint(regionId,'peninsula'),endpoint('peninsula',regionId)],4.2);
+ for(const regionId of ['wisdom','effort']){
+  const connection=addConnection(regionId+'-peninsula','road',regionId,'peninsula',[endpoint(regionId,'peninsula'),endpoint('peninsula',regionId)],4.2);
+  if(regionId==='effort')connection.landingProfile=Object.freeze({
+   // Native effort-south-landing.png starts 85 logical pixels inland. Its
+   // unobstructed board surface is broad at this existing endpoint, then
+   // narrows within 180 logical pixels to the original 100.8-pixel bridge.
+   // These are clear paving widths, excluding the stone kerbs and flowers.
+   artwork:'effort-south-landing-1',startPixelWidth:260,taperPixelLength:180,
+  });
+ }
  const far=endpoint('fjord','peninsula'),west=endpoint('peninsula','fjord'),farPixel=project(far),westPixel=project(west);
  addConnection('fjord-peninsula','road','fjord','peninsula',[far,unproject({x:160,y:farPixel.y},far.y),unproject({x:160,y:westPixel.y},west.y),west],3.6);
  // The four original bridge/plaza pieces keep native size. New plain, broad
@@ -81,7 +90,13 @@ export function createContinuousTerrain(options={}){
   let best=null;
   for(const connection of connections){for(let i=1;i<connection.worldPoints.length;i++){
    const a=connection.worldPoints[i-1],b=connection.worldPoints[i],q=closest({x,z},a,b),length=Math.hypot(b.x-a.x,b.z-a.z),end=connection.endpointWidth;
-   const width=end?end+(connection.width-end)*Math.min(1,Math.min(q.t,1-q.t)*length/connection.taperLength):connection.width,half=width/2;
+   let width=end?end+(connection.width-end)*Math.min(1,Math.min(q.t,1-q.t)*length/connection.taperLength):connection.width;
+   const landing=connection.landingProfile;
+   if(landing&&i===1){
+    const p=connection.points[i-1],r=connection.points[i],along=q.t*Math.hypot(r.x-p.x,r.y-p.y);
+    width+=(landing.startPixelWidth/PPU-width)*(1-clamp(along/landing.taperPixelLength));
+   }
+   const half=width/2;
    if(q.distance+radius>half+EPS)continue;
    const height=a.y+(b.y-a.y)*q.t,record={connection,...q,height};
    if(!best||q.distance<best.distance)best=record;
@@ -135,7 +150,7 @@ export function createContinuousTerrain(options={}){
  const serviceAccess=id=>{for(const[regionId,t]of Object.entries(regions)){const a=t.serviceAccess?.(id);if(a)return mapAccess(regionId,a);}return null;};
  const entry=localToWorld('wisdom',regions.wisdom.entry);
  function locate(p){const q=sample(p.x,p.z,{radius:0});const local=q.localPosition||worldToLocal(q.regionId,p);return{regionId:q.regionId,localPosition:local,pieceId:q.pieceId??null,connectionId:q.connectionId??null,transport:q.transport};}
- function inspect(){return{version:CONTINUOUS_LAYOUT.version,nativeModules:7,pieces:CONTINUOUS_PIECES.length,logicalSize:[CONTINUOUS_SCENE.width,CONTINUOUS_SCENE.height],sharedCoordinates:true,projection:CONTINUOUS_SCENE.projection,footRadius:.2,speed:5.6,seaSpeed:16.8,connections:connections.map(c=>({id:c.id,kind:c.kind,fromRegion:c.fromRegion,toRegion:c.toRegion,width:c.width,points:c.points})),routes:routes.length,regionModules:Object.fromEntries(Object.entries(regions).map(([id,t])=>[id,t.inspect()])),counters:{...counters}};}
+ function inspect(){return{version:CONTINUOUS_LAYOUT.version,nativeModules:7,pieces:CONTINUOUS_PIECES.length,logicalSize:[CONTINUOUS_SCENE.width,CONTINUOUS_SCENE.height],sharedCoordinates:true,projection:CONTINUOUS_SCENE.projection,footRadius:.2,speed:5.6,seaSpeed:16.8,connections:connections.map(c=>({id:c.id,kind:c.kind,fromRegion:c.fromRegion,toRegion:c.toRegion,width:c.width,points:c.points,...(c.landingProfile?{landingProfile:c.landingProfile}:{})})),routes:routes.length,regionModules:Object.fromEntries(Object.entries(regions).map(([id,t])=>[id,t.inspect()])),counters:{...counters}};}
  return{entry,routes,paths:routes,connections,sourceToAtlas,localToWorld,worldToLocal,locate,regionTerrain:id=>regions[id],sample,heightAt,normalAt:(x,z)=>rawAt(x,z).normal??{x:0,y:1,z:0},pixelToWorld:unproject,unprojectGround:unproject,worldToPixel:project,project,landmarkAccess,serviceAccess,portalAccess:id=>serviceAccess(id),isWalkable,nearestWalkable,solveMotion,isSailing:p=>rawAt(p.x,p.z).transport==='boat',speedAt:p=>{const q=rawAt(p.x,p.z);return q.transport==='boat'||q.regionId==='peninsula'?16.8:5.6;},isGateOpen:id=>regions[landmarkRegion.get(id)]?.isGateOpen?.(id)??true,inspect,geography:{...CONTINUOUS_SCENE,version:CONTINUOUS_LAYOUT.version,landmarks:[...landmarkRegion.keys()].map(id=>({id})),portals:[],services:[],seaSpeed:16.8,notes:{support:'Original full authored floors plus visible connection roads; ocean support always uses the boat.'}}};
 }
 export const createTerrain=createContinuousTerrain;

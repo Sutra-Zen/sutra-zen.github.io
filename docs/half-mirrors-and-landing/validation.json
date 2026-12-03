@@ -1,0 +1,165 @@
+{
+  "result": "pass",
+  "baseline": "97f6eb3323fbc31744332404a036d0f0dd7bb7a6",
+  "branch": "fix/mirror-clear-road",
+  "scope": "Four half-size mirror groups and one Effort Plains south bridgehead; other joins remain subsequent local work.",
+  "mirrorTransforms": {
+    "linearScale": 0.5,
+    "southEastTargetOffsetNative": [
+      0,
+      45
+    ],
+    "originalSourceUnchanged": true
+  },
+  "baselineReproduction": {
+    "cpuBlockedOriginalRoadProbes": 6,
+    "cpuTotalProbes": 8,
+    "actualTouchBlockedAfterWorldDistance": 2.33,
+    "evidence": [
+      {
+        "path": "/workspace/artifacts/sutrazen-mirror-join-qa/baseline-cpu.json",
+        "sha256": "97882fb3897319bbec2070ad6d2e383bdf10be374a70b7a74804ad3462f7c4c8"
+      },
+      {
+        "path": "/workspace/artifacts/sutrazen-mirror-join-qa/baseline-browser.json",
+        "sha256": "e17e77cca18c08e2cc8ad65bfb6b1501ae5a603c01a5b6f603e3142f5033a0b5"
+      }
+    ]
+  },
+  "sourceAudit": {
+    "result": "pass",
+    "checks": 23,
+    "sourceStable": true,
+    "evidence": {
+      "path": "/workspace/artifacts/sutrazen-half-mirrors/source-audit.json",
+      "sha256": "f1a5b8a88a377641a643f03843709c22fe0974f55dafc2ee155226867d69c85a"
+    }
+  },
+  "functionalCPU": {
+    "result": "pass",
+    "groups": [
+      "original-road-floor-reading-landmarks-and-other-obstacles-retained",
+      "four-complete-mirror-groups-exactly-half-and-shared-RGB-mask-collision-transform",
+      "all-eight-original-painted-road-and-forecourt-probes-clear",
+      "actual-foot-radius-mainroad-centre-and-both-inner-shoulders-bidirectional",
+      "display-bases-water-garden-and-bare-desert-remain-blocked",
+      "both-original-mindfulness-entries-and-locks-retained-no-extra-book",
+      "single-effort-south-bridgehead-existing-continuous-path-bidirectional"
+    ],
+    "evidence": {
+      "path": "/workspace/artifacts/sutrazen-mirror-join-qa/final-cpu.json",
+      "sha256": "b9f21f608827a8ad0cbec8e219e56747a3d549ce709bcbaafab377794c0992be"
+    }
+  },
+  "mirrorGeometry": {
+    "result": "pass",
+    "checks": [
+      "all original floors routes landmarks entrances and non-mirror objects unchanged",
+      "four mirror faces frame pedestals and columns use exactly half linear dimensions",
+      "full sole fits both road shoulders with 8 native pixel inset at all four mirrors",
+      "all original guide routes support continuous physical manual frame stepping both ways",
+      "reading viewpoint stays accessible and qualification stays original",
+      "no walking through mirror glass plinth water bare sand or palm beds"
+    ],
+    "walks": 12,
+    "frames": 8102,
+    "evidence": {
+      "path": "/workspace/artifacts/sutrazen-half-mirror-geometry/validation.json",
+      "sha256": "505d5e38f9b27d2e646aff7bd5a19921dee963a2335bfe88a9cb2b935040b421"
+    }
+  },
+  "landingGeometry": {
+    "result": "pass",
+    "checks": [
+      "only effort bridgehead gains a local width profile; all centres heights and other connection widths unchanged",
+      "painted full sole shoulders taper smoothly to the original bridge width",
+      "the newly painted wide shoulders were blocked before and are open now",
+      "water flowers stone kerbs and grass outside the painted deck stay blocked",
+      "existing bridge centreline passes in both directions"
+    ],
+    "walks": 12,
+    "frames": 1884,
+    "startLogicalWidth": 260,
+    "taperLogicalLength": 180,
+    "originalLogicalWidth": 100.8,
+    "evidence": {
+      "path": "/workspace/artifacts/sutrazen-effort-landing/landing-geometry.json",
+      "sha256": "3925ed758662a3d7e6429762a8239aadb324bd630ac5b6014341341606243306"
+    }
+  },
+  "browser": {
+    "result": "pass",
+    "groups": [
+      "continuous-half-mirror-art",
+      "continuous-road-both-ways-and-shoulders",
+      "mirror-reading-still-original-entry",
+      "standalone-half-mirrors-and-road",
+      "effort-south-landing-actual-touch",
+      "iphone-size-portrait-mirror-clearance"
+    ],
+    "sourceStable": true,
+    "javascriptErrors": [],
+    "httpErrors": [],
+    "actualTouchInput": true,
+    "singleOriginalCanvasAndDocumentRetained": true,
+    "unchangedProgressDuringWalking": true,
+    "changedSandseaModuleCohort": "half-mirrors-1",
+    "evidence": {
+      "path": "/workspace/artifacts/sutrazen-mirror-join-qa/browser-final/report.json",
+      "sha256": "cdb1334f27b708ce0d53582457b683c6411ab980d8ff45512074398719eb47c3"
+    }
+  },
+  "protectedSource": {
+    "result": "pass",
+    "files": 44,
+    "evidence": {
+      "path": "/workspace/artifacts/sutrazen-half-mirrors-release/protected-local.json",
+      "sha256": "14de1726751fb63f220f5364ecba7e4ea474163b9cbebd132063829489125751"
+    }
+  },
+  "initialEvidenceRetained": [
+    {
+      "path": "/workspace/artifacts/sutrazen-mirror-join-qa/initial-cpu-mask-comparison.json",
+      "sha256": "89dbefbcc4409f19be8d156772e6bce4a18e25c4bec4029f5731fa840e83b25d"
+    },
+    {
+      "path": "/workspace/artifacts/sutrazen-mirror-join-qa/browser-preflight/report.json",
+      "sha256": "69716a4b3911a1a60779edf2919d2166257b27290c208f56fa80f4f475e852cf"
+    }
+  ],
+  "initialEvidenceNotes": [
+    "Initial CPU mask oracle compared old incomplete masks with corrected source contours; changed oracle to compare the actual exact half transform, retaining initial result.",
+    "Preflight four browser operation groups passed; sourceStable was false during explicitly concurrent cache dependency/landing geometry edits. It is not counted as final frozen acceptance.",
+    "Bridgehead initial broad alpha produced double wood grain; final alpha retains the original upper30 logical pixels and takes over at30–42."
+  ],
+  "visualLimits": [
+    "The one bridgehead is a local first pass. Fine lower wood grain and the right curved edge still differ in scale/shape from the upper street.",
+    "Other modular joins are unchanged and require subsequent local review.",
+    "A rectangular tree/sea edge below this bridgehead at the lower peninsula connection is pre-existing, reproduced at the same foot position on baseline97f6eb3; it remains the next local seam to revise."
+  ],
+  "deviceLimits": "Chromium software GL, trusted circular touch and phone-size portrait simulation; not physical iPad/iPhone Safari or installed PWA.",
+  "runtimeSHA256": {
+    "game25D/bamboo/index.html": "d71b2d6b226a4221391a719a2432fe54b68ce6b0f4f230769022264d2b9f63a2",
+    "game25D/continuous/artwork.js": "8f781382917c97b0456cc899ab9b475d31cb559797bc6998da5befe8a312d810",
+    "game25D/continuous/assets/effort-south-landing.png": "81e211d6cffa793e0de633b32d57da10da0e14a0ef20840b37e967e68c3bd49c",
+    "game25D/continuous/continuous.js": "82b1225dc3e0ad9eb264d5dc2615f2aca1aa8ee32c4b1d4ffea22feab89140bf",
+    "game25D/continuous/effort-landing-art.js": "9cdd27414cfa9db0747864d34c08009122947ec150a013c22e264aa9f200b04c",
+    "game25D/continuous/index.html": "33ea86f6eb0d0c7f4a04e999944225faf90ffa8264ead884264e87f67eddef86",
+    "game25D/continuous/legacy-entry.js": "69625d12fc72f2bcfc562d5f4aec85387e14999e686011da87a2a711d49623d3",
+    "game25D/continuous/terrain.js": "8ad5622ad105dc5c100429a23613244f9b5bd2d37969ee51925503976fcd621d",
+    "game25D/effort/index.html": "3fe459f85a9c13ab665fcb70e374e69181f0ac948b5f22b675240726dac12201",
+    "game25D/fjord/index.html": "280afa67667a53aad9fef34c5a127c2cac17d35865e2c06dcead3aaa279b7870",
+    "game25D/northsea/index.html": "961d7168eda122df222032bd6c14cbd7c068598b5558e4d5c86a2c8dc277df6e",
+    "game25D/peninsula/index.html": "56f309f2c805fcbd9fd3baeed70715bbef3f690113f7dc1d0e5baf51b8a5059b",
+    "game25D/sandsea/assets/mirror-clear-ground.png": "6daebcf0851b7bebe7462dedea26f011c1a05e19343606fbd0630a03c501c5e9",
+    "game25D/sandsea/geography.js": "8b2bf760267eb8b0e084f45fe2acd8b687eb4ff214ff8a58b3efa8c737d66dce",
+    "game25D/sandsea/index.html": "4b9747efb95ad41947f8c5ea3be4bce65a8c23231c5adb45d2c5c8f3f7e58ced",
+    "game25D/sandsea/mirror-art.js": "7dfaf7030d8a6f70ea3c2ec8ce7bd2fd0bceffb0b51b13874fa889514ae76b8c",
+    "game25D/sandsea/mirror-layout.js": "30769b0a6c37df4d6c0c1bb2d8dab3bd8e39b7085282e4b6b0d3fa66aa55f6cc",
+    "game25D/sandsea/occlusion.js": "1b7564bdca35ed29fb243d1b90c0e212099973a9cbb9340e1cf6f0c6ceeea7f1",
+    "game25D/sandsea/sandsea.js": "6e67971117752f64ad89b12189e1a67a7b62677f40a5ad87fc1b33ddfc060a81",
+    "game25D/sandsea/terrain.js": "d936800e9b74f180c89a569d37e431f26f985754d8ddab9220448649984a02f9",
+    "game25D/wisdom/index.html": "78cb357518e39b6f6022bd6c2b15bd685e0b5405c085b4eab57e67cfe5399f13"
+  },
+  "release": "PR/main-root managed Pages; exact merge/run and normal-TLS public-byte proof is stored separately after publication."
+}
