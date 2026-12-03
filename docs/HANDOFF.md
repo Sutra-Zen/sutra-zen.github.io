@@ -1,3 +1,15 @@
+# WebKit 大地圖橋景整張消失（2026-12-03）
+
+基準已發布 main `a894ffbe5199d4e4fb99a7963ddb371273918227`，分支 `fix/visible-bridge-mask`。作者在iPad看到十善業道街末端只有草海岸。前輪Chromium與正式檔案核對未涵蓋此WebKit合成缺陷，不能證明實機橋景可見。
+
+真WebKitGTK2.54.3在CSS2048×945的大世界已重現：bridgePNG decode／ready／元素rect正常，但CSSmask使全橋消失；同位置mask:none立即恢復。原alpha中心255，小probe與1024×472可見，排除「SVG alpha必然全透明」推測；屬大型transform/isolation世界的CSSmask繪製問題。
+
+新版在原生1024×1536初始化沿用有效的原Gaussian SVG alpha，與既有RGB合成一次PNG，普通IMG呈現；SVG僅在初始化準備alpha，移除大型場景的CSSmask／SVGfilter。世界和總覽共用結果，image decode後才掛入；檢查橋心／外角alpha，暫用兩canvas編碼後reset1×1釋放。初輪Path2D/shadow alpha因高DPI邊緣較硬已撤回，最後恢復原Gaussian並另驗畫面。不是逐幀renderer，原素材PNG、幾何／通行／速度、舊位置回復與讀本進度都不改。
+
+只更新index→controller→artwork→bridge的局部cache cohort `visible-bridge-2`，未改的terrain維持舊query和單例。最終Gaussian WebKit雙尺寸6腳點／總覽和Chrome真DPR2／3定向3組通過，來源穩定；先行普通IMG候選另有完整往返／原生圓盤／進度保持證據，版本分開留證。原始失敗、小probe反證及最終驗證見[本輪紀錄](visible-bridge/README.md)。LinuxWebKitGTK／高DPI模擬不等於實體iPadSafari／安裝PWA；GDK2視窗API失敗保留為工具限制。發布沿原main/root managed Pages，exactSHA／run／正常TLS與正式站實際WebKit檢查記於本輪PR和 `/workspace/artifacts/sutrazen-visible-bridge-release/`。
+
+---
+
 # 精進平原至半島整段同款木橋（2026-12-03）
 
 基準 main `1e1c33a244d9aef1442e431a7838050e67ff8f0b`，分支 `fix/unified-effort-bridge`。作者指出上段新增寬木橋與半島原細欄橋硬接、露出半截屋樹。本輪用一張 imagegen 原生 1024×1536 完整長橋畫，整段同木板／木紋／尺度，中途無市場平台或欄燈，南岸才接石徑。原 PNG 與前輪素材留存，continuous 不再掛上兩座舊橋；世界與總覽一致。
