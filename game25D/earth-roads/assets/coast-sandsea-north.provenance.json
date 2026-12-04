@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-03T23:15:01.196998+00:00",
+  "project": "SutraZen",
+  "generator": "OpenAI image_gen.imagegen",
+  "file": "coast-sandsea-north.png",
+  "source": {
+    "path": "/workspace/sutrazen-map/game25D/earth-roads/assets/coast-sandsea-north.png",
+    "sha256": "b08cd03a0c27cfbb18533f279b85d0be598a9ccd6a73106658bdbb2ae9682046",
+    "native_size": [
+      2170,
+      725
+    ],
+    "mode": "RGB",
+    "bytes": 2047850
+  },
+  "original_generated_png": "/workspace/generated_images/exec-a8d71bd9-0d52-4528-9726-9688fe3b5e06.png",
+  "transparent_background": false,
+  "prompt_file": "coast-sandsea-north.prompt.txt",
+  "prompt_sha256": "7d00b97951fdd887b7b8fa5a06569f326118581448807427b3903c37a0c9d631",
+  "references": [
+    {
+      "path": "/workspace/artifacts/sutrazen-world-earth-roads/coast-sandsea-north-context.png",
+      "sha256": "97c33856438e6598a9825cf2a2300a1b9644d2056892928eb9d360274b6f8b27",
+      "native_size": [
+        2290,
+        500
+      ],
+      "mode": "RGB",
+      "bytes": 1647353
+    },
+    {
+      "path": "/workspace/sutrazen-map/game25D/earth-roads/assets/sandsea-earth-roads.png",
+      "sha256": "e14d9a105da78509a1023bb2fce854b8df27cc49adf2a75b365d79f1630675d7",
+      "native_size": [
+        1672,
+        941
+      ],
+      "mode": "RGB",
+      "bytes": 3313969
+    }
+  ],
+  "processing": "Exact untouched native imagegen PNG copied byte-for-byte. No RGB editing, code cropping, resizing, rotation, flips or upscaling. White letterbox margins remain in native file; runtime owner may alpha-exclude exterior margins using measured contentRect.",
+  "contentRect": {
+    "x": 0,
+    "y": 126,
+    "width": 2170,
+    "height": 473
+  },
+  "contentRect_measurement": "Read-only RGB/saturation row analysis plus visual inspection; rectangle selects fully painted rows and excludes white or antialiased white-border rows. No image bytes changed.",
+  "displayFrame": {
+    "left": 2488,
+    "top": 1541,
+    "width": 2290,
+    "height": 500
+  },
+  "registration": {
+    "method": "Root should remove external white letterbox using ordinary RGBA alpha preparation, and position the measured content proportionally at the intended atlas display frame; do not squeeze full native canvas into display frame.",
+    "width_based_scale": 1.055299539170507,
+    "proportional_content_height": 499.15668202764977,
+    "height_difference_from_display_frame": -0.8433179723502349,
+    "four_pixel_join": "Requested in generation prompt; not guaranteed pixel-identical. Root owns browser join inspection."
+  },
+  "review": "Viewed source, first candidate and final output. Correct sea-above/land-below orientation; warm pale sandstone/dunes replace old flat temperate grass. Upright sharp rocks and desert plants. Bottom regional desert cutoffs retain approximate x registration; rightmost distant-dune-to-sea transition remains slightly low contrast near lower right, inherited from source composition. Exact map-edge join unverified.",
+  "resolution_claim": "Native 2170x725; art content 2170x473; not 4K.",
+  "runtime_changed": false,
+  "retained_candidate": {
+    "source": {
+      "path": "/workspace/sutrazen-map/game25D/earth-roads/assets/coast-sandsea-north.candidate-fullcanvas.png",
+      "sha256": "6988ef4e759cfc70829cfe9899549a98dbe610fa3b622b73a5581e59d12f69dc",
+      "native_size": [
+        2170,
+        725
+      ],
+      "mode": "RGB",
+      "bytes": 2806846
+    },
+    "prompt_file": "coast-sandsea-north.candidate-fullcanvas.prompt.txt",
+    "reason_not_selected": "Full-canvas native 2170x725 artwork has 3:1 aspect, requiring vertical compression to fit original 4.58:1 source frame. Final keeps source strip proportions within exterior white letterbox.",
+    "original_generated_png": "/workspace/generated_images/exec-3d55e2d8-0e40-4ccc-be27-fa372b0de0d1.png"
+  }
+}

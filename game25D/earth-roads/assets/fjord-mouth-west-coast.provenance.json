@@ -1,0 +1,74 @@
+{
+  "project": "SutraZen",
+  "date_utc": "2026-12-04T01:20:56.294577+00:00",
+  "generator": "OpenAI image_gen.imagegen",
+  "transparent_background": false,
+  "source": {
+    "path": "/workspace/artifacts/sutrazen-world-earth-roads/coastal-junction-finish/fjord-mouth-west-coast.png",
+    "native_size": [
+      1254,
+      1254
+    ],
+    "mode": "RGB",
+    "bytes": 2498010,
+    "sha256": "cb936492b5583402cf2299f3fb092e6c5d71dc8f803baffc03b9aa0f6459f79a"
+  },
+  "original_generated_png": "/workspace/generated_images/exec-010b0a59-af0c-471d-84a8-baa3d0d4738b.png",
+  "prompt_file": "/workspace/artifacts/sutrazen-world-earth-roads/coastal-junction-finish/fjord-mouth-west-coast.prompt.txt",
+  "prompt_sha256": "b0fff5ef13b6401ac5db4d5387560e37df6756b0a4e2f22107fd961d527b7b3b",
+  "references": [
+    {
+      "path": "/workspace/artifacts/world-earth-roads/coastal-ownership/fjord-mouth-left-wide-mounted.png",
+      "native_size": [
+        900,
+        900
+      ],
+      "mode": "RGB",
+      "bytes": 1275569,
+      "sha256": "c874feb192a686fb012386ea394eb5ed679f06b2862d24cd462a154904193266"
+    }
+  ],
+  "original_context_frame": [
+    1000,
+    1450,
+    900,
+    900
+  ],
+  "display_frame": {
+    "left": 1040.1913875598086,
+    "top": 1594.9760765550238,
+    "width": 579.9043062200957,
+    "height": 394.7368421052631
+  },
+  "source_content_frame": {
+    "left": 56,
+    "top": 202,
+    "width": 808,
+    "height": 550
+  },
+  "ownership_file": "/workspace/artifacts/sutrazen-world-earth-roads/coastal-junction-finish/fjord-mouth-west-coast.ownership.json",
+  "checks": {
+    "sea-corridor": {
+      "logicalBand": [
+        720,
+        0,
+        870,
+        650
+      ],
+      "worldX": [
+        1720,
+        1870
+      ],
+      "sampleWater": 243,
+      "samples": 243,
+      "note": "Blue-water colour sample; white surf/foam would be treated separately. Final actual boat envelope remains parent runtime QA."
+    }
+  },
+  "resolution_statement": "Untouched original native PNG; displayed source crop is native ownership, not rewritten or upsampled source. No4K claim.",
+  "root_cause": "The previous rectangle truncated a missing physical seaward rock face; alpha alone could not create a shore. New opaque native artist rock coast is selected with a contour through low turf/soil/open water.",
+  "known_limits": [
+    "Native diagnostic preview and sample tests are not a final real-browser acceptance.",
+    "Native/frame aspect and exact source-crop mapping are recorded; no false equality/native-size claim.",
+    "Exterior RGB detail in generated image outside ownedContour is not used by the proposed runtime."
+  ]
+}

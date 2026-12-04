@@ -1,0 +1,460 @@
+{
+  "candidate": "candidate-11-static",
+  "scope": "CPU read-only source11 native bridge rebind: identical original recipe/material/native-module bytes and nine metadata preserve prior affine/mask arithmetic proof; freshly read encoded/native PNG and nine core pixels. No browser/GPU/visual acceptance.",
+  "createdUTC": "2026-12-04T10:53:47.242630+00:00",
+  "baseline": "3bd4fb0a399071274277aac0c179a2569d3e9249",
+  "sourceSHA256": {
+    "game25D/earth-roads/wisdom-bridges.js": "41ab16940a8884396a50e7fa8f3850640ebfbb52b990b532a1182a1713d14110",
+    "game25D/wisdom/bridge-art.js": "ba22662fe48acff3fd03fc1dfc8f7cd732fec25a66d9e80dad1c541851395738",
+    "game25D/wisdom/assets/wisdom-wood-bridges-source.png": "73d2b72dba72f6d2025d98fc0f8aceb6c430b35d66aa5188d128e42e89445fdb",
+    "game25D/continuous/continuous.js": "3cb2a0ad2c7b8f0693ba74deaa23501c1231fd8244a84c3b900b7724b9e3a0fa",
+    "game25D/continuous/artwork.js": "ac857d65df632300b9b263056631b02852b10c429b1de2c4bf687451a2b18572",
+    "game25D/wisdom/wisdom.js": "f30fe7636d0cb57f24d34175325125f77ef627c270f8873e13f007afb86cdeea",
+    "game25D/earth-roads/paint.js": "ae2aa32421d1f81e043990dc05e78c71cb0331935fd0d9f26ea003fdfae3de8a",
+    "game25D/earth-roads/prepared/manifest.js": "9891848725b111a001fd18c09dec784afc84182575b10e1dad69008121f31e7f"
+  },
+  "sourceBinding": {
+    "expectedFrozenBuildInputSHA256": "c500b4479ea0c8f157e8c2ec06c133017ba8579f9c15b76aef24fbf9d83cf5d0",
+    "compiledInputSHA256": "c500b4479ea0c8f157e8c2ec06c133017ba8579f9c15b76aef24fbf9d83cf5d0",
+    "independentlyRecomputedCurrentInputSHA256": "c500b4479ea0c8f157e8c2ec06c133017ba8579f9c15b76aef24fbf9d83cf5d0",
+    "matchesFreeze": true,
+    "inputFiles": 647,
+    "differentInputFiles": []
+  },
+  "originalSources": [
+    {
+      "file": "game25D/wisdom/bridge-art.js",
+      "sourceSHA256": "ba22662fe48acff3fd03fc1dfc8f7cd732fec25a66d9e80dad1c541851395738",
+      "baselineSHA256": "ba22662fe48acff3fd03fc1dfc8f7cd732fec25a66d9e80dad1c541851395738",
+      "baselineByteIdentical": true
+    },
+    {
+      "file": "game25D/wisdom/assets/wisdom-wood-bridges-source.png",
+      "sourceSHA256": "73d2b72dba72f6d2025d98fc0f8aceb6c430b35d66aa5188d128e42e89445fdb",
+      "baselineSHA256": "73d2b72dba72f6d2025d98fc0f8aceb6c430b35d66aa5188d128e42e89445fdb",
+      "baselineByteIdentical": true
+    }
+  ],
+  "patchCounts": {
+    "old": 9,
+    "new": 9,
+    "compiledMetadata": 9
+  },
+  "allNineRecipesExactlyEqual": true,
+  "affine": {
+    "matrixMaxDifference": 0,
+    "sourceToTargetAnchorMaxError": 1.1368683772161603e-13,
+    "coordinateProof": "The old CSS piece+image bounds translations cancel; native crop subtracts bounds then base placement adds them back. Both apply the same affine once, then the original regional display scale."
+  },
+  "mask": {
+    "horizontalStopsPercent": [
+      0,
+      9,
+      91,
+      100
+    ],
+    "verticalStopsPercent": [
+      0,
+      10,
+      83,
+      100
+    ],
+    "composition": "horizontal alpha multiplied by vertical alpha",
+    "sourceRecipeMatches": true,
+    "pixelCentreSamples": 61490,
+    "maximumArithmeticDifference": 3.3306690738754696e-16
+  },
+  "patches": [
+    {
+      "id": "north-landing-1",
+      "recipeExactlyEqual": true,
+      "matrixMaxDifference": 0,
+      "anchorMaxError": 5.684341886080802e-14,
+      "maskArithmeticMaxDifference": 3.3306690738754696e-16,
+      "compiledOpaqueCore": {
+        "RGBA": [
+          240,
+          180,
+          130,
+          255
+        ],
+        "native": [
+          451,
+          211
+        ]
+      },
+      "coreCoordinateMatches": true
+    },
+    {
+      "id": "north-landing-2",
+      "recipeExactlyEqual": true,
+      "matrixMaxDifference": 0,
+      "anchorMaxError": 0,
+      "maskArithmeticMaxDifference": 3.3306690738754696e-16,
+      "compiledOpaqueCore": {
+        "RGBA": [
+          253,
+          215,
+          169,
+          255
+        ],
+        "native": [
+          576,
+          211
+        ]
+      },
+      "coreCoordinateMatches": true
+    },
+    {
+      "id": "north-landing-3",
+      "recipeExactlyEqual": true,
+      "matrixMaxDifference": 0,
+      "anchorMaxError": 0,
+      "maskArithmeticMaxDifference": 2.220446049250313e-16,
+      "compiledOpaqueCore": {
+        "RGBA": [
+          250,
+          197,
+          144,
+          255
+        ],
+        "native": [
+          687,
+          211
+        ]
+      },
+      "coreCoordinateMatches": true
+    },
+    {
+      "id": "north-landing-4",
+      "recipeExactlyEqual": true,
+      "matrixMaxDifference": 0,
+      "anchorMaxError": 0,
+      "maskArithmeticMaxDifference": 2.220446049250313e-16,
+      "compiledOpaqueCore": {
+        "RGBA": [
+          251,
+          205,
+          157,
+          255
+        ],
+        "native": [
+          793,
+          211
+        ]
+      },
+      "coreCoordinateMatches": true
+    },
+    {
+      "id": "rear-bridge-1",
+      "recipeExactlyEqual": true,
+      "matrixMaxDifference": 0,
+      "anchorMaxError": 2.842170943040401e-14,
+      "maskArithmeticMaxDifference": 2.220446049250313e-16,
+      "compiledOpaqueCore": {
+        "RGBA": [
+          252,
+          200,
+          103,
+          255
+        ],
+        "native": [
+          386,
+          211
+        ]
+      },
+      "coreCoordinateMatches": true
+    },
+    {
+      "id": "rear-bridge-2",
+      "recipeExactlyEqual": true,
+      "matrixMaxDifference": 0,
+      "anchorMaxError": 1.1368683772161603e-13,
+      "maskArithmeticMaxDifference": 3.3306690738754696e-16,
+      "compiledOpaqueCore": {
+        "RGBA": [
+          244,
+          197,
+          115,
+          255
+        ],
+        "native": [
+          516,
+          211
+        ]
+      },
+      "coreCoordinateMatches": true
+    },
+    {
+      "id": "rear-bridge-3",
+      "recipeExactlyEqual": true,
+      "matrixMaxDifference": 0,
+      "anchorMaxError": 2.842170943040401e-14,
+      "maskArithmeticMaxDifference": 3.3306690738754696e-16,
+      "compiledOpaqueCore": {
+        "RGBA": [
+          254,
+          206,
+          121,
+          255
+        ],
+        "native": [
+          636,
+          211
+        ]
+      },
+      "coreCoordinateMatches": true
+    },
+    {
+      "id": "rear-bridge-4",
+      "recipeExactlyEqual": true,
+      "matrixMaxDifference": 0,
+      "anchorMaxError": 5.684341886080802e-14,
+      "maskArithmeticMaxDifference": 2.220446049250313e-16,
+      "compiledOpaqueCore": {
+        "RGBA": [
+          254,
+          222,
+          142,
+          255
+        ],
+        "native": [
+          740,
+          211
+        ]
+      },
+      "coreCoordinateMatches": true
+    },
+    {
+      "id": "rear-bridge-5",
+      "recipeExactlyEqual": true,
+      "matrixMaxDifference": 0,
+      "anchorMaxError": 1.1368683772161603e-13,
+      "maskArithmeticMaxDifference": 3.3306690738754696e-16,
+      "compiledOpaqueCore": {
+        "RGBA": [
+          253,
+          211,
+          115,
+          255
+        ],
+        "native": [
+          842,
+          211
+        ]
+      },
+      "coreCoordinateMatches": true
+    }
+  ],
+  "runtimeRetirement": [
+    {
+      "file": "game25D/continuous/continuous.js",
+      "oldCSSMountRetired": true
+    },
+    {
+      "file": "game25D/continuous/artwork.js",
+      "oldCSSMountRetired": true
+    },
+    {
+      "file": "game25D/wisdom/wisdom.js",
+      "oldCSSMountRetired": true
+    }
+  ],
+  "compiled": {
+    "file": "game25D/earth-roads/prepared/regions-wisdom.ae38bae66f7b7cde.png",
+    "pngSHA256": "ae38bae66f7b7cdea668de958238dd7c3d0772d03b4cc41f66a64978f1d78aa3",
+    "manifestPNG_SHA256": "ae38bae66f7b7cdea668de958238dd7c3d0772d03b4cc41f66a64978f1d78aa3",
+    "encodedPNGMatches": true,
+    "encodedPNGUnchangedFromSource6": true,
+    "native": [
+      1964,
+      801
+    ],
+    "actualFullRGBA_SHA256": "ba8f9cd5ed0dfe6efbb795b62cfc2a4fc894160cf2a8e8c0cd782206dfc01d24",
+    "manifestFullRGBA_SHA256": "ba8f9cd5ed0dfe6efbb795b62cfc2a4fc894160cf2a8e8c0cd782206dfc01d24",
+    "fullRGBA_SHA256Matches": true,
+    "fullNativeRGBAUnchangedFromSource6": true,
+    "nativeBridgesVersion": "wisdom-native-bridges-1",
+    "allMetadataCoreAlpha255": true,
+    "allActualPNGCoreAlpha255": true,
+    "actualCorePixels": [
+      {
+        "id": "north-landing-1",
+        "native": [
+          451,
+          211
+        ],
+        "RGBA": [
+          240,
+          180,
+          130,
+          255
+        ]
+      },
+      {
+        "id": "north-landing-2",
+        "native": [
+          576,
+          211
+        ],
+        "RGBA": [
+          253,
+          215,
+          169,
+          255
+        ]
+      },
+      {
+        "id": "north-landing-3",
+        "native": [
+          687,
+          211
+        ],
+        "RGBA": [
+          250,
+          197,
+          147,
+          255
+        ]
+      },
+      {
+        "id": "north-landing-4",
+        "native": [
+          793,
+          211
+        ],
+        "RGBA": [
+          251,
+          207,
+          160,
+          255
+        ]
+      },
+      {
+        "id": "rear-bridge-1",
+        "native": [
+          386,
+          211
+        ],
+        "RGBA": [
+          252,
+          200,
+          103,
+          255
+        ]
+      },
+      {
+        "id": "rear-bridge-2",
+        "native": [
+          516,
+          211
+        ],
+        "RGBA": [
+          244,
+          197,
+          115,
+          255
+        ]
+      },
+      {
+        "id": "rear-bridge-3",
+        "native": [
+          636,
+          211
+        ],
+        "RGBA": [
+          254,
+          206,
+          121,
+          255
+        ]
+      },
+      {
+        "id": "rear-bridge-4",
+        "native": [
+          740,
+          211
+        ],
+        "RGBA": [
+          254,
+          222,
+          142,
+          255
+        ]
+      },
+      {
+        "id": "rear-bridge-5",
+        "native": [
+          842,
+          211
+        ],
+        "RGBA": [
+          253,
+          211,
+          115,
+          255
+        ]
+      }
+    ],
+    "encodedPNGUnchangedFromSource7": true,
+    "fullNativeRGBAUnchangedFromSource7": true,
+    "encodedPNGUnchangedFromSource8": true,
+    "fullNativeRGBAUnchangedFromSource8": true,
+    "encodedPNGUnchangedFromSource9": true,
+    "fullNativeRGBAUnchangedFromSource9": true,
+    "encodedPNGUnchangedFromSource10": true,
+    "fullNativeRGBAUnchangedFromSource10": true
+  },
+  "limits": [
+    "Full decoded RGBA equality here binds the compiled PNG to its manifest proof; it does not prove old CSS browser rasterization is byte-identical or the world compositing displays every bridge.",
+    "Core opacity alone is insufficient evidence of wood visibility because the underlying base artwork is opaque. Actual parent Chrome/WebKit pixel acceptance is separate.",
+    "No app/docs/provenance, source PNG, compiled image, browser/GPU or publication was changed/executed."
+  ],
+  "issues": [],
+  "sourceChanges": [],
+  "sourceStable": true,
+  "result": "independent-static-source11-native-bridge-rebind-pass; browser-visual-separate",
+  "releaseStatus": "Source11 static evidence only. Actual source11 visual QA is separate.",
+  "lineageProof": {
+    "previousIndependentBridgeReview": "/workspace/artifacts/sutrazen-world-earth-roads/release-audit-final/candidate-10-static/native-bridge-independent-review.json",
+    "previousReviewSHA256": "f49ed81ce64b2d47d41fdccae0ec4eb09f848b4aa21bd36e9628c5c40f966b6a",
+    "originalModuleMaterialAndNativeRecipeByteIdentity": [
+      {
+        "file": "game25D/earth-roads/wisdom-bridges.js",
+        "currentSHA256": "41ab16940a8884396a50e7fa8f3850640ebfbb52b990b532a1182a1713d14110",
+        "candidate10SHA256": "41ab16940a8884396a50e7fa8f3850640ebfbb52b990b532a1182a1713d14110",
+        "byteIdentical": true
+      },
+      {
+        "file": "game25D/wisdom/bridge-art.js",
+        "currentSHA256": "ba22662fe48acff3fd03fc1dfc8f7cd732fec25a66d9e80dad1c541851395738",
+        "candidate10SHA256": "ba22662fe48acff3fd03fc1dfc8f7cd732fec25a66d9e80dad1c541851395738",
+        "byteIdentical": true
+      },
+      {
+        "file": "game25D/wisdom/assets/wisdom-wood-bridges-source.png",
+        "currentSHA256": "73d2b72dba72f6d2025d98fc0f8aceb6c430b35d66aa5188d128e42e89445fdb",
+        "candidate10SHA256": "73d2b72dba72f6d2025d98fc0f8aceb6c430b35d66aa5188d128e42e89445fdb",
+        "byteIdentical": true
+      }
+    ],
+    "compiledAllNineMetadataExactlyEqualToPrevious": true,
+    "arithmeticReplayed": false,
+    "arithmeticReusedOnlyForIdenticalRecipesAndImplementation": true,
+    "nativeCorrectionsAppendOnly": {
+      "file": "game25D/earth-roads/native-corrections.js",
+      "previousSHA256": "64deb8e5d2b457ed158b34ad0d9e67b9b0485548c28437fff113c9397201367e",
+      "previousExactPrefixBytes": 6817,
+      "currentBytes": 6817,
+      "currentSHA256": "64deb8e5d2b457ed158b34ad0d9e67b9b0485548c28437fff113c9397201367e",
+      "previousExactPrefixPreserved": true
+    }
+  },
+  "endReadback": {
+    "utc": "2026-12-04T10:53:47.246604+00:00",
+    "selectedSourceFiles": 8,
+    "allSelectedSHA256StillMatch": true,
+    "includesPreparedManifest": true
+  },
+  "auditPhase": "candidate-11-static"
+}

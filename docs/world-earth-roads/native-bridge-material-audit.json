@@ -1,0 +1,560 @@
+{
+  "phase": "candidate-11-static",
+  "scope": "Untouched baseline source/recipe metadata plus actual original mount inspected in a data-only DOM; not browser rendering or final-pixel acceptance.",
+  "version": "wisdom-native-bridges-1",
+  "source": "game25D/wisdom/assets/wisdom-wood-bridges-source.png",
+  "sourceSHA256": "73d2b72dba72f6d2025d98fc0f8aceb6c430b35d66aa5188d128e42e89445fdb",
+  "sourceNative": {
+    "width": 1964,
+    "height": 801,
+    "mode": "RGB"
+  },
+  "sourceBaselineByteIdentical": true,
+  "originalRecipeModule": "game25D/wisdom/bridge-art.js",
+  "originalRecipeModuleSHA256": "ba22662fe48acff3fd03fc1dfc8f7cd732fec25a66d9e80dad1c541851395738",
+  "originalRecipeModuleBaselineByteIdentical": true,
+  "patches": 9,
+  "originalRecipeExactlyEqual": true,
+  "originalMasks": {
+    "horizontal": "linear-gradient(to right,transparent,#000 9%,#000 91%,transparent)",
+    "vertical": "linear-gradient(to bottom,transparent,#000 10%,#000 83%,transparent)"
+  },
+  "originalMaskComposition": "horizontal alpha multiplied by vertical alpha; x9%/91%,y10%/83%",
+  "originalMaskRecipeMatches": true,
+  "preparedWContainsAllNineCoreAlpha255": true,
+  "maximumNativeBridgeMatrixDifference": 0,
+  "maximumNativeBridgeAnchorError": 1.1368683772161603e-13,
+  "nativeBridgeRuntimeFiles": [
+    "game25D/wisdom/wisdom.js",
+    "game25D/continuous/continuous.js",
+    "game25D/continuous/artwork.js"
+  ],
+  "oldCSSBridgeMountRetired": true,
+  "preparedOwner": "regions/wisdom native PNG; no nine extra PNG files or new imagegen source",
+  "metadata": {
+    "patches": [
+      {
+        "bounds": [
+          422,
+          163,
+          482,
+          249
+        ],
+        "id": "north-landing-1",
+        "matrix": [
+          1.325,
+          0,
+          0.6625,
+          1.9166666666666667,
+          -257.37499999999994,
+          -76.5
+        ],
+        "opaqueCore": {
+          "RGBA": [
+            240,
+            180,
+            130,
+            255
+          ],
+          "native": [
+            451,
+            211
+          ]
+        },
+        "source": [
+          [
+            446,
+            138
+          ],
+          [
+            486,
+            138
+          ],
+          [
+            434,
+            162
+          ]
+        ],
+        "target": [
+          [
+            425,
+            188
+          ],
+          [
+            478,
+            188
+          ],
+          [
+            425,
+            234
+          ]
+        ]
+      },
+      {
+        "bounds": [
+          550,
+          163,
+          602,
+          249
+        ],
+        "id": "north-landing-2",
+        "matrix": [
+          1.169942196531792,
+          0.05317919075144509,
+          0.4578034682080925,
+          2.0208092485549134,
+          -163.6323699421966,
+          -122.61965317919078
+        ],
+        "opaqueCore": {
+          "RGBA": [
+            253,
+            215,
+            169,
+            255
+          ],
+          "native": [
+            576,
+            211
+          ]
+        },
+        "source": [
+          [
+            559,
+            139
+          ],
+          [
+            597,
+            138
+          ],
+          [
+            550,
+            162
+          ]
+        ],
+        "target": [
+          [
+            554,
+            188
+          ],
+          [
+            598,
+            188
+          ],
+          [
+            554,
+            234
+          ]
+        ]
+      },
+      {
+        "bounds": [
+          671,
+          163,
+          703,
+          249
+        ],
+        "id": "north-landing-3",
+        "matrix": [
+          0.7058823529411765,
+          0,
+          0.12276214833759591,
+          2,
+          188.5242966751918,
+          -90
+        ],
+        "opaqueCore": {
+          "RGBA": [
+            250,
+            197,
+            144,
+            255
+          ],
+          "native": [
+            687,
+            211
+          ]
+        },
+        "source": [
+          [
+            665,
+            139
+          ],
+          [
+            699,
+            139
+          ],
+          [
+            661,
+            162
+          ]
+        ],
+        "target": [
+          [
+            675,
+            188
+          ],
+          [
+            699,
+            188
+          ],
+          [
+            675,
+            234
+          ]
+        ]
+      },
+      {
+        "bounds": [
+          777,
+          163,
+          809,
+          249
+        ],
+        "id": "north-landing-4",
+        "matrix": [
+          0.8216833095577746,
+          0.06562054208273894,
+          -0.17118402282453637,
+          1.9029957203994294,
+          176.3780313837376,
+          -128.6191155492154
+        ],
+        "opaqueCore": {
+          "RGBA": [
+            251,
+            205,
+            157,
+            255
+          ],
+          "native": [
+            793,
+            211
+          ]
+        },
+        "source": [
+          [
+            765,
+            140
+          ],
+          [
+            794,
+            139
+          ],
+          [
+            770,
+            164
+          ]
+        ],
+        "target": [
+          [
+            781,
+            188
+          ],
+          [
+            805,
+            188
+          ],
+          [
+            781,
+            234
+          ]
+        ]
+      },
+      {
+        "bounds": [
+          330,
+          163,
+          441,
+          249
+        ],
+        "id": "rear-bridge-1",
+        "matrix": [
+          0.9380710659898477,
+          -0.046700507614213196,
+          0.9771573604060914,
+          1.868020304568528,
+          -128.22741116751266,
+          -48.95837563451778
+        ],
+        "opaqueCore": {
+          "RGBA": [
+            252,
+            200,
+            103,
+            255
+          ],
+          "native": [
+            386,
+            211
+          ]
+        },
+        "source": [
+          [
+            366,
+            136
+          ],
+          [
+            446,
+            138
+          ],
+          [
+            341,
+            160
+          ]
+        ],
+        "target": [
+          [
+            348,
+            188
+          ],
+          [
+            425,
+            188
+          ],
+          [
+            348,
+            234
+          ]
+        ]
+      },
+      {
+        "bounds": [
+          464,
+          163,
+          571,
+          249
+        ],
+        "id": "rear-bridge-2",
+        "matrix": [
+          1.0357751277683134,
+          -0.02612152186257808,
+          0.38841567291311757,
+          1.9068710959681998,
+          -78.98807495741053,
+          -62.453151618398635
+        ],
+        "opaqueCore": {
+          "RGBA": [
+            244,
+            197,
+            115,
+            255
+          ],
+          "native": [
+            516,
+            211
+          ]
+        },
+        "source": [
+          [
+            486,
+            138
+          ],
+          [
+            559,
+            139
+          ],
+          [
+            477,
+            162
+          ]
+        ],
+        "target": [
+          [
+            478,
+            188
+          ],
+          [
+            554,
+            188
+          ],
+          [
+            478,
+            234
+          ]
+        ]
+      },
+      {
+        "bounds": [
+          584,
+          163,
+          690,
+          249
+        ],
+        "id": "rear-bridge-3",
+        "matrix": [
+          1.1302752293577982,
+          -0.028134556574923548,
+          0.14128440366972478,
+          1.9131498470948012,
+          -96.27155963302751,
+          -59.21834862385322
+        ],
+        "opaqueCore": {
+          "RGBA": [
+            254,
+            206,
+            121,
+            255
+          ],
+          "native": [
+            636,
+            211
+          ]
+        },
+        "source": [
+          [
+            597,
+            138
+          ],
+          [
+            665,
+            139
+          ],
+          [
+            594,
+            162
+          ]
+        ],
+        "target": [
+          [
+            598,
+            188
+          ],
+          [
+            675,
+            188
+          ],
+          [
+            598,
+            234
+          ]
+        ]
+      },
+      {
+        "bounds": [
+          687,
+          163,
+          796,
+          249
+        ],
+        "id": "rear-bridge-4",
+        "matrix": [
+          1.2479391249207357,
+          -0.029169308814204185,
+          -0.3639822447685479,
+          1.9251743817374762,
+          -122.7159162967661,
+          -59.209892200380466
+        ],
+        "opaqueCore": {
+          "RGBA": [
+            254,
+            222,
+            142,
+            255
+          ],
+          "native": [
+            740,
+            211
+          ]
+        },
+        "source": [
+          [
+            699,
+            139
+          ],
+          [
+            765,
+            140
+          ],
+          [
+            706,
+            163
+          ]
+        ],
+        "target": [
+          [
+            699,
+            188
+          ],
+          [
+            781,
+            188
+          ],
+          [
+            699,
+            234
+          ]
+        ]
+      },
+      {
+        "bounds": [
+          791,
+          163,
+          897,
+          249
+        ],
+        "id": "rear-bridge-5",
+        "matrix": [
+          1.085209003215434,
+          -0.04930332261521972,
+          -0.48231511254019294,
+          1.7256162915326902,
+          10.385852090032216,
+          -12.713826366559488
+        ],
+        "opaqueCore": {
+          "RGBA": [
+            253,
+            211,
+            115,
+            255
+          ],
+          "native": [
+            842,
+            211
+          ]
+        },
+        "source": [
+          [
+            794,
+            139
+          ],
+          [
+            864,
+            141
+          ],
+          [
+            806,
+            166
+          ]
+        ],
+        "target": [
+          [
+            805,
+            188
+          ],
+          [
+            880,
+            188
+          ],
+          [
+            805,
+            234
+          ]
+        ]
+      }
+    ],
+    "rendering": "original nine affine registrations and multiplied linear-mask alpha baked into the W native PNG; no runtime affine or CSS mask",
+    "source": "game25D/wisdom/assets/wisdom-wood-bridges-source.png",
+    "sourceNative": [
+      1964,
+      801
+    ],
+    "version": "wisdom-native-bridges-1"
+  },
+  "issues": [],
+  "result": "original-recipe-and-prepared-metadata-pass-browser-pixels-separate"
+}

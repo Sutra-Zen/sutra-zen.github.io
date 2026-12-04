@@ -1,0 +1,161 @@
+{
+  "scope": "Frozen J4 metadata/source geometry only; no actual underlay-object or rendered art acceptance. Snow counters and binary retirement counters are separate operations and must not be summed as unique final changes.",
+  "configuredFrames": [
+    "northern-join-4"
+  ],
+  "rows": [
+    {
+      "id": "northern-join-4",
+      "native": {
+        "width": 1254,
+        "height": 1254,
+        "mode": "RGBA"
+      },
+      "snowMetadata": {
+        "RGBChanged": 0,
+        "alphaChangedPixels": 201513,
+        "eligibleSnowPixels": 205206,
+        "kind": "reviewed-bare-snow-only-one-sided-native-source-selection",
+        "outsideGateAlphaChanged": 0,
+        "protectedAlphaChanged": 0,
+        "protectionRimLogical": 12,
+        "shadeAware": true,
+        "widthLogical": 56,
+        "widthNative": 109.72500000000001
+      },
+      "ownershipMetadata": {
+        "RGBChanged": 0,
+        "kind": "binary-source-fragment-retired-to-complete-underlay-object",
+        "objects": [
+          {
+            "alphaChanged": 159909,
+            "id": "left-frame-cropped-rock-pebble-and-shrub-group-return-complete-underlay",
+            "nativeContour": [
+              [
+                0,
+                80
+              ],
+              [
+                270,
+                80
+              ],
+              [
+                370,
+                130
+              ],
+              [
+                390,
+                210
+              ],
+              [
+                390,
+                295
+              ],
+              [
+                340,
+                325
+              ],
+              [
+                250,
+                345
+              ],
+              [
+                235,
+                380
+              ],
+              [
+                235,
+                490
+              ],
+              [
+                240,
+                580
+              ],
+              [
+                160,
+                600
+              ],
+              [
+                95,
+                630
+              ],
+              [
+                90,
+                655
+              ],
+              [
+                0,
+                675
+              ]
+            ],
+            "pixels": 163140
+          }
+        ],
+        "outsideRetiredAlphaChanged": 0
+      },
+      "objects": [
+        {
+          "id": "left-frame-cropped-rock-pebble-and-shrub-group-return-complete-underlay",
+          "coveragePixelCenters": 163140,
+          "reportedCoveragePixels": 163140,
+          "actualRetirementAlphaChanged": 159909,
+          "checks": {
+            "finiteNativeContour": true,
+            "id": true,
+            "contour": true,
+            "coveragePixels": true,
+            "actualAlphaChanges": true
+          }
+        }
+      ],
+      "retirementCoverageSum": 163140,
+      "actualRetirementAlphaChanges": 159909,
+      "checks": {
+        "preparedParent": true,
+        "snowMetadata": true,
+        "ownershipMetadata": true,
+        "uniformNativeScale": true,
+        "snowLogicalWidth": true,
+        "snowNativeWidth": true,
+        "snowKind": true,
+        "snowShadeAware": true,
+        "snowProtectionRim": true,
+        "snowRGB": true,
+        "snowProtected": true,
+        "snowOutsideGate": true,
+        "eligibleSnowPixels": true,
+        "snowAlphaChangedPixels": true,
+        "retireKind": true,
+        "retireRGB": true,
+        "retireOutside": true,
+        "retireObjectCount": true
+      }
+    }
+  ],
+  "issues": [],
+  "result": "northern-J4-snow-and-binary-ownership-metadata-pass-visual-separate",
+  "phase": "candidate-11-static",
+  "lineage": {
+    "source7Report": "/workspace/artifacts/sutrazen-world-earth-roads/prepared-art-build/candidate-7/report.json",
+    "oldPrefixReference": "/workspace/artifacts/sutrazen-world-earth-roads/release-audit-final/renderer-unfrozen-review-source/game25D/earth-roads/native-corrections.js",
+    "oldPrefixBytes": 3127,
+    "oldPrefixSHA256": "ff1372bb015a4341f6e391f8ff79dec27529eff3b7bdc09dc03403f66a16ed1a",
+    "source7NativeModuleSHA256": "ff1372bb015a4341f6e391f8ff79dec27529eff3b7bdc09dc03403f66a16ed1a",
+    "oldPrefixMatchesSource7": true,
+    "currentModuleStartsWithExactSource7Prefix": true,
+    "currentNativeModuleSHA256": "64deb8e5d2b457ed158b34ad0d9e67b9b0485548c28437fff113c9397201367e",
+    "appendedSuffixSHA256": "a40ff92df5c20dec65e37aebd02675538f6ccd0ffa0ffb91e60df002eb6d3f3f",
+    "sharedSnowHelperSHA256": "ad625db24c1b76acfe2db0c80e4536db3b7601868430fd872c89961f8e13b84f",
+    "source7SharedSnowHelperSHA256": "ad625db24c1b76acfe2db0c80e4536db3b7601868430fd872c89961f8e13b84f",
+    "sharedSnowHelperUnchanged": true
+  },
+  "pipeline": {
+    "snowAfterOldPixelRestore": true,
+    "retirementAfterSnow": true,
+    "toBlobAfterRetirement": true,
+    "inspectCarriesSnow": true,
+    "inspectCarriesOwnership": true,
+    "builderCarriesSnow": true,
+    "builderCarriesOwnership": true
+  }
+}

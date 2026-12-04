@@ -1,0 +1,52 @@
+{
+  "id": "northern-calm-four-complete-v3",
+  "tool": "image_gen.imagegen",
+  "operation": "Edit viewed local reference(s), opaque3:2 complete native painting",
+  "originalGeneratedPath": "/workspace/generated_images/exec-d8f51103-664d-4f60-aca0-061815b803d5.png",
+  "originalGeneratedRetained": true,
+  "sourcePNG": "/workspace/artifacts/sutrazen-world-earth-roads/northern-contour-review/other-peaks/generated-calm-four-v3/northern-calm-four-complete.png",
+  "sourceSHA256": "a0b462c8f8500065acfb88ee185ccb1e7d2dc10fc2f984c0b948de0f36e5498a",
+  "originalGeneratedSHA256": "a0b462c8f8500065acfb88ee185ccb1e7d2dc10fc2f984c0b948de0f36e5498a",
+  "sourceByteIdenticalToOriginalGenerated": true,
+  "sourceNative": {
+    "width": 1536,
+    "height": 1024
+  },
+  "exactToolPromptFile": "/workspace/artifacts/sutrazen-world-earth-roads/northern-contour-review/other-peaks/generated-calm-four-v3/exact-tool-prompt.txt",
+  "exactToolPromptSHA256": "40934d476626c29636d51fac57f7dddcf67e4e8e8ccdb32174f598414e40cb99",
+  "exactToolPromptHasTerminalLF": false,
+  "toolInputMatchesSavedPrompt": true,
+  "referencedImagePaths": [
+    "/workspace/generated_images/exec-a395c99c-3ffd-463f-9210-95d3b427209e.png"
+  ],
+  "references": [
+    {
+      "path": "/workspace/generated_images/exec-a395c99c-3ffd-463f-9210-95d3b427209e.png",
+      "sha256": "14b6dea4ec6210381ac0da4079b0f573f076641878d5de932b3165626c7fb60c",
+      "native": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "transparentBackground": false,
+  "worldFrame": [
+    7700,
+    10,
+    1101,
+    734
+  ],
+  "nativeToWorldScale": {
+    "x": 0.716796875,
+    "y": 0.716796875
+  },
+  "normalizationOrResamplingAppliedToRawSource": false,
+  "originalGeometryAnchorsCampsOrSourcePNGModified": false,
+  "rawPersonallyViewed": true,
+  "review": "Preferred raw source: internal imagegen rectangle removed; full mounted frame-boundary/material acceptance remains parent-owned",
+  "limits": [
+    "Raw imagegen reference edit cannot assert exact original feature-pixel equality; principal summit registration requires mounted review.",
+    "Source image/frame boundaries require whole-object ownership; no broad vegetation transparency.",
+    "This is not a final application screenshot or browser pass."
+  ]
+}

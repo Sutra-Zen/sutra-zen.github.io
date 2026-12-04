@@ -1,0 +1,55 @@
+{
+  "date_utc": "2026-12-03T23:11:52.525705+00:00",
+  "project": "SutraZen",
+  "generator": "OpenAI image_gen.imagegen",
+  "file": "game25D/earth-roads/assets/coast-fjord-south.png",
+  "source": {
+    "path": "/workspace/sutrazen-map/game25D/earth-roads/assets/coast-fjord-south.png",
+    "sha256": "c442b6d8cd0d7f85d2bebd451fc08135ec6687b82475740c3eb6cc8ee51c527a",
+    "native_size": [
+      2173,
+      724
+    ],
+    "mode": "RGB",
+    "bytes": 2459482
+  },
+  "original_generated_png": "/workspace/generated_images/exec-ab72de29-5c99-4ea0-8750-c884453ab078.png",
+  "transparent_background": false,
+  "prompt_file": "coast-fjord-south.prompt.txt",
+  "references": [
+    {
+      "path": "/workspace/artifacts/sutrazen-world-earth-roads/coast-fjord-south-context.png",
+      "sha256": "d2fdc230ce44e99ec52a9f912ec4c977216cd677897c6477ff6e4aafae11cbfa",
+      "native_size": [
+        2289,
+        500
+      ],
+      "mode": "RGB",
+      "bytes": 1938597
+    }
+  ],
+  "display_frame": {
+    "space": "world atlas logical pixels",
+    "left": 220,
+    "top": 2836,
+    "width": 2289,
+    "height": 500
+  },
+  "source_content_frame": {
+    "left": 0,
+    "top": 124,
+    "width": 2173,
+    "height": 475,
+    "note": "Imagegen supplied an opaque white letterbox above and below the panoramic painting. This is the painted content rectangle; any runtime framing/alpha must omit the bars. The archived/generated PNG is untouched."
+  },
+  "processing": "Exact untouched native imagegen PNG copied byte-for-byte. No RGB editing, cropping, resizing or upscaling. Metadata and read-only pixel analysis only.",
+  "scope": "Fully repainted continuous south fjord coast strip; land above, sea below; original geography/scene-edge buildings and paths retained. Upright physical cliffs/rocks/vegetation, opaque sharp water, grass and flower banks; warm earth for any visible ground paths.",
+  "visual_review": {
+    "performed": true,
+    "method": "Inspected entire native PNG through view_image",
+    "result": "Crisp physical shore with coherent warm upper-left lighting and upright rooted foliage. No visible translucent ghost trees, inverted cliffs, tiled grass band, new labels, NPCs or depth-of-field blur. Partial original scene structures and major shore/inlet layout retained.",
+    "limitation": "Runtime composite and seam alpha are owned by root agent and have not been inspected in this subtask."
+  },
+  "runtime_changed": false,
+  "resolution_claim": "Native 2173×724 PNG with a 2173×475 painted panorama; no 4K or native 2289px claim."
+}

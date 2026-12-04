@@ -1,0 +1,239 @@
+{
+  "project": "SutraZen",
+  "created_utc": "2026-12-04",
+  "revision": "v2-complete-closed-capes",
+  "scope": "Artifact-only fjord sea-mouth replacement after v3 atlas review rejected the old source rectangular cliff silhouette. No app/geometry/traffic changes.",
+  "generator": "OpenAI image_gen.imagegen",
+  "file": "/workspace/artifacts/sutrazen-world-earth-roads/link-refinements/fjord-sea-mouth-v2.png",
+  "native_size": [
+    1283,
+    1226
+  ],
+  "mode": "RGB",
+  "bytes": 2380802,
+  "sha256": "05a336c5e0fe368706343eaafe82149e035c313e908f5ab3a9ccc82b4229eade",
+  "original_generated_png": "/workspace/generated_images/exec-2657f4f2-6377-40d3-94d4-0bed6bb9aa62.png",
+  "prompt_file": "fjord-sea-mouth-v2.prompt.txt",
+  "prompt_sha256": "18197772b837fd2fe83121455af182cec63cc9c2423c00bf51906c34cbad84ff",
+  "transparent_background": false,
+  "content_rect_native": {
+    "left": 0,
+    "top": 0,
+    "width": 1283,
+    "height": 1226
+  },
+  "letterbox": "None; full opaque native image, no border or padding.",
+  "logical_frame": {
+    "left": 1250,
+    "top": 1150,
+    "width": 1150,
+    "height": 1100,
+    "native_to_logical_scale_x": 0.8963367108339828,
+    "native_to_logical_scale_y": 0.8972267536704731
+  },
+  "final_generation_references": [
+    {
+      "file": "/workspace/generated_images/exec-9977ece2-6782-455c-86b9-04771ab302a3.png",
+      "native_size": [
+        1283,
+        1226
+      ],
+      "sha256": "51604aaf87320b292d9f6918e8ace994e6e4260a8308776d135e53c2c413bfb0",
+      "role": "First complete curved-cape attempt, then locally shortened to ensure clear true northwest sailing turn."
+    }
+  ],
+  "initial_v2_references": [
+    {
+      "file": "/workspace/artifacts/sutrazen-world-earth-roads/link-refinements/fjord-sea-mouth.png",
+      "native_size": [
+        1283,
+        1226
+      ],
+      "sha256": "a9a8c27df81ebdae5a8a4e3574d0209fe12177ec7226db638700ae4136017ccc",
+      "role": "Previous v1 registered harbor/landmark and painting style reference; its tall rectangular top/side cliffs were explicitly rejected and removed."
+    },
+    {
+      "file": "/workspace/artifacts/world-earth-roads/preintegration-v3/atlas-r1c0.png",
+      "native_size": [
+        2048,
+        945
+      ],
+      "sha256": "7fa28bb81460ab30a24e02d6a22207215f4c457f3dc83bb90911321ef4a3c06e",
+      "role": "Actual composed v3 world view, personally inspected to identify the rectangular cliff-wall failure."
+    }
+  ],
+  "previous_source_context": {
+    "file": "/workspace/artifacts/sutrazen-world-earth-roads/fjord-sea-mouth-context.png",
+    "native_size": [
+      1150,
+      1100
+    ],
+    "sha256": "6a6b61e1aad06dd11eb8ce578b33180e769af7f269c52d500c3b0d71ef3d3b5e",
+    "role": "Original registered harbor context; not ingested into final correction call."
+  },
+  "source_chain": {
+    "first_v2_generated_png": "/workspace/generated_images/exec-9977ece2-6782-455c-86b9-04771ab302a3.png",
+    "first_v2_prompt": "/workspace/artifacts/sutrazen-world-earth-roads/link-refinements/fjord-sea-mouth-v2-attempt1.prompt.txt",
+    "first_v2_prompt_sha256": "3ed780637dd569cfeb8d5277005923c58d48fb24d59465018fd20f81ce4aa3d4",
+    "first_v2_preserved_png": "/workspace/artifacts/sutrazen-world-earth-roads/link-refinements/fjord-sea-mouth-v2-attempt1.png",
+    "first_v2_review": "/workspace/artifacts/sutrazen-world-earth-roads/link-refinements/fjord-sea-mouth-v2-attempt1.review.json",
+    "refinement_reason": "First complete capes solved top/edge clipping, but northern detached reefs could intrude on the real northwest turn. The final imagegen edit removed them and shortened the two capes so the upper420logical pixels are open sea."
+  },
+  "processing": "Exact untouched native PNG copied byte-for-byte. All substantive object/silhouette edits by imagegen. No code painting, RGB manipulation, crop, resize, upscale, flip, rotation or whole-image translation. Parent performs normalized display/alpha and integration.",
+  "sailing": {
+    "vertical_atlas_centre_x": 1795,
+    "vertical_atlas_y": [
+      1475,
+      2025
+    ],
+    "vertical_clear_width_logical": 144,
+    "vertical_local_bounds": [
+      473,
+      325,
+      617,
+      875
+    ],
+    "vertical_sample_summary": {
+      "count": 243,
+      "water": 243,
+      "failed": []
+    },
+    "northwest_atlas_leg": [
+      [
+        1795,
+        1475
+      ],
+      [
+        743.75,
+        1400
+      ]
+    ],
+    "northwest_test_offsets_logical": [
+      -72,
+      0,
+      72
+    ],
+    "northwest_sample_summary": {
+      "count": 243,
+      "water": 243,
+      "failed": []
+    }
+  },
+  "review": {
+    "native_visually_inspected": true,
+    "root_cause": "Old source cliffs/trees reached top and upper side frame boundaries and therefore pasted as a rectangular wall on the open-ocean atlas. Its clean individual painting did not imply a valid full coastal silhouette.",
+    "final_silhouette": "Two distinct complete short curving headlands extend from the original lower mainland, with fully closed low northern tips and visible sea around their north/outer silhouettes. Top420logical is ocean only, protecting the true northwest boat turn as well as the central vertical lane. Upper-half left/right frame edges are water, without clipped trees or high rocks. Harbor/crane/vessel/pavilion stay registered. No alpha deletion, ghost plants, blur or rectangular walls.",
+    "water_margins": [
+      {
+        "region": "top250",
+        "local_bounds": [
+          0,
+          0,
+          1150,
+          250
+        ],
+        "raw_blue_pixel_fraction": 0.9982205,
+        "note": "Small non-blue fractions are pale wave highlights; full region visually inspected for absence of land/trees/rock."
+      },
+      {
+        "region": "left-upper-half-edge",
+        "local_bounds": [
+          0,
+          0,
+          4,
+          550
+        ],
+        "raw_blue_pixel_fraction": 1.0,
+        "note": "Small non-blue fractions are pale wave highlights; full region visually inspected for absence of land/trees/rock."
+      },
+      {
+        "region": "right-upper-half-edge",
+        "local_bounds": [
+          1146,
+          0,
+          1150,
+          550
+        ],
+        "raw_blue_pixel_fraction": 1.0,
+        "note": "Small non-blue fractions are pale wave highlights; full region visually inspected for absence of land/trees/rock."
+      },
+      {
+        "region": "boat-corridor",
+        "local_bounds": [
+          473,
+          325,
+          617,
+          875
+        ],
+        "raw_blue_pixel_fraction": 0.9998573,
+        "note": "Small non-blue fractions are pale wave highlights; full region visually inspected for absence of land/trees/rock."
+      },
+      {
+        "region": "expanded-top420",
+        "local_bounds": [
+          0,
+          0,
+          1150,
+          420
+        ],
+        "raw_blue_pixel_fraction": 0.9984711,
+        "note": "Full band visually contains only ocean and tiny white wave highlights. No old reef or tree ghosts."
+      }
+    ],
+    "registered_bottom_landmarks": [
+      {
+        "feature": "harbor-crane",
+        "NCC": 0.88163,
+        "native_offset": [
+          0,
+          1
+        ],
+        "logical_offset": [
+          0.0,
+          0.8972
+        ]
+      },
+      {
+        "feature": "harbor-vessel",
+        "NCC": 0.8995,
+        "native_offset": [
+          0,
+          1
+        ],
+        "logical_offset": [
+          0.0,
+          0.8972
+        ]
+      },
+      {
+        "feature": "bottom-pavilion-roof",
+        "NCC": 0.88269,
+        "native_offset": [
+          -1,
+          0
+        ],
+        "logical_offset": [
+          -0.8963,
+          0.0
+        ]
+      },
+      {
+        "feature": "right-lower-cliff",
+        "NCC": 0.66507,
+        "native_offset": [
+          0,
+          1
+        ],
+        "logical_offset": [
+          0.0,
+          0.8972
+        ]
+      }
+    ],
+    "landmark_limit": "Harbor/crane/vessel/roof moved by approximately0..0.9logical pixel vs previous source in selected patches; minor imagegen redraw exists. Earlier v1 source itself was approximately4..5logical pixels from original context. No per-pixel identity claim.",
+    "qa_file": "/workspace/artifacts/sutrazen-world-earth-roads/link-refinements/fjord-sea-mouth-v2.review.json",
+    "qa_limits": "Blue-pixel threshold is not physical navigation; tiny pale white waves do not always pass. Selected landmarks are evidence of registration, not pixel identity; parent must verify final atlas seams and traffic.",
+    "clarity": "Upright solid pines, low flowers, complete natural rock tips, uniform sharp paint and coherent upper-left light. No transparent tree deletion, ghost cliffs, DOF, blur, rectangular image cuts, new houses/NPCs/text."
+  },
+  "resolution_claim": "Native1283x1226, logical frame1150x1100. No native logical-dimension or4K claim; original generation files preserved."
+}

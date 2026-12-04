@@ -1,9 +1,14 @@
+import {NORTHSEA_COMPONENT_EXCLUSIONS} from '../earth-roads/northsea-context.js?v=world-earth-roads-1';
+import {prepareSceneryPainting,SCENERY_PLATES} from '../earth-roads/scenery.js?v=world-earth-roads-1';
+import {preparedEarthSource} from '../earth-roads/paint.js?v=world-earth-roads-1';
+import {prepareWorldOcean} from '../earth-roads/ocean-material.js?v=world-earth-roads-1';
+import {mountNorthernScenery} from '../earth-roads/northern-scenery.js?v=world-earth-roads-1';
+import {CONTINUOUS_SCENE,sourcePiece} from '../continuous/layout.js?v=continuous-world-1';
 import {NORTHSEA_CHART,NORTHSEA_ISLAND_LAYOUT,NORTHSEA_SNOW_LAYOUT} from './layout.js?v=northern-sea-row-2';
 
 const VERSION='northern-sea-row-2';
-const SOURCE_URL=new URL('./assets/northsea-region.png',import.meta.url).href;
+const SOURCE_URL=new URL('../earth-roads/assets/northsea-earth-roads.png',import.meta.url).href;
 const WATER_URL=new URL('./assets/ocean-water-tile.png',import.meta.url).href;
-const COAST_URL=new URL('./assets/northern-coast-tile.png',import.meta.url).href;
 const PEAKS_URL=new URL('./assets/northern-peaks-cutout.png',import.meta.url).href;
 const PEAKS_WIDTH=1671,PEAKS_HEIGHT=941;
 const W=NORTHSEA_CHART.width,H=NORTHSEA_CHART.height;
@@ -21,14 +26,20 @@ export const NORTHSEA_VISUAL_CLIPS=Object.freeze({
  wisdom:[[1177,486],[1199,432],[1237,391],[1286,367],[1336,336],[1394,314],[1457,306],[1519,311],[1572,336],[1606,379],[1631,429],[1652,480],[1662,531],[1650,574],[1615,603],[1560,624],[1494,628],[1431,626],[1369,615],[1305,603],[1253,579],[1201,552],[1175,518]],
 });
 
-// The extracted native-alpha coast has no old sky, ocean, ice or boats.
-// Windows end in the low forest/valleys; none cut a main mountain diagonally.
+// Original named-peak registrations. The historical contours below describe the
+// preserved reference only; complete foreland paintings now own all pixels.
+// Trace the low valleys around complete mountain silhouettes. The effort
+// massif needs both shoulders (roughly x680–950), while the camp's full stair
+// and dock footprint remains in the first group. Only these short contour
+// edges feather; the original native mountain/tree alpha is never dissolved.
 const SNOW_GROUPS=Object.freeze([
- {id:'mindfulness',dx:NORTHSEA_SNOW_LAYOUT.offset.x,dy:0,camp:true,window:{left:0,right:750,fadeLeft:60,fadeRight:80}},
- {id:'effort',dx:2300,dy:0,window:{left:730,right:930,fadeLeft:18,fadeRight:24}},
- {id:'calm-four',dx:3000,dy:0,window:{left:930,right:1320,fadeLeft:20,fadeRight:30}},
- {id:'discrimination',dx:3670,dy:0,window:{left:1320,right:1671,fadeLeft:28,fadeRight:48}},
+ {id:'mindfulness',dx:NORTHSEA_SNOW_LAYOUT.offset.x,dy:0,anchor:545,camp:true,contour:[[-5,-5],[676,-5],[690,47],[714,77],[741,101],[747,128],[724,149],[707,176],[719,207],[735,231],[722,257],[708,281],[691,340],[-5,340]]},
+ {id:'effort',dx:2300,dy:0,anchor:800,contour:[[798,92],[814,104],[831,125],[842,147],[863,158],[880,173],[900,184],[919,210],[944,235],[965,251],[950,270],[911,285],[840,310],[711,310],[684,280],[659,264],[674,245],[660,230],[672,214],[685,198],[702,187],[715,173],[740,157],[762,130],[781,117]]},
+ {id:'calm-four',dx:3000,dy:0,anchor:1100,contour:[[897,169],[915,135],[943,127],[973,104],[1002,108],[1030,105],[1067,104],[1095,106],[1127,89],[1160,94],[1192,107],[1220,107],[1252,131],[1285,146],[1311,154],[1322,180],[1345,203],[1354,228],[1342,252],[1321,279],[1291,310],[1020,320],[904,310],[864,279],[880,254],[904,229],[924,202],[914,185]]},
+ {id:'discrimination',dx:3670,dy:0,anchor:1430,contour:[[1347,175],[1376,143],[1397,123],[1418,103],[1445,109],[1475,127],[1500,143],[1527,168],[1563,173],[1604,151],[1632,134],[1676,134],[1676,320],[1320,320],[1279,288],[1262,269],[1282,246],[1310,224],[1334,199]]},
 ]);
+const snowCache=new WeakMap();
+
 
 const pointBounds=polygon=>({left:Math.min(...polygon.map(p=>p[0])),right:Math.max(...polygon.map(p=>p[0])),top:Math.min(...polygon.map(p=>p[1])),bottom:Math.max(...polygon.map(p=>p[1]))});
 const percent=(value,total)=>value/total*100+'%';
@@ -53,6 +64,7 @@ function maskURL(polygon,{camp=false,islandId=null}={}){
  if(islandId==='energy'||islandId==='wisdom')exclusions+='<polygon fill="black" points="'+CONCENTRATION_CROWN_CONTOUR.map(p=>p.join(',')).join(' ')+'" filter="url(#crownEdge)"/>';
  if(islandId==='wisdom')exclusions+='<ellipse fill="black" cx="1190" cy="538" rx="20" ry="15"/>';
  if(camp)exclusions+='<path fill="black" d="M755,50 H1000 V280 H755 Z"/>';
+ for(const polygon of NORTHSEA_COMPONENT_EXCLUSIONS[islandId]||[])exclusions+='<polygon fill="black" points="'+polygon.map(p=>p.join(',')).join(' ')+'"/>';
  const clean=mask('clean','<rect width="'+SW+'" height="'+SH+'" fill="white"/>'+exclusions);
  // SVG filters precede a mask on the same element. Mask the child first,
  // then filter its enclosing group so the actual alpha outline is feathered.
@@ -63,36 +75,30 @@ function maskURL(polygon,{camp=false,islandId=null}={}){
  const svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+SW+'" height="'+SH+'" viewBox="0 0 '+SW+' '+SH+'"><defs><filter id="edge" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="'+edge+'"/></filter><filter id="crisp" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="1.15"/></filter><filter id="crownEdge" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="2.5"/></filter>'+outline+crisp+clean+'</defs><g mask="url(#clean)">'+outer+inner+'</g></svg>';
  return 'url("data:image/svg+xml,'+encodeURIComponent(svg)+'")';
 }
-function fragment(doc,{id,dx,dy,polygon,island=false,camp=false,peak=false,window:range=null},alphaMasks){
+function fragment(doc,{id,dx,dy,polygon,island=false,camp=false},alphaMasks,islandSource=SOURCE_URL){
  const node=doc.createElement('div');node.className='northsea-chart-fragment';
  node.dataset.componentId=id;node.dataset.offsetX=String(dx);node.dataset.offsetY=String(dy);
- node.dataset.sourceWidth=String(peak?PEAKS_WIDTH:SW);node.dataset.sourceHeight=String(peak?PEAKS_HEIGHT:SH);
+ node.dataset.sourceWidth=String(SW);node.dataset.sourceHeight=String(SH);
  if(island){node.dataset.islandId=id;node.dataset.crispIsland='';}
  if(camp){node.dataset.northseaCamp='';node.dataset.crispDock='';}
- node.dataset.edgeFeather=peak?'native-alpha':island?'9':'1.15';
- let mask;
- if(peak){
-  node.dataset.peakWindow=JSON.stringify(range);node.dataset.naturalAlpha='';
-  const at=value=>percent(value,PEAKS_WIDTH);
-  mask='linear-gradient(to right,transparent '+at(range.left)+',#000 '+at(range.left+range.fadeLeft)+',#000 '+at(range.right-range.fadeRight)+',transparent '+at(range.right)+')';
- }else{const cached=alphaMasks?.get(id);if(!cached)throw Error('北境地景遮罩尚未準備好。');mask='url("'+cached+'")';}
- Object.assign(node.style,{left:percent(dx,W),top:percent(dy,H),width:percent(peak?PEAKS_WIDTH:SW,W),height:percent(peak?PEAKS_HEIGHT:SH,H),backgroundImage:'url("'+(peak?PEAKS_URL:SOURCE_URL)+'")',maskImage:mask,webkitMaskImage:mask});
+ node.dataset.edgeFeather=island?'9':'1.15';
+ const cached=alphaMasks?.get(id);if(!cached)throw Error('北境地景遮罩尚未準備好。');const mask='url("'+cached+'")';
+ Object.assign(node.style,{left:percent(dx,W),top:percent(dy,H),width:percent(SW,W),height:percent(SH,H),backgroundImage:'url("'+islandSource+'")',maskImage:mask,webkitMaskImage:mask});
  return node;
 }
-function createChart(doc,copy,alphaMasks){
+function snowFragment(doc,asset){
+ const {group,bounds}=asset,node=doc.createElement('img');node.className='northsea-chart-fragment northsea-chart-snow-fragment';node.alt='';node.draggable=false;node.src=asset.url;
+ node.dataset.componentId=group.id;node.dataset.offsetX=String(group.dx);node.dataset.offsetY=String(group.dy);node.dataset.sourceWidth=String(asset.painting.sourceNative[0]);node.dataset.sourceHeight=String(asset.painting.sourceNative[1]);node.dataset.preparedAlpha='complete-native-foreland';node.dataset.edgeFeather='native complete-object ownership and connected sea';node.dataset.peakContour=JSON.stringify(asset.painting.spec.ownedContour||null);node.dataset.sourceBounds=JSON.stringify(bounds);node.dataset.paintingId=asset.painting.spec.id;
+ if(group.camp){node.dataset.northseaCamp='';node.dataset.crispDock='';}
+ Object.assign(node.style,{left:percent(group.dx+bounds.left,W),top:percent(group.dy+bounds.top,H),width:percent(bounds.width,W),height:'auto',maxWidth:'none',display:'block',pointerEvents:'none'});return node;
+}
+async function createChart(doc,copy,alphaMasks,islandSource,snow,waterURL){
  const chart=doc.createElement('div');chart.className='northsea-chart';chart.dataset.chartCopy=copy;chart.setAttribute('aria-hidden','true');
- const water=doc.createElement('div');water.className='northsea-chart-water';water.style.backgroundImage='url("'+WATER_URL+'")';water.style.backgroundSize=percent(1254,W)+' auto';chart.append(water);
- const northernFill=doc.createElement('div');northernFill.className='northsea-chart-northern-fill';chart.append(northernFill);
- // Alternating native coast tiles meet matching edge colours. A short overlap
- // and edge mask keep the connected northern land from acquiring panel seams.
- const coastWidth=1694.16,coastHeight=564.72,step=1594.16;
- for(let index=0,left=-60;left<W;index++,left+=step){
-  const coast=doc.createElement('div');coast.className='northsea-chart-coast';coast.dataset.coastTile=String(index);
-  Object.assign(coast.style,{left:percent(left,W),top:'0',width:percent(coastWidth,W),height:percent(coastHeight,H),backgroundImage:'url("'+COAST_URL+'")',transform:index%2?'scaleX(-1)':'none'});chart.append(coast);
- }
- for(const group of SNOW_GROUPS)chart.append(fragment(doc,{...group,peak:true},alphaMasks));
- for(const component of NORTHSEA_ISLAND_LAYOUT)chart.append(fragment(doc,{id:component.id,dx:component.offset.x,dy:component.offset.y,polygon:NORTHSEA_VISUAL_CLIPS[component.id],island:true},alphaMasks));
- return chart;
+ const water=doc.createElement('div');water.className='northsea-chart-water';water.style.backgroundImage='url("'+waterURL+'")';water.style.backgroundSize=percent(1254,W)+' auto';chart.append(water);
+ const northern=await mountNorthernScenery({host:chart,space:'source'});
+ for(const asset of snow.assets)chart.append(snowFragment(doc,asset));
+ for(const component of NORTHSEA_ISLAND_LAYOUT)chart.append(fragment(doc,{id:component.id,dx:component.offset.x,dy:component.offset.y,polygon:NORTHSEA_VISUAL_CLIPS[component.id],island:true},alphaMasks,islandSource));
+ return{chart,northern};
 }
 function decodeImage(doc,url){return new Promise((resolve,reject)=>{
  const image=new doc.defaultView.Image();
@@ -100,6 +106,61 @@ function decodeImage(doc,url){return new Promise((resolve,reject)=>{
  image.onerror=()=>reject(Error('北境美術暫時無法載入。'));image.src=url;
 });}
 async function loadImage(doc,url){const image=await decodeImage(doc,url);return{url,width:image.naturalWidth,height:image.naturalHeight};}
+async function prepareSnow(doc){
+ const saved=snowCache.get(doc);if(saved){saved.references++;return saved.promise;}
+ const entry={references:1,assets:[],source:{url:PEAKS_URL,width:PEAKS_WIDTH,height:PEAKS_HEIGHT,role:'preserved original registration reference; current mountain paintings are listed separately'},promise:null};snowCache.set(doc,entry);
+ entry.promise=(async()=>{
+  for(const group of SNOW_GROUPS){
+   const paintings=SCENERY_PLATES.filter(item=>item.peakGroup===group.id);
+   if(!paintings.length)throw Error('北境完整山岸圖像尚未準備完成。');
+   for(const spec of paintings){
+   const painting=await prepareSceneryPainting(doc,spec.id),scale=NORTHSEA_CHART.sourceScale;
+   const piece=sourcePiece('northsea',{x:(group.dx+group.anchor)*scale,y:group.dy*scale});
+   if(!piece)throw Error('北境完整雪峰配準位置不符。');
+   const origin={x:group.dx*scale+piece.offset.x,y:group.dy*scale+piece.offset.y};
+   const bounds={left:(spec.left-origin.x)/scale,top:(spec.top-origin.y)/scale,width:spec.width/scale,height:spec.height/scale};
+   bounds.right=bounds.left+bounds.width;bounds.bottom=bounds.top+bounds.height;
+   const image=await decodeImage(doc,painting.url);
+   if(image.naturalWidth!==painting.crop[2]||image.naturalHeight!==painting.crop[3])throw Error('北境完整山岸原生尺寸不符。');
+   entry.assets.push({group,bounds,url:painting.url,painting,origin});
+   }
+  }
+  return entry;
+ })().catch(error=>{if(snowCache.get(doc)===entry)snowCache.delete(doc);throw error;});
+ return entry.promise;
+}
+const entryReference=snow=>({...snow.source});
+function releaseSnow(doc,snow){
+ snow.references--;if(snow.references===0&&snowCache.get(doc)===snow)snowCache.delete(doc);
+ // The shared scenery preparation cache owns these ordinary file URLs.
+}
+
+/** A peak group belongs to its representative peak's rigid atlas piece. Its
+ * complete native silhouette must travel together, including any decorative
+ * shoulder outside the old source chart's vertical cut. Camp geometry and
+ * native registration are unchanged. */
+export async function mountNorthseaPeaks({host,space='atlas'}={}){
+ if(!host?.ownerDocument||!host.append)throw new TypeError('North Sea peaks need an existing artwork host.');
+ if(space!=='atlas')throw new TypeError('Independent North Sea peaks use atlas coordinates.');
+ const doc=host.ownerDocument,snow=await prepareSnow(doc),root=doc.createElement('div'),groups=[];
+ root.className='continuous-northsea-peaks';root.setAttribute('aria-hidden','true');Object.assign(root.style,{position:'absolute',inset:'0',pointerEvents:'none'});
+ try{
+  for(const asset of snow.assets){
+   const {group,bounds}=asset,scale=NORTHSEA_CHART.sourceScale,piece=sourcePiece('northsea',{x:(group.dx+group.anchor)*scale,y:group.dy*scale});
+   if(!piece)throw Error('北境完整雪峰位置不符。');
+   const origin={x:group.dx*scale+piece.offset.x,y:group.dy*scale+piece.offset.y},node=snowFragment(doc,asset);
+   node.classList.add('continuous-northsea-peak-fragment');node.dataset.atlasPiece=piece.id;node.dataset.atlasOriginX=String(origin.x);node.dataset.atlasOriginY=String(origin.y);
+   Object.assign(node.style,{position:'absolute',left:percent(origin.x+bounds.left*scale,CONTINUOUS_SCENE.width),top:percent(origin.y+bounds.top*scale,CONTINUOUS_SCENE.height),width:percent(bounds.width*scale,CONTINUOUS_SCENE.width),height:'auto'});
+   await node.decode();root.append(node);groups.push({id:group.id,piece:piece.id,origin,anchor:{nativeX:group.anchor,atlasX:origin.x+group.anchor*scale},nativeFragment:{...bounds},camp:Boolean(group.camp),painting:{id:asset.painting.spec.id,sourceNative:asset.painting.sourceNative,worldFrame:[asset.painting.spec.left,asset.painting.spec.top,asset.painting.spec.width,asset.painting.spec.height],precompiled:asset.painting.precompiled===true}});
+  }
+  host.append(root);
+ }catch(error){root.remove();releaseSnow(doc,snow);throw error;}
+ let disposed=false;
+ return{
+  inspect:()=>({version:VERSION,kind:'four complete registered painted peak forelands in atlas space',space,groups:groups.map(group=>({...group,origin:{...group.origin},anchor:{...group.anchor},nativeFragment:{...group.nativeFragment}})),originalReference:{width:PEAKS_WIDTH,height:PEAKS_HEIGHT,sourceUnmodified:true},uniformScale:NORTHSEA_CHART.sourceScale,clippedBySourceRect:false,maskBackend:'ordinary prepared native RGBA PNG',canvasAppended:false,perFrameWork:false,disposed}),
+  dispose(){if(disposed)return;disposed=true;root.remove();releaseSnow(doc,snow);},
+ };
+}
 async function prepareAlphaMasks(doc){
  const cache=new Map();
  // Some wide transformed scenes miscompose filtered SVG CSS masks. Rasterize
@@ -122,16 +183,20 @@ async function prepareAlphaMasks(doc){
 export async function mountNorthseaChart({worldHost,overviewHost,sourceImage,scene}={}){
  if(!worldHost?.ownerDocument||!overviewHost?.append)throw new TypeError('North Sea artwork needs both existing chart hosts.');
  const doc=worldHost.ownerDocument;
- const [assets,alphaMasks]=await Promise.all([Promise.all([loadImage(doc,SOURCE_URL),loadImage(doc,WATER_URL),loadImage(doc,COAST_URL),loadImage(doc,PEAKS_URL)]),prepareAlphaMasks(doc)]);
- if(assets[0].width!==SW||assets[0].height!==SH)throw Error('北境原畫尺寸不符。');
- if(assets[3].width!==PEAKS_WIDTH||assets[3].height!==PEAKS_HEIGHT)throw Error('北境雪峰圖像尺寸不符。');
  if(scene&&(scene.artworkWidth!==W||scene.artworkHeight!==H))throw Error('北境大海圖尺寸不符。');
- const hosts=[worldHost,overviewHost],charts=hosts.map((host,index)=>{host.classList.add('northsea-chart-host');const chart=createChart(doc,index?'overview':'world',alphaMasks);host.append(chart);return chart;});
+ const islandSource=(await preparedEarthSource(doc,'northsea')).url;
+ const ocean=await prepareWorldOcean(doc);
+ const hosts=[worldHost,overviewHost],charts=[],northern=[],snowReady=prepareSnow(doc);let assets,alphaMasks,snow;
+ try{
+  [assets,alphaMasks,snow]=await Promise.all([Promise.all([loadImage(doc,islandSource),loadImage(doc,ocean.url)]),prepareAlphaMasks(doc),snowReady]);
+  if(assets[0].width!==SW||assets[0].height!==SH)throw Error('北境原畫尺寸不符。');
+  for(const [index,host] of hosts.entries()){const mounted=await createChart(doc,index?'overview':'world',alphaMasks,islandSource,snow,ocean.url);host.classList.add('northsea-chart-host');host.append(mounted.chart);charts.push(mounted.chart);northern.push(mounted.northern);}
+ }catch(error){charts.forEach(chart=>chart.remove());northern.forEach(layer=>layer.dispose());const preparedSnow=snow||await snowReady.catch(()=>null);if(preparedSnow)releaseSnow(doc,preparedSnow);hosts.forEach(host=>host.classList.remove('northsea-chart-host'));throw error;}
  if(sourceImage)sourceImage.dataset.northseaSource='';
  let disposed=false;
  const components=NORTHSEA_ISLAND_LAYOUT.map(component=>{const visualBounds=pointBounds(NORTHSEA_VISUAL_CLIPS[component.id]);return{id:component.id,center:{...component.center},offset:{...component.offset},sourceSize:{width:SW,height:SH},sourceBounds:{...component.sourceBounds},visualBounds,worldVisualBounds:{left:visualBounds.left+component.offset.x,right:visualBounds.right+component.offset.x,top:visualBounds.top+component.offset.y,bottom:visualBounds.bottom+component.offset.y}};});
  return{
-  inspect:()=>({version:VERSION,kind:'native painted fragments on a wider horizontal chart',nativeChart:{width:W,height:H},sourceArtwork:{width:SW,height:SH},logicalScale:NORTHSEA_CHART.sourceScale,islandsPerCopy:5,copies:charts.length,components,snowGroups:SNOW_GROUPS.map(g=>({id:g.id,offset:{x:g.dx,y:g.dy},camp:Boolean(g.camp),window:{...g.window}})),campCopies:charts.length,campNaturalAlpha:true,snowArtwork:{width:PEAKS_WIDTH,height:PEAKS_HEIGHT,uniformScale:1,registration:{x:0,y:0}},islandHaloAlphaEdge:9,islandInteriorsRetainCrispMask:true,campDockRetainsCrispMask:true,assets:assets.map(a=>({...a})),originalArtworkNotResampled:true,maskBackend:'prepared-png-alpha',maskCacheCount:alphaMasks.size,alphaMaskRender:{source:'runtime SVG vector alpha only',format:'PNG',nativeSize:{width:SW,height:SH},cacheCount:alphaMasks.size,canvasAppended:false,perFrameWork:false},disposed}),
-  dispose(){if(disposed)return;disposed=true;charts.forEach(chart=>chart.remove());alphaMasks.clear();hosts.forEach(host=>host.classList.remove('northsea-chart-host'));if(sourceImage)delete sourceImage.dataset.northseaSource;},
+  inspect:()=>({version:VERSION,kind:'native painted fragments on a wider horizontal chart',nativeChart:{width:W,height:H},sourceArtwork:{width:SW,height:SH},logicalScale:NORTHSEA_CHART.sourceScale,islandsPerCopy:5,copies:charts.length,components,snowGroups:snow.assets.map(({group:g,bounds,painting})=>({id:g.id,offset:{x:g.dx,y:g.dy},camp:Boolean(g.camp),ownershipWorld:painting.spec.ownedContour||null,nativeFragment:{...bounds},painting:painting.spec.id,sourceNative:painting.sourceNative,worldFrame:[painting.spec.left,painting.spec.top,painting.spec.width,painting.spec.height]})),campCopies:charts.length,campCompletePainting:true,snowArtwork:{kind:'complete painted forelands at original peak registrations',backend:'ordinary prepared native RGBA PNG',cacheCount:snow.assets.length,precompiled:snow.assets.every(asset=>asset.painting.precompiled===true),originalReference:entryReference(snow)},northernScenery:northern.map(layer=>layer.inspect()),islandHaloAlphaEdge:9,reviewedIslandContextExclusions:NORTHSEA_COMPONENT_EXCLUSIONS,islandInteriorsRetainCrispMask:true,campDockRetainsCrispMask:true,assets:[...assets.map(a=>({...a})),...snow.assets.map(asset=>({url:asset.url,width:asset.painting.crop[2],height:asset.painting.crop[3],role:'current complete prepared foreland'})),{...snow.source}],originalSourceFilesUnmodified:true,maskBackend:'prepared-png-alpha',maskCacheCount:alphaMasks.size,alphaMaskRender:{source:'runtime SVG vector alpha only',format:'PNG',nativeSize:{width:SW,height:SH},cacheCount:alphaMasks.size,canvasAppended:false,perFrameWork:false},disposed}),
+  dispose(){if(disposed)return;disposed=true;charts.forEach(chart=>chart.remove());northern.forEach(layer=>layer.dispose());releaseSnow(doc,snow);alphaMasks.clear();hosts.forEach(host=>host.classList.remove('northsea-chart-host'));if(sourceImage)delete sourceImage.dataset.northseaSource;},
  };
 }

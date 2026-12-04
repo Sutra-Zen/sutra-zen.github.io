@@ -1,0 +1,61 @@
+{
+  "id": "northern-effort-complete-v3",
+  "tool": "image_gen.imagegen",
+  "operation": "Edit viewed local reference(s), opaque3:2 complete native painting",
+  "originalGeneratedPath": "/workspace/generated_images/exec-4acf9982-9edc-4a65-b028-9b01451dae52.png",
+  "originalGeneratedRetained": true,
+  "sourcePNG": "/workspace/artifacts/sutrazen-world-earth-roads/northern-contour-review/other-peaks/generated-effort-v3/northern-effort-complete.png",
+  "sourceSHA256": "afe45a827f15b57d2739d7742a9f7d4992beff6ab206c7b68be5bf32730ca76b",
+  "originalGeneratedSHA256": "afe45a827f15b57d2739d7742a9f7d4992beff6ab206c7b68be5bf32730ca76b",
+  "sourceByteIdenticalToOriginalGenerated": true,
+  "sourceNative": {
+    "width": 1536,
+    "height": 1024
+  },
+  "exactToolPromptFile": "/workspace/artifacts/sutrazen-world-earth-roads/northern-contour-review/other-peaks/generated-effort-v3/exact-tool-prompt.txt",
+  "exactToolPromptSHA256": "044cddcc7a0bbadeac7c8199b1d122643a2cd69fd8de6c2ff9c193c3e1c73811",
+  "exactToolPromptHasTerminalLF": false,
+  "toolInputMatchesSavedPrompt": true,
+  "referencedImagePaths": [
+    "/workspace/generated_images/exec-c61a46b1-0c1c-4dc0-9a28-862dc2b25c42.png",
+    "/workspace/artifacts/sutrazen-world-earth-roads/northern-contour-review/effort-context-current.png"
+  ],
+  "references": [
+    {
+      "path": "/workspace/generated_images/exec-c61a46b1-0c1c-4dc0-9a28-862dc2b25c42.png",
+      "sha256": "4a119085a7613314bc7b63880fba564ff721fe7a3c838459a0e9207214612b28",
+      "native": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "path": "/workspace/artifacts/sutrazen-world-earth-roads/northern-contour-review/effort-context-current.png",
+      "sha256": "7dbbaf5510aea82d595c8f70a16bee353124918956dd17996e34b3114a6869dc",
+      "native": [
+        900,
+        600
+      ]
+    }
+  ],
+  "transparentBackground": false,
+  "worldFrame": [
+    5600,
+    20,
+    900,
+    600
+  ],
+  "nativeToWorldScale": {
+    "x": 0.5859375,
+    "y": 0.5859375
+  },
+  "normalizationOrResamplingAppliedToRawSource": false,
+  "originalGeometryAnchorsCampsOrSourcePNGModified": false,
+  "rawPersonallyViewed": true,
+  "review": "Preserved candidate: west full-frame coast still south of old context shore despite requested local edit; small complete west coast junction needed",
+  "limits": [
+    "Raw imagegen reference edit cannot assert exact original feature-pixel equality; principal summit registration requires mounted review.",
+    "Source image/frame boundaries require whole-object ownership; no broad vegetation transparency.",
+    "This is not a final application screenshot or browser pass."
+  ]
+}

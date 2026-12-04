@@ -1,0 +1,100 @@
+{
+  "project": "SutraZen",
+  "created_utc": "2026-12-04",
+  "scope": "Artifact-only opaque snow-coast junction3 repair; no app/geometry writes.",
+  "generator": "OpenAI image_gen.imagegen",
+  "file": "/workspace/artifacts/sutrazen-world-earth-roads/northern-join-art/northern-join-3.png",
+  "original_generated_png": "/workspace/generated_images/exec-8b514613-7358-4de5-a1df-44e8015f1a77.png",
+  "native_size": [
+    1254,
+    1254
+  ],
+  "mode": "RGB",
+  "bytes": 2296951,
+  "sha256": "59691a37dc7d627c5a1294181a9c40c2d2ab54c46cdeb1ad02140e3172acafb1",
+  "prompt_file": "northern-join-3.prompt.txt",
+  "prompt_sha256": "f5a62b804c0f597c745e7e69ced98756b0a093849dde1a1450010792af2a69ee",
+  "transparent_background": false,
+  "content_rect_native": {
+    "left": 0,
+    "top": 0,
+    "width": 1254,
+    "height": 1254
+  },
+  "letterbox": "None. Complete opaque square.",
+  "reference": {
+    "file": "/workspace/artifacts/sutrazen-world-earth-roads/northern-join-3-context.png",
+    "native_size": [
+      640,
+      640
+    ],
+    "sha256": "6f3ca265300d4712ccba05a02245364f3df9c00385705d72f569201c1f3ddb35",
+    "role": "Exact640x640 current opaque snow/rock/sea join context; source coastline-height difference preserved at outer edges."
+  },
+  "logical_frame": {
+    "left": 6840,
+    "top": 0,
+    "width": 640,
+    "height": 640,
+    "native_to_logical_scale_x": 0.5103668261562998,
+    "native_to_logical_scale_y": 0.5103668261562998
+  },
+  "processing": "Exact native PNG copied byte-for-byte. No code image painting, RGB editing, resizing, cropping, upscaling, flipping, rotation, alpha cutting or fading of rocks. Read-only grayscale normalization in memory only for QA. Parent owns normalized display/compositing.",
+  "review": {
+    "native_visually_inspected": true,
+    "semantic_repair": "Central vertical snow/coast step and rectangular ocean patch replaced with a coherent low snowy slope and natural complete irregular solid snow-capped rocks. Real left/right outer shore heights remain; snow above and sea below, upright original conifer preserved.",
+    "all_four_edges": {
+      "top": "Continuous snow; no new rectangular cut, mountain or tree truncation.",
+      "bottom": "Continuous blue ocean and original-style wave scale; no rectangular panel seam.",
+      "left": "Original outer snow/rock/partial twig continuation at matching height/colour. Complete native rock forms join outside crop naturally, no new sheared vertical rock face.",
+      "right": "Intact small conifer stays complete. The original far-right tree is an existing out-of-frame foliage continuation preserved at original edge position, not a newly generated severed tree.",
+      "centre": "Artificial step nearx240 removed in favor of one sloping irregular low snow-capped rocky shore; all rocks solid opaque, no triangle-alpha clipping or faint rock ghosts."
+    },
+    "outer_feature_correlation": [
+      {
+        "feature": "left-snow",
+        "NCC": 0.93623,
+        "logical_offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "feature": "right-snow",
+        "NCC": 0.89758,
+        "logical_offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "feature": "left-coastal-rocks",
+        "NCC": 0.91341,
+        "logical_offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "feature": "right-coastal-rocks",
+        "NCC": 0.97467,
+        "logical_offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "feature": "intact-small-conifer",
+        "NCC": 0.96676,
+        "logical_offset": [
+          0,
+          0
+        ]
+      }
+    ],
+    "clarity": "Uniform sharp painted snow, rock, winter shrub, pine and sea. No DOF, ghost/transparent rocks, triangular alpha cuts, flipped banks, new mountains/camps/props/text.",
+    "qa_file": "/workspace/artifacts/sutrazen-world-earth-roads/northern-join-art/northern-join-3.review.json",
+    "limits": "Source outer-edge natural crops are preserved, including far-right existing tree continuation. Imagegen redraw changes detail; parent must composite and inspect exact world seam."
+  },
+  "resolution_claim": "Native1254x1254, logical/context640x640. Not a resized native640x640 image, no4K claim."
+}

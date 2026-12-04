@@ -1,0 +1,169 @@
+{
+  "project": "SutraZen",
+  "created_utc": "2026-12-04",
+  "scope": "Artifact-only new transition/coastal repair. No application files or physical geometry changed.",
+  "generator": "OpenAI image_gen.imagegen",
+  "file": "/workspace/artifacts/sutrazen-world-earth-roads/peninsula-head-art/peninsula-head-ethics.png",
+  "original_generated_png": "/workspace/generated_images/exec-c60cc292-9014-4e8b-821d-7deaecb45b95.png",
+  "native_size": [
+    1073,
+    1466
+  ],
+  "mode": "RGB",
+  "bytes": 2908541,
+  "sha256": "93d4e6140edeff0887f8c300bf978710770b9128eba3c60afa976ee1464ff864",
+  "prompt_file": "peninsula-head-ethics.prompt.txt",
+  "prompt_sha256": "e2c92d7f5ae94b60810efb970c376f35090f0218af3ddac9ebcde2707d73de37",
+  "transparent_background": false,
+  "content_rect_native": {
+    "left": 0,
+    "top": 0,
+    "width": 1073,
+    "height": 1466
+  },
+  "letterbox": "None. Full-canvas opaque scene content, with no white padding or flat footer.",
+  "references": [
+    {
+      "file": "/workspace/artifacts/sutrazen-world-earth-roads/peninsula-head-ethics-context.png",
+      "native_size": [
+        1200,
+        1400
+      ],
+      "sha256": "88bc844e3a5fd9edeeaa3c45f6f6994b99c0b9708fcd850e6842b8ede2e41164",
+      "role": "Exact local reference crop, used as the sole imagegen reference."
+    }
+  ],
+  "logical_frame": {
+    "left": 5320,
+    "top": 3800,
+    "width": 1200,
+    "height": 1400,
+    "native_to_logical_scale_x": 1.1183597390493942,
+    "native_to_logical_scale_y": 0.9549795361527967,
+    "note": "The generator returned the recorded native dimensions. Parent must normalize the full source to the specified logical frame. No production RGB/source resampling has been performed."
+  },
+  "processing": "Exact generated native PNG copied byte-for-byte. No RGB edits, resize, crop, upscale, rotation, flip or whole-image translation in code. In-memory grayscale normalization occurred solely for read-only landmark QA. Parent owns compositing and alpha.",
+  "review": {
+    "native_visually_inspected": true,
+    "semantic_repair": "Round the copied rectangular lower rock spur into a continuous natural low flowering grass headland. Remove its old tall foreground tree, rectangular cut edges and dark teal footer; preserve actual four-garden plaza, crossroad and continuous north timber bridge. No new houses or floating old background buildings.",
+    "clarity": "Complete solid coherent banks, shore rocks, upright vegetation and low detailed flowers with upper-left sunlight. Uniform sharp painted detail; no added DOF, haze, transparency, ghost cliffs/plants or rectangular panel cuts.",
+    "preserved_landmark_checks": [
+      {
+        "feature": "bridge-top",
+        "NCC": 0.91432,
+        "logical_offset": [
+          -2,
+          0
+        ]
+      },
+      {
+        "feature": "bridge-foot",
+        "NCC": 0.89577,
+        "logical_offset": [
+          0,
+          -1
+        ]
+      },
+      {
+        "feature": "upper-left-garden-lantern",
+        "NCC": 0.88093,
+        "logical_offset": [
+          0,
+          -1
+        ]
+      },
+      {
+        "feature": "lower-left-garden-lantern",
+        "NCC": 0.83196,
+        "logical_offset": [
+          0,
+          -1
+        ]
+      },
+      {
+        "feature": "lower-right-garden-lantern",
+        "NCC": 0.89478,
+        "logical_offset": [
+          0,
+          -1
+        ]
+      }
+    ],
+    "qa_file": "/workspace/artifacts/sutrazen-world-earth-roads/peninsula-head-art/peninsula-head-ethics.review.json",
+    "qa_limits": "Selected landmark and artwork samples do not prove per-pixel preservation or runtime composite collision/footsteps. Parent verifies integration.",
+    "limits": "Imagegen redraw changes small contours and surface detail; no per-pixel preservation claim. Root must review actual composited frame joins, foreground and physical route registration.",
+    "registration_note": "Native aspect differs from the context, and both independent x/y display scales are recorded. Selected bridge/plaza/garden patches register within0to2logical pixels after whole-source normalization to1200x1400; no scene crop was used."
+  },
+  "resolution_claim": "Native1073x1466; logical/context frame1200x1400. No resized production PNG or4K claim.",
+  "plaza_registration": {
+    "centre_atlas": [
+      5903.125,
+      4512.5
+    ],
+    "centre_local": [
+      583.125,
+      712.5
+    ],
+    "north_wood_anchor_atlas": [
+      5909.375,
+      3987.5
+    ],
+    "north_wood_anchor_local": [
+      589.375,
+      187.5
+    ],
+    "main_avenue_atlas_y": 4512.5,
+    "main_avenue_local_y": 712.5,
+    "side_avenues_tested_offsets_logical": [
+      -75,
+      0,
+      75
+    ],
+    "side_avenues_colour_samples": {
+      "count": 246,
+      "warm_soil": 246,
+      "failed": []
+    },
+    "all_samples_raw": {
+      "count": 287,
+      "valid": 286,
+      "failed": [
+        {
+          "segment": "main-centre",
+          "local": [
+            420.0,
+            712.5
+          ],
+          "native": [
+            376,
+            746
+          ],
+          "medianRGB": [
+            253.0,
+            245.0,
+            227.0
+          ],
+          "soil": false
+        }
+      ],
+      "limits": "West/east road samples include conservative\u00b175logical rows; central original flower beds/lanterns excluded from shoulder probes."
+    },
+    "existing_fixture_exception": {
+      "local": [
+        420,
+        712.5
+      ],
+      "observation": "One main-centre probe hits the original preserved lit garden lantern, not an added plant or shifted road. The same original context location is the lantern roof/glow; its RGB is yellow-white and the new native probe is near-white. Preserve this original solid garden fixture rather than paint over it.",
+      "original_context_5x5medianRGB_at420_712": [
+        254,
+        227,
+        113
+      ],
+      "native_output_5x5medianRGB": [
+        253,
+        245,
+        227
+      ]
+    }
+  }
+}

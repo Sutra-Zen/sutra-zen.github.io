@@ -1,0 +1,48 @@
+{
+  "frame": [
+    8982,
+    1812,
+    650,
+    778
+  ],
+  "native_size": [
+    1147,
+    1372
+  ],
+  "landmark_checks": [
+    {
+      "feature": "left-coast-rock",
+      "NCC": 0.8992,
+      "logical_offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "feature": "right-flower-edge",
+      "NCC": 0.87913,
+      "logical_offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "feature": "right-stone-walk",
+      "NCC": 0.91249,
+      "logical_offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "feature": "left-bamboo",
+      "NCC": 0.90212,
+      "logical_offset": [
+        0,
+        0
+      ]
+    }
+  ],
+  "method": "Read-only grayscale normalized cross correlation of selected outer-edge patches; generated image normalized only in memory to original context for comparison, +/-15logical-pixel search. Native source is never edited.",
+  "limits": "Patches quantify approximate selected-feature registration; imagegen redraw changes painterly details. Parent performs runtime compositing/footstep/foreground QA."
+}

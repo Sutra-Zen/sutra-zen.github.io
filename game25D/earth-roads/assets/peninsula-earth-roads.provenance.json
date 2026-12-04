@@ -1,0 +1,39 @@
+{
+  "project": "SutraZen",
+  "date_taipei": "2026-12-04",
+  "scope": "Native directional artwork source only: peninsula ground lanes to warm golden packed earth, remove low kerbs; parent integrates road/verge alpha separately.",
+  "generator": "OpenAI image_gen.imagegen",
+  "transparent_background": false,
+  "native_size": [
+    1672,
+    941
+  ],
+  "bytes": 3703482,
+  "sha256": "3cf680bbec785239846ffec6998661e71714472e8b34e47f74923d6289b29750",
+  "file": "peninsula-earth-roads.png",
+  "original_generated_png": "/workspace/generated_images/exec-5e638525-3ec1-47f3-9089-0aec6ec0ca7b.png",
+  "prompt_file": "peninsula-earth-roads.prompt.txt",
+  "prompt_sha256": "631f95d9e30cf48315441e1069c82daee46e9043f85f6ca7d679d141c8fccbaa",
+  "references": [
+    {
+      "file": "game25D/peninsula/assets/peninsula-region.png",
+      "sha256": "3d8451023b2034313251352ba0313546f2d442247173f1baa10483ecc490c72c",
+      "native_size": [
+        1672,
+        941
+      ]
+    },
+    {
+      "file": "game25D/continuous/assets/bamboo-wisdom-earth-road-v1.png",
+      "sha256": "7525cbb4fd2b9cb7f1c7529fbca047ff76554452842ebbd9d48952120af83614",
+      "native_size": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "processing": "Exact original generated PNG copied without RGB editing, resizing, cropping or upscaling. Final runtime masks/placement are separate.",
+  "resolution_claim": "Native 1672×941, not a 4K claim.",
+  "review": "Inspected native original, approved earth sample and generated output. Same overall composition and original canvas dimensions. Ground road paths retain their original general positions and curves; golden earth and soft grass/flowers replace paving and low curb edges. Harbor piers, seawalls, roofs, boats, water and major structures remain recognizable. Generative artwork is not claimed pixel-identical outside the roads; parent masks final overlays and performs route alignment QA.",
+  "review_limit": "Three structural stone bridge arches/rails and central wood market bridge remain, but generator put warm earth across some bridge deck tops despite the preservation prompt. Parent should EXCLUDE structural bridge floor polygons from this art overlay so original stone decks remain authoritative. Ground flower beds and curve align visually; exact floor-edge alignment remains runtime QA."
+}

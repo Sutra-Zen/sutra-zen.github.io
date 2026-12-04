@@ -1,0 +1,55 @@
+{
+  "date_utc": "2026-12-03T23:42:29.265646+00:00",
+  "project": "SutraZen",
+  "generator": "OpenAI image_gen.imagegen",
+  "file": "/workspace/artifacts/sutrazen-world-earth-roads/coast-junction-art/coast-join-fjord-sandsea-north.png",
+  "source": {
+    "path": "/workspace/artifacts/sutrazen-world-earth-roads/coast-junction-art/coast-join-fjord-sandsea-north.png",
+    "sha256": "63d9ccc13a764915895918980564063f09bd5b7eab5cd64d1aacf51674f87f26",
+    "native_size": [
+      1158,
+      1358
+    ],
+    "mode": "RGB",
+    "bytes": 2783123
+  },
+  "original_generated_png": "/workspace/generated_images/exec-fb737129-d803-4872-b7b8-a874ac7f3913.png",
+  "transparent_background": false,
+  "prompt_file": "/workspace/artifacts/sutrazen-world-earth-roads/coast-junction-art/coast-join-fjord-sandsea-north.prompt.txt",
+  "references": [
+    {
+      "path": "/workspace/artifacts/world-earth-roads/preintegration-v2/coast-contexts/coast-join-fjord-sandsea-north-context.png",
+      "sha256": "ae1d548ffddba7373000ab5014cb7dafd08e099d59416c1bf8d4fbe10559693e",
+      "native_size": [
+        650,
+        762
+      ],
+      "mode": "RGB",
+      "bytes": 808096
+    }
+  ],
+  "contentFrame": {
+    "left": 0,
+    "top": 0,
+    "width": 1158,
+    "height": 1358
+  },
+  "displayFrame": {
+    "space": "world atlas logical pixels",
+    "left": 2174,
+    "top": 1359,
+    "width": 650,
+    "height": 762
+  },
+  "processing": "Exact untouched native imagegen PNG copied byte-for-byte. No RGB editing, cropping, resizing or upscaling. Native output differs from reference dimensions and is intended to be displayed in the same logical frame.",
+  "scope": "Local physical terrain repaint across central approximately300logicalpx of the fjord-to-sandsea north-coast join. Original grayrock/green west and ochre/sparsegrass east become an organically interlocking low-rock, soil, grass and flower habitat. Sea above land below; original shoreline continuation, outer-side pine/palm anchors and border habitat colors retained.",
+  "visual_review": {
+    "performed": true,
+    "method": "Viewed native full output and original reference",
+    "result": "The old verticalx318landcolorcut is replaced by irregular grey-to-ochre bedrock and mixed soil/grass islands. Shoreline remains a single diagonal natural bank with contact foam; no rectangular sea mouth, vertical color slab, mirrored/upside-down vegetation, transparency ghost or blur. Outer left pine and right palm/rock anchors retain same normalized composition.",
+    "limitation": "Imagegen repaint preserves edge composition and colors, not pixel identity; root must use narrow alpha for integration and inspect the final composite."
+  },
+  "runtime_changed": false,
+  "written_to_game25D": false,
+  "resolution_claim": "Native1158×1358 PNG, about1.57MP; no4K claim."
+}

@@ -1,0 +1,38 @@
+{
+  "project": "SutraZen",
+  "date_taipei": "2026-12-04",
+  "scope": "Native directional artwork source only: fjord ground lanes to warm golden packed earth, remove low kerbs; parent integrates road/verge alpha separately.",
+  "generator": "OpenAI image_gen.imagegen",
+  "transparent_background": false,
+  "native_size": [
+    1671,
+    941
+  ],
+  "bytes": 3474710,
+  "sha256": "39e3b9046ee70875fa989ef7f5104027c1943bfcfa2a5e9af6285efd823fdb34",
+  "file": "fjord-earth-roads.png",
+  "original_generated_png": "/workspace/generated_images/exec-3d94726f-0074-4e93-98ac-1689d23d586f.png",
+  "prompt_file": "fjord-earth-roads.prompt.txt",
+  "prompt_sha256": "9e15fb89e2ebd4ee7f16b5f573c1e226325a1287d7094945bda74045df7e1ff4",
+  "references": [
+    {
+      "file": "game25D/fjord/assets/fjord-region-connected.png",
+      "sha256": "5008f67ee576a5ce5a3aa70df752fca14fe1fcc8b9d9c8e6db9c3ba85f241dff",
+      "native_size": [
+        1671,
+        941
+      ]
+    },
+    {
+      "file": "game25D/continuous/assets/bamboo-wisdom-earth-road-v1.png",
+      "sha256": "7525cbb4fd2b9cb7f1c7529fbca047ff76554452842ebbd9d48952120af83614",
+      "native_size": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "processing": "Exact original generated PNG copied without RGB editing, resizing, cropping or upscaling. Final runtime masks/placement are separate.",
+  "resolution_claim": "Native 1671×941, not a 4K claim.",
+  "review": "Inspected native original, approved earth sample and generated output. Same overall composition and original canvas dimensions. Ground road paths retain their original general positions and curves; golden earth and soft grass/flowers replace paving and low curb edges. Harbor piers, seawalls, roofs, boats, water and major structures remain recognizable. Generative artwork is not claimed pixel-identical outside the roads; parent masks final overlays and performs route alignment QA."
+}

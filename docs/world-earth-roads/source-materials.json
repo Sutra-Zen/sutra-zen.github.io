@@ -1,0 +1,600 @@
+{
+  "phase": "candidate-11-static",
+  "baseline": "3bd4fb0a399071274277aac0c179a2569d3e9249",
+  "materials": [
+    {
+      "id": "world-ocean",
+      "source": "game25D/northsea/assets/ocean-water-tile.png",
+      "sourceSHA256": "30ac43b0dff2e7c9c1ec419f140ae005bdfbd834261a750f4d8130db8db627b9",
+      "sourceNative": {
+        "width": 1254,
+        "height": 1254,
+        "mode": "RGB"
+      },
+      "baselineByteIdentical": true,
+      "recipe": {
+        "height": 1254,
+        "overlapNative": 64,
+        "recipe": "separable-cosine-uv-1",
+        "source": "/game25D/northsea/assets/ocean-water-tile.png",
+        "version": "world-earth-roads-1",
+        "width": 1254
+      },
+      "sourceRGBRewritten": false,
+      "derivedRGBMixed": true,
+      "compiledSource": "materials/world-ocean",
+      "description": "Separable cosine-alpha UV sampling of two translations of the existing pure-water source; the prepared derivative blends RGB, while the original source bytes remain unchanged."
+    },
+    {
+      "id": "wisdom-native-bridges",
+      "source": "game25D/wisdom/assets/wisdom-wood-bridges-source.png",
+      "sourceSHA256": "73d2b72dba72f6d2025d98fc0f8aceb6c430b35d66aa5188d128e42e89445fdb",
+      "sourceNative": {
+        "width": 1964,
+        "height": 801,
+        "mode": "RGB"
+      },
+      "baselineByteIdentical": true,
+      "originalRecipeModule": "game25D/wisdom/bridge-art.js",
+      "originalRecipeModuleSHA256": "ba22662fe48acff3fd03fc1dfc8f7cd732fec25a66d9e80dad1c541851395738",
+      "originalRecipeModuleBaselineByteIdentical": true,
+      "nativePreparationModule": "game25D/earth-roads/wisdom-bridges.js",
+      "nativePreparationModuleSHA256": "41ab16940a8884396a50e7fa8f3850640ebfbb52b990b532a1182a1713d14110",
+      "recipe": {
+        "patches": [
+          {
+            "id": "north-landing-1",
+            "source": [
+              [
+                446,
+                138
+              ],
+              [
+                486,
+                138
+              ],
+              [
+                434,
+                162
+              ]
+            ],
+            "target": [
+              [
+                425,
+                188
+              ],
+              [
+                478,
+                188
+              ],
+              [
+                425,
+                234
+              ]
+            ],
+            "bounds": [
+              422,
+              163,
+              482,
+              249
+            ]
+          },
+          {
+            "id": "north-landing-2",
+            "source": [
+              [
+                559,
+                139
+              ],
+              [
+                597,
+                138
+              ],
+              [
+                550,
+                162
+              ]
+            ],
+            "target": [
+              [
+                554,
+                188
+              ],
+              [
+                598,
+                188
+              ],
+              [
+                554,
+                234
+              ]
+            ],
+            "bounds": [
+              550,
+              163,
+              602,
+              249
+            ]
+          },
+          {
+            "id": "north-landing-3",
+            "source": [
+              [
+                665,
+                139
+              ],
+              [
+                699,
+                139
+              ],
+              [
+                661,
+                162
+              ]
+            ],
+            "target": [
+              [
+                675,
+                188
+              ],
+              [
+                699,
+                188
+              ],
+              [
+                675,
+                234
+              ]
+            ],
+            "bounds": [
+              671,
+              163,
+              703,
+              249
+            ]
+          },
+          {
+            "id": "north-landing-4",
+            "source": [
+              [
+                765,
+                140
+              ],
+              [
+                794,
+                139
+              ],
+              [
+                770,
+                164
+              ]
+            ],
+            "target": [
+              [
+                781,
+                188
+              ],
+              [
+                805,
+                188
+              ],
+              [
+                781,
+                234
+              ]
+            ],
+            "bounds": [
+              777,
+              163,
+              809,
+              249
+            ]
+          },
+          {
+            "id": "rear-bridge-1",
+            "source": [
+              [
+                366,
+                136
+              ],
+              [
+                446,
+                138
+              ],
+              [
+                341,
+                160
+              ]
+            ],
+            "target": [
+              [
+                348,
+                188
+              ],
+              [
+                425,
+                188
+              ],
+              [
+                348,
+                234
+              ]
+            ],
+            "bounds": [
+              330,
+              163,
+              441,
+              249
+            ]
+          },
+          {
+            "id": "rear-bridge-2",
+            "source": [
+              [
+                486,
+                138
+              ],
+              [
+                559,
+                139
+              ],
+              [
+                477,
+                162
+              ]
+            ],
+            "target": [
+              [
+                478,
+                188
+              ],
+              [
+                554,
+                188
+              ],
+              [
+                478,
+                234
+              ]
+            ],
+            "bounds": [
+              464,
+              163,
+              571,
+              249
+            ]
+          },
+          {
+            "id": "rear-bridge-3",
+            "source": [
+              [
+                597,
+                138
+              ],
+              [
+                665,
+                139
+              ],
+              [
+                594,
+                162
+              ]
+            ],
+            "target": [
+              [
+                598,
+                188
+              ],
+              [
+                675,
+                188
+              ],
+              [
+                598,
+                234
+              ]
+            ],
+            "bounds": [
+              584,
+              163,
+              690,
+              249
+            ]
+          },
+          {
+            "id": "rear-bridge-4",
+            "source": [
+              [
+                699,
+                139
+              ],
+              [
+                765,
+                140
+              ],
+              [
+                706,
+                163
+              ]
+            ],
+            "target": [
+              [
+                699,
+                188
+              ],
+              [
+                781,
+                188
+              ],
+              [
+                699,
+                234
+              ]
+            ],
+            "bounds": [
+              687,
+              163,
+              796,
+              249
+            ]
+          },
+          {
+            "id": "rear-bridge-5",
+            "source": [
+              [
+                794,
+                139
+              ],
+              [
+                864,
+                141
+              ],
+              [
+                806,
+                166
+              ]
+            ],
+            "target": [
+              [
+                805,
+                188
+              ],
+              [
+                880,
+                188
+              ],
+              [
+                805,
+                234
+              ]
+            ],
+            "bounds": [
+              791,
+              163,
+              897,
+              249
+            ]
+          }
+        ],
+        "mask": "horizontal alpha multiplied by vertical alpha; x9%/91%,y10%/83%",
+        "registration": "Original nine three-point affine registrations; no geometry or artwork-position change."
+      },
+      "sourceRGBRewritten": false,
+      "derivedRGBMixed": true,
+      "compiledSource": "regions/wisdom",
+      "additionalPreparedPNGs": 0,
+      "additionalImagegenSources": 0,
+      "description": "The preserved baseline wooden bridge painting is sampled through the original nine affine registrations and multiplied linear alpha, then composited into the prepared W native PNG. It is not a new artist source or nine additional PNG files. Runtime CSS multi-mask bridge mounting is retired; the original recipe module bytes are preserved."
+    }
+  ],
+  "offlineOwnerSeaAlphaRecipe": {
+    "helper": "game25D/earth-roads/owner-sea-edges.js",
+    "helperSHA256": "91e32b2455f6c87f1b9dbc4cdb086459efbc97fe8fc89e7174e057f7305b1129",
+    "enabledPaintingIds": [
+      "northern-peak-calm-east-junction",
+      "northern-peak-calm-four",
+      "northern-peak-calm-west-junction",
+      "northern-peak-discrimination-east-junction",
+      "northern-peak-discrimination-west-junction",
+      "northern-peak-effort",
+      "northern-peak-effort-west-junction",
+      "northern-peak-mindfulness"
+    ],
+    "sourcePNGFilesRewritten": false,
+    "additionalImagegenSources": 0,
+    "additionalPreparedRows": 0,
+    "metadataField": "reviewedOwnerSeaEdge",
+    "guardTotals": {
+      "gatePixels": 3439618,
+      "protectedLandPixels": 5523454,
+      "bottomConnectedSeaPixels": 3439618,
+      "alphaChangedPixels": 543951,
+      "foamLikeAlphaChanged": 29095,
+      "RGBChanged": 0,
+      "pixelsOutsideSeaAlphaChanged": 0,
+      "protectedLandAlphaChanged": 0,
+      "disconnectedAlphaChanged": 0
+    },
+    "result": "owner-relative-sea-metadata-guards-pass-visual-separate"
+  },
+  "nestedImagegenSourceCorrections": [
+    {
+      "id": "northern-peak-mindfulness-correction-0",
+      "source": "game25D/earth-roads/assets/northern-mindfulness-dock-correction.png",
+      "sourceSHA256": "e3a0f00663e9d0a7993f939ef9972223af014d64da9bd61b5c218d4eb91adde9",
+      "native": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGB",
+        "bitDepth": 8,
+        "colorType": 2
+      },
+      "promptSHA256": "44a3774c9a2c7307c460c8d9b4045e8bd6c4f971da7371a9a6ff9ae7839580de",
+      "provenanceSHA256": "ec5440f5ad97d6bfe7f4230dec203c75aa7b0b2cd3fdedb6fd47559777f7afa0",
+      "composition": {
+        "rootPreparedOwnerId": "northern-peak-mindfulness",
+        "declaredCorrectionId": "northern-mindfulness-complete-dock",
+        "parentAuthoringOwnerId": "northern-peak-mindfulness",
+        "declarationPath": "northern-peak-mindfulness.corrections[0]",
+        "depth": 1,
+        "order": 0,
+        "compositionDepthSupported": true,
+        "targetNativeRect": [
+          540,
+          290,
+          300,
+          200
+        ],
+        "parentPreparedNative": {
+          "width": 1536,
+          "height": 1024
+        },
+        "targetInsideParentNative": true,
+        "ownedContourNative": [
+          [
+            584,
+            360
+          ],
+          [
+            613,
+            360
+          ],
+          [
+            613,
+            382
+          ],
+          [
+            664,
+            382
+          ],
+          [
+            664,
+            360
+          ],
+          [
+            708,
+            360
+          ],
+          [
+            708,
+            447
+          ],
+          [
+            568,
+            447
+          ],
+          [
+            568,
+            407
+          ],
+          [
+            584,
+            388
+          ]
+        ],
+        "ownerContourCoordinateSpace": "parent prepared/cropped native canvas",
+        "recursiveCompositionAssumption": "Direct correction is resized into its target native rectangle before ownership alpha is applied.",
+        "nativeSourceToParentScale": {
+          "x": 0.1953125,
+          "y": 0.1953125
+        },
+        "preparedOwner": "scenery/northern-peak-mindfulness",
+        "additionalPreparedRows": 0,
+        "sourcePreservedWhileParentDerivativeComposited": true
+      },
+      "displayFrame": {
+        "left": 3432.8125,
+        "top": 239.84375,
+        "width": 351.5625,
+        "height": 234.375,
+        "space": "continuous atlas logical pixels"
+      },
+      "scale": {
+        "x": 0.2288818359375,
+        "y": 0.2288818359375,
+        "xOverY": 1,
+        "aspectDeviationPercent": 0,
+        "proportionalWithin1Percent": true
+      },
+      "compiledRowsAdded": 0
+    },
+    {
+      "id": "northern-peak-mindfulness-correction-1",
+      "source": "game25D/earth-roads/assets/northern-mindfulness-apex-correction.png",
+      "sourceSHA256": "07872d900cd69002a8030c1517f40438f6878181d4bcf8c60988fc196a36e9ca",
+      "native": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGB",
+        "bitDepth": 8,
+        "colorType": 2
+      },
+      "promptSHA256": "a14ccb8f57077bafa3807d299603ccff8921efcac5a84d8ab437a03dc290acb8",
+      "provenanceSHA256": "6ad2938367b59247cb709b319b2978497f409462f632f3fed846c06eddc57689",
+      "composition": {
+        "rootPreparedOwnerId": "northern-peak-mindfulness",
+        "declaredCorrectionId": "northern-mindfulness-complete-apex",
+        "parentAuthoringOwnerId": "northern-peak-mindfulness",
+        "declarationPath": "northern-peak-mindfulness.corrections[1]",
+        "depth": 1,
+        "order": 1,
+        "compositionDepthSupported": true,
+        "targetNativeRect": [
+          533,
+          0,
+          360,
+          240
+        ],
+        "parentPreparedNative": {
+          "width": 1536,
+          "height": 1024
+        },
+        "targetInsideParentNative": true,
+        "ownedContourNative": [
+          [
+            537,
+            10
+          ],
+          [
+            889,
+            10
+          ],
+          [
+            889,
+            215
+          ],
+          [
+            537,
+            215
+          ]
+        ],
+        "ownerContourCoordinateSpace": "parent prepared/cropped native canvas",
+        "recursiveCompositionAssumption": "Direct correction is resized into its target native rectangle before ownership alpha is applied.",
+        "nativeSourceToParentScale": {
+          "x": 0.234375,
+          "y": 0.234375
+        },
+        "preparedOwner": "scenery/northern-peak-mindfulness",
+        "additionalPreparedRows": 0,
+        "sourcePreservedWhileParentDerivativeComposited": true
+      },
+      "displayFrame": {
+        "left": 3424.609375,
+        "top": -100,
+        "width": 421.875,
+        "height": 281.25,
+        "space": "continuous atlas logical pixels"
+      },
+      "scale": {
+        "x": 0.274658203125,
+        "y": 0.274658203125,
+        "xOverY": 1,
+        "aspectDeviationPercent": 0,
+        "proportionalWithin1Percent": true
+      },
+      "compiledRowsAdded": 0
+    }
+  ],
+  "imagegenAuthoringCount": 69,
+  "preparedDerivativeCount": 67
+}

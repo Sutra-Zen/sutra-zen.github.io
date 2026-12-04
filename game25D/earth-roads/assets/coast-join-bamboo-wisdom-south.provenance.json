@@ -1,0 +1,128 @@
+{
+  "project": "SutraZen",
+  "created_utc": "2026-12-03",
+  "scope": "Artifact-only bamboo-to-wisdom coastline junction repair from QAv2sourceStable reference. No application edits.",
+  "generator": "OpenAI image_gen.imagegen",
+  "file": "/workspace/artifacts/sutrazen-world-earth-roads/coast-junction-art/coast-join-bamboo-wisdom-south.png",
+  "original_generated_png": "/workspace/generated_images/exec-046f2d04-c392-40e4-b673-437ea9a30f1d.png",
+  "native_size": [
+    1035,
+    1520
+  ],
+  "mode": "RGB",
+  "bytes": 3010649,
+  "sha256": "7eb9db26aae83adab5f7092ebf0f89a7adc976a8e5e224ff63ca083de136d73a",
+  "prompt_file": "coast-join-bamboo-wisdom-south.prompt.txt",
+  "prompt_sha256": "a4ca0eae16628ab2baa2bfa5fa99d6cd29eb9ccf6e2ef3c36781643757f75dd1",
+  "transparent_background": false,
+  "content_rect_native": {
+    "left": 0,
+    "top": 0,
+    "width": 1035,
+    "height": 1520
+  },
+  "letterbox": "None. Complete opaque full-canvas image, no white strip or padding.",
+  "references": [
+    {
+      "file": "/workspace/artifacts/world-earth-roads/preintegration-v2/coast-contexts/coast-join-bamboo-wisdom-south-context.png",
+      "native_size": [
+        650,
+        954
+      ],
+      "sha256": "96b097e228f6ed290e8e5254ec3e24924859cfca02171f247f82c956deaf441f",
+      "role": "Single exact local QAv2sourceStable composite context; registration and visual continuity."
+    }
+  ],
+  "logical_frame": {
+    "left": 8982,
+    "top": 3032,
+    "width": 650,
+    "height": 954,
+    "native_to_logical_scale_x": 0.6280193236714976,
+    "native_to_logical_scale_y": 0.6276315789473684
+  },
+  "processing": "Exact native generator PNG copied byte-for-byte, with original output preserved. No RGB painting/editing, resizing, cropping, upscaling, flipping, rotation or translation by code. Any normalization and alpha integration remains parent work. Read-only analysis resampled a grayscale copy in memory only.",
+  "review": {
+    "native_visually_inspected": true,
+    "coast_orientation": "Solid land above, south sea below.",
+    "central_repair": "Opaque continuous natural bamboo-to-flowering-capital rocky headland replaces the rectangular water notch and abrupt vertical composition cut. Shore has complete painted irregular rocks/turquoise shallows/foam, without panel edges.",
+    "edge_features": "Recognizable left bamboo/rock forms and right flowered slope/stone-walk edge stay at approximate normalized locations and colours. Selected outer patches checked by grayscale correlation.",
+    "clarity": "Equal sharpness throughout, coherent upright vegetation and upper-left light. No added DOF, ghost plants, transparency, flipped banks, houses, NPCs, text or labels.",
+    "landmark_correlation": [
+      {
+        "feature": "left-middle-rock",
+        "NCC": 0.84408,
+        "logical_offset": [
+          0,
+          -1
+        ]
+      },
+      {
+        "feature": "left-bamboo",
+        "NCC": 0.65936,
+        "logical_offset": [
+          1,
+          -1
+        ]
+      },
+      {
+        "feature": "right-flowers",
+        "NCC": 0.58029,
+        "logical_offset": [
+          -2,
+          0
+        ]
+      },
+      {
+        "feature": "upper-right-road",
+        "NCC": 0.84392,
+        "logical_offset": [
+          -1,
+          0
+        ]
+      }
+    ],
+    "limits": "Imagegen redraw changes contours/details; correlations are selected-feature evidence, not per-pixel identity. Root must verify composited outer boundaries and foreground/footstep registration.",
+    "qa_file": "/workspace/artifacts/sutrazen-world-earth-roads/coast-junction-art/coast-join-bamboo-wisdom-south.review.json"
+  },
+  "resolution_claim": "Native1035x1520 generated source. Context/logical frame650x954. Source was not resized or upscaled; no4K claim.",
+  "fixed_road": {
+    "atlas_endpoints": [
+      [
+        9108.75,
+        3207.5
+      ],
+      [
+        9427.5,
+        3207.5
+      ]
+    ],
+    "local_endpoints": [
+      [
+        126.75,
+        175.5
+      ],
+      [
+        445.5,
+        175.5
+      ]
+    ],
+    "clear_projected_depth_logical": 61.1,
+    "tested_local_rows": [
+      144,
+      175.5,
+      207
+    ],
+    "tested_native_rows": [
+      229.43396,
+      279.62264,
+      329.81132
+    ],
+    "read_only_colour_sample_result": {
+      "count": 123,
+      "warm_soil": 123,
+      "failed": []
+    },
+    "visual_review": "Complete specified main-road centre and upper/lower shoulders remain golden compacted earth, without new tree/flower obstruction, paving grid, kerb or staircase."
+  }
+}

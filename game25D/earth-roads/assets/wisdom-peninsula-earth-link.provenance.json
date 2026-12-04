@@ -1,0 +1,101 @@
+{
+  "project": "SutraZen",
+  "date_taipei": "2026-12-04",
+  "scope": "One complete context-aligned wisdom-capital to peninsula coastal headland replaces the broken floating stone-ribbon connector. Artwork only; original physical centreline is unchanged.",
+  "generator": "OpenAI image_gen.imagegen",
+  "revision": "v3",
+  "transparent_background": false,
+  "file": "wisdom-peninsula-earth-link.png",
+  "native_size": [
+    1236,
+    1272
+  ],
+  "bytes": 2875704,
+  "sha256": "db8910a124820c2a0ac5db438b0b2c60f5af45c00cc99e0ecb9b6b20933fe43d",
+  "original_generated_png": "/workspace/generated_images/exec-cbb6dce6-433f-44b2-aad6-03a469bff04f.png",
+  "prompt_file": "wisdom-peninsula-earth-link.prompt.txt",
+  "prompt_sha256": "9e96aa7134491d87191f24bd4b9069fa3a62e6da40134109a6877aef61f9f512",
+  "atlasRegistration": {
+    "left": 10000,
+    "top": 2800,
+    "width": 1800,
+    "height": 1850,
+    "sourceScaleX": 1.4563106796116505,
+    "sourceScaleY": 1.4544025157232705
+  },
+  "canonicalConnector": {
+    "A": [
+      10660,
+      3226.25
+    ],
+    "B": [
+      10951.25,
+      3987.5
+    ],
+    "widthLogical": 100.8
+  },
+  "review": "Inspected all three native candidates. V3 keeps near-square original composition, has an expanded northern clear-soil S bend, and continuous dry grass/flower/rock headland around the golden-earth lane. No narrow stone ribbon hovering on sea. Named structures remain visually recognizable; parent should mask final terrain art to avoid replacing untouched landmark RGB.",
+  "readOnlyCoverage": {
+    "artifact": "/workspace/artifacts/sutrazen-wisdom-peninsula-earth-art/wisdom-peninsula-v3-earth-samples.json",
+    "result": "63/63 approximate warm-earth samples pass:21 centre stations times centre/left/right projected shoulders.",
+    "limits": "RGB checks approximate soil coverage only; actual physical floors, full-sole and browser checks belong to integration QA."
+  },
+  "generation_lineage": [
+    {
+      "revision": "v1",
+      "file": "/workspace/artifacts/sutrazen-wisdom-peninsula-earth-art/wisdom-peninsula-v1.png",
+      "sha256": "d9d0cb5683aa267df1ae7a3d78ded56494541cd585dceaa137105727df3fdb33",
+      "native_size": [
+        1237,
+        1272
+      ],
+      "prompt": "Edit the FIRST attached 1800-by-1850 artwork frame in place. The SECOND reference supplies ONLY the approved warm honey-golden packed-earth road surface and painterly vegetation texture. Keep the FIRST image's exact framing, scale, fixed oblique overhead RPG camera, and all existing royal-town buildings, stair flights, round dharma-wheel ruin, station pavilion, southern pavilion, southern stone-arch bridge, and blue sea at the SAME normalized positions. Do not crop, zoom, rotate, move landmarks, add buildings, vehicles, people, UI or text.\n\nThis picture currently contains an obviously broken diagonal STONE RIBBON floating on the sea between the royal station in the north and the peninsula road in the south. REMOVE that entire floating ribbon, all its old paved fragments and seams, and redraw that WHOLE connection as one believable broad continuous coastal HEADLAND / EARTH CAUSEWAY with real land beneath a warm golden-earth road. It must look like a carefully painted piece of terrain joining two existing land areas, NOT a skinny bridge, not a rotated texture strip, not a hovering pavement cutout, not dirt painted directly on blue water.\n\nAUTHORITATIVE ROAD CENTRE COORDINATES in this exact 1800×1850 frame:\nNorthern endpoint A=(660,426.25).\nQuarter=(732.8125,616.5625).\nMiddle=(805.625,806.875).\nThree-quarter=(878.4375,997.1875).\nSouthern endpoint B=(951.25,1187.5).\nDraw a continuous clear compacted-earth lane centered PRECISELY through these five coordinates. The connector from A to B slopes down-and-right. Clear soil-lane width should be about150..175 pixels, free of bushes/rocks/posts/steps/kerbs. Keep the existing route centreline; do not bend the central connector away from these anchors. Gentle organic edges, fine varied earth grain and subtly worn soil, matching the approved second image. No rectangular stone pavers and no low stone edging blocks anywhere along this route.\n\nThe approach to A is an EXISTING S-BEND from the station forecourt, not a straight continuation from the top edge: starting around (972.5,303.75), through (847.5,326.25),(772.5,345),(722.5,363.75),(685,388.75) to A=(660,426.25). Repaint this approach with the same warm earth as a wide smooth junction, preserving the actual station staircase and keeping the station pavilion exactly in place. Do not cover or move the buildings, actual stairs, dharma-wheel circular sacred stone ring, or lake. Extend soil only to the feet of real stairs / outer edge of sacred stone courts. At B=(951.25,1187.5), meet the existing southern peninsula road smoothly at its real north entrance; keep the southern pavilion to its left and preserve the original later ground-road bend leading down toward the southern arch bridge. Warm-earth road continues on ground only, while the real structural stone bridge and wooden/building decks stay constructed.\n\nCRUCIAL COASTLINE DESIGN: around the entire A-to-B connector, paint a genuine connected strip of dry land about450..550 pixels wide overall through the middle (clear earth lane plus generous low flower/grass shoulders), gently tapering into the northern broad mainland and the existing southern peninsula. The coast should sweep organically, with grass above naturally stepped weathered coastal rocks and foam/turquoise shallows meeting the same deep blue water. Both sides of the new road must have believable continuous grassy/flowered terrain, not just narrow rails of rocks. No curbs beside the road; use low grasses, scattered small coastal flowers and earth shoulders. Keep tall bushes and large rocks well away from the walking lane. A low natural coastal slope or headland is fine, but no new stairway or vertical wall crosses the path. Integrate the coastline and northern grass shore with the adjacent existing land so the junction has no rectangular grass tile, no straight blue seam, no ghost plants, and no water cutting across the path.\n\nKeep the rest of this original scene consistent with its rich sunlit painterly illustrated fantasy adventure-map quality. Detailed coastal grasses/flowers, nonrepeating natural rocks, soft contact of earth and grass, proper coastal waterline, coherent light and scale. This is one complete, polished, context-aligned coastal terrain painting, not a modular overlay illustration. Preserve the exact canvas size1800×1850 and all named anchor positions so existing walk geometry and landmark masks align.",
+      "references": [
+        {
+          "file": "/workspace/artifacts/sutrazen-world-earth-roads/wisdom-peninsula-context.png",
+          "sha256": "20c87eaf53a36405a0206dae5e1e4a2a113c638b10d42dac137668fc5ce3ba49",
+          "native_size": [
+            1800,
+            1850
+          ]
+        },
+        {
+          "file": "/workspace/sutrazen-map/game25D/continuous/assets/bamboo-wisdom-earth-road-v1.png",
+          "sha256": "7525cbb4fd2b9cb7f1c7529fbca047ff76554452842ebbd9d48952120af83614",
+          "native_size": [
+            1536,
+            1024
+          ]
+        }
+      ],
+      "not_selected_reason": "Complete coastal redraw and composition good, but2 of63 physical-centre/shoulder soil samples at t=.10/.15 right shoulder were grass; northern mouth needed widening. Root recaptured context and its SHA was identical, proving this first context itself was valid."
+    },
+    {
+      "revision": "v2",
+      "file": "/workspace/artifacts/sutrazen-wisdom-peninsula-earth-art/wisdom-peninsula-v2.png",
+      "sha256": "b8466d7786937ca0d55f1f3328081297e49d69909c491f62f68dce8a676cb991",
+      "native_size": [
+        1125,
+        1398
+      ],
+      "prompt": "Make one tightly localized edit to the FIRST image, preserving its native1237×1272 canvas, crop, fixed overhead RPG view, exact coastal headland silhouette, beautiful rich vegetation/water texture, buildings, bridge, and all existing route centre positions. The SECOND attachment is the original atlas context to confirm the station/peninsula endpoints ONLY; do not copy its broken floating stone ribbon. This is a small WIDTH CORRECTION in the northern earth-road mouth, not a redesign.\n\nWIDEN the warm yellow-earth road around the NORTH A landing and its adjoining S-bend, without shifting its centreline. In this FIRST image native1237×1272 coordinates, endpoint A is around(454,293). The current clear soil cross-section near image row y293 runs roughly x422..539. Reclaim the low grass/flowers on BOTH sides of that soil lane so the clear warm-soil span becomes approximately x397..564 at y293. Continue a generous broad clear earth lane through the entire nearby S-bend, approximately y220..400, tapering smoothly to the EXISTING unchanged lane by y430. In original full-atlas-frame units this gives about220..245px clear soil at A, enough for the physical100.8px walking corridor even though the scenic curve varies. Do NOT move the northern S-bend or any existing centres to compensate. Do not put stones, plants, posts or raised edges back into this widened clear lane.\n\nKeep the golden packed-earth colour/grain exactly consistent with the rest of the current road; natural soft low flower/grass verges outside it, no kerbstones, no paving grids, no stair across the path. Preserve all other terrain and landmarks. In particular keep the middle and lower connector lane (native y430..850), southern pavilion and original stone-arch bridge in exactly their current positions and widths. Native centre anchors after this correction must remain soil: A(454,293), quarter(504,424), middle(554,555), three-quarter(604,686), B(654,816).\n\nRetain the current crisp detailed painterly rendering, fine coastal flowers and convincing shore/wave contact; do not soften, blur, smear, upscale or simplify the image. No UI/text/new characters/buildings/vehicles. Only widen the clear earth road by the stated local amount around A and blend its grass verge naturally.",
+      "not_selected_reason": "Tool changed aspect ratio to1125x1398 and shifted the lower route while widening the northern mouth;11 of63 samples outside earth. Kept as failed candidate, never used in runtime."
+    },
+    {
+      "revision": "v3",
+      "file": "game25D/earth-roads/assets/wisdom-peninsula-earth-link.png",
+      "sha256": "db8910a124820c2a0ac5db438b0b2c60f5af45c00cc99e0ecb9b6b20933fe43d",
+      "native_size": [
+        1236,
+        1272
+      ],
+      "reference": {
+        "file": "/workspace/artifacts/sutrazen-wisdom-peninsula-earth-art/wisdom-peninsula-v1.png",
+        "sha256": "d9d0cb5683aa267df1ae7a3d78ded56494541cd585dceaa137105727df3fdb33"
+      },
+      "selection_reason": "Single-image localized widening preserves near-original aspect ratio1236x1272 and full lower route;63 of63 approximate physical corridor samples on earth."
+    }
+  ],
+  "processing": "Exact native generated PNG copied byte-for-byte. No code RGB editing, resizing, upscaling or cropping; proposed atlas mapping is runtime display scaling.",
+  "resolution_claim": "Original source1236×1272, about1.57MP. The requested1800×1850 is the logical atlas rectangle, not native resolution or a4K claim."
+}

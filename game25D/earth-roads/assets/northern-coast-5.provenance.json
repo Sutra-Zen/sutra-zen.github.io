@@ -1,0 +1,180 @@
+{
+  "date_utc": "2026-12-04T00:09:22.173661+00:00",
+  "project": "SutraZen",
+  "generator": "OpenAI image_gen.imagegen",
+  "file": "/workspace/artifacts/sutrazen-world-earth-roads/northern-coast-art/northern-coast-5.png",
+  "source": {
+    "path": "/workspace/artifacts/sutrazen-world-earth-roads/northern-coast-art/northern-coast-5.png",
+    "sha256": "8cf665c1e12e0aaee2fe1b776a754e1ca716b1cabfe85bc0e32d040dac3b1790",
+    "native_size": [
+      2172,
+      724
+    ],
+    "mode": "RGBA",
+    "bytes": 1626258
+  },
+  "original_generated_png": "/workspace/generated_images/exec-5c2a7ec7-8054-4967-892d-b0d6662d3363.png",
+  "prompt_file": "/workspace/artifacts/sutrazen-world-earth-roads/northern-coast-art/northern-coast-5.prompt.txt",
+  "references": [
+    {
+      "path": "/workspace/sutrazen-map/game25D/continuous/assets/northern-ground-coast.png",
+      "sha256": "a7c90115418ce93490b0c9274dd8f6ca6bfded7523b17742fd1a2391c0263098",
+      "native_size": [
+        2172,
+        724
+      ],
+      "mode": "RGBA",
+      "bytes": 1787246
+    }
+  ],
+  "generation_transparent_background": true,
+  "native_size": [
+    2172,
+    724
+  ],
+  "contentFrame": {
+    "left": 0,
+    "top": 0,
+    "width": 2172,
+    "height": 724
+  },
+  "displayFrame": {
+    "space": "global world logical pixels",
+    "left": 9440,
+    "top": 0,
+    "width": 2480,
+    "height": 826.6667
+  },
+  "processing": "Exact untouched native imagegen PNG copied byte-for-byte. No RGB editing, cropping, resizing or upscaling; read-only alpha analysis only.",
+  "unique_geography": "Two asymmetrical low headlands separated by a shallow notch, western three-pine group, tiny isolated inland evergreens and scattered low eastern boulders.",
+  "transparency_actual": {
+    "mode": "RGBA",
+    "alpha_range": [
+      0,
+      255
+    ],
+    "alpha0_pixels": 754921,
+    "alpha255_pixels": 28,
+    "alpha1_to127_pixels": 49760,
+    "alpha_at_least128_pixels": 767847,
+    "bounding_boxes_by_alpha_threshold": {
+      "1": [
+        0,
+        0,
+        2172,
+        724
+      ],
+      "128": [
+        0,
+        0,
+        2172,
+        386
+      ],
+      "240": [
+        0,
+        0,
+        2172,
+        385
+      ],
+      "250": [
+        0,
+        0,
+        2172,
+        385
+      ],
+      "255": [
+        118,
+        307,
+        2080,
+        365
+      ]
+    },
+    "side_columns": {
+      "0": {
+        "last_row_alpha_at_least128": 346
+      },
+      "30": {
+        "last_row_alpha_at_least128": 350
+      },
+      "79": {
+        "last_row_alpha_at_least128": 355
+      },
+      "2092": {
+        "last_row_alpha_at_least128": 353
+      },
+      "2141": {
+        "last_row_alpha_at_least128": 350
+      },
+      "2171": {
+        "last_row_alpha_at_least128": 346
+      }
+    },
+    "sample_rows": {
+      "0": {
+        "alpha_nonzero": 2172,
+        "alpha_at_least128": 2172,
+        "alpha255": 0
+      },
+      "100": {
+        "alpha_nonzero": 2172,
+        "alpha_at_least128": 2172,
+        "alpha255": 0
+      },
+      "200": {
+        "alpha_nonzero": 2172,
+        "alpha_at_least128": 2172,
+        "alpha255": 0
+      },
+      "300": {
+        "alpha_nonzero": 2172,
+        "alpha_at_least128": 2172,
+        "alpha255": 0
+      },
+      "340": {
+        "alpha_nonzero": 1967,
+        "alpha_at_least128": 1931,
+        "alpha255": 0
+      },
+      "360": {
+        "alpha_nonzero": 819,
+        "alpha_at_least128": 460,
+        "alpha255": 0
+      },
+      "380": {
+        "alpha_nonzero": 254,
+        "alpha_at_least128": 133,
+        "alpha255": 0
+      },
+      "400": {
+        "alpha_nonzero": 45,
+        "alpha_at_least128": 0,
+        "alpha255": 0
+      },
+      "500": {
+        "alpha_nonzero": 156,
+        "alpha_at_least128": 0,
+        "alpha255": 0
+      },
+      "600": {
+        "alpha_nonzero": 0,
+        "alpha_at_least128": 0,
+        "alpha255": 0
+      },
+      "723": {
+        "alpha_nonzero": 5,
+        "alpha_at_least128": 0,
+        "alpha255": 0
+      }
+    },
+    "limitation": "Imagegen produced interior alpha mostly250..254 rather than solid255 and sparse lowalpha residual pixels below the visible shore. Root owns any alpha-only remap to make internal land opaque and lower sea exactly0. This native source was preserved without adjustment."
+  },
+  "visual_review": {
+    "performed": true,
+    "method": "Inspected full native PNG in view_image, compared with original reference and sistervariant",
+    "result": "New distinct central coast/tree arrangement, snow land above empty lowersea, upright rooted pines and gray rocks under consistent upper-left light, sharp fine brushwork with no DOF. Quiet left/right margins carry low snow and small stones without edge-crossing trees. No new main mountain, campfire, stair, building, person, text or path.",
+    "edge_note": "Both lateral shore bottoms align within about5nativepx of y350. Final integrated alpha overlap/seam inspection remains root responsibility."
+  },
+  "runtime_changed": false,
+  "written_to_game25D": false,
+  "resolution_claim": "Native2172×724 about1.57MP; no4K claim."
+}

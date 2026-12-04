@@ -1,0 +1,49 @@
+{
+  "type": "New complete bridge imagegen artwork; original native author PNG preserved byte-for-byte",
+  "source": "complete-bridge-v1.png",
+  "generatedOriginal": "/workspace/generated_images/exec-4420156b-8417-4c23-ac7d-e76a55b7182d.png",
+  "originalSHA256": "aaefe582dcff47f7a2ca88ca40ed473e0ce7d3c93870c5d0e27fc3f6b9d95a81",
+  "native": [
+    887,
+    1774
+  ],
+  "worldFrame": [
+    5640,
+    3320,
+    600,
+    1200
+  ],
+  "nativePixelsPerLogical": [
+    1.4783333333333333,
+    1.4783333333333333
+  ],
+  "anisotropyPercent": 0,
+  "authorPNGResizedOrResampled": false,
+  "promptAuthored": "full-bridge.prompt.txt",
+  "promptActualExact": "full-bridge.actual-exact-prompt.txt",
+  "authoredBytes": 4708,
+  "actualExactBytes": 4708,
+  "promptSHA256": "b679e1ea6ec6a557e690fb95e24d8ed076870e61288dc32e09654a8edf73dd1c",
+  "actualInputHandling": "Authored UTF-8 text passed unchanged from filesystem to imagegen; no trim, terminal LF retained. Actual-exact file is byte-identical copy.",
+  "hasTerminalLF": true,
+  "reference": [
+    {
+      "file": "source8-fullbridge-reference-2x.png",
+      "nativeDiagnosticCanvas": [
+        1200,
+        2400
+      ],
+      "worldFrame": [
+        5640,
+        3320,
+        600,
+        1200
+      ],
+      "SHA256": "b624585d440883a33f76cdb97dbe6a86bcbb9331af852f30d4b4ad9907690ca1",
+      "kind": "Exact source8 app static 0GL DOM capture at 2x, derived diagnostic reference, not a new author-native painting."
+    }
+  ],
+  "rejectedAttempts": "V2/V3 requested narrow 3:1 but returned868x1813; rejected due aspect mismatch. Preserved in parent artifact directory, never shipped.",
+  "acceptedDensityLimit": "1.478 native/logical is honest and below initial 2x internal goal; root accepted actual full bridge quality at1.35xDPR2 after reviewing genuine source mapping. No fake native upscale.",
+  "prompt_file": "effort-timber-short-span.prompt.txt"
+}

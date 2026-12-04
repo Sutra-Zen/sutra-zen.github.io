@@ -1,0 +1,337 @@
+{
+  "project": "SutraZen",
+  "dateUTC": "2026-12-04T03:17:26.877510+00:00",
+  "generator": "OpenAI image_gen.imagegen",
+  "transparent_background": false,
+  "source": {
+    "path": "/workspace/artifacts/sutrazen-world-earth-roads/effort-full-scene-repair/effort-full-scene-repair-v3.png",
+    "sha256": "484821ed97cdfdf60d3ead5ac94531273cb60e9c4bbcded62713c3f1fc020fe0",
+    "bytes": 3430676,
+    "native_size": [
+      1670,
+      942
+    ],
+    "mode": "RGB"
+  },
+  "original_generated_png": "/workspace/generated_images/exec-d2e23608-11c5-49f7-b14b-1a6abda1ed6b.png",
+  "prompt_file": "effort-earth-roads.prompt.txt",
+  "prompt_file_sha256": "c56d1a5418d07ffeee3614ef0bbb62132a435e8dc3ea82730f33bc57426edc86",
+  "prompt_input_sha256": "c56d1a5418d07ffeee3614ef0bbb62132a435e8dc3ea82730f33bc57426edc86",
+  "prompt_transmission": {
+    "actualToolExpression": "prompt:p.output where p.output is exact stdout of cat prompt_file; no trim or other transformation",
+    "exactFileEncoding": "UTF-8, no trailing LF",
+    "exactBytes": 2954
+  },
+  "references": [
+    {
+      "path": "/workspace/artifacts/sutrazen-world-earth-roads/effort-full-scene-repair/effort-full-scene-repair-v2.png",
+      "sha256": "6bc9e7024579a9a7ca06d9d62575611fb6ca3a06251d45c11c5d0b5e477186bc",
+      "bytes": 3463478,
+      "native_size": [
+        1670,
+        942
+      ]
+    },
+    {
+      "path": "/workspace/artifacts/sutrazen-world-earth-roads/effort-full-scene-repair/v2-seven-centres-full-marked-reference.png",
+      "sha256": "4cd3870ad03563aabd294f45cd340046b921bf11f741b197946665da97b0e8e6",
+      "bytes": 3247021,
+      "native_size": [
+        1670,
+        942
+      ]
+    },
+    {
+      "path": "/workspace/artifacts/sutrazen-world-earth-roads/effort-full-scene-repair/v2-seven-centres-farm-marked-reference.png",
+      "sha256": "4a43cddfbc019cdf9a2fe4f4bce759f66b041f100ecf0d3a0cfc48afcde04c86",
+      "bytes": 421077,
+      "native_size": [
+        960,
+        290
+      ]
+    }
+  ],
+  "generationSequence": "V1 full native source had coherent bank but two required feet too close to upper fence. V2 cleared their13square neighborhoods but conservative21square at west end and13square at another route centre still reached the old field fringe. V3 moves complete southern field border/fence/gate/barrels north again, using all seven surface-centre diagnostic markers. Earlier sources and failed evidence retained.",
+  "requestedScope": "Complete E source owns its full western farm-divider scene, including coherent entire upper field/fence and lower flowerfield road bank. No literal G extraction, local rectangle or new geometry.",
+  "originRectPreparedNative": {
+    "left": 0,
+    "top": 0,
+    "width": 1671,
+    "height": 941
+  },
+  "normalization": {
+    "sourceNative": [
+      1670,
+      942
+    ],
+    "targetPreparedNative": [
+      1671,
+      941
+    ],
+    "statement": "Untouched generated PNG. Parent may draw the full native source once into its established prepared1671x941 frame. No source PNG resizing, sharpening or RGB editing."
+  },
+  "checks": {
+    "sevenSurfaceCentres": [
+      {
+        "surface": "farm-west-divider-1",
+        "preparedNative": [
+          787.25,
+          237.25
+        ],
+        "generatedNative": [
+          786.7788749251945,
+          237.50212539851222
+        ],
+        "nearestRGB": [
+          253,
+          188,
+          87
+        ],
+        "neighborhoods": {
+          "13x13": {
+            "warm": 169,
+            "total": 169,
+            "medianRGB": [
+              254,
+              202,
+              108
+            ]
+          },
+          "21x21": {
+            "warm": 441,
+            "total": 441,
+            "medianRGB": [
+              254,
+              198,
+              100
+            ]
+          }
+        }
+      },
+      {
+        "surface": "farm-west-divider-2",
+        "preparedNative": [
+          730.25,
+          240.75
+        ],
+        "generatedNative": [
+          729.812986235787,
+          241.0058448459086
+        ],
+        "nearestRGB": [
+          255,
+          198,
+          102
+        ],
+        "neighborhoods": {
+          "13x13": {
+            "warm": 169,
+            "total": 169,
+            "medianRGB": [
+              254,
+              201,
+              104
+            ]
+          },
+          "21x21": {
+            "warm": 441,
+            "total": 441,
+            "medianRGB": [
+              254,
+              199,
+              99
+            ]
+          }
+        }
+      },
+      {
+        "surface": "farm-west-divider-3",
+        "preparedNative": [
+          656.75,
+          233.75
+        ],
+        "generatedNative": [
+          656.3569718731299,
+          233.99840595111584
+        ],
+        "nearestRGB": [
+          252,
+          196,
+          92
+        ],
+        "neighborhoods": {
+          "13x13": {
+            "warm": 169,
+            "total": 169,
+            "medianRGB": [
+              254,
+              202,
+              99
+            ]
+          },
+          "21x21": {
+            "warm": 441,
+            "total": 441,
+            "medianRGB": [
+              254,
+              202,
+              99
+            ]
+          }
+        }
+      },
+      {
+        "surface": "farm-west-divider-4",
+        "preparedNative": [
+          577.75,
+          220.5
+        ],
+        "generatedNative": [
+          577.4042489527229,
+          220.73432518597235
+        ],
+        "nearestRGB": [
+          253,
+          181,
+          74
+        ],
+        "neighborhoods": {
+          "13x13": {
+            "warm": 169,
+            "total": 169,
+            "medianRGB": [
+              254,
+              193,
+              85
+            ]
+          },
+          "21x21": {
+            "warm": 441,
+            "total": 441,
+            "medianRGB": [
+              254,
+              193,
+              85
+            ]
+          }
+        }
+      },
+      {
+        "surface": "farm-west-divider-5",
+        "preparedNative": [
+          502.5,
+          209.0
+        ],
+        "generatedNative": [
+          502.19928186714543,
+          209.2221041445271
+        ],
+        "nearestRGB": [
+          254,
+          198,
+          89
+        ],
+        "neighborhoods": {
+          "13x13": {
+            "warm": 169,
+            "total": 169,
+            "medianRGB": [
+              254,
+              198,
+              90
+            ]
+          },
+          "21x21": {
+            "warm": 441,
+            "total": 441,
+            "medianRGB": [
+              253,
+              196,
+              88
+            ]
+          }
+        }
+      },
+      {
+        "surface": "farm-west-divider-6",
+        "preparedNative": [
+          445.75,
+          200.25
+        ],
+        "generatedNative": [
+          445.48324356672646,
+          200.46280552603614
+        ],
+        "nearestRGB": [
+          253,
+          175,
+          62
+        ],
+        "neighborhoods": {
+          "13x13": {
+            "warm": 169,
+            "total": 169,
+            "medianRGB": [
+              254,
+              184,
+              74
+            ]
+          },
+          "21x21": {
+            "warm": 441,
+            "total": 441,
+            "medianRGB": [
+              253,
+              185,
+              75
+            ]
+          }
+        }
+      },
+      {
+        "surface": "farm-west-end",
+        "preparedNative": [
+          425.5,
+          196.0
+        ],
+        "generatedNative": [
+          425.24536205864746,
+          196.20828905419765
+        ],
+        "nearestRGB": [
+          255,
+          200,
+          93
+        ],
+        "neighborhoods": {
+          "13x13": {
+            "warm": 169,
+            "total": 169,
+            "medianRGB": [
+              254,
+              194,
+              86
+            ]
+          },
+          "21x21": {
+            "warm": 441,
+            "total": 441,
+            "medianRGB": [
+              254,
+              190,
+              81
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "ownership": "Complete native E painting. Parent should use this directly as its fresh source and retire the older local farm repair; retaining selected complete original object silhouettes remains parent policy.",
+  "knownLimits": [
+    "Native source and complete field bank personally viewed; assembled game/source-overlay acceptance remains parent QA.",
+    "All colour metrics are supporting evidence and do not substitute for visual ownership review.",
+    "Do not treat expanded21square probes as a change to G or required physical support."
+  ],
+  "processing": "Exact original generated PNG copied byte-for-byte; no RGB editing or source upscaling.",
+  "file": "effort-earth-roads.png"
+}

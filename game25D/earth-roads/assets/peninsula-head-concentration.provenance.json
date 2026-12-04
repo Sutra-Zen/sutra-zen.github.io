@@ -1,0 +1,421 @@
+{
+  "project": "SutraZen",
+  "date_utc": "2026-12-04T00:12:04.203782+00:00",
+  "generator": "OpenAI image_gen.imagegen",
+  "file": "peninsula-head-concentration.png",
+  "source": {
+    "path": "/workspace/artifacts/sutrazen-world-earth-roads/peninsula-head-art/peninsula-head-concentration.png",
+    "sha256": "a60f9d1176b895b083ca20dadf71dceb3ffa34254cd27fbdc63ece849942ea6a",
+    "native_size": [
+      1158,
+      1359
+    ],
+    "mode": "RGB",
+    "bytes": 2603601
+  },
+  "original_generated_png": "/workspace/generated_images/exec-0a904253-3178-480f-b8f7-60860fe0138a.png",
+  "transparent_background": false,
+  "references": [
+    {
+      "path": "/workspace/artifacts/sutrazen-world-earth-roads/peninsula-head-concentration-context.png",
+      "sha256": "0bb978913ec761cbd80e00b146749d353a5054e61af5f6ec073dc960edb8b360",
+      "native_size": [
+        1150,
+        1350
+      ],
+      "mode": "RGB",
+      "bytes": 2318354
+    }
+  ],
+  "prompt_file": "peninsula-head-concentration.prompt.txt",
+  "prompt_sha256": "27253487450a9ccbbc3abc2ab5eb0075c824b2cbcca920852955c6d5df0263b3",
+  "displayFrame": {
+    "left": 7600,
+    "top": 3850,
+    "width": 1150,
+    "height": 1350
+  },
+  "contentBounds": {
+    "x": 0,
+    "y": 0,
+    "width": 1158,
+    "height": 1359
+  },
+  "contentRect": {
+    "x": 0,
+    "y": 0,
+    "width": 1158,
+    "height": 1359
+  },
+  "processing": "Exact untouched native imagegen PNG copied byte-for-byte. No code image editing, RGB change, crop, resize, upscaling, reflection/rotation/flip.",
+  "aspect": {
+    "native": 0.8520971302428256,
+    "display": 0.8518518518518519,
+    "proportional_height_at_display_width": 1349.6113989637306
+  },
+  "architecture_registration": {
+    "source_bridge_center_world": [
+      8172.5,
+      4489
+    ],
+    "source_approach_center_world_y": 4512.5,
+    "local_approach_center_y": 662.5,
+    "bridge_deck": "Still stone/brick pavement, curved along original source deck; never earth. Railings/arch/lamp columns remain in recognizable original positions.",
+    "actual_pixel_preservation": "Imagegen redraws all pixels despite preservation instruction. Exact architectural pixels must come from original source mask if required. No claim of pixel-identical bridge/lamps or unchanged side margins."
+  },
+  "read_only_checks": {
+    "all_interior_opaque": "RGB PNG, no alpha channel.",
+    "byte_identical_to_original": true,
+    "white_letterbox_rows": [],
+    "top_quarter_blue_water_fraction": 0.9940748213021128,
+    "old_bottom_teal_band_blue_water_fraction": 0.9957164110193403,
+    "approach_entry_points": [
+      {
+        "side": "left",
+        "local_y": 587.5,
+        "points": [
+          {
+            "world_x": 7620,
+            "world_y": 4437.5,
+            "local": [
+              20,
+              587.5
+            ],
+            "native": [
+              20,
+              591
+            ],
+            "rgb": [
+              254,
+              165,
+              49
+            ]
+          },
+          {
+            "world_x": 7660,
+            "world_y": 4437.5,
+            "local": [
+              60,
+              587.5
+            ],
+            "native": [
+              60,
+              591
+            ],
+            "rgb": [
+              254,
+              194,
+              76
+            ]
+          },
+          {
+            "world_x": 7710,
+            "world_y": 4437.5,
+            "local": [
+              110,
+              587.5
+            ],
+            "native": [
+              111,
+              591
+            ],
+            "rgb": [
+              247,
+              156,
+              47
+            ]
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "local_y": 662.5,
+        "points": [
+          {
+            "world_x": 7620,
+            "world_y": 4512.5,
+            "local": [
+              20,
+              662.5
+            ],
+            "native": [
+              20,
+              667
+            ],
+            "rgb": [
+              254,
+              172,
+              45
+            ]
+          },
+          {
+            "world_x": 7660,
+            "world_y": 4512.5,
+            "local": [
+              60,
+              662.5
+            ],
+            "native": [
+              60,
+              667
+            ],
+            "rgb": [
+              252,
+              176,
+              60
+            ]
+          },
+          {
+            "world_x": 7710,
+            "world_y": 4512.5,
+            "local": [
+              110,
+              662.5
+            ],
+            "native": [
+              111,
+              667
+            ],
+            "rgb": [
+              254,
+              207,
+              99
+            ]
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "local_y": 737.5,
+        "points": [
+          {
+            "world_x": 7620,
+            "world_y": 4587.5,
+            "local": [
+              20,
+              737.5
+            ],
+            "native": [
+              20,
+              742
+            ],
+            "rgb": [
+              254,
+              165,
+              46
+            ]
+          },
+          {
+            "world_x": 7660,
+            "world_y": 4587.5,
+            "local": [
+              60,
+              737.5
+            ],
+            "native": [
+              60,
+              742
+            ],
+            "rgb": [
+              253,
+              194,
+              77
+            ]
+          },
+          {
+            "world_x": 7710,
+            "world_y": 4587.5,
+            "local": [
+              110,
+              737.5
+            ],
+            "native": [
+              111,
+              742
+            ],
+            "rgb": [
+              254,
+              180,
+              58
+            ]
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "local_y": 587.5,
+        "points": [
+          {
+            "world_x": 8640,
+            "world_y": 4437.5,
+            "local": [
+              1040,
+              587.5
+            ],
+            "native": [
+              1047,
+              591
+            ],
+            "rgb": [
+              239,
+              152,
+              46
+            ]
+          },
+          {
+            "world_x": 8690,
+            "world_y": 4437.5,
+            "local": [
+              1090,
+              587.5
+            ],
+            "native": [
+              1098,
+              591
+            ],
+            "rgb": [
+              239,
+              150,
+              41
+            ]
+          },
+          {
+            "world_x": 8730,
+            "world_y": 4437.5,
+            "local": [
+              1130,
+              587.5
+            ],
+            "native": [
+              1138,
+              591
+            ],
+            "rgb": [
+              255,
+              179,
+              58
+            ]
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "local_y": 662.5,
+        "points": [
+          {
+            "world_x": 8640,
+            "world_y": 4512.5,
+            "local": [
+              1040,
+              662.5
+            ],
+            "native": [
+              1047,
+              667
+            ],
+            "rgb": [
+              253,
+              188,
+              64
+            ]
+          },
+          {
+            "world_x": 8690,
+            "world_y": 4512.5,
+            "local": [
+              1090,
+              662.5
+            ],
+            "native": [
+              1098,
+              667
+            ],
+            "rgb": [
+              254,
+              186,
+              65
+            ]
+          },
+          {
+            "world_x": 8730,
+            "world_y": 4512.5,
+            "local": [
+              1130,
+              662.5
+            ],
+            "native": [
+              1138,
+              667
+            ],
+            "rgb": [
+              252,
+              173,
+              60
+            ]
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "local_y": 737.5,
+        "points": [
+          {
+            "world_x": 8640,
+            "world_y": 4587.5,
+            "local": [
+              1040,
+              737.5
+            ],
+            "native": [
+              1047,
+              742
+            ],
+            "rgb": [
+              253,
+              178,
+              52
+            ]
+          },
+          {
+            "world_x": 8690,
+            "world_y": 4587.5,
+            "local": [
+              1090,
+              737.5
+            ],
+            "native": [
+              1098,
+              742
+            ],
+            "rgb": [
+              250,
+              159,
+              42
+            ]
+          },
+          {
+            "world_x": 8730,
+            "world_y": 4587.5,
+            "local": [
+              1130,
+              737.5
+            ],
+            "native": [
+              1138,
+              742
+            ],
+            "rgb": [
+              222,
+              134,
+              34
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "review": "Viewed source and full generated native result. Removed upper floating bamboo/half-house rectangle and its straight water shadow, replaced with continuous open ocean. Removed bottom teal band. Lower former long rectangular cliff column is now broad low rounded flowering rocky cape with scenic tree, organically connected toward west bank and channel mouth open on its east side. Existing modest rooted north-bank bamboo and upper-right pine retained. Curved cream stone deck, rails, tidal arch and source lamps recognizable at original positions; earth approaches retain height. All details sharp/upright/opaque. Existing lone lamp to left of bridge remains as original architecture; exact route clearance there belongs to original geometry/parent QA.",
+  "limitations": "Only source artwork/provenance written. Parent must inspect exact bridge/road registration, preserve true architectural source pixels with its mask where needed, and inspect side120px joins in the assembled world. Source side colors/features retained approximately, never claimed byte-identical.",
+  "runtime_changed": false,
+  "resolution_claim": "Untouched native1158x1359; display1150x1350; not4K."
+}

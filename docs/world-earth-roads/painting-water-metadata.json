@@ -1,0 +1,724 @@
+{
+  "phase": "candidate-11-static",
+  "kind": "Offline prepared metadata consistency only; actual glint visibility/performance is browser QA.",
+  "helper": "game25D/earth-roads/painting-water.js",
+  "helperSHA256": "50b3d2d66b9f2d7b9778e1f0758833154ffa29c15a152cad4373b6362e8f25cd",
+  "paintings": 50,
+  "pointCount": 263,
+  "allHaveMetadata": true,
+  "rows": [
+    {
+      "id": "fjord-sandsea",
+      "points": 8,
+      "native": {
+        "width": 1397,
+        "height": 1126,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 1450,
+        "height": 1170
+      },
+      "issues": []
+    },
+    {
+      "id": "sandsea-effort",
+      "points": 7,
+      "native": {
+        "width": 1435,
+        "height": 1096,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 1700,
+        "height": 1300
+      },
+      "issues": []
+    },
+    {
+      "id": "effort-bamboo",
+      "points": 2,
+      "native": {
+        "width": 1568,
+        "height": 1003,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 1750,
+        "height": 1120
+      },
+      "issues": []
+    },
+    {
+      "id": "bamboo-wisdom",
+      "points": 8,
+      "native": {
+        "width": 1582,
+        "height": 994,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 1750,
+        "height": 1100
+      },
+      "issues": []
+    },
+    {
+      "id": "coast-fjord-north",
+      "points": 8,
+      "native": {
+        "width": 2173,
+        "height": 475,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 2289,
+        "height": 500.356649792913
+      },
+      "issues": []
+    },
+    {
+      "id": "coast-fjord-south",
+      "points": 8,
+      "native": {
+        "width": 2173,
+        "height": 475,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 2289,
+        "height": 500.356649792913
+      },
+      "issues": []
+    },
+    {
+      "id": "coast-sandsea-north",
+      "points": 8,
+      "native": {
+        "width": 2170,
+        "height": 473,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 2290,
+        "height": 499.15668202764977
+      },
+      "issues": []
+    },
+    {
+      "id": "coast-sandsea-south",
+      "points": 8,
+      "native": {
+        "width": 2170,
+        "height": 473,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 2290,
+        "height": 499.15668202764977
+      },
+      "issues": []
+    },
+    {
+      "id": "coast-effort-north",
+      "points": 8,
+      "native": {
+        "width": 1875,
+        "height": 461,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 2289,
+        "height": 562.7888
+      },
+      "issues": []
+    },
+    {
+      "id": "coast-effort-south",
+      "points": 8,
+      "native": {
+        "width": 1875,
+        "height": 489,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 2289,
+        "height": 596.9712
+      },
+      "issues": []
+    },
+    {
+      "id": "coast-bamboo-north",
+      "points": 8,
+      "native": {
+        "width": 2170,
+        "height": 476,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 2290,
+        "height": 502.3225806451613
+      },
+      "issues": []
+    },
+    {
+      "id": "coast-bamboo-south",
+      "points": 8,
+      "native": {
+        "width": 2170,
+        "height": 473,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 2290,
+        "height": 499.15668202764977
+      },
+      "issues": []
+    },
+    {
+      "id": "coast-wisdom-north",
+      "points": 8,
+      "native": {
+        "width": 2172,
+        "height": 408,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 2655,
+        "height": 498.7292817679558
+      },
+      "issues": []
+    },
+    {
+      "id": "coast-wisdom-south",
+      "points": 8,
+      "native": {
+        "width": 2172,
+        "height": 409,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 2655,
+        "height": 499.95165745856355
+      },
+      "issues": []
+    },
+    {
+      "id": "coast-join-fjord-sandsea-north",
+      "points": 3,
+      "native": {
+        "width": 1158,
+        "height": 1358,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 650,
+        "height": 762
+      },
+      "issues": []
+    },
+    {
+      "id": "coast-join-fjord-sandsea-south",
+      "points": 3,
+      "native": {
+        "width": 1158,
+        "height": 1358,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 650,
+        "height": 762
+      },
+      "issues": []
+    },
+    {
+      "id": "coast-join-sandsea-effort-north",
+      "points": 5,
+      "native": {
+        "width": 980,
+        "height": 1604,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 650,
+        "height": 1064
+      },
+      "issues": []
+    },
+    {
+      "id": "coast-join-sandsea-effort-south",
+      "points": 5,
+      "native": {
+        "width": 939,
+        "height": 1675,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 650,
+        "height": 1160
+      },
+      "issues": []
+    },
+    {
+      "id": "coast-join-effort-bamboo-north",
+      "points": 3,
+      "native": {
+        "width": 1139,
+        "height": 1381,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 650,
+        "height": 788
+      },
+      "issues": []
+    },
+    {
+      "id": "coast-join-effort-bamboo-south",
+      "points": 3,
+      "native": {
+        "width": 1162,
+        "height": 1354,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 650,
+        "height": 757
+      },
+      "issues": []
+    },
+    {
+      "id": "coast-join-bamboo-wisdom-north",
+      "points": 3,
+      "native": {
+        "width": 1147,
+        "height": 1371,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 650,
+        "height": 778
+      },
+      "issues": []
+    },
+    {
+      "id": "coast-join-bamboo-wisdom-south",
+      "points": 4,
+      "native": {
+        "width": 1035,
+        "height": 1520,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 650,
+        "height": 954
+      },
+      "issues": []
+    },
+    {
+      "id": "peninsula-harbor-mindfulness",
+      "points": 8,
+      "native": {
+        "width": 2061,
+        "height": 763,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 2431,
+        "height": 900
+      },
+      "issues": []
+    },
+    {
+      "id": "peninsula-mindfulness-ethics",
+      "points": 8,
+      "native": {
+        "width": 1938,
+        "height": 812,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 2148,
+        "height": 900
+      },
+      "issues": []
+    },
+    {
+      "id": "peninsula-ethics-concentration",
+      "points": 8,
+      "native": {
+        "width": 1969,
+        "height": 799,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 2220,
+        "height": 900
+      },
+      "issues": []
+    },
+    {
+      "id": "peninsula-concentration-wisdom",
+      "points": 8,
+      "native": {
+        "width": 2038,
+        "height": 771,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 2375,
+        "height": 900
+      },
+      "issues": []
+    },
+    {
+      "id": "wisdom-peninsula",
+      "points": 8,
+      "native": {
+        "width": 1236,
+        "height": 1272,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 1800,
+        "height": 1850
+      },
+      "issues": []
+    },
+    {
+      "id": "wisdom-wp-complete-frontage-junction",
+      "points": 8,
+      "native": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 1800,
+        "height": 1200
+      },
+      "issues": []
+    },
+    {
+      "id": "wisdom-wp-left-complete-shore",
+      "points": 8,
+      "native": {
+        "width": 1798,
+        "height": 875,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 1950,
+        "height": 950
+      },
+      "issues": []
+    },
+    {
+      "id": "fjord-peninsula",
+      "points": 8,
+      "native": {
+        "width": 816,
+        "height": 1927,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 1100,
+        "height": 2600
+      },
+      "issues": []
+    },
+    {
+      "id": "peninsula-head-harbor",
+      "points": 8,
+      "native": {
+        "width": 1677,
+        "height": 938,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 2500,
+        "height": 1400
+      },
+      "issues": []
+    },
+    {
+      "id": "peninsula-head-mindfulness",
+      "points": 8,
+      "native": {
+        "width": 1158,
+        "height": 1359,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 1150,
+        "height": 1350
+      },
+      "issues": []
+    },
+    {
+      "id": "peninsula-head-ethics",
+      "points": 8,
+      "native": {
+        "width": 1073,
+        "height": 1466,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 1200,
+        "height": 1400
+      },
+      "issues": []
+    },
+    {
+      "id": "peninsula-head-concentration",
+      "points": 8,
+      "native": {
+        "width": 1158,
+        "height": 1359,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 1150,
+        "height": 1350
+      },
+      "issues": []
+    },
+    {
+      "id": "peninsula-head-wisdom",
+      "points": 8,
+      "native": {
+        "width": 1126,
+        "height": 1397,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 1250,
+        "height": 1550
+      },
+      "issues": []
+    },
+    {
+      "id": "fjord-sea-mouth",
+      "points": 8,
+      "native": {
+        "width": 1283,
+        "height": 1226,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 1150,
+        "height": 1100
+      },
+      "issues": []
+    },
+    {
+      "id": "sandsea-effort-natural-west-bank",
+      "points": 3,
+      "native": {
+        "width": 1036,
+        "height": 1518,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 750,
+        "height": 1100
+      },
+      "issues": []
+    },
+    {
+      "id": "effort-bridge-cap",
+      "points": 5,
+      "native": {
+        "width": 1632,
+        "height": 964,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 1100,
+        "height": 650
+      },
+      "issues": []
+    },
+    {
+      "id": "fjord-peninsula-upper-coast",
+      "points": 2,
+      "native": {
+        "width": 626,
+        "height": 589,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 510.074074074074,
+        "height": 480.3004291845494
+      },
+      "issues": []
+    },
+    {
+      "id": "fjord-mouth-west-coast",
+      "points": 2,
+      "native": {
+        "width": 808,
+        "height": 550,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 579.9043062200957,
+        "height": 394.7368421052631
+      },
+      "issues": []
+    },
+    {
+      "id": "effort-timber-short-span",
+      "points": 5,
+      "native": {
+        "width": 887,
+        "height": 1774,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 600,
+        "height": 1200
+      },
+      "issues": []
+    },
+    {
+      "id": "northern-peak-mindfulness",
+      "points": 0,
+      "native": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 1800,
+        "height": 1200
+      },
+      "issues": []
+    },
+    {
+      "id": "northern-peak-effort",
+      "points": 0,
+      "native": {
+        "width": 1536,
+        "height": 786,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 900,
+        "height": 460.546875
+      },
+      "issues": []
+    },
+    {
+      "id": "northern-peak-effort-west-junction",
+      "points": 0,
+      "native": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 360.3515625,
+        "height": 240.234375
+      },
+      "issues": []
+    },
+    {
+      "id": "northern-peak-calm-four",
+      "points": 0,
+      "native": {
+        "width": 1536,
+        "height": 600,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 1101,
+        "height": 430.078125
+      },
+      "issues": []
+    },
+    {
+      "id": "northern-peak-calm-west-junction",
+      "points": 0,
+      "native": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 360,
+        "height": 240
+      },
+      "issues": []
+    },
+    {
+      "id": "northern-peak-calm-east-junction",
+      "points": 0,
+      "native": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 360,
+        "height": 240
+      },
+      "issues": []
+    },
+    {
+      "id": "northern-peak-discrimination",
+      "points": 0,
+      "native": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 1002,
+        "height": 668
+      },
+      "issues": []
+    },
+    {
+      "id": "northern-peak-discrimination-west-junction",
+      "points": 0,
+      "native": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 420,
+        "height": 280
+      },
+      "issues": []
+    },
+    {
+      "id": "northern-peak-discrimination-east-junction",
+      "points": 0,
+      "native": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA"
+      },
+      "logicalFrame": {
+        "width": 480,
+        "height": 320
+      },
+      "issues": []
+    }
+  ],
+  "originalWaterFiles": [
+    {
+      "path": "game25D/water-shimmer.css",
+      "sha256": "1efe4295e750a23cda5aa266a53248434a827fa7398deafa24d49ceb89402fe5",
+      "byteIdentical": true
+    },
+    {
+      "path": "game25D/water-shimmer.js",
+      "sha256": "9f5e244fc3cebeafc6ff633be88338139028daf8adb9fbc2233cdfb7f40d050d",
+      "byteIdentical": true
+    }
+  ],
+  "result": "metadata-consistent-visibility-separate"
+}

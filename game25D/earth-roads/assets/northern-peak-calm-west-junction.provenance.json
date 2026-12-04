@@ -1,0 +1,44 @@
+{
+  "id": "northern-peak-calm-west-junction",
+  "peakGroup": "calm-four",
+  "peakSupplement": true,
+  "tool": "image_gen.imagegen",
+  "operation": "Small whole coast connection repair, reference from actual unchanged scenery raw helper/9base composition",
+  "originalGeneratedPath": "/workspace/generated_images/exec-aa353145-4b91-4043-a7f3-476702ef8fa7.png",
+  "originalGeneratedRetained": true,
+  "sourcePNG": "/workspace/artifacts/sutrazen-world-earth-roads/northern-contour-review/other-peaks/generated-calm-west-junction/northern-peak-calm-west-junction.png",
+  "sourceNative": {
+    "width": 1536,
+    "height": 1024
+  },
+  "sourceSHA256": "4babbd60be6cb596e328884d132a32e1a15dbceada5efae2a65b48729582ee26",
+  "originalGeneratedSHA256": "4babbd60be6cb596e328884d132a32e1a15dbceada5efae2a65b48729582ee26",
+  "sourceByteIdenticalToOriginalGenerated": true,
+  "referencedImagePaths": [
+    "/workspace/artifacts/sutrazen-world-earth-roads/northern-contour-review/other-peaks/generated-calm-west-junction/reference-actual-helper.png"
+  ],
+  "referenceSHA256": "329c65a61d2adc0483fc826818cdee9f99fecedaca688aab173db7c7509cca07",
+  "referenceNative": [
+    360,
+    240
+  ],
+  "exactToolPromptFile": "/workspace/artifacts/sutrazen-world-earth-roads/northern-contour-review/other-peaks/generated-calm-west-junction/exact-tool-prompt.txt",
+  "exactToolPromptSHA256": "323f91a2a125549c8b831f330c0ac8b4f5cb66d1b08f958905f789c61666efd1",
+  "exactToolPromptHasTerminalLF": false,
+  "toolInputMatchesSavedPrompt": true,
+  "worldFrame": [
+    7580,
+    150,
+    360,
+    240
+  ],
+  "nativeToWorldScale": {
+    "x": 0.234375,
+    "y": 0.234375
+  },
+  "transparentBackground": false,
+  "normalizationOrResamplingAppliedToRaw": false,
+  "rawPersonallyViewed": true,
+  "review": "Inside raw, severed old/new coast has become one continuous whole bank. Main peaks are outside crop. Bottom45logical strip visibly open sea. Same-helper mounted ownership remains to be verified.",
+  "geometryAnchorOrOriginalPNGChanges": false
+}

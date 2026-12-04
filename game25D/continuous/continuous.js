@@ -1,11 +1,10 @@
-import {startRegionScene} from '../region-scene.js?v=continuous-world-1';
+import {startRegionScene} from '../region-scene.js?v=world-earth-roads-1';
 import {REGIONAL_LANDMARKS} from '../regions.js?v=continuous-world-1';
 import {CONTINUOUS_SCENE as C,REGION_IDS,sourceToAtlas} from './layout.js?v=continuous-world-1';
 import {createContinuousTerrain} from './terrain.js?v=unified-effort-bridge-1';
 import {createContinuousNavigation} from './navigation.js?v=continuous-world-1';
 import {createNorthseaTraveller} from '../northsea/traveller.js?v=continuous-world-1';
-import {mountWisdomBridgePatch} from '../wisdom/bridge-art.js?v=continuous-world-1';
-import {mountContinuousArtwork} from './artwork.js?v=bamboo-earth-road-1';
+import {mountContinuousArtwork} from './artwork.js?v=world-earth-roads-1';
 import {migrateNorthseaPosition} from '../northsea/position-migration.js?v=northern-sea-row-2';
 import {getArrivalRegionYaw} from '../arrival-facing.js?v=region-continuity-1';
 import {NORTHSEA_CHART} from '../northsea/layout.js?v=northern-sea-row-2';
@@ -42,7 +41,7 @@ startRegionScene({
  movementSpeed:({terrain,position})=>terrain.speedAt(position),
  actorFootprint:({terrain,position})=>terrain.isSailing(position)?{halfWidth:3,above:3.3,below:2.1}:{halfWidth:1.1,above:2.5,below:.2},
  artURL:new URL('../wisdom/assets/wisdom-capital-station-clear.png',import.meta.url).href,assetNativeSize:{width:1964,height:801},
- prepareArtwork:ctx=>mountContinuousArtwork({...ctx,bridgePatch:mountWisdomBridgePatch}),
+ prepareArtwork:ctx=>mountContinuousArtwork(ctx),
  worldURL:new URL('./?v=continuous-world-1',import.meta.url).href,
  questPrompt:'沿寬路前進，也可自動前往下一關。',explorePrompt:'循著大道探索山海；碼頭可自動上下船。',
  portals:({terrain})=>{const access=terrain.serviceAccess('city');return access?[{id:'city',kind:'service',label:'小貓的心靈城池',point:access.point,available:true,href:new URL('/play/city/?v=peninsula-journey-1',import.meta.url).href,copy:'走進小貓的心靈城池，看看旅途帶來的變化。'}]:[];},

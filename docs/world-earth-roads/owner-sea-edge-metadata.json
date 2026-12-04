@@ -1,0 +1,523 @@
+{
+  "scope": "Offline source spec versus frozen prepared metadata and counter bounds only. Gate/foam counts and zero guard counters do not establish actual world visual acceptance.",
+  "metadataField": "reviewedOwnerSeaEdge",
+  "enabledPaintings": 8,
+  "expectedEnabledIds": [
+    "northern-peak-calm-east-junction",
+    "northern-peak-calm-four",
+    "northern-peak-calm-west-junction",
+    "northern-peak-discrimination-east-junction",
+    "northern-peak-discrimination-west-junction",
+    "northern-peak-effort",
+    "northern-peak-effort-west-junction",
+    "northern-peak-mindfulness"
+  ],
+  "actualEnabledIds": [
+    "northern-peak-calm-east-junction",
+    "northern-peak-calm-four",
+    "northern-peak-calm-west-junction",
+    "northern-peak-discrimination-east-junction",
+    "northern-peak-discrimination-west-junction",
+    "northern-peak-effort",
+    "northern-peak-effort-west-junction",
+    "northern-peak-mindfulness"
+  ],
+  "rows": [
+    {
+      "id": "northern-peak-mindfulness",
+      "native": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA"
+      },
+      "displayFrame": {
+        "left": 2800,
+        "top": -100,
+        "width": 1800,
+        "height": 1200
+      },
+      "scale": {
+        "x": 1.171875,
+        "y": 1.171875
+      },
+      "safeSeaPolygonCount": 2,
+      "protectedLandPolygonCount": 2,
+      "expectedWidthLogical": 88,
+      "expectedWidthNative": 75.09333333333333,
+      "metadata": {
+        "RGBChanged": 0,
+        "alphaChangedPixels": 83704,
+        "alphaRule": "min(existing alpha,255*smoothstep(owner edge distance / width))",
+        "bottomConnectedSeaPixels": 554524,
+        "disconnectedAlphaChanged": 0,
+        "foamLikeAlphaChanged": 1229,
+        "gatePixels": 554524,
+        "kind": "reviewed-bottom-connected-safe-sea-at-owned-contour-all-colours",
+        "pixelsOutsideSeaAlphaChanged": 0,
+        "protectedLandAlphaChanged": 0,
+        "protectedLandPixels": 322020,
+        "widthLogical": 88,
+        "widthNative": 75.09333333333333
+      },
+      "checks": {
+        "preparedParent": true,
+        "metadataPresent": true,
+        "safeSeaPolygons": true,
+        "protectedLandPolygons": true,
+        "logicalWidth88": true,
+        "isotropicRegistration": true,
+        "widthNative": true,
+        "kind": true,
+        "alphaRule": true,
+        "RGBChanged": true,
+        "pixelsOutsideSeaAlphaChanged": true,
+        "protectedLandAlphaChanged": true,
+        "disconnectedAlphaChanged": true,
+        "gatePixels": true,
+        "protectedLandPixels": true,
+        "bottomConnectedSeaPixels": true,
+        "alphaChangedPixels": true,
+        "foamLikeAlphaChanged": true,
+        "nonemptyGate": true,
+        "counterOrdering": true
+      }
+    },
+    {
+      "id": "northern-peak-effort",
+      "native": {
+        "width": 1536,
+        "height": 786,
+        "mode": "RGBA"
+      },
+      "displayFrame": {
+        "left": 5600,
+        "top": 20,
+        "width": 900,
+        "height": 460.546875
+      },
+      "scale": {
+        "x": 0.5859375,
+        "y": 0.5859375
+      },
+      "safeSeaPolygonCount": 1,
+      "protectedLandPolygonCount": 1,
+      "expectedWidthLogical": 88,
+      "expectedWidthNative": 150.18666666666667,
+      "metadata": {
+        "RGBChanged": 0,
+        "alphaChangedPixels": 49703,
+        "alphaRule": "min(existing alpha,255*smoothstep(owner edge distance / width))",
+        "bottomConnectedSeaPixels": 408831,
+        "disconnectedAlphaChanged": 0,
+        "foamLikeAlphaChanged": 2231,
+        "gatePixels": 408831,
+        "kind": "reviewed-bottom-connected-safe-sea-at-owned-contour-all-colours",
+        "pixelsOutsideSeaAlphaChanged": 0,
+        "protectedLandAlphaChanged": 0,
+        "protectedLandPixels": 795393,
+        "widthLogical": 88,
+        "widthNative": 150.18666666666667
+      },
+      "checks": {
+        "preparedParent": true,
+        "metadataPresent": true,
+        "safeSeaPolygons": true,
+        "protectedLandPolygons": true,
+        "logicalWidth88": true,
+        "isotropicRegistration": true,
+        "widthNative": true,
+        "kind": true,
+        "alphaRule": true,
+        "RGBChanged": true,
+        "pixelsOutsideSeaAlphaChanged": true,
+        "protectedLandAlphaChanged": true,
+        "disconnectedAlphaChanged": true,
+        "gatePixels": true,
+        "protectedLandPixels": true,
+        "bottomConnectedSeaPixels": true,
+        "alphaChangedPixels": true,
+        "foamLikeAlphaChanged": true,
+        "nonemptyGate": true,
+        "counterOrdering": true
+      }
+    },
+    {
+      "id": "northern-peak-effort-west-junction",
+      "native": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA"
+      },
+      "displayFrame": {
+        "left": 5499.8046875,
+        "top": 140.1171875,
+        "width": 360.3515625,
+        "height": 240.234375
+      },
+      "scale": {
+        "x": 0.2346038818359375,
+        "y": 0.2346038818359375
+      },
+      "safeSeaPolygonCount": 1,
+      "protectedLandPolygonCount": 1,
+      "expectedWidthLogical": 88,
+      "expectedWidthNative": 375.10035772357725,
+      "metadata": {
+        "RGBChanged": 0,
+        "alphaChangedPixels": 209766,
+        "alphaRule": "min(existing alpha,255*smoothstep(owner edge distance / width))",
+        "bottomConnectedSeaPixels": 570557,
+        "disconnectedAlphaChanged": 0,
+        "foamLikeAlphaChanged": 5240,
+        "gatePixels": 570557,
+        "kind": "reviewed-bottom-connected-safe-sea-at-owned-contour-all-colours",
+        "pixelsOutsideSeaAlphaChanged": 0,
+        "protectedLandAlphaChanged": 0,
+        "protectedLandPixels": 999235,
+        "widthLogical": 88,
+        "widthNative": 375.10035772357725
+      },
+      "checks": {
+        "preparedParent": true,
+        "metadataPresent": true,
+        "safeSeaPolygons": true,
+        "protectedLandPolygons": true,
+        "logicalWidth88": true,
+        "isotropicRegistration": true,
+        "widthNative": true,
+        "kind": true,
+        "alphaRule": true,
+        "RGBChanged": true,
+        "pixelsOutsideSeaAlphaChanged": true,
+        "protectedLandAlphaChanged": true,
+        "disconnectedAlphaChanged": true,
+        "gatePixels": true,
+        "protectedLandPixels": true,
+        "bottomConnectedSeaPixels": true,
+        "alphaChangedPixels": true,
+        "foamLikeAlphaChanged": true,
+        "nonemptyGate": true,
+        "counterOrdering": true
+      }
+    },
+    {
+      "id": "northern-peak-calm-four",
+      "native": {
+        "width": 1536,
+        "height": 600,
+        "mode": "RGBA"
+      },
+      "displayFrame": {
+        "left": 7700,
+        "top": 10,
+        "width": 1101,
+        "height": 430.078125
+      },
+      "scale": {
+        "x": 0.716796875,
+        "y": 0.716796875
+      },
+      "safeSeaPolygonCount": 1,
+      "protectedLandPolygonCount": 1,
+      "expectedWidthLogical": 88,
+      "expectedWidthNative": 122.7683923705722,
+      "metadata": {
+        "RGBChanged": 0,
+        "alphaChangedPixels": 54869,
+        "alphaRule": "min(existing alpha,255*smoothstep(owner edge distance / width))",
+        "bottomConnectedSeaPixels": 218832,
+        "disconnectedAlphaChanged": 0,
+        "foamLikeAlphaChanged": 2451,
+        "gatePixels": 218832,
+        "kind": "reviewed-bottom-connected-safe-sea-at-owned-contour-all-colours",
+        "pixelsOutsideSeaAlphaChanged": 0,
+        "protectedLandAlphaChanged": 0,
+        "protectedLandPixels": 702768,
+        "widthLogical": 88,
+        "widthNative": 122.7683923705722
+      },
+      "checks": {
+        "preparedParent": true,
+        "metadataPresent": true,
+        "safeSeaPolygons": true,
+        "protectedLandPolygons": true,
+        "logicalWidth88": true,
+        "isotropicRegistration": true,
+        "widthNative": true,
+        "kind": true,
+        "alphaRule": true,
+        "RGBChanged": true,
+        "pixelsOutsideSeaAlphaChanged": true,
+        "protectedLandAlphaChanged": true,
+        "disconnectedAlphaChanged": true,
+        "gatePixels": true,
+        "protectedLandPixels": true,
+        "bottomConnectedSeaPixels": true,
+        "alphaChangedPixels": true,
+        "foamLikeAlphaChanged": true,
+        "nonemptyGate": true,
+        "counterOrdering": true
+      }
+    },
+    {
+      "id": "northern-peak-calm-west-junction",
+      "native": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA"
+      },
+      "displayFrame": {
+        "left": 7580,
+        "top": 150,
+        "width": 360,
+        "height": 240
+      },
+      "scale": {
+        "x": 0.234375,
+        "y": 0.234375
+      },
+      "safeSeaPolygonCount": 1,
+      "protectedLandPolygonCount": 1,
+      "expectedWidthLogical": 88,
+      "expectedWidthNative": 375.46666666666664,
+      "metadata": {
+        "RGBChanged": 0,
+        "alphaChangedPixels": 8608,
+        "alphaRule": "min(existing alpha,255*smoothstep(owner edge distance / width))",
+        "bottomConnectedSeaPixels": 587776,
+        "disconnectedAlphaChanged": 0,
+        "foamLikeAlphaChanged": 7333,
+        "gatePixels": 587776,
+        "kind": "reviewed-bottom-connected-safe-sea-at-owned-contour-all-colours",
+        "pixelsOutsideSeaAlphaChanged": 0,
+        "protectedLandAlphaChanged": 0,
+        "protectedLandPixels": 985088,
+        "widthLogical": 88,
+        "widthNative": 375.46666666666664
+      },
+      "checks": {
+        "preparedParent": true,
+        "metadataPresent": true,
+        "safeSeaPolygons": true,
+        "protectedLandPolygons": true,
+        "logicalWidth88": true,
+        "isotropicRegistration": true,
+        "widthNative": true,
+        "kind": true,
+        "alphaRule": true,
+        "RGBChanged": true,
+        "pixelsOutsideSeaAlphaChanged": true,
+        "protectedLandAlphaChanged": true,
+        "disconnectedAlphaChanged": true,
+        "gatePixels": true,
+        "protectedLandPixels": true,
+        "bottomConnectedSeaPixels": true,
+        "alphaChangedPixels": true,
+        "foamLikeAlphaChanged": true,
+        "nonemptyGate": true,
+        "counterOrdering": true
+      }
+    },
+    {
+      "id": "northern-peak-calm-east-junction",
+      "native": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA"
+      },
+      "displayFrame": {
+        "left": 8640,
+        "top": 160,
+        "width": 360,
+        "height": 240
+      },
+      "scale": {
+        "x": 0.234375,
+        "y": 0.234375
+      },
+      "safeSeaPolygonCount": 1,
+      "protectedLandPolygonCount": 1,
+      "expectedWidthLogical": 88,
+      "expectedWidthNative": 375.46666666666664,
+      "metadata": {
+        "RGBChanged": 0,
+        "alphaChangedPixels": 7065,
+        "alphaRule": "min(existing alpha,255*smoothstep(owner edge distance / width))",
+        "bottomConnectedSeaPixels": 642160,
+        "disconnectedAlphaChanged": 0,
+        "foamLikeAlphaChanged": 6640,
+        "gatePixels": 642160,
+        "kind": "reviewed-bottom-connected-safe-sea-at-owned-contour-all-colours",
+        "pixelsOutsideSeaAlphaChanged": 0,
+        "protectedLandAlphaChanged": 0,
+        "protectedLandPixels": 930704,
+        "widthLogical": 88,
+        "widthNative": 375.46666666666664
+      },
+      "checks": {
+        "preparedParent": true,
+        "metadataPresent": true,
+        "safeSeaPolygons": true,
+        "protectedLandPolygons": true,
+        "logicalWidth88": true,
+        "isotropicRegistration": true,
+        "widthNative": true,
+        "kind": true,
+        "alphaRule": true,
+        "RGBChanged": true,
+        "pixelsOutsideSeaAlphaChanged": true,
+        "protectedLandAlphaChanged": true,
+        "disconnectedAlphaChanged": true,
+        "gatePixels": true,
+        "protectedLandPixels": true,
+        "bottomConnectedSeaPixels": true,
+        "alphaChangedPixels": true,
+        "foamLikeAlphaChanged": true,
+        "nonemptyGate": true,
+        "counterOrdering": true
+      }
+    },
+    {
+      "id": "northern-peak-discrimination-west-junction",
+      "native": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA"
+      },
+      "displayFrame": {
+        "left": 10040,
+        "top": 140,
+        "width": 420,
+        "height": 280
+      },
+      "scale": {
+        "x": 0.2734375,
+        "y": 0.2734375
+      },
+      "safeSeaPolygonCount": 1,
+      "protectedLandPolygonCount": 1,
+      "expectedWidthLogical": 88,
+      "expectedWidthNative": 321.8285714285714,
+      "metadata": {
+        "RGBChanged": 0,
+        "alphaChangedPixels": 46255,
+        "alphaRule": "min(existing alpha,255*smoothstep(owner edge distance / width))",
+        "bottomConnectedSeaPixels": 205344,
+        "disconnectedAlphaChanged": 0,
+        "foamLikeAlphaChanged": 1835,
+        "gatePixels": 205344,
+        "kind": "reviewed-bottom-connected-safe-sea-at-owned-contour-all-colours",
+        "pixelsOutsideSeaAlphaChanged": 0,
+        "protectedLandAlphaChanged": 0,
+        "protectedLandPixels": 450016,
+        "widthLogical": 88,
+        "widthNative": 321.8285714285714
+      },
+      "checks": {
+        "preparedParent": true,
+        "metadataPresent": true,
+        "safeSeaPolygons": true,
+        "protectedLandPolygons": true,
+        "logicalWidth88": true,
+        "isotropicRegistration": true,
+        "widthNative": true,
+        "kind": true,
+        "alphaRule": true,
+        "RGBChanged": true,
+        "pixelsOutsideSeaAlphaChanged": true,
+        "protectedLandAlphaChanged": true,
+        "disconnectedAlphaChanged": true,
+        "gatePixels": true,
+        "protectedLandPixels": true,
+        "bottomConnectedSeaPixels": true,
+        "alphaChangedPixels": true,
+        "foamLikeAlphaChanged": true,
+        "nonemptyGate": true,
+        "counterOrdering": true
+      }
+    },
+    {
+      "id": "northern-peak-discrimination-east-junction",
+      "native": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA"
+      },
+      "displayFrame": {
+        "left": 10900,
+        "top": 140,
+        "width": 480,
+        "height": 320
+      },
+      "scale": {
+        "x": 0.3125,
+        "y": 0.3125
+      },
+      "safeSeaPolygonCount": 1,
+      "protectedLandPolygonCount": 1,
+      "expectedWidthLogical": 88,
+      "expectedWidthNative": 281.6,
+      "metadata": {
+        "RGBChanged": 0,
+        "alphaChangedPixels": 83981,
+        "alphaRule": "min(existing alpha,255*smoothstep(owner edge distance / width))",
+        "bottomConnectedSeaPixels": 251594,
+        "disconnectedAlphaChanged": 0,
+        "foamLikeAlphaChanged": 2136,
+        "gatePixels": 251594,
+        "kind": "reviewed-bottom-connected-safe-sea-at-owned-contour-all-colours",
+        "pixelsOutsideSeaAlphaChanged": 0,
+        "protectedLandAlphaChanged": 0,
+        "protectedLandPixels": 338230,
+        "widthLogical": 88,
+        "widthNative": 281.6
+      },
+      "checks": {
+        "preparedParent": true,
+        "metadataPresent": true,
+        "safeSeaPolygons": true,
+        "protectedLandPolygons": true,
+        "logicalWidth88": true,
+        "isotropicRegistration": true,
+        "widthNative": true,
+        "kind": true,
+        "alphaRule": true,
+        "RGBChanged": true,
+        "pixelsOutsideSeaAlphaChanged": true,
+        "protectedLandAlphaChanged": true,
+        "disconnectedAlphaChanged": true,
+        "gatePixels": true,
+        "protectedLandPixels": true,
+        "bottomConnectedSeaPixels": true,
+        "alphaChangedPixels": true,
+        "foamLikeAlphaChanged": true,
+        "nonemptyGate": true,
+        "counterOrdering": true
+      }
+    }
+  ],
+  "totals": {
+    "gatePixels": 3439618,
+    "protectedLandPixels": 5523454,
+    "bottomConnectedSeaPixels": 3439618,
+    "alphaChangedPixels": 543951,
+    "foamLikeAlphaChanged": 29095,
+    "RGBChanged": 0,
+    "pixelsOutsideSeaAlphaChanged": 0,
+    "protectedLandAlphaChanged": 0,
+    "disconnectedAlphaChanged": 0
+  },
+  "issues": [],
+  "warnings": [],
+  "result": "owner-relative-sea-metadata-guards-pass-visual-separate",
+  "phase": "candidate-11-static",
+  "helper": "game25D/earth-roads/owner-sea-edges.js",
+  "helperSHA256": "91e32b2455f6c87f1b9dbc4cdb086459efbc97fe8fc89e7174e057f7305b1129",
+  "pipeline": {
+    "helperPresent": true,
+    "callAfterReviewedSnowAndSoil": true,
+    "callBeforeFinalOwnershipSVG": true,
+    "compiledReturnsBeforeNativePreparation": true,
+    "conditionalMetadata": true
+  }
+}

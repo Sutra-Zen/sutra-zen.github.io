@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-03T23:15:01.183550+00:00",
+  "project": "SutraZen",
+  "generator": "OpenAI image_gen.imagegen",
+  "file": "coast-wisdom-south.png",
+  "source": {
+    "path": "/workspace/sutrazen-map/game25D/earth-roads/assets/coast-wisdom-south.png",
+    "sha256": "3c6ec5c5fc5c7291698936cfee1d963db9248f35972edf40d9da993ff6273f3b",
+    "native_size": [
+      2172,
+      724
+    ],
+    "mode": "RGB",
+    "bytes": 2189446
+  },
+  "original_generated_png": "/workspace/generated_images/exec-2e58381a-1d34-45aa-9859-560521c3e364.png",
+  "transparent_background": false,
+  "prompt_file": "coast-wisdom-south.prompt.txt",
+  "prompt_sha256": "b0988b55be8197724ff23e02bc411b91ef8625bbc6f7145b87918078e6e46f80",
+  "references": [
+    {
+      "path": "/workspace/artifacts/sutrazen-world-earth-roads/coast-wisdom-south-context.png",
+      "sha256": "9bedf7cf1e263bcc3d63b675c9f6f58f5451cc66c616db5400a7d55e3224ab81",
+      "native_size": [
+        2655,
+        500
+      ],
+      "mode": "RGB",
+      "bytes": 2336944
+    },
+    {
+      "path": "/workspace/sutrazen-map/game25D/earth-roads/assets/wisdom-earth-roads.png",
+      "sha256": "e018a9886aa827ccbebe846e4cafa84dd1da8f0eee8f99bc76320f66938bf247",
+      "native_size": [
+        1964,
+        801
+      ],
+      "mode": "RGB",
+      "bytes": 3575872
+    }
+  ],
+  "processing": "Exact untouched native imagegen PNG copied byte-for-byte. No RGB editing, code cropping, resizing, rotation, flips or upscaling. White letterbox margins remain in native file; runtime owner may alpha-exclude exterior margins using measured contentRect.",
+  "contentRect": {
+    "x": 0,
+    "y": 157,
+    "width": 2172,
+    "height": 409
+  },
+  "contentRect_measurement": "Read-only RGB/saturation row analysis plus visual inspection; rectangle selects fully painted rows and excludes white or antialiased white-border rows. No image bytes changed.",
+  "displayFrame": {
+    "left": 9297,
+    "top": 3112,
+    "width": 2655,
+    "height": 500
+  },
+  "registration": {
+    "method": "Root should remove external white letterbox using ordinary RGBA alpha preparation, and position the measured content proportionally at the intended atlas display frame; do not squeeze full native canvas into display frame.",
+    "width_based_scale": 1.2223756906077348,
+    "proportional_content_height": 499.95165745856355,
+    "height_difference_from_display_frame": -0.04834254143645467,
+    "four_pixel_join": "Requested in generation prompt; not guaranteed pixel-identical. Root owns browser join inspection."
+  },
+  "review": "Viewed source and generated output. Correct land-above/sea-below orientation. Warm broad center causeway and upper earth route clear; detached angled blue-water rectangle gone. Shore vegetation and rocks solid and upright. Existing top road/garden/station adjacency retains approximate normalized registration. Exact 4-pixel edge join and road centerline continuity need runtime visual review.",
+  "resolution_claim": "Native 2172x724; art content 2172x409; not 4K.",
+  "runtime_changed": false
+}

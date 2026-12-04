@@ -1,0 +1,66 @@
+{
+  "project": "SutraZen",
+  "date_utc": "2026-12-03T23:42:59.670432+00:00",
+  "generator": "OpenAI image_gen.imagegen",
+  "file": "coast-join-sandsea-effort-north.png",
+  "source": {
+    "path": "/workspace/artifacts/sutrazen-world-earth-roads/coast-junction-art/coast-join-sandsea-effort-north.png",
+    "sha256": "378fd0f60ec40569ec82b2afa9de970244a0b7346823f3fb4938cd968a6bbc41",
+    "native_size": [
+      980,
+      1604
+    ],
+    "mode": "RGB",
+    "bytes": 2628149
+  },
+  "original_generated_png": "/workspace/generated_images/exec-abf880dd-2737-4eab-91d6-b194f5ac0a81.png",
+  "transparent_background": false,
+  "references": [
+    {
+      "path": "/workspace/artifacts/world-earth-roads/preintegration-v2/coast-contexts/coast-join-sandsea-effort-north-context.png",
+      "sha256": "172c63c4de28513fef05924024194e275665b3f8046a3122b3e331fc23a032ce",
+      "native_size": [
+        650,
+        1064
+      ],
+      "mode": "RGB",
+      "bytes": 1089436
+    }
+  ],
+  "prompt_file": "coast-join-sandsea-effort-north.prompt.txt",
+  "prompt_sha256": "78f16d7e6d6ae58b1cad4e70e5441fc4f2b3617bc46d52f25948c9bb9a015b7a",
+  "displayFrame": {
+    "left": 4443,
+    "top": 1461,
+    "width": 650,
+    "height": 1064
+  },
+  "contentBounds": {
+    "x": 0,
+    "y": 0,
+    "width": 980,
+    "height": 1604
+  },
+  "contentRect": {
+    "x": 0,
+    "y": 0,
+    "width": 980,
+    "height": 1604
+  },
+  "processing": "Exact untouched native imagegen PNG copied byte-for-byte; no code image editing, RGB manipulation, crop, resize, upscaling, rotation or flip.",
+  "aspect": {
+    "native": 0.6109725685785536,
+    "display": 0.6109022556390977,
+    "proportional_height_at_display_width": 1063.8775510204082
+  },
+  "read_only_checks": {
+    "white_letterbox_rows": [],
+    "interior_opacity": "RGB PNG has no alpha: all native image pixels opaque.",
+    "byte_identical_to_original": true
+  },
+  "scope": "Substantially repaint central roughly300logical-pixel band x175..475 into a single coherent coast and warm dry sandstone/grass-to-green meadow transition, while retaining side landmarks and coast meeting points in approximate positions. No app integration.",
+  "review": "Viewed original and full generated output. Correct sea-above / land-below orientation. Central rectangular blue-water notch removed and replaced with a curved rocky cove, shallow turquoise water/foam, and coherent dry-grass-to-green terrain. Coast now connects warm left headland to right green rocky coast without right-angle sea panel, vertical splice, clipped tree or ghost grass. Rocks and tree upright with upper-left illumination, fine details sharp. Existing left path remains at left; no new roads or structures.",
+  "limitations": "Imagegen redraws pixels throughout even when instructed to preserve side margins. Source side objects, palette and shoreline endpoints are visually close, but left/right100–140px are not claimed pixel-identical. Parent must inspect/mask joins during later integration.",
+  "runtime_changed": false,
+  "resolution_claim": "Untouched native980x1604; display frame650x1064; no4K/upscaling claim."
+}

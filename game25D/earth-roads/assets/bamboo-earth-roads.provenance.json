@@ -1,0 +1,48 @@
+{
+  "project": "SutraZen",
+  "created_date": "2026-12-04",
+  "generator": "OpenAI image_gen.imagegen",
+  "revision": "v1",
+  "file": "game25D/earth-roads/assets/bamboo-earth-roads.png",
+  "native_size": [
+    1672,
+    941
+  ],
+  "bytes": 3685496,
+  "sha256": "b699498d37d03dd15cc78ecc0a49f331183cbbce0af2cd5a1c77f4bbc00f9925",
+  "original_generated_png": "/workspace/generated_images/exec-e7added7-e0ba-44a1-b212-322e2be3a5f6.png",
+  "source_processing": "Exact native PNG copied without RGB edits, resampling, cropping or upscaling. Runtime road/verge masks and normalization are separate integration work.",
+  "prompt_file": "bamboo-earth-roads.prompt.txt",
+  "prompt_sha256": "0478d15d1ad170a28ba10634c742e307f098cdd9a2e1db3daa1642142cc9ee46",
+  "transparent_background": false,
+  "references": [
+    {
+      "file": "game25D/bamboo/assets/bamboo-region-straight.png",
+      "native_size": [
+        1672,
+        941
+      ],
+      "sha256": "af2940d198d18aa22adf76437c3955202546ea85a331a365df9d94bf0b284887",
+      "role": "Original canvas, exact camera/layout and normalized positions to retain"
+    },
+    {
+      "file": "game25D/continuous/assets/bamboo-wisdom-earth-road-v1.png",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "sha256": "7525cbb4fd2b9cb7f1c7529fbca047ff76554452842ebbd9d48952120af83614",
+      "role": "Approved warm compacted-earth material and hand-painted finish only"
+    }
+  ],
+  "scope": "All ground walking lanes repainted as warm yellow compacted earth with low grass/flower edges and no small stone kerbs. Original road layout and width retained; wood bridge streets, structural bridges, actual steps, landmarks and water retain their existing materials/positions.",
+  "review": {
+    "native_inspected": true,
+    "layout": "Full original composition and major landmark/bridge positions visibly retained. Material changed throughout ground walking lanes. Not a claim that all non-road RGB pixels are bit-identical.",
+    "clarity": "Full-frame crisp painterly bamboo/flowers/crops visible; no new depth-of-field blur, fog or transparent vegetation ghosting in source PNG.",
+    "alignment_note": "Native size matches original exactly.",
+    "material_exceptions": "Structural stairs/retaining walls, bridge masonry/rails, bamboo docks and wooden market street intentionally remain original material. Raised field/irrigation retaining walls remain in effort canvas; these are structural walls, not road-surface paving.",
+    "limits": "Actual road-only alpha alignment, collision correspondence and rendered-world/overview appearance require parent integration QA."
+  },
+  "resolution_claim": "Native image only; no4K claim and no enlarged replacement file."
+}

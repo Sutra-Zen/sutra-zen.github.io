@@ -1,0 +1,115 @@
+{
+  "project": "SutraZen",
+  "created_utc": "2026-12-03",
+  "generator": "OpenAI image_gen.imagegen",
+  "file": "game25D/earth-roads/assets/peninsula-concentration-wisdom-earth.png",
+  "native_size": [
+    2038,
+    771
+  ],
+  "mode": "RGB",
+  "bytes": 2926482,
+  "sha256": "084a06bbeb5e544d384218c42af2a4114e622d94971d6d0ed878487e41220904",
+  "original_generated_png": "/workspace/generated_images/exec-e4202c13-25ca-49db-a4aa-64dbe78310b8.png",
+  "prompt_file": "peninsula-concentration-wisdom-earth.prompt.txt",
+  "prompt_sha256": "232d86bd155586646ba317ccef88ba696ef25acf7992ce77dd650d8acfe1b179",
+  "transparent_background": false,
+  "content_rect_native": {
+    "left": 0,
+    "top": 0,
+    "width": 2038,
+    "height": 771
+  },
+  "letterbox": "None. Content occupies the complete native canvas; no white strips, padding or crop needed.",
+  "logical_frame": {
+    "left": 8210,
+    "top": 4062,
+    "width": 2375,
+    "height": 900,
+    "native_to_logical_scale_x": 1.1653581943081452,
+    "native_to_logical_scale_y": 1.1673151750972763
+  },
+  "road_registration": {
+    "centre_atlas_y": 4512.5,
+    "x_atlas": [
+      8339.5,
+      10454.25
+    ],
+    "local_y": 450.5,
+    "projected_clear_road_height_logical": 156,
+    "conservative_tested_offsets": [
+      -75,
+      0,
+      75
+    ],
+    "native_tested_rows": [
+      321.67833,
+      385.92833,
+      450.17833
+    ],
+    "sample_result": {
+      "count": 243,
+      "warm_soil": 243,
+      "failed": []
+    },
+    "qa_artifact": "/workspace/artifacts/sutrazen-world-earth-roads/dry-transitions-review/peninsula-concentration-wisdom-earth-route-review.json"
+  },
+  "references": {
+    "final_generation": [
+      {
+        "file": "/workspace/generated_images/exec-67af29f0-bb95-4971-b6c8-d55f76c6bf27.png",
+        "native_size": [
+          2038,
+          772
+        ],
+        "sha256": "6e3c27ace97512bad15d61402245d72a61c2f1fa98f5990b49999580573a207f"
+      },
+      {
+        "file": "/workspace/sutrazen-map/game25D/earth-roads/assets/peninsula-earth-roads.png",
+        "native_size": [
+          1672,
+          941
+        ],
+        "sha256": "3cf680bbec785239846ffec6998661e71714472e8b34e47f74923d6289b29750"
+      }
+    ],
+    "initial_generation_context": {
+      "file": "/workspace/artifacts/sutrazen-world-earth-roads/peninsula-concentration-wisdom-context.png",
+      "native_size": [
+        2375,
+        900
+      ],
+      "sha256": "4e595bad021339b1ff5f39d9d327145e5cd8c9278ffab94385ca4f7bd19c5925"
+    },
+    "initial_generation_material": {
+      "file": "/workspace/sutrazen-map/game25D/earth-roads/assets/peninsula-earth-roads.png",
+      "native_size": [
+        1672,
+        941
+      ],
+      "sha256": "3cf680bbec785239846ffec6998661e71714472e8b34e47f74923d6289b29750"
+    },
+    "initial_generation_output": {
+      "file": "/workspace/generated_images/exec-67af29f0-bb95-4971-b6c8-d55f76c6bf27.png",
+      "native_size": [
+        2038,
+        772
+      ],
+      "sha256": "6e3c27ace97512bad15d61402245d72a61c2f1fa98f5990b49999580573a207f"
+    },
+    "initial_generation_prompt": {
+      "file": "/workspace/artifacts/sutrazen-world-earth-roads/dry-transitions-review/peninsula-concentration-wisdom-earth-attempt1.prompt.txt",
+      "sha256": "69fd3540236bd917c5ad358592efd1ae58d94a4d6e06e6464dcc34a2125ba1b2"
+    }
+  },
+  "processing": "Exact native PNG copied byte-for-byte. All substantive image edits performed by imagegen. No RGB edits, resampling, resizing, cropping, upscaling, rotation or flipping; parent owns normalized display and narrow outer alpha.",
+  "review": {
+    "native_visually_inspected": true,
+    "landscape": "Broad complete golden packed-earth road across a solid rocky coastal headland. Both banks have upright solid foliage, low varied grasses and wildflowers, unique irregular geology and coherent upper-left sunlight. Blue sea is north/up and south/down; no inverted or mirrored banks.",
+    "road": "Masonry grid and kerbs replaced by tiny irregular pebbles/scuff marks on warm ochre soil. Three specified walking rows unobstructed across entire endpoint span. South-bank generated trees removed by a second focused imagegen edit after read-only samples caught their canopy overlap.",
+    "clarity": "Crisp painterly vegetation, rock, soil, ocean and foam across full frame. No added DOF, haze, transparency, ghost plants, internal crossfade panels or grass tiles.",
+    "landmarks": "Original partial edge bridge, timber and lantern structures remain in approximately the same normalized places. Source was redrawn by imagegen; no per-pixel unchanged claim. No new buildings or NPCs.",
+    "limits": "Outer seam/physical walking and foreground registration require parent browser integration; this subtask delivers source assets only."
+  },
+  "resolution_claim": "Native2038x771; logical frame2375x900. Original native outputs preserved, no4K/native-context-resolution claim."
+}

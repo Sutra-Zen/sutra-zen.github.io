@@ -1,8 +1,8 @@
-import {startRegionScene} from '../region-scene.js?v=continuous-world-1';
+import {earthRoadSource} from '../earth-roads/material.js?v=world-earth-roads-1';
+import {startRegionScene} from '../region-scene.js?v=world-earth-roads-1';
 import {regionPortals,resolveRegionArrival,resolveRegionAutoDestination,rememberRegionVisit,REGION_WORLD_URL} from '../regions.js?v=continuous-world-1';
 import {WISDOM_LANDMARKS,selectWisdomEntry} from './routes.js?v=peninsula-journey-1';
 import {WISDOM_SCENE,createWisdomTerrain} from './terrain.js?v=continuous-world-1';
-import {mountWisdomBridgePatch} from './bridge-art.js?v=continuous-painted-1';
 import {WISDOM_OCCLUDERS,occluderClipPath} from './occlusion.js?v=continuous-world-1';
 
 startRegionScene({
@@ -11,8 +11,7 @@ startRegionScene({
  positionKey:'sutrazen.play.wisdom-position.v1',scene:WISDOM_SCENE,landmarks:WISDOM_LANDMARKS,
  selectEntry:selectWisdomEntry,createTerrain:createWisdomTerrain,
  occluders:WISDOM_OCCLUDERS,occluderClipPath,
- prepareArtwork:context=>mountWisdomBridgePatch({...context,scene:WISDOM_SCENE}),
- artURL:new URL('./assets/wisdom-capital-station-clear.png',import.meta.url).href,
+ artURL:earthRoadSource('wisdom'),
  worldURL:REGION_WORLD_URL,questPrompt:'循著湖岸小徑前進。',explorePrompt:'沿兩側湖岸，可走到瀑布前。',
  portals:({terrain})=>regionPortals('wisdom',terrain),
  resolveArrival:ctx=>resolveRegionArrival('wisdom',ctx),

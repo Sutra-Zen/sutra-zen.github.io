@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-04",
+  "project": "SutraZen",
+  "generator": "OpenAI image_gen.imagegen",
+  "file": "northsea-earth-roads.png",
+  "source": {
+    "path": "/workspace/sutrazen-map/game25D/earth-roads/assets/northsea-earth-roads.png",
+    "sha256": "30c92f1db20e27ed627b7a14d4c53f2f39a647ac188afe820a52fd7eaf06d238",
+    "native_size": [
+      1672,
+      941
+    ],
+    "bytes": 3324444
+  },
+  "original_generated_png": "/workspace/generated_images/exec-935a9235-35fc-4336-874a-91e39aed7aba.png",
+  "transparent_background": false,
+  "prompt_file": "northsea-earth-roads.prompt.txt",
+  "references": [
+    {
+      "path": "/workspace/sutrazen-map/game25D/northsea/assets/northsea-region.png",
+      "sha256": "69270859867f6c5b09cb2b69874b4ad1717eee5198e12cdc294d9adedd86ba17",
+      "native_size": [
+        1672,
+        941
+      ],
+      "bytes": 3433865
+    },
+    {
+      "path": "/workspace/sutrazen-map/game25D/continuous/assets/bamboo-wisdom-earth-road-v1.png",
+      "sha256": "7525cbb4fd2b9cb7f1c7529fbca047ff76554452842ebbd9d48952120af83614",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "bytes": 3817998
+    }
+  ],
+  "processing": "Exact native imagegen PNG copied byte-for-byte; no resizing, RGB manipulation or upscaling. Runtime uses road-only source alpha, followed by original per-island translation.",
+  "source_basis": "Current chart-art.js extracts five independent island fragments from northsea-region.png. This material edit retains the old source coordinates only for those fragment extractions; it does not revert the actual wide aligned northern layout.",
+  "ground_lanes": [
+    {
+      "pathId": "faith-stone-path",
+      "sourceNativePolyline": [
+        [
+          310,
+          529
+        ],
+        [
+          277,
+          517
+        ],
+        [
+          259,
+          496
+        ],
+        [
+          266,
+          477
+        ],
+        [
+          290,
+          459
+        ],
+        [
+          320,
+          448
+        ],
+        [
+          337,
+          441
+        ]
+      ]
+    },
+    {
+      "pathId": "energy-garden-path",
+      "sourceNativePolyline": [
+        [
+          721,
+          521
+        ],
+        [
+          739,
+          501
+        ],
+        [
+          735,
+          478
+        ],
+        [
+          717,
+          456
+        ],
+        [
+          713,
+          442
+        ]
+      ]
+    },
+    {
+      "pathId": "concentration-pool-east-path",
+      "sourceNativePolyline": [
+        [
+          1091,
+          803
+        ],
+        [
+          1151,
+          802
+        ],
+        [
+          1211,
+          789
+        ],
+        [
+          1243,
+          772
+        ],
+        [
+          1249,
+          751
+        ],
+        [
+          1240,
+          738
+        ]
+      ]
+    }
+  ],
+  "preserved": "Island framing and silhouettes; natural shore/pool rocks and flowers; all docks/posts/boats; reading pergola timber platform; stupa architectural plinth/steps; wisdom-island stair flight; snow camp steps/deck, fire, lantern and snow scenery.",
+  "integration": "Use NORTHSEA_LEGACY_SURFACES for these three path IDs in original native source space, prepare road-only overlay, then apply the existing component offsets. Original source remains outside these road/verge masks. Do not use this whole old-layout picture as the chart background; do not replace current northern-peaks-cutout.png.",
+  "alignment": {
+    "native_size_matches_original": true,
+    "visual_review": "Inspected original and generated native images. Three ground paths follow their original curves and docks, with no obvious object translation. No claim of pixel-identical regenerated details."
+  },
+  "review": "Three ground lanes now show compacted ochre soil without rectangular paving joints or low squared kerbs. Useful widths and structural stair/deck materials retained.",
+  "resolution_claim": "Native1672x941, about1.57MP, not4K.",
+  "runtime_changed": false
+}

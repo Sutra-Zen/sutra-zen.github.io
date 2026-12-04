@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-03T23:15:01.153471+00:00",
+  "project": "SutraZen",
+  "generator": "OpenAI image_gen.imagegen",
+  "file": "coast-wisdom-north.png",
+  "source": {
+    "path": "/workspace/sutrazen-map/game25D/earth-roads/assets/coast-wisdom-north.png",
+    "sha256": "6949268fd2e0a60b3aeb1d918bcd7927e0b51958b89e691142da782e1125098e",
+    "native_size": [
+      2172,
+      724
+    ],
+    "mode": "RGB",
+    "bytes": 2125160
+  },
+  "original_generated_png": "/workspace/generated_images/exec-62bc3cf1-57ec-47de-b821-0be65af418a6.png",
+  "transparent_background": false,
+  "prompt_file": "coast-wisdom-north.prompt.txt",
+  "prompt_sha256": "c6c5c2925be0fafccd73a71c0ddffaeec97be787bd63267dd1852c3179f60714",
+  "references": [
+    {
+      "path": "/workspace/artifacts/sutrazen-world-earth-roads/coast-wisdom-north-context.png",
+      "sha256": "1f3f6181f3087ae01a7a2f43e8a28687a6b809b3892cf9a24014f080178563ee",
+      "native_size": [
+        2655,
+        500
+      ],
+      "mode": "RGB",
+      "bytes": 2165281
+    },
+    {
+      "path": "/workspace/sutrazen-map/game25D/earth-roads/assets/wisdom-earth-roads.png",
+      "sha256": "e018a9886aa827ccbebe846e4cafa84dd1da8f0eee8f99bc76320f66938bf247",
+      "native_size": [
+        1964,
+        801
+      ],
+      "mode": "RGB",
+      "bytes": 3575872
+    }
+  ],
+  "processing": "Exact untouched native imagegen PNG copied byte-for-byte. No RGB editing, code cropping, resizing, rotation, flips or upscaling. White letterbox margins remain in native file; runtime owner may alpha-exclude exterior margins using measured contentRect.",
+  "contentRect": {
+    "x": 0,
+    "y": 158,
+    "width": 2172,
+    "height": 408
+  },
+  "contentRect_measurement": "Read-only RGB/saturation row analysis plus visual inspection; rectangle selects fully painted rows and excludes white or antialiased white-border rows. No image bytes changed.",
+  "displayFrame": {
+    "left": 9297,
+    "top": 1891,
+    "width": 2655,
+    "height": 500
+  },
+  "registration": {
+    "method": "Root should remove external white letterbox using ordinary RGBA alpha preparation, and position the measured content proportionally at the intended atlas display frame; do not squeeze full native canvas into display frame.",
+    "width_based_scale": 1.2223756906077348,
+    "proportional_content_height": 498.7292817679558,
+    "height_difference_from_display_frame": -1.270718232044203,
+    "four_pixel_join": "Requested in generation prompt; not guaranteed pixel-identical. Root owns browser join inspection."
+  },
+  "review": "Viewed source and generated output. Correct sea-above/land-below orientation; upright rocks and solid vegetation. Replaced flat grass band with coherent richly detailed shrubs/forest/flowers and small warm-soil pockets. Existing lower palace/waterfalls/pink grove retain approximate normalized locations. Exact 4-pixel join to regional art has not been browser-verified; generator does not guarantee unchanged edge pixels.",
+  "resolution_claim": "Native 2172x724; art content 2172x408; not 4K.",
+  "runtime_changed": false
+}

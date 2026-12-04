@@ -1,0 +1,89 @@
+{
+  "date_utc": "2026-12-04T00:11:38.415641+00:00",
+  "project": "SutraZen",
+  "generator": "OpenAI image_gen.imagegen",
+  "file": "/workspace/artifacts/sutrazen-world-earth-roads/northern-coast-art/northern-coast-3.png",
+  "source": {
+    "path": "/workspace/artifacts/sutrazen-world-earth-roads/northern-coast-art/northern-coast-3.png",
+    "sha256": "b86d0f6953293603ee275a9288e155dab70615dacb5122af6b141ae322f530e4",
+    "native_size": [
+      2172,
+      724
+    ],
+    "mode": "RGBA",
+    "bytes": 1466728
+  },
+  "original_generated_png": "/workspace/generated_images/exec-6062d350-064d-44d0-952a-2f98677ff0bb.png",
+  "transparent_background": true,
+  "prompt_file": "/workspace/artifacts/sutrazen-world-earth-roads/northern-coast-art/northern-coast-3.prompt.txt",
+  "references": [
+    {
+      "path": "/workspace/sutrazen-map/game25D/continuous/assets/northern-ground-coast.png",
+      "sha256": "a7c90115418ce93490b0c9274dd8f6ca6bfded7523b17742fd1a2391c0263098",
+      "native_size": [
+        2172,
+        724
+      ],
+      "mode": "RGBA",
+      "bytes": 1787246
+    }
+  ],
+  "contentFrame": {
+    "left": 0,
+    "top": 0,
+    "width": 2172,
+    "height": 724
+  },
+  "displayFrame": {
+    "space": "world atlas logical pixels",
+    "left": 4720,
+    "top": 0,
+    "width": 2480,
+    "height": 826.6667
+  },
+  "processing": "Exact untouched native imagegen PNG copied byte-for-byte; no RGB edits, alpha edits, resizing, cropping or upscaling.",
+  "design": "Low asymmetric S shore with separated rockspurs/notch, open left/center snowfield and irregular right pine group.",
+  "scope": "New distinct snowy south-facing coastal backdrop: flat/low snowland at top, upright sparse pine groups and low rock shore, empty transparent sea below. No added mountain peak/campfire/stairs/buildings/people/text. Both80nativepx side zones remain low and tree-free.",
+  "alpha_actual": {
+    "extrema": [
+      0,
+      255
+    ],
+    "nonzero_bbox": [
+      0,
+      0,
+      2172,
+      724
+    ],
+    "alpha0_pixels": 814550,
+    "alpha1_to127_pixels": 36104,
+    "alpha128_to249_pixels": 6891,
+    "alpha250_to254_pixels": 714912,
+    "alpha255_pixels": 71,
+    "meaningful_alpha128_bbox": [
+      0,
+      0,
+      2172,
+      372
+    ],
+    "meaningful_shore_bottom_y": 371,
+    "edge_shore_bottom_y": {
+      "left": 331,
+      "right": 330
+    },
+    "nonzero_pixels_below_y430": 19125,
+    "saturated_blue_alpha128_edge_pixels": {
+      "count": 4,
+      "y_range": [
+        283,
+        329
+      ],
+      "note": "Read-only screening flags tiny saturated blue fringe pixels near the shore. Root may suppress these with alpha-only masking while preserving all RGB source bytes."
+    }
+  },
+  "transparency_review": "Requested transparent_background=true, opaque land and fully transparent sea. Raw imagegen native has nearopaque250..254 interior instead of full255, very faint nonzero-alpha strays below shore, and tiny blue shoreline fringe pixels. Keep this original unchanged; root owns alpha-only cleanup in runtime copies.",
+  "visual_review": "Personally inspected native full painting. Coast and pine distribution are distinct from the other four panels, all trees upright under consistent upper-left light, crisp small snow/rock detail, no blur/DOF, no mirrored repeat stamp, calm low matching edge margins.",
+  "runtime_changed": false,
+  "written_to_game25D": false,
+  "resolution_claim": "Native2172×724 RGBA (~1.57MP), no4K claim."
+}
