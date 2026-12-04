@@ -1,17 +1,17 @@
 import * as THREE from 'three';
-import {initializeGameShell} from '../../play/game-shell.js?v=single-painted-world-1';
-import {setMapMode} from '../../play/map-mode.js?v=single-painted-world-1';
-import {journeyFor,MAINLINE_URL,store} from '../../game3D/journey.js?v=single-painted-world-1';
+import {initializeGameShell} from '../../play/game-shell.js?v=title-north-books-1';
+import {setMapMode} from '../../play/map-mode.js?v=title-north-books-1';
+import {journeyFor,MAINLINE_URL,store} from '../../game3D/journey.js?v=title-north-books-1';
 import {createJoystick} from '../../game3D/joystick.js?v=joy-walk-world-1';
-import {createPaintedProjection,createPaintedTraveller} from '../painted-traveller.js?v=single-painted-world-1';
+import {createPaintedProjection,createPaintedTraveller} from '../painted-traveller.js?v=title-north-books-1';
 import {createWorldTerrain,WORLD_PROJECTION} from './terrain.js?v=painted-world-1';
 import {TRAIN_SCENE_IDS} from '../../play/opening/data.js?v=joy-walk-game-1';
 import {storyStore} from '../../play/story/store.js?v=joy-walk-game-1';
-import {getLiveWorldProgress} from './progression.js?v=single-painted-world-1';
+import {getLiveWorldProgress} from './progression.js?v=title-north-books-1';
 import {WORLD25D_MANIFEST as manifest} from './manifest.js?v=painted-world-1';
 import {createWorldPainter} from './painter.js?v=wisdom-traversal-2';
 import {getWisdomEntryURL,selectWisdomEntry} from '../wisdom/routes.js?v=peninsula-journey-1';
-import {REGIONAL_LANDMARKS,getWorldRegionRedirect,getRegionURL} from '../regions.js?v=single-painted-world-1';
+import {REGIONAL_LANDMARKS,getWorldRegionRedirect,getRegionURL} from '../regions.js?v=title-north-books-1';
 
 const $=s=>document.querySelector(s),stage=$('#world-stage'),host=$('#world-actor'),overview=$('#world-overview'),labels=$('#world-labels');
 const landmarkAccessCache=new Map();
@@ -22,7 +22,7 @@ let navigating=false;
 let progress=getLiveWorldProgress(),position={x:51.2,z:21,y:0},modules=[],selected=progress.currentLandmarkId||'truth_wheel_ruin',mapSelected=selected,traveller,painter,shell,ready=false,disposed=false,lastTime=0,totalDistance=0,moving=false,blocked=false,frame=0,dirty=true,view={x:0,y:0,scale:innerWidth<650?.88:1,width:innerWidth,height:innerHeight};
 const terrain=createWorldTerrain({isRegionOpen:id=>progress.canEnter(id),isGateOpen:id=>progress.isGateOpen(id)}),projection=createPaintedProjection(WORLD_PROJECTION),keys=new Set(),labelEntries=new Map();
 function lockForHandoff(){navigating=true;ready=false;stop();stage.inert=true;if(overview.open)overview.close();overview.inert=true;shell?.setVisible(false);}
-function delegateRequired(){const saved=store.get();if(!saved.completed.length&&!Number.isInteger(saved.positions?.['four-truths'])&&!TRAIN_SCENE_IDS.every(id=>storyStore.hasSeen(id))){lockForHandoff();location.replace('/play/journey/?v=single-painted-world-1'+(TRAIN_SCENE_IDS.some(id=>storyStore.hasSeen(id))?'#opening':''));return true;}if(!progress.requiredEvent)return false;lockForHandoff();window.SutraZenGameMusic?.prepareNavigation?.();location.replace(MAINLINE_URL);return true;}
+function delegateRequired(){const saved=store.get();if(!saved.completed.length&&!Number.isInteger(saved.positions?.['four-truths'])&&!TRAIN_SCENE_IDS.every(id=>storyStore.hasSeen(id))){lockForHandoff();location.replace('/play/journey/?v=title-north-books-1'+(TRAIN_SCENE_IDS.some(id=>storyStore.hasSeen(id))?'#opening':''));return true;}if(!progress.requiredEvent)return false;lockForHandoff();window.SutraZenGameMusic?.prepareNavigation?.();location.replace(MAINLINE_URL);return true;}
 function delegateRegionalScene(){const href=getWorldRegionRedirect(progress,location.search);if(!href)return false;lockForHandoff();window.SutraZenGameMusic?.prepareNavigation?.();location.replace(href);return true;}
 function updateWisdomAction(){$('#world-wisdom').disabled=!ready||navigating||!selectWisdomEntry(progress);$('#world-bamboo').disabled=!ready||navigating;$('#world-effort').disabled=!ready||navigating;$('#world-sandsea').disabled=!ready||navigating;$('#world-fjord').disabled=!ready||navigating;$('#world-peninsula').disabled=!ready||navigating;$('#world-northsea').disabled=!ready||navigating;}
 setMapMode('25d');
@@ -100,7 +100,7 @@ function fail(message){
  disposed=true;ready=false;cancelAnimationFrame(frame);stop();painter?.dispose();traveller?.dispose();
  $('#world-loading').hidden=false;$('#world-loading').replaceChildren();const h=document.createElement('h2');h.textContent=message;
  const retry=document.createElement('button');retry.textContent='重新載入';retry.addEventListener('click',()=>location.reload());
- const back=document.createElement('a');back.href='/play/visual-v2/shelf.html?v=single-painted-world-1#shelf';back.textContent='前往繪本書架';
+ const back=document.createElement('a');back.href='/play/visual-v2/shelf.html?v=title-north-books-1#shelf';back.textContent='前往繪本書架';
  $('#world-loading').append(h,retry,back);document.body.dataset.worldState='unavailable';
 }
 new ResizeObserver(()=>{stop();if(ready){follow();dirty=true;}}).observe(stage);window.visualViewport?.addEventListener('resize',()=>{stop();follow();dirty=true;});

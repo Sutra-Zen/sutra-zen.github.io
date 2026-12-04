@@ -1,4 +1,4 @@
-import {initializeGameShell,GAME_URLS} from '../game-shell.js?v=single-painted-world-1';
+import {initializeGameShell,GAME_URLS} from '../game-shell.js?v=title-north-books-1';
 import {store} from '../collection/store.js?v=joy-walk-game-1';
 import {routeMetadata} from '../route/metadata.js?v=joy-walk-game-1';
 import {routeStatus,routeBooks} from '../route/selectors.js?v=joy-walk-game-1';
@@ -58,7 +58,7 @@ function inspectModule(id){
 function read(id){
  const saved=store.get(),book=books.get(id);if(!book)return;
  const review=canReviewGameBook(id,saved.completed);if(!review&&!canStartGameBook(id,saved.completed)){location.assign(GAME_URLS.map);return;}
- const url=new URL(book.reader,catalogURL),at=saved.positions[id];url.searchParams.set('collection','1');url.searchParams.set('collectionReturn','game');url.searchParams.set('collectionMapVersion','single-painted-world-1');url.searchParams.set('collectionStory','joy-walk-game-1');
+ const url=new URL(book.reader,catalogURL),at=saved.positions[id];url.searchParams.set('collection','1');url.searchParams.set('collectionReturn','game');url.searchParams.set('collectionMapVersion','title-north-books-1');url.searchParams.set('collectionStory','joy-walk-game-1');
  if(review){url.searchParams.set('collectionReview','1');url.searchParams.set('collectionPage',String(Number.isInteger(at)&&at>=0&&at<book.totalSteps-1?at:0));}
  else if(Number.isInteger(at)&&at>=0&&at<book.totalSteps)url.searchParams.set('collectionPage',String(at));location.assign(url.href);
 }

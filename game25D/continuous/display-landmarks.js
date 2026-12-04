@@ -1,13 +1,14 @@
 // Active-world display data. Book IDs, reading eligibility and physical access
 // remain owned by the existing canonical landmarks and live terrain.
-import {NORTHSEA_PEAK_COLUMNS} from '../northsea/layout.js?v=northern-sea-row-2';
+import {NORTHSEA_PEAK_COLUMNS,NORTHSEA_ISLAND_LAYOUT} from '../northsea/layout.js?v=northern-sea-row-2';
+import {sourceToAtlas} from './layout.js?v=continuous-world-1';
 
 const freeze=value=>{
  if(value&&typeof value==='object'&&!Object.isFrozen(value)){Object.freeze(value);for(const child of Object.values(value))freeze(child);}
  return value;
 };
 export const ACTIVE_LANDMARK_OVERRIDES=freeze({
- awakening_overview:{label:'念覺支峰'},
+ awakening_overview:{label:'念覺支峰',manualHidden:true,overviewHidden:true},
  path_bridge_effort_ethics:{manualHidden:true,overviewHidden:true},
 });
 const peakNames={
@@ -16,9 +17,42 @@ const peakNames={
  'concentration-awakening-group':'喜・息・定・捨覺支山群',
  'discrimination-awakening':'擇法覺支峰',
 };
-// Keep the original horizontal registration; only names change. The snow camp
-// remains the one Seven Factors reading entrance, rather than four new gates.
-export const NORTHSEA_DISPLAY_PEAKS=freeze(NORTHSEA_PEAK_COLUMNS.map(peak=>({...peak,label:peakNames[peak.id]??peak.label})));
+// The four visible entrances share the original Seven Factors reading gate.
+// Their bounded coastal reading areas create no new dry walking surfaces.
+export const NORTHSEA_DISPLAY_PEAKS=freeze(NORTHSEA_PEAK_COLUMNS.map(peak=>({
+ ...peak,label:peakNames[peak.id]??peak.label,bookId:'seven-factors',regionId:'northsea',
+ accessLandmarkId:'awakening_overview',sourceLandmarkId:'awakening_overview',
+ displayPixel:sourceToAtlas('northsea',{x:peak.x*1.25,y:230*1.25}),
+ interactionNative:{x:peak.x,y:370},
+ readingArea:{left:peak.x-330,right:peak.x+330,top:170,bottom:410,boatTop:285,walkBottom:310},
+ alwaysLabel:true,alwaysNamed:true,enterOnLabelNear:true,displayOnly:true,northernReadingKind:'peak',
+})));
+const islandIds={faith:'faith-root-power',mindfulness:'mindfulness-root-power',energy:'effort-root-power',concentration:'concentration-root-power',wisdom:'wisdom-root-power'};
+export const NORTHSEA_ISLAND_READING_AREAS=freeze(NORTHSEA_ISLAND_LAYOUT.map(component=>({
+ id:islandIds[component.id],componentId:component.id,bookId:'five-roots-powers',
+ polygon:component.sourcePolygon.map(([x,y])=>[x+component.offset.x,y+component.offset.y]),
+})));
+const northernById=new Map([...NORTHSEA_DISPLAY_PEAKS,...NORTHSEA_ISLAND_READING_AREAS].map(mark=>[mark.id,mark]));
+function inPolygon(point,polygon){
+ let inside=false;
+ for(let i=0,j=polygon.length-1;i<polygon.length;j=i++){
+  const a=polygon[j],b=polygon[i];
+  if((a[1]>point.y)!==(b[1]>point.y)&&point.x<(b[0]-a[0])*(point.y-a[1])/(b[1]-a[1])+a[0])inside=!inside;
+ }
+ return inside;
+}
+function northseaReadingContains(terrain,mark,position){
+ if(!Number.isFinite(position?.x)||!Number.isFinite(position?.z))return false;
+ const sample=terrain.sample(position.x,position.z,{radius:.2});
+ if(!sample.walkable||sample.regionId!=='northsea')return false;
+ const local=sample.localPosition??terrain.worldToLocal('northsea',{...position,y:sample.height??0});
+ if(!local)return false;
+ const region=terrain.regionTerrain('northsea'),pixel=region.project(local),native={x:pixel.x/region.geography.sourceScale,y:pixel.y/region.geography.sourceScale};
+ if(mark.polygon)return sample.transport==='walk'&&inPolygon(native,mark.polygon);
+ const area=mark.readingArea;
+ return native.x>=area.left&&native.x<=area.right&&native.y>=area.top&&native.y<=area.bottom&&
+  (sample.transport==='boat'?native.y>=area.boatTop:sample.transport==='walk'&&native.y<=area.walkBottom);
+}
 
 export const FOUR_PLAZA_ART_FRAME=freeze({
  left:5320,top:3800,width:1200,height:1400,nativeWidth:1073,nativeHeight:1466,
@@ -42,8 +76,8 @@ const plazaById=new Map(FOUR_PLAZA_DISPLAY_LANDMARKS.map(mark=>[mark.id,mark]));
 
 export function createContinuousDisplayLandmarks(originals){
  if(!Array.isArray(originals))throw new TypeError('Display landmarks require the original landmark list.');
- const result=originals.map(mark=>({...mark,...ACTIVE_LANDMARK_OVERRIDES[mark.id]}));
- for(const mark of FOUR_PLAZA_DISPLAY_LANDMARKS){
+ const result=originals.map(mark=>({...mark,...ACTIVE_LANDMARK_OVERRIDES[mark.id],...(northernById.has(mark.id)?{alwaysLabel:true,alwaysNamed:true,enterOnLabelNear:true,northernReadingKind:'island'}:{})}));
+ for(const mark of [...FOUR_PLAZA_DISPLAY_LANDMARKS,...NORTHSEA_DISPLAY_PEAKS]){
   if(result.some(record=>record.id===mark.id))throw new Error('Duplicate display landmark '+mark.id);
   result.push({...mark});
  }
@@ -52,8 +86,17 @@ export function createContinuousDisplayLandmarks(originals){
 
 export function getContinuousDisplayAccess(terrain,id){
  if(typeof terrain?.landmarkAccess!=='function')throw new TypeError('Display access requires the live landmark terrain.');
- const mark=plazaById.get(id),access=terrain.landmarkAccess(mark?.sourceLandmarkId??id);
+ const northern=northernById.get(id),mark=plazaById.get(id),sourceId=mark?.sourceLandmarkId??northern?.sourceLandmarkId??id,access=terrain.landmarkAccess(sourceId);
  if(!access)return access;
+ if(northern){
+  const interaction=northern.interactionNative?terrain.pixelToWorld(sourceToAtlas('northsea',{x:northern.interactionNative.x*1.25,y:northern.interactionNative.y*1.25}),0):access.interaction;
+  return{...access,...(northern.label?{label:northern.label}:{}),displayLandmarkId:id,sourceLandmarkId:sourceId,
+   ...(northern.displayPixel?{displayPixel:{...northern.displayPixel}}:{}),
+   interaction,point:interaction,approach:interaction,alwaysLabel:true,
+   accessible:access.unlocked&&terrain.isWalkable(interaction.x,interaction.z,.2),
+   containsPosition:position=>northseaReadingContains(terrain,northern,position),
+  };
+ }
  // Only the label location is visual. Interaction/approach/gates stay exactly
  // at the original safe central plaza access returned by the physical terrain.
  const override=ACTIVE_LANDMARK_OVERRIDES[id];

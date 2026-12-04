@@ -1,18 +1,18 @@
-import {startRegionScene} from '../region-scene.js?v=single-painted-world-1';
-import {REGIONAL_LANDMARKS} from '../regions.js?v=single-painted-world-1';
+import {startRegionScene} from '../region-scene.js?v=title-north-books-1';
+import {REGIONAL_LANDMARKS} from '../regions.js?v=title-north-books-1';
 import {CONTINUOUS_SCENE as C,REGION_IDS,sourceToAtlas} from './layout.js?v=continuous-world-1';
-import {createContinuousTerrain} from './terrain.js?v=single-painted-world-1';
-import {createContinuousNavigation} from './navigation.js?v=single-painted-world-1';
-import {createNorthseaTraveller} from '../northsea/traveller.js?v=single-painted-world-1';
-import {mountContinuousArtwork} from './artwork.js?v=single-painted-world-1';
+import {createContinuousTerrain} from './terrain.js?v=title-north-books-1';
+import {createContinuousNavigation} from './navigation.js?v=title-north-books-1';
+import {createNorthseaTraveller} from '../northsea/traveller.js?v=title-north-books-1';
+import {mountContinuousArtwork} from './artwork.js?v=title-north-books-1';
 import {migrateNorthseaPosition} from '../northsea/position-migration.js?v=northern-sea-row-2';
 import {getArrivalRegionYaw} from '../arrival-facing.js?v=region-continuity-1';
 import {NORTHSEA_CHART} from '../northsea/layout.js?v=northern-sea-row-2';
 import {renderSprite} from '../../play/city/modules/scene.js?v=joy-walk-game-1';
 import {storyStore} from '../../play/story/store.js?v=joy-walk-game-1';
 import {sandseaHeightAtNativeY} from '../sandsea/geography.js?v=half-mirrors-1';
-import {NORTHSEA_BOAT_FOOTPRINT} from '../northsea/boat-model.js?v=single-painted-world-1';
-import {createContinuousDisplayLandmarks,withContinuousDisplayAccess} from './display-landmarks.js?v=single-painted-world-1';
+import {NORTHSEA_BOAT_FOOTPRINT} from '../northsea/boat-model.js?v=title-north-books-1';
+import {createContinuousDisplayLandmarks,withContinuousDisplayAccess} from './display-landmarks.js?v=title-north-books-1';
 const DISPLAY_LANDMARKS=createContinuousDisplayLandmarks(REGIONAL_LANDMARKS);
 const POSITION_KEY='sutrazen.play.continuous-position.v1';
 const read=key=>{try{return JSON.parse(localStorage.getItem(key)||'null');}catch{return null;}};
@@ -45,9 +45,9 @@ startRegionScene({
  actorFootprint:({terrain,position})=>terrain.isSailing(position)?NORTHSEA_BOAT_FOOTPRINT:{halfWidth:1.1,above:2.5,below:.2},
  skipInitialArtwork:true,
  prepareArtwork:ctx=>mountContinuousArtwork(ctx),
- worldURL:new URL('./?v=single-painted-world-1',import.meta.url).href,
+ worldURL:new URL('./?v=title-north-books-1',import.meta.url).href,
  questPrompt:'沿寬路前進，也可自動前往下一關。',explorePrompt:'循著大道探索山海；碼頭可自動上下船。',
- portals:({terrain})=>{const access=terrain.serviceAccess('city');return access?[{id:'city',kind:'service',label:'小貓的心靈城池',point:access.point,available:true,href:new URL('/play/city/?v=single-painted-world-1',import.meta.url).href,copy:'走進小貓的心靈城池，看看旅途帶來的變化。'}]:[];},
+ portals:({terrain})=>{const access=terrain.serviceAccess('city');return access?[{id:'city',kind:'service',label:'小貓的心靈城池',point:access.point,available:true,href:new URL('/play/city/?v=title-north-books-1',import.meta.url).href,copy:'走進小貓的心靈城池，看看旅途帶來的變化。'}]:[];},
  resolveArrival:arrival,
  resolveAutoDestination:({progress})=>{const target=REGIONAL_LANDMARKS.find(m=>m.id===progress.currentLandmarkId)||REGIONAL_LANDMARKS.find(m=>m.accessLandmarkId===progress.currentLandmarkId);return target?{type:'landmark',id:target.id}:null;},
 });

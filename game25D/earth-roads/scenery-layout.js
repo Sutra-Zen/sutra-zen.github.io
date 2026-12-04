@@ -1,7 +1,7 @@
 import {NORTHERN_PEAK_PAINTINGS} from './peak-paintings.js?v=world-earth-roads-1';
-import {COAST_SCENERY_REVISIONS} from './art-revision-coasts.js?v=single-painted-world-1';
-import {MAINLAND_ART_REVISIONS,MAINLAND_SCENERY_REVISIONS} from './revisions/mainland/art-revision-mainland.js?v=single-painted-world-1';
-import {FJORD_ENTRY_PREPARATION} from './revisions/coasts/fjord-peninsula-continuous-entry-v3.preparation.js?v=single-painted-world-1';
+import {COAST_SCENERY_REVISIONS} from './art-revision-coasts.js?v=title-north-books-1';
+import {MAINLAND_ART_REVISIONS,MAINLAND_SCENERY_REVISIONS} from './revisions/mainland/art-revision-mainland.js?v=title-north-books-1';
+import {FJORD_ENTRY_PREPARATION} from './revisions/coasts/fjord-peninsula-continuous-entry-v3.preparation.js?v=title-north-books-1';
 /** Independent native paintings with explicit atlas ownership, never flipped. */
 export const SCENERY_PLATES=Object.freeze([
  {

@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-05",
+  "baselineCommit": "7e85009845b271bfb0efceb66e9a6fc6d7d961c6",
+  "branch": "fix/game-title-boats-and-northern-books",
+  "result": "pass-within-recorded-local-scopes",
+  "requirements": {
+    "entry": "Original marquee/prologue/title/music/settings preserved, one current2.5D play action",
+    "walkingSpeed": 8.4,
+    "boatSpeed": 16.8,
+    "boatHullScale": 1,
+    "originalBoatPassengerScale": 0.48,
+    "northernClickableMarkers": 9,
+    "sharedOriginalBooks": [
+      "five-roots-powers",
+      "seven-factors"
+    ],
+    "nativePNGChanges": false
+  },
+  "checks": {
+    "entry": {
+      "path": "/workspace/artifacts/sutrazen-title-north-correction/cpu-final/entry/report.json",
+      "sha256": "ce4662ffd07401f68562a3f5a5124be7e566dc01bf08db11d5dbf965f573e140"
+    },
+    "actor": {
+      "path": "/workspace/artifacts/sutrazen-title-north-correction/cpu-final/actor/report.json",
+      "sha256": "f5c4f5d7b7958d77096264d3db2ff0708659b15c801d99c33337b41c2a031e5d"
+    },
+    "hull": {
+      "path": "/workspace/artifacts/sutrazen-title-north-correction/cpu-final/oriented/report.json",
+      "sha256": "00d5c098ff725365d24e6787357caad001e290efaaae1b0dbd83fb721cf42ce0"
+    },
+    "display": {
+      "path": "/workspace/artifacts/sutrazen-title-north-correction/cpu-final/display/report.json",
+      "sha256": "b04ac2c57803ef375b75c2221934a1b6e4127c6a825ebc30ff744c17cb83326e"
+    },
+    "prepared": {
+      "path": "/workspace/artifacts/sutrazen-title-north-correction/prepared-build-final/report.json",
+      "sha256": "a3bd84f90d52afe67b3fbab938ed983314896005f7c3c2b32369190cf6645602"
+    },
+    "preparedAudit": {
+      "path": "/workspace/artifacts/sutrazen-title-north-correction/prepared-audit-final/report.json",
+      "sha256": "b9371085c1749428e844d59ec596b79a3b5d1935d1c7ec89bb7575823722236f"
+    },
+    "preparedQuality": {
+      "path": "/workspace/artifacts/sutrazen-title-north-correction/prepared-quality-summary.json",
+      "sha256": "2dfbd82a5fb281a885ecba5c72bbb785a5470ca420e99a9b9fd95ef174d38604"
+    },
+    "cacheCohort": {
+      "path": "/workspace/artifacts/sutrazen-title-north-correction/cache-cohort/report.json",
+      "sha256": "ea4fba1a2558e27bd92174d009a1b7e9ed2c1ead678ef9cf5db655c49e8b335d"
+    },
+    "singletonClosure": {
+      "path": "/workspace/artifacts/sutrazen-title-north-correction/cache-cohort/module-cohort.json",
+      "sha256": "e1c570aab332c157b9170f1626787b2c647c24b25c36257414cec17cc4ff80fe"
+    },
+    "physical": {
+      "path": "/workspace/artifacts/sutrazen-game-correction/boat/physical/report.json",
+      "sha256": "9b64c738b610a930fe09fbf4d131ffc0bd467cefbb8b48f923cfb096d44906c2"
+    },
+    "boatIntegration": {
+      "path": "/workspace/artifacts/sutrazen-game-correction/boat/integration-report.json",
+      "sha256": "fcb6e6be41e4533ad43d8f127b74461cfea280639bc41b670d3a840fe7685dee"
+    },
+    "entryStaticReview": {
+      "path": "/workspace/artifacts/title-restore-correction/entry-static-review.json",
+      "sha256": "c3aa9d7b579fdddbce28dd19ab418ba27b1b8bc9419aeff04248b72244f06f42"
+    },
+    "syntax": {
+      "path": "/workspace/artifacts/sutrazen-title-north-correction/final-js-syntax.json",
+      "sha256": "2aa1d70de5e4a0ab93d7c85c97f9f7cee5a9b19e0eacb4069e78fdf65cd3c5f3"
+    },
+    "actualChromium20": {
+      "path": "/workspace/artifacts/game-title-north-qa/browser-final-2/report.json",
+      "sha256": "26efffbe5aa40697c55cf27c7a49ef011dd93055f67f4260af6522f0c2187bbd",
+      "cases": 20,
+      "sourceStable": true,
+      "browserClosed": true,
+      "scope": "Functional pass; report original visual-review-pending retained. Independent original-image acceptance and normal WebKit recorded separately."
+    },
+    "rootOriginalVisualReview": {
+      "path": "/workspace/artifacts/sutrazen-title-north-correction/root-local-visual-review.json",
+      "sha256": "3a361f9e09ee2e36b9ad83281aa6d2177b7f5ce610ec0390600709d18bb58fd7",
+      "personallyViewedOriginalImages": 6
+    },
+    "actualNativeWebKit3": {
+      "path": "/workspace/artifacts/game-title-north-qa/native-current-final/report.json",
+      "sha256": "2b241288b91c86d005465950f8e4fffb20470db36337dc47b19c3f0b0e461444",
+      "scope": "Source-stable functional pass, original report visual-review-pending preserved; separate original-image review records acceptance."
+    },
+    "naturalMarqueeCapture": {
+      "path": "/workspace/artifacts/game-title-north-qa/natural-marquee-final/report.json",
+      "sha256": "5ce286e46d2b48f3e32ae4f738f8f1b4377a9e1f5e6c68a04459087d121d7a7c",
+      "scope": "Source-stable functional pass, original report visual-review-pending preserved; separate original-image review records acceptance."
+    },
+    "chromiumOriginalImageReview": {
+      "path": "/workspace/artifacts/game-title-north-qa/browser-final-2/personal-original-visual-review.json",
+      "sha256": "fa6e4b15a7d7cc20e4442540cc87ea2a1bc1ae1283fc87dde9aef1f6aab3d485",
+      "personallyReviewedOriginalImages": 23
+    },
+    "marqueeOriginalImageReview": {
+      "path": "/workspace/artifacts/game-title-north-qa/natural-marquee-final/personal-original-visual-review.json",
+      "sha256": "e3991c0f2ad512d53f04b7aa657984f5076c8fa93e95fac9d2f26bd4b91cf481",
+      "personallyReviewedOriginalImages": 1
+    },
+    "nativeOriginalImageReview": {
+      "path": "/workspace/artifacts/game-title-north-qa/native-current-final/personal-original-visual-review.json",
+      "sha256": "6c9795681023dd5cf9e2c4b4083b15176ca90aece275dca7312c1763b53d9c85",
+      "personallyReviewedOriginalImages": 4
+    },
+    "originalMusicHarnessFailure": {
+      "path": "/workspace/artifacts/game-title-north-qa/browser-final-1/report.json",
+      "sha256": "fbe12c6f35a052d7c603fec840631d5a7f23d4c2abfef3906520bddc3a4609d5",
+      "scope": "Original combined loop/src/volume assertion failure retained, no individual conjunct readback available. Source suggests a possible normal fade-in transient; no claim of observed first-run volume0. Later read-only diagnostics plus waiting for natural positive-volume readiness passed the unchanged condition without APP/fixture/audio changes."
+    },
+    "musicHarnessFailureClassification": {
+      "path": "/workspace/artifacts/game-title-north-qa/original-harness-failure-classification.json",
+      "sha256": "6761b4a837c6288345343fb643d90db6c58e1b5acc76d57f51730c4ca23a03e5"
+    }
+  },
+  "sourceScopes": [
+    "Final focused CPU entry6/actor6/hull4/display9 ran after exact76file cache cohort substitution; original reports remain separate.",
+    "Full14 physical suite /62lanes/4675soles/374motions/21journeys/12033frames/28directedlinks and offcentre checks passed before exact cache-only substitution; original native shore ownership function remains byte exact.",
+    "All69 prepared PNGs byte exact to PR162 and native RGBA equal; final manifest105d89cc58df32cdb2960e08942facc305c16996555cf31c7683f62b1d6845f4."
+  ],
+  "pending": [
+    "Authorized reviewable PR and merge, managed main/root Pages exactmerge normalTLS served bytes and fresh public native WebKit proof; final evidence to be recorded in PR release comment without changing frozen source."
+  ],
+  "limits": [
+    "Chromium touch/highDPI and Linux WebKitGTK do not constitute physical iOS Safari/App testing.",
+    "No image resampling,lossyencoding,App/offlinepackage or serviceworker added.",
+    "Synchronous first-use long-distance planning is unchanged as an architectural limit; mixed speed timing estimates are nominal route costs, not wall-clock promises."
+  ],
+  "schema": 1
+}

@@ -3,7 +3,7 @@
  * Complete coastal objects may use a reviewed wider registered frame.
  * Movement remains owned by the terrain module.
  */
-import {COASTAL_OBJECT_REVISIONS} from './coastal-object-revisions.js?v=single-painted-world-1';
+import {COASTAL_OBJECT_REVISIONS} from './coastal-object-revisions.js?v=title-north-books-1';
 const source = (file, version = 'v1') => new URL('./revisions/coasts/' + file + '-' + version + '.png', import.meta.url).href;
 const freeze = value => { if (value && typeof value === 'object' && !Object.isFrozen(value)) { Object.values(value).forEach(freeze); Object.freeze(value); } return value; };
 

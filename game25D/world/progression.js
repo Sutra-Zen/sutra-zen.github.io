@@ -4,7 +4,7 @@ import {LANDMARKS, PRIMARY_BOOK_LANDMARK} from '../../play/worldmap-v4/data.js?v
 import {routeOrder} from '../../play/route/data.js?v=joy-walk-game-1';
 import {completedGameBookIds, currentGameBookId, getGameBookAccess, isFinalGameBookRevealed} from '../../play/route/eligibility.js?v=joy-walk-game-1';
 import {getRequiredStoryEvent} from '../../play/story/flow.js?v=joy-walk-game-1';
-import {store, requiredJourneyEvent} from '../../game3D/journey.js?v=single-painted-world-1';
+import {store, requiredJourneyEvent} from '../../game3D/journey.js?v=title-north-books-1';
 import {storyStore} from '../../play/story/store.js?v=joy-walk-game-1';
 import {pendingStory} from '../../play/story/pending.js?v=joy-walk-game-1';
 

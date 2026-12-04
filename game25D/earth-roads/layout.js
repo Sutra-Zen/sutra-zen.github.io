@@ -1,6 +1,6 @@
 import {NORTHSEA_SOURCE_CONTEXT} from './northsea-context.js?v=world-earth-roads-1';
-import {MAINLAND_ART_REVISIONS} from './revisions/mainland/art-revision-mainland.js?v=single-painted-world-1';
-import {COAST_REGION_REVISIONS,FJORD_RETIRED_QUAY_RECORD_IDS} from './art-revision-coasts.js?v=single-painted-world-1';
+import {MAINLAND_ART_REVISIONS} from './revisions/mainland/art-revision-mainland.js?v=title-north-books-1';
+import {COAST_REGION_REVISIONS,FJORD_RETIRED_QUAY_RECORD_IDS} from './art-revision-coasts.js?v=title-north-books-1';
 /** Paint-only material ownership. Native coordinates, not new walking floor.
  * Geometry imports are immutable source contours; no terrain is edited here. */
 import {WISDOM_GEOGRAPHY as W} from '../wisdom/geography.js?v=continuous-world-1';
