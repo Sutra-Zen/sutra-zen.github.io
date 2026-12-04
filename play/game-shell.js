@@ -2,9 +2,9 @@ import {exportJourneyBackup,restoreJourneyBackup,resetJourney} from './journey-s
 import {cityStore} from './city/modules/store.js?v=joy-walk-game-1';
 import {store} from './collection/store.js?v=joy-walk-game-1';
 import {CATALOG_IDS} from './collection/catalog.js?v=joy-walk-game-1';
-import {GAME_UI as T} from './game-ui-text.js?v=single-painted-world-1';
-import {renderGameNavigation,GAME_URLS} from './navigation.js?v=single-painted-world-1';
-import {getMapMode,getMapURL} from './map-mode.js?v=single-painted-world-1';
+import {GAME_UI as T} from './game-ui-text.js?v=title-north-books-1';
+import {renderGameNavigation,GAME_URLS} from './navigation.js?v=title-north-books-1';
+import {getMapMode,getMapURL} from './map-mode.js?v=title-north-books-1';
 export {GAME_URLS};
 const settingsIcon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z"/><path d="m9 3-1 3-3 1-2 3 2 2-1 3 2 3h3l2 3 3-1 2-2 3-1 2-3-2-2 1-3-2-3h-3l-2-3-3 1Z"/></svg>';
 function loadStyle(name){const href=new URL(name,import.meta.url).href;if(![...document.querySelectorAll('link[rel="stylesheet"]')].some(n=>n.href===href)){const link=document.createElement('link');link.rel='stylesheet';link.href=href;document.head.append(link);}}

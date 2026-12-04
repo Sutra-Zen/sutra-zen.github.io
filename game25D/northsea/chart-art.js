@@ -1,11 +1,11 @@
 import {NORTHSEA_COMPONENT_EXCLUSIONS} from '../earth-roads/northsea-context.js?v=world-earth-roads-1';
-import {prepareSceneryPainting,SCENERY_PLATES} from '../earth-roads/scenery.js?v=single-painted-world-1';
-import {preparedEarthSource} from '../earth-roads/paint.js?v=single-painted-world-1';
-import {prepareWorldOcean} from '../earth-roads/ocean-material.js?v=single-painted-world-1';
-import {mountNorthernScenery} from '../earth-roads/northern-scenery.js?v=single-painted-world-1';
+import {prepareSceneryPainting,SCENERY_PLATES} from '../earth-roads/scenery.js?v=title-north-books-1';
+import {preparedEarthSource} from '../earth-roads/paint.js?v=title-north-books-1';
+import {prepareWorldOcean} from '../earth-roads/ocean-material.js?v=title-north-books-1';
+import {mountNorthernScenery} from '../earth-roads/northern-scenery.js?v=title-north-books-1';
 import {CONTINUOUS_SCENE,sourcePiece} from '../continuous/layout.js?v=continuous-world-1';
 import {NORTHSEA_CHART,NORTHSEA_ISLAND_LAYOUT,NORTHSEA_SNOW_LAYOUT} from './layout.js?v=northern-sea-row-2';
-import {NORTHSEA_COMPLETE_OBJECT_DETAILS,NORTHSEA_COMPLETE_OBJECT_EXCLUSIONS} from './native-object-ownership.js?v=single-painted-world-1';
+import {NORTHSEA_COMPLETE_OBJECT_DETAILS,NORTHSEA_COMPLETE_OBJECT_EXCLUSIONS} from './native-object-ownership.js?v=title-north-books-1';
 
 const VERSION='northern-sea-row-2';
 const SOURCE_URL=new URL('../earth-roads/assets/northsea-earth-roads.png',import.meta.url).href;

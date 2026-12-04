@@ -17,7 +17,7 @@ const cross=(a,b,p)=>(b[0]-a[0])*(p[1]-a[1])-(b[1]-a[1])*(p[0]-a[0]);
 const inside=(point,polygon=NORTHSEA_HULL_OUTLINE)=>polygon.every((a,i)=>cross(a,polygon[(i+1)%polygon.length],point)>=-1e-7);
 const transformed=(point,yaw,origin={x:0,z:0})=>[origin.x+point[0]*Math.cos(yaw)+point[1]*Math.sin(yaw),origin.z-point[0]*Math.sin(yaw)+point[1]*Math.cos(yaw)];
 const cat=createKitten(THREE);applyArtCharacters(THREE,{kitten:cat,companionGroup:null});
-const boat=createNorthseaBoatModel(THREE,{kitten:cat}),hull=boat.root.getObjectByName('full-size passenger wooden hull');
+const boat=createNorthseaBoatModel(THREE,{kitten:cat}),hull=boat.root.getObjectByName('original-size passenger wooden hull');
 function vertices(object){
  const result=[];boat.root.updateWorldMatrix(true,true);
  object.traverse(mesh=>{if(!mesh.isMesh)return;const a=mesh.geometry.getAttribute('position');for(let i=0;i<a.count;i++){const p=new THREE.Vector3().fromBufferAttribute(a,i).applyMatrix4(mesh.matrixWorld);result.push(p);}});
@@ -59,9 +59,9 @@ try{
   return{headingConvention,rows};
  });
  test('a-real-width-diagonal-boat-fits-where-its-all-heading-circle-cannot',()=>{
-  // This explicit synthetic 3.9-wide diagonal water corridor independently
+  // This explicit synthetic 2.0-wide diagonal water corridor independently
   // demonstrates why the real long hull needs heading-aware checks.
-  const direction=Math.PI/4,halfWidth=1.95,normal={x:Math.cos(direction),z:-Math.sin(direction)};
+  const direction=Math.PI/4,halfWidth=1.0,normal={x:Math.cos(direction),z:-Math.sin(direction)};
   const water=([x,z])=>Math.abs(x*normal.x+z*normal.z)<=halfWidth;
   const fit=yaw=>NORTHSEA_HULL_OUTLINE.every(p=>water(transformed(p,yaw)));
   assert(fit(direction));assert(fit(direction+Math.PI));assert.equal(fit(direction+Math.PI/2),false);

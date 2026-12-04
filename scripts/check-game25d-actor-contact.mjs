@@ -31,23 +31,32 @@ function projectedBounds(object){
  });
  return{width:right-left,height:bottom-top,left,right,top,bottom};
 }
+const originalBoatSource=execFileSync('git',['show','2a19c58fa5b417c476b507f00b8f707d4da2510d:game25D/northsea/boat-model.js']);
+const originalBoatFactory=(await import('data:text/javascript;base64,'+originalBoatSource.toString('base64'))).createNorthseaBoatModel;
 try{
- test('full-size-approved-passenger-matches-standing-kitten-at-eight-headings',()=>{
+ test('all-original-small-boat-and-passenger-world-vertices-restored',()=>{
+  const original=originalBoatFactory(THREE,{kitten}),meshes=object=>{const result=[];object.updateWorldMatrix(true,true);object.traverse(n=>{if(n.isMesh){const a=n.geometry.getAttribute('position');result.push({name:n.name,points:Array.from({length:a.count},(_,i)=>new THREE.Vector3().fromBufferAttribute(a,i).applyMatrix4(n.matrixWorld).toArray())});}});return result;},before=meshes(original.root),after=meshes(boat.root);
+  assert.equal(before.length,after.length);let vertices=0,maxDelta=0;
+  before.forEach((mesh,i)=>{assert.equal(mesh.name,after[i].name);assert.equal(mesh.points.length,after[i].points.length);mesh.points.forEach((p,j)=>{vertices++;for(let k=0;k<3;k++){const delta=Math.abs(p[k]-after[i].points[j][k]);maxDelta=Math.max(maxDelta,delta);assert(delta<1e-12,'restored original model vertex');}});});
+  assert.deepEqual(boat.rider.position.toArray(),original.rider.position.toArray());assert.deepEqual(boat.rider.scale.toArray(),original.rider.scale.toArray());
+  return{baseline:'2a19c58fa5b417c476b507f00b8f707d4da2510d',originalSourceSHA256:crypto.createHash('sha256').update(originalBoatSource).digest('hex'),meshes:before.length,worldVertices:vertices,maximumCoordinateDelta:maxDelta,originalPassengerPosition:original.rider.position.toArray(),originalPassengerScale:original.rider.scale.toArray()};
+ });
+ test('restored-original-small-passenger-is-point48-of-standing-kitten-at-eight-headings',()=>{
   const rows=[];
   for(let i=0;i<8;i++){
    const yaw=i*Math.PI/4;kitten.rotation.y=yaw;boat.update({position:{x:30,y:0,z:70},yaw,reducedMotion:true});
    const walking=projectedBounds(kitten),passenger=projectedBounds(boat.rider);
-   same(passenger.width,walking.width,1e-8);same(passenger.height,walking.height,1e-8);
-   same(boat.rider.scale.x,1);same(boat.root.scale.x,1);same(boat.root.scale.y,1);same(boat.root.scale.z,1);
+   same(passenger.width,walking.width*.48,1e-8);same(passenger.height,walking.height*.48,1e-8);
+   same(boat.rider.scale.x,.48);same(boat.root.scale.x,1);same(boat.root.scale.y,1);same(boat.root.scale.z,1);
    rows.push({yaw,walking:[walking.width,walking.height],passenger:[passenger.width,passenger.height],sizeRatio:passenger.height/walking.height});
   }
-  assert.equal(boat.inspect().passenger.relativeToWalkingKitten,1);
+  assert.equal(boat.inspect().passenger.relativeToWalkingKitten,.48);
   // Left/right ornaments can share a name. Clone traversal order preserves
   // actual identities without mistaking the other side for the same object.
   const originals=[],clones=[];kitten.traverse(n=>{if(n.isMesh)originals.push(n);});boat.rider.traverse(n=>{if(n.isMesh)clones.push(n);});
   assert.equal(clones.length,originals.length);
   clones.forEach((n,i)=>{assert(n.geometry===originals[i].geometry,'passenger geometry '+i+' '+n.name);assert(n.material===originals[i].material,'passenger material '+i+' '+n.name);});
-  return{passengerScale:1,oldPassengerScale:.48,hullScale:NORTHSEA_BOAT_HULL_SCALE,sharedApprovedGeometryAndMaterials:true,headings:rows};
+  return{passengerScale:.48,retiredEnlargedPassengerScale:1,hullScale:NORTHSEA_BOAT_HULL_SCALE,sharedApprovedGeometryAndMaterials:true,headings:rows};
  });
  test('solid-hull-stays-inside-declared-clearance-and-camera-footprint',()=>{
   const rows=[];
@@ -57,7 +66,7 @@ try{
    for(const key of ['halfWidth','above','below'])assert(p[key]<=NORTHSEA_BOAT_FOOTPRINT[key],key+' envelope');
    boat.root.updateWorldMatrix(true,true);
    let radius=0;
-   boat.root.getObjectByName('full-size passenger wooden hull').traverse(n=>{
+   boat.root.getObjectByName('original-size passenger wooden hull').traverse(n=>{
     if(!n.isMesh)return;const a=n.geometry.getAttribute('position'),v=new THREE.Vector3();
     for(let j=0;j<a.count;j++){v.fromBufferAttribute(a,j).applyMatrix4(n.matrixWorld);radius=Math.max(radius,Math.hypot(v.x,v.z));}
    });
@@ -67,7 +76,7 @@ try{
   }
   const meshes=[];boat.root.traverse(n=>{if(n.isMesh)meshes.push(n.name);});
   assert(!meshes.some(name=>/wake|white line/i.test(name)));assert.equal(boat.inspect().wake,false);
-  const bounds=boat.inspect().localBounds;assert(bounds.min[1]>=.0149&&bounds.min[1]<=.0151,'enlargement must keep the hull waterline');
+  const bounds=boat.inspect().localBounds;assert(bounds.min[1]>=.0449&&bounds.min[1]<=.0451,'restored original hull waterline');
   return{hullSize:boat.inspect().hullSize,clearanceRadius:NORTHSEA_BOAT_CLEARANCE_RADIUS,allHeadingFootprint:NORTHSEA_BOAT_FOOTPRINT,rows};
  });
  test('translation-rotation-and-gentle-bob-do-not-scale-locomotion-root',()=>{

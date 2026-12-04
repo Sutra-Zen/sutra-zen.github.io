@@ -9,7 +9,8 @@ import {routeOrder} from '../play/route/data.js';
 import {getGameBookAccess} from '../play/route/eligibility.js';
 import {NORTHSEA_PEAK_COLUMNS} from '../game25D/northsea/layout.js';
 import {createContinuousTerrain} from '../game25D/continuous/terrain.js';
-import {createContinuousDisplayLandmarks,withContinuousDisplayAccess,getContinuousBoardingMarkers,NORTHSEA_DISPLAY_PEAKS,FOUR_PLAZA_DISPLAY_LANDMARKS,FOUR_PLAZA_ART_FRAME} from '../game25D/continuous/display-landmarks.js';
+import {createContinuousDisplayLandmarks,withContinuousDisplayAccess,getContinuousBoardingMarkers,NORTHSEA_DISPLAY_PEAKS,NORTHSEA_ISLAND_READING_AREAS,FOUR_PLAZA_DISPLAY_LANDMARKS,FOUR_PLAZA_ART_FRAME} from '../game25D/continuous/display-landmarks.js';
+import {sourceToAtlas} from '../game25D/continuous/layout.js';
 
 const output=path.resolve(process.env.SUTRAZEN_DISPLAY_CHECK_OUTPUT||'/tmp/sutrazen-display-landmarks');fs.mkdirSync(output,{recursive:true});
 const report={result:'running',scope:'Pure active-world display data, original reading aliases and physical dock metadata. No rendered overlap or browser interaction claim.',tests:[]};
@@ -18,7 +19,7 @@ const original=JSON.stringify(REGIONAL_LANDMARKS),marks=createContinuousDisplayL
 try{
  test('all-canonical-reading-identities-survive-display-overrides',()=>{
   assert.equal(JSON.stringify(REGIONAL_LANDMARKS),original);
-  assert.equal(marks.length,REGIONAL_LANDMARKS.length+4);assert.equal(new Set(marks.map(m=>m.id)).size,marks.length);
+  assert.equal(marks.length,REGIONAL_LANDMARKS.length+8);assert.equal(new Set(marks.map(m=>m.id)).size,marks.length);
   for(const before of REGIONAL_LANDMARKS){const after=marks.find(m=>m.id===before.id);assert(after,before.id);assert.equal(after.bookId,before.bookId);assert.equal(after.accessLandmarkId,before.accessLandmarkId);}
   assert.equal(marks.find(m=>m.id==='awakening_overview').label,'念覺支峰');
   const aggregate=marks.find(m=>m.id==='path_bridge_effort_ethics');assert(aggregate.manualHidden&&aggregate.overviewHidden);assert.equal(aggregate.bookId,'eightfold-path');
@@ -30,7 +31,7 @@ try{
     assert.deepEqual(a,b);rows.push({id:mark.id,prefix,bookId:source.bookId,canRead:a.canRead,canComplete:a.canComplete});
    }
   }
-  return{originalIDs:REGIONAL_LANDMARKS.length,addedDisplayOnly:4,readingInstances:rows};
+  return{originalIDs:REGIONAL_LANDMARKS.length,addedDisplayOnly:8,readingInstances:rows};
  });
  test('four-independent-plaza-labels-register-to-four-painted-quadrants',()=>{
   assert.deepEqual(FOUR_PLAZA_DISPLAY_LANDMARKS.map(m=>m.label),['正精進','正語','正業','正命']);
@@ -50,11 +51,42 @@ try{
   assert(calls.every(id=>id==='path_bridge_effort_ethics'));assert.strictEqual(wrapped.sample,terrain.sample);assert.deepEqual(access,{interaction,approach,unlocked:false,pathId:'ethics-plaza',bookId:'eightfold-path'});
   return{canonicalPhysicalAccessUnchanged:true,newGardenFootDestinations:0};
  });
- test('four-northern-names-keep-original-peak-positions-and-one-reading-gate',()=>{
+ test('four-northern-names-keep-original-peak-positions-and-share-one-reading-gate',()=>{
   assert.deepEqual(NORTHSEA_DISPLAY_PEAKS.map(m=>m.label),['念覺支峰','精進覺支峰','喜・息・定・捨覺支山群','擇法覺支峰']);
   NORTHSEA_DISPLAY_PEAKS.forEach((m,i)=>{assert.equal(m.id,NORTHSEA_PEAK_COLUMNS[i].id);assert.equal(m.x,NORTHSEA_PEAK_COLUMNS[i].x);assert.equal(m.y,NORTHSEA_PEAK_COLUMNS[i].y);});
-  assert.equal(marks.filter(m=>m.bookId==='seven-factors').length,REGIONAL_LANDMARKS.filter(m=>m.bookId==='seven-factors').length);
-  return{peaks:NORTHSEA_DISPLAY_PEAKS,extraSevenFactorsGates:0};
+  assert.equal(marks.filter(m=>m.bookId==='seven-factors').length,REGIONAL_LANDMARKS.filter(m=>m.bookId==='seven-factors').length+4);
+  for(const m of NORTHSEA_DISPLAY_PEAKS){assert.equal(m.accessLandmarkId,'awakening_overview');assert.equal(m.sourceLandmarkId,'awakening_overview');assert(m.alwaysLabel&&m.alwaysNamed&&m.enterOnLabelNear);}
+  return{peaks:NORTHSEA_DISPLAY_PEAKS,extraSevenFactorsReadingAliases:4,extraSevenFactorsEligibilityGates:0};
+ });
+ test('all-nine-northern-entrances-use-real-local-proximity-and-original-book-gates',()=>{
+  const physical=createContinuousTerrain({isRegionOpen:()=>true,isGateOpen:()=>true}),wrapped=withContinuousDisplayAccess(physical),rows=[];
+  const world=([x,y])=>physical.pixelToWorld(sourceToAtlas('northsea',{x:x*1.25,y:y*1.25}),0);
+  for(const mark of [...NORTHSEA_ISLAND_READING_AREAS,...NORTHSEA_DISPLAY_PEAKS]){
+   const value=wrapped.landmarkAccess(mark.id),m=marks.find(m=>m.id===mark.id),canonicalId=m.accessLandmarkId;
+   assert(value&&typeof value.containsPosition==='function',mark.id+' missing reading area');assert(m.alwaysLabel&&m.alwaysNamed&&m.enterOnLabelNear);
+   const point=mark.readingArea?world([mark.x,334]):value.interaction,surface=physical.sample(point.x,point.z,{radius:.2});
+   assert(surface.walkable,mark.id+' physical positive');assert.equal(surface.transport,mark.readingArea?'boat':'walk');assert(value.containsPosition(point),mark.id+' nearby area rejected');
+   assert.equal(value.unlocked,true);assert.equal(value.bookId,m.bookId);assert.equal(canonical.get(canonicalId).bookId,m.bookId);
+   const far=world([mark.readingArea?mark.x:1100,1050]);assert(physical.sample(far.x,far.z,{radius:.2}).walkable);assert(!value.containsPosition(far),mark.id+' far ocean permitted');
+   let qualifications=0;for(let prefix=0;prefix<=routeOrder.length;prefix++){
+    const completed=routeOrder.slice(0,prefix),a=getGameBookAccess(m.bookId,completed,{}),b=getGameBookAccess(canonical.get(canonicalId).bookId,completed,{});assert.deepEqual(a,b);qualifications++;
+   }
+   rows.push({id:mark.id,canonicalId,bookId:m.bookId,point,surface:surface.transport,qualificationPrefixes:qualifications});
+  }
+  const locked=withContinuousDisplayAccess(createContinuousTerrain({isRegionOpen:()=>false,isGateOpen:()=>false}));
+  for(const m of rows){const a=locked.landmarkAccess(m.id);assert.equal(a.unlocked,false,m.id+' incorrectly unlocked');assert.equal(a.accessible,false,m.id+' locked accessible');}
+  assert.equal(rows.length,9);return{rows,unchangedEligibilityPrefixesPerAlias:15,lockedControls:9,newWalkingSurfaces:0};
+ });
+ test('northern-reading-areas-reject-other-components-rocks-and-distant-open-water',()=>{
+  const physical=createContinuousTerrain({isRegionOpen:()=>true,isGateOpen:()=>true}),wrapped=withContinuousDisplayAccess(physical),world=([x,y])=>physical.pixelToWorld(sourceToAtlas('northsea',{x:x*1.25,y:y*1.25}),0),rows=[];
+  for(const mark of NORTHSEA_DISPLAY_PEAKS){
+   const access=wrapped.landmarkAccess(mark.id),gap=world([mark.x+400,334]),snowObject=world([mark.x,150]);
+   assert(!access.containsPosition(gap),mark.id+' adjacent gap selectable');assert(!access.containsPosition(snowObject),mark.id+' mountain object selectable');
+   for(const island of NORTHSEA_ISLAND_READING_AREAS){const other=wrapped.landmarkAccess(island.id).interaction;assert(!access.containsPosition(other),mark.id+' selectable from island');}
+   rows.push({id:mark.id,intergroupGapRejected:true,snowObjectRejected:true,islandControls:5});
+  }
+  for(const mark of NORTHSEA_ISLAND_READING_AREAS){const access=wrapped.landmarkAccess(mark.id);for(const other of NORTHSEA_ISLAND_READING_AREAS.filter(other=>other.id!==mark.id))assert(!access.containsPosition(wrapped.landmarkAccess(other.id).interaction),mark.id+' selectable from '+other.id);}
+  return{peaks:rows,islandCrossComponentControls:20};
  });
  test('port-hints-use-actual-wide-boarding-zone-and-mode-without-changing-physics',()=>{
   const docks=[

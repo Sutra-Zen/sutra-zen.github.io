@@ -1,7 +1,7 @@
 import {createKitten} from '../game3D/kitten.js?v=dot-eyes-1';
 import {applyArtCharacters} from '../game3D/art-study/characters.js?v=joy-walk-world-1';
 import {applyArtMaterials} from '../game3D/art-study/materials.js?v=joy-walk-world-1';
-import {createPaintedContactShadow,PAINTED_CONTACT_SHADOW} from './contact-shadow.js?v=single-painted-world-1';
+import {createPaintedContactShadow,PAINTED_CONTACT_SHADOW} from './contact-shadow.js?v=title-north-books-1';
 import {createWalkCycle} from '../game3D/walk-cycle.js?v=joy-walk-world-1';
 
 const clamp=(n,a=0,b=1)=>Math.max(a,Math.min(b,n));

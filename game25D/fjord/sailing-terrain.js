@@ -2,7 +2,7 @@
 // The original two-bank terrain remains the source of every dry floor/object.
 import {createFjordTerrain,FJORD_GEOGRAPHY,FJORD_SCENE} from './terrain.js?v=northern-sea-row-2';
 import {createNorthseaNavigation} from '../northsea/navigation.js?v=northern-sea-row-2';
-import {createNorthseaTraveller} from '../northsea/traveller.js?v=single-painted-world-1';
+import {createNorthseaTraveller} from '../northsea/traveller.js?v=title-north-books-1';
 export {FJORD_SCENE};
 const G=FJORD_GEOGRAPHY,S=G.sourceScale,EPS=1e-8,SEA_SPEED=16.8,HULL_CLEARANCE=2.15;
 const inside=(x,z,p)=>{let yes=false;for(let i=0,j=p.length-1;i<p.length;j=i++){const a=p[i],b=p[j];if((a[1]>z)!==(b[1]>z)&&x<(b[0]-a[0])*(z-a[1])/(b[1]-a[1])+a[0])yes=!yes;}return yes;};

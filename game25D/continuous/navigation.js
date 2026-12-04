@@ -3,7 +3,7 @@
  * Lazy graph validation checks the shortest candidate rather than every
  * outgoing edge. Cached checks are invalidated when chapter gates close.
  */
-import {CONTINUOUS_TRAVEL_SPEED} from './painted-roads.js?v=single-painted-world-1';
+import {CONTINUOUS_TRAVEL_SPEED,CONTINUOUS_SEA_SPEED} from './painted-roads.js?v=title-north-books-1';
 export function createContinuousNavigation(terrain, options = {}) {
   if (!terrain?.routes || typeof terrain.isWalkable !== 'function' ||
       typeof terrain.solveMotion !== 'function' || typeof terrain.heightAt !== 'function') {
@@ -11,10 +11,9 @@ export function createContinuousNavigation(terrain, options = {}) {
   }
   const radius = options.radius ?? terrain.geography?.footRadius ?? .2;
   const speed = options.speed ?? terrain.geography?.speed ?? CONTINUOUS_TRAVEL_SPEED;
-  // Every continuous-world region now has one pace, including boats. The
-  // heuristic and actual movement use this same value rather than a stale
-  // fast-peninsula bound that encourages an unnecessary roundabout journey.
-  const maximumSpeed = Math.max(CONTINUOUS_TRAVEL_SPEED, options.maximumSpeed ?? CONTINUOUS_TRAVEL_SPEED, speed);
+  // Walking stays at 8.4; the restored small boat sails twice as fast. The
+  // admissible lower-bound heuristic includes the actual fastest transport.
+  const maximumSpeed = Math.max(speed, terrain.geography?.seaSpeed ?? CONTINUOUS_SEA_SPEED, options.maximumSpeed ?? CONTINUOUS_SEA_SPEED);
   const costSpacing = options.costSpacing ?? .15;
   const paceAt = p => {
     const value = terrain.speedAt?.(p) ?? speed;
@@ -127,11 +126,21 @@ export function createContinuousNavigation(terrain, options = {}) {
       return timeChecks.get(k);
     }
     function result(points, routesUsed, joinDistances, method) {
-      // The route graph supplies connectivity, not compulsory zigzags. With
-      // one speed, a physically clear chord always takes no longer than its
-      // intermediate guide bends. In particular sea arrivals do not sail west
-      // to a distant dock guide before returning east to the visible harbor.
-      if(uniformPace&&points.length>1){const simplified=[];let from=origin,i=0;while(i<points.length){if(points[i].transportTransition){simplified.push(points[i]);from=points[i++];continue;}const barrier=points.findIndex((p,j)=>j>i&&p.transportTransition);let far=barrier<0?points.length-1:barrier-1;while(far>i&&!clear(from,points[far]))far--;simplified.push(points[far]);from=points[far];i=far+1;}points=simplified;}
+      // The graph supplies connectivity, not compulsory guide zigzags. A
+      // shortcut must be physically clear AND no slower at the actual land/
+      // sea paces. Never cut across an explicit boarding or landing handoff.
+      if(points.length>1){
+        const prefix=[];let previous=origin,total=0;
+        for(const p of points){total+=elapsed(previous,p);prefix.push(total);previous=p;}
+        const simplified=[];let from=origin,i=0;
+        while(i<points.length){
+          if(points[i].transportTransition){simplified.push(points[i]);from=points[i++];continue;}
+          const barrier=points.findIndex((p,j)=>j>i&&p.transportTransition);let far=barrier<0?points.length-1:barrier-1;
+          while(far>i&&(elapsed(from,points[far])>prefix[far]-(prefix[i-1]??0)+1e-8||!clear(from,points[far])))far--;
+          simplified.push(points[far]);from=points[far];i=far+1;
+        }
+        points=simplified;
+      }
       const waypoints = [];
       let previous = origin;
       for (const point of points) {
@@ -152,10 +161,11 @@ export function createContinuousNavigation(terrain, options = {}) {
         arrived:length <= arrivalRadius, routesUsed:[...new Set(routesUsed.filter(Boolean))],
         joinDistances, checkedEdges,sharedClearanceCacheHits,sharedEdgeCacheSize:sharedChecks.size, method, radius, arrivalRadius};
     }
-    // At the shared world pace, a clear straight line is already optimal.
+    // A clear chord at the fastest pace achieves the global time lower bound.
+    // Mixed or slower chords still compete with the time-weighted graph.
     const directClear=clear(origin,destination);
     const directResult=()=>directClear?result([destination],[],{start:0,target:0},'direct-physical-time'):null;
-    if(directClear&&uniformPace)return directResult();
+    if(directClear&&(uniformPace||elapsed(origin,destination)<=distance(origin,destination)/maximumSpeed+1e-8))return directResult();
 
     const vertices = nodes.map(p => ({...p})), adjacency = vertices.map(() => new Map());
     function vertex(p) { const id=vertices.length; vertices.push({x:p.x,z:p.z}); adjacency.push(new Map()); return id; }

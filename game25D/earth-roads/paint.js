@@ -1,9 +1,9 @@
 import {retireReviewedNativeObjects,retireReviewedWaterContext} from './native-corrections.js?v=world-earth-roads-1';
 import {featherExteriorWater} from './water-edges.js?v=world-earth-roads-1';
-import {REGION_EARTH_ROADS} from './layout.js?v=single-painted-world-1';
-import {EARTH_ROAD_ASSETS} from './material.js?v=single-painted-world-1';
+import {REGION_EARTH_ROADS} from './layout.js?v=title-north-books-1';
+import {EARTH_ROAD_ASSETS} from './material.js?v=title-north-books-1';
 import {repairNativeRoads} from './road-repairs.js?v=world-earth-roads-1';
-import {preparedArtRecord} from './prepared-art.js?v=single-painted-world-1';
+import {preparedArtRecord} from './prepared-art.js?v=title-north-books-1';
 import {paintWisdomNativeBridges} from './wisdom-bridges.js?v=world-earth-roads-1';
 const originals={wisdom:'wisdom-capital-station-clear.png',bamboo:'bamboo-region-straight.png',effort:'effort-plains-straight.png',sandsea:'mirror-clear-ground.png',fjord:'fjord-region-connected.png',peninsula:'peninsula-region.png',northsea:'northsea-region.png'};
 const cache=new WeakMap();

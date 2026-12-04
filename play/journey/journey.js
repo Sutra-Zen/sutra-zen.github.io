@@ -18,10 +18,13 @@ import {initializeJourneyEnding} from '../ending/ending.js?v=joy-walk-game-1';
 import {initializeDoubtStage} from '../story/doubt-stage.js?v=joy-walk-game-1';
 import {consumeFirstCompletionReceipt} from '../story/completion-receipt.js?v=joy-walk-game-1';
 import {compactCompletionFeedback} from '../worldmap-v4/completion-feedback.js?v=joy-walk-game-1';
-import {getMapURL,setMapMode} from '../map-mode.js?v=single-painted-world-1';
-import {GAME_URLS} from '../navigation.js?v=single-painted-world-1';
+import {getMapURL,setMapMode} from '../map-mode.js?v=title-north-books-1';
+import {GAME_URLS} from '../navigation.js?v=title-north-books-1';
+import {initializeGameShell} from '../game-shell.js?v=title-north-books-1';
+import {initializeTitleScreen} from '../title-screen.js?v=title-north-books-1';
 
 const params=new URLSearchParams(location.search),host=document.querySelector('#game-content');
+const publicEntry=/^\/game(?:\/|$)/.test(location.pathname);
 const books=new Map(CATALOG.map(b=>[b.id,b])),catalogURL=new URL('../collection/catalog.js',import.meta.url);
 let navigating=false,endingEventId=null,prologue=null,doubt=null;
 const state=()=>{const s=store.get();return routeStatus(s.completed,s.positions,routeMetadata.get());};
@@ -65,7 +68,7 @@ function openReader(id,{bypassStory=false}={}){
  if(!b||!a.canRead){returnToMap();return;}
  if(!a.canReview&&!bypassStory&&resumeRequired({includeEntry:true}))return;
  if(a.canStart)routeMetadata.markOpened(id);
- const url=new URL(b.reader,catalogURL);url.searchParams.set('collection','1');url.searchParams.set('collectionReturn','game');url.searchParams.set('collectionMapVersion','single-painted-world-1');url.searchParams.set('collectionStory','joy-walk-game-1');
+ const url=new URL(b.reader,catalogURL);url.searchParams.set('collection','1');url.searchParams.set('collectionReturn','game');url.searchParams.set('collectionMapVersion','title-north-books-1');url.searchParams.set('collectionStory','joy-walk-game-1');
  if(a.canReview)url.searchParams.set('collectionReview','1');
  url.searchParams.set('collectionPage',String(a.canReview&&a.resumePosition===b.totalSteps-1?0:(a.resumePosition??0)));
  // Browser Back returns through a neutral handoff, rather than re-opening the
@@ -93,7 +96,15 @@ function begin(){
   else{prologue=initializePrologue({host:document.querySelector('#game-title-screen'),onComplete:startTrain});prologue.start();const skip=document.querySelector('[data-prologue-skip]');if(skip)skip.textContent='接續旅程';document.querySelector('[data-prologue-viewport]')?.setAttribute('aria-label','可上下捲動閱讀，讀完後接續旅程');}
  }else beginStory();
 }
-window.addEventListener('sutrazen:journey-state',()=>{opening.cancel();prologue?.destroy();ending.cancel();story.close({restoreFocus:false});navigate('/game/?v=single-painted-world-1');});
+window.addEventListener('sutrazen:journey-state',()=>{
+ // Title settings own restore/reset, including temporary in-memory recovery.
+ // Reloading here would discard that fallback before the shell shows it.
+ if(publicEntry)return;
+ opening.cancel();prologue?.destroy();ending.cancel();story.close({restoreFocus:false});navigate('/game/?v=title-north-books-1');
+});
 window.addEventListener('pageshow',event=>{if(event.persisted)location.reload();});
 window.SutraZenJourney={getState:()=>({scene:story.currentSceneId,opening:opening.isPlaying,prologue:Boolean(prologue?.isPlaying),ending:ending.isPlaying,navigating,required:getRequiredStoryEvent(store.get(),storyStore.get().seenSceneIds,pendingStory.get(),{includeEntry:false}),completed:store.get().completed}),resumeRequired};
-begin();
+if(publicEntry){
+ const shell=initializeGameShell({active:'map'});shell.setVisible(false);
+ initializeTitleScreen({shell,opening,singlePainted:true,enabled:true,onEnterMap:()=>{shell.setVisible(false);beginStory();}});
+}else begin();

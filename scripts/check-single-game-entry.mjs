@@ -17,19 +17,32 @@ import {STORY_SCENES} from '../play/story/data.js';
 const root=fileURLToPath(new URL('../',import.meta.url));
 const output=process.env.SUTRAZEN_ENTRY_OUTPUT||'/tmp/sutrazen-single-entry-cpu';fs.mkdirSync(output,{recursive:true});
 const baseline='2a19c58fa5b417c476b507f00b8f707d4da2510d',sha=b=>crypto.createHash('sha256').update(b).digest('hex');
-const report={result:'running',baseline,scope:'CPU URL and save/progress guard; no browser/rendered or physical device claim',tests:[]};
+const ownedSources=['game/index.html','play/journey/entry.js','play/journey/routing.js','play/journey/journey.js','play/journey/journey.css','play/title-screen.js','scripts/build-game-entry.py','scripts/check-single-game-entry.mjs'];
+const snapshot=()=>Object.fromEntries(ownedSources.map(file=>[file,sha(fs.readFileSync(path.join(root,file)))]));
+const report={result:'running',baseline,scope:'CPU URL and save/progress guard; no browser/rendered or physical device claim',sourceSHA256:snapshot(),tests:[]};
 const check=(name,fn)=>{const data=fn();report.tests.push({name,result:'pass',data});console.log('PASS',name);};
 const memory=()=>{const data=new Map();return{getItem:k=>data.get(k)??null,setItem:(k,v)=>data.set(k,String(v)),removeItem:k=>data.delete(k),snapshot:()=>JSON.stringify([...data])};};
 try{
- check('public-entry-forwards-old-bookmarks-without-a-mode-menu',()=>{
+ check('public-entry-keeps-title-and-forwards-explicit-bookmarks-without-a-mode-menu',()=>{
   const examples=[
-   ['/game/','/game25D/continuous/',{}],['/game/?mapMode=2d#map','/game25D/continuous/',{}],['/game/?screen=title','/game25D/continuous/',{}],
+   ['/game/','/game/',{}],['/game/?mapMode=2d#map','/game25D/continuous/',{}],['/game/?screen=title','/game/',{screen:'title'}],
+   ['/game/?mapMode=3d','/game/',{}],['/game/?screen=title#map','/game/',{screen:'title'}],
    ['/game/?region=fjord&entry=sandsea&auto=next','/game25D/continuous/',{region:'fjord',entry:'sandsea',auto:'next'}],
    ['/game/?story=required&enterBook=six-senses#map','/play/journey/',{story:'required',enterBook:'six-senses'}],
    ['/game/?completed=four-truths#map','/play/journey/',{completed:'four-truths'}],['/game/#opening','/play/journey/',{}],
    ['/game/#city','/play/city/',{}],['/game/#shelf','/play/visual-v2/shelf.html',{}],
   ];
-  return examples.map(([input,pathname,params])=>{const actual=new URL(publicGameDestination('https://example.test'+input));assert.equal(actual.pathname,pathname);assert.equal(actual.origin,'https://example.test');assert(!actual.searchParams.has('mapMode'));assert(!actual.searchParams.has('screen'));for(const[k,v]of Object.entries(params))assert.equal(actual.searchParams.get(k),v);return{input,destination:actual.pathname+actual.search+actual.hash};});
+  return examples.map(([input,pathname,params])=>{const actual=new URL(publicGameDestination('https://example.test'+input));assert.equal(actual.pathname,pathname);assert.equal(actual.origin,'https://example.test');assert(!actual.searchParams.has('mapMode'));assert.equal(actual.searchParams.has('screen'),params.screen==='title');for(const[k,v]of Object.entries(params))assert.equal(actual.searchParams.get(k),v);return{input,destination:actual.pathname+actual.search+actual.hash};});
+ });
+ check('active-title-reuses-original-prologue-art-music-and-one-painted-entry',()=>{
+  const game=fs.readFileSync(path.join(root,'game/index.html'),'utf8'),title=fs.readFileSync(path.join(root,'play/title-screen.js'),'utf8'),journey=fs.readFileSync(path.join(root,'play/journey/journey.js'),'utf8'),entry=fs.readFileSync(path.join(root,'play/journey/entry.js'),'utf8');
+  assert.equal((game.match(/data-title-start(?:>|\s)/g)||[]).length,1);assert.equal((game.match(/data-title-settings(?:>|\s)/g)||[]).length,1);
+  assert(game.includes('/play/assets/CC1A7C32-0620-4DB2-BCD2-A9457A83C259.jpeg'));assert(!/data-title-3d|data-title-25d|data-title-mode/.test(game));
+  assert(title.includes("singlePainted=false"));assert(title.includes("startJourney({mode:'25d'})"));assert(title.includes("prologue=initializePrologue"));
+  assert(journey.includes('initializeGameShell({active:\'map\'})'));assert(journey.includes('singlePainted:true'));assert(journey.includes('onEnterMap:()=>{shell.setVisible(false);beginStory();}'));
+  const journeyStateListener=journey.slice(journey.indexOf("window.addEventListener('sutrazen:journey-state'"),journey.indexOf("window.addEventListener('pageshow'"));assert(journeyStateListener.includes('if(publicEntry)return;'));assert(journeyStateListener.indexOf('if(publicEntry)return;')<journeyStateListener.indexOf('navigate('),'title settings must preserve temporary restore/reset in this document');
+  assert(entry.includes("destination.pathname==='/game/'"));assert(entry.includes("import('./journey.js"));
+  return{singleEnterButton:true,originalTitleArt:true,originalPrologueAndMusicOwner:true,originalTrainAndStoryGate:true,titleSettingsPreserveTemporaryRestoreAndReset:true,scope:'Source/DOM contract only; original trusted browser actions and visible image/music/settings behavior are checked separately.'};
  });
  const local=memory(),session=memory();globalThis.localStorage=local;globalThis.sessionStorage=session;globalThis.location={pathname:'/play/city/'};
  const mode=await import('../play/map-mode.js');
@@ -81,7 +94,7 @@ try{
   const bookRoots=CATALOG.map(b=>new URL(b.reader,'https://example.test/play/collection/catalog.js').pathname.split('/')[1]);
   const paths=[...bookRoots,'play/collection/store.js','play/collection/migrations.js','play/story','play/route','play/ending','play/opening','play/prologue','game/manifest.webmanifest','game/icons','googlee0c995331ec518ae.html'];
   const files=execFileSync('git',['ls-tree','-rz','--name-only',baseline,'--',...paths],{cwd:root}).toString().split('\0').filter(Boolean);let bytes=0;const readerCacheQueryExceptions=[];
-  const oldTag=Buffer.from('../../play/collection/reader-bridge.js?v=painted-world-game-1'),newTag=Buffer.from('../../play/collection/reader-bridge.js?v=single-painted-world-1');
+  const oldTag=Buffer.from('../../play/collection/reader-bridge.js?v=painted-world-game-1'),newTag=Buffer.from('../../play/collection/reader-bridge.js?v=title-north-books-1');
   for(const file of files){
    const before=execFileSync('git',['show',baseline+':'+file],{cwd:root,maxBuffer:128*1024*1024}),after=fs.readFileSync(path.join(root,file));let comparable=after;
    if(bookRoots.some(id=>file===id+'/book/index.html')){
@@ -96,4 +109,4 @@ try{
   return{files:files.length,bytes,baseline,byteIdenticalFiles:files.length-14,readerCacheQueryExceptions};
  });
  report.result='pass';
-}catch(error){report.result='fail';report.error=String(error.stack||error);throw error;}finally{fs.writeFileSync(path.join(output,'report.json'),JSON.stringify(report,null,2)+'\n');}
+}catch(error){report.result='fail';report.error=String(error.stack||error);throw error;}finally{report.sourceStable=JSON.stringify(report.sourceSHA256)===JSON.stringify(snapshot());if(!report.sourceStable){report.result='fail';process.exitCode=1;}fs.writeFileSync(path.join(output,'report.json'),JSON.stringify(report,null,2)+'\n');}

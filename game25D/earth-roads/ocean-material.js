@@ -1,4 +1,4 @@
-import {preparedArtRecord} from './prepared-art.js?v=single-painted-world-1';
+import {preparedArtRecord} from './prepared-art.js?v=title-north-books-1';
 export const WORLD_OCEAN_DESCRIPTOR=Object.freeze({version:'world-earth-roads-1',source:new URL('../northsea/assets/ocean-water-tile.png',import.meta.url).href,width:1254,height:1254,overlapNative:64,recipe:'separable-cosine-uv-1'});
 const oceanByDocument=new WeakMap();
 /** Pure material UV preparation, not semantic image painting.

@@ -6,7 +6,8 @@
 import {translateNorthseaPolygon,translateNorthseaPoint} from '../northsea/layout.js?v=northern-sea-row-2';
 export const PAINTED_ROADS_VERSION='walkable-world-1';
 export const CONTINUOUS_TRAVEL_SPEED=8.4;
-export const CONTINUOUS_BOAT_CLEARANCE=4.4;
+export const CONTINUOUS_SEA_SPEED=CONTINUOUS_TRAVEL_SPEED*2;
+export const CONTINUOUS_BOAT_CLEARANCE=2.2;
 const freeze=v=>{if(v&&typeof v==='object'&&!Object.isFrozen(v)){Object.freeze(v);Object.values(v).forEach(freeze);}return v;};
 const road=(id,polygon,extra={})=>({id,polygon,...extra});
 const northernRoad=(id,component,polygon,nodes,kind='path')=>road(id,translateNorthseaPolygon(component,polygon),{kind,gradeNodes:nodes.map(([x,y,h])=>{const p=translateNorthseaPoint(component,{x,y});return[p.x,p.y,h];})});

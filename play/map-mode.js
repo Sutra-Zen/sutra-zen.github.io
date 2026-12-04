@@ -30,7 +30,7 @@ export function setMapMode(mode){
 export function getMapURL(mode=getMapMode()){
  if(!valid(mode))throw new TypeError('Unknown game map mode.');
  const archive=archiveMode();
- const path=archive&&mode==='2d'?'../game2D/#map':archive&&mode==='3d'?'../game3D/':'../game25D/continuous/?v=single-painted-world-1';
+ const path=archive&&mode==='2d'?'../game2D/#map':archive&&mode==='3d'?'../game3D/':'../game25D/continuous/?v=title-north-books-1';
  return new URL(path,import.meta.url).href;
 }
 

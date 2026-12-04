@@ -1,7 +1,7 @@
 import * as THREE from 'three';
 import {createJoystick} from '../../game3D/joystick.js?v=joy-walk-world-1';
-import {journeyFor} from '../../game3D/journey.js?v=single-painted-world-1';
-import {createPaintedProjection,createPaintedTraveller} from '../painted-traveller.js?v=single-painted-world-1';
+import {journeyFor} from '../../game3D/journey.js?v=title-north-books-1';
+import {createPaintedProjection,createPaintedTraveller} from '../painted-traveller.js?v=title-north-books-1';
 import {SCENE as C,terrain,entry,interaction,routeWaypoints,sprites} from './scene.js?v=hires-ruin-1';
 
 const stage=document.querySelector('#painted-stage'),world=document.querySelector('#painted-world'),actor=document.querySelector('#painted-actor'),loading=document.querySelector('#painted-loading'),talk=document.querySelector('#painted-talk'),nearby=document.querySelector('#painted-nearby');

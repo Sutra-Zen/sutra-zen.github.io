@@ -1,17 +1,17 @@
-import {prepareScenery,mountScenery} from '../earth-roads/scenery.js?v=single-painted-world-1';
-import {mountNorthernScenery} from '../earth-roads/northern-scenery.js?v=single-painted-world-1';
-import {prepareWorldOcean} from '../earth-roads/ocean-material.js?v=single-painted-world-1';
-import {preparedEarthSource} from '../earth-roads/paint.js?v=single-painted-world-1';
-import {earthRoadSource,retainRoadForeground} from '../earth-roads/material.js?v=single-painted-world-1';
-import {mountSandseaMirrors} from '../sandsea/mirror-art.js?v=single-painted-world-1';
+import {prepareScenery,mountScenery} from '../earth-roads/scenery.js?v=title-north-books-1';
+import {mountNorthernScenery} from '../earth-roads/northern-scenery.js?v=title-north-books-1';
+import {prepareWorldOcean} from '../earth-roads/ocean-material.js?v=title-north-books-1';
+import {preparedEarthSource} from '../earth-roads/paint.js?v=title-north-books-1';
+import {earthRoadSource,retainRoadForeground} from '../earth-roads/material.js?v=title-north-books-1';
+import {mountSandseaMirrors} from '../sandsea/mirror-art.js?v=title-north-books-1';
 import {replacesBridgeForeground} from './unified-bridge-art.js?v=visible-bridge-2';
 import {CONTINUOUS_LAYOUT as L,CONTINUOUS_SCENE as C,sourcePiece,sourceToAtlas} from './layout.js?v=continuous-world-1';
-import {NORTHSEA_DISPLAY_PEAKS,BOARDING_BOAT_ICON_SVG,getContinuousBoardingMarkers} from './display-landmarks.js?v=single-painted-world-1';
-import {NATIVE_TREE_FOREGROUNDS,nativeTreeForegroundGeometry} from './native-tree-foreground.js?v=single-painted-world-1';
-import {mountNorthseaChart,mountNorthseaPeaks} from '../northsea/chart-art.js?v=single-painted-world-1';
+import {BOARDING_BOAT_ICON_SVG,getContinuousBoardingMarkers} from './display-landmarks.js?v=title-north-books-1';
+import {NATIVE_TREE_FOREGROUNDS,nativeTreeForegroundGeometry} from './native-tree-foreground.js?v=title-north-books-1';
+import {mountNorthseaChart,mountNorthseaPeaks} from '../northsea/chart-art.js?v=title-north-books-1';
 import {createWaterShimmer} from '../water-shimmer.js?v=continuous-world-1';
 import {createAmbientDrift} from '../ambient-drift.js?v=peninsula-journey-1';
-import {rememberRegionVisit} from '../regions.js?v=single-painted-world-1';
+import {rememberRegionVisit} from '../regions.js?v=title-north-books-1';
 import {getRegionExitLabelPlacement} from '../region-wayfinding.js?v=edge-wayfinding-1';
 import {WISDOM_SCENE} from '../wisdom/terrain.js?v=continuous-world-1';
 import {BAMBOO_SCENE} from '../bamboo/terrain.js?v=peninsula-journey-1';
@@ -19,7 +19,7 @@ import {EFFORT_SCENE} from '../effort/terrain.js?v=peninsula-journey-1';
 import {SANDSEA_SCENE} from '../sandsea/terrain.js?v=half-mirrors-1';
 import {FJORD_SCENE} from '../fjord/terrain.js?v=northern-sea-row-2';
 import {PENINSULA_SCENE} from '../peninsula/terrain.js?v=unified-effort-bridge-1';
-import {NORTHSEA_SCENE} from '../northsea/terrain.js?v=single-painted-world-1';
+import {NORTHSEA_SCENE} from '../northsea/terrain.js?v=title-north-books-1';
 import {WISDOM_OCCLUDERS,occluderClipPath as wisdomClip} from '../wisdom/occlusion.js?v=continuous-world-1';
 import {BAMBOO_OCCLUDERS,occluderClipPath as bambooClip} from '../bamboo/occlusion.js?v=peninsula-journey-1';
 import {EFFORT_OCCLUDERS,occluderClipPath as effortClip} from '../effort/occlusion.js?v=peninsula-journey-1';
@@ -98,7 +98,6 @@ export async function mountContinuousArtwork({worldHost,overviewHost,terrain}={}
   // The new complete timber landing and peninsula headland overlap on open
   // planks. The former sea-coloured masked bridge is no longer composited.
   patches.push(await mountScenery({host:root,paintings:scenery.filter(p=>p.spec.afterTimber&&!p.spec.peakGroup)}));
-  for(const peak of NORTHSEA_DISPLAY_PEAKS){const p=sourceToAtlas('northsea',{x:peak.x*1.25,y:peak.y*1.25}),label=doc.createElement('span');label.className='continuous-peak-name';label.textContent=peak.label;label.dataset.sourceLandmark=peak.id;Object.assign(label.style,{position:'absolute',left:p.x+'px',top:p.y+'px',fontSize:map?'86px':'15px',transform:'translate(-50%,-50%)',color:'#284459',textShadow:'0 1px 3px #fff',whiteSpace:'nowrap',fontWeight:'700'});root.append(label);}
   if(map){
    for(const id of ['fjord','sandsea','effort','bamboo','wisdom','peninsula','northsea']){
     const own=L.pieces.filter(p=>p.regionId===id),x=own.reduce((s,p)=>s+p.atlasRect.left+p.atlasRect.width/2,0)/own.length,y=id==='northsea'?320:id==='peninsula'?5000:Math.min(...own.map(p=>p.atlasRect.top))+80;

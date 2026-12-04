@@ -1,14 +1,14 @@
-import {preparedEarthSource} from './earth-roads/paint.js?v=single-painted-world-1';
-import {EARTH_ROAD_ASSETS,retainRoadForeground} from './earth-roads/material.js?v=single-painted-world-1';
+import {preparedEarthSource} from './earth-roads/paint.js?v=title-north-books-1';
+import {EARTH_ROAD_ASSETS,retainRoadForeground} from './earth-roads/material.js?v=title-north-books-1';
 import * as THREE from 'three';
-import {initializeGameShell} from '../play/game-shell.js?v=single-painted-world-1';
-import {setMapMode} from '../play/map-mode.js?v=single-painted-world-1';
-import {journeyFor,MAINLINE_URL,store} from '../game3D/journey.js?v=single-painted-world-1';
+import {initializeGameShell} from '../play/game-shell.js?v=title-north-books-1';
+import {setMapMode} from '../play/map-mode.js?v=title-north-books-1';
+import {journeyFor,MAINLINE_URL,store} from '../game3D/journey.js?v=title-north-books-1';
 import {createJoystick} from '../game3D/joystick.js?v=joy-walk-world-1';
-import {createPaintedProjection,createPaintedTraveller} from './painted-traveller.js?v=single-painted-world-1';
+import {createPaintedProjection,createPaintedTraveller} from './painted-traveller.js?v=title-north-books-1';
 import {TRAIN_SCENE_IDS} from '../play/opening/data.js?v=joy-walk-game-1';
 import {storyStore} from '../play/story/store.js?v=joy-walk-game-1';
-import {getLiveWorldProgress} from './world/progression.js?v=single-painted-world-1';
+import {getLiveWorldProgress} from './world/progression.js?v=title-north-books-1';
 import {createWisdomNavigation} from './wisdom/navigation.js?v=wisdom-traversal-2';
 import {createWaterShimmer} from './water-shimmer.js?v=continuous-world-1';
 import {createAmbientDrift} from './ambient-drift.js?v=peninsula-journey-1';
@@ -45,6 +45,7 @@ const isRegionalExit=id=>portals.some(p=>p.id===id&&(!p.kind||p.kind==='voyage')
 const finitePoint=p=>Number.isFinite(p?.x)&&Number.isFinite(p?.z)&&Number.isFinite(p?.y??p?.height);
 const entities=()=>[...WISDOM_LANDMARKS,...portals];
 const displayLabel=m=>(m.kind==='service'||m.kind==='ferry')?m.label:isPortal(m.id)?(m.available===false?'通往'+m.label+'（道路預留）':'前往'+m.label):m.label;
+const revealedLabel=(m,access)=>access.revealed||m.alwaysNamed===true?displayLabel(m):'尚未揭曉';
 function updatePortals(){portals=(typeof config.portals==='function'?config.portals(context()):config.portals||[]).map(p=>({...p}));}
 function regionAccess(id){
  if(!accessCache.has(id)){
@@ -72,7 +73,7 @@ const joystick=createJoystick({host:$('#wisdom-stick'),enabled:()=>ready&&!dispo
 function stop(){keys.clear();joystick.stop();moving=false;cancelAuto();}
 function savePosition(){if(!ready||navigating)return;try{const safe=ferry?.active?ferry.boardingCheckpoint:position;if(!safe)return;const yaw=traveller?.inspect().yaw;localStorage.setItem(POSITION_KEY,JSON.stringify({version:1,x:safe.x,z:safe.z,selected,...(POSITION_LAYOUT?{layoutVersion:POSITION_LAYOUT}:{}),...(Number.isFinite(yaw)?{yaw}:{} )}));}catch{}}
 function handoff(href){savePosition();navigating=true;ready=false;stop();stage.inert=true;if(overview.open)overview.close();overview.inert=true;shell?.setVisible(false);window.SutraZenGameMusic?.prepareNavigation?.();location.replace(href);}
-function delegateRequired(){const saved=store.get();if(!saved.completed.length&&!Number.isInteger(saved.positions?.['four-truths'])&&!TRAIN_SCENE_IDS.every(id=>storyStore.hasSeen(id))){handoff('/play/journey/?v=single-painted-world-1'+(TRAIN_SCENE_IDS.some(id=>storyStore.hasSeen(id))?'#opening':''));return true;}if(progress.requiredEvent){handoff(MAINLINE_URL);return true;}return false;}
+function delegateRequired(){const saved=store.get();if(!saved.completed.length&&!Number.isInteger(saved.positions?.['four-truths'])&&!TRAIN_SCENE_IDS.every(id=>storyStore.hasSeen(id))){handoff('/play/journey/?v=title-north-books-1'+(TRAIN_SCENE_IDS.some(id=>storyStore.hasSeen(id))?'#opening':''));return true;}if(progress.requiredEvent){handoff(MAINLINE_URL);return true;}return false;}
 function refresh(){if(disposed||navigating)return;stop();progress=getLiveWorldProgress();observedProgressSignature=progressSignature(progress);accessCache.clear();if(delegateRequired())return;updatePortals();if(!isPortal(selected)&&!logicalAccess(selected).canEnter)selected=config.selectEntry(progress)||WISDOM_LANDMARKS[0].id;if(ready&&!ferry?.active&&!terrain.isWalkable(position.x,position.z,C.footRadius,{boatYaw:traveller?.getYaw?.()})){Object.assign(position,terrain.entry);traveller.reset(position);}if(ready){updatePlace();updateDecorations();updateView();updateAutoButton();}if(overview.open)renderOverview();}
 for(const name of ['sutrazen:collection-progress','sutrazen:journey-state'])window.addEventListener(name,refresh);
 window.addEventListener('pageshow',event=>{
@@ -138,7 +139,7 @@ function onExitApron(id){
  if(!exitRoadSurfaces.has(id)&&finitePoint(access?.point))exitRoadSurfaces.set(id,terrain.sample(access.point.x,access.point.z,{radius:C.footRadius}));
  return isOnRegionExitApron({position,access,exitSurface:exitRoadSurfaces.get(id),samplePosition:()=>terrain.sample(position.x,position.z,{radius:C.footRadius})});
 }
-function nearPoint(id){const a=regionAccess(id);if(entity(id)?.kind==='service'&&typeof a?.containsPosition==='function')return a.containsPosition(position);return (distanceTo(id)<2.0||onExitApron(id))&&Math.abs(position.y-pointFor(id).y)<.8;}
+function nearPoint(id){const a=regionAccess(id),m=entity(id);if((m?.kind==='service'||m?.enterOnLabelNear===true)&&typeof a?.containsPosition==='function')return Boolean(a.containsPosition(position));return (distanceTo(id)<2.0||onExitApron(id))&&Math.abs(position.y-pointFor(id).y)<.8;}
 function isNear(id){const a=regionAccess(id);if(isPortal(id))return Boolean(finitePoint(physicalPoint(id))&&logicalAccess(id).canEnter&&nearPoint(id));return Boolean(a&&a.unlocked===true&&logicalAccess(id).canEnter&&nearPoint(id));}
 function select(id){if(!entity(id))return;selected=id;updatePlace();updateDecorations();}
 function updatePlace(){
@@ -154,7 +155,7 @@ function updatePlace(){
  if(available){const actionLabel=isPortal(selected)?enter.textContent:enter.textContent+'：'+m.label;enter.setAttribute('aria-label',actionLabel);enter.setAttribute('title',actionLabel);}
  if(visibilityChanged)updateView();
 }
-function updateDecorations(){for(const m of entities()){const p=labelPoint(m.id),a=logicalAccess(m.id),b=labels.get(m.id);if(!b)continue;b.style.left=p.x+'px';b.style.top=p.y+'px';b.className='wisdom-label'+(isPortal(m.id)?' wayfinding':'')+(m.kind==='service'?' service':'')+(a.canEnter?'':' locked')+(accessIdFor(m.id)===progress.currentLandmarkId?' current':'');b.textContent=a.revealed?displayLabel(m):'尚未揭曉';}for(const d of decorations)d.element.hidden=typeof d.visible==='function'?!d.visible(progress):false;placeLabels();}
+function updateDecorations(){for(const m of entities()){const p=labelPoint(m.id),a=logicalAccess(m.id),b=labels.get(m.id);if(!b)continue;b.style.left=p.x+'px';b.style.top=p.y+'px';b.className='wisdom-label'+(isPortal(m.id)?' wayfinding':'')+(m.kind==='service'?' service':'')+(a.canEnter?'':' locked')+(accessIdFor(m.id)===progress.currentLandmarkId?' current':'');b.textContent=revealedLabel(m,a);}for(const d of decorations)d.element.hidden=typeof d.visible==='function'?!d.visible(progress):false;placeLabels();}
 function toast(message){$('#wisdom-status').textContent=message;$('#wisdom-status').hidden=false;toastUntil=performance.now()+3000;}
 function startFerry(id,afterDestination=null){
  if(!ferry||ferry.active||!ready||disposed||navigating||modalOpen())return false;
@@ -232,10 +233,10 @@ async function startAutoNext(){
  }catch(error){if(token!==autoToken||disposed||navigating)return;console.error(error);cancelAuto();toast('暫時找不到通路，請拖曳圓盤接手。');}
 }
 $('#wisdom-auto').addEventListener('click',startAutoNext);
-$('#wisdom-enter').addEventListener('click',async()=>{
- if(!ready||navigating)return;progress=getLiveWorldProgress();accessCache.clear();updatePortals();
- if(delegateRequired()||!isNear(selected)||!logicalAccess(selected).canEnter)return;
- stop();savePosition();const m=entity(selected);
+async function enterSelected(id=selected){
+ if(!ready||disposed||navigating||modalOpen())return;progress=getLiveWorldProgress();accessCache.clear();updatePortals();
+ if(delegateRequired()||!entity(id)||!isNear(id)||!logicalAccess(id).canEnter)return;
+ selected=id;stop();savePosition();const m=entity(id);
  if(m.kind==='ferry'){
   if(config.chooseFerryDestination){
    const signature=progressSignature(progress);let choice;
@@ -253,17 +254,18 @@ $('#wisdom-enter').addEventListener('click',async()=>{
   }
   startFerry(m.id);return;
  }
- if(isPortal(selected)){if(m.kind==='service')config.onRegionVisit?.(progress);handoff(m.href);return;}
+ if(isPortal(id)){if(m.kind==='service')config.onRegionVisit?.(progress);handoff(m.href);return;}
  window.SutraZenGameMusic?.prepareNavigation?.();location.assign(journeyFor(m.bookId).href);
-});
+}
+$('#wisdom-enter').addEventListener('click',()=>enterSelected());
 function openOverview(){if(!ready||disposed||navigating)return;afterOverviewClose=null;stop();mapSelected=selected;renderOverview();overview.showModal();overview.scrollTop=0;updatePlace();}
 function renderOverview(){
  if(entity(mapSelected)?.overviewHidden){const alias=WISDOM_LANDMARKS.find(m=>!m.overviewHidden&&m.sourceLandmarkId===mapSelected);if(alias)mapSelected=alias.id;}
  const marks=$('#map-marks'),choices=$('#map-destination');marks.replaceChildren();choices.replaceChildren();
- for(const m of entities().filter(m=>!m.overviewHidden)){const anchor=m.displayPixel||projection.project(pointFor(m.id)),p={x:anchor.x+(m.overviewDisplayOffset?.x||0),y:anchor.y+(m.overviewDisplayOffset?.y||0)},a=logicalAccess(m.id),b=document.createElement('button');b.type='button';b.className='map-mark';b.dataset.destination=m.id;b.textContent=a.revealed?displayLabel(m):'尚未揭曉';b.style.left=p.x/C.width*100+'%';b.style.top=p.y/C.height*100+'%';b.addEventListener('click',()=>{mapSelected=m.id;mapDetail();});marks.append(b);const opt=document.createElement('option');opt.value=m.id;opt.textContent=(a.revealed?displayLabel(m):'尚未揭曉')+(a.canEnter?'':'（尚未開放）');choices.append(opt);}
+ for(const m of entities().filter(m=>!m.overviewHidden)){const anchor=m.displayPixel||projection.project(pointFor(m.id)),p={x:anchor.x+(m.overviewDisplayOffset?.x||0),y:anchor.y+(m.overviewDisplayOffset?.y||0)},a=logicalAccess(m.id),b=document.createElement('button');b.type='button';b.className='map-mark';b.dataset.destination=m.id;b.textContent=revealedLabel(m,a);b.style.left=p.x/C.width*100+'%';b.style.top=p.y/C.height*100+'%';b.addEventListener('click',()=>{mapSelected=m.id;mapDetail();});marks.append(b);const opt=document.createElement('option');opt.value=m.id;opt.textContent=revealedLabel(m,a)+(a.canEnter?'':'（尚未開放）');choices.append(opt);}
  const p=projection.project(position);$('#map-you').style.left=p.x/C.width*100+'%';$('#map-you').style.top=p.y/C.height*100+'%';mapDetail();
 }
-function mapDetail(){const m=entity(mapSelected),a=logicalAccess(mapSelected);$('#map-destination').value=mapSelected;$('#map-place').textContent=a.revealed?displayLabel(m):'尚未揭曉的旅程';$('#map-copy').textContent=a.canEnter?(isPortal(mapSelected)?((m.kind==='service'||m.kind==='ferry')?(m.copy||'沿路走到入口。'):'沿路走到出口，再前往另一區。'):'標示位置後，沿著小徑走近這一站。'):lockedReason(mapSelected);$('#map-track').textContent=isPortal(mapSelected)?'沿路前往':'標示位置';$('#map-track').disabled=!a.canEnter||Boolean(ferry?.active);}
+function mapDetail(){const m=entity(mapSelected),a=logicalAccess(mapSelected);$('#map-destination').value=mapSelected;$('#map-place').textContent=a.revealed||m.alwaysNamed===true?displayLabel(m):'尚未揭曉的旅程';$('#map-copy').textContent=a.canEnter?(isPortal(mapSelected)?((m.kind==='service'||m.kind==='ferry')?(m.copy||'沿路走到入口。'):'沿路走到出口，再前往另一區。'):'標示位置後，沿著小徑走近這一站。'):lockedReason(mapSelected);$('#map-track').textContent=isPortal(mapSelected)?'沿路前往':'標示位置';$('#map-track').disabled=!a.canEnter||Boolean(ferry?.active);}
 $('#map-destination').addEventListener('change',e=>{mapSelected=e.target.value;mapDetail();});$('#map-close').addEventListener('click',()=>overview.close());
 $('#map-track').addEventListener('click',()=>{if(ferry?.active||!logicalAccess(mapSelected).canEnter)return;const id=mapSelected;select(id);if(isPortal(id)){const destination={type:entity(id).kind==='ferry'?'ferry':'portal',id,href:entity(id).href};afterOverviewClose=()=>beginAuto(destination);}overview.close();if(!isPortal(id))toast('已標示：'+entity(selected).label);});
 overview.addEventListener('close',()=>{stop();updatePlace();stage.focus({preventScroll:true});const follow=afterOverviewClose;afterOverviewClose=null;const token=autoToken;if(follow)requestAnimationFrame(()=>{if(token===autoToken&&ready&&!disposed&&!navigating)follow();});});
@@ -301,7 +303,7 @@ async function start(){
   decorations.push({...d,element:e,depth:foot.z*projection.cos+foot.y*projection.sin});
  }
  for(const o of (config.occluders||[]).filter(o=>o.enabled!==false&&retainRoadForeground(config.regionId,o))){const e=document.createElement('div');e.className='wisdom-occluder';e.dataset.occluder=o.id;e.style.clipPath=config.occluderClipPath(o);if(regionArtURL)e.style.backgroundImage='url("'+(config.regionId==='sandsea'&&(o.artOffset||o.artSize)?new URL('./sandsea/assets/sand-sea-region.png',import.meta.url).href:regionArtURL)+'")';if(o.opacity!==undefined)e.style.opacity=String(o.opacity);if(o.artSize&&['width','height'].every(k=>Number.isFinite(o.artSize[k])&&o.artSize[k]>0))e.style.backgroundSize=o.artSize.width+'px '+o.artSize.height+'px';if(o.artOffset&&['x','y'].every(k=>Number.isFinite(o.artOffset[k])))e.style.backgroundPosition=o.artOffset.x+'px '+o.artOffset.y+'px';$('#wisdom-foreground').append(e);occluders.push({...o,element:e});}
- for(const m of entities().filter(m=>!m.manualHidden)){const b=document.createElement('button');b.type='button';b.className='wisdom-label';b.addEventListener('click',()=>{stop();select(m.id);});$('#wisdom-labels').append(b);labels.set(m.id,b);}
+ for(const m of entities().filter(m=>!m.manualHidden)){const b=document.createElement('button');b.type='button';b.className='wisdom-label';b.dataset.landmark=m.id;b.addEventListener('click',()=>{stop();select(m.id);if(m.enterOnLabelNear===true){if(isNear(m.id))void enterSelected(m.id);else if(!logicalAccess(m.id).canEnter)toast(lockedReason(m.id));}});$('#wisdom-labels').append(b);labels.set(m.id,b);}
  traveller=(config.createTraveller||createPaintedTraveller)(THREE,{host:actor,projection,heightAt:(x,z)=>terrain.heightAt(x,z)??position.y,initialPosition:position,initialYaw,phone:innerWidth<650,maxPixelRatio:2},{terrain,scene:C});traveller.element.addEventListener('webglcontextlost',e=>{e.preventDefault();if(!disposed)fail('小貓暫時無法顯示，請重新載入。');});
  view.scale=defaultScale();updateView();updatePlace();updateDecorations();placeActor();placeLabels();const now=performance.now();traveller.update({position,distance:0,moving:false,dt:0,now,displayScale:view.scale});traveller.render(now);ready=true;updateAutoButton();loading.hidden=true;document.body.dataset[config.stateAttribute]='ready';
  if(positionLayoutChanged)savePosition();
@@ -343,7 +345,7 @@ async function start(){
  frame=requestAnimationFrame(tick);
  if(autoOnReady){const token=autoToken;requestAnimationFrame(()=>{if(token===autoToken&&ready&&!disposed&&!navigating){progress=getLiveWorldProgress();if(!delegateRequired())startAutoNext();}});}
 }
-function fail(message){disposed=true;ready=false;stop();waterEffects?.destroy();ambientEffects?.destroy();ferry?.dispose();artwork?.dispose?.();cancelAnimationFrame(frame);loading.hidden=false;loading.replaceChildren();const h=document.createElement('h2');h.textContent=message;const retry=document.createElement('button');retry.type='button';retry.textContent='重新載入';retry.addEventListener('click',()=>location.reload());const back=document.createElement('a');back.href='/play/visual-v2/shelf.html?v=single-painted-world-1#shelf';back.textContent='前往繪本書架';loading.append(h,retry,back);document.body.dataset[config.stateAttribute]='unavailable';try{traveller?.dispose();}catch(error){console.error(error);}}
+function fail(message){disposed=true;ready=false;stop();waterEffects?.destroy();ambientEffects?.destroy();ferry?.dispose();artwork?.dispose?.();cancelAnimationFrame(frame);loading.hidden=false;loading.replaceChildren();const h=document.createElement('h2');h.textContent=message;const retry=document.createElement('button');retry.type='button';retry.textContent='重新載入';retry.addEventListener('click',()=>location.reload());const back=document.createElement('a');back.href='/play/visual-v2/shelf.html?v=title-north-books-1#shelf';back.textContent='前往繪本書架';loading.append(h,retry,back);document.body.dataset[config.stateAttribute]='unavailable';try{traveller?.dispose();}catch(error){console.error(error);}}
 start().catch(error=>{console.error(error);fail(config.title+'暫時無法載入，請重新載入。');});
 
 return Object.freeze({openOverview});

@@ -5,11 +5,11 @@ import {EFFORT_LANDMARKS, EFFORT_BOOK_IDS} from './effort/routes.js?v=peninsula-
 import {SANDSEA_LANDMARKS, SANDSEA_BOOK_IDS} from './sandsea/routes.js?v=peninsula-journey-1';
 import {FJORD_LANDMARKS, FJORD_BOOK_IDS} from './fjord/routes.js?v=peninsula-journey-1';
 
-import {createRegionFastTravel} from './region-fast-travel.js?v=single-painted-world-1';
+import {createRegionFastTravel} from './region-fast-travel.js?v=title-north-books-1';
 import {PENINSULA_LANDMARKS} from './peninsula/routes.js?v=peninsula-journey-1';
 import {NORTHSEA_LANDMARKS,NORTHSEA_BOOK_IDS} from './northsea/routes.js?v=northern-sea-row-2';
 
-export const REGION_WORLD_URL = new URL('./continuous/?v=single-painted-world-1', import.meta.url).href;
+export const REGION_WORLD_URL = new URL('./continuous/?v=title-north-books-1', import.meta.url).href;
 export const REGION_VISIT_KEY = 'sutrazen.play.painted-region.v1';
 const definitions = Object.freeze({
   wisdom:Object.freeze({title:'智慧王都', landmarks:WISDOM_LANDMARKS, neighbours:['peninsula','bamboo']}),
@@ -89,7 +89,7 @@ export function regionPortals(id,terrain) {
   if (id === 'wisdom') portals.push({
     id:'city',kind:'service',label:'小貓的心靈城池',
     point:terrain.serviceAccess?.('city')?.point,
-    available:true,href:new URL('/play/city/?v=single-painted-world-1',import.meta.url).href,
+    available:true,href:new URL('/play/city/?v=title-north-books-1',import.meta.url).href,
     copy:'走進小貓的心靈城池，看看旅途帶來的變化。',
   });
   if (id === 'fjord') for(const [ferryId,label,actionLabel] of [

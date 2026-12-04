@@ -7,14 +7,14 @@ import {pendingStory} from '../play/story/pending.js?v=joy-walk-game-1';
 import {getRequiredStoryEvent} from '../play/story/flow.js?v=joy-walk-game-1';
 import {PRIMARY_BOOK_LANDMARK} from '../play/worldmap-v4/data.js?v=joy-walk-game-1';
 export {store};
-export const MAINLINE_URL='/play/journey/?v=single-painted-world-1&story=required&focus=current';
+export const MAINLINE_URL='/play/journey/?v=title-north-books-1&story=required&focus=current';
 const byId=new Map(CATALOG.map(book=>[book.id,book]));
 export function requiredJourneyEvent(){
  return getRequiredStoryEvent(store.get(),storyStore.get().seenSceneIds,pendingStory.get(),{includeEntry:false});
 }
 export function nextJourneyQuest(){
  const saved=store.get(),book=byId.get(currentGameBookId(saved.completed));
- if(!book)return {id:null,title:'旅程已完成',status:'到城池或書架，隨時複習一路所學。',label:'前往書架',href:'/play/visual-v2/shelf.html?v=single-painted-world-1#shelf'};
+ if(!book)return {id:null,title:'旅程已完成',status:'到城池或書架，隨時複習一路所學。',label:'前往書架',href:'/play/visual-v2/shelf.html?v=title-north-books-1#shelf'};
  const entry=journeyFor(book.id);
  return {id:PRIMARY_BOOK_LANDMARK[book.id],bookId:book.id,title:book.title,status:entry.access.hasBookmark?'接續閱讀這一站的繪本。':'走近光點，開始下一站的對話與繪本。',label:entry.access.hasBookmark?'接續這一站':'開始這一站',href:entry.href};
 }
@@ -24,7 +24,7 @@ export function journeyFor(bookId){
   if(access.canReview){
     const url=new URL(book.reader,new URL('../play/collection/catalog.js',import.meta.url));
     url.searchParams.set('collection','1');url.searchParams.set('collectionReview','1');
-    url.searchParams.set('collectionReturn','game');url.searchParams.set('collectionMapVersion','single-painted-world-1');url.searchParams.set('collectionStory','joy-walk-game-1');
+    url.searchParams.set('collectionReturn','game');url.searchParams.set('collectionMapVersion','title-north-books-1');url.searchParams.set('collectionStory','joy-walk-game-1');
     const at=access.resumePosition===book.totalSteps-1?0:(access.resumePosition??0);
     url.searchParams.set('collectionPage',String(at));
     return {access,label:'複習《'+book.title+'》',status:'這本已讀完，可以再次閱讀。',href:url.href};

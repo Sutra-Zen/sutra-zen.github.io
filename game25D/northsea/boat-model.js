@@ -1,15 +1,17 @@
 // A small solid wooden boat in the same world axes as the approved traveller.
 // The bow is +Z; rotation is a real Y rotation, never a mirrored picture.
-export const NORTHSEA_BOAT_HULL_SCALE=1/.48;
-export const NORTHSEA_BOAT_CLEARANCE_RADIUS=4.4;
+export const NORTHSEA_BOAT_HULL_SCALE=1;
+export const NORTHSEA_BOAT_PASSENGER_SCALE=.48;
+export const NORTHSEA_BOAT_CLEARANCE_RADIUS=2.2;
 // Conservative all-heading projection envelope in world units at the existing
-// 45-degree painted camera. Only the local hull is enlarged; root scale stays 1.
-export const NORTHSEA_BOAT_FOOTPRINT=Object.freeze({halfWidth:4.7,above:5.9,below:3.4});
+// 45-degree painted camera. The original small hull/passenger return unchanged;
+// the locomotion root stays at unit scale.
+export const NORTHSEA_BOAT_FOOTPRINT=Object.freeze({halfWidth:2.3,above:2.9,below:1.7});
 export function createNorthseaBoatModel(THREE,{kitten}={}){
  if(!THREE||!kitten?.clone)throw new TypeError('The North Sea boat needs Three.js and the approved kitten');
  const root=new THREE.Group();root.name='North Sea · simple turning wooden boat';
  const body=new THREE.Group();body.name='boat body and passenger';root.add(body);
- const hullGroup=new THREE.Group();hullGroup.name='full-size passenger wooden hull';hullGroup.scale.setScalar(NORTHSEA_BOAT_HULL_SCALE);hullGroup.position.y=.015-.045*NORTHSEA_BOAT_HULL_SCALE;body.add(hullGroup);
+ const hullGroup=new THREE.Group();hullGroup.name='original-size passenger wooden hull';hullGroup.scale.setScalar(NORTHSEA_BOAT_HULL_SCALE);hullGroup.position.y=0;body.add(hullGroup);
  const materials={
   wood:new THREE.MeshStandardMaterial({color:'#bc824e',roughness:.86,metalness:0}),
   inside:new THREE.MeshStandardMaterial({color:'#ddb179',roughness:.92,metalness:0}),
@@ -49,7 +51,7 @@ export function createNorthseaBoatModel(THREE,{kitten}={}){
  box('bow seat',[.70,.10,.31],[0,.55,1.17],materials.inside);
  for(const x of [-.22,0,.22])box('quiet deck plank seam',[.014,.012,2.38],[x,.31,-.05],materials.wood);
  const cushion=box('folded cream travel cloth',[.64,.11,.22],[0,.67,-1.21],materials.cream);cushion.rotation.y=-.08;
- const rider=kitten.clone(true);rider.name='approved dot-eyed kitten boat passenger';rider.position.set(0,.44*NORTHSEA_BOAT_HULL_SCALE+hullGroup.position.y,-.22*NORTHSEA_BOAT_HULL_SCALE);rider.rotation.set(0,0,0);rider.scale.setScalar(1);rider.visible=true;
+ const rider=kitten.clone(true);rider.name='approved dot-eyed kitten boat passenger';rider.position.set(0,.44,-.22);rider.rotation.set(0,0,0);rider.scale.setScalar(NORTHSEA_BOAT_PASSENGER_SCALE);rider.visible=true;
  const oldContact=rider.getObjectByName('running-kitten-contact-shadow');if(oldContact)oldContact.visible=false;
  body.add(rider);
  // The user prefers a clean silhouette: no trailing wake lines or water geometry.
@@ -80,7 +82,7 @@ export function createNorthseaBoatModel(THREE,{kitten}={}){
  }
  function inspect(){
   root.updateWorldMatrix(true,true);const forward=new THREE.Vector3(0,0,1).applyQuaternion(root.quaternion);
-  return{kind:'solid Three.js wooden boat',bowAxis:'+Z',yaw:root.rotation.y,forward:forward.toArray(),position:root.position.toArray(),moving,reducedMotion,bob:body.position.y,roll:body.rotation.z,pitch:body.rotation.x,passenger:{approvedKittenClone:true,scale:1,relativeToWalkingKitten:1,sharedGeometryAndMaterials:true},hullScale:NORTHSEA_BOAT_HULL_SCALE,hullSize:hullSize.toArray(),hullClearanceRadius:NORTHSEA_BOAT_CLEARANCE_RADIUS,projectionFootprint:projectionFootprint(),allHeadingFootprint:NORTHSEA_BOAT_FOOTPRINT,localBounds:{min:bounds.min.toArray(),max:bounds.max.toArray()},bodySize:bodySize.toArray(),sprite:false,negativeScale:false,wake:false};
+  return{kind:'solid Three.js wooden boat',bowAxis:'+Z',yaw:root.rotation.y,forward:forward.toArray(),position:root.position.toArray(),moving,reducedMotion,bob:body.position.y,roll:body.rotation.z,pitch:body.rotation.x,passenger:{approvedKittenClone:true,scale:NORTHSEA_BOAT_PASSENGER_SCALE,relativeToWalkingKitten:NORTHSEA_BOAT_PASSENGER_SCALE,sharedGeometryAndMaterials:true},hullScale:NORTHSEA_BOAT_HULL_SCALE,hullSize:hullSize.toArray(),hullClearanceRadius:NORTHSEA_BOAT_CLEARANCE_RADIUS,projectionFootprint:projectionFootprint(),allHeadingFootprint:NORTHSEA_BOAT_FOOTPRINT,localBounds:{min:bounds.min.toArray(),max:bounds.max.toArray()},bodySize:bodySize.toArray(),sprite:false,negativeScale:false,wake:false};
  }
  return{root,body,rider,update,inspect};
 }
