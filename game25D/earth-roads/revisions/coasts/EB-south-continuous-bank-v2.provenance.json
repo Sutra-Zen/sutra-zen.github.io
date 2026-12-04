@@ -1,0 +1,42 @@
+{
+  "generator": "OpenAI image_gen.imagegen",
+  "original_generated_png": "/workspace/generated_images/exec-2fb3b4de-bcd7-42fb-9f0b-55857c6e7b58.png",
+  "candidate": "/workspace/artifacts/walkable-world/EB-south-owner/EB-south-continuous-bank-v2.png",
+  "nativeSize": [
+    1173,
+    1341
+  ],
+  "mode": "RGB",
+  "bytes": 2618878,
+  "sha256": "57ed157b19ad71c716870c58fecd67d17d112a6cdd82b54e302dc37ffa2efc73",
+  "logicalFrame": [
+    6890,
+    3300,
+    700,
+    800
+  ],
+  "processing": "Exact original generator native PNG copied byte-for-byte. No resizing, crop, RGB edit or upscaling. Artifact only; whole native registered to new logical frame, not a small patch cropped from a broad low-density output.",
+  "promptFile": "/workspace/artifacts/walkable-world/EB-south-owner/EB-south-continuous-bank-v2.prompt.txt",
+  "promptSHA256": "5cb168faff03144faea1fd6c4eff794d117ec4d2dd79d43f91208ef6c500b1d2",
+  "references": [
+    {
+      "role": "primary complete new native-density frame omitting oldjoin",
+      "path": "/workspace/artifacts/walkable-world/EB-south-owner/EB-south-new-master-primary-native.png",
+      "nativeSize": [
+        1173,
+        1341
+      ],
+      "sha256": "0bcdb0dcf1948f29a15b561913533acc6294117cd50b867e59f7f05a9811e609"
+    },
+    {
+      "role": "secondary surrounding world context only",
+      "path": "/workspace/artifacts/walkable-world/EB-south-owner/EB-south-new-master-surrounding-context.png",
+      "nativeSize": [
+        1575,
+        1643
+      ],
+      "sha256": "9ffa777d39ee7609a42c58104e5b0a68ac12d8f2c6971dc3f30cb86c7835cf3d"
+    }
+  ],
+  "previousOldNativeEnvelopeV1": "Rejected as two visible mismatched stickers; source/layout evidence and failed context retained."
+}

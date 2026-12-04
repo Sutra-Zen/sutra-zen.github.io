@@ -1,0 +1,81 @@
+{
+  "id": "BW-north-wide-master-v3",
+  "selected": false,
+  "status": "UNACCEPTED complete native master; root full-object/source-frame review pending",
+  "tool": "image_gen.imagegen",
+  "generatedOriginal": "/workspace/generated_images/exec-13ac9953-f918-4341-9bf9-70ae03db567a.png",
+  "generatedOriginalSHA256": "671c2b69844b65e69356db77c4d07cf7006c63ea82e5ea1818c3705f5c9cb188",
+  "copy": "/workspace/artifacts/walkable-world/late-coast-audit/BW-north-wide-master-v3.png",
+  "copySHA256": "671c2b69844b65e69356db77c4d07cf7006c63ea82e5ea1818c3705f5c9cb188",
+  "nativeSize": [
+    1233,
+    1276
+  ],
+  "worldFrame": [
+    8680,
+    1720,
+    1450,
+    1500
+  ],
+  "nativeDensity": [
+    0.8503448275862069,
+    0.8506666666666667
+  ],
+  "promptPath": "/workspace/artifacts/walkable-world/late-coast-audit/BW-north-wide-master-v3.prompt.txt",
+  "promptSHA256": "d21c95bdd02592f8495db413e6a9d219ee422abb5731edfe31139126187db0a1",
+  "references": [
+    {
+      "path": "/workspace/artifacts/walkable-world/late-coast-audit/BW-north-wide-master-v3-target.png",
+      "nativeSize": [
+        1233,
+        1275
+      ],
+      "sha256": "5f6950afdf4150ca580fd150a6116d00e6c665278bed0c3ea481f51f5490f4bf"
+    },
+    {
+      "path": "/workspace/artifacts/walkable-world/late-coast-audit/BW-north-wide-master-v3-current.png",
+      "nativeSize": [
+        1233,
+        1275
+      ],
+      "sha256": "f5e01b1e82c5eb1901084b3f66e7b45ec8bf8059ecf501e95f1ffe567e1c4d9f"
+    },
+    {
+      "path": "/workspace/artifacts/walkable-world/late-coast-audit/BW-north-wide-master-v3-context.png",
+      "nativeSize": [
+        1200,
+        1232
+      ],
+      "sha256": "126f2d6147247ac1cfaaf6ad0326e5f25bf385389b46dba2c16fc8592d82703a"
+    }
+  ],
+  "processing": "Exact complete generated PNG copied byte-for-byte. No RGB/alpha editing, resize, crop, sharpening or app integration. Full new native painting registers to the explicit full worldFrame; no enlarged tiny context crop.",
+  "targetRecipe": {
+    "frame": [
+      8680,
+      1720,
+      1450,
+      1500
+    ],
+    "nativeTarget": [
+      1233,
+      1275
+    ],
+    "nativeDensity": [
+      0.8503448275862069,
+      0.85
+    ],
+    "primary": "/workspace/artifacts/walkable-world/late-coast-audit/BW-north-wide-master-v3-target.png",
+    "current": "/workspace/artifacts/walkable-world/late-coast-audit/BW-north-wide-master-v3-current.png",
+    "context": "/workspace/artifacts/walkable-world/late-coast-audit/BW-north-wide-master-v3-context.png",
+    "contextFrame": [
+      8480,
+      1520,
+      1850,
+      1900
+    ],
+    "retainBridgePriority": "V3 whole woodway and afterTimber context remain source owners. New master owner excludes x>=9640,y>=2440 unless root whole-object base review explicitly revises.",
+    "status": "Only direct native source-frame references, not app changes or a candidate painting."
+  },
+  "limits": "New complete artwork is not pixel-identical to old sources. Root must inspect whole-object boundaries/road+bank alignment and ownership; no browser or integration acceptance."
+}

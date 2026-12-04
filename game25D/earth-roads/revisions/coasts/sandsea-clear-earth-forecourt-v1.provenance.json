@@ -1,0 +1,44 @@
+{
+  "id": "sandsea-clear-earth-forecourt",
+  "dateUTC": "2026-12-04T14:43:36.534263+00:00",
+  "generator": "OpenAI image_gen.imagegen",
+  "transparent_background": false,
+  "source": {
+    "path": "/workspace/sutrazen-map/game25D/earth-roads/revisions/coasts/sandsea-clear-earth-forecourt-v1.png",
+    "nativeSize": [
+      1672,
+      941
+    ],
+    "bytes": 3244219,
+    "sha256": "08ab6d20b4c04279909f89b703f8e6e7427698c943596e7d7abc588344317829"
+  },
+  "originalGeneratedPNG": "/workspace/generated_images/exec-4bfeef5f-cc1c-4bbe-91cb-66b0a94a5cab.png",
+  "reference": {
+    "path": "/workspace/sutrazen-map/game25D/earth-roads/assets/sandsea-earth-roads.png",
+    "nativeSize": [
+      1672,
+      941
+    ],
+    "bytes": 3313969,
+    "sha256": "e14d9a105da78509a1023bb2fce854b8df27cc49adf2a75b365d79f1630675d7"
+  },
+  "promptFile": "/workspace/sutrazen-map/game25D/earth-roads/revisions/coasts/sandsea-clear-earth-forecourt-v1.prompt.txt",
+  "promptSHA256": "9852eaa6f4c50e7855a6be7eb1906d5d168962e0f4d147b587ee88f05578bab1",
+  "processing": "Selected native PNG copied byte-for-byte. No crop, resampling, resizing, RGB edits, alpha edits or upscaling. Root owns explicit scene registration and offline composition.",
+  "resolutionClaim": "Actual native size only; not a 4K claim.",
+  "runtimeChanged": false,
+  "nativeInspection": {
+    "selectedPNGMatchesGeneratedBytes": true,
+    "candidateSizeEqualsReference": true,
+    "imageMode": "RGB",
+    "alphaExtrema": [
+      255,
+      255
+    ],
+    "viewedReferenceBeforeGeneration": true,
+    "viewedGeneratedOriginal": true,
+    "finding": "Clear golden earth forecourt continuously joins the main road; scattered grass and stones in the central mirror walking area are removed, with original oasis/water/palms/seats, far dunes and major edge rockbanks preserved.",
+    "runtimeChangedByThisAgent": false,
+    "limitation": "Native-source visual acceptance only. Final prepared masks, source ownership restoration, collision/full-foot clearance, safe shore/boat docking and actor occlusion are parent integration/QA scope."
+  }
+}

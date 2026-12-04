@@ -1,0 +1,146 @@
+{
+  "id": "SE-south-wide-master-v3",
+  "selected": false,
+  "status": "UNACCEPTED complete native master; root full-object/source-frame review pending",
+  "tool": "image_gen.imagegen",
+  "generatedOriginal": "/workspace/generated_images/exec-37b4b385-4c47-47a5-9791-3ea60c5b82a8.png",
+  "generatedOriginalSHA256": "1864f643a8a7ca878bf0a47d833afa191b097a189beeda56719fb7fa8b06de89",
+  "copy": "/workspace/artifacts/walkable-world/late-coast-audit/SE-south-wide-master-v3.png",
+  "copySHA256": "1864f643a8a7ca878bf0a47d833afa191b097a189beeda56719fb7fa8b06de89",
+  "nativeSize": [
+    1434,
+    1097
+  ],
+  "worldFrame": [
+    3600,
+    2800,
+    1700,
+    1300
+  ],
+  "nativeDensity": [
+    0.8435294117647059,
+    0.8438461538461538
+  ],
+  "promptPath": "/workspace/artifacts/walkable-world/late-coast-audit/SE-south-wide-master-v3.prompt.txt",
+  "promptSHA256": "a1110eca64c5ca2435ecb542c86f86f0a8f2e059bbee53d0c30f2324554d5685",
+  "references": [
+    {
+      "path": "/workspace/artifacts/walkable-world/late-coast-audit/SE-south-wide-master-v3-target.png",
+      "nativeSize": [
+        1434,
+        1097
+      ],
+      "sha256": "7ec44b15318933450b50a6db1e4e53f3bebaf86ad4174e74c74df644b79f8c66"
+    },
+    {
+      "path": "/workspace/artifacts/walkable-world/late-coast-audit/SE-south-wide-master-v3-current.png",
+      "nativeSize": [
+        1434,
+        1097
+      ],
+      "sha256": "abff54e9febfb77651c24a630ca0bc5c263a71d1743f69d369d7d79267659ca4"
+    },
+    {
+      "path": "/workspace/artifacts/walkable-world/late-coast-audit/SE-south-wide-master-v3-context.png",
+      "nativeSize": [
+        1540,
+        1155
+      ],
+      "sha256": "6baa4adc2019fc25f415c8f3f8cee7d719b7d35d3e91a3a3af4e8dff4a0dd37d"
+    }
+  ],
+  "processing": "Exact complete generated PNG copied byte-for-byte. No RGB/alpha editing, resize, crop, sharpening or app integration. Full new native painting registers to the explicit full worldFrame; no enlarged tiny context crop.",
+  "targetRecipe": {
+    "frame": [
+      3600,
+      2800,
+      1700,
+      1300
+    ],
+    "nativeTarget": [
+      1434,
+      1097
+    ],
+    "nativeDensity": [
+      0.8435294117647059,
+      0.8438461538461538
+    ],
+    "primary": "/workspace/artifacts/walkable-world/late-coast-audit/SE-south-wide-master-v3-target.png",
+    "current": "/workspace/artifacts/walkable-world/late-coast-audit/SE-south-wide-master-v3-current.png",
+    "context": "/workspace/artifacts/walkable-world/late-coast-audit/SE-south-wide-master-v3-context.png",
+    "contextFrame": [
+      3350,
+      2650,
+      2200,
+      1650
+    ],
+    "retiredCoastSInlandWorld": [
+      [
+        4615,
+        2938
+      ],
+      [
+        4778,
+        2938
+      ],
+      [
+        4778,
+        3320
+      ],
+      [
+        4730,
+        3310
+      ],
+      [
+        4700,
+        3295
+      ],
+      [
+        4650,
+        3275
+      ],
+      [
+        4610,
+        3255
+      ],
+      [
+        4580,
+        3230
+      ],
+      [
+        4575,
+        3215
+      ],
+      [
+        4590,
+        3190
+      ],
+      [
+        4620,
+        3165
+      ],
+      [
+        4640,
+        3130
+      ],
+      [
+        4650,
+        3090
+      ],
+      [
+        4638,
+        3050
+      ],
+      [
+        4615,
+        3020
+      ],
+      [
+        4610,
+        2980
+      ]
+    ],
+    "status": "Only reference composition, no app edits, no new painting or acceptance."
+  },
+  "limits": "New complete artwork is not pixel-identical to old sources. Root must inspect whole-object boundaries/road+bank alignment and ownership; no browser or integration acceptance."
+}

@@ -1,0 +1,284 @@
+{
+  "schema": "sutrazen-single-game-entry-component-2",
+  "baseline": "2a19c58fa5b417c476b507f00b8f707d4da2510d",
+  "componentPhase": "single-entry-final-cache-integration-2",
+  "cacheCohort": "single-painted-world-1",
+  "result": "pass",
+  "scope": "Current entry, original-story presentation, game-context navigation and actual retained2D/free3D startup; current continuous map art/terrain/release are separately validated by root. Component snapshot does not claim whole-app stability while terrain work continued.",
+  "historicalPhase1": {
+    "path": "docs/single-game-entry/validation-phase1.json",
+    "sha256": "7b9555785ff2119a30b38f5add9b1d3373ca4ee8bff8d2cff6bbd9ec29207373"
+  },
+  "archiveOriginalGameHTMLSHA256": "04a7a3613eeed6263c095bd7c09427996a9b7c7f64ca492f7525bf5f55171e91",
+  "archiveBuilderPolicy": "Frozen exact original HTML hash checked; normal build and --check do not overwrite game2D from mutable worldmap template.",
+  "ownedAndRoutingFilesSHA256": {
+    "game/index.html": "1f2d9fe5c9b1ae71c48a2f5557c2050c72464342b45c03c2a196b596933a5aa9",
+    "game2D/index.html": "04a7a3613eeed6263c095bd7c09427996a9b7c7f64ca492f7525bf5f55171e91",
+    "play/map-mode.js": "c07efd26ddcc44cc0879f6e8c8c6e2671c9736afe049136f5d69a5261524aed2",
+    "play/navigation.js": "23767f501a824cb7c6e4a4574d76506b1275da19f7102dcafcbea578428579ab",
+    "play/game-shell.js": "076b9bc6b3a51e4ca5c799545c98cf1a96ea21d6d866d5c4e47e69e5b1be4015",
+    "play/journey/index.html": "9d3c06670853ca3b3083784be54da6aa42bfef26e16a472591be4c6b62e7f88b",
+    "play/journey/entry.js": "121d1f8ad6d2674ec66d8c2b811224233824653c8cb2e60cb9d3c676e41547f5",
+    "play/journey/routing.js": "2fc9a06abe442274b2b20bd5fa882a9fd511f69643c5fc956cef3441f04c3111",
+    "play/journey/journey.js": "d59a5ea7ac3a2b193d597dc43d56b79854761f98fb15f12ef7eb6aa27b1bbc1f",
+    "play/journey/journey.css": "b344b7b3c8a5dd6adfdbd6dd180816dadc823ab855c8a15090862359a1085787",
+    "play/city/city.js": "59ac8d3269c930497a835fc5f652ce901c7afba60c6ef8d8b5ec6b175eabdd73",
+    "play/city/index.html": "db5bad16d10f615bb0273a9d503ab8e1589d3def3f42823dbc5caab7bb372756",
+    "play/visual-v2/shelf.js": "1a21049c81b10b6d67530049022e4ba876a12e4fd03d450653b9a8b8da774ce8",
+    "play/visual-v2/shelf.html": "aa5a231d3389be3c37ec1483508e6fdb301ec3c9c45211c33d4278a5c7677c61",
+    "play/collection/reader-bridge.js": "c6c82df1530bf9f38a1d03e719eaa12781b6ffc55e56e6bb13ace393440eccfa",
+    "game3D/journey.js": "97da8591d94950492660f82b49e9f93fa710f71d327937401c4e849c91b776bc",
+    "play/worldmap-v4/worldmap.js": "03c566759bdb38b450ffb047221da2fae2ad25da843faad675cfe402d5d17a5b",
+    "scripts/build-game-entry.py": "e600ad348a329846ad9986d6f78f5ed84d72597c88e23eb8d1cc630bdd29e7e8",
+    "scripts/check-single-game-entry.mjs": "7ee1010a5f6897c86225edc59f4bacbf8cceecc9a4601a998f1ebcd3c612209c",
+    "game3D/index.html": "94f50146eafabdf80b511699d825854d06134725a4f1c468f35d7a452b8d959d",
+    "game3D/art-study/index.html": "7d8b3a5a3d59a1b78dc0c7000804380cec7e075341f2485fac38c6b8c8b563ab",
+    "anapana/book/index.html": "639af5fab0a1830591d1358c87d37769f9c1da160d4bb0a474dcc396570e3b93",
+    "eightfold-path/book/index.html": "ec8338ca558bff7b918d8979cfdeab9a73c046e4a05ac856de58b7a138cdfa6d",
+    "five-aggregates/book/index.html": "208fe8acfe1eb67a22202002025948f47ad9a7d3ee5a5c9b5aca36a26019ea64",
+    "five-roots-powers/book/index.html": "472193e299c51e0ab21825aa66ccbdd15c0a377ec0d95eb9c102365a6a3fbbbd",
+    "four-fruits-ten-fetters/book/index.html": "02225eebb7b1a16b88713dc84ba59fbdb17693e522a670040c5b09eea16bcf9b",
+    "four-jhanas/book/index.html": "9995f6e8becb8d3370ac2a719b8dd8e716486d2e5cdd170ab2fc9fc4ffe48f68",
+    "four-purities-six-recollections/book/index.html": "3597f38b6ea8099ae1cf51b094173835f3644a388c990729023fd3c9a9a7f26c",
+    "four-truths/book/index.html": "39e07f85935f1326c56e560cf499ed6cb56824987a2234b3298597420542bd9b",
+    "iddhipada/book/index.html": "c7737de4479aa3a354b771d0046fec996b1028de9850e8f9f221300ec3d84452",
+    "mindfulness/book/index.html": "91c3eba9eb1e88b3255074421510c929549cec2dfb55bba45fc310af1531cf8f",
+    "right-effort/book/index.html": "a038f80cfcd4409197093645c6d8ce07d21dc5314a5912ad1f9e7b7a650f90d2",
+    "seven-factors/book/index.html": "885d8dd070b4d625fe7598c80936afd51f2100b8a851a8d20eea648e43ca8fd5",
+    "six-senses/book/index.html": "62023ff231094ea52879b4bc297d54c936cf10afc85523cb6315bd1b4685c2f7",
+    "twelve-links/book/index.html": "b0b125dbe9afa10c1dd00a549d6a3b402215ebb208e4b305f1a8ff2edaf0e392"
+  },
+  "CPU": {
+    "path": "/workspace/artifacts/sutrazen-single-entry/integration-cpu-final/report.json",
+    "sha256": "6b971c763e1d139250e79c9d2430c1c2c70426df21f0edfebe41aa041e1b245b",
+    "groups": 5,
+    "protectedComparisons": 254,
+    "baselineBytes": 117044942,
+    "byteIdenticalFiles": 240,
+    "readerCacheQueryExceptions": [
+      {
+        "file": "anapana/book/index.html",
+        "exception": "Exact bridge script query replacement only",
+        "beforeSHA256": "4bd0715ba8a6230d66c1e735bcb11ce182500726cc95717bae78da253dee9bd7",
+        "actualSHA256": "639af5fab0a1830591d1358c87d37769f9c1da160d4bb0a474dcc396570e3b93",
+        "normalizedSHA256": "4bd0715ba8a6230d66c1e735bcb11ce182500726cc95717bae78da253dee9bd7"
+      },
+      {
+        "file": "eightfold-path/book/index.html",
+        "exception": "Exact bridge script query replacement only",
+        "beforeSHA256": "7e4bb7f63a292c763829916006e1028585fbda32469ad71fc3cb30f9714f8022",
+        "actualSHA256": "ec8338ca558bff7b918d8979cfdeab9a73c046e4a05ac856de58b7a138cdfa6d",
+        "normalizedSHA256": "7e4bb7f63a292c763829916006e1028585fbda32469ad71fc3cb30f9714f8022"
+      },
+      {
+        "file": "five-aggregates/book/index.html",
+        "exception": "Exact bridge script query replacement only",
+        "beforeSHA256": "6032147ac2fbf6f14c2f20cfb10411d04ca4c6ac23ff47e54db467622a8f111d",
+        "actualSHA256": "208fe8acfe1eb67a22202002025948f47ad9a7d3ee5a5c9b5aca36a26019ea64",
+        "normalizedSHA256": "6032147ac2fbf6f14c2f20cfb10411d04ca4c6ac23ff47e54db467622a8f111d"
+      },
+      {
+        "file": "five-roots-powers/book/index.html",
+        "exception": "Exact bridge script query replacement only",
+        "beforeSHA256": "b687088cc2171b4ad940a818a9fbe254b1de22ebf1f1964dfd224413fd912f62",
+        "actualSHA256": "472193e299c51e0ab21825aa66ccbdd15c0a377ec0d95eb9c102365a6a3fbbbd",
+        "normalizedSHA256": "b687088cc2171b4ad940a818a9fbe254b1de22ebf1f1964dfd224413fd912f62"
+      },
+      {
+        "file": "four-fruits-ten-fetters/book/index.html",
+        "exception": "Exact bridge script query replacement only",
+        "beforeSHA256": "371cfda40ed4b2d275f2e76715165a02cbd965e016c7a79cc90c735fb218d98e",
+        "actualSHA256": "02225eebb7b1a16b88713dc84ba59fbdb17693e522a670040c5b09eea16bcf9b",
+        "normalizedSHA256": "371cfda40ed4b2d275f2e76715165a02cbd965e016c7a79cc90c735fb218d98e"
+      },
+      {
+        "file": "four-jhanas/book/index.html",
+        "exception": "Exact bridge script query replacement only",
+        "beforeSHA256": "b921d7ac9e8a9e049d2a2566ec6be69b1456fbdfaba6c3283f4a33ae9016df89",
+        "actualSHA256": "9995f6e8becb8d3370ac2a719b8dd8e716486d2e5cdd170ab2fc9fc4ffe48f68",
+        "normalizedSHA256": "b921d7ac9e8a9e049d2a2566ec6be69b1456fbdfaba6c3283f4a33ae9016df89"
+      },
+      {
+        "file": "four-purities-six-recollections/book/index.html",
+        "exception": "Exact bridge script query replacement only",
+        "beforeSHA256": "9b7e1a0e4567a7ddfd069d6d40ce31dcafd42232fe225ba722835776aa9a4f58",
+        "actualSHA256": "3597f38b6ea8099ae1cf51b094173835f3644a388c990729023fd3c9a9a7f26c",
+        "normalizedSHA256": "9b7e1a0e4567a7ddfd069d6d40ce31dcafd42232fe225ba722835776aa9a4f58"
+      },
+      {
+        "file": "four-truths/book/index.html",
+        "exception": "Exact bridge script query replacement only",
+        "beforeSHA256": "378d1dd1ae60ccdeb2ed18f5b6a8c6632d77b30510a85f0a23f2be497f45f0b0",
+        "actualSHA256": "39e07f85935f1326c56e560cf499ed6cb56824987a2234b3298597420542bd9b",
+        "normalizedSHA256": "378d1dd1ae60ccdeb2ed18f5b6a8c6632d77b30510a85f0a23f2be497f45f0b0"
+      },
+      {
+        "file": "iddhipada/book/index.html",
+        "exception": "Exact bridge script query replacement only",
+        "beforeSHA256": "218843a7e7469700c84c6970f9fc0345986c2950268fa953291b0c0841ab4128",
+        "actualSHA256": "c7737de4479aa3a354b771d0046fec996b1028de9850e8f9f221300ec3d84452",
+        "normalizedSHA256": "218843a7e7469700c84c6970f9fc0345986c2950268fa953291b0c0841ab4128"
+      },
+      {
+        "file": "mindfulness/book/index.html",
+        "exception": "Exact bridge script query replacement only",
+        "beforeSHA256": "abc9fa846077c6189fd0a1195adcc7669b1b3460e33a1e90c877c92facd429bb",
+        "actualSHA256": "91c3eba9eb1e88b3255074421510c929549cec2dfb55bba45fc310af1531cf8f",
+        "normalizedSHA256": "abc9fa846077c6189fd0a1195adcc7669b1b3460e33a1e90c877c92facd429bb"
+      },
+      {
+        "file": "right-effort/book/index.html",
+        "exception": "Exact bridge script query replacement only",
+        "beforeSHA256": "14ea992dd33369bdd78c181748c03c9162b16c6d0d2805c707cd8c90a1e05b08",
+        "actualSHA256": "a038f80cfcd4409197093645c6d8ce07d21dc5314a5912ad1f9e7b7a650f90d2",
+        "normalizedSHA256": "14ea992dd33369bdd78c181748c03c9162b16c6d0d2805c707cd8c90a1e05b08"
+      },
+      {
+        "file": "seven-factors/book/index.html",
+        "exception": "Exact bridge script query replacement only",
+        "beforeSHA256": "44515407d6437ce0fd8261e0124d5d7b7a5dc111aeba2b2cb3163e2fd8829ce8",
+        "actualSHA256": "885d8dd070b4d625fe7598c80936afd51f2100b8a851a8d20eea648e43ca8fd5",
+        "normalizedSHA256": "44515407d6437ce0fd8261e0124d5d7b7a5dc111aeba2b2cb3163e2fd8829ce8"
+      },
+      {
+        "file": "six-senses/book/index.html",
+        "exception": "Exact bridge script query replacement only",
+        "beforeSHA256": "ed8d4c916433bcd2d751c0c56268def84909cd3c13730eda1a85f3feb934bd6e",
+        "actualSHA256": "62023ff231094ea52879b4bc297d54c936cf10afc85523cb6315bd1b4685c2f7",
+        "normalizedSHA256": "ed8d4c916433bcd2d751c0c56268def84909cd3c13730eda1a85f3feb934bd6e"
+      },
+      {
+        "file": "twelve-links/book/index.html",
+        "exception": "Exact bridge script query replacement only",
+        "beforeSHA256": "64bd69134a5d8d1f8f724a55383483553e7c3e0485ede3c159150bf13c4fee4f",
+        "actualSHA256": "b0b125dbe9afa10c1dd00a549d6a3b402215ebb208e4b305f1a8ff2edaf0e392",
+        "normalizedSHA256": "64bd69134a5d8d1f8f724a55383483553e7c3e0485ede3c159150bf13c4fee4f"
+      }
+    ]
+  },
+  "moduleCohortAudit": {
+    "path": "/workspace/artifacts/sutrazen-single-entry/integration-audit/module-cohort.json",
+    "sha256": "189d6f13e585e34eb340729958a989078811385543b031bd39bb724cb659ed95",
+    "roots": 7,
+    "criticalSingletonPaths": 10,
+    "duplicates": 0,
+    "missing": [],
+    "scope": "Static literal JS dependency graph only; no browser/map rendering claim; computed imports excluded."
+  },
+  "storyBrowser": {
+    "path": "/workspace/artifacts/sutrazen-single-entry/browser-integration-final/report.json",
+    "sha256": "0748c46fa8310327b7a7d695fff9aceaf905336778fb17af6f576533e862698a",
+    "tests": 36,
+    "JavaScriptErrors": 0,
+    "HTTPFailures": 0,
+    "sourceStable": true,
+    "snapshotFileCount": 87,
+    "sourceScope": "All play/**/*.js, journey HTML/CSS, public/archived entry, shared journey helper, and14 original reader HTML; exact source hashes in raw report; game25D art/terrain excluded.",
+    "mapsIntercepted": true,
+    "physicalSafari": false,
+    "screenshots": [
+      {
+        "path": "/workspace/artifacts/sutrazen-single-entry/browser-integration-final/fresh-prologue.png",
+        "sha256": "e46e6d42a08e6e111322baba4cfbe8b4b0c0408b552846839ed06054e588e3f9"
+      },
+      {
+        "path": "/workspace/artifacts/sutrazen-single-entry/browser-integration-final/fresh-train.png",
+        "sha256": "e021003c0c2d910ff656e6bcb5a87c21286f4e5da4146583a2331a35400bb5d5"
+      },
+      {
+        "path": "/workspace/artifacts/sutrazen-single-entry/browser-integration-final/reward-four-truths.png",
+        "sha256": "15e9ca8d3ccb73ab559985e0f79b0bd046ed85014c8d6c94c1907f1cdcfa2f58"
+      },
+      {
+        "path": "/workspace/artifacts/sutrazen-single-entry/browser-integration-final/reward-right-effort.png",
+        "sha256": "1129096d87f1098ed6f3dcb963b74cd39c4f1e209242453efc114067666fbc30"
+      },
+      {
+        "path": "/workspace/artifacts/sutrazen-single-entry/browser-integration-final/masked-Mara.png",
+        "sha256": "39e8df7407b11665ea2499de69c79b164a1eca59c8b2100810d4ce338a63d24f"
+      },
+      {
+        "path": "/workspace/artifacts/sutrazen-single-entry/browser-integration-final/pending-reload.png",
+        "sha256": "2469f48bc6eda3bb83680e00f9dcc92324570d476e747b70784e63325b6edaea"
+      },
+      {
+        "path": "/workspace/artifacts/sutrazen-single-entry/browser-integration-final/ending-checkpoint.png",
+        "sha256": "82fa5c3f1fcd8279e2da8702cf3f8eb89f584e61baeeaf1ebcbdb979b8431777"
+      },
+      {
+        "path": "/workspace/artifacts/sutrazen-single-entry/browser-integration-final/ending-verse.png",
+        "sha256": "2ea0d10e41e27bcfb59167b6b130192a5e3f6084ecb48de2db42cfcf11313346"
+      },
+      {
+        "path": "/workspace/artifacts/sutrazen-single-entry/browser-integration-final/actual-reader-map-return.png",
+        "sha256": "817fdf1a102281e13dc4e5e9fad5f4f3855391f9b3f67328abb7101458ceb1d6"
+      },
+      {
+        "path": "/workspace/artifacts/sutrazen-single-entry/browser-integration-final/actual-reader-completion-notice.png",
+        "sha256": "15e9ca8d3ccb73ab559985e0f79b0bd046ed85014c8d6c94c1907f1cdcfa2f58"
+      },
+      {
+        "path": "/workspace/artifacts/sutrazen-single-entry/browser-integration-final/city-settings.png",
+        "sha256": "e88cd8b5fd7b3c7d22857aa5ac0b254c315c6216b53b6e5cb37323f22d9b750c"
+      },
+      {
+        "path": "/workspace/artifacts/sutrazen-single-entry/browser-integration-final/shelf-settings.png",
+        "sha256": "ffec71af017f3e3bbafdbc1396f4cc05f13f3697529ff82f983a7c9e22c6a0ca"
+      }
+    ]
+  },
+  "actualArchivesBrowser": {
+    "path": "/workspace/artifacts/sutrazen-single-entry/archive-browser-final/report.json",
+    "sha256": "a3e90bd0c436feb796a5c679028ee50a9beb943fe2415e78f79543d379189862",
+    "tests": 2,
+    "JavaScriptErrors": 0,
+    "HTTPFailures": 0,
+    "sourceStable": true,
+    "snapshotFileCount": 99,
+    "sourceScope": "play/**/*.js, game3D/**/*.js and entry/archive HTML; game25D current terrain/art excluded.",
+    "scope": "Actual retained2D and free3D documents, source JavaScript and visible map/canvas render; no navigation interception or mock map. Not physical Safari.",
+    "actual2DMapButtons": 32,
+    "actual3DCanvas": 1,
+    "actual3DOverviewClick": true,
+    "screenshots": [
+      {
+        "path": "/workspace/artifacts/sutrazen-single-entry/archive-browser-final/retained-2D-map.png",
+        "sha256": "695cf57d1a004b76410b3760eb301ea03715bfa52c0c100fabdd0df5c80b6ff2"
+      },
+      {
+        "path": "/workspace/artifacts/sutrazen-single-entry/archive-browser-final/retained-3D-map.png",
+        "sha256": "6a6b9e02458f6e08997ff8c3112748775d278f7e91d6f53ae59cbe1c7809896a"
+      },
+      {
+        "path": "/workspace/artifacts/sutrazen-single-entry/archive-browser-final/retained-3D-overview.png",
+        "sha256": "6b96e9175c9de9648c0f3fc3aba001b76657bb20dd90ce3ee92827f643550529"
+      }
+    ]
+  },
+  "visualScope": "Author personally opened current actual archive2D and3D images plus current fresh prologue/train, ending verse and portrait city settings. This is not independent all-world pixel acceptance.",
+  "failedHarnessHistory": [
+    {
+      "path": "/workspace/artifacts/sutrazen-single-entry/browser/report.json",
+      "sha256": "b1345b85da11a0a6311a8e15665a4f86ee0f3232f4c53fc3e79149297c9b6ce4",
+      "reason": "Playwright wait_for_function positional argument typo after fresh opening passed"
+    },
+    {
+      "path": "/workspace/artifacts/sutrazen-single-entry/browser-v2/report.json",
+      "sha256": "6af2b4d4d3a5651898091209a5921b3306e4cbf37ac74077f27d67d11fff52b4",
+      "reason": "Invalid final all-complete fixture activeBook:null, plus fixture wrongly expectedordinarymodule-notice forfinalMaraoutro"
+    },
+    {
+      "path": "/workspace/artifacts/sutrazen-single-entry/archive-port-3047-failure.json",
+      "sha256": "a4071abce70ca86bcabefffa10f9db31126b4bbcd9c8b9049765f5c5e4bd926b",
+      "reason": "Port3047 already occupied; no browser launched; rerun used OS-assigned loopback ephemeral port and did not stop unrelated listener."
+    }
+  ],
+  "limitations": [
+    "Current continuous WebGL map movement, art/terrain, physicalSafari and deployed exact release are root integration QA scope.",
+    "36 story/reader tests intercept continuous-map navigation; actual archive smoke has no interception or mock maps. These are separate claims.",
+    "240 protected files remain literal byte-identical;14readerHTML change exactly one approved bridge-query tag each. Normalizing only that exact replacement must match baseline full-file SHA256.",
+    "Original public readers and guides retain public practice-map navigation outside game collection context.",
+    "No service worker or offline precache exists; manifest installation alone does not predownload world assets.",
+    "Proof binds these component hashes only; later application dependency changes require rebinding or rerun."
+  ]
+}

@@ -1,10 +1,11 @@
 import {NORTHSEA_COMPONENT_EXCLUSIONS} from '../earth-roads/northsea-context.js?v=world-earth-roads-1';
-import {prepareSceneryPainting,SCENERY_PLATES} from '../earth-roads/scenery.js?v=world-earth-roads-1';
-import {preparedEarthSource} from '../earth-roads/paint.js?v=world-earth-roads-1';
-import {prepareWorldOcean} from '../earth-roads/ocean-material.js?v=world-earth-roads-1';
-import {mountNorthernScenery} from '../earth-roads/northern-scenery.js?v=world-earth-roads-1';
+import {prepareSceneryPainting,SCENERY_PLATES} from '../earth-roads/scenery.js?v=single-painted-world-1';
+import {preparedEarthSource} from '../earth-roads/paint.js?v=single-painted-world-1';
+import {prepareWorldOcean} from '../earth-roads/ocean-material.js?v=single-painted-world-1';
+import {mountNorthernScenery} from '../earth-roads/northern-scenery.js?v=single-painted-world-1';
 import {CONTINUOUS_SCENE,sourcePiece} from '../continuous/layout.js?v=continuous-world-1';
 import {NORTHSEA_CHART,NORTHSEA_ISLAND_LAYOUT,NORTHSEA_SNOW_LAYOUT} from './layout.js?v=northern-sea-row-2';
+import {NORTHSEA_COMPLETE_OBJECT_DETAILS,NORTHSEA_COMPLETE_OBJECT_EXCLUSIONS} from './native-object-ownership.js?v=single-painted-world-1';
 
 const VERSION='northern-sea-row-2';
 const SOURCE_URL=new URL('../earth-roads/assets/northsea-earth-roads.png',import.meta.url).href;
@@ -55,7 +56,7 @@ const shape=polygon=>'<polygon fill="white" points="'+polygon.map(p=>p.join(',')
 function maskURL(polygon,{camp=false,islandId=null}={}){
  const edge=islandId?9:camp?32:1.15;
  const island=islandId&&NORTHSEA_ISLAND_LAYOUT.find(component=>component.id===islandId);
- const crispPolygons=island?[island.sourcePolygon,...(CRISP_SOURCE_DETAILS[islandId]||[])]:camp?[[[431,281],[440,260],[469,239],[495,219],[523,215],[550,228],[559,253],[545,279],[538,302],[518,326],[433,327],[427,310]]]:[];
+ const crispPolygons=island?[island.sourcePolygon,...(CRISP_SOURCE_DETAILS[islandId]||[]),...(NORTHSEA_COMPLETE_OBJECT_DETAILS[islandId]||[])]:camp?[[[431,281],[440,260],[469,239],[495,219],[523,215],[550,228],[559,253],[545,279],[538,302],[518,326],[433,327],[427,310]]]:[];
  const mask=(id,content)=>'<mask id="'+id+'" maskUnits="userSpaceOnUse" x="0" y="0" width="'+SW+'" height="'+SH+'">'+content+'</mask>';
  const outline=mask('outline',shape(polygon)),crisp=mask('detail',crispPolygons.map(shape).join(''));
  let exclusions='<path fill="black" d="M418,328 L448,328 L482,334 L493,342 L491,360 L474,374 L440,377 L420,373 L410,365 L410,339 Z"/>';
@@ -65,6 +66,9 @@ function maskURL(polygon,{camp=false,islandId=null}={}){
  if(islandId==='wisdom')exclusions+='<ellipse fill="black" cx="1190" cy="538" rx="20" ry="15"/>';
  if(camp)exclusions+='<path fill="black" d="M755,50 H1000 V280 H755 Z"/>';
  for(const polygon of NORTHSEA_COMPONENT_EXCLUSIONS[islandId]||[])exclusions+='<polygon fill="black" points="'+polygon.map(p=>p.join(',')).join(' ')+'"/>';
+ // These complete foreign-source objects retire last, after every restored
+ // native crown/light group. Earlier sea-context retirements stay intact.
+ for(const polygon of NORTHSEA_COMPLETE_OBJECT_EXCLUSIONS[islandId]||[])exclusions+='<polygon fill="black" points="'+polygon.map(p=>p.join(',')).join(' ')+'"/>';
  const clean=mask('clean','<rect width="'+SW+'" height="'+SH+'" fill="white"/>'+exclusions);
  // SVG filters precede a mask on the same element. Mask the child first,
  // then filter its enclosing group so the actual alpha outline is feathered.

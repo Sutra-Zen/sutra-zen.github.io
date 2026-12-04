@@ -5,7 +5,7 @@ import {applyArtMaterials} from '../game3D/art-study/materials.js?v=joy-walk-wor
 import {createActorShadow} from '../game3D/art-study/actor-shadow.js?v=joy-walk-world-1';
 import {createWalkCycle} from '../game3D/walk-cycle.js?v=joy-walk-world-1';
 import {createJoystick} from '../game3D/joystick.js?v=joy-walk-world-1';
-import {journeyFor} from '../game3D/journey.js?v=joy-walk-game-1';
+import {journeyFor} from '../game3D/journey.js?v=single-painted-world-1';
 import {RUIN_CONFIG as C,solveRuinMotion,isWalkable,routeWaypoints} from './ruin-ground.js?v=painted-ruin-1';
 
 const stage=document.querySelector('#painted-stage'),world=document.querySelector('#painted-world'),actor=document.querySelector('#painted-actor'),foreground=document.querySelector('#painted-foreground'),loading=document.querySelector('#painted-loading'),talk=document.querySelector('#painted-talk'),nearby=document.querySelector('#painted-nearby');

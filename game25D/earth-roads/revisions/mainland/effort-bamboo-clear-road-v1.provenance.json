@@ -1,0 +1,41 @@
+{
+  "tool": "image_gen.imagegen",
+  "operation": "edit existing local image",
+  "promptPath": "/workspace/sutrazen-map/game25D/earth-roads/revisions/mainland/effort-bamboo-clear-road-v1.prompt.txt",
+  "promptSHA256": "ed059192eaa891d14b38e2dd1a6e878ee12cc82611152ed5804262efbc4a9248",
+  "promptTransmission": "Exact UTF-8 prompt file text from exec_command stdout; no trim or modification.",
+  "generatedOriginal": "/workspace/generated_images/exec-c4c58dac-71dd-4422-a8a4-09c8a936aba1.png",
+  "generatedOriginalSHA256": "8e968d6e442ad62f276567d7d6ab67fbf7614d05fd5990c348a93e5164cf1cfa",
+  "nativeSize": [
+    1552,
+    1013
+  ],
+  "copyPath": "/workspace/sutrazen-map/game25D/earth-roads/revisions/mainland/effort-bamboo-clear-road-v1.png",
+  "copySHA256": "8e968d6e442ad62f276567d7d6ab67fbf7614d05fd5990c348a93e5164cf1cfa",
+  "bytes": 3788596,
+  "references": [
+    {
+      "path": "/workspace/sutrazen-map/game25D/earth-roads/assets/transition-effort-bamboo.png",
+      "sha256": "55e270522de9e7c63c30ebab1ca22ad9c22e50f88f5f4c8610c04b7747d25526",
+      "nativeSize": [
+        1568,
+        1003
+      ]
+    },
+    {
+      "path": "/workspace/sutrazen-map/game25D/earth-roads/revisions/mainland/effort-clear-road-v1.png",
+      "sha256": "e0d0d00ba64547ed204de8032f4a3a2cc7d077917e677192a82b2df8f35bf3ba",
+      "nativeSize": [
+        1669,
+        942
+      ]
+    }
+  ],
+  "processing": "Unmodified native generated PNG copied byte-for-byte. No image RGB editing, resizing or sharpening. Root registers the complete native source once into existing1750x1120 frame.",
+  "correction": "Remove obsolete tiny north/back roof fragment entering left edge of earth road above retained large cafe.",
+  "knownLimits": [
+    "Fresh source1552x1013 differs from earlier1568x1003 frame; exact dimensions are recorded, not claimed identical.",
+    "Large retained cafe upper peak appears slightly north of the new E mother counterpart; assembled root ownership must preserve complete E mother architecture across the left plate boundary.",
+    "Native candidate personally viewed; final assembly and route/collision acceptance belongs to root."
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "fjord-sandsea-south-context-v1",
+  "dateUTC": "2026-12-04T19:07:57.981936+00:00",
+  "generator": "OpenAI image_gen.imagegen",
+  "source": {
+    "path": "/workspace/sutrazen-map/game25D/earth-roads/revisions/coasts/fjord-sandsea-south-context-v1.png",
+    "nativeSize": [
+      1492,
+      1054
+    ],
+    "bytes": 3013129,
+    "sha256": "e4172daef6201fb1c4b1902b1f01b142a59999f873cb9f516a17b9137c6fdba9"
+  },
+  "originalGeneratedPNG": "/workspace/generated_images/exec-90a6f72b-b9f8-4f69-b96d-c822daac7496.png",
+  "references": [
+    {
+      "path": "/workspace/artifacts/walkable-world/art-coasts/FS-south-source-frame-omit.png",
+      "nativeSize": [
+        1450,
+        1000
+      ],
+      "bytes": 2697436,
+      "sha256": "9cdb1a5d1da99da2ffb042201574c6033dd051a36ebc5f62c87deb67f6c140d8"
+    }
+  ],
+  "referenceWorldFrame": [
+    2050,
+    2600,
+    1450,
+    1000
+  ],
+  "promptFile": "/workspace/sutrazen-map/game25D/earth-roads/revisions/coasts/fjord-sandsea-south-context-v1.prompt.txt",
+  "promptSHA256": "acf64907e9025c24af1e5e16505a43d5d2ea25b526b3f87f604365432ca2ab75",
+  "transparent_background": false,
+  "processing": "Complete generated native1492x1054 master copied byte-for-byte after explicit root GO. No crop, resize, RGB/alpha edit or upscale. Entire source uses approved expanded world frame; root wires shore-only one-time owned plan.",
+  "worldFrame": [
+    2050,
+    2600,
+    1450,
+    1000
+  ],
+  "nativeInspection": "Whole grey-to-orange coast has complete central grey rock outcrop, full yellow-flowering tree, orange ledges and continuous foam; original internal vertical cut removed. Upper FS2 main field remains clear in native. Only reviewed shore-object ownership should take over; generated background inland is not authoritative.",
+  "acceptance": "Root personally reviewed fullnative and expanded whole-context preview, accepted master+shore-only plan for app preparation. Final baked actual normal evidence pending.",
+  "runtimeChanged": true,
+  "planFile": "/workspace/sutrazen-map/game25D/earth-roads/revisions/coasts/fjord-sandsea-south-context-v1.plan.json",
+  "planSHA256": "8cd7c3bdd7f08adac87825ed1ff6b59b56a5ccf2b749f797be0fdd96ba6441ec",
+  "activation": {
+    "rootGO": "2026-12-04 explicit copy master/prompt/prov/plan only; no registry orscenery byartagent",
+    "selectedForRootWiring": true
+  }
+}

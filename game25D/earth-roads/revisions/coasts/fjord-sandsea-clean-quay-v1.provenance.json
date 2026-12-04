@@ -1,0 +1,61 @@
+{
+  "id": "fjord-sandsea-clean-quay",
+  "phase": "dev1-composition-findings correction",
+  "generator": "OpenAI image_gen.imagegen",
+  "dateUTC": "2026-12-04T15:25:33.969403+00:00",
+  "source": {
+    "path": "/workspace/sutrazen-map/game25D/earth-roads/revisions/coasts/fjord-sandsea-clean-quay-v1.png",
+    "nativeSize": [
+      1397,
+      1126
+    ],
+    "bytes": 3158752,
+    "sha256": "ff71c3ced740d24c7c8f3a610e4a3476c31885133f5177f58b3a59877df8d66e"
+  },
+  "originalGeneratedPNG": "/workspace/generated_images/exec-7a75a281-f776-42f3-9d21-7a9dd9c128fa.png",
+  "references": [
+    {
+      "path": "/workspace/sutrazen-map/game25D/earth-roads/assets/transition-fjord-sandsea.png",
+      "nativeSize": [
+        1397,
+        1126
+      ],
+      "bytes": 3075007,
+      "sha256": "2bdc889c1a84d8c25801ee184d62186ca55b5a670be16d4ed1139f8433771038"
+    },
+    {
+      "path": "/workspace/sutrazen-map/game25D/earth-roads/revisions/coasts/fjord-clean-quay-and-road-v1.png",
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "bytes": 3388939,
+      "sha256": "f117fa263840dbca562adc92dbfcd0056dcbc2ef0f4f5b7820ca2e169d33595b"
+    }
+  ],
+  "promptFile": "/workspace/sutrazen-map/game25D/earth-roads/revisions/coasts/fjord-sandsea-clean-quay-v1.prompt.txt",
+  "promptSHA256": "4b1da79b937b906acbb70219340b980bfb8bb542257aa1a319296e05df452784",
+  "transparent_background": false,
+  "processing": "Selected generated native PNG copied byte-for-byte; original sources retained. No RGB edit, alpha edit, crop, resampling, resize or upscale performed on the source file. Runtime registration/crop below is a separate parent preparation operation.",
+  "nativeVisualInspection": {
+    "viewedReferencesAndGeneratedOriginal": true,
+    "acceptedAsCandidate": true,
+    "limits": "Final prepared/composed splice and object ownership need root browser recheck."
+  },
+  "runtimeChanged": false,
+  "registration": {
+    "worldFrame": [
+      1720,
+      1830,
+      1450,
+      1170
+    ],
+    "nativeCrop": [
+      0,
+      0,
+      1397,
+      1126
+    ],
+    "finding": "Complete left-edge obsolete crate/bollard/fence cluster removed, new clear stone landing and curved golden earth approach; pavilion, sea, banks and all other whole objects remain."
+  }
+}

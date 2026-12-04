@@ -1,0 +1,44 @@
+{
+  "id": "peninsula-harbor-open-coast",
+  "dateUTC": "2026-12-04T14:43:36.490593+00:00",
+  "generator": "OpenAI image_gen.imagegen",
+  "transparent_background": false,
+  "source": {
+    "path": "/workspace/sutrazen-map/game25D/earth-roads/revisions/coasts/peninsula-harbor-open-coast-v1.png",
+    "nativeSize": [
+      1677,
+      938
+    ],
+    "bytes": 2868536,
+    "sha256": "73d69e082acde7327182788944a6f4f2c70f8308acbd2917b1b222724deba3ef"
+  },
+  "originalGeneratedPNG": "/workspace/generated_images/exec-4ca6f9f8-87a1-40ca-bae4-4d1fc525c05e.png",
+  "reference": {
+    "path": "/workspace/sutrazen-map/game25D/earth-roads/assets/harbor-west-full.png",
+    "nativeSize": [
+      1677,
+      938
+    ],
+    "bytes": 2945887,
+    "sha256": "534c8bf3eabe96ee315ef874c173dfcd690fb7eede7180ac186db3268a2338f6"
+  },
+  "promptFile": "/workspace/sutrazen-map/game25D/earth-roads/revisions/coasts/peninsula-harbor-open-coast-v1.prompt.txt",
+  "promptSHA256": "72d135fbbf21a5709f871bdeb57863e98e19bc94b72c352b56b82c307766d5fa",
+  "processing": "Selected native PNG copied byte-for-byte. No crop, resampling, resizing, RGB edits, alpha edits or upscaling. Root owns explicit scene registration and offline composition.",
+  "resolutionClaim": "Actual native size only; not a 4K claim.",
+  "runtimeChanged": false,
+  "nativeInspection": {
+    "selectedPNGMatchesGeneratedBytes": true,
+    "candidateSizeEqualsReference": true,
+    "imageMode": "RGB",
+    "alphaExtrema": [
+      255,
+      255
+    ],
+    "viewedReferenceBeforeGeneration": true,
+    "viewedGeneratedOriginal": true,
+    "finding": "Duplicate gate/buildings/quay/covered boat are fully removed from the native headland. A natural low rocky flowered cape with an open connected soil clearing replaces them. Existing left north-south and right east-west road endpoints remain.",
+    "runtimeChangedByThisAgent": false,
+    "limitation": "Native-source visual acceptance only. Final prepared masks, source ownership restoration, collision/full-foot clearance, safe shore/boat docking and actor occlusion are parent integration/QA scope."
+  }
+}

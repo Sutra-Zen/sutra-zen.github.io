@@ -1,23 +1,25 @@
-import {prepareScenery,mountScenery} from '../earth-roads/scenery.js?v=world-earth-roads-1';
-import {mountNorthernScenery} from '../earth-roads/northern-scenery.js?v=world-earth-roads-1';
-import {prepareWorldOcean} from '../earth-roads/ocean-material.js?v=world-earth-roads-1';
-import {preparedEarthSource} from '../earth-roads/paint.js?v=world-earth-roads-1';
-import {earthRoadSource,retainRoadForeground} from '../earth-roads/material.js?v=world-earth-roads-1';
-import {mountSandseaMirrors} from '../sandsea/mirror-art.js?v=world-earth-roads-1';
+import {prepareScenery,mountScenery} from '../earth-roads/scenery.js?v=single-painted-world-1';
+import {mountNorthernScenery} from '../earth-roads/northern-scenery.js?v=single-painted-world-1';
+import {prepareWorldOcean} from '../earth-roads/ocean-material.js?v=single-painted-world-1';
+import {preparedEarthSource} from '../earth-roads/paint.js?v=single-painted-world-1';
+import {earthRoadSource,retainRoadForeground} from '../earth-roads/material.js?v=single-painted-world-1';
+import {mountSandseaMirrors} from '../sandsea/mirror-art.js?v=single-painted-world-1';
 import {replacesBridgeForeground} from './unified-bridge-art.js?v=visible-bridge-2';
 import {CONTINUOUS_LAYOUT as L,CONTINUOUS_SCENE as C,sourcePiece,sourceToAtlas} from './layout.js?v=continuous-world-1';
-import {NORTHSEA_PEAK_COLUMNS} from '../northsea/layout.js?v=northern-sea-row-2';
-import {mountNorthseaChart,mountNorthseaPeaks} from '../northsea/chart-art.js?v=world-earth-roads-1';
+import {NORTHSEA_DISPLAY_PEAKS,BOARDING_BOAT_ICON_SVG,getContinuousBoardingMarkers} from './display-landmarks.js?v=single-painted-world-1';
+import {NATIVE_TREE_FOREGROUNDS,nativeTreeForegroundGeometry} from './native-tree-foreground.js?v=single-painted-world-1';
+import {mountNorthseaChart,mountNorthseaPeaks} from '../northsea/chart-art.js?v=single-painted-world-1';
 import {createWaterShimmer} from '../water-shimmer.js?v=continuous-world-1';
 import {createAmbientDrift} from '../ambient-drift.js?v=peninsula-journey-1';
-import {rememberRegionVisit} from '../regions.js?v=continuous-world-1';
+import {rememberRegionVisit} from '../regions.js?v=single-painted-world-1';
+import {getRegionExitLabelPlacement} from '../region-wayfinding.js?v=edge-wayfinding-1';
 import {WISDOM_SCENE} from '../wisdom/terrain.js?v=continuous-world-1';
 import {BAMBOO_SCENE} from '../bamboo/terrain.js?v=peninsula-journey-1';
 import {EFFORT_SCENE} from '../effort/terrain.js?v=peninsula-journey-1';
 import {SANDSEA_SCENE} from '../sandsea/terrain.js?v=half-mirrors-1';
 import {FJORD_SCENE} from '../fjord/terrain.js?v=northern-sea-row-2';
 import {PENINSULA_SCENE} from '../peninsula/terrain.js?v=unified-effort-bridge-1';
-import {NORTHSEA_SCENE} from '../northsea/terrain.js?v=northern-sea-row-2';
+import {NORTHSEA_SCENE} from '../northsea/terrain.js?v=single-painted-world-1';
 import {WISDOM_OCCLUDERS,occluderClipPath as wisdomClip} from '../wisdom/occlusion.js?v=continuous-world-1';
 import {BAMBOO_OCCLUDERS,occluderClipPath as bambooClip} from '../bamboo/occlusion.js?v=peninsula-journey-1';
 import {EFFORT_OCCLUDERS,occluderClipPath as effortClip} from '../effort/occlusion.js?v=peninsula-journey-1';
@@ -53,7 +55,9 @@ export async function mountContinuousArtwork({worldHost,overviewHost,terrain}={}
  }));
  const templates=[doc.createElement('div'),doc.createElement('div')];for(const host of templates)Object.assign(host.style,{width:NORTHSEA_SCENE.width+'px',height:NORTHSEA_SCENE.height+'px'});
  const north=await mountNorthseaChart({worldHost:templates[0],overviewHost:templates[1],scene:NORTHSEA_SCENE});
- const scenery=await prepareScenery(doc);
+ // Late complete-object contexts must own the same pixels in the background
+ // and in foreground cutouts, including the tree beside the timber landing.
+ const scenery=(await prepareScenery(doc)).sort((a,b)=>(a.spec.ownerLayerOrder??0)-(b.spec.ownerLayerOrder??0));
  const pieces=[],foreground=[],patches=[],seams=[],waters=[],copies=[];let ambient=null,regionId=null,disposed=false,lastView=null,lastProgress=null;
  const makeCopy=async(parent,map)=>{
   const root=doc.createElement('div');root.className='continuous-art'+(map?' map-copy':'');root.style.width=C.width+'px';root.style.height=C.height+'px';root.style.backgroundImage='url("'+ocean.url+'")';parent.append(root);copies.push(root);
@@ -94,28 +98,61 @@ export async function mountContinuousArtwork({worldHost,overviewHost,terrain}={}
   // The new complete timber landing and peninsula headland overlap on open
   // planks. The former sea-coloured masked bridge is no longer composited.
   patches.push(await mountScenery({host:root,paintings:scenery.filter(p=>p.spec.afterTimber&&!p.spec.peakGroup)}));
-  for(const peak of NORTHSEA_PEAK_COLUMNS){const p=sourceToAtlas('northsea',{x:peak.x*1.25,y:peak.y*1.25}),label=doc.createElement('span');label.className='continuous-peak-name';label.textContent=peak.label;label.dataset.sourceLandmark=peak.id;Object.assign(label.style,{position:'absolute',left:p.x+'px',top:p.y+'px',fontSize:map?'86px':'15px',transform:'translate(-50%,-50%)',color:'#284459',textShadow:'0 1px 3px #fff',whiteSpace:'nowrap',fontWeight:'700'});root.append(label);}
+  for(const peak of NORTHSEA_DISPLAY_PEAKS){const p=sourceToAtlas('northsea',{x:peak.x*1.25,y:peak.y*1.25}),label=doc.createElement('span');label.className='continuous-peak-name';label.textContent=peak.label;label.dataset.sourceLandmark=peak.id;Object.assign(label.style,{position:'absolute',left:p.x+'px',top:p.y+'px',fontSize:map?'86px':'15px',transform:'translate(-50%,-50%)',color:'#284459',textShadow:'0 1px 3px #fff',whiteSpace:'nowrap',fontWeight:'700'});root.append(label);}
   if(map){
    for(const id of ['fjord','sandsea','effort','bamboo','wisdom','peninsula','northsea']){
-    const own=L.pieces.filter(p=>p.regionId===id),x=own.reduce((s,p)=>s+p.atlasRect.left+p.atlasRect.width/2,0)/own.length,y=id==='northsea'?320:id==='peninsula'?4300:Math.min(...own.map(p=>p.atlasRect.top))+80;
+    const own=L.pieces.filter(p=>p.regionId===id),x=own.reduce((s,p)=>s+p.atlasRect.left+p.atlasRect.width/2,0)/own.length,y=id==='northsea'?320:id==='peninsula'?5000:Math.min(...own.map(p=>p.atlasRect.top))+80;
     const label=doc.createElement('span');label.className='continuous-region-name';label.textContent=SPECS[id].title;label.style.left=x+'px';label.style.top=y+'px';root.append(label);
    }
   }
   return root;
  };
  const world=await makeCopy(worldHost,false),map=await makeCopy(overviewHost,true);
+ // This whole tree crosses the old regional source boundary. Its visible
+ // branches reuse the exact prepared painting, with real background holes,
+ // rather than an obsolete regional silhouette or a rectangle over the road.
+ for(const definition of NATIVE_TREE_FOREGROUNDS){
+  const painting=scenery.find(p=>p.spec.id===definition.sourceId),geometry=nativeTreeForegroundGeometry(definition,painting);
+  const layer=doc.createElement('div'),e=doc.createElement('div');layer.className='continuous-piece';rect(layer,geometry.frame);layer.style.zIndex='3';
+  e.className='continuous-occluder';e.dataset.occluder=geometry.id;e.hidden=true;rect(e,{left:0,top:0,width:geometry.frame.width,height:geometry.frame.height});
+  Object.assign(e.style,{backgroundImage:'url("'+geometry.url+'")',backgroundSize:geometry.frame.width+'px '+geometry.frame.height+'px',backgroundPosition:'0 0',clipPath:geometry.clipPath});
+  layer.append(e);worldHost.append(layer);
+  const foot=terrain.pixelToWorld(geometry.depthFootPixel),depth=foot.z*Math.cos(Math.PI/4)+foot.y*Math.sin(Math.PI/4);
+  foreground.push({e,layer,bounds:geometry.bounds,depth,id:geometry.id,sourceId:geometry.sourceId,footPixel:geometry.depthFootPixel,nativeTree:true});
+ }
+ const boardingHints=[];
+ for(const [host,overview]of [[world,false],[map,true]])for(const marker of getContinuousBoardingMarkers(terrain,{overview:true})){
+  const element=doc.createElement('span');element.className='continuous-boarding-hint'+(overview?' overview-hint':'');element.dataset.boardingId=marker.id;element.innerHTML=BOARDING_BOAT_ICON_SVG+'<span>登船出海</span>';host.append(element);boardingHints.push({element,id:marker.id,overview});
+ }
  const fitMap=()=>{map.style.transform='scale('+(overviewHost.clientWidth/C.width)+')';};
  const observer=new ResizeObserver(fitMap);observer.observe(overviewHost);fitMap();
- function update({position,view,modal=false,progress}={}){
+ function update({position,view,actorRect=null,labelBounds=null,labelObstacles=[],modal=false,progress}={}){
   if(disposed||!position||!view)return;lastView={...view};lastProgress=progress;
+  const markers=new Map(getContinuousBoardingMarkers(terrain,{position}).map(m=>[m.id,m]));
+  const overviewMarkers=new Map(getContinuousBoardingMarkers(terrain,{overview:true}).map(m=>[m.id,m]));
+  for(const hint of boardingHints){
+   const marker=(hint.overview?overviewMarkers:markers).get(hint.id);if(!marker)continue;
+   const pixel=terrain.project(marker.point),element=hint.element;
+   element.querySelector('span').textContent=marker.label;element.setAttribute('aria-label',marker.ariaLabel);
+   element.style.left=pixel.x+'px';element.style.top=pixel.y+'px';element.style.transform=hint.overview?'translate(-50%,-100%) scale(4)':'scale('+(1/view.scale)+') translate(-50%,-100%)';
+   if(hint.overview){element.hidden=false;continue;}
+   const anchor={x:view.x+pixel.x*view.scale,y:view.y+pixel.y*view.scale-12};
+   element.hidden=!marker.visible||anchor.x<0||anchor.x>view.width||anchor.y<0||anchor.y>view.height;
+   if(element.hidden)continue;
+   // Reuse the scene's measured safe area and controls. In particular, the
+   // full-size boat must never cover its own disembarkation instructions.
+   const placement=getRegionExitLabelPlacement({anchor,width:element.offsetWidth,height:element.offsetHeight,bounds:labelBounds??{left:8,top:8,right:view.width-8,bottom:view.height-8},obstacles:labelObstacles,avoid:actorRect});
+   element.hidden=!placement||placement.actorOverlap>0;element.dataset.boardingPlacement=element.hidden?'limited':'visible';
+   if(placement){element.style.left=((placement.left+placement.width/2-view.x)/view.scale)+'px';element.style.top=((placement.bottom-view.y)/view.scale)+'px';}
+  }
   const margin=300,bounds={left:-view.x/view.scale-margin,top:-view.y/view.scale-margin,right:(view.width-view.x)/view.scale+margin,bottom:(view.height-view.y)/view.scale+margin};
   for(const item of pieces)if(!item.map)item.outer.style.visibility=overlaps(item.p.atlasRect,bounds)?'visible':'hidden';
   for(const item of waters)item.water.setPaused(modal||!overlaps(item.p.atlasRect,bounds));
   const depth=position.z*Math.cos(Math.PI/4)+position.y*Math.sin(Math.PI/4);
-  for(const o of foreground)o.e.hidden=depth>=o.depth||!overlaps(o.bounds,bounds);
+  for(const o of foreground){const front=depth<o.depth;o.e.hidden=!front||!overlaps(o.bounds,bounds);if(o.nativeTree)o.e.dataset.depth=front?'front':'back';}
   const next=terrain.locate?.(position)?.regionId||terrain.sample(position.x,position.z,{radius:0}).regionId;
   if(next&&next!==regionId){regionId=next;ambient?.destroy();ambient=createAmbientDrift({host:doc.querySelector('#wisdom-stage'),region:regionId});rememberRegionVisit(regionId,progress);const title=doc.querySelector('.wisdom-task>p:first-child');if(title)title.textContent='繪本山海・'+(SPECS[regionId]?.title||'山海之路');}
   ambient?.setPaused(modal);for(const p of patches)p.update?.({position,view,modal,progress});
  }
- return{update,inspect:()=>({version:C.version,kind:'single continuous world, rigid native artwork chunks',size:{width:C.width,height:C.height},copies:2,loadedImages:images.size,currentRegion:regionId,visibleChunks:pieces.filter(p=>!p.map&&p.outer.style.visibility!=='hidden').map(p=>p.p.regionId+':'+p.p.id),chunks:L.pieces.length,connections:terrain.connections?.length,sourceScale:L.sourceScale,northsea:north.inspect(),wisdomBridges:SPECS.wisdom.nativeBridges??null,water:waters.map(w=>w.water.inspect()),ambient:ambient?.inspect()??null,bridgePatches:patches.map(p=>p.inspect?.()),rendererOwner:'original single traveller',view:lastView,disposed}),dispose(){if(disposed)return;disposed=true;observer.disconnect();ambient?.destroy();waters.forEach(w=>w.water.destroy());patches.forEach(p=>p.dispose?.());north.dispose();copies.forEach(c=>c.remove());new Set(foreground.map(f=>f.layer)).forEach(e=>e.remove());images.clear();}};
+ return{update,inspect:()=>({version:C.version,kind:'single continuous world, rigid native artwork chunks',size:{width:C.width,height:C.height},copies:2,loadedImages:images.size,currentRegion:regionId,visibleChunks:pieces.filter(p=>!p.map&&p.outer.style.visibility!=='hidden').map(p=>p.p.regionId+':'+p.p.id),chunks:L.pieces.length,connections:terrain.connections?.length,sourceScale:L.sourceScale,northsea:north.inspect(),wisdomBridges:SPECS.wisdom.nativeBridges??null,water:waters.map(w=>w.water.inspect()),ambient:ambient?.inspect()??null,bridgePatches:patches.map(p=>p.inspect?.()),nativeForeground:foreground.filter(o=>o.nativeTree).map(o=>({id:o.id,sourceId:o.sourceId,footPixel:o.footPixel,depth:o.depth,visible:!o.e.hidden,layerDepth:o.e.dataset.depth})),rendererOwner:'original single traveller',view:lastView,disposed}),dispose(){if(disposed)return;disposed=true;observer.disconnect();ambient?.destroy();waters.forEach(w=>w.water.destroy());patches.forEach(p=>p.dispose?.());north.dispose();copies.forEach(c=>c.remove());new Set(foreground.map(f=>f.layer)).forEach(e=>e.remove());images.clear();}};
 }

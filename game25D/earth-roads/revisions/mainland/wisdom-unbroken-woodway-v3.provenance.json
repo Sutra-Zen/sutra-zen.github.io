@@ -1,0 +1,27 @@
+{
+  "tool": "image_gen.imagegen",
+  "operation": "edit existing local image",
+  "promptPath": "/workspace/sutrazen-map/game25D/earth-roads/revisions/mainland/wisdom-unbroken-woodway-v3.prompt.txt",
+  "promptSHA256": "ba244b7346491d537914ee923bd01196d823d62ac9398c9049e423cdb1ef1f47",
+  "promptTransmission": "Exact UTF-8 file text from exec_command stdout, no trim or modification.",
+  "generatedOriginal": "/workspace/generated_images/exec-6196a756-e543-4d43-802d-3dce34dd42ba.png",
+  "generatedOriginalSHA256": "aea54915f16e29d4820a123671c2c982a484530197c19cd8d42c33df9d66436d",
+  "nativeSize": [
+    1964,
+    801
+  ],
+  "copyPath": "/workspace/sutrazen-map/game25D/earth-roads/revisions/mainland/wisdom-unbroken-woodway-v3.png",
+  "copySHA256": "aea54915f16e29d4820a123671c2c982a484530197c19cd8d42c33df9d66436d",
+  "bytes": 3442159,
+  "reference": {
+    "path": "/workspace/generated_images/exec-81522e93-6866-4649-a684-bb7cb4d62e4a.png",
+    "sha256": "6c02f7deefd0f0499b75cd1398bb6649ae4c14c20f7774a897089c45fc81316b",
+    "nativeSize": [
+      1964,
+      801
+    ]
+  },
+  "processing": "Original native generated PNG copied byte-for-byte; no RGB edits, resizing or sharpening.",
+  "selection": "root selected v3 after full native visual review; v2 retained as moderate-width alternative",
+  "knownLimit": "Raw native candidate viewed; assembled world and movement acceptance owned by parent."
+}

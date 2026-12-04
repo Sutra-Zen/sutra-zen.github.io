@@ -9,7 +9,7 @@ const loaders=Object.freeze({
   sandsea:()=>import('./sandsea/terrain.js?v=peninsula-journey-1'),
   fjord:()=>import('./fjord/terrain.js?v=northern-sea-row-2'),
   peninsula:()=>import('./peninsula/terrain.js?v=peninsula-journey-1'),
-  northsea:()=>import('./northsea/terrain.js?v=northern-sea-row-2'),
+  northsea:()=>import('./northsea/terrain.js?v=single-painted-world-1'),
 });
 const finitePoint=p=>Number.isFinite(p?.x)&&Number.isFinite(p?.z);
 const copy=p=>({x:p.x,y:p.y??p.height??0,z:p.z});

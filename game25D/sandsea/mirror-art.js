@@ -1,4 +1,4 @@
-import {preparedEarthSource} from '../earth-roads/paint.js?v=world-earth-roads-1';
+import {preparedEarthSource} from '../earth-roads/paint.js?v=single-painted-world-1';
 import {MIRROR_LAYOUT, MIRROR_CLEAR_CONTOURS, mirrorGroupById} from './mirror-layout.js?v=half-mirrors-1';
 import {SANDSEA_OCCLUDERS} from './occlusion.js?v=half-mirrors-1';
 

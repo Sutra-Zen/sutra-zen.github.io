@@ -1,4 +1,6 @@
 import {NORTHSEA_SOURCE_CONTEXT} from './northsea-context.js?v=world-earth-roads-1';
+import {MAINLAND_ART_REVISIONS} from './revisions/mainland/art-revision-mainland.js?v=single-painted-world-1';
+import {COAST_REGION_REVISIONS,FJORD_RETIRED_QUAY_RECORD_IDS} from './art-revision-coasts.js?v=single-painted-world-1';
 /** Paint-only material ownership. Native coordinates, not new walking floor.
  * Geometry imports are immutable source contours; no terrain is edited here. */
 import {WISDOM_GEOGRAPHY as W} from '../wisdom/geography.js?v=continuous-world-1';
@@ -63,6 +65,14 @@ for(const[id,[g,occluders]]of Object.entries(data)){
  if(id==='northsea')protectedRecords.push({id:'faith-stupa-small-real-stair',reason:'structural-stupa-stairs',polygon:[[283,405],[350,401],[365,423],[340,444],[283,435]]});
  specs[id]={...(id==='northsea'?NORTHSEA_SOURCE_CONTEXT:{}),...(id==='fjord'?{retiredOriginalContextIds:['far-quay-east-lantern-base','far-quay-open-rail-0']}:{}),id,width:id==='northsea'?1672:g.artworkWidth,height:id==='northsea'?941:g.artworkHeight,sourceScale:1.25,source:'./assets/'+id+'-earth-roads.png',originalSource:originals[id],roads,roadIds:selected.map(s=>s.id),protected:protectedRecords.map(r=>r.polygon),protectedRecords,curbOccluderIds,vergeNative:id==='northsea'?6:8,featherNative:3,frameKind:id==='northsea'?'original-island-source-before-chart-translation':'native-region',sourceRoadKinds:[...new Set(selected.map(s=>s.kind))]};
 }
+for(const [id,revision]of Object.entries({...MAINLAND_ART_REVISIONS,...COAST_REGION_REVISIONS})){
+ const s=specs[id];s.source=revision.source;s.sourceNative=revision.native;s.nativeOwnsStructures=true;
+ s.retiredOriginalContextIds=[...new Set([...(s.retiredOriginalContextIds||[]),...(revision.retiredOriginalContextIds||[]),...(id==='fjord'?FJORD_RETIRED_QUAY_RECORD_IDS:[])])];
+ if(id==='wisdom')s.completeTimberDeck=true;
+}
+// New headland paintings own complete bridges and open land. Old bridge
+// rail/gate cutouts would otherwise stamp soil over a traveller's legs.
+specs.peninsula.retiredOriginalContextIds=[...new Set([...(specs.peninsula.retiredOriginalContextIds||[]),...PO.map(o=>o.id)])];
 export const REGION_EARTH_ROADS=freeze(specs);
 export const regionRoadSpecs=REGION_EARTH_ROADS;
 export const WISDOM_LAKE_BRANCH=freeze({

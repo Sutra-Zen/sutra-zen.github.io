@@ -2,7 +2,7 @@ import {store} from './collection/store.js?v=joy-walk-game-1';
 import {GAME_UI as T} from './game-ui-text.js?v=painted-world-game-1';
 import {initializePrologue} from './prologue/prologue.js?v=wide-paths-1';
 import {authorReviewEnabled,resetAuthorJourney} from './title-review.js?v=joy-walk-game-1';
-import {getMapMode,setMapMode} from './map-mode.js?v=painted-world-game-1';
+import {getMapMode,setMapMode} from './map-mode.js?v=single-painted-world-1';
 // Only the author's specified attachment is accepted; no substitute illustration.
 export const TITLE_ART_FILENAME='CC1A7C32-0620-4DB2-BCD2-A9457A83C259.jpeg';
 export function initializeTitleScreen({onEnterMap,shell,opening,enabled=/^\/game(?:\/|$)/.test(location.pathname)}={}){

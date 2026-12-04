@@ -1,0 +1,44 @@
+{
+  "id": "fjord-causeway-rock-shoulders",
+  "dateUTC": "2026-12-04T14:43:36.503245+00:00",
+  "generator": "OpenAI image_gen.imagegen",
+  "transparent_background": false,
+  "source": {
+    "path": "/workspace/sutrazen-map/game25D/earth-roads/revisions/coasts/fjord-causeway-rock-shoulders-v1.png",
+    "nativeSize": [
+      816,
+      1927
+    ],
+    "bytes": 2908495,
+    "sha256": "07767c010e03327b2316d1185022941612094c1a172630e7feb922076139c322"
+  },
+  "originalGeneratedPNG": "/workspace/generated_images/exec-cca2f8a0-453c-4d81-90f1-7d0f231137d0.png",
+  "reference": {
+    "path": "/workspace/sutrazen-map/game25D/earth-roads/assets/fjord-peninsula-earth-link.png",
+    "nativeSize": [
+      816,
+      1927
+    ],
+    "bytes": 2792611,
+    "sha256": "3cad6063866ffee545dd082ce4485a4cc35cecd0d8e221b3c5ae16d0486b8e8b"
+  },
+  "promptFile": "/workspace/sutrazen-map/game25D/earth-roads/revisions/coasts/fjord-causeway-rock-shoulders-v1.prompt.txt",
+  "promptSHA256": "71fdf2780710795a86620738ac8535236dabeb818bfe5bb44dae24d95a4ababd",
+  "processing": "Selected native PNG copied byte-for-byte. No crop, resampling, resizing, RGB edits, alpha edits or upscaling. Root owns explicit scene registration and offline composition.",
+  "resolutionClaim": "Actual native size only; not a 4K claim.",
+  "runtimeChanged": false,
+  "nativeInspection": {
+    "selectedPNGMatchesGeneratedBytes": true,
+    "candidateSizeEqualsReference": true,
+    "imageMode": "RGB",
+    "alphaExtrema": [
+      255,
+      255
+    ],
+    "viewedReferenceBeforeGeneration": true,
+    "viewedGeneratedOriginal": true,
+    "finding": "Full causeway has visibly broader complete rock/grass embankments to both sides while existing golden soil centerline/width and top/bottom turns remain. Upper harbor and right lighthouse context preserved. Bottom-right old duplicate gate is context intended to be completely covered by the later selected open harbor head; not a claim it was removed from this source.",
+    "runtimeChangedByThisAgent": false,
+    "limitation": "Native-source visual acceptance only. Final prepared masks, source ownership restoration, collision/full-foot clearance, safe shore/boat docking and actor occlusion are parent integration/QA scope."
+  }
+}

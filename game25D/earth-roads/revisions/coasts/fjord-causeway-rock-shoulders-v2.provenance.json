@@ -1,0 +1,72 @@
+{
+  "id": "fjord-causeway-rock-shoulders-v2",
+  "dateUTC": "2026-12-04T15:54:03.652299+00:00",
+  "generator": "OpenAI image_gen.imagegen",
+  "source": {
+    "path": "/workspace/sutrazen-map/game25D/earth-roads/revisions/coasts/fjord-causeway-rock-shoulders-v2.png",
+    "nativeSize": [
+      914,
+      1720
+    ],
+    "bytes": 3091042,
+    "sha256": "7e043435ca979d65b240dcd043765942e026b65fc3593e607e1d19ae1388543d"
+  },
+  "originalGeneratedPNG": "/workspace/generated_images/exec-b9c44f54-63c6-42d5-9a4e-34f1bcc652ee.png",
+  "references": [
+    {
+      "path": "/workspace/sutrazen-map/game25D/earth-roads/revisions/coasts/fjord-causeway-rock-shoulders-v1.png",
+      "nativeSize": [
+        816,
+        1927
+      ],
+      "bytes": 2908495,
+      "sha256": "07767c010e03327b2316d1185022941612094c1a172630e7feb922076139c322"
+    },
+    {
+      "path": "/workspace/sutrazen-map/game25D/earth-roads/revisions/coasts/fjord-south-sharp-rockfoot-v1.png",
+      "nativeSize": [
+        2170,
+        725
+      ],
+      "bytes": 2417218,
+      "sha256": "faab3056e1979d44c70f4607770122860f60f7ac7e8034999f2b3b001b57ba6d"
+    },
+    {
+      "path": "/workspace/artifacts/walkable-world-qa/dev-art-v2/F-west-causeway.png",
+      "nativeSize": [
+        1365,
+        900
+      ],
+      "bytes": 1984441,
+      "sha256": "33aa4c78d6a8271a6b096327dcdf1eef2775707232860832ed68a6610c6ba703"
+    }
+  ],
+  "promptFile": "/workspace/sutrazen-map/game25D/earth-roads/revisions/coasts/fjord-causeway-rock-shoulders-v2.prompt.txt",
+  "promptSHA256": "da92a952946b25833c8760838b783d409f3dc8f3252ec263835bfc6fd629db98",
+  "transparent_background": false,
+  "processing": "Exact generated native PNG copied byte-for-byte. No RGB/alpha editing, resizing, crop, or upscale. Original v1 remains intact.",
+  "nativeInspection": "Former horizontally smudged green grass/rock band replaced with complete crisp rocky cape with crevice vegetation, flowers, foam. Whole pine, lighthouse and full causeway preserved.",
+  "registration": {
+    "native": [
+      914,
+      1720
+    ],
+    "priorNative": [
+      816,
+      1927
+    ],
+    "worldFrame": [
+      0,
+      2000,
+      1100,
+      2600
+    ],
+    "note": "Generator changed native aspect despite fixed-native prompt. Same existing world frame normalization retained; explicit next assembled normal capture and movement road oracle required."
+  },
+  "activation": {
+    "rootGO": "2026-12-04 after DEV2 browser closed",
+    "registry": "game25D/earth-roads/art-revision-coasts.js",
+    "runtimeChanged": true
+  },
+  "acceptance": "Native candidate only; not composed final proof."
+}

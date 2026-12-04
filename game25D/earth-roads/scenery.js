@@ -1,13 +1,15 @@
 import {featherExteriorWater} from './water-edges.js?v=world-earth-roads-1';
-import {featherExteriorSoil,featherLeftRoadSoilAfterWater} from './soil-edges.js?v=world-earth-roads-1';
-import {SCENERY_PLATES} from './scenery-layout.js?v=world-earth-roads-1';
+import {featherExteriorSoil,featherLeftRoadSoilAfterWater} from './soil-edges.js?v=single-painted-world-1';
+import {SCENERY_PLATES} from './scenery-layout.js?v=single-painted-world-1';
 import {CONTINUOUS_PIECES} from '../continuous/layout.js?v=continuous-world-1';
-import {structuralEarthRecords} from './paint.js?v=world-earth-roads-1';
-import {preparedArtRecord} from './prepared-art.js?v=world-earth-roads-1';
+import {structuralEarthRecords} from './paint.js?v=single-painted-world-1';
+import {preparedArtRecord} from './prepared-art.js?v=single-painted-world-1';
 import {nativePaintingWaterPoints,paintingWaterOwner} from './painting-water.js?v=world-earth-roads-1';
 import {featherReviewedNorthernSnow} from './snow-edges.js?v=world-earth-roads-1';
 import {applyNativeSceneryCorrections} from './native-corrections.js?v=world-earth-roads-1';
 import {featherOwnedSea} from './owner-sea-edges.js?v=world-earth-roads-1';
+import {prepareRegisteredJunction} from './registered-junction.js?v=single-painted-world-1';
+import {prepareNativeOwnership} from './native-ownership.js?v=single-painted-world-1';
 export {SCENERY_PLATES};
 const cache=new WeakMap();
 const inRect=(p,r)=>p[0]>=r.left&&p[0]<=r.left+r.width&&p[1]>=r.top&&p[1]<=r.top+r.height;
@@ -38,6 +40,15 @@ async function prepare(doc,spec){
   try{
    if(crop[0]<0||crop[1]<0||crop[0]+w>source.naturalWidth||crop[1]+h>source.naturalHeight)throw Error('海岸來源框不符。');
    const ctx=canvas.getContext('2d');if(!ctx)throw Error('地景圖層尚未準備好。');ctx.drawImage(source,...crop,0,0,w,h);
+   const finish=async metadata=>{
+    const bytes=ctx.getImageData(0,0,w,h).data;let probe=null;for(let y=16;y<h&&!probe;y+=19)for(let x=16;x<w;x+=19)if(bytes[(y*w+x)*4+3]===255){probe={x,y,alpha:255};break;}
+    if(!probe)throw Error('地景圖層未能完整顯示。');
+    const waterGlints=spec.waterGlints===false?[]:nativePaintingWaterPoints(bytes,w,h,spec);
+    const blob=await new Promise((resolve,reject)=>canvas.toBlob(b=>b?resolve(b):reject(Error('地景準備失敗。')),'image/png'));
+    return{url:doc.defaultView.URL.createObjectURL(blob),...metadata,waterGlints,sourceNative:[source.naturalWidth,source.naturalHeight],crop,probe,spec};
+   };
+   if(spec.registeredJunction){const registeredJunction=await prepareRegisteredJunction(doc,ctx,w,h,spec);return await finish({waterEdge:null,soilEdge:null,registeredJunction});}
+   if(spec.nativeOwnership){const nativeOwnership=await prepareNativeOwnership(doc,ctx,w,h,spec.nativeOwnership);return await finish({waterEdge:null,soilEdge:null,nativeOwnership});}
    const nativeCorrections=await applyNativeSceneryCorrections(doc,ctx,w,h,spec);
    const correctedOriginal=nativeCorrections&&spec.opaqueWaterPolygonsWorld?.length?ctx.getImageData(0,0,w,h):null;
    const soilEdge=/^(region-transition|peninsula-ground|peninsula-head|coastal-link)$/.test(spec.kind)?featherExteriorSoil(ctx,w,h,spec.width,spec.height):null;
@@ -68,11 +79,7 @@ async function prepare(doc,spec){
    const shape=(spec.ownedContour?'<path d="'+path(spec.ownedContour)+'" fill="white" filter="url(#edge)"/>':'<rect x="'+inset+'" y="'+inset+'" width="'+(w-2*inset)+'" height="'+(h-2*inset)+'" fill="white" filter="url(#edge)"/>')+(spec.opaqueTop?'<rect x="3" y="0" width="'+(w-6)+'" height="8" fill="white"/>':'');
    const svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+w+'" height="'+h+'"><defs><filter id="edge" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="'+sigma+'"/></filter><mask id="owned" maskUnits="userSpaceOnUse" x="0" y="0" width="'+w+'" height="'+h+'"><rect width="100%" height="100%" fill="white"/><g fill="black">'+holes+'</g></mask></defs><g mask="url(#owned)">'+shape+'</g></svg>';
    const alpha=new doc.defaultView.Image();alpha.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);await alpha.decode();ctx.globalCompositeOperation='destination-in';ctx.drawImage(alpha,0,0);
-   const bytes=ctx.getImageData(0,0,w,h).data;let probe=null;for(let y=16;y<h&&!probe;y+=19)for(let x=16;x<w;x+=19)if(bytes[(y*w+x)*4+3]===255){probe={x,y,alpha:255};break;}
-   if(!probe)throw Error('地景圖層未能完整顯示。');
-   const waterGlints=spec.waterGlints===false?[]:nativePaintingWaterPoints(bytes,w,h,spec);
-   const blob=await new Promise((resolve,reject)=>canvas.toBlob(b=>b?resolve(b):reject(Error('地景準備失敗。')),'image/png'));
-   return{url:doc.defaultView.URL.createObjectURL(blob),waterEdge,soilEdge,reviewedSoilEdge,waterGlints,...(nativeCorrections?{nativeCorrections}:{}),...(reviewedSnowEdge?{reviewedSnowEdge}:{}),...(reviewedOwnerSeaEdge?{reviewedOwnerSeaEdge}:{}),sourceNative:[source.naturalWidth,source.naturalHeight],crop,probe,spec};
+   return await finish({waterEdge,soilEdge,reviewedSoilEdge,...(nativeCorrections?{nativeCorrections}:{}),...(reviewedSnowEdge?{reviewedSnowEdge}:{}),...(reviewedOwnerSeaEdge?{reviewedOwnerSeaEdge}:{})});
   }finally{canvas.width=canvas.height=1;}
  })().catch(error=>{own.delete(spec.id);throw error;});own.set(spec.id,promise);return promise;
 }

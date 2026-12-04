@@ -1,0 +1,44 @@
+{
+  "id": "peninsula-concentration-railfree",
+  "dateUTC": "2026-12-04T14:43:36.399392+00:00",
+  "generator": "OpenAI image_gen.imagegen",
+  "transparent_background": false,
+  "source": {
+    "path": "/workspace/sutrazen-map/game25D/earth-roads/revisions/coasts/peninsula-concentration-railfree-v1.png",
+    "nativeSize": [
+      1158,
+      1359
+    ],
+    "bytes": 2562195,
+    "sha256": "d74d78c0fff49127c79bba7e7c27213601a5703b90d3e9bc4c3a919fde24af3b"
+  },
+  "originalGeneratedPNG": "/workspace/generated_images/exec-cf8ffc4a-8c94-46bb-9d6b-3936ee10bf72.png",
+  "reference": {
+    "path": "/workspace/sutrazen-map/game25D/earth-roads/assets/peninsula-head-concentration.png",
+    "nativeSize": [
+      1158,
+      1359
+    ],
+    "bytes": 2603601,
+    "sha256": "a60f9d1176b895b083ca20dadf71dceb3ffa34254cd27fbdc63ece849942ea6a"
+  },
+  "promptFile": "/workspace/sutrazen-map/game25D/earth-roads/revisions/coasts/peninsula-concentration-railfree-v1.prompt.txt",
+  "promptSHA256": "37cca312ca1d26d403577739ff8212ddc29cc1f2f49047ad3f50600d6f3ecae6",
+  "processing": "Selected native PNG copied byte-for-byte. No crop, resampling, resizing, RGB edits, alpha edits or upscaling. Root owns explicit scene registration and offline composition.",
+  "resolutionClaim": "Actual native size only; not a 4K claim.",
+  "runtimeChanged": false,
+  "nativeInspection": {
+    "selectedPNGMatchesGeneratedBytes": true,
+    "candidateSizeEqualsReference": true,
+    "imageMode": "RGB",
+    "alphaExtrema": [
+      255,
+      255
+    ],
+    "viewedReferenceBeforeGeneration": true,
+    "viewedGeneratedOriginal": true,
+    "finding": "Single low uninterrupted wooden deck replaces old stone arch, parapets and lamps. Stray little lantern on the left road is gone. Both golden earth approaches and original bamboo/rockbanks remain complete; open water remains under deck.",
+    "runtimeChangedByThisAgent": false,
+    "limitation": "Native-source visual acceptance only. Final prepared masks, source ownership restoration, collision/full-foot clearance, safe shore/boat docking and actor occlusion are parent integration/QA scope."
+  }
+}

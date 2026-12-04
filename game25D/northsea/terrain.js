@@ -18,7 +18,7 @@ const nativeAt=p=>{const q=project(p);return{x:q.x/G.sourceScale,y:q.y/G.sourceS
 const dockWater=G.docks.map(d=>fromPixel(d.point));
 // The authored wet strip reaches every actual dock edge, including the long
 // concentration pier. It relaxes hull clearance only for this boarding strip.
-function isDockApron(x,z){return dockWater.some(d=>Math.hypot(d.x-x,d.z-z)<3.6)||wetDocks.some(d=>inBounds(x,z,d.bounds)&&inside(x,z,d.world));}
+function isDockApron(x,z,approachRadius=3.6){return dockWater.some(d=>Math.hypot(d.x-x,d.z-z)<approachRadius)||wetDocks.some(d=>inBounds(x,z,d.bounds)&&inside(x,z,d.world));}
 function rawAt(x,z){
  let match=null;
  for(const surface of surfaces){if(!inBounds(x,z,surface.bounds))continue;for(const t of surface.triangles){const height=bary(x,z,t);if(height!==null&&(!match||height>match.height))match={surface,height};}}
@@ -34,12 +34,13 @@ function rawAt(x,z){
  const a=G.exitApron,exit=p.x>=a.left&&p.x<=a.right&&p.y>=a.top&&p.y<=a.bottom;
  return{walkable,height:0,kind:'sea',surfaceId:exit?'southwest-sea-exit':'northsea-open-water',pathId:exit?'fjord-approach':'sea-lane',transport:'boat',blockedReason:walkable?null:'chart-edge'};
 }
-export function createNorthseaTerrain({isRegionOpen=()=>true}={}){
+export function createNorthseaTerrain({isRegionOpen=()=>true,boatClearance=G.boatClearance,dockApproachRadius=3.6,deferBoatHull=false}={}){
+ if(!Number.isFinite(boatClearance)||boatClearance<=0||!Number.isFinite(dockApproachRadius)||dockApproachRadius<=0)throw new RangeError('Boat and dock clearances must be positive.');
  const counters={samples:0,motions:0};
  const eligible=id=>{try{return Boolean(isRegionOpen(id));}catch{return false;}};
  function sample(x,z,{radius=0}={}){
   finite(x,'x');finite(z,'z');finite(radius,'radius');if(radius<0)throw new RangeError('Nonnegative radius required');counters.samples++;
-  const q=rawAt(x,z),effectiveRadius=q.transport==='boat'&&!isDockApron(x,z)?Math.max(radius,G.boatClearance):radius;
+  const q=rawAt(x,z),effectiveRadius=q.transport==='boat'&&!deferBoatHull&&!isDockApron(x,z,dockApproachRadius)?Math.max(radius,boatClearance):radius;
   let safe=q.walkable,reason=q.blockedReason;
   if(safe&&effectiveRadius>0)for(let i=0;i<8;i++){
    const a=i*Math.PI/4,s=rawAt(x+Math.cos(a)*effectiveRadius,z+Math.sin(a)*effectiveRadius);
