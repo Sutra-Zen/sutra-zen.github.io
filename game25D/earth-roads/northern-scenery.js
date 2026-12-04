@@ -1,3 +1,5 @@
+import {featherReviewedNorthernSnow} from './snow-edges.js?v=world-earth-roads-1';
+import {retireReviewedNativeObjects} from './native-corrections.js?v=world-earth-roads-1';
 import {CONTINUOUS_PIECES,CONTINUOUS_SCENE} from '../continuous/layout.js?v=continuous-world-1';
 import {featherExteriorWater} from './water-edges.js?v=world-earth-roads-1';
 import {preparedArtRecord,releasePreparedArtURL} from './prepared-art.js?v=world-earth-roads-1';
@@ -28,7 +30,189 @@ const BACKDROP_FRAMES=Object.freeze([0,2360,4720,7080,9440].map((left,index)=>Ob
 // overlap. Their real rock coast replaces the former step; no diagonal alpha
 // cut is used to invent a coastline through snow or a whole boulder.
 const JOIN_NATIVE=1254,JOIN_EDGE_NATIVE=3;
-const JOIN_FRAMES=Object.freeze([2120,4480,6840,9200].map((left,index)=>Object.freeze({id:'northern-join-'+(index+1),left,top:SHORE_DISPLAY_Y,width:640,height:640,sourceTop:0,displayTranslationY:SHORE_DISPLAY_Y,source:new URL('./assets/northern-join-'+(index+1)+'.png',import.meta.url).href})));
+const REVIEWED_JOIN_OWNERSHIP=Object.freeze({
+  "northern-join-4": {
+    "snowEdgeJoin": {
+      "widthLogical": 56,
+      "shadeAware": true,
+      "protectionRimLogical": 12,
+      "polylinesNative": [
+        [
+          [
+            0,
+            80
+          ],
+          [
+            270,
+            80
+          ],
+          [
+            370,
+            130
+          ],
+          [
+            390,
+            210
+          ],
+          [
+            390,
+            295
+          ],
+          [
+            340,
+            325
+          ],
+          [
+            250,
+            345
+          ],
+          [
+            235,
+            380
+          ],
+          [
+            235,
+            490
+          ],
+          [
+            240,
+            580
+          ],
+          [
+            160,
+            600
+          ],
+          [
+            95,
+            630
+          ],
+          [
+            90,
+            655
+          ],
+          [
+            0,
+            675
+          ]
+        ]
+      ],
+      "safeSnowPolygonsNative": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            520,
+            0
+          ],
+          [
+            520,
+            670
+          ],
+          [
+            390,
+            690
+          ],
+          [
+            0,
+            690
+          ]
+        ]
+      ],
+      "protectedNativeRects": [
+        [
+          260,
+          350,
+          660,
+          490
+        ],
+        [
+          235,
+          620,
+          430,
+          705
+        ],
+        [
+          0,
+          676,
+          390,
+          850
+        ],
+        [
+          490,
+          140,
+          650,
+          220
+        ]
+      ]
+    },
+    "retiredNativeObjects": [
+      {
+        "id": "left-frame-cropped-rock-pebble-and-shrub-group-return-complete-underlay",
+        "nativeContour": [
+          [
+            0,
+            80
+          ],
+          [
+            270,
+            80
+          ],
+          [
+            370,
+            130
+          ],
+          [
+            390,
+            210
+          ],
+          [
+            390,
+            295
+          ],
+          [
+            340,
+            325
+          ],
+          [
+            250,
+            345
+          ],
+          [
+            235,
+            380
+          ],
+          [
+            235,
+            490
+          ],
+          [
+            240,
+            580
+          ],
+          [
+            160,
+            600
+          ],
+          [
+            95,
+            630
+          ],
+          [
+            90,
+            655
+          ],
+          [
+            0,
+            675
+          ]
+        ]
+      }
+    ]
+  }
+});
+const JOIN_FRAMES=Object.freeze([2120,4480,6840,9200].map((left,index)=>Object.freeze({id:'northern-join-'+(index+1),left,top:SHORE_DISPLAY_Y,width:640,height:640,sourceTop:0,displayTranslationY:SHORE_DISPLAY_Y,source:new URL('./assets/northern-join-'+(index+1)+'.png',import.meta.url).href,...(REVIEWED_JOIN_OWNERSHIP['northern-join-'+(index+1)]||{})})));
 const FRAMES=Object.freeze([...BACKDROP_FRAMES,...JOIN_FRAMES]);
 export const NORTHERN_SCENERY_FRAMES=FRAMES;
 const NORTH_PIECES=CONTINUOUS_PIECES.filter(piece=>piece.regionId==='northsea');
@@ -109,8 +293,9 @@ async function prepare(doc){
    }finally{canvas.width=canvas.height=1;}
   }
   // The four junctions have their own square native source and never enter the
-  // strips' 105-native-pixel snow ownership algorithm. Interior RGB and land
-  // alpha remain intact; only connected exterior sea and a 3px frame edge join.
+  // strips' 105-native-pixel snow ownership algorithm. Source RGB is retained.
+  // After connected sea and the3px frame edge, J4 additionally selects reviewed
+  // bare snow and returns its cropped object group to the complete underlay.
   for(const frame of JOIN_FRAMES){
    const image=await decode(doc,frame.source);if(image.naturalWidth!==JOIN_NATIVE||image.naturalHeight!==JOIN_NATIVE)throw Error('北岸接續原生尺寸不符。');
    const canvas=doc.createElement('canvas');canvas.width=canvas.height=JOIN_NATIVE;
@@ -125,8 +310,10 @@ async function prepare(doc){
      const at=(y*JOIN_NATIVE+x)*4+3;pixels.data[at]=Math.round(pixels.data[at]*distance/JOIN_EDGE_NATIVE);
     }
     context.putImageData(pixels,0,0);
+    const reviewedSnowEdge=featherReviewedNorthernSnow(context,JOIN_NATIVE,JOIN_NATIVE,frame);
+    const reviewedOwnership=retireReviewedNativeObjects(context,JOIN_NATIVE,JOIN_NATIVE,frame.retiredNativeObjects);
     const blob=await new Promise((resolve,reject)=>canvas.toBlob(value=>value?resolve(value):reject(Error('北岸接續圖層準備失敗。')),'image/png'));
-    const url=doc.defaultView.URL.createObjectURL(blob);entry.assets.push({frame,url,native:{width:JOIN_NATIVE,height:JOIN_NATIVE},ownership:null,outgoingOwnership:null,waterEdge:{...waterEdge,bottomConnectedSea},edgeNative:JOIN_EDGE_NATIVE});await decode(doc,url);
+    const url=doc.defaultView.URL.createObjectURL(blob);entry.assets.push({frame,url,native:{width:JOIN_NATIVE,height:JOIN_NATIVE},ownership:null,outgoingOwnership:null,waterEdge:{...waterEdge,bottomConnectedSea},edgeNative:JOIN_EDGE_NATIVE,...(reviewedSnowEdge?{reviewedSnowEdge}:{}),...(reviewedOwnership?{reviewedOwnership}:{})});await decode(doc,url);
    }finally{canvas.width=canvas.height=1;}
   }
   return entry;
@@ -161,7 +348,7 @@ export async function mountNorthernScenery({host,space='atlas'}={}){
  }
  host.append(root);let disposed=false;
  return{
-  inspect:()=>({version:VERSION,kind:'five unique northern snow forests with four complete shore junctions',space,precompiled:prepared.precompiled===true,frames:prepared.assets.map(({frame,native,ownership,outgoingOwnership,waterEdge,edgeNative})=>({id:frame.id,left:frame.left,top:frame.top,width:frame.width,height:frame.height,source:frame.source,native:{...native},ownership,outgoingOwnership,waterEdge:waterEdge??null,edgeNative:edgeNative??null,uniformScale:frame.width/native.width})),sourcePieces:space==='source'?NORTH_PIECES.map(piece=>({id:piece.id,sourceRect:{...piece.sourceRect},inverseAtlasOffset:{x:-piece.offset.x,y:-piece.offset.y}})):[],images:space==='source'?FRAMES.length*NORTH_PIECES.length:FRAMES.length,alphaCleanup:{opaqueAbove:240,transparentBelow:5},ownership:{overlapLogical:120,overlapNative:OVERLAP_NATIVE,snowBlendNative:SNOW_BLEND_NATIVE,shoreOriginalAlphaFromNativeY:SHORE_PRESERVE_NATIVE_Y,pairedOutgoingRetirementAboveNativeY:SHORE_PRESERVE_NATIVE_Y,opaqueSnowBlendBase:true,treesInBlend:false,RGBChanged:false},uniformScale:FRAME_WIDTH/NATIVE_WIDTH,maskBackend:'native RGBA PNG',canvasAppended:false,perFrameWork:false,disposed}),
+  inspect:()=>({version:VERSION,kind:'five unique northern snow forests with four complete shore junctions',space,precompiled:prepared.precompiled===true,frames:prepared.assets.map(({frame,native,ownership,outgoingOwnership,waterEdge,edgeNative,reviewedSnowEdge,reviewedOwnership})=>({id:frame.id,left:frame.left,top:frame.top,width:frame.width,height:frame.height,source:frame.source,native:{...native},ownership,outgoingOwnership,waterEdge:waterEdge??null,edgeNative:edgeNative??null,...(reviewedSnowEdge?{reviewedSnowEdge}:{}),...(reviewedOwnership?{reviewedOwnership}:{}),uniformScale:frame.width/native.width})),sourcePieces:space==='source'?NORTH_PIECES.map(piece=>({id:piece.id,sourceRect:{...piece.sourceRect},inverseAtlasOffset:{x:-piece.offset.x,y:-piece.offset.y}})):[],images:space==='source'?FRAMES.length*NORTH_PIECES.length:FRAMES.length,alphaCleanup:{opaqueAbove:240,transparentBelow:5},ownership:{overlapLogical:120,overlapNative:OVERLAP_NATIVE,snowBlendNative:SNOW_BLEND_NATIVE,shoreOriginalAlphaFromNativeY:SHORE_PRESERVE_NATIVE_Y,pairedOutgoingRetirementAboveNativeY:SHORE_PRESERVE_NATIVE_Y,opaqueSnowBlendBase:true,treesInBlend:false,RGBChanged:false},uniformScale:FRAME_WIDTH/NATIVE_WIDTH,maskBackend:'native RGBA PNG',canvasAppended:false,perFrameWork:false,disposed}),
   dispose(){if(disposed)return;disposed=true;root.remove();prepared.references--;if(prepared.references===0&&cache.get(doc)===prepared){cache.delete(doc);prepared.assets.forEach(asset=>releasePreparedArtURL(doc,asset.url));}},
  };
 }

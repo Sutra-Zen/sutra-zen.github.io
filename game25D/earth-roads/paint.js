@@ -1,3 +1,4 @@
+import {retireReviewedNativeObjects,retireReviewedWaterContext} from './native-corrections.js?v=world-earth-roads-1';
 import {featherExteriorWater} from './water-edges.js?v=world-earth-roads-1';
 import {REGION_EARTH_ROADS} from './layout.js?v=world-earth-roads-1';
 import {EARTH_ROAD_ASSETS} from './material.js?v=world-earth-roads-1';
@@ -10,6 +11,8 @@ const polygon=p=>'<path d="M'+p.map(v=>v.join(' ')).join('L')+'Z"/>';
 const vector=(w,h,body)=>'data:image/svg+xml;charset=utf-8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="'+w+'" height="'+h+'" viewBox="0 0 '+w+' '+h+'">'+body+'</svg>');
 async function image(doc,src){const e=new doc.defaultView.Image();e.src=src;await e.decode();return e;}
 function structural(record,id){
+ // Old harbor context masks are not complete objects in the new painting.
+ if(REGION_EARTH_ROADS[id]?.retiredOriginalContextIds?.includes(record.id))return false;
  // Walking/height surfaces are intentionally broader than visible masonry.
  // Using them as art cutouts restores old paving, curbs, flowers and rocks in
  // isolated islands across the new soil. Complete native paintings own their
@@ -25,7 +28,7 @@ function structural(record,id){
  return /^(retained-|mixed-kind-path-real-stairs|structural-)/.test(record.reason)&&!(id==='effort'&&record.reason==='retained-path');
 }
 /** Repaint at native density, retaining selected original object contours.
- * The North Sea changes road material only, before its five source fragments move.
+ * The North Sea changes three soil paths and reviewed sea-context alpha, before its five source fragments move.
  * Preparation is once per document, never a scene renderer or animation loop. */
 export const structuralEarthRecords=id=>REGION_EARTH_ROADS[id]?.protectedRecords.filter(r=>structural(r,id))||[];
 export async function preparedEarthSource(doc,id){
@@ -49,8 +52,10 @@ export async function preparedEarthSource(doc,id){
    }
    const nativeBridges=id==='wisdom'?await paintWisdomNativeBridges(doc,g):null;
    const waterEdge=featherExteriorWater(g,s.width,s.height,s.width*1.25,s.height*1.25);
+   const reviewedRetirement=id==='northsea'?retireReviewedNativeObjects(g,s.width,s.height,s.retiredNativeObjects):null;
+   const reviewedWaterRetirement=id==='northsea'?retireReviewedWaterContext(g,s.width,s.height,s.reviewedNativeWaterRetirements):null;
    const blob=await new Promise((resolve,reject)=>base.toBlob(b=>b?resolve(b):reject(Error('地景準備失敗。')),'image/png'));const url=doc.defaultView.URL.createObjectURL(blob);
-   return{url,waterEdge,nativeBridges,native:{width:s.width,height:s.height},generatedNative:{width:fresh.naturalWidth,height:fresh.naturalHeight},structuralRecords:s.protectedRecords.filter(r=>structural(r,id)).map(r=>r.id),mode:id==='northsea'?'native road-only source before island translation':'full native repaint with selected opaque original architectural restoration'};
+   return{url,waterEdge,nativeBridges,reviewedRetirement,reviewedWaterRetirement,native:{width:s.width,height:s.height},generatedNative:{width:fresh.naturalWidth,height:fresh.naturalHeight},structuralRecords:s.protectedRecords.filter(r=>structural(r,id)).map(r=>r.id),mode:id==='northsea'?'original island source with three soil paths and reviewed sea-context alpha retirement before translation':'full native repaint with selected opaque original architectural restoration'};
   }finally{base.width=base.height=layer.width=layer.height=1;}
  })().catch(error=>{own.delete(id);throw error;});own.set(id,promise);return promise;
 }

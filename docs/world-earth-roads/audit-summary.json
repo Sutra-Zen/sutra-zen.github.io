@@ -1,0 +1,96 @@
+{
+  "phase": "candidate-11-static",
+  "baseline": "3bd4fb0a399071274277aac0c179a2569d3e9249",
+  "sourceStable": true,
+  "protectedSources": "pass",
+  "artwork": "metadata-pass-visual-validation-separate",
+  "prepared": "source-encoding-and-bound-RGBA-pass-with-recorded-ULP-differences",
+  "counts": {
+    "regional": 7,
+    "scenery": 50,
+    "northern": 9,
+    "nativeCorrections": 1,
+    "restrictedRoadRepairs": 0,
+    "wholeNativeCorrections": 1,
+    "nestedSourceCorrections": 2,
+    "activeUses": 69,
+    "uniqueActivePNGs": 69
+  },
+  "preparedCounts": {
+    "regions": 7,
+    "scenery": 50,
+    "northern": 9,
+    "materials": 1
+  },
+  "preparedPNGs": 67,
+  "preparedBytes": 181830978,
+  "preparedFullNativePixels": 96034225,
+  "nonProportionalFrames": [
+    {
+      "id": "peninsula-head-ethics",
+      "aspectDeviationPercent": 17.108241246172273
+    }
+  ],
+  "unusedNewPNGs": 0,
+  "unexpectedBaselineChanges": [],
+  "unexpectedNewAppFiles": [],
+  "assetErrors": [],
+  "preparedErrors": [],
+  "preparedWarnings": [
+    {
+      "section": "regions",
+      "id": "wisdom",
+      "kind": "Node versus Chromium computed Math ULP difference; not a source/hash change",
+      "count": 10,
+      "maxAbsoluteDifference": 5.684341886080802e-14,
+      "note": "This CPU oracle uses strict key/type/array/string comparison plus1e-9 numeric tolerance and records every exact difference. The runtime manifest descriptorPolicy is recorded separately; native WebKit visual validation is not inferred from this CPU comparison."
+    },
+    {
+      "section": "regions",
+      "id": "northsea",
+      "kind": "Node versus Chromium computed Math ULP difference; not a source/hash change",
+      "count": 2,
+      "maxAbsoluteDifference": 5.684341886080802e-14,
+      "note": "This CPU oracle uses strict key/type/array/string comparison plus1e-9 numeric tolerance and records every exact difference. The runtime manifest descriptorPolicy is recorded separately; native WebKit visual validation is not inferred from this CPU comparison."
+    }
+  ],
+  "paintingWater": {
+    "paintings": 50,
+    "pointCount": 263,
+    "result": "metadata-consistent-visibility-separate"
+  },
+  "nativeBridges": {
+    "patches": 9,
+    "result": "original-recipe-and-prepared-metadata-pass-browser-pixels-separate"
+  },
+  "nestedCorrections": {
+    "authoringUses": 2,
+    "compiledRowsAdded": 0,
+    "result": "nested-source-and-prepared-parent-composition-metadata-pass-visual-separate"
+  },
+  "ownerSeaEdge": {
+    "enabledPaintings": 8,
+    "totals": {
+      "gatePixels": 3439618,
+      "protectedLandPixels": 5523454,
+      "bottomConnectedSeaPixels": 3439618,
+      "alphaChangedPixels": 543951,
+      "foamLikeAlphaChanged": 29095,
+      "RGBChanged": 0,
+      "pixelsOutsideSeaAlphaChanged": 0,
+      "protectedLandAlphaChanged": 0,
+      "disconnectedAlphaChanged": 0
+    },
+    "result": "owner-relative-sea-metadata-guards-pass-visual-separate"
+  },
+  "claims": {
+    "sourceAndAssetMetadata": true,
+    "compiledProofBound": true,
+    "visual": false,
+    "functional": false,
+    "physicalSafari": false,
+    "PWA": false,
+    "publication": false
+  },
+  "next": "Parent must integrate final frozen browser/CPU/touch/native-WebKit results and exact managed Pages release proof separately."
+}

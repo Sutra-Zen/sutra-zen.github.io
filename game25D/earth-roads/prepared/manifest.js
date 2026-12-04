@@ -4,9 +4,9 @@ export const PREPARED_ART={
   "version": "world-earth-roads-1",
   "descriptorPolicy": "strict-structure-with-finite-number-absolute-tolerance",
   "descriptorNumericTolerance": 1e-9,
-  "builtUTC": "2026-12-04T04:40:29.344Z",
+  "builtUTC": "2026-12-04T10:43:43.700Z",
   "builder": "scripts/build-game25d-prepared-art.mjs",
-  "sourceSnapshotSHA256": "7e1e274127601aaa0da27b77815deac22a1b7e8e382343e91b63b7d3296d8906",
+  "sourceSnapshotSHA256": "c500b4479ea0c8f157e8c2ec06c133017ba8579f9c15b76aef24fbf9d83cf5d0",
   "inputs": {
     "game25D/README.md": "76416d805d670e946805c1569f4c576c19a0ffe55b238daa923515de99bf7e1a",
     "game25D/ambient-drift.css": "016e961a649f0d8d67ca693e2d1f0d19f466e395abc5f60c3ccf8356d5b74c85",
@@ -50,7 +50,7 @@ export const PREPARED_ART={
     "game25D/bamboo/review/world-router.json": "34af8c53acf90f797ba5d0076f5768fde9fcdbc2fa54144cd48d495318e8f6b8",
     "game25D/bamboo/routes.js": "1608d041321ce4e8350407d5574fe85101aa86ded80f0e4514e1651bf50404d1",
     "game25D/bamboo/terrain.js": "de0da6e0a752f54885f806910478f5d436661c9d5653b1eca6cda36bf1f05083",
-    "game25D/continuous/artwork.js": "cbf6b0f450f15a0625189f003da04eed08ff081e97fe4bbbd05065b8a25caf61",
+    "game25D/continuous/artwork.js": "ac857d65df632300b9b263056631b02852b10c429b1de2c4bf687451a2b18572",
     "game25D/continuous/assets/README.md": "2290954a619d82c35e39162886fbf353a1605ac91c86b925ddef1f849f08046c",
     "game25D/continuous/assets/bamboo-wisdom-earth-road-v1.png": "7525cbb4fd2b9cb7f1c7529fbca047ff76554452842ebbd9d48952120af83614",
     "game25D/continuous/assets/bamboo-wisdom-earth-road-v1.prompt.txt": "80e8a514230ddac403ce9a30284a75a572414967c17f2bade8f4687c12e2faf3",
@@ -176,9 +176,9 @@ export const PREPARED_ART={
     "game25D/earth-roads/assets/effort-earth-roads.png": "484821ed97cdfdf60d3ead5ac94531273cb60e9c4bbcded62713c3f1fc020fe0",
     "game25D/earth-roads/assets/effort-earth-roads.prompt.txt": "c56d1a5418d07ffeee3614ef0bbb62132a435e8dc3ea82730f33bc57426edc86",
     "game25D/earth-roads/assets/effort-earth-roads.provenance.json": "98a64afd3acd7d3530394242ca3154c97f9cc1e52288da0e6a89f58388f44b08",
-    "game25D/earth-roads/assets/effort-timber-short-span.png": "b91c67920b3146ea183f7ef4b34f37007aa2700b832acb5a1248749b8c351728",
-    "game25D/earth-roads/assets/effort-timber-short-span.prompt.txt": "03ba2378a65c85c123c5b5e2bfbac712bc371ba12fc9ee60d5373cc328071c3d",
-    "game25D/earth-roads/assets/effort-timber-short-span.provenance.json": "a65ea943ef7ac5d543ce11547f6ded9076cece4f6c4193ba711c51aebaa5bff3",
+    "game25D/earth-roads/assets/effort-timber-short-span.png": "aaefe582dcff47f7a2ca88ca40ed473e0ce7d3c93870c5d0e27fc3f6b9d95a81",
+    "game25D/earth-roads/assets/effort-timber-short-span.prompt.txt": "b679e1ea6ec6a557e690fb95e24d8ed076870e61288dc32e09654a8edf73dd1c",
+    "game25D/earth-roads/assets/effort-timber-short-span.provenance.json": "906b9ccc604b151495b94d675a99dfde3d8f2298f62ceec451e9fc265b558eb0",
     "game25D/earth-roads/assets/fjord-earth-roads.png": "39e3b9046ee70875fa989ef7f5104027c1943bfcfa2a5e9af6285efd823fdb34",
     "game25D/earth-roads/assets/fjord-earth-roads.prompt.txt": "9e15fb89e2ebd4ee7f16b5f573c1e226325a1287d7094945bda74045df7e1ff4",
     "game25D/earth-roads/assets/fjord-earth-roads.provenance.json": "a85db61889ba9cb5ad53f48814ac7b51d0e3835c557f9f64a3f2c1c3dadad98d",
@@ -197,6 +197,9 @@ export const PREPARED_ART={
     "game25D/earth-roads/assets/harbor-west-full.png": "534c8bf3eabe96ee315ef874c173dfcd690fb7eede7180ac186db3268a2338f6",
     "game25D/earth-roads/assets/harbor-west-full.prompt.txt": "add5d041e3909c4345204ea56bb42d3ba33c071fe1abfcc7cfba7858c4f30a1f",
     "game25D/earth-roads/assets/harbor-west-full.provenance.json": "d03d548e4f9846a5e14fe4882a73bc3985dba7e892456a053b5fc1c00abd4188",
+    "game25D/earth-roads/assets/northern-calm-four-complete.png": "a0b462c8f8500065acfb88ee185ccb1e7d2dc10fc2f984c0b948de0f36e5498a",
+    "game25D/earth-roads/assets/northern-calm-four-complete.prompt.txt": "40934d476626c29636d51fac57f7dddcf67e4e8e8ccdb32174f598414e40cb99",
+    "game25D/earth-roads/assets/northern-calm-four-complete.provenance.json": "003555f6c7cf2397cfc4b5b4a7981d3c7ccd62b5a08a88b6bc343e22e8040432",
     "game25D/earth-roads/assets/northern-coast-1.png": "e93e3fc66110b6155748829035d832fc71db3ef2733daa9f5637691cca7ebdd4",
     "game25D/earth-roads/assets/northern-coast-1.prompt.txt": "4153b9346038bdf9a38c8d3f09df3218856c5bcf8e2bf46abaf22a0becf238ef",
     "game25D/earth-roads/assets/northern-coast-1.provenance.json": "4a841baf49d1f700bad892c93b1c4b5dd464d2c8c25d06be5ce1a46b08e65e65",
@@ -212,6 +215,18 @@ export const PREPARED_ART={
     "game25D/earth-roads/assets/northern-coast-5.png": "8cf665c1e12e0aaee2fe1b776a754e1ca716b1cabfe85bc0e32d040dac3b1790",
     "game25D/earth-roads/assets/northern-coast-5.prompt.txt": "5587036a36675c7a171a443daec23757bf9327c53b6965c40deb9535eed6cf10",
     "game25D/earth-roads/assets/northern-coast-5.provenance.json": "2ca7736fb919f589f6f133925a7f7b838307b6b9b22b011f2a851a1fe69bd62d",
+    "game25D/earth-roads/assets/northern-discrimination-complete.png": "1e5cf61e97060c4905f1db9dc993a404c70edbd0191686d3f831f5122541a034",
+    "game25D/earth-roads/assets/northern-discrimination-complete.prompt.txt": "79499d5de55185e7519c5434892ab165dc0ee8b1c86d61940527dd3d0201c8da",
+    "game25D/earth-roads/assets/northern-discrimination-complete.provenance.json": "a63490d767880b062cc2ea3c00a0322a020e1a6c0a52821fcc902c59a5833dd4",
+    "game25D/earth-roads/assets/northern-discrimination-east-junction.png": "65c37ee2602f2ac1f53828d9c7891cb14050225069514333ef6b2cfc3cd67a97",
+    "game25D/earth-roads/assets/northern-discrimination-east-junction.prompt.txt": "3a4f7eeb33a455bac3a65b82a5565aa0556aced18350128e95fc8f3f102307ed",
+    "game25D/earth-roads/assets/northern-discrimination-east-junction.provenance.json": "57324a297331dd43bb362c58e738b40c84574262baf1b4d32dce85ce4ab257c1",
+    "game25D/earth-roads/assets/northern-discrimination-west-junction.png": "26e264d4aefea11220f677483ca0d9450cfbe018e2363014f9b9482ea0090c7f",
+    "game25D/earth-roads/assets/northern-discrimination-west-junction.prompt.txt": "8aada7ea4f0efefd4fd1df5f03f9c1e5f87d9ee4a1df92c08843e3c8ab8c176e",
+    "game25D/earth-roads/assets/northern-discrimination-west-junction.provenance.json": "f50c2bb01ea2a422621488b2e022e1e0196be553fa431fc6d940b19067a7a3ec",
+    "game25D/earth-roads/assets/northern-effort-complete.png": "afe45a827f15b57d2739d7742a9f7d4992beff6ab206c7b68be5bf32730ca76b",
+    "game25D/earth-roads/assets/northern-effort-complete.prompt.txt": "044cddcc7a0bbadeac7c8199b1d122643a2cd69fd8de6c2ff9c193c3e1c73811",
+    "game25D/earth-roads/assets/northern-effort-complete.provenance.json": "32a96c4372c7e2aa8a7c9f7917144f0c316beda91506c5704dd21ed64f87b8d6",
     "game25D/earth-roads/assets/northern-join-1.png": "79192c1d4b3a9505bba3c39dc4d744e8c93d91c4c45cf93fa6f2d24b57a6477f",
     "game25D/earth-roads/assets/northern-join-1.prompt.txt": "c481fcc941611c23cf393312dea150305ff225763988cb57d4c1949cdfcf9d71",
     "game25D/earth-roads/assets/northern-join-1.provenance.json": "f6f230e6a7a0820f2db0ca5bb3ed382abe0c672baf885813792405136e826fd4",
@@ -224,6 +239,24 @@ export const PREPARED_ART={
     "game25D/earth-roads/assets/northern-join-4.png": "08bab906ba1a1e1016e4878ca7bccf40bd62eb35b0b4d70283e6ba2db6c2f9d0",
     "game25D/earth-roads/assets/northern-join-4.prompt.txt": "eb75a3aab34c1af09eb69170a7c393df8cb2fea97b6b549db74bc43ee88ae22e",
     "game25D/earth-roads/assets/northern-join-4.provenance.json": "1310150c4b8ad0aa766e6cfe545a9e36ebda64c9133dae979fa29f40f3ab6323",
+    "game25D/earth-roads/assets/northern-mindfulness-apex-correction.png": "07872d900cd69002a8030c1517f40438f6878181d4bcf8c60988fc196a36e9ca",
+    "game25D/earth-roads/assets/northern-mindfulness-apex-correction.prompt.txt": "a14ccb8f57077bafa3807d299603ccff8921efcac5a84d8ab437a03dc290acb8",
+    "game25D/earth-roads/assets/northern-mindfulness-apex-correction.provenance.json": "6ad2938367b59247cb709b319b2978497f409462f632f3fed846c06eddc57689",
+    "game25D/earth-roads/assets/northern-mindfulness-complete.png": "7931884d3db779a3fbf6f40c5c8904b9f34814c13a6cc2e0a41e085bc16a4eec",
+    "game25D/earth-roads/assets/northern-mindfulness-complete.prompt.txt": "95b7d0f7bde98155003108b1589166de64bf6e309a57ad8d182262ed66b09c25",
+    "game25D/earth-roads/assets/northern-mindfulness-complete.provenance.json": "62597a605519108728b354724af81ad7cc7dabb80f31969b92d48a0468a129c5",
+    "game25D/earth-roads/assets/northern-mindfulness-dock-correction.png": "e3a0f00663e9d0a7993f939ef9972223af014d64da9bd61b5c218d4eb91adde9",
+    "game25D/earth-roads/assets/northern-mindfulness-dock-correction.prompt.txt": "44a3774c9a2c7307c460c8d9b4045e8bd6c4f971da7371a9a6ff9ae7839580de",
+    "game25D/earth-roads/assets/northern-mindfulness-dock-correction.provenance.json": "ec5440f5ad97d6bfe7f4230dec203c75aa7b0b2cd3fdedb6fd47559777f7afa0",
+    "game25D/earth-roads/assets/northern-peak-calm-east-junction.png": "af1256b9732ec5c239e598ef805375b21bd8d88a0cd2ab8dc7f7e949521130e8",
+    "game25D/earth-roads/assets/northern-peak-calm-east-junction.prompt.txt": "4e0a02db2084620a518ce249f50ea3032383be957da19961ee3b4e2471d16667",
+    "game25D/earth-roads/assets/northern-peak-calm-east-junction.provenance.json": "4e83f4c5754e851c028365e95be6879aa17de1d48494fd525b921d059cf33c6c",
+    "game25D/earth-roads/assets/northern-peak-calm-west-junction.png": "4babbd60be6cb596e328884d132a32e1a15dbceada5efae2a65b48729582ee26",
+    "game25D/earth-roads/assets/northern-peak-calm-west-junction.prompt.txt": "323f91a2a125549c8b831f330c0ac8b4f5cb66d1b08f958905f789c61666efd1",
+    "game25D/earth-roads/assets/northern-peak-calm-west-junction.provenance.json": "f11f6d9c3c235198fc726eb752f2bdce81d9ea4d80bc16845e0b2cbfb3c7a0b7",
+    "game25D/earth-roads/assets/northern-peak-effort-west-junction.png": "79d16c8398f8dc3e093ce8f353e8400e1d510b831170cf65cb7ec266f657b8ab",
+    "game25D/earth-roads/assets/northern-peak-effort-west-junction.prompt.txt": "7ff860e16b173875b34264dd15b4bc2b33a3012eb0b79517945fbe34ce1e9ead",
+    "game25D/earth-roads/assets/northern-peak-effort-west-junction.provenance.json": "f18254c009337c9473dbf3422565a4f90cead5c9ff20f800a525e2a174b13a2b",
     "game25D/earth-roads/assets/northsea-earth-roads.png": "30c92f1db20e27ed627b7a14d4c53f2f39a647ac188afe820a52fd7eaf06d238",
     "game25D/earth-roads/assets/northsea-earth-roads.prompt.txt": "2410360b4c229d2ac733783e3aeda2cf582d2a9830d5561f012a109260e8fac4",
     "game25D/earth-roads/assets/northsea-earth-roads.provenance.json": "3c9d110f0d119d162681658ccbebdb9f62dfca26f9e21c13f84f292e5e348c75",
@@ -287,18 +320,23 @@ export const PREPARED_ART={
     "game25D/earth-roads/assets/wisdom-wp-full-junction.png": "1bd354418f2a9b843e59c20fd89eaf19e4cbe2d25a5d3972ce694b8df3c2d5d4",
     "game25D/earth-roads/assets/wisdom-wp-full-junction.prompt.txt": "cbb47f5960a276241ad1ecb6134280fbb507fce1bd2596f1ee6f389cb634a03d",
     "game25D/earth-roads/assets/wisdom-wp-full-junction.provenance.json": "3ff13165a4886a94847a1e3584c69ca7314c171582e614943879b356c99ba98b",
-    "game25D/earth-roads/layout.js": "2c8ea8a985d6c944975db080800dc83a9682565016faf7a98bd37885eba8ba4e",
-    "game25D/earth-roads/material.js": "1036ad671519b3855c2ba8b297acc9510d5dfd8aad19a59f3eaaed69365eaa9a",
-    "game25D/earth-roads/northern-scenery.js": "5f7ac0cbc38f5ff6b1c1b94447c53460b7ab69b623bd3113463071572bd9542a",
+    "game25D/earth-roads/layout.js": "128341541d6cf0e3a5576ae8af1fd04634c78a2a5b7f89e0ad6fefe43e48960b",
+    "game25D/earth-roads/material.js": "bb93042d427e2db73a424b61ece9ab51338accecbcc54885a14369f9074771ca",
+    "game25D/earth-roads/native-corrections.js": "64deb8e5d2b457ed158b34ad0d9e67b9b0485548c28437fff113c9397201367e",
+    "game25D/earth-roads/northern-scenery.js": "6aa802b4134ca0932b47396c800437daf8405eb0f62ce3ab29355572734477b7",
+    "game25D/earth-roads/northsea-context.js": "da650daba39705e65fd5b3d7743ef772e0c1c5d2cdc4d97f4cd6e3cefe01bc79",
     "game25D/earth-roads/ocean-material.js": "ab149639a72b2cdc55e0b80dd26b4f8784a9589fff98c3851d47ffdb313a0662",
-    "game25D/earth-roads/paint.js": "29afd968d99de71df28c19f32fe3cd121e2341133eca7e5eae80bd18e2d6d23c",
+    "game25D/earth-roads/owner-sea-edges.js": "91e32b2455f6c87f1b9dbc4cdb086459efbc97fe8fc89e7174e057f7305b1129",
+    "game25D/earth-roads/paint.js": "ae2aa32421d1f81e043990dc05e78c71cb0331935fd0d9f26ea003fdfae3de8a",
     "game25D/earth-roads/painting-water.js": "50b3d2d66b9f2d7b9778e1f0758833154ffa29c15a152cad4373b6362e8f25cd",
+    "game25D/earth-roads/peak-paintings.js": "bb71bf56aeb2c685d1d0ace94103da266aa7500dda9eb976312c5ee3d383997c",
     "game25D/earth-roads/prepared-art.js": "d42753caa358f2737c1bd280736436ac125651ec1d7f54b8dec7ee9f333f5622",
     "game25D/earth-roads/road-repairs.js": "4a0ee726f3e7f8a54b353e4ac81a7bfddd9063b694dc7ca70b90dc21b93f6fa1",
-    "game25D/earth-roads/scenery-layout.js": "d0961566c438de723df6806cd736e53a206a58bb945feca4b72c834bd90f30e0",
-    "game25D/earth-roads/scenery.js": "a64f83895e4dfe93a0d6d25d0e8f758c1079aa62eb4f3199cc733517791248f6",
-    "game25D/earth-roads/soil-edges.js": "bef0f17ac5b2c9470cf21aba87c76fbc2ebf06c76624c4664d2ac2e3a1cbe31e",
-    "game25D/earth-roads/water-edges.js": "20ac1ebeed53fe4b755a19ea0ba93f7614d9d96495ab172b2fba46d0ca7aa38d",
+    "game25D/earth-roads/scenery-layout.js": "35140efa8d50b760b6e65f105bbb1f3350ef491b82c0d4729b146f2cb1bb18fa",
+    "game25D/earth-roads/scenery.js": "1ffd9841020408edd72b50bedef93217c66afa693b428011bdae1a03248cb321",
+    "game25D/earth-roads/snow-edges.js": "ad625db24c1b76acfe2db0c80e4536db3b7601868430fd872c89961f8e13b84f",
+    "game25D/earth-roads/soil-edges.js": "faa452523d0040c8b95c41ab08a52bc91e6c7afc0a23fed3cddd25d3912cb58b",
+    "game25D/earth-roads/water-edges.js": "b6e046fc7e3011dea7c7db390a3e38476a3770c948bce00d78db1a4fc7469294",
     "game25D/earth-roads/wisdom-bridges.js": "41ab16940a8884396a50e7fa8f3850640ebfbb52b990b532a1182a1713d14110",
     "game25D/effort/README.md": "c380fd2d53290297fc07c1773e6dba4cecdf77282ad0fd23fb7c6be2eefd0cee",
     "game25D/effort/assets/effort-approved-draft-v2.png": "237bb570ad955300ae51ca011333cb9971882222ffb6bc7a0cc96e093a5f2be7",
@@ -383,7 +421,7 @@ export const PREPARED_ART={
     "game25D/northsea/assets/ocean-water-tile.provenance.json": "ef9f462a8e9ac7510df1fcadff44860d073dd0c2cf5b61e68c4290082c5a1508",
     "game25D/northsea/boat-model.js": "55fb84c229638e21592618f24c510aeaf98a8034dc63631cfc0cab297717f88e",
     "game25D/northsea/chart-art.css": "af90a26d63a046a7e8566a073313d1a99f2cacc284485e74a6e8b05f2bce80c0",
-    "game25D/northsea/chart-art.js": "b1af4997e56baee9a4cc0afd1a76b993e303d49c05a6dd6126080d20fdd41f4a",
+    "game25D/northsea/chart-art.js": "8de2dda0491a9ea0cda4385458bd2d4fef665591b97da655d023ed7bddfbdf19",
     "game25D/northsea/geography.js": "7f43bf42348d536fc0541f6fa37a489ed9876d25b825ef41d59407cc2c918638",
     "game25D/northsea/index.html": "2940e209b83685ef26eb72c07c18ed733b445adf3d2582e485f777ea4405fab7",
     "game25D/northsea/layout.js": "5ac43a658e32ac3740f52c77aeb77586672a9bddffe7c4689b5ee7d167ce1d34",
@@ -616,7 +654,7 @@ export const PREPARED_ART={
     "game25D/world/validate-modules.mjs": "83389cd8143bcbb2f24ce27082afc9d0f54520a9f8592dfbda9312cfa594ea47",
     "game25D/world/world.css": "1c92562a653e3a05ff3506fdc1941f00ec882314927b88ddc55893ab30d1d1fb",
     "game25D/world/world.js": "89a02dcf3abed44dc3707c1bf8ab418d18af6ea2a0c5be23fab3526128e41647",
-    "scripts/build-game25d-prepared-art.mjs": "ae6198c447f727dae0c9ed90458ce086630a18a9415e1e9c13d878db153a305f"
+    "scripts/build-game25d-prepared-art.mjs": "875bac61461a1a42eaaf138c3662d69d705fbc825b63e8f71537c657c7f3335a"
   },
   "assets": {
     "regions": {
@@ -20442,6 +20480,8 @@ export const PREPARED_ART={
             ],
             "version": "wisdom-native-bridges-1"
           },
+          "reviewedRetirement": null,
+          "reviewedWaterRetirement": null,
           "structuralRecords": [
             "beach-foreground-boulder",
             "wheel-plinth",
@@ -26300,6 +26340,8 @@ export const PREPARED_ART={
             "width": 1672
           },
           "nativeBridges": null,
+          "reviewedRetirement": null,
+          "reviewedWaterRetirement": null,
           "structuralRecords": [
             "dock-front-pillar-left",
             "dock-front-pillar-right",
@@ -33795,6 +33837,8 @@ export const PREPARED_ART={
             "width": 1671
           },
           "nativeBridges": null,
+          "reviewedRetirement": null,
+          "reviewedWaterRetirement": null,
           "structuralRecords": [
             "left-shop-row-interior",
             "right-shop-row-interior",
@@ -41813,6 +41857,8 @@ export const PREPARED_ART={
             "width": 1672
           },
           "nativeBridges": null,
+          "reviewedRetirement": null,
+          "reviewedWaterRetirement": null,
           "structuralRecords": [
             "oasis-freshwater-basin",
             "oasis-west-low-seat",
@@ -41838,22 +41884,22 @@ export const PREPARED_ART={
         }
       },
       "fjord": {
-        "file": "regions-fjord.88e1377bf645a79f.png",
+        "file": "regions-fjord.960525854c11dbc7.png",
         "native": [
           1671,
           941
         ],
-        "bytes": 4157098,
-        "pngSHA256": "88e1377bf645a79ff2cca8a94730104e85b0894082593c74c931566a2cef1c62",
-        "rawBlobSHA256": "0974e760d0141cd492f225e38f51ef5c74fb9cd7ada5a2efa7c0b048d9747a70",
-        "rgbaSHA256": "f236416683960266562106a2904e63e94e6bcd47a6dab32571aaa7ed63ee5788",
+        "bytes": 4156980,
+        "pngSHA256": "960525854c11dbc71dfc89abcead845ff5b03c16a40e80b7addc23d759456bf0",
+        "rawBlobSHA256": "63b6dad2812b7d15df4e95b6fddffcff3f4e2492e97921cf9cd00822dd7ccc6e",
+        "rgbaSHA256": "3ccd0e9ece552b7857eb19cad0bb2e4573c07264ce61f9e87aa051d92b456331",
         "compression": {
           "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
-          "rawBlobBytes": 4407020,
-          "publishedPNGBytes": 4157098,
-          "rawIDATBytes": 4394087,
-          "level9IDATBytes": 4157041,
-          "scanlineSHA256": "75959935cc860db3505f81d63de49ab39be3077995da64055c75eb110f8e532d",
+          "rawBlobBytes": 4406937,
+          "publishedPNGBytes": 4156980,
+          "rawIDATBytes": 4394004,
+          "level9IDATBytes": 4156923,
+          "scanlineSHA256": "cbfa38db6f063a31148e0126ed6ea5ea733681d71e481303eda3cf1358b07cd4",
           "scanlinesEqual": true,
           "IDATRecompressed": true
         },
@@ -50740,6 +50786,10 @@ export const PREPARED_ART={
               "reason": "structural-pier"
             }
           ],
+          "retiredOriginalContextIds": [
+            "far-quay-east-lantern-base",
+            "far-quay-open-rail-0"
+          ],
           "roadIds": [
             "near-full-painted-coastal-road",
             "far-peninsula-coastal-ramp"
@@ -50984,6 +51034,8 @@ export const PREPARED_ART={
             "width": 1671
           },
           "nativeBridges": null,
+          "reviewedRetirement": null,
+          "reviewedWaterRetirement": null,
           "structuralRecords": [
             "lighthouse-stone-foundation",
             "near-pier-west-stone-post",
@@ -51010,7 +51062,6 @@ export const PREPARED_ART={
             "far-gate-west-foot",
             "far-gate-east-foot",
             "far-quay-lantern-base",
-            "far-quay-east-lantern-base",
             "far-quay-crate-cluster",
             "far-harbor-shed-interior",
             "far-coastal-wall-west",
@@ -51043,7 +51094,6 @@ export const PREPARED_ART={
             "far-gate-west-column",
             "far-gate-east-column",
             "far-market-eave",
-            "far-quay-open-rail-0",
             "far-quay-open-rail-1",
             "far-quay-open-rail-2",
             "far-quay-open-rail-3",
@@ -61156,6 +61206,8 @@ export const PREPARED_ART={
             "width": 1672
           },
           "nativeBridges": null,
+          "reviewedRetirement": null,
+          "reviewedWaterRetirement": null,
           "structuralRecords": [
             "mindfulness-north-west-lantern",
             "mindfulness-north-east-lantern",
@@ -61225,22 +61277,22 @@ export const PREPARED_ART={
         }
       },
       "northsea": {
-        "file": "regions-northsea.e8998f2b1a216408.png",
+        "file": "regions-northsea.409676265f1fce50.png",
         "native": [
           1672,
           941
         ],
-        "bytes": 4101926,
-        "pngSHA256": "e8998f2b1a2164087a65f0b60c2881047de5dbfa9cd2860aa69ed508070da62b",
-        "rawBlobSHA256": "a7e57bec52ce61ffc61ab336a0da7d8a2f9655b2df9a9f840e2b6168a6ad06b6",
-        "rgbaSHA256": "a543db3f7e16f613b556ac8972f08702b26b34a7e3d3611d518498a27fe31904",
+        "bytes": 4088846,
+        "pngSHA256": "409676265f1fce5063a574f94b20d3f2ad8cc0610013c59f32528fd72c11b042",
+        "rawBlobSHA256": "2405979b61a49c0ff79fa45246f1aafbfc35eedab39f501ca4f4e1c14d1f1222",
+        "rgbaSHA256": "0cff43114091c478d8cff1f871f5dc4b34bf611462d2fc6e9d64228adc45f422",
         "compression": {
           "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
-          "rawBlobBytes": 4337389,
-          "publishedPNGBytes": 4101926,
-          "rawIDATBytes": 4324660,
-          "level9IDATBytes": 4101869,
-          "scanlineSHA256": "2aa286427b3bd9e6c1b626d420a4270d26f03284b2f886bd1ceef69831df046d",
+          "rawBlobBytes": 4322238,
+          "publishedPNGBytes": 4088846,
+          "rawIDATBytes": 4309545,
+          "level9IDATBytes": 4088789,
+          "scanlineSHA256": "32a4d82ebcd29e9593b5933b8d600ed685f611be34dfd5e8dd425c0232812993",
           "scanlinesEqual": true,
           "IDATRecompressed": true
         },
@@ -67927,6 +67979,834 @@ export const PREPARED_ART={
               "reason": "structural-stupa-stairs"
             }
           ],
+          "retiredNativeObjects": [
+            {
+              "id": "original-faith-upper-floating-ice-context",
+              "nativeContour": [
+                [
+                  276,
+                  295
+                ],
+                [
+                  286,
+                  291
+                ],
+                [
+                  301,
+                  288
+                ],
+                [
+                  315,
+                  283
+                ],
+                [
+                  331,
+                  282
+                ],
+                [
+                  347,
+                  286
+                ],
+                [
+                  367,
+                  290
+                ],
+                [
+                  372,
+                  297
+                ],
+                [
+                  370,
+                  307
+                ],
+                [
+                  357,
+                  314
+                ],
+                [
+                  338,
+                  319
+                ],
+                [
+                  322,
+                  319
+                ],
+                [
+                  309,
+                  317
+                ],
+                [
+                  293,
+                  317
+                ],
+                [
+                  278,
+                  312
+                ]
+              ]
+            },
+            {
+              "id": "original-faith-lower-floating-ice-context",
+              "nativeContour": [
+                [
+                  330,
+                  314
+                ],
+                [
+                  340,
+                  308
+                ],
+                [
+                  356,
+                  306
+                ],
+                [
+                  372,
+                  305
+                ],
+                [
+                  391,
+                  309
+                ],
+                [
+                  402,
+                  315
+                ],
+                [
+                  399,
+                  327
+                ],
+                [
+                  386,
+                  333
+                ],
+                [
+                  368,
+                  335
+                ],
+                [
+                  349,
+                  335
+                ],
+                [
+                  333,
+                  330
+                ]
+              ]
+            },
+            {
+              "id": "original-energy-floating-ice-context",
+              "nativeContour": [
+                [
+                  628,
+                  293
+                ],
+                [
+                  703,
+                  293
+                ],
+                [
+                  703,
+                  318
+                ],
+                [
+                  628,
+                  318
+                ]
+              ]
+            }
+          ],
+          "reviewedNativeWaterRetirements": [
+            {
+              "id": "original-wisdom-horizontal-water-reflections",
+              "retiredCoresNative": [
+                [
+                  [
+                    1448,
+                    298
+                  ],
+                  [
+                    1459,
+                    298
+                  ],
+                  [
+                    1460,
+                    301
+                  ],
+                  [
+                    1456,
+                    304
+                  ],
+                  [
+                    1451,
+                    304
+                  ],
+                  [
+                    1448,
+                    302
+                  ]
+                ],
+                [
+                  [
+                    1467,
+                    305
+                  ],
+                  [
+                    1476,
+                    304
+                  ],
+                  [
+                    1483,
+                    306
+                  ],
+                  [
+                    1487,
+                    309
+                  ],
+                  [
+                    1485,
+                    313
+                  ],
+                  [
+                    1470,
+                    313
+                  ],
+                  [
+                    1467,
+                    311
+                  ]
+                ],
+                [
+                  [
+                    1437,
+                    312
+                  ],
+                  [
+                    1444,
+                    311
+                  ],
+                  [
+                    1450,
+                    312
+                  ],
+                  [
+                    1458,
+                    312
+                  ],
+                  [
+                    1463,
+                    313
+                  ],
+                  [
+                    1464,
+                    317
+                  ],
+                  [
+                    1456,
+                    319
+                  ],
+                  [
+                    1447,
+                    317
+                  ],
+                  [
+                    1438,
+                    317
+                  ]
+                ],
+                [
+                  [
+                    1466,
+                    314
+                  ],
+                  [
+                    1474,
+                    313
+                  ],
+                  [
+                    1486,
+                    312
+                  ],
+                  [
+                    1488,
+                    315
+                  ],
+                  [
+                    1486,
+                    319
+                  ],
+                  [
+                    1475,
+                    321
+                  ],
+                  [
+                    1467,
+                    321
+                  ]
+                ],
+                [
+                  [
+                    1451,
+                    320
+                  ],
+                  [
+                    1457,
+                    319
+                  ],
+                  [
+                    1461,
+                    320
+                  ],
+                  [
+                    1460,
+                    324
+                  ],
+                  [
+                    1455,
+                    325
+                  ],
+                  [
+                    1451,
+                    323
+                  ]
+                ],
+                [
+                  [
+                    1459,
+                    324
+                  ],
+                  [
+                    1461,
+                    323
+                  ],
+                  [
+                    1463,
+                    323
+                  ],
+                  [
+                    1463,
+                    324
+                  ],
+                  [
+                    1462,
+                    325
+                  ],
+                  [
+                    1459,
+                    325
+                  ]
+                ]
+              ],
+              "waterPocketNative": [
+                [
+                  1390,
+                  297
+                ],
+                [
+                  1509,
+                  297
+                ],
+                [
+                  1507,
+                  303
+                ],
+                [
+                  1501,
+                  309
+                ],
+                [
+                  1496,
+                  315
+                ],
+                [
+                  1488,
+                  323
+                ],
+                [
+                  1482,
+                  326
+                ],
+                [
+                  1477,
+                  322
+                ],
+                [
+                  1468,
+                  322
+                ],
+                [
+                  1462,
+                  326
+                ],
+                [
+                  1453,
+                  327
+                ],
+                [
+                  1445,
+                  324
+                ],
+                [
+                  1433,
+                  318
+                ],
+                [
+                  1427,
+                  318
+                ],
+                [
+                  1420,
+                  311
+                ],
+                [
+                  1408,
+                  309
+                ],
+                [
+                  1390,
+                  308
+                ]
+              ]
+            },
+            {
+              "id": "original-faith-west-floe-underside-and-water-reflections",
+              "retiredCoresNative": [
+                [
+                  [
+                    276,
+                    295
+                  ],
+                  [
+                    286,
+                    291
+                  ],
+                  [
+                    301,
+                    288
+                  ],
+                  [
+                    315,
+                    283
+                  ],
+                  [
+                    331,
+                    282
+                  ],
+                  [
+                    347,
+                    286
+                  ],
+                  [
+                    367,
+                    290
+                  ],
+                  [
+                    372,
+                    297
+                  ],
+                  [
+                    370,
+                    307
+                  ],
+                  [
+                    357,
+                    314
+                  ],
+                  [
+                    338,
+                    319
+                  ],
+                  [
+                    322,
+                    319
+                  ],
+                  [
+                    309,
+                    317
+                  ],
+                  [
+                    293,
+                    317
+                  ],
+                  [
+                    278,
+                    312
+                  ]
+                ],
+                [
+                  [
+                    330,
+                    314
+                  ],
+                  [
+                    340,
+                    308
+                  ],
+                  [
+                    356,
+                    306
+                  ],
+                  [
+                    372,
+                    305
+                  ],
+                  [
+                    391,
+                    309
+                  ],
+                  [
+                    402,
+                    315
+                  ],
+                  [
+                    399,
+                    327
+                  ],
+                  [
+                    386,
+                    333
+                  ],
+                  [
+                    368,
+                    335
+                  ],
+                  [
+                    349,
+                    335
+                  ],
+                  [
+                    333,
+                    330
+                  ]
+                ],
+                [
+                  [
+                    287,
+                    321
+                  ],
+                  [
+                    297,
+                    321
+                  ],
+                  [
+                    300,
+                    324
+                  ],
+                  [
+                    299,
+                    330
+                  ],
+                  [
+                    294,
+                    332
+                  ],
+                  [
+                    286,
+                    330
+                  ]
+                ],
+                [
+                  [
+                    298,
+                    330
+                  ],
+                  [
+                    312,
+                    330
+                  ],
+                  [
+                    314,
+                    332
+                  ],
+                  [
+                    314,
+                    336
+                  ],
+                  [
+                    310,
+                    338
+                  ],
+                  [
+                    300,
+                    337
+                  ],
+                  [
+                    297,
+                    334
+                  ]
+                ]
+              ],
+              "waterPocketNative": [
+                [
+                  280,
+                  310
+                ],
+                [
+                  316,
+                  310
+                ],
+                [
+                  316,
+                  337
+                ],
+                [
+                  313,
+                  340
+                ],
+                [
+                  308,
+                  341
+                ],
+                [
+                  298,
+                  340
+                ],
+                [
+                  289,
+                  338
+                ],
+                [
+                  284,
+                  333
+                ],
+                [
+                  281,
+                  328
+                ],
+                [
+                  280,
+                  321
+                ]
+              ]
+            },
+            {
+              "id": "original-faith-east-floe-underside-and-water-reflections",
+              "retiredCoresNative": [
+                [
+                  [
+                    276,
+                    295
+                  ],
+                  [
+                    286,
+                    291
+                  ],
+                  [
+                    301,
+                    288
+                  ],
+                  [
+                    315,
+                    283
+                  ],
+                  [
+                    331,
+                    282
+                  ],
+                  [
+                    347,
+                    286
+                  ],
+                  [
+                    367,
+                    290
+                  ],
+                  [
+                    372,
+                    297
+                  ],
+                  [
+                    370,
+                    307
+                  ],
+                  [
+                    357,
+                    314
+                  ],
+                  [
+                    338,
+                    319
+                  ],
+                  [
+                    322,
+                    319
+                  ],
+                  [
+                    309,
+                    317
+                  ],
+                  [
+                    293,
+                    317
+                  ],
+                  [
+                    278,
+                    312
+                  ]
+                ],
+                [
+                  [
+                    330,
+                    314
+                  ],
+                  [
+                    340,
+                    308
+                  ],
+                  [
+                    356,
+                    306
+                  ],
+                  [
+                    372,
+                    305
+                  ],
+                  [
+                    391,
+                    309
+                  ],
+                  [
+                    402,
+                    315
+                  ],
+                  [
+                    399,
+                    327
+                  ],
+                  [
+                    386,
+                    333
+                  ],
+                  [
+                    368,
+                    335
+                  ],
+                  [
+                    349,
+                    335
+                  ],
+                  [
+                    333,
+                    330
+                  ]
+                ],
+                [
+                  [
+                    328,
+                    322
+                  ],
+                  [
+                    336,
+                    321
+                  ],
+                  [
+                    340,
+                    324
+                  ],
+                  [
+                    340,
+                    328
+                  ],
+                  [
+                    335,
+                    331
+                  ],
+                  [
+                    329,
+                    330
+                  ],
+                  [
+                    328,
+                    327
+                  ]
+                ],
+                [
+                  [
+                    329,
+                    330
+                  ],
+                  [
+                    348,
+                    330
+                  ],
+                  [
+                    354,
+                    333
+                  ],
+                  [
+                    352,
+                    336
+                  ],
+                  [
+                    337,
+                    337
+                  ],
+                  [
+                    329,
+                    336
+                  ],
+                  [
+                    328,
+                    333
+                  ]
+                ]
+              ],
+              "waterPocketNative": [
+                [
+                  327,
+                  294
+                ],
+                [
+                  408,
+                  294
+                ],
+                [
+                  413,
+                  304
+                ],
+                [
+                  413,
+                  320
+                ],
+                [
+                  407,
+                  330
+                ],
+                [
+                  398,
+                  335
+                ],
+                [
+                  386,
+                  337
+                ],
+                [
+                  374,
+                  337
+                ],
+                [
+                  364,
+                  337
+                ],
+                [
+                  352,
+                  338
+                ],
+                [
+                  341,
+                  340
+                ],
+                [
+                  330,
+                  340
+                ],
+                [
+                  327,
+                  337
+                ]
+              ]
+            }
+          ],
           "roadIds": [
             "faith-stone-path-segment-1",
             "faith-stone-path-segment-2",
@@ -69435,12 +70315,191 @@ export const PREPARED_ART={
             "height": 941,
             "width": 1672
           },
-          "mode": "native road-only source before island translation",
+          "mode": "original island source with three soil paths and reviewed sea-context alpha retirement before translation",
           "native": {
             "height": 941,
             "width": 1672
           },
           "nativeBridges": null,
+          "reviewedRetirement": {
+            "RGBChanged": 0,
+            "kind": "binary-source-fragment-retired-to-complete-underlay-object",
+            "objects": [
+              {
+                "alphaChanged": 2727,
+                "id": "original-faith-upper-floating-ice-context",
+                "nativeContour": [
+                  [
+                    276,
+                    295
+                  ],
+                  [
+                    286,
+                    291
+                  ],
+                  [
+                    301,
+                    288
+                  ],
+                  [
+                    315,
+                    283
+                  ],
+                  [
+                    331,
+                    282
+                  ],
+                  [
+                    347,
+                    286
+                  ],
+                  [
+                    367,
+                    290
+                  ],
+                  [
+                    372,
+                    297
+                  ],
+                  [
+                    370,
+                    307
+                  ],
+                  [
+                    357,
+                    314
+                  ],
+                  [
+                    338,
+                    319
+                  ],
+                  [
+                    322,
+                    319
+                  ],
+                  [
+                    309,
+                    317
+                  ],
+                  [
+                    293,
+                    317
+                  ],
+                  [
+                    278,
+                    312
+                  ]
+                ],
+                "pixels": 2727
+              },
+              {
+                "alphaChanged": 1441,
+                "id": "original-faith-lower-floating-ice-context",
+                "nativeContour": [
+                  [
+                    330,
+                    314
+                  ],
+                  [
+                    340,
+                    308
+                  ],
+                  [
+                    356,
+                    306
+                  ],
+                  [
+                    372,
+                    305
+                  ],
+                  [
+                    391,
+                    309
+                  ],
+                  [
+                    402,
+                    315
+                  ],
+                  [
+                    399,
+                    327
+                  ],
+                  [
+                    386,
+                    333
+                  ],
+                  [
+                    368,
+                    335
+                  ],
+                  [
+                    349,
+                    335
+                  ],
+                  [
+                    333,
+                    330
+                  ]
+                ],
+                "pixels": 1741
+              },
+              {
+                "alphaChanged": 1875,
+                "id": "original-energy-floating-ice-context",
+                "nativeContour": [
+                  [
+                    628,
+                    293
+                  ],
+                  [
+                    703,
+                    293
+                  ],
+                  [
+                    703,
+                    318
+                  ],
+                  [
+                    628,
+                    318
+                  ]
+                ],
+                "pixels": 1875
+              }
+            ],
+            "outsideRetiredAlphaChanged": 0
+          },
+          "reviewedWaterRetirement": {
+            "RGBChanged": 0,
+            "items": [
+              {
+                "alphaChanged": 2297,
+                "coreOpaqueAfter": 0,
+                "corePixels": 561,
+                "gatePixels": 2386,
+                "id": "original-wisdom-horizontal-water-reflections",
+                "rule": "binary complete reflected cores; explicit sea-only adaptive smoothstep to original alpha at pocket boundary"
+              },
+              {
+                "alphaChanged": 769,
+                "coreOpaqueAfter": 0,
+                "corePixels": 472,
+                "gatePixels": 1009,
+                "id": "original-faith-west-floe-underside-and-water-reflections",
+                "rule": "binary complete reflected cores; explicit sea-only adaptive smoothstep to original alpha at pocket boundary"
+              },
+              {
+                "alphaChanged": 1226,
+                "coreOpaqueAfter": 0,
+                "corePixels": 2501,
+                "gatePixels": 3614,
+                "id": "original-faith-east-floe-underside-and-water-reflections",
+                "rule": "binary complete reflected cores; explicit sea-only adaptive smoothstep to original alpha at pocket boundary"
+              }
+            ],
+            "kind": "reviewed-bare-sea-context-retirement-no-colour-edit",
+            "outsideWaterPocketAlphaChanged": 0
+          },
           "structuralRecords": [
             "faith-dock-segment-1",
             "faith-dock-segment-2",
@@ -69556,6 +70615,7 @@ export const PREPARED_ART={
             "x": 339,
             "y": 16
           },
+          "reviewedSoilEdge": null,
           "soilEdge": {
             "kind": "connected warm earth only; no foliage/stone-wide gradient",
             "marginLogical": 56,
@@ -69822,6 +70882,7 @@ export const PREPARED_ART={
             "x": 16,
             "y": 16
           },
+          "reviewedSoilEdge": null,
           "soilEdge": {
             "kind": "connected warm earth only; no foliage/stone-wide gradient",
             "marginLogical": 56,
@@ -69994,6 +71055,7 @@ export const PREPARED_ART={
             "x": 16,
             "y": 16
           },
+          "reviewedSoilEdge": null,
           "soilEdge": {
             "kind": "connected warm earth only; no foliage/stone-wide gradient",
             "marginLogical": 56,
@@ -70086,6 +71148,7 @@ export const PREPARED_ART={
             "x": 16,
             "y": 16
           },
+          "reviewedSoilEdge": null,
           "soilEdge": {
             "kind": "connected warm earth only; no foliage/stone-wide gradient",
             "marginLogical": 56,
@@ -70280,6 +71343,7 @@ export const PREPARED_ART={
             "x": 1175,
             "y": 16
           },
+          "reviewedSoilEdge": null,
           "soilEdge": null,
           "sourceNative": [
             2173,
@@ -70470,6 +71534,7 @@ export const PREPARED_ART={
             "x": 16,
             "y": 16
           },
+          "reviewedSoilEdge": null,
           "soilEdge": null,
           "sourceNative": [
             2173,
@@ -70660,6 +71725,7 @@ export const PREPARED_ART={
             "x": 16,
             "y": 16
           },
+          "reviewedSoilEdge": null,
           "soilEdge": null,
           "sourceNative": [
             2170,
@@ -70850,6 +71916,7 @@ export const PREPARED_ART={
             "x": 16,
             "y": 16
           },
+          "reviewedSoilEdge": null,
           "soilEdge": null,
           "sourceNative": [
             2170,
@@ -71040,6 +72107,7 @@ export const PREPARED_ART={
             "x": 491,
             "y": 16
           },
+          "reviewedSoilEdge": null,
           "soilEdge": null,
           "sourceNative": [
             1875,
@@ -71298,6 +72366,7 @@ export const PREPARED_ART={
             "x": 16,
             "y": 16
           },
+          "reviewedSoilEdge": null,
           "soilEdge": null,
           "sourceNative": [
             1875,
@@ -71488,6 +72557,7 @@ export const PREPARED_ART={
             "x": 719,
             "y": 16
           },
+          "reviewedSoilEdge": null,
           "soilEdge": null,
           "sourceNative": [
             2170,
@@ -71678,6 +72748,7 @@ export const PREPARED_ART={
             "x": 16,
             "y": 16
           },
+          "reviewedSoilEdge": null,
           "soilEdge": null,
           "sourceNative": [
             2170,
@@ -71868,6 +72939,7 @@ export const PREPARED_ART={
             "x": 966,
             "y": 35
           },
+          "reviewedSoilEdge": null,
           "soilEdge": null,
           "sourceNative": [
             2172,
@@ -72058,6 +73130,7 @@ export const PREPARED_ART={
             "x": 16,
             "y": 16
           },
+          "reviewedSoilEdge": null,
           "soilEdge": null,
           "sourceNative": [
             2172,
@@ -72242,6 +73315,7 @@ export const PREPARED_ART={
             "x": 168,
             "y": 35
           },
+          "reviewedSoilEdge": null,
           "soilEdge": null,
           "sourceNative": [
             1158,
@@ -72346,6 +73420,7 @@ export const PREPARED_ART={
             "x": 16,
             "y": 16
           },
+          "reviewedSoilEdge": null,
           "soilEdge": null,
           "sourceNative": [
             1158,
@@ -72450,6 +73525,7 @@ export const PREPARED_ART={
             "x": 491,
             "y": 92
           },
+          "reviewedSoilEdge": null,
           "soilEdge": null,
           "sourceNative": [
             980,
@@ -72586,6 +73662,7 @@ export const PREPARED_ART={
             "x": 16,
             "y": 16
           },
+          "reviewedSoilEdge": null,
           "soilEdge": null,
           "sourceNative": [
             939,
@@ -72912,6 +73989,7 @@ export const PREPARED_ART={
             "x": 168,
             "y": 168
           },
+          "reviewedSoilEdge": null,
           "soilEdge": null,
           "sourceNative": [
             1139,
@@ -73016,6 +74094,7 @@ export const PREPARED_ART={
             "x": 16,
             "y": 16
           },
+          "reviewedSoilEdge": null,
           "soilEdge": null,
           "sourceNative": [
             1162,
@@ -73120,6 +74199,7 @@ export const PREPARED_ART={
             "x": 681,
             "y": 35
           },
+          "reviewedSoilEdge": null,
           "soilEdge": null,
           "sourceNative": [
             1147,
@@ -73224,6 +74304,7 @@ export const PREPARED_ART={
             "x": 16,
             "y": 16
           },
+          "reviewedSoilEdge": null,
           "soilEdge": null,
           "sourceNative": [
             1035,
@@ -73344,6 +74425,7 @@ export const PREPARED_ART={
             "x": 35,
             "y": 16
           },
+          "reviewedSoilEdge": null,
           "soilEdge": {
             "kind": "connected warm earth only; no foliage/stone-wide gradient",
             "marginLogical": 56,
@@ -73532,6 +74614,7 @@ export const PREPARED_ART={
             "x": 54,
             "y": 16
           },
+          "reviewedSoilEdge": null,
           "soilEdge": {
             "kind": "connected warm earth only; no foliage/stone-wide gradient",
             "marginLogical": 56,
@@ -73720,6 +74803,7 @@ export const PREPARED_ART={
             "x": 16,
             "y": 16
           },
+          "reviewedSoilEdge": null,
           "soilEdge": {
             "kind": "connected warm earth only; no foliage/stone-wide gradient",
             "marginLogical": 56,
@@ -73908,6 +74992,7 @@ export const PREPARED_ART={
             "x": 16,
             "y": 16
           },
+          "reviewedSoilEdge": null,
           "soilEdge": {
             "kind": "connected warm earth only; no foliage/stone-wide gradient",
             "marginLogical": 56,
@@ -74235,6 +75320,7 @@ export const PREPARED_ART={
             "x": 1004,
             "y": 282
           },
+          "reviewedSoilEdge": null,
           "soilEdge": {
             "kind": "connected warm earth only; no foliage/stone-wide gradient",
             "marginLogical": 56,
@@ -74551,6 +75637,7 @@ export const PREPARED_ART={
             "x": 358,
             "y": 206
           },
+          "reviewedSoilEdge": null,
           "soilEdge": null,
           "sourceNative": [
             1536,
@@ -74694,22 +75781,22 @@ export const PREPARED_ART={
         }
       },
       "wisdom-wp-left-complete-shore": {
-        "file": "scenery-wisdom-wp-left-complete-shore.81a4879ea3a48ab9.png",
+        "file": "scenery-wisdom-wp-left-complete-shore.654fe12bb228b500.png",
         "native": [
           1798,
           875
         ],
-        "bytes": 2796067,
-        "pngSHA256": "81a4879ea3a48ab9724c1bace54dc8fac731b80d56338be6b736475561ce9a99",
-        "rawBlobSHA256": "55617849b5824ba40ef3ad073a1915a5e89678b5d9a63d02e9df2a29651f9955",
-        "rgbaSHA256": "76089e1f2623d48e20125d8777c608603ad30501dec50b3c703b0ec0f188b483",
+        "bytes": 2539277,
+        "pngSHA256": "654fe12bb228b5003de99426b24374ce308cb89539b88992c8122350383ebe75",
+        "rawBlobSHA256": "c3bf48efb16e1603743d2830e77b9a550ab7f0308dd4c0dae28e8463c524d5d7",
+        "rgbaSHA256": "0cd078d1d7f1b7c939dd0568e3e73a342d257d044465adaf45c03bbc5c6f8de0",
         "compression": {
           "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
-          "rawBlobBytes": 2998186,
-          "publishedPNGBytes": 2796067,
-          "rawIDATBytes": 2989369,
-          "level9IDATBytes": 2796010,
-          "scanlineSHA256": "16bc69b460042776cc769facb6f7bc768d5d5bafc6108f794ae6f789c6afe85e",
+          "rawBlobBytes": 2736493,
+          "publishedPNGBytes": 2539277,
+          "rawIDATBytes": 2728432,
+          "level9IDATBytes": 2539220,
+          "scanlineSHA256": "10072d4765b16e998c631d7dc6d671363e48837fb3d00d9479b289fb35d918ce",
           "scanlinesEqual": true,
           "IDATRecompressed": true
         },
@@ -74884,9 +75971,109 @@ export const PREPARED_ART={
             [
               9150,
               3860
+            ],
+            [
+              9150,
+              3795
+            ],
+            [
+              9250,
+              3770
+            ],
+            [
+              9330,
+              3740
+            ],
+            [
+              9400,
+              3710
+            ],
+            [
+              9460,
+              3670
+            ],
+            [
+              9500,
+              3630
+            ],
+            [
+              9520,
+              3590
+            ],
+            [
+              9520,
+              3550
+            ],
+            [
+              9500,
+              3510
+            ],
+            [
+              9470,
+              3480
+            ],
+            [
+              9430,
+              3475
+            ],
+            [
+              9380,
+              3475
+            ],
+            [
+              9340,
+              3475
+            ],
+            [
+              9310,
+              3474
+            ],
+            [
+              9285,
+              3465
+            ],
+            [
+              9250,
+              3445
+            ],
+            [
+              9240,
+              3410
+            ],
+            [
+              9265,
+              3385
+            ],
+            [
+              9260,
+              3350
+            ],
+            [
+              9235,
+              3325
+            ],
+            [
+              9185,
+              3305
+            ],
+            [
+              9162,
+              3290
+            ],
+            [
+              9150,
+              3272
             ]
           ],
           "preserveStructures": false,
+          "soilEdgeAfterWater": {
+            "edge": "left",
+            "marginLogical": 56,
+            "worldY": [
+              3162,
+              3300
+            ]
+          },
           "source": "/game25D/earth-roads/assets/wisdom-west-complete.png",
           "top": 2980,
           "width": 1950
@@ -74903,6 +76090,19 @@ export const PREPARED_ART={
             "x": 1175,
             "y": 54
           },
+          "reviewedSoilEdge": {
+            "alphaPixelsChanged": 3522,
+            "edge": "left",
+            "kind": "explicit-left-connected-warm-earth-alpha-only-after-opaque-redraw",
+            "marginLogical": 56,
+            "outsideRoadAlphaChanged": 0,
+            "rgbBytesChanged": 0,
+            "selectedPixels": 3602,
+            "worldY": [
+              3162,
+              3300
+            ]
+          },
           "soilEdge": null,
           "sourceNative": [
             1798,
@@ -74915,153 +76115,153 @@ export const PREPARED_ART={
           },
           "waterGlints": [
             {
-              "delay": -5407.127046678215,
-              "duration": 5687.012843741104,
-              "height": 2.6389161352068187,
+              "delay": -5107.162730069831,
+              "duration": 5103.874875977635,
+              "height": 3.556464943941682,
               "nativeFootprint": [
-                841,
-                473,
-                864,
-                479
+                898,
+                773,
+                923,
+                780
               ],
-              "strength": 0.8209643270680681,
+              "strength": 0.8295548975933343,
               "type": "ripple",
-              "width": 19.929989458993077,
-              "x": 924.7261806562542,
-              "y": 516.5559198880568
+              "width": 21.414356540888548,
+              "x": 987.8463473534212,
+              "y": 843.2275215558707
             },
             {
-              "delay": -3064.163806522265,
-              "duration": 5504.821298085153,
-              "height": 9.108433631015942,
+              "delay": -3153.6562277004123,
+              "duration": 4089.391333097592,
+              "height": 3.270195606909692,
               "nativeFootprint": [
                 102,
-                776,
-                114,
-                788
+                768,
+                119,
+                774
               ],
-              "strength": 0.9113324391748756,
-              "type": "star",
-              "width": 9.108433631015942,
-              "x": 116.77297304123641,
-              "y": 849.2505322331563
+              "strength": 0.9453687423979864,
+              "type": "ripple",
+              "width": 14.37151494435966,
+              "x": 119.73596902973951,
+              "y": 837.3482953531667
             },
             {
-              "delay": -414.8762254510075,
-              "duration": 5287.884387560189,
-              "height": 3.2698686386458573,
+              "delay": -1266.1575932521373,
+              "duration": 3846.000460907817,
+              "height": 2.8234172693453727,
               "nativeFootprint": [
-                1241,
-                779,
+                499,
+                471,
+                523,
+                477
+              ],
+              "strength": 0.9260766613204032,
+              "type": "ripple",
+              "width": 20.504155199974775,
+              "x": 554.6740576749668,
+              "y": 514.550492247194
+            },
+            {
+              "delay": -102.49564088881016,
+              "duration": 4055.106068821624,
+              "height": 3.068176162429154,
+              "nativeFootprint": [
+                931,
+                380,
+                952,
+                386
+              ],
+              "strength": 0.8560724093718455,
+              "type": "ripple",
+              "width": 17.347551142796874,
+              "x": 1021.0302299838513,
+              "y": 415.86293832119554
+            },
+            {
+              "delay": -1545.3230164013803,
+              "duration": 4057.710298290476,
+              "height": 9.742474772036076,
+              "nativeFootprint": [
                 1264,
-                785
+                612,
+                1277,
+                625
               ],
-              "strength": 0.9226293949317187,
-              "type": "ripple",
-              "width": 18.964729223400354,
-              "x": 1358.5628523124383,
-              "y": 848.8444293916226
+              "strength": 0.9326370079116896,
+              "type": "star",
+              "width": 9.742474772036076,
+              "x": 1377.6474857138471,
+              "y": 671.856909360364
             },
             {
-              "delay": -1274.0790579468012,
-              "duration": 4087.3555642087013,
-              "height": 2.8032681645825503,
+              "delay": -5152.3961063008755,
+              "duration": 4994.678089488298,
+              "height": 3.203685351926833,
               "nativeFootprint": [
-                396,
-                411,
-                415,
-                417
-              ],
-              "strength": 0.8702192031545565,
-              "type": "ripple",
-              "width": 16.03587738238275,
-              "x": 439.6787643413991,
-              "y": 449.11443550642576
-            },
-            {
-              "delay": -3873.495725635439,
-              "duration": 3991.945696575567,
-              "height": 2.601712979748845,
-              "nativeFootprint": [
-                563,
+                430,
                 786,
-                582,
+                450,
                 792
               ],
-              "strength": 0.8710548801580444,
+              "strength": 0.8088134098984301,
               "type": "ripple",
-              "width": 15.964437576010823,
-              "x": 620.6951304540038,
-              "y": 856.7180189067498
+              "width": 16.923353791236877,
+              "x": 477.32366868127133,
+              "y": 856.7107614476234
             },
             {
-              "delay": -4677.16738129966,
-              "duration": 3848.6098722554743,
-              "height": 2.9659559522755443,
+              "delay": -690.6600244808942,
+              "duration": 5822.773509472609,
+              "height": 3.0986949085257947,
               "nativeFootprint": [
-                910,
-                777,
-                931,
-                783
+                658,
+                676,
+                684,
+                682
               ],
-              "strength": 0.8990026233159005,
+              "strength": 0.9524768852535636,
               "type": "ripple",
-              "width": 18.075556620955467,
-              "x": 998.4446464659645,
-              "y": 846.6578279647975
+              "width": 21.972741033881903,
+              "x": 727.8879094501957,
+              "y": 737.1766552604735
             },
             {
-              "delay": -5778.233278822154,
-              "duration": 5685.56495658122,
-              "height": 9.88787774182856,
+              "delay": -5492.906899796799,
+              "duration": 5281.251822412014,
+              "height": 9.04045732668601,
               "nativeFootprint": [
-                1107,
-                469,
-                1120,
-                482
+                1048,
+                578,
+                1060,
+                590
               ],
-              "strength": 0.9197047609509901,
+              "strength": 0.9054485525283963,
               "type": "star",
-              "width": 9.88787774182856,
-              "x": 1207.2364502789453,
-              "y": 516.6996295843273
-            },
-            {
-              "delay": -3033.8470278773457,
-              "duration": 5038.46686501056,
-              "height": 2.8512763584963974,
-              "nativeFootprint": [
-                301,
-                642,
-                325,
-                648
-              ],
-              "strength": 0.8754493249487132,
-              "type": "ripple",
-              "width": 20.484286580234766,
-              "x": 339.2343289269134,
-              "y": 700.0561388075351
+              "width": 9.04045732668601,
+              "x": 1143.3039510436356,
+              "y": 634.2099757717923
             }
           ]
         }
       },
       "fjord-peninsula": {
-        "file": "scenery-fjord-peninsula.14773345d114270a.png",
+        "file": "scenery-fjord-peninsula.8283823e633f3b32.png",
         "native": [
           816,
           1927
         ],
-        "bytes": 2735452,
-        "pngSHA256": "14773345d114270ae55073df74ea3a0b16ac825f1d13be5cc19945e6dca27fc2",
-        "rawBlobSHA256": "4b5bc07e968af2af8fdbc0019a9a6d3f7cb892ba765f4d24505b5ec9b2592f6e",
-        "rgbaSHA256": "c5741910bb6312c72cb071f1e2be38e023daa5b25dedfdae82a2b02ee20f4289",
+        "bytes": 2735686,
+        "pngSHA256": "8283823e633f3b328fab479381da6383838900b6c47d427238785f3def228f7c",
+        "rawBlobSHA256": "207fadb34d3905541bb7c1fc4d5562ad489e4395d63a2409099840bf3bcb2d2f",
+        "rgbaSHA256": "3d5f33902f39c4a8a131b328a4d1121739b1aafae43ab787b49fdac2d326813e",
         "compression": {
           "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
-          "rawBlobBytes": 3081386,
-          "publishedPNGBytes": 2735452,
-          "rawIDATBytes": 3072317,
-          "level9IDATBytes": 2735395,
-          "scanlineSHA256": "d7d8226c90e85df10d652c7490d94884e1814654ec87d63fcabe45c9ea42ca25",
+          "rawBlobBytes": 3081744,
+          "publishedPNGBytes": 2735686,
+          "rawIDATBytes": 3072675,
+          "level9IDATBytes": 2735629,
+          "scanlineSHA256": "5f1525e9b2c6143ba3199a6ff6e9e0540a3beb6083b9ea7e746b07b889dafb6f",
           "scanlinesEqual": true,
           "IDATRecompressed": true
         },
@@ -75088,6 +76288,7 @@ export const PREPARED_ART={
             "x": 130,
             "y": 16
           },
+          "reviewedSoilEdge": null,
           "soilEdge": {
             "kind": "connected warm earth only; no foliage/stone-wide gradient",
             "marginLogical": 56,
@@ -75277,6 +76478,7 @@ export const PREPARED_ART={
             "x": 16,
             "y": 16
           },
+          "reviewedSoilEdge": null,
           "soilEdge": {
             "kind": "connected warm earth only; no foliage/stone-wide gradient",
             "marginLogical": 56,
@@ -75466,6 +76668,7 @@ export const PREPARED_ART={
             "x": 92,
             "y": 73
           },
+          "reviewedSoilEdge": null,
           "soilEdge": {
             "kind": "connected warm earth only; no foliage/stone-wide gradient",
             "marginLogical": 56,
@@ -75613,22 +76816,22 @@ export const PREPARED_ART={
         }
       },
       "peninsula-head-ethics": {
-        "file": "scenery-peninsula-head-ethics.183b1b639f24257a.png",
+        "file": "scenery-peninsula-head-ethics.45c7fbed05da3587.png",
         "native": [
           1073,
           1466
         ],
-        "bytes": 3565869,
-        "pngSHA256": "183b1b639f24257a49492bd83f544c5648448f790f577a3845f17f6659a9656e",
-        "rawBlobSHA256": "e251403876cb5accf7ea65e76dc2c9de3abd14f1d2adf85b0d1a374bee8dbad8",
-        "rgbaSHA256": "cad4c4c9d5cc861f202fc5c7eddbe31c726361a26ae867a428e6510762f32052",
+        "bytes": 3245834,
+        "pngSHA256": "45c7fbed05da358759d99b40e93e744b7f589d8c8f6251eb4e447d946c9fb354",
+        "rawBlobSHA256": "588ac74d4ab819805ab8b1dbd5b23c95e71de1100f01ee13e3076d0e6ec8e99a",
+        "rgbaSHA256": "cf3996bc9768d26287152be5f1af87e62d7b589b6e5cbf8e1c5bc1350d00605c",
         "compression": {
           "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
-          "rawBlobBytes": 3934562,
-          "publishedPNGBytes": 3565869,
-          "rawIDATBytes": 3923009,
-          "level9IDATBytes": 3565812,
-          "scanlineSHA256": "37026212c9fe3aa7c7b13b03950b0776e287e5fa8a3dafb0dbf3ddd9ae1214f8",
+          "rawBlobBytes": 3593364,
+          "publishedPNGBytes": 3245834,
+          "rawIDATBytes": 3582807,
+          "level9IDATBytes": 3245777,
+          "scanlineSHA256": "86f8d4efc5370ae13feed61a39300bc4dfc465ba34e2f02b3a5d4bf29c517d82",
           "scanlinesEqual": true,
           "IDATRecompressed": true
         },
@@ -75640,6 +76843,66 @@ export const PREPARED_ART={
           "kind": "peninsula-head",
           "left": 5320,
           "opaqueTop": true,
+          "retiredContours": [
+            [
+              [
+                5815,
+                3798
+              ],
+              [
+                6025,
+                3798
+              ],
+              [
+                6040,
+                3900
+              ],
+              [
+                6030,
+                4020
+              ],
+              [
+                6025,
+                4150
+              ],
+              [
+                6020,
+                4280
+              ],
+              [
+                6010,
+                4375
+              ],
+              [
+                6005,
+                4423
+              ],
+              [
+                5800,
+                4423
+              ],
+              [
+                5795,
+                4375
+              ],
+              [
+                5785,
+                4280
+              ],
+              [
+                5780,
+                4150
+              ],
+              [
+                5790,
+                4020
+              ],
+              [
+                5795,
+                3900
+              ]
+            ]
+          ],
           "source": "/game25D/earth-roads/assets/peninsula-head-ethics.png",
           "top": 3800,
           "width": 1200
@@ -75653,9 +76916,10 @@ export const PREPARED_ART={
           ],
           "probe": {
             "alpha": 255,
-            "x": 472,
-            "y": 16
+            "x": 92,
+            "y": 92
           },
+          "reviewedSoilEdge": null,
           "soilEdge": {
             "kind": "connected warm earth only; no foliage/stone-wide gradient",
             "marginLogical": 56,
@@ -75672,132 +76936,132 @@ export const PREPARED_ART={
           },
           "waterGlints": [
             {
-              "delay": -2888.459409866482,
-              "duration": 4481.295743538067,
-              "height": 9.288085975684226,
+              "delay": -5878.305817116052,
+              "duration": 4861.10479044728,
+              "height": 2.995002357289195,
               "nativeFootprint": [
-                431,
-                1327,
-                443,
-                1341
+                657,
+                1191,
+                674,
+                1198
               ],
-              "strength": 0.7905337578663603,
-              "type": "star",
-              "width": 9.288085975684226,
-              "x": 488.36882186774164,
-              "y": 1274.3184708740564
+              "strength": 0.8570474475855008,
+              "type": "ripple",
+              "width": 15.023884939029813,
+              "x": 744.3292704373598,
+              "y": 1140.7738145509734
+            },
+            {
+              "delay": -122.46931022964418,
+              "duration": 4858.668171148747,
+              "height": 3.030606748256832,
+              "nativeFootprint": [
+                93,
+                136,
+                115,
+                142
+              ],
+              "strength": 0.9220325253903866,
+              "type": "ripple",
+              "width": 19.905522786080837,
+              "x": 116.17264822963625,
+              "y": 132.79350349567832
             },
             {
               "delay": -2991.911941068247,
               "duration": 5829.24392297864,
               "height": 11.986570261185989,
               "nativeFootprint": [
-                943,
+                975,
                 117,
-                958,
+                990,
                 134
               ],
               "strength": 0.8057611370924861,
               "type": "star",
               "width": 11.986570261185989,
-              "x": 1062.9949279166758,
+              "x": 1098.9949279166758,
               "y": 119.88957300949842
             },
             {
-              "delay": -5630.021968763322,
-              "duration": 4304.1226459201425,
-              "height": 2.4162331245839597,
+              "delay": -5115.129851363599,
+              "duration": 5805.720629775897,
+              "height": 3.283386152051389,
               "nativeFootprint": [
-                77,
-                348,
-                99,
-                354
+                109,
+                1005,
+                130,
+                1012
               ],
-              "strength": 0.820098692891188,
+              "strength": 0.8200489091640338,
               "type": "ripple",
-              "width": 18.7195050958544,
-              "x": 98.68487916514277,
-              "y": 335.1914274903014
+              "width": 18.051603911444545,
+              "x": 133.48071805424988,
+              "y": 962.9183184994384
             },
             {
-              "delay": -4054.0662600193173,
-              "duration": 5228.822688944638,
-              "height": 10.086910783080384,
+              "delay": -1468.3805546723306,
+              "duration": 4820.960094919428,
+              "height": 3.4881260901689526,
               "nativeFootprint": [
-                982,
-                1099,
-                995,
-                1114
+                654,
+                497,
+                679,
+                504
               ],
-              "strength": 0.8875668411981315,
+              "strength": 0.9543789888219908,
+              "type": "ripple",
+              "width": 21.91004122234881,
+              "x": 745.4368207164108,
+              "y": 477.9020520256832
+            },
+            {
+              "delay": -146.2274219840765,
+              "duration": 5847.863893629983,
+              "height": 2.930294440872967,
+              "nativeFootprint": [
+                302,
+                499,
+                321,
+                506
+              ],
+              "strength": 0.8108670815778897,
+              "type": "ripple",
+              "width": 15.954235380515456,
+              "x": 348.25768330805,
+              "y": 479.8074002003297
+            },
+            {
+              "delay": -6151.612116256729,
+              "duration": 5540.018783695996,
+              "height": 9.070087580708787,
+              "nativeFootprint": [
+                329,
+                1321,
+                341,
+                1335
+              ],
+              "strength": 0.8619125902187079,
               "type": "star",
-              "width": 10.086910783080384,
-              "x": 1105.8324293732642,
-              "y": 1056.801600993611
+              "width": 9.070087580708787,
+              "x": 374.3063101172447,
+              "y": 1267.9469749817627
             },
             {
-              "delay": -3254.846609244123,
-              "duration": 6124.1446966305375,
-              "height": 2.4383314649574457,
+              "delay": -722.9827356524765,
+              "duration": 5733.954665390775,
+              "height": 2.7942195530980825,
               "nativeFootprint": [
-                622,
-                466,
-                641,
-                472
+                965,
+                1031,
+                983,
+                1037
               ],
-              "strength": 0.9023963275831193,
+              "strength": 0.904887581714429,
               "type": "ripple",
-              "width": 15.895415429025888,
-              "x": 706.4691104454919,
-              "y": 447.56335073411464
-            },
-            {
-              "delay": -3706.754628242925,
-              "duration": 3757.72424004972,
-              "height": 3.2854200384579597,
-              "nativeFootprint": [
-                98,
-                1032,
-                121,
-                1039
-              ],
-              "strength": 0.8209702495951205,
-              "type": "ripple",
-              "width": 20.048675756901503,
-              "x": 122.06650627311319,
-              "y": 988.4533219479025
-            },
-            {
-              "delay": -5516.491288971156,
-              "duration": 4239.118126546964,
-              "height": 3.4282068528234957,
-              "nativeFootprint": [
-                400,
-                90,
-                420,
-                97
-              ],
-              "strength": 0.8591534364642576,
-              "type": "ripple",
-              "width": 17.05183338560164,
-              "x": 458.5019248567521,
-              "y": 89.57125359792263
-            },
-            {
-              "delay": -2785.96563260071,
-              "duration": 5277.539811376482,
-              "height": 2.9270385791547593,
-              "nativeFootprint": [
-                752,
-                1362,
-                776,
-                1369
-              ],
-              "strength": 0.8470130166225136,
-              "type": "ripple",
-              "width": 20.9060288220644,
-              "x": 854.3296668441966,
-              "y": 1304.2029045883567
+              "width": 15.991549985483289,
+              "x": 1089.2990439355374,
+              "y": 987.4058685014024
             }
           ]
         }
@@ -75845,6 +77109,7 @@ export const PREPARED_ART={
             "x": 472,
             "y": 16
           },
+          "reviewedSoilEdge": null,
           "soilEdge": {
             "kind": "connected warm earth only; no foliage/stone-wide gradient",
             "marginLogical": 56,
@@ -76034,6 +77299,7 @@ export const PREPARED_ART={
             "x": 510,
             "y": 16
           },
+          "reviewedSoilEdge": null,
           "soilEdge": {
             "kind": "connected warm earth only; no foliage/stone-wide gradient",
             "marginLogical": 56,
@@ -76223,6 +77489,7 @@ export const PREPARED_ART={
             "x": 681,
             "y": 92
           },
+          "reviewedSoilEdge": null,
           "soilEdge": null,
           "sourceNative": [
             1283,
@@ -76600,6 +77867,7 @@ export const PREPARED_ART={
             "x": 130,
             "y": 111
           },
+          "reviewedSoilEdge": null,
           "soilEdge": null,
           "sourceNative": [
             1036,
@@ -76663,22 +77931,22 @@ export const PREPARED_ART={
         }
       },
       "effort-bridge-cap": {
-        "file": "scenery-effort-bridge-cap.a88bdd4b0da0d86d.png",
+        "file": "scenery-effort-bridge-cap.1e7b2ec3c8ff2b23.png",
         "native": [
           1632,
           964
         ],
-        "bytes": 3538116,
-        "pngSHA256": "a88bdd4b0da0d86dbc41c9cbdf325cb5feb0dc75b9cc3a069b2b69a950cffe7d",
-        "rawBlobSHA256": "1bdbe16bd4bef21444b5ac657cc90ec37f63b7dbcdcb655fd95e81ded46a2118",
-        "rgbaSHA256": "ea6b2eeeff20f94a0549e9b67e613454c118bef5b407e7ff8323be592d20af92",
+        "bytes": 2932917,
+        "pngSHA256": "1e7b2ec3c8ff2b2322421c3b1a8b93131f75502b8569c3c2c6aeb2e531daab0d",
+        "rawBlobSHA256": "6036cbefe4c2b64bb3858aebe8f3fc1ddebdac25421d3e12dbd4b66295e08dff",
+        "rgbaSHA256": "e45434a90716fef8fbabcdeebc108b183ea0ec0467d3acad06626166388b1bbb",
         "compression": {
           "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
-          "rawBlobBytes": 3837109,
-          "publishedPNGBytes": 3538116,
-          "rawIDATBytes": 3825832,
-          "level9IDATBytes": 3538059,
-          "scanlineSHA256": "55299a198a30e1ff4c2703886dfbaad58a04aea13480a34e4e3334de36b6c43c",
+          "rawBlobBytes": 3181243,
+          "publishedPNGBytes": 2932917,
+          "rawIDATBytes": 3171886,
+          "level9IDATBytes": 2932860,
+          "scanlineSHA256": "3791330e51d9f334cfca534d44740507fbec52cd43d3e5592e2dfd72b986ab93",
           "scanlinesEqual": true,
           "IDATRecompressed": true
         },
@@ -76691,6 +77959,62 @@ export const PREPARED_ART={
           "left": 5400,
           "maxY": 3800,
           "preserveStructures": false,
+          "retiredContours": [
+            [
+              [
+                5708,
+                3450
+              ],
+              [
+                6200,
+                3450
+              ],
+              [
+                6200,
+                3500
+              ],
+              [
+                6155,
+                3550
+              ],
+              [
+                6120,
+                3600
+              ],
+              [
+                6090,
+                3650
+              ],
+              [
+                6080,
+                3800
+              ],
+              [
+                5800,
+                3800
+              ],
+              [
+                5790,
+                3720
+              ],
+              [
+                5800,
+                3650
+              ],
+              [
+                5815,
+                3600
+              ],
+              [
+                5790,
+                3550
+              ],
+              [
+                5740,
+                3500
+              ]
+            ]
+          ],
           "source": "/game25D/earth-roads/assets/effort-bridge-cap.png",
           "top": 3180,
           "width": 1100
@@ -76707,6 +78031,7 @@ export const PREPARED_ART={
             "x": 16,
             "y": 16
           },
+          "reviewedSoilEdge": null,
           "soilEdge": null,
           "sourceNative": [
             1632,
@@ -76719,20 +78044,36 @@ export const PREPARED_ART={
           },
           "waterGlints": [
             {
-              "delay": -4377.3425173945725,
-              "duration": 5818.261799542233,
-              "height": 2.796353518590331,
+              "delay": -2619.150924263522,
+              "duration": 4576.681206095964,
+              "height": 2.6594506946392356,
               "nativeFootprint": [
-                978,
-                770,
-                1009,
-                779
+                167,
+                648,
+                207,
+                656
               ],
-              "strength": 0.8066338344896212,
+              "strength": 0.8396854210831225,
               "type": "ripple",
-              "width": 16.287322061136365,
-              "x": 669.3555575788022,
-              "y": 522.1779237935319
+              "width": 21.372774720191956,
+              "x": 126.06473122704774,
+              "y": 439.4447698552161
+            },
+            {
+              "delay": -5594.727707048878,
+              "duration": 5068.098786380142,
+              "height": 2.665247079078108,
+              "nativeFootprint": [
+                1451,
+                824,
+                1485,
+                833
+              ],
+              "strength": 0.9077476538345218,
+              "type": "ripple",
+              "width": 17.571892209351063,
+              "x": 989.4118035474793,
+              "y": 558.5989360492676
             },
             {
               "delay": -1327.3928091861308,
@@ -76751,52 +78092,36 @@ export const PREPARED_ART={
               "y": 91.15980488900095
             },
             {
-              "delay": -576.3091311324388,
-              "duration": 5578.766091167927,
-              "height": 3.070647920574993,
+              "delay": -844.3921582773328,
+              "duration": 5779.177927831188,
+              "height": 9.294600445311517,
               "nativeFootprint": [
-                269,
-                822,
-                307,
-                831
+                1035,
+                772,
+                1054,
+                791
               ],
-              "strength": 0.9547776673827321,
-              "type": "ripple",
-              "width": 20.666566487401724,
-              "x": 194.32236797120424,
-              "y": 557.4463369198144
-            },
-            {
-              "delay": -4095.1361782383174,
-              "duration": 6052.308198157698,
-              "height": 2.4492145498283207,
-              "nativeFootprint": [
-                1457,
-                773,
-                1487,
-                781
-              ],
-              "strength": 0.908052684199065,
-              "type": "ripple",
-              "width": 15.690585866570473,
-              "x": 992.3371491165831,
-              "y": 523.8323488119989
-            },
-            {
-              "delay": -5751.059109950438,
-              "duration": 4230.567758344114,
-              "height": 10.288454075111076,
-              "nativeFootprint": [
-                603,
-                600,
-                624,
-                621
-              ],
-              "strength": 0.8301855005230755,
+              "strength": 0.9054448454221711,
               "type": "star",
-              "width": 10.288454075111076,
-              "x": 413.79208340495825,
-              "y": 411.9287063414231
+              "width": 9.294600445311517,
+              "x": 704.1298226712271,
+              "y": 526.9808925971389
+            },
+            {
+              "delay": -4085.822956683114,
+              "duration": 5183.3792220801115,
+              "height": 2.656616180296987,
+              "nativeFootprint": [
+                539,
+                816,
+                570,
+                825
+              ],
+              "strength": 0.8473720952589066,
+              "type": "ripple",
+              "width": 16.389164369553328,
+              "x": 373.61840683277694,
+              "y": 553.3323962889611
             }
           ]
         }
@@ -77004,6 +78329,7 @@ export const PREPARED_ART={
             "x": 396,
             "y": 35
           },
+          "reviewedSoilEdge": null,
           "soilEdge": {
             "kind": "connected warm earth only; no foliage/stone-wide gradient",
             "marginLogical": 56,
@@ -77229,6 +78555,7 @@ export const PREPARED_ART={
             "x": 548,
             "y": 54
           },
+          "reviewedSoilEdge": null,
           "soilEdge": null,
           "sourceNative": [
             1254,
@@ -77276,260 +78603,7531 @@ export const PREPARED_ART={
         }
       },
       "effort-timber-short-span": {
-        "file": "scenery-effort-timber-short-span.c3b3842af1e554ff.png",
+        "file": "scenery-effort-timber-short-span.4d641c273943c85f.png",
         "native": [
-          1460,
-          1078
+          887,
+          1774
         ],
-        "bytes": 2713931,
-        "pngSHA256": "c3b3842af1e554ffbc835adf084722c792bb0c060b1c06e1a42b25a9ad105079",
-        "rawBlobSHA256": "3d8b89e1f21119ec6b2e7202f670d872f892e67d3522a3cb792d86fd509af315",
-        "rgbaSHA256": "f0f8eb60dfc545b2dfb81ed2fbfcffaf352b366f5c11d2675cfa942dea7e9071",
+        "bytes": 2742391,
+        "pngSHA256": "4d641c273943c85f1c7e88c58219bf4c2554d030958c6de2a045d79b5fdecf80",
+        "rawBlobSHA256": "33c6da12d92088ad4b0c19ad03c281d1ec373deccb0ffb9742cfa465a5fefebd",
+        "rgbaSHA256": "b76c03df59b5812c39d3389d22084d6d376ecf4b29b2832854181827b783851e",
         "compression": {
           "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
-          "rawBlobBytes": 3151024,
-          "publishedPNGBytes": 2713931,
-          "rawIDATBytes": 3141751,
-          "level9IDATBytes": 2713874,
-          "scanlineSHA256": "bf8fa6aeb26172f988a69f55145d29ef020ff7de276adef494774d1c0ff9d7dd",
+          "rawBlobBytes": 3030750,
+          "publishedPNGBytes": 2742391,
+          "rawIDATBytes": 3021837,
+          "level9IDATBytes": 2742334,
+          "scanlineSHA256": "72964c0e8563962fb4f794cddfda193562b38dfdda76fc34df4a39bed8bc3509",
           "scanlinesEqual": true,
           "IDATRecompressed": true
         },
         "descriptor": {
           "afterTimber": true,
           "edgeNative": 1,
-          "height": 340,
+          "height": 1200,
           "id": "effort-timber-short-span",
           "insetNative": 1,
           "kind": "timber-span",
-          "left": 5700,
-          "opaqueWaterPolygonsWorld": [
+          "left": 5640,
+          "ownedContour": [
             [
-              [
-                5840,
-                3720
-              ],
-              [
-                5857,
-                3719
-              ],
-              [
-                5868,
-                3726
-              ],
-              [
-                5871,
-                3743
-              ],
-              [
-                5869,
-                3762
-              ],
-              [
-                5862,
-                3777
-              ],
-              [
-                5844,
-                3780
-              ],
-              [
-                5832,
-                3772
-              ],
-              [
-                5831,
-                3754
-              ],
-              [
-                5834,
-                3734
-              ]
+              5708,
+              3446.25
             ],
             [
-              [
-                6002,
-                3723
-              ],
-              [
-                6017,
-                3723
-              ],
-              [
-                6027,
-                3731
-              ],
-              [
-                6031,
-                3748
-              ],
-              [
-                6029,
-                3766
-              ],
-              [
-                6021,
-                3779
-              ],
-              [
-                6006,
-                3778
-              ],
-              [
-                5998,
-                3769
-              ],
-              [
-                5998,
-                3750
-              ]
+              6200,
+              3446.25
             ],
             [
-              [
-                5824,
-                3945
-              ],
-              [
-                5838,
-                3944
-              ],
-              [
-                5849,
-                3953
-              ],
-              [
-                5853,
-                3970
-              ],
-              [
-                5849,
-                3985
-              ],
-              [
-                5841,
-                4000
-              ],
-              [
-                5809,
-                4000
-              ],
-              [
-                5808,
-                3989
-              ],
-              [
-                5811,
-                3970
-              ],
-              [
-                5816,
-                3956
-              ]
+              6239,
+              3500
             ],
             [
-              [
-                5983,
-                3949
-              ],
-              [
-                5999,
-                3948
-              ],
-              [
-                6011,
-                3957
-              ],
-              [
-                6016,
-                3971
-              ],
-              [
-                6015,
-                3986
-              ],
-              [
-                6010,
-                4000
-              ],
-              [
-                5973,
-                4000
-              ],
-              [
-                5971,
-                3988
-              ],
-              [
-                5973,
-                3970
-              ],
-              [
-                5977,
-                3957
-              ]
+              6239,
+              4280
+            ],
+            [
+              6170,
+              4295
+            ],
+            [
+              6090,
+              4320
+            ],
+            [
+              6040,
+              4360
+            ],
+            [
+              6010,
+              4390
+            ],
+            [
+              6005,
+              4428
+            ],
+            [
+              5800,
+              4428
+            ],
+            [
+              5795,
+              4390
+            ],
+            [
+              5760,
+              4360
+            ],
+            [
+              5690,
+              4330
+            ],
+            [
+              5641,
+              4310
+            ],
+            [
+              5641,
+              3500
             ]
           ],
           "preserveStructures": false,
           "source": "/game25D/earth-roads/assets/effort-timber-short-span.png",
-          "top": 3660,
-          "width": 460
+          "top": 3320,
+          "width": 600
         },
         "metadata": {
           "crop": [
             0,
             0,
-            1460,
-            1078
+            887,
+            1774
           ],
           "probe": {
             "alpha": 255,
-            "x": 491,
-            "y": 16
+            "x": 92,
+            "y": 206
           },
+          "reviewedSoilEdge": null,
           "soilEdge": null,
           "sourceNative": [
-            1460,
-            1078
+            887,
+            1774
           ],
           "waterEdge": {
             "kind": "exterior-connected-water-only; all land silhouettes opaque",
             "marginLogical": 88,
-            "pixels": 794188
+            "pixels": 288352
           },
           "waterGlints": [
             {
-              "delay": -4511.957105156034,
-              "duration": 4664.586760988459,
-              "height": 2.872427514195442,
+              "delay": -1213.1975911557674,
+              "duration": 5210.077887075022,
+              "height": 2.425357420183718,
               "nativeFootprint": [
-                374,
-                719,
-                444,
-                737
+                586,
+                1092,
+                622,
+                1100
               ],
-              "strength": 0.8457313919859007,
+              "strength": 0.8782463221577927,
               "type": "ripple",
-              "width": 17.575781235471368,
-              "x": 128.84012128785253,
-              "y": 229.58573093879968
+              "width": 18.964350959286094,
+              "x": 408.64139777384696,
+              "y": 741.3285808643326
             },
             {
-              "delay": -5853.023471031338,
-              "duration": 5348.64315087907,
-              "height": 2.755156770721078,
+              "delay": -2170.486212754622,
+              "duration": 5485.869239829481,
+              "height": 2.9216893631033596,
               "nativeFootprint": [
-                1036,
-                492,
-                1120,
-                509
+                169,
+                345,
+                202,
+                354
               ],
-              "strength": 0.9297118026623503,
+              "strength": 0.8736843915190547,
               "type": "ripple",
-              "width": 21.51126986928284,
-              "x": 339.65042461305853,
-              "y": 157.7281195247546
+              "width": 17.64823453500867,
+              "x": 125.70432498436422,
+              "y": 236.6436670526862
+            },
+            {
+              "delay": -4876.30323166959,
+              "duration": 3865.520212147385,
+              "height": 3.3856555108912287,
+              "nativeFootprint": [
+                691,
+                553,
+                722,
+                562
+              ],
+              "strength": 0.7829124074243009,
+              "type": "ripple",
+              "width": 16.433686897158623,
+              "x": 477.9225742639974,
+              "y": 377.2258484456688
+            },
+            {
+              "delay": -3877.956749824807,
+              "duration": 3641.603107471019,
+              "height": 2.7944028091616926,
+              "nativeFootprint": [
+                185,
+                1418,
+                217,
+                1426
+              ],
+              "strength": 0.8096890713460744,
+              "type": "ripple",
+              "width": 16.80562487244606,
+              "x": 136.1263499574736,
+              "y": 961.7620319176466
+            },
+            {
+              "delay": -4532.952283881605,
+              "duration": 5497.402134025469,
+              "height": 3.196701877377927,
+              "nativeFootprint": [
+                131,
+                863,
+                167,
+                872
+              ],
+              "strength": 0.956050145602785,
+              "type": "ripple",
+              "width": 19.383990881964564,
+              "x": 100.57317973561585,
+              "y": 586.698494185321
             }
           ]
+        }
+      },
+      "northern-peak-mindfulness": {
+        "file": "scenery-northern-peak-mindfulness.bf15ba0438946997.png",
+        "native": [
+          1536,
+          1024
+        ],
+        "bytes": 2335046,
+        "pngSHA256": "bf15ba04389469978dedd7b920612785eca53e8d161a87a289a4d4f9ec686a98",
+        "rawBlobSHA256": "97450dbff7fb8b83b0f895cdb8e5a2ea132f4f2f483736a68d9d3b528b36135a",
+        "rgbaSHA256": "e3ad3958d7ba295b1b88fe39882489fa1ba0c546a1d7b6882ee0d365bd76dfc5",
+        "compression": {
+          "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
+          "rawBlobBytes": 2695166,
+          "publishedPNGBytes": 2335046,
+          "rawIDATBytes": 2687225,
+          "level9IDATBytes": 2334989,
+          "scanlineSHA256": "c428bbc1a817ce76d20fc2e6ce6cbf4897510f1c4c182a13a39ffb3b2ef901a1",
+          "scanlinesEqual": true,
+          "IDATRecompressed": true
+        },
+        "descriptor": {
+          "bottomConnectedSea": true,
+          "corrections": [
+            {
+              "edgeNative": 1,
+              "id": "northern-mindfulness-complete-dock",
+              "notes": "Complete replacement of old dock-wing plus both old post envelopes; top at bare lowest stair/riser, outside over blue water. Main1536x1024 source is N1v3 broadcourt.",
+              "opaqueWaterPolygonsNative": [
+                [
+                  [
+                    582,
+                    363
+                  ],
+                  [
+                    615,
+                    363
+                  ],
+                  [
+                    615,
+                    444
+                  ],
+                  [
+                    582,
+                    444
+                  ]
+                ],
+                [
+                  [
+                    654,
+                    363
+                  ],
+                  [
+                    707,
+                    363
+                  ],
+                  [
+                    707,
+                    446
+                  ],
+                  [
+                    654,
+                    446
+                  ]
+                ]
+              ],
+              "ownedContourNative": [
+                [
+                  584,
+                  360
+                ],
+                [
+                  613,
+                  360
+                ],
+                [
+                  613,
+                  382
+                ],
+                [
+                  664,
+                  382
+                ],
+                [
+                  664,
+                  360
+                ],
+                [
+                  708,
+                  360
+                ],
+                [
+                  708,
+                  447
+                ],
+                [
+                  568,
+                  447
+                ],
+                [
+                  568,
+                  407
+                ],
+                [
+                  584,
+                  388
+                ]
+              ],
+              "source": "/game25D/earth-roads/assets/northern-mindfulness-dock-correction.png",
+              "targetNativeRect": [
+                540,
+                290,
+                300,
+                200
+              ],
+              "waterEdgeNative": 14
+            },
+            {
+              "edgeNative": 1,
+              "id": "northern-mindfulness-complete-apex",
+              "ownedContourNative": [
+                [
+                  537,
+                  10
+                ],
+                [
+                  889,
+                  10
+                ],
+                [
+                  889,
+                  215
+                ],
+                [
+                  537,
+                  215
+                ]
+              ],
+              "source": "/game25D/earth-roads/assets/northern-mindfulness-apex-correction.png",
+              "targetNativeRect": [
+                533,
+                0,
+                360,
+                240
+              ],
+              "waterEdgeNative": 0
+            }
+          ],
+          "edgeNative": 1,
+          "height": 1200,
+          "id": "northern-peak-mindfulness",
+          "insetNative": 0,
+          "kind": "northern-peak-complete",
+          "left": 2800,
+          "ownedContour": [
+            [
+              2864.453125,
+              357.03125
+            ],
+            [
+              2864.453125,
+              334.765625
+            ],
+            [
+              2860.9375,
+              310.15625
+            ],
+            [
+              2876.171875,
+              286.71875
+            ],
+            [
+              2884.375,
+              251.5625
+            ],
+            [
+              2887.890625,
+              222.265625
+            ],
+            [
+              2882.03125,
+              192.96875
+            ],
+            [
+              2876.171875,
+              169.53125
+            ],
+            [
+              2893.75,
+              134.375
+            ],
+            [
+              2928.90625,
+              116.796875
+            ],
+            [
+              2975.78125,
+              95.703125
+            ],
+            [
+              3010.9375,
+              65.234375
+            ],
+            [
+              3027.34375,
+              61.71875
+            ],
+            [
+              3044.921875,
+              65.234375
+            ],
+            [
+              3060.15625,
+              50
+            ],
+            [
+              3069.53125,
+              47.65625
+            ],
+            [
+              3092.96875,
+              66.40625
+            ],
+            [
+              3123.4375,
+              79.296875
+            ],
+            [
+              3151.5625,
+              93.359375
+            ],
+            [
+              3178.515625,
+              95.703125
+            ],
+            [
+              3204.296875,
+              73.4375
+            ],
+            [
+              3233.59375,
+              57.03125
+            ],
+            [
+              3246.484375,
+              59.375
+            ],
+            [
+              3280.46875,
+              83.984375
+            ],
+            [
+              3310.9375,
+              85.15625
+            ],
+            [
+              3328.515625,
+              72.265625
+            ],
+            [
+              3346.09375,
+              76.953125
+            ],
+            [
+              3367.1875,
+              67.578125
+            ],
+            [
+              3381.25,
+              71.09375
+            ],
+            [
+              3416.40625,
+              93.359375
+            ],
+            [
+              3431.640625,
+              64.0625
+            ],
+            [
+              3444.53125,
+              64.0625
+            ],
+            [
+              3463.28125,
+              69.921875
+            ],
+            [
+              3480.859375,
+              64.0625
+            ],
+            [
+              3504.296875,
+              57.03125
+            ],
+            [
+              3524.21875,
+              52.34375
+            ],
+            [
+              3540.625,
+              47.65625
+            ],
+            [
+              3560.546875,
+              35.9375
+            ],
+            [
+              3572.265625,
+              38.28125
+            ],
+            [
+              3589.84375,
+              30.078125
+            ],
+            [
+              3607.421875,
+              23.046875
+            ],
+            [
+              3623.828125,
+              11.328125
+            ],
+            [
+              3633.203125,
+              10.15625
+            ],
+            [
+              3641.40625,
+              16.015625
+            ],
+            [
+              3666.015625,
+              33.59375
+            ],
+            [
+              3685.9375,
+              41.796875
+            ],
+            [
+              3702.34375,
+              41.796875
+            ],
+            [
+              3725.78125,
+              50
+            ],
+            [
+              3746.875,
+              50
+            ],
+            [
+              3766.796875,
+              54.6875
+            ],
+            [
+              3778.515625,
+              51.171875
+            ],
+            [
+              3797.265625,
+              39.453125
+            ],
+            [
+              3806.640625,
+              37.109375
+            ],
+            [
+              3818.359375,
+              45.3125
+            ],
+            [
+              3838.28125,
+              60.546875
+            ],
+            [
+              3847.65625,
+              79.296875
+            ],
+            [
+              3875.78125,
+              98.046875
+            ],
+            [
+              3899.21875,
+              114.453125
+            ],
+            [
+              3920.3125,
+              135.546875
+            ],
+            [
+              3927.34375,
+              129.6875
+            ],
+            [
+              3939.0625,
+              127.34375
+            ],
+            [
+              3954.296875,
+              132.03125
+            ],
+            [
+              3981.25,
+              142.578125
+            ],
+            [
+              3981.25,
+              180.078125
+            ],
+            [
+              4000,
+              190.625
+            ],
+            [
+              4016.40625,
+              208.203125
+            ],
+            [
+              4023.4375,
+              222.265625
+            ],
+            [
+              4038.671875,
+              226.953125
+            ],
+            [
+              4044.53125,
+              233.984375
+            ],
+            [
+              4032.8125,
+              243.359375
+            ],
+            [
+              4016.40625,
+              248.046875
+            ],
+            [
+              4014.0625,
+              253.90625
+            ],
+            [
+              4004.6875,
+              259.765625
+            ],
+            [
+              3995.3125,
+              266.796875
+            ],
+            [
+              3988.28125,
+              275
+            ],
+            [
+              4007.03125,
+              316.015625
+            ],
+            [
+              4077.34375,
+              368.75
+            ],
+            [
+              4206.25,
+              439.0625
+            ],
+            [
+              4600,
+              544.53125
+            ],
+            [
+              4600,
+              1100
+            ],
+            [
+              2800,
+              1100
+            ],
+            [
+              2800,
+              427.34375
+            ]
+          ],
+          "ownerSeaEdgeJoin": {
+            "protectedLandPolygonsNative": [
+              [
+                [
+                  0,
+                  0
+                ],
+                [
+                  220,
+                  0
+                ],
+                [
+                  220,
+                  394
+                ],
+                [
+                  180,
+                  392
+                ],
+                [
+                  140,
+                  390
+                ],
+                [
+                  110,
+                  376
+                ],
+                [
+                  80,
+                  375
+                ],
+                [
+                  55,
+                  376
+                ],
+                [
+                  32,
+                  368
+                ],
+                [
+                  0,
+                  366
+                ]
+              ],
+              [
+                [
+                  900,
+                  0
+                ],
+                [
+                  1536,
+                  0
+                ],
+                [
+                  1536,
+                  373
+                ],
+                [
+                  1480,
+                  378
+                ],
+                [
+                  1440,
+                  383
+                ],
+                [
+                  1400,
+                  380
+                ],
+                [
+                  1360,
+                  383
+                ],
+                [
+                  1320,
+                  388
+                ],
+                [
+                  1280,
+                  388
+                ],
+                [
+                  1240,
+                  378
+                ],
+                [
+                  1200,
+                  375
+                ],
+                [
+                  1160,
+                  368
+                ],
+                [
+                  1120,
+                  356
+                ],
+                [
+                  1080,
+                  348
+                ],
+                [
+                  1040,
+                  346
+                ],
+                [
+                  1014,
+                  338
+                ],
+                [
+                  1000,
+                  341
+                ],
+                [
+                  980,
+                  363
+                ],
+                [
+                  960,
+                  388
+                ],
+                [
+                  930,
+                  413
+                ],
+                [
+                  900,
+                  428
+                ]
+              ]
+            ],
+            "safeSeaPolygonsNative": [
+              [
+                [
+                  0,
+                  366
+                ],
+                [
+                  32,
+                  368
+                ],
+                [
+                  55,
+                  376
+                ],
+                [
+                  80,
+                  375
+                ],
+                [
+                  110,
+                  376
+                ],
+                [
+                  140,
+                  390
+                ],
+                [
+                  180,
+                  392
+                ],
+                [
+                  220,
+                  394
+                ],
+                [
+                  220,
+                  1024
+                ],
+                [
+                  0,
+                  1024
+                ]
+              ],
+              [
+                [
+                  900,
+                  428
+                ],
+                [
+                  930,
+                  413
+                ],
+                [
+                  960,
+                  388
+                ],
+                [
+                  980,
+                  363
+                ],
+                [
+                  1000,
+                  341
+                ],
+                [
+                  1014,
+                  338
+                ],
+                [
+                  1040,
+                  346
+                ],
+                [
+                  1080,
+                  348
+                ],
+                [
+                  1120,
+                  356
+                ],
+                [
+                  1160,
+                  368
+                ],
+                [
+                  1200,
+                  375
+                ],
+                [
+                  1240,
+                  378
+                ],
+                [
+                  1280,
+                  388
+                ],
+                [
+                  1320,
+                  388
+                ],
+                [
+                  1360,
+                  383
+                ],
+                [
+                  1400,
+                  380
+                ],
+                [
+                  1440,
+                  383
+                ],
+                [
+                  1480,
+                  378
+                ],
+                [
+                  1536,
+                  373
+                ],
+                [
+                  1536,
+                  1024
+                ],
+                [
+                  900,
+                  1024
+                ]
+              ]
+            ],
+            "widthLogical": 88
+          },
+          "peakGroup": "mindfulness",
+          "preserveStructures": false,
+          "snowEdgeJoin": {
+            "polylinesNative": [
+              [
+                [
+                  55,
+                  390
+                ],
+                [
+                  55,
+                  371
+                ],
+                [
+                  52,
+                  350
+                ],
+                [
+                  65,
+                  330
+                ],
+                [
+                  72,
+                  300
+                ],
+                [
+                  75,
+                  275
+                ],
+                [
+                  70,
+                  250
+                ],
+                [
+                  65,
+                  230
+                ],
+                [
+                  80,
+                  200
+                ],
+                [
+                  110,
+                  185
+                ]
+              ],
+              [
+                [
+                  962,
+                  196
+                ],
+                [
+                  972,
+                  194
+                ],
+                [
+                  985,
+                  198
+                ],
+                [
+                  1008,
+                  207
+                ],
+                [
+                  1008,
+                  239
+                ],
+                [
+                  1024,
+                  248
+                ],
+                [
+                  1038,
+                  263
+                ],
+                [
+                  1044,
+                  275
+                ],
+                [
+                  1057,
+                  279
+                ],
+                [
+                  1062,
+                  285
+                ],
+                [
+                  1052,
+                  293
+                ],
+                [
+                  1038,
+                  297
+                ],
+                [
+                  1036,
+                  302
+                ],
+                [
+                  1028,
+                  307
+                ],
+                [
+                  1020,
+                  313
+                ],
+                [
+                  1014,
+                  320
+                ],
+                [
+                  1030,
+                  355
+                ],
+                [
+                  1090,
+                  400
+                ]
+              ]
+            ],
+            "protectedNativeRects": [
+              [
+                798,
+                183,
+                831,
+                217
+              ],
+              [
+                828,
+                200,
+                869,
+                255
+              ],
+              [
+                845,
+                206,
+                900,
+                277
+              ],
+              [
+                782,
+                207,
+                818,
+                269
+              ],
+              [
+                306,
+                211,
+                342,
+                272
+              ],
+              [
+                885,
+                212,
+                908,
+                257
+              ],
+              [
+                276,
+                234,
+                298,
+                269
+              ],
+              [
+                337,
+                241,
+                370,
+                307
+              ],
+              [
+                198,
+                247,
+                230,
+                291
+              ],
+              [
+                158,
+                249,
+                191,
+                289
+              ],
+              [
+                249,
+                252,
+                282,
+                289
+              ],
+              [
+                572,
+                253,
+                600,
+                281
+              ],
+              [
+                887,
+                256,
+                919,
+                295
+              ],
+              [
+                539,
+                257,
+                566,
+                288
+              ],
+              [
+                135,
+                260,
+                172,
+                318
+              ],
+              [
+                485,
+                261,
+                512,
+                289
+              ],
+              [
+                323,
+                263,
+                356,
+                290
+              ],
+              [
+                291,
+                264,
+                315,
+                292
+              ],
+              [
+                461,
+                271,
+                505,
+                332
+              ],
+              [
+                299,
+                276,
+                344,
+                304
+              ],
+              [
+                193,
+                277,
+                232,
+                301
+              ],
+              [
+                499,
+                281,
+                542,
+                312
+              ],
+              [
+                371,
+                286,
+                402,
+                328
+              ],
+              [
+                441,
+                289,
+                471,
+                326
+              ],
+              [
+                397,
+                290,
+                427,
+                316
+              ],
+              [
+                236,
+                292,
+                276,
+                344
+              ],
+              [
+                170,
+                298,
+                214,
+                333
+              ],
+              [
+                210,
+                303,
+                250,
+                341
+              ],
+              [
+                192,
+                305,
+                218,
+                337
+              ],
+              [
+                448,
+                315,
+                480,
+                345
+              ],
+              [
+                882,
+                701,
+                917,
+                725
+              ],
+              [
+                1473,
+                737,
+                1505,
+                763
+              ],
+              [
+                400,
+                738,
+                435,
+                762
+              ],
+              [
+                150,
+                130,
+                310,
+                255
+              ],
+              [
+                330,
+                135,
+                445,
+                240
+              ],
+              [
+                470,
+                140,
+                545,
+                245
+              ],
+              [
+                655,
+                60,
+                840,
+                230
+              ],
+              [
+                775,
+                120,
+                960,
+                220
+              ],
+              [
+                890,
+                225,
+                1045,
+                285
+              ],
+              [
+                940,
+                290,
+                1032,
+                326
+              ],
+              [
+                964,
+                195,
+                1010,
+                247
+              ],
+              [
+                940,
+                275,
+                1063,
+                326
+              ]
+            ],
+            "safeSnowPolygonsNative": [
+              [
+                [
+                  0,
+                  190
+                ],
+                [
+                  145,
+                  190
+                ],
+                [
+                  145,
+                  330
+                ],
+                [
+                  0,
+                  330
+                ]
+              ],
+              [
+                [
+                  935,
+                  190
+                ],
+                [
+                  1050,
+                  190
+                ],
+                [
+                  1050,
+                  390
+                ],
+                [
+                  935,
+                  390
+                ]
+              ]
+            ],
+            "widthNative": 14
+          },
+          "source": "/game25D/earth-roads/assets/northern-mindfulness-complete.png",
+          "top": -100,
+          "waterGlints": false,
+          "width": 1800
+        },
+        "metadata": {
+          "crop": [
+            0,
+            0,
+            1536,
+            1024
+          ],
+          "nativeCorrections": [
+            {
+              "id": "northern-mindfulness-complete-dock",
+              "opaqueWaterPolygonsNative": [
+                [
+                  [
+                    582,
+                    363
+                  ],
+                  [
+                    615,
+                    363
+                  ],
+                  [
+                    615,
+                    444
+                  ],
+                  [
+                    582,
+                    444
+                  ]
+                ],
+                [
+                  [
+                    654,
+                    363
+                  ],
+                  [
+                    707,
+                    363
+                  ],
+                  [
+                    707,
+                    446
+                  ],
+                  [
+                    654,
+                    446
+                  ]
+                ]
+              ],
+              "ownedContourNative": [
+                [
+                  584,
+                  360
+                ],
+                [
+                  613,
+                  360
+                ],
+                [
+                  613,
+                  382
+                ],
+                [
+                  664,
+                  382
+                ],
+                [
+                  664,
+                  360
+                ],
+                [
+                  708,
+                  360
+                ],
+                [
+                  708,
+                  447
+                ],
+                [
+                  568,
+                  447
+                ],
+                [
+                  568,
+                  407
+                ],
+                [
+                  584,
+                  388
+                ]
+              ],
+              "preparedMasterRGBComposited": true,
+              "source": "/game25D/earth-roads/assets/northern-mindfulness-dock-correction.png",
+              "sourceNative": [
+                1536,
+                1024
+              ],
+              "sourceOriginalPNGRewritten": false,
+              "targetCoordinateSpace": "parent prepared/cropped native canvas",
+              "targetNativeRect": [
+                540,
+                290,
+                300,
+                200
+              ],
+              "water": {
+                "kind": "bottom-connected-sea-only; disconnected blue snow shadows opaque",
+                "marginLogical": 14,
+                "pixels": 6506
+              }
+            },
+            {
+              "id": "northern-mindfulness-complete-apex",
+              "opaqueWaterPolygonsNative": [],
+              "ownedContourNative": [
+                [
+                  537,
+                  10
+                ],
+                [
+                  889,
+                  10
+                ],
+                [
+                  889,
+                  215
+                ],
+                [
+                  537,
+                  215
+                ]
+              ],
+              "preparedMasterRGBComposited": true,
+              "source": "/game25D/earth-roads/assets/northern-mindfulness-apex-correction.png",
+              "sourceNative": [
+                1536,
+                1024
+              ],
+              "sourceOriginalPNGRewritten": false,
+              "targetCoordinateSpace": "parent prepared/cropped native canvas",
+              "targetNativeRect": [
+                533,
+                0,
+                360,
+                240
+              ],
+              "water": {
+                "kind": "bottom-connected-sea-only; disconnected blue snow shadows opaque",
+                "marginLogical": 0,
+                "pixels": 0
+              }
+            }
+          ],
+          "probe": {
+            "alpha": 255,
+            "x": 681,
+            "y": 111
+          },
+          "reviewedOwnerSeaEdge": {
+            "RGBChanged": 0,
+            "alphaChangedPixels": 83704,
+            "alphaRule": "min(existing alpha,255*smoothstep(owner edge distance / width))",
+            "bottomConnectedSeaPixels": 554524,
+            "disconnectedAlphaChanged": 0,
+            "foamLikeAlphaChanged": 1229,
+            "gatePixels": 554524,
+            "kind": "reviewed-bottom-connected-safe-sea-at-owned-contour-all-colours",
+            "pixelsOutsideSeaAlphaChanged": 0,
+            "protectedLandAlphaChanged": 0,
+            "protectedLandPixels": 322020,
+            "widthLogical": 88,
+            "widthNative": 75.09333333333333
+          },
+          "reviewedSnowEdge": {
+            "RGBChanged": 0,
+            "alphaChangedPixels": 3030,
+            "eligibleSnowPixels": 3101,
+            "kind": "reviewed-bare-snow-only-one-sided-native-source-selection",
+            "outsideGateAlphaChanged": 0,
+            "protectedAlphaChanged": 0,
+            "protectionRimLogical": 0,
+            "shadeAware": false,
+            "widthLogical": null,
+            "widthNative": 14
+          },
+          "reviewedSoilEdge": null,
+          "soilEdge": null,
+          "sourceNative": [
+            1536,
+            1024
+          ],
+          "waterEdge": {
+            "kind": "bottom-connected-sea-only; disconnected blue snow shadows opaque",
+            "marginLogical": 88,
+            "pixels": 204826
+          },
+          "waterGlints": []
+        }
+      },
+      "northern-peak-effort": {
+        "file": "scenery-northern-peak-effort.142dd947dde3a7e5.png",
+        "native": [
+          1536,
+          786
+        ],
+        "bytes": 1323267,
+        "pngSHA256": "142dd947dde3a7e5ca52cee66e080a65c3de2cfeb9fe40fdc1924061a10d42c1",
+        "rawBlobSHA256": "b70b55324133a25b87d95f98b341f83782dc82a09ca8ff0238a762b43e16eaed",
+        "rgbaSHA256": "1c2a80cd5bca7df0a9fcdd4d8038f89f597d70d49488cba3c66c6f031ed39028",
+        "compression": {
+          "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
+          "rawBlobBytes": 1512924,
+          "publishedPNGBytes": 1323267,
+          "rawIDATBytes": 1508439,
+          "level9IDATBytes": 1323210,
+          "scanlineSHA256": "ba3e80d5f733ab94714c6b00a7096c189778ab75bfa66574035c2e42c152e7ea",
+          "scanlinesEqual": true,
+          "IDATRecompressed": true
+        },
+        "descriptor": {
+          "bottomConnectedSea": true,
+          "crop": [
+            0,
+            0,
+            1536,
+            786
+          ],
+          "edgeNative": 1,
+          "height": 460.546875,
+          "id": "northern-peak-effort",
+          "insetNative": 0,
+          "kind": "northern-peak-complete",
+          "left": 5600,
+          "ownedContour": [
+            [
+              5705.46875,
+              242.65625
+            ],
+            [
+              5734.765625,
+              233.8671875
+            ],
+            [
+              5764.0625,
+              222.1484375
+            ],
+            [
+              5793.359375,
+              204.5703125
+            ],
+            [
+              5828.515625,
+              184.0625
+            ],
+            [
+              5851.953125,
+              166.484375
+            ],
+            [
+              5872.4609375,
+              145.9765625
+            ],
+            [
+              5886.5234375,
+              127.8125
+            ],
+            [
+              5897.65625,
+              117.265625
+            ],
+            [
+              5911.71875,
+              127.8125
+            ],
+            [
+              5928.125,
+              151.8359375
+            ],
+            [
+              5951.5625,
+              181.1328125
+            ],
+            [
+              5975,
+              184.0625
+            ],
+            [
+              5998.4375,
+              189.921875
+            ],
+            [
+              6033.59375,
+              195.78125
+            ],
+            [
+              6068.75,
+              201.640625
+            ],
+            [
+              6080.46875,
+              204.5703125
+            ],
+            [
+              6127.34375,
+              204.5703125
+            ],
+            [
+              6156.640625,
+              195.78125
+            ],
+            [
+              6185.9375,
+              181.1328125
+            ],
+            [
+              6238.671875,
+              186.9921875
+            ],
+            [
+              6273.828125,
+              192.8515625
+            ],
+            [
+              6308.984375,
+              201.640625
+            ],
+            [
+              6344.140625,
+              204.5703125
+            ],
+            [
+              6379.296875,
+              207.5
+            ],
+            [
+              6420.3125,
+              207.5
+            ],
+            [
+              6461.328125,
+              201.640625
+            ],
+            [
+              6500,
+              201.640625
+            ],
+            [
+              6500,
+              480.546875
+            ],
+            [
+              5705.46875,
+              480.546875
+            ]
+          ],
+          "ownerSeaEdgeJoin": {
+            "protectedLandPolygonsNative": [
+              [
+                [
+                  0,
+                  -1
+                ],
+                [
+                  1536,
+                  -1
+                ],
+                [
+                  1536,
+                  508
+                ],
+                [
+                  1500,
+                  503
+                ],
+                [
+                  1450,
+                  493
+                ],
+                [
+                  1400,
+                  493
+                ],
+                [
+                  1350,
+                  488
+                ],
+                [
+                  1300,
+                  478
+                ],
+                [
+                  1250,
+                  478
+                ],
+                [
+                  1200,
+                  468
+                ],
+                [
+                  1150,
+                  453
+                ],
+                [
+                  1100,
+                  468
+                ],
+                [
+                  1050,
+                  483
+                ],
+                [
+                  1000,
+                  498
+                ],
+                [
+                  950,
+                  523
+                ],
+                [
+                  900,
+                  538
+                ],
+                [
+                  850,
+                  543
+                ],
+                [
+                  800,
+                  558
+                ],
+                [
+                  750,
+                  558
+                ],
+                [
+                  700,
+                  558
+                ],
+                [
+                  650,
+                  568
+                ],
+                [
+                  600,
+                  563
+                ],
+                [
+                  550,
+                  568
+                ],
+                [
+                  500,
+                  583
+                ],
+                [
+                  450,
+                  578
+                ],
+                [
+                  400,
+                  573
+                ],
+                [
+                  350,
+                  588
+                ],
+                [
+                  300,
+                  583
+                ],
+                [
+                  250,
+                  548
+                ],
+                [
+                  200,
+                  508
+                ],
+                [
+                  180,
+                  493
+                ],
+                [
+                  150,
+                  478
+                ],
+                [
+                  100,
+                  448
+                ],
+                [
+                  50,
+                  423
+                ],
+                [
+                  0,
+                  413
+                ]
+              ]
+            ],
+            "safeSeaPolygonsNative": [
+              [
+                [
+                  0,
+                  415
+                ],
+                [
+                  50,
+                  425
+                ],
+                [
+                  100,
+                  450
+                ],
+                [
+                  150,
+                  480
+                ],
+                [
+                  180,
+                  495
+                ],
+                [
+                  200,
+                  510
+                ],
+                [
+                  250,
+                  550
+                ],
+                [
+                  300,
+                  585
+                ],
+                [
+                  350,
+                  590
+                ],
+                [
+                  400,
+                  575
+                ],
+                [
+                  450,
+                  580
+                ],
+                [
+                  500,
+                  585
+                ],
+                [
+                  550,
+                  570
+                ],
+                [
+                  600,
+                  565
+                ],
+                [
+                  650,
+                  570
+                ],
+                [
+                  700,
+                  560
+                ],
+                [
+                  750,
+                  560
+                ],
+                [
+                  800,
+                  560
+                ],
+                [
+                  850,
+                  545
+                ],
+                [
+                  900,
+                  540
+                ],
+                [
+                  950,
+                  525
+                ],
+                [
+                  1000,
+                  500
+                ],
+                [
+                  1050,
+                  485
+                ],
+                [
+                  1100,
+                  470
+                ],
+                [
+                  1150,
+                  455
+                ],
+                [
+                  1200,
+                  470
+                ],
+                [
+                  1250,
+                  480
+                ],
+                [
+                  1300,
+                  480
+                ],
+                [
+                  1350,
+                  490
+                ],
+                [
+                  1400,
+                  495
+                ],
+                [
+                  1450,
+                  495
+                ],
+                [
+                  1500,
+                  505
+                ],
+                [
+                  1536,
+                  510
+                ],
+                [
+                  1536,
+                  787
+                ],
+                [
+                  0,
+                  787
+                ]
+              ]
+            ],
+            "widthLogical": 88
+          },
+          "peakGroup": "effort",
+          "preserveStructures": false,
+          "snowEdgeJoin": {
+            "polylinesNative": [
+              [
+                [
+                  180,
+                  380
+                ],
+                [
+                  230,
+                  365
+                ],
+                [
+                  280,
+                  345
+                ],
+                [
+                  330,
+                  315
+                ]
+              ],
+              [
+                [
+                  640,
+                  280
+                ],
+                [
+                  680,
+                  290
+                ],
+                [
+                  740,
+                  300
+                ],
+                [
+                  800,
+                  310
+                ],
+                [
+                  820,
+                  315
+                ],
+                [
+                  900,
+                  315
+                ],
+                [
+                  950,
+                  300
+                ],
+                [
+                  1000,
+                  275
+                ],
+                [
+                  1090,
+                  285
+                ],
+                [
+                  1150,
+                  295
+                ],
+                [
+                  1210,
+                  310
+                ],
+                [
+                  1270,
+                  315
+                ],
+                [
+                  1330,
+                  320
+                ],
+                [
+                  1400,
+                  320
+                ],
+                [
+                  1470,
+                  310
+                ],
+                [
+                  1536,
+                  310
+                ]
+              ]
+            ],
+            "protectedNativeRects": [
+              [
+                340,
+                170,
+                650,
+                380
+              ],
+              [
+                210,
+                390,
+                450,
+                540
+              ],
+              [
+                470,
+                380,
+                700,
+                555
+              ],
+              [
+                870,
+                300,
+                1270,
+                445
+              ],
+              [
+                0,
+                0,
+                1536,
+                170
+              ],
+              [
+                630,
+                280,
+                850,
+                370
+              ],
+              [
+                660,
+                305,
+                852,
+                352
+              ],
+              [
+                850,
+                340,
+                950,
+                395
+              ]
+            ],
+            "safeSnowPolygonsNative": [
+              [
+                [
+                  150,
+                  280
+                ],
+                [
+                  350,
+                  280
+                ],
+                [
+                  350,
+                  420
+                ],
+                [
+                  150,
+                  450
+                ]
+              ],
+              [
+                [
+                  625,
+                  240
+                ],
+                [
+                  1536,
+                  240
+                ],
+                [
+                  1536,
+                  450
+                ],
+                [
+                  625,
+                  450
+                ]
+              ]
+            ],
+            "shadeAware": true,
+            "widthLogical": 48
+          },
+          "source": "/game25D/earth-roads/assets/northern-effort-complete.png",
+          "top": 20,
+          "waterGlints": false,
+          "width": 900
+        },
+        "metadata": {
+          "crop": [
+            0,
+            0,
+            1536,
+            786
+          ],
+          "probe": {
+            "alpha": 255,
+            "x": 491,
+            "y": 187
+          },
+          "reviewedOwnerSeaEdge": {
+            "RGBChanged": 0,
+            "alphaChangedPixels": 49703,
+            "alphaRule": "min(existing alpha,255*smoothstep(owner edge distance / width))",
+            "bottomConnectedSeaPixels": 408831,
+            "disconnectedAlphaChanged": 0,
+            "foamLikeAlphaChanged": 2231,
+            "gatePixels": 408831,
+            "kind": "reviewed-bottom-connected-safe-sea-at-owned-contour-all-colours",
+            "pixelsOutsideSeaAlphaChanged": 0,
+            "protectedLandAlphaChanged": 0,
+            "protectedLandPixels": 795393,
+            "widthLogical": 88,
+            "widthNative": 150.18666666666667
+          },
+          "reviewedSnowEdge": {
+            "RGBChanged": 0,
+            "alphaChangedPixels": 92551,
+            "eligibleSnowPixels": 93497,
+            "kind": "reviewed-bare-snow-only-one-sided-native-source-selection",
+            "outsideGateAlphaChanged": 0,
+            "protectedAlphaChanged": 0,
+            "protectionRimLogical": 12,
+            "shadeAware": true,
+            "widthLogical": 48,
+            "widthNative": 81.92
+          },
+          "reviewedSoilEdge": null,
+          "soilEdge": null,
+          "sourceNative": [
+            1536,
+            1024
+          ],
+          "waterEdge": {
+            "kind": "bottom-connected-sea-only; disconnected blue snow shadows opaque",
+            "marginLogical": 88,
+            "pixels": 282555
+          },
+          "waterGlints": []
+        }
+      },
+      "northern-peak-effort-west-junction": {
+        "file": "scenery-northern-peak-effort-west-junction.cc42e0d5b6e96b05.png",
+        "native": [
+          1536,
+          1024
+        ],
+        "bytes": 2075000,
+        "pngSHA256": "cc42e0d5b6e96b051ec62f8070d2fb33e682cff1856837d6d9f99f64b247e4a3",
+        "rawBlobSHA256": "66de21bf4173b65e09d285c482aca35a27f7bab0aab590facb75f2936611c80e",
+        "rgbaSHA256": "0351a319cbad15559d568163686aa746070ac18a599f81a29b240ba8b2ad9368",
+        "compression": {
+          "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
+          "rawBlobBytes": 2321839,
+          "publishedPNGBytes": 2075000,
+          "rawIDATBytes": 2314990,
+          "level9IDATBytes": 2074943,
+          "scanlineSHA256": "dd935d50591518ce97653e9dbcc9bd8b0859d5c33cc04ef00c8bb1858d9211cd",
+          "scanlinesEqual": true,
+          "IDATRecompressed": true
+        },
+        "descriptor": {
+          "bottomConnectedSea": true,
+          "edgeNative": 1,
+          "height": 240.234375,
+          "id": "northern-peak-effort-west-junction",
+          "insetNative": 0,
+          "kind": "coastline-transition",
+          "left": 5499.8046875,
+          "ownedContour": [
+            [
+              5565.4937744140625,
+              215.1904296875
+            ],
+            [
+              5612.41455078125,
+              217.53646850585938
+            ],
+            [
+              5628.836822509766,
+              214.0174102783203
+            ],
+            [
+              5645.259094238281,
+              209.32533264160156
+            ],
+            [
+              5668.719482421875,
+              205.8062744140625
+            ],
+            [
+              5687.48779296875,
+              202.28721618652344
+            ],
+            [
+              5710.948181152344,
+              194.07608032226562
+            ],
+            [
+              5734.4085693359375,
+              184.69192504882812
+            ],
+            [
+              5757.868957519531,
+              175.30776977539062
+            ],
+            [
+              5781.329345703125,
+              165.92361450195312
+            ],
+            [
+              5804.789733886719,
+              155.36643981933594
+            ],
+            [
+              5828.2501220703125,
+              145.98228454589844
+            ],
+            [
+              5842.326354980469,
+              140.1171875
+            ],
+            [
+              5860.15625,
+              140.1171875
+            ],
+            [
+              5860.15625,
+              380.3515625
+            ],
+            [
+              5565.4937744140625,
+              380.3515625
+            ],
+            [
+              5565.4937744140625,
+              245.68893432617188
+            ],
+            [
+              5567.839813232422,
+              231.84730529785156
+            ],
+            [
+              5568.074417114258,
+              227.6244354248047
+            ],
+            [
+              5566.901397705078,
+              222.22854614257812
+            ]
+          ],
+          "ownerSeaEdgeJoin": {
+            "protectedLandPolygonsNative": [
+              [
+                [
+                  0,
+                  -1
+                ],
+                [
+                  1536,
+                  -1
+                ],
+                [
+                  1536,
+                  858
+                ],
+                [
+                  1500,
+                  858
+                ],
+                [
+                  1450,
+                  858
+                ],
+                [
+                  1400,
+                  856
+                ],
+                [
+                  1350,
+                  860
+                ],
+                [
+                  1300,
+                  858
+                ],
+                [
+                  1250,
+                  858
+                ],
+                [
+                  1200,
+                  853
+                ],
+                [
+                  1150,
+                  848
+                ],
+                [
+                  1100,
+                  833
+                ],
+                [
+                  1050,
+                  823
+                ],
+                [
+                  1000,
+                  808
+                ],
+                [
+                  950,
+                  793
+                ],
+                [
+                  900,
+                  768
+                ],
+                [
+                  850,
+                  753
+                ],
+                [
+                  800,
+                  733
+                ],
+                [
+                  750,
+                  688
+                ],
+                [
+                  700,
+                  673
+                ],
+                [
+                  650,
+                  598
+                ],
+                [
+                  600,
+                  583
+                ],
+                [
+                  580,
+                  573
+                ],
+                [
+                  550,
+                  543
+                ],
+                [
+                  500,
+                  473
+                ],
+                [
+                  450,
+                  463
+                ],
+                [
+                  400,
+                  448
+                ],
+                [
+                  350,
+                  423
+                ],
+                [
+                  300,
+                  411
+                ],
+                [
+                  280,
+                  409
+                ],
+                [
+                  250,
+                  405
+                ],
+                [
+                  200,
+                  398
+                ],
+                [
+                  150,
+                  388
+                ],
+                [
+                  100,
+                  381
+                ],
+                [
+                  50,
+                  373
+                ],
+                [
+                  0,
+                  368
+                ]
+              ]
+            ],
+            "safeSeaPolygonsNative": [
+              [
+                [
+                  0,
+                  370
+                ],
+                [
+                  50,
+                  375
+                ],
+                [
+                  100,
+                  383
+                ],
+                [
+                  150,
+                  390
+                ],
+                [
+                  200,
+                  400
+                ],
+                [
+                  250,
+                  407
+                ],
+                [
+                  280,
+                  411
+                ],
+                [
+                  300,
+                  413
+                ],
+                [
+                  350,
+                  425
+                ],
+                [
+                  400,
+                  450
+                ],
+                [
+                  450,
+                  465
+                ],
+                [
+                  500,
+                  475
+                ],
+                [
+                  550,
+                  545
+                ],
+                [
+                  580,
+                  575
+                ],
+                [
+                  600,
+                  585
+                ],
+                [
+                  650,
+                  600
+                ],
+                [
+                  700,
+                  675
+                ],
+                [
+                  750,
+                  690
+                ],
+                [
+                  800,
+                  735
+                ],
+                [
+                  850,
+                  755
+                ],
+                [
+                  900,
+                  770
+                ],
+                [
+                  950,
+                  795
+                ],
+                [
+                  1000,
+                  810
+                ],
+                [
+                  1050,
+                  825
+                ],
+                [
+                  1100,
+                  835
+                ],
+                [
+                  1150,
+                  850
+                ],
+                [
+                  1200,
+                  855
+                ],
+                [
+                  1250,
+                  860
+                ],
+                [
+                  1300,
+                  860
+                ],
+                [
+                  1350,
+                  862
+                ],
+                [
+                  1400,
+                  858
+                ],
+                [
+                  1450,
+                  860
+                ],
+                [
+                  1500,
+                  860
+                ],
+                [
+                  1536,
+                  860
+                ],
+                [
+                  1536,
+                  1025
+                ],
+                [
+                  0,
+                  1025
+                ]
+              ]
+            ],
+            "widthLogical": 88
+          },
+          "peakGroup": "effort",
+          "peakSupplement": true,
+          "preserveStructures": false,
+          "snowEdgeJoin": {
+            "polylinesNative": [
+              [
+                [
+                  280,
+                  320
+                ],
+                [
+                  480,
+                  330
+                ],
+                [
+                  550,
+                  315
+                ],
+                [
+                  620,
+                  295
+                ],
+                [
+                  720,
+                  280
+                ],
+                [
+                  800,
+                  265
+                ],
+                [
+                  900,
+                  230
+                ],
+                [
+                  1000,
+                  190
+                ],
+                [
+                  1100,
+                  150
+                ],
+                [
+                  1200,
+                  110
+                ],
+                [
+                  1300,
+                  65
+                ],
+                [
+                  1400,
+                  25
+                ],
+                [
+                  1460,
+                  0
+                ]
+              ],
+              [
+                [
+                  280,
+                  320
+                ],
+                [
+                  286,
+                  350
+                ],
+                [
+                  291,
+                  373
+                ],
+                [
+                  290,
+                  391
+                ]
+              ]
+            ],
+            "protectedNativeRects": [
+              [
+                300,
+                80,
+                650,
+                300
+              ],
+              [
+                560,
+                280,
+                1000,
+                405
+              ],
+              [
+                940,
+                480,
+                1536,
+                850
+              ]
+            ],
+            "safeSnowPolygonsNative": [
+              [
+                [
+                  260,
+                  300
+                ],
+                [
+                  500,
+                  300
+                ],
+                [
+                  550,
+                  290
+                ],
+                [
+                  800,
+                  220
+                ],
+                [
+                  1400,
+                  0
+                ],
+                [
+                  1460,
+                  50
+                ],
+                [
+                  820,
+                  310
+                ],
+                [
+                  560,
+                  370
+                ],
+                [
+                  280,
+                  370
+                ]
+              ],
+              [
+                [
+                  260,
+                  315
+                ],
+                [
+                  310,
+                  315
+                ],
+                [
+                  310,
+                  390
+                ],
+                [
+                  260,
+                  390
+                ]
+              ]
+            ],
+            "shadeAware": true,
+            "widthLogical": 48
+          },
+          "source": "/game25D/earth-roads/assets/northern-peak-effort-west-junction.png",
+          "top": 140.1171875,
+          "waterGlints": false,
+          "width": 360.3515625
+        },
+        "metadata": {
+          "crop": [
+            0,
+            0,
+            1536,
+            1024
+          ],
+          "probe": {
+            "alpha": 255,
+            "x": 1441,
+            "y": 16
+          },
+          "reviewedOwnerSeaEdge": {
+            "RGBChanged": 0,
+            "alphaChangedPixels": 209766,
+            "alphaRule": "min(existing alpha,255*smoothstep(owner edge distance / width))",
+            "bottomConnectedSeaPixels": 570557,
+            "disconnectedAlphaChanged": 0,
+            "foamLikeAlphaChanged": 5240,
+            "gatePixels": 570557,
+            "kind": "reviewed-bottom-connected-safe-sea-at-owned-contour-all-colours",
+            "pixelsOutsideSeaAlphaChanged": 0,
+            "protectedLandAlphaChanged": 0,
+            "protectedLandPixels": 999235,
+            "widthLogical": 88,
+            "widthNative": 375.10035772357725
+          },
+          "reviewedSnowEdge": {
+            "RGBChanged": 0,
+            "alphaChangedPixels": 70688,
+            "eligibleSnowPixels": 70688,
+            "kind": "reviewed-bare-snow-only-one-sided-native-source-selection",
+            "outsideGateAlphaChanged": 0,
+            "protectedAlphaChanged": 0,
+            "protectionRimLogical": 12,
+            "shadeAware": true,
+            "widthLogical": 48,
+            "widthNative": 204.60019512195123
+          },
+          "reviewedSoilEdge": null,
+          "soilEdge": null,
+          "sourceNative": [
+            1536,
+            1024
+          ],
+          "waterEdge": {
+            "kind": "bottom-connected-sea-only; disconnected blue snow shadows opaque",
+            "marginLogical": 88,
+            "pixels": 547968
+          },
+          "waterGlints": []
+        }
+      },
+      "northern-peak-calm-four": {
+        "file": "scenery-northern-peak-calm-four.17f473932b4d6dff.png",
+        "native": [
+          1536,
+          600
+        ],
+        "bytes": 908280,
+        "pngSHA256": "17f473932b4d6dfff9fac2be9cb31847c3a2e16c445c36899d76f3d6257f4618",
+        "rawBlobSHA256": "a17c0e40000055123209b3f037224afb450fd64095f406ee451d9662e532c7c7",
+        "rgbaSHA256": "8de597b3b79c604fd6cc7853a9ca5416a9427fa29e4219189aeee3933bf519f5",
+        "compression": {
+          "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
+          "rawBlobBytes": 999409,
+          "publishedPNGBytes": 908280,
+          "rawIDATBytes": 996424,
+          "level9IDATBytes": 908223,
+          "scanlineSHA256": "3a77229283d0a4f4ea743fe3da195bd494fbac8fa8147b7945532ad0ac2c86af",
+          "scanlinesEqual": true,
+          "IDATRecompressed": true
+        },
+        "descriptor": {
+          "bottomConnectedSea": true,
+          "crop": [
+            0,
+            0,
+            1536,
+            600
+          ],
+          "edgeNative": 1,
+          "height": 430.078125,
+          "id": "northern-peak-calm-four",
+          "insetNative": 0,
+          "kind": "northern-peak-complete",
+          "left": 7700,
+          "ownedContour": [
+            [
+              7857.6953125,
+              259.4453125
+            ],
+            [
+              7897.119140625,
+              250.126953125
+            ],
+            [
+              7929.375,
+              235.791015625
+            ],
+            [
+              7965.21484375,
+              212.13671875
+            ],
+            [
+              7993.88671875,
+              192.783203125
+            ],
+            [
+              8018.974609375,
+              176.296875
+            ],
+            [
+              8033.310546875,
+              160.52734375
+            ],
+            [
+              8044.0625,
+              150.4921875
+            ],
+            [
+              8060.548828125,
+              162.677734375
+            ],
+            [
+              8076.318359375,
+              183.46484375
+            ],
+            [
+              8099.97265625,
+              210.703125
+            ],
+            [
+              8115.7421875,
+              187.765625
+            ],
+            [
+              8129.361328125,
+              166.978515625
+            ],
+            [
+              8143.697265625,
+              151.92578125
+            ],
+            [
+              8160.18359375,
+              167.6953125
+            ],
+            [
+              8175.236328125,
+              188.482421875
+            ],
+            [
+              8196.740234375,
+              208.552734375
+            ],
+            [
+              8216.09375,
+              177.013671875
+            ],
+            [
+              8231.86328125,
+              154.076171875
+            ],
+            [
+              8249.06640625,
+              136.873046875
+            ],
+            [
+              8266.986328125,
+              153.359375
+            ],
+            [
+              8284.90625,
+              180.59765625
+            ],
+            [
+              8308.560546875,
+              204.251953125
+            ],
+            [
+              8322.1796875,
+              173.4296875
+            ],
+            [
+              8342.25,
+              150.4921875
+            ],
+            [
+              8358.01953125,
+              168.412109375
+            ],
+            [
+              8376.65625,
+              198.517578125
+            ],
+            [
+              8398.16015625,
+              220.021484375
+            ],
+            [
+              8427.548828125,
+              237.224609375
+            ],
+            [
+              8459.8046875,
+              251.560546875
+            ],
+            [
+              8502.8125,
+              246.54296875
+            ],
+            [
+              8538.65234375,
+              250.126953125
+            ],
+            [
+              8581.66015625,
+              239.375
+            ],
+            [
+              8624.66796875,
+              232.20703125
+            ],
+            [
+              8667.67578125,
+              225.0390625
+            ],
+            [
+              8703.515625,
+              214.287109375
+            ],
+            [
+              8725.01953125,
+              210.703125
+            ],
+            [
+              8725.01953125,
+              440.078125
+            ],
+            [
+              7857.6953125,
+              440.078125
+            ]
+          ],
+          "ownerSeaEdgeJoin": {
+            "protectedLandPolygonsNative": [
+              [
+                [
+                  0,
+                  -1
+                ],
+                [
+                  1536,
+                  -1
+                ],
+                [
+                  1536,
+                  418
+                ],
+                [
+                  1504,
+                  409
+                ],
+                [
+                  1472,
+                  409
+                ],
+                [
+                  1440,
+                  404
+                ],
+                [
+                  1408,
+                  399
+                ],
+                [
+                  1376,
+                  398
+                ],
+                [
+                  1344,
+                  401
+                ],
+                [
+                  1312,
+                  406
+                ],
+                [
+                  1280,
+                  416
+                ],
+                [
+                  1248,
+                  425
+                ],
+                [
+                  1216,
+                  434
+                ],
+                [
+                  1184,
+                  450
+                ],
+                [
+                  1152,
+                  465
+                ],
+                [
+                  1120,
+                  477
+                ],
+                [
+                  1088,
+                  486
+                ],
+                [
+                  1056,
+                  491
+                ],
+                [
+                  1024,
+                  496
+                ],
+                [
+                  992,
+                  500
+                ],
+                [
+                  960,
+                  499
+                ],
+                [
+                  928,
+                  500
+                ],
+                [
+                  896,
+                  500
+                ],
+                [
+                  864,
+                  501
+                ],
+                [
+                  832,
+                  501
+                ],
+                [
+                  800,
+                  504
+                ],
+                [
+                  768,
+                  506
+                ],
+                [
+                  736,
+                  502
+                ],
+                [
+                  704,
+                  501
+                ],
+                [
+                  672,
+                  500
+                ],
+                [
+                  640,
+                  500
+                ],
+                [
+                  608,
+                  499
+                ],
+                [
+                  576,
+                  497
+                ],
+                [
+                  544,
+                  497
+                ],
+                [
+                  512,
+                  499
+                ],
+                [
+                  480,
+                  498
+                ],
+                [
+                  448,
+                  490
+                ],
+                [
+                  416,
+                  488
+                ],
+                [
+                  384,
+                  478
+                ],
+                [
+                  352,
+                  467
+                ],
+                [
+                  320,
+                  455
+                ],
+                [
+                  288,
+                  448
+                ],
+                [
+                  256,
+                  442
+                ],
+                [
+                  224,
+                  424
+                ],
+                [
+                  192,
+                  415
+                ],
+                [
+                  160,
+                  409
+                ],
+                [
+                  128,
+                  400
+                ],
+                [
+                  96,
+                  389
+                ],
+                [
+                  64,
+                  389
+                ],
+                [
+                  32,
+                  390
+                ],
+                [
+                  0,
+                  397
+                ]
+              ]
+            ],
+            "safeSeaPolygonsNative": [
+              [
+                [
+                  0,
+                  397
+                ],
+                [
+                  32,
+                  390
+                ],
+                [
+                  64,
+                  389
+                ],
+                [
+                  96,
+                  389
+                ],
+                [
+                  128,
+                  400
+                ],
+                [
+                  160,
+                  409
+                ],
+                [
+                  192,
+                  415
+                ],
+                [
+                  224,
+                  424
+                ],
+                [
+                  256,
+                  442
+                ],
+                [
+                  288,
+                  448
+                ],
+                [
+                  320,
+                  455
+                ],
+                [
+                  352,
+                  467
+                ],
+                [
+                  384,
+                  478
+                ],
+                [
+                  416,
+                  488
+                ],
+                [
+                  448,
+                  490
+                ],
+                [
+                  480,
+                  498
+                ],
+                [
+                  512,
+                  499
+                ],
+                [
+                  544,
+                  497
+                ],
+                [
+                  576,
+                  497
+                ],
+                [
+                  608,
+                  499
+                ],
+                [
+                  640,
+                  500
+                ],
+                [
+                  672,
+                  500
+                ],
+                [
+                  704,
+                  501
+                ],
+                [
+                  736,
+                  502
+                ],
+                [
+                  768,
+                  506
+                ],
+                [
+                  800,
+                  504
+                ],
+                [
+                  832,
+                  501
+                ],
+                [
+                  864,
+                  501
+                ],
+                [
+                  896,
+                  500
+                ],
+                [
+                  928,
+                  500
+                ],
+                [
+                  960,
+                  499
+                ],
+                [
+                  992,
+                  500
+                ],
+                [
+                  1024,
+                  496
+                ],
+                [
+                  1056,
+                  491
+                ],
+                [
+                  1088,
+                  486
+                ],
+                [
+                  1120,
+                  477
+                ],
+                [
+                  1152,
+                  465
+                ],
+                [
+                  1184,
+                  450
+                ],
+                [
+                  1216,
+                  434
+                ],
+                [
+                  1248,
+                  425
+                ],
+                [
+                  1280,
+                  416
+                ],
+                [
+                  1312,
+                  406
+                ],
+                [
+                  1344,
+                  401
+                ],
+                [
+                  1376,
+                  398
+                ],
+                [
+                  1408,
+                  399
+                ],
+                [
+                  1440,
+                  404
+                ],
+                [
+                  1472,
+                  409
+                ],
+                [
+                  1504,
+                  409
+                ],
+                [
+                  1536,
+                  418
+                ],
+                [
+                  1536,
+                  1024
+                ],
+                [
+                  0,
+                  1024
+                ]
+              ]
+            ],
+            "widthLogical": 88
+          },
+          "peakGroup": "calm-four",
+          "preserveStructures": false,
+          "snowEdgeJoin": {
+            "polylinesNative": [
+              [
+                [
+                  220,
+                  348
+                ],
+                [
+                  275,
+                  335
+                ],
+                [
+                  320,
+                  315
+                ],
+                [
+                  370,
+                  282
+                ]
+              ],
+              [
+                [
+                  1060,
+                  337
+                ],
+                [
+                  1120,
+                  330
+                ],
+                [
+                  1170,
+                  335
+                ],
+                [
+                  1230,
+                  320
+                ],
+                [
+                  1290,
+                  310
+                ],
+                [
+                  1350,
+                  300
+                ],
+                [
+                  1400,
+                  285
+                ],
+                [
+                  1430,
+                  280
+                ]
+              ]
+            ],
+            "protectedNativeRects": [
+              [
+                390,
+                175,
+                1000,
+                340
+              ],
+              [
+                405,
+                335,
+                590,
+                440
+              ],
+              [
+                610,
+                348,
+                790,
+                490
+              ],
+              [
+                865,
+                330,
+                1090,
+                480
+              ],
+              [
+                220,
+                405,
+                1430,
+                540
+              ],
+              [
+                0,
+                0,
+                1536,
+                170
+              ],
+              [
+                240,
+                325,
+                280,
+                348
+              ],
+              [
+                295,
+                317,
+                322,
+                336
+              ],
+              [
+                325,
+                303,
+                342,
+                319
+              ],
+              [
+                344,
+                300,
+                371,
+                330
+              ],
+              [
+                370,
+                280,
+                420,
+                325
+              ],
+              [
+                205,
+                350,
+                285,
+                375
+              ],
+              [
+                310,
+                375,
+                375,
+                400
+              ],
+              [
+                370,
+                380,
+                405,
+                414
+              ],
+              [
+                195,
+                375,
+                220,
+                410
+              ],
+              [
+                1070,
+                325,
+                1450,
+                420
+              ]
+            ],
+            "safeSnowPolygonsNative": [
+              [
+                [
+                  190,
+                  250
+                ],
+                [
+                  390,
+                  250
+                ],
+                [
+                  390,
+                  400
+                ],
+                [
+                  190,
+                  400
+                ]
+              ],
+              [
+                [
+                  1040,
+                  300
+                ],
+                [
+                  1450,
+                  300
+                ],
+                [
+                  1450,
+                  425
+                ],
+                [
+                  1040,
+                  425
+                ]
+              ]
+            ],
+            "shadeAware": true,
+            "widthLogical": 48
+          },
+          "source": "/game25D/earth-roads/assets/northern-calm-four-complete.png",
+          "top": 10,
+          "waterGlints": false,
+          "width": 1101
+        },
+        "metadata": {
+          "crop": [
+            0,
+            0,
+            1536,
+            600
+          ],
+          "probe": {
+            "alpha": 255,
+            "x": 757,
+            "y": 206
+          },
+          "reviewedOwnerSeaEdge": {
+            "RGBChanged": 0,
+            "alphaChangedPixels": 54869,
+            "alphaRule": "min(existing alpha,255*smoothstep(owner edge distance / width))",
+            "bottomConnectedSeaPixels": 218832,
+            "disconnectedAlphaChanged": 0,
+            "foamLikeAlphaChanged": 2451,
+            "gatePixels": 218832,
+            "kind": "reviewed-bottom-connected-safe-sea-at-owned-contour-all-colours",
+            "pixelsOutsideSeaAlphaChanged": 0,
+            "protectedLandAlphaChanged": 0,
+            "protectedLandPixels": 702768,
+            "widthLogical": 88,
+            "widthNative": 122.7683923705722
+          },
+          "reviewedSnowEdge": {
+            "RGBChanged": 0,
+            "alphaChangedPixels": 27323,
+            "eligibleSnowPixels": 27646,
+            "kind": "reviewed-bare-snow-only-one-sided-native-source-selection",
+            "outsideGateAlphaChanged": 0,
+            "protectedAlphaChanged": 0,
+            "protectionRimLogical": 12,
+            "shadeAware": true,
+            "widthLogical": 48,
+            "widthNative": 66.96457765667574
+          },
+          "reviewedSoilEdge": null,
+          "soilEdge": null,
+          "sourceNative": [
+            1536,
+            1024
+          ],
+          "waterEdge": {
+            "kind": "bottom-connected-sea-only; disconnected blue snow shadows opaque",
+            "marginLogical": 88,
+            "pixels": 192009
+          },
+          "waterGlints": []
+        }
+      },
+      "northern-peak-calm-west-junction": {
+        "file": "scenery-northern-peak-calm-west-junction.8c47151fe54998d8.png",
+        "native": [
+          1536,
+          1024
+        ],
+        "bytes": 2490026,
+        "pngSHA256": "8c47151fe54998d83e24bc8f96066202e9fe74c8ef475f76c243d54ce1ddd824",
+        "rawBlobSHA256": "16f3ffa5fd4bf6b072972bbba4dc3244bc06d06f3703bcd9e8fd9d244bc71730",
+        "rgbaSHA256": "50a69679fd6c36d94d25cc4b40fc1a682abcd63a6ce6f17eccff5b4337b0c3a9",
+        "compression": {
+          "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
+          "rawBlobBytes": 2842094,
+          "publishedPNGBytes": 2490026,
+          "rawIDATBytes": 2833733,
+          "level9IDATBytes": 2489969,
+          "scanlineSHA256": "2ac2c37874466673f0baf46830ffa2c019435281ea5ac3f7445efdac90807fca",
+          "scanlinesEqual": true,
+          "IDATRecompressed": true
+        },
+        "descriptor": {
+          "bottomConnectedSea": true,
+          "edgeNative": 1,
+          "height": 240,
+          "id": "northern-peak-calm-west-junction",
+          "insetNative": 0,
+          "kind": "coastline-transition",
+          "left": 7580,
+          "ownedContour": [
+            [
+              7580,
+              193.359375
+            ],
+            [
+              7626.875,
+              193.359375
+            ],
+            [
+              7655,
+              195.703125
+            ],
+            [
+              7685.46875,
+              193.359375
+            ],
+            [
+              7715.9375,
+              188.671875
+            ],
+            [
+              7748.75,
+              181.640625
+            ],
+            [
+              7776.875,
+              172.265625
+            ],
+            [
+              7802.65625,
+              172.265625
+            ],
+            [
+              7828.4375,
+              179.296875
+            ],
+            [
+              7856.5625,
+              186.328125
+            ],
+            [
+              7891.71875,
+              198.046875
+            ],
+            [
+              7917.5,
+              205.078125
+            ],
+            [
+              7940,
+              203.90625
+            ],
+            [
+              7940,
+              390
+            ],
+            [
+              7580,
+              390
+            ]
+          ],
+          "ownerSeaEdgeJoin": {
+            "protectedLandPolygonsNative": [
+              [
+                [
+                  0,
+                  -1
+                ],
+                [
+                  1536,
+                  -1
+                ],
+                [
+                  1536,
+                  824
+                ],
+                [
+                  1504,
+                  818
+                ],
+                [
+                  1472,
+                  811
+                ],
+                [
+                  1440,
+                  796
+                ],
+                [
+                  1408,
+                  788
+                ],
+                [
+                  1376,
+                  775
+                ],
+                [
+                  1344,
+                  756
+                ],
+                [
+                  1312,
+                  738
+                ],
+                [
+                  1280,
+                  726
+                ],
+                [
+                  1248,
+                  724
+                ],
+                [
+                  1216,
+                  718
+                ],
+                [
+                  1184,
+                  710
+                ],
+                [
+                  1152,
+                  690
+                ],
+                [
+                  1120,
+                  676
+                ],
+                [
+                  1088,
+                  665
+                ],
+                [
+                  1056,
+                  658
+                ],
+                [
+                  1024,
+                  654
+                ],
+                [
+                  992,
+                  648
+                ],
+                [
+                  960,
+                  639
+                ],
+                [
+                  928,
+                  632
+                ],
+                [
+                  896,
+                  629
+                ],
+                [
+                  864,
+                  620
+                ],
+                [
+                  832,
+                  612
+                ],
+                [
+                  800,
+                  603
+                ],
+                [
+                  768,
+                  590
+                ],
+                [
+                  736,
+                  583
+                ],
+                [
+                  704,
+                  581
+                ],
+                [
+                  672,
+                  584
+                ],
+                [
+                  640,
+                  588
+                ],
+                [
+                  608,
+                  592
+                ],
+                [
+                  576,
+                  596
+                ],
+                [
+                  544,
+                  605
+                ],
+                [
+                  512,
+                  608
+                ],
+                [
+                  480,
+                  605
+                ],
+                [
+                  448,
+                  606
+                ],
+                [
+                  416,
+                  601
+                ],
+                [
+                  384,
+                  600
+                ],
+                [
+                  352,
+                  598
+                ],
+                [
+                  320,
+                  601
+                ],
+                [
+                  288,
+                  597
+                ],
+                [
+                  256,
+                  593
+                ],
+                [
+                  224,
+                  583
+                ],
+                [
+                  192,
+                  580
+                ],
+                [
+                  160,
+                  566
+                ],
+                [
+                  128,
+                  550
+                ],
+                [
+                  96,
+                  548
+                ],
+                [
+                  64,
+                  546
+                ],
+                [
+                  32,
+                  526
+                ],
+                [
+                  0,
+                  518
+                ]
+              ]
+            ],
+            "safeSeaPolygonsNative": [
+              [
+                [
+                  0,
+                  518
+                ],
+                [
+                  32,
+                  526
+                ],
+                [
+                  64,
+                  546
+                ],
+                [
+                  96,
+                  548
+                ],
+                [
+                  128,
+                  550
+                ],
+                [
+                  160,
+                  566
+                ],
+                [
+                  192,
+                  580
+                ],
+                [
+                  224,
+                  583
+                ],
+                [
+                  256,
+                  593
+                ],
+                [
+                  288,
+                  597
+                ],
+                [
+                  320,
+                  601
+                ],
+                [
+                  352,
+                  598
+                ],
+                [
+                  384,
+                  600
+                ],
+                [
+                  416,
+                  601
+                ],
+                [
+                  448,
+                  606
+                ],
+                [
+                  480,
+                  605
+                ],
+                [
+                  512,
+                  608
+                ],
+                [
+                  544,
+                  605
+                ],
+                [
+                  576,
+                  596
+                ],
+                [
+                  608,
+                  592
+                ],
+                [
+                  640,
+                  588
+                ],
+                [
+                  672,
+                  584
+                ],
+                [
+                  704,
+                  581
+                ],
+                [
+                  736,
+                  583
+                ],
+                [
+                  768,
+                  590
+                ],
+                [
+                  800,
+                  603
+                ],
+                [
+                  832,
+                  612
+                ],
+                [
+                  864,
+                  620
+                ],
+                [
+                  896,
+                  629
+                ],
+                [
+                  928,
+                  632
+                ],
+                [
+                  960,
+                  639
+                ],
+                [
+                  992,
+                  648
+                ],
+                [
+                  1024,
+                  654
+                ],
+                [
+                  1056,
+                  658
+                ],
+                [
+                  1088,
+                  665
+                ],
+                [
+                  1120,
+                  676
+                ],
+                [
+                  1152,
+                  690
+                ],
+                [
+                  1184,
+                  710
+                ],
+                [
+                  1216,
+                  718
+                ],
+                [
+                  1248,
+                  724
+                ],
+                [
+                  1280,
+                  726
+                ],
+                [
+                  1312,
+                  738
+                ],
+                [
+                  1344,
+                  756
+                ],
+                [
+                  1376,
+                  775
+                ],
+                [
+                  1408,
+                  788
+                ],
+                [
+                  1440,
+                  796
+                ],
+                [
+                  1472,
+                  811
+                ],
+                [
+                  1504,
+                  818
+                ],
+                [
+                  1536,
+                  824
+                ],
+                [
+                  1536,
+                  1024
+                ],
+                [
+                  0,
+                  1024
+                ]
+              ]
+            ],
+            "widthLogical": 88
+          },
+          "peakGroup": "calm-four",
+          "peakSupplement": true,
+          "preserveStructures": false,
+          "snowEdgeJoin": {
+            "polylinesNative": [
+              [
+                [
+                  0,
+                  185
+                ],
+                [
+                  200,
+                  185
+                ],
+                [
+                  320,
+                  195
+                ],
+                [
+                  450,
+                  185
+                ],
+                [
+                  580,
+                  165
+                ],
+                [
+                  720,
+                  135
+                ],
+                [
+                  840,
+                  95
+                ],
+                [
+                  950,
+                  95
+                ],
+                [
+                  1060,
+                  125
+                ],
+                [
+                  1180,
+                  155
+                ],
+                [
+                  1330,
+                  205
+                ],
+                [
+                  1440,
+                  235
+                ],
+                [
+                  1536,
+                  230
+                ]
+              ],
+              [
+                [
+                  0,
+                  185
+                ],
+                [
+                  0,
+                  430
+                ]
+              ],
+              [
+                [
+                  1536,
+                  230
+                ],
+                [
+                  1536,
+                  540
+                ]
+              ]
+            ],
+            "protectedNativeRects": [
+              [
+                0,
+                220,
+                300,
+                380
+              ],
+              [
+                700,
+                165,
+                1300,
+                330
+              ],
+              [
+                200,
+                330,
+                1400,
+                850
+              ],
+              [
+                1350,
+                330,
+                1536,
+                900
+              ]
+            ],
+            "safeSnowPolygonsNative": [
+              [
+                [
+                  0,
+                  155
+                ],
+                [
+                  550,
+                  155
+                ],
+                [
+                  550,
+                  265
+                ],
+                [
+                  0,
+                  265
+                ]
+              ],
+              [
+                [
+                  530,
+                  65
+                ],
+                [
+                  1200,
+                  65
+                ],
+                [
+                  1200,
+                  260
+                ],
+                [
+                  530,
+                  260
+                ]
+              ],
+              [
+                [
+                  1180,
+                  130
+                ],
+                [
+                  1536,
+                  130
+                ],
+                [
+                  1536,
+                  330
+                ],
+                [
+                  1180,
+                  255
+                ]
+              ],
+              [
+                [
+                  0,
+                  170
+                ],
+                [
+                  100,
+                  170
+                ],
+                [
+                  100,
+                  435
+                ],
+                [
+                  0,
+                  435
+                ]
+              ],
+              [
+                [
+                  1450,
+                  190
+                ],
+                [
+                  1536,
+                  190
+                ],
+                [
+                  1536,
+                  540
+                ],
+                [
+                  1450,
+                  540
+                ]
+              ]
+            ],
+            "shadeAware": true,
+            "widthLogical": 48
+          },
+          "source": "/game25D/earth-roads/assets/northern-peak-calm-west-junction.png",
+          "top": 150,
+          "waterGlints": false,
+          "width": 360
+        },
+        "metadata": {
+          "crop": [
+            0,
+            0,
+            1536,
+            1024
+          ],
+          "probe": {
+            "alpha": 255,
+            "x": 700,
+            "y": 168
+          },
+          "reviewedOwnerSeaEdge": {
+            "RGBChanged": 0,
+            "alphaChangedPixels": 8608,
+            "alphaRule": "min(existing alpha,255*smoothstep(owner edge distance / width))",
+            "bottomConnectedSeaPixels": 587776,
+            "disconnectedAlphaChanged": 0,
+            "foamLikeAlphaChanged": 7333,
+            "gatePixels": 587776,
+            "kind": "reviewed-bottom-connected-safe-sea-at-owned-contour-all-colours",
+            "pixelsOutsideSeaAlphaChanged": 0,
+            "protectedLandAlphaChanged": 0,
+            "protectedLandPixels": 985088,
+            "widthLogical": 88,
+            "widthNative": 375.46666666666664
+          },
+          "reviewedSnowEdge": {
+            "RGBChanged": 0,
+            "alphaChangedPixels": 172126,
+            "eligibleSnowPixels": 172442,
+            "kind": "reviewed-bare-snow-only-one-sided-native-source-selection",
+            "outsideGateAlphaChanged": 0,
+            "protectedAlphaChanged": 0,
+            "protectionRimLogical": 12,
+            "shadeAware": true,
+            "widthLogical": 48,
+            "widthNative": 204.8
+          },
+          "reviewedSoilEdge": null,
+          "soilEdge": null,
+          "sourceNative": [
+            1536,
+            1024
+          ],
+          "waterEdge": {
+            "kind": "bottom-connected-sea-only; disconnected blue snow shadows opaque",
+            "marginLogical": 88,
+            "pixels": 558883
+          },
+          "waterGlints": []
+        }
+      },
+      "northern-peak-calm-east-junction": {
+        "file": "scenery-northern-peak-calm-east-junction.59146d9ae69d1d3a.png",
+        "native": [
+          1536,
+          1024
+        ],
+        "bytes": 2230398,
+        "pngSHA256": "59146d9ae69d1d3a3a6e0be1b24375e75ce455416cc9cde5b8cc939825a99ecd",
+        "rawBlobSHA256": "2a5a985c104f65330236697e72127b13edf86fe143855dfae5e8fed3642d4311",
+        "rgbaSHA256": "9e89426e0dc8ea9700068e9ef51bcda66005e17c87c0e72dac3ea43ec2b99501",
+        "compression": {
+          "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
+          "rawBlobBytes": 2620868,
+          "publishedPNGBytes": 2230398,
+          "rawIDATBytes": 2613155,
+          "level9IDATBytes": 2230341,
+          "scanlineSHA256": "d6073aa98378606dd90319ecc9f53adcdea7a337295bb81d5c22266700822dde",
+          "scanlinesEqual": true,
+          "IDATRecompressed": true
+        },
+        "descriptor": {
+          "bottomConnectedSea": true,
+          "edgeNative": 1,
+          "height": 240,
+          "id": "northern-peak-calm-east-junction",
+          "insetNative": 0,
+          "kind": "coastline-transition",
+          "left": 8640,
+          "ownedContour": [
+            [
+              8640,
+              223.28125
+            ],
+            [
+              8686.875,
+              216.25
+            ],
+            [
+              8715,
+              208.046875
+            ],
+            [
+              8733.75,
+              201.015625
+            ],
+            [
+              8761.875,
+              197.5
+            ],
+            [
+              8785.3125,
+              198.671875
+            ],
+            [
+              8804.0625,
+              204.53125
+            ],
+            [
+              8827.5,
+              208.046875
+            ],
+            [
+              8848.59375,
+              209.21875
+            ],
+            [
+              8869.6875,
+              202.1875
+            ],
+            [
+              8897.8125,
+              196.328125
+            ],
+            [
+              8923.59375,
+              192.8125
+            ],
+            [
+              8949.375,
+              188.125
+            ],
+            [
+              8975.15625,
+              188.125
+            ],
+            [
+              9000,
+              185.78125
+            ],
+            [
+              9000,
+              400
+            ],
+            [
+              8640,
+              400
+            ]
+          ],
+          "ownerSeaEdgeJoin": {
+            "protectedLandPolygonsNative": [
+              [
+                [
+                  0,
+                  -1
+                ],
+                [
+                  1536,
+                  -1
+                ],
+                [
+                  1536,
+                  631
+                ],
+                [
+                  1504,
+                  628
+                ],
+                [
+                  1472,
+                  637
+                ],
+                [
+                  1440,
+                  643
+                ],
+                [
+                  1408,
+                  643
+                ],
+                [
+                  1376,
+                  648
+                ],
+                [
+                  1344,
+                  650
+                ],
+                [
+                  1312,
+                  656
+                ],
+                [
+                  1280,
+                  665
+                ],
+                [
+                  1248,
+                  664
+                ],
+                [
+                  1216,
+                  666
+                ],
+                [
+                  1184,
+                  665
+                ],
+                [
+                  1152,
+                  658
+                ],
+                [
+                  1120,
+                  657
+                ],
+                [
+                  1088,
+                  656
+                ],
+                [
+                  1056,
+                  649
+                ],
+                [
+                  1024,
+                  648
+                ],
+                [
+                  992,
+                  634
+                ],
+                [
+                  960,
+                  624
+                ],
+                [
+                  928,
+                  615
+                ],
+                [
+                  896,
+                  605
+                ],
+                [
+                  864,
+                  597
+                ],
+                [
+                  832,
+                  585
+                ],
+                [
+                  800,
+                  584
+                ],
+                [
+                  768,
+                  585
+                ],
+                [
+                  736,
+                  583
+                ],
+                [
+                  704,
+                  570
+                ],
+                [
+                  672,
+                  566
+                ],
+                [
+                  640,
+                  557
+                ],
+                [
+                  608,
+                  557
+                ],
+                [
+                  576,
+                  554
+                ],
+                [
+                  544,
+                  550
+                ],
+                [
+                  512,
+                  544
+                ],
+                [
+                  480,
+                  544
+                ],
+                [
+                  448,
+                  548
+                ],
+                [
+                  416,
+                  561
+                ],
+                [
+                  384,
+                  568
+                ],
+                [
+                  352,
+                  571
+                ],
+                [
+                  320,
+                  567
+                ],
+                [
+                  288,
+                  570
+                ],
+                [
+                  256,
+                  580
+                ],
+                [
+                  224,
+                  594
+                ],
+                [
+                  192,
+                  596
+                ],
+                [
+                  160,
+                  597
+                ],
+                [
+                  128,
+                  596
+                ],
+                [
+                  96,
+                  598
+                ],
+                [
+                  64,
+                  605
+                ],
+                [
+                  32,
+                  618
+                ],
+                [
+                  0,
+                  626
+                ]
+              ]
+            ],
+            "safeSeaPolygonsNative": [
+              [
+                [
+                  0,
+                  626
+                ],
+                [
+                  32,
+                  618
+                ],
+                [
+                  64,
+                  605
+                ],
+                [
+                  96,
+                  598
+                ],
+                [
+                  128,
+                  596
+                ],
+                [
+                  160,
+                  597
+                ],
+                [
+                  192,
+                  596
+                ],
+                [
+                  224,
+                  594
+                ],
+                [
+                  256,
+                  580
+                ],
+                [
+                  288,
+                  570
+                ],
+                [
+                  320,
+                  567
+                ],
+                [
+                  352,
+                  571
+                ],
+                [
+                  384,
+                  568
+                ],
+                [
+                  416,
+                  561
+                ],
+                [
+                  448,
+                  548
+                ],
+                [
+                  480,
+                  544
+                ],
+                [
+                  512,
+                  544
+                ],
+                [
+                  544,
+                  550
+                ],
+                [
+                  576,
+                  554
+                ],
+                [
+                  608,
+                  557
+                ],
+                [
+                  640,
+                  557
+                ],
+                [
+                  672,
+                  566
+                ],
+                [
+                  704,
+                  570
+                ],
+                [
+                  736,
+                  583
+                ],
+                [
+                  768,
+                  585
+                ],
+                [
+                  800,
+                  584
+                ],
+                [
+                  832,
+                  585
+                ],
+                [
+                  864,
+                  597
+                ],
+                [
+                  896,
+                  605
+                ],
+                [
+                  928,
+                  615
+                ],
+                [
+                  960,
+                  624
+                ],
+                [
+                  992,
+                  634
+                ],
+                [
+                  1024,
+                  648
+                ],
+                [
+                  1056,
+                  649
+                ],
+                [
+                  1088,
+                  656
+                ],
+                [
+                  1120,
+                  657
+                ],
+                [
+                  1152,
+                  658
+                ],
+                [
+                  1184,
+                  665
+                ],
+                [
+                  1216,
+                  666
+                ],
+                [
+                  1248,
+                  664
+                ],
+                [
+                  1280,
+                  665
+                ],
+                [
+                  1312,
+                  656
+                ],
+                [
+                  1344,
+                  650
+                ],
+                [
+                  1376,
+                  648
+                ],
+                [
+                  1408,
+                  643
+                ],
+                [
+                  1440,
+                  643
+                ],
+                [
+                  1472,
+                  637
+                ],
+                [
+                  1504,
+                  628
+                ],
+                [
+                  1536,
+                  631
+                ],
+                [
+                  1536,
+                  1024
+                ],
+                [
+                  0,
+                  1024
+                ]
+              ]
+            ],
+            "widthLogical": 88
+          },
+          "peakGroup": "calm-four",
+          "peakSupplement": true,
+          "preserveStructures": false,
+          "snowEdgeJoin": {
+            "polylinesNative": [
+              [
+                [
+                  0,
+                  270
+                ],
+                [
+                  200,
+                  240
+                ],
+                [
+                  320,
+                  205
+                ],
+                [
+                  400,
+                  175
+                ],
+                [
+                  520,
+                  160
+                ],
+                [
+                  620,
+                  165
+                ],
+                [
+                  700,
+                  190
+                ],
+                [
+                  800,
+                  205
+                ],
+                [
+                  890,
+                  210
+                ],
+                [
+                  980,
+                  180
+                ],
+                [
+                  1100,
+                  155
+                ],
+                [
+                  1210,
+                  140
+                ],
+                [
+                  1320,
+                  120
+                ],
+                [
+                  1430,
+                  120
+                ],
+                [
+                  1536,
+                  110
+                ],
+                [
+                  1536,
+                  1024
+                ]
+              ],
+              [
+                [
+                  0,
+                  270
+                ],
+                [
+                  0,
+                  430
+                ]
+              ],
+              [
+                [
+                  1536,
+                  110
+                ],
+                [
+                  1536,
+                  420
+                ]
+              ]
+            ],
+            "protectedNativeRects": [
+              [
+                0,
+                350,
+                520,
+                650
+              ],
+              [
+                250,
+                200,
+                760,
+                390
+              ],
+              [
+                700,
+                0,
+                1200,
+                210
+              ],
+              [
+                1000,
+                190,
+                1536,
+                660
+              ]
+            ],
+            "safeSnowPolygonsNative": [
+              [
+                [
+                  0,
+                  220
+                ],
+                [
+                  350,
+                  150
+                ],
+                [
+                  700,
+                  110
+                ],
+                [
+                  900,
+                  150
+                ],
+                [
+                  1100,
+                  100
+                ],
+                [
+                  1536,
+                  40
+                ],
+                [
+                  1536,
+                  200
+                ],
+                [
+                  1100,
+                  240
+                ],
+                [
+                  900,
+                  290
+                ],
+                [
+                  700,
+                  300
+                ],
+                [
+                  350,
+                  285
+                ],
+                [
+                  0,
+                  340
+                ]
+              ],
+              [
+                [
+                  0,
+                  250
+                ],
+                [
+                  100,
+                  250
+                ],
+                [
+                  100,
+                  440
+                ],
+                [
+                  0,
+                  440
+                ]
+              ],
+              [
+                [
+                  1430,
+                  70
+                ],
+                [
+                  1536,
+                  70
+                ],
+                [
+                  1536,
+                  430
+                ],
+                [
+                  1430,
+                  430
+                ]
+              ]
+            ],
+            "shadeAware": true,
+            "widthLogical": 48
+          },
+          "source": "/game25D/earth-roads/assets/northern-peak-calm-east-junction.png",
+          "top": 160,
+          "waterGlints": false,
+          "width": 360
+        },
+        "metadata": {
+          "crop": [
+            0,
+            0,
+            1536,
+            1024
+          ],
+          "probe": {
+            "alpha": 255,
+            "x": 1175,
+            "y": 149
+          },
+          "reviewedOwnerSeaEdge": {
+            "RGBChanged": 0,
+            "alphaChangedPixels": 7065,
+            "alphaRule": "min(existing alpha,255*smoothstep(owner edge distance / width))",
+            "bottomConnectedSeaPixels": 642160,
+            "disconnectedAlphaChanged": 0,
+            "foamLikeAlphaChanged": 6640,
+            "gatePixels": 642160,
+            "kind": "reviewed-bottom-connected-safe-sea-at-owned-contour-all-colours",
+            "pixelsOutsideSeaAlphaChanged": 0,
+            "protectedLandAlphaChanged": 0,
+            "protectedLandPixels": 930704,
+            "widthLogical": 88,
+            "widthNative": 375.46666666666664
+          },
+          "reviewedSnowEdge": {
+            "RGBChanged": 0,
+            "alphaChangedPixels": 116565,
+            "eligibleSnowPixels": 116875,
+            "kind": "reviewed-bare-snow-only-one-sided-native-source-selection",
+            "outsideGateAlphaChanged": 0,
+            "protectedAlphaChanged": 0,
+            "protectionRimLogical": 12,
+            "shadeAware": true,
+            "widthLogical": 48,
+            "widthNative": 204.8
+          },
+          "reviewedSoilEdge": null,
+          "soilEdge": null,
+          "sourceNative": [
+            1536,
+            1024
+          ],
+          "waterEdge": {
+            "kind": "bottom-connected-sea-only; disconnected blue snow shadows opaque",
+            "marginLogical": 88,
+            "pixels": 598607
+          },
+          "waterGlints": []
+        }
+      },
+      "northern-peak-discrimination": {
+        "file": "scenery-northern-peak-discrimination.002f3d9eba1d947d.png",
+        "native": [
+          1536,
+          1024
+        ],
+        "bytes": 2281156,
+        "pngSHA256": "002f3d9eba1d947de195990ac5ac9e51146dae244ce67afbab2fa71d03de0df5",
+        "rawBlobSHA256": "8397122d9c85adb5a6f2337a2c43f93f55ecfe1b42a9259e574b030c666e15af",
+        "rgbaSHA256": "926f04abdb0396f545a3a56f896a2c06e5fadefcd8d2548f89f6276d48b6c659",
+        "compression": {
+          "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
+          "rawBlobBytes": 2634058,
+          "publishedPNGBytes": 2281156,
+          "rawIDATBytes": 2626297,
+          "level9IDATBytes": 2281099,
+          "scanlineSHA256": "8e6342dfdc72a0acba1e825b8f5c774a1045cc37172aed05b106c14a1fc4d592",
+          "scanlinesEqual": true,
+          "IDATRecompressed": true
+        },
+        "descriptor": {
+          "bottomConnectedSea": true,
+          "edgeNative": 1,
+          "height": 668,
+          "id": "northern-peak-discrimination",
+          "insetNative": 0,
+          "kind": "northern-peak-complete",
+          "left": 10150,
+          "ownedContour": [
+            [
+              10150,
+              235.2734375
+            ],
+            [
+              10345.703125,
+              235.2734375
+            ],
+            [
+              10375.05859375,
+              225.48828125
+            ],
+            [
+              10397.890625,
+              209.1796875
+            ],
+            [
+              10410.9375,
+              189.609375
+            ],
+            [
+              10417.4609375,
+              179.82421875
+            ],
+            [
+              10450.078125,
+              173.30078125
+            ],
+            [
+              10482.6953125,
+              166.77734375
+            ],
+            [
+              10502.265625,
+              153.73046875
+            ],
+            [
+              10528.359375,
+              153.73046875
+            ],
+            [
+              10554.453125,
+              147.20703125
+            ],
+            [
+              10574.0234375,
+              150.46875
+            ],
+            [
+              10593.59375,
+              150.46875
+            ],
+            [
+              10609.90234375,
+              124.375
+            ],
+            [
+              10626.2109375,
+              114.58984375
+            ],
+            [
+              10652.3046875,
+              130.8984375
+            ],
+            [
+              10678.3984375,
+              147.20703125
+            ],
+            [
+              10707.75390625,
+              173.30078125
+            ],
+            [
+              10737.109375,
+              222.2265625
+            ],
+            [
+              10776.25,
+              225.48828125
+            ],
+            [
+              10789.296875,
+              189.609375
+            ],
+            [
+              10795.8203125,
+              179.82421875
+            ],
+            [
+              10834.9609375,
+              179.82421875
+            ],
+            [
+              10857.79296875,
+              176.5625
+            ],
+            [
+              10870.83984375,
+              153.73046875
+            ],
+            [
+              10883.88671875,
+              153.73046875
+            ],
+            [
+              10900.1953125,
+              173.30078125
+            ],
+            [
+              10932.8125,
+              179.82421875
+            ],
+            [
+              10965.4296875,
+              192.87109375
+            ],
+            [
+              10985,
+              196.1328125
+            ],
+            [
+              11017.6171875,
+              215.703125
+            ],
+            [
+              11030.6640625,
+              241.796875
+            ],
+            [
+              11152,
+              241.796875
+            ],
+            [
+              11152,
+              688
+            ],
+            [
+              10150,
+              688
+            ]
+          ],
+          "peakGroup": "discrimination",
+          "preserveStructures": false,
+          "snowEdgeJoin": {
+            "polylinesNative": [
+              [
+                [
+                  0,
+                  330
+                ],
+                [
+                  300,
+                  330
+                ],
+                [
+                  345,
+                  315
+                ],
+                [
+                  380,
+                  290
+                ],
+                [
+                  400,
+                  260
+                ],
+                [
+                  410,
+                  245
+                ],
+                [
+                  460,
+                  235
+                ],
+                [
+                  510,
+                  225
+                ],
+                [
+                  540,
+                  205
+                ],
+                [
+                  580,
+                  205
+                ],
+                [
+                  620,
+                  195
+                ],
+                [
+                  650,
+                  200
+                ],
+                [
+                  680,
+                  200
+                ],
+                [
+                  705,
+                  160
+                ],
+                [
+                  730,
+                  145
+                ],
+                [
+                  770,
+                  170
+                ],
+                [
+                  810,
+                  195
+                ],
+                [
+                  855,
+                  235
+                ],
+                [
+                  900,
+                  310
+                ],
+                [
+                  960,
+                  315
+                ],
+                [
+                  980,
+                  260
+                ],
+                [
+                  990,
+                  245
+                ],
+                [
+                  1050,
+                  245
+                ],
+                [
+                  1085,
+                  240
+                ],
+                [
+                  1105,
+                  205
+                ],
+                [
+                  1125,
+                  205
+                ],
+                [
+                  1150,
+                  235
+                ],
+                [
+                  1200,
+                  245
+                ],
+                [
+                  1250,
+                  265
+                ],
+                [
+                  1280,
+                  270
+                ],
+                [
+                  1330,
+                  300
+                ],
+                [
+                  1350,
+                  340
+                ]
+              ]
+            ],
+            "protectedNativeRects": [
+              [
+                530,
+                228,
+                630,
+                287
+              ],
+              [
+                650,
+                175,
+                855,
+                340
+              ],
+              [
+                980,
+                270,
+                1055,
+                418
+              ],
+              [
+                1040,
+                245,
+                1100,
+                425
+              ],
+              [
+                1087,
+                220,
+                1150,
+                395
+              ],
+              [
+                1140,
+                265,
+                1225,
+                445
+              ],
+              [
+                1220,
+                342,
+                1270,
+                418
+              ],
+              [
+                300,
+                265,
+                395,
+                308
+              ],
+              [
+                412,
+                260,
+                514,
+                310
+              ],
+              [
+                615,
+                110,
+                677,
+                148
+              ],
+              [
+                820,
+                302,
+                925,
+                346
+              ],
+              [
+                1290,
+                270,
+                1370,
+                310
+              ]
+            ],
+            "protectionRimLogical": 12,
+            "safeSnowPolygonsNative": [
+              [
+                [
+                  -87.8443113772455,
+                  242.1556886227545
+                ],
+                [
+                  387.8443113772455,
+                  242.1556886227545
+                ],
+                [
+                  387.8443113772455,
+                  417.8443113772455
+                ],
+                [
+                  -87.8443113772455,
+                  417.8443113772455
+                ]
+              ],
+              [
+                [
+                  212.1556886227545,
+                  227.1556886227545
+                ],
+                [
+                  432.8443113772455,
+                  227.1556886227545
+                ],
+                [
+                  432.8443113772455,
+                  417.8443113772455
+                ],
+                [
+                  212.1556886227545,
+                  417.8443113772455
+                ]
+              ],
+              [
+                [
+                  257.1556886227545,
+                  202.1556886227545
+                ],
+                [
+                  467.8443113772455,
+                  202.1556886227545
+                ],
+                [
+                  467.8443113772455,
+                  402.8443113772455
+                ],
+                [
+                  257.1556886227545,
+                  402.8443113772455
+                ]
+              ],
+              [
+                [
+                  292.1556886227545,
+                  172.1556886227545
+                ],
+                [
+                  487.8443113772455,
+                  172.1556886227545
+                ],
+                [
+                  487.8443113772455,
+                  377.8443113772455
+                ],
+                [
+                  292.1556886227545,
+                  377.8443113772455
+                ]
+              ],
+              [
+                [
+                  312.1556886227545,
+                  157.1556886227545
+                ],
+                [
+                  497.8443113772455,
+                  157.1556886227545
+                ],
+                [
+                  497.8443113772455,
+                  347.8443113772455
+                ],
+                [
+                  312.1556886227545,
+                  347.8443113772455
+                ]
+              ],
+              [
+                [
+                  322.1556886227545,
+                  147.1556886227545
+                ],
+                [
+                  547.8443113772455,
+                  147.1556886227545
+                ],
+                [
+                  547.8443113772455,
+                  332.8443113772455
+                ],
+                [
+                  322.1556886227545,
+                  332.8443113772455
+                ]
+              ],
+              [
+                [
+                  372.1556886227545,
+                  137.1556886227545
+                ],
+                [
+                  597.8443113772455,
+                  137.1556886227545
+                ],
+                [
+                  597.8443113772455,
+                  322.8443113772455
+                ],
+                [
+                  372.1556886227545,
+                  322.8443113772455
+                ]
+              ],
+              [
+                [
+                  422.1556886227545,
+                  117.1556886227545
+                ],
+                [
+                  627.8443113772455,
+                  117.1556886227545
+                ],
+                [
+                  627.8443113772455,
+                  312.8443113772455
+                ],
+                [
+                  422.1556886227545,
+                  312.8443113772455
+                ]
+              ],
+              [
+                [
+                  452.1556886227545,
+                  117.1556886227545
+                ],
+                [
+                  667.8443113772455,
+                  117.1556886227545
+                ],
+                [
+                  667.8443113772455,
+                  292.8443113772455
+                ],
+                [
+                  452.1556886227545,
+                  292.8443113772455
+                ]
+              ],
+              [
+                [
+                  492.1556886227545,
+                  107.1556886227545
+                ],
+                [
+                  707.8443113772455,
+                  107.1556886227545
+                ],
+                [
+                  707.8443113772455,
+                  292.8443113772455
+                ],
+                [
+                  492.1556886227545,
+                  292.8443113772455
+                ]
+              ],
+              [
+                [
+                  532.1556886227545,
+                  107.1556886227545
+                ],
+                [
+                  737.8443113772455,
+                  107.1556886227545
+                ],
+                [
+                  737.8443113772455,
+                  287.8443113772455
+                ],
+                [
+                  532.1556886227545,
+                  287.8443113772455
+                ]
+              ],
+              [
+                [
+                  562.1556886227545,
+                  112.1556886227545
+                ],
+                [
+                  767.8443113772455,
+                  112.1556886227545
+                ],
+                [
+                  767.8443113772455,
+                  287.8443113772455
+                ],
+                [
+                  562.1556886227545,
+                  287.8443113772455
+                ]
+              ],
+              [
+                [
+                  592.1556886227545,
+                  72.1556886227545
+                ],
+                [
+                  792.8443113772455,
+                  72.1556886227545
+                ],
+                [
+                  792.8443113772455,
+                  287.8443113772455
+                ],
+                [
+                  592.1556886227545,
+                  287.8443113772455
+                ]
+              ],
+              [
+                [
+                  617.1556886227545,
+                  57.1556886227545
+                ],
+                [
+                  817.8443113772455,
+                  57.1556886227545
+                ],
+                [
+                  817.8443113772455,
+                  247.8443113772455
+                ],
+                [
+                  617.1556886227545,
+                  247.8443113772455
+                ]
+              ],
+              [
+                [
+                  642.1556886227545,
+                  57.1556886227545
+                ],
+                [
+                  857.8443113772455,
+                  57.1556886227545
+                ],
+                [
+                  857.8443113772455,
+                  257.8443113772455
+                ],
+                [
+                  642.1556886227545,
+                  257.8443113772455
+                ]
+              ],
+              [
+                [
+                  682.1556886227545,
+                  82.1556886227545
+                ],
+                [
+                  897.8443113772455,
+                  82.1556886227545
+                ],
+                [
+                  897.8443113772455,
+                  282.8443113772455
+                ],
+                [
+                  682.1556886227545,
+                  282.8443113772455
+                ]
+              ],
+              [
+                [
+                  722.1556886227545,
+                  107.1556886227545
+                ],
+                [
+                  942.8443113772455,
+                  107.1556886227545
+                ],
+                [
+                  942.8443113772455,
+                  322.8443113772455
+                ],
+                [
+                  722.1556886227545,
+                  322.8443113772455
+                ]
+              ],
+              [
+                [
+                  767.1556886227545,
+                  147.1556886227545
+                ],
+                [
+                  987.8443113772455,
+                  147.1556886227545
+                ],
+                [
+                  987.8443113772455,
+                  397.8443113772455
+                ],
+                [
+                  767.1556886227545,
+                  397.8443113772455
+                ]
+              ],
+              [
+                [
+                  812.1556886227545,
+                  222.1556886227545
+                ],
+                [
+                  1047.8443113772455,
+                  222.1556886227545
+                ],
+                [
+                  1047.8443113772455,
+                  402.8443113772455
+                ],
+                [
+                  812.1556886227545,
+                  402.8443113772455
+                ]
+              ],
+              [
+                [
+                  872.1556886227545,
+                  172.1556886227545
+                ],
+                [
+                  1067.8443113772455,
+                  172.1556886227545
+                ],
+                [
+                  1067.8443113772455,
+                  402.8443113772455
+                ],
+                [
+                  872.1556886227545,
+                  402.8443113772455
+                ]
+              ],
+              [
+                [
+                  892.1556886227545,
+                  157.1556886227545
+                ],
+                [
+                  1077.8443113772455,
+                  157.1556886227545
+                ],
+                [
+                  1077.8443113772455,
+                  347.8443113772455
+                ],
+                [
+                  892.1556886227545,
+                  347.8443113772455
+                ]
+              ],
+              [
+                [
+                  902.1556886227545,
+                  157.1556886227545
+                ],
+                [
+                  1137.8443113772455,
+                  157.1556886227545
+                ],
+                [
+                  1137.8443113772455,
+                  332.8443113772455
+                ],
+                [
+                  902.1556886227545,
+                  332.8443113772455
+                ]
+              ],
+              [
+                [
+                  962.1556886227545,
+                  152.1556886227545
+                ],
+                [
+                  1172.8443113772455,
+                  152.1556886227545
+                ],
+                [
+                  1172.8443113772455,
+                  332.8443113772455
+                ],
+                [
+                  962.1556886227545,
+                  332.8443113772455
+                ]
+              ],
+              [
+                [
+                  997.1556886227545,
+                  117.1556886227545
+                ],
+                [
+                  1192.8443113772455,
+                  117.1556886227545
+                ],
+                [
+                  1192.8443113772455,
+                  327.8443113772455
+                ],
+                [
+                  997.1556886227545,
+                  327.8443113772455
+                ]
+              ],
+              [
+                [
+                  1017.1556886227545,
+                  117.1556886227545
+                ],
+                [
+                  1212.8443113772455,
+                  117.1556886227545
+                ],
+                [
+                  1212.8443113772455,
+                  292.8443113772455
+                ],
+                [
+                  1017.1556886227545,
+                  292.8443113772455
+                ]
+              ],
+              [
+                [
+                  1037.1556886227545,
+                  117.1556886227545
+                ],
+                [
+                  1237.8443113772455,
+                  117.1556886227545
+                ],
+                [
+                  1237.8443113772455,
+                  322.8443113772455
+                ],
+                [
+                  1037.1556886227545,
+                  322.8443113772455
+                ]
+              ],
+              [
+                [
+                  1062.1556886227545,
+                  147.1556886227545
+                ],
+                [
+                  1287.8443113772455,
+                  147.1556886227545
+                ],
+                [
+                  1287.8443113772455,
+                  332.8443113772455
+                ],
+                [
+                  1062.1556886227545,
+                  332.8443113772455
+                ]
+              ],
+              [
+                [
+                  1112.1556886227545,
+                  157.1556886227545
+                ],
+                [
+                  1337.8443113772455,
+                  157.1556886227545
+                ],
+                [
+                  1337.8443113772455,
+                  352.8443113772455
+                ],
+                [
+                  1112.1556886227545,
+                  352.8443113772455
+                ]
+              ],
+              [
+                [
+                  1162.1556886227545,
+                  177.1556886227545
+                ],
+                [
+                  1367.8443113772455,
+                  177.1556886227545
+                ],
+                [
+                  1367.8443113772455,
+                  357.8443113772455
+                ],
+                [
+                  1162.1556886227545,
+                  357.8443113772455
+                ]
+              ],
+              [
+                [
+                  1192.1556886227545,
+                  182.1556886227545
+                ],
+                [
+                  1417.8443113772455,
+                  182.1556886227545
+                ],
+                [
+                  1417.8443113772455,
+                  387.8443113772455
+                ],
+                [
+                  1192.1556886227545,
+                  387.8443113772455
+                ]
+              ],
+              [
+                [
+                  1242.1556886227545,
+                  212.1556886227545
+                ],
+                [
+                  1437.8443113772455,
+                  212.1556886227545
+                ],
+                [
+                  1437.8443113772455,
+                  427.8443113772455
+                ],
+                [
+                  1242.1556886227545,
+                  427.8443113772455
+                ]
+              ]
+            ],
+            "shadeAware": true,
+            "widthLogical": 56
+          },
+          "source": "/game25D/earth-roads/assets/northern-discrimination-complete.png",
+          "top": 20,
+          "waterGlints": false,
+          "width": 1002
+        },
+        "metadata": {
+          "crop": [
+            0,
+            0,
+            1536,
+            1024
+          ],
+          "probe": {
+            "alpha": 255,
+            "x": 700,
+            "y": 187
+          },
+          "reviewedSnowEdge": {
+            "RGBChanged": 0,
+            "alphaChangedPixels": 177886,
+            "eligibleSnowPixels": 182794,
+            "kind": "reviewed-bare-snow-only-one-sided-native-source-selection",
+            "outsideGateAlphaChanged": 0,
+            "protectedAlphaChanged": 0,
+            "protectionRimLogical": 12,
+            "shadeAware": true,
+            "widthLogical": 56,
+            "widthNative": 85.8443113772455
+          },
+          "reviewedSoilEdge": null,
+          "soilEdge": null,
+          "sourceNative": [
+            1536,
+            1024
+          ],
+          "waterEdge": {
+            "kind": "bottom-connected-sea-only; disconnected blue snow shadows opaque",
+            "marginLogical": 88,
+            "pixels": 311174
+          },
+          "waterGlints": []
+        }
+      },
+      "northern-peak-discrimination-west-junction": {
+        "file": "scenery-northern-peak-discrimination-west-junction.404a6cc53cb52afd.png",
+        "native": [
+          1536,
+          1024
+        ],
+        "bytes": 1973372,
+        "pngSHA256": "404a6cc53cb52afdfac24e7012b0e60590e88980cbe1a3139e71bf8b2e0249c1",
+        "rawBlobSHA256": "16f9419ded3f081af3169aa5f994fcb2c94e5aa9ef352e871cee0d39e9e4ef05",
+        "rgbaSHA256": "283d878be9580452637c4766a8f04214f7ee0dd3e6f0739b0d9355a7da5c8d3b",
+        "compression": {
+          "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
+          "rawBlobBytes": 2297049,
+          "publishedPNGBytes": 1973372,
+          "rawIDATBytes": 2290272,
+          "level9IDATBytes": 1973315,
+          "scanlineSHA256": "d6e687ea1642e872e0ea9dc5f63e628f85b58cebf5a1dcc6649601f906c3f3b3",
+          "scanlinesEqual": true,
+          "IDATRecompressed": true
+        },
+        "descriptor": {
+          "bottomConnectedSea": true,
+          "edgeNative": 1,
+          "height": 280,
+          "id": "northern-peak-discrimination-west-junction",
+          "insetNative": 0,
+          "kind": "northern-peak-complete",
+          "left": 10040,
+          "ownedContour": [
+            [
+              10040,
+              222.03125
+            ],
+            [
+              10064.609375,
+              223.3984375
+            ],
+            [
+              10089.21875,
+              227.5
+            ],
+            [
+              10115.1953125,
+              230.234375
+            ],
+            [
+              10143.90625,
+              231.6015625
+            ],
+            [
+              10171.25,
+              231.6015625
+            ],
+            [
+              10198.59375,
+              231.6015625
+            ],
+            [
+              10215,
+              213.828125
+            ],
+            [
+              10223.203125,
+              200.15625
+            ],
+            [
+              10286.09375,
+              198.7890625
+            ],
+            [
+              10307.96875,
+              196.0546875
+            ],
+            [
+              10368.125,
+              196.0546875
+            ],
+            [
+              10403.671875,
+              209.7265625
+            ],
+            [
+              10460,
+              209.7265625
+            ],
+            [
+              10460,
+              420
+            ],
+            [
+              10040,
+              420
+            ],
+            [
+              10040,
+              334.140625
+            ],
+            [
+              10076.9140625,
+              327.3046875
+            ],
+            [
+              10093.3203125,
+              313.6328125
+            ],
+            [
+              10100.15625,
+              297.2265625
+            ],
+            [
+              10094.6875,
+              284.921875
+            ],
+            [
+              10083.75,
+              271.25
+            ],
+            [
+              10075.546875,
+              260.3125
+            ],
+            [
+              10072.8125,
+              246.640625
+            ],
+            [
+              10060.5078125,
+              235.703125
+            ],
+            [
+              10040,
+              231.6015625
+            ]
+          ],
+          "ownerSeaEdgeJoin": {
+            "protectedLandPolygonsNative": [
+              [
+                [
+                  0,
+                  0
+                ],
+                [
+                  640,
+                  0
+                ],
+                [
+                  640,
+                  700
+                ],
+                [
+                  576,
+                  718
+                ],
+                [
+                  512,
+                  716
+                ],
+                [
+                  448,
+                  716
+                ],
+                [
+                  384,
+                  716
+                ],
+                [
+                  320,
+                  720
+                ],
+                [
+                  288,
+                  718
+                ],
+                [
+                  256,
+                  710
+                ],
+                [
+                  224,
+                  695
+                ],
+                [
+                  192,
+                  688
+                ],
+                [
+                  128,
+                  684
+                ],
+                [
+                  64,
+                  678
+                ],
+                [
+                  0,
+                  672
+                ]
+              ]
+            ],
+            "safeSeaPolygonsNative": [
+              [
+                [
+                  0,
+                  672
+                ],
+                [
+                  64,
+                  678
+                ],
+                [
+                  128,
+                  684
+                ],
+                [
+                  192,
+                  688
+                ],
+                [
+                  224,
+                  695
+                ],
+                [
+                  256,
+                  710
+                ],
+                [
+                  288,
+                  718
+                ],
+                [
+                  320,
+                  720
+                ],
+                [
+                  384,
+                  716
+                ],
+                [
+                  448,
+                  716
+                ],
+                [
+                  512,
+                  716
+                ],
+                [
+                  576,
+                  718
+                ],
+                [
+                  640,
+                  700
+                ],
+                [
+                  640,
+                  1024
+                ],
+                [
+                  0,
+                  1024
+                ]
+              ]
+            ],
+            "widthLogical": 88
+          },
+          "peakGroup": "discrimination",
+          "peakSupplement": true,
+          "preserveStructures": false,
+          "snowEdgeJoin": {
+            "polylinesNative": [
+              [
+                [
+                  0,
+                  300
+                ],
+                [
+                  90,
+                  305
+                ],
+                [
+                  180,
+                  320
+                ],
+                [
+                  275,
+                  330
+                ],
+                [
+                  380,
+                  335
+                ],
+                [
+                  480,
+                  335
+                ],
+                [
+                  580,
+                  335
+                ],
+                [
+                  640,
+                  270
+                ],
+                [
+                  670,
+                  220
+                ],
+                [
+                  900,
+                  215
+                ],
+                [
+                  980,
+                  205
+                ],
+                [
+                  1200,
+                  205
+                ],
+                [
+                  1330,
+                  255
+                ],
+                [
+                  1536,
+                  255
+                ]
+              ]
+            ],
+            "protectedNativeRects": [
+              [
+                800,
+                225,
+                1110,
+                425
+              ],
+              [
+                1000,
+                0,
+                1330,
+                200
+              ],
+              [
+                600,
+                70,
+                920,
+                200
+              ],
+              [
+                0,
+                320,
+                650,
+                700
+              ],
+              [
+                1130,
+                270,
+                1536,
+                640
+              ],
+              [
+                90,
+                170,
+                520,
+                325
+              ],
+              [
+                440,
+                175,
+                650,
+                260
+              ]
+            ],
+            "protectionRimLogical": 12,
+            "safeSnowPolygonsNative": [
+              [
+                [
+                  -206.8,
+                  93.19999999999999
+                ],
+                [
+                  296.8,
+                  93.19999999999999
+                ],
+                [
+                  296.8,
+                  511.8
+                ],
+                [
+                  -206.8,
+                  511.8
+                ]
+              ],
+              [
+                [
+                  -116.80000000000001,
+                  98.19999999999999
+                ],
+                [
+                  386.8,
+                  98.19999999999999
+                ],
+                [
+                  386.8,
+                  526.8
+                ],
+                [
+                  -116.80000000000001,
+                  526.8
+                ]
+              ],
+              [
+                [
+                  -26.80000000000001,
+                  113.19999999999999
+                ],
+                [
+                  481.8,
+                  113.19999999999999
+                ],
+                [
+                  481.8,
+                  536.8
+                ],
+                [
+                  -26.80000000000001,
+                  536.8
+                ]
+              ],
+              [
+                [
+                  68.19999999999999,
+                  123.19999999999999
+                ],
+                [
+                  586.8,
+                  123.19999999999999
+                ],
+                [
+                  586.8,
+                  541.8
+                ],
+                [
+                  68.19999999999999,
+                  541.8
+                ]
+              ],
+              [
+                [
+                  173.2,
+                  128.2
+                ],
+                [
+                  686.8,
+                  128.2
+                ],
+                [
+                  686.8,
+                  541.8
+                ],
+                [
+                  173.2,
+                  541.8
+                ]
+              ],
+              [
+                [
+                  273.2,
+                  128.2
+                ],
+                [
+                  786.8,
+                  128.2
+                ],
+                [
+                  786.8,
+                  541.8
+                ],
+                [
+                  273.2,
+                  541.8
+                ]
+              ],
+              [
+                [
+                  373.2,
+                  63.19999999999999
+                ],
+                [
+                  846.8,
+                  63.19999999999999
+                ],
+                [
+                  846.8,
+                  541.8
+                ],
+                [
+                  373.2,
+                  541.8
+                ]
+              ],
+              [
+                [
+                  433.2,
+                  13.199999999999989
+                ],
+                [
+                  876.8,
+                  13.199999999999989
+                ],
+                [
+                  876.8,
+                  476.8
+                ],
+                [
+                  433.2,
+                  476.8
+                ]
+              ],
+              [
+                [
+                  463.2,
+                  8.199999999999989
+                ],
+                [
+                  1106.8,
+                  8.199999999999989
+                ],
+                [
+                  1106.8,
+                  426.8
+                ],
+                [
+                  463.2,
+                  426.8
+                ]
+              ],
+              [
+                [
+                  693.2,
+                  -1.8000000000000114
+                ],
+                [
+                  1186.8,
+                  -1.8000000000000114
+                ],
+                [
+                  1186.8,
+                  421.8
+                ],
+                [
+                  693.2,
+                  421.8
+                ]
+              ],
+              [
+                [
+                  773.2,
+                  -1.8000000000000114
+                ],
+                [
+                  1406.8,
+                  -1.8000000000000114
+                ],
+                [
+                  1406.8,
+                  411.8
+                ],
+                [
+                  773.2,
+                  411.8
+                ]
+              ],
+              [
+                [
+                  993.2,
+                  -1.8000000000000114
+                ],
+                [
+                  1536.8,
+                  -1.8000000000000114
+                ],
+                [
+                  1536.8,
+                  461.8
+                ],
+                [
+                  993.2,
+                  461.8
+                ]
+              ],
+              [
+                [
+                  1123.2,
+                  48.19999999999999
+                ],
+                [
+                  1742.8,
+                  48.19999999999999
+                ],
+                [
+                  1742.8,
+                  461.8
+                ],
+                [
+                  1123.2,
+                  461.8
+                ]
+              ]
+            ],
+            "shadeAware": true,
+            "widthLogical": 56
+          },
+          "source": "/game25D/earth-roads/assets/northern-discrimination-west-junction.png",
+          "top": 140,
+          "waterGlints": false,
+          "width": 420
+        },
+        "metadata": {
+          "crop": [
+            0,
+            0,
+            1536,
+            1024
+          ],
+          "probe": {
+            "alpha": 255,
+            "x": 814,
+            "y": 225
+          },
+          "reviewedOwnerSeaEdge": {
+            "RGBChanged": 0,
+            "alphaChangedPixels": 46255,
+            "alphaRule": "min(existing alpha,255*smoothstep(owner edge distance / width))",
+            "bottomConnectedSeaPixels": 205344,
+            "disconnectedAlphaChanged": 0,
+            "foamLikeAlphaChanged": 1835,
+            "gatePixels": 205344,
+            "kind": "reviewed-bottom-connected-safe-sea-at-owned-contour-all-colours",
+            "pixelsOutsideSeaAlphaChanged": 0,
+            "protectedLandAlphaChanged": 0,
+            "protectedLandPixels": 450016,
+            "widthLogical": 88,
+            "widthNative": 321.8285714285714
+          },
+          "reviewedSnowEdge": {
+            "RGBChanged": 0,
+            "alphaChangedPixels": 180218,
+            "eligibleSnowPixels": 188110,
+            "kind": "reviewed-bare-snow-only-one-sided-native-source-selection",
+            "outsideGateAlphaChanged": 0,
+            "protectedAlphaChanged": 0,
+            "protectionRimLogical": 12,
+            "shadeAware": true,
+            "widthLogical": 56,
+            "widthNative": 204.8
+          },
+          "reviewedSoilEdge": null,
+          "soilEdge": null,
+          "sourceNative": [
+            1536,
+            1024
+          ],
+          "waterEdge": {
+            "kind": "bottom-connected-sea-only; disconnected blue snow shadows opaque",
+            "marginLogical": 88,
+            "pixels": 511347
+          },
+          "waterGlints": []
+        }
+      },
+      "northern-peak-discrimination-east-junction": {
+        "file": "scenery-northern-peak-discrimination-east-junction.ad2ccb9716081049.png",
+        "native": [
+          1536,
+          1024
+        ],
+        "bytes": 2183495,
+        "pngSHA256": "ad2ccb9716081049980f1a410bed123275b82c1def1b917de0c64bbeef39a4c0",
+        "rawBlobSHA256": "2ab7d9014e20198feb5e12678914dff79a8666781a8f962b0bd77c275bcb7cda",
+        "rgbaSHA256": "025edd757ea50c221bcefcbc81196ba3716b4047c7a256d0e9a2878da99373cc",
+        "compression": {
+          "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
+          "rawBlobBytes": 2539948,
+          "publishedPNGBytes": 2183495,
+          "rawIDATBytes": 2532463,
+          "level9IDATBytes": 2183438,
+          "scanlineSHA256": "69f817e6d7bfea40b57b6ceeb7f7413902d0a83584af682e1d3633ff8c31a2cd",
+          "scanlinesEqual": true,
+          "IDATRecompressed": true
+        },
+        "descriptor": {
+          "bottomConnectedSea": true,
+          "edgeNative": 1,
+          "height": 320,
+          "id": "northern-peak-discrimination-east-junction",
+          "insetNative": 0,
+          "kind": "northern-peak-complete",
+          "left": 10900,
+          "ownedContour": [
+            [
+              10981.25,
+              193.125
+            ],
+            [
+              10993.75,
+              175.9375
+            ],
+            [
+              11018.75,
+              171.25
+            ],
+            [
+              11050,
+              169.6875
+            ],
+            [
+              11165.625,
+              169.6875
+            ],
+            [
+              11181.25,
+              191.5625
+            ],
+            [
+              11212.5,
+              194.6875
+            ],
+            [
+              11275,
+              194.6875
+            ],
+            [
+              11300,
+              196.25
+            ],
+            [
+              11331.25,
+              236.875
+            ],
+            [
+              11380,
+              236.875
+            ],
+            [
+              11380,
+              460
+            ],
+            [
+              10900,
+              460
+            ],
+            [
+              10900,
+              358.75
+            ],
+            [
+              10956.25,
+              330.625
+            ],
+            [
+              10968.75,
+              302.5
+            ],
+            [
+              10968.75,
+              236.875
+            ],
+            [
+              10981.25,
+              227.5
+            ]
+          ],
+          "ownerSeaEdgeJoin": {
+            "protectedLandPolygonsNative": [
+              [
+                [
+                  0,
+                  0
+                ],
+                [
+                  576,
+                  0
+                ],
+                [
+                  576,
+                  585
+                ],
+                [
+                  512,
+                  600
+                ],
+                [
+                  480,
+                  605
+                ],
+                [
+                  400,
+                  590
+                ],
+                [
+                  350,
+                  581
+                ],
+                [
+                  300,
+                  580
+                ],
+                [
+                  256,
+                  580
+                ],
+                [
+                  220,
+                  580
+                ],
+                [
+                  180,
+                  580
+                ],
+                [
+                  128,
+                  585
+                ],
+                [
+                  64,
+                  586
+                ],
+                [
+                  0,
+                  588
+                ]
+              ]
+            ],
+            "safeSeaPolygonsNative": [
+              [
+                [
+                  0,
+                  588
+                ],
+                [
+                  64,
+                  586
+                ],
+                [
+                  128,
+                  585
+                ],
+                [
+                  180,
+                  580
+                ],
+                [
+                  220,
+                  580
+                ],
+                [
+                  256,
+                  580
+                ],
+                [
+                  300,
+                  580
+                ],
+                [
+                  350,
+                  581
+                ],
+                [
+                  400,
+                  590
+                ],
+                [
+                  480,
+                  605
+                ],
+                [
+                  512,
+                  600
+                ],
+                [
+                  576,
+                  585
+                ],
+                [
+                  576,
+                  1024
+                ],
+                [
+                  0,
+                  1024
+                ]
+              ]
+            ],
+            "widthLogical": 88
+          },
+          "peakGroup": "discrimination",
+          "peakSupplement": true,
+          "preserveStructures": false,
+          "snowEdgeJoin": {
+            "polylinesNative": [
+              [
+                [
+                  260,
+                  170
+                ],
+                [
+                  300,
+                  115
+                ],
+                [
+                  380,
+                  100
+                ],
+                [
+                  480,
+                  95
+                ],
+                [
+                  850,
+                  95
+                ],
+                [
+                  900,
+                  165
+                ],
+                [
+                  1000,
+                  175
+                ],
+                [
+                  1200,
+                  175
+                ],
+                [
+                  1280,
+                  180
+                ],
+                [
+                  1380,
+                  310
+                ],
+                [
+                  1536,
+                  310
+                ]
+              ]
+            ],
+            "protectedNativeRects": [
+              [
+                0,
+                100,
+                215,
+                530
+              ],
+              [
+                145,
+                190,
+                250,
+                290
+              ],
+              [
+                540,
+                100,
+                880,
+                280
+              ],
+              [
+                1240,
+                0,
+                1536,
+                175
+              ],
+              [
+                275,
+                315,
+                560,
+                570
+              ],
+              [
+                900,
+                250,
+                1536,
+                530
+              ],
+              [
+                330,
+                145,
+                525,
+                215
+              ],
+              [
+                880,
+                50,
+                1240,
+                155
+              ],
+              [
+                1340,
+                215,
+                1536,
+                300
+              ]
+            ],
+            "protectionRimLogical": 12,
+            "safeSnowPolygonsNative": [
+              [
+                [
+                  78.80000000000001,
+                  -66.19999999999999
+                ],
+                [
+                  481.2,
+                  -66.19999999999999
+                ],
+                [
+                  481.2,
+                  351.2
+                ],
+                [
+                  78.80000000000001,
+                  351.2
+                ]
+              ],
+              [
+                [
+                  118.80000000000001,
+                  -81.19999999999999
+                ],
+                [
+                  561.2,
+                  -81.19999999999999
+                ],
+                [
+                  561.2,
+                  296.2
+                ],
+                [
+                  118.80000000000001,
+                  296.2
+                ]
+              ],
+              [
+                [
+                  198.8,
+                  -86.19999999999999
+                ],
+                [
+                  661.2,
+                  -86.19999999999999
+                ],
+                [
+                  661.2,
+                  281.2
+                ],
+                [
+                  198.8,
+                  281.2
+                ]
+              ],
+              [
+                [
+                  298.8,
+                  -86.19999999999999
+                ],
+                [
+                  1031.2,
+                  -86.19999999999999
+                ],
+                [
+                  1031.2,
+                  276.2
+                ],
+                [
+                  298.8,
+                  276.2
+                ]
+              ],
+              [
+                [
+                  668.8,
+                  -86.19999999999999
+                ],
+                [
+                  1081.2,
+                  -86.19999999999999
+                ],
+                [
+                  1081.2,
+                  346.2
+                ],
+                [
+                  668.8,
+                  346.2
+                ]
+              ],
+              [
+                [
+                  718.8,
+                  -16.19999999999999
+                ],
+                [
+                  1181.2,
+                  -16.19999999999999
+                ],
+                [
+                  1181.2,
+                  356.2
+                ],
+                [
+                  718.8,
+                  356.2
+                ]
+              ],
+              [
+                [
+                  818.8,
+                  -6.199999999999989
+                ],
+                [
+                  1381.2,
+                  -6.199999999999989
+                ],
+                [
+                  1381.2,
+                  356.2
+                ],
+                [
+                  818.8,
+                  356.2
+                ]
+              ],
+              [
+                [
+                  1018.8,
+                  -6.199999999999989
+                ],
+                [
+                  1461.2,
+                  -6.199999999999989
+                ],
+                [
+                  1461.2,
+                  361.2
+                ],
+                [
+                  1018.8,
+                  361.2
+                ]
+              ],
+              [
+                [
+                  1098.8,
+                  -1.1999999999999886
+                ],
+                [
+                  1561.2,
+                  -1.1999999999999886
+                ],
+                [
+                  1561.2,
+                  491.2
+                ],
+                [
+                  1098.8,
+                  491.2
+                ]
+              ],
+              [
+                [
+                  1198.8,
+                  128.8
+                ],
+                [
+                  1717.2,
+                  128.8
+                ],
+                [
+                  1717.2,
+                  491.2
+                ],
+                [
+                  1198.8,
+                  491.2
+                ]
+              ]
+            ],
+            "shadeAware": true,
+            "widthLogical": 56
+          },
+          "source": "/game25D/earth-roads/assets/northern-discrimination-east-junction.png",
+          "top": 140,
+          "waterGlints": false,
+          "width": 480
+        },
+        "metadata": {
+          "crop": [
+            0,
+            0,
+            1536,
+            1024
+          ],
+          "probe": {
+            "alpha": 255,
+            "x": 548,
+            "y": 111
+          },
+          "reviewedOwnerSeaEdge": {
+            "RGBChanged": 0,
+            "alphaChangedPixels": 83981,
+            "alphaRule": "min(existing alpha,255*smoothstep(owner edge distance / width))",
+            "bottomConnectedSeaPixels": 251594,
+            "disconnectedAlphaChanged": 0,
+            "foamLikeAlphaChanged": 2136,
+            "gatePixels": 251594,
+            "kind": "reviewed-bottom-connected-safe-sea-at-owned-contour-all-colours",
+            "pixelsOutsideSeaAlphaChanged": 0,
+            "protectedLandAlphaChanged": 0,
+            "protectedLandPixels": 338230,
+            "widthLogical": 88,
+            "widthNative": 281.6
+          },
+          "reviewedSnowEdge": {
+            "RGBChanged": 0,
+            "alphaChangedPixels": 188681,
+            "eligibleSnowPixels": 191228,
+            "kind": "reviewed-bare-snow-only-one-sided-native-source-selection",
+            "outsideGateAlphaChanged": 0,
+            "protectedAlphaChanged": 0,
+            "protectionRimLogical": 12,
+            "shadeAware": true,
+            "widthLogical": 56,
+            "widthNative": 179.2
+          },
+          "reviewedSoilEdge": null,
+          "soilEdge": null,
+          "sourceNative": [
+            1536,
+            1024
+          ],
+          "waterEdge": {
+            "kind": "bottom-connected-sea-only; disconnected blue snow shadows opaque",
+            "marginLogical": 88,
+            "pixels": 546722
+          },
+          "waterGlints": []
         }
       }
     },
@@ -78627,22 +87225,22 @@ export const PREPARED_ART={
         }
       },
       "northern-join-4": {
-        "file": "northern-northern-join-4.1288feabda29a47b.png",
+        "file": "northern-northern-join-4.17faad3a7f1c13c4.png",
         "native": [
           1254,
           1254
         ],
-        "bytes": 2606030,
-        "pngSHA256": "1288feabda29a47b22a6f684a0aa07ed968337ab0f4aed5ea9f69d72d7e13c2c",
-        "rawBlobSHA256": "0d4f715b28af82288eb58179f9b60aeefc440786f645641239551d4f2a39cb9f",
-        "rgbaSHA256": "d08c8ac31db840bc67f1b95365c17abad7f30fe9c6627cd43aea103a14313cfd",
+        "bytes": 2388563,
+        "pngSHA256": "17faad3a7f1c13c4164e3179acec1cbcf620f3937732d57be2d5720a13981013",
+        "rawBlobSHA256": "30f710fecea9e876d9cface28fd6fb416164ca139df6aad9546d5e6f2ebef442",
+        "rgbaSHA256": "8ad6f8fb99042b038758405edd2f13c64dd18f1753b21bcf130cb11f637c7caf",
         "compression": {
           "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
-          "rawBlobBytes": 3276841,
-          "publishedPNGBytes": 2606030,
-          "rawIDATBytes": 3267208,
-          "level9IDATBytes": 2605973,
-          "scanlineSHA256": "c9cfa9488bd8a4326f76a1d566178aa2a9a0be2a1d4a2d72e83426b3f51edb93",
+          "rawBlobBytes": 2939994,
+          "publishedPNGBytes": 2388563,
+          "rawIDATBytes": 2931345,
+          "level9IDATBytes": 2388506,
+          "scanlineSHA256": "877e98376aefd6af7e3de9ae67f67ece9b5c4404dac9c1c4ee6e6c322dd07ee5",
           "scanlinesEqual": true,
           "IDATRecompressed": true
         },
@@ -78651,6 +87249,184 @@ export const PREPARED_ART={
           "height": 640,
           "id": "northern-join-4",
           "left": 9200,
+          "retiredNativeObjects": [
+            {
+              "id": "left-frame-cropped-rock-pebble-and-shrub-group-return-complete-underlay",
+              "nativeContour": [
+                [
+                  0,
+                  80
+                ],
+                [
+                  270,
+                  80
+                ],
+                [
+                  370,
+                  130
+                ],
+                [
+                  390,
+                  210
+                ],
+                [
+                  390,
+                  295
+                ],
+                [
+                  340,
+                  325
+                ],
+                [
+                  250,
+                  345
+                ],
+                [
+                  235,
+                  380
+                ],
+                [
+                  235,
+                  490
+                ],
+                [
+                  240,
+                  580
+                ],
+                [
+                  160,
+                  600
+                ],
+                [
+                  95,
+                  630
+                ],
+                [
+                  90,
+                  655
+                ],
+                [
+                  0,
+                  675
+                ]
+              ]
+            }
+          ],
+          "snowEdgeJoin": {
+            "polylinesNative": [
+              [
+                [
+                  0,
+                  80
+                ],
+                [
+                  270,
+                  80
+                ],
+                [
+                  370,
+                  130
+                ],
+                [
+                  390,
+                  210
+                ],
+                [
+                  390,
+                  295
+                ],
+                [
+                  340,
+                  325
+                ],
+                [
+                  250,
+                  345
+                ],
+                [
+                  235,
+                  380
+                ],
+                [
+                  235,
+                  490
+                ],
+                [
+                  240,
+                  580
+                ],
+                [
+                  160,
+                  600
+                ],
+                [
+                  95,
+                  630
+                ],
+                [
+                  90,
+                  655
+                ],
+                [
+                  0,
+                  675
+                ]
+              ]
+            ],
+            "protectedNativeRects": [
+              [
+                260,
+                350,
+                660,
+                490
+              ],
+              [
+                235,
+                620,
+                430,
+                705
+              ],
+              [
+                0,
+                676,
+                390,
+                850
+              ],
+              [
+                490,
+                140,
+                650,
+                220
+              ]
+            ],
+            "protectionRimLogical": 12,
+            "safeSnowPolygonsNative": [
+              [
+                [
+                  0,
+                  0
+                ],
+                [
+                  520,
+                  0
+                ],
+                [
+                  520,
+                  670
+                ],
+                [
+                  390,
+                  690
+                ],
+                [
+                  0,
+                  690
+                ]
+              ]
+            ],
+            "shadeAware": true,
+            "widthLogical": 56
+          },
           "source": "/game25D/earth-roads/assets/northern-join-4.png",
           "sourceTop": 0,
           "top": -110,
@@ -78664,6 +87440,88 @@ export const PREPARED_ART={
           },
           "outgoingOwnership": null,
           "ownership": null,
+          "reviewedOwnership": {
+            "RGBChanged": 0,
+            "kind": "binary-source-fragment-retired-to-complete-underlay-object",
+            "objects": [
+              {
+                "alphaChanged": 159909,
+                "id": "left-frame-cropped-rock-pebble-and-shrub-group-return-complete-underlay",
+                "nativeContour": [
+                  [
+                    0,
+                    80
+                  ],
+                  [
+                    270,
+                    80
+                  ],
+                  [
+                    370,
+                    130
+                  ],
+                  [
+                    390,
+                    210
+                  ],
+                  [
+                    390,
+                    295
+                  ],
+                  [
+                    340,
+                    325
+                  ],
+                  [
+                    250,
+                    345
+                  ],
+                  [
+                    235,
+                    380
+                  ],
+                  [
+                    235,
+                    490
+                  ],
+                  [
+                    240,
+                    580
+                  ],
+                  [
+                    160,
+                    600
+                  ],
+                  [
+                    95,
+                    630
+                  ],
+                  [
+                    90,
+                    655
+                  ],
+                  [
+                    0,
+                    675
+                  ]
+                ],
+                "pixels": 163140
+              }
+            ],
+            "outsideRetiredAlphaChanged": 0
+          },
+          "reviewedSnowEdge": {
+            "RGBChanged": 0,
+            "alphaChangedPixels": 201513,
+            "eligibleSnowPixels": 205206,
+            "kind": "reviewed-bare-snow-only-one-sided-native-source-selection",
+            "outsideGateAlphaChanged": 0,
+            "protectedAlphaChanged": 0,
+            "protectionRimLogical": 12,
+            "shadeAware": true,
+            "widthLogical": 56,
+            "widthNative": 109.72500000000001
+          },
           "waterEdge": {
             "bottomConnectedSea": {
               "pixels": 280635,

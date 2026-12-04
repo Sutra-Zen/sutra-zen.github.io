@@ -88,12 +88,12 @@ export async function mountContinuousArtwork({worldHost,overviewHost,terrain}={}
     }
    }
   }
-  const sceneryLayer=await mountScenery({host:root,paintings:scenery.filter(p=>!p.spec.afterTimber)});patches.push(sceneryLayer);
+  const sceneryLayer=await mountScenery({host:root,paintings:scenery.filter(p=>!p.spec.afterTimber&&!p.spec.peakGroup)});patches.push(sceneryLayer);
   const sandPiece=L.pieces.find(p=>p.regionId==='sandsea'),mirrorHost=doc.createElement('div');
   Object.assign(mirrorHost.style,{position:'absolute',left:sandPiece.offset.x+'px',top:sandPiece.offset.y+'px',width:SANDSEA_SCENE.width+'px',height:SANDSEA_SCENE.height+'px'});root.append(mirrorHost);const mirrors=await mountSandseaMirrors({worldHost:mirrorHost,scene:SANDSEA_SCENE,clearGround:false});if(mirrors)patches.push(mirrors);
   // The new complete timber landing and peninsula headland overlap on open
   // planks. The former sea-coloured masked bridge is no longer composited.
-  patches.push(await mountScenery({host:root,paintings:scenery.filter(p=>p.spec.afterTimber)}));
+  patches.push(await mountScenery({host:root,paintings:scenery.filter(p=>p.spec.afterTimber&&!p.spec.peakGroup)}));
   for(const peak of NORTHSEA_PEAK_COLUMNS){const p=sourceToAtlas('northsea',{x:peak.x*1.25,y:peak.y*1.25}),label=doc.createElement('span');label.className='continuous-peak-name';label.textContent=peak.label;label.dataset.sourceLandmark=peak.id;Object.assign(label.style,{position:'absolute',left:p.x+'px',top:p.y+'px',fontSize:map?'86px':'15px',transform:'translate(-50%,-50%)',color:'#284459',textShadow:'0 1px 3px #fff',whiteSpace:'nowrap',fontWeight:'700'});root.append(label);}
   if(map){
    for(const id of ['fjord','sandsea','effort','bamboo','wisdom','peninsula','northsea']){

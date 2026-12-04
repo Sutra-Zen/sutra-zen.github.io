@@ -1,0 +1,64 @@
+{
+  "id": "northern-peak-effort-west-junction",
+  "peakGroup": "effort",
+  "peakSupplement": true,
+  "tool": "image_gen.imagegen",
+  "originalGeneratedPath": "/workspace/generated_images/exec-24d33621-c857-4e78-ae32-5a6405bd2357.png",
+  "originalGeneratedRetained": true,
+  "sourcePNG": "/workspace/artifacts/sutrazen-world-earth-roads/northern-contour-review/other-peaks/generated-effort-west-junction/northern-peak-effort-west-junction.png",
+  "sourceNative": {
+    "width": 1536,
+    "height": 1024
+  },
+  "sourceSHA256": "79d16c8398f8dc3e093ce8f353e8400e1d510b831170cf65cb7ec266f657b8ab",
+  "originalGeneratedSHA256": "79d16c8398f8dc3e093ce8f353e8400e1d510b831170cf65cb7ec266f657b8ab",
+  "sourceByteIdenticalToOriginalGenerated": true,
+  "referencedImagePaths": [
+    "/workspace/artifacts/sutrazen-world-earth-roads/northern-contour-review/other-peaks/ownership/effort-west-context-full-rectangle.png"
+  ],
+  "referenceSHA256": "8d64a30c98ab076886ed43ce93a96cc2f942fd604bdfe52f903edfddbe0cd027",
+  "referenceNative": [
+    360,
+    240
+  ],
+  "exactToolPromptFile": "/workspace/artifacts/sutrazen-world-earth-roads/northern-contour-review/other-peaks/generated-effort-west-junction/exact-tool-prompt.txt",
+  "exactToolPromptSHA256": "7ff860e16b173875b34264dd15b4bc2b33a3012eb0b79517945fbe34ce1e9ead",
+  "exactToolPromptHasTerminalLF": false,
+  "toolInputMatchesSavedPrompt": true,
+  "transparentBackground": false,
+  "worldFrame": [
+    5499.8046875,
+    140.1171875,
+    360.3515625,
+    240.234375
+  ],
+  "nativeToWorldScale": {
+    "x": 0.2346038818359375,
+    "y": 0.2346038818359375
+  },
+  "registrationReference": {
+    "master": "effort-v3 native1536x1024 at world5600,20,900,600",
+    "targetMasterNativeRect": [
+      -171,
+      205,
+      615,
+      410
+    ],
+    "ordinaryPaintingMount": true,
+    "note": "The negative native reference rect records exact frame registration; no negative correction clipping is applied when mounted as the independent fifth ordinary peak painting."
+  },
+  "geometryAnchorOrOriginalPNGChanges": false,
+  "review": {
+    "rawPersonallyViewed": true,
+    "coherentLowCoast": true,
+    "oldVerticalStepAbsentWithinRaw": true,
+    "bottom35LogicalBlueSea": true,
+    "mainSummitOutsideFrame": true,
+    "noNewCampOrDock": true,
+    "wholeMountedBoundaryReviewPending": true
+  },
+  "limits": [
+    "Raw imagegen source is unmodified; native mask/material edge preparation remains parent implementation work.",
+    "No actual GPU/browser application acceptance inferred from this source review."
+  ]
+}

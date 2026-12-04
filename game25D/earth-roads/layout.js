@@ -1,3 +1,4 @@
+import {NORTHSEA_SOURCE_CONTEXT} from './northsea-context.js?v=world-earth-roads-1';
 /** Paint-only material ownership. Native coordinates, not new walking floor.
  * Geometry imports are immutable source contours; no terrain is edited here. */
 import {WISDOM_GEOGRAPHY as W} from '../wisdom/geography.js?v=continuous-world-1';
@@ -60,7 +61,7 @@ for(const[id,[g,occluders]]of Object.entries(data)){
   protectedRecords.push({id:'near-projecting-pier-stone-cut',reason:'structural-pier',polygon:[[900,370],[1140,370],[1140,555],[900,555]]});
  }
  if(id==='northsea')protectedRecords.push({id:'faith-stupa-small-real-stair',reason:'structural-stupa-stairs',polygon:[[283,405],[350,401],[365,423],[340,444],[283,435]]});
- specs[id]={id,width:id==='northsea'?1672:g.artworkWidth,height:id==='northsea'?941:g.artworkHeight,sourceScale:1.25,source:'./assets/'+id+'-earth-roads.png',originalSource:originals[id],roads,roadIds:selected.map(s=>s.id),protected:protectedRecords.map(r=>r.polygon),protectedRecords,curbOccluderIds,vergeNative:id==='northsea'?6:8,featherNative:3,frameKind:id==='northsea'?'original-island-source-before-chart-translation':'native-region',sourceRoadKinds:[...new Set(selected.map(s=>s.kind))]};
+ specs[id]={...(id==='northsea'?NORTHSEA_SOURCE_CONTEXT:{}),...(id==='fjord'?{retiredOriginalContextIds:['far-quay-east-lantern-base','far-quay-open-rail-0']}:{}),id,width:id==='northsea'?1672:g.artworkWidth,height:id==='northsea'?941:g.artworkHeight,sourceScale:1.25,source:'./assets/'+id+'-earth-roads.png',originalSource:originals[id],roads,roadIds:selected.map(s=>s.id),protected:protectedRecords.map(r=>r.polygon),protectedRecords,curbOccluderIds,vergeNative:id==='northsea'?6:8,featherNative:3,frameKind:id==='northsea'?'original-island-source-before-chart-translation':'native-region',sourceRoadKinds:[...new Set(selected.map(s=>s.kind))]};
 }
 export const REGION_EARTH_ROADS=freeze(specs);
 export const regionRoadSpecs=REGION_EARTH_ROADS;

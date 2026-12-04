@@ -94,7 +94,7 @@ const collectBrowserArtwork=async({version,requireRaw})=>{
    for(const frame of NORTHERN_SCENERY_FRAMES){
     const image=host.querySelector('[data-northern-coast="'+frame.id+'"]'),meta=northern.frames.find(item=>item.id===frame.id);
     if(!image||!meta)throw Error('Missing prepared north shore '+frame.id);
-    const raw={url:image.src,native:meta.native,ownership:meta.ownership,outgoingOwnership:meta.outgoingOwnership,waterEdge:meta.waterEdge,edgeNative:meta.edgeNative,precompiled:northern.precompiled===true};
+    const raw={url:image.src,native:meta.native,ownership:meta.ownership,outgoingOwnership:meta.outgoingOwnership,waterEdge:meta.waterEdge,edgeNative:meta.edgeNative,...(meta.reviewedSnowEdge?{reviewedSnowEdge:meta.reviewedSnowEdge}:{}),...(meta.reviewedOwnership?{reviewedOwnership:meta.reviewedOwnership}:{}),precompiled:northern.precompiled===true};
     push('northern',frame.id,frame,raw,[meta.native.width,meta.native.height]);
    }
    const ocean=await prepareWorldOcean(document);push('materials','world-ocean',WORLD_OCEAN_DESCRIPTOR??ocean.descriptor,ocean,[ocean.native.width,ocean.native.height]);

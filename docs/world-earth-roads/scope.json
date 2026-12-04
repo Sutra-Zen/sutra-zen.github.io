@@ -1,0 +1,3975 @@
+{
+  "schema": 2,
+  "date": "2026-12-04",
+  "baseline": "3bd4fb0a399071274277aac0c179a2569d3e9249",
+  "scope": "Full native regional ground paintings and complete coast/region/headland connections, including the complete effort-to-peninsula bridge and explicitly reviewed northern source/component context alpha. Original physical terrain, routes, collisions, speed, story and reading state remain separate unchanged data.",
+  "paintOrder": {
+    "regional": "Complete regional scene; W frontage correction where declared; selected original object silhouettes; original nine bridge registrations rasterized into W; exterior water alpha. Northsea then applies reviewed binary sea-context retirement and the three reviewed bare-sea reflection pockets before encoding. In Fjord, the two explicit retiredOriginalContextIds skip original restoration and foreground retention; dependent scenery holes use the same selected-record function.",
+    "scenery": "Declared source crop; optional native corrections; exterior material/connected-sea handling; corrected opaque object envelopes; reviewed bare-snow or bare-soil joins; reviewed owner-relative safe-sea alpha; complete-object ownership and edge antialiasing; optional water-glint metadata.",
+    "northseaIslands": "Original island source and three soil-path families; original exterior-water preparation; three reviewed native binary sea-context retirements; original Wisdom sea-reflection pocket plus two appended Faith underside/reflection pockets; encode shared prepared PNG; unchanged source-chart translations and edge/crisp filters; unchanged three Energy-only final clean-mask exclusion polygons.",
+    "limits": "Limited material joins apply only to reviewed bare earth, bare snow and connected sea; complete trees, bamboo, buildings, rocks and their snow caps are protected from broad fades.",
+    "northernBackground": "Original five paired-ownership snow/forest strips plus four complete shore joins. J4 applies existing sea/frame preparation, then reviewed bare-snow selection and binary return of its entire cropped left object group to the complete underlying painting; other joins keep their original preparation."
+  },
+  "regions": {
+    "wisdom": {
+      "sourceNative": [
+        1964,
+        801
+      ],
+      "preparedNative": [
+        1964,
+        801
+      ],
+      "frameKind": "native-region",
+      "floorMetadataIds": [
+        "front-square",
+        "bamboo-road-1",
+        "bamboo-road-2",
+        "bamboo-road-3",
+        "bamboo-road-4",
+        "east-lake-wide-promenade",
+        "court-west-lower-4",
+        "court-west-lower-5",
+        "west-shore-road-1",
+        "west-shore-road-2",
+        "west-shore-road-3",
+        "west-shore-road-4",
+        "west-shore-road-5",
+        "west-shore-road-6",
+        "west-shore-road-7",
+        "west-shore-road-8",
+        "west-shore-road-9",
+        "west-shore-road-10",
+        "west-shore-road-11",
+        "west-road-turn-0",
+        "west-road-turn-1",
+        "west-road-turn-2",
+        "west-road-turn-3",
+        "west-road-turn-4",
+        "west-road-turn-5",
+        "west-road-turn-6",
+        "west-road-turn-7",
+        "west-road-turn-8",
+        "north-landing-1-1",
+        "north-landing-1-2",
+        "north-landing-2-1",
+        "north-landing-2-2",
+        "north-landing-3-1",
+        "north-landing-3-2",
+        "north-landing-4-1",
+        "north-landing-4-2",
+        "station-front-steps-1",
+        "station-public-frontage-1",
+        "station-public-frontage-2",
+        "station-public-frontage-3",
+        "station-public-frontage-4"
+      ],
+      "floorMetadataPolygons": 41,
+      "groundUsesFloorPolygonMask": false,
+      "oldObjectRestoreRecords": [
+        {
+          "id": "beach-foreground-boulder",
+          "reason": "solid-base"
+        },
+        {
+          "id": "wheel-plinth",
+          "reason": "solid-base"
+        },
+        {
+          "id": "column-left-front-base",
+          "reason": "solid-base"
+        },
+        {
+          "id": "column-left-rear-base",
+          "reason": "solid-base"
+        },
+        {
+          "id": "column-right-rear-base",
+          "reason": "solid-base"
+        },
+        {
+          "id": "fountain-basin",
+          "reason": "solid-base"
+        },
+        {
+          "id": "station-column-0",
+          "reason": "solid-base"
+        },
+        {
+          "id": "station-column-1",
+          "reason": "solid-base"
+        },
+        {
+          "id": "station-column-2",
+          "reason": "solid-base"
+        },
+        {
+          "id": "station-column-3",
+          "reason": "solid-base"
+        },
+        {
+          "id": "station-column-4",
+          "reason": "solid-base"
+        },
+        {
+          "id": "station-column-5",
+          "reason": "solid-base"
+        },
+        {
+          "id": "station-column-6",
+          "reason": "solid-base"
+        },
+        {
+          "id": "station-column-7",
+          "reason": "solid-base"
+        },
+        {
+          "id": "court-marker-0",
+          "reason": "solid-base"
+        },
+        {
+          "id": "court-marker-1",
+          "reason": "solid-base"
+        },
+        {
+          "id": "court-marker-2",
+          "reason": "solid-base"
+        },
+        {
+          "id": "court-marker-3",
+          "reason": "solid-base"
+        },
+        {
+          "id": "court-marker-4",
+          "reason": "solid-base"
+        },
+        {
+          "id": "court-marker-5",
+          "reason": "solid-base"
+        },
+        {
+          "id": "court-marker-6",
+          "reason": "solid-base"
+        },
+        {
+          "id": "court-marker-7",
+          "reason": "solid-base"
+        },
+        {
+          "id": "court-marker-8",
+          "reason": "solid-base"
+        },
+        {
+          "id": "court-marker-9",
+          "reason": "solid-base"
+        },
+        {
+          "id": "court-marker-10",
+          "reason": "solid-base"
+        },
+        {
+          "id": "wheel-upright",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "column-left-front",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "column-left-rear",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "column-right-rear",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "court-stela-01",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "court-stela-02",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "court-stela-03",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "court-stela-04",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "court-stela-05",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "court-stela-06",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "court-stela-07",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "court-stela-08",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "court-stela-09",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "court-stela-10",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "court-stela-11",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "court-arch-column-west",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "court-arch-column-rear",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "court-arch-column-east",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "court-arch-column-short",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "station-post-west-front",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "station-post-west-rear",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "station-post-front-middle-west",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "station-post-rear-middle-west",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "station-post-front-middle-east",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "station-post-rear-centre",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "station-post-rear-east",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "station-post-east-front",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "station-front-pitched-roof",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "station-main-pitched-roof",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "station-sunshade-cloth",
+          "reason": "original-foreground"
+        }
+      ],
+      "policy": "Complete new native artwork owns ground and real stairs/courts/decks; retained walk/height surfaces are not pixel silhouettes."
+    },
+    "bamboo": {
+      "sourceNative": [
+        1672,
+        941
+      ],
+      "preparedNative": [
+        1672,
+        941
+      ],
+      "frameKind": "native-region",
+      "floorMetadataIds": [
+        "bamboo-main-painted-floor",
+        "future-forest-path-floor-1",
+        "future-forest-path-floor-2",
+        "future-forest-path-floor-3",
+        "future-forest-path-floor-4",
+        "lower-stream-path-floor-1",
+        "lower-stream-path-floor-2",
+        "lower-stream-path-floor-3"
+      ],
+      "floorMetadataPolygons": 8,
+      "groundUsesFloorPolygonMask": false,
+      "oldObjectRestoreRecords": [
+        {
+          "id": "dock-front-pillar-left",
+          "reason": "solid-base"
+        },
+        {
+          "id": "dock-front-pillar-right",
+          "reason": "solid-base"
+        },
+        {
+          "id": "dock-barrel-cluster",
+          "reason": "solid-base"
+        },
+        {
+          "id": "cave-left-stone-seat",
+          "reason": "solid-base"
+        },
+        {
+          "id": "cave-right-stone-seat",
+          "reason": "solid-base"
+        },
+        {
+          "id": "breathing-left-stone-seat",
+          "reason": "solid-base"
+        },
+        {
+          "id": "breathing-rear-stone-seat",
+          "reason": "solid-base"
+        },
+        {
+          "id": "wood-bridge-near-rail-west",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "wood-bridge-near-rail-middle",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "wood-bridge-near-rail-east",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "stream-stone-bridge-near-west-pier",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "stream-stone-bridge-near-west-arch",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "stream-stone-bridge-near-middle-arch",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "stream-stone-bridge-near-east-arch",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "stream-stone-bridge-near-east-pier",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "stream-boardwalk-near-post-west",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "stream-boardwalk-near-post-east",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "boathouse-front-post-west",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "boathouse-front-post-east",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "cave-natural-portal-rim",
+          "reason": "original-foreground"
+        }
+      ],
+      "policy": "Complete new native artwork owns ground and real stairs/courts/decks; retained walk/height surfaces are not pixel silhouettes."
+    },
+    "effort": {
+      "sourceNative": [
+        1670,
+        942
+      ],
+      "preparedNative": [
+        1671,
+        941
+      ],
+      "frameKind": "native-region",
+      "floorMetadataIds": [
+        "east-west-painted-main-road",
+        "central-farm-and-street-junction",
+        "farm-north-access-1",
+        "farm-north-access-2",
+        "farm-north-access-3",
+        "farm-north-access-4",
+        "farm-west-divider-1",
+        "farm-west-divider-2",
+        "farm-west-divider-3",
+        "farm-west-divider-4",
+        "farm-west-divider-5",
+        "farm-west-divider-6",
+        "farm-east-divider-1",
+        "farm-east-divider-2",
+        "farm-east-divider-3",
+        "farm-east-divider-4",
+        "farm-divider-junction",
+        "farm-north-end",
+        "farm-west-end",
+        "farm-east-end"
+      ],
+      "floorMetadataPolygons": 20,
+      "groundUsesFloorPolygonMask": false,
+      "oldObjectRestoreRecords": [
+        {
+          "id": "left-shop-row-interior",
+          "reason": "solid-base"
+        },
+        {
+          "id": "right-shop-row-interior",
+          "reason": "solid-base"
+        },
+        {
+          "id": "south-left-lantern-stone-base",
+          "reason": "solid-base"
+        },
+        {
+          "id": "south-right-lantern-stone-base",
+          "reason": "solid-base"
+        },
+        {
+          "id": "west-stone-bridge-west-pier",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "west-stone-bridge-west-arch",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "west-stone-bridge-middle-arch",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "west-stone-bridge-middle-pier",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "west-stone-bridge-east-low-wall",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "west-stone-bridge-east-pier",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "left-bathhouse-roof",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "left-front-shop-roof",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "left-middle-shop-roof",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "left-middle-rear-roof",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "left-north-shop-roof",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "left-front-bamboo-eave",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "left-front-grey-awning",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "left-red-awning",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "left-white-awning",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "left-blue-awning-west",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "left-blue-awning-middle",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "left-blue-awning-east",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "right-north-shop-roof",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "right-middle-small-roof",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "right-front-main-roof",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "right-north-gold-awning",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "right-middle-grey-eave",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "right-red-awning",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "porch-left-grey-west",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "porch-left-grey-east",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "porch-left-red-west",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "porch-left-red-east",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "porch-left-white-west",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "porch-left-white-east",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "porch-left-blue-west",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "porch-left-blue-east",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "porch-right-gold-west",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "porch-right-gold-east",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "porch-right-red-west",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "porch-right-red-east",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "porch-right-white-west",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "porch-right-white-east",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "south-left-deck-rail-1",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "south-left-deck-rail-2",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "south-left-deck-rail-3",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "south-right-deck-rail-1",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "south-right-deck-rail-2",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "south-right-deck-rail-3",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "south-right-deck-rail-4",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "south-right-deck-rail-5",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "south-right-deck-rail-6",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "south-right-deck-rail-7",
+          "reason": "original-foreground"
+        }
+      ],
+      "policy": "Complete new native artwork owns ground and real stairs/courts/decks; retained walk/height surfaces are not pixel silhouettes."
+    },
+    "sandsea": {
+      "sourceNative": [
+        1672,
+        941
+      ],
+      "preparedNative": [
+        1672,
+        941
+      ],
+      "frameKind": "native-region",
+      "floorMetadataIds": [
+        "full-width-east-west-stone-road",
+        "mirror-reading-forecourt"
+      ],
+      "floorMetadataPolygons": 2,
+      "groundUsesFloorPolygonMask": false,
+      "oldObjectRestoreRecords": [
+        {
+          "id": "oasis-freshwater-basin",
+          "reason": "solid-base"
+        },
+        {
+          "id": "oasis-west-low-seat",
+          "reason": "solid-base"
+        },
+        {
+          "id": "oasis-east-low-seat",
+          "reason": "solid-base"
+        },
+        {
+          "id": "oasis-north-east-seat",
+          "reason": "solid-base"
+        },
+        {
+          "id": "pavilion-rear-bench",
+          "reason": "solid-base"
+        },
+        {
+          "id": "pavilion-front-post-west",
+          "reason": "solid-base"
+        },
+        {
+          "id": "pavilion-front-post-east",
+          "reason": "solid-base"
+        },
+        {
+          "id": "oasis-south-west-boulder",
+          "reason": "solid-base"
+        },
+        {
+          "id": "oasis-south-middle-boulder",
+          "reason": "solid-base"
+        },
+        {
+          "id": "oasis-south-east-boulder",
+          "reason": "solid-base"
+        },
+        {
+          "id": "pavilion-layered-roof",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "pavilion-west-front-post",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "pavilion-east-front-post",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "pavilion-west-rear-post",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "pavilion-east-rear-post",
+          "reason": "original-foreground"
+        }
+      ],
+      "policy": "Complete new native artwork owns ground and real stairs/courts/decks; retained walk/height surfaces are not pixel silhouettes."
+    },
+    "fjord": {
+      "sourceNative": [
+        1671,
+        941
+      ],
+      "preparedNative": [
+        1671,
+        941
+      ],
+      "frameKind": "native-region",
+      "floorMetadataIds": [
+        "near-full-painted-coastal-road",
+        "far-peninsula-coastal-ramp"
+      ],
+      "floorMetadataPolygons": 3,
+      "groundUsesFloorPolygonMask": false,
+      "oldObjectRestoreRecords": [
+        {
+          "id": "lighthouse-stone-foundation",
+          "reason": "solid-base"
+        },
+        {
+          "id": "near-pier-west-stone-post",
+          "reason": "solid-base"
+        },
+        {
+          "id": "near-pier-middle-stone-post",
+          "reason": "solid-base"
+        },
+        {
+          "id": "near-pier-front-stone-post",
+          "reason": "solid-base"
+        },
+        {
+          "id": "near-pier-east-rope-post",
+          "reason": "solid-base"
+        },
+        {
+          "id": "near-pier-rope-post-middle",
+          "reason": "solid-base"
+        },
+        {
+          "id": "near-pier-crate-cluster",
+          "reason": "solid-base"
+        },
+        {
+          "id": "near-pavilion-front-bench",
+          "reason": "solid-base"
+        },
+        {
+          "id": "near-pavilion-east-bench",
+          "reason": "solid-base"
+        },
+        {
+          "id": "near-pavilion-front-west-column",
+          "reason": "solid-base"
+        },
+        {
+          "id": "near-pavilion-front-east-column",
+          "reason": "solid-base"
+        },
+        {
+          "id": "near-pavilion-rear-west-column",
+          "reason": "solid-base"
+        },
+        {
+          "id": "near-pavilion-rear-east-column",
+          "reason": "solid-base"
+        },
+        {
+          "id": "near-pine-trunk",
+          "reason": "solid-base"
+        },
+        {
+          "id": "lighthouse-rear-pine-trunk",
+          "reason": "solid-base"
+        },
+        {
+          "id": "lighthouse-rail-west-post",
+          "reason": "solid-base"
+        },
+        {
+          "id": "lighthouse-rail-south-post",
+          "reason": "solid-base"
+        },
+        {
+          "id": "lighthouse-rail-east-post",
+          "reason": "solid-base"
+        },
+        {
+          "id": "far-west-stall-stone-foot",
+          "reason": "solid-base"
+        },
+        {
+          "id": "far-west-stall-crates",
+          "reason": "solid-base"
+        },
+        {
+          "id": "far-crane-west-foot",
+          "reason": "solid-base"
+        },
+        {
+          "id": "far-crane-east-foot",
+          "reason": "solid-base"
+        },
+        {
+          "id": "far-gate-west-foot",
+          "reason": "solid-base"
+        },
+        {
+          "id": "far-gate-east-foot",
+          "reason": "solid-base"
+        },
+        {
+          "id": "far-quay-lantern-base",
+          "reason": "solid-base"
+        },
+        {
+          "id": "far-quay-crate-cluster",
+          "reason": "solid-base"
+        },
+        {
+          "id": "far-harbor-shed-interior",
+          "reason": "solid-base"
+        },
+        {
+          "id": "far-coastal-wall-west",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "far-coastal-wall-middle",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "far-coastal-wall-east",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "far-west-stall-roof",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "far-west-stall-front-post",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "far-harbor-crane",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "far-moored-sailing-boat",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "lighthouse-tower",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "near-pavilion-layered-roof",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "near-pavilion-front-west-column",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "near-pavilion-front-east-column",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "near-pavilion-rear-west-column",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "near-pavilion-rear-east-column",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "near-pavilion-front-bench",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "near-pavilion-east-bench",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "near-pier-west-post",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "near-pier-middle-post",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "near-pier-front-post",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "near-pier-middle-rope-post",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "near-pier-east-rope-post",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "near-pier-crates",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "near-rear-stone-post",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "near-rear-rope-post",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "lighthouse-rail-west",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "lighthouse-rail-south",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "lighthouse-rail-east",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "far-gate-low-eave",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "far-gate-west-column",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "far-gate-east-column",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "far-market-eave",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "far-quay-open-rail-1",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "far-quay-open-rail-2",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "far-quay-open-rail-3",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "far-quay-open-rail-4",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "near-projecting-pier-stone-cut",
+          "reason": "structural-pier"
+        }
+      ],
+      "policy": "Complete new native artwork owns ground and real stairs/courts/decks; retained walk/height surfaces are not pixel silhouettes.",
+      "retiredOriginalContextIds": [
+        "far-quay-east-lantern-base",
+        "far-quay-open-rail-0"
+      ],
+      "activeSelectedRestorationEntries": 62,
+      "retiredOriginalContextScope": {
+        "metadata": "prepared-art-manifest.json:fjordOriginalContextRetirement",
+        "ids": [
+          "far-quay-east-lantern-base",
+          "far-quay-open-rail-0"
+        ],
+        "sharedChannels": [
+          "regional original-object restoration",
+          "dependent scenery original-object holes",
+          "legacy foreground retention"
+        ],
+        "originalRecordsAndGeographyRetained": true,
+        "newFloorOrNavigationRule": false,
+        "regionOriginalRecordCountBefore": 64,
+        "regionSelectedCountAfter": 62,
+        "sharedRenderJSChanged": [
+          "game25D/earth-roads/layout.js",
+          "game25D/earth-roads/material.js",
+          "game25D/earth-roads/paint.js"
+        ],
+        "frozenCandidateByteComparison": {
+          "rawBytesIdentical": false,
+          "policy": "Only three exact full-text canonicalizations: order of mutually exclusive Northsea/Fjord spreads; order of two pure frozen-data includes conjuncts; removal of the one exact new harbor explanation comment. Whole-module SHA256 is strict after only those substitutions. Both original raw hashes remain recorded.",
+          "rows": [
+            {
+              "file": "game25D/earth-roads/layout.js",
+              "reference": "layout-candidate.js",
+              "actualSHA256": "128341541d6cf0e3a5576ae8af1fd04634c78a2a5b7f89e0ad6fefe43e48960b",
+              "referenceSHA256": "c7162b537ac29c25b5ba0534dec9253f7f03a095e3b36fa281820033186a6991",
+              "rawBytesIdentical": false,
+              "exactCanonicalTextSHA256": "c7162b537ac29c25b5ba0534dec9253f7f03a095e3b36fa281820033186a6991",
+              "canonicalization": "Only mutually exclusive northsea/fjord spread order, two pure frozen-data includes conjunct order, or one fixed comment; every other module character remains under strict frozen whole-file SHA256.",
+              "matches": true
+            },
+            {
+              "file": "game25D/earth-roads/material.js",
+              "reference": "material-candidate.js",
+              "actualSHA256": "bb93042d427e2db73a424b61ece9ab51338accecbcc54885a14369f9074771ca",
+              "referenceSHA256": "3ffee99c91385d5e46667b5788bc705aa9e34cfa1175aabbc61c4dba06b83dc8",
+              "rawBytesIdentical": false,
+              "exactCanonicalTextSHA256": "3ffee99c91385d5e46667b5788bc705aa9e34cfa1175aabbc61c4dba06b83dc8",
+              "canonicalization": "Only mutually exclusive northsea/fjord spread order, two pure frozen-data includes conjunct order, or one fixed comment; every other module character remains under strict frozen whole-file SHA256.",
+              "matches": true
+            },
+            {
+              "file": "game25D/earth-roads/paint.js",
+              "reference": "paint-candidate.js",
+              "actualSHA256": "ae2aa32421d1f81e043990dc05e78c71cb0331935fd0d9f26ea003fdfae3de8a",
+              "referenceSHA256": "fb12fcdbcaccb94bd1b5d1cabc27462d578df8783e469a2d3382f648192849ae",
+              "rawBytesIdentical": false,
+              "exactCanonicalTextSHA256": "fb12fcdbcaccb94bd1b5d1cabc27462d578df8783e469a2d3382f648192849ae",
+              "canonicalization": "Only mutually exclusive northsea/fjord spread order, two pure frozen-data includes conjunct order, or one fixed comment; every other module character remains under strict frozen whole-file SHA256.",
+              "matches": true
+            }
+          ],
+          "failedFirstAttemptPreserved": "attempt-1-byte-identical-candidate-assumption/"
+        },
+        "nativeReadback": {
+          "scope": "Independent CPU native PNG readback and two frozen object-mask 3-native-pixel guards only. Regional RGB changes deliberately reveal complete new art; FP alpha changes remove old restoration holes. No actual game, actor or screenshot byte-identity claim.",
+          "checks": {
+            "exactTwoRetirements": true,
+            "old64Now62OnlyTwoEntriesRemoved": true,
+            "bothCurrentNativeFilesMatchFrozenScope": true
+          },
+          "result": "fjord-two-context-native-pass-visual-separate",
+          "outputs": [
+            {
+              "id": "regions/fjord",
+              "native": [
+                1671,
+                941
+              ],
+              "currentFile": "/workspace/sutrazen-map/game25D/earth-roads/prepared/regions-fjord.960525854c11dbc7.png",
+              "currentPNG_SHA256": "960525854c11dbc71dfc89abcead845ff5b03c16a40e80b7addc23d759456bf0",
+              "currentRGBA_SHA256": "3ccd0e9ece552b7857eb19cad0bb2e4573c07264ce61f9e87aa051d92b456331",
+              "referenceFile": "/workspace/artifacts/sutrazen-world-earth-roads/fjord-farport-fragment-source11/final-source11/after-fjord-prepared.png",
+              "referencePNG_SHA256": "63b6dad2812b7d15df4e95b6fddffcff3f4e2492e97921cf9cd00822dd7ccc6e",
+              "referenceRGBA_SHA256": "3ccd0e9ece552b7857eb19cad0bb2e4573c07264ce61f9e87aa051d92b456331",
+              "oldSource10Reference": "/workspace/artifacts/sutrazen-world-earth-roads/fjord-farport-fragment-source11/final-source11/before-fjord-prepared.png",
+              "oldReferenceRGBA_SHA256": "f236416683960266562106a2904e63e94e6bcd47a6dab32571aaa7ed63ee5788",
+              "counts": {
+                "changedRGBAPixels": 454,
+                "alphaChangedPixels": 0,
+                "changedOutsideExactTwoRecords3nativeGuard": 0,
+                "otherProtectedSelectedPixelsChanged": 0
+              },
+              "checks": {
+                "oldNativeRGBABindsSource10": true,
+                "currentEqualsFrozenCandidateEveryRGBA": true,
+                "allChangedInsideTwoNativeRecords3PixelGuard": true,
+                "otherSelectedRestorationPixelsUnchanged": true,
+                "matchesFrozenChangeCounts": true
+              }
+            },
+            {
+              "id": "scenery/fjord-peninsula",
+              "native": [
+                816,
+                1927
+              ],
+              "currentFile": "/workspace/sutrazen-map/game25D/earth-roads/prepared/scenery-fjord-peninsula.8283823e633f3b32.png",
+              "currentPNG_SHA256": "8283823e633f3b328fab479381da6383838900b6c47d427238785f3def228f7c",
+              "currentRGBA_SHA256": "3d5f33902f39c4a8a131b328a4d1121739b1aafae43ab787b49fdac2d326813e",
+              "referenceFile": "/workspace/artifacts/sutrazen-world-earth-roads/fjord-farport-fragment-source11/final-source11/after-FP-prepared.png",
+              "referencePNG_SHA256": "207fadb34d3905541bb7c1fc4d5562ad489e4395d63a2409099840bf3bcb2d2f",
+              "referenceRGBA_SHA256": "3d5f33902f39c4a8a131b328a4d1121739b1aafae43ab787b49fdac2d326813e",
+              "oldSource10Reference": "/workspace/artifacts/sutrazen-world-earth-roads/fjord-farport-fragment-source11/final-source11/before-FP-prepared.png",
+              "oldReferenceRGBA_SHA256": "c5741910bb6312c72cb071f1e2be38e023daa5b25dedfdae82a2b02ee20f4289",
+              "counts": {
+                "changedRGBAPixels": 409,
+                "alphaChangedPixels": 409,
+                "changedOutsideExactTwoRecords3nativeGuard": 0,
+                "otherProtectedSelectedPixelsChanged": 0
+              },
+              "checks": {
+                "oldNativeRGBABindsSource10": true,
+                "currentEqualsFrozenCandidateEveryRGBA": true,
+                "allChangedInsideTwoNativeRecords3PixelGuard": true,
+                "otherSelectedRestorationPixelsUnchanged": true,
+                "matchesFrozenChangeCounts": true
+              }
+            }
+          ]
+        },
+        "regionDescriptorComparisons": [
+          {
+            "id": "wisdom",
+            "allowedNewField": null,
+            "comparison": {
+              "exact": true,
+              "equivalent": true,
+              "numericTolerance": 1e-09,
+              "numericDifferences": []
+            }
+          },
+          {
+            "id": "bamboo",
+            "allowedNewField": null,
+            "comparison": {
+              "exact": true,
+              "equivalent": true,
+              "numericTolerance": 1e-09,
+              "numericDifferences": []
+            }
+          },
+          {
+            "id": "effort",
+            "allowedNewField": null,
+            "comparison": {
+              "exact": true,
+              "equivalent": true,
+              "numericTolerance": 1e-09,
+              "numericDifferences": []
+            }
+          },
+          {
+            "id": "sandsea",
+            "allowedNewField": null,
+            "comparison": {
+              "exact": true,
+              "equivalent": true,
+              "numericTolerance": 1e-09,
+              "numericDifferences": []
+            }
+          },
+          {
+            "id": "fjord",
+            "allowedNewField": "retiredOriginalContextIds",
+            "comparison": {
+              "exact": true,
+              "equivalent": true,
+              "numericTolerance": 1e-09,
+              "numericDifferences": []
+            }
+          },
+          {
+            "id": "peninsula",
+            "allowedNewField": null,
+            "comparison": {
+              "exact": true,
+              "equivalent": true,
+              "numericTolerance": 1e-09,
+              "numericDifferences": []
+            }
+          },
+          {
+            "id": "northsea",
+            "allowedNewField": null,
+            "comparison": {
+              "exact": true,
+              "equivalent": true,
+              "numericTolerance": 1e-09,
+              "numericDifferences": []
+            }
+          }
+        ],
+        "actualGameAcceptance": "Separate Source11 visual gate required; static native reference equality does not replay actor, UI or pointer interaction."
+      }
+    },
+    "peninsula": {
+      "sourceNative": [
+        1672,
+        941
+      ],
+      "preparedNative": [
+        1672,
+        941
+      ],
+      "frameKind": "native-region",
+      "floorMetadataIds": [
+        "western-painted-avenue",
+        "west-central-avenue",
+        "compact-four-garden-plaza",
+        "central-east-avenue",
+        "between-eastern-water-mouths",
+        "eastern-painted-avenue",
+        "station-forecourt"
+      ],
+      "floorMetadataPolygons": 7,
+      "groundUsesFloorPolygonMask": false,
+      "oldObjectRestoreRecords": [
+        {
+          "id": "mindfulness-north-west-lantern",
+          "reason": "solid-base"
+        },
+        {
+          "id": "mindfulness-north-east-lantern",
+          "reason": "solid-base"
+        },
+        {
+          "id": "mindfulness-south-west-lantern",
+          "reason": "solid-base"
+        },
+        {
+          "id": "mindfulness-south-east-lantern",
+          "reason": "solid-base"
+        },
+        {
+          "id": "concentration-north-west-lantern",
+          "reason": "solid-base"
+        },
+        {
+          "id": "concentration-north-east-lantern",
+          "reason": "solid-base"
+        },
+        {
+          "id": "concentration-south-west-lantern",
+          "reason": "solid-base"
+        },
+        {
+          "id": "concentration-south-east-lantern",
+          "reason": "solid-base"
+        },
+        {
+          "id": "wisdom-north-west-lantern",
+          "reason": "solid-base"
+        },
+        {
+          "id": "wisdom-north-east-lantern",
+          "reason": "solid-base"
+        },
+        {
+          "id": "wisdom-south-west-lantern",
+          "reason": "solid-base"
+        },
+        {
+          "id": "wisdom-south-east-lantern",
+          "reason": "solid-base"
+        },
+        {
+          "id": "plaza-west-lantern",
+          "reason": "solid-base"
+        },
+        {
+          "id": "plaza-east-lantern",
+          "reason": "solid-base"
+        },
+        {
+          "id": "market-west-front-post",
+          "reason": "solid-base"
+        },
+        {
+          "id": "market-east-front-post",
+          "reason": "solid-base"
+        },
+        {
+          "id": "market-west-mid-post",
+          "reason": "solid-base"
+        },
+        {
+          "id": "market-east-mid-post",
+          "reason": "solid-base"
+        },
+        {
+          "id": "market-west-upper-post",
+          "reason": "solid-base"
+        },
+        {
+          "id": "market-east-upper-post",
+          "reason": "solid-base"
+        },
+        {
+          "id": "north-market-west-building-interior",
+          "reason": "solid-base"
+        },
+        {
+          "id": "north-market-east-building-interior",
+          "reason": "solid-base"
+        },
+        {
+          "id": "station-west-column",
+          "reason": "solid-base"
+        },
+        {
+          "id": "station-middle-column",
+          "reason": "solid-base"
+        },
+        {
+          "id": "station-east-column",
+          "reason": "solid-base"
+        },
+        {
+          "id": "harbor-gate-west-column",
+          "reason": "solid-base"
+        },
+        {
+          "id": "harbor-gate-middle-west-column",
+          "reason": "solid-base"
+        },
+        {
+          "id": "harbor-gate-middle-east-column",
+          "reason": "solid-base"
+        },
+        {
+          "id": "harbor-gate-east-column",
+          "reason": "solid-base"
+        },
+        {
+          "id": "harbor-quay-west-lantern",
+          "reason": "solid-base"
+        },
+        {
+          "id": "harbor-quay-middle-post",
+          "reason": "solid-base"
+        },
+        {
+          "id": "harbor-quay-east-post",
+          "reason": "solid-base"
+        },
+        {
+          "id": "harbor-front-balustrade-foot",
+          "reason": "solid-base"
+        },
+        {
+          "id": "mindfulness-front-open-balustrade",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "mindfulness-front-west-lantern",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "mindfulness-front-east-lantern",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "concentration-front-open-balustrade",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "concentration-front-west-lantern",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "concentration-front-east-lantern",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "wisdom-front-open-balustrade",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "wisdom-front-lotus-medallion",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "wisdom-front-west-lantern",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "wisdom-front-east-lantern",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "plaza-west-lantern",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "plaza-east-lantern",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "timber-street-east-open-rail",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "timber-street-west-open-rail",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "west-market-low-eave",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "east-market-low-eave",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "station-west-canopy",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "station-main-canopy",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "station-west-column",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "station-middle-column",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "station-east-column",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "harbor-gate-west-column",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "harbor-gate-middle-west-column",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "harbor-gate-middle-east-column",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "harbor-gate-east-column",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "harbor-quay-west-lantern",
+          "reason": "original-foreground"
+        }
+      ],
+      "policy": "Complete new native artwork owns ground and real stairs/courts/decks; retained walk/height surfaces are not pixel silhouettes."
+    },
+    "northsea": {
+      "sourceNative": [
+        1672,
+        941
+      ],
+      "preparedNative": [
+        1672,
+        941
+      ],
+      "frameKind": "original-island-source-before-chart-translation",
+      "floorMetadataIds": [
+        "faith-stone-path-segment-1",
+        "faith-stone-path-segment-2",
+        "faith-stone-path-segment-3",
+        "faith-stone-path-segment-4",
+        "faith-stone-path-segment-5",
+        "faith-stone-path-segment-6",
+        "faith-stone-path-join-0",
+        "faith-stone-path-join-1",
+        "faith-stone-path-join-2",
+        "faith-stone-path-join-3",
+        "faith-stone-path-join-4",
+        "faith-stone-path-join-5",
+        "faith-stone-path-join-6",
+        "energy-garden-path-segment-1",
+        "energy-garden-path-segment-2",
+        "energy-garden-path-segment-3",
+        "energy-garden-path-segment-4",
+        "energy-garden-path-join-0",
+        "energy-garden-path-join-1",
+        "energy-garden-path-join-2",
+        "energy-garden-path-join-3",
+        "energy-garden-path-join-4",
+        "concentration-pool-east-path-segment-1",
+        "concentration-pool-east-path-segment-2",
+        "concentration-pool-east-path-segment-3",
+        "concentration-pool-east-path-segment-4",
+        "concentration-pool-east-path-segment-5",
+        "concentration-pool-east-path-join-0",
+        "concentration-pool-east-path-join-1",
+        "concentration-pool-east-path-join-2",
+        "concentration-pool-east-path-join-3",
+        "concentration-pool-east-path-join-4",
+        "concentration-pool-east-path-join-5"
+      ],
+      "floorMetadataPolygons": 33,
+      "groundUsesFloorPolygonMask": true,
+      "oldObjectRestoreRecords": [
+        {
+          "id": "faith-dock-segment-1",
+          "reason": "retained-dock"
+        },
+        {
+          "id": "faith-dock-segment-2",
+          "reason": "retained-dock"
+        },
+        {
+          "id": "faith-dock-join-1",
+          "reason": "retained-dock"
+        },
+        {
+          "id": "faith-dock-join-2",
+          "reason": "retained-dock"
+        },
+        {
+          "id": "mindfulness-dock-segment-1",
+          "reason": "retained-dock"
+        },
+        {
+          "id": "mindfulness-dock-segment-2",
+          "reason": "retained-dock"
+        },
+        {
+          "id": "mindfulness-dock-join-1",
+          "reason": "retained-dock"
+        },
+        {
+          "id": "mindfulness-dock-join-2",
+          "reason": "retained-dock"
+        },
+        {
+          "id": "mindfulness-observation-forecourt-segment-1",
+          "reason": "retained-platform"
+        },
+        {
+          "id": "mindfulness-observation-forecourt-segment-2",
+          "reason": "retained-platform"
+        },
+        {
+          "id": "mindfulness-observation-forecourt-join-0",
+          "reason": "retained-platform"
+        },
+        {
+          "id": "mindfulness-observation-forecourt-join-1",
+          "reason": "retained-platform"
+        },
+        {
+          "id": "mindfulness-observation-forecourt-join-2",
+          "reason": "retained-platform"
+        },
+        {
+          "id": "energy-dock-segment-1",
+          "reason": "retained-dock"
+        },
+        {
+          "id": "energy-dock-segment-2",
+          "reason": "retained-dock"
+        },
+        {
+          "id": "energy-dock-join-1",
+          "reason": "retained-dock"
+        },
+        {
+          "id": "energy-dock-join-2",
+          "reason": "retained-dock"
+        },
+        {
+          "id": "concentration-dock-segment-1",
+          "reason": "retained-dock"
+        },
+        {
+          "id": "concentration-dock-join-1",
+          "reason": "retained-dock"
+        },
+        {
+          "id": "wisdom-dock-segment-1",
+          "reason": "retained-dock"
+        },
+        {
+          "id": "wisdom-dock-segment-2",
+          "reason": "retained-dock"
+        },
+        {
+          "id": "wisdom-dock-join-1",
+          "reason": "retained-dock"
+        },
+        {
+          "id": "wisdom-dock-join-2",
+          "reason": "retained-dock"
+        },
+        {
+          "id": "wisdom-stone-stairs-segment-1",
+          "reason": "retained-stairs"
+        },
+        {
+          "id": "wisdom-stone-stairs-segment-2",
+          "reason": "retained-stairs"
+        },
+        {
+          "id": "wisdom-stone-stairs-segment-3",
+          "reason": "retained-stairs"
+        },
+        {
+          "id": "wisdom-stone-stairs-segment-4",
+          "reason": "retained-stairs"
+        },
+        {
+          "id": "wisdom-stone-stairs-segment-5",
+          "reason": "retained-stairs"
+        },
+        {
+          "id": "wisdom-stone-stairs-join-0",
+          "reason": "retained-stairs"
+        },
+        {
+          "id": "wisdom-stone-stairs-join-1",
+          "reason": "retained-stairs"
+        },
+        {
+          "id": "wisdom-stone-stairs-join-2",
+          "reason": "retained-stairs"
+        },
+        {
+          "id": "wisdom-stone-stairs-join-3",
+          "reason": "retained-stairs"
+        },
+        {
+          "id": "wisdom-stone-stairs-join-4",
+          "reason": "retained-stairs"
+        },
+        {
+          "id": "wisdom-stone-stairs-join-5",
+          "reason": "retained-stairs"
+        },
+        {
+          "id": "snow-coastal-dock-segment-1",
+          "reason": "retained-dock"
+        },
+        {
+          "id": "snow-coastal-dock-segment-2",
+          "reason": "retained-dock"
+        },
+        {
+          "id": "snow-coastal-dock-join-1",
+          "reason": "retained-dock"
+        },
+        {
+          "id": "snow-coastal-dock-join-2",
+          "reason": "retained-dock"
+        },
+        {
+          "id": "snow-camp-stairs-segment-1",
+          "reason": "retained-stairs"
+        },
+        {
+          "id": "snow-camp-stairs-segment-2",
+          "reason": "retained-stairs"
+        },
+        {
+          "id": "snow-camp-stairs-segment-3",
+          "reason": "retained-stairs"
+        },
+        {
+          "id": "snow-camp-stairs-segment-4",
+          "reason": "retained-stairs"
+        },
+        {
+          "id": "snow-camp-stairs-join-0",
+          "reason": "retained-stairs"
+        },
+        {
+          "id": "snow-camp-stairs-join-1",
+          "reason": "retained-stairs"
+        },
+        {
+          "id": "snow-camp-stairs-join-2",
+          "reason": "retained-stairs"
+        },
+        {
+          "id": "snow-camp-stairs-join-3",
+          "reason": "retained-stairs"
+        },
+        {
+          "id": "snow-camp-stairs-join-4",
+          "reason": "retained-stairs"
+        },
+        {
+          "id": "snow-reading-terrace-segment-1",
+          "reason": "retained-terrace"
+        },
+        {
+          "id": "snow-reading-terrace-segment-2",
+          "reason": "retained-terrace"
+        },
+        {
+          "id": "snow-reading-terrace-join-0",
+          "reason": "retained-terrace"
+        },
+        {
+          "id": "snow-reading-terrace-join-1",
+          "reason": "retained-terrace"
+        },
+        {
+          "id": "snow-reading-terrace-join-2",
+          "reason": "retained-terrace"
+        },
+        {
+          "id": "faith-stupa-plinth",
+          "reason": "solid-base"
+        },
+        {
+          "id": "observation-table-and-rear",
+          "reason": "solid-base"
+        },
+        {
+          "id": "sitting-stone",
+          "reason": "solid-base"
+        },
+        {
+          "id": "wisdom-lookout-pool",
+          "reason": "solid-base"
+        },
+        {
+          "id": "snow-campfire-ring",
+          "reason": "solid-base"
+        },
+        {
+          "id": "snow-lotus-lantern",
+          "reason": "solid-base"
+        },
+        {
+          "id": "faith-stupa",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "observation-roof",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "observation-table",
+          "reason": "original-foreground"
+        },
+        {
+          "id": "faith-stupa-small-real-stair",
+          "reason": "structural-stupa-stairs"
+        }
+      ],
+      "policy": "Original five-island source and original three soil-path families plus reviewed sea-context alpha, before unchanged translations. Source10 appends only two bounded Faith water pockets to Source9 data; shared helper, binary three objects, Wisdom pocket and component exclusions are unchanged. Complete northern peak paintings remain separately listed.",
+      "reviewedSourceContext": {
+        "metadata": "prepared-art-manifest.json:northernIslandContext",
+        "native": [
+          1672,
+          941
+        ],
+        "sharedSourceBinaryRetirements": [
+          {
+            "id": "original-faith-upper-floating-ice-context",
+            "nativeContour": [
+              [
+                276,
+                295
+              ],
+              [
+                286,
+                291
+              ],
+              [
+                301,
+                288
+              ],
+              [
+                315,
+                283
+              ],
+              [
+                331,
+                282
+              ],
+              [
+                347,
+                286
+              ],
+              [
+                367,
+                290
+              ],
+              [
+                372,
+                297
+              ],
+              [
+                370,
+                307
+              ],
+              [
+                357,
+                314
+              ],
+              [
+                338,
+                319
+              ],
+              [
+                322,
+                319
+              ],
+              [
+                309,
+                317
+              ],
+              [
+                293,
+                317
+              ],
+              [
+                278,
+                312
+              ]
+            ],
+            "coveragePixelCenters": 2727,
+            "actualAlphaChanged": 2727
+          },
+          {
+            "id": "original-faith-lower-floating-ice-context",
+            "nativeContour": [
+              [
+                330,
+                314
+              ],
+              [
+                340,
+                308
+              ],
+              [
+                356,
+                306
+              ],
+              [
+                372,
+                305
+              ],
+              [
+                391,
+                309
+              ],
+              [
+                402,
+                315
+              ],
+              [
+                399,
+                327
+              ],
+              [
+                386,
+                333
+              ],
+              [
+                368,
+                335
+              ],
+              [
+                349,
+                335
+              ],
+              [
+                333,
+                330
+              ]
+            ],
+            "coveragePixelCenters": 1741,
+            "actualAlphaChanged": 1441
+          },
+          {
+            "id": "original-energy-floating-ice-context",
+            "nativeContour": [
+              [
+                628,
+                293
+              ],
+              [
+                703,
+                293
+              ],
+              [
+                703,
+                318
+              ],
+              [
+                628,
+                318
+              ]
+            ],
+            "coveragePixelCenters": 1875,
+            "actualAlphaChanged": 1875
+          }
+        ],
+        "reviewedWaterPocket": [
+          {
+            "id": "original-wisdom-horizontal-water-reflections",
+            "waterPocketNative": [
+              [
+                1390,
+                297
+              ],
+              [
+                1509,
+                297
+              ],
+              [
+                1507,
+                303
+              ],
+              [
+                1501,
+                309
+              ],
+              [
+                1496,
+                315
+              ],
+              [
+                1488,
+                323
+              ],
+              [
+                1482,
+                326
+              ],
+              [
+                1477,
+                322
+              ],
+              [
+                1468,
+                322
+              ],
+              [
+                1462,
+                326
+              ],
+              [
+                1453,
+                327
+              ],
+              [
+                1445,
+                324
+              ],
+              [
+                1433,
+                318
+              ],
+              [
+                1427,
+                318
+              ],
+              [
+                1420,
+                311
+              ],
+              [
+                1408,
+                309
+              ],
+              [
+                1390,
+                308
+              ]
+            ],
+            "retiredCoresNative": [
+              [
+                [
+                  1448,
+                  298
+                ],
+                [
+                  1459,
+                  298
+                ],
+                [
+                  1460,
+                  301
+                ],
+                [
+                  1456,
+                  304
+                ],
+                [
+                  1451,
+                  304
+                ],
+                [
+                  1448,
+                  302
+                ]
+              ],
+              [
+                [
+                  1467,
+                  305
+                ],
+                [
+                  1476,
+                  304
+                ],
+                [
+                  1483,
+                  306
+                ],
+                [
+                  1487,
+                  309
+                ],
+                [
+                  1485,
+                  313
+                ],
+                [
+                  1470,
+                  313
+                ],
+                [
+                  1467,
+                  311
+                ]
+              ],
+              [
+                [
+                  1437,
+                  312
+                ],
+                [
+                  1444,
+                  311
+                ],
+                [
+                  1450,
+                  312
+                ],
+                [
+                  1458,
+                  312
+                ],
+                [
+                  1463,
+                  313
+                ],
+                [
+                  1464,
+                  317
+                ],
+                [
+                  1456,
+                  319
+                ],
+                [
+                  1447,
+                  317
+                ],
+                [
+                  1438,
+                  317
+                ]
+              ],
+              [
+                [
+                  1466,
+                  314
+                ],
+                [
+                  1474,
+                  313
+                ],
+                [
+                  1486,
+                  312
+                ],
+                [
+                  1488,
+                  315
+                ],
+                [
+                  1486,
+                  319
+                ],
+                [
+                  1475,
+                  321
+                ],
+                [
+                  1467,
+                  321
+                ]
+              ],
+              [
+                [
+                  1451,
+                  320
+                ],
+                [
+                  1457,
+                  319
+                ],
+                [
+                  1461,
+                  320
+                ],
+                [
+                  1460,
+                  324
+                ],
+                [
+                  1455,
+                  325
+                ],
+                [
+                  1451,
+                  323
+                ]
+              ],
+              [
+                [
+                  1459,
+                  324
+                ],
+                [
+                  1461,
+                  323
+                ],
+                [
+                  1463,
+                  323
+                ],
+                [
+                  1463,
+                  324
+                ],
+                [
+                  1462,
+                  325
+                ],
+                [
+                  1459,
+                  325
+                ]
+              ]
+            ],
+            "gatePixels": 2386,
+            "corePixels": 561,
+            "actualAlphaChanged": 2297,
+            "coreOpaqueAfter": 0
+          },
+          {
+            "id": "original-faith-west-floe-underside-and-water-reflections",
+            "waterPocketNative": [
+              [
+                280,
+                310
+              ],
+              [
+                316,
+                310
+              ],
+              [
+                316,
+                337
+              ],
+              [
+                313,
+                340
+              ],
+              [
+                308,
+                341
+              ],
+              [
+                298,
+                340
+              ],
+              [
+                289,
+                338
+              ],
+              [
+                284,
+                333
+              ],
+              [
+                281,
+                328
+              ],
+              [
+                280,
+                321
+              ]
+            ],
+            "retiredCoresNative": [
+              [
+                [
+                  276,
+                  295
+                ],
+                [
+                  286,
+                  291
+                ],
+                [
+                  301,
+                  288
+                ],
+                [
+                  315,
+                  283
+                ],
+                [
+                  331,
+                  282
+                ],
+                [
+                  347,
+                  286
+                ],
+                [
+                  367,
+                  290
+                ],
+                [
+                  372,
+                  297
+                ],
+                [
+                  370,
+                  307
+                ],
+                [
+                  357,
+                  314
+                ],
+                [
+                  338,
+                  319
+                ],
+                [
+                  322,
+                  319
+                ],
+                [
+                  309,
+                  317
+                ],
+                [
+                  293,
+                  317
+                ],
+                [
+                  278,
+                  312
+                ]
+              ],
+              [
+                [
+                  330,
+                  314
+                ],
+                [
+                  340,
+                  308
+                ],
+                [
+                  356,
+                  306
+                ],
+                [
+                  372,
+                  305
+                ],
+                [
+                  391,
+                  309
+                ],
+                [
+                  402,
+                  315
+                ],
+                [
+                  399,
+                  327
+                ],
+                [
+                  386,
+                  333
+                ],
+                [
+                  368,
+                  335
+                ],
+                [
+                  349,
+                  335
+                ],
+                [
+                  333,
+                  330
+                ]
+              ],
+              [
+                [
+                  287,
+                  321
+                ],
+                [
+                  297,
+                  321
+                ],
+                [
+                  300,
+                  324
+                ],
+                [
+                  299,
+                  330
+                ],
+                [
+                  294,
+                  332
+                ],
+                [
+                  286,
+                  330
+                ]
+              ],
+              [
+                [
+                  298,
+                  330
+                ],
+                [
+                  312,
+                  330
+                ],
+                [
+                  314,
+                  332
+                ],
+                [
+                  314,
+                  336
+                ],
+                [
+                  310,
+                  338
+                ],
+                [
+                  300,
+                  337
+                ],
+                [
+                  297,
+                  334
+                ]
+              ]
+            ],
+            "gatePixels": 1009,
+            "corePixels": 472,
+            "actualAlphaChanged": 769,
+            "coreOpaqueAfter": 0
+          },
+          {
+            "id": "original-faith-east-floe-underside-and-water-reflections",
+            "waterPocketNative": [
+              [
+                327,
+                294
+              ],
+              [
+                408,
+                294
+              ],
+              [
+                413,
+                304
+              ],
+              [
+                413,
+                320
+              ],
+              [
+                407,
+                330
+              ],
+              [
+                398,
+                335
+              ],
+              [
+                386,
+                337
+              ],
+              [
+                374,
+                337
+              ],
+              [
+                364,
+                337
+              ],
+              [
+                352,
+                338
+              ],
+              [
+                341,
+                340
+              ],
+              [
+                330,
+                340
+              ],
+              [
+                327,
+                337
+              ]
+            ],
+            "retiredCoresNative": [
+              [
+                [
+                  276,
+                  295
+                ],
+                [
+                  286,
+                  291
+                ],
+                [
+                  301,
+                  288
+                ],
+                [
+                  315,
+                  283
+                ],
+                [
+                  331,
+                  282
+                ],
+                [
+                  347,
+                  286
+                ],
+                [
+                  367,
+                  290
+                ],
+                [
+                  372,
+                  297
+                ],
+                [
+                  370,
+                  307
+                ],
+                [
+                  357,
+                  314
+                ],
+                [
+                  338,
+                  319
+                ],
+                [
+                  322,
+                  319
+                ],
+                [
+                  309,
+                  317
+                ],
+                [
+                  293,
+                  317
+                ],
+                [
+                  278,
+                  312
+                ]
+              ],
+              [
+                [
+                  330,
+                  314
+                ],
+                [
+                  340,
+                  308
+                ],
+                [
+                  356,
+                  306
+                ],
+                [
+                  372,
+                  305
+                ],
+                [
+                  391,
+                  309
+                ],
+                [
+                  402,
+                  315
+                ],
+                [
+                  399,
+                  327
+                ],
+                [
+                  386,
+                  333
+                ],
+                [
+                  368,
+                  335
+                ],
+                [
+                  349,
+                  335
+                ],
+                [
+                  333,
+                  330
+                ]
+              ],
+              [
+                [
+                  328,
+                  322
+                ],
+                [
+                  336,
+                  321
+                ],
+                [
+                  340,
+                  324
+                ],
+                [
+                  340,
+                  328
+                ],
+                [
+                  335,
+                  331
+                ],
+                [
+                  329,
+                  330
+                ],
+                [
+                  328,
+                  327
+                ]
+              ],
+              [
+                [
+                  329,
+                  330
+                ],
+                [
+                  348,
+                  330
+                ],
+                [
+                  354,
+                  333
+                ],
+                [
+                  352,
+                  336
+                ],
+                [
+                  337,
+                  337
+                ],
+                [
+                  329,
+                  336
+                ],
+                [
+                  328,
+                  333
+                ]
+              ]
+            ],
+            "gatePixels": 3614,
+            "corePixels": 2501,
+            "actualAlphaChanged": 1226,
+            "coreOpaqueAfter": 0
+          }
+        ],
+        "componentExclusions": {
+          "faith": [],
+          "mindfulness": [],
+          "energy": [
+            [
+              [
+                1035,
+                507
+              ],
+              [
+                1045,
+                504
+              ],
+              [
+                1049,
+                507
+              ],
+              [
+                1055,
+                506
+              ],
+              [
+                1068,
+                503
+              ],
+              [
+                1075,
+                509
+              ],
+              [
+                1071,
+                516
+              ],
+              [
+                1073,
+                525
+              ],
+              [
+                1060,
+                534
+              ],
+              [
+                1045,
+                532
+              ],
+              [
+                1027,
+                523
+              ],
+              [
+                1028,
+                515
+              ]
+            ],
+            [
+              [
+                978,
+                533
+              ],
+              [
+                985,
+                527
+              ],
+              [
+                991,
+                523
+              ],
+              [
+                997,
+                527
+              ],
+              [
+                1004,
+                524
+              ],
+              [
+                1009,
+                526
+              ],
+              [
+                1017,
+                525
+              ],
+              [
+                1021,
+                532
+              ],
+              [
+                1016,
+                539
+              ],
+              [
+                1009,
+                545
+              ],
+              [
+                994,
+                550
+              ],
+              [
+                983,
+                542
+              ]
+            ],
+            [
+              [
+                916,
+                573
+              ],
+              [
+                922,
+                565
+              ],
+              [
+                928,
+                561
+              ],
+              [
+                934,
+                564
+              ],
+              [
+                942,
+                562
+              ],
+              [
+                947,
+                568
+              ],
+              [
+                946,
+                575
+              ],
+              [
+                939,
+                581
+              ],
+              [
+                928,
+                584
+              ],
+              [
+                917,
+                581
+              ]
+            ]
+          ],
+          "concentration": [],
+          "wisdom": []
+        },
+        "preparationOrder": [
+          "original source restoration and material work",
+          "existing featherExteriorWater",
+          "reviewedRetirement binary three source objects",
+          "reviewedWaterRetirement original Wisdom pocket and appended two Faith pockets",
+          "encode shared prepared northsea RGBA",
+          "unchanged island translation/edge/crisp filtering",
+          "unchanged Energy-only exclusions in final clean mask"
+        ],
+        "sourceRGBRewritten": false,
+        "rawNorthseaPNGUnchangedFromSource8": true,
+        "otherOriginalChartRecipeExactlyUnchanged": true,
+        "staticResult": "northsea-source-and-component-context-metadata-pass-visual-separate",
+        "renderedAcceptance": "Existing Source10 material/native proof is strictly rebound to the unchanged compiled Northsea PNG and original context/helper/geometry. Whole Source11 actual visual acceptance is separate; shared render JS changes elsewhere are not claimed byte-identical.",
+        "source10AppendOnlyChecks": {
+          "fullContextFrozenHash": true,
+          "appendDataFrozenHash": true,
+          "helperFrozenHash": true,
+          "oldBinaryObjectsExact": true,
+          "oldWisdomWaterExact": true,
+          "onlyTwoFaithPocketsAppended": true,
+          "sharedNativeHelperUnchangedFrom9": true,
+          "paintHookUnchangedFrom9": true,
+          "chartAndComponentCodeUnchangedFrom9": true,
+          "allSuppliedEvidenceArtifactsMatch": true,
+          "proofHasThreeOtherForegroundUnchanged": true,
+          "proofHas44BlueCoarseForegroundSea": true,
+          "proofHasHardGoldZero": true,
+          "proofHasConnectedGoldZero": true,
+          "proofHasBeamZero": true
+        },
+        "source10NativeMaterialClassification": {
+          "scope": "Independent CPU full native PNG readback against frozen source9/candidate1 artifacts, not game/actor/camera/browser acceptance. Historical coarse foreground polygon includes blue background sea; no four-foreground-unchanged claim. Pre-encoding helper RGB0 is separate from encoded PNG premultiplication rounding.",
+          "checks": {
+            "previousSource9ReferenceBindsRGBA": true,
+            "compiledExactlyAcceptedCandidate1": true,
+            "threeOtherCoarseForegroundPolygonsUnchanged": true,
+            "faithCoarsePolygonHasExactly44ChangedWaterPixels": true,
+            "supplied44PixelListMatchesCurrentCompiled": true,
+            "all44ArePureBlueOriginalSea": true,
+            "gold200HardGuardUnchanged": true,
+            "actualConnectedStupa6560Unchanged": true,
+            "originalBeam7572Unchanged": true,
+            "allStrongTreeGoldUnchanged": true,
+            "all85FloorPixelsUnchangedAndOpaque": true,
+            "otherFourFragmentArtifactsExactlyUnchanged": true
+          },
+          "historicalForegroundMaterials": [
+            {
+              "id": "faith-stupa",
+              "coarsePolygonNativePixels": 5997,
+              "RGBAChanged": 44
+            },
+            {
+              "id": "observation-roof",
+              "coarsePolygonNativePixels": 5833,
+              "RGBAChanged": 0
+            },
+            {
+              "id": "observation-table",
+              "coarsePolygonNativePixels": 7629,
+              "RGBAChanged": 0
+            },
+            {
+              "id": "concentration-tree",
+              "coarsePolygonNativePixels": 41355,
+              "RGBAChanged": 0
+            }
+          ],
+          "faithCoarseForegroundSea": {
+            "pixels": 44,
+            "beforeRGBMinimum": [
+              0,
+              62,
+              127
+            ],
+            "beforeRGBMaximum": [
+              8,
+              98,
+              186
+            ],
+            "maxBeforeRedToBlueRatio": 0.055944055944055944,
+            "pixelsListSHA256": "17bb55c1836fb9952f7e5489d86af5df02de9a3eabdab76318bdc265f9ab4f0e"
+          },
+          "goldHardGuard": {
+            "nativeRectInclusive": [
+              316,
+              319,
+              325,
+              338
+            ],
+            "pixels": 200,
+            "RGBAChanged": 0
+          },
+          "connectedStupa": {
+            "pixels": 6560,
+            "RGBAChanged": 0
+          },
+          "beam": {
+            "pixels": 7572,
+            "RGBAChanged": 0
+          },
+          "strongTreeGoldRGBAChanged": 0,
+          "all85FloorPixelsUnchangedAndOpaque": true,
+          "otherFourFragmentArtifacts": [
+            {
+              "id": "mindfulness",
+              "PNGBytesUnchanged": true,
+              "nativeRGBAChanged": 0
+            },
+            {
+              "id": "energy",
+              "PNGBytesUnchanged": true,
+              "nativeRGBAChanged": 0
+            },
+            {
+              "id": "concentration",
+              "PNGBytesUnchanged": true,
+              "nativeRGBAChanged": 0
+            },
+            {
+              "id": "wisdom",
+              "PNGBytesUnchanged": true,
+              "nativeRGBAChanged": 0
+            }
+          ]
+        }
+      }
+    }
+  },
+  "scenery": {
+    "count": 50,
+    "ids": [
+      "fjord-sandsea",
+      "sandsea-effort",
+      "effort-bamboo",
+      "bamboo-wisdom",
+      "coast-fjord-north",
+      "coast-fjord-south",
+      "coast-sandsea-north",
+      "coast-sandsea-south",
+      "coast-effort-north",
+      "coast-effort-south",
+      "coast-bamboo-north",
+      "coast-bamboo-south",
+      "coast-wisdom-north",
+      "coast-wisdom-south",
+      "coast-join-fjord-sandsea-north",
+      "coast-join-fjord-sandsea-south",
+      "coast-join-sandsea-effort-north",
+      "coast-join-sandsea-effort-south",
+      "coast-join-effort-bamboo-north",
+      "coast-join-effort-bamboo-south",
+      "coast-join-bamboo-wisdom-north",
+      "coast-join-bamboo-wisdom-south",
+      "peninsula-harbor-mindfulness",
+      "peninsula-mindfulness-ethics",
+      "peninsula-ethics-concentration",
+      "peninsula-concentration-wisdom",
+      "wisdom-peninsula",
+      "wisdom-wp-complete-frontage-junction",
+      "wisdom-wp-left-complete-shore",
+      "fjord-peninsula",
+      "peninsula-head-harbor",
+      "peninsula-head-mindfulness",
+      "peninsula-head-ethics",
+      "peninsula-head-concentration",
+      "peninsula-head-wisdom",
+      "fjord-sea-mouth",
+      "sandsea-effort-natural-west-bank",
+      "effort-bridge-cap",
+      "fjord-peninsula-upper-coast",
+      "fjord-mouth-west-coast",
+      "effort-timber-short-span",
+      "northern-peak-mindfulness",
+      "northern-peak-effort",
+      "northern-peak-effort-west-junction",
+      "northern-peak-calm-four",
+      "northern-peak-calm-west-junction",
+      "northern-peak-calm-east-junction",
+      "northern-peak-discrimination",
+      "northern-peak-discrimination-west-junction",
+      "northern-peak-discrimination-east-junction"
+    ],
+    "northernBackdropCount": 9,
+    "coordinates": "Logical atlas positions are display frames, not native-image resolution or new walking support.",
+    "sourceAndOwnershipManifest": "artwork-manifest.json",
+    "northernPeakParts": [
+      {
+        "id": "northern-peak-mindfulness",
+        "group": "mindfulness",
+        "supplement": false,
+        "rawSource": "northern-mindfulness-complete.png",
+        "frame": [
+          2800,
+          -100,
+          1800,
+          1200
+        ],
+        "crop": null,
+        "waterGlints": false,
+        "nestedCorrections": [
+          {
+            "id": "northern-mindfulness-complete-dock",
+            "rawSource": "northern-mindfulness-dock-correction.png",
+            "targetNativeRect": [
+              540,
+              290,
+              300,
+              200
+            ],
+            "coordinateSpace": "parent prepared/cropped native canvas"
+          },
+          {
+            "id": "northern-mindfulness-complete-apex",
+            "rawSource": "northern-mindfulness-apex-correction.png",
+            "targetNativeRect": [
+              533,
+              0,
+              360,
+              240
+            ],
+            "coordinateSpace": "parent prepared/cropped native canvas"
+          }
+        ]
+      },
+      {
+        "id": "northern-peak-effort",
+        "group": "effort",
+        "supplement": false,
+        "rawSource": "northern-effort-complete.png",
+        "frame": [
+          5600,
+          20,
+          900,
+          460.546875
+        ],
+        "crop": [
+          0,
+          0,
+          1536,
+          786
+        ],
+        "waterGlints": false,
+        "nestedCorrections": []
+      },
+      {
+        "id": "northern-peak-effort-west-junction",
+        "group": "effort",
+        "supplement": true,
+        "rawSource": "northern-peak-effort-west-junction.png",
+        "frame": [
+          5499.8046875,
+          140.1171875,
+          360.3515625,
+          240.234375
+        ],
+        "crop": null,
+        "waterGlints": false,
+        "nestedCorrections": []
+      },
+      {
+        "id": "northern-peak-calm-four",
+        "group": "calm-four",
+        "supplement": false,
+        "rawSource": "northern-calm-four-complete.png",
+        "frame": [
+          7700,
+          10,
+          1101,
+          430.078125
+        ],
+        "crop": [
+          0,
+          0,
+          1536,
+          600
+        ],
+        "waterGlints": false,
+        "nestedCorrections": []
+      },
+      {
+        "id": "northern-peak-calm-west-junction",
+        "group": "calm-four",
+        "supplement": true,
+        "rawSource": "northern-peak-calm-west-junction.png",
+        "frame": [
+          7580,
+          150,
+          360,
+          240
+        ],
+        "crop": null,
+        "waterGlints": false,
+        "nestedCorrections": []
+      },
+      {
+        "id": "northern-peak-calm-east-junction",
+        "group": "calm-four",
+        "supplement": true,
+        "rawSource": "northern-peak-calm-east-junction.png",
+        "frame": [
+          8640,
+          160,
+          360,
+          240
+        ],
+        "crop": null,
+        "waterGlints": false,
+        "nestedCorrections": []
+      },
+      {
+        "id": "northern-peak-discrimination",
+        "group": "discrimination",
+        "supplement": false,
+        "rawSource": "northern-discrimination-complete.png",
+        "frame": [
+          10150,
+          20,
+          1002,
+          668
+        ],
+        "crop": null,
+        "waterGlints": false,
+        "nestedCorrections": []
+      },
+      {
+        "id": "northern-peak-discrimination-west-junction",
+        "group": "discrimination",
+        "supplement": true,
+        "rawSource": "northern-discrimination-west-junction.png",
+        "frame": [
+          10040,
+          140,
+          420,
+          280
+        ],
+        "crop": null,
+        "waterGlints": false,
+        "nestedCorrections": []
+      },
+      {
+        "id": "northern-peak-discrimination-east-junction",
+        "group": "discrimination",
+        "supplement": true,
+        "rawSource": "northern-discrimination-east-junction.png",
+        "frame": [
+          10900,
+          140,
+          480,
+          320
+        ],
+        "crop": null,
+        "waterGlints": false,
+        "nestedCorrections": []
+      }
+    ],
+    "completePeakGroups": [
+      "mindfulness",
+      "effort",
+      "calm-four",
+      "discrimination"
+    ],
+    "ownerRelativeSea": {
+      "parts": [
+        "northern-peak-mindfulness",
+        "northern-peak-effort",
+        "northern-peak-effort-west-junction",
+        "northern-peak-calm-four",
+        "northern-peak-calm-west-junction",
+        "northern-peak-calm-east-junction",
+        "northern-peak-discrimination-west-junction",
+        "northern-peak-discrimination-east-junction"
+      ],
+      "helper": "game25D/earth-roads/owner-sea-edges.js",
+      "selection": "Reviewed native safe-sea polygons connected to the bottom edge; whole-land guards take priority. Includes foam and dark water without colour-key cuts.",
+      "alpha": "min(existing alpha,255*smoothstep(distance to actual owned contour / 88 logical))",
+      "scope": "Offline alpha only; not new road support or a runtime renderer."
+    },
+    "northernBackgroundReviewedOwnership": [
+      {
+        "id": "northern-join-4",
+        "frame": [
+          9200,
+          -110,
+          640,
+          640
+        ],
+        "snowEdgeJoin": {
+          "widthLogical": 56,
+          "shadeAware": true,
+          "protectionRimLogical": 12,
+          "polylinesNative": [
+            [
+              [
+                0,
+                80
+              ],
+              [
+                270,
+                80
+              ],
+              [
+                370,
+                130
+              ],
+              [
+                390,
+                210
+              ],
+              [
+                390,
+                295
+              ],
+              [
+                340,
+                325
+              ],
+              [
+                250,
+                345
+              ],
+              [
+                235,
+                380
+              ],
+              [
+                235,
+                490
+              ],
+              [
+                240,
+                580
+              ],
+              [
+                160,
+                600
+              ],
+              [
+                95,
+                630
+              ],
+              [
+                90,
+                655
+              ],
+              [
+                0,
+                675
+              ]
+            ]
+          ],
+          "safeSnowPolygonsNative": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                520,
+                0
+              ],
+              [
+                520,
+                670
+              ],
+              [
+                390,
+                690
+              ],
+              [
+                0,
+                690
+              ]
+            ]
+          ],
+          "protectedNativeRects": [
+            [
+              260,
+              350,
+              660,
+              490
+            ],
+            [
+              235,
+              620,
+              430,
+              705
+            ],
+            [
+              0,
+              676,
+              390,
+              850
+            ],
+            [
+              490,
+              140,
+              650,
+              220
+            ]
+          ]
+        },
+        "retiredNativeObjects": [
+          {
+            "id": "left-frame-cropped-rock-pebble-and-shrub-group-return-complete-underlay",
+            "nativeContour": [
+              [
+                0,
+                80
+              ],
+              [
+                270,
+                80
+              ],
+              [
+                370,
+                130
+              ],
+              [
+                390,
+                210
+              ],
+              [
+                390,
+                295
+              ],
+              [
+                340,
+                325
+              ],
+              [
+                250,
+                345
+              ],
+              [
+                235,
+                380
+              ],
+              [
+                235,
+                490
+              ],
+              [
+                240,
+                580
+              ],
+              [
+                160,
+                600
+              ],
+              [
+                95,
+                630
+              ],
+              [
+                90,
+                655
+              ],
+              [
+                0,
+                675
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "effortPeninsulaBridge": {
+      "id": "effort-timber-short-span",
+      "role": "One complete uniformly detailed wood bridge, replacing the former short-span source and old cap/head deck ownership. The legacy identifier does not describe the new complete painting size.",
+      "rawSource": "game25D/earth-roads/assets/effort-timber-short-span.png",
+      "rawSHA256": "aaefe582dcff47f7a2ca88ca40ed473e0ce7d3c93870c5d0e27fc3f6b9d95a81",
+      "rawNative": [
+        887,
+        1774
+      ],
+      "preparedNative": [
+        887,
+        1774
+      ],
+      "frame": [
+        5640,
+        3320,
+        600,
+        1200
+      ],
+      "nativePixelsPerLogical": [
+        1.4783333333333333,
+        1.4783333333333333
+      ],
+      "aspectDeviationPercent": 0,
+      "ownedContourWorld": [
+        [
+          5708,
+          3446.25
+        ],
+        [
+          6200,
+          3446.25
+        ],
+        [
+          6239,
+          3500
+        ],
+        [
+          6239,
+          4280
+        ],
+        [
+          6170,
+          4295
+        ],
+        [
+          6090,
+          4320
+        ],
+        [
+          6040,
+          4360
+        ],
+        [
+          6010,
+          4390
+        ],
+        [
+          6005,
+          4428
+        ],
+        [
+          5800,
+          4428
+        ],
+        [
+          5795,
+          4390
+        ],
+        [
+          5760,
+          4360
+        ],
+        [
+          5690,
+          4330
+        ],
+        [
+          5641,
+          4310
+        ],
+        [
+          5641,
+          3500
+        ]
+      ],
+      "oldSourceOwnershipRetired": [
+        {
+          "id": "effort-bridge-cap",
+          "rawSourceUnchangedFromSource8": true,
+          "retiredContoursWorld": [
+            [
+              [
+                5708,
+                3450
+              ],
+              [
+                6200,
+                3450
+              ],
+              [
+                6200,
+                3500
+              ],
+              [
+                6155,
+                3550
+              ],
+              [
+                6120,
+                3600
+              ],
+              [
+                6090,
+                3650
+              ],
+              [
+                6080,
+                3800
+              ],
+              [
+                5800,
+                3800
+              ],
+              [
+                5790,
+                3720
+              ],
+              [
+                5800,
+                3650
+              ],
+              [
+                5815,
+                3600
+              ],
+              [
+                5790,
+                3550
+              ],
+              [
+                5740,
+                3500
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "peninsula-head-ethics",
+          "rawSourceUnchangedFromSource8": true,
+          "retiredContoursWorld": [
+            [
+              [
+                5815,
+                3798
+              ],
+              [
+                6025,
+                3798
+              ],
+              [
+                6040,
+                3900
+              ],
+              [
+                6030,
+                4020
+              ],
+              [
+                6025,
+                4150
+              ],
+              [
+                6020,
+                4280
+              ],
+              [
+                6010,
+                4375
+              ],
+              [
+                6005,
+                4423
+              ],
+              [
+                5800,
+                4423
+              ],
+              [
+                5795,
+                4375
+              ],
+              [
+                5785,
+                4280
+              ],
+              [
+                5780,
+                4150
+              ],
+              [
+                5790,
+                4020
+              ],
+              [
+                5795,
+                3900
+              ]
+            ]
+          ]
+        }
+      ],
+      "sourcePNGResizedOrResampled": false
+    },
+    "fjordPeninsulaOriginalContextRetirement": {
+      "id": "fjord-peninsula",
+      "sharedRetiredOriginalContextIds": [
+        "far-quay-east-lantern-base",
+        "far-quay-open-rail-0"
+      ],
+      "ownershipRule": "Original object holes are generated from shared structuralEarthRecords; the two retired IDs no longer cut disconnected context fragments back into this complete coast painting.",
+      "sourcePNGAndSceneryDescriptorUnchanged": true,
+      "nativeReadback": {
+        "id": "scenery/fjord-peninsula",
+        "native": [
+          816,
+          1927
+        ],
+        "currentFile": "/workspace/sutrazen-map/game25D/earth-roads/prepared/scenery-fjord-peninsula.8283823e633f3b32.png",
+        "currentPNG_SHA256": "8283823e633f3b328fab479381da6383838900b6c47d427238785f3def228f7c",
+        "currentRGBA_SHA256": "3d5f33902f39c4a8a131b328a4d1121739b1aafae43ab787b49fdac2d326813e",
+        "referenceFile": "/workspace/artifacts/sutrazen-world-earth-roads/fjord-farport-fragment-source11/final-source11/after-FP-prepared.png",
+        "referencePNG_SHA256": "207fadb34d3905541bb7c1fc4d5562ad489e4395d63a2409099840bf3bcb2d2f",
+        "referenceRGBA_SHA256": "3d5f33902f39c4a8a131b328a4d1121739b1aafae43ab787b49fdac2d326813e",
+        "oldSource10Reference": "/workspace/artifacts/sutrazen-world-earth-roads/fjord-farport-fragment-source11/final-source11/before-FP-prepared.png",
+        "oldReferenceRGBA_SHA256": "c5741910bb6312c72cb071f1e2be38e023daa5b25dedfdae82a2b02ee20f4289",
+        "counts": {
+          "changedRGBAPixels": 409,
+          "alphaChangedPixels": 409,
+          "changedOutsideExactTwoRecords3nativeGuard": 0,
+          "otherProtectedSelectedPixelsChanged": 0
+        },
+        "checks": {
+          "oldNativeRGBABindsSource10": true,
+          "currentEqualsFrozenCandidateEveryRGBA": true,
+          "allChangedInsideTwoNativeRecords3PixelGuard": true,
+          "otherSelectedRestorationPixelsUnchanged": true,
+          "matchesFrozenChangeCounts": true
+        }
+      }
+    }
+  },
+  "wisdomBridges": {
+    "source": "game25D/wisdom/assets/wisdom-wood-bridges-source.png",
+    "registrationCount": 9,
+    "method": "Exact original affine registration and two linear-mask alpha ramps are prepared once into the regional PNG; no runtime affine multi-mask remains."
+  },
+  "waterGlints": {
+    "owner": "Enabled scenery paintings own their sparse glints; later land covers earlier glints. Nine new northern mountain/shore parts disable this layer to avoid blue snow shadows; original sea shimmer remains separate.",
+    "preparation": "Full maximum animated rectangle inside fully opaque large connected blue-water component, prepared offline into metadata.",
+    "runtime": "Original CSS opacity/transform style; viewport/modal/hidden/reduced-motion pause, none in overview, no renderer or animation loop.",
+    "metadata": {
+      "paintings": 50,
+      "points": 263,
+      "visibility": "Metadata count only; actual Source 9 point visibility remains separate rendered QA."
+    }
+  },
+  "preparedArtwork": {
+    "files": 67,
+    "format": "RGBA preparation at declared source-native or explicitly registered/cropped dimensions; PNG compression stage is IDAT-only lossless compression.",
+    "manifest": "prepared-art-manifest.json",
+    "builder": "scripts/build-game25d-prepared-art.mjs",
+    "sourceAndOutputRoles": "source-materials.json",
+    "sourceSnapshotSHA256": "c500b4479ea0c8f157e8c2ec06c133017ba8579f9c15b76aef24fbf9d83cf5d0",
+    "inputFiles": 647,
+    "nativePixels": 96034225,
+    "encodedBytes": 181830978,
+    "manifestSHA256": "9891848725b111a001fd18c09dec784afc84182575b10e1dad69008121f31e7f"
+  },
+  "verification": "Source11 source/metadata/native F+FP proof only. 3 render JS files changed; motion/navigation/store/G dependency byte identity may rebind historical touch evidence within that scope, not a whole-source snapshot. Actual Source11 visual/browser and release gates remain separate. Source10 N proof remains exact, including 3 foreground guards and 44 coarse-Faith-polygon pure-blue sea changes.",
+  "phase": "candidate-11-static",
+  "sourceSnapshotSHA256": "c500b4479ea0c8f157e8c2ec06c133017ba8579f9c15b76aef24fbf9d83cf5d0",
+  "authoringArtwork": {
+    "files": 69,
+    "encodedBytes": 186173468,
+    "strictUnchangedSourceTriads": 69,
+    "newGenerationSourceIsNotDerivative": true,
+    "lastRawReplacementWasSource9": [
+      "effort-timber-short-span"
+    ],
+    "refreshedFromSource10": []
+  },
+  "staticEvidence": {
+    "packet": "static-evidence-packet.json",
+    "result": "static-docs-ready-browser-validation-separate",
+    "reports": 14,
+    "sourceStable": true,
+    "browserFunctionalityAndPublicationClaimed": false,
+    "checks": 18
+  },
+  "systematicRestorationReview": {
+    "path": "/workspace/artifacts/sutrazen-world-earth-roads/restoration-final-review/coverage.json",
+    "sha256": "c7b6106733e08e589c0a0659b9530117c07b408ed50af64e3a145a08a8a90e9c",
+    "reviewedPhase": "Source10 data605cc058130501a808f15876a6ad7e53505c7bee0a3ac1539586e7616b58804a",
+    "totalSelectedRecordEntries": 265,
+    "counts": {
+      "wisdom": 55,
+      "bamboo": 20,
+      "effort": 52,
+      "sandsea": 15,
+      "fjord": 64,
+      "peninsula": 59
+    },
+    "uniqueObjectsClaimed": false,
+    "confirmedAdditionalMeaningfulDefects": [],
+    "knownDefectsNotDuplicated": [
+      {
+        "region": "fjord",
+        "ids": [
+          "far-quay-east-lantern-base",
+          "far-quay-open-rail-0"
+        ],
+        "scope": "Known gray disk/pillar fragments on far port soil; already assigned coastal_ownership for bounded Source11 repair. Confirmed in native fresh/prepared crops25/58; no duplicate app fix."
+      }
+    ],
+    "scope": "Historical Source10 native-art inspection of 265 selected entries; the known two F entries are retired by Source11, leaving 263 active non-N selected entries. This is not game/browser or unique-object coverage.",
+    "activeNonNorthernSelectedEntryCountAfterRepair": 263
+  },
+  "source11Delta": {
+    "changedInputFiles": [
+      "game25D/earth-roads/layout.js",
+      "game25D/earth-roads/material.js",
+      "game25D/earth-roads/paint.js"
+    ],
+    "rawAuthoringChanged": [],
+    "preparedChanged": [
+      "regions/fjord",
+      "scenery/fjord-peninsula"
+    ],
+    "unchangedPreparedPNGAndRGBACount": 65,
+    "unchangedOtherBuildInputCount": 644,
+    "encodedPreparedBytesDelta": 116,
+    "nativePixelsDelta": 0,
+    "newFjordNativeReferences": [
+      {
+        "id": "regions/fjord",
+        "native": [
+          1671,
+          941
+        ],
+        "currentFile": "/workspace/sutrazen-map/game25D/earth-roads/prepared/regions-fjord.960525854c11dbc7.png",
+        "currentPNG_SHA256": "960525854c11dbc71dfc89abcead845ff5b03c16a40e80b7addc23d759456bf0",
+        "currentRGBA_SHA256": "3ccd0e9ece552b7857eb19cad0bb2e4573c07264ce61f9e87aa051d92b456331",
+        "referenceFile": "/workspace/artifacts/sutrazen-world-earth-roads/fjord-farport-fragment-source11/final-source11/after-fjord-prepared.png",
+        "referencePNG_SHA256": "63b6dad2812b7d15df4e95b6fddffcff3f4e2492e97921cf9cd00822dd7ccc6e",
+        "referenceRGBA_SHA256": "3ccd0e9ece552b7857eb19cad0bb2e4573c07264ce61f9e87aa051d92b456331",
+        "oldSource10Reference": "/workspace/artifacts/sutrazen-world-earth-roads/fjord-farport-fragment-source11/final-source11/before-fjord-prepared.png",
+        "oldReferenceRGBA_SHA256": "f236416683960266562106a2904e63e94e6bcd47a6dab32571aaa7ed63ee5788",
+        "counts": {
+          "changedRGBAPixels": 454,
+          "alphaChangedPixels": 0,
+          "changedOutsideExactTwoRecords3nativeGuard": 0,
+          "otherProtectedSelectedPixelsChanged": 0
+        },
+        "checks": {
+          "oldNativeRGBABindsSource10": true,
+          "currentEqualsFrozenCandidateEveryRGBA": true,
+          "allChangedInsideTwoNativeRecords3PixelGuard": true,
+          "otherSelectedRestorationPixelsUnchanged": true,
+          "matchesFrozenChangeCounts": true
+        }
+      },
+      {
+        "id": "scenery/fjord-peninsula",
+        "native": [
+          816,
+          1927
+        ],
+        "currentFile": "/workspace/sutrazen-map/game25D/earth-roads/prepared/scenery-fjord-peninsula.8283823e633f3b32.png",
+        "currentPNG_SHA256": "8283823e633f3b328fab479381da6383838900b6c47d427238785f3def228f7c",
+        "currentRGBA_SHA256": "3d5f33902f39c4a8a131b328a4d1121739b1aafae43ab787b49fdac2d326813e",
+        "referenceFile": "/workspace/artifacts/sutrazen-world-earth-roads/fjord-farport-fragment-source11/final-source11/after-FP-prepared.png",
+        "referencePNG_SHA256": "207fadb34d3905541bb7c1fc4d5562ad489e4395d63a2409099840bf3bcb2d2f",
+        "referenceRGBA_SHA256": "3d5f33902f39c4a8a131b328a4d1121739b1aafae43ab787b49fdac2d326813e",
+        "oldSource10Reference": "/workspace/artifacts/sutrazen-world-earth-roads/fjord-farport-fragment-source11/final-source11/before-FP-prepared.png",
+        "oldReferenceRGBA_SHA256": "c5741910bb6312c72cb071f1e2be38e023daa5b25dedfdae82a2b02ee20f4289",
+        "counts": {
+          "changedRGBAPixels": 409,
+          "alphaChangedPixels": 409,
+          "changedOutsideExactTwoRecords3nativeGuard": 0,
+          "otherProtectedSelectedPixelsChanged": 0
+        },
+        "checks": {
+          "oldNativeRGBABindsSource10": true,
+          "currentEqualsFrozenCandidateEveryRGBA": true,
+          "allChangedInsideTwoNativeRecords3PixelGuard": true,
+          "otherSelectedRestorationPixelsUnchanged": true,
+          "matchesFrozenChangeCounts": true
+        }
+      }
+    ],
+    "unchangedRegionalDescriptorsExceptRetiredIdField": [
+      {
+        "id": "wisdom",
+        "allowedNewField": null,
+        "comparison": {
+          "exact": true,
+          "equivalent": true,
+          "numericTolerance": 1e-09,
+          "numericDifferences": []
+        }
+      },
+      {
+        "id": "bamboo",
+        "allowedNewField": null,
+        "comparison": {
+          "exact": true,
+          "equivalent": true,
+          "numericTolerance": 1e-09,
+          "numericDifferences": []
+        }
+      },
+      {
+        "id": "effort",
+        "allowedNewField": null,
+        "comparison": {
+          "exact": true,
+          "equivalent": true,
+          "numericTolerance": 1e-09,
+          "numericDifferences": []
+        }
+      },
+      {
+        "id": "sandsea",
+        "allowedNewField": null,
+        "comparison": {
+          "exact": true,
+          "equivalent": true,
+          "numericTolerance": 1e-09,
+          "numericDifferences": []
+        }
+      },
+      {
+        "id": "fjord",
+        "allowedNewField": "retiredOriginalContextIds",
+        "comparison": {
+          "exact": true,
+          "equivalent": true,
+          "numericTolerance": 1e-09,
+          "numericDifferences": []
+        }
+      },
+      {
+        "id": "peninsula",
+        "allowedNewField": null,
+        "comparison": {
+          "exact": true,
+          "equivalent": true,
+          "numericTolerance": 1e-09,
+          "numericDifferences": []
+        }
+      },
+      {
+        "id": "northsea",
+        "allowedNewField": null,
+        "comparison": {
+          "exact": true,
+          "equivalent": true,
+          "numericTolerance": 1e-09,
+          "numericDifferences": []
+        }
+      }
+    ],
+    "Source10TouchDependencyRebind": {
+      "scope": "Dependency-level byte identity only. Source10 touch evidence is not relabeled as Source11 whole-source snapshot or new pointer replay. Shared rendering changes require separate Source11 actual visual acceptance.",
+      "changedRenderInputs": [
+        "game25D/earth-roads/layout.js",
+        "game25D/earth-roads/material.js",
+        "game25D/earth-roads/paint.js"
+      ],
+      "allOther644BuildInputsExactlyUnchanged": true,
+      "motionNavigationGeometryInputs": [
+        {
+          "path": "game25D/arrival-facing.js",
+          "source10SHA256": "56ae975e22dade23288718c7abd21184bd2c3950e9cbb3799c3fb3bc4f4e2c6b",
+          "source11SHA256": "56ae975e22dade23288718c7abd21184bd2c3950e9cbb3799c3fb3bc4f4e2c6b",
+          "identical": true
+        },
+        {
+          "path": "game25D/bamboo/routes.js",
+          "source10SHA256": "1608d041321ce4e8350407d5574fe85101aa86ded80f0e4514e1651bf50404d1",
+          "source11SHA256": "1608d041321ce4e8350407d5574fe85101aa86ded80f0e4514e1651bf50404d1",
+          "identical": true
+        },
+        {
+          "path": "game25D/bamboo/terrain.js",
+          "source10SHA256": "de0da6e0a752f54885f806910478f5d436661c9d5653b1eca6cda36bf1f05083",
+          "source11SHA256": "de0da6e0a752f54885f806910478f5d436661c9d5653b1eca6cda36bf1f05083",
+          "identical": true
+        },
+        {
+          "path": "game25D/continuous/navigation.js",
+          "source10SHA256": "5721ddebe1010f44cb8b0ee4963592d98d569b41e9b09ed3dc7130a30ec0eebc",
+          "source11SHA256": "5721ddebe1010f44cb8b0ee4963592d98d569b41e9b09ed3dc7130a30ec0eebc",
+          "identical": true
+        },
+        {
+          "path": "game25D/continuous/terrain.js",
+          "source10SHA256": "2f8d22d6aa5846cf62093c0d95d02dead57f2ad8cc56ab28ea79f0f22a6e9aeb",
+          "source11SHA256": "2f8d22d6aa5846cf62093c0d95d02dead57f2ad8cc56ab28ea79f0f22a6e9aeb",
+          "identical": true
+        },
+        {
+          "path": "game25D/effort/routes.js",
+          "source10SHA256": "f875cb6d9436ebd720c5a56c1e1509fe0d3f0b0e3a13ab4167439995bc30bca4",
+          "source11SHA256": "f875cb6d9436ebd720c5a56c1e1509fe0d3f0b0e3a13ab4167439995bc30bca4",
+          "identical": true
+        },
+        {
+          "path": "game25D/effort/terrain.js",
+          "source10SHA256": "94c63a2ef9ae59af261de80136a61355257a3f7df87e5c7209717e77d52ffe3f",
+          "source11SHA256": "94c63a2ef9ae59af261de80136a61355257a3f7df87e5c7209717e77d52ffe3f",
+          "identical": true
+        },
+        {
+          "path": "game25D/fjord/routes.js",
+          "source10SHA256": "354e1cc295481a8b8cc41474fa8870e702e13c108d9c07ccc085d6ca3e548436",
+          "source11SHA256": "354e1cc295481a8b8cc41474fa8870e702e13c108d9c07ccc085d6ca3e548436",
+          "identical": true
+        },
+        {
+          "path": "game25D/fjord/sailing-terrain.js",
+          "source10SHA256": "288d0d317fb417c27405a12bd90f932304b42bf96934e2deb46ef336624779b4",
+          "source11SHA256": "288d0d317fb417c27405a12bd90f932304b42bf96934e2deb46ef336624779b4",
+          "identical": true
+        },
+        {
+          "path": "game25D/fjord/terrain.js",
+          "source10SHA256": "af7a31ef4c79ad07a8ff6769ed4aae6a2e6493cdf9ed3e5c47722e66d80a8f35",
+          "source11SHA256": "af7a31ef4c79ad07a8ff6769ed4aae6a2e6493cdf9ed3e5c47722e66d80a8f35",
+          "identical": true
+        },
+        {
+          "path": "game25D/fjord/travel.js",
+          "source10SHA256": "9caf1f72e00684cc13749fabd3109a521668a94ad11880bd19da5ed504acbe79",
+          "source11SHA256": "9caf1f72e00684cc13749fabd3109a521668a94ad11880bd19da5ed504acbe79",
+          "identical": true
+        },
+        {
+          "path": "game25D/northsea/navigation.js",
+          "source10SHA256": "76eaa6fb6a6f0bc9dd9f6a956d607693a01ba624f12ce0df193d461c9aefbc25",
+          "source11SHA256": "76eaa6fb6a6f0bc9dd9f6a956d607693a01ba624f12ce0df193d461c9aefbc25",
+          "identical": true
+        },
+        {
+          "path": "game25D/northsea/routes.js",
+          "source10SHA256": "903433d81027b5981db9a602c765d36880771709b4e6d398dd2e26c07bd510e7",
+          "source11SHA256": "903433d81027b5981db9a602c765d36880771709b4e6d398dd2e26c07bd510e7",
+          "identical": true
+        },
+        {
+          "path": "game25D/northsea/terrain.js",
+          "source10SHA256": "86a1e379aa2715e3e5629caa9f9abcd3fe85b5522c343d381b7022b725e6c2dc",
+          "source11SHA256": "86a1e379aa2715e3e5629caa9f9abcd3fe85b5522c343d381b7022b725e6c2dc",
+          "identical": true
+        },
+        {
+          "path": "game25D/northsea/traveller.js",
+          "source10SHA256": "e8edf9db9703a4e25efa665c72870fd6a6af9ad3b327c02ff50328ae1df79db9",
+          "source11SHA256": "e8edf9db9703a4e25efa665c72870fd6a6af9ad3b327c02ff50328ae1df79db9",
+          "identical": true
+        },
+        {
+          "path": "game25D/painted-traveller.js",
+          "source10SHA256": "af91d9f9eb40acc2b13cba770679fd623d3a5c3cfb7ca25de66c081f141d0cee",
+          "source11SHA256": "af91d9f9eb40acc2b13cba770679fd623d3a5c3cfb7ca25de66c081f141d0cee",
+          "identical": true
+        },
+        {
+          "path": "game25D/peninsula/routes.js",
+          "source10SHA256": "243d4c3dcb5ebd63b142d4cef284e14e71e4e52490b1065f7d625b1638adefc3",
+          "source11SHA256": "243d4c3dcb5ebd63b142d4cef284e14e71e4e52490b1065f7d625b1638adefc3",
+          "identical": true
+        },
+        {
+          "path": "game25D/peninsula/terrain.js",
+          "source10SHA256": "8fe59552a91ed025d867b85a1ba8f96ca9ec651c7152654d89cbe5e68ccc55bf",
+          "source11SHA256": "8fe59552a91ed025d867b85a1ba8f96ca9ec651c7152654d89cbe5e68ccc55bf",
+          "identical": true
+        },
+        {
+          "path": "game25D/region-controls-layout.js",
+          "source10SHA256": "68884c7de9d186fb4146ab50fcc39d74da2aa16c6bbdff19fb9e24da76331cbf",
+          "source11SHA256": "68884c7de9d186fb4146ab50fcc39d74da2aa16c6bbdff19fb9e24da76331cbf",
+          "identical": true
+        },
+        {
+          "path": "game25D/region-fast-travel.js",
+          "source10SHA256": "82d5b1e8864cc57e214cfe22105c55dc1c359e6fd21b8f7f34de465b8480d2b6",
+          "source11SHA256": "82d5b1e8864cc57e214cfe22105c55dc1c359e6fd21b8f7f34de465b8480d2b6",
+          "identical": true
+        },
+        {
+          "path": "game25D/sandsea/routes.js",
+          "source10SHA256": "c107b93464dadfc4a959e55a04231a4bb1d4f9091f4b4fed0fd88966451cff2a",
+          "source11SHA256": "c107b93464dadfc4a959e55a04231a4bb1d4f9091f4b4fed0fd88966451cff2a",
+          "identical": true
+        },
+        {
+          "path": "game25D/sandsea/terrain.js",
+          "source10SHA256": "d936800e9b74f180c89a569d37e431f26f985754d8ddab9220448649984a02f9",
+          "source11SHA256": "d936800e9b74f180c89a569d37e431f26f985754d8ddab9220448649984a02f9",
+          "identical": true
+        },
+        {
+          "path": "game25D/terrain-path.js",
+          "source10SHA256": "0553041ac279c57e031f89332bdee33c81d7a8bacef19c200d1f6b406697b39e",
+          "source11SHA256": "0553041ac279c57e031f89332bdee33c81d7a8bacef19c200d1f6b406697b39e",
+          "identical": true
+        },
+        {
+          "path": "game25D/wisdom/navigation.js",
+          "source10SHA256": "67ebbc04a697ab86775f22c99f43e18245ed94a0ef5cb0f7089de4b1531bb9bc",
+          "source11SHA256": "67ebbc04a697ab86775f22c99f43e18245ed94a0ef5cb0f7089de4b1531bb9bc",
+          "identical": true
+        },
+        {
+          "path": "game25D/wisdom/routes.js",
+          "source10SHA256": "4957d94d7072f4a7604694c1bc4697ce88994ad3e83d61094bf16cee7c9e699f",
+          "source11SHA256": "4957d94d7072f4a7604694c1bc4697ce88994ad3e83d61094bf16cee7c9e699f",
+          "identical": true
+        },
+        {
+          "path": "game25D/wisdom/terrain.js",
+          "source10SHA256": "0e2a5a6341426298f87d96aa46e49a5cf79f7e6beb8a4ca134a5488d3aebbbe9",
+          "source11SHA256": "0e2a5a6341426298f87d96aa46e49a5cf79f7e6beb8a4ca134a5488d3aebbbe9",
+          "identical": true
+        },
+        {
+          "path": "game25D/world/terrain.js",
+          "source10SHA256": "48470ad051a65eec8aa358b64a6bb82cc9e07d8f2ca71800fd9df92681989490",
+          "source11SHA256": "48470ad051a65eec8aa358b64a6bb82cc9e07d8f2ca71800fd9df92681989490",
+          "identical": true
+        }
+      ],
+      "allListedMotionDependenciesExactlyUnchanged": true,
+      "originalStoryStoreAndGByteGuard": "protected-source-audit.json; baseline original files remain strict",
+      "actualSource11TouchReplayClaimed": false
+    }
+  }
+}

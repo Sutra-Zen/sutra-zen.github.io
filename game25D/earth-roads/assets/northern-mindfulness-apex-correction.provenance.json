@@ -1,0 +1,36 @@
+{
+  "id": "northern-mindfulness-complete-apex-v2",
+  "generatedOriginal": "/workspace/generated_images/exec-bdcc4dad-c518-4187-9162-8933c4511b3a.png",
+  "rawSource": "/workspace/artifacts/sutrazen-world-earth-roads/northern-contour-review/mindfulness-apex-correction-v2/source.png",
+  "native": [
+    1536,
+    1024
+  ],
+  "rawSHA256": "07872d900cd69002a8030c1517f40438f6878181d4bcf8c60988fc196a36e9ca",
+  "originalSHA256": "07872d900cd69002a8030c1517f40438f6878181d4bcf8c60988fc196a36e9ca",
+  "copiedUnchanged": true,
+  "exactToolPrompt": "/workspace/artifacts/sutrazen-world-earth-roads/northern-contour-review/mindfulness-apex-correction-v2/exact-tool-prompt.txt",
+  "exactToolPromptSHA256": "a14ccb8f57077bafa3807d299603ccff8921efcac5a84d8ab437a03dc290acb8",
+  "promptTerminalLF": false,
+  "reference": "/workspace/artifacts/sutrazen-world-earth-roads/northern-contour-review/mindfulness-apex-correction-v2/reference-native-360x240.png",
+  "targetNativeRect": [
+    533,
+    0,
+    360,
+    240
+  ],
+  "masterNative": [
+    1536,
+    1024
+  ],
+  "masterFrame": [
+    2800,
+    -100,
+    1800,
+    1200
+  ],
+  "waterEdgeNative": 0,
+  "actualHelperReport": "/workspace/artifacts/sutrazen-world-earth-roads/northern-contour-review/mindfulness-apex-correction-v2/actual-helper-report.json",
+  "combinedMaster": "/workspace/artifacts/sutrazen-world-earth-roads/northern-contour-review/mindfulness-apex-correction-v2/combined-master.png",
+  "note": "Actual native-corrections.js with current postless dock first, then cap. Large opaque cap rectangle; final whole mountain owner supplied by parent. No source rewriting; all master y>=220 unchanged."
+}

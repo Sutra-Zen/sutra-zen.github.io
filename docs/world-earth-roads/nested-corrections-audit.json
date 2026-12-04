@@ -1,0 +1,109 @@
+{
+  "phase": "candidate-11-static",
+  "scope": "Nested artist source/provenance registration and frozen prepared-parent metadata only; no actual object/shore visual acceptance.",
+  "declaredNestedAuthoringUses": 2,
+  "flatCompositorSupportedDepth": 1,
+  "compiledRowsAdded": 0,
+  "preparedParents": [
+    "scenery/northern-peak-mindfulness"
+  ],
+  "rows": [
+    {
+      "preparedParent": "scenery/northern-peak-mindfulness",
+      "order": 0,
+      "declaredCorrectionId": "northern-mindfulness-complete-dock",
+      "authoringId": "northern-peak-mindfulness-correction-0",
+      "source": "game25D/earth-roads/assets/northern-mindfulness-dock-correction.png",
+      "sourceSHA256": "e3a0f00663e9d0a7993f939ef9972223af014d64da9bd61b5c218d4eb91adde9",
+      "sourceNative": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGB",
+        "bitDepth": 8,
+        "colorType": 2
+      },
+      "targetNativeRect": [
+        540,
+        290,
+        300,
+        200
+      ],
+      "ownerCoordinateSpace": "parent prepared/cropped native canvas",
+      "ownerComparison": {
+        "exact": true,
+        "equivalent": true,
+        "numericTolerance": 1e-9,
+        "numericDifferences": []
+      },
+      "opaqueWaterComparison": {
+        "exact": true,
+        "equivalent": true,
+        "numericTolerance": 1e-9,
+        "numericDifferences": []
+      },
+      "checks": {
+        "preparedParent": true,
+        "authoringSourceRecorded": true,
+        "id": true,
+        "source": true,
+        "sourceNative": true,
+        "targetNativeRect": true,
+        "targetCoordinateSpace": true,
+        "ownedContour": true,
+        "opaqueWaterPolygons": true,
+        "sourceOriginalPNGRewritten": true,
+        "preparedMasterRGBComposited": true
+      }
+    },
+    {
+      "preparedParent": "scenery/northern-peak-mindfulness",
+      "order": 1,
+      "declaredCorrectionId": "northern-mindfulness-complete-apex",
+      "authoringId": "northern-peak-mindfulness-correction-1",
+      "source": "game25D/earth-roads/assets/northern-mindfulness-apex-correction.png",
+      "sourceSHA256": "07872d900cd69002a8030c1517f40438f6878181d4bcf8c60988fc196a36e9ca",
+      "sourceNative": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGB",
+        "bitDepth": 8,
+        "colorType": 2
+      },
+      "targetNativeRect": [
+        533,
+        0,
+        360,
+        240
+      ],
+      "ownerCoordinateSpace": "parent prepared/cropped native canvas",
+      "ownerComparison": {
+        "exact": true,
+        "equivalent": true,
+        "numericTolerance": 1e-9,
+        "numericDifferences": []
+      },
+      "opaqueWaterComparison": {
+        "exact": true,
+        "equivalent": true,
+        "numericTolerance": 1e-9,
+        "numericDifferences": []
+      },
+      "checks": {
+        "preparedParent": true,
+        "authoringSourceRecorded": true,
+        "id": true,
+        "source": true,
+        "sourceNative": true,
+        "targetNativeRect": true,
+        "targetCoordinateSpace": true,
+        "ownedContour": true,
+        "opaqueWaterPolygons": true,
+        "sourceOriginalPNGRewritten": true,
+        "preparedMasterRGBComposited": true
+      }
+    }
+  ],
+  "declarationIssues": [],
+  "issues": [],
+  "result": "nested-source-and-prepared-parent-composition-metadata-pass-visual-separate"
+}
