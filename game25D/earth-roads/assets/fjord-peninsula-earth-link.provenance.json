@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-03T23:13:59.267355+00:00",
+  "project": "SutraZen",
+  "generator": "OpenAI image_gen.imagegen",
+  "file": "game25D/earth-roads/assets/fjord-peninsula-earth-link.png",
+  "source": {
+    "path": "/workspace/sutrazen-map/game25D/earth-roads/assets/fjord-peninsula-earth-link.png",
+    "sha256": "3cad6063866ffee545dd082ce4485a4cc35cecd0d8e221b3c5ae16d0486b8e8b",
+    "native_size": [
+      816,
+      1927
+    ],
+    "mode": "RGB",
+    "bytes": 2792611
+  },
+  "original_generated_png": "/workspace/generated_images/exec-983ea47e-bedb-41d9-be9a-923cb57132e5.png",
+  "transparent_background": false,
+  "prompt_file": "game25D/earth-roads/assets/fjord-peninsula-earth-link.prompt.txt",
+  "references": [
+    {
+      "path": "/workspace/artifacts/sutrazen-world-earth-roads/fjord-peninsula-context.png",
+      "sha256": "8d69d4b68cd6f0aab93ae617f654bb95bef4de595d3b706a95ce47879c19a95f",
+      "native_size": [
+        1100,
+        2600
+      ],
+      "mode": "RGB",
+      "bytes": 4977409
+    },
+    {
+      "path": "/workspace/generated_images/exec-5e7db496-7554-4de3-9529-9592831ff1bf.png",
+      "sha256": "94291bc444414550f9e2635eb909418ac7ad4bfa75815210d2e42eaa302ac9d0",
+      "native_size": [
+        816,
+        1927
+      ],
+      "mode": "RGB",
+      "bytes": 3068924
+    },
+    {
+      "path": "/workspace/generated_images/exec-3d5ed6c5-6ad3-4bbe-b7bc-eeaa8e08b53f.png",
+      "sha256": "5baf08fb2ed3b0dcf0b9849d7634e02a2ebd675bd74f521b81b046b8ba9f932e",
+      "native_size": [
+        816,
+        1927
+      ],
+      "mode": "RGB",
+      "bytes": 2872802
+    },
+    {
+      "path": "/workspace/generated_images/exec-4906684a-fb16-4606-9051-171412c1210c.png",
+      "sha256": "5e3b2abf4460ea35a53a68f8049800dbc822794d0c22982e29f3d5dd25045005",
+      "native_size": [
+        816,
+        1927
+      ],
+      "mode": "RGB",
+      "bytes": 2802316
+    }
+  ],
+  "generation_sequence": [
+    {
+      "input": "/workspace/artifacts/sutrazen-world-earth-roads/fjord-peninsula-context.png",
+      "output": "/workspace/generated_images/exec-5e7db496-7554-4de3-9529-9592831ff1bf.png",
+      "prompt_file": "/workspace/artifacts/sutrazen-world-earth-roads/fjord-peninsula-earth-link-initial.prompt.txt"
+    },
+    {
+      "input": "/workspace/generated_images/exec-5e7db496-7554-4de3-9529-9592831ff1bf.png",
+      "output": "/workspace/generated_images/exec-3d5ed6c5-6ad3-4bbe-b7bc-eeaa8e08b53f.png",
+      "prompt_file": "/workspace/artifacts/sutrazen-world-earth-roads/fjord-peninsula-earth-link-widen.prompt.txt"
+    },
+    {
+      "input": "/workspace/generated_images/exec-3d5ed6c5-6ad3-4bbe-b7bc-eeaa8e08b53f.png",
+      "output": "/workspace/generated_images/exec-4906684a-fb16-4606-9051-171412c1210c.png",
+      "prompt_file": "/workspace/artifacts/sutrazen-world-earth-roads/fjord-peninsula-earth-link-final-widen.prompt.txt"
+    },
+    {
+      "input": "/workspace/generated_images/exec-4906684a-fb16-4606-9051-171412c1210c.png",
+      "output": "/workspace/generated_images/exec-983ea47e-bedb-41d9-be9a-923cb57132e5.png",
+      "prompt_file": "/workspace/sutrazen-map/game25D/earth-roads/assets/fjord-peninsula-earth-link.prompt.txt"
+    }
+  ],
+  "processing": "Exact untouched native imagegen PNG copied byte-for-byte; no RGB editing, resizing, cropping or upscaling. Earlier original candidates remain in generated_images.",
+  "native_size": [
+    816,
+    1927
+  ],
+  "contentFrame": {
+    "left": 0,
+    "top": 0,
+    "width": 816,
+    "height": 1927
+  },
+  "displayFrame": {
+    "left": 0,
+    "top": 2000,
+    "width": 1100,
+    "height": 2600
+  },
+  "routeAtlas": [
+    [
+      360,
+      2193.75
+    ],
+    [
+      160,
+      2193.75
+    ],
+    [
+      160,
+      4080
+    ],
+    [
+      865,
+      4080
+    ]
+  ],
+  "routeFrameRelative": [
+    [
+      360,
+      193.75
+    ],
+    [
+      160,
+      193.75
+    ],
+    [
+      160,
+      2080
+    ],
+    [
+      865,
+      2080
+    ]
+  ],
+  "nominalPhysicalRoadWidthLogical": 86.4,
+  "nominalProjectedHorizontalRoadDepthLogical": 61,
+  "scope": "Full registered western fjord-to-peninsula U causeway painted as one coherent grass, coastal rock, flowers, earth and water scene. Golden compacted-earth road replaces tiled stone. Original upper harbor, lighthouse, trees and lower-right harbor gate retained in matching scene positions.",
+  "visual_review": "Inspected native image after four generations: continuous U path, natural rock banks and small sandy beaches, opaque upright trees and rocks, sharp full-depth detail, no kerbs, no obvious tile pattern, no inverted/ghost vegetation. Both endpoint roads remain open. Local widening passes increased vertical clear soil, especially the upper/lower right approach shoulders.",
+  "runtime_note": "Root owns ordinary IMG integration and narrow alpha; full source opaque. No runtime, geometry, docs or commits changed by asset subagent.",
+  "resolution_claim": "Native816x1927 about1.57MP; not4K.",
+  "road_alignment_review": {
+    "registered_vertical_native_center": 118.69090909090909,
+    "registered_vertical_native_physical_limits": [
+      86.64436363636364,
+      150.73745454545454
+    ],
+    "conservative_hue_soil_runs_at_native_rows": {
+      "180": [
+        62,
+        175
+      ],
+      "200": [
+        63,
+        170
+      ],
+      "240": [
+        66,
+        175
+      ],
+      "300": [
+        66,
+        185
+      ],
+      "380": [
+        60,
+        163
+      ],
+      "1370": [
+        60,
+        165
+      ],
+      "1400": [
+        64,
+        178
+      ],
+      "1450": [
+        55,
+        166
+      ],
+      "1500": [
+        65,
+        177
+      ]
+    },
+    "interpretation": "Read-only warm-soil hue samples support wide clear soil through the previously tight upper/lower approach corners; fixed physical center and width lie within the visible lane. Root still owns final source-to-atlas alpha and collision validation."
+  }
+}

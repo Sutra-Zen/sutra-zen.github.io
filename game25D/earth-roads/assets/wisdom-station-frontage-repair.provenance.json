@@ -1,0 +1,323 @@
+{
+  "date_utc": "2026-12-04T00:41:38.385594+00:00",
+  "project": "SutraZen",
+  "generator": "OpenAI image_gen.imagegen",
+  "file": "/workspace/artifacts/sutrazen-world-earth-roads/legal-road-art/wisdom-station-frontage-repair.png",
+  "source": {
+    "path": "/workspace/artifacts/sutrazen-world-earth-roads/legal-road-art/wisdom-station-frontage-repair.png",
+    "sha256": "d41a87333796d9f2928b397cbe15d8b31d109142b46bea36cf2cb977742bea37",
+    "native_size": [
+      1964,
+      801
+    ],
+    "mode": "RGB",
+    "bytes": 3519264
+  },
+  "original_generated_png": "/workspace/generated_images/exec-d1b7a741-f992-4381-8196-4c04cb4be183.png",
+  "prompt_file": "/workspace/artifacts/sutrazen-world-earth-roads/legal-road-art/wisdom-station-frontage-repair.prompt.txt",
+  "references": [
+    {
+      "path": "/workspace/sutrazen-map/game25D/earth-roads/assets/wisdom-earth-roads.png",
+      "sha256": "e018a9886aa827ccbebe846e4cafa84dd1da8f0eee8f99bc76320f66938bf247",
+      "native_size": [
+        1964,
+        801
+      ],
+      "mode": "RGB",
+      "bytes": 3575872
+    }
+  ],
+  "transparent_background": false,
+  "native_size": [
+    1964,
+    801
+  ],
+  "originalSourceRect": [
+    0,
+    0,
+    1964,
+    801
+  ],
+  "native_to_original_mapping": {
+    "x": "generatedX/generatedWidth*1964",
+    "y": "generatedY/generatedHeight*801",
+    "note": "Native generated size equals original1964×801 so mapping is identity. Full source untouched; root will prepare only the four original authoritative frontage polygons plus a small verge."
+  },
+  "repair_polygons_original_native": [
+    [
+      [
+        1090,
+        635
+      ],
+      [
+        1160,
+        648
+      ],
+      [
+        1160,
+        697
+      ],
+      [
+        1090,
+        684
+      ]
+    ],
+    [
+      [
+        1160,
+        648
+      ],
+      [
+        1260,
+        657
+      ],
+      [
+        1260,
+        705
+      ],
+      [
+        1160,
+        697
+      ]
+    ],
+    [
+      [
+        1260,
+        657
+      ],
+      [
+        1365,
+        653
+      ],
+      [
+        1365,
+        698
+      ],
+      [
+        1260,
+        705
+      ]
+    ],
+    [
+      [
+        1365,
+        653
+      ],
+      [
+        1445,
+        632
+      ],
+      [
+        1445,
+        676
+      ],
+      [
+        1365,
+        698
+      ]
+    ]
+  ],
+  "scope": "Local station public frontage repair only. Grass/flower/boulder material inside the four selected ground-road floor polygons becomes clear warm yellow natural compacted earth at the actual station stair foot; original structures and exterior foliage remain in the source composition. Root owns exact polygon masking and original architecture restoration.",
+  "processing": "Exact untouched native imagegen PNG copied byte-for-byte; no RGB editing, cropping, resizing or upscaling. Read-only RGB inspection only.",
+  "foot_review": {
+    "flagged_foot_original_native": [
+      1312.5,
+      678.25
+    ],
+    "mapped_generated_native": [
+      1312,
+      678
+    ],
+    "generated_rgb": [
+      251,
+      199,
+      90
+    ],
+    "neighborhood_native_radius": 10,
+    "neighborhood_pixels": 441,
+    "warm_yellow_soil_pixels": 441,
+    "warm_yellow_soil_fraction": 1.0,
+    "channel_min": [
+      240,
+      163,
+      53
+    ],
+    "channel_max": [
+      255,
+      224,
+      123
+    ],
+    "samples": [
+      {
+        "original_native": [
+          1312.5,
+          678.25
+        ],
+        "generated_native": [
+          1312,
+          678
+        ],
+        "reference_rgb": [
+          91,
+          90,
+          41
+        ],
+        "generated_rgb": [
+          251,
+          199,
+          90
+        ]
+      },
+      {
+        "original_native": [
+          1290,
+          680
+        ],
+        "generated_native": [
+          1290,
+          680
+        ],
+        "reference_rgb": [
+          127,
+          134,
+          154
+        ],
+        "generated_rgb": [
+          247,
+          182,
+          63
+        ]
+      },
+      {
+        "original_native": [
+          1335,
+          680
+        ],
+        "generated_native": [
+          1335,
+          680
+        ],
+        "reference_rgb": [
+          220,
+          165,
+          80
+        ],
+        "generated_rgb": [
+          250,
+          191,
+          78
+        ]
+      },
+      {
+        "original_native": [
+          1380,
+          672
+        ],
+        "generated_native": [
+          1380,
+          672
+        ],
+        "reference_rgb": [
+          151,
+          159,
+          26
+        ],
+        "generated_rgb": [
+          253,
+          208,
+          98
+        ]
+      },
+      {
+        "original_native": [
+          1410,
+          657
+        ],
+        "generated_native": [
+          1410,
+          657
+        ],
+        "reference_rgb": [
+          255,
+          213,
+          162
+        ],
+        "generated_rgb": [
+          253,
+          204,
+          93
+        ]
+      },
+      {
+        "original_native": [
+          1280,
+          692
+        ],
+        "generated_native": [
+          1280,
+          692
+        ],
+        "reference_rgb": [
+          58,
+          57,
+          9
+        ],
+        "generated_rgb": [
+          253,
+          203,
+          96
+        ]
+      },
+      {
+        "original_native": [
+          1350,
+          685
+        ],
+        "generated_native": [
+          1350,
+          685
+        ],
+        "reference_rgb": [
+          202,
+          141,
+          73
+        ],
+        "generated_rgb": [
+          254,
+          191,
+          81
+        ]
+      },
+      {
+        "original_native": [
+          1420,
+          665
+        ],
+        "generated_native": [
+          1420,
+          665
+        ],
+        "reference_rgb": [
+          252,
+          227,
+          95
+        ],
+        "generated_rgb": [
+          255,
+          213,
+          101
+        ]
+      }
+    ],
+    "interpretation": "Flagged foot and its21×21native neighborhood are golden earth rather than green flowers. Nearby former obstructing rocks/plants inside the frontage also screen as warm soil."
+  },
+  "visual_review": {
+    "performed": true,
+    "method": "Viewed full native output and original source; read flagged foot/neighborhood pixels using normalized mapping",
+    "result": "Station frontage now has continuous clear golden earth extending naturally to the original real stone stair foot. No tiles/kerbs, flowers or boulders at the flagged foot. True steps, pillars, roofs and coastline remain in the same framing. No new route, building, person or text; sharp source brushwork and sunlight retained.",
+    "limitation": "Imagegen source is not a byte-identical local patch outside the repair band; root must limit integration to authoritative polygons and restore protected structural pixels."
+  },
+  "runtime_changed": false,
+  "written_to_game25D": false,
+  "resolution_claim": "Native1964×801 PNG about1.57MP, no4K claim."
+}

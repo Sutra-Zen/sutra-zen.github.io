@@ -1,10 +1,11 @@
-import {startRegionScene} from '../region-scene.js?v=continuous-world-1';
+import {earthRoadSource} from '../earth-roads/material.js?v=world-earth-roads-1';
+import {startRegionScene} from '../region-scene.js?v=world-earth-roads-1';
 import {regionPortals,resolveRegionArrival,resolveRegionAutoDestination,rememberRegionVisit,REGION_WORLD_URL} from '../regions.js?v=continuous-world-1';
 import {NORTHSEA_LANDMARKS,selectNorthseaEntry} from './routes.js?v=northern-sea-row-2';
 import {NORTHSEA_SCENE,createNorthseaTerrain} from './terrain.js?v=northern-sea-row-2';
 import {createNorthseaNavigation} from './navigation.js?v=northern-sea-row-2';
 import {createNorthseaTraveller,prepareNorthseaBoat} from './traveller.js?v=continuous-world-1';
-import {mountNorthseaChart} from './chart-art.js?v=northern-sea-row-2';
+import {mountNorthseaChart} from './chart-art.js?v=world-earth-roads-1';
 import {migrateNorthseaPosition} from './position-migration.js?v=northern-sea-row-2';
 import {NORTHSEA_CHART,NORTHSEA_PEAK_COLUMNS} from './layout.js?v=northern-sea-row-2';
 import {NORTHSEA_OCCLUDERS,occluderClipPath} from './occlusion.js?v=northern-sea-row-2';
@@ -19,7 +20,7 @@ const config={
  occluders:NORTHSEA_OCCLUDERS,occluderClipPath,
  assetNativeSize:{width:NORTHSEA_CHART.sourceArtworkWidth,height:NORTHSEA_CHART.sourceArtworkHeight},
  prepareArtwork:context=>mountNorthseaChart({...context,scene:NORTHSEA_SCENE}),
- artURL:new URL('./assets/northsea-region.png',import.meta.url).href,worldURL:REGION_WORLD_URL,
+ artURL:earthRoadSource('northsea'),worldURL:REGION_WORLD_URL,
  questPrompt:'海上乘船較快；靠碼頭登岸，再循寬路走近。',explorePrompt:'五島隔海相望；可從北岸碼頭走到念峰營火。',
  portals:({terrain})=>regionPortals('northsea',terrain),
  resolveArrival:ctx=>resolveRegionArrival('northsea',ctx),

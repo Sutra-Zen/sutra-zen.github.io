@@ -1,8 +1,9 @@
+import {preparedEarthSource} from '../earth-roads/paint.js?v=world-earth-roads-1';
 import {MIRROR_LAYOUT, MIRROR_CLEAR_CONTOURS, mirrorGroupById} from './mirror-layout.js?v=half-mirrors-1';
 import {SANDSEA_OCCLUDERS} from './occlusion.js?v=half-mirrors-1';
 
 const ORIGINAL_URL = new URL('./assets/sand-sea-region.png', import.meta.url).href;
-const CLEAR_URL = new URL('./assets/mirror-clear-ground.png', import.meta.url).href;
+const CLEAR_URL = new URL('../earth-roads/assets/sandsea-earth-roads.png', import.meta.url).href;
 const NATIVE = Object.freeze({width:1672, height:941});
 const path = p => 'M' + p.map(v => v.join(' ')).join('L') + 'Z';
 const svgURL = content => 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(
@@ -30,9 +31,10 @@ const bounds = contours => {
 /** Patch a local Sand Sea painting in both the world and its overview. The
  * ordinary occluder pipeline draws the corresponding transformed foreground;
  * this module needs no RAF, actor callback, renderer or private depth system. */
-export async function mountSandseaMirrors({worldHost, overviewHost, scene} = {}) {
+export async function mountSandseaMirrors({worldHost, overviewHost, scene,clearGround=true} = {}) {
   if (!worldHost || !scene || !Number.isFinite(scene.sourceScale)) throw new TypeError('Sand Sea painting host and scene are required.');
   const doc = worldHost.ownerDocument, roots = [], copies = [], S = scene.sourceScale;
+  const CLEAR_URL=(await preparedEarthSource(doc,'sandsea')).url;
   const images = await Promise.all([ORIGINAL_URL, CLEAR_URL].map(async src => {
     const image = new Image(); image.src = src; await image.decode();
     if (image.naturalWidth !== NATIVE.width || image.naturalHeight !== NATIVE.height) throw new Error('Sand Sea mirror artwork dimensions do not match the native painting.');
@@ -46,7 +48,7 @@ export async function mountSandseaMirrors({worldHost, overviewHost, scene} = {})
     const clear = doc.createElement('div'); clear.className = 'sandsea-mirror-clean-ground';
     Object.assign(clear.style, {position:'absolute', inset:'0', backgroundImage:'url("'+CLEAR_URL+'")', backgroundSize:'100% 100%', backgroundRepeat:'no-repeat',
       maskImage:'url("'+cleanMask+'")', webkitMaskImage:'url("'+cleanMask+'")', maskSize:'100% 100%', webkitMaskSize:'100% 100%', maskRepeat:'no-repeat', webkitMaskRepeat:'no-repeat'});
-    root.append(clear);
+    if(clearGround)root.append(clear);
     for (const g of MIRROR_LAYOUT) {
       const node = doc.createElement('div'), width = scene.width * g.scale, height = scene.height * g.scale;
       const x = S * (g.targetAnchor.x - g.sourceAnchor.x * g.scale), y = S * (g.targetAnchor.y - g.sourceAnchor.y * g.scale);

@@ -1,0 +1,88 @@
+{
+  "date_utc": "2026-12-03T23:17:23.711079+00:00",
+  "project": "SutraZen",
+  "generator": "OpenAI image_gen.imagegen",
+  "revision": "v1",
+  "file": "game25D/earth-roads/assets/coast-effort-south.png",
+  "source": {
+    "path": "/workspace/sutrazen-map/game25D/earth-roads/assets/coast-effort-south.png",
+    "sha256": "f14062ce863bd1909414746ec09bc0c8dd825021cc65c0e72b05f48249267e38",
+    "native_size": [
+      1875,
+      839
+    ],
+    "mode": "RGB",
+    "bytes": 2193728
+  },
+  "original_generated_png": "/workspace/generated_images/exec-895360fd-b706-42c2-b9d8-88140bb01cda.png",
+  "transparent_background": false,
+  "prompt_file": "coast-effort-south.prompt.txt",
+  "prompt_sha256": "fe87f84d89735abcfbb21390c400771310e92b66b604cfe5e91629c7e6ce8124",
+  "references": [
+    {
+      "path": "/workspace/artifacts/sutrazen-world-earth-roads/coast-effort-south-context.png",
+      "sha256": "bea7dec9b8a50dbb8a6973b0df67f8b514d20aba65094eda6f066d57313ea702",
+      "native_size": [
+        2289,
+        500
+      ],
+      "mode": "RGB",
+      "bytes": 1938252
+    },
+    {
+      "path": "/workspace/sutrazen-map/game25D/earth-roads/assets/effort-earth-roads.png",
+      "sha256": "34cc62571fb84f1ff796f97ebcc12663e3d57d7ddd2663eda66f5fab959059be",
+      "native_size": [
+        1670,
+        941
+      ],
+      "mode": "RGB",
+      "bytes": 3572402
+    },
+    {
+      "path": "/workspace/sutrazen-map/game25D/continuous/assets/bamboo-wisdom-earth-road-v1.png",
+      "sha256": "7525cbb4fd2b9cb7f1c7529fbca047ff76554452842ebbd9d48952120af83614",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 3817998
+    }
+  ],
+  "display_frame": {
+    "space": "world atlas logical pixels",
+    "left": 4758,
+    "top": 3341,
+    "width": 2289,
+    "height": 500
+  },
+  "source_content_frame": {
+    "left": 0,
+    "top": 155,
+    "width": 1875,
+    "height": 489,
+    "detection": "Read-only RGB scan for the continuous painted panorama between opaque white letterbox bars; boundary antialiasing may span one pixel.",
+    "note": "The complete native PNG is retained untouched. Runtime framing/alpha should omit the white letterbox."
+  },
+  "recommended_mapping": {
+    "width_scale": 1.2208,
+    "uniform_scale": true,
+    "vertical_anchor": "top",
+    "frame_content_aspect_equal": false,
+    "extra_height_at_width_scale": 96.97120000000007,
+    "note": "Preserve native art proportions. For NORTH align painted content bottom to display-frame bottom; for SOUTH align painted content top to display-frame top. When heights differ, excess extends seaward. These are integration recommendations, not a claim of exact original pixel correspondence."
+  },
+  "processing": "Exact untouched native imagegen PNG copied byte-for-byte. No RGB editing, cropping, resizing, resampling or upscaling. Only read-only pixel analysis and metadata were performed.",
+  "scope": "Directional coast repainted with upright rocks and foliage, coherent foam/shore banks, fully painted forest/field margins replacing lawn tiles and transparent vegetation; retained adjoining scene landmarks and structural bridge materials. Warm ochre compacted earth for ground glimpses; no small road kerbs.",
+  "visual_review": {
+    "performed": true,
+    "method": "Inspected generated native PNG; compared original source context and native generated artwork.",
+    "result": "Correct sea/land direction, upper-left light, upright rocks/plants, crisp fully opaque internal art, no lawn-tile carpet, ghost vegetation, blur, new NPCs or text.",
+    "alignment_observation": "Top approach and structural abutments preserved. Bottom bridge deck about141 native pixels times width scale1.2208 equals172world, close to original approximately170world. Uniform width scale/top anchor required; extra content height extends south over sea. Source-level image QA only; runtime crossing and coast joins still need root integration checks.",
+    "limitation": "No claim of pixel-identical landmarks, exact collision alignment or runtime seam acceptance. Runtime composite, road crossing and ordinary-image 4px alpha are owned by root integration."
+  },
+  "notes": [],
+  "runtime_changed": false,
+  "resolution_claim": "Native 1875×839 PNG with a 1875×489 painted panorama; no4K claim and no upscaled replacement."
+}

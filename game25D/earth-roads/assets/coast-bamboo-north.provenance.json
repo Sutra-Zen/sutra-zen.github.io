@@ -1,0 +1,75 @@
+{
+  "date_utc": "2026-12-03T23:17:23.637291+00:00",
+  "project": "SutraZen",
+  "generator": "OpenAI image_gen.imagegen",
+  "revision": "v2",
+  "file": "game25D/earth-roads/assets/coast-bamboo-north.png",
+  "source": {
+    "path": "/workspace/sutrazen-map/game25D/earth-roads/assets/coast-bamboo-north.png",
+    "sha256": "8211d2d5c9ca6f75a97f1d25cfc8b44ddec29929f60ada434ebd2f57194338f6",
+    "native_size": [
+      2170,
+      725
+    ],
+    "mode": "RGB",
+    "bytes": 2711620
+  },
+  "original_generated_png": "/workspace/generated_images/exec-88bf163e-6de3-4004-ac25-94589bd8a508.png",
+  "transparent_background": false,
+  "prompt_file": "coast-bamboo-north.prompt.txt",
+  "prompt_sha256": "1b608997b699f7d07959ee2ac8eb09c05d16ebf202b940c519a596ac26fe2b3c",
+  "references": [
+    {
+      "path": "/workspace/artifacts/sutrazen-world-earth-roads/coast-bamboo-north-context.png",
+      "sha256": "a8386e1dee4e6fe74f3ad34c1c90e398eaf1c9d9f7723254fb6f3bafc3bb42c9",
+      "native_size": [
+        2290,
+        500
+      ],
+      "mode": "RGB",
+      "bytes": 1883455
+    }
+  ],
+  "display_frame": {
+    "space": "world atlas logical pixels",
+    "left": 7027,
+    "top": 2010,
+    "width": 2290,
+    "height": 500
+  },
+  "source_content_frame": {
+    "left": 0,
+    "top": 124,
+    "width": 2170,
+    "height": 476,
+    "detection": "Read-only RGB scan for the continuous painted panorama between opaque white letterbox bars; boundary antialiasing may span one pixel.",
+    "note": "The complete native PNG is retained untouched. Runtime framing/alpha should omit the white letterbox."
+  },
+  "recommended_mapping": {
+    "width_scale": 1.055299539170507,
+    "uniform_scale": true,
+    "vertical_anchor": "bottom",
+    "frame_content_aspect_equal": true,
+    "extra_height_at_width_scale": 2.322580645161281,
+    "note": "Preserve native art proportions. For NORTH align painted content bottom to display-frame bottom; for SOUTH align painted content top to display-frame top. When heights differ, excess extends seaward. These are integration recommendations, not a claim of exact original pixel correspondence."
+  },
+  "processing": "Exact untouched native imagegen PNG copied byte-for-byte. No RGB editing, cropping, resizing, resampling or upscaling. Only read-only pixel analysis and metadata were performed.",
+  "scope": "Directional coast repainted with upright rocks and foliage, coherent foam/shore banks, fully painted forest/field margins replacing lawn tiles and transparent vegetation; retained adjoining scene landmarks and structural bridge materials. Warm ochre compacted earth for ground glimpses; no small road kerbs.",
+  "visual_review": {
+    "performed": true,
+    "method": "Inspected generated native PNG; compared original source context and native generated artwork.",
+    "result": "Correct sea/land direction, upper-left light, upright rocks/plants, crisp fully opaque internal art, no lawn-tile carpet, ghost vegetation, blur, new NPCs or text.",
+    "alignment_observation": "After scale by width, cave opening at lower join remains about x430..700, versus original about x437..680. Arch and bamboo silhouettes now keep the original narrow strip proportions. Grounded rocks and northward water correct; added tiny warm soil clearings are forest floor, no route geometry changed.",
+    "limitation": "No claim of pixel-identical landmarks, exact collision alignment or runtime seam acceptance. Runtime composite, road crossing and ordinary-image 4px alpha are owned by root integration."
+  },
+  "notes": [
+    "One exact composition reference only; approved bamboo/earth-road styles inspected separately before generation."
+  ],
+  "runtime_changed": false,
+  "resolution_claim": "Native 2170×725 PNG with a 2170×476 painted panorama; no4K claim and no upscaled replacement.",
+  "previous_attempt": {
+    "original_generated_png": "/workspace/generated_images/exec-3de66264-50a5-4666-ad15-68ad464d8707.png",
+    "selected": false,
+    "reason": "Three references yielded a disproportionately tall painted content rectangle and shifted the cave/attached bamboo vertically. Final directional correction uses only the exact source context and near-original content aspect."
+  }
+}

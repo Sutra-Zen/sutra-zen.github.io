@@ -1,0 +1,366 @@
+{
+  "project": "SutraZen",
+  "date_utc": "2026-12-04T02:15:01.978142+00:00",
+  "generator": "OpenAI image_gen.imagegen",
+  "transparent_background": false,
+  "source": {
+    "path": "/workspace/artifacts/sutrazen-world-earth-roads/timber-span-finish/effort-timber-short-span-v2.png",
+    "bytes": 2086165,
+    "sha256": "b91c67920b3146ea183f7ef4b34f37007aa2700b832acb5a1248749b8c351728",
+    "native_size": [
+      1460,
+      1078
+    ]
+  },
+  "original_generated_png": "/workspace/generated_images/exec-83dadeeb-d65e-48e8-ae4e-575012935324.png",
+  "prompt_file": "effort-timber-short-span.prompt.txt",
+  "prompt_sha256": "03ba2378a65c85c123c5b5e2bfbac712bc371ba12fc9ee60d5373cc328071c3d",
+  "references": [
+    {
+      "path": "/workspace/artifacts/sutrazen-world-earth-roads/timber-span-finish/effort-timber-short-span.png",
+      "bytes": 2074145,
+      "sha256": "deac4606d6d33623381f12428f3cc91bc7eee758f91d0031fd05387f0a2e4450",
+      "native_size": [
+        1459,
+        1078
+      ]
+    },
+    {
+      "path": "/workspace/artifacts/sutrazen-world-earth-roads/timber-span-finish/timber-short-span-context.png",
+      "bytes": 241079,
+      "sha256": "83dcda6e08bb45e1d085ef77872d2efbddf4c03f4e4bcce52cd2f9bce678dac7",
+      "native_size": [
+        460,
+        340
+      ]
+    }
+  ],
+  "display_frame": {
+    "left": 5700,
+    "top": 3660,
+    "width": 460,
+    "height": 340
+  },
+  "source_content_frame": {
+    "left": 0,
+    "top": 0,
+    "width": 1460,
+    "height": 1078
+  },
+  "registration": {
+    "x": 0.3150684931506849,
+    "y": 0.31539888682745826,
+    "aspectErrorRelative": 0.0010486408001935121
+  },
+  "resolution_statement": "Untouched generated native1460×1078; no source upsampling or4K claim. Display frame is460×340 logical pixels.",
+  "checks": {
+    "originalRouteWoodSamples": {
+      "samples": 330,
+      "warmWoodSamples": 329,
+      "failed": [
+        {
+          "point": [
+            273.692,
+            178.462
+          ],
+          "rgb": [
+            39,
+            17,
+            6
+          ],
+          "wood": false
+        }
+      ],
+      "acceptedTimberOrDarkSeam": 330,
+      "darkSeamInterpretation": "The one strict warm-colour failure RGB39/17/6 lies on a dark timber nail/seam inside the continuous deck, not sea."
+    },
+    "opaqueCore": {
+      "pixels": 466200,
+      "alphaMin": 255,
+      "alphaMax": 255
+    },
+    "endProfile": [
+      {
+        "logicalY": 0,
+        "referenceEdges": [
+          166,
+          335
+        ],
+        "generatedEdges": [
+          167,
+          335
+        ],
+        "difference": [
+          1,
+          0
+        ]
+      },
+      {
+        "logicalY": 20,
+        "referenceEdges": [
+          164,
+          312
+        ],
+        "generatedEdges": [
+          164,
+          313
+        ],
+        "difference": [
+          0,
+          1
+        ]
+      },
+      {
+        "logicalY": 30,
+        "referenceEdges": [
+          163,
+          311
+        ],
+        "generatedEdges": [
+          163,
+          312
+        ],
+        "difference": [
+          0,
+          1
+        ]
+      },
+      {
+        "logicalY": 40,
+        "referenceEdges": [
+          162,
+          310
+        ],
+        "generatedEdges": [
+          162,
+          311
+        ],
+        "difference": [
+          0,
+          1
+        ]
+      },
+      {
+        "logicalY": 50,
+        "referenceEdges": [
+          161,
+          309
+        ],
+        "generatedEdges": [
+          162,
+          309
+        ],
+        "difference": [
+          1,
+          0
+        ]
+      },
+      {
+        "logicalY": 60,
+        "referenceEdges": [
+          160,
+          307
+        ],
+        "generatedEdges": [
+          161,
+          308
+        ],
+        "difference": [
+          1,
+          1
+        ]
+      },
+      {
+        "logicalY": 110,
+        "referenceEdges": [
+          155,
+          303
+        ],
+        "generatedEdges": [
+          156,
+          303
+        ],
+        "difference": [
+          1,
+          0
+        ]
+      },
+      {
+        "logicalY": 130,
+        "referenceEdges": [
+          153,
+          301
+        ],
+        "generatedEdges": [
+          154,
+          300
+        ],
+        "difference": [
+          1,
+          -1
+        ]
+      },
+      {
+        "logicalY": 140,
+        "referenceEdges": [
+          148,
+          296
+        ],
+        "generatedEdges": [
+          153,
+          299
+        ],
+        "difference": [
+          5,
+          3
+        ]
+      },
+      {
+        "logicalY": 150,
+        "referenceEdges": [
+          148,
+          295
+        ],
+        "generatedEdges": [
+          152,
+          298
+        ],
+        "difference": [
+          4,
+          3
+        ]
+      },
+      {
+        "logicalY": 160,
+        "referenceEdges": [
+          147,
+          295
+        ],
+        "generatedEdges": [
+          150,
+          297
+        ],
+        "difference": [
+          3,
+          2
+        ]
+      },
+      {
+        "logicalY": 230,
+        "referenceEdges": [
+          142,
+          291
+        ],
+        "generatedEdges": [
+          141,
+          288
+        ],
+        "difference": [
+          -1,
+          -3
+        ]
+      },
+      {
+        "logicalY": 250,
+        "referenceEdges": [
+          141,
+          290
+        ],
+        "generatedEdges": [
+          138,
+          286
+        ],
+        "difference": [
+          -3,
+          -4
+        ]
+      },
+      {
+        "logicalY": 260,
+        "referenceEdges": [
+          140,
+          289
+        ],
+        "generatedEdges": [
+          137,
+          285
+        ],
+        "difference": [
+          -3,
+          -4
+        ]
+      },
+      {
+        "logicalY": 270,
+        "referenceEdges": [
+          140,
+          288
+        ],
+        "generatedEdges": [
+          136,
+          284
+        ],
+        "difference": [
+          -4,
+          -4
+        ]
+      },
+      {
+        "logicalY": 280,
+        "referenceEdges": [
+          139,
+          288
+        ],
+        "generatedEdges": [
+          135,
+          283
+        ],
+        "difference": [
+          -4,
+          -5
+        ]
+      },
+      {
+        "logicalY": 320,
+        "referenceEdges": [
+          121,
+          302
+        ],
+        "generatedEdges": [
+          134,
+          301
+        ],
+        "difference": [
+          13,
+          -1
+        ]
+      },
+      {
+        "logicalY": 339,
+        "referenceEdges": [
+          136,
+          285
+        ],
+        "generatedEdges": [
+          135,
+          284
+        ],
+        "difference": [
+          -1,
+          -1
+        ]
+      }
+    ]
+  },
+  "known_limits": [
+    "Native diagnostic only; actual scene pixels after mount remain parent QA.",
+    "Unchanged outer-band composition is approximate artist registration, not exact old source pixels. Source PNG is untouched.",
+    "Minor generated end-profile differences are recorded honestly in edgeRows/template diagnostics; do not claim all anchors exact."
+  ],
+  "ownership_file": "/workspace/artifacts/sutrazen-world-earth-roads/timber-span-finish/effort-timber-short-span-v2.ownership.json",
+  "prompt_input_sha256": "03ba2378a65c85c123c5b5e2bfbac712bc371ba12fc9ee60d5373cc328071c3d",
+  "prompt_file_sha256": "03ba2378a65c85c123c5b5e2bfbac712bc371ba12fc9ee60d5373cc328071c3d",
+  "authored_prompt_archive": "/workspace/artifacts/sutrazen-world-earth-roads/timber-span-finish/effort-timber-short-span-v2.prompt.txt",
+  "authored_prompt_sha256": "9ef57d994aca6170001c2d645c26ab6d5b1ffdd9bdbf7f170a706acde34050aa",
+  "prompt_transmission_note": "Only one terminal LF differs from the preserved authored file; this shipped prompt is the exact recovered tool input, with identical wording."
+}

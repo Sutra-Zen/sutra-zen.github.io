@@ -1,0 +1,50 @@
+{
+  "project": "SutraZen",
+  "created_date": "2026-12-04",
+  "scope": "Wisdom Capital ground roads only; golden packed earth without low curb stones; preserve stairs, circular sacred courts, structures and water.",
+  "generator": "OpenAI image_gen.imagegen",
+  "revision": "v2",
+  "native_size": [
+    1964,
+    801
+  ],
+  "transparent_background": false,
+  "file": "wisdom-earth-roads.png",
+  "original_generated_png": "/workspace/generated_images/exec-761b4472-1f09-4224-b723-fe6f5c78c6a0.png",
+  "sha256": "e018a9886aa827ccbebe846e4cafa84dd1da8f0eee8f99bc76320f66938bf247",
+  "bytes": 3575872,
+  "prompt_file": "wisdom-earth-roads.prompt.txt",
+  "references": [
+    {
+      "file": "/workspace/artifacts/sutrazen-world-earth-roads/wisdom/wisdom-earth-roads-v1.png",
+      "sha256": "e7c560bdccb1dc67f50a7f783aeee08295e6cff2efc2568170ec56f7ab35d738"
+    },
+    {
+      "file": "game25D/continuous/assets/bamboo-wisdom-earth-road-v1.png",
+      "sha256": "7525cbb4fd2b9cb7f1c7529fbca047ff76554452842ebbd9d48952120af83614"
+    }
+  ],
+  "lineage": {
+    "original_city": "game25D/wisdom/assets/wisdom-capital-station-clear.png",
+    "original_city_sha256": "9bcce9a5e00e564f7d917a126f4180c5dc7358a591ab780397b9b1bb7c5867f2",
+    "first_generated_png": "/workspace/generated_images/exec-420a6250-0e3e-4f6c-ba37-3eeac352b942.png",
+    "first_candidate_archive": "/workspace/artifacts/sutrazen-world-earth-roads/wisdom/wisdom-earth-roads-v1.png",
+    "first_candidate_prompt": "/workspace/artifacts/sutrazen-world-earth-roads/wisdom/wisdom-earth-roads-v1.prompt.txt",
+    "reason_for_refinement": "First candidate retained faint paving-grid marks on the broad foreground and low single-row stone edges around the foreground garden. V2 removes these residuals while retaining original ceremonial masonry and stairs."
+  },
+  "processing": "Native output copied exactly; no RGB edits, resampling, cropping or upscaling. Runtime parent integration may mask only road/verge regions and must be recorded separately.",
+  "registration": {
+    "reference_dimensions": [
+      1964,
+      801
+    ],
+    "output_dimensions": [
+      1964,
+      801
+    ],
+    "aspect_ratio_preserved": true,
+    "visual_review": "Personally inspected original and both native generations. Camera and main landmarks visually retain their normalized positions; warm dirt reaches the front of monument stone ring and bottoms of city/station stairs. No observed global shift. This is not a claim of outside-road pixel identity.",
+    "warning": "Use only road/verge overlay over original painting to preserve authoritative landmark pixels, depth and collision. Existing actual stone stairs and ceremonial circle retain masonry."
+  },
+  "resolution_claim": "Native1964×801, approximately1.57megapixels; not4K and not upscaled."
+}

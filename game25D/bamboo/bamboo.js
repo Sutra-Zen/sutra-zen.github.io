@@ -1,4 +1,5 @@
-import {startRegionScene} from '../region-scene.js?v=continuous-world-1';
+import {earthRoadSource} from '../earth-roads/material.js?v=world-earth-roads-1';
+import {startRegionScene} from '../region-scene.js?v=world-earth-roads-1';
 import {regionPortals,resolveRegionArrival,resolveRegionAutoDestination,rememberRegionVisit,REGION_WORLD_URL} from '../regions.js?v=continuous-world-1';
 import {BAMBOO_LANDMARKS,selectBambooEntry} from './routes.js?v=peninsula-journey-1';
 import {BAMBOO_SCENE,createBambooTerrain} from './terrain.js?v=peninsula-journey-1';
@@ -10,7 +11,7 @@ startRegionScene({
  positionKey:'sutrazen.play.bamboo-position.v1',scene:BAMBOO_SCENE,landmarks:BAMBOO_LANDMARKS,
  selectEntry:selectBambooEntry,createTerrain:createBambooTerrain,
  occluders:BAMBOO_OCCLUDERS,occluderClipPath,
- artURL:new URL('./assets/bamboo-region-straight.png',import.meta.url).href,
+ artURL:earthRoadSource('bamboo'),
  worldURL:REGION_WORLD_URL,questPrompt:'沿著竹徑與溪岸前進。',explorePrompt:'沿著竹林小徑，探索雙溪、船塢與石窟。',
  portals:({terrain})=>regionPortals('bamboo',terrain),
  resolveArrival:ctx=>resolveRegionArrival('bamboo',ctx),

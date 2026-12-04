@@ -1,0 +1,458 @@
+{
+  "project": "SutraZen",
+  "date_utc": "2026-12-03T23:19:56.098913+00:00",
+  "generator": "OpenAI image_gen.imagegen",
+  "file": "peninsula-harbor-mindfulness-earth.png",
+  "source": {
+    "path": "/workspace/sutrazen-map/game25D/earth-roads/assets/peninsula-harbor-mindfulness-earth.png",
+    "sha256": "62a91c79d7aa8c9bcb02a34892cc535570da1927a167266b1bbbdcef55bbc9d4",
+    "native_size": [
+      2061,
+      763
+    ],
+    "mode": "RGB",
+    "bytes": 2974118
+  },
+  "original_generated_png": "/workspace/generated_images/exec-edd7d366-50e6-47b4-8f40-70c4703606ec.png",
+  "transparent_background": false,
+  "prompt_file": "peninsula-harbor-mindfulness-earth.prompt.txt",
+  "prompt_sha256": "42162c8077be31ce7c9b9e89967cc0cbb0b093bda29f453f3e0a449cc5843e20",
+  "references": [
+    {
+      "path": "/workspace/artifacts/sutrazen-world-earth-roads/peninsula-harbor-mindfulness-context.png",
+      "sha256": "ad8d95b98d36d0fd688c46a822ba255e5e981a9082001bfac95465870c4750e6",
+      "native_size": [
+        2431,
+        900
+      ],
+      "mode": "RGB",
+      "bytes": 3663690
+    },
+    {
+      "path": "/workspace/sutrazen-map/game25D/earth-roads/assets/peninsula-earth-roads.png",
+      "sha256": "3cf680bbec785239846ffec6998661e71714472e8b34e47f74923d6289b29750",
+      "native_size": [
+        1672,
+        941
+      ],
+      "mode": "RGB",
+      "bytes": 3703482
+    }
+  ],
+  "processing": "Exact untouched native generated PNG copied byte-for-byte. No RGB edits, crop, resize, upscaling, rotations or flips.",
+  "displayFrame": {
+    "left": 1176,
+    "top": 4062,
+    "width": 2431,
+    "height": 900
+  },
+  "contentBounds": {
+    "x": 0,
+    "y": 0,
+    "width": 2061,
+    "height": 763
+  },
+  "contentRect": {
+    "x": 0,
+    "y": 0,
+    "width": 2061,
+    "height": 763
+  },
+  "aspect": {
+    "native": 2.7011795543905635,
+    "display": 2.701111111111111,
+    "proportional_height_at_display_width": 899.9771955361475,
+    "comment": "Full-canvas painted content; no letterbox rows. Native/display ratio differs by less than0.003% rounding only."
+  },
+  "road_registration": {
+    "world_x_start": 1305.75,
+    "world_x_end": 3476.75,
+    "world_center_y": 4512.5,
+    "local_center_y": 450.5,
+    "minimum_clear_projected_height": 156,
+    "required_clear_world_y": [
+      4434.5,
+      4590.5
+    ],
+    "sampled_world_y": [
+      4437.5,
+      4512.5,
+      4587.5
+    ],
+    "shoulder_offset": 75,
+    "route_center_changed": false
+  },
+  "review": "Inspected original context, established peninsula warm-earth style reference, and full generated result. One continuous opaque detailed sea/coastal-terrain/earth-road painting; north sea above and south sea below, independently upright rocks and rooted trees under upper-left light. Repeated old coast tiles/flat rectangular paving replaced with coherent vegetation and warm earth. Full horizontal lane and both sampled shoulders remain clear with no north/south road displacement. Original endpoint bridge/harbor/plaza cutoffs stay in approximate source positions. No additional buildings or NPCs. No depth of field or ghost-grass fade.",
+  "sampling": {
+    "method": "Read-only RGB sampling across legal world x interval at center and world y±75; nine recorded points per lane, plus all horizontal native pixels screened for warm-earth color. Screening is a color heuristic; full generated artwork also visually inspected. Tiny bright soil/pebble highlights can fall outside the threshold without implying obstruction.",
+    "warm_earth_screening_rule": "R>170 and R>G and G-B>35 and R-G>8",
+    "lanes": [
+      {
+        "lane": "north_shoulder",
+        "world_y": 4437.5,
+        "native_y": 318,
+        "native_x_inclusive": [
+          110,
+          1951
+        ],
+        "dense_horizontal_pixel_count": 1842,
+        "warm_earth_screening_fraction": 1.0,
+        "samples": [
+          {
+            "world_x": 1305.75,
+            "world_y": 4437.5,
+            "native_x": 110,
+            "native_y": 318,
+            "rgb": [
+              252,
+              174,
+              72
+            ],
+            "visual_review": "Unobstructed golden compacted earth."
+          },
+          {
+            "world_x": 1577.125,
+            "world_y": 4437.5,
+            "native_x": 340,
+            "native_y": 318,
+            "rgb": [
+              254,
+              171,
+              62
+            ],
+            "visual_review": "Unobstructed golden compacted earth."
+          },
+          {
+            "world_x": 1848.5,
+            "world_y": 4437.5,
+            "native_x": 570,
+            "native_y": 318,
+            "rgb": [
+              252,
+              185,
+              76
+            ],
+            "visual_review": "Unobstructed golden compacted earth."
+          },
+          {
+            "world_x": 2119.875,
+            "world_y": 4437.5,
+            "native_x": 800,
+            "native_y": 318,
+            "rgb": [
+              254,
+              179,
+              74
+            ],
+            "visual_review": "Unobstructed golden compacted earth."
+          },
+          {
+            "world_x": 2391.25,
+            "world_y": 4437.5,
+            "native_x": 1030,
+            "native_y": 318,
+            "rgb": [
+              252,
+              166,
+              60
+            ],
+            "visual_review": "Unobstructed golden compacted earth."
+          },
+          {
+            "world_x": 2662.625,
+            "world_y": 4437.5,
+            "native_x": 1260,
+            "native_y": 318,
+            "rgb": [
+              254,
+              181,
+              70
+            ],
+            "visual_review": "Unobstructed golden compacted earth."
+          },
+          {
+            "world_x": 2934.0,
+            "world_y": 4437.5,
+            "native_x": 1490,
+            "native_y": 318,
+            "rgb": [
+              254,
+              184,
+              81
+            ],
+            "visual_review": "Unobstructed golden compacted earth."
+          },
+          {
+            "world_x": 3205.375,
+            "world_y": 4437.5,
+            "native_x": 1721,
+            "native_y": 318,
+            "rgb": [
+              255,
+              187,
+              77
+            ],
+            "visual_review": "Unobstructed golden compacted earth."
+          },
+          {
+            "world_x": 3476.75,
+            "world_y": 4437.5,
+            "native_x": 1951,
+            "native_y": 318,
+            "rgb": [
+              205,
+              154,
+              35
+            ],
+            "visual_review": "Unobstructed golden compacted earth."
+          }
+        ]
+      },
+      {
+        "lane": "center",
+        "world_y": 4512.5,
+        "native_y": 382,
+        "native_x_inclusive": [
+          110,
+          1951
+        ],
+        "dense_horizontal_pixel_count": 1842,
+        "warm_earth_screening_fraction": 1.0,
+        "samples": [
+          {
+            "world_x": 1305.75,
+            "world_y": 4512.5,
+            "native_x": 110,
+            "native_y": 382,
+            "rgb": [
+              251,
+              168,
+              63
+            ],
+            "visual_review": "Unobstructed golden compacted earth."
+          },
+          {
+            "world_x": 1577.125,
+            "world_y": 4512.5,
+            "native_x": 340,
+            "native_y": 382,
+            "rgb": [
+              252,
+              173,
+              71
+            ],
+            "visual_review": "Unobstructed golden compacted earth."
+          },
+          {
+            "world_x": 1848.5,
+            "world_y": 4512.5,
+            "native_x": 570,
+            "native_y": 382,
+            "rgb": [
+              254,
+              200,
+              103
+            ],
+            "visual_review": "Unobstructed golden compacted earth."
+          },
+          {
+            "world_x": 2119.875,
+            "world_y": 4512.5,
+            "native_x": 800,
+            "native_y": 382,
+            "rgb": [
+              254,
+              178,
+              70
+            ],
+            "visual_review": "Unobstructed golden compacted earth."
+          },
+          {
+            "world_x": 2391.25,
+            "world_y": 4512.5,
+            "native_x": 1030,
+            "native_y": 382,
+            "rgb": [
+              253,
+              185,
+              74
+            ],
+            "visual_review": "Unobstructed golden compacted earth."
+          },
+          {
+            "world_x": 2662.625,
+            "world_y": 4512.5,
+            "native_x": 1260,
+            "native_y": 382,
+            "rgb": [
+              253,
+              189,
+              80
+            ],
+            "visual_review": "Unobstructed golden compacted earth."
+          },
+          {
+            "world_x": 2934.0,
+            "world_y": 4512.5,
+            "native_x": 1490,
+            "native_y": 382,
+            "rgb": [
+              254,
+              180,
+              68
+            ],
+            "visual_review": "Unobstructed golden compacted earth."
+          },
+          {
+            "world_x": 3205.375,
+            "world_y": 4512.5,
+            "native_x": 1721,
+            "native_y": 382,
+            "rgb": [
+              252,
+              192,
+              87
+            ],
+            "visual_review": "Unobstructed golden compacted earth."
+          },
+          {
+            "world_x": 3476.75,
+            "world_y": 4512.5,
+            "native_x": 1951,
+            "native_y": 382,
+            "rgb": [
+              249,
+              169,
+              60
+            ],
+            "visual_review": "Unobstructed golden compacted earth."
+          }
+        ]
+      },
+      {
+        "lane": "south_shoulder",
+        "world_y": 4587.5,
+        "native_y": 446,
+        "native_x_inclusive": [
+          110,
+          1951
+        ],
+        "dense_horizontal_pixel_count": 1842,
+        "warm_earth_screening_fraction": 1.0,
+        "samples": [
+          {
+            "world_x": 1305.75,
+            "world_y": 4587.5,
+            "native_x": 110,
+            "native_y": 446,
+            "rgb": [
+              237,
+              151,
+              56
+            ],
+            "visual_review": "Unobstructed golden compacted earth."
+          },
+          {
+            "world_x": 1577.125,
+            "world_y": 4587.5,
+            "native_x": 340,
+            "native_y": 446,
+            "rgb": [
+              230,
+              145,
+              48
+            ],
+            "visual_review": "Unobstructed golden compacted earth."
+          },
+          {
+            "world_x": 1848.5,
+            "world_y": 4587.5,
+            "native_x": 570,
+            "native_y": 446,
+            "rgb": [
+              252,
+              170,
+              61
+            ],
+            "visual_review": "Unobstructed golden compacted earth."
+          },
+          {
+            "world_x": 2119.875,
+            "world_y": 4587.5,
+            "native_x": 800,
+            "native_y": 446,
+            "rgb": [
+              246,
+              161,
+              59
+            ],
+            "visual_review": "Unobstructed golden compacted earth."
+          },
+          {
+            "world_x": 2391.25,
+            "world_y": 4587.5,
+            "native_x": 1030,
+            "native_y": 446,
+            "rgb": [
+              253,
+              174,
+              67
+            ],
+            "visual_review": "Unobstructed golden compacted earth."
+          },
+          {
+            "world_x": 2662.625,
+            "world_y": 4587.5,
+            "native_x": 1260,
+            "native_y": 446,
+            "rgb": [
+              253,
+              173,
+              65
+            ],
+            "visual_review": "Unobstructed golden compacted earth."
+          },
+          {
+            "world_x": 2934.0,
+            "world_y": 4587.5,
+            "native_x": 1490,
+            "native_y": 446,
+            "rgb": [
+              245,
+              156,
+              53
+            ],
+            "visual_review": "Unobstructed golden compacted earth."
+          },
+          {
+            "world_x": 3205.375,
+            "world_y": 4587.5,
+            "native_x": 1721,
+            "native_y": 446,
+            "rgb": [
+              254,
+              183,
+              75
+            ],
+            "visual_review": "Unobstructed golden compacted earth."
+          },
+          {
+            "world_x": 3476.75,
+            "world_y": 4587.5,
+            "native_x": 1951,
+            "native_y": 446,
+            "rgb": [
+              250,
+              187,
+              59
+            ],
+            "visual_review": "Unobstructed golden compacted earth."
+          }
+        ]
+      }
+    ]
+  },
+  "unverified": "Exact endpoint pixel continuity with unchanged regional art and runtime placement require parent browser review. Artwork/metadata only; runtime geometry, floors, collision and speed untouched.",
+  "resolution_claim": "Native2061x763; not4K.",
+  "runtime_changed": false
+}

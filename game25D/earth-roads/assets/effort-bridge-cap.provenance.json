@@ -1,0 +1,121 @@
+{
+  "project": "SutraZen",
+  "created_utc": "2026-12-04",
+  "generator": "OpenAI image_gen.imagegen",
+  "scope": "Artifact-only repair of Effort wood-street to unified long-bridge north landing. No application or geometry edits.",
+  "file": "/workspace/artifacts/sutrazen-world-earth-roads/link-refinements/effort-bridge-cap.png",
+  "native_size": [
+    1632,
+    964
+  ],
+  "mode": "RGB",
+  "bytes": 2797342,
+  "sha256": "4cf14eb65a0ea517519180fa2daf176273cefb68a810b7be3557da709d9d3ef6",
+  "original_generated_png": "/workspace/generated_images/exec-e2f4dd35-3cd4-4586-a9d6-a25215ff1555.png",
+  "prompt_file": "effort-bridge-cap.prompt.txt",
+  "prompt_sha256": "2472d0b743f440bcfedcea1bfe69ab46ccb723b5e71cd7d8f5248cb9d6cc7e30",
+  "transparent_background": false,
+  "content_rect_native": {
+    "left": 0,
+    "top": 0,
+    "width": 1632,
+    "height": 964
+  },
+  "letterbox": "None. Complete opaque full-canvas content, no white border or padding.",
+  "logical_frame": {
+    "left": 5400,
+    "top": 3180,
+    "width": 1100,
+    "height": 650,
+    "native_to_logical_scale_x": 0.6740196078431373,
+    "native_to_logical_scale_y": 0.6742738589211619
+  },
+  "references": [
+    {
+      "file": "/workspace/artifacts/sutrazen-world-earth-roads/effort-bridge-cap-context.png",
+      "native_size": [
+        1100,
+        650
+      ],
+      "sha256": "25166596bbb7637767023141771a1023da59183536be739adb79b5e387d3077e",
+      "role": "Exact fixed full context with original bridge/street, coasts, piers, posts and clear landing width."
+    }
+  ],
+  "processing": "Original native generator PNG copied byte-for-byte, no RGB editing, crop, resizing, upscaling, translation, rotation or flip. Substantive painting was imagegen semantic editing only. Read-only QA temporarily normalized a grayscale copy in memory; production source remains untouched. Parent owns alpha/display integration.",
+  "road_registration": {
+    "actual_physical_atlas_line": [
+      [
+        5965,
+        3446.25
+      ],
+      [
+        5909.375,
+        3987.5
+      ]
+    ],
+    "local_from": [
+      565,
+      266.25
+    ],
+    "local_beyond_frame_to": [
+      509.375,
+      807.5
+    ],
+    "within_frame_sampled_y": [
+      266.25,
+      649
+    ],
+    "clear_width_at_start": 260,
+    "clear_width_after_140logical_pixels": 100,
+    "method": "At41equally spaced cap rows, sample centre and both full-width shoulders using5x5median RGB. Warm wood threshold R>1.11G,G>1.15B,R>130.",
+    "sample_result": {
+      "count": 123,
+      "warm_wood": 123,
+      "failed": []
+    }
+  },
+  "review": {
+    "native_visually_inspected": true,
+    "landing": "Old abrupt horizontal timber/grass join is replaced with one continuous warm golden wooden apron, tapering smoothly into the existing narrow long deck. Horizontal board direction, plausible board scale/grain, end colours and original open walking corridor maintained.",
+    "landmarks": "Original upper piers, posts, lanterns, side rails, coastal rocks and flowered banks remain in approximately the same normalized places. No new rails or barriers across the walking lane, no new buildings/NPCs/text. Original structural low stone side edges retained.",
+    "clarity": "Solid equally sharp wood, flowers, grasses, rock, water and foam. No added DOF, hazy transition, ghost vegetation, broad alpha veil, flipped coast or image-cut panels.",
+    "fixed_landmark_NCC": [
+      {
+        "feature": "upper-left-stone-pier",
+        "NCC": 0.87121,
+        "logical_offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "feature": "upper-right-stone-pier",
+        "NCC": 0.94942,
+        "logical_offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "feature": "left-coastal-rock",
+        "NCC": 0.90944,
+        "logical_offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "feature": "right-shore-rock",
+        "NCC": 0.93057,
+        "logical_offset": [
+          0,
+          0
+        ]
+      }
+    ],
+    "NCC_method": "Selected side-pier/coast-rock patches normalized in memory to1100x650 context. Best offsets all0,0logical with NCC0.871..0.949. This is not pixel identity.",
+    "qa_file": "/workspace/artifacts/sutrazen-world-earth-roads/link-refinements/effort-bridge-cap.review.json",
+    "limits": "Source art only. Root layers over unified bridge and handles any old open-sea-blue-band alpha, then checks exact composite seams, foreground and physical footsteps."
+  },
+  "resolution_claim": "Native1632x964 output; intended logical display1100x650. No native1100x650 or4K claim, no code enlargement."
+}

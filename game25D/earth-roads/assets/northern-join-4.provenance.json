@@ -1,0 +1,99 @@
+{
+  "project": "SutraZen",
+  "created_utc": "2026-12-04",
+  "scope": "Artifact-only northern opaque snowy rock-coast junction4 repair. No application code, source alpha, geometry, traffic or original source PNG changed.",
+  "generator": "OpenAI image_gen.imagegen",
+  "file": "/workspace/artifacts/sutrazen-world-earth-roads/northern-join-art/northern-join-4.png",
+  "original_generated_png": "/workspace/generated_images/exec-4080751a-5a56-4383-a434-c5b9ad1bc599.png",
+  "native_size": [
+    1254,
+    1254
+  ],
+  "mode": "RGB",
+  "bytes": 2185481,
+  "sha256": "08bab906ba1a1e1016e4878ca7bccf40bd62eb35b0b4d70283e6ba2db6c2f9d0",
+  "prompt_file": "northern-join-4.prompt.txt",
+  "prompt_sha256": "eb75a3aab34c1af09eb69170a7c393df8cb2fea97b6b549db74bc43ee88ae22e",
+  "transparent_background": false,
+  "content_rect_native": {
+    "left": 0,
+    "top": 0,
+    "width": 1254,
+    "height": 1254
+  },
+  "letterbox": "None. Complete square opaque source content to every image edge.",
+  "references": [
+    {
+      "file": "/workspace/artifacts/sutrazen-world-earth-roads/northern-join-4-context.png",
+      "native_size": [
+        640,
+        640
+      ],
+      "sha256": "06887edf9c2ceb15a0f3baac617613e6f4866d120335cf2d032d69b58ed1df0a",
+      "role": "Sole exact640x640 local source context, viewed before editing."
+    }
+  ],
+  "logical_frame": {
+    "left": 9200,
+    "top": 0,
+    "width": 640,
+    "height": 640,
+    "native_to_logical_scale_x": 0.5103668261562998,
+    "native_to_logical_scale_y": 0.5103668261562998
+  },
+  "source_processing": "Untouched native imagegen output copied byte-for-byte. No RGB edits, resizing, upscaling, cropping, rotation or flipping in code. Analysis used only a temporary grayscale normalization in memory for selected-patch QA. Parent owns final compositing.",
+  "junction": {
+    "incoming_world_x": 9440,
+    "outgoing_world_x": 9560,
+    "preserved_left_right_outer_logical_width": 100,
+    "repair": "Central opaque snow/rock height step and rectangular water panel repaired into solid irregular low coastal rocks with gradual natural snow elevation and rock waterline. Rock shapes are complete, neither triangle-cut nor faded."
+  },
+  "review": {
+    "native_visually_inspected": true,
+    "four_edges": {
+      "full_frame": "Complete square image with snow above and open blue sea below a low irregular rocky shore. Central vertical snow/rock step and water panel seams removed; solid distinct rocks bridge the left/right real shore elevations naturally.",
+      "top": "Original natural snow ripple field continues to top; no straight hard seam or new mountains.",
+      "bottom": "Complete matching blue sea and small waves to bottom, no border or rectangular water panel.",
+      "left_right": "Original outer snow mounds, small twig fragments and low rock continuation preserved. No added pine, half tree or new high rock cut against a border; existing low coastal boulders continue beyond the crop as in the reference.",
+      "clarity": "No alpha/fade, blur, ghost, DOF, flipped rocks, camp, boat, new prop, UI or text."
+    },
+    "edge_landmark_checks": [
+      {
+        "feature": "left-low-rock",
+        "NCC": 0.97387,
+        "logical_offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "feature": "right-low-rock",
+        "NCC": 0.95029,
+        "logical_offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "feature": "left-snow",
+        "NCC": 0.94803,
+        "logical_offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "feature": "right-snow",
+        "NCC": 0.94771,
+        "logical_offset": [
+          0,
+          0
+        ]
+      }
+    ],
+    "qa_file": "/workspace/artifacts/sutrazen-world-earth-roads/northern-join-art/northern-join-4.review.json",
+    "limits": "Source is an imagegen redraw, not pixel identity. Final neighboring-tile and alpha integration is parent-owned.",
+    "native_ref_content_note": "Reference contains small bare twig bushes and snow mounds, not pine trees. Existing low coastal boulder/left twig continuations at frame boundaries remain; no new cut pine or high rock is introduced.",
+    "resolution_claim": "Native1254x1254, logical frame640x640. No4K or640native claim; no production image resampling."
+  }
+}

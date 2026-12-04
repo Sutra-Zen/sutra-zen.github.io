@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-04",
+  "project": "SutraZen",
+  "generator": "OpenAI image_gen.imagegen",
+  "file": "sandsea-earth-roads.png",
+  "selected_revision": "v2",
+  "source": {
+    "path": "/workspace/sutrazen-map/game25D/earth-roads/assets/sandsea-earth-roads.png",
+    "sha256": "e14d9a105da78509a1023bb2fce854b8df27cc49adf2a75b365d79f1630675d7",
+    "native_size": [
+      1672,
+      941
+    ],
+    "bytes": 3313969
+  },
+  "original_generated_png": "/workspace/generated_images/exec-fb569b28-76ad-4064-affd-22dfcaaee1d8.png",
+  "transparent_background": false,
+  "prompt_file": "sandsea-earth-roads.prompt.txt",
+  "processing": "Exact untouched native imagegen PNG copied byte-for-byte; no resizing, RGB manipulation or upscaling. Runtime road-only alpha and registration belong to parent integration.",
+  "references": [
+    {
+      "path": "/workspace/sutrazen-map/game25D/sandsea/assets/mirror-clear-ground.png",
+      "sha256": "6daebcf0851b7bebe7462dedea26f011c1a05e19343606fbd0630a03c501c5e9",
+      "native_size": [
+        1672,
+        941
+      ],
+      "bytes": 3202648
+    },
+    {
+      "path": "/workspace/sutrazen-map/game25D/continuous/assets/bamboo-wisdom-earth-road-v1.png",
+      "sha256": "7525cbb4fd2b9cb7f1c7529fbca047ff76554452842ebbd9d48952120af83614",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "bytes": 3817998
+    },
+    {
+      "path": "/workspace/artifacts/sutrazen-world-earth-roads-art/sandsea/sandsea-earth-roads-v1.png",
+      "sha256": "b2bf8c28d6171cb6bba1bd2346561e71247f082e29dfd1a11add78c1cbec84dd",
+      "native_size": [
+        1672,
+        941
+      ],
+      "bytes": 3278629
+    }
+  ],
+  "source_basis": "First generation edits mirror-clear-ground.png, the existing complete mirror-free clean plate. The selected correction edits that first generation with approved warm-earth road as material reference. No mirrors are present because original half-size mirror cutouts remain separate game layers.",
+  "scope": "Full broad desert thoroughfare becomes warm golden packed earth; low roadway kerbs removed. Oasis natural rocks, pool, palms, pavilion steps, furniture, coastline and frame remain in the same native composition. Only road/verge area should be composited by runtime.",
+  "alignment": {
+    "native_size_matches_original": true,
+    "source_scale_needed": 1,
+    "visual_review": "Inspected original, clean plate, approved material and both native generated outputs. Main curve and west/east exits retain their framing and useful width; no obvious landmark drift. This is visual normalized-position evidence, not a pixel-identical-landmark claim.",
+    "quantitative_registration": "No cv2 in environment; no affine feature-match result claimed."
+  },
+  "review": "Selected v2 removes the faint old regular paving-grid appearance left in v1. Packed earth retains subtle irregular painterly dry-soil marks, no visible square kerbs. No mirror, person, road obstruction, label or new structure introduced.",
+  "iteration_archive": {
+    "first_generation_png": "/workspace/artifacts/sutrazen-world-earth-roads-art/sandsea/sandsea-earth-roads-v1.png",
+    "first_generation_prompt": "/workspace/artifacts/sutrazen-world-earth-roads-art/sandsea/sandsea-earth-roads-v1.prompt.txt",
+    "original_generated_png": "/workspace/generated_images/exec-f94a69c4-b754-49f3-8380-c68482aa260e.png",
+    "not_selected_reason": "Hue and kerbs improved, but faint original rectangular paving grid remained. V2 explicitly erased that masonry pattern."
+  },
+  "integration_note": "Place new road-only overlay above old mirror-clear-ground clean plate and below existing half-size mirror cutouts, or precisely exclude transformed mirror silhouettes. Never feed the original large-mirror painting back through a broad road mask.",
+  "resolution_claim": "Native1672x941 (about1.57MP), not4K.",
+  "runtime_changed": false
+}

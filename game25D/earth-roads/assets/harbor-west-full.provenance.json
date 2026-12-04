@@ -1,0 +1,253 @@
+{
+  "project": "SutraZen",
+  "date_utc": "2026-12-04T00:40:18.524097+00:00",
+  "generator": "OpenAI image_gen.imagegen",
+  "file": "/workspace/artifacts/sutrazen-world-earth-roads/harbor-west-full-art/harbor-west-full.png",
+  "source": {
+    "path": "/workspace/artifacts/sutrazen-world-earth-roads/harbor-west-full-art/harbor-west-full.png",
+    "native_size": [
+      1677,
+      938
+    ],
+    "mode": "RGB",
+    "bytes": 2945887,
+    "sha256": "534c8bf3eabe96ee315ef874c173dfcd690fb7eede7180ac186db3268a2338f6"
+  },
+  "original_generated_png": "/workspace/generated_images/exec-04ec6a37-562c-45eb-9af3-443b62a29f2c.png",
+  "transparent_background": false,
+  "prompt_file": "/workspace/artifacts/sutrazen-world-earth-roads/harbor-west-full-art/harbor-west-full.prompt.txt",
+  "prompt_sha256": "add5d041e3909c4345204ea56bb42d3ba33c071fe1abfcc7cfba7858c4f30a1f",
+  "references": [
+    {
+      "path": "/workspace/artifacts/sutrazen-world-earth-roads/harbor-west-full-context.png",
+      "native_size": [
+        2500,
+        1400
+      ],
+      "mode": "RGB",
+      "bytes": 5322550,
+      "sha256": "7eb7e25edae23af585df0951813ec030d8c02498a71771feb1de5952c7f7a8d0"
+    }
+  ],
+  "display_frame": {
+    "space": "world atlas logical pixels",
+    "left": 0,
+    "top": 3700,
+    "width": 2500,
+    "height": 1400
+  },
+  "source_content_frame": {
+    "left": 0,
+    "top": 0,
+    "width": 1677,
+    "height": 938,
+    "note": "Full native opaque generated painting, no white bars or green bottom strip."
+  },
+  "mapping": {
+    "native_aspect": 1.7878464818763327,
+    "frame_aspect": 1.7857142857142858,
+    "relative_aspect_error": 0.0011940298507462366,
+    "scale_x": 1.4907573047107932,
+    "scale_y": 1.492537313432836,
+    "uniform_width_scale_height": 1398.330351818724,
+    "note": "Native/frame aspect differs by0.12%; no portrait width distortion. Full2500×1400 frame is the intended replacement ownership."
+  },
+  "ownership_root_cause": {
+    "evidence_render": {
+      "path": "/workspace/artifacts/world-earth-roads/preintegration-v3/atlas-r4c0.png",
+      "native_size": [
+        2048,
+        945
+      ],
+      "mode": "RGB",
+      "bytes": 3280618,
+      "sha256": "863738123085b55a45a43c77a3230aac2d08f92f9a23b767219d76c60d1dd7ab"
+    },
+    "previous_harbor_head_native": [
+      1003,
+      1568
+    ],
+    "previous_harbor_head_display": [
+      1250,
+      1600
+    ],
+    "old_portrait_nonuniform_scale": [
+      1.2462612163509472,
+      1.0204081632653061
+    ],
+    "old_portrait_relative_width_stretch": 0.22133599202392817,
+    "old_boundaries": [
+      {
+        "axis": "horizontal",
+        "world_coordinate": 4130,
+        "range_x": [
+          0,
+          650
+        ],
+        "effect": "Fjord L-road land/rock bank was guillotine-cut into sea by the finite FP source ownership."
+      },
+      {
+        "axis": "vertical",
+        "world_coordinate": 650,
+        "effect": "Fjord source and harbor head ownership joined as different image panels."
+      },
+      {
+        "axis": "vertical",
+        "world_coordinate": 1900,
+        "effect": "Harbor head right edge cut both meadow/coast banks and earth road against the next gap source."
+      }
+    ],
+    "why_upper_only_was_insufficient": "The proportional harbor-upper patch repaired architecture/boat proportions but did not include the old FP lower-cut shoreline or the harbor-to-right-gap lower shoreline. Several separately bounded sources still formed visible rectangular ownership cuts.",
+    "new_coverage": "One complete western source includes the fjord lower L turn, harbor roof/quay/boat, descending road, lower cape and right-gap avenue/banks. Root should replace overlapping old head+upper ownership across this whole frame."
+  },
+  "target_anchors_and_read_only_pixel_samples": {
+    "fjord_top_entry": {
+      "frame_local": [
+        150,
+        0
+      ],
+      "world": [
+        150,
+        3700
+      ],
+      "native_pixel": [
+        101,
+        0
+      ],
+      "generated_rgb": [
+        252,
+        201,
+        76
+      ],
+      "reference_rgb": [
+        255,
+        204,
+        92
+      ]
+    },
+    "fjord_land_portal": {
+      "frame_local": [
+        865,
+        380
+      ],
+      "world": [
+        865,
+        4080
+      ],
+      "native_pixel": [
+        580,
+        255
+      ],
+      "generated_rgb": [
+        255,
+        203,
+        91
+      ],
+      "reference_rgb": [
+        253,
+        192,
+        77
+      ]
+    },
+    "harbor_boat_approx_reference_anchor": {
+      "frame_local": [
+        1250,
+        430
+      ],
+      "world": [
+        1250,
+        4130
+      ],
+      "native_pixel": [
+        838,
+        288
+      ],
+      "generated_rgb": [
+        1,
+        101,
+        150
+      ],
+      "reference_rgb": [
+        1,
+        109,
+        146
+      ]
+    },
+    "avenue_junction": {
+      "frame_local": [
+        1305.75,
+        812.5
+      ],
+      "world": [
+        1305.75,
+        4512.5
+      ],
+      "native_pixel": [
+        876,
+        544
+      ],
+      "generated_rgb": [
+        254,
+        182,
+        68
+      ],
+      "reference_rgb": [
+        253,
+        178,
+        65
+      ]
+    },
+    "right_avenue_exit": {
+      "frame_local": [
+        2500,
+        812.5
+      ],
+      "world": [
+        2500,
+        4512.5
+      ],
+      "native_pixel": [
+        1676,
+        544
+      ],
+      "generated_rgb": [
+        254,
+        187,
+        64
+      ],
+      "reference_rgb": [
+        252,
+        177,
+        73
+      ]
+    }
+  },
+  "boat_anchor_semantics": {
+    "spoken_approx_reference_anchor_world": [
+      1250,
+      4130
+    ],
+    "source_visible_warm_hull_canopy_components_bbox_local_approx": [
+      1235,
+      375,
+      1343,
+      427
+    ],
+    "source_visible_component_bbox_center_local_approx": [
+      1289,
+      401
+    ],
+    "note": "The spoken point was approximate boat position, not explicitly a geometric bbox center. Do not treat the difference as proven boat motion or a traffic-anchor error. New artwork visibly keeps the boat close to the exact reference position and size. The prompt used the spoken approximation while emphasizing unchanged reference silhouette/location; exact runtime transport anchor remains parent-owned."
+  },
+  "visual_review": {
+    "performed": true,
+    "method": "Viewed actual preintegration-v3 atlas-r4c0 ownership defects, then exact2500×1400 full context, then generated native painting.",
+    "result": "All three old artificial cuts disappear within the native painting. Upper-left L road now has a true continuous irregular dry rock bank beneath it; no floating ribbon or guillotine shore. Main harbor roof row/gate, quay, covered boat and lower palm/tree headland remain complete at reference-like positions. Upper/lower avenue banks and warm earth continue coherently across oldx1900. Right road exits original band, open sea surrounds real rock cape. All upright, sharp and internally opaque, no ghost/DOF/newNPC/text.",
+    "border_review": "Top road entry and ocean, left/lower open-sea colors and ripple scale, right road and bank continuation visually match reference geography. Imagegen is a redraw, so outer100logical pixels are not byte-identical; exact mounted border continuity remains integration QA.",
+    "material_note": "Source-style fine paving-like ground marks remain in places; parent shared warm-earth material/vector preparation owns final ground uniformity. Structural quays/posts remain their original stone/wood.",
+    "limits": "No runtime/frame splice or legal-foot/collision test done by this art-only subtask. Parent should inspect source ownership replacement, exact route/boat anchors, bridge/quay structure masks and outer-edge joins."
+  },
+  "processing": "Exact generated native PNG copied byte-for-byte. No code RGB/alpha editing, crop, resize, resampling or upscaling. Metadata, source hashes and read-only visual/pixel analysis only.",
+  "runtime_changed": false,
+  "resolution_claim": "Actual native1677×938 PNG, intended2500×1400 logical frame. No resized/upscaled replacement or4K claim."
+}

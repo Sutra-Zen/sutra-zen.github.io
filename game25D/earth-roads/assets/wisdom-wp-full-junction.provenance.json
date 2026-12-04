@@ -1,0 +1,36 @@
+{
+  "kind": "Untouched native imagegen source with explicit world registration",
+  "source": "/workspace/artifacts/sutrazen-world-earth-roads/wisdom-wp-full-finish/wisdom-wp-full-junction.png",
+  "originalGeneratedPath": "/workspace/generated_images/exec-9918743d-935f-4fa5-8b91-e1925d79afc0.png",
+  "native": [
+    1536,
+    1024
+  ],
+  "sha256": "1bd354418f2a9b843e59c20fd89eaf19e4cbe2d25a5d3972ce694b8df3c2d5d4",
+  "worldFrame": [
+    10000,
+    2800,
+    1800,
+    1200
+  ],
+  "worldPerNativePixel": [
+    1.171875,
+    1.171875
+  ],
+  "prompt": "/workspace/artifacts/sutrazen-world-earth-roads/wisdom-wp-full-finish/wisdom-wp-full-junction.prompt.txt",
+  "reference": "/workspace/artifacts/sutrazen-world-earth-roads/wisdom-wp-full-finish/wisdom-wp-registered-reference-view.png",
+  "referenceSha256": "738e26cda1b201be7c863e2674ad698858247cf631b0ff9c7c71486936a7903a",
+  "registeredReferenceDerivation": "/workspace/artifacts/sutrazen-world-earth-roads/wisdom-wp-full-finish/registered-reference.json",
+  "referenceType": "Pure 2D registered illustration composite of exact good W source and existing WP, not runtime capture",
+  "nativePixelsEdited": false,
+  "generation": "image_gen__imagegen, referenced_image_paths of registered view, transparent_background false",
+  "sourceReviewed": true,
+  "sourceReview": "Whole foreground tree with trunk/roots, full flower/rock shore, continuous broad curved warm earth, no horizontal grass/slab edge. Do not mount context buildings from this source over existing good W architecture.",
+  "prompt_file": "wisdom-wp-full-junction.prompt.txt",
+  "prompt_sha256": "cbb47f5960a276241ad1ecb6134280fbb507fce1bd2596f1ee6f389cb634a03d",
+  "prompt_input_sha256": "cbb47f5960a276241ad1ecb6134280fbb507fce1bd2596f1ee6f389cb634a03d",
+  "prompt_file_sha256": "cbb47f5960a276241ad1ecb6134280fbb507fce1bd2596f1ee6f389cb634a03d",
+  "authored_prompt_archive": "/workspace/artifacts/sutrazen-world-earth-roads/wisdom-wp-full-finish/wisdom-wp-full-junction.prompt.txt",
+  "authored_prompt_sha256": "2d027cc91c05e446587d2d3d49bb68c4ba6980d2a12b4114e550063c5510adc8",
+  "prompt_transmission_note": "Only one terminal LF differs from the preserved authored file; this shipped prompt is the exact recovered tool input, with identical wording."
+}

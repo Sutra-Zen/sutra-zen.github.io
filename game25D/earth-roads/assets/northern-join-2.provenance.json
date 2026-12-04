@@ -1,0 +1,79 @@
+{
+  "project": "SutraZen",
+  "date_utc": "2026-12-04T00:51:29.416269+00:00",
+  "generator": "OpenAI image_gen.imagegen",
+  "file": "/workspace/artifacts/sutrazen-world-earth-roads/northern-join-art/northern-join-2.png",
+  "source": {
+    "path": "/workspace/artifacts/sutrazen-world-earth-roads/northern-join-art/northern-join-2.png",
+    "native_size": [
+      1254,
+      1254
+    ],
+    "mode": "RGB",
+    "bytes": 2048021,
+    "sha256": "e4b3f5609a10b07e2a5c02882cf09d3836487cb02dabfa029a464dc41d9f52ca"
+  },
+  "original_generated_png": "/workspace/generated_images/exec-24bc1529-bc47-49b6-a778-7bc2a05a9da0.png",
+  "transparent_background": false,
+  "prompt_file": "/workspace/artifacts/sutrazen-world-earth-roads/northern-join-art/northern-join-2.prompt.txt",
+  "prompt_sha256": "1599d12e2ee5b9640bcbab424892823d64eede81678e6ee04d179c4159569097",
+  "references": [
+    {
+      "path": "/workspace/artifacts/sutrazen-world-earth-roads/northern-join-2-context.png",
+      "native_size": [
+        640,
+        640
+      ],
+      "mode": "RGB",
+      "bytes": 529672,
+      "sha256": "44d24fae18bacd99f3da5a2b64a47baaaae2ddbcce8c8aaeb51647f97ddd7c5e"
+    }
+  ],
+  "display_frame": {
+    "space": "world atlas logical pixels",
+    "left": 4480,
+    "top": 0,
+    "width": 640,
+    "height": 640
+  },
+  "source_content_frame": {
+    "left": 0,
+    "top": 0,
+    "width": 1254,
+    "height": 1254,
+    "note": "Full opaque native square artwork, no bars or transparency."
+  },
+  "mapping": {
+    "native_aspect": 1.0,
+    "frame_aspect": 1.0,
+    "uniform_scale": 0.5103668261562998,
+    "aspect_relative_error": 0.0
+  },
+  "scope": "Replace incoming/outgoing rectangular shore steps at world4720/4840(local240/360) by one complete irregular low rocky coast naturally rising from left to right. Snow above, sea below; original outer100logical edge continuations and left-border pine scale/position retained. No alpha fade or triangular cut.",
+  "visual_review": {
+    "performed": true,
+    "method": "Viewed exact local640-square source before generation, then native generated PNG, comparing all four edges and the central land/water contour.",
+    "result": "Central two right-angle tile cuts removed by solid upright rounded grey rocks with snow caps and coherent seaward foam. Snowy land remains above and open sea below. Fine snow brush texture, rocks, shrubs and pine remain sharp and internally opaque; no DOF, ghosting, mountains/camps/boats/props/UI or text.",
+    "pine_boundary_note": "The original pine is naturally crossing the LEFT frame boundary, with only its rightmost portion visible around localx0..50. Final preserves that existing continuation and does not transplant a full tree into the patch or cut its interior silhouette. Coast rocks also continue naturally across outer side borders at their original heights; this is a world continuation, not an isolated postcard.",
+    "border_continuity": "Top snowfield and bottom ocean hues, texture and feature scale closely match source. Left/right snow-bank/sea crossing heights visually match; no new artificial straight panel line in native artwork. Exact mounted source-neighbor acceptance remains root integration QA.",
+    "limits": "Redraw is not byte-identical at outer100logical pixels; no claim of exact neighbor RGB equality, runtime splice acceptance or new collision checks."
+  },
+  "read_only_border_water_onset_analysis": {
+    "method": "For first/last2.5%column bands, first row below45%image height whose mean strong-water fraction exceeds65%; strong water is R<0.75G and B>1.1G,G>20. Heights normalized to640logical; coarse color onset, not exact rock contour.",
+    "reference_logical_y": {
+      "left": 439.0,
+      "right": 404.0
+    },
+    "generated_logical_y": {
+      "left": 440.45,
+      "right": 404.72
+    },
+    "residual_logical_y": {
+      "left": 1.45,
+      "right": 0.72
+    }
+  },
+  "processing": "Exact native generated PNG copied byte-for-byte. No code RGB edits, alpha edits, crop, resizing, resampling or upscaling. Prompt, hash and read-only pixel analysis only.",
+  "runtime_changed": false,
+  "resolution_claim": "Actual native generated1254×1254 PNG displayed at640×640logical. No enlarged replacement or4K claim."
+}

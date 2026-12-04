@@ -1,0 +1,158 @@
+{
+  "project": "SutraZen",
+  "created_utc": "2026-12-03",
+  "generator": "OpenAI image_gen.imagegen",
+  "file": "game25D/earth-roads/assets/transition-fjord-sandsea.png",
+  "native_size": [
+    1397,
+    1126
+  ],
+  "bytes": 3075007,
+  "sha256": "2bdc889c1a84d8c25801ee184d62186ca55b5a670be16d4ed1139f8433771038",
+  "original_generated_png": "/workspace/generated_images/exec-2970583c-e2a9-41b3-9637-1f2bfb473c1a.png",
+  "prompt_file": "transition-fjord-sandsea.prompt.txt",
+  "prompt_sha256": "b65995f3af2125fd5d9f3911460a2d730ef19b03ee9e42aa66ac3eed6af68746",
+  "transparent_background": false,
+  "mode": "RGB",
+  "source_processing": "Exact native PNG copied byte-for-byte. No RGB editing, cropping, resizing, upscaling or whole-image translation. Any outer4logical-pixel alpha blending is separate parent integration.",
+  "final_generation_references": [
+    {
+      "file": "/workspace/artifacts/sutrazen-world-earth-roads/dry-transitions-review/fjord-sandsea-before-mirror-cleanup/transition-fjord-sandsea.png",
+      "native_size": [
+        1397,
+        1126
+      ],
+      "sha256": "81eabafdce3eeb6250334b51dff2196568e2394cf8d4f9c4e3251321f6e10718"
+    }
+  ],
+  "source_chain": [
+    {
+      "file": "/workspace/generated_images/exec-63168cca-ff70-4516-a879-138e5d8ea3de.png",
+      "native_size": [
+        1397,
+        1126
+      ],
+      "sha256": "f17db34d2c627800df24fbfb370e758a21238066e27b0f14c681ac6af143189a"
+    },
+    {
+      "file": "/workspace/generated_images/exec-d64ddbe0-4b71-46b6-b503-cbb83422b604.png",
+      "native_size": [
+        1397,
+        1126
+      ],
+      "sha256": "01f75f3926e6a6e788ee27ef5ef241775ee7f6cad71348b980baa25b83e47096"
+    },
+    {
+      "file": "/workspace/generated_images/exec-0211afa3-7e50-4537-8ab2-c89fcbac1204.png",
+      "native_size": [
+        1397,
+        1126
+      ],
+      "sha256": "bcacd643d45a90112bc6a4b65119800656bea7965dda7e5f642d998dae5ace65"
+    },
+    {
+      "file": "/workspace/artifacts/sutrazen-world-earth-roads/dry-transitions-review/fjord-sandsea-before-mirror-cleanup/transition-fjord-sandsea.png",
+      "native_size": [
+        1397,
+        1126
+      ],
+      "sha256": "81eabafdce3eeb6250334b51dff2196568e2394cf8d4f9c4e3251321f6e10718",
+      "role": "Previous complete registered earth-road plate before removing all four baked context mirrors."
+    }
+  ],
+  "context_reference": {
+    "file": "/workspace/artifacts/sutrazen-world-earth-roads/fjord-sandsea-context.png",
+    "native_size": [
+      1450,
+      1170
+    ],
+    "sha256": "cb66a922c8ec526e03d0e7e33344a525af36ccf30f59800cc2f4774022dbf492"
+  },
+  "logical_frame": {
+    "left": 1720,
+    "top": 1830,
+    "width": 1450,
+    "height": 1170,
+    "native_to_logical_scale_x": 1.0379384395132427,
+    "native_to_logical_scale_y": 1.0390763765541742
+  },
+  "road": {
+    "atlas_endpoints": [
+      [
+        2293.75,
+        2412.5
+      ],
+      [
+        2688.75,
+        2412.5
+      ]
+    ],
+    "conservative_clear_logical_width": 86.4,
+    "native_centre_y": 560.5940170940171,
+    "native_tested_upper_y": 519.0186324786324,
+    "native_tested_lower_y": 602.1694017094018,
+    "read_only_sampling": {
+      "count": 63,
+      "warm_soil": 63,
+      "failed": []
+    }
+  },
+  "review": {
+    "native_visually_inspected": true,
+    "scope": "Subsequent semantic cleanup: remove every full and partial baked oval mirror plus frame, base, support, pedestal and mirror shadow from the right side. Fill with surrounding warm soil and sparse low dry grass; preserve the registered road and other terrain.",
+    "clarity": "Solid opaque plants, rocks, coast and buildings. No repeated flip banks, semitransparent internal ghosts, visible crossfade panel or added DOF. Continuous warm ochre compacted earth with tiny irregular pebble marks and natural low verges, no road kerbs.",
+    "landmark_registration": [
+      {
+        "feature": "pavilion",
+        "NCC": 0.981256,
+        "native_offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "feature": "palm",
+        "NCC": 0.971448,
+        "native_offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "feature": "upper-cliff",
+        "NCC": 0.97098,
+        "native_offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "feature": "lower-rock",
+        "NCC": 0.960098,
+        "native_offset": [
+          0,
+          0
+        ]
+      }
+    ],
+    "registration_limit": "Read-only native-to-native correlation after mirror removal finds0,0native displacement for pavilion, palm, upper cliff and lower rock, NCC0.960..0.981. Small painterly contour/detail changes remain; no per-pixel identical claim.",
+    "remaining_limitation": "Final central dirt lane is wider than the requested centreline-focused narrow correction. Only immediately adjacent low grass was intentionally replaced; no whole painting translation was applied.",
+    "qa_artifact": "/workspace/artifacts/sutrazen-world-earth-roads/dry-transitions-review/fjord-sandsea-mirror-cleanup-road-review.json",
+    "qa_limits": "Selected grayscale landmark correlation and5x5median colour samples are read-only registration evidence, not pixel identity or collision/browser verification. Context downsampling happened only in memory for analysis.",
+    "mirror_background": "Zero baked mirrors after visual inspection: no gold oval frames, silver disks, bases, support feet or ghost silhouettes. Root restores the true original half-size mirror cutouts above all background plates.",
+    "mirror_cleanup_landmark_qa": "/workspace/artifacts/sutrazen-world-earth-roads/dry-transitions-review/fjord-sandsea-mirror-cleanup-landmarks.json"
+  },
+  "resolution_claim": "Native1397x1126; logical display frame1450x1170. No4K or native context-dimension claim.",
+  "runtime_status": "Source art only. Parent integrates full opaque plate and narrow outer blending, then verifies footsteps, foreground registration and seams in browser.",
+  "revision": "mirror-cleanup-v2",
+  "revision_history": {
+    "previous_complete_package": {
+      "png": "/workspace/artifacts/sutrazen-world-earth-roads/dry-transitions-review/fjord-sandsea-before-mirror-cleanup/transition-fjord-sandsea.png",
+      "prompt": "/workspace/artifacts/sutrazen-world-earth-roads/dry-transitions-review/fjord-sandsea-before-mirror-cleanup/transition-fjord-sandsea.prompt.txt",
+      "provenance": "/workspace/artifacts/sutrazen-world-earth-roads/dry-transitions-review/fjord-sandsea-before-mirror-cleanup/transition-fjord-sandsea.provenance.json",
+      "sha256": "81eabafdce3eeb6250334b51dff2196568e2394cf8d4f9c4e3251321f6e10718"
+    },
+    "reason": "Root integrated-frame review identified baked full-size context mirrors underneath true original half-size mirror cutouts. This revision cleans only background mirrors; display frame and native dimensions stay fixed.",
+    "method": "OpenAI image_gen semantic object removal. No Python/code painting, RGB manipulation, crop, resizing, flipping or translation."
+  }
+}

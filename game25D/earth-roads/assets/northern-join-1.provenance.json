@@ -1,0 +1,81 @@
+{
+  "project": "SutraZen",
+  "date_utc": "2026-12-04T00:52:42.676735+00:00",
+  "generator": "OpenAI image_gen.imagegen",
+  "file": "/workspace/artifacts/sutrazen-world-earth-roads/northern-join-art/northern-join-1.png",
+  "source": {
+    "path": "/workspace/artifacts/sutrazen-world-earth-roads/northern-join-art/northern-join-1.png",
+    "native_size": [
+      1254,
+      1254
+    ],
+    "mode": "RGB",
+    "bytes": 2109537,
+    "sha256": "79192c1d4b3a9505bba3c39dc4d744e8c93d91c4c45cf93fa6f2d24b57a6477f"
+  },
+  "original_generated_png": "/workspace/generated_images/exec-34eef1c4-cfda-4b27-a910-5d8b0d9918b2.png",
+  "transparent_background": false,
+  "prompt_file": "/workspace/artifacts/sutrazen-world-earth-roads/northern-join-art/northern-join-1.prompt.txt",
+  "prompt_sha256": "c481fcc941611c23cf393312dea150305ff225763988cb57d4c1949cdfcf9d71",
+  "references": [
+    {
+      "path": "/workspace/artifacts/sutrazen-world-earth-roads/northern-join-1-context.png",
+      "native_size": [
+        640,
+        640
+      ],
+      "mode": "RGB",
+      "bytes": 537065,
+      "sha256": "ffd5cfa013fd0990206b03575955b7e129608a836201d64514d1242239ab434c"
+    }
+  ],
+  "display_frame": {
+    "space": "world atlas logical pixels",
+    "left": 2120,
+    "top": 0,
+    "width": 640,
+    "height": 640
+  },
+  "source_content_frame": {
+    "left": 0,
+    "top": 0,
+    "width": 1254,
+    "height": 1254,
+    "note": "Full opaque native square painting, no letterbox or transparency."
+  },
+  "mapping": {
+    "native_aspect": 1,
+    "frame_aspect": 1,
+    "uniform_scale": 0.5103668261562998,
+    "aspect_relative_error": 0
+  },
+  "scope": "Complete physical low snow-rock shore junction replacing incoming2360/outgoing2480(local240/360) rectangle height steps. Snow above, sea below, irregular bank naturally descends from left to right; original outer100logical continuation and existing pine position/scale retained approximately. No triangular alpha cut or faded rock masks.",
+  "visual_review": {
+    "performed": true,
+    "method": "Viewed source local640×640 image and generated native PNG, examining central bank, all four borders and original pine silhouette. Also personally viewed independently generated join2 native to check shared shore style.",
+    "result": "Artificial vertical shore step replaced by complete opaque upright rounded rocks with real upper snow caps and shaded lower faces. Snowfield slopes continuously; small coherent surf and deep-blue water stay below. No false panel line within snow/rock/sea, no ghost/DOF/new mountain/camp/boat/prop/UI/text.",
+    "pine_boundary_note": "The original pine stands near localx600,y250 and naturally approaches/crosses the RIGHT frame edge. Final keeps that tree in place, with crisp visible crown/trunk and no invented full-tree transplant or interior cut. Native outside-scene edge continuation is preserved as a normal world crop.",
+    "border_continuity": "Left/right shore and snow-cap heights stay close; top snow/rock-mound and lower ocean texture scale/colors visually match. Outer100logical pixels are a redraw, not bit-identical; actual neighbor splice acceptance remains root QA.",
+    "limits": "No app or runtime collision/transport changes. No claim of rendered seam approval before root integration."
+  },
+  "read_only_water_onset_analysis": {
+    "method": "Read-only logical-column samples across each named100logical side band; median first strong-blue-water row after50%height. Strong water: B>2R,B>1.1G,R<60,B>90. Rows normalized to640. This is coarse color onset, not exact geological contour; no source or generated pixels altered.",
+    "reference_logical_y": {
+      "left100": 397.0,
+      "middle": 431.0,
+      "right100": 427.0
+    },
+    "generated_logical_y": {
+      "left100": 399.87,
+      "middle": 424.88,
+      "right100": 428.71
+    },
+    "side_residual_logical_y": {
+      "left100": 2.87,
+      "right100": 1.71
+    }
+  },
+  "processing": "Exact native imagegen PNG copied byte-for-byte. No RGB edit, alpha edit, crop, resizing, resampling or upscaling. Metadata and read-only image/color analysis only.",
+  "runtime_changed": false,
+  "resolution_claim": "Actual native1254×1254 PNG for640×640logical frame; no resized/upscaled replacement or4K claim."
+}

@@ -1,0 +1,62 @@
+{
+  "date_utc": "2026-12-03T23:43:39.372663+00:00",
+  "project": "SutraZen",
+  "generator": "OpenAI image_gen.imagegen",
+  "file": "/workspace/artifacts/sutrazen-world-earth-roads/coast-junction-art/coast-join-effort-bamboo-south.png",
+  "source": {
+    "path": "/workspace/artifacts/sutrazen-world-earth-roads/coast-junction-art/coast-join-effort-bamboo-south.png",
+    "native_size": [
+      1162,
+      1354
+    ],
+    "mode": "RGB",
+    "sha256": "8742b177e6ddad984acc2664675f426658bc32e501cf19c67f2f417243f0355d",
+    "bytes": 2943948
+  },
+  "original_generated_png": "/workspace/generated_images/exec-a8c3343c-1a45-48b0-8bae-9ff9b01d0318.png",
+  "prompt_file": "/workspace/artifacts/sutrazen-world-earth-roads/coast-junction-art/coast-join-effort-bamboo-south.prompt.txt",
+  "prompt_sha256": "8cbfc3d94803fb9986b4a36ae631909147363afbb97a47bd41aaf77c41eb0fb8",
+  "references": [
+    {
+      "path": "/workspace/artifacts/world-earth-roads/preintegration-v2/coast-contexts/coast-join-effort-bamboo-south-context.png",
+      "native_size": [
+        650,
+        757
+      ],
+      "mode": "RGB",
+      "sha256": "8d41bc89b9f6777226c0ff02298b2f1bbc92cfde98c959f4d1663c0c6134baf6",
+      "bytes": 865061
+    }
+  ],
+  "transparent_background": false,
+  "display_frame": {
+    "space": "world atlas logical pixels",
+    "left": 6712,
+    "top": 3261,
+    "width": 650,
+    "height": 757
+  },
+  "source_content_frame": {
+    "left": 0,
+    "top": 0,
+    "width": 1162,
+    "height": 1354,
+    "note": "Full opaque artwork, no white letterbox or transparent border in native generated file."
+  },
+  "edit_scope": {
+    "central_transition": "Approximately x175..475 in the 650px-wide exact crop; plain/meadow to bamboo natural coast headland and hillside.",
+    "edge_continuations": "Outer left0..135 and right515..650, top and bottom landmarks retained in normalized positions as closely as generation permits.",
+    "direction": "Dry land above, sea below",
+    "constraints": "All rocks/trees upright, upper-left light, sharp opaque painted details, no ghost/DOF, no new houses/NPCs/text/roads."
+  },
+  "processing": "Exact original native generated PNG copied byte-for-byte. No code RGB editing, alpha editing, cropping, resampling, resizing or upscaling. Metadata and read-only native inspection only.",
+  "visual_review": {
+    "performed": true,
+    "method": "Viewed exact local source image before generation, viewed generated native artwork and compared source-edge landmarks.",
+    "result": "Central cut removed through real repainted land/rock/plant/water structure. Natural shared blue ocean and continuous curved bank; upright plants and rocks, clear sharp features, no ghost tree or faded blend. No added houses/NPCs/text/roads.",
+    "alignment_observation": "Compared native artwork directly with the exact source crop. Left tree root, rock groups and right upper dock/pond/bamboo remain on their original sides and top-edge anchors. Coast exits remain near original left y405/right y340 (new approximately408/331). The abrupt center shore step is replaced by an irregular curved continuous bank. The spurious blue rectangle near x330,y125 is replaced by grounded foliage and rocks.",
+    "limits": "Imagegen redraw is not pixel-identical. Approximate anchor observations are visual estimates in original650px crop coordinates. Actual mounted world seam acceptance is pending parent integration rendering."
+  },
+  "runtime_changed": false,
+  "resolution_claim": "Actual native generated PNG 1162×1354; displayed frame650×757 logical pixels. No upscaled file or4K claim."
+}

@@ -1,3 +1,5 @@
+import {preparedEarthSource} from './earth-roads/paint.js?v=world-earth-roads-1';
+import {EARTH_ROAD_ASSETS,retainRoadForeground} from './earth-roads/material.js?v=world-earth-roads-1';
 import * as THREE from 'three';
 import {initializeGameShell} from '../play/game-shell.js?v=painted-world-game-1';
 import {setMapMode} from '../play/map-mode.js?v=painted-world-game-1';
@@ -26,6 +28,7 @@ const POSITION_KEY=config.positionKey,POSITION_LAYOUT=typeof config.positionLayo
 const progressSignature=state=>JSON.stringify({collection:store.get(),story:storyStore.get?.()??null,currentBookId:state.currentBookId,requiredEvent:state.requiredEvent??null});
 const accessCache=new Map(),exitRoadSurfaces=new Map();
 let uiBoxes=[],exitLabelBounds=null,lastUIAt=-Infinity,autoWalk=null,autoPlanning=false,autoToken=0,autoRequest=null,portals=[],afterOverviewClose=null,lastModalOpen=false;
+let regionArtURL=config.artURL;
 let ferry=null,ferryAfterDestination=null,ferrySignature=null,autoRoute=null,artwork=null;
 let progress=getLiveWorldProgress(),ready=false,disposed=false,navigating=false,shell=null,traveller=null,waterEffects=null,ambientEffects=null,frame=0,lastTime=0,totalDistance=0,moving=false,blocked=false,fitView=false,toastUntil=0;
 let observedProgressSignature=progressSignature(progress);
@@ -273,7 +276,8 @@ window.visualViewport?.addEventListener('resize',()=>{const size=viewportSize(),
 async function start(){
  if(delegateRequired())return;shell=initializeGameShell({active:'map',mapMode:'25d',onMap:openOverview});
  const settingsButton=$('.game-hud__settings');if(settingsButton){settingsButton.setAttribute('aria-label','設定');settingsButton.setAttribute('title','設定');}
- const art=$('#wisdom-art');await art.decode();const assetSize=config.assetNativeSize||{width:C.artworkWidth||C.width,height:C.artworkHeight||C.height};if(art.naturalWidth!==assetSize.width||art.naturalHeight!==assetSize.height)throw Error(config.title+'圖像尺寸不符。');
+ const art=$('#wisdom-art');await art.decode();const assetSize=EARTH_ROAD_ASSETS[config.regionId]||config.assetNativeSize||{width:C.artworkWidth||C.width,height:C.artworkHeight||C.height};if(art.naturalWidth!==assetSize.width||art.naturalHeight!==assetSize.height)throw Error(config.title+'圖像尺寸不符。');
+ if(config.regionId){const paint=await preparedEarthSource(document,config.regionId);regionArtURL=paint.url;art.src=paint.url;await art.decode();$('#wisdom-map-image>img').src=paint.url;}
  if(config.prepareArtwork)artwork=await config.prepareArtwork(context({worldHost:world,overviewHost:$('#wisdom-map-image'),sourceImage:art}));
  if(disposed||navigating)return;progress=getLiveWorldProgress();accessCache.clear();updatePortals();if(delegateRequired())return;
  if(config.regionId){waterEffects=createWaterShimmer({host:world,scene:C,region:config.regionId});ambientEffects=createAmbientDrift({host:stage,region:config.regionId});}
@@ -292,7 +296,7 @@ async function start(){
   Object.assign(e.style,{left:p.x+'px',top:p.y+'px',width:d.width+'px',height:d.height+'px'});world.append(e);
   decorations.push({...d,element:e,depth:foot.z*projection.cos+foot.y*projection.sin});
  }
- for(const o of (config.occluders||[]).filter(o=>o.enabled!==false)){const e=document.createElement('div');e.className='wisdom-occluder';e.dataset.occluder=o.id;e.style.clipPath=config.occluderClipPath(o);if(o.opacity!==undefined)e.style.opacity=String(o.opacity);if(o.artSize&&['width','height'].every(k=>Number.isFinite(o.artSize[k])&&o.artSize[k]>0))e.style.backgroundSize=o.artSize.width+'px '+o.artSize.height+'px';if(o.artOffset&&['x','y'].every(k=>Number.isFinite(o.artOffset[k])))e.style.backgroundPosition=o.artOffset.x+'px '+o.artOffset.y+'px';$('#wisdom-foreground').append(e);occluders.push({...o,element:e});}
+ for(const o of (config.occluders||[]).filter(o=>o.enabled!==false&&retainRoadForeground(config.regionId,o))){const e=document.createElement('div');e.className='wisdom-occluder';e.dataset.occluder=o.id;e.style.clipPath=config.occluderClipPath(o);if(regionArtURL)e.style.backgroundImage='url("'+(config.regionId==='sandsea'&&(o.artOffset||o.artSize)?new URL('./sandsea/assets/sand-sea-region.png',import.meta.url).href:regionArtURL)+'")';if(o.opacity!==undefined)e.style.opacity=String(o.opacity);if(o.artSize&&['width','height'].every(k=>Number.isFinite(o.artSize[k])&&o.artSize[k]>0))e.style.backgroundSize=o.artSize.width+'px '+o.artSize.height+'px';if(o.artOffset&&['x','y'].every(k=>Number.isFinite(o.artOffset[k])))e.style.backgroundPosition=o.artOffset.x+'px '+o.artOffset.y+'px';$('#wisdom-foreground').append(e);occluders.push({...o,element:e});}
  for(const m of entities().filter(m=>!m.manualHidden)){const b=document.createElement('button');b.type='button';b.className='wisdom-label';b.addEventListener('click',()=>{stop();select(m.id);});$('#wisdom-labels').append(b);labels.set(m.id,b);}
  traveller=(config.createTraveller||createPaintedTraveller)(THREE,{host:actor,projection,heightAt:(x,z)=>terrain.heightAt(x,z)??position.y,initialPosition:position,initialYaw,phone:innerWidth<650,maxPixelRatio:2},{terrain,scene:C});traveller.element.addEventListener('webglcontextlost',e=>{e.preventDefault();if(!disposed)fail('小貓暫時無法顯示，請重新載入。');});
  view.scale=defaultScale();updateView();updatePlace();updateDecorations();placeActor();placeLabels();const now=performance.now();traveller.update({position,distance:0,moving:false,dt:0,now,displayScale:view.scale});traveller.render(now);ready=true;updateAutoButton();loading.hidden=true;document.body.dataset[config.stateAttribute]='ready';

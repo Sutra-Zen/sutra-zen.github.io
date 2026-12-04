@@ -1,0 +1,137 @@
+{
+  "project": "SutraZen",
+  "date_utc": "2026-12-04T00:16:20.121152+00:00",
+  "generator": "OpenAI image_gen.imagegen",
+  "file": "/workspace/artifacts/sutrazen-world-earth-roads/peninsula-head-art/peninsula-head-wisdom.png",
+  "source": {
+    "path": "/workspace/artifacts/sutrazen-world-earth-roads/peninsula-head-art/peninsula-head-wisdom.png",
+    "native_size": [
+      1126,
+      1397
+    ],
+    "mode": "RGB",
+    "bytes": 3080167,
+    "sha256": "538664a51fd161b0dfbdf25f5af60035c325a805fbe9590090abd658153dff65"
+  },
+  "original_generated_png": "/workspace/generated_images/exec-a37971bb-06dd-432a-ad0d-a6a499a22f1d.png",
+  "transparent_background": false,
+  "prompt_file": "/workspace/artifacts/sutrazen-world-earth-roads/peninsula-head-art/peninsula-head-wisdom.prompt.txt",
+  "prompt_sha256": "a843d718fb76c7584b5c7507d88ab6108f727b94b8f2afad150495ce57f38bc6",
+  "references": [
+    {
+      "path": "/workspace/artifacts/sutrazen-world-earth-roads/peninsula-head-wisdom-context.png",
+      "native_size": [
+        1250,
+        1550
+      ],
+      "mode": "RGB",
+      "bytes": 2878243,
+      "sha256": "1474674356792e07208dc7b6a8bf16a06c01d6f19977ef90a2babfd602052f90"
+    }
+  ],
+  "display_frame": {
+    "space": "world atlas logical pixels",
+    "left": 10030,
+    "top": 3650,
+    "width": 1250,
+    "height": 1550
+  },
+  "source_content_frame": {
+    "left": 0,
+    "top": 0,
+    "width": 1126,
+    "height": 1397,
+    "note": "Full opaque native artwork, no letterbox or flat green bottom strip."
+  },
+  "mapping": {
+    "native_aspect": 0.8060128847530422,
+    "requested_frame_aspect": 0.8064516129032258,
+    "scale_x": 1.1101243339253997,
+    "scale_y": 1.1095204008589836,
+    "aspect_matches_within_one_percent": true,
+    "limitation": "Only the subpixel native/frame aspect rounding differs; actual structural splice still requires parent rendering."
+  },
+  "target_anchors_and_read_only_pixel_samples": {
+    "north_landing": {
+      "frame_local": [
+        921.25,
+        337.5
+      ],
+      "world": [
+        10951.25,
+        3987.5
+      ],
+      "normalized": [
+        0.737,
+        0.21774193548387097
+      ],
+      "native_pixel": [
+        830,
+        304
+      ],
+      "rgb": [
+        254,
+        202,
+        99
+      ]
+    },
+    "stone_bridge_center": {
+      "frame_local": [
+        595,
+        862.5
+      ],
+      "world": [
+        10625,
+        4512.5
+      ],
+      "normalized": [
+        0.476,
+        0.5564516129032258
+      ],
+      "native_pixel": [
+        536,
+        777
+      ],
+      "rgb": [
+        251,
+        199,
+        144
+      ]
+    },
+    "west_avenue_entry": {
+      "frame_local": [
+        0,
+        862.5
+      ],
+      "world": [
+        10030,
+        4512.5
+      ],
+      "normalized": [
+        0.0,
+        0.5564516129032258
+      ],
+      "native_pixel": [
+        0,
+        777
+      ],
+      "rgb": [
+        249,
+        174,
+        61
+      ]
+    }
+  },
+  "portal_correction": null,
+  "processing": "Exact native selected imagegen PNG copied byte-for-byte. No RGB editing, alpha editing, cropping, resizing, resampling or upscaling. Native inspection and read-only point measurements only.",
+  "scope": "Complete natural cape repaint restoring existing architecture/shore closure, preserving structural stone arches/rails/true steps/quays and route layout targets; ground warm yellow compacted earth without little kerbs. Remove foreign mainland rectangles, square shore cutoffs and green bottom bar. No new NPC/text/roads.",
+  "visual_review": {
+    "performed": true,
+    "method": "Viewed exact context and full original peninsula architecture/style, then inspected generated native artwork against source crop.",
+    "result": "Existing upper pavilion, curved terrace and lower lotus stone-arch bridge/rails remain complete. North landing and S-bend are visibly contiguous dry road to the original bridge, and the west avenue exits left in its original band. Right and lower-left rectangular bitmap cuts are replaced by natural upright rocky shore and foam; lower channel opens into the ocean. Existing tree groups, bridge materials and tide channel retained in approximate normalized positions. Native aspect closely matches requested frame.",
+    "quality": "Upright rocks/trees, consistent upper-left light, sharp fully opaque art, coherent sea/foam, no ghost foliage/DOF or transparency.",
+    "limitation": "These are art candidates with truthful native/frame metadata. Runtime mask overlay, legal foot circles, exact original boat/roof silhouette coincidence and rendered gap acceptance remain parent QA."
+  },
+  "runtime_changed": false,
+  "resolution_claim": "Native generated1126×1397 PNG; frame1250×1550 world pixels. No resized replacement, upscale or4K claim."
+}

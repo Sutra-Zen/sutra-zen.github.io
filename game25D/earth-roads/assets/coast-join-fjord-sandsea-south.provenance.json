@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-03T23:42:16.006910+00:00",
+  "project": "SutraZen",
+  "generator": "OpenAI image_gen.imagegen",
+  "file": "/workspace/artifacts/sutrazen-world-earth-roads/coast-junction-art/coast-join-fjord-sandsea-south.png",
+  "source": {
+    "path": "/workspace/artifacts/sutrazen-world-earth-roads/coast-junction-art/coast-join-fjord-sandsea-south.png",
+    "sha256": "2da2e561af917ff6a6755afae5019265b4524511c949aa6df715b43d8179e604",
+    "native_size": [
+      1158,
+      1358
+    ],
+    "mode": "RGB",
+    "bytes": 2783260
+  },
+  "original_generated_png": "/workspace/generated_images/exec-66ea3741-f37b-4786-9612-d8a32ac5b37d.png",
+  "transparent_background": false,
+  "prompt_file": "/workspace/artifacts/sutrazen-world-earth-roads/coast-junction-art/coast-join-fjord-sandsea-south.prompt.txt",
+  "references": [
+    {
+      "path": "/workspace/artifacts/world-earth-roads/preintegration-v2/coast-contexts/coast-join-fjord-sandsea-south-context.png",
+      "sha256": "2e466c2061884e27709d91bc07241fb65e68c149773397fb77deaa0281235109",
+      "native_size": [
+        650,
+        762
+      ],
+      "mode": "RGB",
+      "bytes": 832499
+    }
+  ],
+  "displayFrame": {
+    "left": 2174,
+    "top": 2756,
+    "width": 650,
+    "height": 762
+  },
+  "referenceNativeFrame": {
+    "left": 0,
+    "top": 0,
+    "width": 650,
+    "height": 762
+  },
+  "processing": "Exact untouched native imagegen PNG copied byte-for-byte; no RGB editing, resizing or cropping.",
+  "scope": "Local central mixed grey/ochre physical coastal terrain repair, land above sea below, original west/east coastal continuation requested preserved. No new roads, architecture, people or text.",
+  "review_status": "Reference inspected before mandatory imagegen local edit. Generated native candidate saved promptly; parent owns independent final native/edge inspection and any contentFrame mapping if generator added padding. No visual success claim yet.",
+  "runtime_changed": false,
+  "docs_changed": false,
+  "app_changed": false
+}

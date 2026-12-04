@@ -1,0 +1,87 @@
+{
+  "project": "SutraZen",
+  "created_date": "2026-12-04",
+  "generator": "OpenAI image_gen.imagegen",
+  "revision": "v1",
+  "file": "game25D/earth-roads/assets/transition-effort-bamboo.png",
+  "native_size": [
+    1568,
+    1003
+  ],
+  "bytes": 4126276,
+  "sha256": "55e270522de9e7c63c30ebab1ca22ad9c22e50f88f5f4c8610c04b7747d25526",
+  "original_generated_png": "/workspace/generated_images/exec-70d2edde-28dc-4fb8-8ed9-70020031f09d.png",
+  "prompt_file": "transition-effort-bamboo.prompt.txt",
+  "prompt_sha256": "48a95ea6d44a4d9be6d62fa74f8e6c4c008427130cf04b9121fc5a01c55ba9d0",
+  "transparent_background": false,
+  "source_processing": "Exact native PNG copied without RGB editing, cropping, resizing or upscaling. Runtime normalization and outer alpha are parent integration work.",
+  "references": [
+    {
+      "file": "/workspace/artifacts/sutrazen-world-earth-roads/green-art-generation/effort-bamboo-context-used.png",
+      "native_size": [
+        1750,
+        1120
+      ],
+      "sha256": "7b61c7c2e8e3facb7340f9b95a962f2880c6fcdb98b6de3f735ce9a6e424257c",
+      "role": "Immutable clean full-frame runtime-context capture with exact atlas layout; NOT the earlier incorrect wisdom capture"
+    },
+    {
+      "file": "game25D/earth-roads/assets/bamboo-earth-roads.png",
+      "sha256": "b699498d37d03dd15cc78ecc0a49f331183cbbce0af2cd5a1c77f4bbc00f9925",
+      "role": "Approved bamboo/soil material and fine paint quality"
+    },
+    {
+      "file": "game25D/earth-roads/assets/effort-earth-roads.png",
+      "sha256": "34cc62571fb84f1ff796f97ebcc12663e3d57d7ddd2663eda66f5fab959059be",
+      "role": "Approved plain/soil material and fine paint quality"
+    }
+  ],
+  "requested_registration": {
+    "atlas_frame": {
+      "left": 6200,
+      "top": 2270,
+      "width": 1750,
+      "height": 1120
+    },
+    "context_size": [
+      1750,
+      1120
+    ],
+    "main_route_atlas": [
+      [
+        6833.75,
+        2811.25
+      ],
+      [
+        7190,
+        2811.25
+      ]
+    ],
+    "main_route_context": [
+      [
+        633.75,
+        541.25
+      ],
+      [
+        990,
+        541.25
+      ]
+    ],
+    "native_to_context_scale": {
+      "x": 1.1160714285714286,
+      "y": 1.1166500498504486
+    },
+    "note": "The source canvas is1568x1003, not1750x1120. Normalize full source to intended context rectangle. Source was not stretched/resampled on disk."
+  },
+  "scope": "Single opaque complete transition painting, plain to bamboo. Main warm-earth road, natural rock/bamboo canopy replacing upper grass tile, complete left waterfront village house and right bamboo hut/docks. No internal transparent crossfades.",
+  "review": {
+    "native_inspected": true,
+    "clarity": "Uniform sharp detailed painterly foliage, crops, rock, roof, wood posts and flowers across full frame. No new DOF or fog.",
+    "main_road": "Continuous warm-earth lane replaces all central mixed stone paving. No low kerbstone road edging. Road centre near requested normalized horizontal path.",
+    "landmarks": "Cave, cave stairs, village houses, windmill, waterfront houses, bamboo hut, docks and boats visually retain their composition/normalized positions. Small imagegen contour/detail changes exist; this is not a per-pixel unchanged claim. Actual road/foreground registration requires integration QA.",
+    "composition_fixes": "Top grass texture strip replaced by coherent solid hill/bamboo canopy/rock ridge; lower centre becomes a coherent wooded rocky bank instead of layered ghost plants and clipped house parts.",
+    "material_exceptions": "Structural steps, retaining walls, original wooden docks and bridge remain their materials.",
+    "limits": "Parent must apply only narrow outer blending and verify no foreground/collision mismatch; this child produced source art only."
+  },
+  "resolution_claim": "Native1568x1003, no4K claim; original context and generation output preserved."
+}
