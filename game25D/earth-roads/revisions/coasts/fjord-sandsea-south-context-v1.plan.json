@@ -1,0 +1,316 @@
+{
+  "nativeSize": [
+    1492,
+    1054
+  ],
+  "polygonsNative": [
+    [
+      [
+        230,
+        330
+      ],
+      [
+        242,
+        288
+      ],
+      [
+        268,
+        255
+      ],
+      [
+        300,
+        228
+      ],
+      [
+        340,
+        224
+      ],
+      [
+        380,
+        234
+      ],
+      [
+        420,
+        248
+      ],
+      [
+        455,
+        268
+      ],
+      [
+        485,
+        292
+      ],
+      [
+        520,
+        300
+      ],
+      [
+        560,
+        286
+      ],
+      [
+        600,
+        275
+      ],
+      [
+        640,
+        278
+      ],
+      [
+        680,
+        286
+      ],
+      [
+        720,
+        290
+      ],
+      [
+        765,
+        285
+      ],
+      [
+        810,
+        278
+      ],
+      [
+        850,
+        260
+      ],
+      [
+        885,
+        245
+      ],
+      [
+        920,
+        220
+      ],
+      [
+        950,
+        208
+      ],
+      [
+        985,
+        214
+      ],
+      [
+        1018,
+        238
+      ],
+      [
+        1048,
+        268
+      ],
+      [
+        1068,
+        305
+      ],
+      [
+        1092,
+        330
+      ],
+      [
+        1135,
+        346
+      ],
+      [
+        1180,
+        354
+      ],
+      [
+        1225,
+        365
+      ],
+      [
+        1270,
+        380
+      ],
+      [
+        1310,
+        399
+      ],
+      [
+        1340,
+        422
+      ],
+      [
+        1350,
+        457
+      ],
+      [
+        1340,
+        495
+      ],
+      [
+        1325,
+        525
+      ],
+      [
+        1350,
+        556
+      ],
+      [
+        1380,
+        592
+      ],
+      [
+        1410,
+        650
+      ],
+      [
+        1420,
+        690
+      ],
+      [
+        1400,
+        740
+      ],
+      [
+        1350,
+        780
+      ],
+      [
+        1150,
+        800
+      ],
+      [
+        900,
+        800
+      ],
+      [
+        650,
+        790
+      ],
+      [
+        400,
+        770
+      ],
+      [
+        270,
+        750
+      ],
+      [
+        210,
+        725
+      ],
+      [
+        185,
+        690
+      ],
+      [
+        175,
+        650
+      ],
+      [
+        180,
+        620
+      ],
+      [
+        200,
+        600
+      ],
+      [
+        190,
+        560
+      ],
+      [
+        200,
+        520
+      ],
+      [
+        210,
+        480
+      ],
+      [
+        220,
+        430
+      ],
+      [
+        225,
+        380
+      ]
+    ]
+  ],
+  "waterFeather": {
+    "radiusNative": 4,
+    "regionsNative": [
+      [
+        [
+          100,
+          600
+        ],
+        [
+          300,
+          600
+        ],
+        [
+          450,
+          630
+        ],
+        [
+          650,
+          640
+        ],
+        [
+          900,
+          650
+        ],
+        [
+          1150,
+          680
+        ],
+        [
+          1400,
+          680
+        ],
+        [
+          1492,
+          700
+        ],
+        [
+          1492,
+          1054
+        ],
+        [
+          100,
+          1054
+        ]
+      ]
+    ],
+    "bothSourceAndUnderlayPureSeaReviewed": true
+  },
+  "reviewSHA256": "3ca39b1503b92a8b87abdac31c36fc5ad92a573308446fb6d055f163b953e43c",
+  "source": "/workspace/artifacts/walkable-world/art-coasts/fjord-sandsea-south-context-v1.png",
+  "sourceSHA256": "e4172daef6201fb1c4b1902b1f01b142a59999f873cb9f516a17b9137c6fdba9",
+  "frame": [
+    2050,
+    2600,
+    1450,
+    1000
+  ],
+  "preview": "/workspace/artifacts/walkable-world/art-coasts/FS-south-wide-owned-whole-context-preview.png",
+  "previewWorldBounds": [
+    1850,
+    2400,
+    1850,
+    1400
+  ],
+  "parentPreparedManifestSHA256": "64c4552526a7d37183789ebc00107d0d3d61879e7170ef62be4070bdc4f8c650",
+  "bankNonbinaryOutsideDeclaredSea": 0,
+  "sourceRGBChanged": 0,
+  "phase": "Personally viewed full1492x1054 native and expanded1850x1400 source-frame context; candidate scoped visual pass pending root/baked normal",
+  "appMutation": false,
+  "notes": [
+    "FS2 upper field/pines remain authoritative outside this binary shore-only owner.",
+    "Grey outcrop/full flowering tree/central orange foreground are enclosed together; generated outer partial background groups are retired.",
+    "Water region is conservative below both old/new bank feet, including wave crests; no Gaussian on bank objects.",
+    "CPU diagnostic uses nearest logical registration rounding and1568 ocean tile, not browser proof."
+  ],
+  "personalObservations": [
+    "Old FSsouth top/right rectangular inland stamp is absent; FS2 upper dirt/pines are unchanged authority.",
+    "Grey cliff to orange ledges transitions with whole geological groups; full flowering tree is not split by2824.",
+    "Source-frame outer200logical margins inspected. No new hard rectangular inland corner or sliced dominant boulder seen.",
+    "Sea feather region personally checked on native master and omit underlay: starts below actual rock feet with a conservative open-sea margin; includes wave crests, not bank plants/rocks.",
+    "No final browser acceptance claim."
+  ]
+}

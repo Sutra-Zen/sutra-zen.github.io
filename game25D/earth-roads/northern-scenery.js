@@ -2,7 +2,7 @@ import {featherReviewedNorthernSnow} from './snow-edges.js?v=world-earth-roads-1
 import {retireReviewedNativeObjects} from './native-corrections.js?v=world-earth-roads-1';
 import {CONTINUOUS_PIECES,CONTINUOUS_SCENE} from '../continuous/layout.js?v=continuous-world-1';
 import {featherExteriorWater} from './water-edges.js?v=world-earth-roads-1';
-import {preparedArtRecord,releasePreparedArtURL} from './prepared-art.js?v=world-earth-roads-1';
+import {preparedArtRecord,releasePreparedArtURL} from './prepared-art.js?v=single-painted-world-1';
 
 const VERSION='world-earth-roads-1';
 const SOURCE_WIDTH=7500,SOURCE_HEIGHT=1500;

@@ -1,0 +1,44 @@
+{
+  "id": "fjord-clean-quay-and-road",
+  "dateUTC": "2026-12-04T14:43:36.517043+00:00",
+  "generator": "OpenAI image_gen.imagegen",
+  "transparent_background": false,
+  "source": {
+    "path": "/workspace/sutrazen-map/game25D/earth-roads/revisions/coasts/fjord-clean-quay-and-road-v1.png",
+    "nativeSize": [
+      1671,
+      941
+    ],
+    "bytes": 3388939,
+    "sha256": "f117fa263840dbca562adc92dbfcd0056dcbc2ef0f4f5b7820ca2e169d33595b"
+  },
+  "originalGeneratedPNG": "/workspace/generated_images/exec-76e8d7a5-3ec1-4a53-bf66-d2b65b48100b.png",
+  "reference": {
+    "path": "/workspace/sutrazen-map/game25D/earth-roads/assets/fjord-earth-roads.png",
+    "nativeSize": [
+      1671,
+      941
+    ],
+    "bytes": 3474710,
+    "sha256": "39e3b9046ee70875fa989ef7f5104027c1943bfcfa2a5e9af6285efd823fdb34"
+  },
+  "promptFile": "/workspace/sutrazen-map/game25D/earth-roads/revisions/coasts/fjord-clean-quay-and-road-v1.prompt.txt",
+  "promptSHA256": "e78faa00a8c2bb498bf1d009f0b796eb0f950dc473465242fb9f6fe14d77e01e",
+  "processing": "Selected native PNG copied byte-for-byte. No crop, resampling, resizing, RGB edits, alpha edits or upscaling. Root owns explicit scene registration and offline composition.",
+  "resolutionClaim": "Actual native size only; not a 4K claim.",
+  "runtimeChanged": false,
+  "nativeInspection": {
+    "selectedPNGMatchesGeneratedBytes": true,
+    "candidateSizeEqualsReference": true,
+    "imageMode": "RGB",
+    "alphaExtrema": [
+      255,
+      255
+    ],
+    "viewedReferenceBeforeGeneration": true,
+    "viewedGeneratedOriginal": true,
+    "finding": "Near projecting quay is a complete broad clean light-stone landing, with front rope bollards/crates/columns removed. Organic landward earth transition replaces the old rectangular break. Pavilion, rear pier and moored ferry remain complete; two low road saplings removed; far inside-seawall promenade is soil.",
+    "runtimeChangedByThisAgent": false,
+    "limitation": "Native-source visual acceptance only. Final prepared masks, source ownership restoration, collision/full-foot clearance, safe shore/boat docking and actor occlusion are parent integration/QA scope."
+  }
+}

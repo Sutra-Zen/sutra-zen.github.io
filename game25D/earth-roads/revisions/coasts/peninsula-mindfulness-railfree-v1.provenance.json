@@ -1,0 +1,44 @@
+{
+  "id": "peninsula-mindfulness-railfree",
+  "dateUTC": "2026-12-04T14:43:36.436006+00:00",
+  "generator": "OpenAI image_gen.imagegen",
+  "transparent_background": false,
+  "source": {
+    "path": "/workspace/sutrazen-map/game25D/earth-roads/revisions/coasts/peninsula-mindfulness-railfree-v1.png",
+    "nativeSize": [
+      1158,
+      1359
+    ],
+    "bytes": 2553040,
+    "sha256": "91393552ebcec15a081654fab1d3d9136534eec05445a8d72603314ec751d9ec"
+  },
+  "originalGeneratedPNG": "/workspace/generated_images/exec-1f6f8381-0cca-4d90-9206-37f46c6f5576.png",
+  "reference": {
+    "path": "/workspace/sutrazen-map/game25D/earth-roads/assets/peninsula-head-mindfulness.png",
+    "nativeSize": [
+      1158,
+      1359
+    ],
+    "bytes": 2548131,
+    "sha256": "5224003547e79722d2f3df82bb58c893dc0979696de7038b465c4d45539fbe89"
+  },
+  "promptFile": "/workspace/sutrazen-map/game25D/earth-roads/revisions/coasts/peninsula-mindfulness-railfree-v1.prompt.txt",
+  "promptSHA256": "92107860125960aa33e370a5527bb88f7cd7eed7eaed709a3a3d08d1f38c4263",
+  "processing": "Selected native PNG copied byte-for-byte. No crop, resampling, resizing, RGB edits, alpha edits or upscaling. Root owns explicit scene registration and offline composition.",
+  "resolutionClaim": "Actual native size only; not a 4K claim.",
+  "runtimeChanged": false,
+  "nativeInspection": {
+    "selectedPNGMatchesGeneratedBytes": true,
+    "candidateSizeEqualsReference": true,
+    "imageMode": "RGB",
+    "alphaExtrema": [
+      255,
+      255
+    ],
+    "viewedReferenceBeforeGeneration": true,
+    "viewedGeneratedOriginal": true,
+    "finding": "Single low broad horizontal wood-plank crossing, no parapets, lamps or medallions. Both earth mouths, rooted pines and complete natural channel banks remain.",
+    "runtimeChangedByThisAgent": false,
+    "limitation": "Native-source visual acceptance only. Final prepared masks, source ownership restoration, collision/full-foot clearance, safe shore/boat docking and actor occlusion are parent integration/QA scope."
+  }
+}

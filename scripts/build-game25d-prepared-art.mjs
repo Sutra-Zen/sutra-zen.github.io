@@ -10,7 +10,7 @@ import crypto from 'node:crypto';
 import assert from 'node:assert/strict';
 import {inflateSync,deflateSync} from 'node:zlib';
 import {fileURLToPath,pathToFileURL} from 'node:url';
-import {PREPARED_ART_DESCRIPTOR_POLICY,PREPARED_ART_DESCRIPTOR_TOLERANCE} from '../game25D/earth-roads/prepared-art.js?v=world-earth-roads-1';
+import {PREPARED_ART_DESCRIPTOR_POLICY,PREPARED_ART_DESCRIPTOR_TOLERANCE} from '../game25D/earth-roads/prepared-art.js?v=single-painted-world-1';
 
 const ROOT=fileURLToPath(new URL('../',import.meta.url));
 const OUTPUT=path.join(ROOT,'game25D/earth-roads/prepared');
@@ -134,7 +134,7 @@ try{
   await context.addInitScript(()=>{window.__SUTRAZEN_BUILD_NATIVE_ART__=true;});
   page=await context.newPage();page.on('pageerror',error=>report.errors.push(String(error)));page.on('response',response=>{if(response.status()>=400&&!response.url().includes('favicon'))report.http.push({status:response.status(),url:response.url()});});page.on('requestfailed',request=>report.requestFailures.push({type:request.resourceType(),url:request.url(),failure:request.failure()?.errorText}));
   await page.goto(BASE+'/googlee0c995331ec518ae.html');
-  const entries=await page.evaluate(collectBrowserArtwork,{version:VERSION,requireRaw:true});
+  const entries=await page.evaluate(collectBrowserArtwork,{version:'single-painted-world-1',requireRaw:true});
   northernMounted=true;report.nativePreparationMS=await page.evaluate(()=>window.__preparedNativeBuildMS);report.browser=await page.evaluate(()=>navigator.userAgent);
   assert(entries.length>0,'No native artwork prepared');
   const assets={regions:{},scenery:{},northern:{},materials:{}};
@@ -169,7 +169,7 @@ try{
   try{
    await compiledContext.addInitScript(()=>{window.__preparedCanvasCount=0;const create=Document.prototype.createElement;Document.prototype.createElement=function(name,...args){if(String(name).toLowerCase()==='canvas')window.__preparedCanvasCount++;return Reflect.apply(create,this,[name,...args]);};});
    const compiledPage=await compiledContext.newPage(),requests=[],errors=[],http=[];compiledPage.on('request',request=>requests.push({type:request.resourceType(),url:request.url()}));compiledPage.on('pageerror',error=>errors.push(String(error)));compiledPage.on('response',response=>{if(response.status()>=400&&!response.url().includes('favicon'))http.push({status:response.status(),url:response.url()});});
-   await compiledPage.goto(BASE+'/googlee0c995331ec518ae.html');const compiled=await compiledPage.evaluate(collectBrowserArtwork,{version:VERSION,requireRaw:false});
+   await compiledPage.goto(BASE+'/googlee0c995331ec518ae.html');const compiled=await compiledPage.evaluate(collectBrowserArtwork,{version:'single-painted-world-1',requireRaw:false});
    assert.equal(compiled.length,entries.length,'Every native prepared asset must use the compiled path');assert(compiled.every(entry=>entry.precompiled&&!entry.url.startsWith('blob:')),'Compiled assets must be ordinary file URLs');
    const canvasCount=await compiledPage.evaluate(()=>window.__preparedCanvasCount);assert.equal(canvasCount,0,'The compiled native preparation must not create canvases');
    const originals=requests.filter(request=>request.type==='image'&&!request.url.includes('/earth-roads/prepared/'));assert.deepEqual(originals,[],'Compiled preparation requested an unprepared original');assert.deepEqual(errors,[]);assert.deepEqual(http,[]);

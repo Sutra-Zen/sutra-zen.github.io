@@ -1,7 +1,7 @@
 import {createKitten} from '../game3D/kitten.js?v=dot-eyes-1';
 import {applyArtCharacters} from '../game3D/art-study/characters.js?v=joy-walk-world-1';
 import {applyArtMaterials} from '../game3D/art-study/materials.js?v=joy-walk-world-1';
-import {createActorShadow} from '../game3D/art-study/actor-shadow.js?v=joy-walk-world-1';
+import {createPaintedContactShadow,PAINTED_CONTACT_SHADOW} from './contact-shadow.js?v=single-painted-world-1';
 import {createWalkCycle} from '../game3D/walk-cycle.js?v=joy-walk-world-1';
 
 const clamp=(n,a=0,b=1)=>Math.max(a,Math.min(b,n));
@@ -92,7 +92,7 @@ export function createPaintedTraveller(THREE,{
   host,projection=createPaintedProjection(),heightAt=()=>0,phone=false,
   canvasSize={width:320,height:320},pixelRatio=globalThis.devicePixelRatio||1,
   maxPixelRatio=3,initialPosition={x:0,z:0},initialYaw=.22,
-  sunDirection={x:-4,y:16,z:6},shadowOpacity=.24,shadowSoftness=2.4,createAttachment=null,
+  sunDirection={x:-4,y:16,z:6},shadowOpacity=PAINTED_CONTACT_SHADOW.opacity,shadowSoftness=PAINTED_CONTACT_SHADOW.softness,createAttachment=null,
 }={}){
   if(!THREE||!host?.append)throw Error('Painted traveller requires Three.js and a canvas host.');
   const width=Math.max(128,Math.round(finite(canvasSize.width,320))),height=Math.max(128,Math.round(finite(canvasSize.height,320))),ppu=projection.pixelsPerWorldUnit;
@@ -113,12 +113,8 @@ export function createPaintedTraveller(THREE,{
   const gait=createWalkCycle(THREE,{kitten,strideLength:1.65,lift:.22,lockFeet:true});
   const contacts=createTerrainFootContacts(THREE,{kitten,gait,heightAt});
   kitten.traverse(node=>{if(node.isMesh){node.castShadow=false;node.receiveShadow=false;}});
-  const shadow=createActorShadow(THREE,{scene,renderer,sun,companionGroup:kitten,phone});
-  const receiver=scene.getObjectByName('actual moving-kitten ground shadow'),oldGeometry=receiver.geometry;
-  const opacity=clamp(finite(shadowOpacity,.24)),softness=clamp(finite(shadowSoftness,2.4),.1,8);
-  receiver.material.uniforms.opacity.value=opacity;receiver.material.uniforms.texel.value.multiplyScalar(softness);
-  receiver.geometry=new THREE.PlaneGeometry(6,6,phone?16:24,phone?16:24);oldGeometry.dispose();
-  const receiverPosition=receiver.geometry.getAttribute('position'),receiverBase=receiverPosition.array.slice();
+  const opacity=clamp(finite(shadowOpacity,PAINTED_CONTACT_SHADOW.opacity)),softness=clamp(finite(shadowSoftness,PAINTED_CONTACT_SHADOW.softness),.1,8);
+  const shadow=createPaintedContactShadow(THREE,{scene,kitten,heightAt,opacity,softness}),receiver=shadow.receiver;
   const attachment=typeof createAttachment==='function'?createAttachment({THREE,scene,kitten,receiver,phone}):null;
   const previous=new THREE.Vector3(),cameraAim=new THREE.Vector3(),projectedOrigin=new THREE.Vector3(),localPoint=new THREE.Vector3();
   let disposed=false,dirty=true,active=false,frames=0,lastDraw=-Infinity,lastNow=0,lastDistance=0,lastFootError=0,currentYaw=initialYaw,currentRatio=clamp(pixelRatio,1,maxPixelRatio),displayScale=1;
@@ -129,15 +125,13 @@ export function createPaintedTraveller(THREE,{
     projectedOrigin.copy(kitten.position).project(camera);
     element.style.left=(-((projectedOrigin.x*.5+.5)*width))+'px';element.style.top=(-((1-(projectedOrigin.y*.5+.5))*height))+'px';
   }
-  function fitReceiver(){
-    receiver.position.set(kitten.position.x,kitten.position.y+.008,kitten.position.z);
-    for(let i=0;i<receiverPosition.count;i++){
-      const x=receiverBase[i*3],z=-receiverBase[i*3+1];
-      receiverPosition.setZ(i,readHeight(heightAt,kitten.position.x+x,kitten.position.z+z,kitten.position.y)-kitten.position.y);
-    }
-    receiverPosition.needsUpdate=true;receiver.geometry.computeBoundingBox();receiver.geometry.computeBoundingSphere();
-  }
   function getProjectedFoot(){return projection.project(kitten.position);}
+  function getYaw(){return kitten.rotation.y;}
+  function getProposedYaw(heading,dt=1/60){
+    if(!Number.isFinite(heading))return currentYaw;
+    const seconds=clamp(finite(dt,1/60),0,.1),turn=THREE.MathUtils.euclideanModulo(heading-currentYaw+Math.PI,Math.PI*2)-Math.PI;
+    return currentYaw+turn*Math.min(1,seconds*14);
+  }
   function update({position,heading,yaw,distance,moving,dt=1/60,now=lastNow+dt*1000,teleport=false,displayScale:nextScale}={}){
     if(disposed)return false;
     contacts.beforeGait();previous.copy(kitten.position);const previousYaw=kitten.rotation.y;
@@ -169,7 +163,7 @@ export function createPaintedTraveller(THREE,{
   }
   function render(now=lastNow){
     if(disposed||(!dirty&&now-lastDraw<250))return false;
-    if(attachment?.usesGroundShadow?.()!==false){shadow.tick(now,active||dirty);fitReceiver();}else receiver.visible=false;
+    if(attachment?.usesGroundShadow?.()!==false)shadow.tick();else receiver.visible=false;
     attachment?.beforeRender?.({now});renderer.render(scene,camera);frames++;lastDraw=now;dirty=false;return true;
   }
   function reset(position=initialPosition){return update({position,teleport:true,dt:0,now:lastNow});}
@@ -177,14 +171,14 @@ export function createPaintedTraveller(THREE,{
     projectedFoot:getProjectedFoot(),projection:{origin:projection.origin,pixelsPerWorldUnit:ppu,pitch:projection.pitch},
     camera:{fixed:true,position:camera.position.toArray(),quaternion:camera.quaternion.toArray(),frustum:[camera.left,camera.right,camera.top,camera.bottom]},
     canvas:{width,height,pixelRatio:currentRatio,displayScale,offset:{x:parseFloat(element.style.left),y:parseFloat(element.style.top)}},
-    composedRootProjectionError:lastFootError,gait:gait.inspect(),terrainContacts:contacts.inspect(),shadow:{...shadow.inspect(),terrainReceiver:true,vertices:receiverPosition.count,opacity,softness,sunDirection:sun.position.toArray()},
+    composedRootProjectionError:lastFootError,gait:gait.inspect(),terrainContacts:contacts.inspect(),shadow:{...shadow.inspect(),vertices:receiver.geometry.getAttribute('position').count,sunDirection:sun.position.toArray()},
     art:artInfo,...(attachment?{attachment:attachment.inspect?.()??null}:{}),render:{frames,drawCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles},distance:lastDistance,moving:active,disposed};}
   function dispose(){
     if(disposed)return;disposed=true;
     const geometries=new Set(),materialSet=new Set(),textures=new Set();
     scene.traverse(node=>{if(node.geometry)geometries.add(node.geometry);for(const material of [].concat(node.material||[])){materialSet.add(material);for(const value of Object.values(material))if(value?.isTexture)textures.add(value);}});
-    textures.add(receiver.material.uniforms.silhouette.value);for(const geometry of geometries)geometry.dispose();for(const material of materialSet)material.dispose();for(const texture of textures)texture.dispose();attachment?.dispose?.();renderer.dispose();renderer.forceContextLoss();element.remove();
+    for(const geometry of geometries)geometry.dispose();for(const material of materialSet)material.dispose();for(const texture of textures)texture.dispose();attachment?.dispose?.();renderer.dispose();renderer.forceContextLoss();element.remove();
   }
   update({position:initialPosition,teleport:true,dt:0,now:0});
-  return {element,update,render,reset,getProjectedFoot,setDisplayScale,inspect,dispose};
+  return {element,update,render,reset,getProjectedFoot,getYaw,getProposedYaw,setDisplayScale,inspect,dispose};
 }

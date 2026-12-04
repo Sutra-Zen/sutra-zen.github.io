@@ -1,3 +1,68 @@
+# 2026-12-04 — 道路全寬、完整橋景與單一 2.5D 入口
+
+本節記錄已實作來源與已通過的本地限定驗證；bake11、最後 CPU 物理、海岸／北境可見範圍、限定樹前景、船行、自動下一關、responsive 道路／港口及 WebKitGTK 已依各自來源快照完成。發布與正式站證據尚未完成。基準 main `2a19c58fa5b417c476b507f00b8f707d4da2510d`，分支 `feat/walkable-world-and-single-entry`。
+
+作者確認本批開始執行，要求全面核對看得見的暖黃土路與可走範圍，減少路上突出物／錯誤遮擋，改善上下船，並把原 `/game/` 改為直接進入現行連續 2.5D。最後畫質指示優先於先前縮容量討論：保留原生清晰度，本輪不做降解析度、有損轉檔、複雜載入優化或離線 App。
+
+## 實作範圍
+
+- `game/index.html`、`play/journey/`、`play/map-mode.js`、`play/navigation.js`、`play/game-shell.js` 與城池／書架／reader bridge：現行入口及返回統一連續山海，必經開場、進讀前場、讀畢後場、模組通知與結局仍由原 store／story／pending 流程控制。十四本原內容、原典、中英對照、閱讀資格、完成憑證與備份 schema 保留。十四本 HTML 各僅修改共用 bridge 的版本 query，避免舊快取回錯地圖。
+- `game2D/index.html` 是原基準 `/game/index.html` 的精確副本，SHA `04a7a3613eeed6263c095bd7c09427996a9b7c7f64ca492f7525bf5f55171e91`。builder 固定檢查該副本，不再從可變模板覆寫。`/game3D/` 保留可直接啟動的暫存版本；現行 UI 沒有模式選單或暫存版本連結。
+- `game25D/continuous/painted-roads.js`、`terrain.js`、`navigation.js`：依實際新圖建立完整黃土路、木橋、路肩／路口／樓梯前庭與碼頭行走面；在新來源擁有的範圍退去舊路／舊障礙，保留真物件與水界。新地面用連續高程，修正肩路高度跳動。F2 使用新 914×1720 原生配準，半島下段依真正 Phead 所有權描路，不能再沿舊 816×1927 島頸開岩石／擋黃土。
+- 全圖 `CONTINUOUS_TRAVEL_SPEED=8.4`，陸、海與半島一致。找路使用同一速度及真移動器，安全直線可縮短海上繞行；不以跳躍開書或放寬岩岸來求路。
+- `northsea/boat-model.js`、新 `boat-footprint.js`、`painted-traveller.js`、新 `contact-shadow.js` 與 `region-scene.js`：船客 scale 1.0，與路上貓同尺寸；船身同步放大。實際船體輪廓含保守餘量，碰撞檢查當前／下一個平滑角度與中間轉向，不縮船換通行。移除 wake；陰影貼腳，無新增 shadow render pass。
+- 八個真正碼頭採方向性短距離自動交接，兩向均驗乾地完整腳掌及安全水面完整船體；純沿岸移動不自動跳海，`dt=0` 不交接。交接立即同步畫面、步態與存檔。兩個峽灣港口提供明確上下船標示；最後手機測試另修世界標示的 CSS 縮放原點，保留總覽標示原點，沒有改交接條件、碰撞或避讓餘量。
+- `display-landmarks.js`：半島四標示「正精進、正語、正業、正命」共用舊聚合關卡資格；北境四名稱依作者文字。沒有新增讀本數或新授予完成行為。
+
+## 原生美術與組圖
+
+當前採用 20 份唯一的新原生 PNG：W／B／E／F／S 五張母圖、EB 接景、九張原海岸／半島圖，以及本輪最後五張完整接景。原生成 PNG、完整提示、provenance 與舊原圖逐檔保留；兩個 revisions 目錄共存 24 份原生 PNG，含未採用與中間候選，實際選用仍為 20 份；現選 registry 為 mainland、coast 及新 `coastal-object-revisions.js`。新清稿是重繪，不能宣稱畫素同舊原圖；世界 logical 大圖不是單張生成解析度。全部尺寸、frame/crop、五張新圖三種 SHA 與精確方案見 [美術來源與準備紀錄](walkable-world/artwork.md)。
+
+王都瀑布北岸改單一完整寬木橋，無舊中途石台／扶手／突出柱。母圖 v3 另以 `wisdom-complete-timber-context` 裁取同源橋身與水下脈絡，壓過 BW 舊石／水長方形；不是再次重繪或以舊圖修補。平原道路上的兩間前排屋移除，後農舍樹幹與屋簷分開；新 EB 圖移除原來源左緣半片舊屋頂，保留完整咖啡屋、碼頭與鄰樹。竹林路上綠斑修整。半島三橋皆無扶手木板、孤燈及重複港口退去，中央四區改低矮完整佈置。峽灣兩株路樹、舊碼頭柱／繩柱／箱群退去；燈塔外側仍可閱讀，本體不可穿入。
+
+最新 F／P 頸部接景採 `fjord-peninsula-continuous-entry-v3`，raw 860×1829、SHA `c0d9c5da900b4f66167e8b5fe95309643cf8e2f9607e1a550afcd52516dc6b20`；crop `[0,430,860,969]` 配準 world `[0,3500,400,450]`，行走座標的 registeredNative 為 860×969。v1／v2 候選不採用，原來源／不合原因保留。岩岸採完整物件 binary 所有權，只有核定裸土與真正深海做有限 alpha 接色；右外緣全海浪帶歸零配方保持，bake11 原生準備及可見完整岸景已通過；操作／跨瀏覽器限定證據見下節。
+
+最新 FS2 接景為 `fjord-sandsea-clean-quay-v2`，raw 1397×1126、SHA `3e61a927e724625112cd3e1dc543ae488cf7d691d6e6ea098f51759835461ae2`，既有 world frame `[1720,1830,1450,1170]`。它清除接景在 S2 前庭覆回的舊小草石／赭色突物；最後可見裸土路幅與程式輪廓已有下節列明的完整腳掌與限定實圖驗證。
+
+六處完整物件方案已進 APP，最後 bake11／check 完成來源穩定的 69 份 PNG 原生準備：97,002,555 pixels／172,611,922 bytes，完整解碼 RGBA 為 388,010,220 bytes；69 份均 RGBAEqual，PNG bytes／SHA 精確等同 bake5–10。最後 input-set `609a3bd876470ff67b2d3f2e2fd187da46e8f6c612c9e2429e6e01959b646d4c`、manifest `5f7bf25d6ff2f853b812af2cdd3d14483b716d2a4aa2f9621986b6f3fdb95999`。報告 `/workspace/artifacts/walkable-world/prepared-build-final11/report.json` SHA `c5fcdbfff805011ac398473c2012c2248cc5c729d548ca1634c6f9ab944e169f`；約 23.3863 秒僅是離線準備時間。原生 smoke-v3 六項 sourceStable、不透明物件 RGB 每畫素相同，未啟動遊戲。bake4 準備成功後仍查出舊接景矩形，bake5／6 後也有物理缺陷；歷史 input／manifest、失敗與修正均保留於 artwork。
+
+最後五張新圖／採用 frame：FS 南岸 `1492×1054 → [2050,2600,1450,1000]`；BW 南岸 `1029×1528 → [8982,3032,650,954]`；EB 南岸 `1173×1341 → [6890,3300,700,800]`；BW 北岸整景 `1233×1276 → [8680,1720,1450,1500]`；SE 南岸整景 `1434×1097 → [3600,2800,1700,1300]`。SE 北岸重用舊 `980×1604`，不增加新圖數。source ownership 以整叢竹、整棵樹與石圈、整岸腳處理；狹窄 L 貼片與全類海岸提前的兩種方案均實際檢視後淘汰，不能再採用。
+
+六個 `nativeOwnership` 的實物不做 Gaussian 寬幅淡化，只有核定真海 σ4 native alpha；海區碰 PNG 外框時做收零，保留白浪自然接合。BW／SE 寬景以相同 canonical ID 改 frame，設定 `afterTimber=true`、`ownerLayerOrder=100`，共用排序也供前景來源判斷，避免舊 W context 蓋回新樹基。原木橋可見 bbox 與 BW owner 原生格點交集為 0；木橋仍用完整 V3。新花丘完整樹圈有位置差，花徑、讀點與支承已按新圖重對。bake5 後 W 真木板對角裁切及 BW 高度約 3.984 px 差異先修正；原 atlas `(9610,2540)` fixture 未移動，反投影誤差約 `1.44e-9` px。其後獨立木板完整上橫列又抓出四個邊緣腳掌與花壇 protected 範圍的 owner precedence 衝突，限定修 boolean、不移周界／fixture。原樹前後路線又找出上側裸土缺口，依原 19 腳掌／4 直段修正，未靠繞路或移腳點過關。
+
+最後樹前景採 `game25D/continuous/native-tree-foreground.js`，目前 SHA `e581e27bcdb04a8783e64e157985c6160a2ec61a71150b81fb97c134194ecd96`；bake9 驗證時為 `888f4ea95307717f106f41ff71a63a93b5b0b22b546d8647cfca9563d6fbd979`，僅刪一個末尾 LF，完整程式／資料前綴精確相同。4 外輪廓、41 真背景孔洞、2,990 原生點，重用同一 BW 寬景 prepared PNG／frame，真樹根僅為深度錨；最後修正為輪廓資料，不新增 bitmap／renderer／tick。原 bake7 13 圖的小貓頭頸蓋低粉紅樹枝失敗及獨立 review 漏看經過保留；bake9 三視窗與真 old→reading→front→reading→old 往返另驗接受，不能回填原 13 圖全 PASS。
+
+沿用原 PNG／進場前完整解碼；無 WebP、降採樣、有損壓縮或新分區載入。無損 IDAT 不改解碼畫素，不能據此承諾首次載入或整包容量問題已解決。未製作 App、Service Worker 或離線包。
+
+## 已有證據與範圍
+
+- 入口元件 `docs/single-game-entry/validation.json` SHA `501cd7d1a033e140e7d8726b27f8bc797b49c1ddb6669b20293584060314192d`：36 個現行入口案例及 2 個實際暫存版本啟動通過；254 個保護比較為 240 個逐位元組相同＋14 個讀本精確 query 例外。獨立只讀複核確認目前所有該報告列出的 owned/routing hashes 仍一致，14 個例外還原 query 後均等同基準，`game2D` 仍精確等同原 `game/index.html`。這是入口元件證據，不代替本輪最終美術／地形驗證。
+- 最新只讀來源鏈 `/workspace/artifacts/walkable-world/documentation-drafts/current20-native-source-byte-chain.json` SHA `c5fdc56924549c95b5d0381f7357e0ef284b556627f007c0b3e640578ca9d1b5`：20 份選用 PNG 的 registry／provenance 尺寸、來源 SHA、提示 SHA 及工具原檔逐位元組一致；6 個方案 SHA 精確等同 registry `reviewSHA256`；`earth-roads/assets` 相對基準零 diff。來源原檔不改與 prepared 裁框／alpha 操作分開記錄。
+- 原生圖片有雙人獨立檢視。實際 dev1 發現 W 斷木橋下面的舊石／水片及 E 半片屋頂，按真 source/frame 查明是 BW／EB 接景覆蓋，非直接歸咎前景 ID。dev2 原始瀏覽器截圖已確認兩者消失、完整木橋及店屋鄰樹連續；這些只證明當時 W／E 修正，不能作為後改 F2／S2 的最終證明。
+- 前一來源 movement 12 項曾通過 49 條路線／3,800 個腳掌、304 次動作、21 趟旅程／13,384 幀及 28 條交接／28 個非中央靠岸點；這是該次物理來源的歷史證據。BW 整景後又有花丘、花徑及最後 W／BW 高度修正，新來源須重新凍結與核對，不把舊成功當新圖全通。初輪 F2 配準、貼片、舊 oracle 或 harness 失敗仍保留各自原因。
+
+- 最後 CPU 物理 `/workspace/artifacts/walkable-world-movement/regression-upper-fruition-soil-final/report.json` SHA `1016028bd89a4911e96ecc77a84f299b751c2090b17e5b8c5d3626e46f0261ae`：14 組通過、來源穩定，62 路線／4,675 腳掌、374 動作、21 趟實際平滑轉向旅程／13,359 幀、28 交接方向與 28 非中央靠岸。獨立原 72 路線／5,926 腳掌／35 負例、13 普通視窗原腳點及原 19 腳掌／4 直段均通過，沒有移原 fixture、放寬半徑或換 nearest。CPU 與 browser 證據分開。
+- bake7 的 13 普通視窗為精確原腳點、來源穩定；六處新海岸與三個北境可見完整物件範圍接受，原 W 樹枝遮擋使原整體 13 不通過。獨立 review SHA `92ea5f77ba71325f267b540ecb6007913f91c186093fd43e5be2622fe9172f74` 仍保留該失敗。EB 北岸 47 點曲邊旁完整蕨／兩灰石之間少量草筆觸密度差列為 minor，非矩形、半竹或半岩，不宣稱全圖零筆觸差。
+- 最後樹前景 5 組 CPU／全部孔洞通過、來源穩定；bake9 三普通圖及放大頭頸診斷經 root 親看，獨立 review `/workspace/artifacts/walkable-world/art-coasts/final-bake9-tree-foreground-independent-review.json` SHA `2dface85f468c727c5226da5a8c96935ab9cad41681cf3ad4adedc6c4a8f89f4` 接受限定靜圖修正。真原圓盤 old→reading→front→reading→old 功能往返保持同 canvas／進度，前景 front→back→front、沒有阻路或繞行，root 已親看真正輸入 before／front／returned 三張原 PNG，另存該目錄 `root-original-visual-review.json` SHA `c8fe1cd219ee61fbeabc7d317fd9e56eb4e86ecb8df3746229154762f22b7359` 接受真孔、前後深度且無整土塊誤遮；功能原報告仍留 `functional-pass-original-visual-review-pending`，不改寫其原 metadata。
+- 真圓盤王都木板兩條完整橫列 `[275,180]→[930,180]`、`[230,245]→[910,245]` 的雙向往返在 bake7 來源穩定完成。早先 17 道路與 8 港口 browser 證據以最後支承、高度及方向交接合約重綁，`component-rebind-final-bake9/report.json` 明列為 component scope；不是重新跑完全部17／8。
+- bake9 真船八向、同投影船陸貓 scale 1.0、原岸邊反航及短程正常轉向恢復通過，保持同 canvas／進度、速度 8.4。`actual-boat-headings-certified-west-bay-bake9/report.json` SHA `f97f7979be681e6f47f5299b27f4398363e7bc550cf80380cc5f614e79ed3e8d`，root 親看全部 13 張原 PNG；該目錄 `root-original-visual-review.json` SHA `6e5dec709580f328b9cb97bb43aef01ab3e3bd7ccd67a195cfcaab65577b0827`。原累積近碼頭八向測試在東向觸固定渡船木身的失敗保留，未放寬 hull／水域；新測試使用先由原圖指定的開闊西灣 atlas `(632.5,2425)`，每向重置同一腳點及前一基準朝向。完整平滑轉向矩陣另驗 128 軌跡／1,312 船體幀，沒有用移動累積後的未證明位置代替開闊水面。
+- bake9 真按鈕兩段海上自動下一關 `actual-sea-next-fjord-final-bake9/report.json` SHA `9ff637a65a9faf6d67148700cb618406d3e48bd76dbddbbdc745aa7329eb3449` 通過；F 海口與北境入口皆回到峽灣 `confidence_lagoon` 岸上，同 canvas／進度與速度 8.4。F 範圍最低 world x 為 56.04167，遠港參考 43.80208，未先繞至西遠港；北境入口到海口前的必要接近段分開判定。root 親看四張 before／after 原 PNG，review SHA `f365515886024cd947156078d79ff34b0a9832ed2c4cf61c8a37fb03ee2db6da`。
+- bake9 responsive 道路四案 `actual-responsive-roads-final-bake9/report.json` SHA `efd8190df6ea863c3aaa4af3fcb517a8044cf38f7655f02009906ccdd8a7d289` 通過，同一平原上路幅在 1024×768 DPR2、768×1024 DPR2、390×844 DPR3、844×390 DPR3 真圓盤往返；不是全部 72 路線乘四種視窗。QA 親看 12 張 before／after／returned 原 PNG，獨立 personal review SHA `7cded8564f8d34772ff1349fd1f71204fc92f62a5b8538eec5b5a3edeea9a2da`。
+- bake10 手機直／橫港口實際上下船 `actual-phone-port-portrait-final-bake10/report.json` SHA `30a6885a106197f67bdeb102435f96745f89ee7dfeaa0004dc7ef265e4b6ff23`、橫向 `actual-phone-port-landscape-final-bake10/report.json` SHA `aa78bc886299cc7ee94c62f2b30b727a046ff1f5661039edc16d5cad84c01bd9` 均通過、sourceStable／browserClosed。各三個岸上／安全水面／返岸階段的標示原點均為 0 0、角色避讓重疊面積 0、全在視窗內；實際與預期位置誤差各不逾 0.01530／0.01255 CSS px。QA 親看合計六張原 PNG 並保存兩份 personal review，root 另親看兩張安全水面原圖。bake9 原手機失敗保留：CSS 縮放原點造成約 11.9 px 垂直／16.98 px 水平偏移，bake10 只加世界標示 `transform-origin:0 0`，總覽保持 `50% 100%`；沒有改 fixture、斷言、物理或避讓餘量。
+- bake10 原生 Linux WebKitGTK 六案 `native-focused-final-bake10/report.json` SHA `e46fc8762dd5dc474ec2320174bf17562763a2eb15f37978a0d41dd0bdce3087` 通過、來源穩定且六個 session 關閉；每案正常掛入 69 PNG，普通鏡頭、正常 CA、`acceptInsecureCerts=false`，沒有私有 build／CSS／camera override。QA 親看王都完整木橋、峽灣碼頭、完整尺寸船、北境慧島前樑、原樹腳點及竹林淨路六張原 PNG，personal review SHA `976555fb2ab9d2c9250faa07bd3cdcf31c1c754e87e52c735ac5c009ed4f1c37`；root 另親看船、北境前樑及原樹腳點。這是限定普通畫面驗證，不等於 GTK 重跑全部路線。
+- bake11 只刪 `native-tree-foreground.js` 與 `northsea/native-object-ownership.js` 各一個末尾 LF，完整程式／資料前綴精確相同；`final-whitespace-only-hygiene/equivalence.json` SHA `66f148f2be58f7d75c076cdb9ee073910552bd6ebc8d6ab686a7c92df4980278` 留證。bake9→10 僅世界港口標示 CSS 原點修正，10→11 僅末尾空行，已完成操作按原來源快照保存，不宣稱全部在 bake11 重跑。功能原報告的 `functional-pass-original-visual-review-pending` 不改寫，後續原圖接受另存 review。
+- 最新可攜索引為 [validation.json](walkable-world/validation.json)。本地已列明驗證範圍通過；原生準備、CPU、實際輸入及限定原圖接受分列，未擴大為全圖零差異或實機效能。
+
+## 本地完成與發布狀態
+
+1. 最後 bake11／check、原生源鏈、物理、獨立完整腳掌、原點精確與限定樹深度驗收已記錄；保持 APP／來源凍結。`artwork.md` 保留二十份來源、六方案、最新容量／input／manifest 與歷次失敗。
+2. 船八向、相同投影尺度與反航、兩段海上自動下一關、四個 responsive 道路、手機直／橫港口與六個 WebKitGTK 普通視窗已通過各自限定範圍；上節明列來源差異、原報告與獨立原圖接受，舊失敗保持原樣。
+3. 完成整合文件、reviewable commit／PR，再沿原 main/root managed Pages 流程記錄 exact merge SHA、對應 Pages run、正常 TLS 公開檔案與實際公開瀏覽器證據。目前沒有已發布證據。
+
+本地 Chromium 觸控／高 DPI 與 Linux WebKitGTK 不等於實體 iPhone／iPad Safari、安裝 PWA、App 或裝置 FPS。本輪沒有實測或承諾上述實機效能。首次長距離尋路仍同步計算，沒有新背景排程或瞬間載入承諾。
+
+---
+
 # 全世界暖黃土路、海岸與地景接合重畫（2026-12-04）
 
 基準 main `3bd4fb0a399071274277aac0c179a2569d3e9249`，分支 `feat/world-warm-earth-roads`。作者要求全區道路改暖黃土、取消低路緣石並全面處理翻轉海岸、斷橋、半島接頭與草地溶掉樹屋的接縫。五大陸、半島及北境改用完整區景與整物件所有權銜接；王都土路止於真正樓梯腳及法輪石圈，十善業道街至半島改由單張原生887×1774木橋等比配準600×1200，前後同木紋與清晰度，真正樓梯／輪庭／橋面／碼頭保留各自材質。北峰改四整群與五岸接頭，念峰另有完整碼頭、峰冠修圖；J4 左側裁框物件整組返完整底景，避免雪界與亮雪小島。

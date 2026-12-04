@@ -4,9 +4,9 @@ export const PREPARED_ART={
   "version": "world-earth-roads-1",
   "descriptorPolicy": "strict-structure-with-finite-number-absolute-tolerance",
   "descriptorNumericTolerance": 1e-9,
-  "builtUTC": "2026-12-04T10:43:43.700Z",
+  "builtUTC": "2026-12-04T21:57:52.020Z",
   "builder": "scripts/build-game25d-prepared-art.mjs",
-  "sourceSnapshotSHA256": "c500b4479ea0c8f157e8c2ec06c133017ba8579f9c15b76aef24fbf9d83cf5d0",
+  "sourceSnapshotSHA256": "609a3bd876470ff67b2d3f2e2fd187da46e8f6c612c9e2429e6e01959b646d4c",
   "inputs": {
     "game25D/README.md": "76416d805d670e946805c1569f4c576c19a0ffe55b238daa923515de99bf7e1a",
     "game25D/ambient-drift.css": "016e961a649f0d8d67ca693e2d1f0d19f466e395abc5f60c3ccf8356d5b74c85",
@@ -21,9 +21,9 @@ export const PREPARED_ART={
     "game25D/bamboo/assets/edit-prompt.txt": "3a3db8e82cf1ebd9f3e5ca98e467115a12ec504e0041aeca44ffb1028cddeddb",
     "game25D/bamboo/assets/provenance.json": "c97f1a7083c9d362f7fe19a5166fc38c2be7b7399081dc7db3fcf6c6b6f8cf00",
     "game25D/bamboo/bamboo.css": "089aeb6b55ae7817029d741c8352cd4d44af73afaf8f8972a0e9dec0ed01a446",
-    "game25D/bamboo/bamboo.js": "bd4f497e32ac1d3b1041ee7c3f7c153c488ec45c0ce13119e1834069fd2f211e",
+    "game25D/bamboo/bamboo.js": "7e8b2379dce2252b986b0f287471ef5dbc5ea5a3357dfa5c5cc1415d1b9eebf5",
     "game25D/bamboo/geography.js": "e87cf4efc5afd5f06c3f19843b51e064d1efcb9eec27224df5f0ae75387e88ca",
-    "game25D/bamboo/index.html": "db25d1f774d34e4827454628a13b0df6d9f14da65c85ec719def6f77bcd24662",
+    "game25D/bamboo/index.html": "14018cc3a6e9429ca2102d6065cfe7d738fa1834e6983260a6b59f44008e1e42",
     "game25D/bamboo/occlusion.js": "fe27bbd7c6f7377b6bde9f1e9d0fa28d434659933252ba9c80b3b1d4aa45bd8b",
     "game25D/bamboo/review/bamboo-390x724.jpg": "34cee6b52700d9118450b2d07d91646749749752c633bb4454410f281335e7eb",
     "game25D/bamboo/review/bamboo-auto-breathing.jpg": "7a5fe726e808bee4944a998c4744bb10ec047099d540619baa3ea0db643b58fc",
@@ -50,7 +50,8 @@ export const PREPARED_ART={
     "game25D/bamboo/review/world-router.json": "34af8c53acf90f797ba5d0076f5768fde9fcdbc2fa54144cd48d495318e8f6b8",
     "game25D/bamboo/routes.js": "1608d041321ce4e8350407d5574fe85101aa86ded80f0e4514e1651bf50404d1",
     "game25D/bamboo/terrain.js": "de0da6e0a752f54885f806910478f5d436661c9d5653b1eca6cda36bf1f05083",
-    "game25D/continuous/artwork.js": "ac857d65df632300b9b263056631b02852b10c429b1de2c4bf687451a2b18572",
+    "game25D/contact-shadow.js": "b84df456642ad048f03e13f56b37babe9bbf67ac483f016443cc7a3dea5d5e80",
+    "game25D/continuous/artwork.js": "83a207ad5e80dec5582592edeb88832f83523842fb8d7789e36bcbfcf3f07bde",
     "game25D/continuous/assets/README.md": "2290954a619d82c35e39162886fbf353a1605ac91c86b925ddef1f849f08046c",
     "game25D/continuous/assets/bamboo-wisdom-earth-road-v1.png": "7525cbb4fd2b9cb7f1c7529fbca047ff76554452842ebbd9d48952120af83614",
     "game25D/continuous/assets/bamboo-wisdom-earth-road-v1.prompt.txt": "80e8a514230ddac403ce9a30284a75a572414967c17f2bade8f4687c12e2faf3",
@@ -100,17 +101,21 @@ export const PREPARED_ART={
     "game25D/continuous/assets/wood-sea-link.png": "66875fe3ccf7019200b776271d4dd2c50e689c08fd4c24923c7f3d9b6b8233cb",
     "game25D/continuous/assets/wood-sea-link.prompt.txt": "50e53db4548f4df04982ccff434a4bf9ce497fa9e1feddbd3c73db2fe7db4622",
     "game25D/continuous/assets/wood-sea-link.provenance.json": "53a490cb1f5ec2d951a9ae20ea51486eaad0c661f5eb7d2153d74afc783847ed",
-    "game25D/continuous/continuous.css": "cf4a9d3967fcd15572f0809c5bd209e106cdef7369c36202c26403f62c354bfe",
-    "game25D/continuous/continuous.js": "3cb2a0ad2c7b8f0693ba74deaa23501c1231fd8244a84c3b900b7724b9e3a0fa",
+    "game25D/continuous/continuous.css": "9d22707383325e3836cb0a6c70cf3ba0ceb00fe90c933fae1dfc9033d56ac48f",
+    "game25D/continuous/continuous.js": "39cb072d204d1e3b5b77bd24450e63e603249dcdf861456cb2215b26b530e595",
+    "game25D/continuous/display-landmarks.js": "5ccfea66d4eeabaefd718f0258e0ba9dc057df2b08146205c998de86c924fc2d",
     "game25D/continuous/earth-road-art.js": "abbdb29c67326f35f434e5debd1fc73552c4982589fe0ad6e908a901365b4f9f",
     "game25D/continuous/effort-landing-art.js": "9cdd27414cfa9db0747864d34c08009122947ec150a013c22e264aa9f200b04c",
     "game25D/continuous/entry.js": "ed735dc524612927fce3dc459ba8f7781c71689e9829a27fdea68c9001537ffa",
-    "game25D/continuous/index.html": "40c6416b3b84a0120634b426014a85e52308eb7ef8e72125ac47fb3b9412032a",
+    "game25D/continuous/index.html": "e949a0abb49ae78e96b2cddea55483f55da3c71a7866b99a8cab6004f56ece1e",
     "game25D/continuous/layout.js": "1e7a00267637e39ae9723d6bf4b446ce7b7aa6ea618e653d79557cd5f2a60c5f",
     "game25D/continuous/legacy-entry.js": "adc0feec8562331697d3340ed6a8c0f65436a3958b51ffb8ef0dd1b94405067b",
-    "game25D/continuous/navigation.js": "5721ddebe1010f44cb8b0ee4963592d98d569b41e9b09ed3dc7130a30ec0eebc",
-    "game25D/continuous/terrain.js": "2f8d22d6aa5846cf62093c0d95d02dead57f2ad8cc56ab28ea79f0f22a6e9aeb",
+    "game25D/continuous/native-tree-foreground.js": "e581e27bcdb04a8783e64e157985c6160a2ec61a71150b81fb97c134194ecd96",
+    "game25D/continuous/navigation.js": "111564d8b89d119aa05089baaa55d6a0e501aa7daa44aa9616e46bdc4259a1e4",
+    "game25D/continuous/painted-roads.js": "0d3f623d4a467c2ee9e3bc9c0a79fd06bf8f790599a2602f5bef6835e226314b",
+    "game25D/continuous/terrain.js": "218c879a468044b6dfbd913bb5054f6aa3f2e0ec2b9f26ea824dd3eb039a036c",
     "game25D/continuous/unified-bridge-art.js": "6e22489fe9dbf4078f2b7cfdf00c0f349598cbba01bfb4f6adb8f4a7d157ab09",
+    "game25D/earth-roads/art-revision-coasts.js": "f3a6f4c94334193278c7a60c43c680833d922fb06d50bc038f7b7890cfbc4c60",
     "game25D/earth-roads/assets/bamboo-earth-roads.png": "b699498d37d03dd15cc78ecc0a49f331183cbbce0af2cd5a1c77f4bbc00f9925",
     "game25D/earth-roads/assets/bamboo-earth-roads.prompt.txt": "0478d15d1ad170a28ba10634c742e307f098cdd9a2e1db3daa1642142cc9ee46",
     "game25D/earth-roads/assets/bamboo-earth-roads.provenance.json": "3fcf2a8d712ef269e954dbbb7441c6a989a9af894bbb9ed94ca696f86441dddb",
@@ -320,22 +325,105 @@ export const PREPARED_ART={
     "game25D/earth-roads/assets/wisdom-wp-full-junction.png": "1bd354418f2a9b843e59c20fd89eaf19e4cbe2d25a5d3972ce694b8df3c2d5d4",
     "game25D/earth-roads/assets/wisdom-wp-full-junction.prompt.txt": "cbb47f5960a276241ad1ecb6134280fbb507fce1bd2596f1ee6f389cb634a03d",
     "game25D/earth-roads/assets/wisdom-wp-full-junction.provenance.json": "3ff13165a4886a94847a1e3584c69ca7314c171582e614943879b356c99ba98b",
-    "game25D/earth-roads/layout.js": "128341541d6cf0e3a5576ae8af1fd04634c78a2a5b7f89e0ad6fefe43e48960b",
-    "game25D/earth-roads/material.js": "bb93042d427e2db73a424b61ece9ab51338accecbcc54885a14369f9074771ca",
+    "game25D/earth-roads/coastal-object-revisions.js": "9a511a0d41d4bc0b69b362ff8d481d4026fe42624dc8c1b24ee4c0f87ef985ea",
+    "game25D/earth-roads/layout.js": "72d5018d9e1d2029010fe7c35529d835926fec94e535b098b06d6c2fca4f2fe1",
+    "game25D/earth-roads/material.js": "e7765624dda9c0d881eaad203a00238806a474415a6df44cf029ead69aa34f76",
     "game25D/earth-roads/native-corrections.js": "64deb8e5d2b457ed158b34ad0d9e67b9b0485548c28437fff113c9397201367e",
-    "game25D/earth-roads/northern-scenery.js": "6aa802b4134ca0932b47396c800437daf8405eb0f62ce3ab29355572734477b7",
+    "game25D/earth-roads/native-ownership.js": "bcd77b5a56e06ad86c2d35f47ba5de2f3e4f7068d72e316cb54f6dafffd461f3",
+    "game25D/earth-roads/northern-scenery.js": "dabc77cdb1dffc564d745a7f945fc332bef0f2db988e726a4bbce68809d0b4cb",
     "game25D/earth-roads/northsea-context.js": "da650daba39705e65fd5b3d7743ef772e0c1c5d2cdc4d97f4cd6e3cefe01bc79",
-    "game25D/earth-roads/ocean-material.js": "ab149639a72b2cdc55e0b80dd26b4f8784a9589fff98c3851d47ffdb313a0662",
+    "game25D/earth-roads/ocean-material.js": "6e54808b9d30c75adafac6291a041a691dfa271dfa06de406c3c29a029ff5d4d",
     "game25D/earth-roads/owner-sea-edges.js": "91e32b2455f6c87f1b9dbc4cdb086459efbc97fe8fc89e7174e057f7305b1129",
-    "game25D/earth-roads/paint.js": "ae2aa32421d1f81e043990dc05e78c71cb0331935fd0d9f26ea003fdfae3de8a",
+    "game25D/earth-roads/paint.js": "c6afa2d9e979ac52e486fa21b968c87cd0bd175ba5a62d0cf122742693f7bfcf",
     "game25D/earth-roads/painting-water.js": "50b3d2d66b9f2d7b9778e1f0758833154ffa29c15a152cad4373b6362e8f25cd",
     "game25D/earth-roads/peak-paintings.js": "bb71bf56aeb2c685d1d0ace94103da266aa7500dda9eb976312c5ee3d383997c",
-    "game25D/earth-roads/prepared-art.js": "d42753caa358f2737c1bd280736436ac125651ec1d7f54b8dec7ee9f333f5622",
+    "game25D/earth-roads/prepared-art.js": "32b5482ad301f709ac9f32530216d784d692fe030471b48d5618181b83860056",
+    "game25D/earth-roads/registered-junction.js": "28180e917a35a0ac78cd888b73f0119fdbfafe5214b69ee9a91a316b23040b8c",
+    "game25D/earth-roads/revisions/coasts/BW-north-wide-master-v3.approved-plan.json": "0af4ea6fa17843428666d48c2291744e06ba8a9d0d05c991b91b92280179664a",
+    "game25D/earth-roads/revisions/coasts/BW-north-wide-master-v3.png": "671c2b69844b65e69356db77c4d07cf7006c63ea82e5ea1818c3705f5c9cb188",
+    "game25D/earth-roads/revisions/coasts/BW-north-wide-master-v3.prompt.txt": "d21c95bdd02592f8495db413e6a9d219ee422abb5731edfe31139126187db0a1",
+    "game25D/earth-roads/revisions/coasts/BW-north-wide-master-v3.provenance.json": "7924ca8e93cffe38dd17e6af229c9288acca20d2d7c2c76efd51e933c8cc56d5",
+    "game25D/earth-roads/revisions/coasts/BW-south-clear-native-v1.approvedplan.json": "4d590be15526b67679101873975cced321642aa50293e52cc3770aed91b2b648",
+    "game25D/earth-roads/revisions/coasts/BW-south-clear-native-v1.png": "cf88e6e099644aab24d93248b4787b9deef46d390ad455557c18317e64e13c0c",
+    "game25D/earth-roads/revisions/coasts/BW-south-clear-native-v1.prompt.txt": "9ec38bc544a9f93f96f27beeaa6464436595281119a1dd68733c3f24d0a92b47",
+    "game25D/earth-roads/revisions/coasts/BW-south-clear-native-v1.provenance.json": "54c8f6924d70f86ebd3854feb9b9d60f09de21377fee59304c47729a7fe7c11c",
+    "game25D/earth-roads/revisions/coasts/EB-south-continuous-bank-v2.approvedplan.json": "203239a365a409b2468e34097bdeae5e75570379c8024c1190561bf0343470ce",
+    "game25D/earth-roads/revisions/coasts/EB-south-continuous-bank-v2.png": "57ed157b19ad71c716870c58fecd67d17d112a6cdd82b54e302dc37ffa2efc73",
+    "game25D/earth-roads/revisions/coasts/EB-south-continuous-bank-v2.prompt.txt": "5cb168faff03144faea1fd6c4eff794d117ec4d2dd79d43f91208ef6c500b1d2",
+    "game25D/earth-roads/revisions/coasts/EB-south-continuous-bank-v2.provenance.json": "b296498d606f40b81ce8fc8c93906b74d6bd9e0a43a188237b52d073f51403e1",
+    "game25D/earth-roads/revisions/coasts/SE-north-final-owner.approvedplan.json": "2430d6d51c103e8bad69bbd42b88d296d96d22a291c210c83df00f3c158e2c5b",
+    "game25D/earth-roads/revisions/coasts/SE-south-wide-master-v3.approved-plan.json": "42d0599bfb93024b1b53ffc0e18f2dfc4b352e84bc84398b1260b3cde3b1ba31",
+    "game25D/earth-roads/revisions/coasts/SE-south-wide-master-v3.png": "1864f643a8a7ca878bf0a47d833afa191b097a189beeda56719fb7fa8b06de89",
+    "game25D/earth-roads/revisions/coasts/SE-south-wide-master-v3.prompt.txt": "a1110eca64c5ca2435ecb542c86f86f0a8f2e059bbee53d0c30f2324554d5685",
+    "game25D/earth-roads/revisions/coasts/SE-south-wide-master-v3.provenance.json": "c4858ad3769a9ac9cfcbc4a8f8644ba02de4956730f33635c90449a3654aaac0",
+    "game25D/earth-roads/revisions/coasts/fjord-causeway-rock-shoulders-v1.png": "07767c010e03327b2316d1185022941612094c1a172630e7feb922076139c322",
+    "game25D/earth-roads/revisions/coasts/fjord-causeway-rock-shoulders-v1.prompt.txt": "71fdf2780710795a86620738ac8535236dabeb818bfe5bb44dae24d95a4ababd",
+    "game25D/earth-roads/revisions/coasts/fjord-causeway-rock-shoulders-v1.provenance.json": "47274e7ec22675b4e6d52d0210de590dfea28e49b20a12dd3146ca8cf719615f",
+    "game25D/earth-roads/revisions/coasts/fjord-causeway-rock-shoulders-v2.png": "7e043435ca979d65b240dcd043765942e026b65fc3593e607e1d19ae1388543d",
+    "game25D/earth-roads/revisions/coasts/fjord-causeway-rock-shoulders-v2.prompt.txt": "da92a952946b25833c8760838b783d409f3dc8f3252ec263835bfc6fd629db98",
+    "game25D/earth-roads/revisions/coasts/fjord-causeway-rock-shoulders-v2.provenance.json": "99e54a28e95484684d689814e4578dd3f2dd08ab6d4e9e5547ef161b233501a8",
+    "game25D/earth-roads/revisions/coasts/fjord-clean-quay-and-road-v1.png": "f117fa263840dbca562adc92dbfcd0056dcbc2ef0f4f5b7820ca2e169d33595b",
+    "game25D/earth-roads/revisions/coasts/fjord-clean-quay-and-road-v1.prompt.txt": "e78faa00a8c2bb498bf1d009f0b796eb0f950dc473465242fb9f6fe14d77e01e",
+    "game25D/earth-roads/revisions/coasts/fjord-clean-quay-and-road-v1.provenance.json": "cbd4e9d1080e5425345ab20be3ea3959ff8218ba336403b5463811468a496aa6",
+    "game25D/earth-roads/revisions/coasts/fjord-peninsula-continuous-entry-v2.png": "d17632a862dbc8f2730ff96ee45deac9a40eecd6a988f5cc33d5b0e920a95841",
+    "game25D/earth-roads/revisions/coasts/fjord-peninsula-continuous-entry-v2.prompt.txt": "e25e6abb9bba1b4aa5a703928b429853d666f51b2d270423fa065a7892d58aa4",
+    "game25D/earth-roads/revisions/coasts/fjord-peninsula-continuous-entry-v2.provenance.json": "a0d2fbe33ac1328c711c6da4e13ed880d9ebd15fa23b367ee36490bd95ce3b10",
+    "game25D/earth-roads/revisions/coasts/fjord-peninsula-continuous-entry-v3.png": "c0d9c5da900b4f66167e8b5fe95309643cf8e2f9607e1a550afcd52516dc6b20",
+    "game25D/earth-roads/revisions/coasts/fjord-peninsula-continuous-entry-v3.preparation.js": "2f2fae6cbcb0a8242f8b9eb9202ce5fd034f5a6e7ea6b9e54d178255c9bbf42e",
+    "game25D/earth-roads/revisions/coasts/fjord-peninsula-continuous-entry-v3.prompt.txt": "15c709e423c15c55a254ecfab76d138637358ad18ce1b60382d448b2b6b86b49",
+    "game25D/earth-roads/revisions/coasts/fjord-peninsula-continuous-entry-v3.provenance.json": "13ef8ab3a809d717547cacf1d3557a372bfa02e08e4af7d369085cecfdddd645",
+    "game25D/earth-roads/revisions/coasts/fjord-sandsea-clean-quay-v1.png": "ff71c3ced740d24c7c8f3a610e4a3476c31885133f5177f58b3a59877df8d66e",
+    "game25D/earth-roads/revisions/coasts/fjord-sandsea-clean-quay-v1.prompt.txt": "4b1da79b937b906acbb70219340b980bfb8bb542257aa1a319296e05df452784",
+    "game25D/earth-roads/revisions/coasts/fjord-sandsea-clean-quay-v1.provenance.json": "c4ce6a94f8f378fa6f635119a6aa59b771cdb156405aaa5260cf4811387b5fee",
+    "game25D/earth-roads/revisions/coasts/fjord-sandsea-clean-quay-v2.png": "3e61a927e724625112cd3e1dc543ae488cf7d691d6e6ea098f51759835461ae2",
+    "game25D/earth-roads/revisions/coasts/fjord-sandsea-clean-quay-v2.prompt.txt": "ba0dbab945e3722a1ba49cf82446462c427c97d5d852f69b8b688d688bb99652",
+    "game25D/earth-roads/revisions/coasts/fjord-sandsea-clean-quay-v2.provenance.json": "a64e86592227011d50b86c1e812276fdd437d2da68a85d6ef6b78ce12f2446fb",
+    "game25D/earth-roads/revisions/coasts/fjord-sandsea-south-context-v1.plan.json": "8cd7c3bdd7f08adac87825ed1ff6b59b56a5ccf2b749f797be0fdd96ba6441ec",
+    "game25D/earth-roads/revisions/coasts/fjord-sandsea-south-context-v1.png": "e4172daef6201fb1c4b1902b1f01b142a59999f873cb9f516a17b9137c6fdba9",
+    "game25D/earth-roads/revisions/coasts/fjord-sandsea-south-context-v1.prompt.txt": "acf64907e9025c24af1e5e16505a43d5d2ea25b526b3f87f604365432ca2ab75",
+    "game25D/earth-roads/revisions/coasts/fjord-sandsea-south-context-v1.provenance.json": "67984ac7bd7323cb88bdfdf7575cccd2bb2d57aed70e89158b0be0d13b8c4514",
+    "game25D/earth-roads/revisions/coasts/fjord-south-sharp-rockfoot-v1.png": "faab3056e1979d44c70f4607770122860f60f7ac7e8034999f2b3b001b57ba6d",
+    "game25D/earth-roads/revisions/coasts/fjord-south-sharp-rockfoot-v1.prompt.txt": "4916a2b64848e82092c3505da26612cfe04dd8290787db6c58ac63de45bdd769",
+    "game25D/earth-roads/revisions/coasts/fjord-south-sharp-rockfoot-v1.provenance.json": "948e18144f6e65874b7e78a73cfcae92489fc4d9109f7a96b01a903df23f8374",
+    "game25D/earth-roads/revisions/coasts/peninsula-concentration-railfree-v1.png": "d74d78c0fff49127c79bba7e7c27213601a5703b90d3e9bc4c3a919fde24af3b",
+    "game25D/earth-roads/revisions/coasts/peninsula-concentration-railfree-v1.prompt.txt": "37cca312ca1d26d403577739ff8212ddc29cc1f2f49047ad3f50600d6f3ecae6",
+    "game25D/earth-roads/revisions/coasts/peninsula-concentration-railfree-v1.provenance.json": "f283c4ede16793075ef193cf5bf694c0766b47233ee745ef26acfad2ad131da3",
+    "game25D/earth-roads/revisions/coasts/peninsula-ethics-four-plaza-v1.png": "da8c26c814259efe5e13ca024a9c36a5a6099b49dcce5fc22b6d49f0a691aa2f",
+    "game25D/earth-roads/revisions/coasts/peninsula-ethics-four-plaza-v1.prompt.txt": "2f103aedcae7197bf9578e317aeb7f5fc38dbb087c3281bbd156285e13e3467e",
+    "game25D/earth-roads/revisions/coasts/peninsula-ethics-four-plaza-v1.provenance.json": "71329ad09eb8bcfccb7db8438715d3e576cfc3960f2c319879bc52cf8f7554c4",
+    "game25D/earth-roads/revisions/coasts/peninsula-harbor-open-coast-v1.png": "73d69e082acde7327182788944a6f4f2c70f8308acbd2917b1b222724deba3ef",
+    "game25D/earth-roads/revisions/coasts/peninsula-harbor-open-coast-v1.prompt.txt": "72d135fbbf21a5709f871bdeb57863e98e19bc94b72c352b56b82c307766d5fa",
+    "game25D/earth-roads/revisions/coasts/peninsula-harbor-open-coast-v1.provenance.json": "3c7f15d9e3545b43764fe58e64cac19acfde290ab70033854452567bf8527493",
+    "game25D/earth-roads/revisions/coasts/peninsula-mindfulness-railfree-v1.png": "91393552ebcec15a081654fab1d3d9136534eec05445a8d72603314ec751d9ec",
+    "game25D/earth-roads/revisions/coasts/peninsula-mindfulness-railfree-v1.prompt.txt": "92107860125960aa33e370a5527bb88f7cd7eed7eaed709a3a3d08d1f38c4263",
+    "game25D/earth-roads/revisions/coasts/peninsula-mindfulness-railfree-v1.provenance.json": "865ae51f642d104ec894a96d6666ec4f07b638964e8c7983b012febbaa9653cf",
+    "game25D/earth-roads/revisions/coasts/peninsula-wisdom-railfree-v1.png": "05d7120492785a95e6cd69a7bcbc5282842e99bdbf2056349acefa4253deba8e",
+    "game25D/earth-roads/revisions/coasts/peninsula-wisdom-railfree-v1.prompt.txt": "944b9eb6ce92990142b25b71c53e78754e05893b5d8d09c38f387bfc338e3aaa",
+    "game25D/earth-roads/revisions/coasts/peninsula-wisdom-railfree-v1.provenance.json": "625c58e4ed6a2926c70b9915b9f192791674c4afa81904d9767b921ea493608d",
+    "game25D/earth-roads/revisions/coasts/sandsea-clear-earth-forecourt-v1.png": "08ab6d20b4c04279909f89b703f8e6e7427698c943596e7d7abc588344317829",
+    "game25D/earth-roads/revisions/coasts/sandsea-clear-earth-forecourt-v1.prompt.txt": "9852eaa6f4c50e7855a6be7eb1906d5d168962e0f4d147b587ee88f05578bab1",
+    "game25D/earth-roads/revisions/coasts/sandsea-clear-earth-forecourt-v1.provenance.json": "51b2b622fee6eb568ee00f88779288dec68afa28499130857d094a55ecbde9eb",
+    "game25D/earth-roads/revisions/coasts/sandsea-clear-earth-forecourt-v2.png": "c53903af03bec02f3ac3e4fa47802e882990e2b264aaf3a818ce68ad108e658c",
+    "game25D/earth-roads/revisions/coasts/sandsea-clear-earth-forecourt-v2.prompt.txt": "a3b08761020b90cc7cc574163e5c3f05315cc4db74fb71756ddbf98bac81ac62",
+    "game25D/earth-roads/revisions/coasts/sandsea-clear-earth-forecourt-v2.provenance.json": "d695c44d7c2a77c1968151188740cab7aa332548c96181f91ea6c3d786aeb690",
+    "game25D/earth-roads/revisions/mainland/art-revision-mainland.js": "5a667f7cb70093358b5bf66a61d53b6925f309a24c4e1b3459c3a3b706609e61",
+    "game25D/earth-roads/revisions/mainland/bamboo-clear-earth-v1.png": "ec3b0b31b40c3f8c2b8016dbaab5fec4688127c169b24962a232550703647b51",
+    "game25D/earth-roads/revisions/mainland/bamboo-clear-earth-v1.prompt.txt": "95300d79115fa02a21a67986548b01d5d66ffaf8ccb3d82fc1faa71a54b8cdf1",
+    "game25D/earth-roads/revisions/mainland/bamboo-clear-earth-v1.provenance.json": "45d8001430e082772eff5a7b7f62db4d23bbd3d1dbc35d617d1daaf7085971f8",
+    "game25D/earth-roads/revisions/mainland/effort-bamboo-clear-road-v1.png": "8e968d6e442ad62f276567d7d6ab67fbf7614d05fd5990c348a93e5164cf1cfa",
+    "game25D/earth-roads/revisions/mainland/effort-bamboo-clear-road-v1.prompt.txt": "ed059192eaa891d14b38e2dd1a6e878ee12cc82611152ed5804262efbc4a9248",
+    "game25D/earth-roads/revisions/mainland/effort-bamboo-clear-road-v1.provenance.json": "886a69575fdb0d4a57fdb53f35c9af0875f3edf9d6cfad967fba85c446f06d38",
+    "game25D/earth-roads/revisions/mainland/effort-clear-road-v1.png": "e0d0d00ba64547ed204de8032f4a3a2cc7d077917e677192a82b2df8f35bf3ba",
+    "game25D/earth-roads/revisions/mainland/effort-clear-road-v1.prompt.txt": "d49df83a432acbf3abccce8795ba86c3694f01f1b33f61e91155cb8a43acc4d4",
+    "game25D/earth-roads/revisions/mainland/effort-clear-road-v1.provenance.json": "98dba50aeb5e5d408e699c2dca3187c14dbc97495ba3429eafc89efe51386ee2",
+    "game25D/earth-roads/revisions/mainland/wisdom-unbroken-woodway-v3.png": "aea54915f16e29d4820a123671c2c982a484530197c19cd8d42c33df9d66436d",
+    "game25D/earth-roads/revisions/mainland/wisdom-unbroken-woodway-v3.prompt.txt": "ba244b7346491d537914ee923bd01196d823d62ac9398c9049e423cdb1ef1f47",
+    "game25D/earth-roads/revisions/mainland/wisdom-unbroken-woodway-v3.provenance.json": "bee927288cb0a8f93fbda723fbaeb3322cd5457aa4de6183d90286f22b0521d0",
     "game25D/earth-roads/road-repairs.js": "4a0ee726f3e7f8a54b353e4ac81a7bfddd9063b694dc7ca70b90dc21b93f6fa1",
-    "game25D/earth-roads/scenery-layout.js": "35140efa8d50b760b6e65f105bbb1f3350ef491b82c0d4729b146f2cb1bb18fa",
-    "game25D/earth-roads/scenery.js": "1ffd9841020408edd72b50bedef93217c66afa693b428011bdae1a03248cb321",
+    "game25D/earth-roads/scenery-layout.js": "e9ea6e154046cb51205397f2bdd07001d09b94e02a8f4611e250912e28674ec1",
+    "game25D/earth-roads/scenery.js": "47bf6cbe9a07577fca36e49d54acb1bf1325a75758a9c2c58ad84aa5cf6dd799",
     "game25D/earth-roads/snow-edges.js": "ad625db24c1b76acfe2db0c80e4536db3b7601868430fd872c89961f8e13b84f",
-    "game25D/earth-roads/soil-edges.js": "faa452523d0040c8b95c41ab08a52bc91e6c7afc0a23fed3cddd25d3912cb58b",
+    "game25D/earth-roads/soil-edges.js": "146804032a090152b1bd14b1c1b8350414c8d1e7feb81f594d909d0347985f31",
     "game25D/earth-roads/water-edges.js": "b6e046fc7e3011dea7c7db390a3e38476a3770c948bce00d78db1a4fc7469294",
     "game25D/earth-roads/wisdom-bridges.js": "41ab16940a8884396a50e7fa8f3850640ebfbb52b990b532a1182a1713d14110",
     "game25D/effort/README.md": "c380fd2d53290297fc07c1773e6dba4cecdf77282ad0fd23fb7c6be2eefd0cee",
@@ -346,9 +434,9 @@ export const PREPARED_ART={
     "game25D/effort/assets/effort-plains.png": "237bb570ad955300ae51ca011333cb9971882222ffb6bc7a0cc96e093a5f2be7",
     "game25D/effort/assets/provenance.json": "550264ff25de3422a721baf2c684b33242b460bd0a431794b61212b3cad0001f",
     "game25D/effort/effort.css": "c85b13232e2dc7643d7c455cd9e8d2e927f2b40d069c25b1f485f84c45ec376a",
-    "game25D/effort/effort.js": "dc6730908eb08f2a360e587dce919a5c0d423bb24bb6f7bc316a60a2d9be4ef1",
+    "game25D/effort/effort.js": "4535776bf582e8261ec3c3c4157b319ec4f7d5f64633b9c202f1166248986a0d",
     "game25D/effort/geography.js": "805e49fd2a24ba32341c805c781f3521e7e9bbb5c45566f60ceae9275453e043",
-    "game25D/effort/index.html": "3eb483a345c590eb729b0a4ee11eadee5b45cfbd4f140d2d68a1e7a3af9a7125",
+    "game25D/effort/index.html": "bceb20db904ce19f9d7f69274217c18d822db4dd9e8942e36483412988f6a1ab",
     "game25D/effort/occlusion.js": "7fa34523d480610d03a2da12f009c7f47e262fd2d630e4a8f5fd994be1191fe7",
     "game25D/effort/routes.js": "f875cb6d9436ebd720c5a56c1e1509fe0d3f0b0e3a13ab4167439995bc30bca4",
     "game25D/effort/terrain.js": "94c63a2ef9ae59af261de80136a61355257a3f7df87e5c7209717e77d52ffe3f",
@@ -366,12 +454,12 @@ export const PREPARED_ART={
     "game25D/fjord/assets/provenance.json": "2b8593201507b702d8f64be4455aa916b3e43284ba22504b14e4e5384e1f5bfa",
     "game25D/fjord/ferry-destinations.js": "df47d478aa720e12aacb280c5ae52d68bee24908ea01a479ec3128f7d903c492",
     "game25D/fjord/fjord.css": "375fbcbf9916ca4da357302ab66db81ab028bf153fe5ea1e84ffc57cf6e0ebaa",
-    "game25D/fjord/fjord.js": "1ebd1a34c42858574304ee9b63909ac0a0f7a934a518c20ac903365b9aac6c0f",
+    "game25D/fjord/fjord.js": "ccc3bc7edc5320b68ba3d2b949924bc6f40d4ec80ff724214c6402fff90c18a0",
     "game25D/fjord/geography.js": "977c7d87c23ad027e4cdfeae44af29c5124253898ae69c7a4c20cebcda3bfe8f",
-    "game25D/fjord/index.html": "0b16fb2fa4161fe91207715714749103f6acf1609f0fbf3586204347a2a2c939",
+    "game25D/fjord/index.html": "9ccbc7278f6a6682ea8663471cf0b9fd9094de2310392f6542dc53ead5987759",
     "game25D/fjord/occlusion.js": "0d1d5a8e4dd1fb679a7270336c008900ab31262f530ac60b6ed5beaae268874a",
     "game25D/fjord/routes.js": "354e1cc295481a8b8cc41474fa8870e702e13c108d9c07ccc085d6ca3e548436",
-    "game25D/fjord/sailing-terrain.js": "288d0d317fb417c27405a12bd90f932304b42bf96934e2deb46ef336624779b4",
+    "game25D/fjord/sailing-terrain.js": "67e4d2a4c68802914cdf1c314d8936c5615c6ec47b36727ae35fdd97a3c7f2c8",
     "game25D/fjord/terrain.js": "af7a31ef4c79ad07a8ff6769ed4aae6a2e6493cdf9ed3e5c47722e66d80a8f35",
     "game25D/fjord/travel.js": "9caf1f72e00684cc13749fabd3109a521668a94ad11880bd19da5ed504acbe79",
     "game25D/highres/README.md": "e1454b2adada33a5ca508cb53689c4fba3b29f95dcaf43d1eeeb88f020babe54",
@@ -379,9 +467,9 @@ export const PREPARED_ART={
     "game25D/highres/assets/dharma-wheel.png": "d422e3ceae84dbd4092384eb1bf9543cad4a573785563b469c42b2887e6b70c7",
     "game25D/highres/assets/provenance.json": "c0a7728aa8947df7f9635df9cccf0fb92b07e9537d0bf079437a3aac6d814e1f",
     "game25D/highres/assets/ruin-terrain.png": "4a2876062f0278a02ec4abe757d96131fcd42921a87fd3ca8332d7d587abb0fa",
-    "game25D/highres/index.html": "30bc8d40acb5914c29746f18f0cf14b1a65dae76eb36a37a1a74c2e7f53a0d3a",
+    "game25D/highres/index.html": "cb874d30008caf47219fecf23abd6c91278c9d71010a903a7bc26243ac8c1ed3",
     "game25D/highres/preview.css": "55e03be7184c6f46df4277dcfa2dc0195278248ac13c7c7045f1e48e32673492",
-    "game25D/highres/preview.js": "25dae4e88a6b04398f98f1f1931b33cf725ffdc8a8465169c484b9832547c7c4",
+    "game25D/highres/preview.js": "4af27e1ade806e6d0f32f11414241b1c235569d200614d558848255f6f843fe0",
     "game25D/highres/review/chromium-validation.json": "0b5ae21ed1d94b96ab77a22ae52bc8dd481a53f5711724c1cb46427b52c8c622",
     "game25D/highres/review/entrance-pillar-stairs-wheel-dialogue.mp4": "2a33914f66f260de70511e27f4e218ae148193031eaf83d409b3d36510e7b60f",
     "game25D/highres/review/ipad-entry.png": "0487e83271835742fc18f4f1aa4987fa723af6b4066b6c4f5f11c782f49fa87b",
@@ -405,7 +493,7 @@ export const PREPARED_ART={
     "game25D/highres/review/wheel-front.png": "3a21fe154fa6823bef16da9f8269519079c59ff735f5f6b2d8060332d129c576",
     "game25D/highres/scene.js": "fcbe5a589e85d041cc35788254c335644894b98df1bb6b6129e1729f69715be5",
     "game25D/highres/validate-terrain.mjs": "74f4055c7260a41ffd1aebbe8d3cb5890966c3c3e5a4c3247166ce72795b1788",
-    "game25D/index.html": "f0cd5689a48c69587fa559a84905aabc81d317fcf83a4015c360b92bceedc0c0",
+    "game25D/index.html": "8d1bc2356c2eb6946a34168bab745fafe878a4a3e7f846562dfee9f763952b91",
     "game25D/northsea/README.md": "e1b7b9bfb7555cf47c4324a17145dfc53bccbd50f679ffd865f2463fd3e0f8da",
     "game25D/northsea/assets/northern-coast-tile.png": "f2f9aed5f9a4ce4a46c82881bbb11423ea54398458dda21a97dd70fbe240d1e4",
     "game25D/northsea/assets/northern-coast-tile.prompt.txt": "15c25e28dc10a281e429902ded007eab27c4dd8d40788d444139a184009ab227",
@@ -419,42 +507,44 @@ export const PREPARED_ART={
     "game25D/northsea/assets/ocean-water-tile.png": "30ac43b0dff2e7c9c1ec419f140ae005bdfbd834261a750f4d8130db8db627b9",
     "game25D/northsea/assets/ocean-water-tile.prompt.txt": "42a121537857fde5473347b67e906c6635fdfca307b299a93aee94d2cf1e6fbd",
     "game25D/northsea/assets/ocean-water-tile.provenance.json": "ef9f462a8e9ac7510df1fcadff44860d073dd0c2cf5b61e68c4290082c5a1508",
-    "game25D/northsea/boat-model.js": "55fb84c229638e21592618f24c510aeaf98a8034dc63631cfc0cab297717f88e",
+    "game25D/northsea/boat-footprint.js": "c873c3c3b9edf4f04abe6c036592952fd36afcdfea41476674ece3c62804b18f",
+    "game25D/northsea/boat-model.js": "28b95240fa775ff48eb4e860d6a1120091006d33c4ca4cf4d84f9a558fbe2fbe",
     "game25D/northsea/chart-art.css": "af90a26d63a046a7e8566a073313d1a99f2cacc284485e74a6e8b05f2bce80c0",
-    "game25D/northsea/chart-art.js": "8de2dda0491a9ea0cda4385458bd2d4fef665591b97da655d023ed7bddfbdf19",
+    "game25D/northsea/chart-art.js": "b4f202921cdfa270fb249f9f7fc1c2ed71e4b0bd77d7f0a1b788fbba70fff70e",
     "game25D/northsea/geography.js": "7f43bf42348d536fc0541f6fa37a489ed9876d25b825ef41d59407cc2c918638",
-    "game25D/northsea/index.html": "2940e209b83685ef26eb72c07c18ed733b445adf3d2582e485f777ea4405fab7",
+    "game25D/northsea/index.html": "3ba9f4f43249497ba81ce225eb50f2475398f0e4246da5744c1e7cc028bc7dc6",
     "game25D/northsea/layout.js": "5ac43a658e32ac3740f52c77aeb77586672a9bddffe7c4689b5ee7d167ce1d34",
+    "game25D/northsea/native-object-ownership.js": "2fe4ad8e035c6c6d4e1f560c2a14b5c80a695112349ba22c617b227acb5e4f1c",
     "game25D/northsea/navigation.js": "76eaa6fb6a6f0bc9dd9f6a956d607693a01ba624f12ce0df193d461c9aefbc25",
     "game25D/northsea/northsea.css": "4b8209854eb31941dc9699158185bded89fc75e82a2c5a3001a5b2d46d19095e",
-    "game25D/northsea/northsea.js": "68c031dc5c1612570db19d3e5590887d2733d8447936a98545dc68dd132a06bd",
+    "game25D/northsea/northsea.js": "af4781ab251b226102233580a43abc8c51cde25953c123172d68f9dd82f972d7",
     "game25D/northsea/occlusion.js": "d316d14af2cf0df186d5f323b8d1a6556e4ec214187d1ba505402b40183e6509",
     "game25D/northsea/position-migration.js": "0105471a24acaf746debc4cf13e7fe94f86763dba0521ac23b4a505e0091174b",
     "game25D/northsea/routes.js": "903433d81027b5981db9a602c765d36880771709b4e6d398dd2e26c07bd510e7",
-    "game25D/northsea/terrain.js": "86a1e379aa2715e3e5629caa9f9abcd3fe85b5522c343d381b7022b725e6c2dc",
-    "game25D/northsea/traveller.js": "e8edf9db9703a4e25efa665c72870fd6a6af9ad3b327c02ff50328ae1df79db9",
+    "game25D/northsea/terrain.js": "fd0d512f8eb7c4fb5b8c33f17e2169d982dbbd425990330d421388db0003bec4",
+    "game25D/northsea/traveller.js": "3f804ecfa367c7f3b2d81a47170ef8968b6aa74279a51c2377623cc8fecf6d94",
     "game25D/northsea/water-layout.js": "7e963fdef722de3e487c4284275f15e3aafd35083e5a42e38ef7afd7f72dc695",
-    "game25D/painted-traveller.js": "af91d9f9eb40acc2b13cba770679fd623d3a5c3cfb7ca25de66c081f141d0cee",
+    "game25D/painted-traveller.js": "d69eaa9de40de463e4ca883848acf8a91fc70f0b5ab7f54b23454427d2e923a0",
     "game25D/peninsula/README.md": "706e5b1ba4e1b72ebeffa611f16e1bee4b19a7a3c34e3bf68b471901d921e657",
     "game25D/peninsula/assets/peninsula-region.png": "3d8451023b2034313251352ba0313546f2d442247173f1baa10483ecc490c72c",
     "game25D/peninsula/assets/peninsula-region.prompt.txt": "5cb62de6fc7998329ab3e52c6cdfeadd789c0190fb168ab67f1b9c265c337321",
     "game25D/peninsula/assets/peninsula-region.provenance.json": "dd22083fcbefd1c8fc18e381a433d48b1467985bd956e84dde3eada2c365f354",
     "game25D/peninsula/geography.js": "2577a829d1acf377486f32f6b1d26faec3dc513c054a865a153ca83114b6264c",
-    "game25D/peninsula/index.html": "0759db569c0bb8b0a718afab71782377967a8f5717ff0fed8b82e0b29170f6bc",
+    "game25D/peninsula/index.html": "9091a1bb528b67f6a438a27c9d85ba71360fc6265e1e50a9e7dfffe572c74781",
     "game25D/peninsula/occlusion.js": "a32254d991dd4528130a1efe2f286697be4e8eaaf79c5fc4c852c95326a94afe",
     "game25D/peninsula/peninsula.css": "06f06ba8b7245dd4cc633e897fac2aacb1011027fdc5f27c860e9a0e7a8a3ec0",
-    "game25D/peninsula/peninsula.js": "8a21047bef63d8e1b59df27ecffb02437de87e7429ae361e5f8f49d9a3823c7d",
+    "game25D/peninsula/peninsula.js": "b38f6a4e67158df63617944166c7b10cbdd09ae80e37a85fc4f1ba5233050499",
     "game25D/peninsula/routes.js": "243d4c3dcb5ebd63b142d4cef284e14e71e4e52490b1065f7d625b1638adefc3",
     "game25D/peninsula/terrain.js": "8fe59552a91ed025d867b85a1ba8f96ca9ec651c7152654d89cbe5e68ccc55bf",
     "game25D/preview.css": "a2a75aefef03aef5570d93a23457f756662f5f76827dd27d0134e8dc8c11c939",
-    "game25D/preview.js": "736fdd4dcacfec387ada7a1bbe5257eee25558fbd94e2d07de1572d6f002cf2a",
+    "game25D/preview.js": "2818e8493c7b8864a4d7ae41951b980041b03b8ab3bfa559769a66cf7bb511d1",
     "game25D/region-camera.js": "958d2ffb4b6b9e6d5babb90b56f316dc3a7aeb29f8606844c9ff654109d4f024",
     "game25D/region-controls-layout.js": "68884c7de9d186fb4146ab50fcc39d74da2aa16c6bbdff19fb9e24da76331cbf",
-    "game25D/region-fast-travel.js": "82d5b1e8864cc57e214cfe22105c55dc1c359e6fd21b8f7f34de465b8480d2b6",
-    "game25D/region-scene.js": "a7a93ca3ead8a51fa71c9317527edd51d24923c22803d425065ba669241534a9",
+    "game25D/region-fast-travel.js": "4724fd7033fea9b106dfa6403dfc0b1c8742a60b645c7b88ecdaf454df3eda42",
+    "game25D/region-scene.js": "97f081ba19f9184e870660f16100c44357d6ec917c0c3cc2415b553e4471842a",
     "game25D/region-wayfinding.js": "469f283ecddb5bf3975ddaed0a9894b41d5e8746c43c87f6d763705e4a9fdaa7",
     "game25D/region.css": "cefdd521364f16d4523397f87dc68e07755f894ec0d209a692fb12a288a1f283",
-    "game25D/regions.js": "0a37a426b067bb95e7c566840bdfe64b142f1032bfa4a6e6e258fc3d5c2d26df",
+    "game25D/regions.js": "b3fab175c2335d50c7e0e1feffe5f92bd262bd39b360855a9caf6cbc63d5376e",
     "game25D/review/capture.json": "b29b562eccffbf92a71e7174a6b649186575b094c2ad0490753124be969af8fe",
     "game25D/review/chromium-validation.json": "ef1fc8f869385fe4c091b7c59757586b1111686a44684acb1d56635f7033531f",
     "game25D/review/download-preview.html": "359228448c81f23fbf4ced1f8faefa43f32a68aff573eff9b356f4abc87bc991",
@@ -488,13 +578,13 @@ export const PREPARED_ART={
     "game25D/sandsea/assets/sand-sea-region.prompt.txt": "bfd36968e9919d218a21743b6fd795953cf5c67e197e23b35f3c2d9c9b0a4f04",
     "game25D/sandsea/assets/sand-sea-region.provenance.json": "69b99e71eada15963d81fa03351fcd9ab4831fc3407532f5488b248328c060ee",
     "game25D/sandsea/geography.js": "8b2bf760267eb8b0e084f45fe2acd8b687eb4ff214ff8a58b3efa8c737d66dce",
-    "game25D/sandsea/index.html": "32816d32c44447b644a40476b7b5b5ab7c5ca1d01e8532fda364de6ae79d5195",
-    "game25D/sandsea/mirror-art.js": "46971ff5271f59a24edbe8f704b52f2e40455613f8fdad19bc085a609654f8f7",
+    "game25D/sandsea/index.html": "250bd30ac0692324680b81d90bf58682a1d7e861d8c029a66a93483152d4049b",
+    "game25D/sandsea/mirror-art.js": "95eff18b21b0cc31743253afa4503a25d882b587c2062502bdc4eed0507c8bd8",
     "game25D/sandsea/mirror-layout.js": "30769b0a6c37df4d6c0c1bb2d8dab3bd8e39b7085282e4b6b0d3fa66aa55f6cc",
     "game25D/sandsea/occlusion.js": "1b7564bdca35ed29fb243d1b90c0e212099973a9cbb9340e1cf6f0c6ceeea7f1",
     "game25D/sandsea/routes.js": "c107b93464dadfc4a959e55a04231a4bb1d4f9091f4b4fed0fd88966451cff2a",
     "game25D/sandsea/sandsea.css": "dbf774c4f084da97c0c2dc237ba472c2347e2072d1332a9ecfc7a035e3360842",
-    "game25D/sandsea/sandsea.js": "746c4fef42db32200af84072686a2bbf36b57a1ba14d6be3301671be3b786bbf",
+    "game25D/sandsea/sandsea.js": "b4f05bc262e84fa09ee9c357a4843267323302a9087dfe8f1f61980468f2675f",
     "game25D/sandsea/terrain.js": "d936800e9b74f180c89a569d37e431f26f985754d8ddab9220448649984a02f9",
     "game25D/terrain-path.js": "0553041ac279c57e031f89332bdee33c81d7a8bacef19c200d1f6b406697b39e",
     "game25D/water-shimmer.css": "1efe4295e750a23cda5aa266a53248434a827fa7398deafa24d49ceb89402fe5",
@@ -515,7 +605,7 @@ export const PREPARED_ART={
     "game25D/wisdom/bridge-art.js": "ba22662fe48acff3fd03fc1dfc8f7cd732fec25a66d9e80dad1c541851395738",
     "game25D/wisdom/floor-geometry.js": "6bd24cf7baf8e36362a32305d1070a003d890339b89ad8b808b5750fbb65ae1c",
     "game25D/wisdom/geography.js": "ed55c477a346dfd2568bf6d99ff6ab29f9768773b5fb6052bdb657d2b8830ba4",
-    "game25D/wisdom/index.html": "3fb5a09f2172f9d31ab25f667045ac71ffbe16e9a4b710b3e22e0a5f1c9108d3",
+    "game25D/wisdom/index.html": "0f6c0ecd197b1c3c43c39d38f586aa34f679fc619f94a7fe45e995b71861f368",
     "game25D/wisdom/navigation.js": "67ebbc04a697ab86775f22c99f43e18245ed94a0ef5cb0f7089de4b1531bb9bc",
     "game25D/wisdom/occlusion.js": "5cb1aa743577b1f74b3f2142893afff3c1d1ca738ccd8fb0a254a0c3b7da32d9",
     "game25D/wisdom/review/coast-projection-review.json": "fdab83552ced50b4d01bd03cd2afa1abbdb045a6544e26f1bd59a01a88bf73e2",
@@ -553,7 +643,7 @@ export const PREPARED_ART={
     "game25D/wisdom/routes.js": "4957d94d7072f4a7604694c1bc4697ce88994ad3e83d61094bf16cee7c9e699f",
     "game25D/wisdom/terrain.js": "0e2a5a6341426298f87d96aa46e49a5cf79f7e6beb8a4ca134a5488d3aebbbe9",
     "game25D/wisdom/wisdom.css": "4c2c89b732db426765495e03c32aed9febeff67e0d9677825bef84ad1e9f0112",
-    "game25D/wisdom/wisdom.js": "f30fe7636d0cb57f24d34175325125f77ef627c270f8873e13f007afb86cdeea",
+    "game25D/wisdom/wisdom.js": "cadb1667e4b578db6df1e103ba0153f43f9e9c5126e695f89e538f1697bb2c4f",
     "game25D/world/MODULES.md": "de06f46a578e8eb0d8c73a0395aca4b37c209fed94e8fe1614df85880b3888ba",
     "game25D/world/README.md": "c86bf890fdb9c010c43cec7644d565870b45358b024edf77685e3bb0690ba869",
     "game25D/world/assets/flora-kit.png": "07c1c3b08ae48fd4607fd806cbf7f9e2bb95c51a7bbac4649826518aaa9debb9",
@@ -572,7 +662,7 @@ export const PREPARED_ART={
     "game25D/world/gallery.html": "f07bb50fc44daacafe38e09249a7886af3ab259ff1a3c996cb0a00fbc4e8dcb2",
     "game25D/world/gallery.js": "c34ca730a463ea9c0c2b28f05272527a9db15f1ae395261e798b91debb405784",
     "game25D/world/geography.js": "22437f9558ea4ab452d2b8556e8583c44953558d00ce6d705a1390ae2213e803",
-    "game25D/world/index.html": "32a942ecb902e0ca9cf6ef1a61b70be025c43fe4e05002e1581e6f80aecc6607",
+    "game25D/world/index.html": "bf76baf099e7bbd9d58061463275b5c71a637168e23140c1f1f554ca2233b1c9",
     "game25D/world/manifest.js": "a84fba130898ee8e83ece5c6897754b24dc992fb605fe437a4d6369143f75108",
     "game25D/world/modules/aggregates_lake.json": "d865832d9702e0a7281c7a44badde478903b143042827d4e92fbf878bc3ce33a",
     "game25D/world/modules/awakening_overview.json": "eb87cee2e76033a66af5e58d680feb87ba68349ea9683e502f5dea38473cbc82",
@@ -607,7 +697,7 @@ export const PREPARED_ART={
     "game25D/world/modules/wholesome_lake.json": "87cf8287e1817d837b7f754c0f3063ae0a16b106741c1081bdc95be75b3fccba",
     "game25D/world/modules/wisdom-root-power.json": "0566699cd393d66ae3bab3c603be0ede4124c1da011c9d267f2dde81e3bbf9e6",
     "game25D/world/painter.js": "10e57934c855ae33703f1b99e2249441d3b450a5c84cd859f4cb13f70b36fc92",
-    "game25D/world/progression.js": "36d5cca382e65920d9e5bf35724c8811534c8cae4a38f458e5b394e4a84b3ecb",
+    "game25D/world/progression.js": "b85a66d41ddcb6d9604cf45c87931d4e104adc60202ad1ecdd89955726cc1047",
     "game25D/world/review/existing-source-comparison.json": "798e77d5224b0dc54c45a88a5a8472b6f3a1dcf2bdb842556f3adb5434989b61",
     "game25D/world/review/existing-source-guard.json": "82d2a36447d59f8a64b16204bdca9c96905f7d2581edea7f7f9c7068686fa7b2",
     "game25D/world/review/first-station.png": "afb2e0079f741abbc99238d8b55f9cb24c9cf120fb07da9a3e8a18e6efaef21a",
@@ -653,37 +743,39 @@ export const PREPARED_ART={
     "game25D/world/terrain.js": "48470ad051a65eec8aa358b64a6bb82cc9e07d8f2ca71800fd9df92681989490",
     "game25D/world/validate-modules.mjs": "83389cd8143bcbb2f24ce27082afc9d0f54520a9f8592dfbda9312cfa594ea47",
     "game25D/world/world.css": "1c92562a653e3a05ff3506fdc1941f00ec882314927b88ddc55893ab30d1d1fb",
-    "game25D/world/world.js": "89a02dcf3abed44dc3707c1bf8ab418d18af6ea2a0c5be23fab3526128e41647",
-    "scripts/build-game25d-prepared-art.mjs": "875bac61461a1a42eaaf138c3662d69d705fbc825b63e8f71537c657c7f3335a"
+    "game25D/world/world.js": "3d40930de7e591ded6e9e6691638500ed35e5b1da3c0c36159a657e6c53f4da2",
+    "scripts/build-game25d-prepared-art.mjs": "d91c5c7952db8235a78994bc38e4c75b217d933cd750f9b11e26f512fc62e464"
   },
   "assets": {
     "regions": {
       "wisdom": {
-        "file": "regions-wisdom.ae38bae66f7b7cde.png",
+        "file": "regions-wisdom.bacf70b8d711697e.png",
         "native": [
           1964,
           801
         ],
-        "bytes": 4212596,
-        "pngSHA256": "ae38bae66f7b7cdea668de958238dd7c3d0772d03b4cc41f66a64978f1d78aa3",
-        "rawBlobSHA256": "528361929e9357d790cdaea1d08b5c0882323ab611fb07dc105eeda0d07697d6",
-        "rgbaSHA256": "ba8f9cd5ed0dfe6efbb795b62cfc2a4fc894160cf2a8e8c0cd782206dfc01d24",
+        "bytes": 4153168,
+        "pngSHA256": "bacf70b8d711697e06b70eac4e544f500ce20c3eed7865cd97a8e9a61bbfcf83",
+        "rawBlobSHA256": "74ac9e8b81ec506a00ee84924fd675f473673aff66e65a1b1a18e99ad82c9627",
+        "rgbaSHA256": "01b059612931cdf73fcc9f974f32d31e61785140e38db5bdc0d2306891f7ac58",
         "compression": {
           "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
-          "rawBlobBytes": 4428815,
-          "publishedPNGBytes": 4212596,
-          "rawIDATBytes": 4415810,
-          "level9IDATBytes": 4212539,
-          "scanlineSHA256": "09af7a269f2fa481a20e72c9c425f4a7b43e0bfcd86ff0c490000e90ce994a3f",
+          "rawBlobBytes": 4378715,
+          "publishedPNGBytes": 4153168,
+          "rawIDATBytes": 4365866,
+          "level9IDATBytes": 4153111,
+          "scanlineSHA256": "b5b1c3b98209263332ea0ec0fbd1930e2aab655b150e9c8f02dfc8df8c312c74",
           "scanlinesEqual": true,
           "IDATRecompressed": true
         },
         "descriptor": {
+          "completeTimberDeck": true,
           "curbOccluderIds": [],
           "featherNative": 3,
           "frameKind": "native-region",
           "height": 801,
           "id": "wisdom",
+          "nativeOwnsStructures": true,
           "originalSource": "../wisdom/assets/wisdom-capital-station-clear.png",
           "protected": [
             [
@@ -17817,6 +17909,7 @@ export const PREPARED_ART={
               "reason": "mixed-kind-path-real-stairs"
             }
           ],
+          "retiredOriginalContextIds": [],
           "roadIds": [
             "front-square",
             "bamboo-road-1",
@@ -19936,7 +20029,11 @@ export const PREPARED_ART={
               ]
             ]
           ],
-          "source": "./assets/wisdom-earth-roads.png",
+          "source": "/game25D/earth-roads/revisions/mainland/wisdom-unbroken-woodway-v3.png",
+          "sourceNative": {
+            "height": 801,
+            "width": 1964
+          },
           "sourceRoadKinds": [
             "path",
             "stairs",
@@ -19957,612 +20054,37 @@ export const PREPARED_ART={
             "width": 1964
           },
           "nativeBridges": {
-            "patches": [
-              {
-                "bounds": [
-                  422,
-                  163,
-                  482,
-                  249
-                ],
-                "id": "north-landing-1",
-                "matrix": [
-                  1.325,
-                  0,
-                  0.6625,
-                  1.9166666666666667,
-                  -257.37499999999994,
-                  -76.5
-                ],
-                "opaqueCore": {
-                  "RGBA": [
-                    240,
-                    180,
-                    130,
-                    255
-                  ],
-                  "native": [
-                    451,
-                    211
-                  ]
-                },
-                "source": [
-                  [
-                    446,
-                    138
-                  ],
-                  [
-                    486,
-                    138
-                  ],
-                  [
-                    434,
-                    162
-                  ]
-                ],
-                "target": [
-                  [
-                    425,
-                    188
-                  ],
-                  [
-                    478,
-                    188
-                  ],
-                  [
-                    425,
-                    234
-                  ]
-                ]
-              },
-              {
-                "bounds": [
-                  550,
-                  163,
-                  602,
-                  249
-                ],
-                "id": "north-landing-2",
-                "matrix": [
-                  1.169942196531792,
-                  0.05317919075144509,
-                  0.4578034682080925,
-                  2.0208092485549134,
-                  -163.6323699421966,
-                  -122.61965317919078
-                ],
-                "opaqueCore": {
-                  "RGBA": [
-                    253,
-                    215,
-                    169,
-                    255
-                  ],
-                  "native": [
-                    576,
-                    211
-                  ]
-                },
-                "source": [
-                  [
-                    559,
-                    139
-                  ],
-                  [
-                    597,
-                    138
-                  ],
-                  [
-                    550,
-                    162
-                  ]
-                ],
-                "target": [
-                  [
-                    554,
-                    188
-                  ],
-                  [
-                    598,
-                    188
-                  ],
-                  [
-                    554,
-                    234
-                  ]
-                ]
-              },
-              {
-                "bounds": [
-                  671,
-                  163,
-                  703,
-                  249
-                ],
-                "id": "north-landing-3",
-                "matrix": [
-                  0.7058823529411765,
-                  0,
-                  0.12276214833759591,
-                  2,
-                  188.5242966751918,
-                  -90
-                ],
-                "opaqueCore": {
-                  "RGBA": [
-                    250,
-                    197,
-                    144,
-                    255
-                  ],
-                  "native": [
-                    687,
-                    211
-                  ]
-                },
-                "source": [
-                  [
-                    665,
-                    139
-                  ],
-                  [
-                    699,
-                    139
-                  ],
-                  [
-                    661,
-                    162
-                  ]
-                ],
-                "target": [
-                  [
-                    675,
-                    188
-                  ],
-                  [
-                    699,
-                    188
-                  ],
-                  [
-                    675,
-                    234
-                  ]
-                ]
-              },
-              {
-                "bounds": [
-                  777,
-                  163,
-                  809,
-                  249
-                ],
-                "id": "north-landing-4",
-                "matrix": [
-                  0.8216833095577746,
-                  0.06562054208273894,
-                  -0.17118402282453637,
-                  1.9029957203994294,
-                  176.3780313837376,
-                  -128.6191155492154
-                ],
-                "opaqueCore": {
-                  "RGBA": [
-                    251,
-                    205,
-                    157,
-                    255
-                  ],
-                  "native": [
-                    793,
-                    211
-                  ]
-                },
-                "source": [
-                  [
-                    765,
-                    140
-                  ],
-                  [
-                    794,
-                    139
-                  ],
-                  [
-                    770,
-                    164
-                  ]
-                ],
-                "target": [
-                  [
-                    781,
-                    188
-                  ],
-                  [
-                    805,
-                    188
-                  ],
-                  [
-                    781,
-                    234
-                  ]
-                ]
-              },
-              {
-                "bounds": [
-                  330,
-                  163,
-                  441,
-                  249
-                ],
-                "id": "rear-bridge-1",
-                "matrix": [
-                  0.9380710659898477,
-                  -0.046700507614213196,
-                  0.9771573604060914,
-                  1.868020304568528,
-                  -128.22741116751266,
-                  -48.95837563451778
-                ],
-                "opaqueCore": {
-                  "RGBA": [
-                    252,
-                    200,
-                    103,
-                    255
-                  ],
-                  "native": [
-                    386,
-                    211
-                  ]
-                },
-                "source": [
-                  [
-                    366,
-                    136
-                  ],
-                  [
-                    446,
-                    138
-                  ],
-                  [
-                    341,
-                    160
-                  ]
-                ],
-                "target": [
-                  [
-                    348,
-                    188
-                  ],
-                  [
-                    425,
-                    188
-                  ],
-                  [
-                    348,
-                    234
-                  ]
-                ]
-              },
-              {
-                "bounds": [
-                  464,
-                  163,
-                  571,
-                  249
-                ],
-                "id": "rear-bridge-2",
-                "matrix": [
-                  1.0357751277683134,
-                  -0.02612152186257808,
-                  0.38841567291311757,
-                  1.9068710959681998,
-                  -78.98807495741053,
-                  -62.453151618398635
-                ],
-                "opaqueCore": {
-                  "RGBA": [
-                    244,
-                    197,
-                    115,
-                    255
-                  ],
-                  "native": [
-                    516,
-                    211
-                  ]
-                },
-                "source": [
-                  [
-                    486,
-                    138
-                  ],
-                  [
-                    559,
-                    139
-                  ],
-                  [
-                    477,
-                    162
-                  ]
-                ],
-                "target": [
-                  [
-                    478,
-                    188
-                  ],
-                  [
-                    554,
-                    188
-                  ],
-                  [
-                    478,
-                    234
-                  ]
-                ]
-              },
-              {
-                "bounds": [
-                  584,
-                  163,
-                  690,
-                  249
-                ],
-                "id": "rear-bridge-3",
-                "matrix": [
-                  1.1302752293577982,
-                  -0.028134556574923548,
-                  0.14128440366972478,
-                  1.9131498470948012,
-                  -96.27155963302751,
-                  -59.21834862385322
-                ],
-                "opaqueCore": {
-                  "RGBA": [
-                    254,
-                    206,
-                    121,
-                    255
-                  ],
-                  "native": [
-                    636,
-                    211
-                  ]
-                },
-                "source": [
-                  [
-                    597,
-                    138
-                  ],
-                  [
-                    665,
-                    139
-                  ],
-                  [
-                    594,
-                    162
-                  ]
-                ],
-                "target": [
-                  [
-                    598,
-                    188
-                  ],
-                  [
-                    675,
-                    188
-                  ],
-                  [
-                    598,
-                    234
-                  ]
-                ]
-              },
-              {
-                "bounds": [
-                  687,
-                  163,
-                  796,
-                  249
-                ],
-                "id": "rear-bridge-4",
-                "matrix": [
-                  1.2479391249207357,
-                  -0.029169308814204185,
-                  -0.3639822447685479,
-                  1.9251743817374762,
-                  -122.7159162967661,
-                  -59.209892200380466
-                ],
-                "opaqueCore": {
-                  "RGBA": [
-                    254,
-                    222,
-                    142,
-                    255
-                  ],
-                  "native": [
-                    740,
-                    211
-                  ]
-                },
-                "source": [
-                  [
-                    699,
-                    139
-                  ],
-                  [
-                    765,
-                    140
-                  ],
-                  [
-                    706,
-                    163
-                  ]
-                ],
-                "target": [
-                  [
-                    699,
-                    188
-                  ],
-                  [
-                    781,
-                    188
-                  ],
-                  [
-                    699,
-                    234
-                  ]
-                ]
-              },
-              {
-                "bounds": [
-                  791,
-                  163,
-                  897,
-                  249
-                ],
-                "id": "rear-bridge-5",
-                "matrix": [
-                  1.085209003215434,
-                  -0.04930332261521972,
-                  -0.48231511254019294,
-                  1.7256162915326902,
-                  10.385852090032216,
-                  -12.713826366559488
-                ],
-                "opaqueCore": {
-                  "RGBA": [
-                    253,
-                    211,
-                    115,
-                    255
-                  ],
-                  "native": [
-                    842,
-                    211
-                  ]
-                },
-                "source": [
-                  [
-                    794,
-                    139
-                  ],
-                  [
-                    864,
-                    141
-                  ],
-                  [
-                    806,
-                    166
-                  ]
-                ],
-                "target": [
-                  [
-                    805,
-                    188
-                  ],
-                  [
-                    880,
-                    188
-                  ],
-                  [
-                    805,
-                    234
-                  ]
-                ]
-              }
-            ],
-            "rendering": "original nine affine registrations and multiplied linear-mask alpha baked into the W native PNG; no runtime affine or CSS mask",
-            "source": "game25D/wisdom/assets/wisdom-wood-bridges-source.png",
-            "sourceNative": [
-              1964,
-              801
-            ],
-            "version": "wisdom-native-bridges-1"
+            "kind": "one complete rail-free native timber promenade",
+            "patches": [],
+            "source": "/game25D/earth-roads/revisions/mainland/wisdom-unbroken-woodway-v3.png"
           },
           "reviewedRetirement": null,
           "reviewedWaterRetirement": null,
-          "structuralRecords": [
-            "beach-foreground-boulder",
-            "wheel-plinth",
-            "column-left-front-base",
-            "column-left-rear-base",
-            "column-right-rear-base",
-            "fountain-basin",
-            "station-column-0",
-            "station-column-1",
-            "station-column-2",
-            "station-column-3",
-            "station-column-4",
-            "station-column-5",
-            "station-column-6",
-            "station-column-7",
-            "court-marker-0",
-            "court-marker-1",
-            "court-marker-2",
-            "court-marker-3",
-            "court-marker-4",
-            "court-marker-5",
-            "court-marker-6",
-            "court-marker-7",
-            "court-marker-8",
-            "court-marker-9",
-            "court-marker-10",
-            "wheel-upright",
-            "column-left-front",
-            "column-left-rear",
-            "column-right-rear",
-            "court-stela-01",
-            "court-stela-02",
-            "court-stela-03",
-            "court-stela-04",
-            "court-stela-05",
-            "court-stela-06",
-            "court-stela-07",
-            "court-stela-08",
-            "court-stela-09",
-            "court-stela-10",
-            "court-stela-11",
-            "court-arch-column-west",
-            "court-arch-column-rear",
-            "court-arch-column-east",
-            "court-arch-column-short",
-            "station-post-west-front",
-            "station-post-west-rear",
-            "station-post-front-middle-west",
-            "station-post-rear-middle-west",
-            "station-post-front-middle-east",
-            "station-post-rear-centre",
-            "station-post-rear-east",
-            "station-post-east-front",
-            "station-front-pitched-roof",
-            "station-main-pitched-roof",
-            "station-sunshade-cloth"
-          ],
+          "structuralRecords": [],
           "waterEdge": {
             "kind": "exterior-connected-water-only; all land silhouettes opaque",
             "marginLogical": 88,
-            "pixels": 65018
+            "pixels": 64474
           }
         }
       },
       "bamboo": {
-        "file": "regions-bamboo.c9dd69081e0a0fce.png",
+        "file": "regions-bamboo.2ed33f9772dc4d0f.png",
         "native": [
           1672,
           941
         ],
-        "bytes": 4262224,
-        "pngSHA256": "c9dd69081e0a0fce0518e8f240e626afef3ceff024bb6a42d90f787686ba4f37",
-        "rawBlobSHA256": "c08b93471e5cc3d1e15b5f8b9c397e03d829c1abfca03b1f76658c80b7b042c5",
-        "rgbaSHA256": "d6ba74da5e7f7bfd64cfa7c80483e7eb83c347fa8b7f26810a870fdc7bd487ee",
+        "bytes": 4284909,
+        "pngSHA256": "2ed33f9772dc4d0fce38b696926bf2001c1697e3ed81de8880643bedb55395e9",
+        "rawBlobSHA256": "89c0bfe3aeda16f19ebe4c73ac8ef6a40cb9d4f84ac2e3b847afa8c18377544a",
+        "rgbaSHA256": "bc4d73ed42ef9dc6196a9c477031856ccbd47eaa6ecd9d503a2c30a2dad25c17",
         "compression": {
           "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
-          "rawBlobBytes": 4473358,
-          "publishedPNGBytes": 4262224,
-          "rawIDATBytes": 4460233,
-          "level9IDATBytes": 4262167,
-          "scanlineSHA256": "b608655fbcd5d8ced633df27105620aaed9f7701c1e88018a7dccb634deb2bce",
+          "rawBlobBytes": 4485922,
+          "publishedPNGBytes": 4284909,
+          "rawIDATBytes": 4472761,
+          "level9IDATBytes": 4284852,
+          "scanlineSHA256": "5dfcdfadc774edb96b5579303db44af5e544f2473fbf402560cd2ebe4d502e45",
           "scanlinesEqual": true,
           "IDATRecompressed": true
         },
@@ -20572,6 +20094,7 @@ export const PREPARED_ART={
           "frameKind": "native-region",
           "height": 941,
           "id": "bamboo",
+          "nativeOwnsStructures": true,
           "originalSource": "../bamboo/assets/bamboo-region-straight.png",
           "protected": [
             [
@@ -26065,6 +25588,7 @@ export const PREPARED_ART={
               "reason": "original-foreground"
             }
           ],
+          "retiredOriginalContextIds": [],
           "roadIds": [
             "bamboo-main-painted-floor",
             "future-forest-path-floor-1",
@@ -26321,7 +25845,11 @@ export const PREPARED_ART={
               ]
             ]
           ],
-          "source": "./assets/bamboo-earth-roads.png",
+          "source": "/game25D/earth-roads/revisions/mainland/bamboo-clear-earth-v1.png",
+          "sourceNative": {
+            "height": 941,
+            "width": 1672
+          },
           "sourceRoadKinds": [
             "path"
           ],
@@ -26342,52 +25870,31 @@ export const PREPARED_ART={
           "nativeBridges": null,
           "reviewedRetirement": null,
           "reviewedWaterRetirement": null,
-          "structuralRecords": [
-            "dock-front-pillar-left",
-            "dock-front-pillar-right",
-            "dock-barrel-cluster",
-            "cave-left-stone-seat",
-            "cave-right-stone-seat",
-            "breathing-left-stone-seat",
-            "breathing-rear-stone-seat",
-            "wood-bridge-near-rail-west",
-            "wood-bridge-near-rail-middle",
-            "wood-bridge-near-rail-east",
-            "stream-stone-bridge-near-west-pier",
-            "stream-stone-bridge-near-west-arch",
-            "stream-stone-bridge-near-middle-arch",
-            "stream-stone-bridge-near-east-arch",
-            "stream-stone-bridge-near-east-pier",
-            "stream-boardwalk-near-post-west",
-            "stream-boardwalk-near-post-east",
-            "boathouse-front-post-west",
-            "boathouse-front-post-east",
-            "cave-natural-portal-rim"
-          ],
+          "structuralRecords": [],
           "waterEdge": {
             "kind": "exterior-connected-water-only; all land silhouettes opaque",
             "marginLogical": 88,
-            "pixels": 10036
+            "pixels": 12522
           }
         }
       },
       "effort": {
-        "file": "regions-effort.41d43df148daa1dc.png",
+        "file": "regions-effort.7b6aed7d0c4afccf.png",
         "native": [
           1671,
           941
         ],
-        "bytes": 4084571,
-        "pngSHA256": "41d43df148daa1dc94d85fc3ac2ab5b7b033513cf22a6acdd4e68a0a0f7e3971",
-        "rawBlobSHA256": "56c502182056fbaa613d55fc4c14a11103efeebf22b108de96ee0bc8f017b7f9",
-        "rgbaSHA256": "498a6576391c54b3b7aa6b22d177e6d0dec47f767b0a42beb7010715fc099c28",
+        "bytes": 4120481,
+        "pngSHA256": "7b6aed7d0c4afccf3fc43e2a228e08d45fae8779e8c87304e636ef61f57d58cc",
+        "rawBlobSHA256": "16320904f6a222293b48cc19c27f15a2e1fc31c2f00efc43e9b614f187375600",
+        "rgbaSHA256": "47eb9e5c168b063c7c95e94de557676803cd9bbc9085da33507e96fe1d67f91b",
         "compression": {
           "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
-          "rawBlobBytes": 4312574,
-          "publishedPNGBytes": 4084571,
-          "rawIDATBytes": 4299917,
-          "level9IDATBytes": 4084514,
-          "scanlineSHA256": "36761a780462aabebf2c7eabbcbf7b69dda7b21c69039b8d73da4369bcb30627",
+          "rawBlobBytes": 4334147,
+          "publishedPNGBytes": 4120481,
+          "rawIDATBytes": 4321418,
+          "level9IDATBytes": 4120424,
+          "scanlineSHA256": "6da203bdaa9f70b54faaf123ebf004d40aed582208f318621c05dce39cf80538",
           "scanlinesEqual": true,
           "IDATRecompressed": true
         },
@@ -26397,6 +25904,7 @@ export const PREPARED_ART={
           "frameKind": "native-region",
           "height": 941,
           "id": "effort",
+          "nativeOwnsStructures": true,
           "originalSource": "../effort/assets/effort-plains-straight.png",
           "protected": [
             [
@@ -32930,6 +32438,13 @@ export const PREPARED_ART={
               "reason": "original-foreground"
             }
           ],
+          "retiredOriginalContextIds": [
+            "left-bathhouse-roof",
+            "right-north-shop-roof",
+            "right-north-gold-awning",
+            "porch-right-gold-west",
+            "porch-right-gold-east"
+          ],
           "roadIds": [
             "east-west-painted-main-road",
             "central-farm-and-street-junction",
@@ -33818,7 +33333,11 @@ export const PREPARED_ART={
               ]
             ]
           ],
-          "source": "./assets/effort-earth-roads.png",
+          "source": "/game25D/earth-roads/revisions/mainland/effort-clear-road-v1.png",
+          "sourceNative": {
+            "height": 942,
+            "width": 1669
+          },
           "sourceRoadKinds": [
             "path"
           ],
@@ -33829,7 +33348,7 @@ export const PREPARED_ART={
         "metadata": {
           "generatedNative": {
             "height": 942,
-            "width": 1670
+            "width": 1669
           },
           "mode": "full native repaint with selected opaque original architectural restoration",
           "native": {
@@ -33839,84 +33358,31 @@ export const PREPARED_ART={
           "nativeBridges": null,
           "reviewedRetirement": null,
           "reviewedWaterRetirement": null,
-          "structuralRecords": [
-            "left-shop-row-interior",
-            "right-shop-row-interior",
-            "south-left-lantern-stone-base",
-            "south-right-lantern-stone-base",
-            "west-stone-bridge-west-pier",
-            "west-stone-bridge-west-arch",
-            "west-stone-bridge-middle-arch",
-            "west-stone-bridge-middle-pier",
-            "west-stone-bridge-east-low-wall",
-            "west-stone-bridge-east-pier",
-            "left-bathhouse-roof",
-            "left-front-shop-roof",
-            "left-middle-shop-roof",
-            "left-middle-rear-roof",
-            "left-north-shop-roof",
-            "left-front-bamboo-eave",
-            "left-front-grey-awning",
-            "left-red-awning",
-            "left-white-awning",
-            "left-blue-awning-west",
-            "left-blue-awning-middle",
-            "left-blue-awning-east",
-            "right-north-shop-roof",
-            "right-middle-small-roof",
-            "right-front-main-roof",
-            "right-north-gold-awning",
-            "right-middle-grey-eave",
-            "right-red-awning",
-            "porch-left-grey-west",
-            "porch-left-grey-east",
-            "porch-left-red-west",
-            "porch-left-red-east",
-            "porch-left-white-west",
-            "porch-left-white-east",
-            "porch-left-blue-west",
-            "porch-left-blue-east",
-            "porch-right-gold-west",
-            "porch-right-gold-east",
-            "porch-right-red-west",
-            "porch-right-red-east",
-            "porch-right-white-west",
-            "porch-right-white-east",
-            "south-left-deck-rail-1",
-            "south-left-deck-rail-2",
-            "south-left-deck-rail-3",
-            "south-right-deck-rail-1",
-            "south-right-deck-rail-2",
-            "south-right-deck-rail-3",
-            "south-right-deck-rail-4",
-            "south-right-deck-rail-5",
-            "south-right-deck-rail-6",
-            "south-right-deck-rail-7"
-          ],
+          "structuralRecords": [],
           "waterEdge": {
             "kind": "exterior-connected-water-only; all land silhouettes opaque",
             "marginLogical": 88,
-            "pixels": 685
+            "pixels": 1058
           }
         }
       },
       "sandsea": {
-        "file": "regions-sandsea.3e14984d107b27d7.png",
+        "file": "regions-sandsea.bc7d35ebfdc449ee.png",
         "native": [
           1672,
           941
         ],
-        "bytes": 4009667,
-        "pngSHA256": "3e14984d107b27d78f92a394b837567638ffbce706e1101829a7a8173fefc237",
-        "rawBlobSHA256": "68e4903c64b079d31def18c5808dc29cc5802b944dda1b600da92204da0a403a",
-        "rgbaSHA256": "c515ef841c072d973c5874e0400f1475b7ca7179441ddddb60d9977c4f99b071",
+        "bytes": 3918542,
+        "pngSHA256": "bc7d35ebfdc449ee559668fddb18f54f990bf035aea0905f691c5cd40ff628c5",
+        "rawBlobSHA256": "8d6cc5ba11dd276fca479beceb9e27d58657d0f8f4504533e508d804569e459f",
+        "rgbaSHA256": "4b06210a38e6669fa92a47ed9f6ae990bb786c5e36fe4fec2629b24187602767",
         "compression": {
           "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
-          "rawBlobBytes": 4259090,
-          "publishedPNGBytes": 4009667,
-          "rawIDATBytes": 4246589,
-          "level9IDATBytes": 4009610,
-          "scanlineSHA256": "b6e1e001496cbfb9dd6ad712d7b24655c1cfc24823344a9e17e9ac6c7942b1fe",
+          "rawBlobBytes": 4197370,
+          "publishedPNGBytes": 3918542,
+          "rawIDATBytes": 4185049,
+          "level9IDATBytes": 3918485,
+          "scanlineSHA256": "c94904bea4d0c6fbfb8ec35ac930995e66c59b6426b11ffd5a83db78b908594c",
           "scanlinesEqual": true,
           "IDATRecompressed": true
         },
@@ -33926,6 +33392,7 @@ export const PREPARED_ART={
           "frameKind": "native-region",
           "height": 941,
           "id": "sandsea",
+          "nativeOwnsStructures": true,
           "originalSource": "../sandsea/assets/sand-sea-region.png",
           "protected": [
             [
@@ -41651,6 +41118,7 @@ export const PREPARED_ART={
               "reason": "original-foreground"
             }
           ],
+          "retiredOriginalContextIds": [],
           "roadIds": [
             "full-width-east-west-stone-road",
             "mirror-reading-forecourt"
@@ -41837,7 +41305,11 @@ export const PREPARED_ART={
               ]
             ]
           ],
-          "source": "./assets/sandsea-earth-roads.png",
+          "source": "/game25D/earth-roads/revisions/coasts/sandsea-clear-earth-forecourt-v2.png",
+          "sourceNative": [
+            1672,
+            941
+          ],
           "sourceRoadKinds": [
             "path",
             "plaza"
@@ -41859,47 +41331,31 @@ export const PREPARED_ART={
           "nativeBridges": null,
           "reviewedRetirement": null,
           "reviewedWaterRetirement": null,
-          "structuralRecords": [
-            "oasis-freshwater-basin",
-            "oasis-west-low-seat",
-            "oasis-east-low-seat",
-            "oasis-north-east-seat",
-            "pavilion-rear-bench",
-            "pavilion-front-post-west",
-            "pavilion-front-post-east",
-            "oasis-south-west-boulder",
-            "oasis-south-middle-boulder",
-            "oasis-south-east-boulder",
-            "pavilion-layered-roof",
-            "pavilion-west-front-post",
-            "pavilion-east-front-post",
-            "pavilion-west-rear-post",
-            "pavilion-east-rear-post"
-          ],
+          "structuralRecords": [],
           "waterEdge": {
             "kind": "exterior-connected-water-only; all land silhouettes opaque",
             "marginLogical": 88,
-            "pixels": 42000
+            "pixels": 43070
           }
         }
       },
       "fjord": {
-        "file": "regions-fjord.960525854c11dbc7.png",
+        "file": "regions-fjord.70173cee5a6e8c9e.png",
         "native": [
           1671,
           941
         ],
-        "bytes": 4156980,
-        "pngSHA256": "960525854c11dbc71dfc89abcead845ff5b03c16a40e80b7addc23d759456bf0",
-        "rawBlobSHA256": "63b6dad2812b7d15df4e95b6fddffcff3f4e2492e97921cf9cd00822dd7ccc6e",
-        "rgbaSHA256": "3ccd0e9ece552b7857eb19cad0bb2e4573c07264ce61f9e87aa051d92b456331",
+        "bytes": 4115753,
+        "pngSHA256": "70173cee5a6e8c9e9b8bac140550f03361b25646b466bdf734bcb291052f67a5",
+        "rawBlobSHA256": "bb962e7b8587c4db70a8237533f41126fb34dd067be2d88c99b378a69af4d872",
+        "rgbaSHA256": "e3b35f1958ab7d2f1a5085d24e55af6c55f0a832cd697fa40a675fc63208a4cd",
         "compression": {
           "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
-          "rawBlobBytes": 4406937,
-          "publishedPNGBytes": 4156980,
-          "rawIDATBytes": 4394004,
-          "level9IDATBytes": 4156923,
-          "scanlineSHA256": "cbfa38db6f063a31148e0126ed6ea5ea733681d71e481303eda3cf1358b07cd4",
+          "rawBlobBytes": 4368594,
+          "publishedPNGBytes": 4115753,
+          "rawIDATBytes": 4355769,
+          "level9IDATBytes": 4115696,
+          "scanlineSHA256": "4d5099f9c82bce424f5411a68e61c1a8b96d0b799d78fcbe224bac0a1b54bfae",
           "scanlinesEqual": true,
           "IDATRecompressed": true
         },
@@ -41909,6 +41365,7 @@ export const PREPARED_ART={
           "frameKind": "native-region",
           "height": 941,
           "id": "fjord",
+          "nativeOwnsStructures": true,
           "originalSource": "../fjord/assets/fjord-region-connected.png",
           "protected": [
             [
@@ -50788,7 +50245,19 @@ export const PREPARED_ART={
           ],
           "retiredOriginalContextIds": [
             "far-quay-east-lantern-base",
-            "far-quay-open-rail-0"
+            "far-quay-open-rail-0",
+            "near-projecting-pier-stone-cut",
+            "near-pier-west-post",
+            "near-pier-middle-post",
+            "near-pier-front-post",
+            "near-pier-middle-rope-post",
+            "near-pier-east-rope-post",
+            "near-pier-crates",
+            "near-pier-west-stone-post",
+            "near-pier-middle-stone-post",
+            "near-pier-front-stone-post",
+            "near-pier-rope-post-middle",
+            "near-pier-crate-cluster"
           ],
           "roadIds": [
             "near-full-painted-coastal-road",
@@ -51014,7 +50483,11 @@ export const PREPARED_ART={
               ]
             ]
           ],
-          "source": "./assets/fjord-earth-roads.png",
+          "source": "/game25D/earth-roads/revisions/coasts/fjord-clean-quay-and-road-v1.png",
+          "sourceNative": [
+            1671,
+            941
+          ],
           "sourceRoadKinds": [
             "path",
             "quay"
@@ -51036,94 +50509,31 @@ export const PREPARED_ART={
           "nativeBridges": null,
           "reviewedRetirement": null,
           "reviewedWaterRetirement": null,
-          "structuralRecords": [
-            "lighthouse-stone-foundation",
-            "near-pier-west-stone-post",
-            "near-pier-middle-stone-post",
-            "near-pier-front-stone-post",
-            "near-pier-east-rope-post",
-            "near-pier-rope-post-middle",
-            "near-pier-crate-cluster",
-            "near-pavilion-front-bench",
-            "near-pavilion-east-bench",
-            "near-pavilion-front-west-column",
-            "near-pavilion-front-east-column",
-            "near-pavilion-rear-west-column",
-            "near-pavilion-rear-east-column",
-            "near-pine-trunk",
-            "lighthouse-rear-pine-trunk",
-            "lighthouse-rail-west-post",
-            "lighthouse-rail-south-post",
-            "lighthouse-rail-east-post",
-            "far-west-stall-stone-foot",
-            "far-west-stall-crates",
-            "far-crane-west-foot",
-            "far-crane-east-foot",
-            "far-gate-west-foot",
-            "far-gate-east-foot",
-            "far-quay-lantern-base",
-            "far-quay-crate-cluster",
-            "far-harbor-shed-interior",
-            "far-coastal-wall-west",
-            "far-coastal-wall-middle",
-            "far-coastal-wall-east",
-            "far-west-stall-roof",
-            "far-west-stall-front-post",
-            "far-harbor-crane",
-            "far-moored-sailing-boat",
-            "lighthouse-tower",
-            "near-pavilion-layered-roof",
-            "near-pavilion-front-west-column",
-            "near-pavilion-front-east-column",
-            "near-pavilion-rear-west-column",
-            "near-pavilion-rear-east-column",
-            "near-pavilion-front-bench",
-            "near-pavilion-east-bench",
-            "near-pier-west-post",
-            "near-pier-middle-post",
-            "near-pier-front-post",
-            "near-pier-middle-rope-post",
-            "near-pier-east-rope-post",
-            "near-pier-crates",
-            "near-rear-stone-post",
-            "near-rear-rope-post",
-            "lighthouse-rail-west",
-            "lighthouse-rail-south",
-            "lighthouse-rail-east",
-            "far-gate-low-eave",
-            "far-gate-west-column",
-            "far-gate-east-column",
-            "far-market-eave",
-            "far-quay-open-rail-1",
-            "far-quay-open-rail-2",
-            "far-quay-open-rail-3",
-            "far-quay-open-rail-4",
-            "near-projecting-pier-stone-cut"
-          ],
+          "structuralRecords": [],
           "waterEdge": {
             "kind": "exterior-connected-water-only; all land silhouettes opaque",
             "marginLogical": 88,
-            "pixels": 21722
+            "pixels": 22961
           }
         }
       },
       "peninsula": {
-        "file": "regions-peninsula.27249840cfb15a44.png",
+        "file": "regions-peninsula.f48c12f8b8802976.png",
         "native": [
           1672,
           941
         ],
-        "bytes": 4275225,
-        "pngSHA256": "27249840cfb15a44b86700ba250533f2c94ee2d93d837ccbfa32f0f471c6a9a2",
-        "rawBlobSHA256": "8c825c3d1ecd07fe4b76a5693e8a242b1af06492456e9d1bc39dee5dd07ed8d5",
-        "rgbaSHA256": "06603f9646c9063a80e0d94d4b88c11c33049d2b61f457dd39845c7114fac0f8",
+        "bytes": 4272843,
+        "pngSHA256": "f48c12f8b88029765ccdbfb81cc095fae3b69351466800be629f0b6ab6d10c94",
+        "rawBlobSHA256": "5025e5be4af6eca743f47637ff416b3c57679ea83f6d8ee361ef6838673bd76c",
+        "rgbaSHA256": "a51d4aeab60c0a2d7e537083e4b1bf01af9224f8af685a72c2a031127f03dc19",
         "compression": {
           "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
-          "rawBlobBytes": 4469323,
-          "publishedPNGBytes": 4275225,
-          "rawIDATBytes": 4456210,
-          "level9IDATBytes": 4275168,
-          "scanlineSHA256": "1c0243c176ab1d2076aadbb2c7b9888372662fdba26795730f6a9c0f432ecc49",
+          "rawBlobBytes": 4467685,
+          "publishedPNGBytes": 4272843,
+          "rawIDATBytes": 4454572,
+          "level9IDATBytes": 4272786,
+          "scanlineSHA256": "bc9b3f709b21d0013d9a69e389cd00bdda6f92f63b4c89d4db328a34907d08fa",
           "scanlinesEqual": true,
           "IDATRecompressed": true
         },
@@ -60637,6 +60047,38 @@ export const PREPARED_ART={
               "reason": "original-foreground"
             }
           ],
+          "retiredOriginalContextIds": [
+            "mindfulness-front-open-balustrade",
+            "mindfulness-front-west-lantern",
+            "mindfulness-front-east-lantern",
+            "concentration-front-open-balustrade",
+            "concentration-front-west-lantern",
+            "concentration-front-east-lantern",
+            "wisdom-front-open-balustrade",
+            "wisdom-front-lotus-medallion",
+            "wisdom-front-west-lantern",
+            "wisdom-front-east-lantern",
+            "plaza-west-lantern",
+            "plaza-east-lantern",
+            "plaza-south-west-flowerbed-rim",
+            "plaza-south-east-flowerbed-rim",
+            "timber-street-front-west-lantern",
+            "timber-street-front-east-lantern",
+            "timber-street-east-open-rail",
+            "timber-street-west-open-rail",
+            "west-market-low-eave",
+            "east-market-low-eave",
+            "station-west-canopy",
+            "station-main-canopy",
+            "station-west-column",
+            "station-middle-column",
+            "station-east-column",
+            "harbor-gate-west-column",
+            "harbor-gate-middle-west-column",
+            "harbor-gate-middle-east-column",
+            "harbor-gate-east-column",
+            "harbor-quay-west-lantern"
+          ],
           "roadIds": [
             "western-painted-avenue",
             "west-central-avenue",
@@ -61221,8 +60663,6 @@ export const PREPARED_ART={
             "wisdom-north-east-lantern",
             "wisdom-south-west-lantern",
             "wisdom-south-east-lantern",
-            "plaza-west-lantern",
-            "plaza-east-lantern",
             "market-west-front-post",
             "market-east-front-post",
             "market-west-mid-post",
@@ -61231,43 +60671,9 @@ export const PREPARED_ART={
             "market-east-upper-post",
             "north-market-west-building-interior",
             "north-market-east-building-interior",
-            "station-west-column",
-            "station-middle-column",
-            "station-east-column",
-            "harbor-gate-west-column",
-            "harbor-gate-middle-west-column",
-            "harbor-gate-middle-east-column",
-            "harbor-gate-east-column",
-            "harbor-quay-west-lantern",
             "harbor-quay-middle-post",
             "harbor-quay-east-post",
-            "harbor-front-balustrade-foot",
-            "mindfulness-front-open-balustrade",
-            "mindfulness-front-west-lantern",
-            "mindfulness-front-east-lantern",
-            "concentration-front-open-balustrade",
-            "concentration-front-west-lantern",
-            "concentration-front-east-lantern",
-            "wisdom-front-open-balustrade",
-            "wisdom-front-lotus-medallion",
-            "wisdom-front-west-lantern",
-            "wisdom-front-east-lantern",
-            "plaza-west-lantern",
-            "plaza-east-lantern",
-            "timber-street-east-open-rail",
-            "timber-street-west-open-rail",
-            "west-market-low-eave",
-            "east-market-low-eave",
-            "station-west-canopy",
-            "station-main-canopy",
-            "station-west-column",
-            "station-middle-column",
-            "station-east-column",
-            "harbor-gate-west-column",
-            "harbor-gate-middle-west-column",
-            "harbor-gate-middle-east-column",
-            "harbor-gate-east-column",
-            "harbor-quay-west-lantern"
+            "harbor-front-balustrade-foot"
           ],
           "waterEdge": {
             "kind": "exterior-connected-water-only; all land silhouettes opaque",
@@ -70574,32 +69980,38 @@ export const PREPARED_ART={
     },
     "scenery": {
       "fjord-sandsea": {
-        "file": "scenery-fjord-sandsea.a8373332c9b4e95a.png",
+        "file": "scenery-fjord-sandsea.8199f95987d32275.png",
         "native": [
           1397,
           1126
         ],
-        "bytes": 3696401,
-        "pngSHA256": "a8373332c9b4e95a434e797550f393f2ae7e1dae28f23234bc977a01c545ecfb",
-        "rawBlobSHA256": "d09508859c54228d4b4c6d071ca6b331423115bf575dfdaee305f3668ca3f296",
-        "rgbaSHA256": "fe3e6be740d5b488b427c4f1665e8ae5ad8a07afd8c689507995dd36f9d1e213",
+        "bytes": 3843426,
+        "pngSHA256": "8199f95987d322755a0e8d46d10cbf28e7616b4cc9bb00e45084e851c39cc3a7",
+        "rawBlobSHA256": "dbd3dc0f8de131bce4d8ace7fc3a448bb331ee783fcc223327d78726962acc1b",
+        "rgbaSHA256": "4ec67a099d840df330fbd8e2c0657e3dc838ef18e79535247367f273d0f34b5a",
         "compression": {
           "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
-          "rawBlobBytes": 3966895,
-          "publishedPNGBytes": 3696401,
-          "rawIDATBytes": 3955246,
-          "level9IDATBytes": 3696344,
-          "scanlineSHA256": "6828d6562325ceb87364317032533d65d02aa9db57598fdf2dfd20514bba2a2c",
+          "rawBlobBytes": 4125223,
+          "publishedPNGBytes": 3843426,
+          "rawIDATBytes": 4113106,
+          "level9IDATBytes": 3843369,
+          "scanlineSHA256": "e0c95104fe68c82f4cb80b6bb0ebb2d2d73ae1d8ab254218272a76c6547e2767",
           "scanlinesEqual": true,
           "IDATRecompressed": true
         },
         "descriptor": {
+          "crop": [
+            0,
+            0,
+            1397,
+            1126
+          ],
           "edgeNative": 2,
           "height": 1170,
           "id": "fjord-sandsea",
           "kind": "region-transition",
           "left": 1720,
-          "source": "/game25D/earth-roads/assets/transition-fjord-sandsea.png",
+          "source": "/game25D/earth-roads/revisions/coasts/fjord-sandsea-clean-quay-v2.png",
           "top": 1830,
           "width": 1450
         },
@@ -70619,7 +70031,7 @@ export const PREPARED_ART={
           "soilEdge": {
             "kind": "connected warm earth only; no foliage/stone-wide gradient",
             "marginLogical": 56,
-            "pixels": 34809
+            "pixels": 26127
           },
           "sourceNative": [
             1397,
@@ -70628,120 +70040,88 @@ export const PREPARED_ART={
           "waterEdge": {
             "kind": "exterior-connected-water-only; all land silhouettes opaque",
             "marginLogical": 88,
-            "pixels": 72187
+            "pixels": 74858
           },
           "waterGlints": [
             {
-              "delay": -5256.409293552861,
-              "duration": 4460.6856553815305,
-              "height": 2.710984643641859,
+              "delay": -227.7995708398521,
+              "duration": 5164.746628468856,
+              "height": 2.7502731643617153,
               "nativeFootprint": [
-                256,
-                258,
-                282,
-                264
+                289,
+                218,
+                315,
+                224
               ],
-              "strength": 0.9176992018148303,
+              "strength": 0.9583821378322318,
               "type": "ripple",
-              "width": 21.312923617661,
-              "x": 279.5401116767898,
-              "y": 271.08787678889934
+              "width": 21.535531425848603,
+              "x": 313.60902356430887,
+              "y": 229.84744945485147
             },
             {
-              "delay": -856.6943699028343,
-              "duration": 5904.282209929079,
-              "height": 3.5960490711964663,
+              "delay": -205.1375408191234,
+              "duration": 4871.033040806651,
+              "height": 2.8882072082720693,
               "nativeFootprint": [
-                109,
-                115,
-                128,
-                121
-              ],
-              "strength": 0.8688295339420438,
-              "type": "ripple",
-              "width": 14.51119814068079,
-              "x": 123.13338251207024,
-              "y": 122.62497192732991
-            },
-            {
-              "delay": -3832.2613914031535,
-              "duration": 5563.809130713344,
-              "height": 3.5685809603892267,
-              "nativeFootprint": [
-                274,
-                86,
-                300,
-                93
-              ],
-              "strength": 0.8251784544903785,
-              "type": "ripple",
-              "width": 21.30334834381938,
-              "x": 297.9006588226184,
-              "y": 92.82578714713455
-            },
-            {
-              "delay": -1847.6390535011888,
-              "duration": 5649.337895819917,
-              "height": 2.855033275298774,
-              "nativeFootprint": [
-                101,
-                317,
-                126,
-                323
-              ],
-              "strength": 0.8107495305826887,
-              "type": "ripple",
-              "width": 20.122025890275836,
-              "x": 118.06514345146716,
-              "y": 332.00262158196415
-            },
-            {
-              "delay": -4759.689894178882,
-              "duration": 4036.370966024697,
-              "height": 3.469481995236128,
-              "nativeFootprint": [
-                354,
-                329,
-                373,
-                335
-              ],
-              "strength": 0.892782470388338,
-              "type": "ripple",
-              "width": 15.388252649456263,
-              "x": 377.4425206912681,
-              "y": 344.8527013242244
-            },
-            {
-              "delay": -1171.7416849918664,
-              "duration": 6024.986394075677,
-              "height": 2.863062336668372,
-              "nativeFootprint": [
-                101,
-                216,
-                124,
-                222
-              ],
-              "strength": 0.9249241698766127,
-              "type": "ripple",
-              "width": 18.79826088435948,
-              "x": 117.06398184299469,
-              "y": 227.0762789497152
-            },
-            {
-              "delay": -994.5013958960772,
-              "duration": 5041.704392107204,
-              "height": 9.776234634686261,
-              "nativeFootprint": [
-                227,
-                155,
-                241,
+                83,
+                163,
+                102,
                 169
               ],
-              "strength": 0.9222471875650808,
+              "strength": 0.9376089691836387,
+              "type": "ripple",
+              "width": 15.179902594536543,
+              "x": 96.28080468233675,
+              "y": 172.3129347883165
+            },
+            {
+              "delay": -4887.154420046136,
+              "duration": 3895.1264989562333,
+              "height": 3.0397435021586716,
+              "nativeFootprint": [
+                456,
+                354,
+                474,
+                360
+              ],
+              "strength": 0.8257156081683934,
+              "type": "ripple",
+              "width": 14.420613914728165,
+              "x": 482.40359807778145,
+              "y": 370.98948746211823
+            },
+            {
+              "delay": -2951.449628919363,
+              "duration": 3759.134542243555,
+              "height": 2.5868906686082482,
+              "nativeFootprint": [
+                108,
+                319,
+                129,
+                325
+              ],
+              "strength": 0.8077896319655702,
+              "type": "ripple",
+              "width": 16.751487275585532,
+              "x": 122.52457951270044,
+              "y": 334.81244591083373
+            },
+            {
+              "delay": -3387.4940656591207,
+              "duration": 5581.837705522776,
+              "height": 10.241329855984077,
+              "nativeFootprint": [
+                247,
+                84,
+                261,
+                98
+              ],
+              "strength": 0.9200302068237216,
               "type": "star",
-              "width": 9.776234634686261,
-              "x": 242.78229004796594,
-              "y": 168.44115872606633
+              "width": 10.241329855984077,
+              "x": 263.49585678353907,
+              "y": 94.91168856192381
             },
             {
               "delay": -2765.885378746316,
@@ -70758,27 +70138,59 @@ export const PREPARED_ART={
               "width": 19.017765909433365,
               "x": 200.97801488209518,
               "y": 235.32068765647708
+            },
+            {
+              "delay": -4047.2505271900445,
+              "duration": 4793.566262722015,
+              "height": 10.502993147587404,
+              "nativeFootprint": [
+                351,
+                357,
+                366,
+                371
+              ],
+              "strength": 0.9178275224659592,
+              "type": "star",
+              "width": 10.502993147587404,
+              "x": 372.13922444656487,
+              "y": 378.07098667491226
+            },
+            {
+              "delay": -3588.2775782141834,
+              "duration": 5959.687292762101,
+              "height": 2.5613012756220996,
+              "nativeFootprint": [
+                345,
+                282,
+                364,
+                287
+              ],
+              "strength": 0.867082211477682,
+              "type": "ripple",
+              "width": 14.759231124073267,
+              "x": 368.02729917895044,
+              "y": 295.66491077542304
             }
           ]
         }
       },
       "sandsea-effort": {
-        "file": "scenery-sandsea-effort.59eb1daef8e24d03.png",
+        "file": "scenery-sandsea-effort.aa458bab4a5689f3.png",
         "native": [
           1435,
           1096
         ],
-        "bytes": 2544063,
-        "pngSHA256": "59eb1daef8e24d035c7740c27eda19d2be94da8bc39e14e424a7a43cacef64a1",
-        "rawBlobSHA256": "ce51611470786b785f6a9caedf0f844dd94a2d8cdc964f1fecf67ad80854bdf9",
-        "rgbaSHA256": "15b392ddd1c324a712a4229b9c9634e501a2e22f2bf731b143275de6074e66db",
+        "bytes": 2552350,
+        "pngSHA256": "aa458bab4a5689f3a2965d50cde4ba5ebbf333df5fd180d841cdedf0d6426a1c",
+        "rawBlobSHA256": "97d36f7bd7096a80c491d3b853e84a0020db4541fac08c2e6871a587e4b11ac4",
+        "rgbaSHA256": "2727640845394f724858822bf1bf24ea29339ae3abbad18485e0901b7cc7a74e",
         "compression": {
           "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
-          "rawBlobBytes": 2654557,
-          "publishedPNGBytes": 2544063,
-          "rawIDATBytes": 2646736,
-          "level9IDATBytes": 2544006,
-          "scanlineSHA256": "b75e4a12447b431b16620e58a1ebf31e9004af5e4637ada04338b55ec3ff5eed",
+          "rawBlobBytes": 2663041,
+          "publishedPNGBytes": 2552350,
+          "rawIDATBytes": 2655196,
+          "level9IDATBytes": 2552293,
+          "scanlineSHA256": "56ca50b56d622b3f2b29aebb10ec3da848004ded9db2946e3666a6636d4f34eb",
           "scanlinesEqual": true,
           "IDATRecompressed": true
         },
@@ -70866,6 +70278,16 @@ export const PREPARED_ART={
               3460
             ]
           ],
+          "soilEdgeAfterWater": {
+            "edge": "left",
+            "marginLogical": 120,
+            "verticalFeatherLogical": 24,
+            "wholeBareRoad": true,
+            "worldY": [
+              2630,
+              2870
+            ]
+          },
           "source": "/game25D/earth-roads/assets/transition-sandsea-effort.png",
           "top": 2160,
           "width": 1700
@@ -70882,7 +70304,17 @@ export const PREPARED_ART={
             "x": 16,
             "y": 16
           },
-          "reviewedSoilEdge": null,
+          "reviewedSoilEdge": {
+            "alphaPixelsChanged": 19548,
+            "edge": "left",
+            "kind": "reviewed bare-road continuous alpha independent of soil hue",
+            "marginLogical": 120,
+            "rgbBytesChanged": 0,
+            "worldY": [
+              2630,
+              2870
+            ]
+          },
           "soilEdge": {
             "kind": "connected warm earth only; no foliage/stone-wide gradient",
             "marginLogical": 56,
@@ -71014,32 +70446,38 @@ export const PREPARED_ART={
         }
       },
       "effort-bamboo": {
-        "file": "scenery-effort-bamboo.9d6c16d28a838fdb.png",
+        "file": "scenery-effort-bamboo.e9118f7b099eb279.png",
         "native": [
-          1568,
-          1003
+          1552,
+          1013
         ],
-        "bytes": 4312348,
-        "pngSHA256": "9d6c16d28a838fdba1185b2fc946f8d9340555f8275e30227c06bde9f9ad7246",
-        "rawBlobSHA256": "a374afffd5d4012960f4877bcb173f317e769005f4935f42fc04d1f4f5c7a557",
-        "rgbaSHA256": "2e33daf0bf2b6e5787ebb2e3b19e3441eb65021fb6a80fbab98186c4d874e0e5",
+        "bytes": 4383801,
+        "pngSHA256": "e9118f7b099eb2798f9f2bf311f8525489a4b308f1236c598a14f2e43cbea365",
+        "rawBlobSHA256": "50b5ab1bc4b0b5d65519cc6864174727b3b51f7b32859b138f7799f55fc95a44",
+        "rgbaSHA256": "8aa3c70d502d80d963ef9fb5996f26977d898b8cc9104575132d46f7ccb2f90e",
         "compression": {
           "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
-          "rawBlobBytes": 4450448,
-          "publishedPNGBytes": 4312348,
-          "rawIDATBytes": 4437383,
-          "level9IDATBytes": 4312291,
-          "scanlineSHA256": "9e6da593a53b0dfaf7f15b5725e52f58d711b1f9d77f222c1125e43dde2682fa",
+          "rawBlobBytes": 4550157,
+          "publishedPNGBytes": 4383801,
+          "rawIDATBytes": 4536804,
+          "level9IDATBytes": 4383744,
+          "scanlineSHA256": "5cde4815cd71bbaa687b932fc69b1e9369b7d1180d82663eb2f7867a5678363c",
           "scanlinesEqual": true,
           "IDATRecompressed": true
         },
         "descriptor": {
+          "crop": [
+            0,
+            0,
+            1552,
+            1013
+          ],
           "edgeNative": 2,
           "height": 1120,
           "id": "effort-bamboo",
           "kind": "region-transition",
           "left": 6200,
-          "source": "/game25D/earth-roads/assets/transition-effort-bamboo.png",
+          "source": "/game25D/earth-roads/revisions/mainland/effort-bamboo-clear-road-v1.png",
           "top": 2270,
           "width": 1750
         },
@@ -71047,8 +70485,8 @@ export const PREPARED_ART={
           "crop": [
             0,
             0,
-            1568,
-            1003
+            1552,
+            1013
           ],
           "probe": {
             "alpha": 255,
@@ -71059,70 +70497,86 @@ export const PREPARED_ART={
           "soilEdge": {
             "kind": "connected warm earth only; no foliage/stone-wide gradient",
             "marginLogical": 56,
-            "pixels": 4285
+            "pixels": 4755
           },
           "sourceNative": [
-            1568,
-            1003
+            1552,
+            1013
           ],
           "waterEdge": {
             "kind": "exterior-connected-water-only; all land silhouettes opaque",
             "marginLogical": 88,
-            "pixels": 15816
+            "pixels": 22178
           },
           "waterGlints": [
             {
-              "delay": -2987.5092579517514,
-              "duration": 5162.618307955563,
-              "height": 3.5526606316678224,
+              "delay": -2209.142199251801,
+              "duration": 5713.470877660438,
+              "height": 3.2804872814565895,
               "nativeFootprint": [
-                130,
-                888,
-                151,
-                894
+                27,
+                823,
+                50,
+                829
               ],
-              "strength": 0.8064545875322074,
+              "strength": 0.881114449412562,
               "type": "ripple",
-              "width": 18.326672051101923,
-              "x": 157.08583685886117,
-              "y": 994.8965640664101
+              "width": 21.20864629931748,
+              "x": 43.478428383171554,
+              "y": 913.7035668516531
             },
             {
-              "delay": -2982.504784828052,
-              "duration": 3963.5700496844947,
-              "height": 3.0471366212703286,
+              "delay": -3453.666620980948,
+              "duration": 4412.120835995302,
+              "height": 3.466720951348543,
               "nativeFootprint": [
-                191,
-                910,
-                210,
-                916
+                1413,
+                927,
+                1432,
+                934
               ],
-              "strength": 0.8856944712996483,
+              "strength": 0.8234296377422289,
               "type": "ripple",
-              "width": 16.806284330785275,
-              "x": 223.74032210949807,
-              "y": 1019.1583805110305
+              "width": 16.81275993026793,
+              "x": 1603.8769837640227,
+              "y": 1028.698877912946
+            },
+            {
+              "delay": -4819.916129298508,
+              "duration": 3665.7832159195095,
+              "height": 2.714938704483211,
+              "nativeFootprint": [
+                92,
+                924,
+                115,
+                930
+              ],
+              "strength": 0.9007376718660817,
+              "type": "ripple",
+              "width": 20.357047332450747,
+              "x": 116.15809662379326,
+              "y": 1024.881787663512
             }
           ]
         }
       },
       "bamboo-wisdom": {
-        "file": "scenery-bamboo-wisdom.4be17157746627a2.png",
+        "file": "scenery-bamboo-wisdom.3e8b6676f36e5223.png",
         "native": [
           1582,
           994
         ],
-        "bytes": 4096972,
-        "pngSHA256": "4be17157746627a270c02281f1b6b212d9080665cea780d640dc06413f8bf39e",
-        "rawBlobSHA256": "6aa03a5edcaf5a71cb473340567c1c8edcecd575c35beeedbf5499c2a8769234",
-        "rgbaSHA256": "47e6892e51ee5ffd2851252b04f6a59a7230c01661a35adb84078a365a1db2ea",
+        "bytes": 4147430,
+        "pngSHA256": "3e8b6676f36e5223694d159a07351e27c42fa7a3b317e275c6e17c52d95d3a2c",
+        "rawBlobSHA256": "0173c837c5ddeb85ec85fa8fc8b329f9c0a3861b9c1e8d252135c164b3123c49",
+        "rgbaSHA256": "660c780be828c50929e647dd554ebb7e5d966227b9bd1229fa2a79b1a6573beb",
         "compression": {
           "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
-          "rawBlobBytes": 4312861,
-          "publishedPNGBytes": 4096972,
-          "rawIDATBytes": 4300204,
-          "level9IDATBytes": 4096915,
-          "scanlineSHA256": "fcd88700ef763813870fd69fb876d516166d5ac8b9bdec97ad64a4c353f59773",
+          "rawBlobBytes": 4365739,
+          "publishedPNGBytes": 4147430,
+          "rawIDATBytes": 4352926,
+          "level9IDATBytes": 4147373,
+          "scanlineSHA256": "db6d9b7c8c378c598c55be56d2b6972f465d6400ec2b35671f54b1d9bc4cf75e",
           "scanlinesEqual": true,
           "IDATRecompressed": true
         },
@@ -71296,22 +70750,22 @@ export const PREPARED_ART={
         }
       },
       "coast-fjord-north": {
-        "file": "scenery-coast-fjord-north.9c9a5a16e8245f49.png",
+        "file": "scenery-coast-fjord-north.c60bd7137236432f.png",
         "native": [
           2173,
           475
         ],
-        "bytes": 2411116,
-        "pngSHA256": "9c9a5a16e8245f49a364241c0649096494faa28fdde41be0ffe7d6ab03ba66b4",
-        "rawBlobSHA256": "aa4ab76d5f81bfc6dd86d81e40949e5d43ec281b3aee25a83c7b07e593218e7d",
-        "rgbaSHA256": "6406900d87b4b76b8b26fa8dfb859741d510b430eaf541340caf54f968661a13",
+        "bytes": 2428597,
+        "pngSHA256": "c60bd7137236432fde1824bdd127fd900d8ed5b61219505ee1703232f598c70f",
+        "rawBlobSHA256": "b7e34c971df6463169383a6e0ecf2d60ac1221e14ff8e169e569342af14938c3",
+        "rgbaSHA256": "7fd33a5d27a83d6b897b4aa9cab532035bddeb50b3cd28ff81f507f8c65dd4a8",
         "compression": {
           "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
-          "rawBlobBytes": 2629218,
-          "publishedPNGBytes": 2411116,
-          "rawIDATBytes": 2621469,
-          "level9IDATBytes": 2411059,
-          "scanlineSHA256": "3343b29439960fe73f07bcea83bd20d9df7d2199a165cb98f68fe80bc2536f05",
+          "rawBlobBytes": 2647401,
+          "publishedPNGBytes": 2428597,
+          "rawIDATBytes": 2639604,
+          "level9IDATBytes": 2428540,
+          "scanlineSHA256": "b9f2e5b31f356967867ac6304779692ae33764ba80d1b5830d9df10698cd1729",
           "scanlinesEqual": true,
           "IDATRecompressed": true
         },
@@ -71487,47 +70941,47 @@ export const PREPARED_ART={
         }
       },
       "coast-fjord-south": {
-        "file": "scenery-coast-fjord-south.242bf275be46322f.png",
+        "file": "scenery-coast-fjord-south.9ad9047cc06aaa51.png",
         "native": [
-          2173,
-          475
+          2170,
+          472
         ],
-        "bytes": 2503749,
-        "pngSHA256": "242bf275be46322fbca1f4e8dae707c3d1b96c7e02d032548f28c09d04ba13bc",
-        "rawBlobSHA256": "0f43759d543b7685ae0f5f56f6616f59dd394c814d673c7cb7b090bfdcd10175",
-        "rgbaSHA256": "8659dadfdcd535bd647d5719edb3aec80bc9eaf3a7cb52fc4afcb0eb971069fe",
+        "bytes": 2474848,
+        "pngSHA256": "9ad9047cc06aaa51b057446ed845f9a108c3f4299945e942e478672a36464c6b",
+        "rawBlobSHA256": "b7502a3975158d7ef783a3ae37161a8f81b9d0d5c2122cd89d3fdba4a5ee8b42",
+        "rgbaSHA256": "c3ef80c2dde47ece71a88fb612ddefbd85ec8a41de2d1a26eb13b4ddf2ef85d9",
         "compression": {
           "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
-          "rawBlobBytes": 2700955,
-          "publishedPNGBytes": 2503749,
-          "rawIDATBytes": 2693002,
-          "level9IDATBytes": 2503692,
-          "scanlineSHA256": "aa991175e6d7a2fd93348ba39401f1f37e11c6d47a3c32c567ff44aa03c20af1",
+          "rawBlobBytes": 2675731,
+          "publishedPNGBytes": 2474848,
+          "rawIDATBytes": 2667850,
+          "level9IDATBytes": 2474791,
+          "scanlineSHA256": "a039ffd1521b0e58709210c1b810340703b87edb33e3aa31156aa9fcedf39085",
           "scanlinesEqual": true,
           "IDATRecompressed": true
         },
         "descriptor": {
           "crop": [
             0,
-            124,
-            2173,
-            475
+            125,
+            2170,
+            472
           ],
           "edgeNative": 1.25,
           "height": 500.356649792913,
           "id": "coast-fjord-south",
           "kind": "shore",
           "left": 220,
-          "source": "/game25D/earth-roads/assets/coast-fjord-south.png",
+          "source": "/game25D/earth-roads/revisions/coasts/fjord-south-sharp-rockfoot-v1.png",
           "top": 2836,
           "width": 2289
         },
         "metadata": {
           "crop": [
             0,
-            124,
-            2173,
-            475
+            125,
+            2170,
+            472
           ],
           "probe": {
             "alpha": 255,
@@ -71537,142 +70991,142 @@ export const PREPARED_ART={
           "reviewedSoilEdge": null,
           "soilEdge": null,
           "sourceNative": [
-            2173,
-            724
+            2170,
+            725
           ],
           "waterEdge": {
             "kind": "exterior-connected-water-only; all land silhouettes opaque",
             "marginLogical": 88,
-            "pixels": 198622
+            "pixels": 215087
           },
           "waterGlints": [
             {
-              "delay": -3786.8320980109274,
-              "duration": 4901.552439434454,
-              "height": 2.9770505804568526,
+              "delay": -4353.815045952797,
+              "duration": 4095.683400379494,
+              "height": 2.7135200405493376,
               "nativeFootprint": [
-                489,
-                357,
-                509,
-                363
+                1643,
+                314,
+                1666,
+                320
               ],
-              "strength": 0.918238927857019,
+              "strength": 0.9034737874148414,
               "type": "ripple",
-              "width": 15.610944839194417,
-              "x": 525.7796618565917,
-              "y": 379.15091151539235
+              "width": 18.663836350664496,
+              "x": 1745.4513784434648,
+              "y": 336.00267618801445
             },
             {
-              "delay": -2378.342275787145,
-              "duration": 4019.941174564883,
-              "height": 2.7140196215361354,
-              "nativeFootprint": [
-                2062,
-                327,
-                2082,
-                332
-              ],
-              "strength": 0.7811678524548188,
-              "type": "ripple",
-              "width": 16.51441835053265,
-              "x": 2182.6724205225705,
-              "y": 347.06940005812794
-            },
-            {
-              "delay": -3354.385253461078,
-              "duration": 3614.103839173913,
-              "height": 2.8814943141303955,
-              "nativeFootprint": [
-                1268,
-                261,
-                1292,
-                267
-              ],
-              "strength": 0.9593508019018918,
-              "type": "ripple",
-              "width": 19.738940130919218,
-              "x": 1347.9369441663848,
-              "y": 278.28761960193515
-            },
-            {
-              "delay": -5589.848424354568,
-              "duration": 4772.642003186047,
-              "height": 10.815467863110825,
+              "delay": -1676.373848784715,
+              "duration": 5270.927555439994,
+              "height": 10.419526423327625,
               "nativeFootprint": [
                 86,
-                258,
+                340,
                 100,
-                272
+                354
               ],
-              "strength": 0.9168049418460578,
+              "strength": 0.8335433170432225,
               "type": "star",
-              "width": 10.815467863110825,
-              "x": 97.77018903493882,
-              "y": 279.40244973991065
+              "width": 10.419526423327625,
+              "x": 98.48654137048871,
+              "y": 367.3737809222191
             },
             {
-              "delay": -3309.3784193042666,
-              "duration": 4188.655366562307,
-              "height": 3.3063724416308102,
+              "delay": -5733.672939008102,
+              "duration": 4686.7175864987075,
+              "height": 3.508513130340725,
               "nativeFootprint": [
-                1650,
-                360,
-                1674,
-                367
+                860,
+                351,
+                884,
+                358
               ],
-              "strength": 0.9477197573985905,
+              "strength": 0.8848768226802349,
               "type": "ripple",
-              "width": 19.88463144376874,
-              "x": 1751.0484585402535,
-              "y": 382.950783406198
+              "width": 19.22240849584341,
+              "x": 919.9371407652274,
+              "y": 375.93130831383166
             },
             {
-              "delay": -671.3204922154546,
-              "duration": 4630.9901429805905,
-              "height": 2.5256698412820695,
+              "delay": -40.22602899931371,
+              "duration": 4597.369341459125,
+              "height": 2.5938190036453306,
               "nativeFootprint": [
-                887,
-                312,
-                908,
-                318
+                2060,
+                320,
+                2080,
+                326
               ],
-              "strength": 0.931139797582291,
+              "strength": 0.9220995923504234,
               "type": "ripple",
-              "width": 16.624272359535098,
-              "x": 945.4412896636873,
-              "y": 331.776517396979
+              "width": 16.093464143574238,
+              "x": 2183.069400058128,
+              "y": 342.2308236222714
             },
             {
-              "delay": -1963.8810550794005,
-              "duration": 5684.832976246253,
-              "height": 10.8478290787898,
+              "delay": -3067.7484009880573,
+              "duration": 4793.944021686912,
+              "height": 3.0117451331578193,
               "nativeFootprint": [
-                361,
-                43,
-                376,
-                57
+                484,
+                223,
+                503,
+                229
               ],
-              "strength": 0.9361014427011833,
-              "type": "star",
-              "width": 10.8478290787898,
-              "x": 388.20450311433524,
-              "y": 52.84545707702637
-            },
-            {
-              "delay": -2984.4381890725344,
-              "duration": 4782.741285208613,
-              "height": 2.914227579999715,
-              "nativeFootprint": [
-                681,
-                245,
-                706,
-                251
-              ],
-              "strength": 0.8972986662201583,
+              "strength": 0.7965709183830768,
               "type": "ripple",
-              "width": 20.789656832814217,
-              "x": 730.3757536204531,
-              "y": 260.79415304102
+              "width": 14.800522785633802,
+              "x": 520.8362911289557,
+              "y": 239.79049333557487
+            },
+            {
+              "delay": -1147.3122286610305,
+              "duration": 5768.94217110239,
+              "height": 3.3632337860763073,
+              "nativeFootprint": [
+                1232,
+                292,
+                1258,
+                299
+              ],
+              "strength": 0.813417099681683,
+              "type": "ripple",
+              "width": 21.44472118653357,
+              "x": 1313.11008676216,
+              "y": 313.06685269195583
+            },
+            {
+              "delay": -1710.2355430368334,
+              "duration": 4108.720808289945,
+              "height": 3.3783324080519375,
+              "nativeFootprint": [
+                241,
+                190,
+                260,
+                197
+              ],
+              "strength": 0.8171872688736767,
+              "type": "ripple",
+              "width": 14.569544244557619,
+              "x": 264.1714236734435,
+              "y": 204.8891067489982
+            },
+            {
+              "delay": -5487.324944604188,
+              "duration": 3782.7011834364384,
+              "height": 2.537747285887599,
+              "nativeFootprint": [
+                1849,
+                355,
+                1869,
+                360
+              ],
+              "strength": 0.797914027296938,
+              "type": "ripple",
+              "width": 16.13056759722531,
+              "x": 1960.9449680238963,
+              "y": 379.19904406461865
             }
           ]
         }
@@ -72510,22 +71964,22 @@ export const PREPARED_ART={
         }
       },
       "coast-bamboo-north": {
-        "file": "scenery-coast-bamboo-north.000e524a5ce1b467.png",
+        "file": "scenery-coast-bamboo-north.29af86cf6e78ea2f.png",
         "native": [
           2170,
           476
         ],
-        "bytes": 2626316,
-        "pngSHA256": "000e524a5ce1b467cce08bd4cfb9982e3241ac6bad28a8dc9e8f2805959b480a",
-        "rawBlobSHA256": "c95def815d396998f77a682b6682f06de55ffc1ae6bf5f1e6ae628afb06d8ee2",
-        "rgbaSHA256": "b7129e1aae34ae6e5d563a77635e1764e00d7bdc1e5ba8ae1e0784879dc5f897",
+        "bytes": 2654028,
+        "pngSHA256": "29af86cf6e78ea2f7cc1175ff017a0f2f807f45a532358d6e52aa6726b1948a1",
+        "rawBlobSHA256": "329900c93a1bd88c4f9f16ddd0a1c47f8fcebc8d657a48399118ab910faa28b5",
+        "rgbaSHA256": "cc40b29c83fe77ef260cde8cf7ec970f022abe2e0757f4ae8abe695f1e174a5f",
         "compression": {
           "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
-          "rawBlobBytes": 2785028,
-          "publishedPNGBytes": 2626316,
-          "rawIDATBytes": 2776835,
-          "level9IDATBytes": 2626259,
-          "scanlineSHA256": "3542c9a6ea93f8f92033925399a5759444e8f21e49eec49de0b6e0ac88cf74f5",
+          "rawBlobBytes": 2815792,
+          "publishedPNGBytes": 2654028,
+          "rawIDATBytes": 2807503,
+          "level9IDATBytes": 2653971,
+          "scanlineSHA256": "62d44448a3ea265ae5aeb69af68daae401a51951e523c5fa15c3f700e5376140",
           "scanlinesEqual": true,
           "IDATRecompressed": true
         },
@@ -73083,22 +72537,22 @@ export const PREPARED_ART={
         }
       },
       "coast-wisdom-south": {
-        "file": "scenery-coast-wisdom-south.b7ba7b9d1ca05aa8.png",
+        "file": "scenery-coast-wisdom-south.0bd38a94b2eb3c18.png",
         "native": [
           2172,
           409
         ],
-        "bytes": 2161120,
-        "pngSHA256": "b7ba7b9d1ca05aa839709a1f7ab62db628b6ff3d85b792d23c0dbc94f163d945",
-        "rawBlobSHA256": "8fe5796631503210c004d2ed5ca3d20c3f55e066b9314257c27ba9c3eecd1067",
-        "rgbaSHA256": "eab33e6e5d6341b930fbe0e8f1e49c1755889a2d0fc1741e869d510d9d1f8861",
+        "bytes": 2162678,
+        "pngSHA256": "0bd38a94b2eb3c18991932e20fac35598778122e2daf88723f879645ec78e293",
+        "rawBlobSHA256": "c9fb0263d84c6506f0a0441b89d349b1c600aa816d4255c89b28fc3825a0b108",
+        "rgbaSHA256": "cbd0ebe9c8db212279a836787a0384e2a7c7490364051d3c42c37e362318bc0a",
         "compression": {
           "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
-          "rawBlobBytes": 2322097,
-          "publishedPNGBytes": 2161120,
-          "rawIDATBytes": 2315248,
-          "level9IDATBytes": 2161063,
-          "scanlineSHA256": "d3e7a26571b0f30ae2d2efda2dcd05d711e931d1efcb5eed0a6d2ca8564daadb",
+          "rawBlobBytes": 2323533,
+          "publishedPNGBytes": 2162678,
+          "rawIDATBytes": 2316684,
+          "level9IDATBytes": 2162621,
+          "scanlineSHA256": "b487296afc77b70784f7c3d286e1b8e7898c7629b1fea95153bc1cd5d278d686",
           "scanlinesEqual": true,
           "IDATRecompressed": true
         },
@@ -73379,136 +72833,635 @@ export const PREPARED_ART={
         }
       },
       "coast-join-fjord-sandsea-south": {
-        "file": "scenery-coast-join-fjord-sandsea-south.b74c5e4c8e53bef3.png",
+        "file": "scenery-coast-join-fjord-sandsea-south.0dadd7be892f5a16.png",
         "native": [
-          1158,
-          1358
+          1492,
+          1054
         ],
-        "bytes": 3287943,
-        "pngSHA256": "b74c5e4c8e53bef341dc3111c02223a5603200d34b676afc400a79fd82131ebb",
-        "rawBlobSHA256": "fdbeccb7af449dd31b5d9ea5bc074cfcd8f892f0ee0e85029100cbfbcaf53725",
-        "rgbaSHA256": "0ff499d77a155953395cdc2adf5ceb3d54a6c056bd03426ae70b22fa772f4b30",
+        "bytes": 1538733,
+        "pngSHA256": "0dadd7be892f5a16a5eac3b4d87a898026e446135391c0cd9672fee27c3a3894",
+        "rawBlobSHA256": "be148537f047f3f8ef15871ae5cb59594b5e6405321c1eb93901c272cdcc1746",
+        "rgbaSHA256": "c77f005368186ac428dadc0bf4bb30b455fc437c1cd859db381a6f71f26ad634",
         "compression": {
           "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
-          "rawBlobBytes": 3687371,
-          "publishedPNGBytes": 3287943,
-          "rawIDATBytes": 3676538,
-          "level9IDATBytes": 3287886,
-          "scanlineSHA256": "ba4153e34f77626ed5a8e8197068ecedf8a8e9047fd7cfbf1606a2979af65177",
+          "rawBlobBytes": 1660873,
+          "publishedPNGBytes": 1538733,
+          "rawIDATBytes": 1655956,
+          "level9IDATBytes": 1538676,
+          "scanlineSHA256": "388c5b6cef78b1bf84c646e338311e3df0d2083f39bdf9b1e40d6c4d45ca9551",
           "scanlinesEqual": true,
           "IDATRecompressed": true
         },
         "descriptor": {
+          "crop": [
+            0,
+            0,
+            1492,
+            1054
+          ],
           "edgeNative": 1.25,
-          "height": 762,
+          "height": 1000,
           "id": "coast-join-fjord-sandsea-south",
           "kind": "shore-junction",
-          "left": 2174,
-          "source": "/game25D/earth-roads/assets/coast-join-fjord-sandsea-south.png",
-          "top": 2756,
-          "width": 650
+          "left": 2050,
+          "nativeOwnership": {
+            "nativeSize": [
+              1492,
+              1054
+            ],
+            "polygonsNative": [
+              [
+                [
+                  230,
+                  330
+                ],
+                [
+                  242,
+                  288
+                ],
+                [
+                  268,
+                  255
+                ],
+                [
+                  300,
+                  228
+                ],
+                [
+                  340,
+                  224
+                ],
+                [
+                  380,
+                  234
+                ],
+                [
+                  420,
+                  248
+                ],
+                [
+                  455,
+                  268
+                ],
+                [
+                  485,
+                  292
+                ],
+                [
+                  520,
+                  300
+                ],
+                [
+                  560,
+                  286
+                ],
+                [
+                  600,
+                  275
+                ],
+                [
+                  640,
+                  278
+                ],
+                [
+                  680,
+                  286
+                ],
+                [
+                  720,
+                  290
+                ],
+                [
+                  765,
+                  285
+                ],
+                [
+                  810,
+                  278
+                ],
+                [
+                  850,
+                  260
+                ],
+                [
+                  885,
+                  245
+                ],
+                [
+                  920,
+                  220
+                ],
+                [
+                  950,
+                  208
+                ],
+                [
+                  985,
+                  214
+                ],
+                [
+                  1018,
+                  238
+                ],
+                [
+                  1048,
+                  268
+                ],
+                [
+                  1068,
+                  305
+                ],
+                [
+                  1092,
+                  330
+                ],
+                [
+                  1135,
+                  346
+                ],
+                [
+                  1180,
+                  354
+                ],
+                [
+                  1225,
+                  365
+                ],
+                [
+                  1270,
+                  380
+                ],
+                [
+                  1310,
+                  399
+                ],
+                [
+                  1340,
+                  422
+                ],
+                [
+                  1350,
+                  457
+                ],
+                [
+                  1340,
+                  495
+                ],
+                [
+                  1325,
+                  525
+                ],
+                [
+                  1350,
+                  556
+                ],
+                [
+                  1380,
+                  592
+                ],
+                [
+                  1410,
+                  650
+                ],
+                [
+                  1420,
+                  690
+                ],
+                [
+                  1400,
+                  740
+                ],
+                [
+                  1350,
+                  780
+                ],
+                [
+                  1150,
+                  800
+                ],
+                [
+                  900,
+                  800
+                ],
+                [
+                  650,
+                  790
+                ],
+                [
+                  400,
+                  770
+                ],
+                [
+                  270,
+                  750
+                ],
+                [
+                  210,
+                  725
+                ],
+                [
+                  185,
+                  690
+                ],
+                [
+                  175,
+                  650
+                ],
+                [
+                  180,
+                  620
+                ],
+                [
+                  200,
+                  600
+                ],
+                [
+                  190,
+                  560
+                ],
+                [
+                  200,
+                  520
+                ],
+                [
+                  210,
+                  480
+                ],
+                [
+                  220,
+                  430
+                ],
+                [
+                  225,
+                  380
+                ]
+              ]
+            ],
+            "reviewPlanFile": "./revisions/coasts/fjord-sandsea-south-context-v1.plan.json",
+            "reviewSHA256": "8cd7c3bdd7f08adac87825ed1ff6b59b56a5ccf2b749f797be0fdd96ba6441ec",
+            "waterFeather": {
+              "bothSourceAndUnderlayPureSeaReviewed": true,
+              "radiusNative": 4,
+              "regionsNative": [
+                [
+                  [
+                    100,
+                    600
+                  ],
+                  [
+                    300,
+                    600
+                  ],
+                  [
+                    450,
+                    630
+                  ],
+                  [
+                    650,
+                    640
+                  ],
+                  [
+                    900,
+                    650
+                  ],
+                  [
+                    1150,
+                    680
+                  ],
+                  [
+                    1400,
+                    680
+                  ],
+                  [
+                    1492,
+                    700
+                  ],
+                  [
+                    1492,
+                    1054
+                  ],
+                  [
+                    100,
+                    1054
+                  ]
+                ]
+              ]
+            }
+          },
+          "preserveStructures": false,
+          "source": "/game25D/earth-roads/revisions/coasts/fjord-sandsea-south-context-v1.png",
+          "top": 2600,
+          "width": 1450
         },
         "metadata": {
           "crop": [
             0,
             0,
-            1158,
-            1358
+            1492,
+            1054
           ],
+          "nativeOwnership": {
+            "kind": "complete native object ownership; binary land contours and reviewed sea-only alpha",
+            "nativeSize": [
+              1492,
+              1054
+            ],
+            "objectPolygons": 1,
+            "opaqueObjectPixels": 561730,
+            "opaqueRGBMismatches": 0,
+            "reviewSHA256": "8cd7c3bdd7f08adac87825ed1ff6b59b56a5ccf2b749f797be0fdd96ba6441ec",
+            "waterCanvasEdgePixels": 0,
+            "waterFeatherPixels": 29824,
+            "waterRadiusNative": 4,
+            "waterRegions": 1
+          },
           "probe": {
             "alpha": 255,
-            "x": 16,
-            "y": 16
+            "x": 339,
+            "y": 225
           },
-          "reviewedSoilEdge": null,
           "soilEdge": null,
           "sourceNative": [
-            1158,
-            1358
+            1492,
+            1054
           ],
-          "waterEdge": {
-            "kind": "exterior-connected-water-only; all land silhouettes opaque",
-            "marginLogical": 88,
-            "pixels": 333932
-          },
+          "waterEdge": null,
           "waterGlints": [
             {
-              "delay": -2251.207435084507,
-              "duration": 5625.981304142624,
-              "height": 2.9141088609583674,
+              "delay": -2391.2385385483503,
+              "duration": 6057.331183971837,
+              "height": 2.66366275716573,
               "nativeFootprint": [
-                723,
-                1055,
+                239,
+                702,
+                264,
+                709
+              ],
+              "strength": 0.8320257665170356,
+              "type": "ripple",
+              "width": 19.379153734073043,
+              "x": 244.134315026924,
+              "y": 669.4192589079961
+            },
+            {
+              "delay": -941.786260297522,
+              "duration": 5006.898172851652,
+              "height": 2.811840955261141,
+              "nativeFootprint": [
+                1338,
+                699,
+                1360,
+                706
+              ],
+              "strength": 0.8275706079974771,
+              "type": "ripple",
+              "width": 16.106633938848972,
+              "x": 1311.2744802782313,
+              "y": 666.5841910075396
+            },
+            {
+              "delay": -2217.9709322284907,
+              "duration": 4320.282312575728,
+              "height": 2.6623300035484134,
+              "nativeFootprint": [
+                786,
+                632,
+                813,
+                638
+              ],
+              "strength": 0.9289235533587634,
+              "type": "ripple",
+              "width": 20.68182446062565,
+              "x": 777.0447192879393,
+              "y": 602.4718254927546
+            },
+            {
+              "delay": -329.28255274891853,
+              "duration": 5439.203811483458,
+              "height": 2.7350530425086617,
+              "nativeFootprint": [
+                1047,
                 770,
-                1065
+                1071,
+                776
               ],
-              "strength": 0.9402437072061003,
+              "strength": 0.8352987820236013,
               "type": "ripple",
-              "width": 21.116222068667412,
-              "x": 419.14605353493243,
-              "y": 594.6593016240745
+              "width": 18.22613318823278,
+              "x": 1028.804772525653,
+              "y": 733.0873311778531
             },
             {
-              "delay": -2169.6359950117767,
-              "duration": 5905.794563656673,
-              "height": 2.971789538115263,
+              "delay": -5671.480544051155,
+              "duration": 5788.380928244442,
+              "height": 3.0355388634838163,
               "nativeFootprint": [
-                203,
-                737,
-                245,
-                747
+                516,
+                727,
+                541,
+                734
               ],
-              "strength": 0.8269805344613269,
+              "strength": 0.9024060439690947,
               "type": "ripple",
-              "width": 18.891155088320374,
-              "x": 125.65201582834125,
-              "y": 416.3457379253581
+              "width": 19.40222967416048,
+              "x": 513.8666788319125,
+              "y": 693.0817574959248
             },
             {
-              "delay": -1130.8446708600968,
-              "duration": 5903.448167163879,
-              "height": 10.001418392406777,
+              "delay": -5974.783607013524,
+              "duration": 4419.701891997829,
+              "height": 2.930725879780948,
               "nativeFootprint": [
-                162,
-                1124,
-                187,
-                1148
+                959,
+                624,
+                982,
+                631
               ],
-              "strength": 0.8000143984146416,
-              "type": "star",
-              "width": 10.001418392406777,
-              "x": 97.88462920077146,
-              "y": 637.5194823129103
+              "strength": 0.9584637759765611,
+              "type": "ripple",
+              "width": 17.739104939624667,
+              "x": 943.3832996193319,
+              "y": 595.0979367373511
+            },
+            {
+              "delay": -3860.9606304205954,
+              "duration": 4134.510088665411,
+              "height": 2.6828561682254075,
+              "nativeFootprint": [
+                860,
+                776,
+                888,
+                782
+              ],
+              "strength": 0.8135895176092163,
+              "type": "ripple",
+              "width": 21.157491775229573,
+              "x": 849.4856883153319,
+              "y": 739.2421461040153
+            },
+            {
+              "delay": -5018.448447296396,
+              "duration": 3924.5844254270196,
+              "height": 3.541275418829173,
+              "nativeFootprint": [
+                195,
+                548,
+                222,
+                556
+              ],
+              "strength": 0.9589942489843816,
+              "type": "ripple",
+              "width": 20.779426995664835,
+              "x": 202.2075810654089,
+              "y": 523.7719679385424
             }
           ]
         }
       },
       "coast-join-sandsea-effort-north": {
-        "file": "scenery-coast-join-sandsea-effort-north.0a46eec116058a16.png",
+        "file": "scenery-coast-join-sandsea-effort-north.b7d618d8e3b1a36c.png",
         "native": [
           980,
           1604
         ],
-        "bytes": 3202116,
-        "pngSHA256": "0a46eec116058a165adc639e8f0dbfbcf5a1278b45a9a2e3ffc1606318f56f27",
-        "rawBlobSHA256": "a86b6acb087e2b0e3b46e43adec852b48a8c7961349b57351ea0cb7676a79e4b",
-        "rgbaSHA256": "ef8fe6f2a4b0c362482be970312dd116a79bc84275e83bccbfebc38650b4ebfd",
+        "bytes": 1921185,
+        "pngSHA256": "b7d618d8e3b1a36c163074608876acedad6b8915936323b933e4c6e54497bf45",
+        "rawBlobSHA256": "483aeed463e8cc18ec0724a8abb34d635a58a2414daada20bcd165fdadfa3368",
+        "rgbaSHA256": "fb1fd8f97816098c44b71908a58b3637019792e30f39fa96c95b73076913195f",
         "compression": {
           "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
-          "rawBlobBytes": 3627695,
-          "publishedPNGBytes": 3202116,
-          "rawIDATBytes": 3617030,
-          "level9IDATBytes": 3202059,
-          "scanlineSHA256": "5497cb72094341af4240d0dc30d4b44e4fab97e7635da13db091e7bc815f320e",
+          "rawBlobBytes": 2313247,
+          "publishedPNGBytes": 1921185,
+          "rawIDATBytes": 2306422,
+          "level9IDATBytes": 1921128,
+          "scanlineSHA256": "f08fc36eb57a16dc7aa7dda605efd2122c84b85e0a790e233d88711c5fc7fc8a",
           "scanlinesEqual": true,
           "IDATRecompressed": true
         },
         "descriptor": {
+          "crop": [
+            0,
+            0,
+            980,
+            1604
+          ],
           "edgeNative": 1.25,
           "height": 1064,
           "id": "coast-join-sandsea-effort-north",
           "kind": "shore-junction",
           "left": 4443,
+          "nativeOwnership": {
+            "nativeSize": [
+              980,
+              1604
+            ],
+            "polygonsNative": [
+              [
+                [
+                  0,
+                  0
+                ],
+                [
+                  980,
+                  0
+                ],
+                [
+                  980,
+                  1046.218
+                ],
+                [
+                  915.1692,
+                  1053.7556
+                ],
+                [
+                  839.7846,
+                  1053.7556
+                ],
+                [
+                  764.4,
+                  1038.6805
+                ],
+                [
+                  696.5538,
+                  1038.6805
+                ],
+                [
+                  636.2462,
+                  1031.1429
+                ],
+                [
+                  583.4769,
+                  1031.1429
+                ],
+                [
+                  538.2462,
+                  1038.6805
+                ],
+                [
+                  485.4769,
+                  1068.8308
+                ],
+                [
+                  440.2462,
+                  1076.3684
+                ],
+                [
+                  372.4,
+                  1076.3684
+                ],
+                [
+                  327.1692,
+                  1088.4286
+                ],
+                [
+                  251.7846,
+                  1083.906
+                ],
+                [
+                  199.0154,
+                  1106.5188
+                ],
+                [
+                  131.1692,
+                  1129.1316
+                ],
+                [
+                  55.7846,
+                  1144.2068
+                ],
+                [
+                  0,
+                  1136.6692
+                ]
+              ]
+            ],
+            "reviewPlanFile": "./revisions/coasts/SE-north-final-owner.approvedplan.json",
+            "reviewSHA256": "2430d6d51c103e8bad69bbd42b88d296d96d22a291c210c83df00f3c158e2c5b",
+            "waterFeather": {
+              "radiusNative": 4,
+              "regionsNative": [
+                [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    980,
+                    0
+                  ],
+                  [
+                    980,
+                    640
+                  ],
+                  [
+                    0,
+                    640
+                  ]
+                ]
+              ]
+            }
+          },
+          "preserveStructures": false,
           "source": "/game25D/earth-roads/assets/coast-join-sandsea-effort-north.png",
           "top": 1461,
           "width": 650
@@ -73520,239 +73473,515 @@ export const PREPARED_ART={
             980,
             1604
           ],
-          "probe": {
-            "alpha": 255,
-            "x": 491,
-            "y": 92
+          "nativeOwnership": {
+            "kind": "complete native object ownership; binary land contours and reviewed sea-only alpha",
+            "nativeSize": [
+              980,
+              1604
+            ],
+            "objectPolygons": 1,
+            "opaqueObjectPixels": 1024069,
+            "opaqueRGBMismatches": 0,
+            "reviewSHA256": "2430d6d51c103e8bad69bbd42b88d296d96d22a291c210c83df00f3c158e2c5b",
+            "waterCanvasEdgePixels": 26832,
+            "waterFeatherPixels": 26832,
+            "waterRadiusNative": 4,
+            "waterRegions": 1
           },
-          "reviewedSoilEdge": null,
-          "soilEdge": null,
-          "sourceNative": [
-            980,
-            1604
-          ],
-          "waterEdge": {
-            "kind": "exterior-connected-water-only; all land silhouettes opaque",
-            "marginLogical": 88,
-            "pixels": 321904
-          },
-          "waterGlints": [
-            {
-              "delay": -2999.066189257428,
-              "duration": 5521.942442376167,
-              "height": 3.5049462181515993,
-              "nativeFootprint": [
-                609,
-                505,
-                647,
-                515
-              ],
-              "strength": 0.9342279237695039,
-              "type": "ripple",
-              "width": 20.257086843252182,
-              "x": 416.393892683275,
-              "y": 338.11769660599526
-            },
-            {
-              "delay": -1748.6923109740019,
-              "duration": 3664.1688887495548,
-              "height": 2.5854740219190715,
-              "nativeFootprint": [
-                161,
-                184,
-                194,
-                193
-              ],
-              "strength": 0.9173964802874253,
-              "type": "ripple",
-              "width": 17.535763865336776,
-              "x": 117.74899821393193,
-              "y": 125.1511132394895
-            },
-            {
-              "delay": -5265.012737456709,
-              "duration": 5696.505125565454,
-              "height": 2.5889739621430636,
-              "nativeFootprint": [
-                168,
-                662,
-                201,
-                670
-              ],
-              "strength": 0.8784320291737094,
-              "type": "ripple",
-              "width": 17.378270300105214,
-              "x": 122.54147444218398,
-              "y": 441.6449444884434
-            },
-            {
-              "delay": -5088.082655705512,
-              "duration": 4160.464709112421,
-              "height": 3.403378847055137,
-              "nativeFootprint": [
-                805,
-                902,
-                846,
-                912
-              ],
-              "strength": 0.9264999575307593,
-              "type": "ripple",
-              "width": 21.726146979257464,
-              "x": 547.5963285181671,
-              "y": 601.4257703689858
-            },
-            {
-              "delay": -2485.1953517179936,
-              "duration": 3667.305584717542,
-              "height": 2.5519718524999915,
-              "nativeFootprint": [
-                814,
-                136,
-                849,
-                144
-              ],
-              "strength": 0.7874450271762907,
-              "type": "ripple",
-              "width": 18.453190624713898,
-              "x": 551.6538725780323,
-              "y": 92.95201745219529
-            }
-          ]
-        }
-      },
-      "coast-join-sandsea-effort-south": {
-        "file": "scenery-coast-join-sandsea-effort-south.c6e1b4b62e1036a4.png",
-        "native": [
-          939,
-          1675
-        ],
-        "bytes": 3262413,
-        "pngSHA256": "c6e1b4b62e1036a47a3735acfd66144b5b0614f193ecb84a3c7f9e3da5db9829",
-        "rawBlobSHA256": "40c303204755c618fd7f716b47a87af77587cb6a01124c07bed031012ad7bb31",
-        "rgbaSHA256": "8b71e9e34b3d88fadfe70e5ba4943bd55f2a5ac8c4dfca57416dc8ef61bd5a16",
-        "compression": {
-          "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
-          "rawBlobBytes": 3666932,
-          "publishedPNGBytes": 3262413,
-          "rawIDATBytes": 3656159,
-          "level9IDATBytes": 3262356,
-          "scanlineSHA256": "fd26645634bd14311acb9e04b32318f760347ec53166e686ec9d259144d2aa89",
-          "scanlinesEqual": true,
-          "IDATRecompressed": true
-        },
-        "descriptor": {
-          "edgeNative": 1.25,
-          "height": 1160,
-          "id": "coast-join-sandsea-effort-south",
-          "kind": "shore-junction",
-          "left": 4443,
-          "source": "/game25D/earth-roads/assets/coast-join-sandsea-effort-south.png",
-          "top": 2858,
-          "width": 650
-        },
-        "metadata": {
-          "crop": [
-            0,
-            0,
-            939,
-            1675
-          ],
           "probe": {
             "alpha": 255,
             "x": 16,
             "y": 16
           },
-          "reviewedSoilEdge": null,
           "soilEdge": null,
           "sourceNative": [
-            939,
-            1675
+            980,
+            1604
           ],
-          "waterEdge": {
-            "kind": "exterior-connected-water-only; all land silhouettes opaque",
-            "marginLogical": 88,
-            "pixels": 321336
-          },
+          "waterEdge": null,
           "waterGlints": [
             {
-              "delay": -2420.365795912221,
-              "duration": 6117.134198173881,
-              "height": 3.091019286867231,
+              "delay": -2457.002857932821,
+              "duration": 5608.129175938666,
+              "height": 3.1668894390575586,
               "nativeFootprint": [
-                414,
-                1262,
-                450,
-                1271
+                841,
+                184,
+                871,
+                193
               ],
-              "strength": 0.804388903202489,
+              "strength": 0.8074564469140023,
               "type": "ripple",
-              "width": 19.834809761494398,
-              "x": 299.08234897311775,
-              "y": 876.8235470674931
+              "width": 15.678491596132517,
+              "x": 567.6210718793794,
+              "y": 124.96909229457378
             },
             {
-              "delay": -2916.4395791012794,
-              "duration": 4078.088589385152,
-              "height": 3.311451337393373,
+              "delay": -3488.321212492883,
+              "duration": 6178.65568199195,
+              "height": 3.529587664268911,
               "nativeFootprint": [
-                163,
-                687,
-                200,
-                696
+                14,
+                718,
+                55,
+                728
               ],
-              "strength": 0.9499555641878397,
+              "strength": 0.7837697268789634,
               "type": "ripple",
-              "width": 20.352964472025633,
-              "x": 125.89092383142561,
-              "y": 479.0895719222724
+              "width": 21.955704865977168,
+              "x": 22.738088472560047,
+              "y": 479.41385622750965
             },
             {
-              "delay": -4293.260889686644,
-              "duration": 4655.981608340517,
-              "height": 2.6258180586621163,
+              "delay": -1009.3417033087462,
+              "duration": 4380.233405623585,
+              "height": 3.491438624728471,
               "nativeFootprint": [
-                739,
-                1010,
-                774,
-                1019
+                784,
+                944,
+                813,
+                953
               ],
-              "strength": 0.8887556252768264,
+              "strength": 0.958906105812639,
               "type": "ripple",
-              "width": 19.016705436632037,
-              "x": 523.6066393945366,
-              "y": 702.5372592715547
+              "width": 14.450433239340782,
+              "x": 529.6473586561158,
+              "y": 629.166139415279
             },
             {
-              "delay": -2873.7127469852567,
-              "duration": 5833.328541973606,
-              "height": 11.779934737365693,
+              "delay": -5910.01289607957,
+              "duration": 4469.765767781064,
+              "height": 3.247589623555541,
               "nativeFootprint": [
-                706,
-                1517,
-                729,
-                1540
+                158,
+                20,
+                190,
+                30
               ],
-              "strength": 0.9592392696579919,
+              "strength": 0.9390813371026889,
+              "type": "ripple",
+              "width": 16.557224290445447,
+              "x": 115.24330582022668,
+              "y": 16.719481010176242
+            },
+            {
+              "delay": -4805.110569577664,
+              "duration": 5228.413632279262,
+              "height": 2.737943898886442,
+              "nativeFootprint": [
+                441,
+                462,
+                469,
+                471
+              ],
+              "strength": 0.9232581588299945,
+              "type": "ripple",
+              "width": 14.276811921969056,
+              "x": 301.61383085176345,
+              "y": 309.29759983140974
+            }
+          ]
+        }
+      },
+      "coast-join-sandsea-effort-south": {
+        "file": "scenery-coast-join-sandsea-effort-south.f3a8d07fb59bea50.png",
+        "native": [
+          1434,
+          1097
+        ],
+        "bytes": 2257264,
+        "pngSHA256": "f3a8d07fb59bea5059dde97a82f0ded47321dbfc86e6617c98aedd0e151b4348",
+        "rawBlobSHA256": "e8862ff4c10d9e1a729c53504c707450b6bb450e3f65dc8f2b800b4e3351c5e2",
+        "rgbaSHA256": "6daa69ab98a8a5c31c30ebaa6c8c08c823d32dd87d5e60dd623162ef7c60f511",
+        "compression": {
+          "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
+          "rawBlobBytes": 2480360,
+          "publishedPNGBytes": 2257264,
+          "rawIDATBytes": 2473055,
+          "level9IDATBytes": 2257207,
+          "scanlineSHA256": "e7811981cdb88fddd91e20fde6f7af6b49993c4df76dc88192bd6cd9a0d41e6f",
+          "scanlinesEqual": true,
+          "IDATRecompressed": true
+        },
+        "descriptor": {
+          "afterTimber": true,
+          "crop": [
+            0,
+            0,
+            1434,
+            1097
+          ],
+          "edgeNative": 1.25,
+          "height": 1300,
+          "id": "coast-join-sandsea-effort-south",
+          "kind": "shore-junction",
+          "left": 3600,
+          "nativeOwnership": {
+            "nativeSize": [
+              1434,
+              1097
+            ],
+            "polygonsNative": [
+              [
+                [
+                  198.2294,
+                  21.0962
+                ],
+                [
+                  253.0588,
+                  16.8769
+                ],
+                [
+                  337.4118,
+                  21.0962
+                ],
+                [
+                  421.7647,
+                  29.5346
+                ],
+                [
+                  506.1176,
+                  25.3154
+                ],
+                [
+                  590.4706,
+                  18.5646
+                ],
+                [
+                  666.3882,
+                  16.8769
+                ],
+                [
+                  717,
+                  21.0962
+                ],
+                [
+                  776.0471,
+                  27.0031
+                ],
+                [
+                  843.5294,
+                  25.3154
+                ],
+                [
+                  911.0118,
+                  25.3154
+                ],
+                [
+                  970.0588,
+                  25.3154
+                ],
+                [
+                  1029.1059,
+                  29.5346
+                ],
+                [
+                  1096.5882,
+                  37.9731
+                ],
+                [
+                  1155.6353,
+                  33.7538
+                ],
+                [
+                  1206.2471,
+                  40.5046
+                ],
+                [
+                  1248.4235,
+                  46.4115
+                ],
+                [
+                  1265.2941,
+                  84.3846
+                ],
+                [
+                  1299.0353,
+                  126.5769
+                ],
+                [
+                  1315.9059,
+                  168.7692
+                ],
+                [
+                  1324.3412,
+                  210.9615
+                ],
+                [
+                  1324.3412,
+                  270.0308
+                ],
+                [
+                  1332.7765,
+                  329.1
+                ],
+                [
+                  1358.0824,
+                  371.2923
+                ],
+                [
+                  1391.8235,
+                  405.0462
+                ],
+                [
+                  1408.6941,
+                  447.2385
+                ],
+                [
+                  1417.1294,
+                  506.3077
+                ],
+                [
+                  1417.1294,
+                  573.8154
+                ],
+                [
+                  1408.6941,
+                  624.4462
+                ],
+                [
+                  1383.3882,
+                  658.2
+                ],
+                [
+                  1341.2118,
+                  675.0769
+                ],
+                [
+                  1341.2118,
+                  843.8462
+                ],
+                [
+                  194.0118,
+                  843.8462
+                ],
+                [
+                  194.0118,
+                  396.6077
+                ],
+                [
+                  177.1412,
+                  362.8538
+                ],
+                [
+                  164.4882,
+                  329.1
+                ],
+                [
+                  160.2706,
+                  286.9077
+                ],
+                [
+                  168.7059,
+                  227.8385
+                ],
+                [
+                  177.1412,
+                  177.2077
+                ],
+                [
+                  194.0118,
+                  126.5769
+                ],
+                [
+                  198.2294,
+                  84.3846
+                ]
+              ]
+            ],
+            "reviewPlanFile": "./revisions/coasts/SE-south-wide-master-v3.approved-plan.json",
+            "reviewSHA256": "42d0599bfb93024b1b53ffc0e18f2dfc4b352e84bc84398b1260b3cde3b1ba31",
+            "waterFeather": {
+              "radiusNative": 4,
+              "regionsNative": [
+                [
+                  [
+                    194.01176470588234,
+                    717.2692307692308
+                  ],
+                  [
+                    1341.2117647058824,
+                    717.2692307692308
+                  ],
+                  [
+                    1341.2117647058824,
+                    843.8461538461539
+                  ],
+                  [
+                    194.01176470588234,
+                    843.8461538461539
+                  ]
+                ]
+              ]
+            }
+          },
+          "ownerLayerOrder": 100,
+          "preserveStructures": false,
+          "source": "/game25D/earth-roads/revisions/coasts/SE-south-wide-master-v3.png",
+          "top": 2800,
+          "width": 1700
+        },
+        "metadata": {
+          "crop": [
+            0,
+            0,
+            1434,
+            1097
+          ],
+          "nativeOwnership": {
+            "kind": "complete native object ownership; binary land contours and reviewed sea-only alpha",
+            "nativeSize": [
+              1434,
+              1097
+            ],
+            "objectPolygons": 1,
+            "opaqueObjectPixels": 934608,
+            "opaqueRGBMismatches": 0,
+            "reviewSHA256": "42d0599bfb93024b1b53ffc0e18f2dfc4b352e84bc84398b1260b3cde3b1ba31",
+            "waterCanvasEdgePixels": 0,
+            "waterFeatherPixels": 14937,
+            "waterRadiusNative": 4,
+            "waterRegions": 1
+          },
+          "probe": {
+            "alpha": 255,
+            "x": 206,
+            "y": 35
+          },
+          "soilEdge": null,
+          "sourceNative": [
+            1434,
+            1097
+          ],
+          "waterEdge": null,
+          "waterGlints": [
+            {
+              "delay": -5553.023863956332,
+              "duration": 5555.266946973279,
+              "height": 9.61180790187791,
+              "nativeFootprint": [
+                287,
+                673,
+                299,
+                685
+              ],
+              "strength": 0.8528934197081253,
               "type": "star",
-              "width": 11.779934737365693,
-              "x": 496.7402565954253,
-              "y": 1058.308568523824
+              "width": 9.61180790187791,
+              "x": 347.54148823376744,
+              "y": 804.8013799779118
             },
             {
-              "delay": -4059.3723773490638,
-              "duration": 5971.241578552872,
-              "height": 9.783044428797439,
+              "delay": -5090.357238659635,
+              "duration": 3981.892924942076,
+              "height": 2.5380184094421563,
               "nativeFootprint": [
-                135,
-                1476,
-                155,
-                1496
+                1256,
+                141,
+                1279,
+                146
               ],
-              "strength": 0.8052588885091245,
+              "strength": 0.8655377814453096,
+              "type": "ripple",
+              "width": 21.967504862695932,
+              "x": 1502.8009773535655,
+              "y": 169.9285116523504
+            },
+            {
+              "delay": -475.26536229997873,
+              "duration": 4093.161343643442,
+              "height": 3.319618716649711,
+              "nativeFootprint": [
+                1016,
+                806,
+                1037,
+                812
+              ],
+              "strength": 0.8827975297858939,
+              "type": "ripple",
+              "width": 19.566390557214618,
+              "x": 1216.6594427559526,
+              "y": 958.4524200109764
+            },
+            {
+              "delay": -4491.776821948588,
+              "duration": 4452.672365913168,
+              "height": 3.2058984456583857,
+              "nativeFootprint": [
+                711,
+                445,
+                730,
+                450
+              ],
+              "strength": 0.8751728343358264,
+              "type": "ripple",
+              "width": 16.570335371419787,
+              "x": 853.958687499538,
+              "y": 530.2092368094251
+            },
+            {
+              "delay": -5206.784312007949,
+              "duration": 4727.381186652929,
+              "height": 9.379126533167437,
+              "nativeFootprint": [
+                648,
+                807,
+                660,
+                818
+              ],
+              "strength": 0.9344680585898459,
               "type": "star",
-              "width": 9.783044428797439,
-              "x": 100.5213700387627,
-              "y": 1028.9628396777437
+              "width": 9.379126533167437,
+              "x": 775.4016908783465,
+              "y": 963.0083480251952
+            },
+            {
+              "delay": -3168.252380285412,
+              "duration": 4400.6759374868125,
+              "height": 3.1624993834644552,
+              "nativeFootprint": [
+                1334,
+                649,
+                1355,
+                655
+              ],
+              "strength": 0.8832653034338728,
+              "type": "ripple",
+              "width": 19.417100491002202,
+              "x": 1593.8017479076982,
+              "y": 772.3351294839754
+            },
+            {
+              "delay": -3562.731619691476,
+              "duration": 5242.658824753016,
+              "height": 3.1611832053400573,
+              "nativeFootprint": [
+                189,
+                355,
+                209,
+                361
+              ],
+              "strength": 0.800696759596467,
+              "type": "ripple",
+              "width": 17.55127089470625,
+              "x": 235.92880405727774,
+              "y": 424.07250844202935
+            },
+            {
+              "delay": -577.7905223425478,
+              "duration": 4799.505701940507,
+              "height": 3.3760739372111854,
+              "nativeFootprint": [
+                451,
+                380,
+                475,
+                386
+              ],
+              "strength": 0.9028884288668633,
+              "type": "ripple",
+              "width": 21.809649370610714,
+              "x": 548.9037909949199,
+              "y": 453.4048871543258
             }
           ]
         }
@@ -74053,242 +74282,1472 @@ export const PREPARED_ART={
         }
       },
       "coast-join-effort-bamboo-south": {
-        "file": "scenery-coast-join-effort-bamboo-south.218cf568f89204c0.png",
+        "file": "scenery-coast-join-effort-bamboo-south.556ede418e2cd852.png",
         "native": [
-          1162,
-          1354
+          1173,
+          1341
         ],
-        "bytes": 3397564,
-        "pngSHA256": "218cf568f89204c0d98e1f1350612adac6894ff3f9a151ccf029e4cc73355a38",
-        "rawBlobSHA256": "201799802540a8711b5ee270b0f2783ae94ce9bf009a924a4e0ef9cc102a9c07",
-        "rgbaSHA256": "75a82ab1feb1caa135e27330ceb8a3e422513a93258cb3743827a42eda45f0cd",
+        "bytes": 290744,
+        "pngSHA256": "556ede418e2cd852b604c4c5c46089ab19dd25ee535d435b7e9fa72cbb040ae7",
+        "rawBlobSHA256": "0f82e49a6ddc973af0adddeee0c400fdd0cfbd8d609bba28261bc967eebc6948",
+        "rgbaSHA256": "91fe3cc4b946256185f886dce40e4a94352a184ff445a2d833e443dd06aee917",
         "compression": {
           "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
-          "rawBlobBytes": 3780547,
-          "publishedPNGBytes": 3397564,
-          "rawIDATBytes": 3769438,
-          "level9IDATBytes": 3397507,
-          "scanlineSHA256": "6e73a0ea617e0f7956d4156f9823d53981f9be8bd0f2842803595849931b7bdf",
+          "rawBlobBytes": 335613,
+          "publishedPNGBytes": 290744,
+          "rawIDATBytes": 334572,
+          "level9IDATBytes": 290687,
+          "scanlineSHA256": "6bb50a40cb94809afd27585baeaf254e6cff754b11c46bbe6742d70cb9f9e888",
           "scanlinesEqual": true,
           "IDATRecompressed": true
         },
         "descriptor": {
+          "crop": [
+            0,
+            0,
+            1173,
+            1341
+          ],
           "edgeNative": 1.25,
-          "height": 757,
+          "height": 800,
           "id": "coast-join-effort-bamboo-south",
           "kind": "shore-junction",
-          "left": 6712,
-          "source": "/game25D/earth-roads/assets/coast-join-effort-bamboo-south.png",
-          "top": 3261,
-          "width": 650
+          "left": 6890,
+          "nativeOwnership": {
+            "nativeSize": [
+              1173,
+              1341
+            ],
+            "polygonsNative": [
+              [
+                [
+                  240,
+                  144
+                ],
+                [
+                  242,
+                  137
+                ],
+                [
+                  246,
+                  133
+                ],
+                [
+                  248,
+                  124
+                ],
+                [
+                  253,
+                  132
+                ],
+                [
+                  256,
+                  135
+                ],
+                [
+                  258,
+                  125
+                ],
+                [
+                  261,
+                  120
+                ],
+                [
+                  263,
+                  133
+                ],
+                [
+                  268,
+                  129
+                ],
+                [
+                  270,
+                  115
+                ],
+                [
+                  274,
+                  112
+                ],
+                [
+                  275,
+                  124
+                ],
+                [
+                  279,
+                  121
+                ],
+                [
+                  282,
+                  113
+                ],
+                [
+                  286,
+                  112
+                ],
+                [
+                  289,
+                  124
+                ],
+                [
+                  292,
+                  119
+                ],
+                [
+                  296,
+                  111
+                ],
+                [
+                  299,
+                  109
+                ],
+                [
+                  301,
+                  124
+                ],
+                [
+                  305,
+                  120
+                ],
+                [
+                  308,
+                  110
+                ],
+                [
+                  313,
+                  114
+                ],
+                [
+                  313,
+                  128
+                ],
+                [
+                  318,
+                  125
+                ],
+                [
+                  323,
+                  115
+                ],
+                [
+                  328,
+                  119
+                ],
+                [
+                  327,
+                  133
+                ],
+                [
+                  332,
+                  128
+                ],
+                [
+                  337,
+                  121
+                ],
+                [
+                  342,
+                  125
+                ],
+                [
+                  341,
+                  137
+                ],
+                [
+                  346,
+                  134
+                ],
+                [
+                  351,
+                  125
+                ],
+                [
+                  355,
+                  132
+                ],
+                [
+                  360,
+                  124
+                ],
+                [
+                  364,
+                  129
+                ],
+                [
+                  368,
+                  119
+                ],
+                [
+                  373,
+                  128
+                ],
+                [
+                  377,
+                  122
+                ],
+                [
+                  380,
+                  134
+                ],
+                [
+                  384,
+                  129
+                ],
+                [
+                  388,
+                  120
+                ],
+                [
+                  393,
+                  126
+                ],
+                [
+                  395,
+                  139
+                ],
+                [
+                  401,
+                  133
+                ],
+                [
+                  407,
+                  137
+                ],
+                [
+                  408,
+                  145
+                ],
+                [
+                  412,
+                  141
+                ],
+                [
+                  415,
+                  151
+                ],
+                [
+                  412,
+                  180
+                ],
+                [
+                  409,
+                  188
+                ],
+                [
+                  418,
+                  189
+                ],
+                [
+                  414,
+                  195
+                ],
+                [
+                  423,
+                  200
+                ],
+                [
+                  416,
+                  207
+                ],
+                [
+                  427,
+                  213
+                ],
+                [
+                  419,
+                  220
+                ],
+                [
+                  430,
+                  229
+                ],
+                [
+                  416,
+                  228
+                ],
+                [
+                  407,
+                  235
+                ],
+                [
+                  397,
+                  230
+                ],
+                [
+                  389,
+                  238
+                ],
+                [
+                  377,
+                  231
+                ],
+                [
+                  367,
+                  242
+                ],
+                [
+                  358,
+                  235
+                ],
+                [
+                  348,
+                  243
+                ],
+                [
+                  337,
+                  235
+                ],
+                [
+                  326,
+                  244
+                ],
+                [
+                  315,
+                  237
+                ],
+                [
+                  305,
+                  246
+                ],
+                [
+                  294,
+                  239
+                ],
+                [
+                  283,
+                  249
+                ],
+                [
+                  273,
+                  242
+                ],
+                [
+                  263,
+                  248
+                ],
+                [
+                  254,
+                  241
+                ],
+                [
+                  244,
+                  246
+                ],
+                [
+                  248,
+                  236
+                ],
+                [
+                  237,
+                  238
+                ],
+                [
+                  242,
+                  228
+                ],
+                [
+                  229,
+                  233
+                ],
+                [
+                  236,
+                  222
+                ],
+                [
+                  224,
+                  224
+                ],
+                [
+                  233,
+                  214
+                ],
+                [
+                  219,
+                  217
+                ],
+                [
+                  228,
+                  207
+                ],
+                [
+                  215,
+                  209
+                ],
+                [
+                  226,
+                  200
+                ],
+                [
+                  211,
+                  202
+                ],
+                [
+                  218,
+                  193
+                ],
+                [
+                  229,
+                  190
+                ],
+                [
+                  222,
+                  184
+                ],
+                [
+                  235,
+                  184
+                ],
+                [
+                  231,
+                  176
+                ],
+                [
+                  242,
+                  174
+                ],
+                [
+                  236,
+                  165
+                ],
+                [
+                  246,
+                  160
+                ],
+                [
+                  240,
+                  153
+                ]
+              ],
+              [
+                [
+                  122,
+                  577
+                ],
+                [
+                  133,
+                  558
+                ],
+                [
+                  146,
+                  545
+                ],
+                [
+                  162,
+                  536
+                ],
+                [
+                  183,
+                  523
+                ],
+                [
+                  202,
+                  515
+                ],
+                [
+                  217,
+                  504
+                ],
+                [
+                  236,
+                  492
+                ],
+                [
+                  253,
+                  484
+                ],
+                [
+                  273,
+                  478
+                ],
+                [
+                  292,
+                  472
+                ],
+                [
+                  316,
+                  467
+                ],
+                [
+                  342,
+                  465
+                ],
+                [
+                  364,
+                  466
+                ],
+                [
+                  388,
+                  469
+                ],
+                [
+                  410,
+                  474
+                ],
+                [
+                  432,
+                  479
+                ],
+                [
+                  454,
+                  480
+                ],
+                [
+                  480,
+                  479
+                ],
+                [
+                  503,
+                  484
+                ],
+                [
+                  529,
+                  491
+                ],
+                [
+                  550,
+                  502
+                ],
+                [
+                  565,
+                  516
+                ],
+                [
+                  574,
+                  535
+                ],
+                [
+                  573,
+                  558
+                ],
+                [
+                  563,
+                  579
+                ],
+                [
+                  544,
+                  598
+                ],
+                [
+                  521,
+                  615
+                ],
+                [
+                  492,
+                  632
+                ],
+                [
+                  463,
+                  646
+                ],
+                [
+                  430,
+                  656
+                ],
+                [
+                  396,
+                  668
+                ],
+                [
+                  358,
+                  680
+                ],
+                [
+                  320,
+                  692
+                ],
+                [
+                  281,
+                  701
+                ],
+                [
+                  242,
+                  705
+                ],
+                [
+                  204,
+                  705
+                ],
+                [
+                  168,
+                  697
+                ],
+                [
+                  141,
+                  681
+                ],
+                [
+                  123,
+                  660
+                ],
+                [
+                  113,
+                  638
+                ],
+                [
+                  113,
+                  615
+                ],
+                [
+                  116,
+                  593
+                ]
+              ]
+            ],
+            "reviewPlanFile": "./revisions/coasts/EB-south-continuous-bank-v2.approvedplan.json",
+            "reviewSHA256": "203239a365a409b2468e34097bdeae5e75570379c8024c1190561bf0343470ce",
+            "waterFeather": {
+              "radiusNative": 4,
+              "regionsNative": [
+                [
+                  [
+                    100,
+                    660
+                  ],
+                  [
+                    225,
+                    650
+                  ],
+                  [
+                    300,
+                    625
+                  ],
+                  [
+                    400,
+                    610
+                  ],
+                  [
+                    490,
+                    615
+                  ],
+                  [
+                    550,
+                    630
+                  ],
+                  [
+                    600,
+                    760
+                  ],
+                  [
+                    100,
+                    760
+                  ]
+                ]
+              ]
+            }
+          },
+          "preserveStructures": false,
+          "source": "/game25D/earth-roads/revisions/coasts/EB-south-continuous-bank-v2.png",
+          "top": 3300,
+          "width": 700
         },
         "metadata": {
           "crop": [
             0,
             0,
-            1162,
-            1354
+            1173,
+            1341
           ],
+          "nativeOwnership": {
+            "kind": "complete native object ownership; binary land contours and reviewed sea-only alpha",
+            "nativeSize": [
+              1173,
+              1341
+            ],
+            "objectPolygons": 2,
+            "opaqueObjectPixels": 95294,
+            "opaqueRGBMismatches": 0,
+            "reviewSHA256": "203239a365a409b2468e34097bdeae5e75570379c8024c1190561bf0343470ce",
+            "waterCanvasEdgePixels": 0,
+            "waterFeatherPixels": 9093,
+            "waterRadiusNative": 4,
+            "waterRegions": 1
+          },
           "probe": {
             "alpha": 255,
-            "x": 16,
-            "y": 16
+            "x": 282,
+            "y": 130
           },
-          "reviewedSoilEdge": null,
           "soilEdge": null,
           "sourceNative": [
-            1162,
-            1354
+            1173,
+            1341
           ],
-          "waterEdge": {
-            "kind": "exterior-connected-water-only; all land silhouettes opaque",
-            "marginLogical": 88,
-            "pixels": 337121
-          },
+          "waterEdge": null,
           "waterGlints": [
             {
-              "delay": -652.4763256777078,
-              "duration": 5511.720076203346,
-              "height": 3.042348657455295,
+              "delay": -2022.9085172060877,
+              "duration": 5247.358516417444,
+              "height": 11.69972586329095,
               "nativeFootprint": [
-                666,
-                1072,
-                712,
-                1083
+                367,
+                623,
+                393,
+                649
               ],
-              "strength": 0.9083115518186242,
-              "type": "ripple",
-              "width": 20.703203853219748,
-              "x": 385.60857688095416,
-              "y": 602.3318385131656
+              "strength": 0.7934484356548638,
+              "type": "star",
+              "width": 11.69972586329095,
+              "x": 226.57268100231886,
+              "y": 379.34445301238446
             },
             {
-              "delay": -4207.966656889766,
-              "duration": 6176.83300091885,
-              "height": 3.0370767071843146,
+              "delay": -5568.025205144659,
+              "duration": 5836.820306815207,
+              "height": 2.9100198249332605,
               "nativeFootprint": [
-                188,
-                813,
-                230,
-                824
+                125,
+                621,
+                162,
+                630
               ],
-              "strength": 0.8718342833267525,
+              "strength": 0.9314965600054711,
               "type": "ripple",
-              "width": 18.86601904965937,
-              "x": 117.01401741877199,
-              "y": 457.64304964710027
+              "width": 17.431951764971018,
+              "x": 85.5005655689165,
+              "y": 373.20266894996166
             },
             {
-              "delay": -1861.1730679869652,
-              "duration": 4722.79741470702,
-              "height": 2.8434895450249313,
+              "delay": -1602.0864912308753,
+              "duration": 5834.548149211332,
+              "height": 9.010420312173665,
               "nativeFootprint": [
-                862,
-                659,
-                900,
-                670
+                516,
+                560,
+                538,
+                582
               ],
-              "strength": 0.9009081029472873,
-              "type": "ripple",
-              "width": 16.66876440308988,
-              "x": 492.88166652582584,
-              "y": 371.47296849992125
+              "strength": 0.8229804436722771,
+              "type": "star",
+              "width": 9.010420312173665,
+              "x": 314.4563112789765,
+              "y": 340.6307065721601
             }
           ]
         }
       },
       "coast-join-bamboo-wisdom-north": {
-        "file": "scenery-coast-join-bamboo-wisdom-north.1be6d320aa02d9ed.png",
+        "file": "scenery-coast-join-bamboo-wisdom-north.3653f366915261e7.png",
         "native": [
-          1147,
-          1371
+          1233,
+          1276
         ],
-        "bytes": 3438602,
-        "pngSHA256": "1be6d320aa02d9edf0e90af623a3362efeaf65c9c13f0fc9044f9b1f101841d5",
-        "rawBlobSHA256": "d29efba11fd92cbaec11a635ce3db3cf24285429b5886e2e9aee6ac1c56e3708",
-        "rgbaSHA256": "b08155fd137ae9dece88c7ce22be94309e986e4259de493c25381bebeafdd64b",
+        "bytes": 2469850,
+        "pngSHA256": "3653f366915261e74acaab322b6eb8a1bc615939a6f527946ddd35f067f2a960",
+        "rawBlobSHA256": "83c6e4d726b0f31714e8dc312b4e0cc96a81cfe3b4a901139ea086185045aa38",
+        "rgbaSHA256": "a515b33f15033c55963624ee0fda0f80f67aefa1579d435bca0abbdded6ed2d4",
         "compression": {
           "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
-          "rawBlobBytes": 3806275,
-          "publishedPNGBytes": 3438602,
-          "rawIDATBytes": 3795094,
-          "level9IDATBytes": 3438545,
-          "scanlineSHA256": "3d2579f118355ff10a88f0347a4799d3948a0b3fddb369594b5463b555990c2e",
+          "rawBlobBytes": 2675419,
+          "publishedPNGBytes": 2469850,
+          "rawIDATBytes": 2667538,
+          "level9IDATBytes": 2469793,
+          "scanlineSHA256": "30619c99e08e9b5c6ee9d5a5142e4ec5897240bea3cc7dd629d018fca01bfccd",
           "scanlinesEqual": true,
           "IDATRecompressed": true
         },
         "descriptor": {
+          "afterTimber": true,
+          "crop": [
+            0,
+            0,
+            1233,
+            1276
+          ],
           "edgeNative": 1.25,
-          "height": 778,
+          "height": 1500,
           "id": "coast-join-bamboo-wisdom-north",
           "kind": "shore-junction",
-          "left": 8982,
-          "source": "/game25D/earth-roads/assets/coast-join-bamboo-wisdom-north.png",
-          "top": 1812,
-          "width": 650
+          "left": 8680,
+          "nativeOwnership": {
+            "nativeSize": [
+              1233,
+              1276
+            ],
+            "polygonsNative": [
+              [
+                [
+                  68.0276,
+                  0
+                ],
+                [
+                  1130.9586,
+                  0
+                ],
+                [
+                  1130.9586,
+                  399.8133
+                ],
+                [
+                  1088.4414,
+                  425.3333
+                ],
+                [
+                  1041.6724,
+                  450.8533
+                ],
+                [
+                  1011.9103,
+                  489.1333
+                ],
+                [
+                  1011.9103,
+                  540.1733
+                ],
+                [
+                  952.3862,
+                  561.44
+                ],
+                [
+                  901.3655,
+                  586.96
+                ],
+                [
+                  833.3379,
+                  608.2267
+                ],
+                [
+                  833.3379,
+                  663.52
+                ],
+                [
+                  812.0793,
+                  672.0267
+                ],
+                [
+                  722.7931,
+                  697.5467
+                ],
+                [
+                  697.2828,
+                  748.5867
+                ],
+                [
+                  671.7724,
+                  791.12
+                ],
+                [
+                  667.5207,
+                  850.6667
+                ],
+                [
+                  646.2621,
+                  901.7067
+                ],
+                [
+                  663.269,
+                  961.2533
+                ],
+                [
+                  680.2759,
+                  1029.3067
+                ],
+                [
+                  680.2759,
+                  1097.36
+                ],
+                [
+                  646.2621,
+                  1148.4
+                ],
+                [
+                  595.2414,
+                  1190.9333
+                ],
+                [
+                  527.2138,
+                  1201.1413
+                ],
+                [
+                  459.1862,
+                  1207.9467
+                ],
+                [
+                  391.1586,
+                  1212.2
+                ],
+                [
+                  323.131,
+                  1203.6933
+                ],
+                [
+                  263.6069,
+                  1182.4267
+                ],
+                [
+                  221.0897,
+                  1173.92
+                ],
+                [
+                  178.5724,
+                  1161.16
+                ],
+                [
+                  127.5517,
+                  1148.4
+                ],
+                [
+                  93.5379,
+                  1131.3867
+                ],
+                [
+                  59.5241,
+                  1105.8667
+                ],
+                [
+                  59.5241,
+                  1003.7867
+                ],
+                [
+                  72.2793,
+                  935.7333
+                ],
+                [
+                  51.0207,
+                  876.1867
+                ],
+                [
+                  46.769,
+                  833.6533
+                ],
+                [
+                  59.5241,
+                  757.0933
+                ],
+                [
+                  38.2655,
+                  697.5467
+                ],
+                [
+                  42.5172,
+                  638
+                ],
+                [
+                  51.0207,
+                  578.4533
+                ],
+                [
+                  42.5172,
+                  510.4
+                ],
+                [
+                  63.7759,
+                  459.36
+                ],
+                [
+                  59.5241,
+                  408.32
+                ]
+              ]
+            ],
+            "reviewPlanFile": "./revisions/coasts/BW-north-wide-master-v3.approved-plan.json",
+            "reviewSHA256": "0af4ea6fa17843428666d48c2291744e06ba8a9d0d05c991b91b92280179664a",
+            "waterFeather": {
+              "radiusNative": 4,
+              "regionsNative": [
+                [
+                  [
+                    68.02758620689654,
+                    0
+                  ],
+                  [
+                    1130.9586206896552,
+                    0
+                  ],
+                  [
+                    1130.9586206896552,
+                    246.69333333333333
+                  ],
+                  [
+                    68.02758620689654,
+                    246.69333333333333
+                  ]
+                ]
+              ]
+            }
+          },
+          "ownerLayerOrder": 100,
+          "preserveStructures": false,
+          "source": "/game25D/earth-roads/revisions/coasts/BW-north-wide-master-v3.png",
+          "top": 1720,
+          "width": 1450
         },
         "metadata": {
           "crop": [
             0,
             0,
-            1147,
-            1371
+            1233,
+            1276
           ],
+          "nativeOwnership": {
+            "kind": "complete native object ownership; binary land contours and reviewed sea-only alpha",
+            "nativeSize": [
+              1233,
+              1276
+            ],
+            "objectPolygons": 1,
+            "opaqueObjectPixels": 973410,
+            "opaqueRGBMismatches": 0,
+            "reviewSHA256": "0af4ea6fa17843428666d48c2291744e06ba8a9d0d05c991b91b92280179664a",
+            "waterCanvasEdgePixels": 12756,
+            "waterFeatherPixels": 16936,
+            "waterRadiusNative": 4,
+            "waterRegions": 1
+          },
           "probe": {
             "alpha": 255,
-            "x": 681,
-            "y": 35
+            "x": 92,
+            "y": 16
           },
-          "reviewedSoilEdge": null,
           "soilEdge": null,
           "sourceNative": [
-            1147,
-            1371
+            1233,
+            1276
           ],
-          "waterEdge": {
-            "kind": "exterior-connected-water-only; all land silhouettes opaque",
-            "marginLogical": 88,
-            "pixels": 309710
-          },
+          "waterEdge": null,
           "waterGlints": [
             {
-              "delay": -719.7337622288615,
-              "duration": 5183.3830600604415,
-              "height": 2.8632769393734634,
+              "delay": -1827.5315179955214,
+              "duration": 4928.451271448284,
+              "height": 3.540939024556428,
               "nativeFootprint": [
-                189,
-                341,
-                226,
-                351
+                196,
+                196,
+                216,
+                203
               ],
-              "strength": 0.8585088995005936,
+              "strength": 0.9357177946530283,
               "type": "ripple",
-              "width": 16.04103945568204,
-              "x": 117.60602073054761,
-              "y": 196.35558296889067
+              "width": 18.01100717484951,
+              "x": 242.21092349309473,
+              "y": 234.52641173936425
             },
             {
-              "delay": -2432.7595805749297,
-              "duration": 5109.055380010977,
-              "height": 9.107397024985403,
+              "delay": -82.51940635964274,
+              "duration": 5330.711416667327,
+              "height": 3.2405709229409694,
               "nativeFootprint": [
-                957,
-                583,
-                979,
-                605
+                1104,
+                17,
+                1120,
+                23
               ],
-              "strength": 0.8730332298344001,
+              "strength": 0.8461497740121559,
+              "type": "ripple",
+              "width": 14.145956182852387,
+              "x": 1307.94071065709,
+              "y": 23.705560860224068
+            },
+            {
+              "delay": -506.11627465114,
+              "duration": 4350.700409105048,
+              "height": 3.3562483370304106,
+              "nativeFootprint": [
+                682,
+                383,
+                700,
+                389
+              ],
+              "strength": 0.8106489228503779,
+              "type": "ripple",
+              "width": 16.055440733209252,
+              "x": 812.7758659131824,
+              "y": 454.1082083093002
+            },
+            {
+              "delay": -481.4430489204824,
+              "duration": 4620.401248475537,
+              "height": 2.7375039651989934,
+              "nativeFootprint": [
+                533,
+                20,
+                551,
+                25
+              ],
+              "strength": 0.7990052650915459,
+              "type": "ripple",
+              "width": 16.095608273521066,
+              "x": 637.9385350741445,
+              "y": 26.793358756788074
+            },
+            {
+              "delay": -1912.2764410451055,
+              "duration": 3991.0283042583615,
+              "height": 3.410538320057094,
+              "nativeFootprint": [
+                1011,
+                354,
+                1033,
+                360
+              ],
+              "strength": 0.8672898978134618,
+              "type": "ripple",
+              "width": 20.19880677573383,
+              "x": 1201.5258116248997,
+              "y": 419.8940040646121
+            },
+            {
+              "delay": -80.4631358012557,
+              "duration": 6034.589339280501,
+              "height": 3.557793148420751,
+              "nativeFootprint": [
+                825,
+                138,
+                842,
+                144
+              ],
+              "strength": 0.8370408682292327,
+              "type": "ripple",
+              "width": 15.836553869768977,
+              "x": 980.2558917481451,
+              "y": 165.7111496401951
+            },
+            {
+              "delay": -2004.7626694198698,
+              "duration": 5349.848050903529,
+              "height": 2.411259022448212,
+              "nativeFootprint": [
+                430,
+                320,
+                448,
+                325
+              ],
+              "strength": 0.8568175414949656,
+              "type": "ripple",
+              "width": 16.037562780082226,
+              "x": 516.1530844146386,
+              "y": 379.53434449397025
+            },
+            {
+              "delay": -4559.48703517206,
+              "duration": 4885.806039720774,
+              "height": 11.487939066952094,
+              "nativeFootprint": [
+                78,
+                12,
+                91,
+                26
+              ],
+              "strength": 0.9257663575652987,
               "type": "star",
-              "width": 9.107397024985403,
-              "x": 548.600443203561,
-              "y": 337.0224756002426
-            },
-            {
-              "delay": -4903.19862794131,
-              "duration": 4365.031370753422,
-              "height": 2.7226290201768277,
-              "nativeFootprint": [
-                768,
-                166,
-                803,
-                176
-              ],
-              "strength": 0.9007682547485456,
-              "type": "ripple",
-              "width": 15.783624915406108,
-              "x": 445.2115173328668,
-              "y": 97.18755830358714
+              "width": 11.487939066952094,
+              "x": 99.34260856881738,
+              "y": 22.227078958041968
             }
           ]
         }
       },
       "coast-join-bamboo-wisdom-south": {
-        "file": "scenery-coast-join-bamboo-wisdom-south.9652b24fad0060e9.png",
+        "file": "scenery-coast-join-bamboo-wisdom-south.9a39914932d60d3c.png",
         "native": [
-          1035,
-          1520
+          1029,
+          1528
         ],
-        "bytes": 3513377,
-        "pngSHA256": "9652b24fad0060e9a8bf9b2ad373f0071f056df144a20f13048cad727fbd9574",
-        "rawBlobSHA256": "cb3424a2c532104d4157d281f0f3317bddfd06a1997d489a47c63be6cb2dbee8",
-        "rgbaSHA256": "af70661b93ac2074dad0e7cb9236543b064119b31c0d899ad5d1efb124ab9957",
+        "bytes": 449876,
+        "pngSHA256": "9a39914932d60d3c7255be9da84ebdaf716850229f843c91446d87560edd34e3",
+        "rawBlobSHA256": "09ab828cbc4c2041353588b156d980fe22360f4028899828d51d2392f6fc43e8",
+        "rgbaSHA256": "79abdf8ad532af8244b7731e1123056d4d2dcd8cb48bfc5c238eb73998b6a18a",
         "compression": {
           "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
-          "rawBlobBytes": 3860586,
-          "publishedPNGBytes": 3513377,
-          "rawIDATBytes": 3849249,
-          "level9IDATBytes": 3513320,
-          "scanlineSHA256": "bf7fa18bd24a94b4d8c8a16cc4791b3ab4270397befac1c832bf29d6112fb46f",
+          "rawBlobBytes": 501153,
+          "publishedPNGBytes": 449876,
+          "rawIDATBytes": 499632,
+          "level9IDATBytes": 449819,
+          "scanlineSHA256": "ba4b112223fd54ce323427f714119b6e04d4f4a425aeedcaaafc721b49c87bb9",
           "scanlinesEqual": true,
           "IDATRecompressed": true
         },
         "descriptor": {
+          "crop": [
+            0,
+            0,
+            1029,
+            1528
+          ],
           "edgeNative": 1.25,
           "height": 954,
           "id": "coast-join-bamboo-wisdom-south",
           "kind": "shore-junction",
           "left": 8982,
-          "source": "/game25D/earth-roads/assets/coast-join-bamboo-wisdom-south.png",
+          "nativeOwnership": {
+            "nativeSize": [
+              1029,
+              1528
+            ],
+            "polygonsNative": [
+              [
+                [
+                  495,
+                  1028
+                ],
+                [
+                  496,
+                  1005
+                ],
+                [
+                  502,
+                  985
+                ],
+                [
+                  508,
+                  966
+                ],
+                [
+                  519,
+                  948
+                ],
+                [
+                  527,
+                  932
+                ],
+                [
+                  530,
+                  916
+                ],
+                [
+                  537,
+                  902
+                ],
+                [
+                  544,
+                  888
+                ],
+                [
+                  547,
+                  876
+                ],
+                [
+                  551,
+                  865
+                ],
+                [
+                  558,
+                  855
+                ],
+                [
+                  565,
+                  846
+                ],
+                [
+                  571,
+                  831
+                ],
+                [
+                  579,
+                  816
+                ],
+                [
+                  588,
+                  802
+                ],
+                [
+                  597,
+                  790
+                ],
+                [
+                  610,
+                  782
+                ],
+                [
+                  621,
+                  774
+                ],
+                [
+                  634,
+                  760
+                ],
+                [
+                  640,
+                  744
+                ],
+                [
+                  647,
+                  727
+                ],
+                [
+                  661,
+                  716
+                ],
+                [
+                  675,
+                  710
+                ],
+                [
+                  694,
+                  707
+                ],
+                [
+                  716,
+                  709
+                ],
+                [
+                  736,
+                  714
+                ],
+                [
+                  750,
+                  722
+                ],
+                [
+                  763,
+                  736
+                ],
+                [
+                  779,
+                  740
+                ],
+                [
+                  794,
+                  738
+                ],
+                [
+                  809,
+                  734
+                ],
+                [
+                  824,
+                  731
+                ],
+                [
+                  840,
+                  733
+                ],
+                [
+                  857,
+                  737
+                ],
+                [
+                  875,
+                  744
+                ],
+                [
+                  892,
+                  755
+                ],
+                [
+                  908,
+                  770
+                ],
+                [
+                  922,
+                  786
+                ],
+                [
+                  939,
+                  804
+                ],
+                [
+                  956,
+                  826
+                ],
+                [
+                  974,
+                  847
+                ],
+                [
+                  995,
+                  870
+                ],
+                [
+                  1029,
+                  890
+                ],
+                [
+                  1029,
+                  1030
+                ],
+                [
+                  966,
+                  1018
+                ],
+                [
+                  895,
+                  1036
+                ],
+                [
+                  823,
+                  1063
+                ],
+                [
+                  749,
+                  1086
+                ],
+                [
+                  677,
+                  1112
+                ],
+                [
+                  605,
+                  1131
+                ],
+                [
+                  544,
+                  1137
+                ],
+                [
+                  493,
+                  1128
+                ],
+                [
+                  459,
+                  1107
+                ],
+                [
+                  451,
+                  1082
+                ],
+                [
+                  460,
+                  1057
+                ],
+                [
+                  478,
+                  1040
+                ]
+              ]
+            ],
+            "reviewPlanFile": "./revisions/coasts/BW-south-clear-native-v1.approvedplan.json",
+            "reviewSHA256": "4d590be15526b67679101873975cced321642aa50293e52cc3770aed91b2b648",
+            "waterFeather": {
+              "radiusNative": 4,
+              "regionsNative": [
+                [
+                  [
+                    445,
+                    1092
+                  ],
+                  [
+                    500,
+                    1092
+                  ],
+                  [
+                    600,
+                    1050
+                  ],
+                  [
+                    750,
+                    1010
+                  ],
+                  [
+                    900,
+                    970
+                  ],
+                  [
+                    1029,
+                    970
+                  ],
+                  [
+                    1029,
+                    1200
+                  ],
+                  [
+                    445,
+                    1200
+                  ]
+                ]
+              ]
+            }
+          },
+          "preserveStructures": false,
+          "source": "/game25D/earth-roads/revisions/coasts/BW-south-clear-native-v1.png",
           "top": 3032,
           "width": 650
         },
@@ -74296,89 +75755,51 @@ export const PREPARED_ART={
           "crop": [
             0,
             0,
-            1035,
-            1520
+            1029,
+            1528
           ],
+          "nativeOwnership": {
+            "kind": "complete native object ownership; binary land contours and reviewed sea-only alpha",
+            "nativeSize": [
+              1029,
+              1528
+            ],
+            "objectPolygons": 1,
+            "opaqueObjectPixels": 151973,
+            "opaqueRGBMismatches": 0,
+            "reviewSHA256": "4d590be15526b67679101873975cced321642aa50293e52cc3770aed91b2b648",
+            "waterCanvasEdgePixels": 819,
+            "waterFeatherPixels": 13756,
+            "waterRadiusNative": 4,
+            "waterRegions": 1
+          },
           "probe": {
             "alpha": 255,
-            "x": 16,
-            "y": 16
+            "x": 662,
+            "y": 719
           },
-          "reviewedSoilEdge": null,
           "soilEdge": null,
           "sourceNative": [
-            1035,
-            1520
+            1029,
+            1528
           ],
-          "waterEdge": {
-            "kind": "exterior-connected-water-only; all land silhouettes opaque",
-            "marginLogical": 88,
-            "pixels": 281005
-          },
+          "waterEdge": null,
           "waterGlints": [
             {
-              "delay": -814.857294363901,
-              "duration": 4064.247114304453,
-              "height": 2.640750442910939,
+              "delay": -356.8398614414036,
+              "duration": 4371.731236157939,
+              "height": 2.41305025331676,
               "nativeFootprint": [
-                341,
-                1354,
-                374,
-                1363
+                566,
+                1109,
+                603,
+                1117
               ],
-              "strength": 0.8555280726961791,
+              "strength": 0.9000189827615396,
               "type": "ripple",
-              "width": 16.50338788330555,
-              "x": 224.41311884243044,
-              "y": 852.5402646962552
-            },
-            {
-              "delay": -6103.3268039580435,
-              "duration": 4814.366468321532,
-              "height": 3.439525556657463,
-              "nativeFootprint": [
-                826,
-                1003,
-                868,
-                1014
-              ],
-              "strength": 0.8180897330492736,
-              "type": "ripple",
-              "width": 21.292495481669903,
-              "x": 532.1722195738927,
-              "y": 632.8853018816561
-            },
-            {
-              "delay": -2554.1008200030774,
-              "duration": 5978.429556358606,
-              "height": 3.4556090262718495,
-              "nativeFootprint": [
-                743,
-                1357,
-                778,
-                1367
-              ],
-              "strength": 0.8186430112458766,
-              "type": "ripple",
-              "width": 17.11001706123352,
-              "x": 477.8076716886833,
-              "y": 855.0166738349944
-            },
-            {
-              "delay": -3536.4242982584983,
-              "duration": 4501.214622333646,
-              "height": 3.16507383948192,
-              "nativeFootprint": [
-                538,
-                1108,
-                578,
-                1118
-              ],
-              "strength": 0.8415100691188127,
-              "type": "ripple",
-              "width": 19.9120308868587,
-              "x": 350.61576727386563,
-              "y": 698.3205994181335
+              "width": 18.405133115127683,
+              "x": 369.1641746610403,
+              "y": 694.9267363289372
             }
           ]
         }
@@ -75781,22 +77202,22 @@ export const PREPARED_ART={
         }
       },
       "wisdom-wp-left-complete-shore": {
-        "file": "scenery-wisdom-wp-left-complete-shore.654fe12bb228b500.png",
+        "file": "scenery-wisdom-wp-left-complete-shore.820bb1c07ea828cf.png",
         "native": [
           1798,
           875
         ],
-        "bytes": 2539277,
-        "pngSHA256": "654fe12bb228b5003de99426b24374ce308cb89539b88992c8122350383ebe75",
-        "rawBlobSHA256": "c3bf48efb16e1603743d2830e77b9a550ab7f0308dd4c0dae28e8463c524d5d7",
-        "rgbaSHA256": "0cd078d1d7f1b7c939dd0568e3e73a342d257d044465adaf45c03bbc5c6f8de0",
+        "bytes": 2537373,
+        "pngSHA256": "820bb1c07ea828cf9ac157aa71890baadfc1a3d70c74917db41b174db3e96508",
+        "rawBlobSHA256": "4414b57cb53bb550cad6de0e480a065aae3575f3da16066102a1eff3ab53b2ec",
+        "rgbaSHA256": "0ad3fb280cb85132150397816cd2f340ff7882f71c2d48b889794043b9790e2e",
         "compression": {
           "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
-          "rawBlobBytes": 2736493,
-          "publishedPNGBytes": 2539277,
-          "rawIDATBytes": 2728432,
-          "level9IDATBytes": 2539220,
-          "scanlineSHA256": "10072d4765b16e998c631d7dc6d671363e48837fb3d00d9479b289fb35d918ce",
+          "rawBlobBytes": 2734912,
+          "publishedPNGBytes": 2537373,
+          "rawIDATBytes": 2726863,
+          "level9IDATBytes": 2537316,
+          "scanlineSHA256": "270739a95d2a4e11b9e3ab334797396bac9a96e0d7cfba65d1f54f0be15ac432",
           "scanlinesEqual": true,
           "IDATRecompressed": true
         },
@@ -76069,8 +77490,10 @@ export const PREPARED_ART={
           "soilEdgeAfterWater": {
             "edge": "left",
             "marginLogical": 56,
+            "verticalFeatherLogical": 20,
+            "wholeBareRoad": true,
             "worldY": [
-              3162,
+              3140,
               3300
             ]
           },
@@ -76091,15 +77514,13 @@ export const PREPARED_ART={
             "y": 54
           },
           "reviewedSoilEdge": {
-            "alphaPixelsChanged": 3522,
+            "alphaPixelsChanged": 7399,
             "edge": "left",
-            "kind": "explicit-left-connected-warm-earth-alpha-only-after-opaque-redraw",
+            "kind": "reviewed bare-road continuous alpha independent of soil hue",
             "marginLogical": 56,
-            "outsideRoadAlphaChanged": 0,
             "rgbBytesChanged": 0,
-            "selectedPixels": 3602,
             "worldY": [
-              3162,
+              3140,
               3300
             ]
           },
@@ -76246,33 +77667,39 @@ export const PREPARED_ART={
         }
       },
       "fjord-peninsula": {
-        "file": "scenery-fjord-peninsula.8283823e633f3b32.png",
+        "file": "scenery-fjord-peninsula.2d1536980eec757f.png",
         "native": [
-          816,
-          1927
+          914,
+          1720
         ],
-        "bytes": 2735686,
-        "pngSHA256": "8283823e633f3b328fab479381da6383838900b6c47d427238785f3def228f7c",
-        "rawBlobSHA256": "207fadb34d3905541bb7c1fc4d5562ad489e4395d63a2409099840bf3bcb2d2f",
-        "rgbaSHA256": "3d5f33902f39c4a8a131b328a4d1121739b1aafae43ab787b49fdac2d326813e",
+        "bytes": 3108947,
+        "pngSHA256": "2d1536980eec757f3ccd8b8e1a563271a9d0c814b556ce83ff615f079f57ab1e",
+        "rawBlobSHA256": "c3501fb8d641e8b6b9008090b576aed0863accb26de69506e408ba3bf132b321",
+        "rgbaSHA256": "0f753d428f091911137ff341542cac052250596bf5a1ed3ddead1d011caee4dc",
         "compression": {
           "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
-          "rawBlobBytes": 3081744,
-          "publishedPNGBytes": 2735686,
-          "rawIDATBytes": 3072675,
-          "level9IDATBytes": 2735629,
-          "scanlineSHA256": "5f1525e9b2c6143ba3199a6ff6e9e0540a3beb6083b9ea7e746b07b889dafb6f",
+          "rawBlobBytes": 3383828,
+          "publishedPNGBytes": 3108947,
+          "rawIDATBytes": 3373883,
+          "level9IDATBytes": 3108890,
+          "scanlineSHA256": "eeab7053c6fe988eb8d07ec1ede25e957bc5437f2dbe2904a1bde5d83f1da6cd",
           "scanlinesEqual": true,
           "IDATRecompressed": true
         },
         "descriptor": {
+          "crop": [
+            0,
+            0,
+            914,
+            1720
+          ],
           "edgeNative": 2,
           "height": 2600,
           "id": "fjord-peninsula",
           "kind": "coastal-link",
           "left": 0,
           "maxY": 4130,
-          "source": "/game25D/earth-roads/assets/fjord-peninsula-earth-link.png",
+          "source": "/game25D/earth-roads/revisions/coasts/fjord-causeway-rock-shoulders-v2.png",
           "top": 2000,
           "width": 1100
         },
@@ -76280,55 +77707,87 @@ export const PREPARED_ART={
           "crop": [
             0,
             0,
-            816,
-            1927
+            914,
+            1720
           ],
           "probe": {
             "alpha": 255,
-            "x": 130,
+            "x": 149,
             "y": 16
           },
           "reviewedSoilEdge": null,
           "soilEdge": {
             "kind": "connected warm earth only; no foliage/stone-wide gradient",
             "marginLogical": 56,
-            "pixels": 7436
+            "pixels": 4605
           },
           "sourceNative": [
-            816,
-            1927
+            914,
+            1720
           ],
           "waterEdge": {
             "kind": "exterior-connected-water-only; all land silhouettes opaque",
             "marginLogical": 88,
-            "pixels": 156628
+            "pixels": 121778
           },
           "waterGlints": [
             {
-              "delay": -487.6910032238811,
-              "duration": 6044.526931550354,
-              "height": 2.5692927681840954,
+              "delay": -1668.2258824352175,
+              "duration": 4244.681026600301,
+              "height": 2.7793529170565305,
               "nativeFootprint": [
-                534,
-                1427,
-                549,
-                1431
+                214,
+                1220,
+                235,
+                1224
               ],
-              "strength": 0.8708931095525623,
+              "strength": 0.9237265716399998,
               "type": "ripple",
-              "width": 14.99379176646471,
-              "x": 729.4113467613234,
-              "y": 1927.8669602315874
+              "width": 19.42665844038129,
+              "x": 270.333311474137,
+              "y": 1846.7805561169982
+            },
+            {
+              "delay": -566.4482613559812,
+              "duration": 5158.025396894664,
+              "height": 2.961730244848877,
+              "nativeFootprint": [
+                777,
+                108,
+                793,
+                113
+              ],
+              "strength": 0.8890409515053034,
+              "type": "ripple",
+              "width": 14.927756480872631,
+              "x": 944.7082853967323,
+              "y": 167.04906419478357
+            },
+            {
+              "delay": -3656.4014219213277,
+              "duration": 4625.570730119944,
+              "height": 2.727139928843826,
+              "nativeFootprint": [
+                822,
+                773,
+                839,
+                777
+              ],
+              "strength": 0.9263355008605868,
+              "type": "ripple",
+              "width": 15.518319215625525,
+              "x": 999.9329546174034,
+              "y": 1171.1836016871036
             },
             {
               "delay": -5228.71684837155,
               "duration": 5253.4152259118855,
               "height": 3.5144393024034795,
               "nativeFootprint": [
-                65,
-                66,
-                81,
-                71
+                73,
+                59,
+                91,
+                64
               ],
               "strength": 0.8025190767087043,
               "type": "ripple",
@@ -76337,132 +77796,106 @@ export const PREPARED_ART={
               "y": 92.56574491448701
             },
             {
-              "delay": -3268.3949783910066,
-              "duration": 6116.433070600033,
-              "height": 9.58145548752509,
+              "delay": -5441.945732291788,
+              "duration": 5003.080199053511,
+              "height": 9.197709202766418,
               "nativeFootprint": [
-                569,
-                617,
-                579,
-                628
+                308,
+                553,
+                319,
+                562
               ],
-              "strength": 0.7862427403125912,
+              "strength": 0.7911386444466189,
               "type": "star",
-              "width": 9.58145548752509,
-              "x": 773.7827248759568,
-              "y": 840.0232201622798
+              "width": 9.197709202766418,
+              "x": 376.87847268451003,
+              "y": 842.4442523080855
             },
             {
-              "delay": -6118.886280758306,
-              "duration": 4939.3739067949355,
-              "height": 3.5307047565467657,
+              "delay": -1107.0034900214523,
+              "duration": 3819.199501629919,
+              "height": 2.6925085642375053,
               "nativeFootprint": [
-                211,
-                995,
-                230,
-                1000
+                811,
+                1219,
+                831,
+                1223
               ],
-              "strength": 0.8685513092391193,
+              "strength": 0.8568730467930437,
               "type": "ripple",
-              "width": 20.456903710961342,
-              "x": 296.89402792174366,
-              "y": 1345.7255086306484
+              "width": 18.999393858015537,
+              "x": 988.1780408570543,
+              "y": 1845.7566565107554
             },
             {
-              "delay": -552.0804379601032,
-              "duration": 4184.009262546897,
-              "height": 3.534482922311872,
+              "delay": -3632.0903742220253,
+              "duration": 4286.808854993433,
+              "height": 3.5264763423241674,
               "nativeFootprint": [
-                697,
-                164,
-                717,
-                169
+                396,
+                889,
+                419,
+                894
               ],
-              "strength": 0.8251340411324054,
+              "strength": 0.9569160004332662,
               "type": "ripple",
-              "width": 21.57557962462306,
-              "x": 953.282952315174,
-              "y": 224.90148328766227
+              "width": 21.492773987352848,
+              "x": 490.0383241781965,
+              "y": 1348.2517807256431
             },
             {
-              "delay": -1614.1133702360094,
-              "duration": 3809.312123944983,
-              "height": 3.5760420620441433,
+              "delay": -1273.5434142872691,
+              "duration": 5833.148508006707,
+              "height": 2.7440070575103164,
               "nativeFootprint": [
-                720,
-                1032,
-                736,
-                1037
+                667,
+                419,
+                687,
+                424
               ],
-              "strength": 0.800938457180746,
+              "strength": 0.9052825533365831,
               "type": "ripple",
-              "width": 15.804780313745141,
-              "x": 981.6441272981465,
-              "y": 1396.0900154935198
-            },
-            {
-              "delay": -1637.9995638504624,
-              "duration": 3643.814345309511,
-              "height": 2.9484092680737373,
-              "nativeFootprint": [
-                219,
-                445,
-                238,
-                450
-              ],
-              "strength": 0.9393185696890578,
-              "type": "ripple",
-              "width": 19.58493129722774,
-              "x": 307.7863585565239,
-              "y": 603.1753661898896
-            },
-            {
-              "delay": -54.774602176621556,
-              "duration": 4048.979864642024,
-              "height": 2.890086435433477,
-              "nativeFootprint": [
-                200,
-                1401,
-                215,
-                1406
-              ],
-              "strength": 0.9007251137215644,
-              "type": "ripple",
-              "width": 14.382817547768354,
-              "x": 279.4457857852802,
-              "y": 1893.6833116851749
+              "width": 18.931280938908458,
+              "x": 814.5995706964285,
+              "y": 637.1125407261774
             }
           ]
         }
       },
       "peninsula-head-harbor": {
-        "file": "scenery-peninsula-head-harbor.195af0cefc2dfaac.png",
+        "file": "scenery-peninsula-head-harbor.4652613a2cc9ee19.png",
         "native": [
           1677,
           938
         ],
-        "bytes": 3663577,
-        "pngSHA256": "195af0cefc2dfaacbf16ebb4a4fafb4eea428511eafd56ec56ece47cb0a1851c",
-        "rawBlobSHA256": "6369a5f5548bf7507646dca47119fea6d7c9218f6dbdc28e0f8abfe16e7ec27c",
-        "rgbaSHA256": "d738b0b91386ac35540b36aa184166c894c697617caefef06f090d485cda7abc",
+        "bytes": 3616708,
+        "pngSHA256": "4652613a2cc9ee197041f7f8e6db385568f6b296a468acfc6e75f710c5e6de2c",
+        "rawBlobSHA256": "beee01396d7a53193cafa6ded1bd62689b9a9526787bb33c5b0ebc0ecd21954b",
+        "rgbaSHA256": "4c0cff5bfb56486df69b3a353118238623e760b9ec2b1a3c0c9149427b7ee583",
         "compression": {
           "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
-          "rawBlobBytes": 4009876,
-          "publishedPNGBytes": 3663577,
-          "rawIDATBytes": 3998095,
-          "level9IDATBytes": 3663520,
-          "scanlineSHA256": "0e630b63a8807c6d918c3bb91d95efa239035f1e1bff3fb05996e62df583b167",
+          "rawBlobBytes": 3969182,
+          "publishedPNGBytes": 3616708,
+          "rawIDATBytes": 3957521,
+          "level9IDATBytes": 3616651,
+          "scanlineSHA256": "adac3e231f493fc066dbfb934eaf5f62493390e77fcc369873b06959da980362",
           "scanlinesEqual": true,
           "IDATRecompressed": true
         },
         "descriptor": {
           "afterTimber": true,
+          "crop": [
+            0,
+            0,
+            1677,
+            938
+          ],
           "edgeNative": 1.25,
           "height": 1400,
           "id": "peninsula-head-harbor",
           "kind": "peninsula-head",
           "left": 0,
-          "source": "/game25D/earth-roads/assets/harbor-west-full.png",
+          "source": "/game25D/earth-roads/revisions/coasts/peninsula-harbor-open-coast-v1.png",
           "top": 3700,
           "width": 2500
         },
@@ -76482,7 +77915,7 @@ export const PREPARED_ART={
           "soilEdge": {
             "kind": "connected warm earth only; no foliage/stone-wide gradient",
             "marginLogical": 56,
-            "pixels": 4363
+            "pixels": 4271
           },
           "sourceNative": [
             1677,
@@ -76491,168 +77924,174 @@ export const PREPARED_ART={
           "waterEdge": {
             "kind": "exterior-connected-water-only; all land silhouettes opaque",
             "marginLogical": 88,
-            "pixels": 255464
+            "pixels": 254821
           },
           "waterGlints": [
             {
-              "delay": -1744.9063051957637,
-              "duration": 5437.757749482989,
-              "height": 9.427542639663443,
+              "delay": -1747.2359927836806,
+              "duration": 3827.9765812680125,
+              "height": 3.443930143397301,
               "nativeFootprint": [
-                1363,
-                130,
-                1372,
-                139
+                416,
+                393,
+                430,
+                398
               ],
-              "strength": 0.8389725699741394,
+              "strength": 0.9209373780246825,
+              "type": "ripple",
+              "width": 15.313949067145586,
+              "x": 630.8528867689893,
+              "y": 590.4482200697065
+            },
+            {
+              "delay": -850.0163069926202,
+              "duration": 3915.6658762600273,
+              "height": 9.205081723630428,
+              "nativeFootprint": [
+                1600,
+                859,
+                1610,
+                868
+              ],
+              "strength": 0.891977951307781,
               "type": "star",
-              "width": 9.427542639663443,
-              "x": 2038.4490773163736,
-              "y": 200.31910495776685
+              "width": 9.205081723630428,
+              "x": 2392.7378789590675,
+              "y": 1288.6734094876797
             },
             {
-              "delay": -3584.194465307519,
-              "duration": 6121.912671346217,
-              "height": 3.1508669924922286,
+              "delay": -4963.504020124674,
+              "duration": 4816.082827048376,
+              "height": 2.61707398686558,
               "nativeFootprint": [
-                73,
-                828,
-                86,
-                833
+                1255,
+                60,
+                1270,
+                64
               ],
-              "strength": 0.8309802802093327,
+              "strength": 0.9539821777073667,
               "type": "ripple",
-              "width": 14.629399448633194,
-              "x": 118.20994196701795,
-              "y": 1239.9517187643796
+              "width": 17.149203261360526,
+              "x": 1882.4867374833675,
+              "y": 93.00857020821422
             },
             {
-              "delay": -4404.231736715883,
-              "duration": 5749.825585773215,
-              "height": 2.551851314306259,
+              "delay": -1262.2459697537124,
+              "duration": 5493.9570841845125,
+              "height": 2.942725997418165,
               "nativeFootprint": [
-                490,
-                59,
-                504,
-                63
-              ],
-              "strength": 0.8059890513913707,
-              "type": "ripple",
-              "width": 15.406498024240136,
-              "x": 741.5068273074925,
-              "y": 91.22307215798646
-            },
-            {
-              "delay": -88.44640608876944,
-              "duration": 3870.117555046454,
-              "height": 2.616233124397695,
-              "nativeFootprint": [
-                918,
-                849,
-                931,
-                853
-              ],
-              "strength": 0.8879337002104148,
-              "type": "ripple",
-              "width": 14.74291437678039,
-              "x": 1377.9905549604446,
-              "y": 1270.3946022106336
-            },
-            {
-              "delay": -2779.3363891076297,
-              "duration": 4745.668555144221,
-              "height": 2.5783241738565263,
-              "nativeFootprint": [
-                1602,
-                854,
-                1618,
-                859
-              ],
-              "strength": 0.8893558299355209,
-              "type": "ripple",
-              "width": 17.423626139760017,
-              "x": 2400.1813065798956,
-              "y": 1278.433968466893
-            },
-            {
-              "delay": -2048.23590638116,
-              "duration": 4870.4211983364075,
-              "height": 10.954157947562635,
-              "nativeFootprint": [
-                78,
-                326,
-                89,
-                337
-              ],
-              "strength": 0.9174877896392718,
-              "type": "star",
-              "width": 10.954157947562635,
-              "x": 124.12902531120926,
-              "y": 494.9552088093012
-            },
-            {
-              "delay": -5783.585676364601,
-              "duration": 4558.479933673516,
-              "height": 11.82922719558701,
-              "nativeFootprint": [
-                906,
-                323,
                 917,
-                334
+                851,
+                931,
+                856
               ],
-              "strength": 0.9138843547319994,
-              "type": "star",
-              "width": 11.82922719558701,
-              "x": 1359.1195394558833,
-              "y": 490.1118722051382
+              "strength": 0.8971865534456447,
+              "type": "ripple",
+              "width": 15.514739478006959,
+              "x": 1376.9706943385304,
+              "y": 1274.0929103644567
             },
             {
-              "delay": -1205.427723750472,
-              "duration": 5112.150969030336,
-              "height": 2.471081428416073,
+              "delay": -5344.643027195707,
+              "duration": 6034.443836845458,
+              "height": 3.5393136422149833,
               "nativeFootprint": [
-                507,
-                593,
-                520,
-                598
+                94,
+                858,
+                112,
+                863
               ],
-              "strength": 0.8800305634690448,
+              "strength": 0.7857618686836213,
               "type": "ripple",
-              "width": 14.43284816108644,
-              "x": 765.854087967798,
-              "y": 888.8736673688517
+              "width": 20.19526994600892,
+              "x": 153.66426499318334,
+              "y": 1284.5868466705085
+            },
+            {
+              "delay": -4640.7039740122855,
+              "duration": 4325.309462053701,
+              "height": 2.649745513871312,
+              "nativeFootprint": [
+                879,
+                345,
+                894,
+                349
+              ],
+              "strength": 0.8277860583225265,
+              "type": "ripple",
+              "width": 17.393357129767537,
+              "x": 1321.613306079805,
+              "y": 518.2015554601327
+            },
+            {
+              "delay": -154.81610703282058,
+              "duration": 4160.221355129033,
+              "height": 2.7675715145654975,
+              "nativeFootprint": [
+                1598,
+                346,
+                1610,
+                350
+              ],
+              "strength": 0.9583794262446463,
+              "type": "ripple",
+              "width": 14.051993548870087,
+              "x": 2391.1249090718106,
+              "y": 519.1718236584217
+            },
+            {
+              "delay": -3739.2779221292585,
+              "duration": 3956.695846747607,
+              "height": 11.563621275359765,
+              "nativeFootprint": [
+                513,
+                858,
+                524,
+                869
+              ],
+              "strength": 0.9265244603902102,
+              "type": "star",
+              "width": 11.563621275359765,
+              "x": 772.9776359315961,
+              "y": 1288.5481083115565
             }
           ]
         }
       },
       "peninsula-head-mindfulness": {
-        "file": "scenery-peninsula-head-mindfulness.592ddac97285d57e.png",
+        "file": "scenery-peninsula-head-mindfulness.a682c729dd8cec60.png",
         "native": [
           1158,
           1359
         ],
-        "bytes": 3100373,
-        "pngSHA256": "592ddac97285d57ec091c15f35b388a841515a56b697a20d61c9ae8549191b65",
-        "rawBlobSHA256": "f6aba4455d735a32bc81739219f5c01221a2ee4ff1ab1287e076b98269932dab",
-        "rgbaSHA256": "259ae72d5ad8f32b85a38cb7400d0884b3866bb05be6797f0fe94a20427c519e",
+        "bytes": 3130185,
+        "pngSHA256": "a682c729dd8cec60e09394bbb450222133d6c4d42bab279552c572d5005aae9d",
+        "rawBlobSHA256": "f49a434d116eaf2147a9c627cda62a09f0448293ff2d7c607cfaead7018a4817",
+        "rgbaSHA256": "2dcbc6efad19c0fa49760aaa7cc0e6bead1a9b24c4a3858ea2db44863b87cd2a",
         "compression": {
           "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
-          "rawBlobBytes": 3563779,
-          "publishedPNGBytes": 3100373,
-          "rawIDATBytes": 3553306,
-          "level9IDATBytes": 3100316,
-          "scanlineSHA256": "997ff94638a231ec0d7965a6bccf623a72d0c4161427a2a6e6d99b950043033e",
+          "rawBlobBytes": 3586270,
+          "publishedPNGBytes": 3130185,
+          "rawIDATBytes": 3575737,
+          "level9IDATBytes": 3130128,
+          "scanlineSHA256": "881c6c8a3fb9b1b47e33fa799453bdd26f3430204d51ffeab176e5a5d6a52c17",
           "scanlinesEqual": true,
           "IDATRecompressed": true
         },
         "descriptor": {
           "afterTimber": true,
+          "crop": [
+            0,
+            0,
+            1158,
+            1359
+          ],
           "edgeNative": 1.25,
           "height": 1350,
           "id": "peninsula-head-mindfulness",
           "kind": "peninsula-head",
           "left": 3060,
-          "source": "/game25D/earth-roads/assets/peninsula-head-mindfulness.png",
+          "source": "/game25D/earth-roads/revisions/coasts/peninsula-mindfulness-railfree-v1.png",
           "top": 3850,
           "width": 1150
         },
@@ -76665,14 +78104,14 @@ export const PREPARED_ART={
           ],
           "probe": {
             "alpha": 255,
-            "x": 92,
+            "x": 377,
             "y": 73
           },
           "reviewedSoilEdge": null,
           "soilEdge": {
             "kind": "connected warm earth only; no foliage/stone-wide gradient",
             "marginLogical": 56,
-            "pixels": 20956
+            "pixels": 21811
           },
           "sourceNative": [
             1158,
@@ -76681,162 +78120,168 @@ export const PREPARED_ART={
           "waterEdge": {
             "kind": "exterior-connected-water-only; all land silhouettes opaque",
             "marginLogical": 88,
-            "pixels": 333723
+            "pixels": 332314
           },
           "waterGlints": [
             {
-              "delay": -5888.062458252534,
-              "duration": 5064.2469505779445,
-              "height": 2.9576029152609404,
+              "delay": -1886.4286405500025,
+              "duration": 5294.076554756612,
+              "height": 3.1196917430497706,
               "nativeFootprint": [
-                851,
-                1001,
-                872,
-                1008
-              ],
-              "strength": 0.9259435421973468,
-              "type": "ripple",
-              "width": 15.887323908507824,
-              "x": 855.4325261408462,
-              "y": 997.8736604209989
-            },
-            {
-              "delay": -1915.111089637503,
-              "duration": 3998.033907171339,
-              "height": 3.3527928390540183,
-              "nativeFootprint": [
-                110,
-                91,
-                130,
-                98
-              ],
-              "strength": 0.8714545247331262,
-              "type": "ripple",
-              "width": 14.817028559744358,
-              "x": 119.00282016489655,
-              "y": 93.53404263965786
-            },
-            {
-              "delay": -4921.42454367131,
-              "duration": 5683.193613821641,
-              "height": 2.4353668933734296,
-              "nativeFootprint": [
-                1013,
-                95,
-                1038,
-                100
-              ],
-              "strength": 0.9266760750627145,
-              "type": "ripple",
-              "width": 20.19641420058906,
-              "x": 1018.4372596789152,
-              "y": 96.7661144418642
-            },
-            {
-              "delay": -1889.9950462859124,
-              "duration": 5374.70736624673,
-              "height": 2.716763122100383,
-              "nativeFootprint": [
-                123,
-                1253,
-                148,
-                1259
-              ],
-              "strength": 0.8806850464828313,
-              "type": "ripple",
-              "width": 19.89303508400917,
-              "x": 134.5127379493788,
-              "y": 1247.4342579413205
-            },
-            {
-              "delay": -1310.0536994170398,
-              "duration": 3962.366882804781,
-              "height": 2.7113608290441333,
-              "nativeFootprint": [
-                514,
-                566,
+                506,
+                315,
                 534,
-                572
+                322
               ],
-              "strength": 0.9018670716695487,
+              "strength": 0.7944154720008374,
               "type": "ripple",
-              "width": 15.226887062191963,
-              "x": 520.7336463125422,
-              "y": 564.9274526182562
+              "width": 21.78223391622305,
+              "x": 516.671326222457,
+              "y": 316.3795034375041
             },
             {
-              "delay": -110.5665476527065,
-              "duration": 5878.041863348335,
-              "height": 2.509558203164488,
+              "delay": -1413.7146402616054,
+              "duration": 6122.1089374274015,
+              "height": 3.087130611296743,
               "nativeFootprint": [
-                560,
-                91,
-                582,
-                97
+                1016,
+                1243,
+                1040,
+                1249
               ],
-              "strength": 0.8219908950850368,
+              "strength": 0.9084736320097,
               "type": "ripple",
-              "width": 16.957191295921803,
-              "x": 566.7978473464027,
-              "y": 93.55333917550743
+              "width": 19.325460832566023,
+              "x": 1020.8143981581553,
+              "y": 1237.5932718001307
             },
             {
-              "delay": -5911.528881965205,
-              "duration": 5801.339400280267,
-              "height": 2.9023181584663686,
+              "delay": -2380.3284865338355,
+              "duration": 5975.845952704549,
+              "height": 3.166565845068544,
               "nativeFootprint": [
-                519,
-                1208,
-                541,
-                1214
+                105,
+                1164,
+                131,
+                1171
               ],
-              "strength": 0.9389770034886897,
+              "strength": 0.8246420079935343,
               "type": "ripple",
-              "width": 16.54354453086853,
-              "x": 526.2244347559288,
-              "y": 1202.7611806232483
+              "width": 20.200877260416746,
+              "x": 117.07808537241073,
+              "y": 1159.5535801582039
             },
             {
-              "delay": -2987.0673526544124,
-              "duration": 4257.191474363208,
-              "height": 10.992617143085226,
+              "delay": -1013.9674942940474,
+              "duration": 4061.4199314732105,
+              "height": 9.188141856808215,
               "nativeFootprint": [
-                297,
-                914,
-                313,
-                929
+                1055,
+                88,
+                1069,
+                102
               ],
-              "strength": 0.8714167311508209,
+              "strength": 0.9398824228299782,
               "type": "star",
-              "width": 10.992617143085226,
-              "x": 303.01007876023647,
-              "y": 915.6474508764222
+              "width": 9.188141856808215,
+              "x": 1054.5903180873022,
+              "y": 94.31333482190968
+            },
+            {
+              "delay": -2060.5696422513574,
+              "duration": 5379.735510330647,
+              "height": 2.450352706108242,
+              "nativeFootprint": [
+                591,
+                853,
+                611,
+                859
+              ],
+              "strength": 0.7842790608108043,
+              "type": "ripple",
+              "width": 14.918137274682522,
+              "x": 596.5872631693259,
+              "y": 850.5259903874248
+            },
+            {
+              "delay": -1133.6509796790779,
+              "duration": 3751.3178003486246,
+              "height": 10.422180181369185,
+              "nativeFootprint": [
+                88,
+                184,
+                103,
+                199
+              ],
+              "strength": 0.8746617604466156,
+              "type": "star",
+              "width": 10.422180181369185,
+              "x": 94.8664917441085,
+              "y": 189.8694304112345
+            },
+            {
+              "delay": -644.0804137382656,
+              "duration": 4226.205347664654,
+              "height": 3.196342503558844,
+              "nativeFootprint": [
+                580,
+                1252,
+                602,
+                1258
+              ],
+              "strength": 0.8965441679488868,
+              "type": "ripple",
+              "width": 16.630263540893793,
+              "x": 586.8522264434024,
+              "y": 1246.519772708416
+            },
+            {
+              "delay": -4679.788103001192,
+              "duration": 5060.57905331254,
+              "height": 2.445206645037979,
+              "nativeFootprint": [
+                922,
+                922,
+                942,
+                928
+              ],
+              "strength": 0.82516750135459,
+              "type": "ripple",
+              "width": 15.625822629779577,
+              "x": 925.4855015477165,
+              "y": 918.7627811171114
             }
           ]
         }
       },
       "peninsula-head-ethics": {
-        "file": "scenery-peninsula-head-ethics.45c7fbed05da3587.png",
+        "file": "scenery-peninsula-head-ethics.eb86803dcbba6461.png",
         "native": [
           1073,
           1466
         ],
-        "bytes": 3245834,
-        "pngSHA256": "45c7fbed05da358759d99b40e93e744b7f589d8c8f6251eb4e447d946c9fb354",
-        "rawBlobSHA256": "588ac74d4ab819805ab8b1dbd5b23c95e71de1100f01ee13e3076d0e6ec8e99a",
-        "rgbaSHA256": "cf3996bc9768d26287152be5f1af87e62d7b589b6e5cbf8e1c5bc1350d00605c",
+        "bytes": 3202121,
+        "pngSHA256": "eb86803dcbba6461e200b2db17242ac28da098a646f10fdf2d7b7584458f87ba",
+        "rawBlobSHA256": "8df53c7d385af91616341055385d247ab677667602b2f66d37e03bd246ed9762",
+        "rgbaSHA256": "094cfc1019d607239b35d347b6a96b822d502c9962a840da52e0e5cd1831b38d",
         "compression": {
           "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
-          "rawBlobBytes": 3593364,
-          "publishedPNGBytes": 3245834,
-          "rawIDATBytes": 3582807,
-          "level9IDATBytes": 3245777,
-          "scanlineSHA256": "86f8d4efc5370ae13feed61a39300bc4dfc465ba34e2f02b3a5d4bf29c517d82",
+          "rawBlobBytes": 3556318,
+          "publishedPNGBytes": 3202121,
+          "rawIDATBytes": 3545869,
+          "level9IDATBytes": 3202064,
+          "scanlineSHA256": "d1e720a1a1fccd8e44428a8fc7597a15b54951c95403f9608c1e74bba7d6b7a6",
           "scanlinesEqual": true,
           "IDATRecompressed": true
         },
         "descriptor": {
           "afterTimber": true,
+          "crop": [
+            0,
+            0,
+            1073,
+            1466
+          ],
           "edgeNative": 1.25,
           "height": 1400,
           "id": "peninsula-head-ethics",
@@ -76903,7 +78348,7 @@ export const PREPARED_ART={
               ]
             ]
           ],
-          "source": "/game25D/earth-roads/assets/peninsula-head-ethics.png",
+          "source": "/game25D/earth-roads/revisions/coasts/peninsula-ethics-four-plaza-v1.png",
           "top": 3800,
           "width": 1200
         },
@@ -76916,14 +78361,14 @@ export const PREPARED_ART={
           ],
           "probe": {
             "alpha": 255,
-            "x": 92,
-            "y": 92
+            "x": 149,
+            "y": 16
           },
           "reviewedSoilEdge": null,
           "soilEdge": {
             "kind": "connected warm earth only; no foliage/stone-wide gradient",
             "marginLogical": 56,
-            "pixels": 12463
+            "pixels": 16394
           },
           "sourceNative": [
             1073,
@@ -76932,168 +78377,174 @@ export const PREPARED_ART={
           "waterEdge": {
             "kind": "exterior-connected-water-only; all land silhouettes opaque",
             "marginLogical": 88,
-            "pixels": 306598
+            "pixels": 304768
           },
           "waterGlints": [
             {
-              "delay": -5878.305817116052,
-              "duration": 4861.10479044728,
-              "height": 2.995002357289195,
+              "delay": -5894.033936643973,
+              "duration": 5576.3556918129325,
+              "height": 2.972860743384808,
               "nativeFootprint": [
-                657,
-                1191,
-                674,
-                1198
+                746,
+                1189,
+                765,
+                1195
               ],
-              "strength": 0.8570474475855008,
+              "strength": 0.9571552376355976,
               "type": "ripple",
-              "width": 15.023884939029813,
-              "x": 744.3292704373598,
-              "y": 1140.7738145509734
+              "width": 16.362347174435854,
+              "x": 844.6628310559317,
+              "y": 1138.3624430045486
             },
             {
-              "delay": -122.46931022964418,
-              "duration": 4858.668171148747,
-              "height": 3.030606748256832,
+              "delay": -5049.987114500254,
+              "duration": 3717.0780276414007,
+              "height": 2.9557079471647736,
               "nativeFootprint": [
-                93,
-                136,
-                115,
-                142
+                105,
+                126,
+                127,
+                133
               ],
-              "strength": 0.9220325253903866,
+              "strength": 0.8225434345426038,
               "type": "ripple",
-              "width": 19.905522786080837,
-              "x": 116.17264822963625,
-              "y": 132.79350349567832
+              "width": 18.96762608923018,
+              "x": 129.37049229964614,
+              "y": 123.79413670320065
             },
             {
-              "delay": -2991.911941068247,
-              "duration": 5829.24392297864,
-              "height": 11.986570261185989,
+              "delay": -5652.282354095951,
+              "duration": 5211.047449894249,
+              "height": 2.493603196274489,
               "nativeFootprint": [
-                975,
-                117,
-                990,
-                134
+                962,
+                197,
+                985,
+                203
               ],
-              "strength": 0.8057611370924861,
+              "strength": 0.8714246998261661,
+              "type": "ripple",
+              "width": 20.25020996108651,
+              "x": 1088.7855672849341,
+              "y": 191.08402335047722
+            },
+            {
+              "delay": -5419.6705664508045,
+              "duration": 3943.873753165826,
+              "height": 9.406755493953824,
+              "nativeFootprint": [
+                78,
+                1266,
+                90,
+                1280
+              ],
+              "strength": 0.9255457632662729,
               "type": "star",
-              "width": 11.986570261185989,
-              "x": 1098.9949279166758,
-              "y": 119.88957300949842
+              "width": 9.406755493953824,
+              "x": 93.54089595694096,
+              "y": 1215.3417953465134
             },
             {
-              "delay": -5115.129851363599,
-              "duration": 5805.720629775897,
-              "height": 3.283386152051389,
+              "delay": -1215.3372368309647,
+              "duration": 5781.903723813593,
+              "height": 10.06450297194533,
               "nativeFootprint": [
-                109,
-                1005,
-                130,
-                1012
+                389,
+                495,
+                402,
+                510
               ],
-              "strength": 0.8200489091640338,
-              "type": "ripple",
-              "width": 18.051603911444545,
-              "x": 133.48071805424988,
-              "y": 962.9183184994384
-            },
-            {
-              "delay": -1468.3805546723306,
-              "duration": 4820.960094919428,
-              "height": 3.4881260901689526,
-              "nativeFootprint": [
-                654,
-                497,
-                679,
-                504
-              ],
-              "strength": 0.9543789888219908,
-              "type": "ripple",
-              "width": 21.91004122234881,
-              "x": 745.4368207164108,
-              "y": 477.9020520256832
-            },
-            {
-              "delay": -146.2274219840765,
-              "duration": 5847.863893629983,
-              "height": 2.930294440872967,
-              "nativeFootprint": [
-                302,
-                499,
-                321,
-                506
-              ],
-              "strength": 0.8108670815778897,
-              "type": "ripple",
-              "width": 15.954235380515456,
-              "x": 348.25768330805,
-              "y": 479.8074002003297
-            },
-            {
-              "delay": -6151.612116256729,
-              "duration": 5540.018783695996,
-              "height": 9.070087580708787,
-              "nativeFootprint": [
-                329,
-                1321,
-                341,
-                1335
-              ],
-              "strength": 0.8619125902187079,
+              "strength": 0.9564510239940137,
               "type": "star",
-              "width": 9.070087580708787,
-              "x": 374.3063101172447,
-              "y": 1267.9469749817627
+              "width": 10.06450297194533,
+              "x": 442.67009238302705,
+              "y": 479.8229263583198
             },
             {
-              "delay": -722.9827356524765,
-              "duration": 5733.954665390775,
-              "height": 2.7942195530980825,
+              "delay": -4272.05932373181,
+              "duration": 5223.1261036824435,
+              "height": 9.615774569101632,
               "nativeFootprint": [
-                965,
-                1031,
-                983,
-                1037
+                724,
+                465,
+                736,
+                479
               ],
-              "strength": 0.904887581714429,
+              "strength": 0.8847906616190448,
+              "type": "star",
+              "width": 9.615774569101632,
+              "x": 816.5530237549915,
+              "y": 450.96484559141095
+            },
+            {
+              "delay": -4629.587211413309,
+              "duration": 5600.0775762833655,
+              "height": 3.3894805063493547,
+              "nativeFootprint": [
+                433,
+                1334,
+                456,
+                1341
+              ],
+              "strength": 0.9111299758963287,
               "type": "ripple",
-              "width": 15.991549985483289,
-              "x": 1089.2990439355374,
-              "y": 987.4058685014024
+              "width": 20.107998803257942,
+              "x": 496.63142285663633,
+              "y": 1277.029510826245
+            },
+            {
+              "delay": -3198.970513464883,
+              "duration": 3947.636068984866,
+              "height": 3.5620835236273702,
+              "nativeFootprint": [
+                399,
+                124,
+                421,
+                131
+              ],
+              "strength": 0.8745739325601608,
+              "type": "ripple",
+              "width": 19.691678922623396,
+              "x": 458.6054504519328,
+              "y": 121.71257173642516
             }
           ]
         }
       },
       "peninsula-head-concentration": {
-        "file": "scenery-peninsula-head-concentration.60fc04e66a7d0316.png",
+        "file": "scenery-peninsula-head-concentration.1af5df5a4dc4e2d4.png",
         "native": [
           1158,
           1359
         ],
-        "bytes": 3185189,
-        "pngSHA256": "60fc04e66a7d0316a8e31aadfc0d90378ec53e68d37f100861aa93c3dcaf2853",
-        "rawBlobSHA256": "a06230a0b0933bf8ffeb9cd0bacab8e98b0b6a82144f75ee4285c415b1d702b3",
-        "rgbaSHA256": "ade1a09341f6cddfb328fea35f0685b3b47be793707cfd6a6d93299b5a206b81",
+        "bytes": 3145510,
+        "pngSHA256": "1af5df5a4dc4e2d434f5e8e98290535cc5c1e8871ab3494acf497cc3d322cfd0",
+        "rawBlobSHA256": "fafce444dd1ab099b3796e09cd095f954bb0da215efe0034ffe26e5733512e85",
+        "rgbaSHA256": "6b306956e2085f202739f8b34ab842d1c8865b7ccf90407ec371c5d7450f55bc",
         "compression": {
           "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
-          "rawBlobBytes": 3641976,
-          "publishedPNGBytes": 3185189,
-          "rawIDATBytes": 3631275,
-          "level9IDATBytes": 3185132,
-          "scanlineSHA256": "1ea39e915666dec35f4bce5c8bbbb7133b652692905391f1639e17a7c9ebedeb",
+          "rawBlobBytes": 3609972,
+          "publishedPNGBytes": 3145510,
+          "rawIDATBytes": 3599367,
+          "level9IDATBytes": 3145453,
+          "scanlineSHA256": "201a71f8654c17caa4c6351f54d84ab43148e395cd03960ed2d5823488d6a7d6",
           "scanlinesEqual": true,
           "IDATRecompressed": true
         },
         "descriptor": {
           "afterTimber": true,
+          "crop": [
+            0,
+            0,
+            1158,
+            1359
+          ],
           "edgeNative": 1.25,
           "height": 1350,
           "id": "peninsula-head-concentration",
           "kind": "peninsula-head",
           "left": 7600,
-          "source": "/game25D/earth-roads/assets/peninsula-head-concentration.png",
+          "source": "/game25D/earth-roads/revisions/coasts/peninsula-concentration-railfree-v1.png",
           "top": 3850,
           "width": 1150
         },
@@ -77113,7 +78564,7 @@ export const PREPARED_ART={
           "soilEdge": {
             "kind": "connected warm earth only; no foliage/stone-wide gradient",
             "marginLogical": 56,
-            "pixels": 15157
+            "pixels": 12829
           },
           "sourceNative": [
             1158,
@@ -77122,168 +78573,174 @@ export const PREPARED_ART={
           "waterEdge": {
             "kind": "exterior-connected-water-only; all land silhouettes opaque",
             "marginLogical": 88,
-            "pixels": 322954
+            "pixels": 322332
           },
           "waterGlints": [
             {
-              "delay": -5026.765697309747,
-              "duration": 5674.13556072861,
-              "height": 10.915169003186747,
+              "delay": -1941.5351985953748,
+              "duration": 4472.463916381821,
+              "height": 2.9087361976504322,
               "nativeFootprint": [
-                235,
-                959,
-                251,
-                974
+                105,
+                1031,
+                132,
+                1038
               ],
-              "strength": 0.9494303982239216,
-              "type": "star",
-              "width": 10.915169003186747,
-              "x": 241.29553902447222,
-              "y": 959.7937778631225
-            },
-            {
-              "delay": -4855.576309282333,
-              "duration": 3924.7890073340386,
-              "height": 3.1235483195632696,
-              "nativeFootprint": [
-                1027,
-                122,
-                1048,
-                128
-              ],
-              "strength": 0.856059569218196,
+              "strength": 0.8943889373587445,
               "type": "ripple",
-              "width": 16.42466946132481,
-              "x": 1030.3019192934037,
-              "y": 124.11092088315637
+              "width": 20.653824666514993,
+              "x": 117.74833795800805,
+              "y": 1027.7386215643958
             },
             {
-              "delay": -4574.369289260358,
-              "duration": 5413.72854388319,
-              "height": 2.4812667600810525,
+              "delay": -387.9583935253322,
+              "duration": 5354.057252919301,
+              "height": 3.161851534992456,
               "nativeFootprint": [
-                143,
-                90,
-                166,
-                96
-              ],
-              "strength": 0.82949499276001,
-              "type": "ripple",
-              "width": 18.190282905474305,
-              "x": 153.6443042032421,
-              "y": 92.152969709225
-            },
-            {
-              "delay": -2652.8407176956534,
-              "duration": 5181.170182907954,
-              "height": 9.43136337166652,
-              "nativeFootprint": [
-                1035,
-                1243,
+                1028,
+                93,
                 1049,
-                1256
+                99
               ],
-              "strength": 0.7962361100083217,
-              "type": "star",
-              "width": 9.43136337166652,
-              "x": 1034.5973292125389,
-              "y": 1241.3065695226194
-            },
-            {
-              "delay": -2711.5958570037037,
-              "duration": 4799.284434504807,
-              "height": 2.570553323160857,
-              "nativeFootprint": [
-                621,
-                559,
-                642,
-                565
-              ],
-              "strength": 0.8136048538517208,
+              "strength": 0.8005723795713857,
               "type": "ripple",
-              "width": 15.444433245807886,
-              "x": 627.2658247126266,
-              "y": 558.3788530647754
+              "width": 15.47118198312819,
+              "x": 1031.4421450339257,
+              "y": 95.16166350860149
             },
             {
-              "delay": -4153.5966326948255,
-              "duration": 5709.681938122958,
-              "height": 11.819113396340981,
+              "delay": -312.72066617384553,
+              "duration": 5092.447585565969,
+              "height": 9.121121649630368,
               "nativeFootprint": [
-                588,
+                1022,
                 1239,
-                604,
-                1256
+                1035,
+                1252
               ],
-              "strength": 0.9047997421771288,
+              "strength": 0.9434656776348129,
               "type": "star",
-              "width": 11.819113396340981,
-              "x": 592.1641071315854,
-              "y": 1239.1222705325113
+              "width": 9.121121649630368,
+              "x": 1021.5759862119331,
+              "y": 1237.5484863158317
             },
             {
-              "delay": -5373.482052376494,
-              "duration": 4521.757041569799,
-              "height": 2.5402447798289356,
+              "delay": -412.45586848817766,
+              "duration": 6086.921349447221,
+              "height": 3.3855768249370155,
               "nativeFootprint": [
-                588,
-                123,
-                610,
-                129
+                124,
+                125,
+                147,
+                131
               ],
-              "strength": 0.869328002370894,
+              "strength": 0.9590743562579155,
               "type": "ripple",
-              "width": 17.036055959761143,
-              "x": 594.8238207528367,
-              "y": 125.33768382780255
+              "width": 17.49713983386755,
+              "x": 134.21689314488322,
+              "y": 127.16105494759978
             },
             {
-              "delay": -3444.5596957113594,
-              "duration": 5462.18953197822,
-              "height": 2.736499948147684,
+              "delay": -369.45654177106917,
+              "duration": 4055.780923180282,
+              "height": 10.30877146194689,
               "nativeFootprint": [
-                806,
+                582,
+                544,
+                597,
+                559
+              ],
+              "strength": 0.9400784396287054,
+              "type": "star",
+              "width": 10.30877146194689,
+              "x": 585.5565483525396,
+              "y": 547.5455790901557
+            },
+            {
+              "delay": -5072.48595552519,
+              "duration": 4505.919774947688,
+              "height": 2.769378251954913,
+              "nativeFootprint": [
+                559,
+                1202,
+                584,
+                1208
+              ],
+              "strength": 0.8772215418750421,
+              "type": "ripple",
+              "width": 19.596926795318723,
+              "x": 567.426040443778,
+              "y": 1196.668747852184
+            },
+            {
+              "delay": -4948.257727269083,
+              "duration": 4006.722555262968,
+              "height": 3.125726981833577,
+              "nativeFootprint": [
+                597,
+                94,
+                618,
+                101
+              ],
+              "strength": 0.9181094710389153,
+              "type": "ripple",
+              "width": 15.335753412917256,
+              "x": 603.1718891367317,
+              "y": 97.06438642088324
+            },
+            {
+              "delay": -771.3827120140195,
+              "duration": 4779.680755594745,
+              "height": 2.642691375128925,
+              "nativeFootprint": [
+                807,
                 959,
-                825,
+                834,
                 965
               ],
-              "strength": 0.8320004143193365,
+              "strength": 0.9098420293768867,
               "type": "ripple",
-              "width": 14.569056250154972,
-              "x": 809.7888933548703,
-              "y": 955.6105838309973
+              "width": 20.76165015809238,
+              "x": 814.6704976502806,
+              "y": 955.2004015205429
             }
           ]
         }
       },
       "peninsula-head-wisdom": {
-        "file": "scenery-peninsula-head-wisdom.9b8f985f06b52ede.png",
+        "file": "scenery-peninsula-head-wisdom.3e8bec2590eb563b.png",
         "native": [
           1126,
           1397
         ],
-        "bytes": 3716546,
-        "pngSHA256": "9b8f985f06b52eded070706ad7fdb08ff951d5e203be50bb521688fc18f777d6",
-        "rawBlobSHA256": "c1e4cd4df76cdffe6eefec9bf24038783b39619ec7e96219af11184712195ac2",
-        "rgbaSHA256": "54d0bc1d02e77f36a0cf641f13d7eca673ac6d9c2d9655ba263eb6a9a4084dbc",
+        "bytes": 3640520,
+        "pngSHA256": "3e8bec2590eb563b6eb788e7af0cd0c0628ce9e96af536619363b8ddfa4ecf85",
+        "rawBlobSHA256": "f24e3e7f4ce39ab057b1f881bc2eb6f8a93a26833084db8f9c5c31ea4a2665c4",
+        "rgbaSHA256": "461497dd23b0b43c8fd274c5da0906c673a394a2676e861e01969c6825b1cc0d",
         "compression": {
           "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
-          "rawBlobBytes": 4039670,
-          "publishedPNGBytes": 3716546,
-          "rawIDATBytes": 4027805,
-          "level9IDATBytes": 3716489,
-          "scanlineSHA256": "9d3eb3d6eda120939b78a9550495345c4557b39789aec8c3810a62bc806d1329",
+          "rawBlobBytes": 3981959,
+          "publishedPNGBytes": 3640520,
+          "rawIDATBytes": 3970262,
+          "level9IDATBytes": 3640463,
+          "scanlineSHA256": "6a8146801d99844ef903ecea76cc3ac10c6329066c7624ba65da2a5ba6ac858c",
           "scanlinesEqual": true,
           "IDATRecompressed": true
         },
         "descriptor": {
           "afterTimber": true,
+          "crop": [
+            0,
+            0,
+            1126,
+            1397
+          ],
           "edgeNative": 1.25,
           "height": 1550,
           "id": "peninsula-head-wisdom",
           "kind": "peninsula-head",
           "left": 10030,
-          "source": "/game25D/earth-roads/assets/peninsula-head-wisdom.png",
+          "source": "/game25D/earth-roads/revisions/coasts/peninsula-wisdom-railfree-v1.png",
           "top": 3650,
           "width": 1250
         },
@@ -77296,14 +78753,14 @@ export const PREPARED_ART={
           ],
           "probe": {
             "alpha": 255,
-            "x": 510,
+            "x": 491,
             "y": 16
           },
           "reviewedSoilEdge": null,
           "soilEdge": {
             "kind": "connected warm earth only; no foliage/stone-wide gradient",
             "marginLogical": 56,
-            "pixels": 6164
+            "pixels": 5735
           },
           "sourceNative": [
             1126,
@@ -77312,157 +78769,157 @@ export const PREPARED_ART={
           "waterEdge": {
             "kind": "exterior-connected-water-only; all land silhouettes opaque",
             "marginLogical": 88,
-            "pixels": 293068
+            "pixels": 292790
           },
           "waterGlints": [
             {
-              "delay": -1047.166246874258,
-              "duration": 4802.970352116972,
-              "height": 3.4922678072936835,
+              "delay": -4411.757814511657,
+              "duration": 3933.265908481553,
+              "height": 11.1386639890261,
               "nativeFootprint": [
-                974,
-                1283,
-                998,
-                1289
+                245,
+                98,
+                259,
+                112
               ],
-              "strength": 0.9269235427491367,
-              "type": "ripple",
-              "width": 20.75909186899662,
-              "x": 1094.2499613733962,
-              "y": 1426.8541205529125
-            },
-            {
-              "delay": -3792.8925265092403,
-              "duration": 4216.126508638263,
-              "height": 3.138733272906393,
-              "nativeFootprint": [
-                106,
-                78,
-                124,
-                84
-              ],
-              "strength": 0.9279573645908386,
-              "type": "ripple",
-              "width": 15.62869469448924,
-              "x": 127.50024336632342,
-              "y": 90.08839768990875
-            },
-            {
-              "delay": -2422.579448064789,
-              "duration": 4028.7024839781225,
-              "height": 2.6783561163581906,
-              "nativeFootprint": [
-                1014,
-                339,
-                1034,
-                344
-              ],
-              "strength": 0.858950655721128,
-              "type": "ripple",
-              "width": 16.966040141880512,
-              "x": 1137.2391702750697,
-              "y": 379.00117872767146
-            },
-            {
-              "delay": -3768.6700738035142,
-              "duration": 5487.187976529822,
-              "height": 3.3123882114887238,
-              "nativeFootprint": [
-                104,
-                1013,
-                127,
-                1020
-              ],
-              "strength": 0.9198837839858607,
-              "type": "ripple",
-              "width": 20.246421167626977,
-              "x": 128.30017378404736,
-              "y": 1127.866959653981
-            },
-            {
-              "delay": -1682.6290973462164,
-              "duration": 3630.0936854910105,
-              "height": 3.493312104418874,
-              "nativeFootprint": [
-                497,
-                534,
-                516,
-                541
-              ],
-              "strength": 0.8979255960742012,
-              "type": "ripple",
-              "width": 15.981825085356832,
-              "x": 562.5975174888969,
-              "y": 596.2972742373123
-            },
-            {
-              "delay": -5150.887411786243,
-              "duration": 5820.968952868134,
-              "height": 11.273907483788207,
-              "nativeFootprint": [
-                494,
-                1268,
-                508,
-                1282
-              ],
-              "strength": 0.8012726592086256,
+              "strength": 0.9030915903998539,
               "type": "star",
-              "width": 11.273907483788207,
-              "x": 555.9058816764503,
-              "y": 1414.796561768465
+              "width": 11.1386639890261,
+              "x": 279.4703815078363,
+              "y": 116.2783994011581
             },
             {
-              "delay": -5062.593483552337,
-              "duration": 4317.21837115474,
-              "height": 3.2761029409244653,
+              "delay": -2685.416415333748,
+              "duration": 4500.830154167488,
+              "height": 2.729664578475058,
               "nativeFootprint": [
-                1020,
-                758,
-                1042,
-                764
+                1006,
+                1306,
+                1028,
+                1311
               ],
-              "strength": 0.9043112337542698,
+              "strength": 0.9141973985312507,
               "type": "ripple",
-              "width": 18.69199318252504,
-              "x": 1144.6615150641649,
-              "y": 843.8612474536523
+              "width": 19.561332097277045,
+              "x": 1129.2319345023482,
+              "y": 1451.6765895238148
             },
             {
-              "delay": -5352.951978240162,
-              "duration": 5791.723543358967,
-              "height": 2.9493117425590754,
+              "delay": -5778.457079594955,
+              "duration": 4422.354130726308,
+              "height": 2.442575086746365,
               "nativeFootprint": [
                 78,
-                496,
-                96,
-                502
+                1120,
+                97,
+                1125
               ],
-              "strength": 0.9151510152826086,
+              "strength": 0.9348590581119061,
               "type": "ripple",
-              "width": 14.739503325894475,
-              "x": 96.75999853760004,
-              "y": 553.6648669207468
+              "width": 15.608803950250149,
+              "x": 97.02450677398593,
+              "y": 1245.4370371308178
+            },
+            {
+              "delay": -2561.768394568935,
+              "duration": 6155.233150906861,
+              "height": 2.5115134323947133,
+              "nativeFootprint": [
+                1008,
+                430,
+                1027,
+                435
+              ],
+              "strength": 0.913565553529188,
+              "type": "ripple",
+              "width": 16.400982175022364,
+              "x": 1129.5510440720245,
+              "y": 479.93305483460426
+            },
+            {
+              "delay": -2117.311687581241,
+              "duration": 4968.076342577115,
+              "height": 2.5741219555959103,
+              "nativeFootprint": [
+                561,
+                816,
+                578,
+                821
+              ],
+              "strength": 0.899043656042777,
+              "type": "ripple",
+              "width": 14.21334090642631,
+              "x": 631.8402652848512,
+              "y": 908.2723351461813
+            },
+            {
+              "delay": -1224.8951660934836,
+              "duration": 3907.2717441245914,
+              "height": 3.396945950668305,
+              "nativeFootprint": [
+                517,
+                1271,
+                540,
+                1277
+              ],
+              "strength": 0.7826118344720453,
+              "type": "ripple",
+              "width": 20.833750624209642,
+              "x": 586.7965617684648,
+              "y": 1413.6767219915987
+            },
+            {
+              "delay": -3813.2719055749476,
+              "duration": 6070.216539455578,
+              "height": 2.6998900327831508,
+              "nativeFootprint": [
+                102,
+                532,
+                126,
+                537
+              ],
+              "strength": 0.7998072165856138,
+              "type": "ripple",
+              "width": 21.60047227330506,
+              "x": 126.7772473230958,
+              "y": 593.099544247426
+            },
+            {
+              "delay": -4491.729793976992,
+              "duration": 4433.604944264516,
+              "height": 3.0332142211496826,
+              "nativeFootprint": [
+                956,
+                84,
+                974,
+                89
+              ],
+              "strength": 0.9425498995603994,
+              "type": "ripple",
+              "width": 14.918134802952409,
+              "x": 1071.5065439902246,
+              "y": 96.03439681548626
             }
           ]
         }
       },
       "fjord-sea-mouth": {
-        "file": "scenery-fjord-sea-mouth.acfcee6fb3d16152.png",
+        "file": "scenery-fjord-sea-mouth.db6daf0575218129.png",
         "native": [
           1283,
           1226
         ],
-        "bytes": 2914017,
-        "pngSHA256": "acfcee6fb3d161524cdcdd03c5999e1de156601430d406314ae3e9cf7f19bde6",
-        "rawBlobSHA256": "1e5e0a702b8272cf304f2b43d1294fe00c912c4cce0fd6b7de2eb0b487786741",
-        "rgbaSHA256": "fdd31c65d446d661e8ea0569f8d3c59bc8a5b1911f19ceb2519d83a1f226366d",
+        "bytes": 2953624,
+        "pngSHA256": "db6daf05752181299734140d2638ac8d145d5a7f5f03edcc7ecfc09a571e7864",
+        "rawBlobSHA256": "f6501249f17614c1303aa566fcfe9ca270004d3e059f670a2a8e567bf744500d",
+        "rgbaSHA256": "c432795188a1a62ebdcd6fac20ecc5bc4f700bdce349da39140ab0c1833bbba3",
         "compression": {
           "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
-          "rawBlobBytes": 3425431,
-          "publishedPNGBytes": 2914017,
-          "rawIDATBytes": 3415366,
-          "level9IDATBytes": 2913960,
-          "scanlineSHA256": "e11e4b8f3963ccc96ed283cd0eab06a8fe913e7cdb060c0d3732266e66b76914",
+          "rawBlobBytes": 3466432,
+          "publishedPNGBytes": 2953624,
+          "rawIDATBytes": 3456247,
+          "level9IDATBytes": 2953567,
+          "scanlineSHA256": "183375107676b8f012071f06b92bae86769720f59874411299637390a829ecdc",
           "scanlinesEqual": true,
           "IDATRecompressed": true
         },
@@ -86128,6 +87585,494 @@ export const PREPARED_ART={
             "pixels": 546722
           },
           "waterGlints": []
+        }
+      },
+      "wisdom-complete-timber-context": {
+        "file": "scenery-wisdom-complete-timber-context.668d426840b19e08.png",
+        "native": [
+          800,
+          180
+        ],
+        "bytes": 350353,
+        "pngSHA256": "668d426840b19e08de4edb7ad38c55efeeeb62e43cefed04b368d6e1d765e5e7",
+        "rawBlobSHA256": "a85d83495a9ba40b468676c96ff6dc4622addf67836be240a1b548b1dd901ddf",
+        "rgbaSHA256": "a9a278636c7d83b8808e25c7b2aacd40403b53d00c30ed04bf1b9105f3b8d1e3",
+        "compression": {
+          "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
+          "rawBlobBytes": 376179,
+          "publishedPNGBytes": 350353,
+          "rawIDATBytes": 375018,
+          "level9IDATBytes": 350296,
+          "scanlineSHA256": "1ec71b020a8c1bd7069e80693ad9934eec91f622915333eaba90fc382a9a6e16",
+          "scanlinesEqual": true,
+          "IDATRecompressed": true
+        },
+        "descriptor": {
+          "afterTimber": true,
+          "crop": [
+            200,
+            160,
+            800,
+            180
+          ],
+          "edgeNative": 1.25,
+          "height": 225,
+          "id": "wisdom-complete-timber-context",
+          "kind": "whole-native-crossing",
+          "left": 9647.5,
+          "opaqueWaterPolygonsWorld": [
+            [
+              [
+                9655,
+                2455
+              ],
+              [
+                10635,
+                2455
+              ],
+              [
+                10635,
+                2630
+              ],
+              [
+                9655,
+                2630
+              ]
+            ]
+          ],
+          "preserveStructures": false,
+          "source": "/game25D/earth-roads/revisions/mainland/wisdom-unbroken-woodway-v3.png",
+          "top": 2451.25,
+          "width": 1000
+        },
+        "metadata": {
+          "crop": [
+            200,
+            160,
+            800,
+            180
+          ],
+          "probe": {
+            "alpha": 255,
+            "x": 16,
+            "y": 16
+          },
+          "reviewedSoilEdge": null,
+          "soilEdge": null,
+          "sourceNative": [
+            1964,
+            801
+          ],
+          "waterEdge": {
+            "kind": "exterior-connected-water-only; all land silhouettes opaque",
+            "marginLogical": 88,
+            "pixels": 13313
+          },
+          "waterGlints": [
+            {
+              "delay": -5045.704511646181,
+              "duration": 5352.610445721075,
+              "height": 11.704002832062542,
+              "nativeFootprint": [
+                292,
+                128,
+                305,
+                142
+              ],
+              "strength": 0.8661058826604858,
+              "type": "star",
+              "width": 11.704002832062542,
+              "x": 373.45376567188646,
+              "y": 168.80406509600581
+            },
+            {
+              "delay": -3378.0226959846914,
+              "duration": 4357.24750473164,
+              "height": 2.6595840051770208,
+              "nativeFootprint": [
+                429,
+                122,
+                449,
+                127
+              ],
+              "strength": 0.9568545101629571,
+              "type": "ripple",
+              "width": 19.221664944663644,
+              "x": 548.7168168582022,
+              "y": 155.07996726203712
+            }
+          ]
+        }
+      },
+      "fjord-peninsula-continuous-entry": {
+        "file": "scenery-fjord-peninsula-continuous-entry.8505932ba3d9845f.png",
+        "native": [
+          860,
+          969
+        ],
+        "bytes": 1210959,
+        "pngSHA256": "8505932ba3d9845f6b6144e3b5ce07f8f39d76a9cd364e5ab877c0b860ffb090",
+        "rawBlobSHA256": "f69d042e58fbc694207a7f59a230636d44b460f135b4ef30df94c791e51ef481",
+        "rgbaSHA256": "3f5ea6e0c11b97e33c01cf2eb6da8ce4a69dc752f4e6d4e837ac899b5d4c3c43",
+        "compression": {
+          "kind": "IDAT-only DEFLATE level9; native filtered scanlines and non-IDAT chunks unchanged",
+          "rawBlobBytes": 1396757,
+          "publishedPNGBytes": 1210959,
+          "rawIDATBytes": 1392620,
+          "level9IDATBytes": 1210902,
+          "scanlineSHA256": "d128138ad604fd00696adb0599208c5b6ead3227b3756cf6435fbd476a9c5d45",
+          "scanlinesEqual": true,
+          "IDATRecompressed": true
+        },
+        "descriptor": {
+          "afterTimber": true,
+          "crop": [
+            0,
+            430,
+            860,
+            969
+          ],
+          "height": 450,
+          "id": "fjord-peninsula-continuous-entry",
+          "kind": "whole-native-coast-context",
+          "left": 0,
+          "preserveStructures": false,
+          "registeredJunction": {
+            "contourNative": [
+              [
+                0,
+                320
+              ],
+              [
+                20,
+                310
+              ],
+              [
+                40,
+                300
+              ],
+              [
+                65,
+                280
+              ],
+              [
+                90,
+                264
+              ],
+              [
+                111,
+                260
+              ],
+              [
+                130,
+                270
+              ],
+              [
+                147,
+                300
+              ],
+              [
+                155,
+                320
+              ],
+              [
+                160,
+                300
+              ],
+              [
+                171,
+                0
+              ],
+              [
+                330,
+                0
+              ],
+              [
+                340,
+                80
+              ],
+              [
+                360,
+                100
+              ],
+              [
+                385,
+                100
+              ],
+              [
+                404,
+                91
+              ],
+              [
+                422,
+                88
+              ],
+              [
+                440,
+                100
+              ],
+              [
+                455,
+                125
+              ],
+              [
+                475,
+                155
+              ],
+              [
+                490,
+                180
+              ],
+              [
+                510,
+                195
+              ],
+              [
+                535,
+                205
+              ],
+              [
+                570,
+                210
+              ],
+              [
+                620,
+                210
+              ],
+              [
+                860,
+                210
+              ],
+              [
+                860,
+                850
+              ],
+              [
+                650,
+                850
+              ],
+              [
+                600,
+                850
+              ],
+              [
+                560,
+                840
+              ],
+              [
+                530,
+                820
+              ],
+              [
+                500,
+                820
+              ],
+              [
+                470,
+                850
+              ],
+              [
+                450,
+                840
+              ],
+              [
+                430,
+                850
+              ],
+              [
+                420,
+                969
+              ],
+              [
+                192,
+                969
+              ],
+              [
+                182,
+                775
+              ],
+              [
+                160,
+                752
+              ],
+              [
+                144,
+                756
+              ],
+              [
+                126,
+                770
+              ],
+              [
+                104,
+                779
+              ],
+              [
+                78,
+                773
+              ],
+              [
+                56,
+                758
+              ],
+              [
+                30,
+                764
+              ],
+              [
+                0,
+                755
+              ]
+            ],
+            "nativeSize": [
+              860,
+              969
+            ],
+            "references": [
+              {
+                "frame": [
+                  0,
+                  2000,
+                  1100,
+                  2600
+                ],
+                "source": "/game25D/earth-roads/revisions/coasts/fjord-causeway-rock-shoulders-v2.png"
+              },
+              {
+                "frame": [
+                  0,
+                  3700,
+                  2500,
+                  1400
+                ],
+                "source": "/game25D/earth-roads/revisions/coasts/peninsula-harbor-open-coast-v1.png"
+              }
+            ],
+            "reviewPlanSHA256": "5160c949954ec861dddbf9df105eb20ca06c38ddfbae79a45356135987695062",
+            "seaBandLogical": 16,
+            "seaMinNativeX": 720,
+            "seaRightEdgeLogical": 24,
+            "seaRightEdgeReviewSHA256": "4dd66a24c08f33c205e6d9fb1450f855b17b62863e920fb4ce6948a2b4df71b8",
+            "soilBandLogical": 40,
+            "soilRowsNative": [
+              [
+                0,
+                159,
+                346
+              ],
+              [
+                120,
+                165,
+                339
+              ],
+              [
+                240,
+                168,
+                353
+              ],
+              [
+                360,
+                168,
+                398
+              ],
+              [
+                480,
+                188,
+                424
+              ],
+              [
+                600,
+                204,
+                415
+              ],
+              [
+                720,
+                215,
+                432
+              ],
+              [
+                840,
+                199,
+                416
+              ],
+              [
+                968,
+                201,
+                415
+              ]
+            ]
+          },
+          "source": "/game25D/earth-roads/revisions/coasts/fjord-peninsula-continuous-entry-v3.png",
+          "top": 3500,
+          "width": 400
+        },
+        "metadata": {
+          "crop": [
+            0,
+            430,
+            860,
+            969
+          ],
+          "probe": {
+            "alpha": 255,
+            "x": 168,
+            "y": 92
+          },
+          "registeredJunction": {
+            "kind": "native binary whole-object banks; reviewed empty-soil and deep-sea joins",
+            "protectedBankNonbinaryAlphaPixels": 0,
+            "reviewPlanSHA256": "5160c949954ec861dddbf9df105eb20ca06c38ddfbae79a45356135987695062",
+            "rgbBytesChanged": 0,
+            "rightColumnNonzeroAlphaPixels": 0,
+            "rightSeaPixels": 39777,
+            "seaBandLogical": 16,
+            "seaMinNativeX": 720,
+            "seaPixels": 132086,
+            "seaRightEdgeLogical": 24,
+            "seaRightEdgeReviewSHA256": "4dd66a24c08f33c205e6d9fb1450f855b17b62863e920fb4ce6948a2b4df71b8",
+            "soilBandLogical": 40,
+            "soilPixels": 31778
+          },
+          "soilEdge": null,
+          "sourceNative": [
+            860,
+            1829
+          ],
+          "waterEdge": null,
+          "waterGlints": [
+            {
+              "delay": -4438.70374080725,
+              "duration": 5366.273169592023,
+              "height": 10.558438190957531,
+              "nativeFootprint": [
+                659,
+                320,
+                690,
+                351
+              ],
+              "strength": 0.942806766377762,
+              "type": "star",
+              "width": 10.558438190957531,
+              "x": 313.8848416619003,
+              "y": 155.9663427801803
+            },
+            {
+              "delay": -5995.166488131508,
+              "duration": 4588.220603670925,
+              "height": 2.7501345866359768,
+              "nativeFootprint": [
+                635,
+                829,
+                693,
+                841
+              ],
+              "strength": 0.8195500218495727,
+              "type": "ripple",
+              "width": 21.654287226498127,
+              "x": 308.85707747731357,
+              "y": 387.9869935970753
+            }
+          ]
         }
       }
     },

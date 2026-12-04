@@ -2,8 +2,8 @@ import {store} from '../collection/store.js?v=joy-walk-game-1';
 import {routeStatus,routeBooks} from '../route/selectors.js?v=joy-walk-game-1';
 import {canStartGameBook,canReviewGameBook,getGameBookAccess} from '../route/eligibility.js?v=joy-walk-game-1';
 import {routeMetadata} from '../route/metadata.js?v=joy-walk-game-1';
-import {initializeGameShell,GAME_URLS} from '../game-shell.js?v=painted-world-game-1';
-import {initializeTitleScreen} from '../title-screen.js?v=wide-paths-1';
+import {initializeGameShell,GAME_URLS} from '../game-shell.js?v=single-painted-world-1';
+import {initializeTitleScreen} from '../title-screen.js?v=single-painted-world-1';
 import {initializeTrainOpening} from '../opening/opening.js?v=painted-world-game-1';
 import {createMapCamera} from './camera.js?v=joy-walk-game-1';
 import {initializeStoryDialogue} from '../story/dialogue.js?v=joy-walk-game-1';
@@ -18,7 +18,7 @@ import {STORY_UI,STORY_SCENES} from '../story/data.js?v=joy-walk-game-1';
 import {compactCompletionFeedback} from './completion-feedback.js?v=joy-walk-game-1';
 import {WORLD,LANDMARKS,MEMBERS,NODES,EDGES,GEOGRAPHIC_ROAD,MAP_CONNECTIONS,conceptAnchor,sourceGroupAnchor,PRIMARY_BOOK_LANDMARK} from './data.js?v=joy-walk-game-1';
 import {T} from './text.js?v=joy-walk-game-1';
-import {getMapMode,getMapURL,setMapMode} from '../map-mode.js?v=painted-world-game-1';
+import {getMapMode,getMapURL,setMapMode} from '../map-mode.js?v=single-painted-world-1';
 
 const $=s=>document.querySelector(s);
 const books=new Map(routeBooks.map(b=>[b.id,b]));
@@ -26,7 +26,7 @@ const nodes=new Map(NODES.map(n=>[n.id,n]));
 const params=new URLSearchParams(location.search);
 // The explicit 2D fallback must not send a failed WebGL browser back into 3D.
 if(params.get('mapMode')==='2d')setMapMode('2d');
-const gameEntry=/^\/game(?:\/|$)/.test(location.pathname);
+const gameEntry=/^\/(?:game|game2D)(?:\/|$)/.test(location.pathname);
 const catalogURL=new URL('../collection/catalog.js',import.meta.url);
 const asset=p=>new URL(p,import.meta.url).href;
 const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -194,7 +194,7 @@ function openReader(id,{bypassStory=false}={}){
  if(!a.canReview&&!bypassStory&&resumeEntryStory({includeEntry:true}))return;
  if(a.canStart)routeMetadata.markOpened(id);
  const u=new URL(b.reader,catalogURL);
- u.searchParams.set('collection','1');u.searchParams.set('collectionReturn','game');u.searchParams.set('collectionStory','joy-walk-game-1');
+ u.searchParams.set('collection','1');u.searchParams.set('collectionReturn','game');u.searchParams.set('collectionMapVersion','single-painted-world-1');u.searchParams.set('collectionStory','joy-walk-game-1');
  if(a.canReview)u.searchParams.set('collectionReview','1');
  u.searchParams.set('collectionPage',String(a.canReview&&a.resumePosition===b.totalSteps-1?0:(a.resumePosition??0)));
  location.assign(u.href);

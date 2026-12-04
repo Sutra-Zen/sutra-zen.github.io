@@ -1,4 +1,7 @@
 import {NORTHERN_PEAK_PAINTINGS} from './peak-paintings.js?v=world-earth-roads-1';
+import {COAST_SCENERY_REVISIONS} from './art-revision-coasts.js?v=single-painted-world-1';
+import {MAINLAND_ART_REVISIONS,MAINLAND_SCENERY_REVISIONS} from './revisions/mainland/art-revision-mainland.js?v=single-painted-world-1';
+import {FJORD_ENTRY_PREPARATION} from './revisions/coasts/fjord-peninsula-continuous-entry-v3.preparation.js?v=single-painted-world-1';
 /** Independent native paintings with explicit atlas ownership, never flipped. */
 export const SCENERY_PLATES=Object.freeze([
  {
@@ -2022,5 +2025,27 @@ export const SCENERY_PLATES=Object.freeze([
   ]
  }
 ,
- ...NORTHERN_PEAK_PAINTINGS
-].map(s=>Object.freeze({...s,source:new URL('./assets/'+s.source,import.meta.url).href,...(s.corrections?{corrections:s.corrections.map(c=>({...c,source:new URL('./assets/'+c.source,import.meta.url).href}))}:{})})));
+ ...NORTHERN_PEAK_PAINTINGS,
+ // The old bamboo/wisdom transition includes a partial former stone landing.
+ // The complete new native woodway owns its entire deck, supports and clean
+ // lake context in front of that transition, rather than splicing old pads.
+ {id:'wisdom-complete-timber-context',source:MAINLAND_ART_REVISIONS.wisdom.source,
+  left:9647.5,top:2451.25,width:1000,height:225,crop:[200,160,800,180],
+  kind:'whole-native-crossing',afterTimber:true,preserveStructures:false,edgeNative:1.25,
+  opaqueWaterPolygonsWorld:[[[9655,2455],[10635,2455],[10635,2630],[9655,2630]]]},
+ // One registered native painting owns both banks across the former y3700
+ // cut. Only reviewed empty earth/deep sea soften; every bank stays binary.
+ {id:'fjord-peninsula-continuous-entry',source:COAST_SCENERY_REVISIONS['fjord-peninsula-continuous-entry'].source,
+  left:0,top:3500,width:400,height:450,kind:'whole-native-coast-context',afterTimber:true,preserveStructures:false,
+  registeredJunction:{...FJORD_ENTRY_PREPARATION,references:[
+   {source:COAST_SCENERY_REVISIONS['fjord-peninsula'].source,frame:COAST_SCENERY_REVISIONS['fjord-peninsula'].frame},
+   {source:COAST_SCENERY_REVISIONS['peninsula-head-harbor'].source,frame:COAST_SCENERY_REVISIONS['peninsula-head-harbor'].frame},
+  ]}},
+].map(s=>{
+ const revision=COAST_SCENERY_REVISIONS[s.id]||MAINLAND_SCENERY_REVISIONS[s.id];
+ const changed=revision?{...s,source:revision.source,crop:revision.crop||[0,0,...revision.native],corrections:undefined,...(revision.frame?Object.fromEntries(['left','top','width','height'].map((key,index)=>[key,revision.frame[index]])):{}),...(revision.nativeOwnership?{nativeOwnership:revision.nativeOwnership,preserveStructures:false}:{}),...(revision.afterTimber!==undefined?{afterTimber:revision.afterTimber}:{}),...(revision.ownerLayerOrder!==undefined?{ownerLayerOrder:revision.ownerLayerOrder}:{})}:s;
+  // Both sides of this narrow WP strip are source-reviewed bare earth,
+  // including shadowed soil. The next row at y3310 contains flowers and is
+  // deliberately outside this material-only transition.
+  return Object.freeze({...changed,source:revision?revision.source:new URL(s.source.startsWith('http')||s.source.startsWith('file:')?s.source:'./assets/'+s.source,import.meta.url).href,...(changed.corrections?{corrections:changed.corrections.map(c=>({...c,source:new URL('./assets/'+c.source,import.meta.url).href}))}:{}),...(s.id==='sandsea-effort'?{soilEdgeAfterWater:{edge:'left',marginLogical:120,worldY:[2630,2870],wholeBareRoad:true,verticalFeatherLogical:24}}:{}),...(s.id==='wisdom-wp-left-complete-shore'?{soilEdgeAfterWater:{edge:'left',marginLogical:56,worldY:[3140,3300],wholeBareRoad:true,verticalFeatherLogical:20}}:{})});
+}));

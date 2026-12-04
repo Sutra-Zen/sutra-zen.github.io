@@ -1,0 +1,44 @@
+{
+  "id": "peninsula-wisdom-railfree",
+  "dateUTC": "2026-12-04T14:43:36.453472+00:00",
+  "generator": "OpenAI image_gen.imagegen",
+  "transparent_background": false,
+  "source": {
+    "path": "/workspace/sutrazen-map/game25D/earth-roads/revisions/coasts/peninsula-wisdom-railfree-v1.png",
+    "nativeSize": [
+      1126,
+      1397
+    ],
+    "bytes": 2983324,
+    "sha256": "05d7120492785a95e6cd69a7bcbc5282842e99bdbf2056349acefa4253deba8e"
+  },
+  "originalGeneratedPNG": "/workspace/generated_images/exec-9efd729d-dec7-43dd-a2b2-584aaac7352e.png",
+  "reference": {
+    "path": "/workspace/sutrazen-map/game25D/earth-roads/assets/peninsula-head-wisdom.png",
+    "nativeSize": [
+      1126,
+      1397
+    ],
+    "bytes": 3080167,
+    "sha256": "538664a51fd161b0dfbdf25f5af60035c325a805fbe9590090abd658153dff65"
+  },
+  "promptFile": "/workspace/sutrazen-map/game25D/earth-roads/revisions/coasts/peninsula-wisdom-railfree-v1.prompt.txt",
+  "promptSHA256": "944b9eb6ce92990142b25b71c53e78754e05893b5d8d09c38f387bfc338e3aaa",
+  "processing": "Selected native PNG copied byte-for-byte. No crop, resampling, resizing, RGB edits, alpha edits or upscaling. Root owns explicit scene registration and offline composition.",
+  "resolutionClaim": "Actual native size only; not a 4K claim.",
+  "runtimeChanged": false,
+  "nativeInspection": {
+    "selectedPNGMatchesGeneratedBytes": true,
+    "candidateSizeEqualsReference": true,
+    "imageMode": "RGB",
+    "alphaExtrema": [
+      255,
+      255
+    ],
+    "viewedReferenceBeforeGeneration": true,
+    "viewedGeneratedOriginal": true,
+    "finding": "Whole low wood deck at the former lotus bridge, no stone ornaments/lamps above walking surface. Pavilion, S-road, west entry and compact cape remain in the same complete landscape.",
+    "runtimeChangedByThisAgent": false,
+    "limitation": "Native-source visual acceptance only. Final prepared masks, source ownership restoration, collision/full-foot clearance, safe shore/boat docking and actor occlusion are parent integration/QA scope."
+  }
+}

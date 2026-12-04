@@ -1,0 +1,26 @@
+{
+  "tool": "image_gen.imagegen",
+  "operation": "edit existing local image",
+  "promptPath": "/workspace/sutrazen-map/game25D/earth-roads/revisions/mainland/bamboo-clear-earth-v1.prompt.txt",
+  "promptSHA256": "95300d79115fa02a21a67986548b01d5d66ffaf8ccb3d82fc1faa71a54b8cdf1",
+  "promptTransmission": "Exact UTF-8 file text from exec_command stdout, no trim or modification.",
+  "generatedOriginal": "/workspace/generated_images/exec-40ee4ad8-6faa-4d56-80cd-8802ddcd2501.png",
+  "generatedOriginalSHA256": "ec3b0b31b40c3f8c2b8016dbaab5fec4688127c169b24962a232550703647b51",
+  "nativeSize": [
+    1672,
+    941
+  ],
+  "copyPath": "/workspace/sutrazen-map/game25D/earth-roads/revisions/mainland/bamboo-clear-earth-v1.png",
+  "copySHA256": "ec3b0b31b40c3f8c2b8016dbaab5fec4688127c169b24962a232550703647b51",
+  "bytes": 3673361,
+  "reference": {
+    "path": "/workspace/sutrazen-map/game25D/earth-roads/assets/bamboo-earth-roads.png",
+    "sha256": "b699498d37d03dd15cc78ecc0a49f331183cbbce0af2cd5a1c77f4bbc00f9925",
+    "nativeSize": [
+      1672,
+      941
+    ]
+  },
+  "processing": "Original native generated PNG copied byte-for-byte; no image RGB editing, resizing or sharpening. Parent may register whole native edit at established region frame; source dimensions stay recorded.",
+  "knownLimit": "Native candidate manually viewed. Final assembled world/occlusion/movement verification belongs to parent QA."
+}

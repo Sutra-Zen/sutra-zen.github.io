@@ -1,4 +1,4 @@
-import {PREPARED_ART} from './prepared/manifest.js?v=world-earth-roads-1';
+import {PREPARED_ART} from './prepared/manifest.js?v=single-painted-world-1';
 
 export const PREPARED_ART_VERSION='world-earth-roads-1';
 export const PREPARED_ART_DESCRIPTOR_POLICY='strict-structure-with-finite-number-absolute-tolerance';

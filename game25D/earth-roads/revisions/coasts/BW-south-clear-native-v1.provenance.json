@@ -1,0 +1,52 @@
+{
+  "generator": "OpenAI image_gen.imagegen",
+  "original_generated_png": "/workspace/generated_images/exec-2549fc37-c063-4c32-b125-7b64c6a1ebf1.png",
+  "selected_candidate": "/workspace/artifacts/walkable-world/BW-south-repair/BW-south-clear-native-v1.png",
+  "native_size": [
+    1029,
+    1528
+  ],
+  "mode": "RGB",
+  "bytes": 2876317,
+  "sha256": "cf88e6e099644aab24d93248b4787b9deef46d390ad455557c18317e64e13c0c",
+  "processing": "Exact native generator PNG copied byte-for-byte; no RGB edit, resizing, upscaling, flip or rotation. Candidate outside APP only. CPU diagnostic registration maps whole canvas to exact existing logical frame.",
+  "logical_frame": {
+    "left": 8982,
+    "top": 3032,
+    "width": 650,
+    "height": 954
+  },
+  "prompt_file": "/workspace/artifacts/walkable-world/BW-south-repair/BW-south-clear-native-v1.prompt.txt",
+  "prompt_sha256": "9ec38bc544a9f93f96f27beeaa6464436595281119a1dd68733c3f24d0a92b47",
+  "references": [
+    {
+      "role": "primary exact complete native-density underlay frame",
+      "file": "/workspace/artifacts/walkable-world/BW-south-repair/BW-south-native-underlay-primary.png",
+      "native_size": [
+        1035,
+        1520
+      ],
+      "sha256": "7957d0d98aace594d9654554c8e013fe38de3baf1dbc340617a27e25e18ba81b"
+    },
+    {
+      "role": "secondary broader same-density context only",
+      "file": "/workspace/artifacts/walkable-world/BW-south-repair/BW-south-native-full-context.png",
+      "native_size": [
+        1417,
+        1807
+      ],
+      "sha256": "57441bf26eeb195cd9868859a578fc5fd6a83a32ea4d90b7bf10b1cbb5d2b814"
+    }
+  ],
+  "review": {
+    "native_personally_inspected": true,
+    "whole_frame_opaque_registration": "REJECTED: reproduces a visible vertical road/grain switch at the left frame edge. Do not integrate as an opaque full-frame replacement.",
+    "accepted_direction": "Retire the old full BW-south join, preserve current original mother/transition road and complete left bamboo/rock/flower objects, use full native PNG only through the explicit bounded whole-object coast owner. Root visually accepted the bounded coast direction; fresh normal compiled/browser acceptance remains pending.",
+    "bounded_owner_proposal": "/workspace/artifacts/walkable-world/BW-south-repair/BW-south-bounded-owner-proposal.json",
+    "bounded_context": "/workspace/artifacts/walkable-world/BW-south-repair/BW-south-bounded-owner-after-context.png",
+    "soil_line_audit": "/workspace/artifacts/walkable-world/BW-south-repair/BW-road-line-source-owner.json",
+    "soil_line_note": "Separate pre-existing underlay wisdom-wp-left-complete-shore x9150 soil material seam is distinct from the old BW-south x8982. Exact bare-soil-only alpha option proposed, not applied.",
+    "app_changed": false,
+    "browser_gpu_used": false
+  }
+}

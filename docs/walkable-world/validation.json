@@ -1,0 +1,401 @@
+{
+  "schema": 1,
+  "date": "2026-12-04",
+  "baselineCommit": "2a19c58fa5b417c476b507f00b8f707d4da2510d",
+  "branch": "feat/walkable-world-and-single-entry",
+  "result": "pass-within-recorded-local-scopes",
+  "implementation": {
+    "activeEntry": "/game/",
+    "activeMap": "/game25D/continuous/",
+    "legacyArchives": [
+      "/game2D/",
+      "/game3D/"
+    ],
+    "activeVersionMenu": false,
+    "uniformTravelSpeed": 8.4,
+    "walkingSpeedMultiplier": 1.5,
+    "nativeResolutionPreserved": true,
+    "lossyCompression": false,
+    "WebP": false,
+    "newLazyScheduler": false,
+    "AppOrOfflinePackageImplemented": false
+  },
+  "checks": {
+    "physicalRegression": {
+      "path": "/workspace/artifacts/walkable-world-movement/regression-upper-fruition-soil-final/report.json",
+      "sha256": "1016028bd89a4911e96ecc77a84f299b751c2090b17e5b8c5d3626e46f0261ae",
+      "result": "pass",
+      "suites": 14,
+      "paintedLanes": 62,
+      "completeFootSamples": 4675,
+      "bidirectionalMotions": 374,
+      "fullJourneys": 21,
+      "journeyFrames": 13359,
+      "directedPortLinks": 28,
+      "offcenterDirections": 28,
+      "sourceStable": true
+    },
+    "independentVisibleWidths": {
+      "path": "/workspace/artifacts/walkable-world-qa/candidate-width-final-upper-soil-corrected/report.json",
+      "sha256": "6b4c1bfa189cd3e2ea265634faf16053d0535a5c6beed5fa2e90d2bf954233ad",
+      "result": "pass",
+      "lanes": 72,
+      "completeFootSamples": 5926,
+      "originalNegativeControls": 35,
+      "sourceStable": true,
+      "scope": "Original source-authored native/atlas lanes, endpoints/radius/tolerance unchanged; no nearest-point replacement. CPU support/negative controls, not blanket visual acceptance."
+    },
+    "strictNormalFootPreflight": {
+      "path": "/workspace/artifacts/walkable-world-qa/final-owner-normal-feet-preflight-upper-soil-corrected/report.json",
+      "sha256": "15e26cb1629b7bd3aa584cf6163d61bec26435ffedb2c0253cdd11581cfa4b06",
+      "result": "pass",
+      "exactFeet": 13,
+      "sourceStable": true
+    },
+    "earlierActualRoadsAndPortsRebind": {
+      "path": "/workspace/artifacts/walkable-world-qa/component-rebind-final-bake9/report.json",
+      "sha256": "4c4564814465b73db9e8c936106944e571dd1adc5a5586010b2d0727c55ea2ac",
+      "result": "pass-with-explicit-component-scope",
+      "priorActualRoadCases": 17,
+      "priorActualPorts": 8,
+      "scope": "Original actual reports remain separate. Current physical support, heights and directed transfer contracts replayed; this is not a new browser rerun of all17 roads/all8 ports."
+    },
+    "fullWoodRowsActual": {
+      "path": "/workspace/artifacts/walkable-world-qa/actual-W-fullrows-final-bake7/report.json",
+      "sha256": "0b768763841e7c4308ce0b893693be9128d45673318a7f2dda638a605a56304f",
+      "result": "pass",
+      "rowsNative": [
+        [
+          [
+            275,
+            180
+          ],
+          [
+            930,
+            180
+          ]
+        ],
+        [
+          [
+            230,
+            245
+          ],
+          [
+            910,
+            245
+          ]
+        ]
+      ],
+      "directions": "both",
+      "trustedInput": true,
+      "sameCanvasAndProgress": true,
+      "sourceStable": true
+    },
+    "entryAndProtectedContent": {
+      "path": "docs/single-game-entry/validation.json",
+      "sha256": "501cd7d1a033e140e7d8726b27f8bc797b49c1ddb6669b20293584060314192d",
+      "actualStoryAndReturnCases": 36,
+      "actualArchiveBoots": 2,
+      "protectedComparisons": 254,
+      "byteExactProtectedFiles": 240,
+      "exactReaderBridgeQueryExceptions": 14,
+      "scope": "Book text, original scriptures, bilingual content, story/progress and source identities retain original contracts;14 reader HTML files only change the exact shared bridge query."
+    },
+    "rawNativeSourceChain": {
+      "path": "/workspace/artifacts/walkable-world/documentation-drafts/current20-native-source-byte-chain.json",
+      "sha256": "c5fdc56924549c95b5d0381f7357e0ef284b556627f007c0b3e640578ca9d1b5",
+      "selectedNativePNGs": 20,
+      "approvedCoastPlans": 6,
+      "sourceByteExact": true,
+      "scope": "Raw selected PNG/prompt/provenance and approved plan byte chain; native preparation and visual acceptance are separate."
+    },
+    "sixNativeOwnerDecoder": {
+      "path": "/workspace/artifacts/walkable-world/native-ownership-smoke-v3/report.json",
+      "sha256": "b505f629fdb7d55c2166d1a1e90ca62f97030d24f549686bf612108403eae1b8",
+      "result": "pass",
+      "cases": 6,
+      "opaqueObjectRGBExact": true,
+      "scope": "Intrinsic SVG/canvas/PNG mask decoder; no game or movement."
+    },
+    "northernCompleteObjectMasks": {
+      "path": "/workspace/artifacts/sutrazen-northsea-complete-object-alpha/final-v1/report.json",
+      "sha256": "a42a3fbf704f3ae55dc57cd771a6c412039da68d03870a2115803fe45b3c32b5",
+      "result": "pass",
+      "groups": 4,
+      "positivePoints": 19,
+      "backgroundControls": 10,
+      "unchangedFullFaithAndMindfulnessMasks": true
+    },
+    "staticIntegrationReview": {
+      "path": "/workspace/artifacts/walkable-world/final-code-review/report.json",
+      "sha256": "5de7f89ea35f25fd99e1aa8ca5ab21c7e21c88a2d9595be797acf9d55be529c2",
+      "reviewedFiles": 24,
+      "blockingFindings": 0,
+      "scope": "Read-only integration review before the final bounded tree foreground correction; not visual acceptance."
+    },
+    "upperSoilActualRoutePreflight": {
+      "path": "/workspace/artifacts/walkable-world-qa/tree-depth-three-foot-route-preflight-corrected/report.json",
+      "sha256": "cf1325679fdba7fc3e7985289a847ab07577a3e33d369218ee3ab87ca43eceb8",
+      "result": "pass",
+      "originalCompleteSoles": 19,
+      "originalDirectedStraightSegments": 4,
+      "sourceStable": true,
+      "scope": "The original old-to-reading route first found a real bare-soil support gap; upper soil repaired without moving endpoints or taking a detour."
+    },
+    "nativePreparedPNG": {
+      "path": "/workspace/artifacts/walkable-world/prepared-build-final11/report.json",
+      "sha256": "c5fcdbfff805011ac398473c2012c2248cc5c729d548ca1634c6f9ab944e169f",
+      "result": "pass",
+      "sourceStable": true,
+      "assets": 69,
+      "nativePixels": 97002555,
+      "totalPNGBytes": 172611922,
+      "allDecodedRGBAEqual": true,
+      "all69ByteExactToFinal10": true,
+      "inputSHA256": "609a3bd876470ff67b2d3f2e2fd187da46e8f6c612c9e2429e6e01959b646d4c",
+      "manifestSHA256": "5f7bf25d6ff2f853b812af2cdd3d14483b716d2a4aa2f9621986b6f3fdb95999",
+      "compiledPreparationCanvasCount": 0
+    },
+    "preparedInputAndOutputAudit": {
+      "path": "/workspace/artifacts/walkable-world/prepared-final11-audit/report.json",
+      "sha256": "ed9650d70f7d1ccf666f01d8b5180d29bafd2bbbd682794ef671407f988db0e5",
+      "result": "pass",
+      "assets": 69,
+      "sourceStable": true
+    },
+    "wholeContextNormalViews": {
+      "path": "/workspace/artifacts/walkable-world-qa/final-native-owners-normal-bake7/report.json",
+      "sha256": "34c2415172f4f648e659df164e0111a5bb54d70d244fb2f5c2cb01917ba1b3ad",
+      "result": "captured-and-reviewed-with-one-finding-since-corrected",
+      "ordinaryPlayerViews": 13,
+      "exactFeet": true,
+      "sourceStable": true,
+      "scope": "Six new coast owners and three northern complete-object views accepted within visible frames. Original old-fruition tree branch depth finding preserved and corrected by final bake9 followup; minor EBnorth47 grass-stroke density boundary retained."
+    },
+    "wholeContextIndependentReview": {
+      "path": "/workspace/artifacts/walkable-world/art-coasts/final-bake7-normal-coastal-independent-review.json",
+      "sha256": "92ea5f77ba71325f267b540ecb6007913f91c186093fd43e5be2622fe9172f74",
+      "sixNewShoreOwnersAccepted": true,
+      "originalOverall13Acceptance": false,
+      "scope": "Original one tree-depth finding retained; final corrected tree acceptance is separate. Whole native PNGs reviewed, not only thumbnails."
+    },
+    "treeSourceMask": {
+      "path": "/workspace/artifacts/sutrazen-pink-tree-foreground/applied-cpu-v2b/report.json",
+      "sha256": "0609d49bf69bcf2a998ac81b506f9c98940d3ceec3fab00a61bff7d324cd9361",
+      "result": "pass",
+      "groups": 5,
+      "sourceStable": true,
+      "outerContours": 4,
+      "realBackgroundHoles": 41,
+      "nativePoints": 2990,
+      "sourceArtworkSHA256": "671c2b69844b65e69356db77c4d07cf7006c63ea82e5ea1818c3705f5c9cb188",
+      "trueObjectControls": 22,
+      "backgroundControls": 16,
+      "newReadingHeadControls": 15,
+      "samePreparedPNG": true,
+      "newBitmapOrRenderer": false
+    },
+    "treeStaticDeltaRebind": {
+      "path": "/workspace/artifacts/walkable-world/final-code-review/native-tree-final-data-rebind.json",
+      "sha256": "18b7d4ab8cf405a92c2edfd1bd219214cc545f2fe19ea4f5677b283882512d71",
+      "result": "pass",
+      "sourceStable": true,
+      "sameHelperAndRegistration": true,
+      "rootInversePixelDrift": 4.55e-13,
+      "scope": "Read-only source/geometry rebind; actual visual/input evidence is separate."
+    },
+    "treeFinalNormalViews": {
+      "path": "/workspace/artifacts/walkable-world-qa/final-tree-foreground-normal-bake9/report.json",
+      "sha256": "b334fd3690169cd184e47d937c854077a8de372a9917c20b5a95add41c0e3145",
+      "result": "pass",
+      "views": 3,
+      "unchangedOldReadingAndFrontFeet": true,
+      "sourceStable": true,
+      "rootPersonallyViewedAllThreeAndOldHeadCrop": true,
+      "foregroundDOMAndActorDepthMatch": true
+    },
+    "treeActualDepthRoundtrip": {
+      "path": "/workspace/artifacts/walkable-world-qa/actual-tree-depth-roundtrip-final-bake9/report.json",
+      "sha256": "e566f2e88e95132205ace1d898dfa24aff21a4bf2aeae519ef7cde7c4dd4b48e",
+      "result": "pass",
+      "sourceStable": true,
+      "trustedInput": true,
+      "route": "old → reading → front → reading → old",
+      "foregroundSwitch": "front → back → front",
+      "noBlockingOrDetour": true,
+      "sameCanvasAndProgress": true,
+      "speed": 8.4
+    },
+    "allChangedJavaScriptSyntax": {
+      "path": "/workspace/artifacts/walkable-world/final9-js-syntax.json",
+      "sha256": "9b7c2e318a81fc0d4b26bc9c87b24935739c9a89db24cf76f4a2bc04992795a6",
+      "result": "pass",
+      "files": 69
+    },
+    "treeIndependentFinalReview": {
+      "path": "/workspace/artifacts/walkable-world/art-coasts/final-bake9-tree-foreground-independent-review.json",
+      "sha256": "2dface85f468c727c5226da5a8c96935ab9cad41681cf3ad4adedc6c4a8f89f4",
+      "result": "accepted-three-original-normal-views",
+      "scope": "Independent visual review; original13-view old-branch failure remains unchanged."
+    },
+    "nativeForegroundScopedRebind": {
+      "path": "/workspace/artifacts/walkable-world-qa/native-foreground-scoped-rebind-final-bake9/report.json",
+      "sha256": "d83e55f200f8bcf24890ae67fb5b33c21cb3dcb4209a0d33863805b1a2054844",
+      "result": "pass-with-exact-scope",
+      "sourceStable": true,
+      "same69NativePNGs": true,
+      "otherNormalFeetAndHeights": 11,
+      "originalWoodTraceFramesWithTreeHidden": 203,
+      "scope": "Exact source/geometry/depth rebind of unchanged frames, not new actual browser reruns."
+    },
+    "boatActualEightHeadings": {
+      "path": "/workspace/artifacts/walkable-world-qa/actual-boat-headings-certified-west-bay-bake9/report.json",
+      "sha256": "f97f7979be681e6f47f5299b27f4398363e7bc550cf80380cc5f614e79ed3e8d",
+      "result": "pass",
+      "sourceStable": true,
+      "trustedDirections": 8,
+      "sameCanvasAndProgress": true,
+      "speed": 8.4,
+      "walkingPassengerScaleRatio": 1,
+      "negativeScale": false,
+      "wake": false,
+      "everyObservedHullVerified": true,
+      "originalReachableTrapReverseAndNormalRecovery": true
+    },
+    "boatActualOriginalVisualReview": {
+      "path": "/workspace/artifacts/walkable-world-qa/actual-boat-headings-certified-west-bay-bake9/root-original-visual-review.json",
+      "sha256": "6e5dec709580f328b9cb97bb43aef01ab3e3bd7ccd67a195cfcaab65577b0827",
+      "acceptedOriginalImages": 13,
+      "result": "accepted-within-visible-frames"
+    },
+    "originalBoatHarnessFailureClassification": {
+      "path": "/workspace/artifacts/walkable-world-movement/boat-east-turn-readonly/classified-report.json",
+      "sha256": "36c542b753fb94129bdfd80b7b39c81539fcb80cbbdc2f603d7fabb9bdb104d2",
+      "scope": "Original cumulative near-quay heading test correctly hit the fixed moored-ferry exclusion; first probe on actual ferry wood. All original failure artifacts preserved; no hull, water boundary or app changes to satisfy it. Corrected harness uses a separately source-authored open bay with full128 turn/travel CPU certificate and reset pose for each direction."
+    },
+    "seaAutoNextActual": {
+      "path": "/workspace/artifacts/walkable-world-qa/actual-sea-next-fjord-final-bake9/report.json",
+      "sha256": "9ff637a65a9faf6d67148700cb618406d3e48bd76dbddbbdc745aa7329eb3449",
+      "result": "pass",
+      "sourceStable": true,
+      "actualButtons": 2,
+      "starts": [
+        "fjord-sea-portal",
+        "northern-entry"
+      ],
+      "finish": "confidence_lagoon walking",
+      "minFWorldX": 56.04167,
+      "obsoleteFarHarborWorldX": 43.80208,
+      "sameCanvasAndProgress": true,
+      "speed": 8.4
+    },
+    "seaAutoNextOriginalVisualReview": {
+      "path": "/workspace/artifacts/walkable-world-qa/actual-sea-next-fjord-final-bake9/root-original-visual-review.json",
+      "sha256": "f365515886024cd947156078d79ff34b0a9832ed2c4cf61c8a37fb03ee2db6da",
+      "result": "accepted-within-visible-frames",
+      "acceptedOriginalImages": 4
+    },
+    "final11QualitySummary": {
+      "path": "/workspace/artifacts/walkable-world/prepared-final11-quality-summary.json",
+      "sha256": "72c8816a787a63220c3c3c46643b03ae074688c68275ab23299055b3ee607775",
+      "result": "pass"
+    },
+    "final11WhitespaceOnlyEquivalence": {
+      "path": "/workspace/artifacts/walkable-world/final-whitespace-only-hygiene/equivalence.json",
+      "sha256": "66f148f2be58f7d75c076cdb9ee073910552bd6ebc8d6ab686a7c92df4980278",
+      "result": "pass",
+      "scope": "Exactly one terminal LF removed from each of two new JS files; complete program/data prefixes byte exact. Earlier report source hashes are retained, not rewritten. Final11 manifest and prepared input check are current; no behavior or image changes after final10 QA."
+    },
+    "responsiveFourViewports": {
+      "path": "/workspace/artifacts/walkable-world-qa/actual-responsive-roads-final-bake9/report.json",
+      "sha256": "efd8190df6ea863c3aaa4af3fcb517a8044cf38f7655f02009906ccdd8a7d289",
+      "viewports": 4,
+      "trustedBidirectionalMovement": true,
+      "sameCanvasAndProgress": true
+    },
+    "responsiveOriginalVisualReview": {
+      "path": "/workspace/artifacts/walkable-world-qa/actual-responsive-roads-final-bake9/personal-original-visual-review.json",
+      "sha256": "7cded8564f8d34772ff1349fd1f71204fc92f62a5b8538eec5b5a3edeea9a2da",
+      "originalImages": 12
+    },
+    "phonePortraitPort": {
+      "path": "/workspace/artifacts/walkable-world-qa/actual-phone-port-portrait-final-bake10/report.json",
+      "sha256": "30a6885a106197f67bdeb102435f96745f89ee7dfeaa0004dc7ef265e4b6ff23",
+      "originalImages": 3,
+      "sourceStable": true,
+      "markerActorOverlap": 0,
+      "transformOrigin": "0px 0px"
+    },
+    "phonePortraitOriginalVisualReview": {
+      "path": "/workspace/artifacts/walkable-world-qa/actual-phone-port-portrait-final-bake10/personal-original-visual-review.json",
+      "sha256": "3ec8e821feacb4b1eb6b2fc3eaa6dddb68476af5e13a19e883b429d470ef36d1",
+      "originalImages": 3
+    },
+    "phoneLandscapePort": {
+      "path": "/workspace/artifacts/walkable-world-qa/actual-phone-port-landscape-final-bake10/report.json",
+      "sha256": "aa78bc886299cc7ee94c62f2b30b727a046ff1f5661039edc16d5cad84c01bd9",
+      "originalImages": 3,
+      "sourceStable": true,
+      "markerActorOverlap": 0,
+      "transformOrigin": "0px 0px"
+    },
+    "phoneLandscapeOriginalVisualReview": {
+      "path": "/workspace/artifacts/walkable-world-qa/actual-phone-port-landscape-final-bake10/personal-original-visual-review.json",
+      "sha256": "ce21435c8b5f62cc9df40e49984b2ebac95ae5b24cacd0fbe8a41cf5a5b92a67",
+      "originalImages": 3
+    },
+    "nativeWebKitSixViews": {
+      "path": "/workspace/artifacts/walkable-world-qa/native-focused-final-bake10/report.json",
+      "sha256": "e46fc8762dd5dc474ec2320174bf17562763a2eb15f37978a0d41dd0bdce3087",
+      "freshSessions": 6,
+      "sourceStable": true,
+      "allSessionsClosed": true,
+      "TLSBypass": false,
+      "acceptInsecureCerts": false,
+      "scope": "Linux native WebKitGTK six ordinary views, final10 source; not physical iOS Safari. Final11 exact whitespace-only equivalence is recorded separately."
+    },
+    "nativeWebKitOriginalVisualReview": {
+      "path": "/workspace/artifacts/walkable-world-qa/native-focused-final-bake10/personal-original-visual-review.json",
+      "sha256": "976555fb2ab9d2c9250faa07bd3cdcf31c1c754e87e52c735ac5c009ed4f1c37",
+      "originalImages": 6
+    },
+    "nativeMarkerActualDOMGeometry": {
+      "path": "/workspace/artifacts/walkable-world-qa/native-focused-final-bake10/visible-marker-geometry-readonly.json",
+      "sha256": "5c2c59a107e446211da5686e97ce9c57bcdb65f535c0bc7128b0da9a0e587d18",
+      "visibleMarkers": 3,
+      "actorOverlap": 0,
+      "overviewOriginPreserved": true
+    },
+    "phoneOriginalFailureClassification": {
+      "path": "/workspace/artifacts/walkable-world-qa/actual-phone-port-portrait-final-bake9/transform-origin-readonly-diagnostic.json",
+      "sha256": "9ef94bfa92f09defe3a18f3d33e056784028d6812690d20ceec59df76abd6da9",
+      "scope": "Original final9 phone failure preserved. Non-overview inverse-scale transform origin caused real DOM drift. A single CSS origin rule corrected it; same original fixture and assertions passed final10. No actor envelope, gate or tolerance changes."
+    },
+    "rootFinalScopedVisualAcceptance": {
+      "path": "/workspace/artifacts/walkable-world/root-final11-scoped-visual-acceptance/review.json",
+      "sha256": "c1de3cceb0f0db812f466267fc2f24616dc267113d24d6e2d736071e8ea32cb1",
+      "result": "accepted-within-visible-frames",
+      "personallyViewedOriginalImages": 5
+    }
+  },
+  "pending": [
+    "Reviewable branch commit/PR and authorized merge into main",
+    "Exact merge SHA managed main/root Pages publication, normal-TLS served bytes, and fresh public native WebKit evidence; final evidence to be recorded in the PR release comment to avoid changing the verified release commit."
+  ],
+  "limits": [
+    "Linux Chromium viewport/touch/high-DPI simulation and Linux WebKitGTK do not constitute physical iPhone/iPad Safari or installed App/PWA testing.",
+    "Original failed art, source-oracle and harness attempts are retained with explicit corrections; earlier full-frame tree review missed a small branch overlap and is not relabeled as passed.",
+    "Synchronous first-use long-world path planning remains a documented limitation; no promise of instant loading or physical-device speed.",
+    "Native PNG preparation RGBA equality means lossless encoding of the intended prepared result, not identity between newly redrawn artwork and the original old picture.",
+    "A minor curved EBnorth47 whole-fern/rock contour has a visible grass-stroke density change; reviewed as an artwork density boundary, not a rectangular seam or partially faded object."
+  ],
+  "publication": {
+    "status": "pending",
+    "managedSource": {
+      "branch": "main",
+      "path": "/",
+      "buildType": "legacy"
+    },
+    "proofPolicy": "Record exact merge SHA, managed Pages run and verified normal-TLS served bytes/live browser evidence in the PR release comment after publication; no publication success inferred from local checks."
+  }
+}

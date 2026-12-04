@@ -1,0 +1,71 @@
+{
+  "id": "fjord-south-sharp-rockfoot",
+  "phase": "dev1-composition-findings correction",
+  "generator": "OpenAI image_gen.imagegen",
+  "dateUTC": "2026-12-04T15:25:34.008482+00:00",
+  "source": {
+    "path": "/workspace/sutrazen-map/game25D/earth-roads/revisions/coasts/fjord-south-sharp-rockfoot-v1.png",
+    "nativeSize": [
+      2170,
+      725
+    ],
+    "bytes": 2417218,
+    "sha256": "faab3056e1979d44c70f4607770122860f60f7ac7e8034999f2b3b001b57ba6d"
+  },
+  "originalGeneratedPNG": "/workspace/generated_images/exec-48851446-8544-48d3-a0bb-7071e0e959f1.png",
+  "references": [
+    {
+      "path": "/workspace/sutrazen-map/game25D/earth-roads/assets/coast-fjord-south.png",
+      "nativeSize": [
+        2173,
+        724
+      ],
+      "bytes": 2459482,
+      "sha256": "c442b6d8cd0d7f85d2bebd451fc08135ec6687b82475740c3eb6cc8ee51c527a"
+    },
+    {
+      "path": "/workspace/sutrazen-map/game25D/earth-roads/revisions/coasts/fjord-clean-quay-and-road-v1.png",
+      "nativeSize": [
+        1671,
+        941
+      ],
+      "bytes": 3388939,
+      "sha256": "f117fa263840dbca562adc92dbfcd0056dcbc2ef0f4f5b7820ca2e169d33595b"
+    },
+    {
+      "path": "/workspace/artifacts/walkable-world-qa/dev-art-v1/F-west-causeway.png",
+      "nativeSize": [
+        1365,
+        900
+      ],
+      "bytes": 1983902,
+      "sha256": "0691f61bc62e92f6cc5c41c6b9d60b560f85a67d24004e9e847c2181ea41931d"
+    }
+  ],
+  "promptFile": "/workspace/sutrazen-map/game25D/earth-roads/revisions/coasts/fjord-south-sharp-rockfoot-v1.prompt.txt",
+  "promptSHA256": "4916a2b64848e82092c3505da26612cfe04dd8290787db6c58ac63de45bdd769",
+  "transparent_background": false,
+  "processing": "Selected generated native PNG copied byte-for-byte; original sources retained. No RGB edit, alpha edit, crop, resampling, resize or upscale performed on the source file. Runtime registration/crop below is a separate parent preparation operation.",
+  "nativeVisualInspection": {
+    "viewedReferencesAndGeneratedOriginal": true,
+    "acceptedAsCandidate": true,
+    "limits": "Final prepared/composed splice and object ownership need root browser recheck."
+  },
+  "runtimeChanged": false,
+  "registration": {
+    "worldFrame": [
+      220,
+      2836,
+      2289,
+      500.356649792913
+    ],
+    "nativeCrop": [
+      0,
+      125,
+      2170,
+      472
+    ],
+    "whiteSourceMarginsExcluded": true,
+    "finding": "Baked soft horizontal grass band replaced by complete sharp solid coastal rockfaces/toes and low rooted plants. New native2170x725 differs from old2173x724; crop125..596 explicitly excludes all white source margins and antialiased margin transition rows."
+  }
+}

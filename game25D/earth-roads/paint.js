@@ -1,9 +1,9 @@
 import {retireReviewedNativeObjects,retireReviewedWaterContext} from './native-corrections.js?v=world-earth-roads-1';
 import {featherExteriorWater} from './water-edges.js?v=world-earth-roads-1';
-import {REGION_EARTH_ROADS} from './layout.js?v=world-earth-roads-1';
-import {EARTH_ROAD_ASSETS} from './material.js?v=world-earth-roads-1';
+import {REGION_EARTH_ROADS} from './layout.js?v=single-painted-world-1';
+import {EARTH_ROAD_ASSETS} from './material.js?v=single-painted-world-1';
 import {repairNativeRoads} from './road-repairs.js?v=world-earth-roads-1';
-import {preparedArtRecord} from './prepared-art.js?v=world-earth-roads-1';
+import {preparedArtRecord} from './prepared-art.js?v=single-painted-world-1';
 import {paintWisdomNativeBridges} from './wisdom-bridges.js?v=world-earth-roads-1';
 const originals={wisdom:'wisdom-capital-station-clear.png',bamboo:'bamboo-region-straight.png',effort:'effort-plains-straight.png',sandsea:'mirror-clear-ground.png',fjord:'fjord-region-connected.png',peninsula:'peninsula-region.png',northsea:'northsea-region.png'};
 const cache=new WeakMap();
@@ -11,6 +11,7 @@ const polygon=p=>'<path d="M'+p.map(v=>v.join(' ')).join('L')+'Z"/>';
 const vector=(w,h,body)=>'data:image/svg+xml;charset=utf-8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="'+w+'" height="'+h+'" viewBox="0 0 '+w+' '+h+'">'+body+'</svg>');
 async function image(doc,src){const e=new doc.defaultView.Image();e.src=src;await e.decode();return e;}
 function structural(record,id){
+ if(REGION_EARTH_ROADS[id]?.nativeOwnsStructures)return false;
  // Old harbor context masks are not complete objects in the new painting.
  if(REGION_EARTH_ROADS[id]?.retiredOriginalContextIds?.includes(record.id))return false;
  // Walking/height surfaces are intentionally broader than visible masonry.
@@ -45,12 +46,12 @@ export async function preparedEarthSource(doc,id){
     const alpha=await image(doc,vector(s.width,s.height,'<defs><mask id="owned" maskUnits="userSpaceOnUse" x="0" y="0" width="'+s.width+'" height="'+s.height+'"><g fill="white" stroke="white" stroke-width="'+(2*s.vergeNative)+'" stroke-linejoin="round">'+s.roads.map(polygon).join('')+'</g><g fill="black">'+s.protected.map(polygon).join('')+'</g></mask></defs><rect width="100%" height="100%" fill="white" mask="url(#owned)"/>'));
     m.globalCompositeOperation='destination-in';m.drawImage(alpha,0,0);g.drawImage(layer,0,0);
    }else{
-    g.drawImage(fresh,0,0,s.width,s.height);await repairNativeRoads(doc,id,s,g);m.drawImage(original,0,0,s.width,s.height);
+    g.drawImage(fresh,0,0,s.width,s.height);if(!s.nativeOwnsStructures)await repairNativeRoads(doc,id,s,g);m.drawImage(original,0,0,s.width,s.height);
     const retained=s.protectedRecords.filter(r=>structural(r,id));
     const alpha=await image(doc,vector(s.width,s.height,'<g fill="white">'+retained.map(r=>polygon(r.polygon)).join('')+'</g>'));
     m.globalCompositeOperation='destination-in';m.drawImage(alpha,0,0);g.drawImage(layer,0,0);
    }
-   const nativeBridges=id==='wisdom'?await paintWisdomNativeBridges(doc,g):null;
+   const nativeBridges=id==='wisdom'?(s.completeTimberDeck?{kind:'one complete rail-free native timber promenade',patches:[],source:s.source}:await paintWisdomNativeBridges(doc,g)):null;
    const waterEdge=featherExteriorWater(g,s.width,s.height,s.width*1.25,s.height*1.25);
    const reviewedRetirement=id==='northsea'?retireReviewedNativeObjects(g,s.width,s.height,s.retiredNativeObjects):null;
    const reviewedWaterRetirement=id==='northsea'?retireReviewedWaterContext(g,s.width,s.height,s.reviewedNativeWaterRetirements):null;

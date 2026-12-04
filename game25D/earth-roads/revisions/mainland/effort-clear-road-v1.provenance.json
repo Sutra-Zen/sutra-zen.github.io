@@ -1,0 +1,26 @@
+{
+  "tool": "image_gen.imagegen",
+  "operation": "edit existing local image",
+  "promptPath": "/workspace/sutrazen-map/game25D/earth-roads/revisions/mainland/effort-clear-road-v1.prompt.txt",
+  "promptSHA256": "d49df83a432acbf3abccce8795ba86c3694f01f1b33f61e91155cb8a43acc4d4",
+  "promptTransmission": "Exact UTF-8 file text from exec_command stdout, no trim or modification.",
+  "generatedOriginal": "/workspace/generated_images/exec-4784792a-239b-4adf-bf3d-2e6060501edc.png",
+  "generatedOriginalSHA256": "e0d0d00ba64547ed204de8032f4a3a2cc7d077917e677192a82b2df8f35bf3ba",
+  "nativeSize": [
+    1669,
+    942
+  ],
+  "copyPath": "/workspace/sutrazen-map/game25D/earth-roads/revisions/mainland/effort-clear-road-v1.png",
+  "copySHA256": "e0d0d00ba64547ed204de8032f4a3a2cc7d077917e677192a82b2df8f35bf3ba",
+  "bytes": 3509059,
+  "reference": {
+    "path": "/workspace/sutrazen-map/game25D/earth-roads/assets/effort-earth-roads.png",
+    "sha256": "484821ed97cdfdf60d3ead5ac94531273cb60e9c4bbcded62713c3f1fc020fe0",
+    "nativeSize": [
+      1670,
+      942
+    ]
+  },
+  "processing": "Original native generated PNG copied byte-for-byte; no image RGB editing, resizing or sharpening. Parent may register whole native edit at established region frame; source dimensions stay recorded.",
+  "knownLimit": "Native candidate manually viewed. Final assembled world/occlusion/movement verification belongs to parent QA."
+}

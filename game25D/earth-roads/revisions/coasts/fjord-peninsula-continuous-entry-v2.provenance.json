@@ -1,0 +1,68 @@
+{
+  "id": "fjord-peninsula-continuous-entry-v2",
+  "dateUTC": "2026-12-04T16:50:20.075179+00:00",
+  "generator": "OpenAI image_gen.imagegen",
+  "source": {
+    "path": "/workspace/sutrazen-map/game25D/earth-roads/revisions/coasts/fjord-peninsula-continuous-entry-v2.png",
+    "nativeSize": [
+      1182,
+      1330
+    ],
+    "bytes": 2644004,
+    "sha256": "d17632a862dbc8f2730ff96ee45deac9a40eecd6a988f5cc33d5b0e920a95841"
+  },
+  "originalGeneratedPNG": "/workspace/generated_images/exec-5d74ff9d-b4fd-4d2b-b01c-7b27ad7d2092.png",
+  "references": [
+    {
+      "path": "/workspace/generated_images/exec-6302006c-8882-483e-9653-e14e60b4b479.png",
+      "nativeSize": [
+        1182,
+        1330
+      ],
+      "bytes": 2529925,
+      "sha256": "a23639450bc98b0cc3a4d8f380d9e0b032c153ba812f41450e690cb6d9e7913e"
+    },
+    {
+      "path": "/workspace/artifacts/walkable-world/art-coasts/Phead-readonly-3950-entry.png",
+      "nativeSize": [
+        300,
+        70
+      ],
+      "bytes": 41264,
+      "sha256": "3018b8d691adc6dbc0eb18098979dd12a40af7ec27537f5f00e43506b6b22480"
+    },
+    {
+      "path": "/workspace/artifacts/walkable-world/art-coasts/F2-readonly-3500-entry.png",
+      "nativeSize": [
+        280,
+        90
+      ],
+      "bytes": 53801,
+      "sha256": "8c7d59e6199cbef4aac803288e93c091214b6ffd5b6319a38579bddb6d774f2d"
+    }
+  ],
+  "promptFile": "/workspace/sutrazen-map/game25D/earth-roads/revisions/coasts/fjord-peninsula-continuous-entry-v2.prompt.txt",
+  "promptSHA256": "e25e6abb9bba1b4aa5a703928b429853d666f51b2d270423fa065a7892d58aa4",
+  "transparent_background": false,
+  "processing": "Exact generated native PNG copied byte-for-byte. No RGB/alpha editing, resizing, crop, or upscale. All source mothers and prior revisions preserved.",
+  "worldFrame": [
+    0,
+    3500,
+    400,
+    450
+  ],
+  "nativeInspection": "Whole two-bank context is sharp, no smeared grass/rocks, road now fine warm yellow earth and gently curves. Top and bottom bare soil approximately align reference anchors within 2–7 logical pixels; final composition still pending.",
+  "acceptance": "UNACCEPTED: source-frame outer edges cut bank objects and create fine-earth material discontinuity; preserved history only. Replaced by registered-context v3.",
+  "runtimeChanged": true,
+  "activation": {
+    "rootGO": "2026-12-04 root accepted full1182x1330 native v2",
+    "registry": "game25D/earth-roads/art-revision-coasts.js",
+    "uniqueOwnerFrame": [
+      0,
+      3500,
+      400,
+      450
+    ]
+  },
+  "selected": false
+}

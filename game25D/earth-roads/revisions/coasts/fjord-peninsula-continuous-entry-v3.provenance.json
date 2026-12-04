@@ -1,0 +1,87 @@
+{
+  "id": "fjord-peninsula-continuous-entry-v3",
+  "dateUTC": "2026-12-04T17:11:28.994613+00:00",
+  "generator": "OpenAI image_gen.imagegen",
+  "source": {
+    "path": "/workspace/sutrazen-map/game25D/earth-roads/revisions/coasts/fjord-peninsula-continuous-entry-v3.png",
+    "nativeSize": [
+      860,
+      1829
+    ],
+    "bytes": 2595693,
+    "sha256": "c0d9c5da900b4f66167e8b5fe95309643cf8e2f9607e1a550afcd52516dc6b20"
+  },
+  "originalGeneratedPNG": "/workspace/generated_images/exec-f1c916d6-5226-440e-ba62-5165b3d2801e.png",
+  "references": [
+    {
+      "path": "/workspace/artifacts/walkable-world/art-coasts/F2-Phead-original-registered-context-raw.png",
+      "nativeSize": [
+        400,
+        850
+      ],
+      "bytes": 598680,
+      "sha256": "6268c53d53787acc1058147745f469c08b63a52288fd0ee5d150f38ab153991f"
+    }
+  ],
+  "referenceComposition": {
+    "worldFrame": [
+      0,
+      3300,
+      400,
+      850
+    ],
+    "layers": [
+      "F2 above world3700",
+      "Phead below world3700"
+    ],
+    "note": "Read-only exact registered reference composite. No axes or labels. Original source PNGs unchanged."
+  },
+  "promptFile": "/workspace/sutrazen-map/game25D/earth-roads/revisions/coasts/fjord-peninsula-continuous-entry-v3.prompt.txt",
+  "promptSHA256": "15c709e423c15c55a254ecfab76d138637358ad18ce1b60382d448b2b6b86b49",
+  "transparent_background": false,
+  "processing": "Exact generated complete native PNG copied byte-for-byte. No RGB/alpha editing, resizing, crop or upscale of stored artist output. Runtime crop metadata selects middle band only; full generated context preserved.",
+  "nativeSize": [
+    860,
+    1829
+  ],
+  "sourceCrop": [
+    0,
+    430,
+    860,
+    969
+  ],
+  "registeredNative": [
+    860,
+    969
+  ],
+  "worldFrame": [
+    0,
+    3500,
+    400,
+    450
+  ],
+  "nativeContextWorldFrame": [
+    0,
+    3300,
+    400,
+    850
+  ],
+  "cropRoundingWorldError": {
+    "top": -0.1640240568618,
+    "bottom": 0.1640240568618
+  },
+  "nativeInspection": "Whole registered context viewed plus exact crop. Original earth-crack grain/rock scale match the actual old context much better than rejected v2. Central jog removed. Outer-edge whole-object ownership and soil/water-only narrow preparation transition remain required before final composed acceptance.",
+  "acceptance": "Root personally viewed complete860x1829 native and exact raw source-frame composite, accepted v3 for bounded preparation; NOT final browser visual pass.",
+  "selected": true,
+  "activation": {
+    "rootGO": "2026-12-04 root accepted v3 native and crop for final bounded preparation",
+    "registry": "game25D/earth-roads/art-revision-coasts.js",
+    "physicsOwnerUnchanged": [
+      0,
+      3500,
+      400,
+      450
+    ]
+  },
+  "runtimeChanged": true
+}

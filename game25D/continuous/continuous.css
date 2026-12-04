@@ -3,3 +3,5 @@
 .continuous-world .map-mark[data-destination="faculties_overview"]{display:none}
 
 .map-copy .continuous-region-name{font-size:90px;padding:20px 35px}
+.continuous-boarding-hint{position:absolute;display:flex;align-items:center;gap:5px;padding:6px 9px;border:1px solid #fff8d680;border-radius:10px;background:#111b1ed9;color:#fff8e7;font-size:13px;white-space:nowrap;pointer-events:none;transform-origin:50% 100%;z-index:6}.continuous-boarding-hint[hidden]{display:none}.continuous-boarding-hint svg{width:20px;height:20px}.map-mark[data-destination^="path_plaza_"]{font-size:9px!important;padding:3px!important;min-height:24px!important;max-width:60px!important}
+.continuous-boarding-hint:not(.overview-hint){transform-origin:0 0}

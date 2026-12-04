@@ -1,0 +1,53 @@
+{
+  "id": "fjord-sandsea-clean-quay-v2",
+  "dateUTC": "2026-12-04T17:49:26.681697+00:00",
+  "generator": "OpenAI image_gen.imagegen",
+  "source": {
+    "path": "/workspace/sutrazen-map/game25D/earth-roads/revisions/coasts/fjord-sandsea-clean-quay-v2.png",
+    "nativeSize": [
+      1397,
+      1126
+    ],
+    "bytes": 3096024,
+    "sha256": "3e61a927e724625112cd3e1dc543ae488cf7d691d6e6ea098f51759835461ae2"
+  },
+  "originalGeneratedPNG": "/workspace/generated_images/exec-4f5dd651-44f3-4ecb-a224-ad24851ec1a7.png",
+  "references": [
+    {
+      "path": "/workspace/sutrazen-map/game25D/earth-roads/revisions/coasts/fjord-sandsea-clean-quay-v1.png",
+      "nativeSize": [
+        1397,
+        1126
+      ],
+      "bytes": 3158752,
+      "sha256": "ff71c3ced740d24c7c8f3a610e4a3476c31885133f5177f58b3a59877df8d66e"
+    },
+    {
+      "path": "/workspace/sutrazen-map/game25D/earth-roads/revisions/coasts/sandsea-clear-earth-forecourt-v2.png",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "bytes": 3185987,
+      "sha256": "c53903af03bec02f3ac3e4fa47802e882990e2b264aaf3a818ce68ad108e658c"
+    }
+  ],
+  "promptFile": "/workspace/sutrazen-map/game25D/earth-roads/revisions/coasts/fjord-sandsea-clean-quay-v2.prompt.txt",
+  "promptSHA256": "ba0dbab945e3722a1ba49cf82446462c427c97d5d852f69b8b688d688bb99652",
+  "transparent_background": false,
+  "processing": "Exact generated native PNG copied byte-for-byte after explicit root UNFREEZE GO/GPU wave closed. No RGB/alpha editing, resizing, crop or upscale. Original v1 source preserved.",
+  "worldFrame": [
+    1720,
+    1830,
+    1450,
+    1170
+  ],
+  "nativeInspection": "Cleared complete stale old right forecourt low grass/pebbles/small orange rock protrusions. Whole bottom foreground long orange bank, left quay/pavilion/pines and native framing remain. Cleanup recedes some foreground left boundary to native x750..1000,y800..950; actual floor must follow visible newly clear dirt if root accepts.",
+  "acceptance": "Root personally viewed complete1397x1126 FS2 native and accepted whole clear field/foreground; final baked69 and actual normal screenshots still pending.",
+  "runtimeChanged": true,
+  "activation": {
+    "rootGO": "2026-12-04 explicit UNFREEZE after QA2portclosed/GPUFREE",
+    "registry": "game25D/earth-roads/art-revision-coasts.js",
+    "selected": true
+  }
+}

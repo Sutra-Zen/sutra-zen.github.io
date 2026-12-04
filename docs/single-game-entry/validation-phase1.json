@@ -1,0 +1,117 @@
+{
+  "schema": "sutrazen-single-game-entry-component-1",
+  "baseline": "2a19c58fa5b417c476b507f00b8f707d4da2510d",
+  "componentPhase": "single-entry-freeze-1",
+  "result": "pass",
+  "scope": "Entry, story presentation and active-game navigation only; final map/art/terrain and exact release are separate root validation.",
+  "archiveOriginalGameHTMLSHA256": "04a7a3613eeed6263c095bd7c09427996a9b7c7f64ca492f7525bf5f55171e91",
+  "ownedFilesSHA256": {
+    "game/index.html": "1f2d9fe5c9b1ae71c48a2f5557c2050c72464342b45c03c2a196b596933a5aa9",
+    "game2D/index.html": "04a7a3613eeed6263c095bd7c09427996a9b7c7f64ca492f7525bf5f55171e91",
+    "play/map-mode.js": "c07efd26ddcc44cc0879f6e8c8c6e2671c9736afe049136f5d69a5261524aed2",
+    "play/navigation.js": "446a3507665dad8b5700079416fbbf1e49d383b4f4a590c31c6c46d0cc7fc516",
+    "play/game-shell.js": "076b9bc6b3a51e4ca5c799545c98cf1a96ea21d6d866d5c4e47e69e5b1be4015",
+    "play/journey/index.html": "9d3c06670853ca3b3083784be54da6aa42bfef26e16a472591be4c6b62e7f88b",
+    "play/journey/entry.js": "121d1f8ad6d2674ec66d8c2b811224233824653c8cb2e60cb9d3c676e41547f5",
+    "play/journey/routing.js": "2fc9a06abe442274b2b20bd5fa882a9fd511f69643c5fc956cef3441f04c3111",
+    "play/journey/journey.js": "b73e1866b2b950a7194c5e43949857df402572e59736aa0b2aed70bea3bd61a3",
+    "play/journey/journey.css": "b344b7b3c8a5dd6adfdbd6dd180816dadc823ab855c8a15090862359a1085787",
+    "play/city/city.js": "7bea100ac266aef6796cc0c7ea35272bc0eac303187688e88389e0817a0735bd",
+    "play/city/index.html": "db5bad16d10f615bb0273a9d503ab8e1589d3def3f42823dbc5caab7bb372756",
+    "play/visual-v2/shelf.js": "7f5c562e2c9b11eaa777db842099c61949d813879dd1e1a0b1659ab10d74e80c",
+    "play/visual-v2/shelf.html": "aa5a231d3389be3c37ec1483508e6fdb301ec3c9c45211c33d4278a5c7677c61",
+    "play/collection/reader-bridge.js": "13424512b2434e9ceeade0dea23cb0a3fb44c646f8a02a1988525bfaae5854e0",
+    "game3D/journey.js": "fb6f8c53883f4822889ac22cfd5deef16aa8edfc15c983fb46ac607118f0ba12",
+    "play/worldmap-v4/worldmap.js": "3dee77c7af729bac962beddc9f17b61d0fbc26d51decd7900c8292bf1348a630",
+    "scripts/build-game-entry.py": "386c87518cfa657ceac352f2e71be33775878d2fac8605dee9da47b2a4b9c196",
+    "scripts/check-single-game-entry.mjs": "b2f768a94af1cdd48b1974714c6daca498918c775f90613ce167cc199d71999b"
+  },
+  "CPU": {
+    "path": "/workspace/artifacts/sutrazen-single-entry/cpu-final/report.json",
+    "sha256": "0e5ff52b7da36f7b42a9bbc03b001e4f757f0c9183758e1898e9bb133dc059ee",
+    "groups": 5,
+    "protectedOriginalFiles": 254,
+    "protectedOriginalBytes": 117044942
+  },
+  "browser": {
+    "path": "/workspace/artifacts/sutrazen-single-entry/browser-final/report.json",
+    "sha256": "91b4bd900c99fcb0384983c225626b9328e48efa054aa27a8ec47efac7665362",
+    "cases": 36,
+    "JavaScriptErrors": 0,
+    "HTTPFailures": 0,
+    "sourceStable": true,
+    "sourceScope": "All play/**/*.js, journey HTML/CSS, public/archived entry, shared journey helper, and14 original reader HTML; source maps in raw report.",
+    "mapsIntercepted": true,
+    "physicalSafari": false
+  },
+  "observedScreenshots": [
+    {
+      "path": "/workspace/artifacts/sutrazen-single-entry/browser-final/fresh-prologue.png",
+      "sha256": "e46e6d42a08e6e111322baba4cfbe8b4b0c0408b552846839ed06054e588e3f9"
+    },
+    {
+      "path": "/workspace/artifacts/sutrazen-single-entry/browser-final/fresh-train.png",
+      "sha256": "e021003c0c2d910ff656e6bcb5a87c21286f4e5da4146583a2331a35400bb5d5"
+    },
+    {
+      "path": "/workspace/artifacts/sutrazen-single-entry/browser-final/reward-four-truths.png",
+      "sha256": "15e9ca8d3ccb73ab559985e0f79b0bd046ed85014c8d6c94c1907f1cdcfa2f58"
+    },
+    {
+      "path": "/workspace/artifacts/sutrazen-single-entry/browser-final/reward-right-effort.png",
+      "sha256": "1129096d87f1098ed6f3dcb963b74cd39c4f1e209242453efc114067666fbc30"
+    },
+    {
+      "path": "/workspace/artifacts/sutrazen-single-entry/browser-final/masked-Mara.png",
+      "sha256": "39e8df7407b11665ea2499de69c79b164a1eca59c8b2100810d4ce338a63d24f"
+    },
+    {
+      "path": "/workspace/artifacts/sutrazen-single-entry/browser-final/pending-reload.png",
+      "sha256": "2469f48bc6eda3bb83680e00f9dcc92324570d476e747b70784e63325b6edaea"
+    },
+    {
+      "path": "/workspace/artifacts/sutrazen-single-entry/browser-final/ending-checkpoint.png",
+      "sha256": "82fa5c3f1fcd8279e2da8702cf3f8eb89f584e61baeeaf1ebcbdb979b8431777"
+    },
+    {
+      "path": "/workspace/artifacts/sutrazen-single-entry/browser-final/ending-verse.png",
+      "sha256": "2ea0d10e41e27bcfb59167b6b130192a5e3f6084ecb48de2db42cfcf11313346"
+    },
+    {
+      "path": "/workspace/artifacts/sutrazen-single-entry/browser-final/actual-reader-map-return.png",
+      "sha256": "817fdf1a102281e13dc4e5e9fad5f4f3855391f9b3f67328abb7101458ceb1d6"
+    },
+    {
+      "path": "/workspace/artifacts/sutrazen-single-entry/browser-final/actual-reader-completion-notice.png",
+      "sha256": "15e9ca8d3ccb73ab559985e0f79b0bd046ed85014c8d6c94c1907f1cdcfa2f58"
+    },
+    {
+      "path": "/workspace/artifacts/sutrazen-single-entry/browser-final/city-settings.png",
+      "sha256": "e88cd8b5fd7b3c7d22857aa5ac0b254c315c6216b53b6e5cb37323f22d9b750c"
+    },
+    {
+      "path": "/workspace/artifacts/sutrazen-single-entry/browser-final/shelf-settings.png",
+      "sha256": "ffec71af017f3e3bbafdbc1396f4cc05f13f3697529ff82f983a7c9e22c6a0ca"
+    }
+  ],
+  "visualScope": "Component author personally opened final fresh prologue/train, ending verse and portrait city settings; earlier v3 original-reader/Mara/reward/ending/portrait shelf originals also viewed. This is not independent full world or all screenshots acceptance.",
+  "failedHarnessHistory": [
+    {
+      "path": "/workspace/artifacts/sutrazen-single-entry/browser/report.json",
+      "sha256": "b1345b85da11a0a6311a8e15665a4f86ee0f3232f4c53fc3e79149297c9b6ce4",
+      "reason": "Playwright wait_for_function positional argument typo after fresh opening passed"
+    },
+    {
+      "path": "/workspace/artifacts/sutrazen-single-entry/browser-v2/report.json",
+      "sha256": "6af2b4d4d3a5651898091209a5921b3306e4cbf37ac74077f27d67d11fff52b4",
+      "reason": "Invalid final all-complete fixture activeBook:null, plus fixture wrongly expectedordinarymodule-notice forfinalMaraoutro"
+    }
+  ],
+  "limitations": [
+    "Final map WebGL/terrain movement, archive GUI smoke and full browser/path integration are rootQA scope.",
+    "Screenshot creation waits TRAIN and ending art loaded, visible HTML images decoded andtwo real frames infinal run.",
+    "Original public readers and guides preserve public practice-map navigation whennot openedasgame collection.",
+    "No service worker or offline precache exists; manifest installation alone doesnot predownloadworldassets.",
+    "App import query changes afterthisfreeze require root dependency rebinding or rerun; this component proof isnot final exact-release proof."
+  ]
+}

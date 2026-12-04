@@ -1,0 +1,35 @@
+{
+  "id": "sandsea-clear-earth-forecourt-v2",
+  "dateUTC": "2026-12-04T15:38:30.010484+00:00",
+  "generator": "OpenAI image_gen.imagegen",
+  "source": {
+    "path": "/workspace/sutrazen-map/game25D/earth-roads/revisions/coasts/sandsea-clear-earth-forecourt-v2.png",
+    "nativeSize": [
+      1672,
+      941
+    ],
+    "bytes": 3185987,
+    "sha256": "c53903af03bec02f3ac3e4fa47802e882990e2b264aaf3a818ce68ad108e658c"
+  },
+  "originalGeneratedPNG": "/workspace/generated_images/exec-5a073a61-7a65-4694-ac10-cfcec192eab9.png",
+  "reference": {
+    "path": "/workspace/sutrazen-map/game25D/earth-roads/revisions/coasts/sandsea-clear-earth-forecourt-v1.png",
+    "nativeSize": [
+      1672,
+      941
+    ],
+    "bytes": 3244219,
+    "sha256": "08ab6d20b4c04279909f89b703f8e6e7427698c943596e7d7abc588344317829"
+  },
+  "promptFile": "/workspace/sutrazen-map/game25D/earth-roads/revisions/coasts/sandsea-clear-earth-forecourt-v2.prompt.txt",
+  "promptSHA256": "a3b08761020b90cc7cc574163e5c3f05315cc4db74fb71756ddbf98bac81ac62",
+  "transparent_background": false,
+  "processing": "Exact generated native PNG copied byte-for-byte. No RGB/alpha editing, resizing, crop, or upscale. Original v1 remains intact.",
+  "nativeInspection": "Removed remaining isolatedgrass/weedtuftsandloosepebbles fromleftmirrorforecourtinsideactualnewwalkableroad; wholeforegroundrockbanks,oasis,palms,seats,water andotherlandscaperemaincomplete.",
+  "runtimeChanged": false,
+  "activation": {
+    "rootGO": "2026-12-04 after DEV2 browser closed",
+    "registry": "game25D/earth-roads/art-revision-coasts.js",
+    "runtimeChanged": true
+  }
+}

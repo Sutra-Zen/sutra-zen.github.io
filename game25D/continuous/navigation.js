@@ -1,33 +1,38 @@
 /** Time-weighted physical walking/sailing through the continuous painting.
  * The same live terrain solver checks manual movement, graph edges and steps.
- * Per-plan caches never retain an eligibility snapshot after a chapter changes.
- * Costs integrate actual local pace at .15-world-unit midpoint intervals.
+ * Lazy graph validation checks the shortest candidate rather than every
+ * outgoing edge. Cached checks are invalidated when chapter gates close.
  */
+import {CONTINUOUS_TRAVEL_SPEED} from './painted-roads.js?v=single-painted-world-1';
 export function createContinuousNavigation(terrain, options = {}) {
   if (!terrain?.routes || typeof terrain.isWalkable !== 'function' ||
       typeof terrain.solveMotion !== 'function' || typeof terrain.heightAt !== 'function') {
     throw new TypeError('Continuous navigation requires the live walking terrain.');
   }
   const radius = options.radius ?? terrain.geography?.footRadius ?? .2;
-  const speed = options.speed ?? terrain.geography?.speed ?? 5.6;
-  // A conservative upper bound keeps the time heuristic admissible. Authored
-  // regions use 5.6 on land and 16.8 on the peninsula/open sea.
-  const maximumSpeed = Math.max(16.8, options.maximumSpeed ?? 16.8, speed);
+  const speed = options.speed ?? terrain.geography?.speed ?? CONTINUOUS_TRAVEL_SPEED;
+  // Every continuous-world region now has one pace, including boats. The
+  // heuristic and actual movement use this same value rather than a stale
+  // fast-peninsula bound that encourages an unnecessary roundabout journey.
+  const maximumSpeed = Math.max(CONTINUOUS_TRAVEL_SPEED, options.maximumSpeed ?? CONTINUOUS_TRAVEL_SPEED, speed);
   const costSpacing = options.costSpacing ?? .15;
   const paceAt = p => {
     const value = terrain.speedAt?.(p) ?? speed;
     return Number.isFinite(value) && value > 0 ? value : speed;
   };
+  const uniformPace=Number.isFinite(terrain.geography?.uniformTravelSpeed)?terrain.geography.uniformTravelSpeed:null;
   const mergeDistance = options.mergeDistance ?? .2;
+  const junctionDistance = options.junctionDistance ?? 1;
   const arrivalRadius = options.arrivalRadius ?? .08;
   const waypointSpacing = options.waypointSpacing ?? .6;
   const joinLimit = options.joinLimit ?? 36;
   const maxJoinDistance = options.maxJoinDistance ?? 12;
-  for (const [name, value] of Object.entries({radius, speed, mergeDistance, arrivalRadius, waypointSpacing, maxJoinDistance, maximumSpeed, costSpacing})) {
+  for (const [name, value] of Object.entries({radius, speed, mergeDistance,junctionDistance, arrivalRadius, waypointSpacing, maxJoinDistance, maximumSpeed, costSpacing})) {
     if (!Number.isFinite(value) || value <= 0) throw new RangeError(name + ' must be positive.');
   }
   if (!Number.isInteger(joinLimit) || joinLimit < 1) throw new RangeError('joinLimit must be a positive integer.');
   const EPS = 1e-6, reachTolerance = .012;
+  const sharedChecks=new Map();let eligibilityState=null;
   const finitePoint = p => Number.isFinite(p?.x) && Number.isFinite(p?.z);
   const distance = (a, b) => Math.hypot(a.x - b.x, a.z - b.z);
   const key = p => p.x.toFixed(6) + ':' + p.z.toFixed(6);
@@ -53,10 +58,12 @@ export function createContinuousNavigation(terrain, options = {}) {
       baseEdges.push({a, b, routeId:route.id});
     }
   }
+  const transportEdges=new Map();
+  for(const link of terrain.transportLinks||[]){const a=node(link.from),b=node(link.to);baseEdges.push({a,b,routeId:link.id,transition:link});transportEdges.set(key(link.from)+'>'+key(link.to),link);}
   // Nearby shared junctions are connected, rather than moving a narrow route's
   // centreline to another point. Their short connector is checked at plan time.
   for (let a = 0; a < nodes.length; a++) for (let b = a + 1; b < nodes.length; b++) {
-    if (distance(nodes[a], nodes[b]) <= mergeDistance) baseEdges.push({a, b, routeId:null});
+    if (distance(nodes[a], nodes[b]) <= Math.max(mergeDistance,junctionDistance)) baseEdges.push({a, b, routeId:null});
   }
   function projection(p, segment) {
     const a = nodes[segment.a], b = nodes[segment.b], dx = b.x-a.x, dz = b.z-a.z;
@@ -70,10 +77,16 @@ export function createContinuousNavigation(terrain, options = {}) {
     return result.filter(q => q.distance <= maxJoinDistance && q.distance <= nearest+6).slice(0,joinLimit);
   }
   function plan(start, target) {
+    const signature=terrain.navigationSignature?.()??'static';
+    if(signature!==eligibilityState){
+      let closes=true;try{const before=eligibilityState===null?{}:JSON.parse(eligibilityState),after=JSON.parse(signature);closes=Object.keys(before).some(id=>before[id]&&!after[id]);}catch{}
+      if(closes)sharedChecks.clear();else for(const[k,v]of sharedChecks)if(!v)sharedChecks.delete(k);
+      eligibilityState=signature;
+    }
     const origin = onFloor(start), destination = onFloor(target);
     if (!walkable(origin) || !walkable(destination)) return null;
     const checks = new Map(), pointChecks = new Map(), timeChecks = new Map();
-    let checkedEdges = 0;
+    let checkedEdges = 0,sharedClearanceCacheHits=0;
     function clearPoint(p) {
       const k=key(p);
       if (!pointChecks.has(k)) pointChecks.set(k,walkable(p));
@@ -83,12 +96,19 @@ export function createContinuousNavigation(terrain, options = {}) {
       if (distance(a,b) < EPS) return walkable(a);
       const k = key(a)+'>'+key(b);
       if (!checks.has(k)) {
+        if(sharedChecks.has(k)){sharedClearanceCacheHits++;checks.set(k,sharedChecks.get(k));return checks.get(k);}
         checkedEdges++;
-        if (!clearPoint(a)||!clearPoint(b)) checks.set(k,false);
-        else {
-          const q = terrain.solveMotion(a,{x:b.x-a.x,z:b.z-a.z},{radius});
-          checks.set(k, Boolean(!q.invalidStart && !q.blocked && q.walkable !== false && distance(q,b) <= reachTolerance));
-        }
+        const transport=transportEdges.get(k);
+        if(transport){const valid=Boolean(terrain.validTransportLink?.(transport));checks.set(k,valid);sharedChecks.set(k,valid);return valid;}
+        const length=distance(a,b),boatYaw=Math.atan2(b.x-a.x,b.z-a.z);
+        // These samples can only reject a chord. A passing chord still goes
+        // through the same fine-step motor as manual movement below.
+        let rejected=!clearPoint(a)||!clearPoint(b);
+        const count=Math.max(1,Math.ceil(length/.7));
+        for(let i=0;!rejected&&i<=count;i++)rejected=!terrain.isWalkable(a.x+(b.x-a.x)*i/count,a.z+(b.z-a.z)*i/count,radius,{boatYaw});
+        if(rejected)checks.set(k,false);
+        else{const q=terrain.solveMotion(a,{x:b.x-a.x,z:b.z-a.z},{radius,boatYaw});checks.set(k,Boolean(!q.invalidStart&&!q.blocked&&q.walkable!==false&&distance(q,b)<=reachTolerance));}
+        if(sharedChecks.size>15000)sharedChecks.clear();sharedChecks.set(k,checks.get(k));
       }
       return checks.get(k);
     }
@@ -96,6 +116,7 @@ export function createContinuousNavigation(terrain, options = {}) {
       const k=key(a)+'>'+key(b);
       if(!timeChecks.has(k)){
         const length=distance(a,b),count=Math.max(1,Math.ceil(length/costSpacing));
+        if(uniformPace){timeChecks.set(k,length/uniformPace);return length/uniformPace;}
         let seconds=0;
         for(let i=0;i<count;i++){
           const t=(i+.5)/count,p={x:a.x+(b.x-a.x)*t,z:a.z+(b.z-a.z)*t};
@@ -106,11 +127,17 @@ export function createContinuousNavigation(terrain, options = {}) {
       return timeChecks.get(k);
     }
     function result(points, routesUsed, joinDistances, method) {
+      // The route graph supplies connectivity, not compulsory zigzags. With
+      // one speed, a physically clear chord always takes no longer than its
+      // intermediate guide bends. In particular sea arrivals do not sail west
+      // to a distant dock guide before returning east to the visible harbor.
+      if(uniformPace&&points.length>1){const simplified=[];let from=origin,i=0;while(i<points.length){if(points[i].transportTransition){simplified.push(points[i]);from=points[i++];continue;}const barrier=points.findIndex((p,j)=>j>i&&p.transportTransition);let far=barrier<0?points.length-1:barrier-1;while(far>i&&!clear(from,points[far]))far--;simplified.push(points[far]);from=points[far];i=far+1;}points=simplified;}
       const waypoints = [];
       let previous = origin;
       for (const point of points) {
         const length = distance(previous,point);
         if (length < EPS) continue;
+        if(point.transportTransition){waypoints.push({...onFloor(point),transportTransition:point.transportTransition});previous=point;continue;}
         const from = previous, count = Math.max(1, Math.ceil(length/waypointSpacing));
         for (let i = 1; i <= count; i++) {
           const p = onFloor({x:from.x+(point.x-from.x)*i/count,z:from.z+(point.z-from.z)*i/count});
@@ -123,24 +150,25 @@ export function createContinuousNavigation(terrain, options = {}) {
       for (const p of waypoints) { length += distance(cursor,p); seconds += elapsed(cursor,p); cursor = p; }
       return {waypoints, distance:length, seconds, costSpacing, start:{...origin}, target:{...destination},
         arrived:length <= arrivalRadius, routesUsed:[...new Set(routesUsed.filter(Boolean))],
-        joinDistances, checkedEdges, method, radius, arrivalRadius};
+        joinDistances, checkedEdges,sharedClearanceCacheHits,sharedEdgeCacheSize:sharedChecks.size, method, radius, arrivalRadius};
     }
-    // A direct dry route may take longer than a detour on the fast peninsula.
-    // Keep it as a candidate edge, then compare against the complete graph.
+    // At the shared world pace, a clear straight line is already optimal.
     const directClear=clear(origin,destination);
     const directResult=()=>directClear?result([destination],[],{start:0,target:0},'direct-physical-time'):null;
+    if(directClear&&uniformPace)return directResult();
 
     const vertices = nodes.map(p => ({...p})), adjacency = vertices.map(() => new Map());
     function vertex(p) { const id=vertices.length; vertices.push({x:p.x,z:p.z}); adjacency.push(new Map()); return id; }
-    function edge(a,b,routeId=null,known=false) {
+    function edge(a,b,routeId=null,known=false,transition=null) {
       if (a===b) return;
       const weight=elapsed(vertices[a],vertices[b]);
       for (const [from,to] of [[a,b],[b,a]]) {
+        if(transition&&from!==a)continue;
         const old=adjacency[from].get(to);
-        if (!old || weight<old.weight) adjacency[from].set(to,{weight,routeId,known});
+        if (!old || weight<old.weight) adjacency[from].set(to,{weight,routeId,known,transition});
       }
     }
-    for (const e of baseEdges) edge(e.a,e.b,e.routeId);
+    for (const e of baseEdges) edge(e.a,e.b,e.routeId,false,e.transition);
     const splits = new Map();
     function split(q) {
       const id=vertex(q), s=q.segment;
@@ -180,15 +208,15 @@ export function createContinuousNavigation(terrain, options = {}) {
       }
       return null;
     }
-    function attach(id,p,isTarget) {
+    function attach(id,p,isTarget,withLocalFallback=false) {
       const choices=candidates(p).filter(q=>walkable(onFloor(q)));
       if (!choices.length) return null;
       let attached=0, nearest=Infinity;
-      for (const q of choices) {
-        if (!(isTarget?clear(q,p):clear(p,q))) continue;
+      for (const q of withLocalFallback?[]:choices) {
         const qid=split(q);
-        // A known edge is only marked in its checked direction below.
-        adjacency[isTarget?qid:id].set(isTarget?id:qid,{weight:elapsed(p,q),routeId:null,known:true});
+        // Attachments are optimistic too. A blocked shoulder is discarded
+        // only if the best candidate actually needs to cross it.
+        adjacency[isTarget?qid:id].set(isTarget?id:qid,{weight:elapsed(p,q),routeId:null,known:false});
         attached++;nearest=Math.min(nearest,distance(p,q));
       }
       if (attached) return nearest;
@@ -206,9 +234,9 @@ export function createContinuousNavigation(terrain, options = {}) {
       points.sort((a,b)=>a.t-b.t);
       for (let i=1;i<points.length;i++) edge(points[i-1].id,points[i].id,segment.routeId);
     }
-    const costs=new Float64Array(vertices.length).fill(Infinity), previous=new Int32Array(vertices.length).fill(-1), used=new Uint8Array(vertices.length);
-    costs[source]=0;
-    for (let iteration=0;iteration<vertices.length;iteration++) {
+    function shortestCandidate(){
+     const costs=new Float64Array(vertices.length).fill(Infinity),previous=new Int32Array(vertices.length).fill(-1),used=new Uint8Array(vertices.length);costs[source]=0;
+     for(let iteration=0;iteration<vertices.length;iteration++){
       let current=-1, priority=Infinity;
       // Distance divided by the fastest allowed pace is a consistent lower
       // bound in seconds, even when the longer route uses fast sea/road legs.
@@ -216,22 +244,39 @@ export function createContinuousNavigation(terrain, options = {}) {
         const candidate=costs[i]+distance(vertices[i],destination)/maximumSpeed;
         if (!used[i]&&candidate<priority) {current=i;priority=candidate;}
       }
-      if (current<0) return null;
+      if(current<0)return null;
       if (current===goal) break;
       used[current]=1;
       const cost=costs[current];
       for (const [next,e] of adjacency[current]) {
         if (used[next] || cost+e.weight>=costs[next]) continue;
-        if (!e.known && !clear(vertices[current],vertices[next])) continue;
         costs[next]=cost+e.weight;previous[next]=current;
       }
+     }
+     if(!Number.isFinite(costs[goal]))return null;
+     const trace=[goal];while(trace.at(-1)!==source){const last=previous[trace.at(-1)];if(last<0)return null;trace.push(last);}return trace.reverse();
     }
-    if (!Number.isFinite(costs[goal])) return null;
-    const trace=[goal];
-    while (trace[trace.length-1]!==source) { const last=previous[trace[trace.length-1]];if(last<0)return null;trace.push(last); }
-    trace.reverse();
+    let trace=null,localFallbackAttempted=false;
+    // Every failed iteration deletes a directed edge. This is bounded by the
+    // finite graph, and no unvalidated edge can escape into the final route.
+    const edgeLimit=adjacency.reduce((sum,map)=>sum+map.size,0)+2;
+    for(let attempt=0;attempt<edgeLimit;attempt++){
+     trace=shortestCandidate();
+     if(!trace){
+      if(localFallbackAttempted)break;localFallbackAttempted=true;
+      const needsStart=adjacency[source].size===0,needsTarget=!adjacency.some(map=>map.has(goal));
+      if(!needsStart&&!needsTarget)break;
+      if(needsStart&&attach(source,origin,false,true)===null||needsTarget&&attach(goal,destination,true,true)===null)break;
+      for(const[segment,points]of splits){points.sort((a,b)=>a.t-b.t);for(let i=1;i<points.length;i++)edge(points[i-1].id,points[i].id,segment.routeId);}
+      continue;
+     }
+     let failed=false;
+     for(let i=1;i<trace.length;i++){const a=trace[i-1],b=trace[i],e=adjacency[a].get(b);if(e.known)continue;if(!clear(vertices[a],vertices[b])){adjacency[a].delete(b);failed=true;break;}e.known=true;}
+     if(!failed)break;trace=null;
+    }
+    if(!trace)return directResult();
     const usedRoutes=trace.slice(1).map((id,i)=>adjacency[trace[i]].get(id)?.routeId);
-    return result(trace.slice(1).map(id=>vertices[id]),usedRoutes,{start:startJoin,target:targetJoin},'authored-time-weighted-route-graph');
+    return result(trace.slice(1).map((id,i)=>({...vertices[id],...(adjacency[trace[i]].get(id)?.transition?{transportTransition:adjacency[trace[i]].get(id).transition}:{})})),usedRoutes,{start:startJoin,target:targetJoin},'authored-time-weighted-route-graph');
   }
   function step(position,target,dt, settings={}) {
     if (!finitePoint(position)||!finitePoint(target)) throw new TypeError('Walking points must be finite.');
@@ -239,13 +284,14 @@ export function createContinuousNavigation(terrain, options = {}) {
     const current=onFloor(position), destination=onFloor(target), pace=settings.speed??paceAt(current??position), reach=settings.arrivalRadius??arrivalRadius;
     if (!Number.isFinite(pace)||pace<=0||!Number.isFinite(reach)||reach<0) throw new RangeError('Walking speed/reach is invalid.');
     const remaining=distance(position,target);
+    if(dt>0&&target.transportTransition){const link=target.transportTransition,transition=terrain.transportTransition?.(position,target,{mode:link.modeFrom,transitionId:link.id});if(transition)return{position:{...transition.to},distance:distance(position,transition.to),remainingDistance:0,arrived:true,blocked:false,reason:null,proposedYaw:transition.yaw,transportTransition:transition};}
     if (!walkable(current)||!walkable(destination)) return {position:current??{...position},distance:0,remainingDistance:remaining,arrived:false,blocked:true,reason:'unwalkable'};
     if (remaining<=reach || dt===0) return {position:current,distance:0,remainingDistance:remaining,arrived:remaining<=reach,blocked:false,reason:null};
-    const amount=Math.min(remaining,pace*Math.min(.05,dt)), q=terrain.solveMotion(current,{x:(target.x-current.x)/remaining*amount,z:(target.z-current.z)/remaining*amount},{radius});
+    const proposedYaw=settings.boatYaw??Math.atan2(target.x-current.x,target.z-current.z),amount=Math.min(remaining,pace*Math.min(.05,dt)), q=terrain.solveMotion(current,{x:(target.x-current.x)/remaining*amount,z:(target.z-current.z)/remaining*amount},{radius,boatYaw:proposedYaw,fromYaw:settings.fromYaw});
     const next=onFloor(q)??current;
     if (!walkable(next)) return {position:current,distance:0,remainingDistance:remaining,arrived:false,blocked:true,reason:'unwalkable'};
     const moved=distance(current,next), left=distance(next,target), arrived=left<=reach;
-    return {position:next,distance:moved,remainingDistance:left,arrived,blocked:Boolean(q.blocked&&!arrived),reason:q.blockedReason??null};
+    return {position:next,distance:moved,remainingDistance:left,arrived,blocked:Boolean(q.blocked&&!arrived),reason:q.blockedReason??null,proposedYaw,...(Number.isFinite(q.heldBoatYaw)?{heldBoatYaw:q.heldBoatYaw}:{})};
   }
   return {plan,step};
 }

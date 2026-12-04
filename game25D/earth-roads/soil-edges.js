@@ -28,6 +28,18 @@ export function featherLeftRoadSoilAfterWater(ctx,width,height,spec,options={edg
  const margin=options.marginLogical,[minWorldY,maxWorldY]=options.worldY;
  if(!(margin>0&&Number.isFinite(margin)&&Number.isFinite(minWorldY)&&Number.isFinite(maxWorldY)&&minWorldY<=maxWorldY))throw new TypeError('Invalid reviewed soil-edge bounds.');
  const image=ctx.getImageData(0,0,width,height),pixels=image.data,before=new Uint8ClampedArray(pixels),kind=new Uint8Array(width*height),queue=new Uint32Array(width*height),sx=spec.width/width,sy=spec.height/height;let head=0,tail=0;
+ // This explicit reviewed strip is entirely bare earth, including orange
+ // brush shadows. Hue thresholds cut those shadows into an opaque L-shaped
+ // frame; a continuous material weight avoids that threshold discontinuity.
+ if(options.wholeBareRoad){
+  const smooth=t=>{t=Math.max(0,Math.min(1,t));return t*t*(3-2*t);},rim=options.verticalFeatherLogical||24;let changed=0;
+  for(let y=0;y<height;y++){
+   const wy=spec.top+y*sy;if(wy<minWorldY||wy>maxWorldY)continue;
+   const vertical=smooth((wy-minWorldY)/rim)*smooth((maxWorldY-wy)/rim);
+   for(let x=0;x<width&&x*sx<margin;x++){const k=(y*width+x)*4+3,value=Math.round(pixels[k]*(1-(1-smooth(x*sx/margin))*vertical));if(value!==pixels[k])changed++;pixels[k]=value;}
+  }
+  ctx.putImageData(image,0,0);return{kind:'reviewed bare-road continuous alpha independent of soil hue',edge:'left',marginLogical:margin,worldY:options.worldY,alphaPixelsChanged:changed,rgbBytesChanged:0};
+ }
  for(let y=0;y<height;y++){
   const worldY=spec.top+y*sy;if(worldY<minWorldY||worldY>maxWorldY)continue;
   for(let x=0;x<width&&x*sx<margin;x++){
