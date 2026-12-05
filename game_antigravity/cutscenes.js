@@ -1,5 +1,5 @@
-// Prologue and Train Opening cutscenes with high-contrast dark gradient scrim
-// and explicit "略過並前往山海" action. Reuses canonical original text & artwork.
+// Prologue (阿含歷史跑馬燈) and Train Opening (電車跑馬燈) cutscenes with
+// high-contrast vertical dark gradient scrim. Reuses canonical original text & artwork.
 import { PROLOGUE_PARAGRAPHS, PROLOGUE_TIMING } from '../play/prologue/data.js?v=joy-walk-game-1';
 import { TRAIN_ART, TRAIN_SCENE_IDS, TRAIN_TIMING, TRAIN_UI } from '../play/opening/data.js?v=joy-walk-game-1';
 import { STORY_SCENES } from '../play/story/data.js?v=joy-walk-game-1';
@@ -11,6 +11,11 @@ const clamp = (n, min, max) => Math.max(min, Math.min(max, n));
 
 export function createCutsceneController({ host, onEnterWorld } = {}) {
   const reduced = window.matchMedia?.('(prefers-reduced-motion: reduce)');
+  if (TRAIN_ART?.ready && TRAIN_ART.url) {
+    const warmTrain = new Image();
+    warmTrain.decoding = 'async';
+    warmTrain.src = TRAIN_ART.url;
+  }
   let overlay = null;
   let animation = null;
   let listeners = [];
@@ -52,12 +57,6 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
     }
   }
 
-  function skipToWorld({ markSeen = true } = {}) {
-    if (markSeen) markTrainSeen();
-    clearOverlay();
-    onEnterWorld?.({ skipped: true });
-  }
-
   function playCrawl({
     kind,
     label,
@@ -65,8 +64,12 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
     artAlt,
     paragraphs,
     timing,
-    secondaryText,
-    onSecondary,
+    primaryText,
+    primaryAttr = 'data-ag-cutscene-primary',
+    onPrimary,
+    secondaryText = null,
+    secondaryAttr = 'data-ag-cutscene-secondary',
+    onSecondary = null,
     onEnded,
   }) {
     clearOverlay();
@@ -107,18 +110,19 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
     const footer = document.createElement('div');
     footer.className = 'ag-cutscene__footer';
 
-    const skipBtn = document.createElement('button');
-    skipBtn.type = 'button';
-    skipBtn.className = 'ag-cutscene__skip';
-    skipBtn.dataset.agSkipWorld = '';
-    skipBtn.textContent = '略過並前往山海';
-    footer.append(skipBtn);
+    const primaryBtn = document.createElement('button');
+    primaryBtn.type = 'button';
+    primaryBtn.className = 'ag-cutscene__skip';
+    primaryBtn.setAttribute(primaryAttr, '');
+    primaryBtn.textContent = primaryText;
+    footer.append(primaryBtn);
 
     let secondaryBtn = null;
     if (secondaryText && onSecondary) {
       secondaryBtn = document.createElement('button');
       secondaryBtn.type = 'button';
       secondaryBtn.className = 'ag-cutscene__secondary';
+      secondaryBtn.setAttribute(secondaryAttr, '');
       secondaryBtn.textContent = secondaryText;
       footer.append(secondaryBtn);
     }
@@ -157,10 +161,10 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
       }
     }
 
-    listen(skipBtn, 'click', e => {
+    listen(primaryBtn, 'click', e => {
       e.preventDefault();
       e.stopPropagation();
-      skipToWorld({ markSeen: true });
+      onPrimary?.();
     });
 
     if (secondaryBtn) {
@@ -175,7 +179,7 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
       if (e.key === 'Escape') {
         e.preventDefault();
         e.stopPropagation();
-        skipToWorld({ markSeen: true });
+        onPrimary?.();
       }
     });
 
@@ -193,11 +197,17 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
     }
 
     if (!staticMode) scheduleLayout();
-    skipBtn.focus({ preventScroll: true });
+    primaryBtn.focus({ preventScroll: true });
   }
 
-  function startTrain({ replay = false } = {}) {
+  function startTrain({ replay = false, onComplete } = {}) {
     const paragraphs = TRAIN_SCENE_IDS.map(id => STORY_SCENES[id]?.text || '').filter(Boolean);
+    const finish = skipped => {
+      if (!replay) markTrainSeen();
+      clearOverlay();
+      if (onComplete) onComplete({ skipped, replay });
+      else onEnterWorld?.({ skipped, replay });
+    };
     playCrawl({
       kind: 'train',
       label: TRAIN_UI.label,
@@ -205,31 +215,42 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
       artAlt: TRAIN_UI.imageAlt,
       paragraphs,
       timing: TRAIN_TIMING,
-      onEnded: () => {
-        if (!replay) markTrainSeen();
-        clearOverlay();
-        onEnterWorld?.({ skipped: false, replay });
-      },
+      primaryText: '略過並前往地圖',
+      primaryAttr: 'data-ag-skip-world',
+      onPrimary: () => finish(true),
+      onEnded: () => finish(false),
     });
   }
 
-  function startPrologue({ chainTrain = true, replay = false } = {}) {
+  function startPrologue({ onComplete, chainTrain = false, replay = false } = {}) {
+    const finishToNext = () => {
+      clearOverlay();
+      if (chainTrain) {
+        startTrain({ replay, onComplete });
+      } else {
+        onComplete?.({ skipped: false, replay });
+      }
+    };
+    const skipStraightToMap = () => {
+      if (!replay) markTrainSeen();
+      clearOverlay();
+      onEnterWorld?.({ skipped: true, replay });
+    };
+
     playCrawl({
       kind: 'prologue',
-      label: '故事序章',
+      label: '阿含歷史序章',
       artUrl: TITLE_CAT_ART,
       artAlt: '小貓仰望群星與古老經卷的溫潤繪本插畫',
       paragraphs: PROLOGUE_PARAGRAPHS,
       timing: PROLOGUE_TIMING,
-      secondaryText: chainTrain ? '前往電車過場 →' : null,
-      onSecondary: chainTrain ? () => startTrain({ replay }) : null,
-      onEnded: () => {
-        if (chainTrain) startTrain({ replay });
-        else {
-          clearOverlay();
-          onEnterWorld?.({ skipped: false, replay });
-        }
-      },
+      primaryText: chainTrain ? '前往電車過場 →' : '進入標題頁',
+      primaryAttr: 'data-ag-enter-title',
+      onPrimary: finishToNext,
+      secondaryText: '略過並前往地圖',
+      secondaryAttr: 'data-ag-skip-world',
+      onSecondary: skipStraightToMap,
+      onEnded: finishToNext,
     });
   }
 

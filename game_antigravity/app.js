@@ -36,7 +36,7 @@ let inWorld = false;
 let pendingCompletionId = completedParam || null;
 let musicInstance = null;
 
-function isFreshJourney() {
+function isFirstTrainNeeded() {
   const saved = store.get();
   const hasProgress = saved.completed.length > 0 || Object.keys(saved.positions || {}).length > 0;
   const trainDone = TRAIN_SCENE_IDS.every(id => storyStore.hasSeen(id));
@@ -48,7 +48,7 @@ function refreshTitleCopy() {
   const hasProgress = saved.completed.length > 0 || Object.keys(saved.positions || {}).length > 0;
   const trainDone = TRAIN_SCENE_IDS.every(id => storyStore.hasSeen(id));
   if (titleStartBtn) {
-    titleStartBtn.textContent = hasProgress || trainDone ? '繼續山海旅程' : '踏上解憂旅程';
+    titleStartBtn.textContent = hasProgress || trainDone ? '繼續旅程' : '踏上解憂旅程';
   }
   if (titleReplayBtn) {
     titleReplayBtn.hidden = !(hasProgress || trainDone);
@@ -59,7 +59,7 @@ function refreshTitleCopy() {
         ? `已點亮 ${saved.completed.length} / 14 本佛法繪本`
         : trainDone
           ? '小貓已在智慧王都等候探索'
-          : '14 本阿含繪本・2.5D 繪本山海';
+          : '14 本阿含繪本・繪本世界';
   }
 }
 
@@ -92,12 +92,12 @@ const storyOverlay = createStoryOverlay({
 
 const world = createWorldController({
   onLoadProgress: (loaded, total) => {
-    if (preloadLabel) preloadLabel.textContent = `正在背景預載 2.5D 山海（${loaded} / ${total}）…`;
+    if (preloadLabel) preloadLabel.textContent = `正在背景預載繪本世界（${loaded} / ${total}）…`;
   },
   onReady: () => {
     titleScreen?.classList.add('is-world-preloaded');
     if (preloadPill) preloadPill.dataset.state = 'ready';
-    if (preloadLabel) preloadLabel.textContent = '2.5D 繪本山海已就緒 ✦';
+    if (preloadLabel) preloadLabel.textContent = '繪本世界已就緒 ✦';
     if (inWorld) {
       revealWorldAfterReady();
     }
@@ -157,6 +157,7 @@ function enterLiveWorld({ updateHash = true } = {}) {
   if (updateHash) {
     const url = new URL(location.href);
     url.searchParams.delete('screen');
+    url.searchParams.delete('source');
     url.hash = 'map';
     history.replaceState(null, '', url.href);
   }
@@ -185,17 +186,35 @@ function showTitleScreen() {
   titleStartBtn?.focus({ preventScroll: true });
 }
 
-// Title actions
+function startOpeningPrologue() {
+  inWorld = false;
+  storyOverlay.closeAll();
+  world.setInteractive(false);
+  refreshTitleCopy();
+  titleScreen.hidden = true;
+  hudRoot.hidden = true;
+  document.body.dataset.agScreen = 'prologue';
+  cutscenes.startPrologue({
+    chainTrain: false,
+    replay: false,
+    onComplete: () => showTitleScreen(),
+  });
+}
+
+// Title actions: Train crawl plays ONLY on first-time journey; subsequent visits enter map directly.
 titleStartBtn?.addEventListener('click', () => {
   audioFx.unlock();
   audioFx.playLandmarkUnlocked();
   try {
     musicInstance = initializeGameMusic({ scene: 'explore', settingsHost: settingsDialog });
   } catch {}
-  if (isFreshJourney()) {
+  if (isFirstTrainNeeded()) {
     titleScreen.hidden = true;
     document.body.dataset.agScreen = 'cutscene';
-    cutscenes.startPrologue({ chainTrain: true, replay: false });
+    cutscenes.startTrain({
+      replay: false,
+      onComplete: () => enterLiveWorld(),
+    });
   } else {
     enterLiveWorld();
   }
@@ -206,7 +225,11 @@ titleReplayBtn?.addEventListener('click', () => {
   audioFx.playSoftUi();
   titleScreen.hidden = true;
   document.body.dataset.agScreen = 'cutscene';
-  cutscenes.startPrologue({ chainTrain: true, replay: true });
+  cutscenes.startPrologue({
+    chainTrain: true,
+    replay: true,
+    onComplete: () => enterLiveWorld(),
+  });
 });
 
 // HUD buttons
@@ -268,7 +291,7 @@ $('#ag-settings-replay')?.addEventListener('click', () => {
   inWorld = false;
   world.setInteractive(false);
   document.body.dataset.agScreen = 'cutscene';
-  cutscenes.startPrologue({ chainTrain: true, replay: true });
+  cutscenes.startPrologue({ chainTrain: true, replay: true, onComplete: () => enterLiveWorld() });
 });
 
 $('#ag-settings-title')?.addEventListener('click', () => {
@@ -329,18 +352,23 @@ window.addEventListener('pageshow', event => {
   if (event.persisted) location.reload();
 });
 
-// Initial screen boot
+// Initial screen boot:
+// - Returning from reader/city/shelf (#map or ?completed=) enters map directly.
+// - Explicit ?screen=title shows Title Screen directly.
+// - Every normal launch (including PWA Home Screen) always plays 阿含歷史跑馬燈 first!
 refreshTitleCopy();
 syncSettingsUI();
 if (screenParam !== 'title' && (initialHash === 'map' || Boolean(completedParam))) {
   enterLiveWorld({ updateHash: false });
-} else {
+} else if (screenParam === 'title') {
   showTitleScreen();
+} else {
+  startOpeningPrologue();
 }
 
 window.SutraZenAntigravityApp = Object.freeze({
   getState: () => ({
-    screen: document.body.dataset.agScreen || 'title',
+    screen: document.body.dataset.agScreen || 'prologue',
     inWorld,
     worldReady: world.isReady,
     storyOpen: storyOverlay.isOpen,
@@ -352,4 +380,5 @@ window.SutraZenAntigravityApp = Object.freeze({
   }),
   enterLiveWorld,
   showTitleScreen,
+  startOpeningPrologue,
 });
