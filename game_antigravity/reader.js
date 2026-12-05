@@ -104,6 +104,7 @@ function applyPureUI() {
   document.body.dataset.pure = String(effectivePure);
   pureToggle.setAttribute('aria-pressed', String(effectivePure));
   pureExit.hidden = !effectivePure;
+  requestAnimationFrame(avoidOverlayLabelCollisions);
 }
 
 fitToggle.addEventListener('click', () => {
@@ -210,17 +211,177 @@ const INJECTED_CSS = `
     object-fit: fill !important;
     display: block !important;
   }
-  /* Text-only / Heart Sutra / afterword scenes remain fully readable & scrollable */
+  /* Text-only / Heart Sutra / summary / afterword scenes remain fully readable & clear of floating controls */
   body.ag-inner-text-page {
     overflow-y: auto !important;
     background: #141b21 !important;
   }
   body.ag-inner-text-page main.reader {
-    max-width: 860px !important;
+    max-width: min(920px, calc(100vw - 148px)) !important;
     margin: 0 auto !important;
-    padding: calc(68px + env(safe-area-inset-top, 0px)) 20px calc(74px + env(safe-area-inset-bottom, 0px)) !important;
+    padding: calc(68px + env(safe-area-inset-top, 0px)) 24px calc(76px + env(safe-area-inset-bottom, 0px)) !important;
+    box-sizing: border-box !important;
+  }
+  body.ag-inner-text-page .summary-scene #art-summary,
+  body.ag-inner-text-page .document-scene #art-summary,
+  body.ag-inner-text-page #art-summary {
+    position: fixed !important;
+    inset: 0 !important;
+    z-index: 5 !important;
+    transform: none !important;
+    padding: calc(68px + env(safe-area-inset-top, 0px)) max(78px, 7.5vw) calc(40px + env(safe-area-inset-bottom, 0px)) !important;
+    overflow-y: auto !important;
+    box-sizing: border-box !important;
+    background: rgba(14, 18, 24, 0.84) !important;
+    font-size: clamp(0.95rem, 2.3dvh, 1.12rem) !important;
+    line-height: 1.6 !important;
+  }
+  body.ag-inner-text-page #art-summary p + p {
+    margin-top: 0.6em !important;
   }
 `;
+
+function collectOuterObstacles() {
+  const boxes = [];
+  const vw = window.innerWidth;
+  const vh = window.innerHeight;
+  if (document.body.dataset.pure === 'true') return boxes;
+
+  if (captionBand && !captionBand.hidden) {
+    const r = captionContent.getBoundingClientRect();
+    const br = captionBand.getBoundingClientRect();
+    if (r.height > 2) {
+      boxes.push({ kind: 'top', left: 0, right: vw, top: 0, bottom: Math.max(r.bottom + 8, br.bottom - 10) });
+    }
+  }
+  if (scriptureBand && !scriptureBand.hidden) {
+    const r = scriptureBand.getBoundingClientRect();
+    if (r.height > 2) {
+      boxes.push({ kind: 'bottom', left: 0, right: vw, top: r.top + 10, bottom: vh });
+    }
+  }
+  for (const btn of document.querySelectorAll('.ag-reader-topbar .ag-r-btn')) {
+    if (btn.hidden) continue;
+    const r = btn.getBoundingClientRect();
+    if (r.width > 1 && r.height > 1) {
+      boxes.push({ kind: 'top', left: r.left - 4, right: r.right + 4, top: 0, bottom: r.bottom + 8 });
+    }
+  }
+  if (prevBtn && !prevBtn.hidden && !prevBtn.disabled) {
+    const r = prevBtn.getBoundingClientRect();
+    boxes.push({ kind: 'left', left: 0, right: r.right + 8, top: r.top - 6, bottom: r.bottom + 6 });
+  }
+  if (nextBtn && !nextBtn.hidden) {
+    const r = nextBtn.getBoundingClientRect();
+    boxes.push({ kind: 'right', left: r.left - 8, right: vw, top: r.top - 6, bottom: r.bottom + 6 });
+  }
+  return boxes;
+}
+
+function avoidOverlayLabelCollisions() {
+  if (!frameDoc || !currentState.illustrated) return;
+  const artFrame = frameDoc.getElementById('art-frame');
+  if (!artFrame) return;
+
+  const vw = window.innerWidth;
+  const vh = window.innerHeight;
+  const viewWin = frameDoc.defaultView;
+
+  // Gather leaf web teaching overlay badges inside #art-frame (never full-frame containers or artwork images)
+  const candidates = [...artFrame.querySelectorAll('#art-label, .art-overlay, .art-label, .overlay-label, #art-labels > *, #art-overlays > *, [data-label]')]
+    .filter((el, idx, arr) => arr.indexOf(el) === idx);
+
+  // Reset independent translate first so already-clear labels stay at their exact native coordinates
+  for (const el of candidates) {
+    el.style.translate = '';
+  }
+
+  if (document.body.dataset.pure === 'true') return;
+  const obstacles = collectOuterObstacles();
+  if (!obstacles.length) return;
+
+  const hits = (a, b) => a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top;
+
+  for (const el of candidates) {
+    const text = (el.textContent || '').trim();
+    if (!text) continue;
+    const cs = viewWin.getComputedStyle(el);
+    if (cs.display === 'none' || cs.visibility === 'hidden' || parseFloat(cs.opacity) < 0.05) continue;
+
+    const r = el.getBoundingClientRect();
+    if (r.width < 6 || r.height < 6) continue;
+    // Skip full-frame wrapper containers (e.g. a 100%-size overlay holder)
+    if (r.width > vw * 0.72 && r.height > vh * 0.55) continue;
+
+    let box = { left: r.left, right: r.right, top: r.top, bottom: r.bottom };
+    let dx = 0;
+    let dy = 0;
+
+    // 1. Keep label inside visible viewport horizontal & vertical margins (handles cover-mode edges)
+    const padX = 14;
+    const padY = 12;
+    if (box.left < padX) {
+      const shift = padX - box.left;
+      dx += shift;
+      box = { ...box, left: box.left + shift, right: box.right + shift };
+    } else if (box.right > vw - padX) {
+      const shift = vw - padX - box.right;
+      dx += shift;
+      box = { ...box, left: box.left + shift, right: box.right + shift };
+    }
+    if (box.top < padY) {
+      const shift = padY - box.top;
+      dy += shift;
+      box = { ...box, top: box.top + shift, bottom: box.bottom + shift };
+    } else if (box.bottom > vh - padY) {
+      const shift = vh - padY - box.bottom;
+      dy += shift;
+      box = { ...box, top: box.top + shift, bottom: box.bottom + shift };
+    }
+
+    // 2. Nudge clear of top caption/topbar, bottom scripture band, and side arrows
+    for (let pass = 0; pass < 3; pass++) {
+      let moved = false;
+      for (const obs of obstacles) {
+        if (!hits(box, obs)) continue;
+        if (obs.kind === 'top') {
+          const shift = obs.bottom + 6 - box.top;
+          if (shift > 0 && box.bottom + shift < vh - 12) {
+            dy += shift;
+            box = { ...box, top: box.top + shift, bottom: box.bottom + shift };
+            moved = true;
+          }
+        } else if (obs.kind === 'bottom') {
+          const shift = obs.top - 6 - box.bottom;
+          if (shift < 0 && box.top + shift > 12) {
+            dy += shift;
+            box = { ...box, top: box.top + shift, bottom: box.bottom + shift };
+            moved = true;
+          }
+        } else if (obs.kind === 'left') {
+          const shift = obs.right + 8 - box.left;
+          if (shift > 0 && box.right + shift < vw - 12) {
+            dx += shift;
+            box = { ...box, left: box.left + shift, right: box.right + shift };
+            moved = true;
+          }
+        } else if (obs.kind === 'right') {
+          const shift = obs.left - 8 - box.right;
+          if (shift < 0 && box.left + shift > 12) {
+            dx += shift;
+            box = { ...box, left: box.left + shift, right: box.right + shift };
+            moved = true;
+          }
+        }
+      }
+      if (!moved) break;
+    }
+
+    if (Math.abs(dx) > 0.5 || Math.abs(dy) > 0.5) {
+      el.style.translate = `${Math.round(dx)}px ${Math.round(dy)}px`;
+    }
+  }
+}
 
 function layoutInnerArtwork() {
   if (!frameDoc) return;
@@ -245,6 +406,7 @@ function layoutInnerArtwork() {
   }
   artFrame.style.setProperty('--ag-frame-w', `${w.toFixed(2)}px`);
   artFrame.style.setProperty('--ag-frame-h', `${h.toFixed(2)}px`);
+  requestAnimationFrame(avoidOverlayLabelCollisions);
 }
 
 function readInnerPosition() {
@@ -261,7 +423,7 @@ function isIllustratedPage() {
   const art = frameDoc.querySelector('#art');
   if (!page || !artFrame || !art) return false;
   if (artFrame.hidden || !art.getAttribute('src')) return false;
-  if (page.matches('.text-scene,.afterword-scene,.heart-scene,.text-summary-scene')) return false;
+  if (page.matches('.text-scene,.afterword-scene,.heart-scene,.text-summary-scene,.summary-scene,.document-scene')) return false;
   return true;
 }
 
@@ -325,14 +487,13 @@ function syncFromIframe() {
   frameDoc.body.classList.toggle('ag-inner-text-page', !illustrated);
   document.body.dataset.illustrated = String(illustrated);
 
-  // Hide cover/contain & pure-art toggles on text-only / Heart Sutra pages
+  // Hide cover/contain & pure-art toggles on text-only / Heart Sutra / summary pages
   fitToggle.hidden = !illustrated;
   pureToggle.hidden = !illustrated;
   if (!illustrated && pureMode) {
     pureMode = false;
   }
   applyPureUI();
-  layoutInnerArtwork();
 
   if (pos) {
     posEl.textContent = `${pos.index + 1} / ${pos.total}`;
@@ -365,6 +526,9 @@ function syncFromIframe() {
     captionBand.hidden = true;
     scriptureBand.hidden = true;
   }
+
+  layoutInnerArtwork();
+  avoidOverlayLabelCollisions();
 }
 
 function goPrev() {

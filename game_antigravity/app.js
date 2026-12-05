@@ -256,8 +256,10 @@ function syncSettingsUI() {
   const prefs = loadPrefs();
   const sfxInput = $('#ag-pref-sfx');
   const joyInput = $('#ag-pref-joystick');
+  const modelInput = $('#ag-pref-storybook-model');
   if (sfxInput) sfxInput.checked = prefs.sfx;
   if (joyInput) joyInput.checked = prefs.joystick;
+  if (modelInput) modelInput.checked = prefs.modelStyle !== 'classic';
 }
 
 function openSettings() {
@@ -275,6 +277,11 @@ function openSettings() {
 titleSettingsBtn?.addEventListener('click', openSettings);
 $('#ag-btn-settings')?.addEventListener('click', openSettings);
 $('#ag-settings-close')?.addEventListener('click', () => settingsDialog.close());
+
+$('#ag-pref-storybook-model')?.addEventListener('change', e => {
+  savePrefs({ modelStyle: e.currentTarget.checked ? 'storybook' : 'classic' });
+  audioFx.playSoftUi();
+});
 
 $('#ag-pref-sfx')?.addEventListener('change', e => {
   savePrefs({ sfx: Boolean(e.currentTarget.checked) });
