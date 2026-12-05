@@ -341,6 +341,93 @@ export function createWorldController({
     return { fromYaw, boatYaw: traveller.getProposedYaw?.(heading, dt) ?? heading };
   }
 
+  function solveBoatAssistedMotion(from, delta, dt) {
+    const primaryOpts = { radius: C.footRadius, ...boatMotionOptions(delta.x, delta.z, dt) };
+    const step = terrain.solveMotion(from, delta, primaryOpts);
+    const primaryDist = Math.hypot(step.x - from.x, step.z - from.z);
+    const targetHeading = Math.atan2(delta.x, delta.z);
+    if (primaryDist > 1e-6 || !terrain.isSailing(from)) {
+      return {
+        step,
+        heading: Number.isFinite(step.heldBoatYaw) ? step.heldBoatYaw : targetHeading,
+      };
+    }
+
+    const len = Math.hypot(delta.x, delta.z);
+    if (len < 1e-8) return { step, heading: targetHeading };
+    const curYaw = traveller?.getYaw?.();
+
+    // 1. Try gliding/reversing along the requested vector while keeping the current valid hull yaw.
+    if (Number.isFinite(curYaw)) {
+      const held = terrain.solveMotion(from, delta, {
+        radius: C.footRadius,
+        fromYaw: curYaw,
+        boatYaw: curYaw,
+      });
+      if (Math.hypot(held.x - from.x, held.z - from.z) > 1e-6) {
+        return { step: held, heading: curYaw };
+      }
+    }
+
+    // 2. Coastline-sliding sweep: deflect heading slightly left/right to glide clear of piers/corners.
+    const ux = delta.x / len;
+    const uz = delta.z / len;
+    const anglesDeg = [20, -20, 40, -40, 60, -60, 80, -80];
+    for (const deg of anglesDeg) {
+      const rad = (deg * Math.PI) / 180;
+      const cos = Math.cos(rad);
+      const sin = Math.sin(rad);
+      const rx = delta.x * cos - delta.z * sin;
+      const rz = delta.x * sin + delta.z * cos;
+      const dot = (rx * ux + rz * uz) / len;
+      if (dot < 0.12) continue;
+
+      const altHeading = Math.atan2(rx, rz);
+      const alt = terrain.solveMotion(from, { x: rx, z: rz }, {
+        radius: C.footRadius,
+        ...boatMotionOptions(rx, rz, dt),
+      });
+      if (Math.hypot(alt.x - from.x, alt.z - from.z) > 1e-6) {
+        return { step: alt, heading: Number.isFinite(alt.heldBoatYaw) ? alt.heldBoatYaw : altHeading };
+      }
+
+      if (Number.isFinite(curYaw)) {
+        const altHeld = terrain.solveMotion(from, { x: rx, z: rz }, {
+          radius: C.footRadius,
+          fromYaw: curYaw,
+          boatYaw: curYaw,
+        });
+        if (Math.hypot(altHeld.x - from.x, altHeld.z - from.z) > 1e-6) {
+          return { step: altHeld, heading: curYaw };
+        }
+      }
+    }
+
+    // 3. Micro-unstuck if hull somehow wedged in an invalidStart yaw pocket.
+    if (step.invalidStart) {
+      const open = terrain.nearestWalkable(from, { radius: C.footRadius, maxRadius: 2.0 });
+      if (open && terrain.isSailing(open)) {
+        const ox = open.x - from.x;
+        const oz = open.z - from.z;
+        const od = Math.hypot(ox, oz);
+        if (od > 1e-6) {
+          const pull = Math.min(len, od);
+          const nx = from.x + (ox / od) * pull;
+          const nz = from.z + (oz / od) * pull;
+          const recovered = terrain.sample(nx, nz, { radius: C.footRadius });
+          if (recovered.walkable && recovered.transport === 'boat') {
+            return {
+              step: { ...recovered, blocked: false, slid: true },
+              heading: Number.isFinite(recovered.hullYaw) ? recovered.hullYaw : Math.atan2(ox, oz),
+            };
+          }
+        }
+      }
+    }
+
+    return { step, heading: Number.isFinite(curYaw) ? curYaw : targetHeading };
+  }
+
   function defaultScale() {
     return stage.clientWidth < 650 ? 1.32 : Math.max(0.92, Math.min(1.28, (stage.clientHeight / C.height) * 1.25));
   }
@@ -721,6 +808,120 @@ export function createWorldController({
     ctaAction?.();
   });
 
+  function interpolateWaypoints(from, to, spacing = 0.65) {
+    const dist = Math.hypot(to.x - from.x, to.z - from.z);
+    if (dist < 1e-4) return [];
+    const steps = Math.max(1, Math.ceil(dist / spacing));
+    const list = [];
+    for (let i = 1; i <= steps; i++) {
+      const t = i / steps;
+      const x = from.x + (to.x - from.x) * t;
+      const z = from.z + (to.z - from.z) * t;
+      const y = terrain.heightAt(x, z) ?? from.y ?? 0;
+      list.push({ x, y, z });
+    }
+    return list;
+  }
+
+  function planPathWithRecovery(startPos, rawTarget) {
+    if (!startPos || !rawTarget) return null;
+    let target = rawTarget;
+    if (!terrain.isWalkable(target.x, target.z, C.footRadius)) {
+      const snappedTarget = terrain.nearestWalkable(target, { radius: C.footRadius, maxRadius: 3.0 });
+      if (snappedTarget) {
+        target = { x: snappedTarget.x, z: snappedTarget.z, y: snappedTarget.height ?? terrain.heightAt(snappedTarget.x, snappedTarget.z) ?? 0 };
+      }
+    }
+
+    const direct = navigation.plan(startPos, target);
+    if (direct?.waypoints?.length) return direct;
+
+    const sailing = terrain.isSailing(startPos);
+    const targetIsLand = !terrain.isSailing(target);
+
+    if (sailing) {
+      // 1. Try nearby open water points and nearby dock safeWater anchors (handles boats pinched near piers).
+      const candidates = [];
+      for (const dock of terrain.boardingAreas || []) {
+        if (!dock?.safeWater) continue;
+        const d = Math.hypot(dock.safeWater.x - startPos.x, dock.safeWater.z - startPos.z);
+        if (d <= 22) candidates.push({ pt: dock.safeWater, dist: d, dock });
+      }
+      for (const r of [0.9, 1.8, 2.8, 4.2, 6.0]) {
+        for (let i = 0; i < 12; i++) {
+          const a = (i * Math.PI) / 6;
+          const x = startPos.x + Math.cos(a) * r;
+          const z = startPos.z + Math.sin(a) * r;
+          const s = terrain.sample(x, z, { radius: C.footRadius });
+          if (s.walkable && s.transport === 'boat') {
+            candidates.push({ pt: { x, y: s.height ?? 0, z }, dist: r, dock: null });
+          }
+        }
+      }
+      candidates.sort((a, b) => a.dist - b.dist);
+
+      for (const cand of candidates.slice(0, 14)) {
+        const sub = navigation.plan(cand.pt, target);
+        if (sub?.waypoints?.length) {
+          const lead = interpolateWaypoints(startPos, cand.pt, 0.7);
+          return {
+            ...sub,
+            waypoints: [...lead, ...sub.waypoints],
+            distance: cand.dist + (sub.distance || 0),
+          };
+        }
+      }
+
+      // 2. If already right beside a dock and heading to land, disembark via that dock's valid landing link.
+      if (targetIsLand && Array.isArray(terrain.transportLinks)) {
+        const landingLinks = terrain.transportLinks
+          .filter(link => link.modeFrom === 'boat' && link.modeTo === 'walk' && terrain.validTransportLink?.(link))
+          .map(link => ({ link, dist: Math.hypot(link.from.x - startPos.x, link.from.z - startPos.z) }))
+          .filter(item => item.dist <= 24)
+          .sort((a, b) => a.dist - b.dist);
+
+        for (const { link, dist } of landingLinks.slice(0, 4)) {
+          const landPlan = navigation.plan(link.to, target);
+          if (landPlan?.waypoints?.length) {
+            const lead = dist > 0.35 ? interpolateWaypoints(startPos, link.from, 0.7) : [];
+            const transitionWp = {
+              x: link.to.x,
+              y: terrain.heightAt(link.to.x, link.to.z) ?? link.to.y ?? 0,
+              z: link.to.z,
+              transportTransition: {
+                ...link,
+                from: { ...link.from, mode: 'boat' },
+                to: { ...link.to, mode: 'walk', yaw: link.yaw },
+                directionalIntent: true,
+              },
+            };
+            return {
+              ...landPlan,
+              waypoints: [...lead, transitionWp, ...landPlan.waypoints],
+              distance: dist + (landPlan.distance || 0),
+            };
+          }
+        }
+      }
+    } else {
+      // On land: recover gently if standing right on a tight edge/corner.
+      const open = terrain.nearestWalkable(startPos, { radius: C.footRadius, maxRadius: 2.6 });
+      if (open && !terrain.isSailing(open)) {
+        const sub = navigation.plan(open, target);
+        if (sub?.waypoints?.length) {
+          const lead = interpolateWaypoints(startPos, open, 0.6);
+          return {
+            ...sub,
+            waypoints: [...lead, ...sub.waypoints],
+            distance: (open.distance || 0) + (sub.distance || 0),
+          };
+        }
+      }
+    }
+
+    return null;
+  }
+
   function beginWalkToPoint(targetPoint, { targetId = null, targetLabel = '指定位置', onArrived = null } = {}) {
     if (!canControl() || !targetPoint) return false;
     stop();
@@ -731,7 +932,7 @@ export function createWorldController({
       setTimeout(() => {
         if (token !== autoToken || !ready || disposed || navigating) return;
         try {
-          const plan = navigation.plan(position, targetPoint);
+          const plan = planPathWithRecovery(position, targetPoint);
           if (token !== autoToken) return;
           autoPlanning = false;
           if (!plan?.waypoints?.length) {
@@ -821,7 +1022,7 @@ export function createWorldController({
     walkToLandmark(m.id);
   }
 
-  // Click-to-pathfind on road
+  // Click-to-pathfind on road & navigable water
   let pointerDownInfo = null;
   stage.addEventListener('pointerdown', e => {
     if (!canControl()) return;
@@ -832,7 +1033,11 @@ export function createWorldController({
     }
     audioFx.unlock();
     stage.focus({ preventScroll: true });
-    pointerDownInfo = { id: e.pointerId, x: e.clientX, y: e.clientY, time: performance.now() };
+    pointerDownInfo = { id: e.pointerId, x: e.clientX, y: e.clientY, time: performance.now(), pointerType: e.pointerType };
+  });
+
+  stage.addEventListener('pointercancel', () => {
+    pointerDownInfo = null;
   });
 
   stage.addEventListener('pointerup', e => {
@@ -840,24 +1045,25 @@ export function createWorldController({
     const dx = e.clientX - pointerDownInfo.x;
     const dy = e.clientY - pointerDownInfo.y;
     const elapsed = performance.now() - pointerDownInfo.time;
+    const maxSlop = pointerDownInfo.pointerType === 'touch' ? 26 : 16;
     pointerDownInfo = null;
-    if (!canControl() || Math.hypot(dx, dy) > 14 || elapsed > 600) return;
+    if (!canControl() || Math.hypot(dx, dy) > maxSlop || elapsed > 700) return;
     if (e.target.closest('button,a,.sz-joystick,.ag-top-left,.ag-top-right,#ag-primary-cta,#ag-story-host,dialog')) return;
 
     const rect = stage.getBoundingClientRect();
     const px = (e.clientX - rect.left - view.x) / view.scale;
     const py = (e.clientY - rect.top - view.y) / view.scale;
-    let worldPoint = terrain.pixelToWorld({ x: px, y: py }, position.y ?? 0);
-    const h1 = terrain.heightAt(worldPoint.x, worldPoint.z);
-    if (Number.isFinite(h1)) {
-      worldPoint = terrain.pixelToWorld({ x: px, y: py }, h1);
+    // Let terrain.pixelToWorld run its full elevation iteration so elevated terraces/bridges resolve accurately.
+    let worldPoint = terrain.pixelToWorld({ x: px, y: py });
+    if (!Number.isFinite(worldPoint?.x) || !Number.isFinite(worldPoint?.z)) {
+      worldPoint = terrain.pixelToWorld({ x: px, y: py }, position.y ?? 0);
     }
 
     let destination = null;
     if (terrain.isWalkable(worldPoint.x, worldPoint.z, C.footRadius)) {
       destination = { x: worldPoint.x, z: worldPoint.z, y: terrain.heightAt(worldPoint.x, worldPoint.z) ?? 0 };
     } else {
-      const snapped = terrain.nearestWalkable(worldPoint, { radius: C.footRadius, maxRadius: 2.6 });
+      const snapped = terrain.nearestWalkable(worldPoint, { radius: C.footRadius, maxRadius: 4.0 });
       if (snapped && Number.isFinite(snapped.x) && Number.isFinite(snapped.z)) {
         destination = { x: snapped.x, z: snapped.z, y: snapped.height ?? terrain.heightAt(snapped.x, snapped.z) ?? 0 };
       }
@@ -1180,10 +1386,12 @@ export function createWorldController({
     window.addEventListener(name, refreshProgress);
   }
 
-  new ResizeObserver(() => {
+  const syncViewport = () => {
     lastUIAt = -Infinity;
     if (ready) updateView();
-  }).observe(stage);
+  };
+  new ResizeObserver(syncViewport).observe(stage);
+  window.visualViewport?.addEventListener('resize', syncViewport);
 
   // Immediately begin preloading the 2.5D continuous mountain-and-sea world in the background!
   async function preloadAndStart() {
@@ -1205,6 +1413,30 @@ export function createWorldController({
     });
     progressObserver?.disconnect();
     if (disposed) return;
+
+    // Mount the narrower Six-Senses Waterfall wooden plank footbridge patch in both live world and overview copies
+    // (Wisdom piece atlas origin: x=9397.5, y=2251.25, sourceScale=1.25; native patch box: x=190..1010, y=155..295).
+    const narrowBridgeUrl = new URL('./assets/wisdom-narrow-bridge-patch.png', import.meta.url).href;
+    for (const host of [world, overviewArtHost]) {
+      const artRoot = host?.querySelector?.('.continuous-art');
+      if (!artRoot) continue;
+      const patch = document.createElement('img');
+      patch.className = 'ag-narrow-waterfall-bridge';
+      patch.src = narrowBridgeUrl;
+      patch.alt = '';
+      patch.draggable = false;
+      patch.decoding = 'async';
+      Object.assign(patch.style, {
+        position: 'absolute',
+        left: '9635px',
+        top: '2445px',
+        width: '1025px',
+        height: '175px',
+        pointerEvents: 'none',
+        zIndex: '2',
+      });
+      artRoot.append(patch);
+    }
 
     // Sandsea companions (Sloth & Restlessness)
     const companions = [
@@ -1359,14 +1591,11 @@ export function createWorldController({
           Object.assign(position, transportTransition.to);
           blocked = false;
         } else {
-          const step = terrain.solveMotion(position, delta, {
-            radius: C.footRadius,
-            ...boatMotionOptions(c.x, c.z, dt),
-          });
+          const { step, heading } = solveBoatAssistedMotion(position, delta, dt);
           blocked = step.blocked;
           distance = Math.hypot(step.x - position.x, step.z - position.z);
           if (distance > 1e-8 && terrain.isSailing(step)) {
-            steeringHeading = Number.isFinite(step.heldBoatYaw) ? step.heldBoatYaw : Math.atan2(c.x, c.z);
+            steeringHeading = heading;
           }
           if (distance > 1e-8) {
             Object.assign(position, { x: step.x, z: step.z, y: step.height });
@@ -1387,12 +1616,49 @@ export function createWorldController({
         transportTransition = step.transportTransition ?? null;
         distance = transportTransition ? 0 : Math.hypot(step.position.x - position.x, step.position.z - position.z);
         blocked = step.blocked;
+        let arrived = step.arrived;
         if (distance > 1e-8 && terrain.isSailing(step.position)) {
           steeringHeading = Number.isFinite(step.heldBoatYaw) ? step.heldBoatYaw : Math.atan2(dx, dz);
         }
-        Object.assign(position, step.position);
+
+        // Boat stall assist during autoWalk: glide smoothly around tight harbor piers or complete nearby dock transfer.
+        if (!transportTransition && !arrived && distance < 1e-7 && terrain.isSailing(position)) {
+          if (goal.transportTransition && Math.hypot(dx, dz) < 5.5) {
+            const tr = goal.transportTransition;
+            transportTransition = tr;
+            Object.assign(position, { x: tr.to.x, z: tr.to.z, y: terrain.heightAt(tr.to.x, tr.to.z) ?? tr.to.y ?? 0 });
+            arrived = true;
+            blocked = false;
+          } else {
+            const lookahead = autoWalk.waypoints[Math.min(autoWalk.index + 2, autoWalk.waypoints.length - 1)] || goal;
+            const lx = lookahead.x - position.x;
+            const lz = lookahead.z - position.z;
+            const ldist = Math.hypot(lx, lz);
+            if (ldist > 1e-5) {
+              const travel = Math.min(movementSpeed() * dt, ldist);
+              const assisted = solveBoatAssistedMotion(
+                position,
+                { x: (lx / ldist) * travel, z: (lz / ldist) * travel },
+                dt,
+              );
+              const adist = Math.hypot(assisted.step.x - position.x, assisted.step.z - position.z);
+              if (adist > 1e-7) {
+                Object.assign(position, { x: assisted.step.x, z: assisted.step.z, y: assisted.step.height });
+                distance = adist;
+                steeringHeading = assisted.heading;
+                blocked = false;
+                if (Math.hypot(goal.x - position.x, goal.z - position.z) < 0.75) {
+                  arrived = true;
+                }
+              }
+            }
+          }
+        } else {
+          Object.assign(position, step.position);
+        }
+
         totalDistance += distance;
-        if (step.arrived) {
+        if (arrived) {
           autoWalk.index++;
           autoWalk.stuck = 0;
           if (autoWalk.index >= autoWalk.waypoints.length) {
@@ -1404,7 +1670,7 @@ export function createWorldController({
           }
         } else {
           autoWalk.stuck = distance < 1e-7 ? autoWalk.stuck + dt : 0;
-          if (autoWalk.stuck > 0.85) {
+          if (autoWalk.stuck > 1.1) {
             cancelAuto();
             toast('前方路況稍窄，請點擊鄰近路面或使用方向鍵微調。', { tone: 'warn' });
           }
