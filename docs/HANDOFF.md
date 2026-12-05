@@ -1,3 +1,21 @@
+# 新增獨立升級版 `game_antigravity/` 目錄（2026-12-05）
+
+分支 `feat/game-antigravity`（基於 `main`）新增完全獨立的 `game_antigravity/` 目錄；原 `game/`、`game25D/`、`play/`、14 本繪本原檔、SEO 與根目錄驗證檔皆未修改。共用既有 1→14 嚴格主線（`play/route/`）、六門城池模組（`play/city/`）、原版 78 段劇本（`play/story/handoff.js`、`data.js`）與原瀏覽器本機存檔鍵（`sutrazen.play.collection.v1`、`story`、`pending`、`city`、`continuous-position`）。
+
+## 新增內容
+- `game_antigravity/index.html`、`styles.css`、`app.js`、`cutscenes.js`、`prefs.js`：溫潤繪本風標題頁搭配實心暖金主按鈕，進頁即於背景預載連續 2.5D 山海；序章與電車過場採高對比漸層暗幕並提供「略過並前往山海」。電車後直接進入即時 2.5D 智慧王都供小貓自由探索，不跳過地圖直接塞進讀本。
+- `game_antigravity/story-overlay.js`：五蓋眾・疑等 78 段主線入讀／讀畢對話、獨立無頭像模組通知（僅「回到地圖」）與最終波旬結局皆直接疊於即時 2.5D 實景上方播放。
+- `game_antigravity/world.js`、`audio-fx.js`：點擊路面尋路（含波紋與輕柔 Web Audio 合成音效）、點擊已解鎖／未解鎖地標牌即時視覺與文字回饋、小貓放大（1.36× 陸行／1.12× 船行）並強化對比與腳底柔光環、桌機預設隱藏虛擬搖桿（可於設定開啟，觸控裝置預設顯示）、右下角單一情境主按鈕、以及無水平捲動的單屏全景地圖＋14 本進度軸（第 14 本於完成前 13 本前維持「尚未揭曉」）。
+- `game_antigravity/reader.html`、`reader.css`、`reader.js`：同源 `<iframe>` 閱讀外框（不帶 `?collection=1` 載入原繪本，不改 14 本原檔），提供滿版插畫＋漸層字幕、隱藏重複的內層「回到地圖／閱讀原經／本頁經文」按鈕、點擊底部經文展開完整經文與原典出處視窗，並附「滿版圖／完整原圖」與「純賞圖」切換，同步書籤與完成進度回主線存檔。
+- `game_antigravity/city.html`、`city.js`、`shelf.html`、`shelf.js`：包裝既有六門城池與 14 本書架，確保返回皆回到 `game_antigravity/` 並透過 `reader.html` 開啟讀本。
+
+## 本地驗證與限制
+- 語法檢查：9 支 JS 模組皆通過 `node --check`。
+- 實機本機伺服器 Playwright Chromium（桌面 `1280×800` 與觸控手機直式 `390×844`）驗證通過，零 console/page 錯誤、零 404 請求：標題頁預載 2.5D→序章→電車→「略過並前往山海」直入 2.5D 智慧王都（桌機隱藏搖桿）、點擊路面波紋尋路、未解鎖地標回饋、單屏全景地圖（無水平捲動）＋14 本進度軸、點擊右下 CTA 走至法輪遺跡並於 2.5D 實景上疊播「五蓋眾・疑」入讀對話→進入 `reader.html`（滿版／完整原圖／純賞圖／展開完整經文出處／無重複按鈕）→完成《四聖諦》回 2.5D 讀畢對話與無頭像模組通知→六門城池與書架（1 / 14）→手機觸控直式視窗無重疊；全部截圖均已檢視確認。
+- 未驗證項目：實體 iPhone／iPad Safari 觸控手勢與實體揚聲器 Web Audio 聽感、以及遠端 GitHub Pages 發布狀態（本輪僅開 PR 供審閱，不直接合併 `main`）。
+
+---
+
 # 保留遊戲封面、原尺寸小船與北境繪本入口（2026-12-05）
 
 作者更正前輪「單一入口」的意思：保留原跑馬燈、封面、音樂與設定，只讓「進入遊戲／繼續遊戲」進入目前 2.5D。基準為已發布 [PR162](https://github.com/Sutra-Zen/sutra-zen.github.io/pull/162) 的 main `7e85009845b271bfb0efceb66e9a6fc6d7d961c6`；該輪正式站證據已補在 [發布留言](https://github.com/Sutra-Zen/sutra-zen.github.io/pull/162#issuecomment-7425774453)。本輪分支 `fix/game-title-boats-and-northern-books`。
