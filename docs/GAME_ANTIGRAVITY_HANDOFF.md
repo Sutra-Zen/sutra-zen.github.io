@@ -21,8 +21,23 @@
 
 ## 改版紀錄（由新到舊）
 
+### v1.2（2026-12-05）— 修正 iPad PWA 底部綠條、船隻碼頭卡住與跨水尋路失敗、六處瀑布木板橋改窄、強化觸控點地尋路
+- **分支／PR**：`fix/game-antigravity-v12-viewport-boat-bridge`（基於 `main` `a02387e92649e91908533bb074f37f0bce035776`）
+- **變更內容**：
+  1. **消除 iPad PWA 底部深綠條**：在 `game_antigravity/styles.css` 將 `html, body.ag-app` 與 `#wisdom-stage` 改為 `position: fixed; inset: 0; width: 100%; height: 100%;`（覆蓋原 `game25D/region.css` 的 `height: 100dvh`，避免 iPadOS standalone 底部 Home 指示區露出底色），並於 `world.js` 監聽 `window.visualViewport` resize。
+  2. **船隻靠岸防卡住與滑岸脫困**：在 `game_antigravity/world.js` 新增 `solveBoatAssistedMotion`，手動操作與自動航行遇碼頭／狹灣轉向受阻時，先保留當前合法船頭角平移離岸，再依偏角順沿水岸滑行，避免船隻在淨信峽灣等窄灣卡死。
+  3. **修正船上點右下角「前往下一站」出現「找不到相通的路徑」**：在 `game_antigravity/world.js` 新增 `planPathWithRecovery`，當直接 `navigation.plan()` 因船隻緊貼碼頭而失敗時，自動搜尋鄰近安全水域或碼頭登陸銜接點（`boardingAreas` / `transportLinks`）接軌主線路線；同時在 `autoWalk` 航行迴圈加入卡頓滑離輔助與碼頭下船交接。
+  4. **六處瀑布木板橋改窄**：新增無縫局部貼圖 `game_antigravity/assets/wisdom-narrow-bridge-patch.png`（820×140 羽化 RGBA，將原本過寬的 95px 木棧道收窄為精巧比例並露出後方六道瀑布水潭與前方翠綠蓮湖），由 `world.js` 疊掛於主實景與全景地圖副本，不改動原 `game25D/` 資產。
+  5. **強化桌面與 iPad 點地即走**：`#wisdom-stage` 加上 `touch-action: none` 與 `cursor: pointer`，點擊換算改用完整高程迭代 `terrain.pixelToWorld({ x, y })`，並放寬觸控點擊容錯（26px）與鄰近路面吸附半徑（4.0）。
+- **驗證紀錄**：
+  - `node --check game_antigravity/*.js` 與 `python3 -B scripts/build-seo.py --check` 通過；原 `game/`、`game25D/`、`play/`、14 本繪本原檔與 Google 驗證檔均未更動。
+  - Playwright Chromium（`1180×820`）驗證：`#wisdom-stage` 滿版固定視窗無底邊露空、智慧王都點地尋路生效、六處瀑布窄木板橋貼圖實景無縫且小貓立於橋面中央、淨信峽灣碼頭旁（重現截圖座標）點右下「前往下一站（法輪遺跡）」不再報錯並正常航行出發、方向鍵靠岸滑離順暢；截圖均已檢視確認，零 console error、零 404。
+- **未驗證項目**：實體 iPadOS standalone PWA 底部安全區實機目視與觸控搖桿／點地手感。
+
+---
+
 ### v1.1（2026-12-05）— 恢復阿含歷史跑馬燈、獨立 iPad PWA Manifest、統一命名為「繪本世界／地圖」
-- **分支／PR**：`feat/game-antigravity-pwa-prologue-naming`（基於 `main` `38af5bbeb6b0e6aedcac44ef2b8f17a4cb098b96`）
+- **分支／PR／上線證明**：`feat/game-antigravity-pwa-prologue-naming` → [PR #165](https://github.com/Sutra-Zen/sutra-zen.github.io/pull/165)（merge SHA `a02387e92649e91908533bb074f37f0bce035776`，Pages run [`47526334050`](https://github.com/Sutra-Zen/sutra-zen.github.io/actions/runs/47526334050) 已上線驗證 HTTP 200，並已於實體 iPad PWA 成功安裝顯示「解憂之旅」）
 - **變更內容**：
   1. **獨立交接檔**：建立本檔 `docs/GAME_ANTIGRAVITY_HANDOFF.md` 作為 `game_antigravity/` 未來所有改版的統一紀錄檔，並於 `docs/HANDOFF.md` 加上索引。
   2. **阿含歷史跑馬燈常駐＋電車過場僅首次**：
@@ -34,7 +49,7 @@
 - **驗證紀錄**：
   - `node --check` 全部 9 支 JS 通過；`python3 -B scripts/build-seo.py --check` 通過；`manifest.webmanifest` JSON 驗證通過。
   - Playwright Chromium 驗證首次開啟先播阿含歷史跑馬燈 → 進標題頁（背景預載「繪本世界已就緒 ✦」）→ 首次點主按鈕播電車跑馬燈 →「略過並前往地圖」直入智慧王都；重新開啟 `/game_antigravity/`（模擬二次啟動）驗證阿含歷史跑馬燈仍會播放，進標題頁點「繼續旅程」則略過電車直入地圖；確認零 console error、零 404，且畫面不含「2.5D」或「山海」。
-- **未驗證項目**：實體 iPad Safari 刪除舊捷徑後重新「加入主畫面」之實機安裝與啟動表現、實體揚聲器音效。
+- **未驗證項目**：實體裝置揚聲器音效。
 
 ---
 
