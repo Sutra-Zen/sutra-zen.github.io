@@ -18,7 +18,7 @@ import { REGIONAL_LANDMARKS } from '../game25D/regions.js?v=title-north-books-1'
 import { CONTINUOUS_SCENE as C, REGION_IDS, sourceToAtlas } from '../game25D/continuous/layout.js?v=continuous-world-1';
 import { createContinuousTerrain } from '../game25D/continuous/terrain.js?v=title-north-books-1';
 import { createContinuousNavigation } from '../game25D/continuous/navigation.js?v=title-north-books-1';
-import { createNorthseaTraveller } from '../game25D/northsea/traveller.js?v=title-north-books-1';
+import { createStorybookTraveller } from './traveller.js';
 import { mountContinuousArtwork } from '../game25D/continuous/artwork.js?v=title-north-books-1';
 import { migrateNorthseaPosition } from '../game25D/northsea/position-migration.js?v=northern-sea-row-2';
 import { getArrivalRegionYaw, getSavedRegionYaw } from '../game25D/arrival-facing.js?v=region-continuity-1';
@@ -97,6 +97,7 @@ export function createWorldController({
   let lastSave = 0;
   let lastTransport = 'walk';
   let ctaAction = null;
+  let refreshDockActionPill = () => {};
 
   const accessIdFor = id => {
     const m = DISPLAY_LANDMARKS.find(item => item.id === id);
@@ -1136,7 +1137,222 @@ export function createWorldController({
     return { x, z, magnitude: Math.min(len, 1) };
   }
 
-  // Single-screen panoramic overview map + 14-book progress timeline
+  // Plan A: 37 Factors of Awakening Practice Map (default) + Live Panoramic Overview tab + 14-Book Timeline
+  const dharmaMapHost = $('#ag-dharma-map');
+  const panoramaWrap = $('#ag-panorama-wrap');
+  const tabDharmaBtn = $('#ag-tab-dharma');
+  const tabPanoramaBtn = $('#ag-tab-panorama');
+  const overviewTitleEl = $('#ag-overview-title');
+  const overviewHintEl = $('#ag-overview-hint');
+  let overviewTab = 'dharma';
+
+  const DHARMA_PRACTICE_TIERS = [
+    {
+      label: '北境之海・五根・五力・七覺支（航海群島與覺支山群）',
+      gridClass: 'ag-dharma-tier__grid--north',
+      regions: [
+        {
+          regionId: 'northsea',
+          title: '五根・五力群島',
+          sub: '信・念・勤・定・慧 五島（對應第 12 本）',
+          landmarks: [
+            { id: 'faith-root-power', short: '信島・信根信力' },
+            { id: 'mindfulness-root-power', short: '念島・念根念力' },
+            { id: 'effort-root-power', short: '精進島・勤根勤力' },
+            { id: 'concentration-root-power', short: '定島・定根定力' },
+            { id: 'wisdom-root-power', short: '慧島・慧根慧力' },
+          ],
+        },
+        {
+          regionId: 'northsea',
+          title: '七覺支雪峰山群',
+          sub: '念・擇法・精進・喜・息・定・捨（對應第 13 本）',
+          landmarks: [
+            { id: 'mindfulness-awakening', short: '念覺支峰' },
+            { id: 'effort-awakening', short: '精進覺支峰' },
+            { id: 'concentration-awakening-group', short: '喜・息・定・捨山群' },
+            { id: 'discrimination-awakening', short: '擇法覺支峰' },
+          ],
+        },
+      ],
+    },
+    {
+      label: '主大陸・由東向西：四諦基礎 → 禪定止觀 → 四正勤 → 四念處 → 淨信入海',
+      gridClass: 'ag-dharma-tier__grid--mainland',
+      regions: [
+        {
+          regionId: 'fjord',
+          title: '淨信峽灣',
+          sub: '四不壞淨・六念・出海港',
+          landmarks: [
+            { id: 'confidence_lagoon', short: '四不壞淨港' },
+            { id: 'recollection_lighthouse', short: '六念燈塔' },
+          ],
+        },
+        {
+          regionId: 'sandsea',
+          title: '正念沙海',
+          sub: '四念處・破四顛倒',
+          landmarks: [
+            { id: 'mindfulness_pavilion', short: '四念處綠洲' },
+            { id: 'inversion_grove', short: '四顛倒古鏡群' },
+          ],
+        },
+        {
+          regionId: 'effort',
+          title: '精進平原',
+          sub: '四正勤・十善業道',
+          landmarks: [
+            { id: 'effort_garden', short: '四正勤花田' },
+            { id: 'wholesome_lake', short: '十善業道街' },
+          ],
+        },
+        {
+          regionId: 'bamboo',
+          title: '禪定竹林',
+          sub: '安那般那・四如意足・四禪',
+          landmarks: [
+            { id: 'breathing_grove', short: '安那般那竹徑' },
+            { id: 'endeavor_boathouse', short: '四如意足船塢' },
+            { id: 'jhana_water_garden', short: '四禪石窟' },
+          ],
+        },
+        {
+          regionId: 'wisdom',
+          title: '智慧王都',
+          sub: '四聖諦・五陰・六處・十二因緣・滅諦',
+          landmarks: [
+            { id: 'truth_wheel_ruin', short: '法輪遺跡（四諦）' },
+            { id: 'aggregates_lake', short: '苦諦五陰湖' },
+            { id: 'senses_lake', short: '苦諦六處瀑布' },
+            { id: 'dependent_origination_court', short: '十二因緣輪庭' },
+            { id: 'fruition_valley', short: '滅諦山花海' },
+          ],
+        },
+      ],
+    },
+    {
+      label: '南境半島・八正道（戒・定・慧貫通全島）',
+      gridClass: 'ag-dharma-tier__grid--south',
+      regions: [
+        {
+          regionId: 'peninsula',
+          title: '八正道半島 & 道諦驛站',
+          sub: '正見・正志・正語・正業・正命・正精進・正念・正定（對應第 5 本）',
+          landmarks: [
+            { id: 'path_station', short: '道諦八正道驛站' },
+            { id: 'path_bridge_wisdom', short: '正見・正志橋' },
+            { id: 'path_bridge_concentration', short: '正定橋' },
+            { id: 'path_bridge_effort_ethics', short: '正精進・正語・正業・正命廣場' },
+            { id: 'path_bridge_mindfulness', short: '正念橋' },
+          ],
+        },
+      ],
+    },
+  ];
+
+  function setOverviewTab(tab) {
+    overviewTab = tab === 'panorama' ? 'panorama' : 'dharma';
+    const isDharma = overviewTab === 'dharma';
+    if (dharmaMapHost) dharmaMapHost.hidden = !isDharma;
+    if (panoramaWrap) panoramaWrap.hidden = isDharma;
+    tabDharmaBtn?.classList.toggle('is-active', isDharma);
+    tabDharmaBtn?.setAttribute('aria-selected', String(isDharma));
+    tabPanoramaBtn?.classList.toggle('is-active', !isDharma);
+    tabPanoramaBtn?.setAttribute('aria-selected', String(!isDharma));
+    if (overviewTitleEl) {
+      overviewTitleEl.textContent = isDharma ? '三十七道品・修行地圖' : '繪本世界・實景全覽';
+    }
+    if (overviewHintEl) {
+      overviewHintEl.textContent = isDharma
+        ? '地理分區對應四聖諦與三十七道品七大科；點選已解鎖站點，小貓就會自動沿路前往。'
+        : '點擊全覽中的地標或下方 14 本進度軸，即可查看並沿路前往。';
+    }
+    if (!isDharma) requestAnimationFrame(fitOverviewArt);
+  }
+
+  tabDharmaBtn?.addEventListener('click', () => {
+    audioFx.playSoftUi();
+    setOverviewTab('dharma');
+  });
+  tabPanoramaBtn?.addEventListener('click', () => {
+    audioFx.playSoftUi();
+    setOverviewTab('panorama');
+  });
+
+  function renderDharmaMap() {
+    if (!dharmaMapHost) return;
+    const hereRegion = terrain.locate?.(position)?.regionId || 'wisdom';
+    dharmaMapHost.replaceChildren();
+
+    for (const tier of DHARMA_PRACTICE_TIERS) {
+      const section = document.createElement('section');
+      section.className = 'ag-dharma-tier';
+      const label = document.createElement('div');
+      label.className = 'ag-dharma-tier__label';
+      label.textContent = tier.label;
+      section.append(label);
+
+      const grid = document.createElement('div');
+      grid.className = `ag-dharma-tier__grid ${tier.gridClass}`;
+
+      for (const reg of tier.regions) {
+        const card = document.createElement('article');
+        const validItems = reg.landmarks.filter(item => entity(item.id));
+        const anyDone = validItems.some(item => {
+          const m = entity(item.id);
+          return Boolean(m?.bookId && logicalAccess(item.id).canReview);
+        });
+        const anyCurrent = validItems.some(item => accessIdFor(item.id) === progress.currentLandmarkId);
+        const isHere = reg.regionId === hereRegion;
+        card.className =
+          'ag-dharma-region' +
+          (anyDone ? ' is-lit' : '') +
+          (anyCurrent || isHere ? ' is-current-region' : '');
+
+        const head = document.createElement('div');
+        head.className = 'ag-dharma-region__head';
+        head.innerHTML =
+          `<div><h3 class="ag-dharma-region__title">${reg.title}</h3><p class="ag-dharma-region__sub">${reg.sub}</p></div>` +
+          (isHere ? '<span class="ag-dharma-here">小貓在此</span>' : '');
+        card.append(head);
+
+        const nodesWrap = document.createElement('div');
+        nodesWrap.className = 'ag-dharma-nodes';
+        for (const item of validItems) {
+          const m = entity(item.id);
+          const a = logicalAccess(item.id);
+          const isDone = Boolean(m.bookId && a.canReview);
+          const isCurrent = accessIdFor(item.id) === progress.currentLandmarkId;
+          const revealed = a.revealed || m.alwaysNamed === true;
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className =
+            'ag-dharma-node' +
+            (item.id === mapSelected ? ' is-selected' : '') +
+            (isDone ? ' is-done' : '') +
+            (isCurrent ? ' is-current' : '') +
+            (!a.canEnter ? ' is-locked' : '');
+          btn.dataset.dharmaDestination = item.id;
+          const icon = isDone ? '✓' : isCurrent ? '★' : a.canEnter ? '✦' : '🔒';
+          btn.textContent = `${icon} ${revealed ? item.short : '尚未揭曉'}`;
+          btn.addEventListener('click', () => {
+            audioFx.playSoftUi();
+            mapSelected = item.id;
+            renderOverviewSelection();
+            if (!a.canEnter) audioFx.playLandmarkLocked();
+          });
+          nodesWrap.append(btn);
+        }
+        card.append(nodesWrap);
+        grid.append(card);
+      }
+
+      section.append(grid);
+      dharmaMapHost.append(section);
+    }
+  }
+
   function fitOverviewArt() {
     const copy = overviewArtHost?.querySelector('.continuous-art.map-copy');
     if (!copy || !overviewArtHost) return;
@@ -1197,14 +1413,18 @@ export function createWorldController({
       you.style.top = (kittyPixel.y / C.height) * 100 + '%';
     }
 
+    renderDharmaMap();
     renderTimeline();
     renderOverviewSelection();
-    requestAnimationFrame(fitOverviewArt);
+    if (overviewTab === 'panorama') requestAnimationFrame(fitOverviewArt);
   }
 
   function renderOverviewSelection() {
     for (const pin of overview.querySelectorAll('.ag-map-pin')) {
       pin.classList.toggle('is-selected', pin.dataset.destination === mapSelected);
+    }
+    for (const node of overview.querySelectorAll('.ag-dharma-node')) {
+      node.classList.toggle('is-selected', node.dataset.dharmaDestination === mapSelected);
     }
     const m = entity(mapSelected);
     const a = logicalAccess(mapSelected);
@@ -1221,7 +1441,7 @@ export function createWorldController({
           ? m.copy
           : a.canReview
             ? '此站繪本已讀完，可沿路重遊或直接複習。'
-            : '點擊「沿路前往」，小貓會沿道路走往這一站。'
+            : '點擊「沿路前往此站」，小貓會沿道路走往這一站。'
         : lockedMessage(mapSelected);
     }
     if (goBtn) {
@@ -1285,9 +1505,9 @@ export function createWorldController({
     afterOverviewClose = null;
     stop();
     mapSelected = selected;
+    setOverviewTab('dharma');
     renderOverview();
     if (!overview.open) overview.showModal();
-    requestAnimationFrame(fitOverviewArt);
   }
 
   $('#map-close')?.addEventListener('click', () => overview?.close());
@@ -1414,28 +1634,52 @@ export function createWorldController({
     progressObserver?.disconnect();
     if (disposed) return;
 
-    // Mount the narrower Six-Senses Waterfall wooden plank footbridge patch in both live world and overview copies
-    // (Wisdom piece atlas origin: x=9397.5, y=2251.25, sourceScale=1.25; native patch box: x=190..1010, y=155..295).
-    const narrowBridgeUrl = new URL('./assets/wisdom-narrow-bridge-patch.png', import.meta.url).href;
-    for (const host of [world, overviewArtHost]) {
-      const artRoot = host?.querySelector?.('.continuous-art');
-      if (!artRoot) continue;
-      const patch = document.createElement('img');
-      patch.className = 'ag-narrow-waterfall-bridge';
-      patch.src = narrowBridgeUrl;
-      patch.alt = '';
-      patch.draggable = false;
-      patch.decoding = 'async';
-      Object.assign(patch.style, {
-        position: 'absolute',
+    // Mount local artwork bridge upgrades on both live world and overview copies (never touching game25D/):
+    // 1) Narrower Six-Senses Waterfall wooden plank footbridge (Wisdom atlas origin 9397.5, 2251.25; native 190..1010, 155..295)
+    // 2) Rail-free Bamboo stream wooden plank bridge (Bamboo atlas origin 7127.5, 2370; native 532..772, 370..515)
+    const bridgePatches = [
+      {
+        cls: 'ag-narrow-waterfall-bridge',
+        url: new URL('./assets/wisdom-narrow-bridge-patch.png', import.meta.url).href,
         left: '9635px',
         top: '2445px',
         width: '1025px',
         height: '175px',
-        pointerEvents: 'none',
-        zIndex: '2',
-      });
-      artRoot.append(patch);
+      },
+      {
+        cls: 'ag-railless-bamboo-bridge',
+        url: new URL('./assets/bamboo-railless-bridge-patch.png', import.meta.url).href,
+        left: '7792.5px',
+        top: '2832.5px',
+        width: '300px',
+        height: '181.25px',
+      },
+    ];
+    for (const host of [world, overviewArtHost]) {
+      const artRoot = host?.querySelector?.('.continuous-art');
+      if (!artRoot) continue;
+      for (const spec of bridgePatches) {
+        const patch = document.createElement('img');
+        patch.className = spec.cls;
+        patch.src = spec.url;
+        patch.alt = '';
+        patch.draggable = false;
+        patch.decoding = 'async';
+        Object.assign(patch.style, {
+          position: 'absolute',
+          left: spec.left,
+          top: spec.top,
+          width: spec.width,
+          height: spec.height,
+          pointerEvents: 'none',
+          zIndex: '2',
+        });
+        artRoot.append(patch);
+      }
+    }
+    // Remove old Bamboo bridge front-handrail occluder cutouts so they never float over the new rail-free bridge
+    for (const oldRail of world.querySelectorAll('[data-occluder^="bamboo:wood-bridge-near-rail-"]')) {
+      oldRail.style.display = 'none';
     }
 
     // Sandsea companions (Sloth & Restlessness)
@@ -1493,7 +1737,7 @@ export function createWorldController({
       if (Number.isFinite(hull.hullYaw)) initialYaw = hull.hullYaw;
     }
 
-    traveller = createNorthseaTraveller(
+    traveller = createStorybookTraveller(
       THREE,
       {
         host: actorScaleWrap || actor,
@@ -1504,12 +1748,65 @@ export function createWorldController({
         phone: innerWidth < 650,
         maxPixelRatio: 2,
       },
-      { terrain, scene: C },
+      { terrain, scene: C, modelStyle: loadPrefs().modelStyle },
     );
+
+    window.addEventListener('sutrazen:ag-prefs', e => {
+      if (e.detail?.modelStyle) {
+        traveller?.setModelStyle?.(e.detail.modelStyle);
+      }
+    });
 
     traveller.element.addEventListener('webglcontextlost', e => {
       e.preventDefault();
       if (!disposed) onError?.('小貓暫時無法顯示，請重新載入。');
+    });
+
+    // 1-Tap nearby dock landing pill (prevents accidental disembark when sailing through narrow 淨信峽灣 harbor channel)
+    const dockBtn = $('#ag-dock-action');
+    const dockBtnLabel = $('#ag-dock-action-label');
+    let activeDockLink = null;
+
+    function findNearbyLandingLink() {
+      if (!terrain.isSailing(position) || !Array.isArray(terrain.transportLinks)) return null;
+      let best = null;
+      for (const link of terrain.transportLinks) {
+        if (link.modeFrom !== 'boat' || link.modeTo !== 'walk') continue;
+        const dFrom = Math.hypot(position.x - link.from.x, position.z - link.from.z);
+        const dTo = Math.hypot(position.x - link.to.x, position.z - link.to.z);
+        if (dFrom > 9.0 && dTo > 9.5) continue;
+        if (!terrain.validTransportLink?.(link)) continue;
+        const score = Math.min(dFrom, dTo);
+        if (!best || score < best.score) best = { link, score };
+      }
+      return best?.link || null;
+    }
+
+    function updateDockActionPill() {
+      if (!dockBtn) return;
+      activeDockLink = !autoWalk && canControl() ? findNearbyLandingLink() : null;
+      dockBtn.hidden = !activeDockLink;
+      if (activeDockLink && dockBtnLabel) {
+        const dockInfo = (terrain.boardingAreas || []).find(d => d.id === activeDockLink.dockId);
+        dockBtnLabel.textContent = dockInfo?.label ? `靠岸下船（${dockInfo.label}）` : '靠岸下船';
+      }
+    }
+
+    dockBtn?.addEventListener('click', () => {
+      if (!canControl() || !activeDockLink) return;
+      audioFx.unlock();
+      audioFx.playSoftUi();
+      cancelAuto();
+      const target = activeDockLink.to;
+      Object.assign(position, { x: target.x, z: target.z, y: terrain.heightAt(target.x, target.z) ?? target.y ?? 0 });
+      traveller.update({ position, distance: 0, moving: false, dt: 0, now: performance.now(), displayScale: view.scale, teleport: true, yaw: activeDockLink.yaw });
+      updateActorContrastMode();
+      updateView();
+      updatePrimaryCta();
+      placeActor();
+      updateDockActionPill();
+      savePosition();
+      toast('小貓已靠岸下船，可自由步行探索。');
     });
 
     view.scale = defaultScale();
@@ -1525,6 +1822,8 @@ export function createWorldController({
     traveller.render(now);
 
     ready = true;
+    refreshDockActionPill = updateDockActionPill;
+    updateDockActionPill();
     $('#wisdom-loading').hidden = true;
     document.body.dataset.agWorldState = 'ready';
     onReady?.();
@@ -1544,8 +1843,10 @@ export function createWorldController({
         currentLandmarkId: progress.currentLandmarkId,
         completedIds: progress.completedIds,
         transport: terrain.isSailing(position) ? 'boat' : 'walk',
+        modelStyle: traveller?.getModelStyle?.() || 'storybook',
         joystickVisible: !stickWrap?.hidden,
         overviewOpen: Boolean(overview?.open),
+        dockActionVisible: Boolean(dockBtn && !dockBtn.hidden),
         ctaText: ctaButton?.textContent?.trim() || '',
         autoWalk: {
           active: Boolean(autoWalk),
@@ -1585,8 +1886,22 @@ export function createWorldController({
         const speed = movementSpeed();
         const delta = { x: c.x * speed * dt, z: c.z * speed * dt };
         const intended = { x: position.x + delta.x, z: position.z + delta.z };
-        transportTransition =
+        const candidateTransition =
           dt > 0 ? terrain.transportTransition?.(position, intended, { yaw: traveller.getYaw?.() }) ?? null : null;
+        // When sailing manually, require deliberate straight-in intent toward the quay (dot >= 0.86 & close to pier)
+        // so sailing horizontally through the narrow 淨信峽灣 harbor channel past 六念燈塔 never accidentally yanks ashore.
+        if (candidateTransition && candidateTransition.modeFrom === 'boat' && candidateTransition.modeTo === 'walk') {
+          const lx = candidateTransition.to.x - position.x;
+          const lz = candidateTransition.to.z - position.z;
+          const ldist = Math.hypot(lx, lz);
+          const dlen = Math.hypot(delta.x, delta.z) || 1;
+          const align = ldist > 1e-6 ? (delta.x * lx + delta.z * lz) / (dlen * ldist) : 0;
+          if (align >= 0.86 && ldist <= 5.4) {
+            transportTransition = candidateTransition;
+          }
+        } else {
+          transportTransition = candidateTransition;
+        }
         if (transportTransition) {
           Object.assign(position, transportTransition.to);
           blocked = false;
@@ -1697,6 +2012,7 @@ export function createWorldController({
         updateView();
         updatePrimaryCta();
         placeActor();
+        updateDockActionPill();
       }
       traveller.render(ts);
 
@@ -1726,6 +2042,7 @@ export function createWorldController({
       if (ready) {
         updatePrimaryCta();
         updateView();
+        refreshDockActionPill();
       }
     },
     refreshProgress,

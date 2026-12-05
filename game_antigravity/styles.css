@@ -1,5 +1,6 @@
 /* game_antigravity — Warm Picture-Book UI, Live 2.5D Exploration & Overlays */
 :root {
+  background: #0d161e !important;
   --ag-gold-1: #f7d47c;
   --ag-gold-2: #e3a83d;
   --ag-gold-3: #c7831e;
@@ -23,9 +24,29 @@ body.ag-app {
   margin: 0;
   padding: 0;
   overflow: hidden;
-  background: #14364a;
+  background: #0d161e !important;
   color: var(--ag-ink);
   font-family: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
+}
+
+/* iPadOS/iOS standalone PWA with black-translucent status bar: 100% / 100dvh stops 24px short of the bottom;
+   100lvh covers the entire physical screen edge-to-edge without any bottom strip. */
+@media all and (display-mode: standalone) {
+  html,
+  body.ag-app,
+  #wisdom-stage {
+    height: 100vh !important;
+    height: 100lvh !important;
+    min-height: 100lvh !important;
+  }
+}
+
+html.ag-standalone,
+html.ag-standalone body.ag-app,
+html.ag-standalone #wisdom-stage {
+  height: 100vh !important;
+  height: 100lvh !important;
+  min-height: 100lvh !important;
 }
 
 .ag-app [hidden] {
@@ -1375,6 +1396,236 @@ body.ag-story-open #ag-hud {
   }
   .ag-title__card {
     padding: 24px 20px;
+  }
+}
+
+/* ---------- Contextual 1-Tap Dock Transfer Pill ---------- */
+.ag-dock-btn {
+  position: absolute;
+  right: max(16px, env(safe-area-inset-right));
+  bottom: calc(92px + env(safe-area-inset-bottom));
+  z-index: 12;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 46px;
+  padding: 9px 18px;
+  border: 1.5px solid rgba(154, 234, 216, 0.82);
+  border-radius: 999px;
+  background: linear-gradient(180deg, rgba(24, 62, 68, 0.94), rgba(14, 38, 44, 0.96));
+  color: #e9fff9;
+  font: 800 15px/1.25 inherit;
+  box-shadow: 0 8px 22px rgba(4, 12, 18, 0.45);
+  pointer-events: auto;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: transform 0.14s ease, filter 0.14s ease;
+}
+
+.ag-dock-btn:hover {
+  filter: brightness(1.1);
+  transform: translateY(-1px);
+}
+
+/* ---------- Plan A: 37 Factors of Awakening Practice Map & Tabs ---------- */
+.ag-map-tabs {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px;
+  border-radius: 13px;
+  background: rgba(8, 14, 19, 0.72);
+  border: 1px solid rgba(247, 219, 152, 0.32);
+  gap: 3px;
+}
+
+.ag-map-tab {
+  min-height: 36px;
+  padding: 6px 13px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--ag-muted);
+  font: 700 13.5px/1.25 inherit;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: background 0.14s ease, color 0.14s ease;
+}
+
+.ag-map-tab.is-active {
+  background: linear-gradient(180deg, var(--ag-gold-1), var(--ag-gold-2));
+  color: var(--ag-gold-ink);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.28);
+}
+
+.ag-dharma-map {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 7px 9px;
+  border-radius: 16px;
+  border: 1px solid rgba(247, 219, 152, 0.28);
+  background:
+    radial-gradient(circle at 18% 12%, rgba(44, 114, 122, 0.22), transparent 44%),
+    radial-gradient(circle at 84% 78%, rgba(196, 138, 42, 0.16), transparent 46%),
+    linear-gradient(180deg, rgba(16, 26, 33, 0.96), rgba(12, 20, 26, 0.98));
+  overflow-y: auto;
+  max-height: min(60dvh, 540px);
+}
+
+.ag-dharma-tier {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.ag-dharma-tier__label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: #f3d796;
+  padding: 0 2px;
+}
+
+.ag-dharma-tier__grid {
+  display: grid;
+  gap: 6px;
+}
+
+.ag-dharma-tier__grid--north {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.ag-dharma-tier__grid--mainland {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.ag-dharma-tier__grid--south {
+  grid-template-columns: 1fr;
+}
+
+.ag-dharma-region {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 6px 8px;
+  border-radius: 11px;
+  border: 1px solid rgba(255, 240, 202, 0.16);
+  background: rgba(22, 34, 42, 0.72);
+  transition: border-color 0.16s ease, box-shadow 0.16s ease, background 0.16s ease;
+}
+
+.ag-dharma-region.is-lit {
+  border-color: rgba(139, 224, 197, 0.56);
+  background: linear-gradient(180deg, rgba(24, 58, 56, 0.72), rgba(16, 38, 40, 0.82));
+  box-shadow: 0 0 18px rgba(102, 212, 180, 0.14);
+}
+
+.ag-dharma-region.is-current-region {
+  border-color: rgba(247, 212, 124, 0.78);
+  box-shadow: 0 0 0 1px rgba(247, 212, 124, 0.35), 0 6px 18px rgba(214, 152, 40, 0.18);
+}
+
+.ag-dharma-region__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 5px;
+}
+
+.ag-dharma-region__title {
+  margin: 0;
+  font-size: 12.5px;
+  font-weight: 800;
+  color: #fff6dc;
+  line-height: 1.2;
+}
+
+.ag-dharma-region__sub {
+  margin: 1px 0 0;
+  font-size: 11px;
+  color: #b7d2cc;
+  line-height: 1.22;
+}
+
+.ag-dharma-here {
+  flex: none;
+  padding: 1.5px 6px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #f7d47c, #df9c2c);
+  color: #291805;
+  font-size: 10.5px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.ag-dharma-nodes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.ag-dharma-node {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 26px;
+  padding: 2.5px 7.5px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 240, 200, 0.22);
+  background: rgba(11, 18, 24, 0.78);
+  color: #efe6d0;
+  font: 700 11.5px/1.2 inherit;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: transform 0.12s ease, border-color 0.12s ease, background 0.12s ease;
+}
+
+.ag-dharma-node:hover {
+  border-color: rgba(247, 212, 124, 0.72);
+  transform: translateY(-1px);
+}
+
+.ag-dharma-node.is-selected {
+  outline: 2px solid #fff0b8;
+  outline-offset: 1px;
+}
+
+.ag-dharma-node.is-done {
+  border-color: rgba(139, 224, 197, 0.68);
+  background: rgba(28, 76, 68, 0.88);
+  color: #e4fff6;
+}
+
+.ag-dharma-node.is-current {
+  border-color: #f7d47c;
+  background: linear-gradient(180deg, rgba(242, 196, 94, 0.95), rgba(208, 144, 38, 0.95));
+  color: #291704;
+}
+
+.ag-dharma-node.is-locked {
+  opacity: 0.72;
+  color: #c2bba8;
+}
+
+@media (max-width: 900px) {
+  .ag-dharma-tier__grid--mainland {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .ag-dharma-tier__grid--north,
+  .ag-dharma-tier__grid--mainland {
+    grid-template-columns: 1fr;
+  }
+  .ag-dock-btn {
+    right: 12px;
+    bottom: calc(76px + env(safe-area-inset-bottom));
+    padding: 8px 14px;
+    font-size: 14px;
   }
 }
 

@@ -21,8 +21,34 @@
 
 ## 改版紀錄（由新到舊）
 
+### v1.3（2026-12-05）— 全新繪本風 3D 小貓與木船 v2、方案 A 三十七道品修行地圖、iPad PWA 底部滿版修復、14 本繪本防遮擋＋完成鈕高對比、淨信峽灣防誤上岸＋靠岸鈕、禪定竹林無扶手木板橋
+- **分支／PR**：`feat/game-antigravity-v13-3d-dharma-map-reader-polish`（基於 `main` `9fbf8b5679e5cebbec7cd7704bb5a176e0ea4382`）
+- **變更內容**：
+  1. **繪本風 3D 小貓 v2 與彩繪木帆船 v2 上線**（`game_antigravity/storybook-models.js`、`traveller.js`、`prefs.js`、`app.js`、`index.html`）：
+     - 全新自建精細 Three.js 繪本風小貓（暖金兜帽斗篷、紅圍巾、木釦、背包與佛經捲軸、圓潤絨耳與星光琥珀眼、走路擺手擺尾動畫）與彩繪雙層木船（木紋船身、暖光船首燈籠與 PointLight、條紋竹篷船艙、舵槳、坐於紅墊上的小貓）。
+     - 設定視窗新增「新版繪本風 3D 小貓與木船」開關（預設開啟），隨時一鍵切換對照原版 3D 模型並記憶於 `sutrazen.ag.prefs.v1`。
+  2. **地圖改採方案 A「三十七道品・修行地圖」**（`game_antigravity/index.html`、`world.js`、`styles.css`）：
+     - 預設開啟統一色調的「三十七道品・修行地圖」（零拼接色差），將北境之海（五根五力群島、七覺支雪峰）、主大陸五區（淨信峽灣→正念沙海→精進平原→禪定竹林→智慧王都）與南境半島（八正道）對照四聖諦與三十七道品七大科，隨進度即時亮燈並標註「小貓在此」；頂部提供「道品修行圖／實景全覽」切換鍵。
+  3. **iPadOS standalone PWA 底部安全區滿版修復**（`game_antigravity/manifest.webmanifest`、`styles.css`、`reader.css`、`index.html`、`reader.html`、`city.html`、`shelf.html`）：
+     - 查明 iPadOS `black-translucent` 狀態列下 `100%`/`100dvh` 會在底部留下約 24px 露底條並透出舊青綠色；全面將 `:root`、manifest `background_color`/`theme_color` 與各頁 `theme-color` 統一改為深海岩藍 `#0d161e`，並加入 pre-paint `html.ag-standalone` 偵測與 `@media (display-mode: standalone)` 的 `100lvh !important` 滿版延伸。
+  4. **閱讀器「完成這本」高對比修復＋14 本繪本全面防遮擋**（`game_antigravity/reader.css`、`reader.js`）：
+     - 修正 `.ag-nav-arrow:hover:not(:disabled)` 覆蓋 `.ag-nav-arrow--next.is-finish` 導致右下「完成這本 ✓／複習完畢 ✓」在 hover/tap 時深棕字配深灰底看不清的問題，確保始終維持亮暖金底＋深褐高對比文字。
+     - 針對《五陰》第 51 頁星空總結（`.summary-scene` / `#art-summary`）與第 54 頁結語、心經頁及所有純文字頁加入 `.ag-inner-text-page` 滿版背景與安全留白，避開頂部工具列與左右翻頁箭頭且完整顯示不裁切。
+     - 新增 `avoidOverlayLabelCollisions()` 動態檢查 14 本繪本內頁的網頁教學疊字，僅將確實與頂部旁白、底部經文或翻頁鍵碰撞的疊字微幅平移避開，未遮擋者維持原座標。
+  5. **淨信峽灣・六念燈塔窄航道防誤上岸＋「⚓ 靠岸下船」快捷鍵**（`game_antigravity/world.js`、`index.html`、`styles.css`）：
+     - 手動操船行經窄航道時改為需明確朝碼頭方向直駛（`align >= 0.86` 且距離 `<= 5.4`）才自動靠岸，橫向通過六念燈塔旁水道不再意外吸上岸。
+     - 船隻靠近任何合法碼頭時，於右下主按鈕上方浮現獨立「⚓ 靠岸下船（碼頭名）」單鍵，一點即穩妥登陸。
+  6. **禪定竹林溪流木橋改為無扶手木板橋**（`game_antigravity/assets/bamboo-railless-bridge-patch.png`、`world.js`）：
+     - 以 240×145 羽化 RGBA 局部重繪貼圖移除原有前景木扶手並改為清爽無扶手原木板橋，同時隱藏舊有 3 個扶手前景遮罩（`bamboo:wood-bridge-near-rail-*`），避免小貓過橋時破圖；不動原 `game25D/` 資產。
+- **驗證紀錄**：
+  - `node --check game_antigravity/*.js`、`jq . game_antigravity/manifest.webmanifest`、`python3 -B scripts/build-seo.py --check` 全部通過；原 `game/`、`game25D/`、`play/`、14 本繪本原檔與 Google 驗證檔未更動。
+  - Playwright Chromium（`1180×820`）端對端驗證與逐張截圖檢視通過：新版繪本 3D 小貓 v2／木船 v2 實景清晰、方案 A 三十七道品修行地圖三層全顯零捲動且進度亮燈正常、淨信峽灣航道浮現「⚓ 靠岸下船」且點擊即平順登陸、禪定竹林無扶手木板橋貼圖無縫且舊扶手遮罩隱藏、《五陰》第 51 頁總結不遮擋不裁切、第 54 頁「複習完畢 ✓」hover 高對比清晰；零 console error、零失敗請求。
+- **未驗證項目**：實體 iPadOS standalone PWA 底部 `100lvh` 全螢幕實機目視、實體觸控手感與揚聲器音效。
+
+---
+
 ### v1.2（2026-12-05）— 修正 iPad PWA 底部綠條、船隻碼頭卡住與跨水尋路失敗、六處瀑布木板橋改窄、強化觸控點地尋路
-- **分支／PR**：`fix/game-antigravity-v12-viewport-boat-bridge`（基於 `main` `a02387e92649e91908533bb074f37f0bce035776`）
+- **分支／PR／上線證明**：`fix/game-antigravity-v12-viewport-boat-bridge` → [PR #166](https://github.com/Sutra-Zen/sutra-zen.github.io/pull/166)（merge SHA `9fbf8b5679e5cebbec7cd7704bb5a176e0ea4382`，Pages run [`47530788969`](https://github.com/Sutra-Zen/sutra-zen.github.io/actions/runs/47530788969) 已上線驗證 HTTP 200）
 - **變更內容**：
   1. **消除 iPad PWA 底部深綠條**：在 `game_antigravity/styles.css` 將 `html, body.ag-app` 與 `#wisdom-stage` 改為 `position: fixed; inset: 0; width: 100%; height: 100%;`（覆蓋原 `game25D/region.css` 的 `height: 100dvh`，避免 iPadOS standalone 底部 Home 指示區露出底色），並於 `world.js` 監聽 `window.visualViewport` resize。
   2. **船隻靠岸防卡住與滑岸脫困**：在 `game_antigravity/world.js` 新增 `solveBoatAssistedMotion`，手動操作與自動航行遇碼頭／狹灣轉向受阻時，先保留當前合法船頭角平移離岸，再依偏角順沿水岸滑行，避免船隻在淨信峽灣等窄灣卡死。

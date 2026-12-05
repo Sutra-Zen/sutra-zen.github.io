@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="robots" content="noindex,nofollow">
-  <meta name="theme-color" content="#1e3d3a">
+  <meta name="theme-color" content="#0d161e">
   <title>佛陀的解憂之旅｜SutraZen 繪本世界</title>
   <link rel="manifest" href="./manifest.webmanifest">
   <link rel="icon" href="../game/icons/icon-192.png">
@@ -13,6 +13,11 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="解憂之旅">
+  <script>
+    if (window.navigator.standalone || window.matchMedia?.('(display-mode: standalone)').matches) {
+      document.documentElement.classList.add('ag-standalone');
+    }
+  </script>
   <link rel="stylesheet" href="../game25D/region.css?v=continuous-world-1">
   <link rel="stylesheet" href="../game25D/northsea/chart-art.css?v=northern-sea-row-2">
   <link rel="stylesheet" href="../game25D/continuous/continuous.css?v=title-north-books-1">
@@ -67,6 +72,12 @@
         <div id="wisdom-stick"></div>
       </div>
 
+      <!-- Contextual 1-Tap Dock Transfer Pill (shown when sailing right beside a pier) -->
+      <button type="button" id="ag-dock-action" class="ag-dock-btn" hidden>
+        <span aria-hidden="true">⚓</span>
+        <span id="ag-dock-action-label">靠岸下船</span>
+      </button>
+
       <!-- Single Contextual Primary CTA at Bottom-Right -->
       <button type="button" id="ag-primary-cta" class="ag-cta" data-cta-mode="guide" disabled>
         <span class="ag-cta__icon" aria-hidden="true">🧭</span>
@@ -118,24 +129,32 @@
     </div>
   </section>
 
-  <!-- Single-Screen Panoramic Overview Map + 14-Book Progress Timeline -->
+  <!-- Plan A: 37 Factors of Awakening Practice Map (default) + Panoramic Overview Toggle + 14-Book Timeline -->
   <dialog id="ag-overview-dialog" class="ag-overview" aria-labelledby="ag-overview-title">
     <div class="ag-overview__shell">
       <header class="ag-overview__header">
         <div>
-          <h2 id="ag-overview-title">繪本世界・單屏全景地圖</h2>
-          <p class="ag-overview__hint">點擊全景中的地標或下方 14 本進度軸，即可查看並沿路前往。</p>
+          <h2 id="ag-overview-title">三十七道品・修行地圖</h2>
+          <p id="ag-overview-hint" class="ag-overview__hint">地理分區對應四聖諦與三十七道品七大科；點選已解鎖站點，小貓就會自動沿路前往。</p>
         </div>
         <div class="ag-overview__header-actions">
+          <div class="ag-map-tabs" role="tablist" aria-label="地圖檢視切換">
+            <button type="button" id="ag-tab-dharma" class="ag-map-tab is-active" role="tab" aria-selected="true">道品修行圖</button>
+            <button type="button" id="ag-tab-panorama" class="ag-map-tab" role="tab" aria-selected="false">實景全覽</button>
+          </div>
           <button type="button" id="ag-btn-overview-city" class="ag-chip-btn">🏰 六門城池</button>
           <button type="button" id="ag-btn-overview-shelf" class="ag-chip-btn">📚 繪本書架</button>
           <button type="button" id="map-close" class="ag-chip-btn ag-chip-btn--close">回到小貓</button>
         </div>
       </header>
 
-      <div class="ag-overview__map-wrap">
+      <!-- Default View: Cohesive 37 Factors of Awakening Practice Map -->
+      <div id="ag-dharma-map" class="ag-dharma-map" role="tabpanel" aria-labelledby="ag-tab-dharma"></div>
+
+      <!-- Optional Secondary View: Live Stitched Panoramic Overview -->
+      <div id="ag-panorama-wrap" class="ag-overview__map-wrap" role="tabpanel" aria-labelledby="ag-tab-panorama" hidden>
         <div id="wisdom-map-image" class="ag-overview__canvas">
-          <img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" width="1964" height="801" alt="繪本世界單屏全景">
+          <img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" width="1964" height="801" alt="繪本世界實景全覽">
           <div id="map-marks"></div>
           <span id="map-you" title="小貓目前位置">小貓</span>
         </div>
@@ -172,7 +191,11 @@
     <p id="ag-settings-status" class="ag-settings__status" role="status" hidden></p>
 
     <section class="ag-settings__group">
-      <h3>操作與聲音</h3>
+      <h3>操作、外觀與聲音</h3>
+      <label class="ag-toggle">
+        <input type="checkbox" id="ag-pref-storybook-model" checked>
+        <span>新版繪本 3D 小貓與彩繪木船（取消可切回原版模型）</span>
+      </label>
       <label class="ag-toggle">
         <input type="checkbox" id="ag-pref-sfx" checked>
         <span>點擊尋路與地標輕柔音效</span>
