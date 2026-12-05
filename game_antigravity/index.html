@@ -5,10 +5,14 @@
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="robots" content="noindex,nofollow">
   <meta name="theme-color" content="#1e3d3a">
-  <title>佛陀的解憂之旅｜SutraZen 繪本山海</title>
-  <link rel="manifest" href="../game/manifest.webmanifest">
+  <title>佛陀的解憂之旅｜SutraZen 繪本世界</title>
+  <link rel="manifest" href="./manifest.webmanifest">
   <link rel="icon" href="../game/icons/icon-192.png">
   <link rel="apple-touch-icon" href="../game/icons/apple-touch-icon.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="解憂之旅">
   <link rel="stylesheet" href="../game25D/region.css?v=continuous-world-1">
   <link rel="stylesheet" href="../game25D/northsea/chart-art.css?v=northern-sea-row-2">
   <link rel="stylesheet" href="../game25D/continuous/continuous.css?v=title-north-books-1">
@@ -17,26 +21,26 @@
   <link rel="stylesheet" href="./styles.css">
   <script type="importmap">{"imports":{"three":"../game3D/vendor/three.module.min.js"}}</script>
 </head>
-<body class="painted-region continuous-world ag-app" data-ag-screen="title" data-ag-world-state="loading">
-  <!-- Live 2.5D Continuous World (preloads immediately in background behind title/cutscenes) -->
-  <main id="wisdom-stage" tabindex="0" aria-label="繪本山海 2.5D 世界，可點擊道路尋路或使用方向鍵探索">
+<body class="painted-region continuous-world ag-app" data-ag-screen="prologue" data-ag-world-state="loading">
+  <!-- Live Continuous World (preloads immediately in background behind prologue/title/cutscenes) -->
+  <main id="wisdom-stage" tabindex="0" aria-label="佛法繪本世界地圖，可點擊道路尋路或使用方向鍵探索">
     <div id="wisdom-world">
-      <img id="wisdom-art" src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" width="1964" height="801" alt="連續相接的佛法繪本山海地圖">
+      <img id="wisdom-art" src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" width="1964" height="801" alt="連續相接的佛法繪本世界地圖">
       <div id="ag-ripples" aria-hidden="true"></div>
       <div id="wisdom-actor" aria-hidden="true">
         <span id="ag-kitten-halo" aria-hidden="true"></span>
         <div id="ag-actor-scale"></div>
       </div>
       <div id="wisdom-foreground" aria-hidden="true"></div>
-      <div id="wisdom-labels" aria-label="山海地標"></div>
+      <div id="wisdom-labels" aria-label="地圖地標"></div>
     </div>
 
-    <!-- Live 2.5D HUD (hidden on Title Screen) -->
+    <!-- Live Map HUD (hidden during Prologue/Title) -->
     <div id="ag-hud" hidden>
       <div class="ag-top-left">
         <section class="wisdom-task ag-quest-card" aria-label="目前主線進度">
           <div class="ag-quest-card__meta">
-            <p class="ag-region-tag">繪本山海・智慧王都</p>
+            <p class="ag-region-tag">繪本世界・智慧王都</p>
             <span id="ag-hud-progress" class="ag-progress-chip">0 / 14</span>
           </div>
           <h1 id="quest-title">主線：法輪遺跡</h1>
@@ -75,29 +79,29 @@
       <p id="wisdom-status" class="ag-toast" role="status" hidden></p>
     </div>
 
-    <!-- Live 2.5D Story Overlay & Doubt Stage -->
+    <!-- Live Story Overlay & Doubt Stage -->
     <div id="ag-doubt-layer" class="ag-doubt-layer" aria-hidden="true" hidden></div>
     <section id="ag-story-host" class="ag-story-host" aria-label="主線故事對話" hidden></section>
 
-    <!-- Non-blocking world loader (shown only if user enters world before background preload completes) -->
+    <!-- Non-blocking world loader (shown only if user enters map before background preload completes) -->
     <section id="wisdom-loading" class="ag-loading" role="status" hidden>
       <div class="ag-loading__card">
-        <h2>正在展開繪本山海……</h2>
-        <p>正在準備 2.5D 山海地景與小貓……</p>
+        <h2>正在展開繪本世界……</h2>
+        <p>正在準備地圖與小貓……</p>
       </div>
     </section>
   </main>
 
-  <!-- Warm Picture-Book Title Screen (sits over preloading 2.5D world) -->
-  <section id="ag-title" class="ag-title" aria-labelledby="ag-title-heading">
+  <!-- Warm Picture-Book Title Screen (sits over preloading world) -->
+  <section id="ag-title" class="ag-title" aria-labelledby="ag-title-heading" hidden>
     <img class="ag-title__fallback-art" src="../play/assets/CC1A7C32-0620-4DB2-BCD2-A9457A83C259.jpeg" alt="" aria-hidden="true">
     <div class="ag-title__veil" aria-hidden="true"></div>
     <div class="ag-title__card">
       <p class="ag-title__eyebrow">SutraZen · 阿含佛法繪本旅程</p>
       <h1 id="ag-title-heading" class="ag-title__heading">佛陀的解憂之旅</h1>
       <p class="ag-title__subtitle">療癒系佛法繪本遊戲</p>
-      <p class="ag-title__tagline">跟著小貓走進 2.5D 繪本山海，讀懂煩惱，練習放下。</p>
-      <p id="ag-title-progress" class="ag-title__progress">14 本阿含繪本・2.5D 繪本山海</p>
+      <p class="ag-title__tagline">跟著小貓走進繪本世界，讀懂煩惱，練習放下。</p>
+      <p id="ag-title-progress" class="ag-title__progress">14 本阿含繪本・繪本世界</p>
 
       <div class="ag-title__actions">
         <button type="button" id="ag-title-start" class="ag-gold-btn">踏上解憂旅程</button>
@@ -109,7 +113,7 @@
 
       <p id="ag-preload-pill" class="ag-preload-pill" data-state="loading" role="status">
         <span class="ag-preload-pill__dot" aria-hidden="true"></span>
-        <span id="ag-preload-label">正在背景預載 2.5D 山海……</span>
+        <span id="ag-preload-label">正在背景預載繪本世界……</span>
       </p>
     </div>
   </section>
@@ -119,7 +123,7 @@
     <div class="ag-overview__shell">
       <header class="ag-overview__header">
         <div>
-          <h2 id="ag-overview-title">繪本山海・單屏全景地圖</h2>
+          <h2 id="ag-overview-title">繪本世界・單屏全景地圖</h2>
           <p class="ag-overview__hint">點擊全景中的地標或下方 14 本進度軸，即可查看並沿路前往。</p>
         </div>
         <div class="ag-overview__header-actions">
@@ -131,7 +135,7 @@
 
       <div class="ag-overview__map-wrap">
         <div id="wisdom-map-image" class="ag-overview__canvas">
-          <img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" width="1964" height="801" alt="繪本山海單屏全景">
+          <img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" width="1964" height="801" alt="繪本世界單屏全景">
           <div id="map-marks"></div>
           <span id="map-you" title="小貓目前位置">小貓</span>
         </div>

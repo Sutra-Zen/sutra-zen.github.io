@@ -557,6 +557,21 @@ export function createWorldController({
     const currentBook = progress.currentBookId ? BOOKS_BY_ID.get(progress.currentBookId) : null;
     const saved = store.get();
 
+    const REGION_TITLES = {
+      wisdom: '智慧王都',
+      bamboo: '禪定竹林',
+      effort: '精進平原',
+      sandsea: '正念沙海',
+      fjord: '淨信峽灣',
+      peninsula: '八正道半島',
+      northsea: '北境之海',
+    };
+    const regionTag = $('.ag-region-tag');
+    if (regionTag) {
+      const currentRegion = terrain.locate?.(position)?.regionId || 'wisdom';
+      regionTag.textContent = `繪本世界・${REGION_TITLES[currentRegion] || '智慧王都'}`;
+    }
+
     const qTitle = $('#quest-title');
     const qCopy = $('#quest-copy');
     const qProgress = $('#ag-hud-progress');
@@ -566,7 +581,7 @@ export function createWorldController({
         ? `主線：${questLandmark.label}`
         : endingReady()
           ? '終章已開啟'
-          : '繪本山海・自由探索';
+          : '繪本世界・自由探索';
     }
     if (qCopy) {
       qCopy.textContent = currentBook
@@ -1435,7 +1450,7 @@ export function createWorldController({
 
   preloadAndStart().catch(err => {
     console.error(err);
-    onError?.('繪本山海暫時無法載入，請重新整理再試。');
+    onError?.('繪本世界暫時無法載入，請重新整理再試。');
   });
 
   return Object.freeze({
