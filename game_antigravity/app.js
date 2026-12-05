@@ -1,0 +1,355 @@
+// Main orchestrator for game_antigravity:
+// Warm storybook title screen + background 2.5D preload + high-contrast cutscenes +
+// live 2.5D continuous world + live overlay 78-event mainline story & ending.
+import { store } from '../play/collection/store.js?v=joy-walk-game-1';
+import { TRAIN_SCENE_IDS } from '../play/opening/data.js?v=joy-walk-game-1';
+import { storyStore } from '../play/story/store.js?v=joy-walk-game-1';
+import { exportJourneyBackup, restoreJourneyBackup, resetJourney } from '../play/journey-save.js?v=joy-walk-game-1';
+import { initializeGameMusic } from '../play/audio/music.js?v=painted-world-game-1';
+import { createWorldController } from './world.js';
+import { createStoryOverlay } from './story-overlay.js';
+import { createCutsceneController } from './cutscenes.js';
+import { audioFx } from './audio-fx.js';
+import { loadPrefs, savePrefs } from './prefs.js';
+
+const $ = sel => document.querySelector(sel);
+
+const titleScreen = $('#ag-title');
+const titleStartBtn = $('#ag-title-start');
+const titleReplayBtn = $('#ag-title-replay');
+const titleSettingsBtn = $('#ag-title-settings');
+const preloadPill = $('#ag-preload-pill');
+const preloadLabel = $('#ag-preload-label');
+const titleProgressBadge = $('#ag-title-progress');
+const hudRoot = $('#ag-hud');
+const storyHost = $('#ag-story-host');
+const doubtHost = $('#ag-doubt-layer');
+const settingsDialog = $('#ag-settings-dialog');
+const settingsStatus = $('#ag-settings-status');
+
+const params = new URLSearchParams(location.search);
+const completedParam = params.get('completed');
+const screenParam = params.get('screen');
+const initialHash = location.hash.slice(1).split('?')[0];
+
+let inWorld = false;
+let pendingCompletionId = completedParam || null;
+let musicInstance = null;
+
+function isFreshJourney() {
+  const saved = store.get();
+  const hasProgress = saved.completed.length > 0 || Object.keys(saved.positions || {}).length > 0;
+  const trainDone = TRAIN_SCENE_IDS.every(id => storyStore.hasSeen(id));
+  return !hasProgress && !trainDone;
+}
+
+function refreshTitleCopy() {
+  const saved = store.get();
+  const hasProgress = saved.completed.length > 0 || Object.keys(saved.positions || {}).length > 0;
+  const trainDone = TRAIN_SCENE_IDS.every(id => storyStore.hasSeen(id));
+  if (titleStartBtn) {
+    titleStartBtn.textContent = hasProgress || trainDone ? '繼續山海旅程' : '踏上解憂旅程';
+  }
+  if (titleReplayBtn) {
+    titleReplayBtn.hidden = !(hasProgress || trainDone);
+  }
+  if (titleProgressBadge) {
+    titleProgressBadge.textContent =
+      saved.completed.length > 0
+        ? `已點亮 ${saved.completed.length} / 14 本佛法繪本`
+        : trainDone
+          ? '小貓已在智慧王都等候探索'
+          : '14 本阿含繪本・2.5D 繪本山海';
+  }
+}
+
+function navigateTo(relativeUrl) {
+  world.savePosition();
+  window.SutraZenGameMusic?.prepareNavigation?.();
+  location.assign(relativeUrl);
+}
+
+const storyOverlay = createStoryOverlay({
+  host: storyHost,
+  doubtHost,
+  onOpenStateChange: active => {
+    world.setInteractive(inWorld && !active && !cutscenes.isPlaying);
+    document.body.classList.toggle('ag-story-open', active);
+  },
+  onNavigateReader: ({ bookId, review }) => {
+    const url = new URL('./reader.html', location.href);
+    url.searchParams.set('book', bookId);
+    if (review) url.searchParams.set('review', '1');
+    url.searchParams.set('from', 'map');
+    navigateTo(url.href);
+  },
+  onNavigateShelf: () => navigateTo('./shelf.html'),
+  onReturnToMap: () => {
+    world.refreshProgress();
+    world.setInteractive(inWorld && !storyOverlay.isOpen && !cutscenes.isPlaying);
+  },
+});
+
+const world = createWorldController({
+  onLoadProgress: (loaded, total) => {
+    if (preloadLabel) preloadLabel.textContent = `正在背景預載 2.5D 山海（${loaded} / ${total}）…`;
+  },
+  onReady: () => {
+    titleScreen?.classList.add('is-world-preloaded');
+    if (preloadPill) preloadPill.dataset.state = 'ready';
+    if (preloadLabel) preloadLabel.textContent = '2.5D 繪本山海已就緒 ✦';
+    if (inWorld) {
+      revealWorldAfterReady();
+    }
+  },
+  onError: message => {
+    if (preloadLabel) preloadLabel.textContent = message;
+    const loadingBox = $('#wisdom-loading');
+    if (loadingBox) {
+      loadingBox.hidden = false;
+      loadingBox.innerHTML = `<h2>${message}</h2><p><button type="button" class="ag-gold-btn" onclick="location.reload()">重新載入</button></p>`;
+    }
+  },
+  onEnterBook: bookId => {
+    storyOverlay.enterBook(bookId);
+  },
+  onOpenCity: () => navigateTo('./city.html'),
+  onOpenShelf: () => navigateTo('./shelf.html'),
+  onTriggerEnding: () => storyOverlay.triggerEndingGate(),
+  isOverlayActive: () => storyOverlay.isOpen || cutscenes.isPlaying || !inWorld,
+});
+
+const cutscenes = createCutsceneController({
+  host: document.body,
+  onEnterWorld: () => {
+    enterLiveWorld();
+  },
+});
+
+function revealWorldAfterReady() {
+  world.refreshProgress();
+  const completionId = pendingCompletionId;
+  pendingCompletionId = null;
+  if (params.has('completed')) {
+    const clean = new URL(location.href);
+    clean.searchParams.delete('completed');
+    clean.hash = 'map';
+    history.replaceState(history.state, '', clean.href);
+  }
+  // Check any returned book outro, separate reward notice, or pending checkpoint.
+  // Never auto-forces four-truths entry dialogue on fresh map entry!
+  const openedOverlay = storyOverlay.handleReturnedCompletion(completionId);
+  world.setInteractive(!openedOverlay);
+  if (!openedOverlay && isFreshHintEligible()) {
+    world.toast('歡迎來到智慧王都！點擊黃土道路或方向鍵即可讓小貓自由探索。', { duration: 4200 });
+  }
+}
+
+let showedWelcomeHint = false;
+function isFreshHintEligible() {
+  if (showedWelcomeHint) return false;
+  showedWelcomeHint = true;
+  return store.get().completed.length === 0;
+}
+
+function enterLiveWorld({ updateHash = true } = {}) {
+  inWorld = true;
+  if (updateHash) {
+    const url = new URL(location.href);
+    url.searchParams.delete('screen');
+    url.hash = 'map';
+    history.replaceState(null, '', url.href);
+  }
+  titleScreen.hidden = true;
+  hudRoot.hidden = false;
+  document.body.dataset.agScreen = 'world';
+  try {
+    musicInstance = initializeGameMusic({ scene: 'explore', settingsHost: settingsDialog });
+  } catch {}
+  if (world.isReady) {
+    revealWorldAfterReady();
+  } else {
+    $('#wisdom-loading').hidden = false;
+  }
+}
+
+function showTitleScreen() {
+  inWorld = false;
+  storyOverlay.closeAll();
+  cutscenes.cancel();
+  world.setInteractive(false);
+  refreshTitleCopy();
+  titleScreen.hidden = false;
+  hudRoot.hidden = true;
+  document.body.dataset.agScreen = 'title';
+  titleStartBtn?.focus({ preventScroll: true });
+}
+
+// Title actions
+titleStartBtn?.addEventListener('click', () => {
+  audioFx.unlock();
+  audioFx.playLandmarkUnlocked();
+  try {
+    musicInstance = initializeGameMusic({ scene: 'explore', settingsHost: settingsDialog });
+  } catch {}
+  if (isFreshJourney()) {
+    titleScreen.hidden = true;
+    document.body.dataset.agScreen = 'cutscene';
+    cutscenes.startPrologue({ chainTrain: true, replay: false });
+  } else {
+    enterLiveWorld();
+  }
+});
+
+titleReplayBtn?.addEventListener('click', () => {
+  audioFx.unlock();
+  audioFx.playSoftUi();
+  titleScreen.hidden = true;
+  document.body.dataset.agScreen = 'cutscene';
+  cutscenes.startPrologue({ chainTrain: true, replay: true });
+});
+
+// HUD buttons
+$('#ag-btn-overview')?.addEventListener('click', () => {
+  audioFx.unlock();
+  audioFx.playSoftUi();
+  world.openOverview();
+});
+$('#ag-btn-city')?.addEventListener('click', () => {
+  audioFx.unlock();
+  audioFx.playSoftUi();
+  navigateTo('./city.html');
+});
+$('#ag-btn-shelf')?.addEventListener('click', () => {
+  audioFx.unlock();
+  audioFx.playSoftUi();
+  navigateTo('./shelf.html');
+});
+$('#ag-btn-overview-city')?.addEventListener('click', () => navigateTo('./city.html'));
+$('#ag-btn-overview-shelf')?.addEventListener('click', () => navigateTo('./shelf.html'));
+
+// Settings modal
+function syncSettingsUI() {
+  const prefs = loadPrefs();
+  const sfxInput = $('#ag-pref-sfx');
+  const joyInput = $('#ag-pref-joystick');
+  if (sfxInput) sfxInput.checked = prefs.sfx;
+  if (joyInput) joyInput.checked = prefs.joystick;
+}
+
+function openSettings() {
+  audioFx.unlock();
+  syncSettingsUI();
+  if (!musicInstance) {
+    try {
+      musicInstance = initializeGameMusic({ scene: 'explore', settingsHost: settingsDialog });
+    } catch {}
+  }
+  if (settingsStatus) settingsStatus.hidden = true;
+  if (!settingsDialog.open) settingsDialog.showModal();
+}
+
+titleSettingsBtn?.addEventListener('click', openSettings);
+$('#ag-btn-settings')?.addEventListener('click', openSettings);
+$('#ag-settings-close')?.addEventListener('click', () => settingsDialog.close());
+
+$('#ag-pref-sfx')?.addEventListener('change', e => {
+  savePrefs({ sfx: Boolean(e.currentTarget.checked) });
+  if (e.currentTarget.checked) audioFx.playSoftUi();
+});
+
+$('#ag-pref-joystick')?.addEventListener('change', e => {
+  savePrefs({ joystick: Boolean(e.currentTarget.checked) });
+});
+
+$('#ag-settings-replay')?.addEventListener('click', () => {
+  settingsDialog.close();
+  titleScreen.hidden = true;
+  inWorld = false;
+  world.setInteractive(false);
+  document.body.dataset.agScreen = 'cutscene';
+  cutscenes.startPrologue({ chainTrain: true, replay: true });
+});
+
+$('#ag-settings-title')?.addEventListener('click', () => {
+  settingsDialog.close();
+  const url = new URL(location.href);
+  url.searchParams.set('screen', 'title');
+  url.hash = '';
+  history.replaceState(null, '', url.href);
+  showTitleScreen();
+});
+
+$('#ag-settings-backup')?.addEventListener('click', () => {
+  const url = URL.createObjectURL(new Blob([exportJourneyBackup()], { type: 'application/json' }));
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = 'sutrazen-journey-v3.json';
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+  if (settingsStatus) {
+    settingsStatus.textContent = '已匯出本機存檔備份。';
+    settingsStatus.hidden = false;
+  }
+});
+
+$('#ag-settings-import')?.addEventListener('change', async e => {
+  const input = e.currentTarget;
+  const file = input.files?.[0];
+  if (!file) return;
+  try {
+    const result = restoreJourneyBackup(await file.text());
+    if (settingsStatus) {
+      settingsStatus.textContent = result.ok ? '已還原旅程進度。' : '備份檔案格式不正確，未能還原。';
+      settingsStatus.hidden = false;
+    }
+    refreshTitleCopy();
+    world.refreshProgress();
+  } catch {
+    if (settingsStatus) {
+      settingsStatus.textContent = '讀取備份檔案時發生錯誤。';
+      settingsStatus.hidden = false;
+    }
+  } finally {
+    input.value = '';
+  }
+});
+
+$('#ag-settings-reset')?.addEventListener('click', () => {
+  if (!window.confirm('確定要清除所有閱讀進度、對話紀錄與城池擺設，重新開始旅程嗎？')) return;
+  resetJourney();
+  refreshTitleCopy();
+  world.refreshProgress();
+  settingsDialog.close();
+  showTitleScreen();
+});
+
+window.addEventListener('sutrazen:collection-progress', refreshTitleCopy);
+window.addEventListener('pageshow', event => {
+  if (event.persisted) location.reload();
+});
+
+// Initial screen boot
+refreshTitleCopy();
+syncSettingsUI();
+if (screenParam !== 'title' && (initialHash === 'map' || Boolean(completedParam))) {
+  enterLiveWorld({ updateHash: false });
+} else {
+  showTitleScreen();
+}
+
+window.SutraZenAntigravityApp = Object.freeze({
+  getState: () => ({
+    screen: document.body.dataset.agScreen || 'title',
+    inWorld,
+    worldReady: world.isReady,
+    storyOpen: storyOverlay.isOpen,
+    storyScene: storyOverlay.currentSceneId,
+    cutscenePlaying: cutscenes.isPlaying,
+    cutsceneKind: cutscenes.activeKind,
+    completedCount: store.get().completed.length,
+    trainSeen: TRAIN_SCENE_IDS.every(id => storyStore.hasSeen(id)),
+  }),
+  enterLiveWorld,
+  showTitleScreen,
+});

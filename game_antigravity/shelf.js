@@ -1,0 +1,60 @@
+// 14-book shelf for game_antigravity: enforces strict 1->14 progress and opens
+// completed books inside ./reader.html?book=...&review=1&from=shelf.
+import { store } from '../play/collection/store.js?v=joy-walk-game-1';
+import { routeStatus } from '../play/route/selectors.js?v=joy-walk-game-1';
+import { canReviewGameBook } from '../play/route/eligibility.js?v=joy-walk-game-1';
+import { initializeGameMusic } from '../play/audio/music.js?v=painted-world-game-1';
+
+const catalogBase = new URL('../play/collection/catalog.js', import.meta.url);
+const grid = document.querySelector('#ag-shelf-grid');
+const countEl = document.querySelector('#ag-shelf-count');
+const escape = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+try {
+  initializeGameMusic({ scene: 'shelf' });
+} catch {}
+
+function render() {
+  const saved = store.get();
+  const route = routeStatus(saved.completed, saved.positions);
+  countEl.textContent = `已完成 ${route.count} / 14 本・讀完的繪本都能隨時翻開複習`;
+
+  grid.innerHTML = route.books
+    .map((book, idx) => {
+      const done = canReviewGameBook(book.id, saved.completed);
+      const isCurrent = route.nextBookId === book.id;
+      const title = book.revealed ? book.title : '尚未揭曉';
+      const coverUrl = new URL(book.cover, catalogBase).href;
+      const coverMarkup = done
+        ? `<img src="${coverUrl}" alt="《${escape(title)}》封面" loading="lazy">`
+        : `<span class="ag-book-lock" aria-hidden="true">${isCurrent ? '✦' : '🔒'}</span>`;
+      const statusText = done ? '✓ 已完成・點此複習' : isCurrent ? '★ 目前主線・請在地圖探索' : '尚未開放';
+      const inner = `
+        <div class="ag-book-cover">
+          ${coverMarkup}
+          <span class="ag-book-num">${String(idx + 1).padStart(2, '0')} / 14</span>
+        </div>
+        <div class="ag-book-meta">
+          <span class="ag-book-title">${escape(title)}</span>
+          <span class="ag-book-status">${statusText}</span>
+        </div>
+      `;
+      if (done) {
+        return `<article class="ag-book-card is-earned"><button type="button" data-review-book="${book.id}">${inner}</button></article>`;
+      }
+      return `<article class="ag-book-card ${isCurrent ? 'is-current' : 'is-locked'}">${inner}</article>`;
+    })
+    .join('');
+}
+
+grid.addEventListener('click', e => {
+  const btn = e.target.closest('[data-review-book]');
+  if (!btn) return;
+  const id = btn.dataset.reviewBook;
+  if (!canReviewGameBook(id, store.get().completed)) return;
+  window.SutraZenGameMusic?.prepareNavigation?.();
+  location.assign(`./reader.html?book=${encodeURIComponent(id)}&review=1&from=shelf`);
+});
+
+window.addEventListener('sutrazen:collection-progress', render);
+render();
