@@ -21,8 +21,41 @@
 
 ## 改版紀錄（由新到舊）
 
+### v1.8（2026-12-06）— 淨信峽灣船破圖與除 4 樹、尋路加速與路線修正、智慧北岸立石修圖、手機心智圖防裁切防消失、四聖諦心經頁重整、六處 p.104 高解析重繪、城池介面與 iPad 頂端狀態列全面修復
+- **分支／PR**：`fix/game-antigravity-v18-polish-and-fixes`（基於 `main` `0f5de06`，待審閱後合併發布）
+- **變更內容**：
+  1. **淨信峽灣船破圖修復＋移除 4 棵水邊樹**（`game_antigravity/world.js`、4 檔新 WebP 素材約 68 KB）：
+     - 查明 `fjord:lighthouse-tower` 舊多邊形左屋簷頂點 `[532, 408]` 伸入純藍水 ~12px，導致船隻駛過燈塔左上簷時被切出 `<` 形破口；隱藏 4 組舊 `fjord:` 鬆散多邊形遮罩並改掛像素級透明去背前景（`occ-fjord-lighthouse-tower.webp`、`occ-fjord-pavilion-roof.webp`），船隻僅在真實瓦片處被遮蔽，零藍色破圖。
+     - 以無縫羽化手繪水波補丁移除玩家指定的 4 棵臨水樹：四不壞淨港亭後方／右側 3 棵樹（`fjord-pavilion-notrees-patch.webp`）與六念燈塔西側 1 棵松樹（`fjord-lighthouse-west-notree-patch.webp`）。
+  2. **智慧王都北岸海岸石頭修正**（`game_antigravity/assets/coast-wisdom-north-upright-patch.webp`、`world.js`）：
+     - 重繪北岸數顆像上下顛倒、浪花畫在頂端的海岸石塊，改為穩固直立、受光自然且浪花環繞石基的礁石羽化補丁。
+  3. **地圖通行與尋路效能大加速（~15 秒 → < 1 秒／局部直行 < 3ms）**（`game_antigravity/terrain-patch.js`、`world.js`）：
+     - **四不壞淨港東南方黃土路**：將 `fjord-port-south-pine` 禁走區從過大的 `y=2402` 收緊至實際松樹冠與岩石輪廓（`y>=2484`），徹底釋放寬闊黃土路面並恢復主路徑連通。
+     - **八正道半島・正見／正志橋東北彎道紅楓樹**：新增 `peninsula-view-bridge-maple` 禁走區，限制小貓維持於黃土路上不蓋過紅楓樹。
+     - **八正道十字廣場四花叢（正精進／正語／正業／正命）**：依使用者建議移除四組花叢阻擋，小貓可自在踏過低矮草地花叢。
+     - **尋路加速**：查明 `navigation.plan()` 每次點擊皆以 `costSpacing=0.15` 重算全 7 區邊權重（單次點擊呼叫 `speedAt` 數萬次、耗時 ~12–15 秒）；在 `terrain-patch.js` 加入純幾何 `speedAt`／`heightAt` 空間格線快取、在 `world.js` 改用 `{ costSpacing: 8.0, joinLimit: 10 }`、加入局部直行 <1ms 快速通道、2 段繞障避讓與 `180ms` 復原上限，冷啟動由 15.1 秒縮至 < 1.5 秒、熱尋路 < 0.45 秒、視野內直行 < 3ms。
+  4. **手機書架地圖（心智圖）右緣裁切＋iOS 滑動元素消失＋移除「相關內容」**（`game_antigravity/styles.css`、`world.js`）：
+     - `.ag-scroll-canvas` 補上 `width: max-content; min-width: 100%;` 並微調手機橫式欄寬，徹底消除右側《五陰／六處／十二因緣》與右軸被裁切問題。
+     - 移除 `.ag-sm-node.is-locked, .ag-sm-pill.is-locked` 上的 `filter: saturate(0.65)` 與 `opacity: 0.72`（改為純平色低飽和配色），消除 iOS Safari 在 `<dialog>` 捲動時因 30+ GPU 合成層造成的區塊橫切／消失重繪 bug。
+     - 依使用者建議將主大陸列標題由「相關內容／主大陸五區」精簡為「主大陸／五區」。
+  5. **《四聖諦》等心經頁字幕一致性與直書排版修復**（`game_antigravity/reader.js`）：
+     - 心經頁（`.heart-scene`）改與前幾頁插畫頁共用同一個頂端 `#ag-caption-band`（完全相同的字級、置中與深色漸層帶），並於擷取與內框樣式明確過濾 `.caption-sizer` 避免多段口白錯亂；同時重整直書 flex 容器與手機橫式高度（`clamp(10.5rem, 48dvh, 22rem)`）與 `-webkit-box-orient: unset`。
+  6. **《六處》繪本第 104 頁與六處專頁（`不守護根門` / `貪瞋癡`）高解析重繪**（`six-senses/book/index.html`、`six-senses/index.html`）：
+     - 依使用者明確要求以同構圖、同角色與同 `1536 × 1024` 尺寸（與第 103 頁 `fish_free`、第 106 頁 `station` 完全一致）重繪清晰銳利的手繪繪本插圖並更新於翻頁繪本與六處專頁（新增 `#guarding` 圖說區塊），確認 `貪／瞋／癡` 網頁疊字精準對位。
+  7. **六門城池介面全面修復**（`game_antigravity/city.html`）：
+     - 補上 `game-shell--city`、全高 `100lvh` 深青底色（徹底消除底部 `#fcf8eb` 白邊）、深色高對比 `#city-dialog`（解決白底白字導致中間文字看不到）、以及 `.city-thought`／`#city-empty-hint`／`#city-storage-notice` 錯開不重疊。
+  8. **iPadOS 頂端毛玻璃與城池白霧修復**（`game_antigravity/index.html`、`reader.html`、`city.html`、`shelf.html`、`reader.css`、`styles.css`）：
+     - 四頁 `apple-mobile-web-app-status-bar-style` 由 `black-translucent` 改為 `black`（根治 iPadOS 26 狀態列液態玻璃霧化／白霧），並同步將平板（`min-width: 720px`）頂部按鈕與直立字幕推離頂端（按鍵 `>= 58px`、平板直立字幕 `>= 112px`），確保舊已釘選捷徑亦清晰不糊。
+- **驗證紀錄**：
+  - `node --check game_antigravity/*.js`、`jq empty game_antigravity/manifest.webmanifest`、`python3 -B scripts/build-seo.py --check` 與 `googlee0c995331ec518ae.html` SHA-256 全數通過。
+  - Node 地形與尋路測試通過（峽灣東南黃土路暢通／松樹阻擋、正見正志橋紅楓阻擋／黃土路暢通、八正道四花叢全可走、尋路速度實測 15.1s → 0.42s）。
+  - Playwright Chromium 實測《四聖諦》p.25 心經頁（手機橫式／iPad 直式與橫式統一頂端字幕與安全距）、《六處》p.104 高解析 `1536×1024` 與「貪瞋癡」對位、以及六門城池（手機與 iPad 零底部白邊、深色高對比對話框、提示條零重疊），零 console／page 錯誤。
+- **未驗證項目**：實體 iPhone／iPad Safari 與主畫面 PWA 實機狀態列、心智圖捲動流暢度與直書字體渲染（Linux Chromium 缺垂直度量子型），待合併上線後於實體裝置最終確認。
+
+---
+
 ### v1.7（2026-12-06）— 手機直／橫式書架地圖重設、手機橫式繪本防重疊＋柔和氛圍延展、以及實機測試 4 處地圖細節修補
-- **分支／PR**：`fix/game-antigravity-v17-mobile-map-reader-terrain`（基於 `main` `5f5166115c82eed3aa372f23a257f991b7544871`，待審閱後合併發布）
+- **分支／PR**：PR #171 已合併至 `main`（merge `0f5de06`，GitHub Pages run `47624913452` 正式站驗證 HTTP 200）
 - **變更內容**：
   1. **手機書架地圖直式／橫式專屬介面**（`game_antigravity/world.js`、`styles.css`）：
      - **手機直式（`<= 760px`）**：改採寬敞分區直式羊皮紙卡片（`.ag-mobile-map`），依「慧・道・信・念・勤・定・北」分群呈現 14 本編號按鈕（`44px` 大觸控區、免左右滑動），並於頂端保留一鍵切換「📜 改看古卷心智圖（可左右滑動）」；同時精簡表頭與底欄，將書架可視高度放大至螢幕約 64%。

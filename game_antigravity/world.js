@@ -115,7 +115,7 @@ export function createWorldController({
     ),
   );
   const projection = createPaintedProjection(C.projection);
-  const navigation = createContinuousNavigation(terrain);
+  const navigation = createContinuousNavigation(terrain, { costSpacing: 8.0, joinLimit: 10 });
   const position = { ...terrain.entry };
   let selected =
     DISPLAY_LANDMARKS.find(m => m.id === params.get('landmark'))?.id ||
@@ -831,31 +831,79 @@ export function createWorldController({
 
   function planPathWithRecovery(startPos, rawTarget) {
     if (!startPos || !rawTarget) return null;
+    const startedAt = performance.now();
+    const BUDGET_MS = 180;
     let target = rawTarget;
     if (!terrain.isWalkable(target.x, target.z, C.footRadius)) {
-      const snappedTarget = terrain.nearestWalkable(target, { radius: C.footRadius, maxRadius: 3.0 });
-      if (snappedTarget) {
-        target = { x: snappedTarget.x, z: snappedTarget.z, y: snappedTarget.height ?? terrain.heightAt(snappedTarget.x, snappedTarget.z) ?? 0 };
+      const snappedTarget = terrain.nearestWalkable(target, { radius: C.footRadius, maxRadius: 4.5 });
+      if (!snappedTarget) return null;
+      target = {
+        x: snappedTarget.x,
+        z: snappedTarget.z,
+        y: snappedTarget.height ?? terrain.heightAt(snappedTarget.x, snappedTarget.z) ?? 0,
+      };
+    }
+
+    const sailing = terrain.isSailing(startPos);
+    const targetIsSailing = terrain.isSailing(target);
+    const straightDist = Math.hypot(target.x - startPos.x, target.z - startPos.z);
+
+    // Fast path (<1ms): clear straight line within local screen distance in the same transport mode
+    if (sailing === targetIsSailing && straightDist > 0.05 && straightDist <= 28) {
+      const boatYaw = Math.atan2(target.x - startPos.x, target.z - startPos.z);
+      const probe = terrain.solveMotion(
+        startPos,
+        { x: target.x - startPos.x, z: target.z - startPos.z },
+        { radius: C.footRadius, boatYaw },
+      );
+      if (!probe.invalidStart && !probe.blocked && probe.walkable !== false && Math.hypot(probe.x - target.x, probe.z - target.z) <= 0.25) {
+        return {
+          waypoints: interpolateWaypoints(startPos, target, 0.65),
+          distance: straightDist,
+        };
       }
     }
 
     const direct = navigation.plan(startPos, target);
     if (direct?.waypoints?.length) return direct;
 
-    const sailing = terrain.isSailing(startPos);
-    const targetIsLand = !terrain.isSailing(target);
+    // Fast local 2-segment detour around small obstacles (trees/rocks/corners) before giving up
+    if (sailing === targetIsSailing && straightDist > 0.3 && straightDist <= 22 && performance.now() - startedAt < BUDGET_MS) {
+      const mx = (startPos.x + target.x) * 0.5;
+      const mz = (startPos.z + target.z) * 0.5;
+      const nx = -(target.z - startPos.z) / straightDist;
+      const nz = (target.x - startPos.x) / straightDist;
+      for (const offset of [1.8, -1.8, 3.4, -3.4, 5.2, -5.2]) {
+        const mid = { x: mx + nx * offset, z: mz + nz * offset };
+        const ms = terrain.sample(mid.x, mid.z, { radius: C.footRadius });
+        if (!ms.walkable || (ms.transport === 'boat') !== sailing) continue;
+        mid.y = ms.height ?? terrain.heightAt(mid.x, mid.z) ?? 0;
+        const p1 = terrain.solveMotion(startPos, { x: mid.x - startPos.x, z: mid.z - startPos.z }, { radius: C.footRadius });
+        if (p1.invalidStart || p1.blocked || Math.hypot(p1.x - mid.x, p1.z - mid.z) > 0.28) continue;
+        const p2 = terrain.solveMotion(mid, { x: target.x - mid.x, z: target.z - mid.z }, { radius: C.footRadius });
+        if (p2.invalidStart || p2.blocked || Math.hypot(p2.x - target.x, p2.z - target.z) > 0.28) continue;
+        return {
+          waypoints: [...interpolateWaypoints(startPos, mid, 0.65), ...interpolateWaypoints(mid, target, 0.65)],
+          distance: Math.hypot(mid.x - startPos.x, mid.z - startPos.z) + Math.hypot(target.x - mid.x, target.z - mid.z),
+        };
+      }
+    }
+
+    if (performance.now() - startedAt >= BUDGET_MS) return null;
+
+    const targetIsLand = !targetIsSailing;
 
     if (sailing) {
-      // 1. Try nearby open water points and nearby dock safeWater anchors (handles boats pinched near piers).
+      // 1. Try a small bounded set of nearby open-water / dock anchors (handles boats pinched near piers).
       const candidates = [];
       for (const dock of terrain.boardingAreas || []) {
         if (!dock?.safeWater) continue;
         const d = Math.hypot(dock.safeWater.x - startPos.x, dock.safeWater.z - startPos.z);
         if (d <= 22) candidates.push({ pt: dock.safeWater, dist: d, dock });
       }
-      for (const r of [0.9, 1.8, 2.8, 4.2, 6.0]) {
-        for (let i = 0; i < 12; i++) {
-          const a = (i * Math.PI) / 6;
+      for (const r of [1.2, 2.8, 5.0]) {
+        for (let i = 0; i < 8; i++) {
+          const a = (i * Math.PI) / 4;
           const x = startPos.x + Math.cos(a) * r;
           const z = startPos.z + Math.sin(a) * r;
           const s = terrain.sample(x, z, { radius: C.footRadius });
@@ -866,7 +914,8 @@ export function createWorldController({
       }
       candidates.sort((a, b) => a.dist - b.dist);
 
-      for (const cand of candidates.slice(0, 14)) {
+      for (const cand of candidates.slice(0, 4)) {
+        if (performance.now() - startedAt >= BUDGET_MS) break;
         const sub = navigation.plan(cand.pt, target);
         if (sub?.waypoints?.length) {
           const lead = interpolateWaypoints(startPos, cand.pt, 0.7);
@@ -879,14 +928,15 @@ export function createWorldController({
       }
 
       // 2. If already right beside a dock and heading to land, disembark via that dock's valid landing link.
-      if (targetIsLand && Array.isArray(terrain.transportLinks)) {
+      if (targetIsLand && Array.isArray(terrain.transportLinks) && performance.now() - startedAt < BUDGET_MS) {
         const landingLinks = terrain.transportLinks
           .filter(link => link.modeFrom === 'boat' && link.modeTo === 'walk' && terrain.validTransportLink?.(link))
           .map(link => ({ link, dist: Math.hypot(link.from.x - startPos.x, link.from.z - startPos.z) }))
           .filter(item => item.dist <= 24)
           .sort((a, b) => a.dist - b.dist);
 
-        for (const { link, dist } of landingLinks.slice(0, 4)) {
+        for (const { link, dist } of landingLinks.slice(0, 2)) {
+          if (performance.now() - startedAt >= BUDGET_MS) break;
           const landPlan = navigation.plan(link.to, target);
           if (landPlan?.waypoints?.length) {
             const lead = dist > 0.35 ? interpolateWaypoints(startPos, link.from, 0.7) : [];
@@ -909,7 +959,7 @@ export function createWorldController({
           }
         }
       }
-    } else {
+    } else if (performance.now() - startedAt < BUDGET_MS) {
       // On land: recover gently if standing right on a tight edge/corner.
       const open = terrain.nearestWalkable(startPos, { radius: C.footRadius, maxRadius: 2.6 });
       if (open && !terrain.isSailing(open)) {
@@ -1351,10 +1401,10 @@ export function createWorldController({
       matrix.append(cell);
     }
 
-    // === ROW 3: 相關內容 (Mainland 5 Regions + 四聖諦 4-line card in Col 5) ===
+    // === ROW 3: 主大陸五區 (Mainland 5 Regions + 四聖諦 4-line card in Col 5) ===
     const relHead = document.createElement('div');
     relHead.className = 'ag-sm-rowhead ag-sm-rowhead--green';
-    relHead.innerHTML = '<span class="ag-sm-rowhead__t">相關內容</span><span class="ag-sm-rowhead__s">主大陸五區</span>';
+    relHead.innerHTML = '<span class="ag-sm-rowhead__t">主大陸</span><span class="ag-sm-rowhead__s">五區</span>';
     matrix.append(relHead);
 
     // Col 1 (淨信峽灣): 四不壞淨 + 六念
@@ -2105,6 +2155,30 @@ export function createWorldController({
         width: '170px',
         height: '143px',
       },
+      {
+        cls: 'ag-fjord-pavilion-notrees',
+        url: new URL('./assets/fjord-pavilion-notrees-patch.webp', import.meta.url).href,
+        left: '1588.75px',
+        top: '2062.5px',
+        width: '687.5px',
+        height: '318.75px',
+      },
+      {
+        cls: 'ag-fjord-lighthouse-west-notree',
+        url: new URL('./assets/fjord-lighthouse-west-notree-patch.webp', import.meta.url).href,
+        left: '682.5px',
+        top: '2331.25px',
+        width: '368.75px',
+        height: '287.5px',
+      },
+      {
+        cls: 'ag-coast-wisdom-north-upright',
+        url: new URL('./assets/coast-wisdom-north-upright-patch.webp', import.meta.url).href,
+        left: '10250.45px',
+        top: '2014.51px',
+        width: '843.44px',
+        height: '213.92px',
+      },
     ];
     for (const host of [world, overviewArtHost]) {
       const artRoot = host?.querySelector?.('.continuous-art');
@@ -2130,7 +2204,7 @@ export function createWorldController({
       }
     }
 
-    // Hide retired/ghost foreground occluders that sat over repainted earth roads, replaced bridges, or shallow dock posts
+    // Hide retired/ghost foreground occluders that sat over repainted earth roads, replaced bridges, removed coastal trees, or loose roof polygons
     const ghostOccluderSelectors = [
       '[data-occluder^="bamboo:wood-bridge-near-rail-"]',
       '[data-occluder^="bamboo:stream-stone-bridge-near-"]',
@@ -2145,6 +2219,10 @@ export function createWorldController({
       '[data-occluder="effort:porch-right-gold-east"]',
       '[data-occluder="effort:left-bathhouse-roof"]',
       '[data-occluder="effort:left-north-shop-roof"]',
+      '[data-occluder="fjord:lighthouse-tower"]',
+      '[data-occluder="fjord:lighthouse-west-pine-trunk"]',
+      '[data-occluder="fjord:lighthouse-west-pine-crown"]',
+      '[data-occluder="fjord:near-pavilion-layered-roof"]',
       '[data-occluder="fjord:near-coastal-pine-crown"]',
       '[data-occluder="fjord:far-moored-sailing-boat"]',
       '[data-occluder="fjord:far-quay-open-rail-1"]',
@@ -2157,7 +2235,7 @@ export function createWorldController({
       }
     }
 
-    // Mount pixel-exact depth-sorted foreground occluders so kitten walks naturally BEHIND roadside trees, bollards, dock posts & quay seawall
+    // Mount pixel-exact depth-sorted foreground occluders so kitten & boat pass naturally BEHIND roadside trees, bollards, dock posts, quay seawall, lighthouse & pavilion roof
     const foregroundOccluders = [
       {
         id: 'ag-occ-bamboo-dock-posts',
@@ -2204,9 +2282,29 @@ export function createWorldController({
         height: 97,
         footPixel: { x: 760, y: 2158 },
       },
+      {
+        id: 'ag-occ-fjord-lighthouse-tower',
+        url: new URL('./assets/occ-fjord-lighthouse-tower.webp', import.meta.url).href,
+        left: 980,
+        top: 2250,
+        width: 215,
+        height: 402.5,
+        footPixel: { x: 1097.5, y: 2620 },
+        baseHeight: 0.3775,
+      },
+      {
+        id: 'ag-occ-fjord-pavilion-roof',
+        url: new URL('./assets/occ-fjord-pavilion-roof.webp', import.meta.url).href,
+        left: 1722.5,
+        top: 2190,
+        width: 420,
+        height: 132.5,
+        footPixel: { x: 1975, y: 2393.75 },
+        baseHeight: 0.425,
+      },
     ];
     for (const occ of foregroundOccluders) {
-      const foot = terrain.pixelToWorld(occ.footPixel, 0);
+      const foot = terrain.pixelToWorld(occ.footPixel, occ.baseHeight ?? 0);
       const img = document.createElement('img');
       img.className = 'ag-fg-occluder';
       img.dataset.agOccluder = occ.id;

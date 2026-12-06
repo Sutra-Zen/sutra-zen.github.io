@@ -267,6 +267,15 @@ const INJECTED_CSS = `
     border-radius: 0 !important;
     text-align: start !important;
   }
+  body.ag-inner-text-page .page.heart-scene .story,
+  body.ag-inner-text-page .page.heart-scene .story.band,
+  .caption-sizer {
+    display: none !important;
+  }
+  body.ag-inner-text-page .page.heart-scene .scene {
+    margin-top: clamp(56px, 13dvh, 108px) !important;
+    padding: clamp(14px, 2.4vw, 28px) clamp(16px, 3vw, 32px) !important;
+  }
   body.ag-inner-text-page .page:not(.summary-scene) .scripture,
   body.ag-inner-text-page .page:not(.summary-scene) .scripture.band {
     position: static !important;
@@ -287,39 +296,57 @@ const INJECTED_CSS = `
     overflow: visible !important;
   }
   body.ag-inner-text-page .heart-scene .verse-body {
-    display: block !important;
+    display: flex !important;
+    flex-direction: row-reverse !important;
+    justify-content: safe center !important;
+    align-items: flex-start !important;
+    gap: 1.1em !important;
     max-width: 100% !important;
     overflow-x: auto !important;
-    direction: rtl !important;
-    white-space: nowrap !important;
-    text-align: center !important;
-    padding: 8px 4px 12px !important;
+    -webkit-overflow-scrolling: touch !important;
+    direction: ltr !important;
+    white-space: normal !important;
+    text-align: start !important;
+    padding: 6px 6px 10px !important;
   }
   body.ag-inner-text-page .heart-scene #page-title {
-    display: inline-block !important;
-    vertical-align: top !important;
+    position: static !important;
+    clip-path: none !important;
+    overflow: visible !important;
+    display: block !important;
+    flex: none !important;
     writing-mode: vertical-rl !important;
+    text-orientation: upright !important;
     direction: ltr !important;
     width: auto !important;
     height: auto !important;
-    inline-size: auto !important;
+    inline-size: max-content !important;
     block-size: auto !important;
     white-space: nowrap !important;
-    margin: 0 0 0 0.9em !important;
-    line-height: 1.6 !important;
+    margin: 0 !important;
+    padding: 0.15em 0 !important;
+    font-family: "Songti TC", "Noto Serif TC", "PingFang TC", "Noto Sans TC", serif !important;
+    font-size: clamp(1.05rem, 3.2dvh, 1.45rem) !important;
+    line-height: 1.5 !important;
+    letter-spacing: 0.08em !important;
   }
   body.ag-inner-text-page .page.heart-scene #verse {
-    display: inline-block !important;
-    vertical-align: top !important;
+    display: block !important;
+    flex: none !important;
     writing-mode: vertical-rl !important;
+    text-orientation: upright !important;
     direction: ltr !important;
     width: auto !important;
-    height: auto !important;
-    inline-size: clamp(17rem, 44dvh, 23rem) !important;
+    height: clamp(10.5rem, 48dvh, 22rem) !important;
+    inline-size: clamp(10.5rem, 48dvh, 22rem) !important;
     block-size: max-content !important;
     white-space: pre-line !important;
     text-align: start !important;
-    line-height: 1.9 !important;
+    font-family: "Songti TC", "Noto Serif TC", "PingFang TC", "Noto Sans TC", serif !important;
+    font-size: clamp(0.92rem, 2.8dvh, 1.16rem) !important;
+    line-height: 1.85 !important;
+    letter-spacing: 0.06em !important;
+    -webkit-box-orient: unset !important;
     -webkit-line-clamp: unset !important;
     overflow: visible !important;
   }
@@ -839,7 +866,7 @@ function extractCaptionMarkup() {
   const caption = frameDoc.querySelector('#caption');
   if (caption && !caption.hidden) {
     const clone = caption.cloneNode(true);
-    for (const hidden of clone.querySelectorAll('[hidden]')) hidden.remove();
+    for (const hidden of clone.querySelectorAll('[hidden], .caption-sizer, [aria-hidden="true"]')) hidden.remove();
     const html = clone.innerHTML.trim();
     if (html) parts.push(html);
   }
@@ -893,6 +920,7 @@ function syncFromIframe() {
   }
   const pos = readInnerPosition();
   const illustrated = isIllustratedPage();
+  const isHeartScene = Boolean(frameDoc.querySelector('.page.heart-scene'));
   currentState = {
     index: pos?.index ?? currentState.index,
     total: pos?.total ?? currentState.total,
@@ -927,18 +955,21 @@ function syncFromIframe() {
     nextBtn.setAttribute('aria-label', isLast ? (reviewing ? '複習完畢' : '完成這本') : '下一頁');
   }
 
-  if (illustrated) {
+  if (illustrated || isHeartScene) {
     const capHtml = extractCaptionMarkup();
     captionContent.innerHTML = capHtml;
     captionBand.hidden = !capHtml.replace(/<[^>]+>/g, '').trim();
+  } else {
+    captionBand.hidden = true;
+  }
 
+  if (illustrated) {
     const scripture = extractScriptureData();
     scripturePreview.textContent = scripture.previewText;
     scriptureBand.hidden = !scripture.previewText;
     sheetVerse.innerHTML = scripture.fullHtml || `<p>${scripture.previewText}</p>`;
     sheetSource.href = scripture.sourceHref;
   } else {
-    captionBand.hidden = true;
     scriptureBand.hidden = true;
   }
 

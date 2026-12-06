@@ -1692,6 +1692,8 @@ body.ag-story-open #ag-hud {
 .ag-scroll-canvas {
   position: relative;
   display: grid;
+  width: max-content;
+  min-width: 100%;
   grid-template-columns: 14px minmax(820px, 1fr) 14px;
   grid-template-rows: auto auto;
   border-radius: 14px;
@@ -2010,8 +2012,13 @@ body.ag-story-open #ag-hud {
 
 .ag-sm-node.is-locked,
 .ag-sm-pill.is-locked {
-  opacity: 0.72;
-  filter: saturate(0.65);
+  background: #efe6d6;
+  border-color: rgba(132, 108, 76, 0.3);
+  color: #776349;
+}
+
+.ag-sm-node.is-locked .ag-sm-node__sub {
+  color: #8f7b61;
 }
 
 /* Four Noble Truths structured card in Col 5 Row 3 */
@@ -2506,15 +2513,17 @@ body.ag-story-open #ag-hud {
     -webkit-overflow-scrolling: touch;
   }
   .ag-scroll-canvas {
-    grid-template-columns: 8px minmax(750px, 1fr) 8px;
+    width: max-content;
+    min-width: 100%;
+    grid-template-columns: 8px minmax(670px, 1fr) 8px;
   }
   .ag-scroll-body {
-    grid-template-columns: 48px 1fr;
+    grid-template-columns: 40px 1fr;
     padding: 6px 8px 4px 4px;
   }
   .ag-sm-matrix {
-    grid-template-columns: 78px repeat(4, minmax(0, 1fr)) minmax(198px, 1.55fr);
-    gap: 4px 6px;
+    grid-template-columns: 66px repeat(4, minmax(84px, 1fr)) minmax(214px, 1.65fr);
+    gap: 4px 5px;
   }
   .ag-sm-node {
     min-height: 34px;
@@ -2544,6 +2553,21 @@ body.ag-story-open #ag-hud {
     padding: 5px 12px;
     font-size: 12.5px;
     white-space: nowrap;
+  }
+}
+
+/* iPad standalone & Safari top bar clearance below iPadOS status blur */
+@media (min-width: 720px) and (min-height: 521px) {
+  .ag-top-left,
+  .ag-top-right {
+    top: max(58px, calc(env(safe-area-inset-top, 0px) + 34px));
+  }
+  .ag-celebrate {
+    top: max(62px, calc(env(safe-area-inset-top, 0px) + 38px));
+  }
+  .ag-overview {
+    margin-top: max(56px, calc(env(safe-area-inset-top, 0px) + 32px));
+    max-height: calc(100dvh - max(68px, env(safe-area-inset-top, 0px) + 44px));
   }
 }
 
