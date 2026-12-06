@@ -4,7 +4,7 @@ import { PROLOGUE_PARAGRAPHS, PROLOGUE_TIMING } from '../play/prologue/data.js?v
 import { TRAIN_ART, TRAIN_SCENE_IDS, TRAIN_TIMING, TRAIN_UI } from '../play/opening/data.js?v=joy-walk-game-1';
 import { STORY_SCENES } from '../play/story/data.js?v=joy-walk-game-1';
 import { storyStore } from '../play/story/store.js?v=joy-walk-game-1';
-import { initializeGameMusic } from '../play/audio/music.js?v=seamless-music-2';
+import { initializeGameMusic } from '../play/audio/music.js?v=seamless-music-3';
 
 const TITLE_CAT_ART = new URL('../play/assets/CC1A7C32-0620-4DB2-BCD2-A9457A83C259.jpeg', import.meta.url).href;
 const clamp = (n, min, max) => Math.max(min, Math.min(max, n));

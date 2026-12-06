@@ -1238,6 +1238,9 @@ export function createWorldController({
     setOverviewTab('panorama');
   });
 
+  const DONE_BOOK_ICON_SVG =
+    '<svg class="ag-book-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3.6C6.4 2.5 4.2 2.2 2 2.6v9.8c2.2-.4 4.4-.1 6 1 1.6-1.1 3.8-1.4 6-1V2.6c-2.2-.4-4.4-.1-6 1Z" fill="currentColor" fill-opacity="0.18"/><path d="M8 3.6v9.8"/></svg>';
+
   function buildScrollNodeButton(landmarkId, labelText, { sub = '', compact = false, chipTone = '' } = {}) {
     const m = entity(landmarkId);
     const btn = document.createElement('button');
@@ -1253,7 +1256,7 @@ export function createWorldController({
     const isCurrent = accessIdFor(landmarkId) === progress.currentLandmarkId;
     const revealed = a.revealed || m.alwaysNamed === true;
     const displayText = revealed ? labelText : '尚未揭曉';
-    const badge = isDone ? '✓' : isCurrent ? '★' : a.canEnter ? '▶' : '🔒';
+    const badge = isDone ? DONE_BOOK_ICON_SVG : isCurrent ? '★' : a.canEnter ? '▶' : '🔒';
     const orderNum = m.bookId ? routeOrder.indexOf(m.bookId) + 1 : 0;
     const numTag = orderNum > 0
       ? `<span class="ag-sm-num" aria-hidden="true">${String(orderNum).padStart(2, '0')}</span>`
@@ -1348,7 +1351,7 @@ export function createWorldController({
       const btn = document.createElement('button');
       btn.type = 'button';
       btn.className = `ag-sm-rowhead ag-sm-rowhead--${tone}${done ? ' is-done' : ''}`;
-      btn.innerHTML = `<span class="ag-sm-rowhead__t">${title}</span><span class="ag-sm-rowhead__s">${done ? '✓ ' : ''}${sub}</span>`;
+      btn.innerHTML = `<span class="ag-sm-rowhead__t">${title}</span><span class="ag-sm-rowhead__s">${done ? DONE_BOOK_ICON_SVG : ''}${sub}</span>`;
       if (landmarkId && m) {
         btn.addEventListener('click', () => {
           audioFx.playSoftUi();
@@ -1750,7 +1753,7 @@ export function createWorldController({
       item.innerHTML =
         `<span class="ag-timeline-node__num">${String(idx + 1).padStart(2, '0')}</span>` +
         `<span class="ag-timeline-node__title">${revealed ? book.title : '尚未揭曉'}</span>` +
-        `<span class="ag-timeline-node__state" aria-hidden="true">${isDone ? '✓' : isCurrent ? '★' : '🔒'}</span>`;
+        `<span class="ag-timeline-node__state" aria-hidden="true">${isDone ? DONE_BOOK_ICON_SVG : isCurrent ? '★' : '🔒'}</span>`;
       item.addEventListener('click', () => {
         audioFx.playSoftUi();
         if (landmarkId && entity(landmarkId)) {
@@ -1845,13 +1848,13 @@ export function createWorldController({
     const tlSrc = overview.querySelector(`.ag-timeline-node[data-book-id="${completedBookId}"]`);
     const tlDst = nextBookId ? overview.querySelector(`.ag-timeline-node[data-book-id="${nextBookId}"]`) : null;
 
-    // Phase 1: pre-lit shimmer (briefly show ★/🔒 anticipation right before blooming to ✓)
+    // Phase 1: pre-lit shimmer (briefly show ★ anticipation right before blooming to open-book icon)
     const savedBadges = [];
     for (const el of srcNodes) {
       el.classList.add('is-lighting-pre');
       const badgeEl = el.querySelector('.ag-sm-badge');
       if (badgeEl) {
-        savedBadges.push([badgeEl, badgeEl.textContent]);
+        savedBadges.push([badgeEl, badgeEl.innerHTML]);
         badgeEl.textContent = '★';
       }
     }
@@ -1861,7 +1864,7 @@ export function createWorldController({
       window.setTimeout(() => {
         if (!overview.open) return;
         audioFx.playLampLit();
-        for (const [badgeEl, orig] of savedBadges) badgeEl.textContent = orig;
+        for (const [badgeEl, orig] of savedBadges) badgeEl.innerHTML = orig;
         for (const el of srcNodes) {
           el.classList.remove('is-lighting-pre');
           el.classList.add('is-just-lit');
@@ -2125,7 +2128,7 @@ export function createWorldController({
       },
       {
         cls: 'ag-effort-bridge-seam',
-        url: new URL('./assets/effort-bridge-seam-patch.png', import.meta.url).href,
+        url: new URL('./assets/effort-bridge-seam-patch.png?v=v20-curb', import.meta.url).href,
         left: '5250px',
         top: '3384px',
         width: '1411px',

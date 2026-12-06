@@ -10,7 +10,7 @@ import { storyStore } from '../play/story/store.js?v=joy-walk-game-1';
 import { entryComplete } from '../play/story/flow.js?v=joy-walk-game-1';
 import { issueFirstCompletionReceipt } from '../play/story/completion-receipt.js?v=joy-walk-game-1';
 import { EIGHTFOLD_BOOK_ID, EIGHTFOLD_CURRENT_STEPS } from '../play/collection/migrations.js?v=joy-walk-game-1';
-import { initializeGameMusic } from '../play/audio/music.js?v=seamless-music-2';
+import { initializeGameMusic } from '../play/audio/music.js?v=seamless-music-3';
 import { audioFx } from './audio-fx.js';
 
 const $ = sel => document.querySelector(sel);
@@ -447,39 +447,31 @@ function syncOuterBandClearance() {
     }
   }
 
-  // 2. Position bottom-right 純賞圖 cleanly ABOVE the bottom scripture band and/or final 「完成這本 ✓」 CTA,
-  // while NEVER climbing up to collide with the middle-right next arrow on short landscape phones.
+  // 2. Keep 「純賞圖」 tucked in the very bottom-right corner (same spot as 「顯示字幕」)
+  // so it covers as little artwork as possible; only lift it above 「完成這本 ✓」 on the final page.
   if (pureToggle) {
-    let bottomPx = 16;
     const vh = window.innerHeight;
     const isShortLandscape = vw > vh && vh <= 520;
-    if (isShortLandscape) {
-      bottomPx = 8;
-      if (nextBtn && nextBtn.classList.contains('is-finish') && !nextBtn.hidden) {
-        const nr = nextBtn.getBoundingClientRect();
-        bottomPx = Math.max(bottomPx, Math.ceil(vh - nr.top + 8));
-      }
-    } else {
-      if (scriptureBand && !scriptureBand.hidden && document.body.dataset.pure !== 'true') {
-        const sr = scriptureBand.getBoundingClientRect();
-        const textTop = scripturePreview?.getBoundingClientRect()?.top || sr.top;
-        const needed = Math.ceil(vh - Math.min(textTop - 10, sr.bottom - 44));
-        if (needed > bottomPx) bottomPx = needed;
-      }
-      if (nextBtn && nextBtn.classList.contains('is-finish') && !nextBtn.hidden) {
-        const nr = nextBtn.getBoundingClientRect();
-        const needed = Math.ceil(vh - nr.top + 10);
-        if (needed > bottomPx) bottomPx = needed;
-      } else if (nextBtn && !nextBtn.hidden) {
-        const nr = nextBtn.getBoundingClientRect();
-        const pureH = pureToggle.getBoundingClientRect().height || 44;
-        const maxBottom = Math.floor(vh - (nr.bottom + 12) - pureH);
-        if (maxBottom >= 10 && bottomPx > maxBottom) {
-          bottomPx = maxBottom;
-        }
-      }
+    let bottomPx = isShortLandscape ? 8 : 12;
+    if (nextBtn && nextBtn.classList.contains('is-finish') && !nextBtn.hidden) {
+      const nr = nextBtn.getBoundingClientRect();
+      bottomPx = Math.max(bottomPx, Math.ceil(vh - nr.top + 8));
     }
     pureToggle.style.setProperty('--ag-pure-bottom', `calc(${bottomPx}px + env(safe-area-inset-bottom, 0px))`);
+
+    // Reserve right-side breathing room on the bottom scripture band so text never collides with 「純賞圖」.
+    if (scriptureBand) {
+      if (!pureToggle.hidden && document.body.dataset.pure !== 'true') {
+        const pr = pureToggle.getBoundingClientRect();
+        const rightReserve = Math.max(96, Math.ceil(vw - pr.left + 12));
+        const leftReserve = vw >= 720 ? rightReserve : (isShortLandscape ? rightReserve : 16);
+        scriptureBand.style.setProperty('--ag-scripture-pad-r', `${rightReserve}px`);
+        scriptureBand.style.setProperty('--ag-scripture-pad-l', `${leftReserve}px`);
+      } else {
+        scriptureBand.style.removeProperty('--ag-scripture-pad-r');
+        scriptureBand.style.removeProperty('--ag-scripture-pad-l');
+      }
+    }
   }
 }
 

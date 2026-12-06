@@ -3,7 +3,7 @@
 import { store } from '../play/collection/store.js?v=joy-walk-game-1';
 import { routeStatus } from '../play/route/selectors.js?v=joy-walk-game-1';
 import { canReviewGameBook } from '../play/route/eligibility.js?v=joy-walk-game-1';
-import { initializeGameMusic } from '../play/audio/music.js?v=seamless-music-2';
+import { initializeGameMusic } from '../play/audio/music.js?v=seamless-music-3';
 
 const catalogBase = new URL('../play/collection/catalog.js', import.meta.url);
 const grid = document.querySelector('#ag-shelf-grid');
