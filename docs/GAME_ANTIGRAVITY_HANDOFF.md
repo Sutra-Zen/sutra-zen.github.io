@@ -32,13 +32,15 @@
        - **四念處亭前惛沉打盹與掉悔踱步（4 節點）**：惛沉靠路緩慢呼吸搖晃並飄起層層 `Z z Z`（`mindfulness.aside-sloth.01`、`gate-sloth-reply.01`）；掉悔左右焦躁踱步並伴隨旋轉懊惱符號（`mindfulness.aside-restlessness.01`、`02`）。
        - **止觀竹林入口睡意催眠與洗臉驚醒（3 節點）**：睡意擴散同心波紋與惛沉湊近催眠（`anapana.enter.02`、`aside-sloth.01`），至小貓洗臉清醒時惛沉向旁潰散並綻放清涼水藍水花（`anapana.aside-sloth.02`）。
        - **波旬隔霧遠望、踩煞車震驚與滅諦山現身（4 節點）**：波旬全身於紫金霧氣與火星微粒中緩緩浮現、受驚微震或步步逼近（`four-truths.exit.02`、`mindfulness.mara-brake.01`、`four-jhanas.mara-brake.01`、`four-fruits-ten-fetters.ending-mara.01`）。
-  2. **超輕量透明去背 WebP 素材（共 7 檔，總計約 475 KB）**（`game_antigravity/assets/story-stage/`）：
+  2. **超輕量透明去背 WebP 素材（共 7 檔，總計約 492 KB）**（`game_antigravity/assets/story-stage/`）：
      - 由原版 `play/city/modules/assets/hindrances-atlas-concept.png` 與 `mara-masked-fullbody.png` 精準提取貪欲、瞋恚、惛沉、掉悔與波旬 5 角色透明 WebP（不改動原檔），並新繪手繪水彩野餐草莓蛋糕桌（`prop-picnic-cake.webp`）與棉花糖／烏雲雙面雲（`prop-dual-cloud.webp`）；開啟遊戲時於閒置背景透過 `Image.decode()` 預先解碼，演出零閃爍。
+  3. **修正 iPadOS 頂端狀態列／霧化玻璃帶遮糊繪本上方字幕與書架地圖頂端**（`game_antigravity/reader.css`、`reader.js`、`styles.css`、`city.html`、`shelf.html`）：
+     - 因 iPadOS `black-translucent`／Safari 頂端霧化帶覆蓋 `y = 0..~40px` 且 `env(safe-area-inset-top)` 常回傳 `0px`，改以 `max()` 保底安全留白：閱讀器上方字幕改為 `48px`（standalone PWA `52px`；窄螢幕維持在頂端按鍵下方 `80px`）、書架地圖對話框（`.ag-overview`）頂距改為 `>= 48px`、地圖／閱讀器／城池／書架頂端導覽列統一 `>= 30–32px` 避開頂緣霧化區。
 - **驗證紀錄**：
   - `node --check game_antigravity/*.js`、`jq empty game_antigravity/manifest.webmanifest`、`python3 -B scripts/build-seo.py --check` 與 `googlee0c995331ec518ae.html` SHA-256（`05359eab...`）全數通過；原 `game/`、`game25D/`、`play/`、14 本繪本原檔、SEO 與驗證檔皆未更動。
   - 腳本靜態掃描確認 `STORY_STAGE_MAP` 19 個 ID 全數對應 `STORY_SCENES`（0 遺漏、0 無效 ID）。
-  - Playwright Chromium（iPad 橫式 `1194×834` 與手機直式 `390×844`）實機通過真實 `store` / `pendingStory` 流程驗證 **14 組情境**（含原有第 1 章「疑」回歸、雙面雲、野餐蛋糕三階段、惛沉、掉悔、竹林催眠／水花驚醒、波旬震驚及 3 組手機直式）：**0 console／page 錯誤、0 破圖、所有角色／道具與對話框重疊像素為 `0 px`**，並逐張目視檢視截圖微調六根彩虹弧光、桌腳去背與竹林水花後複驗通過。
-- **未驗證項目**：實體 iPad／手機 Safari（含 PWA）觸控與動畫幀率。
+  - Playwright Chromium（iPad 橫式 `1194×834` 與手機直式 `390×844`）實機通過真實 `store` / `pendingStory` 流程驗證 **14 組五蓋眾／波旬情境**（含原有第 1 章「疑」回歸）：**0 console／page 錯誤、0 破圖、所有角色／道具與對話框重疊像素為 `0 px`**；另實圖複驗書架地圖（`dialogTop: 48px`、`titleTop: 63px`、單屏 0 捲動）與《六處》p.20（十八界 18 處疊字）／p.22（眼識 3 處疊字）／《十二因緣》p.1／《四聖諦》p.1（`capTop: 48px`，0 重疊、0 `limited`）。
+- **未驗證項目**：實體 iPad／手機 Safari（含 PWA）實機目視與觸控表現。
 
 ---
 
