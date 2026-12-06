@@ -528,3 +528,69 @@ body[data-pure="true"] .ag-pure-toggle {
     padding: 6px 8px;
   }
 }
+
+/* ---------- Short Landscape Phones (e.g. iPhone 852x393 / 932x430) ---------- */
+@media (orientation: landscape) and (max-height: 520px) {
+  .ag-reader-topbar {
+    padding:
+      calc(6px + env(safe-area-inset-top, 0px))
+      max(12px, calc(8px + env(safe-area-inset-right, 0px)))
+      6px
+      max(12px, calc(8px + env(safe-area-inset-left, 0px)));
+  }
+  .ag-r-btn {
+    min-height: 36px;
+    padding: 5px 11px;
+    font-size: 12.5px;
+  }
+  .ag-caption-band {
+    padding:
+      calc(8px + env(safe-area-inset-top, 0px))
+      var(--ag-cap-pad-r, clamp(130px, 20vw, 190px))
+      12px
+      var(--ag-cap-pad-l, clamp(130px, 20vw, 190px)) !important;
+  }
+  .ag-caption-content {
+    font-size: 14px;
+    line-height: 1.42;
+    max-height: 22dvh;
+  }
+  .ag-scripture-band {
+    padding:
+      16px
+      max(94px, calc(86px + env(safe-area-inset-right, 0px)))
+      calc(6px + env(safe-area-inset-bottom, 0px))
+      max(94px, calc(86px + env(safe-area-inset-left, 0px)));
+    gap: 3px;
+  }
+  .ag-scripture-preview {
+    font-size: 12px;
+    line-height: 1.38;
+    -webkit-line-clamp: 2;
+  }
+  .ag-scripture-cue {
+    font-size: 11px;
+    padding: 1px 8px;
+  }
+  .ag-nav-arrow {
+    min-width: 40px;
+    min-height: 48px;
+    padding: 6px 8px;
+    font-size: 24px;
+    border-radius: 13px;
+  }
+  .ag-nav-arrow--prev {
+    left: max(10px, calc(6px + env(safe-area-inset-left, 0px)));
+  }
+  .ag-nav-arrow--next {
+    right: max(10px, calc(6px + env(safe-area-inset-right, 0px)));
+  }
+  .ag-pure-toggle,
+  .ag-pure-exit {
+    min-height: 34px;
+    padding: 5px 11px;
+    font-size: 12px;
+    right: max(10px, calc(6px + env(safe-area-inset-right, 0px)));
+    bottom: calc(8px + env(safe-area-inset-bottom, 0px)) !important;
+  }
+}

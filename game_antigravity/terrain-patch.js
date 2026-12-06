@@ -55,10 +55,23 @@ const BLOCKED_POLYGONS = [
   buildPoly('wisdom-station-south-flowerbed', 'wisdom', [
     [10815, 3095], [11160, 3095], [11220, 3128], [11220, 3260], [10815, 3260],
   ]),
-  // Effort: two-story teahouse roof ridge north rim (keep kitten cleanly on wide yellow dirt road)
+  // Effort: two-story teahouse roof ridge north rim (matches scenery-effort-bamboo roof peak at y~2802)
   buildPoly('effort-teahouse-north-roof', 'effort', [
-    [6142, 2948], [6168, 2882], [6252, 2848], [6355, 2848],
-    [6470, 2862], [6470, 2975], [6142, 2975],
+    [6195, 2872], [6232, 2838], [6304, 2796], [6358, 2798],
+    [6420, 2820], [6498, 2875], [6498, 2975], [6142, 2975], [6142, 2935],
+  ]),
+  // Effort: wooden bridge west railing & glowing lantern post south-west of 十善業道街
+  buildPoly('effort-bridge-west-railing', 'effort', [
+    [5560, 3125], [5688, 3125], [5692, 3240], [5762, 3330], [5762, 3380], [5560, 3380],
+  ]),
+  // Effort: wooden bridge east railing & glowing lantern post south-east of 十善業道街
+  buildPoly('effort-bridge-east-railing', 'effort', [
+    [5905, 3145], [6155, 3145], [6155, 3385], [6062, 3385], [5905, 3278],
+  ]),
+  // Fjord: bright green pine canopy & rocks south-east of 四不壞淨港
+  buildPoly('fjord-port-south-pine', 'fjord', [
+    [2075, 2412], [2235, 2402], [2350, 2425], [2350, 2720],
+    [1895, 2720], [1905, 2550], [1985, 2468],
   ]),
   // Peninsula: southern pine tree canopy east of 正念橋
   buildPoly('peninsula-mindfulness-south-pine', 'peninsula', [

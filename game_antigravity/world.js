@@ -1450,7 +1450,112 @@ export function createWorldController({
 
     body.append(hub, matrix);
     scroll.append(rollerL, body, rollerR);
-    dharmaMapHost.append(scroll);
+
+    // Mobile-only top strip to switch between spacious vertical list and full 2D ancient scroll
+    const mobileToggleBar = document.createElement('div');
+    mobileToggleBar.className = 'ag-mobile-map-toggle';
+    const isScrollMode = dharmaMapHost.dataset.mobileView === 'scroll';
+    const toggleBtn = document.createElement('button');
+    toggleBtn.type = 'button';
+    toggleBtn.className = 'ag-mobile-map-toggle__btn';
+    toggleBtn.textContent = isScrollMode ? '📋 切回直式書架清單' : '📜 改看古卷心智圖（可左右滑動）';
+    toggleBtn.addEventListener('click', () => {
+      audioFx.playSoftUi();
+      dharmaMapHost.dataset.mobileView = dharmaMapHost.dataset.mobileView === 'scroll' ? 'list' : 'scroll';
+      toggleBtn.textContent =
+        dharmaMapHost.dataset.mobileView === 'scroll' ? '📋 切回直式書架清單' : '📜 改看古卷心智圖（可左右滑動）';
+    });
+    mobileToggleBar.append(toggleBtn);
+
+    // Spacious, elder-friendly vertical regional bookshelf map for mobile portrait (<= 760px)
+    const mobileMap = document.createElement('div');
+    mobileMap.className = 'ag-mobile-map';
+    const mobileGroups = [
+      {
+        virt: '慧',
+        title: '智慧王都・四聖諦',
+        regionId: 'wisdom',
+        tone: 'sky',
+        items: [
+          ['truth_wheel_ruin', '四聖諦'],
+          ['aggregates_lake', '苦諦・五陰'],
+          ['senses_lake', '苦諦・六處'],
+          ['dependent_origination_court', '集諦・十二因緣'],
+          ['fruition_valley', '滅諦・涅槃（四果）'],
+        ],
+      },
+      {
+        virt: '道',
+        title: '南境半島・八正道',
+        regionId: 'peninsula',
+        tone: 'gold',
+        items: [['path_station', '八正道']],
+      },
+      {
+        virt: '信',
+        title: '淨信峽灣',
+        regionId: 'fjord',
+        tone: 'rose',
+        items: [['confidence_lagoon', '四不壞淨與六念']],
+      },
+      {
+        virt: '念',
+        title: '正念沙海',
+        regionId: 'sandsea',
+        tone: 'peach',
+        items: [['mindfulness_pavilion', '四念處與對治四顛倒']],
+      },
+      {
+        virt: '勤',
+        title: '精進平原',
+        regionId: 'effort',
+        tone: 'sun',
+        items: [['effort_garden', '四正勤與十善業道']],
+      },
+      {
+        virt: '定',
+        title: '禪定竹林',
+        regionId: 'bamboo',
+        tone: 'mint',
+        items: [
+          ['breathing_grove', '安那般那與止觀'],
+          ['endeavor_boathouse', '四如意足'],
+          ['jhana_water_garden', '四禪'],
+        ],
+      },
+      {
+        virt: '北',
+        title: '北境之海・五根五力與七覺支',
+        regionId: 'northsea',
+        tone: 'orange',
+        items: [
+          ['faith-root-power', '五根五力（北境五島）'],
+          ['mindfulness-awakening', '七覺支（北境雪峰）'],
+        ],
+      },
+    ];
+
+    for (const grp of mobileGroups) {
+      const sec = document.createElement('section');
+      sec.className = `ag-mm-group ag-mm-group--${grp.tone}${hereRegion === grp.regionId ? ' is-here' : ''}`;
+      const head = document.createElement('div');
+      head.className = 'ag-mm-group__head';
+      head.innerHTML =
+        `<span class="ag-mm-group__virt">${grp.virt}</span>` +
+        `<span class="ag-mm-group__title">${grp.title}</span>` +
+        (hereRegion === grp.regionId ? '<span class="ag-dharma-here">小貓在此</span>' : '');
+      const list = document.createElement('div');
+      list.className = 'ag-mm-group__list';
+      for (const [id, lbl] of grp.items) {
+        const btn = buildScrollNodeButton(id, lbl, { compact: true });
+        btn.classList.add('ag-mm-btn');
+        list.append(btn);
+      }
+      sec.append(head, list);
+      mobileMap.append(sec);
+    }
+
+    dharmaMapHost.append(mobileToggleBar, mobileMap, scroll);
   }
 
   function fitOverviewArt() {
@@ -1991,6 +2096,14 @@ export function createWorldController({
         top: '3075px',
         width: '180px',
         height: '70px',
+      },
+      {
+        cls: 'ag-wisdom-aggregates-curve',
+        url: new URL('./assets/wisdom-aggregates-curve-patch.webp', import.meta.url).href,
+        left: '9480px',
+        top: '2502px',
+        width: '170px',
+        height: '143px',
       },
     ];
     for (const host of [world, overviewArtHost]) {
