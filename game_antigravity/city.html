@@ -11,7 +11,7 @@
   <link rel="apple-touch-icon" href="../game/icons/apple-touch-icon.png">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
   <meta name="apple-mobile-web-app-title" content="解憂之旅">
   <link rel="stylesheet" href="../play/visual-v2/preview.css">
   <link rel="stylesheet" href="../play/visual-v2/city-tactics.css?v=20261122-city-rewards">
@@ -20,10 +20,38 @@
   <link rel="stylesheet" href="../play/city/thoughts.css?v=auto-city-1">
   <link rel="stylesheet" href="../play/game-theme.css?v=cyan-1">
   <style>
+    :root {
+      --ag-city-top: calc(max(24px, env(safe-area-inset-top, 0px)) + 8px);
+    }
+    @media (min-width: 720px) and (min-height: 521px) {
+      :root {
+        --ag-city-top: max(58px, calc(env(safe-area-inset-top, 0px) + 34px));
+      }
+    }
+    html,
+    body.visual-proposal.city-page {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100vh;
+      height: 100lvh;
+      min-height: 100lvh;
+      overflow: hidden;
+      background: #24463e !important;
+      color: #fff8e8;
+    }
+    .city-page.auto-city main#city-main,
+    .city-page.auto-city #city-scene-host,
+    .mod-city,
+    .mod-city__viewport {
+      height: 100% !important;
+      min-height: 100% !important;
+      background: #24463e !important;
+    }
     .ag-city-bar {
       position: fixed;
       z-index: 40;
-      top: calc(max(24px, env(safe-area-inset-top, 0px)) + 8px);
+      top: var(--ag-city-top);
       left: max(12px, env(safe-area-inset-left, 0px));
       right: max(12px, env(safe-area-inset-right, 0px));
       display: flex;
@@ -63,11 +91,54 @@
       color: #2b1a06 !important;
     }
     .city-page #city-empty-hint {
-      top: calc(max(24px, env(safe-area-inset-top, 0px)) + 64px);
+      top: calc(var(--ag-city-top) + 54px) !important;
+      z-index: 26;
+    }
+    .city-page #city-storage-notice {
+      top: calc(var(--ag-city-top) + 104px) !important;
+      z-index: 27;
+    }
+    .city-page .city-thought {
+      top: calc(var(--ag-city-top) + 54px) !important;
+      z-index: 42;
+    }
+    .visual-proposal.city-page #city-dialog {
+      background: rgba(16, 26, 36, 0.96) !important;
+      border: 1.5px solid rgba(242, 206, 134, 0.55) !important;
+      color: #fff8e8 !important;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.68) !important;
+    }
+    .visual-proposal.city-page #city-dialog h2 {
+      color: #f7d47c !important;
+    }
+    .visual-proposal.city-page #city-dialog p,
+    .visual-proposal.city-page #city-dialog blockquote {
+      color: #f8f1df !important;
+    }
+    .visual-proposal.city-page #city-dialog::backdrop {
+      background: rgba(6, 12, 18, 0.72) !important;
+    }
+    @media (orientation: landscape) and (max-height: 520px) {
+      :root {
+        --ag-city-top: calc(6px + env(safe-area-inset-top, 0px));
+      }
+      .ag-city-btn,
+      a.ag-city-btn {
+        min-height: 36px;
+        padding: 5px 11px;
+        font-size: 12.5px;
+      }
+      .city-page #city-empty-hint,
+      .city-page .city-thought {
+        top: calc(var(--ag-city-top) + 44px) !important;
+      }
+      .city-page #city-storage-notice {
+        top: calc(var(--ag-city-top) + 90px) !important;
+      }
     }
   </style>
 </head>
-<body class="visual-proposal city-page modular-city auto-city">
+<body class="visual-proposal city-page game-shell--city modular-city auto-city">
   <header class="ag-city-bar" aria-label="城池導覽">
     <div class="ag-city-bar__group">
       <a class="ag-city-btn" href="./index.html#map">← 回到地圖</a>

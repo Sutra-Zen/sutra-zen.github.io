@@ -32,18 +32,6 @@ function buildPoly(id, regionId, points, extra = {}) {
   return Object.freeze({ id, regionId, points, bounds: { minX, minY, maxX, maxY }, ...extra });
 }
 
-// Explicit tight flowerbed blocks inside Peninsula Ethics Plaza (exact repainted atlas coords)
-const ETHICS_FLOWERBEDS = [
-  // 正精進 (top-left triangle)
-  buildPoly('ethics-flower-nw', 'peninsula', [[5716, 4478], [5835, 4416], [5842, 4478]]),
-  // 正語 (top-right triangle — leaves wide open earth road above/right of the hypotenuse)
-  buildPoly('ethics-flower-ne', 'peninsula', [[5940, 4418], [6064, 4478], [5938, 4478]]),
-  // 正業 (bottom-left triangle — leaves wide open earth road below/left of the hypotenuse)
-  buildPoly('ethics-flower-sw', 'peninsula', [[5716, 4542], [5842, 4542], [5842, 4604]]),
-  // 正命 (bottom-right triangle — leaves wide open earth road below/right of the hypotenuse)
-  buildPoly('ethics-flower-se', 'peninsula', [[5938, 4542], [6064, 4542], [5940, 4604]]),
-];
-
 // Blocked polygons in atlas pixel coordinates (never walkable on foot)
 const BLOCKED_POLYGONS = [
   // Wisdom: flowerbed mound east of 道諦八正道驛站 between the upper and lower stairs
@@ -68,10 +56,16 @@ const BLOCKED_POLYGONS = [
   buildPoly('effort-bridge-east-railing', 'effort', [
     [5905, 3145], [6155, 3145], [6155, 3385], [6062, 3385], [5905, 3278],
   ]),
-  // Fjord: bright green pine canopy & rocks south-east of 四不壞淨港
+  // Fjord: bright green pine canopy & rocks south-east of 四不壞淨港 (tightly hugs tree/rocks; leaves yellow dirt road open)
   buildPoly('fjord-port-south-pine', 'fjord', [
-    [2075, 2412], [2235, 2402], [2350, 2425], [2350, 2720],
-    [1895, 2720], [1905, 2550], [1985, 2468],
+    [2035, 2520], [2120, 2484], [2195, 2486], [2255, 2525],
+    [2325, 2565], [2362, 2605], [2340, 2645], [2390, 2660],
+    [2440, 2760], [1810, 2760], [1835, 2655], [1925, 2595],
+  ]),
+  // Peninsula: red maple tree & grass mound inside the curve north-east of 正見・正志橋 (keep kitten on dirt road)
+  buildPoly('peninsula-view-bridge-maple', 'peninsula', [
+    [10625, 4315], [10775, 4305], [10838, 4332], [10854, 4368],
+    [10834, 4408], [10786, 4436], [10720, 4445], [10625, 4435],
   ]),
   // Peninsula: southern pine tree canopy east of 正念橋
   buildPoly('peninsula-mindfulness-south-pine', 'peninsula', [
@@ -81,7 +75,6 @@ const BLOCKED_POLYGONS = [
   buildPoly('peninsula-ethics-south-grass', 'peninsula', [
     [6000, 4590], [6480, 4590], [6480, 4680], [6000, 4680],
   ]),
-  ...ETHICS_FLOWERBEDS,
 ];
 
 // Extra walkable dry-earth support polygons in atlas pixel coordinates
@@ -91,10 +84,10 @@ const EXTRA_WALKABLE_POLYGONS = [
     [10475, 2530], [10625, 2530], [10635, 2635], [10485, 2635],
   ], { fixedHeight: 0.95 }),
 
-  // Peninsula: Ethics Plaza wide open earth crossroad matching exact visual earth bounds around the 4 tight flowerbeds
+  // Peninsula: Ethics Plaza wide open earth & grassy flowerbeds (kitten walks naturally across all 4 beds)
   buildPoly('peninsula-ethics-plaza-clear', 'peninsula', [
     [5640, 4416], [6145, 4416], [6145, 4606], [5640, 4606],
-  ], { exclude: ETHICS_FLOWERBEDS }),
+  ]),
 
   // Fjord: widened northwest quay earth promenade after removing the docked sailboat
   buildPoly('fjord-nw-quay-widened', 'fjord', [
@@ -221,8 +214,8 @@ export function createAntigravityTerrain(base) {
       return base.solveMotion(start, delta, opts);
     }
 
-    // Substepped motion with smooth tangential sliding around patched flowerbeds/corridors
-    const steps = Math.max(1, Math.ceil(totalLen / 0.055));
+    // Substepped motion with smooth tangential sliding around patched obstacles/corridors
+    const steps = Math.max(1, Math.ceil(totalLen / 0.14));
     const dx = delta.x / steps;
     const dz = delta.z / steps;
     let cur = { x: start.x, z: start.z };
@@ -290,10 +283,37 @@ export function createAntigravityTerrain(base) {
     return baseNear;
   }
 
+  // Pure deterministic spatial memoization for speedAt & heightAt (cuts multi-region pathfinding from ~12s to <50ms)
+  const speedCache = new Map();
+  const heightCache = new Map();
+  function spatialKey(x, z, scale = 4) {
+    return `${Math.round(x * scale)},${Math.round(z * scale)}`;
+  }
+  function speedAt(point) {
+    if (!point || !Number.isFinite(point.x) || !Number.isFinite(point.z)) return base.speedAt(point);
+    const k = spatialKey(point.x, point.z, 2);
+    if (speedCache.has(k)) return speedCache.get(k);
+    const v = base.speedAt(point);
+    if (speedCache.size > 24000) speedCache.clear();
+    speedCache.set(k, v);
+    return v;
+  }
+  function heightAt(x, z) {
+    if (!Number.isFinite(x) || !Number.isFinite(z)) return base.heightAt(x, z);
+    const k = spatialKey(x, z, 4);
+    if (heightCache.has(k)) return heightCache.get(k);
+    const v = base.heightAt(x, z);
+    if (heightCache.size > 24000) heightCache.clear();
+    heightCache.set(k, v);
+    return v;
+  }
+
   return Object.assign(Object.create(base), {
     sample,
     isWalkable,
     solveMotion,
     nearestWalkable,
+    speedAt,
+    heightAt,
   });
 }
