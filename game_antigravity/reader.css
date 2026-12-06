@@ -218,8 +218,9 @@ html.ag-standalone .ag-reader-frame {
   border: 0;
   padding:
     34px
-    clamp(18px, 7vw, 96px)
-    calc(14px + env(safe-area-inset-bottom, 0px));
+    var(--ag-scripture-pad-r, clamp(96px, 11vw, 132px))
+    calc(14px + env(safe-area-inset-bottom, 0px))
+    var(--ag-scripture-pad-l, clamp(96px, 11vw, 132px));
   background: linear-gradient(
     0deg,
     rgba(7, 11, 16, 0.92) 0%,
@@ -348,7 +349,7 @@ html.ag-standalone .ag-reader-frame {
   position: fixed;
   z-index: 20;
   right: calc(12px + env(safe-area-inset-right, 0px));
-  bottom: var(--ag-pure-bottom, calc(16px + env(safe-area-inset-bottom, 0px)));
+  bottom: var(--ag-pure-bottom, calc(12px + env(safe-area-inset-bottom, 0px)));
   transition: opacity 0.2s ease, background 0.14s ease, border-color 0.14s ease;
 }
 
@@ -364,7 +365,7 @@ body[data-pure="true"] .ag-pure-toggle {
 .ag-pure-exit {
   position: fixed;
   z-index: 25;
-  bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  bottom: calc(12px + env(safe-area-inset-bottom, 0px));
   right: calc(12px + env(safe-area-inset-right, 0px));
   min-height: 44px;
   padding: 8px 16px;
@@ -522,7 +523,7 @@ body[data-pure="true"] .ag-pure-toggle {
     line-height: 1.58;
   }
   .ag-scripture-band {
-    padding: 28px 16px calc(12px + env(safe-area-inset-bottom, 0px));
+    padding: 28px var(--ag-scripture-pad-r, 98px) calc(12px + env(safe-area-inset-bottom, 0px)) var(--ag-scripture-pad-l, 16px);
   }
   .ag-nav-arrow {
     min-width: 42px;

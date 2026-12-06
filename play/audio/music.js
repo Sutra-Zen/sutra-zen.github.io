@@ -45,25 +45,55 @@ export function initializeGameMusic({scene='explore',settingsHost=null}={}){
  document.body.append(media);
  let mode=null,reason=null,blocked=false,failed=false,leaving=false,destroyed=false;
  let pendingSeek=null,requestId=0,pendingPlay=false,pendingGesture=false,playPromise=null,fadeFrame=0,lastSaved=0,syncQueued=false;
- let audioCtx=null,gainNode=null,sourceNode=null,waPlaying=false,waStartCtxTime=0,waStartOffset=0,waSaveTimer=0;
- const decodedBuffers=Object.create(null),decodingPromises=Object.create(null);
+ let audioCtx=null,gainNode=null,sourceNode=null,waPlaying=false,waStartCtxTime=0,waStartOffset=0,waSaveTimer=0,needsCtxRecreate=false;
+ const rawBuffers=Object.create(null),decodedBuffers=Object.create(null),decodingPromises=Object.create(null);
  const toggles=new Set(),listeners=[];
  const listen=(target,type,handler,options)=>{target.addEventListener(type,handler,options);listeners.push(()=>target.removeEventListener(type,handler,options));};
  const awaitingStart=()=>Boolean(document.querySelector('[data-prologue-awaiting-start]'));
  const canPlay=()=>enabled&&!document.hidden&&!leaving&&!destroyed&&!awaitingStart();
  const canUseWebAudio=()=>Boolean(AudioCtxCtor&&typeof fetch==='function'&&location.protocol!=='file:');
 
- function ensureAudioContext(){
+ function setAudioSessionPlayback(){
+  try{
+   if(navigator.audioSession&&navigator.audioSession.type!=='playback')navigator.audioSession.type='playback';
+  }catch{}
+ }
+
+ function bindAudioContextEvents(ctx){
+  ctx.addEventListener('statechange',()=>{
+   if(destroyed||ctx!==audioCtx)return;
+   if(ctx.state==='running'){
+    needsCtxRecreate=false;
+    if(SEAMLESS_MODES[mode]&&canPlay()&&!waPlaying&&decodedBuffers[mode]){
+     const at=!media.paused&&validTime(media.currentTime)?media.currentTime:(positions[mode]||0);
+     startWebAudio(decodedBuffers[mode],at,{fadeMs:!media.paused?60:200});
+    }
+   }else if(ctx.state==='interrupted'||ctx.state==='closed'){
+    if(waPlaying){save();stopWebAudio();}
+    needsCtxRecreate=true;
+   }
+  });
+ }
+
+ function ensureAudioContext({recreate=false}={}){
   if(!canUseWebAudio()||destroyed)return null;
+  if(recreate&&audioCtx){
+   stopWebAudio();
+   const old=audioCtx;
+   audioCtx=null;gainNode=null;
+   for(const k of Object.keys(decodedBuffers))delete decodedBuffers[k];
+   for(const k of Object.keys(decodingPromises))delete decodingPromises[k];
+   try{old.close();}catch{}
+   needsCtxRecreate=false;
+  }
   if(!audioCtx){
-   try{
-    if(navigator.audioSession&&navigator.audioSession.type!=='playback')navigator.audioSession.type='playback';
-   }catch{}
+   setAudioSessionPlayback();
    try{
     audioCtx=new AudioCtxCtor();
     gainNode=audioCtx.createGain();
     gainNode.gain.value=0;
     gainNode.connect(audioCtx.destination);
+    bindAudioContextEvents(audioCtx);
    }catch{
     audioCtx=null;gainNode=null;return null;
    }
@@ -72,10 +102,13 @@ export function initializeGameMusic({scene='explore',settingsHost=null}={}){
  }
 
  function unlockAudioContext(){
-  const ctx=ensureAudioContext();
+  setAudioSessionPlayback();
+  const shouldRecreate=Boolean(audioCtx&&(needsCtxRecreate||audioCtx.state==='interrupted'||audioCtx.state==='closed'));
+  const ctx=ensureAudioContext({recreate:shouldRecreate});
   if(ctx&&ctx.state!=='running'){
    try{ctx.resume().catch(()=>{});}catch{}
   }
+  if(shouldRecreate&&SEAMLESS_MODES[mode]&&enabled)loadSeamlessBuffer(mode);
   return ctx;
  }
 
@@ -134,11 +167,15 @@ export function initializeGameMusic({scene='explore',settingsHost=null}={}){
   if(decodingPromises[targetMode])return decodingPromises[targetMode];
   const ctx=ensureAudioContext();
   if(!ctx)return Promise.resolve(null);
-  decodingPromises[targetMode]=fetch(MUSIC_TRACKS[targetMode])
-   .then(res=>{if(!res.ok)throw new Error('HTTP '+res.status);return res.arrayBuffer();})
+  const getRaw=rawBuffers[targetMode]
+   ?Promise.resolve(rawBuffers[targetMode].slice(0))
+   :fetch(MUSIC_TRACKS[targetMode])
+     .then(res=>{if(!res.ok)throw new Error('HTTP '+res.status);return res.arrayBuffer();})
+     .then(ab=>{rawBuffers[targetMode]=ab;return ab.slice(0);});
+  decodingPromises[targetMode]=getRaw
    .then(ab=>ctx.decodeAudioData(ab))
    .then(buf=>{
-    if(destroyed)return null;
+    if(destroyed||ctx!==audioCtx)return null;
     const entry=detectSeamlessBounds(buf,expected);
     decodedBuffers[targetMode]=entry;
     if(mode===targetMode&&canPlay()&&!waPlaying&&audioCtx?.state==='running'){
@@ -152,7 +189,7 @@ export function initializeGameMusic({scene='explore',settingsHost=null}={}){
  }
 
  function snapshot(){
-  const playing=waPlaying||(!media.paused&&!media.ended);
+  const playing=(waPlaying&&audioCtx?.state==='running')||(!media.paused&&!media.ended);
   return {
    enabled,mode,reason,blocked,failed,playing,
    currentTime:waPlaying?waCurrentTime():media.currentTime,
@@ -198,11 +235,13 @@ export function initializeGameMusic({scene='explore',settingsHost=null}={}){
  function play({gesture=false}={}){
   if(!canPlay())return Promise.resolve(false);
   if(SEAMLESS_MODES[mode]&&canUseWebAudio()){
-   loadSeamlessBuffer(mode);
+   if(waPlaying&&audioCtx&&audioCtx.state!=='running'){
+    save();stopWebAudio();
+   }
    const ctx=gesture?unlockAudioContext():ensureAudioContext();
+   loadSeamlessBuffer(mode);
    const entry=decodedBuffers[mode];
-   if(waPlaying){
-    if(ctx&&ctx.state!=='running'&&gesture)ctx.resume().catch(()=>{});
+   if(waPlaying&&ctx?.state==='running'){
     updateControls();
     return Promise.resolve(true);
    }
@@ -212,6 +251,8 @@ export function initializeGameMusic({scene='explore',settingsHost=null}={}){
      return Promise.resolve(startWebAudio(entry,at,{fadeMs:!media.paused?60:250}));
     }
     if(gesture){
+     // On iOS PWA after app switching, start <audio> immediately inside the trusted gesture
+     // if resume doesn't resolve right away, then hand off smoothly once AudioContext runs.
      const id=++requestId;pendingPlay=true;pendingGesture=true;
      playPromise=ctx.resume().then(()=>{
       if(id!==requestId||destroyed)return false;
@@ -221,10 +262,12 @@ export function initializeGameMusic({scene='explore',settingsHost=null}={}){
        const at=!media.paused&&validTime(media.currentTime)?media.currentTime:(positions[mode]||0);
        return startWebAudio(entry,at,{fadeMs:!media.paused?60:250});
       }
+      needsCtxRecreate=true;
       return playMedia({gesture:true});
      }).catch(()=>{
       if(id!==requestId||destroyed)return false;
       pendingPlay=false;pendingGesture=false;playPromise=null;
+      needsCtxRecreate=true;
       return playMedia({gesture:true});
      });
      return playPromise;
@@ -235,7 +278,7 @@ export function initializeGameMusic({scene='explore',settingsHost=null}={}){
  }
  function playMedia({gesture=false}={}){
   if(!canPlay())return Promise.resolve(false);
-  if(waPlaying){updateControls();return Promise.resolve(true);}
+  if(waPlaying&&audioCtx?.state==='running'){updateControls();return Promise.resolve(true);}
   if(!media.paused){updateControls();return Promise.resolve(true);}
   if(pendingPlay&&(!gesture||pendingGesture))return playPromise;
   const id=++requestId;pendingPlay=true;pendingGesture=gesture;restoreTime();
@@ -273,6 +316,25 @@ export function initializeGameMusic({scene='explore',settingsHost=null}={}){
   if(!canPlay()){if(waPlaying||!media.paused||pendingPlay)pause();return Promise.resolve(false);}
   return play({gesture});
  }
+ function recoverForeground(){
+  if(destroyed||leaving||document.hidden||!canPlay())return;
+  setAudioSessionPlayback();
+  if(SEAMLESS_MODES[mode]&&canUseWebAudio()){
+   if(waPlaying&&audioCtx&&audioCtx.state!=='running'){save();stopWebAudio();}
+   const ctx=ensureAudioContext();
+   if(ctx&&ctx.state!=='running'){
+    ctx.resume().then(()=>{
+     if(!destroyed&&canPlay()&&ctx===audioCtx&&ctx.state==='running')sync();
+    }).catch(()=>{});
+    // Also immediately attempt <audio> resume so iOS PWA restores sound right away even if AudioContext stays interrupted until next tap.
+    window.setTimeout(()=>{
+     if(!destroyed&&canPlay()&&!waPlaying&&media.paused)playMedia();
+    },160);
+    return;
+   }
+  }
+  sync();
+ }
  function startFromGesture({retry=false}={}){
   if(canUseWebAudio())unlockAudioContext();
   if(enabled&&(retry||failed)){
@@ -282,7 +344,7 @@ export function initializeGameMusic({scene='explore',settingsHost=null}={}){
   // controls when the history becomes visible; it is not an autoplay workaround.
   return Promise.resolve(sync({gesture:true})).then(started=>{
    if(!enabled)return {ready:true,enabled:false};
-   if(waPlaying)return {ready:true,enabled:true};
+   if(waPlaying&&audioCtx?.state==='running')return {ready:true,enabled:true};
    if(!started||media.paused||media.ended||media.readyState<2)return {ready:false,enabled:true};
    stopFade();try{media.volume=VOLUME;}catch{}updateControls();
    return {ready:!media.muted&&media.volume>0,enabled:true};
@@ -317,10 +379,11 @@ export function initializeGameMusic({scene='explore',settingsHost=null}={}){
  listen(media,'loadedmetadata',restoreTime);listen(media,'canplay',restoreTime);
  listen(media,'timeupdate',()=>{if(!waPlaying&&Date.now()-lastSaved>2000)save();});
  listen(media,'error',()=>{if(!destroyed&&!waPlaying&&media.error){pendingPlay=false;failed=true;blocked=false;updateControls();}});
- // Calling play within the trusted interaction also unlocks iPad/Safari audio.
+ // Calling play within the trusted interaction also unlocks iPad/iOS PWA Safari audio after app switching.
  const gesture=event=>{if(!event.isTrusted||event.target.closest?.('[data-game-music-toggle]'))return;sync({gesture:true});};
- listen(document,'pointerdown',gesture,true);listen(document,'keydown',gesture,true);
- listen(document,'visibilitychange',()=>{if(document.hidden){save();pause();}else{if(audioCtx&&audioCtx.state!=='running')try{audioCtx.resume().catch(()=>{});}catch{}sync();}});
+ listen(document,'pointerdown',gesture,true);listen(document,'touchend',gesture,true);listen(document,'click',gesture,true);listen(document,'keydown',gesture,true);
+ listen(document,'visibilitychange',()=>{if(document.hidden){save();pause();}else recoverForeground();});
+ listen(window,'focus',()=>recoverForeground());
  listen(window,'pagehide',()=>{leaving=true;save();pause();});
  listen(window,'pageshow',event=>{
   leaving=false;
@@ -338,7 +401,7 @@ export function initializeGameMusic({scene='explore',settingsHost=null}={}){
     media.load();
    }
   }
-  sync();
+  recoverForeground();
  });
  listen(window,'storage',event=>{if(event.key!==MUSIC_SETTINGS_KEY)return;const value=read('localStorage',MUSIC_SETTINGS_KEY);if(typeof value?.enabled==='boolean'){enabled=value.enabled;if(enabled)play();else{save();pause();}updateControls();}});
  const observer=new MutationObserver(schedule);observer.observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['hidden']});
