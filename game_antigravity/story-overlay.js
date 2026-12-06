@@ -17,6 +17,7 @@ import { initializeDoubtStage } from '../play/story/doubt-stage.js?v=joy-walk-ga
 import { initializeJourneyEnding } from '../play/ending/ending.js?v=joy-walk-game-1';
 import { consumeFirstCompletionReceipt } from '../play/story/completion-receipt.js?v=joy-walk-game-1';
 import { compactCompletionFeedback } from '../play/worldmap-v4/completion-feedback.js?v=joy-walk-game-1';
+import { createStoryStage, warmStoryStageAssets } from './story-stage.js';
 
 const booksById = new Map(CATALOG.map(book => [book.id, book]));
 
@@ -116,13 +117,18 @@ export function createStoryOverlay({
   if (!host) throw new Error('Story overlay host is required.');
   let endingEventId = null;
   let doubtStage = null;
+  const storyStage = doubtHost ? createStoryStage({ host: doubtHost }) : null;
   let portraitGateSeq = 0;
 
-  // Warm all speaker portraits (Kitten, Rabbit, Mara, Doubt) right away in background
+  // Warm all speaker portraits (Kitten, Rabbit, Mara, Doubt) & v1.6 story-stage sprites in background
+  const warmAllStoryMedia = () => {
+    warmAllStoryPortraits();
+    warmStoryStageAssets();
+  };
   if (typeof requestIdleCallback === 'function') {
-    requestIdleCallback(() => warmAllStoryPortraits(), { timeout: 1500 });
+    requestIdleCallback(warmAllStoryMedia, { timeout: 1500 });
   } else {
-    setTimeout(warmAllStoryPortraits, 300);
+    setTimeout(warmAllStoryMedia, 300);
   }
 
   const getRouteState = () => {
@@ -173,9 +179,15 @@ export function createStoryOverlay({
     onShelf: () => finishEnding('shelf'),
   });
 
+  function clearStage() {
+    doubtStage?.update({ state: 'hidden' });
+    storyStage?.update(null);
+  }
+
   function startEnding(checkpoint = null) {
     if (!getRouteState().endingAvailable || ending.isPlaying) return false;
     story.close({ restoreFocus: false });
+    clearStage();
     endingEventId = null;
     const started = ending.start({
       eventId: checkpoint?.sceneId || ENDING_EVENTS[0].id,
@@ -203,6 +215,7 @@ export function createStoryOverlay({
         doubtStage = initializeDoubtStage({ world: doubtHost, anchor: { x: 0, y: 0 } });
       }
       doubtStage?.update({ state: scene?.doubtState || 'hidden' });
+      storyStage?.update(scene?.doubtState ? null : scene);
       document.body.dataset.agStoryScene = scene?.id || '';
 
       // Also warm the NEXT scene's speaker portrait immediately so transitions stay instant
@@ -245,10 +258,12 @@ export function createStoryOverlay({
       notifyOpen();
     },
     onDismiss: () => {
+      clearStage();
       notifyOpen();
       onReturnToMap?.();
     },
     onAction: (scene, { replay }) => {
+      clearStage();
       notifyOpen();
       if (replay) {
         onReturnToMap?.();
@@ -347,6 +362,7 @@ export function createStoryOverlay({
   function closeAll() {
     ending.cancel();
     story.close({ restoreFocus: false });
+    clearStage();
     notifyOpen();
   }
 
