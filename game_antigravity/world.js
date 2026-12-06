@@ -18,6 +18,7 @@ import { REGIONAL_LANDMARKS } from '../game25D/regions.js?v=title-north-books-1'
 import { CONTINUOUS_SCENE as C, REGION_IDS, sourceToAtlas } from '../game25D/continuous/layout.js?v=continuous-world-1';
 import { createContinuousTerrain } from '../game25D/continuous/terrain.js?v=title-north-books-1';
 import { createAntigravityTerrain } from './terrain-patch.js';
+import { resolveAcceleratedUrl } from './webp-accel.js';
 import { createContinuousNavigation } from '../game25D/continuous/navigation.js?v=title-north-books-1';
 import { createStorybookTraveller } from './traveller.js';
 import { mountContinuousArtwork } from '../game25D/continuous/artwork.js?v=title-north-books-1';
@@ -1172,8 +1173,8 @@ export function createWorldController({
     }
     if (overviewHintEl) {
       overviewHintEl.textContent = isDharma
-        ? '依「信・念・勤・定・慧」對照地理與 14 本繪本；點選書點即可直接閱讀或讓小貓沿路前往。'
-        : '點擊全覽中的地標或下方 14 本進度軸，即可查看、閱讀或沿路前往。';
+        ? '依「信・念・勤・定・慧」整合 14 本繪本與地理路線；點選任一節點即可直接閱讀或沿路前往。'
+        : '點擊全覽中的任一地標，即可查看進度、直接閱讀或沿路前往。';
     }
     if (!isDharma) requestAnimationFrame(fitOverviewArt);
   }
@@ -1203,6 +1204,10 @@ export function createWorldController({
     const revealed = a.revealed || m.alwaysNamed === true;
     const displayText = revealed ? labelText : '尚未揭曉';
     const badge = isDone ? '✓' : isCurrent ? '★' : a.canEnter ? '▶' : '🔒';
+    const orderNum = m.bookId ? routeOrder.indexOf(m.bookId) + 1 : 0;
+    const numTag = orderNum > 0
+      ? `<span class="ag-sm-num" aria-hidden="true">${String(orderNum).padStart(2, '0')}</span>`
+      : '';
 
     btn.className =
       (compact ? 'ag-sm-pill' : 'ag-sm-node') +
@@ -1213,13 +1218,13 @@ export function createWorldController({
       (!a.canEnter ? ' is-locked' : '');
     btn.dataset.dharmaDestination = landmarkId;
     btn.dataset.bookId = m.bookId || '';
-    btn.title = `${displayText}${isDone ? '（已完成，點選可重溫或前往）' : isCurrent ? '（目前主線，點選可閱讀或前往）' : ''}`;
+    btn.title = `${orderNum ? `第 ${orderNum} 本・` : ''}${displayText}${isDone ? '（已完成，點選可重溫或前往）' : isCurrent ? '（目前主線，點選可閱讀或前往）' : ''}`;
 
     if (compact) {
-      btn.innerHTML = `<span class="ag-sm-badge" aria-hidden="true">${badge}</span><span>${displayText}</span>`;
+      btn.innerHTML = `${numTag}<span class="ag-sm-badge" aria-hidden="true">${badge}</span><span>${displayText}</span>`;
     } else {
       btn.innerHTML =
-        `<span class="ag-sm-node__main"><span class="ag-sm-badge" aria-hidden="true">${badge}</span><span>${displayText}</span></span>` +
+        `<span class="ag-sm-node__main">${numTag}<span class="ag-sm-badge" aria-hidden="true">${badge}</span><span>${displayText}</span></span>` +
         (sub ? `<span class="ag-sm-node__sub">${sub}</span>` : '');
     }
 
@@ -1252,13 +1257,13 @@ export function createWorldController({
     const body = document.createElement('div');
     body.className = 'ag-scroll-body';
 
-    // Left hub SVG connectors + "道路" medallion
+    // Left hub SVG connectors + "道路" medallion (top-to-bottom: 七覺支 orange -> 五根五力 red -> 相關內容 green -> 八正道 gold)
     const hub = document.createElement('div');
     hub.className = 'ag-sm-hub';
     hub.innerHTML = `
       <svg class="ag-sm-hub__svg" viewBox="0 0 74 320" preserveAspectRatio="none" aria-hidden="true">
-        <path d="M 30 154 C 46 154, 46 46, 74 46" stroke="#d96c6c" stroke-width="2.6" fill="none" stroke-linecap="round"/>
-        <path d="M 30 158 C 46 158, 46 116, 74 116" stroke="#e48a3e" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+        <path d="M 30 154 C 46 154, 46 46, 74 46" stroke="#e48a3e" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+        <path d="M 30 158 C 46 158, 46 116, 74 116" stroke="#d96c6c" stroke-width="2.6" fill="none" stroke-linecap="round"/>
         <path d="M 30 162 C 46 162, 46 202, 74 202" stroke="#2f9f78" stroke-width="2.6" fill="none" stroke-linecap="round"/>
         <path d="M 30 166 C 46 166, 46 286, 74 286" stroke="#d59a24" stroke-width="2.6" fill="none" stroke-linecap="round"/>
       </svg>
@@ -1312,39 +1317,37 @@ export function createWorldController({
       return cell;
     };
 
-    // === ROW 1: 五根五力 (North Sea 5 Islands) ===
-    matrix.append(makeRowHead('五根五力', '北境五島', 'red', 'five-faculties-powers', 'faith-root-power'));
+    // === ROW 1 (TOP): 七覺支 (North Sea Peaks — highest latitude on the world map!) ===
+    matrix.append(makeRowHead('七覺支', '北境雪峰', 'orange', 'seven-factors', 'mindfulness-awakening'));
+    const emptyTopFaith = document.createElement('div');
+    emptyTopFaith.className = 'ag-sm-empty';
+    emptyTopFaith.setAttribute('aria-hidden', 'true');
+    matrix.append(emptyTopFaith);
+
     const row1Items = [
+      ['mindfulness-awakening', '念覺支', '', 'peach'],
+      ['effort-awakening', '精進覺支', '', 'sun'],
+      ['concentration-awakening-group', '喜・輕安・定・捨', '覺支', 'mint'],
+      ['discrimination-awakening', '擇法覺支', '', 'sky'],
+    ];
+    for (const [id, lbl, sub, tone] of row1Items) {
+      const cell = makeCell(tone, 'ag-sm-cell--linked');
+      cell.append(buildScrollNodeButton(id, lbl, { sub }));
+      matrix.append(cell);
+    }
+
+    // === ROW 2: 五根五力 (North Sea 5 Islands — directly south of the peaks!) ===
+    matrix.append(makeRowHead('五根五力', '北境五島', 'red', 'five-faculties-powers', 'faith-root-power'));
+    const row2Items = [
       ['faith-root-power', '信根・信力', 'rose'],
       ['mindfulness-root-power', '念根・念力', 'peach'],
       ['effort-root-power', '勤根・勤力', 'sun'],
       ['concentration-root-power', '定根・定力', 'mint'],
       ['wisdom-root-power', '慧根・慧力', 'sky'],
     ];
-    for (const [id, lbl, tone] of row1Items) {
+    for (const [id, lbl, tone] of row2Items) {
       const cell = makeCell(tone, 'ag-sm-cell--linked');
       cell.append(buildScrollNodeButton(id, lbl));
-      matrix.append(cell);
-    }
-
-    // === ROW 2: 七覺支 (North Sea Peaks) ===
-    matrix.append(makeRowHead('七覺支', '北境雪峰', 'orange', 'seven-factors', 'mindfulness-awakening'));
-    // Col 1 (信): vertical lineage line linking 信根信力 down to 四不壞淨・六念 (matching reference mind map!)
-    const stemCell = document.createElement('div');
-    stemCell.className = 'ag-sm-stem';
-    stemCell.setAttribute('aria-hidden', 'true');
-    stemCell.innerHTML = '<span class="ag-sm-stem__line"></span>';
-    matrix.append(stemCell);
-
-    const row2Items = [
-      ['mindfulness-awakening', '念覺支', '', 'peach'],
-      ['effort-awakening', '精進覺支', '', 'sun'],
-      ['concentration-awakening-group', '喜・輕安・定・捨', '覺支', 'mint'],
-      ['discrimination-awakening', '擇法覺支', '', 'sky'],
-    ];
-    for (const [id, lbl, sub, tone] of row2Items) {
-      const cell = makeCell(tone, 'ag-sm-cell--linked');
-      cell.append(buildScrollNodeButton(id, lbl, { sub }));
       matrix.append(cell);
     }
 
@@ -1424,7 +1427,7 @@ export function createWorldController({
     c5.append(truthsLeft, truthsRows);
     matrix.append(c5);
 
-    // === ROW 4: 八正道 (Moved to Bottom matching South Peninsula geography!) ===
+    // === ROW 4 (BOTTOM): 八正道 (Matches South Peninsula geography!) ===
     matrix.append(makeRowHead('八正道', '南境半島', 'gold', 'eightfold-path', 'path_station'));
     const penTag = document.createElement('div');
     penTag.className = 'ag-sm-pen-note' + (hereRegion === 'peninsula' ? ' is-here' : '');
@@ -1446,20 +1449,7 @@ export function createWorldController({
     }
 
     body.append(hub, matrix);
-
-    // Bottom return path line (from 四聖諦 / 八正道 curving back to left 道路 hub)
-    const retBar = document.createElement('div');
-    retBar.className = 'ag-sm-return';
-    retBar.setAttribute('aria-hidden', 'true');
-    retBar.innerHTML = `
-      <svg viewBox="0 0 1000 22" preserveAspectRatio="none">
-        <path d="M 918 2 L 918 11 Q 918 17 908 17 L 36 17 Q 26 17 26 10 L 26 3" fill="none" stroke="#474d8a" stroke-width="2" stroke-linecap="round"/>
-        <path d="M 21 8 L 26 2 L 31 8" fill="none" stroke="#474d8a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-      <span class="ag-sm-return__label">四聖諦「道諦」回歸「道路」・三十七道品循環修習</span>
-    `;
-
-    scroll.append(rollerL, body, retBar, rollerR);
+    scroll.append(rollerL, body, rollerR);
     dharmaMapHost.append(scroll);
   }
 
@@ -1477,6 +1467,9 @@ export function createWorldController({
 
   function renderOverview() {
     if (!overview) return;
+    if (entity(mapSelected)?.kind === 'service') {
+      mapSelected = progress.currentLandmarkId || 'truth_wheel_ruin';
+    }
     if (entity(mapSelected)?.overviewHidden) {
       const alias = DISPLAY_LANDMARKS.find(m => !m.overviewHidden && m.sourceLandmarkId === mapSelected);
       if (alias) mapSelected = alias.id;
@@ -1484,7 +1477,7 @@ export function createWorldController({
 
     const marks = $('#map-marks');
     marks.replaceChildren();
-    for (const m of entities().filter(item => !item.overviewHidden)) {
+    for (const m of entities().filter(item => !item.overviewHidden && item.kind !== 'service')) {
       const anchor = m.displayPixel || projection.project(pointFor(m.id));
       const p = {
         x: anchor.x + (m.overviewDisplayOffset?.x || 0),
@@ -1500,8 +1493,7 @@ export function createWorldController({
         (m.id === mapSelected ? ' is-selected' : '') +
         (isCurrent ? ' is-current' : '') +
         (isDone ? ' is-done' : '') +
-        (!a.canEnter ? ' is-locked' : '') +
-        (m.kind === 'service' ? ' is-service' : '');
+        (!a.canEnter ? ' is-locked' : '');
       btn.dataset.destination = m.id;
       btn.style.left = (p.x / C.width) * 100 + '%';
       btn.style.top = (p.y / C.height) * 100 + '%';
@@ -1576,14 +1568,14 @@ export function createWorldController({
   function renderTimeline() {
     const timeline = $('#ag-timeline-list');
     const summaryEl = $('#ag-timeline-summary');
-    if (!timeline) return;
     const saved = store.get();
-    const completedSet = new Set(saved.completed);
-    const currentId = progress.currentBookId;
-    const finalRevealed = isFinalGameBookRevealed(saved.completed);
     if (summaryEl) {
       summaryEl.textContent = `主線進度：已點亮 ${saved.completed.length} / 14 本`;
     }
+    if (!timeline) return;
+    const completedSet = new Set(saved.completed);
+    const currentId = progress.currentBookId;
+    const finalRevealed = isFinalGameBookRevealed(saved.completed);
 
     timeline.replaceChildren();
     routeOrder.forEach((bookId, idx) => {
@@ -1899,15 +1891,24 @@ export function createWorldController({
   new ResizeObserver(syncViewport).observe(stage);
   window.visualViewport?.addEventListener('resize', syncViewport);
 
-  // Immediately begin preloading the 2.5D continuous mountain-and-sea world in the background!
+  // Immediately begin preloading the continuous picture-book world in the background!
   async function preloadAndStart() {
+    onLoadProgress?.(8, 100, '正在載入海面與地形資料…');
     // Watch #wisdom-loading p mutations triggered by mountContinuousArtwork to report smooth progress.
     const loadingText = $('#wisdom-loading p');
     let progressObserver = null;
+    let lastArtworkLoaded = 0;
     if (loadingText) {
       progressObserver = new MutationObserver(() => {
-        const match = loadingText.textContent.match(/(\d+)\s*\/\s*(\d+)/);
-        if (match) onLoadProgress?.(Number(match[1]), Number(match[2]));
+        const txt = loadingText.textContent || '';
+        const match = txt.match(/地景準備中\s*(\d+)\s*\/\s*(\d+)/);
+        if (!match) return;
+        const loaded = Number(match[1]);
+        const total = Math.max(1, Number(match[2]));
+        if (loaded <= lastArtworkLoaded) return;
+        lastArtworkLoaded = loaded;
+        const pct = Math.round(12 + (loaded / total) * 68);
+        onLoadProgress?.(pct, 100, `正在載入繪本世界地景（${loaded} / ${total}）…`);
       });
       progressObserver.observe(loadingText, { childList: true, characterData: true, subtree: true });
     }
@@ -1919,9 +1920,11 @@ export function createWorldController({
     });
     progressObserver?.disconnect();
     if (disposed) return;
+    onLoadProgress?.(86, 100, '正在套用海面色階與手繪地景…');
 
-    // Apply uniform equalized ocean tile to both world & overview copies (removes repeating cyan glare bands in North Sea & Fjord)
-    const uniformOceanUrl = new URL('./assets/uniform-ocean-tile.png', import.meta.url).href;
+    // Apply blotch-free uniform cobalt ocean tile to both world & overview copies (cache-busted for PWA)
+    const uniformOceanRaw = new URL('./assets/uniform-ocean-tile.png?v=v15-ocean-2', import.meta.url).href;
+    const uniformOceanUrl = resolveAcceleratedUrl(uniformOceanRaw);
 
     // Mount local hand-painted & seam-blended artwork patches on both live world and overview copies (never touching game25D/):
     const visualPatches = [
@@ -1951,7 +1954,7 @@ export function createWorldController({
       },
       {
         cls: 'ag-fjord-nw-quay-clean',
-        url: new URL('./assets/fjord-nw-quay-clean-patch.png', import.meta.url).href,
+        url: new URL('./assets/fjord-nw-quay-clean-patch.png?v=v15-nolamp', import.meta.url).href,
         left: '505px',
         top: '2013px',
         width: '657px',
@@ -1981,6 +1984,14 @@ export function createWorldController({
         width: '331px',
         height: '697px',
       },
+      {
+        cls: 'ag-wisdom-stairs-seam',
+        url: new URL('./assets/wisdom-stairs-seam-patch.png', import.meta.url).href,
+        left: '11130px',
+        top: '3075px',
+        width: '180px',
+        height: '70px',
+      },
     ];
     for (const host of [world, overviewArtHost]) {
       const artRoot = host?.querySelector?.('.continuous-art');
@@ -2006,11 +2017,21 @@ export function createWorldController({
       }
     }
 
-    // Hide retired/ghost foreground occluders that sat over repainted earth roads, replaced bridges, or removed quay objects
+    // Hide retired/ghost foreground occluders that sat over repainted earth roads, replaced bridges, or shallow dock posts
     const ghostOccluderSelectors = [
       '[data-occluder^="bamboo:wood-bridge-near-rail-"]',
       '[data-occluder^="bamboo:stream-stone-bridge-near-"]',
+      '[data-occluder="bamboo:stream-boardwalk-near-post-west"]',
+      '[data-occluder="bamboo:stream-boardwalk-near-post-east"]',
       '[data-occluder^="effort:west-stone-bridge-"]',
+      '[data-occluder="effort:right-north-shop-roof"]',
+      '[data-occluder="effort:right-middle-small-roof"]',
+      '[data-occluder="effort:right-front-main-roof"]',
+      '[data-occluder="effort:right-north-gold-awning"]',
+      '[data-occluder="effort:porch-right-gold-west"]',
+      '[data-occluder="effort:porch-right-gold-east"]',
+      '[data-occluder="effort:left-bathhouse-roof"]',
+      '[data-occluder="effort:left-north-shop-roof"]',
       '[data-occluder="fjord:near-coastal-pine-crown"]',
       '[data-occluder="fjord:far-moored-sailing-boat"]',
       '[data-occluder="fjord:far-quay-open-rail-1"]',
@@ -2023,8 +2044,17 @@ export function createWorldController({
       }
     }
 
-    // Mount pixel-exact depth-sorted foreground occluders so kitten walks naturally BEHIND roadside trees, bollards & quay seawall
+    // Mount pixel-exact depth-sorted foreground occluders so kitten walks naturally BEHIND roadside trees, bollards, dock posts & quay seawall
     const foregroundOccluders = [
+      {
+        id: 'ag-occ-bamboo-dock-posts',
+        url: new URL('./assets/occ-bamboo-dock-posts.png', import.meta.url).href,
+        left: 7428,
+        top: 3070,
+        width: 412,
+        height: 174,
+        footPixel: { x: 7697, y: 3255 },
+      },
       {
         id: 'ag-occ-wisdom-wheel-bollard',
         url: new URL('./assets/occ-wisdom-wheel-bollard.png', import.meta.url).href,

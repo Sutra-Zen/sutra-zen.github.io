@@ -21,8 +21,42 @@
 
 ## 改版紀錄（由新到舊）
 
-### v1.4（2026-12-06）— 古卷軸心智圖「書架地圖」、左上角極簡 HUD、全圖幽靈遮罩清查與前景遮罩補強、10 處視覺縫與路寬／碰撞修復、《五陰》p.51 全螢幕星空
-- **分支／PR**：`feat/game-antigravity-v14-scroll-map-visual-terrain-fixes`（基於 `main` `e4763495236b28b2470b325be58a41c452dfd5a9`）
+### v1.5（2026-12-06）— 繪本音樂／載入進度條／書架地圖整合／8 處地圖最後修補／視覺近無損 WebP 提速 87%／波旬頭像預載零閃爍／全 14 本（1,191 頁、889 處疊字）0 遮擋全面重構
+- **分支／PR**：`fix/game-antigravity-v15-music-ocean-scroll-all14-reader`（基於 `main` `c5784f6e76c35001da03782f06fc048d5ba53b9d`）
+- **變更內容**：
+  1. **片頭跑馬燈改播進入繪本的音樂（`story-65bpm.mp3`）**（`game_antigravity/cutscenes.js`、`app.js`）：
+     - 為阿含歷史跑馬燈與電車過場加上 `play/audio/music.js` 權威標記 `data-prologue`／`data-train-opening`（標題頁亦掛載 `data-prologue="title"`，進地圖時移除並 `syncScene()`），並在點擊過場畫面時即時 `startFromGesture()` 解鎖音訊，確保序章／標題／電車一律播放溫柔的繪本音樂（`story-65bpm.mp3`），進入繪本世界後才平順切回探索音樂（`explore-80bpm.mp3`）。
+  2. **展開繪本世界與標題頁預載進度條**（`game_antigravity/index.html`、`styles.css`、`app.js`、`world.js`）：
+     - 在「正在展開繪本世界……」載入卡片與標題頁預載提示列加入動態金綠漸層進度條與百分比顯示（依地景載入數與海面／3D 模型階段單調遞增至 `100%`）。
+  3. **書架地圖地理對齊、精簡去重並整合下方 14 本清單**（`game_antigravity/index.html`、`world.js`、`styles.css`）：
+     - 將「七覺支（北境雪峰）」移至最上方（第一橫排）、「五根五力（北境五島）」移至其下（第二橫排），並同步對調左側「道路」分支色線（橘→紅→綠→金）。
+     - 移除最下方藍色「四聖諦『道諦』回歸『道路』」回流線與重複的中間城池選單（僅保留頂部單一「🏰 六門城池」入口）。
+     - 移除下方重複的 14 本進度條清單（`#ag-timeline-list`），於上方古卷軸各書點直接加上 `01..14` 章節編號、並將「主線進度：已點亮 X / 14 本」與圖例整合至書架地圖頂端資訊列，大幅釋放手機與平板小螢幕空間。
+  4. **海面色差徹底均化＋8 處地圖細部修補**（`game_antigravity/world.js`、`terrain-patch.js`、`assets/`）：
+     - 以 `radius=26` 週期均化＋青綠高光抑制重製 `uniform-ocean-tile.png`（標準深鈷藍 `(4, 95, 173)`，4×4 十六分區色均值一致並加 `?v=v15-ocean-2` 防舊快取）。
+     - **禪定竹林・四如意足船塢**：隱藏原淺層木柱遮罩，補上 5 根前緣木柱專屬深景遮罩（`occ-bamboo-dock-posts.png`），確保木柱永遠在前景遮住小貓。
+     - **精進平原・十善業道街茶樓**：隱藏殘留於空曠黃土路與舊屋頂位的幽靈遮罩（`effort:right-north-shop-roof`、`right-middle-small-roof`、`right-front-main-roof`、`right-north-gold-awning`、`porch-right-gold-*`、`left-bathhouse-roof`、`left-north-shop-roof`），並將茶樓屋脊北緣收進 `terrain-patch.js` 禁走區，徹底解決黃土路隱形切貓與屋頂破圖。
+     - **淨信峽灣・登船出海旁防波堤**：於 `fjord-nw-quay-clean-patch.png`（`?v=v15-nolamp`）無縫移除會被小貓遮住的堤岸燈柱。
+     - **八正道半島**：將「正念橋」東側南岸小松樹與「正命」東側南岸金黃草叢納入 `terrain-patch.js` 禁走區，小貓不再蓋過樹冠與草叢。
+     - **智慧王都・道諦八正道驛站**：將南側粉紅花叢納入禁走區，並以 `wisdom-stairs-seam-patch.png` 無縫修除右側階梯下沙地縫邊的暗點。
+  5. **視覺近無損 WebP 壓縮提速（192 MB → 24.39 MB，減重 ~87%）**（`game_antigravity/assets/webp/`、`webp-accel.js`、`app.js`、`world.js`）：
+     - 在不動原 `game25D/` 與 `play/` 任何檔案的前提下，將全部 94 份啟用地景、北境海、故事頭像與局部修補 PNG 轉製為 `quality=88, method=6` 保留透明通道的 WebP 檔（192.4 MB → 26.45 MB），由 `webp-accel.js` 透過 `img.src` 與 DOM 插入前同步改寫 `backgroundImage` 透明加速；實測首開繪本世界下載量從原 189+ MB 降至 **24.39 MB WebP**（零失敗請求、零重複大檔 PNG）。
+  6. **波旬等角色頭像預載與解碼後才顯示對話**（`game_antigravity/story-overlay.js`）：
+     - 啟動即於背景預載解碼全部 `STORY_ACTORS` 頭像（搭配 WebP 壓縮至 ~90 KB），切換對話說話者時若頭像尚未解碼完畢則暫時遮蔽對話框直到新頭像解碼完成，消除波旬首次出場時閃過小貓頭像的現象。
+  7. **繪本閱讀器全面重構＋全 14 本（1,191 頁、889 處網頁疊字）0 遮擋驗證**（`game_antigravity/reader.html`、`reader.css`、`reader.js`）：
+     - 移除「滿版圖／完整原圖」切換鍵，固定以**不裁切的完整原圖**盡量填滿畫面（4:3《五陰》《六處》與 16:9 繪本皆完整呈現）。
+     - 按鈕重排：左上僅留「← 回到地圖」，右上放書名與頁碼選單（如「六處 21 / 115 ▾」），右下放「純賞圖」（純賞圖模式之「顯示字幕」同位退出）。寬螢幕上方字幕居中置頂並依兩側按鈕實寬保留安全間距，不互擋。
+     - 補齊 `#overlay-labels > span` 等全部 14 本網頁疊字選擇器，移植完整 `data-window` 欄位保序、四格漫畫作用格邊界與左右箭頭 ±64px 自動避讓；同時修正 `.document-scene` 誤判、《四聖諦》p.22–23 改用 p.21 大象醫生插畫、p.24–29 心經與片尾製作說明、《十二因緣》p.1–2 與《四念處》p.110。
+- **驗證紀錄**：
+  - `node --check game_antigravity/*.js`、`jq . game_antigravity/manifest.webmanifest`、`python3 -B scripts/build-seo.py --check` 與 `googlee0c995331ec518ae.html` SHA-256（`05359eab...`）全部通過。
+  - Playwright Chromium（`1194×834`）**全 14 本繪本 1,191 頁、889 處網頁教學疊字逐頁自動化掃描：0 遮擋、0 `limited`**，並實圖檢視《六處》p.20（十八界）與 p.22（眼識）、《十二因緣》p.1、《四聖諦》p.22／p.24／p.29、《五陰》p.5、《八正道》p.47、《四如意足》p.27／p.48、《四念處》p.110。
+  - Playwright Chromium 實機驗證繪本世界：音樂切換正確（序章／標題／電車 `story-65bpm.mp3` → 地圖 `explore-80bpm.mp3`）、載入進度條與整合後書架地圖單屏無捲動、全覽海面均勻無色斑、8 處地圖修正全部生效、WebP 實際下載 88 檔共 `24.39 MB`（零 console／page／網路錯誤）。
+- **未驗證項目**：實體 iPad／手機 Safari（含 PWA）觸控與揚聲器音訊。
+
+---
+
+### v1.4（2026-12-06）— 古卷軸心智圖「書架地圖」、卷軸即時點燈動畫、左上角極簡 HUD、全圖幽靈遮罩清查與前景遮罩補強、10 處視覺縫與路寬／碰撞修復、《五陰》p.51 全螢幕星空
+- **分支／PR／上線證明**：`feat/game-antigravity-v14-scroll-map-visual-terrain-fixes` → [PR #168](https://github.com/Sutra-Zen/sutra-zen.github.io/pull/168)（merge SHA `c5784f6e76c35001da03782f06fc048d5ba53b9d`，Pages run [`47594880949`](https://github.com/Sutra-Zen/sutra-zen.github.io/actions/runs/47594880949) 已上線驗證 HTTP 200）
 - **變更內容**：
   1. **合併「繪本書架」與「修道地圖」為古地圖卷軸心智圖「書架地圖」**（`game_antigravity/index.html`、`world.js`、`styles.css`、`app.js`）：
      - 依作者提供之心智圖結構設計羊皮古卷軸「書架地圖」，左側「道路」節點以曲線連結四橫排、對齊五縱欄（信・淨信峽灣 → 念・正念沙海 → 勤・精進平原 → 定・禪定竹林 → 慧・智慧王都），並依遊戲地理將「八正道」移至最下方對應南境半島、保留右側「四聖諦（苦：五陰／六處、集：十二因緣、滅：涅槃四果、道：八正道）」與底部回流「道路」箭頭。

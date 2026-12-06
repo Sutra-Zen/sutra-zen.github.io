@@ -12,7 +12,6 @@ import { issueFirstCompletionReceipt } from '../play/story/completion-receipt.js
 import { EIGHTFOLD_BOOK_ID, EIGHTFOLD_CURRENT_STEPS } from '../play/collection/migrations.js?v=joy-walk-game-1';
 import { initializeGameMusic } from '../play/audio/music.js?v=painted-world-game-1';
 import { audioFx } from './audio-fx.js';
-import { loadPrefs, savePrefs } from './prefs.js';
 
 const $ = sel => document.querySelector(sel);
 const params = new URLSearchParams(location.search);
@@ -26,7 +25,6 @@ const backLink = $('#ag-reader-back');
 const titleEl = $('#ag-reader-book-title');
 const posEl = $('#ag-reader-pos');
 const tocBtn = $('#ag-reader-toc-btn');
-const fitToggle = $('#ag-fit-toggle');
 const pureToggle = $('#ag-pure-toggle');
 const pureExit = $('#ag-pure-exit');
 const captionBand = $('#ag-caption-band');
@@ -82,7 +80,8 @@ try {
   initializeGameMusic({ scene: 'reader' });
 } catch {}
 
-let fitMode = loadPrefs().readerFit === 'contain' ? 'contain' : 'cover';
+// Always render complete uncropped artwork (full 4:3 or 16:9 contained as large as viewport allows)
+const fitMode = 'contain';
 let pureMode = false;
 let currentState = { index: 0, total: book.totalSteps, illustrated: true };
 let lastSavedIndex = -1;
@@ -91,29 +90,16 @@ let frameDoc = null;
 let frameWin = null;
 let innerObserver = null;
 
-function applyFitUI() {
-  document.body.dataset.fit = fitMode;
-  fitToggle.textContent = fitMode === 'cover' ? '滿版圖' : '完整原圖';
-  fitToggle.setAttribute('aria-pressed', String(fitMode === 'contain'));
-  fitToggle.title = fitMode === 'cover' ? '目前為滿版插畫，點一下切換完整原圖' : '目前為完整原圖，點一下切換滿版插畫';
-  layoutInnerArtwork();
-}
-
 function applyPureUI() {
   const effectivePure = pureMode && currentState.illustrated;
   document.body.dataset.pure = String(effectivePure);
   pureToggle.setAttribute('aria-pressed', String(effectivePure));
   pureExit.hidden = !effectivePure;
-  requestAnimationFrame(avoidOverlayLabelCollisions);
+  requestAnimationFrame(() => {
+    syncOuterBandClearance();
+    avoidOverlayLabelCollisions();
+  });
 }
-
-fitToggle.addEventListener('click', () => {
-  audioFx.unlock();
-  audioFx.playSoftUi();
-  fitMode = fitMode === 'cover' ? 'contain' : 'cover';
-  savePrefs({ readerFit: fitMode });
-  applyFitUI();
-});
 
 pureToggle.addEventListener('click', () => {
   audioFx.unlock();
@@ -211,21 +197,120 @@ const INJECTED_CSS = `
     object-fit: fill !important;
     display: block !important;
   }
-  /* Text-only / Heart Sutra / summary / afterword scenes remain fully readable & clear of floating controls */
+  /* Text-only / Heart Sutra / afterword / colophon scenes remain fully readable & clear of ALL floating controls */
   body.ag-inner-text-page {
     overflow-y: auto !important;
     background: #141b21 !important;
   }
   body.ag-inner-text-page main.reader {
-    max-width: min(920px, calc(100vw - 148px)) !important;
-    margin: 0 auto !important;
-    padding: calc(68px + env(safe-area-inset-top, 0px)) 24px calc(76px + env(safe-area-inset-bottom, 0px)) !important;
+    width: 100% !important;
+    max-width: none !important;
+    height: auto !important;
+    min-height: 100dvh !important;
+    margin: 0 !important;
+    padding:
+      calc(76px + env(safe-area-inset-top, 0px))
+      max(86px, calc(20px + env(safe-area-inset-right, 0px)))
+      calc(72px + env(safe-area-inset-bottom, 0px))
+      max(86px, calc(20px + env(safe-area-inset-left, 0px))) !important;
     box-sizing: border-box !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
   }
+  body.ag-inner-text-page .page:not(.summary-scene) {
+    width: 100% !important;
+    max-width: 820px !important;
+    height: auto !important;
+    margin: auto 0 !important;
+  }
+  body.ag-inner-text-page .page:not(.summary-scene) .scene {
+    position: relative !important;
+    inset: auto !important;
+    top: 0 !important;
+    left: auto !important;
+    width: 100% !important;
+    max-width: 820px !important;
+    height: auto !important;
+    max-height: none !important;
+    margin: 0 auto !important;
+    padding: clamp(20px, 3.2vw, 34px) !important;
+    border-radius: 16px !important;
+    border: 1px solid rgba(248, 224, 166, 0.2) !important;
+    background: rgba(24, 29, 34, 0.94) !important;
+    box-shadow: 0 12px 36px rgba(0, 0, 0, 0.38) !important;
+    overflow: visible !important;
+  }
+  body.ag-inner-text-page .page:not(.summary-scene) .story,
+  body.ag-inner-text-page .page:not(.summary-scene) .story.band {
+    position: static !important;
+    inset: auto !important;
+    margin: 0 0 18px !important;
+    padding: 0 !important;
+    background: transparent !important;
+    border-radius: 0 !important;
+    text-align: start !important;
+  }
+  body.ag-inner-text-page .page:not(.summary-scene) .scripture,
+  body.ag-inner-text-page .page:not(.summary-scene) .scripture.band {
+    position: static !important;
+    inset: auto !important;
+    top: auto !important;
+    left: auto !important;
+    transform: none !important;
+    display: block !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+  }
+  body.ag-inner-text-page .page:not(.summary-scene):not(.heart-scene) #verse {
+    display: block !important;
+    -webkit-line-clamp: unset !important;
+    overflow: visible !important;
+  }
+  body.ag-inner-text-page .heart-scene .verse-body {
+    display: block !important;
+    max-width: 100% !important;
+    overflow-x: auto !important;
+    direction: rtl !important;
+    white-space: nowrap !important;
+    text-align: center !important;
+    padding: 8px 4px 12px !important;
+  }
+  body.ag-inner-text-page .heart-scene #page-title {
+    display: inline-block !important;
+    vertical-align: top !important;
+    writing-mode: vertical-rl !important;
+    direction: ltr !important;
+    width: auto !important;
+    height: auto !important;
+    inline-size: auto !important;
+    block-size: auto !important;
+    white-space: nowrap !important;
+    margin: 0 0 0 0.9em !important;
+    line-height: 1.6 !important;
+  }
+  body.ag-inner-text-page .page.heart-scene #verse {
+    display: inline-block !important;
+    vertical-align: top !important;
+    writing-mode: vertical-rl !important;
+    direction: ltr !important;
+    width: auto !important;
+    height: auto !important;
+    inline-size: clamp(17rem, 44dvh, 23rem) !important;
+    block-size: max-content !important;
+    white-space: pre-line !important;
+    text-align: start !important;
+    line-height: 1.9 !important;
+    -webkit-line-clamp: unset !important;
+    overflow: visible !important;
+  }
+  /* Full-bleed illustrated summary overlays (e.g. Five Aggregates p.51 starry sky, Mindfulness p.110 summary) */
   html body.ag-inner-text-page .page.summary-scene,
-  html body.ag-inner-text-page .page.document-scene,
-  html body.ag-inner-text-page .page.summary-scene .scene,
-  html body.ag-inner-text-page .page.document-scene .scene {
+  html body.ag-inner-text-page .page.summary-scene .scene {
     position: fixed !important;
     inset: 0 !important;
     width: 100vw !important;
@@ -236,8 +321,7 @@ const INJECTED_CSS = `
     padding: 0 !important;
     transform: none !important;
   }
-  html body.ag-inner-text-page .summary-scene #art-frame,
-  html body.ag-inner-text-page .document-scene #art-frame {
+  html body.ag-inner-text-page .summary-scene #art-frame {
     position: fixed !important;
     inset: 0 !important;
     left: 0 !important;
@@ -253,8 +337,7 @@ const INJECTED_CSS = `
     transform: none !important;
     z-index: 1 !important;
   }
-  html body.ag-inner-text-page .summary-scene #art-frame #art,
-  html body.ag-inner-text-page .document-scene #art-frame #art {
+  html body.ag-inner-text-page .summary-scene #art-frame #art {
     width: 100% !important;
     height: 100% !important;
     max-width: none !important;
@@ -262,9 +345,7 @@ const INJECTED_CSS = `
     object-fit: cover !important;
     display: block !important;
   }
-  body.ag-inner-text-page .summary-scene #art-summary,
-  body.ag-inner-text-page .document-scene #art-summary,
-  body.ag-inner-text-page #art-summary {
+  body.ag-inner-text-page .summary-scene #art-summary {
     position: fixed !important;
     inset: 0 !important;
     z-index: 5 !important;
@@ -272,7 +353,7 @@ const INJECTED_CSS = `
     display: flex !important;
     flex-direction: column !important;
     justify-content: center !important;
-    padding: calc(70px + env(safe-area-inset-top, 0px)) max(88px, 11vw) calc(48px + env(safe-area-inset-bottom, 0px)) !important;
+    padding: calc(74px + env(safe-area-inset-top, 0px)) max(88px, 11vw) calc(48px + env(safe-area-inset-bottom, 0px)) !important;
     overflow-y: auto !important;
     box-sizing: border-box !important;
     background: rgba(10, 13, 18, 0.44) !important;
@@ -280,161 +361,393 @@ const INJECTED_CSS = `
     font-size: clamp(0.98rem, 2.4dvh, 1.18rem) !important;
     line-height: 1.66 !important;
   }
-  body.ag-inner-text-page #art-summary p {
+  body.ag-inner-text-page .summary-scene #art-summary p {
     max-width: 740px !important;
     margin-left: auto !important;
     margin-right: auto !important;
     width: 100% !important;
   }
-  body.ag-inner-text-page #art-summary p + p {
+  body.ag-inner-text-page .summary-scene #art-summary p + p {
     margin-top: 0.7em !important;
+  }
+  /* Mindfulness p.110 summary rows: keep clear of left/right navigation arrows & top bar */
+  body.ag-inner-text-page .summary-scene #summary-overlay {
+    z-index: 5 !important;
+  }
+  body.ag-inner-text-page .summary-scene #summary-overlay .summary-row {
+    left: max(86px, 8vw) !important;
+    width: calc(100% - max(172px, 16vw)) !important;
+    box-sizing: border-box !important;
   }
 `;
 
+function syncOuterBandClearance() {
+  const vw = window.innerWidth;
+  // 1. Reserve exact symmetric horizontal padding on wide screens so top caption NEVER touches corner buttons
+  if (captionBand) {
+    if (vw >= 720) {
+      const leftW = backLink && !backLink.hidden ? backLink.getBoundingClientRect().right : 120;
+      const rightW = tocBtn && !tocBtn.hidden ? vw - tocBtn.getBoundingClientRect().left : 150;
+      const padL = Math.ceil(leftW + 16);
+      const padR = Math.ceil(rightW + 16);
+      // Use max on both sides when viewport is roomy so centered caption looks balanced, otherwise tight per-side clearance
+      const sym = Math.max(padL, padR);
+      if (vw - sym * 2 >= 360) {
+        captionBand.style.setProperty('--ag-cap-pad-l', `${sym}px`);
+        captionBand.style.setProperty('--ag-cap-pad-r', `${sym}px`);
+      } else {
+        captionBand.style.setProperty('--ag-cap-pad-l', `${padL}px`);
+        captionBand.style.setProperty('--ag-cap-pad-r', `${padR}px`);
+      }
+    } else {
+      captionBand.style.removeProperty('--ag-cap-pad-l');
+      captionBand.style.removeProperty('--ag-cap-pad-r');
+    }
+  }
+
+  // 2. Position bottom-right 純賞圖 cleanly ABOVE the bottom scripture band and/or final 「完成這本 ✓」 CTA
+  if (pureToggle) {
+    let bottomPx = 16;
+    const vh = window.innerHeight;
+    if (scriptureBand && !scriptureBand.hidden && document.body.dataset.pure !== 'true') {
+      const sr = scriptureBand.getBoundingClientRect();
+      // Actual text starts below top gradient padding; check preview + cue top edge
+      const textTop = scripturePreview?.getBoundingClientRect()?.top || sr.top;
+      const needed = Math.ceil(vh - Math.min(textTop - 10, sr.bottom - 44));
+      if (needed > bottomPx) bottomPx = needed;
+    }
+    if (nextBtn && nextBtn.classList.contains('is-finish') && !nextBtn.hidden) {
+      const nr = nextBtn.getBoundingClientRect();
+      const needed = Math.ceil(vh - nr.top + 10);
+      if (needed > bottomPx) bottomPx = needed;
+    }
+    pureToggle.style.setProperty('--ag-pure-bottom', `calc(${bottomPx}px + env(safe-area-inset-bottom, 0px))`);
+  }
+}
+
 function collectOuterObstacles() {
-  const boxes = [];
+  const bands = [];
+  const controls = [];
   const vw = window.innerWidth;
   const vh = window.innerHeight;
-  if (document.body.dataset.pure === 'true') return boxes;
+  const pure = document.body.dataset.pure === 'true';
 
-  if (captionBand && !captionBand.hidden) {
-    const r = captionContent.getBoundingClientRect();
-    const br = captionBand.getBoundingClientRect();
-    if (r.height > 2) {
-      boxes.push({ kind: 'top', left: 0, right: vw, top: 0, bottom: Math.max(r.bottom + 8, br.bottom - 10) });
+  if (!pure && captionBand && !captionBand.hidden) {
+    const cr = captionContent.getBoundingClientRect();
+    if (cr.height > 2) {
+      bands.push({ kind: 'top', left: 0, right: vw, top: 0, bottom: cr.bottom + 8 });
     }
   }
-  if (scriptureBand && !scriptureBand.hidden) {
-    const r = scriptureBand.getBoundingClientRect();
-    if (r.height > 2) {
-      boxes.push({ kind: 'bottom', left: 0, right: vw, top: r.top + 10, bottom: vh });
+  if (!pure && scriptureBand && !scriptureBand.hidden) {
+    const pr = scripturePreview.getBoundingClientRect();
+    const cue = scriptureBand.querySelector('.ag-scripture-cue');
+    const topEdge = Math.min(
+      pr.height > 2 ? pr.top : vh,
+      cue ? cue.getBoundingClientRect().top : vh,
+    );
+    if (topEdge < vh - 2) {
+      bands.push({ kind: 'bottom', left: 0, right: vw, top: topEdge - 8, bottom: vh });
     }
   }
-  for (const btn of document.querySelectorAll('.ag-reader-topbar .ag-r-btn')) {
-    if (btn.hidden) continue;
-    const r = btn.getBoundingClientRect();
+
+  if (!pure) {
+    for (const btn of [backLink, tocBtn, pureToggle]) {
+      if (!btn || btn.hidden) continue;
+      const r = btn.getBoundingClientRect();
+      if (r.width > 1 && r.height > 1) {
+        controls.push({ left: r.left - 4, right: r.right + 4, top: r.top - 4, bottom: r.bottom + 6 });
+      }
+    }
+    if (prevBtn && !prevBtn.hidden && !prevBtn.disabled) {
+      const r = prevBtn.getBoundingClientRect();
+      controls.push({ left: r.left - 4, right: r.right + 6, top: r.top - 4, bottom: r.bottom + 4 });
+    }
+    if (nextBtn && !nextBtn.hidden) {
+      const r = nextBtn.getBoundingClientRect();
+      controls.push({ left: r.left - 6, right: r.right + 4, top: r.top - 4, bottom: r.bottom + 4 });
+    }
+  } else if (pureExit && !pureExit.hidden) {
+    const r = pureExit.getBoundingClientRect();
     if (r.width > 1 && r.height > 1) {
-      boxes.push({ kind: 'top', left: r.left - 4, right: r.right + 4, top: 0, bottom: r.bottom + 8 });
+      controls.push({ left: r.left - 4, right: r.right + 4, top: r.top - 4, bottom: r.bottom + 4 });
     }
   }
-  if (prevBtn && !prevBtn.hidden && !prevBtn.disabled) {
-    const r = prevBtn.getBoundingClientRect();
-    boxes.push({ kind: 'left', left: 0, right: r.right + 8, top: r.top - 6, bottom: r.bottom + 6 });
-  }
-  if (nextBtn && !nextBtn.hidden) {
-    const r = nextBtn.getBoundingClientRect();
-    boxes.push({ kind: 'right', left: r.left - 8, right: vw, top: r.top - 6, bottom: r.bottom + 6 });
-  }
-  return boxes;
+
+  return { bands, controls };
 }
 
 function avoidOverlayLabelCollisions() {
   if (!frameDoc || !currentState.illustrated) return;
   const artFrame = frameDoc.getElementById('art-frame');
-  if (!artFrame) return;
+  const art = frameDoc.getElementById('art');
+  const page = frameDoc.querySelector('.page');
+  if (!artFrame || !art) return;
 
+  const viewWin = frameDoc.defaultView;
   const vw = window.innerWidth;
   const vh = window.innerHeight;
-  const viewWin = frameDoc.defaultView;
 
-  // Gather leaf web teaching overlay badges inside #art-frame (never full-frame containers or artwork images)
-  const candidates = [...artFrame.querySelectorAll('#art-label, .art-overlay, .art-label, .overlay-label, #art-labels > *, #art-overlays > *, [data-label]')]
-    .filter((el, idx, arr) => arr.indexOf(el) === idx);
+  const shown = el =>
+    el &&
+    !el.hidden &&
+    el.getClientRects().length > 0 &&
+    viewWin.getComputedStyle(el).visibility !== 'hidden' &&
+    viewWin.getComputedStyle(el).display !== 'none' &&
+    parseFloat(viewWin.getComputedStyle(el).opacity) > 0.05;
 
-  // Reset independent translate first so already-clear labels stay at their exact native coordinates
-  for (const el of candidates) {
-    el.style.translate = '';
+  // Gather ALL web teaching overlay labels across all 14 books
+  const selector = [
+    '#art-label',
+    '#overlay-labels > span',
+    '#overlay-labels > *',
+    '#art-labels > span',
+    '#art-labels > *',
+    '#art-overlays > .art-overlay',
+    '#art-overlays > *',
+    '.art-overlay',
+    '.art-label',
+    '.overlay-label',
+    '[data-label]',
+  ].join(',');
+  const labels = [...artFrame.querySelectorAll(selector)].filter(
+    (el, idx, arr) => arr.indexOf(el) === idx,
+  );
+
+  // Reset side-arrow vertical avoidance shift first
+  prevBtn?.style.removeProperty('--ag-prev-shift-y');
+  nextBtn?.style.removeProperty('--ag-next-shift-y');
+
+  // Reset any previous independent shift (both our translate and iframe reader-layout vars)
+  for (const label of labels) {
+    label.style.removeProperty('--reader-label-shift-x');
+    label.style.removeProperty('--reader-label-shift-y');
+    label.style.removeProperty('translate');
+    delete label.dataset.readerLabelShift;
   }
 
-  if (document.body.dataset.pure === 'true') return;
-  const obstacles = collectOuterObstacles();
-  if (!obstacles.length) return;
+  if (page?.matches('.summary-scene,.end-scene')) return;
+  if (book.id === 'right-effort' && page?.dataset.scene === 'S10') return;
+  if (!art.complete || !art.naturalWidth || !art.naturalHeight) return;
 
-  const hits = (a, b) => a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top;
-
-  for (const el of candidates) {
-    const text = (el.textContent || '').trim();
-    if (!text) continue;
-    const cs = viewWin.getComputedStyle(el);
-    if (cs.display === 'none' || cs.visibility === 'hidden' || parseFloat(cs.opacity) < 0.05) continue;
-
-    const r = el.getBoundingClientRect();
-    if (r.width < 6 || r.height < 6) continue;
-    // Skip full-frame wrapper containers (e.g. a 100%-size overlay holder)
-    if (r.width > vw * 0.72 && r.height > vh * 0.55) continue;
-
-    let box = { left: r.left, right: r.right, top: r.top, bottom: r.bottom };
-    let dx = 0;
-    let dy = 0;
-
-    // 1. Keep label inside visible viewport horizontal & vertical margins (handles cover-mode edges)
-    const padX = 14;
-    const padY = 12;
-    if (box.left < padX) {
-      const shift = padX - box.left;
-      dx += shift;
-      box = { ...box, left: box.left + shift, right: box.right + shift };
-    } else if (box.right > vw - padX) {
-      const shift = vw - padX - box.right;
-      dx += shift;
-      box = { ...box, left: box.left + shift, right: box.right + shift };
-    }
-    if (box.top < padY) {
-      const shift = padY - box.top;
-      dy += shift;
-      box = { ...box, top: box.top + shift, bottom: box.bottom + shift };
-    } else if (box.bottom > vh - padY) {
-      const shift = vh - padY - box.bottom;
-      dy += shift;
-      box = { ...box, top: box.top + shift, bottom: box.bottom + shift };
-    }
-
-    // 2. Nudge clear of top caption/topbar, bottom scripture band, and side arrows
-    for (let pass = 0; pass < 3; pass++) {
-      let moved = false;
-      for (const obs of obstacles) {
-        if (!hits(box, obs)) continue;
-        if (obs.kind === 'top') {
-          const shift = obs.bottom + 6 - box.top;
-          if (shift > 0 && box.bottom + shift < vh - 12) {
-            dy += shift;
-            box = { ...box, top: box.top + shift, bottom: box.bottom + shift };
-            moved = true;
-          }
-        } else if (obs.kind === 'bottom') {
-          const shift = obs.top - 6 - box.bottom;
-          if (shift < 0 && box.top + shift > 12) {
-            dy += shift;
-            box = { ...box, top: box.top + shift, bottom: box.bottom + shift };
-            moved = true;
-          }
-        } else if (obs.kind === 'left') {
-          const shift = obs.right + 8 - box.left;
-          if (shift > 0 && box.right + shift < vw - 12) {
-            dx += shift;
-            box = { ...box, left: box.left + shift, right: box.right + shift };
-            moved = true;
-          }
-        } else if (obs.kind === 'right') {
-          const shift = obs.left - 8 - box.right;
-          if (shift < 0 && box.left + shift > 12) {
-            dx += shift;
-            box = { ...box, left: box.left + shift, right: box.right + shift };
-            moved = true;
-          }
+  // Let side arrows dodge labels within ±64px of their usual middle position before nudging labels
+  const visibleLabelBoxes = labels
+    .filter(label => shown(label) && (label.textContent || '').trim())
+    .map(label => label.getBoundingClientRect())
+    .filter(r => r.width >= 4 && r.height >= 4 && !(r.width > vw * 0.72 && r.height > vh * 0.55));
+  const boxHits = (a, b, gap = 4) =>
+    a.left < b.right + gap && a.right > b.left - gap && a.top < b.bottom + gap && a.bottom > b.top - gap;
+  if (document.body.dataset.pure !== 'true' && visibleLabelBoxes.length) {
+    const dodgeArrow = (btn, varName) => {
+      if (!btn || btn.hidden || btn.disabled || btn.classList.contains('is-finish')) return;
+      const r = btn.getBoundingClientRect();
+      if (!visibleLabelBoxes.some(lb => boxHits(r, lb, 6))) return;
+      const candidates = [];
+      for (const delta of [-36, 36, -52, 52, -64, 64, -84, 84]) {
+        const shifted = { left: r.left, right: r.right, top: r.top + delta, bottom: r.bottom + delta };
+        if (shifted.top < 64 || shifted.bottom > vh - 80) continue;
+        if (!visibleLabelBoxes.some(lb => boxHits(shifted, lb, 6))) {
+          candidates.push(delta);
         }
       }
-      if (!moved) break;
+      if (candidates.length) {
+        candidates.sort((a, b) => Math.abs(a) - Math.abs(b));
+        btn.style.setProperty(varName, `${candidates[0]}px`);
+      }
+    };
+    dodgeArrow(prevBtn, '--ag-prev-shift-y');
+    dodgeArrow(nextBtn, '--ag-next-shift-y');
+  }
+
+  const { bands, controls } = collectOuterObstacles();
+  if (!bands.length && !controls.length) return;
+
+  const imgRect = art.getBoundingClientRect();
+  const scale = Math.min(imgRect.width / art.naturalWidth, imgRect.height / art.naturalHeight);
+  const width = art.naturalWidth * scale;
+  const height = art.naturalHeight * scale;
+  const paintLeft = imgRect.left + (imgRect.width - width) / 2;
+  const paintTop = imgRect.top + (imgRect.height - height) / 2;
+
+  const safe = {
+    left: Math.max(paintLeft + 6, 8),
+    right: Math.min(paintLeft + width - 6, vw - 8),
+    top: Math.max(paintTop + 6, 8),
+    bottom: Math.min(paintTop + height - 6, vh - 8),
+  };
+  for (const b of bands) {
+    if (b.kind === 'top') safe.top = Math.max(safe.top, b.bottom + 4);
+    if (b.kind === 'bottom') safe.bottom = Math.min(safe.bottom, b.top - 4);
+  }
+
+  const overlap = (a, b, gap = 0) =>
+    a.left < b.right + gap && a.right > b.left - gap && a.top < b.bottom + gap && a.bottom > b.top - gap;
+
+  const activePanels = [...artFrame.querySelectorAll('#panel-mask > .active, .picture-panel-focus > .active')]
+    .filter(shown)
+    .map(p => p.getBoundingClientRect());
+
+  const entries = labels
+    .filter(label => shown(label) && (label.textContent || '').trim())
+    .map(label => {
+      const rawRect = label.getBoundingClientRect();
+      if (rawRect.width < 4 || rawRect.height < 4) return null;
+      // Never shift giant full-frame wrapper containers
+      if (rawRect.width > vw * 0.72 && rawRect.height > vh * 0.55) return null;
+
+      const walker = frameDoc.createTreeWalker(label, NodeFilter.SHOW_TEXT);
+      const fragments = [];
+      let node;
+      while ((node = walker.nextNode())) {
+        if (!node.textContent.trim() || !shown(node.parentElement)) continue;
+        const range = frameDoc.createRange();
+        range.selectNodeContents(node);
+        fragments.push(...[...range.getClientRects()].filter(r => r.width && r.height));
+      }
+      if (!fragments.length) return null;
+      const css = viewWin.getComputedStyle(label);
+      const hasBg =
+        css.backgroundImage !== 'none' ||
+        (css.backgroundColor !== 'transparent' && css.backgroundColor !== 'rgba(0, 0, 0, 0)');
+      const boxes = hasBg ? [rawRect] : fragments;
+      const rect = {
+        left: Math.min(...boxes.map(b => b.left)),
+        right: Math.max(...boxes.map(b => b.right)),
+        top: Math.min(...boxes.map(b => b.top)),
+        bottom: Math.max(...boxes.map(b => b.bottom)),
+      };
+
+      // Constrain panel-local comic labels to their active panel when they fit inside it
+      const panel = activePanels.find(
+        box =>
+          (rect.left + rect.right) / 2 >= box.left &&
+          (rect.left + rect.right) / 2 <= box.right &&
+          (rect.top + rect.bottom) / 2 >= box.top &&
+          (rect.top + rect.bottom) / 2 <= box.bottom &&
+          rect.right - rect.left <= box.width - 12 &&
+          rect.bottom - rect.top <= box.height - 12,
+      );
+      const bounds = panel
+        ? {
+            left: Math.max(safe.left, panel.left + 6),
+            right: Math.min(safe.right, panel.right - 6),
+            top: Math.max(safe.top, panel.top + 6),
+            bottom: Math.min(safe.bottom, panel.bottom - 6),
+          }
+        : safe;
+
+      const affected =
+        bands.some(b => overlap(rect, b)) ||
+        controls.some(c => overlap(rect, c)) ||
+        rect.left < safe.left - 1 ||
+        rect.right > safe.right + 1 ||
+        rect.top < safe.top - 1 ||
+        rect.bottom > safe.bottom + 1;
+
+      return { label, rect, bounds, affected, window: label.dataset.window };
+    })
+    .filter(Boolean);
+
+  // Keep each window's labels in their original column & vertical reading order (e.g. 六處 p.20 十八界)
+  const affectedWindows = new Set(
+    entries.filter(e => e.affected && e.window !== undefined).map(e => e.window),
+  );
+  for (const e of entries) {
+    if (affectedWindows.has(e.window)) e.affected = true;
+  }
+  for (const e of entries) {
+    if (!e.affected) e.finalRect = e.rect;
+  }
+
+  const fixed = entries.filter(e => !e.affected).map(e => e.rect);
+  const moving = entries.filter(e => e.affected);
+  for (const e of moving) {
+    e.fromBottom =
+      e.window === undefined
+        ? e.rect.bottom > safe.bottom
+        : entries.some(o => o.window === e.window && o.rect.bottom > safe.bottom);
+  }
+  moving.sort(
+    (a, b) =>
+      a.fromBottom - b.fromBottom ||
+      (a.fromBottom ? b.rect.bottom - a.rect.bottom : a.rect.top - b.rect.top),
+  );
+
+  for (const entry of moving) {
+    const rect = entry.rect;
+    const obstacles = [...controls, ...fixed];
+    if (book.id === 'mindfulness' && entry.label.textContent.trim() === '觀身不淨') {
+      obstacles.push({
+        left: paintLeft + width * 0.67,
+        right: paintLeft + width * 0.79,
+        top: paintTop + height * 0.18,
+        bottom: paintTop + height * 0.26,
+      });
     }
 
-    if (Math.abs(dx) > 0.5 || Math.abs(dy) > 0.5) {
-      el.style.translate = `${Math.round(dx)}px ${Math.round(dy)}px`;
+    const moved = (x, y) => ({
+      left: rect.left + x,
+      right: rect.right + x,
+      top: rect.top + y,
+      bottom: rect.bottom + y,
+    });
+    const windowPeers =
+      entry.window === undefined
+        ? []
+        : entries.filter(o => o !== entry && o.window === entry.window && o.finalRect);
+
+    const findShift = b => {
+      const ys = [0, b.top - rect.top, b.bottom - rect.bottom];
+      const xs = [0, b.left - rect.left, b.right - rect.right];
+      for (const obs of obstacles) {
+        ys.push(obs.top - rect.bottom - 6, obs.bottom - rect.top + 6);
+        if (entry.window === undefined) {
+          xs.push(obs.left - rect.right - 6, obs.right - rect.left + 6);
+        }
+      }
+      const fits = box =>
+        box.left >= b.left - 0.5 &&
+        box.right <= b.right + 0.5 &&
+        box.top >= b.top - 0.5 &&
+        box.bottom <= b.bottom + 0.5 &&
+        obstacles.every(obs => !overlap(box, obs, 4)) &&
+        windowPeers.every(other => {
+          const order = rect.top + rect.bottom - other.rect.top - other.rect.bottom;
+          return (
+            Math.abs(order) < 0.5 ||
+            (order < 0 ? box.bottom + 4 <= other.finalRect.top : box.top >= other.finalRect.bottom + 4)
+          );
+        });
+      const candidates = (entry.window === undefined ? [...new Set(xs)] : [0]).flatMap(x =>
+        [...new Set(ys)].map(y => [x, y]),
+      );
+      return candidates
+        .filter(([x, y]) => fits(moved(x, y)))
+        .sort((a, b2) => Math.hypot(a[0] * 1.15, a[1]) - Math.hypot(b2[0] * 1.15, b2[1]))[0];
+    };
+
+    let shift = findShift(entry.bounds) || (entry.bounds !== safe ? findShift(safe) : null);
+    const limited = !shift;
+    if (!shift) {
+      shift = [
+        Math.max(safe.left - rect.left, Math.min(0, safe.right - rect.right)),
+        Math.max(safe.top - rect.top, Math.min(0, safe.bottom - rect.bottom)),
+      ];
     }
+    const [x, y] = shift;
+    if (limited || Math.abs(x) > 0.5 || Math.abs(y) > 0.5) {
+      entry.label.style.setProperty('--reader-label-shift-x', `${x.toFixed(1)}px`);
+      entry.label.style.setProperty('--reader-label-shift-y', `${y.toFixed(1)}px`);
+      entry.label.style.setProperty('translate', `${x.toFixed(1)}px ${y.toFixed(1)}px`, 'important');
+      entry.label.dataset.readerLabelShift = limited ? 'limited' : 'true';
+    }
+    entry.finalRect = moved(x, y);
+    fixed.push(entry.finalRect);
   }
 }
 
 function layoutInnerArtwork() {
   if (!frameDoc) return;
+  syncOuterBandClearance();
   const art = frameDoc.querySelector('#art');
   const artFrame = frameDoc.querySelector('#art-frame');
   if (!art || !artFrame || !currentState.illustrated) return;
@@ -445,15 +758,9 @@ function layoutInnerArtwork() {
       ? art.naturalWidth / art.naturalHeight
       : 16 / 9;
 
-  let w;
-  let h;
-  if (fitMode === 'cover') {
-    w = Math.max(vw, vh * ratio);
-    h = w / ratio;
-  } else {
-    w = Math.min(vw, vh * ratio);
-    h = w / ratio;
-  }
+  // Always show complete uncropped artwork (full 4:3 or 16:9 contained as large as viewport allows)
+  const w = Math.min(vw, vh * ratio);
+  const h = w / ratio;
   artFrame.style.setProperty('--ag-frame-w', `${w.toFixed(2)}px`);
   artFrame.style.setProperty('--ag-frame-h', `${h.toFixed(2)}px`);
   requestAnimationFrame(avoidOverlayLabelCollisions);
@@ -473,7 +780,9 @@ function isIllustratedPage() {
   const art = frameDoc.querySelector('#art');
   if (!page || !artFrame || !art) return false;
   if (artFrame.hidden || !art.getAttribute('src')) return false;
-  if (page.matches('.text-scene,.afterword-scene,.heart-scene,.text-summary-scene,.summary-scene,.document-scene')) return false;
+  // Note: some books (e.g. twelve-links p.1-2, four-truths p.22-23) mark illustrated pages with .document-scene;
+  // only treat a page as text-only when it actually uses a text/heart/afterword/summary layout!
+  if (page.matches('.text-scene,.afterword-scene,.heart-scene,.text-summary-scene,.summary-scene')) return false;
   return true;
 }
 
@@ -525,6 +834,16 @@ function extractScriptureData() {
 
 function syncFromIframe() {
   if (!frameDoc) return;
+  // In game_antigravity, replace Four Noble Truths p.22-23 YouTube cards (related.jpg)
+  // with p.21's Elephant Doctor illustration (path.jpg) cleanly without modifying original book files.
+  if (book.id === 'four-truths') {
+    const art = frameDoc.getElementById('art');
+    const src = art?.getAttribute('src') || '';
+    if (src.endsWith('related.jpg')) {
+      art.setAttribute('src', 'images/path.jpg');
+      art.alt = '大象醫生拿著卷軸，小貓站在一旁，右側有通往山頂的蓮花階梯。';
+    }
+  }
   const pos = readInnerPosition();
   const illustrated = isIllustratedPage();
   currentState = {
@@ -537,8 +856,7 @@ function syncFromIframe() {
   frameDoc.body.classList.toggle('ag-inner-text-page', !illustrated);
   document.body.dataset.illustrated = String(illustrated);
 
-  // Hide cover/contain & pure-art toggles on text-only / Heart Sutra / summary pages
-  fitToggle.hidden = !illustrated;
+  // Hide pure-art toggle on text-only / Heart Sutra / summary pages
   pureToggle.hidden = !illustrated;
   if (!illustrated && pureMode) {
     pureMode = false;
@@ -755,6 +1073,8 @@ frameEl.addEventListener('load', () => {
     const art = frameDoc.querySelector('#art');
     art?.addEventListener('load', () => requestAnimationFrame(layoutInnerArtwork));
     frameWin.addEventListener('resize', () => requestAnimationFrame(layoutInnerArtwork));
+    window.visualViewport?.addEventListener('resize', () => requestAnimationFrame(layoutInnerArtwork));
+    frameDoc.fonts?.ready?.then(() => requestAnimationFrame(layoutInnerArtwork)).catch(() => {});
 
     // Prevent iframe's own ArrowRight on final page from looping back to page 0 before completion
     frameWin.addEventListener(
@@ -778,7 +1098,6 @@ frameEl.addEventListener('load', () => {
       true,
     );
 
-    applyFitUI();
     syncFromIframe();
     loadingEl.hidden = true;
 

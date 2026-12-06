@@ -49,6 +49,9 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
     overlay?.remove();
     overlay = null;
     activeKind = null;
+    try {
+      window.SutraZenGameMusic?.syncScene?.();
+    } catch {}
   }
 
   function markTrainSeen() {
@@ -79,6 +82,9 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
     overlay = document.createElement('section');
     overlay.className = `ag-cutscene ag-cutscene--${kind}${staticMode ? ' is-static' : ''}`;
     overlay.dataset.cutscene = kind;
+    // Canonical markers read by play/audio/music.js so opening crawls play story-65bpm.mp3 (book music)
+    if (kind === 'prologue') overlay.setAttribute('data-prologue', '');
+    if (kind === 'train') overlay.setAttribute('data-train-opening', '');
     overlay.setAttribute('role', 'dialog');
     overlay.setAttribute('aria-modal', 'true');
     overlay.setAttribute('aria-label', label);
@@ -131,8 +137,15 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
     (host || document.body).append(overlay);
 
     try {
-      initializeGameMusic();
+      const music = initializeGameMusic();
+      music?.syncScene?.();
     } catch {}
+
+    listen(overlay, 'pointerdown', () => {
+      try {
+        window.SutraZenGameMusic?.startFromGesture?.();
+      } catch {}
+    }, { once: true });
 
     const progress = () => (animation && duration ? clamp(Number(animation.currentTime || 0) / duration, 0, 1) : 0);
 

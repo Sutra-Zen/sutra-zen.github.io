@@ -1,6 +1,7 @@
 // Main orchestrator for game_antigravity:
 // Warm storybook title screen + background 2.5D preload + high-contrast cutscenes +
 // live 2.5D continuous world + live overlay 78-event mainline story & ending.
+import './webp-accel.js';
 import { store } from '../play/collection/store.js?v=joy-walk-game-1';
 import { TRAIN_SCENE_IDS } from '../play/opening/data.js?v=joy-walk-game-1';
 import { storyStore } from '../play/story/store.js?v=joy-walk-game-1';
@@ -124,14 +125,35 @@ function flushCelebrationBanner() {
   }, 240);
 }
 
+const loadingFill = $('#ag-loading-fill');
+const loadingPct = $('#ag-loading-pct');
+const loadingCopy = $('#ag-loading-copy');
+const loadingTrack = $('#wisdom-loading .ag-progress-track');
+const preloadFill = $('#ag-preload-fill');
+
+function updateLoadProgressUI(pct, message) {
+  const clamped = Math.max(5, Math.min(100, Math.round(pct)));
+  if (loadingFill) loadingFill.style.width = `${clamped}%`;
+  if (loadingPct) loadingPct.textContent = `${clamped}%`;
+  if (loadingCopy && message) loadingCopy.textContent = message;
+  if (loadingTrack) loadingTrack.setAttribute('aria-valuenow', String(clamped));
+  if (preloadFill) preloadFill.style.width = `${clamped}%`;
+  if (preloadLabel) {
+    preloadLabel.textContent = clamped >= 100
+      ? '繪本世界已就緒 ✦'
+      : `正在背景預載繪本世界（${clamped}%）…`;
+  }
+}
+
 const world = createWorldController({
-  onLoadProgress: (loaded, total) => {
-    if (preloadLabel) preloadLabel.textContent = `正在背景預載繪本世界（${loaded} / ${total}）…`;
+  onLoadProgress: (loaded, total, label) => {
+    const pct = total > 0 ? Math.round((loaded / total) * 100) : 10;
+    updateLoadProgressUI(pct, label || `正在準備地景與海面（${loaded} / ${total}）…`);
   },
   onReady: () => {
     titleScreen?.classList.add('is-world-preloaded');
     if (preloadPill) preloadPill.dataset.state = 'ready';
-    if (preloadLabel) preloadLabel.textContent = '繪本世界已就緒 ✦';
+    updateLoadProgressUI(100, '繪本世界已就緒 ✦');
     if (inWorld) {
       revealWorldAfterReady();
     }
@@ -200,10 +222,12 @@ function enterLiveWorld({ updateHash = true } = {}) {
     history.replaceState(null, '', url.href);
   }
   titleScreen.hidden = true;
+  titleScreen.removeAttribute('data-prologue');
   hudRoot.hidden = false;
   document.body.dataset.agScreen = 'world';
   try {
     musicInstance = initializeGameMusic({ scene: 'explore', settingsHost: settingsDialog });
+    musicInstance?.syncScene?.();
   } catch {}
   if (world.isReady) {
     revealWorldAfterReady();
@@ -219,8 +243,13 @@ function showTitleScreen() {
   world.setInteractive(false);
   refreshTitleCopy();
   titleScreen.hidden = false;
+  titleScreen.setAttribute('data-prologue', 'title');
   hudRoot.hidden = true;
   document.body.dataset.agScreen = 'title';
+  try {
+    musicInstance = initializeGameMusic({ scene: 'explore', settingsHost: settingsDialog });
+    musicInstance?.syncScene?.();
+  } catch {}
   titleStartBtn?.focus({ preventScroll: true });
 }
 
@@ -230,6 +259,7 @@ function startOpeningPrologue() {
   world.setInteractive(false);
   refreshTitleCopy();
   titleScreen.hidden = true;
+  titleScreen.removeAttribute('data-prologue');
   hudRoot.hidden = true;
   document.body.dataset.agScreen = 'prologue';
   cutscenes.startPrologue({
@@ -243,17 +273,23 @@ function startOpeningPrologue() {
 titleStartBtn?.addEventListener('click', () => {
   audioFx.unlock();
   audioFx.playLandmarkUnlocked();
-  try {
-    musicInstance = initializeGameMusic({ scene: 'explore', settingsHost: settingsDialog });
-  } catch {}
+  titleScreen.hidden = true;
+  titleScreen.removeAttribute('data-prologue');
   if (isFirstTrainNeeded()) {
-    titleScreen.hidden = true;
     document.body.dataset.agScreen = 'cutscene';
     cutscenes.startTrain({
       replay: false,
       onComplete: () => enterLiveWorld(),
     });
+    try {
+      musicInstance = initializeGameMusic({ scene: 'explore', settingsHost: settingsDialog });
+      musicInstance?.startFromGesture?.();
+    } catch {}
   } else {
+    try {
+      musicInstance = initializeGameMusic({ scene: 'explore', settingsHost: settingsDialog });
+      musicInstance?.startFromGesture?.();
+    } catch {}
     enterLiveWorld();
   }
 });

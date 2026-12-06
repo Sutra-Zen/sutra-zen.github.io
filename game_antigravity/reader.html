@@ -20,27 +20,26 @@
   </script>
   <link rel="stylesheet" href="./reader.css">
 </head>
-<body class="ag-reader-body" data-fit="cover" data-pure="false" data-illustrated="true">
+<body class="ag-reader-body" data-fit="contain" data-pure="false" data-illustrated="true">
   <!-- Same-origin original picture book iframe (loaded without ?collection=1) -->
   <iframe id="ag-reader-frame" class="ag-reader-frame" title="佛法繪本閱讀畫面"></iframe>
 
-  <!-- Minimal Floating Top Bar (single return, chapter jump, fit toggle, pure-art toggle) -->
+  <!-- Minimal Floating Top Bar (left: return to map, right: book & page picker) -->
   <header id="ag-reader-topbar" class="ag-reader-topbar">
     <div class="ag-reader-topbar__left">
       <a id="ag-reader-back" class="ag-r-btn" href="./index.html#map">← 回到地圖</a>
+    </div>
+    <div class="ag-reader-topbar__right">
       <button type="button" id="ag-reader-toc-btn" class="ag-r-btn ag-r-btn--title" aria-haspopup="dialog">
         <span id="ag-reader-book-title">繪本載入中…</span>
         <span id="ag-reader-pos" class="ag-r-pos"></span>
         <span aria-hidden="true">▾</span>
       </button>
     </div>
-    <div class="ag-reader-topbar__right">
-      <button type="button" id="ag-fit-toggle" class="ag-r-btn" aria-pressed="false" title="切換滿版插畫或完整原圖">滿版圖</button>
-      <button type="button" id="ag-pure-toggle" class="ag-r-btn" aria-pressed="false" title="隱藏文字純粹欣賞插畫">純賞圖</button>
-    </div>
   </header>
 
-  <!-- Discreet exit pill visible only in Pure Art mode -->
+  <!-- Bottom-right Pure Art Toggle & Exit Pill (same thumb spot) -->
+  <button type="button" id="ag-pure-toggle" class="ag-r-btn ag-pure-toggle" aria-pressed="false" title="隱藏文字純粹欣賞插畫">純賞圖</button>
   <button type="button" id="ag-pure-exit" class="ag-pure-exit" hidden>顯示字幕</button>
 
   <!-- Top Gradient Narration Band (illustrated pages) -->

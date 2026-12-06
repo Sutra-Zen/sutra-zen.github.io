@@ -150,9 +150,10 @@ html.ag-standalone .ag-reader-frame {
   left: 0;
   right: 0;
   padding:
-    calc(64px + env(safe-area-inset-top, 0px))
-    clamp(18px, 6vw, 92px)
-    28px;
+    calc(12px + env(safe-area-inset-top, 0px))
+    var(--ag-cap-pad-r, clamp(160px, 20vw, 230px))
+    22px
+    var(--ag-cap-pad-l, clamp(160px, 20vw, 230px));
   background: linear-gradient(
     180deg,
     rgba(8, 13, 18, 0.86) 0%,
@@ -292,10 +293,12 @@ html.ag-standalone .ag-reader-frame {
 
 .ag-nav-arrow--prev {
   left: calc(10px + env(safe-area-inset-left, 0px));
+  transform: translateY(calc(-50% + var(--ag-prev-shift-y, 0px)));
 }
 
 .ag-nav-arrow--next {
   right: calc(10px + env(safe-area-inset-right, 0px));
+  transform: translateY(calc(-50% + var(--ag-next-shift-y, 0px)));
 }
 
 .ag-nav-arrow--next.is-finish,
@@ -325,11 +328,20 @@ html.ag-standalone .ag-reader-frame {
   display: none;
 }
 
-/* ---------- Pure Art Mode ---------- */
+/* ---------- Pure Art Mode (bottom-right thumb spot) ---------- */
+.ag-pure-toggle {
+  position: fixed;
+  z-index: 20;
+  right: calc(12px + env(safe-area-inset-right, 0px));
+  bottom: var(--ag-pure-bottom, calc(16px + env(safe-area-inset-bottom, 0px)));
+  transition: opacity 0.2s ease, background 0.14s ease, border-color 0.14s ease;
+}
+
 body[data-pure="true"] .ag-reader-topbar,
 body[data-pure="true"] .ag-caption-band,
 body[data-pure="true"] .ag-scripture-band,
-body[data-pure="true"] .ag-nav-arrow {
+body[data-pure="true"] .ag-nav-arrow,
+body[data-pure="true"] .ag-pure-toggle {
   opacity: 0;
   pointer-events: none;
 }
@@ -337,7 +349,7 @@ body[data-pure="true"] .ag-nav-arrow {
 .ag-pure-exit {
   position: fixed;
   z-index: 25;
-  top: calc(12px + env(safe-area-inset-top, 0px));
+  bottom: calc(16px + env(safe-area-inset-bottom, 0px));
   right: calc(12px + env(safe-area-inset-right, 0px));
   min-height: 44px;
   padding: 8px 16px;
@@ -482,13 +494,13 @@ body[data-pure="true"] .ag-nav-arrow {
   color: #fff0be;
 }
 
-@media (max-width: 650px) {
+@media (max-width: 719px) {
   .ag-r-btn {
     padding: 7px 11px;
     font-size: 13px;
   }
   .ag-caption-band {
-    padding: calc(60px + env(safe-area-inset-top, 0px)) 16px 24px;
+    padding: calc(62px + env(safe-area-inset-top, 0px)) 16px 22px;
   }
   .ag-caption-content {
     font-size: 15.5px;

@@ -1056,22 +1056,84 @@ body.ag-story-open #ag-hud {
 }
 
 .ag-loading__card {
-  padding: 26px 32px;
+  width: min(380px, 88vw);
+  padding: 26px 30px;
   border-radius: 20px;
   border: 1px solid var(--ag-border);
   background: var(--ag-panel-strong);
   text-align: center;
+  box-shadow: 0 18px 46px rgba(0, 0, 0, 0.45);
 }
 
 .ag-loading__card h2 {
-  margin: 0 0 8px;
+  margin: 0 0 14px;
   font-size: 20px;
+  color: #fff6dc;
+}
+
+.ag-progress-track {
+  width: 100%;
+  height: 11px;
+  border-radius: 999px;
+  background: rgba(255, 244, 212, 0.14);
+  border: 1px solid rgba(247, 212, 124, 0.34);
+  overflow: hidden;
+  box-shadow: inset 0 1px 4px rgba(0, 0, 0, 0.45);
+}
+
+.ag-progress-track--slim {
+  height: 6px;
+  margin-top: 6px;
+  border-color: rgba(247, 212, 124, 0.25);
+}
+
+.ag-progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #5fd3ac 0%, #f4c65b 62%, #ffe89c 100%);
+  box-shadow: 0 0 10px rgba(247, 212, 124, 0.55);
+  transition: width 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.ag-loading__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 10px;
 }
 
 .ag-loading__card p {
   margin: 0;
   color: var(--ag-muted);
-  font-size: 14px;
+  font-size: 13.5px;
+  text-align: left;
+}
+
+.ag-loading__pct {
+  flex: none;
+  font-size: 13.5px;
+  font-weight: 800;
+  color: #ffe39c;
+  font-variant-numeric: tabular-nums;
+}
+
+.ag-preload-pill {
+  flex-direction: column;
+  align-items: stretch !important;
+  gap: 0 !important;
+  min-width: 240px;
+}
+
+.ag-preload-pill__row {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.ag-preload-pill[data-state="ready"] .ag-progress-track--slim {
+  display: none;
 }
 
 /* ---------- Single-Screen Panoramic Overview Map + 14-Book Timeline ---------- */
@@ -1265,7 +1327,50 @@ body.ag-story-open #ag-hud {
   gap: 8px;
 }
 
-/* 14-Book Progress Timeline */
+/* Integrated Progress Meta Bar & Scroll Sequence Badges */
+.ag-overview__meta-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+  margin-top: 4px;
+}
+
+.ag-overview__summary {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #ffe7a8;
+}
+
+.ag-sm-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 17px;
+  height: 15px;
+  padding: 0 3px;
+  border-radius: 999px;
+  background: rgba(94, 62, 24, 0.14);
+  color: #6b461c;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  flex: none;
+}
+
+.ag-sm-node.is-done .ag-sm-num,
+.ag-sm-pill.is-done .ag-sm-num {
+  background: rgba(25, 118, 86, 0.16);
+  color: #166549;
+}
+
+.ag-sm-node.is-current .ag-sm-num,
+.ag-sm-pill.is-current .ag-sm-num {
+  background: rgba(186, 122, 16, 0.22);
+  color: #8a5508;
+}
+
 .ag-timeline {
   display: flex;
   flex-direction: column;

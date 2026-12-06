@@ -11,7 +11,7 @@ import { storyStore } from '../play/story/store.js?v=joy-walk-game-1';
 import { pendingStory } from '../play/story/pending.js?v=joy-walk-game-1';
 import { ENDING_FINISHED_ID, entryComplete } from '../play/story/flow.js?v=joy-walk-game-1';
 import { BOOK_FLOWS, ENDING_EVENTS, ENDING_TRIGGER_ID } from '../play/story/handoff.js?v=joy-walk-game-1';
-import { STORY_SCENES, canonicalStoryId } from '../play/story/data.js?v=joy-walk-game-1';
+import { STORY_ACTORS, STORY_SCENES, canonicalStoryId } from '../play/story/data.js?v=joy-walk-game-1';
 import { initializeStoryDialogue } from '../play/story/dialogue.js?v=joy-walk-game-1';
 import { initializeDoubtStage } from '../play/story/doubt-stage.js?v=joy-walk-game-1';
 import { initializeJourneyEnding } from '../play/ending/ending.js?v=joy-walk-game-1';
@@ -19,6 +19,55 @@ import { consumeFirstCompletionReceipt } from '../play/story/completion-receipt.
 import { compactCompletionFeedback } from '../play/worldmap-v4/completion-feedback.js?v=joy-walk-game-1';
 
 const booksById = new Map(CATALOG.map(book => [book.id, book]));
+
+// Preload and decode all story character portraits (especially Mara & Doubt)
+// so a speaker portrait is ready in memory before dialogue becomes visible.
+const portraitReadyMap = new Map();
+const portraitLoadedSet = new Set();
+
+function ensurePortraitDecoded(url) {
+  if (!url) return Promise.resolve();
+  if (portraitLoadedSet.has(url)) return Promise.resolve();
+  if (portraitReadyMap.has(url)) return portraitReadyMap.get(url);
+  const p = new Promise(resolve => {
+    let settled = false;
+    const done = () => {
+      if (settled) return;
+      settled = true;
+      portraitLoadedSet.add(url);
+      resolve();
+    };
+    const timer = setTimeout(done, 1800);
+    const img = new Image();
+    img.decoding = 'async';
+    img.onload = () => {
+      if (typeof img.decode === 'function') {
+        img.decode().catch(() => {}).finally(() => { clearTimeout(timer); done(); });
+      } else {
+        clearTimeout(timer);
+        done();
+      }
+    };
+    img.onerror = () => { clearTimeout(timer); done(); };
+    img.src = url;
+    if (img.complete && img.naturalWidth > 0) {
+      if (typeof img.decode === 'function') {
+        img.decode().catch(() => {}).finally(() => { clearTimeout(timer); done(); });
+      } else {
+        clearTimeout(timer);
+        done();
+      }
+    }
+  });
+  portraitReadyMap.set(url, p);
+  return p;
+}
+
+function warmAllStoryPortraits() {
+  for (const actor of Object.values(STORY_ACTORS || {})) {
+    if (actor?.portrait) ensurePortraitDecoded(actor.portrait);
+  }
+}
 
 // Same strict recovery rules as play/story/flow.js, except we NEVER auto-force
 // firstArrival entry dialogue before the player explores Wisdom Capital.
@@ -67,6 +116,14 @@ export function createStoryOverlay({
   if (!host) throw new Error('Story overlay host is required.');
   let endingEventId = null;
   let doubtStage = null;
+  let portraitGateSeq = 0;
+
+  // Warm all speaker portraits (Kitten, Rabbit, Mara, Doubt) right away in background
+  if (typeof requestIdleCallback === 'function') {
+    requestIdleCallback(() => warmAllStoryPortraits(), { timeout: 1500 });
+  } else {
+    setTimeout(warmAllStoryPortraits, 300);
+  }
 
   const getRouteState = () => {
     const saved = store.get();
@@ -147,6 +204,44 @@ export function createStoryOverlay({
       }
       doubtStage?.update({ state: scene?.doubtState || 'hidden' });
       document.body.dataset.agStoryScene = scene?.id || '';
+
+      // Also warm the NEXT scene's speaker portrait immediately so transitions stay instant
+      const nextScene = scene?.nextSceneId ? STORY_SCENES[scene.nextSceneId] : null;
+      const nextPortrait = nextScene?.actorId ? STORY_ACTORS[nextScene.actorId]?.portrait : null;
+      if (nextPortrait) ensurePortraitDecoded(nextPortrait);
+
+      // Gate dialogue visibility until the current speaker's portrait is decoded
+      // so the previous speaker's bitmap (e.g. Kitten) never flashes when Mara appears.
+      const panel = host.querySelector('.story-dialogue');
+      const img = panel?.querySelector('.story-dialogue__portrait img');
+      const actor = scene?.actorId ? STORY_ACTORS[scene.actorId] : null;
+      const portraitUrl = scene?.phase === 'reward' ? null : actor?.portrait;
+      const seq = ++portraitGateSeq;
+
+      if (panel && img && portraitUrl && !portraitLoadedSet.has(portraitUrl) && !(img.complete && img.naturalWidth > 0 && img.currentSrc.includes(portraitUrl.split('/').pop()))) {
+        panel.style.opacity = '0';
+        panel.style.pointerEvents = 'none';
+        img.style.visibility = 'hidden';
+        ensurePortraitDecoded(portraitUrl).then(() => {
+          if (seq !== portraitGateSeq) return;
+          const finishReveal = () => {
+            if (seq !== portraitGateSeq) return;
+            img.style.visibility = '';
+            panel.style.opacity = '';
+            panel.style.pointerEvents = '';
+          };
+          if (typeof img.decode === 'function') {
+            img.decode().catch(() => {}).finally(finishReveal);
+          } else {
+            requestAnimationFrame(finishReveal);
+          }
+        });
+      } else if (panel) {
+        if (img) img.style.visibility = '';
+        panel.style.opacity = '';
+        panel.style.pointerEvents = '';
+      }
+
       notifyOpen();
     },
     onDismiss: () => {
