@@ -1,0 +1,269 @@
+// Local walkability & collision refinements for game_antigravity.
+// Wraps createContinuousTerrain without modifying game25D/.
+// Fixes:
+// 1. Wisdom Six-Senses Waterfall east bridgehead gap (smooth uphill passage).
+// 2. Wisdom Eightfold Waystation east terrace flowerbed (prevent crossing flowers).
+// 3. Peninsula Ethics Plaza (正精進/正語/正業/正命) wide unobstructed crossroad.
+// 4. Fjord northwest quay widened promenade after removing the moored sailboat.
+
+function pointInPolygon(x, y, poly) {
+  let inside = false;
+  for (let i = 0, j = poly.length - 1; i < poly.length; j = i++) {
+    const [xi, yi] = poly[i];
+    const [xj, yj] = poly[j];
+    const intersect = (yi > y) !== (yj > y) && x < ((xj - xi) * (y - yi)) / (yj - yi + 1e-12) + xi;
+    if (intersect) inside = !inside;
+  }
+  return inside;
+}
+
+function pointNearRect(x, y, r, pad = 0) {
+  return x >= r.minX - pad && x <= r.maxX + pad && y >= r.minY - pad && y <= r.maxY + pad;
+}
+
+function buildPoly(id, regionId, points, extra = {}) {
+  let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
+  for (const [x, y] of points) {
+    if (x < minX) minX = x;
+    if (y < minY) minY = y;
+    if (x > maxX) maxX = x;
+    if (y > maxY) maxY = y;
+  }
+  return Object.freeze({ id, regionId, points, bounds: { minX, minY, maxX, maxY }, ...extra });
+}
+
+// Explicit tight flowerbed blocks inside Peninsula Ethics Plaza (exact repainted atlas coords)
+const ETHICS_FLOWERBEDS = [
+  // 正精進 (top-left triangle)
+  buildPoly('ethics-flower-nw', 'peninsula', [[5716, 4478], [5835, 4416], [5842, 4478]]),
+  // 正語 (top-right triangle — leaves wide open earth road above/right of the hypotenuse)
+  buildPoly('ethics-flower-ne', 'peninsula', [[5940, 4418], [6064, 4478], [5938, 4478]]),
+  // 正業 (bottom-left triangle — leaves wide open earth road below/left of the hypotenuse)
+  buildPoly('ethics-flower-sw', 'peninsula', [[5716, 4542], [5842, 4542], [5842, 4604]]),
+  // 正命 (bottom-right triangle — leaves wide open earth road below/right of the hypotenuse)
+  buildPoly('ethics-flower-se', 'peninsula', [[5938, 4542], [6064, 4542], [5940, 4604]]),
+];
+
+// Blocked polygons in atlas pixel coordinates (never walkable on foot)
+const BLOCKED_POLYGONS = [
+  // Wisdom: flowerbed mound east of 道諦八正道驛站 between the upper and lower stairs
+  buildPoly('wisdom-station-east-flowerbed', 'wisdom', [
+    [11248, 2862], [11315, 2832], [11378, 2838], [11420, 2870],
+    [11422, 2935], [11395, 2978], [11328, 2982], [11270, 2962], [11242, 2918],
+  ]),
+  ...ETHICS_FLOWERBEDS,
+];
+
+// Extra walkable dry-earth support polygons in atlas pixel coordinates
+const EXTRA_WALKABLE_POLYGONS = [
+  // Wisdom: Six-Senses Waterfall east bridgehead connecting bridge (y~2551) cleanly to earth slope (y~2615)
+  buildPoly('wisdom-waterfall-east-bridgehead', 'wisdom', [
+    [10475, 2530], [10625, 2530], [10635, 2635], [10485, 2635],
+  ], { fixedHeight: 0.95 }),
+
+  // Peninsula: Ethics Plaza wide open earth crossroad matching exact visual earth bounds around the 4 tight flowerbeds
+  buildPoly('peninsula-ethics-plaza-clear', 'peninsula', [
+    [5640, 4416], [6145, 4416], [6145, 4606], [5640, 4606],
+  ], { exclude: ETHICS_FLOWERBEDS }),
+
+  // Fjord: widened northwest quay earth promenade after removing the docked sailboat
+  buildPoly('fjord-nw-quay-widened', 'fjord', [
+    [555, 2112], [670, 2080], [780, 2074], [895, 2086],
+    [895, 2146], [780, 2138], [670, 2142], [555, 2168],
+  ]),
+];
+
+export function createAntigravityTerrain(base) {
+  function atlasPoint(x, z) {
+    const y = base.heightAt(x, z) ?? 0;
+    return base.project({ x, y, z });
+  }
+
+  function isInBlockedPatch(ax, ay, padPx) {
+    for (const poly of BLOCKED_POLYGONS) {
+      if (!pointNearRect(ax, ay, poly.bounds, padPx)) continue;
+      if (pointInPolygon(ax, ay, poly.points)) return poly;
+      if (padPx > 0) {
+        if (
+          pointInPolygon(ax + padPx, ay, poly.points) ||
+          pointInPolygon(ax - padPx, ay, poly.points) ||
+          pointInPolygon(ax, ay + padPx, poly.points) ||
+          pointInPolygon(ax, ay - padPx, poly.points)
+        ) {
+          return poly;
+        }
+      }
+    }
+    return null;
+  }
+
+  function findExtraWalkable(ax, ay, padPx) {
+    for (const poly of EXTRA_WALKABLE_POLYGONS) {
+      if (!pointNearRect(ax, ay, poly.bounds, 0)) continue;
+      if (!pointInPolygon(ax, ay, poly.points)) continue;
+      if (poly.exclude) {
+        let excluded = false;
+        for (const ex of poly.exclude) {
+          if (!pointNearRect(ax, ay, ex.bounds, padPx)) continue;
+          if (
+            pointInPolygon(ax, ay, ex.points) ||
+            (padPx > 0 && (
+              pointInPolygon(ax + padPx, ay, ex.points) ||
+              pointInPolygon(ax - padPx, ay, ex.points) ||
+              pointInPolygon(ax, ay + padPx, ex.points) ||
+              pointInPolygon(ax, ay - padPx, ex.points)
+            ))
+          ) {
+            excluded = true;
+            break;
+          }
+        }
+        if (excluded) continue;
+      }
+      return poly;
+    }
+    return null;
+  }
+
+  function sample(x, z, opts = {}) {
+    const raw = base.sample(x, z, opts);
+    if (raw.transport === 'boat') return raw;
+    const radius = Number.isFinite(opts.radius) ? opts.radius : 0.2;
+    const padPx = Math.max(0, radius * 14);
+    const px = raw.pixel || atlasPoint(x, z);
+
+    const blocked = isInBlockedPatch(px.x, px.y, padPx);
+    if (blocked) {
+      return {
+        ...raw,
+        walkable: false,
+        blockedReason: blocked.id,
+      };
+    }
+
+    if (!raw.walkable && !raw.lockedLandmark) {
+      const extra = findExtraWalkable(px.x, px.y, padPx);
+      if (extra) {
+        const h = Number.isFinite(extra.fixedHeight)
+          ? extra.fixedHeight
+          : (Number.isFinite(raw.height) ? raw.height : (base.heightAt(x, z) ?? 0));
+        return {
+          ...raw,
+          walkable: true,
+          transport: 'walk',
+          height: h,
+          y: h,
+          blockedReason: null,
+          surfaceId: extra.id,
+          regionId: raw.regionId || extra.regionId,
+        };
+      }
+    }
+    return raw;
+  }
+
+  function isWalkable(x, z, radius = 0.2, opts = {}) {
+    return sample(x, z, { ...opts, radius }).walkable;
+  }
+
+  function solveMotion(start, delta, opts = {}) {
+    if (base.isSailing(start)) {
+      return base.solveMotion(start, delta, opts);
+    }
+    const radius = Number.isFinite(opts.radius) ? opts.radius : 0.2;
+    const startSample = sample(start.x, start.z, { ...opts, radius });
+    if (!startSample.walkable) {
+      return base.solveMotion(start, delta, opts);
+    }
+
+    const totalLen = Math.hypot(delta.x, delta.z);
+    if (totalLen < 1e-8) {
+      return { ...startSample, blocked: false, slid: false, substeps: 0 };
+    }
+
+    // Fast path: if neither start nor destination touches our patched boxes, delegate directly to canonical solveMotion
+    const pStart = startSample.pixel || atlasPoint(start.x, start.z);
+    const pEnd = atlasPoint(start.x + delta.x, start.z + delta.z);
+    const touchesPatch = [...BLOCKED_POLYGONS, ...EXTRA_WALKABLE_POLYGONS].some(
+      poly => pointNearRect(pStart.x, pStart.y, poly.bounds, 40) || pointNearRect(pEnd.x, pEnd.y, poly.bounds, 40),
+    );
+    if (!touchesPatch) {
+      return base.solveMotion(start, delta, opts);
+    }
+
+    // Substepped motion with smooth tangential sliding around patched flowerbeds/corridors
+    const steps = Math.max(1, Math.ceil(totalLen / 0.055));
+    const dx = delta.x / steps;
+    const dz = delta.z / steps;
+    let cur = { x: start.x, z: start.z };
+    let blocked = false;
+    let slid = false;
+    let reason = null;
+
+    for (let i = 0; i < steps; i++) {
+      const next = sample(cur.x + dx, cur.z + dz, { ...opts, radius });
+      if (next.walkable && next.transport !== 'boat') {
+        cur = { x: cur.x + dx, z: cur.z + dz };
+        continue;
+      }
+      blocked = true;
+      reason = next.blockedReason;
+      // Try sliding along X or Z or small angular deflection
+      let moved = false;
+      const slideAttempts = [
+        [dx, 0],
+        [0, dz],
+        [dx * 0.7 - dz * 0.5, dz * 0.7 + dx * 0.5],
+        [dx * 0.7 + dz * 0.5, dz * 0.7 - dx * 0.5],
+      ];
+      for (const [sx, sz] of slideAttempts) {
+        if (Math.hypot(sx, sz) < 1e-7) continue;
+        const alt = sample(cur.x + sx, cur.z + sz, { ...opts, radius });
+        if (alt.walkable && alt.transport !== 'boat') {
+          cur = { x: cur.x + sx, z: cur.z + sz };
+          slid = true;
+          moved = true;
+          break;
+        }
+      }
+      if (!moved) break;
+    }
+
+    const fin = sample(cur.x, cur.z, { ...opts, radius });
+    return {
+      ...fin,
+      x: cur.x,
+      z: cur.z,
+      blocked,
+      slid,
+      substeps: steps,
+      blockedReason: blocked ? reason : null,
+    };
+  }
+
+  function nearestWalkable(point, opts = {}) {
+    const check = sample(point.x, point.z, opts);
+    if (check.walkable) return { ...point, y: check.height ?? point.y ?? 0, ...check };
+    const baseNear = base.nearestWalkable(point, opts);
+    if (baseNear && sample(baseNear.x, baseNear.z, opts).walkable) return baseNear;
+    // Small spiral search around point if baseNear landed in a newly blocked flowerbed
+    const maxR = opts.maxRadius ?? 4.0;
+    for (let r = 0.25; r <= maxR; r += 0.25) {
+      for (let a = 0; a < 16; a++) {
+        const ang = (a / 16) * Math.PI * 2;
+        const tx = point.x + Math.cos(ang) * r;
+        const tz = point.z + Math.sin(ang) * r;
+        const s = sample(tx, tz, opts);
+        if (s.walkable) return { x: tx, z: tz, y: s.height ?? 0, ...s };
+      }
+    }
+    return baseNear;
+  }
+
+  return Object.assign(Object.create(base), {
+    sample,
+    isWalkable,
+    solveMotion,
+    nearestWalkable,
+  });
+}

@@ -12,7 +12,6 @@ const defaults = () => ({
   sfx: true,
   joystick: isTouchPrimaryDevice(),
   readerFit: 'cover',
-  modelStyle: 'storybook',
 });
 
 export function loadPrefs() {
@@ -24,7 +23,6 @@ export function loadPrefs() {
       sfx: typeof raw.sfx === 'boolean' ? raw.sfx : base.sfx,
       joystick: typeof raw.joystick === 'boolean' ? raw.joystick : base.joystick,
       readerFit: raw.readerFit === 'contain' ? 'contain' : 'cover',
-      modelStyle: raw.modelStyle === 'classic' ? 'classic' : 'storybook',
     };
   } catch {
     return base;

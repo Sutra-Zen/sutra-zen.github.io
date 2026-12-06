@@ -43,22 +43,28 @@
     <!-- Live Map HUD (hidden during Prologue/Title) -->
     <div id="ag-hud" hidden>
       <div class="ag-top-left">
-        <section class="wisdom-task ag-quest-card" aria-label="目前主線進度">
-          <div class="ag-quest-card__meta">
-            <p class="ag-region-tag">繪本世界・智慧王都</p>
+        <div class="ag-top-left__row">
+          <button type="button" id="ag-quest-pill" class="ag-chip-btn ag-quest-pill" aria-expanded="false" aria-controls="ag-quest-drawer" title="點擊展開目前主線說明">
+            <span class="ag-quest-pill__pin" aria-hidden="true">📍</span>
+            <span id="ag-region-name" class="ag-region-tag">智慧王都</span>
+            <span class="ag-quest-pill__sep" aria-hidden="true">·</span>
             <span id="ag-hud-progress" class="ag-progress-chip">0 / 14</span>
-          </div>
+            <span class="ag-quest-pill__caret" aria-hidden="true">▾</span>
+          </button>
+          <button type="button" id="ag-btn-city" class="ag-chip-btn ag-chip-btn--city" title="前往六門城池">
+            <span aria-hidden="true">🏰</span>
+            <span class="ag-city-label">六門城池</span>
+          </button>
+        </div>
+        <section id="ag-quest-drawer" class="wisdom-task ag-quest-card ag-quest-drawer" aria-label="目前主線進度" hidden>
+          <p class="ag-region-tag sr-only">繪本世界・智慧王都</p>
           <h1 id="quest-title">主線：法輪遺跡</h1>
           <p id="quest-copy">點擊黃土道路即可尋路漫步</p>
         </section>
-        <nav class="ag-quick-nav" aria-label="城池與書架">
-          <button type="button" id="ag-btn-city" class="ag-chip-btn">🏰 六門城池</button>
-          <button type="button" id="ag-btn-shelf" class="ag-chip-btn">📚 繪本書架</button>
-        </nav>
       </div>
 
-      <nav class="ag-top-right" aria-label="地圖與設定">
-        <button type="button" id="ag-btn-overview" class="ag-chip-btn ag-chip-btn--map">🗺️ 全景地圖</button>
+      <nav class="ag-top-right" aria-label="書架地圖與設定">
+        <button type="button" id="ag-btn-overview" class="ag-chip-btn ag-chip-btn--map">🗺️ 書架地圖</button>
         <button type="button" id="ag-btn-settings" class="ag-icon-btn" aria-label="設定" title="設定">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
             <path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z"/>
@@ -66,6 +72,12 @@
           </svg>
         </button>
       </nav>
+
+      <!-- Zero-clipping Completion Celebration Banner (floats at top-center, never on walkable road) -->
+      <div id="ag-celebrate-banner" class="ag-celebrate" role="status" aria-live="polite" hidden>
+        <span class="ag-celebrate__spark" aria-hidden="true">✦</span>
+        <span id="ag-celebrate-text">已點亮新繪本・書架地圖亮起新燈</span>
+      </div>
 
       <!-- Virtual Joystick (hidden on desktop by default; visible on touch or via Settings) -->
       <div id="ag-stick-wrap" hidden>
@@ -129,27 +141,26 @@
     </div>
   </section>
 
-  <!-- Plan A: 37 Factors of Awakening Practice Map (default) + Panoramic Overview Toggle + 14-Book Timeline -->
+  <!-- Unified Ancient-Scroll Bookshelf Mind-Map (書架地圖) + Optional Panoramic Toggle -->
   <dialog id="ag-overview-dialog" class="ag-overview" aria-labelledby="ag-overview-title">
     <div class="ag-overview__shell">
       <header class="ag-overview__header">
         <div>
-          <h2 id="ag-overview-title">三十七道品・修行地圖</h2>
-          <p id="ag-overview-hint" class="ag-overview__hint">地理分區對應四聖諦與三十七道品七大科；點選已解鎖站點，小貓就會自動沿路前往。</p>
+          <h2 id="ag-overview-title">書架地圖・三十七道品古卷</h2>
+          <p id="ag-overview-hint" class="ag-overview__hint">依「信・念・勤・定・慧」對照地理與 14 本繪本；點選書點即可直接閱讀或讓小貓沿路前往。</p>
         </div>
         <div class="ag-overview__header-actions">
           <div class="ag-map-tabs" role="tablist" aria-label="地圖檢視切換">
-            <button type="button" id="ag-tab-dharma" class="ag-map-tab is-active" role="tab" aria-selected="true">道品修行圖</button>
+            <button type="button" id="ag-tab-dharma" class="ag-map-tab is-active" role="tab" aria-selected="true">書架地圖</button>
             <button type="button" id="ag-tab-panorama" class="ag-map-tab" role="tab" aria-selected="false">實景全覽</button>
           </div>
           <button type="button" id="ag-btn-overview-city" class="ag-chip-btn">🏰 六門城池</button>
-          <button type="button" id="ag-btn-overview-shelf" class="ag-chip-btn">📚 繪本書架</button>
           <button type="button" id="map-close" class="ag-chip-btn ag-chip-btn--close">回到小貓</button>
         </div>
       </header>
 
-      <!-- Default View: Cohesive 37 Factors of Awakening Practice Map -->
-      <div id="ag-dharma-map" class="ag-dharma-map" role="tabpanel" aria-labelledby="ag-tab-dharma"></div>
+      <!-- Default View: Ancient Scroll 37 Factors Mind-Map + Integrated Bookshelf -->
+      <div id="ag-dharma-map" class="ag-scroll-map" role="tabpanel" aria-labelledby="ag-tab-dharma"></div>
 
       <!-- Optional Secondary View: Live Stitched Panoramic Overview -->
       <div id="ag-panorama-wrap" class="ag-overview__map-wrap" role="tabpanel" aria-labelledby="ag-tab-panorama" hidden>
@@ -163,18 +174,18 @@
       <section class="ag-overview__selection" aria-live="polite">
         <div class="ag-overview__selection-text">
           <h3 id="map-place">法輪遺跡</h3>
-          <p id="map-copy">點擊「沿路前往此站」，小貓會沿道路走往這一站。</p>
+          <p id="map-copy">點選書卷上的繪本節點，可直接閱讀已點亮的繪本，或讓小貓沿路前往。</p>
         </div>
         <div class="ag-overview__selection-actions">
-          <button type="button" id="map-review" class="ag-chip-btn" hidden>直接複習</button>
-          <button type="button" id="map-go" class="ag-gold-btn ag-gold-btn--compact">沿路前往此站</button>
+          <button type="button" id="map-review" class="ag-chip-btn ag-chip-btn--read" hidden>📖 直接閱讀</button>
+          <button type="button" id="map-go" class="ag-gold-btn ag-gold-btn--compact">🧭 沿路前往此站</button>
         </div>
       </section>
 
       <section class="ag-timeline" aria-label="14 本繪本主線進度軸">
         <div class="ag-timeline__head">
           <span id="ag-timeline-summary">主線進度：已完成 0 / 14 本</span>
-          <span class="ag-timeline__legend">✓ 已完成　★ 目前主線　🔒 未開放</span>
+          <span class="ag-timeline__legend">✓ 已點亮　★ 目前主線　🔒 未開放</span>
         </div>
         <div id="ag-timeline-list" class="ag-timeline__list"></div>
       </section>
@@ -191,11 +202,7 @@
     <p id="ag-settings-status" class="ag-settings__status" role="status" hidden></p>
 
     <section class="ag-settings__group">
-      <h3>操作、外觀與聲音</h3>
-      <label class="ag-toggle">
-        <input type="checkbox" id="ag-pref-storybook-model" checked>
-        <span>新版繪本 3D 小貓與彩繪木船（取消可切回原版模型）</span>
-      </label>
+      <h3>操作與聲音</h3>
       <label class="ag-toggle">
         <input type="checkbox" id="ag-pref-sfx" checked>
         <span>點擊尋路與地標輕柔音效</span>

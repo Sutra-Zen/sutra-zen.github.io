@@ -21,8 +21,41 @@
 
 ## 改版紀錄（由新到舊）
 
+### v1.4（2026-12-06）— 古卷軸心智圖「書架地圖」、左上角極簡 HUD、全圖幽靈遮罩清查與前景遮罩補強、10 處視覺縫與路寬／碰撞修復、《五陰》p.51 全螢幕星空
+- **分支／PR**：`feat/game-antigravity-v14-scroll-map-visual-terrain-fixes`（基於 `main` `e4763495236b28b2470b325be58a41c452dfd5a9`）
+- **變更內容**：
+  1. **合併「繪本書架」與「修道地圖」為古地圖卷軸心智圖「書架地圖」**（`game_antigravity/index.html`、`world.js`、`styles.css`、`app.js`）：
+     - 依作者提供之心智圖結構設計羊皮古卷軸「書架地圖」，左側「道路」節點以曲線連結四橫排、對齊五縱欄（信・淨信峽灣 → 念・正念沙海 → 勤・精進平原 → 定・禪定竹林 → 慧・智慧王都），並依遊戲地理將「八正道」移至最下方對應南境半島、保留右側「四聖諦（苦：五陰／六處、集：十二因緣、滅：涅槃四果、道：八正道）」與底部回流「道路」箭頭。
+     - 卷軸上每個書點皆直接整合「📖 直接閱讀／重溫」與「🧭 沿路前往此站」，移除獨立的「繪本書架」按鈕讓選單更精簡。
+  2. **左上角 HUD 極簡瘦身＋不佔路面之完成儀式感**（`game_antigravity/index.html`、`styles.css`、`app.js`）：
+     - 左上原本三行大框與雙按鈕壓縮為單行圓角膠囊（`📍 區域名 · X/14` 點擊展開主線詳情＋精巧 `🏰 六門城池` 鈕），大幅釋放手機／iPad 視野。
+     - 完成繪本返回地圖時於頂部中央浮現 3.6 秒柔和金光橫幅＋右上「🗺️ 書架地圖」柔光提示，並在已完成地標的浮空名牌上加清透翡翠光暈（全程不於可行走路面上增加任何可能破圖的物件）。
+  3. **全面採用新版繪本風 3D 模型**（`game_antigravity/traveller.js`、`prefs.js`、`index.html`、`app.js`）：移除設定視窗之原版／新版 3D 切換開關，固定呈現繪本風 3D 小貓 v2 與彩繪木船 v2。
+  4. **《五陰》第 51 頁星空總結改為滿版全螢幕背景圖＋網頁疊字**（`game_antigravity/reader.js`）：修正 `.summary-scene #art-frame` 滿版鋪開 `100vw × 100dvh`（`object-fit: cover`），讓星空月景全螢幕呈現、總結文字居中高對比疊印且不裁切。
+  5. **全圖幽靈遮罩大掃除＋缺失前景遮罩補齊**（`game_antigravity/world.js`、`assets/occ-*.png`）：
+     - 查明精進平原黃土路（`effort:west-stone-bridge-*`）與淨信峽灣四不壞淨港東側空地（`fjord:near-coastal-pine-crown`）小貓被路面半透明切掉的根因為舊物件重繪成黃土後殘留的高層級遮罩，已全面隱藏；連同已替換／移除之橋欄、停泊帆船與碼頭雜物遮罩一併清理。
+     - 補上 4 組精準深度排序前景遮罩：智慧王都歪幹小樹（`occ-wisdom-junction-tree.png`）與旁側石柱（`occ-wisdom-junction-bollard.png`）、輪庭南方路邊石柱（`occ-wisdom-wheel-bollard.png`）、淨信峽灣西側石牆護欄（`occ-fjord-quay-parapet.png`），小貓走過後方時自然被遮擋、不破圖也不縮路寬。
+  6. **6 項手繪修圖與色階無縫融合**（`game_antigravity/assets/`、`world.js`）：
+     - 禪定竹林下方拱形石橋改為無扶手木板橋並清除橋旁黃土路綠色斑點（`bamboo-lower-wood-bridge-patch.png`）。
+     - 精進平原南口長木橋左右海岸與海水矩形色差無縫重繪統一（`effort-bridge-seam-patch.png`）。
+     - 正念沙海古鏡群與綠洲之間垂直沙面色差縫柔化融合（`sandsea-seam-patch.png`）。
+     - 淨信峽灣與北境之海海面色階統一，以週期性低頻均化海磚（`uniform-ocean-tile.png`）消除重複青亮條紋。
+     - 淨信峽灣北岸移除牌樓前地面破圖小木架與岸邊停泊帆船並加寬西側石牆步道（`fjord-nw-quay-clean-patch.png`）。
+     - 淨信峽灣最西端生硬 90° 直角海岸重繪為自然圓弧海岸彎道（`fjord-west-round-corner-patch.png`）。
+  7. **4 處行走路徑與碰撞修復**（新增 `game_antigravity/terrain-patch.js` 包裝 `createContinuousTerrain`，完全不動 `game25D/`）：
+     - 修復智慧王都「苦諦六處瀑布」東側橋頭 `y=255` 處 15px 斷層讓往上行走順暢不卡。
+     - 封鎖智慧王都「道諦八正道驛站」右側花叢丘陵，防止小貓踩過花叢。
+     - 放寬八正道半島「正精進／正語／正業／正命」四花壇十字廣場的可走黃土區（僅緊貼四小花壇本身阻擋），不必再繞路。
+     - 配合移除帆船同步加寬淨信峽灣西側碼頭步道可走範圍。
+- **驗證紀錄**：
+  - `node --check game_antigravity/*.js`、`jq . game_antigravity/manifest.webmanifest`、`python3 -B scripts/build-seo.py --check` 全數通過；原 `game/`、`game25D/`、`play/`、14 本繪本原檔與 `googlee0c995331ec518ae.html` 均未更動。
+  - Playwright Chromium（`1180×820`）端對端驗證與逐張截圖檢視通過：極簡左上 HUD、古卷「書架地圖」五欄對齊與直接閱讀鈕、《五陰》p.51 滿版星空總結、竹林新木板橋與乾淨路面、淨信峽灣清淨碼頭與圓弧西岸、精進平原無縫海面與 4 處路徑碰撞斷言全部通過，零 console error、零失敗請求。
+- **未驗證項目**：實體 iPad／手機 Safari 實機觸控操作、窄螢幕卷軸左右滑動手感與實體揚聲器音效。
+
+---
+
 ### v1.3（2026-12-05）— 全新繪本風 3D 小貓與木船 v2、方案 A 三十七道品修行地圖、iPad PWA 底部滿版修復、14 本繪本防遮擋＋完成鈕高對比、淨信峽灣防誤上岸＋靠岸鈕、禪定竹林無扶手木板橋
-- **分支／PR**：`feat/game-antigravity-v13-3d-dharma-map-reader-polish`（基於 `main` `9fbf8b5679e5cebbec7cd7704bb5a176e0ea4382`）
+- **分支／PR／上線證明**：`feat/game-antigravity-v13-3d-dharma-map-reader-polish` → [PR #167](https://github.com/Sutra-Zen/sutra-zen.github.io/pull/167)（merge SHA `e4763495236b28b2470b325be58a41c452dfd5a9`，Pages run [`47539720112`](https://github.com/Sutra-Zen/sutra-zen.github.io/actions/runs/47539720112) 已上線驗證 HTTP 200，並已於實體 iPad PWA 驗證底部綠條完全消除）
 - **變更內容**：
   1. **繪本風 3D 小貓 v2 與彩繪木帆船 v2 上線**（`game_antigravity/storybook-models.js`、`traveller.js`、`prefs.js`、`app.js`、`index.html`）：
      - 全新自建精細 Three.js 繪本風小貓（暖金兜帽斗篷、紅圍巾、木釦、背包與佛經捲軸、圓潤絨耳與星光琥珀眼、走路擺手擺尾動畫）與彩繪雙層木船（木紋船身、暖光船首燈籠與 PointLight、條紋竹篷船艙、舵槳、坐於紅墊上的小貓）。

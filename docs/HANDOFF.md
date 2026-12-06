@@ -1,8 +1,9 @@
-# `game_antigravity/` 改版 v1.3（2026-12-05）
+# `game_antigravity/` 改版 v1.4（2026-12-06）
 
 > 專屬完整交接與歷次改版紀錄已集中於 [GAME_ANTIGRAVITY_HANDOFF.md](GAME_ANTIGRAVITY_HANDOFF.md)；後續所有 `game_antigravity/` 改版皆記載於該檔。
 
-- **v1.3（分支 `feat/game-antigravity-v13-3d-dharma-map-reader-polish`）**：上線全新繪本風 3D 小貓 v2 與彩繪木船 v2（設定可切回原版）、地圖預設改為方案 A「三十七道品・修行地圖」（附「實景全覽」切換）、修復 iPadOS standalone PWA 底部安全區 `100lvh` 與深藍底色、修正閱讀器右下「完成這本」對比與 14 本繪本（含《五陰》p.51）防遮擋、強化淨信峽灣窄道防誤上岸並新增「⚓ 靠岸下船」鈕、禪定竹林溪流木橋改為無扶手木板橋。
+- **v1.4（分支 `feat/game-antigravity-v14-scroll-map-visual-terrain-fixes`）**：合併書架與修道地圖為古地圖卷軸心智圖「書架地圖」（五欄信念勤定慧＋八正道置底＋直接閱讀／前往）、極簡化左上 HUD 並加入不佔路面的完成儀式橫幅、固定使用新版 3D 模型並移除設定開關、《五陰》p.51 改全螢幕滿版星空背景、全圖清除黃土路幽靈遮罩並補齊 4 組深度前景遮罩、完成竹林下石橋改無扶手木板橋＋除綠斑／精進橋海色差／沙海垂直縫／北境海色階／峽灣清淨碼頭與圓弧西岸等 6 組無縫修圖、並透過獨立 `terrain-patch.js` 修復六處橋頭卡住、驛站花叢禁踏、八正道十字廣場過窄與峽灣步道加寬。
+- **v1.3（PR #167，merge `e476349`，Pages run `47539720112` 已上線）**：上線全新繪本風 3D 小貓 v2 與彩繪木船 v2、方案 A 三十七道品地圖、iPadOS standalone PWA 底部 `100lvh` 滿版修復（已於實體 iPad 確認消除綠條）、閱讀器完成鈕對比與防遮擋、淨信峽灣靠岸鈕與竹林上木板橋。
 - **v1.2（PR #166，merge `9fbf8b5`，Pages run `47530788969` 已上線）**：修正 iPad 視窗固定滿版、船隻靠岸滑離防卡死與跨水尋路復原、六處瀑布木板橋改窄貼圖、強化 iPad／桌面點地尋路靈敏度。
 - **v1.1（PR #165，merge `a02387e`，Pages run `47526334050` 已上線）**：恢復每次進入遊戲必播阿含歷史跑馬燈（僅電車跑馬燈為首次播放）、新增獨立 `game_antigravity/manifest.webmanifest` 與 iPadOS PWA meta、並將全部玩家可見文案中的「2.5D／山海」統一改為「地圖／繪本世界」。
 - **v1.0（PR #164，merge `38af5bb`，Pages run `47520703993` 已上線驗證 HTTP 200）**：新增完全獨立的 `game_antigravity/` 目錄與同源閱讀外框 `reader.html`；原 `game/`、`game25D/`、`play/`、14 本繪本原檔、SEO 與根目錄驗證檔皆未修改。

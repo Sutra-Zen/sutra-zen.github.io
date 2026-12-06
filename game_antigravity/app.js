@@ -83,12 +83,41 @@ const storyOverlay = createStoryOverlay({
     url.searchParams.set('from', 'map');
     navigateTo(url.href);
   },
-  onNavigateShelf: () => navigateTo('./shelf.html'),
+  onNavigateShelf: () => {
+    world.openOverview();
+  },
   onReturnToMap: () => {
     world.refreshProgress();
     world.setInteractive(inWorld && !storyOverlay.isOpen && !cutscenes.isPlaying);
+    flushCelebrationBanner();
   },
 });
+
+const celebrateBanner = $('#ag-celebrate-banner');
+const celebrateText = $('#ag-celebrate-text');
+const overviewBtn = $('#ag-btn-overview');
+let pendingCelebrateBookId = null;
+let celebrateTimer = 0;
+
+function flushCelebrationBanner() {
+  if (!pendingCelebrateBookId || !celebrateBanner || !celebrateText) return;
+  const bookId = pendingCelebrateBookId;
+  pendingCelebrateBookId = null;
+  const completedCount = store.get().completed.length;
+  celebrateText.textContent = `已點亮第 ${completedCount} / 14 本・書架地圖亮起新燈`;
+  celebrateBanner.hidden = false;
+  celebrateBanner.classList.remove('is-active');
+  void celebrateBanner.offsetWidth;
+  celebrateBanner.classList.add('is-active');
+  overviewBtn?.classList.add('is-lit-pulse');
+  clearTimeout(celebrateTimer);
+  celebrateTimer = window.setTimeout(() => {
+    celebrateBanner.classList.remove('is-active');
+    celebrateBanner.hidden = true;
+    overviewBtn?.classList.remove('is-lit-pulse');
+  }, 3600);
+  void bookId;
+}
 
 const world = createWorldController({
   onLoadProgress: (loaded, total) => {
@@ -114,7 +143,7 @@ const world = createWorldController({
     storyOverlay.enterBook(bookId);
   },
   onOpenCity: () => navigateTo('./city.html'),
-  onOpenShelf: () => navigateTo('./shelf.html'),
+  onOpenShelf: () => world.openOverview(),
   onTriggerEnding: () => storyOverlay.triggerEndingGate(),
   isOverlayActive: () => storyOverlay.isOpen || cutscenes.isPlaying || !inWorld,
 });
@@ -130,6 +159,7 @@ function revealWorldAfterReady() {
   world.refreshProgress();
   const completionId = pendingCompletionId;
   pendingCompletionId = null;
+  if (completionId) pendingCelebrateBookId = completionId;
   if (params.has('completed')) {
     const clean = new URL(location.href);
     clean.searchParams.delete('completed');
@@ -140,8 +170,11 @@ function revealWorldAfterReady() {
   // Never auto-forces four-truths entry dialogue on fresh map entry!
   const openedOverlay = storyOverlay.handleReturnedCompletion(completionId);
   world.setInteractive(!openedOverlay);
-  if (!openedOverlay && isFreshHintEligible()) {
-    world.toast('歡迎來到智慧王都！點擊黃土道路或方向鍵即可讓小貓自由探索。', { duration: 4200 });
+  if (!openedOverlay) {
+    flushCelebrationBanner();
+    if (isFreshHintEligible()) {
+      world.toast('歡迎來到智慧王都！點擊黃土道路或方向鍵即可讓小貓自由探索。', { duration: 4200 });
+    }
   }
 }
 
@@ -243,23 +276,32 @@ $('#ag-btn-city')?.addEventListener('click', () => {
   audioFx.playSoftUi();
   navigateTo('./city.html');
 });
-$('#ag-btn-shelf')?.addEventListener('click', () => {
+$('#ag-btn-overview-city')?.addEventListener('click', () => navigateTo('./city.html'));
+
+const questPill = $('#ag-quest-pill');
+const questDrawer = $('#ag-quest-drawer');
+questPill?.addEventListener('click', () => {
+  if (!questDrawer) return;
   audioFx.unlock();
   audioFx.playSoftUi();
-  navigateTo('./shelf.html');
+  const nextOpen = questDrawer.hidden;
+  questDrawer.hidden = !nextOpen;
+  questPill.setAttribute('aria-expanded', String(nextOpen));
 });
-$('#ag-btn-overview-city')?.addEventListener('click', () => navigateTo('./city.html'));
-$('#ag-btn-overview-shelf')?.addEventListener('click', () => navigateTo('./shelf.html'));
+document.addEventListener('pointerdown', e => {
+  if (!questDrawer || questDrawer.hidden) return;
+  if (e.target.closest('#ag-quest-pill, #ag-quest-drawer')) return;
+  questDrawer.hidden = true;
+  questPill?.setAttribute('aria-expanded', 'false');
+});
 
 // Settings modal
 function syncSettingsUI() {
   const prefs = loadPrefs();
   const sfxInput = $('#ag-pref-sfx');
   const joyInput = $('#ag-pref-joystick');
-  const modelInput = $('#ag-pref-storybook-model');
   if (sfxInput) sfxInput.checked = prefs.sfx;
   if (joyInput) joyInput.checked = prefs.joystick;
-  if (modelInput) modelInput.checked = prefs.modelStyle !== 'classic';
 }
 
 function openSettings() {
@@ -277,11 +319,6 @@ function openSettings() {
 titleSettingsBtn?.addEventListener('click', openSettings);
 $('#ag-btn-settings')?.addEventListener('click', openSettings);
 $('#ag-settings-close')?.addEventListener('click', () => settingsDialog.close());
-
-$('#ag-pref-storybook-model')?.addEventListener('change', e => {
-  savePrefs({ modelStyle: e.currentTarget.checked ? 'storybook' : 'classic' });
-  audioFx.playSoftUi();
-});
 
 $('#ag-pref-sfx')?.addEventListener('change', e => {
   savePrefs({ sfx: Boolean(e.currentTarget.checked) });
