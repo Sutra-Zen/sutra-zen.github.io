@@ -1212,6 +1212,7 @@ export function createWorldController({
       (isCurrent ? ' is-current' : '') +
       (!a.canEnter ? ' is-locked' : '');
     btn.dataset.dharmaDestination = landmarkId;
+    btn.dataset.bookId = m.bookId || '';
     btn.title = `${displayText}${isDone ? '（已完成，點選可重溫或前往）' : isCurrent ? '（目前主線，點選可閱讀或前往）' : ''}`;
 
     if (compact) {
@@ -1617,14 +1618,181 @@ export function createWorldController({
     });
   }
 
+  let ceremonyTimers = [];
+  let ceremonyAutoCloseTimer = 0;
+
+  function clearCeremonyArtifacts() {
+    for (const id of ceremonyTimers) clearTimeout(id);
+    ceremonyTimers = [];
+    clearTimeout(ceremonyAutoCloseTimer);
+    ceremonyAutoCloseTimer = 0;
+    overview?.querySelector('.ag-sm-ceremony-note')?.remove();
+    overview?.querySelector('.ag-sm-beam-svg')?.remove();
+    overview?.querySelectorAll('.is-lighting-pre, .is-just-lit, .is-newly-unlocked').forEach(el => {
+      el.classList.remove('is-lighting-pre', 'is-just-lit', 'is-newly-unlocked');
+    });
+  }
+
+  function cancelCeremonyAutoClose() {
+    if (!ceremonyAutoCloseTimer) return;
+    clearTimeout(ceremonyAutoCloseTimer);
+    ceremonyAutoCloseTimer = 0;
+    const hint = overview?.querySelector('.ag-sm-ceremony-note__hint');
+    if (hint) hint.textContent = '已保持開啟・可點選書點閱讀或沿路前往';
+  }
+
+  overview?.addEventListener('pointerdown', e => {
+    if (!ceremonyAutoCloseTimer) return;
+    if (e.target.closest('#map-close')) return;
+    cancelCeremonyAutoClose();
+  });
+
   function openOverview() {
     if (!ready || disposed || navigating || isOverlayActive()) return;
+    clearCeremonyArtifacts();
     afterOverviewClose = null;
     stop();
     mapSelected = selected;
     setOverviewTab('dharma');
     renderOverview();
     if (!overview.open) overview.showModal();
+  }
+
+  function playLampLightingCeremony(completedBookId, { autoCloseMs = 2600 } = {}) {
+    if (!completedBookId || !ready || disposed || navigating || isOverlayActive() || !overview) return false;
+    clearCeremonyArtifacts();
+    afterOverviewClose = null;
+    stop();
+
+    const completedLandmark = PRIMARY_BOOK_LANDMARK[completedBookId] || selected;
+    const nextBookId = progress.currentBookId || null;
+    const nextLandmark = nextBookId ? PRIMARY_BOOK_LANDMARK[nextBookId] || progress.currentLandmarkId : null;
+    const bookMeta = BOOKS_BY_ID.get(completedBookId);
+    const nextMeta = nextBookId ? BOOKS_BY_ID.get(nextBookId) : null;
+
+    mapSelected = completedLandmark;
+    setOverviewTab('dharma');
+    renderOverview();
+    if (!overview.open) overview.showModal();
+
+    const scrollCanvas = dharmaMapHost?.querySelector('.ag-scroll-canvas');
+    const shell = overview.querySelector('.ag-overview__shell');
+    const header = overview.querySelector('.ag-overview__header');
+    if (shell && header) {
+      const note = document.createElement('div');
+      note.className = 'ag-sm-ceremony-note';
+      const titleMsg = nextMeta
+        ? `✦ 已點亮《${bookMeta?.title || '新繪本'}》！光點流向下一站：《${nextMeta.title}》`
+        : `✦ 已點亮《${bookMeta?.title || '最終繪本'}》！十四本阿含繪本全數圓滿！`;
+      note.innerHTML = `<span>${titleMsg}</span><span class="ag-sm-ceremony-note__hint">輕觸任意處可停留查看</span>`;
+      header.insertAdjacentElement('afterend', note);
+    }
+
+    const srcNodes = Array.from(dharmaMapHost?.querySelectorAll(`[data-book-id="${completedBookId}"]`) || []);
+    const primarySrc =
+      dharmaMapHost?.querySelector(`[data-dharma-destination="${completedLandmark}"]`) || srcNodes[0] || null;
+    const primaryDst =
+      (nextLandmark && dharmaMapHost?.querySelector(`[data-dharma-destination="${nextLandmark}"]`)) ||
+      (nextBookId && dharmaMapHost?.querySelector(`[data-book-id="${nextBookId}"]`)) ||
+      null;
+    const tlSrc = overview.querySelector(`.ag-timeline-node[data-book-id="${completedBookId}"]`);
+    const tlDst = nextBookId ? overview.querySelector(`.ag-timeline-node[data-book-id="${nextBookId}"]`) : null;
+
+    // Phase 1: pre-lit shimmer (briefly show ★/🔒 anticipation right before blooming to ✓)
+    const savedBadges = [];
+    for (const el of srcNodes) {
+      el.classList.add('is-lighting-pre');
+      const badgeEl = el.querySelector('.ag-sm-badge');
+      if (badgeEl) {
+        savedBadges.push([badgeEl, badgeEl.textContent]);
+        badgeEl.textContent = '★';
+      }
+    }
+
+    // Phase 2 (260ms): "叮" emerald-gold bloom!
+    ceremonyTimers.push(
+      window.setTimeout(() => {
+        if (!overview.open) return;
+        audioFx.playLampLit();
+        for (const [badgeEl, orig] of savedBadges) badgeEl.textContent = orig;
+        for (const el of srcNodes) {
+          el.classList.remove('is-lighting-pre');
+          el.classList.add('is-just-lit');
+        }
+        tlSrc?.classList.add('is-just-lit');
+      }, 260),
+    );
+
+    // Phase 3 (620ms): glowing light beam flows across the scroll to the next unlocked book!
+    if (scrollCanvas && primarySrc && primaryDst && primarySrc !== primaryDst) {
+      ceremonyTimers.push(
+        window.setTimeout(() => {
+          if (!overview.open) return;
+          const baseRect = scrollCanvas.getBoundingClientRect();
+          const a = primarySrc.getBoundingClientRect();
+          const b = primaryDst.getBoundingClientRect();
+          if (baseRect.width <= 0 || baseRect.height <= 0) return;
+          const x1 = a.left - baseRect.left + a.width / 2;
+          const y1 = a.top - baseRect.top + a.height / 2;
+          const x2 = b.left - baseRect.left + b.width / 2;
+          const y2 = b.top - baseRect.top + b.height / 2;
+          const mx = (x1 + x2) / 2;
+          const dist = Math.hypot(x2 - x1, y2 - y1);
+          const arcLift = Math.min(82, Math.max(26, dist * 0.22));
+          const cy = Math.max(14, Math.min(y1, y2) - arcLift);
+          const d = `M ${x1.toFixed(1)} ${y1.toFixed(1)} Q ${mx.toFixed(1)} ${cy.toFixed(1)} ${x2.toFixed(1)} ${y2.toFixed(1)}`;
+
+          const svgNS = 'http://www.w3.org/2000/svg';
+          const svg = document.createElementNS(svgNS, 'svg');
+          svg.setAttribute('class', 'ag-sm-beam-svg');
+          svg.setAttribute('viewBox', `0 0 ${baseRect.width.toFixed(1)} ${baseRect.height.toFixed(1)}`);
+          svg.setAttribute('aria-hidden', 'true');
+          svg.innerHTML = `
+            <defs>
+              <linearGradient id="ag-beam-grad" gradientUnits="userSpaceOnUse" x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}">
+                <stop offset="0%" stop-color="#7ef0c4"/>
+                <stop offset="55%" stop-color="#ffe78a"/>
+                <stop offset="100%" stop-color="#ffbe3b"/>
+              </linearGradient>
+              <radialGradient id="ag-beam-orb">
+                <stop offset="0%" stop-color="#ffffff"/>
+                <stop offset="45%" stop-color="#ffe999"/>
+                <stop offset="100%" stop-color="rgba(255,212,92,0)"/>
+              </radialGradient>
+            </defs>
+            <path class="ag-sm-beam-glow" pathLength="100" d="${d}"/>
+            <path class="ag-sm-beam-core" pathLength="100" d="${d}"/>
+            <circle r="11" fill="url(#ag-beam-orb)">
+              <animateMotion dur="0.62s" fill="freeze" path="${d}" calcMode="spline" keySplines="0.32 0.08 0.24 1" keyTimes="0;1"/>
+              <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.82;1" dur="0.82s" fill="freeze"/>
+            </circle>
+          `;
+          scrollCanvas.append(svg);
+        }, 620),
+      );
+
+      // Phase 4 (1200ms): spark arrives at next station -> warm golden beacon pulse!
+      ceremonyTimers.push(
+        window.setTimeout(() => {
+          if (!overview.open) return;
+          audioFx.playLampFlow();
+          primaryDst.classList.add('is-newly-unlocked');
+          tlDst?.classList.add('is-newly-unlocked');
+          if (nextLandmark && entity(nextLandmark)) {
+            mapSelected = nextLandmark;
+            renderOverviewSelection();
+          }
+        }, 1200),
+      );
+    }
+
+    if (autoCloseMs > 0) {
+      ceremonyAutoCloseTimer = window.setTimeout(() => {
+        ceremonyAutoCloseTimer = 0;
+        if (overview.open) overview.close();
+      }, autoCloseMs);
+    }
+    return true;
   }
 
   $('#map-close')?.addEventListener('click', () => overview?.close());
@@ -1642,6 +1810,7 @@ export function createWorldController({
     onEnterBook?.(m.bookId);
   });
   overview?.addEventListener('close', () => {
+    clearCeremonyArtifacts();
     stop();
     updatePrimaryCta();
     stage.focus({ preventScroll: true });
@@ -2280,6 +2449,7 @@ export function createWorldController({
     },
     refreshProgress,
     openOverview,
+    playLampLightingCeremony,
     walkToLandmark,
     savePosition,
     toast,

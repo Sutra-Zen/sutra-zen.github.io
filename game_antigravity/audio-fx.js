@@ -68,4 +68,16 @@ export const audioFx = Object.freeze({
   playSoftUi() {
     playTone({ freq: 659.25, type: 'sine', duration: 0.14, gain: 0.04 });
   },
+  playLampLit() {
+    // Crisp storybook bell "叮" arpeggio (C5 -> E5 -> G5 -> C6)
+    playTone({ freq: 523.25, type: 'sine', duration: 0.34, gain: 0.065, delay: 0 });
+    playTone({ freq: 659.25, type: 'sine', duration: 0.34, gain: 0.06, delay: 0.06 });
+    playTone({ freq: 783.99, type: 'sine', duration: 0.42, gain: 0.062, delay: 0.12 });
+    playTone({ freq: 1046.5, type: 'triangle', duration: 0.56, gain: 0.045, delay: 0.17 });
+  },
+  playLampFlow() {
+    // Gentle ascending shimmer when light reaches the next station
+    playTone({ freq: 783.99, type: 'sine', duration: 0.24, gain: 0.04, delay: 0 });
+    playTone({ freq: 987.77, type: 'sine', duration: 0.36, gain: 0.045, delay: 0.08 });
+  },
 });

@@ -98,6 +98,7 @@ const celebrateText = $('#ag-celebrate-text');
 const overviewBtn = $('#ag-btn-overview');
 let pendingCelebrateBookId = null;
 let celebrateTimer = 0;
+let ceremonyLaunchTimer = 0;
 
 function flushCelebrationBanner() {
   if (!pendingCelebrateBookId || !celebrateBanner || !celebrateText) return;
@@ -115,8 +116,12 @@ function flushCelebrationBanner() {
     celebrateBanner.classList.remove('is-active');
     celebrateBanner.hidden = true;
     overviewBtn?.classList.remove('is-lit-pulse');
-  }, 3600);
-  void bookId;
+  }, 4200);
+  clearTimeout(ceremonyLaunchTimer);
+  ceremonyLaunchTimer = window.setTimeout(() => {
+    if (!inWorld || storyOverlay.isOpen || cutscenes.isPlaying) return;
+    world.playLampLightingCeremony(bookId, { autoCloseMs: 2600 });
+  }, 240);
 }
 
 const world = createWorldController({
