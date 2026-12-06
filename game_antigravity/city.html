@@ -23,7 +23,7 @@
     .ag-city-bar {
       position: fixed;
       z-index: 40;
-      top: calc(12px + env(safe-area-inset-top, 0px));
+      top: calc(max(24px, env(safe-area-inset-top, 0px)) + 8px);
       left: max(12px, env(safe-area-inset-left, 0px));
       right: max(12px, env(safe-area-inset-right, 0px));
       display: flex;
@@ -63,7 +63,7 @@
       color: #2b1a06 !important;
     }
     .city-page #city-empty-hint {
-      top: calc(68px + env(safe-area-inset-top, 0px));
+      top: calc(max(24px, env(safe-area-inset-top, 0px)) + 64px);
     }
   </style>
 </head>

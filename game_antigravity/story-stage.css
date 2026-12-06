@@ -1,0 +1,736 @@
+/* game_antigravity/story-stage.css — Five Hindrances & Mara Story-Stage Animations (v1.6)
+ * Sits gracefully in the upper-center viewport above the dialogue card without
+ * ever obstructing dialogue text or modifying walkable map roads. */
+
+.ag-story-stage {
+  position: fixed;
+  z-index: 27;
+  inset: 0;
+  bottom: clamp(190px, 28dvh, 265px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  user-select: none;
+  overflow: hidden;
+}
+
+.ag-story-stage[hidden] {
+  display: none !important;
+}
+
+.ag-stage-act {
+  position: relative;
+  width: min(680px, 92vw);
+  height: min(390px, 56dvh);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: ag-stage-enter 0.48s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.ag-stage-act[hidden] {
+  display: none !important;
+}
+
+.ag-stage-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 12px 24px rgba(8, 14, 22, 0.48));
+}
+
+.ag-stage-aura {
+  position: absolute;
+  left: 50%;
+  top: 52%;
+  transform: translate(-50%, -50%);
+  width: 78%;
+  height: 76%;
+  border-radius: 50%;
+  filter: blur(24px);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.ag-stage-aura--sky {
+  background: radial-gradient(ellipse, rgba(255, 241, 224, 0.42) 0%, rgba(128, 174, 214, 0.24) 55%, transparent 78%);
+}
+
+.ag-stage-aura--warm {
+  background: radial-gradient(ellipse, rgba(255, 228, 162, 0.44) 0%, rgba(242, 168, 92, 0.2) 52%, transparent 76%);
+}
+
+.ag-stage-aura--sleep {
+  background: radial-gradient(ellipse, rgba(164, 176, 232, 0.46) 0%, rgba(92, 108, 172, 0.24) 56%, transparent 78%);
+}
+
+.ag-stage-aura--violet {
+  background: radial-gradient(ellipse, rgba(196, 140, 236, 0.42) 0%, rgba(124, 72, 168, 0.2) 56%, transparent 78%);
+}
+
+.ag-stage-aura--mara {
+  background: radial-gradient(ellipse, rgba(154, 72, 138, 0.56) 0%, rgba(62, 22, 74, 0.34) 48%, transparent 76%);
+  animation: ag-mara-mist 4.2s ease-in-out infinite alternate;
+}
+
+.ag-actor-wrap {
+  position: absolute;
+  z-index: 2;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.45s ease, filter 0.45s ease;
+}
+
+/* ---------- Floating Particle FX ---------- */
+.ag-stage-fx {
+  position: absolute;
+  inset: -14%;
+  pointer-events: none;
+}
+
+.ag-fx-particle {
+  position: absolute;
+  font-weight: 800;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.ag-fx-heart {
+  color: #ff7fa8;
+  font-size: clamp(16px, 2.2vw, 24px);
+  text-shadow: 0 2px 8px rgba(145, 22, 64, 0.55);
+}
+.ag-fx-p1 { left: 16%; top: 18%; animation: ag-float-up 2.1s ease-out infinite; }
+.ag-fx-p2 { left: 74%; top: 10%; color: #ffe284; animation: ag-float-up 2.4s ease-out 0.45s infinite; }
+.ag-fx-p3 { left: 82%; top: 38%; animation: ag-float-up 2.2s ease-out 0.9s infinite; }
+.ag-fx-p4 { left: 10%; top: 44%; color: #ffe284; animation: ag-float-up 2.5s ease-out 1.2s infinite; }
+
+.ag-fx-spark {
+  color: #ffbe4f;
+  font-size: clamp(16px, 2.2vw, 23px);
+  text-shadow: 0 0 10px rgba(255, 92, 26, 0.85);
+}
+.ag-fx-s1 { left: 14%; top: 12%; animation: ag-pop-spark 1.5s ease-out infinite; }
+.ag-fx-s2 { left: 78%; top: 10%; animation: ag-pop-spark 1.7s ease-out 0.35s infinite; }
+.ag-fx-s3 { left: 84%; top: 46%; animation: ag-pop-spark 1.6s ease-out 0.7s infinite; }
+.ag-fx-s4 { left: 26%; top: 76%; color: #8ad3ff; animation: ag-rain-drop 1.4s ease-in 0.2s infinite; }
+.ag-fx-s5 { left: 66%; top: 78%; color: #8ad3ff; animation: ag-rain-drop 1.4s ease-in 0.8s infinite; }
+
+/* =====================================================================
+ * ACT 2: FIVE AGGREGATES LAKESIDE DUAL CLOUD (棉花糖雲 vs 烏雲)
+ * ===================================================================== */
+.ag-clouds-prop {
+  position: absolute;
+  z-index: 1;
+  top: 2%;
+  left: 50%;
+  width: min(330px, 58vw);
+  height: min(220px, 34dvh);
+  transform: translateX(-50%);
+  animation: ag-cloud-drift 4.8s ease-in-out infinite alternate;
+}
+
+.ag-stage-act--clouds .ag-actor--desire {
+  left: 11%;
+  bottom: 4%;
+  width: min(195px, 34vw);
+  height: min(195px, 34vw);
+}
+
+.ag-stage-act--clouds .ag-actor--anger {
+  right: 11%;
+  bottom: 4%;
+  width: min(195px, 34vw);
+  height: min(195px, 34vw);
+}
+
+.ag-stage-act--clouds[data-state="greed"] .ag-actor--desire {
+  opacity: 1;
+  transform: translate(10px, -10px) scale(1.06);
+  animation: ag-eager-bounce 1.4s ease-in-out infinite;
+}
+.ag-stage-act--clouds[data-state="greed"] .ag-actor--anger {
+  opacity: 0.24;
+  transform: translate(24px, 14px) scale(0.82);
+  filter: saturate(0.55);
+}
+.ag-stage-act--clouds[data-state="greed"] .ag-actor--anger .ag-stage-fx {
+  opacity: 0;
+}
+
+.ag-stage-act--clouds[data-state="anger"] .ag-actor--desire {
+  opacity: 0.32;
+  transform: translate(-18px, 10px) scale(0.84);
+  filter: saturate(0.65);
+}
+.ag-stage-act--clouds[data-state="anger"] .ag-actor--desire .ag-stage-fx {
+  opacity: 0;
+}
+.ag-stage-act--clouds[data-state="anger"] .ag-actor--anger {
+  opacity: 1;
+  transform: translate(-10px, -8px) scale(1.08);
+  animation: ag-anger-stomp 0.85s ease-in-out infinite;
+}
+
+.ag-stage-act--clouds[data-state="bicker"] .ag-actor--desire {
+  opacity: 0.92;
+  animation: ag-eager-bounce 1.5s ease-in-out infinite;
+}
+.ag-stage-act--clouds[data-state="bicker"] .ag-actor--anger {
+  opacity: 0.92;
+  animation: ag-anger-stomp 0.95s ease-in-out infinite;
+}
+
+/* =====================================================================
+ * ACT 3: SIX SENSES LAKESIDE PICNIC CAKE (野餐桌草莓蛋糕爭搶與六根覺察)
+ * ===================================================================== */
+.ag-picnic-table {
+  position: relative;
+  z-index: 2;
+  width: min(320px, 56vw);
+  height: min(235px, 37dvh);
+  margin-top: 34px;
+  transition: transform 0.6s ease, filter 0.6s ease;
+}
+
+.ag-cake-glow {
+  position: absolute;
+  left: 50%;
+  top: 28%;
+  width: 68%;
+  height: 54%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 240, 178, 0.72) 0%, rgba(255, 198, 120, 0.25) 55%, transparent 78%);
+  filter: blur(12px);
+  animation: ag-soft-pulse 2.8s ease-in-out infinite alternate;
+}
+
+.ag-cake-aroma {
+  position: absolute;
+  left: 50%;
+  top: -8%;
+  width: 44%;
+  height: 36%;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.ag-aroma-wisp {
+  position: absolute;
+  bottom: 0;
+  width: 10px;
+  height: 38px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, rgba(255, 247, 214, 0), rgba(255, 244, 198, 0.72), rgba(255, 247, 214, 0));
+  filter: blur(2px);
+  animation: ag-aroma-rise 2.6s ease-in-out infinite;
+}
+.ag-aroma-1 { left: 22%; animation-delay: 0s; }
+.ag-aroma-2 { left: 50%; animation-delay: 0.7s; }
+.ag-aroma-3 { left: 76%; animation-delay: 1.4s; }
+
+.ag-picnic-desire {
+  left: 6%;
+  bottom: 12%;
+  width: min(195px, 34vw);
+  height: min(195px, 34vw);
+  z-index: 3;
+}
+
+.ag-picnic-anger {
+  right: 6%;
+  bottom: 12%;
+  width: min(195px, 34vw);
+  height: min(195px, 34vw);
+  z-index: 3;
+}
+
+.ag-anger-flare {
+  position: absolute;
+  inset: -12%;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 118, 42, 0.52) 0%, rgba(255, 58, 28, 0.16) 55%, transparent 74%);
+  filter: blur(10px);
+  opacity: 0;
+  transition: opacity 0.35s ease;
+}
+
+.ag-six-doors {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  opacity: 0;
+  transform: scale(0.92);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+  pointer-events: none;
+}
+
+.ag-door-badge {
+  position: absolute;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at 35% 30%, #fff7d4, #e7b54a);
+  color: #362004;
+  font: 800 17px/1 "Noto Serif TC", "PingFang TC", serif;
+  border: 1.5px solid #fff5d0;
+  box-shadow: 0 0 18px rgba(255, 224, 128, 0.78), 0 4px 12px rgba(10, 18, 24, 0.42);
+  animation: ag-door-bob 3.2s ease-in-out infinite alternate;
+}
+.ag-door-1 { left: 16%; top: 24%; animation-delay: 0s; }
+.ag-door-2 { left: 27%; top: 10%; animation-delay: 0.3s; }
+.ag-door-3 { left: 41%; top: 2%; animation-delay: 0.6s; }
+.ag-door-4 { right: 41%; top: 2%; animation-delay: 0.9s; }
+.ag-door-5 { right: 27%; top: 10%; animation-delay: 1.2s; }
+.ag-door-6 { right: 16%; top: 24%; animation-delay: 1.5s; }
+
+/* State 1: Desire reaches excitedly toward the strawberry cake */
+.ag-stage-act--picnic[data-state="desire-reach"] .ag-picnic-desire {
+  opacity: 1;
+  transform: translate(34px, -12px) scale(1.08);
+  animation: ag-desire-reach 1.35s ease-in-out infinite;
+}
+.ag-stage-act--picnic[data-state="desire-reach"] .ag-picnic-anger {
+  opacity: 0.25;
+  transform: translate(36px, 12px) scale(0.8);
+}
+.ag-stage-act--picnic[data-state="desire-reach"] .ag-picnic-anger .ag-stage-fx {
+  opacity: 0;
+}
+
+/* State 2: Anger lunges fiercely over the plate; Desire recoils in surprise */
+.ag-stage-act--picnic[data-state="anger-guard"] .ag-picnic-anger {
+  opacity: 1;
+  z-index: 4;
+  transform: translate(-56px, -16px) scale(1.12);
+  animation: ag-anger-guard-shake 0.72s ease-in-out infinite;
+}
+.ag-stage-act--picnic[data-state="anger-guard"] .ag-anger-flare {
+  opacity: 1;
+}
+.ag-stage-act--picnic[data-state="anger-guard"] .ag-picnic-desire {
+  opacity: 0.68;
+  transform: translate(-26px, 8px) rotate(-10deg) scale(0.88);
+}
+.ag-stage-act--picnic[data-state="anger-guard"] .ag-picnic-desire .ag-stage-fx {
+  opacity: 0;
+}
+
+/* State 3: Six Sense Doors awareness illuminates around the cake */
+.ag-stage-act--picnic[data-state="six-doors"] .ag-picnic-desire {
+  opacity: 0.22;
+  transform: translate(-44px, 18px) scale(0.76);
+  filter: saturate(0.45) blur(0.6px);
+}
+.ag-stage-act--picnic[data-state="six-doors"] .ag-picnic-anger {
+  opacity: 0.26;
+  transform: translate(32px, 16px) scale(0.78);
+  filter: saturate(0.55) blur(0.6px);
+}
+.ag-stage-act--picnic[data-state="six-doors"] .ag-stage-fx {
+  opacity: 0;
+}
+.ag-stage-act--picnic[data-state="six-doors"] .ag-six-doors {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* State 4: Twelve Links warm nostalgic memory vignette */
+.ag-stage-act--picnic[data-state="memory"] .ag-picnic-desire,
+.ag-stage-act--picnic[data-state="memory"] .ag-picnic-anger {
+  opacity: 0;
+}
+.ag-stage-act--picnic[data-state="memory"] .ag-picnic-table {
+  transform: scale(0.94);
+  filter: sepia(0.32) saturate(0.92) drop-shadow(0 0 28px rgba(248, 212, 134, 0.55));
+}
+
+/* =====================================================================
+ * ACT 4A: SLOTH DOZING ON PAVILION PATH (惛沉打盹)
+ * ===================================================================== */
+.ag-sloth-actor {
+  position: relative;
+  width: min(230px, 44vw);
+  height: min(230px, 44vw);
+  animation: ag-sloth-breathe 3.6s ease-in-out infinite;
+}
+
+.ag-zzz-stream {
+  position: absolute;
+  left: 55%;
+  top: 12%;
+  width: 140px;
+  height: 160px;
+  z-index: 4;
+  pointer-events: none;
+}
+
+.ag-zzz {
+  position: absolute;
+  left: 16px;
+  bottom: 12px;
+  font: 800 24px/1 "Georgia", "Noto Serif TC", serif;
+  color: #dce4ff;
+  text-shadow: 0 2px 10px rgba(42, 54, 118, 0.85);
+  opacity: 0;
+  animation: ag-zzz-drift 3.4s ease-out infinite;
+}
+.ag-zzz-1 { font-size: 20px; animation-delay: 0s; }
+.ag-zzz-2 { font-size: 26px; left: 32px; animation-delay: 0.7s; }
+.ag-zzz-3 { font-size: 31px; left: 48px; animation-delay: 1.4s; }
+.ag-zzz-4 { font-size: 22px; left: 66px; animation-delay: 2.1s; }
+.ag-zzz-5 { font-size: 24px; left: 82px; animation-delay: 2.7s; }
+
+/* =====================================================================
+ * ACT 4B: RESTLESSNESS ANXIOUS PACING (掉悔焦慮轉圈)
+ * ===================================================================== */
+.ag-restless-actor {
+  position: relative;
+  width: min(225px, 42vw);
+  height: min(225px, 42vw);
+  animation: ag-restless-pace 2.1s ease-in-out infinite;
+}
+
+.ag-stage-act--restless[data-state="oblivious"] .ag-restless-actor {
+  animation: ag-restless-pace 1.7s ease-in-out infinite;
+  opacity: 0.88;
+}
+
+.ag-swirl-stream {
+  position: absolute;
+  left: 50%;
+  top: 46%;
+  width: min(300px, 60vw);
+  height: min(240px, 44vw);
+  transform: translate(-50%, -50%);
+  z-index: 4;
+  pointer-events: none;
+}
+
+.ag-swirl {
+  position: absolute;
+  font: 800 22px/1 system-ui, sans-serif;
+  color: #f3d6ff;
+  text-shadow: 0 2px 10px rgba(96, 30, 146, 0.82);
+  animation: ag-swirl-jitter 1.2s ease-in-out infinite alternate;
+}
+.ag-swirl-1 { left: 10%; top: 18%; animation-delay: 0s; }
+.ag-swirl-2 { right: 12%; top: 14%; color: #ffd47a; animation-delay: 0.25s; }
+.ag-swirl-3 { right: 8%; bottom: 24%; animation-delay: 0.5s; }
+.ag-swirl-4 { left: 14%; bottom: 22%; color: #ffd47a; animation-delay: 0.75s; }
+.ag-swirl-5 { left: 48%; top: 4%; animation-delay: 0.4s; }
+
+/* =====================================================================
+ * ACT 5: BAMBOO ENTRANCE SLOTH WHISPER & SPLASH WAKE (惛沉催眠與驚醒)
+ * ===================================================================== */
+.ag-bamboo-sloth-actor {
+  position: relative;
+  width: min(225px, 42vw);
+  height: min(225px, 42vw);
+  z-index: 3;
+}
+
+.ag-sleep-ripples {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+}
+
+.ag-ripple-ring {
+  position: absolute;
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  border: 2px solid rgba(196, 206, 255, 0.58);
+  opacity: 0;
+  animation: ag-sleep-ring 3.2s ease-out infinite;
+}
+.ag-ring-2 { animation-delay: 1.05s; }
+.ag-ring-3 { animation-delay: 2.1s; }
+
+.ag-stage-act--bamboo-sloth[data-state="drowsy"] .ag-bamboo-sloth-actor {
+  opacity: 0.28;
+  transform: translate(60px, 14px) scale(0.84);
+  filter: blur(1.2px);
+}
+.ag-stage-act--bamboo-sloth[data-state="whisper"] .ag-bamboo-sloth-actor {
+  opacity: 1;
+  animation: ag-sloth-whisper 2.6s ease-in-out infinite;
+}
+.ag-stage-act--bamboo-sloth[data-state="splash-wake"] .ag-stage-aura--sleep {
+  background: radial-gradient(ellipse, rgba(140, 240, 255, 0.52) 0%, rgba(72, 186, 226, 0.22) 55%, transparent 78%);
+}
+.ag-stage-act--bamboo-sloth[data-state="splash-wake"] .ag-bamboo-sloth-actor {
+  animation: ag-sloth-scatter 0.9s ease-out forwards;
+}
+.ag-stage-act--bamboo-sloth[data-state="splash-wake"] .ag-zzz-stream,
+.ag-stage-act--bamboo-sloth[data-state="splash-wake"] .ag-sleep-ripples {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.ag-splash-burst {
+  position: absolute;
+  left: 50%;
+  top: 48%;
+  width: 10px;
+  height: 10px;
+  z-index: 5;
+  opacity: 0;
+}
+.ag-stage-act--bamboo-sloth[data-state="splash-wake"] .ag-splash-burst {
+  opacity: 1;
+}
+
+.ag-splash-drop {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  border-radius: 50% 50% 50% 0;
+  background: radial-gradient(circle at 35% 35%, #ffffff, #6ee2ff);
+  box-shadow: 0 0 14px rgba(126, 232, 250, 0.95);
+  opacity: 0;
+}
+.ag-stage-act--bamboo-sloth[data-state="splash-wake"] .ag-drop-1 { animation: ag-drop-burst-1 1.6s ease-out infinite; }
+.ag-stage-act--bamboo-sloth[data-state="splash-wake"] .ag-drop-2 { animation: ag-drop-burst-2 1.6s ease-out 0.12s infinite; }
+.ag-stage-act--bamboo-sloth[data-state="splash-wake"] .ag-drop-3 { animation: ag-drop-burst-3 1.6s ease-out 0.22s infinite; }
+.ag-stage-act--bamboo-sloth[data-state="splash-wake"] .ag-drop-4 { animation: ag-drop-burst-4 1.6s ease-out 0.32s infinite; }
+.ag-stage-act--bamboo-sloth[data-state="splash-wake"] .ag-drop-5 { animation: ag-drop-burst-5 1.6s ease-out 0.16s infinite; }
+.ag-stage-act--bamboo-sloth[data-state="splash-wake"] .ag-drop-6 { animation: ag-drop-burst-6 1.6s ease-out 0.28s infinite; }
+.ag-stage-act--bamboo-sloth[data-state="splash-wake"] .ag-drop-7 { animation: ag-drop-burst-7 1.6s ease-out 0.2s infinite; }
+.ag-stage-act--bamboo-sloth[data-state="splash-wake"] .ag-drop-8 { animation: ag-drop-burst-8 1.6s ease-out 0.36s infinite; }
+
+/* =====================================================================
+ * ACT 6: MARA SHADOW WATCH & SHOCK (波旬隔霧遠望與震驚)
+ * ===================================================================== */
+.ag-mara-actor {
+  position: relative;
+  width: min(230px, 40vw);
+  height: min(325px, 48dvh);
+  z-index: 3;
+}
+
+.ag-mara-img {
+  filter: drop-shadow(0 16px 32px rgba(48, 12, 54, 0.72));
+}
+
+.ag-stage-act--mara[data-state="watch"] .ag-mara-actor {
+  animation: ag-mara-hover 3.6s ease-in-out infinite;
+}
+
+.ag-stage-act--mara[data-state="shock"] .ag-mara-actor {
+  animation: ag-mara-shock 0.75s cubic-bezier(0.22, 1, 0.36, 1) forwards, ag-mara-hover 3.4s ease-in-out 0.75s infinite;
+}
+
+.ag-stage-act--mara[data-state="approach"] .ag-mara-actor {
+  transform: scale(1.1);
+  animation: ag-mara-hover 3s ease-in-out infinite;
+}
+
+.ag-mara-embers {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.ag-mara-ember {
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #ffe49c, #d46cd4);
+  box-shadow: 0 0 10px rgba(246, 192, 120, 0.82);
+  opacity: 0;
+  animation: ag-ember-rise 3.4s ease-out infinite;
+}
+.ag-ember-1 { left: 32%; bottom: 16%; animation-delay: 0s; }
+.ag-ember-2 { left: 44%; bottom: 12%; animation-delay: 0.6s; }
+.ag-ember-3 { left: 56%; bottom: 18%; animation-delay: 1.2s; }
+.ag-ember-4 { left: 66%; bottom: 14%; animation-delay: 1.8s; }
+.ag-ember-5 { left: 38%; bottom: 26%; animation-delay: 2.3s; }
+.ag-ember-6 { left: 62%; bottom: 24%; animation-delay: 2.8s; }
+
+/* =====================================================================
+ * KEYFRAMES
+ * ===================================================================== */
+@keyframes ag-stage-enter {
+  from { opacity: 0; transform: translateY(14px) scale(0.96); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes ag-cloud-drift {
+  from { transform: translateX(-50%) translateY(0px); }
+  to { transform: translateX(-50%) translateY(-10px); }
+}
+
+@keyframes ag-eager-bounce {
+  0%, 100% { transform: translate(8px, -4px) scale(1.04) rotate(-2deg); }
+  50% { transform: translate(14px, -18px) scale(1.08) rotate(3deg); }
+}
+
+@keyframes ag-anger-stomp {
+  0%, 100% { transform: translate(-8px, -4px) scale(1.06) rotate(0deg); }
+  25% { transform: translate(-12px, -12px) scale(1.1) rotate(-4deg); }
+  50% { transform: translate(-6px, 0px) scale(1.04) rotate(4deg); }
+  75% { transform: translate(-12px, -10px) scale(1.09) rotate(-3deg); }
+}
+
+@keyframes ag-desire-reach {
+  0%, 100% { transform: translate(28px, -6px) rotate(3deg) scale(1.05); }
+  50% { transform: translate(42px, -16px) rotate(8deg) scale(1.1); }
+}
+
+@keyframes ag-anger-guard-shake {
+  0%, 100% { transform: translate(-54px, -14px) scale(1.11) rotate(-2deg); }
+  35% { transform: translate(-62px, -20px) scale(1.15) rotate(-5deg); }
+  70% { transform: translate(-50px, -12px) scale(1.1) rotate(2deg); }
+}
+
+@keyframes ag-float-up {
+  0% { opacity: 0; transform: translateY(12px) scale(0.7); }
+  25% { opacity: 1; }
+  100% { opacity: 0; transform: translateY(-42px) scale(1.15); }
+}
+
+@keyframes ag-pop-spark {
+  0% { opacity: 0; transform: scale(0.5) rotate(-12deg); }
+  35% { opacity: 1; transform: scale(1.18) rotate(8deg); }
+  100% { opacity: 0; transform: translateY(-24px) scale(0.75) rotate(20deg); }
+}
+
+@keyframes ag-rain-drop {
+  0% { opacity: 0; transform: translateY(-10px); }
+  30% { opacity: 0.9; }
+  100% { opacity: 0; transform: translateY(28px); }
+}
+
+@keyframes ag-soft-pulse {
+  from { opacity: 0.72; transform: translate(-50%, -50%) scale(0.95); }
+  to { opacity: 1; transform: translate(-50%, -50%) scale(1.08); }
+}
+
+@keyframes ag-aroma-rise {
+  0% { opacity: 0; transform: translateY(8px) scaleX(0.8); }
+  45% { opacity: 0.85; transform: translateY(-12px) scaleX(1.15); }
+  100% { opacity: 0; transform: translateY(-34px) scaleX(0.7); }
+}
+
+@keyframes ag-door-bob {
+  from { transform: translateY(0px); }
+  to { transform: translateY(-7px); }
+}
+
+@keyframes ag-sloth-breathe {
+  0%, 100% { transform: translateY(0px) rotate(-2deg) scale(1, 1); }
+  50% { transform: translateY(4px) rotate(2.5deg) scale(1.03, 0.96); }
+}
+
+@keyframes ag-sloth-whisper {
+  0%, 100% { transform: translate(0px, 0px) rotate(-3deg) scale(1.02); }
+  50% { transform: translate(-12px, -8px) rotate(3deg) scale(1.07); }
+}
+
+@keyframes ag-sloth-scatter {
+  0% { opacity: 1; transform: translate(0, 0) scale(1); }
+  100% { opacity: 0; transform: translate(88px, -36px) scale(0.68) rotate(16deg); }
+}
+
+@keyframes ag-zzz-drift {
+  0% { opacity: 0; transform: translate(0, 12px) scale(0.7) rotate(-8deg); }
+  25% { opacity: 0.95; }
+  100% { opacity: 0; transform: translate(34px, -74px) scale(1.18) rotate(12deg); }
+}
+
+@keyframes ag-restless-pace {
+  0% { transform: translate(-34px, 0px) rotate(-6deg); }
+  25% { transform: translate(0px, -12px) rotate(4deg); }
+  50% { transform: translate(34px, 2px) rotate(7deg); }
+  75% { transform: translate(0px, -10px) rotate(-5deg); }
+  100% { transform: translate(-34px, 0px) rotate(-6deg); }
+}
+
+@keyframes ag-swirl-jitter {
+  from { transform: translate(-3px, -3px) rotate(-14deg) scale(0.92); }
+  to { transform: translate(4px, 3px) rotate(14deg) scale(1.12); }
+}
+
+@keyframes ag-sleep-ring {
+  0% { opacity: 0.72; transform: scale(0.75); }
+  100% { opacity: 0; transform: scale(2.45); }
+}
+
+@keyframes ag-drop-burst-1 { 0% { opacity: 1; transform: translate(0, 0) scale(0.5); } 100% { opacity: 0; transform: translate(-95px, -75px) rotate(-45deg) scale(1.2); } }
+@keyframes ag-drop-burst-2 { 0% { opacity: 1; transform: translate(0, 0) scale(0.5); } 100% { opacity: 0; transform: translate(0px, -110px) rotate(0deg) scale(1.25); } }
+@keyframes ag-drop-burst-3 { 0% { opacity: 1; transform: translate(0, 0) scale(0.5); } 100% { opacity: 0; transform: translate(98px, -72px) rotate(45deg) scale(1.2); } }
+@keyframes ag-drop-burst-4 { 0% { opacity: 1; transform: translate(0, 0) scale(0.5); } 100% { opacity: 0; transform: translate(118px, 12px) rotate(95deg) scale(1.1); } }
+@keyframes ag-drop-burst-5 { 0% { opacity: 1; transform: translate(0, 0) scale(0.5); } 100% { opacity: 0; transform: translate(-115px, 16px) rotate(-95deg) scale(1.1); } }
+@keyframes ag-drop-burst-6 { 0% { opacity: 1; transform: translate(0, 0) scale(0.5); } 100% { opacity: 0; transform: translate(74px, 82px) rotate(135deg) scale(1.0); } }
+@keyframes ag-drop-burst-7 { 0% { opacity: 1; transform: translate(0, 0) scale(0.5); } 100% { opacity: 0; transform: translate(-76px, 80px) rotate(-135deg) scale(1.0); } }
+@keyframes ag-drop-burst-8 { 0% { opacity: 1; transform: translate(0, 0) scale(0.5); } 100% { opacity: 0; transform: translate(0px, 96px) rotate(180deg) scale(1.05); } }
+
+@keyframes ag-mara-hover {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-12px); }
+}
+
+@keyframes ag-mara-shock {
+  0% { transform: translateY(0px) scale(1); }
+  30% { transform: translateY(-18px) scale(1.08) rotate(-3deg); }
+  65% { transform: translateY(-6px) scale(0.96) rotate(3deg); }
+  100% { transform: translateY(0px) scale(1) rotate(0deg); }
+}
+
+@keyframes ag-mara-mist {
+  from { opacity: 0.72; transform: translate(-50%, -50%) scale(0.95); }
+  to { opacity: 1; transform: translate(-50%, -50%) scale(1.1); }
+}
+
+@keyframes ag-ember-rise {
+  0% { opacity: 0; transform: translateY(10px) scale(0.6); }
+  30% { opacity: 0.9; }
+  100% { opacity: 0; transform: translateY(-110px) scale(1.2); }
+}
+
+@media (max-width: 640px) {
+  .ag-story-stage {
+    bottom: clamp(220px, 36dvh, 300px);
+  }
+  .ag-stage-act {
+    height: min(300px, 46dvh);
+  }
+  .ag-picnic-desire {
+    left: 2%;
+  }
+  .ag-picnic-anger {
+    right: 2%;
+  }
+  .ag-door-badge {
+    width: 32px;
+    height: 32px;
+    font-size: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ag-stage-act,
+  .ag-clouds-prop,
+  .ag-actor-wrap,
+  .ag-fx-particle,
+  .ag-cake-glow,
+  .ag-aroma-wisp,
+  .ag-door-badge,
+  .ag-zzz,
+  .ag-swirl,
+  .ag-ripple-ring,
+  .ag-splash-drop,
+  .ag-mara-ember,
+  .ag-stage-aura--mara {
+    animation: none !important;
+    transition: none !important;
+  }
+}

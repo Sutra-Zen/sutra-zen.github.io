@@ -69,7 +69,7 @@ html.ag-standalone .ag-reader-frame {
   justify-content: space-between;
   gap: 8px;
   padding:
-    calc(10px + env(safe-area-inset-top, 0px))
+    calc(max(22px, env(safe-area-inset-top, 0px)) + 8px)
     calc(12px + env(safe-area-inset-right, 0px))
     10px
     calc(12px + env(safe-area-inset-left, 0px));
@@ -150,19 +150,31 @@ html.ag-standalone .ag-reader-frame {
   left: 0;
   right: 0;
   padding:
-    calc(12px + env(safe-area-inset-top, 0px))
+    calc(max(40px, env(safe-area-inset-top, 0px)) + 8px)
     var(--ag-cap-pad-r, clamp(160px, 20vw, 230px))
     22px
     var(--ag-cap-pad-l, clamp(160px, 20vw, 230px));
   background: linear-gradient(
     180deg,
-    rgba(8, 13, 18, 0.86) 0%,
-    rgba(8, 13, 18, 0.68) 62%,
-    rgba(8, 13, 18, 0.25) 86%,
+    rgba(8, 13, 18, 0.88) 0%,
+    rgba(8, 13, 18, 0.74) 68%,
+    rgba(8, 13, 18, 0.28) 88%,
     rgba(8, 13, 18, 0) 100%
   );
   pointer-events: none;
   transition: opacity 0.22s ease;
+}
+
+@media (min-width: 720px) and (display-mode: standalone) {
+  .ag-caption-band {
+    padding-top: calc(max(42px, env(safe-area-inset-top, 0px)) + 10px);
+  }
+}
+
+@media (min-width: 720px) {
+  html.ag-standalone .ag-caption-band {
+    padding-top: calc(max(42px, env(safe-area-inset-top, 0px)) + 10px);
+  }
 }
 
 .ag-caption-content {
@@ -500,7 +512,7 @@ body[data-pure="true"] .ag-pure-toggle {
     font-size: 13px;
   }
   .ag-caption-band {
-    padding: calc(62px + env(safe-area-inset-top, 0px)) 16px 22px;
+    padding: calc(max(22px, env(safe-area-inset-top, 0px)) + 58px) 16px 22px;
   }
   .ag-caption-content {
     font-size: 15.5px;

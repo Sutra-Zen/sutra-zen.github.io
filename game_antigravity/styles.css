@@ -686,7 +686,7 @@ body[data-ag-screen="cutscene"] #wisdom-labels {
   position: absolute;
   z-index: 10;
   left: max(12px, env(safe-area-inset-left));
-  top: calc(12px + env(safe-area-inset-top));
+  top: calc(max(24px, env(safe-area-inset-top, 0px)) + 8px);
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -789,7 +789,7 @@ body[data-ag-screen="cutscene"] #wisdom-labels {
   position: absolute;
   z-index: 10;
   right: max(12px, env(safe-area-inset-right));
-  top: calc(12px + env(safe-area-inset-top));
+  top: calc(max(24px, env(safe-area-inset-top, 0px)) + 8px);
   display: flex;
   align-items: center;
   gap: 8px;
@@ -810,7 +810,7 @@ body[data-ag-screen="cutscene"] #wisdom-labels {
   position: absolute;
   z-index: 14;
   left: 50%;
-  top: calc(58px + env(safe-area-inset-top));
+  top: calc(max(24px, env(safe-area-inset-top, 0px)) + 54px);
   transform: translateX(-50%);
   display: inline-flex;
   align-items: center;
@@ -1140,7 +1140,8 @@ body.ag-story-open #ag-hud {
 .ag-overview {
   width: min(1240px, 96vw);
   max-width: 96vw;
-  max-height: 94dvh;
+  max-height: calc(100dvh - max(64px, env(safe-area-inset-top, 0px) + env(safe-area-inset-bottom, 0px) + 28px));
+  margin: max(48px, calc(env(safe-area-inset-top, 0px) + 18px)) auto max(14px, calc(env(safe-area-inset-bottom, 0px) + 10px));
   padding: 0;
   border: 1.5px solid rgba(242, 206, 134, 0.55);
   border-radius: 22px;
@@ -1159,7 +1160,7 @@ body.ag-story-open #ag-hud {
   display: flex;
   flex-direction: column;
   gap: 10px;
-  max-height: 94dvh;
+  max-height: calc(100dvh - max(66px, env(safe-area-inset-top, 0px) + env(safe-area-inset-bottom, 0px) + 30px));
   padding: 14px 16px 16px;
   overflow-y: auto;
 }
@@ -1556,12 +1557,12 @@ body.ag-story-open #ag-hud {
 @media (max-width: 650px) {
   .ag-top-left {
     left: 10px;
-    top: calc(10px + env(safe-area-inset-top));
+    top: calc(max(22px, env(safe-area-inset-top, 0px)) + 8px);
     max-width: calc(100vw - 172px);
   }
   .ag-top-right {
     right: 10px;
-    top: calc(10px + env(safe-area-inset-top));
+    top: calc(max(22px, env(safe-area-inset-top, 0px)) + 8px);
     gap: 6px;
   }
   .ag-top-right .ag-chip-btn {

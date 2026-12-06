@@ -209,7 +209,7 @@ const INJECTED_CSS = `
     min-height: 100dvh !important;
     margin: 0 !important;
     padding:
-      calc(76px + env(safe-area-inset-top, 0px))
+      calc(max(22px, env(safe-area-inset-top, 0px)) + 64px)
       max(86px, calc(20px + env(safe-area-inset-right, 0px)))
       calc(72px + env(safe-area-inset-bottom, 0px))
       max(86px, calc(20px + env(safe-area-inset-left, 0px))) !important;

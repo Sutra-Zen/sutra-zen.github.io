@@ -21,8 +21,31 @@
 
 ## 改版紀錄（由新到舊）
 
+### v1.6（2026-12-06）— 五蓋眾與波旬全劇本舞台動畫（湖畔野餐吃草莓蛋糕、棉花糖雲／烏雲、惛沉打盹、掉悔焦慮踱步、竹林催眠驚醒、波旬現身震驚）
+- **分支／PR**：`feat/game-antigravity-v16-five-hindrances-story-animations`（基於 `main` `d9b675c6fbe5289357ac3b9e4ae4fa1b69568621`，待審閱後合併發布）
+- **變更內容**：
+  1. **新增獨立舞台動畫模組與樣式**（`game_antigravity/story-stage.js`、`story-stage.css`，並掛載於 `index.html` 與 `story-overlay.js`）：
+     - 完全屬於視覺展演層，不改動原 `play/story/handoff.js`、78 段劇本、存檔結構、閱讀資格或可行走地圖，並保留第 1 章「五蓋眾・疑」既有的 `doubt-stage.js` 互動舞台（兩者互斥不重疊）。
+     - 精準對映全劇本 **19 個標準對話節點（涵蓋所有五蓋眾與波旬出場事件，0 遺漏）**，依對話情境即時於對話框上方中景演出 5 大主題戲碼（含 `prefers-reduced-motion` 減動能支援）：
+       - **五陰湖畔看雲爭執（3 節點）**：手繪水彩「棉花糖雲／烏雲」雙面雲漂浮中央；貪欲側浮現粉紅愛心星芒與雀躍彈跳（`five-aggregates.aside-greed.01`），瞋恚側降下冷雨滴與火花氣得跺腳（`five-aggregates.aside-ill-will.01`），小貓旁觀時雙角色同台對峙（`five-aggregates.clouds.03`）。
+       - **六處湖畔野餐草莓蛋糕與六根覺察（5 節點）**：手繪水彩鄉村木野餐桌＋格紋餐布＋草莓奶油蛋糕與茶杯（含柔和香氣光暈）；貪欲從左側興奮伸手（`six-senses.cake.01`），瞋恚從右側火冒三丈撲前護住蛋糕盤並震退貪欲（`six-senses.cake.02`），小貓覺察時「眼・耳・鼻・舌・身・意」六枚金光圓徽如彩虹弧光環繞蛋糕上方、絕不擋住小貓（`six-senses.exit.01`、`six-senses.picnic-reflection.01`），以及《十二因緣》溫潤暖金回憶重現（`twelve-links.picnic-craving.01`）。
+       - **四念處亭前惛沉打盹與掉悔踱步（4 節點）**：惛沉靠路緩慢呼吸搖晃並飄起層層 `Z z Z`（`mindfulness.aside-sloth.01`、`gate-sloth-reply.01`）；掉悔左右焦躁踱步並伴隨旋轉懊惱符號（`mindfulness.aside-restlessness.01`、`02`）。
+       - **止觀竹林入口睡意催眠與洗臉驚醒（3 節點）**：睡意擴散同心波紋與惛沉湊近催眠（`anapana.enter.02`、`aside-sloth.01`），至小貓洗臉清醒時惛沉向旁潰散並綻放清涼水藍水花（`anapana.aside-sloth.02`）。
+       - **波旬隔霧遠望、踩煞車震驚與滅諦山現身（4 節點）**：波旬全身於紫金霧氣與火星微粒中緩緩浮現、受驚微震或步步逼近（`four-truths.exit.02`、`mindfulness.mara-brake.01`、`four-jhanas.mara-brake.01`、`four-fruits-ten-fetters.ending-mara.01`）。
+  2. **超輕量透明去背 WebP 素材（共 7 檔，總計約 492 KB）**（`game_antigravity/assets/story-stage/`）：
+     - 由原版 `play/city/modules/assets/hindrances-atlas-concept.png` 與 `mara-masked-fullbody.png` 精準提取貪欲、瞋恚、惛沉、掉悔與波旬 5 角色透明 WebP（不改動原檔），並新繪手繪水彩野餐草莓蛋糕桌（`prop-picnic-cake.webp`）與棉花糖／烏雲雙面雲（`prop-dual-cloud.webp`）；開啟遊戲時於閒置背景透過 `Image.decode()` 預先解碼，演出零閃爍。
+  3. **修正 iPadOS 頂端狀態列／霧化玻璃帶遮糊繪本上方字幕與書架地圖頂端**（`game_antigravity/reader.css`、`reader.js`、`styles.css`、`city.html`、`shelf.html`）：
+     - 因 iPadOS `black-translucent`／Safari 頂端霧化帶覆蓋 `y = 0..~40px` 且 `env(safe-area-inset-top)` 常回傳 `0px`，改以 `max()` 保底安全留白：閱讀器上方字幕改為 `48px`（standalone PWA `52px`；窄螢幕維持在頂端按鍵下方 `80px`）、書架地圖對話框（`.ag-overview`）頂距改為 `>= 48px`、地圖／閱讀器／城池／書架頂端導覽列統一 `>= 30–32px` 避開頂緣霧化區。
+- **驗證紀錄**：
+  - `node --check game_antigravity/*.js`、`jq empty game_antigravity/manifest.webmanifest`、`python3 -B scripts/build-seo.py --check` 與 `googlee0c995331ec518ae.html` SHA-256（`05359eab...`）全數通過；原 `game/`、`game25D/`、`play/`、14 本繪本原檔、SEO 與驗證檔皆未更動。
+  - 腳本靜態掃描確認 `STORY_STAGE_MAP` 19 個 ID 全數對應 `STORY_SCENES`（0 遺漏、0 無效 ID）。
+  - Playwright Chromium（iPad 橫式 `1194×834` 與手機直式 `390×844`）實機通過真實 `store` / `pendingStory` 流程驗證 **14 組五蓋眾／波旬情境**（含原有第 1 章「疑」回歸）：**0 console／page 錯誤、0 破圖、所有角色／道具與對話框重疊像素為 `0 px`**；另實圖複驗書架地圖（`dialogTop: 48px`、`titleTop: 63px`、單屏 0 捲動）與《六處》p.20（十八界 18 處疊字）／p.22（眼識 3 處疊字）／《十二因緣》p.1／《四聖諦》p.1（`capTop: 48px`，0 重疊、0 `limited`）。
+- **未驗證項目**：實體 iPad／手機 Safari（含 PWA）實機目視與觸控表現。
+
+---
+
 ### v1.5（2026-12-06）— 繪本音樂／載入進度條／書架地圖整合／8 處地圖最後修補／視覺近無損 WebP 提速 87%／波旬頭像預載零閃爍／全 14 本（1,191 頁、889 處疊字）0 遮擋全面重構
-- **分支／PR**：`fix/game-antigravity-v15-music-ocean-scroll-all14-reader`（基於 `main` `c5784f6e76c35001da03782f06fc048d5ba53b9d`）
+- **分支／PR／上線證明**：`fix/game-antigravity-v15-music-ocean-scroll-all14-reader` → [PR #169](https://github.com/Sutra-Zen/sutra-zen.github.io/pull/169)（merge SHA `d9b675c6fbe5289357ac3b9e4ae4fa1b69568621`，Pages run [`47613785988`](https://github.com/Sutra-Zen/sutra-zen.github.io/actions/runs/47613785988) 已上線驗證 HTTP 200）
 - **變更內容**：
   1. **片頭跑馬燈改播進入繪本的音樂（`story-65bpm.mp3`）**（`game_antigravity/cutscenes.js`、`app.js`）：
      - 為阿含歷史跑馬燈與電車過場加上 `play/audio/music.js` 權威標記 `data-prologue`／`data-train-opening`（標題頁亦掛載 `data-prologue="title"`，進地圖時移除並 `syncScene()`），並在點擊過場畫面時即時 `startFromGesture()` 解鎖音訊，確保序章／標題／電車一律播放溫柔的繪本音樂（`story-65bpm.mp3`），進入繪本世界後才平順切回探索音樂（`explore-80bpm.mp3`）。
