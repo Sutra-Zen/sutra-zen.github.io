@@ -10,7 +10,7 @@ import { storyStore } from '../play/story/store.js?v=joy-walk-game-1';
 import { entryComplete } from '../play/story/flow.js?v=joy-walk-game-1';
 import { issueFirstCompletionReceipt } from '../play/story/completion-receipt.js?v=joy-walk-game-1';
 import { EIGHTFOLD_BOOK_ID, EIGHTFOLD_CURRENT_STEPS } from '../play/collection/migrations.js?v=joy-walk-game-1';
-import { initializeGameMusic } from '../play/audio/music.js?v=painted-world-game-1';
+import { initializeGameMusic } from '../play/audio/music.js?v=seamless-music-2';
 import { audioFx } from './audio-fx.js';
 
 const $ = sel => document.querySelector(sel);
