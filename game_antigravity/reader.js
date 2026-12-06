@@ -222,6 +222,46 @@ const INJECTED_CSS = `
     padding: calc(68px + env(safe-area-inset-top, 0px)) 24px calc(76px + env(safe-area-inset-bottom, 0px)) !important;
     box-sizing: border-box !important;
   }
+  html body.ag-inner-text-page .page.summary-scene,
+  html body.ag-inner-text-page .page.document-scene,
+  html body.ag-inner-text-page .page.summary-scene .scene,
+  html body.ag-inner-text-page .page.document-scene .scene {
+    position: fixed !important;
+    inset: 0 !important;
+    width: 100vw !important;
+    height: 100dvh !important;
+    max-width: none !important;
+    max-height: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    transform: none !important;
+  }
+  html body.ag-inner-text-page .summary-scene #art-frame,
+  html body.ag-inner-text-page .document-scene #art-frame {
+    position: fixed !important;
+    inset: 0 !important;
+    left: 0 !important;
+    top: 0 !important;
+    width: 100vw !important;
+    height: 100dvh !important;
+    max-width: none !important;
+    max-height: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    transform: none !important;
+    z-index: 1 !important;
+  }
+  html body.ag-inner-text-page .summary-scene #art-frame #art,
+  html body.ag-inner-text-page .document-scene #art-frame #art {
+    width: 100% !important;
+    height: 100% !important;
+    max-width: none !important;
+    max-height: none !important;
+    object-fit: cover !important;
+    display: block !important;
+  }
   body.ag-inner-text-page .summary-scene #art-summary,
   body.ag-inner-text-page .document-scene #art-summary,
   body.ag-inner-text-page #art-summary {
@@ -229,15 +269,25 @@ const INJECTED_CSS = `
     inset: 0 !important;
     z-index: 5 !important;
     transform: none !important;
-    padding: calc(68px + env(safe-area-inset-top, 0px)) max(78px, 7.5vw) calc(40px + env(safe-area-inset-bottom, 0px)) !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    padding: calc(70px + env(safe-area-inset-top, 0px)) max(88px, 11vw) calc(48px + env(safe-area-inset-bottom, 0px)) !important;
     overflow-y: auto !important;
     box-sizing: border-box !important;
-    background: rgba(14, 18, 24, 0.84) !important;
-    font-size: clamp(0.95rem, 2.3dvh, 1.12rem) !important;
-    line-height: 1.6 !important;
+    background: rgba(10, 13, 18, 0.44) !important;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.85) !important;
+    font-size: clamp(0.98rem, 2.4dvh, 1.18rem) !important;
+    line-height: 1.66 !important;
+  }
+  body.ag-inner-text-page #art-summary p {
+    max-width: 740px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    width: 100% !important;
   }
   body.ag-inner-text-page #art-summary p + p {
-    margin-top: 0.6em !important;
+    margin-top: 0.7em !important;
   }
 `;
 
