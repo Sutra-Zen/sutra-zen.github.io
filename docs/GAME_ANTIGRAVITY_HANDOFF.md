@@ -40,8 +40,8 @@
      - 依使用者建議將主大陸列標題由「相關內容／主大陸五區」精簡為「主大陸／五區」。
   5. **《四聖諦》等心經頁字幕一致性與直書排版修復**（`game_antigravity/reader.js`）：
      - 心經頁（`.heart-scene`）改與前幾頁插畫頁共用同一個頂端 `#ag-caption-band`（完全相同的字級、置中與深色漸層帶），並於擷取與內框樣式明確過濾 `.caption-sizer` 避免多段口白錯亂；同時重整直書 flex 容器與手機橫式高度（`clamp(10.5rem, 48dvh, 22rem)`）與 `-webkit-box-orient: unset`。
-  6. **《六處》繪本第 104 頁（`不守護根門` / `tree`）高解析重繪**（`six-senses/book/index.html`）：
-     - 依使用者明確要求以同構圖、同角色與同 `1536 × 1024` 尺寸（與第 103 頁 `fish_free`、第 106 頁 `station` 完全一致）重繪清晰銳利的手繪繪本插圖並內嵌更新，確認 `貪／瞋／癡` 網頁疊字精準對位。
+  6. **《六處》繪本第 104 頁與六處專頁（`不守護根門` / `貪瞋癡`）高解析重繪**（`six-senses/book/index.html`、`six-senses/index.html`）：
+     - 依使用者明確要求以同構圖、同角色與同 `1536 × 1024` 尺寸（與第 103 頁 `fish_free`、第 106 頁 `station` 完全一致）重繪清晰銳利的手繪繪本插圖並更新於翻頁繪本與六處專頁（新增 `#guarding` 圖說區塊），確認 `貪／瞋／癡` 網頁疊字精準對位。
   7. **六門城池介面全面修復**（`game_antigravity/city.html`）：
      - 補上 `game-shell--city`、全高 `100lvh` 深青底色（徹底消除底部 `#fcf8eb` 白邊）、深色高對比 `#city-dialog`（解決白底白字導致中間文字看不到）、以及 `.city-thought`／`#city-empty-hint`／`#city-storage-notice` 錯開不重疊。
   8. **iPadOS 頂端毛玻璃與城池白霧修復**（`game_antigravity/index.html`、`reader.html`、`city.html`、`shelf.html`、`reader.css`、`styles.css`）：
