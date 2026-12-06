@@ -168,6 +168,7 @@ const INJECTED_CSS = `
   html body.ag-inner-illustrated .page .scene #art-frame,
   html body.ag-inner-illustrated.reader-unified-controls .page.reader-stable-artwork .scene #art-frame {
     position: fixed !important;
+    z-index: 1 !important;
     left: 50% !important;
     top: 50% !important;
     right: auto !important;
@@ -177,7 +178,7 @@ const INJECTED_CSS = `
     padding: 0 !important;
     border: 0 !important;
     border-radius: 0 !important;
-    box-shadow: none !important;
+    box-shadow: 0 0 38px rgba(0, 0, 0, 0.62) !important;
     max-width: none !important;
     max-height: none !important;
     aspect-ratio: auto !important;
@@ -185,6 +186,20 @@ const INJECTED_CSS = `
     height: var(--ag-frame-h, 100dvh) !important;
     flex: none !important;
     overflow: hidden !important;
+  }
+  #ag-ambient-bg {
+    position: fixed !important;
+    z-index: 0 !important;
+    inset: -28px !important;
+    width: calc(100vw + 56px) !important;
+    height: calc(100dvh + 56px) !important;
+    object-fit: cover !important;
+    filter: blur(26px) brightness(0.42) saturate(1.12) !important;
+    pointer-events: none !important;
+    user-select: none !important;
+  }
+  body:not(.ag-inner-illustrated) #ag-ambient-bg {
+    display: none !important;
   }
   html body.ag-inner-illustrated .page #art-frame #art,
   html body.ag-inner-illustrated .page #art-layer,
@@ -405,21 +420,37 @@ function syncOuterBandClearance() {
     }
   }
 
-  // 2. Position bottom-right 純賞圖 cleanly ABOVE the bottom scripture band and/or final 「完成這本 ✓」 CTA
+  // 2. Position bottom-right 純賞圖 cleanly ABOVE the bottom scripture band and/or final 「完成這本 ✓」 CTA,
+  // while NEVER climbing up to collide with the middle-right next arrow on short landscape phones.
   if (pureToggle) {
     let bottomPx = 16;
     const vh = window.innerHeight;
-    if (scriptureBand && !scriptureBand.hidden && document.body.dataset.pure !== 'true') {
-      const sr = scriptureBand.getBoundingClientRect();
-      // Actual text starts below top gradient padding; check preview + cue top edge
-      const textTop = scripturePreview?.getBoundingClientRect()?.top || sr.top;
-      const needed = Math.ceil(vh - Math.min(textTop - 10, sr.bottom - 44));
-      if (needed > bottomPx) bottomPx = needed;
-    }
-    if (nextBtn && nextBtn.classList.contains('is-finish') && !nextBtn.hidden) {
-      const nr = nextBtn.getBoundingClientRect();
-      const needed = Math.ceil(vh - nr.top + 10);
-      if (needed > bottomPx) bottomPx = needed;
+    const isShortLandscape = vw > vh && vh <= 520;
+    if (isShortLandscape) {
+      bottomPx = 8;
+      if (nextBtn && nextBtn.classList.contains('is-finish') && !nextBtn.hidden) {
+        const nr = nextBtn.getBoundingClientRect();
+        bottomPx = Math.max(bottomPx, Math.ceil(vh - nr.top + 8));
+      }
+    } else {
+      if (scriptureBand && !scriptureBand.hidden && document.body.dataset.pure !== 'true') {
+        const sr = scriptureBand.getBoundingClientRect();
+        const textTop = scripturePreview?.getBoundingClientRect()?.top || sr.top;
+        const needed = Math.ceil(vh - Math.min(textTop - 10, sr.bottom - 44));
+        if (needed > bottomPx) bottomPx = needed;
+      }
+      if (nextBtn && nextBtn.classList.contains('is-finish') && !nextBtn.hidden) {
+        const nr = nextBtn.getBoundingClientRect();
+        const needed = Math.ceil(vh - nr.top + 10);
+        if (needed > bottomPx) bottomPx = needed;
+      } else if (nextBtn && !nextBtn.hidden) {
+        const nr = nextBtn.getBoundingClientRect();
+        const pureH = pureToggle.getBoundingClientRect().height || 44;
+        const maxBottom = Math.floor(vh - (nr.bottom + 12) - pureH);
+        if (maxBottom >= 10 && bottomPx > maxBottom) {
+          bottomPx = maxBottom;
+        }
+      }
     }
     pureToggle.style.setProperty('--ag-pure-bottom', `calc(${bottomPx}px + env(safe-area-inset-bottom, 0px))`);
   }
@@ -763,6 +794,22 @@ function layoutInnerArtwork() {
   const h = w / ratio;
   artFrame.style.setProperty('--ag-frame-w', `${w.toFixed(2)}px`);
   artFrame.style.setProperty('--ag-frame-h', `${h.toFixed(2)}px`);
+
+  // Soft-blurred ambient edge fill behind the sharp uncropped picture (eliminates stark black side pillars on 19.5:9 phones)
+  const src = art.currentSrc || art.getAttribute('src') || '';
+  if (src) {
+    let amb = frameDoc.getElementById('ag-ambient-bg');
+    if (!amb) {
+      amb = frameDoc.createElement('img');
+      amb.id = 'ag-ambient-bg';
+      amb.alt = '';
+      amb.setAttribute('aria-hidden', 'true');
+      artFrame.parentNode?.insertBefore(amb, artFrame);
+    }
+    if (amb.getAttribute('src') !== src) {
+      amb.setAttribute('src', src);
+    }
+  }
   requestAnimationFrame(avoidOverlayLabelCollisions);
 }
 

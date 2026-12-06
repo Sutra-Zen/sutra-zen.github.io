@@ -21,8 +21,30 @@
 
 ## 改版紀錄（由新到舊）
 
-### v1.6（2026-12-06）— 五蓋眾與波旬全劇本舞台動畫（湖畔野餐吃草莓蛋糕、棉花糖雲／烏雲、惛沉打盹、掉悔焦慮踱步、竹林催眠驚醒、波旬現身震驚）
-- **分支／PR**：`feat/game-antigravity-v16-five-hindrances-story-animations`（基於 `main` `d9b675c6fbe5289357ac3b9e4ae4fa1b69568621`，待審閱後合併發布）
+### v1.7（2026-12-06）— 手機直／橫式書架地圖重設、手機橫式繪本防重疊＋柔和氛圍延展、以及實機測試 4 處地圖細節修補
+- **分支／PR**：`fix/game-antigravity-v17-mobile-map-reader-terrain`（基於 `main` `5f5166115c82eed3aa372f23a257f991b7544871`，待審閱後合併發布）
+- **變更內容**：
+  1. **手機書架地圖直式／橫式專屬介面**（`game_antigravity/world.js`、`styles.css`）：
+     - **手機直式（`<= 760px`）**：改採寬敞分區直式羊皮紙卡片（`.ag-mobile-map`），依「慧・道・信・念・勤・定・北」分群呈現 14 本編號按鈕（`44px` 大觸控區、免左右滑動），並於頂端保留一鍵切換「📜 改看古卷心智圖（可左右滑動）」；同時精簡表頭與底欄，將書架可視高度放大至螢幕約 64%。
+     - **手機橫式（`orientation: landscape` 且 `max-height: 520px`）**：收窄頂距至 `6px`、將表頭與底欄壓縮為單行精簡條，並微調古卷軸欄寬讓《五陰》《六處》兩顆膠囊完整不擁擠；iPad／桌機（`>= 761px`）維持原單屏古卷心智圖不變。
+  2. **手機橫式繪本閱讀器全面整理＋無裁切柔和氛圍延展**（`game_antigravity/reader.css`、`reader.js`）：
+     - 針對短高橫式手機（如 iPhone `852×393`／`932×430`）移除無意義的 48px 頂距改為 `8px`、縮小頂端／底端字幕字級與內距，並將「純賞圖」固定收於右下角且於經文區預留右側空間（並在 `syncOuterBandClearance()` 加入與右箭頭 `>` 之防撞上限），徹底消除「純賞圖」與 `>` 重疊。
+     - 於 `#art-frame` 正後方加入同頁原圖柔和霧化背景（`#ag-ambient-bg`，`blur(26px) brightness(0.42)`），在 19.5:9 超寬手機橫式與 4:3 繪本頁上自然柔和延展畫面至左右滿屏，同時 **100% 維持完整未裁切、不變形的清晰原圖**（完全不切掉《四聖諦》p.20「正定～正見」等邊緣文字，零額外圖片流量）。
+  3. **實機回報 4 處地圖修補**（`game_antigravity/assets/wisdom-aggregates-curve-patch.webp`、`world.js`、`terrain-patch.js`）：
+     - **智慧王都・苦諦五陰湖西南彎道奇怪斑點**：查明為 `scenery-coast-join-bamboo-wisdom-north` 斜切邊裁到下層粉紅花叢所留殘塊與斜縫，以 4.9 KB 羽化黃土補丁（`wisdom-aggregates-curve-patch.webp`）無縫抹除。
+     - **精進平原・四正勤花田右下方屋頂**：查明 `scenery-effort-bamboo` 重繪茶樓屋脊實際延伸至 `y = 2802`，將 `effort-teahouse-north-roof` 禁走區上緣同步擴張至 `y = 2796`，小貓不再走上灰瓦屋頂且北側黃土路維持暢通。
+     - **精進平原・十善業道街木橋兩側木柵欄與燈柱**：新增 `effort-bridge-west-railing` 與 `effort-bridge-east-railing` 禁走多邊形，保留寬闊中央木板橋面，小貓不再蓋過木柵欄與燈柱。
+     - **淨信峽灣・四不壞淨港東南黃土路旁小樹冠**：新增 `fjord-port-south-pine` 禁走多邊形，讓小貓沿北／西側黃土路自然繞行，不再踩過樹冠。
+- **驗證紀錄**：
+  - `node --check game_antigravity/*.js`、`jq empty game_antigravity/manifest.webmanifest`、`python3 -B scripts/build-seo.py --check` 與 `googlee0c995331ec518ae.html` SHA-256 全數通過。
+  - Node 碰撞與通行 16 項斷言全部通過（茶樓屋脊、木橋東西柵欄／燈柱、峽灣松樹冠皆阻擋；鄰近黃土路與橋心 100% 可走）。
+  - Playwright Chromium 實測手機直式（`390×844`）與橫式（`852×393`）書架地圖、iPad 橫式（`1194×834`）古卷回歸、以及手機橫式《四聖諦》p.20 閱讀器（`pureNextGap: +131px`、`scriptureRightOverlapPure: 0`、`ambientPresent: true`、0 console／page 錯誤），全部截圖皆已目視確認。
+- **未驗證項目**：實體 iPhone／iPad Safari 與主畫面 PWA 實機觸控與動態島安全區目視。
+
+---
+
+### v1.6（2026-12-06）— 五蓋眾與波旬全劇本舞台動畫（湖畔野餐吃草莓蛋糕、棉花糖雲／烏雲、惛沉打盹、掉悔焦慮踱步、竹林催眠驚醒、波旬現身震驚）＋iPadOS 頂端霧化帶留白修正
+- **分支／PR／上線證明**：`feat/game-antigravity-v16-five-hindrances-story-animations` → [PR #170](https://github.com/Sutra-Zen/sutra-zen.github.io/pull/170)（merge SHA `5f5166115c82eed3aa372f23a257f991b7544871`，Pages run [`47619130143`](https://github.com/Sutra-Zen/sutra-zen.github.io/actions/runs/47619130143) 已上線驗證 HTTP 200）
 - **變更內容**：
   1. **新增獨立舞台動畫模組與樣式**（`game_antigravity/story-stage.js`、`story-stage.css`，並掛載於 `index.html` 與 `story-overlay.js`）：
      - 完全屬於視覺展演層，不改動原 `play/story/handoff.js`、78 段劇本、存檔結構、閱讀資格或可行走地圖，並保留第 1 章「五蓋眾・疑」既有的 `doubt-stage.js` 互動舞台（兩者互斥不重疊）。
