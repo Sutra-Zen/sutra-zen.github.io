@@ -6,7 +6,7 @@ import { store } from '../play/collection/store.js?v=joy-walk-game-1';
 import { TRAIN_SCENE_IDS } from '../play/opening/data.js?v=joy-walk-game-1';
 import { storyStore } from '../play/story/store.js?v=joy-walk-game-1';
 import { exportJourneyBackup, restoreJourneyBackup, resetJourney } from '../play/journey-save.js?v=joy-walk-game-1';
-import { initializeGameMusic } from '../play/audio/music.js?v=painted-world-game-1';
+import { initializeGameMusic } from '../play/audio/music.js?v=seamless-music-2';
 import { createWorldController } from './world.js';
 import { createStoryOverlay } from './story-overlay.js';
 import { createCutsceneController } from './cutscenes.js';

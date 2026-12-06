@@ -12,7 +12,7 @@ import { MODULE_UI as U } from '../play/city/modules/text.js?v=joy-walk-game-1';
 import { initializeModularCity } from '../play/city/modules/scene.js?v=joy-walk-game-1';
 import { initializeCityThoughts } from '../play/city/thoughts.js?v=joy-walk-game-1';
 import { T } from '../play/city/text.js?v=peninsula-journey-1';
-import { initializeGameMusic } from '../play/audio/music.js?v=painted-world-game-1';
+import { initializeGameMusic } from '../play/audio/music.js?v=seamless-music-2';
 
 const main = document.querySelector('#city-main');
 const dialog = document.querySelector('#city-dialog');
