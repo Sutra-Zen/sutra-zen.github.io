@@ -110,7 +110,13 @@
     <section id="wisdom-loading" class="ag-loading" role="status" hidden>
       <div class="ag-loading__card">
         <h2>正在展開繪本世界……</h2>
-        <p>正在準備地圖與小貓……</p>
+        <div class="ag-progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="5" aria-label="繪本世界載入進度">
+          <div id="ag-loading-fill" class="ag-progress-fill" style="width: 5%"></div>
+        </div>
+        <div class="ag-loading__meta">
+          <p id="ag-loading-copy">正在準備地圖與小貓……</p>
+          <span id="ag-loading-pct" class="ag-loading__pct">5%</span>
+        </div>
       </div>
     </section>
   </main>
@@ -134,10 +140,15 @@
         </div>
       </div>
 
-      <p id="ag-preload-pill" class="ag-preload-pill" data-state="loading" role="status">
-        <span class="ag-preload-pill__dot" aria-hidden="true"></span>
-        <span id="ag-preload-label">正在背景預載繪本世界……</span>
-      </p>
+      <div id="ag-preload-pill" class="ag-preload-pill" data-state="loading" role="status">
+        <div class="ag-preload-pill__row">
+          <span class="ag-preload-pill__dot" aria-hidden="true"></span>
+          <span id="ag-preload-label">正在背景預載繪本世界（5%）……</span>
+        </div>
+        <div class="ag-progress-track ag-progress-track--slim" aria-hidden="true">
+          <div id="ag-preload-fill" class="ag-progress-fill" style="width: 5%"></div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -147,7 +158,11 @@
       <header class="ag-overview__header">
         <div>
           <h2 id="ag-overview-title">書架地圖・三十七道品古卷</h2>
-          <p id="ag-overview-hint" class="ag-overview__hint">依「信・念・勤・定・慧」對照地理與 14 本繪本；點選書點即可直接閱讀或讓小貓沿路前往。</p>
+          <p id="ag-overview-hint" class="ag-overview__hint">依「信・念・勤・定・慧」整合 14 本繪本與地理路線；點選任一節點即可直接閱讀或沿路前往。</p>
+          <div class="ag-overview__meta-bar">
+            <span id="ag-timeline-summary" class="ag-overview__summary">主線進度：已點亮 0 / 14 本</span>
+            <span class="ag-timeline__legend">✓ 已點亮　★ 目前主線　🔒 未開放</span>
+          </div>
         </div>
         <div class="ag-overview__header-actions">
           <div class="ag-map-tabs" role="tablist" aria-label="地圖檢視切換">
@@ -159,7 +174,7 @@
         </div>
       </header>
 
-      <!-- Default View: Ancient Scroll 37 Factors Mind-Map + Integrated Bookshelf -->
+      <!-- Default View: Ancient Scroll 37 Factors Mind-Map + Integrated 14-Book Bookshelf -->
       <div id="ag-dharma-map" class="ag-scroll-map" role="tabpanel" aria-labelledby="ag-tab-dharma"></div>
 
       <!-- Optional Secondary View: Live Stitched Panoramic Overview -->
@@ -180,14 +195,6 @@
           <button type="button" id="map-review" class="ag-chip-btn ag-chip-btn--read" hidden>📖 直接閱讀</button>
           <button type="button" id="map-go" class="ag-gold-btn ag-gold-btn--compact">🧭 沿路前往此站</button>
         </div>
-      </section>
-
-      <section class="ag-timeline" aria-label="14 本繪本主線進度軸">
-        <div class="ag-timeline__head">
-          <span id="ag-timeline-summary">主線進度：已完成 0 / 14 本</span>
-          <span class="ag-timeline__legend">✓ 已點亮　★ 目前主線　🔒 未開放</span>
-        </div>
-        <div id="ag-timeline-list" class="ag-timeline__list"></div>
       </section>
     </div>
   </dialog>

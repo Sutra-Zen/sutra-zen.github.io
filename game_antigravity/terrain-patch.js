@@ -51,6 +51,23 @@ const BLOCKED_POLYGONS = [
     [11248, 2862], [11315, 2832], [11378, 2838], [11420, 2870],
     [11422, 2935], [11395, 2978], [11328, 2982], [11270, 2962], [11242, 2918],
   ]),
+  // Wisdom: pink flowerbed south of 道諦八正道驛站 (keep kitten on dirt road above flowers)
+  buildPoly('wisdom-station-south-flowerbed', 'wisdom', [
+    [10815, 3095], [11160, 3095], [11220, 3128], [11220, 3260], [10815, 3260],
+  ]),
+  // Effort: two-story teahouse roof ridge north rim (keep kitten cleanly on wide yellow dirt road)
+  buildPoly('effort-teahouse-north-roof', 'effort', [
+    [6142, 2948], [6168, 2882], [6252, 2848], [6355, 2848],
+    [6470, 2862], [6470, 2975], [6142, 2975],
+  ]),
+  // Peninsula: southern pine tree canopy east of 正念橋
+  buildPoly('peninsula-mindfulness-south-pine', 'peninsula', [
+    [3760, 4588], [4180, 4588], [4180, 4695], [3760, 4695],
+  ]),
+  // Peninsula: southern tall golden grass tuft east of 正命
+  buildPoly('peninsula-ethics-south-grass', 'peninsula', [
+    [6000, 4590], [6480, 4590], [6480, 4680], [6000, 4680],
+  ]),
   ...ETHICS_FLOWERBEDS,
 ];
 
