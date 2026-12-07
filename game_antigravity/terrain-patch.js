@@ -283,6 +283,31 @@ export function createAntigravityTerrain(base) {
     return baseNear;
   }
 
+  // Eightfold Path Peninsula Dharma Chariot speed (matches CONTINUOUS_SEA_SPEED = 16.8, 2x walk speed)
+  const CHARIOT_SPEED = 16.8;
+  const chariotCache = new Map();
+
+  function isChariot(point) {
+    if (!point || !Number.isFinite(point.x) || !Number.isFinite(point.z)) return false;
+    if (base.isSailing(point)) return false;
+    const k = spatialKey(point.x, point.z, 2);
+    if (chariotCache.has(k)) return chariotCache.get(k);
+    const px = atlasPoint(point.x, point.z);
+    // Triggers on the entire Eightfold Path Peninsula plus all 3 peninsula approaches:
+    // 1. Entire peninsula & lower approaches (y >= 3550)
+    // 2. East approach south of 道諦八正道驛站 (x >= 10300, y >= 3220)
+    // 3. Center approach south of 十善業道 bridge (x in [5600, 6250], y >= 3320)
+    // 4. West causeway departing 三十七道品海陸港 (x <= 355, y >= 2180)
+    const active =
+      px.y >= 3550 ||
+      (px.x >= 10300 && px.y >= 3220) ||
+      (px.x >= 5600 && px.x <= 6250 && px.y >= 3320) ||
+      (px.x <= 355 && px.y >= 2180);
+    if (chariotCache.size > 24000) chariotCache.clear();
+    chariotCache.set(k, active);
+    return active;
+  }
+
   // Pure deterministic spatial memoization for speedAt & heightAt (cuts multi-region pathfinding from ~12s to <50ms)
   const speedCache = new Map();
   const heightCache = new Map();
@@ -293,7 +318,7 @@ export function createAntigravityTerrain(base) {
     if (!point || !Number.isFinite(point.x) || !Number.isFinite(point.z)) return base.speedAt(point);
     const k = spatialKey(point.x, point.z, 2);
     if (speedCache.has(k)) return speedCache.get(k);
-    const v = base.speedAt(point);
+    const v = isChariot(point) ? CHARIOT_SPEED : base.speedAt(point);
     if (speedCache.size > 24000) speedCache.clear();
     speedCache.set(k, v);
     return v;
@@ -313,7 +338,9 @@ export function createAntigravityTerrain(base) {
     isWalkable,
     solveMotion,
     nearestWalkable,
+    isChariot,
     speedAt,
     heightAt,
   });
 }
+

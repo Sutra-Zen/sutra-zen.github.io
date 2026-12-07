@@ -3,7 +3,7 @@
 // foot tracking stay 100% identical while rendering the Storybook 3D v2
 // Kitten & Painted Wooden Boat models.
 import { createPaintedTraveller } from '../game25D/painted-traveller.js?v=title-north-books-1';
-import { createStorybookKittenV2, createStorybookBoatV2 } from './storybook-models.js';
+import { createStorybookKittenV2, createStorybookBoatV2, createStorybookChariotV2 } from './storybook-models.js';
 
 export function createStorybookTraveller(THREE, options, { terrain } = {}) {
   if (!terrain) throw new TypeError('Storybook traveller requires terrain');
@@ -11,11 +11,15 @@ export function createStorybookTraveller(THREE, options, { terrain } = {}) {
   const media = doc.defaultView?.matchMedia?.('(prefers-reduced-motion: reduce)');
   let reduced = Boolean(media?.matches);
   let sailing = terrain.isSailing(options.initialPosition);
+  let charioting = !sailing && Boolean(terrain.isChariot?.(options.initialPosition));
   let last = { ...options.initialPosition };
   let storybookKitten = null;
+  let storybookChariot = null;
   let storybookBoat = null;
   let lastMode = null;
   let disposed = false;
+
+  const transportMode = () => (sailing ? 'boat' : charioting ? 'chariot' : 'walk');
 
   const onMotion = e => {
     reduced = e.matches;
@@ -27,32 +31,47 @@ export function createStorybookTraveller(THREE, options, { terrain } = {}) {
     createAttachment: ({ scene, kitten, receiver }) => {
       if (kitten) kitten.visible = false;
       storybookKitten = createStorybookKittenV2(THREE, { seated: false });
+      storybookChariot = createStorybookChariotV2(THREE);
       storybookBoat = createStorybookBoatV2(THREE);
 
       scene.add(storybookKitten.root);
+      scene.add(storybookChariot.root);
       scene.add(storybookBoat.root);
 
       return {
         update: state => {
-          const changedMode = lastMode !== sailing;
-          lastMode = sailing;
+          const mode = transportMode();
+          const changedMode = lastMode !== mode;
+          lastMode = mode;
 
           if (kitten) kitten.visible = false;
-          storybookKitten.root.visible = !sailing;
-          storybookBoat.root.visible = sailing;
+          storybookKitten.root.visible = mode === 'walk';
+          storybookChariot.root.visible = mode === 'chariot';
+          storybookBoat.root.visible = mode === 'boat';
 
           if (sailing) receiver.visible = false;
-          options.host.dataset.transport = sailing ? 'boat' : 'walk';
+          options.host.dataset.transport = mode;
 
           const paused = doc.hidden || Boolean(doc.querySelector('dialog[open]')) || state.dt <= 0;
           let changed = changedMode;
 
-          if (sailing) {
+          if (mode === 'boat') {
             changed =
               storybookBoat.update({
                 position: state.position,
                 yaw: state.yaw,
                 moving: !state.teleport && state.actualDistance > 1e-8,
+                dt: state.dt,
+                reducedMotion: reduced,
+                paused,
+              }) || changed;
+          } else if (mode === 'chariot') {
+            changed =
+              storybookChariot.update({
+                position: state.position,
+                yaw: state.yaw,
+                moving: state.moving && !state.teleport && state.actualDistance > 1e-8,
+                distance: state.actualDistance,
                 dt: state.dt,
                 reducedMotion: reduced,
                 paused,
@@ -75,7 +94,7 @@ export function createStorybookTraveller(THREE, options, { terrain } = {}) {
         inspect: () => ({
           kind: 'Storybook 3D v2 traveller',
           modelStyle: 'storybook',
-          transport: sailing ? 'boat' : 'walk',
+          transport: transportMode(),
         }),
         dispose: () => media?.removeEventListener?.('change', onMotion),
       };
@@ -86,6 +105,7 @@ export function createStorybookTraveller(THREE, options, { terrain } = {}) {
     if (disposed) return false;
     const point = state.position || last;
     sailing = terrain.isSailing(point);
+    charioting = !sailing && Boolean(terrain.isChariot?.(point));
     const changed = base.update({
       ...state,
       position: point,
@@ -100,8 +120,9 @@ export function createStorybookTraveller(THREE, options, { terrain } = {}) {
     return {
       ...state,
       modelStyle: 'storybook',
-      transport: sailing ? 'boat' : 'walk',
+      transport: transportMode(),
       sailing,
+      charioting,
       yaw: state.yaw,
     };
   }

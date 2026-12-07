@@ -130,7 +130,7 @@ thoughts = initializeCityThoughts({
 scene = initializeModularCity({
   host: document.querySelector('#city-scene-host'),
   getState: layout,
-  getInsets: () => ({ top: 64, left: 8, right: 8, bottom: 12 }),
+  getInsets: () => ({ top: 0, left: 0, right: 0, bottom: 0 }),
   onThought: id => {
     if (dialog.open) dialog.close();
     thoughts.show(id);
