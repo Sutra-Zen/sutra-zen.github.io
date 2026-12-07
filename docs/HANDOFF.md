@@ -1,8 +1,12 @@
-# `game_antigravity/` 改版 v2.2.1（2026-12-07）
+# `game_antigravity/` 改版 v2.2.2（2026-12-07）
 
 > 專屬完整交接與歷次改版紀錄已集中於 [GAME_ANTIGRAVITY_HANDOFF.md](GAME_ANTIGRAVITY_HANDOFF.md)；後續所有 `game_antigravity/` 改版皆記載於該檔。
 
-- **v2.2.1（分支 `fix/statusbar-and-fjord-pathfinding`）**：
+- **v2.2.2（分支 `fix/reader-caption-width-and-path-overlays`）**：
+  1. **繪本上方字幕與下方經文帶左右邊距收緊（手機橫式恢復兩行排版）**：修正 `game_antigravity/reader.js` 之 `syncOuterBandClearance()`；先前在 `vw >= 720` 且剩餘 `>= 360px` 時強制以較寬的右上目錄鈕對稱撐大左側留白（並各加 `16px`），導致「← 回到地圖」右側出現過寬空隙，把原本可放兩行的旁白擠成三行（末尾孤字如「上。」「路。」）並讓英文壓縮至 4–5 行；現於短橫式手機或不對稱寬度下改採各側實測緊湊避讓（`+8px`／`+12px`，僅寬螢幕剩餘 `>= 760px` 時才對稱置中），實測含動態島 `59px` 左右安全區下《四聖諦》p.13 與 p.20 皆穩定維持 2 行、英文寬度增加 `+150px`。
+  2. **修復《四聖諦》道諦頁「道諦」主標題遮到右側八正道並全面檢視四語疊字**：調整 `four-truths/book/book.css` 與 `four-truths/book/i18n.js`，將 `[data-scene="path"]` 的「道諦／道谛／どうたい道諦／Truth of the Path」移至大象醫生與蓮花階梯間的開闊暖霧區（`left: 50.5%, top: 31%`，中文 `6.8cqw`／日文 `6.0cqw`／英文 `3.45cqw`），微調八正道蓮花標籤位置與日文對齊（`translate(-45%, -50%)`），並將 `chains.jpg` 下方「行／Choices」「識／Consciousness」略為上移避開下方經文帶、微調 `burden.jpg` 英文「Perception／Consciousness」間距。
+  - **已驗證**：`node --check`（`game_antigravity/reader.js`、`four-truths/book/i18n.js`）、`python3 -B scripts/build-seo.py --check`、`googlee0c995331ec518ae.html` SHA-256 逐位元組不變；Chromium Playwright 檢查繁中／簡中／英／日四語於 iPhone 橫式（`852×393`，含模擬 `59px` 動態島安全區）與 iPad 橫式（`1180×820`）之全 24 頁插畫，確認道諦頁四語均零重疊、集諦「行／識」不被經文遮擋、且 p.13／p.20 皆回歸 2 行。待實體確認：實體 iPhone／iPad Safari 視覺與觸控表現。
+- **v2.2.1（PR #177，merge `976a3b05`，Pages run `47835712982` 已上線驗證 HTTP 200）**：
   1. **移除頂端黑色狀態列防護條（修正 iPhone 橫式 PWA 上方黑條遮住按鈕）**：完全移除 v2.1 加入之 `.ag-pwa-statusbar-guard` HTML 與 CSS（`game_antigravity/index.html`、`city.html`、`styles.css`），同時保留 `html.ag-standalone` 底部 `100lvh` 滿版修正；解決實體 iPhone 橫式獨立 PWA 頂部出現 `24px` 實黑條切斷左上／右上 HUD 按鈕的問題。
   2. **修復淨信峽灣與主大陸跨區尋路斷路（「位在這個地方無法計算到下一個點」）**：
      - 查明 `game_antigravity/terrain-patch.js` 內 3 組禁走多邊形誤壓 canonical 道路網：`effort-teahouse-north-roof` 切斷 `effort:plains-main-road` 與 `effort:clear-south-main`（導致西半部淨信峽灣／精進平原西側與東半部智慧王都完全失聯）、`wisdom-station-south-flowerbed` 切斷 `wisdom:station-south-apron`／`station-peninsula-link`／`clear-station-front`、`wisdom-station-east-flowerbed` 切斷 `wisdom:east-coast-link`；已精準收縮三組多邊形與道路保持安全間距，同時保留屋脊與花叢禁踏效果（全地圖 canonical 路線被 `terrain-patch.js` 阻擋數由 21 處歸 `0`）。

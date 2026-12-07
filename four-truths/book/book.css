@@ -35,7 +35,8 @@ button, select { font: inherit; }
 [data-scene="rain"], [data-scene="burden"] { --label-top: 56%; --label-left: 26%; }
 [data-scene="chase"], [data-scene="chains"] { --label-top: 25%; --label-left: 52%; }
 [data-scene="peace"] { --label-top: 49%; --label-left: 28%; }
-[data-scene="path"] { --label-top: 24%; --label-left: 56%; }
+[data-scene="path"] { --label-top: 31%; --label-left: 50.5%; }
+[data-scene="path"] #art-label { font-size: 6.8cqw; }
 #art-frame[data-scene="related"] #art { aspect-ratio: auto; }
 .verse-highlight { color: #ff9b9b; font-weight: 650; }
 #art { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: contain; background: #161616; border-radius: 7px 7px 0 0; }
@@ -395,11 +396,17 @@ html[lang="en"] .scene-art-label--step {
   box-shadow: 0 1px 6px rgba(10, 14, 20, 0.32);
 }
 html[lang="en"] [data-scene="path"] {
-  --label-top: 28%;
-  --label-left: 51%;
+  --label-top: 30%;
+  --label-left: 50.5%;
+}
+html[lang="en"] [data-scene="path"] #art-label {
+  font-size: 3.45cqw;
+}
+html[lang="ja"] [data-scene="path"] #art-label {
+  font-size: 6.0cqw;
 }
 html[lang="ja"] .scene-art-label--step {
-  transform: translate(-55%, -50%);
+  transform: translate(-45%, -50%);
 }
 
 /* English Heart Sutra renders as horizontal prose instead of vertical CJK columns */

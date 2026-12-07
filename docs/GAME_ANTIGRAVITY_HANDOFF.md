@@ -21,8 +21,15 @@
 
 ## 改版紀錄（由新到舊）
 
-### v2.2.1（2026-12-07）— 移除頂部黑條防護元素＋修復淨信峽灣至主大陸跨區尋路斷路
-- **分支**：`fix/statusbar-and-fjord-pathfinding`（基於 `main` `6bf11f3`）
+### v2.2.2（2026-12-07）— 繪本上方字幕恢復兩行緊湊左右留白＋四聖諦道諦／集諦／苦諦四語疊字零重疊修正
+- **分支**：`fix/reader-caption-width-and-path-overlays`（基於 `main` `976a3b0`）
+- **變更內容**：
+  1. **收緊閱讀器上方字幕與下方經文帶水平留白（`game_antigravity/reader.js`）**：修正 `syncOuterBandClearance()`，短橫式手機或不對稱按鈕寬度不再以較寬右側目錄鈕強迫左側對稱留白，改採各側緊湊避讓（`+8px`／`+12px`，僅寬螢幕剩餘 `>= 760px` 才對稱置中）；iPhone 橫式（含模擬 `59px` 動態島安全區）《四聖諦》p.13 與 p.20 均由 3 行恢復為 2 行，英文寬度增加 `+150px`。
+  2. **修正道諦主標題遮到八正道並精修四語疊字（`four-truths/book/book.css`、`four-truths/book/i18n.js`）**：將 `[data-scene="path"]` 之「道諦／道谛／どうたい道諦／Truth of the Path」移至大象醫生與蓮花階梯間開闊區（`left: 50.5%, top: 31%`，中文 `6.8cqw`／日文 `6.0cqw`／英文 `3.45cqw`），調整八正道蓮花標籤與日文對齊（`translate(-45%, -50%)`）徹底消除與「正定／正念／正方便／正精進」的重疊；同步將 `chains.jpg` 下方「行／Choices」「識／Consciousness」上移避開底部經文帶，並微調 `burden.jpg` 英文「Perception／Consciousness」間距。
+- **驗證紀錄**：`node --check`、`scripts/build-seo.py --check`、`googlee0c995331ec518ae.html` SHA-256 通過；Chromium Playwright 遍歷四語（`zh-Hant`／`zh-Hans`／`en`／`ja`）於 iPhone 橫式（`852×393`，含模擬 `59px` 動態島安全區）與 iPad 橫式（`1180×820`）全 24 頁插畫，確認道諦頁四語零重疊且 p.13／p.20 回歸 2 行。實體 iPhone／iPad 實機確認待上線後檢視。
+
+### v2.2.1（2026-12-07，PR #177，merge `976a3b05`，Pages run `47835712982` 已上線驗證 HTTP 200）— 移除頂部黑條防護元素＋修復淨信峽灣至主大陸跨區尋路斷路
+- **分支**：`fix/statusbar-and-fjord-pathfinding`（已合併至 `main`）
 - **變更內容**：
   1. **移除頂部實黑防護條（`game_antigravity/index.html`、`city.html`、`styles.css`）**：移除 v2.1 加入之 `.ag-pwa-statusbar-guard` 元素與 CSS（其在 iPhone 橫式獨立 PWA `safe-area-inset-top: 0` 時繪製 `24px` 實黑條直接切斷頂部 HUD 按鈕），同時完整保留 `html.ag-standalone` 底部 `100lvh` 滿版修正。
   2. **修復跨區道路被禁走多邊形切斷（`game_antigravity/terrain-patch.js`）**：修正 `effort-teahouse-north-roof`（切斷 `effort:plains-main-road` 與 `effort:clear-south-main` 東西幹線）、`wisdom-station-south-flowerbed`（切斷驛站南緣與半島入口連線）、`wisdom-station-east-flowerbed`（切斷 `wisdom:east-coast-link`），確認全地圖 canonical 路線被 `terrain-patch.js` 阻擋數為 `0`；同時將 `isChariot()` 改為優先讀取空間快取，並拆分 `moveSpeedAt()`（維持八正道半島法輪車 `16.8` 雙倍速）與 `speedAt()`（維持 A* 規範道路權重）。

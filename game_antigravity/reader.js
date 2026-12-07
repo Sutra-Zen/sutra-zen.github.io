@@ -801,16 +801,20 @@ const INJECTED_CSS = `
 
 function syncOuterBandClearance() {
   const vw = window.innerWidth;
-  // 1. Reserve exact symmetric horizontal padding on wide screens so top caption NEVER touches corner buttons
+  const vh = window.innerHeight;
+  const isShortLandscape = vw > vh && vh <= 520;
+  // 1. Reserve tight per-side horizontal padding so top caption NEVER touches corner buttons
+  //    without wasting space on the shorter left side (keeps CJK captions cleanly in 2 lines on phones).
   if (captionBand) {
     if (vw >= 720) {
-      const leftW = backLink && !backLink.hidden ? backLink.getBoundingClientRect().right : 120;
-      const rightW = tocBtn && !tocBtn.hidden ? vw - tocBtn.getBoundingClientRect().left : 150;
-      const padL = Math.ceil(leftW + 16);
-      const padR = Math.ceil(rightW + 16);
-      // Use max on both sides when viewport is roomy so centered caption looks balanced, otherwise tight per-side clearance
+      const leftW = backLink && !backLink.hidden ? backLink.getBoundingClientRect().right : 110;
+      const rightW = tocBtn && !tocBtn.hidden ? vw - tocBtn.getBoundingClientRect().left : 140;
+      const gap = isShortLandscape ? 8 : 12;
+      const padL = Math.ceil(leftW + gap);
+      const padR = Math.ceil(rightW + gap);
       const sym = Math.max(padL, padR);
-      if (vw - sym * 2 >= 360) {
+      // Only symmetrize on roomy iPad/desktop viewports where >=760px remains for the caption
+      if (!isShortLandscape && vw - sym * 2 >= 760) {
         captionBand.style.setProperty('--ag-cap-pad-l', `${sym}px`);
         captionBand.style.setProperty('--ag-cap-pad-r', `${sym}px`);
       } else {
@@ -825,8 +829,6 @@ function syncOuterBandClearance() {
 
   // 2. Keep 「自動播放」(bottom-left) and 「純賞圖」(bottom-right) tucked in the bottom corners
   // so they cover as little artwork as possible; only lift 「純賞圖」 above 「完成這本 ✓」 on the final page.
-  const vh = window.innerHeight;
-  const isShortLandscape = vw > vh && vh <= 520;
   const baseBottomPx = isShortLandscape ? 8 : 12;
   if (autoToggle) {
     autoToggle.style.setProperty('--ag-auto-bottom', `calc(${baseBottomPx}px + env(safe-area-inset-bottom, 0px))`);
@@ -845,12 +847,13 @@ function syncOuterBandClearance() {
   if (scriptureBand) {
     const pureActive = document.body.dataset.pure === 'true';
     if (!pureActive) {
+      const sGap = isShortLandscape ? 8 : 12;
       const rightReserve =
-        pureToggle && !pureToggle.hidden ? Math.max(96, Math.ceil(vw - pureToggle.getBoundingClientRect().left + 12)) : 16;
+        pureToggle && !pureToggle.hidden ? Math.max(88, Math.ceil(vw - pureToggle.getBoundingClientRect().left + sGap)) : 16;
       const leftReserve =
-        autoToggle && !autoToggle.hidden ? Math.max(108, Math.ceil(autoToggle.getBoundingClientRect().right + 12)) : 16;
+        autoToggle && !autoToggle.hidden ? Math.max(100, Math.ceil(autoToggle.getBoundingClientRect().right + sGap)) : 16;
       const sym = Math.max(leftReserve, rightReserve);
-      if (vw >= 720 && vw - sym * 2 >= 360) {
+      if (!isShortLandscape && vw >= 720 && vw - sym * 2 >= 760) {
         scriptureBand.style.setProperty('--ag-scripture-pad-r', `${sym}px`);
         scriptureBand.style.setProperty('--ag-scripture-pad-l', `${sym}px`);
       } else {

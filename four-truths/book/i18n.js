@@ -70,19 +70,19 @@ window.FOUR_TRUTHS_I18N = (() => {
   };
 
   const BURDEN_CHAINS_LAYOUT = [
-    { id: 'volition',      left: 35.6, top: 44.8, rot: -22, size: { 'zh-Hant': 4.1, 'zh-Hans': 4.1, en: 1.85, ja: 3.4 } },
-    { id: 'form',          left: 44.8, top: 27.6, rot: -14, size: { 'zh-Hant': 4.1, 'zh-Hans': 4.1, en: 1.95, ja: 3.4 } },
-    { id: 'feeling',       left: 53.5, top: 28.4, rot: -2,  size: { 'zh-Hant': 4.1, 'zh-Hans': 4.1, en: 1.85, ja: 3.4 } },
-    { id: 'perception',    left: 61.8, top: 28.2, rot: 10,  size: { 'zh-Hant': 4.1, 'zh-Hans': 4.1, en: 1.72, ja: 3.4 } },
-    { id: 'consciousness', left: 72.4, top: 49.5, rot: 20,  size: { 'zh-Hant': 4.1, 'zh-Hans': 4.1, en: 1.65, ja: 3.4 } },
+    { id: 'volition',      left: 35.6, top: 44.8, rot: -22, size: { 'zh-Hant': 4.1, 'zh-Hans': 4.1, en: 1.8,  ja: 3.4 } },
+    { id: 'form',          left: 44.8, top: 27.6, rot: -14, size: { 'zh-Hant': 4.1, 'zh-Hans': 4.1, en: 1.9,  ja: 3.4 } },
+    { id: 'feeling',       left: 53.5, top: 28.4, rot: -2,  size: { 'zh-Hant': 4.1, 'zh-Hans': 4.1, en: 1.8,  ja: 3.4 } },
+    { id: 'perception',    left: 62.0, top: 30.8, rot: 10,  size: { 'zh-Hant': 4.1, 'zh-Hans': 4.1, en: 1.6,  ja: 3.4 } },
+    { id: 'consciousness', left: 73.2, top: 51.2, rot: 20,  size: { 'zh-Hant': 4.1, 'zh-Hans': 4.1, en: 1.58, ja: 3.4 } },
   ];
 
   const CHAINS_WHEEL_LAYOUT = [
-    { id: 'form',          left: 30.3, top: 19.8, rot: 0, size: { 'zh-Hant': 6.0, 'zh-Hans': 6.0, en: 2.75, ja: 4.9 } },
-    { id: 'feeling',       left: 16.0, top: 30.3, rot: 0, size: { 'zh-Hant': 6.0, 'zh-Hans': 6.0, en: 2.65, ja: 4.9 } },
-    { id: 'perception',    left: 13.7, top: 57.1, rot: 0, size: { 'zh-Hant': 6.0, 'zh-Hans': 6.0, en: 2.35, ja: 4.9 } },
-    { id: 'volition',      left: 15.9, top: 83.5, rot: 0, size: { 'zh-Hant': 6.0, 'zh-Hans': 6.0, en: 2.55, ja: 4.9 } },
-    { id: 'consciousness', left: 61.2, top: 85.2, rot: 0, size: { 'zh-Hant': 6.0, 'zh-Hans': 6.0, en: 2.2,  ja: 4.9 } },
+    { id: 'form',          left: 30.3, top: 21.0, rot: 0, size: { 'zh-Hant': 5.8, 'zh-Hans': 5.8, en: 2.65, ja: 4.8 } },
+    { id: 'feeling',       left: 16.0, top: 30.3, rot: 0, size: { 'zh-Hant': 5.8, 'zh-Hans': 5.8, en: 2.65, ja: 4.8 } },
+    { id: 'perception',    left: 13.7, top: 56.5, rot: 0, size: { 'zh-Hant': 5.8, 'zh-Hans': 5.8, en: 2.35, ja: 4.8 } },
+    { id: 'volition',      left: 16.5, top: 77.5, rot: 0, size: { 'zh-Hant': 5.8, 'zh-Hans': 5.8, en: 2.45, ja: 4.8 } },
+    { id: 'consciousness', left: 60.5, top: 78.2, rot: 0, size: { 'zh-Hant': 5.8, 'zh-Hans': 5.8, en: 2.15, ja: 4.8 } },
   ];
 
   const AGGREGATE_TEXT = {
@@ -105,15 +105,16 @@ window.FOUR_TRUTHS_I18N = (() => {
   };
 
   // For English, place the 8 longer phrases neatly to the right of the lotus blossoms so they never overlap the kitten or main label.
+  // For CJK/Japanese, keep all 8 lotus steps clearly to the right of 道諦 (centered at 50.5%).
   const PATH_STEPS_LAYOUT = [
-    { id: 'immersion',   left: 65.8, enLeft: 72.8, top: 19.8, size: { 'zh-Hant': 2.0,  'zh-Hans': 2.0,  en: 1.55, ja: 1.75 } },
-    { id: 'mindfulness', left: 66.2, enLeft: 73.8, top: 25.4, size: { 'zh-Hant': 2.1,  'zh-Hans': 2.1,  en: 1.58, ja: 1.8 } },
-    { id: 'effort',      left: 65.6, enLeft: 74.8, top: 31.2, size: { 'zh-Hant': 2.05, 'zh-Hans': 2.05, en: 1.64, ja: 1.85 } },
-    { id: 'livelihood',  left: 66.5, enLeft: 76.2, top: 39.2, size: { 'zh-Hant': 2.35, 'zh-Hans': 2.35, en: 1.68, ja: 2.05 } },
-    { id: 'action',      left: 68.7, enLeft: 78.2, top: 46.2, size: { 'zh-Hant': 2.45, 'zh-Hans': 2.45, en: 1.75, ja: 2.15 } },
-    { id: 'speech',      left: 70.3, enLeft: 79.8, top: 53.8, size: { 'zh-Hant': 2.55, 'zh-Hans': 2.55, en: 1.82, ja: 2.25 } },
-    { id: 'purpose',     left: 70.6, enLeft: 81.2, top: 63.2, size: { 'zh-Hant': 2.65, 'zh-Hans': 2.65, en: 1.88, ja: 2.3 } },
-    { id: 'view',        left: 71.5, enLeft: 82.0, top: 74.7, size: { 'zh-Hant': 2.75, 'zh-Hans': 2.75, en: 1.95, ja: 2.4 } },
+    { id: 'immersion',   left: 67.2, enLeft: 72.8, top: 20.5, size: { 'zh-Hant': 2.0,  'zh-Hans': 2.0,  en: 1.55, ja: 1.75 } },
+    { id: 'mindfulness', left: 67.6, enLeft: 73.8, top: 26.2, size: { 'zh-Hant': 2.1,  'zh-Hans': 2.1,  en: 1.58, ja: 1.8 } },
+    { id: 'effort',      left: 67.8, enLeft: 74.8, top: 32.0, size: { 'zh-Hant': 2.05, 'zh-Hans': 2.05, en: 1.64, ja: 1.82 } },
+    { id: 'livelihood',  left: 68.0, enLeft: 76.2, top: 39.6, size: { 'zh-Hant': 2.35, 'zh-Hans': 2.35, en: 1.68, ja: 2.05 } },
+    { id: 'action',      left: 69.2, enLeft: 78.2, top: 46.6, size: { 'zh-Hant': 2.45, 'zh-Hans': 2.45, en: 1.75, ja: 2.15 } },
+    { id: 'speech',      left: 70.6, enLeft: 79.8, top: 54.0, size: { 'zh-Hant': 2.55, 'zh-Hans': 2.55, en: 1.82, ja: 2.25 } },
+    { id: 'purpose',     left: 71.2, enLeft: 81.2, top: 63.2, size: { 'zh-Hant': 2.65, 'zh-Hans': 2.65, en: 1.88, ja: 2.3 } },
+    { id: 'view',        left: 71.8, enLeft: 82.0, top: 74.2, size: { 'zh-Hant': 2.75, 'zh-Hans': 2.75, en: 1.95, ja: 2.4 } },
   ];
 
   const PATH_STEP_TEXT = {
