@@ -49,40 +49,6 @@ html.ag-standalone #wisdom-stage {
   min-height: 100lvh !important;
 }
 
-/* iOS/iPadOS 26-27 standalone PWA: a fixed solid element >=6px tall at top:0 suppresses
-   the system progressive Liquid Glass blur that otherwise washes ~55px down into the map. */
-.ag-pwa-statusbar-guard {
-  display: none;
-}
-
-@media all and (display-mode: standalone) {
-  .ag-pwa-statusbar-guard {
-    display: block;
-    position: fixed;
-    top: 0;
-    left: 0;
-    right: 0;
-    width: 100%;
-    height: max(24px, env(safe-area-inset-top, 0px));
-    background: #0d161e;
-    z-index: 90;
-    pointer-events: none;
-  }
-}
-
-html.ag-standalone .ag-pwa-statusbar-guard {
-  display: block;
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  width: 100%;
-  height: max(24px, env(safe-area-inset-top, 0px));
-  background: #0d161e;
-  z-index: 90;
-  pointer-events: none;
-}
-
 .ag-app [hidden] {
   display: none !important;
 }
@@ -2650,7 +2616,7 @@ body.ag-story-open #ag-hud {
   }
 }
 
-/* iPad standalone & Safari top bar clearance below the 24px status-bar guard */
+/* iPad standalone & Safari top bar clearance */
 @media (min-width: 720px) and (min-height: 521px) {
   .ag-top-left,
   .ag-top-right {

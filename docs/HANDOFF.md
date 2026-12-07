@@ -1,8 +1,15 @@
-# `game_antigravity/` 改版 v2.2（2026-12-07）
+# `game_antigravity/` 改版 v2.2.1（2026-12-07）
 
 > 專屬完整交接與歷次改版紀錄已集中於 [GAME_ANTIGRAVITY_HANDOFF.md](GAME_ANTIGRAVITY_HANDOFF.md)；後續所有 `game_antigravity/` 改版皆記載於該檔。
 
-- **v2.2（分支 `feat/four-truths-wide-multilingual`）**：
+- **v2.2.1（分支 `fix/statusbar-and-fjord-pathfinding`）**：
+  1. **移除頂端黑色狀態列防護條（修正 iPhone 橫式 PWA 上方黑條遮住按鈕）**：完全移除 v2.1 加入之 `.ag-pwa-statusbar-guard` HTML 與 CSS（`game_antigravity/index.html`、`city.html`、`styles.css`），同時保留 `html.ag-standalone` 底部 `100lvh` 滿版修正；解決實體 iPhone 橫式獨立 PWA 頂部出現 `24px` 實黑條切斷左上／右上 HUD 按鈕的問題。
+  2. **修復淨信峽灣與主大陸跨區尋路斷路（「位在這個地方無法計算到下一個點」）**：
+     - 查明 `game_antigravity/terrain-patch.js` 內 3 組禁走多邊形誤壓 canonical 道路網：`effort-teahouse-north-roof` 切斷 `effort:plains-main-road` 與 `effort:clear-south-main`（導致西半部淨信峽灣／精進平原西側與東半部智慧王都完全失聯）、`wisdom-station-south-flowerbed` 切斷 `wisdom:station-south-apron`／`station-peninsula-link`／`clear-station-front`、`wisdom-station-east-flowerbed` 切斷 `wisdom:east-coast-link`；已精準收縮三組多邊形與道路保持安全間距，同時保留屋脊與花叢禁踏效果（全地圖 canonical 路線被 `terrain-patch.js` 阻擋數由 21 處歸 `0`）。
+     - 修正 `terrain-patch.js` 的 `isChariot()` 先讀空間快取再判 `base.isSailing()`，並將八正道半島法輪車 `16.8` 雙倍速獨立於 `moveSpeedAt()`（手動與自動移動於 `world.js` 維持 `16.8` 雙倍速），避免 A* 跨大陸規劃誤繞行半島死路。
+     - 強化 `game_antigravity/world.js` 的 `planPathWithRecovery()`：將失敗復原（近岸 `boat -> walk` 下船接續陸路規劃與鄰近開闊水域錨點）改採獨立復原預算（`1200ms`），不再因直尋逾 `180ms` 而直接放棄。
+  - **已驗證**：`node --check` 通過、`python3 -B scripts/build-seo.py --check` 通過、`googlee0c995331ec518ae.html` SHA-256 逐位元組不變；Node 驗證全地圖 `terrain-patch.js` 路線阻擋 `0`、半島法輪車 `moveSpeedAt=16.8`／主大陸 `8.4`、及 2/14 進度下從淨信峽灣 7 處水域／碼頭／貼邊卡點至「苦諦六處瀑布」`7/7` 全數成功；Chromium Playwright 驗證 iPhone 橫式（`852×393`）與 iPad 橫式（`1180×820`）`ag-standalone` 模式下 `index.html` 與 `city.html` 皆無 `.ag-pwa-statusbar-guard` 且頂端按鈕零遮擋。待實體確認：實體 iPhone／iPad Safari 獨立 PWA 實際頂部畫面與觸控尋路體感。
+- **v2.2（PR #176，merge `6bf11f30`，Pages run `47797002693` 已上線驗證 HTTP 200）**：
   1. **《四聖諦》全 8 幕 2.42:1 無縫左右擴圖＋無字潔淨底圖（方案一）**：保留 `four-truths/book/images/*.jpg` 原版 16:9 舊圖完全不動；於 `four-truths/book/images/wide/` 新增全 8 幕 `2.42:1`（`2612×1080` / `2614×1080`）無縫寬版圖，涵蓋 iPhone 19.5:9 與各款 20:9／21:9 行動裝置左右滿版；其中 4 幕原本有刻字的圖（`rain`、`burden`、`chains`、`path`）製成無字底圖，5 張中低解析度原圖同步進行溫和細節銳利化強化；中央 16:9 `#art-frame` 座標嚴格鎖定，確保平板橫式與手機直式維持原 16:9 構圖體感，且原有網頁疊字防遮擋規則零位移。
   2. **《四聖諦》四語（繁體中文／简体中文／English／日本語）完整版**：新增 `four-truths/book/i18n.js` 並更新 `four-truths/book/{index.html,book.css,book.js}`，4 幕無字底圖搭配中央 16:9 鎖定座標的 CSS 疊字（石頭採 `mix-blend-mode: multiply` 融入石紋、五盛陰火鏈採暖金火焰發光字、八正道蓮花階梯採清晰柔光標籤、日文支援 `<ruby>` 振假名）；英文經文逐字採用 SuttaCentral Bhikkhu Sujato（CC0）並連回原頁、日文經文逐字採用 SuttaCentral 関西パーリ語実習会（CC BY-NC-ND 3.0，完整署名）並於心經／後記附東大 SAT 大正藏入口；英文《心經》自動切換水平易讀排版；四語皆精確鎖定 29 頁分頁索引與書籤相容。
   3. **遊戲「設定」多國語切換與閱讀器外框四語同步**：於 `game_antigravity/prefs.js`、`index.html`、`styles.css`、`app.js` 新增「語言 / Language」四語選擇（`繁體中文 / 简体中文 / English / 日本語`），並於 `game_antigravity/reader.js` 傳遞 `?lang=` 同步本地化閱讀器外框按鈕與支援 `#wide-art` 全滿版顯示。

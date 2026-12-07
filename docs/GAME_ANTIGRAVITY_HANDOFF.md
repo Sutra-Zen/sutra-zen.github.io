@@ -21,6 +21,14 @@
 
 ## 改版紀錄（由新到舊）
 
+### v2.2.1（2026-12-07）— 移除頂部黑條防護元素＋修復淨信峽灣至主大陸跨區尋路斷路
+- **分支**：`fix/statusbar-and-fjord-pathfinding`（基於 `main` `6bf11f3`）
+- **變更內容**：
+  1. **移除頂部實黑防護條（`game_antigravity/index.html`、`city.html`、`styles.css`）**：移除 v2.1 加入之 `.ag-pwa-statusbar-guard` 元素與 CSS（其在 iPhone 橫式獨立 PWA `safe-area-inset-top: 0` 時繪製 `24px` 實黑條直接切斷頂部 HUD 按鈕），同時完整保留 `html.ag-standalone` 底部 `100lvh` 滿版修正。
+  2. **修復跨區道路被禁走多邊形切斷（`game_antigravity/terrain-patch.js`）**：修正 `effort-teahouse-north-roof`（切斷 `effort:plains-main-road` 與 `effort:clear-south-main` 東西幹線）、`wisdom-station-south-flowerbed`（切斷驛站南緣與半島入口連線）、`wisdom-station-east-flowerbed`（切斷 `wisdom:east-coast-link`），確認全地圖 canonical 路線被 `terrain-patch.js` 阻擋數為 `0`；同時將 `isChariot()` 改為優先讀取空間快取，並拆分 `moveSpeedAt()`（維持八正道半島法輪車 `16.8` 雙倍速）與 `speedAt()`（維持 A* 規範道路權重）。
+  3. **強化淨信峽灣乘船尋路復原（`game_antigravity/world.js`）**：`planPathWithRecovery()` 改採獨立 `1200ms` 復原預算並優先嘗試近岸有效 `boat -> walk` 下船接續陸路規劃，再嘗試開闊水域錨點；同時於 `movementSpeed()` 與除錯狀態使用 `moveSpeedAt()`。
+- **驗證紀錄**：`node --check`、`scripts/build-seo.py --check`、`googlee0c995331ec518ae.html` SHA-256、Node 全路線 0 阻擋／半島雙倍速／淨信峽灣 7 處水域與貼邊卡點至「苦諦六處瀑布」`7/7` 尋路通過；Chromium Playwright 驗證 iPhone 橫式（`852×393`）與 iPad 橫式（`1180×820`）`ag-standalone` 模式下 `index.html` 與 `city.html` 頂部按鈕零黑條零遮擋。實體 iPhone／iPad Safari 獨立 PWA 表現待上線後由作者實機確認。
+
 ### v1.8（2026-12-06）— 淨信峽灣船破圖與除 4 樹、尋路加速與路線修正、智慧北岸立石修圖、手機心智圖防裁切防消失、四聖諦心經頁重整、六處 p.104 高解析重繪、城池介面與 iPad 頂端狀態列全面修復
 - **分支／PR**：`fix/game-antigravity-v18-polish-and-fixes`（基於 `main` `0f5de06`，待審閱後合併發布）
 - **變更內容**：

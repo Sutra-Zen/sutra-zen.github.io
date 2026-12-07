@@ -34,19 +34,19 @@ function buildPoly(id, regionId, points, extra = {}) {
 
 // Blocked polygons in atlas pixel coordinates (never walkable on foot)
 const BLOCKED_POLYGONS = [
-  // Wisdom: flowerbed mound east of 道諦八正道驛站 between the upper and lower stairs
+  // Wisdom: flowerbed mound east of 道諦八正道驛站 between the upper and lower stairs (clear of east-coast-link)
   buildPoly('wisdom-station-east-flowerbed', 'wisdom', [
-    [11248, 2862], [11315, 2832], [11378, 2838], [11420, 2870],
-    [11422, 2935], [11395, 2978], [11328, 2982], [11270, 2962], [11242, 2918],
+    [11288, 2916], [11358, 2872], [11420, 2874],
+    [11422, 2935], [11395, 2978], [11328, 2982], [11280, 2964],
   ]),
-  // Wisdom: pink flowerbed south of 道諦八正道驛站 (keep kitten on dirt road above flowers)
+  // Wisdom: pink flowerbed south of 道諦八正道驛站 (clear of station-south-apron & station-peninsula-link)
   buildPoly('wisdom-station-south-flowerbed', 'wisdom', [
-    [10815, 3095], [11160, 3095], [11220, 3128], [11220, 3260], [10815, 3260],
+    [10838, 3148], [10975, 3120], [11120, 3114], [11220, 3132], [11220, 3260], [10815, 3260],
   ]),
-  // Effort: two-story teahouse roof ridge north rim (matches scenery-effort-bamboo roof peak at y~2802)
+  // Effort: two-story teahouse roof ridge north rim (clear of plains-main-road & clear-south-main along y~2807-2814)
   buildPoly('effort-teahouse-north-roof', 'effort', [
-    [6195, 2872], [6232, 2838], [6304, 2796], [6358, 2798],
-    [6420, 2820], [6498, 2875], [6498, 2975], [6142, 2975], [6142, 2935],
+    [6195, 2872], [6232, 2844], [6304, 2826], [6358, 2826],
+    [6420, 2834], [6498, 2875], [6498, 2975], [6142, 2975], [6142, 2935],
   ]),
   // Effort: wooden bridge west railing & glowing lantern post south-west of 十善業道街
   buildPoly('effort-bridge-west-railing', 'effort', [
@@ -289,9 +289,13 @@ export function createAntigravityTerrain(base) {
 
   function isChariot(point) {
     if (!point || !Number.isFinite(point.x) || !Number.isFinite(point.z)) return false;
-    if (base.isSailing(point)) return false;
     const k = spatialKey(point.x, point.z, 2);
     if (chariotCache.has(k)) return chariotCache.get(k);
+    if (base.isSailing(point)) {
+      if (chariotCache.size > 24000) chariotCache.clear();
+      chariotCache.set(k, false);
+      return false;
+    }
     const px = atlasPoint(point.x, point.z);
     // Triggers on the entire Eightfold Path Peninsula plus all 3 peninsula approaches:
     // 1. Entire peninsula & lower approaches (y >= 3550)
@@ -308,7 +312,8 @@ export function createAntigravityTerrain(base) {
     return active;
   }
 
-  // Pure deterministic spatial memoization for speedAt & heightAt (cuts multi-region pathfinding from ~12s to <50ms)
+  // Pure deterministic spatial memoization for speedAt & heightAt (cuts multi-region pathfinding overhead).
+  // Keep A* graph speedAt canonical so fjord->wisdom routing stays on mainland/fjord instead of detouring via peninsula.
   const speedCache = new Map();
   const heightCache = new Map();
   function spatialKey(x, z, scale = 4) {
@@ -318,10 +323,14 @@ export function createAntigravityTerrain(base) {
     if (!point || !Number.isFinite(point.x) || !Number.isFinite(point.z)) return base.speedAt(point);
     const k = spatialKey(point.x, point.z, 2);
     if (speedCache.has(k)) return speedCache.get(k);
-    const v = isChariot(point) ? CHARIOT_SPEED : base.speedAt(point);
+    const v = base.speedAt(point);
     if (speedCache.size > 24000) speedCache.clear();
     speedCache.set(k, v);
     return v;
+  }
+  function moveSpeedAt(point) {
+    if (!point || !Number.isFinite(point.x) || !Number.isFinite(point.z)) return speedAt(point);
+    return isChariot(point) ? CHARIOT_SPEED : speedAt(point);
   }
   function heightAt(x, z) {
     if (!Number.isFinite(x) || !Number.isFinite(z)) return base.heightAt(x, z);
@@ -340,6 +349,7 @@ export function createAntigravityTerrain(base) {
     nearestWalkable,
     isChariot,
     speedAt,
+    moveSpeedAt,
     heightAt,
   });
 }
