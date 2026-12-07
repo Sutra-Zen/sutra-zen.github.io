@@ -12,6 +12,7 @@ import { issueFirstCompletionReceipt } from '../play/story/completion-receipt.js
 import { EIGHTFOLD_BOOK_ID, EIGHTFOLD_CURRENT_STEPS } from '../play/collection/migrations.js?v=joy-walk-game-1';
 import { initializeGameMusic } from '../play/audio/music.js?v=seamless-music-3';
 import { audioFx } from './audio-fx.js';
+import { loadPrefs, normalizeLang } from './prefs.js';
 
 const $ = sel => document.querySelector(sel);
 const params = new URLSearchParams(location.search);
@@ -19,6 +20,104 @@ const bookId = params.get('book');
 const from = params.get('from') || 'map';
 const booksById = new Map(CATALOG.map(b => [b.id, b]));
 const catalogBase = new URL('../play/collection/catalog.js', import.meta.url);
+const prefLang = params.get('lang') ? normalizeLang(params.get('lang')) : loadPrefs().lang;
+const activeLang = bookId === 'four-truths' ? prefLang : 'zh-Hant';
+
+const READER_UI = {
+  'zh-Hant': {
+    backMap: '← 回到地圖',
+    backShelf: '← 回到書架',
+    backCity: '← 回到城池',
+    bookTitle: { 'four-truths': '四聖諦' },
+    siteName: '佛陀的解憂之旅',
+    autoPlay: '自動播放',
+    autoPause: '暫停播放',
+    autoPlayTip: '自動依閱讀節奏翻頁',
+    autoPauseTip: '暫停自動翻頁',
+    pureArt: '純賞圖',
+    pureExit: '顯示字幕',
+    scriptureCue: '點擊展開完整經文與出處 ▴',
+    sheetTitle: '本頁完整經文與出處',
+    sheetSource: '前往原典導讀與完整出處 ↗',
+    sheetDone: '繼續閱讀',
+    tocTitle: '選擇分鏡頁碼',
+    loading: '正在翻開繪本……',
+    finish: '完成這本 ✓',
+    reviewDone: '複習完畢 ✓',
+    next: '下一頁',
+    prev: '上一頁',
+  },
+  'zh-Hans': {
+    backMap: '← 回到地图',
+    backShelf: '← 回到书架',
+    backCity: '← 回到城池',
+    bookTitle: { 'four-truths': '四圣谛' },
+    siteName: '佛陀的解忧之旅',
+    autoPlay: '自动播放',
+    autoPause: '暂停播放',
+    autoPlayTip: '自动依阅读节奏翻页',
+    autoPauseTip: '暂停自动翻页',
+    pureArt: '纯赏图',
+    pureExit: '显示字幕',
+    scriptureCue: '点击展开完整经文与出处 ▴',
+    sheetTitle: '本页完整经文与出处',
+    sheetSource: '前往原典导读与完整出处 ↗',
+    sheetDone: '继续阅读',
+    tocTitle: '选择分镜页码',
+    loading: '正在翻开绘本……',
+    finish: '完成这本 ✓',
+    reviewDone: '复习完毕 ✓',
+    next: '下一页',
+    prev: '上一页',
+  },
+  en: {
+    backMap: '← Map',
+    backShelf: '← Bookshelf',
+    backCity: '← City',
+    bookTitle: { 'four-truths': 'The Four Noble Truths' },
+    siteName: 'SutraZen',
+    autoPlay: 'Auto-Play',
+    autoPause: 'Pause',
+    autoPlayTip: 'Automatically turn pages at reading pace',
+    autoPauseTip: 'Pause auto-play',
+    pureArt: 'Art Only',
+    pureExit: 'Show Text',
+    scriptureCue: 'Tap to read full scripture & source ▴',
+    sheetTitle: 'Scripture & Canonical Source',
+    sheetSource: 'Read Original Sutta on SuttaCentral ↗',
+    sheetDone: 'Continue',
+    tocTitle: 'Jump to Scene',
+    loading: 'Opening picture book…',
+    finish: 'Finish ✓',
+    reviewDone: 'Done ✓',
+    next: 'Next page',
+    prev: 'Previous page',
+  },
+  ja: {
+    backMap: '← マップへ',
+    backShelf: '← 本棚へ',
+    backCity: '← 城へ',
+    bookTitle: { 'four-truths': '四聖諦' },
+    siteName: 'SutraZen',
+    autoPlay: '自動再生',
+    autoPause: '一時停止',
+    autoPlayTip: '読書ペースに合わせて自動でページ送り',
+    autoPauseTip: '自動再生を一時停止',
+    pureArt: '絵のみ',
+    pureExit: '字幕表示',
+    scriptureCue: 'タップして経文全文と出典を見る ▴',
+    sheetTitle: '本頁の経文全文と出典',
+    sheetSource: 'SuttaCentralで原典を読む ↗',
+    sheetDone: '読み続ける',
+    tocTitle: '場面を選ぶ',
+    loading: '絵本を開いています……',
+    finish: '読了 ✓',
+    reviewDone: '復習完了 ✓',
+    next: '次のページ',
+    prev: '前のページ',
+  },
+};
+const ui = READER_UI[activeLang] || READER_UI['zh-Hant'];
 
 const frameEl = $('#ag-reader-frame');
 const backLink = $('#ag-reader-back');
@@ -56,9 +155,9 @@ function returnHref() {
 }
 
 function returnLabel() {
-  if (from === 'shelf') return '← 回到書架';
-  if (from === 'city') return '← 回到城池';
-  return '← 回到地圖';
+  if (from === 'shelf') return ui.backShelf;
+  if (from === 'city') return ui.backCity;
+  return ui.backMap;
 }
 
 // Enforce strict 1->14 mainline eligibility & required entry dialogue
@@ -73,11 +172,29 @@ if (!reviewing && !entryComplete(book.id, storyStore.get().seenSceneIds)) {
   throw new Error('Entry dialogue required before reading.');
 }
 
-document.title = `${book.title}｜佛陀的解憂之旅`;
-titleEl.textContent = book.title;
-sheetBook.textContent = `《${book.title}》`;
+const displayBookTitle = ui.bookTitle[book.id] || book.title;
+document.documentElement.lang = activeLang;
+document.title = `${displayBookTitle}｜${ui.siteName}`;
+titleEl.textContent = displayBookTitle;
+sheetBook.textContent = activeLang === 'en' ? displayBookTitle : `《${displayBookTitle}》`;
 backLink.href = returnHref();
 backLink.textContent = returnLabel();
+if (pureToggle) pureToggle.textContent = ui.pureArt;
+if (pureExit) pureExit.textContent = ui.pureExit;
+if (autoLabelEl) autoLabelEl.textContent = ui.autoPlay;
+if (autoToggle) autoToggle.title = ui.autoPlayTip;
+const cueEl = scriptureBand?.querySelector('.ag-scripture-cue');
+if (cueEl) cueEl.textContent = ui.scriptureCue;
+const sheetTitleEl = $('#ag-sheet-title');
+if (sheetTitleEl) sheetTitleEl.textContent = ui.sheetTitle;
+if (sheetSource) sheetSource.textContent = ui.sheetSource;
+const sheetDoneEl = $('#ag-sheet-done');
+if (sheetDoneEl) sheetDoneEl.textContent = ui.sheetDone;
+const tocTitleEl = $('#ag-toc-title');
+if (tocTitleEl) tocTitleEl.textContent = ui.tocTitle;
+const loadingP = loadingEl?.querySelector('p');
+if (loadingP) loadingP.textContent = ui.loading;
+prevBtn?.setAttribute('aria-label', ui.prev);
 
 // Optional reader background music
 try {
@@ -129,8 +246,8 @@ function applyAutoPlayUI() {
   if (!autoToggle) return;
   autoToggle.setAttribute('aria-pressed', String(autoPlay));
   if (autoIconEl) autoIconEl.textContent = autoPlay ? '⏸' : '▶';
-  if (autoLabelEl) autoLabelEl.textContent = autoPlay ? '暫停播放' : '自動播放';
-  autoToggle.title = autoPlay ? '暫停自動翻頁' : '自動依閱讀節奏翻頁';
+  if (autoLabelEl) autoLabelEl.textContent = autoPlay ? ui.autoPause : ui.autoPlay;
+  autoToggle.title = autoPlay ? ui.autoPauseTip : ui.autoPlayTip;
   requestAnimationFrame(() => {
     syncOuterBandClearance();
     avoidOverlayLabelCollisions();
@@ -322,8 +439,34 @@ const INJECTED_CSS = `
     pointer-events: none !important;
     user-select: none !important;
   }
-  body:not(.ag-inner-illustrated) #ag-ambient-bg {
+  body:not(.ag-inner-illustrated) #ag-ambient-bg,
+  body.ag-has-wide-art #ag-ambient-bg {
     display: none !important;
+  }
+  html body.ag-inner-illustrated .page .scene #wide-art {
+    position: fixed !important;
+    z-index: 0 !important;
+    left: 50% !important;
+    top: 50% !important;
+    right: auto !important;
+    bottom: auto !important;
+    transform: translate(-50%, -50%) !important;
+    width: var(--ag-wide-w, calc(var(--ag-frame-w, 100vw) * 1.35)) !important;
+    height: var(--ag-wide-h, var(--ag-frame-h, 100dvh)) !important;
+    max-width: none !important;
+    max-height: none !important;
+    object-fit: fill !important;
+    pointer-events: none !important;
+    user-select: none !important;
+  }
+  html body.ag-inner-illustrated.ag-has-wide-art .page .scene #art-frame,
+  html body.ag-inner-illustrated.ag-has-wide-art.reader-unified-controls .page.reader-stable-artwork .scene #art-frame {
+    box-shadow: none !important;
+    background: transparent !important;
+  }
+  html body.ag-inner-illustrated.ag-has-wide-art .page #art-frame #art {
+    opacity: 0 !important;
+    background: transparent !important;
   }
   html body.ag-inner-illustrated .page #art-frame #art,
   html body.ag-inner-illustrated .page #art-layer,
@@ -539,6 +682,49 @@ const INJECTED_CSS = `
       font-size: 0.95rem !important;
       line-height: 1.72 !important;
     }
+  }
+  /* English Heart Sutra renders as readable horizontal prose rather than vertical CJK columns */
+  html[lang="en"] body.ag-inner-text-page .heart-scene .verse-body {
+    display: block !important;
+    flex-direction: unset !important;
+    overflow-x: hidden !important;
+    overflow-y: auto !important;
+    max-height: calc(100dvh - 150px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px)) !important;
+    direction: ltr !important;
+    white-space: normal !important;
+    text-align: left !important;
+    padding: 4px 6px !important;
+  }
+  @media (orientation: landscape) and (max-height: 520px) {
+    html[lang="en"] body.ag-inner-text-page main.reader {
+      padding-top: calc(74px + env(safe-area-inset-top, 0px)) !important;
+    }
+    html[lang="en"] body.ag-inner-text-page .heart-scene .verse-body {
+      max-height: calc(100dvh - 118px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px)) !important;
+    }
+  }
+  html[lang="en"] body.ag-inner-text-page .heart-scene #page-title {
+    writing-mode: horizontal-tb !important;
+    text-orientation: mixed !important;
+    white-space: normal !important;
+    inline-size: auto !important;
+    margin: 0 0 0.55em !important;
+    font-family: Georgia, "Palatino Linotype", serif !important;
+    font-size: clamp(1rem, 2.8dvh, 1.32rem) !important;
+    line-height: 1.3 !important;
+    letter-spacing: 0.01em !important;
+  }
+  html[lang="en"] body.ag-inner-text-page .page.heart-scene #verse {
+    writing-mode: horizontal-tb !important;
+    text-orientation: mixed !important;
+    width: 100% !important;
+    height: auto !important;
+    inline-size: auto !important;
+    block-size: auto !important;
+    font-family: Georgia, "Palatino Linotype", serif !important;
+    font-size: clamp(0.86rem, 2.3dvh, 1.04rem) !important;
+    line-height: 1.64 !important;
+    letter-spacing: 0.005em !important;
   }
   /* Full-bleed illustrated summary overlays (e.g. Five Aggregates p.51 starry sky, Mindfulness p.110 summary) */
   html body.ag-inner-text-page .page.summary-scene,
@@ -1020,6 +1206,14 @@ function layoutInnerArtwork() {
   artFrame.style.setProperty('--ag-frame-w', `${w.toFixed(2)}px`);
   artFrame.style.setProperty('--ag-frame-h', `${h.toFixed(2)}px`);
 
+  // Synchronize optional 2.42:1 clean wide plate (1.35x width) locked to the exact center 16:9 frame
+  const wideArt = frameDoc.getElementById('wide-art');
+  if (wideArt) {
+    const wideScale = frameWin.FOUR_TRUTHS_I18N?.WIDE_SCALE || 1.35;
+    wideArt.style.setProperty('--ag-wide-w', `${(w * wideScale).toFixed(2)}px`);
+    wideArt.style.setProperty('--ag-wide-h', `${h.toFixed(2)}px`);
+  }
+
   // Soft-blurred ambient edge fill behind the sharp uncropped picture (eliminates stark black side pillars on 19.5:9 phones)
   const src = art.currentSrc || art.getAttribute('src') || '';
   if (src) {
@@ -1149,8 +1343,8 @@ function syncFromIframe() {
     nextBtn.disabled = false;
     nextBtn.classList.toggle('is-finish', isLast);
     nextFinishText.hidden = !isLast;
-    nextFinishText.textContent = reviewing ? '複習完畢 ✓' : '完成這本 ✓';
-    nextBtn.setAttribute('aria-label', isLast ? (reviewing ? '複習完畢' : '完成這本') : '下一頁');
+    nextFinishText.textContent = reviewing ? ui.reviewDone : ui.finish;
+    nextBtn.setAttribute('aria-label', isLast ? (reviewing ? ui.reviewDone : ui.finish) : ui.next);
     if (autoToggle) autoToggle.hidden = isLast;
     if (isLast && autoPlay) stopAutoPlay();
   }
@@ -1321,6 +1515,9 @@ const rawBookUrl = new URL(book.reader, catalogBase);
 rawBookUrl.searchParams.delete('collection');
 rawBookUrl.searchParams.delete('collectionReturn');
 rawBookUrl.searchParams.delete('collectionReview');
+if (book.id === 'four-truths' && activeLang !== 'zh-Hant') {
+  rawBookUrl.searchParams.set('lang', activeLang);
+}
 
 frameEl.addEventListener('load', () => {
   try {
@@ -1401,7 +1598,8 @@ frameEl.addEventListener('load', () => {
     window.SutraZenAntigravityReader = Object.freeze({
       getState: () => ({
         bookId: book.id,
-        title: book.title,
+        title: displayBookTitle,
+        lang: activeLang,
         reviewing,
         fitMode,
         pureMode,

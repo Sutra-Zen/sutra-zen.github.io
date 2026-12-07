@@ -597,6 +597,11 @@ body[data-pure="true"] .ag-auto-toggle:not([aria-pressed="true"]) {
     line-height: 1.42;
     max-height: 22dvh;
   }
+  html[lang="en"] .ag-caption-content {
+    font-size: 12.5px;
+    line-height: 1.32;
+    max-height: 20dvh;
+  }
   .ag-scripture-band {
     padding:
       16px

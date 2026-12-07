@@ -1,8 +1,12 @@
-# `game_antigravity/` 改版 v2.1（2026-12-06）
+# `game_antigravity/` 改版 v2.2（2026-12-07）
 
 > 專屬完整交接與歷次改版紀錄已集中於 [GAME_ANTIGRAVITY_HANDOFF.md](GAME_ANTIGRAVITY_HANDOFF.md)；後續所有 `game_antigravity/` 改版皆記載於該檔。
 
-- **v2.1（分支 `feat/chariot-autoplay-city-v21`）**：
+- **v2.2（分支 `feat/four-truths-wide-multilingual`）**：
+  1. **《四聖諦》全 8 幕 2.42:1 無縫左右擴圖＋無字潔淨底圖（方案一）**：保留 `four-truths/book/images/*.jpg` 原版 16:9 舊圖完全不動；於 `four-truths/book/images/wide/` 新增全 8 幕 `2.42:1`（`2612×1080` / `2614×1080`）無縫寬版圖，涵蓋 iPhone 19.5:9 與各款 20:9／21:9 行動裝置左右滿版；其中 4 幕原本有刻字的圖（`rain`、`burden`、`chains`、`path`）製成無字底圖，5 張中低解析度原圖同步進行溫和細節銳利化強化；中央 16:9 `#art-frame` 座標嚴格鎖定，確保平板橫式與手機直式維持原 16:9 構圖體感，且原有網頁疊字防遮擋規則零位移。
+  2. **《四聖諦》四語（繁體中文／简体中文／English／日本語）完整版**：新增 `four-truths/book/i18n.js` 並更新 `four-truths/book/{index.html,book.css,book.js}`，4 幕無字底圖搭配中央 16:9 鎖定座標的 CSS 疊字（石頭採 `mix-blend-mode: multiply` 融入石紋、五盛陰火鏈採暖金火焰發光字、八正道蓮花階梯採清晰柔光標籤、日文支援 `<ruby>` 振假名）；英文經文逐字採用 SuttaCentral Bhikkhu Sujato（CC0）並連回原頁、日文經文逐字採用 SuttaCentral 関西パーリ語実習会（CC BY-NC-ND 3.0，完整署名）並於心經／後記附東大 SAT 大正藏入口；英文《心經》自動切換水平易讀排版；四語皆精確鎖定 29 頁分頁索引與書籤相容。
+  3. **遊戲「設定」多國語切換與閱讀器外框四語同步**：於 `game_antigravity/prefs.js`、`index.html`、`styles.css`、`app.js` 新增「語言 / Language」四語選擇（`繁體中文 / 简体中文 / English / 日本語`），並於 `game_antigravity/reader.js` 傳遞 `?lang=` 同步本地化閱讀器外框按鈕與支援 `#wide-art` 全滿版顯示。
+- **v2.1（PR #175，merge `4ebb1d47`，Pages run `47720718459` 已上線驗證 HTTP 200）**：
   1. **八正道半島 3D「八輻法輪小木車（燈籠寶車）」與雙倍速**：於 `game_antigravity/storybook-models.js` 新增核准之方案 A `createStorybookChariotV2`（八輻金輪隨移動距離真實滾動、前導輪同步轉動、暖光六角小燈籠晃動、車尾金旗隨風飄動、坐姿小貓與車身柔震）；`game_antigravity/terrain-patch.js` 新增 `isChariot(point)` 涵蓋八正道半島本體與三處入口（道諦驛站南側、十善業道南下木橋、三十七道品海陸港西堤）並將移動與尋路速度統一提升至與航行相同的 `16.8`（離開半島即恢復步行小貓 `8.4`）；`traveller.js` 與 `world.js` 整合三模式（`walk` / `chariot` / `boat`）切換。
   2. **繪本左下角「自動播放」**：於 `game_antigravity/reader.{html,css,js}` 左下角與「純賞圖」對稱加入 `▶ 自動播放`／`⏸ 暫停播放` 與底部微光進度條，依各頁字幕與經文字數動態計算閱讀停留時間（插畫頁 `4.5s–13s`、純賞圖 `5.2s`、心經／純文字頁 `7s–18s`），開啟經文視窗／目錄或切換分頁時自動暫停、關閉後接續，抵達最後一頁自動停止（不自動跳離繪本）；經文帶同步動態保留左右安全間距（窄直式手機自動抬升於兩鈕上方），確保零重疊。
   3. **六門城池去除上下綠色邊框**：將 `game_antigravity/city.js` 傳入 `initializeModularCity` 的 `getInsets` 改為全 `0`，讓 1600×900 草地與溪流背景完整滿版覆蓋整個視窗（零上下深綠留白框），同時保有六門、波旬、城側緣起之輪與完整點擊操作。
