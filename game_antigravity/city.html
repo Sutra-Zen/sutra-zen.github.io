@@ -13,6 +13,11 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
   <meta name="apple-mobile-web-app-title" content="解憂之旅">
+  <script>
+    if (window.navigator.standalone || window.matchMedia?.('(display-mode: standalone)').matches) {
+      document.documentElement.classList.add('ag-standalone');
+    }
+  </script>
   <link rel="stylesheet" href="../play/visual-v2/preview.css">
   <link rel="stylesheet" href="../play/visual-v2/city-tactics.css?v=20261122-city-rewards">
   <link rel="stylesheet" href="../play/city/city.css?v=peninsula-journey-1">
@@ -21,11 +26,11 @@
   <link rel="stylesheet" href="../play/game-theme.css?v=cyan-1">
   <style>
     :root {
-      --ag-city-top: calc(max(24px, env(safe-area-inset-top, 0px)) + 8px);
+      --ag-city-top: calc(max(24px, env(safe-area-inset-top, 0px)) + 10px);
     }
     @media (min-width: 720px) and (min-height: 521px) {
       :root {
-        --ag-city-top: max(58px, calc(env(safe-area-inset-top, 0px) + 34px));
+        --ag-city-top: calc(max(24px, env(safe-area-inset-top, 0px)) + 14px);
       }
     }
     html,
@@ -37,8 +42,37 @@
       height: 100lvh;
       min-height: 100lvh;
       overflow: hidden;
-      background: #24463e !important;
+      background: #0d161e !important;
       color: #fff8e8;
+    }
+    .ag-pwa-statusbar-guard {
+      display: none;
+    }
+    @media all and (display-mode: standalone) {
+      .ag-pwa-statusbar-guard {
+        display: block;
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        width: 100%;
+        height: max(24px, env(safe-area-inset-top, 0px));
+        background: #0d161e;
+        z-index: 90;
+        pointer-events: none;
+      }
+    }
+    html.ag-standalone .ag-pwa-statusbar-guard {
+      display: block;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      width: 100%;
+      height: max(24px, env(safe-area-inset-top, 0px));
+      background: #0d161e;
+      z-index: 90;
+      pointer-events: none;
     }
     .city-page.auto-city main#city-main,
     .city-page.auto-city #city-scene-host,
@@ -46,7 +80,7 @@
     .mod-city__viewport {
       height: 100% !important;
       min-height: 100% !important;
-      background: #24463e !important;
+      background: #4e7c24 !important;
     }
     .ag-city-bar {
       position: fixed;
@@ -139,6 +173,7 @@
   </style>
 </head>
 <body class="visual-proposal city-page game-shell--city modular-city auto-city">
+  <div class="ag-pwa-statusbar-guard" aria-hidden="true"></div>
   <header class="ag-city-bar" aria-label="城池導覽">
     <div class="ag-city-bar__group">
       <a class="ag-city-btn" href="./index.html#map">← 回到地圖</a>

@@ -762,3 +762,338 @@ export function createStorybookBoatV2(THREE) {
 
   return { root, body, passenger, update };
 }
+
+function createDharmaWheelMesh(THREE, radius, thickness, mats) {
+  const wheel = new THREE.Group();
+  const rim = new THREE.Mesh(new THREE.TorusGeometry(radius, thickness * 0.9, 12, 36), mats.darkWood);
+  rim.rotation.y = Math.PI / 2;
+  wheel.add(rim);
+
+  const tire = new THREE.Mesh(new THREE.TorusGeometry(radius + thickness * 0.45, thickness * 0.36, 10, 36), mats.gold);
+  tire.rotation.y = Math.PI / 2;
+  wheel.add(tire);
+
+  const innerRing = new THREE.Mesh(new THREE.TorusGeometry(radius * 0.74, thickness * 0.24, 8, 28), mats.gold);
+  innerRing.rotation.y = Math.PI / 2;
+  wheel.add(innerRing);
+
+  for (let i = 0; i < 8; i++) {
+    const a = (i / 8) * Math.PI * 2;
+    const spoke = new THREE.Mesh(new THREE.CylinderGeometry(thickness * 0.28, thickness * 0.38, radius * 1.88, 8), mats.warmWood);
+    spoke.rotation.x = a;
+    wheel.add(spoke);
+
+    const finial = new THREE.Mesh(new THREE.SphereGeometry(thickness * 0.52, 10, 8), mats.gold);
+    finial.position.set(0, Math.cos(a) * (radius + thickness * 0.95), Math.sin(a) * (radius + thickness * 0.95));
+    wheel.add(finial);
+  }
+
+  const hub = new THREE.Mesh(new THREE.CylinderGeometry(radius * 0.24, radius * 0.26, thickness * 2.5, 16), mats.teal);
+  hub.rotation.z = Math.PI / 2;
+  wheel.add(hub);
+
+  const capOuter = new THREE.Mesh(new THREE.SphereGeometry(radius * 0.16, 12, 10), mats.gold);
+  capOuter.scale.set(0.6, 1, 1);
+  capOuter.position.x = thickness * 1.15;
+  wheel.add(capOuter);
+
+  const capInner = capOuter.clone();
+  capInner.position.x = -thickness * 1.15;
+  wheel.add(capInner);
+
+  return wheel;
+}
+
+export function createStorybookChariotV2(THREE) {
+  const root = new THREE.Group();
+  root.name = 'storybook-dharma-chariot-v2';
+
+  const body = new THREE.Group();
+  root.add(body);
+
+  const outerWoodTex = createWoodPlankTexture(THREE, { baseA: '#c27a3f', baseB: '#975424', seam: '#4d270e' });
+  const deckWoodTex = createWoodPlankTexture(THREE, { baseA: '#e2b67a', baseB: '#ca9658', seam: '#73451f' });
+  const canopyTex = createCanopyTexture(THREE);
+
+  const mats = {
+    outerWood: new THREE.MeshStandardMaterial({ map: outerWoodTex, roughness: 0.72, metalness: 0.04 }),
+    deckWood: new THREE.MeshStandardMaterial({ map: deckWoodTex, roughness: 0.8, metalness: 0.02 }),
+    warmWood: new THREE.MeshStandardMaterial({ color: '#b46b32', roughness: 0.74, metalness: 0.05 }),
+    darkWood: new THREE.MeshStandardMaterial({ color: '#6b3919', roughness: 0.76, metalness: 0.05 }),
+    teal: new THREE.MeshStandardMaterial({ color: '#2b7d73', roughness: 0.54, metalness: 0.08 }),
+    gold: new THREE.MeshStandardMaterial({ color: '#ecba49', roughness: 0.34, metalness: 0.56 }),
+    cushion: new THREE.MeshStandardMaterial({ color: '#d85c3a', roughness: 0.84, metalness: 0.0 }),
+    canopy: new THREE.MeshStandardMaterial({ map: canopyTex, roughness: 0.86, metalness: 0.0, side: THREE.DoubleSide }),
+    lanternGlow: new THREE.MeshStandardMaterial({
+      color: '#fff1c8',
+      emissive: new THREE.Color('#ffad32'),
+      emissiveIntensity: 1.9,
+      roughness: 0.18,
+    }),
+    pennant: new THREE.MeshStandardMaterial({ color: '#f4c855', roughness: 0.7, side: THREE.DoubleSide }),
+  };
+
+  // --- Chassis, Axle & Rolling Eight-Spoke Dharma Wheels (ground contact y = 0) ---
+  const wheelR = 0.56;
+  const axle = new THREE.Mesh(new THREE.CylinderGeometry(0.052, 0.052, 1.66, 12), mats.darkWood);
+  axle.rotation.z = Math.PI / 2;
+  axle.position.set(0, wheelR, -0.06);
+  root.add(axle);
+
+  const wheelL = createDharmaWheelMesh(THREE, wheelR, 0.052, mats);
+  wheelL.position.set(-0.79, wheelR, -0.06);
+  root.add(wheelL);
+
+  const wheelRMesh = createDharmaWheelMesh(THREE, wheelR, 0.052, mats);
+  wheelRMesh.position.set(0.79, wheelR, -0.06);
+  wheelRMesh.rotation.y = Math.PI;
+  root.add(wheelRMesh);
+
+  const frontR = 0.25;
+  const frontWheel = createDharmaWheelMesh(THREE, frontR, 0.032, mats);
+  frontWheel.position.set(0, frontR, 0.96);
+  root.add(frontWheel);
+
+  for (const s of [-1, 1]) {
+    const fork = new THREE.Mesh(new THREE.CylinderGeometry(0.022, 0.024, 0.38, 8), mats.darkWood);
+    fork.position.set(s * 0.09, 0.4, 0.94);
+    fork.rotation.x = -0.14;
+    body.add(fork);
+  }
+
+  // --- Carriage Floor & Storybook Timber Tub ---
+  const floor = new THREE.Mesh(new THREE.BoxGeometry(1.16, 0.1, 1.88), mats.deckWood);
+  floor.position.set(0, 0.56, 0.02);
+  body.add(floor);
+
+  for (const bz of [-0.62, 0.0, 0.64]) {
+    const beam = new THREE.Mesh(new THREE.BoxGeometry(1.26, 0.075, 0.1), mats.darkWood);
+    beam.position.set(0, 0.49, bz);
+    body.add(beam);
+  }
+
+  for (const s of [-1, 1]) {
+    const wall = new THREE.Mesh(new THREE.BoxGeometry(0.09, 0.42, 1.56), mats.outerWood);
+    wall.position.set(s * 0.56, 0.8, -0.06);
+    wall.rotation.z = s * -0.08;
+    body.add(wall);
+
+    const railCurve = new THREE.CatmullRomCurve3([
+      new THREE.Vector3(s * 0.6, 1.04, -0.84),
+      new THREE.Vector3(s * 0.6, 1.0, -0.2),
+      new THREE.Vector3(s * 0.58, 0.96, 0.46),
+      new THREE.Vector3(s * 0.48, 1.08, 0.88),
+    ]);
+    body.add(new THREE.Mesh(new THREE.TubeGeometry(railCurve, 22, 0.044, 8, false), mats.teal));
+
+    const goldCurve = new THREE.CatmullRomCurve3([
+      new THREE.Vector3(s * 0.62, 0.88, -0.82),
+      new THREE.Vector3(s * 0.61, 0.85, 0.0),
+      new THREE.Vector3(s * 0.55, 0.88, 0.8),
+    ]);
+    body.add(new THREE.Mesh(new THREE.TubeGeometry(goldCurve, 18, 0.018, 6, false), mats.gold));
+
+    const fenderPts = [];
+    for (let i = 0; i <= 14; i++) {
+      const a = -Math.PI * 0.34 + (Math.PI * 0.68 * i) / 14;
+      fenderPts.push(new THREE.Vector3(s * 0.78, wheelR + Math.cos(a) * (wheelR + 0.13), -0.06 + Math.sin(a) * (wheelR + 0.13)));
+    }
+    body.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(fenderPts), 18, 0.042, 8, false), mats.darkWood));
+  }
+
+  const frontDash = new THREE.Mesh(new THREE.BoxGeometry(1.02, 0.52, 0.1), mats.outerWood);
+  frontDash.position.set(0, 0.86, 0.84);
+  frontDash.rotation.x = 0.24;
+  body.add(frontDash);
+
+  const dashTopBar = new THREE.Mesh(new THREE.CylinderGeometry(0.036, 0.036, 1.04, 10), mats.teal);
+  dashTopBar.rotation.z = Math.PI / 2;
+  dashTopBar.position.set(0, 1.11, 0.9);
+  body.add(dashTopBar);
+
+  const handleCurve = new THREE.CatmullRomCurve3([
+    new THREE.Vector3(-0.28, 1.1, 0.82),
+    new THREE.Vector3(-0.22, 1.18, 0.62),
+    new THREE.Vector3(0.0, 1.21, 0.56),
+    new THREE.Vector3(0.22, 1.18, 0.62),
+    new THREE.Vector3(0.28, 1.1, 0.82),
+  ]);
+  body.add(new THREE.Mesh(new THREE.TubeGeometry(handleCurve, 18, 0.022, 8, false), mats.gold));
+
+  const backWall = new THREE.Mesh(new THREE.BoxGeometry(1.12, 0.58, 0.1), mats.outerWood);
+  backWall.position.set(0, 0.9, -0.82);
+  backWall.rotation.x = -0.14;
+  body.add(backWall);
+
+  const backTrim = new THREE.Mesh(new THREE.CylinderGeometry(0.044, 0.044, 1.22, 10), mats.teal);
+  backTrim.rotation.z = Math.PI / 2;
+  backTrim.position.set(0, 1.18, -0.86);
+  body.add(backTrim);
+
+  const crest = new THREE.Mesh(new THREE.TorusGeometry(0.12, 0.022, 8, 18), mats.gold);
+  crest.position.set(0, 0.88, 0.92);
+  crest.rotation.x = 0.24;
+  body.add(crest);
+  const crestDot = new THREE.Mesh(new THREE.SphereGeometry(0.04, 10, 8), mats.gold);
+  crestDot.position.set(0, 0.88, 0.93);
+  body.add(crestDot);
+
+  const bench = new THREE.Mesh(new THREE.BoxGeometry(1.0, 0.11, 0.54), mats.deckWood);
+  bench.position.set(0, 0.72, -0.24);
+  body.add(bench);
+
+  const cushion = new THREE.Mesh(new THREE.BoxGeometry(0.88, 0.11, 0.48), mats.cushion);
+  cushion.position.set(0, 0.82, -0.24);
+  body.add(cushion);
+
+  const backCushion = new THREE.Mesh(new THREE.BoxGeometry(0.84, 0.34, 0.11), mats.cushion);
+  backCushion.position.set(0, 1.02, -0.56);
+  backCushion.rotation.x = -0.16;
+  body.add(backCushion);
+
+  // --- Front Warm Glowing Lantern ---
+  const armCurve = new THREE.CatmullRomCurve3([
+    new THREE.Vector3(0, 0.96, 0.88),
+    new THREE.Vector3(0, 1.38, 1.06),
+    new THREE.Vector3(0, 1.62, 1.22),
+    new THREE.Vector3(0, 1.6, 1.38),
+  ]);
+  body.add(new THREE.Mesh(new THREE.TubeGeometry(armCurve, 18, 0.036, 10, false), mats.darkWood));
+  const armFinial = new THREE.Mesh(new THREE.SphereGeometry(0.062, 12, 10), mats.gold);
+  armFinial.position.set(0, 1.6, 1.4);
+  body.add(armFinial);
+
+  const lanternGroup = new THREE.Group();
+  lanternGroup.position.set(0, 1.38, 1.34);
+  body.add(lanternGroup);
+  const hook = new THREE.Mesh(new THREE.CylinderGeometry(0.01, 0.01, 0.22, 8), mats.gold);
+  hook.position.y = 0.14;
+  lanternGroup.add(hook);
+  const lRoof = new THREE.Mesh(new THREE.ConeGeometry(0.145, 0.11, 6), mats.darkWood);
+  lRoof.position.y = 0.09;
+  lanternGroup.add(lRoof);
+  const lGlass = new THREE.Mesh(new THREE.CylinderGeometry(0.092, 0.082, 0.18, 6), mats.lanternGlow);
+  lGlass.position.y = -0.02;
+  lanternGroup.add(lGlass);
+  const lBase = new THREE.Mesh(new THREE.CylinderGeometry(0.105, 0.09, 0.042, 6), mats.gold);
+  lBase.position.y = -0.125;
+  lanternGroup.add(lBase);
+  const lLight = new THREE.PointLight('#ffbb55', 2.4, 5.2, 1.8);
+  lLight.position.set(0, -0.02, 0);
+  lanternGroup.add(lLight);
+
+  // --- Rear Open Canopy & Fluttering Golden Pennant ---
+  const canopyGroup = new THREE.Group();
+  canopyGroup.position.set(0, 0.36, -0.58);
+  body.add(canopyGroup);
+  for (const sx of [-0.54, 0.54]) {
+    for (const sz of [-0.26, 0.24]) {
+      const post = new THREE.Mesh(new THREE.CylinderGeometry(0.022, 0.026, 1.12, 8), mats.darkWood);
+      post.position.set(sx, 1.28, sz);
+      canopyGroup.add(post);
+    }
+  }
+  const archGeo = new THREE.CylinderGeometry(0.64, 0.64, 0.66, 22, 1, true, Math.PI - Math.PI * 0.36, Math.PI * 0.72);
+  archGeo.rotateX(Math.PI / 2);
+  const archRoof = new THREE.Mesh(archGeo, mats.canopy);
+  archRoof.position.set(0, 1.44, -0.01);
+  archRoof.scale.set(1.04, 0.72, 1.0);
+  canopyGroup.add(archRoof);
+
+  for (const sz of [-0.32, 0.3]) {
+    const pts = [];
+    for (let i = 0; i <= 12; i++) {
+      const a = -Math.PI * 0.36 + (Math.PI * 0.72 * i) / 12;
+      pts.push(new THREE.Vector3(Math.sin(a) * 0.66, 1.44 + Math.cos(a) * 0.47, sz));
+    }
+    canopyGroup.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 16, 0.022, 6, false), mats.darkWood));
+  }
+
+  const pole = new THREE.Mesh(new THREE.CylinderGeometry(0.015, 0.018, 0.36, 8), mats.gold);
+  pole.position.set(0, 2.04, -0.26);
+  canopyGroup.add(pole);
+  const poleTop = new THREE.Mesh(new THREE.SphereGeometry(0.04, 10, 8), mats.gold);
+  poleTop.position.set(0, 2.22, -0.26);
+  canopyGroup.add(poleTop);
+
+  const flagShape = new THREE.Shape();
+  flagShape.moveTo(0, 0.09);
+  flagShape.quadraticCurveTo(-0.22, 0.07, -0.44, 0.02);
+  flagShape.lineTo(-0.36, -0.02);
+  flagShape.lineTo(-0.44, -0.08);
+  flagShape.quadraticCurveTo(-0.22, -0.05, 0, -0.09);
+  flagShape.closePath();
+  const flagGeo = new THREE.ShapeGeometry(flagShape);
+  flagGeo.rotateY(Math.PI / 2);
+  const flagMesh = new THREE.Mesh(flagGeo, mats.pennant);
+  flagMesh.position.set(0, 2.13, -0.27);
+  canopyGroup.add(flagMesh);
+
+  // --- Seated Storybook Kitten Driver ---
+  const passenger = createStorybookKittenV2(THREE, { seated: true });
+  passenger.root.scale.setScalar(0.68);
+  passenger.root.position.set(0, 0.74, -0.14);
+  body.add(passenger.root);
+
+  root.traverse(n => {
+    if (n.isMesh) {
+      n.castShadow = false;
+      n.receiveShadow = false;
+    }
+  });
+
+  let elapsed = 0;
+  let wheelAngle = 0;
+  let frontAngle = 0;
+  let rollPhase = 0;
+  let lastYaw = 0;
+
+  function update({ position, yaw = lastYaw, moving = false, distance = 0, dt = 0, reducedMotion = false, paused = false } = {}) {
+    if (position) root.position.set(position.x, position.y ?? 0, position.z);
+    if (Number.isFinite(yaw)) {
+      root.rotation.y = yaw;
+      lastYaw = yaw;
+    }
+    const safeDt = paused ? 0 : Math.max(0, Math.min(0.1, dt));
+    if (!reducedMotion) elapsed += safeDt;
+
+    if (moving && distance > 1e-6 && !reducedMotion) {
+      // Exact rolling rotation: forward +Z rolls wheels around +X (right wheel has rotation.y = PI so -X)
+      const stepDist = distance * 1.15;
+      wheelAngle += stepDist / wheelR;
+      frontAngle += stepDist / frontR;
+      rollPhase += Math.max(safeDt * 12, distance * 4.2);
+
+      wheelL.rotation.x = wheelAngle;
+      wheelRMesh.rotation.x = -wheelAngle;
+      frontWheel.rotation.x = frontAngle;
+
+      body.position.y = Math.abs(Math.sin(rollPhase)) * 0.042;
+      body.rotation.z = Math.sin(rollPhase * 0.5) * 0.02;
+      body.rotation.x = -0.025 + Math.sin(rollPhase) * 0.012;
+      lanternGroup.rotation.x = -0.14 + Math.sin(rollPhase * 1.1) * 0.09;
+      lanternGroup.rotation.z = Math.sin(rollPhase * 0.7) * 0.08;
+      flagMesh.rotation.y = Math.sin(elapsed * 11.5) * 0.24;
+    } else if (reducedMotion) {
+      body.position.y = 0;
+      body.rotation.z = 0;
+      body.rotation.x = 0;
+      lanternGroup.rotation.x = 0;
+      lanternGroup.rotation.z = 0;
+      flagMesh.rotation.y = 0;
+    } else {
+      const ease = Math.min(1, safeDt * 10);
+      body.position.y += (Math.sin(elapsed * 2.1) * 0.008 - body.position.y) * ease;
+      body.rotation.z *= 1 - ease;
+      body.rotation.x *= 1 - ease;
+      lanternGroup.rotation.x *= 1 - ease;
+      lanternGroup.rotation.z = Math.sin(elapsed * 2.4) * 0.05;
+      flagMesh.rotation.y = Math.sin(elapsed * 3.8) * 0.08;
+    }
+
+    return true;
+  }
+
+  return { root, body, passenger, wheelL, wheelRMesh, frontWheel, lanternGroup, flagMesh, update };
+}
+

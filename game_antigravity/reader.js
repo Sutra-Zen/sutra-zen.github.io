@@ -25,6 +25,10 @@ const backLink = $('#ag-reader-back');
 const titleEl = $('#ag-reader-book-title');
 const posEl = $('#ag-reader-pos');
 const tocBtn = $('#ag-reader-toc-btn');
+const autoToggle = $('#ag-auto-toggle');
+const autoIconEl = autoToggle?.querySelector('.ag-auto-toggle__icon');
+const autoLabelEl = autoToggle?.querySelector('.ag-auto-toggle__label');
+const autoBarEl = autoToggle?.querySelector('.ag-auto-toggle__bar');
 const pureToggle = $('#ag-pure-toggle');
 const pureExit = $('#ag-pure-exit');
 const captionBand = $('#ag-caption-band');
@@ -83,12 +87,130 @@ try {
 // Always render complete uncropped artwork (full 4:3 or 16:9 contained as large as viewport allows)
 const fitMode = 'contain';
 let pureMode = false;
+let autoPlay = false;
+let autoTimer = null;
+let lastAutoPageKey = null;
+let lastAutoDelayMs = 6000;
 let currentState = { index: 0, total: book.totalSteps, illustrated: true };
 let lastSavedIndex = -1;
 let finishing = false;
 let frameDoc = null;
 let frameWin = null;
 let innerObserver = null;
+
+function resetAutoBar() {
+  if (!autoBarEl) return;
+  autoBarEl.style.transition = 'none';
+  autoBarEl.style.transform = 'scaleX(0)';
+}
+
+function animateAutoBar(durationMs) {
+  if (!autoBarEl) return;
+  const reduced = window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches;
+  resetAutoBar();
+  if (reduced) {
+    autoBarEl.style.transform = 'scaleX(1)';
+    return;
+  }
+  void autoBarEl.offsetWidth;
+  autoBarEl.style.transition = `transform ${Math.max(300, Math.round(durationMs))}ms linear`;
+  autoBarEl.style.transform = 'scaleX(1)';
+}
+
+function clearAutoTimer() {
+  if (autoTimer !== null) {
+    clearTimeout(autoTimer);
+    autoTimer = null;
+  }
+  resetAutoBar();
+}
+
+function applyAutoPlayUI() {
+  if (!autoToggle) return;
+  autoToggle.setAttribute('aria-pressed', String(autoPlay));
+  if (autoIconEl) autoIconEl.textContent = autoPlay ? '⏸' : '▶';
+  if (autoLabelEl) autoLabelEl.textContent = autoPlay ? '暫停播放' : '自動播放';
+  autoToggle.title = autoPlay ? '暫停自動翻頁' : '自動依閱讀節奏翻頁';
+  requestAnimationFrame(() => {
+    syncOuterBandClearance();
+    avoidOverlayLabelCollisions();
+  });
+}
+
+function computeAutoPlayDelayMs() {
+  if (pureMode && currentState.illustrated) return 5200;
+  if (currentState.illustrated) {
+    const capText = (captionContent?.textContent || '').replace(/\s+/g, '');
+    const verseText = (scripturePreview?.textContent || '').replace(/\s+/g, '');
+    const ms = 3000 + capText.length * 175 + Math.min(verseText.length, 90) * 85;
+    return Math.round(Math.max(4500, Math.min(13000, ms)));
+  }
+  const innerText = [
+    frameDoc?.querySelector('#art-summary')?.textContent || '',
+    frameDoc?.querySelector('#summary-overlay')?.textContent || '',
+    frameDoc?.querySelector('#caption')?.textContent || '',
+    frameDoc?.querySelector('#verse')?.textContent || '',
+  ]
+    .join('')
+    .replace(/\s+/g, '');
+  const ms = 4200 + innerText.length * 95;
+  return Math.round(Math.max(7000, Math.min(18000, ms)));
+}
+
+function stopAutoPlay() {
+  autoPlay = false;
+  lastAutoPageKey = null;
+  clearAutoTimer();
+  applyAutoPlayUI();
+}
+
+function scheduleAutoPlay({ force = false } = {}) {
+  if (!autoPlay || finishing || !frameDoc) {
+    clearAutoTimer();
+    return;
+  }
+  if (document.hidden || sheetDialog.open || tocDialog.open) {
+    clearAutoTimer();
+    return;
+  }
+  const pos = readInnerPosition();
+  if (pos && pos.index >= pos.total - 1) {
+    stopAutoPlay();
+    return;
+  }
+  const pageKey = pos ? `${pos.index}/${pos.total}:${pureMode ? 'p' : 'n'}` : `x:${pureMode ? 'p' : 'n'}`;
+  if (!force && autoTimer !== null && lastAutoPageKey === pageKey) return;
+  lastAutoPageKey = pageKey;
+  clearAutoTimer();
+  const delayMs = computeAutoPlayDelayMs();
+  lastAutoDelayMs = delayMs;
+  animateAutoBar(delayMs);
+  autoTimer = setTimeout(() => {
+    autoTimer = null;
+    if (!autoPlay || finishing || document.hidden || sheetDialog.open || tocDialog.open) return;
+    goNext({ fromAutoPlay: true });
+  }, delayMs);
+}
+
+function toggleAutoPlay() {
+  audioFx.unlock();
+  audioFx.playSoftUi();
+  if (autoPlay) {
+    stopAutoPlay();
+    return;
+  }
+  const pos = readInnerPosition();
+  if (pos && pos.index >= pos.total - 1) {
+    // Already on final page — do not auto-exit the book
+    stopAutoPlay();
+    return;
+  }
+  autoPlay = true;
+  applyAutoPlayUI();
+  scheduleAutoPlay({ force: true });
+}
+
+autoToggle?.addEventListener('click', toggleAutoPlay);
 
 function applyPureUI() {
   const effectivePure = pureMode && currentState.illustrated;
@@ -106,12 +228,14 @@ pureToggle.addEventListener('click', () => {
   audioFx.playSoftUi();
   pureMode = !pureMode;
   applyPureUI();
+  if (autoPlay) scheduleAutoPlay({ force: true });
 });
 
 pureExit.addEventListener('click', () => {
   audioFx.playSoftUi();
   pureMode = false;
   applyPureUI();
+  if (autoPlay) scheduleAutoPlay({ force: true });
 });
 
 // CSS injected into the same-origin original book iframe
@@ -248,7 +372,9 @@ const INJECTED_CSS = `
     width: 100% !important;
     max-width: 820px !important;
     height: auto !important;
+    min-height: 0 !important;
     max-height: none !important;
+    aspect-ratio: auto !important;
     margin: 0 auto !important;
     padding: clamp(20px, 3.2vw, 34px) !important;
     border-radius: 16px !important;
@@ -272,9 +398,14 @@ const INJECTED_CSS = `
   .caption-sizer {
     display: none !important;
   }
+  body.ag-inner-text-page .page.heart-scene {
+    max-width: 960px !important;
+  }
   body.ag-inner-text-page .page.heart-scene .scene {
-    margin-top: clamp(56px, 13dvh, 108px) !important;
-    padding: clamp(14px, 2.4vw, 28px) clamp(16px, 3vw, 32px) !important;
+    max-width: 960px !important;
+    margin-top: 8px !important;
+    padding: clamp(14px, 2.2vw, 26px) clamp(16px, 2.6vw, 30px) !important;
+    overflow: hidden !important;
   }
   body.ag-inner-text-page .page:not(.summary-scene) .scripture,
   body.ag-inner-text-page .page:not(.summary-scene) .scripture.band {
@@ -284,7 +415,10 @@ const INJECTED_CSS = `
     left: auto !important;
     transform: none !important;
     display: block !important;
+    width: 100% !important;
+    height: auto !important;
     min-height: 0 !important;
+    max-height: none !important;
     margin: 0 !important;
     padding: 0 !important;
     border: 0 !important;
@@ -300,14 +434,17 @@ const INJECTED_CSS = `
     flex-direction: row-reverse !important;
     justify-content: safe center !important;
     align-items: flex-start !important;
-    gap: 1.1em !important;
+    gap: 1.05em !important;
+    width: 100% !important;
     max-width: 100% !important;
+    height: auto !important;
     overflow-x: auto !important;
+    overflow-y: hidden !important;
     -webkit-overflow-scrolling: touch !important;
     direction: ltr !important;
     white-space: normal !important;
     text-align: start !important;
-    padding: 6px 6px 10px !important;
+    padding: 4px 4px 6px !important;
   }
   body.ag-inner-text-page .heart-scene #page-title {
     position: static !important;
@@ -324,10 +461,10 @@ const INJECTED_CSS = `
     block-size: auto !important;
     white-space: nowrap !important;
     margin: 0 !important;
-    padding: 0.15em 0 !important;
+    padding: 0.1em 0 !important;
     font-family: "Songti TC", "Noto Serif TC", "PingFang TC", "Noto Sans TC", serif !important;
-    font-size: clamp(1.05rem, 3.2dvh, 1.45rem) !important;
-    line-height: 1.5 !important;
+    font-size: clamp(1rem, 2.8dvh, 1.38rem) !important;
+    line-height: 1.45 !important;
     letter-spacing: 0.08em !important;
   }
   body.ag-inner-text-page .page.heart-scene #verse {
@@ -337,18 +474,71 @@ const INJECTED_CSS = `
     text-orientation: upright !important;
     direction: ltr !important;
     width: auto !important;
-    height: clamp(10.5rem, 48dvh, 22rem) !important;
-    inline-size: clamp(10.5rem, 48dvh, 22rem) !important;
+    height: clamp(15rem, 64dvh, 26rem) !important;
+    inline-size: clamp(15rem, 64dvh, 26rem) !important;
     block-size: max-content !important;
     white-space: pre-line !important;
     text-align: start !important;
     font-family: "Songti TC", "Noto Serif TC", "PingFang TC", "Noto Sans TC", serif !important;
-    font-size: clamp(0.92rem, 2.8dvh, 1.16rem) !important;
-    line-height: 1.85 !important;
-    letter-spacing: 0.06em !important;
+    font-size: clamp(0.9rem, 2.4dvh, 1.12rem) !important;
+    line-height: 1.78 !important;
+    letter-spacing: 0.05em !important;
     -webkit-box-orient: unset !important;
     -webkit-line-clamp: unset !important;
     overflow: visible !important;
+  }
+  @media (orientation: landscape) and (max-height: 520px) {
+    body.ag-inner-text-page main.reader {
+      padding:
+        calc(46px + env(safe-area-inset-top, 0px))
+        max(60px, calc(46px + env(safe-area-inset-right, 0px)))
+        calc(10px + env(safe-area-inset-bottom, 0px))
+        max(60px, calc(46px + env(safe-area-inset-left, 0px))) !important;
+    }
+    body.ag-inner-text-page .page.heart-scene {
+      max-width: none !important;
+      margin: 0 !important;
+    }
+    body.ag-inner-text-page .page.heart-scene .scene {
+      max-width: none !important;
+      margin-top: 0 !important;
+      padding: 10px 14px !important;
+    }
+    body.ag-inner-text-page .heart-scene .verse-body {
+      gap: 0.75em !important;
+      padding: 2px 2px 4px !important;
+    }
+    body.ag-inner-text-page .heart-scene #page-title {
+      font-size: clamp(0.88rem, 3.6dvh, 1.05rem) !important;
+      line-height: 1.38 !important;
+      letter-spacing: 0.05em !important;
+    }
+    body.ag-inner-text-page .page.heart-scene #verse {
+      height: calc(100dvh - 86px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px)) !important;
+      inline-size: calc(100dvh - 86px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px)) !important;
+      font-size: clamp(0.78rem, 3.3dvh, 0.92rem) !important;
+      line-height: 1.56 !important;
+      letter-spacing: 0.03em !important;
+    }
+  }
+  @media (max-width: 719px) and (orientation: portrait) {
+    body.ag-inner-text-page main.reader {
+      padding:
+        calc(max(22px, env(safe-area-inset-top, 0px)) + 102px)
+        max(56px, calc(14px + env(safe-area-inset-right, 0px)))
+        calc(64px + env(safe-area-inset-bottom, 0px))
+        max(56px, calc(14px + env(safe-area-inset-left, 0px))) !important;
+    }
+    body.ag-inner-text-page .page.heart-scene .scene {
+      margin-top: 0 !important;
+      padding: 12px 12px !important;
+    }
+    body.ag-inner-text-page .page.heart-scene #verse {
+      height: clamp(18rem, 58dvh, 26rem) !important;
+      inline-size: clamp(18rem, 58dvh, 26rem) !important;
+      font-size: 0.95rem !important;
+      line-height: 1.72 !important;
+    }
   }
   /* Full-bleed illustrated summary overlays (e.g. Five Aggregates p.51 starry sky, Mindfulness p.110 summary) */
   html body.ag-inner-text-page .page.summary-scene,
@@ -447,30 +637,43 @@ function syncOuterBandClearance() {
     }
   }
 
-  // 2. Keep 「純賞圖」 tucked in the very bottom-right corner (same spot as 「顯示字幕」)
-  // so it covers as little artwork as possible; only lift it above 「完成這本 ✓」 on the final page.
+  // 2. Keep 「自動播放」(bottom-left) and 「純賞圖」(bottom-right) tucked in the bottom corners
+  // so they cover as little artwork as possible; only lift 「純賞圖」 above 「完成這本 ✓」 on the final page.
+  const vh = window.innerHeight;
+  const isShortLandscape = vw > vh && vh <= 520;
+  const baseBottomPx = isShortLandscape ? 8 : 12;
+  if (autoToggle) {
+    autoToggle.style.setProperty('--ag-auto-bottom', `calc(${baseBottomPx}px + env(safe-area-inset-bottom, 0px))`);
+  }
   if (pureToggle) {
-    const vh = window.innerHeight;
-    const isShortLandscape = vw > vh && vh <= 520;
-    let bottomPx = isShortLandscape ? 8 : 12;
+    let bottomPx = baseBottomPx;
     if (nextBtn && nextBtn.classList.contains('is-finish') && !nextBtn.hidden) {
       const nr = nextBtn.getBoundingClientRect();
       bottomPx = Math.max(bottomPx, Math.ceil(vh - nr.top + 8));
     }
     pureToggle.style.setProperty('--ag-pure-bottom', `calc(${bottomPx}px + env(safe-area-inset-bottom, 0px))`);
+  }
 
-    // Reserve right-side breathing room on the bottom scripture band so text never collides with 「純賞圖」.
-    if (scriptureBand) {
-      if (!pureToggle.hidden && document.body.dataset.pure !== 'true') {
-        const pr = pureToggle.getBoundingClientRect();
-        const rightReserve = Math.max(96, Math.ceil(vw - pr.left + 12));
-        const leftReserve = vw >= 720 ? rightReserve : (isShortLandscape ? rightReserve : 16);
+  // Reserve clean left & right breathing room on the bottom scripture band so text never collides
+  // with 「自動播放」(bottom-left) or 「純賞圖」(bottom-right).
+  if (scriptureBand) {
+    const pureActive = document.body.dataset.pure === 'true';
+    if (!pureActive) {
+      const rightReserve =
+        pureToggle && !pureToggle.hidden ? Math.max(96, Math.ceil(vw - pureToggle.getBoundingClientRect().left + 12)) : 16;
+      const leftReserve =
+        autoToggle && !autoToggle.hidden ? Math.max(108, Math.ceil(autoToggle.getBoundingClientRect().right + 12)) : 16;
+      const sym = Math.max(leftReserve, rightReserve);
+      if (vw >= 720 && vw - sym * 2 >= 360) {
+        scriptureBand.style.setProperty('--ag-scripture-pad-r', `${sym}px`);
+        scriptureBand.style.setProperty('--ag-scripture-pad-l', `${sym}px`);
+      } else {
         scriptureBand.style.setProperty('--ag-scripture-pad-r', `${rightReserve}px`);
         scriptureBand.style.setProperty('--ag-scripture-pad-l', `${leftReserve}px`);
-      } else {
-        scriptureBand.style.removeProperty('--ag-scripture-pad-r');
-        scriptureBand.style.removeProperty('--ag-scripture-pad-l');
       }
+    } else {
+      scriptureBand.style.removeProperty('--ag-scripture-pad-r');
+      scriptureBand.style.removeProperty('--ag-scripture-pad-l');
     }
   }
 }
@@ -501,7 +704,7 @@ function collectOuterObstacles() {
   }
 
   if (!pure) {
-    for (const btn of [backLink, tocBtn, pureToggle]) {
+    for (const btn of [backLink, tocBtn, autoToggle, pureToggle]) {
       if (!btn || btn.hidden) continue;
       const r = btn.getBoundingClientRect();
       if (r.width > 1 && r.height > 1) {
@@ -516,10 +719,13 @@ function collectOuterObstacles() {
       const r = nextBtn.getBoundingClientRect();
       controls.push({ left: r.left - 6, right: r.right + 4, top: r.top - 4, bottom: r.bottom + 4 });
     }
-  } else if (pureExit && !pureExit.hidden) {
-    const r = pureExit.getBoundingClientRect();
-    if (r.width > 1 && r.height > 1) {
-      controls.push({ left: r.left - 4, right: r.right + 4, top: r.top - 4, bottom: r.bottom + 4 });
+  } else {
+    for (const btn of [pureExit, autoPlay ? autoToggle : null]) {
+      if (!btn || btn.hidden) continue;
+      const r = btn.getBoundingClientRect();
+      if (r.width > 1 && r.height > 1) {
+        controls.push({ left: r.left - 4, right: r.right + 4, top: r.top - 4, bottom: r.bottom + 4 });
+      }
     }
   }
 
@@ -945,6 +1151,8 @@ function syncFromIframe() {
     nextFinishText.hidden = !isLast;
     nextFinishText.textContent = reviewing ? '複習完畢 ✓' : '完成這本 ✓';
     nextBtn.setAttribute('aria-label', isLast ? (reviewing ? '複習完畢' : '完成這本') : '下一頁');
+    if (autoToggle) autoToggle.hidden = isLast;
+    if (isLast && autoPlay) stopAutoPlay();
   }
 
   if (illustrated || isHeartScene) {
@@ -967,6 +1175,7 @@ function syncFromIframe() {
 
   layoutInnerArtwork();
   avoidOverlayLabelCollisions();
+  if (autoPlay) scheduleAutoPlay();
 }
 
 function goPrev() {
@@ -983,6 +1192,7 @@ function finishBook() {
   if (finishing) return;
   const pos = readInnerPosition();
   if (!pos || pos.index < pos.total - 1) return;
+  stopAutoPlay();
   finishing = true;
   store.savePosition(book.id, pos.index);
   window.SutraZenGameMusic?.prepareNavigation?.();
@@ -1003,33 +1213,41 @@ function finishBook() {
   location.assign('./index.html#map');
 }
 
-function goNext() {
+function goNext({ fromAutoPlay = false } = {}) {
   if (!frameDoc) return;
   const pos = readInnerPosition();
   if (pos && pos.index >= pos.total - 1) {
+    if (fromAutoPlay) {
+      stopAutoPlay();
+      return;
+    }
     audioFx.playLandmarkUnlocked();
     finishBook();
     return;
   }
   const innerNext = frameDoc.getElementById('next');
   if (innerNext && !innerNext.disabled) {
-    audioFx.playSoftUi();
+    if (!fromAutoPlay) audioFx.playSoftUi();
     innerNext.click();
     requestAnimationFrame(syncFromIframe);
   }
 }
 
 prevBtn.addEventListener('click', goPrev);
-nextBtn.addEventListener('click', goNext);
+nextBtn.addEventListener('click', () => goNext());
 
 // Clicking the bottom scripture bar expands the complete scripture & canonical source sheet
 scriptureBand.addEventListener('click', () => {
   audioFx.unlock();
   audioFx.playSoftUi();
+  clearAutoTimer();
   if (!sheetDialog.open) sheetDialog.showModal();
 });
 $('#ag-sheet-close')?.addEventListener('click', () => sheetDialog.close());
 $('#ag-sheet-done')?.addEventListener('click', () => sheetDialog.close());
+sheetDialog.addEventListener('close', () => {
+  if (autoPlay) scheduleAutoPlay({ force: true });
+});
 
 // Chapter / Page jump dialog
 function openToc() {
@@ -1037,6 +1255,7 @@ function openToc() {
   const select = frameDoc.getElementById('page-select');
   if (!select) return;
   audioFx.playSoftUi();
+  clearAutoTimer();
   tocList.replaceChildren();
   const options = [...select.options];
   options.forEach(opt => {
@@ -1057,6 +1276,9 @@ function openToc() {
 
 tocBtn.addEventListener('click', openToc);
 $('#ag-toc-close')?.addEventListener('click', () => tocDialog.close());
+tocDialog.addEventListener('close', () => {
+  if (autoPlay) scheduleAutoPlay({ force: true });
+});
 
 // Keyboard shortcuts on outer document
 function handleKeydown(e) {
@@ -1083,7 +1305,12 @@ function handleKeydown(e) {
 
 window.addEventListener('keydown', handleKeydown);
 window.addEventListener('resize', layoutInnerArtwork);
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) clearAutoTimer();
+  else if (autoPlay) scheduleAutoPlay({ force: true });
+});
 window.addEventListener('pagehide', () => {
+  clearAutoTimer();
   if (finishing) return;
   const pos = readInnerPosition();
   if (pos) store.savePosition(book.id, pos.index);
@@ -1178,6 +1405,8 @@ frameEl.addEventListener('load', () => {
         reviewing,
         fitMode,
         pureMode,
+        autoPlay,
+        lastAutoDelayMs,
         ...currentState,
         sheetOpen: sheetDialog.open,
         scripturePreview: scripturePreview.textContent,
@@ -1185,6 +1414,7 @@ frameEl.addEventListener('load', () => {
       }),
       goNext,
       goPrev,
+      toggleAutoPlay,
       finishBook,
     });
   } catch (err) {

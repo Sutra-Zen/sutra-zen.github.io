@@ -499,12 +499,13 @@ export function createWorldController({
 
   function updateActorContrastMode() {
     const sailing = terrain.isSailing(position);
-    const mode = sailing ? 'boat' : 'walk';
+    const charioting = !sailing && Boolean(terrain.isChariot?.(position));
+    const mode = sailing ? 'boat' : charioting ? 'chariot' : 'walk';
     if (mode !== lastTransport) {
       lastTransport = mode;
       actor.dataset.agTransport = mode;
       if (actorScaleWrap) {
-        actorScaleWrap.style.setProperty('--ag-actor-scale', sailing ? '1.12' : '1.36');
+        actorScaleWrap.style.setProperty('--ag-actor-scale', sailing ? '1.12' : charioting ? '1.18' : '1.36');
       }
     }
   }
@@ -2488,7 +2489,8 @@ export function createWorldController({
         currentBookId: progress.currentBookId,
         currentLandmarkId: progress.currentLandmarkId,
         completedIds: progress.completedIds,
-        transport: terrain.isSailing(position) ? 'boat' : 'walk',
+        transport: terrain.isSailing(position) ? 'boat' : terrain.isChariot?.(position) ? 'chariot' : 'walk',
+        speed: terrain.speedAt(position),
         modelStyle: traveller?.getModelStyle?.() || 'storybook',
         joystickVisible: !stickWrap?.hidden,
         overviewOpen: Boolean(overview?.open),
