@@ -45,35 +45,6 @@
       background: #0d161e !important;
       color: #fff8e8;
     }
-    .ag-pwa-statusbar-guard {
-      display: none;
-    }
-    @media all and (display-mode: standalone) {
-      .ag-pwa-statusbar-guard {
-        display: block;
-        position: fixed;
-        top: 0;
-        left: 0;
-        right: 0;
-        width: 100%;
-        height: max(24px, env(safe-area-inset-top, 0px));
-        background: #0d161e;
-        z-index: 90;
-        pointer-events: none;
-      }
-    }
-    html.ag-standalone .ag-pwa-statusbar-guard {
-      display: block;
-      position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
-      width: 100%;
-      height: max(24px, env(safe-area-inset-top, 0px));
-      background: #0d161e;
-      z-index: 90;
-      pointer-events: none;
-    }
     .city-page.auto-city main#city-main,
     .city-page.auto-city #city-scene-host,
     .mod-city,
@@ -173,7 +144,6 @@
   </style>
 </head>
 <body class="visual-proposal city-page game-shell--city modular-city auto-city">
-  <div class="ag-pwa-statusbar-guard" aria-hidden="true"></div>
   <header class="ag-city-bar" aria-label="城池導覽">
     <div class="ag-city-bar__group">
       <a class="ag-city-btn" href="./index.html#map">← 回到地圖</a>

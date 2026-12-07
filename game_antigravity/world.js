@@ -335,7 +335,7 @@ export function createWorldController({
   }
 
   function movementSpeed() {
-    const speed = terrain.speedAt(position);
+    const speed = terrain.moveSpeedAt ? terrain.moveSpeedAt(position) : terrain.speedAt(position);
     return Number.isFinite(speed) && speed > 0 ? speed : C.speed;
   }
 
@@ -832,8 +832,6 @@ export function createWorldController({
 
   function planPathWithRecovery(startPos, rawTarget) {
     if (!startPos || !rawTarget) return null;
-    const startedAt = performance.now();
-    const BUDGET_MS = 180;
     let target = rawTarget;
     if (!terrain.isWalkable(target.x, target.z, C.footRadius)) {
       const snappedTarget = terrain.nearestWalkable(target, { radius: C.footRadius, maxRadius: 4.5 });
@@ -868,8 +866,8 @@ export function createWorldController({
     const direct = navigation.plan(startPos, target);
     if (direct?.waypoints?.length) return direct;
 
-    // Fast local 2-segment detour around small obstacles (trees/rocks/corners) before giving up
-    if (sailing === targetIsSailing && straightDist > 0.3 && straightDist <= 22 && performance.now() - startedAt < BUDGET_MS) {
+    // Fast local 2-segment detour around small obstacles (trees/rocks/corners) before broader recovery
+    if (sailing === targetIsSailing && straightDist > 0.3 && straightDist <= 22) {
       const mx = (startPos.x + target.x) * 0.5;
       const mz = (startPos.z + target.z) * 0.5;
       const nx = -(target.z - startPos.z) / straightDist;
@@ -890,54 +888,23 @@ export function createWorldController({
       }
     }
 
-    if (performance.now() - startedAt >= BUDGET_MS) return null;
-
+    // Dedicated recovery budget independent of direct-plan latency so a pinched start position never skips dock/open-water recovery.
+    const recoveryStart = performance.now();
+    const RECOVERY_BUDGET_MS = 1200;
     const targetIsLand = !targetIsSailing;
 
     if (sailing) {
-      // 1. Try a small bounded set of nearby open-water / dock anchors (handles boats pinched near piers).
-      const candidates = [];
-      for (const dock of terrain.boardingAreas || []) {
-        if (!dock?.safeWater) continue;
-        const d = Math.hypot(dock.safeWater.x - startPos.x, dock.safeWater.z - startPos.z);
-        if (d <= 22) candidates.push({ pt: dock.safeWater, dist: d, dock });
-      }
-      for (const r of [1.2, 2.8, 5.0]) {
-        for (let i = 0; i < 8; i++) {
-          const a = (i * Math.PI) / 4;
-          const x = startPos.x + Math.cos(a) * r;
-          const z = startPos.z + Math.sin(a) * r;
-          const s = terrain.sample(x, z, { radius: C.footRadius });
-          if (s.walkable && s.transport === 'boat') {
-            candidates.push({ pt: { x, y: s.height ?? 0, z }, dist: r, dock: null });
-          }
-        }
-      }
-      candidates.sort((a, b) => a.dist - b.dist);
-
-      for (const cand of candidates.slice(0, 4)) {
-        if (performance.now() - startedAt >= BUDGET_MS) break;
-        const sub = navigation.plan(cand.pt, target);
-        if (sub?.waypoints?.length) {
-          const lead = interpolateWaypoints(startPos, cand.pt, 0.7);
-          return {
-            ...sub,
-            waypoints: [...lead, ...sub.waypoints],
-            distance: cand.dist + (sub.distance || 0),
-          };
-        }
-      }
-
-      // 2. If already right beside a dock and heading to land, disembark via that dock's valid landing link.
-      if (targetIsLand && Array.isArray(terrain.transportLinks) && performance.now() - startedAt < BUDGET_MS) {
+      // 1. If already right beside a dock and heading to land, disembark via that dock's valid landing link first (fast pure-land plan).
+      if (targetIsLand && Array.isArray(terrain.transportLinks)) {
         const landingLinks = terrain.transportLinks
           .filter(link => link.modeFrom === 'boat' && link.modeTo === 'walk' && terrain.validTransportLink?.(link))
           .map(link => ({ link, dist: Math.hypot(link.from.x - startPos.x, link.from.z - startPos.z) }))
-          .filter(item => item.dist <= 24)
+          .filter(item => item.dist <= 28)
           .sort((a, b) => a.dist - b.dist);
 
-        for (const { link, dist } of landingLinks.slice(0, 2)) {
-          if (performance.now() - startedAt >= BUDGET_MS) break;
+        for (let idx = 0; idx < Math.min(2, landingLinks.length); idx++) {
+          if (idx > 0 && performance.now() - recoveryStart >= RECOVERY_BUDGET_MS) break;
+          const { link, dist } = landingLinks[idx];
           const landPlan = navigation.plan(link.to, target);
           if (landPlan?.waypoints?.length) {
             const lead = dist > 0.35 ? interpolateWaypoints(startPos, link.from, 0.7) : [];
@@ -960,7 +927,41 @@ export function createWorldController({
           }
         }
       }
-    } else if (performance.now() - startedAt < BUDGET_MS) {
+
+      // 2. Try a small bounded set of nearby open-water / dock anchors (handles boats pinched near piers).
+      const candidates = [];
+      for (const dock of terrain.boardingAreas || []) {
+        if (!dock?.safeWater) continue;
+        const d = Math.hypot(dock.safeWater.x - startPos.x, dock.safeWater.z - startPos.z);
+        if (d <= 28) candidates.push({ pt: dock.safeWater, dist: d, dock });
+      }
+      for (const r of [1.2, 2.8, 5.0]) {
+        for (let i = 0; i < 8; i++) {
+          const a = (i * Math.PI) / 4;
+          const x = startPos.x + Math.cos(a) * r;
+          const z = startPos.z + Math.sin(a) * r;
+          const s = terrain.sample(x, z, { radius: C.footRadius });
+          if (s.walkable && s.transport === 'boat') {
+            candidates.push({ pt: { x, y: s.height ?? 0, z }, dist: r, dock: null });
+          }
+        }
+      }
+      candidates.sort((a, b) => a.dist - b.dist);
+
+      for (let idx = 0; idx < Math.min(4, candidates.length); idx++) {
+        if (idx > 0 && performance.now() - recoveryStart >= RECOVERY_BUDGET_MS) break;
+        const cand = candidates[idx];
+        const sub = navigation.plan(cand.pt, target);
+        if (sub?.waypoints?.length) {
+          const lead = interpolateWaypoints(startPos, cand.pt, 0.7);
+          return {
+            ...sub,
+            waypoints: [...lead, ...sub.waypoints],
+            distance: cand.dist + (sub.distance || 0),
+          };
+        }
+      }
+    } else {
       // On land: recover gently if standing right on a tight edge/corner.
       const open = terrain.nearestWalkable(startPos, { radius: C.footRadius, maxRadius: 2.6 });
       if (open && !terrain.isSailing(open)) {
@@ -2490,7 +2491,7 @@ export function createWorldController({
         currentLandmarkId: progress.currentLandmarkId,
         completedIds: progress.completedIds,
         transport: terrain.isSailing(position) ? 'boat' : terrain.isChariot?.(position) ? 'chariot' : 'walk',
-        speed: terrain.speedAt(position),
+        speed: movementSpeed(),
         modelStyle: traveller?.getModelStyle?.() || 'storybook',
         joystickVisible: !stickWrap?.hidden,
         overviewOpen: Boolean(overview?.open),
