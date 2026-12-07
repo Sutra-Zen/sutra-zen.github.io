@@ -8,10 +8,22 @@ export function isTouchPrimaryDevice() {
   return coarse && !fineHover;
 }
 
+export const SUPPORTED_LANGS = ['zh-Hant', 'zh-Hans', 'en', 'ja'];
+
+export function normalizeLang(raw) {
+  if (!raw || typeof raw !== 'string') return 'zh-Hant';
+  const v = raw.trim().toLowerCase();
+  if (v === 'zh-hans' || v === 'zh-cn' || v === 'zh-sg' || v === 'hans') return 'zh-Hans';
+  if (v === 'en' || v.startsWith('en-')) return 'en';
+  if (v === 'ja' || v === 'jp' || v === 'jpn' || v.startsWith('ja-')) return 'ja';
+  return 'zh-Hant';
+}
+
 const defaults = () => ({
   sfx: true,
   joystick: isTouchPrimaryDevice(),
   readerFit: 'cover',
+  lang: 'zh-Hant',
 });
 
 export function loadPrefs() {
@@ -23,6 +35,7 @@ export function loadPrefs() {
       sfx: typeof raw.sfx === 'boolean' ? raw.sfx : base.sfx,
       joystick: typeof raw.joystick === 'boolean' ? raw.joystick : base.joystick,
       readerFit: raw.readerFit === 'contain' ? 'contain' : 'cover',
+      lang: typeof raw.lang === 'string' ? normalizeLang(raw.lang) : base.lang,
     };
   } catch {
     return base;

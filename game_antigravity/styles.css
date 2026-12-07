@@ -1578,6 +1578,27 @@ body.ag-story-open #ag-hud {
   cursor: pointer;
 }
 
+.ag-lang-group {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.ag-lang-btn[aria-pressed="true"] {
+  background: linear-gradient(180deg, #f3cd7a, #d89b32);
+  color: #211608;
+  border-color: rgba(255, 240, 194, 0.9);
+  font-weight: 700;
+  box-shadow: 0 3px 12px rgba(216, 155, 50, 0.32);
+}
+
+.ag-settings__hint {
+  margin: 4px 0 0;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: rgba(244, 236, 222, 0.72);
+}
+
 /* ---------- Responsive Mobile & Landscape ---------- */
 @media (max-width: 900px) {
   .ag-timeline__list {

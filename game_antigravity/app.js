@@ -337,12 +337,22 @@ document.addEventListener('pointerdown', e => {
 });
 
 // Settings modal
+const LANG_LABELS = {
+  'zh-Hant': '繁體中文',
+  'zh-Hans': '简体中文',
+  en: 'English',
+  ja: '日本語',
+};
+
 function syncSettingsUI() {
   const prefs = loadPrefs();
   const sfxInput = $('#ag-pref-sfx');
   const joyInput = $('#ag-pref-joystick');
   if (sfxInput) sfxInput.checked = prefs.sfx;
   if (joyInput) joyInput.checked = prefs.joystick;
+  for (const btn of document.querySelectorAll('.ag-lang-btn')) {
+    btn.setAttribute('aria-pressed', String(btn.dataset.lang === prefs.lang));
+  }
 }
 
 function openSettings() {
@@ -360,6 +370,19 @@ function openSettings() {
 titleSettingsBtn?.addEventListener('click', openSettings);
 $('#ag-btn-settings')?.addEventListener('click', openSettings);
 $('#ag-settings-close')?.addEventListener('click', () => settingsDialog.close());
+
+for (const btn of document.querySelectorAll('.ag-lang-btn')) {
+  btn.addEventListener('click', () => {
+    const lang = btn.dataset.lang || 'zh-Hant';
+    savePrefs({ lang });
+    syncSettingsUI();
+    audioFx.playSoftUi();
+    if (settingsStatus) {
+      settingsStatus.textContent = `已切換語言為：${LANG_LABELS[lang] || lang}（打開《四聖諦》繪本立即生效）`;
+      settingsStatus.hidden = false;
+    }
+  });
+}
 
 $('#ag-pref-sfx')?.addEventListener('change', e => {
   savePrefs({ sfx: Boolean(e.currentTarget.checked) });
