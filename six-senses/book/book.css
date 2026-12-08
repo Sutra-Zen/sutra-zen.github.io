@@ -1,0 +1,202 @@
+/* Wide clean plates retain the exact original center-image coordinates. */
+.scene.has-wide-art { overflow: hidden; }
+#wide-art {
+  position: absolute;
+  z-index: 0;
+  left: var(--wide-art-x, 50%);
+  top: var(--wide-art-y, 50%);
+  width: var(--wide-art-w, 161.235%);
+  height: var(--wide-art-h, 100%);
+  max-width: none;
+  max-height: none;
+  transform: translate(-50%, -50%);
+  display: block;
+  object-fit: fill;
+  pointer-events: none;
+  user-select: none;
+}
+#wide-art[hidden],
+html body.ag-inner-illustrated .page .scene #wide-art[hidden] {
+  display: none !important;
+}
+.scene.has-wide-art #art-frame,
+.scene.has-wide-art #art-layer { background: transparent; }
+.scene.has-wide-art #art { opacity: 0; background: transparent; }
+
+/* A four-panel page extends its left/right halves into the corresponding
+   wings. Top and bottom wings remain independently dimmed with their panel. */
+.scene.has-wide-art .picture-panel-focus { overflow: visible; }
+.scene.has-wide-art .picture-panel-focus > [data-panel="tl"]::before,
+.scene.has-wide-art .picture-panel-focus > [data-panel="bl"]::before,
+.scene.has-wide-art .picture-panel-focus > [data-panel="tr"]::after,
+.scene.has-wide-art .picture-panel-focus > [data-panel="br"]::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  height: 100%;
+  width: 100vw;
+  background: rgb(5 12 20 / 76%);
+}
+.scene.has-wide-art .picture-panel-focus > [data-panel="tl"]::before,
+.scene.has-wide-art .picture-panel-focus > [data-panel="bl"]::before { right: 100%; }
+.scene.has-wide-art .picture-panel-focus > [data-panel="tr"]::after,
+.scene.has-wide-art .picture-panel-focus > [data-panel="br"]::after { left: 100%; }
+.scene.has-wide-art .picture-panel-focus > .active::before,
+.scene.has-wide-art .picture-panel-focus > .active::after { background: transparent; }
+
+/* Paint each comic half and its wing as one RGBA rectangle. The original
+   span rectangles and the central four-panel dividers stay unchanged. */
+.scene.has-wide-art #art-frame:is([data-scene="eye"], [data-scene="ear"], [data-scene="nose"], [data-scene="tongue"], [data-scene="body"], [data-scene="mind"]) .picture-panel-focus > span {
+  background: transparent;
+}
+.scene.has-wide-art #art-frame:is([data-scene="eye"], [data-scene="ear"], [data-scene="nose"], [data-scene="tongue"], [data-scene="body"], [data-scene="mind"]) .picture-panel-focus > [data-panel="tl"]::before,
+.scene.has-wide-art #art-frame:is([data-scene="eye"], [data-scene="ear"], [data-scene="nose"], [data-scene="tongue"], [data-scene="body"], [data-scene="mind"]) .picture-panel-focus > [data-panel="bl"]::before {
+  right: 0;
+  width: calc(100% + 100vw);
+}
+.scene.has-wide-art #art-frame:is([data-scene="eye"], [data-scene="ear"], [data-scene="nose"], [data-scene="tongue"], [data-scene="body"], [data-scene="mind"]) .picture-panel-focus > [data-panel="tr"]::after,
+.scene.has-wide-art #art-frame:is([data-scene="eye"], [data-scene="ear"], [data-scene="nose"], [data-scene="tongue"], [data-scene="body"], [data-scene="mind"]) .picture-panel-focus > [data-panel="br"]::after {
+  left: 0;
+  width: calc(100% + 100vw);
+}
+
+#art-scene-labels {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  user-select: none;
+}
+/* These inscriptions replace baked words, so the existing comic mask must
+   dim them with their own panel. The two montage scenes keep their layer. */
+.scene.has-wide-art #art-frame:is([data-scene="eye"], [data-scene="ear"], [data-scene="nose"], [data-scene="tongue"], [data-scene="body"], [data-scene="mind"]) #art-scene-labels {
+  z-index: 0;
+}
+.scene-art-label {
+  position: absolute;
+  transform: translate(-50%, -50%) rotate(var(--rot, 0deg));
+  text-align: center;
+  line-height: 1.08;
+  white-space: nowrap;
+  font-weight: 750;
+  color: rgba(61, 40, 19, .92);
+  mix-blend-mode: multiply;
+  text-shadow: 0 .03em 0 rgba(255, 242, 215, .3);
+}
+.scene-art-label--sign { font-family: "Noto Sans TC", "Yu Gothic", sans-serif; }
+.scene-art-label--stone { font-family: "Songti TC", "Yu Mincho", Georgia, serif; }
+.scene-art-label--glow {
+  color: #fff0bd;
+  mix-blend-mode: normal;
+  text-shadow: 0 0 .25em #9b4b14, 0 .04em .08em #2b100b;
+}
+#overlay-labels > span ruby,
+.scene-art-label ruby { ruby-align: center; }
+#overlay-labels > span rt,
+.scene-art-label rt {
+  font-size: .36em;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0;
+}
+/* Optional art-specific teaching tone is removed with its derived anchor
+   whenever the original-image fallback is shown. Font metrics stay native. */
+#overlay-labels > span[data-teaching-art-tone="light"] {
+  color: #fff2ce !important;
+  text-shadow: 0 .035em .08em rgb(44 24 10 / 85%), 0 0 .12em rgb(44 24 10 / 45%);
+}
+
+/* Only translated overlays change font metrics; native zh-Hant coordinates
+   and glyph sizes remain exactly as authored. */
+html[lang="en"] #overlay-labels > span:not(.window-label) {
+  max-width: 29cqw;
+  width: max-content;
+  white-space: pre-line;
+  text-align: center;
+  line-height: 1.08;
+  font-size: clamp(9px, calc(var(--original-overlay-size, 4.4cqw) * .55), 29px) !important;
+}
+html[lang="en"] #overlay-labels > span[data-label-kind="consciousness"] {
+  max-width: 25cqw;
+  font-size: clamp(8px, calc(var(--original-overlay-size, 4.4cqw) * .44), 24px) !important;
+}
+html[lang="en"] #overlay-labels > .window-label {
+  width: max-content;
+  max-width: 13cqw;
+  white-space: pre-line;
+  text-align: center;
+  line-height: 1.05;
+  font-size: clamp(7px, 1.62cqw, 18px) !important;
+}
+html[lang="ja"] #overlay-labels > span:not(.window-label) {
+  max-width: 29cqw;
+  width: max-content;
+  white-space: normal;
+  text-align: center;
+  line-height: 1.12;
+  font-size: clamp(10px, calc(var(--original-overlay-size, 4.4cqw) * .68), 34px) !important;
+}
+html[lang="ja"] #overlay-labels > .window-label {
+  max-width: 13cqw;
+  white-space: nowrap;
+  text-align: center;
+  line-height: 1.12;
+  font-size: clamp(9px, 2.25cqw, 23px) !important;
+}
+/* The translated station placards need room below the longer Japanese
+   caption band. This art-specific metric never changes the fallback image. */
+html[lang="ja"] .scene.has-wide-art #art-frame[data-scene="station"] #overlay-labels > span {
+  font-size: clamp(10px, 1.75cqw, 24px) !important;
+}
+/* These short ruby phrases fit on one line within a comic half-panel.
+   Preserve the original anchors while keeping all ink below its top edge. */
+html[lang="ja"] #overlay-labels > [data-label-kind="contact-result"] {
+  white-space: nowrap;
+}
+html[lang="ja"] #overlay-labels > [data-label-kind="contact-result"] br {
+  display: none;
+}
+html[lang="en"] .scene-art-label { white-space: normal; }
+/* The four-line speech bubble must still fit after caption-band avoidance. */
+html[lang="en"] .scene-art-label[data-art-label="happy-cartoon"],
+html[lang^="zh-Hant"] .scene-art-label[data-art-label="happy-cartoon"] {
+  font-size: 1.35cqw !important;
+  line-height: 1.05;
+}
+#editorial-source-link {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+
+/* Keep the shared readers' existing CJK heart presentation, with horizontal
+   English prose as in the two completed four-language editions. */
+html[lang="en"] .heart-scene .verse-body {
+  display: block;
+  direction: ltr;
+  white-space: normal;
+  overflow-x: hidden;
+  overflow-y: auto;
+  text-align: left;
+  padding: 6px 10px;
+}
+html[lang="en"] .heart-scene #page-title {
+  display: block;
+  writing-mode: horizontal-tb;
+  text-orientation: mixed;
+  margin: 0 0 .55em;
+  padding: 0;
+  font-size: clamp(1.08rem, 2.6vw, 1.38rem);
+}
+html[lang="en"] .heart-scene #verse {
+  display: block;
+  writing-mode: horizontal-tb;
+  text-orientation: mixed;
+  inline-size: auto;
+  block-size: auto;
+  width: 100%;
+  height: auto;
+  white-space: pre-line;
+  line-height: 1.68;
+  font-size: clamp(.92rem, 1.9vw, 1.08rem);
+}

@@ -1,0 +1,436 @@
+{
+  "schema": 1,
+  "bookId": "six-senses",
+  "result": "pass",
+  "baselineCommit": "487a346ce3b4d258f4d73572c3a0efc8cb1a66e4",
+  "pageCount": 115,
+  "languages": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+  ],
+  "browser": "Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)",
+  "playwright": "1.57.0",
+  "matrix": {
+    "cases": [
+      {
+        "language": "zh-Hant",
+        "fixture": "phone",
+        "viewport": [
+          852,
+          393
+        ],
+        "deviceScaleFactor": 3,
+        "safeArea": {
+          "left": 59,
+          "right": 59,
+          "top": 0,
+          "bottom": 21
+        },
+        "pages": 115,
+        "screenshots": 28,
+        "result": "pass"
+      },
+      {
+        "language": "zh-Hans",
+        "fixture": "phone",
+        "viewport": [
+          852,
+          393
+        ],
+        "deviceScaleFactor": 3,
+        "safeArea": {
+          "left": 59,
+          "right": 59,
+          "top": 0,
+          "bottom": 21
+        },
+        "pages": 115,
+        "screenshots": 28,
+        "result": "pass"
+      },
+      {
+        "language": "en",
+        "fixture": "phone",
+        "viewport": [
+          852,
+          393
+        ],
+        "deviceScaleFactor": 3,
+        "safeArea": {
+          "left": 59,
+          "right": 59,
+          "top": 0,
+          "bottom": 21
+        },
+        "pages": 115,
+        "screenshots": 28,
+        "result": "pass"
+      },
+      {
+        "language": "ja",
+        "fixture": "phone",
+        "viewport": [
+          852,
+          393
+        ],
+        "deviceScaleFactor": 3,
+        "safeArea": {
+          "left": 59,
+          "right": 59,
+          "top": 0,
+          "bottom": 21
+        },
+        "pages": 115,
+        "screenshots": 28,
+        "result": "pass"
+      },
+      {
+        "language": "zh-Hant",
+        "fixture": "ipad",
+        "viewport": [
+          1180,
+          820
+        ],
+        "deviceScaleFactor": 2,
+        "safeArea": null,
+        "pages": 115,
+        "screenshots": 28,
+        "result": "pass"
+      },
+      {
+        "language": "zh-Hans",
+        "fixture": "ipad",
+        "viewport": [
+          1180,
+          820
+        ],
+        "deviceScaleFactor": 2,
+        "safeArea": null,
+        "pages": 115,
+        "screenshots": 28,
+        "result": "pass"
+      },
+      {
+        "language": "en",
+        "fixture": "ipad",
+        "viewport": [
+          1180,
+          820
+        ],
+        "deviceScaleFactor": 2,
+        "safeArea": null,
+        "pages": 115,
+        "screenshots": 28,
+        "result": "pass"
+      },
+      {
+        "language": "ja",
+        "fixture": "ipad",
+        "viewport": [
+          1180,
+          820
+        ],
+        "deviceScaleFactor": 2,
+        "safeArea": null,
+        "pages": 115,
+        "screenshots": 28,
+        "result": "pass"
+      }
+    ],
+    "totalPageChecks": 920,
+    "screenshots": 224,
+    "consoleAndPageErrors": 0,
+    "httpErrorsIncluding404": 0,
+    "requestFailures": 0,
+    "layoutOrGlyphFindings": 0,
+    "limitedPlacements": 0,
+    "teachingAndInscriptionObservations": 2440,
+    "sceneArtIDs": [
+      "body-remember-warmth",
+      "collage-disappear",
+      "collage-episode",
+      "collage-remember",
+      "collage-teacher",
+      "ear-dislikes-me",
+      "ear-likes-me",
+      "eye-love-cartoon",
+      "eye-one-more",
+      "happy-best-friend",
+      "happy-cartoon",
+      "mind-best-friend",
+      "mind-why-separate",
+      "nose-favourite-scent",
+      "nose-why-wither",
+      "tongue-save-cake"
+    ],
+    "minimumSceneArtFontCSSPx": 7.46,
+    "exactFourPanelStructureStates": 568,
+    "sourceStable": true,
+    "qaSourceStable": true
+  },
+  "supplemental": {
+    "languagePriorityCases": 7,
+    "controlsSourceAndFiniteBookmarkCases": 8,
+    "controlledCollageDecodeFallbackCases": 1,
+    "mappedTeachingFallbackSceneContexts": 20,
+    "mappedTeachingTerms": 10,
+    "mappedTeachingFallbackSnapshots": 128,
+    "treeToneAndJAStationFontFallbackSnapshots": 22,
+    "portraitCases": 6,
+    "portraitViewports": [
+      [
+        393,
+        852
+      ],
+      [
+        820,
+        1180
+      ]
+    ],
+    "portraitLanguages": [
+      "zh-Hant",
+      "en",
+      "ja"
+    ],
+    "sameDOMResizeLanguages": 4,
+    "sameDOMResizeCuesPerLanguage": 17,
+    "sameDOMResizeSnapshots": 204,
+    "englishPortraitHeartDocumentScrollAndSource": true,
+    "physicalPinchGestureTested": false,
+    "result": "pass"
+  },
+  "safeAreaMethod": {
+    "phoneFixture": [
+      852,
+      393
+    ],
+    "insetsCSSPx": {
+      "left": 59,
+      "right": 59,
+      "top": 0,
+      "bottom": 21
+    },
+    "method": "Test-only response interception replaces only env(safe-area-inset-*) tokens in served HTML/JS/CSS. Product bytes are unchanged. Per-response original/served SHA256 and replacement counts are in each phone case. No generic layout overrides.",
+    "ipadFixture": [
+      1180,
+      820
+    ],
+    "ipadSafeAreaOverrides": false
+  },
+  "preservation": {
+    "checks": 11,
+    "traditionalCanonicalScenesAndAll115PagesBytePreserved": true,
+    "traditionalNoscriptBytePreserved": true,
+    "all13EmbeddedOriginalJPEGBytesPreserved": true,
+    "traditional16OriginalInscriptionWordsPreserved": true,
+    "relativeGuideAnchorsPreserved": true,
+    "originalFrameLayerAndPaintGeometryPreserved": true,
+    "explicitWideOnlyLayoutMapSourceBound": true,
+    "googleVerificationSHA256": "05359eab14af74d4d9e757d4c4c179ee57c1c455986e09c0bebbdee637f86225",
+    "authorizedChangedPathsOnly": true
+  },
+  "artwork": {
+    "plates": 13,
+    "deliveryPixels": [
+      2612,
+      1080
+    ],
+    "reconstructionChecks": 257,
+    "portableManifestChecks": 156,
+    "all13RawCropLanczosJPEGBytesReproduced": true,
+    "all13ProgressiveJPEG444": true,
+    "centralStoryAndObjectReview": "All13 raw stories and all13 actual phone/iPad Hant renders personally reviewed; dense labels, both montages, station, Heart and credits reviewed in all8 variants. Explicit artifact-bound independent critical facial/paw regions pass all final glyph checks.",
+    "originalCenterRGBPolicy": "Superseded by author-authorized full-plate redraw; original center frame geometry and narrative content remain the criterion.",
+    "summaryScene": "N/A: original Six Senses has no summary/starfield scene"
+  },
+  "comicMaskSeam": {
+    "exactTestedRuleSHA256": "4efccece9334b30556dcaea7e960b999f1055fb72e305151ac15113382153058",
+    "controlledStates": 68,
+    "alphaChecks": 72,
+    "activeOuterEdgeChangedPixels": 0,
+    "unrelatedNativeAndWingInteriorChangedPixels": 0,
+    "fourMontageControlsPixelIdentical": true,
+    "expectedExistingGlassControlPaintChange": "At most1 RGB unit only inside unchanged actual button/arrow bounds from existing blur(10px)/blur(8px) recompositing. Captured computed filters/geometry unchanged. Original stricter whole-screenshot assumption and findings retained.",
+    "actualProductEye21SpotsMatchAcceptedReference": true
+  },
+  "integrity": {
+    "wholeSuiteFiles": 62,
+    "productReaderAndQAHashesBeforeAfterIdentical": true,
+    "productHashes": {
+      "six-senses/book/art-layout.json": "2496edce76291f2891e04e68253eb930f4b783be4567d0d6618b4bd4fa4aa93a",
+      "six-senses/book/artwork-provenance.json": "902fae0858dd43abdd9c9a64d18cc09407892c40b724acade1ed1bee6f14faed",
+      "six-senses/book/book.css": "8d0dc2c621d0b0ea1de0f64bc79bd43423792520c7cf1548c085df5c0721f8fa",
+      "six-senses/book/book.js": "45952805ec275cab309f92699a16c3465716bb0e3af2e1532f5aafa8d708353f",
+      "six-senses/book/i18n.js": "199983b7e1b55abecc5c66e2b885218570d5b7991aefa70dfc1e8128ba34fa1d",
+      "six-senses/book/images/wide/body-wide.jpg": "ecf3d2c3c9938dbfde2d3a9e163e302d6a81126d402e852dd035309fee7fcf61",
+      "six-senses/book/images/wide/collage-wide.jpg": "4a7d5285c76b26f32401c6f16fe05ae49708b3fb2490149c5df8823028d21079",
+      "six-senses/book/images/wide/ear-wide.jpg": "c1e58f5f9ad4b8f4d079bdcd2db332b27b03d6a817850a83b6060de0fa8007ff",
+      "six-senses/book/images/wide/eye-wide.jpg": "c16091607d0d280e36c906d410905274e800346d738f09deaba36a7e00c692f8",
+      "six-senses/book/images/wide/fish_bind-wide.jpg": "9e89e7e4fdf0cd4bf6088d3f4b5dbb3a45c62e5c46372a837f1ce63551fdeb46",
+      "six-senses/book/images/wide/fish_free-wide.jpg": "00bf1230f2389d2878bcc5215ecc0da86f473f37b7ad38a8debb331753f42561",
+      "six-senses/book/images/wide/happy-wide.jpg": "0bd9718665184f871d4006252f9159322eed862855a9febb175fa8c895d53f87",
+      "six-senses/book/images/wide/mind-wide.jpg": "abdaedc82a47fa04ed9bb413f7d70a8ff89a1f564630b6466e8bdf4ce25ad4f1",
+      "six-senses/book/images/wide/nose-wide.jpg": "2770b370a01b1d816f347abc66f4e26498da8e0866b8f819b6fb55cd61185ab0",
+      "six-senses/book/images/wide/six-wide.jpg": "52ef34d27705708b70b8add72ca0c4179d4924b79f1d65d95204a7f6608ee618",
+      "six-senses/book/images/wide/station-wide.jpg": "dc8b899eb6e33d15239a191b2e4c29011a41f1d61cbf46f323f1e163f5d46f0c",
+      "six-senses/book/images/wide/tongue-wide.jpg": "3cbe5ff1f2bef42cd47dca3c382bee5025993bb689a8af0d10c89da6a40b9046",
+      "six-senses/book/images/wide/tree-wide.jpg": "0263ecd07d0839919ec6a095d22fc05d16cacc3edc5d8964ccb941392f42a882",
+      "six-senses/book/index.html": "d99db64cc3894fedac08e7b198c3712b0651102e0cb8a50d00c63eb7f7d8c813",
+      "six-senses/book/panel-focus-data.js": "4d45968efaf2bfdc5e9e66eee1663c2f5257a82f4ad76dea58c056a4ce41de90",
+      "six-senses/book/sources.json": "966547f9e634b2b20eaaf7b8bbc04a5b8e59ef18f054e4e678af52d3eccfd2e6",
+      "game_antigravity/reader.js": "94013c86a1edfc90aa3b522964d19667d83f85365dc0498b2e8b92aecbecd5a5",
+      "game_antigravity/reader.css": "72c6e63c198fa4f33a93108faf701012d0c68061208201ff88625b43364742cf",
+      "game_antigravity/app.js": "b5882f031f122540a6bb2ace28fb9cbb1de697b55acddd31d472a7a506dad6eb",
+      "game_antigravity/index.html": "29b75b8a680a77d8b623ac9f14250593cf7e5a5db05f8a49f7d4586eb43743ba",
+      "game_antigravity/reader.html": "9bac5089a3b5c9e30215b5f3fd99a7c6dfe97fea4f960024651d1a0462cec5b6"
+    }
+  },
+  "evidence": [
+    {
+      "path": "final-4/report.json",
+      "sha256": "be559d2e4a8d2afd47728f37e7261865564ef3452ec09167049f996cda2246ba"
+    },
+    {
+      "path": "final-4/mask-structure-proof.json",
+      "sha256": "cf3a3a7219ab2828342ea2d554faed28ae6a9d06b8812cbe3dcaaece773f6f47"
+    },
+    {
+      "path": "final-4-suite-integrity/before.json",
+      "sha256": "93bbd971bf4eb65cd79376b4255fbe08de54f2040c699d611263afeba54221aa"
+    },
+    {
+      "path": "final-4-suite-integrity/after.json",
+      "sha256": "bcfbf4f5031e452fa61409da4c0f0ebab7cd1083e6c33205e13fe83ecec4af95"
+    },
+    {
+      "path": "supplemental-final-4/report.json",
+      "sha256": "3ad2c986cf771da91bd0ea56a7a4cc058e15ccb7c90b196a638bb0f3f5716cf0"
+    },
+    {
+      "path": "teaching-map-fallback-final-4/report.json",
+      "sha256": "c1d5eb5e276b57ec9535af796e9a57b04c31337f5c64ad67ede0d198f5951877"
+    },
+    {
+      "path": "derived-fallback-final-4/report.json",
+      "sha256": "be6fe6c546573b4b7904416d9dc25e731a87ec8cdde4ce88da0a2efec1e42db9"
+    },
+    {
+      "path": "portrait-final-4/report.json",
+      "sha256": "13e7ee98cacc371299bdd22fd8da80c9eece2cdec1e6b99198451e181a63d215"
+    },
+    {
+      "path": "resize-fit-final-4/report.json",
+      "sha256": "742399c3ddffe68a41e9f02e5ac0cf1a8fcc1d049e49a3b12d0959ec0ddc3407"
+    },
+    {
+      "path": "redraw-asset-proof-final-6.json",
+      "sha256": "02f6da25028ffe89c6cfa29e2f37054e865f7bb7700adf75363674b90685288f"
+    },
+    {
+      "path": "static-final-4/report.json",
+      "sha256": "4e14ef7a1a65f384e0b55948dc258ed9d5bae66580f98926e6f7aa169c6ccc62"
+    },
+    {
+      "path": "final-4-visual-review/review.json",
+      "sha256": "82a9383acf22cdbd3f8c0470205162c5d799d7caaf56b79b1309e65f97cdad2e"
+    },
+    {
+      "path": "product-seam-final-3/report.json",
+      "sha256": "10252a27792d82cd3f7c12f3dd361450db79d7f35f9ede4b7aed8d8503d6dabd"
+    },
+    {
+      "path": "comic-seam-probe-2/report.json",
+      "sha256": "dbb0afec26c8f63074270bc5d963484fddcac24b85ef72abd4561fbeb7840ccf"
+    },
+    {
+      "path": "comic-seam-probe-2/filter-trace.json",
+      "sha256": "edea529ff9d061532a35c1be5ce0928c225a97107517b399ec9bb32d0a5ab22c"
+    },
+    {
+      "path": "comic-seam-probe-2/pixel-proof-filter-aware.json",
+      "sha256": "f3acdc0b5eb09f4e341e64cdc39a1ce75478575378eeaa6496e71bbd97da819f"
+    },
+    {
+      "path": "harness-review/continuous-mask-negatives.json",
+      "sha256": "ec5edeeebc491fb003c8e0a91cacf46ab9946cbe3a8797cd960dbf0ef73bae55"
+    },
+    {
+      "path": "credits-button-paint-check-final-4/report.json",
+      "sha256": "f769bc7a1f1164ab7d178942e901e5529e52f465ba1bd1abafa1cbd4b9d97715"
+    },
+    {
+      "path": "heart-portrait-document-scroll-final-4/report.json",
+      "sha256": "e7eac25d93c7e8b92290592b1f5f5aa28f7e515ce50e9a45cb7223a4f10e069f"
+    }
+  ],
+  "supersededEvidence": {
+    "final-1": "Author-approved full redraw superseded partial old art run. Original Range-only false-positive reports retained with calibrated actual glyph proof.",
+    "final-2": "920 objective checks passed, then real manual teaching-object occlusion/mask-layer issues and standalone favicon404 were found and fixed; overall acceptance superseded.",
+    "final-3": "109 pages retained; QA-only finite CSS/content/display guard hardening required a clean rerun, no product failure.",
+    "comic-seam-probe-1": "Rejected screenshot-ID naming collision; no acceptance claimed.",
+    "comic-seam-probe-2/pixel-proof.json": "Strict screenshot identity findings preserved, then independently attributed to existing glass control blur without relaxing art/glyph/core thresholds."
+  },
+  "limitations": [
+    "Headless Chromium high-DPI touch simulation, not physical iPhone/iPad Safari.",
+    "Safe-area values are test fixtures; physical device/notch and physical pinch gesture behavior remain untested.",
+    "Source links were actually tapped and their canonical navigation requests verified; external provider availability was not asserted."
+  ],
+  "pendingProductOrQAFindings": [],
+  "validatedOn": "2026-12-08",
+  "dateTimezone": "Asia/Taipei",
+  "evidenceAvailability": "Evidence paths and hashes identify reports retained in the task QA artifacts. They are not bundled book files, public URLs, or runtime dependencies.",
+  "metadataGeneratedAfterBrowserSuite": true,
+  "canonicalTextChecks": {
+    "i18nSHA256": "199983b7e1b55abecc5c66e2b885218570d5b7991aefa70dfc1e8128ba34fa1d",
+    "paliParallelQuotes": {
+      "en": {
+        "result": "pass",
+        "pages": 109,
+        "uniqueVerbatimExcerpts": 20,
+        "translator": "Bhikkhu Sujato",
+        "provider": "SuttaCentral",
+        "license": "CC0",
+        "independentReportSHA256": "63754cd68eda749f29b12de309607d71566ad6682e0106abc1b3693d3eb27184"
+      },
+      "ja": {
+        "result": "pass",
+        "pages": 109,
+        "uniqueVerbatimExcerpts": 22,
+        "verifiedOfficialSources": 8,
+        "translator": "関西パーリ語実習会",
+        "provider": "SuttaCentral",
+        "license": "CC BY-NC-ND 3.0",
+        "independentReportSHA256": "ceb46b20439741344708bcb932f75811e4607fa00460236f8c16d9bc047c8760"
+      }
+    },
+    "heartSutra": {
+      "result": "pass",
+      "pages": 4,
+      "basis": "Approved English/Japanese five-aggregates/book/i18n.js edition with SAT sources; not attributed to Sujato or Kansai.",
+      "approvedReferenceSHA256": "d37fa1155f00d0038c3933236dc80adaf1f1286fe7fa7a4d41dac305f85f16d5",
+      "englishTextSHA256": "5f5f52e9ee0cd60f43da073815e21da10d608e975328cb28d83ce20e807b8e86",
+      "japaneseTextSHA256": "9a22dfaec035ba83e06f3ee7c01e729330bdc37d49b0f3626581a8ec7cadf965",
+      "englishHorizontal": true
+    },
+    "traditionalContentAndRelativeLinksUnchanged": true
+  },
+  "requiredStaticChecks": {
+    "result": "pass",
+    "javascriptFilesSyntaxChecked": [
+      "six-senses/book/i18n.js",
+      "six-senses/book/book.js",
+      "six-senses/book/panel-focus-data.js",
+      "game_antigravity/reader.js",
+      "game_antigravity/app.js"
+    ],
+    "inlineScriptsSyntaxChecked": 1,
+    "seoCheck": "2026-11-21-r2: 15 page heads / 15 sitemap URLs / robots / original Google file: OK",
+    "googleVerificationSHA256": "05359eab14af74d4d9e757d4c4c179ee57c1c455986e09c0bebbdee637f86225",
+    "fourLocalePureDataAndOriginalGeometryCheck": true,
+    "pureLanguagePriorityCases": 10,
+    "gameWholeFileNormalizationConfirmsOnlyAuthorizedRegistryAndHintChanges": true,
+    "bothHistoricalHandoffTailsByteExact": true
+  }
+}

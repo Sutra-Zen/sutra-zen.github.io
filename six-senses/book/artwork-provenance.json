@@ -1,0 +1,3580 @@
+{
+  "schemaVersion": 2,
+  "bookId": "six-senses",
+  "policy": "Author-approved unified full-frame hand-drawn redraw; key story content remains in the original-source-aspect central reading area, with environment extending to both sides. Original embedded JPEGs are retained byte-for-byte.",
+  "authorization": {
+    "approvedOn": "2026-12-08",
+    "scope": "All 13 story illustrations may be completely redrawn in the approved clear hand-drawn style. This replaces the earlier original-center pixel-exact composite policy.",
+    "explicitRefinements": [
+      "Station: remove the amber circle and center dot on the fourth placard; four clean blank placards support webpage labels.",
+      "Tongue upper-left kitten: remove the unnatural extra back strip and duplicate contour; preserve the approved single natural body contour and hide the tail.",
+      "Eye: remove the extra middle-window curtain while preserving the original story and panel arrangement.",
+      "Ear: preserve the existing continuous chalkboard; compact and raise the lower-left memory group to leave a clean floating text field clear of the reading bands.",
+      "Body: compact and raise the lower-right broken-heart thought cloud to leave a clean grief-caption field within the visible reading band.",
+      "Mind: compact and raise the lower-left portrait badge and friendship ribbon so its webpage inscription remains above the scripture band.",
+      "Happy: enlarge and lower the existing friendship-ribbon and cartoon-hero blank writing areas to support all four languages clear of the header band; preserve the original montage story.",
+      "Collage: lower the upper-right blank thought-cloud writing field into the visible reading band for all four languages; preserve the original five-scene montage."
+    ]
+  },
+  "approvedStyleReference": {
+    "basename": "exec-40b151b5-ff73-4dab-9fd6-8743ac8acdea.png",
+    "sha256": "1f3e9f17e514c74f37022420f93a75003f5aa2f99782ec13d26b872fd69f2e8e",
+    "bytes": 2364484,
+    "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+    "role": "Author-approved clear hand-drawn style and table/body occlusion",
+    "dimensions": [
+      1671,
+      941
+    ]
+  },
+  "resolutionAndEncodingDisclosure": "2612×1080 is the delivered raster size, not the image-generation native size. Native raw dimensions and crop bounds are recorded per illustration. Deliveries are Lanczos-resampled and encoded as lossy JPEG quality 90, progressive 4:4:4; the embedded original JPEG bytes are unchanged. No original center was pasted into generated wings.",
+  "layoutMetadata": {
+    "path": "art-layout.json",
+    "sha256": "2496edce76291f2891e04e68253eb930f4b783be4567d0d6618b4bd4fa4aa93a",
+    "purpose": "Separate webpage teaching-label and narrative-bubble geometry; no source quotations are duplicated in this artwork record."
+  },
+  "externalGenerationArtifacts": "Raw, prompt, guide and intermediate references are identified by portable basename and SHA-256. They remain external generation records rather than distributed book image dependencies.",
+  "validation": {
+    "assetCount": 13,
+    "requiredAssetCount": 13,
+    "allOriginalEmbeddedJPEGsUnchanged": true,
+    "allDeclaredProcessingReproducesDeliveryBytes": true,
+    "allObservedChromaSampling444": true,
+    "issues": [],
+    "readyForRootFinalGO": true
+  },
+  "assets": [
+    {
+      "key": "six",
+      "status": "FINAL",
+      "originalSource": {
+        "storage": "index.html#previewImages.six",
+        "fallbackClass": ".fallback-six",
+        "format": "JPEG",
+        "dimensions": [
+          1536,
+          1024
+        ],
+        "bytes": 631178,
+        "sha256": "b965eeee9a17db00a838bc69efecd3167cb26c5d8520f75f65dc04e475bd3469",
+        "unchanged": true,
+        "identicalEmbeddedOccurrences": 2
+      },
+      "delivery": {
+        "path": "images/wide/six-wide.jpg",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 879597,
+        "sha256": "52ef34d27705708b70b8add72ca0c4179d4924b79f1d65d95204a7f6608ee618",
+        "encoding": {
+          "format": "JPEG",
+          "lossy": true,
+          "requestedQuality": 90,
+          "quality90QuantizationTablesObserved": true,
+          "progressiveObserved": true,
+          "samplingCodeObserved": 0,
+          "chromaSubsamplingObserved": "4:4:4"
+        },
+        "native2612Claim": false
+      },
+      "generation": {
+        "tool": "OpenAI image_gen.imagegen",
+        "fullFrameRedraw": true,
+        "finalRaw": {
+          "basename": "exec-df04b5a2-c7ad-403f-9de1-2d20e7b4b41c.png",
+          "sha256": "effa2d34d2d34f4e24823fdfac66e657c00429df1e9cbc1146d401a6eed0679a",
+          "bytes": 2566916,
+          "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+          "role": "Final complete generated frame",
+          "dimensions": [
+            1951,
+            806
+          ]
+        },
+        "finalPrompt": {
+          "basename": "six-round2.prompt.txt",
+          "sha256": "c0946f54b4ae50b2df2e111622506713d3be36d02a0ded1472995bfbb6cba7bb",
+          "bytes": 1552,
+          "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+          "role": "Prompt for final generation/refinement"
+        },
+        "stages": [
+          {
+            "raw": {
+              "basename": "exec-7eefab0c-debe-49a2-9c3a-e00842bcb7de.png",
+              "sha256": "597ba3bb82157a495995d8f6f552ee9e6bcdd14d6cf5c5acffba1fc8f55ce555",
+              "bytes": 2320570,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "dimensions": [
+                1928,
+                816
+              ]
+            },
+            "prompt": {
+              "basename": "six-round1.prompt.txt",
+              "sha256": "d4ac370c090c51c0c6c64e26723fca5d7238e7104a4214edfb7b88059eb00d82",
+              "bytes": 3251,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book."
+            },
+            "references": [
+              {
+                "basename": "exec-40b151b5-ff73-4dab-9fd6-8743ac8acdea.png",
+                "sha256": "1f3e9f17e514c74f37022420f93a75003f5aa2f99782ec13d26b872fd69f2e8e",
+                "bytes": 2364484,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Author-approved clear hand-drawn style only",
+                "dimensions": [
+                  1671,
+                  941
+                ],
+                "ordinal": 1
+              },
+              {
+                "basename": "six.jpg",
+                "sha256": "b965eeee9a17db00a838bc69efecd3167cb26c5d8520f75f65dc04e475bd3469",
+                "bytes": 631178,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Authoritative original story/characters/expressions",
+                "dimensions": [
+                  1536,
+                  1024
+                ],
+                "ordinal": 2
+              },
+              {
+                "basename": "six-guide.png",
+                "sha256": "f1f6eefef09bb63a11d1ec6a0ebd466b99c806e35c4e2935621a1542e175f7e4",
+                "bytes": 988474,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Wide black-letterbox composition guide, original story center and empty wings",
+                "dimensions": [
+                  1408,
+                  792
+                ],
+                "ordinal": 3
+              }
+            ],
+            "purpose": "Full unified redraw, rejected because native art band was approximately 2.84:1 rather than target 2.42:1.",
+            "stage": "round1",
+            "producerStatus": "superseded"
+          },
+          {
+            "raw": {
+              "basename": "exec-df04b5a2-c7ad-403f-9de1-2d20e7b4b41c.png",
+              "sha256": "effa2d34d2d34f4e24823fdfac66e657c00429df1e9cbc1146d401a6eed0679a",
+              "bytes": 2566916,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "dimensions": [
+                1951,
+                806
+              ]
+            },
+            "prompt": {
+              "basename": "six-round2.prompt.txt",
+              "sha256": "c0946f54b4ae50b2df2e111622506713d3be36d02a0ded1472995bfbb6cba7bb",
+              "bytes": 1552,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book."
+            },
+            "references": [
+              {
+                "basename": "exec-7eefab0c-debe-49a2-9c3a-e00842bcb7de.png",
+                "sha256": "597ba3bb82157a495995d8f6f552ee9e6bcdd14d6cf5c5acffba1fc8f55ce555",
+                "bytes": 2320570,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Prior whole generated room, correct story/style but wrong letterboxed aspect",
+                "dimensions": [
+                  1928,
+                  816
+                ],
+                "ordinal": 1
+              },
+              {
+                "basename": "exec-40b151b5-ff73-4dab-9fd6-8743ac8acdea.png",
+                "sha256": "1f3e9f17e514c74f37022420f93a75003f5aa2f99782ec13d26b872fd69f2e8e",
+                "bytes": 2364484,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Author-approved clear hand-drawn style only",
+                "dimensions": [
+                  1671,
+                  941
+                ],
+                "ordinal": 2
+              }
+            ],
+            "purpose": "AI removes letterbox by completing room wall/floor; complete six-window central grouping retained; accepted native unletterboxed 1951x806.",
+            "stage": "round2",
+            "producerStatus": "final"
+          }
+        ]
+      },
+      "postprocessing": {
+        "cropXYXY": [
+          0,
+          0,
+          1951,
+          806
+        ],
+        "croppedRawDimensions": [
+          1951,
+          806
+        ],
+        "resampling": "Pillow Lanczos; the cropped generated frame is mapped to the 2612×1080 delivery dimensions.",
+        "originalCenterPasted": false,
+        "pixelCompositingOrLocalRetouchAfterGeneration": false,
+        "sharpening": false,
+        "declaredProcessingReproducesDeliverySHA256": true
+      },
+      "centralStoryReview": {
+        "sourceAspectRatio": 1.5,
+        "deliveryRectXYWH": [
+          496,
+          0,
+          1620,
+          1080
+        ],
+        "purpose": "Story framing and readability proof, not an original-pixel preservation claim.",
+        "proof": {
+          "basename": "six-final-centralcrop.png",
+          "sha256": "bf49b3c3c317cb042e2c8d71e7a3de4b5f91ae17f7f1bc68d713e5e42b5d59dd",
+          "bytes": 2414259,
+          "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+          "role": "Source-aspect central-view inspection proof",
+          "dimensions": [
+            1620,
+            1080
+          ],
+          "stage": "Lossless proof cropped from the final generated/cropped/resampled image before lossy JPEG delivery encoding.",
+          "pixelExactToRecordedPreJPEGSourceAspectCrop": true
+        },
+        "reviewer": "Producing artwork agent; source, raw, full delivered frame and source-aspect central view reviewed.",
+        "storyReview": "One continuous golden room, exactly six arches in original left-to-right order: phone, headphones, flower smell, cake taste, cream kitten receiving touch, planets/mind; larger orange meditation kitten below. No comic grid or narrative lettering. All six complete frames, sensory props and the seated kitten remain in the original 3:2 center crop.",
+        "occlusionReview": "Main meditation kitten clearly supported by floor with gentle contact shadow; paws rest on knees, tail curls on floor. Each framed vignette has clear separate paw/object contacts; headphone head and cream kitten touched by orange paw read naturally. Baseboard and floor are continuous across the full painting, no source/new-wing joins.",
+        "mainStoryCentered": true,
+        "narrativePreserved": true,
+        "bakedNarrativeLabelsRemoved": true,
+        "producingArtistChecks": {
+          "sourceViewed": true,
+          "rawViewed": true,
+          "fullWideViewed": true,
+          "centralCropViewed": true,
+          "occlusionInspected": true,
+          "narrativePreserved": true,
+          "textFree": true,
+          "coreCharactersAndPropsWithinCentralCrop": true
+        },
+        "allowedUniversalSymbols": []
+      },
+      "producerMetadata": {
+        "basename": "six-result.json",
+        "sha256": "6bbca83e37b8f64aa6c831bb656a21b81556c00a2fcf1b8615e43111e87b5f3b",
+        "bytes": 2238,
+        "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+        "role": "Artist/root final production record"
+      }
+    },
+    {
+      "key": "eye",
+      "status": "FINAL",
+      "originalSource": {
+        "storage": "index.html#previewImages.eye",
+        "fallbackClass": ".fallback-eye",
+        "format": "JPEG",
+        "dimensions": [
+          1024,
+          687
+        ],
+        "bytes": 209175,
+        "sha256": "2a4cd1aac124d16ccbcdd4ae33e5e42f37f73c778279d928f89c10fb716dcba2",
+        "unchanged": true,
+        "identicalEmbeddedOccurrences": 2
+      },
+      "delivery": {
+        "path": "images/wide/eye-wide.jpg",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 766185,
+        "sha256": "c16091607d0d280e36c906d410905274e800346d738f09deaba36a7e00c692f8",
+        "encoding": {
+          "format": "JPEG",
+          "lossy": true,
+          "requestedQuality": 90,
+          "quality90QuantizationTablesObserved": true,
+          "progressiveObserved": true,
+          "samplingCodeObserved": 0,
+          "chromaSubsamplingObserved": "4:4:4"
+        },
+        "native2612Claim": false
+      },
+      "generation": {
+        "tool": "OpenAI image_gen.imagegen",
+        "fullFrameRedraw": true,
+        "finalRaw": {
+          "basename": "exec-5c18cfd7-ed2f-4435-bc86-3f4cb39164cb.png",
+          "sha256": "ceba6cac0071c37faa66f3be6344874033e5918e291c2a2e689127ef813bea82",
+          "bytes": 1961846,
+          "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+          "role": "Final complete generated frame",
+          "dimensions": [
+            1670,
+            942
+          ]
+        },
+        "finalPrompt": {
+          "basename": "eye-round5.prompt.txt",
+          "sha256": "8853047a5e64f7fdacd38273929028ab6120d372ec44aee250439870bd051ae9",
+          "bytes": 1809,
+          "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+          "role": "Prompt for final generation/refinement"
+        },
+        "stages": [
+          {
+            "raw": {
+              "basename": "exec-da0721ff-d27e-4a4e-ba5b-0a672eed1f9f.png",
+              "sha256": "b26c8a606e8638786f6b96769232480b225e73235735f815187c4cd4e01cb456",
+              "bytes": 2247222,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "dimensions": [
+                1672,
+                941
+              ]
+            },
+            "prompt": {
+              "basename": "eye-round1.prompt.txt",
+              "sha256": "e0f74e505402b528a72b17ec5bf1b154bf1f99bef067ca9be94a8478b8a87447",
+              "bytes": 3534,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book."
+            },
+            "references": [
+              {
+                "basename": "exec-40b151b5-ff73-4dab-9fd6-8743ac8acdea.png",
+                "sha256": "1f3e9f17e514c74f37022420f93a75003f5aa2f99782ec13d26b872fd69f2e8e",
+                "bytes": 2364484,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Author-approved clear hand-drawn style only",
+                "dimensions": [
+                  1671,
+                  941
+                ],
+                "ordinal": 1
+              },
+              {
+                "basename": "eye.jpg",
+                "sha256": "2a4cd1aac124d16ccbcdd4ae33e5e42f37f73c778279d928f89c10fb716dcba2",
+                "bytes": 209175,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Authoritative original story/characters/expressions",
+                "dimensions": [
+                  1024,
+                  687
+                ],
+                "ordinal": 2
+              },
+              {
+                "basename": "eye-guide.png",
+                "sha256": "844359099627962c2ce71e6960eff9d3c36070d059553d3ca76107a92c68bd2e",
+                "bytes": 838570,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Wide black-letterbox composition guide, original story center and empty wings",
+                "dimensions": [
+                  1408,
+                  792
+                ],
+                "ordinal": 3
+              }
+            ],
+            "purpose": "Full redraw rejected for left-lower character and right-lower bubble outside iPad crop.",
+            "stage": "round1",
+            "producerStatus": "superseded"
+          },
+          {
+            "raw": {
+              "basename": "exec-14bfc066-c7e1-4d36-9540-ca883fe90bce.png",
+              "sha256": "da94ff9ffb35b4b26f1dabae4be89e0259f3a86ee187f705cf6359ff705a13a1",
+              "bytes": 2174950,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "dimensions": [
+                1671,
+                941
+              ]
+            },
+            "prompt": {
+              "basename": "eye-round2.prompt.txt",
+              "sha256": "daebb019fc9765aefb38571bb8f91b72b773fbd23adbe5f58fd765d89dc0efd2",
+              "bytes": 2337,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book."
+            },
+            "references": [
+              {
+                "basename": "exec-da0721ff-d27e-4a4e-ba5b-0a672eed1f9f.png",
+                "sha256": "b26c8a606e8638786f6b96769232480b225e73235735f815187c4cd4e01cb456",
+                "bytes": 2247222,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Prior whole generated candidate to refine",
+                "dimensions": [
+                  1672,
+                  941
+                ],
+                "ordinal": 1
+              },
+              {
+                "basename": "exec-40b151b5-ff73-4dab-9fd6-8743ac8acdea.png",
+                "sha256": "1f3e9f17e514c74f37022420f93a75003f5aa2f99782ec13d26b872fd69f2e8e",
+                "bytes": 2364484,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Author-approved clear hand-drawn style standard",
+                "dimensions": [
+                  1671,
+                  941
+                ],
+                "ordinal": 2
+              },
+              {
+                "basename": "eye-round1-centralcrop.png",
+                "sha256": "1c4d93ec13ce85768670bb476863c9b0526987959d9716e92d929a2fe5ff071a",
+                "bytes": 2530624,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Diagnostic current iPad crop showing clipped subjects; prompt explicitly rejects those defects",
+                "dimensions": [
+                  1610,
+                  1080
+                ],
+                "ordinal": 3
+              }
+            ],
+            "purpose": "Refine central placement, grip/desk depth and empty bubbles; still required inward adjustment.",
+            "stage": "round2",
+            "producerStatus": "superseded"
+          },
+          {
+            "raw": {
+              "basename": "exec-207bc71a-edfb-47d0-a069-48597a668e6d.png",
+              "sha256": "86589da2b7c15184aaea5a86330863d0f2cab7b5dcc95a52e41ae0fa45b39596",
+              "bytes": 2104242,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "dimensions": [
+                1670,
+                941
+              ]
+            },
+            "prompt": {
+              "basename": "eye-round3.prompt.txt",
+              "sha256": "2cc75b15e1db4e1337486c2824391de95d6b332aad2828ad787dd0071bde756e",
+              "bytes": 1312,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book."
+            },
+            "references": [
+              {
+                "basename": "exec-14bfc066-c7e1-4d36-9540-ca883fe90bce.png",
+                "sha256": "da94ff9ffb35b4b26f1dabae4be89e0259f3a86ee187f705cf6359ff705a13a1",
+                "bytes": 2174950,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Prior whole generated candidate; targeted AI refinement of geometry/placement or story details",
+                "dimensions": [
+                  1671,
+                  941
+                ],
+                "ordinal": 1
+              }
+            ],
+            "purpose": "Move lower-left main group inward, narrow right thought bubble; tail still near crop limit.",
+            "stage": "round3",
+            "producerStatus": "superseded"
+          },
+          {
+            "raw": {
+              "basename": "exec-0431bc8a-7aa5-431b-b464-65d85d7904be.png",
+              "sha256": "89ffd561f05124ccd7e5fa96b8d9e664156f30b7b50094ae25419562c131f3df",
+              "bytes": 1996689,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "dimensions": [
+                1670,
+                942
+              ]
+            },
+            "prompt": {
+              "basename": "eye-round4.prompt.txt",
+              "sha256": "8261411056eb0a3c0d3e7e0ee383a44d0763266aec7dfe4e0cd380594225155d",
+              "bytes": 757,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book."
+            },
+            "references": [
+              {
+                "basename": "exec-207bc71a-edfb-47d0-a069-48597a668e6d.png",
+                "sha256": "86589da2b7c15184aaea5a86330863d0f2cab7b5dcc95a52e41ae0fa45b39596",
+                "bytes": 2104242,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Prior whole generated candidate; targeted AI refinement of geometry/placement or story details",
+                "dimensions": [
+                  1670,
+                  941
+                ],
+                "ordinal": 1
+              }
+            ],
+            "purpose": "Final modest whole lower-left group translation; all main kitten/tablet/bubble silhouettes fit original-ratio center.",
+            "stage": "round4",
+            "producerStatus": "superseded"
+          },
+          {
+            "raw": {
+              "basename": "exec-5c18cfd7-ed2f-4435-bc86-3f4cb39164cb.png",
+              "sha256": "ceba6cac0071c37faa66f3be6344874033e5918e291c2a2e689127ef813bea82",
+              "bytes": 1961846,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "dimensions": [
+                1670,
+                942
+              ]
+            },
+            "prompt": {
+              "basename": "eye-round5.prompt.txt",
+              "sha256": "8853047a5e64f7fdacd38273929028ab6120d372ec44aee250439870bd051ae9",
+              "bytes": 1809,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book."
+            },
+            "references": [
+              {
+                "basename": "exec-0431bc8a-7aa5-431b-b464-65d85d7904be.png",
+                "sha256": "89ffd561f05124ccd7e5fa96b8d9e664156f30b7b50094ae25419562c131f3df",
+                "bytes": 1996689,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Prior whole generated candidate; targeted AI refinement of geometry/placement or story details",
+                "dimensions": [
+                  1670,
+                  942
+                ],
+                "ordinal": 1
+              }
+            ],
+            "purpose": "Author requested removal of the central/right-side window curtain behind kitten in top-left; removed only that cloth, reconstructed complete continuous window glass/jamb and warm wall, retained far-left curtain, all subjects and label fields. Full and actual central crops inspected.",
+            "stage": "round5",
+            "producerStatus": "final"
+          }
+        ]
+      },
+      "postprocessing": {
+        "cropXYXY": [
+          0,
+          129,
+          1670,
+          810
+        ],
+        "croppedRawDimensions": [
+          1670,
+          681
+        ],
+        "resampling": "Pillow Lanczos; the cropped generated frame is mapped to the 2612×1080 delivery dimensions.",
+        "originalCenterPasted": false,
+        "pixelCompositingOrLocalRetouchAfterGeneration": false,
+        "sharpening": false,
+        "declaredProcessingReproducesDeliverySHA256": true
+      },
+      "centralStoryReview": {
+        "sourceAspectRatio": 1.490538573508006,
+        "deliveryRectXYWH": [
+          501,
+          0,
+          1610,
+          1080
+        ],
+        "purpose": "Story framing and readability proof, not an original-pixel preservation claim.",
+        "proof": {
+          "basename": "eye-final-centralcrop.png",
+          "sha256": "cb8465cc79b42666c77258873d48410c025de4e5581ec24721035c42a763d436",
+          "bytes": 2110191,
+          "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+          "role": "Source-aspect central-view inspection proof",
+          "dimensions": [
+            1610,
+            1080
+          ],
+          "stage": "Lossless proof cropped from the final generated/cropped/resampled image before lossy JPEG delivery encoding.",
+          "pixelExactToRecordedPreJPEGSourceAspectCrop": true
+        },
+        "reviewer": "Producing artwork agent; source, raw, full delivered frame and source-aspect central view reviewed.",
+        "storyReview": "Four original states retained: attentive tablet viewer with forehead brain; peaceful closed eyes and red heart; delighted open-eyed tablet viewer with pointing paw and superhero emblem in blank speech bubble; eager angled eyebrows with smiling mouth and blank thought bubble. All primary faces, paws, tablets, emblem and bubbles fit the original-ratio center. The original contextual book and desk may extend toward the room wing as in the source framing.",
+        "occlusionReview": "Upper-left kitten sits behind a chair/desk; solid tabletop hides lower torso and both paws/forearms support tablet above wood. Tablets held at their edges; pointing paws attach to wrists/forearms. Lower panels are standing/near-view poses, not embedded in furniture. Emblem remains separate from blank label space.",
+        "mainStoryCentered": true,
+        "narrativePreserved": true,
+        "bakedNarrativeLabelsRemoved": true,
+        "producingArtistChecks": {
+          "sourceViewed": true,
+          "rawViewed": true,
+          "fullWideViewed": true,
+          "centralCropViewed": true,
+          "occlusionInspected": true,
+          "narrativePreserved": true,
+          "textFree": true,
+          "coreCharactersAndPropsWithinCentralCrop": true
+        },
+        "allowedUniversalSymbols": []
+      },
+      "producerMetadata": {
+        "basename": "eye-result.json",
+        "sha256": "6d5127e1c2d576d913083ce2e2a204935a97c6fed6e9d2c7a7d2b547772429f8",
+        "bytes": 2240,
+        "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+        "role": "Artist/root final production record"
+      }
+    },
+    {
+      "key": "ear",
+      "status": "FINAL",
+      "originalSource": {
+        "storage": "index.html#previewImages.ear",
+        "fallbackClass": ".fallback-ear",
+        "format": "JPEG",
+        "dimensions": [
+          1024,
+          687
+        ],
+        "bytes": 184080,
+        "sha256": "3dd1961bb6ac17ad14250c2797643c6cd31cc02592289740ce16eb25fc103aae",
+        "unchanged": true,
+        "identicalEmbeddedOccurrences": 2
+      },
+      "delivery": {
+        "path": "images/wide/ear-wide.jpg",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 634276,
+        "sha256": "c1e58f5f9ad4b8f4d079bdcd2db332b27b03d6a817850a83b6060de0fa8007ff",
+        "encoding": {
+          "format": "JPEG",
+          "lossy": true,
+          "requestedQuality": 90,
+          "quality90QuantizationTablesObserved": true,
+          "progressiveObserved": true,
+          "samplingCodeObserved": 0,
+          "chromaSubsamplingObserved": "4:4:4"
+        },
+        "native2612Claim": false
+      },
+      "generation": {
+        "tool": "OpenAI image_gen.imagegen",
+        "fullFrameRedraw": true,
+        "finalRaw": {
+          "basename": "exec-26032a6b-0c17-4b0f-8964-8b84fc2ffaa2.png",
+          "sha256": "2d22fb0fd1452c153c5b0b1ea38c7a97bc7876003cb0feb2be4200a907a0a411",
+          "bytes": 1782349,
+          "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+          "role": "Final complete generated frame",
+          "dimensions": [
+            1670,
+            942
+          ]
+        },
+        "finalPrompt": {
+          "basename": "ear-round6.prompt.txt",
+          "sha256": "1b16eb09fb7bbe4dc73184971b9008e337afe62ea2849607eb4f1124a03b7d0f",
+          "bytes": 1670,
+          "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+          "role": "Prompt for final generation/refinement"
+        },
+        "stages": [
+          {
+            "raw": {
+              "basename": "exec-edaa941d-53ab-435b-b16b-92c117b44f2b.png",
+              "sha256": "f7968c1848cdbcfb3babbd00e37cb7dec6aac8cec73d7a613e922a8f775d81cf",
+              "bytes": 2327739,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "dimensions": [
+                1672,
+                941
+              ]
+            },
+            "prompt": {
+              "basename": "ear-round1.prompt.txt",
+              "sha256": "ce6c0dbcd8360511b938380e231e761a5aaf6c1c66bb44125267c41958fc9313",
+              "bytes": 4782,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book."
+            },
+            "references": [
+              {
+                "basename": "exec-40b151b5-ff73-4dab-9fd6-8743ac8acdea.png",
+                "sha256": "1f3e9f17e514c74f37022420f93a75003f5aa2f99782ec13d26b872fd69f2e8e",
+                "bytes": 2364484,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Author-approved clear hand-drawn style only",
+                "dimensions": [
+                  1671,
+                  941
+                ],
+                "ordinal": 1
+              },
+              {
+                "basename": "ear.jpg",
+                "sha256": "3dd1961bb6ac17ad14250c2797643c6cd31cc02592289740ce16eb25fc103aae",
+                "bytes": 184080,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Authoritative original story/characters/expressions",
+                "dimensions": [
+                  1024,
+                  687
+                ],
+                "ordinal": 2
+              },
+              {
+                "basename": "ear-guide.png",
+                "sha256": "3cad222be31f097bc2498858a77110df39785e1af230e41442de55dbe171f168",
+                "bytes": 765210,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Wide black-letterbox composition guide, original story center and empty wings",
+                "dimensions": [
+                  1408,
+                  792
+                ],
+                "ordinal": 3
+              }
+            ],
+            "purpose": "Full redraw rejected for outer tails and lower-right teacher outside original-ratio center.",
+            "stage": "round1",
+            "producerStatus": "superseded"
+          },
+          {
+            "raw": {
+              "basename": "exec-5da535fd-16d5-409c-98ae-ec775349825d.png",
+              "sha256": "eb1d2b123b319a5feba0f97fcd2c444a8b3449da27191d9c3c47cb7cefdef534",
+              "bytes": 2252078,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "dimensions": [
+                1671,
+                941
+              ]
+            },
+            "prompt": {
+              "basename": "ear-round2.prompt.txt",
+              "sha256": "8da2251e2e26912de85c1136a294b9e9f78b96758c48dc10e29596f79719012b",
+              "bytes": 2528,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book."
+            },
+            "references": [
+              {
+                "basename": "exec-edaa941d-53ab-435b-b16b-92c117b44f2b.png",
+                "sha256": "f7968c1848cdbcfb3babbd00e37cb7dec6aac8cec73d7a613e922a8f775d81cf",
+                "bytes": 2327739,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Prior whole generated candidate; targeted AI refinement of geometry/placement or story details",
+                "dimensions": [
+                  1672,
+                  941
+                ],
+                "ordinal": 1
+              }
+            ],
+            "purpose": "Refine pupil backpack group and two desks/teacher positions; central fit remained incomplete.",
+            "stage": "round2",
+            "producerStatus": "superseded"
+          },
+          {
+            "raw": {
+              "basename": "exec-5822a068-90be-45d4-b907-9169b5a143bb.png",
+              "sha256": "91eb738191d59bc6f5b5655d21caa445dc3c57e09d4e7c0f668f5bfa6e523f40",
+              "bytes": 2087232,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "dimensions": [
+                1670,
+                941
+              ]
+            },
+            "prompt": {
+              "basename": "ear-round3.prompt.txt",
+              "sha256": "e86466ad5a3008d3a30fb1bf3cf38722a9ce0ec190038e57cdf654e4f37d5288",
+              "bytes": 2024,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book."
+            },
+            "references": [
+              {
+                "basename": "exec-5da535fd-16d5-409c-98ae-ec775349825d.png",
+                "sha256": "eb1d2b123b319a5feba0f97fcd2c444a8b3449da27191d9c3c47cb7cefdef534",
+                "bytes": 2252078,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Prior whole generated candidate; targeted AI refinement of geometry/placement or story details",
+                "dimensions": [
+                  1671,
+                  941
+                ],
+                "ordinal": 1
+              }
+            ],
+            "purpose": "Shift complete lower-left group, unify lower-panel teal wall across wings, retain classroom depth.",
+            "stage": "round3",
+            "producerStatus": "superseded"
+          },
+          {
+            "raw": {
+              "basename": "exec-22bd1a37-7f73-4c7c-ade8-490aa83d458d.png",
+              "sha256": "786b66c7b6ab63e0b140af1a1ab37f45e57b2e1ed8bc190eb78b78211de344d8",
+              "bytes": 2004596,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "dimensions": [
+                1670,
+                942
+              ]
+            },
+            "prompt": {
+              "basename": "ear-round4.prompt.txt",
+              "sha256": "3fb218b2d7702de0ad76919acb4ca64202fecf50f16ab9b2805423230ac0345a",
+              "bytes": 1064,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book."
+            },
+            "references": [
+              {
+                "basename": "exec-5822a068-90be-45d4-b907-9169b5a143bb.png",
+                "sha256": "91eb738191d59bc6f5b5655d21caa445dc3c57e09d4e7c0f668f5bfa6e523f40",
+                "bytes": 2087232,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Prior whole generated candidate; targeted AI refinement of geometry/placement or story details",
+                "dimensions": [
+                  1670,
+                  941
+                ],
+                "ordinal": 1
+              }
+            ],
+            "purpose": "Final background teacher/lectern slightly smaller and inward; full face/ears preserved, foreground pupil and paws untouched.",
+            "stage": "round4",
+            "producerStatus": "superseded"
+          },
+          {
+            "raw": {
+              "basename": "exec-19fb08c2-89fc-4d49-97c6-515fdff4bdc8.png",
+              "sha256": "df6e384bb5ae90b9789ad6077f4368a03dfded85e8d2504595554abadf58714d",
+              "bytes": 1829139,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "dimensions": [
+                1670,
+                942
+              ]
+            },
+            "prompt": {
+              "basename": "ear-round5.prompt.txt",
+              "sha256": "d5e4c664e79cf6c19a3a42e149e68cc3e6c1890811a012f46f503aada94c788f",
+              "bytes": 2370,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book."
+            },
+            "references": [
+              {
+                "basename": "exec-22bd1a37-7f73-4c7c-ade8-490aa83d458d.png",
+                "sha256": "786b66c7b6ab63e0b140af1a1ab37f45e57b2e1ed8bc190eb78b78211de344d8",
+                "bytes": 2004596,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Prior whole generated candidate; targeted AI refinement of geometry/placement or story details",
+                "dimensions": [
+                  1670,
+                  942
+                ],
+                "ordinal": 1
+              }
+            ],
+            "purpose": "Compact and raise lower-left smiling teacher memory cloud; full face preserved but remaining word field still too short above mobile scripture band. Blackboard frame/tray independently enlarged and found continuous; intentionally retained.",
+            "stage": "round5",
+            "producerStatus": "superseded"
+          },
+          {
+            "raw": {
+              "basename": "exec-26032a6b-0c17-4b0f-8964-8b84fc2ffaa2.png",
+              "sha256": "2d22fb0fd1452c153c5b0b1ea38c7a97bc7876003cb0feb2be4200a907a0a411",
+              "bytes": 1782349,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "dimensions": [
+                1670,
+                942
+              ]
+            },
+            "prompt": {
+              "basename": "ear-round6.prompt.txt",
+              "sha256": "1b16eb09fb7bbe4dc73184971b9008e337afe62ea2849607eb4f1124a03b7d0f",
+              "bytes": 1670,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book."
+            },
+            "references": [
+              {
+                "basename": "exec-19fb08c2-89fc-4d49-97c6-515fdff4bdc8.png",
+                "sha256": "df6e384bb5ae90b9789ad6077f4368a03dfded85e8d2504595554abadf58714d",
+                "bytes": 1829139,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Prior whole generated candidate; targeted AI refinement of geometry/placement or story details",
+                "dimensions": [
+                  1670,
+                  942
+                ],
+                "ordinal": 1
+              }
+            ],
+            "purpose": "Further compact only smiling teacher memory cloud, leaving measured 305x104 delivered-pixel empty teal word field above y816. Pupil, backpack, thought dots, continuous board/math and desks preserved; full and actual central crops inspected.",
+            "stage": "round6",
+            "producerStatus": "final"
+          }
+        ]
+      },
+      "postprocessing": {
+        "cropXYXY": [
+          0,
+          126,
+          1670,
+          811
+        ],
+        "croppedRawDimensions": [
+          1670,
+          685
+        ],
+        "resampling": "Pillow Lanczos; the cropped generated frame is mapped to the 2612×1080 delivery dimensions.",
+        "originalCenterPasted": false,
+        "pixelCompositingOrLocalRetouchAfterGeneration": false,
+        "sharpening": false,
+        "declaredProcessingReproducesDeliverySHA256": true
+      },
+      "centralStoryReview": {
+        "sourceAspectRatio": 1.490538573508006,
+        "deliveryRectXYWH": [
+          501,
+          0,
+          1610,
+          1080
+        ],
+        "purpose": "Story framing and readability proof, not an original-pixel preservation claim.",
+        "proof": {
+          "basename": "ear-final-centralcrop.png",
+          "sha256": "870754f0a8c73f11ab1f86b6d78477d3222eb1a469499fd21d3fc88c81167840",
+          "bytes": 1871696,
+          "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+          "role": "Source-aspect central-view inspection proof",
+          "dimensions": [
+            1610,
+            1080
+          ],
+          "stage": "Lossless proof cropped from the final generated/cropped/resampled image before lossy JPEG delivery encoding.",
+          "pixelExactToRecordedPreJPEGSourceAspectCrop": true
+        },
+        "reviewer": "Producing artwork agent; source, raw, full delivered frame and source-aspect central view reviewed.",
+        "storyReview": "Original classroom sequence retained: participating pupil/pointing cream teacher with brain and 2+3=5; delighted pupil with red heart; proud smiling backpack pupil and happy-teacher memory face; sad pupil and stern background teacher with blank thought bubble. Former floating words left blank below memory bubble. Only the international equation remains baked. Entire key figures and thought bubbles are readable in central crop.",
+        "occlusionReview": "Upper pupil is behind its own foreground desk and teacher behind a distinct lectern; raised forepaws do not pass through wood. Backpack straps held by separate paws. Lower-right sad pupil sits in visible chair, torso hidden behind foreground desk, paws resting above wood with contact shadows. Stern cream teacher appears higher/farther back behind its own lectern; full ears/eyes/frown visible and distinct from pupil.",
+        "mainStoryCentered": true,
+        "narrativePreserved": true,
+        "bakedNarrativeLabelsRemoved": true,
+        "producingArtistChecks": {
+          "sourceViewed": true,
+          "rawViewed": true,
+          "fullWideViewed": true,
+          "centralCropViewed": true,
+          "occlusionInspected": true,
+          "narrativePreserved": true,
+          "textFree": true,
+          "coreCharactersAndPropsWithinCentralCrop": true
+        },
+        "allowedUniversalSymbols": []
+      },
+      "producerMetadata": {
+        "basename": "ear-result.json",
+        "sha256": "0a0767ee1bc3ddf8c088630c457e1f837b66e885f7409aaa521fe4acc823b614",
+        "bytes": 2239,
+        "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+        "role": "Artist/root final production record"
+      }
+    },
+    {
+      "key": "nose",
+      "status": "FINAL",
+      "originalSource": {
+        "storage": "index.html#previewImages.nose",
+        "fallbackClass": ".fallback-nose",
+        "format": "JPEG",
+        "dimensions": [
+          1024,
+          687
+        ],
+        "bytes": 170852,
+        "sha256": "c31f03b039c52c3e901e7bbdfecf1a19bb2e7c845aa0b3d2265e875177e66619",
+        "unchanged": true,
+        "identicalEmbeddedOccurrences": 2
+      },
+      "delivery": {
+        "path": "images/wide/nose-wide.jpg",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 880075,
+        "sha256": "2770b370a01b1d816f347abc66f4e26498da8e0866b8f819b6fb55cd61185ab0",
+        "encoding": {
+          "format": "JPEG",
+          "lossy": true,
+          "requestedQuality": 90,
+          "quality90QuantizationTablesObserved": true,
+          "progressiveObserved": true,
+          "samplingCodeObserved": 0,
+          "chromaSubsamplingObserved": "4:4:4"
+        },
+        "native2612Claim": false
+      },
+      "generation": {
+        "tool": "OpenAI image_gen.imagegen",
+        "fullFrameRedraw": true,
+        "finalRaw": {
+          "basename": "exec-1d072607-d213-438e-9ebb-0034130a07af.png",
+          "sha256": "3a9421f8a149d31effa7eed347e805b650e27dc141040be40e1b4c4ce7d9cd00",
+          "bytes": 2172213,
+          "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+          "role": "Final complete generated frame",
+          "dimensions": [
+            1670,
+            942
+          ]
+        },
+        "finalPrompt": {
+          "basename": "nose-round5.prompt.txt",
+          "sha256": "da586010bb825b94bda147be13240ad55e2706227c0de5b926f572bb6304214f",
+          "bytes": 1017,
+          "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+          "role": "Prompt for final generation/refinement"
+        },
+        "stages": [
+          {
+            "raw": {
+              "basename": "exec-a4f28c9c-e472-4689-b161-2a2f3690c8df.png",
+              "sha256": "9640931a78f36cae1dfab7453e7fb9c992a83537d13177d92a3624867fd1e973",
+              "bytes": 2398841,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "dimensions": [
+                1672,
+                941
+              ]
+            },
+            "prompt": {
+              "basename": "nose-round1.prompt.txt",
+              "sha256": "d51b8ffdad4d97c40d2df0318f134ada621b9f5fff0ffba022c4f253f4d02aab",
+              "bytes": 4149,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book."
+            },
+            "references": [
+              {
+                "basename": "exec-40b151b5-ff73-4dab-9fd6-8743ac8acdea.png",
+                "sha256": "1f3e9f17e514c74f37022420f93a75003f5aa2f99782ec13d26b872fd69f2e8e",
+                "bytes": 2364484,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Author-approved clear hand-drawn style only",
+                "dimensions": [
+                  1671,
+                  941
+                ],
+                "ordinal": 1
+              },
+              {
+                "basename": "nose.jpg",
+                "sha256": "c31f03b039c52c3e901e7bbdfecf1a19bb2e7c845aa0b3d2265e875177e66619",
+                "bytes": 170852,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Authoritative original story/characters/expressions",
+                "dimensions": [
+                  1024,
+                  687
+                ],
+                "ordinal": 2
+              },
+              {
+                "basename": "nose-guide.png",
+                "sha256": "44506b67d1eac08dc8508e3896f125a553b536a3aec2edb65f5a816025bb753f",
+                "bytes": 730653,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Wide black-letterbox composition guide, original story center and empty wings",
+                "dimensions": [
+                  1408,
+                  792
+                ],
+                "ordinal": 3
+              }
+            ],
+            "purpose": "Full unified redraw; initial central-crop tail/flower margins needed adjustment.",
+            "stage": "round1",
+            "producerStatus": "superseded"
+          },
+          {
+            "raw": {
+              "basename": "exec-8d5063e3-d0ca-49b5-81b9-94952f9e5653.png",
+              "sha256": "d2440f2b966a6d905c08ff977cfa670f6a1a1510500868d9c39303a33dd31ada",
+              "bytes": 2343590,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "dimensions": [
+                1672,
+                941
+              ]
+            },
+            "prompt": {
+              "basename": "nose-round2.prompt.txt",
+              "sha256": "751c9be7429c0af4b95873e7698e1c93ddfc87cc5138a461bd5fe964e85d293b",
+              "bytes": 2119,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book."
+            },
+            "references": [
+              {
+                "basename": "exec-a4f28c9c-e472-4689-b161-2a2f3690c8df.png",
+                "sha256": "9640931a78f36cae1dfab7453e7fb9c992a83537d13177d92a3624867fd1e973",
+                "bytes": 2398841,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Prior whole generated candidate to refine",
+                "dimensions": [
+                  1672,
+                  941
+                ],
+                "ordinal": 1
+              },
+              {
+                "basename": "exec-40b151b5-ff73-4dab-9fd6-8743ac8acdea.png",
+                "sha256": "1f3e9f17e514c74f37022420f93a75003f5aa2f99782ec13d26b872fd69f2e8e",
+                "bytes": 2364484,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Author-approved clear hand-drawn style standard",
+                "dimensions": [
+                  1671,
+                  941
+                ],
+                "ordinal": 2
+              },
+              {
+                "basename": "nose-round1-centralcrop.png",
+                "sha256": "afecf1e8122f80ec069d7c9828e701798966c3406b37dbf06c89d7783e5727c3",
+                "bytes": 2631556,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Diagnostic current iPad crop showing clipped subjects; prompt explicitly rejects those defects",
+                "dimensions": [
+                  1610,
+                  1080
+                ],
+                "ordinal": 3
+              }
+            ],
+            "purpose": "Tuck tails and move right-side flower/kitten inward; retain original flower and expression sequence.",
+            "stage": "round2",
+            "producerStatus": "superseded"
+          },
+          {
+            "raw": {
+              "basename": "exec-ece8b6dd-759c-425c-9aae-a3607a74852c.png",
+              "sha256": "45acc94cb49140cca61212a8416e04a70091c157cfc315ff621a68dd5824d8f7",
+              "bytes": 2239797,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "dimensions": [
+                1671,
+                941
+              ]
+            },
+            "prompt": {
+              "basename": "nose-round3.prompt.txt",
+              "sha256": "b7d1ff7b198999a48852cc8ac6a0efcd9aac23997091acd63f526413e9c094da",
+              "bytes": 1252,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book."
+            },
+            "references": [
+              {
+                "basename": "exec-8d5063e3-d0ca-49b5-81b9-94952f9e5653.png",
+                "sha256": "d2440f2b966a6d905c08ff977cfa670f6a1a1510500868d9c39303a33dd31ada",
+                "bytes": 2343590,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Prior whole generated candidate; targeted AI refinement of geometry/placement or story details",
+                "dimensions": [
+                  1672,
+                  941
+                ],
+                "ordinal": 1
+              }
+            ],
+            "purpose": "Move lower-left seated kitten, naturally tuck tail, pull worried lower-right kitten slightly inward.",
+            "stage": "round3",
+            "producerStatus": "superseded"
+          },
+          {
+            "raw": {
+              "basename": "exec-e0cff68e-f127-4872-a051-9556f3679049.png",
+              "sha256": "ced7e0eaec1b6a6cb77179f7f50085503856a9f40dd706484c9679d00bf01a0c",
+              "bytes": 2266682,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "dimensions": [
+                1670,
+                941
+              ]
+            },
+            "prompt": {
+              "basename": "nose-round4.prompt.txt",
+              "sha256": "aa7cc56450191e5078a270675c5459e5804eca37c2a704c0ac723a9084934d44",
+              "bytes": 904,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book."
+            },
+            "references": [
+              {
+                "basename": "exec-ece8b6dd-759c-425c-9aae-a3607a74852c.png",
+                "sha256": "45acc94cb49140cca61212a8416e04a70091c157cfc315ff621a68dd5824d8f7",
+                "bytes": 2239797,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Prior whole generated candidate; targeted AI refinement of geometry/placement or story details",
+                "dimensions": [
+                  1671,
+                  941
+                ],
+                "ordinal": 1
+              }
+            ],
+            "purpose": "Small whole lower-left group translation for complete central silhouette/bubble.",
+            "stage": "round4",
+            "producerStatus": "superseded"
+          },
+          {
+            "raw": {
+              "basename": "exec-1d072607-d213-438e-9ebb-0034130a07af.png",
+              "sha256": "3a9421f8a149d31effa7eed347e805b650e27dc141040be40e1b4c4ce7d9cd00",
+              "bytes": 2172213,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "dimensions": [
+                1670,
+                942
+              ]
+            },
+            "prompt": {
+              "basename": "nose-round5.prompt.txt",
+              "sha256": "da586010bb825b94bda147be13240ad55e2706227c0de5b926f572bb6304214f",
+              "bytes": 1017,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book."
+            },
+            "references": [
+              {
+                "basename": "exec-e0cff68e-f127-4872-a051-9556f3679049.png",
+                "sha256": "ced7e0eaec1b6a6cb77179f7f50085503856a9f40dd706484c9679d00bf01a0c",
+                "bytes": 2266682,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Prior whole generated candidate; targeted AI refinement of geometry/placement or story details",
+                "dimensions": [
+                  1670,
+                  941
+                ],
+                "ordinal": 1
+              }
+            ],
+            "purpose": "Restore original CLOSED smiling mouths in upper two smell panels (remove style-induced tongues), and move upper-right heart inward; accepted.",
+            "stage": "round5",
+            "producerStatus": "final"
+          }
+        ]
+      },
+      "postprocessing": {
+        "cropXYXY": [
+          0,
+          125,
+          1670,
+          810
+        ],
+        "croppedRawDimensions": [
+          1670,
+          685
+        ],
+        "resampling": "Pillow Lanczos; the cropped generated frame is mapped to the 2612×1080 delivery dimensions.",
+        "originalCenterPasted": false,
+        "pixelCompositingOrLocalRetouchAfterGeneration": false,
+        "sharpening": false,
+        "declaredProcessingReproducesDeliverySHA256": true
+      },
+      "centralStoryReview": {
+        "sourceAspectRatio": 1.490538573508006,
+        "deliveryRectXYWH": [
+          501,
+          0,
+          1610,
+          1080
+        ],
+        "purpose": "Story framing and readability proof, not an original-pixel preservation claim.",
+        "proof": {
+          "basename": "nose-final-centralcrop.png",
+          "sha256": "4402775cc8955f9ffef3db26869728953690f1ed7e0561a8741c2cf20f09f550",
+          "bytes": 2267127,
+          "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+          "role": "Source-aspect central-view inspection proof",
+          "dimensions": [
+            1610,
+            1080
+          ],
+          "stage": "Lossless proof cropped from the final generated/cropped/resampled image before lossy JPEG delivery encoding.",
+          "pixelExactToRecordedPreJPEGSourceAspectCrop": true
+        },
+        "reviewer": "Producing artwork agent; source, raw, full delivered frame and source-aspect central view reviewed.",
+        "storyReview": "Four-paw standing kitten smells blooming flower with forehead brain and fragrance curl; peaceful closed-eye kitten and flower/heart; seated closed-eye kitten and fresh flower/blank bubble; worried seated kitten with wilted flower, broken heart and blank bubble. Both upper mouths are restored to CLOSED smiles so the story reads as smelling, not licking/tasting.",
+        "occlusionReview": "Four separate walking paws have ground contact; seated lower kittens rest on garden ground. Flower stems, fresh/wilted heads, hearts and fragrance curl stay separate from limbs and faces. No table/hand object intersections. The extreme outer tail outline in upper-left may touch the crop boundary by roughly 1-2 pixels, accepted under parent review standard; no face, paw or story prop is cut.",
+        "mainStoryCentered": true,
+        "narrativePreserved": true,
+        "bakedNarrativeLabelsRemoved": true,
+        "producingArtistChecks": {
+          "sourceViewed": true,
+          "rawViewed": true,
+          "fullWideViewed": true,
+          "centralCropViewed": true,
+          "occlusionInspected": true,
+          "narrativePreserved": true,
+          "textFree": true,
+          "coreCharactersAndPropsWithinCentralCrop": true
+        },
+        "allowedUniversalSymbols": []
+      },
+      "producerMetadata": {
+        "basename": "nose-result.json",
+        "sha256": "24b451e8fa717b861d99e4feafe28e6b19182cd51f7bf2755f00249e4fc437d4",
+        "bytes": 2245,
+        "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+        "role": "Artist/root final production record"
+      }
+    },
+    {
+      "key": "tongue",
+      "status": "FINAL",
+      "originalSource": {
+        "storage": "index.html#previewImages.tongue",
+        "fallbackClass": ".fallback-tongue",
+        "format": "JPEG",
+        "dimensions": [
+          1750,
+          1174
+        ],
+        "bytes": 335009,
+        "sha256": "4d36956fa331af60c661af434a514f086c5b05ad90e62e36a571b8ee4cbfc537",
+        "unchanged": true,
+        "identicalEmbeddedOccurrences": 2
+      },
+      "delivery": {
+        "path": "images/wide/tongue-wide.jpg",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 785863,
+        "sha256": "3cbe5ff1f2bef42cd47dca3c382bee5025993bb689a8af0d10c89da6a40b9046",
+        "encoding": {
+          "format": "JPEG",
+          "lossy": true,
+          "requestedQuality": 90,
+          "quality90QuantizationTablesObserved": true,
+          "progressiveObserved": true,
+          "samplingCodeObserved": 0,
+          "chromaSubsamplingObserved": "4:4:4"
+        },
+        "native2612Claim": false
+      },
+      "generation": {
+        "tool": "OpenAI image_gen.imagegen",
+        "fullFrameRedraw": true,
+        "finalRaw": {
+          "basename": "exec-a2e00e5e-365d-4dc7-847a-c6f2ae47fdfd.png",
+          "sha256": "81b3a6d0d4dd3d692caca8774fecd4d8ca01409c4287ed8cc9e41ecba93c09fd",
+          "bytes": 2006488,
+          "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+          "role": "Final complete generated frame",
+          "dimensions": [
+            1669,
+            942
+          ]
+        },
+        "finalPrompt": {
+          "basename": "tongue-back-fix.prompt.txt",
+          "sha256": "9a81c76964b3213ac61ddba8e6dd4e9a518a6f851ddb7ae7895bc646a014866f",
+          "bytes": 1565,
+          "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+          "role": "Prompt for final generation/refinement"
+        },
+        "stages": [
+          {
+            "raw": {
+              "basename": "exec-0b1039f7-f7a2-47c9-9756-91fc70cd81af.png",
+              "sha256": "e6981ea3e5a23fa9b4ccbeeb60cd34fd756748fb897ea4207a338c8aaad869a2",
+              "bytes": 2431811,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "dimensions": [
+                1672,
+                941
+              ]
+            },
+            "prompt": {
+              "basename": "prompt.txt",
+              "sha256": "3006c0e78801df78ac85e77b02c10b768e042b9a5632a4363270e1a85b8299e3",
+              "bytes": 5676,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book."
+            },
+            "references": [
+              {
+                "basename": "tongue.jpg",
+                "sha256": "4d36956fa331af60c661af434a514f086c5b05ad90e62e36a571b8ee4cbfc537",
+                "bytes": 335009,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Original story, characters and four-panel composition",
+                "dimensions": [
+                  1750,
+                  1174
+                ],
+                "ordinal": 1
+              },
+              {
+                "basename": "tongue-guide.png",
+                "sha256": "a3c636421e141e3fa2036b39f6f1afb8f08ae88fd16fb8ff34d7e8cd7c113e43",
+                "bytes": 664972,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Story geometry guide, not an original-center pixel constraint",
+                "dimensions": [
+                  1408,
+                  792
+                ],
+                "ordinal": 2
+              }
+            ],
+            "purpose": "Initial complete hand-drawn redraw."
+          },
+          {
+            "raw": {
+              "basename": "exec-40b151b5-ff73-4dab-9fd6-8743ac8acdea.png",
+              "sha256": "1f3e9f17e514c74f37022420f93a75003f5aa2f99782ec13d26b872fd69f2e8e",
+              "bytes": 2364484,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "dimensions": [
+                1671,
+                941
+              ]
+            },
+            "prompt": {
+              "basename": "occlusion-fix-final-prompt.txt",
+              "sha256": "b99fe62512a3c48a6bb5a6c77a3222bb4312216243dce4ab922c5e31e97a4797",
+              "bytes": 4786,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book."
+            },
+            "references": [
+              {
+                "basename": "exec-0b1039f7-f7a2-47c9-9756-91fc70cd81af.png",
+                "sha256": "e6981ea3e5a23fa9b4ccbeeb60cd34fd756748fb897ea4207a338c8aaad869a2",
+                "bytes": 2431811,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Previous complete generated image",
+                "dimensions": [
+                  1672,
+                  941
+                ],
+                "ordinal": 1
+              }
+            ],
+            "purpose": "Author-approved clear hand-drawn style and natural table/body occlusion."
+          },
+          {
+            "raw": {
+              "basename": "exec-f16e1181-3919-47f1-b84b-7deaf199b5de.png",
+              "sha256": "de9ead256a52640c1ae36d40e244d7b41eac90e067f1c2a7f34dafcaf7cc7550",
+              "bytes": 2215481,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "dimensions": [
+                1670,
+                941
+              ]
+            },
+            "prompt": {
+              "basename": "tongue-central-fit.prompt.txt",
+              "sha256": "59e026b5d663e29da053090ad8dfa261ba5c06253340496ef444ff48ad41f0a3",
+              "bytes": 3022,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book."
+            },
+            "references": [
+              {
+                "basename": "exec-40b151b5-ff73-4dab-9fd6-8743ac8acdea.png",
+                "sha256": "1f3e9f17e514c74f37022420f93a75003f5aa2f99782ec13d26b872fd69f2e8e",
+                "bytes": 2364484,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Approved complete generated image",
+                "dimensions": [
+                  1671,
+                  941
+                ],
+                "ordinal": 1
+              }
+            ],
+            "purpose": "Keep lower-right body/paw in the source-aspect central view; hide lower-left tail behind chair."
+          },
+          {
+            "raw": {
+              "basename": "exec-bf9775f9-0a4e-42ac-85b5-02b114b19fb5.png",
+              "sha256": "c46ebc58bcb5b6fce345f6afc124e6374a9f58ad5ffb6380f2193a85628cd83d",
+              "bytes": 2087603,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "dimensions": [
+                1670,
+                942
+              ]
+            },
+            "prompt": {
+              "basename": "tongue-tail-fit.prompt.txt",
+              "sha256": "7472b30efaa0496361b8463cc0b4e9b8fa9676bbbc04bc6beaf7c808210fd8db",
+              "bytes": 1078,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book."
+            },
+            "references": [
+              {
+                "basename": "exec-f16e1181-3919-47f1-b84b-7deaf199b5de.png",
+                "sha256": "de9ead256a52640c1ae36d40e244d7b41eac90e067f1c2a7f34dafcaf7cc7550",
+                "bytes": 2215481,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Previous complete generated refinement",
+                "dimensions": [
+                  1670,
+                  941
+                ],
+                "ordinal": 1
+              }
+            ],
+            "purpose": "Keep upper-left tail behind torso within central safe area."
+          },
+          {
+            "raw": {
+              "basename": "exec-9a576e35-4ea5-495c-bdb5-bbe80192f203.png",
+              "sha256": "2de33eb30ecbec50bcc7fca43c76afdf8b9cd3e0135aed77cbcf85d8e73ca2f7",
+              "bytes": 2082113,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "dimensions": [
+                1669,
+                942
+              ]
+            },
+            "prompt": {
+              "basename": "tongue-final-fit.prompt.txt",
+              "sha256": "c6c26d396b291c31167edf2b2926a80a9bf415b4a6d240e2c7c5d6bd7133df51",
+              "bytes": 2002,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book."
+            },
+            "references": [
+              {
+                "basename": "exec-bf9775f9-0a4e-42ac-85b5-02b114b19fb5.png",
+                "sha256": "c46ebc58bcb5b6fce345f6afc124e6374a9f58ad5ffb6380f2193a85628cd83d",
+                "bytes": 2087603,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Previous complete generated refinement",
+                "dimensions": [
+                  1670,
+                  942
+                ],
+                "ordinal": 1
+              }
+            ],
+            "purpose": "Small lower-character repositioning for the complete centered iPad view."
+          },
+          {
+            "raw": {
+              "basename": "exec-a2e00e5e-365d-4dc7-847a-c6f2ae47fdfd.png",
+              "sha256": "81b3a6d0d4dd3d692caca8774fecd4d8ca01409c4287ed8cc9e41ecba93c09fd",
+              "bytes": 2006488,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "dimensions": [
+                1669,
+                942
+              ]
+            },
+            "prompt": {
+              "basename": "tongue-back-fix.prompt.txt",
+              "sha256": "9a81c76964b3213ac61ddba8e6dd4e9a518a6f851ddb7ae7895bc646a014866f",
+              "bytes": 1565,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book."
+            },
+            "references": [
+              {
+                "basename": "exec-9a576e35-4ea5-495c-bdb5-bbe80192f203.png",
+                "sha256": "2de33eb30ecbec50bcc7fca43c76afdf8b9cd3e0135aed77cbcf85d8e73ca2f7",
+                "bytes": 2082113,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Immediate pre-edit complete generated image",
+                "dimensions": [
+                  1669,
+                  942
+                ],
+                "ordinal": 1
+              }
+            ],
+            "purpose": "Explicit author request: remove the unnatural extra strip on upper-left kitten back; tail hidden, one natural body contour."
+          }
+        ]
+      },
+      "postprocessing": {
+        "cropXYXY": [
+          0,
+          124,
+          1669,
+          813
+        ],
+        "croppedRawDimensions": [
+          1669,
+          689
+        ],
+        "resampling": "Pillow Lanczos; the cropped generated frame is mapped to the 2612×1080 delivery dimensions.",
+        "originalCenterPasted": false,
+        "pixelCompositingOrLocalRetouchAfterGeneration": false,
+        "sharpening": false,
+        "declaredProcessingReproducesDeliverySHA256": true
+      },
+      "centralStoryReview": {
+        "sourceAspectRatio": 1.4906303236797274,
+        "deliveryRectXYWH": [
+          501,
+          0,
+          1610,
+          1080
+        ],
+        "purpose": "Story framing and readability proof, not an original-pixel preservation claim.",
+        "proof": {
+          "basename": "tongue-central-crop.png",
+          "sha256": "ce51c6b549f4648f333932390df9dad337a2b2f35dcd34e54ce72e942d3e00db",
+          "bytes": 2191436,
+          "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+          "role": "Source-aspect central-view inspection proof",
+          "dimensions": [
+            1610,
+            1080
+          ],
+          "stage": "Lossless proof cropped from the final generated/cropped/resampled image before lossy JPEG delivery encoding.",
+          "pixelExactToRecordedPreJPEGSourceAspectCrop": true
+        },
+        "reviewer": "Root performed the final visual review of the full frame and source-aspect central crop; browser QA is documented separately. The author approved the pilot style and table/body occlusion and authorized later refinements. Final delivered artwork awaits PR review.",
+        "storyReview": "Original four-part strawberry-cake story, cats, cake/plates, brain symbol, thought bubble, poses and emotions retained in the centered source-aspect view.",
+        "occlusionReview": "Author-approved clear hand-drawn table/body occlusion; visible body parts kept in the centered iPad view, tails concealed naturally, explicitly requested extra upper-left back strip removed using image_gen.",
+        "mainStoryCentered": true,
+        "bakedNarrativeLabelsRemoved": true,
+        "allowedUniversalSymbols": []
+      },
+      "producerMetadata": {
+        "basename": "tongue.provenance.json",
+        "sha256": "9138170082d1fd7fa6571be37435cc2233cd5ef6814a353b545c0b2b2b19dbb3",
+        "bytes": 4219,
+        "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+        "role": "Artist/root final production record"
+      }
+    },
+    {
+      "key": "body",
+      "status": "FINAL",
+      "originalSource": {
+        "storage": "index.html#previewImages.body",
+        "fallbackClass": ".fallback-body",
+        "format": "JPEG",
+        "dimensions": [
+          1024,
+          687
+        ],
+        "bytes": 165455,
+        "sha256": "634bbc9761535d39446793bf3b6ab085797375cb6618d0461f14abccaf40544e",
+        "unchanged": true,
+        "identicalEmbeddedOccurrences": 2
+      },
+      "delivery": {
+        "path": "images/wide/body-wide.jpg",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 800463,
+        "sha256": "ecf3d2c3c9938dbfde2d3a9e163e302d6a81126d402e852dd035309fee7fcf61",
+        "encoding": {
+          "format": "JPEG",
+          "lossy": true,
+          "requestedQuality": 90,
+          "quality90QuantizationTablesObserved": true,
+          "progressiveObserved": true,
+          "samplingCodeObserved": 0,
+          "chromaSubsamplingObserved": "4:4:4"
+        },
+        "native2612Claim": false
+      },
+      "generation": {
+        "tool": "OpenAI image_gen.imagegen",
+        "fullFrameRedraw": true,
+        "finalRaw": {
+          "basename": "exec-4cf95b4d-696f-489a-a9e9-5e89186cc00b.png",
+          "sha256": "a8e4b6dbd423d1f628f15448f3a2c98cd320b063bc77d38a4502b33713d4d5a3",
+          "bytes": 2152508,
+          "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+          "role": "Final complete generated frame",
+          "dimensions": [
+            1670,
+            941
+          ]
+        },
+        "finalPrompt": {
+          "basename": "body-round3.prompt.txt",
+          "sha256": "0239ccb6f6fb78a0f33e43ec31e9322ee3835641dfa9bd22865f5fb44f63f231",
+          "bytes": 2060,
+          "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+          "role": "Prompt for final generation/refinement"
+        },
+        "stages": [
+          {
+            "raw": {
+              "basename": "exec-147eef23-ee26-4c9d-adcb-ca0694126b42.png",
+              "sha256": "88b5890ac785f9e16ecee4e7ccaf5da0a05ca4721259a43fa1487bc1837b9afc",
+              "bytes": 2395408,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "dimensions": [
+                1672,
+                941
+              ]
+            },
+            "prompt": {
+              "basename": "body-round1.prompt.txt",
+              "sha256": "80792fd736288b356c90a77a6938414c6268c3e170c0426c4800d20a39b92883",
+              "bytes": 5424,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book."
+            },
+            "references": [
+              {
+                "basename": "body-guide.png",
+                "sha256": "5dd7bc6e7dee96999b4cf423fd7fca1412d766534b143ee6ca057082f7473e16",
+                "bytes": 751487,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Wide black-letterbox composition guide, original story center and empty wings",
+                "dimensions": [
+                  1408,
+                  792
+                ],
+                "ordinal": 1
+              },
+              {
+                "basename": "body.jpg",
+                "sha256": "634bbc9761535d39446793bf3b6ab085797375cb6618d0461f14abccaf40544e",
+                "bytes": 165455,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Authoritative original story/characters/expressions",
+                "dimensions": [
+                  1024,
+                  687
+                ],
+                "ordinal": 2
+              },
+              {
+                "basename": "exec-40b151b5-ff73-4dab-9fd6-8743ac8acdea.png",
+                "sha256": "1f3e9f17e514c74f37022420f93a75003f5aa2f99782ec13d26b872fd69f2e8e",
+                "bytes": 2364484,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Author-approved clear hand-drawn style only",
+                "dimensions": [
+                  1671,
+                  941
+                ],
+                "ordinal": 3
+              }
+            ],
+            "purpose": "Full redraw rejected for left chair edges cut in iPad crop and horizontal divider not extending through entire wings.",
+            "stage": "round1",
+            "producerStatus": "superseded"
+          },
+          {
+            "raw": {
+              "basename": "exec-aaeccbf2-80e7-4212-99dc-ef9da658f4a7.png",
+              "sha256": "d020bfe009bbbfb73e74ce10a9746a2949d6db6714732964d2c6a2738e5a257d",
+              "bytes": 2285675,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "dimensions": [
+                1671,
+                941
+              ]
+            },
+            "prompt": {
+              "basename": "body-round2.prompt.txt",
+              "sha256": "56156a8aa8fe43df0e8a1d6200d0858efb49499f35014f99fca8392e0991f49d",
+              "bytes": 1825,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book."
+            },
+            "references": [
+              {
+                "basename": "exec-147eef23-ee26-4c9d-adcb-ca0694126b42.png",
+                "sha256": "88b5890ac785f9e16ecee4e7ccaf5da0a05ca4721259a43fa1487bc1837b9afc",
+                "bytes": 2395408,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Prior whole generated candidate to refine",
+                "dimensions": [
+                  1672,
+                  941
+                ],
+                "ordinal": 1
+              },
+              {
+                "basename": "exec-40b151b5-ff73-4dab-9fd6-8743ac8acdea.png",
+                "sha256": "1f3e9f17e514c74f37022420f93a75003f5aa2f99782ec13d26b872fd69f2e8e",
+                "bytes": 2364484,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Author-approved clear hand-drawn style standard",
+                "dimensions": [
+                  1671,
+                  941
+                ],
+                "ordinal": 2
+              },
+              {
+                "basename": "body-round1-centralcrop.png",
+                "sha256": "021f4edf6fdb140f5c24527b9264c453d5e0f7c4c3069dbb9e1328957790f87e",
+                "bytes": 2618671,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Diagnostic current iPad crop showing clipped subjects; prompt explicitly rejects those defects",
+                "dimensions": [
+                  1610,
+                  1080
+                ],
+                "ordinal": 3
+              }
+            ],
+            "purpose": "Move full left grandma/chair/lap-cat groups inward and restore full-width horizontal divider; accepted with natural petting/lap/chair occlusion.",
+            "stage": "round2",
+            "producerStatus": "superseded"
+          },
+          {
+            "raw": {
+              "basename": "exec-4cf95b4d-696f-489a-a9e9-5e89186cc00b.png",
+              "sha256": "a8e4b6dbd423d1f628f15448f3a2c98cd320b063bc77d38a4502b33713d4d5a3",
+              "bytes": 2152508,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "dimensions": [
+                1670,
+                941
+              ]
+            },
+            "prompt": {
+              "basename": "body-round3.prompt.txt",
+              "sha256": "0239ccb6f6fb78a0f33e43ec31e9322ee3835641dfa9bd22865f5fb44f63f231",
+              "bytes": 2060,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book."
+            },
+            "references": [
+              {
+                "basename": "exec-aaeccbf2-80e7-4212-99dc-ef9da658f4a7.png",
+                "sha256": "d020bfe009bbbfb73e74ce10a9746a2949d6db6714732964d2c6a2738e5a257d",
+                "bytes": 2285675,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Prior whole generated candidate; targeted AI refinement of geometry/placement or story details",
+                "dimensions": [
+                  1671,
+                  941
+                ],
+                "ordinal": 1
+              }
+            ],
+            "purpose": "Raise and compact lower-right broken-heart thought cloud; restore continuous neutral grey wall under it (former background window removed locally) to create measured 239x101 delivered-pixel word field ending y815. Grey-haired bespectacled grandmother, grief/tears, empty grey-blanket lap, hands and chair preserved; full/central/detail inspected.",
+            "stage": "round3",
+            "producerStatus": "final"
+          }
+        ]
+      },
+      "postprocessing": {
+        "cropXYXY": [
+          0,
+          117,
+          1670,
+          822
+        ],
+        "croppedRawDimensions": [
+          1670,
+          705
+        ],
+        "resampling": "Pillow Lanczos; the cropped generated frame is mapped to the 2612×1080 delivery dimensions.",
+        "originalCenterPasted": false,
+        "pixelCompositingOrLocalRetouchAfterGeneration": false,
+        "sharpening": false,
+        "declaredProcessingReproducesDeliverySHA256": true
+      },
+      "centralStoryReview": {
+        "sourceAspectRatio": 1.490538573508006,
+        "deliveryRectXYWH": [
+          501,
+          0,
+          1610,
+          1080
+        ],
+        "purpose": "Story framing and readability proof, not an original-pixel preservation claim.",
+        "proof": {
+          "basename": "body-final-centralcrop.png",
+          "sha256": "922e2b823fd0e3c2400624e7e11c87266cc63c89904d399296d6e0790381f2ab",
+          "bytes": 2326748,
+          "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+          "role": "Source-aspect central-view inspection proof",
+          "dimensions": [
+            1610,
+            1080
+          ],
+          "stage": "Lossless proof cropped from the final generated/cropped/resampled image before lossy JPEG delivery encoding.",
+          "pixelExactToRecordedPreJPEGSourceAspectCrop": true
+        },
+        "reviewer": "Producing artwork agent; source, raw, full delivered frame and source-aspect central view reviewed.",
+        "storyReview": "Same grey-bun, spectacled elderly woman throughout: smiling with forehead brain and grey lap cat; petting close-up and heart; smiling lap-cat memory with grey-cat-face bubble; tearful grief with EMPTY lap, grey blanket and broken-heart memory. Never substituted orange kitten for grandmother or added real cat to final panel. Floating Chinese words removed for HTML restoration.",
+        "occlusionReview": "Elderly woman sits in properly layered wooden armchair: back behind body, armrests beside arms, grey cat curled ON knees/lap. Petting hands sit in front of fur with attached wrists and natural fingers; no hand penetrates head/eyes. Upper-right hand-to-fur detail and lower-right empty lap/blanket inspected separately. Final panel contains no real cat.",
+        "mainStoryCentered": true,
+        "narrativePreserved": true,
+        "bakedNarrativeLabelsRemoved": true,
+        "producingArtistChecks": {
+          "sourceViewed": true,
+          "rawViewed": true,
+          "fullWideViewed": true,
+          "centralCropViewed": true,
+          "occlusionInspected": true,
+          "narrativePreserved": true,
+          "textFree": true,
+          "coreCharactersAndPropsWithinCentralCrop": true
+        },
+        "allowedUniversalSymbols": []
+      },
+      "producerMetadata": {
+        "basename": "body-result.json",
+        "sha256": "fe2f59aeeddff4e7892c499d47d4393783c0db9c076f8f015c77197bdfd7135e",
+        "bytes": 2245,
+        "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+        "role": "Artist/root final production record"
+      }
+    },
+    {
+      "key": "mind",
+      "status": "FINAL",
+      "originalSource": {
+        "storage": "index.html#previewImages.mind",
+        "fallbackClass": ".fallback-mind",
+        "format": "JPEG",
+        "dimensions": [
+          1024,
+          687
+        ],
+        "bytes": 149403,
+        "sha256": "bcae921a2c82e8e0fcff46113a19afd7439e6b242d766d475e2e3ed0c563f6df",
+        "unchanged": true,
+        "identicalEmbeddedOccurrences": 2
+      },
+      "delivery": {
+        "path": "images/wide/mind-wide.jpg",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 655735,
+        "sha256": "abdaedc82a47fa04ed9bb413f7d70a8ff89a1f564630b6466e8bdf4ce25ad4f1",
+        "encoding": {
+          "format": "JPEG",
+          "lossy": true,
+          "requestedQuality": 90,
+          "quality90QuantizationTablesObserved": true,
+          "progressiveObserved": true,
+          "samplingCodeObserved": 0,
+          "chromaSubsamplingObserved": "4:4:4"
+        },
+        "native2612Claim": false
+      },
+      "generation": {
+        "tool": "OpenAI image_gen.imagegen",
+        "fullFrameRedraw": true,
+        "finalRaw": {
+          "basename": "exec-39640b0e-3750-41c2-9c0b-3351eda48afe.png",
+          "sha256": "b09ac3cb7934cf8ac80f0448755c41312c01fb96c7bb0cf188b37dddea17c541",
+          "bytes": 1847325,
+          "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+          "role": "Final complete generated frame",
+          "dimensions": [
+            1670,
+            942
+          ]
+        },
+        "finalPrompt": {
+          "basename": "mind-round6.prompt.txt",
+          "sha256": "a70b1579c9d40ef33d4253819ceb325d8476e7d96b5320acd9c4d1a437adb3c1",
+          "bytes": 1641,
+          "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+          "role": "Prompt for final generation/refinement"
+        },
+        "stages": [
+          {
+            "raw": {
+              "basename": "exec-0f67573a-c0d8-49ac-962a-d57180fe4b71.png",
+              "sha256": "986c8e8fd414f5be7f4e7ff3545031281dccfac0f44334352dc86bfb4b0b35c4",
+              "bytes": 2217586,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "dimensions": [
+                1672,
+                941
+              ]
+            },
+            "prompt": {
+              "basename": "mind-round1.prompt.txt",
+              "sha256": "541cfc1e18bfebe8c67c785e425630d0751a34c82b48bec6cae7d7af62300f27",
+              "bytes": 5442,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book."
+            },
+            "references": [
+              {
+                "basename": "mind-guide.png",
+                "sha256": "50cb3ffe8e5013ba8ae1b6b61ea5221e8af703a63733a68c771754c1a8187616",
+                "bytes": 687819,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Wide black-letterbox composition guide, original story center and empty wings",
+                "dimensions": [
+                  1408,
+                  792
+                ],
+                "ordinal": 1
+              },
+              {
+                "basename": "mind.jpg",
+                "sha256": "bcae921a2c82e8e0fcff46113a19afd7439e6b242d766d475e2e3ed0c563f6df",
+                "bytes": 149403,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Authoritative original story/characters/expressions",
+                "dimensions": [
+                  1024,
+                  687
+                ],
+                "ordinal": 2
+              },
+              {
+                "basename": "exec-40b151b5-ff73-4dab-9fd6-8743ac8acdea.png",
+                "sha256": "1f3e9f17e514c74f37022420f93a75003f5aa2f99782ec13d26b872fd69f2e8e",
+                "bytes": 2364484,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Author-approved clear hand-drawn style only",
+                "dimensions": [
+                  1671,
+                  941
+                ],
+                "ordinal": 3
+              }
+            ],
+            "purpose": "Full redraw rejected for left character silhouettes and right thought bubble outside crop.",
+            "stage": "round1",
+            "producerStatus": "superseded"
+          },
+          {
+            "raw": {
+              "basename": "exec-d351bb02-fc87-4521-9227-b95cf4429dc0.png",
+              "sha256": "94c8247559a36101a5cee6988b6202ff53a7936f836687c624e265bfb3402eb8",
+              "bytes": 2074390,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "dimensions": [
+                1671,
+                941
+              ]
+            },
+            "prompt": {
+              "basename": "mind-round2.prompt.txt",
+              "sha256": "5d16e3b3370383f2b7904182c5634553a9156956722ef1adaa1d25d89c92dde7",
+              "bytes": 2305,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book."
+            },
+            "references": [
+              {
+                "basename": "exec-0f67573a-c0d8-49ac-962a-d57180fe4b71.png",
+                "sha256": "986c8e8fd414f5be7f4e7ff3545031281dccfac0f44334352dc86bfb4b0b35c4",
+                "bytes": 2217586,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Prior whole generated candidate to refine",
+                "dimensions": [
+                  1672,
+                  941
+                ],
+                "ordinal": 1
+              },
+              {
+                "basename": "exec-40b151b5-ff73-4dab-9fd6-8743ac8acdea.png",
+                "sha256": "1f3e9f17e514c74f37022420f93a75003f5aa2f99782ec13d26b872fd69f2e8e",
+                "bytes": 2364484,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Author-approved clear hand-drawn style standard",
+                "dimensions": [
+                  1671,
+                  941
+                ],
+                "ordinal": 2
+              },
+              {
+                "basename": "mind-round1-centralcrop.png",
+                "sha256": "11a66beed5a5bcc5ab29cb3ad758a69d7e1722d779312f9cbe9ac5bfc39aef8f",
+                "bytes": 2486935,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Diagnostic current iPad crop showing clipped subjects; prompt explicitly rejects those defects",
+                "dimensions": [
+                  1610,
+                  1080
+                ],
+                "ordinal": 3
+              }
+            ],
+            "purpose": "Tuck upper-left tail naturally, make lower-left pose upright, tighten medallion placement and right bubble.",
+            "stage": "round2",
+            "producerStatus": "superseded"
+          },
+          {
+            "raw": {
+              "basename": "exec-73897792-b6ac-40d2-9d6f-7f8b7bf8bfb7.png",
+              "sha256": "592aaf5afd14372ef648f7697068bc2540f937305912cd3bbe70df430b7ab526",
+              "bytes": 2057998,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "dimensions": [
+                1670,
+                941
+              ]
+            },
+            "prompt": {
+              "basename": "mind-round3.prompt.txt",
+              "sha256": "9d12add48810ebbda732e6f9b09607fbfa4a821cc8b3b7ab9da3d0536feb2251",
+              "bytes": 1245,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book."
+            },
+            "references": [
+              {
+                "basename": "exec-d351bb02-fc87-4521-9227-b95cf4429dc0.png",
+                "sha256": "94c8247559a36101a5cee6988b6202ff53a7936f836687c624e265bfb3402eb8",
+                "bytes": 2074390,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Prior whole generated candidate; targeted AI refinement of geometry/placement or story details",
+                "dimensions": [
+                  1671,
+                  941
+                ],
+                "ordinal": 1
+              }
+            ],
+            "purpose": "Move complete lower-left story group inward, narrow right thought bubble.",
+            "stage": "round3",
+            "producerStatus": "superseded"
+          },
+          {
+            "raw": {
+              "basename": "exec-0fad51be-588c-4d7c-b447-61c33f85df2f.png",
+              "sha256": "3d440d743685ecea5fd5dc069616b6b7cbfee69d63de292a5aaa08e8559690f3",
+              "bytes": 1949837,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "dimensions": [
+                1670,
+                942
+              ]
+            },
+            "prompt": {
+              "basename": "mind-round4.prompt.txt",
+              "sha256": "35af33ad5420c8e1b989a4469f97453d929bef43abe75045a9d8f3117cb0b4d7",
+              "bytes": 1111,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book."
+            },
+            "references": [
+              {
+                "basename": "exec-73897792-b6ac-40d2-9d6f-7f8b7bf8bfb7.png",
+                "sha256": "592aaf5afd14372ef648f7697068bc2540f937305912cd3bbe70df430b7ab526",
+                "bytes": 2057998,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Prior whole generated candidate; targeted AI refinement of geometry/placement or story details",
+                "dimensions": [
+                  1670,
+                  941
+                ],
+                "ordinal": 1
+              }
+            ],
+            "purpose": "Final inward lower-left group translation and narrower right thought bubble; accepted.",
+            "stage": "round4",
+            "producerStatus": "superseded"
+          },
+          {
+            "raw": {
+              "basename": "exec-dafe2d72-c103-45d0-b148-3fc0f52ee6c8.png",
+              "sha256": "ebb2ae03286dff5380e4bae15f83628086fa04039f91e7c446e34b8064b2b0e4",
+              "bytes": 1863909,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "dimensions": [
+                1670,
+                942
+              ]
+            },
+            "prompt": {
+              "basename": "mind-round5.prompt.txt",
+              "sha256": "1aadb884da67727a43190f963ce02d40c6c54fc9bdcb2f5982762135eabea0ae",
+              "bytes": 2232,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book."
+            },
+            "references": [
+              {
+                "basename": "exec-0fad51be-588c-4d7c-b447-61c33f85df2f.png",
+                "sha256": "3d440d743685ecea5fd5dc069616b6b7cbfee69d63de292a5aaa08e8559690f3",
+                "bytes": 1949837,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Prior whole generated candidate; targeted AI refinement of geometry/placement or story details",
+                "dimensions": [
+                  1670,
+                  942
+                ],
+                "ordinal": 1
+              }
+            ],
+            "purpose": "Raise and compact complete white-friend portrait medallion with ribbon so its blank band is above mobile scripture overlay; intact head and original cloud/tails preserved.",
+            "stage": "round5",
+            "producerStatus": "superseded"
+          },
+          {
+            "raw": {
+              "basename": "exec-39640b0e-3750-41c2-9c0b-3351eda48afe.png",
+              "sha256": "b09ac3cb7934cf8ac80f0448755c41312c01fb96c7bb0cf188b37dddea17c541",
+              "bytes": 1847325,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "dimensions": [
+                1670,
+                942
+              ]
+            },
+            "prompt": {
+              "basename": "mind-round6.prompt.txt",
+              "sha256": "a70b1579c9d40ef33d4253819ceb325d8476e7d96b5320acd9c4d1a437adb3c1",
+              "bytes": 1641,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book."
+            },
+            "references": [
+              {
+                "basename": "exec-dafe2d72-c103-45d0-b148-3fc0f52ee6c8.png",
+                "sha256": "ebb2ae03286dff5380e4bae15f83628086fa04039f91e7c446e34b8064b2b0e4",
+                "bytes": 1863909,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Prior whole generated candidate; targeted AI refinement of geometry/placement or story details",
+                "dimensions": [
+                  1670,
+                  942
+                ],
+                "ordinal": 1
+              }
+            ],
+            "purpose": "Refine only front gold ribbon width/curvature to retain natural hand-drawn folds and useful lettering interior. Conservative measured rectangle is191x44 delivered pixels at y747..791; parent explicitly accepted natural ribbon over forced220px rectangle. Main kitten, friend face/cloud, bedroom grief/photo/bubble and full/central composition inspected.",
+            "stage": "round6",
+            "producerStatus": "final"
+          }
+        ]
+      },
+      "postprocessing": {
+        "cropXYXY": [
+          0,
+          125,
+          1670,
+          810
+        ],
+        "croppedRawDimensions": [
+          1670,
+          685
+        ],
+        "resampling": "Pillow Lanczos; the cropped generated frame is mapped to the 2612×1080 delivery dimensions.",
+        "originalCenterPasted": false,
+        "pixelCompositingOrLocalRetouchAfterGeneration": false,
+        "sharpening": false,
+        "declaredProcessingReproducesDeliverySHA256": true
+      },
+      "centralStoryReview": {
+        "sourceAspectRatio": 1.490538573508006,
+        "deliveryRectXYWH": [
+          501,
+          0,
+          1610,
+          1080
+        ],
+        "purpose": "Story framing and readability proof, not an original-pixel preservation claim.",
+        "proof": {
+          "basename": "mind-final-centralcrop.png",
+          "sha256": "4042fd1c7eaf518f3ee447b477dced7998375ebbc0fb412e17023f2cd28a6528",
+          "bytes": 1905310,
+          "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+          "role": "Source-aspect central-view inspection proof",
+          "dimensions": [
+            1610,
+            1080
+          ],
+          "stage": "Lossless proof cropped from the final generated/cropped/resampled image before lossy JPEG delivery encoding.",
+          "pixelExactToRecordedPreJPEGSourceAspectCrop": true
+        },
+        "reviewer": "Producing artwork agent; source, raw, full delivered frame and source-aspect central view reviewed.",
+        "storyReview": "Orange kitten thinks of playing with white friend and has forehead brain; peaceful closed-eye kitten/red heart; white-friend medallion and intact blank gold Best friend ribbon; sad curled orange kitten on bed beside framed white-friend photo and blank thought bubble. All story subjects/bubbles/ribbon and photo are complete in central crop; original intentional near-view body cropping at frame bottom retained.",
+        "occlusionReview": "Main kittens rest on floor/bed; left tail naturally hidden/tucked rather than adding a stripe or disconnected appendage. Lower-right curled body and paws sit ON blanket/mattress with contact shading; framed photo rests on separate bedside tabletop. Medallion/ribbon and bubbles stay clear of character silhouettes, no stitched shoulder or wood-edge fragments.",
+        "mainStoryCentered": true,
+        "narrativePreserved": true,
+        "bakedNarrativeLabelsRemoved": true,
+        "producingArtistChecks": {
+          "sourceViewed": true,
+          "rawViewed": true,
+          "fullWideViewed": true,
+          "centralCropViewed": true,
+          "occlusionInspected": true,
+          "narrativePreserved": true,
+          "textFree": true,
+          "coreCharactersAndPropsWithinCentralCrop": true
+        },
+        "allowedUniversalSymbols": []
+      },
+      "producerMetadata": {
+        "basename": "mind-result.json",
+        "sha256": "6122d964188e9afaf08cee0935a7b09a7d72deb4fb4e662b42a7c19d12028e46",
+        "bytes": 2245,
+        "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+        "role": "Artist/root final production record"
+      }
+    },
+    {
+      "key": "happy",
+      "status": "FINAL",
+      "originalSource": {
+        "storage": "index.html#previewImages.happy",
+        "fallbackClass": ".fallback-happy",
+        "format": "JPEG",
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "bytes": 671587,
+        "sha256": "d6cc8d10462d5516b51458324b4de5560f521be0a1e621a7e13d21a220692a8c",
+        "unchanged": true,
+        "identicalEmbeddedOccurrences": 2
+      },
+      "delivery": {
+        "path": "images/wide/happy-wide.jpg",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 840067,
+        "sha256": "0bd9718665184f871d4006252f9159322eed862855a9febb175fa8c895d53f87",
+        "encoding": {
+          "format": "JPEG",
+          "lossy": true,
+          "requestedQuality": 90,
+          "quality90QuantizationTablesObserved": true,
+          "progressiveObserved": true,
+          "samplingCodeObserved": 0,
+          "chromaSubsamplingObserved": "4:4:4"
+        },
+        "native2612Claim": false
+      },
+      "generation": {
+        "tool": "OpenAI image_gen.imagegen",
+        "fullFrameRedraw": true,
+        "finalRaw": {
+          "basename": "exec-b970628c-8b00-4712-bcd5-6eafbfb41af3.png",
+          "sha256": "87821196b69e6fa0270d4b518f9b1fc6460fce197809fa20af63c2c2bd11c272",
+          "bytes": 2149205,
+          "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+          "role": "Final complete generated frame",
+          "dimensions": [
+            1670,
+            942
+          ]
+        },
+        "finalPrompt": {
+          "basename": "happy-lower-labels02.prompt.txt",
+          "sha256": "ae60558f3bf5c188b985c485c59ff331ae0975a2f0b00b245419814e27b87d55",
+          "bytes": 3109,
+          "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+          "role": "Prompt for final generation/refinement"
+        },
+        "stages": [
+          {
+            "raw": {
+              "basename": "exec-f7632af4-ee03-4bd3-81e6-73a9c0bd4eac.png",
+              "sha256": "f544be5054126369d5920ce4ee2a534b324b10f152a778941ad09b948ef3594b",
+              "bytes": 2465544,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "dimensions": [
+                1671,
+                941
+              ]
+            },
+            "prompt": {
+              "basename": "happy-wings.prompt.txt",
+              "sha256": "54949217aab01036a60a1af9ab5a4ec5afab495c9d4306930f0db726965c46b0",
+              "bytes": 3831,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book."
+            },
+            "references": [
+              {
+                "basename": "exec-40b151b5-ff73-4dab-9fd6-8743ac8acdea.png",
+                "sha256": "1f3e9f17e514c74f37022420f93a75003f5aa2f99782ec13d26b872fd69f2e8e",
+                "bytes": 2364484,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Only approved clear hand-drawn style",
+                "dimensions": [
+                  1671,
+                  941
+                ],
+                "ordinal": 1
+              },
+              {
+                "basename": "exec-7cab8bae-7561-42e7-baa9-fe2fa3f654d9.png",
+                "sha256": "4999487383f08424112387e65172dbf6ed3f9b6b158afdc5c8e8c19f122c702a",
+                "bytes": 2433257,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Fully redrawn central-safe draft: remove extra tall wing panels and finish teacher inside original center",
+                "dimensions": [
+                  1672,
+                  941
+                ],
+                "ordinal": 2
+              },
+              {
+                "basename": "happy.jpg",
+                "sha256": "d6cc8d10462d5516b51458324b4de5560f521be0a1e621a7e13d21a220692a8c",
+                "bytes": 671587,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Original8-scene storyboard and character/prop count",
+                "dimensions": [
+                  1920,
+                  1080
+                ],
+                "ordinal": 3
+              }
+            ],
+            "purpose": "Complete image_gen output, or a targeted AI refinement of the earlier full generated frame.",
+            "producerRecord": {
+              "basename": "happy-before-lower-labels.provenance.json",
+              "sha256": "df6ee24deff3ef906fc85a4125671a34e53e7737f609042db20b5a71c4c1c9e4",
+              "bytes": 4437,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "role": "Generation-stage metadata retained by the producing artist"
+            }
+          },
+          {
+            "raw": {
+              "basename": "exec-982a4514-ba7a-45de-87de-c52e00dd4a5f.png",
+              "sha256": "acb25b6b383fe710acca8d367ac2a3235d37636e74439a2d45675738548d35eb",
+              "bytes": 2373884,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "dimensions": [
+                1670,
+                941
+              ]
+            },
+            "prompt": {
+              "basename": "happy-lower-labels.prompt.txt",
+              "sha256": "363dde5efe25169b0220797180cfbdf18db017ed5a25f46fea72e4a7b3fb1684",
+              "bytes": 3866,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book."
+            },
+            "references": [
+              {
+                "basename": "exec-f7632af4-ee03-4bd3-81e6-73a9c0bd4eac.png",
+                "sha256": "f544be5054126369d5920ce4ee2a534b324b10f152a778941ad09b948ef3594b",
+                "bytes": 2465544,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Direct preceding fully redrawn FINAL happy source",
+                "dimensions": [
+                  1671,
+                  941
+                ],
+                "ordinal": 1
+              },
+              {
+                "basename": "happy-lower-labels-native-guide.png",
+                "sha256": "b75e4cf03787c5e6522f7022ab2c03aca55cc93f5f09ccd4e5cf66f2d175580e",
+                "bytes": 2315757,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Colored target guide derived from same preceding FINAL raw; guide only, not output",
+                "dimensions": [
+                  1671,
+                  941
+                ],
+                "ordinal": 2
+              }
+            ],
+            "purpose": "Complete image_gen output, or a targeted AI refinement of the earlier full generated frame.",
+            "producerRecord": {
+              "basename": "happy-lower-labels01.provenance.json",
+              "sha256": "6803fba5e30b68a03ac21c2f499599b5d34ea9acedb0dd2abd7dc6de0ecc4be0",
+              "bytes": 1819,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "role": "Generation-stage metadata retained by the producing artist"
+            }
+          },
+          {
+            "raw": {
+              "basename": "exec-b970628c-8b00-4712-bcd5-6eafbfb41af3.png",
+              "sha256": "87821196b69e6fa0270d4b518f9b1fc6460fce197809fa20af63c2c2bd11c272",
+              "bytes": 2149205,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "dimensions": [
+                1670,
+                942
+              ]
+            },
+            "prompt": {
+              "basename": "happy-lower-labels02.prompt.txt",
+              "sha256": "ae60558f3bf5c188b985c485c59ff331ae0975a2f0b00b245419814e27b87d55",
+              "bytes": 3109,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book."
+            },
+            "references": [
+              {
+                "basename": "happy-lower-labels02-native-guide.png",
+                "sha256": "ff56f5b9b4231760b350da99719953ac37cc7578c22dc72b9cdd51caa36a0f8c",
+                "bytes": 2249117,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Actual first reference: same intermediate raw with guide rectangles only",
+                "dimensions": [
+                  1670,
+                  941
+                ],
+                "ordinal": 1
+              },
+              {
+                "basename": "exec-982a4514-ba7a-45de-87de-c52e00dd4a5f.png",
+                "sha256": "acb25b6b383fe710acca8d367ac2a3235d37636e74439a2d45675738548d35eb",
+                "bytes": 2373884,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Actual second reference: intermediate clean hand-drawn artwork",
+                "dimensions": [
+                  1670,
+                  941
+                ],
+                "ordinal": 2
+              }
+            ],
+            "purpose": "Root-authorized phone caption clearance correction: enlarge/lower gold friend ribbon and expand cartoon speech balloon to lower-right, move hero emblem to upper rim, keep all8storypanels/characters/props and same hand-drawn style. No new text or new scene.",
+            "producerRecord": {
+              "basename": "happy.provenance.json",
+              "sha256": "2914970174496ef9f79ffbe0b47fbaec337d7c5d06ef149b9c801d313c699cfa",
+              "bytes": 5862,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "role": "Generation-stage metadata retained by the producing artist"
+            }
+          }
+        ]
+      },
+      "postprocessing": {
+        "cropXYXY": [
+          0,
+          126,
+          1670,
+          811
+        ],
+        "croppedRawDimensions": [
+          1670,
+          685
+        ],
+        "resampling": "Pillow Lanczos; the cropped generated frame is mapped to the 2612×1080 delivery dimensions.",
+        "originalCenterPasted": false,
+        "pixelCompositingOrLocalRetouchAfterGeneration": false,
+        "sharpening": false,
+        "declaredProcessingReproducesDeliverySHA256": true
+      },
+      "centralStoryReview": {
+        "sourceAspectRatio": 1.7777777777777777,
+        "deliveryRectXYWH": [
+          346,
+          0,
+          1920,
+          1080
+        ],
+        "purpose": "Story framing and readability proof, not an original-pixel preservation claim.",
+        "proof": {
+          "basename": "happy-central-ipad.png",
+          "sha256": "6a07e55b7b72b5e3e54c513ddf81c2a5b9eb6338bbad4842146d3628c7192895",
+          "bytes": 2816307,
+          "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+          "role": "Source-aspect central-view inspection proof",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "stage": "Lossless proof cropped from the final generated/cropped/resampled image before lossy JPEG delivery encoding.",
+          "pixelExactToRecordedPreJPEGSourceAspectCrop": true
+        },
+        "reviewer": "Producing artwork agent; original, raw, full delivery and exact source-aspect central crop reviewed.",
+        "storyReview": "ACCEPTED local layout refinement: direct source and generated raw, final2612x1080 JPEG and actual1920x1080 central iPad crop personally viewed. Original8scenes and foreground inset retained; all main faces/eyes/mouths/paws and story props remain readable, classroom2+3=5 unchanged. Enlarged ribbon does not cover either catface/orangecatheart; speech pocket stays in original top-middle panel, phone/paws are left of clear text column, hero emblem is at upper rim. No guide colored lines remain.",
+        "occlusionReview": "All original6orange-cat appearances/2grandmother-and-graycat appearances/1white-teacher and thoughtportraits remain. Ribbon naturally fronts extended whitefriend torso below unchanged face; folds/cloud stay above original TL divider and clearorangecatheart. Uppermiddlephone remains physically held infrontofcat andbehindpaws; lowered speech pocket sits besidephone, not over it. All other original natural chair/graycat/tablet/fork/cake/teacher overlaps and center framing preserved.",
+        "mainStoryCentered": true,
+        "bakedNarrativeLabelsRemoved": true,
+        "allowedUniversalSymbols": [
+          "2+3=5"
+        ],
+        "originalIntentionalCloseupCropsRetained": true
+      },
+      "producerMetadata": {
+        "basename": "happy.provenance.json",
+        "sha256": "2914970174496ef9f79ffbe0b47fbaec337d7c5d06ef149b9c801d313c699cfa",
+        "bytes": 5862,
+        "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+        "role": "Artist/root final production record"
+      }
+    },
+    {
+      "key": "collage",
+      "status": "FINAL",
+      "originalSource": {
+        "storage": "index.html#previewImages.collage",
+        "fallbackClass": ".fallback-collage",
+        "format": "JPEG",
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "bytes": 636076,
+        "sha256": "8dc75eab91e4064378ad66480f860eb341a757d0026c04d5a85eb2efd88e7c27",
+        "unchanged": true,
+        "identicalEmbeddedOccurrences": 2
+      },
+      "delivery": {
+        "path": "images/wide/collage-wide.jpg",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 821803,
+        "sha256": "4a7d5285c76b26f32401c6f16fe05ae49708b3fb2490149c5df8823028d21079",
+        "encoding": {
+          "format": "JPEG",
+          "lossy": true,
+          "requestedQuality": 90,
+          "quality90QuantizationTablesObserved": true,
+          "progressiveObserved": true,
+          "samplingCodeObserved": 0,
+          "chromaSubsamplingObserved": "4:4:4"
+        },
+        "native2612Claim": false
+      },
+      "generation": {
+        "tool": "OpenAI image_gen.imagegen",
+        "fullFrameRedraw": true,
+        "finalRaw": {
+          "basename": "exec-8a175749-557f-42eb-a81a-7eec9293c12f.png",
+          "sha256": "a94303c291c4ec7d13adbbf103916567706ea6dcf0e365edfa10dc40feb91156",
+          "bytes": 2288000,
+          "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+          "role": "Final complete generated frame",
+          "dimensions": [
+            1671,
+            941
+          ]
+        },
+        "finalPrompt": {
+          "basename": "collage-lower-disappear.prompt.txt",
+          "sha256": "678e69c9b7aee1599869355ead2db6734cec7ea2a86bdcd69af1ee5bddb8738d",
+          "bytes": 3558,
+          "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+          "role": "Prompt for final generation/refinement"
+        },
+        "stages": [
+          {
+            "raw": {
+              "basename": "exec-f6f6c2de-bbc6-4ad6-8a7c-bf091feb97c5.png",
+              "sha256": "ca8b3613ea63e947d88453a25893ede97051f517199727a6e4032ddb634fa174",
+              "bytes": 2576326,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "dimensions": [
+                1672,
+                941
+              ]
+            },
+            "prompt": {
+              "basename": "collage-safe.prompt.txt",
+              "sha256": "a3161158b0d07a23f3f632768b30295212914a41d8bb37b2e502ec7bb83b19df",
+              "bytes": 6667,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book."
+            },
+            "references": [
+              {
+                "basename": "exec-40b151b5-ff73-4dab-9fd6-8743ac8acdea.png",
+                "sha256": "1f3e9f17e514c74f37022420f93a75003f5aa2f99782ec13d26b872fd69f2e8e",
+                "bytes": 2364484,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Only approved style reference",
+                "dimensions": [
+                  1671,
+                  941
+                ],
+                "ordinal": 1
+              },
+              {
+                "basename": "collage.jpg",
+                "sha256": "8dc75eab91e4064378ad66480f860eb341a757d0026c04d5a85eb2efd88e7c27",
+                "bytes": 636076,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Original story, characters and panel geometry",
+                "dimensions": [
+                  1920,
+                  1080
+                ],
+                "ordinal": 2
+              },
+              {
+                "basename": "collage-safe-layout-guide.png",
+                "sha256": "8bc28a08ec036f3ffaa7f14de4b0190af5ce124273097b228d23f4696425825f",
+                "bytes": 900697,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Central-safe layout guide only",
+                "dimensions": [
+                  1408,
+                  792
+                ],
+                "ordinal": 3
+              }
+            ],
+            "purpose": "Complete image_gen output, or a targeted AI refinement of the earlier full generated frame.",
+            "producerRecord": {
+              "basename": "collage-before-lower-disappear.provenance.json",
+              "sha256": "df7e4454261cb60bf64fafa16f7b330bfa8fedb823da47317fc1d6b315ae1cd3",
+              "bytes": 4864,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "role": "Generation-stage metadata retained by the producing artist"
+            }
+          },
+          {
+            "raw": {
+              "basename": "exec-8a175749-557f-42eb-a81a-7eec9293c12f.png",
+              "sha256": "a94303c291c4ec7d13adbbf103916567706ea6dcf0e365edfa10dc40feb91156",
+              "bytes": 2288000,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "dimensions": [
+                1671,
+                941
+              ]
+            },
+            "prompt": {
+              "basename": "collage-lower-disappear.prompt.txt",
+              "sha256": "678e69c9b7aee1599869355ead2db6734cec7ea2a86bdcd69af1ee5bddb8738d",
+              "bytes": 3558,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book."
+            },
+            "references": [
+              {
+                "basename": "collage-lower-disappear-native-guide.png",
+                "sha256": "39ebda25700a6c0d4a8e770aaede1177afd1927d86d48c5703e8470140ac87a1",
+                "bytes": 2364491,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Actual first reference: previous FINAL raw with lower-cloud lettering-field guide; guide marks are instructions, not final art.",
+                "dimensions": [
+                  1672,
+                  941
+                ],
+                "ordinal": 1
+              },
+              {
+                "basename": "exec-f6f6c2de-bbc6-4ad6-8a7c-bf091feb97c5.png",
+                "sha256": "ca8b3613ea63e947d88453a25893ede97051f517199727a6e4032ddb634fa174",
+                "bytes": 2576326,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Actual second reference: previous FINAL clean hand-drawn montage. No intermediate generation was used.",
+                "dimensions": [
+                  1672,
+                  941
+                ],
+                "ordinal": 2
+              }
+            ],
+            "purpose": "Root-authorized local lettering-slot correction after the longest phone caption displaced the upper-right collage-disappear text: reshape the existing natural cloud lower lobe downwards. Preserve all five scenes, four orange cats, gray-haired grandmother, separate red broken heart, thought beads, foreground inset and original story props. No new text, new cloud, or new scene.",
+            "producerRecord": {
+              "basename": "collage.provenance.json",
+              "sha256": "c942fa1cb16f14c804aa2cafb097356125774f281f66b1a3e9b7d40416b76f0b",
+              "bytes": 6130,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "role": "Generation-stage metadata retained by the producing artist"
+            }
+          }
+        ]
+      },
+      "postprocessing": {
+        "cropXYXY": [
+          0,
+          126,
+          1671,
+          811
+        ],
+        "croppedRawDimensions": [
+          1671,
+          685
+        ],
+        "resampling": "Pillow Lanczos; the cropped generated frame is mapped to the 2612×1080 delivery dimensions.",
+        "originalCenterPasted": false,
+        "pixelCompositingOrLocalRetouchAfterGeneration": false,
+        "sharpening": false,
+        "declaredProcessingReproducesDeliverySHA256": true
+      },
+      "centralStoryReview": {
+        "sourceAspectRatio": 1.7777777777777777,
+        "deliveryRectXYWH": [
+          346,
+          0,
+          1920,
+          1080
+        ],
+        "purpose": "Story framing and readability proof, not an original-pixel preservation claim.",
+        "proof": {
+          "basename": "collage-central-ipad.png",
+          "sha256": "837b3dec3b6e3579dc83d2e7eb88dbfd8402f7a72ea467c719b7375c518fa6ae",
+          "bytes": 2825622,
+          "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+          "role": "Source-aspect central-view inspection proof",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "stage": "Lossless proof cropped from the final generated/cropped/resampled image before lossy JPEG delivery encoding.",
+          "pixelExactToRecordedPreJPEGSourceAspectCrop": true
+        },
+        "reviewer": "Producing artwork agent; original, raw, full delivery and exact source-aspect central crop reviewed.",
+        "storyReview": "ACCEPTED: previous original and FINAL artwork, actual generated full raw, final2612x1080 JPEG, actual1920x1080 central iPad crop, and annotated safe-field proof personally viewed. Natural lower cloud lobes provide a clean field beneath the actual longest caption; all five story panels and main faces/eyes/mouths/paws/props remain readable. No guide ink remains. Root independently viewed and accepted the new central crop before rendered tests.",
+        "occlusionReview": "Five scenes remain: four background panels plus one central overlapping inset. Exactly four orange cats and one gray-haired grandmother. The lower upper-right cloud lobe is above the inset top border; red broken heart and thought beads remain outside the lettering rectangle. No kitten face, paw or tablet is covered by the cloud; grandmother chair/arm, inset tablet held by natural paws, lower-left cloud and lower-right expression retain physical layering and original intentional close-up crops.",
+        "mainStoryCentered": true,
+        "bakedNarrativeLabelsRemoved": true,
+        "allowedUniversalSymbols": [],
+        "originalIntentionalCloseupCropsRetained": true
+      },
+      "producerMetadata": {
+        "basename": "collage.provenance.json",
+        "sha256": "c942fa1cb16f14c804aa2cafb097356125774f281f66b1a3e9b7d40416b76f0b",
+        "bytes": 6130,
+        "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+        "role": "Artist/root final production record"
+      }
+    },
+    {
+      "key": "fish_bind",
+      "status": "FINAL",
+      "originalSource": {
+        "storage": "index.html#previewImages.fish_bind",
+        "fallbackClass": ".fallback-fish_bind",
+        "format": "JPEG",
+        "dimensions": [
+          1536,
+          1024
+        ],
+        "bytes": 943129,
+        "sha256": "217b7fd614e534f2dc150739cef91d1b4e3de282ea5573ef0e92b049d6ec5d8f",
+        "unchanged": true,
+        "identicalEmbeddedOccurrences": 2
+      },
+      "delivery": {
+        "path": "images/wide/fish_bind-wide.jpg",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 946143,
+        "sha256": "9e89e7e4fdf0cd4bf6088d3f4b5dbb3a45c62e5c46372a837f1ce63551fdeb46",
+        "encoding": {
+          "format": "JPEG",
+          "lossy": true,
+          "requestedQuality": 90,
+          "quality90QuantizationTablesObserved": true,
+          "progressiveObserved": true,
+          "samplingCodeObserved": 0,
+          "chromaSubsamplingObserved": "4:4:4"
+        },
+        "native2612Claim": false
+      },
+      "generation": {
+        "tool": "OpenAI image_gen.imagegen",
+        "fullFrameRedraw": true,
+        "finalRaw": {
+          "basename": "exec-b16d5623-91c7-40cc-956c-6ffd2187c1f0.png",
+          "sha256": "fc8d4859034ec5fe964b83e5f0ddc8a7dd73c3c2051e1ea15b0dd17d88c89e70",
+          "bytes": 2434433,
+          "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+          "role": "Final complete generated frame",
+          "dimensions": [
+            1672,
+            941
+          ]
+        },
+        "finalPrompt": {
+          "basename": "fish_bind-safe.prompt.txt",
+          "sha256": "c841bd0357c3ab4519355c5341f1b20637993199c4eeeee161dc299d6bfcaa08",
+          "bytes": 4617,
+          "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+          "role": "Prompt for final generation/refinement"
+        },
+        "stages": [
+          {
+            "raw": {
+              "basename": "exec-b16d5623-91c7-40cc-956c-6ffd2187c1f0.png",
+              "sha256": "fc8d4859034ec5fe964b83e5f0ddc8a7dd73c3c2051e1ea15b0dd17d88c89e70",
+              "bytes": 2434433,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "dimensions": [
+                1672,
+                941
+              ]
+            },
+            "prompt": {
+              "basename": "fish_bind-safe.prompt.txt",
+              "sha256": "c841bd0357c3ab4519355c5341f1b20637993199c4eeeee161dc299d6bfcaa08",
+              "bytes": 4617,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book."
+            },
+            "references": [
+              {
+                "basename": "exec-40b151b5-ff73-4dab-9fd6-8743ac8acdea.png",
+                "sha256": "1f3e9f17e514c74f37022420f93a75003f5aa2f99782ec13d26b872fd69f2e8e",
+                "bytes": 2364484,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Only approved style reference",
+                "dimensions": [
+                  1671,
+                  941
+                ],
+                "ordinal": 1
+              },
+              {
+                "basename": "fish_bind.jpg",
+                "sha256": "217b7fd614e534f2dc150739cef91d1b4e3de282ea5573ef0e92b049d6ec5d8f",
+                "bytes": 943129,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Original story, characters and panel geometry",
+                "dimensions": [
+                  1536,
+                  1024
+                ],
+                "ordinal": 2
+              },
+              {
+                "basename": "fish_bind-safe-layout-guide.png",
+                "sha256": "de127343bb4fbbd6ba34003ccbc573d2b5b7e548bf2059a00dcc7a269c1fd06b",
+                "bytes": 1285815,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Central-safe layout guide only",
+                "dimensions": [
+                  1408,
+                  792
+                ],
+                "ordinal": 3
+              }
+            ],
+            "purpose": "Complete image_gen output, or a targeted AI refinement of the earlier full generated frame.",
+            "producerRecord": {
+              "basename": "fish_bind.provenance.json",
+              "sha256": "3834ac7724c037b5b0ce93514f74c8aad90f5618eeb3ddedbd35e9edf6576956",
+              "bytes": 3942,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "role": "Generation-stage metadata retained by the producing artist"
+            }
+          }
+        ]
+      },
+      "postprocessing": {
+        "cropXYXY": [
+          0,
+          124,
+          1672,
+          812
+        ],
+        "croppedRawDimensions": [
+          1672,
+          688
+        ],
+        "resampling": "Pillow Lanczos; the cropped generated frame is mapped to the 2612×1080 delivery dimensions.",
+        "originalCenterPasted": false,
+        "pixelCompositingOrLocalRetouchAfterGeneration": false,
+        "sharpening": false,
+        "declaredProcessingReproducesDeliverySHA256": true
+      },
+      "centralStoryReview": {
+        "sourceAspectRatio": 1.5,
+        "deliveryRectXYWH": [
+          496,
+          0,
+          1620,
+          1080
+        ],
+        "purpose": "Story framing and readability proof, not an original-pixel preservation claim.",
+        "proof": {
+          "basename": "fish_bind-central-ipad.png",
+          "sha256": "5b417dc696e293228ea9dedc816ea72d434f7e21fa22fd1c4560b848cd580457",
+          "bytes": 2688024,
+          "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+          "role": "Source-aspect central-view inspection proof",
+          "dimensions": [
+            1620,
+            1080
+          ],
+          "stage": "Lossless proof cropped from the final generated/cropped/resampled image before lossy JPEG delivery encoding.",
+          "pixelExactToRecordedPreJPEGSourceAspectCrop": true
+        },
+        "reviewer": "Producing artwork agent; original, raw, full delivery and exact source-aspect central crop reviewed.",
+        "storyReview": "ACCEPTED: original, generated raw, final2612x1080 JPEG and actual1620x1080 center iPad crop personally viewed. All key story characters and complete important props fit the center; wings contain environment only.",
+        "occlusionReview": "Two cats; worried orange cat has naturally attached2arms/2legs/tail, paw grips satchel strap in front of robe; purple desire ribbons originate behind shoulder and trail behind both cats, not through bodies/faces; graycat complete ears/paws/feet/tail clear; fish sign and2 hanging fish, banknotes and exactly2coins fully visible in central crop.",
+        "mainStoryCentered": true,
+        "bakedNarrativeLabelsRemoved": true,
+        "allowedUniversalSymbols": [],
+        "originalIntentionalCloseupCropsRetained": false
+      },
+      "producerMetadata": {
+        "basename": "fish_bind.provenance.json",
+        "sha256": "3834ac7724c037b5b0ce93514f74c8aad90f5618eeb3ddedbd35e9edf6576956",
+        "bytes": 3942,
+        "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+        "role": "Artist/root final production record"
+      }
+    },
+    {
+      "key": "fish_free",
+      "status": "FINAL",
+      "originalSource": {
+        "storage": "index.html#previewImages.fish_free",
+        "fallbackClass": ".fallback-fish_free",
+        "format": "JPEG",
+        "dimensions": [
+          1536,
+          1024
+        ],
+        "bytes": 730755,
+        "sha256": "4cf647476c2faa51826f1b60d66d29f63b95cee20157a1ee7faa84370faf9f81",
+        "unchanged": true,
+        "identicalEmbeddedOccurrences": 2
+      },
+      "delivery": {
+        "path": "images/wide/fish_free-wide.jpg",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 989806,
+        "sha256": "00bf1230f2389d2878bcc5215ecc0da86f473f37b7ad38a8debb331753f42561",
+        "encoding": {
+          "format": "JPEG",
+          "lossy": true,
+          "requestedQuality": 90,
+          "quality90QuantizationTablesObserved": true,
+          "progressiveObserved": true,
+          "samplingCodeObserved": 0,
+          "chromaSubsamplingObserved": "4:4:4"
+        },
+        "native2612Claim": false
+      },
+      "generation": {
+        "tool": "OpenAI image_gen.imagegen",
+        "fullFrameRedraw": true,
+        "finalRaw": {
+          "basename": "exec-cbfad5f7-bde6-4961-bad1-104e4f110c71.png",
+          "sha256": "61dc00e9ec694ed33313886dc96ed41595c91ed867586a1081948cd576ef7330",
+          "bytes": 2527406,
+          "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+          "role": "Final complete generated frame",
+          "dimensions": [
+            1672,
+            941
+          ]
+        },
+        "finalPrompt": {
+          "basename": "fish_free-safe.prompt.txt",
+          "sha256": "faa078bab596178a1043da764b2389a5b2c184d16abd7710186a62cf00c78e19",
+          "bytes": 4406,
+          "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+          "role": "Prompt for final generation/refinement"
+        },
+        "stages": [
+          {
+            "raw": {
+              "basename": "exec-cbfad5f7-bde6-4961-bad1-104e4f110c71.png",
+              "sha256": "61dc00e9ec694ed33313886dc96ed41595c91ed867586a1081948cd576ef7330",
+              "bytes": 2527406,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "dimensions": [
+                1672,
+                941
+              ]
+            },
+            "prompt": {
+              "basename": "fish_free-safe.prompt.txt",
+              "sha256": "faa078bab596178a1043da764b2389a5b2c184d16abd7710186a62cf00c78e19",
+              "bytes": 4406,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book."
+            },
+            "references": [
+              {
+                "basename": "exec-40b151b5-ff73-4dab-9fd6-8743ac8acdea.png",
+                "sha256": "1f3e9f17e514c74f37022420f93a75003f5aa2f99782ec13d26b872fd69f2e8e",
+                "bytes": 2364484,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Only approved style reference",
+                "dimensions": [
+                  1671,
+                  941
+                ],
+                "ordinal": 1
+              },
+              {
+                "basename": "fish_free.jpg",
+                "sha256": "4cf647476c2faa51826f1b60d66d29f63b95cee20157a1ee7faa84370faf9f81",
+                "bytes": 730755,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Original story, characters and panel geometry",
+                "dimensions": [
+                  1536,
+                  1024
+                ],
+                "ordinal": 2
+              },
+              {
+                "basename": "fish_free-safe-layout-guide.png",
+                "sha256": "5fd49b35db2588a919f46b1605773295f6eef81b24227ef400af6e62e44efc80",
+                "bytes": 1123322,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Central-safe layout guide only",
+                "dimensions": [
+                  1408,
+                  792
+                ],
+                "ordinal": 3
+              }
+            ],
+            "purpose": "Complete image_gen output, or a targeted AI refinement of the earlier full generated frame.",
+            "producerRecord": {
+              "basename": "fish_free.provenance.json",
+              "sha256": "abefd3e3186c62f53ff795f666d8aa7027c0de4f20fc08bb248b44f6f111d7d8",
+              "bytes": 4079,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "role": "Generation-stage metadata retained by the producing artist"
+            }
+          }
+        ]
+      },
+      "postprocessing": {
+        "cropXYXY": [
+          0,
+          122,
+          1672,
+          818
+        ],
+        "croppedRawDimensions": [
+          1672,
+          696
+        ],
+        "resampling": "Pillow Lanczos; the cropped generated frame is mapped to the 2612×1080 delivery dimensions.",
+        "originalCenterPasted": false,
+        "pixelCompositingOrLocalRetouchAfterGeneration": false,
+        "sharpening": false,
+        "declaredProcessingReproducesDeliverySHA256": true
+      },
+      "centralStoryReview": {
+        "sourceAspectRatio": 1.5,
+        "deliveryRectXYWH": [
+          496,
+          0,
+          1620,
+          1080
+        ],
+        "purpose": "Story framing and readability proof, not an original-pixel preservation claim.",
+        "proof": {
+          "basename": "fish_free-central-ipad.png",
+          "sha256": "bb19b033fccb4f9588cb292c6415eef79ecef1eb576237dd9828648bcd50a6c4",
+          "bytes": 2764829,
+          "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+          "role": "Source-aspect central-view inspection proof",
+          "dimensions": [
+            1620,
+            1080
+          ],
+          "stage": "Lossless proof cropped from the final generated/cropped/resampled image before lossy JPEG delivery encoding.",
+          "pixelExactToRecordedPreJPEGSourceAspectCrop": true
+        },
+        "reviewer": "Producing artwork agent; original, raw, full delivery and exact source-aspect central crop reviewed.",
+        "storyReview": "ACCEPTED: original source, native generated full artwork, final2612x1080 JPEG and actual source-aspect central iPad crop personally viewed. Source story character count, emotions, actions, props and montage topology preserved; all main faces/mouths/eyes/paws and important props are readable in central crop. No old center or seam edits pasted.",
+        "occlusionReview": "Two complete cats with naturally attached2arms/2legs/tails, robe and small satchel physically connected; calm closed eyes and glowing chestheart; fish sign with fish-picture and2 hangingfish, stack of notes and2coins fully inside center; no desire-ribbons/sweatdrop. Foreground cat remains in front of background street, graycat behind and separate.",
+        "mainStoryCentered": true,
+        "bakedNarrativeLabelsRemoved": true,
+        "allowedUniversalSymbols": [],
+        "originalIntentionalCloseupCropsRetained": false
+      },
+      "producerMetadata": {
+        "basename": "fish_free.provenance.json",
+        "sha256": "abefd3e3186c62f53ff795f666d8aa7027c0de4f20fc08bb248b44f6f111d7d8",
+        "bytes": 4079,
+        "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+        "role": "Artist/root final production record"
+      }
+    },
+    {
+      "key": "tree",
+      "status": "FINAL",
+      "originalSource": {
+        "storage": "index.html#previewImages.tree",
+        "fallbackClass": ".fallback-tree",
+        "format": "JPEG",
+        "dimensions": [
+          1536,
+          1024
+        ],
+        "bytes": 521675,
+        "sha256": "2da113ef873f44e24c488605a25501b35adfe99f19e0cae1e2e4b81c81e672ad",
+        "unchanged": true,
+        "identicalEmbeddedOccurrences": 1
+      },
+      "delivery": {
+        "path": "images/wide/tree-wide.jpg",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 1177028,
+        "sha256": "0263ecd07d0839919ec6a095d22fc05d16cacc3edc5d8964ccb941392f42a882",
+        "encoding": {
+          "format": "JPEG",
+          "lossy": true,
+          "requestedQuality": 90,
+          "quality90QuantizationTablesObserved": true,
+          "progressiveObserved": true,
+          "samplingCodeObserved": 0,
+          "chromaSubsamplingObserved": "4:4:4"
+        },
+        "native2612Claim": false
+      },
+      "generation": {
+        "tool": "OpenAI image_gen.imagegen",
+        "fullFrameRedraw": true,
+        "finalRaw": {
+          "basename": "exec-ef86bef8-fa3c-4927-bee0-6c741c63cf84.png",
+          "sha256": "59edc2ca7799fc4f8ee4450e1e3398c735cd62f1a9bbea8cdaa3eae06112e1bd",
+          "bytes": 2643706,
+          "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+          "role": "Final complete generated frame",
+          "dimensions": [
+            1672,
+            941
+          ]
+        },
+        "finalPrompt": {
+          "basename": "tree.prompt.txt",
+          "sha256": "feda0b3a6c51725ed95b0fb72dbf132eb0687f6ad8925a0aa7d27bd93cced2db",
+          "bytes": 3259,
+          "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+          "role": "Prompt for final generation/refinement"
+        },
+        "stages": [
+          {
+            "raw": {
+              "basename": "exec-ef86bef8-fa3c-4927-bee0-6c741c63cf84.png",
+              "sha256": "59edc2ca7799fc4f8ee4450e1e3398c735cd62f1a9bbea8cdaa3eae06112e1bd",
+              "bytes": 2643706,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "dimensions": [
+                1672,
+                941
+              ]
+            },
+            "prompt": {
+              "basename": "tree.prompt.txt",
+              "sha256": "feda0b3a6c51725ed95b0fb72dbf132eb0687f6ad8925a0aa7d27bd93cced2db",
+              "bytes": 3259,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book."
+            },
+            "references": [
+              {
+                "basename": "exec-40b151b5-ff73-4dab-9fd6-8743ac8acdea.png",
+                "sha256": "1f3e9f17e514c74f37022420f93a75003f5aa2f99782ec13d26b872fd69f2e8e",
+                "bytes": 2364484,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Only approved style reference",
+                "dimensions": [
+                  1671,
+                  941
+                ],
+                "ordinal": 1
+              },
+              {
+                "basename": "tree.jpg",
+                "sha256": "2da113ef873f44e24c488605a25501b35adfe99f19e0cae1e2e4b81c81e672ad",
+                "bytes": 521675,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Original story, characters and panel geometry",
+                "dimensions": [
+                  1536,
+                  1024
+                ],
+                "ordinal": 2
+              },
+              {
+                "basename": "tree-letterbox-guide.png",
+                "sha256": "0ffaeaf22b1570bd413c6d6dc593d4c6ffdad4f0fd4a8eb4a294241341b9facd",
+                "bytes": 998451,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Central-safe layout guide only",
+                "dimensions": [
+                  1408,
+                  792
+                ],
+                "ordinal": 3
+              }
+            ],
+            "purpose": "Complete image_gen output, or a targeted AI refinement of the earlier full generated frame.",
+            "producerRecord": {
+              "basename": "tree.provenance.json",
+              "sha256": "568bd6424c5c2005628229c1a473946264ec586b3a235c83d5659e38aa44523e",
+              "bytes": 3961,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "role": "Generation-stage metadata retained by the producing artist"
+            }
+          }
+        ]
+      },
+      "postprocessing": {
+        "cropXYXY": [
+          0,
+          121,
+          1672,
+          818
+        ],
+        "croppedRawDimensions": [
+          1672,
+          697
+        ],
+        "resampling": "Pillow Lanczos; the cropped generated frame is mapped to the 2612×1080 delivery dimensions.",
+        "originalCenterPasted": false,
+        "pixelCompositingOrLocalRetouchAfterGeneration": false,
+        "sharpening": false,
+        "declaredProcessingReproducesDeliverySHA256": true
+      },
+      "centralStoryReview": {
+        "sourceAspectRatio": 1.5,
+        "deliveryRectXYWH": [
+          496,
+          0,
+          1620,
+          1080
+        ],
+        "purpose": "Story framing and readability proof, not an original-pixel preservation claim.",
+        "proof": {
+          "basename": "tree-central-ipad.png",
+          "sha256": "e6479db89802265d8c9d1de188a9e71f2ee06342b45b5e7e35d90bff3f2d302e",
+          "bytes": 3008834,
+          "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+          "role": "Source-aspect central-view inspection proof",
+          "dimensions": [
+            1620,
+            1080
+          ],
+          "stage": "Lossless proof cropped from the final generated/cropped/resampled image before lossy JPEG delivery encoding.",
+          "pixelExactToRecordedPreJPEGSourceAspectCrop": true
+        },
+        "reviewer": "Producing artwork agent; original, raw, full delivery and exact source-aspect central crop reviewed.",
+        "storyReview": "ACCEPTED: original source, raw generated full image, final2612x1080 JPEG and exact3:2 central1620x1080 iPad crop personally viewed. All3 cats, tails/paws/ears, heart fruit, acorn and question cloud remain inside central crop; only environment extends into wings.",
+        "occlusionReview": "Three separate cats; pointing foreleg physically attaches to happy cat; planted forepaws and folded hind legs coherent; tree trunk/roots stay behind and around cats without passing through bodies; dizzy kitten naturally emerges chest-deep from water with attached tail; thought cloud does not cover face/ears; original question mark retained as universal symbol.",
+        "mainStoryCentered": true,
+        "bakedNarrativeLabelsRemoved": true,
+        "allowedUniversalSymbols": [
+          "?"
+        ],
+        "originalIntentionalCloseupCropsRetained": false
+      },
+      "producerMetadata": {
+        "basename": "tree.provenance.json",
+        "sha256": "568bd6424c5c2005628229c1a473946264ec586b3a235c83d5659e38aa44523e",
+        "bytes": 3961,
+        "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+        "role": "Artist/root final production record"
+      }
+    },
+    {
+      "key": "station",
+      "status": "FINAL",
+      "originalSource": {
+        "storage": "index.html#previewImages.station",
+        "fallbackClass": ".fallback-station",
+        "format": "JPEG",
+        "dimensions": [
+          1536,
+          1024
+        ],
+        "bytes": 474747,
+        "sha256": "2fa0a7bed280817485482bd8d91e82c49d9016fc6d90d9f8eb7fda6c7192dc1c",
+        "unchanged": true,
+        "identicalEmbeddedOccurrences": 2
+      },
+      "delivery": {
+        "path": "images/wide/station-wide.jpg",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 635236,
+        "sha256": "dc8b899eb6e33d15239a191b2e4c29011a41f1d61cbf46f323f1e163f5d46f0c",
+        "encoding": {
+          "format": "JPEG",
+          "lossy": true,
+          "requestedQuality": 90,
+          "quality90QuantizationTablesObserved": true,
+          "progressiveObserved": true,
+          "samplingCodeObserved": 0,
+          "chromaSubsamplingObserved": "4:4:4"
+        },
+        "native2612Claim": false
+      },
+      "generation": {
+        "tool": "OpenAI image_gen.imagegen",
+        "fullFrameRedraw": true,
+        "finalRaw": {
+          "basename": "exec-3fa4deeb-28a2-49f9-a7e7-198c3f20e576.png",
+          "sha256": "73abbf6e81d26d56f17b2975b4d6fe694a862c794f6bfdfa03d682d0c6f5582e",
+          "bytes": 1914124,
+          "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+          "role": "Final complete generated frame",
+          "dimensions": [
+            1671,
+            941
+          ]
+        },
+        "finalPrompt": {
+          "basename": "station-no-circle.prompt.txt",
+          "sha256": "44ce6771f0085a8e0f75dd5156019c8ae616d64dd9db36c5027787a2260302cc",
+          "bytes": 1379,
+          "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+          "role": "Prompt for final generation/refinement"
+        },
+        "stages": [
+          {
+            "raw": {
+              "basename": "exec-ca9785b1-9e03-4d7f-8f2b-560c10f1e421.png",
+              "sha256": "9321e44b750cddba2bf9d597567f6c08e81bb279e9db49b94d1f1fa5f7691183",
+              "bytes": 2136341,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "dimensions": [
+                1672,
+                941
+              ]
+            },
+            "prompt": {
+              "basename": "station-safe.prompt.txt",
+              "sha256": "12139deb16112d15d1646a23f0f59e1f8705424f8c743a81035d45aa0933ee71",
+              "bytes": 4299,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book."
+            },
+            "references": [
+              {
+                "basename": "exec-40b151b5-ff73-4dab-9fd6-8743ac8acdea.png",
+                "sha256": "1f3e9f17e514c74f37022420f93a75003f5aa2f99782ec13d26b872fd69f2e8e",
+                "bytes": 2364484,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Only approved style reference",
+                "dimensions": [
+                  1671,
+                  941
+                ],
+                "ordinal": 1
+              },
+              {
+                "basename": "station.jpg",
+                "sha256": "2fa0a7bed280817485482bd8d91e82c49d9016fc6d90d9f8eb7fda6c7192dc1c",
+                "bytes": 474747,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Original story, characters and panel geometry",
+                "dimensions": [
+                  1536,
+                  1024
+                ],
+                "ordinal": 2
+              },
+              {
+                "basename": "station-safe-layout-guide.png",
+                "sha256": "cb69965482900e092e11fa505cde54c46b9d3eb1f02f8f06f1e1a093d73bc8f4",
+                "bytes": 849433,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Central-safe layout guide only",
+                "dimensions": [
+                  1408,
+                  792
+                ],
+                "ordinal": 3
+              }
+            ],
+            "purpose": "Complete image_gen output, or a targeted AI refinement of the earlier full generated frame.",
+            "producerRecord": {
+              "basename": "station-before-circle-removal.provenance.json",
+              "sha256": "426ecc709ae7cb49411b612b6790a982eb859ef470e36ece2b80a5cfdc5b1777",
+              "bytes": 3192,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "role": "Generation-stage metadata retained by the producing artist"
+            }
+          },
+          {
+            "raw": {
+              "basename": "exec-3fa4deeb-28a2-49f9-a7e7-198c3f20e576.png",
+              "sha256": "73abbf6e81d26d56f17b2975b4d6fe694a862c794f6bfdfa03d682d0c6f5582e",
+              "bytes": 1914124,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "dimensions": [
+                1671,
+                941
+              ]
+            },
+            "prompt": {
+              "basename": "station-no-circle.prompt.txt",
+              "sha256": "44ce6771f0085a8e0f75dd5156019c8ae616d64dd9db36c5027787a2260302cc",
+              "bytes": 1379,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book."
+            },
+            "references": [
+              {
+                "basename": "exec-ca9785b1-9e03-4d7f-8f2b-560c10f1e421.png",
+                "sha256": "9321e44b750cddba2bf9d597567f6c08e81bb279e9db49b94d1f1fa5f7691183",
+                "bytes": 2136341,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Direct editable generated full station source; latest author asked only fourth placard circle/dot removal",
+                "dimensions": [
+                  1672,
+                  941
+                ],
+                "ordinal": 1
+              }
+            ],
+            "purpose": "Fourth placard amber disc and center dot removed via image_gen; all4 interiors now clean cream blank. Composition/positions/character/bench/train retained; no baseline source altered.",
+            "producerRecord": {
+              "basename": "station.provenance.json",
+              "sha256": "a7fcb495011a1d4711dd49cf4026a52e98cf14c9613cf66874b4e4f758f3b6bc",
+              "bytes": 3879,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "role": "Generation-stage metadata retained by the producing artist"
+            }
+          }
+        ]
+      },
+      "postprocessing": {
+        "cropXYXY": [
+          0,
+          117,
+          1671,
+          823
+        ],
+        "croppedRawDimensions": [
+          1671,
+          706
+        ],
+        "resampling": "Pillow Lanczos; the cropped generated frame is mapped to the 2612×1080 delivery dimensions.",
+        "originalCenterPasted": false,
+        "pixelCompositingOrLocalRetouchAfterGeneration": false,
+        "sharpening": false,
+        "declaredProcessingReproducesDeliverySHA256": true
+      },
+      "centralStoryReview": {
+        "sourceAspectRatio": 1.5,
+        "deliveryRectXYWH": [
+          496,
+          0,
+          1620,
+          1080
+        ],
+        "purpose": "Story framing and readability proof, not an original-pixel preservation claim.",
+        "proof": {
+          "basename": "station-central-ipad.png",
+          "sha256": "29de058b49acf6f7ce525a6f090e91effc905d7c43bc4b582012341f36e8cfbd",
+          "bytes": 1939660,
+          "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+          "role": "Source-aspect central-view inspection proof",
+          "dimensions": [
+            1620,
+            1080
+          ],
+          "stage": "Lossless proof cropped from the final generated/cropped/resampled image before lossy JPEG delivery encoding.",
+          "pixelExactToRecordedPreJPEGSourceAspectCrop": true
+        },
+        "reviewer": "Producing artwork agent; original, raw, full delivery and exact source-aspect central crop reviewed.",
+        "storyReview": "ACCEPTED: direct pre-edit raw source and final full2612x1080 JPEG and exact3:2 central1620x1080 iPad crop personally viewed after circle removal. Four cream blank boards, no amber circle or dot; all four frames and cat/bench/connected tail remain central. No new objects or composition changes observed.",
+        "occlusionReview": "One meditating cat,joined frontpaws/folded legs coherent, connectedbench supports cat and stands onfloor, tailnaturallyfrontofseat; trainbehind. All4 unchanged-position placards fit centralcrop. Fourth nowidenticalblankcream and noicon that could interfere with webpage labels.",
+        "mainStoryCentered": true,
+        "bakedNarrativeLabelsRemoved": true,
+        "allowedUniversalSymbols": [],
+        "originalIntentionalCloseupCropsRetained": false
+      },
+      "producerMetadata": {
+        "basename": "station.provenance.json",
+        "sha256": "a7fcb495011a1d4711dd49cf4026a52e98cf14c9613cf66874b4e4f758f3b6bc",
+        "bytes": 3879,
+        "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+        "role": "Artist/root final production record"
+      }
+    }
+  ]
+}

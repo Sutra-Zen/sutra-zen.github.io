@@ -1,0 +1,2843 @@
+{
+  "schema": 1,
+  "bookId": "six-senses",
+  "totalReadingSteps": 115,
+  "referenceSiteCommit": "487a346ce3b4d258f4d73572c3a0efc8cb1a66e4",
+  "purpose": "Portable index of the actual English and Japanese scripture quotations. Authored picture-book narration is separate from canonical quotations. The original Traditional Chinese text and guide anchors are not changed.",
+  "indexing": {
+    "page": "One-based reading step, 1..115.",
+    "sceneIndex": "Zero-based original scene, 0..15.",
+    "scenePage": "Zero-based page within its original scene.",
+    "coverage": "Each language has 109 Pali quotation pages. Four Heart Sutra pages are separately indexed below. Introductory and final editorial pages are not Pali quotation pages."
+  },
+  "quotationPolicy": {
+    "english": "Verbatim Bhikkhu Sujato text. The existing guide was consulted first. All 20 selected excerpts additionally occur as exact contiguous strings in the eight pinned official Bilara JSON files below. Citation headings and passage-selection notes are editorial metadata, not scripture.",
+    "japanese": "Verbatim 関西パーリ語実習会 text, preserving punctuation and translator brackets. HTML tags/reference-anchor markers are excluded from decoded scripture text; publisher footnotes inside the sentence are retained. Layout newlines may separate selected excerpts; abbreviated repetitions are not expanded or rewritten.",
+    "chinese": "zh-Hant preserves all original wording and relative source anchors; zh-Hans keeps the same relative anchors. Pali passages are labeled as parallel or related teachings, never as invented word-for-word translations of differing Chinese Agama quotations."
+  },
+  "licenses": {
+    "CC0-1.0": {
+      "name": "CC0 1.0 Universal",
+      "translator": "Bhikkhu Sujato",
+      "provider": "SuttaCentral",
+      "attribution": "Bhikkhu Sujato · SuttaCentral · CC0 1.0 Public Domain",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "CC-BY-NC-ND-3.0": {
+      "name": "Creative Commons Attribution-NonCommercial-NoDerivs 3.0 Unported",
+      "translator": "関西パーリ語実習会",
+      "provider": "SuttaCentral",
+      "attribution": "関西パーリ語実習会訳／SuttaCentral・CC BY-NC-ND 3.0",
+      "url": "https://creativecommons.org/licenses/by-nc-nd/3.0/",
+      "publisherLicenseURL": "http://creativecommons.org/licenses/by-nc-nd/3.0/deed.en_US",
+      "use": "Scripture excerpts remain verbatim and attributed; separate authored narration is not presented as an adapted Kansai translation."
+    }
+  },
+  "guideSnapshot": {
+    "repository": "https://github.com/Sutra-Zen/sutra-zen.github.io",
+    "commit": "487a346ce3b4d258f4d73572c3a0efc8cb1a66e4",
+    "path": "six-senses/index.html",
+    "rawURL": "https://raw.githubusercontent.com/Sutra-Zen/sutra-zen.github.io/487a346ce3b4d258f4d73572c3a0efc8cb1a66e4/six-senses/index.html",
+    "sha256": "d50b6e4f9ce2ee60412ec4b382543936c4db7bc4d88f741db5da623f4ff2756d",
+    "englishSelector": "[data-source-translation=\"en\"] within [data-source-sutta=\"<uid>\"]"
+  },
+  "sources": {
+    "ja:mn148": {
+      "uid": "mn148",
+      "language": "ja",
+      "provider": "SuttaCentral",
+      "translator": "関西パーリ語実習会",
+      "readerURL": "https://suttacentral.net/mn148/jpn/kansai",
+      "licenseRef": "CC-BY-NC-ND-3.0",
+      "authoritativeFile": {
+        "repository": "https://github.com/suttacentral/sc-data",
+        "commit": "9c78121ef603b1fbfcb03edf350f7668557ac6eb",
+        "path": "html_text/jpn/pli/sutta/mn/mn148.html",
+        "rawURL": "https://raw.githubusercontent.com/suttacentral/sc-data/9c78121ef603b1fbfcb03edf350f7668557ac6eb/html_text/jpn/pli/sutta/mn/mn148.html",
+        "sha256": "1eca75b8a7ffe0d99060a9b53123dee249624e880ccb91d503cd4e31b2c91643",
+        "gitBlobSHA1": "b8a028b44da15a3b564947c2378d20575199109b",
+        "bytes": 42822
+      }
+    },
+    "ja:sn14.1": {
+      "uid": "sn14.1",
+      "language": "ja",
+      "provider": "SuttaCentral",
+      "translator": "関西パーリ語実習会",
+      "readerURL": "https://suttacentral.net/sn14.1/jpn/kansai",
+      "licenseRef": "CC-BY-NC-ND-3.0",
+      "authoritativeFile": {
+        "repository": "https://github.com/suttacentral/sc-data",
+        "commit": "9c78121ef603b1fbfcb03edf350f7668557ac6eb",
+        "path": "html_text/jpn/pli/sutta/sn/sn14/sn14.1.html",
+        "rawURL": "https://raw.githubusercontent.com/suttacentral/sc-data/9c78121ef603b1fbfcb03edf350f7668557ac6eb/html_text/jpn/pli/sutta/sn/sn14/sn14.1.html",
+        "sha256": "111bf2f06a5b4c426d79980d94bc01cf8dd5d0b1a9c7f3eb2b9b6d3e7a832146",
+        "gitBlobSHA1": "2ab41fdc28b167f530c6974c5530bc60f426af7a",
+        "bytes": 3429
+      }
+    },
+    "ja:sn22.56": {
+      "uid": "sn22.56",
+      "language": "ja",
+      "provider": "SuttaCentral",
+      "translator": "関西パーリ語実習会",
+      "readerURL": "https://suttacentral.net/sn22.56/jpn/kansai",
+      "licenseRef": "CC-BY-NC-ND-3.0",
+      "authoritativeFile": {
+        "repository": "https://github.com/suttacentral/sc-data",
+        "commit": "9c78121ef603b1fbfcb03edf350f7668557ac6eb",
+        "path": "html_text/jpn/pli/sutta/sn/sn22/sn22.56.html",
+        "rawURL": "https://raw.githubusercontent.com/suttacentral/sc-data/9c78121ef603b1fbfcb03edf350f7668557ac6eb/html_text/jpn/pli/sutta/sn/sn22/sn22.56.html",
+        "sha256": "30ef61dcd5eb08f01c24baf971693ebbdf727cbac3e5c4074128b59ef0222a7d",
+        "gitBlobSHA1": "76975af67dc51939c61652dc7bbf0cde13d10112",
+        "bytes": 16885
+      }
+    },
+    "ja:sn22.57": {
+      "uid": "sn22.57",
+      "language": "ja",
+      "provider": "SuttaCentral",
+      "translator": "関西パーリ語実習会",
+      "readerURL": "https://suttacentral.net/sn22.57/jpn/kansai",
+      "licenseRef": "CC-BY-NC-ND-3.0",
+      "authoritativeFile": {
+        "repository": "https://github.com/suttacentral/sc-data",
+        "commit": "9c78121ef603b1fbfcb03edf350f7668557ac6eb",
+        "path": "html_text/jpn/pli/sutta/sn/sn22/sn22.57.html",
+        "rawURL": "https://raw.githubusercontent.com/suttacentral/sc-data/9c78121ef603b1fbfcb03edf350f7668557ac6eb/html_text/jpn/pli/sutta/sn/sn22/sn22.57.html",
+        "sha256": "8d19efe9e2195914f31a3d3ff4f726a1e399cc37fe41049b1dd37b3682aa2bee",
+        "gitBlobSHA1": "6f3d01447ed30c7779e4083ef06b36ab52352861",
+        "bytes": 19620
+      }
+    },
+    "ja:sn35.23": {
+      "uid": "sn35.23",
+      "language": "ja",
+      "provider": "SuttaCentral",
+      "translator": "関西パーリ語実習会",
+      "readerURL": "https://suttacentral.net/sn35.23/jpn/kansai",
+      "licenseRef": "CC-BY-NC-ND-3.0",
+      "authoritativeFile": {
+        "repository": "https://github.com/suttacentral/sc-data",
+        "commit": "9c78121ef603b1fbfcb03edf350f7668557ac6eb",
+        "path": "html_text/jpn/pli/sutta/sn/sn35/sn35.23.html",
+        "rawURL": "https://raw.githubusercontent.com/suttacentral/sc-data/9c78121ef603b1fbfcb03edf350f7668557ac6eb/html_text/jpn/pli/sutta/sn/sn35/sn35.23.html",
+        "sha256": "0d6ed9cf668e93538ca3fb9948e157b11b8916e1a6c42d14f01b8be1299c9f02",
+        "gitBlobSHA1": "23cbfd42a6e0546afde29a67769777be6cae4dd9",
+        "bytes": 2230
+      }
+    },
+    "ja:sn35.230": {
+      "uid": "sn35.230",
+      "language": "ja",
+      "provider": "SuttaCentral",
+      "translator": "関西パーリ語実習会",
+      "readerURL": "https://suttacentral.net/sn35.230/jpn/kansai",
+      "licenseRef": "CC-BY-NC-ND-3.0",
+      "authoritativeFile": {
+        "repository": "https://github.com/suttacentral/sc-data",
+        "commit": "9c78121ef603b1fbfcb03edf350f7668557ac6eb",
+        "path": "html_text/jpn/pli/sutta/sn/sn35/sn35.230.html",
+        "rawURL": "https://raw.githubusercontent.com/suttacentral/sc-data/9c78121ef603b1fbfcb03edf350f7668557ac6eb/html_text/jpn/pli/sutta/sn/sn35/sn35.230.html",
+        "sha256": "4e650fb0f8b1cf44729e386100f79fe18ea26ce72665dfe1cc3bedff0c7961fa",
+        "gitBlobSHA1": "d4b1b84b2134d380d8f2780b0664f443fd3131fb",
+        "bytes": 4438
+      }
+    },
+    "ja:sn35.232": {
+      "uid": "sn35.232",
+      "language": "ja",
+      "provider": "SuttaCentral",
+      "translator": "関西パーリ語実習会",
+      "readerURL": "https://suttacentral.net/sn35.232/jpn/kansai",
+      "licenseRef": "CC-BY-NC-ND-3.0",
+      "authoritativeFile": {
+        "repository": "https://github.com/suttacentral/sc-data",
+        "commit": "9c78121ef603b1fbfcb03edf350f7668557ac6eb",
+        "path": "html_text/jpn/pli/sutta/sn/sn35/sn35.232.html",
+        "rawURL": "https://raw.githubusercontent.com/suttacentral/sc-data/9c78121ef603b1fbfcb03edf350f7668557ac6eb/html_text/jpn/pli/sutta/sn/sn35/sn35.232.html",
+        "sha256": "27fcb21c0650517cc9af39d5c61dd9f59ad6ffaafd5660be4055f45c8bc7d4fe",
+        "gitBlobSHA1": "0dc7749361b026a656c84a97b667d2a0cd1b6314",
+        "bytes": 13446
+      }
+    },
+    "ja:ud1.10": {
+      "uid": "ud1.10",
+      "language": "ja",
+      "provider": "SuttaCentral",
+      "translator": "関西パーリ語実習会",
+      "readerURL": "https://suttacentral.net/ud1.10/jpn/kansai",
+      "licenseRef": "CC-BY-NC-ND-3.0",
+      "authoritativeFile": {
+        "repository": "https://github.com/suttacentral/sc-data",
+        "commit": "9c78121ef603b1fbfcb03edf350f7668557ac6eb",
+        "path": "html_text/jpn/pli/sutta/kn/ud/ud1.10.html",
+        "rawURL": "https://raw.githubusercontent.com/suttacentral/sc-data/9c78121ef603b1fbfcb03edf350f7668557ac6eb/html_text/jpn/pli/sutta/kn/ud/ud1.10.html",
+        "sha256": "343f037a333d39c7900e28adfe262918652444fb0c27b8968d44bcb24501578c",
+        "gitBlobSHA1": "d6913a0bce6abce8ac2dbf496c1d6863aefbedfd",
+        "bytes": 15033
+      }
+    },
+    "en:mn148": {
+      "uid": "mn148",
+      "language": "en",
+      "provider": "SuttaCentral",
+      "translator": "Bhikkhu Sujato",
+      "readerURL": "https://suttacentral.net/mn148/en/sujato",
+      "licenseRef": "CC0-1.0",
+      "authoritativeFile": {
+        "repository": "https://github.com/suttacentral/bilara-data",
+        "commit": "7a22a3a7a610be631b2e4fed1caf08867138c74d",
+        "path": "translation/en/sujato/sutta/mn/mn148_translation-en-sujato.json",
+        "rawURL": "https://raw.githubusercontent.com/suttacentral/bilara-data/7a22a3a7a610be631b2e4fed1caf08867138c74d/translation/en/sujato/sutta/mn/mn148_translation-en-sujato.json",
+        "sha256": "a91b0e1663a968db5496ee4b1d4b3886d30c36501972031a45ba72ee12d5c0fd",
+        "gitBlobSHA1": "e9e5d9dffee7f57f2c270b9cc523bec9b6a9d234",
+        "bytes": 18221
+      }
+    },
+    "en:sn14.1": {
+      "uid": "sn14.1",
+      "language": "en",
+      "provider": "SuttaCentral",
+      "translator": "Bhikkhu Sujato",
+      "readerURL": "https://suttacentral.net/sn14.1/en/sujato",
+      "licenseRef": "CC0-1.0",
+      "authoritativeFile": {
+        "repository": "https://github.com/suttacentral/bilara-data",
+        "commit": "7a22a3a7a610be631b2e4fed1caf08867138c74d",
+        "path": "translation/en/sujato/sutta/sn/sn14/sn14.1_translation-en-sujato.json",
+        "rawURL": "https://raw.githubusercontent.com/suttacentral/bilara-data/7a22a3a7a610be631b2e4fed1caf08867138c74d/translation/en/sujato/sutta/sn/sn14/sn14.1_translation-en-sujato.json",
+        "sha256": "4fd4d26592cf9baf81ed64122e761585ba8763cf0faa7698d414f3b3b026a9a8",
+        "gitBlobSHA1": "8542b441aeb42c63b278f68c5d3bfb5d2a8449a9",
+        "bytes": 953
+      }
+    },
+    "en:sn22.56": {
+      "uid": "sn22.56",
+      "language": "en",
+      "provider": "SuttaCentral",
+      "translator": "Bhikkhu Sujato",
+      "readerURL": "https://suttacentral.net/sn22.56/en/sujato",
+      "licenseRef": "CC0-1.0",
+      "authoritativeFile": {
+        "repository": "https://github.com/suttacentral/bilara-data",
+        "commit": "7a22a3a7a610be631b2e4fed1caf08867138c74d",
+        "path": "translation/en/sujato/sutta/sn/sn22/sn22.56_translation-en-sujato.json",
+        "rawURL": "https://raw.githubusercontent.com/suttacentral/bilara-data/7a22a3a7a610be631b2e4fed1caf08867138c74d/translation/en/sujato/sutta/sn/sn22/sn22.56_translation-en-sujato.json",
+        "sha256": "2671c2d8e91a6077ae36b30e50fb64ae5432c7e17e811db3fec00c7f39d4fc96",
+        "gitBlobSHA1": "4e3075b9a7be08bff33a3f1ea1b6b4e4fc04c390",
+        "bytes": 5931
+      }
+    },
+    "en:sn22.57": {
+      "uid": "sn22.57",
+      "language": "en",
+      "provider": "SuttaCentral",
+      "translator": "Bhikkhu Sujato",
+      "readerURL": "https://suttacentral.net/sn22.57/en/sujato",
+      "licenseRef": "CC0-1.0",
+      "authoritativeFile": {
+        "repository": "https://github.com/suttacentral/bilara-data",
+        "commit": "7a22a3a7a610be631b2e4fed1caf08867138c74d",
+        "path": "translation/en/sujato/sutta/sn/sn22/sn22.57_translation-en-sujato.json",
+        "rawURL": "https://raw.githubusercontent.com/suttacentral/bilara-data/7a22a3a7a610be631b2e4fed1caf08867138c74d/translation/en/sujato/sutta/sn/sn22/sn22.57_translation-en-sujato.json",
+        "sha256": "04b4918d010f553d7dcc6598bd97295fe541075978653d712f57fc404abaf310",
+        "gitBlobSHA1": "5a6aff907c7c32a8eca4c086479dce94cd160930",
+        "bytes": 7660
+      }
+    },
+    "en:sn35.23": {
+      "uid": "sn35.23",
+      "language": "en",
+      "provider": "SuttaCentral",
+      "translator": "Bhikkhu Sujato",
+      "readerURL": "https://suttacentral.net/sn35.23/en/sujato",
+      "licenseRef": "CC0-1.0",
+      "authoritativeFile": {
+        "repository": "https://github.com/suttacentral/bilara-data",
+        "commit": "7a22a3a7a610be631b2e4fed1caf08867138c74d",
+        "path": "translation/en/sujato/sutta/sn/sn35/sn35.23_translation-en-sujato.json",
+        "rawURL": "https://raw.githubusercontent.com/suttacentral/bilara-data/7a22a3a7a610be631b2e4fed1caf08867138c74d/translation/en/sujato/sutta/sn/sn35/sn35.23_translation-en-sujato.json",
+        "sha256": "48b28583bbc4a622af25c49901a2380ae4252f59a84c6d434ddedc814927aa4b",
+        "gitBlobSHA1": "591c673c98a05317008ddf459cb9094d1856cc8d",
+        "bytes": 876
+      }
+    },
+    "en:sn35.230": {
+      "uid": "sn35.230",
+      "language": "en",
+      "provider": "SuttaCentral",
+      "translator": "Bhikkhu Sujato",
+      "readerURL": "https://suttacentral.net/sn35.230/en/sujato",
+      "licenseRef": "CC0-1.0",
+      "authoritativeFile": {
+        "repository": "https://github.com/suttacentral/bilara-data",
+        "commit": "7a22a3a7a610be631b2e4fed1caf08867138c74d",
+        "path": "translation/en/sujato/sutta/sn/sn35/sn35.230_translation-en-sujato.json",
+        "rawURL": "https://raw.githubusercontent.com/suttacentral/bilara-data/7a22a3a7a610be631b2e4fed1caf08867138c74d/translation/en/sujato/sutta/sn/sn35/sn35.230_translation-en-sujato.json",
+        "sha256": "44db0ecc37a0cf769b9218bf15470ae435b23089f64d3dd9b0ce54940c808728",
+        "gitBlobSHA1": "ddd2d39af2d0f70e89c61a889f9a4795a3ab13a2",
+        "bytes": 2413
+      }
+    },
+    "en:sn35.232": {
+      "uid": "sn35.232",
+      "language": "en",
+      "provider": "SuttaCentral",
+      "translator": "Bhikkhu Sujato",
+      "readerURL": "https://suttacentral.net/sn35.232/en/sujato",
+      "licenseRef": "CC0-1.0",
+      "authoritativeFile": {
+        "repository": "https://github.com/suttacentral/bilara-data",
+        "commit": "7a22a3a7a610be631b2e4fed1caf08867138c74d",
+        "path": "translation/en/sujato/sutta/sn/sn35/sn35.232_translation-en-sujato.json",
+        "rawURL": "https://raw.githubusercontent.com/suttacentral/bilara-data/7a22a3a7a610be631b2e4fed1caf08867138c74d/translation/en/sujato/sutta/sn/sn35/sn35.232_translation-en-sujato.json",
+        "sha256": "f8e5cfe825ed572f4417ad1317506232429760772150ddd0982e45858bab0b71",
+        "gitBlobSHA1": "52693c014e0962ab8d8c085607d0ad33abd58f10",
+        "bytes": 4977
+      }
+    },
+    "en:ud1.10": {
+      "uid": "ud1.10",
+      "language": "en",
+      "provider": "SuttaCentral",
+      "translator": "Bhikkhu Sujato",
+      "readerURL": "https://suttacentral.net/ud1.10/en/sujato",
+      "licenseRef": "CC0-1.0",
+      "authoritativeFile": {
+        "repository": "https://github.com/suttacentral/bilara-data",
+        "commit": "7a22a3a7a610be631b2e4fed1caf08867138c74d",
+        "path": "translation/en/sujato/sutta/kn/ud/vagga1/ud1.10_translation-en-sujato.json",
+        "rawURL": "https://raw.githubusercontent.com/suttacentral/bilara-data/7a22a3a7a610be631b2e4fed1caf08867138c74d/translation/en/sujato/sutta/kn/ud/vagga1/ud1.10_translation-en-sujato.json",
+        "sha256": "3fda91e7a1c42764173b3b20e88f919c1a755d82be9e07c36917c9c85bda730b",
+        "gitBlobSHA1": "06346521798594f9a848bbbe36c157e5b2c0f3ae",
+        "bytes": 6633
+      }
+    }
+  },
+  "languages": {
+    "en": {
+      "canonicalQuoteRecords": 20,
+      "canonicalQuotePages": 109,
+      "quotes": {
+        "internal": {
+          "uid": "mn148",
+          "sourceRef": "en:mn148",
+          "sourceURL": "https://suttacentral.net/mn148/en/sujato",
+          "quote": "There are the sense fields of the eye, ear, nose, tongue, body, and mind.",
+          "quoteSHA256": "18ff22823634481b05779aceff8fb17036b9b9a1a79c37267c518628819db67e",
+          "displayedVerseSHA256": "e44d33f35d2f265066db82cbebd9a3b0965d7b22096d297218d0a2d1a9c304c9",
+          "attribution": "Bhikkhu Sujato · SuttaCentral · CC0 1.0 Public Domain",
+          "usedOnPages": [
+            2,
+            3,
+            4
+          ],
+          "originalChineseGuideAnchors": [
+            "../#sa892"
+          ],
+          "guideParagraphSHA256": "eb0338288a04f307bffc566b2df624f61bb4eab9831c2605d47bf2d296128ac9",
+          "guideParagraphMatch": "Exact contiguous quote within decoded guide paragraph; complete guide-file hash is pinned above.",
+          "selectionNote": "Related Pāli teaching on six internal fields; not claimed as a verbatim translation of SA892."
+        },
+        "external": {
+          "uid": "mn148",
+          "sourceRef": "en:mn148",
+          "sourceURL": "https://suttacentral.net/mn148/en/sujato",
+          "quote": "There are the sense fields of sights, sounds, smells, tastes, touches, and ideas.",
+          "quoteSHA256": "ae32fac7eff84510ce6164f43354dec6f5a4e25f4b98b584f9c168a3ee50e256",
+          "displayedVerseSHA256": "3fe139e58661507dcf65d3048e79513f402fc4f8d2c73fba9c62fd8ff0aaebdf",
+          "attribution": "Bhikkhu Sujato · SuttaCentral · CC0 1.0 Public Domain",
+          "usedOnPages": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "originalChineseGuideAnchors": [
+            "../#sa198"
+          ],
+          "guideParagraphSHA256": "c2b22aa208eafae48724cb388f303033aaab6791af15032ec074feb0ea28c0ed",
+          "guideParagraphMatch": "Exact contiguous quote within decoded guide paragraph; complete guide-file hash is pinned above.",
+          "selectionNote": "Related Pāli teaching on six external fields. The guide links SA198 to SN22.91, whose central question concerns non-self rather than this list."
+        },
+        "mental": {
+          "uid": "sn35.23",
+          "sourceRef": "en:sn35.23",
+          "sourceURL": "https://suttacentral.net/sn35.23/en/sujato",
+          "quote": "And what is the all? It’s just the eye and sights, the ear and sounds, the nose and smells, the tongue and tastes, the body and touches, and the mind and ideas. This is called the all.",
+          "quoteSHA256": "d65a8a9d2589c194a002cc20dcea82e5d126f98b94df1fdcf2e205a07e8f0cea",
+          "displayedVerseSHA256": "7e63808cb91bf76563ce0569f594f66fdea886cfe5d7b9967633fdc1c7aff718",
+          "attribution": "Bhikkhu Sujato · SuttaCentral · CC0 1.0 Public Domain",
+          "usedOnPages": [
+            11,
+            12
+          ],
+          "originalChineseGuideAnchors": [
+            "../#sa322"
+          ],
+          "bilaraSegmentIds": [
+            "sn35.23:1.4",
+            "sn35.23:1.5",
+            "sn35.23:1.6"
+          ],
+          "selectionNote": "Related teaching on all twelve fields. The Chinese SA322 definition by exclusion of eleven fields has no literal equivalent in this selected Pāli passage."
+        },
+        "contact-eye": {
+          "uid": "mn148",
+          "sourceRef": "en:mn148",
+          "sourceURL": "https://suttacentral.net/mn148/en/sujato",
+          "quote": "Eye consciousness arises dependent on the eye and sights. The meeting of the three is contact. Contact is a requirement for feeling.",
+          "quoteSHA256": "aa8cd209157b243b3aa283a2965f42f7a56d827d53a8cfe67c9b013b12ae3fdf",
+          "displayedVerseSHA256": "9a85fc234ffcf792eab775932cfdd0dd51331eb35813ec1a6616bb1e08f53ea7",
+          "attribution": "Bhikkhu Sujato · SuttaCentral · CC0 1.0 Public Domain",
+          "usedOnPages": [
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            21,
+            22,
+            23
+          ],
+          "originalChineseGuideAnchors": [
+            "../#sa273"
+          ],
+          "guideParagraphSHA256": "382740d327eeedc67c1f8345427a1a33c8762e5e307748184ec7ebb0dd0b333f",
+          "guideParagraphMatch": "Exact contiguous quote within decoded guide paragraph; complete guide-file hash is pinned above.",
+          "selectionNote": "Related Pāli passage on the meeting of three and contact-dependent feeling; it is not labeled a literal translation of the Chinese SA273 statement about feeling, perception, and intention."
+        },
+        "elements": {
+          "uid": "sn14.1",
+          "sourceRef": "en:sn14.1",
+          "sourceURL": "https://suttacentral.net/sn14.1/en/sujato",
+          "quote": "“And what is the diversity of elements? The eye element, sight element, and eye consciousness element. The ear element, sound element, and ear consciousness element. The nose element, smell element, and nose consciousness element. The tongue element, taste element, and tongue consciousness element. The body element, touch element, and body consciousness element. The mind element, ideas element, and mind consciousness element. This is called the diversity of elements.”",
+          "quoteSHA256": "7ea96d223bf2051160ff18bc1dc9fa242ee8691915e4a3913852053b733c7ff0",
+          "displayedVerseSHA256": "b7a370d54c2a5e3f604f242ddb32b8eae3a0c3bba3fa3856ae81f90266a0e83f",
+          "attribution": "Bhikkhu Sujato · SuttaCentral · CC0 1.0 Public Domain",
+          "usedOnPages": [
+            20
+          ],
+          "originalChineseGuideAnchors": [
+            "../#sa455"
+          ],
+          "bilaraSegmentIds": [
+            "sn14.1:2.1",
+            "sn14.1:2.2",
+            "sn14.1:2.3"
+          ],
+          "selectionNote": "Related Pāli list of eighteen elements. The guide’s SN14.9 lists six external elements and is not substituted as an eighteen-item quotation."
+        },
+        "feeling": {
+          "uid": "sn22.56",
+          "sourceRef": "en:sn22.56",
+          "sourceURL": "https://suttacentral.net/sn22.56/en/sujato",
+          "quote": "And what is feeling? There are these six classes of feeling: feeling born of contact through the eye, ear, nose, tongue, body, and mind. This is called feeling.",
+          "quoteSHA256": "3e16c9efe0dc226f6c5b5528a673bc2e8f30ec4ff60e5d180fe44b616580b80b",
+          "displayedVerseSHA256": "c24ca90a83d050fa0f878ff79f1ff831eda991b0135586d22ce0a2f2d6d40dc4",
+          "attribution": "Bhikkhu Sujato · SuttaCentral · CC0 1.0 Public Domain",
+          "usedOnPages": [
+            24,
+            36,
+            37,
+            49,
+            60,
+            71,
+            72,
+            84
+          ],
+          "originalChineseGuideAnchors": [
+            "../#sa41"
+          ],
+          "guideParagraphSHA256": "3e16c9efe0dc226f6c5b5528a673bc2e8f30ec4ff60e5d180fe44b616580b80b",
+          "guideParagraphMatch": "Exact contiguous quote within decoded guide paragraph; complete guide-file hash is pinned above."
+        },
+        "perception": {
+          "uid": "sn22.56",
+          "sourceRef": "en:sn22.56",
+          "sourceURL": "https://suttacentral.net/sn22.56/en/sujato",
+          "quote": "And what is perception? There are these six classes of perception: perceptions of sights, sounds, smells, tastes, touches, and ideas. This is called perception.",
+          "quoteSHA256": "27ed5afb12818848b4a84b0973dc5d883ab88a5a6271e68b0a4aa794ad7da4bc",
+          "displayedVerseSHA256": "3f2476655199933bc5eb09fac09080dd6ca89ade6e85557373ef9ceacda1500d",
+          "attribution": "Bhikkhu Sujato · SuttaCentral · CC0 1.0 Public Domain",
+          "usedOnPages": [
+            25,
+            26,
+            38,
+            39,
+            50,
+            61,
+            73,
+            74,
+            85
+          ],
+          "originalChineseGuideAnchors": [
+            "../#sa41"
+          ],
+          "guideParagraphSHA256": "27ed5afb12818848b4a84b0973dc5d883ab88a5a6271e68b0a4aa794ad7da4bc",
+          "guideParagraphMatch": "Exact contiguous quote within decoded guide paragraph; complete guide-file hash is pinned above."
+        },
+        "choices": {
+          "uid": "sn22.56",
+          "sourceRef": "en:sn22.56",
+          "sourceURL": "https://suttacentral.net/sn22.56/en/sujato",
+          "quote": "And what are choices? There are these six classes of intention: intention regarding sights, sounds, smells, tastes, touches, and ideas. These are called choices.",
+          "quoteSHA256": "6cfdc9f841f1532bef8d1a1f74e8e4344a702c0b62d1a62a9d9eefde64853cd7",
+          "displayedVerseSHA256": "4876a9410abf209427592543b03fb82141f7e306d3b5066b5acee35400a29ea5",
+          "attribution": "Bhikkhu Sujato · SuttaCentral · CC0 1.0 Public Domain",
+          "usedOnPages": [
+            27,
+            28,
+            40,
+            41,
+            51,
+            52,
+            62,
+            63,
+            75,
+            76,
+            86,
+            87,
+            88
+          ],
+          "originalChineseGuideAnchors": [
+            "../#sa41"
+          ],
+          "guideParagraphSHA256": "6cfdc9f841f1532bef8d1a1f74e8e4344a702c0b62d1a62a9d9eefde64853cd7",
+          "guideParagraphMatch": "Exact contiguous quote within decoded guide paragraph; complete guide-file hash is pinned above."
+        },
+        "drawback": {
+          "uid": "sn22.57",
+          "sourceRef": "en:sn22.57",
+          "sourceURL": "https://suttacentral.net/sn22.57/en/sujato",
+          "quote": "That form is impermanent, suffering, and perishable: this is its drawback.",
+          "quoteSHA256": "306d4f7261a631d917c1f79a01ddb6daa88f8223e9fb7e0767139ead61b5be3e",
+          "displayedVerseSHA256": "a8db66a2ff323d0ff1d1e70a2b12dbb3b8b9b13f4a178e53fa737ac4ebf9a03e",
+          "attribution": "Bhikkhu Sujato · SuttaCentral · CC0 1.0 Public Domain",
+          "usedOnPages": [
+            29,
+            30,
+            31,
+            42,
+            43,
+            44,
+            45,
+            53,
+            54,
+            55,
+            56,
+            64,
+            65,
+            66,
+            67,
+            77,
+            78,
+            79,
+            80,
+            89,
+            90,
+            91,
+            95,
+            96
+          ],
+          "originalChineseGuideAnchors": [
+            "../#sa41"
+          ],
+          "bilaraSegmentIds": [
+            "sn22.57:3.3"
+          ],
+          "additionalDisplayedVerses": [
+            {
+              "sha256": "54398a531f14f5b377858c088a23eb45e1b9bd69d2cc5cc168488e1b6a8a4e8d",
+              "pages": [
+                95,
+                96
+              ],
+              "note": "Only editorial citation heading differs; the canonical quote above is unchanged."
+            }
+          ]
+        },
+        "contact-ear": {
+          "uid": "mn148",
+          "sourceRef": "en:mn148",
+          "sourceURL": "https://suttacentral.net/mn148/en/sujato",
+          "quote": "Ear consciousness arises dependent on the ear and sounds. The meeting of the three is contact. Contact is a requirement for feeling.",
+          "quoteSHA256": "339043cfd0ab71f86f4aa46cef81f7fc9194a367572eabe8e06746657ffe1b16",
+          "displayedVerseSHA256": "3e241abd3b84dbc029e97d8992ec976e63908259c27c8af75927f121e3f07586",
+          "attribution": "Bhikkhu Sujato · SuttaCentral · CC0 1.0 Public Domain",
+          "usedOnPages": [
+            32,
+            33,
+            34,
+            35
+          ],
+          "originalChineseGuideAnchors": [
+            "../#sa273"
+          ],
+          "guideParagraphSHA256": "382740d327eeedc67c1f8345427a1a33c8762e5e307748184ec7ebb0dd0b333f",
+          "guideParagraphMatch": "Exact contiguous quote within decoded guide paragraph; complete guide-file hash is pinned above.",
+          "selectionNote": "Related Pāli passage on the meeting of three and contact-dependent feeling; it is not labeled a literal translation of the Chinese SA273 statement about feeling, perception, and intention."
+        },
+        "contact-nose": {
+          "uid": "mn148",
+          "sourceRef": "en:mn148",
+          "sourceURL": "https://suttacentral.net/mn148/en/sujato",
+          "quote": "Nose consciousness arises dependent on the nose and smells. The meeting of the three is contact. Contact is a requirement for feeling.",
+          "quoteSHA256": "405433132345d8d456eeab6d46af18b86dcd5a13622896d2260540eae5c383fc",
+          "displayedVerseSHA256": "04afef7936207c8ae9e28ddf4ebb42d1eaa0e1a13c1516b023edf3e793c889f6",
+          "attribution": "Bhikkhu Sujato · SuttaCentral · CC0 1.0 Public Domain",
+          "usedOnPages": [
+            46,
+            47,
+            48
+          ],
+          "originalChineseGuideAnchors": [
+            "../#sa273"
+          ],
+          "guideParagraphSHA256": "382740d327eeedc67c1f8345427a1a33c8762e5e307748184ec7ebb0dd0b333f",
+          "guideParagraphMatch": "Exact contiguous quote within decoded guide paragraph; complete guide-file hash is pinned above.",
+          "selectionNote": "Related Pāli passage on the meeting of three and contact-dependent feeling; it is not labeled a literal translation of the Chinese SA273 statement about feeling, perception, and intention."
+        },
+        "contact-tongue": {
+          "uid": "mn148",
+          "sourceRef": "en:mn148",
+          "sourceURL": "https://suttacentral.net/mn148/en/sujato",
+          "quote": "Tongue consciousness arises dependent on the tongue and tastes. The meeting of the three is contact. Contact is a requirement for feeling.",
+          "quoteSHA256": "06830c55f83ddb70402688cc8baf23bff6628c31c001fc56185a8a09fb183770",
+          "displayedVerseSHA256": "f40cd0e5e8bd81401bf1f6f1e602ffaf4296113096cf35e44ff3839546e847f0",
+          "attribution": "Bhikkhu Sujato · SuttaCentral · CC0 1.0 Public Domain",
+          "usedOnPages": [
+            57,
+            58,
+            59
+          ],
+          "originalChineseGuideAnchors": [
+            "../#sa273"
+          ],
+          "guideParagraphSHA256": "382740d327eeedc67c1f8345427a1a33c8762e5e307748184ec7ebb0dd0b333f",
+          "guideParagraphMatch": "Exact contiguous quote within decoded guide paragraph; complete guide-file hash is pinned above.",
+          "selectionNote": "Related Pāli passage on the meeting of three and contact-dependent feeling; it is not labeled a literal translation of the Chinese SA273 statement about feeling, perception, and intention."
+        },
+        "contact-body": {
+          "uid": "mn148",
+          "sourceRef": "en:mn148",
+          "sourceURL": "https://suttacentral.net/mn148/en/sujato",
+          "quote": "Body consciousness arises dependent on the body and touches. The meeting of the three is contact. Contact is a requirement for feeling.",
+          "quoteSHA256": "a9f061405514fa829632f2db9b09426311471d966bc1ca02365ace4a6f7880b6",
+          "displayedVerseSHA256": "feb076a228494648e4a4c08fba0d7c1496f9dbd3fc8be7f7c8dedb8a8b08d8c1",
+          "attribution": "Bhikkhu Sujato · SuttaCentral · CC0 1.0 Public Domain",
+          "usedOnPages": [
+            68,
+            69,
+            70
+          ],
+          "originalChineseGuideAnchors": [
+            "../#sa273"
+          ],
+          "guideParagraphSHA256": "382740d327eeedc67c1f8345427a1a33c8762e5e307748184ec7ebb0dd0b333f",
+          "guideParagraphMatch": "Exact contiguous quote within decoded guide paragraph; complete guide-file hash is pinned above.",
+          "selectionNote": "Related Pāli passage on the meeting of three and contact-dependent feeling; it is not labeled a literal translation of the Chinese SA273 statement about feeling, perception, and intention."
+        },
+        "contact-mind": {
+          "uid": "mn148",
+          "sourceRef": "en:mn148",
+          "sourceURL": "https://suttacentral.net/mn148/en/sujato",
+          "quote": "Mind consciousness arises dependent on the mind and ideas. The meeting of the three is contact. Contact is a requirement for feeling.",
+          "quoteSHA256": "e55b7b6d41a7dced132c137cb044b584df29221b321ead2b84b358aa209ad599",
+          "displayedVerseSHA256": "ed91e6e6085adb4a6c69517a0f2e27d6b21604bb4baada5fa7824bf8535f4e71",
+          "attribution": "Bhikkhu Sujato · SuttaCentral · CC0 1.0 Public Domain",
+          "usedOnPages": [
+            81,
+            82,
+            83
+          ],
+          "originalChineseGuideAnchors": [
+            "../#sa273"
+          ],
+          "guideParagraphSHA256": "382740d327eeedc67c1f8345427a1a33c8762e5e307748184ec7ebb0dd0b333f",
+          "guideParagraphMatch": "Exact contiguous quote within decoded guide paragraph; complete guide-file hash is pinned above.",
+          "selectionNote": "Related Pāli passage on the meeting of three and contact-dependent feeling; it is not labeled a literal translation of the Chinese SA273 statement about feeling, perception, and intention."
+        },
+        "gratification": {
+          "uid": "sn22.57",
+          "sourceRef": "en:sn22.57",
+          "sourceURL": "https://suttacentral.net/sn22.57/en/sujato",
+          "quote": "The pleasure and happiness that arise from form: this is its gratification.",
+          "quoteSHA256": "6f2aa087b81b5c578ddce92bddf506d09b0471c6731ea8b5d346cf10f10ef0ad",
+          "displayedVerseSHA256": "d1c3200cd62effd96f44bba7b0868970e650fd8a39745cb76150ae00dd910644",
+          "attribution": "Bhikkhu Sujato · SuttaCentral · CC0 1.0 Public Domain",
+          "usedOnPages": [
+            92,
+            93,
+            94
+          ],
+          "originalChineseGuideAnchors": [
+            "../#sa41"
+          ],
+          "bilaraSegmentIds": [
+            "sn22.57:3.1"
+          ],
+          "selectionNote": "Excerpt on form. This published Pāli edition abbreviates repetitions for other aggregates; no fabricated expanded repetition is introduced."
+        },
+        "fetter": {
+          "uid": "sn35.232",
+          "sourceRef": "en:sn35.232",
+          "sourceURL": "https://suttacentral.net/sn35.232/en/sujato",
+          "quote": "“Reverend Koṭṭhita, the eye is not the fetter of sights, nor are sights the fetter of the eye. The fetter there is the desire and greed that arises from the pair of them.",
+          "quoteSHA256": "bcf9802b9751808472b4a596702d1ae37ea1c8c7b66af91e620cb5c4c04694de",
+          "displayedVerseSHA256": "dafabc394541a275b358212dfd0a2a73fb659f347cc8a90f34c98c77cd000545",
+          "attribution": "Bhikkhu Sujato · SuttaCentral · CC0 1.0 Public Domain",
+          "usedOnPages": [
+            97,
+            98,
+            99,
+            100,
+            101
+          ],
+          "originalChineseGuideAnchors": [
+            "../#sa250"
+          ],
+          "guideParagraphSHA256": "bcf9802b9751808472b4a596702d1ae37ea1c8c7b66af91e620cb5c4c04694de",
+          "guideParagraphMatch": "Exact contiguous quote within decoded guide paragraph; complete guide-file hash is pinned above.",
+          "selectionNote": "Pāli parallel to SA250, quoted with its edition’s original punctuation."
+        },
+        "bahiya": {
+          "uid": "ud1.10",
+          "sourceRef": "en:ud1.10",
+          "sourceURL": "https://suttacentral.net/ud1.10/en/sujato",
+          "quote": "‘In the seen will be merely the seen; in the heard will be merely the heard; in the thought will be merely the thought; in the known will be merely the known.’",
+          "quoteSHA256": "f6c92eedb3592c3150647c29d7daad3c8883c5e48f184ae17657c01aea50779b",
+          "displayedVerseSHA256": "4306a222a209914f1c805c91e878ad937ae8d92cc7af7480d0c554189c640c8b",
+          "attribution": "Bhikkhu Sujato · SuttaCentral · CC0 1.0 Public Domain",
+          "usedOnPages": [
+            102
+          ],
+          "originalChineseGuideAnchors": [
+            "../#ud1-10"
+          ],
+          "guideParagraphSHA256": "0aee4f7dde176a37767630cd437f897723fe4253c81ed7b2a9d5090678cdb087",
+          "guideParagraphMatch": "Exact contiguous quote within decoded guide paragraph; complete guide-file hash is pinned above."
+        },
+        "escape": {
+          "uid": "sn22.57",
+          "sourceRef": "en:sn22.57",
+          "sourceURL": "https://suttacentral.net/sn22.57/en/sujato",
+          "quote": "Removing and giving up desire and greed for form: this is its escape.",
+          "quoteSHA256": "8b5072a342df72638e596fa275dd919a57d47939a5a36c3f4da36f2bf4b4d391",
+          "displayedVerseSHA256": "a57b884eb82b65b89b1a62155bcae2f902d90d4ecd5ac56a833bed582dde0637",
+          "attribution": "Bhikkhu Sujato · SuttaCentral · CC0 1.0 Public Domain",
+          "usedOnPages": [
+            103
+          ],
+          "originalChineseGuideAnchors": [
+            "../#sa41"
+          ],
+          "bilaraSegmentIds": [
+            "sn22.57:3.5"
+          ],
+          "selectionNote": "Excerpt on form. The Chinese page enumerates all five; the published Pāli repetition is abbreviated and is not silently expanded."
+        },
+        "unguarded": {
+          "uid": "sn35.230",
+          "sourceRef": "en:sn35.230",
+          "sourceURL": "https://suttacentral.net/sn35.230/en/sujato",
+          "quote": "There are sights known by the eye, which are likable, desirable, agreeable, pleasant, sensual, and arousing. If a mendicant approves, welcomes, and keeps clinging to them, they’re called a mendicant who has swallowed Māra’s hook. They’ve met with tragedy and disaster, and the Wicked One can do with them what he wants.",
+          "quoteSHA256": "3472e4722cde3166098ccb1d26cd548190db2253eb9a8c6800133ea1e3b5c003",
+          "displayedVerseSHA256": "b202918b23602889199d6b524a345c0afa5c7992888184dc6e8de0b79cd92059",
+          "attribution": "Bhikkhu Sujato · SuttaCentral · CC0 1.0 Public Domain",
+          "usedOnPages": [
+            104,
+            105
+          ],
+          "originalChineseGuideAnchors": [
+            "../#sa245"
+          ],
+          "guideParagraphSHA256": "3472e4722cde3166098ccb1d26cd548190db2253eb9a8c6800133ea1e3b5c003",
+          "guideParagraphMatch": "Exact contiguous quote within decoded guide paragraph; complete guide-file hash is pinned above.",
+          "selectionNote": "Pāli parallel to SA245. The selected Pāli passage discusses attractive sights; the narration retains the Chinese original’s teaching on both liking and aversion."
+        },
+        "guarded": {
+          "uid": "sn35.230",
+          "sourceRef": "en:sn35.230",
+          "sourceURL": "https://suttacentral.net/sn35.230/en/sujato",
+          "quote": "There are sights known by the eye, which are likable, desirable, agreeable, pleasant, sensual, and arousing. If a mendicant doesn’t approve, welcome, and keep clinging to them, they’re called a mendicant who hasn’t swallowed Māra’s hook. They’ve broken the hook, destroyed it. They haven’t met with tragedy and disaster, and the Wicked One cannot do with them what he wants.",
+          "quoteSHA256": "732c85c66a5d24a60fe8cdc4e6bc08df6de286701f1492376c970ce969dccb73",
+          "displayedVerseSHA256": "1e3ac41cf8467364f8a56e732509da74431b311e82e5eee28cd150c8c01bea1c",
+          "attribution": "Bhikkhu Sujato · SuttaCentral · CC0 1.0 Public Domain",
+          "usedOnPages": [
+            106,
+            107,
+            108,
+            109,
+            110
+          ],
+          "originalChineseGuideAnchors": [
+            "../#sa245"
+          ],
+          "guideParagraphSHA256": "732c85c66a5d24a60fe8cdc4e6bc08df6de286701f1492376c970ce969dccb73",
+          "guideParagraphMatch": "Exact contiguous quote within decoded guide paragraph; complete guide-file hash is pinned above.",
+          "selectionNote": "Pāli parallel to SA245. Differences between the Chinese and Pāli recensions are retained."
+        }
+      },
+      "pageMappings": [
+        {
+          "page": 2,
+          "sceneIndex": 1,
+          "scenePage": 0,
+          "quoteId": "internal"
+        },
+        {
+          "page": 3,
+          "sceneIndex": 1,
+          "scenePage": 1,
+          "quoteId": "internal"
+        },
+        {
+          "page": 4,
+          "sceneIndex": 1,
+          "scenePage": 2,
+          "quoteId": "internal"
+        },
+        {
+          "page": 5,
+          "sceneIndex": 1,
+          "scenePage": 3,
+          "quoteId": "external"
+        },
+        {
+          "page": 6,
+          "sceneIndex": 1,
+          "scenePage": 4,
+          "quoteId": "external"
+        },
+        {
+          "page": 7,
+          "sceneIndex": 1,
+          "scenePage": 5,
+          "quoteId": "external"
+        },
+        {
+          "page": 8,
+          "sceneIndex": 1,
+          "scenePage": 6,
+          "quoteId": "external"
+        },
+        {
+          "page": 9,
+          "sceneIndex": 1,
+          "scenePage": 7,
+          "quoteId": "external"
+        },
+        {
+          "page": 10,
+          "sceneIndex": 1,
+          "scenePage": 8,
+          "quoteId": "external"
+        },
+        {
+          "page": 11,
+          "sceneIndex": 1,
+          "scenePage": 9,
+          "quoteId": "mental"
+        },
+        {
+          "page": 12,
+          "sceneIndex": 1,
+          "scenePage": 10,
+          "quoteId": "mental"
+        },
+        {
+          "page": 13,
+          "sceneIndex": 1,
+          "scenePage": 11,
+          "quoteId": "contact-eye"
+        },
+        {
+          "page": 14,
+          "sceneIndex": 1,
+          "scenePage": 12,
+          "quoteId": "contact-eye"
+        },
+        {
+          "page": 15,
+          "sceneIndex": 1,
+          "scenePage": 13,
+          "quoteId": "contact-eye"
+        },
+        {
+          "page": 16,
+          "sceneIndex": 1,
+          "scenePage": 14,
+          "quoteId": "contact-eye"
+        },
+        {
+          "page": 17,
+          "sceneIndex": 1,
+          "scenePage": 15,
+          "quoteId": "contact-eye"
+        },
+        {
+          "page": 18,
+          "sceneIndex": 1,
+          "scenePage": 16,
+          "quoteId": "contact-eye"
+        },
+        {
+          "page": 19,
+          "sceneIndex": 1,
+          "scenePage": 17,
+          "quoteId": "contact-eye"
+        },
+        {
+          "page": 20,
+          "sceneIndex": 1,
+          "scenePage": 18,
+          "quoteId": "elements"
+        },
+        {
+          "page": 21,
+          "sceneIndex": 2,
+          "scenePage": 0,
+          "quoteId": "contact-eye"
+        },
+        {
+          "page": 22,
+          "sceneIndex": 2,
+          "scenePage": 1,
+          "quoteId": "contact-eye"
+        },
+        {
+          "page": 23,
+          "sceneIndex": 2,
+          "scenePage": 2,
+          "quoteId": "contact-eye"
+        },
+        {
+          "page": 24,
+          "sceneIndex": 2,
+          "scenePage": 3,
+          "quoteId": "feeling"
+        },
+        {
+          "page": 25,
+          "sceneIndex": 2,
+          "scenePage": 4,
+          "quoteId": "perception"
+        },
+        {
+          "page": 26,
+          "sceneIndex": 2,
+          "scenePage": 5,
+          "quoteId": "perception"
+        },
+        {
+          "page": 27,
+          "sceneIndex": 2,
+          "scenePage": 6,
+          "quoteId": "choices"
+        },
+        {
+          "page": 28,
+          "sceneIndex": 2,
+          "scenePage": 7,
+          "quoteId": "choices"
+        },
+        {
+          "page": 29,
+          "sceneIndex": 2,
+          "scenePage": 8,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 30,
+          "sceneIndex": 2,
+          "scenePage": 9,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 31,
+          "sceneIndex": 2,
+          "scenePage": 10,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 32,
+          "sceneIndex": 3,
+          "scenePage": 0,
+          "quoteId": "contact-ear"
+        },
+        {
+          "page": 33,
+          "sceneIndex": 3,
+          "scenePage": 1,
+          "quoteId": "contact-ear"
+        },
+        {
+          "page": 34,
+          "sceneIndex": 3,
+          "scenePage": 2,
+          "quoteId": "contact-ear"
+        },
+        {
+          "page": 35,
+          "sceneIndex": 3,
+          "scenePage": 3,
+          "quoteId": "contact-ear"
+        },
+        {
+          "page": 36,
+          "sceneIndex": 3,
+          "scenePage": 4,
+          "quoteId": "feeling"
+        },
+        {
+          "page": 37,
+          "sceneIndex": 3,
+          "scenePage": 5,
+          "quoteId": "feeling"
+        },
+        {
+          "page": 38,
+          "sceneIndex": 3,
+          "scenePage": 6,
+          "quoteId": "perception"
+        },
+        {
+          "page": 39,
+          "sceneIndex": 3,
+          "scenePage": 7,
+          "quoteId": "perception"
+        },
+        {
+          "page": 40,
+          "sceneIndex": 3,
+          "scenePage": 8,
+          "quoteId": "choices"
+        },
+        {
+          "page": 41,
+          "sceneIndex": 3,
+          "scenePage": 9,
+          "quoteId": "choices"
+        },
+        {
+          "page": 42,
+          "sceneIndex": 3,
+          "scenePage": 10,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 43,
+          "sceneIndex": 3,
+          "scenePage": 11,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 44,
+          "sceneIndex": 3,
+          "scenePage": 12,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 45,
+          "sceneIndex": 3,
+          "scenePage": 13,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 46,
+          "sceneIndex": 4,
+          "scenePage": 0,
+          "quoteId": "contact-nose"
+        },
+        {
+          "page": 47,
+          "sceneIndex": 4,
+          "scenePage": 1,
+          "quoteId": "contact-nose"
+        },
+        {
+          "page": 48,
+          "sceneIndex": 4,
+          "scenePage": 2,
+          "quoteId": "contact-nose"
+        },
+        {
+          "page": 49,
+          "sceneIndex": 4,
+          "scenePage": 3,
+          "quoteId": "feeling"
+        },
+        {
+          "page": 50,
+          "sceneIndex": 4,
+          "scenePage": 4,
+          "quoteId": "perception"
+        },
+        {
+          "page": 51,
+          "sceneIndex": 4,
+          "scenePage": 5,
+          "quoteId": "choices"
+        },
+        {
+          "page": 52,
+          "sceneIndex": 4,
+          "scenePage": 6,
+          "quoteId": "choices"
+        },
+        {
+          "page": 53,
+          "sceneIndex": 4,
+          "scenePage": 7,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 54,
+          "sceneIndex": 4,
+          "scenePage": 8,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 55,
+          "sceneIndex": 4,
+          "scenePage": 9,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 56,
+          "sceneIndex": 4,
+          "scenePage": 10,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 57,
+          "sceneIndex": 5,
+          "scenePage": 0,
+          "quoteId": "contact-tongue"
+        },
+        {
+          "page": 58,
+          "sceneIndex": 5,
+          "scenePage": 1,
+          "quoteId": "contact-tongue"
+        },
+        {
+          "page": 59,
+          "sceneIndex": 5,
+          "scenePage": 2,
+          "quoteId": "contact-tongue"
+        },
+        {
+          "page": 60,
+          "sceneIndex": 5,
+          "scenePage": 3,
+          "quoteId": "feeling"
+        },
+        {
+          "page": 61,
+          "sceneIndex": 5,
+          "scenePage": 4,
+          "quoteId": "perception"
+        },
+        {
+          "page": 62,
+          "sceneIndex": 5,
+          "scenePage": 5,
+          "quoteId": "choices"
+        },
+        {
+          "page": 63,
+          "sceneIndex": 5,
+          "scenePage": 6,
+          "quoteId": "choices"
+        },
+        {
+          "page": 64,
+          "sceneIndex": 5,
+          "scenePage": 7,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 65,
+          "sceneIndex": 5,
+          "scenePage": 8,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 66,
+          "sceneIndex": 5,
+          "scenePage": 9,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 67,
+          "sceneIndex": 5,
+          "scenePage": 10,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 68,
+          "sceneIndex": 6,
+          "scenePage": 0,
+          "quoteId": "contact-body"
+        },
+        {
+          "page": 69,
+          "sceneIndex": 6,
+          "scenePage": 1,
+          "quoteId": "contact-body"
+        },
+        {
+          "page": 70,
+          "sceneIndex": 6,
+          "scenePage": 2,
+          "quoteId": "contact-body"
+        },
+        {
+          "page": 71,
+          "sceneIndex": 6,
+          "scenePage": 3,
+          "quoteId": "feeling"
+        },
+        {
+          "page": 72,
+          "sceneIndex": 6,
+          "scenePage": 4,
+          "quoteId": "feeling"
+        },
+        {
+          "page": 73,
+          "sceneIndex": 6,
+          "scenePage": 5,
+          "quoteId": "perception"
+        },
+        {
+          "page": 74,
+          "sceneIndex": 6,
+          "scenePage": 6,
+          "quoteId": "perception"
+        },
+        {
+          "page": 75,
+          "sceneIndex": 6,
+          "scenePage": 7,
+          "quoteId": "choices"
+        },
+        {
+          "page": 76,
+          "sceneIndex": 6,
+          "scenePage": 8,
+          "quoteId": "choices"
+        },
+        {
+          "page": 77,
+          "sceneIndex": 6,
+          "scenePage": 9,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 78,
+          "sceneIndex": 6,
+          "scenePage": 10,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 79,
+          "sceneIndex": 6,
+          "scenePage": 11,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 80,
+          "sceneIndex": 6,
+          "scenePage": 12,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 81,
+          "sceneIndex": 7,
+          "scenePage": 0,
+          "quoteId": "contact-mind"
+        },
+        {
+          "page": 82,
+          "sceneIndex": 7,
+          "scenePage": 1,
+          "quoteId": "contact-mind"
+        },
+        {
+          "page": 83,
+          "sceneIndex": 7,
+          "scenePage": 2,
+          "quoteId": "contact-mind"
+        },
+        {
+          "page": 84,
+          "sceneIndex": 7,
+          "scenePage": 3,
+          "quoteId": "feeling"
+        },
+        {
+          "page": 85,
+          "sceneIndex": 7,
+          "scenePage": 4,
+          "quoteId": "perception"
+        },
+        {
+          "page": 86,
+          "sceneIndex": 7,
+          "scenePage": 5,
+          "quoteId": "choices"
+        },
+        {
+          "page": 87,
+          "sceneIndex": 7,
+          "scenePage": 6,
+          "quoteId": "choices"
+        },
+        {
+          "page": 88,
+          "sceneIndex": 7,
+          "scenePage": 7,
+          "quoteId": "choices"
+        },
+        {
+          "page": 89,
+          "sceneIndex": 7,
+          "scenePage": 8,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 90,
+          "sceneIndex": 7,
+          "scenePage": 9,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 91,
+          "sceneIndex": 7,
+          "scenePage": 10,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 92,
+          "sceneIndex": 8,
+          "scenePage": 0,
+          "quoteId": "gratification"
+        },
+        {
+          "page": 93,
+          "sceneIndex": 8,
+          "scenePage": 1,
+          "quoteId": "gratification"
+        },
+        {
+          "page": 94,
+          "sceneIndex": 8,
+          "scenePage": 2,
+          "quoteId": "gratification"
+        },
+        {
+          "page": 95,
+          "sceneIndex": 9,
+          "scenePage": 0,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 96,
+          "sceneIndex": 9,
+          "scenePage": 1,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 97,
+          "sceneIndex": 10,
+          "scenePage": 0,
+          "quoteId": "fetter"
+        },
+        {
+          "page": 98,
+          "sceneIndex": 10,
+          "scenePage": 1,
+          "quoteId": "fetter"
+        },
+        {
+          "page": 99,
+          "sceneIndex": 10,
+          "scenePage": 2,
+          "quoteId": "fetter"
+        },
+        {
+          "page": 100,
+          "sceneIndex": 10,
+          "scenePage": 3,
+          "quoteId": "fetter"
+        },
+        {
+          "page": 101,
+          "sceneIndex": 11,
+          "scenePage": 0,
+          "quoteId": "fetter"
+        },
+        {
+          "page": 102,
+          "sceneIndex": 11,
+          "scenePage": 1,
+          "quoteId": "bahiya"
+        },
+        {
+          "page": 103,
+          "sceneIndex": 11,
+          "scenePage": 2,
+          "quoteId": "escape"
+        },
+        {
+          "page": 104,
+          "sceneIndex": 12,
+          "scenePage": 0,
+          "quoteId": "unguarded"
+        },
+        {
+          "page": 105,
+          "sceneIndex": 12,
+          "scenePage": 1,
+          "quoteId": "unguarded"
+        },
+        {
+          "page": 106,
+          "sceneIndex": 13,
+          "scenePage": 0,
+          "quoteId": "guarded"
+        },
+        {
+          "page": 107,
+          "sceneIndex": 13,
+          "scenePage": 1,
+          "quoteId": "guarded"
+        },
+        {
+          "page": 108,
+          "sceneIndex": 13,
+          "scenePage": 2,
+          "quoteId": "guarded"
+        },
+        {
+          "page": 109,
+          "sceneIndex": 13,
+          "scenePage": 3,
+          "quoteId": "guarded"
+        },
+        {
+          "page": 110,
+          "sceneIndex": 13,
+          "scenePage": 4,
+          "quoteId": "guarded"
+        }
+      ]
+    },
+    "ja": {
+      "canonicalQuoteRecords": 22,
+      "canonicalQuotePages": 109,
+      "quotes": {
+        "internal": {
+          "uid": "mn148",
+          "sourceRef": "ja:mn148",
+          "sourceURL": "https://suttacentral.net/mn148/jpn/kansai",
+          "quote": "眼の〔認識の〕場所であり、耳の〔認識の〕場所であり、鼻の〔認識の〕場所であり、舌の〔認識の〕場所であり、身の〔認識の〕場所であり、意の〔認識の〕場所です。",
+          "quoteSHA256": "f7c26e79bc471498a223ec796e4d400272d238cb4dccf0801840a527daf883c8",
+          "displayedVerseSHA256": "6a463c52970dbf7d11d61a47162aa0718d20724b9c11399809e1bd2f81736d56",
+          "attribution": "関西パーリ語実習会訳／SuttaCentral・CC BY-NC-ND 3.0",
+          "usedOnPages": [
+            2,
+            3,
+            4
+          ],
+          "originalChineseGuideAnchors": [
+            "../#sa892"
+          ],
+          "selectionNote": "漢訳『雑阿含経』第892経と同主題の六内処",
+          "officialHTMLFragments": [
+            {
+              "paragraph": 2,
+              "start": 80,
+              "end": 157
+            }
+          ],
+          "fragmentCoordinates": "Zero-based paragraph and Unicode-string offsets in the audited decoded official paragraphs; raw HTML file hash is recorded in sourceRef."
+        },
+        "external": {
+          "uid": "mn148",
+          "sourceRef": "ja:mn148",
+          "sourceURL": "https://suttacentral.net/mn148/jpn/kansai",
+          "quote": "形態の〔認識の〕場所であり、音声の〔認識の〕場所であり、臭気の〔認識の〕場所であり、味感の〔認識の〕場所であり、感触の〔認識の〕場所であり、法（意の対象）の〔認識の〕場所です。",
+          "quoteSHA256": "7ca415cdb4ce22f0cd139d0c4e4e1b9ba92869954b735b76f841284937ce8fca",
+          "displayedVerseSHA256": "a4b0315f8862990535ecbdc0a9b08cefe47764ec4467b5fb4b629382e24f2ab6",
+          "attribution": "関西パーリ語実習会訳／SuttaCentral・CC BY-NC-ND 3.0",
+          "usedOnPages": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "originalChineseGuideAnchors": [
+            "../#sa198"
+          ],
+          "selectionNote": "漢訳『雑阿含経』第198経の六外処に関連する教え",
+          "officialHTMLFragments": [
+            {
+              "paragraph": 3,
+              "start": 80,
+              "end": 168
+            }
+          ],
+          "fragmentCoordinates": "Zero-based paragraph and Unicode-string offsets in the audited decoded official paragraphs; raw HTML file hash is recorded in sourceRef."
+        },
+        "dhamma": {
+          "uid": "sn35.23",
+          "sourceRef": "ja:sn35.23",
+          "sourceURL": "https://suttacentral.net/sn35.23/jpn/kansai",
+          "quote": "まさしく、そして、眼であり、さらに、諸々の形態であり、そして、耳であり、さらに、諸々の音声であり、そして、鼻であり、さらに、諸々の臭気であり、そして舌であり、さらに、諸々の味感であり、そして、身であり、さらに、諸々の感触であり、そして、意であり、さらに、諸々の法（意の対象）です。比丘たちよ、これは、一切と説かれます。",
+          "quoteSHA256": "6d7a5374894284ac947618f95d1124f5fd3a7b76dac14a1c814327045626e51c",
+          "displayedVerseSHA256": "73cf8b76d64f23a7d4c3d956c351f67280a75945f51678ca66da33376eaae2e4",
+          "attribution": "関西パーリ語実習会訳／SuttaCentral・CC BY-NC-ND 3.0",
+          "usedOnPages": [
+            11,
+            12
+          ],
+          "originalChineseGuideAnchors": [
+            "../#sa322"
+          ],
+          "selectionNote": "漢訳『雑阿含経』第322経に関連する十二処の教え",
+          "officialHTMLFragments": [
+            {
+              "paragraph": 0,
+              "start": 71,
+              "end": 230
+            }
+          ],
+          "fragmentCoordinates": "Zero-based paragraph and Unicode-string offsets in the audited decoded official paragraphs; raw HTML file hash is recorded in sourceRef."
+        },
+        "contact_eye_brief": {
+          "uid": "mn148",
+          "sourceRef": "ja:mn148",
+          "sourceURL": "https://suttacentral.net/mn148/jpn/kansai",
+          "quote": "かつまた、眼を縁として、かつまた、諸々の形態を〔縁として〕、眼の識知〔作用〕が生起します。三つのものの接合は、接触です。",
+          "quoteSHA256": "82de82f36583dca76c272481e17902b5c49116b563ec6980ece16e3d0c2badad",
+          "displayedVerseSHA256": "972168a53c73010603ea02b3691f4b066fbdce3628d6fd958f564c4eebfa2505",
+          "attribution": "関西パーリ語実習会訳／SuttaCentral・CC BY-NC-ND 3.0",
+          "usedOnPages": [
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "originalChineseGuideAnchors": [
+            "../#sa273"
+          ],
+          "selectionNote": "漢訳『雑阿含経』第273経に関連する三事和合の教え",
+          "officialHTMLFragments": [
+            {
+              "paragraph": 5,
+              "start": 75,
+              "end": 135
+            }
+          ],
+          "fragmentCoordinates": "Zero-based paragraph and Unicode-string offsets in the audited decoded official paragraphs; raw HTML file hash is recorded in sourceRef."
+        },
+        "eighteen": {
+          "uid": "sn14.1",
+          "sourceRef": "ja:sn14.1",
+          "sourceURL": "https://suttacentral.net/sn14.1/jpn/kansai",
+          "quote": "眼の界域（眼界）であり、形態の界域（色界）であり、眼の識知〔作用〕の界域（眼識界）であり、耳の界域（耳界）であり、音声の界域（声界）であり、耳の識知〔作用〕の界域（耳識界）であり、鼻の界域（鼻界）であり、臭気の界域（香界）であり、鼻の識知〔作用〕の界域（鼻識界）であり、舌の界域（舌界）であり、味感の界域（味界）であり、舌の識知〔作用〕の界域（舌識界）であり、身の界域（身界）であり、感触（触・所触）の界域（触界）であり、身の識知〔作用〕の界域（身識界）であり、意の界域（意界）であり、法（意の対象）の界域（法界）であり、意の識知〔作用〕の界域（意識界）です。",
+          "quoteSHA256": "4e45d039a0b4305e9247006dc336c013e1ad71d0d9cf1c29c2c12aa8e5d96c4b",
+          "displayedVerseSHA256": "c69b5c8d066fe5721074a6c6760790c5d367bdce77ad47111b4a4c821bee0926",
+          "attribution": "関西パーリ語実習会訳／SuttaCentral・CC BY-NC-ND 3.0",
+          "usedOnPages": [
+            20
+          ],
+          "originalChineseGuideAnchors": [
+            "../#sa455"
+          ],
+          "selectionNote": "漢訳『雑阿含経』第455経の十八界に関連する教え",
+          "officialHTMLFragments": [
+            {
+              "paragraph": 1,
+              "start": 34,
+              "end": 314
+            }
+          ],
+          "fragmentCoordinates": "Zero-based paragraph and Unicode-string offsets in the audited decoded official paragraphs; raw HTML file hash is recorded in sourceRef."
+        },
+        "contact_眼": {
+          "uid": "mn148",
+          "sourceRef": "ja:mn148",
+          "sourceURL": "https://suttacentral.net/mn148/jpn/kansai",
+          "quote": "かつまた、眼を縁として、かつまた、諸々の形態を〔縁として〕、眼の識知〔作用〕が生起します。三つのものの接合は、接触です。接触という縁あることから、感受があります。",
+          "quoteSHA256": "bb1710cd5b2e3b16e1b331291cf6d6001a59025be82c6f8214e887e63bd85972",
+          "displayedVerseSHA256": "7a0eef5fca14fdb273e0f1a5b240704fcf918023fac9bda79e6528c91acce85e",
+          "attribution": "関西パーリ語実習会訳／SuttaCentral・CC BY-NC-ND 3.0",
+          "usedOnPages": [
+            21,
+            22,
+            23
+          ],
+          "originalChineseGuideAnchors": [
+            "../#sa273"
+          ],
+          "selectionNote": "漢訳『雑阿含経』第273経に関連する触と受の教え",
+          "officialHTMLFragments": [
+            {
+              "paragraph": 6,
+              "start": 75,
+              "end": 156
+            }
+          ],
+          "fragmentCoordinates": "Zero-based paragraph and Unicode-string offsets in the audited decoded official paragraphs; raw HTML file hash is recorded in sourceRef."
+        },
+        "feeling": {
+          "uid": "sn22.56",
+          "sourceRef": "ja:sn22.56",
+          "sourceURL": "https://suttacentral.net/sn22.56/jpn/kansai",
+          "quote": "比丘たちよ、では、どのようなものが、感受〔作用〕なのですか。比丘たちよ、これらの六つの感受の体系があります。眼の接触から生じる感受であり、耳の接触から生じる感受であり、鼻の接触から生じる感受であり、舌の接触から生じる感受であり、身の接触から生じる感受であり、意の接触から生じる感受です。比丘たちよ、これは、感受〔作用〕と説かれます。",
+          "quoteSHA256": "0ede70644573762e3e8c57b4887f75e7c65a0cb4702c4bf91fc468ca5e78ce3c",
+          "displayedVerseSHA256": "ede991164321bff981d3e76e062a6cfc31f5cf15cb8a2ed3b3b0d5b0e469f05f",
+          "attribution": "関西パーリ語実習会訳／SuttaCentral・CC BY-NC-ND 3.0",
+          "usedOnPages": [
+            24,
+            36,
+            37,
+            49,
+            60,
+            71,
+            72,
+            84
+          ],
+          "originalChineseGuideAnchors": [
+            "../#sa41"
+          ],
+          "selectionNote": "漢訳『雑阿含経』第41経に対応する感受の分類",
+          "officialHTMLFragments": [
+            {
+              "paragraph": 5,
+              "start": 0,
+              "end": 166
+            }
+          ],
+          "fragmentCoordinates": "Zero-based paragraph and Unicode-string offsets in the audited decoded official paragraphs; raw HTML file hash is recorded in sourceRef."
+        },
+        "perception": {
+          "uid": "sn22.56",
+          "sourceRef": "ja:sn22.56",
+          "sourceURL": "https://suttacentral.net/sn22.56/jpn/kansai",
+          "quote": "比丘たちよ、では、どのようなものが、表象〔作用〕なのですか。比丘たちよ、これらの六つの表象の体系があります。形態の表象であり、音声の表象であり、臭気の表象であり、味感の表象であり、感触の表象であり、法（意の対象）の表象です。比丘たちよ、これは、表象〔作用〕と説かれます。",
+          "quoteSHA256": "445bf6031e45d3ef80752609afcb9be1a6acafac3d6afc0f115fa252087934bc",
+          "displayedVerseSHA256": "37ce2a4645b925fb80ffeafb259f3058544121df2ca5df224a9f831c5323fda1",
+          "attribution": "関西パーリ語実習会訳／SuttaCentral・CC BY-NC-ND 3.0",
+          "usedOnPages": [
+            25,
+            26,
+            38,
+            39,
+            50,
+            61,
+            73,
+            74,
+            85
+          ],
+          "originalChineseGuideAnchors": [
+            "../#sa41"
+          ],
+          "selectionNote": "漢訳『雑阿含経』第41経に対応する想の分類",
+          "officialHTMLFragments": [
+            {
+              "paragraph": 8,
+              "start": 0,
+              "end": 135
+            }
+          ],
+          "fragmentCoordinates": "Zero-based paragraph and Unicode-string offsets in the audited decoded official paragraphs; raw HTML file hash is recorded in sourceRef."
+        },
+        "choices": {
+          "uid": "sn22.56",
+          "sourceRef": "ja:sn22.56",
+          "sourceURL": "https://suttacentral.net/sn22.56/jpn/kansai",
+          "quote": "比丘たちよ、では、どのようなものが、諸々の形成〔作用〕なのですか。比丘たちよ、これらの六つの思欲の体系があります。形態の思欲であり、音声の思欲であり、臭気の思欲であり、味感の思欲であり、感触の思欲であり、法（意の対象）の思欲です。比丘たちよ、これらは、諸々の形成〔作用〕と説かれます。",
+          "quoteSHA256": "f61da8d551e3348dea3439137a0f2977d64e53124d4abfa26ea8dfb16e57d35d",
+          "displayedVerseSHA256": "1c77df13cadeaad26c9113301b1deb393cd854230f054dc81b046585f7541d84",
+          "attribution": "関西パーリ語実習会訳／SuttaCentral・CC BY-NC-ND 3.0",
+          "usedOnPages": [
+            27,
+            28,
+            40,
+            41,
+            51,
+            52,
+            62,
+            63,
+            75,
+            76,
+            86,
+            87,
+            88
+          ],
+          "originalChineseGuideAnchors": [
+            "../#sa41"
+          ],
+          "selectionNote": "漢訳『雑阿含経』第41経に対応する行の分類",
+          "officialHTMLFragments": [
+            {
+              "paragraph": 9,
+              "start": 0,
+              "end": 142
+            }
+          ],
+          "fragmentCoordinates": "Zero-based paragraph and Unicode-string offsets in the audited decoded official paragraphs; raw HTML file hash is recorded in sourceRef."
+        },
+        "drawback": {
+          "uid": "sn22.57",
+          "sourceRef": "ja:sn22.57",
+          "sourceURL": "https://suttacentral.net/sn22.57/jpn/kansai",
+          "quote": "すなわち、形態が、無常であり、苦痛であり、変化の法（性質）であるのは、これは、形態の危険です。",
+          "quoteSHA256": "b29656ad50f163b924761281727cbcb8a79ed9ddfb14ca37dd01ede4a429d2df",
+          "displayedVerseSHA256": "f8388dc6b079e8825b68de7df1c964c7266eaacd14802f640dee6353ba39080b",
+          "attribution": "関西パーリ語実習会訳／SuttaCentral・CC BY-NC-ND 3.0",
+          "usedOnPages": [
+            29,
+            30,
+            31,
+            42,
+            43,
+            44,
+            45,
+            53,
+            54,
+            55,
+            56,
+            64,
+            65,
+            66,
+            67,
+            77,
+            78,
+            79,
+            80,
+            89,
+            90,
+            91
+          ],
+          "originalChineseGuideAnchors": [
+            "../#sa41"
+          ],
+          "selectionNote": "漢訳『雑阿含経』第41経に関連する、色の過患",
+          "officialHTMLFragments": [
+            {
+              "paragraph": 2,
+              "start": 42,
+              "end": 89
+            }
+          ],
+          "fragmentCoordinates": "Zero-based paragraph and Unicode-string offsets in the audited decoded official paragraphs; raw HTML file hash is recorded in sourceRef."
+        },
+        "contact_耳": {
+          "uid": "mn148",
+          "sourceRef": "ja:mn148",
+          "sourceURL": "https://suttacentral.net/mn148/jpn/kansai",
+          "quote": "かつまた、耳を縁として、かつまた、諸々の音声を〔縁として〕、耳の識知〔作用〕が生起します。三つのものの接合は、接触です。接触という縁あることから、感受があります。",
+          "quoteSHA256": "a1262385da0c7bbcc4a65cc177152d17a98e74819b00611e6427c6aadb927eab",
+          "displayedVerseSHA256": "deb79fac318c5ef273d235c758cce74636506c1a5cc630c43d698af76aeda705",
+          "attribution": "関西パーリ語実習会訳／SuttaCentral・CC BY-NC-ND 3.0",
+          "usedOnPages": [
+            32,
+            33,
+            34,
+            35
+          ],
+          "originalChineseGuideAnchors": [
+            "../#sa273"
+          ],
+          "selectionNote": "漢訳『雑阿含経』第273経に関連する触と受の教え",
+          "officialHTMLFragments": [
+            {
+              "paragraph": 6,
+              "start": 156,
+              "end": 237
+            }
+          ],
+          "fragmentCoordinates": "Zero-based paragraph and Unicode-string offsets in the audited decoded official paragraphs; raw HTML file hash is recorded in sourceRef."
+        },
+        "contact_鼻": {
+          "uid": "mn148",
+          "sourceRef": "ja:mn148",
+          "sourceURL": "https://suttacentral.net/mn148/jpn/kansai",
+          "quote": "かつまた、鼻を縁として、かつまた、諸々の臭気を〔縁として〕、鼻の識知〔作用〕が生起します。三つのものの接合は、接触です。接触という縁あることから、感受があります。",
+          "quoteSHA256": "3a5d4cecd657007f1ac109a7143eb80640cd9b42ee3991375f4dd44fec155e91",
+          "displayedVerseSHA256": "1c3ecf915b9810f848322a648e607292c6b18db5b84f1e6e059aeb8814abc630",
+          "attribution": "関西パーリ語実習会訳／SuttaCentral・CC BY-NC-ND 3.0",
+          "usedOnPages": [
+            46,
+            47,
+            48
+          ],
+          "originalChineseGuideAnchors": [
+            "../#sa273"
+          ],
+          "selectionNote": "漢訳『雑阿含経』第273経に関連する触と受の教え",
+          "officialHTMLFragments": [
+            {
+              "paragraph": 6,
+              "start": 237,
+              "end": 318
+            }
+          ],
+          "fragmentCoordinates": "Zero-based paragraph and Unicode-string offsets in the audited decoded official paragraphs; raw HTML file hash is recorded in sourceRef."
+        },
+        "contact_舌": {
+          "uid": "mn148",
+          "sourceRef": "ja:mn148",
+          "sourceURL": "https://suttacentral.net/mn148/jpn/kansai",
+          "quote": "かつまた、舌を縁として、かつまた、諸々の味感を〔縁として〕、舌の識知〔作用〕が生起します。三つのものの接合は、接触です。接触という縁あることから、感受があります。",
+          "quoteSHA256": "6da4a4bf386926a84deed845d8eaced5d0ac26565f45671bb1d398067c848dee",
+          "displayedVerseSHA256": "ca690b98a7d7537338d120782c2f3d4272dacf9153ee2e199b1ff57879d4e8f7",
+          "attribution": "関西パーリ語実習会訳／SuttaCentral・CC BY-NC-ND 3.0",
+          "usedOnPages": [
+            57,
+            58,
+            59
+          ],
+          "originalChineseGuideAnchors": [
+            "../#sa273"
+          ],
+          "selectionNote": "漢訳『雑阿含経』第273経に関連する触と受の教え",
+          "officialHTMLFragments": [
+            {
+              "paragraph": 6,
+              "start": 318,
+              "end": 399
+            }
+          ],
+          "fragmentCoordinates": "Zero-based paragraph and Unicode-string offsets in the audited decoded official paragraphs; raw HTML file hash is recorded in sourceRef."
+        },
+        "contact_身": {
+          "uid": "mn148",
+          "sourceRef": "ja:mn148",
+          "sourceURL": "https://suttacentral.net/mn148/jpn/kansai",
+          "quote": "かつまた、身を縁として、かつまた、諸々の感触を〔縁として〕、身の識知〔作用〕が生起します。三つのものの接合は、接触です。接触という縁あることから、感受があります。",
+          "quoteSHA256": "ebdc78fd1aafe675b2703fd0d07e13c4d01ef7a273068f2c0a08028f17c311df",
+          "displayedVerseSHA256": "52de6c5226b9a4253c950df3625683d293e3fb548e58d4fbf8d06af7a9056ea4",
+          "attribution": "関西パーリ語実習会訳／SuttaCentral・CC BY-NC-ND 3.0",
+          "usedOnPages": [
+            68,
+            69,
+            70
+          ],
+          "originalChineseGuideAnchors": [
+            "../#sa273"
+          ],
+          "selectionNote": "漢訳『雑阿含経』第273経に関連する触と受の教え",
+          "officialHTMLFragments": [
+            {
+              "paragraph": 6,
+              "start": 399,
+              "end": 480
+            }
+          ],
+          "fragmentCoordinates": "Zero-based paragraph and Unicode-string offsets in the audited decoded official paragraphs; raw HTML file hash is recorded in sourceRef."
+        },
+        "contact_意": {
+          "uid": "mn148",
+          "sourceRef": "ja:mn148",
+          "sourceURL": "https://suttacentral.net/mn148/jpn/kansai",
+          "quote": "かつまた、意を縁として、かつまた、諸々の法（意の対象）を〔縁として〕、意の識知〔作用〕が生起します。三つのものの接合は、接触です。接触という縁あることから、感受があります。",
+          "quoteSHA256": "62218f27c705a9003454e660b3b8ebd74720bfec812a37df07ea9d20d16cf6e0",
+          "displayedVerseSHA256": "67117b51eeb220e0d773f2552b0ff675edc5607c40c749e616c526ed967120d5",
+          "attribution": "関西パーリ語実習会訳／SuttaCentral・CC BY-NC-ND 3.0",
+          "usedOnPages": [
+            81,
+            82,
+            83
+          ],
+          "originalChineseGuideAnchors": [
+            "../#sa273"
+          ],
+          "selectionNote": "漢訳『雑阿含経』第273経に関連する触と受の教え",
+          "officialHTMLFragments": [
+            {
+              "paragraph": 6,
+              "start": 480,
+              "end": 566
+            }
+          ],
+          "fragmentCoordinates": "Zero-based paragraph and Unicode-string offsets in the audited decoded official paragraphs; raw HTML file hash is recorded in sourceRef."
+        },
+        "gratification": {
+          "uid": "sn22.57",
+          "sourceRef": "ja:sn22.57",
+          "sourceURL": "https://suttacentral.net/sn22.57/jpn/kansai",
+          "quote": "それが、形態を縁として生起する、安楽であり、悦意であるなら、これは、形態の悦楽です。",
+          "quoteSHA256": "4476b3af506c5348e654f02e9a0e62e5bd8826a2d8fcbfa9a93ebb2766ba3b1e",
+          "displayedVerseSHA256": "d0dae99aa5ec160db4dd7e20b394c2d308ee5a98c6e401744ebedc18a0ae7364",
+          "attribution": "関西パーリ語実習会訳／SuttaCentral・CC BY-NC-ND 3.0",
+          "usedOnPages": [
+            92,
+            93,
+            94
+          ],
+          "originalChineseGuideAnchors": [
+            "../#sa41"
+          ],
+          "selectionNote": "漢訳『雑阿含経』第41経に関連する抜粋・五蘊のうち色の味",
+          "officialHTMLFragments": [
+            {
+              "paragraph": 2,
+              "start": 0,
+              "end": 42
+            }
+          ],
+          "fragmentCoordinates": "Zero-based paragraph and Unicode-string offsets in the audited decoded official paragraphs; raw HTML file hash is recorded in sourceRef."
+        },
+        "drawback_all": {
+          "uid": "sn22.57",
+          "sourceRef": "ja:sn22.57",
+          "sourceURL": "https://suttacentral.net/sn22.57/jpn/kansai",
+          "quote": "すなわち、形態が、無常であり、苦痛であり、変化の法（性質）であるのは、これは、形態の危険です。",
+          "quoteSHA256": "b29656ad50f163b924761281727cbcb8a79ed9ddfb14ca37dd01ede4a429d2df",
+          "displayedVerseSHA256": "af7bed703d3cc8b65d17676a140e76ae4713e39f5987c7e7de5545214294e886",
+          "attribution": "関西パーリ語実習会訳／SuttaCentral・CC BY-NC-ND 3.0",
+          "usedOnPages": [
+            95,
+            96
+          ],
+          "originalChineseGuideAnchors": [
+            "../#sa41"
+          ],
+          "selectionNote": "漢訳『雑阿含経』第41経に関連する抜粋・五蘊のうち色の患",
+          "officialHTMLFragments": [
+            {
+              "paragraph": 2,
+              "start": 42,
+              "end": 89
+            }
+          ],
+          "fragmentCoordinates": "Zero-based paragraph and Unicode-string offsets in the audited decoded official paragraphs; raw HTML file hash is recorded in sourceRef."
+        },
+        "bond": {
+          "uid": "sn35.232",
+          "sourceRef": "ja:sn35.232",
+          "sourceURL": "https://suttacentral.net/sn35.232/jpn/kansai",
+          "quote": "友よ、コッティカよ、まさに、眼は、諸々の形態にとって束縛するものではなく、諸々の形態は、眼にとって束縛するものではありません。しかしながら、すなわち、そこにおいて、その両者を縁として、欲〔の思い〕と貪り〔の思い〕が生起するなら、それは、そこにおいて、束縛するものとなります。",
+          "quoteSHA256": "79e0ab953b476d80ecc67e4fa7d26da7bced7c930f4abdc367ef1b800f02e24c",
+          "displayedVerseSHA256": "15e362982a3ac6d2bb2af475402ed20b1613e67467d01107e10ad5008b487038",
+          "attribution": "関西パーリ語実習会訳／SuttaCentral・CC BY-NC-ND 3.0",
+          "usedOnPages": [
+            97,
+            98,
+            99,
+            100,
+            101
+          ],
+          "originalChineseGuideAnchors": [
+            "../#sa250"
+          ],
+          "selectionNote": "漢訳『雑阿含経』第250経対応",
+          "officialHTMLFragments": [
+            {
+              "paragraph": 2,
+              "start": 1,
+              "end": 138
+            }
+          ],
+          "fragmentCoordinates": "Zero-based paragraph and Unicode-string offsets in the audited decoded official paragraphs; raw HTML file hash is recorded in sourceRef."
+        },
+        "bahiya": {
+          "uid": "ud1.10",
+          "sourceRef": "ja:ud1.10",
+          "sourceURL": "https://suttacentral.net/ud1.10/jpn/kansai",
+          "quote": "見られたものにおいては、見られたもののみが有るであろう。聞かれたものにおいては、聞かれたもののみが有るであろう。思われたものにおいては、思われたもののみが有るであろう。識られたものにおいては、識られたもののみが有るであろう",
+          "quoteSHA256": "80db97e60d973a125c8cd4a48546959fe4b6f7a3a0131135fcf597147c0dd8c3",
+          "displayedVerseSHA256": "9a40188cd96c6b36fcf4e15a140fb6a96472d24cb26f5a78f60d50db8a2b8a83",
+          "attribution": "関西パーリ語実習会訳／SuttaCentral・CC BY-NC-ND 3.0",
+          "usedOnPages": [
+            102
+          ],
+          "originalChineseGuideAnchors": [
+            "../#ud1-10"
+          ],
+          "selectionNote": "バーヒヤへの教え",
+          "officialHTMLFragments": [
+            {
+              "paragraph": 7,
+              "start": 34,
+              "end": 145
+            }
+          ],
+          "fragmentCoordinates": "Zero-based paragraph and Unicode-string offsets in the audited decoded official paragraphs; raw HTML file hash is recorded in sourceRef."
+        },
+        "escape": {
+          "uid": "sn22.57",
+          "sourceRef": "ja:sn22.57",
+          "sourceURL": "https://suttacentral.net/sn22.57/jpn/kansai",
+          "quote": "それが、形態において、欲〔の思い〕と貪り〔の思い〕の調伏であり、欲〔の思い〕と貪り〔の思い〕の捨棄であるなら、これは、形態の出離です。",
+          "quoteSHA256": "99aff3dd14a8d5daaf10f450742eb27f07acad810dbdd715a99ecc02bff0d458",
+          "displayedVerseSHA256": "0733197f2fbf027d097852d5db75bb1e80b8ac1f772d1fdab87c69d5237d2f9d",
+          "attribution": "関西パーリ語実習会訳／SuttaCentral・CC BY-NC-ND 3.0",
+          "usedOnPages": [
+            103
+          ],
+          "originalChineseGuideAnchors": [
+            "../#sa41"
+          ],
+          "selectionNote": "漢訳『雑阿含経』第41経に関連する抜粋・五蘊のうち色の離",
+          "officialHTMLFragments": [
+            {
+              "paragraph": 2,
+              "start": 89,
+              "end": 156
+            }
+          ],
+          "fragmentCoordinates": "Zero-based paragraph and Unicode-string offsets in the audited decoded official paragraphs; raw HTML file hash is recorded in sourceRef."
+        },
+        "unguarded": {
+          "uid": "sn35.230",
+          "sourceRef": "ja:sn35.230",
+          "sourceURL": "https://suttacentral.net/sn35.230/jpn/kansai",
+          "quote": "比丘たちよ、眼によって識知されるべき諸々の形態で、好ましく愛らしく意に適い、愛しい形態にして欲望を伴った貪るべきものが存在します。もし、比丘が、それに、愉悦し、迎合し、固執して止住するなら、比丘たちよ、この者は、『比丘として、悪魔の釣針を飲み込み、不幸を惹起し、災厄を惹起し、パーピマントの欲するままに為される者となる』〔と〕説かれます。",
+          "quoteSHA256": "3fab3c6e0697107647d00a0c26bedf68a329b2b94569c1a2ce513df6c414d3f3",
+          "displayedVerseSHA256": "694e080927ccc31c34f53d1c089cf5524d60e51ee4210d5cf26358f6338f150c",
+          "attribution": "関西パーリ語実習会訳／SuttaCentral・CC BY-NC-ND 3.0",
+          "usedOnPages": [
+            104,
+            105
+          ],
+          "originalChineseGuideAnchors": [
+            "../#sa245"
+          ],
+          "selectionNote": "漢訳『雑阿含経』第245経対応・好ましい対象への反応",
+          "officialHTMLFragments": [
+            {
+              "paragraph": 1,
+              "start": 95,
+              "end": 264
+            }
+          ],
+          "fragmentCoordinates": "Zero-based paragraph and Unicode-string offsets in the audited decoded official paragraphs; raw HTML file hash is recorded in sourceRef."
+        },
+        "guarded": {
+          "uid": "sn35.230",
+          "sourceRef": "ja:sn35.230",
+          "sourceURL": "https://suttacentral.net/sn35.230/jpn/kansai",
+          "quote": "比丘たちよ、そして、眼によって識知されるべき諸々の形態で、好ましく愛らしく意に適い、愛しい形態にして欲望を伴った貪るべきものが存在します。もし、比丘が、それに、愉悦せず、迎合せず、固執して止住しないなら、比丘たちよ、この者は、『比丘として、悪魔の釣針を飲み込まず、不幸を惹起せず、災厄を惹起せず、パーピマントの欲するままに為される者とならない』〔と〕説かれます。",
+          "quoteSHA256": "75a52824cbaeba9abfafbcaa54cb52dd81a07ad24ff21673babb915c4d8639f4",
+          "displayedVerseSHA256": "6131c833b223d22e404eeb0ca24a18c9462a71a6bc3c663dae36a588f8836427",
+          "attribution": "関西パーリ語実習会訳／SuttaCentral・CC BY-NC-ND 3.0",
+          "usedOnPages": [
+            106,
+            107,
+            108,
+            109,
+            110
+          ],
+          "originalChineseGuideAnchors": [
+            "../#sa245"
+          ],
+          "selectionNote": "漢訳『雑阿含経』第245経対応・好ましい対象への反応",
+          "officialHTMLFragments": [
+            {
+              "paragraph": 3,
+              "start": 0,
+              "end": 181
+            }
+          ],
+          "fragmentCoordinates": "Zero-based paragraph and Unicode-string offsets in the audited decoded official paragraphs; raw HTML file hash is recorded in sourceRef."
+        }
+      },
+      "pageMappings": [
+        {
+          "page": 2,
+          "sceneIndex": 1,
+          "scenePage": 0,
+          "quoteId": "internal"
+        },
+        {
+          "page": 3,
+          "sceneIndex": 1,
+          "scenePage": 1,
+          "quoteId": "internal"
+        },
+        {
+          "page": 4,
+          "sceneIndex": 1,
+          "scenePage": 2,
+          "quoteId": "internal"
+        },
+        {
+          "page": 5,
+          "sceneIndex": 1,
+          "scenePage": 3,
+          "quoteId": "external"
+        },
+        {
+          "page": 6,
+          "sceneIndex": 1,
+          "scenePage": 4,
+          "quoteId": "external"
+        },
+        {
+          "page": 7,
+          "sceneIndex": 1,
+          "scenePage": 5,
+          "quoteId": "external"
+        },
+        {
+          "page": 8,
+          "sceneIndex": 1,
+          "scenePage": 6,
+          "quoteId": "external"
+        },
+        {
+          "page": 9,
+          "sceneIndex": 1,
+          "scenePage": 7,
+          "quoteId": "external"
+        },
+        {
+          "page": 10,
+          "sceneIndex": 1,
+          "scenePage": 8,
+          "quoteId": "external"
+        },
+        {
+          "page": 11,
+          "sceneIndex": 1,
+          "scenePage": 9,
+          "quoteId": "dhamma"
+        },
+        {
+          "page": 12,
+          "sceneIndex": 1,
+          "scenePage": 10,
+          "quoteId": "dhamma"
+        },
+        {
+          "page": 13,
+          "sceneIndex": 1,
+          "scenePage": 11,
+          "quoteId": "contact_eye_brief"
+        },
+        {
+          "page": 14,
+          "sceneIndex": 1,
+          "scenePage": 12,
+          "quoteId": "contact_eye_brief"
+        },
+        {
+          "page": 15,
+          "sceneIndex": 1,
+          "scenePage": 13,
+          "quoteId": "contact_eye_brief"
+        },
+        {
+          "page": 16,
+          "sceneIndex": 1,
+          "scenePage": 14,
+          "quoteId": "contact_eye_brief"
+        },
+        {
+          "page": 17,
+          "sceneIndex": 1,
+          "scenePage": 15,
+          "quoteId": "contact_eye_brief"
+        },
+        {
+          "page": 18,
+          "sceneIndex": 1,
+          "scenePage": 16,
+          "quoteId": "contact_eye_brief"
+        },
+        {
+          "page": 19,
+          "sceneIndex": 1,
+          "scenePage": 17,
+          "quoteId": "contact_eye_brief"
+        },
+        {
+          "page": 20,
+          "sceneIndex": 1,
+          "scenePage": 18,
+          "quoteId": "eighteen"
+        },
+        {
+          "page": 21,
+          "sceneIndex": 2,
+          "scenePage": 0,
+          "quoteId": "contact_眼"
+        },
+        {
+          "page": 22,
+          "sceneIndex": 2,
+          "scenePage": 1,
+          "quoteId": "contact_眼"
+        },
+        {
+          "page": 23,
+          "sceneIndex": 2,
+          "scenePage": 2,
+          "quoteId": "contact_眼"
+        },
+        {
+          "page": 24,
+          "sceneIndex": 2,
+          "scenePage": 3,
+          "quoteId": "feeling"
+        },
+        {
+          "page": 25,
+          "sceneIndex": 2,
+          "scenePage": 4,
+          "quoteId": "perception"
+        },
+        {
+          "page": 26,
+          "sceneIndex": 2,
+          "scenePage": 5,
+          "quoteId": "perception"
+        },
+        {
+          "page": 27,
+          "sceneIndex": 2,
+          "scenePage": 6,
+          "quoteId": "choices"
+        },
+        {
+          "page": 28,
+          "sceneIndex": 2,
+          "scenePage": 7,
+          "quoteId": "choices"
+        },
+        {
+          "page": 29,
+          "sceneIndex": 2,
+          "scenePage": 8,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 30,
+          "sceneIndex": 2,
+          "scenePage": 9,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 31,
+          "sceneIndex": 2,
+          "scenePage": 10,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 32,
+          "sceneIndex": 3,
+          "scenePage": 0,
+          "quoteId": "contact_耳"
+        },
+        {
+          "page": 33,
+          "sceneIndex": 3,
+          "scenePage": 1,
+          "quoteId": "contact_耳"
+        },
+        {
+          "page": 34,
+          "sceneIndex": 3,
+          "scenePage": 2,
+          "quoteId": "contact_耳"
+        },
+        {
+          "page": 35,
+          "sceneIndex": 3,
+          "scenePage": 3,
+          "quoteId": "contact_耳"
+        },
+        {
+          "page": 36,
+          "sceneIndex": 3,
+          "scenePage": 4,
+          "quoteId": "feeling"
+        },
+        {
+          "page": 37,
+          "sceneIndex": 3,
+          "scenePage": 5,
+          "quoteId": "feeling"
+        },
+        {
+          "page": 38,
+          "sceneIndex": 3,
+          "scenePage": 6,
+          "quoteId": "perception"
+        },
+        {
+          "page": 39,
+          "sceneIndex": 3,
+          "scenePage": 7,
+          "quoteId": "perception"
+        },
+        {
+          "page": 40,
+          "sceneIndex": 3,
+          "scenePage": 8,
+          "quoteId": "choices"
+        },
+        {
+          "page": 41,
+          "sceneIndex": 3,
+          "scenePage": 9,
+          "quoteId": "choices"
+        },
+        {
+          "page": 42,
+          "sceneIndex": 3,
+          "scenePage": 10,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 43,
+          "sceneIndex": 3,
+          "scenePage": 11,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 44,
+          "sceneIndex": 3,
+          "scenePage": 12,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 45,
+          "sceneIndex": 3,
+          "scenePage": 13,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 46,
+          "sceneIndex": 4,
+          "scenePage": 0,
+          "quoteId": "contact_鼻"
+        },
+        {
+          "page": 47,
+          "sceneIndex": 4,
+          "scenePage": 1,
+          "quoteId": "contact_鼻"
+        },
+        {
+          "page": 48,
+          "sceneIndex": 4,
+          "scenePage": 2,
+          "quoteId": "contact_鼻"
+        },
+        {
+          "page": 49,
+          "sceneIndex": 4,
+          "scenePage": 3,
+          "quoteId": "feeling"
+        },
+        {
+          "page": 50,
+          "sceneIndex": 4,
+          "scenePage": 4,
+          "quoteId": "perception"
+        },
+        {
+          "page": 51,
+          "sceneIndex": 4,
+          "scenePage": 5,
+          "quoteId": "choices"
+        },
+        {
+          "page": 52,
+          "sceneIndex": 4,
+          "scenePage": 6,
+          "quoteId": "choices"
+        },
+        {
+          "page": 53,
+          "sceneIndex": 4,
+          "scenePage": 7,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 54,
+          "sceneIndex": 4,
+          "scenePage": 8,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 55,
+          "sceneIndex": 4,
+          "scenePage": 9,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 56,
+          "sceneIndex": 4,
+          "scenePage": 10,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 57,
+          "sceneIndex": 5,
+          "scenePage": 0,
+          "quoteId": "contact_舌"
+        },
+        {
+          "page": 58,
+          "sceneIndex": 5,
+          "scenePage": 1,
+          "quoteId": "contact_舌"
+        },
+        {
+          "page": 59,
+          "sceneIndex": 5,
+          "scenePage": 2,
+          "quoteId": "contact_舌"
+        },
+        {
+          "page": 60,
+          "sceneIndex": 5,
+          "scenePage": 3,
+          "quoteId": "feeling"
+        },
+        {
+          "page": 61,
+          "sceneIndex": 5,
+          "scenePage": 4,
+          "quoteId": "perception"
+        },
+        {
+          "page": 62,
+          "sceneIndex": 5,
+          "scenePage": 5,
+          "quoteId": "choices"
+        },
+        {
+          "page": 63,
+          "sceneIndex": 5,
+          "scenePage": 6,
+          "quoteId": "choices"
+        },
+        {
+          "page": 64,
+          "sceneIndex": 5,
+          "scenePage": 7,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 65,
+          "sceneIndex": 5,
+          "scenePage": 8,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 66,
+          "sceneIndex": 5,
+          "scenePage": 9,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 67,
+          "sceneIndex": 5,
+          "scenePage": 10,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 68,
+          "sceneIndex": 6,
+          "scenePage": 0,
+          "quoteId": "contact_身"
+        },
+        {
+          "page": 69,
+          "sceneIndex": 6,
+          "scenePage": 1,
+          "quoteId": "contact_身"
+        },
+        {
+          "page": 70,
+          "sceneIndex": 6,
+          "scenePage": 2,
+          "quoteId": "contact_身"
+        },
+        {
+          "page": 71,
+          "sceneIndex": 6,
+          "scenePage": 3,
+          "quoteId": "feeling"
+        },
+        {
+          "page": 72,
+          "sceneIndex": 6,
+          "scenePage": 4,
+          "quoteId": "feeling"
+        },
+        {
+          "page": 73,
+          "sceneIndex": 6,
+          "scenePage": 5,
+          "quoteId": "perception"
+        },
+        {
+          "page": 74,
+          "sceneIndex": 6,
+          "scenePage": 6,
+          "quoteId": "perception"
+        },
+        {
+          "page": 75,
+          "sceneIndex": 6,
+          "scenePage": 7,
+          "quoteId": "choices"
+        },
+        {
+          "page": 76,
+          "sceneIndex": 6,
+          "scenePage": 8,
+          "quoteId": "choices"
+        },
+        {
+          "page": 77,
+          "sceneIndex": 6,
+          "scenePage": 9,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 78,
+          "sceneIndex": 6,
+          "scenePage": 10,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 79,
+          "sceneIndex": 6,
+          "scenePage": 11,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 80,
+          "sceneIndex": 6,
+          "scenePage": 12,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 81,
+          "sceneIndex": 7,
+          "scenePage": 0,
+          "quoteId": "contact_意"
+        },
+        {
+          "page": 82,
+          "sceneIndex": 7,
+          "scenePage": 1,
+          "quoteId": "contact_意"
+        },
+        {
+          "page": 83,
+          "sceneIndex": 7,
+          "scenePage": 2,
+          "quoteId": "contact_意"
+        },
+        {
+          "page": 84,
+          "sceneIndex": 7,
+          "scenePage": 3,
+          "quoteId": "feeling"
+        },
+        {
+          "page": 85,
+          "sceneIndex": 7,
+          "scenePage": 4,
+          "quoteId": "perception"
+        },
+        {
+          "page": 86,
+          "sceneIndex": 7,
+          "scenePage": 5,
+          "quoteId": "choices"
+        },
+        {
+          "page": 87,
+          "sceneIndex": 7,
+          "scenePage": 6,
+          "quoteId": "choices"
+        },
+        {
+          "page": 88,
+          "sceneIndex": 7,
+          "scenePage": 7,
+          "quoteId": "choices"
+        },
+        {
+          "page": 89,
+          "sceneIndex": 7,
+          "scenePage": 8,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 90,
+          "sceneIndex": 7,
+          "scenePage": 9,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 91,
+          "sceneIndex": 7,
+          "scenePage": 10,
+          "quoteId": "drawback"
+        },
+        {
+          "page": 92,
+          "sceneIndex": 8,
+          "scenePage": 0,
+          "quoteId": "gratification"
+        },
+        {
+          "page": 93,
+          "sceneIndex": 8,
+          "scenePage": 1,
+          "quoteId": "gratification"
+        },
+        {
+          "page": 94,
+          "sceneIndex": 8,
+          "scenePage": 2,
+          "quoteId": "gratification"
+        },
+        {
+          "page": 95,
+          "sceneIndex": 9,
+          "scenePage": 0,
+          "quoteId": "drawback_all"
+        },
+        {
+          "page": 96,
+          "sceneIndex": 9,
+          "scenePage": 1,
+          "quoteId": "drawback_all"
+        },
+        {
+          "page": 97,
+          "sceneIndex": 10,
+          "scenePage": 0,
+          "quoteId": "bond"
+        },
+        {
+          "page": 98,
+          "sceneIndex": 10,
+          "scenePage": 1,
+          "quoteId": "bond"
+        },
+        {
+          "page": 99,
+          "sceneIndex": 10,
+          "scenePage": 2,
+          "quoteId": "bond"
+        },
+        {
+          "page": 100,
+          "sceneIndex": 10,
+          "scenePage": 3,
+          "quoteId": "bond"
+        },
+        {
+          "page": 101,
+          "sceneIndex": 11,
+          "scenePage": 0,
+          "quoteId": "bond"
+        },
+        {
+          "page": 102,
+          "sceneIndex": 11,
+          "scenePage": 1,
+          "quoteId": "bahiya"
+        },
+        {
+          "page": 103,
+          "sceneIndex": 11,
+          "scenePage": 2,
+          "quoteId": "escape"
+        },
+        {
+          "page": 104,
+          "sceneIndex": 12,
+          "scenePage": 0,
+          "quoteId": "unguarded"
+        },
+        {
+          "page": 105,
+          "sceneIndex": 12,
+          "scenePage": 1,
+          "quoteId": "unguarded"
+        },
+        {
+          "page": 106,
+          "sceneIndex": 13,
+          "scenePage": 0,
+          "quoteId": "guarded"
+        },
+        {
+          "page": 107,
+          "sceneIndex": 13,
+          "scenePage": 1,
+          "quoteId": "guarded"
+        },
+        {
+          "page": 108,
+          "sceneIndex": 13,
+          "scenePage": 2,
+          "quoteId": "guarded"
+        },
+        {
+          "page": 109,
+          "sceneIndex": 13,
+          "scenePage": 3,
+          "quoteId": "guarded"
+        },
+        {
+          "page": 110,
+          "sceneIndex": 13,
+          "scenePage": 4,
+          "quoteId": "guarded"
+        }
+      ]
+    }
+  },
+  "comparisonNotes": [
+    {
+      "originalAnchors": [
+        "../#sa892",
+        "../#sa198"
+      ],
+      "selectedUID": "mn148",
+      "explanation": "Related six-internal/six-external-field teaching. The guide associates SA198 with SN22.91, whose central question concerns non-self. MN148 actually enumerates the fields; the selection is explicitly marked related, not an exact translation of SA892 or SA198."
+    },
+    {
+      "originalAnchors": [
+        "../#sa322"
+      ],
+      "selectedUID": "sn35.23",
+      "explanation": "An actual twelve-field teaching is selected; no Pali wording is invented for the Chinese definition of the mental-object field by exclusion of the other eleven fields."
+    },
+    {
+      "originalAnchors": [
+        "../#sa273"
+      ],
+      "selectedUID": "mn148",
+      "explanation": "Actual consciousness/contact/contact-dependent-feeling passages are marked related teaching; they are not relabeled as a literal rendering of the Chinese contact-born feeling, perception and intention statement."
+    },
+    {
+      "originalAnchors": [
+        "../#sa455"
+      ],
+      "selectedUID": "sn14.1",
+      "explanation": "SN14.1 gives the actual eighteen-element list. The guide’s SN14.9 only enumerates six external elements, so it is not mislabeled as an eighteen-item quotation."
+    },
+    {
+      "originalAnchors": [
+        "../#sa41"
+      ],
+      "selectedUIDs": [
+        "sn22.56",
+        "sn22.57"
+      ],
+      "explanation": "SN22.56 supplies the actual feeling/perception/choices definitions. Form-specific gratification/drawback/escape excerpts from SN22.57 are explicitly scoped. The published Pali edition abbreviates later repetitions; they are not expanded to imitate the Chinese all-five-aggregate text."
+    },
+    {
+      "originalAnchors": [
+        "../#sa250"
+      ],
+      "selectedUID": "sn35.232",
+      "explanation": "Pali parallel on desire and greed as the bond between faculty and object. Each edition’s wording and punctuation remain unchanged."
+    },
+    {
+      "originalAnchors": [
+        "../#sa245"
+      ],
+      "selectedUID": "sn35.230",
+      "explanation": "The selected Pali passages address attractive sights. The Chinese-based narrative also describes aversion; this recension difference is disclosed instead of changing canonical wording."
+    },
+    {
+      "originalAnchors": [
+        "../#ud1-10"
+      ],
+      "selectedUID": "ud1.10",
+      "explanation": "The Bahiya instruction is quoted from the Sujato/Kansai editions rather than translated from the video’s Chinese paraphrase."
+    }
+  ],
+  "heartSutra": {
+    "en": {
+      "pages": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "referencePath": "five-aggregates/book/i18n.js",
+      "referenceSiteCommit": "487a346ce3b4d258f4d73572c3a0efc8cb1a66e4",
+      "referenceFileSHA256": "d37fa1155f00d0038c3933236dc80adaf1f1286fe7fa7a4d41dac305f85f16d5",
+      "referenceConstant": "HEART_EN",
+      "textSHA256": "5f5f52e9ee0cd60f43da073815e21da10d608e975328cb28d83ce20e807b8e86",
+      "sourceURL": "https://21dzk.l.u-tokyo.ac.jp/SAT/",
+      "sourceProvider": "東京大学 SAT 大正新脩大蔵経",
+      "textBasis": "The already approved wording in the completed reference book; not attributed to Sujato or Kansai.",
+      "themeHighlight": "no eye, ear, nose, tongue, body, or mind; no form, sound, smell, taste, touch, or mental object; no realm of the eye, up to no realm of mind-consciousness;"
+    },
+    "ja": {
+      "pages": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "referencePath": "five-aggregates/book/i18n.js",
+      "referenceSiteCommit": "487a346ce3b4d258f4d73572c3a0efc8cb1a66e4",
+      "referenceFileSHA256": "d37fa1155f00d0038c3933236dc80adaf1f1286fe7fa7a4d41dac305f85f16d5",
+      "referenceConstant": "HEART_JA",
+      "textSHA256": "9a22dfaec035ba83e06f3ee7c01e729330bdc37d49b0f3626581a8ec7cadf965",
+      "sourceURL": "https://21dzk.l.u-tokyo.ac.jp/SAT/",
+      "sourceProvider": "東京大学 SAT 大正新脩大蔵経",
+      "textBasis": "The already approved wording in the completed reference book; not attributed to Sujato or Kansai.",
+      "themeHighlight": "無眼耳鼻舌身意。無色声香味触法。無眼界。乃至無意識界。"
+    }
+  },
+  "editorialSourceReferences": {
+    "ja": [
+      {
+        "page": 115,
+        "sceneIndex": 15,
+        "scenePage": 0,
+        "sourceURL": "https://21dzk.l.u-tokyo.ac.jp/SAT/",
+        "provider": "東京大学 SAT 大正新脩大蔵経",
+        "purpose": "Reference for the Chinese Agama and treatise material discussed in the Japanese editorial afterword; this page is not counted as a Pali quotation."
+      }
+    ]
+  },
+  "verificationSummary": {
+    "officialPinnedFiles": 16,
+    "englishQuoteRecords": 20,
+    "japaneseQuoteRecords": 22,
+    "englishMappedPaliPages": 109,
+    "japaneseMappedPaliPages": 109,
+    "englishAllQuotesExactInPinnedBilara": true,
+    "japaneseRawFilesExactToIndependentAudit": true,
+    "heartReferenceStringsExact": true,
+    "environmentSpecificPathsIncluded": false
+  }
+}
