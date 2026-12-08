@@ -3,7 +3,7 @@
   "bookId": "mindfulness",
   "bookNumber": 8,
   "result": "pass",
-  "generatedAt": "2026-12-08T17:44:44.721360+00:00",
+  "generatedAt": "2026-12-08T17:47:28.133169+00:00",
   "baselineCommit": "ed354a90f5fff639c7782bac0952117af7f2c372",
   "totalSteps": 111,
   "languages": [
@@ -56,6 +56,13 @@
           "cases": 8
         }
       ],
+      "finalStateContributionsByReport": {
+        "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-affected-final/report.json": 142,
+        "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-final/report.json": 662,
+        "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-S12-final/report.json": 48,
+        "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-residual-final/report.json": 16,
+        "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-final-caption/report.json": 20
+      },
       "replacementStates": 4,
       "unresolvedStates": 0
     },
@@ -92,8 +99,21 @@
           "cases": 1
         }
       ],
+      "finalStateContributionsByReport": {
+        "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-responsive-affected-final/report.json": 83,
+        "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-responsive-final/report.json": 78,
+        "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-responsive-font-refresh/report.json": 8,
+        "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-S12-short-final/report.json": 6
+      },
       "replacementStates": 3,
       "unresolvedStates": 0
+    },
+    "releaseCacheProof": {
+      "path": "/workspace/artifacts/mindfulness-fruits-multilingual/runtime/mindfulness/cache-last-js-proof.json",
+      "sha256": "f92318bb3eac3f2c213ebd56ea8171cce39378f227e135513f56ffef1f26ff85",
+      "result": "pass",
+      "states": 0,
+      "cases": 0
     },
     "comicFocus": {
       "logicalStates": 19,
@@ -497,7 +517,7 @@
   "proofs": {
     "finalBrowserCoverage": {
       "artifact": "external-artifact:qa/final-coverage.json",
-      "SHA256": "21a96b9ca7f2e60528a48ebdd5de23b63e9de85d3f7004771ce9ea01473c1f80"
+      "SHA256": "7b533d6dfd2f56d37801b6aeb7b76baacf2a6ced535362b05e80531d0c4ae6d4"
     },
     "actualTrustedUI": {
       "artifact": "external-artifact:qa/trusted-ui/mindfulness/report.json",

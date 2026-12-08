@@ -3,7 +3,7 @@
   "bookId": "four-fruits-ten-fetters",
   "bookNumber": 6,
   "result": "pass",
-  "generatedAt": "2026-12-08T17:44:44.785772+00:00",
+  "generatedAt": "2026-12-08T17:47:28.199791+00:00",
   "baselineCommit": "ed354a90f5fff639c7782bac0952117af7f2c372",
   "totalSteps": 75,
   "languages": [
@@ -35,6 +35,10 @@
           "cases": 2
         }
       ],
+      "finalStateContributionsByReport": {
+        "/workspace/artifacts/mindfulness-fruits-multilingual/qa/fruits-final/report.json": 584,
+        "/workspace/artifacts/mindfulness-fruits-multilingual/qa/fruits-affected-en/report.json": 16
+      },
       "replacementStates": 1,
       "unresolvedStates": 0
     },
@@ -64,6 +68,11 @@
           "cases": 1
         }
       ],
+      "finalStateContributionsByReport": {
+        "/workspace/artifacts/mindfulness-fruits-multilingual/qa/fruits-responsive/report.json": 72,
+        "/workspace/artifacts/mindfulness-fruits-multilingual/qa/fruits-responsive-affected-final/report.json": 118,
+        "/workspace/artifacts/mindfulness-fruits-multilingual/qa/fruits-short-caption-final/report.json": 2
+      },
       "replacementStates": 2,
       "unresolvedStates": 0
     },
@@ -203,7 +212,7 @@
   "proofs": {
     "finalBrowserCoverage": {
       "artifact": "external-artifact:qa/final-coverage.json",
-      "SHA256": "21a96b9ca7f2e60528a48ebdd5de23b63e9de85d3f7004771ce9ea01473c1f80"
+      "SHA256": "7b533d6dfd2f56d37801b6aeb7b76baacf2a6ced535362b05e80531d0c4ae6d4"
     },
     "actualTrustedUI": {
       "artifact": "external-artifact:qa/trusted-ui/four-fruits-ten-fetters/report.json",
