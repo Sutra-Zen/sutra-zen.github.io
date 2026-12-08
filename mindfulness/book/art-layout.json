@@ -1,0 +1,4741 @@
+{
+  "schema": 1,
+  "bookId": "mindfulness",
+  "scenes": {
+    "S13": {
+      "ready": true,
+      "coordinateBasis": "native-percent",
+      "nativeCenterPreserved": true,
+      "artRevision": 3,
+      "fullWideGuards": {
+        "leftKitten": [
+          17.4,
+          26,
+          17,
+          45
+        ],
+        "foodCan": [
+          34,
+          60,
+          9,
+          15
+        ],
+        "rightKitten": [
+          55,
+          31,
+          12,
+          34
+        ],
+        "realBrakeLever": [
+          64.6,
+          47,
+          10.7,
+          16
+        ],
+        "brakeBase": [
+          63,
+          63,
+          21,
+          12.3
+        ]
+      }
+    },
+    "S14": {
+      "ready": true,
+      "coordinateBasis": "native-percent",
+      "nativeCenterPreserved": true,
+      "artRevision": 1,
+      "fullWideGuards": {
+        "leftKitten": [
+          17.5,
+          36,
+          16,
+          37
+        ],
+        "stormCloud": [
+          23,
+          23.5,
+          14,
+          12
+        ],
+        "rightKitten": [
+          55.5,
+          35,
+          12,
+          33
+        ],
+        "realBrakeLever": [
+          65,
+          50,
+          10,
+          16
+        ],
+        "brakeBase": [
+          63,
+          65,
+          21,
+          11.5
+        ]
+      }
+    },
+    "S18": {
+      "ready": true,
+      "coordinateBasis": "native-percent",
+      "nativeCenterPreserved": true,
+      "artRevision": 3,
+      "fullWideGuards": {
+        "leftCat": [
+          15.4,
+          40.5,
+          9.5,
+          32
+        ],
+        "leftMonkey": [
+          27.4,
+          35,
+          14,
+          26
+        ],
+        "rightCat": [
+          55.8,
+          43,
+          7.4,
+          30
+        ],
+        "rightMonkey": [
+          67.8,
+          36,
+          13.3,
+          29.7
+        ],
+        "heldAndReachedFruit": [
+          73.5,
+          31.5,
+          9.7,
+          24
+        ]
+      }
+    },
+    "S01": {
+      "ready": true,
+      "coordinateBasis": "native-percent",
+      "nativeCenterPreserved": true,
+      "artRevision": 2,
+      "deliverySHA256": "949a4e706f8a6751f5acaff0948b6d49fbfd6342bb753a623f932daf64a79985",
+      "fullWideGuards": [
+        {
+          "id": "chart",
+          "kind": "story",
+          "box": [
+            37.404,
+            42.432,
+            64.187,
+            83.871
+          ]
+        },
+        {
+          "id": "sticky-smile",
+          "kind": "prop",
+          "box": [
+            22.268,
+            72.208,
+            25.09,
+            78.04
+          ]
+        }
+      ]
+    },
+    "S02": {
+      "ready": true,
+      "coordinateBasis": "native-percent",
+      "nativeCenterPreserved": true,
+      "artRevision": 2,
+      "deliverySHA256": "a65c485f574d689b5beae2b65d23ae918f9bc497450d4a77d66a90c8a0c2ccdc",
+      "fullWideGuards": [
+        {
+          "id": "father-face",
+          "kind": "face",
+          "box": [
+            44.33,
+            22.829,
+            54.746,
+            45.285
+          ]
+        },
+        {
+          "id": "child-left-face",
+          "kind": "face",
+          "box": [
+            30.426,
+            37.593,
+            37.147,
+            53.474
+          ]
+        },
+        {
+          "id": "child-right-face",
+          "kind": "face",
+          "box": [
+            38.122,
+            40.447,
+            44.433,
+            55.831
+          ]
+        },
+        {
+          "id": "child-calico-face",
+          "kind": "face",
+          "box": [
+            32.17,
+            50.868,
+            38.84,
+            61.663
+          ]
+        },
+        {
+          "id": "child-grey-face",
+          "kind": "face",
+          "box": [
+            47.46,
+            10.794,
+            53.669,
+            23.697
+          ]
+        },
+        {
+          "id": "thought-4-adults",
+          "kind": "story",
+          "box": [
+            59.21,
+            8.065,
+            85.634,
+            37.345
+          ]
+        },
+        {
+          "id": "handheld-remote",
+          "kind": "prop",
+          "box": [
+            54.695,
+            45.285,
+            59.21,
+            54.467
+          ]
+        },
+        {
+          "id": "zoom-6keys",
+          "kind": "prop",
+          "box": [
+            72.293,
+            63.151,
+            80.041,
+            84.367
+          ]
+        }
+      ]
+    },
+    "S03": {
+      "ready": true,
+      "coordinateBasis": "native-percent",
+      "nativeCenterPreserved": true,
+      "artRevision": 3,
+      "deliverySHA256": "88549cc37d282a8732de5cc6de8c9205a3f4a5394775d3bea75170712781f20a",
+      "fullWideGuards": [
+        {
+          "id": "father-face",
+          "kind": "face",
+          "box": [
+            32.016,
+            29.901,
+            44.33,
+            56.576
+          ]
+        },
+        {
+          "id": "father-hands",
+          "kind": "paws",
+          "box": [
+            35.249,
+            40.323,
+            48.076,
+            72.208
+          ]
+        },
+        {
+          "id": "older-children",
+          "kind": "story",
+          "box": [
+            50.744,
+            46.65,
+            79.887,
+            85.98
+          ]
+        },
+        {
+          "id": "memory-four-kittens",
+          "kind": "story",
+          "box": [
+            22.678,
+            13.151,
+            36.429,
+            25.931
+          ]
+        },
+        {
+          "id": "handheld-remote",
+          "kind": "prop",
+          "box": [
+            36.224,
+            60.794,
+            41.765,
+            72.705
+          ]
+        },
+        {
+          "id": "zoom-6keys",
+          "kind": "prop",
+          "box": [
+            18.984,
+            58.933,
+            26.629,
+            78.04
+          ]
+        }
+      ]
+    },
+    "S04": {
+      "ready": true,
+      "coordinateBasis": "native-percent",
+      "nativeCenterPreserved": true,
+      "artRevision": 1,
+      "deliverySHA256": "0a4279caa667241bd96ff0df37ae36dcf9e7ec08ed793588e1cbd90b6228fb34",
+      "fullWideGuards": [
+        {
+          "id": "family-face-1",
+          "kind": "face",
+          "box": [
+            30.99,
+            36.973,
+            37.66,
+            50.496
+          ]
+        },
+        {
+          "id": "family-face-2",
+          "kind": "face",
+          "box": [
+            38.276,
+            25.434,
+            47.101,
+            45.285
+          ]
+        },
+        {
+          "id": "family-face-3",
+          "kind": "face",
+          "box": [
+            49.051,
+            26.055,
+            57.106,
+            46.278
+          ]
+        },
+        {
+          "id": "family-face-4",
+          "kind": "face",
+          "box": [
+            59.928,
+            35.732,
+            67.727,
+            51.365
+          ]
+        },
+        {
+          "id": "family-face-5",
+          "kind": "face",
+          "box": [
+            35.249,
+            50.868,
+            43.971,
+            66.129
+          ]
+        },
+        {
+          "id": "family-face-6",
+          "kind": "face",
+          "box": [
+            55.977,
+            49.876,
+            63.776,
+            66.129
+          ]
+        },
+        {
+          "id": "table-paws-food",
+          "kind": "story",
+          "box": [
+            31.452,
+            49.504,
+            65.623,
+            76.923
+          ]
+        }
+      ]
+    },
+    "S05": {
+      "ready": true,
+      "coordinateBasis": "native-percent",
+      "nativeCenterPreserved": true,
+      "artRevision": 1,
+      "deliverySHA256": "b862f1e0b27b7ffe40d57c03ec6b86b15f1d5df6bc74d95645b3b15859687397",
+      "fullWideGuards": [
+        {
+          "id": "family-face-1",
+          "kind": "face",
+          "box": [
+            30.99,
+            36.973,
+            37.66,
+            50.496
+          ]
+        },
+        {
+          "id": "family-face-2",
+          "kind": "face",
+          "box": [
+            38.276,
+            25.434,
+            47.101,
+            45.285
+          ]
+        },
+        {
+          "id": "family-face-3",
+          "kind": "face",
+          "box": [
+            49.051,
+            26.055,
+            57.106,
+            46.278
+          ]
+        },
+        {
+          "id": "family-face-4",
+          "kind": "face",
+          "box": [
+            59.928,
+            35.732,
+            67.727,
+            51.365
+          ]
+        },
+        {
+          "id": "family-face-5",
+          "kind": "face",
+          "box": [
+            35.249,
+            50.868,
+            43.971,
+            66.129
+          ]
+        },
+        {
+          "id": "family-face-6",
+          "kind": "face",
+          "box": [
+            55.977,
+            49.876,
+            63.776,
+            66.129
+          ]
+        },
+        {
+          "id": "table-paws-food",
+          "kind": "story",
+          "box": [
+            31.452,
+            49.504,
+            65.623,
+            76.923
+          ]
+        }
+      ]
+    },
+    "S06": {
+      "ready": true,
+      "coordinateBasis": "native-percent",
+      "nativeCenterPreserved": true,
+      "artRevision": 2,
+      "deliverySHA256": "2df68add0fe73a8560ca9c52439e03e804101b4a4fb0f40500136ba3734c2c0f",
+      "fullWideGuards": [
+        {
+          "id": "posture-art-1",
+          "kind": "story",
+          "box": [
+            12.16,
+            33.623,
+            26.167,
+            67.742
+          ]
+        },
+        {
+          "id": "posture-art-2",
+          "kind": "story",
+          "box": [
+            27.604,
+            33.623,
+            41.508,
+            67.742
+          ]
+        },
+        {
+          "id": "posture-art-3",
+          "kind": "story",
+          "box": [
+            42.842,
+            33.623,
+            56.85,
+            67.742
+          ]
+        },
+        {
+          "id": "posture-art-4",
+          "kind": "story",
+          "box": [
+            58.389,
+            33.623,
+            72.293,
+            67.742
+          ]
+        },
+        {
+          "id": "posture-art-5",
+          "kind": "story",
+          "box": [
+            73.833,
+            33.623,
+            87.429,
+            67.742
+          ]
+        }
+      ]
+    },
+    "S07": {
+      "ready": true,
+      "coordinateBasis": "native-percent",
+      "nativeCenterPreserved": true,
+      "artRevision": 2,
+      "deliverySHA256": "7bd49d6b25063a790f13b7665f51b007f7481785fc983a72e988f84abd58d77b",
+      "fullWideGuards": [
+        {
+          "id": "inhaling-kitten",
+          "kind": "story",
+          "box": [
+            24.423,
+            32.754,
+            42.791,
+            81.141
+          ]
+        },
+        {
+          "id": "exhaling-kitten",
+          "kind": "story",
+          "box": [
+            59.979,
+            32.878,
+            78.348,
+            80.769
+          ]
+        }
+      ]
+    },
+    "S08": {
+      "ready": true,
+      "coordinateBasis": "native-percent",
+      "nativeCenterPreserved": true,
+      "artRevision": 2,
+      "deliverySHA256": "3f6987a1bf0a39dd2af478882fd26fdc21580771801865a178f7ef501e9f9ac1",
+      "fullWideGuards": [
+        {
+          "id": "main-kitten",
+          "kind": "story",
+          "box": [
+            42.022,
+            46.65,
+            56.696,
+            83.871
+          ]
+        },
+        {
+          "id": "mirror-reflection-tl",
+          "kind": "face",
+          "box": [
+            64.597,
+            50.744,
+            67.778,
+            60.05
+          ]
+        },
+        {
+          "id": "mirror-reflection-tr",
+          "kind": "face",
+          "box": [
+            71.832,
+            45.285,
+            75.731,
+            54.467
+          ]
+        },
+        {
+          "id": "mirror-reflection-bl",
+          "kind": "face",
+          "box": [
+            64.956,
+            61.042,
+            68.805,
+            69.727
+          ]
+        },
+        {
+          "id": "mirror-reflection-br",
+          "kind": "face",
+          "box": [
+            72.14,
+            59.801,
+            76.09,
+            69.603
+          ]
+        }
+      ]
+    },
+    "S09": {
+      "ready": true,
+      "coordinateBasis": "native-percent",
+      "nativeCenterPreserved": true,
+      "artRevision": 1,
+      "deliverySHA256": "96982d50d7445252d2f74d7bc7f4ef0a64c9b3f9342379f2da6a9a36edf5227f",
+      "fullWideGuards": [
+        {
+          "id": "real-kitten",
+          "kind": "story",
+          "box": [
+            25.244,
+            25.682,
+            47.255,
+            89.082
+          ]
+        },
+        {
+          "id": "real-eyes",
+          "kind": "face",
+          "box": [
+            35.659,
+            43.052,
+            44.792,
+            55.707
+          ]
+        },
+        {
+          "id": "real-paws",
+          "kind": "paws",
+          "box": [
+            33.864,
+            78.412,
+            47.05,
+            88.71
+          ]
+        },
+        {
+          "id": "idealized-white-reflection",
+          "kind": "story",
+          "box": [
+            57.26,
+            34.119,
+            71.473,
+            82.382
+          ]
+        }
+      ]
+    },
+    "S10": {
+      "ready": true,
+      "coordinateBasis": "native-percent",
+      "nativeCenterPreserved": true,
+      "artRevision": 2,
+      "deliverySHA256": "674efff59a726010def349ba3e2a2b46cc8e7a487042026a4b0cb36918fd14a7",
+      "fullWideGuards": [
+        {
+          "id": "real-kitten",
+          "kind": "story",
+          "box": [
+            25.244,
+            25.682,
+            47.255,
+            89.082
+          ]
+        },
+        {
+          "id": "real-eyes",
+          "kind": "face",
+          "box": [
+            35.659,
+            43.052,
+            44.792,
+            55.707
+          ]
+        },
+        {
+          "id": "real-paws",
+          "kind": "paws",
+          "box": [
+            33.864,
+            78.412,
+            47.05,
+            88.71
+          ]
+        },
+        {
+          "id": "bone-kitten-head",
+          "kind": "face",
+          "box": [
+            61.006,
+            37.221,
+            67.727,
+            51.365
+          ]
+        },
+        {
+          "id": "bone-kitten-body",
+          "kind": "story",
+          "box": [
+            61.519,
+            51.365,
+            67.419,
+            76.179
+          ]
+        },
+        {
+          "id": "bone-kitten-tail",
+          "kind": "story",
+          "box": [
+            67.419,
+            68.362,
+            69.574,
+            76.055
+          ]
+        }
+      ]
+    },
+    "S11": {
+      "ready": true,
+      "coordinateBasis": "native-percent",
+      "nativeCenterPreserved": true,
+      "artRevision": 2,
+      "deliverySHA256": "478b309072d72b7e19d9bc0869b6087598146dca0f29fa04296ffd28c4ab3660",
+      "fullWideGuards": [
+        {
+          "id": "apple-stage-art-1",
+          "kind": "story",
+          "box": [
+            13.538,
+            30.521,
+            35.846,
+            51.737
+          ]
+        },
+        {
+          "id": "apple-stage-art-2",
+          "kind": "story",
+          "box": [
+            38.974,
+            30.521,
+            61.385,
+            51.737
+          ]
+        },
+        {
+          "id": "apple-stage-art-3",
+          "kind": "story",
+          "box": [
+            64.359,
+            30.521,
+            86.205,
+            51.737
+          ]
+        },
+        {
+          "id": "apple-stage-art-4",
+          "kind": "story",
+          "box": [
+            13.538,
+            70.099,
+            35.846,
+            90.943
+          ]
+        },
+        {
+          "id": "apple-stage-art-5",
+          "kind": "story",
+          "box": [
+            38.974,
+            70.099,
+            61.385,
+            90.943
+          ]
+        },
+        {
+          "id": "apple-stage-art-6",
+          "kind": "story",
+          "box": [
+            64.359,
+            70.099,
+            86.205,
+            90.943
+          ]
+        }
+      ]
+    },
+    "S12": {
+      "ready": true,
+      "coordinateBasis": "native-percent",
+      "nativeCenterPreserved": true,
+      "artRevision": 4,
+      "deliverySHA256": "d25f1028f64779987a4101554fabc43be4234527b060da5b401de21427573649",
+      "fullWideGuards": [
+        {
+          "id": "left-cat",
+          "kind": "story",
+          "box": [
+            14.623,
+            46.03,
+            28.322,
+            92.06
+          ]
+        },
+        {
+          "id": "pleasure-bubble",
+          "kind": "story",
+          "box": [
+            19.908,
+            35.484,
+            36.685,
+            76.551
+          ]
+        },
+        {
+          "id": "middle-cat",
+          "kind": "story",
+          "box": [
+            40.328,
+            50.868,
+            54.592,
+            92.68
+          ]
+        },
+        {
+          "id": "middle-cloud",
+          "kind": "prop",
+          "box": [
+            43.509,
+            34.119,
+            57.671,
+            49.504
+          ]
+        },
+        {
+          "id": "right-cat",
+          "kind": "story",
+          "box": [
+            70.036,
+            57.072,
+            84.659,
+            91.687
+          ]
+        },
+        {
+          "id": "right-cloud",
+          "kind": "prop",
+          "box": [
+            67.83,
+            40.199,
+            84.607,
+            54.715
+          ]
+        }
+      ]
+    },
+    "S15": {
+      "ready": true,
+      "coordinateBasis": "native-percent",
+      "nativeCenterPreserved": true,
+      "artRevision": 6,
+      "fullWideGuards": {
+        "teacherFace": [
+          24.2,
+          34.3,
+          13.3,
+          25.2
+        ],
+        "stampPressingPaw": [
+          34.3,
+          55.2,
+          3.2,
+          5.8
+        ],
+        "inkJarBody": [
+          19.4,
+          58.2,
+          6.3,
+          14.2
+        ],
+        "stampBody": [
+          31.8,
+          59.7,
+          7.5,
+          13.3
+        ],
+        "illCat": [
+          42,
+          33.8,
+          9.7,
+          12.3
+        ],
+        "cryingCat": [
+          42.2,
+          54.5,
+          9.3,
+          12.3
+        ],
+        "sensePleasureCat": [
+          54.4,
+          33.3,
+          9.2,
+          12.3
+        ],
+        "meditationCat": [
+          54.5,
+          54.8,
+          8.7,
+          12.2
+        ],
+        "clutchingDollCat": [
+          66.9,
+          33.4,
+          8.2,
+          12.5
+        ],
+        "releasedCat": [
+          66.6,
+          54.6,
+          9.3,
+          12.5
+        ]
+      }
+    },
+    "S16": {
+      "ready": true,
+      "coordinateBasis": "native-percent",
+      "nativeCenterPreserved": true,
+      "artRevision": 2,
+      "fullWideGuards": {
+        "mainCatFace": [
+          38.5,
+          9.5,
+          20,
+          49
+        ],
+        "leftMirror": [
+          15.7,
+          13.3,
+          23.6,
+          68.2
+        ],
+        "rightMirror": [
+          57.9,
+          13.3,
+          24,
+          68.2
+        ],
+        "leftReflectionCalmHeartCat": [
+          23.6,
+          35,
+          8.3,
+          26.8
+        ],
+        "purpleBodilyPainFace": [
+          19.4,
+          34,
+          3.8,
+          9.6
+        ],
+        "blueWorryFace": [
+          19.2,
+          49,
+          3.8,
+          9.5
+        ],
+        "yellowHappyFace": [
+          32.2,
+          34.4,
+          3.3,
+          9
+        ],
+        "pinkJoyFace": [
+          32.6,
+          47.5,
+          3.8,
+          10
+        ]
+      }
+    },
+    "S17": {
+      "ready": true,
+      "coordinateBasis": "native-percent",
+      "nativeCenterPreserved": true,
+      "artRevision": 5,
+      "fullWideGuards": {
+        "kitten": [
+          38,
+          29.7,
+          14.8,
+          44.8
+        ],
+        "binocularGrip": [
+          47,
+          42.7,
+          5.8,
+          8.8
+        ],
+        "sun": [
+          18.3,
+          21.9,
+          4.4,
+          10.9
+        ],
+        "rainbow": [
+          51.7,
+          39.4,
+          9.1,
+          10.6
+        ],
+        "lightning": [
+          84.8,
+          18,
+          8.3,
+          25
+        ],
+        "notebookPaper": [
+          59.8,
+          53.3,
+          6.3,
+          11
+        ],
+        "trayBody": [
+          25,
+          62.5,
+          9,
+          13.5
+        ]
+      }
+    },
+    "S19": {
+      "ready": true,
+      "coordinateBasis": "native-percent",
+      "nativeCenterPreserved": true,
+      "artRevision": 3,
+      "fullWideGuards": {
+        "mainKittenAndStaff": [
+          40,
+          30,
+          17.8,
+          43.2
+        ],
+        "pinkDesire": [
+          14.9,
+          29.5,
+          16.2,
+          34.1
+        ],
+        "orangeAnger": [
+          28.5,
+          10.8,
+          14.4,
+          33.5
+        ],
+        "sleepySloth": [
+          45.1,
+          2.5,
+          8.9,
+          18.2
+        ],
+        "purpleButterfly": [
+          57.5,
+          15.2,
+          13.5,
+          28.9
+        ],
+        "blueDoubt": [
+          68.8,
+          30,
+          15.3,
+          32
+        ]
+      }
+    },
+    "S20": {
+      "ready": true,
+      "coordinateBasis": "native-percent",
+      "nativeCenterPreserved": true,
+      "artRevision": 2,
+      "fullWideGuards": {
+        "kittenAndStaff": [
+          39.7,
+          30.4,
+          16.6,
+          43.6
+        ],
+        "crystal": [
+          53,
+          30.4,
+          2.8,
+          7
+        ],
+        "pinkDesire": [
+          15.5,
+          22,
+          13.2,
+          25.8
+        ],
+        "orangeAnger": [
+          17.7,
+          48,
+          13.1,
+          29.7
+        ],
+        "sleepySloth": [
+          74.1,
+          16,
+          9.2,
+          20.5
+        ],
+        "purpleButterfly": [
+          66,
+          34.2,
+          11.4,
+          24.5
+        ],
+        "blueDoubt": [
+          71.3,
+          52,
+          14.2,
+          25.8
+        ]
+      }
+    },
+    "S21": {
+      "ready": true,
+      "coordinateBasis": "native-percent",
+      "nativeCenterPreserved": true,
+      "artRevision": 1,
+      "fullWideGuards": {
+        "leftCat": [
+          15.4,
+          40.5,
+          9.5,
+          32
+        ],
+        "leftMonkey": [
+          27.4,
+          35,
+          14,
+          26
+        ],
+        "rightCat": [
+          55.8,
+          43,
+          7.4,
+          30
+        ],
+        "rightMonkey": [
+          67.2,
+          33.7,
+          14.9,
+          29
+        ],
+        "lotus": [
+          64,
+          55.8,
+          22,
+          18.3
+        ]
+      }
+    },
+    "S22": {
+      "ready": true,
+      "coordinateBasis": "native-percent",
+      "nativeCenterPreserved": true,
+      "artRevision": 1,
+      "fullWideGuards": {
+        "headInteriorStarfield": [
+          45.3,
+          30.8,
+          19.8,
+          42.8
+        ],
+        "faceMask": [
+          31.1,
+          36,
+          22.9,
+          42.2
+        ],
+        "holdingPaw": [
+          43,
+          64,
+          7.4,
+          14.7
+        ]
+      }
+    },
+    "S23": {
+      "ready": true,
+      "coordinateBasis": "native-percent",
+      "nativeCenterPreserved": true,
+      "artRevision": 3,
+      "fullWideGuards": {
+        "kittenFarmer": [
+          55.8,
+          23.4,
+          16.8,
+          40.6
+        ],
+        "staff": [
+          67.5,
+          30.4,
+          2.8,
+          34
+        ],
+        "chargingBuffalo": [
+          24.4,
+          27.6,
+          22.8,
+          33.8
+        ],
+        "wheatThoughtCloud": [
+          43,
+          12.3,
+          9.2,
+          17.3
+        ]
+      }
+    },
+    "S24": {
+      "ready": true,
+      "coordinateBasis": "native-percent",
+      "nativeCenterPreserved": true,
+      "artRevision": 5,
+      "fullWideGuards": {
+        "recliningKitten": [
+          17.5,
+          30.8,
+          22.1,
+          44
+        ],
+        "separateStaff": [
+          13.7,
+          41,
+          6.6,
+          35.3
+        ],
+        "restingBuffalo": [
+          49.8,
+          49.8,
+          22,
+          22.5
+        ]
+      }
+    }
+  },
+  "inscriptions": [
+    {
+      "id": "S13-inscription-1",
+      "scene": "S13",
+      "labelKey": "樂受生起",
+      "left": 23.29738,
+      "top": 19.6,
+      "width": 32.68885,
+      "size": 3.0,
+      "sizes": {
+        "zh-Hant": 3.0,
+        "zh-Hans": 3.0,
+        "en": 2.2,
+        "ja": 2.2
+      },
+      "kind": "paper",
+      "anchor": "Physical original-story paper or brake plaque; only the actual blank inner surface is used",
+      "fullWidePaperBox": [
+        18,
+        16.4,
+        24.3,
+        6.4
+      ],
+      "safeBox": {
+        "left": 6.95296,
+        "right": 39.64181,
+        "top": 16.4,
+        "bottom": 22.799999999999997
+      },
+      "languages": {}
+    },
+    {
+      "id": "S13-inscription-2",
+      "scene": "S13",
+      "labelKey": "便知樂受生起",
+      "left": 70.44734,
+      "top": 19.6,
+      "width": 27.44249,
+      "size": 3.0,
+      "sizes": {
+        "zh-Hant": 3.0,
+        "zh-Hans": 3.0,
+        "en": 1.7,
+        "ja": 2.2
+      },
+      "kind": "paper",
+      "anchor": "Physical original-story paper or brake plaque; only the actual blank inner surface is used",
+      "fullWidePaperBox": [
+        55,
+        16.4,
+        20.4,
+        6.4
+      ],
+      "safeBox": {
+        "left": 56.7261,
+        "right": 84.16859,
+        "top": 16.4,
+        "bottom": 22.799999999999997
+      },
+      "languages": {}
+    },
+    {
+      "id": "S13-inscription-3",
+      "scene": "S13",
+      "labelKey": "時間暫停",
+      "left": 90.76017,
+      "top": 36.0,
+      "width": 11.0308,
+      "size": 2.3,
+      "sizes": {
+        "zh-Hant": 2.3,
+        "zh-Hans": 2.3,
+        "en": 1.65,
+        "ja": 2.1
+      },
+      "kind": "paper",
+      "anchor": "Physical original-story paper or brake plaque; only the actual blank inner surface is used",
+      "fullWidePaperBox": [
+        76.2,
+        31.5,
+        8.2,
+        9
+      ],
+      "safeBox": {
+        "left": 85.24476,
+        "right": 96.27557,
+        "top": 31.5,
+        "bottom": 40.5
+      },
+      "languages": {}
+    },
+    {
+      "id": "S13-inscription-4",
+      "scene": "S13",
+      "labelKey": "便知",
+      "left": 80.94006,
+      "top": 68.35,
+      "width": 16.68073,
+      "size": 3.3,
+      "sizes": {
+        "zh-Hant": 3.3,
+        "zh-Hans": 3.3,
+        "en": 2.7,
+        "ja": 2.8
+      },
+      "kind": "paper",
+      "anchor": "Physical original-story paper or brake plaque; only the actual blank inner surface is used",
+      "fullWidePaperBox": [
+        66.8,
+        65,
+        12.4,
+        6.7
+      ],
+      "safeBox": {
+        "left": 72.5997,
+        "right": 89.28042,
+        "top": 65,
+        "bottom": 71.7
+      },
+      "languages": {
+        "ja": {
+          "top": 68.72999999999999,
+          "rubyOffset": ".1em"
+        }
+      }
+    },
+    {
+      "id": "S14-inscription-1",
+      "scene": "S14",
+      "labelKey": "苦受生起",
+      "left": 22.98137,
+      "top": 19.6,
+      "width": 33.0757,
+      "size": 3.0,
+      "sizes": {
+        "zh-Hant": 3.0,
+        "zh-Hans": 3.0,
+        "en": 2.2,
+        "ja": 2.2
+      },
+      "kind": "paper",
+      "anchor": "Physical original-story paper or brake plaque; only the actual blank inner surface is used",
+      "fullWidePaperBox": [
+        18,
+        16.4,
+        24.3,
+        6.4
+      ],
+      "safeBox": {
+        "left": 6.44352,
+        "right": 39.51922,
+        "top": 16.4,
+        "bottom": 22.799999999999997
+      },
+      "languages": {}
+    },
+    {
+      "id": "S14-inscription-2",
+      "scene": "S14",
+      "labelKey": "便知苦受生起",
+      "left": 70.68933,
+      "top": 19.6,
+      "width": 27.76725,
+      "size": 3.0,
+      "sizes": {
+        "zh-Hant": 3.0,
+        "zh-Hans": 3.0,
+        "en": 1.7,
+        "ja": 2.2
+      },
+      "kind": "paper",
+      "anchor": "Physical original-story paper or brake plaque; only the actual blank inner surface is used",
+      "fullWidePaperBox": [
+        55,
+        16.4,
+        20.4,
+        6.4
+      ],
+      "safeBox": {
+        "left": 56.8057,
+        "right": 84.57295,
+        "top": 16.4,
+        "bottom": 22.799999999999997
+      },
+      "languages": {}
+    },
+    {
+      "id": "S14-inscription-3",
+      "scene": "S14",
+      "labelKey": "時間暫停",
+      "left": 91.24254,
+      "top": 36.0,
+      "width": 11.16135,
+      "size": 2.3,
+      "sizes": {
+        "zh-Hant": 2.3,
+        "zh-Hans": 2.3,
+        "en": 1.65,
+        "ja": 2.1
+      },
+      "kind": "paper",
+      "anchor": "Physical original-story paper or brake plaque; only the actual blank inner surface is used",
+      "fullWidePaperBox": [
+        76.2,
+        31.5,
+        8.2,
+        9
+      ],
+      "safeBox": {
+        "left": 85.66187,
+        "right": 96.82321,
+        "top": 31.5,
+        "bottom": 40.5
+      },
+      "languages": {}
+    },
+    {
+      "id": "S14-inscription-4",
+      "scene": "S14",
+      "labelKey": "便知",
+      "left": 81.78262,
+      "top": 70.7,
+      "width": 17.01425,
+      "size": 3.3,
+      "sizes": {
+        "zh-Hant": 3.3,
+        "zh-Hans": 3.3,
+        "en": 2.7,
+        "ja": 2.8
+      },
+      "kind": "paper",
+      "anchor": "Physical original-story paper or brake plaque; only the actual blank inner surface is used",
+      "fullWidePaperBox": [
+        67.1,
+        67.3,
+        12.5,
+        6.8
+      ],
+      "safeBox": {
+        "left": 73.27549,
+        "right": 90.28974,
+        "top": 67.3,
+        "bottom": 74.1
+      },
+      "languages": {
+        "ja": {
+          "top": 71.08,
+          "rubyOffset": ".1em"
+        }
+      }
+    },
+    {
+      "id": "S18-inscription-1",
+      "scene": "S18",
+      "labelKey": "怒氣升起",
+      "left": 23.79806,
+      "top": 22.2,
+      "width": 23.81995,
+      "size": 2.2,
+      "sizes": {
+        "zh-Hant": 2.2,
+        "zh-Hans": 2.2,
+        "en": 1.8,
+        "ja": 1.8
+      },
+      "kind": "paper",
+      "anchor": "Physical original-story paper or brake plaque; only the actual blank inner surface is used",
+      "fullWidePaperBox": [
+        22,
+        19.9,
+        17.5,
+        9.9
+      ],
+      "safeBox": {
+        "left": 11.88808,
+        "right": 35.70803,
+        "top": 19.9,
+        "bottom": 29.8
+      },
+      "languages": {
+        "en": {
+          "top": 21.7
+        },
+        "ja": {
+          "top": 23.05,
+          "rubyOffset": ".1em"
+        }
+      }
+    },
+    {
+      "id": "S18-inscription-2",
+      "scene": "S18",
+      "labelKey": "抓住刺藤，心生煩惱",
+      "left": 23.79806,
+      "top": 27.15,
+      "width": 23.81995,
+      "size": 1.9,
+      "sizes": {
+        "zh-Hant": 1.9,
+        "zh-Hans": 1.9,
+        "en": 1.5,
+        "ja": 1.3
+      },
+      "kind": "paper",
+      "anchor": "Physical original-story paper or brake plaque; only the actual blank inner surface is used",
+      "fullWidePaperBox": [
+        22,
+        19.9,
+        17.5,
+        9.9
+      ],
+      "safeBox": {
+        "left": 11.88808,
+        "right": 35.70803,
+        "top": 19.9,
+        "bottom": 29.8
+      },
+      "languages": {
+        "ja": {
+          "top": 27.85
+        }
+      }
+    },
+    {
+      "id": "S18-inscription-3",
+      "scene": "S18",
+      "labelKey": "喜悅生起",
+      "left": 77.01863,
+      "top": 22.2,
+      "width": 24.09218,
+      "size": 2.2,
+      "sizes": {
+        "zh-Hant": 2.2,
+        "zh-Hans": 2.2,
+        "en": 1.8,
+        "ja": 1.8
+      },
+      "kind": "paper",
+      "anchor": "Physical original-story paper or brake plaque; only the actual blank inner surface is used",
+      "fullWidePaperBox": [
+        61,
+        19.9,
+        17.7,
+        9.9
+      ],
+      "safeBox": {
+        "left": 64.97254,
+        "right": 89.06472,
+        "top": 19.9,
+        "bottom": 29.8
+      },
+      "languages": {
+        "en": {
+          "top": 21.7
+        },
+        "ja": {
+          "top": 23.05,
+          "rubyOffset": ".1em"
+        }
+      }
+    },
+    {
+      "id": "S18-inscription-4",
+      "scene": "S18",
+      "labelKey": "抓到水果，心生歡喜",
+      "left": 77.01863,
+      "top": 27.15,
+      "width": 24.09218,
+      "size": 1.9,
+      "sizes": {
+        "zh-Hant": 1.9,
+        "zh-Hans": 1.9,
+        "en": 1.5,
+        "ja": 1.3
+      },
+      "kind": "paper",
+      "anchor": "Physical original-story paper or brake plaque; only the actual blank inner surface is used",
+      "fullWidePaperBox": [
+        61,
+        19.9,
+        17.7,
+        9.9
+      ],
+      "safeBox": {
+        "left": 64.97254,
+        "right": 89.06472,
+        "top": 19.9,
+        "bottom": 29.8
+      },
+      "languages": {
+        "ja": {
+          "top": 27.85
+        }
+      }
+    },
+    {
+      "id": "S01-paper-title",
+      "scene": "S01",
+      "labelKey": "A Wandering Mind Is an Unhappy Mind",
+      "left": 38.44188,
+      "top": 20.782,
+      "width": 43.29922,
+      "size": 3.0,
+      "sizes": {
+        "zh-Hant": 3.0,
+        "zh-Hans": 3.0,
+        "en": 3.0,
+        "ja": 2.2
+      },
+      "kind": "paper",
+      "anchor": "actual blank paper/sign/bubble/mirror area",
+      "fullWidePaperBox": [
+        25.603,
+        15.261,
+        31.811,
+        11.042000000000002
+      ],
+      "safeBox": {
+        "left": 16.79227,
+        "right": 60.09149,
+        "top": 15.261,
+        "bottom": 26.303
+      },
+      "languages": {
+        "zh-Hant": {
+          "top": 20.282
+        },
+        "zh-Hans": {
+          "top": 20.282
+        },
+        "en": {
+          "top": 20.282
+        }
+      },
+      "text": {
+        "zh-Hant": {
+          "text": "A Wandering Mind Is an Unhappy Mind",
+          "html": "<span style=\"display:block;line-height:.95\">A Wandering Mind Is an Unhappy Mind</span>"
+        },
+        "zh-Hans": {
+          "text": "A Wandering Mind Is an Unhappy Mind",
+          "html": "<span style=\"display:block;line-height:.95\">A Wandering Mind Is an Unhappy Mind</span>"
+        },
+        "en": {
+          "text": "A Wandering Mind Is an Unhappy Mind",
+          "html": "<span style=\"display:block;line-height:.95\">A Wandering Mind Is an Unhappy Mind</span>"
+        }
+      }
+    },
+    {
+      "id": "S01-paper-authors",
+      "scene": "S01",
+      "labelKey": "Matthew A. Killingsworth* and Daniel T. Gilbert",
+      "left": 38.79101,
+      "top": 32.072,
+      "width": 43.99749,
+      "size": 1.5,
+      "sizes": {
+        "zh-Hant": 1.5,
+        "zh-Hans": 1.5,
+        "en": 1.5,
+        "ja": 1.5
+      },
+      "kind": "paper",
+      "anchor": "actual blank paper/sign/bubble/mirror area",
+      "fullWidePaperBox": [
+        25.603,
+        29.156,
+        32.324,
+        5.832000000000001
+      ],
+      "safeBox": {
+        "left": 16.79227,
+        "right": 60.78976,
+        "top": 29.156,
+        "bottom": 34.988
+      },
+      "languages": {}
+    },
+    {
+      "id": "S01-sticky-note",
+      "scene": "S01",
+      "labelKey": "專注當下\n才會快樂",
+      "left": 12.49719,
+      "top": 62.841,
+      "width": 12.77974,
+      "size": 2.2,
+      "sizes": {
+        "zh-Hant": 2.2,
+        "zh-Hans": 2.2,
+        "en": 1.35,
+        "ja": 1.6
+      },
+      "kind": "paper",
+      "anchor": "actual blank paper/sign/bubble/mirror area",
+      "fullWidePaperBox": [
+        17.753,
+        55.211,
+        9.389,
+        15.260000000000005
+      ],
+      "safeBox": {
+        "left": 6.10732,
+        "right": 18.88706,
+        "top": 55.211,
+        "bottom": 70.471
+      },
+      "rot": -10,
+      "languages": {}
+    },
+    {
+      "id": "S02-fast-forward",
+      "scene": "S02",
+      "labelKey": "快轉",
+      "left": 85.98942,
+      "top": 89.268,
+      "width": 15.98752,
+      "size": 3.0,
+      "sizes": {
+        "zh-Hant": 3.0,
+        "zh-Hans": 3.0,
+        "en": 2.0,
+        "ja": 2.4
+      },
+      "kind": "paper",
+      "anchor": "actual blank paper/sign/bubble/mirror area",
+      "fullWidePaperBox": [
+        70.395,
+        85.36,
+        11.647000000000006,
+        7.8160000000000025
+      ],
+      "safeBox": {
+        "left": 77.99566,
+        "right": 93.98318,
+        "top": 85.36,
+        "bottom": 93.176
+      },
+      "languages": {
+        "en": {
+          "left": 85.18942
+        }
+      }
+    },
+    {
+      "id": "S03-left-station-board",
+      "scene": "S03",
+      "labelKey": "離別",
+      "left": 10.92576,
+      "top": 36.725,
+      "width": 11.0334,
+      "size": 2.7,
+      "sizes": {
+        "zh-Hant": 2.7,
+        "zh-Hans": 2.7,
+        "en": 1.6,
+        "ja": 2.2
+      },
+      "kind": "paper",
+      "anchor": "actual blank paper/sign/bubble/mirror area",
+      "fullWidePaperBox": [
+        17.24,
+        33.127,
+        8.106000000000002,
+        7.195999999999998
+      ],
+      "safeBox": {
+        "left": 5.40906,
+        "right": 16.44246,
+        "top": 33.127,
+        "bottom": 40.323
+      },
+      "languages": {
+        "zh-Hant": {
+          "portrait": {
+            "top": 37.725
+          }
+        },
+        "zh-Hans": {
+          "portrait": {
+            "top": 37.725
+          }
+        },
+        "ja": {
+          "portrait": {
+            "top": 37.725
+          }
+        }
+      }
+    },
+    {
+      "id": "S03-right-station-board",
+      "scene": "S03",
+      "labelKey": "離別",
+      "left": 91.23914,
+      "top": 36.2285,
+      "width": 8.38054,
+      "size": 2.7,
+      "sizes": {
+        "zh-Hant": 2.7,
+        "zh-Hans": 2.7,
+        "en": 1.6,
+        "ja": 2.2
+      },
+      "kind": "paper",
+      "anchor": "actual blank paper/sign/bubble/mirror area",
+      "fullWidePaperBox": [
+        77.219,
+        32.258,
+        6.157000000000011,
+        7.940999999999995
+      ],
+      "safeBox": {
+        "left": 87.04887,
+        "right": 95.42941,
+        "top": 32.258,
+        "bottom": 40.199
+      },
+      "languages": {}
+    },
+    {
+      "id": "S03-rewind",
+      "scene": "S03",
+      "labelKey": "倒退",
+      "left": 12.95113,
+      "top": 82.9405,
+      "width": 16.20301,
+      "size": 3.0,
+      "sizes": {
+        "zh-Hant": 3.0,
+        "zh-Hans": 3.0,
+        "en": 2.0,
+        "ja": 2.4
+      },
+      "kind": "paper",
+      "anchor": "actual blank paper/sign/bubble/mirror area",
+      "fullWidePaperBox": [
+        16.829,
+        79.156,
+        11.904,
+        7.568999999999988
+      ],
+      "safeBox": {
+        "left": 4.84963,
+        "right": 21.05264,
+        "top": 79.156,
+        "bottom": 86.725
+      },
+      "languages": {
+        "zh-Hant": {
+          "left": 15.551129999999999,
+          "shortLandscape": {
+            "left": 16.55113
+          }
+        },
+        "zh-Hans": {
+          "left": 15.551129999999999,
+          "shortLandscape": {
+            "left": 16.55113
+          }
+        },
+        "en": {
+          "top": 81.9405
+        },
+        "ja": {
+          "top": 81.5905
+        }
+      }
+    },
+    {
+      "id": "S06-posture-heading-1",
+      "scene": "S06",
+      "labelKey": "專心走路",
+      "left": 8.37471,
+      "top": 24.1315,
+      "width": 18.90764,
+      "size": 2.0,
+      "sizes": {
+        "zh-Hant": 2.0,
+        "zh-Hans": 2.0,
+        "en": 1.6,
+        "ja": 1.6
+      },
+      "kind": "paper",
+      "anchor": "actual blank paper/sign/bubble/mirror area",
+      "fullWidePaperBox": [
+        12.16,
+        19.603,
+        14.007000000000001,
+        9.056999999999999
+      ],
+      "safeBox": {
+        "left": -1.07911,
+        "right": 17.82853,
+        "top": 19.603,
+        "bottom": 28.66
+      },
+      "languages": {}
+    },
+    {
+      "id": "S06-posture-word-1",
+      "scene": "S06",
+      "labelKey": "行",
+      "left": 8.37538,
+      "top": 72.022,
+      "width": 12.81297,
+      "size": 3.4,
+      "sizes": {
+        "zh-Hant": 3.4,
+        "zh-Hans": 3.4,
+        "en": 2.0,
+        "ja": 2.4
+      },
+      "kind": "paper",
+      "anchor": "actual blank paper/sign/bubble/mirror area",
+      "fullWidePaperBox": [
+        14.418,
+        68.486,
+        9.492,
+        7.072000000000003
+      ],
+      "safeBox": {
+        "left": 1.9689,
+        "right": 14.78187,
+        "top": 68.486,
+        "bottom": 75.558
+      },
+      "languages": {}
+    },
+    {
+      "id": "S06-posture-heading-2",
+      "scene": "S06",
+      "labelKey": "靜靜站立",
+      "left": 29.1526,
+      "top": 24.1315,
+      "width": 18.7686,
+      "size": 2.0,
+      "sizes": {
+        "zh-Hant": 2.0,
+        "zh-Hans": 2.0,
+        "en": 1.6,
+        "ja": 1.6
+      },
+      "kind": "paper",
+      "anchor": "actual blank paper/sign/bubble/mirror area",
+      "fullWidePaperBox": [
+        27.604,
+        19.603,
+        13.904000000000003,
+        9.056999999999999
+      ],
+      "safeBox": {
+        "left": 19.76829,
+        "right": 38.5369,
+        "top": 19.603,
+        "bottom": 28.66
+      },
+      "languages": {}
+    },
+    {
+      "id": "S06-posture-word-2",
+      "scene": "S06",
+      "labelKey": "住",
+      "left": 29.1526,
+      "top": 72.022,
+      "width": 12.67529,
+      "size": 3.4,
+      "sizes": {
+        "zh-Hant": 3.4,
+        "zh-Hans": 3.4,
+        "en": 2.0,
+        "ja": 2.4
+      },
+      "kind": "paper",
+      "anchor": "actual blank paper/sign/bubble/mirror area",
+      "fullWidePaperBox": [
+        29.861,
+        68.486,
+        9.389999999999997,
+        7.072000000000003
+      ],
+      "safeBox": {
+        "left": 22.81495,
+        "right": 35.49024,
+        "top": 68.486,
+        "bottom": 75.558
+      },
+      "languages": {}
+    },
+    {
+      "id": "S06-posture-heading-3",
+      "scene": "S06",
+      "labelKey": "端正坐著",
+      "left": 49.79212,
+      "top": 24.1315,
+      "width": 18.90899,
+      "size": 2.0,
+      "sizes": {
+        "zh-Hant": 2.0,
+        "zh-Hans": 2.0,
+        "en": 1.6,
+        "ja": 1.6
+      },
+      "kind": "paper",
+      "anchor": "actual blank paper/sign/bubble/mirror area",
+      "fullWidePaperBox": [
+        42.842,
+        19.603,
+        14.008000000000003,
+        9.056999999999999
+      ],
+      "safeBox": {
+        "left": 40.33762,
+        "right": 59.24661,
+        "top": 19.603,
+        "bottom": 28.66
+      },
+      "languages": {}
+    },
+    {
+      "id": "S06-posture-word-3",
+      "scene": "S06",
+      "labelKey": "坐",
+      "left": 49.79212,
+      "top": 72.022,
+      "width": 12.81297,
+      "size": 3.4,
+      "sizes": {
+        "zh-Hant": 3.4,
+        "zh-Hans": 3.4,
+        "en": 2.0,
+        "ja": 2.4
+      },
+      "kind": "paper",
+      "anchor": "actual blank paper/sign/bubble/mirror area",
+      "fullWidePaperBox": [
+        45.1,
+        68.486,
+        9.491999999999997,
+        7.072000000000003
+      ],
+      "safeBox": {
+        "left": 43.38563,
+        "right": 56.19861,
+        "top": 68.486,
+        "bottom": 75.558
+      },
+      "languages": {}
+    },
+    {
+      "id": "S06-posture-heading-4",
+      "scene": "S06",
+      "labelKey": "閉眼入睡",
+      "left": 70.70837,
+      "top": 24.1315,
+      "width": 18.7686,
+      "size": 2.0,
+      "sizes": {
+        "zh-Hant": 2.0,
+        "zh-Hans": 2.0,
+        "en": 1.6,
+        "ja": 1.6
+      },
+      "kind": "paper",
+      "anchor": "actual blank paper/sign/bubble/mirror area",
+      "fullWidePaperBox": [
+        58.389,
+        19.603,
+        13.904000000000003,
+        9.056999999999999
+      ],
+      "safeBox": {
+        "left": 61.32407,
+        "right": 80.09267,
+        "top": 19.603,
+        "bottom": 28.66
+      },
+      "languages": {}
+    },
+    {
+      "id": "S06-posture-word-4",
+      "scene": "S06",
+      "labelKey": "臥",
+      "left": 70.70837,
+      "top": 72.022,
+      "width": 12.67529,
+      "size": 3.4,
+      "sizes": {
+        "zh-Hant": 3.4,
+        "zh-Hans": 3.4,
+        "en": 2.0,
+        "ja": 2.4
+      },
+      "kind": "paper",
+      "anchor": "actual blank paper/sign/bubble/mirror area",
+      "fullWidePaperBox": [
+        60.646,
+        68.486,
+        9.39,
+        7.072000000000003
+      ],
+      "safeBox": {
+        "left": 64.37072,
+        "right": 77.04601,
+        "top": 68.486,
+        "bottom": 75.558
+      },
+      "languages": {}
+    },
+    {
+      "id": "S06-posture-heading-5",
+      "scene": "S06",
+      "labelKey": "早晨睜開眼睛",
+      "left": 91.34789,
+      "top": 24.1315,
+      "width": 18.35284,
+      "size": 2.0,
+      "sizes": {
+        "zh-Hant": 2.0,
+        "zh-Hans": 2.0,
+        "en": 1.6,
+        "ja": 1.6
+      },
+      "kind": "paper",
+      "anchor": "actual blank paper/sign/bubble/mirror area",
+      "fullWidePaperBox": [
+        73.833,
+        19.603,
+        13.596000000000004,
+        9.056999999999999
+      ],
+      "safeBox": {
+        "left": 82.17147,
+        "right": 100.52431,
+        "top": 19.603,
+        "bottom": 28.66
+      },
+      "languages": {}
+    },
+    {
+      "id": "S06-posture-word-5",
+      "scene": "S06",
+      "labelKey": "寤",
+      "left": 91.34789,
+      "top": 72.022,
+      "width": 12.25953,
+      "size": 3.4,
+      "sizes": {
+        "zh-Hant": 3.4,
+        "zh-Hans": 3.4,
+        "en": 2.0,
+        "ja": 2.4
+      },
+      "kind": "paper",
+      "anchor": "actual blank paper/sign/bubble/mirror area",
+      "fullWidePaperBox": [
+        76.09,
+        68.486,
+        9.081999999999994,
+        7.072000000000003
+      ],
+      "safeBox": {
+        "left": 85.21813,
+        "right": 97.47766,
+        "top": 68.486,
+        "bottom": 75.558
+      },
+      "languages": {}
+    },
+    {
+      "id": "S07-inhale",
+      "scene": "S07",
+      "labelKey": "吸氣",
+      "left": 31.99205,
+      "top": 23.573,
+      "width": 26.94207,
+      "size": 3.5,
+      "sizes": {
+        "zh-Hant": 3.5,
+        "zh-Hans": 3.5,
+        "en": 2.7,
+        "ja": 2.8
+      },
+      "kind": "paper",
+      "anchor": "actual blank paper/sign/bubble/mirror area",
+      "fullWidePaperBox": [
+        26.68,
+        17.99,
+        19.959000000000003,
+        11.166
+      ],
+      "safeBox": {
+        "left": 18.52101,
+        "right": 45.46308,
+        "top": 17.99,
+        "bottom": 29.156
+      },
+      "languages": {}
+    },
+    {
+      "id": "S07-exhale",
+      "scene": "S07",
+      "labelKey": "呼氣",
+      "left": 68.04237,
+      "top": 23.573,
+      "width": 26.87323,
+      "size": 3.5,
+      "sizes": {
+        "zh-Hant": 3.5,
+        "zh-Hans": 3.5,
+        "en": 2.7,
+        "ja": 2.8
+      },
+      "kind": "paper",
+      "anchor": "actual blank paper/sign/bubble/mirror area",
+      "fullWidePaperBox": [
+        53.412,
+        17.99,
+        19.907999999999994,
+        11.166
+      ],
+      "safeBox": {
+        "left": 54.60576,
+        "right": 81.47899,
+        "top": 17.99,
+        "bottom": 29.156
+      },
+      "languages": {}
+    },
+    {
+      "id": "S08-impermanent-is-permanent",
+      "scene": "S08",
+      "labelKey": "常",
+      "left": 29.32837,
+      "top": 26.799,
+      "width": 5.6569,
+      "size": 4.0,
+      "sizes": {
+        "zh-Hant": 4.0,
+        "zh-Hans": 4.0,
+        "en": 1.1,
+        "ja": 3.5
+      },
+      "kind": "paper",
+      "anchor": "actual blank paper/sign/bubble/mirror area",
+      "fullWidePaperBox": [
+        32.735,
+        21.216,
+        4.155999999999999,
+        11.165999999999997
+      ],
+      "safeBox": {
+        "left": 26.49992,
+        "right": 32.15682,
+        "top": 21.216,
+        "bottom": 32.382
+      },
+      "languages": {
+        "en": {
+          "letterSpacing": "-.03em"
+        }
+      }
+    },
+    {
+      "id": "S08-suffering-is-pleasure",
+      "scene": "S08",
+      "labelKey": "樂",
+      "left": 69.41462,
+      "top": 24.5655,
+      "width": 8.17092,
+      "size": 4.0,
+      "sizes": {
+        "zh-Hant": 4.0,
+        "zh-Hans": 4.0,
+        "en": 1.4,
+        "ja": 3.5
+      },
+      "kind": "paper",
+      "anchor": "actual blank paper/sign/bubble/mirror area",
+      "fullWidePaperBox": [
+        61.262,
+        18.61,
+        6.003,
+        11.911000000000001
+      ],
+      "safeBox": {
+        "left": 65.32916,
+        "right": 73.50008,
+        "top": 18.61,
+        "bottom": 30.521
+      },
+      "languages": {}
+    },
+    {
+      "id": "S08-impure-is-pure",
+      "scene": "S08",
+      "labelKey": "淨",
+      "left": 21.99523,
+      "top": 57.9405,
+      "width": 8.17092,
+      "size": 4.0,
+      "sizes": {
+        "zh-Hant": 4.0,
+        "zh-Hans": 4.0,
+        "en": 1.8,
+        "ja": 3.5
+      },
+      "kind": "paper",
+      "anchor": "actual blank paper/sign/bubble/mirror area",
+      "fullWidePaperBox": [
+        26.424,
+        51.365,
+        6.003,
+        13.151000000000003
+      ],
+      "safeBox": {
+        "left": 17.90977,
+        "right": 26.08069,
+        "top": 51.365,
+        "bottom": 64.516
+      },
+      "languages": {}
+    },
+    {
+      "id": "S08-nonself-is-self",
+      "scene": "S08",
+      "labelKey": "我",
+      "left": 77.58622,
+      "top": 58.375,
+      "width": 4.6796,
+      "size": 4.0,
+      "sizes": {
+        "zh-Hant": 4.0,
+        "zh-Hans": 4.0,
+        "en": 1.8,
+        "ja": 3.5
+      },
+      "kind": "paper",
+      "anchor": "actual blank paper/sign/bubble/mirror area",
+      "fullWidePaperBox": [
+        68.548,
+        52.978,
+        3.4380000000000024,
+        10.793999999999997
+      ],
+      "safeBox": {
+        "left": 75.24642,
+        "right": 79.92602,
+        "top": 52.978,
+        "bottom": 63.772
+      },
+      "languages": {}
+    },
+    {
+      "id": "S10-element-1",
+      "scene": "S10",
+      "labelKey": "骨架（地）",
+      "left": 59.98668,
+      "top": 44.293,
+      "width": 7.75305,
+      "size": 1.5,
+      "sizes": {
+        "zh-Hant": 1.5,
+        "zh-Hans": 1.5,
+        "en": 1.3,
+        "ja": 1.3
+      },
+      "kind": "paper",
+      "anchor": "actual blank paper/sign/bubble/mirror area",
+      "fullWidePaperBox": [
+        54.489,
+        40.943,
+        5.696000000000005,
+        6.700000000000003
+      ],
+      "safeBox": {
+        "left": 56.11016,
+        "right": 63.86321,
+        "top": 40.943,
+        "bottom": 47.643
+      },
+      "languages": {}
+    },
+    {
+      "id": "S10-element-2",
+      "scene": "S10",
+      "labelKey": "氣流（風）",
+      "left": 79.75112,
+      "top": 44.355,
+      "width": 8.03209,
+      "size": 1.5,
+      "sizes": {
+        "zh-Hant": 1.5,
+        "zh-Hans": 1.5,
+        "en": 1.3,
+        "ja": 1.3
+      },
+      "kind": "paper",
+      "anchor": "actual blank paper/sign/bubble/mirror area",
+      "fullWidePaperBox": [
+        68.907,
+        41.067,
+        5.9010000000000105,
+        6.5760000000000005
+      ],
+      "safeBox": {
+        "left": 75.73507,
+        "right": 83.76716,
+        "top": 41.067,
+        "bottom": 47.643
+      },
+      "languages": {}
+    },
+    {
+      "id": "S10-element-3",
+      "scene": "S10",
+      "labelKey": "液體（水）",
+      "left": 60.37121,
+      "top": 61.5385,
+      "width": 7.54208,
+      "size": 1.5,
+      "sizes": {
+        "zh-Hant": 1.5,
+        "zh-Hans": 1.5,
+        "en": 1.3,
+        "ja": 1.3
+      },
+      "kind": "paper",
+      "anchor": "actual blank paper/sign/bubble/mirror area",
+      "fullWidePaperBox": [
+        54.849,
+        58.437,
+        5.541000000000004,
+        6.203000000000003
+      ],
+      "safeBox": {
+        "left": 56.60017,
+        "right": 64.14224,
+        "top": 58.437,
+        "bottom": 64.64
+      },
+      "languages": {}
+    },
+    {
+      "id": "S10-element-4",
+      "scene": "S10",
+      "labelKey": "溫暖（火）",
+      "left": 79.33188,
+      "top": 61.6005,
+      "width": 7.33246,
+      "size": 1.5,
+      "sizes": {
+        "zh-Hant": 1.5,
+        "zh-Hans": 1.5,
+        "en": 1.3,
+        "ja": 1.3
+      },
+      "kind": "paper",
+      "anchor": "actual blank paper/sign/bubble/mirror area",
+      "fullWidePaperBox": [
+        68.856,
+        58.561,
+        5.3870000000000005,
+        6.079000000000001
+      ],
+      "safeBox": {
+        "left": 75.66565,
+        "right": 82.99811,
+        "top": 58.561,
+        "bottom": 64.64
+      },
+      "languages": {}
+    },
+    {
+      "id": "S11-apple-stage-1",
+      "scene": "S11",
+      "labelKey": "紅潤飽滿的蘋果",
+      "left": 15.83747,
+      "top": 22.3325,
+      "width": 30.11292,
+      "size": 2.0,
+      "sizes": {
+        "zh-Hant": 2.0,
+        "zh-Hans": 2.0,
+        "en": 1.35,
+        "ja": 1.4
+      },
+      "kind": "paper",
+      "anchor": "actual blank paper/sign/bubble/mirror area",
+      "fullWidePaperBox": [
+        13.538,
+        17.742,
+        22.307999999999996,
+        9.180999999999997
+      ],
+      "safeBox": {
+        "left": 0.78101,
+        "right": 30.89393,
+        "top": 17.742,
+        "bottom": 26.923
+      },
+      "languages": {}
+    },
+    {
+      "id": "S11-apple-stage-2",
+      "scene": "S11",
+      "labelKey": "脹相、青瘀相（初期變化）",
+      "left": 50.2423,
+      "top": 22.3325,
+      "width": 30.25195,
+      "size": 2.0,
+      "sizes": {
+        "zh-Hant": 2.0,
+        "zh-Hans": 2.0,
+        "en": 1.35,
+        "ja": 1.4
+      },
+      "kind": "paper",
+      "anchor": "actual blank paper/sign/bubble/mirror area",
+      "fullWidePaperBox": [
+        38.974,
+        17.742,
+        22.411,
+        9.180999999999997
+      ],
+      "safeBox": {
+        "left": 35.11632,
+        "right": 65.36828,
+        "top": 17.742,
+        "bottom": 26.923
+      },
+      "languages": {}
+    },
+    {
+      "id": "S11-apple-stage-3",
+      "scene": "S11",
+      "labelKey": "壞相、血塗相",
+      "left": 84.12743,
+      "top": 22.3325,
+      "width": 29.48928,
+      "size": 2.0,
+      "sizes": {
+        "zh-Hant": 2.0,
+        "zh-Hans": 2.0,
+        "en": 1.35,
+        "ja": 1.4
+      },
+      "kind": "paper",
+      "anchor": "actual blank paper/sign/bubble/mirror area",
+      "fullWidePaperBox": [
+        64.359,
+        17.742,
+        21.846000000000004,
+        9.180999999999997
+      ],
+      "safeBox": {
+        "left": 69.38279,
+        "right": 98.87207,
+        "top": 17.742,
+        "bottom": 26.923
+      },
+      "languages": {}
+    },
+    {
+      "id": "S11-apple-stage-4",
+      "scene": "S11",
+      "labelKey": "噉相、散相（被啃食與分解）",
+      "left": 15.83747,
+      "top": 62.655,
+      "width": 30.11292,
+      "size": 2.0,
+      "sizes": {
+        "zh-Hant": 2.0,
+        "zh-Hans": 2.0,
+        "en": 1.35,
+        "ja": 1.4
+      },
+      "kind": "paper",
+      "anchor": "actual blank paper/sign/bubble/mirror area",
+      "fullWidePaperBox": [
+        13.538,
+        58.685,
+        22.307999999999996,
+        7.939999999999998
+      ],
+      "safeBox": {
+        "left": 0.78101,
+        "right": 30.89393,
+        "top": 58.685,
+        "bottom": 66.625
+      },
+      "languages": {}
+    },
+    {
+      "id": "S11-apple-stage-5",
+      "scene": "S11",
+      "labelKey": "骨相、白骨相（只剩骨架）",
+      "left": 50.2423,
+      "top": 62.655,
+      "width": 30.25195,
+      "size": 2.0,
+      "sizes": {
+        "zh-Hant": 2.0,
+        "zh-Hans": 2.0,
+        "en": 1.35,
+        "ja": 1.4
+      },
+      "kind": "paper",
+      "anchor": "actual blank paper/sign/bubble/mirror area",
+      "fullWidePaperBox": [
+        38.974,
+        58.685,
+        22.411,
+        7.939999999999998
+      ],
+      "safeBox": {
+        "left": 35.11632,
+        "right": 65.36828,
+        "top": 58.685,
+        "bottom": 66.625
+      },
+      "languages": {}
+    },
+    {
+      "id": "S11-apple-stage-6",
+      "scene": "S11",
+      "labelKey": "燒相、灰土相（回歸大地）",
+      "left": 84.12743,
+      "top": 62.655,
+      "width": 29.48928,
+      "size": 2.0,
+      "sizes": {
+        "zh-Hant": 2.0,
+        "zh-Hans": 2.0,
+        "en": 1.35,
+        "ja": 1.4
+      },
+      "kind": "paper",
+      "anchor": "actual blank paper/sign/bubble/mirror area",
+      "fullWidePaperBox": [
+        64.359,
+        58.685,
+        21.846000000000004,
+        7.939999999999998
+      ],
+      "safeBox": {
+        "left": 69.38279,
+        "right": 98.87207,
+        "top": 58.685,
+        "bottom": 66.625
+      },
+      "languages": {}
+    },
+    {
+      "id": "S12-panel-heading-1",
+      "scene": "S12",
+      "labelKey": "樂顛倒-以苦為樂",
+      "left": 15.94456,
+      "top": 22.0225,
+      "width": 27.67478,
+      "size": 2.0,
+      "sizes": {
+        "zh-Hant": 2.0,
+        "zh-Hans": 2.0,
+        "en": 1.4,
+        "ja": 1.6
+      },
+      "kind": "paper",
+      "anchor": "actual blank paper/sign/bubble/mirror area",
+      "fullWidePaperBox": [
+        14.572,
+        17.494,
+        20.471999999999998,
+        9.056999999999999
+      ],
+      "safeBox": {
+        "left": 2.10717,
+        "right": 29.78195,
+        "top": 17.494,
+        "bottom": 26.551
+      },
+      "languages": {}
+    },
+    {
+      "id": "S12-panel-heading-2",
+      "scene": "S12",
+      "labelKey": "受念處-觀受是苦",
+      "left": 49.79182,
+      "top": 22.0845,
+      "width": 26.2878,
+      "size": 2.0,
+      "sizes": {
+        "zh-Hant": 2.0,
+        "zh-Hans": 2.0,
+        "en": 1.4,
+        "ja": 1.6
+      },
+      "kind": "paper",
+      "anchor": "actual blank paper/sign/bubble/mirror area",
+      "fullWidePaperBox": [
+        40.123,
+        17.618,
+        19.446000000000005,
+        8.933
+      ],
+      "safeBox": {
+        "left": 36.64792,
+        "right": 62.93572,
+        "top": 17.618,
+        "bottom": 26.551
+      },
+      "languages": {}
+    },
+    {
+      "id": "S12-panel-heading-3",
+      "scene": "S12",
+      "labelKey": "四聖諦-離苦解脫",
+      "left": 84.33325,
+      "top": 22.0845,
+      "width": 28.23038,
+      "size": 2.0,
+      "sizes": {
+        "zh-Hant": 2.0,
+        "zh-Hans": 2.0,
+        "en": 1.4,
+        "ja": 1.6
+      },
+      "kind": "paper",
+      "anchor": "actual blank paper/sign/bubble/mirror area",
+      "fullWidePaperBox": [
+        64.956,
+        17.618,
+        20.882999999999996,
+        8.933
+      ],
+      "safeBox": {
+        "left": 70.21805,
+        "right": 98.44844,
+        "top": 17.618,
+        "bottom": 26.551
+      },
+      "languages": {}
+    },
+    {
+      "id": "S12-popping",
+      "scene": "S12",
+      "labelKey": "POPPING",
+      "left": 49.30651,
+      "top": 32.196,
+      "width": 15.18923,
+      "size": 1.4,
+      "sizes": {
+        "zh-Hant": 1.4,
+        "zh-Hans": 1.4,
+        "en": 1.4,
+        "ja": 1.4
+      },
+      "kind": "paper",
+      "anchor": "actual blank paper/sign/bubble/mirror area",
+      "fullWidePaperBox": [
+        43.869,
+        30.273,
+        11.235999999999997,
+        3.846
+      ],
+      "safeBox": {
+        "left": 41.7119,
+        "right": 56.90112,
+        "top": 30.273,
+        "bottom": 34.119
+      },
+      "languages": {}
+    },
+    {
+      "id": "S15-inscription-1",
+      "scene": "S15",
+      "labelKey": "覺的圖鑑",
+      "left": 61.90997,
+      "top": 23.0,
+      "width": 25.18109,
+      "size": 2.6,
+      "sizes": {
+        "zh-Hant": 2.6,
+        "zh-Hans": 2.6,
+        "en": 1.6,
+        "ja": 2.0
+      },
+      "kind": "paper",
+      "anchor": "Actual final physical paper/quiet semantic label area measured from selected plate",
+      "fullWidePaperBox": [
+        49.5,
+        20.3,
+        18.5,
+        5.4
+      ],
+      "safeBox": {
+        "left": 49.31943,
+        "right": 74.50052,
+        "top": 20.3,
+        "bottom": 25.700000000000003
+      },
+      "languages": {
+        "ja": {
+          "rubyOffset": ".2em",
+          "top": 23.025
+        }
+      }
+    },
+    {
+      "id": "S15-inscription-2",
+      "scene": "S15",
+      "labelKey": "感受有很多種，\n我們一起來認識它們，\n便知就能不被牽著走！",
+      "left": 23.52583,
+      "top": 25.2,
+      "width": 16.74202,
+      "size": 1.5,
+      "sizes": {
+        "zh-Hant": 1.5,
+        "zh-Hans": 1.5,
+        "en": 1.25,
+        "ja": 1.2
+      },
+      "kind": "paper",
+      "anchor": "Actual final physical paper/quiet semantic label area measured from selected plate",
+      "fullWidePaperBox": [
+        24.4,
+        18,
+        12.3,
+        14.4
+      ],
+      "safeBox": {
+        "left": 15.15482,
+        "right": 31.89684,
+        "top": 18,
+        "bottom": 32.4
+      },
+      "languages": {},
+      "text": {
+        "ja": {
+          "text": "感受にはいろいろな種類があるよ。\n一緒に見分けてみよう。\nただ知れば、振り回されない！",
+          "html": "<span style=\"white-space:normal\"><ruby>感受<rt>かんじゅ</rt></ruby>にはいろいろな種類があるよ。\n一緒に見分けてみよう。\nただ知れば、振り回されない！</span>"
+        }
+      }
+    },
+    {
+      "id": "S15-inscription-3",
+      "scene": "S15",
+      "labelKey": "1.身與心",
+      "left": 46.12075,
+      "top": 30.25,
+      "width": 12.6586,
+      "size": 1.3,
+      "sizes": {
+        "zh-Hant": 1.3,
+        "zh-Hans": 1.3,
+        "en": 1.05,
+        "ja": 1.05
+      },
+      "kind": "paper",
+      "anchor": "Actual final physical paper/quiet semantic label area measured from selected plate",
+      "fullWidePaperBox": [
+        42.5,
+        28.5,
+        9.3,
+        3.5
+      ],
+      "safeBox": {
+        "left": 39.79145,
+        "right": 52.45005,
+        "top": 28.5,
+        "bottom": 32.0
+      },
+      "languages": {}
+    },
+    {
+      "id": "S15-inscription-4",
+      "scene": "S15",
+      "labelKey": "2.食與無食",
+      "left": 62.31832,
+      "top": 30.25,
+      "width": 12.6586,
+      "size": 1.3,
+      "sizes": {
+        "zh-Hant": 1.3,
+        "zh-Hans": 1.3,
+        "en": 1.05,
+        "ja": 1.05
+      },
+      "kind": "paper",
+      "anchor": "Actual final physical paper/quiet semantic label area measured from selected plate",
+      "fullWidePaperBox": [
+        54.4,
+        28.5,
+        9.3,
+        3.5
+      ],
+      "safeBox": {
+        "left": 55.98902,
+        "right": 68.64762,
+        "top": 28.5,
+        "bottom": 32.0
+      },
+      "languages": {
+        "en": {
+          "letterSpacing": "-.015em"
+        }
+      }
+    },
+    {
+      "id": "S15-inscription-5",
+      "scene": "S15",
+      "labelKey": "3.欲與無欲",
+      "left": 78.37977,
+      "top": 30.25,
+      "width": 12.6586,
+      "size": 1.3,
+      "sizes": {
+        "zh-Hant": 1.3,
+        "zh-Hans": 1.3,
+        "en": 1.05,
+        "ja": 1.05
+      },
+      "kind": "paper",
+      "anchor": "Actual final physical paper/quiet semantic label area measured from selected plate",
+      "fullWidePaperBox": [
+        66.2,
+        28.5,
+        9.3,
+        3.5
+      ],
+      "safeBox": {
+        "left": 72.05047,
+        "right": 84.70907,
+        "top": 28.5,
+        "bottom": 32.0
+      },
+      "languages": {
+        "en": {
+          "top": 30.37
+        }
+      }
+    },
+    {
+      "id": "S15-inscription-6",
+      "scene": "S15",
+      "labelKey": "身體不適的苦受",
+      "left": 45.50824,
+      "top": 50.1,
+      "width": 12.52249,
+      "size": 1.3,
+      "sizes": {
+        "zh-Hant": 1.3,
+        "zh-Hans": 1.3,
+        "en": 1.15,
+        "ja": 1.05
+      },
+      "kind": "paper",
+      "anchor": "Actual final physical paper/quiet semantic label area measured from selected plate",
+      "fullWidePaperBox": [
+        42.1,
+        47.5,
+        9.2,
+        5.2
+      ],
+      "safeBox": {
+        "left": 39.24699,
+        "right": 51.76948,
+        "top": 47.5,
+        "bottom": 52.7
+      },
+      "languages": {}
+    },
+    {
+      "id": "S15-inscription-7",
+      "scene": "S15",
+      "labelKey": "心情難過的苦受",
+      "left": 45.37212,
+      "top": 71.8,
+      "width": 13.06694,
+      "size": 1.3,
+      "sizes": {
+        "zh-Hant": 1.3,
+        "zh-Hans": 1.3,
+        "en": 1.15,
+        "ja": 1.05
+      },
+      "kind": "paper",
+      "anchor": "Actual final physical paper/quiet semantic label area measured from selected plate",
+      "fullWidePaperBox": [
+        41.8,
+        69.4,
+        9.6,
+        4.8
+      ],
+      "safeBox": {
+        "left": 38.83865,
+        "right": 51.9056,
+        "top": 69.4,
+        "bottom": 74.2
+      },
+      "languages": {}
+    },
+    {
+      "id": "S15-inscription-8",
+      "scene": "S15",
+      "labelKey": "感官的樂受",
+      "left": 62.25026,
+      "top": 50.1,
+      "width": 12.79472,
+      "size": 1.3,
+      "sizes": {
+        "zh-Hant": 1.3,
+        "zh-Hans": 1.3,
+        "en": 1.15,
+        "ja": 1.05
+      },
+      "kind": "paper",
+      "anchor": "Actual final physical paper/quiet semantic label area measured from selected plate",
+      "fullWidePaperBox": [
+        54.3,
+        47.5,
+        9.4,
+        5.2
+      ],
+      "safeBox": {
+        "left": 55.8529,
+        "right": 68.64762,
+        "top": 47.5,
+        "bottom": 52.7
+      },
+      "languages": {}
+    },
+    {
+      "id": "S15-inscription-9",
+      "scene": "S15",
+      "labelKey": "出世間的清淨受",
+      "left": 62.11415,
+      "top": 71.8,
+      "width": 12.79472,
+      "size": 1.3,
+      "sizes": {
+        "zh-Hant": 1.3,
+        "zh-Hans": 1.3,
+        "en": 1.15,
+        "ja": 1.05
+      },
+      "kind": "paper",
+      "anchor": "Actual final physical paper/quiet semantic label area measured from selected plate",
+      "fullWidePaperBox": [
+        54.2,
+        69.4,
+        9.4,
+        4.8
+      ],
+      "safeBox": {
+        "left": 55.71679,
+        "right": 68.5115,
+        "top": 69.4,
+        "bottom": 74.2
+      },
+      "languages": {}
+    },
+    {
+      "id": "S15-inscription-10",
+      "scene": "S15",
+      "labelKey": "伴隨欲望的樂受",
+      "left": 78.72005,
+      "top": 50.1,
+      "width": 12.79472,
+      "size": 1.3,
+      "sizes": {
+        "zh-Hant": 1.3,
+        "zh-Hans": 1.3,
+        "en": 1.15,
+        "ja": 1.05
+      },
+      "kind": "paper",
+      "anchor": "Actual final physical paper/quiet semantic label area measured from selected plate",
+      "fullWidePaperBox": [
+        66.4,
+        47.5,
+        9.4,
+        5.2
+      ],
+      "safeBox": {
+        "left": 72.32269,
+        "right": 85.11741,
+        "top": 47.5,
+        "bottom": 52.7
+      },
+      "languages": {}
+    },
+    {
+      "id": "S15-inscription-11",
+      "scene": "S15",
+      "labelKey": "放下執著的樂受",
+      "left": 78.85617,
+      "top": 71.8,
+      "width": 13.06694,
+      "size": 1.3,
+      "sizes": {
+        "zh-Hant": 1.3,
+        "zh-Hans": 1.3,
+        "en": 1.15,
+        "ja": 1.05
+      },
+      "kind": "paper",
+      "anchor": "Actual final physical paper/quiet semantic label area measured from selected plate",
+      "fullWidePaperBox": [
+        66.4,
+        69.4,
+        9.6,
+        4.8
+      ],
+      "safeBox": {
+        "left": 72.32269,
+        "right": 85.38964,
+        "top": 69.4,
+        "bottom": 74.2
+      },
+      "languages": {}
+    },
+    {
+      "id": "S15-inscription-12",
+      "scene": "S15",
+      "labelKey": "便知！",
+      "left": 30.39959,
+      "top": 69.55,
+      "width": 7.35016,
+      "size": 1.2,
+      "sizes": {
+        "zh-Hant": 1.2,
+        "zh-Hans": 1.2,
+        "en": 1.2,
+        "ja": 1.05
+      },
+      "kind": "paper",
+      "anchor": "Actual final physical paper/quiet semantic label area measured from selected plate",
+      "fullWidePaperBox": [
+        32.9,
+        67.9,
+        5.4,
+        3.3
+      ],
+      "safeBox": {
+        "left": 26.72451,
+        "right": 34.07466,
+        "top": 67.9,
+        "bottom": 71.2
+      },
+      "languages": {
+        "ja": {
+          "rubyOffset": ".1em",
+          "top": 69.61
+        }
+      }
+    },
+    {
+      "id": "S15-inscription-13",
+      "scene": "S15",
+      "labelKey": "便知墨水",
+      "left": 12.840880515683148,
+      "top": 67.64999999999999,
+      "width": 6.805699539252171,
+      "size": 1.1,
+      "sizes": {
+        "zh-Hant": 1.1,
+        "zh-Hans": 1.1,
+        "en": 1.05,
+        "ja": 1.05
+      },
+      "kind": "paper",
+      "anchor": "Actual final physical paper/quiet semantic label area measured from selected plate",
+      "fullWidePaperBox": [
+        20.2,
+        64.3,
+        5,
+        6.7
+      ],
+      "safeBox": {
+        "left": 9.438030746057063,
+        "right": 16.243730285309237,
+        "top": 64.3,
+        "bottom": 71.0
+      },
+      "languages": {},
+      "text": {
+        "ja": {
+          "text": "ただ知るインク",
+          "html": "ただ<ruby>知る<rt>しる</rt></ruby><br>インク"
+        }
+      }
+    },
+    {
+      "id": "S16-inscription-1",
+      "scene": "S16",
+      "labelKey": "向內看",
+      "left": 19.3063,
+      "top": 21.65,
+      "width": 11.84192,
+      "size": 2.3,
+      "sizes": {
+        "zh-Hant": 2.3,
+        "zh-Hans": 2.3,
+        "en": 1.5,
+        "ja": 2.0
+      },
+      "kind": "paper",
+      "anchor": "Actual final physical paper/quiet semantic label area measured from selected plate",
+      "fullWidePaperBox": [
+        23.1,
+        18.8,
+        8.7,
+        5.7
+      ],
+      "safeBox": {
+        "left": 13.38534,
+        "right": 25.22725,
+        "top": 18.8,
+        "bottom": 24.5
+      },
+      "languages": {}
+    },
+    {
+      "id": "S16-inscription-2",
+      "scene": "S16",
+      "labelKey": "向外看",
+      "left": 77.63114,
+      "top": 21.65,
+      "width": 11.7058,
+      "size": 2.3,
+      "sizes": {
+        "zh-Hant": 2.3,
+        "zh-Hans": 2.3,
+        "en": 1.5,
+        "ja": 2.0
+      },
+      "kind": "paper",
+      "anchor": "Actual final physical paper/quiet semantic label area measured from selected plate",
+      "fullWidePaperBox": [
+        66,
+        18.8,
+        8.6,
+        5.7
+      ],
+      "safeBox": {
+        "left": 71.77824,
+        "right": 83.48404,
+        "top": 18.8,
+        "bottom": 24.5
+      },
+      "languages": {}
+    },
+    {
+      "id": "S16-inscription-3",
+      "scene": "S16",
+      "labelKey": "苦受",
+      "left": 12.84088,
+      "top": 30.5,
+      "width": 8.16684,
+      "size": 1.8,
+      "sizes": {
+        "zh-Hant": 1.8,
+        "zh-Hans": 1.8,
+        "en": 1.1,
+        "ja": 1.3
+      },
+      "kind": "paper",
+      "anchor": "Actual final physical paper/quiet semantic label area measured from selected plate",
+      "fullWidePaperBox": [
+        19.7,
+        28.4,
+        6,
+        4.2
+      ],
+      "safeBox": {
+        "left": 8.75746,
+        "right": 16.9243,
+        "top": 28.4,
+        "bottom": 32.6
+      },
+      "languages": {
+        "ja": {
+          "top": 30.65
+        }
+      }
+    },
+    {
+      "id": "S16-inscription-4",
+      "scene": "S16",
+      "labelKey": "樂受",
+      "left": 25.83977,
+      "top": 30.5,
+      "width": 8.30295,
+      "size": 1.8,
+      "sizes": {
+        "zh-Hant": 1.8,
+        "zh-Hans": 1.8,
+        "en": 1.1,
+        "ja": 1.3
+      },
+      "kind": "paper",
+      "anchor": "Actual final physical paper/quiet semantic label area measured from selected plate",
+      "fullWidePaperBox": [
+        29.2,
+        28.4,
+        6.1,
+        4.2
+      ],
+      "safeBox": {
+        "left": 21.68829,
+        "right": 29.99124,
+        "top": 28.4,
+        "bottom": 32.6
+      },
+      "languages": {
+        "ja": {
+          "top": 30.65
+        }
+      }
+    },
+    {
+      "id": "S16-inscription-5",
+      "scene": "S16",
+      "labelKey": "憂受",
+      "left": 12.63671,
+      "top": 63.8,
+      "width": 8.30295,
+      "size": 1.8,
+      "sizes": {
+        "zh-Hant": 1.8,
+        "zh-Hans": 1.8,
+        "en": 1.1,
+        "ja": 1.3
+      },
+      "kind": "paper",
+      "anchor": "Actual final physical paper/quiet semantic label area measured from selected plate",
+      "fullWidePaperBox": [
+        19.5,
+        61.4,
+        6.1,
+        4.8
+      ],
+      "safeBox": {
+        "left": 8.48523,
+        "right": 16.78819,
+        "top": 61.4,
+        "bottom": 66.2
+      },
+      "languages": {}
+    },
+    {
+      "id": "S16-inscription-6",
+      "scene": "S16",
+      "labelKey": "喜受",
+      "left": 26.52034,
+      "top": 63.8,
+      "width": 8.30295,
+      "size": 1.8,
+      "sizes": {
+        "zh-Hant": 1.8,
+        "zh-Hans": 1.8,
+        "en": 1.1,
+        "ja": 1.3
+      },
+      "kind": "paper",
+      "anchor": "Actual final physical paper/quiet semantic label area measured from selected plate",
+      "fullWidePaperBox": [
+        29.7,
+        61.4,
+        6.1,
+        4.8
+      ],
+      "safeBox": {
+        "left": 22.36886,
+        "right": 30.67181,
+        "top": 61.4,
+        "bottom": 66.2
+      },
+      "languages": {}
+    },
+    {
+      "id": "S17-inscription-1",
+      "scene": "S17",
+      "labelKey": "心念處觀測站",
+      "left": 44.07904,
+      "top": 23.55,
+      "width": 30.08119,
+      "size": 2.4,
+      "sizes": {
+        "zh-Hant": 2.4,
+        "zh-Hans": 2.4,
+        "en": 1.8,
+        "ja": 1.8
+      },
+      "kind": "paper",
+      "anchor": "Actual final physical paper/quiet semantic label area measured from selected plate",
+      "fullWidePaperBox": [
+        34.6,
+        20.3,
+        22.1,
+        6.5
+      ],
+      "safeBox": {
+        "left": 29.03845,
+        "right": 59.11964,
+        "top": 20.3,
+        "bottom": 26.8
+      },
+      "languages": {}
+    },
+    {
+      "id": "S17-inscription-2",
+      "scene": "S17",
+      "labelKey": "觀測重點：\n☑ 身體\n☑ 感受\n☑ 想法\n☑ 心念\n☑ 自己\n☑ 他人",
+      "left": 21.68829,
+      "top": 50,
+      "width": 16.87813,
+      "size": 1.3,
+      "sizes": {
+        "zh-Hant": 1.3,
+        "zh-Hans": 1.3,
+        "en": 1.2,
+        "ja": 1.05
+      },
+      "kind": "glow",
+      "anchor": "Actual final physical paper/quiet semantic label area measured from selected plate",
+      "fullWidePaperBox": [
+        23,
+        39,
+        12.4,
+        22
+      ],
+      "safeBox": {
+        "left": 13.24922,
+        "right": 30.12736,
+        "top": 39,
+        "bottom": 61
+      },
+      "color": "#fff2cf",
+      "languages": {}
+    },
+    {
+      "id": "S17-inscription-3",
+      "scene": "S17",
+      "labelKey": "觀測日誌",
+      "left": 67.62676,
+      "top": 58.4,
+      "width": 6.12513,
+      "size": 1.1,
+      "sizes": {
+        "zh-Hant": 1.1,
+        "zh-Hans": 1.1,
+        "en": 1.1,
+        "ja": 1.1
+      },
+      "kind": "paper",
+      "anchor": "Actual final physical paper/quiet semantic label area measured from selected plate",
+      "fullWidePaperBox": [
+        60.7,
+        54.9,
+        4.5,
+        7
+      ],
+      "safeBox": {
+        "left": 64.5642,
+        "right": 70.68933,
+        "top": 54.9,
+        "bottom": 61.9
+      },
+      "languages": {
+        "en": {
+          "letterSpacing": "-.045em"
+        }
+      }
+    },
+    {
+      "id": "S17-inscription-4",
+      "scene": "S17",
+      "labelKey": "記錄",
+      "left": 23.73,
+      "top": 71.6,
+      "width": 6.26124,
+      "size": 1.4,
+      "sizes": {
+        "zh-Hant": 1.4,
+        "zh-Hans": 1.4,
+        "en": 1.3,
+        "ja": 1.05
+      },
+      "kind": "paper",
+      "anchor": "Actual final physical paper/quiet semantic label area measured from selected plate",
+      "fullWidePaperBox": [
+        28.4,
+        70,
+        4.6,
+        3.2
+      ],
+      "safeBox": {
+        "left": 20.59938,
+        "right": 26.86062,
+        "top": 70,
+        "bottom": 73.2
+      },
+      "languages": {
+        "ja": {
+          "rubyOffset": ".16em",
+          "top": 71.61999999999999
+        }
+      }
+    },
+    {
+      "id": "S20-inscription-1",
+      "scene": "S20",
+      "labelKey": "念",
+      "left": 25.36337,
+      "top": 22.0,
+      "width": 7.62238,
+      "size": 2.6,
+      "sizes": {
+        "zh-Hant": 2.6,
+        "zh-Hans": 2.6,
+        "en": 1.1,
+        "ja": 2.1
+      },
+      "kind": "glow",
+      "anchor": "Actual final physical paper/quiet semantic label area measured from selected plate",
+      "fullWidePaperBox": [
+        29.1,
+        16.1,
+        5.6,
+        11.8
+      ],
+      "safeBox": {
+        "left": 21.55218,
+        "right": 29.17456,
+        "top": 16.1,
+        "bottom": 27.900000000000002
+      },
+      "color": "#22383a",
+      "text": {
+        "zh-Hant": {
+          "text": "1\n念"
+        },
+        "zh-Hans": {
+          "text": "1\n念"
+        },
+        "en": {
+          "text": "1\nMindfulness"
+        },
+        "ja": {
+          "text": "1\n念",
+          "html": "1<br><ruby>念<rt>ねん</rt></ruby>"
+        }
+      },
+      "languages": {}
+    },
+    {
+      "id": "S20-inscription-2",
+      "scene": "S20",
+      "labelKey": "擇法",
+      "left": 34.07466,
+      "top": 21.9,
+      "width": 7.62238,
+      "size": 2.6,
+      "sizes": {
+        "zh-Hant": 2.6,
+        "zh-Hans": 2.6,
+        "en": 1.1,
+        "ja": 2.1
+      },
+      "kind": "glow",
+      "anchor": "Actual final physical paper/quiet semantic label area measured from selected plate",
+      "fullWidePaperBox": [
+        35.5,
+        16,
+        5.6,
+        11.8
+      ],
+      "safeBox": {
+        "left": 30.26347,
+        "right": 37.88585,
+        "top": 16,
+        "bottom": 27.8
+      },
+      "color": "#22383a",
+      "text": {
+        "zh-Hant": {
+          "text": "2\n擇法"
+        },
+        "zh-Hans": {
+          "text": "2\n择法"
+        },
+        "en": {
+          "text": "2\nInvestigation of Principles"
+        },
+        "ja": {
+          "text": "2\n択法",
+          "html": "2<br><ruby>択法<rt>たくほう</rt></ruby>"
+        }
+      },
+      "languages": {}
+    },
+    {
+      "id": "S20-inscription-3",
+      "scene": "S20",
+      "labelKey": "精進",
+      "left": 43.33041,
+      "top": 21.9,
+      "width": 7.62238,
+      "size": 2.6,
+      "sizes": {
+        "zh-Hant": 2.6,
+        "zh-Hans": 2.6,
+        "en": 1.1,
+        "ja": 2.1
+      },
+      "kind": "glow",
+      "anchor": "Actual final physical paper/quiet semantic label area measured from selected plate",
+      "fullWidePaperBox": [
+        42.3,
+        16,
+        5.6,
+        11.8
+      ],
+      "safeBox": {
+        "left": 39.51922,
+        "right": 47.14161,
+        "top": 16,
+        "bottom": 27.8
+      },
+      "color": "#22383a",
+      "text": {
+        "zh-Hant": {
+          "text": "3\n精進"
+        },
+        "zh-Hans": {
+          "text": "3\n精进"
+        },
+        "en": {
+          "text": "3\nEnergy"
+        },
+        "ja": {
+          "text": "3\n精進",
+          "html": "3<br><ruby>精進<rt>しょうじん</rt></ruby>"
+        }
+      },
+      "languages": {}
+    },
+    {
+      "id": "S20-inscription-4",
+      "scene": "S20",
+      "labelKey": "喜",
+      "left": 52.45005,
+      "top": 21.9,
+      "width": 7.62238,
+      "size": 2.6,
+      "sizes": {
+        "zh-Hant": 2.6,
+        "zh-Hans": 2.6,
+        "en": 1.1,
+        "ja": 2.1
+      },
+      "kind": "glow",
+      "anchor": "Actual final physical paper/quiet semantic label area measured from selected plate",
+      "fullWidePaperBox": [
+        49,
+        16,
+        5.6,
+        11.8
+      ],
+      "safeBox": {
+        "left": 48.63886,
+        "right": 56.26124,
+        "top": 16,
+        "bottom": 27.8
+      },
+      "color": "#22383a",
+      "text": {
+        "zh-Hant": {
+          "text": "4\n喜"
+        },
+        "zh-Hans": {
+          "text": "4\n喜"
+        },
+        "en": {
+          "text": "4\nRapture"
+        },
+        "ja": {
+          "text": "4\n喜",
+          "html": "4<br><ruby>喜<rt>き</rt></ruby>"
+        }
+      },
+      "languages": {}
+    },
+    {
+      "id": "S20-inscription-5",
+      "scene": "S20",
+      "labelKey": "息",
+      "left": 61.02523,
+      "top": 21.9,
+      "width": 7.62238,
+      "size": 2.6,
+      "sizes": {
+        "zh-Hant": 2.6,
+        "zh-Hans": 2.6,
+        "en": 1.1,
+        "ja": 2.1
+      },
+      "kind": "glow",
+      "anchor": "Actual final physical paper/quiet semantic label area measured from selected plate",
+      "fullWidePaperBox": [
+        55.3,
+        16,
+        5.6,
+        11.8
+      ],
+      "safeBox": {
+        "left": 57.21404,
+        "right": 64.83642,
+        "top": 16,
+        "bottom": 27.8
+      },
+      "color": "#22383a",
+      "text": {
+        "zh-Hant": {
+          "text": "5\n息"
+        },
+        "zh-Hans": {
+          "text": "5\n息"
+        },
+        "en": {
+          "text": "5\nTranquility"
+        },
+        "ja": {
+          "text": "5\n軽安",
+          "html": "5<br><ruby>軽安<rt>きょうあん</rt></ruby>"
+        }
+      },
+      "languages": {}
+    },
+    {
+      "id": "S20-inscription-6",
+      "scene": "S20",
+      "labelKey": "定",
+      "left": 69.05596,
+      "top": 21.9,
+      "width": 7.62238,
+      "size": 2.6,
+      "sizes": {
+        "zh-Hant": 2.6,
+        "zh-Hans": 2.6,
+        "en": 1.1,
+        "ja": 2.1
+      },
+      "kind": "glow",
+      "anchor": "Actual final physical paper/quiet semantic label area measured from selected plate",
+      "fullWidePaperBox": [
+        61.2,
+        16,
+        5.6,
+        11.8
+      ],
+      "safeBox": {
+        "left": 65.24477,
+        "right": 72.86715,
+        "top": 16,
+        "bottom": 27.8
+      },
+      "color": "#22383a",
+      "text": {
+        "zh-Hant": {
+          "text": "6\n定"
+        },
+        "zh-Hans": {
+          "text": "6\n定"
+        },
+        "en": {
+          "text": "6\nImmersion"
+        },
+        "ja": {
+          "text": "6\n定",
+          "html": "6<br><ruby>定<rt>じょう</rt></ruby>"
+        }
+      },
+      "languages": {}
+    },
+    {
+      "id": "S20-inscription-7",
+      "scene": "S20",
+      "labelKey": "捨",
+      "left": 76.95057,
+      "top": 21.9,
+      "width": 7.62238,
+      "size": 2.6,
+      "sizes": {
+        "zh-Hant": 2.6,
+        "zh-Hans": 2.6,
+        "en": 1.1,
+        "ja": 2.1
+      },
+      "kind": "glow",
+      "anchor": "Actual final physical paper/quiet semantic label area measured from selected plate",
+      "fullWidePaperBox": [
+        67,
+        16,
+        5.6,
+        11.8
+      ],
+      "safeBox": {
+        "left": 73.13938,
+        "right": 80.76176,
+        "top": 16,
+        "bottom": 27.8
+      },
+      "color": "#22383a",
+      "text": {
+        "zh-Hant": {
+          "text": "7\n捨"
+        },
+        "zh-Hans": {
+          "text": "7\n舍"
+        },
+        "en": {
+          "text": "7\nEquanimity"
+        },
+        "ja": {
+          "text": "7\n捨",
+          "html": "7<br><ruby>捨<rt>しゃ</rt></ruby>"
+        }
+      },
+      "languages": {}
+    },
+    {
+      "id": "S21-inscription-1",
+      "scene": "S21",
+      "labelKey": "怒氣升起",
+      "left": 23.81198,
+      "top": 22.2,
+      "width": 23.80729,
+      "size": 2.2,
+      "sizes": {
+        "zh-Hant": 2.2,
+        "zh-Hans": 2.2,
+        "en": 1.8,
+        "ja": 1.8
+      },
+      "kind": "paper",
+      "anchor": "Actual final physical paper/quiet semantic label area measured from selected plate",
+      "fullWidePaperBox": [
+        22,
+        19.9,
+        17.5,
+        9.9
+      ],
+      "safeBox": {
+        "left": 11.90833,
+        "right": 35.71563,
+        "top": 19.9,
+        "bottom": 29.8
+      },
+      "languages": {
+        "en": {
+          "top": 21.7
+        },
+        "ja": {
+          "top": 23.05,
+          "rubyOffset": ".1em"
+        }
+      }
+    },
+    {
+      "id": "S21-inscription-2",
+      "scene": "S21",
+      "labelKey": "抓住刺藤，心生煩惱",
+      "left": 23.81198,
+      "top": 27.15,
+      "width": 23.80729,
+      "size": 1.9,
+      "sizes": {
+        "zh-Hant": 1.9,
+        "zh-Hans": 1.9,
+        "en": 1.5,
+        "ja": 1.3
+      },
+      "kind": "paper",
+      "anchor": "Actual final physical paper/quiet semantic label area measured from selected plate",
+      "fullWidePaperBox": [
+        22,
+        19.9,
+        17.5,
+        9.9
+      ],
+      "safeBox": {
+        "left": 11.90833,
+        "right": 35.71563,
+        "top": 19.9,
+        "bottom": 29.8
+      },
+      "languages": {
+        "ja": {
+          "top": 27.85
+        }
+      }
+    },
+    {
+      "id": "S21-inscription-3",
+      "scene": "S21",
+      "labelKey": "怒氣消融",
+      "left": 77.00427,
+      "top": 22.2,
+      "width": 24.07937,
+      "size": 2.2,
+      "sizes": {
+        "zh-Hant": 2.2,
+        "zh-Hans": 2.2,
+        "en": 1.8,
+        "ja": 1.8
+      },
+      "kind": "paper",
+      "anchor": "Actual final physical paper/quiet semantic label area measured from selected plate",
+      "fullWidePaperBox": [
+        61,
+        19.9,
+        17.7,
+        9.9
+      ],
+      "safeBox": {
+        "left": 64.96458,
+        "right": 89.04396,
+        "top": 19.9,
+        "bottom": 29.8
+      },
+      "languages": {
+        "en": {
+          "top": 21.7
+        },
+        "ja": {
+          "top": 23.05,
+          "rubyOffset": ".1em"
+        }
+      }
+    },
+    {
+      "id": "S21-inscription-4",
+      "scene": "S21",
+      "labelKey": "放下刺藤，心歸平靜",
+      "left": 77.00427,
+      "top": 27.15,
+      "width": 24.07937,
+      "size": 1.9,
+      "sizes": {
+        "zh-Hant": 1.9,
+        "zh-Hans": 1.9,
+        "en": 1.5,
+        "ja": 1.3
+      },
+      "kind": "paper",
+      "anchor": "Actual final physical paper/quiet semantic label area measured from selected plate",
+      "fullWidePaperBox": [
+        61,
+        19.9,
+        17.7,
+        9.9
+      ],
+      "safeBox": {
+        "left": 64.96458,
+        "right": 89.04396,
+        "top": 19.9,
+        "bottom": 29.8
+      },
+      "languages": {
+        "ja": {
+          "top": 27.85
+        }
+      }
+    }
+  ],
+  "teaching": [
+    {
+      "scene": "S02",
+      "overlayId": "S02-0",
+      "x": 3,
+      "y": 68,
+      "width": 48,
+      "languages": {
+        "en": {
+          "fontSizeCqw": 2.9250000000000003,
+          "width": 48
+        },
+        "ja": {
+          "fontSizeCqw": 4.05,
+          "width": 48
+        }
+      }
+    },
+    {
+      "scene": "S03",
+      "overlayId": "S03-0",
+      "x": 50,
+      "y": 20,
+      "width": 47,
+      "languages": {
+        "en": {
+          "fontSizeCqw": 2.9250000000000003,
+          "width": 47
+        },
+        "ja": {
+          "fontSizeCqw": 4.05,
+          "width": 47
+        }
+      }
+    },
+    {
+      "scene": "S04",
+      "overlayId": "S04-0",
+      "x": 26,
+      "y": 80,
+      "width": 49,
+      "languages": {
+        "en": {
+          "fontSizeCqw": 2.9250000000000003,
+          "width": 49
+        },
+        "ja": {
+          "fontSizeCqw": 4.05,
+          "width": 49
+        }
+      }
+    },
+    {
+      "scene": "S05",
+      "overlayId": "S05-0",
+      "x": 10,
+      "y": 20,
+      "width": 23,
+      "languages": {
+        "en": {
+          "fontSizeCqw": 3.2,
+          "width": 35
+        },
+        "ja": {
+          "fontSizeCqw": 4.5,
+          "width": 26
+        }
+      }
+    },
+    {
+      "scene": "S08",
+      "overlayId": "S08-0",
+      "x": 43,
+      "y": 31.8,
+      "width": 22,
+      "languages": {
+        "en": {
+          "fontSizeCqw": 3.2,
+          "width": 18
+        },
+        "ja": {
+          "fontSizeCqw": 4.5,
+          "width": 18
+        }
+      }
+    },
+    {
+      "scene": "S09",
+      "overlayId": "S09-0",
+      "x": 59,
+      "y": 20,
+      "width": 22,
+      "languages": {
+        "en": {
+          "fontSizeCqw": 3.2,
+          "width": 35
+        },
+        "ja": {
+          "fontSizeCqw": 4.5,
+          "width": 26
+        }
+      }
+    },
+    {
+      "scene": "S10",
+      "overlayId": "S10-0",
+      "x": 59,
+      "y": 19,
+      "width": 30,
+      "languages": {
+        "en": {
+          "fontSizeCqw": 2.5,
+          "width": 22
+        },
+        "ja": {
+          "fontSizeCqw": 4.5,
+          "width": 30
+        }
+      }
+    },
+    {
+      "scene": "S18",
+      "overlayId": "S18-0",
+      "x": 40.60813,
+      "y": 20,
+      "width": 25,
+      "languages": {
+        "en": {
+          "fontSizeCqw": 2.7,
+          "width": 20
+        },
+        "ja": {
+          "fontSizeCqw": 4.5,
+          "width": 25
+        }
+      }
+    },
+    {
+      "scene": "S19",
+      "overlayId": "S19-0",
+      "x": 9.601367534999117,
+      "y": 65.2,
+      "width": 13,
+      "languages": {
+        "en": {
+          "fontSizeCqw": 2.6,
+          "width": 16,
+          "x": 6.443522948786108,
+          "y": 65.2
+        },
+        "ja": {
+          "fontSizeCqw": 3.5,
+          "width": 15,
+          "x": 9.165802764486974,
+          "y": 65.2
+        }
+      }
+    },
+    {
+      "scene": "S19",
+      "overlayId": "S19-1",
+      "x": 25.25447647527911,
+      "y": 44.7,
+      "width": 13,
+      "languages": {
+        "en": {
+          "fontSizeCqw": 2.6,
+          "width": 16,
+          "x": 22.096631889066103,
+          "y": 44.7
+        },
+        "ja": {
+          "fontSizeCqw": 3.5,
+          "width": 15,
+          "x": 24.818911704766972,
+          "y": 44.7
+        }
+      }
+    },
+    {
+      "scene": "S19",
+      "overlayId": "S19-2",
+      "x": 45.53546110225057,
+      "y": 19.8,
+      "width": 13,
+      "languages": {
+        "en": {
+          "fontSizeCqw": 2.6,
+          "width": 16,
+          "x": 42.513730506822625,
+          "y": 22.3
+        },
+        "ja": {
+          "fontSizeCqw": 3.5,
+          "width": 15,
+          "x": 45.23601032252349,
+          "y": 20.8
+        }
+      }
+    },
+    {
+      "scene": "S19",
+      "overlayId": "S19-3",
+      "x": 65.54421774765197,
+      "y": 44.6,
+      "width": 13,
+      "languages": {
+        "en": {
+          "fontSizeCqw": 2.6,
+          "width": 16,
+          "x": 62.522487152223995,
+          "y": 44.6
+        },
+        "ja": {
+          "fontSizeCqw": 3.5,
+          "width": 15,
+          "x": 65.24476696792487,
+          "y": 44.6
+        }
+      }
+    },
+    {
+      "scene": "S19",
+      "overlayId": "S19-4",
+      "x": 83.56571012759171,
+      "y": 63.2,
+      "width": 8,
+      "languages": {
+        "en": {
+          "fontSizeCqw": 2.6,
+          "width": 13,
+          "x": 77.22279815700868,
+          "y": 63.2
+        },
+        "ja": {
+          "fontSizeCqw": 3.5,
+          "width": 12,
+          "x": 79.94507797270956,
+          "y": 63.2
+        }
+      }
+    },
+    {
+      "scene": "S22",
+      "overlayId": "S22-0",
+      "x": 40,
+      "y": 15.5,
+      "width": 25,
+      "languages": {
+        "en": {
+          "fontSizeCqw": 2.6,
+          "width": 35
+        },
+        "ja": {
+          "fontSizeCqw": 4.5,
+          "width": 26
+        }
+      }
+    }
+  ],
+  "panelPolygons": {
+    "S13": {
+      "coordinateBasis": "wide-percent",
+      "panels": {
+        "s13-left": [
+          [
+            0,
+            0
+          ],
+          [
+            50,
+            0
+          ],
+          [
+            50,
+            100
+          ],
+          [
+            0,
+            100
+          ]
+        ],
+        "s13-right": [
+          [
+            50,
+            0
+          ],
+          [
+            100,
+            0
+          ],
+          [
+            100,
+            100
+          ],
+          [
+            50,
+            100
+          ]
+        ]
+      }
+    },
+    "S14": {
+      "coordinateBasis": "wide-percent",
+      "panels": {
+        "s14-left": [
+          [
+            0,
+            0
+          ],
+          [
+            50,
+            0
+          ],
+          [
+            50,
+            100
+          ],
+          [
+            0,
+            100
+          ]
+        ],
+        "s14-right": [
+          [
+            50,
+            0
+          ],
+          [
+            100,
+            0
+          ],
+          [
+            100,
+            100
+          ],
+          [
+            50,
+            100
+          ]
+        ]
+      }
+    },
+    "S18": {
+      "coordinateBasis": "wide-percent",
+      "panels": {
+        "s18-left": [
+          [
+            0,
+            0
+          ],
+          [
+            50,
+            0
+          ],
+          [
+            50,
+            100
+          ],
+          [
+            0,
+            100
+          ]
+        ],
+        "s18-right": [
+          [
+            50,
+            0
+          ],
+          [
+            100,
+            0
+          ],
+          [
+            100,
+            100
+          ],
+          [
+            50,
+            100
+          ]
+        ]
+      }
+    },
+    "S11": {
+      "coordinateBasis": "wide-percent",
+      "panels": {
+        "s11-first-four": [
+          [
+            0,
+            0
+          ],
+          [
+            100,
+            0
+          ],
+          [
+            100,
+            53.8
+          ],
+          [
+            37.3,
+            53.8
+          ],
+          [
+            37.3,
+            100
+          ],
+          [
+            0,
+            100
+          ]
+        ],
+        "s11-last-two": [
+          [
+            37.3,
+            53.8
+          ],
+          [
+            100,
+            53.8
+          ],
+          [
+            100,
+            100
+          ],
+          [
+            37.3,
+            100
+          ]
+        ]
+      }
+    },
+    "S12": {
+      "coordinateBasis": "wide-percent",
+      "panels": {
+        "s12-left": [
+          [
+            0,
+            0
+          ],
+          [
+            38.4,
+            0
+          ],
+          [
+            37.2,
+            12
+          ],
+          [
+            37.5,
+            24
+          ],
+          [
+            36.9,
+            38
+          ],
+          [
+            37.3,
+            51
+          ],
+          [
+            36.8,
+            65
+          ],
+          [
+            36.7,
+            79
+          ],
+          [
+            36.2,
+            90
+          ],
+          [
+            35.8,
+            100
+          ],
+          [
+            0,
+            100
+          ]
+        ],
+        "s12-middle": [
+          [
+            38.4,
+            0
+          ],
+          [
+            37.2,
+            12
+          ],
+          [
+            37.5,
+            24
+          ],
+          [
+            36.9,
+            38
+          ],
+          [
+            37.3,
+            51
+          ],
+          [
+            36.8,
+            65
+          ],
+          [
+            36.7,
+            79
+          ],
+          [
+            36.2,
+            90
+          ],
+          [
+            35.8,
+            100
+          ],
+          [
+            60.7,
+            100
+          ],
+          [
+            60.8,
+            90
+          ],
+          [
+            61.1,
+            79
+          ],
+          [
+            61.2,
+            65
+          ],
+          [
+            61.4,
+            51
+          ],
+          [
+            61.5,
+            38
+          ],
+          [
+            61.7,
+            24
+          ],
+          [
+            62.4,
+            12
+          ],
+          [
+            63.5,
+            0
+          ]
+        ],
+        "s12-right": [
+          [
+            63.5,
+            0
+          ],
+          [
+            62.4,
+            12
+          ],
+          [
+            61.7,
+            24
+          ],
+          [
+            61.5,
+            38
+          ],
+          [
+            61.4,
+            51
+          ],
+          [
+            61.2,
+            65
+          ],
+          [
+            61.1,
+            79
+          ],
+          [
+            60.8,
+            90
+          ],
+          [
+            60.7,
+            100
+          ],
+          [
+            100,
+            100
+          ],
+          [
+            100,
+            0
+          ]
+        ]
+      }
+    },
+    "S15": {
+      "coordinateBasis": "wide-percent",
+      "panels": {
+        "s15-body-mind": [
+          [
+            41.5,
+            27.4
+          ],
+          [
+            53,
+            27.4
+          ],
+          [
+            52.9,
+            75.7
+          ],
+          [
+            40.3,
+            75.7
+          ]
+        ],
+        "s15-food-without-food": [
+          [
+            53,
+            27.4
+          ],
+          [
+            64.85,
+            27.4
+          ],
+          [
+            64.85,
+            76.5
+          ],
+          [
+            52.9,
+            75.7
+          ]
+        ],
+        "s15-desire-without-desire": [
+          [
+            64.85,
+            27.4
+          ],
+          [
+            76.9,
+            27.4
+          ],
+          [
+            77.8,
+            77
+          ],
+          [
+            64.85,
+            76.5
+          ]
+        ]
+      }
+    },
+    "S21": {
+      "coordinateBasis": "wide-percent",
+      "panels": {
+        "s21-left": [
+          [
+            0,
+            0
+          ],
+          [
+            50,
+            0
+          ],
+          [
+            50,
+            100
+          ],
+          [
+            0,
+            100
+          ]
+        ],
+        "s21-right": [
+          [
+            50,
+            0
+          ],
+          [
+            100,
+            0
+          ],
+          [
+            100,
+            100
+          ],
+          [
+            50,
+            100
+          ]
+        ]
+      }
+    }
+  }
+}

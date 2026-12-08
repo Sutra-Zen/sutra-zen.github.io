@@ -21,7 +21,7 @@ const from = params.get('from') || 'map';
 const booksById = new Map(CATALOG.map(b => [b.id, b]));
 const catalogBase = new URL('../play/collection/catalog.js', import.meta.url);
 const prefLang = params.get('lang') ? normalizeLang(params.get('lang')) : loadPrefs().lang;
-const MULTILINGUAL_BOOKS = new Set(['four-truths', 'five-aggregates', 'six-senses', 'twelve-links', 'eightfold-path', 'four-purities-six-recollections']);
+const MULTILINGUAL_BOOKS = new Set(['four-truths', 'five-aggregates', 'six-senses', 'twelve-links', 'eightfold-path', 'four-purities-six-recollections', 'mindfulness', 'four-fruits-ten-fetters']);
 const activeLang = MULTILINGUAL_BOOKS.has(bookId) ? prefLang : 'zh-Hant';
 
 const READER_UI = {
@@ -29,7 +29,7 @@ const READER_UI = {
     backMap: '← 回到地圖',
     backShelf: '← 回到書架',
     backCity: '← 回到城池',
-    bookTitle: { 'four-truths': '四聖諦', 'five-aggregates': '五陰', 'six-senses': '六處', 'twelve-links': '十二因緣', 'eightfold-path': '八正道與十善業道', 'four-purities-six-recollections': '四不壞淨與六念' },
+    bookTitle: { 'four-truths': '四聖諦', 'five-aggregates': '五陰', 'six-senses': '六處', 'twelve-links': '十二因緣', 'eightfold-path': '八正道與十善業道', 'four-purities-six-recollections': '四不壞淨與六念', 'mindfulness': '四念處與四顛倒', 'four-fruits-ten-fetters': '四向四果與十結' },
     siteName: '佛陀的解憂之旅',
     autoPlay: '自動播放',
     autoPause: '暫停播放',
@@ -52,7 +52,7 @@ const READER_UI = {
     backMap: '← 回到地图',
     backShelf: '← 回到书架',
     backCity: '← 回到城池',
-    bookTitle: { 'four-truths': '四圣谛', 'five-aggregates': '五阴', 'six-senses': '六处', 'twelve-links': '十二因缘', 'eightfold-path': '八正道与十善业道', 'four-purities-six-recollections': '四不坏净与六念' },
+    bookTitle: { 'four-truths': '四圣谛', 'five-aggregates': '五阴', 'six-senses': '六处', 'twelve-links': '十二因缘', 'eightfold-path': '八正道与十善业道', 'four-purities-six-recollections': '四不坏净与六念', 'mindfulness': '四念处与四颠倒', 'four-fruits-ten-fetters': '四向四果与十结' },
     siteName: '佛陀的解忧之旅',
     autoPlay: '自动播放',
     autoPause: '暂停播放',
@@ -75,7 +75,7 @@ const READER_UI = {
     backMap: '← Map',
     backShelf: '← Bookshelf',
     backCity: '← City',
-    bookTitle: { 'four-truths': 'The Four Noble Truths', 'five-aggregates': 'The Five Aggregates', 'six-senses': 'The Six Sense Fields', 'twelve-links': 'Dependent Origination', 'eightfold-path': 'The Noble Eightfold Path and Ten Skillful Actions', 'four-purities-six-recollections': 'Four Unshakable Purities and Six Recollections' },
+    bookTitle: { 'four-truths': 'The Four Noble Truths', 'five-aggregates': 'The Five Aggregates', 'six-senses': 'The Six Sense Fields', 'twelve-links': 'Dependent Origination', 'eightfold-path': 'The Noble Eightfold Path and Ten Skillful Actions', 'four-purities-six-recollections': 'Four Unshakable Purities and Six Recollections', 'mindfulness': 'Four Kinds of Mindfulness Meditation and Four Distortions', 'four-fruits-ten-fetters': 'Four Paths, Four Fruits, and Ten Fetters' },
     siteName: 'SutraZen',
     autoPlay: 'Auto-Play',
     autoPause: 'Pause',
@@ -98,7 +98,7 @@ const READER_UI = {
     backMap: '← マップへ',
     backShelf: '← 本棚へ',
     backCity: '← 城へ',
-    bookTitle: { 'four-truths': '四聖諦', 'five-aggregates': '五蘊', 'six-senses': '六処', 'twelve-links': '十二縁起', 'eightfold-path': '八正道と十善業道', 'four-purities-six-recollections': '四不壊浄と六念' },
+    bookTitle: { 'four-truths': '四聖諦', 'five-aggregates': '五蘊', 'six-senses': '六処', 'twelve-links': '十二縁起', 'eightfold-path': '八正道と十善業道', 'four-purities-six-recollections': '四不壊浄と六念', 'mindfulness': '四念処と四顛倒', 'four-fruits-ten-fetters': '四向四果と十結' },
     siteName: 'SutraZen',
     autoPlay: '自動再生',
     autoPause: '一時停止',

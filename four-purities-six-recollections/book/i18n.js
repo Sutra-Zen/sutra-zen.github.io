@@ -7887,9 +7887,9 @@ window.FOUR_PURITIES_I18N = (() => {
       "kind": "sign",
       "labelKey": "親近善友",
       "originalText": "親近善友",
-      "left": 14.545,
-      "top": 23.884,
-      "width": 15.512,
+      "left": 14.752727,
+      "top": 23.883375,
+      "width": 15.580818,
       "size": 2.8,
       "sizes": {
         "zh-Hant": 2.8,
@@ -7898,20 +7898,20 @@ window.FOUR_PURITIES_I18N = (() => {
         "ja": 2.0
       },
       "safeBox": [
-        6.789,
-        19.975,
-        22.301,
-        27.792
+        6.962318,
+        19.975186,
+        22.543136,
+        27.791563
       ],
       "blankBox": [
-        6.789,
-        19.975,
-        22.301,
-        27.792
+        6.962318,
+        19.975186,
+        22.543136,
+        27.791563
       ],
       "labelCenter": [
-        14.545,
-        23.884
+        14.752727,
+        23.883375
       ],
       "sourceCoordinateBasis": "actual original-aspect central frame, percentages",
       "text": {
@@ -7925,7 +7925,7 @@ window.FOUR_PURITIES_I18N = (() => {
       },
       "languages": {
         "en": {
-          "top": 24.084
+          "top": 24.083375
         }
       }
     },
@@ -7935,9 +7935,9 @@ window.FOUR_PURITIES_I18N = (() => {
       "kind": "sign",
       "labelKey": "聽聞正法",
       "originalText": "聽聞正法",
-      "left": 12.745,
-      "top": 71.774,
-      "width": 18.697,
+      "left": 12.571412,
+      "top": 71.898263,
+      "width": 18.558486,
       "size": 2.8,
       "sizes": {
         "zh-Hant": 2.8,
@@ -7946,20 +7946,20 @@ window.FOUR_PURITIES_I18N = (() => {
         "ja": 2.3
       },
       "safeBox": [
-        3.396,
-        68.114,
-        22.093,
-        75.434
+        3.292169,
+        68.238213,
+        21.850655,
+        75.558313
       ],
       "blankBox": [
-        3.396,
-        68.114,
-        22.093,
-        75.434
+        3.292169,
+        68.238213,
+        21.850655,
+        75.558313
       ],
       "labelCenter": [
-        12.745,
-        71.774
+        12.571412,
+        71.898263
       ],
       "sourceCoordinateBasis": "actual original-aspect central frame, percentages",
       "text": {
@@ -8001,9 +8001,9 @@ window.FOUR_PURITIES_I18N = (() => {
       "kind": "sign",
       "labelKey": "內正思惟",
       "originalText": "內正思惟",
-      "left": 57.375,
-      "top": 27.481,
-      "width": 16.828,
+      "left": 57.374921,
+      "top": 27.419355,
+      "width": 17.312021,
       "size": 2.8,
       "sizes": {
         "zh-Hant": 2.8,
@@ -8012,20 +8012,20 @@ window.FOUR_PURITIES_I18N = (() => {
         "ja": 2.5
       },
       "safeBox": [
-        48.961,
-        23.697,
-        65.789,
-        31.266
+        48.71891,
+        23.945409,
+        66.030931,
+        30.8933
       ],
       "blankBox": [
-        48.961,
-        23.697,
-        65.789,
-        31.266
+        48.71891,
+        23.945409,
+        66.030931,
+        30.8933
       ],
       "labelCenter": [
-        57.375,
-        27.481
+        57.374921,
+        27.419355
       ],
       "sourceCoordinateBasis": "actual original-aspect central frame, percentages",
       "text": {
@@ -8040,6 +8040,9 @@ window.FOUR_PURITIES_I18N = (() => {
       "languages": {
         "en": {
           "opticalCenter": true
+        },
+        "ja": {
+          "top": 27.819355
         }
       }
     },
@@ -8049,9 +8052,9 @@ window.FOUR_PURITIES_I18N = (() => {
       "kind": "sign",
       "labelKey": "法次法向",
       "originalText": "法次法向",
-      "left": 91.653,
-      "top": 55.956,
-      "width": 13.226,
+      "left": 91.791217,
+      "top": 56.327543,
+      "width": 13.157136,
       "size": 2.8,
       "sizes": {
         "zh-Hant": 2.8,
@@ -8060,20 +8063,20 @@ window.FOUR_PURITIES_I18N = (() => {
         "ja": 2.0
       },
       "safeBox": [
-        85.04,
-        49.38,
-        98.266,
-        62.531
+        85.212649,
+        50.372208,
+        98.369785,
+        62.282878
       ],
       "blankBox": [
-        85.04,
-        49.38,
-        98.266,
-        62.531
+        85.212649,
+        50.372208,
+        98.369785,
+        62.282878
       ],
       "labelCenter": [
-        91.653,
-        55.956
+        91.791217,
+        56.327543
       ],
       "sourceCoordinateBasis": "actual original-aspect central frame, percentages",
       "text": {
@@ -8099,9 +8102,9 @@ window.FOUR_PURITIES_I18N = (() => {
       "kind": "sign",
       "labelKey": "念法",
       "originalText": "念法",
-      "left": 21.881,
-      "top": 41.936,
-      "width": 17.453,
+      "left": 21.802734,
+      "top": 41.563276,
+      "width": 17.389468,
       "size": 2.55,
       "sizes": {
         "zh-Hant": 2.55,
@@ -8110,20 +8113,20 @@ window.FOUR_PURITIES_I18N = (() => {
         "ja": 2.2
       },
       "safeBox": [
-        13.155,
-        37.965,
-        30.608,
-        45.906
+        13.108,
+        37.841191,
+        30.497468,
+        45.28536
       ],
       "blankBox": [
-        13.155,
-        37.965,
-        30.608,
-        45.906
+        13.108,
+        37.841191,
+        30.497468,
+        45.28536
       ],
       "labelCenter": [
-        21.881,
-        41.936
+        21.802734,
+        41.563276
       ],
       "sourceCoordinateBasis": "actual original-aspect central frame, percentages",
       "text": {
@@ -8137,10 +8140,10 @@ window.FOUR_PURITIES_I18N = (() => {
       },
       "languages": {
         "ja": {
-          "top": 42.336
+          "top": 41.963276
         },
         "en": {
-          "top": 42.136
+          "top": 41.763276
         }
       }
     },
@@ -8150,9 +8153,9 @@ window.FOUR_PURITIES_I18N = (() => {
       "kind": "sign",
       "labelKey": "念天",
       "originalText": "念天",
-      "left": 64.405,
-      "top": 21.402,
-      "width": 13.99,
+      "left": 64.202554,
+      "top": 21.464019,
+      "width": 14.202554,
       "size": 2.55,
       "sizes": {
         "zh-Hant": 2.55,
@@ -8161,20 +8164,20 @@ window.FOUR_PURITIES_I18N = (() => {
         "ja": 2.2
       },
       "safeBox": [
-        57.41,
-        17.494,
-        71.4,
-        25.31
+        57.101277,
+        17.990074,
+        71.303831,
+        24.937965
       ],
       "blankBox": [
-        57.41,
-        17.494,
-        71.4,
-        25.31
+        57.101277,
+        17.990074,
+        71.303831,
+        24.937965
       ],
       "labelCenter": [
-        64.405,
-        21.402
+        64.202554,
+        21.464019
       ],
       "sourceCoordinateBasis": "actual original-aspect central frame, percentages",
       "text": {
@@ -8188,10 +8191,10 @@ window.FOUR_PURITIES_I18N = (() => {
       },
       "languages": {
         "ja": {
-          "top": 21.802
+          "top": 21.864019
         },
         "en": {
-          "top": 21.602
+          "top": 21.664019
         }
       }
     },
@@ -8201,9 +8204,9 @@ window.FOUR_PURITIES_I18N = (() => {
       "kind": "sign",
       "labelKey": "念僧",
       "originalText": "念僧",
-      "left": 81.269,
-      "top": 49.38,
-      "width": 17.661,
+      "left": 81.141697,
+      "top": 49.255583,
+      "width": 17.597311,
       "size": 2.55,
       "sizes": {
         "zh-Hant": 2.55,
@@ -8212,20 +8215,20 @@ window.FOUR_PURITIES_I18N = (() => {
         "ja": 2.2
       },
       "safeBox": [
-        72.439,
-        45.409,
-        90.1,
-        53.35
+        72.343042,
+        45.533499,
+        89.940353,
+        52.977667
       ],
       "blankBox": [
-        72.439,
-        45.409,
-        90.1,
-        53.35
+        72.343042,
+        45.533499,
+        89.940353,
+        52.977667
       ],
       "labelCenter": [
-        81.269,
-        49.38
+        81.141697,
+        49.255583
       ],
       "sourceCoordinateBasis": "actual original-aspect central frame, percentages",
       "text": {
@@ -8239,10 +8242,10 @@ window.FOUR_PURITIES_I18N = (() => {
       },
       "languages": {
         "ja": {
-          "top": 49.78
+          "top": 49.655583
         },
         "en": {
-          "top": 49.58
+          "top": 49.455583
         }
       }
     },
@@ -8252,9 +8255,9 @@ window.FOUR_PURITIES_I18N = (() => {
       "kind": "sign",
       "labelKey": "念佛",
       "originalText": "念佛",
-      "left": 15.337,
-      "top": 57.817,
-      "width": 16.552,
+      "left": 49.411113,
+      "top": 47.084367,
+      "width": 22.169841,
       "size": 2.55,
       "sizes": {
         "zh-Hant": 2.55,
@@ -8263,20 +8266,20 @@ window.FOUR_PURITIES_I18N = (() => {
         "ja": 2.2
       },
       "safeBox": [
-        7.061,
-        53.722,
-        23.613,
-        61.911
+        38.326193,
+        43.796526,
+        60.496034,
+        50.372208
       ],
       "blankBox": [
-        7.061,
-        53.722,
-        23.613,
-        61.911
+        38.326193,
+        43.796526,
+        60.496034,
+        50.372208
       ],
       "labelCenter": [
-        15.337,
-        57.817
+        49.411113,
+        47.084367
       ],
       "sourceCoordinateBasis": "actual original-aspect central frame, percentages",
       "text": {
@@ -8290,10 +8293,10 @@ window.FOUR_PURITIES_I18N = (() => {
       },
       "languages": {
         "ja": {
-          "top": 58.217
+          "top": 47.484367
         },
         "en": {
-          "top": 58.017
+          "top": 47.284367
         }
       }
     },
@@ -8303,9 +8306,9 @@ window.FOUR_PURITIES_I18N = (() => {
       "kind": "sign",
       "labelKey": "念施",
       "originalText": "念施",
-      "left": 15.787,
-      "top": 70.596,
-      "width": 18.7,
+      "left": 50.069281,
+      "top": 70.781638,
+      "width": 13.094062,
       "size": 2.55,
       "sizes": {
         "zh-Hant": 2.55,
@@ -8314,20 +8317,20 @@ window.FOUR_PURITIES_I18N = (() => {
         "ja": 2.2
       },
       "safeBox": [
-        6.437,
-        67.494,
-        25.137,
-        73.697
+        43.52225,
+        67.369727,
+        56.616312,
+        74.193548
       ],
       "blankBox": [
-        6.437,
-        67.494,
-        25.137,
-        73.697
+        43.52225,
+        67.369727,
+        56.616312,
+        74.193548
       ],
       "labelCenter": [
-        15.787,
-        70.596
+        50.069281,
+        70.781638
       ],
       "sourceCoordinateBasis": "actual original-aspect central frame, percentages",
       "text": {
@@ -8341,7 +8344,7 @@ window.FOUR_PURITIES_I18N = (() => {
       },
       "languages": {
         "ja": {
-          "top": 71.096,
+          "top": 71.281638,
           "shortLandscape": {
             "pictureAnchored": true
           }
@@ -8354,9 +8357,9 @@ window.FOUR_PURITIES_I18N = (() => {
       "kind": "sign",
       "labelKey": "念戒",
       "originalText": "念戒",
-      "left": 81.65,
-      "top": 70.596,
-      "width": 18.699,
+      "left": 81.418821,
+      "top": 69.789082,
+      "width": 17.874434,
       "size": 2.55,
       "sizes": {
         "zh-Hant": 2.55,
@@ -8365,20 +8368,20 @@ window.FOUR_PURITIES_I18N = (() => {
         "ja": 2.2
       },
       "safeBox": [
-        72.301,
-        67.494,
-        91.0,
-        73.697
+        72.481604,
+        66.377171,
+        90.356038,
+        73.200993
       ],
       "blankBox": [
-        72.301,
-        67.494,
-        91.0,
-        73.697
+        72.481604,
+        66.377171,
+        90.356038,
+        73.200993
       ],
       "labelCenter": [
-        81.65,
-        70.596
+        81.418821,
+        69.789082
       ],
       "sourceCoordinateBasis": "actual original-aspect central frame, percentages",
       "text": {
@@ -8392,7 +8395,7 @@ window.FOUR_PURITIES_I18N = (() => {
       },
       "languages": {
         "ja": {
-          "top": 71.096,
+          "top": 70.289082,
           "shortLandscape": {
             "pictureAnchored": true
           }
@@ -8413,7 +8416,7 @@ window.FOUR_PURITIES_I18N = (() => {
           "y": 22.5,
           "shortLandscape": {
             "x": 83.3,
-            "y": 23.8
+            "y": 22.9
           }
         },
         "zh-Hans": {
@@ -8421,7 +8424,7 @@ window.FOUR_PURITIES_I18N = (() => {
           "y": 22.5,
           "shortLandscape": {
             "x": 83.3,
-            "y": 23.8
+            "y": 22.9
           }
         },
         "en": {
@@ -8430,12 +8433,14 @@ window.FOUR_PURITIES_I18N = (() => {
           "width": 57,
           "fontSizeCqw": 3.8,
           "shortLandscape": {
-            "y": 20.2
+            "y": 24,
+            "x": 84,
+            "width": 30
           }
         },
         "ja": {
-          "x": 74,
-          "y": 24,
+          "x": 87.3,
+          "y": 23,
           "width": 22,
           "fontSizeCqw": 5.2,
           "shortLandscape": {
@@ -8549,20 +8554,25 @@ window.FOUR_PURITIES_I18N = (() => {
       "width": 22,
       "languages": {
         "zh-Hant": {
-          "y": 38
+          "y": 59,
+          "x": 16
         },
         "zh-Hans": {
-          "y": 38
+          "y": 59,
+          "x": 16
         },
         "en": {
-          "x": 52,
-          "y": 36,
-          "width": 62,
-          "fontSizeCqw": 4.8
+          "x": 14.5,
+          "y": 59.8,
+          "width": 30,
+          "fontSizeCqw": 4.8,
+          "portrait": {
+            "y": 81.4
+          }
         },
         "ja": {
-          "x": 50,
-          "y": 38.5,
+          "x": 18,
+          "y": 59,
           "width": 32,
           "fontSizeCqw": 7
         }
@@ -9002,393 +9012,403 @@ window.FOUR_PURITIES_I18N = (() => {
       "scene": "S02",
       "regions": [
         {
-          "id": "owl-head",
-          "panel": null,
-          "percentXYXY": [
-            24.4,
-            21.4,
-            36.3,
-            39.1
-          ]
-        },
-        {
-          "id": "owl-body",
-          "panel": null,
-          "percentXYXY": [
-            25.2,
-            35.2,
-            36.6,
-            55.8
-          ]
-        },
-        {
-          "id": "owl-folded-right-wing",
-          "panel": null,
-          "percentXYXY": [
-            32.3,
-            34.5,
-            41.4,
-            63.1
-          ]
-        },
-        {
           "id": "owl-face",
           "panel": null,
           "percentXYXY": [
-            25.278,
-            21.96,
-            35.735,
-            37.345
+            25.1,
+            22.0,
+            35.4,
+            36.7
           ]
         },
         {
           "id": "owl-left-eye",
           "panel": null,
           "percentXYXY": [
-            29.572,
-            28.66,
-            31.649,
-            32.258
+            29.0,
+            28.2,
+            31.5,
+            32.3
           ]
         },
         {
           "id": "owl-right-eye",
           "panel": null,
           "percentXYXY": [
-            33.242,
-            28.66,
-            34.765,
-            32.01
+            32.5,
+            28.0,
+            34.4,
+            32.2
           ]
         },
         {
-          "id": "owl-left-wing",
+          "id": "owl-beak",
           "panel": null,
           "percentXYXY": [
-            15.8,
-            34.8,
-            28,
-            51.3
+            31.5,
+            31.7,
+            33.8,
+            35.4
           ]
         },
         {
-          "id": "owl-lantern-gripping-wing-tip",
+          "id": "owl-torso",
           "panel": null,
           "percentXYXY": [
-            18.977,
-            39.454,
-            21.401,
-            44.789
+            26.0,
+            35.2,
+            35.6,
+            54.7
           ]
         },
         {
-          "id": "owl-talons-on-gunwale",
+          "id": "owl-folded-wing",
           "panel": null,
           "percentXYXY": [
-            25.8,
-            52.3,
-            34,
-            60.5
+            32.2,
+            35.1,
+            40.5,
+            60.8
           ]
         },
         {
-          "id": "lantern",
+          "id": "owl-lantern-wing-upper",
           "panel": null,
           "percentXYXY": [
-            16.83,
-            43.3,
-            23.547,
-            64.02
+            17.1,
+            35.7,
+            27.8,
+            43.8
+          ]
+        },
+        {
+          "id": "owl-lantern-wing-feathers",
+          "panel": null,
+          "percentXYXY": [
+            20.1,
+            42.5,
+            27.8,
+            49.4
+          ]
+        },
+        {
+          "id": "owl-lantern-grip",
+          "panel": null,
+          "percentXYXY": [
+            18.8,
+            41.9,
+            21.7,
+            47.1
+          ]
+        },
+        {
+          "id": "owl-talons",
+          "panel": null,
+          "percentXYXY": [
+            27.4,
+            53.6,
+            33.8,
+            59.3
+          ]
+        },
+        {
+          "id": "lantern-body-and-loop",
+          "panel": null,
+          "percentXYXY": [
+            16.5,
+            45.8,
+            23.7,
+            63.4
           ]
         },
         {
           "id": "compass",
           "panel": null,
           "percentXYXY": [
-            42.66,
-            43.548,
-            48.961,
-            56.452
+            42.3,
+            42.9,
+            49.0,
+            55.7
           ]
         },
         {
-          "id": "cat-whole-cap-robe-tail",
+          "id": "cat-cap-and-tassel",
           "panel": null,
           "percentXYXY": [
-            48.061,
-            34.119,
-            65.789,
-            66.873
+            51.3,
+            34.2,
+            61.9,
+            44.9
           ]
         },
         {
-          "id": "cat-cap",
+          "id": "cat-face-ears",
           "panel": null,
           "percentXYXY": [
-            51.385,
-            34.119,
-            61.911,
-            45.037
-          ]
-        },
-        {
-          "id": "cat-face",
-          "panel": null,
-          "percentXYXY": [
-            51.385,
-            38.337,
-            60.318,
-            51.489
+            50.9,
+            38.7,
+            60.4,
+            51.5
           ]
         },
         {
           "id": "cat-left-eye",
           "panel": null,
           "percentXYXY": [
-            52.008,
-            44.169,
-            53.947,
-            47.767
+            52.0,
+            43.8,
+            53.9,
+            47.0
           ]
         },
         {
           "id": "cat-right-eye",
           "panel": null,
           "percentXYXY": [
-            55.263,
-            43.921,
-            57.34,
-            47.767
-          ]
-        },
-        {
-          "id": "cat-ears",
-          "panel": null,
-          "percentXYXY": [
-            51.316,
-            37.841,
-            60.041,
-            44.169
+            55.0,
+            43.7,
+            57.0,
+            47.0
           ]
         },
         {
           "id": "cat-left-map-paw",
           "panel": null,
           "percentXYXY": [
-            48.269,
-            55.335,
-            50.415,
-            60.298
+            48.4,
+            55.0,
+            50.8,
+            59.6
           ]
         },
         {
           "id": "cat-right-map-paw",
           "panel": null,
           "percentXYXY": [
-            56.302,
-            55.707,
-            58.864,
-            60.67
+            56.1,
+            56.0,
+            58.5,
+            60.4
           ]
         },
         {
-          "id": "map",
+          "id": "cat-map",
           "panel": null,
           "percentXYXY": [
-            47.715,
-            50.62,
-            58.102,
-            63.027
+            49.4,
+            52.8,
+            57.2,
+            61.8
+          ]
+        },
+        {
+          "id": "cat-robe-left",
+          "panel": null,
+          "percentXYXY": [
+            48.3,
+            51.1,
+            55.9,
+            65.7
+          ]
+        },
+        {
+          "id": "cat-robe-right",
+          "panel": null,
+          "percentXYXY": [
+            57.8,
+            50.5,
+            62.8,
+            65.7
           ]
         },
         {
           "id": "cat-tail",
           "panel": null,
           "percentXYXY": [
-            61.841,
-            42.556,
-            65.789,
-            64.516
+            62.0,
+            42.2,
+            65.6,
+            63.8
           ]
         },
         {
-          "id": "rabbit-head",
+          "id": "rabbit-two-ears",
           "panel": null,
           "percentXYXY": [
-            65.927,
-            37.717,
-            75.068,
-            51.117
-          ]
-        },
-        {
-          "id": "rabbit-body",
-          "panel": null,
-          "percentXYXY": [
-            65.165,
-            49.007,
-            75.068,
-            64.764
-          ]
-        },
-        {
-          "id": "rabbit-raised-far-forearm",
-          "panel": null,
-          "percentXYXY": [
-            72.021,
-            47.395,
-            78.599,
-            54.963
-          ]
-        },
-        {
-          "id": "rabbit-seated-haunch",
-          "panel": null,
-          "percentXYXY": [
-            65.096,
-            58.809,
-            70.151,
-            64.888
+            69.2,
+            28.6,
+            76.6,
+            42.9
           ]
         },
         {
           "id": "rabbit-face",
           "panel": null,
           "percentXYXY": [
-            66.62,
-            39.454,
-            75.068,
-            50.62
-          ]
-        },
-        {
-          "id": "rabbit-ears",
-          "panel": null,
-          "percentXYXY": [
-            68.351,
-            29.653,
-            77.076,
-            42.308
+            67.4,
+            40.1,
+            74.7,
+            50.4
           ]
         },
         {
           "id": "rabbit-left-eye",
           "panel": null,
           "percentXYXY": [
-            67.589,
-            43.176,
-            68.766,
-            46.03
+            67.8,
+            43.1,
+            69.2,
+            45.8
           ]
         },
         {
           "id": "rabbit-right-eye",
           "panel": null,
           "percentXYXY": [
-            70.151,
-            43.176,
-            71.882,
-            46.526
+            70.6,
+            43.1,
+            72.2,
+            45.8
           ]
         },
         {
-          "id": "rabbit-far-oar-paw",
+          "id": "rabbit-two-connected-forearms",
           "panel": null,
           "percentXYXY": [
-            75.483,
-            43.921,
-            79.707,
-            48.759
+            65.9,
+            49.5,
+            74.8,
+            61.7
           ]
         },
         {
-          "id": "rabbit-near-oar-paw",
+          "id": "rabbit-upper-oar-grip",
           "panel": null,
           "percentXYXY": [
-            67.174,
-            55.831,
-            70.636,
-            60.918
+            66.2,
+            52.5,
+            69.0,
+            56.9
           ]
         },
         {
-          "id": "boat-complete",
+          "id": "rabbit-lower-oar-grip",
           "panel": null,
           "percentXYXY": [
-            25.625,
-            46.898,
-            82.131,
-            86.725
+            70.2,
+            57.3,
+            73.1,
+            62.4
+          ]
+        },
+        {
+          "id": "rabbit-seated-body",
+          "panel": null,
+          "percentXYXY": [
+            65.1,
+            59.0,
+            70.8,
+            64.1
+          ]
+        },
+        {
+          "id": "single-oar-shaft-upper",
+          "panel": null,
+          "percentXYXY": [
+            67.4,
+            54.9,
+            71.0,
+            61.9
+          ]
+        },
+        {
+          "id": "single-oar-shaft-middle",
+          "panel": null,
+          "percentXYXY": [
+            70.9,
+            61.8,
+            75.1,
+            69.1
+          ]
+        },
+        {
+          "id": "single-oar-shaft-lower",
+          "panel": null,
+          "percentXYXY": [
+            75.0,
+            68.9,
+            79.5,
+            76.3
+          ]
+        },
+        {
+          "id": "single-oar-one-blade",
+          "panel": null,
+          "percentXYXY": [
+            78.0,
+            74.2,
+            87.5,
+            84.0
+          ]
+        },
+        {
+          "id": "boat-visible-bow",
+          "panel": null,
+          "percentXYXY": [
+            25.7,
+            57.4,
+            30.6,
+            72.7
           ]
         },
         {
           "id": "boat-near-gunwale",
           "panel": null,
           "percentXYXY": [
-            25.763,
-            58.809,
-            75.206,
-            71.588
+            29.5,
+            59.2,
+            68.1,
+            69.0
           ]
         },
         {
           "id": "boat-far-gunwale",
           "panel": null,
           "percentXYXY": [
-            64.681,
-            46.898,
-            82.27,
-            52.481
+            63.4,
+            47.0,
+            81.7,
+            53.2
           ]
         },
         {
-          "id": "boat-interior-occlusion",
+          "id": "boat-front-hull-upper",
           "panel": null,
           "percentXYXY": [
-            40.929,
-            57.32,
-            66.412,
-            67.99
+            30.2,
+            67.7,
+            73.9,
+            79.4
           ]
         },
         {
-          "id": "near-oar-shaft",
+          "id": "boat-front-hull-bottom",
           "panel": null,
           "percentXYXY": [
-            68.974,
-            59.057,
-            81.993,
-            77.171
+            34.0,
+            79.2,
+            65.7,
+            84.4
           ]
         },
         {
-          "id": "near-oar-blade",
+          "id": "boat-visible-stern",
           "panel": null,
           "percentXYXY": [
-            78.807,
-            74.318,
-            87.602,
-            85.112
-          ]
-        },
-        {
-          "id": "far-oar-shaft",
-          "panel": null,
-          "percentXYXY": [
-            74.722,
-            41.191,
-            88.71,
-            48.635
-          ]
-        },
-        {
-          "id": "far-oar-blade",
-          "panel": null,
-          "percentXYXY": [
-            86.424,
-            37.841,
-            96.258,
-            45.037
+            73.5,
+            64.0,
+            78.2,
+            74.3
           ]
         }
       ]
@@ -10792,563 +10812,693 @@ window.FOUR_PURITIES_I18N = (() => {
       "scene": "S08",
       "regions": [
         {
-          "id": "human-Buddha-face-ears-hair-ushnisha",
+          "id": "human-Buddha-hair-ushnisha-face-ears",
           "panel": null,
           "percentXYXY": [
-            44.875,
-            3.35,
-            55.125,
-            26.303
+            45.0,
+            4.3,
+            54.6,
+            26.1
           ]
         },
         {
-          "id": "human-Buddha-two-eyelids",
+          "id": "human-Buddha-left-eyelid",
           "panel": null,
           "percentXYXY": [
-            46.953,
-            15.385,
-            52.909,
-            18.362
+            47.0,
+            15.1,
+            49.1,
+            17.7
           ]
         },
         {
-          "id": "glowing-book-map-only-pages",
+          "id": "human-Buddha-right-eyelid",
           "panel": null,
           "percentXYXY": [
-            11.562,
-            17.246,
-            32.547,
-            37.345
+            50.8,
+            15.1,
+            53.0,
+            17.7
           ]
         },
         {
-          "id": "deer-face-and-two-ears",
+          "id": "human-Buddha-left-robe-shoulder",
           "panel": null,
           "percentXYXY": [
-            73.547,
-            25.186,
-            79.919,
-            32.258
+            36.0,
+            29.8,
+            43.7,
+            41.9
           ]
         },
         {
-          "id": "deer-full-antlers",
+          "id": "human-Buddha-right-robe-shoulder",
           "panel": null,
           "percentXYXY": [
-            73.27,
-            19.107,
-            80.196,
-            27.667
+            56.7,
+            29.8,
+            61.7,
+            42.1
           ]
         },
         {
-          "id": "deer-two-prayer-forearms-hoof-tips",
+          "id": "open-Dharma-book-pages",
           "panel": null,
           "percentXYXY": [
-            74.171,
-            30.645,
-            79.226,
-            38.462
+            11.8,
+            17.0,
+            32.3,
+            36.5
           ]
         },
         {
-          "id": "deer-robe-and-two-hindlegs",
+          "id": "deer-antlers-ears-face",
           "panel": null,
           "percentXYXY": [
-            74.725,
-            36.352,
-            79.988,
-            44.541
+            73.2,
+            19.5,
+            80.5,
+            31.8
           ]
         },
         {
-          "id": "elephant-head-and-both-ears",
+          "id": "deer-two-prayer-forearms-hooves",
           "panel": null,
           "percentXYXY": [
-            80.057,
-            21.96,
-            88.992,
-            36.104
+            74.0,
+            30.9,
+            78.8,
+            37.3
           ]
         },
         {
-          "id": "elephant-separate-trunk-and-tusks",
+          "id": "deer-robe-two-hindlegs",
           "panel": null,
           "percentXYXY": [
-            80.404,
-            27.295,
-            84.767,
-            35.732
+            74.5,
+            36.6,
+            79.9,
+            44.1
           ]
         },
         {
-          "id": "elephant-two-connected-prayer-forearms",
+          "id": "elephant-head-two-ears",
           "panel": null,
           "percentXYXY": [
-            81.72,
-            32.258,
-            87.953,
-            40.074
+            80.3,
+            22.0,
+            89.1,
+            34.8
           ]
         },
         {
-          "id": "elephant-body-two-hindlegs-tail",
+          "id": "elephant-trunk-tusks",
           "panel": null,
           "percentXYXY": [
-            81.304,
-            38.337,
-            89.061,
-            44.541
+            80.7,
+            27.6,
+            84.8,
+            35.5
           ]
         },
         {
-          "id": "deva-1-complete-figure-and-ribbons",
+          "id": "elephant-two-prayer-forearms",
           "panel": null,
           "percentXYXY": [
-            15.372,
-            3.35,
-            27.907,
-            15.633
+            81.3,
+            32.2,
+            87.4,
+            38.7
           ]
         },
         {
-          "id": "deva-2-complete-figure-and-ribbons",
+          "id": "elephant-robe-two-hindlegs-tail",
           "panel": null,
           "percentXYXY": [
-            28.046,
-            3.722,
-            41.689,
-            18.983
+            81.3,
+            37.4,
+            89.0,
+            44.1
           ]
         },
         {
-          "id": "deva-3-complete-figure-and-ribbons",
+          "id": "deva-1-face-body-ribbons",
           "panel": null,
           "percentXYXY": [
-            59.696,
-            3.102,
-            72.301,
-            16.749
+            15.0,
+            3.8,
+            28.6,
+            15.3
           ]
         },
         {
-          "id": "deva-4-complete-figure-and-ribbons",
+          "id": "deva-2-face-body-ribbons",
           "panel": null,
           "percentXYXY": [
-            74.725,
-            3.226,
-            88.922,
-            13.772
+            28.1,
+            4.8,
+            41.4,
+            18.8
           ]
         },
         {
-          "id": "kitten-cap-and-tassel",
+          "id": "deva-3-face-body-ribbons",
           "panel": null,
           "percentXYXY": [
-            37.88,
-            53.97,
-            46.26,
-            61.414
+            59.5,
+            3.0,
+            72.7,
+            16.4
           ]
         },
         {
-          "id": "kitten-face-and-ears",
+          "id": "deva-4-face-body-ribbons",
           "panel": null,
           "percentXYXY": [
-            39.196,
-            56.576,
-            46.537,
-            66.749
+            74.2,
+            3.2,
+            89.0,
+            13.6
           ]
         },
         {
-          "id": "kitten-natural-two-closed-eyelids",
+          "id": "kitten-cap-tassel",
           "panel": null,
           "percentXYXY": [
-            41.758,
-            60.918,
-            45.429,
-            63.524
+            34.8,
+            54.2,
+            40.8,
+            61.7
           ]
         },
         {
-          "id": "kitten-two-prayer-paws-and-forearms",
+          "id": "kitten-face-ears",
           "panel": null,
           "percentXYXY": [
-            43.213,
-            65.012,
-            46.676,
-            71.464
+            35.0,
+            56.8,
+            41.9,
+            65.2
           ]
         },
         {
-          "id": "kitten-robe-and-seated-body",
+          "id": "kitten-two-closed-eyelids",
           "panel": null,
           "percentXYXY": [
-            39.127,
-            65.509,
-            47.784,
-            75.31
+            36.8,
+            60.5,
+            40.7,
+            62.5
+          ]
+        },
+        {
+          "id": "kitten-two-prayer-paws-forearms",
+          "panel": null,
+          "percentXYXY": [
+            38.8,
+            64.8,
+            42.2,
+            70.5
+          ]
+        },
+        {
+          "id": "kitten-robe-seated-body",
+          "panel": null,
+          "percentXYXY": [
+            34.9,
+            65.0,
+            42.5,
+            75.1
           ]
         },
         {
           "id": "kitten-tail",
           "panel": null,
           "percentXYXY": [
-            35.733,
-            62.903,
-            40.166,
-            75.186
+            34.0,
+            68.1,
+            37.5,
+            74.9
           ]
         },
         {
-          "id": "rabbit-face-and-two-ears",
+          "id": "rabbit-two-ears",
           "panel": null,
           "percentXYXY": [
-            53.532,
-            53.598,
-            60.804,
-            67.742
+            56.9,
+            54.2,
+            63.2,
+            61.6
           ]
         },
         {
-          "id": "rabbit-two-natural-closed-eyelids",
+          "id": "rabbit-face",
           "panel": null,
           "percentXYXY": [
-            56.233,
-            63.772,
-            60.111,
-            66.377
+            59.0,
+            59.8,
+            64.1,
+            65.9
           ]
         },
         {
-          "id": "rabbit-two-prayer-paws-and-forearms",
+          "id": "rabbit-two-closed-eyelids",
           "panel": null,
           "percentXYXY": [
-            55.679,
-            66.749,
-            60.042,
-            71.96
+            59.7,
+            62.3,
+            63.1,
+            64.0
+          ]
+        },
+        {
+          "id": "rabbit-two-prayer-paws-forearms",
+          "panel": null,
+          "percentXYXY": [
+            59.1,
+            65.0,
+            64.0,
+            70.2
           ]
         },
         {
           "id": "rabbit-seated-body",
           "panel": null,
           "percentXYXY": [
-            55.194,
-            66.998,
-            61.566,
-            75.186
+            58.5,
+            69.0,
+            64.4,
+            75.0
           ]
         },
         {
-          "id": "bronze-incense-bowl-on-bench",
+          "id": "blue-bird-whole-body-tail",
           "panel": null,
           "percentXYXY": [
-            47.437,
-            67.99,
-            53.671,
-            75.558
+            43.1,
+            56.8,
+            47.9,
+            62.7
           ]
         },
         {
-          "id": "safe-incense-smoke",
+          "id": "blue-bird-face-eye",
           "panel": null,
           "percentXYXY": [
-            47.715,
-            56.824,
-            53.671,
-            69.231
+            45.1,
+            57.2,
+            47.5,
+            60.1
           ]
         },
         {
-          "id": "boat-complete-hull-and-gunwales",
+          "id": "blue-bird-beak",
           "panel": null,
           "percentXYXY": [
-            31.162,
-            67.742,
-            67.522,
-            84.119
+            47.0,
+            58.6,
+            48.2,
+            59.6
           ]
         },
         {
-          "id": "near-complete-oar-and-lock",
+          "id": "blue-bird-two-feet",
           "panel": null,
           "percentXYXY": [
-            29.569,
-            71.34,
-            37.465,
-            84.739
+            45.2,
+            61.2,
+            46.8,
+            63.0
           ]
         },
         {
-          "id": "far-complete-oar-and-lock",
+          "id": "drinking-brown-bird-body-tail",
           "panel": null,
           "percentXYXY": [
-            61.22,
-            71.34,
-            68.561,
-            84.864
+            48.8,
+            55.3,
+            52.6,
+            62.5
           ]
         },
         {
-          "id": "pennant-and-mast",
+          "id": "drinking-brown-bird-face",
           "panel": null,
           "percentXYXY": [
-            25.068,
-            53.35,
-            34.209,
-            73.325
+            49.3,
+            58.9,
+            51.5,
+            62.5
           ]
         },
         {
-          "id": "protective-halo-arch-segment-01",
+          "id": "drinking-brown-bird-beak-in-water",
           "panel": null,
           "percentXYXY": [
-            69.763,
-            75.615,
-            70.362,
-            80.521
+            50.1,
+            61.7,
+            50.9,
+            63.4
           ]
         },
         {
-          "id": "protective-halo-arch-segment-02",
+          "id": "drinking-brown-bird-feet",
           "panel": null,
           "percentXYXY": [
-            69.219,
-            71.524,
-            70.179,
-            76.359
+            51.1,
+            60.8,
+            52.2,
+            62.9
           ]
         },
         {
-          "id": "protective-halo-arch-segment-03",
+          "id": "yellow-bird-whole-body-tail",
           "panel": null,
           "percentXYXY": [
-            68.322,
-            67.574,
-            69.635,
-            72.268
+            53.0,
+            57.2,
+            57.4,
+            63.0
           ]
         },
         {
-          "id": "protective-halo-arch-segment-04",
+          "id": "yellow-bird-face-eye",
           "panel": null,
           "percentXYXY": [
-            67.088,
-            63.834,
-            68.738,
-            68.319
+            53.0,
+            57.2,
+            54.9,
+            60.2
           ]
         },
         {
-          "id": "protective-halo-arch-segment-05",
+          "id": "yellow-bird-beak",
           "panel": null,
           "percentXYXY": [
-            65.538,
-            60.366,
-            67.504,
-            64.578
+            52.7,
+            58.6,
+            53.6,
+            59.6
           ]
         },
         {
-          "id": "protective-halo-arch-segment-06",
+          "id": "yellow-bird-two-feet",
           "panel": null,
           "percentXYXY": [
-            63.698,
-            57.23,
-            65.954,
-            61.11
+            53.7,
+            61.4,
+            55.2,
+            63.4
           ]
         },
         {
-          "id": "protective-halo-arch-segment-07",
+          "id": "birdbath-visible-blue-water",
           "panel": null,
           "percentXYXY": [
-            61.6,
-            54.48,
-            64.114,
-            57.974
+            45.1,
+            62.1,
+            55.0,
+            64.3
           ]
         },
         {
-          "id": "protective-halo-arch-segment-08",
+          "id": "birdbath-visible-gold-rim-bowl",
           "panel": null,
           "percentXYXY": [
-            59.28,
-            52.163,
-            62.016,
-            55.224
+            44.0,
+            61.7,
+            55.8,
+            65.8
           ]
         },
         {
-          "id": "protective-halo-arch-segment-09",
+          "id": "boat-visible-left-gunwale",
           "panel": null,
           "percentXYXY": [
-            56.778,
-            50.318,
-            59.696,
-            52.907
+            30.1,
+            68.1,
+            34.9,
+            73.5
           ]
         },
         {
-          "id": "protective-halo-arch-segment-10",
+          "id": "boat-visible-right-gunwale",
           "panel": null,
           "percentXYXY": [
-            54.136,
-            48.977,
-            57.193,
-            51.062
+            64.0,
+            68.2,
+            67.3,
+            73.8
           ]
         },
         {
-          "id": "protective-halo-arch-segment-11",
+          "id": "boat-near-left-gunwale",
           "panel": null,
           "percentXYXY": [
-            51.399,
-            48.164,
-            54.551,
-            49.722
+            32.3,
+            73.4,
+            42.0,
+            76.4
           ]
         },
         {
-          "id": "protective-halo-arch-segment-12",
+          "id": "boat-near-right-gunwale",
           "panel": null,
           "percentXYXY": [
-            48.615,
-            47.891,
-            51.815,
-            48.908
+            58.6,
+            73.5,
+            65.9,
+            76.8
           ]
         },
         {
-          "id": "protective-halo-arch-segment-13",
+          "id": "boat-front-hull-upper",
           "panel": null,
           "percentXYXY": [
-            45.831,
-            47.891,
-            49.03,
-            48.908
+            33.2,
+            76.2,
+            63.4,
+            81.9
           ]
         },
         {
-          "id": "protective-halo-arch-segment-14",
+          "id": "boat-front-hull-bottom",
           "panel": null,
           "percentXYXY": [
-            43.094,
-            48.164,
-            46.246,
-            49.722
+            36.5,
+            81.8,
+            59.7,
+            85.5
           ]
         },
         {
-          "id": "protective-halo-arch-segment-15",
+          "id": "left-resting-oar-lock",
           "panel": null,
           "percentXYXY": [
-            40.452,
-            48.977,
-            43.51,
-            51.062
+            32.2,
+            72.6,
+            35.4,
+            76.5
           ]
         },
         {
-          "id": "protective-halo-arch-segment-16",
+          "id": "left-resting-oar-shaft",
           "panel": null,
           "percentXYXY": [
-            37.949,
-            50.318,
-            40.867,
-            52.907
+            29.9,
+            75.1,
+            33.8,
+            81.1
           ]
         },
         {
-          "id": "protective-halo-arch-segment-17",
+          "id": "left-resting-oar-blade",
           "panel": null,
           "percentXYXY": [
-            35.629,
-            52.163,
-            38.365,
-            55.224
+            28.3,
+            79.4,
+            32.1,
+            84.8
           ]
         },
         {
-          "id": "protective-halo-arch-segment-18",
+          "id": "right-resting-oar-lock",
           "panel": null,
           "percentXYXY": [
-            33.532,
-            54.48,
-            36.045,
-            57.974
+            62.1,
+            72.8,
+            65.2,
+            76.3
           ]
         },
         {
-          "id": "protective-halo-arch-segment-19",
+          "id": "right-resting-oar-shaft",
           "panel": null,
           "percentXYXY": [
-            31.692,
-            57.23,
-            33.947,
-            61.11
+            64.2,
+            75.2,
+            67.7,
+            81.3
           ]
         },
         {
-          "id": "protective-halo-arch-segment-20",
+          "id": "right-resting-oar-blade",
           "panel": null,
           "percentXYXY": [
-            30.142,
-            60.366,
-            32.107,
-            64.578
+            66.0,
+            79.9,
+            69.0,
+            84.9
           ]
         },
         {
-          "id": "protective-halo-arch-segment-21",
+          "id": "pennant-mast",
           "panel": null,
           "percentXYXY": [
-            28.908,
-            63.834,
-            30.557,
-            68.319
+            30.8,
+            52.3,
+            34.6,
+            72.5
           ]
         },
         {
-          "id": "protective-halo-arch-segment-22",
+          "id": "pennant-visible-cloth",
           "panel": null,
           "percentXYXY": [
-            28.011,
-            67.574,
-            29.323,
-            72.268
+            25.0,
+            54.5,
+            32.8,
+            63.1
           ]
         },
         {
-          "id": "protective-halo-arch-segment-23",
+          "id": "visible-halo-left-upper-arc",
           "panel": null,
           "percentXYXY": [
-            27.466,
-            71.524,
-            28.426,
-            76.359
+            35.8,
+            52.1,
+            39.4,
+            56.3
           ]
         },
         {
-          "id": "protective-halo-arch-segment-24",
+          "id": "visible-halo-left-middle-upper",
           "panel": null,
           "percentXYXY": [
-            27.284,
-            75.615,
-            27.882,
-            80.521
+            32.2,
+            56.2,
+            35.8,
+            62.7
           ]
         },
         {
-          "id": "protective-halo-waterline-ring",
+          "id": "visible-halo-left-middle-lower",
           "panel": null,
           "percentXYXY": [
-            27.145,
-            78.66,
-            70.431,
-            82.258
+            29.5,
+            62.4,
+            32.5,
+            69.7
+          ]
+        },
+        {
+          "id": "visible-halo-left-lower-arc",
+          "panel": null,
+          "percentXYXY": [
+            27.4,
+            69.3,
+            29.9,
+            78.5
+          ]
+        },
+        {
+          "id": "visible-halo-right-upper-arc",
+          "panel": null,
+          "percentXYXY": [
+            59.1,
+            52.1,
+            62.5,
+            56.4
+          ]
+        },
+        {
+          "id": "visible-halo-right-middle-upper",
+          "panel": null,
+          "percentXYXY": [
+            62.3,
+            56.2,
+            65.7,
+            62.7
+          ]
+        },
+        {
+          "id": "visible-halo-right-middle-lower",
+          "panel": null,
+          "percentXYXY": [
+            65.5,
+            62.3,
+            68.3,
+            69.7
+          ]
+        },
+        {
+          "id": "visible-halo-right-lower-arc",
+          "panel": null,
+          "percentXYXY": [
+            68.1,
+            69.3,
+            70.4,
+            78.5
+          ]
+        },
+        {
+          "id": "visible-halo-waterline-left",
+          "panel": null,
+          "percentXYXY": [
+            20.3,
+            76.5,
+            29.4,
+            79.4
+          ]
+        },
+        {
+          "id": "visible-halo-waterline-right",
+          "panel": null,
+          "percentXYXY": [
+            68.2,
+            76.5,
+            77.4,
+            79.4
+          ]
+        },
+        {
+          "id": "visible-halo-waterline-left-lower",
+          "panel": null,
+          "percentXYXY": [
+            23.8,
+            80.2,
+            31.5,
+            83.0
+          ]
+        },
+        {
+          "id": "visible-halo-waterline-right-lower",
+          "panel": null,
+          "percentXYXY": [
+            65.7,
+            80.2,
+            74.5,
+            83.0
+          ]
+        },
+        {
+          "id": "visible-halo-waterline-below-hull",
+          "panel": null,
+          "percentXYXY": [
+            33.0,
+            85.4,
+            64.7,
+            87.6
           ]
         }
       ]
@@ -11418,7 +11568,7 @@ window.FOUR_PURITIES_I18N = (() => {
     {
       "scene": "S02",
       "originalRef": "../../docs/four-purities-six-recollections/assets/IMG_0395.jpeg",
-      "deliverySHA256": "0f14a9e4c479b9c1153cdba4843eadcb15b33d6c11f0c0ad1221c7af6f5d15f9",
+      "deliverySHA256": "b6d88bf5ec9727eaae99c0345db77eeab1d9d938522f7d7a33b64b6354246fff",
       "centralRegistration": {
         "coordinateBasis": "original-aspect centered frame, percent0..100",
         "deliveryXYWH": [
@@ -11440,37 +11590,37 @@ window.FOUR_PURITIES_I18N = (() => {
         {
           "id": "associate-good-friends",
           "box": [
-            6.789,
-            19.975,
-            22.301,
-            27.792
+            6.962318,
+            19.975186,
+            22.543136,
+            27.791563
           ]
         },
         {
           "id": "hear-true-teaching",
           "box": [
-            3.396,
-            68.114,
-            22.093,
-            75.434
+            3.292169,
+            68.238213,
+            21.850655,
+            75.558313
           ]
         },
         {
           "id": "careful-attention",
           "box": [
-            48.961,
-            23.697,
-            65.789,
-            31.266
+            48.71891,
+            23.945409,
+            66.030931,
+            30.8933
           ]
         },
         {
           "id": "practice-in-accordance",
           "box": [
-            85.04,
-            49.38,
-            98.266,
-            62.531
+            85.212649,
+            50.372208,
+            98.369785,
+            62.282878
           ]
         }
       ]
@@ -11596,7 +11746,7 @@ window.FOUR_PURITIES_I18N = (() => {
     {
       "scene": "S08",
       "originalRef": "../../docs/four-purities-six-recollections/assets/approved-replacements/2026-11-28-monk-limbs/315A7E03-BF5A-4E7F-959B-E5EC0A6DD298.PNG",
-      "deliverySHA256": "c17d649242dcc43077ddba829397564a373c177de2d5c3d4d8d70ccca4b8904e",
+      "deliverySHA256": "b7c5d19f3841abc33f94efb1ca4b250a14efe1a07d835e4c6d01da572e520543",
       "centralRegistration": {
         "coordinateBasis": "original-aspect centered frame, percent0..100",
         "deliveryXYWH": [
@@ -11619,55 +11769,55 @@ window.FOUR_PURITIES_I18N = (() => {
         {
           "id": "recollection-dhamma",
           "box": [
-            13.155,
-            37.965,
-            30.608,
-            45.906
+            13.108,
+            37.841191,
+            30.497468,
+            45.28536
           ]
         },
         {
           "id": "recollection-devas",
           "box": [
-            57.41,
-            17.494,
-            71.4,
-            25.31
+            57.101277,
+            17.990074,
+            71.303831,
+            24.937965
           ]
         },
         {
           "id": "recollection-sangha",
           "box": [
-            72.439,
-            45.409,
-            90.1,
-            53.35
+            72.343042,
+            45.533499,
+            89.940353,
+            52.977667
           ]
         },
         {
           "id": "recollection-buddha",
           "box": [
-            7.061,
-            53.722,
-            23.613,
-            61.911
+            38.326193,
+            43.796526,
+            60.496034,
+            50.372208
           ]
         },
         {
           "id": "recollection-generosity",
           "box": [
-            6.437,
-            67.494,
-            25.137,
-            73.697
+            43.52225,
+            67.369727,
+            56.616312,
+            74.193548
           ]
         },
         {
           "id": "recollection-ethics",
           "box": [
-            72.301,
-            67.494,
-            91.0,
-            73.697
+            72.481604,
+            66.377171,
+            90.356038,
+            73.200993
           ]
         }
       ]
@@ -11685,7 +11835,7 @@ window.FOUR_PURITIES_I18N = (() => {
     "image": "../../docs/four-purities-six-recollections/assets/IMG_0395.jpeg",
     "key": "S02",
     "ratio": 1.7916666666666667,
-    "wide": "images/wide/S02-wide.jpg?v=purities-wide-1"
+    "wide": "images/wide/S02-wide-v2.jpg?v=purities-correction-1"
   },
   {
     "image": "../../docs/four-purities-six-recollections/assets/IMG_0396.jpeg",
@@ -11721,7 +11871,7 @@ window.FOUR_PURITIES_I18N = (() => {
     "image": "../../docs/four-purities-six-recollections/assets/approved-replacements/2026-11-28-monk-limbs/315A7E03-BF5A-4E7F-959B-E5EC0A6DD298.PNG",
     "key": "S08",
     "ratio": 1.7908217716115262,
-    "wide": "images/wide/S08-wide.jpg?v=purities-wide-1"
+    "wide": "images/wide/S08-wide-v2.jpg?v=purities-correction-1"
   }
 ];
   const ARTWORK_DESCRIPTIONS = {

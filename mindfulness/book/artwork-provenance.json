@@ -1,0 +1,4000 @@
+{
+  "schema": 1,
+  "bookId": "mindfulness",
+  "baselineCommit": "ed354a90f5fff639c7782bac0952117af7f2c372",
+  "artworkCount": 24,
+  "bookPageCount": 111,
+  "provenanceStatus": "exact selected-art snapshot; reader layout acceptance is separately recorded",
+  "approvedApproach": "Coherent clear hand-drawn watercolor/gouache redraws preserve the original story, characters, important props and occlusion inside the original-source-aspect centered frame; environment continues into widescreen wings.",
+  "nativeResolutionDisclosure": "2612×1080 is the Lanczos-resampled delivery size, not the image-generation native resolution. Exact native PNG dimensions and integer crops are recorded for every selection. JPEG90/chroma4:4:4 is lossy; no native2612 or lossless claim. No post-generation sharpening or pixel painting.",
+  "deliveryRecipe": {
+    "convert": "RGB",
+    "integerCropCoordinates": "[left,top,right,bottom] native pixels; right/bottom exclusive",
+    "resize": [
+      2612,
+      1080
+    ],
+    "resampling": "Pillow.Image.Resampling.LANCZOS",
+    "encoding": {
+      "format": "JPEG",
+      "quality": 90,
+      "subsampling": 0,
+      "chroma": "4:4:4",
+      "progressive": true,
+      "optimize": true
+    },
+    "note": "All selections reconstructed byte-for-byte with this explicit recipe. Progressive Pillow files originally saved without explicit optimize also matched optimize=True byte-for-byte."
+  },
+  "externalArtifactReferenceConvention": "external-artifact: references are preserved task evidence relative to the external mindfulness-fruits-multilingual artifact collection, with adjacent SHA256; they are evidence identifiers rather than public website URLs. Prompts, native PNGs, retired candidates and full review artifacts remain outside the published repository.",
+  "sourceAssetsImmutable": true,
+  "bookData": {
+    "path": "mindfulness/book/book-data.js",
+    "sha256": "fb5da07846899eb0825958accf6569c1be2efcc6415dd601f65a010692d24c01",
+    "matchesBaseline": true
+  },
+  "artLabelMechanism": {
+    "rasterText": "Meaningful original raster inscriptions are removed only in new wide artwork; original source files stay unchanged. Four-language HTML labels restore inventoried wording after the wide image successfully loads. Existing HTML teaching labels remain a separate inventory.",
+    "runtimeFiles": [
+      "mindfulness/book/art-layout.json",
+      "mindfulness/book/i18n.js"
+    ],
+    "languageCodes": [
+      "zh-Hant",
+      "zh-Hans",
+      "en",
+      "ja"
+    ],
+    "japaneseRuby": "Supplied by HTML localization, not baked into the image."
+  },
+  "manifestEvidence": [
+    {
+      "artifact": "external-artifact:mindfulness/art-early/manifest.json",
+      "sha256": "b2106108008abe68c1baae0a79c6782b65e4a2cff3bc2f9c12c872bf64fc527a"
+    },
+    {
+      "artifact": "external-artifact:mindfulness/art-late/selected-final.json",
+      "sha256": "f83e04e4d69f44bcf25ed5d7e87bbcb4187c97e95fdfe7ccef550f67cd159b7c"
+    },
+    {
+      "artifact": "external-artifact:mindfulness/art-early/generation-provenance.json",
+      "sha256": "6a3cd4a069302d4498f97b0d4c5810267c53d998211361605dc53df4f7421706"
+    },
+    {
+      "artifact": "external-artifact:mindfulness/art-late/original-inventory.json",
+      "sha256": "a48f3eed146a1a4877183ec645bbe61817407a8f8ba649a777cfc9bff3701266"
+    }
+  ],
+  "artworks": [
+    {
+      "scene": "S01",
+      "title": "研究引子",
+      "pageNumbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source": {
+        "path": "docs/mindfulness/assets/76AE6FE5-595C-4432-8012-5F6F3C5F23F2.png",
+        "sha256": "686f3b174d0ff6b5a0704c144b27a899985d7ae00e2565053dbce0b78b37d2a0",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "bytes": 3343799,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "ed354a90f5fff639c7782bac0952117af7f2c372"
+      },
+      "selectedGeneration": {
+        "revision": 2,
+        "nativePNG": {
+          "artifact": "external-artifact:mindfulness/art-early/S01-r2.native.png",
+          "sha256": "52212835470b39e1f2cd20fbb3c53f4f855b733c9ac17860c1a25259ac63778f"
+        },
+        "nativeDimensions": [
+          1951,
+          806
+        ],
+        "rawToolOutputBasename": "exec-3ca7bc9d-c060-41f9-9096-1d17cf27c9a3.png",
+        "rawToolOutputByteExactCopy": true,
+        "prompt": {
+          "artifact": "external-artifact:mindfulness/art-early/S01-r2.prompt.txt",
+          "sha256": "e6d68fe235164ee1149d38a32469a75031d950fd5358732c206a0b9c73dcc6ab"
+        },
+        "referenceImages": [
+          {
+            "artifact": "external-artifact:mindfulness/art-early/S01-r1.native.png",
+            "sha256": "61f4c187540c721b4308960824a18686dfad19acff77e4777fbc7290bb053f2b",
+            "dimensions": [
+              1951,
+              806
+            ]
+          },
+          {
+            "artifact": "external-artifact:mindfulness/art-early/S02-r1.native.png",
+            "sha256": "ccd5825a8e1fb32e733f4a6b3db05847a0a1b23117bf115fcbebcb3334a445e4",
+            "dimensions": [
+              1951,
+              806
+            ]
+          }
+        ],
+        "tool": "image_gen.imagegen",
+        "transparentBackground": false
+      },
+      "integerCropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "delivery": {
+        "path": "mindfulness/book/images/wide/S01-wide.jpg",
+        "sha256": "949a4e706f8a6751f5acaff0948b6d49fbfd6342bb753a623f932daf64a79985",
+        "bytes": 853657,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [
+          "A Wandering Mind Is an Unhappy Mind",
+          "Matthew A. Killingsworth* and Daniel T. Gilbert",
+          "專注當下\n才會快樂"
+        ],
+        "htmlReplacementKeys": [
+          "A Wandering Mind Is an Unhappy Mind",
+          "Matthew A. Killingsworth* and Daniel T. Gilbert",
+          "專注當下\n才會快樂"
+        ],
+        "originalHTMLTeachingStrings": [],
+        "notes": [
+          "The original small paper body/reference text is an AI illustration with garbled incidental print; new plate substitutes neutral grey print rules, not invented legible prose. Meaningful paper title/byline and Chinese sticky-note are inventoried and blanked for HTML.",
+          "Headline slot starts15.3%H. If top subtitle needs more room, typeset title in lower portion of this existing paper slot, never move it off the paper."
+        ]
+      },
+      "physicalWordsAndGuards": {
+        "artifact": "external-artifact:mindfulness/art-early/physical-slots-and-guards.json",
+        "sha256": "bf166accba00af210857a9dd5df74518a8df804fdce4cea67915e796ffb87c3e"
+      },
+      "physicalWordsAndGuardsScene": "S01",
+      "review": {
+        "artOwner": {
+          "status": "full native and exact original-aspect center personally reviewed",
+          "selectionManifest": {
+            "artifact": "external-artifact:mindfulness/art-early/manifest.json",
+            "sha256": "b2106108008abe68c1baae0a79c6782b65e4a2cff3bc2f9c12c872bf64fc527a"
+          },
+          "centralCrop": {
+            "artifact": "external-artifact:mindfulness/art-early/S01-central.png",
+            "sha256": "2abe07b05c74a08c364886aacd98e4bd86de50d0f9707d5234ad3637877c5a65"
+          }
+        },
+        "root": {
+          "status": "recorded root art-direction/composition review for exact delivered SHA256; see receipt for actual viewing method",
+          "receipt": {
+            "artifact": "external-artifact:mindfulness/root-selected-art-review.json",
+            "sha256": "4a98f801c915dbd2bbf98e0f0e8133c8e1d2e767ac35f34d42ebef02daefea90"
+          },
+          "receiptScene": "S01"
+        },
+        "independentArt": {
+          "status": "independent art accepted for exact delivered SHA256",
+          "reviewReceipt": {
+            "artifact": "external-artifact:provenance/s12-banner-correction/final-early12-qa-after-S12-r4.json",
+            "sha256": "ec81aaa5b4761f85e4313ac470c39bfe10e2c40af9d2434fd4b5d2b8bd2a24b8"
+          },
+          "receiptScene": "S01",
+          "deliverySHA256": "949a4e706f8a6751f5acaff0948b6d49fbfd6342bb753a623f932daf64a79985",
+          "personallyViewed": [
+            "full delivered JPEG",
+            "exact per-source original-aspect central crop"
+          ],
+          "runtimeTypographyAndViewportAcceptance": "separate; art-only receipt does not approve reader overlays"
+        }
+      },
+      "byteExactJPEGReconstruction": "pass"
+    },
+    {
+      "scene": "S02",
+      "title": "想快轉的爸爸",
+      "pageNumbers": [
+        5,
+        6,
+        7
+      ],
+      "source": {
+        "path": "docs/mindfulness/assets/E91F2803-66D8-4CEE-A752-EB17F52DDBA9.png",
+        "sha256": "9ca5dc9f4acbf5b5766a4779d04247108ffd94fa9da1f9a4000d633beb3093aa",
+        "dimensions": [
+          1665,
+          945
+        ],
+        "bytes": 3012625,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "ed354a90f5fff639c7782bac0952117af7f2c372"
+      },
+      "selectedGeneration": {
+        "revision": 2,
+        "nativePNG": {
+          "artifact": "external-artifact:mindfulness/art-early/S02-r2.native.png",
+          "sha256": "25c93851db9fe40ddc851c7ed496b44aa71df182a533d7b85a14643513f5a22a"
+        },
+        "nativeDimensions": [
+          1951,
+          806
+        ],
+        "rawToolOutputBasename": "exec-99a430ed-9ec6-4b9d-b5b5-c22e3e555ff1.png",
+        "rawToolOutputByteExactCopy": true,
+        "prompt": {
+          "artifact": "external-artifact:mindfulness/art-early/S02-r2.prompt.txt",
+          "sha256": "550d6e5f8dc29c0d62207865343db6d74631604cc80700455b80ecb8bd748c81"
+        },
+        "referenceImages": [
+          {
+            "artifact": "external-artifact:mindfulness/art-early/S02-r1.native.png",
+            "sha256": "ccd5825a8e1fb32e733f4a6b3db05847a0a1b23117bf115fcbebcb3334a445e4",
+            "dimensions": [
+              1951,
+              806
+            ]
+          }
+        ],
+        "tool": "image_gen.imagegen",
+        "transparentBackground": false
+      },
+      "integerCropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "delivery": {
+        "path": "mindfulness/book/images/wide/S02-wide.jpg",
+        "sha256": "a65c485f574d689b5beae2b65d23ae918f9bc497450d4a77d66a90c8a0c2ccdc",
+        "bytes": 1205804,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [
+          "快轉"
+        ],
+        "htmlReplacementKeys": [
+          "快轉"
+        ],
+        "originalHTMLTeachingStrings": [
+          "放逸：掉舉追悔蓋"
+        ],
+        "notes": [
+          "Exact fixed six-key device matches S03 and both handhelds. Caption band was created with a zoom-only image edit, keeping all actors/central framing.",
+          "Existing canonical teaching artOverlay is preserved; any decoded position override must avoid listed faces, paws, and the remote."
+        ]
+      },
+      "physicalWordsAndGuards": {
+        "artifact": "external-artifact:mindfulness/art-early/physical-slots-and-guards.json",
+        "sha256": "bf166accba00af210857a9dd5df74518a8df804fdce4cea67915e796ffb87c3e"
+      },
+      "physicalWordsAndGuardsScene": "S02",
+      "review": {
+        "artOwner": {
+          "status": "full native and exact original-aspect center personally reviewed",
+          "selectionManifest": {
+            "artifact": "external-artifact:mindfulness/art-early/manifest.json",
+            "sha256": "b2106108008abe68c1baae0a79c6782b65e4a2cff3bc2f9c12c872bf64fc527a"
+          },
+          "centralCrop": {
+            "artifact": "external-artifact:mindfulness/art-early/S02-central.png",
+            "sha256": "be48185a3a7410a05740cddad3c9a909647980362f459ce73e36f9c74ea6b3a5"
+          }
+        },
+        "root": {
+          "status": "recorded root art-direction/composition review for exact delivered SHA256; see receipt for actual viewing method",
+          "receipt": {
+            "artifact": "external-artifact:mindfulness/root-selected-art-review.json",
+            "sha256": "4a98f801c915dbd2bbf98e0f0e8133c8e1d2e767ac35f34d42ebef02daefea90"
+          },
+          "receiptScene": "S02"
+        },
+        "independentArt": {
+          "status": "independent art accepted for exact delivered SHA256",
+          "reviewReceipt": {
+            "artifact": "external-artifact:provenance/s12-banner-correction/final-early12-qa-after-S12-r4.json",
+            "sha256": "ec81aaa5b4761f85e4313ac470c39bfe10e2c40af9d2434fd4b5d2b8bd2a24b8"
+          },
+          "receiptScene": "S02",
+          "deliverySHA256": "a65c485f574d689b5beae2b65d23ae918f9bc497450d4a77d66a90c8a0c2ccdc",
+          "personallyViewed": [
+            "full delivered JPEG",
+            "exact per-source original-aspect central crop"
+          ],
+          "runtimeTypographyAndViewportAcceptance": "separate; art-only receipt does not approve reader overlays"
+        }
+      },
+      "byteExactJPEGReconstruction": "pass"
+    },
+    {
+      "scene": "S03",
+      "title": "想倒退的爸爸",
+      "pageNumbers": [
+        8,
+        9,
+        10
+      ],
+      "source": {
+        "path": "docs/mindfulness/assets/BD74B990-D46B-4DB8-9D64-049D9A0B2118.png",
+        "sha256": "b384bde71a9f3ecd1ec5b165f51f9475d59d7268367f5cab6d2b28cf910417c7",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "bytes": 3282808,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "ed354a90f5fff639c7782bac0952117af7f2c372"
+      },
+      "selectedGeneration": {
+        "revision": 3,
+        "nativePNG": {
+          "artifact": "external-artifact:mindfulness/art-early/S03-r3.native.png",
+          "sha256": "c60478868fd463d44e6deed8fc284c465e3f6a28374c5ad8a5d754f126eb0260"
+        },
+        "nativeDimensions": [
+          1951,
+          806
+        ],
+        "rawToolOutputBasename": "exec-de65c6e2-6f46-4422-a451-7b6e746d24a8.png",
+        "rawToolOutputByteExactCopy": true,
+        "prompt": {
+          "artifact": "external-artifact:mindfulness/art-early/S03-r3.prompt.txt",
+          "sha256": "388ca53582d3faa1a80410ab530f9a3ffc60bbcc89450114250ee0f5cf858b34"
+        },
+        "referenceImages": [
+          {
+            "artifact": "external-artifact:mindfulness/art-early/S03-r2.native.png",
+            "sha256": "996f0c11f24aa6492d7977973408d4652bdfc88c3e1e762aec1b0c0c6a971d6d",
+            "dimensions": [
+              1951,
+              806
+            ]
+          }
+        ],
+        "tool": "image_gen.imagegen",
+        "transparentBackground": false
+      },
+      "integerCropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "delivery": {
+        "path": "mindfulness/book/images/wide/S03-wide.jpg",
+        "sha256": "88549cc37d282a8732de5cc6de8c9205a3f4a5394775d3bea75170712781f20a",
+        "bytes": 1248444,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [
+          "離別",
+          "離別",
+          "倒退"
+        ],
+        "htmlReplacementKeys": [
+          "離別",
+          "離別",
+          "倒退"
+        ],
+        "originalHTMLTeachingStrings": [
+          "放逸：掉舉追悔蓋"
+        ],
+        "notes": [
+          "Both original station signs said離別; original also had incidental locomotive number23. New engine omits number as decoration; no narrative number invented.",
+          "This final r3 differs from accepted r2 only in zoom remote size/empty paper caption space."
+        ]
+      },
+      "physicalWordsAndGuards": {
+        "artifact": "external-artifact:mindfulness/art-early/physical-slots-and-guards.json",
+        "sha256": "bf166accba00af210857a9dd5df74518a8df804fdce4cea67915e796ffb87c3e"
+      },
+      "physicalWordsAndGuardsScene": "S03",
+      "review": {
+        "artOwner": {
+          "status": "full native and exact original-aspect center personally reviewed",
+          "selectionManifest": {
+            "artifact": "external-artifact:mindfulness/art-early/manifest.json",
+            "sha256": "b2106108008abe68c1baae0a79c6782b65e4a2cff3bc2f9c12c872bf64fc527a"
+          },
+          "centralCrop": {
+            "artifact": "external-artifact:mindfulness/art-early/S03-central.png",
+            "sha256": "1f2b94f55826dafe859b0501dc5b801fc10a1b97d346688a61c57bca6848be30"
+          }
+        },
+        "root": {
+          "status": "recorded root art-direction/composition review for exact delivered SHA256; see receipt for actual viewing method",
+          "receipt": {
+            "artifact": "external-artifact:mindfulness/root-selected-art-review.json",
+            "sha256": "4a98f801c915dbd2bbf98e0f0e8133c8e1d2e767ac35f34d42ebef02daefea90"
+          },
+          "receiptScene": "S03"
+        },
+        "independentArt": {
+          "status": "independent art accepted for exact delivered SHA256",
+          "reviewReceipt": {
+            "artifact": "external-artifact:provenance/s12-banner-correction/final-early12-qa-after-S12-r4.json",
+            "sha256": "ec81aaa5b4761f85e4313ac470c39bfe10e2c40af9d2434fd4b5d2b8bd2a24b8"
+          },
+          "receiptScene": "S03",
+          "deliverySHA256": "88549cc37d282a8732de5cc6de8c9205a3f4a5394775d3bea75170712781f20a",
+          "personallyViewed": [
+            "full delivered JPEG",
+            "exact per-source original-aspect central crop"
+          ],
+          "runtimeTypographyAndViewportAcceptance": "separate; art-only receipt does not approve reader overlays"
+        }
+      },
+      "byteExactJPEGReconstruction": "pass"
+    },
+    {
+      "scene": "S04",
+      "title": "人在餐桌，心不在",
+      "pageNumbers": [
+        11,
+        12,
+        13
+      ],
+      "source": {
+        "path": "docs/mindfulness/assets/00250A9F-F6B8-41BB-AE01-FB2A85DCE5AD.jpeg",
+        "sha256": "d21b8a2dca361978d8e6ad5e8c562b8cbc12553998fc20dedca747160f85a7fd",
+        "dimensions": [
+          1677,
+          938
+        ],
+        "bytes": 690781,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "ed354a90f5fff639c7782bac0952117af7f2c372"
+      },
+      "selectedGeneration": {
+        "revision": 1,
+        "nativePNG": {
+          "artifact": "external-artifact:mindfulness/art-early/S04-r1.native.png",
+          "sha256": "10fc47dc9aa54d386f7f58801243e2f60e685ff00a0be3ca4412ab7a7b417eb0"
+        },
+        "nativeDimensions": [
+          1951,
+          806
+        ],
+        "rawToolOutputBasename": "exec-dcef6b51-953c-4b0b-a726-8fbec47d022b.png",
+        "rawToolOutputByteExactCopy": true,
+        "prompt": {
+          "artifact": "external-artifact:mindfulness/art-early/S04-r1.prompt.txt",
+          "sha256": "4bae10ba444e649128e2e8ff0599d7f78042be5b4e14631d9160b2c5bd080454"
+        },
+        "referenceImages": [
+          {
+            "path": "docs/mindfulness/assets/00250A9F-F6B8-41BB-AE01-FB2A85DCE5AD.jpeg",
+            "sha256": "d21b8a2dca361978d8e6ad5e8c562b8cbc12553998fc20dedca747160f85a7fd",
+            "dimensions": [
+              1677,
+              938
+            ]
+          },
+          {
+            "artifact": "external-artifact:mindfulness/art-early/S02-r1.native.png",
+            "sha256": "ccd5825a8e1fb32e733f4a6b3db05847a0a1b23117bf115fcbebcb3334a445e4",
+            "dimensions": [
+              1951,
+              806
+            ]
+          }
+        ],
+        "tool": "image_gen.imagegen",
+        "transparentBackground": false
+      },
+      "integerCropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "delivery": {
+        "path": "mindfulness/book/images/wide/S04-wide.jpg",
+        "sha256": "0a4279caa667241bd96ff0df37ae36dcf9e7ec08ed793588e1cbd90b6228fb34",
+        "bytes": 1351241,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [],
+        "htmlReplacementKeys": [],
+        "originalHTMLTeachingStrings": [
+          "放逸：惛沉睡眠蓋"
+        ],
+        "notes": [
+          "No meaningful baked words in source. Only original native teaching artOverlay remains, translated by runtime; no extra label invented.",
+          "Same six-character cast, costumes, room/camera/table geometry across S04→S05."
+        ]
+      },
+      "physicalWordsAndGuards": {
+        "artifact": "external-artifact:mindfulness/art-early/physical-slots-and-guards.json",
+        "sha256": "bf166accba00af210857a9dd5df74518a8df804fdce4cea67915e796ffb87c3e"
+      },
+      "physicalWordsAndGuardsScene": "S04",
+      "review": {
+        "artOwner": {
+          "status": "full native and exact original-aspect center personally reviewed",
+          "selectionManifest": {
+            "artifact": "external-artifact:mindfulness/art-early/manifest.json",
+            "sha256": "b2106108008abe68c1baae0a79c6782b65e4a2cff3bc2f9c12c872bf64fc527a"
+          },
+          "centralCrop": {
+            "artifact": "external-artifact:mindfulness/art-early/S04-central.png",
+            "sha256": "74570481c27df63851a45b899d092f29eabec5dc5074c350e832122e4b4bcc44"
+          }
+        },
+        "root": {
+          "status": "recorded root art-direction/composition review for exact delivered SHA256; see receipt for actual viewing method",
+          "receipt": {
+            "artifact": "external-artifact:mindfulness/root-selected-art-review.json",
+            "sha256": "4a98f801c915dbd2bbf98e0f0e8133c8e1d2e767ac35f34d42ebef02daefea90"
+          },
+          "receiptScene": "S04"
+        },
+        "independentArt": {
+          "status": "independent art accepted for exact delivered SHA256",
+          "reviewReceipt": {
+            "artifact": "external-artifact:provenance/s12-banner-correction/final-early12-qa-after-S12-r4.json",
+            "sha256": "ec81aaa5b4761f85e4313ac470c39bfe10e2c40af9d2434fd4b5d2b8bd2a24b8"
+          },
+          "receiptScene": "S04",
+          "deliverySHA256": "0a4279caa667241bd96ff0df37ae36dcf9e7ec08ed793588e1cbd90b6228fb34",
+          "personallyViewed": [
+            "full delivered JPEG",
+            "exact per-source original-aspect central crop"
+          ],
+          "runtimeTypographyAndViewportAcceptance": "separate; art-only receipt does not approve reader overlays"
+        }
+      },
+      "byteExactJPEGReconstruction": "pass"
+    },
+    {
+      "scene": "S05",
+      "title": "回到當下",
+      "pageNumbers": [
+        14,
+        15,
+        16
+      ],
+      "source": {
+        "path": "docs/mindfulness/assets/8ACD7BAD-64C1-476B-A4AD-7A63F5A2048E.png",
+        "sha256": "e25807351814716cb0affad57dcee38e67e311cf3faa172accd3c07c2a5996a2",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "bytes": 2916066,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "ed354a90f5fff639c7782bac0952117af7f2c372"
+      },
+      "selectedGeneration": {
+        "revision": 1,
+        "nativePNG": {
+          "artifact": "external-artifact:mindfulness/art-early/S05-r1.native.png",
+          "sha256": "4fe057cdae52aada5fe2b84de693c82f1c82e6d743f10cceab1a53edd981aef7"
+        },
+        "nativeDimensions": [
+          1951,
+          806
+        ],
+        "rawToolOutputBasename": "exec-431fc353-6e9f-448d-a9a3-12fbb2be907f.png",
+        "rawToolOutputByteExactCopy": true,
+        "prompt": {
+          "artifact": "external-artifact:mindfulness/art-early/S05-r1.prompt.txt",
+          "sha256": "32e9eeea776f53aee738666995882a77afef12ae9ec12245d86d990a9c9046c4"
+        },
+        "referenceImages": [
+          {
+            "artifact": "external-artifact:mindfulness/art-early/S04-r1.native.png",
+            "sha256": "10fc47dc9aa54d386f7f58801243e2f60e685ff00a0be3ca4412ab7a7b417eb0",
+            "dimensions": [
+              1951,
+              806
+            ]
+          },
+          {
+            "path": "docs/mindfulness/assets/8ACD7BAD-64C1-476B-A4AD-7A63F5A2048E.png",
+            "sha256": "e25807351814716cb0affad57dcee38e67e311cf3faa172accd3c07c2a5996a2",
+            "dimensions": [
+              1672,
+              941
+            ]
+          }
+        ],
+        "tool": "image_gen.imagegen",
+        "transparentBackground": false
+      },
+      "integerCropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "delivery": {
+        "path": "mindfulness/book/images/wide/S05-wide.jpg",
+        "sha256": "b862f1e0b27b7ffe40d57c03ec6b86b15f1d5df6bc74d95645b3b15859687397",
+        "bytes": 1334062,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [],
+        "htmlReplacementKeys": [],
+        "originalHTMLTeachingStrings": [
+          "不放逸"
+        ],
+        "notes": [
+          "No meaningful baked words in source. Only original native teaching artOverlay remains, translated by runtime; no extra label invented.",
+          "Same six-character cast, costumes, room/camera/table geometry across S04→S05."
+        ]
+      },
+      "physicalWordsAndGuards": {
+        "artifact": "external-artifact:mindfulness/art-early/physical-slots-and-guards.json",
+        "sha256": "bf166accba00af210857a9dd5df74518a8df804fdce4cea67915e796ffb87c3e"
+      },
+      "physicalWordsAndGuardsScene": "S05",
+      "review": {
+        "artOwner": {
+          "status": "full native and exact original-aspect center personally reviewed",
+          "selectionManifest": {
+            "artifact": "external-artifact:mindfulness/art-early/manifest.json",
+            "sha256": "b2106108008abe68c1baae0a79c6782b65e4a2cff3bc2f9c12c872bf64fc527a"
+          },
+          "centralCrop": {
+            "artifact": "external-artifact:mindfulness/art-early/S05-central.png",
+            "sha256": "3b6c16058864516cda79679561b4dd17b980091af7da7f32d0cd36ef789c0f07"
+          }
+        },
+        "root": {
+          "status": "recorded root art-direction/composition review for exact delivered SHA256; see receipt for actual viewing method",
+          "receipt": {
+            "artifact": "external-artifact:mindfulness/root-selected-art-review.json",
+            "sha256": "4a98f801c915dbd2bbf98e0f0e8133c8e1d2e767ac35f34d42ebef02daefea90"
+          },
+          "receiptScene": "S05"
+        },
+        "independentArt": {
+          "status": "independent art accepted for exact delivered SHA256",
+          "reviewReceipt": {
+            "artifact": "external-artifact:provenance/s12-banner-correction/final-early12-qa-after-S12-r4.json",
+            "sha256": "ec81aaa5b4761f85e4313ac470c39bfe10e2c40af9d2434fd4b5d2b8bd2a24b8"
+          },
+          "receiptScene": "S05",
+          "deliverySHA256": "b862f1e0b27b7ffe40d57c03ec6b86b15f1d5df6bc74d95645b3b15859687397",
+          "personallyViewed": [
+            "full delivered JPEG",
+            "exact per-source original-aspect central crop"
+          ],
+          "runtimeTypographyAndViewportAcceptance": "separate; art-only receipt does not approve reader overlays"
+        }
+      },
+      "byteExactJPEGReconstruction": "pass"
+    },
+    {
+      "scene": "S06",
+      "title": "身念處：日常姿勢",
+      "pageNumbers": [
+        17,
+        18
+      ],
+      "source": {
+        "path": "docs/mindfulness/assets/IMG_0527.jpeg",
+        "sha256": "a48385cd4ac5793498fe49d23b28efbf8379957d19823446860a6320effacffc",
+        "dimensions": [
+          1376,
+          768
+        ],
+        "bytes": 439813,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "ed354a90f5fff639c7782bac0952117af7f2c372"
+      },
+      "selectedGeneration": {
+        "revision": 2,
+        "nativePNG": {
+          "artifact": "external-artifact:mindfulness/art-early/S06-r2.native.png",
+          "sha256": "aff1c51df44ca156c15d533bdaab615688f1048e86308e0ec0e740612e26f7ae"
+        },
+        "nativeDimensions": [
+          1951,
+          806
+        ],
+        "rawToolOutputBasename": "exec-3be0cd71-2fa5-4f69-85c5-971d0ebf1490.png",
+        "rawToolOutputByteExactCopy": true,
+        "prompt": {
+          "artifact": "external-artifact:mindfulness/art-early/S06-r2.prompt.txt",
+          "sha256": "d1c44bfde875a0943bded8c7b1bb507a4e54fcc2caa3cbff7915262eeacf80ac"
+        },
+        "referenceImages": [
+          {
+            "artifact": "external-artifact:mindfulness/art-early/S06-r1.native.png",
+            "sha256": "c9cd05a4a056caa15b0ecf592effd22aa743e00667e74fbae0fd4a81feb6e7f3",
+            "dimensions": [
+              1951,
+              806
+            ]
+          }
+        ],
+        "tool": "image_gen.imagegen",
+        "transparentBackground": false
+      },
+      "integerCropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "delivery": {
+        "path": "mindfulness/book/images/wide/S06-wide.jpg",
+        "sha256": "2df68add0fe73a8560ca9c52439e03e804101b4a4fb0f40500136ba3734c2c0f",
+        "bytes": 775579,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [
+          "專心走路",
+          "行",
+          "靜靜站立",
+          "住",
+          "端正坐著",
+          "坐",
+          "閉眼入睡",
+          "臥",
+          "早晨睜開眼睛",
+          "寤"
+        ],
+        "htmlReplacementKeys": [
+          "專心走路",
+          "行",
+          "靜靜站立",
+          "住",
+          "端正坐著",
+          "坐",
+          "閉眼入睡",
+          "臥",
+          "早晨睜開眼睛",
+          "寤"
+        ],
+        "originalHTMLTeachingStrings": [],
+        "notes": []
+      },
+      "physicalWordsAndGuards": {
+        "artifact": "external-artifact:mindfulness/art-early/physical-slots-and-guards.json",
+        "sha256": "bf166accba00af210857a9dd5df74518a8df804fdce4cea67915e796ffb87c3e"
+      },
+      "physicalWordsAndGuardsScene": "S06",
+      "review": {
+        "artOwner": {
+          "status": "full native and exact original-aspect center personally reviewed",
+          "selectionManifest": {
+            "artifact": "external-artifact:mindfulness/art-early/manifest.json",
+            "sha256": "b2106108008abe68c1baae0a79c6782b65e4a2cff3bc2f9c12c872bf64fc527a"
+          },
+          "centralCrop": {
+            "artifact": "external-artifact:mindfulness/art-early/S06-central.png",
+            "sha256": "b6cac716b70892c4a193571a1d8fdb304c179c72032e46cca6edb6956ae3b756"
+          }
+        },
+        "root": {
+          "status": "recorded root art-direction/composition review for exact delivered SHA256; see receipt for actual viewing method",
+          "receipt": {
+            "artifact": "external-artifact:mindfulness/root-selected-art-review.json",
+            "sha256": "4a98f801c915dbd2bbf98e0f0e8133c8e1d2e767ac35f34d42ebef02daefea90"
+          },
+          "receiptScene": "S06"
+        },
+        "independentArt": {
+          "status": "independent art accepted for exact delivered SHA256",
+          "reviewReceipt": {
+            "artifact": "external-artifact:provenance/s12-banner-correction/final-early12-qa-after-S12-r4.json",
+            "sha256": "ec81aaa5b4761f85e4313ac470c39bfe10e2c40af9d2434fd4b5d2b8bd2a24b8"
+          },
+          "receiptScene": "S06",
+          "deliverySHA256": "2df68add0fe73a8560ca9c52439e03e804101b4a4fb0f40500136ba3734c2c0f",
+          "personallyViewed": [
+            "full delivered JPEG",
+            "exact per-source original-aspect central crop"
+          ],
+          "runtimeTypographyAndViewportAcceptance": "separate; art-only receipt does not approve reader overlays"
+        }
+      },
+      "byteExactJPEGReconstruction": "pass"
+    },
+    {
+      "scene": "S07",
+      "title": "身念處：呼吸",
+      "pageNumbers": [
+        19,
+        20
+      ],
+      "source": {
+        "path": "docs/mindfulness/assets/IMG_0528.jpeg",
+        "sha256": "03c6bf921feb2d732c0915c497fbdc72bafa93412a9bfaebc0a7ab66488168f2",
+        "dimensions": [
+          1376,
+          768
+        ],
+        "bytes": 401818,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "ed354a90f5fff639c7782bac0952117af7f2c372"
+      },
+      "selectedGeneration": {
+        "revision": 2,
+        "nativePNG": {
+          "artifact": "external-artifact:mindfulness/art-early/S07-r2.native.png",
+          "sha256": "a83dcb6df131667d6cac191d3fd45531e4d9b3feedd635d5a123d8d441f2a58e"
+        },
+        "nativeDimensions": [
+          1951,
+          806
+        ],
+        "rawToolOutputBasename": "exec-3bd2e18e-3ddc-4b2d-857f-b778fd52929f.png",
+        "rawToolOutputByteExactCopy": true,
+        "prompt": {
+          "artifact": "external-artifact:mindfulness/art-early/S07-r2.prompt.txt",
+          "sha256": "40c27d60ab8653ae1bfbed2437f9d22e39150007a10809faa05d5894bdacce42"
+        },
+        "referenceImages": [
+          {
+            "artifact": "external-artifact:mindfulness/art-early/S07-r1.native.png",
+            "sha256": "0668f692604e5646171404c831783b5a4c07f29280f6165c748750a8289f1873",
+            "dimensions": [
+              1951,
+              806
+            ]
+          }
+        ],
+        "tool": "image_gen.imagegen",
+        "transparentBackground": false
+      },
+      "integerCropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "delivery": {
+        "path": "mindfulness/book/images/wide/S07-wide.jpg",
+        "sha256": "7bd49d6b25063a790f13b7665f51b007f7481785fc983a72e988f84abd58d77b",
+        "bytes": 1003891,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [
+          "吸氣",
+          "呼氣"
+        ],
+        "htmlReplacementKeys": [
+          "吸氣",
+          "呼氣"
+        ],
+        "originalHTMLTeachingStrings": [],
+        "notes": []
+      },
+      "physicalWordsAndGuards": {
+        "artifact": "external-artifact:mindfulness/art-early/physical-slots-and-guards.json",
+        "sha256": "bf166accba00af210857a9dd5df74518a8df804fdce4cea67915e796ffb87c3e"
+      },
+      "physicalWordsAndGuardsScene": "S07",
+      "review": {
+        "artOwner": {
+          "status": "full native and exact original-aspect center personally reviewed",
+          "selectionManifest": {
+            "artifact": "external-artifact:mindfulness/art-early/manifest.json",
+            "sha256": "b2106108008abe68c1baae0a79c6782b65e4a2cff3bc2f9c12c872bf64fc527a"
+          },
+          "centralCrop": {
+            "artifact": "external-artifact:mindfulness/art-early/S07-central.png",
+            "sha256": "ccc7e098b40d79524155137e7dab12c65a1a6d79bf0aecfbc3f14b5df836cdfb"
+          }
+        },
+        "root": {
+          "status": "recorded root art-direction/composition review for exact delivered SHA256; see receipt for actual viewing method",
+          "receipt": {
+            "artifact": "external-artifact:mindfulness/root-selected-art-review.json",
+            "sha256": "4a98f801c915dbd2bbf98e0f0e8133c8e1d2e767ac35f34d42ebef02daefea90"
+          },
+          "receiptScene": "S07"
+        },
+        "independentArt": {
+          "status": "independent art accepted for exact delivered SHA256",
+          "reviewReceipt": {
+            "artifact": "external-artifact:provenance/s12-banner-correction/final-early12-qa-after-S12-r4.json",
+            "sha256": "ec81aaa5b4761f85e4313ac470c39bfe10e2c40af9d2434fd4b5d2b8bd2a24b8"
+          },
+          "receiptScene": "S07",
+          "deliverySHA256": "7bd49d6b25063a790f13b7665f51b007f7481785fc983a72e988f84abd58d77b",
+          "personallyViewed": [
+            "full delivered JPEG",
+            "exact per-source original-aspect central crop"
+          ],
+          "runtimeTypographyAndViewportAcceptance": "separate; art-only receipt does not approve reader overlays"
+        }
+      },
+      "byteExactJPEGReconstruction": "pass"
+    },
+    {
+      "scene": "S08",
+      "title": "四顛倒總覽",
+      "pageNumbers": [
+        21,
+        22,
+        23,
+        24
+      ],
+      "source": {
+        "path": "docs/mindfulness/assets/C2350C0A-3A01-42DD-95F1-346029469087.png",
+        "sha256": "9afdf38ca5404755ab7f0e2a041603dd296a98f71b31c1e29ef4bb9cc845d1de",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "bytes": 3277832,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "ed354a90f5fff639c7782bac0952117af7f2c372"
+      },
+      "selectedGeneration": {
+        "revision": 2,
+        "nativePNG": {
+          "artifact": "external-artifact:mindfulness/art-early/S08-r2.native.png",
+          "sha256": "bd92234d7a845d0053211e6698c6408b7eb1984bd567428e2a36eae5ebf99bdb"
+        },
+        "nativeDimensions": [
+          1951,
+          806
+        ],
+        "rawToolOutputBasename": "exec-d1802be2-14b3-4357-bc97-67b4aa27ee83.png",
+        "rawToolOutputByteExactCopy": true,
+        "prompt": {
+          "artifact": "external-artifact:mindfulness/art-early/S08-r2.prompt.txt",
+          "sha256": "caf7ec0c79985017b79aae9fabb3a9dcf6e403abe77677d2edc6e7349bac2fc2"
+        },
+        "referenceImages": [
+          {
+            "artifact": "external-artifact:mindfulness/art-early/S08-r1.native.png",
+            "sha256": "694051f2df803ba9699eed22aa306b9b356adf3f1ab43ca2ae9eaec70e342680",
+            "dimensions": [
+              1951,
+              806
+            ]
+          }
+        ],
+        "tool": "image_gen.imagegen",
+        "transparentBackground": false
+      },
+      "integerCropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "delivery": {
+        "path": "mindfulness/book/images/wide/S08-wide.jpg",
+        "sha256": "3f6987a1bf0a39dd2af478882fd26fdc21580771801865a178f7ef501e9f9ac1",
+        "bytes": 1373630,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [
+          "常",
+          "樂",
+          "淨",
+          "我"
+        ],
+        "htmlReplacementKeys": [
+          "常",
+          "樂",
+          "淨",
+          "我"
+        ],
+        "originalHTMLTeachingStrings": [
+          "四顛倒"
+        ],
+        "notes": [
+          "All decorative eyeballs removed from trees, fungi and frame. Four actual kitten reflections are intentionalstory, not decorative eyes. Natural hedgehog/mice retain normal eyes."
+        ]
+      },
+      "physicalWordsAndGuards": {
+        "artifact": "external-artifact:mindfulness/art-early/physical-slots-and-guards.json",
+        "sha256": "bf166accba00af210857a9dd5df74518a8df804fdce4cea67915e796ffb87c3e"
+      },
+      "physicalWordsAndGuardsScene": "S08",
+      "review": {
+        "artOwner": {
+          "status": "full native and exact original-aspect center personally reviewed",
+          "selectionManifest": {
+            "artifact": "external-artifact:mindfulness/art-early/manifest.json",
+            "sha256": "b2106108008abe68c1baae0a79c6782b65e4a2cff3bc2f9c12c872bf64fc527a"
+          },
+          "centralCrop": {
+            "artifact": "external-artifact:mindfulness/art-early/S08-central.png",
+            "sha256": "ea777e1662c5a4de00b72c2632a28ea55155f8bdd18994f32aeca28554cf5a29"
+          }
+        },
+        "root": {
+          "status": "recorded root art-direction/composition review for exact delivered SHA256; see receipt for actual viewing method",
+          "receipt": {
+            "artifact": "external-artifact:mindfulness/root-selected-art-review.json",
+            "sha256": "4a98f801c915dbd2bbf98e0f0e8133c8e1d2e767ac35f34d42ebef02daefea90"
+          },
+          "receiptScene": "S08"
+        },
+        "independentArt": {
+          "status": "independent art accepted for exact delivered SHA256",
+          "reviewReceipt": {
+            "artifact": "external-artifact:provenance/s12-banner-correction/final-early12-qa-after-S12-r4.json",
+            "sha256": "ec81aaa5b4761f85e4313ac470c39bfe10e2c40af9d2434fd4b5d2b8bd2a24b8"
+          },
+          "receiptScene": "S08",
+          "deliverySHA256": "3f6987a1bf0a39dd2af478882fd26fdc21580771801865a178f7ef501e9f9ac1",
+          "personallyViewed": [
+            "full delivered JPEG",
+            "exact per-source original-aspect central crop"
+          ],
+          "runtimeTypographyAndViewportAcceptance": "separate; art-only receipt does not approve reader overlays"
+        }
+      },
+      "byteExactJPEGReconstruction": "pass"
+    },
+    {
+      "scene": "S09",
+      "title": "淨顛倒",
+      "pageNumbers": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "source": {
+        "path": "docs/mindfulness/assets/IMG_0532.jpeg",
+        "sha256": "760ceab554269c54a4c9e6725dc51150502d6c394800f9f2ed0bec974f7511aa",
+        "dimensions": [
+          1376,
+          768
+        ],
+        "bytes": 523472,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "ed354a90f5fff639c7782bac0952117af7f2c372"
+      },
+      "selectedGeneration": {
+        "revision": 1,
+        "nativePNG": {
+          "artifact": "external-artifact:mindfulness/art-early/S09-r1.native.png",
+          "sha256": "6345f8822a887200e0a8c0c25760b160e78b736099c3bde5220448184ecded1f"
+        },
+        "nativeDimensions": [
+          1951,
+          806
+        ],
+        "rawToolOutputBasename": "exec-b62cd7d0-54ce-43e2-9f5c-0bb8d651ee9d.png",
+        "rawToolOutputByteExactCopy": true,
+        "prompt": {
+          "artifact": "external-artifact:mindfulness/art-early/S09-r1.prompt.txt",
+          "sha256": "aaec690002fffc6c2623d4203b70e891a8629841742166d38f91b46f1c4a0d41"
+        },
+        "referenceImages": [
+          {
+            "path": "docs/mindfulness/assets/IMG_0532.jpeg",
+            "sha256": "760ceab554269c54a4c9e6725dc51150502d6c394800f9f2ed0bec974f7511aa",
+            "dimensions": [
+              1376,
+              768
+            ]
+          },
+          {
+            "artifact": "external-artifact:mindfulness/art-early/S08-r2.native.png",
+            "sha256": "bd92234d7a845d0053211e6698c6408b7eb1984bd567428e2a36eae5ebf99bdb",
+            "dimensions": [
+              1951,
+              806
+            ]
+          },
+          {
+            "artifact": "external-artifact:mindfulness/art-late/S16-r2.native.png",
+            "sha256": "d3f1e22d24574f43d971095bcd41a6d6e106a485269eb5aa114d5446ea2eaebe",
+            "dimensions": [
+              1951,
+              806
+            ]
+          }
+        ],
+        "tool": "image_gen.imagegen",
+        "transparentBackground": false
+      },
+      "integerCropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "delivery": {
+        "path": "mindfulness/book/images/wide/S09-wide.jpg",
+        "sha256": "96982d50d7445252d2f74d7bc7f4ef0a64c9b3f9342379f2da6a9a36edf5227f",
+        "bytes": 1342546,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [],
+        "htmlReplacementKeys": [],
+        "originalHTMLTeachingStrings": [
+          "淨顛倒"
+        ],
+        "notes": []
+      },
+      "physicalWordsAndGuards": {
+        "artifact": "external-artifact:mindfulness/art-early/physical-slots-and-guards.json",
+        "sha256": "bf166accba00af210857a9dd5df74518a8df804fdce4cea67915e796ffb87c3e"
+      },
+      "physicalWordsAndGuardsScene": "S09",
+      "review": {
+        "artOwner": {
+          "status": "full native and exact original-aspect center personally reviewed",
+          "selectionManifest": {
+            "artifact": "external-artifact:mindfulness/art-early/manifest.json",
+            "sha256": "b2106108008abe68c1baae0a79c6782b65e4a2cff3bc2f9c12c872bf64fc527a"
+          },
+          "centralCrop": {
+            "artifact": "external-artifact:mindfulness/art-early/S09-central.png",
+            "sha256": "19ccd48a8da504ab63256f6149a100712e25f87f30ebe764220ca75863d67396"
+          }
+        },
+        "root": {
+          "status": "recorded root art-direction/composition review for exact delivered SHA256; see receipt for actual viewing method",
+          "receipt": {
+            "artifact": "external-artifact:mindfulness/root-selected-art-review.json",
+            "sha256": "4a98f801c915dbd2bbf98e0f0e8133c8e1d2e767ac35f34d42ebef02daefea90"
+          },
+          "receiptScene": "S09"
+        },
+        "independentArt": {
+          "status": "independent art accepted for exact delivered SHA256",
+          "reviewReceipt": {
+            "artifact": "external-artifact:provenance/s12-banner-correction/final-early12-qa-after-S12-r4.json",
+            "sha256": "ec81aaa5b4761f85e4313ac470c39bfe10e2c40af9d2434fd4b5d2b8bd2a24b8"
+          },
+          "receiptScene": "S09",
+          "deliverySHA256": "96982d50d7445252d2f74d7bc7f4ef0a64c9b3f9342379f2da6a9a36edf5227f",
+          "personallyViewed": [
+            "full delivered JPEG",
+            "exact per-source original-aspect central crop"
+          ],
+          "runtimeTypographyAndViewportAcceptance": "separate; art-only receipt does not approve reader overlays"
+        }
+      },
+      "byteExactJPEGReconstruction": "pass"
+    },
+    {
+      "scene": "S10",
+      "title": "觀身不淨：四界",
+      "pageNumbers": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "source": {
+        "path": "docs/mindfulness/assets/A6D74077-1A27-421A-AACD-F417404038BE.png",
+        "sha256": "3bbc170a750ca5f5f62593f189ff4a16e5642076d3426d7b3d24e285679e05e2",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "bytes": 3020283,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "ed354a90f5fff639c7782bac0952117af7f2c372"
+      },
+      "selectedGeneration": {
+        "revision": 2,
+        "nativePNG": {
+          "artifact": "external-artifact:mindfulness/art-early/S10-r2.native.png",
+          "sha256": "7c8b937cc8a8f01f32648ef4403b99d7e4962098c7ba3672e93f605333ec0399"
+        },
+        "nativeDimensions": [
+          1951,
+          806
+        ],
+        "rawToolOutputBasename": "exec-84eb26f1-ff12-4777-87df-7bcb65260189.png",
+        "rawToolOutputByteExactCopy": true,
+        "prompt": {
+          "artifact": "external-artifact:mindfulness/art-early/S10-r2.prompt.txt",
+          "sha256": "774e5e13f113d01e4c2ad83fe726d7dff871e12965fb574993c2c491b4c210b3"
+        },
+        "referenceImages": [
+          {
+            "artifact": "external-artifact:mindfulness/art-early/S10-r1.native.png",
+            "sha256": "832e50bfe9586df7c7fd45e7c6e91a6c6f3a5bd926b90132566f2fb6ba0212cb",
+            "dimensions": [
+              1951,
+              806
+            ]
+          }
+        ],
+        "tool": "image_gen.imagegen",
+        "transparentBackground": false
+      },
+      "integerCropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "delivery": {
+        "path": "mindfulness/book/images/wide/S10-wide.jpg",
+        "sha256": "674efff59a726010def349ba3e2a2b46cc8e7a487042026a4b0cb36918fd14a7",
+        "bytes": 1248999,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [
+          "骨架（地）",
+          "氣流（風）",
+          "液體（水）",
+          "溫暖（火）"
+        ],
+        "htmlReplacementKeys": [
+          "骨架（地）",
+          "氣流（風）",
+          "液體（水）",
+          "溫暖（火）"
+        ],
+        "originalHTMLTeachingStrings": [
+          "觀身不淨"
+        ],
+        "notes": []
+      },
+      "physicalWordsAndGuards": {
+        "artifact": "external-artifact:mindfulness/art-early/physical-slots-and-guards.json",
+        "sha256": "bf166accba00af210857a9dd5df74518a8df804fdce4cea67915e796ffb87c3e"
+      },
+      "physicalWordsAndGuardsScene": "S10",
+      "review": {
+        "artOwner": {
+          "status": "full native and exact original-aspect center personally reviewed",
+          "selectionManifest": {
+            "artifact": "external-artifact:mindfulness/art-early/manifest.json",
+            "sha256": "b2106108008abe68c1baae0a79c6782b65e4a2cff3bc2f9c12c872bf64fc527a"
+          },
+          "centralCrop": {
+            "artifact": "external-artifact:mindfulness/art-early/S10-central.png",
+            "sha256": "94873b6fcd8c1187476905d42600c68e8289f250f08d42115e27947450b8dbe8"
+          }
+        },
+        "root": {
+          "status": "recorded root art-direction/composition review for exact delivered SHA256; see receipt for actual viewing method",
+          "receipt": {
+            "artifact": "external-artifact:mindfulness/root-selected-art-review.json",
+            "sha256": "4a98f801c915dbd2bbf98e0f0e8133c8e1d2e767ac35f34d42ebef02daefea90"
+          },
+          "receiptScene": "S10"
+        },
+        "independentArt": {
+          "status": "independent art accepted for exact delivered SHA256",
+          "reviewReceipt": {
+            "artifact": "external-artifact:provenance/s12-banner-correction/final-early12-qa-after-S12-r4.json",
+            "sha256": "ec81aaa5b4761f85e4313ac470c39bfe10e2c40af9d2434fd4b5d2b8bd2a24b8"
+          },
+          "receiptScene": "S10",
+          "deliverySHA256": "674efff59a726010def349ba3e2a2b46cc8e7a487042026a4b0cb36918fd14a7",
+          "personallyViewed": [
+            "full delivered JPEG",
+            "exact per-source original-aspect central crop"
+          ],
+          "runtimeTypographyAndViewportAcceptance": "separate; art-only receipt does not approve reader overlays"
+        }
+      },
+      "byteExactJPEGReconstruction": "pass"
+    },
+    {
+      "scene": "S11",
+      "title": "觀身不淨：變壞譬喻",
+      "pageNumbers": [
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      "source": {
+        "path": "docs/mindfulness/assets/IMG_0541.jpeg",
+        "sha256": "d4218ef9a1584853d2cc42f605cf33dee20083bc6cb90cbd57025cb03710b276",
+        "dimensions": [
+          1376,
+          768
+        ],
+        "bytes": 455000,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "ed354a90f5fff639c7782bac0952117af7f2c372"
+      },
+      "selectedGeneration": {
+        "revision": 2,
+        "nativePNG": {
+          "artifact": "external-artifact:mindfulness/art-early/S11-r2.native.png",
+          "sha256": "342467695aeb0388dce6efe61f8cac7e89fb780b97f03274fa3e4c64a860c139"
+        },
+        "nativeDimensions": [
+          1950,
+          807
+        ],
+        "rawToolOutputBasename": "exec-97eb0ce3-e17c-41e1-a55c-5745464ae191.png",
+        "rawToolOutputByteExactCopy": true,
+        "prompt": {
+          "artifact": "external-artifact:mindfulness/art-early/S11-r2.prompt.txt",
+          "sha256": "ce1e87aa3c306400f040f10b299b48c1adbf86e9131a2844799929ef1f87ee3d"
+        },
+        "referenceImages": [
+          {
+            "artifact": "external-artifact:mindfulness/art-early/S11-r1.native.png",
+            "sha256": "114c0c87128196f8f1e0e4ea3602211b5561b9e31710f502c1f0d69eac2a0229",
+            "dimensions": [
+              1950,
+              807
+            ]
+          }
+        ],
+        "tool": "image_gen.imagegen",
+        "transparentBackground": false
+      },
+      "integerCropXYXY": [
+        0,
+        0,
+        1950,
+        806
+      ],
+      "delivery": {
+        "path": "mindfulness/book/images/wide/S11-wide.jpg",
+        "sha256": "478b309072d72b7e19d9bc0869b6087598146dca0f29fa04296ffd28c4ab3660",
+        "bytes": 933041,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [
+          "紅潤飽滿的蘋果",
+          "脹相、青瘀相（初期變化）",
+          "壞相、血塗相",
+          "噉相、散相（被啃食與分解）",
+          "骨相、白骨相（只剩骨架）",
+          "燒相、灰土相（回歸大地）"
+        ],
+        "htmlReplacementKeys": [
+          "紅潤飽滿的蘋果",
+          "脹相、青瘀相（初期變化）",
+          "壞相、血塗相",
+          "噉相、散相（被啃食與分解）",
+          "骨相、白骨相（只剩骨架）",
+          "燒相、灰土相（回歸大地）"
+        ],
+        "originalHTMLTeachingStrings": [],
+        "notes": []
+      },
+      "physicalWordsAndGuards": {
+        "artifact": "external-artifact:mindfulness/art-early/physical-slots-and-guards.json",
+        "sha256": "bf166accba00af210857a9dd5df74518a8df804fdce4cea67915e796ffb87c3e"
+      },
+      "physicalWordsAndGuardsScene": "S11",
+      "review": {
+        "artOwner": {
+          "status": "full native and exact original-aspect center personally reviewed",
+          "selectionManifest": {
+            "artifact": "external-artifact:mindfulness/art-early/manifest.json",
+            "sha256": "b2106108008abe68c1baae0a79c6782b65e4a2cff3bc2f9c12c872bf64fc527a"
+          },
+          "centralCrop": {
+            "artifact": "external-artifact:mindfulness/art-early/S11-central.png",
+            "sha256": "73481a524c8a507c41f980e3feaf89a69eed4efd4f7e1b06d396483c1461c5c9"
+          }
+        },
+        "root": {
+          "status": "recorded root art-direction/composition review for exact delivered SHA256; see receipt for actual viewing method",
+          "receipt": {
+            "artifact": "external-artifact:mindfulness/root-selected-art-review.json",
+            "sha256": "4a98f801c915dbd2bbf98e0f0e8133c8e1d2e767ac35f34d42ebef02daefea90"
+          },
+          "receiptScene": "S11"
+        },
+        "independentArt": {
+          "status": "independent art accepted for exact delivered SHA256",
+          "reviewReceipt": {
+            "artifact": "external-artifact:provenance/s12-banner-correction/final-early12-qa-after-S12-r4.json",
+            "sha256": "ec81aaa5b4761f85e4313ac470c39bfe10e2c40af9d2434fd4b5d2b8bd2a24b8"
+          },
+          "receiptScene": "S11",
+          "deliverySHA256": "478b309072d72b7e19d9bc0869b6087598146dca0f29fa04296ffd28c4ab3660",
+          "personallyViewed": [
+            "full delivered JPEG",
+            "exact per-source original-aspect central crop"
+          ],
+          "runtimeTypographyAndViewportAcceptance": "separate; art-only receipt does not approve reader overlays"
+        }
+      },
+      "byteExactJPEGReconstruction": "pass"
+    },
+    {
+      "scene": "S12",
+      "title": "觀受是苦",
+      "pageNumbers": [
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "source": {
+        "path": "docs/mindfulness/assets/IMG_0589.jpeg",
+        "sha256": "edec94e0a6800fbca8210c84cbbd5748a82910350d3f1db883e8d11a00ac54ff",
+        "dimensions": [
+          1374,
+          768
+        ],
+        "bytes": 475399,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "ed354a90f5fff639c7782bac0952117af7f2c372"
+      },
+      "selectedGeneration": {
+        "revision": 4,
+        "nativePNG": {
+          "artifact": "external-artifact:mindfulness/art-early/S12-r4.native.png",
+          "sha256": "223e0b2e998a880438b23dae4c20b4f047dd0dca096fea8ca07d51becb8ed99b"
+        },
+        "nativeDimensions": [
+          1951,
+          806
+        ],
+        "rawToolOutputBasename": "exec-4011a058-076b-4207-a807-ace7c6b1e47e.png",
+        "rawToolOutputByteExactCopy": true,
+        "prompt": {
+          "artifact": "external-artifact:mindfulness/art-early/S12-r4.prompt.txt",
+          "sha256": "79c2fa8f9dbf49cf453e4f3d615e4e0b8abad03f838598d85fab9ae24f905a7d"
+        },
+        "referenceImages": [
+          {
+            "artifact": "external-artifact:mindfulness/art-early/S12-r3.native.png",
+            "sha256": "fbcf025bbd135c42cd7a52e9202ada560f8bbdc950ffd398733b5e2875f80713",
+            "dimensions": [
+              1951,
+              806
+            ]
+          },
+          {
+            "artifact": "external-artifact:qa/s12-market-flag-detail.jpg",
+            "sha256": "11bd460e961c67d801684417d13bc08059168ee60a54aa3784691a9c016e9c3d",
+            "dimensions": [
+              440,
+              450
+            ]
+          }
+        ],
+        "tool": "image_gen.imagegen",
+        "transparentBackground": false,
+        "request": {
+          "artifact": "external-artifact:mindfulness/art-early/S12-r4-request.json",
+          "sha256": "2f5209007d4eca1d89c742397fc3e023d788103e9309363f2bff5dc63163064a"
+        },
+        "selector": {
+          "scene": "S12",
+          "revision": 4
+        }
+      },
+      "integerCropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "delivery": {
+        "path": "mindfulness/book/images/wide/S12-wide.jpg",
+        "sha256": "d25f1028f64779987a4101554fabc43be4234527b060da5b401de21427573649",
+        "bytes": 1277809,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [
+          "樂顛倒-以苦為樂",
+          "受念處-觀受是苦",
+          "四聖諦-離苦解脫",
+          "POPPING"
+        ],
+        "htmlReplacementKeys": [
+          "樂顛倒-以苦為樂",
+          "受念處-觀受是苦",
+          "四聖諦-離苦解脫",
+          "POPPING"
+        ],
+        "originalHTMLTeachingStrings": [],
+        "notes": [
+          "r4 removes unintended newly generated yellow writing-like marks from the small red market banner; no original source inscription, translated wording or semantic label is changed. Actual banner is plain red, without a CSS cover."
+        ]
+      },
+      "physicalWordsAndGuards": {
+        "artifact": "external-artifact:mindfulness/art-early/physical-slots-and-guards.json",
+        "sha256": "bf166accba00af210857a9dd5df74518a8df804fdce4cea67915e796ffb87c3e"
+      },
+      "physicalWordsAndGuardsScene": "S12",
+      "review": {
+        "artOwner": {
+          "status": "Exact r4 cleanup selected after focused root/independent art acceptance and coordinated runtime promotion",
+          "selectionManifest": {
+            "artifact": "external-artifact:mindfulness/art-early/manifest.json",
+            "sha256": "b2106108008abe68c1baae0a79c6782b65e4a2cff3bc2f9c12c872bf64fc527a"
+          },
+          "centralCrop": {
+            "artifact": "external-artifact:mindfulness/art-early/S12-central.png",
+            "sha256": "8b84fbc3c79fc2bd3a5370a4b19d9b376bef5c8a660f68570288b14ea810081b"
+          },
+          "request": {
+            "artifact": "external-artifact:mindfulness/art-early/S12-r4-request.json",
+            "sha256": "2f5209007d4eca1d89c742397fc3e023d788103e9309363f2bff5dc63163064a"
+          }
+        },
+        "root": {
+          "status": "recorded root full-frame/banner-cleanup follow-up acceptance for exact replacement SHA",
+          "receipt": {
+            "artifact": "external-artifact:mindfulness/root-selected-art-review.json",
+            "sha256": "4a98f801c915dbd2bbf98e0f0e8133c8e1d2e767ac35f34d42ebef02daefea90"
+          },
+          "receiptScene": "S12"
+        },
+        "independentArt": {
+          "status": "independent art accepted for exact S12r4 candidate bytes, subsequently explicitly selected; no earlier r3 approval carried forward.",
+          "reviewReceipt": {
+            "artifact": "external-artifact:independent-art-review-s12-banner-candidate.json",
+            "sha256": "ca22e78fe9f15c4d015f9fc701fbff1ee80ef659e90084ca21e608f45c86dbba"
+          },
+          "receiptScene": "S12",
+          "deliverySHA256": "d25f1028f64779987a4101554fabc43be4234527b060da5b401de21427573649",
+          "nativeSHA256": "223e0b2e998a880438b23dae4c20b4f047dd0dca096fea8ca07d51becb8ed99b",
+          "personallyViewed": [
+            "source and previous selected native",
+            "full replacement native frame",
+            "decoded exact original-aspect replacement delivery center",
+            "native and decoded JPEG banner closeups"
+          ],
+          "selectionConfirmation": {
+            "artifact": "external-artifact:mindfulness/art-early/S12-r4.promotion.json",
+            "sha256": "e9dbb71bf34afb2158b72b1e9e99cb4dd6cca6086d108d0503ffd0bc48139678"
+          },
+          "runtimeEvidence": [],
+          "runtimeTypographyAndViewportAcceptance": "Targeted S12 runtime/viewport QA is pending at this art metadata snapshot and will be recorded in separate final validation; no runtime acceptance claimed here."
+        },
+        "additionalIndependentQA": {
+          "status": "Independent QA art acceptance for exact S12r4 JPEG; full/center/banner detail views, separate from pending browser states.",
+          "reviewReceipt": {
+            "artifact": "external-artifact:provenance/s12-banner-correction/final-early12-qa-after-S12-r4.json",
+            "sha256": "ec81aaa5b4761f85e4313ac470c39bfe10e2c40af9d2434fd4b5d2b8bd2a24b8"
+          },
+          "receiptScene": "S12",
+          "deliverySHA256": "d25f1028f64779987a4101554fabc43be4234527b060da5b401de21427573649",
+          "personallyViewed": [
+            "full delivered JPEG",
+            "exact per-source original-aspect central crop"
+          ]
+        }
+      },
+      "byteExactJPEGReconstruction": "pass",
+      "incidentalBannerCleanup": {
+        "supersedesRevision": 3,
+        "supersedesDeliverySHA256": "35d99d08690dfdae8795b394f971b4f066f4ac1f5291043ca62f55b0f79c5fff",
+        "sourceWordInventoryUnchanged": true,
+        "independentVerdictOriginallyConditional": true,
+        "laterSelectionConfirmation": {
+          "artifact": "external-artifact:mindfulness/art-early/S12-r4.promotion.json",
+          "sha256": "e9dbb71bf34afb2158b72b1e9e99cb4dd6cca6086d108d0503ffd0bc48139678"
+        }
+      }
+    },
+    {
+      "scene": "S13",
+      "title": "便知樂受",
+      "pageNumbers": [
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "source": {
+        "path": "docs/mindfulness/assets/B403B03F-8A20-4FBA-AB70-792401ED5DFA.jpeg",
+        "sha256": "5b90f270b2b9b9ce12a4b571f50bfaae0eef04b7c54aa6cac04ec3de25e47561",
+        "dimensions": [
+          1681,
+          935
+        ],
+        "bytes": 958149,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "ed354a90f5fff639c7782bac0952117af7f2c372"
+      },
+      "selectedGeneration": {
+        "revision": 3,
+        "nativePNG": {
+          "artifact": "external-artifact:mindfulness/art-late/S13-r3.native.png",
+          "sha256": "bf0741caa535933f61c9c87494c3f36e6b26a631d144503934461685b44c955c"
+        },
+        "nativeDimensions": [
+          1950,
+          807
+        ],
+        "rawToolOutputBasename": "exec-3a1397b3-edb8-4bdb-b6b7-df5ca46e38ac.png",
+        "rawToolOutputByteExactCopy": true,
+        "request": {
+          "artifact": "external-artifact:mindfulness/art-late/S13-r3-request.json",
+          "sha256": "c39c1131dbaa73e7ada9ad9ec3d8bb3a76b21d639b5b1cfba35c9413d5bcdc69"
+        },
+        "selector": {
+          "scene": "S13",
+          "revision": 3
+        },
+        "referenceImages": [
+          {
+            "artifact": "external-artifact:mindfulness/art-late/S13-r2.native.png",
+            "sha256": "6f01f9bfec16d239b184bdb62bf1e08f124d01517fdd233a36d669fbfca2bd44",
+            "dimensions": [
+              1950,
+              807
+            ]
+          },
+          {
+            "artifact": "external-artifact:mindfulness/art-late/S16-r2.native.png",
+            "sha256": "d3f1e22d24574f43d971095bcd41a6d6e106a485269eb5aa114d5446ea2eaebe",
+            "dimensions": [
+              1951,
+              806
+            ]
+          }
+        ],
+        "tool": "image_gen.imagegen",
+        "transparentBackground": false
+      },
+      "integerCropXYXY": [
+        0,
+        0,
+        1950,
+        806
+      ],
+      "delivery": {
+        "path": "mindfulness/book/images/wide/S13-wide.jpg",
+        "sha256": "33a430ec4fed8bbee25aff618c94909e56a8ec1e002aed6bc4c6c1af5ba82ac1",
+        "bytes": 1455334,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [
+          "樂受生起",
+          "便知樂受生起",
+          "時間暫停",
+          "便知"
+        ],
+        "htmlReplacementKeys": [
+          "樂受生起",
+          "便知樂受生起",
+          "時間暫停",
+          "便知"
+        ],
+        "originalHTMLTeachingStrings": [],
+        "physicalHTMLLabelKeys": [
+          "樂受生起",
+          "便知樂受生起",
+          "時間暫停",
+          "便知"
+        ],
+        "baselineBakedTextDescription": "樂受生起、便知樂受生起、時間暫停、便知",
+        "notes": [
+          "Incidental universal compass cardinal letters and original can English brand lettering are omitted or replaced with a fish icon; no Chinese wording is lost."
+        ]
+      },
+      "physicalWordsAndGuards": {
+        "artifact": "external-artifact:mindfulness/art-late/layout-final.json",
+        "sha256": "f254b6e0583fd5ced9762caf04f4964058503814187e084c37e92c10e89667b4"
+      },
+      "physicalWordsAndGuardsScene": "S13",
+      "review": {
+        "artOwner": {
+          "status": "selected full and original-aspect center reviewed by art owner",
+          "selectionManifest": {
+            "artifact": "external-artifact:mindfulness/art-late/selected-final.json",
+            "sha256": "f83e04e4d69f44bcf25ed5d7e87bbcb4187c97e95fdfe7ccef550f67cd159b7c"
+          },
+          "recipe": {
+            "artifact": "external-artifact:mindfulness/art-late/S13-r3.recipe.json",
+            "sha256": "9733e12099dcdd9569f44901cdbaa135867e9c29a3ef6042ecb1be138f7c7f87"
+          },
+          "centralCrop": {
+            "artifact": "external-artifact:mindfulness/art-late/S13-r3.central.png",
+            "sha256": "5138d99b72c9977c69613707e4c8bdaf17cb94b4a4a5859d881326aabc9bc8e4"
+          }
+        },
+        "root": {
+          "status": "recorded root art-direction/composition review for exact delivered SHA256; see receipt for actual viewing method",
+          "receipt": {
+            "artifact": "external-artifact:mindfulness/root-selected-art-review.json",
+            "sha256": "4a98f801c915dbd2bbf98e0f0e8133c8e1d2e767ac35f34d42ebef02daefea90"
+          },
+          "receiptScene": "S13"
+        },
+        "independentArt": {
+          "status": "independent art accepted for exact delivered SHA256",
+          "reviewReceipt": {
+            "artifact": "external-artifact:independent-art-review-late.json",
+            "sha256": "8ed8e46dc3db836ab55b94732ab56220af944d32e39785d8e90ec009df8b980e"
+          },
+          "receiptScene": "S13",
+          "deliverySHA256": "33a430ec4fed8bbee25aff618c94909e56a8ec1e002aed6bc4c6c1af5ba82ac1",
+          "personallyViewed": [
+            "full selected native frame",
+            "exact original-aspect delivery center"
+          ],
+          "runtimeTypographyAndViewportAcceptance": "separate; art-only receipt does not approve reader overlays"
+        }
+      },
+      "byteExactJPEGReconstruction": "pass"
+    },
+    {
+      "scene": "S14",
+      "title": "便知苦受",
+      "pageNumbers": [
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "source": {
+        "path": "docs/mindfulness/assets/662A414E-1B2E-4B67-B848-DD8528F029CB.jpeg",
+        "sha256": "45482db55c8cfeb0c9761ed73d048fad9daa3e5b5ce52b70e4700e8de42b7c46",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "bytes": 758248,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "ed354a90f5fff639c7782bac0952117af7f2c372"
+      },
+      "selectedGeneration": {
+        "revision": 1,
+        "nativePNG": {
+          "artifact": "external-artifact:mindfulness/art-late/S14-r1.native.png",
+          "sha256": "6a10e471cafda48ee4c40bf6597e1bdb106ffa8e3b0c4c0a3d5c9e7baabef94c"
+        },
+        "nativeDimensions": [
+          1950,
+          807
+        ],
+        "rawToolOutputBasename": "exec-a9f26483-aff2-4d73-9292-03ddfa724874.png",
+        "rawToolOutputByteExactCopy": true,
+        "request": {
+          "artifact": "external-artifact:mindfulness/art-late/S14-r1-request.json",
+          "sha256": "0b31b9b8e61b3ffa922df5f3c4d73f6521bcba94cfe66ae0b8814c1c811e503b"
+        },
+        "selector": {
+          "scene": "S14",
+          "revision": 1
+        },
+        "referenceImages": [
+          {
+            "artifact": "external-artifact:mindfulness/art-late/S13-r3.native.png",
+            "sha256": "bf0741caa535933f61c9c87494c3f36e6b26a631d144503934461685b44c955c",
+            "dimensions": [
+              1950,
+              807
+            ]
+          },
+          {
+            "path": "docs/mindfulness/assets/662A414E-1B2E-4B67-B848-DD8528F029CB.jpeg",
+            "sha256": "45482db55c8cfeb0c9761ed73d048fad9daa3e5b5ce52b70e4700e8de42b7c46",
+            "dimensions": [
+              1672,
+              941
+            ]
+          }
+        ],
+        "tool": "image_gen.imagegen",
+        "transparentBackground": false
+      },
+      "integerCropXYXY": [
+        0,
+        0,
+        1950,
+        806
+      ],
+      "delivery": {
+        "path": "mindfulness/book/images/wide/S14-wide.jpg",
+        "sha256": "54f4e4509d943f7abda46dae5ecc010b81ba44cdd60b0144b40af67d6023abff",
+        "bytes": 1417144,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [
+          "苦受生起",
+          "便知苦受生起",
+          "時間暫停",
+          "便知"
+        ],
+        "htmlReplacementKeys": [
+          "苦受生起",
+          "便知苦受生起",
+          "時間暫停",
+          "便知"
+        ],
+        "originalHTMLTeachingStrings": [],
+        "physicalHTMLLabelKeys": [
+          "苦受生起",
+          "便知苦受生起",
+          "時間暫停",
+          "便知"
+        ],
+        "baselineBakedTextDescription": "苦受生起、便知苦受生起、時間暫停、便知",
+        "notes": []
+      },
+      "physicalWordsAndGuards": {
+        "artifact": "external-artifact:mindfulness/art-late/layout-final.json",
+        "sha256": "f254b6e0583fd5ced9762caf04f4964058503814187e084c37e92c10e89667b4"
+      },
+      "physicalWordsAndGuardsScene": "S14",
+      "review": {
+        "artOwner": {
+          "status": "selected full and original-aspect center reviewed by art owner",
+          "selectionManifest": {
+            "artifact": "external-artifact:mindfulness/art-late/selected-final.json",
+            "sha256": "f83e04e4d69f44bcf25ed5d7e87bbcb4187c97e95fdfe7ccef550f67cd159b7c"
+          },
+          "recipe": {
+            "artifact": "external-artifact:mindfulness/art-late/S14-r1.recipe.json",
+            "sha256": "24027be9c0b46aa0c421dc5062a711a5857d188be12ede9b1be868a2b5561d8c"
+          },
+          "centralCrop": {
+            "artifact": "external-artifact:mindfulness/art-late/S14-r1.central.png",
+            "sha256": "9681aa06972cbc1bf97034aeaa47ce01f80cb885fb56ea735c32c60fe75a5019"
+          }
+        },
+        "root": {
+          "status": "recorded root art-direction/composition review for exact delivered SHA256; see receipt for actual viewing method",
+          "receipt": {
+            "artifact": "external-artifact:mindfulness/root-selected-art-review.json",
+            "sha256": "4a98f801c915dbd2bbf98e0f0e8133c8e1d2e767ac35f34d42ebef02daefea90"
+          },
+          "receiptScene": "S14"
+        },
+        "independentArt": {
+          "status": "independent art accepted for exact delivered SHA256",
+          "reviewReceipt": {
+            "artifact": "external-artifact:independent-art-review-late.json",
+            "sha256": "8ed8e46dc3db836ab55b94732ab56220af944d32e39785d8e90ec009df8b980e"
+          },
+          "receiptScene": "S14",
+          "deliverySHA256": "54f4e4509d943f7abda46dae5ecc010b81ba44cdd60b0144b40af67d6023abff",
+          "personallyViewed": [
+            "full selected native frame",
+            "exact original-aspect delivery center"
+          ],
+          "runtimeTypographyAndViewportAcceptance": "separate; art-only receipt does not approve reader overlays"
+        }
+      },
+      "byteExactJPEGReconstruction": "pass"
+    },
+    {
+      "scene": "S15",
+      "title": "感受圖鑑",
+      "pageNumbers": [
+        60,
+        61,
+        62,
+        63,
+        64
+      ],
+      "source": {
+        "path": "docs/mindfulness/assets/D86791B4-6640-4FD4-BA5D-EF3E04B87F97.png",
+        "sha256": "d1800e2e719f743bc7d63fb4d938fb213a2fe85379c57a1594f606db3697c051",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "bytes": 3241407,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "ed354a90f5fff639c7782bac0952117af7f2c372"
+      },
+      "selectedGeneration": {
+        "revision": 6,
+        "nativePNG": {
+          "artifact": "external-artifact:mindfulness/art-late/S15-r6.native.png",
+          "sha256": "da1afafb687f101ef9b7fc331b30ef6eb3bbc07b089013e07892e13f45c2e7d3"
+        },
+        "nativeDimensions": [
+          1951,
+          806
+        ],
+        "rawToolOutputBasename": "exec-1d1b4fdc-f592-4c6e-969a-f3ae59b1bb20.png",
+        "rawToolOutputByteExactCopy": true,
+        "request": {
+          "artifact": "external-artifact:mindfulness/art-late/S15-r6-request.json",
+          "sha256": "32a2a16c0d8299c0f24c729c2f94809c6b901488e821e2a81c4f7b9c4465f063"
+        },
+        "selector": {
+          "scene": "S15",
+          "revision": 6
+        },
+        "referenceImages": [
+          {
+            "artifact": "external-artifact:mindfulness/art-late/S15-r5.native.png",
+            "sha256": "62b31a993eefaac56f6983d7f4f36be30c94d317addfc24d5448c16c49893065",
+            "dimensions": [
+              1951,
+              806
+            ]
+          }
+        ],
+        "tool": "image_gen.imagegen",
+        "transparentBackground": false
+      },
+      "integerCropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "delivery": {
+        "path": "mindfulness/book/images/wide/S15-wide.jpg",
+        "sha256": "cdffa392b5b3ae27d67a90042c01dbd7a0b5c2ac16ef096060f4724be8755a52",
+        "bytes": 1094889,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [
+          "覺的圖鑑",
+          "感受有很多種，\n我們一起來認識它們，\n便知就能不被牽著走！",
+          "1.身與心",
+          "2.食與無食",
+          "3.欲與無欲",
+          "身體不適的苦受",
+          "心情難過的苦受",
+          "感官的樂受",
+          "出世間的清淨受",
+          "伴隨欲望的樂受",
+          "放下執著的樂受",
+          "便知！",
+          "便知墨水"
+        ],
+        "htmlReplacementKeys": [
+          "覺的圖鑑",
+          "感受有很多種，\n我們一起來認識它們，\n便知就能不被牽著走！",
+          "1.身與心",
+          "2.食與無食",
+          "3.欲與無欲",
+          "身體不適的苦受",
+          "心情難過的苦受",
+          "感官的樂受",
+          "出世間的清淨受",
+          "伴隨欲望的樂受",
+          "放下執著的樂受",
+          "便知！",
+          "便知墨水"
+        ],
+        "originalHTMLTeachingStrings": [],
+        "physicalHTMLLabelKeys": [
+          "覺的圖鑑",
+          "感受有很多種，\n我們一起來認識它們，\n便知就能不被牽著走！",
+          "1.身與心",
+          "2.食與無食",
+          "3.欲與無欲",
+          "身體不適的苦受",
+          "心情難過的苦受",
+          "感官的樂受",
+          "出世間的清淨受",
+          "伴隨欲望的樂受",
+          "放下執著的樂受",
+          "便知！",
+          "便知墨水"
+        ],
+        "baselineBakedTextDescription": "覺的圖鑑；身與心、食與無食、欲與無欲；六幅圖說",
+        "notes": []
+      },
+      "physicalWordsAndGuards": {
+        "artifact": "external-artifact:mindfulness/art-late/layout-final.json",
+        "sha256": "f254b6e0583fd5ced9762caf04f4964058503814187e084c37e92c10e89667b4"
+      },
+      "physicalWordsAndGuardsScene": "S15",
+      "review": {
+        "artOwner": {
+          "status": "Exact candidate selected after art review and actual Japanese physical-surface fit confirmation",
+          "selectionManifest": {
+            "artifact": "external-artifact:mindfulness/art-late/selected-final.json",
+            "sha256": "f83e04e4d69f44bcf25ed5d7e87bbcb4187c97e95fdfe7ccef550f67cd159b7c"
+          },
+          "recipe": {
+            "artifact": "external-artifact:mindfulness/art-late/S15-r6.selected.recipe.json",
+            "sha256": "c2f6e12eb406890daaebdfe35613dc3074b2a79159986bb8c5d797163ad68edd"
+          },
+          "centralCrop": {
+            "artifact": "external-artifact:mindfulness/art-late/S15-r6.central.png",
+            "sha256": "2391e70b10fd6506ce378c84ec19c34bb2424aeb6f7ed778fbeee17cc5b1da23"
+          }
+        },
+        "root": {
+          "status": "recorded root art-direction acceptance for exact focused prop replacement SHA; detailed inspection credited to independent reviewer",
+          "receipt": {
+            "artifact": "external-artifact:mindfulness/root-selected-art-review.json",
+            "sha256": "4a98f801c915dbd2bbf98e0f0e8133c8e1d2e767ac35f34d42ebef02daefea90"
+          },
+          "receiptScene": "S15"
+        },
+        "independentArt": {
+          "status": "independent art accepted for this exact same-byte candidate, subsequently selected after actual Japanese physical-surface fit confirmation.",
+          "reviewReceipt": {
+            "artifact": "external-artifact:independent-art-review-prop-corrections.json",
+            "sha256": "49edfc9c336b09ce79d5f20101f804214f59bf54176cf0f6a82319948cb24348"
+          },
+          "receiptScene": "S15",
+          "deliverySHA256": "cdffa392b5b3ae27d67a90042c01dbd7a0b5c2ac16ef096060f4724be8755a52",
+          "nativeSHA256": "da1afafb687f101ef9b7fc331b30ef6eb3bbc07b089013e07892e13f45c2e7d3",
+          "personallyViewed": [
+            "full candidate native frame (identical to selected native)",
+            "exact original-aspect candidate delivery center (identical selected pixels)"
+          ],
+          "selectionConfirmation": {
+            "artifact": "external-artifact:mindfulness/art-late/prop-corrections-promotion.json",
+            "sha256": "cc8cd5bd46b8e067843d49c6bcc600132f9ff1f6155bf434a89e53b471b3b66e"
+          },
+          "actualJapanesePhysicalSurfaceFitEvidence": [
+            {
+              "artifact": "external-artifact:runtime/final-props/report.json",
+              "sha256": "d4ca2890fa6c8c858fd73ac791197f981df79273671cb009246641db9df8d067"
+            }
+          ],
+          "runtimeTypographyAndViewportAcceptance": "Cited evidence concerns only the corrected physical word surfaces; complete reader RWD/cohort validation remains separate."
+        }
+      },
+      "byteExactJPEGReconstruction": "pass",
+      "focusedPropCorrection": {
+        "reason": "Enlarge actual paper/board to fit unchanged Japanese ruby fonts; preserve narrative, cast and original inscriptions.",
+        "supersedesRevision": 5,
+        "supersedesDeliverySHA256": "43b1dfcc497b1e94716fda5b3470ea66df935c60cdf824a220fe917067f0c33d",
+        "independentArtVerdictOriginallyConditional": true,
+        "laterExplicitSelection": {
+          "artifact": "external-artifact:mindfulness/art-late/prop-corrections-promotion.json",
+          "sha256": "cc8cd5bd46b8e067843d49c6bcc600132f9ff1f6155bf434a89e53b471b3b66e"
+        }
+      }
+    },
+    {
+      "scene": "S16",
+      "title": "內外觀受",
+      "pageNumbers": [
+        65,
+        66,
+        67,
+        68,
+        69,
+        70
+      ],
+      "source": {
+        "path": "docs/mindfulness/assets/236DF7C4-998F-425E-8C89-C3AE82F54330.png",
+        "sha256": "accbc5651d14f84bc91267dcd25e81beb0b8ea3c0534599db8f5fbed59a47bad",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "bytes": 3300880,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "ed354a90f5fff639c7782bac0952117af7f2c372"
+      },
+      "selectedGeneration": {
+        "revision": 2,
+        "nativePNG": {
+          "artifact": "external-artifact:mindfulness/art-late/S16-r2.native.png",
+          "sha256": "d3f1e22d24574f43d971095bcd41a6d6e106a485269eb5aa114d5446ea2eaebe"
+        },
+        "nativeDimensions": [
+          1951,
+          806
+        ],
+        "rawToolOutputBasename": "exec-18ac344c-d31a-4bf8-a09f-5136eea6ad6f.png",
+        "rawToolOutputByteExactCopy": true,
+        "request": {
+          "artifact": "external-artifact:mindfulness/art-late/S16-r2-request.json",
+          "sha256": "e555903655e9712cbca45803c58dba29e4719203742f91cb7569a080c363a40f"
+        },
+        "selector": {
+          "scene": "S16",
+          "revision": 2
+        },
+        "referenceImages": [
+          {
+            "artifact": "external-artifact:mindfulness/art-late/S16-r1.native.png",
+            "sha256": "4eb383d9a4d985230c1c8ebfb903e1cf20946ea6b8703232c2cb5996b08ddfe1",
+            "dimensions": [
+              1951,
+              806
+            ]
+          },
+          {
+            "artifact": "external-artifact:mindfulness/art-early/S02-r1.native.png",
+            "sha256": "ccd5825a8e1fb32e733f4a6b3db05847a0a1b23117bf115fcbebcb3334a445e4",
+            "dimensions": [
+              1951,
+              806
+            ]
+          }
+        ],
+        "tool": "image_gen.imagegen",
+        "transparentBackground": false
+      },
+      "integerCropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "delivery": {
+        "path": "mindfulness/book/images/wide/S16-wide.jpg",
+        "sha256": "959af9538a71dcbedb5e984524c9c093980d826694e5b962115291380a33c802",
+        "bytes": 1255617,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [
+          "向內看",
+          "向外看",
+          "苦受",
+          "樂受",
+          "憂受",
+          "喜受"
+        ],
+        "htmlReplacementKeys": [
+          "向內看",
+          "向外看",
+          "苦受",
+          "樂受",
+          "憂受",
+          "喜受"
+        ],
+        "originalHTMLTeachingStrings": [],
+        "physicalHTMLLabelKeys": [
+          "向內看",
+          "向外看",
+          "苦受",
+          "樂受",
+          "憂受",
+          "喜受"
+        ],
+        "baselineBakedTextDescription": "向內看、向外看、苦受、樂受、憂受、喜受",
+        "notes": []
+      },
+      "physicalWordsAndGuards": {
+        "artifact": "external-artifact:mindfulness/art-late/layout-final.json",
+        "sha256": "f254b6e0583fd5ced9762caf04f4964058503814187e084c37e92c10e89667b4"
+      },
+      "physicalWordsAndGuardsScene": "S16",
+      "review": {
+        "artOwner": {
+          "status": "selected full and original-aspect center reviewed by art owner",
+          "selectionManifest": {
+            "artifact": "external-artifact:mindfulness/art-late/selected-final.json",
+            "sha256": "f83e04e4d69f44bcf25ed5d7e87bbcb4187c97e95fdfe7ccef550f67cd159b7c"
+          },
+          "recipe": {
+            "artifact": "external-artifact:mindfulness/art-late/S16-r2.recipe.json",
+            "sha256": "09652e85bf7edf55a3cae7aa56ceffc4fd0b347d03f0403d2b19c97caf1de528"
+          },
+          "centralCrop": {
+            "artifact": "external-artifact:mindfulness/art-late/S16-r2.central.png",
+            "sha256": "d1a66debc0cf95d433c87e57e0b7d2f35d59502a3a9aed393dd9f1c0dcde8999"
+          }
+        },
+        "root": {
+          "status": "recorded root art-direction/composition review for exact delivered SHA256; see receipt for actual viewing method",
+          "receipt": {
+            "artifact": "external-artifact:mindfulness/root-selected-art-review.json",
+            "sha256": "4a98f801c915dbd2bbf98e0f0e8133c8e1d2e767ac35f34d42ebef02daefea90"
+          },
+          "receiptScene": "S16"
+        },
+        "independentArt": {
+          "status": "independent art accepted for exact delivered SHA256",
+          "reviewReceipt": {
+            "artifact": "external-artifact:independent-art-review-late.json",
+            "sha256": "8ed8e46dc3db836ab55b94732ab56220af944d32e39785d8e90ec009df8b980e"
+          },
+          "receiptScene": "S16",
+          "deliverySHA256": "959af9538a71dcbedb5e984524c9c093980d826694e5b962115291380a33c802",
+          "personallyViewed": [
+            "full selected native frame",
+            "exact original-aspect delivery center"
+          ],
+          "runtimeTypographyAndViewportAcceptance": "separate; art-only receipt does not approve reader overlays"
+        }
+      },
+      "byteExactJPEGReconstruction": "pass"
+    },
+    {
+      "scene": "S17",
+      "title": "心念處觀測站",
+      "pageNumbers": [
+        71,
+        72
+      ],
+      "source": {
+        "path": "docs/mindfulness/assets/7DB731F6-CA65-4F5F-A665-5221D2194981.png",
+        "sha256": "9ee17f355e00582d31933a79c7f0a4d4e0c9597ed2a8bf4dedf4c015c0839c0b",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "bytes": 3221691,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "ed354a90f5fff639c7782bac0952117af7f2c372"
+      },
+      "selectedGeneration": {
+        "revision": 5,
+        "nativePNG": {
+          "artifact": "external-artifact:mindfulness/art-late/S17-r5.native.png",
+          "sha256": "950f17f4045ae54cfd8ca7e9bdab4af3abc371799708e7fcfcb1b48111f1f78b"
+        },
+        "nativeDimensions": [
+          1928,
+          815
+        ],
+        "rawToolOutputBasename": "exec-5965145c-90ea-4d4b-a8ea-1dfe8994d08b.png",
+        "rawToolOutputByteExactCopy": true,
+        "request": {
+          "artifact": "external-artifact:mindfulness/art-late/S17-r5-request.json",
+          "sha256": "7ec6d0b6dd39f61b296b7769ebc5515d1a6d053b66cc202c3d2bdd9978e70f60"
+        },
+        "selector": {
+          "scene": "S17",
+          "revision": 5
+        },
+        "referenceImages": [
+          {
+            "artifact": "external-artifact:mindfulness/art-late/S17-r4.native.png",
+            "sha256": "f85b94799596bfc9dc9ab39b18ac09752347b3f07b7d33d4cc86b4426a635576",
+            "dimensions": [
+              1928,
+              815
+            ]
+          }
+        ],
+        "tool": "image_gen.imagegen",
+        "transparentBackground": false
+      },
+      "integerCropXYXY": [
+        0,
+        9,
+        1928,
+        806
+      ],
+      "delivery": {
+        "path": "mindfulness/book/images/wide/S17-wide.jpg",
+        "sha256": "15f5751f12d2094a7283ed1da625b72d79778260b6c5759c03648f1bb28ed64c",
+        "bytes": 1267140,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [
+          "心念處觀測站",
+          "觀測重點：\n☑ 身體\n☑ 感受\n☑ 想法\n☑ 心念\n☑ 自己\n☑ 他人",
+          "觀測日誌",
+          "記錄"
+        ],
+        "htmlReplacementKeys": [
+          "心念處觀測站",
+          "觀測重點：\n☑ 身體\n☑ 感受\n☑ 想法\n☑ 心念\n☑ 自己\n☑ 他人",
+          "觀測日誌",
+          "記錄"
+        ],
+        "originalHTMLTeachingStrings": [],
+        "physicalHTMLLabelKeys": [
+          "心念處觀測站",
+          "觀測重點：\n☑ 身體\n☑ 感受\n☑ 想法\n☑ 心念\n☑ 自己\n☑ 他人",
+          "觀測日誌",
+          "記錄"
+        ],
+        "baselineBakedTextDescription": "心念處觀測站、觀測重點清單",
+        "notes": [
+          "Incidental universal compass cardinal letters and original can English brand lettering are omitted or replaced with a fish icon; no Chinese wording is lost."
+        ]
+      },
+      "physicalWordsAndGuards": {
+        "artifact": "external-artifact:mindfulness/art-late/layout-final.json",
+        "sha256": "f254b6e0583fd5ced9762caf04f4964058503814187e084c37e92c10e89667b4"
+      },
+      "physicalWordsAndGuardsScene": "S17",
+      "review": {
+        "artOwner": {
+          "status": "Exact candidate selected after art review and actual Japanese physical-surface fit confirmation",
+          "selectionManifest": {
+            "artifact": "external-artifact:mindfulness/art-late/selected-final.json",
+            "sha256": "f83e04e4d69f44bcf25ed5d7e87bbcb4187c97e95fdfe7ccef550f67cd159b7c"
+          },
+          "recipe": {
+            "artifact": "external-artifact:mindfulness/art-late/S17-r5.selected.recipe.json",
+            "sha256": "b85b7fd9b33aa10789c080141e9230d5137cff447967874e12e7d1f8a6cec69c"
+          },
+          "centralCrop": {
+            "artifact": "external-artifact:mindfulness/art-late/S17-r5.central.png",
+            "sha256": "33fbf8a654d78dd1e2cad66c32e74d9ca388aa33367a2bc994ee2da973de31ea"
+          }
+        },
+        "root": {
+          "status": "recorded root art-direction acceptance for exact focused prop replacement SHA; detailed inspection credited to independent reviewer",
+          "receipt": {
+            "artifact": "external-artifact:mindfulness/root-selected-art-review.json",
+            "sha256": "4a98f801c915dbd2bbf98e0f0e8133c8e1d2e767ac35f34d42ebef02daefea90"
+          },
+          "receiptScene": "S17"
+        },
+        "independentArt": {
+          "status": "independent art accepted for this exact same-byte candidate, subsequently selected after actual Japanese physical-surface fit confirmation.",
+          "reviewReceipt": {
+            "artifact": "external-artifact:independent-art-review-prop-corrections.json",
+            "sha256": "49edfc9c336b09ce79d5f20101f804214f59bf54176cf0f6a82319948cb24348"
+          },
+          "receiptScene": "S17",
+          "deliverySHA256": "15f5751f12d2094a7283ed1da625b72d79778260b6c5759c03648f1bb28ed64c",
+          "nativeSHA256": "950f17f4045ae54cfd8ca7e9bdab4af3abc371799708e7fcfcb1b48111f1f78b",
+          "personallyViewed": [
+            "full candidate native frame (identical to selected native)",
+            "exact original-aspect candidate delivery center (identical selected pixels)"
+          ],
+          "selectionConfirmation": {
+            "artifact": "external-artifact:mindfulness/art-late/prop-corrections-promotion.json",
+            "sha256": "cc8cd5bd46b8e067843d49c6bcc600132f9ff1f6155bf434a89e53b471b3b66e"
+          },
+          "actualJapanesePhysicalSurfaceFitEvidence": [
+            {
+              "artifact": "external-artifact:runtime/final-props/report.json",
+              "sha256": "d4ca2890fa6c8c858fd73ac791197f981df79273671cb009246641db9df8d067"
+            }
+          ],
+          "runtimeTypographyAndViewportAcceptance": "Cited evidence concerns only the corrected physical word surfaces; complete reader RWD/cohort validation remains separate."
+        }
+      },
+      "byteExactJPEGReconstruction": "pass",
+      "focusedPropCorrection": {
+        "reason": "Enlarge actual paper/board to fit unchanged Japanese ruby fonts; preserve narrative, cast and original inscriptions.",
+        "supersedesRevision": 4,
+        "supersedesDeliverySHA256": "7991c5be6ee17e7a1622e7ac63ec5ce27307ae7e94499565e0ba8fc032b8cef9",
+        "independentArtVerdictOriginallyConditional": true,
+        "laterExplicitSelection": {
+          "artifact": "external-artifact:mindfulness/art-late/prop-corrections-promotion.json",
+          "sha256": "cc8cd5bd46b8e067843d49c6bcc600132f9ff1f6155bf434a89e53b471b3b66e"
+        }
+      }
+    },
+    {
+      "scene": "S18",
+      "title": "觀心無常",
+      "pageNumbers": [
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80
+      ],
+      "source": {
+        "path": "docs/mindfulness/assets/B8B53DDC-3F80-45AF-A76C-09EBC836A630.jpeg",
+        "sha256": "9f47a5b99264045adaf2a4373ddbf9f4a22ea0ac29ddf572d7c055dcdde59d27",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "bytes": 805646,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "ed354a90f5fff639c7782bac0952117af7f2c372"
+      },
+      "selectedGeneration": {
+        "revision": 3,
+        "nativePNG": {
+          "artifact": "external-artifact:mindfulness/art-late/S18-r3.native.png",
+          "sha256": "2815d908879e48b80a03308a40ec1ef758429b56eb93d34dfd5b18bca2339c94"
+        },
+        "nativeDimensions": [
+          1951,
+          806
+        ],
+        "rawToolOutputBasename": "exec-ce43dc1d-9215-47c8-917c-b96cbecc1105.png",
+        "rawToolOutputByteExactCopy": true,
+        "request": {
+          "artifact": "external-artifact:mindfulness/art-late/S18-r3-request.json",
+          "sha256": "b145b536530ddeab3befa0c095a9b52b05f907df2812a6d1d3782ae1e222b5bb"
+        },
+        "selector": {
+          "scene": "S18",
+          "revision": 3
+        },
+        "referenceImages": [
+          {
+            "artifact": "external-artifact:mindfulness/art-late/S18-r2.native.png",
+            "sha256": "3f2f97ce569c6dd6d9898b84ae3e12b471cd4cc2e57f0dbd3bf5debb82f74e53",
+            "dimensions": [
+              1951,
+              806
+            ]
+          },
+          {
+            "artifact": "external-artifact:mindfulness/art-late/S16-r2.native.png",
+            "sha256": "d3f1e22d24574f43d971095bcd41a6d6e106a485269eb5aa114d5446ea2eaebe",
+            "dimensions": [
+              1951,
+              806
+            ]
+          }
+        ],
+        "tool": "image_gen.imagegen",
+        "transparentBackground": false
+      },
+      "integerCropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "delivery": {
+        "path": "mindfulness/book/images/wide/S18-wide.jpg",
+        "sha256": "870c9da7e8e3f333264e427390efb3a48821c1bf3455e511273801776eb666a5",
+        "bytes": 1490076,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [
+          "怒氣升起",
+          "抓住刺藤，心生煩惱",
+          "喜悅生起",
+          "抓到水果，心生歡喜"
+        ],
+        "htmlReplacementKeys": [
+          "怒氣升起",
+          "抓住刺藤，心生煩惱",
+          "喜悅生起",
+          "抓到水果，心生歡喜"
+        ],
+        "originalHTMLTeachingStrings": [
+          "觀心無常"
+        ],
+        "physicalHTMLLabelKeys": [
+          "怒氣升起",
+          "抓住刺藤，心生煩惱",
+          "喜悅生起",
+          "抓到水果，心生歡喜"
+        ],
+        "baselineBakedTextDescription": "怒氣升起；喜悅生起；兩格副標",
+        "notes": []
+      },
+      "physicalWordsAndGuards": {
+        "artifact": "external-artifact:mindfulness/art-late/layout-final.json",
+        "sha256": "f254b6e0583fd5ced9762caf04f4964058503814187e084c37e92c10e89667b4"
+      },
+      "physicalWordsAndGuardsScene": "S18",
+      "review": {
+        "artOwner": {
+          "status": "selected full and original-aspect center reviewed by art owner",
+          "selectionManifest": {
+            "artifact": "external-artifact:mindfulness/art-late/selected-final.json",
+            "sha256": "f83e04e4d69f44bcf25ed5d7e87bbcb4187c97e95fdfe7ccef550f67cd159b7c"
+          },
+          "recipe": {
+            "artifact": "external-artifact:mindfulness/art-late/S18-r3.recipe.json",
+            "sha256": "d70c2abc0978a09accf5b5372af5d59a61e28c362cc8b9f98d34c78cc810ed15"
+          },
+          "centralCrop": {
+            "artifact": "external-artifact:mindfulness/art-late/S18-r3.central.png",
+            "sha256": "4f14b43b3c2cb392d339a8b5b933335e7474ed1320a58899b0530c4f086d1dd2"
+          }
+        },
+        "root": {
+          "status": "recorded root art-direction/composition review for exact delivered SHA256; see receipt for actual viewing method",
+          "receipt": {
+            "artifact": "external-artifact:mindfulness/root-selected-art-review.json",
+            "sha256": "4a98f801c915dbd2bbf98e0f0e8133c8e1d2e767ac35f34d42ebef02daefea90"
+          },
+          "receiptScene": "S18"
+        },
+        "independentArt": {
+          "status": "independent art accepted for exact delivered SHA256",
+          "reviewReceipt": {
+            "artifact": "external-artifact:independent-art-review-late.json",
+            "sha256": "8ed8e46dc3db836ab55b94732ab56220af944d32e39785d8e90ec009df8b980e"
+          },
+          "receiptScene": "S18",
+          "deliverySHA256": "870c9da7e8e3f333264e427390efb3a48821c1bf3455e511273801776eb666a5",
+          "personallyViewed": [
+            "full selected native frame",
+            "exact original-aspect delivery center"
+          ],
+          "runtimeTypographyAndViewportAcceptance": "separate; art-only receipt does not approve reader overlays"
+        }
+      },
+      "byteExactJPEGReconstruction": "pass"
+    },
+    {
+      "scene": "S19",
+      "title": "法念處：辨認五蓋",
+      "pageNumbers": [
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+      ],
+      "source": {
+        "path": "docs/mindfulness/assets/95D90BB7-2405-4DCC-BAA1-20C484761D9E.png",
+        "sha256": "e7b5143c9b3141749275d054ca4ec6bd553e9cbbfef12e702b67d5fab66b5100",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "bytes": 3206906,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "ed354a90f5fff639c7782bac0952117af7f2c372"
+      },
+      "selectedGeneration": {
+        "revision": 3,
+        "nativePNG": {
+          "artifact": "external-artifact:mindfulness/art-late/S19-r3.native.png",
+          "sha256": "f17f871309bbf8f1612b2974d10809ebe5beabbbd1a4d9b135bc04d9f96a34ad"
+        },
+        "nativeDimensions": [
+          1951,
+          806
+        ],
+        "rawToolOutputBasename": "exec-41e9d506-c223-4274-af49-924594726c6e.png",
+        "rawToolOutputByteExactCopy": true,
+        "request": {
+          "artifact": "external-artifact:mindfulness/art-late/S19-r3-request.json",
+          "sha256": "4533f62ac5573643101fe586cf4120e920a30b56f9368268d74f5df222bcea20"
+        },
+        "selector": {
+          "scene": "S19",
+          "revision": 3
+        },
+        "referenceImages": [
+          {
+            "artifact": "external-artifact:mindfulness/art-late/S19-r2.native.png",
+            "sha256": "809a349fa4e567e6bf2714492381f1a9bef2f46df7049c3322f1487c93f89b90",
+            "dimensions": [
+              1951,
+              806
+            ]
+          },
+          {
+            "artifact": "external-artifact:mindfulness/art-late/S16-r2.native.png",
+            "sha256": "d3f1e22d24574f43d971095bcd41a6d6e106a485269eb5aa114d5446ea2eaebe",
+            "dimensions": [
+              1951,
+              806
+            ]
+          }
+        ],
+        "tool": "image_gen.imagegen",
+        "transparentBackground": false
+      },
+      "integerCropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "delivery": {
+        "path": "mindfulness/book/images/wide/S19-wide.jpg",
+        "sha256": "eaf64769e71e206897cdc942632eef35176a96e6e9abcc3a874f201b2670a3e6",
+        "bytes": 1257451,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [],
+        "htmlReplacementKeys": [],
+        "originalHTMLTeachingStrings": [
+          "貪欲",
+          "瞋恚",
+          "惛沉",
+          "掉悔",
+          "疑"
+        ],
+        "physicalHTMLLabelKeys": [
+          "貪欲",
+          "瞋恚",
+          "惛沉",
+          "掉悔",
+          "疑"
+        ],
+        "baselineBakedTextDescription": "原圖沒有五蓋名稱",
+        "notes": []
+      },
+      "physicalWordsAndGuards": {
+        "artifact": "external-artifact:mindfulness/art-late/layout-final.json",
+        "sha256": "f254b6e0583fd5ced9762caf04f4964058503814187e084c37e92c10e89667b4"
+      },
+      "physicalWordsAndGuardsScene": "S19",
+      "review": {
+        "artOwner": {
+          "status": "selected full and original-aspect center reviewed by art owner",
+          "selectionManifest": {
+            "artifact": "external-artifact:mindfulness/art-late/selected-final.json",
+            "sha256": "f83e04e4d69f44bcf25ed5d7e87bbcb4187c97e95fdfe7ccef550f67cd159b7c"
+          },
+          "recipe": {
+            "artifact": "external-artifact:mindfulness/art-late/S19-r3.recipe.json",
+            "sha256": "1d016406fcf0b503fff3e735d7902bf2ec6fee9b3a39c1f3b95ca0d237b354ce"
+          },
+          "centralCrop": {
+            "artifact": "external-artifact:mindfulness/art-late/S19-r3.central.png",
+            "sha256": "10f90c9d6aaa44b8816d2ab58fd5c433a2814d362735274e4c34504cb26379ff"
+          }
+        },
+        "root": {
+          "status": "recorded root art-direction/composition review for exact delivered SHA256; see receipt for actual viewing method",
+          "receipt": {
+            "artifact": "external-artifact:mindfulness/root-selected-art-review.json",
+            "sha256": "4a98f801c915dbd2bbf98e0f0e8133c8e1d2e767ac35f34d42ebef02daefea90"
+          },
+          "receiptScene": "S19"
+        },
+        "independentArt": {
+          "status": "independent art accepted for exact delivered SHA256",
+          "reviewReceipt": {
+            "artifact": "external-artifact:independent-art-review-late.json",
+            "sha256": "8ed8e46dc3db836ab55b94732ab56220af944d32e39785d8e90ec009df8b980e"
+          },
+          "receiptScene": "S19",
+          "deliverySHA256": "eaf64769e71e206897cdc942632eef35176a96e6e9abcc3a874f201b2670a3e6",
+          "personallyViewed": [
+            "full selected native frame",
+            "exact original-aspect delivery center"
+          ],
+          "runtimeTypographyAndViewportAcceptance": "separate; art-only receipt does not approve reader overlays"
+        }
+      },
+      "byteExactJPEGReconstruction": "pass"
+    },
+    {
+      "scene": "S20",
+      "title": "法念處：七覺支",
+      "pageNumbers": [
+        87,
+        88,
+        89,
+        90,
+        91
+      ],
+      "source": {
+        "path": "docs/mindfulness/assets/9BFFC0D8-7F5B-4FDB-AA41-0022B5F476DB.jpeg",
+        "sha256": "1d8d76852e333176b15dd7e8be2f4e78260b36b6bf7b2f85cdc98007c17033ee",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "bytes": 797700,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "ed354a90f5fff639c7782bac0952117af7f2c372"
+      },
+      "selectedGeneration": {
+        "revision": 2,
+        "nativePNG": {
+          "artifact": "external-artifact:mindfulness/art-late/S20-r2.native.png",
+          "sha256": "5f05fdf1e457834e6a85b9ed585fedfe871b5c400227d1d807ff4c52f50f2f75"
+        },
+        "nativeDimensions": [
+          1951,
+          806
+        ],
+        "rawToolOutputBasename": "exec-64707543-dc0a-4bab-98a0-09f3527a2e4a.png",
+        "rawToolOutputByteExactCopy": true,
+        "request": {
+          "artifact": "external-artifact:mindfulness/art-late/S20-r2-request.json",
+          "sha256": "6a52174169acb724856fad0eef66b4814276452af291d4b88bbb4a3fe0edd9b5"
+        },
+        "selector": {
+          "scene": "S20",
+          "revision": 2
+        },
+        "referenceImages": [
+          {
+            "artifact": "external-artifact:mindfulness/art-late/S20-r1.native.png",
+            "sha256": "e542879fa19447788bc77d40129b498b9d0ad2eb46424914377da313e1321bc5",
+            "dimensions": [
+              1951,
+              806
+            ]
+          },
+          {
+            "artifact": "external-artifact:mindfulness/art-late/S19-r2.native.png",
+            "sha256": "809a349fa4e567e6bf2714492381f1a9bef2f46df7049c3322f1487c93f89b90",
+            "dimensions": [
+              1951,
+              806
+            ]
+          }
+        ],
+        "tool": "image_gen.imagegen",
+        "transparentBackground": false
+      },
+      "integerCropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "delivery": {
+        "path": "mindfulness/book/images/wide/S20-wide.jpg",
+        "sha256": "902c4d14a32753ee81ffefb13d78e0123cd434dcddec4584276defd3483a6526",
+        "bytes": 1365223,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [
+          "1 念",
+          "2 擇法",
+          "3 精進",
+          "4 喜",
+          "5 息",
+          "6 定",
+          "7 捨"
+        ],
+        "htmlReplacementKeys": [
+          "1 念",
+          "2 擇法",
+          "3 精進",
+          "4 喜",
+          "5 息",
+          "6 定",
+          "7 捨"
+        ],
+        "originalHTMLTeachingStrings": [],
+        "physicalHTMLLabelKeys": [
+          "1 念",
+          "2 擇法",
+          "3 精進",
+          "4 喜",
+          "5 息",
+          "6 定",
+          "7 捨"
+        ],
+        "baselineBakedTextDescription": "1念、2擇法、3精進、4喜、5息、6定、7捨",
+        "notes": []
+      },
+      "physicalWordsAndGuards": {
+        "artifact": "external-artifact:mindfulness/art-late/layout-final.json",
+        "sha256": "f254b6e0583fd5ced9762caf04f4964058503814187e084c37e92c10e89667b4"
+      },
+      "physicalWordsAndGuardsScene": "S20",
+      "review": {
+        "artOwner": {
+          "status": "selected full and original-aspect center reviewed by art owner",
+          "selectionManifest": {
+            "artifact": "external-artifact:mindfulness/art-late/selected-final.json",
+            "sha256": "f83e04e4d69f44bcf25ed5d7e87bbcb4187c97e95fdfe7ccef550f67cd159b7c"
+          },
+          "recipe": {
+            "artifact": "external-artifact:mindfulness/art-late/S20-r2.recipe.json",
+            "sha256": "92df43c8a53e935dc84ae25f70ba9ae359ee9b114f327ae86dbb9051cabc638d"
+          },
+          "centralCrop": {
+            "artifact": "external-artifact:mindfulness/art-late/S20-r2.central.png",
+            "sha256": "bdb46973c29d6ffd227ebb63012d77e89b7184dc3516e50abf67b7c0ae40d856"
+          }
+        },
+        "root": {
+          "status": "recorded root art-direction/composition review for exact delivered SHA256; see receipt for actual viewing method",
+          "receipt": {
+            "artifact": "external-artifact:mindfulness/root-selected-art-review.json",
+            "sha256": "4a98f801c915dbd2bbf98e0f0e8133c8e1d2e767ac35f34d42ebef02daefea90"
+          },
+          "receiptScene": "S20"
+        },
+        "independentArt": {
+          "status": "independent art accepted for exact delivered SHA256",
+          "reviewReceipt": {
+            "artifact": "external-artifact:independent-art-review-late.json",
+            "sha256": "8ed8e46dc3db836ab55b94732ab56220af944d32e39785d8e90ec009df8b980e"
+          },
+          "receiptScene": "S20",
+          "deliverySHA256": "902c4d14a32753ee81ffefb13d78e0123cd434dcddec4584276defd3483a6526",
+          "personallyViewed": [
+            "full selected native frame",
+            "exact original-aspect delivery center"
+          ],
+          "runtimeTypographyAndViewportAcceptance": "separate; art-only receipt does not approve reader overlays"
+        }
+      },
+      "byteExactJPEGReconstruction": "pass"
+    },
+    {
+      "scene": "S21",
+      "title": "放下刺藤",
+      "pageNumbers": [
+        92,
+        93,
+        94,
+        95
+      ],
+      "source": {
+        "path": "docs/mindfulness/assets/3DF2D5E4-25B8-47F8-B159-56DD4189763D.jpeg",
+        "sha256": "b43f9ddffbe1e6fc51bed51cbcbea3905f2f8a5f6082e5a17901dfd45634ecfc",
+        "dimensions": [
+          1536,
+          864
+        ],
+        "bytes": 657755,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "ed354a90f5fff639c7782bac0952117af7f2c372"
+      },
+      "selectedGeneration": {
+        "revision": 1,
+        "nativePNG": {
+          "artifact": "external-artifact:mindfulness/art-late/S21-r1.native.png",
+          "sha256": "101398c6b7219856b750e44c3541595f88d8b242da844daa9db3220d3d9a7eac"
+        },
+        "nativeDimensions": [
+          1951,
+          806
+        ],
+        "rawToolOutputBasename": "exec-87a5b315-9a88-4e4d-a973-c8909b3ac9d6.png",
+        "rawToolOutputByteExactCopy": true,
+        "request": {
+          "artifact": "external-artifact:mindfulness/art-late/S21-r1-request.json",
+          "sha256": "66ebafdf67369da0dc06adb7d156ce3f91f53a59fec4b3cf9b0ded484a983f5d"
+        },
+        "selector": {
+          "scene": "S21",
+          "revision": 1
+        },
+        "referenceImages": [
+          {
+            "artifact": "external-artifact:mindfulness/art-late/S18-r3.native.png",
+            "sha256": "2815d908879e48b80a03308a40ec1ef758429b56eb93d34dfd5b18bca2339c94",
+            "dimensions": [
+              1951,
+              806
+            ]
+          },
+          {
+            "path": "docs/mindfulness/assets/3DF2D5E4-25B8-47F8-B159-56DD4189763D.jpeg",
+            "sha256": "b43f9ddffbe1e6fc51bed51cbcbea3905f2f8a5f6082e5a17901dfd45634ecfc",
+            "dimensions": [
+              1536,
+              864
+            ]
+          },
+          {
+            "artifact": "external-artifact:mindfulness/art-late/S16-r2.native.png",
+            "sha256": "d3f1e22d24574f43d971095bcd41a6d6e106a485269eb5aa114d5446ea2eaebe",
+            "dimensions": [
+              1951,
+              806
+            ]
+          }
+        ],
+        "tool": "image_gen.imagegen",
+        "transparentBackground": false
+      },
+      "integerCropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "delivery": {
+        "path": "mindfulness/book/images/wide/S21-wide.jpg",
+        "sha256": "dd1ab85c909d0f861a852512ca42175f9a0e6b0b26d00e7facaf8ca7acab9545",
+        "bytes": 1422896,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [
+          "怒氣升起",
+          "抓住刺藤，心生煩惱",
+          "怒氣消融",
+          "放下刺藤，心歸平靜"
+        ],
+        "htmlReplacementKeys": [
+          "怒氣升起",
+          "抓住刺藤，心生煩惱",
+          "怒氣消融",
+          "放下刺藤，心歸平靜"
+        ],
+        "originalHTMLTeachingStrings": [],
+        "physicalHTMLLabelKeys": [
+          "怒氣升起",
+          "抓住刺藤，心生煩惱",
+          "怒氣消融",
+          "放下刺藤，心歸平靜"
+        ],
+        "baselineBakedTextDescription": "怒氣升起、怒氣消融；兩格副標",
+        "notes": []
+      },
+      "physicalWordsAndGuards": {
+        "artifact": "external-artifact:mindfulness/art-late/layout-final.json",
+        "sha256": "f254b6e0583fd5ced9762caf04f4964058503814187e084c37e92c10e89667b4"
+      },
+      "physicalWordsAndGuardsScene": "S21",
+      "review": {
+        "artOwner": {
+          "status": "selected full and original-aspect center reviewed by art owner",
+          "selectionManifest": {
+            "artifact": "external-artifact:mindfulness/art-late/selected-final.json",
+            "sha256": "f83e04e4d69f44bcf25ed5d7e87bbcb4187c97e95fdfe7ccef550f67cd159b7c"
+          },
+          "recipe": {
+            "artifact": "external-artifact:mindfulness/art-late/S21-r1.recipe.json",
+            "sha256": "11fd22e297d70cfe275958bb63c240d95c8866077c1106ce5425c33ae5f2de84"
+          },
+          "centralCrop": {
+            "artifact": "external-artifact:mindfulness/art-late/S21-r1.central.png",
+            "sha256": "c3527f3578369adb5f00837cf452641d5f1f6244edf6cc2e50194315bdacf510"
+          }
+        },
+        "root": {
+          "status": "recorded root art-direction/composition review for exact delivered SHA256; see receipt for actual viewing method",
+          "receipt": {
+            "artifact": "external-artifact:mindfulness/root-selected-art-review.json",
+            "sha256": "4a98f801c915dbd2bbf98e0f0e8133c8e1d2e767ac35f34d42ebef02daefea90"
+          },
+          "receiptScene": "S21"
+        },
+        "independentArt": {
+          "status": "independent art accepted for exact delivered SHA256",
+          "reviewReceipt": {
+            "artifact": "external-artifact:independent-art-review-late.json",
+            "sha256": "8ed8e46dc3db836ab55b94732ab56220af944d32e39785d8e90ec009df8b980e"
+          },
+          "receiptScene": "S21",
+          "deliverySHA256": "dd1ab85c909d0f861a852512ca42175f9a0e6b0b26d00e7facaf8ca7acab9545",
+          "personallyViewed": [
+            "full selected native frame",
+            "exact original-aspect delivery center"
+          ],
+          "runtimeTypographyAndViewportAcceptance": "separate; art-only receipt does not approve reader overlays"
+        }
+      },
+      "byteExactJPEGReconstruction": "pass"
+    },
+    {
+      "scene": "S22",
+      "title": "觀法無我",
+      "pageNumbers": [
+        96,
+        97,
+        98,
+        99,
+        100
+      ],
+      "source": {
+        "path": "docs/mindfulness/assets/45459DE4-E662-49FB-81B6-B914997A03C9.png",
+        "sha256": "8c23bca22feb41a44a6b45e1ec6ac26b4986559e5f04a520ad15e96a4e3821fe",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "bytes": 2961677,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "ed354a90f5fff639c7782bac0952117af7f2c372"
+      },
+      "selectedGeneration": {
+        "revision": 1,
+        "nativePNG": {
+          "artifact": "external-artifact:mindfulness/art-late/S22-r1.native.png",
+          "sha256": "18e8851a71456b55db15de01cee6669cde8a408cc44df750ee909247bcdce77e"
+        },
+        "nativeDimensions": [
+          1951,
+          806
+        ],
+        "rawToolOutputBasename": "exec-2a6689f3-73a0-422e-9e8a-91d2d0959fdd.png",
+        "rawToolOutputByteExactCopy": true,
+        "request": {
+          "artifact": "external-artifact:mindfulness/art-late/S22-request.json",
+          "sha256": "96513779159a576ee77f1a7284093cd4e894dff2d623377aec3d1c4b6d1abfa9"
+        },
+        "selector": {
+          "scene": "S22"
+        },
+        "referenceImages": [
+          {
+            "path": "docs/mindfulness/assets/45459DE4-E662-49FB-81B6-B914997A03C9.png",
+            "sha256": "8c23bca22feb41a44a6b45e1ec6ac26b4986559e5f04a520ad15e96a4e3821fe",
+            "dimensions": [
+              1672,
+              941
+            ]
+          },
+          {
+            "artifact": "external-artifact:mindfulness/art-early/S02-r1.native.png",
+            "sha256": "ccd5825a8e1fb32e733f4a6b3db05847a0a1b23117bf115fcbebcb3334a445e4",
+            "dimensions": [
+              1951,
+              806
+            ]
+          }
+        ],
+        "tool": "image_gen.imagegen",
+        "transparentBackground": false
+      },
+      "integerCropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "delivery": {
+        "path": "mindfulness/book/images/wide/S22-wide.jpg",
+        "sha256": "bdc229c71e9f1f5a09a1101f0d13910fa97192bef7c0f3d6eb2ffacf1f63db50",
+        "bytes": 679623,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [],
+        "htmlReplacementKeys": [],
+        "originalHTMLTeachingStrings": [
+          "觀法無我"
+        ],
+        "physicalHTMLLabelKeys": [
+          "觀法無我"
+        ],
+        "baselineBakedTextDescription": "無主要教學文字",
+        "notes": []
+      },
+      "physicalWordsAndGuards": {
+        "artifact": "external-artifact:mindfulness/art-late/layout-final.json",
+        "sha256": "f254b6e0583fd5ced9762caf04f4964058503814187e084c37e92c10e89667b4"
+      },
+      "physicalWordsAndGuardsScene": "S22",
+      "review": {
+        "artOwner": {
+          "status": "selected full and original-aspect center reviewed by art owner",
+          "selectionManifest": {
+            "artifact": "external-artifact:mindfulness/art-late/selected-final.json",
+            "sha256": "f83e04e4d69f44bcf25ed5d7e87bbcb4187c97e95fdfe7ccef550f67cd159b7c"
+          },
+          "recipe": {
+            "artifact": "external-artifact:mindfulness/art-late/S22-r1.recipe.json",
+            "sha256": "ad24666cf4bf4dca703262c23ccaa112989347a21e99500123ae00afaae7b702"
+          },
+          "centralCrop": {
+            "artifact": "external-artifact:mindfulness/art-late/S22-r1.central.png",
+            "sha256": "6ffc407db8c94c853ad03bc66d906be04fc5ebfc79ab20728f0f4810abce07a8"
+          }
+        },
+        "root": {
+          "status": "recorded root art-direction/composition review for exact delivered SHA256; see receipt for actual viewing method",
+          "receipt": {
+            "artifact": "external-artifact:mindfulness/root-selected-art-review.json",
+            "sha256": "4a98f801c915dbd2bbf98e0f0e8133c8e1d2e767ac35f34d42ebef02daefea90"
+          },
+          "receiptScene": "S22"
+        },
+        "independentArt": {
+          "status": "independent art accepted for exact delivered SHA256",
+          "reviewReceipt": {
+            "artifact": "external-artifact:independent-art-review-late.json",
+            "sha256": "8ed8e46dc3db836ab55b94732ab56220af944d32e39785d8e90ec009df8b980e"
+          },
+          "receiptScene": "S22",
+          "deliverySHA256": "bdc229c71e9f1f5a09a1101f0d13910fa97192bef7c0f3d6eb2ffacf1f63db50",
+          "personallyViewed": [
+            "full selected native frame",
+            "exact original-aspect delivery center"
+          ],
+          "runtimeTypographyAndViewportAcceptance": "separate; art-only receipt does not approve reader overlays"
+        }
+      },
+      "byteExactJPEGReconstruction": "pass"
+    },
+    {
+      "scene": "S23",
+      "title": "牧牛守田",
+      "pageNumbers": [
+        101,
+        102,
+        103
+      ],
+      "source": {
+        "path": "docs/mindfulness/assets/CED3CE88-8343-4D7A-870F-4B2FAD34E1CA.png",
+        "sha256": "10835288794f9adf630a5f8985a22c0f59b15d6ad8a1023da25209b447fec780",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "bytes": 3555818,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "ed354a90f5fff639c7782bac0952117af7f2c372"
+      },
+      "selectedGeneration": {
+        "revision": 3,
+        "nativePNG": {
+          "artifact": "external-artifact:mindfulness/art-late/S23-r3.native.png",
+          "sha256": "eff74c899ed7d37f14497a0001e27232fceefc67f69cbb0cb00a9955cd595470"
+        },
+        "nativeDimensions": [
+          1927,
+          816
+        ],
+        "rawToolOutputBasename": "exec-a9612e62-81b4-4e38-a442-ad7eda539a2b.png",
+        "rawToolOutputByteExactCopy": true,
+        "request": {
+          "artifact": "external-artifact:mindfulness/art-late/S23-r3-request.json",
+          "sha256": "3f0fad80322fb1bb4c9490a138940ac0814e5b3ef44607ff4201691f1acb1e22"
+        },
+        "selector": {
+          "scene": "S23",
+          "revision": 3
+        },
+        "referenceImages": [
+          {
+            "artifact": "external-artifact:mindfulness/art-late/S23-r2.native.png",
+            "sha256": "0c6e1efa98f3907aa69b9164dd205e2a6c3da33c45081f8c2436a3e0b261d8df",
+            "dimensions": [
+              1928,
+              816
+            ]
+          },
+          {
+            "artifact": "external-artifact:mindfulness/art-late/S16-r2.native.png",
+            "sha256": "d3f1e22d24574f43d971095bcd41a6d6e106a485269eb5aa114d5446ea2eaebe",
+            "dimensions": [
+              1951,
+              806
+            ]
+          }
+        ],
+        "tool": "image_gen.imagegen",
+        "transparentBackground": false
+      },
+      "integerCropXYXY": [
+        0,
+        9,
+        1927,
+        806
+      ],
+      "delivery": {
+        "path": "mindfulness/book/images/wide/S23-wide.jpg",
+        "sha256": "ad7ae018fc65e3ad24dd78243923f7eca6313e9df030c534f9be0354e6ca729d",
+        "bytes": 1252503,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [],
+        "htmlReplacementKeys": [],
+        "originalHTMLTeachingStrings": [],
+        "physicalHTMLLabelKeys": [],
+        "baselineBakedTextDescription": "無主要教學文字",
+        "notes": []
+      },
+      "physicalWordsAndGuards": {
+        "artifact": "external-artifact:mindfulness/art-late/layout-final.json",
+        "sha256": "f254b6e0583fd5ced9762caf04f4964058503814187e084c37e92c10e89667b4"
+      },
+      "physicalWordsAndGuardsScene": "S23",
+      "review": {
+        "artOwner": {
+          "status": "selected full and original-aspect center reviewed by art owner",
+          "selectionManifest": {
+            "artifact": "external-artifact:mindfulness/art-late/selected-final.json",
+            "sha256": "f83e04e4d69f44bcf25ed5d7e87bbcb4187c97e95fdfe7ccef550f67cd159b7c"
+          },
+          "recipe": {
+            "artifact": "external-artifact:mindfulness/art-late/S23-r3.recipe.json",
+            "sha256": "cf2afebcfb0f9dfd2c56be764df3632ef2c3db52f6e77bbe2c9751acc24d7c47"
+          },
+          "centralCrop": {
+            "artifact": "external-artifact:mindfulness/art-late/S23-r3.central.png",
+            "sha256": "27cddfcbc3313bd6be00679a17bcb181772dadb30939dc97b283f2159be83594"
+          }
+        },
+        "root": {
+          "status": "recorded root art-direction/composition review for exact delivered SHA256; see receipt for actual viewing method",
+          "receipt": {
+            "artifact": "external-artifact:mindfulness/root-selected-art-review.json",
+            "sha256": "4a98f801c915dbd2bbf98e0f0e8133c8e1d2e767ac35f34d42ebef02daefea90"
+          },
+          "receiptScene": "S23"
+        },
+        "independentArt": {
+          "status": "independent art accepted for exact delivered SHA256",
+          "reviewReceipt": {
+            "artifact": "external-artifact:independent-art-review-late.json",
+            "sha256": "8ed8e46dc3db836ab55b94732ab56220af944d32e39785d8e90ec009df8b980e"
+          },
+          "receiptScene": "S23",
+          "deliverySHA256": "ad7ae018fc65e3ad24dd78243923f7eca6313e9df030c534f9be0354e6ca729d",
+          "personallyViewed": [
+            "full selected native frame",
+            "exact original-aspect delivery center"
+          ],
+          "runtimeTypographyAndViewportAcceptance": "separate; art-only receipt does not approve reader overlays"
+        }
+      },
+      "byteExactJPEGReconstruction": "pass"
+    },
+    {
+      "scene": "S24",
+      "title": "收成後安住",
+      "pageNumbers": [
+        104,
+        105,
+        106,
+        107,
+        108,
+        109
+      ],
+      "source": {
+        "path": "docs/mindfulness/assets/D36D3E3A-5B66-4701-B27C-42DF12C06155.png",
+        "sha256": "aa08a617d8a9fd74b648a8e2c1641d81b4c9d5a43e9d6b2f77c2ef4524967c24",
+        "dimensions": [
+          1672,
+          940
+        ],
+        "bytes": 3346002,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "ed354a90f5fff639c7782bac0952117af7f2c372"
+      },
+      "selectedGeneration": {
+        "revision": 5,
+        "nativePNG": {
+          "artifact": "external-artifact:mindfulness/art-late/S24-r5.native.png",
+          "sha256": "05549bf792cdf65510df5e10935187767f7f17078bb274f5ba1ab8a549fb74a5"
+        },
+        "nativeDimensions": [
+          1951,
+          806
+        ],
+        "rawToolOutputBasename": "exec-6dc8a9cd-26b4-4657-b2b4-7061406d25e3.png",
+        "rawToolOutputByteExactCopy": true,
+        "request": {
+          "artifact": "external-artifact:mindfulness/art-late/S24-r5-request.json",
+          "sha256": "8e7be3741bf463b6ecb3612441728859bb6b77d90a0e70dc62c5def72c652aab"
+        },
+        "selector": {
+          "scene": "S24",
+          "revision": 5
+        },
+        "referenceImages": [
+          {
+            "artifact": "external-artifact:mindfulness/art-late/S24-r4.native.png",
+            "sha256": "6b21cb67d49c052a7a7048f5f7c9ed0b920697d9e74fab2b2a1db5d97e587695",
+            "dimensions": [
+              1951,
+              806
+            ]
+          },
+          {
+            "artifact": "external-artifact:mindfulness/art-late/S16-r2.native.png",
+            "sha256": "d3f1e22d24574f43d971095bcd41a6d6e106a485269eb5aa114d5446ea2eaebe",
+            "dimensions": [
+              1951,
+              806
+            ]
+          }
+        ],
+        "tool": "image_gen.imagegen",
+        "transparentBackground": false
+      },
+      "integerCropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "delivery": {
+        "path": "mindfulness/book/images/wide/S24-wide.jpg",
+        "sha256": "11c8325e385c9ffc94d4de1db927b8fb12a580641341f6eea5203a0d585128a0",
+        "bytes": 1195608,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [],
+        "htmlReplacementKeys": [],
+        "originalHTMLTeachingStrings": [],
+        "physicalHTMLLabelKeys": [],
+        "baselineBakedTextDescription": "無主要教學文字",
+        "notes": []
+      },
+      "physicalWordsAndGuards": {
+        "artifact": "external-artifact:mindfulness/art-late/layout-final.json",
+        "sha256": "f254b6e0583fd5ced9762caf04f4964058503814187e084c37e92c10e89667b4"
+      },
+      "physicalWordsAndGuardsScene": "S24",
+      "review": {
+        "artOwner": {
+          "status": "selected full and original-aspect center reviewed by art owner",
+          "selectionManifest": {
+            "artifact": "external-artifact:mindfulness/art-late/selected-final.json",
+            "sha256": "f83e04e4d69f44bcf25ed5d7e87bbcb4187c97e95fdfe7ccef550f67cd159b7c"
+          },
+          "recipe": {
+            "artifact": "external-artifact:mindfulness/art-late/S24-r5.recipe.json",
+            "sha256": "a031186d2f76d730c3a80d61654681a6a5cab4aa4a9b5a1094ba7662871caa6b"
+          },
+          "centralCrop": {
+            "artifact": "external-artifact:mindfulness/art-late/S24-r5.central.png",
+            "sha256": "216516831176b1af690cad4568027212fcc700aed02d868dc5e496a78145139b"
+          }
+        },
+        "root": {
+          "status": "recorded root art-direction/composition review for exact delivered SHA256; see receipt for actual viewing method",
+          "receipt": {
+            "artifact": "external-artifact:mindfulness/root-selected-art-review.json",
+            "sha256": "4a98f801c915dbd2bbf98e0f0e8133c8e1d2e767ac35f34d42ebef02daefea90"
+          },
+          "receiptScene": "S24"
+        },
+        "independentArt": {
+          "status": "independent art accepted for exact delivered SHA256",
+          "reviewReceipt": {
+            "artifact": "external-artifact:independent-art-review-late.json",
+            "sha256": "8ed8e46dc3db836ab55b94732ab56220af944d32e39785d8e90ec009df8b980e"
+          },
+          "receiptScene": "S24",
+          "deliverySHA256": "11c8325e385c9ffc94d4de1db927b8fb12a580641341f6eea5203a0d585128a0",
+          "personallyViewed": [
+            "full selected native frame",
+            "exact original-aspect delivery center"
+          ],
+          "runtimeTypographyAndViewportAcceptance": "separate; art-only receipt does not approve reader overlays"
+        }
+      },
+      "byteExactJPEGReconstruction": "pass"
+    }
+  ],
+  "historicalEvidence": [
+    {
+      "status": "historical only; not final-selection acceptance",
+      "scene": "S02",
+      "revision": 1,
+      "nativePNG": {
+        "artifact": "external-artifact:mindfulness/art-early/S02-r1.native.png",
+        "sha256": "ccd5825a8e1fb32e733f4a6b3db05847a0a1b23117bf115fcbebcb3334a445e4"
+      },
+      "prompt": {
+        "artifact": "external-artifact:mindfulness/art-early/S02-r1.prompt.txt",
+        "sha256": "31bcd7fec385c4bf69c57b887c829e22504e6b469c5ae0d72bcdc635b52dfdf8"
+      }
+    },
+    {
+      "status": "historical only; not final-selection acceptance",
+      "scene": "S01",
+      "revision": 1,
+      "nativePNG": {
+        "artifact": "external-artifact:mindfulness/art-early/S01-r1.native.png",
+        "sha256": "61f4c187540c721b4308960824a18686dfad19acff77e4777fbc7290bb053f2b"
+      },
+      "prompt": {
+        "artifact": "external-artifact:mindfulness/art-early/S01-r1.prompt.txt",
+        "sha256": "8ced266d8d97d55d2ea69f2c80efde032e535b24826c55c2adfb1285e54565e9"
+      }
+    },
+    {
+      "status": "historical only; not final-selection acceptance",
+      "scene": "S03",
+      "revision": 1,
+      "nativePNG": {
+        "artifact": "external-artifact:mindfulness/art-early/S03-r1.native.png",
+        "sha256": "c1903f58316f189bcdbaf4f81a7ede9804ef979f02d2a08631484cac18e48d86"
+      },
+      "prompt": {
+        "artifact": "external-artifact:mindfulness/art-early/S03-r1.prompt.txt",
+        "sha256": "0c5618e61429449d81af72acf781544649b7a4279ad33bc503ba37cffdc03842"
+      }
+    },
+    {
+      "status": "historical only; not final-selection acceptance",
+      "scene": "S03",
+      "revision": 2,
+      "nativePNG": {
+        "artifact": "external-artifact:mindfulness/art-early/S03-r2.native.png",
+        "sha256": "996f0c11f24aa6492d7977973408d4652bdfc88c3e1e762aec1b0c0c6a971d6d"
+      },
+      "prompt": {
+        "artifact": "external-artifact:mindfulness/art-early/S03-r2.prompt.txt",
+        "sha256": "7bbe5fb4874454e20f2ab9497083225de2eb6a9de6ab9340cae1a8b6ed6268d7"
+      }
+    },
+    {
+      "status": "historical only; not final-selection acceptance",
+      "scene": "S06",
+      "revision": 1,
+      "nativePNG": {
+        "artifact": "external-artifact:mindfulness/art-early/S06-r1.native.png",
+        "sha256": "c9cd05a4a056caa15b0ecf592effd22aa743e00667e74fbae0fd4a81feb6e7f3"
+      },
+      "prompt": {
+        "artifact": "external-artifact:mindfulness/art-early/S06-r1.prompt.txt",
+        "sha256": "40c02ec1100333138af1576ef818ad383d270b53f20a806ec287ccb11b004d23"
+      }
+    },
+    {
+      "status": "historical only; not final-selection acceptance",
+      "scene": "S07",
+      "revision": 1,
+      "nativePNG": {
+        "artifact": "external-artifact:mindfulness/art-early/S07-r1.native.png",
+        "sha256": "0668f692604e5646171404c831783b5a4c07f29280f6165c748750a8289f1873"
+      },
+      "prompt": {
+        "artifact": "external-artifact:mindfulness/art-early/S07-r1.prompt.txt",
+        "sha256": "b5aff02de31da595415f9d9f31ace7bc483e6e991ce5368018d68ef17856da30"
+      }
+    },
+    {
+      "status": "historical only; not final-selection acceptance",
+      "scene": "S08",
+      "revision": 1,
+      "nativePNG": {
+        "artifact": "external-artifact:mindfulness/art-early/S08-r1.native.png",
+        "sha256": "694051f2df803ba9699eed22aa306b9b356adf3f1ab43ca2ae9eaec70e342680"
+      },
+      "prompt": {
+        "artifact": "external-artifact:mindfulness/art-early/S08-r1.prompt.txt",
+        "sha256": "d1c89c9086c02ae057b7918dabbb08f4b0f716e1e78b8853d93d604afa8e55ff"
+      }
+    },
+    {
+      "status": "historical only; not final-selection acceptance",
+      "scene": "S11",
+      "revision": 1,
+      "nativePNG": {
+        "artifact": "external-artifact:mindfulness/art-early/S11-r1.native.png",
+        "sha256": "114c0c87128196f8f1e0e4ea3602211b5561b9e31710f502c1f0d69eac2a0229"
+      },
+      "prompt": {
+        "artifact": "external-artifact:mindfulness/art-early/S11-r1.prompt.txt",
+        "sha256": "1f2b23f695057a60df81db848cdaaa8744e3e981313478b763ec4df8b5aa739e"
+      }
+    },
+    {
+      "status": "historical only; not final-selection acceptance",
+      "scene": "S12",
+      "revision": 1,
+      "nativePNG": {
+        "artifact": "external-artifact:mindfulness/art-early/S12-r1.native.png",
+        "sha256": "0eb22f269a80b64d0dc8dfd58c441837c884910040eb6add90c3eedfdff6e1a0"
+      },
+      "prompt": {
+        "artifact": "external-artifact:mindfulness/art-early/S12-r1.prompt.txt",
+        "sha256": "9d619626a739c81580faf02d755d0d67ad830ca640f88b4a47a985dacc79041a"
+      }
+    },
+    {
+      "status": "historical only; not final-selection acceptance",
+      "scene": "S10",
+      "revision": 1,
+      "nativePNG": {
+        "artifact": "external-artifact:mindfulness/art-early/S10-r1.native.png",
+        "sha256": "832e50bfe9586df7c7fd45e7c6e91a6c6f3a5bd926b90132566f2fb6ba0212cb"
+      },
+      "prompt": {
+        "artifact": "external-artifact:mindfulness/art-early/S10-r1.prompt.txt",
+        "sha256": "5a3b37e718787501865f05549e22eeb2bf0972fd30f6d5929407e63850bfa765"
+      }
+    },
+    {
+      "status": "historical only; not final-selection acceptance",
+      "scene": "S12",
+      "revision": 2,
+      "nativePNG": {
+        "artifact": "external-artifact:mindfulness/art-early/S12-r2.native.png",
+        "sha256": "af1104377b3123402c885cf9eb59cc2b5dcbb996e8db84db7cf60393145b65e6"
+      },
+      "prompt": {
+        "artifact": "external-artifact:mindfulness/art-early/S12-r2.prompt.txt",
+        "sha256": "f1bc8a9aaae42d8867f78ef1f7997ef4aa5cbbe02673d25709636205a440c5cb"
+      }
+    },
+    {
+      "status": "historical only; not final-selection acceptance",
+      "scene": "S13",
+      "revision": 1,
+      "nativePNG": {
+        "artifact": "external-artifact:mindfulness/art-late/S13-r1.native.png",
+        "sha256": "37e81f1eab2ec5f448f728668590bdf241eb3c07ab321676bdacb0d4c15c4ab4"
+      },
+      "request": {
+        "artifact": "external-artifact:mindfulness/art-late/S13-request.json",
+        "sha256": "2273eb0802f51dea88570d510af6bae0fef56be119d115af4bbc06525c3b2ca1"
+      }
+    },
+    {
+      "status": "historical only; not final-selection acceptance",
+      "scene": "S13",
+      "revision": 2,
+      "nativePNG": {
+        "artifact": "external-artifact:mindfulness/art-late/S13-r2.native.png",
+        "sha256": "6f01f9bfec16d239b184bdb62bf1e08f124d01517fdd233a36d669fbfca2bd44"
+      },
+      "request": {
+        "artifact": "external-artifact:mindfulness/art-late/S13-r2-request.json",
+        "sha256": "2f24d9812693c8e808d529d5d4689080a56739905b4b0b4415c7a8b282731d05"
+      }
+    },
+    {
+      "status": "historical only; not final-selection acceptance",
+      "scene": "S15",
+      "revision": 1,
+      "nativePNG": {
+        "artifact": "external-artifact:mindfulness/art-late/S15-r1.native.png",
+        "sha256": "62f394a21d14501fc640f01d761204c644ed0e57f2cba68342984dfd08e4e14e"
+      },
+      "request": {
+        "artifact": "external-artifact:mindfulness/art-late/S15-r1-request.json",
+        "sha256": "4cd024ea1fa0adda060672b6749c9bd42fb185f21eb9eaef0c1c1ee82fb84b90"
+      }
+    },
+    {
+      "status": "historical only; not final-selection acceptance",
+      "scene": "S15",
+      "revision": 2,
+      "nativePNG": {
+        "artifact": "external-artifact:mindfulness/art-late/S15-r2.native.png",
+        "sha256": "da9d4412ce8548b1280f7aa7754f0e6aad964a6a1d06bc11e5cb2f2c406bde32"
+      },
+      "request": {
+        "artifact": "external-artifact:mindfulness/art-late/S15-r2-request.json",
+        "sha256": "030aa883f8d81cacada21dbb10a461afbb736ea83c2ef027f9ae7c710988784a"
+      }
+    },
+    {
+      "status": "historical only; not final-selection acceptance",
+      "scene": "S15",
+      "revision": 3,
+      "nativePNG": {
+        "artifact": "external-artifact:mindfulness/art-late/S15-r3.native.png",
+        "sha256": "4d6c13e27d6f7a6c297e82bd007126d39114efc8940a58c0e089163eb4d0191c"
+      },
+      "request": {
+        "artifact": "external-artifact:mindfulness/art-late/S15-r3-request.json",
+        "sha256": "13743cb23fcd0b28056c550d2b0981996de1e5379ffe338dcb15efde00e819ff"
+      }
+    },
+    {
+      "status": "historical only; not final-selection acceptance",
+      "scene": "S15",
+      "revision": 4,
+      "nativePNG": {
+        "artifact": "external-artifact:mindfulness/art-late/S15-r4.native.png",
+        "sha256": "c0178c1cb5c8f424d40f42bac9f8a79eb9f01f2dafffa11564a77e0293992c52"
+      },
+      "request": {
+        "artifact": "external-artifact:mindfulness/art-late/S15-r4-request.json",
+        "sha256": "78c4132fb2f0bfd60016fa364a7c10b2746c832ef9d563ed6fff795abc221eef"
+      }
+    },
+    {
+      "status": "historical only; not final-selection acceptance",
+      "scene": "S16",
+      "revision": 1,
+      "nativePNG": {
+        "artifact": "external-artifact:mindfulness/art-late/S16-r1.native.png",
+        "sha256": "4eb383d9a4d985230c1c8ebfb903e1cf20946ea6b8703232c2cb5996b08ddfe1"
+      },
+      "request": {
+        "artifact": "external-artifact:mindfulness/art-late/S16-request.json",
+        "sha256": "c78790fa1dff7f03093a155aac15a85be6fbd9d34b9c3e2c7ec946e147d6f98c"
+      }
+    },
+    {
+      "status": "historical only; not final-selection acceptance",
+      "scene": "S17",
+      "revision": 1,
+      "nativePNG": {
+        "artifact": "external-artifact:mindfulness/art-late/S17-r1.native.png",
+        "sha256": "5a9273800b5ee9a3d3030716777f6de019c1ea43c8c532cc67c5181c6c36ffa3"
+      },
+      "request": {
+        "artifact": "external-artifact:mindfulness/art-late/S17-request.json",
+        "sha256": "289d3bc8f8ba952ac723df4562b6717b6ea14c97ad7210c5483a8fb160d3aa87"
+      }
+    },
+    {
+      "status": "historical only; not final-selection acceptance",
+      "scene": "S17",
+      "revision": 2,
+      "nativePNG": {
+        "artifact": "external-artifact:mindfulness/art-late/S17-r2.native.png",
+        "sha256": "1dad230219e18d9243fab9fc26545c2ea623e3efea8b5bafbc30b369b7923a1e"
+      },
+      "request": {
+        "artifact": "external-artifact:mindfulness/art-late/S17-r2-request.json",
+        "sha256": "55c2073a16410f2b198c6ff4c26ffb3f484b9a8067e30428c796b0249d0c0059"
+      }
+    },
+    {
+      "status": "historical only; not final-selection acceptance",
+      "scene": "S17",
+      "revision": 3,
+      "nativePNG": {
+        "artifact": "external-artifact:mindfulness/art-late/S17-r3.native.png",
+        "sha256": "af7f494be07dbe9f83817dfacfe0819bd5ae03cd9a1ab73c8acc83370aae6144"
+      },
+      "request": {
+        "artifact": "external-artifact:mindfulness/art-late/S17-r3-request.json",
+        "sha256": "8c90a201eee21325566716213f86f98443fddea2738c55e9ff42ef4146707b2e"
+      }
+    },
+    {
+      "status": "historical only; not final-selection acceptance",
+      "scene": "S18",
+      "revision": 1,
+      "nativePNG": {
+        "artifact": "external-artifact:mindfulness/art-late/S18-r1.native.png",
+        "sha256": "f7ec86790eb97c311df2282848317897580ba3fe5473aa8c4f62893309b15837"
+      },
+      "request": {
+        "artifact": "external-artifact:mindfulness/art-late/S18-r1-request.json",
+        "sha256": "a5c840c663fe1b8a315b8c9b94cff4e3748138e620e8026baba5a5cce56d3187"
+      }
+    },
+    {
+      "status": "historical only; not final-selection acceptance",
+      "scene": "S18",
+      "revision": 2,
+      "nativePNG": {
+        "artifact": "external-artifact:mindfulness/art-late/S18-r2.native.png",
+        "sha256": "3f2f97ce569c6dd6d9898b84ae3e12b471cd4cc2e57f0dbd3bf5debb82f74e53"
+      },
+      "request": {
+        "artifact": "external-artifact:mindfulness/art-late/S18-r2-request.json",
+        "sha256": "da4de785644bbb324d6b56c70b0a4ca001dae437c644676425efd27a260d8fa5"
+      }
+    },
+    {
+      "status": "historical only; not final-selection acceptance",
+      "scene": "S19",
+      "revision": 1,
+      "nativePNG": {
+        "artifact": "external-artifact:mindfulness/art-late/S19-r1.native.png",
+        "sha256": "b69d64014c95c3263220b1cdbf21e27c1222ae83d9ad531c62252a5d14743120"
+      },
+      "request": {
+        "artifact": "external-artifact:mindfulness/art-late/S19-r1-request.json",
+        "sha256": "72ba22b236557a91411501a2e66aaef03d496796f0555221050f7f53562cd076"
+      }
+    },
+    {
+      "status": "historical only; not final-selection acceptance",
+      "scene": "S19",
+      "revision": 2,
+      "nativePNG": {
+        "artifact": "external-artifact:mindfulness/art-late/S19-r2.native.png",
+        "sha256": "809a349fa4e567e6bf2714492381f1a9bef2f46df7049c3322f1487c93f89b90"
+      },
+      "request": {
+        "artifact": "external-artifact:mindfulness/art-late/S19-r2-request.json",
+        "sha256": "89267fb611f6373c8572bf4c02607d5114f7da25c403c7952478ecd9885246d0"
+      }
+    },
+    {
+      "status": "historical only; not final-selection acceptance",
+      "scene": "S20",
+      "revision": 1,
+      "nativePNG": {
+        "artifact": "external-artifact:mindfulness/art-late/S20-r1.native.png",
+        "sha256": "e542879fa19447788bc77d40129b498b9d0ad2eb46424914377da313e1321bc5"
+      },
+      "request": {
+        "artifact": "external-artifact:mindfulness/art-late/S20-r1-request.json",
+        "sha256": "5d86992cc3290a126c66d9518cf660080cf9fd66f1dc2147422b027b686f56c1"
+      }
+    },
+    {
+      "status": "historical only; not final-selection acceptance",
+      "scene": "S23",
+      "revision": 1,
+      "nativePNG": {
+        "artifact": "external-artifact:mindfulness/art-late/S23-r1.native.png",
+        "sha256": "f8c5939fc4329a63639b312c8b1e5c2ef62bbca816c9f2defc9937f0f980ad02"
+      },
+      "request": {
+        "artifact": "external-artifact:mindfulness/art-late/S23-request.json",
+        "sha256": "10e9a21dce0e4543e14dc938b0308eb1d2b77b6669aa241c474931bf32c52208"
+      }
+    },
+    {
+      "status": "historical only; not final-selection acceptance",
+      "scene": "S23",
+      "revision": 2,
+      "nativePNG": {
+        "artifact": "external-artifact:mindfulness/art-late/S23-r2.native.png",
+        "sha256": "0c6e1efa98f3907aa69b9164dd205e2a6c3da33c45081f8c2436a3e0b261d8df"
+      },
+      "request": {
+        "artifact": "external-artifact:mindfulness/art-late/S23-r2-request.json",
+        "sha256": "cb8e311028e59fbf57f56e58ec0d661499389df602b9bb422ce4ccf56a89959b"
+      }
+    },
+    {
+      "status": "historical only; not final-selection acceptance",
+      "scene": "S24",
+      "revision": 1,
+      "nativePNG": {
+        "artifact": "external-artifact:mindfulness/art-late/S24-r1.native.png",
+        "sha256": "5febd884669578667314b6b571c26b8336aa51f344dbf9d270c56d832c568f18"
+      },
+      "request": {
+        "artifact": "external-artifact:mindfulness/art-late/S24-request.json",
+        "sha256": "953dcc6f7e7c96dca22f309ef1d34b875699a6205fb673f741fe1e6740e7f882"
+      }
+    },
+    {
+      "status": "historical only; not final-selection acceptance",
+      "scene": "S24",
+      "revision": 2,
+      "nativePNG": {
+        "artifact": "external-artifact:mindfulness/art-late/S24-r2.native.png",
+        "sha256": "b4f2e9bb6345f0cc3a7a9d40dabdc7fe5a9315de8c9d1722462b3e6845bf6ca2"
+      },
+      "request": {
+        "artifact": "external-artifact:mindfulness/art-late/S24-r2-request.json",
+        "sha256": "c565b62668e7d4872e9ccb7a163a1048eea7f1298345b2b0b790f53401542f28"
+      }
+    },
+    {
+      "status": "historical only; not final-selection acceptance",
+      "scene": "S24",
+      "revision": 3,
+      "nativePNG": {
+        "artifact": "external-artifact:mindfulness/art-late/S24-r3.native.png",
+        "sha256": "49b0636020bb08214eabcfc66aecfa46d108ba2b97dea2c94c8ee82e4cf15359"
+      },
+      "request": {
+        "artifact": "external-artifact:mindfulness/art-late/S24-r3-request.json",
+        "sha256": "0b4860efc282f9fde4c0f714a2fd6a778b984a9675e1e0de65ee2790e3cc88c2"
+      }
+    },
+    {
+      "status": "historical only; not final-selection acceptance",
+      "scene": "S24",
+      "revision": 4,
+      "nativePNG": {
+        "artifact": "external-artifact:mindfulness/art-late/S24-r4.native.png",
+        "sha256": "6b21cb67d49c052a7a7048f5f7c9ed0b920697d9e74fab2b2a1db5d97e587695"
+      },
+      "request": {
+        "artifact": "external-artifact:mindfulness/art-late/S24-r4-request.json",
+        "sha256": "7f0eb9c22333a6ebd916c63d008e6231dd719129000434b56b2ce995904f4519"
+      }
+    },
+    {
+      "status": "Former selected artwork and its old SHA-bound reviews; superseded by focused physical-surface correction, not acceptance of replacement pixels.",
+      "scene": "S15",
+      "revision": 5,
+      "nativePNG": {
+        "artifact": "external-artifact:mindfulness/art-late/S15-r5.native.png",
+        "sha256": "62b31a993eefaac56f6983d7f4f36be30c94d317addfc24d5448c16c49893065"
+      },
+      "request": {
+        "artifact": "external-artifact:mindfulness/art-late/S15-r5-request.json",
+        "sha256": "a60fa6287fd0e883de7b74c9b254e2b92b881ba78c26f7002b2c1a39a8f30826"
+      },
+      "formerDeliverySHA256": "43b1dfcc497b1e94716fda5b3470ea66df935c60cdf824a220fe917067f0c33d",
+      "formerPublicEntrySnapshot": {
+        "artifact": "external-artifact:provenance/prop-corrections/pre-mindfulness-artwork-provenance.json",
+        "sha256": "0494bf28a7f5950daf78ccf2722cc40a94a9e2dc090f79d014576e0b97f7b99e"
+      },
+      "snapshotScene": "S15",
+      "formerRootReceipt": {
+        "artifact": "external-artifact:provenance/prop-corrections/pre-root-selected-art-review.json",
+        "sha256": "97677b81cecab5501444d1480d28f5ae7fa4cf0621f9fb40dc1ec4174a67a35e"
+      },
+      "formerIndependentReview": {
+        "artifact": "external-artifact:independent-art-review-late.json",
+        "sha256": "8ed8e46dc3db836ab55b94732ab56220af944d32e39785d8e90ec009df8b980e"
+      },
+      "formerSelectedManifest": {
+        "artifact": "external-artifact:provenance/prop-corrections/pre-selected-final.json",
+        "sha256": "34a08b2109871db1b12f8ac38130ce815d0dfaec8b4e00099039d938ac783f5d"
+      },
+      "formerPhysicalLayout": {
+        "artifact": "external-artifact:provenance/prop-corrections/pre-layout-final.json",
+        "sha256": "e073d60c6b85a16a9704eed3a22d97663dee64859ab21e12151ee3b11c71da76"
+      }
+    },
+    {
+      "status": "Former selected artwork and its old SHA-bound reviews; superseded by focused physical-surface correction, not acceptance of replacement pixels.",
+      "scene": "S17",
+      "revision": 4,
+      "nativePNG": {
+        "artifact": "external-artifact:mindfulness/art-late/S17-r4.native.png",
+        "sha256": "f85b94799596bfc9dc9ab39b18ac09752347b3f07b7d33d4cc86b4426a635576"
+      },
+      "request": {
+        "artifact": "external-artifact:mindfulness/art-late/S17-r4-request.json",
+        "sha256": "a23f88315768a124b6ca07be9a3a92cd98a86894b477e99346e979311ba7553e"
+      },
+      "formerDeliverySHA256": "7991c5be6ee17e7a1622e7ac63ec5ce27307ae7e94499565e0ba8fc032b8cef9",
+      "formerPublicEntrySnapshot": {
+        "artifact": "external-artifact:provenance/prop-corrections/pre-mindfulness-artwork-provenance.json",
+        "sha256": "0494bf28a7f5950daf78ccf2722cc40a94a9e2dc090f79d014576e0b97f7b99e"
+      },
+      "snapshotScene": "S17",
+      "formerRootReceipt": {
+        "artifact": "external-artifact:provenance/prop-corrections/pre-root-selected-art-review.json",
+        "sha256": "97677b81cecab5501444d1480d28f5ae7fa4cf0621f9fb40dc1ec4174a67a35e"
+      },
+      "formerIndependentReview": {
+        "artifact": "external-artifact:independent-art-review-late.json",
+        "sha256": "8ed8e46dc3db836ab55b94732ab56220af944d32e39785d8e90ec009df8b980e"
+      },
+      "formerSelectedManifest": {
+        "artifact": "external-artifact:provenance/prop-corrections/pre-selected-final.json",
+        "sha256": "34a08b2109871db1b12f8ac38130ce815d0dfaec8b4e00099039d938ac783f5d"
+      },
+      "formerPhysicalLayout": {
+        "artifact": "external-artifact:provenance/prop-corrections/pre-layout-final.json",
+        "sha256": "e073d60c6b85a16a9704eed3a22d97663dee64859ab21e12151ee3b11c71da76"
+      }
+    },
+    {
+      "status": "Former selected S12r3 and its review context; superseded after QA found unintended generated yellow writing-like marks. Not acceptance of replacement pixels.",
+      "scene": "S12",
+      "revision": 3,
+      "nativePNG": {
+        "artifact": "external-artifact:mindfulness/art-early/S12-r3.native.png",
+        "sha256": "fbcf025bbd135c42cd7a52e9202ada560f8bbdc950ffd398733b5e2875f80713"
+      },
+      "prompt": {
+        "artifact": "external-artifact:mindfulness/art-early/S12-r3.prompt.txt",
+        "sha256": "3ac6a2c57e69a1bd03873352f9cda95987491523836d8c02991d07c43a964691"
+      },
+      "formerDeliverySHA256": "35d99d08690dfdae8795b394f971b4f066f4ac1f5291043ca62f55b0f79c5fff",
+      "formerPublicEntrySnapshot": {
+        "artifact": "external-artifact:provenance/s12-banner-correction/pre-mindfulness-artwork-provenance.json",
+        "sha256": "5201ba196f358980594310aec787b578438323222479ee5baeac4780b97c3329"
+      },
+      "snapshotScene": "S12",
+      "archivedSelectedNativePNG": {
+        "artifact": "external-artifact:provenance/s12-banner-correction/historical-S12-r3.native.png",
+        "sha256": "fbcf025bbd135c42cd7a52e9202ada560f8bbdc950ffd398733b5e2875f80713"
+      },
+      "archivedPrompt": {
+        "artifact": "external-artifact:provenance/s12-banner-correction/historical-S12-r3.prompt.txt",
+        "sha256": "3ac6a2c57e69a1bd03873352f9cda95987491523836d8c02991d07c43a964691"
+      },
+      "archivedFormerSelectedRecord": {
+        "artifact": "external-artifact:provenance/s12-banner-correction/historical-S12-r3.selected-record.json",
+        "sha256": "568e28a42ac5a55afa6fdf1feb9934a89be9ab244d6700d92efc3c7d029ef963"
+      },
+      "formerRootReceipt": {
+        "artifact": "external-artifact:provenance/s12-banner-correction/pre-root-selected-art-review.json",
+        "sha256": "fb82588483a47472e1e1e975bffb5342a2873fbe8818edc7a49f4041c7ac3f8f"
+      },
+      "QAWithdrawalReceipt": {
+        "artifact": "external-artifact:provenance/s12-banner-correction/pre-early-qa-withdrawal-receipt.json",
+        "sha256": "c0b89ddf75b0cca7f8fd5f2a52f5d5071e36d9c32adc466ac31bdc2a998effb9"
+      },
+      "formerSelectedManifest": {
+        "artifact": "external-artifact:provenance/s12-banner-correction/pre-early-manifest.json",
+        "sha256": "ddc8f447564393ee06cdc66ede0a8adba0bb580299aec5af6d81b7620187e198"
+      },
+      "formerCentralCrop": {
+        "artifact": "external-artifact:provenance/s12-banner-correction/pre-S12-central.png",
+        "sha256": "df4e88f8c7ae83b7cab1b0b648702dfdba56b7a1d2386cb7530e9e90481a101b"
+      }
+    }
+  ],
+  "nonArtworkScenes": [
+    {
+      "scene": "S25",
+      "title": "四念處總結",
+      "originalImage": "assets/D36D3E3A-5B66-4701-B27C-42DF12C06155.png",
+      "pages": [
+        110
+      ],
+      "note": "No additional independent raster generated; source image reuse or HTML summary/afterword is preserved."
+    }
+  ],
+  "sceneReuse": [
+    {
+      "sourceScene": "S24",
+      "reusedByScene": "S25",
+      "originalImage": "assets/D36D3E3A-5B66-4701-B27C-42DF12C06155.png",
+      "note": "S25 original data reuses S24 source; summary is HTML. There are24 independently redrawn art plates, not25."
+    }
+  ],
+  "byteExactReconstructionEvidence": {
+    "artifact": "external-artifact:provenance/jpeg-reconstruction-mindfulness.json",
+    "sha256": "93029126517f4a024b3353bbef6ad4ce5d85aefda2269501ec661400ab1a3579"
+  },
+  "generationArchiveEvidence": {
+    "purpose": "Historical and selected generation inventory; historical rows are not final-review acceptance.",
+    "archive": {
+      "artifact": "external-artifact:mindfulness/art-late/generations-all.json",
+      "sha256": "4b9c75d7e99ccaf759e9038a43db1587fddccebe5736f8de866844244a13d236"
+    }
+  },
+  "rootReviewEvidence": {
+    "receipt": {
+      "artifact": "external-artifact:mindfulness/root-selected-art-review.json",
+      "sha256": "4a98f801c915dbd2bbf98e0f0e8133c8e1d2e767ac35f34d42ebef02daefea90"
+    },
+    "actualViewingMethod": "Personally viewed the early12 selected central-composition contact sheet and all four final late12 paired full/central review sheets, with full-image closeups of selected remote/handbrake/style-critical illustrations earlier in the task. This receipt is a full-book art-direction/composition review, not a claim that root individually examined every native pixel at full resolution. Individual native/full and original-aspect center inspections are documented separately by the art owners and independent reviewers. Follow-up: root accepted the focused S15r6 ink-paper and S17r5 checklist-board corrections in the scoped task authorization. Detailed individual full-native and exact-center candidate inspections are credited to the independent prop-correction reviewer. Earlier contact sheets are not claimed to depict the two replacement pixel sets. Follow-up: root approved the full S12r4 candidate and banner closeup as a plain-red cleanup of unintended generated writing-like marks. The independent late-art reviewer separately inspected source/base, full native, decoded original-aspect center and native/JPEG banner details. Earlier S12r3/contact-sheet acceptance is not carried to the replacement pixels.",
+    "scope": "Root art direction plus specifically described focused follow-ups; individual native/full/center/closeup views credited to their actual reviewers. Runtime cohort acceptance separate."
+  },
+  "focusedPropCorrectionEvidence": {
+    "artifact": "external-artifact:provenance/prop-corrections/applied-promotion.json",
+    "sha256": "fdca7b18fcad9435cc157cce0efea544f571657909a1f3f2223b0125a63a18d5"
+  },
+  "incidentalBannerCleanupEvidence": {
+    "artifact": "external-artifact:provenance/s12-banner-correction/applied-selection.json",
+    "sha256": "4703107300425ce44b6d1cbfb05ad4dec388f0d4f2b3f94825775eca1d2aaa63"
+  }
+}

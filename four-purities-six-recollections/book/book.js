@@ -419,7 +419,7 @@ function clearEndArrowAvoidance() {
 }
 function syncEndArrowAvoidance() {
   const host = authorizedEndArrowHost(), ending = pages[current]?.scene === 'END';
-  const shortS02 = activeLang === 'ja' && pages[current]?.scene === 'S02' &&
+  const shortS02 = ['zh-Hant','zh-Hans','ja'].includes(activeLang) && pages[current]?.scene === 'S02' &&
     scenePanel.classList.contains('has-wide-art') && !wideArt.hidden &&
     matchMedia('(orientation:landscape) and (max-height:380px)').matches;
   if (!host || (!ending && !shortS02)) { clearEndArrowAvoidance(); return; }
@@ -446,6 +446,9 @@ function syncEndArrowAvoidance() {
     }` : '') + (activeLang === 'ja' ? `
     @media (orientation:landscape) and (max-height:380px) {
       html[${shortS02ArrowMarker}="${endArrowOwner}"] #ag-next { --ag-next-shift-y:-28px !important; }
+    }` : '') + (['zh-Hant','zh-Hans'].includes(activeLang) ? `
+    @media (orientation:landscape) and (max-height:380px) {
+      html[${shortS02ArrowMarker}="${endArrowOwner}"] #ag-reader-toc-btn { margin-top:-4px !important; }
     }` : '');
     host.head.append(endArrowStyle);
   }

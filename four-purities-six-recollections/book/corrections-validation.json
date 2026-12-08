@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "bookId": "four-purities-six-recollections",
+  "result": "pass",
+  "generatedAt": "2026-12-08T17:07:53.878656+00:00",
+  "baselineCommit": "ed354a90f5fff639c7782bac0952117af7f2c372",
+  "scope": "Author-requested S02 single rear-rabbit oar and S08 six-recollection semantic correction, decoded-wide physical paper/teaching layout and bounded responsive cleanup; additive metadata. All original assets, old wide images and prior published validation/provenance remain.",
+  "canonicalContent": "All four actual runtime95-page arrays and all authored teaching-overlay words equal the prior published baseline, verified in a minimal Node VM. Existing exact canonical/provider/license/page bindings retained; only source presentation-input metadata rebound.",
+  "coverage": {
+    "logicalAffectedMainStates": 168,
+    "retainedUnchangedStates": 108,
+    "freshEnglishReplacementStates": 42,
+    "freshJapaneseReplacementStates": 18,
+    "mainMethod": "Independent headless Chromium JS-indexed snapshots, four languages, phone852×393/DPR3/safeinsets and Pad1180×820/DPR2. Initial168 report retains its genuine findings; final coverage combines108 proven unchanged with42+18 fresh passing replacements. Later responsive-only rules restore normal-profile geometry exactly.",
+    "responsiveSameDOMStates": 96,
+    "restorationChecks": 20,
+    "controlledFallbackRecoveryStates": 59,
+    "actualHeaderLifecycleStates": 9,
+    "supplementMethod": "Runtime-owner executed responsive/fallback/lifecycle tests using existing QA helpers; independent QA reviewed reports and repaired screenshots. It is not misrepresented as independent re-execution.",
+    "normalBrowserHTTPAndRequestFailures": 0,
+    "expectedFaultInjection": "34 intentionally aborted network requests and34 resource-console messages, separately recorded in the controlled-failure report; no unexpected errors.",
+    "artSemantics": "Buddha plaque is by the Buddha; devas plaque remains by heavenly women; giving plaque belongs to central clear birdbath with three real birds, one drinking. Rear rabbit holds one continuous oar with two paws. New headings clear actual outer gold borders as well as faces, paws, flags, boats and controls.",
+    "fontsAndText": "All published words and font sizes retained. Scoped leading/tracking and actual derived paper/heading positions fit complete words/ruby. Original-art waiting/failure restores the prior font/position styles."
+  },
+  "proofs": {
+    "independentMain": {
+      "artifact": "external-artifact:qa/purities-correction-final/report.json",
+      "SHA256": "bd11d822ea72c69e692f8ece63f376d5d8d0ef49b1d59f7ed16a177006b36375"
+    },
+    "englishReplacements": {
+      "artifact": "external-artifact:qa/purities-affected-en/report.json",
+      "SHA256": "df5e2c8d77807c2cb0e251eb5a0cc5dd9bc1c787b924604f360df1333303318d"
+    },
+    "japaneseReplacements": {
+      "artifact": "external-artifact:qa/purities-affected-ja/report.json",
+      "SHA256": "747f39bcc74f53934bb019715d04a1dfd882722c90e53e79229f9bed0b897f95"
+    },
+    "exactStateBinding": {
+      "artifact": "external-artifact:purities-correction/runtime/affected-state-binding.json",
+      "SHA256": "5173e2980fd109bfa3a02937b3088b1f1a202ff692046964a57cc6f6f82b4f80"
+    },
+    "responsive": {
+      "artifact": "external-artifact:qa/purities-runtime-responsive-final/report.json",
+      "SHA256": "37e22e7f96b9054fe0b9e928408a99bae9e1a8c6fe8e83d4e94c00ff6f6ed66f"
+    },
+    "restoration": {
+      "artifact": "external-artifact:purities-correction/runtime/responsive-restoration-proof.json",
+      "SHA256": "cfd4bca7653d0e9bcc0642fe67a51fbecdbfb6417e785ebab955203391690291"
+    },
+    "fallback": {
+      "artifact": "external-artifact:purities-correction/runtime/fallback-recovery-final/report.json",
+      "SHA256": "2167c3c81a3a9a7b08dbb8e5efbb66434d2b0a00755c30201b10cc83bfc2673a"
+    },
+    "headerLifecycle": {
+      "artifact": "external-artifact:purities-correction/runtime/header-lifecycle-final/report.json",
+      "SHA256": "63c8f19a4fb7c58dc98afcec5507821992d969dfc3df291748f4ac709b05ebdc"
+    },
+    "independentSupplementReview": {
+      "artifact": "external-artifact:qa/purities-supplement-review.json",
+      "SHA256": "c97285b0162f7ab1987c843c423cabded908b2ac7f6672aa0ed7e0f21a6da90e"
+    },
+    "canonicalSemantics": {
+      "artifact": "external-artifact:purities-correction/source-rebind-proof.json",
+      "SHA256": "4ed3336479e57dd97a100e5169a0ff7781afd9f06e66810432886bc2d8cc92b8"
+    },
+    "jpegReconstruction": {
+      "artifact": "external-artifact:purities-correction/reconstruction.json",
+      "SHA256": "03be2e02cb0f2807f28af69eede19e3541725a8c0ee251325d70f282b8944709"
+    },
+    "scope": {
+      "artifact": "external-artifact:purities-correction/runtime/scope-proof.json",
+      "SHA256": "371b146603e48b4c6558c2392fea0b59f2b3f875bc91ca89480df6b44c35e7bb"
+    },
+    "cacheInvalidation": {
+      "artifact": "external-artifact:purities-correction/index-query-proof.json",
+      "SHA256": "24a6bb4749e2353ab4f04c46d0cc000ca68f7b8bd5eacf65eb394da5ac4185cf"
+    }
+  },
+  "finalSourceSHA256": {
+    "four-purities-six-recollections/book/book-data.js": "950a158f0ac2c67697a8aace531399ac64d0637551bf5f1feb3c0753a35c16ce",
+    "four-purities-six-recollections/book/book.js": "6fd0a9daff50494520788aafe6bb0b335bbe6b5c0ab0ab078a365b1a64454107",
+    "four-purities-six-recollections/book/book.css": "5502d0e37c4f8b15249bde22b3e0fd1fcb78549c44f2cdcc6adea833e22f9bea",
+    "four-purities-six-recollections/book/index.html": "ee7b3ef3bef21b1a623b1c68c512c856bccccf16b2180381b7540f7ebc1b000e",
+    "four-purities-six-recollections/book/i18n.js": "53d44069b6d11aac8cd72dc766efe81d25a7d8b5edfab00e91eb500fce09d278",
+    "four-purities-six-recollections/book/art-layout.json": "6cb1a71295343fa61168ef90adca359b36aa1ec98cc7b41dbd25b7674fddec3d",
+    "four-purities-six-recollections/book/sources.json": "9e27547650f0fbc81987dc5afcab6a16187314c0ecdaed9b43d7b86297854194",
+    "four-purities-six-recollections/book/artwork-provenance.json": "9085962269016f8196113fc775f70dfda9efa8ed3085f5b27685532a0a330742",
+    "four-purities-six-recollections/book/validation.json": "d613ae2060cde52f89938e3a5267109ec7ff78e3902a305185693b2b065b9adc",
+    "four-purities-six-recollections/book/artwork-corrections.json": "937e4de3a8a1ef8524c8ad1a332452dde424f03479ad5a6d513669088fd47170",
+    "four-purities-six-recollections/book/images/wide/S02-wide-v2.jpg": "b6d88bf5ec9727eaae99c0345db77eeab1d9d938522f7d7a33b64b6354246fff",
+    "four-purities-six-recollections/book/images/wide/S08-wide-v2.jpg": "b7c5d19f3841abc33f94efb1ca4b250a14efe1a07d835e4c6d01da572e520543",
+    "game_antigravity/reader.js": "0d5e8404d44617883bb470e3aae0b64f50dc486f94967008988aded9213bc25c",
+    "game_antigravity/reader.css": "9961221c1c7893e1c18e202f0d15f649746763567865b9a68d758dd3a2eff60a",
+    "game_antigravity/reader.html": "9bac5089a3b5c9e30215b5f3fd99a7c6dfe97fea4f960024651d1a0462cec5b6",
+    "reader-controls.css": "e9ddec6a1ed1c15c323bdcbfc0ef5398298a2918bbf9d4a8985bf84304d8699e",
+    "reader-layout.js": "8e0c073bee8eda4f66651e24800b3dee17da3a6f38daecc47ce1c9ecb2234574"
+  },
+  "cacheInvalidation": "After the rendering cohorts, index.html changed only its three local CSS/JS query keys. Raw index bytes otherwise equal baseline and all three URLs return exactly the already-tested renderer bodies. The earlier runtime-owner scope proof remains a dated rendering snapshot; current full scope audit records this index change.",
+  "historicalSnapshotPolicy": "The old validation.json and artwork-provenance.json remain the previous published snapshot; this new file is the current correction acceptance. Do not reinterpret earlier candidate failures as passes.",
+  "limitations": [
+    "Chromium touch/DPR/safe-area emulation does not certify physical iPhone/iPad Safari.",
+    "Local verification does not prove production deployment; exact merge-SHA managed Pages and normal-TLS live-byte/browser checks are recorded separately on the release PR."
+  ]
+}

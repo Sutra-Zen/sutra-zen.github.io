@@ -9767,7 +9767,7 @@
     }
   ],
   "verification": {
-    "stage": "final-source-rebind",
+    "stage": "presentation-only S02/S08 correction rebind",
     "canonicalAuditSHA256": "b5c3b73e2152722183b1c91925d44939351ec04bd6bf76727cda4deaf5485d14",
     "frozenContentArtifacts": {
       "english/edition.json": "3ea50f94f9fd3383bdb76e7c712487bcc94991b3fb0f3fe46968eaa73c2befc1",
@@ -9818,26 +9818,86 @@
     "contentSemanticSHA256": "2b3241f38100c1262f8448a966696aea6f10468e1a2cec450d5869b9626ff3a0",
     "repositoryInputSnapshot": {
       "four-purities-six-recollections/book/book-data.js": "950a158f0ac2c67697a8aace531399ac64d0637551bf5f1feb3c0753a35c16ce",
-      "four-purities-six-recollections/book/i18n.js": "c38642dfd8c21292870669bfb5ebc39d13e2881aaa79606e45fc2b4f90e9629f",
-      "four-purities-six-recollections/book/book.js": "0c80d9a9f774ebfe935c5bc03aabf11236f84b3dce89c4357ff60f39c53ad60b",
-      "four-purities-six-recollections/book/book.css": "58a684daa36c311b1d6e9839d680be6cb05fd22ef4c49bd288fa9ccd486ef006",
-      "four-purities-six-recollections/book/index.html": "309516f50d489f9c49d95a1b251b7a1ad02af1d9c2de630a9f146dc98bb3e63b",
-      "four-purities-six-recollections/book/art-layout.json": "f2e1934bf5b37a1d6ac31459d21e662f00aac61ffe170ac0d294793deb1505ba",
+      "four-purities-six-recollections/book/i18n.js": "53d44069b6d11aac8cd72dc766efe81d25a7d8b5edfab00e91eb500fce09d278",
+      "four-purities-six-recollections/book/book.js": "6fd0a9daff50494520788aafe6bb0b335bbe6b5c0ab0ab078a365b1a64454107",
+      "four-purities-six-recollections/book/book.css": "5502d0e37c4f8b15249bde22b3e0fd1fcb78549c44f2cdcc6adea833e22f9bea",
+      "four-purities-six-recollections/book/index.html": "ee7b3ef3bef21b1a623b1c68c512c856bccccf16b2180381b7540f7ebc1b000e",
+      "four-purities-six-recollections/book/art-layout.json": "6cb1a71295343fa61168ef90adca359b36aa1ec98cc7b41dbd25b7674fddec3d",
       "four-purities-six-recollections/book/artwork-provenance.json": "9085962269016f8196113fc775f70dfda9efa8ed3085f5b27685532a0a330742",
       "game_antigravity/reader.css": "9961221c1c7893e1c18e202f0d15f649746763567865b9a68d758dd3a2eff60a",
-      "game_antigravity/reader.js": "cda5720fda75dd997d20bf0754a1587e8c241286a2e063aed09539205b6f1e81",
+      "game_antigravity/reader.js": "0d5e8404d44617883bb470e3aae0b64f50dc486f94967008988aded9213bc25c",
       "game_antigravity/reader.html": "9bac5089a3b5c9e30215b5f3fd99a7c6dfe97fea4f960024651d1a0462cec5b6",
       "reader-controls.css": "e9ddec6a1ed1c15c323bdcbfc0ef5398298a2918bbf9d4a8985bf84304d8699e",
-      "reader-layout.js": "8e0c073bee8eda4f66651e24800b3dee17da3a6f38daecc47ce1c9ecb2234574"
+      "reader-layout.js": "8e0c073bee8eda4f66651e24800b3dee17da3a6f38daecc47ce1c9ecb2234574",
+      "four-purities-six-recollections/book/artwork-corrections.json": "937e4de3a8a1ef8524c8ad1a332452dde424f03479ad5a6d513669088fd47170"
     },
-    "repositoryInputSnapshotSHA256": "0bbb7c3cca27e3745391a394685806ce2c85ebd4212ef05a9811bb4e0e42820d",
+    "repositoryInputSnapshotSHA256": "52b523001fb35f99847cc0cf17168e9b6f08509ac73d587e2fd190e041702cf9",
     "snapshotDependencyPolicy": "Freeze artwork-provenance.json and art-layout.json before the final rebind. This manifest hashes those files and the shared reader header/controls dependencies. sources.json and validation/release reports are intentionally downstream and excluded, so copying this draft to sources.json creates no self-hash dependency. Any later captured input addition/change requires another rebind.",
     "immutablePinByteProof": {
       "path": "immutable-pin-byte-proof.json",
       "sha256": "4779e7fc409ec3e006471e95b885c3ead20902bebce240fe76a1da5c1b62c85f",
       "checks": 14
     },
-    "immutablePinProofScope": "Direct official immutable raw-file bytes compared to local cached source files. No website rendering or uptime claim."
+    "immutablePinProofScope": "Direct official immutable raw-file bytes compared to local cached source files. No website rendering or uptime claim.",
+    "previousPresentationSnapshot": {
+      "baselineCommit": "ed354a90f5fff639c7782bac0952117af7f2c372",
+      "sourceManifestSHA256": "e0febf4a14547949bd50013526c3d09cd252b3cec099b76b88a52046f5e1bae6",
+      "repositoryInputSnapshot": {
+        "four-purities-six-recollections/book/book-data.js": "950a158f0ac2c67697a8aace531399ac64d0637551bf5f1feb3c0753a35c16ce",
+        "four-purities-six-recollections/book/i18n.js": "c38642dfd8c21292870669bfb5ebc39d13e2881aaa79606e45fc2b4f90e9629f",
+        "four-purities-six-recollections/book/book.js": "0c80d9a9f774ebfe935c5bc03aabf11236f84b3dce89c4357ff60f39c53ad60b",
+        "four-purities-six-recollections/book/book.css": "58a684daa36c311b1d6e9839d680be6cb05fd22ef4c49bd288fa9ccd486ef006",
+        "four-purities-six-recollections/book/index.html": "309516f50d489f9c49d95a1b251b7a1ad02af1d9c2de630a9f146dc98bb3e63b",
+        "four-purities-six-recollections/book/art-layout.json": "f2e1934bf5b37a1d6ac31459d21e662f00aac61ffe170ac0d294793deb1505ba",
+        "four-purities-six-recollections/book/artwork-provenance.json": "9085962269016f8196113fc775f70dfda9efa8ed3085f5b27685532a0a330742",
+        "game_antigravity/reader.css": "9961221c1c7893e1c18e202f0d15f649746763567865b9a68d758dd3a2eff60a",
+        "game_antigravity/reader.js": "cda5720fda75dd997d20bf0754a1587e8c241286a2e063aed09539205b6f1e81",
+        "game_antigravity/reader.html": "9bac5089a3b5c9e30215b5f3fd99a7c6dfe97fea4f960024651d1a0462cec5b6",
+        "reader-controls.css": "e9ddec6a1ed1c15c323bdcbfc0ef5398298a2918bbf9d4a8985bf84304d8699e",
+        "reader-layout.js": "8e0c073bee8eda4f66651e24800b3dee17da3a6f38daecc47ce1c9ecb2234574"
+      },
+      "repositoryInputSnapshotSHA256": "0bbb7c3cca27e3745391a394685806ce2c85ebd4212ef05a9811bb4e0e42820d"
+    },
+    "presentationCorrection": {
+      "scope": "Two revised paintings, exact physical inscription association and layout; canonical text/providers/page bindings unchanged.",
+      "semanticComparison": [
+        {
+          "lang": "zh-Hant",
+          "pages": 95,
+          "pageSemanticsSHA256": "f1b09eb113da8e1d3a101b65d0f637e82d7821a125da700abc43ae326b47de38",
+          "authoredOverlaySemanticsSHA256": "40015b2201a02f1985d95b8a6539a40ba90c64e3fc1515ed58756552aa6f1d9f",
+          "originalHantObjectReference": true,
+          "result": "pass"
+        },
+        {
+          "lang": "zh-Hans",
+          "pages": 95,
+          "pageSemanticsSHA256": "2e15cbc3b1cf6c2d18591419784eb4e062a2b372e4a0281891ae910081f72c7a",
+          "authoredOverlaySemanticsSHA256": "b9529f78e96c9a966f7e37ed1541ff7ba1b21ba8fc841473573d6374330a6bd2",
+          "originalHantObjectReference": null,
+          "result": "pass"
+        },
+        {
+          "lang": "en",
+          "pages": 95,
+          "pageSemanticsSHA256": "7facd06e41f265ebc043bf6b0c9c00f2111e30c2c5af4fe85a6eb59feeb481af",
+          "authoredOverlaySemanticsSHA256": "536dffddadb4ce6d7bc93c81885cf839b2f2d3489944e37d357926a2d3f9360a",
+          "originalHantObjectReference": null,
+          "result": "pass"
+        },
+        {
+          "lang": "ja",
+          "pages": 95,
+          "pageSemanticsSHA256": "183f8d60363507f7e82c48c49e97003460f4caf8aad43a8e6e5c84ccf23c5057",
+          "authoredOverlaySemanticsSHA256": "4154a2e88d770cb85e49c42551486f1b57a9a812a7f4c6d47c18521d4b3378da",
+          "originalHantObjectReference": null,
+          "result": "pass"
+        }
+      ],
+      "correctionManifest": "artwork-corrections.json",
+      "canonicalContentUnchanged": true,
+      "priorCanonicalAuditRetained": true
+    }
   },
   "limitations": [
     "Canonical and content integrity audit only. No browser geometry, provider website rendering, physical Safari, publication or deployment result is established."

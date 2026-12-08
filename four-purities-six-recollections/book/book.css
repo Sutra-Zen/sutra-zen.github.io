@@ -299,3 +299,16 @@ html[lang="zh-Hant-TW"] [data-art-label="dharma-follower"] > .art-inscription-de
 html[lang="zh-Hans"] [data-art-label="dharma-follower"] > .art-inscription-detail {
  letter-spacing:var(--inscription-detail-tracking,normal);
 }
+
+/* Corrected S02/S08 paper keeps the published English glyph sizes. */
+html[lang="en"] .scene.has-wide-art [data-art-label="careful-attention"],
+html[lang="en"] .scene.has-wide-art [data-art-label="recollection-generosity"] { line-height:1; }
+/* The unchanged English heading fits the measured open-water band. */
+html[lang="en"] .page[data-scene="S08"] .scene.has-wide-art [data-overlay-id="S08-0"] { letter-spacing:-.02em; }
+
+/* Short S02 keeps whole English words in the measured right-hand water. */
+@media (orientation:landscape) and (max-height:380px) {
+ html[lang="en"] .page[data-scene="S02"] .scene.has-wide-art [data-overlay-id="S02-0"] {
+  line-height:1.1; letter-spacing:-.02em; text-align:right;
+ }
+}

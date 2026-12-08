@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "bookId": "four-purities-six-recollections",
+  "baselineCommit": "ed354a90f5fff639c7782bac0952117af7f2c372",
+  "purpose": "Author-requested semantic correction of S02 single rabbit oar and S08 six recollection illustration; additions preserve all prior original and wide image files.",
+  "previousArtworkProvenance": "artwork-provenance.json",
+  "previousArtworkProvenanceSHA256": "9085962269016f8196113fc775f70dfda9efa8ed3085f5b27685532a0a330742",
+  "previousWideAssetsPreserved": [
+    "images/wide/S02-wide.jpg",
+    "images/wide/S08-wide.jpg"
+  ],
+  "nativeResolutionDisclosure": "2612×1080 is the delivered Lanczos-resampled size, not the native image-generation dimensions. Exact native dimensions and integer crops are recorded per asset. Progressive JPEG90 4:4:4 is lossy, not described as lossless.",
+  "selectedAssets": [
+    {
+      "scene": "S02",
+      "original": "docs/four-purities-six-recollections/assets/IMG_0395.jpeg",
+      "originalSHA256": "1bd5263539e25520264badc16570641a2cfacb1fe385480d1307b8422c346bd0",
+      "originalMatchesBaseline": true,
+      "selectedNative": {
+        "artifact": "external-artifact:purities-correction/S02-selected-native.png",
+        "SHA256": "134b961d86af742bee2e789e9e463e36c8b05ec682fda3d684703a37eb4ab55a"
+      },
+      "nativeDimensions": [
+        1951,
+        806
+      ],
+      "cropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "nativeSHA256": "134b961d86af742bee2e789e9e463e36c8b05ec682fda3d684703a37eb4ab55a",
+      "deliverySHA256": "b6d88bf5ec9727eaae99c0345db77eeab1d9d938522f7d7a33b64b6354246fff",
+      "deliveryDimensions": [
+        2612,
+        1080
+      ],
+      "deliveryBytes": 1318201,
+      "bitExactJPEGReconstruction": "pass",
+      "delivery": "four-purities-six-recollections/book/images/wide/S02-wide-v2.jpg",
+      "encoding": {
+        "format": "JPEG",
+        "quality": 90,
+        "subsampling": 0,
+        "progressive": true,
+        "optimize": true
+      },
+      "resampling": "Lanczos",
+      "selectedArtworkReview": "Root viewed full selected native image; independent QA supplied exact-SHA critical-region and native-center semantic review."
+    },
+    {
+      "scene": "S08",
+      "original": "docs/four-purities-six-recollections/assets/approved-replacements/2026-11-28-monk-limbs/315A7E03-BF5A-4E7F-959B-E5EC0A6DD298.PNG",
+      "originalSHA256": "786da482f789873fd8e4b66be9a0276c19e1da84f4eef589c170634fbdb4a838",
+      "originalMatchesBaseline": true,
+      "selectedNative": {
+        "artifact": "external-artifact:purities-correction/S08-selected-native.png",
+        "SHA256": "3c0d98a72fa9fda9b9c67f9a986e7cefe2cd767c598a635af553bedd7c686eb3"
+      },
+      "nativeDimensions": [
+        1951,
+        806
+      ],
+      "cropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "nativeSHA256": "3c0d98a72fa9fda9b9c67f9a986e7cefe2cd767c598a635af553bedd7c686eb3",
+      "deliverySHA256": "b7c5d19f3841abc33f94efb1ca4b250a14efe1a07d835e4c6d01da572e520543",
+      "deliveryDimensions": [
+        2612,
+        1080
+      ],
+      "deliveryBytes": 1198997,
+      "bitExactJPEGReconstruction": "pass",
+      "delivery": "four-purities-six-recollections/book/images/wide/S08-wide-v2.jpg",
+      "encoding": {
+        "format": "JPEG",
+        "quality": 90,
+        "subsampling": 0,
+        "progressive": true,
+        "optimize": true
+      },
+      "resampling": "Lanczos",
+      "selectedArtworkReview": "Root viewed full selected native image; independent QA supplied exact-SHA critical-region and native-center semantic review."
+    }
+  ],
+  "corrections": {
+    "S02": "Rear rabbit has two natural paws grasping one continuous wooden shaft with one blade entering water; the odd second oar is removed.",
+    "S08": {
+      "recollection-buddha": "念佛 plaque is attached by the central Buddha statue, matching the original semantic relationship.",
+      "recollection-devas": "念天 remains by the heavenly women.",
+      "recollection-generosity": "念施 plaque belongs to the central raised birdbath with clear blue water and three natural birds; the middle bird bends its beak to drink. No incense, flame or smoke is substituted for this act of giving.",
+      "otherRecollections": "念法 remains under the open book, 念僧 by the robed animal community, 念戒 at the ethics side.",
+      "title": "The six-recollections teaching heading is relocated separately in decoded-wide mode so it does not occupy either of the two restored object plaques."
+    }
+  },
+  "wordingPolicy": "All original 95 pages, four-language narrative/canonical content, original teaching words and font sizes stay unchanged. Revised physical paper rectangles and derived positions follow the decoded artwork.",
+  "coordinatePolicy": "Pixel crop rectangles are half-open XYXY. Reader labels and critical regions use each exact original-source-aspect central frame; the independent review additionally records pixels and individual bird anatomy.",
+  "independentCriticalReview": {
+    "artifact": "external-artifact:purities-correction/critical-review.json",
+    "SHA256": "ec123de5ae8b3d5ae71794e942a40e3a222202830f52bae7bf754638f7e4bdb8"
+  },
+  "generationRecords": {
+    "S08FinalRequest": {
+      "artifact": "external-artifact:batch-root-01.json",
+      "SHA256": "ba55c0cdae091bd9cff4af1f3166f24c24886c2f8f54f8bc8f21a3bf509bc04d"
+    },
+    "requestEntry": "P-S08-r3",
+    "S02RequestDisclosure": "The selected edit prompt was sent through image_gen in the task conversation, but its exact text was not separately archived as a file. The original reference, exact native PNG and bit-exact delivery reconstruction are retained. This manifest does not mislabel a later summary as the verbatim prompt."
+  },
+  "historicalValidation": "validation.json remains the previous published acceptance snapshot; current corrected-art coverage is in corrections-validation.json.",
+  "originalAssetsUnchanged": true
+}

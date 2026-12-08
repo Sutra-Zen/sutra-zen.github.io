@@ -229,3 +229,42 @@ button, select { font: inherit; }
  #next.restart .portrait-label { display:inline; }
  .afterword-scene .scene { width:min(calc(100% - 240px),48rem); }
 }
+
+/* Decoded clear wide plates retain the original center image coordinate frame. */
+#art-frame { z-index:1; }
+.scene.has-wide-art { overflow:hidden; }
+#wide-art {
+ position:absolute; z-index:0; left:var(--wide-art-x,50%); top:var(--wide-art-y,50%);
+ width:var(--wide-art-w,100%); height:var(--wide-art-h,100%); max-width:none; max-height:none;
+ transform:translate(-50%,-50%); display:block; object-fit:fill; pointer-events:none; user-select:none;
+}
+#wide-art[hidden],html body.ag-inner-illustrated .page .scene #wide-art[hidden] { display:none !important; }
+.scene.has-wide-art #art-frame,.scene.has-wide-art #art { background:transparent; }
+.scene.has-wide-art #art { opacity:0; }
+.scene.has-wide-art .story,.scene.has-wide-art .scripture { z-index:3; }
+html body.ag-inner-illustrated.ag-has-wide-art .scene #image-stage { background:transparent !important; }
+#art-scene-labels { position:absolute; inset:0; z-index:0; pointer-events:none; user-select:none; }
+.scene-art-label {
+ position:absolute; transform:translate(-50%,-50%) rotate(var(--rot,0deg)); text-align:center;
+ line-height:1.1; white-space:pre-line; font-weight:750; color:rgb(61 40 19 / 94%); mix-blend-mode:multiply;
+ text-shadow:0 .03em 0 rgb(255 242 215 / 30%);
+}
+.scene-art-label--glow { color:#182c31; mix-blend-mode:normal; text-shadow:0 0 .2em #d7ffff; }
+.scene-art-label--paper { color:#2a2925; mix-blend-mode:multiply; }
+#art-overlays ruby,.scene-art-label ruby { ruby-align:center; }
+#art-overlays rt,.scene-art-label rt { font-size:.36em; font-weight:600; line-height:1; letter-spacing:0; position:relative; top:var(--art-ruby-offset,0); }
+html[lang="en"] .scene-art-label,html[lang="en"] .art-overlay,html[lang="ja"] .art-overlay { white-space:pre-line; overflow-wrap:normal; word-break:normal; }
+html[lang="en"] .art-overlay { text-wrap:balance; }
+html[lang="ja"] .art-overlay.has-ruby { line-height:1.6; }
+html[lang="ja"] .scene-art-label:has(ruby) { line-height:1.45; }
+html[lang="en"] :is(.story,#verse,#dialog-verse) { word-break:normal; overflow-wrap:normal; }
+html body.ag-inner-text-page .page.afterword-scene .scene { padding-bottom:calc(18px + var(--document-control-bottom,0px)) !important; }
+body.ag-inner-text-page .afterword-scene #narration { padding-inline-start:var(--document-control-start,0px); padding-inline-end:var(--afterword-finish-inset,0px); }
+.editorial-source-link,.quote-source-link { color:inherit; text-decoration:underline; text-underline-offset:.15em; }
+.canonical-note { color:var(--accent); }
+/* Each native comic polygon is continued through its two outer wings. */
+#wide-panel-focus { position:absolute; z-index:2; pointer-events:none; }
+#wide-panel-focus > span { position:absolute; inset:0; background:rgb(5 12 20 / 76%); }
+#wide-panel-focus > span.active { background:transparent; }
+.scene.has-wide-art .picture-panel-focus { visibility:hidden; }
+.scene.has-wide-art #closing-shade { inset:0 auto 0 50%; width:calc(100% * var(--wide-scale,1)); transform:translateX(-50%); }
