@@ -378,7 +378,7 @@ for (const btn of document.querySelectorAll('.ag-lang-btn')) {
     syncSettingsUI();
     audioFx.playSoftUi();
     if (settingsStatus) {
-      settingsStatus.textContent = `已切換語言為：${LANG_LABELS[lang] || lang}（打開《四聖諦》《五陰》《六處》《十二因緣》繪本立即生效）`;
+      settingsStatus.textContent = `已切換語言為：${LANG_LABELS[lang] || lang}（打開《四聖諦》《五陰》《六處》《十二因緣》《八正道與十善業道》繪本立即生效）`;
       settingsStatus.hidden = false;
     }
   });

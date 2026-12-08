@@ -1,0 +1,4710 @@
+{
+  "schema": 1,
+  "bookId": "eightfold-path",
+  "deliveryDimensions": [
+    2612,
+    1080
+  ],
+  "nativeResolutionDisclosure": "2612×1080 is the delivery size. Each original generated PNG size and exact crop/Lanczos/JPEG transform are recorded. These JPEGs are neither native-2612 nor lossless artwork.",
+  "approvedApproach": "Full-frame clear hand-drawn redraw, preserving the original story in its centered original-aspect frame; environment wings extend to widescreen. No original-center paste or blurred seam blending.",
+  "originalAssetsUnchanged": true,
+  "uniquePaintings": 11,
+  "readingSceneCount": 12,
+  "protectedUniquePaintingRegions": 166,
+  "deliveryBytes": 10909132,
+  "assets": [
+    {
+      "asset": 1,
+      "source": "docs/eightfold-path/assets/01-darkness.webp",
+      "originalRef": "../../docs/eightfold-path/assets/01-darkness.webp",
+      "dimensions": [
+        2752,
+        1536
+      ],
+      "scenes": [
+        1
+      ],
+      "delivery": "eightfold-path/book/images/wide/01-darkness-wide.jpg",
+      "key": "01-darkness",
+      "sourceSHA256": "b106550123fa2ee7b581749bf00f1be765c6d40ca9ce91bf697af86a78da04c2",
+      "sourceViewed": true,
+      "sourceNativeSize": [
+        2752,
+        1536
+      ],
+      "rawArtifact": "/workspace/generated_images/exec-9d5455c2-05ba-4967-956e-7fe640055b08.png",
+      "rawCopy": "/workspace/artifacts/eightfold-path-multilingual/art-early/01-darkness-round1-native.png",
+      "rawSHA256": "c992eb62c75f6a4ceaff9bdde20b4ca491b00cfe161b58fd4cb3352458b9cad1",
+      "rawCopySHA256": "c992eb62c75f6a4ceaff9bdde20b4ca491b00cfe161b58fd4cb3352458b9cad1",
+      "generatedNativeSize": [
+        1951,
+        806
+      ],
+      "cropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "deliveryPath": "eightfold-path/book/images/wide/01-darkness-wide.jpg",
+      "deliverySHA256": "f75d193478008c02a89e9e48159f2fe4b7e8e3d244f2d064e05f490f304f8b43",
+      "deliverySize": [
+        2612,
+        1080
+      ],
+      "bytes": 161333,
+      "encoding": {
+        "format": "JPEG",
+        "quality": 90,
+        "progressive": true,
+        "subsampling": "4:4:4"
+      },
+      "conversion": {
+        "operations": [
+          "open native PNG and convert RGB",
+          "crop integer box XYXY",
+          "resize Lanczos to 2612x1080",
+          "save JPEG quality90 progressive subsampling0"
+        ],
+        "sharpening": false,
+        "alphaComposite": false,
+        "pixelPainting": false,
+        "originalCenterPaste": false
+      },
+      "centralRegistration": {
+        "coordinateBasis": "original-aspect centered frame, percent0..100",
+        "deliveryXYWH": [
+          338.5,
+          0,
+          1935,
+          1080
+        ],
+        "originalAspect": 1.7916666666666667,
+        "wideScale": 1.3498708010335918,
+        "reviewPixelCropXYXY": [
+          338,
+          0,
+          2273,
+          1080
+        ]
+      },
+      "criticalRegions": [
+        {
+          "id": "left-eye",
+          "panel": null,
+          "percentXYXY": [
+            13.307,
+            38.06,
+            34.141,
+            66.866
+          ]
+        },
+        {
+          "id": "right-eye",
+          "panel": null,
+          "percentXYXY": [
+            65.557,
+            38.06,
+            86.474,
+            66.716
+          ]
+        }
+      ],
+      "inscriptions": [],
+      "creatorReview": {
+        "originalViewed": true,
+        "selectedNativeViewed": true,
+        "finalJPEGFullFrameViewed": true,
+        "finalJPEGCentralCropViewed": true,
+        "fullReviewPath": "/workspace/artifacts/eightfold-path-multilingual/art-early/01-darkness-final-full-review.png",
+        "centralReviewPath": "/workspace/artifacts/eightfold-path-multilingual/art-early/01-darkness-final-central-review.png",
+        "centralFullResolutionPath": "/workspace/artifacts/eightfold-path-multilingual/art-early/01-darkness-final-central.png",
+        "notes": "Only two yellow-green glowing eyes emerge from near-black darkness. No extra head/body/environment. Both eyes remain complete in central crop.",
+        "noBakedLinguisticText": true,
+        "singleContinuousFrameWithoutFogSeams": true,
+        "principalStoryCompleteInCentralCrop": true,
+        "anatomyAndPropOcclusionInspected": true,
+        "independentReview": "pending root review"
+      },
+      "promptReferenceChain": [
+        {
+          "round": 1,
+          "promptArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-early/01-darkness-round1.prompt.txt",
+          "promptSHA256": "bcbaaa488ef446516760c935b27905b85509fbf4265c9e3ec227d6a7defc7152",
+          "nativePNG": "/workspace/generated_images/exec-9d5455c2-05ba-4967-956e-7fe640055b08.png",
+          "nativeSHA256": "c992eb62c75f6a4ceaff9bdde20b4ca491b00cfe161b58fd4cb3352458b9cad1",
+          "nativeSize": [
+            1951,
+            806
+          ],
+          "references": [
+            {
+              "path": "/workspace/sutrazen-map/docs/eightfold-path/assets/01-darkness.webp",
+              "sha256": "b106550123fa2ee7b581749bf00f1be765c6d40ca9ce91bf697af86a78da04c2"
+            },
+            {
+              "path": "/workspace/sutrazen-map/twelve-links/book/images/wide/scene-09-wide.jpg",
+              "sha256": "752af7484fe2c85c5618e8dbc89880ed74c435fdd18cab441516675dd1d0fd72"
+            }
+          ],
+          "selected": true,
+          "rejectionReason": null
+        }
+      ],
+      "upstreamManifestSHA256": "89fbf86a27fab70b992584a7614d76009840fcc0da16bfd5e93714e79bc34ff8",
+      "nativeToDeliveryBitReconstruction": true,
+      "originalBytesPreserved": true,
+      "deliveryBytes": 161333,
+      "selectedFinalIndependentReview": {
+        "key": "01-darkness",
+        "result": "pass",
+        "selectedDeliverySHA256": "f75d193478008c02a89e9e48159f2fe4b7e8e3d244f2d064e05f490f304f8b43",
+        "receipt": "/workspace/artifacts/eightfold-path-multilingual/art-late/independent-early-review.json",
+        "receiptSHA256": "9a069bac41c99fe37c45efb9f078011afc91c996a3fe9e60e5b46875c0052c39"
+      }
+    },
+    {
+      "asset": 2,
+      "source": "docs/eightfold-path/assets/02-right-view.webp",
+      "originalRef": "../../docs/eightfold-path/assets/02-right-view.webp",
+      "dimensions": [
+        2752,
+        1536
+      ],
+      "scenes": [
+        2
+      ],
+      "delivery": "eightfold-path/book/images/wide/02-right-view-wide.jpg",
+      "key": "02-right-view",
+      "sourceSHA256": "aa32613ad536f88ffbe6725c5d258735caf1858257a71b7e5197644a065daab8",
+      "sourceViewed": true,
+      "sourceNativeSize": [
+        2752,
+        1536
+      ],
+      "rawArtifact": "/workspace/generated_images/exec-c06f9981-5868-498f-967c-c096e052bda2.png",
+      "rawCopy": "/workspace/artifacts/eightfold-path-multilingual/art-early/02-right-view-round1-native.png",
+      "rawSHA256": "0a9a98fd68356e81dfc1a562a19a10329ea40e60a7ef535673289e69193a0587",
+      "rawCopySHA256": "0a9a98fd68356e81dfc1a562a19a10329ea40e60a7ef535673289e69193a0587",
+      "generatedNativeSize": [
+        1951,
+        806
+      ],
+      "cropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "deliveryPath": "eightfold-path/book/images/wide/02-right-view-wide.jpg",
+      "deliverySHA256": "9d51314fb1833601430b66ba64affb286f9ec486513c74318e549e9cb213647c",
+      "deliverySize": [
+        2612,
+        1080
+      ],
+      "bytes": 1102661,
+      "encoding": {
+        "format": "JPEG",
+        "quality": 90,
+        "progressive": true,
+        "subsampling": "4:4:4"
+      },
+      "conversion": {
+        "operations": [
+          "open native PNG and convert RGB",
+          "crop integer box XYXY",
+          "resize Lanczos to 2612x1080",
+          "save JPEG quality90 progressive subsampling0"
+        ],
+        "sharpening": false,
+        "alphaComposite": false,
+        "pixelPainting": false,
+        "originalCenterPaste": false
+      },
+      "centralRegistration": {
+        "coordinateBasis": "original-aspect centered frame, percent0..100",
+        "deliveryXYWH": [
+          338.5,
+          0,
+          1935,
+          1080
+        ],
+        "originalAspect": 1.7916666666666667,
+        "wideScale": 1.3498708010335918,
+        "reviewPixelCropXYXY": [
+          338,
+          0,
+          2273,
+          1080
+        ]
+      },
+      "criticalRegions": [
+        {
+          "id": "rear-head-ears",
+          "panel": null,
+          "percentXYXY": [
+            67.474,
+            27.612,
+            86.641,
+            54.478
+          ]
+        },
+        {
+          "id": "visible-map-gripping-paw",
+          "panel": null,
+          "percentXYXY": [
+            60.974,
+            58.358,
+            68.307,
+            67.91
+          ]
+        },
+        {
+          "id": "parchment-map",
+          "panel": null,
+          "percentXYXY": [
+            58.224,
+            50.0,
+            71.724,
+            75.522
+          ]
+        },
+        {
+          "id": "single-tail",
+          "panel": null,
+          "percentXYXY": [
+            84.974,
+            56.119,
+            92.391,
+            77.612
+          ]
+        },
+        {
+          "id": "both-feet",
+          "panel": null,
+          "percentXYXY": [
+            68.641,
+            85.522,
+            85.641,
+            91.791
+          ]
+        },
+        {
+          "id": "far-stupa-and-base",
+          "panel": null,
+          "percentXYXY": [
+            9.391,
+            12.687,
+            26.307,
+            29.552
+          ]
+        }
+      ],
+      "inscriptions": [],
+      "creatorReview": {
+        "originalViewed": true,
+        "selectedNativeViewed": true,
+        "finalJPEGFullFrameViewed": true,
+        "finalJPEGCentralCropViewed": true,
+        "fullReviewPath": "/workspace/artifacts/eightfold-path-multilingual/art-early/02-right-view-final-full-review.png",
+        "centralReviewPath": "/workspace/artifacts/eightfold-path-multilingual/art-early/02-right-view-final-central-review.png",
+        "centralFullResolutionPath": "/workspace/artifacts/eightfold-path-multilingual/art-early/02-right-view-final-central.png",
+        "notes": "One rear-view orange kitten holds a coastline-only map on rocky near shore, facing sunrise and distant stupa. Original contains no raft. One near paw visibly grips map; far hand is plausibly occluded by map/body. Feet and tail are complete.",
+        "noBakedLinguisticText": true,
+        "singleContinuousFrameWithoutFogSeams": true,
+        "principalStoryCompleteInCentralCrop": true,
+        "anatomyAndPropOcclusionInspected": true,
+        "independentReview": "pending root review"
+      },
+      "promptReferenceChain": [
+        {
+          "round": 1,
+          "promptArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-early/02-right-view-round1.prompt.txt",
+          "promptSHA256": "93b8b81bb5ea611173746417eae472e14795730d12ebd759ead83240d734025b",
+          "nativePNG": "/workspace/generated_images/exec-c06f9981-5868-498f-967c-c096e052bda2.png",
+          "nativeSHA256": "0a9a98fd68356e81dfc1a562a19a10329ea40e60a7ef535673289e69193a0587",
+          "nativeSize": [
+            1951,
+            806
+          ],
+          "references": [
+            {
+              "path": "/workspace/sutrazen-map/docs/eightfold-path/assets/02-right-view.webp",
+              "sha256": "aa32613ad536f88ffbe6725c5d258735caf1858257a71b7e5197644a065daab8"
+            },
+            {
+              "path": "/workspace/sutrazen-map/twelve-links/book/images/wide/scene-09-wide.jpg",
+              "sha256": "752af7484fe2c85c5618e8dbc89880ed74c435fdd18cab441516675dd1d0fd72"
+            }
+          ],
+          "selected": true,
+          "rejectionReason": null
+        }
+      ],
+      "originalWordInspection": {
+        "map": "Only coastline, mountain and river symbols; no legible linguistic text."
+      },
+      "upstreamManifestSHA256": "89fbf86a27fab70b992584a7614d76009840fcc0da16bfd5e93714e79bc34ff8",
+      "nativeToDeliveryBitReconstruction": true,
+      "originalBytesPreserved": true,
+      "deliveryBytes": 1102661,
+      "selectedFinalIndependentReview": {
+        "key": "02-right-view",
+        "result": "pass",
+        "selectedDeliverySHA256": "9d51314fb1833601430b66ba64affb286f9ec486513c74318e549e9cb213647c",
+        "receipt": "/workspace/artifacts/eightfold-path-multilingual/art-late/independent-early-review.json",
+        "receiptSHA256": "9a069bac41c99fe37c45efb9f078011afc91c996a3fe9e60e5b46875c0052c39"
+      }
+    },
+    {
+      "asset": 3,
+      "source": "docs/eightfold-path/assets/03-right-intention.webp",
+      "originalRef": "../../docs/eightfold-path/assets/03-right-intention.webp",
+      "dimensions": [
+        1536,
+        864
+      ],
+      "scenes": [
+        3
+      ],
+      "delivery": "eightfold-path/book/images/wide/03-right-intention-wide.jpg",
+      "key": "03-right-intention",
+      "sourceSHA256": "dd7758875789ccdfc7f60984277d0545c5f33317c8c0493a1a16a18e27a3d526",
+      "sourceViewed": true,
+      "sourceNativeSize": [
+        1536,
+        864
+      ],
+      "rawArtifact": "/workspace/generated_images/exec-db338e13-c2eb-4461-acf9-17c00e5acf45.png",
+      "rawCopy": "/workspace/artifacts/eightfold-path-multilingual/art-early/03-right-intention-style-cleanup-native.png",
+      "rawSHA256": "918979b4a44e416e8184ed43416c16c4074bc0d7fa7a1aada97cbd39b2ffcd43",
+      "rawCopySHA256": "918979b4a44e416e8184ed43416c16c4074bc0d7fa7a1aada97cbd39b2ffcd43",
+      "generatedNativeSize": [
+        1950,
+        807
+      ],
+      "cropXYXY": [
+        0,
+        0,
+        1950,
+        806
+      ],
+      "deliveryPath": "eightfold-path/book/images/wide/03-right-intention-wide.jpg",
+      "deliverySHA256": "d8a669b398cba188c6f9b871dc7c41cd38ce83a8abc12de9045f6f316118023b",
+      "deliverySize": [
+        2612,
+        1080
+      ],
+      "bytes": 1195171,
+      "encoding": {
+        "format": "JPEG",
+        "quality": 90,
+        "progressive": true,
+        "subsampling": "4:4:4"
+      },
+      "conversion": {
+        "operations": [
+          "open native PNG and convert RGB",
+          "crop integer box XYXY",
+          "resize Lanczos to 2612x1080",
+          "save JPEG quality90 progressive subsampling0"
+        ],
+        "sharpening": false,
+        "alphaComposite": false,
+        "pixelPainting": false,
+        "originalCenterPaste": false
+      },
+      "centralRegistration": {
+        "coordinateBasis": "original-aspect centered frame, percent0..100",
+        "deliveryXYWH": [
+          346.0,
+          0,
+          1920,
+          1080
+        ],
+        "originalAspect": 1.7777777777777777,
+        "wideScale": 1.3604166666666666,
+        "reviewPixelCropXYXY": [
+          346,
+          0,
+          2266,
+          1080
+        ]
+      },
+      "criticalRegions": [
+        {
+          "id": "face",
+          "panel": null,
+          "percentXYXY": [
+            51.083,
+            29.926,
+            70.833,
+            48.593
+          ]
+        },
+        {
+          "id": "ears",
+          "panel": null,
+          "percentXYXY": [
+            51.0,
+            18.519,
+            70.5,
+            30.37
+          ]
+        },
+        {
+          "id": "compass",
+          "panel": null,
+          "percentXYXY": [
+            45.833,
+            46.667,
+            57.583,
+            64.444
+          ]
+        },
+        {
+          "id": "compass-supporting-paw",
+          "panel": null,
+          "percentXYXY": [
+            43.917,
+            52.444,
+            47.833,
+            62.963
+          ]
+        },
+        {
+          "id": "spear-gripping-paw",
+          "panel": null,
+          "percentXYXY": [
+            62.917,
+            53.481,
+            70.333,
+            62.963
+          ]
+        },
+        {
+          "id": "single-tail",
+          "panel": null,
+          "percentXYXY": [
+            70.25,
+            47.407,
+            77.833,
+            73.778
+          ]
+        },
+        {
+          "id": "both-feet",
+          "panel": null,
+          "percentXYXY": [
+            50.167,
+            77.185,
+            70.917,
+            83.556
+          ]
+        },
+        {
+          "id": "spear-leaf-tip",
+          "panel": null,
+          "percentXYXY": [
+            70.417,
+            16.741,
+            78.75,
+            39.556
+          ]
+        },
+        {
+          "id": "spear-upper-shaft",
+          "panel": null,
+          "percentXYXY": [
+            68.583,
+            37.037,
+            74.333,
+            53.037
+          ]
+        },
+        {
+          "id": "spear-lower-shaft",
+          "panel": null,
+          "percentXYXY": [
+            57.0,
+            62.074,
+            66.583,
+            84.444
+          ]
+        },
+        {
+          "id": "skull-and-crossbones",
+          "panel": null,
+          "percentXYXY": [
+            27.917,
+            44.741,
+            36.583,
+            54.815
+          ]
+        },
+        {
+          "id": "poison-left-flower",
+          "panel": null,
+          "percentXYXY": [
+            10.083,
+            67.259,
+            16.667,
+            76.741
+          ]
+        },
+        {
+          "id": "poison-main-flower",
+          "panel": null,
+          "percentXYXY": [
+            15.333,
+            65.778,
+            26.667,
+            81.63
+          ]
+        },
+        {
+          "id": "poison-right-flower",
+          "panel": null,
+          "percentXYXY": [
+            24.25,
+            74.963,
+            31.083,
+            83.259
+          ]
+        },
+        {
+          "id": "poison-left-leaves",
+          "panel": null,
+          "percentXYXY": [
+            10.75,
+            76.444,
+            20.083,
+            86.963
+          ]
+        },
+        {
+          "id": "poison-right-leaves",
+          "panel": null,
+          "percentXYXY": [
+            21.0,
+            81.185,
+            32.25,
+            88.296
+          ]
+        },
+        {
+          "id": "poison-left-vapor",
+          "panel": null,
+          "percentXYXY": [
+            13.333,
+            50.963,
+            17.5,
+            69.185
+          ]
+        },
+        {
+          "id": "poison-tall-vapor",
+          "panel": null,
+          "percentXYXY": [
+            17.583,
+            47.556,
+            21.833,
+            67.704
+          ]
+        },
+        {
+          "id": "poison-right-vapor",
+          "panel": null,
+          "percentXYXY": [
+            27.0,
+            66.222,
+            28.75,
+            77.037
+          ]
+        },
+        {
+          "id": "sign-short-grounded-post",
+          "panel": null,
+          "percentXYXY": [
+            29.667,
+            64.889,
+            34.25,
+            80.148
+          ]
+        }
+      ],
+      "inscriptions": [
+        {
+          "id": "poison-warning",
+          "exactOriginalText": "DANGER\nTOXIC",
+          "originalLines": [
+            "DANGER",
+            "TOXIC"
+          ],
+          "retainedUniversalSymbol": "skull and crossbones",
+          "blankBoxPercentXYXY": [
+            25.75,
+            55.556,
+            38.25,
+            63.556
+          ],
+          "labelCenterPercent": [
+            32.0,
+            59.556
+          ],
+          "alignment": "center",
+          "material": "plain light-tan wood under skull",
+          "note": "Realcleanlighttanwoodbeneathskull; conservativeboundsvisuallyrecheckedinstylecleanedfinal, sameblankboxandlabelcenterretaincorrectpaperplacement."
+        }
+      ],
+      "creatorReview": {
+        "originalViewed": true,
+        "selectedNativeViewed": true,
+        "finalJPEGFullFrameViewed": true,
+        "finalJPEGCentralCropViewed": true,
+        "fullReviewPath": "/workspace/artifacts/eightfold-path-multilingual/art-early/03-right-intention-final-full-review.png",
+        "centralReviewPath": "/workspace/artifacts/eightfold-path-multilingual/art-early/03-right-intention-final-central-review.png",
+        "centralFullResolutionPath": "/workspace/artifacts/eightfold-path-multilingual/art-early/03-right-intention-final-central.png",
+        "notes": "Finalstylecleanupfullframeandcentralcropactuallyviewedagainstold14429A. Clearlylightercleanergouachesurfaceswithstrongembossedtexturemarkedlyreduced. Broadleftquietzone[1,16,43,41] remainswoodlandonly;exact3flowers3wisps,skullblankwood/post/twogrips/compass/spear/tail/feetcomplete. Sameblankboxvisuallyverified;compactcoresre-measuredforthiscandidate.",
+        "noBakedLinguisticText": true,
+        "singleContinuousFrameWithoutFogSeams": true,
+        "principalStoryCompleteInCentralCrop": true,
+        "anatomyAndPropOcclusionInspected": true,
+        "independentReview": "pendingfinalstyle03independentbinding"
+      },
+      "promptReferenceChain": [
+        {
+          "round": 1,
+          "promptArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-early/03-right-intention-round1.prompt.txt",
+          "promptSHA256": "78ea0004d9bff9f4d9aad7bad42711ad461b1d7dccb8320e060979494d94e6f4",
+          "nativePNG": "/workspace/generated_images/exec-b1f49ad1-1980-4262-af55-fee592f0dae7.png",
+          "nativeSHA256": "0b9ed7b3dae0cac21622001a367ea7d4e52a7c3e6571b51158e88a90f9c17827",
+          "nativeSize": [
+            1951,
+            806
+          ],
+          "references": [
+            {
+              "path": "/workspace/sutrazen-map/docs/eightfold-path/assets/03-right-intention.webp",
+              "sha256": "dd7758875789ccdfc7f60984277d0545c5f33317c8c0493a1a16a18e27a3d526"
+            },
+            {
+              "path": "/workspace/sutrazen-map/twelve-links/book/images/wide/scene-09-wide.jpg",
+              "sha256": "752af7484fe2c85c5618e8dbc89880ed74c435fdd18cab441516675dd1d0fd72"
+            }
+          ],
+          "selected": false,
+          "rejectionReason": "Important subject outline crossed or approached original-aspect central crop; imagegen narrowed composition."
+        },
+        {
+          "round": 2,
+          "promptArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-early/03-right-intention-round2.prompt.txt",
+          "promptSHA256": "f1d9809b0b567dbb4bb33652eae31dc5fdd90b541ec9120222a930e8c2801f66",
+          "nativePNG": "/workspace/generated_images/exec-59a4b2c8-2ce6-431f-a974-15b5bb6ac8ce.png",
+          "nativeSHA256": "33036b7ba50018aaaba8d8686a69b5f70658e1a61dfe4aa3588dc78cb0471007",
+          "nativeSize": [
+            1950,
+            807
+          ],
+          "references": [
+            {
+              "path": "/workspace/generated_images/exec-b1f49ad1-1980-4262-af55-fee592f0dae7.png",
+              "sha256": "0b9ed7b3dae0cac21622001a367ea7d4e52a7c3e6571b51158e88a90f9c17827"
+            }
+          ],
+          "selected": false,
+          "rejectionReason": "Actual phone teaching text forced into narrowrightcolumn with ugly linebreaks; authorized lowerleftcluster relocation frees broadleftteachingzone."
+        },
+        {
+          "round": 3,
+          "promptArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-early/03-right-intention-round3.prompt.txt",
+          "promptSHA256": "1bc1282a53b0df51cfbe00caf471d3f3633ecbe4f5023528198c7ef6859e9935",
+          "nativePNG": "/workspace/generated_images/exec-ae9885eb-ad8e-42e2-96e9-7f951f815167.png",
+          "nativeSHA256": "9c23ba87aa93ed5261ada071ccac0523766e1606d07c9e56532fc3694badbe4c",
+          "nativeSize": [
+            1949,
+            807
+          ],
+          "references": [
+            {
+              "path": "/workspace/artifacts/eightfold-path-multilingual/art-early/03-right-intention-round2-native.png",
+              "sha256": "33036b7ba50018aaaba8d8686a69b5f70658e1a61dfe4aa3588dc78cb0471007"
+            }
+          ],
+          "selected": false,
+          "rejectionReason": "Teaching zone clear but post too low and extra vapor wisps."
+        },
+        {
+          "round": 4,
+          "promptArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-early/03-right-intention-round4.prompt.txt",
+          "promptSHA256": "6777ededd2f8f89cf3ad2d03860eb0fe50461f67e92f97b581c3c38b3843a415",
+          "nativePNG": "/workspace/generated_images/exec-37aa0ae9-1dcc-424f-af14-fc8b9ef51354.png",
+          "nativeSHA256": "677df0fd1578a8cdad6a0e4f0ac9855f473f6a7f0dff870e0a10826de0280748",
+          "nativeSize": [
+            1950,
+            807
+          ],
+          "references": [
+            {
+              "path": "/workspace/generated_images/exec-ae9885eb-ad8e-42e2-96e9-7f951f815167.png",
+              "sha256": "9c23ba87aa93ed5261ada071ccac0523766e1606d07c9e56532fc3694badbe4c"
+            }
+          ],
+          "selected": false,
+          "rejectionReason": "Upper post cap intruded into quiet teaching zone; extra wisps."
+        },
+        {
+          "round": 5,
+          "promptArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-early/03-right-intention-round5.prompt.txt",
+          "promptSHA256": "907f74cdab5474ea689dcc24d852421c28d0ad3d485372b68e890026e080fd58",
+          "nativePNG": "/workspace/generated_images/exec-b0e9c68a-1b4e-453e-a4c6-84b190098f97.png",
+          "nativeSHA256": "73a3822aae0877ed0b89a817a63c03ca7dd49b98ae2f5f81a0e13df556b1d984",
+          "nativeSize": [
+            1950,
+            807
+          ],
+          "references": [
+            {
+              "path": "/workspace/generated_images/exec-37aa0ae9-1dcc-424f-af14-fc8b9ef51354.png",
+              "sha256": "677df0fd1578a8cdad6a0e4f0ac9855f473f6a7f0dff870e0a10826de0280748"
+            }
+          ],
+          "selected": false,
+          "rejectionReason": "One extra vapor trail remained."
+        },
+        {
+          "round": 6,
+          "promptArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-early/03-right-intention-round6.prompt.txt",
+          "promptSHA256": "09b3ae9c6a08384af475013e0ce7c4ce4c6131e80d858d02608a86fbde00fea3",
+          "nativePNG": "/workspace/generated_images/exec-08a62ae3-0f26-4b3f-8d0d-636218387215.png",
+          "nativeSHA256": "20bc4c67b4e1d8c0e7c1f97e66275d63f65ea2d560894aff1d961b6fe6201170",
+          "nativeSize": [
+            1950,
+            807
+          ],
+          "references": [
+            {
+              "path": "/workspace/generated_images/exec-b0e9c68a-1b4e-453e-a4c6-84b190098f97.png",
+              "sha256": "73a3822aae0877ed0b89a817a63c03ca7dd49b98ae2f5f81a0e13df556b1d984"
+            }
+          ],
+          "selected": false,
+          "rejectionReason": "Removing vapor also removed a flower; must retain3flowers."
+        },
+        {
+          "round": 7,
+          "promptArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-early/03-right-intention-round7.prompt.txt",
+          "promptSHA256": "712f173f3218338abbf9a5cbf3d1407a67ee6a35d101fe8d08128e88dd2ce0c7",
+          "nativePNG": "/workspace/generated_images/exec-67025394-d324-4f9c-a184-4f5b0561371e.png",
+          "nativeSHA256": "74c5dccd5e456a03702c6dd3678eee53430c2f754cabe52bdcfcd42a799435fc",
+          "nativeSize": [
+            1950,
+            807
+          ],
+          "references": [
+            {
+              "path": "/workspace/generated_images/exec-08a62ae3-0f26-4b3f-8d0d-636218387215.png",
+              "sha256": "20bc4c67b4e1d8c0e7c1f97e66275d63f65ea2d560894aff1d961b6fe6201170"
+            }
+          ],
+          "selected": false,
+          "rejectionReason": "Post base still below requested80%height."
+        },
+        {
+          "round": 8,
+          "promptArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-early/03-right-intention-round8.prompt.txt",
+          "promptSHA256": "08ffee176623a6cc4a308351f6e2c140f6f41dded85ad4eb2385ff3779a38166",
+          "nativePNG": "/workspace/generated_images/exec-c52d6e2f-51b3-444a-b079-7a070d852181.png",
+          "nativeSHA256": "40b986fde4240b05cec390a4c241c91030986e02e9c581ed883238af238f477e",
+          "nativeSize": [
+            1950,
+            807
+          ],
+          "references": [
+            {
+              "path": "/workspace/generated_images/exec-67025394-d324-4f9c-a184-4f5b0561371e.png",
+              "sha256": "74c5dccd5e456a03702c6dd3678eee53430c2f754cabe52bdcfcd42a799435fc"
+            }
+          ],
+          "selected": false,
+          "rejectionReason": "Rootactualfullviewfoundrepetitiveembossedlozengetextureheavierthanapprovedstyle; ONEcomparisoncleanupauthorizedandcleanercandidateapproved."
+        },
+        {
+          "round": 9,
+          "purpose": "ONEstylecleanupcomparisonapprovedbyroot",
+          "promptArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-early/03-right-intention-style-comparison.prompt.txt",
+          "promptSHA256": "0ab38d3d29747b0871c07cdc206fbb2c2a7bcb3cb1643ad7437b54633a718c0b",
+          "nativePNG": "/workspace/generated_images/exec-db338e13-c2eb-4461-acf9-17c00e5acf45.png",
+          "nativeSHA256": "918979b4a44e416e8184ed43416c16c4074bc0d7fa7a1aada97cbd39b2ffcd43",
+          "nativeSize": [
+            1950,
+            807
+          ],
+          "references": [
+            {
+              "path": "/workspace/sutrazen-map/eightfold-path/book/images/wide/08-right-livelihood-wide.jpg",
+              "sha256": "06fd3d952c0b67572570cbe7343aa82729fb503e8fa5d07dad70c31dae222236"
+            },
+            {
+              "path": "/workspace/sutrazen-map/docs/eightfold-path/assets/03-right-intention.webp",
+              "sha256": "dd7758875789ccdfc7f60984277d0545c5f33317c8c0493a1a16a18e27a3d526"
+            },
+            {
+              "path": "/workspace/artifacts/eightfold-path-multilingual/art-early/03-approved-layout-reference.png",
+              "sha256": "9ba3fada8896141a27dbe977c32a3d167669e1384a86fc64c380bf12efe0b242"
+            }
+          ],
+          "selected": true,
+          "rejectionReason": null
+        }
+      ],
+      "quietTeachingLabelCandidates": [
+        {
+          "percentXYXY": [
+            1,
+            16,
+            43,
+            41
+          ],
+          "note": "Broad continuous woodland-only teaching zone. No sign/post/skull/poisonflower/leaf/purplevapor or character in rectangle. Actual4languageHTML fit remains runtimeQA."
+        }
+      ],
+      "originalWordInspection": {
+        "compass": "Eight-point rose, red/blue needle and tick marks; no legible cardinal letters.",
+        "sign": "DANGER / TOXIC"
+      },
+      "targetedRevision": {
+        "reason": "Actual phone p12 teaching text broke terms/Englishwords in narrowrightcolumn despite zero-overlapmath.",
+        "previousDeliverySHA256": "1b72cd375d860f06058db631479f2c0e659d29a1b747d936d719f38bcc3b1999",
+        "quietLeftCentralPercentXYXY": [
+          1,
+          16,
+          43,
+          41
+        ],
+        "boardCentralPercentXYXY": [
+          24.7,
+          44,
+          39.1,
+          65
+        ],
+        "postGroundedBeforeCentralY": 80,
+        "poisonFlowers": 3,
+        "purpleVaporWisps": 3,
+        "unchangedStory": "Onecat,face,compass,two naturalpawgrips,spear,tail,feet retained in sameproportions/positions; generated brushpixels not claimed byte-identical.",
+        "scope": "03only; no05file/manifestrowwrites"
+      },
+      "styleCleanup": {
+        "comparisonOnlyOneCandidate": true,
+        "previousDeliverySHA256": "14429a8373b383fed4f7e7ad411e99bb7df191b2ae5d992cc11d583607b1fb53",
+        "selectedDeliverySHA256": "d8a669b398cba188c6f9b871dc7c41cd38ce83a8abc12de9045f6f316118023b",
+        "approval": "Rootviewedactualfullcandidateandexplicitlyapprovedselection.",
+        "actualComparison": "Embossedlozenge/crunchyhalosmarkedlyreducedacrossface/robe/ground; thinnerfaintpainttexture remains. Exactsamequietleftlayout/3flowers3wisps/skullblank/grips/completecentralstoryretained.",
+        "comparisonArtifacts": [
+          "/workspace/artifacts/eightfold-path-multilingual/art-early/03-style-face-before-left-after-right.png",
+          "/workspace/artifacts/eightfold-path-multilingual/art-early/03-style-ground-before-left-after-right.png"
+        ],
+        "originalStyleReference": "/workspace/sutrazen-map/eightfold-path/book/images/wide/08-right-livelihood-wide.jpg"
+      },
+      "upstreamManifestSHA256": "89fbf86a27fab70b992584a7614d76009840fcc0da16bfd5e93714e79bc34ff8",
+      "nativeToDeliveryBitReconstruction": true,
+      "originalBytesPreserved": true,
+      "deliveryBytes": 1195171,
+      "selectedFinalIndependentReview": {
+        "key": "03-right-intention",
+        "result": "pass",
+        "selectedDeliverySHA256": "d8a669b398cba188c6f9b871dc7c41cd38ce83a8abc12de9045f6f316118023b",
+        "receipt": "/workspace/artifacts/eightfold-path-multilingual/art-late/independent-03-style-final-review.json",
+        "receiptSHA256": "96645409b990c4bcf4bbdac3e33d675d9028fb1adb2408c8a1418b856abf425f"
+      }
+    },
+    {
+      "asset": 4,
+      "source": "docs/eightfold-path/assets/04-unwholesome-actions.webp",
+      "originalRef": "../../docs/eightfold-path/assets/04-unwholesome-actions.webp",
+      "dimensions": [
+        2752,
+        1536
+      ],
+      "scenes": [
+        4
+      ],
+      "delivery": "eightfold-path/book/images/wide/04-unwholesome-actions-wide.jpg",
+      "key": "04-unwholesome-actions",
+      "sourceSHA256": "d2f5553f2f2912fc2bb11453474cf763aa03e1efe09c5a3089851d526697a725",
+      "sourceViewed": true,
+      "sourceNativeSize": [
+        2752,
+        1536
+      ],
+      "rawArtifact": "/workspace/generated_images/exec-a1624042-2255-44d1-bef6-7d8a2333ebfb.png",
+      "rawCopy": "/workspace/artifacts/eightfold-path-multilingual/art-early/04-unwholesome-actions-round6-native.png",
+      "rawSHA256": "271645f62be40fdc943cdb36c8a964a8258c248cc15c2a8d12a1ce90c096288f",
+      "rawCopySHA256": "271645f62be40fdc943cdb36c8a964a8258c248cc15c2a8d12a1ce90c096288f",
+      "generatedNativeSize": [
+        1951,
+        806
+      ],
+      "cropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "deliveryPath": "eightfold-path/book/images/wide/04-unwholesome-actions-wide.jpg",
+      "deliverySHA256": "426479bed2d304f0204f2ac09308ebcd5906eacda07e62efddded5a762340402",
+      "deliverySize": [
+        2612,
+        1080
+      ],
+      "bytes": 1265684,
+      "encoding": {
+        "format": "JPEG",
+        "quality": 90,
+        "progressive": true,
+        "subsampling": "4:4:4"
+      },
+      "conversion": {
+        "operations": [
+          "open native PNG and convert RGB",
+          "crop integer box XYXY",
+          "resize Lanczos to 2612x1080",
+          "save JPEG quality90 progressive subsampling0"
+        ],
+        "sharpening": false,
+        "alphaComposite": false,
+        "pixelPainting": false,
+        "originalCenterPaste": false
+      },
+      "centralRegistration": {
+        "coordinateBasis": "original-aspect centered frame, percent0..100",
+        "deliveryXYWH": [
+          338.5,
+          0,
+          1935,
+          1080
+        ],
+        "originalAspect": 1.7916666666666667,
+        "wideScale": 1.3498708010335918,
+        "reviewPixelCropXYXY": [
+          338,
+          0,
+          2273,
+          1080
+        ]
+      },
+      "criticalRegions": [
+        {
+          "id": "tl-cat-face",
+          "panel": "tl",
+          "percentXYXY": [
+            8.224,
+            18.507,
+            16.307,
+            30.746
+          ]
+        },
+        {
+          "id": "tl-axe-gripping-paws",
+          "panel": "tl",
+          "percentXYXY": [
+            12.224,
+            32.537,
+            16.724,
+            36.866
+          ]
+        },
+        {
+          "id": "tl-cat-tail",
+          "panel": "tl",
+          "percentXYXY": [
+            3.891,
+            24.179,
+            8.391,
+            35.522
+          ]
+        },
+        {
+          "id": "tl-cat-feet",
+          "panel": "tl",
+          "percentXYXY": [
+            5.641,
+            39.254,
+            14.974,
+            42.388
+          ]
+        },
+        {
+          "id": "tl-axe",
+          "panel": "tl",
+          "percentXYXY": [
+            14.891,
+            26.567,
+            23.974,
+            36.418
+          ]
+        },
+        {
+          "id": "tl-cut-log",
+          "panel": "tl",
+          "percentXYXY": [
+            17.391,
+            34.627,
+            32.474,
+            43.881
+          ]
+        },
+        {
+          "id": "tl-red-x",
+          "panel": "tl",
+          "percentXYXY": [
+            36.807,
+            32.388,
+            43.224,
+            39.552
+          ]
+        },
+        {
+          "id": "tl-sign-short-grounded-post",
+          "panel": "tl",
+          "percentXYXY": [
+            38.391,
+            41.493,
+            41.307,
+            46.866
+          ]
+        },
+        {
+          "id": "tr-cat-face",
+          "panel": "tr",
+          "percentXYXY": [
+            82.391,
+            13.582,
+            91.891,
+            28.507
+          ]
+        },
+        {
+          "id": "tr-cheek-paws",
+          "panel": "tr",
+          "percentXYXY": [
+            82.891,
+            24.478,
+            90.307,
+            31.343
+          ]
+        },
+        {
+          "id": "tr-cat-tail",
+          "panel": "tr",
+          "percentXYXY": [
+            91.141,
+            24.776,
+            95.141,
+            33.881
+          ]
+        },
+        {
+          "id": "tr-cat-feet",
+          "panel": "tr",
+          "percentXYXY": [
+            83.391,
+            37.463,
+            91.141,
+            40.896
+          ]
+        },
+        {
+          "id": "tr-nest-eggs-shells",
+          "panel": "tr",
+          "percentXYXY": [
+            65.057,
+            31.045,
+            81.974,
+            43.582
+          ]
+        },
+        {
+          "id": "tr-broken-tree-cut-end",
+          "panel": "tr",
+          "percentXYXY": [
+            60.974,
+            26.716,
+            72.141,
+            37.761
+          ]
+        },
+        {
+          "id": "bl-bear-face",
+          "panel": "bl",
+          "percentXYXY": [
+            9.891,
+            58.657,
+            17.807,
+            71.94
+          ]
+        },
+        {
+          "id": "bl-bear-pointing-paw",
+          "panel": "bl",
+          "percentXYXY": [
+            13.807,
+            71.791,
+            20.224,
+            77.612
+          ]
+        },
+        {
+          "id": "bl-bear-feet",
+          "panel": "bl",
+          "percentXYXY": [
+            3.391,
+            89.254,
+            13.891,
+            93.134
+          ]
+        },
+        {
+          "id": "bl-bear-lower-paw",
+          "panel": "bl",
+          "percentXYXY": [
+            12.807,
+            79.851,
+            14.557,
+            86.567
+          ]
+        },
+        {
+          "id": "bl-cat-face",
+          "panel": "bl",
+          "percentXYXY": [
+            25.224,
+            66.119,
+            32.891,
+            78.209
+          ]
+        },
+        {
+          "id": "bl-cat-raised-paw",
+          "panel": "bl",
+          "percentXYXY": [
+            22.057,
+            73.881,
+            25.474,
+            80.0
+          ]
+        },
+        {
+          "id": "bl-axe-holding-paw",
+          "panel": "bl",
+          "percentXYXY": [
+            30.307,
+            82.09,
+            32.641,
+            87.313
+          ]
+        },
+        {
+          "id": "bl-axe-blade",
+          "panel": "bl",
+          "percentXYXY": [
+            26.807,
+            82.985,
+            30.057,
+            90.149
+          ]
+        },
+        {
+          "id": "bl-axe-handle",
+          "panel": "bl",
+          "percentXYXY": [
+            29.807,
+            84.776,
+            33.807,
+            88.657
+          ]
+        },
+        {
+          "id": "bl-cat-feet",
+          "panel": "bl",
+          "percentXYXY": [
+            23.807,
+            90.299,
+            32.141,
+            93.284
+          ]
+        },
+        {
+          "id": "br-sleeping-cat-face",
+          "panel": "br",
+          "percentXYXY": [
+            78.974,
+            71.493,
+            86.974,
+            82.537
+          ]
+        },
+        {
+          "id": "br-blanket-edge-paws",
+          "panel": "br",
+          "percentXYXY": [
+            78.057,
+            80.149,
+            85.141,
+            85.224
+          ]
+        },
+        {
+          "id": "br-bed-end-posts",
+          "panel": "br",
+          "percentXYXY": [
+            67.807,
+            88.06,
+            92.474,
+            98.209
+          ]
+        },
+        {
+          "id": "br-dream-eggs",
+          "panel": "br",
+          "percentXYXY": [
+            67.307,
+            57.91,
+            80.474,
+            71.642
+          ]
+        },
+        {
+          "id": "br-dream-bear-head",
+          "panel": "br",
+          "percentXYXY": [
+            83.807,
+            57.463,
+            93.974,
+            71.642
+          ]
+        }
+      ],
+      "inscriptions": [
+        {
+          "id": "no-tree-cutting",
+          "exactOriginalText": "禁止砍伐",
+          "originalLines": [
+            "禁止砍伐"
+          ],
+          "retainedUniversalSymbol": "red X below blank area",
+          "blankBoxPercentXYXY": [
+            34.141,
+            24.627,
+            45.307,
+            31.194
+          ],
+          "labelCenterPercent": [
+            39.724000000000004,
+            27.9105
+          ],
+          "alignment": "center",
+          "material": "plain cream paper inset of wooden sign",
+          "panel": "tl",
+          "note": "Real blank upper paper after authorized whole-sign relocation. English can use2lines; literal-paper bounds exclude lower redX. Actual multilingual browser fit remains separate QA."
+        }
+      ],
+      "creatorReview": {
+        "originalViewed": true,
+        "selectedNativeViewed": true,
+        "finalJPEGFullFrameViewed": true,
+        "finalJPEGCentralCropViewed": true,
+        "fullReviewPath": "/workspace/artifacts/eightfold-path-multilingual/art-early/04-unwholesome-actions-final-full-review.png",
+        "centralReviewPath": "/workspace/artifacts/eightfold-path-multilingual/art-early/04-unwholesome-actions-final-central-review.png",
+        "centralFullResolutionPath": "/workspace/artifacts/eightfold-path-multilingual/art-early/04-unwholesome-actions-final-central.png",
+        "notes": "Round6 targeted sign relocation follows actual phone caption/label collision: whole board moved right/down to central approximatelyx33..46.5,y22.5..42; short post grounded by47%, before horizontal divider. Blank paper sits above separate lower redX. Full log restored to approved long silhouette, clear gap from board; axe/cat/grips untouched in story/pose/placement. Other3panels retain their actors/props/story/placement, without pixel-identity claim for model-rendered brushwork. One cat per panel. Bear only lower-left and lower-right dream head. Eggs/shells non-graphic.",
+        "noBakedLinguisticText": true,
+        "singleContinuousFrameWithoutFogSeams": true,
+        "principalStoryCompleteInCentralCrop": true,
+        "anatomyAndPropOcclusionInspected": true,
+        "independentReview": "pending root review"
+      },
+      "promptReferenceChain": [
+        {
+          "round": 1,
+          "promptArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-early/04-unwholesome-actions-round1.prompt.txt",
+          "promptSHA256": "e19b75cb2dcc95ad043407c88d6cddd5d7060ae2329ec4c7e394077cf3bb5a35",
+          "nativePNG": "/workspace/generated_images/exec-04d36d90-074c-497f-8b31-421c5152e07f.png",
+          "nativeSHA256": "448bd1a7c187e3133c8ac4d6e079ddc681618fc5060120a7e80744aa6b0ce5dd",
+          "nativeSize": [
+            1951,
+            806
+          ],
+          "references": [
+            {
+              "path": "/workspace/sutrazen-map/docs/eightfold-path/assets/04-unwholesome-actions.webp",
+              "sha256": "d2f5553f2f2912fc2bb11453474cf763aa03e1efe09c5a3089851d526697a725"
+            },
+            {
+              "path": "/workspace/sutrazen-map/twelve-links/book/images/wide/scene-09-wide.jpg",
+              "sha256": "752af7484fe2c85c5618e8dbc89880ed74c435fdd18cab441516675dd1d0fd72"
+            }
+          ],
+          "selected": false,
+          "rejectionReason": "Important subject outline crossed or approached original-aspect central crop; imagegen narrowed composition."
+        },
+        {
+          "round": 2,
+          "promptArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-early/04-unwholesome-actions-round2.prompt.txt",
+          "promptSHA256": "fc02c8cc7989983f951f559a29293bf1ee8d9f8dc63430a37207c3d1f24b87b2",
+          "nativePNG": "/workspace/generated_images/exec-a5569d50-a5c1-4308-9bb2-040d8a26be1d.png",
+          "nativeSHA256": "f00794df37e0246e9582e1e98209668491df42f12aec1e5232271fc34c9319b7",
+          "nativeSize": [
+            1951,
+            806
+          ],
+          "references": [
+            {
+              "path": "/workspace/generated_images/exec-04d36d90-074c-497f-8b31-421c5152e07f.png",
+              "sha256": "448bd1a7c187e3133c8ac4d6e079ddc681618fc5060120a7e80744aa6b0ce5dd"
+            }
+          ],
+          "selected": false,
+          "rejectionReason": "Art itself accepted initially; actual4languagephone caption avoidance later pushed literal-paper label onto redX, requiring authorized whole-sign relocation."
+        },
+        {
+          "round": 3,
+          "promptArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-early/04-unwholesome-actions-round3.prompt.txt",
+          "promptSHA256": "ff674cdcb6962347640e9a76e3c4188b18bfeba0823c38753b87b9b68cc7e8f4",
+          "nativePNG": "/workspace/generated_images/exec-c0e3a6b3-e27e-45af-a574-aa44e90c42e8.png",
+          "nativeSHA256": "aba1404e7fe38108d5e5f3b72b3a69e2ad1ec88c74327c632a6c88557a81ea2c",
+          "nativeSize": [
+            1951,
+            806
+          ],
+          "references": [
+            {
+              "path": "/workspace/artifacts/eightfold-path-multilingual/art-early/04-unwholesome-actions-round2-native.png",
+              "sha256": "f00794df37e0246e9582e1e98209668491df42f12aec1e5232271fc34c9319b7"
+            }
+          ],
+          "selected": false,
+          "rejectionReason": "Sign still too high/left and log shortened."
+        },
+        {
+          "round": 4,
+          "promptArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-early/04-unwholesome-actions-round4.prompt.txt",
+          "promptSHA256": "49bb946cfe5eb509875b7002960fa8f6abeb95c56f321c4d28b208805a6aa3f1",
+          "nativePNG": "/workspace/generated_images/exec-433dcf73-5bd7-4c53-8dac-88d89d40f1d6.png",
+          "nativeSHA256": "009384b9b2d531d905dee918250f35f49cbb18d0bb00638508a1260b1a54ce13",
+          "nativeSize": [
+            1951,
+            806
+          ],
+          "references": [
+            {
+              "path": "/workspace/artifacts/eightfold-path-multilingual/art-early/04-unwholesome-actions-round2-native.png",
+              "sha256": "f00794df37e0246e9582e1e98209668491df42f12aec1e5232271fc34c9319b7"
+            },
+            {
+              "path": "/workspace/generated_images/exec-c0e3a6b3-e27e-45af-a574-aa44e90c42e8.png",
+              "sha256": "aba1404e7fe38108d5e5f3b72b3a69e2ad1ec88c74327c632a6c88557a81ea2c"
+            }
+          ],
+          "selected": false,
+          "rejectionReason": "Sign at correct height but too farleft; log shortened."
+        },
+        {
+          "round": 5,
+          "promptArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-early/04-unwholesome-actions-round5.prompt.txt",
+          "promptSHA256": "fc944da1d9524f93f7fb829c1714faf8923a9c3ef53ad1c295d16c70f77d4814",
+          "nativePNG": "/workspace/generated_images/exec-576b6cac-cccd-403d-9347-2146e52978e4.png",
+          "nativeSHA256": "ca992fffc2c2ec4899a72c38908e8438743f71181a7c7065e5fcf7f0df380d06",
+          "nativeSize": [
+            1951,
+            806
+          ],
+          "references": [
+            {
+              "path": "/workspace/artifacts/eightfold-path-multilingual/art-early/04-sign-position-constraint-guide.png",
+              "sha256": "dc692c2c7f1e6026e2d27aef4712f54664bccd1926e766739a22037b9543d82c"
+            },
+            {
+              "path": "/workspace/artifacts/eightfold-path-multilingual/art-early/04-unwholesome-actions-round2-native.png",
+              "sha256": "f00794df37e0246e9582e1e98209668491df42f12aec1e5232271fc34c9319b7"
+            }
+          ],
+          "selected": false,
+          "rejectionReason": "Sign upper paper remained too high and board larger than requested."
+        },
+        {
+          "round": 6,
+          "promptArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-early/04-unwholesome-actions-round6.prompt.txt",
+          "promptSHA256": "037dda0a0e1e90f2a37dd66b0b426e51a7f00efe94181019c5a05e4180bb02dc",
+          "nativePNG": "/workspace/generated_images/exec-a1624042-2255-44d1-bef6-7d8a2333ebfb.png",
+          "nativeSHA256": "271645f62be40fdc943cdb36c8a964a8258c248cc15c2a8d12a1ce90c096288f",
+          "nativeSize": [
+            1951,
+            806
+          ],
+          "references": [
+            {
+              "path": "/workspace/generated_images/exec-433dcf73-5bd7-4c53-8dac-88d89d40f1d6.png",
+              "sha256": "009384b9b2d531d905dee918250f35f49cbb18d0bb00638508a1260b1a54ce13"
+            }
+          ],
+          "selected": true,
+          "rejectionReason": null
+        }
+      ],
+      "targetedRevision": {
+        "reason": "Actual phone caption avoidance pushed4language sign label onto redX.",
+        "previousDeliverySHA256": "277d70bedebe4c5c88e11b67907f16c6715f903f987790d15b05999285e1bee4",
+        "wholeBoardCentralPercentXYXY": [
+          33,
+          22.5,
+          46.5,
+          42
+        ],
+        "shortPostEndsBeforeCentralY": 47,
+        "storyObjectsUnaffected": "All actor counts/poses/paws/tails/axe/full log andother3panel stories retained; generated brushpixels not claimed byte-identical.",
+        "guideDisclosure": "Round5 used analytical magenta target and cyan protected-log outline guide only; no annotated pixels composited into delivery."
+      },
+      "panelGrid": {
+        "verticalCenterPercent": 50,
+        "horizontalCenterPercent": 50,
+        "lineColor": "cream with dark edge",
+        "panelCount": 4,
+        "panelOrder": [
+          "tl",
+          "tr",
+          "bl",
+          "br"
+        ],
+        "outerWings": "Only the outer environment of left/right panels extends; no extra panel or subject."
+      },
+      "upstreamManifestSHA256": "89fbf86a27fab70b992584a7614d76009840fcc0da16bfd5e93714e79bc34ff8",
+      "nativeToDeliveryBitReconstruction": true,
+      "originalBytesPreserved": true,
+      "deliveryBytes": 1265684,
+      "selectedFinalIndependentReview": {
+        "key": "04-unwholesome-actions",
+        "result": "pass",
+        "selectedDeliverySHA256": "426479bed2d304f0204f2ac09308ebcd5906eacda07e62efddded5a762340402",
+        "receipt": "/workspace/artifacts/eightfold-path-multilingual/art-late/independent-early-review.json",
+        "receiptSHA256": "9a069bac41c99fe37c45efb9f078011afc91c996a3fe9e60e5b46875c0052c39"
+      }
+    },
+    {
+      "asset": 5,
+      "source": "docs/eightfold-path/assets/05-wholesome-actions.webp",
+      "originalRef": "../../docs/eightfold-path/assets/05-wholesome-actions.webp",
+      "dimensions": [
+        2752,
+        1536
+      ],
+      "scenes": [
+        5,
+        6
+      ],
+      "delivery": "eightfold-path/book/images/wide/05-wholesome-actions-wide.jpg",
+      "key": "05-wholesome-actions",
+      "sourceSHA256": "bac93ea7f3eecaf12efbabbd8d219d0007dc8cd4024b9d8eea334db8ac4f10a4",
+      "sourceViewed": true,
+      "sourceNativeSize": [
+        2752,
+        1536
+      ],
+      "rawArtifact": "/workspace/generated_images/exec-8f0db125-b3fb-4176-9e50-8f53022baa97.png",
+      "rawCopy": "/workspace/artifacts/eightfold-path-multilingual/art-late/05-style-cleanup/candidate-native.png",
+      "rawSHA256": "df97938a3ab69bf2a856f5e0e8a6fff5a8ef9011a9c39b2a070e8b8648e4cb97",
+      "rawCopySHA256": "df97938a3ab69bf2a856f5e0e8a6fff5a8ef9011a9c39b2a070e8b8648e4cb97",
+      "generatedNativeSize": [
+        1951,
+        806
+      ],
+      "cropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "deliveryPath": "eightfold-path/book/images/wide/05-wholesome-actions-wide.jpg",
+      "deliverySHA256": "d93db3be7ef74a3bb5f8dd6d1015b7e3cb932e44359abbe54845e8bd015144b5",
+      "deliverySize": [
+        2612,
+        1080
+      ],
+      "bytes": 1277044,
+      "encoding": {
+        "format": "JPEG",
+        "quality": 90,
+        "progressive": true,
+        "subsampling": "4:4:4"
+      },
+      "conversion": {
+        "operations": [
+          "open selected imagegen native PNG1951x806",
+          "exact integer cropXYXY[1,0,1950,806]",
+          "Lanczos resize to2612x1080",
+          "progressive JPEGquality90subsampling0"
+        ],
+        "sharpening": false,
+        "alphaComposite": false,
+        "pixelPainting": false,
+        "originalCenterPaste": false
+      },
+      "centralRegistration": {
+        "coordinateBasis": "original-aspect centered frame, percent0..100",
+        "deliveryXYWH": [
+          338.5,
+          0,
+          1935,
+          1080
+        ],
+        "originalAspect": 1.7916666666666667,
+        "wideScale": 1.3498708010335918,
+        "reviewPixelCropXYXY": [
+          338,
+          0,
+          2274,
+          1080
+        ],
+        "reviewCropDisclosure": "1936px enclosing floor/ceil around exact mathematical1935px frame338.5..2273.5; direct decoded selectedJPEG, no review resampling."
+      },
+      "criticalRegions": [
+        {
+          "id": "tl-bear-face",
+          "panel": "tl",
+          "percentXYXY": [
+            15.168,
+            17.13,
+            20.698,
+            26.389
+          ]
+        },
+        {
+          "id": "tl-bear-paws",
+          "panel": "tl",
+          "percentXYXY": [
+            8.243,
+            28.519,
+            16.512,
+            35.0
+          ]
+        },
+        {
+          "id": "tl-bear-feet",
+          "panel": "tl",
+          "percentXYXY": [
+            5.142,
+            40.463,
+            15.168,
+            44.444
+          ]
+        },
+        {
+          "id": "tl-bowing-cat-face",
+          "panel": "tl",
+          "percentXYXY": [
+            19.199,
+            23.704,
+            28.243,
+            35.278
+          ]
+        },
+        {
+          "id": "tl-clasped-apology-paws",
+          "panel": "tl",
+          "percentXYXY": [
+            24.522,
+            34.074,
+            28.656,
+            38.426
+          ]
+        },
+        {
+          "id": "tl-cat-tail",
+          "panel": "tl",
+          "percentXYXY": [
+            31.447,
+            28.889,
+            34.134,
+            39.444
+          ]
+        },
+        {
+          "id": "tl-cat-feet",
+          "panel": "tl",
+          "percentXYXY": [
+            25.349,
+            41.019,
+            31.55,
+            43.981
+          ]
+        },
+        {
+          "id": "tr-cat-face",
+          "panel": "tr",
+          "percentXYXY": [
+            78.641,
+            15.373,
+            88.974,
+            28.955
+          ]
+        },
+        {
+          "id": "tr-branch-gripping-paws",
+          "panel": "tr",
+          "percentXYXY": [
+            78.641,
+            32.239,
+            87.057,
+            36.567
+          ]
+        },
+        {
+          "id": "tr-fallen-branch-bundle",
+          "panel": "tr",
+          "percentXYXY": [
+            75.974,
+            28.507,
+            89.474,
+            36.567
+          ]
+        },
+        {
+          "id": "tr-cat-tail",
+          "panel": "tr",
+          "percentXYXY": [
+            88.641,
+            27.463,
+            92.724,
+            38.955
+          ]
+        },
+        {
+          "id": "tr-cat-feet",
+          "panel": "tr",
+          "percentXYXY": [
+            80.557,
+            41.045,
+            89.141,
+            44.328
+          ]
+        },
+        {
+          "id": "bl-cat-face",
+          "panel": "bl",
+          "percentXYXY": [
+            21.141,
+            63.134,
+            29.974,
+            78.209
+          ]
+        },
+        {
+          "id": "bl-raised-open-paw",
+          "panel": "bl",
+          "percentXYXY": [
+            16.474,
+            75.075,
+            19.974,
+            81.194
+          ]
+        },
+        {
+          "id": "bl-chest-paw",
+          "panel": "bl",
+          "percentXYXY": [
+            24.807,
+            80.896,
+            28.474,
+            85.373
+          ]
+        },
+        {
+          "id": "bl-cat-tail",
+          "panel": "bl",
+          "percentXYXY": [
+            29.807,
+            78.358,
+            34.307,
+            89.254
+          ]
+        },
+        {
+          "id": "bl-cat-feet",
+          "panel": "bl",
+          "percentXYXY": [
+            20.807,
+            89.552,
+            29.474,
+            93.433
+          ]
+        },
+        {
+          "id": "bl-green-caterpillar",
+          "panel": "bl",
+          "percentXYXY": [
+            6.391,
+            72.537,
+            14.391,
+            82.985
+          ]
+        },
+        {
+          "id": "bl-fallen-log",
+          "panel": "bl",
+          "percentXYXY": [
+            1.391,
+            81.94,
+            18.474,
+            93.433
+          ]
+        },
+        {
+          "id": "bl-safely-sheathed-tool",
+          "panel": "bl",
+          "percentXYXY": [
+            28.641,
+            71.791,
+            32.057,
+            83.881
+          ]
+        },
+        {
+          "id": "br-sleeping-cat-face",
+          "panel": "br",
+          "percentXYXY": [
+            81.057,
+            63.881,
+            91.141,
+            77.463
+          ]
+        },
+        {
+          "id": "br-left-blanket-paw",
+          "panel": "br",
+          "percentXYXY": [
+            79.141,
+            73.582,
+            81.974,
+            77.761
+          ]
+        },
+        {
+          "id": "br-right-blanket-paw",
+          "panel": "br",
+          "percentXYXY": [
+            86.641,
+            77.164,
+            89.474,
+            81.343
+          ]
+        },
+        {
+          "id": "br-bed-end-and-posts",
+          "panel": "br",
+          "percentXYXY": [
+            69.141,
+            83.731,
+            94.974,
+            95.821
+          ]
+        }
+      ],
+      "inscriptions": [],
+      "creatorReview": {
+        "originalViewed": true,
+        "selectedNativeViewed": true,
+        "finalJPEGFullFrameViewed": true,
+        "finalJPEGCentralCropViewed": true,
+        "externalFullAndCentralViewedBeforeRepositoryOverwrite": true,
+        "fullReviewPath": "/workspace/sutrazen-map/eightfold-path/book/images/wide/05-wholesome-actions-wide.jpg",
+        "centralReviewPath": "/workspace/artifacts/eightfold-path-multilingual/art-late/05-style-cleanup/installed-central.png",
+        "centralFullResolutionPath": "/workspace/artifacts/eightfold-path-multilingual/art-late/05-style-cleanup/installed-central.png",
+        "centralReviewSHA256": "62ce85c719d5827f3c9597158ba1e77e28a827344d5ed73fc3b956cf49d847f0",
+        "notes": "One root-authorized style cleanup candidate, selected after actual full/central and comparison-patch review. Root approved its full view, then explicitly authorized installation after the previous QA cohort closed. The reviewed bytes were copied unchanged; native/crop/Lanczos/JPEG reconstruction is byte-identical. Cleaner flatter washes/finer fur strokes retain all four stories, positions, poses, anatomy and quiet TL right column. Faint irregular pigment texture remains, openly shown in comparison patches.",
+        "noBakedLinguisticText": true,
+        "singleContinuousFrameWithoutFogSeams": true,
+        "principalStoryCompleteInCentralCrop": true,
+        "anatomyAndPropOcclusionInspected": true,
+        "independentReview": "Pending final independent early-art receipt matching installed d93 hash; external candidate and installed JPEG are byte-identical.",
+        "comparisonPatchesViewed": true,
+        "comparisonPaths": [
+          "/workspace/artifacts/eightfold-path-multilingual/art-late/05-style-cleanup/blanket-comparison.png",
+          "/workspace/artifacts/eightfold-path-multilingual/art-late/05-style-cleanup/night-sky-comparison.png",
+          "/workspace/artifacts/eightfold-path-multilingual/art-late/05-style-cleanup/bear-fur-comparison.png"
+        ],
+        "coreBoxesRecheckedOnCandidate": true,
+        "installedFullAndCentralViewedAfterCopy": true
+      },
+      "promptReferenceChain": [
+        {
+          "round": 1,
+          "promptArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-early/05-wholesome-actions-round1.prompt.txt",
+          "promptSHA256": "2dd6235665d15212c2377bc7bd53ec8d19f942710c2a615d51199cff010657ca",
+          "nativePNG": "/workspace/generated_images/exec-7b376645-1816-4f5e-8e51-140daba751f5.png",
+          "nativeSHA256": "316a55615d01e3477d56ed0358635ce20dfff7cc183c9b152ac80aacdfb88e1e",
+          "nativeSize": [
+            1951,
+            806
+          ],
+          "references": [
+            {
+              "path": "/workspace/sutrazen-map/docs/eightfold-path/assets/05-wholesome-actions.webp",
+              "sha256": "bac93ea7f3eecaf12efbabbd8d219d0007dc8cd4024b9d8eea334db8ac4f10a4"
+            },
+            {
+              "path": "/workspace/sutrazen-map/twelve-links/book/images/wide/scene-09-wide.jpg",
+              "sha256": "752af7484fe2c85c5618e8dbc89880ed74c435fdd18cab441516675dd1d0fd72"
+            }
+          ],
+          "selected": false,
+          "rejectionReason": "Important subject outline crossed or approached original-aspect central crop; imagegen narrowed composition."
+        },
+        {
+          "round": 2,
+          "promptArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-early/05-wholesome-actions-round2.prompt.txt",
+          "promptSHA256": "9dece210ffa92dc0d074b5c5968075d9a0f96d7ed65dbf66f39a9e8e48e785f2",
+          "nativePNG": "/workspace/generated_images/exec-e58784bf-bc0e-4e11-aaea-58af63b45a3e.png",
+          "nativeSHA256": "1a31f4b055ad1d2a33a0542c1eed61e177b563be99948a950bd4146ef999d0a5",
+          "nativeSize": [
+            1951,
+            806
+          ],
+          "references": [
+            {
+              "path": "/workspace/generated_images/exec-7b376645-1816-4f5e-8e51-140daba751f5.png",
+              "sha256": "316a55615d01e3477d56ed0358635ce20dfff7cc183c9b152ac80aacdfb88e1e"
+            }
+          ],
+          "selected": false,
+          "rejectionReason": null,
+          "supersededReason": "Author-authorized targeted top-left pair layout refinement to create wider teaching-text background column."
+        },
+        {
+          "round": 3,
+          "promptArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-late/05-layout-refinement/prompt-round1.txt",
+          "promptSHA256": "6416875fa12ce965208e45d8b8dd064fd417b64c41fb534d51d7e44563222bf3",
+          "nativePNG": "/workspace/generated_images/exec-f7e398fd-3ab0-4582-ad65-ee69be87033e.png",
+          "nativeSHA256": "52cd466f2cc88f294ef61b877c7ce1cc516f0b9a674008eaffc229cb3e6a9624",
+          "nativeSize": [
+            1951,
+            806
+          ],
+          "references": [
+            {
+              "path": "/workspace/artifacts/eightfold-path-multilingual/art-late/05-layout-refinement/before-refinement.jpg",
+              "sha256": "976ce5f488e6878b0f42576fa851f8ce59a4c528097b8d8f9a1b82dcf145388c",
+              "actualInputPathAtGeneration": "/workspace/sutrazen-map/eightfold-path/book/images/wide/05-wholesome-actions-wide.jpg",
+              "disclosure": "Input was current05JPEG at oldSHA976ce5f4; preserved byte-for-byte as before-refinement.jpg before overwrite."
+            }
+          ],
+          "selected": false,
+          "rejectionReason": "Pair moved too far left and crossed original-aspect center safety frame."
+        },
+        {
+          "round": 4,
+          "promptArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-late/05-layout-refinement/prompt-round2.txt",
+          "promptSHA256": "b2a1593d3efc634a99e0ffa0add04f0a02c16fa3e3e6da5349918afce1c77ba7",
+          "nativePNG": "/workspace/generated_images/exec-4cb9fbc8-6e39-44af-873e-738a86c341df.png",
+          "nativeSHA256": "d2f83a885f5691468ad5156dd600a260688cd6750a203f0ba497467d72ecd100",
+          "nativeSize": [
+            1951,
+            806
+          ],
+          "references": [
+            {
+              "path": "/workspace/generated_images/exec-f7e398fd-3ab0-4582-ad65-ee69be87033e.png",
+              "sha256": "52cd466f2cc88f294ef61b877c7ce1cc516f0b9a674008eaffc229cb3e6a9624"
+            }
+          ],
+          "selected": false,
+          "rejectionReason": "Bear left contour still lacked requested central margin."
+        },
+        {
+          "round": 5,
+          "promptArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-late/05-layout-refinement/prompt-round3.txt",
+          "promptSHA256": "409684d59ca733130f19a63605bfe139c4eb3d53c861bf3505eb11c8cfe97c57",
+          "nativePNG": "/workspace/generated_images/exec-ee261f28-9f5f-4b21-a228-62dcca1b6b56.png",
+          "nativeSHA256": "b02a57728383f3b5727f37b0dcd0f7c715064e68ae50d7c41a43e995715bc8a8",
+          "nativeSize": [
+            1951,
+            806
+          ],
+          "references": [
+            {
+              "path": "/workspace/generated_images/exec-4cb9fbc8-6e39-44af-873e-738a86c341df.png",
+              "sha256": "d2f83a885f5691468ad5156dd600a260688cd6750a203f0ba497467d72ecd100"
+            }
+          ],
+          "selected": false,
+          "rejectionReason": null,
+          "supersededReason": "Root approved one cleaner watercolor style candidate; coherent TL layout retained."
+        },
+        {
+          "round": 6,
+          "promptArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-late/05-layout-refinement/prompt-round4-rejected.txt",
+          "promptSHA256": "9f6bb9a7413fb8e66f98bb0156736349969efa5dcc0ea3ff464b21ca73deb6e7",
+          "nativePNG": "/workspace/generated_images/exec-2a83afe9-1dbc-4d1e-8367-cef65e7372e1.png",
+          "nativeSHA256": "4b26ba7bdfdfba5d792911d77c8b0e1458ca5a84fc94f25eb7abd9e7f06f77fc",
+          "nativeSize": [
+            1951,
+            806
+          ],
+          "references": [
+            {
+              "path": "/workspace/generated_images/exec-ee261f28-9f5f-4b21-a228-62dcca1b6b56.png",
+              "sha256": "b02a57728383f3b5727f37b0dcd0f7c715064e68ae50d7c41a43e995715bc8a8"
+            }
+          ],
+          "selected": false,
+          "rejectionReason": "Tiny requested left shift overshot and removed requested central margin; previous round3 retained as selected."
+        },
+        {
+          "round": 7,
+          "promptArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-late/05-style-cleanup/prompt.txt",
+          "promptSHA256": "dcdbb80240117859cea8080e8728f438bf43bb225f49cbacfe4ce09ed79121b8",
+          "nativePNG": "/workspace/generated_images/exec-8f0db125-b3fb-4176-9e50-8f53022baa97.png",
+          "nativeSHA256": "df97938a3ab69bf2a856f5e0e8a6fff5a8ef9011a9c39b2a070e8b8648e4cb97",
+          "nativeSize": [
+            1951,
+            806
+          ],
+          "references": [
+            {
+              "path": "/workspace/sutrazen-map/docs/eightfold-path/assets/05-wholesome-actions.webp",
+              "sha256": "bac93ea7f3eecaf12efbabbd8d219d0007dc8cd4024b9d8eea334db8ac4f10a4",
+              "role": "Original narrative source only"
+            },
+            {
+              "path": "/workspace/artifacts/eightfold-path-multilingual/art-late/05-style-cleanup/frozen-before-style.jpg",
+              "sha256": "b6486f44b075bcb7b7556bafe00e642bc1764da3967bfd1fc223be17712f9a0b",
+              "role": "Frozen selected b648 composition and four-panel geometry"
+            },
+            {
+              "path": "/workspace/sutrazen-map/eightfold-path/book/images/wide/08-right-livelihood-wide.jpg",
+              "sha256": "06fd3d952c0b67572570cbe7343aa82729fb503e8fa5d07dad70c31dae222236",
+              "role": "Approved clean hand-drawn watercolor style"
+            }
+          ],
+          "selected": true,
+          "rejectionReason": null
+        }
+      ],
+      "panelGrid": {
+        "verticalCenterPercent": 50,
+        "horizontalCenterPercent": 50,
+        "lineColor": "cream with dark edge",
+        "panelCount": 4,
+        "panelOrder": [
+          "tl",
+          "tr",
+          "bl",
+          "br"
+        ],
+        "outerWings": "Only the outer environment of left/right panels extends; no extra panel or subject."
+      },
+      "exactCropArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-late/05-style-cleanup/candidate-exact-crop.png",
+      "exactCropSHA256": "2c19c62ee626a169873a0d105dc02f608488013ae8723b5c6ff2ae0ffadf1a29",
+      "quietBackgroundRegions": [
+        {
+          "id": "tl-teaching-right-column",
+          "panel": "tl",
+          "percentXYXY": [
+            34.2,
+            16,
+            49.5,
+            48
+          ],
+          "note": "Natural quiet forest/path background; no actor/limb/tail/critical prop in this area. Width15.3% of original central frame, for normal word-preserving web labels."
+        }
+      ],
+      "layoutRefinement": {
+        "scope": "Top-left coherent bear+bowing kitten pair and vacated background only; other3panelgroup placements/story retained.",
+        "previousDeliverySHA256": "976ce5f488e6878b0f42576fa851f8ce59a4c528097b8d8f9a1b82dcf145388c",
+        "pairApproxPercentXYXY": [
+          3.4,
+          11.7,
+          34.1,
+          44.6
+        ],
+        "requestedPairApproxPercentXYXY": [
+          2.5,
+          0,
+          33.5,
+          50
+        ],
+        "selectedExplanation": "Fullpair margin exceeds2% at left and every feature remains left of requested quietcolumn34.2%; rejected latercandidate overshotleft.",
+        "noWordOrCardBakedIntoArt": true
+      },
+      "deliveryCandidateArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-late/05-style-cleanup/candidate-wide.jpg",
+      "styleCleanup": {
+        "priorInstalledDeliverySHA256": "b6486f44b075bcb7b7556bafe00e642bc1764da3967bfd1fc223be17712f9a0b",
+        "approvedCandidateSHA256": "d93db3be7ef74a3bb5f8dd6d1015b7e3cb932e44359abbe54845e8bd015144b5",
+        "authorization": "Root explicitly approved the full candidate, then issued GO after the prior576case QA cohort closed. Reviewed candidate bytes installed unchanged.",
+        "cleanupGenerationCount": 1,
+        "noFurtherCreativeIterations": true,
+        "candidateReview": "/workspace/artifacts/eightfold-path-multilingual/art-late/05-style-cleanup/candidate-review.json",
+        "candidateReviewSHA256": "3c6589c081041c36febb2541504b4d3083a67021575e4327bb40b6cff92e4fc7",
+        "scope": "Style cleanup across the same four-panel composition. Reduce embossed/scalloped relief texture while retaining TL pair placement/quiet column and all other story positions.",
+        "coreBoxResult": "All24 existing compact core boxes were rechecked on the actual clean candidate and remain valid; no new semantic geometry relocation.",
+        "installedDeliverySHA256": "d93db3be7ef74a3bb5f8dd6d1015b7e3cb932e44359abbe54845e8bd015144b5"
+      },
+      "upstreamManifestSHA256": "89fbf86a27fab70b992584a7614d76009840fcc0da16bfd5e93714e79bc34ff8",
+      "nativeToDeliveryBitReconstruction": true,
+      "originalBytesPreserved": true,
+      "deliveryBytes": 1277044,
+      "selectedFinalIndependentReview": {
+        "key": "05-wholesome-actions",
+        "result": "pass",
+        "selectedDeliverySHA256": "d93db3be7ef74a3bb5f8dd6d1015b7e3cb932e44359abbe54845e8bd015144b5",
+        "receipt": "/workspace/artifacts/eightfold-path-multilingual/art-early/independent-05-style-final-review.json",
+        "receiptSHA256": "4ee0cefa4171cedfccc4e2979222e3a09488bcd3d12deb6ffa2ffd71e964ddd2"
+      }
+    },
+    {
+      "asset": 6,
+      "source": "docs/eightfold-path/assets/07-right-action-swans.webp",
+      "originalRef": "../../docs/eightfold-path/assets/07-right-action-swans.webp",
+      "dimensions": [
+        2752,
+        1536
+      ],
+      "scenes": [
+        7
+      ],
+      "delivery": "eightfold-path/book/images/wide/07-right-action-swans-wide.jpg",
+      "key": "07-right-action-swans",
+      "sourceSHA256": "3c1348fbe62ee7457259c24a24ea22585a66b18c6405b099ce622d28ecb14d06",
+      "sourceViewed": true,
+      "sourceNativeSize": [
+        2752,
+        1536
+      ],
+      "rawArtifact": "/workspace/generated_images/exec-b190c457-f558-45e3-a1b6-8f8c06f7949a.png",
+      "rawCopy": "/workspace/artifacts/eightfold-path-multilingual/art-early/07-right-action-swans-round2-native.png",
+      "rawSHA256": "4495ed62d265bae4266d7a012ed8a6599456c5d1fc06e51b038f88a69dda654f",
+      "rawCopySHA256": "4495ed62d265bae4266d7a012ed8a6599456c5d1fc06e51b038f88a69dda654f",
+      "generatedNativeSize": [
+        1951,
+        806
+      ],
+      "cropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "deliveryPath": "eightfold-path/book/images/wide/07-right-action-swans-wide.jpg",
+      "deliverySHA256": "d447b7378decba4fdc00ed26745a70c02d2e649ca668b9431ef48abbd9916d29",
+      "deliverySize": [
+        2612,
+        1080
+      ],
+      "bytes": 1206127,
+      "encoding": {
+        "format": "JPEG",
+        "quality": 90,
+        "progressive": true,
+        "subsampling": "4:4:4"
+      },
+      "conversion": {
+        "operations": [
+          "open native PNG and convert RGB",
+          "crop integer box XYXY",
+          "resize Lanczos to 2612x1080",
+          "save JPEG quality90 progressive subsampling0"
+        ],
+        "sharpening": false,
+        "alphaComposite": false,
+        "pixelPainting": false,
+        "originalCenterPaste": false
+      },
+      "centralRegistration": {
+        "coordinateBasis": "original-aspect centered frame, percent0..100",
+        "deliveryXYWH": [
+          338.5,
+          0,
+          1935,
+          1080
+        ],
+        "originalAspect": 1.7916666666666667,
+        "wideScale": 1.3498708010335918,
+        "reviewPixelCropXYXY": [
+          338,
+          0,
+          2273,
+          1080
+        ]
+      },
+      "criticalRegions": [
+        {
+          "id": "cat-face",
+          "panel": null,
+          "percentXYXY": [
+            69.474,
+            29.552,
+            84.391,
+            50.0
+          ]
+        },
+        {
+          "id": "left-log-support-paw",
+          "panel": null,
+          "percentXYXY": [
+            68.474,
+            56.866,
+            71.974,
+            62.836
+          ]
+        },
+        {
+          "id": "right-log-support-paw",
+          "panel": null,
+          "percentXYXY": [
+            75.974,
+            51.94,
+            80.057,
+            59.701
+          ]
+        },
+        {
+          "id": "cat-feet",
+          "panel": null,
+          "percentXYXY": [
+            69.307,
+            77.463,
+            84.974,
+            83.881
+          ]
+        },
+        {
+          "id": "cat-tail",
+          "panel": null,
+          "percentXYXY": [
+            84.307,
+            54.478,
+            91.224,
+            70.746
+          ]
+        },
+        {
+          "id": "complete-carried-log",
+          "panel": null,
+          "percentXYXY": [
+            66.391,
+            42.537,
+            90.224,
+            60.299
+          ]
+        },
+        {
+          "id": "left-swan-body-tail",
+          "panel": null,
+          "percentXYXY": [
+            10.474,
+            52.687,
+            26.224,
+            65.373
+          ]
+        },
+        {
+          "id": "left-swan-head-neck",
+          "panel": null,
+          "percentXYXY": [
+            18.474,
+            41.94,
+            26.474,
+            59.104
+          ]
+        },
+        {
+          "id": "right-swan-body-tail",
+          "panel": null,
+          "percentXYXY": [
+            26.724,
+            52.537,
+            41.641,
+            65.224
+          ]
+        },
+        {
+          "id": "right-swan-head-neck",
+          "panel": null,
+          "percentXYXY": [
+            26.391,
+            41.94,
+            34.391,
+            59.104
+          ]
+        },
+        {
+          "id": "red-heart",
+          "panel": null,
+          "percentXYXY": [
+            23.807,
+            33.134,
+            29.891,
+            41.343
+          ]
+        }
+      ],
+      "inscriptions": [],
+      "creatorReview": {
+        "originalViewed": true,
+        "selectedNativeViewed": true,
+        "finalJPEGFullFrameViewed": true,
+        "finalJPEGCentralCropViewed": true,
+        "fullReviewPath": "/workspace/artifacts/eightfold-path-multilingual/art-early/07-right-action-swans-final-full-review.png",
+        "centralReviewPath": "/workspace/artifacts/eightfold-path-multilingual/art-early/07-right-action-swans-final-central-review.png",
+        "centralFullResolutionPath": "/workspace/artifacts/eightfold-path-multilingual/art-early/07-right-action-swans-final-central.png",
+        "notes": "Round2 moves two whole swans inward; both complete tails, beaks, necks and red heart fit central crop. One cat carries whole fallen log with two natural supporting paws; both feet/single tail are clear.",
+        "noBakedLinguisticText": true,
+        "singleContinuousFrameWithoutFogSeams": true,
+        "principalStoryCompleteInCentralCrop": true,
+        "anatomyAndPropOcclusionInspected": true,
+        "independentReview": "pending root review"
+      },
+      "promptReferenceChain": [
+        {
+          "round": 1,
+          "promptArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-early/07-right-action-swans-round1.prompt.txt",
+          "promptSHA256": "dab5f76168e213b49d332ec6ce53ce31270d3f9f978c3763ef030842075e274b",
+          "nativePNG": "/workspace/generated_images/exec-791e7849-6b24-43da-8835-9148e2e89902.png",
+          "nativeSHA256": "284201b46bcdfbbba72869ff225b9b086b3ffe7ad74a283ff55cb6e40b4fedb2",
+          "nativeSize": [
+            1951,
+            806
+          ],
+          "references": [
+            {
+              "path": "/workspace/sutrazen-map/docs/eightfold-path/assets/07-right-action-swans.webp",
+              "sha256": "3c1348fbe62ee7457259c24a24ea22585a66b18c6405b099ce622d28ecb14d06"
+            },
+            {
+              "path": "/workspace/sutrazen-map/twelve-links/book/images/wide/scene-09-wide.jpg",
+              "sha256": "752af7484fe2c85c5618e8dbc89880ed74c435fdd18cab441516675dd1d0fd72"
+            }
+          ],
+          "selected": false,
+          "rejectionReason": "Important subject outline crossed or approached original-aspect central crop; imagegen narrowed composition."
+        },
+        {
+          "round": 2,
+          "promptArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-early/07-right-action-swans-round2.prompt.txt",
+          "promptSHA256": "6b6e1c0f263effecb890d41d6756cbc122426377c529bbac05acd96b25d70009",
+          "nativePNG": "/workspace/generated_images/exec-b190c457-f558-45e3-a1b6-8f8c06f7949a.png",
+          "nativeSHA256": "4495ed62d265bae4266d7a012ed8a6599456c5d1fc06e51b038f88a69dda654f",
+          "nativeSize": [
+            1951,
+            806
+          ],
+          "references": [
+            {
+              "path": "/workspace/generated_images/exec-791e7849-6b24-43da-8835-9148e2e89902.png",
+              "sha256": "284201b46bcdfbbba72869ff225b9b086b3ffe7ad74a283ff55cb6e40b4fedb2"
+            }
+          ],
+          "selected": true,
+          "rejectionReason": null
+        }
+      ],
+      "upstreamManifestSHA256": "89fbf86a27fab70b992584a7614d76009840fcc0da16bfd5e93714e79bc34ff8",
+      "nativeToDeliveryBitReconstruction": true,
+      "originalBytesPreserved": true,
+      "deliveryBytes": 1206127,
+      "selectedFinalIndependentReview": {
+        "key": "07-right-action-swans",
+        "result": "pass",
+        "selectedDeliverySHA256": "d447b7378decba4fdc00ed26745a70c02d2e649ca668b9431ef48abbd9916d29",
+        "receipt": "/workspace/artifacts/eightfold-path-multilingual/art-late/independent-early-review.json",
+        "receiptSHA256": "9a069bac41c99fe37c45efb9f078011afc91c996a3fe9e60e5b46875c0052c39"
+      }
+    },
+    {
+      "asset": 7,
+      "source": "docs/eightfold-path/assets/08-right-livelihood.webp",
+      "originalRef": "../../docs/eightfold-path/assets/08-right-livelihood.webp",
+      "dimensions": [
+        2752,
+        1536
+      ],
+      "scenes": [
+        8
+      ],
+      "delivery": "eightfold-path/book/images/wide/08-right-livelihood-wide.jpg",
+      "key": "08-right-livelihood",
+      "sourceSHA256": "2747c0bf2b6c468aec73b9156ed46dd86644de20d5fac445a3347e8b056d359d",
+      "sourceViewed": true,
+      "sourceNativeSize": [
+        2752,
+        1536
+      ],
+      "rawArtifact": "/workspace/generated_images/exec-762dea17-e6df-4b33-960c-6d3331e1b39e.png",
+      "rawCopy": "/workspace/artifacts/eightfold-path-multilingual/art-late/08-right-livelihood-native.png",
+      "rawSHA256": "f1aea0424bd478844047f85cd98080a9a29d0728a8a12fb3c43f13121774a9af",
+      "rawCopySHA256": "f1aea0424bd478844047f85cd98080a9a29d0728a8a12fb3c43f13121774a9af",
+      "generatedNativeSize": [
+        1672,
+        941
+      ],
+      "cropXYXY": [
+        0,
+        125,
+        1672,
+        816
+      ],
+      "exactCropArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-late/08-right-livelihood-exact-crop.png",
+      "exactCropSHA256": "9f51df095f6983184151065377542876eb65d288893e1e7be31b0e89bfb9360d",
+      "deliveryPath": "eightfold-path/book/images/wide/08-right-livelihood-wide.jpg",
+      "deliverySHA256": "06fd3d952c0b67572570cbe7343aa82729fb503e8fa5d07dad70c31dae222236",
+      "deliverySize": [
+        2612,
+        1080
+      ],
+      "bytes": 1058038,
+      "encoding": {
+        "format": "JPEG",
+        "quality": 90,
+        "progressive": true,
+        "subsampling": "4:4:4",
+        "pillowSampling": 0
+      },
+      "conversion": {
+        "operations": [
+          "open selected native imagegen PNG",
+          "crop exact integer XYXY box recorded above",
+          "resize cropped RGB with Lanczos to2612x1080",
+          "save JPEG quality90 progressive subsampling0"
+        ],
+        "sharpening": false,
+        "alphaComposite": false,
+        "pixelPainting": false,
+        "originalCenterPaste": false
+      },
+      "centralRegistration": {
+        "coordinateBasis": "original-aspect centered frame, percent0..100",
+        "deliveryXYWH": [
+          338.5,
+          0,
+          1935,
+          1080
+        ],
+        "originalAspect": 1.7916666666666667,
+        "wideScale": 1.3498708010335918,
+        "reviewPixelCropXYXY": [
+          338,
+          0,
+          2274,
+          1080
+        ],
+        "reviewCropDisclosure": "1936px enclosing floor/ceil crop of exact1935px frame; direct decoded finalJPEG pixels, no resampling."
+      },
+      "criticalRegions": [
+        {
+          "id": "kitten-face",
+          "panel": null,
+          "percentXYXY": [
+            22.817,
+            39.352,
+            37.287,
+            58.796
+          ]
+        },
+        {
+          "id": "kitten-basket-gripping-paw",
+          "panel": null,
+          "percentXYXY": [
+            32.894,
+            62.407,
+            38.32,
+            70.926
+          ]
+        },
+        {
+          "id": "kitten-left-foot",
+          "panel": null,
+          "percentXYXY": [
+            20.956,
+            85.278,
+            26.899,
+            93.333
+          ]
+        },
+        {
+          "id": "kitten-right-foot",
+          "panel": null,
+          "percentXYXY": [
+            30.413,
+            85.463,
+            37.907,
+            92.778
+          ]
+        },
+        {
+          "id": "kitten-tail-upright",
+          "panel": null,
+          "percentXYXY": [
+            9.845,
+            64.722,
+            16.15,
+            78.981
+          ]
+        },
+        {
+          "id": "kitten-tail-curve",
+          "panel": null,
+          "percentXYXY": [
+            14.289,
+            75.37,
+            21.938,
+            83.241
+          ]
+        },
+        {
+          "id": "kitten-herb-backpack",
+          "panel": null,
+          "percentXYXY": [
+            14.91,
+            46.019,
+            24.315,
+            76.204
+          ]
+        },
+        {
+          "id": "offered-woven-basket",
+          "panel": null,
+          "percentXYXY": [
+            32.584,
+            55.463,
+            46.641,
+            72.407
+          ]
+        },
+        {
+          "id": "bear-face",
+          "panel": null,
+          "percentXYXY": [
+            57.855,
+            19.815,
+            70.879,
+            37.685
+          ]
+        },
+        {
+          "id": "bear-upper-paw",
+          "panel": null,
+          "percentXYXY": [
+            58.992,
+            56.019,
+            64.677,
+            64.167
+          ]
+        },
+        {
+          "id": "bear-lower-paw",
+          "panel": null,
+          "percentXYXY": [
+            57.08,
+            62.87,
+            64.987,
+            70.741
+          ]
+        },
+        {
+          "id": "bear-left-foot",
+          "panel": null,
+          "percentXYXY": [
+            63.85,
+            84.63,
+            74.134,
+            93.333
+          ]
+        },
+        {
+          "id": "bear-right-foot",
+          "panel": null,
+          "percentXYXY": [
+            69.328,
+            88.056,
+            82.455,
+            96.296
+          ]
+        },
+        {
+          "id": "offered-berry-pouch",
+          "panel": null,
+          "percentXYXY": [
+            49.845,
+            39.352,
+            61.99,
+            68.704
+          ]
+        }
+      ],
+      "inscriptions": [],
+      "creatorReview": {
+        "originalViewed": true,
+        "selectedNativeViewed": true,
+        "finalJPEGFullFrameViewed": true,
+        "finalJPEGCentralCropViewed": true,
+        "fullReviewPath": "/workspace/sutrazen-map/eightfold-path/book/images/wide/08-right-livelihood-wide.jpg",
+        "centralReviewPath": "/workspace/artifacts/eightfold-path-multilingual/art-late/08-right-livelihood-central.png",
+        "centralReviewSHA256": "526de276bab268725da503621b57215d88215ef53088c4b9d4e660e7641ef0d0",
+        "notes": "One orange monk kitten on left exchanges an open woven basket with one friendly brown bear on right presenting a berry/herb cloth pouch. Full paws/feet/tail and props in central frame. No linguistic inscriptions.",
+        "noBakedLinguisticText": true,
+        "singleContinuousFrameWithoutFogSeams": true,
+        "principalStoryCompleteInCentralCrop": true,
+        "anatomyAndPropOcclusionInspected": true,
+        "independentReview": "/workspace/artifacts/eightfold-path-multilingual/art-early/independent-late-review.json"
+      },
+      "promptReferenceChain": [
+        {
+          "promptArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-late/08-right-livelihood-prompt.txt",
+          "promptSHA256": "5c857955c128a332822384b197e1d40eea4adbe7b736d0ab016b5c54c28f5a4e",
+          "rawArtifact": "/workspace/generated_images/exec-762dea17-e6df-4b33-960c-6d3331e1b39e.png",
+          "rawSHA256": "f1aea0424bd478844047f85cd98080a9a29d0728a8a12fb3c43f13121774a9af",
+          "generatedNativeSize": [
+            1672,
+            941
+          ],
+          "references": [
+            {
+              "path": "/workspace/sutrazen-map/docs/eightfold-path/assets/08-right-livelihood.webp",
+              "sha256": "2747c0bf2b6c468aec73b9156ed46dd86644de20d5fac445a3347e8b056d359d"
+            },
+            {
+              "path": "/workspace/artifacts/eightfold-path-multilingual/art-late/08-right-livelihood-layout-guide.png",
+              "sha256": "b358ee1f9677949f6c763dc226b0e0c4e2dc8247a49282262608fc218589d04a"
+            }
+          ],
+          "round": 1
+        }
+      ],
+      "upstreamManifestSHA256": "5b5123d4e8649f14b6aeca98113b06d0d69b991af1915de5fbdeb3180b2a97e4",
+      "nativeToDeliveryBitReconstruction": true,
+      "originalBytesPreserved": true,
+      "deliveryBytes": 1058038,
+      "selectedFinalIndependentReview": {
+        "key": "08-right-livelihood",
+        "result": "pass",
+        "selectedDeliverySHA256": "06fd3d952c0b67572570cbe7343aa82729fb503e8fa5d07dad70c31dae222236",
+        "receipt": "/workspace/artifacts/eightfold-path-multilingual/art-early/independent-late-review.json",
+        "receiptSHA256": "f3b79856e773cebbfc0d64853a600c6a828946e273a536e1d0da0dd4546518d7"
+      }
+    },
+    {
+      "asset": 8,
+      "source": "docs/eightfold-path/assets/09-right-effort.webp",
+      "originalRef": "../../docs/eightfold-path/assets/09-right-effort.webp",
+      "dimensions": [
+        2752,
+        1536
+      ],
+      "scenes": [
+        9
+      ],
+      "delivery": "eightfold-path/book/images/wide/09-right-effort-wide.jpg",
+      "key": "09-right-effort",
+      "sourceSHA256": "8da5d7bb7ab9ff129ff7719d5112c7d9e3a777f2b191b97c1010e37d2e640d3c",
+      "sourceViewed": true,
+      "sourceNativeSize": [
+        2752,
+        1536
+      ],
+      "rawArtifact": "/workspace/generated_images/exec-7cb287ee-ab39-48da-820a-51a67c65c44f.png",
+      "rawCopy": "/workspace/artifacts/eightfold-path-multilingual/art-late/09-right-effort-native.png",
+      "rawSHA256": "13da96e5343c7b4e6c4adf515cd04006159b9802766b60b6f7d79dc4d537bdbf",
+      "rawCopySHA256": "13da96e5343c7b4e6c4adf515cd04006159b9802766b60b6f7d79dc4d537bdbf",
+      "generatedNativeSize": [
+        1678,
+        937
+      ],
+      "cropXYXY": [
+        0,
+        118,
+        1678,
+        812
+      ],
+      "exactCropArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-late/09-right-effort-exact-crop.png",
+      "exactCropSHA256": "7e5107cbeefbb4a402d2e765408ac2b1aa527124f4f2735a69a9233be9425107",
+      "deliveryPath": "eightfold-path/book/images/wide/09-right-effort-wide.jpg",
+      "deliverySHA256": "74fa11321f82d938b149ff512b967b8dc5094a1bc21a7aabf2aac8c516e68804",
+      "deliverySize": [
+        2612,
+        1080
+      ],
+      "bytes": 1081862,
+      "encoding": {
+        "format": "JPEG",
+        "quality": 90,
+        "progressive": true,
+        "subsampling": "4:4:4",
+        "pillowSampling": 0
+      },
+      "conversion": {
+        "operations": [
+          "open selected native imagegen PNG",
+          "crop exact integer XYXY box recorded above",
+          "resize cropped RGB with Lanczos to2612x1080",
+          "save JPEG quality90 progressive subsampling0"
+        ],
+        "sharpening": false,
+        "alphaComposite": false,
+        "pixelPainting": false,
+        "originalCenterPaste": false
+      },
+      "centralRegistration": {
+        "coordinateBasis": "original-aspect centered frame, percent0..100",
+        "deliveryXYWH": [
+          338.5,
+          0,
+          1935,
+          1080
+        ],
+        "originalAspect": 1.7916666666666667,
+        "wideScale": 1.3498708010335918,
+        "reviewPixelCropXYXY": [
+          338,
+          0,
+          2274,
+          1080
+        ],
+        "reviewCropDisclosure": "1936px enclosing floor/ceil crop of exact1935px frame; direct decoded finalJPEG pixels, no resampling."
+      },
+      "criticalRegions": [
+        {
+          "id": "kitten-face",
+          "panel": null,
+          "percentXYXY": [
+            35.736,
+            33.796,
+            47.313,
+            46.944
+          ]
+        },
+        {
+          "id": "kitten-paddle-upper-grip",
+          "panel": null,
+          "percentXYXY": [
+            49.69,
+            37.315,
+            54.858,
+            44.074
+          ]
+        },
+        {
+          "id": "kitten-paddle-lower-grip",
+          "panel": null,
+          "percentXYXY": [
+            39.974,
+            48.241,
+            45.297,
+            55.37
+          ]
+        },
+        {
+          "id": "kitten-left-foot-on-logs",
+          "panel": null,
+          "percentXYXY": [
+            32.119,
+            65.833,
+            37.183,
+            71.944
+          ]
+        },
+        {
+          "id": "kitten-right-foot-on-logs",
+          "panel": null,
+          "percentXYXY": [
+            43.85,
+            62.315,
+            50.62,
+            68.981
+          ]
+        },
+        {
+          "id": "kitten-tail-upright",
+          "panel": null,
+          "percentXYXY": [
+            19.457,
+            40.556,
+            26.227,
+            56.389
+          ]
+        },
+        {
+          "id": "kitten-tail-curve",
+          "panel": null,
+          "percentXYXY": [
+            23.592,
+            54.444,
+            31.55,
+            61.944
+          ]
+        },
+        {
+          "id": "herb-backpack",
+          "panel": null,
+          "percentXYXY": [
+            27.468,
+            39.63,
+            34.703,
+            59.259
+          ]
+        },
+        {
+          "id": "paddle-blade",
+          "panel": null,
+          "percentXYXY": [
+            15.891,
+            68.981,
+            32.222,
+            86.111
+          ]
+        },
+        {
+          "id": "paddle-shaft-low",
+          "panel": null,
+          "percentXYXY": [
+            29.018,
+            59.074,
+            38.579,
+            70.185
+          ]
+        },
+        {
+          "id": "paddle-shaft-middle",
+          "panel": null,
+          "percentXYXY": [
+            37.287,
+            49.722,
+            46.951,
+            60.648
+          ]
+        },
+        {
+          "id": "paddle-shaft-high",
+          "panel": null,
+          "percentXYXY": [
+            45.452,
+            40.37,
+            52.584,
+            50.741
+          ]
+        },
+        {
+          "id": "raft-left-log-ends",
+          "panel": null,
+          "percentXYXY": [
+            6.331,
+            66.296,
+            16.047,
+            78.611
+          ]
+        },
+        {
+          "id": "raft-front-log-ends",
+          "panel": null,
+          "percentXYXY": [
+            27.519,
+            75.278,
+            41.886,
+            87.315
+          ]
+        },
+        {
+          "id": "raft-binding-rope",
+          "panel": null,
+          "percentXYXY": [
+            50.258,
+            60.833,
+            57.7,
+            75.185
+          ]
+        },
+        {
+          "id": "raft-right-tip",
+          "panel": null,
+          "percentXYXY": [
+            68.295,
+            54.63,
+            74.599,
+            63.056
+          ]
+        }
+      ],
+      "inscriptions": [],
+      "creatorReview": {
+        "originalViewed": true,
+        "selectedNativeViewed": true,
+        "finalJPEGFullFrameViewed": true,
+        "finalJPEGCentralCropViewed": true,
+        "fullReviewPath": "/workspace/sutrazen-map/eightfold-path/book/images/wide/09-right-effort-wide.jpg",
+        "centralReviewPath": "/workspace/artifacts/eightfold-path-multilingual/art-late/09-right-effort-central.png",
+        "centralReviewSHA256": "124722b9ae752ac96467266a3082abf02f9c508a120f7ebe10fb15b3f25030f5",
+        "notes": "One determined orange monk kitten rows toward right with two secure grips on one paddle; two hind feet visibly ON raft logs, herb backpack and one tail intact. Two composition refinements brought entire raft inside central frame and moved coherent group upward to leave bottom water. No linguistic inscriptions.",
+        "noBakedLinguisticText": true,
+        "singleContinuousFrameWithoutFogSeams": true,
+        "principalStoryCompleteInCentralCrop": true,
+        "anatomyAndPropOcclusionInspected": true,
+        "independentReview": "/workspace/artifacts/eightfold-path-multilingual/art-early/independent-late-review.json"
+      },
+      "promptReferenceChain": [
+        {
+          "promptArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-late/prompt09.txt",
+          "promptSHA256": "d822297bb821072799cdca50dfce9773b0940be55581001672ff62d38019f583",
+          "rawArtifact": "/workspace/generated_images/exec-92bef667-88ba-4f74-ba19-7a2f8aabbd5a.png",
+          "rawSHA256": "b4d8a31dd32260199098743ef860ca212542b04488e52903f70babb1391f4b58",
+          "generatedNativeSize": [
+            1678,
+            937
+          ],
+          "references": [
+            {
+              "path": "/workspace/sutrazen-map/docs/eightfold-path/assets/09-right-effort.webp",
+              "sha256": "8da5d7bb7ab9ff129ff7719d5112c7d9e3a777f2b191b97c1010e37d2e640d3c"
+            },
+            {
+              "path": "/workspace/artifacts/eightfold-path-multilingual/art-late/09-right-effort-layout-guide.png",
+              "sha256": "ac12d113853aaee4b18da6fc2892ddcd8a6786f066274cc355b7ad391b1249ba"
+            },
+            {
+              "path": "/workspace/artifacts/eightfold-path-multilingual/art-late/08-right-livelihood-native.png",
+              "sha256": "f1aea0424bd478844047f85cd98080a9a29d0728a8a12fb3c43f13121774a9af"
+            }
+          ],
+          "round": 1
+        },
+        {
+          "promptArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-late/prompt09revision.txt",
+          "promptSHA256": "1f1ddf4d4607005fea8928fbaf1a3e981627c8588925510e3ec5024ab20dfb12",
+          "rawArtifact": "/workspace/generated_images/exec-8ffee512-d85f-47f1-bf9f-6eb5396be759.png",
+          "rawSHA256": "64e9c3911aa8810b04e13f3fcaafd6bae193952f1eed916041fa58b30c9fdb1b",
+          "generatedNativeSize": [
+            1678,
+            937
+          ],
+          "references": [
+            {
+              "path": "/workspace/generated_images/exec-92bef667-88ba-4f74-ba19-7a2f8aabbd5a.png",
+              "sha256": "b4d8a31dd32260199098743ef860ca212542b04488e52903f70babb1391f4b58"
+            }
+          ],
+          "round": 2
+        },
+        {
+          "promptArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-late/prompt09overlay.txt",
+          "promptSHA256": "94fd1c28728f1bcf5b7f59d1d83c15f83521659b6de0d47cbe558323ffadf832",
+          "rawArtifact": "/workspace/generated_images/exec-7cb287ee-ab39-48da-820a-51a67c65c44f.png",
+          "rawSHA256": "13da96e5343c7b4e6c4adf515cd04006159b9802766b60b6f7d79dc4d537bdbf",
+          "generatedNativeSize": [
+            1678,
+            937
+          ],
+          "references": [
+            {
+              "path": "/workspace/artifacts/eightfold-path-multilingual/art-late/09-right-effort-before-overlay-native.png",
+              "sha256": "64e9c3911aa8810b04e13f3fcaafd6bae193952f1eed916041fa58b30c9fdb1b"
+            }
+          ],
+          "round": 3
+        }
+      ],
+      "upstreamManifestSHA256": "5b5123d4e8649f14b6aeca98113b06d0d69b991af1915de5fbdeb3180b2a97e4",
+      "nativeToDeliveryBitReconstruction": true,
+      "originalBytesPreserved": true,
+      "deliveryBytes": 1081862,
+      "selectedFinalIndependentReview": {
+        "key": "09-right-effort",
+        "result": "pass",
+        "selectedDeliverySHA256": "74fa11321f82d938b149ff512b967b8dc5094a1bc21a7aabf2aac8c516e68804",
+        "receipt": "/workspace/artifacts/eightfold-path-multilingual/art-early/independent-late-review.json",
+        "receiptSHA256": "f3b79856e773cebbfc0d64853a600c6a828946e273a536e1d0da0dd4546518d7"
+      }
+    },
+    {
+      "asset": 9,
+      "source": "docs/eightfold-path/assets/10-right-mindfulness.webp",
+      "originalRef": "../../docs/eightfold-path/assets/10-right-mindfulness.webp",
+      "dimensions": [
+        2752,
+        1536
+      ],
+      "scenes": [
+        10
+      ],
+      "delivery": "eightfold-path/book/images/wide/10-right-mindfulness-wide.jpg",
+      "key": "10-right-mindfulness",
+      "sourceSHA256": "01c2206ad96482ff2b71f56da45e8ea38e26d2755c9c004d29a2371551d6a6a8",
+      "sourceViewed": true,
+      "sourceNativeSize": [
+        2752,
+        1536
+      ],
+      "rawArtifact": "/workspace/generated_images/exec-8f3caaa2-8b60-4bd0-b982-c76bc37c71b3.png",
+      "rawCopy": "/workspace/artifacts/eightfold-path-multilingual/art-late/10-right-mindfulness-native.png",
+      "rawSHA256": "e5788f6521337d88001e8d2806b79f8196067eba1913a847c9dee5b1d76781a8",
+      "rawCopySHA256": "e5788f6521337d88001e8d2806b79f8196067eba1913a847c9dee5b1d76781a8",
+      "generatedNativeSize": [
+        1670,
+        942
+      ],
+      "cropXYXY": [
+        0,
+        127,
+        1670,
+        818
+      ],
+      "exactCropArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-late/10-right-mindfulness-exact-crop.png",
+      "exactCropSHA256": "618eed1b52ea45783ab156e1fa4f01c15346050695c8a1e5a6c8e4571b27f469",
+      "deliveryPath": "eightfold-path/book/images/wide/10-right-mindfulness-wide.jpg",
+      "deliverySHA256": "c0279538f857a43c8a7494f1d378b18ac00a322df5ebad81791b4fc465105b6d",
+      "deliverySize": [
+        2612,
+        1080
+      ],
+      "bytes": 926279,
+      "encoding": {
+        "format": "JPEG",
+        "quality": 90,
+        "progressive": true,
+        "subsampling": "4:4:4",
+        "pillowSampling": 0
+      },
+      "conversion": {
+        "operations": [
+          "open selected native imagegen PNG",
+          "crop exact integer XYXY box recorded above",
+          "resize cropped RGB with Lanczos to2612x1080",
+          "save JPEG quality90 progressive subsampling0"
+        ],
+        "sharpening": false,
+        "alphaComposite": false,
+        "pixelPainting": false,
+        "originalCenterPaste": false
+      },
+      "centralRegistration": {
+        "coordinateBasis": "original-aspect centered frame, percent0..100",
+        "deliveryXYWH": [
+          338.5,
+          0,
+          1935,
+          1080
+        ],
+        "originalAspect": 1.7916666666666667,
+        "wideScale": 1.3498708010335918,
+        "reviewPixelCropXYXY": [
+          338,
+          0,
+          2274,
+          1080
+        ],
+        "reviewCropDisclosure": "1936px enclosing floor/ceil crop of exact1935px frame; direct decoded finalJPEG pixels, no resampling."
+      },
+      "criticalRegions": [
+        {
+          "id": "kitten-face",
+          "panel": null,
+          "percentXYXY": [
+            53.669,
+            26.111,
+            66.951,
+            39.63
+          ]
+        },
+        {
+          "id": "kitten-upper-paddle-grip",
+          "panel": null,
+          "percentXYXY": [
+            50.568,
+            38.981,
+            54.651,
+            46.667
+          ]
+        },
+        {
+          "id": "kitten-lower-paddle-grip",
+          "panel": null,
+          "percentXYXY": [
+            60.491,
+            51.204,
+            65.194,
+            57.87
+          ]
+        },
+        {
+          "id": "kitten-left-foot-on-logs",
+          "panel": null,
+          "percentXYXY": [
+            52.636,
+            64.444,
+            58.32,
+            70.648
+          ]
+        },
+        {
+          "id": "kitten-right-foot-on-logs",
+          "panel": null,
+          "percentXYXY": [
+            63.747,
+            65.37,
+            68.398,
+            72.778
+          ]
+        },
+        {
+          "id": "kitten-tail",
+          "panel": null,
+          "percentXYXY": [
+            67.571,
+            49.352,
+            77.494,
+            61.944
+          ]
+        },
+        {
+          "id": "herb-backpack",
+          "panel": null,
+          "percentXYXY": [
+            64.935,
+            33.704,
+            73.979,
+            57.963
+          ]
+        },
+        {
+          "id": "paddle-handle",
+          "panel": null,
+          "percentXYXY": [
+            47.209,
+            33.796,
+            52.222,
+            40.185
+          ]
+        },
+        {
+          "id": "paddle-shaft-upper",
+          "panel": null,
+          "percentXYXY": [
+            53.307,
+            43.796,
+            60.853,
+            54.259
+          ]
+        },
+        {
+          "id": "paddle-shaft-lower",
+          "panel": null,
+          "percentXYXY": [
+            62.61,
+            56.111,
+            70.258,
+            66.296
+          ]
+        },
+        {
+          "id": "paddle-blade",
+          "panel": null,
+          "percentXYXY": [
+            67.881,
+            62.87,
+            80.491,
+            82.87
+          ]
+        },
+        {
+          "id": "raft-front-left-log",
+          "panel": null,
+          "percentXYXY": [
+            33.411,
+            71.481,
+            40.078,
+            80.185
+          ]
+        },
+        {
+          "id": "raft-front-second-log",
+          "panel": null,
+          "percentXYXY": [
+            38.837,
+            74.074,
+            45.762,
+            83.611
+          ]
+        },
+        {
+          "id": "raft-front-middle-log",
+          "panel": null,
+          "percentXYXY": [
+            44.005,
+            77.222,
+            50.413,
+            86.574
+          ]
+        },
+        {
+          "id": "raft-front-fourth-log",
+          "panel": null,
+          "percentXYXY": [
+            50.052,
+            77.87,
+            57.339,
+            88.241
+          ]
+        },
+        {
+          "id": "raft-front-right-log",
+          "panel": null,
+          "percentXYXY": [
+            56.925,
+            78.981,
+            66.124,
+            88.426
+          ]
+        },
+        {
+          "id": "background-left-claw-wave-identifying-crests",
+          "panel": null,
+          "percentXYXY": [
+            19.199,
+            28.796,
+            32.739,
+            50.37
+          ]
+        },
+        {
+          "id": "foreground-left-claw-wave-identifying-crests",
+          "panel": null,
+          "percentXYXY": [
+            10.568,
+            57.963,
+            28.76,
+            86.296
+          ]
+        },
+        {
+          "id": "background-right-claw-wave-identifying-crests",
+          "panel": null,
+          "percentXYXY": [
+            80.594,
+            29.63,
+            91.395,
+            49.907
+          ]
+        },
+        {
+          "id": "foreground-right-claw-wave-identifying-crests",
+          "panel": null,
+          "percentXYXY": [
+            84.625,
+            74.259,
+            95.581,
+            87.037
+          ]
+        }
+      ],
+      "inscriptions": [],
+      "creatorReview": {
+        "originalViewed": true,
+        "selectedNativeViewed": true,
+        "finalJPEGFullFrameViewed": true,
+        "finalJPEGCentralCropViewed": true,
+        "fullReviewPath": "/workspace/sutrazen-map/eightfold-path/book/images/wide/10-right-mindfulness-wide.jpg",
+        "centralReviewPath": "/workspace/artifacts/eightfold-path-multilingual/art-late/10-right-mindfulness-central.png",
+        "centralReviewSHA256": "2aaf5e7df29c0b3b8c5f2e1fc256ba68dd983372df7473f3c1d4263597083e9c",
+        "notes": "One calm orange monk kitten stands with both feet ON raft and two proper grips on one paddle. Four separate dark claw-shaped symbolic WATER crest groups remain around raft. Refinements removed hand anatomy/nails, moved right crests central, and resized/lowered coherent cat/raft group for caption space. No log was added: original has symbolic water, no floating log. No linguistic inscriptions.",
+        "noBakedLinguisticText": true,
+        "singleContinuousFrameWithoutFogSeams": true,
+        "principalStoryCompleteInCentralCrop": true,
+        "anatomyAndPropOcclusionInspected": true,
+        "independentReview": "/workspace/artifacts/eightfold-path-multilingual/art-early/independent-late-review.json"
+      },
+      "promptReferenceChain": [
+        {
+          "promptArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-late/prompt10.txt",
+          "promptSHA256": "6075f2c06349ccc1f72e3f1c5cc3da99a57c95fd1bcd1b3a64d324fc070573cb",
+          "rawArtifact": "/workspace/generated_images/exec-8cf8693d-0efb-46f6-ba17-a32061c82407.png",
+          "rawSHA256": "2ec5d61d596b067f676e125c9e27e3e716e22b5f9c9c26e97437b460f4781483",
+          "generatedNativeSize": [
+            1672,
+            941
+          ],
+          "references": [
+            {
+              "path": "/workspace/sutrazen-map/docs/eightfold-path/assets/10-right-mindfulness.webp",
+              "sha256": "01c2206ad96482ff2b71f56da45e8ea38e26d2755c9c004d29a2371551d6a6a8"
+            },
+            {
+              "path": "/workspace/artifacts/eightfold-path-multilingual/art-late/10-right-mindfulness-layout-guide.png",
+              "sha256": "bf72b622f0c9b918c8d01e3d7f6d0681b26b1a3ef727131890d8b7913c421f56"
+            },
+            {
+              "path": "/workspace/artifacts/eightfold-path-multilingual/art-late/08-right-livelihood-native.png",
+              "sha256": "f1aea0424bd478844047f85cd98080a9a29d0728a8a12fb3c43f13121774a9af"
+            }
+          ],
+          "round": 1
+        },
+        {
+          "promptArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-late/prompt10revision.txt",
+          "promptSHA256": "5891d96b02410a14f8894c06c6c6a88de1d2d7ef6046b70efd3adb1f8cc1f8a0",
+          "rawArtifact": "/workspace/generated_images/exec-8335a949-a35f-4251-b987-608eaf5f3db4.png",
+          "rawSHA256": "0fc88d24ebb26bee8050c986d5e9d634fa4fb810359d65beb74a94e70fa16f66",
+          "generatedNativeSize": [
+            1671,
+            941
+          ],
+          "references": [
+            {
+              "path": "/workspace/generated_images/exec-8cf8693d-0efb-46f6-ba17-a32061c82407.png",
+              "sha256": "2ec5d61d596b067f676e125c9e27e3e716e22b5f9c9c26e97437b460f4781483"
+            }
+          ],
+          "round": 2
+        },
+        {
+          "promptArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-late/prompt10framing.txt",
+          "promptSHA256": "ec55b52b785cb6996ba972d6e3d173476c6fda170a39d6f4529828ca9bf70df1",
+          "rawArtifact": "/workspace/generated_images/exec-c2c6ab5c-a915-40c4-9a59-a3356793ac58.png",
+          "rawSHA256": "c2103c7f2aa55a768e67ecdcec0eb9f8f1ab6692161e0de74c9436ef16897e1d",
+          "generatedNativeSize": [
+            1670,
+            941
+          ],
+          "references": [
+            {
+              "path": "/workspace/generated_images/exec-8335a949-a35f-4251-b987-608eaf5f3db4.png",
+              "sha256": "0fc88d24ebb26bee8050c986d5e9d634fa4fb810359d65beb74a94e70fa16f66"
+            }
+          ],
+          "round": 3
+        },
+        {
+          "promptArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-late/prompt10overlay.txt",
+          "promptSHA256": "8afa6875e85a7c47925f81790be494e550c10f9be9069ffdd1b8ae08e6a1ead3",
+          "rawArtifact": "/workspace/generated_images/exec-8f3caaa2-8b60-4bd0-b982-c76bc37c71b3.png",
+          "rawSHA256": "e5788f6521337d88001e8d2806b79f8196067eba1913a847c9dee5b1d76781a8",
+          "generatedNativeSize": [
+            1670,
+            942
+          ],
+          "references": [
+            {
+              "path": "/workspace/artifacts/eightfold-path-multilingual/art-late/10-right-mindfulness-before-overlay-native.png",
+              "sha256": "c2103c7f2aa55a768e67ecdcec0eb9f8f1ab6692161e0de74c9436ef16897e1d"
+            }
+          ],
+          "round": 4
+        }
+      ],
+      "upstreamManifestSHA256": "5b5123d4e8649f14b6aeca98113b06d0d69b991af1915de5fbdeb3180b2a97e4",
+      "nativeToDeliveryBitReconstruction": true,
+      "originalBytesPreserved": true,
+      "deliveryBytes": 926279,
+      "selectedFinalIndependentReview": {
+        "key": "10-right-mindfulness",
+        "result": "pass",
+        "selectedDeliverySHA256": "c0279538f857a43c8a7494f1d378b18ac00a322df5ebad81791b4fc465105b6d",
+        "receipt": "/workspace/artifacts/eightfold-path-multilingual/art-early/independent-late-review.json",
+        "receiptSHA256": "f3b79856e773cebbfc0d64853a600c6a828946e273a536e1d0da0dd4546518d7"
+      }
+    },
+    {
+      "asset": 10,
+      "source": "docs/eightfold-path/assets/11-right-concentration.webp",
+      "originalRef": "../../docs/eightfold-path/assets/11-right-concentration.webp",
+      "dimensions": [
+        2752,
+        1536
+      ],
+      "scenes": [
+        11
+      ],
+      "delivery": "eightfold-path/book/images/wide/11-right-concentration-wide.jpg",
+      "key": "11-right-concentration",
+      "sourceSHA256": "a00b093370fb01b5fa9f6cdc4a477932f1ed749672153b34e7cc41bd013565e2",
+      "sourceViewed": true,
+      "sourceNativeSize": [
+        2752,
+        1536
+      ],
+      "rawArtifact": "/workspace/generated_images/exec-05feb102-ba33-4f2d-8835-0dfe304725bf.png",
+      "rawCopy": "/workspace/artifacts/eightfold-path-multilingual/art-late/11-right-concentration-native.png",
+      "rawSHA256": "f6df2759a59a5e5c0a576fb17b8bd23d92d17985474efe6ed9ecd0e7a1dd0d79",
+      "rawCopySHA256": "f6df2759a59a5e5c0a576fb17b8bd23d92d17985474efe6ed9ecd0e7a1dd0d79",
+      "generatedNativeSize": [
+        1672,
+        941
+      ],
+      "cropXYXY": [
+        0,
+        125,
+        1672,
+        816
+      ],
+      "exactCropArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-late/11-right-concentration-exact-crop.png",
+      "exactCropSHA256": "8f5228314a47797eaf924567d3fa51732a3d86244f90dd1738f403e11721744d",
+      "deliveryPath": "eightfold-path/book/images/wide/11-right-concentration-wide.jpg",
+      "deliverySHA256": "3ce7cdc574d8eb9186d3d6e89d567ac334cfca74c142076402ede4c48990431e",
+      "deliverySize": [
+        2612,
+        1080
+      ],
+      "bytes": 814042,
+      "encoding": {
+        "format": "JPEG",
+        "quality": 90,
+        "progressive": true,
+        "subsampling": "4:4:4",
+        "pillowSampling": 0
+      },
+      "conversion": {
+        "operations": [
+          "open selected native imagegen PNG",
+          "crop exact integer XYXY box recorded above",
+          "resize cropped RGB with Lanczos to2612x1080",
+          "save JPEG quality90 progressive subsampling0"
+        ],
+        "sharpening": false,
+        "alphaComposite": false,
+        "pixelPainting": false,
+        "originalCenterPaste": false
+      },
+      "centralRegistration": {
+        "coordinateBasis": "original-aspect centered frame, percent0..100",
+        "deliveryXYWH": [
+          338.5,
+          0,
+          1935,
+          1080
+        ],
+        "originalAspect": 1.7916666666666667,
+        "wideScale": 1.3498708010335918,
+        "reviewPixelCropXYXY": [
+          338,
+          0,
+          2274,
+          1080
+        ],
+        "reviewCropDisclosure": "1936px enclosing floor/ceil crop of exact1935px frame; direct decoded finalJPEG pixels, no resampling."
+      },
+      "criticalRegions": [
+        {
+          "id": "kitten-face",
+          "panel": null,
+          "percentXYXY": [
+            46.848,
+            31.574,
+            62.041,
+            44.537
+          ]
+        },
+        {
+          "id": "kitten-left-paw-on-front-log",
+          "panel": null,
+          "percentXYXY": [
+            44.16,
+            39.815,
+            50.052,
+            46.759
+          ]
+        },
+        {
+          "id": "kitten-right-paw-on-front-log",
+          "panel": null,
+          "percentXYXY": [
+            59.664,
+            39.537,
+            65.762,
+            47.037
+          ]
+        },
+        {
+          "id": "kitten-tail",
+          "panel": null,
+          "percentXYXY": [
+            76.615,
+            23.981,
+            88.295,
+            42.13
+          ]
+        },
+        {
+          "id": "herb-backpack-vessel",
+          "panel": null,
+          "percentXYXY": [
+            64.109,
+            14.074,
+            78.734,
+            37.315
+          ]
+        },
+        {
+          "id": "herb-leaves",
+          "panel": null,
+          "percentXYXY": [
+            67.364,
+            4.444,
+            78.63,
+            17.407
+          ]
+        },
+        {
+          "id": "optical-reflection-face",
+          "panel": null,
+          "percentXYXY": [
+            46.796,
+            62.222,
+            61.886,
+            73.704
+          ]
+        },
+        {
+          "id": "optical-reflection-left-paw",
+          "panel": null,
+          "percentXYXY": [
+            43.953,
+            57.222,
+            49.897,
+            64.259
+          ]
+        },
+        {
+          "id": "optical-reflection-right-paw",
+          "panel": null,
+          "percentXYXY": [
+            59.612,
+            57.407,
+            65.762,
+            65.741
+          ]
+        },
+        {
+          "id": "optical-reflection-tail",
+          "panel": null,
+          "percentXYXY": [
+            76.15,
+            63.333,
+            87.933,
+            74.537
+          ]
+        },
+        {
+          "id": "raft-front-left-log",
+          "panel": null,
+          "percentXYXY": [
+            24.78,
+            40.37,
+            44.729,
+            53.611
+          ]
+        },
+        {
+          "id": "raft-front-main-log",
+          "panel": null,
+          "percentXYXY": [
+            48.811,
+            45.833,
+            78.682,
+            56.481
+          ]
+        },
+        {
+          "id": "raft-right-log-ends",
+          "panel": null,
+          "percentXYXY": [
+            85.142,
+            37.13,
+            97.959,
+            52.407
+          ]
+        },
+        {
+          "id": "full-moon",
+          "panel": null,
+          "percentXYXY": [
+            23.075,
+            1.481,
+            33.411,
+            19.537
+          ]
+        }
+      ],
+      "inscriptions": [],
+      "creatorReview": {
+        "originalViewed": true,
+        "selectedNativeViewed": true,
+        "finalJPEGFullFrameViewed": true,
+        "finalJPEGCentralCropViewed": true,
+        "fullReviewPath": "/workspace/sutrazen-map/eightfold-path/book/images/wide/11-right-concentration-wide.jpg",
+        "centralReviewPath": "/workspace/artifacts/eightfold-path-multilingual/art-late/11-right-concentration-central.png",
+        "centralReviewSHA256": "44a80b123d4f366a853fafeef8e420467492fe2cdfe90924e901704c0c50c3fa",
+        "notes": "One real orange monk kitten lies ON raft with two front paws resting on front log and watches his own vertically inverted optical reflection. One actual cat plus one mirror reflection, not an extra animal. Moon, backpack, tail, intact raft and reflective clear water retained. No linguistic inscriptions.",
+        "noBakedLinguisticText": true,
+        "singleContinuousFrameWithoutFogSeams": true,
+        "principalStoryCompleteInCentralCrop": true,
+        "anatomyAndPropOcclusionInspected": true,
+        "independentReview": "/workspace/artifacts/eightfold-path-multilingual/art-early/independent-late-review.json"
+      },
+      "promptReferenceChain": [
+        {
+          "promptArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-late/prompt11.txt",
+          "promptSHA256": "7b70ad3726087ec84bd548b3d685ccf677228a4d5076a2c6df790dd1b4b2abb1",
+          "rawArtifact": "/workspace/generated_images/exec-05feb102-ba33-4f2d-8835-0dfe304725bf.png",
+          "rawSHA256": "f6df2759a59a5e5c0a576fb17b8bd23d92d17985474efe6ed9ecd0e7a1dd0d79",
+          "generatedNativeSize": [
+            1672,
+            941
+          ],
+          "references": [
+            {
+              "path": "/workspace/sutrazen-map/docs/eightfold-path/assets/11-right-concentration.webp",
+              "sha256": "a00b093370fb01b5fa9f6cdc4a477932f1ed749672153b34e7cc41bd013565e2"
+            },
+            {
+              "path": "/workspace/artifacts/eightfold-path-multilingual/art-late/11-right-concentration-layout-guide.png",
+              "sha256": "0b1b2cd84c1a73149727432d95d5f9ead6560a42c7e961dcad95d283889a8bc9"
+            },
+            {
+              "path": "/workspace/artifacts/eightfold-path-multilingual/art-late/08-right-livelihood-native.png",
+              "sha256": "f1aea0424bd478844047f85cd98080a9a29d0728a8a12fb3c43f13121774a9af"
+            }
+          ],
+          "round": 1
+        }
+      ],
+      "upstreamManifestSHA256": "5b5123d4e8649f14b6aeca98113b06d0d69b991af1915de5fbdeb3180b2a97e4",
+      "nativeToDeliveryBitReconstruction": true,
+      "originalBytesPreserved": true,
+      "deliveryBytes": 814042,
+      "selectedFinalIndependentReview": {
+        "key": "11-right-concentration",
+        "result": "pass",
+        "selectedDeliverySHA256": "3ce7cdc574d8eb9186d3d6e89d567ac334cfca74c142076402ede4c48990431e",
+        "receipt": "/workspace/artifacts/eightfold-path-multilingual/art-early/independent-late-review.json",
+        "receiptSHA256": "f3b79856e773cebbfc0d64853a600c6a828946e273a536e1d0da0dd4546518d7"
+      }
+    },
+    {
+      "asset": 11,
+      "source": "docs/eightfold-path/assets/12-leaving-raft.webp",
+      "originalRef": "../../docs/eightfold-path/assets/12-leaving-raft.webp",
+      "dimensions": [
+        2752,
+        1536
+      ],
+      "scenes": [
+        12
+      ],
+      "delivery": "eightfold-path/book/images/wide/12-leaving-raft-wide.jpg",
+      "key": "12-leaving-raft",
+      "sourceSHA256": "1be2bbe3ddd0f0be1571bc260b0fd70e42f29f644bd660d49d2f6e0b0446d235",
+      "sourceViewed": true,
+      "sourceNativeSize": [
+        2752,
+        1536
+      ],
+      "rawArtifact": "/workspace/generated_images/exec-ccc421b2-1d2f-4a86-9e52-c9e9564a5559.png",
+      "rawCopy": "/workspace/artifacts/eightfold-path-multilingual/art-late/12-leaving-raft-native.png",
+      "rawSHA256": "5548a5dede1a22a7d4c259a76a7bca32cd40a00287e9644d028b80c426cdf865",
+      "rawCopySHA256": "5548a5dede1a22a7d4c259a76a7bca32cd40a00287e9644d028b80c426cdf865",
+      "generatedNativeSize": [
+        1671,
+        941
+      ],
+      "cropXYXY": [
+        0,
+        125,
+        1671,
+        816
+      ],
+      "exactCropArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-late/12-leaving-raft-exact-crop.png",
+      "exactCropSHA256": "c73644ee99eda06592cb150c3591e5d435d74e2cf21da3b7c8902bc34c3c3a37",
+      "deliveryPath": "eightfold-path/book/images/wide/12-leaving-raft-wide.jpg",
+      "deliverySHA256": "ac14d9f2fec77e448564d4a0beb58a342f7e1b33904362790daaa44c43089b62",
+      "deliverySize": [
+        2612,
+        1080
+      ],
+      "bytes": 820891,
+      "encoding": {
+        "format": "JPEG",
+        "quality": 90,
+        "progressive": true,
+        "subsampling": "4:4:4",
+        "pillowSampling": 0
+      },
+      "conversion": {
+        "operations": [
+          "open selected native imagegen PNG",
+          "crop exact integer XYXY box recorded above",
+          "resize cropped RGB with Lanczos to2612x1080",
+          "save JPEG quality90 progressive subsampling0"
+        ],
+        "sharpening": false,
+        "alphaComposite": false,
+        "pixelPainting": false,
+        "originalCenterPaste": false
+      },
+      "centralRegistration": {
+        "coordinateBasis": "original-aspect centered frame, percent0..100",
+        "deliveryXYWH": [
+          338.5,
+          0,
+          1935,
+          1080
+        ],
+        "originalAspect": 1.7916666666666667,
+        "wideScale": 1.3498708010335918,
+        "reviewPixelCropXYXY": [
+          338,
+          0,
+          2274,
+          1080
+        ],
+        "reviewCropDisclosure": "1936px enclosing floor/ceil crop of exact1935px frame; direct decoded finalJPEG pixels, no resampling."
+      },
+      "criticalRegions": [
+        {
+          "id": "kitten-turned-head",
+          "panel": null,
+          "percentXYXY": [
+            57.494,
+            52.593,
+            66.176,
+            66.204
+          ]
+        },
+        {
+          "id": "kitten-visible-empty-paw",
+          "panel": null,
+          "percentXYXY": [
+            56.925,
+            68.333,
+            59.767,
+            75.185
+          ]
+        },
+        {
+          "id": "kitten-left-walking-foot",
+          "panel": null,
+          "percentXYXY": [
+            58.889,
+            78.704,
+            62.248,
+            82.685
+          ]
+        },
+        {
+          "id": "kitten-right-walking-foot",
+          "panel": null,
+          "percentXYXY": [
+            63.747,
+            77.963,
+            66.331,
+            83.241
+          ]
+        },
+        {
+          "id": "kitten-tail",
+          "panel": null,
+          "percentXYXY": [
+            65.142,
+            73.426,
+            70.465,
+            78.704
+          ]
+        },
+        {
+          "id": "abandoned-raft-front-log-ends",
+          "panel": null,
+          "percentXYXY": [
+            6.744,
+            72.963,
+            27.106,
+            85.278
+          ]
+        },
+        {
+          "id": "abandoned-raft-ropes-and-deck",
+          "panel": null,
+          "percentXYXY": [
+            13.566,
+            65.37,
+            37.287,
+            79.815
+          ]
+        },
+        {
+          "id": "abandoned-raft-back-tip",
+          "panel": null,
+          "percentXYXY": [
+            31.86,
+            63.426,
+            40.698,
+            71.296
+          ]
+        },
+        {
+          "id": "distant-temple-stupa",
+          "panel": null,
+          "percentXYXY": [
+            16.563,
+            28.796,
+            24.574,
+            39.167
+          ]
+        },
+        {
+          "id": "nearest-trailing-pawprint",
+          "panel": null,
+          "percentXYXY": [
+            66.331,
+            83.519,
+            69.121,
+            86.481
+          ]
+        }
+      ],
+      "inscriptions": [],
+      "creatorReview": {
+        "originalViewed": true,
+        "selectedNativeViewed": true,
+        "finalJPEGFullFrameViewed": true,
+        "finalJPEGCentralCropViewed": true,
+        "fullReviewPath": "/workspace/sutrazen-map/eightfold-path/book/images/wide/12-leaving-raft-wide.jpg",
+        "centralReviewPath": "/workspace/artifacts/eightfold-path-multilingual/art-late/12-leaving-raft-central.png",
+        "centralReviewSHA256": "73d9643f4ff40b602462b537046bf3a285c296c07d576696313c9a6aa3260d57",
+        "notes": "One orange monk kitten walks away from an abandoned empty raft, looking back left, empty paws, no backpack/oar. Footprints and golden shore/flower fields retained. Temple moved left to protect a large quiet upper-right sky area for HTML poem; cat/raft resized safely. No linguistic inscriptions.",
+        "noBakedLinguisticText": true,
+        "singleContinuousFrameWithoutFogSeams": true,
+        "principalStoryCompleteInCentralCrop": true,
+        "anatomyAndPropOcclusionInspected": true,
+        "independentReview": "/workspace/artifacts/eightfold-path-multilingual/art-early/independent-late-review.json"
+      },
+      "promptReferenceChain": [
+        {
+          "promptArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-late/prompt12.txt",
+          "promptSHA256": "c6661fbb8a09b8c9210dea38e713f99cb16ca83637be3f3c4ade4d381857701f",
+          "rawArtifact": "/workspace/generated_images/exec-66d9ec8f-3155-447b-bfd3-7f2c6a2bb2f3.png",
+          "rawSHA256": "d52c0b448e6d1834af5138519909494cdab287e25f7bda958b418886a846eb5e",
+          "generatedNativeSize": [
+            1672,
+            941
+          ],
+          "references": [
+            {
+              "path": "/workspace/sutrazen-map/docs/eightfold-path/assets/12-leaving-raft.webp",
+              "sha256": "1be2bbe3ddd0f0be1571bc260b0fd70e42f29f644bd660d49d2f6e0b0446d235"
+            },
+            {
+              "path": "/workspace/artifacts/eightfold-path-multilingual/art-late/12-leaving-raft-layout-guide.png",
+              "sha256": "a8cfb42b928c63af53d6d0e57c57c5552cc9a23a91865b56b0f3ec2827f35482"
+            },
+            {
+              "path": "/workspace/artifacts/eightfold-path-multilingual/art-late/08-right-livelihood-native.png",
+              "sha256": "f1aea0424bd478844047f85cd98080a9a29d0728a8a12fb3c43f13121774a9af"
+            }
+          ],
+          "round": 1
+        },
+        {
+          "promptArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-late/prompt12revision.txt",
+          "promptSHA256": "b837a17690a92ea34128fd8fafbb050a96a6e0445c7f8445974cd4f16712591f",
+          "rawArtifact": "/workspace/generated_images/exec-ccc421b2-1d2f-4a86-9e52-c9e9564a5559.png",
+          "rawSHA256": "5548a5dede1a22a7d4c259a76a7bca32cd40a00287e9644d028b80c426cdf865",
+          "generatedNativeSize": [
+            1671,
+            941
+          ],
+          "references": [
+            {
+              "path": "/workspace/generated_images/exec-66d9ec8f-3155-447b-bfd3-7f2c6a2bb2f3.png",
+              "sha256": "d52c0b448e6d1834af5138519909494cdab287e25f7bda958b418886a846eb5e"
+            }
+          ],
+          "round": 2
+        }
+      ],
+      "quietBackgroundRegions": [
+        {
+          "id": "shore-poem-golden-sky",
+          "percentXYXY": [
+            34,
+            16,
+            96,
+            41
+          ],
+          "note": "Actual quiet golden sky; nearby temple protected separately to left. Meadow horizon below about43%."
+        }
+      ],
+      "upstreamManifestSHA256": "5b5123d4e8649f14b6aeca98113b06d0d69b991af1915de5fbdeb3180b2a97e4",
+      "nativeToDeliveryBitReconstruction": true,
+      "originalBytesPreserved": true,
+      "deliveryBytes": 820891,
+      "selectedFinalIndependentReview": {
+        "key": "12-leaving-raft",
+        "result": "pass",
+        "selectedDeliverySHA256": "ac14d9f2fec77e448564d4a0beb58a342f7e1b33904362790daaa44c43089b62",
+        "receipt": "/workspace/artifacts/eightfold-path-multilingual/art-early/independent-late-review.json",
+        "receiptSHA256": "f3b79856e773cebbfc0d64853a600c6a828946e273a536e1d0da0dd4546518d7"
+      }
+    }
+  ],
+  "independentReviews": [
+    {
+      "artifact": "/workspace/artifacts/eightfold-path-multilingual/art-late/independent-early-review.json",
+      "SHA256": "9a069bac41c99fe37c45efb9f078011afc91c996a3fe9e60e5b46875c0052c39",
+      "record": {
+        "schema": 1,
+        "reviewer": "eightfold_art_late (independent of early artwork creation)",
+        "scope": "Pure art semantic/anatomy/central composition/clarity/seam/text-removal review only. Runtime HTML label/caption/scripture placement and focus-panel behavior are separate QA by root/runtime agents.",
+        "status": "PASS",
+        "reviewedAssetCount": 6,
+        "actualOriginalFullCentralViews": 18,
+        "manifest": "/workspace/artifacts/eightfold-path-multilingual/art-early/manifest.json",
+        "manifestSHA256": "a370b2f09c8acbd5144612055e34fa2ff8ef3229c3268197b7027c4890ce3d60",
+        "centralCropMethod": "Independently decode exact finalJPEG; crop floor(left),ceil(right) around manifest centralRegistration frame. This enclosing integer pixel crop may be1936wide around exact1935px frame338.5..2273.5;03 exact16:9 frame is1920wide at346..2266. No resampling or creative edits to review crops.",
+        "sourceAndFinalHashesRecheckedAfterViews": true,
+        "repositoryMutated": false,
+        "earlyArtifactsMutated": false,
+        "nonblockingRepresentationDifferences": [
+          "05 lower-left axe is now shown inside a leather sheath with wooden handle visible, as documented by creator; original bare blade is no longer visible. The carried tool and kind-action story remain clear.",
+          "07 carried log has more regular end-grain/cross section than source fallen branch; retained carrying action and object remain clear."
+        ],
+        "assets": [
+          {
+            "key": "01-darkness",
+            "source": "/workspace/sutrazen-map/docs/eightfold-path/assets/01-darkness.webp",
+            "sourceSHA256": "b106550123fa2ee7b581749bf00f1be765c6d40ca9ce91bf697af86a78da04c2",
+            "delivery": "/workspace/sutrazen-map/eightfold-path/book/images/wide/01-darkness-wide.jpg",
+            "deliverySHA256": "f75d193478008c02a89e9e48159f2fe4b7e8e3d244f2d064e05f490f304f8b43",
+            "deliverySize": [
+              2612,
+              1080
+            ],
+            "centralRegistration": {
+              "coordinateBasis": "original-aspect centered frame, percent0..100",
+              "deliveryXYWH": [
+                338.5,
+                0,
+                1935,
+                1080
+              ],
+              "originalAspect": 1.7916666666666667,
+              "wideScale": 1.3498708010335918,
+              "reviewPixelCropXYXY": [
+                338,
+                0,
+                2273,
+                1080
+              ]
+            },
+            "actualCentralCrop": "/workspace/artifacts/eightfold-path-multilingual/art-late/independent-early/01-darkness-actual-central.png",
+            "actualCentralCropPixelXYXY": [
+              338,
+              0,
+              2274,
+              1080
+            ],
+            "actualCentralCropSHA256": "c29e2b2fed2c3d5baa10953bd58b5cac695c02a1c22023ad5ef19b4f80296cd4",
+            "status": "PASS",
+            "actualToolViews": {
+              "original": true,
+              "fullFinalJPEG": true,
+              "independentActualFinalCentralCrop": true
+            },
+            "review": {
+              "semantic": "Exactly two yellow-green cat eyes emerge from darkness, matching original motif. No extra head, face, creature or environmental subject introduced.",
+              "anatomy": "Both complete irises/pupils and highlights remain visible; eye forms read naturally as a cat gaze.",
+              "centralComposition": "Both eyes fully within original-aspect central frame with extensive black breathing room.",
+              "textAndSymbols": "Word-free original remains word-free."
+            },
+            "clarityAndSeams": "Crisp hand-drawn outlines and clean painterly fills; no old center paste, rectangular wing join, fog, blur, missing half-object or unapproved extra panel observed."
+          },
+          {
+            "key": "02-right-view",
+            "source": "/workspace/sutrazen-map/docs/eightfold-path/assets/02-right-view.webp",
+            "sourceSHA256": "aa32613ad536f88ffbe6725c5d258735caf1858257a71b7e5197644a065daab8",
+            "delivery": "/workspace/sutrazen-map/eightfold-path/book/images/wide/02-right-view-wide.jpg",
+            "deliverySHA256": "9d51314fb1833601430b66ba64affb286f9ec486513c74318e549e9cb213647c",
+            "deliverySize": [
+              2612,
+              1080
+            ],
+            "centralRegistration": {
+              "coordinateBasis": "original-aspect centered frame, percent0..100",
+              "deliveryXYWH": [
+                338.5,
+                0,
+                1935,
+                1080
+              ],
+              "originalAspect": 1.7916666666666667,
+              "wideScale": 1.3498708010335918,
+              "reviewPixelCropXYXY": [
+                338,
+                0,
+                2273,
+                1080
+              ]
+            },
+            "actualCentralCrop": "/workspace/artifacts/eightfold-path-multilingual/art-late/independent-early/02-right-view-actual-central.png",
+            "actualCentralCropPixelXYXY": [
+              338,
+              0,
+              2274,
+              1080
+            ],
+            "actualCentralCropSHA256": "5b1ca0d502c8603a096bd71ae61f5909fac809aba97c9f274b752fb03dcbe872",
+            "status": "PASS",
+            "actualToolViews": {
+              "original": true,
+              "fullFinalJPEG": true,
+              "independentActualFinalCentralCrop": true
+            },
+            "review": {
+              "semantic": "One rear-view orange monk kitten stands on rocky near shore holding map, facing dawn light across choppy blue water and distant golden stupa. All principal original objects retained; original contains no raft.",
+              "anatomy": "Two grounded hind feet and one tail clear. One near paw visibly supports rolled map; far arm/hand is plausibly occluded behind map/body. No detached or extra limb.",
+              "centralComposition": "Whole kitten, map, tail, near-shore stance, sunrise and stupa fit central frame.",
+              "textAndSymbols": "Map contains geographic lines rather than baked linguistic lettering."
+            },
+            "clarityAndSeams": "Crisp hand-drawn outlines and clean painterly fills; no old center paste, rectangular wing join, fog, blur, missing half-object or unapproved extra panel observed."
+          },
+          {
+            "key": "03-right-intention",
+            "source": "/workspace/sutrazen-map/docs/eightfold-path/assets/03-right-intention.webp",
+            "sourceSHA256": "dd7758875789ccdfc7f60984277d0545c5f33317c8c0493a1a16a18e27a3d526",
+            "delivery": "/workspace/sutrazen-map/eightfold-path/book/images/wide/03-right-intention-wide.jpg",
+            "deliverySHA256": "1b72cd375d860f06058db631479f2c0e659d29a1b747d936d719f38bcc3b1999",
+            "deliverySize": [
+              2612,
+              1080
+            ],
+            "centralRegistration": {
+              "coordinateBasis": "original-aspect centered frame, percent0..100",
+              "deliveryXYWH": [
+                346.0,
+                0,
+                1920,
+                1080
+              ],
+              "originalAspect": 1.7777777777777777,
+              "wideScale": 1.3604166666666666,
+              "reviewPixelCropXYXY": [
+                346,
+                0,
+                2266,
+                1080
+              ]
+            },
+            "actualCentralCrop": "/workspace/artifacts/eightfold-path-multilingual/art-late/independent-early/03-right-intention-actual-central.png",
+            "actualCentralCropPixelXYXY": [
+              346,
+              0,
+              2266,
+              1080
+            ],
+            "actualCentralCropSHA256": "34c8c1b1d1359bec52dc6cb5fa978a3f3586e3981b965b14bcfecfb64c16e761",
+            "status": "PASS",
+            "actualToolViews": {
+              "original": true,
+              "fullFinalJPEG": true,
+              "independentActualFinalCentralCrop": true
+            },
+            "review": {
+              "semantic": "One orange monk kitten supports gold compass and grips single leaf-tipped spear/long tool. Purple toxic flowers and vapor, skull warning board and forked forest path retained. Tool points upward/right away from face.",
+              "anatomy": "Compass-supporting paw sits under rim; other forepaw wraps wooden shaft naturally. Two feet and one tail visible. No extra creature or limb.",
+              "centralComposition": "Full poison flower/vapor group, board, compass, spear tip and kitten fit central original16:9 frame; environmental wings continuous.",
+              "textAndSymbols": "Original DANGER/TOXIC removed from actual lower wooden board, leaving clean blank timber. Skull/crossbones retained. Compass retains rose/needle/ticks without language letters."
+            },
+            "clarityAndSeams": "Crisp hand-drawn outlines and clean painterly fills; no old center paste, rectangular wing join, fog, blur, missing half-object or unapproved extra panel observed."
+          },
+          {
+            "key": "04-unwholesome-actions",
+            "source": "/workspace/sutrazen-map/docs/eightfold-path/assets/04-unwholesome-actions.webp",
+            "sourceSHA256": "d2f5553f2f2912fc2bb11453474cf763aa03e1efe09c5a3089851d526697a725",
+            "delivery": "/workspace/sutrazen-map/eightfold-path/book/images/wide/04-unwholesome-actions-wide.jpg",
+            "deliverySHA256": "426479bed2d304f0204f2ac09308ebcd5906eacda07e62efddded5a762340402",
+            "deliverySize": [
+              2612,
+              1080
+            ],
+            "centralRegistration": {
+              "coordinateBasis": "original-aspect centered frame, percent0..100",
+              "deliveryXYWH": [
+                338.5,
+                0,
+                1935,
+                1080
+              ],
+              "originalAspect": 1.7916666666666667,
+              "wideScale": 1.3498708010335918,
+              "reviewPixelCropXYXY": [
+                338,
+                0,
+                2273,
+                1080
+              ]
+            },
+            "actualCentralCrop": "/workspace/artifacts/eightfold-path-multilingual/art-late/independent-early/04-unwholesome-actions-relocated-sign-actual-central.png",
+            "actualCentralCropPixelXYXY": [
+              338,
+              0,
+              2274,
+              1080
+            ],
+            "actualCentralCropSHA256": "054c8057a115675e81c95749cae8a79f2501e44690f11a0beeecbe9a8f59992a",
+            "status": "PASS",
+            "actualToolViews": {
+              "original": true,
+              "fullFinalJPEG": true,
+              "independentActualFinalCentralCrop": true
+            },
+            "review": {
+              "semantic": "Four authored panels in original order: angry cat chopping log by warning sign; startled cat seeing broken nest/eggs; bear reprimanding cat holding axe; worried cat in wood bed with dream bubbles of eggs and bear. One actual cat per panel; actual bear only lower-left, dreamed bear head only in authored bubble.",
+              "anatomy": "Upper-left two paws wrap axe shaft with grounded stance; upper-right two raised forepaws and two feet clear; lower-left raised palm/held axe coherent; lower-right two paws rest atop blanket. No extra actors outside authored dream images.",
+              "centralComposition": "Complete four authored story groups and central2x2 panel axes retained. Entire relocated upper-left warning board, full log, axe and kitten fit central frame; other3panel stories remain semantically and compositionally equivalent to prior approved art. No pixel identity claimed.",
+              "textAndSymbols": "Original 禁止砍伐 remains removed. Relocated upper-left board has genuine clean blank paper upper area, preserved redX below, intact wood frame and short visible post grounded in grass before panel divider. No new words."
+            },
+            "clarityAndSeams": "Crisp hand-drawn outlines and clean painterly fills; no old center paste, rectangular wing join, fog, blur, missing half-object or unapproved extra panel observed.",
+            "focusedSignRelocationReview": {
+              "status": "PASS",
+              "actualOriginalViewedAgain": true,
+              "actualNewFullJPEGViewed": true,
+              "actualNewIndependentCentralCropViewed": true,
+              "priorDeliverySHA256": "277d70bedebe4c5c88e11b67907f16c6715f903f987790d15b05999285e1bee4",
+              "newDeliverySHA256": "426479bed2d304f0204f2ac09308ebcd5906eacda07e62efddded5a762340402",
+              "boardGrounded": true,
+              "fullLogRestoredNotShortened": true,
+              "twoPawAxeGripAndStanceNatural": true,
+              "threeOtherPanelStoriesRetained": true,
+              "noExtraActorsOutsideAuthoredDreams": true,
+              "redXRetainedAndUpperPaperBlank": true,
+              "boardApproxCentralPercentXYXY": [
+                33,
+                22.5,
+                46.5,
+                42
+              ],
+              "blankPaperPercentXYXY": [
+                34.141,
+                24.627,
+                45.307,
+                31.194
+              ],
+              "gridEvidence": {
+                "inspection": "Visual and cream-line continuity check on actualJPEG; no extra panels or shifted central grid.",
+                "verticalCreamBandXInclusive": [
+                  1300,
+                  1310
+                ],
+                "horizontalCreamBandYInclusive": [
+                  536,
+                  542
+                ],
+                "bandCenterXY": [
+                  1305,
+                  539
+                ],
+                "idealCanvasCenterXY": [
+                  1306,
+                  540
+                ],
+                "note": "Authored cream divider centers within1deliverypixel of canvas center; bands include central reading/focus boundaries."
+              },
+              "artOnlyLimitation": "HTML multilingual sign fitting/caption occlusion and focus behavior remain separate root/runtime QA."
+            }
+          },
+          {
+            "key": "05-wholesome-actions",
+            "source": "/workspace/sutrazen-map/docs/eightfold-path/assets/05-wholesome-actions.webp",
+            "sourceSHA256": "bac93ea7f3eecaf12efbabbd8d219d0007dc8cd4024b9d8eea334db8ac4f10a4",
+            "delivery": "/workspace/sutrazen-map/eightfold-path/book/images/wide/05-wholesome-actions-wide.jpg",
+            "deliverySHA256": "976ce5f488e6878b0f42576fa851f8ce59a4c528097b8d8f9a1b82dcf145388c",
+            "deliverySize": [
+              2612,
+              1080
+            ],
+            "centralRegistration": {
+              "coordinateBasis": "original-aspect centered frame, percent0..100",
+              "deliveryXYWH": [
+                338.5,
+                0,
+                1935,
+                1080
+              ],
+              "originalAspect": 1.7916666666666667,
+              "wideScale": 1.3498708010335918,
+              "reviewPixelCropXYXY": [
+                338,
+                0,
+                2273,
+                1080
+              ]
+            },
+            "actualCentralCrop": "/workspace/artifacts/eightfold-path-multilingual/art-late/independent-early/05-wholesome-actions-actual-central.png",
+            "actualCentralCropPixelXYXY": [
+              338,
+              0,
+              2274,
+              1080
+            ],
+            "actualCentralCropSHA256": "75d440461d110391de7277f8c63fb6b3f2a39143ad1c3b397ff4a06fc132a43d",
+            "status": "PASS",
+            "actualToolViews": {
+              "original": true,
+              "fullFinalJPEG": true,
+              "independentActualFinalCentralCrop": true
+            },
+            "review": {
+              "semantic": "Four authored panels retained in original order: kitten bows/apologizes to friendly bear; carries gathered fallen wood by stream; greets/protects green caterpillar on log; sleeps peacefully under crescent and stars. One cat per panel, bear only upper-left and caterpillar only lower-left.",
+              "anatomy": "Bowing forepaws join naturally, carrying paws support wood bundle from below, raised greeting paw and strap-hand coherent, two sleeping paws atop blanket. Grounded feet, single tails where exposed. Tool is shown in leather sheath on back, with wooden handle visible, instead of original exposed axe blade; prop identity/story remains readable.",
+              "centralComposition": "Complete bear/kitten, bundle, caterpillar/log, exposed tails and sleeping bed fit central crop. Original2x2 panel arrangement retained.",
+              "textAndSymbols": "Word-free source remains word-free; crescent/stars preserved."
+            },
+            "clarityAndSeams": "Crisp hand-drawn outlines and clean painterly fills; no old center paste, rectangular wing join, fog, blur, missing half-object or unapproved extra panel observed."
+          },
+          {
+            "key": "07-right-action-swans",
+            "source": "/workspace/sutrazen-map/docs/eightfold-path/assets/07-right-action-swans.webp",
+            "sourceSHA256": "3c1348fbe62ee7457259c24a24ea22585a66b18c6405b099ce622d28ecb14d06",
+            "delivery": "/workspace/sutrazen-map/eightfold-path/book/images/wide/07-right-action-swans-wide.jpg",
+            "deliverySHA256": "d447b7378decba4fdc00ed26745a70c02d2e649ca668b9431ef48abbd9916d29",
+            "deliverySize": [
+              2612,
+              1080
+            ],
+            "centralRegistration": {
+              "coordinateBasis": "original-aspect centered frame, percent0..100",
+              "deliveryXYWH": [
+                338.5,
+                0,
+                1935,
+                1080
+              ],
+              "originalAspect": 1.7916666666666667,
+              "wideScale": 1.3498708010335918,
+              "reviewPixelCropXYXY": [
+                338,
+                0,
+                2273,
+                1080
+              ]
+            },
+            "actualCentralCrop": "/workspace/artifacts/eightfold-path-multilingual/art-late/independent-early/07-right-action-swans-actual-central.png",
+            "actualCentralCropPixelXYXY": [
+              338,
+              0,
+              2274,
+              1080
+            ],
+            "actualCentralCropSHA256": "a66604febe7c300b3c7162cb5c53a3dfaf0c178a71330d4d54fb8038251a327a",
+            "status": "PASS",
+            "actualToolViews": {
+              "original": true,
+              "fullFinalJPEG": true,
+              "independentActualFinalCentralCrop": true
+            },
+            "review": {
+              "semantic": "One peaceful eyes-closed kitten carries one log on shore beside exactly two white swans whose necks form heart shape under retained red heart. Lake, lilies, forest and mountains retained.",
+              "anatomy": "Two distinct forepaws support/log grip and attach naturally to body; two hind feet grounded, one tail complete. Both whole swans have clear beaks, connected curved necks, wings/bodies/tails.",
+              "centralComposition": "Both swans including full tail feathers, red heart, whole log and entire kitten fit central crop with no story object assigned to side wings.",
+              "textAndSymbols": "Word-free original remains word-free, original red heart symbol retained."
+            },
+            "clarityAndSeams": "Crisp hand-drawn outlines and clean painterly fills; no old center paste, rectangular wing join, fog, blur, missing half-object or unapproved extra panel observed."
+          }
+        ],
+        "focusedReReview": {
+          "asset": "04-unwholesome-actions",
+          "reason": "Root-authorized creative whole-board relocation after actual phone caption/sign HTML collision.",
+          "status": "PASS",
+          "additionalActualViews": 3,
+          "previousReportArchive": "/workspace/artifacts/eightfold-path-multilingual/art-late/independent-early-review-before-04-sign-relocation.json",
+          "previousReportSHA256": "2844d8d6e89d2405ded641b417335cc718d0064d4e69fcd9d3ff1e870ec9caf4",
+          "unchangedApprovedRecords": [
+            "01-darkness",
+            "02-right-view",
+            "03-right-intention",
+            "05-wholesome-actions",
+            "07-right-action-swans"
+          ],
+          "unchangedFiveSourceAndDeliveryHashesRechecked": true,
+          "unchangedFiveRecordsByteSemanticEqual": true
+        }
+      }
+    },
+    {
+      "artifact": "/workspace/artifacts/eightfold-path-multilingual/art-early/independent-late-review.json",
+      "SHA256": "f3b79856e773cebbfc0d64853a600c6a828946e273a536e1d0da0dd4546518d7",
+      "record": {
+        "schema": 1,
+        "reviewer": "independent early-art agent",
+        "bookId": "eightfold-path",
+        "readOnlyScope": "Reviewed originals/finalJPEGs/central crops. No late asset/source/manifest files modified.",
+        "coordinateBasis": {
+          "originalDimensions": [
+            2752,
+            1536
+          ],
+          "deliveryDimensions": [
+            2612,
+            1080
+          ],
+          "exactCentralFloatXYXY": [
+            338.5,
+            0,
+            2273.5,
+            1080
+          ],
+          "independentIntegerCropXYXY": [
+            338,
+            0,
+            2273,
+            1080
+          ],
+          "independentIntegerCropSize": [
+            1935,
+            1080
+          ],
+          "integerCropOffsetDisclosure": "Integer independent crop is0.5deliverypixel left of exact mathematical centered frame. Creator floor/ceil crop encloses frame with1936pixels; both preserve complete stories."
+        },
+        "allReviewedAssetsPass": true,
+        "assets": [
+          {
+            "key": "08-right-livelihood",
+            "finalJPEGPath": "/workspace/sutrazen-map/eightfold-path/book/images/wide/08-right-livelihood-wide.jpg",
+            "finalJPEG_SHA256": "06fd3d952c0b67572570cbe7343aa82729fb503e8fa5d07dad70c31dae222236",
+            "actualCentralCropPath": "/workspace/artifacts/eightfold-path-multilingual/art-early/independent-late/08-right-livelihood-06fd3d952c0b-final-central.png",
+            "actualCentralCrop_SHA256": "74474a3d7bc370ec7de6960d42a30283c71b7b70831155c2a7fb103debd5b1f4",
+            "reviewPath": "/workspace/artifacts/eightfold-path-multilingual/art-early/independent-late/08-right-livelihood-06fd3d952c0b-central-review.png",
+            "originalPath": "/workspace/sutrazen-map/docs/eightfold-path/assets/08-right-livelihood.webp",
+            "originalSHA256": "2747c0bf2b6c468aec73b9156ed46dd86644de20d5fac445a3347e8b056d359d",
+            "originalViewed": true,
+            "fullFinalJPEGViewed": true,
+            "actualFinalCentralCropViewed": true,
+            "creatorEnclosingCrop": {
+              "path": "/workspace/artifacts/eightfold-path-multilingual/art-late/08-right-livelihood-central.png",
+              "sha256": "526de276bab268725da503621b57215d88215ef53088c4b9d4e660e7641ef0d0",
+              "cropXYXY": [
+                338,
+                0,
+                2274,
+                1080
+              ],
+              "matchesDecodedFinalJPEG": true
+            },
+            "fullFrameNoCompositeSeams": true,
+            "noBakedLinguisticText": true,
+            "centralPrincipalStoryComplete": true,
+            "review": {
+              "story": "Exactly one kitten and one bear face each other in forest. Kitten carries empty woven basket and back basket of plants; bear supports bag of berries/plants. Both actors, ears, paws, feet, kitten tail and complete containers fit central view.",
+              "grips": "Visible kitten paw wraps basket front; other hand is plausibly occluded as in original. Bear paws support sack without detached limbs. No raft/paddle in this scene.",
+              "result": "PASS"
+            }
+          },
+          {
+            "key": "09-right-effort",
+            "finalJPEGPath": "/workspace/sutrazen-map/eightfold-path/book/images/wide/09-right-effort-wide.jpg",
+            "finalJPEG_SHA256": "74fa11321f82d938b149ff512b967b8dc5094a1bc21a7aabf2aac8c516e68804",
+            "actualCentralCropPath": "/workspace/artifacts/eightfold-path-multilingual/art-early/independent-late/09-right-effort-74fa11321f82-final-central.png",
+            "actualCentralCrop_SHA256": "1de4db8d1c9e18b77848f501cc192cb133443ef11058a0f1e46609106650abe5",
+            "reviewPath": "/workspace/artifacts/eightfold-path-multilingual/art-early/independent-late/09-right-effort-74fa11321f82-central-review.png",
+            "originalPath": "/workspace/sutrazen-map/docs/eightfold-path/assets/09-right-effort.webp",
+            "originalSHA256": "8da5d7bb7ab9ff129ff7719d5112c7d9e3a777f2b191b97c1010e37d2e640d3c",
+            "originalViewed": true,
+            "fullFinalJPEGViewed": true,
+            "actualFinalCentralCropViewed": true,
+            "creatorEnclosingCrop": {
+              "path": "/workspace/artifacts/eightfold-path-multilingual/art-late/09-right-effort-central.png",
+              "sha256": "124722b9ae752ac96467266a3082abf02f9c508a120f7ebe10fb15b3f25030f5",
+              "cropXYXY": [
+                338,
+                0,
+                2274,
+                1080
+              ],
+              "matchesDecodedFinalJPEG": true
+            },
+            "fullFrameNoCompositeSeams": true,
+            "noBakedLinguisticText": true,
+            "centralPrincipalStoryComplete": true,
+            "review": {
+              "story": "One determined kitten rows a tied-log raft through large waves toward sunset, retaining back basket/green contents and single tail.",
+              "raftFooting": "Both complete hind paws visibly contact upper raft logs. Neither foot rests on paddle or water.",
+              "grips": "Exactly two forepaws wrap the same coherent straight wooden shaft; full broad blade remains connected. Blade, handle, cat, tail and whole raft inside central crop.",
+              "result": "PASS"
+            }
+          },
+          {
+            "key": "10-right-mindfulness",
+            "finalJPEGPath": "/workspace/sutrazen-map/eightfold-path/book/images/wide/10-right-mindfulness-wide.jpg",
+            "finalJPEG_SHA256": "c0279538f857a43c8a7494f1d378b18ac00a322df5ebad81791b4fc465105b6d",
+            "actualCentralCropPath": "/workspace/artifacts/eightfold-path-multilingual/art-early/independent-late/10-right-mindfulness-c0279538f857-final-central.png",
+            "actualCentralCrop_SHA256": "cd65d92f02af39937c93166a71dbb97a5856805b660c1b78441689fbdda78263",
+            "reviewPath": "/workspace/artifacts/eightfold-path-multilingual/art-early/independent-late/10-right-mindfulness-c0279538f857-central-review.png",
+            "originalPath": "/workspace/sutrazen-map/docs/eightfold-path/assets/10-right-mindfulness.webp",
+            "originalSHA256": "01c2206ad96482ff2b71f56da45e8ea38e26d2755c9c004d29a2371551d6a6a8",
+            "originalViewed": true,
+            "fullFinalJPEGViewed": true,
+            "actualFinalCentralCropViewed": true,
+            "creatorEnclosingCrop": {
+              "path": "/workspace/artifacts/eightfold-path-multilingual/art-late/10-right-mindfulness-central.png",
+              "sha256": "2aaf5e7df29c0b3b8c5f2e1fc256ba68dd983372df7473f3c1d4263597083e9c",
+              "cropXYXY": [
+                338,
+                0,
+                2274,
+                1080
+              ],
+              "matchesDecodedFinalJPEG": true
+            },
+            "fullFrameNoCompositeSeams": true,
+            "noBakedLinguisticText": true,
+            "centralPrincipalStoryComplete": true,
+            "review": {
+              "story": "One calm attentive kitten stands on raft with back basket and paddle amid four symbolic water-claw crests. This is scene10, not scene09.",
+              "raftFooting": "Both feet stand on raft logs; planted stance reads clearly.",
+              "grips": "Two paws grip one coherent continuous wooden paddle, without extra limbs or impossible bends.",
+              "waterClaws": "Four separate three-pronged wave motifs surround raft: upper-left, lower-left, upper-right, lower-right. Foam/water contours and continuous wave bases identify them as symbolic water, not anatomical hands; no nails, joints or independent arms.",
+              "result": "PASS"
+            }
+          },
+          {
+            "key": "11-right-concentration",
+            "finalJPEGPath": "/workspace/sutrazen-map/eightfold-path/book/images/wide/11-right-concentration-wide.jpg",
+            "finalJPEG_SHA256": "3ce7cdc574d8eb9186d3d6e89d567ac334cfca74c142076402ede4c48990431e",
+            "actualCentralCropPath": "/workspace/artifacts/eightfold-path-multilingual/art-early/independent-late/11-right-concentration-3ce7cdc574d8-final-central.png",
+            "actualCentralCrop_SHA256": "aee0b0e5ca5a8c98ba1e689770d13ca3fa2daf52aa234fb12f816c4931b286de",
+            "reviewPath": "/workspace/artifacts/eightfold-path-multilingual/art-early/independent-late/11-right-concentration-3ce7cdc574d8-central-review.png",
+            "originalPath": "/workspace/sutrazen-map/docs/eightfold-path/assets/11-right-concentration.webp",
+            "originalSHA256": "a00b093370fb01b5fa9f6cdc4a477932f1ed749672153b34e7cc41bd013565e2",
+            "originalViewed": true,
+            "fullFinalJPEGViewed": true,
+            "actualFinalCentralCropViewed": true,
+            "creatorEnclosingCrop": {
+              "path": "/workspace/artifacts/eightfold-path-multilingual/art-late/11-right-concentration-central.png",
+              "sha256": "44a80b123d4f366a853fafeef8e420467492fe2cdfe90924e901704c0c50c3fa",
+              "cropXYXY": [
+                338,
+                0,
+                2274,
+                1080
+              ],
+              "matchesDecodedFinalJPEG": true
+            },
+            "fullFrameNoCompositeSeams": true,
+            "noBakedLinguisticText": true,
+            "centralPrincipalStoryComplete": true,
+            "review": {
+              "story": "One genuine kitten crouches prone on raft looking into quiet moonlit water, carrying back basket. Front paws rest naturally on log deck; hind legs plausibly occluded by body/robe.",
+              "reflection": "Exactly one inverted, aligned optical kitten/basket/tail reflection below waterline. Water bands and transparency separate reflection from real character; no extra independent cat.",
+              "central": "Whole raft, kitten, basket greenery, single tail, moon and reflection fit central crop.",
+              "result": "PASS"
+            }
+          },
+          {
+            "key": "12-leaving-raft",
+            "finalJPEGPath": "/workspace/sutrazen-map/eightfold-path/book/images/wide/12-leaving-raft-wide.jpg",
+            "finalJPEG_SHA256": "ac14d9f2fec77e448564d4a0beb58a342f7e1b33904362790daaa44c43089b62",
+            "actualCentralCropPath": "/workspace/artifacts/eightfold-path-multilingual/art-early/independent-late/12-leaving-raft-ac14d9f2fec7-final-central.png",
+            "actualCentralCrop_SHA256": "c662c4d666fcb179974c2aa575d6fc6d0dec35f670f547e17bf8e43fb0562ec2",
+            "reviewPath": "/workspace/artifacts/eightfold-path-multilingual/art-early/independent-late/12-leaving-raft-ac14d9f2fec7-central-review.png",
+            "originalPath": "/workspace/sutrazen-map/docs/eightfold-path/assets/12-leaving-raft.webp",
+            "originalSHA256": "1be2bbe3ddd0f0be1571bc260b0fd70e42f29f644bd660d49d2f6e0b0446d235",
+            "originalViewed": true,
+            "fullFinalJPEGViewed": true,
+            "actualFinalCentralCropViewed": true,
+            "creatorEnclosingCrop": {
+              "path": "/workspace/artifacts/eightfold-path-multilingual/art-late/12-leaving-raft-central.png",
+              "sha256": "73d9643f4ff40b602462b537046bf3a285c296c07d576696313c9a6aa3260d57",
+              "cropXYXY": [
+                338,
+                0,
+                2274,
+                1080
+              ],
+              "matchesDecodedFinalJPEG": true
+            },
+            "fullFrameNoCompositeSeams": true,
+            "noBakedLinguisticText": true,
+            "centralPrincipalStoryComplete": true,
+            "review": {
+              "story": "One empty-handed rear/three-quarter kitten walks on dry shore, leaving complete log raft at left waterline; footprints, flower meadow, winding path and distant stupa retained. Both feet/tail/paw are natural, no object carried.",
+              "poemSpace": {
+                "centralPercentXYXY": [
+                  34,
+                  16,
+                  96,
+                  40
+                ],
+                "assessment": "Quiet light-gold sky, clear of kitten, raft, stupa and dense foreground flowers. Appropriate art background for future HTML poem; actual multilingual browser overlay fitting remains root QA."
+              },
+              "compositionChange": "Distant stupa moved to upper-left central area around21% to preserve quiet poem space, within approved full-frame redraw scope.",
+              "result": "PASS"
+            }
+          }
+        ],
+        "limitations": "Semantic illustration review and hash binding only; four-language caption/label/poem overlap, browser/device and physical Safari checks are separate root QA."
+      }
+    },
+    {
+      "artifact": "/workspace/artifacts/eightfold-path-multilingual/art-late/independent-03-style-final-review.json",
+      "SHA256": "96645409b990c4bcf4bbdac3e33d675d9028fb1adb2408c8a1418b856abf425f",
+      "record": {
+        "schema": 1,
+        "reviewer": "eightfold_art_late, independent of 03 artwork creation",
+        "status": "PASS",
+        "scope": "Final 03 style-cleanup art review only. Historical 14429 relocation approval remains archived and is not rewritten. Runtime HTML overlay/focus QA is separate.",
+        "key": "03-right-intention",
+        "source": "docs/eightfold-path/assets/03-right-intention.webp",
+        "sourceSHA256": "dd7758875789ccdfc7f60984277d0545c5f33317c8c0493a1a16a18e27a3d526",
+        "delivery": "eightfold-path/book/images/wide/03-right-intention-wide.jpg",
+        "deliverySHA256": "d8a669b398cba188c6f9b871dc7c41cd38ce83a8abc12de9045f6f316118023b",
+        "deliverySize": [
+          2612,
+          1080
+        ],
+        "focusedManifest": "/workspace/artifacts/eightfold-path-multilingual/art-early/03-replacement-manifest.json",
+        "focusedManifestSHA256": "bcb1d207fc798943df3c8d50aceacb1895149050b5d9db30309c1eb1a9381a63",
+        "previousRelocationReportArchive": "/workspace/artifacts/eightfold-path-multilingual/art-late/independent-03-relocation-review-before-style-cleanup.json",
+        "previousRelocationReportSHA256": "0c984accf64003f0dfbe058578b74493ba42aa9c4ec17285a101abcc38dcec21",
+        "previousStyleJPEG": "/workspace/artifacts/eightfold-path-multilingual/art-early/03-right-intention-before-style-cleanup.jpg",
+        "previousStyleSHA256": "14429a8373b383fed4f7e7ad411e99bb7df191b2ae5d992cc11d583607b1fb53",
+        "actualToolViews": {
+          "originalSourceViewedAgain": true,
+          "newFullJPEGViewed": true,
+          "newActualCentralCropViewed": true,
+          "beforeAfterFaceAndGroundPatchesViewed": true
+        },
+        "centralFrameXYWH": [
+          346,
+          0,
+          1920,
+          1080
+        ],
+        "centralCrop": "/workspace/artifacts/eightfold-path-multilingual/art-late/independent-early/03-right-intention-style-final-actual-central.png",
+        "centralCropSHA256": "9e4df169102215523d442b390b243501c701490085410dcdb3ae39dda5cb7c4c",
+        "centralCropPixelXYXY": [
+          346,
+          0,
+          2266,
+          1080
+        ],
+        "comparativeStyleResult": "Raised glossy/faceted highlights and thick repeated relief texture on the previous face/ground are clearly reduced. The final uses flatter gentle washes and finer drawn details; facial features and compass remain crisp. No blur was introduced.",
+        "storyAndAnatomyResult": "Exactly one orange monk kitten, one gold compass and one leaf-tipped spear, three purple flowers and exactly three distinct purple vapor wisps, retained skull/crossbones board and forest path. Left paw supports compass rim; right paw wraps spear shaft; two feet grounded and one full tail visible. No extra actor or limb.",
+        "geometryResult": "The quiet upper-left region and lowered poison/sign geometry remain intact. Whole cluster, board, post, kitten, compass and spear tip fit the original 16:9 central frame. Post remains grounded; blank tan wood beneath skull remains genuinely word-free. No pixel identity claim.",
+        "retainedWarningBlankPercentXYXY": [
+          25.75,
+          55.556,
+          38.25,
+          63.556
+        ],
+        "retainedQuietRegionPercentXYXY": [
+          1,
+          16,
+          43,
+          41
+        ],
+        "textAndSymbolsResult": "Original DANGER/TOXIC words removed; skull/crossbones retained. Compass retains rose, needle and ticks without linguistic letters. No new words or labels.",
+        "nativeMetadataDisclosure": {
+          "selectedNativeSize": [
+            1950,
+            807
+          ],
+          "exactCropXYXY": [
+            0,
+            0,
+            1950,
+            806
+          ],
+          "deliveryResampledTo": [
+            2612,
+            1080
+          ],
+          "note": "Native and crop details read from creator focused manifest; this independent receipt binds actual final JPEG hash and decoded crop."
+        },
+        "repositoryMutated": false,
+        "creatorArtifactsMutated": false
+      }
+    },
+    {
+      "artifact": "/workspace/artifacts/eightfold-path-multilingual/art-early/independent-05-style-final-review.json",
+      "SHA256": "4ee0cefa4171cedfccc4e2979222e3a09488bcd3d12deb6ffa2ffd71e964ddd2",
+      "record": {
+        "schema": 1,
+        "bookId": "eightfold-path",
+        "asset": "05-wholesome-actions",
+        "reviewer": "independentearlyartagent",
+        "readOnlyScope": "Readsource/installedJPEG/candidate/focusedmanifest/comparisons; wroteonlynewindependentreviewartifacts. No05source/final/creatorartifact/manifestmodified.",
+        "result": "PASS",
+        "finalJPEGPath": "/workspace/sutrazen-map/eightfold-path/book/images/wide/05-wholesome-actions-wide.jpg",
+        "finalJPEG_SHA256": "d93db3be7ef74a3bb5f8dd6d1015b7e3cb932e44359abbe54845e8bd015144b5",
+        "installedEqualsApprovedCandidateByteForByte": true,
+        "originalPath": "/workspace/sutrazen-map/docs/eightfold-path/assets/05-wholesome-actions.webp",
+        "originalSHA256": "bac93ea7f3eecaf12efbabbd8d219d0007dc8cd4024b9d8eea334db8ac4f10a4",
+        "sourceMatchesBaseline": true,
+        "focusedManifestPath": "/workspace/artifacts/eightfold-path-multilingual/art-late/05-style-cleanup/05-replacement-manifest.json",
+        "focusedManifestSHA256": "8a41b64a6c909255dd0f99ab6af72fdcde27c39568932f7c6729224454ecf2a6",
+        "focusedAssetDeliveryHashMatchesInstalled": true,
+        "actualViews": {
+          "sourceOriginalViewed": true,
+          "installedFullJPEGViewed": true,
+          "installedDecodedCentralCropViewed": true,
+          "independentCentralCropPath": "/workspace/artifacts/eightfold-path-multilingual/art-early/independent-05-style-final/actual-final-central.png",
+          "independentCentralCropSHA256": "371ea1de34973fd6a4bbbe877c07270164c3da6ea522561419aea38855b60af2",
+          "centralReviewPath": "/workspace/artifacts/eightfold-path-multilingual/art-early/independent-05-style-final/actual-final-central-review.png",
+          "quietColumnDetailPath": "/workspace/artifacts/eightfold-path-multilingual/art-early/independent-05-style-final/quiet-column-detail.png",
+          "comparisonPaths": [
+            "/workspace/artifacts/eightfold-path-multilingual/art-late/05-style-cleanup/blanket-comparison.png",
+            "/workspace/artifacts/eightfold-path-multilingual/art-late/05-style-cleanup/night-sky-comparison.png",
+            "/workspace/artifacts/eightfold-path-multilingual/art-late/05-style-cleanup/bear-fur-comparison.png"
+          ]
+        },
+        "centralGeometry": {
+          "originalSize": [
+            2752,
+            1536
+          ],
+          "finalSize": [
+            2612,
+            1080
+          ],
+          "exactCentralFloatXYXY": [
+            338.5,
+            0,
+            2273.5,
+            1080
+          ],
+          "independentIntegerCropXYXY": [
+            338,
+            0,
+            2273,
+            1080
+          ],
+          "cropSize": [
+            1935,
+            1080
+          ],
+          "disclosure": "Integercropis0.5deliverypixelleftofexactcenter; allprincipalstoryobjectsremaincomplete."
+        },
+        "checks": {
+          "fourPanelGridCenteredAt50_50": true,
+          "oneCatPerPanel": true,
+          "bearOnlyTopLeft": true,
+          "topLeftBearAndBowingCatWhollyCentral": true,
+          "topLeftBearPawsFeetEarsComplete": true,
+          "topLeftCatBowingFaceClaspedPawsFeetTailNatural": true,
+          "topLeftActorsSeparatedWithoutEmbedding": true,
+          "quietTopLeftRightTeachingColumnPercentXYXY": [
+            34.2,
+            16,
+            49.5,
+            48
+          ],
+          "quietColumnContainsNoActorFacePawTailOrCoreProp": true,
+          "topRightFallenBranchesTwoCoherentPawSupports": true,
+          "bottomLeftGreenCaterpillarProtectedOnCompleteFallenLog": true,
+          "bottomLeftToolSafelySheathedAsPreviouslyApproved": true,
+          "bottomRightPeacefulFaceTwoBlanketPawsCompleteBed": true,
+          "otherThreePanelStoriesPosesGripsAndPlacementRetained": true,
+          "allPrincipalStoryWithinCentralCrop": true,
+          "noLinguisticTextBaked": true,
+          "noCompositeSeams": true
+        },
+        "styleAssessment": {
+          "result": "PASS",
+          "specificFinding": "Newd93hasclearlycleanermattegouachethanb648: exaggeratedshiny/scallopedlozengesreducedonblueblanket,nightskyandbearfur; edgesremaincrisp, skin/clothformsreadclearly. Somefaintwatercolor/paperpatternremains, notclaimingtexturefreepixels.",
+          "comparedAgainstFrozenLayoutSHA256": "b6486f44b075bcb7b7556bafe00e642bc1764da3967bfd1fc223be17712f9a0b",
+          "noSemanticTradeoffObserved": true
+        },
+        "priorFindingPreserved": {
+          "path": "/workspace/artifacts/eightfold-path-multilingual/art-early/independent-05-refinement/independent-review.json",
+          "sha256": "48052d83e56dbc42c6d2fb568793b2b2a21034e58d985e7d6f39b885a04343c5",
+          "status": "Oldb648texturefindingretainedverbatim; thisnewreceiptbindsonlyfinald93."
+        },
+        "unresolvedArtIssues": [],
+        "scopeLimit": "Independentstaticillustrationandhashreview; actualfourlanguageDOMlabel/captionfitanddevicebrowserchecksarerootQA."
+      }
+    }
+  ],
+  "selectedFinalIndependentApprovals": [
+    {
+      "key": "01-darkness",
+      "result": "pass",
+      "selectedDeliverySHA256": "f75d193478008c02a89e9e48159f2fe4b7e8e3d244f2d064e05f490f304f8b43",
+      "receipt": "/workspace/artifacts/eightfold-path-multilingual/art-late/independent-early-review.json",
+      "receiptSHA256": "9a069bac41c99fe37c45efb9f078011afc91c996a3fe9e60e5b46875c0052c39"
+    },
+    {
+      "key": "02-right-view",
+      "result": "pass",
+      "selectedDeliverySHA256": "9d51314fb1833601430b66ba64affb286f9ec486513c74318e549e9cb213647c",
+      "receipt": "/workspace/artifacts/eightfold-path-multilingual/art-late/independent-early-review.json",
+      "receiptSHA256": "9a069bac41c99fe37c45efb9f078011afc91c996a3fe9e60e5b46875c0052c39"
+    },
+    {
+      "key": "03-right-intention",
+      "result": "pass",
+      "selectedDeliverySHA256": "d8a669b398cba188c6f9b871dc7c41cd38ce83a8abc12de9045f6f316118023b",
+      "receipt": "/workspace/artifacts/eightfold-path-multilingual/art-late/independent-03-style-final-review.json",
+      "receiptSHA256": "96645409b990c4bcf4bbdac3e33d675d9028fb1adb2408c8a1418b856abf425f"
+    },
+    {
+      "key": "04-unwholesome-actions",
+      "result": "pass",
+      "selectedDeliverySHA256": "426479bed2d304f0204f2ac09308ebcd5906eacda07e62efddded5a762340402",
+      "receipt": "/workspace/artifacts/eightfold-path-multilingual/art-late/independent-early-review.json",
+      "receiptSHA256": "9a069bac41c99fe37c45efb9f078011afc91c996a3fe9e60e5b46875c0052c39"
+    },
+    {
+      "key": "05-wholesome-actions",
+      "result": "pass",
+      "selectedDeliverySHA256": "d93db3be7ef74a3bb5f8dd6d1015b7e3cb932e44359abbe54845e8bd015144b5",
+      "receipt": "/workspace/artifacts/eightfold-path-multilingual/art-early/independent-05-style-final-review.json",
+      "receiptSHA256": "4ee0cefa4171cedfccc4e2979222e3a09488bcd3d12deb6ffa2ffd71e964ddd2"
+    },
+    {
+      "key": "07-right-action-swans",
+      "result": "pass",
+      "selectedDeliverySHA256": "d447b7378decba4fdc00ed26745a70c02d2e649ca668b9431ef48abbd9916d29",
+      "receipt": "/workspace/artifacts/eightfold-path-multilingual/art-late/independent-early-review.json",
+      "receiptSHA256": "9a069bac41c99fe37c45efb9f078011afc91c996a3fe9e60e5b46875c0052c39"
+    },
+    {
+      "key": "08-right-livelihood",
+      "result": "pass",
+      "selectedDeliverySHA256": "06fd3d952c0b67572570cbe7343aa82729fb503e8fa5d07dad70c31dae222236",
+      "receipt": "/workspace/artifacts/eightfold-path-multilingual/art-early/independent-late-review.json",
+      "receiptSHA256": "f3b79856e773cebbfc0d64853a600c6a828946e273a536e1d0da0dd4546518d7"
+    },
+    {
+      "key": "09-right-effort",
+      "result": "pass",
+      "selectedDeliverySHA256": "74fa11321f82d938b149ff512b967b8dc5094a1bc21a7aabf2aac8c516e68804",
+      "receipt": "/workspace/artifacts/eightfold-path-multilingual/art-early/independent-late-review.json",
+      "receiptSHA256": "f3b79856e773cebbfc0d64853a600c6a828946e273a536e1d0da0dd4546518d7"
+    },
+    {
+      "key": "10-right-mindfulness",
+      "result": "pass",
+      "selectedDeliverySHA256": "c0279538f857a43c8a7494f1d378b18ac00a322df5ebad81791b4fc465105b6d",
+      "receipt": "/workspace/artifacts/eightfold-path-multilingual/art-early/independent-late-review.json",
+      "receiptSHA256": "f3b79856e773cebbfc0d64853a600c6a828946e273a536e1d0da0dd4546518d7"
+    },
+    {
+      "key": "11-right-concentration",
+      "result": "pass",
+      "selectedDeliverySHA256": "3ce7cdc574d8eb9186d3d6e89d567ac334cfca74c142076402ede4c48990431e",
+      "receipt": "/workspace/artifacts/eightfold-path-multilingual/art-early/independent-late-review.json",
+      "receiptSHA256": "f3b79856e773cebbfc0d64853a600c6a828946e273a536e1d0da0dd4546518d7"
+    },
+    {
+      "key": "12-leaving-raft",
+      "result": "pass",
+      "selectedDeliverySHA256": "ac14d9f2fec77e448564d4a0beb58a342f7e1b33904362790daaa44c43089b62",
+      "receipt": "/workspace/artifacts/eightfold-path-multilingual/art-early/independent-late-review.json",
+      "receiptSHA256": "f3b79856e773cebbfc0d64853a600c6a828946e273a536e1d0da0dd4546518d7"
+    }
+  ],
+  "historicalReviewDisclosure": "Earlier full-set receipts retain their historical 03/05 hashes; the two focused final-style receipts supersede only those paintings. Every selected delivery hash is independently matched above."
+}

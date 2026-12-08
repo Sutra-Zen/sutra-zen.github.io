@@ -1,0 +1,927 @@
+{
+  "schema": 1,
+  "bookId": "eightfold-path",
+  "bookNumber": 5,
+  "result": "pass",
+  "generatedAt": "2026-12-08T10:49:15.040520+00:00",
+  "baselineCommit": "35490dc7a72edec340d84661b979cf1ffd82ce0e",
+  "scope": "Book05 reader, its11 new wide paintings, exact four-language registration/titles and two AG hints, additive validation and two handoff prefixes only. Book06 not started.",
+  "execution": {
+    "schema": "book05-independent-final-validation-draft-1",
+    "bookId": "eightfold-path",
+    "result": "pass",
+    "status": "pass",
+    "signedBy": "IndependentQA /root/eightfold_qa",
+    "createdUTC": "2026-12-08T10:48:43.994069+00:00",
+    "baselineCommit": "35490dc7a72edec340d84661b979cf1ffd82ce0e",
+    "environment": "Headless Chromium touch/high-DPI simulation; local HTTP test origin",
+    "cohort": {
+      "freeze": {
+        "path": "/workspace/artifacts/eightfold-path-multilingual/qa/frozen-inputs-bfd9.json",
+        "sha256": "8d3a907a68f5bfd91d9cef0b207e12d77627d9d8014804c612267ac8e2b0af82"
+      },
+      "canonicalSourceFreezeSHA256": "cf5503bb8fe40a10353afd71b4c6237bbc37703c9d77186aad655b7901fec8c7",
+      "sourceHashes": {
+        "eightfold-path/book/i18n.js": "bfd9e219e6f2c5be12493f251c649731971cc64a162639cbd3b9b95d32e29c47",
+        "eightfold-path/book/art-layout.json": "854ff7e50ef260c7898a9ac00cfe1c9c4e5dccdc9880e20635041aec6b7e240d",
+        "eightfold-path/book/book.js": "0bd06f0810e3ac07aeb90d06646342cf126bd6d3d088cf06acca932c7e71b61f",
+        "eightfold-path/book/book.css": "0d095c65c80c622a216fea1e0cad313a49ce32f46bdd3be2c14a1ccb45de7c53"
+      },
+      "postSuiteHashCheckStable": true,
+      "editionsAndQAAndBaselineReferencesFrozen": true
+    },
+    "baseline": {
+      "receipt": {
+        "path": "/workspace/artifacts/eightfold-path-multilingual/qa/baseline-registration-final/report.json",
+        "sha256": "8920fe0093e8b78f497e955297461fe517567826a1b5d07b503fc8dffa96db3c"
+      },
+      "actualOriginalStates": 220,
+      "fixture": {
+        "path": "/workspace/artifacts/eightfold-path-multilingual/qa/baseline-fixture-manifest.json",
+        "sha256": "649d1d7478ef703cb9f8ac6e42d7598431b5fb70878b62f3c5e3b7ac0ecad5ab"
+      },
+      "logicalProof": {
+        "path": "/workspace/artifacts/eightfold-path-multilingual/qa/baseline-logical-proof.json",
+        "sha256": "eaf61a8afe5967c3f8a406b78b0a3ef994cbadc24122650b29e2276e08ee8a7b"
+      },
+      "frozenFromGitBeforeMeasurements": true
+    },
+    "mainMatrix": {
+      "receipt": {
+        "path": "/workspace/artifacts/eightfold-path-multilingual/qa/final-880-2/report.json",
+        "sha256": "5826b0352c378a68bb59a0bb77621599c923f6be035a6b67f117cd8877148a80"
+      },
+      "actualStates": 880,
+      "actualCases": 8,
+      "result": "pass",
+      "newActualRunOnBfd9": true,
+      "execution": {
+        "workers": 4,
+        "independentBrowserContexts": true,
+        "expectedCases": 8
+      },
+      "cases": [
+        {
+          "id": "phone-zh-Hant",
+          "actualPages": 110,
+          "viewport": [
+            852,
+            393
+          ],
+          "DPR": 3,
+          "simulatedSafeArea": {
+            "left": 59,
+            "right": 59,
+            "top": 0,
+            "bottom": 21
+          },
+          "initialTargetCompleted": false,
+          "reviewing": false,
+          "realTouchNextPrevRoundtrip": true,
+          "finalBookmark": 109,
+          "finishGateOnlyIndex109": true,
+          "targetStillUncompleted": true,
+          "contextClosed": true
+        },
+        {
+          "id": "phone-zh-Hans",
+          "actualPages": 110,
+          "viewport": [
+            852,
+            393
+          ],
+          "DPR": 3,
+          "simulatedSafeArea": {
+            "left": 59,
+            "right": 59,
+            "top": 0,
+            "bottom": 21
+          },
+          "initialTargetCompleted": false,
+          "reviewing": false,
+          "realTouchNextPrevRoundtrip": true,
+          "finalBookmark": 109,
+          "finishGateOnlyIndex109": true,
+          "targetStillUncompleted": true,
+          "contextClosed": true
+        },
+        {
+          "id": "phone-en",
+          "actualPages": 110,
+          "viewport": [
+            852,
+            393
+          ],
+          "DPR": 3,
+          "simulatedSafeArea": {
+            "left": 59,
+            "right": 59,
+            "top": 0,
+            "bottom": 21
+          },
+          "initialTargetCompleted": false,
+          "reviewing": false,
+          "realTouchNextPrevRoundtrip": true,
+          "finalBookmark": 109,
+          "finishGateOnlyIndex109": true,
+          "targetStillUncompleted": true,
+          "contextClosed": true
+        },
+        {
+          "id": "phone-ja",
+          "actualPages": 110,
+          "viewport": [
+            852,
+            393
+          ],
+          "DPR": 3,
+          "simulatedSafeArea": {
+            "left": 59,
+            "right": 59,
+            "top": 0,
+            "bottom": 21
+          },
+          "initialTargetCompleted": false,
+          "reviewing": false,
+          "realTouchNextPrevRoundtrip": true,
+          "finalBookmark": 109,
+          "finishGateOnlyIndex109": true,
+          "targetStillUncompleted": true,
+          "contextClosed": true
+        },
+        {
+          "id": "ipad-zh-Hant",
+          "actualPages": 110,
+          "viewport": [
+            1180,
+            820
+          ],
+          "DPR": 2,
+          "simulatedSafeArea": null,
+          "initialTargetCompleted": false,
+          "reviewing": false,
+          "realTouchNextPrevRoundtrip": true,
+          "finalBookmark": 109,
+          "finishGateOnlyIndex109": true,
+          "targetStillUncompleted": true,
+          "contextClosed": true
+        },
+        {
+          "id": "ipad-zh-Hans",
+          "actualPages": 110,
+          "viewport": [
+            1180,
+            820
+          ],
+          "DPR": 2,
+          "simulatedSafeArea": null,
+          "initialTargetCompleted": false,
+          "reviewing": false,
+          "realTouchNextPrevRoundtrip": true,
+          "finalBookmark": 109,
+          "finishGateOnlyIndex109": true,
+          "targetStillUncompleted": true,
+          "contextClosed": true
+        },
+        {
+          "id": "ipad-en",
+          "actualPages": 110,
+          "viewport": [
+            1180,
+            820
+          ],
+          "DPR": 2,
+          "simulatedSafeArea": null,
+          "initialTargetCompleted": false,
+          "reviewing": false,
+          "realTouchNextPrevRoundtrip": true,
+          "finalBookmark": 109,
+          "finishGateOnlyIndex109": true,
+          "targetStillUncompleted": true,
+          "contextClosed": true
+        },
+        {
+          "id": "ipad-ja",
+          "actualPages": 110,
+          "viewport": [
+            1180,
+            820
+          ],
+          "DPR": 2,
+          "simulatedSafeArea": null,
+          "initialTargetCompleted": false,
+          "reviewing": false,
+          "realTouchNextPrevRoundtrip": true,
+          "finalBookmark": 109,
+          "finishGateOnlyIndex109": true,
+          "targetStillUncompleted": true,
+          "contextClosed": true
+        }
+      ],
+      "seedContract": "Original v1 store, positionsRevision2, exactly first Four/Five/Six/Twelve completed; target Book05 not completed.",
+      "preservation": "All110 authored page indices/scenes/cues/focus metadata, raw Traditional text/citation prefixes/source anchors/summary, per-language edition words and progress checked. Every primary rendered state checked in actual reader.",
+      "labelPolicy": "Actual platform fonts, glyph/ruby ink and occupied opaque/gradient paper/borders checked against actual fixed UI, registered critical cores and authored panel membership. Limited remains failure. English whole-word and Chinese technical-term breaks checked.",
+      "minimumObservedPrimaryInscriptionFontCSSPx": 12.5758,
+      "errorCounts": {
+        "errors": 0,
+        "http": 0,
+        "requestFailures": 0
+      },
+      "sourceStableBeforeAfter": true,
+      "browserClosed": true
+    },
+    "responsive": {
+      "receipt": {
+        "path": "/workspace/artifacts/eightfold-path-multilingual/qa/resize-final-4/report.json",
+        "sha256": "497ea40d416892f149ceaf13caf795d318e430f3aa1091d75f44fb5a35210b2f"
+      },
+      "actualStates": 180,
+      "newActualRunOnBfd9": true,
+      "sourceStableBeforeAfter": true,
+      "browserClosed": true,
+      "syntheticStages": "Same live DOM:852x393→800x360→393x852→1180x820→852x393, DPR3, env59L59R0T21B throughout; this is not normal portrait/iPad safe-area acceptance.",
+      "rawDocumentControlObservations": [
+        {
+          "lang": "zh-Hant",
+          "page": 109,
+          "stage": "portrait",
+          "kind": "document-text-control-overlap",
+          "textSource": "#summary",
+          "obstacle": "#ag-next",
+          "area": 130.921875,
+          "rect": {
+            "left": 240.21875,
+            "right": 288.234375,
+            "top": 396,
+            "bottom": 420
+          },
+          "controlRect": {
+            "left": 282,
+            "right": 324,
+            "top": 399,
+            "bottom": 453,
+            "width": 42,
+            "height": 54
+          },
+          "measurement": "Conservative DOM Range text-line bounds clipped to actual ancestor scroll/overflow boxes",
+          "allTextReachable": true
+        },
+        {
+          "lang": "zh-Hans",
+          "page": 109,
+          "stage": "portrait",
+          "kind": "document-text-control-overlap",
+          "textSource": "#summary",
+          "obstacle": "#ag-next",
+          "area": 130.921875,
+          "rect": {
+            "left": 240.21875,
+            "right": 288.234375,
+            "top": 396,
+            "bottom": 420
+          },
+          "controlRect": {
+            "left": 282,
+            "right": 324,
+            "top": 399,
+            "bottom": 453,
+            "width": 42,
+            "height": 54
+          },
+          "measurement": "Conservative DOM Range text-line bounds clipped to actual ancestor scroll/overflow boxes",
+          "allTextReachable": true
+        },
+        {
+          "lang": "en",
+          "page": 109,
+          "stage": "portrait",
+          "kind": "document-text-control-overlap",
+          "textSource": "#summary",
+          "obstacle": "#ag-next",
+          "area": 1.640625,
+          "rect": {
+            "left": 238.65625,
+            "right": 282.234375,
+            "top": 425,
+            "bottom": 442
+          },
+          "controlRect": {
+            "left": 282,
+            "right": 324,
+            "top": 435,
+            "bottom": 489,
+            "width": 42,
+            "height": 54
+          },
+          "measurement": "Conservative DOM Range text-line bounds clipped to actual ancestor scroll/overflow boxes",
+          "allTextReachable": true
+        },
+        {
+          "lang": "ja",
+          "page": 109,
+          "stage": "portrait",
+          "kind": "document-text-control-overlap",
+          "textSource": "#summary",
+          "obstacle": "#ag-next",
+          "area": 32.34375,
+          "rect": {
+            "left": 237.578125,
+            "right": 285.59375,
+            "top": 420,
+            "bottom": 444
+          },
+          "controlRect": {
+            "left": 282,
+            "right": 324,
+            "top": 435,
+            "bottom": 489,
+            "width": 42,
+            "height": 54
+          },
+          "measurement": "Conservative DOM Range text-line bounds clipped to actual ancestor scroll/overflow boxes",
+          "allTextReachable": true
+        },
+        {
+          "lang": "ja",
+          "page": 109,
+          "stage": "portrait",
+          "kind": "document-text-control-overlap",
+          "textSource": "#summary",
+          "obstacle": "#ag-next",
+          "area": 86.25,
+          "rect": {
+            "left": 237.578125,
+            "right": 285.59375,
+            "top": 444,
+            "bottom": 468
+          },
+          "controlRect": {
+            "left": 282,
+            "right": 324,
+            "top": 435,
+            "bottom": 489,
+            "width": 42,
+            "height": 54
+          },
+          "measurement": "Conservative DOM Range text-line bounds clipped to actual ancestor scroll/overflow boxes",
+          "allTextReachable": true
+        },
+        {
+          "lang": "ja",
+          "page": 109,
+          "stage": "portrait",
+          "kind": "document-text-control-overlap",
+          "textSource": "#summary",
+          "obstacle": "#ag-next",
+          "area": 7.1875,
+          "rect": {
+            "left": 237.578125,
+            "right": 285.59375,
+            "top": 487,
+            "bottom": 511
+          },
+          "controlRect": {
+            "left": 282,
+            "right": 324,
+            "top": 435,
+            "bottom": 489,
+            "width": 42,
+            "height": 54
+          },
+          "measurement": "Conservative DOM Range text-line bounds clipped to actual ancestor scroll/overflow boxes",
+          "allTextReachable": true
+        }
+      ],
+      "rawObservationsRetainedAndOnlyResolvedByActualGlyphScrollWitnesses": true,
+      "errorCounts": {
+        "errors": 0,
+        "http": 0,
+        "requestFailures": 0
+      }
+    },
+    "affectedPortrait": {
+      "receipt": {
+        "path": "/workspace/artifacts/eightfold-path-multilingual/qa/portrait-speech-broad-prerequisite-3/report.json",
+        "sha256": "e1bf77ca2707f68f487050f0a2c55e02b9ebe928445fbac2367aa2b5169d3fab"
+      },
+      "actualStates": 16,
+      "scope": "Eight active scene5 cues × normal zero-inset phone/iPad English portrait; targeted prerequisite on the final frozen source, not a substitute for main880.",
+      "actualPhoneAndPadImagesViewed": true,
+      "entirePhraseOneLine": true,
+      "fontsWordsUnchanged": true,
+      "visualNote": "Paper background closely approaches the phone bear ear tip. Ear contour/expression and text remain visible; root reviewed and accepted this tight spacing. No claim of a large margin.",
+      "sourceStableBeforeAfter": true
+    },
+    "extras": [
+      {
+        "name": "interactions-final-1",
+        "receipt": {
+          "path": "/workspace/artifacts/eightfold-path-multilingual/qa/interactions-final-1/report.json",
+          "sha256": "fb0eb99495cb3f37796ee4675c375be678064b60f97ced14d91b71cf661fad14"
+        },
+        "status": "pass-rebound",
+        "actualCases": 15,
+        "actualRunCohort": "13e6644c",
+        "notRerunOnBfd9": true,
+        "rebindProof": {
+          "path": "/workspace/artifacts/eightfold-path-multilingual/qa/portrait-strip-rebind-bfd9/report.json",
+          "sha256": "e635cdd13f8657d1807680609ead5ae26c2895b896359e19e2fb8bc9861ca2a4"
+        },
+        "sourceFreezeSHA256": "47d800f821f8c8f0d37088ff41a365d4893cb1322827cf523a5efbd0f5e8bdce",
+        "sourceStableBeforeAfter": true,
+        "browserClosed": true,
+        "errorCounts": {
+          "errors": 0,
+          "http": 0,
+          "requestFailures": 0
+        },
+        "coverage": {
+          "languagePriorityCases": 7,
+          "realControlsCases": 8,
+          "autoToggleRoundtrip": true,
+          "pureMode": true,
+          "toc14ScenesActualJump": 39,
+          "rapidNextNextPrevAndBookmarkReload": 40,
+          "modalAndCanonicalSourceTaps": true
+        }
+      },
+      {
+        "name": "bookmark-final-2",
+        "receipt": {
+          "path": "/workspace/artifacts/eightfold-path-multilingual/qa/bookmark-final-2/report.json",
+          "sha256": "8cddadd4733e12d1fd79b47f426b7e7996c6d011268569f23a5d7010c025508f"
+        },
+        "status": "pass-rebound",
+        "actualCases": 9,
+        "actualRunCohort": "13e6644c",
+        "notRerunOnBfd9": true,
+        "rebindProof": {
+          "path": "/workspace/artifacts/eightfold-path-multilingual/qa/portrait-strip-rebind-bfd9/report.json",
+          "sha256": "e635cdd13f8657d1807680609ead5ae26c2895b896359e19e2fb8bc9861ca2a4"
+        },
+        "sourceFreezeSHA256": "47d800f821f8c8f0d37088ff41a365d4893cb1322827cf523a5efbd0f5e8bdce",
+        "sourceStableBeforeAfter": true,
+        "browserClosed": true,
+        "errorCounts": {
+          "errors": 0,
+          "http": 0,
+          "requestFailures": 0
+        }
+      },
+      {
+        "name": "fallback-final-2",
+        "receipt": {
+          "path": "/workspace/artifacts/eightfold-path-multilingual/qa/fallback-final-2/report.json",
+          "sha256": "401c4503515d272386bde143b919eb407a156bad8fc5a740cae5d7d0b03f804c"
+        },
+        "status": "pass-rebound",
+        "actualCases": 24,
+        "actualRunCohort": "13e6644c",
+        "notRerunOnBfd9": true,
+        "rebindProof": {
+          "path": "/workspace/artifacts/eightfold-path-multilingual/qa/portrait-strip-rebind-bfd9/report.json",
+          "sha256": "e635cdd13f8657d1807680609ead5ae26c2895b896359e19e2fb8bc9861ca2a4"
+        },
+        "sourceFreezeSHA256": "47d800f821f8c8f0d37088ff41a365d4893cb1322827cf523a5efbd0f5e8bdce",
+        "sourceStableBeforeAfter": true,
+        "browserClosed": true,
+        "errorCounts": {
+          "errors": 0,
+          "http": 0,
+          "requestFailures": 0
+        }
+      },
+      {
+        "name": "short-fallback-final-2",
+        "receipt": {
+          "path": "/workspace/artifacts/eightfold-path-multilingual/qa/short-fallback-final-2/report.json",
+          "sha256": "e82fcb59cacb24f5d9999401b4ac7fb8a2610e21fea60363312b447caca5d6f7"
+        },
+        "status": "pass-rebound",
+        "actualCases": 16,
+        "actualRunCohort": "13e6644c",
+        "notRerunOnBfd9": true,
+        "rebindProof": {
+          "path": "/workspace/artifacts/eightfold-path-multilingual/qa/portrait-strip-rebind-bfd9/report.json",
+          "sha256": "e635cdd13f8657d1807680609ead5ae26c2895b896359e19e2fb8bc9861ca2a4"
+        },
+        "sourceFreezeSHA256": "47d800f821f8c8f0d37088ff41a365d4893cb1322827cf523a5efbd0f5e8bdce",
+        "sourceStableBeforeAfter": true,
+        "browserClosed": true,
+        "errorCounts": {
+          "errors": 0,
+          "http": 0,
+          "requestFailures": 0
+        }
+      },
+      {
+        "name": "shore-afterword-final-2",
+        "receipt": {
+          "path": "/workspace/artifacts/eightfold-path-multilingual/qa/shore-afterword-final-2/report.json",
+          "sha256": "56177c855cb6fe85b63b03c0f1ebf7c30fe8cfe29efd6a104eaf21526d19eabd"
+        },
+        "status": "pass-rebound",
+        "actualCases": 18,
+        "actualRunCohort": "13e6644c",
+        "notRerunOnBfd9": true,
+        "rebindProof": {
+          "path": "/workspace/artifacts/eightfold-path-multilingual/qa/portrait-strip-rebind-bfd9/report.json",
+          "sha256": "e635cdd13f8657d1807680609ead5ae26c2895b896359e19e2fb8bc9861ca2a4"
+        },
+        "sourceFreezeSHA256": "47d800f821f8c8f0d37088ff41a365d4893cb1322827cf523a5efbd0f5e8bdce",
+        "sourceStableBeforeAfter": true,
+        "browserClosed": true,
+        "errorCounts": {
+          "errors": 0,
+          "http": 0,
+          "requestFailures": 0
+        }
+      },
+      {
+        "name": "mask-final-2",
+        "receipt": {
+          "path": "/workspace/artifacts/eightfold-path-multilingual/qa/mask-final-2/report.json",
+          "sha256": "f8a924ea75ad914aac404c436208a04e078e3fbf13020e80b48cbe3542a2f79e"
+        },
+        "status": "pass-rebound",
+        "actualCases": 16,
+        "actualRunCohort": "13e6644c",
+        "notRerunOnBfd9": true,
+        "rebindProof": {
+          "path": "/workspace/artifacts/eightfold-path-multilingual/qa/portrait-strip-rebind-bfd9/report.json",
+          "sha256": "e635cdd13f8657d1807680609ead5ae26c2895b896359e19e2fb8bc9861ca2a4"
+        },
+        "sourceFreezeSHA256": "47d800f821f8c8f0d37088ff41a365d4893cb1322827cf523a5efbd0f5e8bdce",
+        "sourceStableBeforeAfter": true,
+        "browserClosed": true,
+        "errorCounts": {
+          "errors": 0,
+          "http": 0,
+          "requestFailures": 0
+        },
+        "actualScreenshots": 64,
+        "pixelAnalysis": {
+          "path": "/workspace/artifacts/eightfold-path-multilingual/qa/mask-final-2/pixels-report.json",
+          "sha256": "8391f9d1c91d0aac03581dbc18606f2f2c73bdb5ab07ad39e80b678179508454"
+        },
+        "actualPixelSamples": 105904,
+        "coverage": "Both four-panel paintings, all four panels, original central painting plus visible wide wings; actual screenshot pixel comparison."
+      },
+      {
+        "name": "poem-card-final-4",
+        "receipt": {
+          "path": "/workspace/artifacts/eightfold-path-multilingual/qa/poem-card-final-4/report.json",
+          "sha256": "71546ce9bd49339228002a4c71025925aed26af083919c5f7aff19ecb9e8950d"
+        },
+        "status": "pass-rebound",
+        "actualCases": 24,
+        "actualRunCohort": "13e6644c",
+        "notRerunOnBfd9": true,
+        "rebindProof": {
+          "path": "/workspace/artifacts/eightfold-path-multilingual/qa/portrait-strip-rebind-bfd9/report.json",
+          "sha256": "e635cdd13f8657d1807680609ead5ae26c2895b896359e19e2fb8bc9861ca2a4"
+        },
+        "sourceFreezeSHA256": "47d800f821f8c8f0d37088ff41a365d4893cb1322827cf523a5efbd0f5e8bdce",
+        "sourceStableBeforeAfter": true,
+        "browserClosed": true,
+        "errorCounts": {
+          "errors": 0,
+          "http": 0,
+          "requestFailures": 0
+        },
+        "textReachability": {
+          "totalGraphemes": 2648,
+          "reachableGraphemes": 2648,
+          "unreachableGraphemes": 0,
+          "rawIntermediateControlIntersections": 0,
+          "claimEveryScrollPositionClear": false
+        },
+        "pinch": [
+          {
+            "case": "phone-en-embedded",
+            "outer": 1,
+            "inner": 1,
+            "method": "Trusted two-finger touch events",
+            "after": {
+              "outer": 1.1647999286651611,
+              "inner": 1
+            },
+            "executed": true,
+            "zoomObserved": true
+          },
+          {
+            "case": "ipad-ja-embedded",
+            "outer": 1,
+            "inner": 1,
+            "method": "Trusted two-finger touch events",
+            "after": {
+              "outer": 1.1647999286651611,
+              "inner": 1
+            },
+            "executed": true,
+            "zoomObserved": true
+          }
+        ]
+      },
+      {
+        "name": "landscape-card-final-3",
+        "receipt": {
+          "path": "/workspace/artifacts/eightfold-path-multilingual/qa/landscape-card-final-3/report.json",
+          "sha256": "2f47d6a0d6b49e9b851793a174f7587ca78b1223f0b221b95cc8ce2d3d53c34f"
+        },
+        "status": "pass-rebound",
+        "actualCases": 8,
+        "actualRunCohort": "13e6644c",
+        "notRerunOnBfd9": true,
+        "rebindProof": {
+          "path": "/workspace/artifacts/eightfold-path-multilingual/qa/portrait-strip-rebind-bfd9/report.json",
+          "sha256": "e635cdd13f8657d1807680609ead5ae26c2895b896359e19e2fb8bc9861ca2a4"
+        },
+        "sourceFreezeSHA256": "47d800f821f8c8f0d37088ff41a365d4893cb1322827cf523a5efbd0f5e8bdce",
+        "sourceStableBeforeAfter": true,
+        "browserClosed": true,
+        "errorCounts": {
+          "errors": 0,
+          "http": 0,
+          "requestFailures": 0
+        },
+        "textReachability": {
+          "totalGraphemes": 1026,
+          "reachableGraphemes": 1026,
+          "unreachableGraphemes": 0,
+          "rawIntermediateControlIntersections": 0,
+          "claimEveryScrollPositionClear": false
+        }
+      },
+      {
+        "name": "document-final-4",
+        "receipt": {
+          "path": "/workspace/artifacts/eightfold-path-multilingual/qa/document-final-4/report.json",
+          "sha256": "77481ff7ca0a35f6ae45b97694abddd4599cddb02761d84634ee4b1c6937faf7"
+        },
+        "status": "pass-rebound",
+        "actualCases": 32,
+        "actualRunCohort": "13e6644c",
+        "notRerunOnBfd9": true,
+        "rebindProof": {
+          "path": "/workspace/artifacts/eightfold-path-multilingual/qa/portrait-strip-rebind-bfd9/report.json",
+          "sha256": "e635cdd13f8657d1807680609ead5ae26c2895b896359e19e2fb8bc9861ca2a4"
+        },
+        "sourceFreezeSHA256": "47d800f821f8c8f0d37088ff41a365d4893cb1322827cf523a5efbd0f5e8bdce",
+        "sourceStableBeforeAfter": true,
+        "browserClosed": true,
+        "errorCounts": {
+          "errors": 0,
+          "http": 0,
+          "requestFailures": 0
+        },
+        "textReachability": {
+          "totalGraphemes": 9068,
+          "reachableGraphemes": 9068,
+          "unreachableGraphemes": 0,
+          "rawIntermediateControlIntersections": 1172,
+          "claimEveryScrollPositionClear": false
+        }
+      },
+      {
+        "name": "document-synthetic-final-3",
+        "receipt": {
+          "path": "/workspace/artifacts/eightfold-path-multilingual/qa/document-synthetic-final-3/report.json",
+          "sha256": "7244fcabd8d75dd8be562ac44d19db0c6b7719082a7f88cac6b5b72c0c491922"
+        },
+        "status": "pass-rebound",
+        "actualCases": 8,
+        "actualRunCohort": "13e6644c",
+        "notRerunOnBfd9": true,
+        "rebindProof": {
+          "path": "/workspace/artifacts/eightfold-path-multilingual/qa/portrait-strip-rebind-bfd9/report.json",
+          "sha256": "e635cdd13f8657d1807680609ead5ae26c2895b896359e19e2fb8bc9861ca2a4"
+        },
+        "sourceFreezeSHA256": "47d800f821f8c8f0d37088ff41a365d4893cb1322827cf523a5efbd0f5e8bdce",
+        "sourceStableBeforeAfter": true,
+        "browserClosed": true,
+        "errorCounts": {
+          "errors": 0,
+          "http": 0,
+          "requestFailures": 0
+        },
+        "textReachability": {
+          "totalGraphemes": 2267,
+          "reachableGraphemes": 2267,
+          "unreachableGraphemes": 0,
+          "rawIntermediateControlIntersections": 5411,
+          "claimEveryScrollPositionClear": false
+        }
+      }
+    ],
+    "strictDeltaRebind": {
+      "proof": {
+        "path": "/workspace/artifacts/eightfold-path-multilingual/qa/portrait-strip-rebind-bfd9/report.json",
+        "sha256": "e635cdd13f8657d1807680609ead5ae26c2895b896359e19e2fb8bc9861ca2a4"
+      },
+      "onlyProductChangesFrom13e": [
+        "eightfold-path/book/art-layout.json",
+        "eightfold-path/book/i18n.js"
+      ],
+      "layoutDelta": [
+        {
+          "path": "teaching.6.languages.en.portrait.x",
+          "before": 34.6,
+          "after": 2
+        },
+        {
+          "path": "teaching.6.languages.en.portrait.width",
+          "before": 13.75,
+          "after": 46
+        }
+      ],
+      "compiledJavaScriptIdenticalOutsideArtLayout": true,
+      "unchangedPageComparisons": 440,
+      "unchangedOverlaySceneComparisons": 56,
+      "unchangedArtAPIComparisons": 44,
+      "oldReceiptsNotModifiedOrRepresentedAsNewRuns": true,
+      "QAChange": "Only additional read-only English whole-word assertion; prior helper SHA reconstructed exactly."
+    },
+    "staticProtection": {
+      "receipt": {
+        "path": "/workspace/artifacts/eightfold-path-multilingual/qa/static-final-4/report.json",
+        "sha256": "77626f3ab36dda73d033d9266c757be6beebb4038ba0a3d940f372b902e01d9d"
+      },
+      "originalTrackedFiles": 3942,
+      "exactOriginalFiles": 3936,
+      "allowedChangedFiles": 6,
+      "unexpectedChangedFiles": 0,
+      "missingFiles": 0,
+      "newBook05Files": 15,
+      "sharedReaderAndAppChangesPreciselyScoped": true,
+      "SEO": "2026-11-21-r2: 15 page heads / 15 sitemap URLs / robots / original Google file: OK",
+      "googleVerificationSHA256": "05359eab14af74d4d9e757d4c4c179ee57c1c455986e09c0bebbdee637f86225",
+      "originalPresentationProof": {
+        "path": "/workspace/artifacts/eightfold-path-multilingual/qa/original-presentation-preservation-final.json",
+        "sha256": "23c7e58aeadca694ddd6352635060f49f06fac1a0171183adf4266a9f069f589"
+      }
+    },
+    "artwork": {
+      "uniquePaintings": 11,
+      "readingScenes": 12,
+      "physicalCriticalRegions": 166,
+      "registeredReadingInstances": 190,
+      "criticalFixture": {
+        "path": "/workspace/artifacts/eightfold-path-multilingual/critical-features.json",
+        "sha256": "6c9c1ecad9f2fb587aa00a686eae857a695fd47baeba8e36327aa069cbad1090"
+      },
+      "policy": "All actual label paper/ink tested against registered critical regions; no assertion that every other background pixel is unimportant. All eleven main paintings actually viewed at phone and iPad."
+    },
+    "visualReview": {
+      "path": "/workspace/artifacts/eightfold-path-multilingual/qa/visual-final-880-2/review.json",
+      "sha256": "f5c9595b99cd1ef16b80d2b3368f72a2e7197f946f66a3784fcf0c38f3c2af43"
+    },
+    "allTestBrowsersClosed": true,
+    "serverOnlyRemaining": "Local QA HTTP server3060 may remain for release-owner checks.",
+    "limitations": [
+      "Physical iPhone/iPad Safari not tested.",
+      "Installed PWA/App mode not tested.",
+      "Normal production TLS smoke is a release-owner post-publication check, not established by local HTTP.",
+      "Source taps establish canonical navigation requests and safe anchors; live external provider response/uptime is not claimed."
+    ],
+    "priorRunHistory": {
+      "final-880-1": "Actual880 geometry/content PASS on13e, held at visual review due phoneportrait English Eightfol/d split; superseded as release acceptance by actualnew880-2. Original receipt retained.",
+      "resize-final-3": "Actual180 geometry PASS on13e; archived word-wrap audit identifies held visual failure. Superseded by actualnewresize-final-4."
+    },
+    "postQAReleaseOwnerActions": "Additive validation metadata/handoff docs may follow; preserve tested runtime/art/editions and publish an explicit exact-path metadata-only hash delta. Do not relabel old receipts as reruns."
+  },
+  "finalSourceSHA256": {
+    "eightfold-path/book/art-layout.json": "854ff7e50ef260c7898a9ac00cfe1c9c4e5dccdc9880e20635041aec6b7e240d",
+    "eightfold-path/book/artwork-provenance.json": "6e3deff8e824f56572e6aaf0314491e12746f372d944a287c39c46127240f02b",
+    "eightfold-path/book/book-data.js": "f4f89531646ff5603609e61d1a510fb30d450aea2dfe621a906e8fd0a3196aca",
+    "eightfold-path/book/book.css": "0d095c65c80c622a216fea1e0cad313a49ce32f46bdd3be2c14a1ccb45de7c53",
+    "eightfold-path/book/book.js": "0bd06f0810e3ac07aeb90d06646342cf126bd6d3d088cf06acca932c7e71b61f",
+    "eightfold-path/book/i18n.js": "bfd9e219e6f2c5be12493f251c649731971cc64a162639cbd3b9b95d32e29c47",
+    "eightfold-path/book/images/wide/01-darkness-wide.jpg": "f75d193478008c02a89e9e48159f2fe4b7e8e3d244f2d064e05f490f304f8b43",
+    "eightfold-path/book/images/wide/02-right-view-wide.jpg": "9d51314fb1833601430b66ba64affb286f9ec486513c74318e549e9cb213647c",
+    "eightfold-path/book/images/wide/03-right-intention-wide.jpg": "d8a669b398cba188c6f9b871dc7c41cd38ce83a8abc12de9045f6f316118023b",
+    "eightfold-path/book/images/wide/04-unwholesome-actions-wide.jpg": "426479bed2d304f0204f2ac09308ebcd5906eacda07e62efddded5a762340402",
+    "eightfold-path/book/images/wide/05-wholesome-actions-wide.jpg": "d93db3be7ef74a3bb5f8dd6d1015b7e3cb932e44359abbe54845e8bd015144b5",
+    "eightfold-path/book/images/wide/07-right-action-swans-wide.jpg": "d447b7378decba4fdc00ed26745a70c02d2e649ca668b9431ef48abbd9916d29",
+    "eightfold-path/book/images/wide/08-right-livelihood-wide.jpg": "06fd3d952c0b67572570cbe7343aa82729fb503e8fa5d07dad70c31dae222236",
+    "eightfold-path/book/images/wide/09-right-effort-wide.jpg": "74fa11321f82d938b149ff512b967b8dc5094a1bc21a7aabf2aac8c516e68804",
+    "eightfold-path/book/images/wide/10-right-mindfulness-wide.jpg": "c0279538f857a43c8a7494f1d378b18ac00a322df5ebad81791b4fc465105b6d",
+    "eightfold-path/book/images/wide/11-right-concentration-wide.jpg": "3ce7cdc574d8eb9186d3d6e89d567ac334cfca74c142076402ede4c48990431e",
+    "eightfold-path/book/images/wide/12-leaving-raft-wide.jpg": "ac14d9f2fec77e448564d4a0beb58a342f7e1b33904362790daaa44c43089b62",
+    "eightfold-path/book/index.html": "31af8bc1653d29ab1c7435c6b78a0c26cf440bd0b51673eff374fddfcbc0dee7",
+    "eightfold-path/book/sources.json": "1d08d13d77af216fa2ed33a4b8cd769aabe7949d388ee2bca49f139652fecbb6",
+    "game_antigravity/reader.js": "d8543a7fd0ea912d638f6795a21db7ebd9a07a472d60c00c427fc2c7bfa86f70",
+    "game_antigravity/reader.css": "72c6e63c198fa4f33a93108faf701012d0c68061208201ff88625b43364742cf",
+    "game_antigravity/reader.html": "9bac5089a3b5c9e30215b5f3fd99a7c6dfe97fea4f960024651d1a0462cec5b6",
+    "game_antigravity/app.js": "9576a3e260f46538f1a2327f3e5507a0e8b243cd5c005cf2d2caabb08e5e69be",
+    "game_antigravity/index.html": "96bab9a0e1a9714268774237068b85bc08c54a4bf8817afe228ccb12f1bf25b7",
+    "reader-layout.js": "8e0c073bee8eda4f66651e24800b3dee17da3a6f38daecc47ce1c9ecb2234574",
+    "reader-controls.css": "e9ddec6a1ed1c15c323bdcbfc0ef5398298a2918bbf9d4a8985bf84304d8699e"
+  },
+  "qaInputSHA256": {
+    "analyze-mask-pixels.py": "db52f4180012f256fcd134b0879588b599bc476876ddf13f3192d1c38493cd81",
+    "baseline-registration.mjs": "0727dce8040302d372f5e8263066615bd4d249ef7877b3860709255b73ff35e8",
+    "bookmark-fallback.mjs": "0cee48b607ba0912245e5e9bccc88acc90607092f7a26152891dd96c625988f9",
+    "document-reachability.mjs": "2e922c7eb68c80f6cc2af97f57446af9ff8ac666981a32b369e01734c127abeb",
+    "document-scroll-proof.mjs": "b3b2549995abdcd2120a23e54ec4eb4fac61da1e43df59bd7deb657cf270710c",
+    "fallback.mjs": "98d116206e275aa8bd4f57d94f418f369aea71c92946122945b1caa7b1e34692",
+    "final-sweep.mjs": "03a567b14354fc6763482654935ffca896f7ffb24e181f4bc56fa2267fbc0ba0",
+    "landscape-card.mjs": "0c51517b82420df9f3f6b9dfe139e4813c38ffea7b8fe237cf474fc409a2a93b",
+    "make-review-sheets.py": "b8d6f75e470b3ccb79f70b1616d889274b0b5cf31a9ef3fe392fc9b9dcf23857",
+    "mask-pixel-probe.mjs": "4d223f745ed95b7dab644f66784af57a50213c1759a811d505ac3af8a05763f4",
+    "poem-card-proof.mjs": "ab2093d56e2a29b83ae33e01b42a2ceb5149a17decc40867c84bb810e9baad5d",
+    "poem-card.mjs": "71d2b4b067c8051e091de1e87106fb0a258927069a845598e2a3080b36628ebf",
+    "portrait-shore-probe.mjs": "c2d6c183b38e9f9448f14db74761412f4b7a9f15776e3f625deb260dd2061c62",
+    "preflight.mjs": "17549888f571e04eec697492ce9f8894b370be5dbfd8a906601802ab386a762a",
+    "qa-diagnostics.mjs": "c260b351ee8810cc27b11542ac2622393d62df522394e6e7b1d7853ec9e1b1f1",
+    "qa-lib.mjs": "16b561b7b1b41d3c23f3feb4b6f86fa06f8ea325b97cc950e8a2467f23344284",
+    "resize-final.mjs": "8a540409dc9aa3afccf594e36cdf3303f2299587e1795b5f7671448a1f4a9ceb",
+    "server.mjs": "0db71b72ba230906a3f5b85a3ddad256120a3d25d149f75b2c49a8e58f9adcb0",
+    "shore-and-afterword.mjs": "2e9a71e7932eac0728a9f0a5ce8c7ffc33f4a3c7931b2f09d264cc5221373a4b",
+    "source-freeze.mjs": "71578299c39a9f1de1e291f4c3ea6a395cc815ac5a356d3b31d67b35753ae122",
+    "static-preservation.mjs": "7889f87e524e7a6cde7f774f967f52402b75586bd742494ffa21342d6d5fc139",
+    "supplemental.mjs": "ec66758f22711ec1530df3e560a06498146213a057222dff6ca8828c5be81a1d"
+  },
+  "editionInputSHA256": {
+    "english/edition.json": "c31c316016c9b6cd2dbfe0b4f9cee2253330bbe9537c63951191b8c9f78d220f",
+    "japanese/edition.json": "ae58989b59bd547d867bba03de98229dffa75c998525d49ee467dd432d859602",
+    "runtime/hans.json": "2c846d99bb6ecb8db8b61c9f8d35e6e12478de6a34502c5da29b2dacab7eee7f",
+    "critical-features.json": "6c9c1ecad9f2fb587aa00a686eae857a695fd47baeba8e36327aa069cbad1090"
+  },
+  "referenceInputSHA256": {
+    "baseline/book.json": "6e1b20d1c692b5af02d9d25c563eecc777e182da4b130f5a71d15ad138916916",
+    "baseline/hashes.json": "6b7302140b4fd6fd6fc967b5996f8798b1fbe6b17e8c429175e0c8fcd009388f",
+    "qa/baseline-registration-final/report.json": "8920fe0093e8b78f497e955297461fe517567826a1b5d07b503fc8dffa96db3c",
+    "qa/baseline-fixture-manifest.json": "649d1d7478ef703cb9f8ac6e42d7598431b5fb70878b62f3c5e3b7ac0ecad5ab"
+  },
+  "proofs": {
+    "english": {
+      "artifact": "/workspace/artifacts/eightfold-path-multilingual/english/final-freeze-3/final-source-rebind.json",
+      "sha256": "4048bf2315a0b5cbd9b2b1cc792c815cb27c9159bf174a690aa916f8a4b28dd8"
+    },
+    "japanese": {
+      "artifact": "/workspace/artifacts/eightfold-path-multilingual/japanese/final-source-rebind-r3.json",
+      "sha256": "0a71ff584258b0774cbf4b8d3b70069fdfcc2c8c515f91e895b793e356c4b442"
+    },
+    "runtime": {
+      "artifact": "/workspace/artifacts/eightfold-path-multilingual/runtime/final-invariants-bfd9e219.json",
+      "sha256": "294bacca3422a26cfa7818c8ca12fca067ae20cf4fa98a7ff3a5b1f17a0c627c"
+    },
+    "exactPortraitDelta": {
+      "artifact": "/workspace/artifacts/eightfold-path-multilingual/runtime/strict-delta-bfd9e219.json",
+      "sha256": "62d98c1b5ccc23f5e05fe10d2848eef95b68a1cf40bbadac7a348d5e50e732f5"
+    },
+    "runtimeAPI": {
+      "artifact": "/workspace/artifacts/eightfold-path-multilingual/runtime/api-proof-bfd9e219.json",
+      "sha256": "745d314422813e64492ee9a972b05964077d5bb78bfbb9aef31466c7a6ec71f6"
+    },
+    "qaDraft": {
+      "artifact": "/workspace/artifacts/eightfold-path-multilingual/qa/final-validation-draft.json",
+      "sha256": "cbe4f0fdba58d64775c1c01163b3a5a8ad36975a109f8964a5cca1cf134b4a69"
+    },
+    "rootVisual": {
+      "artifact": "/workspace/artifacts/eightfold-path-multilingual/root-final-rendered-visual-review-bfd9.json",
+      "sha256": "3da7791f3daf1fdcfeaaff6c6b72b4c8091d71aba93ec02e35d9bc08311aed7d"
+    }
+  },
+  "canonicalSources": {
+    "totalSteps": 110,
+    "authoredScenes": 14,
+    "mainQuotedPages": 107,
+    "traditionalChineseOriginalDataUnchanged": true,
+    "english": "22 exact Sujato quote IDs including the separate shore verse;107 main page bindings;CC0. Parallel and related teachings explicitly distinguished.",
+    "japanese": "20 exact Kansai quotations, full CC BY-NC-ND 3.0 attribution; two SA785 Chinese-only passages explicitly identified with SAT/Taisho and pinned CBETA verification.",
+    "shoreParagraphs": 4,
+    "summaryRows": 6,
+    "noHeartSutraAdded": true,
+    "registry": "sources.json",
+    "registrySHA256": "1d08d13d77af216fa2ed33a4b8cd769aabe7949d388ee2bca49f139652fecbb6"
+  },
+  "artworkDelivery": {
+    "uniquePaintings": 11,
+    "dimensions": [
+      2612,
+      1080
+    ],
+    "bytes": 10909132,
+    "approach": "Approved complete clear hand-drawn redraw; principal story remains in each original-aspect central frame, environment extends into the wings.",
+    "provenance": "artwork-provenance.json",
+    "provenanceSHA256": "6e3deff8e824f56572e6aaf0314491e12746f372d944a287c39c46127240f02b",
+    "nativeResolutionDisclosure": "2612×1080 is the delivery size. Each original generated PNG size and exact crop/Lanczos/JPEG transform are recorded. These JPEGs are neither native-2612 nor lossless artwork.",
+    "independentSelectedFinalReviews": 11
+  },
+  "googleVerificationSHA256": "05359eab14af74d4d9e757d4c4c179ee57c1c455986e09c0bebbdee637f86225",
+  "releaseAudit": {
+    "result": "pass",
+    "publicationAuthorization": "Author explicitly instructed completion may be published directly. Publication uses a reviewable PR, exact-head merge, existing managed main-root Pages and separate normal-TLS live verification; this pre-release manifest does not claim deployment completed.",
+    "metadataOnlyAddition": "This validation file and the two handoff prefixes are added after the closed browser runs. All26 frozen runtime/art/public-source inputs remain byte-identical; no runtime retest is claimed for this additive documentation step."
+  },
+  "limitations": [
+    "Chromium viewport/touch/DPR/safe-area simulation is not physical iPhone/iPad Safari or an installed App; those remain untested.",
+    "Provider source bytes, attribution and navigation targets were verified separately. Public provider uptime and rendering are not established by local QA.",
+    "Historical failed visual/candidate reports remain archived. Inherited extras retain their original13e receipts and use an explicit exact-delta/semantic rebind; they are not described as freshly rerun.",
+    "Scrollable document-control intersections at intermediate offsets remain recorded. Full-grapheme scroll witnesses establish readability; no claim that every scroll offset is clear.",
+    "The accepted English phone-portrait speech paper has tight contact near the bear ear; the full word, expression and ear contour remain visible. No generous clearance is claimed.",
+    "Delivery2612x1080 is a transformed progressive JPEG90/4:4:4 size, not a native-generation or lossless-JPEG claim."
+  ]
+}
