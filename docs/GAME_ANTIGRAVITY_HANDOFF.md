@@ -21,8 +21,16 @@
 
 ## 改版紀錄（由新到舊）
 
-### v2.2.2（2026-12-07）— 繪本上方字幕恢復兩行緊湊左右留白＋四聖諦道諦／集諦／苦諦四語疊字零重疊修正
-- **分支**：`fix/reader-caption-width-and-path-overlays`（基於 `main` `976a3b0`）
+### v2.3（2026-12-07）— 《五陰》全 13 張 `2.42:1` 高清無縫寬圖＋四語完整版＋剩餘 12 本多國語交接技術指南
+- **分支**：`feat/five-aggregates-wide-multilingual`（基於 `main` `12a3912`）
+- **變更內容**：
+  1. **《五陰》全 13 張 `2.42:1` 高解析銳利化無縫寬圖（`five-aggregates/book/images/wide/a01.jpg`～`a13.jpg`）**：保留原版 `3:2` 舊圖 `a01.webp`～`a13.webp` 完全不動；全 13 張擴展為 `2612×1080`（`WIDE_SCALE = 2612 / 1620`）高解析漸進式 JPEG，提升手繪線條與紙紋清晰度；依作者指示保留 `a02` 原圖 `ICE CREAM` 攤車木牌不額外改疊字；`a07` 三格漫畫保留精準原始格線（誤差 ≤1px）且於 `reader.js` 開放 `overflow: visible` 讓兩翼隨焦點同步遮暗；`a03` p.51 星空總結直接以寬版星空圖滿版鋪底。
+  2. **《五陰》四語（繁中／簡中／English／日本語）完整版（`five-aggregates/book/i18n.js`、`index.html`、`game_antigravity/{reader.js,index.html,app.js}`）**：四語嚴格維持 16 幕／54 頁一致；英文逐字引用 SuttaCentral Bhikkhu Sujato（CC0）SN 22.79／SN 22.56 與水平排版《心經》；日文逐字引用 SuttaCentral 関西パーリ語実習会（CC BY-NC-ND 3.0，完整署名）SN 22.79／SN 22.56 並附東京大学 SAT 大正藏連結；`game_antigravity/reader.js` 抽離 `MULTILINGUAL_BOOKS` 與動態讀取 `wideArt.dataset.wideScale`，設定頁同步顯示《四聖諦》《五陰》皆已支援四語。
+  3. **剩餘 12 本繪本多國語交接技術指南（`docs/MULTILINGUAL_BOOKS_HANDOFF.md`）**：供 GPT／Codex 依統一規格完成第 03～14 本多國語疊字與寬圖升級，並嚴格隔離其餘遊戲系統。
+- **驗證紀錄**：`node --check`（含 inline `<script>`）、`scripts/build-seo.py --check`、`googlee0c995331ec518ae.html` SHA-256 通過；Chromium Playwright 實測四語於 iPhone 橫式（`852×393`）與 iPad 橫式（`1180×820`）0 錯誤、0 404、全 13 張 `2612×1080` 載入、三格漫畫寬翼同步遮暗、星空總結與英文水平心經皆目視通過。實體 iPhone／iPad Safari 表現待上線後由作者實機確認。
+
+### v2.2.2（2026-12-07，PR #178，merge `12a3912d`，Pages run `47840100651` 已上線驗證 HTTP 200）— 繪本上方字幕恢復兩行緊湊左右留白＋四聖諦道諦／集諦／苦諦四語疊字零重疊修正
+- **分支**：`fix/reader-caption-width-and-path-overlays`（已合併至 `main`）
 - **變更內容**：
   1. **收緊閱讀器上方字幕與下方經文帶水平留白（`game_antigravity/reader.js`）**：修正 `syncOuterBandClearance()`，短橫式手機或不對稱按鈕寬度不再以較寬右側目錄鈕強迫左側對稱留白，改採各側緊湊避讓（`+8px`／`+12px`，僅寬螢幕剩餘 `>= 760px` 才對稱置中）；iPhone 橫式（含模擬 `59px` 動態島安全區）《四聖諦》p.13 與 p.20 均由 3 行恢復為 2 行，英文寬度增加 `+150px`。
   2. **修正道諦主標題遮到八正道並精修四語疊字（`four-truths/book/book.css`、`four-truths/book/i18n.js`）**：將 `[data-scene="path"]` 之「道諦／道谛／どうたい道諦／Truth of the Path」移至大象醫生與蓮花階梯間開闊區（`left: 50.5%, top: 31%`，中文 `6.8cqw`／日文 `6.0cqw`／英文 `3.45cqw`），調整八正道蓮花標籤與日文對齊（`translate(-45%, -50%)`）徹底消除與「正定／正念／正方便／正精進」的重疊；同步將 `chains.jpg` 下方「行／Choices」「識／Consciousness」上移避開底部經文帶，並微調 `burden.jpg` 英文「Perception／Consciousness」間距。
