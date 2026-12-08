@@ -1,0 +1,297 @@
+{
+  "schema": 1,
+  "bookId": "four-fruits-ten-fetters",
+  "bookNumber": 6,
+  "result": "pass",
+  "generatedAt": "2026-12-08T17:47:28.199791+00:00",
+  "baselineCommit": "ed354a90f5fff639c7782bac0952117af7f2c372",
+  "totalSteps": 75,
+  "languages": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+  ],
+  "uniqueWidePaintings": 11,
+  "scope": "Complete four-language reader and clear hand-drawn wide illustrations for this book. The AG shared file changes only register/titles/hints for the two authorized books; shared reader.css stays byte-identical. Book07 corrections have their own additive validation.",
+  "originalContent": "Original book-data.js and every Hant page word, quote, punctuation, paragraph, source anchor and reading/progress structure remain. Hant page arrays are returned by original object reference; original assets are not replaced/deleted. Mindfulness panel-focus-data.js stays unchanged.",
+  "coverageSummary": {
+    "standard": {
+      "result": "pass",
+      "logicalStates": 600,
+      "reports": [
+        {
+          "path": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/fruits-final/report.json",
+          "sha256": "46472d262d50831cb740a993f57719b252eb7405e1d4bc5b2b740f6d31dc6d34",
+          "result": "findings",
+          "states": 600,
+          "cases": 8
+        },
+        {
+          "path": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/fruits-affected-en/report.json",
+          "sha256": "e5b41d7262064a27583cc577ee6ea7762818486931eff8eadf780aa37272d892",
+          "result": "pass",
+          "states": 16,
+          "cases": 2
+        }
+      ],
+      "finalStateContributionsByReport": {
+        "/workspace/artifacts/mindfulness-fruits-multilingual/qa/fruits-final/report.json": 584,
+        "/workspace/artifacts/mindfulness-fruits-multilingual/qa/fruits-affected-en/report.json": 16
+      },
+      "replacementStates": 1,
+      "unresolvedStates": 0
+    },
+    "responsive": {
+      "result": "pass",
+      "logicalStates": 192,
+      "reports": [
+        {
+          "path": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/fruits-responsive/report.json",
+          "sha256": "43836d98970110f7ba8878f983d623e3bf5eb99f91d2d3df28c95dead3706c1e",
+          "result": "findings",
+          "states": 120,
+          "cases": 16
+        },
+        {
+          "path": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/fruits-responsive-affected-final/report.json",
+          "sha256": "2a8890801e4bbe73cbde84a724b1753626f50b57bc585a9d78c3a78ef38d9c4e",
+          "result": "findings",
+          "states": 120,
+          "cases": 16
+        },
+        {
+          "path": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/fruits-short-caption-final/report.json",
+          "sha256": "e8443459e8adbea10f852254645fbc6ecc6573785cecac5203bf6a74cf16583e",
+          "result": "pass",
+          "states": 2,
+          "cases": 1
+        }
+      ],
+      "finalStateContributionsByReport": {
+        "/workspace/artifacts/mindfulness-fruits-multilingual/qa/fruits-responsive/report.json": 72,
+        "/workspace/artifacts/mindfulness-fruits-multilingual/qa/fruits-responsive-affected-final/report.json": 118,
+        "/workspace/artifacts/mindfulness-fruits-multilingual/qa/fruits-short-caption-final/report.json": 2
+      },
+      "replacementStates": 2,
+      "unresolvedStates": 0
+    },
+    "fallback": {
+      "path": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/fruits-fallback-corrected/report.json",
+      "sha256": "7568e92f6a78e946e741e337c225f703e5386b746ba0d25fe02c09785ad0727f",
+      "result": "pass",
+      "states": 20,
+      "cases": 4
+    },
+    "fullTextReach": {
+      "path": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/fruits-scroll-final/report.json",
+      "sha256": "f38becfff7d6994348d1c1444b8cf18e330d87906cdba429e8771905a5308cb0",
+      "result": "pass",
+      "states": 0,
+      "cases": 10
+    },
+    "normalAndCleanupOwnerProof": {
+      "path": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/fruits-responsive-lifecycle-v2/report.json",
+      "sha256": "8cba04ee1f6eef2ced321fb389d6e700f679d959106c3bbd9b8576579d8d9a5f",
+      "result": "pass",
+      "states": 0,
+      "cases": 0
+    },
+    "addedCaptionOwnerReach": {
+      "path": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/fruits-added-caption-reach/report.json",
+      "sha256": "5c6887069cf565ae75f283655675b9e977d6f6175ef790741da7b446761f1d9a",
+      "result": "pass",
+      "states": 0,
+      "cases": 0
+    },
+    "releaseCacheProof": {
+      "path": "/workspace/artifacts/mindfulness-fruits-multilingual/runtime/four-fruits-ten-fetters/cache-release-proof.json",
+      "sha256": "4549c95599acfc92bf0187c644d34464de473937dec333741141b78d7e0b4a82",
+      "result": null,
+      "states": 0,
+      "cases": 0
+    },
+    "finalRenderingInputsSHA256": {
+      "four-fruits-ten-fetters/book/art-layout.json": "a8741cb125a046263eaefc064ca699bf30edff8577481f3f02feec2228528617",
+      "four-fruits-ten-fetters/book/book-data.js": "abdf5286fe0a174ffb687c72ed901a06fe13171546b1a42c20a8732c3e3aaf3c",
+      "four-fruits-ten-fetters/book/book.css": "d30d41f0596058f3cc96bc338b0af5658a4e1b7e844bf88584c29f7b4e489300",
+      "four-fruits-ten-fetters/book/book.js": "954d4d27030772cf6e65d2c3e718abaae512628aea72f85df5e01fdee56c0baf",
+      "four-fruits-ten-fetters/book/i18n.js": "3f5ff220b4ae85a7b3d259aa7467ff639887c8b4ced0947cc89b5d747dfb82ed",
+      "four-fruits-ten-fetters/book/images/wide/S01-wide.jpg": "084a12bf1f008f95a328e2d692712234f8a2f3ea67dd09374bb4e4b0a1f885ac",
+      "four-fruits-ten-fetters/book/images/wide/S02-wide.jpg": "042b1125ea57a7aa90823d7f1a382e2e5e6d2baab0c41fb31206944b4a91d558",
+      "four-fruits-ten-fetters/book/images/wide/S03-wide.jpg": "f7bce483fe070bda15ef03e75ad3e706b57bef7bddf7306172ec4b15add2a8a8",
+      "four-fruits-ten-fetters/book/images/wide/S04-wide.jpg": "6906a17cc1cd37d747dce36c3c5f4eea11bdb1d68515fe71d8d24b40f671d001",
+      "four-fruits-ten-fetters/book/images/wide/S05-wide.jpg": "ff59d6f38dc2fe21a96585ece5bb70c3a248ca2c18a55bc3070e938b3d49312e",
+      "four-fruits-ten-fetters/book/images/wide/S06-wide.jpg": "a114ad86986518f00bc9a923ce3fb8dc29d86cfe1e1f39655cae9f65ad4189cc",
+      "four-fruits-ten-fetters/book/images/wide/S07-wide.jpg": "ef3bd7178d32911d32ba289fe54b2eb14aed5dcf04ce8d588fb175f812e6e827",
+      "four-fruits-ten-fetters/book/images/wide/S08-wide.jpg": "43370f13982d77c7ddd6226656adf1a46e9ec46f1993b4f74acc457da8a102a7",
+      "four-fruits-ten-fetters/book/images/wide/S09-wide.jpg": "329b354e1a5d507352404f298d0b3eafe32a1279de3d4ad22004f83d9acf81a0",
+      "four-fruits-ten-fetters/book/images/wide/S10-wide.jpg": "7bfd96bc25d92cd128674a7d5c9db0cb2b12f01a8362c7f6aa81e98f8b306cc4",
+      "four-fruits-ten-fetters/book/images/wide/S11-wide.jpg": "9f91c2346632474d6e54916ef9d187dac3d9a56e6a73880d3fef7352ed4e0c12",
+      "four-fruits-ten-fetters/book/index.html": "af4e969897f473e236c33c080fece41406df325f197d0163926107efd5171c65",
+      "game_antigravity/reader.css": "9961221c1c7893e1c18e202f0d15f649746763567865b9a68d758dd3a2eff60a",
+      "game_antigravity/reader.js": "0d5e8404d44617883bb470e3aae0b64f50dc486f94967008988aded9213bc25c",
+      "picture-panel-focus.css": "c163c926cea647699b3df7687cbe3fcd28695d88b603f27a203769a1acdd3bca",
+      "picture-panel-focus.js": "d09baa9cb8d321b619583a69e774dbcdb82925bef45fc1d5c5286bc2553057a6",
+      "reader-controls.css": "e9ddec6a1ed1c15c323bdcbfc0ef5398298a2918bbf9d4a8985bf84304d8699e",
+      "reader-layout.js": "8e0c073bee8eda4f66651e24800b3dee17da3a6f38daecc47ce1c9ecb2234574"
+    }
+  },
+  "browser": {
+    "logicalFourLanguagePageStates": 600,
+    "devices": [
+      {
+        "viewport": [
+          852,
+          393
+        ],
+        "DPR": 3,
+        "touch": true,
+        "safeInsets": {
+          "left": 59,
+          "right": 59,
+          "top": 0,
+          "bottom": 21
+        }
+      },
+      {
+        "viewport": [
+          1180,
+          820
+        ],
+        "DPR": 2,
+        "touch": true,
+        "safeInsets": {
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0
+        }
+      }
+    ],
+    "matrixMethod": "Independent Chromium JS-indexed snapshots of every authored page. Initial findings remain historical; passing targeted replacement captures and exact scoped bindings establish final logical coverage. This does not claim one uninterrupted all-green first run. Exact replacement states/profiles and supplementary outcomes are in finalBrowserCoverage.",
+    "trustedUIMethod": "Separate actual tap events verify Next/Prev, scene TOC, bookmark reload, full scripture, real-timer autoplay/stop, pure art and completion/storage/map request. Hant traverses every page on both devices; foreign runs are targeted, not claimed as full sequential traversals. Final small label repairs have dedicated affected-state checks. Map rendering itself is unchanged and outside the completion-request stub.",
+    "normalBrowserHTTPAndRequestFailures": 0,
+    "captionAndSummaryReading": "All authored text remains. Long captions retain existing natural height up to a measured page-scoped maximum and scroll without font reduction; summary uses all four exact rows in a scrollable region at original computed typography. Actual scroll reach, reset and active visible-ink checks are separate from offscreen content. No claim of zero clipping at every arbitrary mid-scroll pixel is made.",
+    "ruby": "Actual dense Japanese base/annotation row ink checked for self-overlap separately from ordinary same-baseline kerning.",
+    "intentionalLayers": "Comic inactive-panel shades and summary narrative over a darkened illustration are intentional; final acceptance checks physical paper/important foreground labels separately from these narrative background layers.",
+    "fallback": "Decode success gates all clean-picture text; waiting/failed image cases restore originals and native positioning. Injected failures are explicitly separated from normal0error cases."
+  },
+  "canonicalSources": {
+    "proof": {
+      "artifact": "external-artifact:qa/canonical-independent.json",
+      "SHA256": "969c5aa2dd83f213ee36e45979a6ca262c24175f53b99ce23cd1378c1124a8e0"
+    },
+    "editions": [
+      {
+        "language": "en",
+        "exactCanonicalGroups": 13,
+        "exactPageBindings": 74,
+        "result": "pass"
+      },
+      {
+        "language": "ja",
+        "exactCanonicalGroups": 13,
+        "exactPageBindings": 74,
+        "result": "pass"
+      }
+    ],
+    "attribution": "English: Bhikkhu Sujato / SuttaCentral / CC0. Japanese: 関西パーリ語実習会 (Kansai Pāli Language Practice Group) / SuttaCentral / CC BY-NC-ND3.0, complete attribution. Related parallels and original Chinese quotations are independently labelled; SAT links remain visible.",
+    "noHeartSutraAdded": true
+  },
+  "artwork": {
+    "delivery": [
+      2612,
+      1080
+    ],
+    "nativeResolutionDisclosure": "Exact native image-generation dimensions/crops and Lanczos JPEG90/4:4:4 delivery recipes are in artwork-provenance.json. Delivery size is not claimed as native generation or lossless encoding.",
+    "reviewHistory": "The initial early12 and late12 review receipts are retained only for unchanged assets:11 early and10 late. Current S12r4 is accepted by its cleanup/promotion receipts; current S15r6/S17r5 by targeted prop receipts, as bound in artwork-provenance.json. No superseded pixel review is claimed as approval of a different selected SHA.",
+    "byteReconstruction": "All35 selected new-book JPEGs verified byte-exact; after two real surface corrections,33 previous exact proofs were retained with current SHA checks and only the two replacements reconstructed.",
+    "preservation": "Principal story stays within each exact original-aspect central frame, with coherent environment-only wings. Original source assets and retired candidates remain distinct from selected art."
+  },
+  "proofs": {
+    "finalBrowserCoverage": {
+      "artifact": "external-artifact:qa/final-coverage.json",
+      "SHA256": "7b533d6dfd2f56d37801b6aeb7b76baacf2a6ced535362b05e80531d0c4ae6d4"
+    },
+    "actualTrustedUI": {
+      "artifact": "external-artifact:qa/trusted-ui/four-fruits-ten-fetters/report.json",
+      "SHA256": "64306fede4bc552400a9dc5184dcfb0d6f7cec7468a3c6d14c71de9aa4404d02"
+    },
+    "freshTargetedTrustedUI": {
+      "artifact": "external-artifact:qa/trusted-ui/four-fruits-ten-fetters-final-targeted/report.json",
+      "SHA256": "a2977982ecfcffa5b50e6e60b1565d14b56e4ad35782e596002315a3c37059bd"
+    },
+    "officialCanonicalIndependent": {
+      "artifact": "external-artifact:qa/canonical-independent.json",
+      "SHA256": "969c5aa2dd83f213ee36e45979a6ca262c24175f53b99ce23cd1378c1124a8e0"
+    },
+    "officialParallelMetadata": {
+      "artifact": "external-artifact:qa/parallel-metadata-independent.json",
+      "SHA256": "b116f01415815b8a69d22d625f2b10e9de751d31650648a0555304da2b46629d"
+    },
+    "independentImmutableInputs": {
+      "artifact": "external-artifact:qa/immutable-inputs-independent.json",
+      "SHA256": "2048d7fcb225df348e1526e408f46bd1c6cae82dbb26af9f2372366fb64b9022"
+    },
+    "JPEGReconstructionAll35": {
+      "artifact": "external-artifact:provenance/jpeg-reconstruction-all35.json",
+      "SHA256": "8588659cb2e8ec6560f3f0bb246c044dc6f7fa3f3d92c35256df2bcf2fbddfd3"
+    },
+    "finalMetadataFollowup": {
+      "artifact": "external-artifact:provenance/s12-banner-correction/metadata-followup-audit.json",
+      "SHA256": "fd1b95ed6395d7a35ddd6ea964be91ef17387046ce678e1bd6ed44a8717edd8d"
+    },
+    "scopeAudit": {
+      "artifact": "external-artifact:scope-audit.json",
+      "SHA256": "093ceaa79d4637a3ef8e429277ae47482d665fa58492f839ba50fe395d868dbf"
+    },
+    "finalSyntaxAndSEO": {
+      "artifact": "external-artifact:static-final.json",
+      "SHA256": "233b57fe555a46467ce73fec82e1419a367a98e55bd2e302c32ff85217a76867"
+    },
+    "compiledEditions": {
+      "artifact": "external-artifact:qa/compiled-editions-final.json",
+      "SHA256": "c906a24810e6cfe52cc3aa1371d6f7a947292cd825481d124b9e57b25ba3a0b0"
+    },
+    "rootArtDirection": {
+      "artifact": "external-artifact:fruits-art/root-selected-art-review.json",
+      "SHA256": "5d0f5a1d413a5ac33d29d0ad2a40e004103d7429733bf0af418c23ca49db3146"
+    },
+    "relatedChineseSourceUI": {
+      "artifact": "external-artifact:qa/related-chinese-source-final/report.json",
+      "SHA256": "8a8ffa6cc4d047f9b1d40d536c289b2be065d8b270604c706b2ed4893562a7e3"
+    }
+  },
+  "finalSourceSHA256": {
+    "four-fruits-ten-fetters/book/book-data.js": "abdf5286fe0a174ffb687c72ed901a06fe13171546b1a42c20a8732c3e3aaf3c",
+    "four-fruits-ten-fetters/book/book.js": "954d4d27030772cf6e65d2c3e718abaae512628aea72f85df5e01fdee56c0baf",
+    "four-fruits-ten-fetters/book/book.css": "d30d41f0596058f3cc96bc338b0af5658a4e1b7e844bf88584c29f7b4e489300",
+    "four-fruits-ten-fetters/book/index.html": "af4e969897f473e236c33c080fece41406df325f197d0163926107efd5171c65",
+    "four-fruits-ten-fetters/book/i18n.js": "3f5ff220b4ae85a7b3d259aa7467ff639887c8b4ced0947cc89b5d747dfb82ed",
+    "four-fruits-ten-fetters/book/art-layout.json": "a8741cb125a046263eaefc064ca699bf30edff8577481f3f02feec2228528617",
+    "four-fruits-ten-fetters/book/sources.json": "6cbf1ab5ae925a38ad27babcca90e440512f004e8ffb4edeae2fe2946c08ca87",
+    "four-fruits-ten-fetters/book/artwork-provenance.json": "f40ef6be04fe7527d1c16288698d65be724656fd556d007c39ac8a540eb4f876",
+    "four-fruits-ten-fetters/book/images/wide/S03-wide.jpg": "f7bce483fe070bda15ef03e75ad3e706b57bef7bddf7306172ec4b15add2a8a8",
+    "four-fruits-ten-fetters/book/images/wide/S02-wide.jpg": "042b1125ea57a7aa90823d7f1a382e2e5e6d2baab0c41fb31206944b4a91d558",
+    "four-fruits-ten-fetters/book/images/wide/S09-wide.jpg": "329b354e1a5d507352404f298d0b3eafe32a1279de3d4ad22004f83d9acf81a0",
+    "four-fruits-ten-fetters/book/images/wide/S08-wide.jpg": "43370f13982d77c7ddd6226656adf1a46e9ec46f1993b4f74acc457da8a102a7",
+    "four-fruits-ten-fetters/book/images/wide/S10-wide.jpg": "7bfd96bc25d92cd128674a7d5c9db0cb2b12f01a8362c7f6aa81e98f8b306cc4",
+    "four-fruits-ten-fetters/book/images/wide/S11-wide.jpg": "9f91c2346632474d6e54916ef9d187dac3d9a56e6a73880d3fef7352ed4e0c12",
+    "four-fruits-ten-fetters/book/images/wide/S05-wide.jpg": "ff59d6f38dc2fe21a96585ece5bb70c3a248ca2c18a55bc3070e938b3d49312e",
+    "four-fruits-ten-fetters/book/images/wide/S04-wide.jpg": "6906a17cc1cd37d747dce36c3c5f4eea11bdb1d68515fe71d8d24b40f671d001",
+    "four-fruits-ten-fetters/book/images/wide/S06-wide.jpg": "a114ad86986518f00bc9a923ce3fb8dc29d86cfe1e1f39655cae9f65ad4189cc",
+    "four-fruits-ten-fetters/book/images/wide/S01-wide.jpg": "084a12bf1f008f95a328e2d692712234f8a2f3ea67dd09374bb4e4b0a1f885ac",
+    "four-fruits-ten-fetters/book/images/wide/S07-wide.jpg": "ef3bd7178d32911d32ba289fe54b2eb14aed5dcf04ce8d588fb175f812e6e827",
+    "game_antigravity/reader.js": "0d5e8404d44617883bb470e3aae0b64f50dc486f94967008988aded9213bc25c",
+    "game_antigravity/reader.css": "9961221c1c7893e1c18e202f0d15f649746763567865b9a68d758dd3a2eff60a",
+    "game_antigravity/reader.html": "9bac5089a3b5c9e30215b5f3fd99a7c6dfe97fea4f960024651d1a0462cec5b6",
+    "reader-controls.css": "e9ddec6a1ed1c15c323bdcbfc0ef5398298a2918bbf9d4a8985bf84304d8699e",
+    "reader-layout.js": "8e0c073bee8eda4f66651e24800b3dee17da3a6f38daecc47ce1c9ecb2234574"
+  },
+  "googleVerificationSHA256": "05359eab14af74d4d9e757d4c4c179ee57c1c455986e09c0bebbdee637f86225",
+  "publication": "Author explicitly authorized direct publication. Exact merge SHA, managed Pages deployment and normal-TLS live-file/browser checks are separately recorded on the release PR; local validation alone is not a deployment claim.",
+  "limitations": [
+    "Chromium touch, DPR and safe-area simulation is not physical iPhone/iPad Safari testing."
+  ]
+}

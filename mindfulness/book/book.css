@@ -287,3 +287,95 @@ button, select { font: inherit; }
  .summary-scene #art-frame { width:min(calc(100% - 112px),calc((100dvh - 112px) * var(--art-ratio-number))); }
  .summary-scene #summary-text { width:min(calc(100% - 120px),48rem); margin:auto; }
 }
+
+/* Decoded clear wide plates retain the original center image coordinate frame. */
+#art-frame { z-index:1; }
+.scene.has-wide-art { overflow:hidden; }
+#wide-art {
+ position:absolute; z-index:0; left:var(--wide-art-x,50%); top:var(--wide-art-y,50%);
+ width:var(--wide-art-w,100%); height:var(--wide-art-h,100%); max-width:none; max-height:none;
+ transform:translate(-50%,-50%); display:block; object-fit:fill; pointer-events:none; user-select:none;
+}
+#wide-art[hidden],html body.ag-inner-illustrated .page .scene #wide-art[hidden] { display:none !important; }
+.scene.has-wide-art #art-frame,.scene.has-wide-art #art { background:transparent; }
+.scene.has-wide-art #art { opacity:0; }
+.scene.has-wide-art .story,.scene.has-wide-art .scripture { z-index:3; }
+html body.ag-inner-illustrated.ag-has-wide-art .scene #image-stage { background:transparent !important; }
+#art-scene-labels { position:absolute; inset:0; z-index:0; pointer-events:none; user-select:none; }
+.scene-art-label {
+ position:absolute; transform:translate(-50%,-50%) rotate(var(--rot,0deg)); text-align:center;
+ line-height:1.1; white-space:pre-line; font-weight:750; color:rgb(61 40 19 / 94%); mix-blend-mode:multiply;
+ text-shadow:0 .03em 0 rgb(255 242 215 / 30%);
+}
+.scene-art-label--glow { color:#182c31; mix-blend-mode:normal; text-shadow:0 0 .2em #d7ffff; }
+.scene-art-label--paper { color:#2a2925; mix-blend-mode:multiply; }
+#art-overlays ruby,.scene-art-label ruby { ruby-align:center; }
+#art-overlays rt,.scene-art-label rt { font-size:.36em; font-weight:600; line-height:1; letter-spacing:0; position:relative; top:var(--art-ruby-offset,0); }
+html[lang="en"] .scene-art-label,html[lang="en"] .art-overlay,html[lang="ja"] .art-overlay { white-space:pre-line; overflow-wrap:normal; word-break:normal; }
+html[lang="en"] .art-overlay { text-wrap:balance; }
+html[lang="ja"] .art-overlay.has-ruby { line-height:1.6; }
+html[lang="ja"] .scene-art-label:has(ruby) { line-height:1.45; }
+html[lang="en"] :is(.story,#verse,#dialog-verse) { word-break:normal; overflow-wrap:normal; }
+html body.ag-inner-text-page .page.afterword-scene .scene { padding-bottom:calc(18px + var(--document-control-bottom,0px)) !important; }
+body.ag-inner-text-page .afterword-scene #narration { padding-inline-start:var(--document-control-start,0px); padding-inline-end:var(--afterword-finish-inset,0px); }
+.editorial-source-link,.quote-source-link { color:inherit; text-decoration:underline; text-underline-offset:.15em; }
+.canonical-note { color:var(--accent); }
+/* Each native comic polygon is continued through its two outer wings. */
+#wide-panel-focus { position:absolute; z-index:2; pointer-events:none; }
+#wide-panel-focus > span { position:absolute; inset:0; background:rgb(5 12 20 / 76%); }
+#wide-panel-focus > span.active { background:transparent; }
+.scene.has-wide-art .picture-panel-focus { visibility:hidden; }
+.scene.has-wide-art #closing-shade { inset:0 auto 0 50%; width:calc(100% * var(--wide-scale,1)); transform:translateX(-50%); }
+
+/* Four complete authored summary rows flow within an accessible reading card. */
+html body.reader-unified-controls .page.summary-scene .scene #summary-overlay {
+ position:absolute !important; inset:auto !important; left:var(--summary-card-left,60px) !important;
+ top:var(--summary-card-top,58px) !important; width:var(--summary-card-width,calc(100vw - 120px)) !important;
+ height:auto !important; max-height:var(--summary-card-height,calc(100dvh - 116px)) !important;
+ box-sizing:border-box; padding:14px 16px; overflow:auto; overscroll-behavior:contain;
+ scrollbar-width:thin; container-type:normal; pointer-events:auto; color:#fffdf8;
+ background:rgb(10 13 18 / 78%); border-radius:10px; text-align:left;
+}
+html body.reader-unified-controls .page.summary-scene .scene #summary-overlay .summary-row {
+ position:static !important; inset:auto !important; width:auto !important; margin:0 0 1em !important;
+ font-size:var(--summary-authored-font,2.2cqw); font-weight:var(--summary-authored-weight,700);
+ line-height:var(--summary-authored-leading,1.45); color:inherit;
+}
+html body.reader-unified-controls .page.summary-scene .scene #summary-overlay .summary-row:last-child {margin-bottom:0 !important;}
+
+/* Seven Japanese checklist rows retain their font and clear each ruby line. */
+html[lang="ja"] .scene-art-label[data-art-label="S17-inscription-2"] {line-height:1.5;}
+@container (min-width:900px) {html[lang="ja"] .scene-art-label[data-art-label="S17-inscription-2"] {line-height:1.6;}}
+
+@container (min-width:900px) {html[lang="ja"] .scene-art-label[data-art-label="S17-inscription-4"] {--art-ruby-offset:0em !important;}}
+
+/* On small portrait props, attached readings share the noun's line instead
+   of stacking hinted subpixel glyphs outside their actual paper. */
+@media(orientation:portrait) {
+ html[lang="ja"] .scene-art-label:is(
+ [data-art-label="S13-inscription-4"],
+ [data-art-label="S14-inscription-4"],
+ [data-art-label="S15-inscription-1"],
+ [data-art-label="S15-inscription-2"],
+ [data-art-label="S15-inscription-3"],
+ [data-art-label="S15-inscription-4"],
+ [data-art-label="S15-inscription-5"],
+ [data-art-label="S15-inscription-12"],
+ [data-art-label="S15-inscription-13"],
+ [data-art-label="S17-inscription-2"],
+ [data-art-label="S17-inscription-4"]
+ ) ruby {display:inline-flex;align-items:baseline;column-gap:.15em;}
+ html[lang="ja"] .scene-art-label:is(
+ [data-art-label="S13-inscription-4"],
+ [data-art-label="S14-inscription-4"],
+ [data-art-label="S15-inscription-1"],
+ [data-art-label="S15-inscription-2"],
+ [data-art-label="S15-inscription-3"],
+ [data-art-label="S15-inscription-4"],
+ [data-art-label="S15-inscription-5"],
+ [data-art-label="S15-inscription-12"],
+ [data-art-label="S15-inscription-13"],
+ [data-art-label="S17-inscription-2"],
+ [data-art-label="S17-inscription-4"]
+ ) rt {display:inline;position:static !important;top:auto !important;line-height:1;}
+}

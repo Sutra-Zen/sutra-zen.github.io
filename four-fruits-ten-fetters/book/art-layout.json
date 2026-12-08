@@ -1,0 +1,470 @@
+{
+  "schema": 1,
+  "bookId": "four-fruits-ten-fetters",
+  "scenes": {
+    "S01": {
+      "ready": true,
+      "coordinateBasis": "native-percent",
+      "nativeCenterPreserved": true
+    },
+    "S02": {
+      "ready": true,
+      "coordinateBasis": "native-percent",
+      "nativeCenterPreserved": true
+    },
+    "S03": {
+      "ready": true,
+      "coordinateBasis": "native-percent",
+      "nativeCenterPreserved": true
+    },
+    "S04": {
+      "ready": true,
+      "coordinateBasis": "native-percent",
+      "nativeCenterPreserved": true
+    },
+    "S06": {
+      "ready": true,
+      "coordinateBasis": "native-percent",
+      "nativeCenterPreserved": true
+    },
+    "S07": {
+      "ready": true,
+      "coordinateBasis": "native-percent",
+      "nativeCenterPreserved": true
+    },
+    "S05": {
+      "ready": true,
+      "coordinateBasis": "native-percent",
+      "nativeCenterPreserved": true,
+      "fullWideGuards": {
+        "dogHead": [
+          49,
+          29,
+          19,
+          32
+        ],
+        "postLeashAttachment": [
+          29,
+          40,
+          6,
+          11
+        ],
+        "tautLeash": [
+          31,
+          46,
+          31,
+          20
+        ]
+      }
+    },
+    "S08": {
+      "ready": true,
+      "coordinateBasis": "native-percent",
+      "nativeCenterPreserved": true
+    },
+    "S09": {
+      "ready": true,
+      "coordinateBasis": "native-percent",
+      "nativeCenterPreserved": true
+    },
+    "S10": {
+      "ready": true,
+      "coordinateBasis": "native-percent",
+      "nativeCenterPreserved": true
+    },
+    "S11": {
+      "ready": true,
+      "coordinateBasis": "native-percent",
+      "nativeCenterPreserved": true
+    }
+  },
+  "inscriptions": [
+    {
+      "id": "S02-left-1",
+      "scene": "S02",
+      "labelKey": "身見",
+      "left": 11.9638,
+      "top": 20,
+      "width": 18.2,
+      "size": 3.2,
+      "sizes": {
+        "zh-Hant": 3.2,
+        "zh-Hans": 3.2,
+        "en": 1.8,
+        "ja": 3.0
+      },
+      "kind": "paper",
+      "color": "#432b12",
+      "anchor": "quiet gold beside the corresponding broken fetter",
+      "safeBox": {
+        "left": 2.8638,
+        "right": 21.0638,
+        "top": 14.5,
+        "bottom": 25.5
+      }
+    },
+    {
+      "id": "S02-left-2",
+      "scene": "S02",
+      "labelKey": "戒取",
+      "left": 11.9638,
+      "top": 32,
+      "width": 18.2,
+      "size": 3.2,
+      "sizes": {
+        "zh-Hant": 3.2,
+        "zh-Hans": 3.2,
+        "en": 1.8,
+        "ja": 3.0
+      },
+      "kind": "paper",
+      "color": "#432b12",
+      "anchor": "quiet gold beside the corresponding broken fetter",
+      "safeBox": {
+        "left": 2.8638,
+        "right": 21.0638,
+        "top": 26.5,
+        "bottom": 37.5
+      }
+    },
+    {
+      "id": "S02-left-3",
+      "scene": "S02",
+      "labelKey": "疑",
+      "left": 11.9638,
+      "top": 44,
+      "width": 18.2,
+      "size": 3.2,
+      "sizes": {
+        "zh-Hant": 3.2,
+        "zh-Hans": 3.2,
+        "en": 1.8,
+        "ja": 3.0
+      },
+      "kind": "paper",
+      "color": "#432b12",
+      "anchor": "quiet gold beside the corresponding broken fetter",
+      "safeBox": {
+        "left": 2.8638,
+        "right": 21.0638,
+        "top": 38.5,
+        "bottom": 49.5
+      }
+    },
+    {
+      "id": "S02-left-4",
+      "scene": "S02",
+      "labelKey": "貪欲",
+      "left": 11.9638,
+      "top": 56,
+      "width": 18.2,
+      "size": 3.2,
+      "sizes": {
+        "zh-Hant": 3.2,
+        "zh-Hans": 3.2,
+        "en": 1.8,
+        "ja": 3.0
+      },
+      "kind": "paper",
+      "color": "#432b12",
+      "anchor": "quiet gold beside the corresponding broken fetter",
+      "safeBox": {
+        "left": 2.8638,
+        "right": 21.0638,
+        "top": 50.5,
+        "bottom": 61.5
+      },
+      "languages": {
+        "en": {
+          "largePortrait": {
+            "left": 12.763800000000002
+          }
+        }
+      }
+    },
+    {
+      "id": "S02-left-5",
+      "scene": "S02",
+      "labelKey": "瞋恚",
+      "left": 11.9638,
+      "top": 68,
+      "width": 18.2,
+      "size": 3.2,
+      "sizes": {
+        "zh-Hant": 3.2,
+        "zh-Hans": 3.2,
+        "en": 1.8,
+        "ja": 3.0
+      },
+      "kind": "paper",
+      "color": "#432b12",
+      "anchor": "quiet gold beside the corresponding broken fetter",
+      "safeBox": {
+        "left": 2.8638,
+        "right": 21.0638,
+        "top": 62.5,
+        "bottom": 73.5
+      }
+    },
+    {
+      "id": "S02-right-1",
+      "scene": "S02",
+      "labelKey": "色愛",
+      "left": 89.4832,
+      "top": 20,
+      "width": 15.8,
+      "size": 3.2,
+      "sizes": {
+        "zh-Hant": 3.2,
+        "zh-Hans": 3.2,
+        "en": 1.8,
+        "ja": 3.0
+      },
+      "kind": "paper",
+      "color": "#432b12",
+      "anchor": "quiet gold beside the corresponding broken fetter",
+      "safeBox": {
+        "left": 81.5832,
+        "right": 97.3832,
+        "top": 14.5,
+        "bottom": 25.5
+      },
+      "languages": {
+        "en": {
+          "top": 21
+        }
+      }
+    },
+    {
+      "id": "S02-right-2",
+      "scene": "S02",
+      "labelKey": "無色愛",
+      "left": 89.4832,
+      "top": 32,
+      "width": 15.8,
+      "size": 3.2,
+      "sizes": {
+        "zh-Hant": 3.2,
+        "zh-Hans": 3.2,
+        "en": 1.8,
+        "ja": 3.0
+      },
+      "kind": "paper",
+      "color": "#432b12",
+      "anchor": "quiet gold beside the corresponding broken fetter",
+      "safeBox": {
+        "left": 81.5832,
+        "right": 97.3832,
+        "top": 26.5,
+        "bottom": 37.5
+      }
+    },
+    {
+      "id": "S02-right-3",
+      "scene": "S02",
+      "labelKey": "慢",
+      "left": 89.4832,
+      "top": 44,
+      "width": 15.8,
+      "size": 3.2,
+      "sizes": {
+        "zh-Hant": 3.2,
+        "zh-Hans": 3.2,
+        "en": 1.8,
+        "ja": 3.0
+      },
+      "kind": "paper",
+      "color": "#432b12",
+      "anchor": "quiet gold beside the corresponding broken fetter",
+      "safeBox": {
+        "left": 81.5832,
+        "right": 97.3832,
+        "top": 38.5,
+        "bottom": 49.5
+      },
+      "shortLandscape": {
+        "left": 91.9832
+      }
+    },
+    {
+      "id": "S02-right-4",
+      "scene": "S02",
+      "labelKey": "掉舉",
+      "left": 89.4832,
+      "top": 56,
+      "width": 15.8,
+      "size": 3.2,
+      "sizes": {
+        "zh-Hant": 3.2,
+        "zh-Hans": 3.2,
+        "en": 1.8,
+        "ja": 3.0
+      },
+      "kind": "paper",
+      "color": "#432b12",
+      "anchor": "quiet gold beside the corresponding broken fetter",
+      "safeBox": {
+        "left": 81.5832,
+        "right": 97.3832,
+        "top": 50.5,
+        "bottom": 61.5
+      },
+      "languages": {
+        "en": {
+          "largePortrait": {
+            "left": 87.8832
+          }
+        }
+      }
+    },
+    {
+      "id": "S02-right-5",
+      "scene": "S02",
+      "labelKey": "無明",
+      "left": 89.4832,
+      "top": 68,
+      "width": 15.8,
+      "size": 3.2,
+      "sizes": {
+        "zh-Hant": 3.2,
+        "zh-Hans": 3.2,
+        "en": 1.8,
+        "ja": 3.0
+      },
+      "kind": "paper",
+      "color": "#432b12",
+      "anchor": "quiet gold beside the corresponding broken fetter",
+      "safeBox": {
+        "left": 81.5832,
+        "right": 97.3832,
+        "top": 62.5,
+        "bottom": 73.5
+      }
+    },
+    {
+      "id": "S05-post",
+      "scene": "S05",
+      "labelKey": "五受陰",
+      "left": 20.025839793281655,
+      "top": 27,
+      "width": 8.578811369509044,
+      "size": 2.6,
+      "sizes": {
+        "zh-Hant": 2.6,
+        "zh-Hans": 2.6,
+        "en": 1.6,
+        "ja": 2.3
+      },
+      "kind": "paper",
+      "anchor": "Wooden post front, above the attached leash",
+      "fullWidePaperBox": [
+        643,
+        140,
+        166,
+        286
+      ],
+      "safeBox": {
+        "left": 15.736434108527131,
+        "right": 24.315245478036175,
+        "top": 12.962962962962962,
+        "bottom": 39.44444444444444
+      },
+      "languages": {
+        "en": {
+          "letterSpacing": "-.025em"
+        }
+      }
+    },
+    {
+      "id": "S05-leash-tag",
+      "scene": "S05",
+      "labelKey": "貪愛",
+      "left": 41.42118863049096,
+      "top": 59.35185185185185,
+      "width": 7.493540051679587,
+      "size": 2.1,
+      "sizes": {
+        "zh-Hant": 2.1,
+        "zh-Hans": 2.1,
+        "en": 1.5,
+        "ja": 1.6
+      },
+      "rot": 8,
+      "kind": "paper",
+      "anchor": "Physical paper tag tied into the taut leash, between the knots",
+      "fullWidePaperBox": [
+        1068,
+        606,
+        145,
+        70
+      ],
+      "safeBox": {
+        "left": 37.70025839793282,
+        "right": 45.1937984496124,
+        "top": 56.11111111111111,
+        "bottom": 62.59259259259259
+      }
+    },
+    {
+      "id": "S09-beam-1",
+      "scene": "S09",
+      "labelKey": "貪",
+      "left": 31.796992248062022,
+      "top": 42.125,
+      "width": 15.510015503875971,
+      "size": 3.0,
+      "sizes": {
+        "zh-Hant": 3.0,
+        "zh-Hans": 3.0,
+        "en": 2.5,
+        "ja": 2.4
+      },
+      "rot": 8,
+      "kind": "paper",
+      "anchor": "Actual blank wooden beam face; label follows its beam tangent",
+      "fullWidePaperBox": [
+        30.77,
+        38.34,
+        11.49,
+        7.57
+      ],
+      "safeBox": {
+        "left": 24.04198449612403,
+        "right": 39.55200000000001,
+        "top": 38.34,
+        "bottom": 45.910000000000004
+      }
+    },
+    {
+      "id": "S09-beam-2",
+      "scene": "S09",
+      "labelKey": "瞋",
+      "left": 67.8250439276486,
+      "top": 40.14,
+      "width": 15.159049095607235,
+      "size": 3.0,
+      "sizes": {
+        "zh-Hant": 3.0,
+        "zh-Hans": 3.0,
+        "en": 2.5,
+        "ja": 2.4
+      },
+      "rot": -10,
+      "kind": "paper",
+      "anchor": "Actual blank wooden beam face; label follows its beam tangent",
+      "fullWidePaperBox": [
+        57.59,
+        36.23,
+        11.23,
+        7.82
+      ],
+      "safeBox": {
+        "left": 60.24551937984497,
+        "right": 75.40456847545222,
+        "top": 36.23,
+        "bottom": 44.05
+      }
+    }
+  ],
+  "teaching": []
+}

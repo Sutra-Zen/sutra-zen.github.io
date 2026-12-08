@@ -1,0 +1,1653 @@
+{
+  "schema": 1,
+  "bookId": "four-fruits-ten-fetters",
+  "baselineCommit": "ed354a90f5fff639c7782bac0952117af7f2c372",
+  "artworkCount": 11,
+  "bookPageCount": 75,
+  "provenanceStatus": "exact selected-art snapshot; reader layout acceptance is separately recorded",
+  "approvedApproach": "Coherent clear hand-drawn watercolor/gouache redraws preserve the original story, characters, important props and occlusion inside the original-source-aspect centered frame; environment continues into widescreen wings.",
+  "nativeResolutionDisclosure": "2612×1080 is the Lanczos-resampled delivery size, not the image-generation native resolution. Exact native PNG dimensions and integer crops are recorded for every selection. JPEG90/chroma4:4:4 is lossy; no native2612 or lossless claim. No post-generation sharpening or pixel painting.",
+  "deliveryRecipe": {
+    "convert": "RGB",
+    "integerCropCoordinates": "[left,top,right,bottom] native pixels; right/bottom exclusive",
+    "resize": [
+      2612,
+      1080
+    ],
+    "resampling": "Pillow.Image.Resampling.LANCZOS",
+    "encoding": {
+      "format": "JPEG",
+      "quality": 90,
+      "subsampling": 0,
+      "chroma": "4:4:4",
+      "progressive": true,
+      "optimize": true
+    },
+    "note": "All selections reconstructed byte-for-byte with this explicit recipe. Progressive Pillow files originally saved without explicit optimize also matched optimize=True byte-for-byte."
+  },
+  "externalArtifactReferenceConvention": "external-artifact: references are preserved task evidence relative to the external mindfulness-fruits-multilingual artifact collection, with adjacent SHA256; they are evidence identifiers rather than public website URLs. Prompts, native PNGs, retired candidates and full review artifacts remain outside the published repository.",
+  "sourceAssetsImmutable": true,
+  "bookData": {
+    "path": "four-fruits-ten-fetters/book/book-data.js",
+    "sha256": "abdf5286fe0a174ffb687c72ed901a06fe13171546b1a42c20a8732c3e3aaf3c",
+    "matchesBaseline": true
+  },
+  "artLabelMechanism": {
+    "rasterText": "Meaningful original raster inscriptions are removed only in new wide artwork; original source files stay unchanged. Four-language HTML labels restore inventoried wording after the wide image successfully loads. Existing HTML teaching labels remain a separate inventory.",
+    "runtimeFiles": [
+      "four-fruits-ten-fetters/book/art-layout.json",
+      "four-fruits-ten-fetters/book/i18n.js"
+    ],
+    "languageCodes": [
+      "zh-Hant",
+      "zh-Hans",
+      "en",
+      "ja"
+    ],
+    "japaneseRuby": "Supplied by HTML localization, not baked into the image."
+  },
+  "manifestEvidence": [
+    {
+      "artifact": "external-artifact:fruits-art/selected-manifest.json",
+      "sha256": "fdf527fff74029b1d847cb6cbe945c2de33c6d2b29221e1ea44c04c92fc828a5"
+    },
+    {
+      "artifact": "external-artifact:fruits-art-late/selected-manifest.json",
+      "sha256": "bc60e755d42ed794d25ce1af9c6e3c47e1af9921ad6214a8dce95758553fd137"
+    },
+    {
+      "artifact": "external-artifact:batch-root-01.json",
+      "sha256": "ba55c0cdae091bd9cff4af1f3166f24c24886c2f8f54f8bc8f21a3bf509bc04d"
+    },
+    {
+      "artifact": "external-artifact:batch-root-02.json",
+      "sha256": "ba8f1632341566e3f4c9fdee6222a87cd4ee8ea501b402b1a073252a8e7634b8"
+    }
+  ],
+  "artworks": [
+    {
+      "scene": "S01",
+      "title": "彼岸是什麼",
+      "pageNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "source": {
+        "path": "docs/four-fruits-ten-fetters/assets/s01.webp",
+        "sha256": "c27f11a2508e1327af8c612713b4413eefc1a8e4952756212128c491a652b7d8",
+        "dimensions": [
+          1376,
+          768
+        ],
+        "bytes": 191186,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "ed354a90f5fff639c7782bac0952117af7f2c372"
+      },
+      "selectedGeneration": {
+        "revision": 1,
+        "nativePNG": {
+          "artifact": "external-artifact:fruits-art/S01-selected-native.png",
+          "sha256": "cbd40312adfb65f2e88333b1550b1c07f7d57535d7bb23fe7fa6cfca861dac50"
+        },
+        "nativeDimensions": [
+          1951,
+          806
+        ],
+        "rawToolOutputBasename": "exec-9ba78eea-8d0c-4e4e-8206-471b8d9976dc.png",
+        "rawToolOutputByteExactCopy": true,
+        "request": {
+          "artifact": "external-artifact:batch-root-01.json",
+          "sha256": "ba55c0cdae091bd9cff4af1f3166f24c24886c2f8f54f8bc8f21a3bf509bc04d"
+        },
+        "selector": {
+          "key": "F-S01"
+        },
+        "referenceImages": [
+          {
+            "path": "docs/four-fruits-ten-fetters/assets/s01.webp",
+            "sha256": "c27f11a2508e1327af8c612713b4413eefc1a8e4952756212128c491a652b7d8",
+            "dimensions": [
+              1376,
+              768
+            ]
+          }
+        ],
+        "tool": "image_gen.imagegen",
+        "transparentBackground": false
+      },
+      "integerCropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "delivery": {
+        "path": "four-fruits-ten-fetters/book/images/wide/S01-wide.jpg",
+        "sha256": "084a12bf1f008f95a328e2d692712234f8a2f3ea67dd09374bb4e4b0a1f885ac",
+        "bytes": 850280,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [],
+        "htmlReplacementKeys": [],
+        "originalHTMLTeachingStrings": [],
+        "notes": [
+          "Original question mark and money/music/check/chart icons are universal pictorial symbols, not multilingual raster inscriptions."
+        ]
+      },
+      "review": {
+        "artOwner": {
+          "status": "selected; source and full native personally reviewed",
+          "selectionManifest": {
+            "artifact": "external-artifact:fruits-art/selected-manifest.json",
+            "sha256": "fdf527fff74029b1d847cb6cbe945c2de33c6d2b29221e1ea44c04c92fc828a5"
+          },
+          "nativeFull": {
+            "artifact": "external-artifact:fruits-art/S01-selected-native.png",
+            "sha256": "cbd40312adfb65f2e88333b1550b1c07f7d57535d7bb23fe7fa6cfca861dac50"
+          }
+        },
+        "root": {
+          "status": "recorded root art-direction/composition review for exact delivered SHA256; see receipt for actual viewing method",
+          "receipt": {
+            "artifact": "external-artifact:fruits-art/root-selected-art-review.json",
+            "sha256": "5d0f5a1d413a5ac33d29d0ad2a40e004103d7429733bf0af418c23ca49db3146"
+          },
+          "receiptScene": "S01"
+        },
+        "independentArt": {
+          "status": "independent art accepted for exact delivered SHA256",
+          "reviewReceipt": {
+            "artifact": "external-artifact:qa/fruits-selected-art-acceptance.json",
+            "sha256": "341f57bda2fc920c26dac1eb00aa55f1c91d431cfdce5bb6cb4e5441e50aa423"
+          },
+          "receiptScene": "S01",
+          "deliverySHA256": "084a12bf1f008f95a328e2d692712234f8a2f3ea67dd09374bb4e4b0a1f885ac",
+          "personallyViewed": [
+            "full delivered frame",
+            "original-aspect central crop"
+          ],
+          "runtimeTypographyAndViewportAcceptance": "separate; art-only receipt does not approve reader overlays",
+          "reviewImages": [
+            {
+              "artifact": "external-artifact:qa/review-fruits-S01-full.jpg",
+              "sha256": "e35a7c2378a301274940b7190d5a7acf0150a4ea34776dadc58f9be1a4a1ccbd"
+            },
+            {
+              "artifact": "external-artifact:qa/review-fruits-S01-center.jpg",
+              "sha256": "6db526070ee58d103e0ff237eef9f16261d9ed325554cb4276dfb20fa031c6ca"
+            }
+          ]
+        }
+      },
+      "byteExactJPEGReconstruction": "pass"
+    },
+    {
+      "scene": "S02",
+      "title": "斷開十結",
+      "pageNumbers": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "source": {
+        "path": "docs/four-fruits-ten-fetters/assets/s02.webp",
+        "sha256": "7ba25f3bf79b89050a7bc04e8edff3b87978ea8cc2c153db5f868d0cb4cdddec",
+        "dimensions": [
+          1375,
+          768
+        ],
+        "bytes": 249478,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "ed354a90f5fff639c7782bac0952117af7f2c372"
+      },
+      "selectedGeneration": {
+        "revision": 1,
+        "nativePNG": {
+          "artifact": "external-artifact:fruits-art/S02-selected-native.png",
+          "sha256": "c53817452bc8ea0f7932cab8a3ab2bc575e6c038b0723b20cd407f2ee78f98d0"
+        },
+        "nativeDimensions": [
+          1950,
+          807
+        ],
+        "rawToolOutputBasename": "exec-4ba4db4d-1456-4279-a646-160a10b82673.png",
+        "rawToolOutputByteExactCopy": true,
+        "request": {
+          "artifact": "external-artifact:batch-root-01.json",
+          "sha256": "ba55c0cdae091bd9cff4af1f3166f24c24886c2f8f54f8bc8f21a3bf509bc04d"
+        },
+        "selector": {
+          "key": "F-S02"
+        },
+        "referenceImages": [
+          {
+            "path": "docs/four-fruits-ten-fetters/assets/s02.webp",
+            "sha256": "7ba25f3bf79b89050a7bc04e8edff3b87978ea8cc2c153db5f868d0cb4cdddec",
+            "dimensions": [
+              1375,
+              768
+            ]
+          }
+        ],
+        "tool": "image_gen.imagegen",
+        "transparentBackground": false
+      },
+      "integerCropXYXY": [
+        0,
+        0,
+        1950,
+        806
+      ],
+      "delivery": {
+        "path": "four-fruits-ten-fetters/book/images/wide/S02-wide.jpg",
+        "sha256": "042b1125ea57a7aa90823d7f1a382e2e5e6d2baab0c41fb31206944b4a91d558",
+        "bytes": 1157366,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [
+          "身見",
+          "戒取",
+          "疑",
+          "貪欲",
+          "瞋恚",
+          "色愛",
+          "無色愛",
+          "慢",
+          "掉舉",
+          "無明"
+        ],
+        "htmlReplacementKeys": [
+          "身見",
+          "戒取",
+          "疑",
+          "貪欲",
+          "瞋恚",
+          "色愛",
+          "無色愛",
+          "慢",
+          "掉舉",
+          "無明"
+        ],
+        "originalHTMLTeachingStrings": [],
+        "notes": []
+      },
+      "review": {
+        "artOwner": {
+          "status": "selected; source and full native personally reviewed",
+          "selectionManifest": {
+            "artifact": "external-artifact:fruits-art/selected-manifest.json",
+            "sha256": "fdf527fff74029b1d847cb6cbe945c2de33c6d2b29221e1ea44c04c92fc828a5"
+          },
+          "nativeFull": {
+            "artifact": "external-artifact:fruits-art/S02-selected-native.png",
+            "sha256": "c53817452bc8ea0f7932cab8a3ab2bc575e6c038b0723b20cd407f2ee78f98d0"
+          }
+        },
+        "root": {
+          "status": "recorded root art-direction/composition review for exact delivered SHA256; see receipt for actual viewing method",
+          "receipt": {
+            "artifact": "external-artifact:fruits-art/root-selected-art-review.json",
+            "sha256": "5d0f5a1d413a5ac33d29d0ad2a40e004103d7429733bf0af418c23ca49db3146"
+          },
+          "receiptScene": "S02"
+        },
+        "independentArt": {
+          "status": "independent art accepted for exact delivered SHA256",
+          "reviewReceipt": {
+            "artifact": "external-artifact:qa/fruits-selected-art-acceptance.json",
+            "sha256": "341f57bda2fc920c26dac1eb00aa55f1c91d431cfdce5bb6cb4e5441e50aa423"
+          },
+          "receiptScene": "S02",
+          "deliverySHA256": "042b1125ea57a7aa90823d7f1a382e2e5e6d2baab0c41fb31206944b4a91d558",
+          "personallyViewed": [
+            "full delivered frame",
+            "original-aspect central crop"
+          ],
+          "runtimeTypographyAndViewportAcceptance": "separate; art-only receipt does not approve reader overlays",
+          "reviewImages": [
+            {
+              "artifact": "external-artifact:qa/review-fruits-S02-full.jpg",
+              "sha256": "15a2f580184b88a7b8f090f58b3aa97182829841e6dbaa0147486c159eb8d14a"
+            },
+            {
+              "artifact": "external-artifact:qa/review-fruits-S02-center.jpg",
+              "sha256": "32d09cf7b3bfcbeadd4e98317276b38a8113dedf8df62de79a34e4b3e1b7a069"
+            }
+          ]
+        }
+      },
+      "byteExactJPEGReconstruction": "pass"
+    },
+    {
+      "scene": "S03",
+      "title": "四種姓",
+      "pageNumbers": [
+        15,
+        16,
+        17
+      ],
+      "source": {
+        "path": "docs/four-fruits-ten-fetters/assets/s03.webp",
+        "sha256": "2afc8c840b95badd0ffed49acac1ea08f965277aa19cde97ce9c419e612b82e7",
+        "dimensions": [
+          2752,
+          1536
+        ],
+        "bytes": 812620,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "ed354a90f5fff639c7782bac0952117af7f2c372"
+      },
+      "selectedGeneration": {
+        "revision": 1,
+        "nativePNG": {
+          "artifact": "external-artifact:fruits-art/S03-selected-native.png",
+          "sha256": "62086399d581cadee16783f19e69cc3b701446b1c6c0120d7d785e6124d95000"
+        },
+        "nativeDimensions": [
+          1951,
+          806
+        ],
+        "rawToolOutputBasename": "exec-004aa817-8654-4da9-8290-d1051de6556d.png",
+        "rawToolOutputByteExactCopy": true,
+        "request": {
+          "artifact": "external-artifact:batch-root-01.json",
+          "sha256": "ba55c0cdae091bd9cff4af1f3166f24c24886c2f8f54f8bc8f21a3bf509bc04d"
+        },
+        "selector": {
+          "key": "F-S03"
+        },
+        "referenceImages": [
+          {
+            "path": "docs/four-fruits-ten-fetters/assets/s03.webp",
+            "sha256": "2afc8c840b95badd0ffed49acac1ea08f965277aa19cde97ce9c419e612b82e7",
+            "dimensions": [
+              2752,
+              1536
+            ]
+          }
+        ],
+        "tool": "image_gen.imagegen",
+        "transparentBackground": false
+      },
+      "integerCropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "delivery": {
+        "path": "four-fruits-ten-fetters/book/images/wide/S03-wide.jpg",
+        "sha256": "f7bce483fe070bda15ef03e75ad3e706b57bef7bddf7306172ec4b15add2a8a8",
+        "bytes": 1217578,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [],
+        "htmlReplacementKeys": [],
+        "originalHTMLTeachingStrings": [],
+        "notes": [
+          "S03 caste names belong to narrative/localization vocabulary; original raster has costumes and tools, without caste inscriptions."
+        ]
+      },
+      "review": {
+        "artOwner": {
+          "status": "selected; source and full native personally reviewed",
+          "selectionManifest": {
+            "artifact": "external-artifact:fruits-art/selected-manifest.json",
+            "sha256": "fdf527fff74029b1d847cb6cbe945c2de33c6d2b29221e1ea44c04c92fc828a5"
+          },
+          "nativeFull": {
+            "artifact": "external-artifact:fruits-art/S03-selected-native.png",
+            "sha256": "62086399d581cadee16783f19e69cc3b701446b1c6c0120d7d785e6124d95000"
+          }
+        },
+        "root": {
+          "status": "recorded root art-direction/composition review for exact delivered SHA256; see receipt for actual viewing method",
+          "receipt": {
+            "artifact": "external-artifact:fruits-art/root-selected-art-review.json",
+            "sha256": "5d0f5a1d413a5ac33d29d0ad2a40e004103d7429733bf0af418c23ca49db3146"
+          },
+          "receiptScene": "S03"
+        },
+        "independentArt": {
+          "status": "independent art accepted for exact delivered SHA256",
+          "reviewReceipt": {
+            "artifact": "external-artifact:qa/fruits-selected-art-acceptance.json",
+            "sha256": "341f57bda2fc920c26dac1eb00aa55f1c91d431cfdce5bb6cb4e5441e50aa423"
+          },
+          "receiptScene": "S03",
+          "deliverySHA256": "f7bce483fe070bda15ef03e75ad3e706b57bef7bddf7306172ec4b15add2a8a8",
+          "personallyViewed": [
+            "full delivered frame",
+            "original-aspect central crop"
+          ],
+          "runtimeTypographyAndViewportAcceptance": "separate; art-only receipt does not approve reader overlays",
+          "reviewImages": [
+            {
+              "artifact": "external-artifact:qa/review-fruits-S03-full.jpg",
+              "sha256": "ba6cd78fba9c519f59d3278b731c12ae54df288da8fc57271f9817f2bd4cd47f"
+            },
+            {
+              "artifact": "external-artifact:qa/review-fruits-S03-center.jpg",
+              "sha256": "b8929427e345234f57e09c9de59d2a39e77d4441438e5a2eac4cec398285777e"
+            }
+          ]
+        }
+      },
+      "byteExactJPEGReconstruction": "pass"
+    },
+    {
+      "scene": "S04",
+      "title": "同一條修行路",
+      "pageNumbers": [
+        18,
+        19,
+        20,
+        21
+      ],
+      "source": {
+        "path": "docs/four-fruits-ten-fetters/assets/s04.webp",
+        "sha256": "1b473b63ed8b69e19005813ceda967739a95e3fb7ea6c2fcf4f3bc94b38ace5c",
+        "dimensions": [
+          1376,
+          768
+        ],
+        "bytes": 268792,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "ed354a90f5fff639c7782bac0952117af7f2c372"
+      },
+      "selectedGeneration": {
+        "revision": 1,
+        "nativePNG": {
+          "artifact": "external-artifact:fruits-art/S04-selected-native.png",
+          "sha256": "3824440948b64a619154f3b6332a0d29607173ed293409d10cc5485224b75c40"
+        },
+        "nativeDimensions": [
+          1928,
+          816
+        ],
+        "rawToolOutputBasename": "exec-ce6eac6a-b36b-4dad-b224-8f30b62c2761.png",
+        "rawToolOutputByteExactCopy": true,
+        "request": {
+          "artifact": "external-artifact:batch-root-02.json",
+          "sha256": "ba8f1632341566e3f4c9fdee6222a87cd4ee8ea501b402b1a073252a8e7634b8"
+        },
+        "selector": {
+          "key": "F-S04"
+        },
+        "referenceImages": [
+          {
+            "path": "docs/four-fruits-ten-fetters/assets/s04.webp",
+            "sha256": "1b473b63ed8b69e19005813ceda967739a95e3fb7ea6c2fcf4f3bc94b38ace5c",
+            "dimensions": [
+              1376,
+              768
+            ]
+          },
+          {
+            "artifact": "external-artifact:fruits-art/S03-selected-native.png",
+            "sha256": "62086399d581cadee16783f19e69cc3b701446b1c6c0120d7d785e6124d95000",
+            "dimensions": [
+              1951,
+              806
+            ]
+          }
+        ],
+        "tool": "image_gen.imagegen",
+        "transparentBackground": false
+      },
+      "integerCropXYXY": [
+        0,
+        9,
+        1928,
+        806
+      ],
+      "delivery": {
+        "path": "four-fruits-ten-fetters/book/images/wide/S04-wide.jpg",
+        "sha256": "6906a17cc1cd37d747dce36c3c5f4eea11bdb1d68515fe71d8d24b40f671d001",
+        "bytes": 1179395,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [],
+        "htmlReplacementKeys": [],
+        "originalHTMLTeachingStrings": [],
+        "notes": []
+      },
+      "review": {
+        "artOwner": {
+          "status": "selected; source and full native personally reviewed",
+          "selectionManifest": {
+            "artifact": "external-artifact:fruits-art/selected-manifest.json",
+            "sha256": "fdf527fff74029b1d847cb6cbe945c2de33c6d2b29221e1ea44c04c92fc828a5"
+          },
+          "nativeFull": {
+            "artifact": "external-artifact:fruits-art/S04-selected-native.png",
+            "sha256": "3824440948b64a619154f3b6332a0d29607173ed293409d10cc5485224b75c40"
+          }
+        },
+        "root": {
+          "status": "recorded root art-direction/composition review for exact delivered SHA256; see receipt for actual viewing method",
+          "receipt": {
+            "artifact": "external-artifact:fruits-art/root-selected-art-review.json",
+            "sha256": "5d0f5a1d413a5ac33d29d0ad2a40e004103d7429733bf0af418c23ca49db3146"
+          },
+          "receiptScene": "S04"
+        },
+        "independentArt": {
+          "status": "independent art accepted for exact delivered SHA256",
+          "reviewReceipt": {
+            "artifact": "external-artifact:qa/fruits-selected-art-acceptance.json",
+            "sha256": "341f57bda2fc920c26dac1eb00aa55f1c91d431cfdce5bb6cb4e5441e50aa423"
+          },
+          "receiptScene": "S04",
+          "deliverySHA256": "6906a17cc1cd37d747dce36c3c5f4eea11bdb1d68515fe71d8d24b40f671d001",
+          "personallyViewed": [
+            "full delivered frame",
+            "exact original-aspect central crop"
+          ],
+          "runtimeTypographyAndViewportAcceptance": "separate; art-only receipt does not approve reader overlays",
+          "reviewImages": [
+            {
+              "artifact": "external-artifact:qa/review-fruits-S04-full.jpg",
+              "sha256": "107d850b9cbcf477566a3b8af77e3a1f9a04560bafc4d818b8b046a592c2f85c"
+            },
+            {
+              "artifact": "external-artifact:qa/review-fruits-S04-center.jpg",
+              "sha256": "bbf0a105db58c5595b77652cd7a1183d2f66b5c5c7a334a24cd637b162cc44d9"
+            }
+          ]
+        }
+      },
+      "byteExactJPEGReconstruction": "pass"
+    },
+    {
+      "scene": "S05",
+      "title": "凡夫繞柱",
+      "pageNumbers": [
+        22,
+        23,
+        24
+      ],
+      "source": {
+        "path": "docs/four-fruits-ten-fetters/assets/s05.webp",
+        "sha256": "0dad01720ae043f50d50f7e4144f84ce6fd8f2ae0f531b14a1a800eaf57bdf52",
+        "dimensions": [
+          1375,
+          768
+        ],
+        "bytes": 126072,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "ed354a90f5fff639c7782bac0952117af7f2c372"
+      },
+      "selectedGeneration": {
+        "revision": 1,
+        "nativePNG": {
+          "artifact": "external-artifact:fruits-art/S05-selected-native.png",
+          "sha256": "880155793acbf0a265d89d340b4b6b248445b7463f68f445cd00a06e974934f4"
+        },
+        "nativeDimensions": [
+          1935,
+          812
+        ],
+        "rawToolOutputBasename": "exec-c07bdf70-e272-46f9-a7b1-12319d63737d.png",
+        "rawToolOutputByteExactCopy": true,
+        "request": {
+          "artifact": "external-artifact:batch-root-02.json",
+          "sha256": "ba8f1632341566e3f4c9fdee6222a87cd4ee8ea501b402b1a073252a8e7634b8"
+        },
+        "selector": {
+          "key": "F-S05"
+        },
+        "referenceImages": [
+          {
+            "path": "docs/four-fruits-ten-fetters/assets/s05.webp",
+            "sha256": "0dad01720ae043f50d50f7e4144f84ce6fd8f2ae0f531b14a1a800eaf57bdf52",
+            "dimensions": [
+              1375,
+              768
+            ]
+          },
+          {
+            "path": "docs/four-fruits-ten-fetters/assets/s06.webp",
+            "sha256": "883c141b7ba6c6a475f5dddcfc7d844330799f2dbd48338ca09a0e315d7b2df5",
+            "dimensions": [
+              1376,
+              768
+            ]
+          },
+          {
+            "artifact": "external-artifact:fruits-art/S01-selected-native.png",
+            "sha256": "cbd40312adfb65f2e88333b1550b1c07f7d57535d7bb23fe7fa6cfca861dac50",
+            "dimensions": [
+              1951,
+              806
+            ]
+          }
+        ],
+        "tool": "image_gen.imagegen",
+        "transparentBackground": false
+      },
+      "integerCropXYXY": [
+        0,
+        6,
+        1935,
+        806
+      ],
+      "delivery": {
+        "path": "four-fruits-ten-fetters/book/images/wide/S05-wide.jpg",
+        "sha256": "ff59d6f38dc2fe21a96585ece5bb70c3a248ca2c18a55bc3070e938b3d49312e",
+        "bytes": 1082232,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [
+          "五受陰",
+          "貪愛"
+        ],
+        "htmlReplacementKeys": [
+          "五受陰",
+          "貪愛"
+        ],
+        "originalHTMLTeachingStrings": [],
+        "notes": []
+      },
+      "review": {
+        "artOwner": {
+          "status": "selected; source and full native personally reviewed",
+          "selectionManifest": {
+            "artifact": "external-artifact:fruits-art/selected-manifest.json",
+            "sha256": "fdf527fff74029b1d847cb6cbe945c2de33c6d2b29221e1ea44c04c92fc828a5"
+          },
+          "nativeFull": {
+            "artifact": "external-artifact:fruits-art/S05-selected-native.png",
+            "sha256": "880155793acbf0a265d89d340b4b6b248445b7463f68f445cd00a06e974934f4"
+          }
+        },
+        "root": {
+          "status": "recorded root art-direction/composition review for exact delivered SHA256; see receipt for actual viewing method",
+          "receipt": {
+            "artifact": "external-artifact:fruits-art/root-selected-art-review.json",
+            "sha256": "5d0f5a1d413a5ac33d29d0ad2a40e004103d7429733bf0af418c23ca49db3146"
+          },
+          "receiptScene": "S05"
+        },
+        "independentArt": {
+          "status": "independent art accepted for exact delivered SHA256",
+          "reviewReceipt": {
+            "artifact": "external-artifact:qa/fruits-selected-art-acceptance.json",
+            "sha256": "341f57bda2fc920c26dac1eb00aa55f1c91d431cfdce5bb6cb4e5441e50aa423"
+          },
+          "receiptScene": "S05",
+          "deliverySHA256": "ff59d6f38dc2fe21a96585ece5bb70c3a248ca2c18a55bc3070e938b3d49312e",
+          "personallyViewed": [
+            "full delivered frame",
+            "exact original-aspect central crop"
+          ],
+          "runtimeTypographyAndViewportAcceptance": "separate; art-only receipt does not approve reader overlays",
+          "reviewImages": [
+            {
+              "artifact": "external-artifact:qa/review-fruits-S05-full.jpg",
+              "sha256": "169f9bfd704742be1fd3568e4f9f9ce79349fb49000189dfe7965b465ea0c2ff"
+            },
+            {
+              "artifact": "external-artifact:qa/review-fruits-S05-center.jpg",
+              "sha256": "cffc7ada0da9e3615a180102ba090931ecdb5157788d51bd1dd90977f58726a6"
+            }
+          ]
+        }
+      },
+      "byteExactJPEGReconstruction": "pass"
+    },
+    {
+      "scene": "S06",
+      "title": "初果須陀洹",
+      "pageNumbers": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "source": {
+        "path": "docs/four-fruits-ten-fetters/assets/s06.webp",
+        "sha256": "883c141b7ba6c6a475f5dddcfc7d844330799f2dbd48338ca09a0e315d7b2df5",
+        "dimensions": [
+          1376,
+          768
+        ],
+        "bytes": 210466,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "ed354a90f5fff639c7782bac0952117af7f2c372"
+      },
+      "selectedGeneration": {
+        "revision": 1,
+        "nativePNG": {
+          "artifact": "external-artifact:fruits-art/S06-selected-native.png",
+          "sha256": "3615c8a43e7d7176c86b54e3bf287a6d0fa41f3f22c8ce67e6d35447607cec89"
+        },
+        "nativeDimensions": [
+          1927,
+          816
+        ],
+        "rawToolOutputBasename": "exec-e4699ba9-4279-4cca-a146-8e186188dedd.png",
+        "rawToolOutputByteExactCopy": true,
+        "request": {
+          "artifact": "external-artifact:batch-root-02.json",
+          "sha256": "ba8f1632341566e3f4c9fdee6222a87cd4ee8ea501b402b1a073252a8e7634b8"
+        },
+        "selector": {
+          "key": "F-S06"
+        },
+        "referenceImages": [
+          {
+            "path": "docs/four-fruits-ten-fetters/assets/s06.webp",
+            "sha256": "883c141b7ba6c6a475f5dddcfc7d844330799f2dbd48338ca09a0e315d7b2df5",
+            "dimensions": [
+              1376,
+              768
+            ]
+          },
+          {
+            "path": "docs/four-fruits-ten-fetters/assets/s05.webp",
+            "sha256": "0dad01720ae043f50d50f7e4144f84ce6fd8f2ae0f531b14a1a800eaf57bdf52",
+            "dimensions": [
+              1375,
+              768
+            ]
+          },
+          {
+            "artifact": "external-artifact:fruits-art/S01-selected-native.png",
+            "sha256": "cbd40312adfb65f2e88333b1550b1c07f7d57535d7bb23fe7fa6cfca861dac50",
+            "dimensions": [
+              1951,
+              806
+            ]
+          }
+        ],
+        "tool": "image_gen.imagegen",
+        "transparentBackground": false
+      },
+      "integerCropXYXY": [
+        0,
+        9,
+        1927,
+        806
+      ],
+      "delivery": {
+        "path": "four-fruits-ten-fetters/book/images/wide/S06-wide.jpg",
+        "sha256": "a114ad86986518f00bc9a923ce3fb8dc29d86cfe1e1f39655cae9f65ad4189cc",
+        "bytes": 975255,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [],
+        "htmlReplacementKeys": [],
+        "originalHTMLTeachingStrings": [],
+        "notes": []
+      },
+      "review": {
+        "artOwner": {
+          "status": "selected; source and full native personally reviewed",
+          "selectionManifest": {
+            "artifact": "external-artifact:fruits-art/selected-manifest.json",
+            "sha256": "fdf527fff74029b1d847cb6cbe945c2de33c6d2b29221e1ea44c04c92fc828a5"
+          },
+          "nativeFull": {
+            "artifact": "external-artifact:fruits-art/S06-selected-native.png",
+            "sha256": "3615c8a43e7d7176c86b54e3bf287a6d0fa41f3f22c8ce67e6d35447607cec89"
+          }
+        },
+        "root": {
+          "status": "recorded root art-direction/composition review for exact delivered SHA256; see receipt for actual viewing method",
+          "receipt": {
+            "artifact": "external-artifact:fruits-art/root-selected-art-review.json",
+            "sha256": "5d0f5a1d413a5ac33d29d0ad2a40e004103d7429733bf0af418c23ca49db3146"
+          },
+          "receiptScene": "S06"
+        },
+        "independentArt": {
+          "status": "independent art accepted for exact delivered SHA256",
+          "reviewReceipt": {
+            "artifact": "external-artifact:qa/fruits-selected-art-acceptance.json",
+            "sha256": "341f57bda2fc920c26dac1eb00aa55f1c91d431cfdce5bb6cb4e5441e50aa423"
+          },
+          "receiptScene": "S06",
+          "deliverySHA256": "a114ad86986518f00bc9a923ce3fb8dc29d86cfe1e1f39655cae9f65ad4189cc",
+          "personallyViewed": [
+            "full delivered frame",
+            "exact original-aspect central crop"
+          ],
+          "runtimeTypographyAndViewportAcceptance": "separate; art-only receipt does not approve reader overlays",
+          "reviewImages": [
+            {
+              "artifact": "external-artifact:qa/review-fruits-S06-full.jpg",
+              "sha256": "1717f4fca8bfe0c07a21449a16e24ffb0b6283eeb8359c0ac7321b5b4646fd44"
+            },
+            {
+              "artifact": "external-artifact:qa/review-fruits-S06-center.jpg",
+              "sha256": "3c5218ec8b0cb728408f2502578a4aac9c610c9b923c55303d93486b63ea260b"
+            }
+          ]
+        }
+      },
+      "byteExactJPEGReconstruction": "pass"
+    },
+    {
+      "scene": "S07",
+      "title": "欲貪與瞋恚",
+      "pageNumbers": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "source": {
+        "path": "docs/four-fruits-ten-fetters/assets/s07.webp",
+        "sha256": "ffb626a0e0764a1661e03c106ff8f2790d466ff89a3044cd727c340aa46f8682",
+        "dimensions": [
+          1376,
+          768
+        ],
+        "bytes": 321576,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "ed354a90f5fff639c7782bac0952117af7f2c372"
+      },
+      "selectedGeneration": {
+        "revision": 1,
+        "nativePNG": {
+          "artifact": "external-artifact:fruits-art/S07-selected-native.png",
+          "sha256": "1824fe5a12518178e7d2a3e477ef8f1a918562964eabeaeb0e369526cceaf1c2"
+        },
+        "nativeDimensions": [
+          1928,
+          816
+        ],
+        "rawToolOutputBasename": "exec-5fee5cf7-e6bb-4d6f-8a8d-48fe18d93773.png",
+        "rawToolOutputByteExactCopy": true,
+        "request": {
+          "artifact": "external-artifact:batch-root-02.json",
+          "sha256": "ba8f1632341566e3f4c9fdee6222a87cd4ee8ea501b402b1a073252a8e7634b8"
+        },
+        "selector": {
+          "key": "F-S07"
+        },
+        "referenceImages": [
+          {
+            "path": "docs/four-fruits-ten-fetters/assets/s07.webp",
+            "sha256": "ffb626a0e0764a1661e03c106ff8f2790d466ff89a3044cd727c340aa46f8682",
+            "dimensions": [
+              1376,
+              768
+            ]
+          },
+          {
+            "artifact": "external-artifact:fruits-art/S01-selected-native.png",
+            "sha256": "cbd40312adfb65f2e88333b1550b1c07f7d57535d7bb23fe7fa6cfca861dac50",
+            "dimensions": [
+              1951,
+              806
+            ]
+          }
+        ],
+        "tool": "image_gen.imagegen",
+        "transparentBackground": false
+      },
+      "integerCropXYXY": [
+        0,
+        9,
+        1928,
+        806
+      ],
+      "delivery": {
+        "path": "four-fruits-ten-fetters/book/images/wide/S07-wide.jpg",
+        "sha256": "ef3bd7178d32911d32ba289fe54b2eb14aed5dcf04ce8d588fb175f812e6e827",
+        "bytes": 1242239,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [],
+        "htmlReplacementKeys": [],
+        "originalHTMLTeachingStrings": [],
+        "notes": [
+          "Original question mark and money/music/check/chart icons are universal pictorial symbols, not multilingual raster inscriptions."
+        ]
+      },
+      "review": {
+        "artOwner": {
+          "status": "selected; source and full native personally reviewed",
+          "selectionManifest": {
+            "artifact": "external-artifact:fruits-art/selected-manifest.json",
+            "sha256": "fdf527fff74029b1d847cb6cbe945c2de33c6d2b29221e1ea44c04c92fc828a5"
+          },
+          "nativeFull": {
+            "artifact": "external-artifact:fruits-art/S07-selected-native.png",
+            "sha256": "1824fe5a12518178e7d2a3e477ef8f1a918562964eabeaeb0e369526cceaf1c2"
+          }
+        },
+        "root": {
+          "status": "recorded root art-direction/composition review for exact delivered SHA256; see receipt for actual viewing method",
+          "receipt": {
+            "artifact": "external-artifact:fruits-art/root-selected-art-review.json",
+            "sha256": "5d0f5a1d413a5ac33d29d0ad2a40e004103d7429733bf0af418c23ca49db3146"
+          },
+          "receiptScene": "S07"
+        },
+        "independentArt": {
+          "status": "independent art accepted for exact delivered SHA256",
+          "reviewReceipt": {
+            "artifact": "external-artifact:qa/fruits-selected-art-acceptance.json",
+            "sha256": "341f57bda2fc920c26dac1eb00aa55f1c91d431cfdce5bb6cb4e5441e50aa423"
+          },
+          "receiptScene": "S07",
+          "deliverySHA256": "ef3bd7178d32911d32ba289fe54b2eb14aed5dcf04ce8d588fb175f812e6e827",
+          "personallyViewed": [
+            "full delivered frame",
+            "exact original-aspect central crop"
+          ],
+          "runtimeTypographyAndViewportAcceptance": "separate; art-only receipt does not approve reader overlays",
+          "reviewImages": [
+            {
+              "artifact": "external-artifact:qa/review-fruits-S07-full.jpg",
+              "sha256": "a245c89ab5500c95d68a221c8d2e0185946d2416cd02436124cd6140b92ba72c"
+            },
+            {
+              "artifact": "external-artifact:qa/review-fruits-S07-center.jpg",
+              "sha256": "d02872efaf5d4d1146bd42b0e6b86f2512bf7ea09e31d7d106948ab4f408d364"
+            }
+          ]
+        }
+      },
+      "byteExactJPEGReconstruction": "pass"
+    },
+    {
+      "scene": "S08",
+      "title": "二果斯陀含",
+      "pageNumbers": [
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "source": {
+        "path": "docs/four-fruits-ten-fetters/assets/s08.webp",
+        "sha256": "9a199a7d1d67d98754f04335972cba48748b8d39f4de9204992dd1ba2eea31b3",
+        "dimensions": [
+          1376,
+          768
+        ],
+        "bytes": 271548,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "ed354a90f5fff639c7782bac0952117af7f2c372"
+      },
+      "selectedGeneration": {
+        "revision": 1,
+        "nativePNG": {
+          "artifact": "external-artifact:fruits-art-late/native/S08-v1.png",
+          "sha256": "12c1d6c20d34c8ad2de5900bfd0cb9829cc9f99dea958270022a32739b04c5c9"
+        },
+        "nativeDimensions": [
+          1951,
+          806
+        ],
+        "rawToolOutputBasename": "exec-5e41e61e-894c-4a99-b779-448ce4730da2.png",
+        "rawToolOutputByteExactCopy": true,
+        "request": {
+          "artifact": "external-artifact:fruits-art-late/prompt-S08-v1.json",
+          "sha256": "babe4318b0bebe1dd8861c537fc7d205e9ce0a2f521a4a2e79370e4f191d8e2a"
+        },
+        "selector": {
+          "scene": "S08",
+          "version": 1
+        },
+        "referenceImages": [
+          {
+            "path": "docs/four-fruits-ten-fetters/assets/s08.webp",
+            "sha256": "9a199a7d1d67d98754f04335972cba48748b8d39f4de9204992dd1ba2eea31b3",
+            "dimensions": [
+              1376,
+              768
+            ]
+          },
+          {
+            "artifact": "external-artifact:fruits-art/S07-selected-native.png",
+            "sha256": "1824fe5a12518178e7d2a3e477ef8f1a918562964eabeaeb0e369526cceaf1c2",
+            "dimensions": [
+              1928,
+              816
+            ]
+          }
+        ],
+        "tool": "image_gen.imagegen",
+        "transparentBackground": false
+      },
+      "integerCropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "delivery": {
+        "path": "four-fruits-ten-fetters/book/images/wide/S08-wide.jpg",
+        "sha256": "43370f13982d77c7ddd6226656adf1a46e9ec46f1993b4f74acc457da8a102a7",
+        "bytes": 901253,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [],
+        "htmlReplacementKeys": [],
+        "originalHTMLTeachingStrings": [],
+        "notes": []
+      },
+      "review": {
+        "artOwner": {
+          "status": "selected; source and full native personally reviewed",
+          "selectionManifest": {
+            "artifact": "external-artifact:fruits-art-late/selected-manifest.json",
+            "sha256": "bc60e755d42ed794d25ce1af9c6e3c47e1af9921ad6214a8dce95758553fd137"
+          },
+          "reviewImages": {
+            "nativeFull": {
+              "artifact": "external-artifact:fruits-art-late/native/S08-v1.png",
+              "sha256": "12c1d6c20d34c8ad2de5900bfd0cb9829cc9f99dea958270022a32739b04c5c9"
+            },
+            "nativeCenter": {
+              "artifact": "external-artifact:fruits-art-late/review/S08-selected-native-center.png",
+              "sha256": "6d3901994e013b6514537160b60b7eb30ff118e1dcc8ba6d4695565926deb3a5"
+            },
+            "deliveryFull": {
+              "artifact": "external-artifact:fruits-art-late/review/S08-selected-full.png",
+              "sha256": "40dcc26e776d9f66b0cb9bde8ad053be2a1d7b65751dd669ea233205b5152bef"
+            },
+            "deliveryCenter": {
+              "artifact": "external-artifact:fruits-art-late/review/S08-selected-delivery-center.png",
+              "sha256": "91cb920af67521ce2744d0d12f37fe1fd414d06b1c21bd64d7c14a5ec1a83b32"
+            }
+          }
+        },
+        "root": {
+          "status": "recorded root art-direction/composition review for exact delivered SHA256; see receipt for actual viewing method",
+          "receipt": {
+            "artifact": "external-artifact:fruits-art/root-selected-art-review.json",
+            "sha256": "5d0f5a1d413a5ac33d29d0ad2a40e004103d7429733bf0af418c23ca49db3146"
+          },
+          "receiptScene": "S08"
+        },
+        "independentArt": {
+          "status": "independent art accepted for exact delivered SHA256",
+          "reviewReceipt": {
+            "artifact": "external-artifact:qa/fruits-selected-art-acceptance.json",
+            "sha256": "341f57bda2fc920c26dac1eb00aa55f1c91d431cfdce5bb6cb4e5441e50aa423"
+          },
+          "receiptScene": "S08",
+          "deliverySHA256": "43370f13982d77c7ddd6226656adf1a46e9ec46f1993b4f74acc457da8a102a7",
+          "personallyViewed": [
+            "full delivered frame",
+            "exact original-aspect central crop"
+          ],
+          "runtimeTypographyAndViewportAcceptance": "separate; art-only receipt does not approve reader overlays"
+        }
+      },
+      "byteExactJPEGReconstruction": "pass"
+    },
+    {
+      "scene": "S09",
+      "title": "三果阿那含",
+      "pageNumbers": [
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "source": {
+        "path": "docs/four-fruits-ten-fetters/assets/s09.webp",
+        "sha256": "cbec59ad923715c21a8b714689db5fa620b687fcce9f0c8ab2a648af23254f07",
+        "dimensions": [
+          1376,
+          768
+        ],
+        "bytes": 290026,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "ed354a90f5fff639c7782bac0952117af7f2c372"
+      },
+      "selectedGeneration": {
+        "revision": 1,
+        "nativePNG": {
+          "artifact": "external-artifact:fruits-art-late/native/S09-v1.png",
+          "sha256": "28406a44dbeaac00ef24aa32c46fec49b0ec53a8e850ecca23d508b3dea475cf"
+        },
+        "nativeDimensions": [
+          1950,
+          807
+        ],
+        "rawToolOutputBasename": "exec-51b728d9-b36a-4932-ad7e-de865067057c.png",
+        "rawToolOutputByteExactCopy": true,
+        "request": {
+          "artifact": "external-artifact:fruits-art-late/prompts-batch1.json",
+          "sha256": "ebd60418157cad1e812ad9b869cd8fe422a90e476b997b7494ad3bb121c59991"
+        },
+        "selector": {
+          "scene": "S09"
+        },
+        "referenceImages": [
+          {
+            "path": "docs/four-fruits-ten-fetters/assets/s09.webp",
+            "sha256": "cbec59ad923715c21a8b714689db5fa620b687fcce9f0c8ab2a648af23254f07",
+            "dimensions": [
+              1376,
+              768
+            ]
+          },
+          {
+            "artifact": "external-artifact:fruits-art/S03-selected-native.png",
+            "sha256": "62086399d581cadee16783f19e69cc3b701446b1c6c0120d7d785e6124d95000",
+            "dimensions": [
+              1951,
+              806
+            ]
+          }
+        ],
+        "tool": "image_gen.imagegen",
+        "transparentBackground": false
+      },
+      "integerCropXYXY": [
+        0,
+        0,
+        1950,
+        806
+      ],
+      "delivery": {
+        "path": "four-fruits-ten-fetters/book/images/wide/S09-wide.jpg",
+        "sha256": "329b354e1a5d507352404f298d0b3eafe32a1279de3d4ad22004f83d9acf81a0",
+        "bytes": 1036302,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [
+          "貪",
+          "瞋"
+        ],
+        "htmlReplacementKeys": [
+          "貪",
+          "瞋"
+        ],
+        "originalHTMLTeachingStrings": [],
+        "notes": []
+      },
+      "review": {
+        "artOwner": {
+          "status": "selected; source and full native personally reviewed",
+          "selectionManifest": {
+            "artifact": "external-artifact:fruits-art-late/selected-manifest.json",
+            "sha256": "bc60e755d42ed794d25ce1af9c6e3c47e1af9921ad6214a8dce95758553fd137"
+          },
+          "reviewImages": {
+            "nativeFull": {
+              "artifact": "external-artifact:fruits-art-late/native/S09-v1.png",
+              "sha256": "28406a44dbeaac00ef24aa32c46fec49b0ec53a8e850ecca23d508b3dea475cf"
+            },
+            "nativeCenter": {
+              "artifact": "external-artifact:fruits-art-late/review/S09-v1-center.png",
+              "sha256": "5a4044f4dc57b6a84164fa2ad3745a0e0882f97f5d29923b0aff350e0941e91a"
+            },
+            "deliveryFull": {
+              "artifact": "external-artifact:fruits-art-late/review/S09-selected-full.png",
+              "sha256": "265c6686b2e17bf15ab47b1251dba1867381a100b6d55025ccc62f3b2da0bc97"
+            },
+            "deliveryCenter": {
+              "artifact": "external-artifact:fruits-art-late/review/S09-selected-delivery-center.png",
+              "sha256": "cc04cf4cd3bad397807f7d9f0ae6d2906384a21a7e05744b9bf6af70e93434a5"
+            }
+          }
+        },
+        "root": {
+          "status": "recorded root art-direction/composition review for exact delivered SHA256; see receipt for actual viewing method",
+          "receipt": {
+            "artifact": "external-artifact:fruits-art/root-selected-art-review.json",
+            "sha256": "5d0f5a1d413a5ac33d29d0ad2a40e004103d7429733bf0af418c23ca49db3146"
+          },
+          "receiptScene": "S09"
+        },
+        "independentArt": {
+          "status": "independent art accepted for exact delivered SHA256",
+          "reviewReceipt": {
+            "artifact": "external-artifact:qa/fruits-selected-art-acceptance.json",
+            "sha256": "341f57bda2fc920c26dac1eb00aa55f1c91d431cfdce5bb6cb4e5441e50aa423"
+          },
+          "receiptScene": "S09",
+          "deliverySHA256": "329b354e1a5d507352404f298d0b3eafe32a1279de3d4ad22004f83d9acf81a0",
+          "personallyViewed": [
+            "full delivered frame",
+            "exact original-aspect central crop"
+          ],
+          "runtimeTypographyAndViewportAcceptance": "separate; art-only receipt does not approve reader overlays"
+        }
+      },
+      "byteExactJPEGReconstruction": "pass",
+      "physicalWordSlots": [
+        {
+          "id": "greed",
+          "originalText": "貪",
+          "rect": [
+            30.77,
+            38.34,
+            11.49,
+            7.57
+          ],
+          "center": [
+            36.515,
+            42.125
+          ],
+          "nativeSourceRectXYXY": [
+            600,
+            309,
+            824,
+            370
+          ],
+          "surface": "blank smooth wood on left broken beam",
+          "beamAngleDegrees": 8,
+          "orientationNote": "Label can be upright for reading; the physical beam slopes downward to center."
+        },
+        {
+          "id": "hatred",
+          "originalText": "瞋",
+          "rect": [
+            57.59,
+            36.23,
+            11.23,
+            7.82
+          ],
+          "center": [
+            63.205,
+            40.14
+          ],
+          "nativeSourceRectXYXY": [
+            1123,
+            292,
+            1342,
+            355
+          ],
+          "surface": "blank smooth wood on right broken beam",
+          "beamAngleDegrees": -10,
+          "orientationNote": "Label can be upright for reading; the physical beam slopes upward away from center."
+        }
+      ],
+      "physicalWordSlotCoordinateSystem": "[x,y,width,height] percent of full wide image"
+    },
+    {
+      "scene": "S10",
+      "title": "四果阿羅漢",
+      "pageNumbers": [
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62
+      ],
+      "source": {
+        "path": "docs/four-fruits-ten-fetters/assets/s10.webp",
+        "sha256": "cb82317308b15c7a5f793b40f35982121acb73ecec051ca681577da9f3f066d5",
+        "dimensions": [
+          1376,
+          768
+        ],
+        "bytes": 158612,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "ed354a90f5fff639c7782bac0952117af7f2c372"
+      },
+      "selectedGeneration": {
+        "revision": 1,
+        "nativePNG": {
+          "artifact": "external-artifact:fruits-art-late/native/S10-v1.png",
+          "sha256": "5f1d96df8d5a2cea6f71767dd1543c2f474c2281be2cf92df2298f2ce7d56a95"
+        },
+        "nativeDimensions": [
+          1951,
+          806
+        ],
+        "rawToolOutputBasename": "exec-1cb83355-78dd-4291-9bf7-231933cf4d65.png",
+        "rawToolOutputByteExactCopy": true,
+        "request": {
+          "artifact": "external-artifact:fruits-art-late/prompts-batch1.json",
+          "sha256": "ebd60418157cad1e812ad9b869cd8fe422a90e476b997b7494ad3bb121c59991"
+        },
+        "selector": {
+          "scene": "S10"
+        },
+        "referenceImages": [
+          {
+            "path": "docs/four-fruits-ten-fetters/assets/s10.webp",
+            "sha256": "cb82317308b15c7a5f793b40f35982121acb73ecec051ca681577da9f3f066d5",
+            "dimensions": [
+              1376,
+              768
+            ]
+          },
+          {
+            "artifact": "external-artifact:fruits-art/S03-selected-native.png",
+            "sha256": "62086399d581cadee16783f19e69cc3b701446b1c6c0120d7d785e6124d95000",
+            "dimensions": [
+              1951,
+              806
+            ]
+          }
+        ],
+        "tool": "image_gen.imagegen",
+        "transparentBackground": false
+      },
+      "integerCropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "delivery": {
+        "path": "four-fruits-ten-fetters/book/images/wide/S10-wide.jpg",
+        "sha256": "7bfd96bc25d92cd128674a7d5c9db0cb2b12f01a8362c7f6aa81e98f8b306cc4",
+        "bytes": 899982,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [],
+        "htmlReplacementKeys": [],
+        "originalHTMLTeachingStrings": [],
+        "notes": [
+          "Tree-bark hatching is not writing."
+        ]
+      },
+      "review": {
+        "artOwner": {
+          "status": "selected; source and full native personally reviewed",
+          "selectionManifest": {
+            "artifact": "external-artifact:fruits-art-late/selected-manifest.json",
+            "sha256": "bc60e755d42ed794d25ce1af9c6e3c47e1af9921ad6214a8dce95758553fd137"
+          },
+          "reviewImages": {
+            "nativeFull": {
+              "artifact": "external-artifact:fruits-art-late/native/S10-v1.png",
+              "sha256": "5f1d96df8d5a2cea6f71767dd1543c2f474c2281be2cf92df2298f2ce7d56a95"
+            },
+            "nativeCenter": {
+              "artifact": "external-artifact:fruits-art-late/review/S10-v1-center.png",
+              "sha256": "e2995b5352f1d4015bdb29984fb6f523efcfa1113447f1787bcd0a8e51b3bc88"
+            },
+            "deliveryFull": {
+              "artifact": "external-artifact:fruits-art-late/review/S10-selected-full.png",
+              "sha256": "844a7301fc05e760d9a400e920e30b284052b6bd42fd30f92910583baa5f7a99"
+            },
+            "deliveryCenter": {
+              "artifact": "external-artifact:fruits-art-late/review/S10-selected-delivery-center.png",
+              "sha256": "9b6cba370132ef68fba6dd31a45f54620ff72b840d0d05a6783ddf304482ee76"
+            }
+          }
+        },
+        "root": {
+          "status": "recorded root art-direction/composition review for exact delivered SHA256; see receipt for actual viewing method",
+          "receipt": {
+            "artifact": "external-artifact:fruits-art/root-selected-art-review.json",
+            "sha256": "5d0f5a1d413a5ac33d29d0ad2a40e004103d7429733bf0af418c23ca49db3146"
+          },
+          "receiptScene": "S10"
+        },
+        "independentArt": {
+          "status": "independent art accepted for exact delivered SHA256",
+          "reviewReceipt": {
+            "artifact": "external-artifact:qa/fruits-selected-art-acceptance.json",
+            "sha256": "341f57bda2fc920c26dac1eb00aa55f1c91d431cfdce5bb6cb4e5441e50aa423"
+          },
+          "receiptScene": "S10",
+          "deliverySHA256": "7bfd96bc25d92cd128674a7d5c9db0cb2b12f01a8362c7f6aa81e98f8b306cc4",
+          "personallyViewed": [
+            "full delivered frame",
+            "exact original-aspect central crop"
+          ],
+          "runtimeTypographyAndViewportAcceptance": "separate; art-only receipt does not approve reader overlays"
+        }
+      },
+      "byteExactJPEGReconstruction": "pass"
+    },
+    {
+      "scene": "S11",
+      "title": "現世安隱",
+      "pageNumbers": [
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "source": {
+        "path": "docs/four-fruits-ten-fetters/assets/s11.webp",
+        "sha256": "ab0cf9981a4d6f3ec1d513af4ec62b26dc61b8a056654827fb4c11a870fb6296",
+        "dimensions": [
+          1376,
+          768
+        ],
+        "bytes": 346744,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "ed354a90f5fff639c7782bac0952117af7f2c372"
+      },
+      "selectedGeneration": {
+        "revision": 2,
+        "nativePNG": {
+          "artifact": "external-artifact:fruits-art-late/native/S11-v2.png",
+          "sha256": "cc6a31ccb3aaa16c0259a49b27052902dd40ba37a74d71a49fae8d8952029dda"
+        },
+        "nativeDimensions": [
+          1950,
+          807
+        ],
+        "rawToolOutputBasename": "exec-fe50f496-605f-41dc-b153-feb98d37436a.png",
+        "rawToolOutputByteExactCopy": true,
+        "request": {
+          "artifact": "external-artifact:fruits-art-late/prompt-S11-v2.json",
+          "sha256": "1a0efa206b52f48499e3a48a9e32cda6bd750e4cbcda52963b278ace4170a8ce"
+        },
+        "selector": {
+          "scene": "S11",
+          "version": 2
+        },
+        "referenceImages": [
+          {
+            "artifact": "external-artifact:fruits-art-late/native/S11-v1.png",
+            "sha256": "7c0d9e03b14194dc739483823a140fbc1c4930a68121c0cc7464db5e5f5aa036",
+            "dimensions": [
+              1928,
+              816
+            ]
+          },
+          {
+            "path": "docs/four-fruits-ten-fetters/assets/s11.webp",
+            "sha256": "ab0cf9981a4d6f3ec1d513af4ec62b26dc61b8a056654827fb4c11a870fb6296",
+            "dimensions": [
+              1376,
+              768
+            ]
+          }
+        ],
+        "tool": "image_gen.imagegen",
+        "transparentBackground": false
+      },
+      "integerCropXYXY": [
+        0,
+        0,
+        1950,
+        806
+      ],
+      "delivery": {
+        "path": "four-fruits-ten-fetters/book/images/wide/S11-wide.jpg",
+        "sha256": "9f91c2346632474d6e54916ef9d187dac3d9a56e6a73880d3fef7352ed4e0c12",
+        "bytes": 997626,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [],
+        "htmlReplacementKeys": [],
+        "originalHTMLTeachingStrings": [],
+        "notes": [
+          "Original question mark and money/music/check/chart icons are universal pictorial symbols, not multilingual raster inscriptions."
+        ]
+      },
+      "review": {
+        "artOwner": {
+          "status": "selected; source and full native personally reviewed",
+          "selectionManifest": {
+            "artifact": "external-artifact:fruits-art-late/selected-manifest.json",
+            "sha256": "bc60e755d42ed794d25ce1af9c6e3c47e1af9921ad6214a8dce95758553fd137"
+          },
+          "reviewImages": {
+            "nativeFull": {
+              "artifact": "external-artifact:fruits-art-late/native/S11-v2.png",
+              "sha256": "cc6a31ccb3aaa16c0259a49b27052902dd40ba37a74d71a49fae8d8952029dda"
+            },
+            "nativeCenter": {
+              "artifact": "external-artifact:fruits-art-late/review/S11-selected-native-center.png",
+              "sha256": "0baa62139d8c348d3909e40e3406a9d1947a7e2f1cf9f1a8c4f5e88992bdb063"
+            },
+            "deliveryFull": {
+              "artifact": "external-artifact:fruits-art-late/review/S11-selected-full.png",
+              "sha256": "eee5f75ef6473a3675e5dec67de2f04c4c58b5534c415a245b8059dbf0788104"
+            },
+            "deliveryCenter": {
+              "artifact": "external-artifact:fruits-art-late/review/S11-selected-delivery-center.png",
+              "sha256": "3c81dba092d451723c4cfa47c9fb7acd78b40db22723fd3a341f2b29846b225d"
+            }
+          }
+        },
+        "root": {
+          "status": "recorded root art-direction/composition review for exact delivered SHA256; see receipt for actual viewing method",
+          "receipt": {
+            "artifact": "external-artifact:fruits-art/root-selected-art-review.json",
+            "sha256": "5d0f5a1d413a5ac33d29d0ad2a40e004103d7429733bf0af418c23ca49db3146"
+          },
+          "receiptScene": "S11"
+        },
+        "independentArt": {
+          "status": "independent art accepted for exact delivered SHA256",
+          "reviewReceipt": {
+            "artifact": "external-artifact:qa/fruits-selected-art-acceptance.json",
+            "sha256": "341f57bda2fc920c26dac1eb00aa55f1c91d431cfdce5bb6cb4e5441e50aa423"
+          },
+          "receiptScene": "S11",
+          "deliverySHA256": "9f91c2346632474d6e54916ef9d187dac3d9a56e6a73880d3fef7352ed4e0c12",
+          "personallyViewed": [
+            "full delivered frame",
+            "exact original-aspect central crop"
+          ],
+          "runtimeTypographyAndViewportAcceptance": "separate; art-only receipt does not approve reader overlays"
+        }
+      },
+      "byteExactJPEGReconstruction": "pass"
+    }
+  ],
+  "historicalEvidence": [
+    {
+      "status": "historical only; not final-selection acceptance",
+      "scene": "S11",
+      "revision": 1,
+      "nativePNG": {
+        "artifact": "external-artifact:fruits-art-late/native/S11-v1.png",
+        "sha256": "7c0d9e03b14194dc739483823a140fbc1c4930a68121c0cc7464db5e5f5aa036"
+      },
+      "reasonRetired": "First central crop trimmed outer human hair and thoughtcloud edges; V2 re-stages original crowd and icons in tablet-safe center.",
+      "generationRequest": {
+        "artifact": "external-artifact:fruits-art-late/prompts-batch1.json",
+        "sha256": "ebd60418157cad1e812ad9b869cd8fe422a90e476b997b7494ad3bb121c59991"
+      },
+      "requestSelector": {
+        "scene": "S11"
+      }
+    }
+  ],
+  "nonArtworkScenes": [
+    {
+      "scene": "afterword",
+      "title": "製作說明｜溫柔的起點",
+      "originalImage": null,
+      "pages": [
+        75
+      ],
+      "note": "No additional independent raster generated; source image reuse or HTML summary/afterword is preserved."
+    }
+  ],
+  "sourceBakedChineseInscriptionCount": 14,
+  "byteExactReconstructionEvidence": {
+    "artifact": "external-artifact:provenance/jpeg-reconstruction-four-fruits-ten-fetters.json",
+    "sha256": "c233da82f834e9572ae233bed17b42134bf85c15ec6a028bb5d6a4441b019045"
+  },
+  "rootReviewEvidence": {
+    "receipt": {
+      "artifact": "external-artifact:fruits-art/root-selected-art-review.json",
+      "sha256": "5d0f5a1d413a5ac33d29d0ad2a40e004103d7429733bf0af418c23ca49db3146"
+    },
+    "actualViewingMethod": "Personally viewed selected S01–S07 native full frames and S08–S11 actual delivered full JPEGs. Compared key story composition to original images. Exact original-aspect central crops were additionally independently viewed by two_books_qa; this receipt does not substitute or invent that independent review.",
+    "scope": "Art direction/composition only; individual native/full/center views are credited separately to actual reviewers."
+  }
+}

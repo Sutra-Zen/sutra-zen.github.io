@@ -1,0 +1,628 @@
+{
+  "schema": 1,
+  "bookId": "mindfulness",
+  "bookNumber": 8,
+  "result": "pass",
+  "generatedAt": "2026-12-08T17:47:28.133169+00:00",
+  "baselineCommit": "ed354a90f5fff639c7782bac0952117af7f2c372",
+  "totalSteps": 111,
+  "languages": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+  ],
+  "uniqueWidePaintings": 24,
+  "scope": "Complete four-language reader and clear hand-drawn wide illustrations for this book. The AG shared file changes only register/titles/hints for the two authorized books; shared reader.css stays byte-identical. Book07 corrections have their own additive validation.",
+  "originalContent": "Original book-data.js and every Hant page word, quote, punctuation, paragraph, source anchor and reading/progress structure remain. Hant page arrays are returned by original object reference; original assets are not replaced/deleted. Mindfulness panel-focus-data.js stays unchanged.",
+  "coverageSummary": {
+    "standard": {
+      "result": "pass",
+      "logicalStates": 888,
+      "reports": [
+        {
+          "path": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-final/report.json",
+          "sha256": "fd9db7e3d8fb4b43a2ea4d45fe10c13f2fc12f6e657c5d8517d5362b066ed7e7",
+          "result": "findings",
+          "states": 888,
+          "cases": 8
+        },
+        {
+          "path": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-affected-final/report.json",
+          "sha256": "3e1fa87476f7bb64816d484ec10ffae4175dcd215ae6a0bfa35d4191cf855f32",
+          "result": "findings",
+          "states": 190,
+          "cases": 8
+        },
+        {
+          "path": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-residual-final/report.json",
+          "sha256": "e3cc2e906c83967aa39ad2c03fdbd9de15b2ac4e85d25f984e229d3d0480b70a",
+          "result": "findings",
+          "states": 26,
+          "cases": 4
+        },
+        {
+          "path": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-final-caption/report.json",
+          "sha256": "8b3fa1ee83afe19eab45fccfa37a912d5943f3f6a15bdd67c4d11cf36430675e",
+          "result": "pass",
+          "states": 20,
+          "cases": 2
+        },
+        {
+          "path": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-S12-final/report.json",
+          "sha256": "e237ead5aa9a55b06129146006509491ec21c16f501c2829e338200081093251",
+          "result": "pass",
+          "states": 48,
+          "cases": 8
+        }
+      ],
+      "finalStateContributionsByReport": {
+        "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-affected-final/report.json": 142,
+        "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-final/report.json": 662,
+        "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-S12-final/report.json": 48,
+        "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-residual-final/report.json": 16,
+        "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-final-caption/report.json": 20
+      },
+      "replacementStates": 4,
+      "unresolvedStates": 0
+    },
+    "responsive": {
+      "result": "pass",
+      "logicalStates": 175,
+      "reports": [
+        {
+          "path": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-responsive-final/report.json",
+          "sha256": "5cdc080f43668559dc6ce3c64b7f99874c3f5ce614eed0ee132a12e489aef615",
+          "result": "findings",
+          "states": 156,
+          "cases": 16
+        },
+        {
+          "path": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-responsive-affected-final/report.json",
+          "sha256": "c89935c32cbc7d2c5677ef658c220530c32e79c563d87cf7d5de70996ab54e2c",
+          "result": "findings",
+          "states": 92,
+          "cases": 25
+        },
+        {
+          "path": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-responsive-font-refresh/report.json",
+          "sha256": "6cd0522a5375da97f0c79158ee0873e2c57fb1a1877b1b095c72bbf327ce9439",
+          "result": "pass",
+          "states": 8,
+          "cases": 3
+        },
+        {
+          "path": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-S12-short-final/report.json",
+          "sha256": "003c18de9c5ab640c9b293ea63a7ef5e8956229dbbb93dbdffc014708b3c2803",
+          "result": "pass",
+          "states": 6,
+          "cases": 1
+        }
+      ],
+      "finalStateContributionsByReport": {
+        "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-responsive-affected-final/report.json": 83,
+        "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-responsive-final/report.json": 78,
+        "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-responsive-font-refresh/report.json": 8,
+        "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-S12-short-final/report.json": 6
+      },
+      "replacementStates": 3,
+      "unresolvedStates": 0
+    },
+    "releaseCacheProof": {
+      "path": "/workspace/artifacts/mindfulness-fruits-multilingual/runtime/mindfulness/cache-last-js-proof.json",
+      "sha256": "f92318bb3eac3f2c213ebd56ea8171cce39378f227e135513f56ffef1f26ff85",
+      "result": "pass",
+      "states": 0,
+      "cases": 0
+    },
+    "comicFocus": {
+      "logicalStates": 19,
+      "captures": 38,
+      "initialAllStates": {
+        "path": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/comic-focus-final/report.json",
+        "sha256": "7e861c6b1322a07b8b51fab4a3644f5d88c1caaab5e8715fec128b74049569e9",
+        "result": "pass",
+        "states": 38,
+        "cases": 2
+      },
+      "S12Final6Replacement": {
+        "path": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-S12-comic-final/report.json",
+        "sha256": "0289d8ff173480756f7b29e55ac23d1d0067d5c6f2876aec44da5375a0a506d0",
+        "result": "pass",
+        "states": 6,
+        "cases": 2
+      }
+    },
+    "fallback": {
+      "path": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-fallback-corrected/report.json",
+      "sha256": "f171c6140cce535d5e530588c5ddf6ed486b7c7dce10bf453f06f1737dda566b",
+      "result": "pass",
+      "states": 40,
+      "cases": 8
+    },
+    "fullTextReach": {
+      "result": "pass",
+      "logicalCases": 24,
+      "reports": [
+        {
+          "path": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-scroll-final/report.json",
+          "sha256": "e9dd3d2d9580b4f0fcd4cc2d311019c13e2ed2f42e3821d10457bc8ef32ee3f1",
+          "result": "findings",
+          "states": 0,
+          "cases": 23
+        },
+        {
+          "path": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-summary-reach-corrected/report.json",
+          "sha256": "323428ece824885aa0be6c781abe35d4a7d8a702ed5bd5895b93008e18ac4e26",
+          "result": "pass",
+          "states": 0,
+          "cases": 8
+        },
+        {
+          "path": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-S12-short-reach-corrected/report.json",
+          "sha256": "1b6c5f5103626c76833a994919745e1363fd5b2ed169cd6ec04ea97f91d228cb",
+          "result": "pass",
+          "states": 0,
+          "cases": 1
+        }
+      ],
+      "unresolved": [],
+      "cases": [
+        {
+          "report": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-summary-reach-corrected/report.json",
+          "case": "mindfulness|zh-Hant|phone|summary|109",
+          "result": "pass",
+          "failure": null,
+          "input": "actual wheel scroll; touch did not move",
+          "cleanupTransitions": 0,
+          "fullTextUnchanged": true
+        },
+        {
+          "report": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-scroll-final/report.json",
+          "case": "mindfulness|zh-Hant|phone|afterword|110",
+          "result": "pass",
+          "failure": null,
+          "input": "actual wheel scroll; touch did not move",
+          "cleanupTransitions": 0,
+          "fullTextUnchanged": true
+        },
+        {
+          "report": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-summary-reach-corrected/report.json",
+          "case": "mindfulness|zh-Hans|phone|summary|109",
+          "result": "pass",
+          "failure": null,
+          "input": "actual wheel scroll; touch did not move",
+          "cleanupTransitions": 0,
+          "fullTextUnchanged": true
+        },
+        {
+          "report": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-scroll-final/report.json",
+          "case": "mindfulness|zh-Hans|phone|afterword|110",
+          "result": "pass",
+          "failure": null,
+          "input": "actual wheel scroll; touch did not move",
+          "cleanupTransitions": 0,
+          "fullTextUnchanged": true
+        },
+        {
+          "report": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-summary-reach-corrected/report.json",
+          "case": "mindfulness|en|phone|summary|109",
+          "result": "pass",
+          "failure": null,
+          "input": "actual wheel scroll; touch did not move",
+          "cleanupTransitions": 0,
+          "fullTextUnchanged": true
+        },
+        {
+          "report": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-scroll-final/report.json",
+          "case": "mindfulness|en|phone|afterword|110",
+          "result": "pass",
+          "failure": null,
+          "input": "actual wheel scroll; touch did not move",
+          "cleanupTransitions": 0,
+          "fullTextUnchanged": true
+        },
+        {
+          "report": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-summary-reach-corrected/report.json",
+          "case": "mindfulness|ja|phone|summary|109",
+          "result": "pass",
+          "failure": null,
+          "input": "actual wheel scroll; touch did not move",
+          "cleanupTransitions": 0,
+          "fullTextUnchanged": true
+        },
+        {
+          "report": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-scroll-final/report.json",
+          "case": "mindfulness|ja|phone|afterword|110",
+          "result": "pass",
+          "failure": null,
+          "input": "actual wheel scroll; touch did not move",
+          "cleanupTransitions": 0,
+          "fullTextUnchanged": true
+        },
+        {
+          "report": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-summary-reach-corrected/report.json",
+          "case": "mindfulness|zh-Hant|ipad|summary|109",
+          "result": "pass",
+          "failure": null,
+          "input": "all content already visible",
+          "cleanupTransitions": 0,
+          "fullTextUnchanged": true
+        },
+        {
+          "report": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-scroll-final/report.json",
+          "case": "mindfulness|zh-Hant|ipad|afterword|110",
+          "result": "pass",
+          "failure": null,
+          "input": "all content already visible",
+          "cleanupTransitions": 0,
+          "fullTextUnchanged": true
+        },
+        {
+          "report": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-summary-reach-corrected/report.json",
+          "case": "mindfulness|zh-Hans|ipad|summary|109",
+          "result": "pass",
+          "failure": null,
+          "input": "all content already visible",
+          "cleanupTransitions": 0,
+          "fullTextUnchanged": true
+        },
+        {
+          "report": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-scroll-final/report.json",
+          "case": "mindfulness|zh-Hans|ipad|afterword|110",
+          "result": "pass",
+          "failure": null,
+          "input": "all content already visible",
+          "cleanupTransitions": 0,
+          "fullTextUnchanged": true
+        },
+        {
+          "report": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-summary-reach-corrected/report.json",
+          "case": "mindfulness|en|ipad|summary|109",
+          "result": "pass",
+          "failure": null,
+          "input": "all content already visible",
+          "cleanupTransitions": 0,
+          "fullTextUnchanged": true
+        },
+        {
+          "report": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-scroll-final/report.json",
+          "case": "mindfulness|en|ipad|afterword|110",
+          "result": "pass",
+          "failure": null,
+          "input": "all content already visible",
+          "cleanupTransitions": 0,
+          "fullTextUnchanged": true
+        },
+        {
+          "report": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-summary-reach-corrected/report.json",
+          "case": "mindfulness|ja|ipad|summary|109",
+          "result": "pass",
+          "failure": null,
+          "input": "all content already visible",
+          "cleanupTransitions": 0,
+          "fullTextUnchanged": true
+        },
+        {
+          "report": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-scroll-final/report.json",
+          "case": "mindfulness|ja|ipad|afterword|110",
+          "result": "pass",
+          "failure": null,
+          "input": "all content already visible",
+          "cleanupTransitions": 0,
+          "fullTextUnchanged": true
+        },
+        {
+          "report": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-scroll-final/report.json",
+          "case": "mindfulness|en|phone|caption|3",
+          "result": "pass",
+          "failure": null,
+          "input": "actual wheel scroll; touch did not move",
+          "cleanupTransitions": 0,
+          "fullTextUnchanged": true
+        },
+        {
+          "report": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-scroll-final/report.json",
+          "case": "mindfulness|en|phone|caption|38",
+          "result": "pass",
+          "failure": null,
+          "input": "all content already visible",
+          "cleanupTransitions": 0,
+          "fullTextUnchanged": true
+        },
+        {
+          "report": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-scroll-final/report.json",
+          "case": "mindfulness|en|phone|caption|47",
+          "result": "pass",
+          "failure": null,
+          "input": "actual wheel scroll; touch did not move",
+          "cleanupTransitions": 0,
+          "fullTextUnchanged": true
+        },
+        {
+          "report": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-scroll-final/report.json",
+          "case": "mindfulness|en|phone|caption|79",
+          "result": "pass",
+          "failure": null,
+          "input": "actual wheel scroll; touch did not move",
+          "cleanupTransitions": 0,
+          "fullTextUnchanged": true
+        },
+        {
+          "report": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-scroll-final/report.json",
+          "case": "mindfulness|en|phone|caption|90",
+          "result": "pass",
+          "failure": null,
+          "input": "actual wheel scroll; touch did not move",
+          "cleanupTransitions": 0,
+          "fullTextUnchanged": true
+        },
+        {
+          "report": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-scroll-final/report.json",
+          "case": "mindfulness|ja|phone|caption|62",
+          "result": "pass",
+          "failure": null,
+          "input": "actual wheel scroll; touch did not move",
+          "cleanupTransitions": 0,
+          "fullTextUnchanged": true
+        },
+        {
+          "report": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-scroll-final/report.json",
+          "case": "mindfulness|ja|phone|caption|90",
+          "result": "pass",
+          "failure": null,
+          "input": "actual wheel scroll; touch did not move",
+          "cleanupTransitions": 0,
+          "fullTextUnchanged": true
+        },
+        {
+          "report": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-S12-short-reach-corrected/report.json",
+          "case": "mindfulness|ja|short|caption|47",
+          "result": "pass",
+          "failure": null,
+          "input": "actual wheel scroll; touch did not move",
+          "cleanupTransitions": 7,
+          "fullTextUnchanged": true
+        }
+      ]
+    },
+    "scopeProofs": [
+      {
+        "path": "/workspace/artifacts/mindfulness-fruits-multilingual/runtime/mindfulness/last-caption-guard-proof.json",
+        "sha256": "6a1af8c3ef1bd994138b9d44346e982b8df22a854d32fc0a0fc871fe64f0192e",
+        "result": null,
+        "states": 0,
+        "cases": 0
+      },
+      {
+        "path": "/workspace/artifacts/mindfulness-fruits-multilingual/qa/mindfulness-responsive-control-lifecycle/report.json",
+        "sha256": "7735354f574bf4d2b4b9a3b438ee6ec0759d58c2300a3b0d94f8d0e48fc5c2b4",
+        "result": "pass",
+        "states": 0,
+        "cases": 0
+      }
+    ],
+    "finalRenderingInputsSHA256": {
+      "game_antigravity/reader.css": "9961221c1c7893e1c18e202f0d15f649746763567865b9a68d758dd3a2eff60a",
+      "game_antigravity/reader.js": "0d5e8404d44617883bb470e3aae0b64f50dc486f94967008988aded9213bc25c",
+      "mindfulness/book/art-layout.json": "c84c1b5ac2ef636f012eba7b22998ff72cb21da95035b9df0d686a1baf04efbe",
+      "mindfulness/book/book-data.js": "fb5da07846899eb0825958accf6569c1be2efcc6415dd601f65a010692d24c01",
+      "mindfulness/book/book.css": "1fabedbf37c3dd2ddfce1da032b55c05b5f7abefcf7bfb415c465722d8fc5a6f",
+      "mindfulness/book/book.js": "6e1324c6dca3a22d85df9be10df438263e89aa6f18b0abd576bc47c4120b8542",
+      "mindfulness/book/i18n.js": "7e2305768c48cc651a68624581568c003b5c323e9cef57bcaba439094080927e",
+      "mindfulness/book/images/wide/S01-wide.jpg": "949a4e706f8a6751f5acaff0948b6d49fbfd6342bb753a623f932daf64a79985",
+      "mindfulness/book/images/wide/S02-wide.jpg": "a65c485f574d689b5beae2b65d23ae918f9bc497450d4a77d66a90c8a0c2ccdc",
+      "mindfulness/book/images/wide/S03-wide.jpg": "88549cc37d282a8732de5cc6de8c9205a3f4a5394775d3bea75170712781f20a",
+      "mindfulness/book/images/wide/S04-wide.jpg": "0a4279caa667241bd96ff0df37ae36dcf9e7ec08ed793588e1cbd90b6228fb34",
+      "mindfulness/book/images/wide/S05-wide.jpg": "b862f1e0b27b7ffe40d57c03ec6b86b15f1d5df6bc74d95645b3b15859687397",
+      "mindfulness/book/images/wide/S06-wide.jpg": "2df68add0fe73a8560ca9c52439e03e804101b4a4fb0f40500136ba3734c2c0f",
+      "mindfulness/book/images/wide/S07-wide.jpg": "7bd49d6b25063a790f13b7665f51b007f7481785fc983a72e988f84abd58d77b",
+      "mindfulness/book/images/wide/S08-wide.jpg": "3f6987a1bf0a39dd2af478882fd26fdc21580771801865a178f7ef501e9f9ac1",
+      "mindfulness/book/images/wide/S09-wide.jpg": "96982d50d7445252d2f74d7bc7f4ef0a64c9b3f9342379f2da6a9a36edf5227f",
+      "mindfulness/book/images/wide/S10-wide.jpg": "674efff59a726010def349ba3e2a2b46cc8e7a487042026a4b0cb36918fd14a7",
+      "mindfulness/book/images/wide/S11-wide.jpg": "478b309072d72b7e19d9bc0869b6087598146dca0f29fa04296ffd28c4ab3660",
+      "mindfulness/book/images/wide/S12-wide.jpg": "d25f1028f64779987a4101554fabc43be4234527b060da5b401de21427573649",
+      "mindfulness/book/images/wide/S13-wide.jpg": "33a430ec4fed8bbee25aff618c94909e56a8ec1e002aed6bc4c6c1af5ba82ac1",
+      "mindfulness/book/images/wide/S14-wide.jpg": "54f4e4509d943f7abda46dae5ecc010b81ba44cdd60b0144b40af67d6023abff",
+      "mindfulness/book/images/wide/S15-wide.jpg": "cdffa392b5b3ae27d67a90042c01dbd7a0b5c2ac16ef096060f4724be8755a52",
+      "mindfulness/book/images/wide/S16-wide.jpg": "959af9538a71dcbedb5e984524c9c093980d826694e5b962115291380a33c802",
+      "mindfulness/book/images/wide/S17-wide.jpg": "15f5751f12d2094a7283ed1da625b72d79778260b6c5759c03648f1bb28ed64c",
+      "mindfulness/book/images/wide/S18-wide.jpg": "870c9da7e8e3f333264e427390efb3a48821c1bf3455e511273801776eb666a5",
+      "mindfulness/book/images/wide/S19-wide.jpg": "eaf64769e71e206897cdc942632eef35176a96e6e9abcc3a874f201b2670a3e6",
+      "mindfulness/book/images/wide/S20-wide.jpg": "902c4d14a32753ee81ffefb13d78e0123cd434dcddec4584276defd3483a6526",
+      "mindfulness/book/images/wide/S21-wide.jpg": "dd1ab85c909d0f861a852512ca42175f9a0e6b0b26d00e7facaf8ca7acab9545",
+      "mindfulness/book/images/wide/S22-wide.jpg": "bdc229c71e9f1f5a09a1101f0d13910fa97192bef7c0f3d6eb2ffacf1f63db50",
+      "mindfulness/book/images/wide/S23-wide.jpg": "ad7ae018fc65e3ad24dd78243923f7eca6313e9df030c534f9be0354e6ca729d",
+      "mindfulness/book/images/wide/S24-wide.jpg": "11c8325e385c9ffc94d4de1db927b8fb12a580641341f6eea5203a0d585128a0",
+      "mindfulness/book/index.html": "774b16c399a140a51f0b4466528394b6b7fce54276eeee341978e411079ce04c",
+      "mindfulness/book/panel-focus-data.js": "4b1397c042f0061b19d0298cd16eb14e3f56fc822b03c2d00eb90ff7eb60f994",
+      "picture-panel-focus.css": "c163c926cea647699b3df7687cbe3fcd28695d88b603f27a203769a1acdd3bca",
+      "picture-panel-focus.js": "d09baa9cb8d321b619583a69e774dbcdb82925bef45fc1d5c5286bc2553057a6",
+      "reader-controls.css": "e9ddec6a1ed1c15c323bdcbfc0ef5398298a2918bbf9d4a8985bf84304d8699e",
+      "reader-layout.js": "8e0c073bee8eda4f66651e24800b3dee17da3a6f38daecc47ce1c9ecb2234574"
+    }
+  },
+  "browser": {
+    "logicalFourLanguagePageStates": 888,
+    "devices": [
+      {
+        "viewport": [
+          852,
+          393
+        ],
+        "DPR": 3,
+        "touch": true,
+        "safeInsets": {
+          "left": 59,
+          "right": 59,
+          "top": 0,
+          "bottom": 21
+        }
+      },
+      {
+        "viewport": [
+          1180,
+          820
+        ],
+        "DPR": 2,
+        "touch": true,
+        "safeInsets": {
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0
+        }
+      }
+    ],
+    "matrixMethod": "Independent Chromium JS-indexed snapshots of every authored page. Initial findings remain historical; passing targeted replacement captures and exact scoped bindings establish final logical coverage. This does not claim one uninterrupted all-green first run. Exact replacement states/profiles and supplementary outcomes are in finalBrowserCoverage.",
+    "trustedUIMethod": "Separate actual tap events verify Next/Prev, scene TOC, bookmark reload, full scripture, real-timer autoplay/stop, pure art and completion/storage/map request. Hant traverses every page on both devices; foreign runs are targeted, not claimed as full sequential traversals. Final small label repairs have dedicated affected-state checks. Map rendering itself is unchanged and outside the completion-request stub.",
+    "normalBrowserHTTPAndRequestFailures": 0,
+    "captionAndSummaryReading": "All authored text remains. Long captions retain existing natural height up to a measured page-scoped maximum and scroll without font reduction; summary uses all four exact rows in a scrollable region at original computed typography. Actual scroll reach, reset and active visible-ink checks are separate from offscreen content. No claim of zero clipping at every arbitrary mid-scroll pixel is made.",
+    "ruby": "Actual dense Japanese base/annotation row ink checked for self-overlap separately from ordinary same-baseline kerning.",
+    "intentionalLayers": "Comic inactive-panel shades and summary narrative over a darkened illustration are intentional; final acceptance checks physical paper/important foreground labels separately from these narrative background layers.",
+    "fallback": "Decode success gates all clean-picture text; waiting/failed image cases restore originals and native positioning. Injected failures are explicitly separated from normal0error cases."
+  },
+  "canonicalSources": {
+    "proof": {
+      "artifact": "external-artifact:qa/canonical-independent.json",
+      "SHA256": "969c5aa2dd83f213ee36e45979a6ca262c24175f53b99ce23cd1378c1124a8e0"
+    },
+    "editions": [
+      {
+        "language": "en",
+        "exactCanonicalGroups": 18,
+        "exactPageBindings": 98,
+        "result": "pass"
+      },
+      {
+        "language": "ja",
+        "exactCanonicalGroups": 18,
+        "exactPageBindings": 98,
+        "result": "pass"
+      }
+    ],
+    "attribution": "English: Bhikkhu Sujato / SuttaCentral / CC0. Japanese: 関西パーリ語実習会 (Kansai Pāli Language Practice Group) / SuttaCentral / CC BY-NC-ND3.0, complete attribution. Related parallels and original Chinese quotations are independently labelled; SAT links remain visible.",
+    "noHeartSutraAdded": true
+  },
+  "artwork": {
+    "delivery": [
+      2612,
+      1080
+    ],
+    "nativeResolutionDisclosure": "Exact native image-generation dimensions/crops and Lanczos JPEG90/4:4:4 delivery recipes are in artwork-provenance.json. Delivery size is not claimed as native generation or lossless encoding.",
+    "reviewHistory": "The initial early12 and late12 review receipts are retained only for unchanged assets:11 early and10 late. Current S12r4 is accepted by its cleanup/promotion receipts; current S15r6/S17r5 by targeted prop receipts, as bound in artwork-provenance.json. No superseded pixel review is claimed as approval of a different selected SHA.",
+    "byteReconstruction": "All35 selected new-book JPEGs verified byte-exact; after two real surface corrections,33 previous exact proofs were retained with current SHA checks and only the two replacements reconstructed.",
+    "preservation": "Principal story stays within each exact original-aspect central frame, with coherent environment-only wings. Original source assets and retired candidates remain distinct from selected art."
+  },
+  "proofs": {
+    "finalBrowserCoverage": {
+      "artifact": "external-artifact:qa/final-coverage.json",
+      "SHA256": "7b533d6dfd2f56d37801b6aeb7b76baacf2a6ced535362b05e80531d0c4ae6d4"
+    },
+    "actualTrustedUI": {
+      "artifact": "external-artifact:qa/trusted-ui/mindfulness/report.json",
+      "SHA256": "beb30edc0e959c2055e5426c57ad438f4b3276cbc161fcd0b7dd00e36e89c4f3"
+    },
+    "freshTargetedTrustedUI": {
+      "artifact": "external-artifact:qa/trusted-ui/mindfulness-final-targeted/report.json",
+      "SHA256": "f7fa00b4a09428435026db7891b1ff9f1a19b86f7b0c7ef03b81fa88046f49de"
+    },
+    "officialCanonicalIndependent": {
+      "artifact": "external-artifact:qa/canonical-independent.json",
+      "SHA256": "969c5aa2dd83f213ee36e45979a6ca262c24175f53b99ce23cd1378c1124a8e0"
+    },
+    "officialParallelMetadata": {
+      "artifact": "external-artifact:qa/parallel-metadata-independent.json",
+      "SHA256": "b116f01415815b8a69d22d625f2b10e9de751d31650648a0555304da2b46629d"
+    },
+    "independentImmutableInputs": {
+      "artifact": "external-artifact:qa/immutable-inputs-independent.json",
+      "SHA256": "2048d7fcb225df348e1526e408f46bd1c6cae82dbb26af9f2372366fb64b9022"
+    },
+    "JPEGReconstructionAll35": {
+      "artifact": "external-artifact:provenance/jpeg-reconstruction-all35.json",
+      "SHA256": "8588659cb2e8ec6560f3f0bb246c044dc6f7fa3f3d92c35256df2bcf2fbddfd3"
+    },
+    "finalMetadataFollowup": {
+      "artifact": "external-artifact:provenance/s12-banner-correction/metadata-followup-audit.json",
+      "SHA256": "fd1b95ed6395d7a35ddd6ea964be91ef17387046ce678e1bd6ed44a8717edd8d"
+    },
+    "scopeAudit": {
+      "artifact": "external-artifact:scope-audit.json",
+      "SHA256": "093ceaa79d4637a3ef8e429277ae47482d665fa58492f839ba50fe395d868dbf"
+    },
+    "finalSyntaxAndSEO": {
+      "artifact": "external-artifact:static-final.json",
+      "SHA256": "233b57fe555a46467ce73fec82e1419a367a98e55bd2e302c32ff85217a76867"
+    },
+    "compiledEditions": {
+      "artifact": "external-artifact:qa/compiled-editions-final.json",
+      "SHA256": "c906a24810e6cfe52cc3aa1371d6f7a947292cd825481d124b9e57b25ba3a0b0"
+    },
+    "comicFocus": {
+      "artifact": "external-artifact:qa/comic-focus-final/report.json",
+      "SHA256": "7e861c6b1322a07b8b51fab4a3644f5d88c1caaab5e8715fec128b74049569e9"
+    },
+    "earlyArt": {
+      "artifact": "external-artifact:qa/mindfulness-early-selected-art-acceptance.json",
+      "SHA256": "ec81aaa5b4761f85e4313ac470c39bfe10e2c40af9d2434fd4b5d2b8bd2a24b8"
+    },
+    "lateArt": {
+      "artifact": "external-artifact:independent-art-review-late.json",
+      "SHA256": "8ed8e46dc3db836ab55b94732ab56220af944d32e39785d8e90ec009df8b980e"
+    },
+    "newPropArt": {
+      "artifact": "external-artifact:qa/final-prop-art-review.json",
+      "SHA256": "e0494a776b46df66d893423eb7539ff4fedf6662f9a0cd46bbd8d6dcba80100e"
+    },
+    "rootArtDirection": {
+      "artifact": "external-artifact:mindfulness/root-selected-art-review.json",
+      "SHA256": "4a98f801c915dbd2bbf98e0f0e8133c8e1d2e767ac35f34d42ebef02daefea90"
+    }
+  },
+  "finalSourceSHA256": {
+    "mindfulness/book/book-data.js": "fb5da07846899eb0825958accf6569c1be2efcc6415dd601f65a010692d24c01",
+    "mindfulness/book/book.js": "6e1324c6dca3a22d85df9be10df438263e89aa6f18b0abd576bc47c4120b8542",
+    "mindfulness/book/book.css": "1fabedbf37c3dd2ddfce1da032b55c05b5f7abefcf7bfb415c465722d8fc5a6f",
+    "mindfulness/book/index.html": "774b16c399a140a51f0b4466528394b6b7fce54276eeee341978e411079ce04c",
+    "mindfulness/book/i18n.js": "7e2305768c48cc651a68624581568c003b5c323e9cef57bcaba439094080927e",
+    "mindfulness/book/art-layout.json": "c84c1b5ac2ef636f012eba7b22998ff72cb21da95035b9df0d686a1baf04efbe",
+    "mindfulness/book/sources.json": "d294f079703b60aaf0fca48c72a0e4cfe0aed83c426f6e3f04a859342cd98da9",
+    "mindfulness/book/artwork-provenance.json": "aca04c7632a3ec98518b3eddb1b75a6762f1481a5b2cf1de2ad9506ea5c71f0c",
+    "mindfulness/book/images/wide/S20-wide.jpg": "902c4d14a32753ee81ffefb13d78e0123cd434dcddec4584276defd3483a6526",
+    "mindfulness/book/images/wide/S03-wide.jpg": "88549cc37d282a8732de5cc6de8c9205a3f4a5394775d3bea75170712781f20a",
+    "mindfulness/book/images/wide/S23-wide.jpg": "ad7ae018fc65e3ad24dd78243923f7eca6313e9df030c534f9be0354e6ca729d",
+    "mindfulness/book/images/wide/S02-wide.jpg": "a65c485f574d689b5beae2b65d23ae918f9bc497450d4a77d66a90c8a0c2ccdc",
+    "mindfulness/book/images/wide/S09-wide.jpg": "96982d50d7445252d2f74d7bc7f4ef0a64c9b3f9342379f2da6a9a36edf5227f",
+    "mindfulness/book/images/wide/S17-wide.jpg": "15f5751f12d2094a7283ed1da625b72d79778260b6c5759c03648f1bb28ed64c",
+    "mindfulness/book/images/wide/S08-wide.jpg": "3f6987a1bf0a39dd2af478882fd26fdc21580771801865a178f7ef501e9f9ac1",
+    "mindfulness/book/images/wide/S10-wide.jpg": "674efff59a726010def349ba3e2a2b46cc8e7a487042026a4b0cb36918fd14a7",
+    "mindfulness/book/images/wide/S11-wide.jpg": "478b309072d72b7e19d9bc0869b6087598146dca0f29fa04296ffd28c4ab3660",
+    "mindfulness/book/images/wide/S13-wide.jpg": "33a430ec4fed8bbee25aff618c94909e56a8ec1e002aed6bc4c6c1af5ba82ac1",
+    "mindfulness/book/images/wide/S21-wide.jpg": "dd1ab85c909d0f861a852512ca42175f9a0e6b0b26d00e7facaf8ca7acab9545",
+    "mindfulness/book/images/wide/S05-wide.jpg": "b862f1e0b27b7ffe40d57c03ec6b86b15f1d5df6bc74d95645b3b15859687397",
+    "mindfulness/book/images/wide/S04-wide.jpg": "0a4279caa667241bd96ff0df37ae36dcf9e7ec08ed793588e1cbd90b6228fb34",
+    "mindfulness/book/images/wide/S06-wide.jpg": "2df68add0fe73a8560ca9c52439e03e804101b4a4fb0f40500136ba3734c2c0f",
+    "mindfulness/book/images/wide/S15-wide.jpg": "cdffa392b5b3ae27d67a90042c01dbd7a0b5c2ac16ef096060f4724be8755a52",
+    "mindfulness/book/images/wide/S01-wide.jpg": "949a4e706f8a6751f5acaff0948b6d49fbfd6342bb753a623f932daf64a79985",
+    "mindfulness/book/images/wide/S12-wide.jpg": "d25f1028f64779987a4101554fabc43be4234527b060da5b401de21427573649",
+    "mindfulness/book/images/wide/S14-wide.jpg": "54f4e4509d943f7abda46dae5ecc010b81ba44cdd60b0144b40af67d6023abff",
+    "mindfulness/book/images/wide/S19-wide.jpg": "eaf64769e71e206897cdc942632eef35176a96e6e9abcc3a874f201b2670a3e6",
+    "mindfulness/book/images/wide/S22-wide.jpg": "bdc229c71e9f1f5a09a1101f0d13910fa97192bef7c0f3d6eb2ffacf1f63db50",
+    "mindfulness/book/images/wide/S18-wide.jpg": "870c9da7e8e3f333264e427390efb3a48821c1bf3455e511273801776eb666a5",
+    "mindfulness/book/images/wide/S24-wide.jpg": "11c8325e385c9ffc94d4de1db927b8fb12a580641341f6eea5203a0d585128a0",
+    "mindfulness/book/images/wide/S16-wide.jpg": "959af9538a71dcbedb5e984524c9c093980d826694e5b962115291380a33c802",
+    "mindfulness/book/images/wide/S07-wide.jpg": "7bd49d6b25063a790f13b7665f51b007f7481785fc983a72e988f84abd58d77b",
+    "game_antigravity/reader.js": "0d5e8404d44617883bb470e3aae0b64f50dc486f94967008988aded9213bc25c",
+    "game_antigravity/reader.css": "9961221c1c7893e1c18e202f0d15f649746763567865b9a68d758dd3a2eff60a",
+    "game_antigravity/reader.html": "9bac5089a3b5c9e30215b5f3fd99a7c6dfe97fea4f960024651d1a0462cec5b6",
+    "reader-controls.css": "e9ddec6a1ed1c15c323bdcbfc0ef5398298a2918bbf9d4a8985bf84304d8699e",
+    "reader-layout.js": "8e0c073bee8eda4f66651e24800b3dee17da3a6f38daecc47ce1c9ecb2234574",
+    "mindfulness/book/panel-focus-data.js": "4b1397c042f0061b19d0298cd16eb14e3f56fc822b03c2d00eb90ff7eb60f994"
+  },
+  "googleVerificationSHA256": "05359eab14af74d4d9e757d4c4c179ee57c1c455986e09c0bebbdee637f86225",
+  "publication": "Author explicitly authorized direct publication. Exact merge SHA, managed Pages deployment and normal-TLS live-file/browser checks are separately recorded on the release PR; local validation alone is not a deployment claim.",
+  "limitations": [
+    "Chromium touch, DPR and safe-area simulation is not physical iPhone/iPad Safari testing."
+  ]
+}
