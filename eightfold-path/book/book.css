@@ -315,3 +315,191 @@ button, select { font: inherit; }
 }
 
 .afterword-scene #narration p + p { margin-top:1em; }
+
+/* Clean full-width plates share the original center frame. The source assets
+   and teaching positions stay available unchanged as a loading/error fallback. */
+#art-frame { z-index: 1; }
+.scene.has-wide-art { overflow: hidden; }
+#wide-art {
+  position: absolute;
+  z-index: 0;
+  left: var(--wide-art-x, 50%);
+  top: var(--wide-art-y, 50%);
+  width: var(--wide-art-w, 100%);
+  height: var(--wide-art-h, 100%);
+  max-width: none;
+  max-height: none;
+  transform: translate(-50%, -50%);
+  display: block;
+  object-fit: fill;
+  pointer-events: none;
+  user-select: none;
+}
+#wide-art[hidden],
+html body.ag-inner-illustrated .page .scene #wide-art[hidden] { display: none !important; }
+.scene.has-wide-art #art-frame { background: transparent; }
+.scene.has-wide-art #art { opacity: 0; background: transparent; }
+
+/* Each inactive comic cell and its environment wing use one fill, avoiding
+   the double-dark seams caused by separate translucent wing overlays. */
+#panel-mask { z-index: 1; }
+#panel-mask > span { position: relative; }
+.scene.has-wide-art #panel-mask > span { background: transparent; }
+.scene.has-wide-art #panel-mask > span:not(.active)::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: calc(100% + 100vw);
+  height: 100%;
+  background: rgb(5 12 20 / 76%);
+}
+.scene.has-wide-art #panel-mask > span:is([data-panel="tl"],[data-panel="bl"])::before { right: 0; }
+.scene.has-wide-art #panel-mask > span:is([data-panel="tr"],[data-panel="br"])::before { left: 0; }
+
+#art-scene-labels {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  user-select: none;
+}
+.scene-art-label {
+  position: absolute;
+  transform: translate(-50%, -50%) rotate(var(--rot, 0deg));
+  text-align: center;
+  line-height: 1.08;
+  white-space: nowrap;
+  font-weight: 750;
+  color: rgb(61 40 19 / 92%);
+  mix-blend-mode: multiply;
+  text-shadow: 0 .03em 0 rgb(255 242 215 / 30%);
+}
+.scene-art-label--sign { font-family: "Noto Sans TC", "Yu Gothic", sans-serif; }
+.scene-art-label--stone { font-family: "Songti TC", "Yu Mincho", Georgia, serif; }
+.scene-art-label--glow {
+  color: #fff0bd;
+  mix-blend-mode: normal;
+  text-shadow: 0 0 .25em #9b4b14, 0 .04em .08em #2b100b;
+}
+#art-overlays ruby,
+.scene-art-label ruby { ruby-align: center; }
+#art-overlays rt,
+.scene-art-label rt {
+  font-size: .36em;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0;
+}
+html[lang="en"] .scene-art-label { white-space: normal; }
+html[lang="en"] .art-overlay[data-nowrap="true"] p,
+html[lang="ja"] .art-overlay[data-nowrap="true"] p { white-space: normal; }
+html[lang="en"] .verse-overlay-lines p,
+html[lang="ja"] .verse-overlay-lines p { white-space: normal; }
+html[lang="ja"] .art-overlay.has-ruby { line-height: 1.6 !important; }
+.art-inscription-head { display: block; }
+.art-inscription-detail { display: block; font-size: .66em; line-height: 1.18; white-space: normal; }
+.scene-art-label--tag {
+  background: rgb(255 248 226 / 94%);
+  border: 1px solid rgb(81 57 28 / 70%);
+  padding: .08em .18em;
+  mix-blend-mode: normal;
+  color: #2b2114;
+  text-shadow: none;
+  border-radius: .04em;
+}
+/* Text chapters keep their authored copy and scroll clear of the actual
+   floating game controls measured by this reader. */
+body.ag-inner-text-page .text-scene .scene {
+  padding-bottom: calc(18px + var(--document-control-bottom, 0px)) !important;
+}
+body.ag-inner-text-page .text-scene #summary,
+body.ag-inner-text-page .afterword-scene #narration {
+  padding-inline-start: var(--document-control-start, 0px);
+  padding-inline-end: var(--afterword-finish-inset, 0px);
+}
+@media (orientation: landscape) {
+  .scene.has-wide-art .art-overlay[data-kind="verse"][data-teaching-art-layout="derived"] {
+    left: var(--x);
+    top: var(--y);
+  }
+}
+.editorial-source-link {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+/* The game reader gives this book's legacy image-stage its own background.
+   Its transparent center must reveal the decoded wide plate behind it. */
+html body.ag-inner-illustrated.ag-has-wide-art .scene #image-stage {
+  background: transparent !important;
+}
+/* Reviewed individual teaching groups may wrap or use their natural paper
+   width on clean plates. Native fallback styles and CJK fonts stay intact. */
+.scene.has-wide-art .art-overlay[data-teaching-art-wrap="true"] p {
+  white-space: normal;
+}
+.scene.has-wide-art .art-overlay[data-teaching-art-wrap="true"]:not([data-kind="verse"]) {
+  padding-inline: .15em;
+}
+html[lang^="zh"] .scene.has-wide-art .art-overlay[data-teaching-art-wrap="true"]:not([data-kind="verse"]) p {
+  word-break: keep-all;
+  overflow-wrap: normal;
+}
+.scene.has-wide-art .art-overlay[data-teaching-art-compact="true"] {
+  width: max-content;
+  max-width: var(--width);
+}
+@media (orientation: portrait) {
+  .scene.has-wide-art .art-overlay[data-teaching-art-compact="true"] {
+    max-width: var(--portrait-width);
+  }
+}
+@media (orientation: landscape) {
+  .scene.has-wide-art .art-overlay[data-teaching-art-font-factor="true"] {
+    font-size: max(var(--teaching-art-font-min), calc(var(--font) * var(--teaching-art-font-factor)));
+  }
+}
+/* Long translated shore verses may flow naturally while retaining their
+   four authored paragraph nodes and the separate full citation. */
+.scene.has-wide-art .art-overlay[data-teaching-art-flow-verse="true"] .verse-overlay-lines {
+  display: block;
+}
+.scene.has-wide-art .art-overlay[data-teaching-art-flow-verse="true"] .verse-overlay-lines > p {
+  display: inline;
+}
+
+/* Portrait keeps the same canonical shore verse in available letterbox space,
+   or in normal document flow in the standalone reader. The picture keeps its
+   complete native frame; a long card scrolls within its measured free gap. */
+#shore-portrait-card {
+  position: relative;
+  z-index: 4;
+  width: calc(100% - 16px);
+  margin: 8px auto;
+  pointer-events: auto;
+  touch-action: pan-y pinch-zoom;
+  overflow-wrap: anywhere;
+}
+#shore-portrait-card .verse-overlay-title { display: block; }
+#shore-portrait-card .verse-overlay-lines > p { margin: 0; }
+#shore-portrait-card[data-flow="true"] .verse-overlay-lines { display: block; }
+#shore-portrait-card[data-flow="true"] .verse-overlay-lines > p { display: inline; white-space: normal; }
+#shore-portrait-card .verse-overlay-source a { color: inherit; text-underline-offset: .15em; }
+#shore-portrait-card:is([data-mode="embedded"],[data-mode="scene-gap"]) {
+  position: fixed;
+  margin: 0;
+  max-width: none;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.scene.has-wide-art .art-overlay[data-portrait-card-source="true"] { visibility: hidden !important; }
+@media (orientation: landscape) {
+  #shore-portrait-card:not([data-mode="scene-gap"]) { display: none !important; }
+  #shore-portrait-card .verse-overlay-title { display: none; }
+}
+html:not([lang="ja"]) .scene-art-label[data-art-label="poison-warning"] {
+  font-family: Arial, "Liberation Sans", sans-serif;
+}
+html[lang="en"] #summary :is(th,td) {
+  overflow-wrap: anywhere;
+}

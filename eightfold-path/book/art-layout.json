@@ -1,0 +1,812 @@
+{
+  "schema": 1,
+  "bookId": "eightfold-path",
+  "coordinateBasis": "Percent of the unchanged original-aspect central frame, separately registered for every painting.",
+  "wideSuccessOnly": true,
+  "inscriptions": [
+    {
+      "scene": "03-right-intention",
+      "id": "poison-warning",
+      "left": 32.0,
+      "top": 59.556,
+      "width": 12.5,
+      "safeBox": [
+        25.75,
+        55.556,
+        38.25,
+        63.556
+      ],
+      "kind": "sign",
+      "sizes": {
+        "zh-Hant": 2,
+        "zh-Hans": 2,
+        "en": 2,
+        "ja": 1.8
+      },
+      "text": {
+        "zh-Hant": {
+          "text": "DANGER\nTOXIC",
+          "html": "<span class=\"art-inscription-head\">DANGER</span><span class=\"art-inscription-head\">TOXIC</span>"
+        },
+        "zh-Hans": {
+          "text": "DANGER\nTOXIC",
+          "html": "<span class=\"art-inscription-head\">DANGER</span><span class=\"art-inscription-head\">TOXIC</span>"
+        },
+        "en": {
+          "text": "DANGER\nTOXIC",
+          "html": "<span class=\"art-inscription-head\">DANGER</span><span class=\"art-inscription-head\">TOXIC</span>"
+        },
+        "ja": {
+          "text": "危険・有毒",
+          "html": "<ruby>危険<rt>きけん</rt></ruby>・<ruby>有毒<rt>ゆうどく</rt></ruby>"
+        }
+      },
+      "originalText": "DANGER\nTOXIC",
+      "originalSource": "docs/eightfold-path/assets/03-right-intention.webp",
+      "panel": null,
+      "reason": "Clean real sign surface from reviewed full-frame redraw; preserve skull/red-X symbols."
+    },
+    {
+      "scene": "04-unwholesome-actions",
+      "id": "no-tree-cutting",
+      "left": 39.724000000000004,
+      "top": 27.9105,
+      "width": 11.166000000000004,
+      "safeBox": [
+        34.141,
+        24.627,
+        45.307,
+        31.3
+      ],
+      "kind": "sign",
+      "sizes": {
+        "zh-Hant": 2.2,
+        "zh-Hans": 2.2,
+        "en": 1.8,
+        "ja": 1.8
+      },
+      "text": {
+        "zh-Hant": "禁止砍伐",
+        "zh-Hans": "禁止砍伐",
+        "en": {
+          "text": "No logging",
+          "html": "<span class=\"art-inscription-head\">No logging</span>"
+        },
+        "ja": {
+          "text": "伐採禁止",
+          "html": "<ruby>伐採禁止<rt>ばっさいきんし</rt></ruby>"
+        }
+      },
+      "originalText": "禁止砍伐",
+      "originalSource": "docs/eightfold-path/assets/04-unwholesome-actions.webp",
+      "panel": "tl",
+      "reason": "Clean real sign surface from reviewed full-frame redraw; preserve skull/red-X symbols."
+    }
+  ],
+  "teaching": [
+    {
+      "scene": 2,
+      "overlayId": "right-view",
+      "languages": {
+        "zh-Hant": {
+          "x": 6,
+          "y": 31,
+          "width": 49,
+          "fontFactor": 1,
+          "wrap": false,
+          "compact": false,
+          "planningMode": "fixed-measured"
+        },
+        "zh-Hans": {
+          "x": 6,
+          "y": 31,
+          "width": 49,
+          "fontFactor": 1,
+          "wrap": false,
+          "compact": false,
+          "planningMode": "fixed-measured"
+        },
+        "en": {
+          "x": 6,
+          "y": 31,
+          "width": 49,
+          "fontFactor": 1,
+          "wrap": false,
+          "compact": false,
+          "planningMode": "fixed-measured"
+        },
+        "ja": {
+          "x": 6,
+          "y": 31,
+          "width": 49,
+          "fontFactor": 1,
+          "wrap": false,
+          "compact": false,
+          "planningMode": "fixed-measured"
+        }
+      },
+      "reason": "Wide-only candidate reflow/position from independently measured paper/glyph/core/band/panel geometry; requires actual browser acceptance for all cues.",
+      "planningInput": "english/geometry/recommended-plan.json"
+    },
+    {
+      "scene": 3,
+      "overlayId": "right-intention-topic",
+      "languages": {
+        "zh-Hant": {
+          "x": 1,
+          "y": 16,
+          "width": 41,
+          "wrap": true,
+          "compact": false,
+          "fontFactor": 1,
+          "portrait": {
+            "x": 1,
+            "y": 12,
+            "width": 48
+          }
+        },
+        "zh-Hans": {
+          "x": 1,
+          "y": 16,
+          "width": 41,
+          "wrap": true,
+          "compact": false,
+          "fontFactor": 1,
+          "portrait": {
+            "x": 1,
+            "y": 12,
+            "width": 48
+          }
+        },
+        "en": {
+          "x": 1,
+          "y": 16,
+          "width": 41,
+          "wrap": true,
+          "compact": false,
+          "fontFactor": 0.925,
+          "portrait": {
+            "x": 1,
+            "y": 6,
+            "width": 48
+          }
+        },
+        "ja": {
+          "x": 1,
+          "y": 16,
+          "width": 41,
+          "wrap": true,
+          "compact": false,
+          "fontFactor": 0.85,
+          "portrait": {
+            "x": 1,
+            "y": 12,
+            "width": 48
+          }
+        }
+      },
+      "reason": "Repainted left props lower to reserve a broad quiet teaching zone, preserving natural full terms instead of a narrow right column.",
+      "planningInput": "english/geometry/recommended-plan.json"
+    },
+    {
+      "scene": 4,
+      "overlayId": "unwholesome-tl",
+      "languages": {
+        "zh-Hant": {
+          "x": 17.3,
+          "y": 12,
+          "width": 31.4,
+          "wrap": true,
+          "compact": true,
+          "fontFactor": 1
+        },
+        "zh-Hans": {
+          "x": 17.3,
+          "y": 12,
+          "width": 31.4,
+          "wrap": true,
+          "compact": true,
+          "fontFactor": 1
+        },
+        "en": {
+          "x": 17.3,
+          "y": 13,
+          "width": 31.4,
+          "wrap": true,
+          "compact": true,
+          "fontFactor": 1,
+          "shortLandscape": {
+            "x": 24.2,
+            "y": 19.5,
+            "width": 10.2,
+            "fontFactor": 0.66
+          },
+          "portrait": {
+            "x": 17.3,
+            "y": 1,
+            "width": 31.4
+          }
+        },
+        "ja": {
+          "x": 16.9,
+          "y": 14.8,
+          "width": 31.4,
+          "wrap": true,
+          "compact": true,
+          "fontFactor": 1,
+          "shortLandscape": {
+            "x": 16.9,
+            "y": 16.7,
+            "width": 31.4,
+            "fontFactor": 0.9
+          },
+          "portrait": {
+            "x": 16.9,
+            "y": 1,
+            "width": 31.4
+          }
+        }
+      },
+      "reason": "Compact native-font labels use the quiet strip above the lowered sign; the faithful shorter English term fits one natural row.",
+      "planningInput": "english/geometry/recommended-plan.json"
+    },
+    {
+      "scene": 4,
+      "overlayId": "unwholesome-tr",
+      "languages": {
+        "zh-Hant": {
+          "x": 55,
+          "y": 17.592,
+          "width": 19.332,
+          "fontFactor": 1,
+          "wrap": false,
+          "compact": true,
+          "planningMode": "compact-measured-line-width"
+        },
+        "zh-Hans": {
+          "x": 55,
+          "y": 17.592,
+          "width": 19.332,
+          "fontFactor": 1,
+          "wrap": false,
+          "compact": true,
+          "planningMode": "compact-measured-line-width"
+        },
+        "en": {
+          "x": 50.3,
+          "y": 17.2,
+          "width": 31.4,
+          "fontFactor": 0.95,
+          "wrap": true,
+          "compact": true,
+          "planningMode": "last-resort-permitted-font-and-wrap-estimate"
+        },
+        "ja": {
+          "x": 55,
+          "y": 15.676,
+          "width": 19.336,
+          "fontFactor": 1,
+          "wrap": false,
+          "compact": true,
+          "planningMode": "compact-measured-line-width"
+        }
+      },
+      "reason": "Wide-only candidate reflow/position from independently measured paper/glyph/core/band/panel geometry; requires actual browser acceptance for all cues.",
+      "planningInput": "english/geometry/recommended-plan.json"
+    },
+    {
+      "scene": 4,
+      "overlayId": "unwholesome-bl",
+      "languages": {
+        "zh-Hant": {
+          "x": 18.307,
+          "y": 56.995,
+          "width": 19.332,
+          "fontFactor": 1,
+          "wrap": false,
+          "compact": true,
+          "planningMode": "compact-measured-line-width"
+        },
+        "zh-Hans": {
+          "x": 18.307,
+          "y": 56.995,
+          "width": 19.332,
+          "fontFactor": 1,
+          "wrap": false,
+          "compact": true,
+          "planningMode": "compact-measured-line-width"
+        },
+        "en": {
+          "x": 18.31,
+          "y": 56.95,
+          "width": 31.4,
+          "fontFactor": 1,
+          "wrap": true,
+          "compact": true,
+          "planningMode": "last-resort-permitted-font-and-wrap-estimate"
+        },
+        "ja": {
+          "x": 18.307,
+          "y": 55.079,
+          "width": 19.336,
+          "fontFactor": 1,
+          "wrap": false,
+          "compact": true,
+          "planningMode": "compact-measured-line-width"
+        }
+      },
+      "reason": "Wide-only candidate reflow/position from independently measured paper/glyph/core/band/panel geometry; requires actual browser acceptance for all cues.",
+      "planningInput": "english/geometry/recommended-plan.json"
+    },
+    {
+      "scene": 4,
+      "overlayId": "unwholesome-br",
+      "languages": {
+        "zh-Hant": {
+          "x": 55,
+          "y": 67.697,
+          "width": 10.937,
+          "fontFactor": 1,
+          "wrap": false,
+          "compact": true,
+          "planningMode": "compact-measured-line-width"
+        },
+        "zh-Hans": {
+          "x": 55,
+          "y": 67.697,
+          "width": 10.937,
+          "fontFactor": 1,
+          "wrap": false,
+          "compact": true,
+          "planningMode": "compact-measured-line-width"
+        },
+        "en": {
+          "x": 50.307,
+          "y": 54.627,
+          "width": 16.5,
+          "fontFactor": 1,
+          "wrap": true,
+          "compact": false,
+          "planningMode": "controlled-wrap-estimate"
+        },
+        "ja": {
+          "x": 50.307,
+          "y": 59.509,
+          "width": 16.5,
+          "fontFactor": 0.85,
+          "wrap": true,
+          "compact": false,
+          "planningMode": "last-resort-permitted-font-and-wrap-estimate"
+        }
+      },
+      "reason": "Wide-only candidate reflow/position from independently measured paper/glyph/core/band/panel geometry; requires actual browser acceptance for all cues.",
+      "planningInput": "english/geometry/recommended-plan.json"
+    },
+    {
+      "scene": 5,
+      "overlayId": "right-speech",
+      "languages": {
+        "zh-Hant": {
+          "x": 34.65,
+          "y": 18,
+          "width": 15.1,
+          "wrap": true,
+          "compact": false,
+          "fontFactor": 1
+        },
+        "zh-Hans": {
+          "x": 34.65,
+          "y": 18,
+          "width": 15.1,
+          "wrap": true,
+          "compact": false,
+          "fontFactor": 1
+        },
+        "en": {
+          "x": 34.65,
+          "y": 18,
+          "width": 15.1,
+          "wrap": true,
+          "compact": false,
+          "fontFactor": 0.9,
+          "portrait": {
+            "x": 2,
+            "y": 3,
+            "width": 46
+          },
+          "shortLandscape": {
+            "x": 34.65,
+            "y": 24,
+            "width": 15.1,
+            "fontFactor": 1
+          }
+        },
+        "ja": {
+          "x": 34.65,
+          "y": 18,
+          "width": 15.1,
+          "wrap": true,
+          "compact": false,
+          "fontFactor": 1
+        }
+      },
+      "reason": "Coherently shifted TL pair reserves a wider right column where complete Chinese terms and English words fit at native Chinese/Japanese fonts.",
+      "planningInput": "english/geometry/recommended-plan.json"
+    },
+    {
+      "scene": 5,
+      "overlayId": "right-speech-wholesome",
+      "languages": {
+        "zh-Hant": {
+          "x": 50.474,
+          "y": 14.686,
+          "width": 25.0,
+          "fontFactor": 1,
+          "wrap": true,
+          "compact": false,
+          "planningMode": "controlled-wrap-estimate"
+        },
+        "zh-Hans": {
+          "x": 50.474,
+          "y": 14.686,
+          "width": 25.0,
+          "fontFactor": 1,
+          "wrap": true,
+          "compact": false,
+          "planningMode": "controlled-wrap-estimate"
+        },
+        "en": {
+          "x": 50.474,
+          "y": 17.167,
+          "width": 25.0,
+          "fontFactor": 0.9,
+          "wrap": true,
+          "compact": false,
+          "planningMode": "last-resort-permitted-font-and-wrap-estimate",
+          "portrait": {
+            "x": 50.3,
+            "y": 3,
+            "width": 25.35
+          },
+          "shortLandscape": {
+            "x": 50.3,
+            "y": 24,
+            "width": 25.35,
+            "fontFactor": 0.76
+          }
+        },
+        "ja": {
+          "x": 50.474,
+          "y": 14.686,
+          "width": 25.0,
+          "fontFactor": 0.95,
+          "wrap": true,
+          "compact": false,
+          "planningMode": "last-resort-permitted-font-and-wrap-estimate",
+          "portrait": {
+            "x": 50.3,
+            "y": 3,
+            "width": 25.35
+          },
+          "shortLandscape": {
+            "x": 50.3,
+            "y": 17,
+            "width": 25.35,
+            "fontFactor": 1
+          }
+        }
+      },
+      "reason": "Wide-only candidate reflow/position from independently measured paper/glyph/core/band/panel geometry; requires actual browser acceptance for all cues.",
+      "planningInput": "english/geometry/recommended-plan.json"
+    },
+    {
+      "scene": 6,
+      "overlayId": "right-action-wood",
+      "languages": {
+        "zh-Hant": {
+          "x": 34.65,
+          "y": 18,
+          "width": 15.1,
+          "wrap": true,
+          "compact": false,
+          "fontFactor": 1
+        },
+        "zh-Hans": {
+          "x": 34.65,
+          "y": 18,
+          "width": 15.1,
+          "wrap": true,
+          "compact": false,
+          "fontFactor": 1
+        },
+        "en": {
+          "x": 34.65,
+          "y": 18,
+          "width": 15.1,
+          "wrap": true,
+          "compact": false,
+          "fontFactor": 0.9,
+          "portrait": {
+            "x": 34.65,
+            "y": 1,
+            "width": 15.1
+          },
+          "shortLandscape": {
+            "x": 34.65,
+            "y": 19.5,
+            "width": 15.1,
+            "fontFactor": 0.95
+          }
+        },
+        "ja": {
+          "x": 34.65,
+          "y": 18,
+          "width": 15.1,
+          "wrap": true,
+          "compact": false,
+          "fontFactor": 1
+        }
+      },
+      "reason": "Coherently shifted TL pair reserves a wider right column where complete Chinese terms and English words fit at native Chinese/Japanese fonts.",
+      "planningInput": "english/geometry/recommended-plan.json"
+    },
+    {
+      "scene": 6,
+      "overlayId": "right-action-life",
+      "languages": {
+        "zh-Hant": {
+          "x": 34.65,
+          "y": 18,
+          "width": 15.1,
+          "wrap": true,
+          "compact": false,
+          "fontFactor": 1
+        },
+        "zh-Hans": {
+          "x": 34.65,
+          "y": 18,
+          "width": 15.1,
+          "wrap": true,
+          "compact": false,
+          "fontFactor": 1
+        },
+        "en": {
+          "x": 34.65,
+          "y": 18,
+          "width": 15.1,
+          "wrap": true,
+          "compact": false,
+          "fontFactor": 0.9,
+          "portrait": {
+            "x": 34.65,
+            "y": 1,
+            "width": 15.1
+          },
+          "shortLandscape": {
+            "x": 34.65,
+            "y": 19.5,
+            "width": 15.1,
+            "fontFactor": 0.95
+          }
+        },
+        "ja": {
+          "x": 34.65,
+          "y": 18,
+          "width": 15.1,
+          "wrap": true,
+          "compact": false,
+          "fontFactor": 1
+        }
+      },
+      "reason": "Coherently shifted TL pair reserves a wider right column where complete Chinese terms and English words fit at native Chinese/Japanese fonts.",
+      "planningInput": "english/geometry/recommended-plan.json"
+    },
+    {
+      "scene": 6,
+      "overlayId": "right-action-calm",
+      "languages": {
+        "zh-Hant": {
+          "x": 55,
+          "y": 52,
+          "width": 39,
+          "fontFactor": 1,
+          "wrap": false,
+          "compact": false,
+          "planningMode": "fixed-measured"
+        },
+        "zh-Hans": {
+          "x": 55,
+          "y": 52,
+          "width": 39,
+          "fontFactor": 1,
+          "wrap": false,
+          "compact": false,
+          "planningMode": "fixed-measured"
+        },
+        "en": {
+          "x": 55,
+          "y": 52,
+          "width": 39,
+          "fontFactor": 1,
+          "wrap": false,
+          "compact": false,
+          "planningMode": "fixed-measured",
+          "portrait": {
+            "x": 51,
+            "y": 52,
+            "width": 27.5
+          }
+        },
+        "ja": {
+          "x": 55,
+          "y": 52,
+          "width": 39,
+          "fontFactor": 1,
+          "wrap": false,
+          "compact": false,
+          "planningMode": "fixed-measured"
+        }
+      },
+      "reason": "Wide-only candidate reflow/position from independently measured paper/glyph/core/band/panel geometry; requires actual browser acceptance for all cues.",
+      "planningInput": "english/geometry/recommended-plan.json"
+    },
+    {
+      "scene": 7,
+      "overlayId": "right-action-swans",
+      "languages": {
+        "zh-Hant": {
+          "x": 3,
+          "y": 11.187,
+          "width": 51,
+          "fontFactor": 1,
+          "wrap": false,
+          "compact": false,
+          "planningMode": "fixed-measured"
+        },
+        "zh-Hans": {
+          "x": 3,
+          "y": 11.187,
+          "width": 51,
+          "fontFactor": 1,
+          "wrap": false,
+          "compact": false,
+          "planningMode": "fixed-measured"
+        },
+        "en": {
+          "x": 42.141,
+          "y": 17.167,
+          "width": 23.5,
+          "fontFactor": 1,
+          "wrap": true,
+          "compact": false,
+          "planningMode": "controlled-wrap-estimate"
+        },
+        "ja": {
+          "x": 30.391,
+          "y": 14.686,
+          "width": 27.563,
+          "fontFactor": 1,
+          "wrap": false,
+          "compact": true,
+          "planningMode": "compact-measured-line-width"
+        }
+      },
+      "reason": "Wide-only candidate reflow/position from independently measured paper/glyph/core/band/panel geometry; requires actual browser acceptance for all cues.",
+      "planningInput": "english/geometry/recommended-plan.json"
+    },
+    {
+      "scene": 11,
+      "overlayId": "right-concentration",
+      "x": 4,
+      "y": 26,
+      "width": 26,
+      "reason": "Keep native text/font below the full moon; wide-success positioning only.",
+      "languages": {
+        "en": {
+          "x": 4,
+          "y": 22,
+          "width": 26
+        },
+        "zh-Hant": {},
+        "zh-Hans": {},
+        "ja": {}
+      }
+    },
+    {
+      "scene": 12,
+      "overlayId": "equanimity",
+      "languages": {
+        "zh-Hant": {
+          "x": 4,
+          "y": 17,
+          "width": 14,
+          "compact": true
+        },
+        "zh-Hans": {
+          "x": 4,
+          "y": 17,
+          "width": 14,
+          "compact": true
+        },
+        "en": {
+          "x": 0,
+          "y": 15,
+          "width": 25,
+          "compact": true,
+          "fontFactor": 0.85,
+          "shortLandscape": {
+            "x": 0,
+            "y": 15,
+            "width": 25,
+            "fontFactor": 0.65
+          }
+        },
+        "ja": {
+          "x": 4,
+          "y": 17,
+          "width": 10,
+          "compact": true
+        }
+      },
+      "reason": "Compact English term remains large/readable while clearing the distant stupa and neighboring canonical poem at all caption lengths."
+    },
+    {
+      "scene": 12,
+      "overlayId": "shore-verse",
+      "languages": {
+        "zh-Hant": {
+          "x": 35,
+          "y": 16,
+          "width": 63
+        },
+        "zh-Hans": {
+          "x": 35,
+          "y": 16,
+          "width": 63
+        },
+        "en": {
+          "x": 26,
+          "y": 15,
+          "width": 73,
+          "flowVerse": true,
+          "cardSafeBox": [
+            26,
+            15,
+            99,
+            52
+          ]
+        },
+        "ja": {
+          "x": 26,
+          "y": 15,
+          "width": 73,
+          "flowVerse": true,
+          "cardSafeBox": [
+            26,
+            15,
+            99,
+            52
+          ]
+        }
+      },
+      "reason": "Long translated verse flows naturally through four retained source paragraph nodes, above the cat and right of the stupa, preserving every character and full citation."
+    },
+    {
+      "scene": 10,
+      "overlayId": "right-mindfulness",
+      "languages": {
+        "en": {
+          "x": 4,
+          "y": 15,
+          "width": 63,
+          "compact": true,
+          "fontFactor": 0.9
+        },
+        "zh-Hant": {},
+        "zh-Hans": {},
+        "ja": {}
+      },
+      "reason": "Targeted English sizing stays above the source minimum and clears both long-caption shifts and the cat/wave cores; all native Chinese sizes retained."
+    }
+  ]
+}
