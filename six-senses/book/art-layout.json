@@ -1,0 +1,613 @@
+{
+  "schema": 1,
+  "bookId": "six-senses",
+  "coordinateSystem": "Percent of the unchanged original art-layer, not percent of the full wide JPEG.",
+  "appliesWhen": "Only after the text-free wide plate loads successfully. Pending/error/native fallback restores original authored teaching coordinates and hides localized image inscriptions.",
+  "originalScenesUnchanged": true,
+  "teaching": [
+    {
+      "scene": "tree",
+      "sourceLabel": "癡",
+      "x": 51,
+      "y": 57,
+      "tone": "light",
+      "reason": "The complete redraw places the universal question mark in the original label position; place the teaching term immediately above the thought cloud on the tree trunk."
+    },
+    {
+      "scene": "six",
+      "sourceLabel": "眼界",
+      "x": 8.6377,
+      "y": 13.5,
+      "reason": "Align this teaching column with its corresponding frame in the complete clear hand-drawn redraw; preserve its authored row and word."
+    },
+    {
+      "scene": "six",
+      "sourceLabel": "色界",
+      "x": 8.6377,
+      "y": 20.5,
+      "reason": "Align this teaching column with its corresponding frame in the complete clear hand-drawn redraw; preserve its authored row and word."
+    },
+    {
+      "scene": "six",
+      "sourceLabel": "耳界",
+      "x": 24.5876,
+      "y": 13.5,
+      "reason": "Align this teaching column with its corresponding frame in the complete clear hand-drawn redraw; preserve its authored row and word."
+    },
+    {
+      "scene": "six",
+      "sourceLabel": "聲界",
+      "x": 24.5876,
+      "y": 20.5,
+      "reason": "Align this teaching column with its corresponding frame in the complete clear hand-drawn redraw; preserve its authored row and word."
+    },
+    {
+      "scene": "six",
+      "sourceLabel": "鼻界",
+      "x": 40.7854,
+      "y": 13.5,
+      "reason": "Align this teaching column with its corresponding frame in the complete clear hand-drawn redraw; preserve its authored row and word."
+    },
+    {
+      "scene": "six",
+      "sourceLabel": "香界",
+      "x": 40.7854,
+      "y": 20.5,
+      "reason": "Align this teaching column with its corresponding frame in the complete clear hand-drawn redraw; preserve its authored row and word."
+    },
+    {
+      "scene": "six",
+      "sourceLabel": "舌界",
+      "x": 56.8593,
+      "y": 13.5,
+      "reason": "Align this teaching column with its corresponding frame in the complete clear hand-drawn redraw; preserve its authored row and word."
+    },
+    {
+      "scene": "six",
+      "sourceLabel": "味界",
+      "x": 56.8593,
+      "y": 20.5,
+      "reason": "Align this teaching column with its corresponding frame in the complete clear hand-drawn redraw; preserve its authored row and word."
+    },
+    {
+      "scene": "six",
+      "sourceLabel": "身界",
+      "x": 72.6026,
+      "y": 13.5,
+      "reason": "Align this teaching column with its corresponding frame in the complete clear hand-drawn redraw; preserve its authored row and word."
+    },
+    {
+      "scene": "six",
+      "sourceLabel": "觸界",
+      "x": 72.6026,
+      "y": 20.5,
+      "reason": "Align this teaching column with its corresponding frame in the complete clear hand-drawn redraw; preserve its authored row and word."
+    },
+    {
+      "scene": "six",
+      "sourceLabel": "意界",
+      "x": 89.007,
+      "y": 13.5,
+      "reason": "Align this teaching column with its corresponding frame in the complete clear hand-drawn redraw; preserve its authored row and word."
+    },
+    {
+      "scene": "six",
+      "sourceLabel": "法界",
+      "x": 89.007,
+      "y": 20.5,
+      "reason": "Align this teaching column with its corresponding frame in the complete clear hand-drawn redraw; preserve its authored row and word."
+    },
+    {
+      "scene": "six",
+      "sourceLabel": "眼識界",
+      "x": 8.6377,
+      "y": 39,
+      "reason": "Align this teaching column with its corresponding frame in the complete clear hand-drawn redraw; preserve its authored row and word."
+    },
+    {
+      "scene": "six",
+      "sourceLabel": "耳識界",
+      "x": 24.5876,
+      "y": 39,
+      "reason": "Align this teaching column with its corresponding frame in the complete clear hand-drawn redraw; preserve its authored row and word."
+    },
+    {
+      "scene": "six",
+      "sourceLabel": "鼻識界",
+      "x": 40.7854,
+      "y": 39,
+      "reason": "Align this teaching column with its corresponding frame in the complete clear hand-drawn redraw; preserve its authored row and word."
+    },
+    {
+      "scene": "six",
+      "sourceLabel": "舌識界",
+      "x": 56.8593,
+      "y": 39,
+      "reason": "Align this teaching column with its corresponding frame in the complete clear hand-drawn redraw; preserve its authored row and word."
+    },
+    {
+      "scene": "six",
+      "sourceLabel": "身識界",
+      "x": 72.6026,
+      "y": 39,
+      "reason": "Align this teaching column with its corresponding frame in the complete clear hand-drawn redraw; preserve its authored row and word."
+    },
+    {
+      "scene": "six",
+      "sourceLabel": "意識界",
+      "x": 89.007,
+      "y": 39,
+      "reason": "Align this teaching column with its corresponding frame in the complete clear hand-drawn redraw; preserve its authored row and word."
+    },
+    {
+      "scene": "station",
+      "sourceLabel": "眼站",
+      "x": 17.67589,
+      "y": 16.64306,
+      "safeBox": [
+        10.00495,
+        12.32295,
+        25.34684,
+        20.96318
+      ],
+      "reason": "Center the existing station name on its corresponding clean placard in the full redraw; the fourth original circle was removed at the author’s request."
+    },
+    {
+      "scene": "station",
+      "sourceLabel": "耳站",
+      "x": 39.14489,
+      "y": 16.64306,
+      "safeBox": [
+        31.4257,
+        12.32295,
+        46.86408,
+        20.96318
+      ],
+      "reason": "Center the existing station name on its corresponding clean placard in the full redraw; the fourth original circle was removed at the author’s request."
+    },
+    {
+      "scene": "station",
+      "sourceLabel": "鼻站",
+      "x": 60.75862,
+      "y": 16.64306,
+      "safeBox": [
+        53.03943,
+        12.32295,
+        68.47781,
+        20.96318
+      ],
+      "reason": "Center the existing station name on its corresponding clean placard in the full redraw; the fourth original circle was removed at the author’s request."
+    },
+    {
+      "scene": "station",
+      "sourceLabel": "身站",
+      "x": 82.22762,
+      "y": 16.64306,
+      "safeBox": [
+        74.55667,
+        12.32295,
+        89.89856,
+        20.96318
+      ],
+      "reason": "Center the existing station name on its corresponding clean placard in the full redraw; the fourth original circle was removed at the author’s request."
+    },
+    {
+      "scene": "eye",
+      "sourceLabel": "眼",
+      "x": 6,
+      "y": 27,
+      "reason": "Place the eye term in the clear window beside the eye, leaving the pupil and nose visible."
+    },
+    {
+      "scene": "eye",
+      "sourceLabel": "眼觸生受",
+      "x": 63,
+      "y": 35.8,
+      "reason": "Keep the feeling term below and left of the smile, above the gripping paw in its top-right panel."
+    },
+    {
+      "scene": "ear",
+      "sourceLabel": "耳",
+      "x": 6,
+      "y": 20,
+      "reason": "Place the ear term beside the outer ear, clear of the face and raised student paw."
+    },
+    {
+      "scene": "ear",
+      "sourceLabel": "耳觸生受",
+      "x": 63,
+      "y": 35.8,
+      "reason": "Keep the feeling term below and left of the open mouth and above the clenched fists."
+    },
+    {
+      "scene": "tongue",
+      "sourceLabel": "舌",
+      "x": 24,
+      "y": 45,
+      "reason": "Place the tongue term on the table apron below the extended front paw, preserving the licking action."
+    },
+    {
+      "scene": "mind",
+      "sourceLabel": "法界",
+      "x": 35.5,
+      "y": 33,
+      "reason": "Use the lower grass inside the remembered scene, leaving both friends’ faces and paws visible."
+    },
+    {
+      "scene": "body",
+      "sourceLabel": "身識",
+      "x": 34.5,
+      "y": 20,
+      "reason": "Use the wall and window beside the grandmother’s head, keeping caption avoidance clear of her face and glasses."
+    },
+    {
+      "scene": "body",
+      "sourceLabel": "身",
+      "x": 23,
+      "y": 46,
+      "reason": "Keep the body term below the petting fingers on the golden lap, within the top-left panel."
+    },
+    {
+      "scene": "body",
+      "sourceLabel": "可觸界",
+      "x": 39,
+      "y": 30,
+      "reason": "Use the upper-back and background area beside the gray cat’s face, leaving its face and the petting contact visible."
+    },
+    {
+      "scene": "body",
+      "sourceLabel": "身觸生受",
+      "x": 65,
+      "y": 45.5,
+      "reason": "Use the lower sleeve area, clear of the gray cat’s face and stroking fingers in the top-right panel."
+    }
+  ],
+  "inscriptions": [
+    {
+      "scene": "eye",
+      "id": "eye-love-cartoon",
+      "left": 37.85487467447916,
+      "top": 69.67685185185185,
+      "width": 14.574026150173605,
+      "panel": "bl",
+      "kind": "sign",
+      "safeBox": [
+        30.568172200520838,
+        64.75740740740741,
+        45.14219835069444,
+        74.59629629629629
+      ],
+      "sizes": {
+        "zh-Hant": 3.1,
+        "zh-Hans": 3.1,
+        "en": 1.9,
+        "ja": 2.05
+      },
+      "reason": "Localized inscription fitted inside its corresponding clean speech/thought/ribbon area in the author-authorized complete redraw."
+    },
+    {
+      "scene": "eye",
+      "id": "eye-one-more",
+      "left": 91.29317762586805,
+      "top": 66.7398148148148,
+      "width": 8.744042968749998,
+      "panel": "br",
+      "kind": "sign",
+      "safeBox": [
+        86.92115614149304,
+        61.23333333333334,
+        95.66519911024305,
+        72.2462962962963
+      ],
+      "sizes": {
+        "zh-Hant": 3.1,
+        "zh-Hans": 3.1,
+        "en": 1.9,
+        "ja": 2.05
+      },
+      "reason": "Localized inscription fitted inside its corresponding clean speech/thought/ribbon area in the author-authorized complete redraw."
+    },
+    {
+      "scene": "ear",
+      "id": "ear-likes-me",
+      "left": 37.61198459201388,
+      "top": 70.65648148148148,
+      "width": 18.946668836805546,
+      "panel": "bl",
+      "kind": "glow",
+      "safeBox": [
+        28.13865017361111,
+        65.83981481481483,
+        47.08531901041666,
+        75.47407407407407
+      ],
+      "sizes": {
+        "zh-Hant": 2.4,
+        "zh-Hans": 2.4,
+        "en": 1.9,
+        "ja": 1.5
+      },
+      "reason": "Localized inscription fitted inside its corresponding clean speech/thought/ribbon area in the author-authorized complete redraw."
+    },
+    {
+      "scene": "ear",
+      "id": "ear-dislikes-me",
+      "left": 62.04759657118056,
+      "top": 63.72222222222222,
+      "width": 15.156713867187499,
+      "panel": "br",
+      "kind": "sign",
+      "safeBox": [
+        54.46955023871528,
+        58.53981481481482,
+        69.62626410590278,
+        68.90555555555555
+      ],
+      "sizes": {
+        "zh-Hant": 3.1,
+        "zh-Hans": 3.1,
+        "en": 1.9,
+        "ja": 2.05
+      },
+      "reason": "Localized inscription fitted inside its corresponding clean speech/thought/ribbon area in the author-authorized complete redraw."
+    },
+    {
+      "scene": "nose",
+      "id": "nose-favourite-scent",
+      "left": 36.786407,
+      "top": 64.890741,
+      "width": 15.934459,
+      "panel": "bl",
+      "kind": "sign",
+      "safeBox": [
+        28.818867,
+        58.832407,
+        44.753326,
+        70.949074
+      ],
+      "sizes": {
+        "zh-Hant": 3.1,
+        "zh-Hans": 3.1,
+        "en": 1.9,
+        "ja": 2.05
+      },
+      "reason": "Localized inscription fitted inside its corresponding clean speech/thought/ribbon area in the author-authorized complete redraw."
+    },
+    {
+      "scene": "nose",
+      "id": "nose-why-wither",
+      "left": 65.302696,
+      "top": 64.817593,
+      "width": 16.225803,
+      "panel": "br",
+      "kind": "sign",
+      "safeBox": [
+        57.189795,
+        58.832407,
+        73.415598,
+        70.802778
+      ],
+      "sizes": {
+        "zh-Hant": 3.1,
+        "zh-Hans": 3.1,
+        "en": 1.9,
+        "ja": 2.05
+      },
+      "reason": "Localized inscription fitted inside its corresponding clean speech/thought/ribbon area in the author-authorized complete redraw."
+    },
+    {
+      "scene": "tongue",
+      "id": "tongue-save-cake",
+      "left": 62.0506,
+      "top": 65.2778,
+      "width": 14.8,
+      "panel": "br",
+      "kind": "sign",
+      "safeBox": [
+        54.5966,
+        60.6481,
+        69.5046,
+        69.9074
+      ],
+      "sizes": {
+        "zh-Hant": 2.4,
+        "zh-Hans": 2.4,
+        "en": 1.5,
+        "ja": 1.3
+      },
+      "reason": "Localized inscription fitted inside its corresponding clean speech/thought/ribbon area in the author-authorized complete redraw."
+    },
+    {
+      "scene": "body",
+      "id": "body-remember-warmth",
+      "left": 91.63297526041667,
+      "top": 70.78055555555555,
+      "width": 14.86599121093751,
+      "panel": "br",
+      "kind": "glow",
+      "safeBox": [
+        84.20029025607639,
+        66.09907407407407,
+        99.0662814670139,
+        75.46111111111111
+      ],
+      "sizes": {
+        "zh-Hant": 2.8,
+        "zh-Hans": 2.8,
+        "en": 1.7,
+        "ja": 2.05
+      },
+      "reason": "Localized inscription fitted inside its corresponding clean speech/thought/ribbon area in the author-authorized complete redraw."
+    },
+    {
+      "scene": "mind",
+      "id": "mind-best-friend",
+      "left": 35.32906629774305,
+      "top": 71.24074074074073,
+      "width": 11.853160264756948,
+      "panel": "bl",
+      "kind": "sign",
+      "safeBox": [
+        29.40217556423611,
+        69.19722222222222,
+        41.255335828993054,
+        73.28425925925927
+      ],
+      "sizes": {
+        "zh-Hant": 2,
+        "zh-Hans": 2.2,
+        "en": 2,
+        "ja": 1.7
+      },
+      "reason": "Localized inscription fitted inside its corresponding clean speech/thought/ribbon area in the author-authorized complete redraw."
+    },
+    {
+      "scene": "mind",
+      "id": "mind-why-separate",
+      "left": 90.56450737847221,
+      "top": 64.37962962962962,
+      "width": 11.172943793402771,
+      "panel": "br",
+      "kind": "sign",
+      "safeBox": [
+        84.97803548177083,
+        57.81018518518519,
+        96.1509792751736,
+        70.94907407407408
+      ],
+      "sizes": {
+        "zh-Hant": 2.1,
+        "zh-Hans": 2.1,
+        "en": 1.55,
+        "ja": 1.7
+      },
+      "reason": "Localized inscription fitted inside its corresponding clean speech/thought/ribbon area in the author-authorized complete redraw."
+    },
+    {
+      "scene": "happy",
+      "id": "happy-best-friend",
+      "left": 20.795833333333334,
+      "top": 24.598518518518517,
+      "width": 10.182760416666667,
+      "kind": "sign",
+      "safeBox": [
+        15.704479166666665,
+        22.043796296296296,
+        25.887239583333333,
+        27.153240740740742
+      ],
+      "sizes": {
+        "zh-Hant": 1.25,
+        "zh-Hans": 1.4,
+        "en": 1.25,
+        "ja": 1.2
+      },
+      "reason": "Localized inscription fitted inside its corresponding clean speech/thought/ribbon area in the author-authorized complete redraw."
+    },
+    {
+      "scene": "happy",
+      "id": "happy-cartoon",
+      "left": 54.96916666666666,
+      "top": 22.846759259259258,
+      "width": 6.191093749999996,
+      "kind": "sign",
+      "safeBox": [
+        51.87364583333333,
+        17.226296296296297,
+        58.06473958333333,
+        28.46712962962963
+      ],
+      "sizes": {
+        "zh-Hant": 1.8,
+        "zh-Hans": 2.2,
+        "en": 1.8,
+        "ja": 1.6
+      },
+      "reason": "Localized inscription fitted inside its corresponding clean speech/thought/ribbon area in the author-authorized complete redraw."
+    },
+    {
+      "scene": "collage",
+      "id": "collage-remember",
+      "left": 38.68354166666666,
+      "top": 29.19703703703703,
+      "width": 21.248854166666664,
+      "kind": "glow",
+      "safeBox": [
+        28.059114583333333,
+        26.569351851851852,
+        49.30796875,
+        31.824814814814818
+      ],
+      "sizes": {
+        "zh-Hant": 1.95,
+        "zh-Hans": 3.1,
+        "en": 1.95,
+        "ja": 2.1
+      },
+      "reason": "Localized inscription fitted inside its corresponding clean speech/thought/ribbon area in the author-authorized complete redraw."
+    },
+    {
+      "scene": "collage",
+      "id": "collage-disappear",
+      "left": 63.02614583333334,
+      "top": 23.576666666666664,
+      "width": 13.107552083333331,
+      "kind": "sign",
+      "safeBox": [
+        56.47234375,
+        17.956203703703704,
+        69.57989583333332,
+        29.19703703703703
+      ],
+      "sizes": {
+        "zh-Hant": 1.9,
+        "zh-Hans": 3.1,
+        "en": 1.9,
+        "ja": 2.05
+      },
+      "reason": "Localized inscription fitted inside its corresponding clean speech/thought/ribbon area in the author-authorized complete redraw."
+    },
+    {
+      "scene": "collage",
+      "id": "collage-teacher",
+      "left": 12.061406249999997,
+      "top": 65.5474074074074,
+      "width": 17.50385416666667,
+      "kind": "sign",
+      "safeBox": [
+        3.309479166666665,
+        57.81018518518519,
+        20.813333333333333,
+        73.28462962962963
+      ],
+      "sizes": {
+        "zh-Hant": 1.9,
+        "zh-Hans": 3.1,
+        "en": 1.9,
+        "ja": 2.05
+      },
+      "reason": "Localized inscription fitted inside its corresponding clean speech/thought/ribbon area in the author-authorized complete redraw."
+    },
+    {
+      "scene": "collage",
+      "id": "collage-episode",
+      "left": 62.74119791666667,
+      "top": 47.591203703703705,
+      "width": 11.56067708333333,
+      "kind": "sign",
+      "safeBox": [
+        56.960833333333326,
+        41.60583333333334,
+        68.52151041666666,
+        53.576666666666675
+      ],
+      "sizes": {
+        "zh-Hant": 1.9,
+        "zh-Hans": 3.1,
+        "en": 1.9,
+        "ja": 2.05
+      },
+      "reason": "Localized inscription fitted inside its corresponding clean speech/thought/ribbon area in the author-authorized complete redraw."
+    }
+  ]
+}

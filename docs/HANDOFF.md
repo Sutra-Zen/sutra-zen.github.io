@@ -1,3 +1,14 @@
+## 2026-12-08 — 第 03 本《六處》四語／清楚手繪寬版（PR 待審閱，未合併）
+
+- `six-senses/book/` 完成繁體中文、简体中文、English、日本語，維持 16 幕／115 頁；繁中原句、經文、相對連結、原始圖片與來源分頁資料不變。第 04 本尚未開始。
+- 依作者核准，以整張清楚手繪重畫取代早期的原圖中央像素鎖定製程；13 張交付 2612×1080，主角／故事留於原比例中央區。修正桌面遮擋、舌處背條、眼處多餘窗簾、黑板木框、車站圓圈與四語留字區；16 處刻字改網頁疊字，日文加振假名。十個教學標示僅在新版寬圖使用衍生定位避開五官／手部，載入失敗恢復原圖定位；六張四格圖文字同步變暗，連續遮暗消除左右亮接線。
+- 巴利平行經引文逐字採英文 Sujato／SuttaCentral CC0、日文関西パーリ語実習会／SuttaCentral CC BY-NC-ND 3.0（完整署名）；《心經》英日文沿用已核可《五陰》範本並連 SAT。`sources.json`、`art-layout.json`、`artwork-provenance.json` 保留來源、衍生字區與實際原生／交付製程。交付採 progressive JPEG90／4:4:4，不宣稱原生 2612 或無損 JPEG。
+- 遊戲只補《六處》四語登錄／書名與設定提示；地圖、尋路、存檔、其他讀本、舊遊戲、SEO 與 Google 驗證檔未改。詳見 [GAME_ANTIGRAVITY_HANDOFF.md](GAME_ANTIGRAVITY_HANDOFF.md) 最上方。
+- 驗證：四語 × 兩種指定橫式尺寸 × 115 頁，`920/920` 全通；另 16 個互動／語言案例、128+22 個 fallback 快照、6 個直式案例、204 個同 DOM 視窗變化快照均通過，零程式／載入／疊字及已檢查重要部位遮擋問題。原典逐字比對、13 張新圖的位元製程重建、原圖保留、語法與 SEO／Google SHA 檢查通過。結果記於 `six-senses/book/validation.json`；實體 iPhone／iPad Safari 尚未測試。
+- 分支 `feat/six-senses-multilingual-wide` 基於 `main` `487a346ce3b4d258f4d73572c3a0efc8cb1a66e4`；以 PR 供作者確認，不自行合併或發布。
+
+---
+
 # `game_antigravity/` 改版 v2.3（2026-12-07）
 
 > 專屬完整交接與歷次改版紀錄已集中於 [GAME_ANTIGRAVITY_HANDOFF.md](GAME_ANTIGRAVITY_HANDOFF.md)；**剩餘 12 本繪本（03～14）多國語＋寬圖接手技術規範已獨立整理於 [MULTILINGUAL_BOOKS_HANDOFF.md](MULTILINGUAL_BOOKS_HANDOFF.md)**。
