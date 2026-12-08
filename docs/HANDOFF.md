@@ -1,3 +1,11 @@
+## 2026-12-08 — 作者授權《六處》直接發布
+
+- 作者最新指示「先直接上線讓我看」取代本輪原先的「PR 待確認、先不合併」。[PR #180](https://github.com/Sutra-Zen/sutra-zen.github.io/pull/180) 已合併至 `main`，產品 merge commit 為 `f25839f9b988b8e52aa75a52ce9c357a664fa799`；產品檔案與已通過驗證的 `635e17f5274e2c81220393b77cd81e5ffd7a0620` 完全相同。
+- 發布入口為 <https://sutra-zen.github.io/game_antigravity/>，維持既有 main-root GitHub Pages 發布方式；本次產品部署記錄為 [Pages run 47995463289](https://github.com/Sutra-Zen/sutra-zen.github.io/actions/runs/47995463289)。實際平台狀態以該 run 為準，本段只記錄已確認的授權與合併事實，不將發出部署視為正式站驗證完成。
+- 本次後續提交僅補交接文件；《六處》原 115 頁／四語／13 張寬圖與 `validation.json` 驗證記錄均不變。第 04 本未開始。
+
+---
+
 ## 2026-12-08 — 第 03 本《六處》四語／清楚手繪寬版（PR 待審閱，未合併）
 
 - `six-senses/book/` 完成繁體中文、简体中文、English、日本語，維持 16 幕／115 頁；繁中原句、經文、相對連結、原始圖片與來源分頁資料不變。第 04 本尚未開始。
