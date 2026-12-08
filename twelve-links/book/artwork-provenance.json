@@ -1,0 +1,1852 @@
+{
+  "schema": 1,
+  "bookId": "twelve-links",
+  "pageCount": 77,
+  "widePlates": 17,
+  "artworkPolicy": "Original assets untouched; clear hand-drawn whole-frame redraws approved as continuation of Six Senses, with all story focus centered for iPad. No source text is baked into the new plates.",
+  "nativeResolutionDisclosure": "Record each generated PNG native size separately from 2612x1080 JPEG delivery. A normal image resampling step does not claim new native detail or losslessness.",
+  "scene11VariantMapping": {
+    "originalVariant": "../assets/scene-11-right-dark.webp",
+    "wideBase": "images/wide/scene-11-wide.jpg",
+    "behavior": "Use same clean new base and DOM right-half dim mask only after successfulwide load; retain originalasset for fallback. No extra generated variant.",
+    "dividerCenterArtworkPixels": 1306,
+    "dividerCenterPercent": 50,
+    "dividerIvorySolidPixelColumnsInclusive": [
+      1298,
+      1313
+    ]
+  },
+  "assets": [
+    {
+      "scene": 1,
+      "key": "scene-01",
+      "sourcePath": "twelve-links/assets/scene-01.webp",
+      "sourceSHA256": "4f51c8d834a0e487660fdfa4edbd130157e283b7f9b344fd0e840ae54c511843",
+      "sourceNativeSize": [
+        1920,
+        1072
+      ],
+      "rawArtifact": "/workspace/generated_images/exec-bac815f0-5600-4e9c-8631-6b0d28e9e8e6.png",
+      "rawSHA256": "b622f5dbf7011a4952a4d6ba9367d47ab76baef3df78d14ca01de74cf46c0228",
+      "generatedNativeSize": [
+        1951,
+        806
+      ],
+      "cropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "deliveryPath": "twelve-links/book/images/wide/scene-01-wide.jpg",
+      "deliverySHA256": "8c4d659e466e0377e3b26e419bab6347f82a5fdcd1d79f9a9c60d6614ce8fe46",
+      "deliverySize": [
+        2612,
+        1080
+      ],
+      "bytes": 961603,
+      "encoding": {
+        "format": "JPEG",
+        "quality": 90,
+        "progressive": true,
+        "subsampling": "4:4:4"
+      },
+      "method": "Author-approved whole-frame imagegen redraw; documented crop, Lanczos resize and JPEG encoding only. No pasted original center, semantic pixel painting, sharpening or blurred wing compositing. 2612x1080 is delivery size, not a native or lossless claim.",
+      "promptArtifact": "/workspace/artifacts/twelve-links-multilingual/art-early/scene-01-round3.prompt.txt",
+      "promptSHA256": "d48f872608757bae15d55daca657c515aca3a3d152146a846e48ec6b99153189",
+      "styleReference": "six-senses/book/images/wide/tongue-wide.jpg",
+      "styleReferenceSHA256": "3cbe5ff1f2bef42cd47dca3c382bee5025993bb689a8af0d10c89da6a40b9046",
+      "references": [
+        "/workspace/generated_images/exec-61b6390c-8816-4289-8f96-5a29cab4e2a8.png"
+      ],
+      "sourceAspectRatio": 1.791044776119403,
+      "storyFocus": "Important characters and story objects fit within the original-source-aspect centered view; panorama wings contain environment.",
+      "review": {
+        "sourceViewed": true,
+        "rawViewed": true,
+        "deliveryViewed": true,
+        "centralViewed": true,
+        "anatomyAndOcclusionInspected": true,
+        "noBakedLinguisticText": true,
+        "noCompositeSeams": true,
+        "storyAndPrincipalSubjectsInCentralCrop": true,
+        "independentSemanticReviewPassed": true
+      },
+      "criticalRegions": [
+        {
+          "id": "playful-kittens",
+          "percentXYXY": [
+            0.983,
+            73,
+            12.19,
+            86.5
+          ]
+        },
+        {
+          "id": "young-pair",
+          "percentXYXY": [
+            16.242,
+            70.4,
+            30.15,
+            88
+          ]
+        },
+        {
+          "id": "parent-family",
+          "percentXYXY": [
+            32.986,
+            61.2,
+            51.08,
+            88
+          ]
+        },
+        {
+          "id": "elderly-pair-cane",
+          "percentXYXY": [
+            53.916,
+            66.8,
+            67.824,
+            88
+          ]
+        },
+        {
+          "id": "mourning-cat-and-primary-grave",
+          "percentXYXY": [
+            71.2,
+            70.7,
+            85.379,
+            88
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 2,
+      "key": "scene-02",
+      "sourcePath": "twelve-links/assets/scene-02.webp",
+      "sourceSHA256": "ff6111acfe31de50d8043d40c1192221feda203d8846e165804108afea0406a7",
+      "sourceNativeSize": [
+        1376,
+        768
+      ],
+      "rawArtifact": "/workspace/generated_images/exec-ea17d01e-f328-4624-9cea-ff5864697499.png",
+      "rawSHA256": "dfa6fabe790d3c3288ed289dbf8dd4d99d947ecfebc9ce500f87a75688f14a9f",
+      "generatedNativeSize": [
+        1951,
+        806
+      ],
+      "cropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "deliveryPath": "twelve-links/book/images/wide/scene-02-wide.jpg",
+      "deliverySHA256": "d8ab6f48f3acaee374be6dbb2ed642977b9c012e1556a58ebdd67338c6fac2c0",
+      "deliverySize": [
+        2612,
+        1080
+      ],
+      "bytes": 1126431,
+      "encoding": {
+        "format": "JPEG",
+        "quality": 90,
+        "progressive": true,
+        "subsampling": "4:4:4"
+      },
+      "method": "Author-approved whole-frame imagegen redraw; documented crop, Lanczos resize and JPEG encoding only. No pasted original center, semantic pixel painting, sharpening or blurred wing compositing. 2612x1080 is delivery size, not a native or lossless claim.",
+      "promptArtifact": "/workspace/artifacts/twelve-links-multilingual/art-early/scene-02-round1.prompt.txt",
+      "promptSHA256": "4b79176e6d1a3f99728a8f220e3c3629c1bde3e794217cd7669b43dea1928b20",
+      "styleReference": "six-senses/book/images/wide/tongue-wide.jpg",
+      "styleReferenceSHA256": "3cbe5ff1f2bef42cd47dca3c382bee5025993bb689a8af0d10c89da6a40b9046",
+      "references": null,
+      "sourceAspectRatio": 1.7916666666666667,
+      "storyFocus": "Important characters and story objects fit within the original-source-aspect centered view; panorama wings contain environment.",
+      "review": {
+        "sourceViewed": true,
+        "rawViewed": true,
+        "deliveryViewed": true,
+        "centralViewed": true,
+        "anatomyAndOcclusionInspected": true,
+        "noBakedLinguisticText": true,
+        "noCompositeSeams": true,
+        "storyAndPrincipalSubjectsInCentralCrop": true,
+        "independentSemanticReviewPassed": true
+      },
+      "criticalRegions": [
+        {
+          "id": "old-cat-face",
+          "percentXYXY": [
+            20.438,
+            41.5,
+            38.526,
+            62.3
+          ]
+        },
+        {
+          "id": "orange-relative-face",
+          "percentXYXY": [
+            43.926,
+            33,
+            57.154,
+            59.4
+          ]
+        },
+        {
+          "id": "cream-relative-face",
+          "percentXYXY": [
+            59.449,
+            39,
+            71.058,
+            66
+          ]
+        },
+        {
+          "id": "gray-relative-face",
+          "percentXYXY": [
+            74.298,
+            48,
+            86.312,
+            69
+          ]
+        },
+        {
+          "id": "old-cat-paws",
+          "percentXYXY": [
+            30.427,
+            57,
+            42.846,
+            75
+          ]
+        },
+        {
+          "id": "orange-relative-paws",
+          "percentXYXY": [
+            44.466,
+            55.7,
+            53.78,
+            63.9
+          ]
+        },
+        {
+          "id": "cream-relative-paws",
+          "percentXYXY": [
+            59.449,
+            64.2,
+            67.008,
+            70.0
+          ]
+        },
+        {
+          "id": "flower-and-gray-paws",
+          "percentXYXY": [
+            69.708,
+            62.3,
+            80.507,
+            75.1
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 3,
+      "key": "scene-03",
+      "sourcePath": "twelve-links/assets/scene-03.webp",
+      "sourceSHA256": "38a6e7d1d07b83ed331116a0d7f50305c0aa2341d6b8f5aed809b57bb587643d",
+      "sourceNativeSize": [
+        1920,
+        1072
+      ],
+      "rawArtifact": "/workspace/generated_images/exec-3192358f-0f53-42ed-92d9-3e5a9ae0ed6c.png",
+      "rawSHA256": "3c9df0c6aea8c19f2076dceedbe50494060b4def2dcfab37461e0bec9e906cc1",
+      "generatedNativeSize": [
+        1951,
+        806
+      ],
+      "cropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "deliveryPath": "twelve-links/book/images/wide/scene-03-wide.jpg",
+      "deliverySHA256": "fdb89d692f99c1a155ec60ef5823ff29261acac05c333e8655c61321a9ac4277",
+      "deliverySize": [
+        2612,
+        1080
+      ],
+      "bytes": 982166,
+      "encoding": {
+        "format": "JPEG",
+        "quality": 90,
+        "progressive": true,
+        "subsampling": "4:4:4"
+      },
+      "method": "Author-approved whole-frame imagegen redraw; documented crop, Lanczos resize and JPEG encoding only. No pasted original center, semantic pixel painting, sharpening or blurred wing compositing. 2612x1080 is delivery size, not a native or lossless claim.",
+      "promptArtifact": "/workspace/artifacts/twelve-links-multilingual/art-early/scene-03-round2.prompt.txt",
+      "promptSHA256": "357aadaf00ccd94979f3111b57c04bf12bd21964b5df2e1246663e01ea68da40",
+      "styleReference": "six-senses/book/images/wide/tongue-wide.jpg",
+      "styleReferenceSHA256": "3cbe5ff1f2bef42cd47dca3c382bee5025993bb689a8af0d10c89da6a40b9046",
+      "references": [
+        "/workspace/generated_images/exec-ccd1c24c-8405-459a-b542-ab90e4062733.png"
+      ],
+      "sourceAspectRatio": 1.791044776119403,
+      "storyFocus": "Important characters and story objects fit within the original-source-aspect centered view; panorama wings contain environment.",
+      "review": {
+        "sourceViewed": true,
+        "rawViewed": true,
+        "deliveryViewed": true,
+        "centralViewed": true,
+        "anatomyAndOcclusionInspected": true,
+        "noBakedLinguisticText": true,
+        "noCompositeSeams": true,
+        "storyAndPrincipalSubjectsInCentralCrop": true,
+        "independentSemanticReviewPassed": true
+      },
+      "criticalRegions": [
+        {
+          "id": "mother-face",
+          "percentXYXY": [
+            41.223,
+            21.1,
+            63.233,
+            47.7
+          ]
+        },
+        {
+          "id": "doctor-face",
+          "percentXYXY": [
+            18.942,
+            36,
+            32.581,
+            57.2
+          ]
+        },
+        {
+          "id": "nurse-face",
+          "percentXYXY": [
+            68.905,
+            22.2,
+            87.81,
+            49.8
+          ]
+        },
+        {
+          "id": "mother-left-paw",
+          "percentXYXY": [
+            36.497,
+            42.1,
+            43.248,
+            50.5
+          ]
+        },
+        {
+          "id": "mother-right-paw",
+          "percentXYXY": [
+            54.186,
+            48.8,
+            62.423,
+            62.0
+          ]
+        },
+        {
+          "id": "doctor-paws",
+          "percentXYXY": [
+            25.019,
+            51,
+            36.497,
+            66.5
+          ]
+        },
+        {
+          "id": "nurse-support-paw",
+          "percentXYXY": [
+            58.642,
+            47.6,
+            64.314,
+            55.4
+          ]
+        },
+        {
+          "id": "nurse-front-paw",
+          "percentXYXY": [
+            72.416,
+            52.5,
+            78.357,
+            64
+          ]
+        },
+        {
+          "id": "mother-feet",
+          "percentXYXY": [
+            21.643,
+            68.9,
+            57.967,
+            86.7
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 4,
+      "key": "scene-04",
+      "sourcePath": "twelve-links/assets/scene-04.webp",
+      "sourceSHA256": "9a65c3269c9307bfeff38268c60e6371a7a265e850a91fbdfbf910d665a86279",
+      "sourceNativeSize": [
+        1920,
+        1072
+      ],
+      "rawArtifact": "/workspace/generated_images/exec-6305379d-d1e1-499e-affa-a21b1d113ed4.png",
+      "rawSHA256": "5db0ba03080296010b855fa3f0abe09291b55b38dc27b991a657f70d17c2eb2f",
+      "generatedNativeSize": [
+        1950,
+        807
+      ],
+      "cropXYXY": [
+        0,
+        0,
+        1950,
+        806
+      ],
+      "deliveryPath": "twelve-links/book/images/wide/scene-04-wide.jpg",
+      "deliverySHA256": "d6b583b2ff36888cc0ecb17b6142140a8b0cd3dadc046ff40682bce7ea535d46",
+      "deliverySize": [
+        2612,
+        1080
+      ],
+      "bytes": 1036859,
+      "encoding": {
+        "format": "JPEG",
+        "quality": 90,
+        "progressive": true,
+        "subsampling": "4:4:4"
+      },
+      "method": "Author-approved whole-frame imagegen redraw; documented crop, Lanczos resize and JPEG encoding only. No pasted original center, semantic pixel painting, sharpening or blurred wing compositing. 2612x1080 is delivery size, not a native or lossless claim.",
+      "promptArtifact": "/workspace/artifacts/twelve-links-multilingual/art-early/scene-04-round1.prompt.txt",
+      "promptSHA256": "09757896c4a0a4ef732c21fe21d8c54992310a5e43b3791462a859bf918eafcd",
+      "styleReference": "six-senses/book/images/wide/tongue-wide.jpg",
+      "styleReferenceSHA256": "3cbe5ff1f2bef42cd47dca3c382bee5025993bb689a8af0d10c89da6a40b9046",
+      "references": null,
+      "sourceAspectRatio": 1.791044776119403,
+      "storyFocus": "Important characters and story objects fit within the original-source-aspect centered view; panorama wings contain environment.",
+      "review": {
+        "sourceViewed": true,
+        "rawViewed": true,
+        "deliveryViewed": true,
+        "centralViewed": true,
+        "anatomyAndOcclusionInspected": true,
+        "noBakedLinguisticText": true,
+        "noCompositeSeams": true,
+        "storyAndPrincipalSubjectsInCentralCrop": true,
+        "independentSemanticReviewPassed": true
+      },
+      "criticalRegions": [
+        {
+          "id": "pregnant-cat-face",
+          "percentXYXY": [
+            52.431,
+            10.9,
+            73.226,
+            37.1
+          ]
+        },
+        {
+          "id": "pregnant-belly-and-paws",
+          "percentXYXY": [
+            40.953,
+            44.2,
+            71.335,
+            72
+          ]
+        },
+        {
+          "id": "pregnant-cat-hind-paws",
+          "percentXYXY": [
+            37.172,
+            79.3,
+            56.077,
+            95
+          ]
+        },
+        {
+          "id": "side-table-mug",
+          "percentXYXY": [
+            28.8,
+            46,
+            38.792,
+            61.2
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 5,
+      "key": "scene-05",
+      "sourcePath": "twelve-links/assets/scene-05.webp",
+      "sourceSHA256": "2cc88db7e69d0fd37e5fb5c09c3d5478c27e7c447b0aa3475908d37d3504e705",
+      "sourceNativeSize": [
+        1920,
+        1072
+      ],
+      "rawArtifact": "/workspace/generated_images/exec-5dd81ac9-28f8-49ef-b0d9-821f45593303.png",
+      "rawSHA256": "2f14e01550931248e487909a181a6b4d3d3a3f9f3a51cbb374e778dc12e355a9",
+      "generatedNativeSize": [
+        1951,
+        806
+      ],
+      "cropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "deliveryPath": "twelve-links/book/images/wide/scene-05-wide.jpg",
+      "deliverySHA256": "5e7bd9d1ddf19cdcdda9a3083962759b3b51ff70d5f96dbd6c3abc47b53b8f2f",
+      "deliverySize": [
+        2612,
+        1080
+      ],
+      "bytes": 1332685,
+      "encoding": {
+        "format": "JPEG",
+        "quality": 90,
+        "progressive": true,
+        "subsampling": "4:4:4"
+      },
+      "method": "Author-approved whole-frame imagegen redraw; documented crop, Lanczos resize and JPEG encoding only. No pasted original center, semantic pixel painting, sharpening or blurred wing compositing. 2612x1080 is delivery size, not a native or lossless claim.",
+      "promptArtifact": "/workspace/artifacts/twelve-links-multilingual/art-early/scene-05-round1.prompt.txt",
+      "promptSHA256": "6e61948603b8cef5202dd19739ab7ba2838862f751cc2807b437e1cb4a7fd5a3",
+      "styleReference": "six-senses/book/images/wide/tongue-wide.jpg",
+      "styleReferenceSHA256": "3cbe5ff1f2bef42cd47dca3c382bee5025993bb689a8af0d10c89da6a40b9046",
+      "references": null,
+      "sourceAspectRatio": 1.791044776119403,
+      "storyFocus": "Important characters and story objects fit within the original-source-aspect centered view; panorama wings contain environment.",
+      "review": {
+        "sourceViewed": true,
+        "rawViewed": true,
+        "deliveryViewed": true,
+        "centralViewed": true,
+        "anatomyAndOcclusionInspected": true,
+        "noBakedLinguisticText": true,
+        "noCompositeSeams": true,
+        "storyAndPrincipalSubjectsInCentralCrop": true,
+        "independentSemanticReviewPassed": true
+      },
+      "criticalRegions": [
+        {
+          "id": "monkey-face",
+          "percentXYXY": [
+            39.737,
+            33.7,
+            59.047,
+            60
+          ]
+        },
+        {
+          "id": "upper-fruit-grip",
+          "percentXYXY": [
+            72.821,
+            19.6,
+            82.003,
+            35.8
+          ]
+        },
+        {
+          "id": "cradling-fruit-hand",
+          "percentXYXY": [
+            46.219,
+            66.9,
+            55.671,
+            78.9
+          ]
+        },
+        {
+          "id": "monkey-feet",
+          "percentXYXY": [
+            48.245,
+            82.2,
+            57.022,
+            93.3
+          ]
+        },
+        {
+          "id": "grasped-target-orange",
+          "percentXYXY": [
+            76.062,
+            15.9,
+            86.189,
+            35.5
+          ]
+        },
+        {
+          "id": "fruit-basket",
+          "percentXYXY": [
+            10.705,
+            61,
+            33.796,
+            90.7
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 6,
+      "key": "scene-06",
+      "sourcePath": "twelve-links/assets/scene-06.webp",
+      "sourceSHA256": "fa68670819f4be98334eaaabe9d3b93e59de6cdc804d22e3eff603a89f9a1d29",
+      "sourceNativeSize": [
+        1920,
+        1072
+      ],
+      "rawArtifact": "/workspace/generated_images/exec-c1dfddd3-af0b-4a0a-8deb-b9fae408ec5a.png",
+      "rawSHA256": "a86fc376d46542723d2a3f5c942e90405ce58558458b57d45b5ff6876bfccdec",
+      "generatedNativeSize": [
+        1951,
+        806
+      ],
+      "cropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "deliveryPath": "twelve-links/book/images/wide/scene-06-wide.jpg",
+      "deliverySHA256": "297acea64fbdaba26a6a62d023bf892637e434e1542d34948c071ea77fdbbdd5",
+      "deliverySize": [
+        2612,
+        1080
+      ],
+      "bytes": 1140011,
+      "encoding": {
+        "format": "JPEG",
+        "quality": 90,
+        "progressive": true,
+        "subsampling": "4:4:4"
+      },
+      "method": "Author-approved whole-frame imagegen redraw; documented crop, Lanczos resize and JPEG encoding only. No pasted original center, semantic pixel painting, sharpening or blurred wing compositing. 2612x1080 is delivery size, not a native or lossless claim.",
+      "promptArtifact": "/workspace/artifacts/twelve-links-multilingual/art-early/scene-06-round1.prompt.txt",
+      "promptSHA256": "6e1b6683639968074620f1227ccb425699c50812b4f8baca2c29522f2f2924ce",
+      "styleReference": "six-senses/book/images/wide/tongue-wide.jpg",
+      "styleReferenceSHA256": "3cbe5ff1f2bef42cd47dca3c382bee5025993bb689a8af0d10c89da6a40b9046",
+      "references": null,
+      "sourceAspectRatio": 1.791044776119403,
+      "storyFocus": "Important characters and story objects fit within the original-source-aspect centered view; panorama wings contain environment.",
+      "review": {
+        "sourceViewed": true,
+        "rawViewed": true,
+        "deliveryViewed": true,
+        "centralViewed": true,
+        "anatomyAndOcclusionInspected": true,
+        "noBakedLinguisticText": true,
+        "noCompositeSeams": true,
+        "storyAndPrincipalSubjectsInCentralCrop": true,
+        "independentSemanticReviewPassed": true
+      },
+      "criticalRegions": [
+        {
+          "id": "drinking-cat-face",
+          "percentXYXY": [
+            43.788,
+            17.9,
+            74.306,
+            56
+          ]
+        },
+        {
+          "id": "raised-cup-and-paw",
+          "percentXYXY": [
+            38.252,
+            40.6,
+            49.595,
+            56.9
+          ]
+        },
+        {
+          "id": "resting-tabletop-paw",
+          "percentXYXY": [
+            57.562,
+            71.1,
+            70.93,
+            83.4
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 7,
+      "key": "scene-07",
+      "sourcePath": "twelve-links/assets/scene-07.webp",
+      "sourceSHA256": "2f2441648ded164c88547797aee3c18657849003c05dc029346405132886f86d",
+      "sourceNativeSize": [
+        1920,
+        1072
+      ],
+      "rawArtifact": "/workspace/generated_images/exec-08e7bc9c-5aa3-44bb-86f5-23b7095fcd25.png",
+      "rawSHA256": "b47d516a26474cde161797ff9b519e56f788295eeafd7db086f16ba7d367cb8f",
+      "generatedNativeSize": [
+        1951,
+        806
+      ],
+      "cropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "deliveryPath": "twelve-links/book/images/wide/scene-07-wide.jpg",
+      "deliverySHA256": "fde97655762dfcf2ea6bf1083463e67ec0367e3ca57384690ba944d79b9717ff",
+      "deliverySize": [
+        2612,
+        1080
+      ],
+      "bytes": 885069,
+      "encoding": {
+        "format": "JPEG",
+        "quality": 90,
+        "progressive": true,
+        "subsampling": "4:4:4"
+      },
+      "method": "Author-approved whole-frame imagegen redraw; documented crop, Lanczos resize and JPEG encoding only. No pasted original center, semantic pixel painting, sharpening or blurred wing compositing. 2612x1080 is delivery size, not a native or lossless claim.",
+      "promptArtifact": "/workspace/artifacts/twelve-links-multilingual/art-early/scene-07-round1.prompt.txt",
+      "promptSHA256": "7a000fa3aeaabbeaa79f319b99b17581f6ccdcafea54a885ca953ef436a9c02e",
+      "styleReference": "six-senses/book/images/wide/tongue-wide.jpg",
+      "styleReferenceSHA256": "3cbe5ff1f2bef42cd47dca3c382bee5025993bb689a8af0d10c89da6a40b9046",
+      "references": null,
+      "sourceAspectRatio": 1.791044776119403,
+      "storyFocus": "Important characters and story objects fit within the original-source-aspect centered view; panorama wings contain environment.",
+      "review": {
+        "sourceViewed": true,
+        "rawViewed": true,
+        "deliveryViewed": true,
+        "centralViewed": true,
+        "anatomyAndOcclusionInspected": true,
+        "noBakedLinguisticText": true,
+        "noCompositeSeams": true,
+        "storyAndPrincipalSubjectsInCentralCrop": true,
+        "independentSemanticReviewPassed": true
+      },
+      "criticalRegions": [
+        {
+          "id": "crying-face-and-paws",
+          "percentXYXY": [
+            32.986,
+            20.2,
+            71.47,
+            71
+          ]
+        },
+        {
+          "id": "arrow",
+          "percentXYXY": [
+            8.95,
+            20,
+            38.117,
+            43.2
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 8,
+      "key": "scene-08",
+      "sourcePath": "twelve-links/assets/scene-08.webp",
+      "sourceSHA256": "3b60969a6a3a3c7df30e3bf28cbc84dd1e7e51fecbb8fb60319c35e83977c84e",
+      "sourceNativeSize": [
+        1920,
+        1072
+      ],
+      "rawArtifact": "/workspace/generated_images/exec-a455c929-6442-4205-9392-561b28944d08.png",
+      "rawSHA256": "b84e24f72dd75804552749358bede07a71388bbbf0f98b1754eed46d271fcc44",
+      "generatedNativeSize": [
+        1951,
+        806
+      ],
+      "cropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "deliveryPath": "twelve-links/book/images/wide/scene-08-wide.jpg",
+      "deliverySHA256": "7b9a01bdaecdf2500b7885ffd546c17a364ae9ed7823c27e670ec63a3ab8cd9c",
+      "deliverySize": [
+        2612,
+        1080
+      ],
+      "bytes": 1161403,
+      "encoding": {
+        "format": "JPEG",
+        "quality": 90,
+        "progressive": true,
+        "subsampling": "4:4:4"
+      },
+      "method": "Author-approved whole-frame imagegen redraw; documented crop, Lanczos resize and JPEG encoding only. No pasted original center, semantic pixel painting, sharpening or blurred wing compositing. 2612x1080 is delivery size, not a native or lossless claim.",
+      "promptArtifact": "/workspace/artifacts/twelve-links-multilingual/art-early/scene-08-round1.prompt.txt",
+      "promptSHA256": "b26ecc3996a965c34310f0c0ba02bc0ed23978a39b1a38a5492a861510f06f3d",
+      "styleReference": "six-senses/book/images/wide/tongue-wide.jpg",
+      "styleReferenceSHA256": "3cbe5ff1f2bef42cd47dca3c382bee5025993bb689a8af0d10c89da6a40b9046",
+      "references": null,
+      "sourceAspectRatio": 1.791044776119403,
+      "storyFocus": "Important characters and story objects fit within the original-source-aspect centered view; panorama wings contain environment.",
+      "review": {
+        "sourceViewed": true,
+        "rawViewed": true,
+        "deliveryViewed": true,
+        "centralViewed": true,
+        "anatomyAndOcclusionInspected": true,
+        "noBakedLinguisticText": true,
+        "noCompositeSeams": true,
+        "storyAndPrincipalSubjectsInCentralCrop": true,
+        "independentSemanticReviewPassed": true
+      },
+      "criticalRegions": [
+        {
+          "id": "orange-cat-back-of-head",
+          "percentXYXY": [
+            31.23,
+            30,
+            48.11,
+            54.7
+          ]
+        },
+        {
+          "id": "cream-cat-back-of-head",
+          "percentXYXY": [
+            51.62,
+            33.7,
+            66.879,
+            57
+          ]
+        },
+        {
+          "id": "joined-paws",
+          "percentXYXY": [
+            47.434,
+            68.7,
+            52.161,
+            77.9
+          ]
+        },
+        {
+          "id": "feet",
+          "percentXYXY": [
+            34.336,
+            87.3,
+            65.664,
+            94.4
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 9,
+      "key": "scene-09",
+      "sourcePath": "twelve-links/assets/scene-09.webp",
+      "sourceSHA256": "233fdbd3913421e277ba4e90edd7bc2f32e13ed5d1c5e9e20473cb3425e322ac",
+      "sourceNativeSize": [
+        1536,
+        857
+      ],
+      "rawArtifact": "/workspace/generated_images/exec-9a1fdbb1-30c2-421d-a84d-8cc9df4127b2.png",
+      "rawSHA256": "5d9110fdf90627e5ec6725268927bf9ebf01b426f250875e9d3d37ecd481afdd",
+      "generatedNativeSize": [
+        1951,
+        806
+      ],
+      "cropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "deliveryPath": "twelve-links/book/images/wide/scene-09-wide.jpg",
+      "deliverySHA256": "752af7484fe2c85c5618e8dbc89880ed74c435fdd18cab441516675dd1d0fd72",
+      "deliverySize": [
+        2612,
+        1080
+      ],
+      "bytes": 888322,
+      "encoding": {
+        "format": "JPEG",
+        "quality": 90,
+        "progressive": true,
+        "subsampling": "4:4:4"
+      },
+      "method": "Author-approved whole-frame imagegen redraw; documented crop, Lanczos resize and JPEG encoding only. No pasted original center, semantic pixel painting, sharpening or blurred wing compositing. 2612x1080 is delivery size, not a native or lossless claim.",
+      "promptArtifact": "/workspace/artifacts/twelve-links-multilingual/art-late/scene-09-round2.prompt.txt",
+      "promptSHA256": "301ae853bc2804d24c1c9bf24ea67f7b359ec2ba8e2c3f9a1d659c610a21e4b8",
+      "styleReference": "six-senses/book/images/wide/tongue-wide.jpg",
+      "styleReferenceSHA256": "3cbe5ff1f2bef42cd47dca3c382bee5025993bb689a8af0d10c89da6a40b9046",
+      "references": "/workspace/sutrazen-map/six-senses/book/images/wide/tongue-wide.jpg",
+      "sourceAspectRatio": 1.7922987164527422,
+      "storyFocus": "Important characters and story objects fit within the original-source-aspect centered view; panorama wings contain environment.",
+      "review": {
+        "sourceViewed": true,
+        "rawViewed": true,
+        "fullViewed": true,
+        "centralViewed": true,
+        "textFree": true,
+        "narrativePreserved": true,
+        "anatomyAndOcclusionInspected": true,
+        "allStoryObjectsInsideCentralCrop": true,
+        "windowCount": 6
+      },
+      "criticalRegions": [
+        {
+          "id": "six-window-story-row",
+          "percentXYXY": [
+            10.117,
+            19.907,
+            90.503,
+            46.852
+          ]
+        },
+        {
+          "id": "seated-kitten-body",
+          "percentXYXY": [
+            41.166,
+            49.537,
+            60.487,
+            95.833
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 10,
+      "key": "scene-10",
+      "sourcePath": "twelve-links/assets/scene-10.webp",
+      "sourceSHA256": "d331bef405e0765b3206db291d801ad52e65052d5f1627fca908f002e660ffe2",
+      "sourceNativeSize": [
+        1376,
+        768
+      ],
+      "rawArtifact": "/workspace/generated_images/exec-3c5330bc-6125-4d30-bb81-410042b7034e.png",
+      "rawSHA256": "716b510329cd068e9d68921c225ae830720b09b12d90448bddb9056f12e1b2d3",
+      "generatedNativeSize": [
+        1951,
+        806
+      ],
+      "cropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "deliveryPath": "twelve-links/book/images/wide/scene-10-wide.jpg",
+      "deliverySHA256": "85631ed059358cae2b0249d89694981015435e0e240ca16091ef7708a02dfb61",
+      "deliverySize": [
+        2612,
+        1080
+      ],
+      "bytes": 1186639,
+      "encoding": {
+        "format": "JPEG",
+        "quality": 90,
+        "progressive": true,
+        "subsampling": "4:4:4"
+      },
+      "method": "Author-approved whole-frame imagegen redraw; documented crop, Lanczos resize and JPEG encoding only. No pasted original center, semantic pixel painting, sharpening or blurred wing compositing. 2612x1080 is delivery size, not a native or lossless claim.",
+      "promptArtifact": "/workspace/artifacts/twelve-links-multilingual/art-late/scene-10-round2.prompt.txt",
+      "promptSHA256": "2cadf9c6fc9deac46a41228655e4bbbcc3551d4db9c353d56858b151027fe840",
+      "styleReference": "six-senses/book/images/wide/tongue-wide.jpg",
+      "styleReferenceSHA256": "3cbe5ff1f2bef42cd47dca3c382bee5025993bb689a8af0d10c89da6a40b9046",
+      "references": "/workspace/sutrazen-map/six-senses/book/images/wide/tongue-wide.jpg",
+      "sourceAspectRatio": 1.7916666666666667,
+      "storyFocus": "Important characters and story objects fit within the original-source-aspect centered view; panorama wings contain environment.",
+      "review": {
+        "sourceViewed": true,
+        "rawViewed": true,
+        "fullViewed": true,
+        "centralViewed": true,
+        "textFree": true,
+        "narrativePreserved": true,
+        "anatomyAndOcclusionInspected": true,
+        "allStoryObjectsInsideCentralCrop": true,
+        "oarCount": 1,
+        "bothPawsGripSameContinuousShaft": true
+      },
+      "criticalRegions": [
+        {
+          "id": "orange-kitten-face",
+          "percentXYXY": [
+            24.574,
+            35.463,
+            39.974,
+            54.722
+          ]
+        },
+        {
+          "id": "orange-near-paw",
+          "percentXYXY": [
+            21.525,
+            56.667,
+            27.209,
+            62.5
+          ]
+        },
+        {
+          "id": "orange-other-paw",
+          "percentXYXY": [
+            27.726,
+            60.741,
+            33.256,
+            66.019
+          ]
+        },
+        {
+          "id": "gray-rower-face",
+          "percentXYXY": [
+            62.093,
+            21.759,
+            75.478,
+            36.019
+          ]
+        },
+        {
+          "id": "gray-upper-oar-grip",
+          "percentXYXY": [
+            54.341,
+            40.185,
+            60.026,
+            48.333
+          ]
+        },
+        {
+          "id": "gray-lower-oar-grip",
+          "percentXYXY": [
+            63.127,
+            49.537,
+            69.69,
+            57.593
+          ]
+        },
+        {
+          "id": "oar-blade",
+          "percentXYXY": [
+            79.664,
+            68.056,
+            90.775,
+            78.704
+          ]
+        },
+        {
+          "id": "bow-timber-core",
+          "percentXYXY": [
+            17.494,
+            66.296,
+            24.367,
+            80.278
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 11,
+      "key": "scene-11",
+      "sourcePath": "twelve-links/assets/scene-11.webp",
+      "sourceSHA256": "9caac3bb8ccc464903ec8f9194c5bc2c2d0ab81fcbbd33ebb641d456e6103b95",
+      "sourceNativeSize": [
+        1920,
+        1072
+      ],
+      "rawArtifact": "/workspace/generated_images/exec-1eb2cb9a-41f3-4b18-bac1-15bf74e9d851.png",
+      "rawSHA256": "efc22e075951a4f7a4215dbe3f91f2999212ca042645df18cd3110c5810da36c",
+      "generatedNativeSize": [
+        1951,
+        806
+      ],
+      "cropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "deliveryPath": "twelve-links/book/images/wide/scene-11-wide.jpg",
+      "deliverySHA256": "c625493d7ece3e1fe5455a521867083db6f5f427bd9295614fdd8e04d50a0365",
+      "deliverySize": [
+        2612,
+        1080
+      ],
+      "bytes": 1230200,
+      "encoding": {
+        "format": "JPEG",
+        "quality": 90,
+        "progressive": true,
+        "subsampling": "4:4:4"
+      },
+      "method": "Author-approved whole-frame imagegen redraw; documented crop, Lanczos resize and JPEG encoding only. No pasted original center, semantic pixel painting, sharpening or blurred wing compositing. 2612x1080 is delivery size, not a native or lossless claim.",
+      "promptArtifact": "/workspace/artifacts/twelve-links-multilingual/art-late/scene-11-round1.prompt.txt",
+      "promptSHA256": "0cd02022cd21efb7d24ac6b37689f12a3277aae774ae336fecc3ebba83eed1d5",
+      "styleReference": "six-senses/book/images/wide/tongue-wide.jpg",
+      "styleReferenceSHA256": "3cbe5ff1f2bef42cd47dca3c382bee5025993bb689a8af0d10c89da6a40b9046",
+      "references": "/workspace/sutrazen-map/six-senses/book/images/wide/tongue-wide.jpg",
+      "sourceAspectRatio": 1.791044776119403,
+      "storyFocus": "Important characters and story objects fit within the original-source-aspect centered view; panorama wings contain environment.",
+      "review": {
+        "sourceViewed": true,
+        "rawViewed": true,
+        "fullViewed": true,
+        "centralViewed": true,
+        "textFree": true,
+        "narrativePreserved": true,
+        "anatomyAndOcclusionInspected": true,
+        "allStoryObjectsInsideCentralCrop": true,
+        "panelCount": 2,
+        "onlyOneCentralDivider": true
+      },
+      "criticalRegions": [
+        {
+          "id": "left-monkey-head",
+          "percentXYXY": [
+            20.274,
+            30.37,
+            35.731,
+            53.981
+          ]
+        },
+        {
+          "id": "left-branch-grip",
+          "percentXYXY": [
+            8.59,
+            17.407,
+            15.363,
+            26.019
+          ]
+        },
+        {
+          "id": "left-reaching-hand",
+          "percentXYXY": [
+            37.386,
+            55.741,
+            44.003,
+            64.352
+          ]
+        },
+        {
+          "id": "left-feet",
+          "percentXYXY": [
+            15.983,
+            75.0,
+            25.547,
+            85.833
+          ]
+        },
+        {
+          "id": "left-tail-top",
+          "percentXYXY": [
+            7.039,
+            38.333,
+            14.019,
+            46.759
+          ]
+        },
+        {
+          "id": "right-monkey-head",
+          "percentXYXY": [
+            68.042,
+            29.722,
+            84.689,
+            51.389
+          ]
+        },
+        {
+          "id": "right-branch-grip",
+          "percentXYXY": [
+            88.566,
+            24.815,
+            93.788,
+            32.037
+          ]
+        },
+        {
+          "id": "right-reaching-hand",
+          "percentXYXY": [
+            84.844,
+            49.352,
+            91.565,
+            57.963
+          ]
+        },
+        {
+          "id": "right-feet",
+          "percentXYXY": [
+            56.669,
+            69.352,
+            68.559,
+            77.037
+          ]
+        },
+        {
+          "id": "right-monkey-tail-tip",
+          "percentXYXY": [
+            56.8,
+            41.4,
+            59.5,
+            44.1
+          ]
+        },
+        {
+          "id": "right-monkey-tail-top-curve",
+          "percentXYXY": [
+            58.2,
+            39.4,
+            61.7,
+            42.8
+          ]
+        },
+        {
+          "id": "right-monkey-tail-upper-stem",
+          "percentXYXY": [
+            61.1,
+            42.6,
+            63.2,
+            49.4
+          ]
+        },
+        {
+          "id": "right-monkey-tail-middle-stem",
+          "percentXYXY": [
+            60.7,
+            49.1,
+            62.6,
+            55.5
+          ]
+        },
+        {
+          "id": "right-monkey-tail-lower-bend",
+          "percentXYXY": [
+            61.4,
+            55.3,
+            64.9,
+            60.1
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 12,
+      "key": "scene-12",
+      "sourcePath": "twelve-links/assets/scene-12.webp",
+      "sourceSHA256": "e123b4465f767cfa635ea448ea8ea1453a7775558a179a944001b315ce64c348",
+      "sourceNativeSize": [
+        1920,
+        1072
+      ],
+      "rawArtifact": "/workspace/generated_images/exec-f1c04cfb-269c-4180-9acb-579ddcafbc32.png",
+      "rawSHA256": "16f79d156e94daf637a46d1bf17a04e0c7acb8cd3ce482640fbb5af57d9bac4c",
+      "generatedNativeSize": [
+        1951,
+        806
+      ],
+      "cropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "deliveryPath": "twelve-links/book/images/wide/scene-12-wide.jpg",
+      "deliverySHA256": "04e862aaf63ae6c81d7de36c726c74cdf2b40562c0a48ef3c32df4d735b3795b",
+      "deliverySize": [
+        2612,
+        1080
+      ],
+      "bytes": 1164676,
+      "encoding": {
+        "format": "JPEG",
+        "quality": 90,
+        "progressive": true,
+        "subsampling": "4:4:4"
+      },
+      "method": "Author-approved whole-frame imagegen redraw; documented crop, Lanczos resize and JPEG encoding only. No pasted original center, semantic pixel painting, sharpening or blurred wing compositing. 2612x1080 is delivery size, not a native or lossless claim.",
+      "promptArtifact": "/workspace/artifacts/twelve-links-multilingual/art-late/scene-12-round1.prompt.txt",
+      "promptSHA256": "da30c30bb396e45d446dab301c32a9bac1bdc0b337d4e37c0aa58277c90b360c",
+      "styleReference": "six-senses/book/images/wide/tongue-wide.jpg",
+      "styleReferenceSHA256": "3cbe5ff1f2bef42cd47dca3c382bee5025993bb689a8af0d10c89da6a40b9046",
+      "references": "/workspace/sutrazen-map/six-senses/book/images/wide/tongue-wide.jpg",
+      "sourceAspectRatio": 1.791044776119403,
+      "storyFocus": "Important characters and story objects fit within the original-source-aspect centered view; panorama wings contain environment.",
+      "review": {
+        "sourceViewed": true,
+        "rawViewed": true,
+        "fullViewed": true,
+        "centralViewed": true,
+        "textFree": true,
+        "narrativePreserved": true,
+        "anatomyAndOcclusionInspected": true,
+        "allStoryObjectsInsideCentralCrop": true
+      },
+      "criticalRegions": [
+        {
+          "id": "potter-face",
+          "percentXYXY": [
+            44.882,
+            26.944,
+            69.387,
+            45.093
+          ]
+        },
+        {
+          "id": "left-pot-grip",
+          "percentXYXY": [
+            40.074,
+            46.574,
+            46.071,
+            59.259
+          ]
+        },
+        {
+          "id": "right-pot-grip",
+          "percentXYXY": [
+            51.241,
+            48.704,
+            62.459,
+            60.463
+          ]
+        },
+        {
+          "id": "clay-vessel-core",
+          "percentXYXY": [
+            41.47,
+            52.5,
+            57.341,
+            73.148
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 13,
+      "key": "scene-13",
+      "sourcePath": "twelve-links/assets/scene-13.webp",
+      "sourceSHA256": "8fdee53fe1415f058d7fd6efca5e2b4545dcd5b66485a2c42d29e52eed26f8ca",
+      "sourceNativeSize": [
+        1376,
+        768
+      ],
+      "rawArtifact": "/workspace/generated_images/exec-793f338a-25bf-4ba1-ae24-8a4777e42f10.png",
+      "rawSHA256": "768826986115f1067b972216616801589900356e032e168a97ba06f799c10fb4",
+      "generatedNativeSize": [
+        1951,
+        806
+      ],
+      "cropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "deliveryPath": "twelve-links/book/images/wide/scene-13-wide.jpg",
+      "deliverySHA256": "f125a8b1d2d0e4cf53bd504f3ec276bc67db77fb830b21e4c523d8b9daccf12a",
+      "deliverySize": [
+        2612,
+        1080
+      ],
+      "bytes": 1184147,
+      "encoding": {
+        "format": "JPEG",
+        "quality": 90,
+        "progressive": true,
+        "subsampling": "4:4:4"
+      },
+      "method": "Author-approved whole-frame imagegen redraw; documented crop, Lanczos resize and JPEG encoding only. No pasted original center, semantic pixel painting, sharpening or blurred wing compositing. 2612x1080 is delivery size, not a native or lossless claim.",
+      "promptArtifact": "/workspace/artifacts/twelve-links-multilingual/art-late/scene-13-round1.prompt.txt",
+      "promptSHA256": "5c69e4fa58241199cf6beb8f3ae0d36309308ae28fe147acc478948cef647cb8",
+      "styleReference": "six-senses/book/images/wide/tongue-wide.jpg",
+      "styleReferenceSHA256": "3cbe5ff1f2bef42cd47dca3c382bee5025993bb689a8af0d10c89da6a40b9046",
+      "references": "/workspace/sutrazen-map/six-senses/book/images/wide/tongue-wide.jpg",
+      "sourceAspectRatio": 1.7916666666666667,
+      "storyFocus": "Important characters and story objects fit within the original-source-aspect centered view; panorama wings contain environment.",
+      "review": {
+        "sourceViewed": true,
+        "rawViewed": true,
+        "fullViewed": true,
+        "centralViewed": true,
+        "textFree": true,
+        "narrativePreserved": true,
+        "anatomyAndOcclusionInspected": true,
+        "allStoryObjectsInsideCentralCrop": true
+      },
+      "criticalRegions": [
+        {
+          "id": "blindfolded-kitten-face",
+          "percentXYXY": [
+            43.178,
+            23.426,
+            71.085,
+            46.389
+          ]
+        },
+        {
+          "id": "cane-grip",
+          "percentXYXY": [
+            39.096,
+            57.037,
+            45.556,
+            66.296
+          ]
+        },
+        {
+          "id": "other-paw",
+          "percentXYXY": [
+            60.853,
+            62.593,
+            65.711,
+            70.648
+          ]
+        },
+        {
+          "id": "walking-feet",
+          "percentXYXY": [
+            49.432,
+            78.889,
+            64.987,
+            88.796
+          ]
+        },
+        {
+          "id": "cane-ground-tip",
+          "percentXYXY": [
+            19.561,
+            85.556,
+            24.729,
+            94.074
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 14,
+      "key": "scene-14",
+      "sourcePath": "twelve-links/assets/scene-14.webp",
+      "sourceSHA256": "386c322718203f9975c71ccf49fe4f643ae7204214dd6e2ae25ea74b1a448fdc",
+      "sourceNativeSize": [
+        1376,
+        768
+      ],
+      "rawArtifact": "/workspace/generated_images/exec-f779dd64-c5aa-436d-84a8-bcd2400de387.png",
+      "rawSHA256": "f017db52267b3af85fb3e332d5e49dc451e41102c2a904e398236119e553e7c5",
+      "generatedNativeSize": [
+        1931,
+        814
+      ],
+      "cropXYXY": [
+        0,
+        8,
+        1931,
+        806
+      ],
+      "deliveryPath": "twelve-links/book/images/wide/scene-14-wide.jpg",
+      "deliverySHA256": "5099399e08cf5b5ea239d8704f7b1941a411524cf91400a6481c03b3fbe66b5e",
+      "deliverySize": [
+        2612,
+        1080
+      ],
+      "bytes": 1145515,
+      "encoding": {
+        "format": "JPEG",
+        "quality": 90,
+        "progressive": true,
+        "subsampling": "4:4:4"
+      },
+      "method": "Author-approved whole-frame imagegen redraw; documented crop, Lanczos resize and JPEG encoding only. No pasted original center, semantic pixel painting, sharpening or blurred wing compositing. 2612x1080 is delivery size, not a native or lossless claim.",
+      "promptArtifact": "/workspace/artifacts/twelve-links-multilingual/japanese/art/scene-14-round1.prompt.txt",
+      "promptSHA256": "d8dc3eab5a95e1c7985ab9734fad0ce8684ab35566d4a57713266bc52680035d",
+      "styleReference": "six-senses/book/images/wide/tongue-wide.jpg",
+      "styleReferenceSHA256": "3cbe5ff1f2bef42cd47dca3c382bee5025993bb689a8af0d10c89da6a40b9046",
+      "references": {
+        "scene": 13,
+        "path": "/workspace/generated_images/exec-793f338a-25bf-4ba1-ae24-8a4777e42f10.png",
+        "sha256": "768826986115f1067b972216616801589900356e032e168a97ba06f799c10fb4",
+        "purpose": "Match forest, character model, blue collar and gold bell from approved earlier scene; remove blindfold/cane/questionmarks for scene14."
+      },
+      "sourceAspectRatio": 1.7916666666666667,
+      "storyFocus": "Important characters and story objects fit within the original-source-aspect centered view; panorama wings contain environment.",
+      "review": {
+        "sourceViewed": true,
+        "rawViewed": true,
+        "fullViewed": true,
+        "centralViewed": true,
+        "styleViewed": true,
+        "semanticReview": "Matched approved scene13 forest/tabby/collar continuity; removed entireblindfold,knot,cane/questionmarks; openeyesandnormalfreepaw. No bakedtext."
+      },
+      "criticalRegions": [
+        {
+          "id": "face",
+          "percentXYXY": [
+            43.000359963976834,
+            17.794486215538846,
+            66.76815242132645,
+            44.11027568922306
+          ]
+        },
+        {
+          "id": "front-paw",
+          "percentXYXY": [
+            37.75746456897325,
+            51.629072681704265,
+            47.19467627997972,
+            62.28070175438597
+          ]
+        },
+        {
+          "id": "back-paw",
+          "percentXYXY": [
+            61.87478338598977,
+            61.02756892230577,
+            67.11767878099337,
+            71.05263157894737
+          ]
+        },
+        {
+          "id": "walking-feet",
+          "percentXYXY": [
+            48.59278171864734,
+            80.45112781954889,
+            65.71957334232575,
+            89.2230576441103
+          ]
+        },
+        {
+          "id": "full-tail",
+          "percentXYXY": [
+            67.46720514066027,
+            41.60401002506266,
+            76.20536413233293,
+            72.30576441102757
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 15,
+      "key": "scene-15",
+      "sourcePath": "twelve-links/assets/scene-15.webp",
+      "sourceSHA256": "0b3388a102bef755628f8c3cd8e6c3d6c0a6e3bd363284d78861f9b2e2c487ee",
+      "sourceNativeSize": [
+        1376,
+        768
+      ],
+      "rawArtifact": "/workspace/generated_images/exec-7dcff454-7e0c-4594-a701-c978fb79bb00.png",
+      "rawSHA256": "3ed2f3676bb6c814d61e8f9ba99a6e78b5787e8cbf607c0eaaf20f851f2b2ac1",
+      "generatedNativeSize": [
+        1876,
+        838
+      ],
+      "cropXYXY": [
+        0,
+        31,
+        1876,
+        807
+      ],
+      "deliveryPath": "twelve-links/book/images/wide/scene-15-wide.jpg",
+      "deliverySHA256": "b82f3e87767a3bdad84cce3062b05fdfe8e2f4736d93d5a342fd661c94e79ff9",
+      "deliverySize": [
+        2612,
+        1080
+      ],
+      "bytes": 864039,
+      "encoding": {
+        "format": "JPEG",
+        "quality": 90,
+        "progressive": true,
+        "subsampling": "4:4:4"
+      },
+      "method": "Author-approved whole-frame imagegen redraw; documented crop, Lanczos resize and JPEG encoding only. No pasted original center, semantic pixel painting, sharpening or blurred wing compositing. 2612x1080 is delivery size, not a native or lossless claim.",
+      "promptArtifact": "/workspace/artifacts/twelve-links-multilingual/japanese/art/scene-15-round1.prompt.txt",
+      "promptSHA256": "f6969eca3ea33db33bdb6a0c2937f0ce1d6c5d54452bd8b2e6db2acb851313a7",
+      "styleReference": "six-senses/book/images/wide/tongue-wide.jpg",
+      "styleReferenceSHA256": "3cbe5ff1f2bef42cd47dca3c382bee5025993bb689a8af0d10c89da6a40b9046",
+      "references": "/workspace/sutrazen-map/six-senses/book/images/wide/tongue-wide.jpg",
+      "sourceAspectRatio": 1.7916666666666667,
+      "storyFocus": "Important characters and story objects fit within the original-source-aspect centered view; panorama wings contain environment.",
+      "review": {
+        "sourceViewed": true,
+        "rawViewed": true,
+        "fullViewed": true,
+        "centralViewed": true,
+        "styleViewed": true,
+        "semanticReview": "Exactlyone brownmonkey withnaturaljoinedhands,crossedfeet/onedefinedtail; exacttwo redX symbolsoverlefttree/rightbranch; allredXsandmonkeyinsidecentralcrop. No bakedtext."
+      },
+      "criticalRegions": [
+        {
+          "id": "monkey-face",
+          "percentXYXY": [
+            41.17540756902089,
+            37.886597938144334,
+            58.08476994870608,
+            56.57216494845361
+          ]
+        },
+        {
+          "id": "monkey-hands",
+          "percentXYXY": [
+            44.053596910243904,
+            75.9020618556701,
+            57.005448945747446,
+            84.92268041237114
+          ]
+        },
+        {
+          "id": "monkey-feet",
+          "percentXYXY": [
+            40.45586023371515,
+            85.56701030927836,
+            59.16409095166472,
+            93.55670103092784
+          ]
+        },
+        {
+          "id": "left-red-X",
+          "percentXYXY": [
+            5.917588139039024,
+            6.314432989690721,
+            27.863781865864475,
+            44.97422680412372
+          ]
+        },
+        {
+          "id": "right-red-X",
+          "percentXYXY": [
+            73.91481132543264,
+            6.314432989690721,
+            96.22077871991097,
+            43.68556701030928
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 16,
+      "key": "scene-16",
+      "sourcePath": "twelve-links/assets/scene-16-corrected.png",
+      "sourceSHA256": "37eac77c6d3c56c29a28da1ff53a08ab319d30bedfade602c82f7d0f2e4d54f2",
+      "sourceNativeSize": [
+        1679,
+        937
+      ],
+      "rawArtifact": "/workspace/generated_images/exec-c509e27e-5f54-4a85-9c80-a426d09721be.png",
+      "rawSHA256": "e3cf3c216b410373045a252228c64e3aa47870b2524c33dffc135cfcafd2b3ef",
+      "generatedNativeSize": [
+        1928,
+        816
+      ],
+      "cropXYXY": [
+        0,
+        9,
+        1928,
+        806
+      ],
+      "deliveryPath": "twelve-links/book/images/wide/scene-16-wide.jpg",
+      "deliverySHA256": "bfc2274163400d1d3b0254333483ce0f1576fb0fbfc1df3fc9665c162d7e98d3",
+      "deliverySize": [
+        2612,
+        1080
+      ],
+      "bytes": 1110485,
+      "encoding": {
+        "format": "JPEG",
+        "quality": 90,
+        "progressive": true,
+        "subsampling": "4:4:4"
+      },
+      "method": "Author-approved whole-frame imagegen redraw; documented crop, Lanczos resize and JPEG encoding only. No pasted original center, semantic pixel painting, sharpening or blurred wing compositing. 2612x1080 is delivery size, not a native or lossless claim.",
+      "promptArtifact": "/workspace/artifacts/twelve-links-multilingual/japanese/art/scene-16-round1.prompt.txt",
+      "promptSHA256": "e8e61637ae0951950a8cf1776471377b68c281d7f345cd6c404ca3de840944e4",
+      "styleReference": "six-senses/book/images/wide/tongue-wide.jpg",
+      "styleReferenceSHA256": "3cbe5ff1f2bef42cd47dca3c382bee5025993bb689a8af0d10c89da6a40b9046",
+      "references": "/workspace/sutrazen-map/six-senses/book/images/wide/tongue-wide.jpg",
+      "sourceAspectRatio": 1.791889007470651,
+      "storyFocus": "Important characters and story objects fit within the original-source-aspect centered view; panorama wings contain environment.",
+      "review": {
+        "sourceViewed": true,
+        "rawViewed": true,
+        "fullViewed": true,
+        "centralViewed": true,
+        "styleViewed": true,
+        "semanticReview": "AuthorcorrectedPNG semanticreference; exactlytwohalves withcentraldivider; leftangrycat/clawedpaw/fireball,rightcalmcat/relaxedpaw/ball. No extralimbs, no text."
+      },
+      "criticalRegions": [
+        {
+          "id": "angry-cat-face",
+          "percentXYXY": [
+            21.74016533178938,
+            28.983688833124216,
+            41.34409812688304,
+            48.431618569636136
+          ]
+        },
+        {
+          "id": "calm-cat-face",
+          "percentXYXY": [
+            72.85041869042641,
+            28.983688833124216,
+            93.1544919424877,
+            50.31367628607278
+          ]
+        },
+        {
+          "id": "angry-paw-claws",
+          "percentXYXY": [
+            9.83777756333966,
+            48.431618569636136,
+            27.341288987530426,
+            66.62484316185697
+          ]
+        },
+        {
+          "id": "angry-feeling-ball",
+          "percentXYXY": [
+            7.037215735469135,
+            65.37013801756586,
+            22.09023556027319,
+            88.58218318695106
+          ]
+        },
+        {
+          "id": "calm-paw",
+          "percentXYXY": [
+            61.648171378944326,
+            54.077791718946045,
+            77.0512614322322,
+            66.12296110414053
+          ]
+        },
+        {
+          "id": "calm-feeling-ball",
+          "percentXYXY": [
+            58.8476095510738,
+            65.99749058971142,
+            73.55055914739404,
+            89.83688833124216
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 17,
+      "key": "scene-17",
+      "sourcePath": "twelve-links/assets/scene-17.webp",
+      "sourceSHA256": "ec2668b7f5f1faf46c1fbb5e335b4e3a07e6f893b39c1e2c03b870170cfb9104",
+      "sourceNativeSize": [
+        1920,
+        1072
+      ],
+      "rawArtifact": "/workspace/generated_images/exec-162761cd-1ed4-42be-be5b-b1331d82d800.png",
+      "rawSHA256": "d6fed5a80397b4a053fe2b5ada315037e88ca9bac6e7b21bd6c8d59c4aa137e3",
+      "generatedNativeSize": [
+        1950,
+        807
+      ],
+      "cropXYXY": [
+        0,
+        0,
+        1950,
+        806
+      ],
+      "deliveryPath": "twelve-links/book/images/wide/scene-17-wide.jpg",
+      "deliverySHA256": "465cd0cd82071d04f2e1c6faec0ddecaafa1d498c9250bb121966227275a10b7",
+      "deliverySize": [
+        2612,
+        1080
+      ],
+      "bytes": 1326726,
+      "encoding": {
+        "format": "JPEG",
+        "quality": 90,
+        "progressive": true,
+        "subsampling": "4:4:4"
+      },
+      "method": "Author-approved whole-frame imagegen redraw; documented crop, Lanczos resize and JPEG encoding only. No pasted original center, semantic pixel painting, sharpening or blurred wing compositing. 2612x1080 is delivery size, not a native or lossless claim.",
+      "promptArtifact": "/workspace/artifacts/twelve-links-multilingual/japanese/art/scene-17-round2.prompt.txt",
+      "promptSHA256": "b7e2a1ed553ef52e061f4ca161a140c0fe0f4338885c53697b6f791108919ac6",
+      "styleReference": "six-senses/book/images/wide/tongue-wide.jpg",
+      "styleReferenceSHA256": "3cbe5ff1f2bef42cd47dca3c382bee5025993bb689a8af0d10c89da6a40b9046",
+      "references": "/workspace/sutrazen-map/six-senses/book/images/wide/tongue-wide.jpg",
+      "sourceAspectRatio": 1.791044776119403,
+      "storyFocus": "Important characters and story objects fit within the original-source-aspect centered view; panorama wings contain environment.",
+      "review": {
+        "sourceViewed": true,
+        "rawViewed": true,
+        "fullViewed": true,
+        "centralViewed": true,
+        "styleViewed": true,
+        "semanticReview": "Exactlyfourdrinkingcatsleftandonepeacefulrobedcatright; round2shrunk/movedleftgroupsoALLtails/heads/bodiesstayinsidecentralcrop. Exactlyfivecats,onecentraldivider,skull-and-crossbonessymbolonly. No linguisticwriting."
+      },
+      "criticalRegions": [
+        {
+          "id": "drinking-cat-face-1",
+          "percentXYXY": [
+            11.768514835733038,
+            52.10918114143921,
+            22.3652851801766,
+            66.37717121588089
+          ]
+        },
+        {
+          "id": "drinking-cat-face-2",
+          "percentXYXY": [
+            20.42600694720653,
+            42.92803970223325,
+            29.63757855381433,
+            57.816377171215876
+          ]
+        },
+        {
+          "id": "drinking-cat-face-3",
+          "percentXYXY": [
+            28.875719248004664,
+            39.950372208436725,
+            38.987670034205706,
+            55.583126550868485
+          ]
+        },
+        {
+          "id": "drinking-cat-face-4",
+          "percentXYXY": [
+            35.80171293718347,
+            52.10918114143921,
+            46.39848328162703,
+            67.61786600496278
+          ]
+        },
+        {
+          "id": "refusing-cat-face",
+          "percentXYXY": [
+            70.43168138307746,
+            26.054590570719604,
+            91.20966245061385,
+            50.86848635235732
+          ]
+        },
+        {
+          "id": "refusing-paws",
+          "percentXYXY": [
+            73.20207885874898,
+            48.38709677419355,
+            87.05406623710657,
+            65.75682382133995
+          ]
+        },
+        {
+          "id": "poison-warning-sign",
+          "percentXYXY": [
+            33.377615145970886,
+            11.166253101736972,
+            47.92220189324636,
+            32.878411910669975
+          ]
+        },
+        {
+          "id": "water-tongue-action",
+          "percentXYXY": [
+            15.370031554106012,
+            59.18114143920596,
+            43.76660567973908,
+            70.34739454094293
+          ]
+        }
+      ]
+    }
+  ]
+}
