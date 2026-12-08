@@ -21,7 +21,7 @@ const from = params.get('from') || 'map';
 const booksById = new Map(CATALOG.map(b => [b.id, b]));
 const catalogBase = new URL('../play/collection/catalog.js', import.meta.url);
 const prefLang = params.get('lang') ? normalizeLang(params.get('lang')) : loadPrefs().lang;
-const MULTILINGUAL_BOOKS = new Set(['four-truths', 'five-aggregates', 'six-senses', 'twelve-links', 'eightfold-path']);
+const MULTILINGUAL_BOOKS = new Set(['four-truths', 'five-aggregates', 'six-senses', 'twelve-links', 'eightfold-path', 'four-purities-six-recollections']);
 const activeLang = MULTILINGUAL_BOOKS.has(bookId) ? prefLang : 'zh-Hant';
 
 const READER_UI = {
@@ -29,7 +29,7 @@ const READER_UI = {
     backMap: '← 回到地圖',
     backShelf: '← 回到書架',
     backCity: '← 回到城池',
-    bookTitle: { 'four-truths': '四聖諦', 'five-aggregates': '五陰', 'six-senses': '六處', 'twelve-links': '十二因緣', 'eightfold-path': '八正道與十善業道' },
+    bookTitle: { 'four-truths': '四聖諦', 'five-aggregates': '五陰', 'six-senses': '六處', 'twelve-links': '十二因緣', 'eightfold-path': '八正道與十善業道', 'four-purities-six-recollections': '四不壞淨與六念' },
     siteName: '佛陀的解憂之旅',
     autoPlay: '自動播放',
     autoPause: '暫停播放',
@@ -52,7 +52,7 @@ const READER_UI = {
     backMap: '← 回到地图',
     backShelf: '← 回到书架',
     backCity: '← 回到城池',
-    bookTitle: { 'four-truths': '四圣谛', 'five-aggregates': '五阴', 'six-senses': '六处', 'twelve-links': '十二因缘', 'eightfold-path': '八正道与十善业道' },
+    bookTitle: { 'four-truths': '四圣谛', 'five-aggregates': '五阴', 'six-senses': '六处', 'twelve-links': '十二因缘', 'eightfold-path': '八正道与十善业道', 'four-purities-six-recollections': '四不坏净与六念' },
     siteName: '佛陀的解忧之旅',
     autoPlay: '自动播放',
     autoPause: '暂停播放',
@@ -75,7 +75,7 @@ const READER_UI = {
     backMap: '← Map',
     backShelf: '← Bookshelf',
     backCity: '← City',
-    bookTitle: { 'four-truths': 'The Four Noble Truths', 'five-aggregates': 'The Five Aggregates', 'six-senses': 'The Six Sense Fields', 'twelve-links': 'Dependent Origination', 'eightfold-path': 'The Noble Eightfold Path and Ten Skillful Actions' },
+    bookTitle: { 'four-truths': 'The Four Noble Truths', 'five-aggregates': 'The Five Aggregates', 'six-senses': 'The Six Sense Fields', 'twelve-links': 'Dependent Origination', 'eightfold-path': 'The Noble Eightfold Path and Ten Skillful Actions', 'four-purities-six-recollections': 'Four Unshakable Purities and Six Recollections' },
     siteName: 'SutraZen',
     autoPlay: 'Auto-Play',
     autoPause: 'Pause',
@@ -98,7 +98,7 @@ const READER_UI = {
     backMap: '← マップへ',
     backShelf: '← 本棚へ',
     backCity: '← 城へ',
-    bookTitle: { 'four-truths': '四聖諦', 'five-aggregates': '五蘊', 'six-senses': '六処', 'twelve-links': '十二縁起', 'eightfold-path': '八正道と十善業道' },
+    bookTitle: { 'four-truths': '四聖諦', 'five-aggregates': '五蘊', 'six-senses': '六処', 'twelve-links': '十二縁起', 'eightfold-path': '八正道と十善業道', 'four-purities-six-recollections': '四不壊浄と六念' },
     siteName: 'SutraZen',
     autoPlay: '自動再生',
     autoPause: '一時停止',
@@ -177,6 +177,7 @@ const displayBookTitle = ui.bookTitle[book.id] || book.title;
 document.documentElement.lang = activeLang;
 document.title = `${displayBookTitle}｜${ui.siteName}`;
 titleEl.textContent = displayBookTitle;
+titleEl.title = displayBookTitle;
 sheetBook.textContent = activeLang === 'en' ? displayBookTitle : `《${displayBookTitle}》`;
 backLink.href = returnHref();
 backLink.textContent = returnLabel();
@@ -830,15 +831,8 @@ function syncOuterBandClearance() {
       const gap = isShortLandscape ? 8 : 12;
       const padL = Math.ceil(leftW + gap);
       const padR = Math.ceil(rightW + gap);
-      const sym = Math.max(padL, padR);
-      // Only symmetrize on roomy iPad/desktop viewports where >=760px remains for the caption
-      if (!isShortLandscape && vw - sym * 2 >= 760) {
-        captionBand.style.setProperty('--ag-cap-pad-l', `${sym}px`);
-        captionBand.style.setProperty('--ag-cap-pad-r', `${sym}px`);
-      } else {
-        captionBand.style.setProperty('--ag-cap-pad-l', `${padL}px`);
-        captionBand.style.setProperty('--ag-cap-pad-r', `${padR}px`);
-      }
+      captionBand.style.setProperty('--ag-cap-pad-l', `${padL}px`);
+      captionBand.style.setProperty('--ag-cap-pad-r', `${padR}px`);
     } else {
       captionBand.style.removeProperty('--ag-cap-pad-l');
       captionBand.style.removeProperty('--ag-cap-pad-r');
