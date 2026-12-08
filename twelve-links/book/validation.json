@@ -1,0 +1,381 @@
+{
+  "schema": 1,
+  "bookId": "twelve-links",
+  "bookNumber": 4,
+  "result": "pass",
+  "generatedAt": "2026-12-08T07:35:43.693712+00:00",
+  "baselineCommit": "f1de58b5d6d66b5f2264ea2e6581087a77175bec",
+  "execution": "Local Node HTTP/1.1 server, Headless Chromium Playwright touch/high-DPI simulation. No TLS bypass and no production test claimed.",
+  "finalRun": {
+    "id": "final-2",
+    "started": "2026-12-08T07:25:55.745Z",
+    "finished": "2026-12-08T07:32:25.014Z",
+    "contexts": 8,
+    "languages": [
+      "zh-Hant",
+      "zh-Hans",
+      "en",
+      "ja"
+    ],
+    "pagesPerContext": 77,
+    "pageStates": 616,
+    "illustratedStates": 592,
+    "textStates": 24,
+    "capturedScreenshots": 192,
+    "phone": {
+      "viewport": [
+        852,
+        393
+      ],
+      "deviceScaleFactor": 3,
+      "safeAreaCSSPx": {
+        "left": 59,
+        "right": 59,
+        "top": 0,
+        "bottom": 21
+      }
+    },
+    "iPad": {
+      "viewport": [
+        1180,
+        820
+      ],
+      "deviceScaleFactor": 2,
+      "safeAreaCSSPx": {
+        "left": 0,
+        "right": 0,
+        "top": 0,
+        "bottom": 0
+      }
+    },
+    "safeAreaMethod": "Intercept only CSS/JS response env(safe-area-inset-*) tokens, substitute simulated values; every intercepted response records original/served hashes and exact replacement count. No product edits, layout-rule injection, font shrinking or content removal.",
+    "pageErrors": 0,
+    "consoleErrors": 0,
+    "httpErrorsIncluding404": 0,
+    "failedRequests": 0,
+    "findings": 0,
+    "artLabelStatesMeasured": 1064,
+    "teachingLabelStates": 656,
+    "newInscriptionLabelStates": 408,
+    "limitedPlacements": 0,
+    "labelLabelOverlaps": 0,
+    "labelBandOrControlOverlaps": 0,
+    "labelProtectedCoreOverlaps": 0,
+    "protectedCoreRegions": 98,
+    "protectedScenes": 17,
+    "semanticPanelContainmentViolations": 0,
+    "panelContainmentScope": "Scene 16/17 teaching labels and all four scene 11 inscriptions stay in their assigned halves; the global scene 11 teaching title deliberately spans the book center.",
+    "measurement": "Chromium actual platform fonts plus per-grapheme Canvas ink metrics registered to DOM Range baselines, ruby included; opaque paper label background/padding/borders included; overlap tolerance 0.05 CSS px.",
+    "centralGeometry": "Original source-aspect frame/layer/paint geometry compared with independent frozen baseline at ≤0.05 CSS px. Redrawn center content is not pixel-identical to original drawings.",
+    "traditionalContent": "All 77 original Traditional Chinese narration, scripture prefix/full source data and relative guide anchors preserved against immutable baseline; book-data.js bytes exact. Other three languages matched independent authored edition JSON for all 77 pages. No text/ruby removed to pass fitting.",
+    "navigation": "All 77 real Next taps per context; touch previous/next roundtrip; final bookmark 76; only completed first three books before and after; twelve-links remains unfinished until the user presses Finish.",
+    "sourceStable": true,
+    "qaSourceStable": true,
+    "editionInputStable": true,
+    "browserClosed": true
+  },
+  "documents": {
+    "result": "pass",
+    "snapshots": 96,
+    "contexts": 16,
+    "pages": [
+      75,
+      76,
+      77
+    ],
+    "stages": [
+      "initial",
+      "end-scroll"
+    ],
+    "viewports": [
+      [
+        852,
+        393
+      ],
+      [
+        1180,
+        820
+      ],
+      [
+        393,
+        852
+      ],
+      [
+        820,
+        1180
+      ]
+    ],
+    "rawPostScrollHeaderIntersections": 10,
+    "initialTextControlIntersections": 0,
+    "footerTextControlIntersections": 0,
+    "finalGraphemesReachable": true,
+    "affectedCasesWithActualScrollWitnesses": 3,
+    "graphemesWithUnobscuredScrollWitness": 1016,
+    "interpretation": "Earlier paragraph text naturally passes behind fixed top navigation after scrolling. All 1016 graphemes in the 3 affected afterword cases have a recorded real unobscured scroll witness. The 10 raw observations remain in the report; do not claim zero document/control intersections at every arbitrary scroll offset.",
+    "sourceStable": true
+  },
+  "supplemental": {
+    "result": "pass",
+    "cases": 16,
+    "languagePriorityCases": 7,
+    "realInteractionCases": 8,
+    "controlledDecodeFailureCases": 1,
+    "checks": [
+      "Own query → explicit parent query (including zh-Hant) → stored preference → zh-Hant; unsupported query fallback.",
+      "Real source-sheet opening and canonical destination navigation request, Art Only toggle, TOC, fast taps, bookmark and reload.",
+      "Controlled HTTP 200 invalid JPEG: wide decode fails, original image restored, new inscriptions removed without double text."
+    ],
+    "controlledNegativeSeparateFromNormalZeroErrorMatrix": true,
+    "sourceStable": true
+  },
+  "masks": {
+    "result": "pass",
+    "contexts": 8,
+    "actualScreenshots": 24,
+    "pixelComparisons": 19244,
+    "scene": 11,
+    "pages": [
+      42,
+      44,
+      45
+    ],
+    "method": "Compare actual unmasked and masked screenshot pixels against #071d33aa blend, including native/wing boundaries. Exclude label/control pixels; ≤2 RGB-level quantization tolerance. No screenshot painting.",
+    "sourceStable": true
+  },
+  "resize": {
+    "result": "pass",
+    "coveredSnapshots": 69,
+    "unaffectedPriorPassingSnapshots": 66,
+    "affectedFinalCandidateSnapshotsRerun": 3,
+    "extraNormalJABoatStatesAfterFix": 10,
+    "sameDOMStages": [
+      [
+        852,
+        393
+      ],
+      [
+        1180,
+        820
+      ],
+      [
+        852,
+        393
+      ]
+    ],
+    "scope": "5 scenes × 4 languages × 3 stages = 60 artwork states plus 9 EN Heart/EN-JA afterword observer states. The only affected JA page 41 was rerun for all 3 stages after its scoped typography fix.",
+    "limitation": "The large middle resize stage retains simulated phone safe insets 59px left/right and 21px bottom: a synthetic responsive stress case, not normal iPad acceptance geometry. Normal iPad is covered independently in final-2.",
+    "allWordsPunctuationRubyAndRealBlankBoxesPreserved": true,
+    "sourceStable": true
+  },
+  "satAccess": {
+    "result": "pass",
+    "viewports": 2,
+    "jaAfterwordTextContentExact": true,
+    "visibleInlineHref": "https://21dzk.l.u-tokyo.ac.jp/SAT/",
+    "realTapDestinationRequestVerified": true,
+    "externalProviderAvailabilityTested": false
+  },
+  "static": {
+    "result": "pass",
+    "baselineTrackedFilesChecked": 3920,
+    "outOfScopeByteChanges": 0,
+    "missingBaselineFiles": 0,
+    "allOriginalArtworkAndBookDataBytesPreserved": true,
+    "completedFirstThreeBooksUnchanged": true,
+    "nodeCheck": true,
+    "seoCheck": "2026-11-21-r2: 15 page heads / 15 sitemap URLs / robots / original Google file: OK",
+    "googleVerificationSHA256": "05359eab14af74d4d9e757d4c4c179ee57c1c455986e09c0bebbdee637f86225",
+    "note": "Final static preservation and syntax checks were rerun after validation/handoff metadata creation; all 3920 baseline tracked files retained, allowed edits only. Final scope is exactly 30 intended files, JSON parses, and both old handoff tails remain byte-exact.",
+    "finalReceiptSHA256": "8037b1ba39e958781d4deac3bd2bbdcd57ad5daad33d46a3bdbf0f68695e18fd"
+  },
+  "visualReview": {
+    "result": "pass",
+    "all17ScenesBothViewportFamiliesActuallyReviewed": true,
+    "finalScreensActuallyReviewed": 50,
+    "contactSheets": 10,
+    "singleDenseOrDocumentScreens": 16,
+    "receipt": {
+      "path": "/workspace/artifacts/twelve-links-multilingual/qa/visual-final-2/review.json",
+      "sha256": "56eb647ad75bac43aa96db24d8e50b5b83dbcdabe0a651ad49ab861b886e12a3"
+    },
+    "independent98CoreRegistration": {
+      "path": "/workspace/artifacts/twelve-links-multilingual/qa/critical-review/registration-98.json",
+      "sha256": "af8fee23ebc43dac934d4d85ddfb504690eee8b489c25ac7de6fb56c89894dbc"
+    }
+  },
+  "finalSourceSHA256": {
+    "twelve-links/book/art-layout.json": "62a34e632ef17503f06440dbbbd4e4b40646707bbb4b80cf5f963eb9ac8f8380",
+    "twelve-links/book/artwork-provenance.json": "9f8bd2eb448a40d88cc482dc4eaf8bfff0204a333d0b4b2c3cc02501ef73b7a9",
+    "twelve-links/book/book-data.js": "e8c5cca8860b07b067f2f73a9669fbfa378c41bce4b97ffb7a6f7c39140e4582",
+    "twelve-links/book/book.css": "1e5966f711b4d6fee73a11a8e82f945c69625d9923d39d6ef2f74caf63a3530f",
+    "twelve-links/book/book.js": "4e29e8772f8912ba388f817e168a5d24afac1edc9f8315dffb49ceee3d946a7b",
+    "twelve-links/book/i18n.js": "cfd01ee186bf2b331269010e58133d58645f5f163c7caf291982096a06735f1e",
+    "twelve-links/book/images/wide/scene-01-wide.jpg": "8c4d659e466e0377e3b26e419bab6347f82a5fdcd1d79f9a9c60d6614ce8fe46",
+    "twelve-links/book/images/wide/scene-02-wide.jpg": "d8ab6f48f3acaee374be6dbb2ed642977b9c012e1556a58ebdd67338c6fac2c0",
+    "twelve-links/book/images/wide/scene-03-wide.jpg": "fdb89d692f99c1a155ec60ef5823ff29261acac05c333e8655c61321a9ac4277",
+    "twelve-links/book/images/wide/scene-04-wide.jpg": "d6b583b2ff36888cc0ecb17b6142140a8b0cd3dadc046ff40682bce7ea535d46",
+    "twelve-links/book/images/wide/scene-05-wide.jpg": "5e7bd9d1ddf19cdcdda9a3083962759b3b51ff70d5f96dbd6c3abc47b53b8f2f",
+    "twelve-links/book/images/wide/scene-06-wide.jpg": "297acea64fbdaba26a6a62d023bf892637e434e1542d34948c071ea77fdbbdd5",
+    "twelve-links/book/images/wide/scene-07-wide.jpg": "fde97655762dfcf2ea6bf1083463e67ec0367e3ca57384690ba944d79b9717ff",
+    "twelve-links/book/images/wide/scene-08-wide.jpg": "7b9a01bdaecdf2500b7885ffd546c17a364ae9ed7823c27e670ec63a3ab8cd9c",
+    "twelve-links/book/images/wide/scene-09-wide.jpg": "752af7484fe2c85c5618e8dbc89880ed74c435fdd18cab441516675dd1d0fd72",
+    "twelve-links/book/images/wide/scene-10-wide.jpg": "85631ed059358cae2b0249d89694981015435e0e240ca16091ef7708a02dfb61",
+    "twelve-links/book/images/wide/scene-11-wide.jpg": "c625493d7ece3e1fe5455a521867083db6f5f427bd9295614fdd8e04d50a0365",
+    "twelve-links/book/images/wide/scene-12-wide.jpg": "04e862aaf63ae6c81d7de36c726c74cdf2b40562c0a48ef3c32df4d735b3795b",
+    "twelve-links/book/images/wide/scene-13-wide.jpg": "f125a8b1d2d0e4cf53bd504f3ec276bc67db77fb830b21e4c523d8b9daccf12a",
+    "twelve-links/book/images/wide/scene-14-wide.jpg": "5099399e08cf5b5ea239d8704f7b1941a411524cf91400a6481c03b3fbe66b5e",
+    "twelve-links/book/images/wide/scene-15-wide.jpg": "b82f3e87767a3bdad84cce3062b05fdfe8e2f4736d93d5a342fd661c94e79ff9",
+    "twelve-links/book/images/wide/scene-16-wide.jpg": "bfc2274163400d1d3b0254333483ce0f1576fb0fbfc1df3fc9665c162d7e98d3",
+    "twelve-links/book/images/wide/scene-17-wide.jpg": "465cd0cd82071d04f2e1c6faec0ddecaafa1d498c9250bb121966227275a10b7",
+    "twelve-links/book/index.html": "793c5bcd9c9b46c82e9fa6a9bf16202249f47dde8d66547a563270197856baa7",
+    "twelve-links/book/sources.json": "8b6a08b68bc6a32360037ec028ee24ccacf250609ad4f087d16b4b19d4c611b2",
+    "game_antigravity/reader.js": "4e383953690b8a5a8991ad1c11d51a8fba413ec74f3fb80404535497f55027f5",
+    "game_antigravity/reader.css": "72c6e63c198fa4f33a93108faf701012d0c68061208201ff88625b43364742cf",
+    "game_antigravity/reader.html": "9bac5089a3b5c9e30215b5f3fd99a7c6dfe97fea4f960024651d1a0462cec5b6",
+    "game_antigravity/app.js": "31acb7f953e3b3b894f411ebcda0c0d55b8ea74186d5f3f7822fd6ad0accd51e",
+    "game_antigravity/index.html": "d454da0a8c0730df54bd4b7f2ef9a689ee6edbd7dc176771af204eb4919b7f6a",
+    "reader-layout.js": "8e0c073bee8eda4f66651e24800b3dee17da3a6f38daecc47ce1c9ecb2234574",
+    "reader-controls.css": "e9ddec6a1ed1c15c323bdcbfc0ef5398298a2918bbf9d4a8985bf84304d8699e"
+  },
+  "qaInputSHA256": {
+    "final-sweep.mjs": "448be04bd64e6ed25cc6b363ffc5f4f40118bf32dd8fc81842d30f33fdbc3512",
+    "qa-lib.mjs": "09c6d1d7590a3ac6cc7f980db5779ea2a9032920a45c78043de147a5b1e6544d",
+    "qa-diagnostics.mjs": "f93ffbdcf044a1736ea3e3631e37091c2c4cf7b5a2803d96817b6d636b9d5aac",
+    "critical-features.json": "b97e3aa6d090fb04419382fbb0e64362c01fa0058586e9e33d747137533841fd"
+  },
+  "editionInputSHA256": {
+    "en": "8a4c2b05b45978a6c4a80917d5a01609416a67ba6801b6b190440a8dc7b61ba0",
+    "ja": "131f176d041750f4fa04c77c3823423145ba1aa04df09ce5ece0048d85aa9a78",
+    "zh-Hans": "f391a6071a28e6d138c5da1202967b3ae624a7f49e7d74406627c70a9a8f8e9c"
+  },
+  "proofs": [
+    {
+      "path": "/workspace/artifacts/twelve-links-multilingual/qa/final-2/report.json",
+      "sha256": "2547f938eea06eea1bea83b1197430dec914601427bbb946ac43cc3ee5761d47"
+    },
+    {
+      "path": "/workspace/artifacts/twelve-links-multilingual/qa/baseline-registration/report.json",
+      "sha256": "45ec10a72abd7239120396a3ed256694742593e1d4d60c0cd16c3e34b67e9c15"
+    },
+    {
+      "path": "/workspace/artifacts/twelve-links-multilingual/qa/critical-features.json",
+      "sha256": "b97e3aa6d090fb04419382fbb0e64362c01fa0058586e9e33d747137533841fd"
+    },
+    {
+      "path": "/workspace/artifacts/twelve-links-multilingual/qa/critical-review/registration-98.json",
+      "sha256": "af8fee23ebc43dac934d4d85ddfb504690eee8b489c25ac7de6fb56c89894dbc"
+    },
+    {
+      "path": "/workspace/artifacts/twelve-links-multilingual/qa/document-final-1/report.json",
+      "sha256": "282c858e48131ef7155824db1fdd5326745bb717feb5e503b90fec3ee279561b"
+    },
+    {
+      "path": "/workspace/artifacts/twelve-links-multilingual/qa/document-reachability-final-1/report.json",
+      "sha256": "85df75a2868ec1aad2aff9356e1b4fa71092787debdcc30d7bf3d22850e9c3fe"
+    },
+    {
+      "path": "/workspace/artifacts/twelve-links-multilingual/qa/document-final-1/assessment.json",
+      "sha256": "0e4bd3ce1bec22babd774104d8b2363a9b3dfefb6eef140840b2cbe802037893"
+    },
+    {
+      "path": "/workspace/artifacts/twelve-links-multilingual/qa/supplemental-final-1/report.json",
+      "sha256": "be901efad1d053eadd196acc2e5d6097e71868a220be24f5608699d5db23884e"
+    },
+    {
+      "path": "/workspace/artifacts/twelve-links-multilingual/qa/mask-final-1/report.json",
+      "sha256": "c5b301f7743ae4832ace550dd0dd2c6136c0eb2e715b58889bb74eccfc817cfb"
+    },
+    {
+      "path": "/workspace/artifacts/twelve-links-multilingual/qa/mask-final-1/pixels-report.json",
+      "sha256": "c3137dca322063b3865b546c4a07a5b47c725599c7cd5ef07ecbb2e3ab94696f"
+    },
+    {
+      "path": "/workspace/artifacts/twelve-links-multilingual/qa/resize-final-1/report.json",
+      "sha256": "00d33e61896822e0b1cf78d50ca8a857ef99ab690f3b7279d40fa22d9ee1b650"
+    },
+    {
+      "path": "/workspace/artifacts/twelve-links-multilingual/qa/resize-jaboat-final-2/report.json",
+      "sha256": "72a6b8609c81cd23b84b31a53d5761e9dbdf1231e359f5308178b1165c6a7144"
+    },
+    {
+      "path": "/workspace/artifacts/twelve-links-multilingual/qa/preflight-jaboat-body-8/report.json",
+      "sha256": "89b9ee3a596c4b6a189309b6554b6c09b5fb1ca742e1d4f85e6e983a6d9dfbb5"
+    },
+    {
+      "path": "/workspace/artifacts/twelve-links-multilingual/qa/resize-assessment.json",
+      "sha256": "897fb697d08220bc730dfc76e94a091e00642533447a6b339017bb4f7dd92766"
+    },
+    {
+      "path": "/workspace/artifacts/twelve-links-multilingual/qa/sat-after-1/report.json",
+      "sha256": "a47d7e8f1ebf4e2eb956ff0bad501c28d5c5903c7a3617b055064c4b391404b4"
+    },
+    {
+      "path": "/workspace/artifacts/twelve-links-multilingual/qa/static-final/report.json",
+      "sha256": "0dfc03130f9302cd97d7936edb38a1532b9b8d6d4b4f0211414d8edac44b7a74"
+    },
+    {
+      "path": "/workspace/artifacts/twelve-links-multilingual/qa/static-final/seo-check.txt",
+      "sha256": "1922609fb057aae67b922aebfe8f296ce279704aa114cc33937a330bd1ae3033"
+    },
+    {
+      "path": "/workspace/artifacts/twelve-links-multilingual/qa/visual-final-2/review.json",
+      "sha256": "56eb647ad75bac43aa96db24d8e50b5b83dbcdabe0a651ad49ab861b886e12a3"
+    },
+    {
+      "path": "/workspace/artifacts/twelve-links-multilingual/qa/methodology-notes.md",
+      "sha256": "b0c9997d2cff81a9886eb82e326b92cc56407a99674e4bcd17ee9cf22fe05bf8"
+    }
+  ],
+  "limitations": [
+    "Physical iPhone/iPad Safari and installed App gestures/performance remain untested; Chromium touch/DPR/safe-env simulation is not physical Safari.",
+    "External source links were checked for visible access and actual canonical navigation requests; provider uptime/content rendering was not accepted by this local QA.",
+    "Artwork semantic/source/full-JPEG reviews by art agents/root are separate from QA analytical contact-sheet and rendered-state review. Generated native images are transformed delivery JPEGs; no native-2612 or lossless-JPEG claim.",
+    "Historical preflights and final-1 failures remain archived; final acceptance is the coherent closed final-2 matrix plus scoped supplemental assessments, not rewritten old failures."
+  ],
+  "canonicalSources": {
+    "result": "pass",
+    "english": {
+      "translator": "Bhikkhu Sujato",
+      "provider": "SuttaCentral",
+      "license": "CC0",
+      "quotePages": 74,
+      "distinctVerbatimQuotes": 32,
+      "heartPages": 2,
+      "editorialPages": 1,
+      "semanticSHA256": "9c6dd4163291576ccdb52a0c8d83ca715ef151702f0e1434ab22bf64ab044356"
+    },
+    "japanese": {
+      "translator": "関西パーリ語実習会",
+      "provider": "SuttaCentral",
+      "license": "CC BY-NC-ND 3.0",
+      "quotePages": 74,
+      "distinctVerbatimQuotes": 32,
+      "officialSourceFilesUsed": 10,
+      "heartPages": 2,
+      "editorialPages": 1
+    },
+    "heartSutra": "Previously approved English/Japanese Heart Sutra reference edition, attributed separately from Pali translators; Japanese original/editorial SAT access preserved.",
+    "sourceManifest": "sources.json"
+  },
+  "artworkDelivery": {
+    "result": "pass",
+    "illustrations": 17,
+    "deliveryDimensions": [
+      2612,
+      1080
+    ],
+    "encoding": "Progressive JPEG quality 90, 4:4:4",
+    "nativeToDeliveryBitReconstruction": true,
+    "protectedRegions": 98,
+    "deliveryBytes": 18726976,
+    "provenanceManifest": "artwork-provenance.json",
+    "nativeResolutionCaveat": "2612×1080 is the delivery size. Native generated PNG dimensions and crop/Lanczos transforms are documented individually; this is not lossless or native-2612 artwork."
+  },
+  "releaseAudit": {
+    "result": "pass",
+    "checks": 26,
+    "finalI18nSHA256": "cfd01ee186bf2b331269010e58133d58645f5f163c7caf291982096a06735f1e",
+    "allLanguageTextRubyAndOriginalAssetsPreserved": true,
+    "publicationAuthorization": "Author explicitly instructed 可直接發佈 after full validation. Branch/PR merge and exact main-root Pages/live byte checks are separate release steps; this report does not claim deployment completed."
+  }
+}

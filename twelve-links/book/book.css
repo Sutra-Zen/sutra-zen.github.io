@@ -285,3 +285,191 @@ button, select { font: inherit; }
 #art-frame{aspect-ratio:16/9;isolation:isolate}#art-labels{position:absolute;inset:0;pointer-events:none;z-index:2}#art-labels span{position:absolute;transform:translate(-50%,-50%);font-size:4.5cqw;line-height:1.2;font-weight:750;white-space:nowrap}#art-labels .white{color:white;text-shadow:0 1px 3px #000b,0 0 8px #0007}#art-labels .black{color:#21180c;text-shadow:0 1px 4px #fff9}#left-mask{position:absolute;inset:0 50% 0 0;background:#071d33aa;z-index:1;pointer-events:none}.page:not(.text-scene) #art{width:100%;height:100%;aspect-ratio:16/9;object-fit:contain}.story{background:#f8f2e4ed;color:#211d17}.story.white-caption{background:#1e1e1edb;color:#fffdf8}.scripture{margin-top:0}.heart-scene .story{background:transparent;color:#fffdf8}.text-scene .scene{background:#242424}.text-scene .scripture{color:#fffdf8}.heart-scene .verse-highlight{color:#ff8b8b}.heart-scene #page-title{font-size:1.2rem}.caption-sizer{visibility:hidden}.heart-scene #verse{white-space:pre-line}
 @media(orientation:landscape){#art-frame{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:100%;height:auto;aspect-ratio:16/9}.scene .story{z-index:4}.scene .scripture{z-index:4}.text-scene .scene{padding-bottom:18px}.text-scene #art-frame{display:none}.text-scene .story{background:transparent;color:white}.heart-scene #verse{inline-size:clamp(9rem,48dvh,24rem)}.heart-scene .verse-body{padding-bottom:8px}}
 @media(orientation:portrait){.story{margin:0;padding-bottom:12px}.heart-scene .scene{margin-top:12px}.text-scene .scene{margin-top:18px}}
+
+/* Clean full-width plates share the original center frame. The source assets
+   and teaching positions stay available unchanged as a loading/error fallback. */
+#art-layer { position: relative; width: 100%; height: 100%; }
+.scene.has-wide-art { overflow: hidden; }
+#wide-art {
+  position: absolute;
+  z-index: 0;
+  left: var(--wide-art-x, 50%);
+  top: var(--wide-art-y, 50%);
+  width: var(--wide-art-w, 135%);
+  height: var(--wide-art-h, 100%);
+  max-width: none;
+  max-height: none;
+  transform: translate(-50%, -50%);
+  display: block;
+  object-fit: fill;
+  pointer-events: none;
+  user-select: none;
+}
+#wide-art[hidden],
+html body.ag-inner-illustrated .page .scene #wide-art[hidden] { display: none !important; }
+.scene.has-wide-art #art-frame,
+.scene.has-wide-art #art-layer { background: transparent; }
+.scene.has-wide-art #art { opacity: 0; background: transparent; }
+
+#right-mask {
+  position: absolute;
+  inset: 0 0 0 50%;
+  background: #071d33aa;
+  z-index: 1;
+  pointer-events: none;
+}
+/* Paint each masked half and its wing as one translucent rectangle. There is
+   no separately composited overlap at the original illustration boundary. */
+.scene.has-wide-art #left-mask,
+.scene.has-wide-art #right-mask { background: transparent; }
+.scene.has-wide-art #left-mask::before,
+.scene.has-wide-art #right-mask::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  height: 100%;
+  width: calc(100% + 100vw);
+  background: #071d33aa;
+}
+.scene.has-wide-art #left-mask::before { right: 0; }
+.scene.has-wide-art #right-mask::after { left: 0; }
+
+#art-scene-labels {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  user-select: none;
+}
+.scene-art-label {
+  position: absolute;
+  transform: translate(-50%, -50%) rotate(var(--rot, 0deg));
+  text-align: center;
+  line-height: 1.08;
+  white-space: nowrap;
+  font-weight: 750;
+  color: rgb(61 40 19 / 92%);
+  mix-blend-mode: multiply;
+  text-shadow: 0 .03em 0 rgb(255 242 215 / 30%);
+}
+.scene-art-label--sign { font-family: "Noto Sans TC", "Yu Gothic", sans-serif; }
+.scene-art-label--stone { font-family: "Songti TC", "Yu Mincho", Georgia, serif; }
+.scene-art-label--glow {
+  color: #fff0bd;
+  mix-blend-mode: normal;
+  text-shadow: 0 0 .25em #9b4b14, 0 .04em .08em #2b100b;
+}
+#art-labels > span ruby,
+.scene-art-label ruby { ruby-align: center; }
+#art-labels > span rt,
+.scene-art-label rt {
+  font-size: .36em;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0;
+}
+#art-labels > span[data-teaching-art-tone="light"] {
+  color: #fff2ce !important;
+  text-shadow: 0 .035em .08em rgb(44 24 10 / 85%), 0 0 .12em rgb(44 24 10 / 45%);
+}
+/* Only translated teaching labels change metrics. Native Traditional Chinese
+   uses the original 4.5cqw font, transform and source coordinates. */
+html[lang="en"] #art-labels > span {
+  max-width: 35cqw;
+  width: max-content;
+  white-space: normal;
+  text-align: center;
+  line-height: 1.1;
+  font-size: clamp(9px, 2.5cqw, 30px);
+}
+html[lang="ja"] #art-labels > span {
+  max-width: 35cqw;
+  width: max-content;
+  white-space: normal;
+  text-align: center;
+  line-height: 1.15;
+  font-size: clamp(10px, 3.25cqw, 38px);
+}
+html[lang="en"] .scene-art-label { white-space: normal; }
+
+/* The English Heart Sutra uses the same horizontal reading layout as the
+   approved earlier books; Chinese and Japanese keep the established columns. */
+html[lang="en"] .heart-scene .verse-body {
+  display: block;
+  direction: ltr;
+  white-space: normal;
+  overflow-x: hidden;
+  overflow-y: auto;
+  text-align: left;
+  padding: 6px 10px;
+}
+html[lang="en"] .heart-scene #page-title {
+  display: block;
+  writing-mode: horizontal-tb;
+  text-orientation: mixed;
+  margin: 0 0 .55em;
+  padding: 0;
+  font-size: clamp(1.08rem, 2.6vw, 1.38rem);
+}
+html[lang="en"] .heart-scene #verse {
+  display: block;
+  writing-mode: horizontal-tb;
+  text-orientation: mixed;
+  inline-size: auto;
+  block-size: auto;
+  width: 100%;
+  height: auto;
+  white-space: pre-line;
+  line-height: 1.68;
+  font-size: clamp(.92rem, 1.9vw, 1.08rem);
+}
+
+.art-inscription-head { display: block; }
+.art-inscription-detail {
+  display: block;
+  font-size: .66em;
+  line-height: 1.18;
+  white-space: normal;
+}
+.scene-art-label--tag {
+  background: rgb(255 248 226 / 94%);
+  border: 1px solid rgb(81 57 28 / 70%);
+  padding: .08em .18em;
+  mix-blend-mode: normal;
+  color: #2b2114;
+  text-shadow: none;
+  border-radius: .04em;
+}
+/* Preserve the original afterword words, while clearing the outer reader's
+   actual final action when translated text reaches that part of the page. */
+html[lang="en"] body.ag-inner-text-page .page.text-scene:not(.heart-scene) #verse,
+html[lang="ja"] body.ag-inner-text-page .page.text-scene:not(.heart-scene) #verse {
+  padding-inline-end: var(--afterword-finish-inset, 0px) !important;
+}
+html[lang="en"] body.ag-inner-text-page .page.heart-scene[data-heart-reading-space] .verse-body {
+  max-height: var(--heart-reading-max-height) !important;
+}
+
+/* The wide consciousness scene has a narrow real gap between the monkeys.
+   Wrap only its English title; preserve original fallback and CJK metrics. */
+html[lang="en"] .scene.has-wide-art #art-frame[data-scene="11"] #art-labels > span[data-source-label="第3支 · 識"] {
+  max-width: 18cqw;
+}
+
+/* Keep both English contact labels within their own illustrated half. */
+html[lang="en"] .scene.has-wide-art #art-frame[data-scene="16"] #art-labels > span {
+  max-width: 20cqw;
+}
+
+#editorial-source-link {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+
+/* Keep the complete Japanese boat details on one line below their ruby headings. */
+html[lang="ja"] .scene.has-wide-art #art-frame[data-scene="10"] .scene-art-label[data-art-label="boat-choices"] .art-inscription-detail,
+html[lang="ja"] .scene.has-wide-art #art-frame[data-scene="10"] .scene-art-label[data-art-label="boat-body"] .art-inscription-detail {
+  font-size: .55em;
+  white-space: nowrap;
+}

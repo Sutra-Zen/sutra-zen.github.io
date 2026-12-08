@@ -1,0 +1,473 @@
+{
+  "schema": 1,
+  "bookId": "twelve-links",
+  "teaching": [
+    {
+      "scene": 4,
+      "sourceLabel": "第10支 · 有",
+      "x": 18,
+      "y": 33,
+      "reason": "The clear redraw places the original label beside the tea cup; use the open wall on wide plates only."
+    },
+    {
+      "scene": 8,
+      "sourceLabel": "第6支 · 觸",
+      "x": 14,
+      "y": 48,
+      "reason": "Keep the original label clear of the two cats heads and their contact gesture in the wide redraw."
+    },
+    {
+      "scene": 9,
+      "sourceLabel": "第5支 · 六入處",
+      "x": 22,
+      "y": 69,
+      "reason": "The gap between six windows and the seated cat is too narrow; use blank wall left of the central cat on wide plates only."
+    },
+    {
+      "scene": 11,
+      "sourceLabel": "第3支 · 識",
+      "x": 47,
+      "y": 50,
+      "reason": "Use the gap below the actual tail tip (ends44.1%) and above the reaching hand (starts55.74%); preserve the native font and English wrap."
+    },
+    {
+      "scene": 2,
+      "sourceLabel": "第12支 · 老死",
+      "x": 16,
+      "y": 29,
+      "reason": "Use open wall above the left bed headboard, away from all relatives faces and paws."
+    },
+    {
+      "scene": 3,
+      "sourceLabel": "第11支 · 生",
+      "x": 79.5,
+      "y": 70,
+      "reason": "Use the nurse gown below the supporting paws and left of the complete tail; keep the birth scene and all hands readable."
+    },
+    {
+      "scene": 12,
+      "sourceLabel": "第2支 · 行",
+      "x": 20,
+      "y": 36,
+      "reason": "Use the finished-pottery background at left, away from the working clay vessel, hands and striped tail."
+    },
+    {
+      "scene": 16,
+      "sourceLabel": "無明觸",
+      "x": 37,
+      "y": 72,
+      "reason": "Use the dark fire/body background right of the left feeling ball and below the active clawed paw."
+    },
+    {
+      "scene": 16,
+      "sourceLabel": "明觸",
+      "x": 87,
+      "y": 73,
+      "reason": "Use the calm lower-right background, away from the touching paw and feeling ball."
+    },
+    {
+      "scene": 17,
+      "sourceLabel": "渴愛之毒",
+      "x": 12,
+      "y": 31,
+      "reason": "Use left foliage above the drinkers, away from their mouths, the water action and poison warning sign."
+    }
+  ],
+  "inscriptions": [
+    {
+      "scene": "scene-01",
+      "left": 12.5,
+      "top": 26.5,
+      "width": 23,
+      "safeBox": [
+        1,
+        21,
+        24,
+        32
+      ],
+      "id": "life-heading",
+      "sourceText": "生老病死",
+      "kind": "stone",
+      "sizes": {
+        "zh-Hant": 4.0,
+        "zh-Hans": 4.0,
+        "en": 2.2,
+        "ja": 3.2
+      },
+      "text": {
+        "zh-Hant": {
+          "text": "生老病死",
+          "html": "生老病死"
+        },
+        "zh-Hans": {
+          "text": "生老病死",
+          "html": "生老病死"
+        },
+        "en": {
+          "text": "Birth · Aging · Illness · Death",
+          "html": "Birth · Aging · Illness · Death"
+        },
+        "ja": {
+          "text": "生老病死",
+          "html": "<ruby>生老病死<rt>しょうろうびょうし</rt></ruby>"
+        }
+      },
+      "placementReason": "Use the open pale sky above the first tree, left of the tall canopy; the original central sky slot is occupied by a three-line translated caption."
+    },
+    {
+      "scene": "scene-06",
+      "left": 26.977,
+      "top": 71.1,
+      "width": 11.208,
+      "safeBox": [
+        21.373,
+        63.2,
+        32.581,
+        79.0
+      ],
+      "id": "alcohol-bottle",
+      "sourceText": "酒",
+      "kind": "sign",
+      "sizes": {
+        "zh-Hant": 6,
+        "zh-Hans": 6,
+        "en": 3.1,
+        "ja": 3.8
+      },
+      "text": {
+        "zh-Hant": {
+          "text": "酒",
+          "html": "酒"
+        },
+        "zh-Hans": {
+          "text": "酒",
+          "html": "酒"
+        },
+        "en": {
+          "text": "Wine",
+          "html": "Wine"
+        },
+        "ja": {
+          "text": "酒",
+          "html": "<ruby>酒<rt>さけ</rt></ruby>"
+        }
+      }
+    },
+    {
+      "scene": "scene-10",
+      "left": 50.5,
+      "top": 30.5,
+      "width": 13,
+      "safeBox": [
+        44,
+        22,
+        57,
+        39
+      ],
+      "id": "boat-choices",
+      "sourceText": "行\n(意志與推動力)",
+      "kind": "stone",
+      "sizes": {
+        "zh-Hant": 2.8,
+        "zh-Hans": 2.8,
+        "en": 2.2,
+        "ja": 2.8
+      },
+      "text": {
+        "zh-Hant": {
+          "text": "行\n(意志與推動力)",
+          "html": "<span class=\"art-inscription-head\">行</span>\n<span class=\"art-inscription-detail\">(意志與推動力)</span>"
+        },
+        "zh-Hans": {
+          "text": "行\n(意志与推动力)",
+          "html": "<span class=\"art-inscription-head\">行</span>\n<span class=\"art-inscription-detail\">(意志与推动力)</span>"
+        },
+        "en": {
+          "text": "Choices\n(Intention and Impetus)",
+          "html": "<span class=\"art-inscription-head\">Choices</span>\n<span class=\"art-inscription-detail\">(Intention and Impetus)</span>"
+        },
+        "ja": {
+          "text": "行\n（意志と推進力）",
+          "html": "<span class=\"art-inscription-head\"><ruby>行<rt>ぎょう</rt></ruby></span>\n<span class=\"art-inscription-detail\">（意志と推進力）</span>"
+        }
+      },
+      "placementReason": "Use the real open river gap between the two faces, below the caption and above the upper oar grip; keep all explanatory text."
+    },
+    {
+      "scene": "scene-10",
+      "left": 10.5,
+      "top": 42.5,
+      "width": 19,
+      "safeBox": [
+        1,
+        31,
+        20,
+        54
+      ],
+      "id": "boat-feeling-perception",
+      "sourceText": "受想\n(感受與認知)",
+      "kind": "stone",
+      "sizes": {
+        "zh-Hant": 3.5,
+        "zh-Hans": 3.5,
+        "en": 2.35,
+        "ja": 3.0
+      },
+      "text": {
+        "zh-Hant": {
+          "text": "受想\n(感受與認知)",
+          "html": "<span class=\"art-inscription-head\">受想</span>\n<span class=\"art-inscription-detail\">(感受與認知)</span>"
+        },
+        "zh-Hans": {
+          "text": "受想\n(感受与认知)",
+          "html": "<span class=\"art-inscription-head\">受想</span>\n<span class=\"art-inscription-detail\">(感受与认知)</span>"
+        },
+        "en": {
+          "text": "Feeling and Perception\n(Feeling and Cognition)",
+          "html": "<span class=\"art-inscription-head\">Feeling and Perception</span>\n<span class=\"art-inscription-detail\">(Feeling and Cognition)</span>"
+        },
+        "ja": {
+          "text": "受・想\n（感受と認知）",
+          "html": "<span class=\"art-inscription-head\"><ruby>受<rt>じゅ</rt></ruby>・<ruby>想<rt>そう</rt></ruby></span>\n<span class=\"art-inscription-detail\">（感受と認知）</span>"
+        }
+      }
+    },
+    {
+      "scene": "scene-10",
+      "left": 92.5,
+      "top": 47.5,
+      "width": 13,
+      "safeBox": [
+        86,
+        31,
+        99,
+        64
+      ],
+      "id": "boat-body",
+      "sourceText": "色身\n(身體載具)",
+      "kind": "stone",
+      "sizes": {
+        "zh-Hant": 3.6,
+        "zh-Hans": 3.6,
+        "en": 2.3,
+        "ja": 2.8
+      },
+      "text": {
+        "zh-Hant": {
+          "text": "色身\n(身體載具)",
+          "html": "<span class=\"art-inscription-head\">色身</span>\n<span class=\"art-inscription-detail\">(身體載具)</span>"
+        },
+        "zh-Hans": {
+          "text": "色身\n(身体载具)",
+          "html": "<span class=\"art-inscription-head\">色身</span>\n<span class=\"art-inscription-detail\">(身体载具)</span>"
+        },
+        "en": {
+          "text": "Bodily Form\n(The Body as a Vessel)",
+          "html": "<span class=\"art-inscription-head\">Bodily Form</span>\n<span class=\"art-inscription-detail\">(The Body as a Vessel)</span>"
+        },
+        "ja": {
+          "text": "色身\n（身体の乗り物）",
+          "html": "<span class=\"art-inscription-head\"><ruby>色身<rt>しきしん</rt></ruby></span>\n<span class=\"art-inscription-detail\">（身体の乗り物）</span>"
+        }
+      }
+    },
+    {
+      "scene": "scene-10",
+      "left": 7.5,
+      "top": 65.5,
+      "width": 13,
+      "safeBox": [
+        1,
+        56,
+        14,
+        75
+      ],
+      "id": "river-birth-death",
+      "sourceText": "生死之流",
+      "kind": "stone",
+      "sizes": {
+        "zh-Hant": 2.5,
+        "zh-Hans": 2.5,
+        "en": 2.35,
+        "ja": 2.8
+      },
+      "text": {
+        "zh-Hant": {
+          "text": "生死之流",
+          "html": "生死之流"
+        },
+        "zh-Hans": {
+          "text": "生死之流",
+          "html": "生死之流"
+        },
+        "en": {
+          "text": "Stream of Birth and Death",
+          "html": "Stream of Birth and Death"
+        },
+        "ja": {
+          "text": "生死の流れ",
+          "html": "<ruby>生死<rt>しょうじ</rt></ruby>の流れ"
+        }
+      }
+    },
+    {
+      "scene": "scene-11",
+      "left": 7.25,
+      "top": 33,
+      "width": 13.5,
+      "safeBox": [
+        0.5,
+        28.5,
+        14,
+        37.5
+      ],
+      "id": "name-form-one",
+      "sourceText": "名色1",
+      "kind": "tag",
+      "sizes": {
+        "zh-Hant": 3.6,
+        "zh-Hans": 3.6,
+        "en": 1.8,
+        "ja": 3.0
+      },
+      "text": {
+        "zh-Hant": {
+          "text": "名色1",
+          "html": "名色1"
+        },
+        "zh-Hans": {
+          "text": "名色1",
+          "html": "名色1"
+        },
+        "en": {
+          "text": "Name and Form 1",
+          "html": "Name and Form 1"
+        },
+        "ja": {
+          "text": "名色1",
+          "html": "<ruby>名色<rt>みょうしき</rt></ruby>1"
+        }
+      }
+    },
+    {
+      "scene": "scene-11",
+      "left": 43.0,
+      "top": 30.0,
+      "width": 11.0,
+      "safeBox": [
+        37.5,
+        23,
+        48.5,
+        37
+      ],
+      "id": "consciousness-one",
+      "sourceText": "識1",
+      "kind": "tag",
+      "sizes": {
+        "zh-Hant": 3.6,
+        "zh-Hans": 3.6,
+        "en": 1.8,
+        "ja": 3.0
+      },
+      "text": {
+        "zh-Hant": {
+          "text": "識1",
+          "html": "識1"
+        },
+        "zh-Hans": {
+          "text": "识1",
+          "html": "识1"
+        },
+        "en": {
+          "text": "Consciousness 1",
+          "html": "Consciousness 1"
+        },
+        "ja": {
+          "text": "識1",
+          "html": "<ruby>識<rt>しき</rt></ruby>1"
+        }
+      }
+    },
+    {
+      "scene": "scene-11",
+      "left": 60.5,
+      "top": 27.0,
+      "width": 13,
+      "safeBox": [
+        54,
+        20,
+        67,
+        37
+      ],
+      "id": "consciousness-two",
+      "sourceText": "識2",
+      "kind": "tag",
+      "sizes": {
+        "zh-Hant": 3.6,
+        "zh-Hans": 3.6,
+        "en": 1.8,
+        "ja": 3.0
+      },
+      "text": {
+        "zh-Hant": {
+          "text": "識2",
+          "html": "識2"
+        },
+        "zh-Hans": {
+          "text": "识2",
+          "html": "识2"
+        },
+        "en": {
+          "text": "Consciousness 2",
+          "html": "Consciousness 2"
+        },
+        "ja": {
+          "text": "識2",
+          "html": "<ruby>識<rt>しき</rt></ruby>2"
+        }
+      },
+      "placementReason": "The actual blue-sky slot remains empty to y37, before the independently measured tail begins at y39.4; allow the translated caption clearance without crossing the tail or right face."
+    },
+    {
+      "scene": "scene-11",
+      "left": 90.5,
+      "top": 41.5,
+      "width": 7,
+      "safeBox": [
+        87,
+        35.5,
+        94,
+        47.5
+      ],
+      "id": "name-form-two",
+      "sourceText": "名色2",
+      "kind": "tag",
+      "sizes": {
+        "zh-Hant": 3.0,
+        "zh-Hans": 3.0,
+        "en": 1.5,
+        "ja": 2.6
+      },
+      "text": {
+        "zh-Hant": {
+          "text": "名色2",
+          "html": "名色2"
+        },
+        "zh-Hans": {
+          "text": "名色2",
+          "html": "名色2"
+        },
+        "en": {
+          "text": "Name and Form 2",
+          "html": "Name and Form 2"
+        },
+        "ja": {
+          "text": "名色2",
+          "html": "<ruby>名色<rt>みょうしき</rt></ruby>2"
+        }
+      },
+      "placementReason": "Use the real blank sky between the raised arm and orange foliage, below the grip and above the outstretched hand, right of the face. The former above-grip slot was blocked by translated captions."
+    }
+  ],
+  "coordinateSystem": "Percent of the original-source-aspect central frame. New inscriptions are rendered only after the clean wide plate successfully decodes; derived teaching anchors restore original source styles on fallback."
+}
