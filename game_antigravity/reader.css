@@ -120,19 +120,32 @@ html.ag-standalone .ag-reader-frame {
 }
 
 .ag-r-btn--title {
-  max-width: min(320px, 44vw);
+  display: grid;
+  grid-template-columns: auto auto;
+  justify-content: center;
+  gap: 2px 6px;
+  max-width: min(200px, 44vw);
+  border-radius: 16px;
+  line-height: 1.25;
   overflow: hidden;
 }
 
 #ag-reader-book-title {
+  grid-column: 1 / -1;
+  min-width: 0;
   overflow: hidden;
   text-overflow: ellipsis;
 }
 
 .ag-r-pos {
+  justify-self: end;
   font-weight: 600;
   color: #f5da96;
   font-variant-numeric: tabular-nums;
+}
+
+.ag-r-btn--title > [aria-hidden="true"] {
+  justify-self: start;
 }
 
 .ag-r-btn--close {
@@ -176,7 +189,7 @@ html.ag-standalone .ag-reader-frame {
 
 @media (min-width: 720px) and (orientation: portrait) {
   .ag-caption-band {
-    padding: max(112px, calc(env(safe-area-inset-top, 0px) + 88px)) 24px 22px;
+    padding: max(126px, calc(env(safe-area-inset-top, 0px) + 102px)) 24px 22px;
   }
 }
 
@@ -184,6 +197,7 @@ html.ag-standalone .ag-reader-frame {
   max-width: 860px;
   margin: 0 auto;
   text-align: center;
+  text-wrap: balance;
   font-size: clamp(16px, 1.85vw, 21px);
   font-weight: 600;
   line-height: 1.65;
@@ -548,7 +562,7 @@ body[data-pure="true"] .ag-auto-toggle:not([aria-pressed="true"]) {
     font-size: 13px;
   }
   .ag-caption-band {
-    padding: calc(max(22px, env(safe-area-inset-top, 0px)) + 58px) 16px 22px;
+    padding: calc(max(22px, env(safe-area-inset-top, 0px)) + 72px) 16px 22px;
   }
   .ag-caption-content {
     font-size: 15.5px;

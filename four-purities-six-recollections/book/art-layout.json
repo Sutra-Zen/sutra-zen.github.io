@@ -1,0 +1,4031 @@
+{
+  "schema": 1,
+  "bookId": "four-purities-six-recollections",
+  "coordinateBasis": "Original-aspect centered artwork frame; positions and boxes from decoded final JPEG measurements.",
+  "candidateStatus": "Measured coordinates in the original-aspect centered artwork frame; fixed authored typography with language and viewport variants.",
+  "inscriptions": [
+    {
+      "id": "dharma-follower",
+      "scene": "S01",
+      "kind": "sign",
+      "labelKey": "隨法行",
+      "originalText": "隨法行",
+      "left": 39.372,
+      "top": 20.906,
+      "width": 15.44,
+      "size": 2.5,
+      "sizes": {
+        "zh-Hant": 2.6,
+        "zh-Hans": 2.6,
+        "en": 1.8,
+        "ja": 2.8
+      },
+      "safeBox": [
+        31.652,
+        15.633,
+        47.092,
+        26.179
+      ],
+      "blankBox": [
+        31.652,
+        15.633,
+        47.092,
+        26.179
+      ],
+      "labelCenter": [
+        39.372,
+        20.906
+      ],
+      "sourceCoordinateBasis": "actual original-aspect central frame, percentages",
+      "text": {
+        "zh-Hant": {
+          "text": "Dharma-follower\n隨法行",
+          "html": "<span class=\"art-inscription-detail\">Dharma-follower</span><span class=\"art-inscription-head\">隨法行</span>"
+        },
+        "zh-Hans": {
+          "text": "Dharma-follower\n随法行",
+          "html": "<span class=\"art-inscription-detail\">Dharma-follower</span><span class=\"art-inscription-head\">随法行</span>"
+        },
+        "en": "Follower of teachings",
+        "ja": {
+          "text": "随法行",
+          "html": "<ruby>随法行<rt>ずいほうぎょう</rt></ruby>"
+        }
+      },
+      "languages": {
+        "zh-Hant": {
+          "portrait": {
+            "detailTrackingEm": -0.015
+          },
+          "shortLandscape": {
+            "detailTrackingEm": -0.015
+          }
+        },
+        "zh-Hans": {
+          "portrait": {
+            "detailTrackingEm": -0.015
+          },
+          "shortLandscape": {
+            "detailTrackingEm": -0.015
+          }
+        }
+      }
+    },
+    {
+      "id": "faith-follower",
+      "scene": "S01",
+      "kind": "sign",
+      "labelKey": "隨信行",
+      "originalText": "隨信行",
+      "left": 38.541,
+      "top": 69.851,
+      "width": 15.856,
+      "size": 2.5,
+      "sizes": {
+        "zh-Hant": 2.6,
+        "zh-Hans": 2.6,
+        "en": 1.9,
+        "ja": 2.8
+      },
+      "safeBox": [
+        30.613,
+        64.764,
+        46.469,
+        74.938
+      ],
+      "blankBox": [
+        30.613,
+        64.764,
+        46.469,
+        74.938
+      ],
+      "labelCenter": [
+        38.541,
+        69.851
+      ],
+      "sourceCoordinateBasis": "actual original-aspect central frame, percentages",
+      "text": {
+        "zh-Hant": {
+          "text": "Faith-follower\n隨信行",
+          "html": "<span class=\"art-inscription-detail\">Faith-follower</span><span class=\"art-inscription-head\">隨信行</span>"
+        },
+        "zh-Hans": {
+          "text": "Faith-follower\n随信行",
+          "html": "<span class=\"art-inscription-detail\">Faith-follower</span><span class=\"art-inscription-head\">随信行</span>"
+        },
+        "en": "Follower by faith",
+        "ja": {
+          "text": "随信行",
+          "html": "<ruby>随信行<rt>ずいしんぎょう</rt></ruby>"
+        }
+      },
+      "languages": {
+        "zh-Hant": {
+          "portrait": {
+            "left": 38.341
+          },
+          "shortLandscape": {
+            "pictureAnchored": true
+          }
+        },
+        "zh-Hans": {
+          "portrait": {
+            "left": 38.341
+          },
+          "shortLandscape": {
+            "pictureAnchored": true
+          }
+        }
+      }
+    },
+    {
+      "id": "stream-entry",
+      "scene": "S01",
+      "kind": "sign",
+      "labelKey": "須陀洹",
+      "originalText": "須陀洹",
+      "left": 60.04,
+      "top": 25.683,
+      "width": 15.787,
+      "size": 2.5,
+      "sizes": {
+        "zh-Hant": 2.6,
+        "zh-Hans": 2.6,
+        "en": 2.2,
+        "ja": 2.8
+      },
+      "safeBox": [
+        52.146,
+        20.844,
+        67.933,
+        30.521
+      ],
+      "blankBox": [
+        52.146,
+        20.844,
+        67.933,
+        30.521
+      ],
+      "labelCenter": [
+        60.04,
+        25.683
+      ],
+      "sourceCoordinateBasis": "actual original-aspect central frame, percentages",
+      "text": {
+        "zh-Hant": {
+          "text": "Stream-entry\n須陀洹",
+          "html": "<span class=\"art-inscription-detail\">Stream-entry</span><span class=\"art-inscription-head\">須陀洹</span>"
+        },
+        "zh-Hans": {
+          "text": "Stream-entry\n须陀洹",
+          "html": "<span class=\"art-inscription-detail\">Stream-entry</span><span class=\"art-inscription-head\">须陀洹</span>"
+        },
+        "en": "Stream-entry",
+        "ja": {
+          "text": "須陀洹",
+          "html": "<ruby>須陀洹<rt>しゅだおん</rt></ruby>"
+        }
+      }
+    },
+    {
+      "id": "nirvana",
+      "scene": "S01",
+      "kind": "sign",
+      "labelKey": "涅槃",
+      "originalText": "涅槃",
+      "left": 86.904,
+      "top": 38.585,
+      "width": 19.387,
+      "size": 2.5,
+      "sizes": {
+        "zh-Hant": 2.6,
+        "zh-Hans": 2.6,
+        "en": 2.0,
+        "ja": 3.0
+      },
+      "safeBox": [
+        77.211,
+        33.002,
+        96.598,
+        44.169
+      ],
+      "blankBox": [
+        77.211,
+        33.002,
+        96.598,
+        44.169
+      ],
+      "labelCenter": [
+        86.904,
+        38.585
+      ],
+      "sourceCoordinateBasis": "actual original-aspect central frame, percentages",
+      "text": {
+        "zh-Hant": {
+          "text": "Nirvana / Cessation\n涅槃",
+          "html": "<span class=\"art-inscription-detail\">Nirvana / Cessation</span><span class=\"art-inscription-head\">涅槃</span>"
+        },
+        "zh-Hans": {
+          "text": "Nirvana / Cessation\n涅槃",
+          "html": "<span class=\"art-inscription-detail\">Nirvana / Cessation</span><span class=\"art-inscription-head\">涅槃</span>"
+        },
+        "en": "Nirvana / Cessation",
+        "ja": {
+          "text": "涅槃",
+          "html": "<ruby>涅槃<rt>ねはん</rt></ruby>"
+        }
+      }
+    },
+    {
+      "id": "associate-good-friends",
+      "scene": "S02",
+      "kind": "sign",
+      "labelKey": "親近善友",
+      "originalText": "親近善友",
+      "left": 14.545,
+      "top": 23.884,
+      "width": 15.512,
+      "size": 2.8,
+      "sizes": {
+        "zh-Hant": 2.8,
+        "zh-Hans": 2.8,
+        "en": 1.8,
+        "ja": 2.0
+      },
+      "safeBox": [
+        6.789,
+        19.975,
+        22.301,
+        27.792
+      ],
+      "blankBox": [
+        6.789,
+        19.975,
+        22.301,
+        27.792
+      ],
+      "labelCenter": [
+        14.545,
+        23.884
+      ],
+      "sourceCoordinateBasis": "actual original-aspect central frame, percentages",
+      "text": {
+        "zh-Hant": "親近善友",
+        "zh-Hans": "亲近善友",
+        "en": "Associate with good friends",
+        "ja": {
+          "text": "善友に親しむ",
+          "html": "<ruby>善友<rt>ぜんゆう</rt></ruby>に<ruby>親しむ<rt>したしむ</rt></ruby>"
+        }
+      },
+      "languages": {
+        "en": {
+          "top": 24.084
+        }
+      }
+    },
+    {
+      "id": "hear-true-teaching",
+      "scene": "S02",
+      "kind": "sign",
+      "labelKey": "聽聞正法",
+      "originalText": "聽聞正法",
+      "left": 12.745,
+      "top": 71.774,
+      "width": 18.697,
+      "size": 2.8,
+      "sizes": {
+        "zh-Hant": 2.8,
+        "zh-Hans": 2.8,
+        "en": 1.8,
+        "ja": 2.3
+      },
+      "safeBox": [
+        3.396,
+        68.114,
+        22.093,
+        75.434
+      ],
+      "blankBox": [
+        3.396,
+        68.114,
+        22.093,
+        75.434
+      ],
+      "labelCenter": [
+        12.745,
+        71.774
+      ],
+      "sourceCoordinateBasis": "actual original-aspect central frame, percentages",
+      "text": {
+        "zh-Hant": "聽聞正法",
+        "zh-Hans": "听闻正法",
+        "en": "Listen to the true teaching",
+        "ja": {
+          "text": "正法を聞く",
+          "html": "<ruby>正法<rt>しょうぼう</rt></ruby>を<ruby>聞く<rt>きく</rt></ruby>"
+        }
+      },
+      "languages": {
+        "en": {
+          "opticalCenter": true,
+          "shortLandscape": {
+            "pictureAnchored": true
+          }
+        },
+        "zh-Hant": {
+          "shortLandscape": {
+            "pictureAnchored": true
+          }
+        },
+        "zh-Hans": {
+          "shortLandscape": {
+            "pictureAnchored": true
+          }
+        },
+        "ja": {
+          "shortLandscape": {
+            "pictureAnchored": true
+          }
+        }
+      }
+    },
+    {
+      "id": "careful-attention",
+      "scene": "S02",
+      "kind": "sign",
+      "labelKey": "內正思惟",
+      "originalText": "內正思惟",
+      "left": 57.375,
+      "top": 27.481,
+      "width": 16.828,
+      "size": 2.8,
+      "sizes": {
+        "zh-Hant": 2.8,
+        "zh-Hans": 2.8,
+        "en": 1.8,
+        "ja": 2.5
+      },
+      "safeBox": [
+        48.961,
+        23.697,
+        65.789,
+        31.266
+      ],
+      "blankBox": [
+        48.961,
+        23.697,
+        65.789,
+        31.266
+      ],
+      "labelCenter": [
+        57.375,
+        27.481
+      ],
+      "sourceCoordinateBasis": "actual original-aspect central frame, percentages",
+      "text": {
+        "zh-Hant": "內正思惟",
+        "zh-Hans": "内正思惟",
+        "en": "Rational application of mind",
+        "ja": {
+          "text": "如理作意",
+          "html": "<ruby>如理作意<rt>にょりさい</rt></ruby>"
+        }
+      },
+      "languages": {
+        "en": {
+          "opticalCenter": true
+        }
+      }
+    },
+    {
+      "id": "practice-in-accordance",
+      "scene": "S02",
+      "kind": "sign",
+      "labelKey": "法次法向",
+      "originalText": "法次法向",
+      "left": 91.653,
+      "top": 55.956,
+      "width": 13.226,
+      "size": 2.8,
+      "sizes": {
+        "zh-Hant": 2.8,
+        "zh-Hans": 2.8,
+        "en": 1.8,
+        "ja": 2.0
+      },
+      "safeBox": [
+        85.04,
+        49.38,
+        98.266,
+        62.531
+      ],
+      "blankBox": [
+        85.04,
+        49.38,
+        98.266,
+        62.531
+      ],
+      "labelCenter": [
+        91.653,
+        55.956
+      ],
+      "sourceCoordinateBasis": "actual original-aspect central frame, percentages",
+      "text": {
+        "zh-Hant": "法次法向",
+        "zh-Hans": "法次法向",
+        "en": "Practice in line with the teaching",
+        "ja": {
+          "text": "教えに従って実践する",
+          "html": "<ruby>教え<rt>おしえ</rt></ruby>に<ruby>従って<rt>したがって</rt></ruby><ruby>実践する<rt>じっせんする</rt></ruby>"
+        }
+      },
+      "languages": {
+        "ja": {
+          "shortLandscape": {
+            "pictureAnchored": true
+          }
+        }
+      }
+    },
+    {
+      "id": "recollection-dhamma",
+      "scene": "S08",
+      "kind": "sign",
+      "labelKey": "念法",
+      "originalText": "念法",
+      "left": 21.881,
+      "top": 41.936,
+      "width": 17.453,
+      "size": 2.55,
+      "sizes": {
+        "zh-Hant": 2.55,
+        "zh-Hans": 2.55,
+        "en": 1.8,
+        "ja": 2.2
+      },
+      "safeBox": [
+        13.155,
+        37.965,
+        30.608,
+        45.906
+      ],
+      "blankBox": [
+        13.155,
+        37.965,
+        30.608,
+        45.906
+      ],
+      "labelCenter": [
+        21.881,
+        41.936
+      ],
+      "sourceCoordinateBasis": "actual original-aspect central frame, percentages",
+      "text": {
+        "zh-Hant": "念法",
+        "zh-Hans": "念法",
+        "en": "Recollect the teaching",
+        "ja": {
+          "text": "念法",
+          "html": "<ruby>念法<rt>ねんぽう</rt></ruby>"
+        }
+      },
+      "languages": {
+        "ja": {
+          "top": 42.336
+        },
+        "en": {
+          "top": 42.136
+        }
+      }
+    },
+    {
+      "id": "recollection-devas",
+      "scene": "S08",
+      "kind": "sign",
+      "labelKey": "念天",
+      "originalText": "念天",
+      "left": 64.405,
+      "top": 21.402,
+      "width": 13.99,
+      "size": 2.55,
+      "sizes": {
+        "zh-Hant": 2.55,
+        "zh-Hans": 2.55,
+        "en": 1.8,
+        "ja": 2.2
+      },
+      "safeBox": [
+        57.41,
+        17.494,
+        71.4,
+        25.31
+      ],
+      "blankBox": [
+        57.41,
+        17.494,
+        71.4,
+        25.31
+      ],
+      "labelCenter": [
+        64.405,
+        21.402
+      ],
+      "sourceCoordinateBasis": "actual original-aspect central frame, percentages",
+      "text": {
+        "zh-Hant": "念天",
+        "zh-Hans": "念天",
+        "en": "Recollect the deities",
+        "ja": {
+          "text": "念天",
+          "html": "<ruby>念天<rt>ねんてん</rt></ruby>"
+        }
+      },
+      "languages": {
+        "ja": {
+          "top": 21.802
+        },
+        "en": {
+          "top": 21.602
+        }
+      }
+    },
+    {
+      "id": "recollection-sangha",
+      "scene": "S08",
+      "kind": "sign",
+      "labelKey": "念僧",
+      "originalText": "念僧",
+      "left": 81.269,
+      "top": 49.38,
+      "width": 17.661,
+      "size": 2.55,
+      "sizes": {
+        "zh-Hant": 2.55,
+        "zh-Hans": 2.55,
+        "en": 1.8,
+        "ja": 2.2
+      },
+      "safeBox": [
+        72.439,
+        45.409,
+        90.1,
+        53.35
+      ],
+      "blankBox": [
+        72.439,
+        45.409,
+        90.1,
+        53.35
+      ],
+      "labelCenter": [
+        81.269,
+        49.38
+      ],
+      "sourceCoordinateBasis": "actual original-aspect central frame, percentages",
+      "text": {
+        "zh-Hant": "念僧",
+        "zh-Hans": "念僧",
+        "en": "Recollect the Saṅgha",
+        "ja": {
+          "text": "念僧",
+          "html": "<ruby>念僧<rt>ねんそう</rt></ruby>"
+        }
+      },
+      "languages": {
+        "ja": {
+          "top": 49.78
+        },
+        "en": {
+          "top": 49.58
+        }
+      }
+    },
+    {
+      "id": "recollection-buddha",
+      "scene": "S08",
+      "kind": "sign",
+      "labelKey": "念佛",
+      "originalText": "念佛",
+      "left": 15.337,
+      "top": 57.817,
+      "width": 16.552,
+      "size": 2.55,
+      "sizes": {
+        "zh-Hant": 2.55,
+        "zh-Hans": 2.55,
+        "en": 1.8,
+        "ja": 2.2
+      },
+      "safeBox": [
+        7.061,
+        53.722,
+        23.613,
+        61.911
+      ],
+      "blankBox": [
+        7.061,
+        53.722,
+        23.613,
+        61.911
+      ],
+      "labelCenter": [
+        15.337,
+        57.817
+      ],
+      "sourceCoordinateBasis": "actual original-aspect central frame, percentages",
+      "text": {
+        "zh-Hant": "念佛",
+        "zh-Hans": "念佛",
+        "en": "Recollect the Buddha",
+        "ja": {
+          "text": "念仏",
+          "html": "<ruby>念仏<rt>ねんぶつ</rt></ruby>"
+        }
+      },
+      "languages": {
+        "ja": {
+          "top": 58.217
+        },
+        "en": {
+          "top": 58.017
+        }
+      }
+    },
+    {
+      "id": "recollection-generosity",
+      "scene": "S08",
+      "kind": "sign",
+      "labelKey": "念施",
+      "originalText": "念施",
+      "left": 15.787,
+      "top": 70.596,
+      "width": 18.7,
+      "size": 2.55,
+      "sizes": {
+        "zh-Hant": 2.55,
+        "zh-Hans": 2.55,
+        "en": 1.8,
+        "ja": 2.2
+      },
+      "safeBox": [
+        6.437,
+        67.494,
+        25.137,
+        73.697
+      ],
+      "blankBox": [
+        6.437,
+        67.494,
+        25.137,
+        73.697
+      ],
+      "labelCenter": [
+        15.787,
+        70.596
+      ],
+      "sourceCoordinateBasis": "actual original-aspect central frame, percentages",
+      "text": {
+        "zh-Hant": "念施",
+        "zh-Hans": "念施",
+        "en": "Recollect generosity",
+        "ja": {
+          "text": "念施",
+          "html": "<ruby>念施<rt>ねんせ</rt></ruby>"
+        }
+      },
+      "languages": {
+        "ja": {
+          "top": 71.096,
+          "shortLandscape": {
+            "pictureAnchored": true
+          }
+        }
+      }
+    },
+    {
+      "id": "recollection-ethics",
+      "scene": "S08",
+      "kind": "sign",
+      "labelKey": "念戒",
+      "originalText": "念戒",
+      "left": 81.65,
+      "top": 70.596,
+      "width": 18.699,
+      "size": 2.55,
+      "sizes": {
+        "zh-Hant": 2.55,
+        "zh-Hans": 2.55,
+        "en": 1.8,
+        "ja": 2.2
+      },
+      "safeBox": [
+        72.301,
+        67.494,
+        91.0,
+        73.697
+      ],
+      "blankBox": [
+        72.301,
+        67.494,
+        91.0,
+        73.697
+      ],
+      "labelCenter": [
+        81.65,
+        70.596
+      ],
+      "sourceCoordinateBasis": "actual original-aspect central frame, percentages",
+      "text": {
+        "zh-Hant": "念戒",
+        "zh-Hans": "念戒",
+        "en": "Recollect ethics",
+        "ja": {
+          "text": "念戒",
+          "html": "<ruby>念戒<rt>ねんかい</rt></ruby>"
+        }
+      },
+      "languages": {
+        "ja": {
+          "top": 71.096,
+          "shortLandscape": {
+            "pictureAnchored": true
+          }
+        }
+      }
+    }
+  ],
+  "teaching": [
+    {
+      "scene": "S02",
+      "overlayId": "S02-0",
+      "x": 43,
+      "y": 19,
+      "width": 28,
+      "languages": {
+        "zh-Hant": {
+          "x": 80.5,
+          "y": 22.5,
+          "shortLandscape": {
+            "x": 83.3,
+            "y": 23.8
+          }
+        },
+        "zh-Hans": {
+          "x": 80.5,
+          "y": 22.5,
+          "shortLandscape": {
+            "x": 83.3,
+            "y": 23.8
+          }
+        },
+        "en": {
+          "x": 63,
+          "y": 19,
+          "width": 57,
+          "fontSizeCqw": 3.8,
+          "shortLandscape": {
+            "y": 20.2
+          }
+        },
+        "ja": {
+          "x": 74,
+          "y": 24,
+          "width": 22,
+          "fontSizeCqw": 5.2,
+          "shortLandscape": {
+            "x": 87.3,
+            "y": 24.28
+          }
+        }
+      }
+    },
+    {
+      "scene": "S04",
+      "overlayId": "S04-0",
+      "x": 50,
+      "y": 37,
+      "width": 45,
+      "languages": {
+        "zh-Hant": {
+          "y": 33
+        },
+        "zh-Hans": {
+          "y": 33
+        },
+        "en": {
+          "x": 50,
+          "y": 33,
+          "width": 88,
+          "fontSizeCqw": 4.4
+        },
+        "ja": {
+          "x": 50,
+          "y": 34,
+          "width": 60,
+          "fontSizeCqw": 6.5
+        }
+      }
+    },
+    {
+      "scene": "S05",
+      "overlayId": "S05-0",
+      "x": 50,
+      "y": 30,
+      "width": 45,
+      "languages": {
+        "zh-Hant": {},
+        "zh-Hans": {},
+        "en": {
+          "x": 50,
+          "y": 30,
+          "width": 72,
+          "fontSizeCqw": 4.2
+        },
+        "ja": {
+          "x": 50,
+          "y": 31,
+          "width": 60,
+          "fontSizeCqw": 6.5
+        }
+      }
+    },
+    {
+      "scene": "S06",
+      "overlayId": "S06-0",
+      "x": 41,
+      "y": 24,
+      "width": 45,
+      "languages": {
+        "zh-Hant": {},
+        "zh-Hans": {},
+        "en": {
+          "x": 36,
+          "y": 22,
+          "width": 62,
+          "fontSizeCqw": 4.2
+        },
+        "ja": {
+          "x": 38,
+          "y": 24,
+          "width": 60,
+          "fontSizeCqw": 6.5
+        }
+      }
+    },
+    {
+      "scene": "S07",
+      "overlayId": "S07-0",
+      "x": 50,
+      "y": 30,
+      "width": 45,
+      "languages": {
+        "zh-Hant": {},
+        "zh-Hans": {},
+        "en": {
+          "x": 50,
+          "y": 28,
+          "width": 55,
+          "fontSizeCqw": 4.2
+        },
+        "ja": {
+          "x": 50,
+          "y": 28,
+          "width": 60,
+          "fontSizeCqw": 6.5
+        }
+      }
+    },
+    {
+      "scene": "S08",
+      "overlayId": "S08-0",
+      "x": 50,
+      "y": 30,
+      "width": 22,
+      "languages": {
+        "zh-Hant": {
+          "y": 38
+        },
+        "zh-Hans": {
+          "y": 38
+        },
+        "en": {
+          "x": 52,
+          "y": 36,
+          "width": 62,
+          "fontSizeCqw": 4.8
+        },
+        "ja": {
+          "x": 50,
+          "y": 38.5,
+          "width": 32,
+          "fontSizeCqw": 7
+        }
+      }
+    },
+    {
+      "scene": "END",
+      "overlayId": "END-0",
+      "x": 50,
+      "y": 54,
+      "width": 82,
+      "languages": {
+        "zh-Hant": {},
+        "zh-Hans": {},
+        "en": {
+          "x": 50,
+          "y": 54,
+          "width": 90,
+          "fontSizeCqw": 5,
+          "portrait": {
+            "width": 70
+          }
+        },
+        "ja": {
+          "x": 50,
+          "y": 54,
+          "width": 94,
+          "fontSizeCqw": 5.7,
+          "portrait": {
+            "width": 70,
+            "y": 59
+          },
+          "shortLandscape": {
+            "width": 80
+          }
+        }
+      }
+    }
+  ],
+  "criticalRegions": [
+    {
+      "scene": "S01",
+      "regions": [
+        {
+          "id": "teacher-whole",
+          "panel": null,
+          "percentXYXY": [
+            10.395,
+            9.429,
+            29.921,
+            39.082
+          ]
+        },
+        {
+          "id": "teacher-face",
+          "panel": null,
+          "percentXYXY": [
+            18.15,
+            13.772,
+            26.32,
+            26.551
+          ]
+        },
+        {
+          "id": "teacher-ears",
+          "panel": null,
+          "percentXYXY": [
+            18.288,
+            12.283,
+            26.251,
+            20.223
+          ]
+        },
+        {
+          "id": "teacher-left-eye",
+          "panel": null,
+          "percentXYXY": [
+            21.196,
+            19.107,
+            23.066,
+            22.953
+          ]
+        },
+        {
+          "id": "teacher-right-eye",
+          "panel": null,
+          "percentXYXY": [
+            24.035,
+            19.107,
+            25.905,
+            22.705
+          ]
+        },
+        {
+          "id": "teacher-magnifier",
+          "panel": null,
+          "percentXYXY": [
+            25.766,
+            18.238,
+            30.059,
+            28.536
+          ]
+        },
+        {
+          "id": "teacher-magnifier-paw",
+          "panel": null,
+          "percentXYXY": [
+            25.143,
+            26.303,
+            27.566,
+            32.134
+          ]
+        },
+        {
+          "id": "teacher-other-paw",
+          "panel": null,
+          "percentXYXY": [
+            18.773,
+            28.288,
+            21.681,
+            33.251
+          ]
+        },
+        {
+          "id": "teacher-tail",
+          "panel": null,
+          "percentXYXY": [
+            10.395,
+            18.61,
+            14.411,
+            35.236
+          ]
+        },
+        {
+          "id": "closed-bank-books",
+          "panel": null,
+          "percentXYXY": [
+            2.225,
+            25.062,
+            10.464,
+            34.988
+          ]
+        },
+        {
+          "id": "left-open-book",
+          "panel": null,
+          "percentXYXY": [
+            3.887,
+            37.097,
+            13.719,
+            47.519
+          ]
+        },
+        {
+          "id": "middle-open-book",
+          "panel": null,
+          "percentXYXY": [
+            24.866,
+            35.98,
+            34.006,
+            45.285
+          ]
+        },
+        {
+          "id": "upper-open-book",
+          "panel": null,
+          "percentXYXY": [
+            32.69,
+            31.762,
+            41.484,
+            40.074
+          ]
+        },
+        {
+          "id": "prayer-rabbit-whole",
+          "panel": null,
+          "percentXYXY": [
+            8.803,
+            55.459,
+            22.096,
+            87.097
+          ]
+        },
+        {
+          "id": "prayer-rabbit-face",
+          "panel": null,
+          "percentXYXY": [
+            13.649,
+            58.313,
+            20.712,
+            68.983
+          ]
+        },
+        {
+          "id": "prayer-rabbit-ears",
+          "panel": null,
+          "percentXYXY": [
+            8.803,
+            55.335,
+            17.942,
+            62.779
+          ]
+        },
+        {
+          "id": "prayer-rabbit-visible-eye",
+          "panel": null,
+          "percentXYXY": [
+            16.557,
+            61.29,
+            18.15,
+            64.64
+          ]
+        },
+        {
+          "id": "prayer-rabbit-joined-paws",
+          "panel": null,
+          "percentXYXY": [
+            18.081,
+            67.866,
+            20.781,
+            74.938
+          ]
+        },
+        {
+          "id": "prayer-rabbit-tail",
+          "panel": null,
+          "percentXYXY": [
+            11.503,
+            76.179,
+            14.134,
+            81.638
+          ]
+        },
+        {
+          "id": "walking-cat-whole",
+          "panel": null,
+          "percentXYXY": [
+            45.084,
+            35.112,
+            59.07,
+            65.881
+          ]
+        },
+        {
+          "id": "walking-cat-face",
+          "panel": null,
+          "percentXYXY": [
+            50.415,
+            37.469,
+            58.239,
+            48.387
+          ]
+        },
+        {
+          "id": "walking-cat-ears",
+          "panel": null,
+          "percentXYXY": [
+            50.969,
+            34.864,
+            57.201,
+            41.439
+          ]
+        },
+        {
+          "id": "walking-cat-left-eye",
+          "panel": null,
+          "percentXYXY": [
+            53.808,
+            40.819,
+            55.47,
+            43.921
+          ]
+        },
+        {
+          "id": "walking-cat-right-eye",
+          "panel": null,
+          "percentXYXY": [
+            55.955,
+            40.447,
+            57.478,
+            43.548
+          ]
+        },
+        {
+          "id": "walking-cat-tail",
+          "panel": null,
+          "percentXYXY": [
+            45.015,
+            46.154,
+            48.823,
+            55.459
+          ]
+        },
+        {
+          "id": "walking-cat-feet",
+          "panel": null,
+          "percentXYXY": [
+            49.515,
+            59.801,
+            58.516,
+            65.881
+          ]
+        },
+        {
+          "id": "walking-rabbit-whole",
+          "panel": null,
+          "percentXYXY": [
+            57.686,
+            34.615,
+            66.825,
+            64.516
+          ]
+        },
+        {
+          "id": "walking-rabbit-face",
+          "panel": null,
+          "percentXYXY": [
+            59.555,
+            40.819,
+            65.579,
+            48.635
+          ]
+        },
+        {
+          "id": "walking-rabbit-ears",
+          "panel": null,
+          "percentXYXY": [
+            57.686,
+            34.615,
+            64.886,
+            42.804
+          ]
+        },
+        {
+          "id": "walking-rabbit-left-eye",
+          "panel": null,
+          "percentXYXY": [
+            61.286,
+            42.556,
+            62.74,
+            45.409
+          ]
+        },
+        {
+          "id": "walking-rabbit-right-eye",
+          "panel": null,
+          "percentXYXY": [
+            63.502,
+            41.439,
+            64.748,
+            44.169
+          ]
+        },
+        {
+          "id": "walking-rabbit-joined-paws",
+          "panel": null,
+          "percentXYXY": [
+            62.255,
+            50.124,
+            65.025,
+            54.467
+          ]
+        },
+        {
+          "id": "walking-rabbit-feet",
+          "panel": null,
+          "percentXYXY": [
+            59.209,
+            60.794,
+            66.341,
+            64.516
+          ]
+        },
+        {
+          "id": "upper-stream-entry",
+          "panel": null,
+          "percentXYXY": [
+            0.078,
+            13.648,
+            10.049,
+            20.968
+          ]
+        },
+        {
+          "id": "lower-faith-stream",
+          "panel": null,
+          "percentXYXY": [
+            0.078,
+            80.893,
+            10.533,
+            91.067
+          ]
+        },
+        {
+          "id": "two-stream-merge",
+          "panel": null,
+          "percentXYXY": [
+            35.806,
+            55.087,
+            45.499,
+            62.779
+          ]
+        },
+        {
+          "id": "merged-river",
+          "panel": null,
+          "percentXYXY": [
+            67.102,
+            55.087,
+            89.259,
+            66.501
+          ]
+        },
+        {
+          "id": "nirvana-far-shore",
+          "panel": null,
+          "percentXYXY": [
+            85.52,
+            48.015,
+            96.875,
+            56.7
+          ]
+        },
+        {
+          "id": "bodhi-trunk-central-edge",
+          "panel": null,
+          "percentXYXY": [
+            97.914,
+            12.407,
+            99.852,
+            50.993
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "S02",
+      "regions": [
+        {
+          "id": "owl-head",
+          "panel": null,
+          "percentXYXY": [
+            24.4,
+            21.4,
+            36.3,
+            39.1
+          ]
+        },
+        {
+          "id": "owl-body",
+          "panel": null,
+          "percentXYXY": [
+            25.2,
+            35.2,
+            36.6,
+            55.8
+          ]
+        },
+        {
+          "id": "owl-folded-right-wing",
+          "panel": null,
+          "percentXYXY": [
+            32.3,
+            34.5,
+            41.4,
+            63.1
+          ]
+        },
+        {
+          "id": "owl-face",
+          "panel": null,
+          "percentXYXY": [
+            25.278,
+            21.96,
+            35.735,
+            37.345
+          ]
+        },
+        {
+          "id": "owl-left-eye",
+          "panel": null,
+          "percentXYXY": [
+            29.572,
+            28.66,
+            31.649,
+            32.258
+          ]
+        },
+        {
+          "id": "owl-right-eye",
+          "panel": null,
+          "percentXYXY": [
+            33.242,
+            28.66,
+            34.765,
+            32.01
+          ]
+        },
+        {
+          "id": "owl-left-wing",
+          "panel": null,
+          "percentXYXY": [
+            15.8,
+            34.8,
+            28,
+            51.3
+          ]
+        },
+        {
+          "id": "owl-lantern-gripping-wing-tip",
+          "panel": null,
+          "percentXYXY": [
+            18.977,
+            39.454,
+            21.401,
+            44.789
+          ]
+        },
+        {
+          "id": "owl-talons-on-gunwale",
+          "panel": null,
+          "percentXYXY": [
+            25.8,
+            52.3,
+            34,
+            60.5
+          ]
+        },
+        {
+          "id": "lantern",
+          "panel": null,
+          "percentXYXY": [
+            16.83,
+            43.3,
+            23.547,
+            64.02
+          ]
+        },
+        {
+          "id": "compass",
+          "panel": null,
+          "percentXYXY": [
+            42.66,
+            43.548,
+            48.961,
+            56.452
+          ]
+        },
+        {
+          "id": "cat-whole-cap-robe-tail",
+          "panel": null,
+          "percentXYXY": [
+            48.061,
+            34.119,
+            65.789,
+            66.873
+          ]
+        },
+        {
+          "id": "cat-cap",
+          "panel": null,
+          "percentXYXY": [
+            51.385,
+            34.119,
+            61.911,
+            45.037
+          ]
+        },
+        {
+          "id": "cat-face",
+          "panel": null,
+          "percentXYXY": [
+            51.385,
+            38.337,
+            60.318,
+            51.489
+          ]
+        },
+        {
+          "id": "cat-left-eye",
+          "panel": null,
+          "percentXYXY": [
+            52.008,
+            44.169,
+            53.947,
+            47.767
+          ]
+        },
+        {
+          "id": "cat-right-eye",
+          "panel": null,
+          "percentXYXY": [
+            55.263,
+            43.921,
+            57.34,
+            47.767
+          ]
+        },
+        {
+          "id": "cat-ears",
+          "panel": null,
+          "percentXYXY": [
+            51.316,
+            37.841,
+            60.041,
+            44.169
+          ]
+        },
+        {
+          "id": "cat-left-map-paw",
+          "panel": null,
+          "percentXYXY": [
+            48.269,
+            55.335,
+            50.415,
+            60.298
+          ]
+        },
+        {
+          "id": "cat-right-map-paw",
+          "panel": null,
+          "percentXYXY": [
+            56.302,
+            55.707,
+            58.864,
+            60.67
+          ]
+        },
+        {
+          "id": "map",
+          "panel": null,
+          "percentXYXY": [
+            47.715,
+            50.62,
+            58.102,
+            63.027
+          ]
+        },
+        {
+          "id": "cat-tail",
+          "panel": null,
+          "percentXYXY": [
+            61.841,
+            42.556,
+            65.789,
+            64.516
+          ]
+        },
+        {
+          "id": "rabbit-head",
+          "panel": null,
+          "percentXYXY": [
+            65.927,
+            37.717,
+            75.068,
+            51.117
+          ]
+        },
+        {
+          "id": "rabbit-body",
+          "panel": null,
+          "percentXYXY": [
+            65.165,
+            49.007,
+            75.068,
+            64.764
+          ]
+        },
+        {
+          "id": "rabbit-raised-far-forearm",
+          "panel": null,
+          "percentXYXY": [
+            72.021,
+            47.395,
+            78.599,
+            54.963
+          ]
+        },
+        {
+          "id": "rabbit-seated-haunch",
+          "panel": null,
+          "percentXYXY": [
+            65.096,
+            58.809,
+            70.151,
+            64.888
+          ]
+        },
+        {
+          "id": "rabbit-face",
+          "panel": null,
+          "percentXYXY": [
+            66.62,
+            39.454,
+            75.068,
+            50.62
+          ]
+        },
+        {
+          "id": "rabbit-ears",
+          "panel": null,
+          "percentXYXY": [
+            68.351,
+            29.653,
+            77.076,
+            42.308
+          ]
+        },
+        {
+          "id": "rabbit-left-eye",
+          "panel": null,
+          "percentXYXY": [
+            67.589,
+            43.176,
+            68.766,
+            46.03
+          ]
+        },
+        {
+          "id": "rabbit-right-eye",
+          "panel": null,
+          "percentXYXY": [
+            70.151,
+            43.176,
+            71.882,
+            46.526
+          ]
+        },
+        {
+          "id": "rabbit-far-oar-paw",
+          "panel": null,
+          "percentXYXY": [
+            75.483,
+            43.921,
+            79.707,
+            48.759
+          ]
+        },
+        {
+          "id": "rabbit-near-oar-paw",
+          "panel": null,
+          "percentXYXY": [
+            67.174,
+            55.831,
+            70.636,
+            60.918
+          ]
+        },
+        {
+          "id": "boat-complete",
+          "panel": null,
+          "percentXYXY": [
+            25.625,
+            46.898,
+            82.131,
+            86.725
+          ]
+        },
+        {
+          "id": "boat-near-gunwale",
+          "panel": null,
+          "percentXYXY": [
+            25.763,
+            58.809,
+            75.206,
+            71.588
+          ]
+        },
+        {
+          "id": "boat-far-gunwale",
+          "panel": null,
+          "percentXYXY": [
+            64.681,
+            46.898,
+            82.27,
+            52.481
+          ]
+        },
+        {
+          "id": "boat-interior-occlusion",
+          "panel": null,
+          "percentXYXY": [
+            40.929,
+            57.32,
+            66.412,
+            67.99
+          ]
+        },
+        {
+          "id": "near-oar-shaft",
+          "panel": null,
+          "percentXYXY": [
+            68.974,
+            59.057,
+            81.993,
+            77.171
+          ]
+        },
+        {
+          "id": "near-oar-blade",
+          "panel": null,
+          "percentXYXY": [
+            78.807,
+            74.318,
+            87.602,
+            85.112
+          ]
+        },
+        {
+          "id": "far-oar-shaft",
+          "panel": null,
+          "percentXYXY": [
+            74.722,
+            41.191,
+            88.71,
+            48.635
+          ]
+        },
+        {
+          "id": "far-oar-blade",
+          "panel": null,
+          "percentXYXY": [
+            86.424,
+            37.841,
+            96.258,
+            45.037
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "S03",
+      "regions": [
+        {
+          "id": "lion-king-whole",
+          "panel": null,
+          "percentXYXY": [
+            18.561,
+            15.509,
+            39.128,
+            76.799
+          ]
+        },
+        {
+          "id": "lion-crown",
+          "panel": null,
+          "percentXYXY": [
+            21.262,
+            15.633,
+            31.511,
+            27.667
+          ]
+        },
+        {
+          "id": "lion-face",
+          "panel": null,
+          "percentXYXY": [
+            23.201,
+            27.295,
+            33.034,
+            44.045
+          ]
+        },
+        {
+          "id": "lion-left-eye",
+          "panel": null,
+          "percentXYXY": [
+            25.417,
+            31.514,
+            27.702,
+            34.988
+          ]
+        },
+        {
+          "id": "lion-right-eye",
+          "panel": null,
+          "percentXYXY": [
+            29.226,
+            31.514,
+            31.303,
+            34.864
+          ]
+        },
+        {
+          "id": "lion-left-ear",
+          "panel": null,
+          "percentXYXY": [
+            20.639,
+            26.799,
+            24.586,
+            33.127
+          ]
+        },
+        {
+          "id": "lion-right-ear",
+          "panel": null,
+          "percentXYXY": [
+            31.026,
+            26.179,
+            33.38,
+            32.63
+          ]
+        },
+        {
+          "id": "lion-left-paw",
+          "panel": null,
+          "percentXYXY": [
+            21.124,
+            48.635,
+            26.109,
+            53.846
+          ]
+        },
+        {
+          "id": "lion-right-paw",
+          "panel": null,
+          "percentXYXY": [
+            34.488,
+            46.774,
+            39.128,
+            51.861
+          ]
+        },
+        {
+          "id": "lion-feet",
+          "panel": null,
+          "percentXYXY": [
+            25.763,
+            66.501,
+            38.089,
+            72.457
+          ]
+        },
+        {
+          "id": "lion-tail",
+          "panel": null,
+          "percentXYXY": [
+            25.555,
+            66.501,
+            33.45,
+            77.047
+          ]
+        },
+        {
+          "id": "throne-complete",
+          "panel": null,
+          "percentXYXY": [
+            15.445,
+            26.551,
+            39.613,
+            72.953
+          ]
+        },
+        {
+          "id": "heavenly-bird-phoenix",
+          "panel": null,
+          "percentXYXY": [
+            3.05,
+            2.109,
+            20.985,
+            40.074
+          ]
+        },
+        {
+          "id": "heavenly-bird-pink",
+          "panel": null,
+          "percentXYXY": [
+            30.749,
+            3.102,
+            38.505,
+            17.618
+          ]
+        },
+        {
+          "id": "heavenly-bird-blue",
+          "panel": null,
+          "percentXYXY": [
+            37.258,
+            13.151,
+            48.477,
+            28.784
+          ]
+        },
+        {
+          "id": "heavenly-bird-green",
+          "panel": null,
+          "percentXYXY": [
+            40.167,
+            29.28,
+            50.277,
+            54.467
+          ]
+        },
+        {
+          "id": "heavenly-bird-left",
+          "panel": null,
+          "percentXYXY": [
+            2.911,
+            36.352,
+            12.952,
+            60.67
+          ]
+        },
+        {
+          "id": "cloud-and-jewels",
+          "panel": null,
+          "percentXYXY": [
+            5.612,
+            57.444,
+            49.169,
+            82.01
+          ]
+        },
+        {
+          "id": "dark-whirlpool",
+          "panel": null,
+          "percentXYXY": [
+            16.138,
+            80.521,
+            41.69,
+            95.658
+          ]
+        },
+        {
+          "id": "rabbit-whole",
+          "panel": null,
+          "percentXYXY": [
+            65.096,
+            37.345,
+            87.532,
+            86.973
+          ]
+        },
+        {
+          "id": "rabbit-head-face",
+          "panel": null,
+          "percentXYXY": [
+            71.051,
+            48.759,
+            81.162,
+            63.4
+          ]
+        },
+        {
+          "id": "rabbit-eyes",
+          "panel": null,
+          "percentXYXY": [
+            72.436,
+            53.722,
+            78.807,
+            58.065
+          ]
+        },
+        {
+          "id": "rabbit-ears",
+          "panel": null,
+          "percentXYXY": [
+            73.614,
+            37.097,
+            84.209,
+            52.854
+          ]
+        },
+        {
+          "id": "rabbit-bread-paw",
+          "panel": null,
+          "percentXYXY": [
+            68.766,
+            63.027,
+            73.129,
+            69.231
+          ]
+        },
+        {
+          "id": "rabbit-bowl-paw",
+          "panel": null,
+          "percentXYXY": [
+            74.652,
+            70.968,
+            79.638,
+            76.303
+          ]
+        },
+        {
+          "id": "rabbit-rice-bowl",
+          "panel": null,
+          "percentXYXY": [
+            69.805,
+            68.859,
+            77.699,
+            76.055
+          ]
+        },
+        {
+          "id": "rabbit-feet",
+          "panel": null,
+          "percentXYXY": [
+            65.096,
+            73.945,
+            77.768,
+            86.849
+          ]
+        },
+        {
+          "id": "golden-protective-halo",
+          "panel": null,
+          "percentXYXY": [
+            56.094,
+            33.499,
+            96.673,
+            92.06
+          ]
+        },
+        {
+          "id": "tree-trunk-root",
+          "panel": null,
+          "percentXYXY": [
+            79.153,
+            10.546,
+            95.357,
+            82.382
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "S04",
+      "regions": [
+        {
+          "id": "buddha-head-ushnisha",
+          "panel": null,
+          "percentXYXY": [
+            45.88,
+            2.233,
+            54.743,
+            23.945
+          ]
+        },
+        {
+          "id": "buddha-human-face",
+          "panel": null,
+          "percentXYXY": [
+            46.918,
+            10.918,
+            53.774,
+            22.333
+          ]
+        },
+        {
+          "id": "buddha-closed-eyes",
+          "panel": null,
+          "percentXYXY": [
+            47.542,
+            13.524,
+            52.943,
+            16.873
+          ]
+        },
+        {
+          "id": "buddha-long-ears",
+          "panel": null,
+          "percentXYXY": [
+            45.81,
+            12.407,
+            54.467,
+            22.333
+          ]
+        },
+        {
+          "id": "buddha-hands-lap",
+          "panel": null,
+          "percentXYXY": [
+            47.749,
+            43.176,
+            55.02,
+            51.861
+          ]
+        },
+        {
+          "id": "boat-complete",
+          "panel": null,
+          "percentXYXY": [
+            34.939,
+            75.186,
+            62.984,
+            88.213
+          ]
+        },
+        {
+          "id": "boat-near-gunwale",
+          "panel": null,
+          "percentXYXY": [
+            35.077,
+            79.28,
+            61.322,
+            82.258
+          ]
+        },
+        {
+          "id": "boat-interior",
+          "panel": null,
+          "percentXYXY": [
+            36.462,
+            75.558,
+            61.253,
+            80.025
+          ]
+        },
+        {
+          "id": "cat-whole",
+          "panel": null,
+          "percentXYXY": [
+            37.224,
+            61.29,
+            50.935,
+            80.273
+          ]
+        },
+        {
+          "id": "cat-cap",
+          "panel": null,
+          "percentXYXY": [
+            39.786,
+            61.166,
+            46.918,
+            70.223
+          ]
+        },
+        {
+          "id": "cat-face",
+          "panel": null,
+          "percentXYXY": [
+            40.963,
+            65.261,
+            47.68,
+            74.194
+          ]
+        },
+        {
+          "id": "cat-left-eye",
+          "panel": null,
+          "percentXYXY": [
+            43.802,
+            68.238,
+            44.841,
+            70.596
+          ]
+        },
+        {
+          "id": "cat-right-eye",
+          "panel": null,
+          "percentXYXY": [
+            45.81,
+            67.99,
+            46.918,
+            70.347
+          ]
+        },
+        {
+          "id": "cat-ears",
+          "panel": null,
+          "percentXYXY": [
+            41.24,
+            64.516,
+            47.195,
+            69.355
+          ]
+        },
+        {
+          "id": "cat-left-book-paw",
+          "panel": null,
+          "percentXYXY": [
+            45.603,
+            75.931,
+            47.265,
+            79.032
+          ]
+        },
+        {
+          "id": "cat-right-magnifier-paw",
+          "panel": null,
+          "percentXYXY": [
+            47.888,
+            71.34,
+            49.827,
+            75.434
+          ]
+        },
+        {
+          "id": "cat-tail",
+          "panel": null,
+          "percentXYXY": [
+            37.224,
+            71.96,
+            41.656,
+            80.025
+          ]
+        },
+        {
+          "id": "book",
+          "panel": null,
+          "percentXYXY": [
+            46.087,
+            72.705,
+            51.004,
+            79.901
+          ]
+        },
+        {
+          "id": "magnifier",
+          "panel": null,
+          "percentXYXY": [
+            47.888,
+            67.494,
+            51.004,
+            75.062
+          ]
+        },
+        {
+          "id": "rabbit-whole",
+          "panel": null,
+          "percentXYXY": [
+            53.359,
+            67.494,
+            60.491,
+            79.28
+          ]
+        },
+        {
+          "id": "rabbit-face",
+          "panel": null,
+          "percentXYXY": [
+            53.497,
+            67.618,
+            57.098,
+            73.449
+          ]
+        },
+        {
+          "id": "rabbit-visible-eye",
+          "panel": null,
+          "percentXYXY": [
+            54.882,
+            68.362,
+            55.921,
+            70.844
+          ]
+        },
+        {
+          "id": "rabbit-ears",
+          "panel": null,
+          "percentXYXY": [
+            56.336,
+            68.734,
+            60.56,
+            75.558
+          ]
+        },
+        {
+          "id": "rabbit-paws",
+          "panel": null,
+          "percentXYXY": [
+            53.359,
+            75.806,
+            56.405,
+            79.653
+          ]
+        },
+        {
+          "id": "oar-shaft",
+          "panel": null,
+          "percentXYXY": [
+            47.265,
+            74.442,
+            52.389,
+            89.082
+          ]
+        },
+        {
+          "id": "oar-blade",
+          "panel": null,
+          "percentXYXY": [
+            42.764,
+            88.089,
+            47.542,
+            95.037
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "S05",
+      "regions": [
+        {
+          "id": "kitten-cap-and-tassel",
+          "panel": null,
+          "percentXYXY": [
+            29.925,
+            46.526,
+            40.655,
+            57.816
+          ]
+        },
+        {
+          "id": "kitten-face-and-ears",
+          "panel": null,
+          "percentXYXY": [
+            32.417,
+            50.62,
+            41.139,
+            63.4
+          ]
+        },
+        {
+          "id": "kitten-telescope-eye-and-relaxed-fellow-lid",
+          "panel": null,
+          "percentXYXY": [
+            36.294,
+            55.583,
+            40.724,
+            59.429
+          ]
+        },
+        {
+          "id": "kitten-two-telescope-paws",
+          "panel": null,
+          "percentXYXY": [
+            40.032,
+            54.467,
+            45.5,
+            64.02
+          ]
+        },
+        {
+          "id": "kitten-forearms-and-robe",
+          "panel": null,
+          "percentXYXY": [
+            31.586,
+            60.794,
+            44.254,
+            74.814
+          ]
+        },
+        {
+          "id": "kitten-striped-tail",
+          "panel": null,
+          "percentXYXY": [
+            26.81,
+            56.948,
+            32.417,
+            74.069
+          ]
+        },
+        {
+          "id": "gold-telescope-full",
+          "panel": null,
+          "percentXYXY": [
+            39.616,
+            54.218,
+            50.346,
+            60.174
+          ]
+        },
+        {
+          "id": "rabbit-face-and-two-ears",
+          "panel": null,
+          "percentXYXY": [
+            60.245,
+            52.605,
+            70.56,
+            70.099
+          ]
+        },
+        {
+          "id": "rabbit-eyelids",
+          "panel": null,
+          "percentXYXY": [
+            65.437,
+            63.648,
+            69.798,
+            67.122
+          ]
+        },
+        {
+          "id": "rabbit-two-cupping-paws",
+          "panel": null,
+          "percentXYXY": [
+            66.406,
+            70.72,
+            71.183,
+            76.179
+          ]
+        },
+        {
+          "id": "rabbit-water-drips",
+          "panel": null,
+          "percentXYXY": [
+            67.791,
+            74.69,
+            70.629,
+            86.849
+          ]
+        },
+        {
+          "id": "rabbit-tail-and-body",
+          "panel": null,
+          "percentXYXY": [
+            57.892,
+            66.129,
+            68.068,
+            74.442
+          ]
+        },
+        {
+          "id": "boat-complete-hull-and-gunwales",
+          "panel": null,
+          "percentXYXY": [
+            22.933,
+            64.64,
+            76.444,
+            86.352
+          ]
+        },
+        {
+          "id": "boat-interior-benches",
+          "panel": null,
+          "percentXYXY": [
+            43.977,
+            68.238,
+            60.591,
+            74.938
+          ]
+        },
+        {
+          "id": "near-oar-complete-shaft-blade-lock",
+          "panel": null,
+          "percentXYXY": [
+            32.279,
+            65.881,
+            52.146,
+            93.672
+          ]
+        },
+        {
+          "id": "far-oar-complete-shaft-blade-lock",
+          "panel": null,
+          "percentXYXY": [
+            53.946,
+            61.29,
+            87.796,
+            82.754
+          ]
+        },
+        {
+          "id": "violet-pennant-and-mast",
+          "panel": null,
+          "percentXYXY": [
+            16.011,
+            50.124,
+            27.225,
+            73.697
+          ]
+        },
+        {
+          "id": "glowing-book-map-pages",
+          "panel": null,
+          "percentXYXY": [
+            36.294,
+            1.241,
+            62.53,
+            17.37
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "S06",
+      "regions": [
+        {
+          "id": "kitten-cap-and-tassel",
+          "panel": null,
+          "percentXYXY": [
+            30.704,
+            40.151,
+            41.42,
+            52.823
+          ]
+        },
+        {
+          "id": "kitten-face-and-ears",
+          "panel": null,
+          "percentXYXY": [
+            32.455,
+            44.668,
+            42.12,
+            58.846
+          ]
+        },
+        {
+          "id": "kitten-natural-two-closed-eyelids",
+          "panel": null,
+          "percentXYXY": [
+            36.447,
+            50.816,
+            41.28,
+            54.329
+          ]
+        },
+        {
+          "id": "kitten-joined-prayer-paws-and-arms",
+          "panel": null,
+          "percentXYXY": [
+            38.548,
+            57.465,
+            43.101,
+            68.256
+          ]
+        },
+        {
+          "id": "kitten-robe-and-seated-body",
+          "panel": null,
+          "percentXYXY": [
+            31.124,
+            57.34,
+            44.222,
+            71.895
+          ]
+        },
+        {
+          "id": "kitten-tail",
+          "panel": null,
+          "percentXYXY": [
+            25.45,
+            53.701,
+            31.824,
+            71.142
+          ]
+        },
+        {
+          "id": "rabbit-face-and-two-ears",
+          "panel": null,
+          "percentXYXY": [
+            52.346,
+            45.797,
+            64.113,
+            64.241
+          ]
+        },
+        {
+          "id": "rabbit-two-closed-eyelids",
+          "panel": null,
+          "percentXYXY": [
+            59.14,
+            58.469,
+            63.553,
+            61.481
+          ]
+        },
+        {
+          "id": "rabbit-prayer-paws-and-forearms",
+          "panel": null,
+          "percentXYXY": [
+            60.821,
+            62.61,
+            64.884,
+            67.754
+          ]
+        },
+        {
+          "id": "rabbit-body-and-tail",
+          "panel": null,
+          "percentXYXY": [
+            55.498,
+            63.864,
+            64.253,
+            71.016
+          ]
+        },
+        {
+          "id": "boat-hull-gunwales-and-benches",
+          "panel": null,
+          "percentXYXY": [
+            22.018,
+            60.602,
+            76.161,
+            83.061
+          ]
+        },
+        {
+          "id": "resting-gold-telescope",
+          "panel": null,
+          "percentXYXY": [
+            46.323,
+            65.119,
+            55.288,
+            72.02
+          ]
+        },
+        {
+          "id": "near-complete-oar-and-lock",
+          "panel": null,
+          "percentXYXY": [
+            32.174,
+            62.233,
+            48.774,
+            90.59
+          ]
+        },
+        {
+          "id": "far-complete-oar-and-lock",
+          "panel": null,
+          "percentXYXY": [
+            62.923,
+            58.093,
+            84.776,
+            79.925
+          ]
+        },
+        {
+          "id": "violet-pennant-and-mast",
+          "panel": null,
+          "percentXYXY": [
+            13.263,
+            45.546,
+            25.45,
+            71.016
+          ]
+        },
+        {
+          "id": "deer-face-and-ears",
+          "panel": null,
+          "percentXYXY": [
+            75.81,
+            21.455,
+            83.305,
+            30.113
+          ]
+        },
+        {
+          "id": "deer-full-antlers",
+          "panel": null,
+          "percentXYXY": [
+            76.161,
+            14.429,
+            83.655,
+            24.592
+          ]
+        },
+        {
+          "id": "deer-two-connected-prayer-forelimbs-hoof-tips",
+          "panel": null,
+          "percentXYXY": [
+            76.091,
+            29.611,
+            83.165,
+            38.896
+          ]
+        },
+        {
+          "id": "deer-robed-body-and-two-hindlegs",
+          "panel": null,
+          "percentXYXY": [
+            76.931,
+            35.257,
+            84.496,
+            48.055
+          ]
+        },
+        {
+          "id": "elephant-head-and-both-ears",
+          "panel": null,
+          "percentXYXY": [
+            83.935,
+            18.193,
+            95.422,
+            33.877
+          ]
+        },
+        {
+          "id": "elephant-distinct-trunk-and-tusks",
+          "panel": null,
+          "percentXYXY": [
+            84.425,
+            24.843,
+            89.468,
+            33.752
+          ]
+        },
+        {
+          "id": "elephant-exactly-two-prayer-forearms",
+          "panel": null,
+          "percentXYXY": [
+            86.247,
+            29.486,
+            94.582,
+            40.025
+          ]
+        },
+        {
+          "id": "elephant-body-hindlegs-and-tail",
+          "panel": null,
+          "percentXYXY": [
+            85.756,
+            37.516,
+            95.422,
+            48.055
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "S07",
+      "regions": [
+        {
+          "id": "kitten-cap-and-tassel",
+          "panel": null,
+          "percentXYXY": [
+            32.235,
+            44.293,
+            41.931,
+            55.459
+          ]
+        },
+        {
+          "id": "kitten-face-and-ears",
+          "panel": null,
+          "percentXYXY": [
+            34.313,
+            47.891,
+            42.347,
+            61.042
+          ]
+        },
+        {
+          "id": "kitten-telescope-eye-and-relaxed-fellow-lid",
+          "panel": null,
+          "percentXYXY": [
+            37.776,
+            54.094,
+            41.862,
+            57.444
+          ]
+        },
+        {
+          "id": "kitten-two-holding-paws",
+          "panel": null,
+          "percentXYXY": [
+            41.377,
+            53.35,
+            46.572,
+            61.663
+          ]
+        },
+        {
+          "id": "kitten-forearms-and-purple-robe",
+          "panel": null,
+          "percentXYXY": [
+            33.066,
+            58.933,
+            45.463,
+            73.697
+          ]
+        },
+        {
+          "id": "kitten-striped-tail",
+          "panel": null,
+          "percentXYXY": [
+            27.802,
+            55.707,
+            33.966,
+            72.581
+          ]
+        },
+        {
+          "id": "gold-telescope-full",
+          "panel": null,
+          "percentXYXY": [
+            40.754,
+            52.854,
+            51.143,
+            59.305
+          ]
+        },
+        {
+          "id": "rabbit-face-and-two-ears",
+          "panel": null,
+          "percentXYXY": [
+            59.8,
+            50.0,
+            69.774,
+            68.61
+          ]
+        },
+        {
+          "id": "rabbit-two-natural-eyelids",
+          "panel": null,
+          "percentXYXY": [
+            64.51,
+            62.779,
+            69.081,
+            65.881
+          ]
+        },
+        {
+          "id": "rabbit-two-paws-over-bow-rail",
+          "panel": null,
+          "percentXYXY": [
+            63.956,
+            67.866,
+            68.943,
+            73.945
+          ]
+        },
+        {
+          "id": "rabbit-body-and-tail",
+          "panel": null,
+          "percentXYXY": [
+            56.684,
+            65.012,
+            67.003,
+            73.325
+          ]
+        },
+        {
+          "id": "one-coherent-translucent-wooden-hull",
+          "panel": null,
+          "percentXYXY": [
+            23.231,
+            63.648,
+            76.492,
+            87.097
+          ]
+        },
+        {
+          "id": "boat-interior-benches",
+          "panel": null,
+          "percentXYXY": [
+            45.048,
+            66.625,
+            58.623,
+            73.697
+          ]
+        },
+        {
+          "id": "near-complete-oar-and-lock",
+          "panel": null,
+          "percentXYXY": [
+            30.088,
+            64.516,
+            52.597,
+            94.169
+          ]
+        },
+        {
+          "id": "far-complete-oar-and-lock",
+          "panel": null,
+          "percentXYXY": [
+            49.827,
+            60.67,
+            83.903,
+            84.864
+          ]
+        },
+        {
+          "id": "violet-pennant-and-mast",
+          "panel": null,
+          "percentXYXY": [
+            18.175,
+            50.496,
+            28.633,
+            71.588
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-01",
+          "panel": null,
+          "percentXYXY": [
+            90.327,
+            76.198,
+            91.106,
+            87.469
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-02",
+          "panel": null,
+          "percentXYXY": [
+            89.246,
+            65.852,
+            90.743,
+            76.943
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-03",
+          "panel": null,
+          "percentXYXY": [
+            87.464,
+            55.863,
+            89.661,
+            66.596
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-04",
+          "panel": null,
+          "percentXYXY": [
+            85.011,
+            46.402,
+            87.879,
+            56.607
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-05",
+          "panel": null,
+          "percentXYXY": [
+            81.931,
+            37.631,
+            85.427,
+            47.146
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-06",
+          "panel": null,
+          "percentXYXY": [
+            78.275,
+            29.7,
+            82.346,
+            38.375
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-07",
+          "panel": null,
+          "percentXYXY": [
+            74.107,
+            22.744,
+            78.691,
+            30.444
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-08",
+          "panel": null,
+          "percentXYXY": [
+            69.497,
+            16.884,
+            74.522,
+            23.489
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-09",
+          "panel": null,
+          "percentXYXY": [
+            64.524,
+            12.218,
+            69.912,
+            17.628
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-10",
+          "panel": null,
+          "percentXYXY": [
+            59.274,
+            8.827,
+            64.939,
+            12.963
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-11",
+          "panel": null,
+          "percentXYXY": [
+            53.836,
+            6.769,
+            59.689,
+            9.572
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-12",
+          "panel": null,
+          "percentXYXY": [
+            48.303,
+            6.079,
+            54.251,
+            7.514
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-13",
+          "panel": null,
+          "percentXYXY": [
+            42.771,
+            6.079,
+            48.719,
+            7.514
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-14",
+          "panel": null,
+          "percentXYXY": [
+            37.333,
+            6.769,
+            43.186,
+            9.572
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-15",
+          "panel": null,
+          "percentXYXY": [
+            32.082,
+            8.827,
+            37.748,
+            12.963
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-16",
+          "panel": null,
+          "percentXYXY": [
+            27.11,
+            12.218,
+            32.498,
+            17.628
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-17",
+          "panel": null,
+          "percentXYXY": [
+            22.5,
+            16.884,
+            27.525,
+            23.489
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-18",
+          "panel": null,
+          "percentXYXY": [
+            18.331,
+            22.744,
+            22.915,
+            30.444
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-19",
+          "panel": null,
+          "percentXYXY": [
+            14.675,
+            29.7,
+            18.747,
+            38.375
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-20",
+          "panel": null,
+          "percentXYXY": [
+            11.595,
+            37.631,
+            15.091,
+            47.146
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-21",
+          "panel": null,
+          "percentXYXY": [
+            9.143,
+            46.402,
+            12.011,
+            56.607
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-22",
+          "panel": null,
+          "percentXYXY": [
+            7.361,
+            55.863,
+            9.558,
+            66.596
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-23",
+          "panel": null,
+          "percentXYXY": [
+            6.279,
+            65.852,
+            7.776,
+            76.943
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-24",
+          "panel": null,
+          "percentXYXY": [
+            5.916,
+            76.198,
+            6.694,
+            87.469
+          ]
+        },
+        {
+          "id": "protective-halo-waterline-ring",
+          "panel": null,
+          "percentXYXY": [
+            5.778,
+            84.739,
+            91.244,
+            95.906
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "S08",
+      "regions": [
+        {
+          "id": "human-Buddha-face-ears-hair-ushnisha",
+          "panel": null,
+          "percentXYXY": [
+            44.875,
+            3.35,
+            55.125,
+            26.303
+          ]
+        },
+        {
+          "id": "human-Buddha-two-eyelids",
+          "panel": null,
+          "percentXYXY": [
+            46.953,
+            15.385,
+            52.909,
+            18.362
+          ]
+        },
+        {
+          "id": "glowing-book-map-only-pages",
+          "panel": null,
+          "percentXYXY": [
+            11.562,
+            17.246,
+            32.547,
+            37.345
+          ]
+        },
+        {
+          "id": "deer-face-and-two-ears",
+          "panel": null,
+          "percentXYXY": [
+            73.547,
+            25.186,
+            79.919,
+            32.258
+          ]
+        },
+        {
+          "id": "deer-full-antlers",
+          "panel": null,
+          "percentXYXY": [
+            73.27,
+            19.107,
+            80.196,
+            27.667
+          ]
+        },
+        {
+          "id": "deer-two-prayer-forearms-hoof-tips",
+          "panel": null,
+          "percentXYXY": [
+            74.171,
+            30.645,
+            79.226,
+            38.462
+          ]
+        },
+        {
+          "id": "deer-robe-and-two-hindlegs",
+          "panel": null,
+          "percentXYXY": [
+            74.725,
+            36.352,
+            79.988,
+            44.541
+          ]
+        },
+        {
+          "id": "elephant-head-and-both-ears",
+          "panel": null,
+          "percentXYXY": [
+            80.057,
+            21.96,
+            88.992,
+            36.104
+          ]
+        },
+        {
+          "id": "elephant-separate-trunk-and-tusks",
+          "panel": null,
+          "percentXYXY": [
+            80.404,
+            27.295,
+            84.767,
+            35.732
+          ]
+        },
+        {
+          "id": "elephant-two-connected-prayer-forearms",
+          "panel": null,
+          "percentXYXY": [
+            81.72,
+            32.258,
+            87.953,
+            40.074
+          ]
+        },
+        {
+          "id": "elephant-body-two-hindlegs-tail",
+          "panel": null,
+          "percentXYXY": [
+            81.304,
+            38.337,
+            89.061,
+            44.541
+          ]
+        },
+        {
+          "id": "deva-1-complete-figure-and-ribbons",
+          "panel": null,
+          "percentXYXY": [
+            15.372,
+            3.35,
+            27.907,
+            15.633
+          ]
+        },
+        {
+          "id": "deva-2-complete-figure-and-ribbons",
+          "panel": null,
+          "percentXYXY": [
+            28.046,
+            3.722,
+            41.689,
+            18.983
+          ]
+        },
+        {
+          "id": "deva-3-complete-figure-and-ribbons",
+          "panel": null,
+          "percentXYXY": [
+            59.696,
+            3.102,
+            72.301,
+            16.749
+          ]
+        },
+        {
+          "id": "deva-4-complete-figure-and-ribbons",
+          "panel": null,
+          "percentXYXY": [
+            74.725,
+            3.226,
+            88.922,
+            13.772
+          ]
+        },
+        {
+          "id": "kitten-cap-and-tassel",
+          "panel": null,
+          "percentXYXY": [
+            37.88,
+            53.97,
+            46.26,
+            61.414
+          ]
+        },
+        {
+          "id": "kitten-face-and-ears",
+          "panel": null,
+          "percentXYXY": [
+            39.196,
+            56.576,
+            46.537,
+            66.749
+          ]
+        },
+        {
+          "id": "kitten-natural-two-closed-eyelids",
+          "panel": null,
+          "percentXYXY": [
+            41.758,
+            60.918,
+            45.429,
+            63.524
+          ]
+        },
+        {
+          "id": "kitten-two-prayer-paws-and-forearms",
+          "panel": null,
+          "percentXYXY": [
+            43.213,
+            65.012,
+            46.676,
+            71.464
+          ]
+        },
+        {
+          "id": "kitten-robe-and-seated-body",
+          "panel": null,
+          "percentXYXY": [
+            39.127,
+            65.509,
+            47.784,
+            75.31
+          ]
+        },
+        {
+          "id": "kitten-tail",
+          "panel": null,
+          "percentXYXY": [
+            35.733,
+            62.903,
+            40.166,
+            75.186
+          ]
+        },
+        {
+          "id": "rabbit-face-and-two-ears",
+          "panel": null,
+          "percentXYXY": [
+            53.532,
+            53.598,
+            60.804,
+            67.742
+          ]
+        },
+        {
+          "id": "rabbit-two-natural-closed-eyelids",
+          "panel": null,
+          "percentXYXY": [
+            56.233,
+            63.772,
+            60.111,
+            66.377
+          ]
+        },
+        {
+          "id": "rabbit-two-prayer-paws-and-forearms",
+          "panel": null,
+          "percentXYXY": [
+            55.679,
+            66.749,
+            60.042,
+            71.96
+          ]
+        },
+        {
+          "id": "rabbit-seated-body",
+          "panel": null,
+          "percentXYXY": [
+            55.194,
+            66.998,
+            61.566,
+            75.186
+          ]
+        },
+        {
+          "id": "bronze-incense-bowl-on-bench",
+          "panel": null,
+          "percentXYXY": [
+            47.437,
+            67.99,
+            53.671,
+            75.558
+          ]
+        },
+        {
+          "id": "safe-incense-smoke",
+          "panel": null,
+          "percentXYXY": [
+            47.715,
+            56.824,
+            53.671,
+            69.231
+          ]
+        },
+        {
+          "id": "boat-complete-hull-and-gunwales",
+          "panel": null,
+          "percentXYXY": [
+            31.162,
+            67.742,
+            67.522,
+            84.119
+          ]
+        },
+        {
+          "id": "near-complete-oar-and-lock",
+          "panel": null,
+          "percentXYXY": [
+            29.569,
+            71.34,
+            37.465,
+            84.739
+          ]
+        },
+        {
+          "id": "far-complete-oar-and-lock",
+          "panel": null,
+          "percentXYXY": [
+            61.22,
+            71.34,
+            68.561,
+            84.864
+          ]
+        },
+        {
+          "id": "pennant-and-mast",
+          "panel": null,
+          "percentXYXY": [
+            25.068,
+            53.35,
+            34.209,
+            73.325
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-01",
+          "panel": null,
+          "percentXYXY": [
+            69.763,
+            75.615,
+            70.362,
+            80.521
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-02",
+          "panel": null,
+          "percentXYXY": [
+            69.219,
+            71.524,
+            70.179,
+            76.359
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-03",
+          "panel": null,
+          "percentXYXY": [
+            68.322,
+            67.574,
+            69.635,
+            72.268
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-04",
+          "panel": null,
+          "percentXYXY": [
+            67.088,
+            63.834,
+            68.738,
+            68.319
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-05",
+          "panel": null,
+          "percentXYXY": [
+            65.538,
+            60.366,
+            67.504,
+            64.578
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-06",
+          "panel": null,
+          "percentXYXY": [
+            63.698,
+            57.23,
+            65.954,
+            61.11
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-07",
+          "panel": null,
+          "percentXYXY": [
+            61.6,
+            54.48,
+            64.114,
+            57.974
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-08",
+          "panel": null,
+          "percentXYXY": [
+            59.28,
+            52.163,
+            62.016,
+            55.224
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-09",
+          "panel": null,
+          "percentXYXY": [
+            56.778,
+            50.318,
+            59.696,
+            52.907
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-10",
+          "panel": null,
+          "percentXYXY": [
+            54.136,
+            48.977,
+            57.193,
+            51.062
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-11",
+          "panel": null,
+          "percentXYXY": [
+            51.399,
+            48.164,
+            54.551,
+            49.722
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-12",
+          "panel": null,
+          "percentXYXY": [
+            48.615,
+            47.891,
+            51.815,
+            48.908
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-13",
+          "panel": null,
+          "percentXYXY": [
+            45.831,
+            47.891,
+            49.03,
+            48.908
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-14",
+          "panel": null,
+          "percentXYXY": [
+            43.094,
+            48.164,
+            46.246,
+            49.722
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-15",
+          "panel": null,
+          "percentXYXY": [
+            40.452,
+            48.977,
+            43.51,
+            51.062
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-16",
+          "panel": null,
+          "percentXYXY": [
+            37.949,
+            50.318,
+            40.867,
+            52.907
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-17",
+          "panel": null,
+          "percentXYXY": [
+            35.629,
+            52.163,
+            38.365,
+            55.224
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-18",
+          "panel": null,
+          "percentXYXY": [
+            33.532,
+            54.48,
+            36.045,
+            57.974
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-19",
+          "panel": null,
+          "percentXYXY": [
+            31.692,
+            57.23,
+            33.947,
+            61.11
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-20",
+          "panel": null,
+          "percentXYXY": [
+            30.142,
+            60.366,
+            32.107,
+            64.578
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-21",
+          "panel": null,
+          "percentXYXY": [
+            28.908,
+            63.834,
+            30.557,
+            68.319
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-22",
+          "panel": null,
+          "percentXYXY": [
+            28.011,
+            67.574,
+            29.323,
+            72.268
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-23",
+          "panel": null,
+          "percentXYXY": [
+            27.466,
+            71.524,
+            28.426,
+            76.359
+          ]
+        },
+        {
+          "id": "protective-halo-arch-segment-24",
+          "panel": null,
+          "percentXYXY": [
+            27.284,
+            75.615,
+            27.882,
+            80.521
+          ]
+        },
+        {
+          "id": "protective-halo-waterline-ring",
+          "panel": null,
+          "percentXYXY": [
+            27.145,
+            78.66,
+            70.431,
+            82.258
+          ]
+        }
+      ]
+    }
+  ],
+  "assetGeometry": [
+    {
+      "scene": "S01",
+      "originalRef": "../../docs/four-purities-six-recollections/assets/S01-corrected.png",
+      "deliverySHA256": "5afab1b577ccfe718ae1d53819e771d525d68a803f5ca48831b4b23ce3144021",
+      "centralRegistration": {
+        "coordinateBasis": "original-aspect centered frame, percent0..100",
+        "deliveryXYWH": [
+          338.3799359658484,
+          0,
+          1935.2401280683032,
+          1080
+        ],
+        "originalAspect": 1.791889007470651,
+        "wideScale": 1.3497033066419606,
+        "reviewPixelCropXYXY": [
+          338,
+          0,
+          2274,
+          1080
+        ]
+      },
+      "blankBoxes": [
+        {
+          "id": "dharma-follower",
+          "box": [
+            31.652,
+            15.633,
+            47.092,
+            26.179
+          ]
+        },
+        {
+          "id": "faith-follower",
+          "box": [
+            30.613,
+            64.764,
+            46.469,
+            74.938
+          ]
+        },
+        {
+          "id": "stream-entry",
+          "box": [
+            52.146,
+            20.844,
+            67.933,
+            30.521
+          ]
+        },
+        {
+          "id": "nirvana",
+          "box": [
+            77.211,
+            33.002,
+            96.598,
+            44.169
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "S02",
+      "originalRef": "../../docs/four-purities-six-recollections/assets/IMG_0395.jpeg",
+      "deliverySHA256": "0f14a9e4c479b9c1153cdba4843eadcb15b33d6c11f0c0ad1221c7af6f5d15f9",
+      "centralRegistration": {
+        "coordinateBasis": "original-aspect centered frame, percent0..100",
+        "deliveryXYWH": [
+          338.5,
+          0,
+          1935.0,
+          1080
+        ],
+        "originalAspect": 1.7916666666666667,
+        "wideScale": 1.3498708010335918,
+        "reviewPixelCropXYXY": [
+          338,
+          0,
+          2274,
+          1080
+        ]
+      },
+      "blankBoxes": [
+        {
+          "id": "associate-good-friends",
+          "box": [
+            6.789,
+            19.975,
+            22.301,
+            27.792
+          ]
+        },
+        {
+          "id": "hear-true-teaching",
+          "box": [
+            3.396,
+            68.114,
+            22.093,
+            75.434
+          ]
+        },
+        {
+          "id": "careful-attention",
+          "box": [
+            48.961,
+            23.697,
+            65.789,
+            31.266
+          ]
+        },
+        {
+          "id": "practice-in-accordance",
+          "box": [
+            85.04,
+            49.38,
+            98.266,
+            62.531
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "S03",
+      "originalRef": "../../docs/four-purities-six-recollections/assets/IMG_0396.jpeg",
+      "deliverySHA256": "6d54df4adee0cf9123bedf7d826535e13e8a1dca0766643c2dddb453ffaf0f46",
+      "centralRegistration": {
+        "coordinateBasis": "original-aspect centered frame, percent0..100",
+        "deliveryXYWH": [
+          338.5,
+          0,
+          1935.0,
+          1080
+        ],
+        "originalAspect": 1.7916666666666667,
+        "wideScale": 1.3498708010335918,
+        "reviewPixelCropXYXY": [
+          338,
+          0,
+          2274,
+          1080
+        ]
+      },
+      "blankBoxes": []
+    },
+    {
+      "scene": "S04",
+      "originalRef": "../../docs/four-purities-six-recollections/assets/IMG_0397.jpeg",
+      "deliverySHA256": "9bad2caff84a04e810c8465a62d40063335e1218b8f9ff9fae33a68a682322e0",
+      "centralRegistration": {
+        "coordinateBasis": "original-aspect centered frame, percent0..100",
+        "deliveryXYWH": [
+          338.5,
+          0,
+          1935.0,
+          1080
+        ],
+        "originalAspect": 1.7916666666666667,
+        "wideScale": 1.3498708010335918,
+        "reviewPixelCropXYXY": [
+          338,
+          0,
+          2274,
+          1080
+        ]
+      },
+      "blankBoxes": []
+    },
+    {
+      "scene": "S05",
+      "originalRef": "../../docs/four-purities-six-recollections/assets/IMG_0399.jpeg",
+      "deliverySHA256": "9c7e86d76ee49ee3f011520e71ed92e2b22482237a75225872301012efb60537",
+      "centralRegistration": {
+        "coordinateBasis": "original-aspect centered frame, percent0..100",
+        "deliveryXYWH": [
+          338.5,
+          0,
+          1935,
+          1080
+        ],
+        "originalAspect": 1.7916666666666667,
+        "wideScale": 1.3498708010335918,
+        "reviewPixelCropXYXY": [
+          338,
+          0,
+          2274,
+          1080
+        ],
+        "reviewCropDisclosure": "Enclosing floor/ceil integer crop of the exact source-aspect center; direct decoded final JPEG pixels with no resampling."
+      },
+      "blankBoxes": []
+    },
+    {
+      "scene": "S06",
+      "originalRef": "../../docs/four-purities-six-recollections/assets/approved-replacements/2026-11-28-monk-limbs/274BF7CF-9EEF-438B-BA22-767002BDA676.PNG",
+      "deliverySHA256": "2e5744a3584c88b9cacaa86d3b85cc7572c48510aae64fc61f344c01da25a0a8",
+      "centralRegistration": {
+        "coordinateBasis": "original-aspect centered frame, percent0..100",
+        "deliveryXYWH": [
+          338.3799359658484,
+          0,
+          1935.2401280683032,
+          1080
+        ],
+        "originalAspect": 1.791889007470651,
+        "wideScale": 1.3497033066419606,
+        "reviewPixelCropXYXY": [
+          338,
+          0,
+          2274,
+          1080
+        ],
+        "reviewCropDisclosure": "Enclosing floor/ceil integer crop of the exact source-aspect center; direct decoded final JPEG pixels with no resampling."
+      },
+      "blankBoxes": []
+    },
+    {
+      "scene": "S07",
+      "originalRef": "../../docs/four-purities-six-recollections/assets/IMG_0401.jpeg",
+      "deliverySHA256": "7c457fc596a3291cd18b7c0171a4668204d506cf33ae969f789bf0ae6bcbc769",
+      "centralRegistration": {
+        "coordinateBasis": "original-aspect centered frame, percent0..100",
+        "deliveryXYWH": [
+          338.5,
+          0,
+          1935.0,
+          1080
+        ],
+        "originalAspect": 1.7916666666666667,
+        "wideScale": 1.3498708010335918,
+        "reviewPixelCropXYXY": [
+          338,
+          0,
+          2274,
+          1080
+        ],
+        "reviewCropDisclosure": "Enclosing floor/ceil integer crop of the exact source-aspect center; direct decoded final JPEG pixels with no resampling."
+      },
+      "blankBoxes": []
+    },
+    {
+      "scene": "S08",
+      "originalRef": "../../docs/four-purities-six-recollections/assets/approved-replacements/2026-11-28-monk-limbs/315A7E03-BF5A-4E7F-959B-E5EC0A6DD298.PNG",
+      "deliverySHA256": "c17d649242dcc43077ddba829397564a373c177de2d5c3d4d8d70ccca4b8904e",
+      "centralRegistration": {
+        "coordinateBasis": "original-aspect centered frame, percent0..100",
+        "deliveryXYWH": [
+          338.9562433297758,
+          0,
+          1934.0875133404484,
+          1080
+        ],
+        "originalAspect": 1.7908217716115262,
+        "wideScale": 1.350507659029709,
+        "reviewPixelCropXYXY": [
+          338,
+          0,
+          2274,
+          1080
+        ],
+        "reviewCropDisclosure": "Enclosing floor/ceil integer crop of the exact source-aspect center; direct decoded final JPEG pixels with no resampling."
+      },
+      "blankBoxes": [
+        {
+          "id": "recollection-dhamma",
+          "box": [
+            13.155,
+            37.965,
+            30.608,
+            45.906
+          ]
+        },
+        {
+          "id": "recollection-devas",
+          "box": [
+            57.41,
+            17.494,
+            71.4,
+            25.31
+          ]
+        },
+        {
+          "id": "recollection-sangha",
+          "box": [
+            72.439,
+            45.409,
+            90.1,
+            53.35
+          ]
+        },
+        {
+          "id": "recollection-buddha",
+          "box": [
+            7.061,
+            53.722,
+            23.613,
+            61.911
+          ]
+        },
+        {
+          "id": "recollection-generosity",
+          "box": [
+            6.437,
+            67.494,
+            25.137,
+            73.697
+          ]
+        },
+        {
+          "id": "recollection-ethics",
+          "box": [
+            72.301,
+            67.494,
+            91.0,
+            73.697
+          ]
+        }
+      ]
+    }
+  ]
+}

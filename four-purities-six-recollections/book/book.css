@@ -237,3 +237,65 @@ button, select { font: inherit; }
 @media(orientation:portrait) {
  #open-verse { display:block; min-height:44px; margin:12px auto 0; padding:8px 14px; color:var(--accent); background:var(--surface); border:1px solid var(--line); border-radius:7px; }
 }
+
+/* Book07's decoded wide plates keep the native center frame and fallback. */
+#art-frame { z-index:1; }
+.scene.has-wide-art { overflow:hidden; }
+#wide-art {
+ position:absolute; z-index:0;
+ left:var(--wide-art-x,50%); top:var(--wide-art-y,50%);
+ width:var(--wide-art-w,100%); height:var(--wide-art-h,100%);
+ max-width:none; max-height:none; transform:translate(-50%,-50%);
+ display:block; object-fit:fill; pointer-events:none; user-select:none;
+}
+#wide-art[hidden],html body.ag-inner-illustrated .page .scene #wide-art[hidden] { display:none !important; }
+.scene.has-wide-art #art-frame,.scene.has-wide-art #art { background:transparent; }
+.scene.has-wide-art #art { opacity:0; }
+html body.ag-inner-illustrated.ag-has-wide-art .scene #image-stage { background:transparent !important; }
+/* One translucent fill covers the complete plate on END, with no joins. */
+.scene.has-wide-art #closing-shade {
+ inset:0 auto 0 50%; width:calc(100% * var(--wide-scale,1)); transform:translateX(-50%);
+}
+#art-scene-labels { position:absolute; inset:0; z-index:0; pointer-events:none; user-select:none; }
+.scene-art-label {
+ position:absolute; transform:translate(-50%,-50%) rotate(var(--rot,0deg));
+ text-align:center; line-height:1.1; white-space:pre-line; font-weight:750;
+ color:rgb(61 40 19 / 94%); mix-blend-mode:multiply;
+ text-shadow:0 .03em 0 rgb(255 242 215 / 30%);
+}
+.scene-art-label--sign { font-family:"Noto Sans TC","Yu Gothic",sans-serif; }
+.scene-art-label--glow { color:#182c31; mix-blend-mode:normal; text-shadow:0 0 .2em #d7ffff; }
+#art-overlays ruby,.scene-art-label ruby { ruby-align:center; }
+#art-overlays rt,.scene-art-label rt { font-size:.36em; font-weight:600; line-height:1; letter-spacing:0; }
+html[lang="en"] .scene-art-label,
+html[lang="en"] .art-overlay,
+html[lang="ja"] .art-overlay { white-space:pre-line; overflow-wrap:normal; word-break:normal; }
+html[lang="en"] .art-overlay { text-wrap:balance; }
+html[lang="ja"] .art-overlay.has-ruby { line-height:1.6; }
+html[lang="ja"] .scene-art-label:has(ruby) { line-height:1.45; }
+/* Outer finish/play controls reserve measured room for the full editorial note. */
+html body.ag-inner-text-page .page.afterword-scene .scene { padding-bottom:calc(18px + var(--document-control-bottom,0px)) !important; }
+body.ag-inner-text-page .afterword-scene #narration {
+ padding-inline-start:var(--document-control-start,0px); padding-inline-end:var(--afterword-finish-inset,0px);
+}
+html[lang="en"] :is(.story,#verse,#dialog-verse) { word-break:normal; overflow-wrap:normal; }
+.editorial-source-link { color:inherit; text-decoration:underline; text-underline-offset:.15em; }
+/* The original S01 plaques keep their small English line over the CJK head. */
+#art-scene-labels .art-inscription-head { display:block; line-height:1.1; }
+#art-scene-labels .art-inscription-detail { display:block; font-size:.7em; line-height:1.1; }
+/* The two English plaques center actual glyph ink without changing type size. */
+#art-scene-labels .scene-art-label[data-optical-center="true"] {
+ transform:translate(-50%,-50%) translateY(var(--inscription-ink-shift-y,0px)) rotate(var(--rot,0deg));
+}
+
+/* Keep the Japanese closing clauses balanced around their authored break. */
+html[lang="ja"] .end-scene .art-overlay[data-overlay-id="END-0"] { white-space:normal; }
+html[lang="ja"] .end-scene .art-overlay[data-overlay-id="END-0"] > .closing-clause {
+ display:block; white-space:normal; text-wrap:balance; margin:0;
+}
+
+/* Preserve the bilingual Dharma plaque's type size inside its measured paper. */
+html[lang="zh-Hant-TW"] [data-art-label="dharma-follower"] > .art-inscription-detail,
+html[lang="zh-Hans"] [data-art-label="dharma-follower"] > .art-inscription-detail {
+ letter-spacing:var(--inscription-detail-tracking,normal);
+}
