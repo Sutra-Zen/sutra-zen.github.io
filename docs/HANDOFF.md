@@ -1,8 +1,13 @@
-# `game_antigravity/` 改版 v2.2.2（2026-12-07）
+# `game_antigravity/` 改版 v2.3（2026-12-07）
 
-> 專屬完整交接與歷次改版紀錄已集中於 [GAME_ANTIGRAVITY_HANDOFF.md](GAME_ANTIGRAVITY_HANDOFF.md)；後續所有 `game_antigravity/` 改版皆記載於該檔。
+> 專屬完整交接與歷次改版紀錄已集中於 [GAME_ANTIGRAVITY_HANDOFF.md](GAME_ANTIGRAVITY_HANDOFF.md)；**剩餘 12 本繪本（03～14）多國語＋寬圖接手技術規範已獨立整理於 [MULTILINGUAL_BOOKS_HANDOFF.md](MULTILINGUAL_BOOKS_HANDOFF.md)**。
 
-- **v2.2.2（分支 `fix/reader-caption-width-and-path-overlays`）**：
+- **v2.3（分支 `feat/five-aggregates-wide-multilingual`）**：
+  1. **《五陰》全 13 張 `2.42:1` 高解析無縫左右擴圖＋銳利化修復**：保留 `five-aggregates/book/images/a01.webp`～`a13.webp` 原版 `3:2` 舊圖完全不動；於 `five-aggregates/book/images/wide/` 新增全 13 張 `2612×1080`（`WIDE_SCALE = 2612 / 1620`）高解析銳利化無縫寬版圖，於 iPhone 19.5:9／20:9／21:9 橫式滿版延展、iPad 與直式維持中央 `3:2` 原構圖；依作者指示保留 `a02` 攤車原圖 `ICE CREAM` 木牌不另改疊字；`a07`（三格宿命神通）維持精準三格分界線（實測對位誤差 ≤1px）並同步於 `game_antigravity/reader.js` 開放寬圖兩翼隨焦點遮暗；`a03`（p.51 星空總結）支援直接以寬版高清星空滿版鋪底。
+  2. **《五陰》四語（繁體中文／简体中文／English／日本語）完整版**：新增 `five-aggregates/book/i18n.js` 並更新 `five-aggregates/book/index.html`、`game_antigravity/{reader.js,index.html,app.js}`，四語嚴格鎖定全 16 幕／54 頁分頁索引與書籤相容；英文經文逐字採用 SuttaCentral Bhikkhu Sujato（CC0）之 SN 22.79／SN 22.56 並附英文水平排版《心經》；日文經文逐字採用 SuttaCentral 関西パーリ語実習会（CC BY-NC-ND 3.0，完整署名）之 SN 22.79／SN 22.56，論典／心經／後記附東京大学 SAT 大正藏連結。
+  3. **獨立撰寫剩餘 12 本多國語接手規範（`docs/MULTILINGUAL_BOOKS_HANDOFF.md`）**：詳列第 03～14 本清單、固定頁數、允許／禁止修改檔案邊界、英／日權威佛典取得路徑與授權署名規範、`2.42:1` 寬圖與去字疊字架構及 Playwright 驗收清單，供後續 GPT／Codex 專注改完剩餘 12 本而不影響遊戲本體。
+  - **已驗證**：`node --check`（含 inline `<script>`）、`python3 -B scripts/build-seo.py --check`、`googlee0c995331ec518ae.html` SHA-256 逐位元組不變；Chromium Playwright 實測四語（`zh-Hant`／`zh-Hans`／`en`／`ja`）於 iPhone 橫式（`852×393`）與 iPad 橫式（`1180×820`）零 console／page 錯誤、零 404、全 13 張 `2612×1080` 寬圖載入正常、三格漫畫聚焦與左右兩翼同步遮暗、星空總結與英文水平心經皆已目視確認。待實體確認：實體 iPhone／iPad Safari 視覺與觸控表現。
+- **v2.2.2（PR #178，merge `12a3912d`，Pages run `47840100651` 已上線驗證 HTTP 200）**：
   1. **繪本上方字幕與下方經文帶左右邊距收緊（手機橫式恢復兩行排版）**：修正 `game_antigravity/reader.js` 之 `syncOuterBandClearance()`；先前在 `vw >= 720` 且剩餘 `>= 360px` 時強制以較寬的右上目錄鈕對稱撐大左側留白（並各加 `16px`），導致「← 回到地圖」右側出現過寬空隙，把原本可放兩行的旁白擠成三行（末尾孤字如「上。」「路。」）並讓英文壓縮至 4–5 行；現於短橫式手機或不對稱寬度下改採各側實測緊湊避讓（`+8px`／`+12px`，僅寬螢幕剩餘 `>= 760px` 時才對稱置中），實測含動態島 `59px` 左右安全區下《四聖諦》p.13 與 p.20 皆穩定維持 2 行、英文寬度增加 `+150px`。
   2. **修復《四聖諦》道諦頁「道諦」主標題遮到右側八正道並全面檢視四語疊字**：調整 `four-truths/book/book.css` 與 `four-truths/book/i18n.js`，將 `[data-scene="path"]` 的「道諦／道谛／どうたい道諦／Truth of the Path」移至大象醫生與蓮花階梯間的開闊暖霧區（`left: 50.5%, top: 31%`，中文 `6.8cqw`／日文 `6.0cqw`／英文 `3.45cqw`），微調八正道蓮花標籤位置與日文對齊（`translate(-45%, -50%)`），並將 `chains.jpg` 下方「行／Choices」「識／Consciousness」略為上移避開下方經文帶、微調 `burden.jpg` 英文「Perception／Consciousness」間距。
   - **已驗證**：`node --check`（`game_antigravity/reader.js`、`four-truths/book/i18n.js`）、`python3 -B scripts/build-seo.py --check`、`googlee0c995331ec518ae.html` SHA-256 逐位元組不變；Chromium Playwright 檢查繁中／簡中／英／日四語於 iPhone 橫式（`852×393`，含模擬 `59px` 動態島安全區）與 iPad 橫式（`1180×820`）之全 24 頁插畫，確認道諦頁四語均零重疊、集諦「行／識」不被經文遮擋、且 p.13／p.20 皆回歸 2 行。待實體確認：實體 iPhone／iPad Safari 視覺與觸控表現。

@@ -332,9 +332,123 @@ button, select { font: inherit; }
   }
   .heart-scene #verse { inline-size: clamp(10rem, calc(100dvh - 185px), 22rem); }
 }
+
+/* 2.42:1 wide clean-plate backdrop anchored pixel-for-pixel to the center 3:2 #art-frame */
+.scene.has-wide-art {
+  overflow: hidden;
+}
+#wide-art {
+  position: absolute;
+  z-index: 0;
+  left: var(--wide-art-x, 50%);
+  top: var(--wide-art-y, 50%);
+  width: var(--wide-art-w, 161.235%);
+  height: var(--wide-art-h, 100%);
+  max-width: none;
+  max-height: none;
+  transform: translate(-50%, -50%);
+  display: block;
+  object-fit: fill;
+  pointer-events: none;
+  user-select: none;
+}
+.scene.has-wide-art #art-frame {
+  background: transparent;
+}
+.scene.has-wide-art #art {
+  opacity: 0;
+  background: transparent;
+}
+/* Extend 3-panel comic focus dimming smoothly across wide wings on a07 */
+.scene.has-wide-art .picture-panel-focus[data-active-panel="middle"]::before,
+.scene.has-wide-art .picture-panel-focus[data-active-panel="right"]::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 100%;
+  width: 100vw;
+  height: 100%;
+  background: rgb(5 12 20 / 76%);
+}
+.scene.has-wide-art .picture-panel-focus[data-active-panel="left"]::after,
+.scene.has-wide-art .picture-panel-focus[data-active-panel="middle"]::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 100%;
+  width: 100vw;
+  height: 100%;
+  background: rgb(5 12 20 / 76%);
+}
+/* Center-locked 3:2 in-artwork labels (a02 ice cream cart signboard) */
+#art-scene-labels {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  user-select: none;
+}
+.scene-art-label {
+  position: absolute;
+  transform: translate(-50%, -50%) rotate(var(--rot, 0deg));
+  text-align: center;
+  line-height: 1.06;
+  white-space: nowrap;
+}
+.scene-art-label--sign {
+  font-family: "Noto Sans TC", "PingFang TC", "Hiragino Maru Gothic ProN", "Yu Gothic", "Trebuchet MS", sans-serif;
+  font-weight: 800;
+  color: rgba(114, 72, 20, 0.9);
+  mix-blend-mode: multiply;
+  letter-spacing: 0.05em;
+  text-shadow: 0 0.03em 0 rgba(255, 240, 200, 0.25);
+}
+html[lang="en"] .scene-art-label--sign {
+  font-family: "Trebuchet MS", "Avenir Next", "Arial Rounded MT Bold", "Helvetica Neue", sans-serif;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  line-height: 1.02;
+}
+html[lang="ja"] .scene-art-label--sign {
+  font-family: "Hiragino Maru Gothic ProN", "Yu Gothic", "Noto Sans JP", sans-serif;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  line-height: 1.08;
+}
+/* English Heart Sutra renders as horizontal prose instead of vertical CJK columns */
+html[lang="en"] .heart-scene .verse-body {
+  display: block;
+  direction: ltr;
+  white-space: normal;
+  overflow-x: hidden;
+  overflow-y: auto;
+  text-align: left;
+  padding: 6px 10px;
+}
+html[lang="en"] .heart-scene #page-title {
+  display: block;
+  writing-mode: horizontal-tb;
+  text-orientation: mixed;
+  margin: 0 0 0.55em;
+  padding: 0;
+  font-size: clamp(1.08rem, 2.6vw, 1.38rem);
+}
+html[lang="en"] .heart-scene #verse {
+  display: block;
+  writing-mode: horizontal-tb;
+  text-orientation: mixed;
+  inline-size: auto;
+  block-size: auto;
+  width: 100%;
+  height: auto;
+  white-space: pre-line;
+  line-height: 1.68;
+  font-size: clamp(0.92rem, 1.9vw, 1.08rem);
+}
 </style><link rel="stylesheet" href="../../picture-panel-focus.css">
 <script src="../../picture-panel-focus.js"></script>
 <script src="panel-focus-data.js"></script>
+<script src="i18n.js?v=fa-wide-1"></script>
 <link rel="stylesheet" href="../../reader-controls.css?v=compact-scripture-1">
 <script src="../../reader-restart.js?v=20261115" defer></script>
 <script src="../../reader-layout.js?v=music-settings-1" data-art-ratio="1.5" defer></script>
@@ -352,8 +466,10 @@ button, select { font: inherit; }
       <div class="story band" id="caption" aria-live="polite" aria-atomic="true">
 
       </div>
+      <img id="wide-art" alt="" aria-hidden="true" draggable="false" hidden>
       <div id="art-frame">
         <img id="art" alt="" width="1536" height="1024" draggable="false">
+        <div id="art-scene-labels" aria-hidden="true" hidden></div>
         <div id="art-summary" tabindex="0" role="region" aria-label="星空總結" hidden></div>
       </div>
       <div class="scripture band">
@@ -774,8 +890,53 @@ const scenes = [
     ]
   }
 ];
+const i18n = window.FIVE_AGGREGATES_I18N;
+const activeLang = i18n ? i18n.resolveLang() : 'zh-Hant';
+const uiText = i18n ? i18n.getUI(activeLang) : null;
+const localizedScenes = i18n ? i18n.getLocalizedScenes(scenes, activeLang) : scenes;
+
+document.documentElement.lang = activeLang === 'zh-Hant' ? 'zh-Hant-TW' : activeLang;
+if (uiText) {
+  document.title = uiText.docTitle;
+  const h1El = document.querySelector('main.reader > h1');
+  if (h1El && uiText.h1) h1El.textContent = uiText.h1;
+  const topPortrait = document.querySelector('.top .portrait-label');
+  const topLandscape = document.querySelector('.top .landscape-only');
+  const topBrand = document.querySelector('.top > span');
+  if (topPortrait) topPortrait.textContent = uiText.backPortrait;
+  if (topLandscape) topLandscape.textContent = uiText.backLandscape;
+  if (topBrand) topBrand.textContent = uiText.brand;
+  const prevLbl = document.querySelector('#previous .portrait-label');
+  const nextLbl = document.querySelector('#next .portrait-label');
+  const prevBtnEl = document.getElementById('previous');
+  const nextBtnEl = document.getElementById('next');
+  if (prevLbl) prevLbl.textContent = ' ' + uiText.prev;
+  if (nextLbl) nextLbl.textContent = uiText.next + ' ';
+  if (prevBtnEl) prevBtnEl.setAttribute('aria-label', uiText.prev);
+  if (nextBtnEl) nextBtnEl.setAttribute('aria-label', uiText.next);
+  const contentsLbl = document.querySelector('.contents-label');
+  if (contentsLbl) contentsLbl.textContent = uiText.contents;
+  const openVerseEl = document.getElementById('open-verse');
+  if (openVerseEl) openVerseEl.textContent = uiText.openVerse;
+  const verseTitleEl = document.getElementById('verse-title');
+  if (verseTitleEl) verseTitleEl.textContent = uiText.openVerse;
+  const closeBtnEl = document.querySelector('#verse-dialog button[type="submit"]');
+  if (closeBtnEl) closeBtnEl.textContent = uiText.close;
+  const srcLinkEl = document.getElementById('source-link');
+  const dlgSrcEl = document.getElementById('dialog-source');
+  if (srcLinkEl) srcLinkEl.textContent = uiText.sourceLink;
+  if (dlgSrcEl) dlgSrcEl.textContent = uiText.sourceLink;
+  const readingLinks = document.querySelectorAll('.reading-links a');
+  if (readingLinks[0]) readingLinks[0].textContent = uiText.readOriginal;
+  if (readingLinks[1]) readingLinks[1].textContent = uiText.backMap;
+  const hintEl = document.getElementById('hint');
+  if (hintEl) hintEl.textContent = uiText.hint;
+  const artSumEl = document.getElementById('art-summary');
+  if (artSumEl && uiText.summaryAria) artSumEl.setAttribute('aria-label', uiText.summaryAria);
+}
+
 const pages = [];
-const sceneStarts = scenes.map((scene, sceneIndex) => {
+const sceneStarts = localizedScenes.map((scene, sceneIndex) => {
   const start = pages.length;
   scene.pages.forEach(({caption, verse, source}) => {
     pages.push({sceneIndex, lines: caption ? caption.split(/\n{2,}/) : [], verse, source});
@@ -788,7 +949,9 @@ const title = document.getElementById('page-title');
 const scenePanel = title.parentElement;
 const caption = document.getElementById('caption');
 const art = document.getElementById('art');
+const wideArt = document.getElementById('wide-art');
 const artFrame = document.getElementById('art-frame');
+const artSceneLabels = document.getElementById('art-scene-labels');
 const artSummary = document.getElementById('art-summary');
 const scripture = document.querySelector('.scripture');
 const sourceLink = document.getElementById('source-link');
@@ -804,8 +967,14 @@ const dialogVerse = document.getElementById('dialog-verse');
 const dialogSource = document.getElementById('dialog-source');
 const landscape = matchMedia('(orientation: landscape)');
 
+if (wideArt && i18n) {
+  wideArt.dataset.wideScale = String(i18n.WIDE_SCALE);
+}
+
 const warmed = new Set();
 let current = 0;
+let currentWideKey = '';
+let currentWideSceneKey = '';
 
 function makeCaptionLine(line) {
   const paragraph = document.createElement('p');
@@ -813,10 +982,105 @@ function makeCaptionLine(line) {
   return paragraph;
 }
 
+function renderSceneArtLabels(sceneKey, visible) {
+  if (!artSceneLabels || !i18n) return;
+  if (!visible || !sceneKey) {
+    artSceneLabels.replaceChildren();
+    artSceneLabels.hidden = true;
+    return;
+  }
+  const items = i18n.getSceneArtLabels(sceneKey, activeLang);
+  if (!items.length) {
+    artSceneLabels.replaceChildren();
+    artSceneLabels.hidden = true;
+    return;
+  }
+  const nodes = items.map(item => {
+    const el = document.createElement('span');
+    el.className = `scene-art-label scene-art-label--${item.kind}`;
+    el.style.left = `${item.left}%`;
+    el.style.top = `${item.top}%`;
+    el.style.fontSize = `${item.size}cqw`;
+    if (item.rot) el.style.setProperty('--rot', `${item.rot}deg`);
+    el.innerHTML = item.html;
+    return el;
+  });
+  artSceneLabels.replaceChildren(...nodes);
+  artSceneLabels.hidden = false;
+}
+
+function syncWideArtGeometry() {
+  if (!wideArt || !artFrame || !scenePanel || wideArt.hidden) return;
+  const fr = artFrame.getBoundingClientRect();
+  const sr = scenePanel.getBoundingClientRect();
+  if (fr.width < 4 || fr.height < 4) return;
+  const scale = i18n ? i18n.WIDE_SCALE : 2612 / 1620;
+  const cx = fr.left - sr.left + fr.width / 2;
+  const cy = fr.top - sr.top + fr.height / 2;
+  wideArt.style.setProperty('--wide-art-x', `${cx.toFixed(2)}px`);
+  wideArt.style.setProperty('--wide-art-y', `${cy.toFixed(2)}px`);
+  wideArt.style.setProperty('--wide-art-w', `${(fr.width * scale).toFixed(2)}px`);
+  wideArt.style.setProperty('--wide-art-h', `${fr.height.toFixed(2)}px`);
+}
+
+function syncWideArtForCurrentImage(imgName) {
+  if (!wideArt || !i18n) return;
+  const hasArt = !artFrame.hidden && Boolean(imgName);
+  const wideSrc = hasArt ? i18n.getWideSrc(imgName) : '';
+  const sceneKey = imgName ? imgName.split('.')[0] : '';
+  currentWideSceneKey = sceneKey;
+
+  if (!wideSrc) {
+    currentWideKey = '';
+    wideArt.hidden = true;
+    scenePanel.classList.remove('has-wide-art');
+    document.body.classList.remove('ag-has-wide-art');
+    renderSceneArtLabels('', false);
+    return;
+  }
+
+  currentWideKey = wideSrc;
+  wideArt.hidden = false;
+  syncWideArtGeometry();
+
+  if (wideArt.getAttribute('src') !== wideSrc) {
+    scenePanel.classList.remove('has-wide-art');
+    document.body.classList.remove('ag-has-wide-art');
+    renderSceneArtLabels('', false);
+    wideArt.src = wideSrc;
+  } else if (wideArt.complete && wideArt.naturalWidth > 0) {
+    scenePanel.classList.add('has-wide-art');
+    document.body.classList.add('ag-has-wide-art');
+    renderSceneArtLabels(sceneKey, true);
+  }
+}
+
+if (wideArt) {
+  wideArt.addEventListener('load', () => {
+    if (wideArt.getAttribute('src') === currentWideKey && wideArt.naturalWidth > 0) {
+      scenePanel.classList.add('has-wide-art');
+      document.body.classList.add('ag-has-wide-art');
+      renderSceneArtLabels(currentWideSceneKey, true);
+      syncWideArtGeometry();
+    }
+  });
+  wideArt.addEventListener('error', () => {
+    wideArt.hidden = true;
+    scenePanel.classList.remove('has-wide-art');
+    document.body.classList.remove('ag-has-wide-art');
+    renderSceneArtLabels('', false);
+  });
+}
+
+if (typeof ResizeObserver === 'function' && artFrame) {
+  new ResizeObserver(() => requestAnimationFrame(syncWideArtGeometry)).observe(artFrame);
+}
+window.addEventListener('resize', () => requestAnimationFrame(syncWideArtGeometry));
+
 function showPage(index) {
   const entry = pages[index];
   if (!entry) return;
-  const scene = scenes[entry.sceneIndex];
+  const scene = localizedScenes[entry.sceneIndex];
   current = index;
   if (history.state?.bookPage !== index) {
     try { history.replaceState({ ...history.state, bookPage: index }, ''); } catch {}
@@ -848,13 +1112,14 @@ function showPage(index) {
     art.alt = scene.alt;
     if (art.getAttribute('src') !== image) art.src = image;
   }
+  syncWideArtForCurrentImage(scene.image || '');
   page.classList.toggle('text-scene', !scene.image);
   page.classList.toggle('heart-scene', isHeart);
   if (isHeart) {
     if (title.parentElement !== verseBody) verseBody.prepend(title);
     verseBody.setAttribute('tabindex', '0');
     verseBody.setAttribute('role', 'region');
-    verseBody.setAttribute('aria-label', '心經直書，從右往左讀，可橫向捲動');
+    verseBody.setAttribute('aria-label', uiText ? uiText.heartAria : '心經直書，從右往左讀，可橫向捲動');
   } else {
     if (title.parentElement !== scenePanel) scenePanel.prepend(title);
     verseBody.removeAttribute('tabindex');
@@ -868,32 +1133,49 @@ function showPage(index) {
     verse.textContent = verseText;
     if (scene.highlight) {
       const offset = verseText.indexOf(scene.highlight);
-      const emphasis = document.createElement('strong');
-      emphasis.className = 'verse-highlight';
-      emphasis.textContent = scene.highlight;
-      verse.replaceChildren(verseText.slice(0, offset), emphasis, verseText.slice(offset + scene.highlight.length));
+      if (offset >= 0) {
+        const emphasis = document.createElement('strong');
+        emphasis.className = 'verse-highlight';
+        emphasis.textContent = scene.highlight;
+        verse.replaceChildren(verseText.slice(0, offset), emphasis, verseText.slice(offset + scene.highlight.length));
+      }
     }
   }
   sourceLink.hidden = !entry.source || !entry.verse;
-  if (entry.source) sourceLink.href = entry.source;
+  if (entry.source) {
+    sourceLink.href = entry.source;
+    if (/^https?:\/\//.test(entry.source)) {
+      sourceLink.target = '_blank';
+      sourceLink.rel = 'noopener noreferrer';
+    } else {
+      sourceLink.removeAttribute('target');
+      sourceLink.removeAttribute('rel');
+    }
+  }
   scripture.hidden = !verseText;
   openVerse.hidden = !scene.image || !entry.verse;
   previous.disabled = index === 0;
   next.disabled = index === pages.length - 1;
   select.value = String(entry.sceneIndex);
-  positionText.textContent = (index + 1) + ' / ' + pages.length + ' 頁';
+  positionText.textContent = uiText
+    ? uiText.pagePos(index + 1, pages.length)
+    : (index + 1) + ' / ' + pages.length + ' 頁';
   SutraZenPanelFocus.update(artFrame, art, PANEL_FOCUS.scenes[entry.sceneIndex + 1], index - sceneStarts[entry.sceneIndex] + 1);
   if (window.scrollY) window.scrollTo(0, 0);
 
-  const upcoming = scenes[entry.sceneIndex + 1]?.image;
+  const upcoming = localizedScenes[entry.sceneIndex + 1]?.image;
   if (upcoming && !warmed.has(upcoming)) {
     warmed.add(upcoming);
     new Image().src = previewImages[upcoming];
+    const upWide = i18n?.getWideSrc?.(upcoming);
+    if (upWide) new Image().src = upWide;
   }
+  requestAnimationFrame(syncWideArtGeometry);
 }
 
-scenes.forEach((scene, index) => {
-  select.add(new Option((index + 1) + ' 幕 · ' + scene.title, index));
+localizedScenes.forEach((scene, index) => {
+  const label = uiText ? uiText.scenePrefix(index + 1, scene.title) : (index + 1) + ' 幕 · ' + scene.title;
+  select.add(new Option(label, index));
 });
 document.querySelector('.controls').hidden = false;
 document.getElementById('hint').hidden = false;
@@ -905,12 +1187,22 @@ select.addEventListener('change', () => showPage(sceneStarts[Number(select.value
 openVerse.addEventListener('click', () => {
   dialogVerse.textContent = verse.textContent;
   dialogSource.hidden = sourceLink.hidden;
-  if (!sourceLink.hidden) dialogSource.href = sourceLink.href;
+  if (!sourceLink.hidden) {
+    dialogSource.href = sourceLink.href;
+    if (/^https?:\/\//.test(sourceLink.href)) {
+      dialogSource.target = '_blank';
+      dialogSource.rel = 'noopener noreferrer';
+    } else {
+      dialogSource.removeAttribute('target');
+      dialogSource.removeAttribute('rel');
+    }
+  }
   verseDialog.showModal();
   verseDialog.querySelector('.verse-scroll').scrollTop = 0;
 });
 landscape.addEventListener('change', event => {
   if (!event.matches && verseDialog.open) verseDialog.close();
+  requestAnimationFrame(syncWideArtGeometry);
 });
 
 document.addEventListener('keydown', event => {

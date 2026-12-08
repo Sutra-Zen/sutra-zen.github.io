@@ -21,14 +21,15 @@ const from = params.get('from') || 'map';
 const booksById = new Map(CATALOG.map(b => [b.id, b]));
 const catalogBase = new URL('../play/collection/catalog.js', import.meta.url);
 const prefLang = params.get('lang') ? normalizeLang(params.get('lang')) : loadPrefs().lang;
-const activeLang = bookId === 'four-truths' ? prefLang : 'zh-Hant';
+const MULTILINGUAL_BOOKS = new Set(['four-truths', 'five-aggregates']);
+const activeLang = MULTILINGUAL_BOOKS.has(bookId) ? prefLang : 'zh-Hant';
 
 const READER_UI = {
   'zh-Hant': {
     backMap: '← 回到地圖',
     backShelf: '← 回到書架',
     backCity: '← 回到城池',
-    bookTitle: { 'four-truths': '四聖諦' },
+    bookTitle: { 'four-truths': '四聖諦', 'five-aggregates': '五陰' },
     siteName: '佛陀的解憂之旅',
     autoPlay: '自動播放',
     autoPause: '暫停播放',
@@ -51,7 +52,7 @@ const READER_UI = {
     backMap: '← 回到地图',
     backShelf: '← 回到书架',
     backCity: '← 回到城池',
-    bookTitle: { 'four-truths': '四圣谛' },
+    bookTitle: { 'four-truths': '四圣谛', 'five-aggregates': '五阴' },
     siteName: '佛陀的解忧之旅',
     autoPlay: '自动播放',
     autoPause: '暂停播放',
@@ -74,7 +75,7 @@ const READER_UI = {
     backMap: '← Map',
     backShelf: '← Bookshelf',
     backCity: '← City',
-    bookTitle: { 'four-truths': 'The Four Noble Truths' },
+    bookTitle: { 'four-truths': 'The Four Noble Truths', 'five-aggregates': 'The Five Aggregates' },
     siteName: 'SutraZen',
     autoPlay: 'Auto-Play',
     autoPause: 'Pause',
@@ -97,7 +98,7 @@ const READER_UI = {
     backMap: '← マップへ',
     backShelf: '← 本棚へ',
     backCity: '← 城へ',
-    bookTitle: { 'four-truths': '四聖諦' },
+    bookTitle: { 'four-truths': '四聖諦', 'five-aggregates': '五蘊' },
     siteName: 'SutraZen',
     autoPlay: '自動再生',
     autoPause: '一時停止',
@@ -463,6 +464,7 @@ const INJECTED_CSS = `
   html body.ag-inner-illustrated.ag-has-wide-art.reader-unified-controls .page.reader-stable-artwork .scene #art-frame {
     box-shadow: none !important;
     background: transparent !important;
+    overflow: visible !important;
   }
   html body.ag-inner-illustrated.ag-has-wide-art .page #art-frame #art {
     opacity: 0 !important;
@@ -762,6 +764,22 @@ const INJECTED_CSS = `
     max-height: none !important;
     object-fit: cover !important;
     display: block !important;
+  }
+  html body.ag-inner-text-page.ag-has-wide-art .page.summary-scene .scene #wide-art {
+    position: fixed !important;
+    inset: 0 !important;
+    left: 0 !important;
+    top: 0 !important;
+    transform: none !important;
+    width: 100vw !important;
+    height: 100dvh !important;
+    max-width: none !important;
+    max-height: none !important;
+    object-fit: cover !important;
+    z-index: 1 !important;
+  }
+  html body.ag-inner-text-page.ag-has-wide-art .summary-scene #art-frame #art {
+    opacity: 0 !important;
   }
   body.ag-inner-text-page .summary-scene #art-summary {
     position: fixed !important;
@@ -1209,10 +1227,14 @@ function layoutInnerArtwork() {
   artFrame.style.setProperty('--ag-frame-w', `${w.toFixed(2)}px`);
   artFrame.style.setProperty('--ag-frame-h', `${h.toFixed(2)}px`);
 
-  // Synchronize optional 2.42:1 clean wide plate (1.35x width) locked to the exact center 16:9 frame
+  // Synchronize optional 2.42:1 clean wide plate locked to the exact center #art-frame
   const wideArt = frameDoc.getElementById('wide-art');
   if (wideArt) {
-    const wideScale = frameWin.FOUR_TRUTHS_I18N?.WIDE_SCALE || 1.35;
+    const wideScale =
+      Number(wideArt.dataset.wideScale) ||
+      frameWin.FIVE_AGGREGATES_I18N?.WIDE_SCALE ||
+      frameWin.FOUR_TRUTHS_I18N?.WIDE_SCALE ||
+      1.35;
     wideArt.style.setProperty('--ag-wide-w', `${(w * wideScale).toFixed(2)}px`);
     wideArt.style.setProperty('--ag-wide-h', `${h.toFixed(2)}px`);
   }
@@ -1518,7 +1540,7 @@ const rawBookUrl = new URL(book.reader, catalogBase);
 rawBookUrl.searchParams.delete('collection');
 rawBookUrl.searchParams.delete('collectionReturn');
 rawBookUrl.searchParams.delete('collectionReview');
-if (book.id === 'four-truths' && activeLang !== 'zh-Hant') {
+if (MULTILINGUAL_BOOKS.has(book.id) && activeLang !== 'zh-Hant') {
   rawBookUrl.searchParams.set('lang', activeLang);
 }
 
