@@ -1,0 +1,305 @@
+{
+  "schema": 1,
+  "bookId": "four-jhanas",
+  "bookNumber": 12,
+  "result": "pass",
+  "createdAt": "2026-12-09T22:14:29.577593+00:00",
+  "baseCommit": "aa533c89c2d71d426e6c0e214cd185a9e9c94a97",
+  "branch": "feat/four-jhanas-multilingual-wide",
+  "totalSteps": 131,
+  "languages": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+  ],
+  "nativeData": {
+    "policy": "Original BOOK.pages identity for Traditional Chinese, original raw book/panel bytes, every source character/link/page/timing/paragraph/order/progress index retained.",
+    "bookDataSHA256": "e191c0cb4231ed63b62640077e90266843fa83815701c2c64948a3bd5f111418",
+    "panelFocusSHA256": "0444dc4cf705fa335137d56682df633785c27ac2203412a79d56f346f2b16a5c",
+    "compiledAllFourBy131Audit": {
+      "artifact": "external-artifact:runtime/final-source-audit.json",
+      "SHA256": "3a602ec8de4d9bd8276082d65661970d1d02021084dae2c5d1b2226a1eea6e7c"
+    },
+    "sourceMetadataSHA256": "2edb9478645f85471d58620d0dafd0d01c01b8584e40b551a5a8fb8514f266bf",
+    "authoritativeSources": "SN36.31 parallel to SA483 and DN2; exact Sujato CC0 and Kansai CC BY-NC-ND3.0, complete attribution; Chinese/Pali formulations distinguished."
+  },
+  "art": {
+    "selected": 10,
+    "previouslyPublishedByteExactReuse": 3,
+    "localizedPublishedWideDerivedEdit": 1,
+    "wholeImageClearHandDrawnRemakes": 6,
+    "deliverySize": [
+      2612,
+      1080
+    ],
+    "physicalWebInscriptionInstances": 53,
+    "preservedNativeWebTeachingInstances": 7,
+    "originalImageFilesUnchanged": true,
+    "provenanceSHA256": "d369664925a7f597fe7a4b39e79e17d767efb2798bb09b5041b4d997bbe618d5",
+    "manifest": {
+      "artifact": "external-artifact:art-manifest.json",
+      "SHA256": "ec8e19ecbe6c5d7d002be7fd7d0dbc2d4343b18cf9a15ebc3731148710caa200"
+    },
+    "selectedS09Revision": "r3: complete wrapped body retained, decorative/right cloth tucked inward for actual navigation clearance; older selected r2 is preserved.",
+    "resolutionDisclosure": "2612x1080 is delivery size. Six whole-image native PNGs1950x807 and one localized S02 native PNG1951x806 use whole-frame Lanczos and progressive JPEG90/4:4:4, no crop/extra sharpening; three exact-reused JPEGs are not re-encoded; original S02 parent remains unchanged."
+  },
+  "browserValidation": {
+    "standard": {
+      "result": "pass",
+      "states": 1048,
+      "cases": 8,
+      "profiles": [
+        {
+          "width": 852,
+          "height": 393,
+          "DPR": 3,
+          "safeInsets": {
+            "left": 59,
+            "right": 59,
+            "top": 0,
+            "bottom": 21
+          }
+        },
+        {
+          "width": 1180,
+          "height": 820,
+          "DPR": 2,
+          "safeInsets": {
+            "left": 0,
+            "right": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        }
+      ],
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "HTTP404OrOtherErrors": 0,
+      "unexpectedRequestFailures": 0,
+      "unresolvedInspectedGeometry": 0
+    },
+    "acceptedSuites": {
+      "standard": {
+        "artifact": "external-artifact:qa/final-standard-20261209-freeze13/report.json",
+        "SHA256": "1f3ebd6b24e21c51d800fd742cc17cb589812531d3cec8c47b16fb0fd0987280"
+      },
+      "responsive": {
+        "artifact": "external-artifact:qa/final-responsive-r2-20261209-freeze13/report.json",
+        "SHA256": "e749e7fc9c74fd2df2d52af6df1860c460c2bf4345e43e226929f90a7e6a1a31"
+      },
+      "native": {
+        "artifact": "external-artifact:qa/final-native-v5-20261209-freeze13/report.json",
+        "SHA256": "ab0d40bf5d1ed1446489cc1ae1fce27b4083502876701b1cb6f3c9004d11912f"
+      },
+      "sourceReachability": {
+        "artifact": "external-artifact:qa/final-source-reach-rebased-20261209-freeze13/report.json",
+        "SHA256": "9b883f1663ad095c81879018e2762d272011ac16dd1e6710cdc53e6ed2f7635e"
+      },
+      "lifecycle": {
+        "artifact": "external-artifact:qa/final-lifecycle-20261209-freeze13/report.json",
+        "SHA256": "3d77336328ac56d60442428e320c5446eaddabf46b661552cf4c88b8c6377bc4"
+      },
+      "trusted": {
+        "artifact": "external-artifact:qa/trusted-ui/final-four-jhanas-stable-20261209-freeze13/report.json",
+        "SHA256": "a72657f195572f607dcb8f890721ae52b98891c715fad8e3d5d4428c140c39d6"
+      },
+      "masks": {
+        "artifact": "external-artifact:qa/final-mask-memory-20261209-freeze13/report.json",
+        "SHA256": "fb6513b3c8d57bc93ada93a1532dd5b37182030e794ff1f84ada12adacad18aa"
+      },
+      "autoplay": {
+        "artifact": "external-artifact:qa/short-autoplay-20261209-freeze13/report.json",
+        "SHA256": "a830abb53a7cd6adb0234f8f223edd5a4fab0158c04d803cfa22c96e12a8d0d1"
+      },
+      "tight": {
+        "artifact": "external-artifact:qa/tight-en-ja-coupon-20261209-freeze13/report.json",
+        "SHA256": "5caf480efdc25ce0da098a6af1a2d41ee0a5a12e8afa12a8a2217e06960421f9"
+      }
+    },
+    "acceptanceConfiguration": {
+      "artifact": "external-artifact:release/accepted-qa.json",
+      "SHA256": "5d9d10d864b2a9bc24b6ec812bfe17b66160b130e6f847a3dad922eaf6e2e10d"
+    },
+    "acceptedSchemaChecks": {
+      "standard": {
+        "schema": "matrix.caseReceipts",
+        "states": 1048,
+        "cases": 8
+      },
+      "responsive": {
+        "schema": "matrix.caseReceipts",
+        "states": 432,
+        "cases": 12
+      },
+      "native": {
+        "schema": "native.cases",
+        "states": 296,
+        "cases": 8
+      },
+      "sourceReachability": {
+        "schema": "sourceReachability.cases",
+        "states": 152,
+        "cases": 8
+      },
+      "lifecycle": {
+        "schema": "lifecycle.cases",
+        "cases": 8
+      },
+      "trusted": {
+        "schema": "trusted.cases",
+        "cases": 4,
+        "bindingNormalization": {
+          "schema": "trusted-ui.inputSHA256BeforeAfter.product-methods",
+          "sourceMap": "inputSHA256Before/After.product",
+          "qaMap": "inputSHA256Before/After.methods",
+          "sourceMapEntries": 53,
+          "qaMapEntries": 30,
+          "sourceChangedDerived": [],
+          "qaChangedDerived": [],
+          "policy": "Known trusted-ui nested maps are nonempty and deeply identical before/after; inputsUnchanged is true and current39-file single rootFreeze is mandatory. No source/helper/report bytes were rewritten."
+        }
+      },
+      "masks": {
+        "schema": "masks.cases[].states",
+        "states": 32,
+        "cases": 2
+      },
+      "autoplay": {
+        "schema": "autoplay.cases",
+        "cases": 20
+      },
+      "tight": {
+        "schema": "matrix.caseReceipts",
+        "states": 12,
+        "cases": 6
+      }
+    },
+    "scopeNotes": [
+      "All nine accepted suites are fresh actual passing reports on exact Source13 freeze; earlier outputs remain historical and are not relabeled.",
+      "Native source/reading subsets remain explicit; embedded standard4×131×2 remains exhaustive. Chromium simulations are not physical Safari/App.",
+      "Only exact root-classified unheld wing scenery/support pairs are permitted; every actor, complete caterpillar, held/story prop and teaching field remains independently checked."
+    ],
+    "frozenRenderedSources": {
+      "artifact": "external-artifact:qa/freeze-final-candidate-13.json",
+      "SHA256": "cff48f58db85b70f8ec52c6385fb0684cded71669b63cc616969c53d0d3c39da"
+    },
+    "methodReview": {
+      "artifact": "external-artifact:reviews/book12-final-source13-code-source-method-independent-review-v2.json",
+      "SHA256": "a461dde76455913cb0380cf277304157e097c065811a5789b9d1d13bf51e9c57"
+    },
+    "physicalDeviceLimit": "Chromium mobile/touch/DPR/safe-area and viewport simulations are not physical iPhone/iPad Safari or an installed app. Physical Safari/app remains untested."
+  },
+  "preservedEarlierAttempts": {
+    "initialExploration": {
+      "artifact": "external-artifact:qa/initial-exploration-closure.json",
+      "SHA256": "636035bc3a57abd662d53ebcd85fc367eea43b6315e5235e5d75327f817aeeaa"
+    },
+    "candidate1": {
+      "artifact": "external-artifact:qa/final-candidate-1-standard/report.json",
+      "SHA256": "ca97a3f8c59e25a1d48045cab2947b96da4d27ba41131b1027f4da18e6b0395d"
+    },
+    "candidate1ActualStates": 411,
+    "candidate1Accepted": false,
+    "policy": "Failed/partial browser outputs and exact original helper/source bytes are preserved. Hidden stale mask datasets, finish-CTA classification, rounded transparent paint and overly broad scenery-containing art observations have separate correction receipts; original logs were not rewritten to pass.",
+    "additionalClosedAttempts": {
+      "qa/final-standard-20261209-freeze2/report.json": {
+        "artifact": "external-artifact:qa/final-standard-20261209-freeze2/report.json",
+        "SHA256": "6460caa06b135460a391aa87a5c628d6d60721e318114d9a9891cae5a3fae3a1"
+      },
+      "qa/final-responsive-20261209-freeze2/report.json": {
+        "artifact": "external-artifact:qa/final-responsive-20261209-freeze2/report.json",
+        "SHA256": "627867c1a5b20c0a194b2cd3fccca0e32a23d9bcee9a5cc49ea3495043bdb70d"
+      },
+      "qa/tight-en-ja-coupon-20261209-freeze3/report.json": {
+        "artifact": "external-artifact:qa/tight-en-ja-coupon-20261209-freeze3/report.json",
+        "SHA256": "4ef77106e807b13eed4aebc98e69c09228cc7a8b17fb5ae9e51e8e3974dc74f3"
+      },
+      "qa/tight-en-ja-coupon-20261209-freeze4/report.json": {
+        "artifact": "external-artifact:qa/tight-en-ja-coupon-20261209-freeze4/report.json",
+        "SHA256": "98d20e8fc5d0c7b71449d3b2761d44eee0c6ac4e1cdfae2f4ea0ce9a688d4cf2"
+      },
+      "qa/tight-en-ja-coupon-20261209-freeze5/report.json": {
+        "artifact": "external-artifact:qa/tight-en-ja-coupon-20261209-freeze5/report.json",
+        "SHA256": "b924514cd05d335b0e02bce9e157a74682b7a7ba7a0432200724fb122bfcaba8"
+      },
+      "qa/short-autoplay-20261209-freeze5/report.json": {
+        "artifact": "external-artifact:qa/short-autoplay-20261209-freeze5/report.json",
+        "SHA256": "60a8211d1186f9059c58b770cbacd144168240055d1cc6da146b69722d3b5cdc"
+      },
+      "qa/tight-en-ja-coupon-20261209-freeze6/report.json": {
+        "artifact": "external-artifact:qa/tight-en-ja-coupon-20261209-freeze6/report.json",
+        "SHA256": "a3b8344c10de69196606400a510c11d98104e9ec2db11ef86bd61eb0c58a8aa4"
+      },
+      "qa/short-autoplay-20261209-freeze6/report.json": {
+        "artifact": "external-artifact:qa/short-autoplay-20261209-freeze6/report.json",
+        "SHA256": "d2b571358034d6b8bda2c694818742a270914f1da5fa0894c441303d81c3b244"
+      }
+    },
+    "currentAcceptancePolicy": "Earlier actual results keep their original source/method cohorts, including failed responsive and active-playback states. Only the separately listed fresh final accepted suites establish the final source acceptance."
+  },
+  "runtime": {
+    "scope": "Book-only wide/focus/localization and measured caption/source/label/control clearance. Fixed bottom rectangles and original fonts/text retained, with bounded owned paint changes where actual fields require them.",
+    "nodeStability": "Empty generated summary-node handling and known-label instance-local subtitle setter stop this book from causing the shared outer reader to rebuild caption/source text every frame; native prototype unchanged and original node/descriptor/CSSOM priorities restored.",
+    "quiescenceAndRestoration": {
+      "finalCodeSourceMethodReview": {
+        "artifact": "external-artifact:reviews/book12-final-source13-code-source-method-independent-review-v2.json",
+        "SHA256": "a461dde76455913cb0380cf277304157e097c065811a5789b9d1d13bf51e9c57"
+      },
+      "preFinalQANonRenderingMetadataBinding": {
+        "artifact": "external-artifact:release/source13-metadata-freeze-binding.json",
+        "SHA256": "128d1c0033fb3b6a4680671b71683e23b0d47ef366b9a6a7c6ceef52bd3773a7"
+      },
+      "nativeSource13BothBandTarget": {
+        "artifact": "external-artifact:runtime/native-source13-targets-2026-12-09T21-12-46.668Z/report.json",
+        "SHA256": "b3ae9c278d08b4063b45986ce7b48380ebe091891e0291a9352482762591b93b"
+      },
+      "nativeSource13TargetIndependentClosure": {
+        "artifact": "external-artifact:reviews/native-source13-caption-owner-sixteen-target-independent-closure.json",
+        "SHA256": "b445e747b577f4dd574712128cd45e31ab3ebf40b88042d03025b39a153b8d93"
+      },
+      "nativeOriginalFontOracleCorrection": {
+        "artifact": "external-artifact:reviews/native-source9-derived-font-oracle-correction-66.json",
+        "SHA256": "eb1b5c70df8f74cd331d53a06fb24fe1b01cacea5a206edfa37e68b77e52e41e"
+      },
+      "nativeUnheldWingSupportClassification": {
+        "artifact": "external-artifact:reviews/root-native-unheld-wing-support-classification-v2.json",
+        "SHA256": "5e901460976bb0dffe4bb6f1252a8078056cdc19e5883412081ddca5d6dc625d"
+      },
+      "priorSource11StrictGraphicsSmokeDiagnosticOnly": {
+        "artifact": "external-artifact:qa/native-strict-graphics-smoke-20261209-source11-r2/report.json",
+        "SHA256": "c1bbabd50a2559e79c236621312f45b2799427d2d5f83985f6ed01ee5f76b7b6"
+      },
+      "maskEvidenceResolverReview": {
+        "artifact": "external-artifact:release/mask-role-resolver-review.json",
+        "SHA256": "b9466d642397163726d76701695696d1d0ca376381a552bbea1b50615fad45d3"
+      },
+      "finalActualSuitesIndependentClosure": {
+        "artifact": "external-artifact:reviews/book12-final-source13-nine-actual-results-independent-closure.json",
+        "SHA256": "651a7310ea15107f8bc23441c5856db2dc5bba6e7ce3ffc6c36be2638cfe8304"
+      },
+      "finalActualSuiteSummary": {
+        "artifact": "external-artifact:qa/final-source13-nine-closed-suite-summary.json",
+        "SHA256": "996c5d0f491e8eacf099f4073084af9967f9973795ad621365ac8f6d33b18467"
+      }
+    }
+  },
+  "scope": {
+    "allowedChangedTrackedFiles": 8,
+    "allowedAddedFiles": 15,
+    "protectedBaselineFiles": 4083,
+    "expectedByteIdenticalTrackedFiles": 4075,
+    "GoogleSHA256": "05359eab14af74d4d9e757d4c4c179ee57c1c455986e09c0bebbdee637f86225",
+    "policy": "Only Book12 reader/new wide assets/locale/metadata, three additive AG language registry/title/settings hints, and two exact-suffix handoff prefixes. Other books, raw originals, map/models/music/story/progress/catalog/store, old games, shared reader and SEO unchanged.",
+    "scopeGate": "Exact all-baseline SHA scope audit and staged-file/release source gate are retained with the release PR evidence."
+  },
+  "staticChecks": {
+    "artifact": "external-artifact:release/static-final.json",
+    "SHA256": "4a6e03a993dad64d7a1ba9dc5c9f593ef2dd4f0a9ff34687a75bac85fc167a9b"
+  },
+  "publication": {
+    "authorization": "User explicitly requested remake and direct publication.",
+    "target": "https://sutra-zen.github.io/game_antigravity/",
+    "method": "Reviewable branch/PR, normal merge to main, existing main/root managed GitHub Pages. Exact merge build, strict HTTPS live bytes and trusted live four-language reader checks are separately recorded in the release PR; local verification is not a deployment claim."
+  }
+}
