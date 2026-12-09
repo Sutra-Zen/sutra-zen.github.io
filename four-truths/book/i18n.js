@@ -435,7 +435,7 @@ window.FOUR_TRUTHS_I18N = (() => {
           'the helplessness of birth, the weariness of aging, the frailty of illness, the farewell of death,',
           'the ache of not getting what we wish for, and parting from those we love—these heavy burdens we call suffering.',
         ],
-        verse: 'SN 56.11 (tr. Bhikkhu Sujato, SuttaCentral, CC0; parallel to EA 25.1):\n“Now this is the noble truth of suffering. Rebirth is suffering; old age is suffering; illness is suffering; death is suffering; being coupled with the disliked is suffering; separation from the liked is suffering; not getting what you wish for is suffering. In brief, the five grasping aggregates are suffering.”',
+        verse: 'SN 56.11 (tr. Bhikkhu Sujato, SuttaCentral, CC0; related Pāli discourse for EA 25.1):\n“Now this is the noble truth of suffering. Rebirth is suffering; old age is suffering; illness is suffering; death is suffering; being coupled with the disliked is suffering; separation from the liked is suffering; not getting what you wish for is suffering. In brief, the five grasping aggregates are suffering.”',
         source: 'https://suttacentral.net/sn56.11/en/sujato',
       },
       {
@@ -449,7 +449,7 @@ window.FOUR_TRUTHS_I18N = (() => {
           'Because we cling to this blaze and insist “this is me,”',
           'life feels so scorching and heavy. This is the truth of suffering.',
         ],
-        verse: 'SN 56.11 (tr. Bhikkhu Sujato, SuttaCentral, CC0; parallel to EA 25.1):\n“Now this is the noble truth of suffering. Rebirth is suffering; old age is suffering; illness is suffering; death is suffering; being coupled with the disliked is suffering; separation from the liked is suffering; not getting what you wish for is suffering. In brief, the five grasping aggregates are suffering.”',
+        verse: 'SN 56.11 (tr. Bhikkhu Sujato, SuttaCentral, CC0; related Pāli discourse for EA 25.1):\n“Now this is the noble truth of suffering. Rebirth is suffering; old age is suffering; illness is suffering; death is suffering; being coupled with the disliked is suffering; separation from the liked is suffering; not getting what you wish for is suffering. In brief, the five grasping aggregates are suffering.”',
         source: 'https://suttacentral.net/sn56.11/en/sujato',
       },
       {
@@ -461,7 +461,7 @@ window.FOUR_TRUTHS_I18N = (() => {
           'Do you see that fluttering butterfly just ahead?',
           'It represents the dreams and mirages we chase with all our might—worldly fame, fortune, and passing sensory thrills.',
         ],
-        verse: 'SN 56.11 (tr. Bhikkhu Sujato, SuttaCentral, CC0; parallel to EA 25.1):\n“Now this is the noble truth of the origin of suffering. It’s the craving that leads to future lives, mixed up with relishing and greed, taking pleasure there wherever it alights. That is, craving for sensual pleasures, craving for continued existence, and craving for nonexistence.”',
+        verse: 'SN 56.11 (tr. Bhikkhu Sujato, SuttaCentral, CC0; related Pāli discourse for EA 25.1):\n“Now this is the noble truth of the origin of suffering. It’s the craving that leads to future lives, mixed up with relishing and greed, taking pleasure there wherever it alights. That is, craving for sensual pleasures, craving for continued existence, and craving for nonexistence.”',
         source: 'https://suttacentral.net/sn56.11/en/sujato',
       },
       {
@@ -477,7 +477,7 @@ window.FOUR_TRUTHS_I18N = (() => {
           'that attachment becomes the fuel turning the giant gears of existence.',
           'This is the truth of origin: we ourselves keep spinning this exhausting wheel.',
         ],
-        verse: 'SN 56.11 (tr. Bhikkhu Sujato, SuttaCentral, CC0; parallel to EA 25.1):\n“Now this is the noble truth of the origin of suffering. It’s the craving that leads to future lives, mixed up with relishing and greed, taking pleasure there wherever it alights. That is, craving for sensual pleasures, craving for continued existence, and craving for nonexistence.”',
+        verse: 'SN 56.11 (tr. Bhikkhu Sujato, SuttaCentral, CC0; related Pāli discourse for EA 25.1):\n“Now this is the noble truth of the origin of suffering. It’s the craving that leads to future lives, mixed up with relishing and greed, taking pleasure there wherever it alights. That is, craving for sensual pleasures, craving for continued existence, and craving for nonexistence.”',
         source: 'https://suttacentral.net/sn56.11/en/sujato',
       },
       {
@@ -500,7 +500,7 @@ window.FOUR_TRUTHS_I18N = (() => {
           'This is not the disappearance of life; rather, like recovering completely from a long illness,',
           'it is the return to life’s natural clarity, ease, and health—known as Nirvāṇa.',
         ],
-        verse: 'SN 56.11 (tr. Bhikkhu Sujato, SuttaCentral, CC0; parallel to EA 25.1):\n“Now this is the noble truth of the cessation of suffering. It’s the fading away and cessation of that very same craving no residue left behind; giving it away, letting it go, releasing it, and not clinging to it.”',
+        verse: 'SN 56.11 (tr. Bhikkhu Sujato, SuttaCentral, CC0; related Pāli discourse for EA 25.1):\n“Now this is the noble truth of the cessation of suffering. It’s the fading away and cessation of that very same craving no residue left behind; giving it away, letting it go, releasing it, and not clinging to it.”',
         source: 'https://suttacentral.net/sn56.11/en/sujato',
       },
       {
@@ -512,7 +512,7 @@ window.FOUR_TRUTHS_I18N = (() => {
           'Beginning with Right View as our compass, through kind speech and mindful practice, we walk step by step toward the light.',
           'This is the path to complete healing: the truth of the path.',
         ],
-        verse: 'SN 56.11 (tr. Bhikkhu Sujato, SuttaCentral, CC0; parallel to EA 25.1):\n“Now this is the noble truth of the practice that leads to the cessation of suffering. It is simply this noble eightfold path, that is: right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, and right immersion.”',
+        verse: 'SN 56.11 (tr. Bhikkhu Sujato, SuttaCentral, CC0; related Pāli discourse for EA 25.1):\n“Now this is the noble truth of the practice that leads to the cessation of suffering. It is simply this noble eightfold path, that is: right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, and right immersion.”',
         source: 'https://suttacentral.net/sn56.11/en/sujato',
       },
       {
@@ -572,7 +572,7 @@ window.FOUR_TRUTHS_I18N = (() => {
           '生まれるときの心細さ、老いていく切なさ、病のつらさ、死という別れ、',
           'さらに「求不得（望みが叶わない）」の落胆や「愛別離（大切な人との別れ）」の悲しみ——こうした重荷を「苦」と呼びます。',
         ],
-        verse: '相応部56.11（法の輪の転起の経・関西パーリ語実習会訳／SuttaCentral・CC BY-NC-ND 3.0／漢訳『増一阿含経』25.1対応）：\n「比丘たちよ、また、まさに、これは、苦しみという聖なる真理です。生もまた、苦しみです。老もまた、苦しみです。病もまた、苦しみです。死もまた、苦しみです。諸々の愛しくないものとの結合（怨憎会）は、苦しみです。諸々の愛しいものとの別離（愛別離）は、苦しみです。すなわち、また、求めるものを得ないなら（求不得）、それもまた、苦しみです。簡略〔の観点〕によって〔説くなら〕、五つの〔心身を構成する〕執取の範疇（五取蘊）は、苦しみです。」',
+        verse: '相応部56.11（法の輪の転起の経・関西パーリ語実習会訳／SuttaCentral・CC BY-NC-ND 3.0／漢訳『増一阿含経』25.1の関連パーリ経文）：\n「比丘たちよ、また、まさに、これは、苦しみという聖なる真理です。生もまた、苦しみです。老もまた、苦しみです。病もまた、苦しみです。死もまた、苦しみです。諸々の愛しくないものとの結合（怨憎会）は、苦しみです。諸々の愛しいものとの別離（愛別離）は、苦しみです。すなわち、また、求めるものを得ないなら（求不得）、それもまた、苦しみです。簡略〔の観点〕によって〔説くなら〕、五つの〔心身を構成する〕執取の範疇（五取蘊）は、苦しみです。」',
         source: 'https://suttacentral.net/sn56.11/jpn/kansai',
       },
       {
@@ -586,7 +586,7 @@ window.FOUR_TRUTHS_I18N = (() => {
           'この炎を「わたし」だと握りしめて手放さないからこそ、',
           '人生はこれほど熱く重たく感じられるのです。これが苦の真理です。',
         ],
-        verse: '相応部56.11（法の輪の転起の経・関西パーリ語実習会訳／SuttaCentral・CC BY-NC-ND 3.0／漢訳『増一阿含経』25.1対応）：\n「比丘たちよ、また、まさに、これは、苦しみという聖なる真理です。生もまた、苦しみです。老もまた、苦しみです。病もまた、苦しみです。死もまた、苦しみです。諸々の愛しくないものとの結合（怨憎会）は、苦しみです。諸々の愛しいものとの別離（愛別離）は、苦しみです。すなわち、また、求めるものを得ないなら（求不得）、それもまた、苦しみです。簡略〔の観点〕によって〔説くなら〕、五つの〔心身を構成する〕執取の範疇（五取蘊）は、苦しみです。」',
+        verse: '相応部56.11（法の輪の転起の経・関西パーリ語実習会訳／SuttaCentral・CC BY-NC-ND 3.0／漢訳『増一阿含経』25.1の関連パーリ経文）：\n「比丘たちよ、また、まさに、これは、苦しみという聖なる真理です。生もまた、苦しみです。老もまた、苦しみです。病もまた、苦しみです。死もまた、苦しみです。諸々の愛しくないものとの結合（怨憎会）は、苦しみです。諸々の愛しいものとの別離（愛別離）は、苦しみです。すなわち、また、求めるものを得ないなら（求不得）、それもまた、苦しみです。簡略〔の観点〕によって〔説くなら〕、五つの〔心身を構成する〕執取の範疇（五取蘊）は、苦しみです。」',
         source: 'https://suttacentral.net/sn56.11/jpn/kansai',
       },
       {
@@ -598,7 +598,7 @@ window.FOUR_TRUTHS_I18N = (() => {
           '目の前でひらひら舞う、あの蝶が見えるかい？',
           'あれは私たちが必死に追いかける夢や幻——世間の名声や快楽を映しているのです。',
         ],
-        verse: '相応部56.11（法の輪の転起の経・関西パーリ語実習会訳／SuttaCentral・CC BY-NC-ND 3.0／漢訳『増一阿含経』25.1対応）：\n「比丘たちよ、また、まさに、これは、苦しみの集起という聖なる真理です。すなわち、この、さらなる生存あるものであり、愉悦と貪欲を共具したものであり、そこかしこに愉悦〔の思い〕ある、渇愛です。それは、すなわち、この、欲望の渇愛（欲愛）であり、生存の渇愛（有愛）であり、非生存の渇愛（非有愛）です。」',
+        verse: '相応部56.11（法の輪の転起の経・関西パーリ語実習会訳／SuttaCentral・CC BY-NC-ND 3.0／漢訳『増一阿含経』25.1の関連パーリ経文）：\n「比丘たちよ、また、まさに、これは、苦しみの集起という聖なる真理です。すなわち、この、さらなる生存あるものであり、愉悦と貪欲を共具したものであり、そこかしこに愉悦〔の思い〕ある、渇愛です。それは、すなわち、この、欲望の渇愛（欲愛）であり、生存の渇愛（有愛）であり、非生存の渇愛（非有愛）です。」',
         source: 'https://suttacentral.net/sn56.11/jpn/kansai',
       },
       {
@@ -614,7 +614,7 @@ window.FOUR_TRUTHS_I18N = (() => {
           'その執着が燃料となって、人生の巨大な歯車を回し続けるのです。',
           'これが集の真理。疲れる輪廻の回し車を回しているのは、ほかならぬ私たち自身なのです。',
         ],
-        verse: '相応部56.11（法の輪の転起の経・関西パーリ語実習会訳／SuttaCentral・CC BY-NC-ND 3.0／漢訳『増一阿含経』25.1対応）：\n「比丘たちよ、また、まさに、これは、苦しみの集起という聖なる真理です。すなわち、この、さらなる生存あるものであり、愉悦と貪欲を共具したものであり、そこかしこに愉悦〔の思い〕ある、渇愛です。それは、すなわち、この、欲望の渇愛（欲愛）であり、生存の渇愛（有愛）であり、非生存の渇愛（非有愛）です。」',
+        verse: '相応部56.11（法の輪の転起の経・関西パーリ語実習会訳／SuttaCentral・CC BY-NC-ND 3.0／漢訳『増一阿含経』25.1の関連パーリ経文）：\n「比丘たちよ、また、まさに、これは、苦しみの集起という聖なる真理です。すなわち、この、さらなる生存あるものであり、愉悦と貪欲を共具したものであり、そこかしこに愉悦〔の思い〕ある、渇愛です。それは、すなわち、この、欲望の渇愛（欲愛）であり、生存の渇愛（有愛）であり、非生存の渇愛（非有愛）です。」',
         source: 'https://suttacentral.net/sn56.11/jpn/kansai',
       },
       {
@@ -637,7 +637,7 @@ window.FOUR_TRUTHS_I18N = (() => {
           'それはいのちが消えることではなく、重い病がすっかり癒えたように、',
           'いのち本来の清らかで健やかな姿へ戻ること——それが「涅槃（ねはん）」なのです。',
         ],
-        verse: '相応部56.11（法の輪の転起の経・関西パーリ語実習会訳／SuttaCentral・CC BY-NC-ND 3.0／漢訳『増一阿含経』25.1対応）：\n「比丘たちよ、また、まさに、これは、苦しみの止滅という聖なる真理です。すなわち、まさしく、その渇愛の、残りなき離貪と止滅であり、施捨であり、放棄であり、解放であり、〔生存の〕基底なき〔状態〕です。」',
+        verse: '相応部56.11（法の輪の転起の経・関西パーリ語実習会訳／SuttaCentral・CC BY-NC-ND 3.0／漢訳『増一阿含経』25.1の関連パーリ経文）：\n「比丘たちよ、また、まさに、これは、苦しみの止滅という聖なる真理です。すなわち、まさしく、その渇愛の、残りなき離貪と止滅であり、施捨であり、放棄であり、解放であり、〔生存の〕基底なき〔状態〕です。」',
         source: 'https://suttacentral.net/sn56.11/jpn/kansai',
       },
       {
@@ -649,7 +649,7 @@ window.FOUR_TRUTHS_I18N = (() => {
           '正しい見方「正見」を道しるべに、やさしい言葉や正念の練習を重ね、一歩ずつ光へ向かって歩みます。',
           'これこそが、心身を根底から癒やす道——「道」の真理なのです。',
         ],
-        verse: '相応部56.11（法の輪の転起の経・関西パーリ語実習会訳／SuttaCentral・CC BY-NC-ND 3.0／漢訳『増一阿含経』25.1対応）：\n「比丘たちよ、また、まさに、これは、苦しみの止滅に至る〔実践の〕道という聖なる真理です。まさしく、この、聖なる八つの支分ある道です。それは、すなわち、この、正しい見解であり、正しい思惟であり、正しい言葉であり、正しい行業であり、正しい生き方であり、正しい努力であり、正しい気づきであり、正しい禅定です。」',
+        verse: '相応部56.11（法の輪の転起の経・関西パーリ語実習会訳／SuttaCentral・CC BY-NC-ND 3.0／漢訳『増一阿含経』25.1の関連パーリ経文）：\n「比丘たちよ、また、まさに、これは、苦しみの止滅に至る〔実践の〕道という聖なる真理です。まさしく、この、聖なる八つの支分ある道です。それは、すなわち、この、正しい見解であり、正しい思惟であり、正しい言葉であり、正しい行業であり、正しい生き方であり、正しい努力であり、正しい気づきであり、正しい禅定です。」',
         source: 'https://suttacentral.net/sn56.11/jpn/kansai',
       },
       {

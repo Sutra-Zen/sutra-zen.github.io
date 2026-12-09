@@ -18981,8 +18981,8 @@ window.MINDFULNESS_I18N = (() => {
       "ready": true,
       "coordinateBasis": "native-percent",
       "nativeCenterPreserved": true,
-      "artRevision": 2,
-      "deliverySHA256": "674efff59a726010def349ba3e2a2b46cc8e7a487042026a4b0cb36918fd14a7",
+      "artRevision": 3,
+      "deliverySHA256": "e689e467825edcb98375a3870c219dd1ae69bd6c7304411338e1775c41bc1d98",
       "fullWideGuards": [
         {
           "id": "real-kitten",
@@ -19018,33 +19018,35 @@ window.MINDFULNESS_I18N = (() => {
           "id": "bone-kitten-head",
           "kind": "face",
           "box": [
-            61.006,
-            37.221,
-            67.727,
-            51.365
+            58.15,
+            24.85,
+            70.55,
+            49.7
           ]
         },
         {
           "id": "bone-kitten-body",
           "kind": "story",
           "box": [
-            61.519,
-            51.365,
-            67.419,
-            76.179
+            56.1,
+            46.8,
+            72.6,
+            79.4
           ]
         },
         {
           "id": "bone-kitten-tail",
           "kind": "story",
           "box": [
-            67.419,
-            68.362,
-            69.574,
-            76.055
+            68.0,
+            66.8,
+            72.9,
+            77.9
           ]
         }
-      ]
+      ],
+      "wideImage": "images/wide/S10-wide-v2.jpg",
+      "userAuthorizedLabelOverlay": "Only the existing four mirror teaching labels may overlay the plump reflected torso. Keep face/eyes, outer kitten, controls and all other content clear."
     },
     "S11": {
       "ready": true,
@@ -22459,18 +22461,52 @@ window.MINDFULNESS_I18N = (() => {
     {
       "scene": "S10",
       "overlayId": "S10-0",
-      "x": 59,
-      "y": 19,
+      "x": 45,
+      "y": 14,
       "width": 30,
       "languages": {
         "en": {
           "fontSizeCqw": 2.5,
-          "width": 22
+          "width": 45,
+          "x": 36,
+          "y": 14.5,
+          "shortLandscape": {
+            "x": 37,
+            "y": 9,
+            "width": 45
+          },
+          "portrait": {
+            "x": 40,
+            "y": 10,
+            "width": 45
+          }
         },
         "ja": {
           "fontSizeCqw": 4.5,
-          "width": 30
+          "width": 30,
+          "x": 45,
+          "y": 14.5,
+          "shortLandscape": {
+            "x": 45,
+            "y": 10.5,
+            "width": 30
+          },
+          "portrait": {
+            "x": 45,
+            "y": 10,
+            "width": 30
+          }
         }
+      },
+      "shortLandscape": {
+        "x": 45,
+        "y": 11,
+        "width": 30
+      },
+      "portrait": {
+        "x": 45,
+        "y": 10,
+        "width": 30
       }
     },
     {
@@ -23128,7 +23164,7 @@ window.MINDFULNESS_I18N = (() => {
     "image": "../../docs/mindfulness/assets/A6D74077-1A27-421A-AACD-F417404038BE.png",
     "key": "S10",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S10-wide.jpg?v=mindfulness-wide-20261208-1-674efff59a72"
+    "wide": "images/wide/S10-wide-v2.jpg?v=mirror-plump-20261209-e689e467825e"
   },
   {
     "image": "../../docs/mindfulness/assets/IMG_0541.jpeg",

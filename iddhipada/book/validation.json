@@ -1,0 +1,871 @@
+{
+  "schema": 1,
+  "bookId": "iddhipada",
+  "bookNumber": 11,
+  "result": "pass",
+  "generatedAt": "2026-12-09T12:15:26.523885+00:00",
+  "baselineCommit": "dcc87618932983f0e1f4169ec463cbffadd62e82",
+  "totalSteps": 82,
+  "languages": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+  ],
+  "authoredSceneCount": 9,
+  "selectedWidePaintings": 9,
+  "retainedVersionedDeliveries": 14,
+  "scope": "Complete four-language Book11 reader with clear whole-image hand-drawn wide paintings. Author-requested corrections to other books and ending presentation have separate current receipts. Original game/map/model/music/progress/store/shared-reader behavior stays unchanged.",
+  "originalContent": "Original book-data.js, panel-focus-data.js, all nine native source paintings, authored Traditional Chinese characters/quotes/source anchors and page/progress structure are byte-exact. Hant edition returns original page array by identity; four complete authored editions each contain82 pages.",
+  "canonicalSources": "English exact Bhikkhu Sujato / SuttaCentral CC0; Japanese exact 関西パーリ語実習会 / SuttaCentral CC BY-NC-ND3.0 with full attribution.22canonical groups and10 pinned official files;105 quote bindings per language. SA561 Chinese witness and related SN51.15 wording differences are distinguished. No Heart Sutra added. Full binding: sources.json.",
+  "artwork": {
+    "selected": {
+      "S01": {
+        "path": "/workspace/sutrazen-map/iddhipada/book/images/wide/S01-wide-v3.jpg",
+        "sha256": "38a0fe5386e9ebaf1c78d29cfd8256771e0014137b841d29ce3ba60ae339ebe8",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 1395760
+      },
+      "S02": {
+        "path": "/workspace/sutrazen-map/iddhipada/book/images/wide/S02-wide.jpg",
+        "sha256": "ced3c678e42ec19655d794746d9a7ecce94ee2994446807f0a5944e16d4e315b",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 1200956
+      },
+      "S03": {
+        "path": "/workspace/sutrazen-map/iddhipada/book/images/wide/S03-wide-v2.jpg",
+        "sha256": "63ccd24e09fda2bdf36fe8da4fb3b4ba22304dcf4c6534580ae1bccd3d7c393d",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 1441391
+      },
+      "S04": {
+        "path": "/workspace/sutrazen-map/iddhipada/book/images/wide/S04-wide.jpg",
+        "sha256": "98ca61f777d38d92d96120912b5bee2803add798ec7c6f3d5e97466ca6589215",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 1416306
+      },
+      "S05": {
+        "path": "/workspace/sutrazen-map/iddhipada/book/images/wide/S05-wide.jpg",
+        "sha256": "4f7f3103500d71a1c98e3ec1a0dfbef2d35d3d94c7a51b99144397c6b521def7",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 1302896
+      },
+      "S06": {
+        "path": "/workspace/sutrazen-map/iddhipada/book/images/wide/S06-wide-v2.jpg",
+        "sha256": "ca89e842798a7d3d304ddb7f7016479f148dd5fb739286fe4096b42ee45eb93e",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 1344155
+      },
+      "S07": {
+        "path": "/workspace/sutrazen-map/iddhipada/book/images/wide/S07-wide.jpg",
+        "sha256": "1509ab95c9d2e7724ccc4986fe6d6fbaf865614fc929d41332c56173b502e28e",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 1532418
+      },
+      "S08": {
+        "path": "/workspace/sutrazen-map/iddhipada/book/images/wide/S08-wide-v2.jpg",
+        "sha256": "d261b3936e41536dafc95b250ecd45447fbd24327d2c627da614da00d30cbb50",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 1263239
+      },
+      "S09": {
+        "path": "/workspace/sutrazen-map/iddhipada/book/images/wide/S09-wide.jpg",
+        "sha256": "365545c03fdbaee2d37325786d8af5602723a98a4513b5eae914ca71faa85888",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 1407107
+      }
+    },
+    "recipeReconstruction": [
+      {
+        "scene": "S01",
+        "originalByteExact": true,
+        "nativeByteExact": true,
+        "deliveryRecipeByteExact": true,
+        "deliverySha256": "38a0fe5386e9ebaf1c78d29cfd8256771e0014137b841d29ce3ba60ae339ebe8"
+      },
+      {
+        "scene": "S02",
+        "originalByteExact": true,
+        "nativeByteExact": true,
+        "deliveryRecipeByteExact": true,
+        "deliverySha256": "ced3c678e42ec19655d794746d9a7ecce94ee2994446807f0a5944e16d4e315b"
+      },
+      {
+        "scene": "S03",
+        "originalByteExact": true,
+        "nativeByteExact": true,
+        "deliveryRecipeByteExact": true,
+        "deliverySha256": "63ccd24e09fda2bdf36fe8da4fb3b4ba22304dcf4c6534580ae1bccd3d7c393d"
+      },
+      {
+        "scene": "S04",
+        "originalByteExact": true,
+        "nativeByteExact": true,
+        "deliveryRecipeByteExact": true,
+        "deliverySha256": "98ca61f777d38d92d96120912b5bee2803add798ec7c6f3d5e97466ca6589215"
+      },
+      {
+        "scene": "S05",
+        "originalByteExact": true,
+        "nativeByteExact": true,
+        "deliveryRecipeByteExact": true,
+        "deliverySha256": "4f7f3103500d71a1c98e3ec1a0dfbef2d35d3d94c7a51b99144397c6b521def7"
+      },
+      {
+        "scene": "S06",
+        "originalByteExact": true,
+        "nativeByteExact": true,
+        "deliveryRecipeByteExact": true,
+        "deliverySha256": "ca89e842798a7d3d304ddb7f7016479f148dd5fb739286fe4096b42ee45eb93e"
+      },
+      {
+        "scene": "S07",
+        "originalByteExact": true,
+        "nativeByteExact": true,
+        "deliveryRecipeByteExact": true,
+        "deliverySha256": "1509ab95c9d2e7724ccc4986fe6d6fbaf865614fc929d41332c56173b502e28e"
+      },
+      {
+        "scene": "S08",
+        "originalByteExact": true,
+        "nativeByteExact": true,
+        "deliveryRecipeByteExact": true,
+        "deliverySha256": "d261b3936e41536dafc95b250ecd45447fbd24327d2c627da614da00d30cbb50"
+      },
+      {
+        "scene": "S09",
+        "originalByteExact": true,
+        "nativeByteExact": true,
+        "deliveryRecipeByteExact": true,
+        "deliverySha256": "365545c03fdbaee2d37325786d8af5602723a98a4513b5eae914ca71faa85888"
+      }
+    ],
+    "delivery": [
+      2612,
+      1080
+    ],
+    "disclosure": "2612x1080 is delivery size after documented resampling, not native generation resolution; same established JPEG90/4:4:4 delivery recipe. All originals and retired candidates retained. Actual native dimensions, exact prompts and image references are in artwork-provenance.json.",
+    "centralStory": "Complete characters and meaningful props remain within the original-aspect central frame; environment fills wide-phone wings. S01v3 preserves heated iron inpanel3/cotton inpanel4; S03v2 preserves both whole heldoars; S06v2 preserves4cats/3fish/dragonfly/yarnball and complete attached strand; S08v2 preserves headcloak/tail.",
+    "labels": {
+      "existingTeachingInstances": 13,
+      "newCleanSailInscriptionInstances": 12,
+      "uniqueFormerBakedTerms": 4,
+      "decodeSuccessOnly": true,
+      "japaneseRuby": true
+    }
+  },
+  "independentValidation": {
+    "result": "pass",
+    "generatedAt": "2026-12-09T12:10:53.155Z",
+    "scope": "Book11 complete656 primary logical states plus408 responsive states and eight additional directed English short-scene states, with exact scoped replacement/unchanged-branch accounting. Other requested book/ending corrections are proportional affected-state supplements.",
+    "books": {
+      "iddhipada": {
+        "result": "pass",
+        "bookId": "iddhipada",
+        "standard": {
+          "logicalStates": 656,
+          "unresolvedStates": 0,
+          "sourceBoundRetainedStates": 648,
+          "currentDirectStates": 8,
+          "actualSnapshotObservations": 988,
+          "history": [
+            {
+              "path": "/workspace/artifacts/iddhipada-multilingual-corrections/qa/iddhipada-standard-final/report.json",
+              "SHA256": "3191604a13734764fb73a9ecbc68233a1f568f8ee3c6345bf0e09cc3f7fc76bd",
+              "bytes": 216490027,
+              "storage": {
+                "kind": "lossless-gzip-archive",
+                "manifestPath": "/workspace/artifacts/iddhipada-multilingual-corrections/closed-aggregate-json-archive/manifest.json",
+                "manifestSHA256": "bdf636dd955b355c4acbbd26a1dff11cb108b2287e257b9c3089cbc3521680e5",
+                "gzipPath": "/workspace/artifacts/iddhipada-multilingual-corrections/closed-aggregate-json-archive/3191604a13734764fb73a9ecbc68233a1f568f8ee3c6345bf0e09cc3f7fc76bd.json.gz",
+                "gzipSHA256": "668b7841958ab8daf6621e8266ca935809c5d47a8f70c4d0af6e3baa8d758f8b",
+                "originalRawPathAbsentUntilRestore": true
+              },
+              "actualSnapshotObservations": 656
+            },
+            {
+              "path": "/workspace/artifacts/iddhipada-multilingual-corrections/qa/iddhipada-standard-affected-final/report.json",
+              "SHA256": "b93a984660f69128c3e97cb45ba8200023f102d72cd5ffdc2ff57998579e7f66",
+              "bytes": 89843063,
+              "storage": {
+                "kind": "lossless-gzip-archive",
+                "manifestPath": "/workspace/artifacts/iddhipada-multilingual-corrections/closed-aggregate-json-archive-754d/manifest.json",
+                "manifestSHA256": "90bd30be707e3bf81fab67b2150cbec8bbf777439fadd7c7b4bf5ccbc065caa7",
+                "gzipPath": "/workspace/artifacts/iddhipada-multilingual-corrections/closed-aggregate-json-archive-754d/b93a984660f69128c3e97cb45ba8200023f102d72cd5ffdc2ff57998579e7f66.json.gz",
+                "gzipSHA256": "cc2bc7e11ad6747a6b24ba152d42b7e579dede6ef3adfd8a921c4f1fa9a8c777",
+                "originalRawPathAbsentUntilRestore": true
+              },
+              "actualSnapshotObservations": 268
+            },
+            {
+              "path": "/workspace/artifacts/iddhipada-multilingual-corrections/qa/iddhipada-standard-micro-final/report.json",
+              "SHA256": "896bc515211e49ab665e8d02efcdb56375e403e2ccc3d50464a3c9e66dad7d9c",
+              "bytes": 9339856,
+              "storage": {
+                "kind": "original-raw-file"
+              },
+              "actualSnapshotObservations": 40
+            },
+            {
+              "path": "/workspace/artifacts/iddhipada-multilingual-corrections/qa/iddhipada-standard-heading-final/report.json",
+              "SHA256": "bee59f12b3d16f28365eb2a6530ff7e9943cb67cc125b42dec0b0aa782baa886",
+              "bytes": 3552555,
+              "storage": {
+                "kind": "original-raw-file"
+              },
+              "actualSnapshotObservations": 16
+            },
+            {
+              "path": "/workspace/artifacts/iddhipada-multilingual-corrections/qa/iddhipada-standard-safe-final/report.json",
+              "SHA256": "c41086d9df66801ed097c8be7dae83eae10d854a9f8d1131c5d99afee5e137a7",
+              "bytes": 1883409,
+              "storage": {
+                "kind": "original-raw-file"
+              },
+              "actualSnapshotObservations": 8
+            }
+          ],
+          "stateLedger": {
+            "path": "/workspace/artifacts/iddhipada-multilingual-corrections/qa/coverage-state-ledger.json",
+            "SHA256": "d57ffbacff5da2e8fc341bcd9db523c13feab545f5138b147445e2c036a017d8",
+            "bytes": 254535,
+            "storage": {
+              "kind": "original-raw-file"
+            }
+          }
+        },
+        "responsive": {
+          "logicalStates": 408,
+          "unresolvedStates": 0,
+          "sourceBoundRetainedStates": 402,
+          "currentDirectStates": 6,
+          "extraDirectedLogicalStates": 8,
+          "actualSnapshotObservations": 509,
+          "history": [
+            {
+              "path": "/workspace/artifacts/iddhipada-multilingual-corrections/qa/iddhipada-responsive-final/report.json",
+              "SHA256": "ecbbf6af347abc6dd72c0a054826d4a024f97094617f92972a88d8f873880c56",
+              "bytes": 74029444,
+              "storage": {
+                "kind": "lossless-gzip-archive",
+                "manifestPath": "/workspace/artifacts/iddhipada-multilingual-corrections/closed-aggregate-json-archive-754d/manifest.json",
+                "manifestSHA256": "90bd30be707e3bf81fab67b2150cbec8bbf777439fadd7c7b4bf5ccbc065caa7",
+                "gzipPath": "/workspace/artifacts/iddhipada-multilingual-corrections/closed-aggregate-json-archive-754d/ecbbf6af347abc6dd72c0a054826d4a024f97094617f92972a88d8f873880c56.json.gz",
+                "gzipSHA256": "11e92501329e2e77c744fedb26a24666111ce919e9b6b683f17dc848e70095c2",
+                "originalRawPathAbsentUntilRestore": true
+              },
+              "actualSnapshotObservations": 291
+            },
+            {
+              "path": "/workspace/artifacts/iddhipada-multilingual-corrections/qa/iddhipada-rwd-hybrid-final/final-896/report.json",
+              "SHA256": "38356751be3e0877e626e79fc0607fdc46d3f19f7958aebc9c8132fef631347e",
+              "bytes": 54852420,
+              "storage": {
+                "kind": "original-raw-file"
+              },
+              "actualSnapshotObservations": 166
+            },
+            {
+              "path": "/workspace/artifacts/iddhipada-multilingual-corrections/qa/iddhipada-rwd-final-tail46/final-8ff/report.json",
+              "SHA256": "67214e42c36f56b291fc3d6d85d2770ce9364769bbb5df47d966f0e7e60b6ffc",
+              "bytes": 15036556,
+              "storage": {
+                "kind": "original-raw-file"
+              },
+              "actualSnapshotObservations": 46
+            },
+            {
+              "path": "/workspace/artifacts/iddhipada-multilingual-corrections/qa/iddhipada-rwd-final-safe6/final-723/report.json",
+              "SHA256": "77c00ba88eb81f017ca6dd7433524b2b6450296aa0894f4a8ae8ae5b6669bdac",
+              "bytes": 1502335,
+              "storage": {
+                "kind": "original-raw-file"
+              },
+              "actualSnapshotObservations": 6
+            }
+          ],
+          "sameDocumentSixProfilePaths": true,
+          "stateLedger": {
+            "path": "/workspace/artifacts/iddhipada-multilingual-corrections/qa/coverage-state-ledger.json",
+            "SHA256": "d57ffbacff5da2e8fc341bcd9db523c13feab545f5138b147445e2c036a017d8",
+            "bytes": 254535,
+            "storage": {
+              "kind": "original-raw-file"
+            }
+          }
+        },
+        "supplemental": {
+          "ownedLifecycle": {
+            "result": "pass",
+            "originalPhaseObservations": 397,
+            "originalKnownClippingPhases": 3,
+            "scopedReplacementAndNewOwnerObservations": 38,
+            "finalRightControlObservations": 6,
+            "temporalFrames": {
+              "original": 5760,
+              "headingTail": 480,
+              "finalRightControl": 120
+            },
+            "unresolved": 0,
+            "originalFindingsPreserved": true,
+            "currentBinding": {
+              "path": "/workspace/artifacts/iddhipada-multilingual-corrections/qa/owned-final-fragments-723.json",
+              "SHA256": "f981345061095d1dcd925aa02e6e6f61e6f0aa25d7d0b6493a9a5aed3414e2b2",
+              "bytes": 5414,
+              "storage": {
+                "kind": "original-raw-file"
+              }
+            },
+            "explanation": "The original three JA-Pad S06 clipping phase findings are resolved by the scoped heading tail. Final right-control tests prove the current safe plan after Pure, real Next/Prev and exact ordinary retirement. These observation counts are not presented as distinct main-matrix states.",
+            "reports": [
+              {
+                "path": "/workspace/artifacts/iddhipada-multilingual-corrections/qa/iddhipada-owned-lifecycle/revisions/pure-natural-finish-v1/proof/final397-summary.json",
+                "SHA256": "9fac9773de36b553639f57fd739e5ac054ef088a39c4ce169c04e199d1dffc19",
+                "bytes": 12091,
+                "storage": {
+                  "kind": "original-raw-file"
+                }
+              },
+              {
+                "path": "/workspace/artifacts/iddhipada-multilingual-corrections/qa/iddhipada-owned-lifecycle/revisions/heading-tail-v1/proof/final38-summary.json",
+                "SHA256": "81be4539ae4a385db85fa958e9659ef06248d9cbda104ce6309285d583046d94",
+                "bytes": 4765,
+                "storage": {
+                  "kind": "original-raw-file"
+                }
+              },
+              {
+                "path": "/workspace/artifacts/iddhipada-multilingual-corrections/qa/iddhipada-owned-lifecycle/revisions/right-safe-witness-v1/proof/final6-summary.json",
+                "SHA256": "64f8b1b63762595a088c0e6127b3d251022d77a61c31f47f28ef597a62de3284",
+                "bytes": 8853,
+                "storage": {
+                  "kind": "original-raw-file"
+                }
+              },
+              {
+                "path": "/workspace/artifacts/iddhipada-multilingual-corrections/qa/iddhipada-owned-lifecycle/revisions/right-safe-witness-v1/runs/iddhipada-final72307-right-safe-1/report.json",
+                "SHA256": "b0fac9b03d7303517c09f1ea9d417156bba308a06f8729b0beb36d4bc727c26b",
+                "bytes": 1370427,
+                "storage": {
+                  "kind": "original-raw-file"
+                }
+              }
+            ]
+          },
+          "comic": {
+            "result": "pass",
+            "focusLogicalStates": 20,
+            "logicalMaskPairs": 16,
+            "retainedS01Pairs": 8,
+            "currentS06Pairs": 8,
+            "freshS06ArtworkPixels": 64708,
+            "freshS06GenuineTeachingPaintPixels": 430420,
+            "unmeasuredGroups": 0,
+            "reports": [
+              {
+                "path": "/workspace/artifacts/iddhipada-multilingual-corrections/qa/iddhipada-mask-final-summary.json",
+                "SHA256": "d05108f00c8dad60bab8539bfc4055f7a2ba0a38865ede43be06ad32c40deb02",
+                "bytes": 10730,
+                "storage": {
+                  "kind": "original-raw-file"
+                }
+              },
+              {
+                "path": "/workspace/artifacts/iddhipada-multilingual-corrections/qa/iddhipada-S01-mask-unchanged-branch-retention.json",
+                "SHA256": "b0ba5374c7216bfd071664397db4c14b3ac9bea0c7ce8f783f9c1a3a403ff1a6",
+                "bytes": 4375,
+                "storage": {
+                  "kind": "original-raw-file"
+                }
+              },
+              {
+                "path": "/workspace/artifacts/iddhipada-multilingual-corrections/qa/iddhipada-heading-mask-fallback-final-summary.json",
+                "SHA256": "9bbacae467d38c0f565fc75ed4d5e94658de1afbc8a933c3780b873349fa1597",
+                "bytes": 20238,
+                "storage": {
+                  "kind": "original-raw-file"
+                }
+              },
+              {
+                "path": "/workspace/artifacts/iddhipada-multilingual-corrections/qa/iddhipada-safe-final-mask-fallback-binding.json",
+                "SHA256": "3f59529c54f8449a3d67e5e4f2906b387766a16c12d046bf6e096afb9204e778",
+                "bytes": 5055,
+                "storage": {
+                  "kind": "original-raw-file"
+                }
+              }
+            ]
+          },
+          "fallback": {
+            "result": "pass",
+            "logicalCoverageStates": 45,
+            "freshRecoveredGeometryGoals": 2,
+            "freshFailedNativePrerequisites": 2,
+            "unresolved": 0,
+            "reports": [
+              {
+                "path": "/workspace/artifacts/iddhipada-multilingual-corrections/qa/iddhipada-heading-mask-fallback-final-summary.json",
+                "SHA256": "9bbacae467d38c0f565fc75ed4d5e94658de1afbc8a933c3780b873349fa1597",
+                "bytes": 20238,
+                "storage": {
+                  "kind": "original-raw-file"
+                }
+              },
+              {
+                "path": "/workspace/artifacts/iddhipada-multilingual-corrections/qa/iddhipada-safe-final-mask-fallback-binding.json",
+                "SHA256": "3f59529c54f8449a3d67e5e4f2906b387766a16c12d046bf6e096afb9204e778",
+                "bytes": 5055,
+                "storage": {
+                  "kind": "original-raw-file"
+                }
+              }
+            ]
+          },
+          "fullTextReach": {
+            "result": "pass",
+            "captionCases": 20,
+            "captionGlyphs": 1232,
+            "sourceModalCases": 4,
+            "sourceModalGlyphs": 1039,
+            "allGlyphsActuallyReached": 2271,
+            "missingGlyphs": 0,
+            "report": {
+              "path": "/workspace/artifacts/iddhipada-multilingual-corrections/qa/iddhipada-fulltext-final/coverage-summary-896.json",
+              "SHA256": "0e152116636dbbe73386dce68d61557471faaaba7aa34f9febfcc68b9a3d7ac7",
+              "bytes": 13964,
+              "storage": {
+                "kind": "original-raw-file"
+              }
+            },
+            "currentBinding": "Book data, localized words/credits/links, caption/source owner, source rendering and focus/scroll functions unchanged; final guard only filters side-arrow candidates."
+          },
+          "nativeAndTrusted": {
+            "result": "pass",
+            "nativeCases": 8,
+            "trustedLogicalCases": 4,
+            "actualHantTraversalStates": 164,
+            "report": {
+              "path": "/workspace/artifacts/iddhipada-multilingual-corrections/qa/book11-native-trusted-final-summary.json",
+              "SHA256": "496ee21f7038826b99ae1e48677a727ed55182877f4c0fd9583744a74d5ff1cb",
+              "bytes": 2661,
+              "storage": {
+                "kind": "original-raw-file"
+              }
+            },
+            "binding": "Initial frozen direct-native/trusted action reports retain their original cohorts. Later changed artwork/labels/controls are covered by the scoped standard/RWD/mask/ownership/recovery replacements, not a claimed second full native traversal."
+          }
+        },
+        "currentcohort": {
+          "game_antigravity/audio-fx.js": "40e8f3d4c2b804b7767f7cd4d1e7aaf377161ef391cff73fbfe1fcf7f7133316",
+          "game_antigravity/prefs.js": "ed634162a4cd4438bc958fcb156e106002152a474fb5bda1c070410456eb17ee",
+          "game_antigravity/reader.css": "9961221c1c7893e1c18e202f0d15f649746763567865b9a68d758dd3a2eff60a",
+          "game_antigravity/reader.html": "9bac5089a3b5c9e30215b5f3fd99a7c6dfe97fea4f960024651d1a0462cec5b6",
+          "game_antigravity/reader.js": "1b63fb37ad8012df7394947964c368fbaa0614a2ce74e185258202a0219908ea",
+          "iddhipada/assets/S01.webp": "48175f1e92133f0ab59319fa3decf50a88d65d57b863a7c3280fcfd5316ef36a",
+          "iddhipada/assets/S02.webp": "4659aa6fa66a062ff598ba55ed0513686f33c90567e9020dc8006a146e81c795",
+          "iddhipada/assets/S03.webp": "bc84006b8b688c6694c46f2639c8b7bab5248006673dcd73d52d43f1d46d0d55",
+          "iddhipada/assets/S04.webp": "198f901b16b723ef4be82c62b86d000cb73c738fd61d6fdc51d191fef2be1d94",
+          "iddhipada/assets/S05.webp": "8f2ac9674eb0c48ff24b09fc784deb8de9cbfc09fc1a4d3544a8e3ec24e14cfe",
+          "iddhipada/assets/S06.webp": "835d8e0494143817d59ecfc6728a5cb57d34b9a25a48c7dd1476a9fa06d0913d",
+          "iddhipada/assets/S07.webp": "97519f87ba6b0e214295880bebb00381c96bb1c57b3bb62312efa1e8239ea38e",
+          "iddhipada/assets/S08.webp": "0545877ef14e6def2b300d1e0877ee7d53018a4fed7c590a508c327f9620228a",
+          "iddhipada/assets/S09.webp": "713905c2196934028dbf1100a4a0bdf0e24eeb065c0e254a700a9f0c934cbf2e",
+          "iddhipada/book/art-layout.json": "a9a31f5535ab6489fd291cf38e7de63aa52abbe1d0f3ba53edad75a3e6e07ac0",
+          "iddhipada/book/book-data.js": "316f5ead74a4123855f26d606a2aacd898dd10486363faf2aa0ae5e83e755773",
+          "iddhipada/book/book.css": "56df358adaa4d8901860b66e5ef86dd65992d9befa07a5a693b96295cb95e3be",
+          "iddhipada/book/book.js": "036b17afdbf4c6e702218ca018935b34973fd427361bc93703ada8816840193e",
+          "iddhipada/book/i18n.js": "af1a930443a5749cd138ea7e92b3891c4c7e03ef66c9d22d75ffbf4e196be67d",
+          "iddhipada/book/images/wide/S01-wide-v2.jpg": "2175459290a94617c81903bee783a280df7c5499baba02495930b6fa7ad4cd23",
+          "iddhipada/book/images/wide/S01-wide-v3.jpg": "38a0fe5386e9ebaf1c78d29cfd8256771e0014137b841d29ce3ba60ae339ebe8",
+          "iddhipada/book/images/wide/S01-wide.jpg": "51d8bc812227b6c7e81a69e1c23d5760da90e89fefe308a308b34d0810068a86",
+          "iddhipada/book/images/wide/S02-wide.jpg": "ced3c678e42ec19655d794746d9a7ecce94ee2994446807f0a5944e16d4e315b",
+          "iddhipada/book/images/wide/S03-wide-v2.jpg": "63ccd24e09fda2bdf36fe8da4fb3b4ba22304dcf4c6534580ae1bccd3d7c393d",
+          "iddhipada/book/images/wide/S03-wide.jpg": "79fcc5835770823e95e913256f6e52ca03c6a872bae8355bc594d5f524969308",
+          "iddhipada/book/images/wide/S04-wide.jpg": "98ca61f777d38d92d96120912b5bee2803add798ec7c6f3d5e97466ca6589215",
+          "iddhipada/book/images/wide/S05-wide.jpg": "4f7f3103500d71a1c98e3ec1a0dfbef2d35d3d94c7a51b99144397c6b521def7",
+          "iddhipada/book/images/wide/S06-wide-v2.jpg": "ca89e842798a7d3d304ddb7f7016479f148dd5fb739286fe4096b42ee45eb93e",
+          "iddhipada/book/images/wide/S06-wide.jpg": "cf36ce6336e7cac8b1da1d940f9a84097db4d9658978fc2c85a1927b0e1de240",
+          "iddhipada/book/images/wide/S07-wide.jpg": "1509ab95c9d2e7724ccc4986fe6d6fbaf865614fc929d41332c56173b502e28e",
+          "iddhipada/book/images/wide/S08-wide-v2.jpg": "d261b3936e41536dafc95b250ecd45447fbd24327d2c627da614da00d30cbb50",
+          "iddhipada/book/images/wide/S08-wide.jpg": "27b32637329e1908d79da0982a488e25af27408cab15d8da320986cd04c0e734",
+          "iddhipada/book/images/wide/S09-wide.jpg": "365545c03fdbaee2d37325786d8af5602723a98a4513b5eae914ca71faa85888",
+          "iddhipada/book/index.html": "3d3bc8cdfde201ea32fe0bcac9ab2b545b936733419c936ad1754f288f965bd2",
+          "iddhipada/book/panel-focus-data.js": "a3632869a9191506e5186eef88700e25b51e8b6f3e9bec046db8409b372c3bf3",
+          "picture-panel-focus.css": "c163c926cea647699b3df7687cbe3fcd28695d88b603f27a203769a1acdd3bca",
+          "picture-panel-focus.js": "d09baa9cb8d321b619583a69e774dbcdb82925bef45fc1d5c5286bc2553057a6",
+          "play/audio/music.js": "8f2ac5dd6fcd4906a6b07646d491c1c864cf42e395369d0308f683007ecbe151",
+          "play/collection/catalog.js": "a2c7bcc11cb7a724765be18f08a0443614bd724945b421fbb7d2dfeda5d1dab4",
+          "play/collection/migrations.js": "6e549c798eec2a9e11c46c75af18e1f6e686db64b636e26cb2df4dd395f0d982",
+          "play/collection/reader-bridge.js": "08ab171d912632fddffbd16caef910e255754e1411a2e1131449d813c465144e",
+          "play/collection/store.js": "af22d27cbe104fe4e0b8dc613c590d8891a37814d315142769fe90bebfb9c82e",
+          "play/game-ui-text.js": "d893977f5e2651cd38cdbf35d3e68539d73e12829279be51035761d524a589ec",
+          "play/map-mode.js": "3bbd001bce194cbb6f427be3b3f5ece3ed872e4dbff511992a203d02c4f3d3be",
+          "play/route/data.js": "40085cfcc88b7062d11add91a3c111d50fe5a8c16d2c447fadd234fa4a072326",
+          "play/route/eligibility.js": "886c969bf75ad09c808e3c2027d7333c2022350162af9027493e459ea7e17229",
+          "play/story/completion-receipt.js": "ca4655c3ef6cbd79e9c16a17f9c7839d16235550503b8bc21bd711b599f71421",
+          "play/story/data.js": "5b77a5099dabf21e28240f3410e75800e8b3d6d825ccc51008f763561dc74826",
+          "play/story/flow.js": "cecf44b0752ac2371f6f3e193c361581bf1a00ce69b460efc44d1a9ab56f60e9",
+          "play/story/handoff.js": "4dbab7fa341520977e4be6638b8da2d81442023d889eeab8f4a8b62b3e6f1aaa",
+          "play/story/pending.js": "3835270982aabc881ec59de620e0fb3351110394a0cf06934a00020f9d8f1e9f",
+          "play/story/store.js": "4ba829c9a868173c54fc0182fa32e276b8c15f3f7b64ef66ccaab1236ed542c3",
+          "play/worldmap-v4/text.js": "4b1ebd9e1947fd84a539fa0e0c1ab47dea08abdda4f94637ba731c126acd0e23",
+          "reader-controls.css": "e9ddec6a1ed1c15c323bdcbfc0ef5398298a2918bbf9d4a8985bf84304d8699e",
+          "reader-layout.js": "8e0c073bee8eda4f66651e24800b3dee17da3a6f38daecc47ce1c9ecb2234574",
+          "reader-restart.js": "e641e13609324f3192f6fe97d7901375d375c7abb137fe322506bb0198f8bda1"
+        },
+        "currentQACohort": {
+          "standard": {
+            "qa-lib-main-oriented.mjs": "ce6d62e609910c3ef458550934393e5310d9fb168da1fc4a729f8cad9cbf4ec7",
+            "observed-material-polygons.json": "7c2d669c3cf421e9b12b6e01420683716af3bab2b45a055accab9b46840e7cc3",
+            "oriented-glyph-precision/measure-oriented.mjs": "cf9e86fdc0f40bed276fe5f22a1397e4ccf76837df4b50f4f3392ab4cb94b5b9",
+            "oriented-glyph-precision/paint-bounds.py": "fc2e945c8f79fbd582dcc785537c06bfaa133e03bbc8bdb4e87bf367c6a70166",
+            "oriented-glyph-precision/oriented-paint-polygon.mjs": "ff76818afffdc84a6ec92b4c1274cb85ebd0971d2cabc307dea78a88fca3bb2c",
+            "private-qa-lib-v4.mjs": "30cc9e628f11697e1b5f93498ba6e6313eb791f116c65216036d9e992baeafa4",
+            "qa-lib.mjs": "e3570faa921ec89319c67084f5e4e0519d5473f6df064eec70f1efc4ab7a862b",
+            "diagnose.mjs": "a064ce66de61fea4ceaabdc1b8c619499f41ce36697d2b14a31339d7f98cdfcc",
+            "critical-diagnose.mjs": "657565e5c2da402303967760c0b14f7beb1880edd91a6521507fab2cfd4e324f",
+            "control-paint.mjs": "39503e74fa70e3343accffef6e8df59466c48745c8b24400f22aef71fcf609d2",
+            "observed-critical-regions.json": "e2cb2f844957b345824d5f87e73aa78802f9a45a223d525c6f5fb7bdf3c112d2",
+            "observed-inscription-surfaces.json": "c48f9593ef273f76673851a581c65ecde43313887c63efffedc58499efff86cd",
+            "font-feature-metrics.json": "1f44f46f6191a6751b4fd60a4eeb979248bf9dda63d141eebead5827cfc2eeda",
+            "build-font-feature-metrics.py": "f224bb737e1478aa0a584ca4297d2e0380222b9cbdbf998798deb238c2eecb8e"
+          },
+          "standardPrivate": {
+            "iddhipada-current-final/qa-lib-main-current.mjs": "f2d82da302fb1fbb9860aa879cf1c265df19db3ed6269d57cf75b89792775fd0",
+            "iddhipada-current-final/private-font-v5.mjs": "eadcd17aa51eacb31c53f9e6c1739cc0a828508af4b3ae470d4f882cc6c44f0f",
+            "iddhipada-current-final/critical-diagnose.mjs": "d62edda268d73a2b75cf7c9ed81e8e75a976de0c6366173384c8bee26181bb96",
+            "iddhipada-current-final/observed-critical-regions.json": "d2bd6fe7c4f7c5eec243f9a9872198f6611238afbe4e3fcdb9f5c4270e5b281d",
+            "iddhipada-current-final/render-invariants.mjs": "634a3807df7cf9eb009462d57000f4d591c09c29c3e9b59e7ef9a9716ca30b02",
+            "material-polygon-diagnose.mjs": "f96fb0700fb820d28bb5e299eab803d755aef34e2c02204f1c8059aebff901b7"
+          },
+          "responsive": {
+            "qa-lib-main-oriented.mjs": "ce6d62e609910c3ef458550934393e5310d9fb168da1fc4a729f8cad9cbf4ec7",
+            "observed-material-polygons.json": "7c2d669c3cf421e9b12b6e01420683716af3bab2b45a055accab9b46840e7cc3",
+            "oriented-glyph-precision/measure-oriented.mjs": "cf9e86fdc0f40bed276fe5f22a1397e4ccf76837df4b50f4f3392ab4cb94b5b9",
+            "oriented-glyph-precision/paint-bounds.py": "fc2e945c8f79fbd582dcc785537c06bfaa133e03bbc8bdb4e87bf367c6a70166",
+            "oriented-glyph-precision/oriented-paint-polygon.mjs": "ff76818afffdc84a6ec92b4c1274cb85ebd0971d2cabc307dea78a88fca3bb2c",
+            "private-qa-lib-v4.mjs": "30cc9e628f11697e1b5f93498ba6e6313eb791f116c65216036d9e992baeafa4",
+            "qa-lib.mjs": "e3570faa921ec89319c67084f5e4e0519d5473f6df064eec70f1efc4ab7a862b",
+            "diagnose.mjs": "a064ce66de61fea4ceaabdc1b8c619499f41ce36697d2b14a31339d7f98cdfcc",
+            "critical-diagnose.mjs": "657565e5c2da402303967760c0b14f7beb1880edd91a6521507fab2cfd4e324f",
+            "control-paint.mjs": "39503e74fa70e3343accffef6e8df59466c48745c8b24400f22aef71fcf609d2",
+            "observed-critical-regions.json": "e2cb2f844957b345824d5f87e73aa78802f9a45a223d525c6f5fb7bdf3c112d2",
+            "observed-inscription-surfaces.json": "c48f9593ef273f76673851a581c65ecde43313887c63efffedc58499efff86cd",
+            "font-feature-metrics.json": "1f44f46f6191a6751b4fd60a4eeb979248bf9dda63d141eebead5827cfc2eeda",
+            "build-font-feature-metrics.py": "f224bb737e1478aa0a584ca4297d2e0380222b9cbdbf998798deb238c2eecb8e"
+          },
+          "responsivePrivate": {
+            "iddhipada-rwd-final-safe6/responsive.mjs": "98424a89d34fe2a1d64bba7391ece0808f64d634aa4d4ef46ebfa71078f51521",
+            "iddhipada-rwd-final-safe6/qa-lib.mjs": "10d9dc50e2ae4e34880d3d0a51d8caabb20e881d6af4f773adea4c218e0efce1",
+            "iddhipada-rwd-final-safe6/targets6.json": "8a6aedc56ed14485f9b76a4c5fda531978a97d34c48ddc3446c5dd69e1be8be3",
+            "oriented-portrait-acquisition-final/hybrid-final-v2/measure-oriented.mjs": "7f6d00cb58c7e55f53a29563cb6976e367ba9845c8004cbad7a1cb876a2af0db",
+            "oriented-portrait-acquisition-final/hybrid-final-v2/paint-bounds.py": "55c606d33327df16f4921de144f5ca0890d27ca09b6adda874707606fa011ae0",
+            "oriented-portrait-acquisition-final/hybrid-final-v2/oriented-paint-polygon.mjs": "ff76818afffdc84a6ec92b4c1274cb85ebd0971d2cabc307dea78a88fca3bb2c",
+            "oriented-portrait-acquisition-final/hybrid-final-v2/method-proof.json": "5cf01c0f48542d748f9ed2f8d43d5a2260f5680fcb8cde88c10901a3c2b201e6",
+            "iddhipada-current-final/qa-lib-main-current.mjs": "f2d82da302fb1fbb9860aa879cf1c265df19db3ed6269d57cf75b89792775fd0",
+            "iddhipada-current-final/private-font-v5.mjs": "eadcd17aa51eacb31c53f9e6c1739cc0a828508af4b3ae470d4f882cc6c44f0f",
+            "iddhipada-current-final/critical-diagnose.mjs": "d62edda268d73a2b75cf7c9ed81e8e75a976de0c6366173384c8bee26181bb96",
+            "iddhipada-current-final/observed-critical-regions.json": "d2bd6fe7c4f7c5eec243f9a9872198f6611238afbe4e3fcdb9f5c4270e5b281d",
+            "iddhipada-current-final/render-invariants.mjs": "634a3807df7cf9eb009462d57000f4d591c09c29c3e9b59e7ef9a9716ca30b02",
+            "material-polygon-diagnose.mjs": "f96fb0700fb820d28bb5e299eab803d755aef34e2c02204f1c8059aebff901b7"
+          }
+        },
+        "publicSourcesSHA256": "ff71406a230b441e5e6720de685a1aec41d52a7410151bfd92a4ec22f4e6812a",
+        "reports": {
+          "freeze": {
+            "path": "/workspace/artifacts/iddhipada-multilingual-corrections/runtime/freeze-safe-20261209T120325462081Z/freeze.json",
+            "SHA256": "72307f362100840a35a829461888b05bf6562adc5ebd40d43447054c30c189c8",
+            "bytes": 43953,
+            "storage": {
+              "kind": "original-raw-file"
+            }
+          },
+          "retainedLegalPlanProof": {
+            "path": "/workspace/artifacts/iddhipada-multilingual-corrections/qa/iddhipada-retained-standard-preparation/symmetric-safe-retained-final-v1.json",
+            "SHA256": "8b0124859acf6e0e249dd82f84b1378d68f8526e08de82ec12ccba9c2061ad8a",
+            "bytes": 359708,
+            "storage": {
+              "kind": "original-raw-file"
+            }
+          },
+          "compiledContent328": {
+            "path": "/workspace/artifacts/iddhipada-multilingual-corrections/qa/iddhipada-safe-final-content/compiled-content-proof.json",
+            "SHA256": "c325e95569b1f83a114863618295def6dca7b9a5e91484400120e11081ab9ca9",
+            "bytes": 68340,
+            "storage": {
+              "kind": "original-raw-file"
+            }
+          },
+          "currentStandard": {
+            "path": "/workspace/artifacts/iddhipada-multilingual-corrections/qa/iddhipada-standard-safe-final/report.json",
+            "SHA256": "c41086d9df66801ed097c8be7dae83eae10d854a9f8d1131c5d99afee5e137a7",
+            "bytes": 1883409,
+            "storage": {
+              "kind": "original-raw-file"
+            }
+          },
+          "currentResponsive": {
+            "path": "/workspace/artifacts/iddhipada-multilingual-corrections/qa/iddhipada-rwd-final-safe6/final-723/report.json",
+            "SHA256": "77c00ba88eb81f017ca6dd7433524b2b6450296aa0894f4a8ae8ae5b6669bdac",
+            "bytes": 1502335,
+            "storage": {
+              "kind": "original-raw-file"
+            }
+          },
+          "currentRightOwner": {
+            "path": "/workspace/artifacts/iddhipada-multilingual-corrections/qa/iddhipada-owned-lifecycle/revisions/right-safe-witness-v1/proof/final6-summary.json",
+            "SHA256": "64f8b1b63762595a088c0e6127b3d251022d77a61c31f47f28ef597a62de3284",
+            "bytes": 8853,
+            "storage": {
+              "kind": "original-raw-file"
+            }
+          },
+          "maskFallbackCurrentBinding": {
+            "path": "/workspace/artifacts/iddhipada-multilingual-corrections/qa/iddhipada-safe-final-mask-fallback-binding.json",
+            "SHA256": "3f59529c54f8449a3d67e5e4f2906b387766a16c12d046bf6e096afb9204e778",
+            "bytes": 5055,
+            "storage": {
+              "kind": "original-raw-file"
+            }
+          }
+        },
+        "unresolved": 0,
+        "limits": [
+          "Headless Chromium with explicit device sizes, touch input and CSS safe-area fixtures; no physical Safari claim.",
+          "Ordinary translucent reader underlay may cover ambient hull, water or robe. Registered complete heads/ears, teaching paws and meaningful held/story props remain protected; full actor silhouettes additionally protect side arrows. No all-art-pixels-clear claim.",
+          "S01 actual-paint coverage retains every authored glyph. Exactly three short-English Enthusiasm fields use intact ten-grapheme shaping-run paint with a single observed actual PostScript face; pixel attribution is grouped, not invented per letter.",
+          "Mask RGBA sampling excludes conservatively registered reader UI/shadows. Mask/label/layer code and artwork remain unchanged through the final side-arrow guard; current arrow geometry is independently checked.",
+          "Historical failed candidates, method-only font/Range/selection/Pure-transition findings, old raw hashes, and storage-intervention receipts remain preserved. Verified gzip archives have exact-byte loaders and restoration manifests."
+        ]
+      }
+    },
+    "corrections": {
+      "anapana": {
+        "path": "/workspace/artifacts/iddhipada-multilingual-corrections/qa/anapana-supplement-final-summary.json",
+        "SHA256": "97e359e25cbdf65f79793012f009dc6f6c5c6b815a7d8211e4ec59a6443d1cc6",
+        "bytes": 12279,
+        "storage": {
+          "kind": "original-raw-file"
+        }
+      },
+      "anapanaS05ActualMaskPixels": {
+        "path": "/workspace/artifacts/iddhipada-multilingual-corrections/qa/anapana-S05-mask-final-summary.json",
+        "SHA256": "37026020edf4977b060700c15ab5bffb43f7ff80f81384f31fe6798917e63833",
+        "bytes": 10494,
+        "storage": {
+          "kind": "original-raw-file"
+        }
+      },
+      "sourceActionsFiveAggregatesAndFourTruths": {
+        "path": "/workspace/artifacts/iddhipada-multilingual-corrections/qa/source-actions-finalize/final-summary.json",
+        "SHA256": "de53ca0233c5633cedab30979ee77e040285ea81e24386281d4a3fa33f2d87aa",
+        "bytes": 16988,
+        "storage": {
+          "kind": "original-raw-file"
+        }
+      },
+      "fourFruits": {
+        "path": "/workspace/artifacts/iddhipada-multilingual-corrections/qa/fruits-safe-area-finalize/final-summary.json",
+        "SHA256": "fdf428f3e9414f32d5f316e03552efec6b5aa26773276232d0ad430e8751a419",
+        "bytes": 14219,
+        "storage": {
+          "kind": "original-raw-file"
+        }
+      },
+      "mindfulnessS10": {
+        "path": "/workspace/artifacts/iddhipada-multilingual-corrections/qa/mindfulness-S10-focused/coverage-summary.json",
+        "SHA256": "be08c13e7456c15f0b45c5d3018d1cd9f0d82879c711e637292add53f9f99677",
+        "bytes": 20129,
+        "storage": {
+          "kind": "original-raw-file"
+        }
+      },
+      "ending": {
+        "path": "/workspace/artifacts/iddhipada-multilingual-corrections/ending/ui-run-1/final-summary.json",
+        "SHA256": "7bd3fa8d3d95bf1dc7531d9306e78fe48a8bb1e12f1925b7c4f1bff23ea287e9",
+        "bytes": 8898,
+        "storage": {
+          "kind": "original-raw-file"
+        }
+      }
+    },
+    "totals": {
+      "standardLogicalStates": 656,
+      "responsiveLogicalStates": 408,
+      "extraDirectedResponsiveStates": 8,
+      "standardBrowserSnapshotObservations": 988,
+      "responsiveBrowserSnapshotObservations": 509,
+      "unresolved": 0
+    },
+    "storage": {
+      "archiveManifests": [
+        {
+          "path": "/workspace/artifacts/iddhipada-multilingual-corrections/closed-aggregate-json-archive/manifest.json",
+          "SHA256": "bdf636dd955b355c4acbbd26a1dff11cb108b2287e257b9c3089cbc3521680e5",
+          "bytes": 2658,
+          "storage": {
+            "kind": "original-raw-file"
+          }
+        },
+        {
+          "path": "/workspace/artifacts/iddhipada-multilingual-corrections/closed-aggregate-json-archive-754d/manifest.json",
+          "SHA256": "90bd30be707e3bf81fab67b2150cbec8bbf777439fadd7c7b4bf5ccbc065caa7",
+          "bytes": 1940,
+          "storage": {
+            "kind": "original-raw-file"
+          }
+        }
+      ],
+      "exactByteArchiveLoader": {
+        "path": "/workspace/artifacts/iddhipada-multilingual-corrections/qa/artifact-json-final.mjs",
+        "SHA256": "5b2860780033b7273139f4bb26069ca05c2c94b6a94e1799c54a74fbd5bc873a",
+        "bytes": 2067,
+        "storage": {
+          "kind": "original-raw-file"
+        }
+      },
+      "activeRunPauseReceipt": {
+        "path": "/workspace/artifacts/iddhipada-multilingual-corrections/qa/iddhipada-rwd-hybrid-final/storage-intervention-896.json",
+        "SHA256": "b9ca02ca07b26a14acf41fdafa0f6aa480cab22cba00b1c2e48f5ee03f3281ec",
+        "bytes": 1233,
+        "storage": {
+          "kind": "original-raw-file"
+        }
+      },
+      "initialResponsivePauseReceipt": {
+        "path": "/workspace/artifacts/iddhipada-multilingual-corrections/qa/iddhipada-responsive-final/storage-intervention.json",
+        "SHA256": "bf5a94700e203a9698b14a3dfb558672f9e36a8cc0599fe004ce540c7f5b6a00",
+        "bytes": 947,
+        "storage": {
+          "kind": "original-raw-file"
+        }
+      }
+    },
+    "auditor": {
+      "path": "/workspace/artifacts/iddhipada-multilingual-corrections/qa/build-final-coverage-v2.mjs",
+      "SHA256": "37b836d694266680362300899f1fbd0045047d77c922df74a2bb1c53f9da115c"
+    }
+  },
+  "proofs": {
+    "independentFinalCoverage": {
+      "artifact": "external-artifact:qa/coverage-summary.json",
+      "SHA256": "4dd41030a4001f8a6c766647c9106cb0de562870b338ee68fef9fa15f363b685"
+    },
+    "finalFrozenRenderer": {
+      "artifact": "external-artifact:runtime/freeze-safe-20261209T120325462081Z/freeze.json",
+      "SHA256": "72307f362100840a35a829461888b05bf6562adc5ebd40d43447054c30c189c8"
+    },
+    "actual328CompiledPages": {
+      "artifact": "external-artifact:runtime/source-proof/actual-compiled-content-proof.json",
+      "SHA256": "051d218870ff13ee9de2d72d62f37151d3ee4f0980095129061bb4eacb314c7b"
+    },
+    "sourceBuild": {
+      "artifact": "external-artifact:runtime/source-proof/sources-build-proof.json",
+      "SHA256": "11a7cf12733dea2013858e617c8163e18c38a7b339b3b47b09c5824091d0215f"
+    },
+    "rootRuntimeReview": {
+      "artifact": "external-artifact:root-book11-final-runtime-review.json",
+      "SHA256": "10df0a6f19d794327b5250b3a028f29bd4f7fe1dc21b50c2082a580c734f5daa"
+    },
+    "rootFinalClearanceCodeReview": {
+      "artifact": "external-artifact:root-book11-final-clearance-runtime-review.json",
+      "SHA256": "0c033da8ba3385d2ab7e975f0bdfc3fd4d29956e7a7c1c41f71124a97e591066"
+    },
+    "rootLastHeadingCodeReview": {
+      "artifact": "external-artifact:root-book11-final-heading-runtime-review.json",
+      "SHA256": "f6b47b8749868928ec508bb3f41ed21d14cf9ab51e0ce8567ef36c16d0cfc198"
+    },
+    "rootFinalSymmetricSafeCodeReview": {
+      "artifact": "external-artifact:root-book11-final-safe-runtime-review.json",
+      "SHA256": "f221326588f780f9a218effa3b224c5283ac76dc37d01d24cb1c0d8fa6e88010"
+    },
+    "rootFinalReaderVisualReview": {
+      "artifact": "external-artifact:root-book11-final-visual-review.json",
+      "SHA256": "bfb0360ae709198c9dc00f6524632047c1ecf098bf65faedc039872b7e432428"
+    },
+    "rootInitialFullAndCentralArtReview": {
+      "artifact": "external-artifact:root-book11-art-review-v3.json",
+      "SHA256": "18a9c38f7e7fa9736ec896b73bbbdca53b32d73aca218a7ac3adcaa20d659a6c"
+    },
+    "rootS03FinalArt": {
+      "artifact": "external-artifact:root-S03-footer-art-review.json",
+      "SHA256": "e4364fb550d3885093844541d17dccb5a842f1e6a2c477198a3ccbb1a1ef8d8c"
+    },
+    "rootS06FinalArt": {
+      "artifact": "external-artifact:root-S06-footer-art-review.json",
+      "SHA256": "7396d6f106bb0ba8dce1908efa8753794a9f8aba35802db19b858912f2154764"
+    },
+    "syntaxSEOAndGoogle": {
+      "artifact": "external-artifact:static-final/report.json",
+      "SHA256": "e5cadb74d99930d86a1d98611e87d5f5d18fae2f989978ddd53678617980120e"
+    }
+  },
+  "sourceSnapshot": {
+    "iddhipada/book/book-data.js": "316f5ead74a4123855f26d606a2aacd898dd10486363faf2aa0ae5e83e755773",
+    "iddhipada/book/panel-focus-data.js": "a3632869a9191506e5186eef88700e25b51e8b6f3e9bec046db8409b372c3bf3",
+    "iddhipada/book/book.js": "036b17afdbf4c6e702218ca018935b34973fd427361bc93703ada8816840193e",
+    "iddhipada/book/book.css": "56df358adaa4d8901860b66e5ef86dd65992d9befa07a5a693b96295cb95e3be",
+    "iddhipada/book/i18n.js": "af1a930443a5749cd138ea7e92b3891c4c7e03ef66c9d22d75ffbf4e196be67d",
+    "iddhipada/book/index.html": "3d3bc8cdfde201ea32fe0bcac9ab2b545b936733419c936ad1754f288f965bd2",
+    "iddhipada/book/art-layout.json": "a9a31f5535ab6489fd291cf38e7de63aa52abbe1d0f3ba53edad75a3e6e07ac0",
+    "iddhipada/book/artwork-provenance.json": "a8b25f75e5c12bee8d6994b3890a81af31ef4de866b738a55d5f5d814885f2cc",
+    "iddhipada/book/sources.json": "ff71406a230b441e5e6720de685a1aec41d52a7410151bfd92a4ec22f4e6812a",
+    "game_antigravity/reader.js": "1b63fb37ad8012df7394947964c368fbaa0614a2ce74e185258202a0219908ea",
+    "game_antigravity/reader.css": "9961221c1c7893e1c18e202f0d15f649746763567865b9a68d758dd3a2eff60a",
+    "game_antigravity/reader.html": "9bac5089a3b5c9e30215b5f3fd99a7c6dfe97fea4f960024651d1a0462cec5b6",
+    "reader-layout.js": "8e0c073bee8eda4f66651e24800b3dee17da3a6f38daecc47ce1c9ecb2234574",
+    "reader-controls.css": "e9ddec6a1ed1c15c323bdcbfc0ef5398298a2918bbf9d4a8985bf84304d8699e",
+    "picture-panel-focus.js": "d09baa9cb8d321b619583a69e774dbcdb82925bef45fc1d5c5286bc2553057a6",
+    "picture-panel-focus.css": "c163c926cea647699b3df7687cbe3fcd28695d88b603f27a203769a1acdd3bca",
+    "play/collection/catalog.js": "a2c7bcc11cb7a724765be18f08a0443614bd724945b421fbb7d2dfeda5d1dab4",
+    "play/collection/store.js": "af22d27cbe104fe4e0b8dc613c590d8891a37814d315142769fe90bebfb9c82e",
+    "iddhipada/book/images/wide/S01-wide-v2.jpg": "2175459290a94617c81903bee783a280df7c5499baba02495930b6fa7ad4cd23",
+    "iddhipada/book/images/wide/S01-wide-v3.jpg": "38a0fe5386e9ebaf1c78d29cfd8256771e0014137b841d29ce3ba60ae339ebe8",
+    "iddhipada/book/images/wide/S01-wide.jpg": "51d8bc812227b6c7e81a69e1c23d5760da90e89fefe308a308b34d0810068a86",
+    "iddhipada/book/images/wide/S02-wide.jpg": "ced3c678e42ec19655d794746d9a7ecce94ee2994446807f0a5944e16d4e315b",
+    "iddhipada/book/images/wide/S03-wide-v2.jpg": "63ccd24e09fda2bdf36fe8da4fb3b4ba22304dcf4c6534580ae1bccd3d7c393d",
+    "iddhipada/book/images/wide/S03-wide.jpg": "79fcc5835770823e95e913256f6e52ca03c6a872bae8355bc594d5f524969308",
+    "iddhipada/book/images/wide/S04-wide.jpg": "98ca61f777d38d92d96120912b5bee2803add798ec7c6f3d5e97466ca6589215",
+    "iddhipada/book/images/wide/S05-wide.jpg": "4f7f3103500d71a1c98e3ec1a0dfbef2d35d3d94c7a51b99144397c6b521def7",
+    "iddhipada/book/images/wide/S06-wide-v2.jpg": "ca89e842798a7d3d304ddb7f7016479f148dd5fb739286fe4096b42ee45eb93e",
+    "iddhipada/book/images/wide/S06-wide.jpg": "cf36ce6336e7cac8b1da1d940f9a84097db4d9658978fc2c85a1927b0e1de240",
+    "iddhipada/book/images/wide/S07-wide.jpg": "1509ab95c9d2e7724ccc4986fe6d6fbaf865614fc929d41332c56173b502e28e",
+    "iddhipada/book/images/wide/S08-wide-v2.jpg": "d261b3936e41536dafc95b250ecd45447fbd24327d2c627da614da00d30cbb50",
+    "iddhipada/book/images/wide/S08-wide.jpg": "27b32637329e1908d79da0982a488e25af27408cab15d8da320986cd04c0e734",
+    "iddhipada/book/images/wide/S09-wide.jpg": "365545c03fdbaee2d37325786d8af5602723a98a4513b5eae914ca71faa85888"
+  },
+  "GoogleVerificationSHA256": "05359eab14af74d4d9e757d4c4c179ee57c1c455986e09c0bebbdee637f86225",
+  "historicalEvidence": "Initial firstfreeze656 fullbrowser results, rawfindings and earlier proofs retain their exact original uncompressed hashes; some closed aggregate JSONs are preserved in verified lossless gzip archives with explicit restore manifests/loaders. No image encoding was performed by storage preservation. Final coverage explicitly identifies actually rerun affected branches and retained unchanged states; no old full sweep relabeled as a new full run.",
+  "publication": "Author explicitly authorized direct publication. Exact merge SHA, managed main-root Pages run and normal-TLS live bytes/browser smoke are separately recorded on the release PR. Local pass alone is not deployment proof.",
+  "limitations": [
+    "Headless Chromium with viewport/DPR/touch/safe-area fixtures is not physical iPhone/iPad Safari or installed-App testing.",
+    "Only stated source-bound page/device/action/pixel checks are claimed; canonical ending module was separately tested in its isolated fixture, not a GPU map/eligibility walkthrough."
+  ]
+}

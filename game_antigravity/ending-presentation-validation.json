@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "scope": "Current game_antigravity ending presentation only",
+  "presentation": {
+    "stylesheet": "game_antigravity/ending-presentation.css",
+    "sha256": "b784a09d2af561c68a9cf8d022aeb359703b82666c9fc81718419d9d6c637df6",
+    "wideLandscapeMinAspectRatio": "17/9",
+    "widePhoneFit": "cover",
+    "firstTwoPositions": "50% 72%",
+    "trainPosition": "50% 100%",
+    "tabletAndPortraitFit": "contain",
+    "outpainting": false,
+    "originalImagesUnmodified": true,
+    "originalDimensions": [
+      1672,
+      941
+    ]
+  },
+  "canonicalSources": {
+    "play/ending/ending.js": "d51a5c06707f81fe413b179571522ab1f9f93c404586e5ec134c06f5e6321b9b",
+    "play/ending/ending.css": "14a509f6a69f71ba51bed38969e8e816f3de100032ee8b896920527a7e6c44ef",
+    "play/story/handoff.js": "4dbab7fa341520977e4be6638b8da2d81442023d889eeab8f4a8b62b3e6f1aaa",
+    "play/story/dialogue.json": "4ba48943f8de5bb9626ba12362e7e2e647772a61b310a407234c02d54a29b0a0",
+    "play/ending/assets/ending-mask.png": "e879b26cfd395e098f506269c56f9a91375bf0ad144df1c3bddacee33f078a78",
+    "play/ending/assets/ending-path.png": "ee2dd61fc78066fec9ec2027a29070c6fdd2192415dfbaa02b37af7435f288bf",
+    "play/ending/assets/ending-train.png": "570edb91338eb882c4e86b10d5e00e0bacb39964086b4d1c769d8c67aa220883"
+  },
+  "validation": {
+    "status": "pass",
+    "method": "Headless Chromium; isolated same-origin fixture calls canonical initializeJourneyEnding with actual product modules, assets and CSS",
+    "evidenceArtifact": "/workspace/artifacts/iddhipada-multilingual-corrections/ending/ui-run-1/final-summary.json",
+    "evidenceSha256": "7bd3fa8d3d95bf1dc7531d9306e78fe48a8bb1e12f1925b7c4f1bff23ea287e9",
+    "viewports": [
+      [
+        852,
+        393
+      ],
+      [
+        740,
+        360
+      ],
+      [
+        915,
+        412
+      ],
+      [
+        844,
+        390
+      ],
+      [
+        1180,
+        820
+      ],
+      [
+        393,
+        852
+      ],
+      [
+        820,
+        1180
+      ]
+    ],
+    "imageStates": 21,
+    "completeFlows": 7,
+    "canonicalCheckpoints": 119,
+    "normalErrors": 0,
+    "browserClosed": true,
+    "canonicalTextCallbacksAndStoragePreserved": true,
+    "criticalSourceBoundsRetained": true,
+    "originalFooterMayOverlayLowerPawsAndPhone": true,
+    "notTested": [
+      "GPU map or ending eligibility",
+      "physical iPhone/iPad Safari",
+      "installed app"
+    ],
+    "rootVisualReview": {
+      "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/root-actual-ui-review-v1.json",
+      "SHA256": "47d451782902bbf5d0026922dd89886d5ca7c6168756a8087bac4209dabcd971",
+      "scope": "Root personally opened actual3phone852 ending screenshots; otherstates reviewedbyendingQA."
+    }
+  }
+}

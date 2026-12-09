@@ -190,7 +190,7 @@ function applyPhysicalLabelVariants(){
   const short=matchMedia('(orientation:landscape) and (max-height:380px)').matches;
   for(const label of artSceneLabels.children){
     const base=physicalLabelSpecs.get(label);if(!base)continue;
-    const responsive=portrait&&innerWidth>=600?(base.largePortrait||base.portrait):portrait?base.portrait:short?base.shortLandscape:{};
+    const responsive=portrait&&innerWidth>=600?(base.largePortrait||base.portrait):portrait?base.portrait:short?base.shortLandscape:innerHeight<=520?base.phoneLandscape:{};
     const plan={...base,...responsive};
     for(const property of['left','top']){
       const value=plan[property]+'%';if(label.style[property]!==value)label.style[property]=value;
@@ -282,18 +282,19 @@ new MutationObserver(syncSharedUIText).observe($('.controls'),{childList:true,su
 new MutationObserver(syncSharedUIText).observe(scenePanel,{subtree:true,attributes:true,attributeFilter:['aria-label']});
 document.addEventListener('DOMContentLoaded',syncSharedUIText);
 // Only S02's responsive gold-label layout needs an exception to the usual rails.
-// Normal phone/iPad landscape coordinates and every authored font remain intact.
-const fruitsArrowStyles=new Map(),fruitsCaptionStyles=new Map(),fruitsParentObservers=[];
-let fruitsResponsiveQueued=false,fruitsCaptionCapped=false;
+// Measured gold fields and every authored font remain fixed to the artwork.
+const fruitsArrowStyles=new Map(),fruitsCaptionStyles=new Map(),fruitsSourceStyles=new Map(),fruitsParentObservers=[];
+let fruitsResponsiveQueued=false,fruitsCaptionCapped=false,fruitsSourceCapped=false,fruitsSourceScroll=0,fruitsCaptionCue=null;
 function fruitsRememberStyles(map,element,properties){
   if(map.has(element))return;
-  map.set(element,{hadStyle:element.hasAttribute('style'),properties:Object.fromEntries(properties.map(name=>[name,[element.style.getPropertyValue(name),element.style.getPropertyPriority(name)]]))});
+  map.set(element,{hadStyle:element.hasAttribute('style'),bookControl:element.getAttribute('data-book-responsive-control'),properties:Object.fromEntries(properties.map(name=>[name,[element.style.getPropertyValue(name),element.style.getPropertyPriority(name)]]))});
 }
 function fruitsRestoreStyles(map){
   for(const[element,record]of map){
     for(const[name,[value,priority]]of Object.entries(record.properties)){if(value)element.style.setProperty(name,value,priority);else element.style.removeProperty(name);}
     if(!record.hadStyle&&!element.style.length)element.removeAttribute('style');
-    delete element.dataset.fruitsResponsiveShift;delete element.dataset.fruitsResponsiveRows;
+    if(element.dataset.fruitsTransparent44==='true'){if(record.bookControl===null)element.removeAttribute('data-book-responsive-control');else element.setAttribute('data-book-responsive-control',record.bookControl);delete element.dataset.fruitsTransparent44;}
+    delete element.dataset.fruitsResponsiveShift;delete element.dataset.fruitsResponsiveRows;delete element.dataset.fruitsResponsiveSourceRows;
   }
   map.clear();
 }
@@ -302,37 +303,62 @@ function syncFruitsResponsiveControls(){
   let host=null;
   try{if(parent!==window&&parent.location.origin===location.origin&&new URL(parent.location.href).pathname.endsWith('/game_antigravity/reader.html')&&new URL(parent.location.href).searchParams.get('book')==='four-fruits-ten-fetters')host=parent.document;}catch{}
   const pure=host?.body.dataset.pure==='true',portrait=innerHeight>innerWidth,short=!portrait&&innerHeight<=380;
-  const active=!!host&&pages[current]?.scene==='S02'&&!wideArt.hidden&&wideArt.complete&&wideArt.naturalWidth>0&&!pure&&(portrait||short);
+  const decodedScene=!!host&&pages[current]?.scene==='S02'&&!wideArt.hidden&&wideArt.complete&&wideArt.naturalWidth>0&&!pure;
+  const active=decodedScene&&(portrait||short);
   if(active){
-    const shifts=portrait?(innerWidth<600?[[64,0],[-64,0]]:activeLang==='en'?[[-10,0],[10,0]]:[[0,0],[0,0]]):[activeLang==='en'?[-3,63]:[0,0],[-60,-22]];
+    const shifts=portrait?(innerWidth<600?[[64,0],[-64,0]]:activeLang==='en'?[[-10,0],[10,0]]:[[0,0],[0,0]]):[[0,0],[0,0]];
+    if(short&&activeLang==='ja'){const menu=host.getElementById('ag-reader-toc-btn');if(menu){fruitsRememberStyles(fruitsArrowStyles,menu,['translate']);menu.style.translate='0px -5px';}}
     ['ag-prev','ag-next'].forEach((id,i)=>{
       const control=host.getElementById(id);if(!control||control.hidden||control.disabled||control.classList.contains('is-finish'))return;
       const[dx,dy]=shifts[i];if(!dx&&!dy)return;if(Math.hypot(dx,dy)>64.001)throw new Error('Responsive arrow exceeded its local 64px bound.');
       fruitsRememberStyles(fruitsArrowStyles,control,['translate']);control.style.setProperty('translate',dx+'px '+dy+'px');control.dataset.fruitsResponsiveShift=dx+','+dy;
     });
   }
+  if(active&&short){
+    const control=host.getElementById('ag-next');
+    if(control&&!control.hidden&&!control.disabled){
+      const rect=control.getBoundingClientRect(),style=host.defaultView.getComputedStyle(control);
+      const values={'width':'44px','min-width':'44px','max-width':'44px','height':'44px','min-height':'44px','max-height':'44px','padding':'0px','box-sizing':'border-box','font-size':style.fontSize,'line-height':style.lineHeight,'font-weight':style.fontWeight,'font-family':style.fontFamily,'border':'0px none transparent','background':'transparent','box-shadow':'none','backdrop-filter':'none','-webkit-backdrop-filter':'none'};
+      fruitsRememberStyles(fruitsArrowStyles,control,['translate',...Object.keys(values)]);
+      for(const[name,value]of Object.entries(values))control.style.setProperty(name,value,'important');
+      const resized=control.getBoundingClientRect(),dx=(rect.left+rect.right-resized.left-resized.right)/2,dy=(rect.top+rect.bottom-resized.top-resized.bottom)/2;
+      control.style.translate=dx+'px '+dy+'px';control.dataset.fruitsTransparent44='true';
+      control.dataset.bookResponsiveControl=JSON.stringify({scene:'S02',profile:'short-landscape',mode:'transparent-44',nativeSize:[rect.width,rect.height],nativeRailCenter:[(rect.left+rect.right)/2,parent.innerHeight/2],dx,dy,totalDx:0,totalDy:(rect.top+rect.bottom)/2-parent.innerHeight/2,reason:'actual-ten-fetter-glyph-clearance'});
+    }
+  }
   // One original long English caption cannot share the first physical gold bay
-  // at360px height. Cap its visible viewport at two measured lines, preserving
+  // in phone landscape. Cap its visible viewport at two measured lines, preserving
   // the complete original paragraph and its existing native scroll behavior.
   const caption=host?.getElementById('ag-caption-content');
-  const cap=active&&short&&activeLang==='en'&&[11,12,13].includes(current)&&caption;
+  const cap=!!host&&pages[current]?.scene==='S02'&&!wideArt.hidden&&!pure&&!portrait&&innerHeight<=520&&caption;
   if(cap){
     fruitsRememberStyles(fruitsCaptionStyles,caption,['max-height','overflow-y','pointer-events','touch-action']);
-    const style=host.defaultView.getComputedStyle(caption),line=host.defaultView.getComputedStyle(caption.querySelector('p')||caption),height=(parseFloat(line.lineHeight)||parseFloat(line.fontSize)*1.4)*2+(parseFloat(style.paddingTop)||0)+(parseFloat(style.paddingBottom)||0);
+    const rows=activeLang==='ja'?1:2,style=host.defaultView.getComputedStyle(caption),line=host.defaultView.getComputedStyle(caption.querySelector('p')||caption),height=(parseFloat(line.lineHeight)||parseFloat(line.fontSize)*1.4)*rows+(parseFloat(style.paddingTop)||0)+(parseFloat(style.paddingBottom)||0);
     const value=height.toFixed(3)+'px';if(caption.style.maxHeight!==value)caption.style.maxHeight=value;
-    caption.style.overflowY='auto';caption.style.pointerEvents='auto';caption.style.touchAction='pan-y';caption.dataset.fruitsResponsiveRows='2';
-    if(!fruitsCaptionCapped)caption.scrollTop=0;fruitsCaptionCapped=true;
+    caption.style.overflowY='auto';caption.style.pointerEvents='auto';caption.style.touchAction='pan-y';caption.dataset.fruitsResponsiveRows=String(rows);
+    if(!fruitsCaptionCapped||fruitsCaptionCue!==current)caption.scrollTop=0;fruitsCaptionCue=current;fruitsCaptionCapped=true;
   }else{
-    fruitsRestoreStyles(fruitsCaptionStyles);if(fruitsCaptionCapped&&caption)caption.scrollTop=0;fruitsCaptionCapped=false;
+    fruitsRestoreStyles(fruitsCaptionStyles);if(fruitsCaptionCapped&&caption)caption.scrollTop=0;fruitsCaptionCapped=false;fruitsCaptionCue=null;
   }
+  const source=host?.getElementById('ag-scripture-preview');
+  const sourceCap=decodedScene&&!portrait&&!short&&innerHeight<=520&&activeLang==='ja'&&source;
+  if(sourceCap){
+    fruitsRememberStyles(fruitsSourceStyles,source,['display','max-height','overflow-y','overscroll-behavior','-webkit-line-clamp']);
+    const style=host.defaultView.getComputedStyle(source),line=parseFloat(style.lineHeight)||parseFloat(style.fontSize)*1.4;
+    const values={'display':'block','max-height':line.toFixed(3)+'px','overflow-y':'auto','overscroll-behavior':'contain','-webkit-line-clamp':'unset'};
+    for(const[name,value]of Object.entries(values))if(source.style.getPropertyValue(name)!==value)source.style.setProperty(name,value);
+    source.dataset.fruitsResponsiveSourceRows='1';if(!fruitsSourceCapped){fruitsSourceScroll=source.scrollTop;source.scrollTop=0;}fruitsSourceCapped=true;
+  }else restoreFruitsSourceViewport();
 }
+function restoreFruitsSourceViewport(){for(const source of fruitsSourceStyles.keys())if(fruitsSourceCapped)source.scrollTop=fruitsSourceScroll;fruitsRestoreStyles(fruitsSourceStyles);fruitsSourceCapped=false;}
+
 function queueFruitsResponsiveControls(){if(fruitsResponsiveQueued)return;fruitsResponsiveQueued=true;requestAnimationFrame(()=>{fruitsResponsiveQueued=false;syncFruitsResponsiveControls();});}
-function stopFruitsResponsiveControls(){for(const observer of fruitsParentObservers)observer.disconnect();fruitsParentObservers.length=0;fruitsRestoreStyles(fruitsArrowStyles);fruitsRestoreStyles(fruitsCaptionStyles);fruitsCaptionCapped=false;}
+function stopFruitsResponsiveControls(){for(const observer of fruitsParentObservers)observer.disconnect();fruitsParentObservers.length=0;fruitsRestoreStyles(fruitsArrowStyles);fruitsRestoreStyles(fruitsCaptionStyles);restoreFruitsSourceViewport();fruitsCaptionCapped=false;fruitsCaptionCue=null;}
 function watchFruitsResponsiveControls(){
   stopFruitsResponsiveControls();
   try{if(parent!==window&&parent.location.origin===location.origin){
     const body=new MutationObserver(queueFruitsResponsiveControls);body.observe(parent.document.body,{attributes:true,attributeFilter:['data-pure']});fruitsParentObservers.push(body);
-    for(const id of ['ag-prev','ag-next','ag-caption-content']){const e=parent.document.getElementById(id);if(!e)continue;const size=new ResizeObserver(queueFruitsResponsiveControls);size.observe(e);fruitsParentObservers.push(size);const content=new MutationObserver(queueFruitsResponsiveControls);content.observe(e,{childList:true,subtree:true,attributes:true,attributeFilter:['hidden','class']});fruitsParentObservers.push(content);}
+    for(const id of ['ag-prev','ag-next','ag-caption-content','ag-scripture-preview']){const e=parent.document.getElementById(id);if(!e)continue;const size=new ResizeObserver(queueFruitsResponsiveControls);size.observe(e);fruitsParentObservers.push(size);const content=new MutationObserver(queueFruitsResponsiveControls);content.observe(e,{childList:true,subtree:true,attributes:true,attributeFilter:['hidden','class']});fruitsParentObservers.push(content);}
     parent.document.fonts.ready.then(queueFruitsResponsiveControls);
   }}catch{}
   queueFruitsResponsiveControls();

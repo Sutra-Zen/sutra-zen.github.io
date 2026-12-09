@@ -1,0 +1,270 @@
+{
+  "schema": 1,
+  "result": "pass",
+  "bookId": "mindfulness",
+  "scene": "S10",
+  "generatedAt": "2026-12-09T10:16:10.208416+00:00",
+  "baselineCommit": "dcc87618932983f0e1f4169ec463cbffadd62e82",
+  "totalSteps": 111,
+  "nativeZeroIndices": [
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37
+  ],
+  "languages": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+  ],
+  "scope": "Author-requested mirror reflection body correction. Round head, broad torso and short sturdy legs visually match the outer plump kitten. The four existing material labels may overlap the reflected torso; visible ears/eyes/paws/wind remain protected. No full111-page browser rerun.",
+  "originalContent": {
+    "fixture": {
+      "path": "/workspace/artifacts/iddhipada-multilingual-corrections/qa/mindfulness-S10-focused/native-editions-before.json",
+      "SHA256": "1c6d8bbfe33917f473254e7c99b045c703c14f08be8ca2aa7cc15b3ebfdbe23e"
+    },
+    "pageObjects": 444,
+    "originalHashes": {
+      "zh-Hant": "102b84afa049c8128380621c98a5cf3786dbe924ee625aa9c15242d03298ac15",
+      "zh-Hans": "c924b760254e113096120ae962525577769f744d6865d2afadeb472312d32e28",
+      "en": "85d122e7171f21644c246eabf08ca6d0b8ad633c8c1037c00c23da1cd48cc89a",
+      "ja": "9dbfa4aad102f7d6fb622a7de3ea9601e00b04cc4e5a3c9fa85d3e8a524f034b"
+    },
+    "allActualLoadedEditionHashesExact": true
+  },
+  "artwork": {
+    "selected": "images/wide/S10-wide-v2.jpg",
+    "SHA256": "e689e467825edcb98375a3870c219dd1ae69bd6c7304411338e1775c41bc1d98",
+    "nativeDimensions": [
+      1951,
+      806
+    ],
+    "deliveryDimensions": [
+      2612,
+      1080
+    ],
+    "recipe": {
+      "convert": "RGB",
+      "crop": null,
+      "resize": [
+        2612,
+        1080
+      ],
+      "resampling": "Pillow.Image.Resampling.LANCZOS",
+      "UnsharpMask": {
+        "radius": 0.8,
+        "percent": 40,
+        "threshold": 2
+      },
+      "JPEG": {
+        "quality": 90,
+        "progressive": true,
+        "subsampling": 0,
+        "optimize": true
+      }
+    },
+    "disclosure": "2612x1080 is resampled delivery, not native generation resolution. Original and priorwide remain unchanged.",
+    "originalAndPriorWideRetained": true,
+    "nativeAndActualRequest": {
+      "artifact": "external-artifact:mindfulness-S10/artwork-reviewed.json",
+      "SHA256": "1f6543f3163ea0714e3280793b7bda29c8700077f8990b3997b726191bdf198b"
+    }
+  },
+  "presentation": "Same original HTML teaching labels/terms/fonts and four physical plaque interiors. Generic title is placed in measured upper space; original caption/source hosts use original fonts with full scroll/modal access when genuinely constrained. Same owners restore original CSSOM/priorities/focus/data after Pure, portrait, fallback and pagehide. Shared reader code and S19 named caption/control bodies are unchanged.",
+  "coverage": {
+    "standard": {
+      "logicalStates": 64,
+      "languages": [
+        "zh-Hant",
+        "zh-Hans",
+        "en",
+        "ja"
+      ],
+      "nativeIndices": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ],
+      "devices": [
+        {
+          "size": [
+            852,
+            393
+          ],
+          "DPR": 3,
+          "safeArea": [
+            59,
+            59,
+            0,
+            21
+          ]
+        },
+        {
+          "size": [
+            1180,
+            820
+          ],
+          "DPR": 2,
+          "safeArea": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "result": "pass",
+      "unresolvedStates": 0,
+      "actualFontGlyphChecks": "Full everypage actualpositiveCDPfont/PostScript records +completepergraphemeCanvasink, naturalRubyregistration, actualsourceURI/SHA, finiteobservedpaperinteriors, visibleheads/ears/eyes/paws/meaningfulwind, labels/control/readerink clipping."
+    },
+    "responsive": {
+      "logicalStates": 36,
+      "profiles": [
+        [
+          393,
+          852
+        ],
+        [
+          820,
+          1180
+        ],
+        [
+          740,
+          360
+        ]
+      ],
+      "selection": "First30 +longestnativecaptionperlang +last37; all4languages",
+      "result": "pass",
+      "unresolvedStates": 0
+    },
+    "lifecycle": {
+      "cases": 8,
+      "phases": 99,
+      "actualGlyphSnapshots": 98,
+      "pureRoundTrips": 16,
+      "trustedNextPrevRoundTrips": 16,
+      "sameDocumentIdentityPreserved": true,
+      "ordinaryRetirements": 8,
+      "retirement": "ExactcompleteinlineCSSOM/propertyvalues/priorities/tabindex/role/data-bookattributes andordinarygeometry restored; rawemptystylepresence retained andsemanticallyequivalent onlyemptyCSSOM.",
+      "temporalFrames": 960,
+      "maxControlOrHeadingJumpCSS": 0,
+      "captionKeyboard": {
+        "profile": "ENphone→short740",
+        "PageDownScrollTop": 14,
+        "indexRemained": 31,
+        "Next32Prev31ScrollResetTo0": true,
+        "firstAuthoredWord": "Hidden",
+        "actualPositiveFontPaintInsideSameClipZeroTolerance": true
+      },
+      "queuedPagehide": {
+        "profile": "ENphoneS10short",
+        "syntheticEvent": true,
+        "actualRegisteredNativeHandlers": true,
+        "twoRealAnimationFramesBeforePageshow": true,
+        "allNineHostsOwnedStylesAndTabindexRetired": true,
+        "derivedPlacementDisabled": true,
+        "ownedLiveTranslateNotReacquired": true,
+        "pageshowReconnectPassed": true,
+        "notClaimed": "Notrealnavigation/bfcache."
+      }
+    },
+    "fallback": {
+      "cases": 4,
+      "phases": 20,
+      "injection": "Actual held/abortedwiderequests; nativefallback→success→newerror→success. Originalart preserved, cleanlabelsdecode-gated; completeparentCSSOM+priorityretirement exact.",
+      "recoveredGeometryReplayStates": 8,
+      "recoveredReplayIsAlreadyCapturedSubset": true,
+      "intentionalConsoleErrors": 8,
+      "intentionalRequestFailures": 8
+    },
+    "fullCaptionAccess": {
+      "cases": 12,
+      "seenActualFontGlyphs": 1122,
+      "expectedActualFontGlyphs": 1122,
+      "missing": 0,
+      "nativeInput": "Actualtrustedtouchandrealwheel; boundedactualscrolllatencysettling. Text/glyphinventory unchanged at everyinspection; realpositiveplatformfontrequired."
+    },
+    "fullSourceSheetAccess": {
+      "cases": 4,
+      "seenRenderedGraphemePositions": 1183,
+      "expectedRenderedGraphemePositions": 1183,
+      "missing": 0,
+      "nativeHTMLAndSourceHrefExact": true,
+      "method": "Actualtrustedtap originalsheet +fulloriginalrenderedquote/attribution/sourceaction inventory via conservativeDOMRange visibility, realtouch/wheel, trustedclose. Canonicaltextfidelity independentlyprotected bybefore/currentpageobjects; no separatefont-rasterclaimforallUIicons."
+    },
+    "normalErrors": {
+      "consolePageErrors": 0,
+      "HTTPFailures": 0,
+      "unexpectedRequestFailures": 0
+    },
+    "exceptions": {
+      "allowedReflectionBodyLabelIDs": [
+        "S10-element-1",
+        "S10-element-2",
+        "S10-element-3",
+        "S10-element-4"
+      ],
+      "scope": "Onlytheseexact4existinginscriptionsontheactualforegroundcreamplaques mayoverlayreflectedtorso. No generic-title/head/eye/ear/paw/windexception. Physicallyinvisiblecheekbehindbitmapplaquesisnotwebtextocclusion."
+    }
+  },
+  "proofs": {
+    "independentFinal": {
+      "artifact": "external-artifact:qa/mindfulness-S10-focused/coverage-summary.json",
+      "SHA256": "be08c13e7456c15f0b45c5d3018d1cd9f0d82879c711e637292add53f9f99677"
+    },
+    "rootFinalOrdinaryScreenshots": {
+      "artifact": "external-artifact:root-mindfulness-S10-final-visual-review.json",
+      "SHA256": "54f6cc50ea2e0107b326dce07aa3f68efb96db6c86a601789c48743c1e558eb9"
+    },
+    "independentVisualReview": {
+      "artifact": "external-artifact:qa/mindfulness-S10-focused/visual-review.json",
+      "SHA256": "b967b48611708b8f7443ccd7776a97f0debe2306bff46a6feb4650318f717f49"
+    },
+    "compiledContentProtection": {
+      "artifact": "external-artifact:mindfulness-S10/444-page-content-protection.json",
+      "SHA256": "25b6c2762f579e5e67b94860740e7d7ea13f9a229353650672e4383440685079"
+    },
+    "appliedRuntimeFreeze": {
+      "artifact": "external-artifact:mindfulness-S10/applied-runtime-freeze.json",
+      "SHA256": "cdd17af621f78b80203dd55070b92a779dd812f230f75521e1836f08109a30b6"
+    },
+    "nativeAndS19Regression": {
+      "artifact": "external-artifact:runtime-supplement/mindfulness-S10-candidate-8/final-candidate-freeze.json",
+      "SHA256": "a1264995deee62c6d74c73945ead4641edcecc8c3e8d552e8f8592955bc5ba86"
+    }
+  },
+  "sourceSnapshot": {
+    "mindfulness/book/book-data.js": "fb5da07846899eb0825958accf6569c1be2efcc6415dd601f65a010692d24c01",
+    "mindfulness/book/panel-focus-data.js": "4b1397c042f0061b19d0298cd16eb14e3f56fc822b03c2d00eb90ff7eb60f994",
+    "mindfulness/book/book.js": "e9f6010bb78989c6d63abb4e423bb2d48ba56f807cb205f7ee2808e722ea6846",
+    "mindfulness/book/book.css": "1fabedbf37c3dd2ddfce1da032b55c05b5f7abefcf7bfb415c465722d8fc5a6f",
+    "mindfulness/book/i18n.js": "1bf574bd706b532e31ab33611337a4e9d8a615ff8c617cce4a06d793c5d31f7c",
+    "mindfulness/book/index.html": "3e57e1c00d0c6e2c5dbdf04fc6b4fda6fa5d2889f10fb8bfd5eace3e02bfdae6",
+    "mindfulness/book/art-layout.json": "9cb2a974ac585f6a8bb050c90690de994f2ed13b76d5f16ca6894860bc48633f",
+    "mindfulness/book/images/wide/S10-wide.jpg": "674efff59a726010def349ba3e2a2b46cc8e7a487042026a4b0cb36918fd14a7",
+    "mindfulness/book/images/wide/S10-wide-v2.jpg": "e689e467825edcb98375a3870c219dd1ae69bd6c7304411338e1775c41bc1d98",
+    "mindfulness/book/images/wide/S19-wide.jpg": "eaf64769e71e206897cdc942632eef35176a96e6e9abcc3a874f201b2670a3e6",
+    "game_antigravity/reader.js": "1b63fb37ad8012df7394947964c368fbaa0614a2ce74e185258202a0219908ea",
+    "game_antigravity/reader.css": "9961221c1c7893e1c18e202f0d15f649746763567865b9a68d758dd3a2eff60a",
+    "reader-layout.js": "8e0c073bee8eda4f66651e24800b3dee17da3a6f38daecc47ce1c9ecb2234574",
+    "reader-controls.css": "e9ddec6a1ed1c15c323bdcbfc0ef5398298a2918bbf9d4a8985bf84304d8699e"
+  },
+  "historicalRecords": "Existing sources/artwork-provenance/validation fields and prior S19 receipts remain unchanged historical records. This additive receipt binds the current correction.",
+  "limitations": [
+    "HeadlessChromium/touch+highDPI simulation, notphysicalSafari.",
+    "100distinctdeterministicS10renderstates; trustedlifecycle/actioncoverage is separate.",
+    "Legacyoriginalart fallback verifiedstructurally/gating/retirement, notpassedagainstnewartpolygons.",
+    "No maprender,appdownloadperformance,unrelatedreaderUI orfull111-page rerun claim."
+  ],
+  "publication": "Author authorized publication with the current Book11 batch; exact merge SHA, managed main-root Pages run and normal-TLS live checks are recorded separately on the release PR."
+}

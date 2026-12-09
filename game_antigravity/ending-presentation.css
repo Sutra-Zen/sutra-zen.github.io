@@ -1,0 +1,38 @@
+/* The three canonical ending originals are 1672 × 941. Wide phone landscapes
+   use the train-opening fill treatment; retain the full picture on tablet and
+   portrait ratios where cropping would remove the two-character reveal. */
+@media (orientation: landscape) and (min-aspect-ratio: 17/9) {
+  .ag-app .journey-ending {
+    --ag-ending-view-height: 100vh;
+    --ag-ending-picture-height: calc(100vw * 941 / 1672);
+  }
+
+  .ag-app .journey-ending .journey-ending__art {
+    object-fit: cover;
+    object-position: 50% 72%;
+  }
+
+  /* Keep the returning kitten's paws and phone in the original frame. */
+  .ag-app .journey-ending[data-picture="3"] .journey-ending__art {
+    object-position: 50% 100%;
+  }
+
+  /* Follow the same visible source-image point as the canonical sign without
+     writing over the shared ending controller's contain-mode geometry. */
+  .ag-app .journey-ending .journey-ending__home {
+    left: 75%;
+    top: calc(
+      (var(--ag-ending-view-height) - var(--ag-ending-picture-height)) * .72
+      + var(--ag-ending-picture-height) * .58
+    );
+  }
+}
+
+@supports (height: 100dvh) {
+  @media (orientation: landscape) and (min-aspect-ratio: 17/9) {
+    .ag-app .journey-ending {
+      --ag-ending-view-height: 100dvh;
+      --ag-ending-picture-height: calc(100dvw * 941 / 1672);
+    }
+  }
+}

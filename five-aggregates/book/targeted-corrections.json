@@ -1,0 +1,214 @@
+{
+  "schema": 1,
+  "bookId": "five-aggregates",
+  "correctionDateUTC": "2026-12-09T09:26:24.771560+00:00",
+  "scope": "Targeted P11 rain/umbrella derivative seam repair and four opening-tree EN/JA SN22.56 source actions/relation labels; original Chinese SA46 and later SN22.79 remain.",
+  "status": "pass",
+  "historicalRecords": "All existing validation/provenance fields, original assets, approved prior JPGs and failed/preliminary raw QA evidence are retained. This additive supplement binds the current targeted source snapshot; older full-book pass results do not assert these corrections were previously tested.",
+  "sourceSnapshot": {
+    "baselineCommit": "dcc87618932983f0e1f4169ec463cbffadd62e82",
+    "SHA256": {
+      "five-aggregates/book/i18n.js": "cf282d9aa46b1aca48e076e6b0e2f0fedea16f98c17729b3a149f061b0d5ba67",
+      "five-aggregates/book/images/wide/a05-v2.jpg": "8ba4eb574dadb19666eb0a1eca9cc1b640c956799641b3606051ed7e1ee89805",
+      "five-aggregates/book/index.html": "cb1bd2ee9d87cb4e28d9b6b869900bebefb2e7276395ec2f855927abf470dfba",
+      "five-aggregates/book/panel-focus-data.js": "05980286214db4bc5c2fe3ba8cff3f9ce1c3464b0e5b69b7b9f1e472cfa696f1"
+    }
+  },
+  "contentProtection": [
+    {
+      "artifact": "external-artifact:iddhipada-multilingual-corrections/runtime-supplement/content-protection.json",
+      "SHA256": "295a6a40d968197a22b37f1acea000b4089ad39767b2dda594164ba12bdbcd7f"
+    },
+    {
+      "artifact": "external-artifact:iddhipada-multilingual-corrections/runtime-supplement/original-data-art-addendum.json",
+      "SHA256": "a758ecfca66b9669d5374263774f5c6dd8ef254d67daebf4ce34d0e17fc4c44a"
+    }
+  ],
+  "artworkCorrections": {
+    "manifest": {
+      "artifact": "external-artifact:iddhipada-multilingual-corrections/art-corrections/manifest-v2.json",
+      "SHA256": "e0c65c83f0e293c341c307d0436ca9757d26500f648bcd21092416cac22bccc6"
+    },
+    "records": [
+      {
+        "key": "five-aggregates-a05-r1",
+        "book": "five-aggregates",
+        "scene": "a05",
+        "pages": [
+          10,
+          11,
+          12
+        ],
+        "original": {
+          "path": "/workspace/sutrazen-map/five-aggregates/book/images/a05.webp",
+          "sha256": "fe7897ae8943149775146aae084220e7ed281b4011626ef30f6f3e3631fe1cc3",
+          "bytes": 769028,
+          "dimensions": [
+            1536,
+            1024
+          ]
+        },
+        "prior": "five-aggregates/book/images/wide/a05.jpg",
+        "delivery": {
+          "path": "/workspace/sutrazen-map/five-aggregates/book/images/wide/a05-v2.jpg",
+          "sha256": "8ba4eb574dadb19666eb0a1eca9cc1b640c956799641b3606051ed7e1ee89805",
+          "bytes": 957313,
+          "dimensions": [
+            2612,
+            1080
+          ]
+        },
+        "raw": "exec-463649c7-5a7a-4c5f-9d42-7d885e1b729e.png",
+        "crop": [
+          0,
+          0,
+          1949,
+          806
+        ],
+        "review": "Inspected full original/priorwide/native/finalJPG. Continuous sage-teal sky/ochre ground across former seam positions; no rectangular center. Original worried cat, umbrella/continuous shaft/curved handle, both paws/feet/tail, fist/stones/branch/knives/club/mosquitoes preserved.",
+        "sourceCommitAtGeneration": "dcc87618932983f0e1f4169ec463cbffadd62e82",
+        "priorWide": {
+          "path": "/workspace/sutrazen-map/five-aggregates/book/images/wide/a05.jpg",
+          "sha256": "8ba2945b2d13f761c76b05d049e80b28e00b49cc760103cbcd06093ab5fb9948",
+          "bytes": 611769,
+          "dimensions": [
+            2612,
+            1080
+          ]
+        },
+        "native": {
+          "path": "/workspace/artifacts/iddhipada-multilingual-corrections/art-corrections/five-aggregates-a05-r1.native.png",
+          "sha256": "883d76f2b56d9fd1ed427dc1742b7b2f8dbbe4b69a78561ce6e582c1903b2efa",
+          "bytes": 3423770,
+          "dimensions": [
+            1949,
+            807
+          ]
+        },
+        "rawToolOutput": "/workspace/generated_images/exec-463649c7-5a7a-4c5f-9d42-7d885e1b729e.png",
+        "rawToolCopyByteExact": true,
+        "request": {
+          "path": "/workspace/artifacts/iddhipada-multilingual-corrections/art-corrections/five-aggregates-a05-r1-request.json",
+          "sha256": "e049d401b10bd9e1cb1998b0b6f0dcd987e5f79f1383f797d2f2f2e8de267b37",
+          "bytes": 1849,
+          "dimensions": [],
+          "prompt": "Edit the FIRST reference artwork into one fully coherent crisp, gentle hand-drawn children's picture-book painting, full panoramic aspect ratio 2612:1080 (2.4185:1). The second reference is the original central story/composition only. Repair the obvious left/right wing versus center color/style seam in the first reference by repainting the WHOLE panoramic artwork continuously. Smooth naturally varied sage-teal storm sky and rain across full width, warm ochre muddy ground continuous across full width; NO pasted rectangular center, NO vertical color boundary, no abrupt textures. Preserve the centered original story and ALL meaningful props with the same arrangement and scale as reference1: worried little orange striped kitten monk in orange robe holding one intact yellow umbrella with curved wooden handle, other paw extended; rain and sweat drops; floating impact symbols/props including the fist above, stone upper-left, branch left, broad knife top-right, wooden club right, mosquitoes, rocks and little dagger on ground. Preserve the kitten's face, ears, both paws, both feet, full tail, umbrella and held shaft. Main story stays centered and fits within central 3:2 area, outermost wings only extend environment. All 3:2 central props must remain visible. Keep storm understandable and tender, crisp controlled pencil/ink outlines with clear watercolor texture, slightly subdued harmonious palette like original. Full-frame coherent redraw, no collage, no text, no labels, no added objects, no vignette hiding seams. Highest possible native resolution, requested 2612 by1080.",
+          "references": [
+            {
+              "path": "/workspace/sutrazen-map/five-aggregates/book/images/wide/a05.jpg",
+              "sha256": "8ba2945b2d13f761c76b05d049e80b28e00b49cc760103cbcd06093ab5fb9948",
+              "bytes": 611769,
+              "dimensions": [
+                2612,
+                1080
+              ]
+            },
+            {
+              "path": "/workspace/sutrazen-map/five-aggregates/book/images/a05.webp",
+              "sha256": "fe7897ae8943149775146aae084220e7ed281b4011626ef30f6f3e3631fe1cc3",
+              "bytes": 769028,
+              "dimensions": [
+                1536,
+                1024
+              ]
+            }
+          ]
+        },
+        "integerCropXYXY": [
+          0,
+          0,
+          1949,
+          806
+        ],
+        "encoding": {
+          "dimensions": [
+            2612,
+            1080
+          ],
+          "filter": "Lanczos",
+          "quality": 90,
+          "samplingFactor": "4:4:4",
+          "progressive": true,
+          "stripMetadata": true,
+          "extraDownsize": false,
+          "nativeResolutionDisclosure": "Native imagegen output is smaller than2612x1080 delivery. Only disclosed integer crop and one Lanczos resample, then progressive JPEG90/4:4:4; no4K/native2612 claim, no sharpening/painting/compositing."
+        },
+        "conversion": {
+          "program": "magick",
+          "args": [
+            "/workspace/artifacts/iddhipada-multilingual-corrections/art-corrections/five-aggregates-a05-r1.native.png",
+            "-crop",
+            "1949x806+0+0",
+            "+repage",
+            "-filter",
+            "Lanczos",
+            "-resize",
+            "2612x1080!",
+            "-sampling-factor",
+            "4:4:4",
+            "-quality",
+            "90",
+            "-interlace",
+            "Plane",
+            "-strip",
+            "/workspace/sutrazen-map/five-aggregates/book/images/wide/a05-v2.jpg"
+          ],
+          "reconstructionSHAExact": true
+        },
+        "protectedOldAssets": [
+          {
+            "path": "five-aggregates/book/images/a05.webp",
+            "sha256": "fe7897ae8943149775146aae084220e7ed281b4011626ef30f6f3e3631fe1cc3",
+            "matchesSourceCommit": true
+          },
+          {
+            "path": "five-aggregates/book/images/wide/a05.jpg",
+            "sha256": "8ba2945b2d13f761c76b05d049e80b28e00b49cc760103cbcd06093ab5fb9948",
+            "matchesSourceCommit": true
+          }
+        ]
+      }
+    ]
+  },
+  "implementationPreflight": [],
+  "independentValidation": {
+    "result": "pass",
+    "scope": "20 affected rain/umbrella image states retained from the original frozen batch; final4 related tree DOM pages plus exact native/AG source actions, canonical return and pending-frame cleanup validated independently.",
+    "imageEvidence": {
+      "artifact": "external-artifact:iddhipada-multilingual-corrections/qa/supplemental-first-frozen/report.json",
+      "SHA256": "f704aaa92da56cbeff2641b7b805f67fb34fb81749fb660b15668ca33043d76d"
+    },
+    "sourceActionEvidence": {
+      "artifact": "external-artifact:iddhipada-multilingual-corrections/qa/source-actions-finalize/final-summary.json",
+      "SHA256": "de53ca0233c5633cedab30979ee77e040285ea81e24386281d4a3fa33f2d87aa"
+    },
+    "retention": "Later source-action changes do not alter a05 image geometry/data/labels; hidden dialog source synchronization copies exactly the already displayed current quote."
+  },
+  "limitations": [
+    "Headless Chromium device/viewport/touch emulation is not physical iPhone/iPad Safari verification.",
+    "External artifact identifiers are preserved task evidence, not public website URLs."
+  ],
+  "sourceActionSupplement": {
+    "artifact": "external-artifact:iddhipada-multilingual-corrections/source-corrections/current-source-action-supplement.json",
+    "SHA256": "2330b0046dde4855fe31b4d68ba7a334400079f8ac440b4f2d47904a842ba36b"
+  },
+  "sourceCorrections": {
+    "nativePageIndices": [
+      1,
+      2
+    ],
+    "languages": [
+      "en",
+      "ja"
+    ],
+    "sourceUrls": {
+      "en": "https://suttacentral.net/sn22.56/en/sujato",
+      "ja": "https://suttacentral.net/sn22.56/jpn/kansai"
+    },
+    "relation": "Related Pāli text to the Chinese SA46 page; SN22.56 is catalogued with SA41, while SN22.79 is catalogued with SA46. Retain original Chinese SA46 and the unchanged later past-life SN22.79 quotations.",
+    "officialRelationEvidence": {
+      "artifact": "external-artifact:iddhipada-multilingual-corrections/source-corrections/requested-official-relations.json",
+      "SHA256": "ec9edd0076abf1254d2eb5c09d891b497ec898648276626e03d2ac55c2589506"
+    }
+  }
+}

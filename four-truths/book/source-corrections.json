@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "bookId": "four-truths",
+  "scope": "EA25.1 foreign quote headers and source actions marked as related Pāli; original Chinese, captions, complete quote bodies, pages, SA379 source associations and artwork remain.",
+  "status": "pass",
+  "sourceSnapshot": {
+    "SHA256": {
+      "four-truths/book/book.js": "1728cffaa3ccd0b1f9f7ae98b55d7b7efc0f5fc873b4233a5aa1b09792daebe1",
+      "four-truths/book/i18n.js": "d7e67718aba3f74702bb0d698efafa41f704e9e260e402532f9401892f80bfbf",
+      "four-truths/book/index.html": "254359b791417b713cb52e97f4b2c905d55c7ee29c5f198220785f1bff8b0ee0"
+    }
+  },
+  "currentSourceActionSupplement": {
+    "artifact": "external-artifact:iddhipada-multilingual-corrections/source-corrections/current-source-action-supplement.json",
+    "SHA256": "2330b0046dde4855fe31b4d68ba7a334400079f8ac440b4f2d47904a842ba36b"
+  },
+  "officialRelationEvidence": {
+    "artifact": "external-artifact:iddhipada-multilingual-corrections/source-corrections/requested-official-relations.json",
+    "SHA256": "ec9edd0076abf1254d2eb5c09d891b497ec898648276626e03d2ac55c2589506"
+  },
+  "quotePrefixProtection": {
+    "artifact": "external-artifact:iddhipada-multilingual-corrections/source-corrections/four-truths-header-patch-proof.json",
+    "SHA256": "c1a9b98ffba807fc5755c0fea293224c46f750af57cd2dcdf58a7638eb062c61"
+  },
+  "independentValidation": {
+    "result": "pass",
+    "scope": "12 unique related source groups in EN/JA, all32 repeated caption DOM pages, exact native and AG dialog/source actions, canonical return, provider navigation request and pending-frame ownership lifecycle.",
+    "sourceActionEvidence": {
+      "artifact": "external-artifact:iddhipada-multilingual-corrections/qa/source-actions-finalize/final-summary.json",
+      "SHA256": "de53ca0233c5633cedab30979ee77e040285ea81e24386281d4a3fa33f2d87aa"
+    },
+    "coverage": {
+      "cases": 4,
+      "uniqueSourceRepresentatives": 16,
+      "relatedCaptionDOMStates": 36,
+      "fourTruthsRepeatedRelatedCaptionDOMStates": 32,
+      "actualAGSourceRepresentativeOpens": 16,
+      "actualNativeDialogRepresentativeOpens": 16,
+      "nativeDialogFullQuoteExactText": true,
+      "actualProviderNavigationRequests": 4,
+      "canonicalBeforeAndAfterSourceSheetChecks": 8,
+      "canonicalRelatedStaleClosedDialogRoundtrips": 4,
+      "pendingObserverPagehidePageshowChecks": 4,
+      "normalConsolePageHTTPandRequestErrors": 0,
+      "browserClosed": true,
+      "allContextsClosed": true
+    }
+  },
+  "historicalRecords": "This additive supplement does not rewrite historical validation/provenance, guide/SEO or original scenes."
+}

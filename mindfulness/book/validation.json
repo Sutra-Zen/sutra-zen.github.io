@@ -634,6 +634,13 @@
       "SHA256": "f47314432abd565ca3dd2e4317cc2fa228332bcf0a37d4a1b5f6a1c4d84accf4",
       "currentSourcesSHA256": "6d94fb32deb3c10cf4e1191ac7eff45e29edf399707dcd68dea36a5a19542080",
       "historicalProofs": "All existing validation fields, old finalSourceSHA256 values and earlier whole-book proof claims above remain unchanged historical records. This scene-scoped correction receipt binds the current runtime and focused evidence."
+    },
+    {
+      "scene": "S10",
+      "result": "pass",
+      "file": "mirror-correction.json",
+      "SHA256": "c7d0dda6fb994d40e5766f0309919a60f4e3a47921a45ae081fe8d5c71b557e4",
+      "historicalProofs": "Every existing field above is preserved as the previous publication record; this scene-scoped supplement binds the current runtime and new artwork."
     }
   ]
 }
