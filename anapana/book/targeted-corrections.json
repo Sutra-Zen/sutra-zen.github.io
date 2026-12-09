@@ -1,0 +1,531 @@
+{
+  "schema": 1,
+  "bookId": "anapana",
+  "correctionDateUTC": "2026-12-09T10:12:01.965493+00:00",
+  "scope": "Targeted Feeling S05 final-two focus boundaries, Dhamma S07 extinguished lamp with black wick/pale smoke, and clear S08 artwork with scene-only language-specific serenity/discernment terms. Original pages, narration, quotes and native panel data remain.",
+  "status": "pass",
+  "historicalRecords": "All existing validation/provenance fields, original assets, approved prior JPGs and failed/preliminary raw QA evidence are retained. This additive supplement binds the current targeted source snapshot; older full-book pass results do not assert these corrections were previously tested.",
+  "sourceSnapshot": {
+    "baselineCommit": "dcc87618932983f0e1f4169ec463cbffadd62e82",
+    "SHA256": {
+      "anapana/book/art-layout.json": "ea83d867b39bcce30cd33a8858d9c0b9e4d5afa489bacc342b2e0d06fdd288cd",
+      "anapana/book/book-data.js": "d3ad8fc7dfb35683ae5e64f1df3767da807d96d1d882d4ea5f4aa9c4f1aca941",
+      "anapana/book/book.css": "daac7271ad1df1e1e1a27e9ee6fda1104590e698540d80e11a28a2b7266f4aa5",
+      "anapana/book/book.js": "18a6155f5ebd4ae57da51a75ab1a1af63e0beba5801bb734189ac887edd3bf5c",
+      "anapana/book/i18n.js": "57afe8b724b4b6c326435fbe10c17fbeb32b3b572c2c98036bd405567547c26d",
+      "anapana/book/images/wide/S05-wide.jpg": "c9b3fabb2b4c469f54bd36793bb684be1debfc0ab648fc2bb1b8b5f24817dadf",
+      "anapana/book/images/wide/S07-wide-v2.jpg": "50648414b0f28ad1baae6be15768290c745e223ad3a8e79ad2a92837330696f0",
+      "anapana/book/images/wide/S08-wide-v3.jpg": "28959b9e7575088bf80cb7349af0fc6ae7bd29413cd2d20f847753ce354cdf09",
+      "anapana/book/index.html": "7bfd54332180bcfd04bb6a7732bc57540997d806ec5311284f0b589dd3347a5a",
+      "anapana/book/panel-focus-data.js": "66c042707d2efea8d111f0635cea6a32a45b001dce145aa638fa35a2d01c3081"
+    }
+  },
+  "contentProtection": [
+    {
+      "artifact": "external-artifact:iddhipada-multilingual-corrections/runtime-supplement/content-protection.json",
+      "SHA256": "295a6a40d968197a22b37f1acea000b4089ad39767b2dda594164ba12bdbcd7f"
+    },
+    {
+      "artifact": "external-artifact:iddhipada-multilingual-corrections/runtime-supplement/original-data-art-addendum.json",
+      "SHA256": "a758ecfca66b9669d5374263774f5c6dd8ef254d67daebf4ce34d0e17fc4c44a"
+    }
+  ],
+  "artworkCorrections": {
+    "manifest": {
+      "artifact": "external-artifact:iddhipada-multilingual-corrections/art-corrections/manifest-v2.json",
+      "SHA256": "e0c65c83f0e293c341c307d0436ca9757d26500f648bcd21092416cac22bccc6"
+    },
+    "records": [
+      {
+        "key": "anapana-S07-r1",
+        "book": "anapana",
+        "scene": "S07",
+        "pages": [
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71
+        ],
+        "original": {
+          "path": "/workspace/sutrazen-map/docs/anapana/assets/S07.png",
+          "sha256": "661fea59c87699b10424f0227f78f68ec26d051d65f7b9c84bf9cc5ac521421f",
+          "bytes": 2913782,
+          "dimensions": [
+            1672,
+            941
+          ]
+        },
+        "prior": "anapana/book/images/wide/S07-wide.jpg",
+        "delivery": {
+          "path": "/workspace/sutrazen-map/anapana/book/images/wide/S07-wide-v2.jpg",
+          "sha256": "50648414b0f28ad1baae6be15768290c745e223ad3a8e79ad2a92837330696f0",
+          "bytes": 977430,
+          "dimensions": [
+            2612,
+            1080
+          ]
+        },
+        "raw": "exec-4d6b699e-6386-411b-825b-410e7f933985.png",
+        "crop": [
+          1,
+          0,
+          1950,
+          806
+        ],
+        "review": "Inspected full original/priorwide/native/finalJPG and4x enlarged lamp. Rightmost lamp has intact bowl, dark wick and pale-gray curling smoke, no active flame or fiery glow. Four cats/face/body/paws/legs/tails preserved, as are leaves/brokenchain/third-cell warm-cool chest symbol, dividers and blank upper fields.",
+        "sourceCommitAtGeneration": "dcc87618932983f0e1f4169ec463cbffadd62e82",
+        "priorWide": {
+          "path": "/workspace/sutrazen-map/anapana/book/images/wide/S07-wide.jpg",
+          "sha256": "14758562eceb3567ef02e3d2bcd13a180813fc1a6fb43b4d4a4ea2cf321de0bb",
+          "bytes": 957563,
+          "dimensions": [
+            2612,
+            1080
+          ]
+        },
+        "native": {
+          "path": "/workspace/artifacts/iddhipada-multilingual-corrections/art-corrections/anapana-S07-r1.native.png",
+          "sha256": "7c103f63fe867c651fbea153d20d842f15b57ebacd2e1c429689af0a78219219",
+          "bytes": 2551838,
+          "dimensions": [
+            1951,
+            806
+          ]
+        },
+        "rawToolOutput": "/workspace/generated_images/exec-4d6b699e-6386-411b-825b-410e7f933985.png",
+        "rawToolCopyByteExact": true,
+        "request": {
+          "path": "/workspace/artifacts/iddhipada-multilingual-corrections/art-corrections/anapana-S07-r1-request.json",
+          "sha256": "67073c4a96adb915034a5e73a9e6e80ab0feae70285020eed4be4e0e5ffcdf66",
+          "bytes": 1392,
+          "dimensions": [],
+          "prompt": "Edit this exact panoramic hand-drawn four-column kitten monk Buddhist picture-book painting, full same 2612:1080 aspect ratio and identical composition. Change ONLY the little oil lamp in the FOURTH / RIGHTMOST COLUMN near the lower-left of the seated kitten: the flame is COMPLETELY EXTINGUISHED. Show the intact small brown oil-lamp bowl and dark blackened wick, a tiny dull ember at most, and one delicate pale gray curling wisp of smoke drifting upward. There must be absolutely NO orange/yellow flame, NO flame-shaped glow, NO bright fiery aura at or above this lamp. This cell teaches cessation: the fire has gone out. Preserve the entire fourth kitten unchanged, including face, body, robe, both paws resting together, full feet and tail. Preserve the exact first three cells unchanged, including third kitten's warm/cool luminous chest symbol, second cell broken chain and first cell drifting leaves. Preserve all four panel edges and dividers, landscape, leafy trees, flowers, blank upper label fields, tones and crisp hand-drawn watercolor/pencil style. No new text, no new props, no changing other cells. Full complete panoramic image uncropped. Highest native resolution, requested2612x1080.",
+          "references": [
+            {
+              "path": "/workspace/sutrazen-map/anapana/book/images/wide/S07-wide.jpg",
+              "sha256": "14758562eceb3567ef02e3d2bcd13a180813fc1a6fb43b4d4a4ea2cf321de0bb",
+              "bytes": 957563,
+              "dimensions": [
+                2612,
+                1080
+              ]
+            }
+          ]
+        },
+        "integerCropXYXY": [
+          1,
+          0,
+          1950,
+          806
+        ],
+        "encoding": {
+          "dimensions": [
+            2612,
+            1080
+          ],
+          "filter": "Lanczos",
+          "quality": 90,
+          "samplingFactor": "4:4:4",
+          "progressive": true,
+          "stripMetadata": true,
+          "extraDownsize": false,
+          "nativeResolutionDisclosure": "Native imagegen output is smaller than2612x1080 delivery. Only disclosed integer crop and one Lanczos resample, then progressive JPEG90/4:4:4; no4K/native2612 claim, no sharpening/painting/compositing."
+        },
+        "conversion": {
+          "program": "magick",
+          "args": [
+            "/workspace/artifacts/iddhipada-multilingual-corrections/art-corrections/anapana-S07-r1.native.png",
+            "-crop",
+            "1949x806+1+0",
+            "+repage",
+            "-filter",
+            "Lanczos",
+            "-resize",
+            "2612x1080!",
+            "-sampling-factor",
+            "4:4:4",
+            "-quality",
+            "90",
+            "-interlace",
+            "Plane",
+            "-strip",
+            "/workspace/sutrazen-map/anapana/book/images/wide/S07-wide-v2.jpg"
+          ],
+          "reconstructionSHAExact": true
+        },
+        "protectedOldAssets": [
+          {
+            "path": "docs/anapana/assets/S07.png",
+            "sha256": "661fea59c87699b10424f0227f78f68ec26d051d65f7b9c84bf9cc5ac521421f",
+            "matchesSourceCommit": true
+          },
+          {
+            "path": "anapana/book/images/wide/S07-wide.jpg",
+            "sha256": "14758562eceb3567ef02e3d2bcd13a180813fc1a6fb43b4d4a4ea2cf321de0bb",
+            "matchesSourceCommit": true
+          }
+        ]
+      },
+      {
+        "key": "anapana-S08-r4",
+        "book": "anapana",
+        "scene": "S08",
+        "pages": [
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86
+        ],
+        "original": {
+          "path": "/workspace/sutrazen-map/docs/anapana/assets/S08.png",
+          "sha256": "74fce71b5973d307932c961b5f9ebd8841a7a7a8e95ac21263759ea07d94ebfa",
+          "bytes": 2953554,
+          "dimensions": [
+            1672,
+            941
+          ]
+        },
+        "prior": "anapana/book/images/wide/S08-wide.jpg",
+        "delivery": {
+          "path": "/workspace/sutrazen-map/anapana/book/images/wide/S08-wide-v3.jpg",
+          "sha256": "28959b9e7575088bf80cb7349af0fc6ae7bd29413cd2d20f847753ce354cdf09",
+          "bytes": 1219935,
+          "dimensions": [
+            2612,
+            1080
+          ]
+        },
+        "raw": "exec-dae190e1-7fba-43ca-b3a1-23aaee0c197a.png",
+        "crop": [
+          0,
+          0,
+          1950,
+          806
+        ],
+        "review": "Personally inspected exact fullr4 native and finalv3 JPG, centered original-aspect review crop, and exact on-image contour/material overlay. Clear sharp handdraw; five cats/whole bodies/faces/paws/feet/tails intact, first complete magnifier/rim/leaf/fullhandle, second leaf/rings, third anchor/rope/restlesscurls, fourth both woven gold-blue streams. All textfields blank. r4 makes fourth title taller for3 unchanged-font lines and stacks two fourth term plaques entirely within Pad central-safe text area, without arrow. Prior r1/r2/r3 remain history, not current acceptance.",
+        "sourceCommitAtGeneration": "dcc87618932983f0e1f4169ec463cbffadd62e82",
+        "priorWide": {
+          "path": "/workspace/sutrazen-map/anapana/book/images/wide/S08-wide.jpg",
+          "sha256": "e879d41ff4ea7f1b76aeef69240ad047891816388190c116ef556ed886fb0762",
+          "bytes": 989251,
+          "dimensions": [
+            2612,
+            1080
+          ]
+        },
+        "native": {
+          "path": "/workspace/artifacts/iddhipada-multilingual-corrections/art-corrections/anapana-S08-r4.native.png",
+          "sha256": "9ea4b66becd5c538c05356ec76014d25bb08e47e95e717660d593d236a403d5d",
+          "bytes": 3221538,
+          "dimensions": [
+            1950,
+            807
+          ]
+        },
+        "rawToolOutput": "/workspace/generated_images/exec-7513ee23-7f44-4d93-99be-2e3a2e6822e3.png",
+        "rawToolCopyByteExact": true,
+        "request": {
+          "path": "/workspace/artifacts/iddhipada-multilingual-corrections/art-corrections/anapana-S08-r4-request.json",
+          "sha256": "a0d905751fb193a72dd75e2ccfab4f4943d60b65cbb0e9cfea2e4ff94a9e50e2",
+          "bytes": 1969,
+          "dimensions": [],
+          "prompt": "Make only FOURTH-COLUMN paper-label layout refinements to this exact sharp, gentle watercolor and pencil/ink panoramic kitten Buddhist illustration. Preserve the first THREE columns and all five kittens/their faces/bodies/paws, entire magnifier and full handle, anchor/rope/leaves/arrows/flows exactly. Output same2612:1080panorama. Fourth title needs3full lines of HTML at unchanged font: enlarge ONLY the FOURTH TOP cream title plaque vertically, outer bounds about x1390..1733, y55..195 in this1950×807reference. It must provide a completely clean BLANK cream interior rectangle at least x1418..1687,y76..181 (269pixelswide,105pixelstall). Gentle rounded corners, dark warm brown outline; no letters. Preserve other three title plaques unchanged. Then place FOURTH COLUMN's TWO cream term plaques vertically below title, aligned x1380..1685, UPPER outer y211..282, LOWER outer y309..381. EACH must have usable cream interior x1407..1660, with upper y226..267 and lower y324..366 (at least253nativepixelswide). Keep all fourth term content within original central visible x1362..1691: no plaque extending to right beyond1691 except taller top title whose center remains inside. No arrow between fourth term plaques. Restore displaced former plaque remnants into seamless natural green forest background. Preserve the orange fourth kitten below y420 completely (ears/face/hands/feet/tail), no overlapping plates with cat. Keep golden and blue streams individually recognizable, passing behind opaque paper plaques, naturally visible in gaps and below and curling around cat into lap. No blur, no plastic3D, no new props, no new characters, no fake text. Complete original full panorama uncropped, highest native resolution requested2612x1080.",
+          "references": [
+            {
+              "path": "/workspace/artifacts/iddhipada-multilingual-corrections/art-corrections/anapana-S08-r3.native.png",
+              "sha256": "382515cfee60f2f23aeac44891d15738b174907e60cf0054c1bef8f811f55e13",
+              "bytes": 3268582,
+              "dimensions": [
+                1950,
+                807
+              ]
+            }
+          ]
+        },
+        "integerCropXYXY": [
+          0,
+          0,
+          1950,
+          806
+        ],
+        "encoding": {
+          "dimensions": [
+            2612,
+            1080
+          ],
+          "filter": "Lanczos",
+          "quality": 90,
+          "samplingFactor": "4:4:4",
+          "progressive": true,
+          "stripMetadata": true,
+          "extraDownsize": false,
+          "nativeResolutionDisclosure": "Native imagegen output is smaller than2612x1080 delivery. Only disclosed integer crop and one Lanczos resample, then progressive JPEG90/4:4:4; no4K/native2612 claim, no sharpening/painting/compositing."
+        },
+        "conversion": {
+          "program": "magick",
+          "args": [
+            "/workspace/artifacts/iddhipada-multilingual-corrections/art-corrections/anapana-S08-r4.native.png",
+            "-crop",
+            "1950x806+0+0",
+            "+repage",
+            "-filter",
+            "Lanczos",
+            "-resize",
+            "2612x1080!",
+            "-sampling-factor",
+            "4:4:4",
+            "-quality",
+            "90",
+            "-interlace",
+            "Plane",
+            "-strip",
+            "/workspace/sutrazen-map/anapana/book/images/wide/S08-wide-v3.jpg"
+          ],
+          "reconstructionSHAExact": true
+        },
+        "protectedOldAssets": [
+          {
+            "path": "docs/anapana/assets/S08.png",
+            "sha256": "74fce71b5973d307932c961b5f9ebd8841a7a7a8e95ac21263759ea07d94ebfa",
+            "matchesSourceCommit": true
+          },
+          {
+            "path": "anapana/book/images/wide/S08-wide.jpg",
+            "sha256": "e879d41ff4ea7f1b76aeef69240ad047891816388190c116ef556ed886fb0762",
+            "matchesSourceCommit": true
+          }
+        ]
+      }
+    ]
+  },
+  "implementationPreflight": [
+    {
+      "artifact": "external-artifact:iddhipada-multilingual-corrections/runtime-supplement/anapana-S08-v3-third-proof/report.json",
+      "SHA256": "55d9e8cdf04f8c643cfa185ecf153011e25611feb4837bb836b7e24e93532fbe"
+    },
+    {
+      "artifact": "external-artifact:iddhipada-multilingual-corrections/runtime-supplement/anapana-S08-v3-third-proof/material-audit.json",
+      "SHA256": "1e15b1e8f506a43a639ef4b0e3becddbe2568ee706be03d6260a169364a8f630"
+    },
+    {
+      "artifact": "external-artifact:iddhipada-multilingual-corrections/runtime-supplement/anapana-S08-overview-review/report.json",
+      "SHA256": "12fc6ca9ba34c2630b33f4ef83c3812f5c7d32beba935f024d1fdf1eaae6b006"
+    },
+    {
+      "artifact": "external-artifact:iddhipada-multilingual-corrections/runtime-supplement/S08-actual-expanded-paper-rectangles.json",
+      "SHA256": "44f68482fa1db72dd07ac0895640210ebae4a8e2de55bdaf2555b78769ba2437"
+    },
+    {
+      "artifact": "external-artifact:iddhipada-multilingual-corrections/runtime-supplement/S08-serenity-fourth-actual-fill.json",
+      "SHA256": "cab8c90bdf991aa073444937315f878852303c480d86d3765293d6b9c0259e9f"
+    },
+    {
+      "artifact": "external-artifact:iddhipada-multilingual-corrections/runtime-supplement/ana-candidate-seven-parts-audit.json",
+      "SHA256": "606146eb6e27906d686570940962399b1cc37063197adfc140ca8c085bc76542"
+    },
+    {
+      "artifact": "external-artifact:iddhipada-multilingual-corrections/runtime-supplement/ana-full-access-candidate-v2.json",
+      "SHA256": "686d08fdac4e4e182760833088bd5e09b514126f092ce1c9c8aa3f4176689c27"
+    },
+    {
+      "artifact": "external-artifact:iddhipada-multilingual-corrections/runtime-supplement/ana-source-lane-quality.json",
+      "SHA256": "517f3a74e9ae6882c8b6399caf57a7e4655aca9859f43eeff22ea1ddadec1d8d"
+    },
+    {
+      "artifact": "external-artifact:iddhipada-multilingual-corrections/runtime-supplement/anapana-retained-branch-proof.json",
+      "SHA256": "0f9bb970aaaaf950989830d357078506054075e727f7b285ac2f835f96a76b3f"
+    },
+    {
+      "artifact": "external-artifact:iddhipada-multilingual-corrections/root-ana-candidate-review.json",
+      "SHA256": "d97a0158bb6d36c59f7ac3af8b976a9ebcf1a9ab17d8345cb88ba6e97422e6b9"
+    },
+    {
+      "artifact": "external-artifact:iddhipada-multilingual-corrections/runtime-supplement/anapana-geometry-receipts.json",
+      "SHA256": "50f6c11dfe0f7063ab9fa390fe302ee47d2e588d41ebbbad6b76cacc87db1d49"
+    },
+    {
+      "artifact": "external-artifact:iddhipada-multilingual-corrections/runtime-supplement/ana-pending-frame-application/freeze.json",
+      "SHA256": "593ce06aefce6a68077ccf6bf6d8ebb58a5ee6382fdfe20b0f4d7f7390144357"
+    },
+    {
+      "artifact": "external-artifact:iddhipada-multilingual-corrections/runtime-supplement/ana-pending-frame-application/unchanged-active-branch-proof.json",
+      "SHA256": "bae4c5cff4307da117753bf62aefbfd3e942eff632fa01ec746eb58d3702a949"
+    }
+  ],
+  "independentValidation": {
+    "result": "pass",
+    "scope": "Only user-requested S05 lasttwo comicfocuscells, S07 lasttwo cessation cues and S08 all15 existing cues: fourlanguages/fiveprofiles. Original119page book not fully rerun. Corrected artversioned, originaldata/oldimages retained.",
+    "combinedFinalEvidence": {
+      "artifact": "external-artifact:iddhipada-multilingual-corrections/qa/anapana-supplement-final-summary.json",
+      "SHA256": "97e359e25cbdf65f79793012f009dc6f6c5c6b815a7d8211e4ec59a6443d1cc6"
+    },
+    "geometry": {
+      "logicalStates": 380,
+      "unresolvedStates": 0,
+      "originalFrozenBrowserStates": 380,
+      "directFinalChangedBranchStates": 188,
+      "unchangedBranchReplayedStates": 192,
+      "arithmetic": {
+        "S05twoCues4languages5profiles": 40,
+        "S07twoCues4languages5profiles": 40,
+        "S08all15Cues4languages5profiles": 300
+      },
+      "replacements": {
+        "S08all15Cues4languages3Landscapes": 180,
+        "S07twoCues4languagesShort": 8
+      },
+      "retention": {
+        "S05": 40,
+        "S07otherProfiles": 32,
+        "S08portraits": 120
+      },
+      "actualLoadedImageIdentityChecked": true,
+      "positiveActualPlatformFontAndTightGlyphInkRequired": true,
+      "allMeaningfulMiniCatHeadsEarsPawsHeldLeafMagnifierAnchorAndStoryPropsProtected": true,
+      "wholeRobeLapAndTailBodyGuardsOnlyForSideArrows": true,
+      "PadS08NextTransparent44": "Only newPadNextprofile with independently observed original48x64 railclone and original30pxfont; unshadowedactualchevronpaint protectsart/text,44touchtarget protectsothercontrols/safearea; TOTALlandscapemovement<=64."
+    },
+    "pixelMask": {
+      "logicalStates": 16,
+      "maskedUnmaskedPairs": 16,
+      "ordinaryRGBSamples": 115525,
+      "corrected1776To1818NativeDividerStripRGBSamples": 1212,
+      "mismatches": 0,
+      "fourLanguagesTwoPrimaryProfilesTwoLastFocusCells": true
+    },
+    "ownershipAndAccess": {
+      "logicalPrimaryCases": 8,
+      "currentActualPhaseObservations": 129,
+      "retainedAcceptedChinesePrefixObservations": 48,
+      "repeatedBaselineAndActivePrerequisiteObservationsAmongThose": 8,
+      "allObservationsAreNotClaimedDistinctTestCases": true,
+      "strictOriginalOwnerHosts": 9,
+      "actualPureCycles": 16,
+      "sameDOMShort120RAFSequences": 8,
+      "actualShortRAFFrames": 960,
+      "captionAndSourceActualCueResetWitnesses": 32,
+      "focusedSourcePreviewPageDownChecks": 2,
+      "fullSourceModalChecks": 9,
+      "fullSourceRenderedGlyphGoals": 2871,
+      "fullSourceRenderedGlyphsActuallyReached": 2871,
+      "currentPendingFrameRetirementWitnesses": 2,
+      "normalErrors": 0
+    },
+    "currentNormalRenderingRetention": {
+      "changedFilesSince188Only": [
+        "anapana/book/book.js",
+        "anapana/book/index.html"
+      ],
+      "proof": {
+        "path": "/workspace/artifacts/iddhipada-multilingual-corrections/runtime-supplement/ana-pending-frame-application/unchanged-active-branch-proof.json",
+        "SHA256": "bae4c5cff4307da117753bf62aefbfd3e942eff632fa01ec746eb58d3702a949"
+      },
+      "rule": "188normalframe renders and192retained branch replays remain bound through exact inverse-only queuecancel/disconnection patch; the new pendingpagehide/pageshow states are independently rerun under currentcode. Old report source hashes never relabeled current."
+    },
+    "unresolved": [],
+    "normalErrors": 0,
+    "allBrowsersClosed": true
+  },
+  "limitations": [
+    "Headless Chromium device/viewport/touch emulation is not physical iPhone/iPad Safari verification.",
+    "External artifact identifiers are preserved task evidence, not public website URLs."
+  ],
+  "layoutCorrections": {
+    "nativeData": "book-data.js and panel-focus-data.js remain byte-identical. Wide-only mask polygons follow actual cream divider centers.",
+    "feelingDividerDeliveryX": [
+      791.5,
+      1307.5,
+      1776
+    ],
+    "dhammaDividerEvidence": {
+      "artifact": "external-artifact:iddhipada-multilingual-corrections/art-corrections/anapana-S07-r1-protected-contours.json",
+      "SHA256": "a549581d95bd7ffb539aad28b6d9703dc58a43b20e8047d16f21b3104fccc2e5"
+    },
+    "S08PaperEvidence": {
+      "artifact": "external-artifact:iddhipada-multilingual-corrections/art-corrections/anapana-S08-r4-paper-fields.json",
+      "SHA256": "514d75ab2dc1e8b94f489ec6c2d504c7fbc278eb777975fc98d5165a4be8d101"
+    },
+    "S08ActualExpandedPaperEvidence": {
+      "artifact": "external-artifact:iddhipada-multilingual-corrections/runtime-supplement/S08-actual-expanded-paper-rectangles.json",
+      "SHA256": "44f68482fa1db72dd07ac0895640210ebae4a8e2de55bdaf2555b78769ba2437"
+    },
+    "S08ProtectedContours": {
+      "artifact": "external-artifact:iddhipada-multilingual-corrections/art-corrections/anapana-S08-r4-protected-contours.json",
+      "SHA256": "f85b12f2ca80573d393e2c491f8f0619df00222e2b9abbe412edd558f184f283"
+    },
+    "S08LanguageOnlyTerms": {
+      "zh-Hant": [
+        "止",
+        "觀"
+      ],
+      "zh-Hans": [
+        "止",
+        "观"
+      ],
+      "en": [
+        "Serenity",
+        "Discernment"
+      ],
+      "ja": [
+        "止（し）",
+        "観（かん）"
+      ]
+    },
+    "fontPolicy": "All original per-language font sizes and complete headings retained; no word dropping. Fourth English heading uses measured .98 line height without row-ink collisions; short landscape wraps it into two lines on the wider actual paper interior, Pad into three lines within the central frame. Japanese base/ruby follows actual paper fill.",
+    "controlPolicy": "S08 phone side-arrow total offsets are previous[-6,-25] and next[6,-35] CSS pixels; Pad previous[-10,-60] and next[10,-35], all within64px of their original same-side centers. Pad next uses transparent44px hit area and its original30px glyph; native reference remains48x64px. Existing live CSS-variable cancellation extends only to decoded S08 labels, avoiding numeric lag. Top menu and short EN/JA back move up at most6px. Fixed footer controls remain. Caption/source/tabindex/listeners/scroll restore on Pure, portrait, fallback, page/scene exit and pagehide.",
+    "readingViewportPolicy": "Decoded S08 landscape uses the original full-text one-line caption host. S08 phone/short source uses the measured original-preview gap between fixed Auto and scripture cue, minimum104.8px English at740px safe-area viewport. All original fonts, full captions/quotes and touch/keyboard scrolling remain; full scripture sheet is keyboard reachable. S07 short final-panel cues66/67 use the original one-line source preview to clear extinguished wick and bowl.",
+    "S08SevenMiniKittenParts": {
+      "artifact": "external-artifact:iddhipada-multilingual-corrections/qa/anapana-second-mini-critical/second-mini-kittens-critical-v2.json",
+      "SHA256": "c599691cd52fe50ae6f0b43b273e293f95b5f4b4f52a55f36b87bf396c2ab550"
+    },
+    "rootVisualReview": {
+      "artifact": "external-artifact:iddhipada-multilingual-corrections/root-ana-candidate-review.json",
+      "SHA256": "d97a0158bb6d36c59f7ac3af8b976a9ebcf1a9ab17d8345cb88ba6e97422e6b9"
+    },
+    "retainedBranches": {
+      "artifact": "external-artifact:iddhipada-multilingual-corrections/runtime-supplement/anapana-retained-branch-proof.json",
+      "SHA256": "0f9bb970aaaaf950989830d357078506054075e727f7b285ac2f835f96a76b3f"
+    },
+    "pendingFrameRetirement": {
+      "fix": "Both original document-space and responsive-control RAF queues retain/cancel frame IDs and reject disconnected callbacks after pagehide; connected active callback bodies remain byte-identical.",
+      "oldActualFailure": {
+        "artifact": "external-artifact:iddhipada-multilingual-corrections/qa/anapana-owned-final/pending-frame-witness-1/report.json",
+        "SHA256": "e338c2df07448fa27cef48511d2991eb15af38563599b1788326f2823881f869"
+      },
+      "currentGuardFreeze": {
+        "artifact": "external-artifact:iddhipada-multilingual-corrections/runtime-supplement/ana-pending-frame-application/freeze.json",
+        "SHA256": "593ce06aefce6a68077ccf6bf6d8ebb58a5ee6382fdfe20b0f4d7f7390144357"
+      },
+      "currentWitnessPass": {
+        "artifact": "external-artifact:iddhipada-multilingual-corrections/qa/anapana-owned-final/pending-frame-witness-2/report.json",
+        "SHA256": "4e042610e6edcf3988b71be3f84b9deb1e0c0f761d428ebc82ac9dc5f608ddb2"
+      },
+      "unchangedConnectedBranchProof": {
+        "artifact": "external-artifact:iddhipada-multilingual-corrections/runtime-supplement/ana-pending-frame-application/unchanged-active-branch-proof.json",
+        "SHA256": "bae4c5cff4307da117753bf62aefbfd3e942eff632fa01ec746eb58d3702a949"
+      }
+    }
+  }
+}

@@ -3996,5 +3996,12 @@
   "incidentalBannerCleanupEvidence": {
     "artifact": "external-artifact:provenance/s12-banner-correction/applied-selection.json",
     "sha256": "4703107300425ce44b6d1cbfb05ad4dec388f0d4f2b3f94825775eca1d2aaa63"
+  },
+  "mirrorCorrection20261209": {
+    "scene": "S10",
+    "result": "pass",
+    "file": "mirror-correction.json",
+    "SHA256": "c7d0dda6fb994d40e5766f0309919a60f4e3a47921a45ae081fe8d5c71b557e4",
+    "historicalProofs": "Every existing field above is preserved as the previous publication record; this scene-scoped supplement binds the current runtime and new artwork."
   }
 }

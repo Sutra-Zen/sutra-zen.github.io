@@ -7868,7 +7868,16 @@ window.FOUR_FRUITS_I18N = (() => {
     "S02": {
       "ready": true,
       "coordinateBasis": "native-percent",
-      "nativeCenterPreserved": true
+      "nativeCenterPreserved": true,
+      "labelFieldMeasurement": {
+        "image": "images/wide/S02-wide.jpg",
+        "nativeDimensions": [
+          2612,
+          1080
+        ],
+        "method": "Finite quiet-gold field interiors between the corresponding physical chain strokes; all five field center rows measured on delivered art, not copied from the original image.",
+        "originalAspectRatio": 1.7903645833333333
+      }
     },
     "S03": {
       "ready": true,
@@ -7941,9 +7950,9 @@ window.FOUR_FRUITS_I18N = (() => {
       "id": "S02-left-1",
       "scene": "S02",
       "labelKey": "身見",
-      "left": 11.9638,
-      "top": 20,
-      "width": 18.2,
+      "left": 12.135416666666664,
+      "top": 17.59259259259259,
+      "width": 17.604166666666664,
       "size": 3.2,
       "sizes": {
         "zh-Hant": 3.2,
@@ -7953,21 +7962,27 @@ window.FOUR_FRUITS_I18N = (() => {
       },
       "kind": "paper",
       "color": "#432b12",
-      "anchor": "quiet gold beside the corresponding broken fetter",
+      "anchor": "Actual quiet-gold field between the two corresponding broken-chain strokes",
       "safeBox": {
-        "left": 2.8638,
-        "right": 21.0638,
-        "top": 14.5,
-        "bottom": 25.5
-      }
+        "left": 3.6614141414141415,
+        "right": 21.141818181818184,
+        "top": 9.722222222222223,
+        "bottom": 21.296296296296298
+      },
+      "fullWideFieldBox": [
+        410,
+        105,
+        338,
+        125
+      ]
     },
     {
       "id": "S02-left-2",
       "scene": "S02",
       "labelKey": "戒取",
-      "left": 11.9638,
-      "top": 32,
-      "width": 18.2,
+      "left": 12.135416666666664,
+      "top": 31.203703703703706,
+      "width": 17.604166666666664,
       "size": 3.2,
       "sizes": {
         "zh-Hant": 3.2,
@@ -7977,21 +7992,38 @@ window.FOUR_FRUITS_I18N = (() => {
       },
       "kind": "paper",
       "color": "#432b12",
-      "anchor": "quiet gold beside the corresponding broken fetter",
+      "anchor": "Actual quiet-gold field between the two corresponding broken-chain strokes",
       "safeBox": {
-        "left": 2.8638,
-        "right": 21.0638,
-        "top": 26.5,
-        "bottom": 37.5
+        "left": 3.6614141414141415,
+        "right": 21.141818181818184,
+        "top": 26.296296296296294,
+        "bottom": 36.11111111111111
+      },
+      "fullWideFieldBox": [
+        410,
+        284,
+        338,
+        106
+      ],
+      "languages": {
+        "en": {
+          "top": 31.481481481481485,
+          "portrait": {
+            "top": 31.759259259259263
+          },
+          "largePortrait": {
+            "top": 31.481481481481485
+          }
+        }
       }
     },
     {
       "id": "S02-left-3",
       "scene": "S02",
       "labelKey": "疑",
-      "left": 11.9638,
-      "top": 44,
-      "width": 18.2,
+      "left": 12.135416666666664,
+      "top": 46.75925925925926,
+      "width": 17.604166666666664,
       "size": 3.2,
       "sizes": {
         "zh-Hant": 3.2,
@@ -8001,21 +8033,27 @@ window.FOUR_FRUITS_I18N = (() => {
       },
       "kind": "paper",
       "color": "#432b12",
-      "anchor": "quiet gold beside the corresponding broken fetter",
+      "anchor": "Actual quiet-gold field between the two corresponding broken-chain strokes",
       "safeBox": {
-        "left": 2.8638,
-        "right": 21.0638,
-        "top": 38.5,
-        "bottom": 49.5
-      }
+        "left": 3.6614141414141415,
+        "right": 21.141818181818184,
+        "top": 41.85185185185185,
+        "bottom": 51.66666666666667
+      },
+      "fullWideFieldBox": [
+        410,
+        452,
+        338,
+        106
+      ]
     },
     {
       "id": "S02-left-4",
       "scene": "S02",
       "labelKey": "貪欲",
-      "left": 11.9638,
-      "top": 56,
-      "width": 18.2,
+      "left": 12.135416666666664,
+      "top": 62.361111111111114,
+      "width": 17.604166666666664,
       "size": 3.2,
       "sizes": {
         "zh-Hant": 3.2,
@@ -8025,28 +8063,27 @@ window.FOUR_FRUITS_I18N = (() => {
       },
       "kind": "paper",
       "color": "#432b12",
-      "anchor": "quiet gold beside the corresponding broken fetter",
+      "anchor": "Actual quiet-gold field between the two corresponding broken-chain strokes",
       "safeBox": {
-        "left": 2.8638,
-        "right": 21.0638,
-        "top": 50.5,
-        "bottom": 61.5
+        "left": 3.6614141414141415,
+        "right": 21.141818181818184,
+        "top": 57.407407407407405,
+        "bottom": 67.31481481481481
       },
-      "languages": {
-        "en": {
-          "largePortrait": {
-            "left": 12.763800000000002
-          }
-        }
-      }
+      "fullWideFieldBox": [
+        410,
+        620,
+        338,
+        107
+      ]
     },
     {
       "id": "S02-left-5",
       "scene": "S02",
       "labelKey": "瞋恚",
-      "left": 11.9638,
-      "top": 68,
-      "width": 18.2,
+      "left": 12.135416666666664,
+      "top": 76.57407407407408,
+      "width": 17.604166666666664,
       "size": 3.2,
       "sizes": {
         "zh-Hant": 3.2,
@@ -8056,21 +8093,27 @@ window.FOUR_FRUITS_I18N = (() => {
       },
       "kind": "paper",
       "color": "#432b12",
-      "anchor": "quiet gold beside the corresponding broken fetter",
+      "anchor": "Actual quiet-gold field between the two corresponding broken-chain strokes",
       "safeBox": {
-        "left": 2.8638,
-        "right": 21.0638,
-        "top": 62.5,
-        "bottom": 73.5
-      }
+        "left": 3.6614141414141415,
+        "right": 21.141818181818184,
+        "top": 71.66666666666667,
+        "bottom": 83.7037037037037
+      },
+      "fullWideFieldBox": [
+        410,
+        774,
+        338,
+        130
+      ]
     },
     {
       "id": "S02-right-1",
       "scene": "S02",
       "labelKey": "色愛",
-      "left": 89.4832,
-      "top": 20,
-      "width": 15.8,
+      "left": 90.10416666666666,
+      "top": 17.59259259259259,
+      "width": 17.291666666666657,
       "size": 3.2,
       "sizes": {
         "zh-Hant": 3.2,
@@ -8080,26 +8123,27 @@ window.FOUR_FRUITS_I18N = (() => {
       },
       "kind": "paper",
       "color": "#432b12",
-      "anchor": "quiet gold beside the corresponding broken fetter",
+      "anchor": "Actual quiet-gold field between the two corresponding broken-chain strokes",
       "safeBox": {
-        "left": 81.5832,
-        "right": 97.3832,
-        "top": 14.5,
-        "bottom": 25.5
+        "left": 81.23717171717172,
+        "right": 98.40727272727273,
+        "top": 9.722222222222223,
+        "bottom": 21.296296296296298
       },
-      "languages": {
-        "en": {
-          "top": 21
-        }
-      }
+      "fullWideFieldBox": [
+        1910,
+        105,
+        332,
+        125
+      ]
     },
     {
       "id": "S02-right-2",
       "scene": "S02",
       "labelKey": "無色愛",
-      "left": 89.4832,
-      "top": 32,
-      "width": 15.8,
+      "left": 90.10416666666666,
+      "top": 31.203703703703706,
+      "width": 17.291666666666657,
       "size": 3.2,
       "sizes": {
         "zh-Hant": 3.2,
@@ -8109,21 +8153,27 @@ window.FOUR_FRUITS_I18N = (() => {
       },
       "kind": "paper",
       "color": "#432b12",
-      "anchor": "quiet gold beside the corresponding broken fetter",
+      "anchor": "Actual quiet-gold field between the two corresponding broken-chain strokes",
       "safeBox": {
-        "left": 81.5832,
-        "right": 97.3832,
-        "top": 26.5,
-        "bottom": 37.5
-      }
+        "left": 81.23717171717172,
+        "right": 98.40727272727273,
+        "top": 26.296296296296294,
+        "bottom": 36.11111111111111
+      },
+      "fullWideFieldBox": [
+        1910,
+        284,
+        332,
+        106
+      ]
     },
     {
       "id": "S02-right-3",
       "scene": "S02",
       "labelKey": "慢",
-      "left": 89.4832,
-      "top": 44,
-      "width": 15.8,
+      "left": 90.10416666666666,
+      "top": 46.75925925925926,
+      "width": 17.291666666666657,
       "size": 3.2,
       "sizes": {
         "zh-Hant": 3.2,
@@ -8133,24 +8183,27 @@ window.FOUR_FRUITS_I18N = (() => {
       },
       "kind": "paper",
       "color": "#432b12",
-      "anchor": "quiet gold beside the corresponding broken fetter",
+      "anchor": "Actual quiet-gold field between the two corresponding broken-chain strokes",
       "safeBox": {
-        "left": 81.5832,
-        "right": 97.3832,
-        "top": 38.5,
-        "bottom": 49.5
+        "left": 81.23717171717172,
+        "right": 98.40727272727273,
+        "top": 41.85185185185185,
+        "bottom": 51.66666666666667
       },
-      "shortLandscape": {
-        "left": 91.9832
-      }
+      "fullWideFieldBox": [
+        1910,
+        452,
+        332,
+        106
+      ]
     },
     {
       "id": "S02-right-4",
       "scene": "S02",
       "labelKey": "掉舉",
-      "left": 89.4832,
-      "top": 56,
-      "width": 15.8,
+      "left": 90.10416666666666,
+      "top": 62.361111111111114,
+      "width": 17.291666666666657,
       "size": 3.2,
       "sizes": {
         "zh-Hant": 3.2,
@@ -8160,28 +8213,27 @@ window.FOUR_FRUITS_I18N = (() => {
       },
       "kind": "paper",
       "color": "#432b12",
-      "anchor": "quiet gold beside the corresponding broken fetter",
+      "anchor": "Actual quiet-gold field between the two corresponding broken-chain strokes",
       "safeBox": {
-        "left": 81.5832,
-        "right": 97.3832,
-        "top": 50.5,
-        "bottom": 61.5
+        "left": 81.23717171717172,
+        "right": 98.40727272727273,
+        "top": 57.407407407407405,
+        "bottom": 67.31481481481481
       },
-      "languages": {
-        "en": {
-          "largePortrait": {
-            "left": 87.8832
-          }
-        }
-      }
+      "fullWideFieldBox": [
+        1910,
+        620,
+        332,
+        107
+      ]
     },
     {
       "id": "S02-right-5",
       "scene": "S02",
       "labelKey": "無明",
-      "left": 89.4832,
-      "top": 68,
-      "width": 15.8,
+      "left": 90.10416666666666,
+      "top": 76.57407407407408,
+      "width": 17.291666666666657,
       "size": 3.2,
       "sizes": {
         "zh-Hant": 3.2,
@@ -8191,12 +8243,25 @@ window.FOUR_FRUITS_I18N = (() => {
       },
       "kind": "paper",
       "color": "#432b12",
-      "anchor": "quiet gold beside the corresponding broken fetter",
+      "anchor": "Actual quiet-gold field between the two corresponding broken-chain strokes",
       "safeBox": {
-        "left": 81.5832,
-        "right": 97.3832,
-        "top": 62.5,
-        "bottom": 73.5
+        "left": 81.23717171717172,
+        "right": 98.40727272727273,
+        "top": 71.66666666666667,
+        "bottom": 83.7037037037037
+      },
+      "fullWideFieldBox": [
+        1910,
+        774,
+        332,
+        130
+      ],
+      "languages": {
+        "zh-Hant": {
+          "phoneLandscape": {
+            "top": 75.46296296296296
+          }
+        }
       }
     },
     {
@@ -8367,7 +8432,7 @@ window.FOUR_FRUITS_I18N = (() => {
     "image": "../../docs/four-fruits-ten-fetters/assets/s07.webp",
     "key": "S07",
     "ratio": 1.7916666666666667,
-    "wide": "images/wide/S07-wide.jpg?v=four-fruits-ten-fetters-wide-1"
+    "wide": "images/wide/S07-wide-v2.jpg?v=targeted-corrections-2"
   },
   {
     "image": "../../docs/four-fruits-ten-fetters/assets/s08.webp",

@@ -46,6 +46,7 @@ window.FIVE_AGGREGATES_I18N = (() => {
 
   function getWideSrc(imageName) {
     if (!WIDE_IMAGES.has(imageName)) return '';
+    if (imageName === 'a05.webp') return 'images/wide/a05-v2.jpg?v=aggregates-seam-2';
     return 'images/wide/' + imageName.replace(/\.webp$/i, '.jpg');
   }
 
@@ -549,13 +550,13 @@ window.FIVE_AGGREGATES_I18N = (() => {
         pages: [
           {
             caption: 'The Buddha spoke to the mendicants: “There are five grasping aggregates. What five?',
-            verse: 'SN 22.56 (SuttaCentral · Bhikkhu Sujato, CC0 · parallel to SA 46):\n“Mendicants, there are these five grasping aggregates. What five?”',
-            source: SN22_79_EN,
+            verse: 'SN 22.56 (SuttaCentral · Bhikkhu Sujato, CC0 · related Pāli text; Chinese source SA 46):\n“Mendicants, there are these five grasping aggregates. What five?”',
+            source: SN22_56_EN,
           },
           {
             caption: 'Form, feeling, perception, choices, and consciousness.”',
-            verse: 'SN 22.56 (SuttaCentral · Bhikkhu Sujato, CC0 · parallel to SA 46):\n“The grasping aggregates of form, feeling, perception, choices, and consciousness.”',
-            source: SN22_79_EN,
+            verse: 'SN 22.56 (SuttaCentral · Bhikkhu Sujato, CC0 · related Pāli text; Chinese source SA 46):\n“The grasping aggregates of form, feeling, perception, choices, and consciousness.”',
+            source: SN22_56_EN,
           },
         ],
       },
@@ -892,13 +893,13 @@ window.FIVE_AGGREGATES_I18N = (() => {
         pages: [
           {
             caption: 'お釈迦さまは比丘たちに語られました。「五つの執取の範疇（五取蘊）があります。どのような五つでしょう？',
-            verse: '相応部22.56（執取の遍き転起の経・関西パーリ語実習会訳／SuttaCentral・CC BY-NC-ND 3.0／漢訳『雑阿含経』第46経対応）：\n「比丘たちよ、五つのものがあります。これらの〔心身を構成する〕執取の範疇です。どのようなものが、五つのものなのですか。」',
-            source: SN22_79_JA,
+            verse: '相応部22.56（執取の遍き転起の経・関西パーリ語実習会訳／SuttaCentral・CC BY-NC-ND 3.0／『雑阿含経』46に関連するパーリ経典）：\n「比丘たちよ、五つのものがあります。これらの〔心身を構成する〕執取の範疇です。どのようなものが、五つのものなのですか。」',
+            source: SN22_56_JA,
           },
           {
             caption: '色（形態）、受（感受）、想（表象）、行（形成）、そして識（識知）の五つです。」',
-            verse: '相応部22.56（関西パーリ語実習会訳／SuttaCentral・CC BY-NC-ND 3.0／漢訳『雑阿含経』第46経対応）：\n「形態という〔心身を構成する〕執取の範疇であり、感受〔作用〕という〔心身を構成する〕執取の範疇であり、表象〔作用〕という〔心身を構成する〕執取の範疇であり、諸々の形成〔作用〕という〔心身を構成する〕執取の範疇であり、識知〔作用〕という〔心身を構成する〕執取の範疇です。」',
-            source: SN22_79_JA,
+            verse: '相応部22.56（関西パーリ語実習会訳／SuttaCentral・CC BY-NC-ND 3.0／『雑阿含経』46に関連するパーリ経典）：\n「形態という〔心身を構成する〕執取の範疇であり、感受〔作用〕という〔心身を構成する〕執取の範疇であり、表象〔作用〕という〔心身を構成する〕執取の範疇であり、諸々の形成〔作用〕という〔心身を構成する〕執取の範疇であり、識知〔作用〕という〔心身を構成する〕執取の範疇です。」',
+            source: SN22_56_JA,
           },
         ],
       },

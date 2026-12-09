@@ -293,5 +293,11 @@
   "publication": "Author explicitly authorized direct publication. Exact merge SHA, managed Pages deployment and normal-TLS live-file/browser checks are separately recorded on the release PR; local validation alone is not a deployment claim.",
   "limitations": [
     "Chromium touch, DPR and safe-area simulation is not physical iPhone/iPad Safari testing."
-  ]
+  ],
+  "targetedCorrections20261209": {
+    "path": "targeted-corrections.json",
+    "SHA256": "da2a8ad69b1a04950b5fa418adf76173ea79262d9f2ac344f79f3129150f94b9",
+    "scope": "Targeted P14 ten-fetter labels aligned to actual five quiet-gold fields in all four languages, and P33 S07 removal of all four right-side dice; original words, font sizes, narration and scriptures remain.",
+    "historicalFieldsPreserved": true
+  }
 }

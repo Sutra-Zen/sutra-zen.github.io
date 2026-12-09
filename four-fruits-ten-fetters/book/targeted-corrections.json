@@ -1,0 +1,257 @@
+{
+  "schema": 1,
+  "bookId": "four-fruits-ten-fetters",
+  "correctionDateUTC": "2026-12-09T09:26:24.775764+00:00",
+  "scope": "Targeted P14 ten-fetter labels aligned to actual five quiet-gold fields in all four languages, and P33 S07 removal of all four right-side dice; original words, font sizes, narration and scriptures remain.",
+  "status": "pass",
+  "historicalRecords": "All existing validation/provenance fields, original assets, approved prior JPGs and failed/preliminary raw QA evidence are retained. This additive supplement binds the current targeted source snapshot; older full-book pass results do not assert these corrections were previously tested.",
+  "sourceSnapshot": {
+    "baselineCommit": "dcc87618932983f0e1f4169ec463cbffadd62e82",
+    "SHA256": {
+      "four-fruits-ten-fetters/book/art-layout.json": "b2ce2eebe92de874b754b73c5635abd9ab8a0854f8f76c84658ef6007a31207e",
+      "four-fruits-ten-fetters/book/book-data.js": "abdf5286fe0a174ffb687c72ed901a06fe13171546b1a42c20a8732c3e3aaf3c",
+      "four-fruits-ten-fetters/book/book.css": "d30d41f0596058f3cc96bc338b0af5658a4e1b7e844bf88584c29f7b4e489300",
+      "four-fruits-ten-fetters/book/book.js": "306a33abaeecd68a67428d582ff34c3f47421ab59bef9e70f165414b318b417c",
+      "four-fruits-ten-fetters/book/i18n.js": "f36d98b9b5b61b7879c54c8516c0eb5c483c276fd36ced3c9e043bec5ac72026",
+      "four-fruits-ten-fetters/book/images/wide/S07-wide-v2.jpg": "2fea52ba5955e4d0c3d149657aafe2e712969e12217c870f53a1b7e2115d22c5",
+      "four-fruits-ten-fetters/book/index.html": "bee9974e1d1c9a1e43208632a72ec560f48874bcd7f64e5c06ad2261eaae67a4"
+    }
+  },
+  "contentProtection": [
+    {
+      "artifact": "external-artifact:iddhipada-multilingual-corrections/runtime-supplement/content-protection.json",
+      "SHA256": "295a6a40d968197a22b37f1acea000b4089ad39767b2dda594164ba12bdbcd7f"
+    },
+    {
+      "artifact": "external-artifact:iddhipada-multilingual-corrections/runtime-supplement/original-data-art-addendum.json",
+      "SHA256": "a758ecfca66b9669d5374263774f5c6dd8ef254d67daebf4ce34d0e17fc4c44a"
+    }
+  ],
+  "artworkCorrections": {
+    "manifest": {
+      "artifact": "external-artifact:iddhipada-multilingual-corrections/art-corrections/manifest-v2.json",
+      "SHA256": "e0c65c83f0e293c341c307d0436ca9757d26500f648bcd21092416cac22bccc6"
+    },
+    "records": [
+      {
+        "key": "four-fruits-S07-r1",
+        "book": "four-fruits-ten-fetters",
+        "scene": "S07",
+        "pages": [
+          33,
+          34,
+          35,
+          36,
+          37,
+          38
+        ],
+        "original": {
+          "path": "/workspace/sutrazen-map/docs/four-fruits-ten-fetters/assets/s07.webp",
+          "sha256": "ffb626a0e0764a1661e03c106ff8f2790d466ff89a3044cd727c340aa46f8682",
+          "bytes": 321576,
+          "dimensions": [
+            1376,
+            768
+          ]
+        },
+        "prior": "four-fruits-ten-fetters/book/images/wide/S07-wide.jpg",
+        "delivery": {
+          "path": "/workspace/sutrazen-map/four-fruits-ten-fetters/book/images/wide/S07-wide-v2.jpg",
+          "sha256": "2fea52ba5955e4d0c3d149657aafe2e712969e12217c870f53a1b7e2115d22c5",
+          "bytes": 1144815,
+          "dimensions": [
+            2612,
+            1080
+          ]
+        },
+        "raw": "exec-a6333c36-bdb0-43cd-b760-8435e98b7716.png",
+        "crop": [
+          52,
+          0,
+          1951,
+          785
+        ],
+        "review": "Inspected full original/priorwide/native/finalJPG. All four dice fully absent: upper-right pair and lower-right pair, no pips/fragments/cuboids/replacement blocks. Continuous purple cloud and sand. Crown/chest/wand/note/bowl, brown pot/spoon, all powder bowls/spoons/coins/logs/stones and five streams preserved. Scene originally has no cats/paws or text-paper fields.",
+        "sourceCommitAtGeneration": "dcc87618932983f0e1f4169ec463cbffadd62e82",
+        "priorWide": {
+          "path": "/workspace/sutrazen-map/four-fruits-ten-fetters/book/images/wide/S07-wide.jpg",
+          "sha256": "ef3bd7178d32911d32ba289fe54b2eb14aed5dcf04ce8d588fb175f812e6e827",
+          "bytes": 1242239,
+          "dimensions": [
+            2612,
+            1080
+          ]
+        },
+        "native": {
+          "path": "/workspace/artifacts/iddhipada-multilingual-corrections/art-corrections/four-fruits-S07-r1.native.png",
+          "sha256": "8d7ecb5a04d63ecf589aa8c89cefb79085ae6900a073c15974b7e9e8322488d8",
+          "bytes": 3057142,
+          "dimensions": [
+            2003,
+            785
+          ]
+        },
+        "rawToolOutput": "/workspace/generated_images/exec-a6333c36-bdb0-43cd-b760-8435e98b7716.png",
+        "rawToolCopyByteExact": true,
+        "request": {
+          "path": "/workspace/artifacts/iddhipada-multilingual-corrections/art-corrections/four-fruits-S07-r1-request.json",
+          "sha256": "2f013be9818926adc4b7c24adb99bdfeea60582c36ec68b6988d0ccd10120fc8",
+          "bytes": 1511,
+          "dimensions": [],
+          "prompt": "Make a surgical image edit to this exact gentle clear hand-drawn panoramic children's picture-book illustration. Output full same panoramic composition 2612:1080, preserve every other object, scale, color, and location. REMOVE ALL FOUR WHITE DICE: two white dice with black pips in the UPPER RIGHT purple thought cloud (in front of the golden crown/cabinet) and two white dice with black pips on the LOWER RIGHT sandy ground (below-left of the brown pot). Those dice must be entirely absent, with no pips, cuboid fragments or replacement objects. Reconstruct only the appropriate continuous purple cloud texture where upper dice were, and sandy ochre ground with its subtle ordinary texture where lower dice were. Do NOT replace dice with blank blocks, stones, food, books, icons, purple lumps or any new meaningful prop. Preserve the golden crown, cabinet, star wand, musical note and small red bowl in upper-right cloud. Preserve brown pot with spoon, ALL powder bowls, spoons, coins, logs, stones, large colorful boiling cauldron with both handles, all five colored flowing streams and all cloud objects elsewhere. No text of any kind. Preserve current whole-art crisp watercolor/pencil hand-drawn style; no redesign. Keep complete image uncropped. Highest possible native resolution requested2612x1080.",
+          "references": [
+            {
+              "path": "/workspace/sutrazen-map/four-fruits-ten-fetters/book/images/wide/S07-wide.jpg",
+              "sha256": "ef3bd7178d32911d32ba289fe54b2eb14aed5dcf04ce8d588fb175f812e6e827",
+              "bytes": 1242239,
+              "dimensions": [
+                2612,
+                1080
+              ]
+            }
+          ]
+        },
+        "integerCropXYXY": [
+          52,
+          0,
+          1951,
+          785
+        ],
+        "encoding": {
+          "dimensions": [
+            2612,
+            1080
+          ],
+          "filter": "Lanczos",
+          "quality": 90,
+          "samplingFactor": "4:4:4",
+          "progressive": true,
+          "stripMetadata": true,
+          "extraDownsize": false,
+          "nativeResolutionDisclosure": "Native imagegen output is smaller than2612x1080 delivery. Only disclosed integer crop and one Lanczos resample, then progressive JPEG90/4:4:4; no4K/native2612 claim, no sharpening/painting/compositing."
+        },
+        "conversion": {
+          "program": "magick",
+          "args": [
+            "/workspace/artifacts/iddhipada-multilingual-corrections/art-corrections/four-fruits-S07-r1.native.png",
+            "-crop",
+            "1899x785+52+0",
+            "+repage",
+            "-filter",
+            "Lanczos",
+            "-resize",
+            "2612x1080!",
+            "-sampling-factor",
+            "4:4:4",
+            "-quality",
+            "90",
+            "-interlace",
+            "Plane",
+            "-strip",
+            "/workspace/sutrazen-map/four-fruits-ten-fetters/book/images/wide/S07-wide-v2.jpg"
+          ],
+          "reconstructionSHAExact": true
+        },
+        "protectedOldAssets": [
+          {
+            "path": "docs/four-fruits-ten-fetters/assets/s07.webp",
+            "sha256": "ffb626a0e0764a1661e03c106ff8f2790d466ff89a3044cd727c340aa46f8682",
+            "matchesSourceCommit": true
+          },
+          {
+            "path": "four-fruits-ten-fetters/book/images/wide/S07-wide.jpg",
+            "sha256": "ef3bd7178d32911d32ba289fe54b2eb14aed5dcf04ce8d588fb175f812e6e827",
+            "matchesSourceCommit": true
+          }
+        ]
+      }
+    ]
+  },
+  "implementationPreflight": [
+    {
+      "artifact": "external-artifact:iddhipada-multilingual-corrections/runtime-supplement/fruits-safe-area-candidate-proof/actual-ink-triage.json",
+      "SHA256": "c8f5f84a990f2e85acc6cab2d48ac865815710d447835669028787e354053be3"
+    },
+    {
+      "artifact": "external-artifact:iddhipada-multilingual-corrections/runtime-supplement/fruits-safe-area-candidate-proof/material-audit.json",
+      "SHA256": "2b8a2d70fe640cd0bf15a25fe4bdd4c3638fd8e9ec7841df8b1183e00fb8cedb"
+    },
+    {
+      "artifact": "external-artifact:iddhipada-multilingual-corrections/runtime-supplement/fruits-caption-cue-final.json",
+      "SHA256": "a4b44a8f152f63471e56aa55eb7f8a4f1e623d22e5450d346b3bdf04c3824d2d"
+    },
+    {
+      "artifact": "external-artifact:iddhipada-multilingual-corrections/runtime-supplement/fruits-S02-accepted-field-audit.json",
+      "SHA256": "62e9f94c1a82f9d385ae45898aaa99f76dfc3904fd5d17c16cb67b3ff1d44781"
+    },
+    {
+      "artifact": "external-artifact:iddhipada-multilingual-corrections/runtime-supplement/fruits-S02-en-ink-fit/report.json",
+      "SHA256": "eef04e5ab58b324f9fb46c8e09877b127ce6e618d5c85adac31c933659e6dbd5"
+    },
+    {
+      "artifact": "external-artifact:iddhipada-multilingual-corrections/runtime-supplement/fruits-S02-matrix/report.json",
+      "SHA256": "e69f22ec5ba44e482faeeb26ddde344eac38b9ec055026c0ce3120c591c5e777"
+    }
+  ],
+  "independentValidation": {
+    "result": "pass",
+    "scope": "Original40 affected P14/P33 language/profile states retained, with exact6 safe-area P14 replacements and55 ownership/lifecycle phases. All words/fonts/quiet-gold interiors, native source previews, controls and fixed footers remain.",
+    "initialEvidence": {
+      "artifact": "external-artifact:iddhipada-multilingual-corrections/qa/supplemental-first-frozen/report.json",
+      "SHA256": "f704aaa92da56cbeff2641b7b805f67fb34fb81749fb660b15668ca33043d76d"
+    },
+    "currentReplacementAndLifecycle": {
+      "artifact": "external-artifact:iddhipada-multilingual-corrections/qa/fruits-safe-area-finalize/final-summary.json",
+      "SHA256": "fdf428f3e9414f32d5f316e03552efec6b5aa26773276232d0ad430e8751a419"
+    },
+    "coverage": {
+      "affectedP14GeometryStates": 6,
+      "actualMeasuredLabelGraphemes": 334,
+      "boundedLifecyclePhases": 55,
+      "trustedPrev12Next13Roundtrips": 6,
+      "actualPureRoundtrips": 6,
+      "sameDOMPortraitLandscapeRoundtrips": 6,
+      "actualTOCReturnsToOrdinaryPage0": 6,
+      "ordinaryBaselineAllInlinePropertiesPrioritiesFocusOwnedDataAndGeometryExact": true,
+      "emptyStyleAttributePresenceEquivalence": "Only when BOTH complete original8host CSSOM maps are empty; raw flags retained. No style/property/geometry equivalence tolerance.",
+      "JA13realWheel": {
+        "beforeScroll": 20,
+        "afterActualPrev12": 0,
+        "afterActualNext13": 0,
+        "firstWords": [
+          "そこには",
+          "さらに"
+        ],
+        "positiveActualFontPaintedInkStrictlyInsideOriginalCaptionHost": true,
+        "noEmRangeSubstitution": true
+      },
+      "JAphoneActualFullSourceSheet": {
+        "state13Unchanged": true,
+        "oneLineOriginalPreview": true,
+        "fullCurrentNativeDialogTextExact": true,
+        "source": "https://suttacentral.net/dn33/jpn/kansai",
+        "realTapAndClose": true
+      },
+      "normalConsolePageHTTPandRequestErrors": 0,
+      "browserClosed": true,
+      "noProductOrSharedHelperEdits": true
+    }
+  },
+  "limitations": [
+    "Headless Chromium device/viewport/touch emulation is not physical iPhone/iPad Safari verification.",
+    "External artifact identifiers are preserved task evidence, not public website URLs."
+  ],
+  "labelGeometry": {
+    "scene": "S02",
+    "coordinateBasis": "Native image percent, derived from measured actual wide-image quiet-gold field interiors. These are background bays between physical chain strokes, not invented paper surfaces.",
+    "languageFonts": "All original per-language font sizes, complete terms and Japanese ruby retained.",
+    "captionAndControlOwnership": "Only S02 phone landscape uses the existing scrollable caption viewport (JA one row; other languages at most two); new narration cues reset to their beginning and natural shorter captions remain short. Short JA menu shifts −5px. Short next uses the original glyph/font on a transparent44px hit area at the same side-rail center. Hant phone 無明 moves12 delivery pixels upward within actual gold fill; JA phone uses the original one-line scrollable source-preview host with full modal. Every owned style/data property restores on leaving/Pure/rotation. Original footer groups remain fixed.",
+    "logicalProfiles": 20,
+    "actualGlyphsByLanguage": {
+      "zh-Hant": 19,
+      "zh-Hans": 19,
+      "en": 151,
+      "ja": 63
+    }
+  }
+}

@@ -199,6 +199,104 @@ if (art) {
   });
 }
 
+// Source-action ownership stays inside this book and retires on every other page.
+function createRelatedPaliSourceActions(bookId, getCurrent) {
+  if (!['en', 'ja'].includes(activeLang)) return { sync() {} };
+  const nativeRecords = new Map([sourceLink, dialogSource].map(element => [element, {
+    text: element.textContent, aria: element.getAttribute('aria-label'), ownText: null, ownAria: null,
+  }]));
+  let observer = null, parentRecord = null, frame = 0, connected = false;
+  const restore = (element, record) => {
+    if (element.textContent === record.ownText) element.textContent = record.text;
+    if (element.getAttribute('aria-label') === record.ownAria) {
+      if (record.aria === null) element.removeAttribute('aria-label');
+      else element.setAttribute('aria-label', record.aria);
+    }
+    record.ownText = null; record.ownAria = null;
+  };
+  const own = (element, record, text, aria) => {
+    record.ownText = text; record.ownAria = aria;
+    if (element.textContent !== text) element.textContent = text;
+    if (element.getAttribute('aria-label') !== aria) element.setAttribute('aria-label', aria);
+  };
+  const canonical = (value, expected) => {
+    try {
+      const actual = new URL(value, location.href), target = new URL(expected, location.href);
+      return actual.origin === 'https://suttacentral.net' && actual.origin === target.origin && actual.pathname === target.pathname;
+    } catch { return false; }
+  };
+  const parentAction = () => {
+    try {
+      const url = new URL(parent.location.href);
+      if (parent !== window && url.origin === location.origin && url.pathname.endsWith('/game_antigravity/reader.html') && url.searchParams.get('book') === bookId) return parent.document.getElementById('ag-sheet-source');
+    } catch {}
+    return null;
+  };
+  function retireParent() {
+    if (parentRecord) restore(parentRecord.element, parentRecord);
+    parentRecord = null;
+  }
+  function sync() {
+    if (!connected) return;
+    const state = getCurrent();
+    for (const [element, record] of nativeRecords) {
+      if (state.related) own(element, record, state.label, state.label);
+      else restore(element, record);
+    }
+    // The shared reader reads this hidden host before the native dialog opens.
+    // Keep its current source and exact existing quote markup synchronized.
+    dialogSource.hidden = sourceLink.hidden;
+    for (const name of ['href', 'target', 'rel']) {
+      const value = sourceLink.hidden ? null : sourceLink.getAttribute(name);
+      if (value === null) dialogSource.removeAttribute(name);
+      else if (dialogSource.getAttribute(name) !== value) dialogSource.setAttribute(name, value);
+    }
+    if (dialogVerse.innerHTML !== verse.innerHTML) dialogVerse.innerHTML = verse.innerHTML;
+    const element = parentAction();
+    if (!state.related || !element || !canonical(element.getAttribute('href'), state.href)) { retireParent(); return; }
+    if (parentRecord?.element !== element) {
+      retireParent();
+      parentRecord = { element, text: element.textContent, aria: element.getAttribute('aria-label'), ownText: null, ownAria: null };
+    }
+    own(element, parentRecord, state.label + ' ↗', state.label);
+  }
+  function schedule() {
+    if (!connected || frame) return;
+    frame = requestAnimationFrame(() => { frame = 0; sync(); });
+  }
+  function cleanup() {
+    connected = false;
+    if (frame) cancelAnimationFrame(frame);
+    frame = 0;
+    observer?.disconnect(); observer = null;
+    retireParent();
+    for (const [element, record] of nativeRecords) restore(element, record);
+  }
+  function reconnect() {
+    cleanup();
+    connected = true;
+    const element = parentAction();
+    if (element) {
+      observer = new MutationObserver(schedule);
+      observer.observe(element, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ['href', 'aria-label'] });
+    }
+    schedule();
+  }
+  window.addEventListener('pagehide', cleanup);
+  window.addEventListener('pageshow', reconnect);
+  reconnect();
+  return { sync };
+}
+
+const relatedSourceActions = createRelatedPaliSourceActions('four-truths', () => {
+  const entry = pages[current], scene = localizedScenes[entry.sceneIndex];
+  const href = scene.source || '';
+  const prefix = String(scene.verse || '').split(String.fromCharCode(10))[0];
+  const expected = 'https://suttacentral.net/sn56.11/' + (activeLang === 'en' ? 'en/sujato' : 'jpn/kansai');
+  const related = ['en', 'ja'].includes(activeLang) && /^(?:SN 56\.11|相応部56\.11)/.test(prefix) && /related Pāli discourse for EA 25\.1|『増一阿含経』25\.1の関連パーリ経文/.test(prefix) && href === expected;
+  return { related, href: expected, label: activeLang === 'en' ? 'Related Pāli text · SN 56.11' : '関連パーリ経文 · SN 56.11' };
+});
+
 function showPage(index) {
   const entry = pages[index];
   if (!entry) return;
@@ -275,6 +373,7 @@ function showPage(index) {
       sourceLink.removeAttribute('rel');
     }
   }
+  relatedSourceActions.sync();
   openVerse.hidden = !scene.image;
   previous.disabled = index === 0;
   next.disabled = index === pages.length - 1;

@@ -386,6 +386,7 @@ function restoreOwnedCaptionViewport(){
  ownedCaptionStyles.clear();ownedCaptionElement=null;
 }
 function syncOwnedCaptionViewport(){
+ if(pages[current]?.scene==='S10'){restoreOwnedCaptionViewport();restoreS19CaptionViewport();syncS10ReadingViewports();return;}restoreS10ReadingViewports();
  if(pages[current]?.scene==='S19'){restoreOwnedCaptionViewport();syncS19CaptionViewport();return;}restoreS19CaptionViewport();
  let parentDocument;try{if(window.parent===window)return;parentDocument=window.parent.document;}catch{return;}
  const scene=pages[current]?.scene,landscape=innerWidth>innerHeight,short=landscape&&innerHeight<=380;
@@ -467,6 +468,56 @@ function syncS19CaptionViewport(){
 }
 window.addEventListener('pagehide',restoreS19CaptionViewport);
 
+// The decoded S10 illustration keeps narration and scripture in their
+// original scroll hosts at the original font sizes. The narrow source lane
+// uses only the real gap between the fixed scripture cue and Pure button.
+const s10ReadingOwners=new Map();let s10ReadingCue='',s10ReadingProfile='',s10ReadingConnected=true;
+function s10ReadingKeydown(event){if(s10ReadingOwners.has(event.currentTarget)&&['PageUp','PageDown'].includes(event.key))event.stopPropagation();}
+function restoreS10ReadingViewports(){
+ for(const[e,r]of s10ReadingOwners){
+  for(const[name,saved]of r.styles){if(saved.value)e.style.setProperty(name,saved.value,saved.priority);else e.style.removeProperty(name);}
+  if(r.tab.present)e.setAttribute('tabindex',r.tab.value);else e.removeAttribute('tabindex');
+  e.removeEventListener('keydown',s10ReadingKeydown);e.scrollTop=r.cue===String(current)?r.scroll:0;
+  if(!r.hadStyle&&!e.style.length)e.removeAttribute('style');
+ }
+ s10ReadingOwners.clear();s10ReadingCue='';s10ReadingProfile='';
+}
+function ownS10ReadingHost(e,values){
+ let r=s10ReadingOwners.get(e);
+ if(!r){r={styles:new Map(),tab:{present:e.hasAttribute('tabindex'),value:e.getAttribute('tabindex')},hadStyle:e.hasAttribute('style'),scroll:e.scrollTop,cue:String(current)};s10ReadingOwners.set(e,r);e.setAttribute('tabindex','0');e.addEventListener('keydown',s10ReadingKeydown);}
+ for(const[name,value]of Object.entries(values)){if(!r.styles.has(name))r.styles.set(name,{value:e.style.getPropertyValue(name),priority:e.style.getPropertyPriority(name)});if(e.style.getPropertyValue(name)!==value)e.style.setProperty(name,value);}
+}
+function restoreS10SourceHosts(){
+ for(const[e,r]of [...s10ReadingOwners])if(e.id==='ag-scripture-preview'||e.id==='ag-sheet-verse'||e.matches('.verse-body')){for(const[name,saved]of r.styles){if(saved.value)e.style.setProperty(name,saved.value,saved.priority);else e.style.removeProperty(name);}if(r.tab.present)e.setAttribute('tabindex',r.tab.value);else e.removeAttribute('tabindex');e.removeEventListener('keydown',s10ReadingKeydown);e.scrollTop=r.cue===String(current)?r.scroll:0;if(!r.hadStyle&&!e.style.length)e.removeAttribute('style');s10ReadingOwners.delete(e);}
+}
+function syncS10ReadingViewports(){
+ let doc=document,embedded=false,pure=false;try{if(parent!==window){doc=parent.document;embedded=true;pure=doc.body.dataset.pure==='true';}}catch{restoreS10ReadingViewports();return;}
+ const active=s10ReadingConnected&&pages[current]?.scene==='S10'&&innerWidth>innerHeight&&scenePanel.classList.contains('has-wide-art')&&!wideArt.hidden&&wideArt.complete&&wideArt.naturalWidth>0&&!pure&&!$('.page').classList.contains('reader-subtitles-hidden');
+ if(!active){restoreS10ReadingViewports();return;}
+ const profile=[embedded,innerWidth,innerHeight,activeLang].join('|');if(s10ReadingCue!==String(current)||s10ReadingProfile!==profile){restoreS10ReadingViewports();s10ReadingCue=String(current);s10ReadingProfile=profile;}
+ const cap=doc.getElementById(embedded?'ag-caption-content':'caption');
+ if(cap?.getClientRects().length){
+  const view=doc.defaultView,style=view.getComputedStyle(cap),body=view.getComputedStyle(cap.querySelector('p')||cap),line=parseFloat(body.lineHeight)||parseFloat(body.fontSize)*1.4,padding=(parseFloat(style.paddingTop)||0)+(parseFloat(style.paddingBottom)||0),border=(parseFloat(style.borderTopWidth)||0)+(parseFloat(style.borderBottomWidth)||0);
+  const rows=innerHeight<=380?1:innerHeight<=520?2:3;if(innerHeight<=520||cap.scrollHeight>line*rows+padding+border+.5)ownS10ReadingHost(cap,{'max-height':(line*rows+(style.boxSizing==='border-box'?padding+border:0)).toFixed(3)+'px','overflow-y':'auto','overscroll-behavior':'contain'});
+ }
+ if(innerHeight>520)return;
+ const host=embedded?doc.getElementById('ag-scripture-preview'):doc.querySelector('.verse-body');
+ if(!host?.getClientRects().length){restoreS10SourceHosts();return;}
+ const style=doc.defaultView.getComputedStyle(embedded?host:host.querySelector('#verse')||host),line=parseFloat(style.lineHeight)||parseFloat(style.fontSize)*1.7;
+ const values={'max-height':line.toFixed(3)+'px','overflow-y':'auto','overscroll-behavior':'contain'};
+ if(embedded){
+  const cue=doc.querySelector('.ag-scripture-cue'),pureButton=doc.getElementById('ag-pure-toggle');
+  if(!cue?.getClientRects().length||!pureButton?.getClientRects().length){restoreS10SourceHosts();return;}
+  const c=cue.getBoundingClientRect(),p=pureButton.getBoundingClientRect(),left=c.right+8,width=p.left-8-left;
+  if(width<100){restoreS10SourceHosts();return;}
+  Object.assign(values,{'display':'block','-webkit-line-clamp':'unset','position':'fixed','left':left.toFixed(3)+'px','right':'auto','top':c.top.toFixed(3)+'px','width':width.toFixed(3)+'px','max-width':'none','margin':'0px'});
+  const modal=doc.getElementById('ag-sheet-verse');if(modal)ownS10ReadingHost(modal,{});
+ }
+ ownS10ReadingHost(host,values);
+}
+window.addEventListener('pagehide',()=>{s10ReadingConnected=false;restoreS10ReadingViewports();});
+window.addEventListener('pageshow',()=>{s10ReadingConnected=true;queueDocumentControlSpace();});
+
 // The decoded S19 plate owns its reviewed image-relative labels. Link the
 // coordinator's translation to its live variables, then cancel only that shift.
 // This also handles a reset that clears the variables after a numeric translate.
@@ -475,9 +526,9 @@ window.addEventListener('pagehide',restoreS19CaptionViewport);
  syntax.setProperty('translate','var(--reader-label-shift-x, 0px) var(--reader-label-shift-y, 0px)');
  const live=syntax.getPropertyValue('translate'),style=document.createElement('style');
  style.id='mindfulness-s19-derived-placement';style.disabled=true;
- style.textContent='.page[data-scene="S19"] .scene.has-wide-art #art-overlays > .art-overlay{transform:translate(calc(0px - var(--reader-label-shift-x,0px)),calc(0px - var(--reader-label-shift-y,0px))) !important;}';
+ style.textContent='.page:is([data-scene="S10"],[data-scene="S19"]) .scene.has-wide-art #art-overlays > .art-overlay{transform:translate(calc(0px - var(--reader-label-shift-x,0px)),calc(0px - var(--reader-label-shift-y,0px))) !important;}';
  document.head.append(style);
- let queued=false;
+ let queued=false,frame=0,connected=false;
  function restore(){
   style.disabled=true;
   for(const[e,r]of linked){
@@ -489,8 +540,9 @@ window.addEventListener('pagehide',restoreS19CaptionViewport);
   linked.clear();
  }
  function sync(){
-  let pure=false;try{pure=parent!==window&&parent.location.origin===location.origin&&parent.document.body.dataset.pure==='true';}catch{}
-  const active=pages[current]?.scene==='S19'&&scenePanel.classList.contains('has-wide-art')&&!wideArt.hidden&&wideArt.complete&&wideArt.naturalWidth>0&&!pure;
+  if(pages[current]?.scene==='S10')syncS10ReadingViewports();
+  let pure=pages[current]?.scene==='S10'&&$('.page').classList.contains('reader-subtitles-hidden');try{pure=pure||(parent!==window&&parent.location.origin===location.origin&&parent.document.body.dataset.pure==='true');}catch{}
+  const active=['S10','S19'].includes(pages[current]?.scene)&&(pages[current]?.scene!=='S10'||innerWidth>innerHeight)&&scenePanel.classList.contains('has-wide-art')&&!wideArt.hidden&&wideArt.complete&&wideArt.naturalWidth>0&&!pure;
   if(!active){restore();return;}
   style.disabled=false;
   const layer=$('#art-overlays');
@@ -506,14 +558,14 @@ window.addEventListener('pagehide',restoreS19CaptionViewport);
    if(e.style.getPropertyValue('translate')!==live||e.style.getPropertyPriority('translate')!=='important')e.style.setProperty('translate',live,'important');
   }
  }
- function schedule(){if(queued)return;queued=true;requestAnimationFrame(()=>{queued=false;sync();});}
- function cleanup(){for(const o of observers)o.disconnect();observers.length=0;restore();}
+ function schedule(){if(!connected||queued)return;queued=true;frame=requestAnimationFrame(()=>{frame=0;queued=false;if(connected)sync();});}
+ function cleanup(){connected=false;if(frame)cancelAnimationFrame(frame);frame=0;queued=false;for(const o of observers)o.disconnect();observers.length=0;restore();}
  function reconnect(){
-  cleanup();
+  cleanup();connected=true;
   const scene=new MutationObserver(schedule);scene.observe(document.querySelector('.page'),{attributes:true,attributeFilter:['data-scene','class'],childList:true,subtree:true});observers.push(scene);
   const image=new MutationObserver(schedule);image.observe(wideArt,{attributes:true,attributeFilter:['src','hidden']});observers.push(image);
   const labels=new MutationObserver(schedule);labels.observe($('#art-overlays'),{attributes:true,attributeFilter:['style'],childList:true,subtree:true});observers.push(labels);
-  try{if(parent!==window&&parent.location.origin===location.origin){const mode=new MutationObserver(()=>{schedule();if(pages[current]?.scene==='S19')queueDocumentControlSpace();});mode.observe(parent.document.body,{attributes:true,attributeFilter:['data-pure']});observers.push(mode);}}catch{}
+  try{if(parent!==window&&parent.location.origin===location.origin){const mode=new MutationObserver(()=>{schedule();if(['S10','S19'].includes(pages[current]?.scene))queueDocumentControlSpace();});mode.observe(parent.document.body,{attributes:true,attributeFilter:['data-pure']});observers.push(mode);}}catch{}
   schedule();
  }
  wideArt.addEventListener('error',schedule);window.addEventListener('resize',schedule);window.visualViewport?.addEventListener('resize',schedule);

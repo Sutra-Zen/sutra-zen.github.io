@@ -1,0 +1,1005 @@
+{
+  "schema": 1,
+  "bookId": "iddhipada",
+  "newlyRedrawnArtworkCount": 9,
+  "retainedNativeCandidateGenerations": 19,
+  "deliveryRecipe": {
+    "convert": "RGB",
+    "integerCropCoordinateConvention": "left,top,right-exclusive,bottom-exclusive",
+    "resize": [
+      2612,
+      1080
+    ],
+    "resampling": "Pillow.Image.Resampling.LANCZOS",
+    "UnsharpMask": {
+      "radius": 0.8,
+      "percent": 40,
+      "threshold": 2
+    },
+    "JPEG": {
+      "quality": 90,
+      "progressive": true,
+      "subsampling": 0,
+      "optimize": true
+    }
+  },
+  "disclosure": "2612×1080 is resampled delivery, not native generation resolution. Native selected paintings have actual1951×806 or1928×816 dimensions. JPEG90 progressive444 is lossy. Review sheets are review derivatives, not generation native files.",
+  "sourceAssetsImmutable": true,
+  "geometryArtifacts": [
+    {
+      "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/main-run1/layout-final-v5.json",
+      "sha256": "7ccd0e39540cc7911192bb8334d41f4f5b4d376df3d6db712188bf548fcc8bac"
+    },
+    {
+      "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/S02-S04-run1/layout.json",
+      "sha256": "2b1c8c34fb315a0343cec2ef14b850a25c0323d03503c6754df99ae02b552963"
+    },
+    {
+      "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/S02-S04-run1/critical-regions.json",
+      "sha256": "fc9381828df29849f768278073243903ac58a8fa2de83e04393545920b6cb46f"
+    }
+  ],
+  "artworks": [
+    {
+      "scene": "S01",
+      "selectedRevision": 6,
+      "source": {
+        "scene": "S01",
+        "path": "/workspace/sutrazen-map/iddhipada/assets/S01.webp",
+        "sha256": "48175f1e92133f0ab59319fa3decf50a88d65d57b863a7c3280fcfd5316ef36a",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "byteExactHEAD": true
+      },
+      "nativeToolOutput": "/workspace/generated_images/exec-f0982200-0e38-48b4-99ee-ec484f574799.png",
+      "native": {
+        "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/main-run1/S01-r6.native.png",
+        "sha256": "fb4793f0a601af08dacac6c16e291c1a83f601d608925b6068dadf68b6e33822",
+        "dimensions": [
+          1951,
+          806
+        ]
+      },
+      "exactSelectedRequestOrPrompt": {
+        "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/main-run1/S01-r6.request.json",
+        "sha256": "b7688558aa597bbd31f2795750f888e5d523f7057e390f48a00d6cd1c7cf69da"
+      },
+      "references": [
+        {
+          "path": "/workspace/artifacts/iddhipada-multilingual-corrections/art/main-run1/S01-r5.native.png",
+          "sha256": "061b01c5f297a74cadcf44d56552d0d84145eab239533b0b9d7ac0f69fd8e7d2",
+          "dimensions": [
+            1951,
+            806
+          ]
+        },
+        {
+          "path": "/workspace/sutrazen-map/iddhipada/assets/S01.webp",
+          "sha256": "48175f1e92133f0ab59319fa3decf50a88d65d57b863a7c3280fcfd5316ef36a",
+          "dimensions": [
+            1672,
+            941
+          ]
+        }
+      ],
+      "delivery": {
+        "path": "/workspace/sutrazen-map/iddhipada/book/images/wide/S01-wide-v3.jpg",
+        "sha256": "38a0fe5386e9ebaf1c78d29cfd8256771e0014137b841d29ce3ba60ae339ebe8",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 1395760
+      },
+      "integerCropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "selectedProvenance": {
+        "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/main-run1/S01-r6.provenance.json",
+        "sha256": "e02bdcb33cdb48c070982f00afbcca123e1533d616c0c4f4368fc8f911583d2a"
+      },
+      "renderedArtworkAltHant": "四格船行故事：小貓吃力划著載有鐵球的小船，接著在四面彩帆下合掌，鐵球先泛起金光，再燒得通紅，最後小貓安靜坐看輕柔木棉飄起。",
+      "artOwnerReview": {
+        "status": "accepted after personally viewing selected native painting and final full+central review sheet; browser typography/layout requires separate QA",
+        "fullAndCentralReviewSheet": {
+          "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/main-run1/S01-r6.review-sheet.jpg",
+          "sha256": "f02c5a5160b07d741e4fbd6b1e472c499caef4c3e59bef11ec1f7454875df365"
+        },
+        "mainActors": "all complete visible heads/ears/paws, meaningful held props and S08firsttail checked inside centered original-aspect frame; native panel crops and ambient hull/reflections retain original storytelling structure"
+      },
+      "rasterTextInventory": {
+        "sourceTerms": [
+          "欲",
+          "勤",
+          "心",
+          "觀"
+        ],
+        "occurrences": 12,
+        "newMaterial": "12cleanemptycoloredsailcanvasregions",
+        "htmlRequired": true,
+        "actualMaterialPolygons": "/workspace/artifacts/iddhipada-multilingual-corrections/art/main-run1/layout-final-v3.json"
+      },
+      "semanticCorrection": {
+        "source": "rootverifiedrawP10–12andoriginalthirdpanel",
+        "thirdSphere": "solidredhotiron, notwhitecotton",
+        "earlierIncorrectCandidateRetained": true
+      }
+    },
+    {
+      "scene": "S02",
+      "selectedRevision": 2,
+      "source": {
+        "scene": "S02",
+        "path": "/workspace/sutrazen-map/iddhipada/assets/S02.webp",
+        "sha256": "4659aa6fa66a062ff598ba55ed0513686f33c90567e9020dc8006a146e81c795",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "byteExactHEAD": true
+      },
+      "nativeToolOutput": "/workspace/generated_images/exec-b52543ad-eb76-4d1d-98f2-59cf350c8877.png",
+      "native": {
+        "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/S02-S04-run1/S02-native-v2.png",
+        "sha256": "b98b2977a547edb9b4909ce9f8f71dbd76397909f07a39a0bd110b7ea2d92b13",
+        "dimensions": [
+          1928,
+          816
+        ]
+      },
+      "exactSelectedRequestOrPrompt": {
+        "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/S02-S04-run1/S02-prompt-v2.txt",
+        "sha256": "dbf1965abf0696e89de7f01f1ddb11499e015ba8d1a3b01a8ba9763109340d4c"
+      },
+      "references": [
+        {
+          "path": "/workspace/generated_images/exec-cf81920d-d741-4f0e-991a-f378d492eee0.png",
+          "sha256": "36960094f9a8faf51efa338315da97e6a33b87bf31a4c721720511af7048fbaf"
+        },
+        {
+          "path": "/workspace/sutrazen-map/iddhipada/assets/S02.webp",
+          "sha256": "4659aa6fa66a062ff598ba55ed0513686f33c90567e9020dc8006a146e81c795"
+        },
+        {
+          "path": "/workspace/sutrazen-map/right-effort/book/images/wide/S02-wide.jpg",
+          "sha256": "d984e28cf9eb8cd38efd7603687ca8ebc79c45771c0ac8a636927ae5c4e5c065"
+        }
+      ],
+      "delivery": {
+        "path": "/workspace/sutrazen-map/iddhipada/book/images/wide/S02-wide.jpg",
+        "sha256": "ced3c678e42ec19655d794746d9a7ecce94ee2994446807f0a5944e16d4e315b",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 1200956
+      },
+      "integerCropXYXY": [
+        0,
+        9,
+        1928,
+        806
+      ],
+      "selectedProvenance": {
+        "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/S02-S04-run1/S02-provenance.json",
+        "sha256": "2ae3d86e9c463a7aa070fe00b524e08ae54fa896653854a67c0777cea25737c6"
+      },
+      "renderedArtworkAltHant": "小貓站在船首，一掌放在發光的胸口，一掌扶著船緣，抬頭看星空；燈籠與行囊放在船上。",
+      "artOwnerReview": {
+        "status": "accepted after personally viewing selected native painting and final full+central review sheet; browser typography/layout requires separate QA",
+        "fullAndCentralReviewSheet": {
+          "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/main-run1/S02.review-sheet.jpg",
+          "sha256": "511d7a335ab1b848fb968b8e229b416b7b9671e8ef6ec0693612bf8687fc9ab5"
+        },
+        "mainActors": "all complete visible heads/ears/paws, meaningful held props and S08firsttail checked inside centered original-aspect frame; native panel crops and ambient hull/reflections retain original storytelling structure"
+      },
+      "rasterTextInventory": {
+        "sourceBakedTerms": []
+      }
+    },
+    {
+      "scene": "S03",
+      "selectedRevision": 2,
+      "source": {
+        "scene": "S03",
+        "path": "/workspace/sutrazen-map/iddhipada/assets/S03.webp",
+        "sha256": "bc84006b8b688c6694c46f2639c8b7bab5248006673dcd73d52d43f1d46d0d55",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "byteExactHEAD": true
+      },
+      "nativeToolOutput": "/workspace/generated_images/exec-001d61ce-a241-4f27-9431-215130297637.png",
+      "native": {
+        "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/S03-footer-candidate/S03-native-r1.png",
+        "sha256": "b77df8fc55eb45e97300d652ff82d49f5a879f8fa487e8ad434b86e8fddc289a",
+        "dimensions": [
+          1951,
+          806
+        ]
+      },
+      "exactSelectedRequestOrPrompt": {
+        "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/S03-footer-candidate/request.json",
+        "sha256": "cfca0b4869c731181e3685c3efb6843ccadd3fec7d7526ce62c0c9ad3e44d678"
+      },
+      "references": [
+        {
+          "path": "/workspace/sutrazen-map/iddhipada/book/images/wide/S03-wide.jpg",
+          "sha256": "79fcc5835770823e95e913256f6e52ca03c6a872bae8355bc594d5f524969308"
+        }
+      ],
+      "delivery": {
+        "path": "/workspace/sutrazen-map/iddhipada/book/images/wide/S03-wide-v2.jpg",
+        "sha256": "63ccd24e09fda2bdf36fe8da4fb3b4ba22304dcf4c6534580ae1bccd3d7c393d",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 1441391
+      },
+      "integerCropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "selectedProvenance": {
+        "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/S03-footer-candidate/provenance-r1.json",
+        "sha256": "4ec33d553d44e6c6c3f6236e42c3e42517fed838fae7a2fc8c2dc209b65a867a"
+      },
+      "renderedArtworkAltHant": "日出的湖上，小貓坐在木船中，兩掌各握船槳，向前划行。",
+      "artOwnerReview": {
+        "status": "Root personally opened and accepted selected full delivery and actual centered original-aspect crop; runtime typography/controls verified separately.",
+        "receipt": {
+          "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/root-S03-footer-art-review.json",
+          "sha256": "e4364fb550d3885093844541d17dccb5a842f1e6a2c477198a3ccbb1a1ef8d8c"
+        },
+        "criticalGeometry": {
+          "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/S03-footer-candidate/layout-r1.json",
+          "sha256": "542da2672bd608c56da63bcc82748043b21405328fedc09313eb921222518137"
+        }
+      },
+      "rasterTextInventory": {
+        "sourceBakedTerms": []
+      },
+      "previousSelectionRetained": {
+        "scene": "S03",
+        "selectedRevision": 1,
+        "source": {
+          "scene": "S03",
+          "path": "/workspace/sutrazen-map/iddhipada/assets/S03.webp",
+          "sha256": "bc84006b8b688c6694c46f2639c8b7bab5248006673dcd73d52d43f1d46d0d55",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "byteExactHEAD": true
+        },
+        "nativeToolOutput": "/workspace/generated_images/exec-4c7014f7-4e34-43ab-8c0b-3acb4e478d8d.png",
+        "native": {
+          "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/S02-S04-run1/S03-native-v1.png",
+          "sha256": "84992b353ffaa7bc913ade399124d5745e35fc16252d5393ca99dc35aaf0505b",
+          "dimensions": [
+            1928,
+            816
+          ]
+        },
+        "exactSelectedRequestOrPrompt": {
+          "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/S02-S04-run1/S03-prompt.txt",
+          "sha256": "65acb3423531ae29b7b928e3efad671f3e12e9c303d0f6b8fd73412a20569b0c"
+        },
+        "references": [
+          {
+            "path": "/workspace/sutrazen-map/iddhipada/assets/S03.webp",
+            "sha256": "bc84006b8b688c6694c46f2639c8b7bab5248006673dcd73d52d43f1d46d0d55"
+          },
+          {
+            "path": "/workspace/sutrazen-map/anapana/book/images/wide/S04-wide.jpg",
+            "sha256": "60edae8003cb9fb6d0101b00771c6df2704de9eedf6215f9c7e74e6ef97ea868"
+          },
+          {
+            "path": "/workspace/sutrazen-map/right-effort/book/images/wide/S02-wide.jpg",
+            "sha256": "d984e28cf9eb8cd38efd7603687ca8ebc79c45771c0ac8a636927ae5c4e5c065"
+          }
+        ],
+        "delivery": {
+          "path": "/workspace/sutrazen-map/iddhipada/book/images/wide/S03-wide.jpg",
+          "sha256": "79fcc5835770823e95e913256f6e52ca03c6a872bae8355bc594d5f524969308",
+          "dimensions": [
+            2612,
+            1080
+          ],
+          "bytes": 1499670
+        },
+        "integerCropXYXY": [
+          0,
+          9,
+          1928,
+          806
+        ],
+        "selectedProvenance": {
+          "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/S02-S04-run1/S03-provenance.json",
+          "sha256": "9754600f121cd1a5a1cf3ab7bcb0e59a0238313cc484db1f2f1c1a290587928a"
+        },
+        "renderedArtworkAltHant": "日出的湖上，小貓坐在木船中，兩掌各握船槳，向前划行。",
+        "artOwnerReview": {
+          "status": "accepted after personally viewing selected native painting and final full+central review sheet; browser typography/layout requires separate QA",
+          "fullAndCentralReviewSheet": {
+            "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/main-run1/S03.review-sheet.jpg",
+            "sha256": "450c3e69c99ba98ad8ed3b53e7801bc7138f4eefc1121031b5c9f261418b8831"
+          },
+          "mainActors": "all complete visible heads/ears/paws, meaningful held props and S08firsttail checked inside centered original-aspect frame; native panel crops and ambient hull/reflections retain original storytelling structure"
+        },
+        "rasterTextInventory": {
+          "sourceBakedTerms": []
+        }
+      },
+      "selectedNativeGeneration": 1
+    },
+    {
+      "scene": "S04",
+      "selectedRevision": 1,
+      "source": {
+        "scene": "S04",
+        "path": "/workspace/sutrazen-map/iddhipada/assets/S04.webp",
+        "sha256": "198f901b16b723ef4be82c62b86d000cb73c738fd61d6fdc51d191fef2be1d94",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "byteExactHEAD": true
+      },
+      "nativeToolOutput": "/workspace/generated_images/exec-35d60acc-1bc5-4306-826d-c1321260be5a.png",
+      "native": {
+        "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/S02-S04-run1/S04-native-v1.png",
+        "sha256": "79f10f53bc646550c6b63a6696767d6d2ca3b4b61f0cccda10d3c8d133bac0e1",
+        "dimensions": [
+          1928,
+          816
+        ]
+      },
+      "exactSelectedRequestOrPrompt": {
+        "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/S02-S04-run1/S04-prompt.txt",
+        "sha256": "710e1294a9b97222959424e986b56ac48c890949f080e8b620acc20daa270e6f"
+      },
+      "references": [
+        {
+          "path": "/workspace/sutrazen-map/iddhipada/assets/S04.webp",
+          "sha256": "198f901b16b723ef4be82c62b86d000cb73c738fd61d6fdc51d191fef2be1d94"
+        },
+        {
+          "path": "/workspace/sutrazen-map/anapana/book/images/wide/S04-wide.jpg",
+          "sha256": "60edae8003cb9fb6d0101b00771c6df2704de9eedf6215f9c7e74e6ef97ea868"
+        },
+        {
+          "path": "/workspace/sutrazen-map/right-effort/book/images/wide/S02-wide.jpg",
+          "sha256": "d984e28cf9eb8cd38efd7603687ca8ebc79c45771c0ac8a636927ae5c4e5c065"
+        }
+      ],
+      "delivery": {
+        "path": "/workspace/sutrazen-map/iddhipada/book/images/wide/S04-wide.jpg",
+        "sha256": "98ca61f777d38d92d96120912b5bee2803add798ec7c6f3d5e97466ca6589215",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 1416306
+      },
+      "integerCropXYXY": [
+        0,
+        9,
+        1928,
+        806
+      ],
+      "selectedProvenance": {
+        "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/S02-S04-run1/S04-provenance.json",
+        "sha256": "a855ad2b8700347b26ed2e62a41cfdc37531d97f0eb137e47cd732bcd0c81c66"
+      },
+      "renderedArtworkAltHant": "小貓在木船中安靜端坐，燈籠與行囊在身旁，周圍環繞金色光罩，平靜的湖水映出倒影。",
+      "artOwnerReview": {
+        "status": "accepted after personally viewing selected native painting and final full+central review sheet; browser typography/layout requires separate QA",
+        "fullAndCentralReviewSheet": {
+          "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/main-run1/S04.review-sheet.jpg",
+          "sha256": "69cec96ceb3154857abdf4f176aa27328fce636bc1389b3b03e712fb3306218f"
+        },
+        "mainActors": "all complete visible heads/ears/paws, meaningful held props and S08firsttail checked inside centered original-aspect frame; native panel crops and ambient hull/reflections retain original storytelling structure"
+      },
+      "rasterTextInventory": {
+        "sourceBakedTerms": []
+      }
+    },
+    {
+      "scene": "S05",
+      "selectedRevision": 2,
+      "source": {
+        "scene": "S05",
+        "path": "/workspace/sutrazen-map/iddhipada/assets/S05.webp",
+        "sha256": "8f2ac9674eb0c48ff24b09fc784deb8de9cbfc09fc1a4d3544a8e3ec24e14cfe",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "byteExactHEAD": true
+      },
+      "nativeToolOutput": "/workspace/generated_images/exec-d2026039-0e17-4f0b-9101-02a0c66bd2bc.png",
+      "native": {
+        "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/main-run1/S05-r2.native.png",
+        "sha256": "fc0384876db8a3f2f74f5bc97ebddd85e9413c92602d8ca46589c314e29399ca",
+        "dimensions": [
+          1951,
+          806
+        ]
+      },
+      "exactSelectedRequestOrPrompt": {
+        "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/main-run1/S05-r2.request.json",
+        "sha256": "1af888527fe3f2b307e8c93cb8175f67fe9bc9c20de36105fb720c1939fa7c3e"
+      },
+      "references": [
+        {
+          "path": "/workspace/generated_images/exec-a2f0c52d-234c-4e48-b687-c230de41279b.png",
+          "sha256": "245243d8481f22fa4d8a45c00030ce79c7ff901bfdc5d62259212cad0afc0c2b",
+          "dimensions": [
+            1951,
+            806
+          ]
+        }
+      ],
+      "delivery": {
+        "path": "/workspace/sutrazen-map/iddhipada/book/images/wide/S05-wide.jpg",
+        "sha256": "4f7f3103500d71a1c98e3ec1a0dfbef2d35d3d94c7a51b99144397c6b521def7",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 1302896
+      },
+      "integerCropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "selectedProvenance": {
+        "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/main-run1/generation-manifest.json",
+        "sha256": "9e0a04c4a72a14d21221ee66f15c37180f52c54c9e015a88a94dc646fe1ec29a"
+      },
+      "renderedArtworkAltHant": "小貓伏在木船邊，一隻前掌提著船外的燈籠，另一隻扶著船緣，凝望燈光照亮的水中魚群。",
+      "artOwnerReview": {
+        "status": "accepted after personally viewing selected native painting and final full+central review sheet; browser typography/layout requires separate QA",
+        "fullAndCentralReviewSheet": {
+          "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/main-run1/S05.review-sheet.jpg",
+          "sha256": "a4cbd8a1c6fe3605b8805d8aa31bdf9f7394f2c37f9cb4d6881e6a8a60edf3ab"
+        },
+        "mainActors": "all complete visible heads/ears/paws, meaningful held props and S08firsttail checked inside centered original-aspect frame; native panel crops and ambient hull/reflections retain original storytelling structure"
+      },
+      "rasterTextInventory": {
+        "sourceBakedTerms": []
+      }
+    },
+    {
+      "scene": "S06",
+      "selectedRevision": 2,
+      "source": {
+        "scene": "S06",
+        "path": "/workspace/sutrazen-map/iddhipada/assets/S06.webp",
+        "sha256": "835d8e0494143817d59ecfc6728a5cb57d34b9a25a48c7dd1476a9fa06d0913d",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "byteExactHEAD": true
+      },
+      "nativeToolOutput": "/workspace/generated_images/exec-d83eb716-6739-4f2c-851c-325acdc3e6f8.png",
+      "native": {
+        "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/S06-footer-candidate/S06-native-r6.png",
+        "sha256": "fd371abdceacf2933ec188cb4e19650406860c53da11eff29b17ce33513ef7ea",
+        "dimensions": [
+          1951,
+          806
+        ]
+      },
+      "exactSelectedRequestOrPrompt": {
+        "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/S06-footer-candidate/request-r6.json",
+        "sha256": "8cb8e28f5ea583efd0c3f02662d4d9bf52f3e18ab4b655e860ac4ad33202dbcd"
+      },
+      "references": [
+        {
+          "path": "/workspace/artifacts/iddhipada-multilingual-corrections/art/S06-footer-candidate/S06-wide-v2-r4-candidate.jpg",
+          "sha256": "95ba60bb2b854b38479b22e80b93e26f2c845b6f966f075d7d5bd7a4c14bb4fe"
+        }
+      ],
+      "delivery": {
+        "path": "/workspace/sutrazen-map/iddhipada/book/images/wide/S06-wide-v2.jpg",
+        "sha256": "ca89e842798a7d3d304ddb7f7016479f148dd5fb739286fe4096b42ee45eb93e",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 1344155
+      },
+      "integerCropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "selectedProvenance": {
+        "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/S06-footer-candidate/provenance-r6.json",
+        "sha256": "e071ea47a679f8f59dc1cd16ab6b5b6a31727a3c776934eda2b510f747088a96"
+      },
+      "renderedArtworkAltHant": "四格畫面分別呈現小貓懶散伏船、用力拉帆索、蜷睡船上，以及被毛線球與蜻蜓吸引而探出船緣。",
+      "artOwnerReview": {
+        "status": "Root personally opened and accepted selected full delivery and actual centered original-aspect crop; runtime typography/controls verified separately.",
+        "receipt": {
+          "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/root-S06-footer-art-review.json",
+          "sha256": "7396d6f106bb0ba8dce1908efa8753794a9f8aba35802db19b858912f2154764"
+        },
+        "criticalGeometry": {
+          "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/S06-footer-candidate/layout-r6.json",
+          "sha256": "2b80b39809fa5d91b0fd2ca2b59e56ea8ec3fb7361d81ad0a532d8b55569a2e7"
+        }
+      },
+      "rasterTextInventory": {
+        "sourceBakedTerms": []
+      },
+      "previousSelectionRetained": {
+        "scene": "S06",
+        "selectedRevision": 1,
+        "source": {
+          "scene": "S06",
+          "path": "/workspace/sutrazen-map/iddhipada/assets/S06.webp",
+          "sha256": "835d8e0494143817d59ecfc6728a5cb57d34b9a25a48c7dd1476a9fa06d0913d",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "byteExactHEAD": true
+        },
+        "nativeToolOutput": "/workspace/generated_images/exec-7cc64995-c54a-4df9-8ff5-322e646cfe2b.png",
+        "native": {
+          "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/main-run1/S06-r1.native.png",
+          "sha256": "c64f3b9bc215bd0136fd09195a480778afb1e5062b80f1ed33fd733a17c52950",
+          "dimensions": [
+            1951,
+            806
+          ]
+        },
+        "exactSelectedRequestOrPrompt": {
+          "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/main-run1/S06-r1.request.json",
+          "sha256": "cdad46b31a08e4b3f4e4a83b677ea9ed0be81405df0100a8a6fde1f09e50b284"
+        },
+        "references": [
+          {
+            "path": "/workspace/artifacts/iddhipada-multilingual-corrections/art/main-run1/S06-r1.composition-guide.png",
+            "sha256": "4ca7fdb1b6e8d58e29fa0352376a6b04112eca0f6b5c511206c4785a5fda7782",
+            "dimensions": [
+              1951,
+              806
+            ]
+          },
+          {
+            "path": "/workspace/sutrazen-map/right-effort/book/images/wide/S02-wide.jpg",
+            "sha256": "d984e28cf9eb8cd38efd7603687ca8ebc79c45771c0ac8a636927ae5c4e5c065",
+            "dimensions": [
+              2612,
+              1080
+            ]
+          },
+          {
+            "path": "/workspace/sutrazen-map/anapana/book/images/wide/S04-wide.jpg",
+            "sha256": "60edae8003cb9fb6d0101b00771c6df2704de9eedf6215f9c7e74e6ef97ea868",
+            "dimensions": [
+              2612,
+              1080
+            ]
+          }
+        ],
+        "delivery": {
+          "path": "/workspace/sutrazen-map/iddhipada/book/images/wide/S06-wide.jpg",
+          "sha256": "cf36ce6336e7cac8b1da1d940f9a84097db4d9658978fc2c85a1927b0e1de240",
+          "dimensions": [
+            2612,
+            1080
+          ],
+          "bytes": 1457662
+        },
+        "integerCropXYXY": [
+          1,
+          0,
+          1950,
+          806
+        ],
+        "selectedProvenance": {
+          "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/main-run1/generation-manifest.json",
+          "sha256": "9e0a04c4a72a14d21221ee66f15c37180f52c54c9e015a88a94dc646fe1ec29a"
+        },
+        "renderedArtworkAltHant": "四格畫面分別呈現小貓懶散伏船、用力拉帆索、蜷睡船上，以及被毛線球與蜻蜓吸引而探出船緣。",
+        "artOwnerReview": {
+          "status": "accepted after personally viewing selected native painting and final full+central review sheet; browser typography/layout requires separate QA",
+          "fullAndCentralReviewSheet": {
+            "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/main-run1/S06.review-sheet.jpg",
+            "sha256": "281ab87690ec9df593b57c404a84df3b090f9c8adb1611c5d7a2072dcc3af7f1"
+          },
+          "mainActors": "all complete visible heads/ears/paws, meaningful held props and S08firsttail checked inside centered original-aspect frame; native panel crops and ambient hull/reflections retain original storytelling structure"
+        },
+        "rasterTextInventory": {
+          "sourceBakedTerms": []
+        }
+      },
+      "selectedNativeGeneration": 6
+    },
+    {
+      "scene": "S07",
+      "selectedRevision": 1,
+      "source": {
+        "scene": "S07",
+        "path": "/workspace/sutrazen-map/iddhipada/assets/S07.webp",
+        "sha256": "97519f87ba6b0e214295880bebb00381c96bb1c57b3bb62312efa1e8239ea38e",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "byteExactHEAD": true
+      },
+      "nativeToolOutput": "/workspace/generated_images/exec-8d1c3076-01a5-4d9a-a352-49395cfbb4db.png",
+      "native": {
+        "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/main-run1/S07-r1.native.png",
+        "sha256": "693e67d0e1b5c651ebde48123b156686aef8cf972a0e79fc175b63f9834f67f1",
+        "dimensions": [
+          1951,
+          806
+        ]
+      },
+      "exactSelectedRequestOrPrompt": {
+        "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/main-run1/S07-r1.request.json",
+        "sha256": "97ca47d10a5da2900c271fd5cd2bc93a00018e708d96f7f3654e25ab7d0c7def"
+      },
+      "references": [
+        {
+          "path": "/workspace/artifacts/iddhipada-multilingual-corrections/art/main-run1/S07-r1.composition-guide.png",
+          "sha256": "7dba21a1e1eb87d248cf4828161deb9118aa892a5a75d8621426b545515e7dc0",
+          "dimensions": [
+            1951,
+            806
+          ]
+        },
+        {
+          "path": "/workspace/sutrazen-map/right-effort/book/images/wide/S02-wide.jpg",
+          "sha256": "d984e28cf9eb8cd38efd7603687ca8ebc79c45771c0ac8a636927ae5c4e5c065",
+          "dimensions": [
+            2612,
+            1080
+          ]
+        },
+        {
+          "path": "/workspace/sutrazen-map/anapana/book/images/wide/S04-wide.jpg",
+          "sha256": "60edae8003cb9fb6d0101b00771c6df2704de9eedf6215f9c7e74e6ef97ea868",
+          "dimensions": [
+            2612,
+            1080
+          ]
+        }
+      ],
+      "delivery": {
+        "path": "/workspace/sutrazen-map/iddhipada/book/images/wide/S07-wide.jpg",
+        "sha256": "1509ab95c9d2e7724ccc4986fe6d6fbaf865614fc929d41332c56173b502e28e",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 1532418
+      },
+      "integerCropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "selectedProvenance": {
+        "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/main-run1/generation-manifest.json",
+        "sha256": "9e0a04c4a72a14d21221ee66f15c37180f52c54c9e015a88a94dc646fe1ec29a"
+      },
+      "renderedArtworkAltHant": "小貓在船中端坐，胸口發出金光，光線向上向下延伸；左方日出、右方星夜，湖水映照兩岸。",
+      "artOwnerReview": {
+        "status": "accepted after personally viewing selected native painting and final full+central review sheet; browser typography/layout requires separate QA",
+        "fullAndCentralReviewSheet": {
+          "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/main-run1/S07.review-sheet.jpg",
+          "sha256": "0a33353a4545f59f90079d114d0e8d13c684ff66ecb62b59d8330adfd2b7838c"
+        },
+        "mainActors": "all complete visible heads/ears/paws, meaningful held props and S08firsttail checked inside centered original-aspect frame; native panel crops and ambient hull/reflections retain original storytelling structure"
+      },
+      "rasterTextInventory": {
+        "sourceBakedTerms": []
+      }
+    },
+    {
+      "scene": "S08",
+      "selectedRevision": 3,
+      "source": {
+        "scene": "S08",
+        "path": "/workspace/sutrazen-map/iddhipada/assets/S08.webp",
+        "sha256": "0545877ef14e6def2b300d1e0877ee7d53018a4fed7c590a508c327f9620228a",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "byteExactHEAD": true
+      },
+      "nativeToolOutput": "/workspace/generated_images/exec-f8f0c7e9-a6a9-4136-bf50-544230ff5b31.png",
+      "native": {
+        "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/main-run1/S08-r3.native.png",
+        "sha256": "8234a66a0a67986f3bf4294028cc7584592bd6aef12504ec6623bf01a808a7a8",
+        "dimensions": [
+          1951,
+          806
+        ]
+      },
+      "exactSelectedRequestOrPrompt": {
+        "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/main-run1/S08-r3.request.json",
+        "sha256": "3b18cd693cd277c5538687bf234755e3bbff6ae47c1bfb8fa2a109b99f471bce"
+      },
+      "references": [
+        {
+          "path": "/workspace/generated_images/exec-151cc891-5b19-4a7e-b6a8-5a217a8bd0e8.png",
+          "sha256": "cc40b049f7a174f7598d551bf92bb2bb62b1f897e3c636b5d2b3491411e54819",
+          "dimensions": [
+            1951,
+            806
+          ]
+        }
+      ],
+      "delivery": {
+        "path": "/workspace/sutrazen-map/iddhipada/book/images/wide/S08-wide-v2.jpg",
+        "sha256": "d261b3936e41536dafc95b250ecd45447fbd24327d2c627da614da00d30cbb50",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 1263239
+      },
+      "integerCropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "selectedProvenance": {
+        "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/main-run1/S08-r3.provenance.json",
+        "sha256": "968e9b5ffb148715b1bc63161a97853d22fca4e06ae9c6fe59e1b3dc2fe30b1b"
+      },
+      "renderedArtworkAltHant": "四個直格依序呈現仰望星空、持槳划船、靜坐映水，以及提燈觀魚的小貓。",
+      "artOwnerReview": {
+        "status": "accepted after personally viewing selected native painting and final full+central review sheet; browser typography/layout requires separate QA",
+        "fullAndCentralReviewSheet": {
+          "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/main-run1/S08-r3.review-sheet.jpg",
+          "sha256": "d72dd00b6012524cabba90017cc6b09d58b1576deb17bbe327ea0c47e600cbfb"
+        },
+        "mainActors": "all complete visible heads/ears/paws, meaningful held props and S08firsttail checked inside centered original-aspect frame; native panel crops and ambient hull/reflections retain original storytelling structure"
+      },
+      "rasterTextInventory": {
+        "sourceBakedTerms": [],
+        "existingHTMLTerms": [
+          "欲如意足",
+          "勤如意足",
+          "心如意足",
+          "觀如意足"
+        ],
+        "material": "existing floating HTML headings belong over actual sky, no paper speech fields or blank boards were invented"
+      }
+    },
+    {
+      "scene": "S09",
+      "selectedRevision": 2,
+      "source": {
+        "scene": "S09",
+        "path": "/workspace/sutrazen-map/iddhipada/assets/S09.webp",
+        "sha256": "713905c2196934028dbf1100a4a0bdf0e24eeb065c0e254a700a9f0c934cbf2e",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "byteExactHEAD": true
+      },
+      "nativeToolOutput": "/workspace/generated_images/exec-53a7cd66-67f5-4a9f-9fff-f0d837eb468d.png",
+      "native": {
+        "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/main-run1/S09-r2.native.png",
+        "sha256": "c9d6984803e19718de40642e087016ecbe8905c5f0c0eb72a5b8801e7affeade",
+        "dimensions": [
+          1951,
+          806
+        ]
+      },
+      "exactSelectedRequestOrPrompt": {
+        "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/main-run1/S09-r2.request.json",
+        "sha256": "4bbc02e5a189b059418b10c7f7c838e73f0e77554ffe8bd6da1493cc55d1b1a8"
+      },
+      "references": [
+        {
+          "path": "/workspace/generated_images/exec-17d4c6ec-c619-43d0-b5be-8bd35627ac1c.png",
+          "sha256": "2320684bc1f42514b0a804b5bc9b9cbc058247e47a368935592f5a783fb6f541",
+          "dimensions": [
+            1951,
+            806
+          ]
+        }
+      ],
+      "delivery": {
+        "path": "/workspace/sutrazen-map/iddhipada/book/images/wide/S09-wide.jpg",
+        "sha256": "365545c03fdbaee2d37325786d8af5602723a98a4513b5eae914ca71faa85888",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 1407107
+      },
+      "integerCropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "selectedProvenance": {
+        "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/main-run1/generation-manifest.json",
+        "sha256": "9e0a04c4a72a14d21221ee66f15c37180f52c54c9e015a88a94dc646fe1ec29a"
+      },
+      "renderedArtworkAltHant": "小貓離開繫在岸邊的木船，安靜走上開滿花的草地；小鹿在花樹下迎望，遠方太陽升起。",
+      "artOwnerReview": {
+        "status": "accepted after personally viewing selected native painting and final full+central review sheet; browser typography/layout requires separate QA",
+        "fullAndCentralReviewSheet": {
+          "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/art/main-run1/S09.review-sheet.jpg",
+          "sha256": "1a91fd3cfa48cb6e7b7db994989ade9d4ef5cd3a61098b0b20eb8bbfffd3e9e4"
+        },
+        "mainActors": "all complete visible heads/ears/paws, meaningful held props and S08firsttail checked inside centered original-aspect frame; native panel crops and ambient hull/reflections retain original storytelling structure"
+      },
+      "rasterTextInventory": {
+        "sourceBakedTerms": []
+      }
+    }
+  ],
+  "supplementalRevision": "S01r6semanticredhotiron correction plus truthfulpinkcanvasretrace, priorselected-final.jsonhistoricalunchanged.",
+  "supplementalFooterRevision": {
+    "reason": "Actual independent phone source/Auto/Pure contacts repaired with complete coherent S03 group lift and complete S06 yarn+3fish repositioning. Original9sourceassets and all previouswideassets retained.",
+    "runtimeGeometry": {
+      "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/runtime/bounded-correction/art-layout.candidate.json",
+      "sha256": "855ddd93c3d3b15a5c921134a4e6c3915214f94348eed458a83043e5f449dc0a"
+    },
+    "rootArtReviews": [
+      {
+        "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/root-S03-footer-art-review.json",
+        "sha256": "e4364fb550d3885093844541d17dccb5a842f1e6a2c477198a3ccbb1a1ef8d8c"
+      },
+      {
+        "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/root-S06-footer-art-review.json",
+        "sha256": "7396d6f106bb0ba8dce1908efa8753794a9f8aba35802db19b858912f2154764"
+      }
+    ]
+  },
+  "retainedFooterNativeToolOutputs": [
+    {
+      "path": "/workspace/generated_images/exec-001d61ce-a241-4f27-9431-215130297637.png",
+      "sha256": "b77df8fc55eb45e97300d652ff82d49f5a879f8fa487e8ad434b86e8fddc289a"
+    },
+    {
+      "path": "/workspace/generated_images/exec-2f005d70-d026-4bd1-8e57-99b7428b8a57.png",
+      "sha256": "ec12bb16fa8c54221ff7640a01377d24e7f62085edd009fe7e0c3ee1c0297667"
+    },
+    {
+      "path": "/workspace/generated_images/exec-3c3fce23-d24c-49bf-8cf8-df3e205b5aff.png",
+      "sha256": "2a09b670824ca781369b0c227fa56a9b7052565886777e21e5fe20f74a804b1c"
+    },
+    {
+      "path": "/workspace/generated_images/exec-8124fce3-c3f3-4ae0-b0f0-f96f19f2bbb2.png",
+      "sha256": "50c453761334f861dd94b9da8f9fccc56379dd9297e8ee9e3a352a2a0b1d0b35"
+    },
+    {
+      "path": "/workspace/generated_images/exec-42ae153f-ad4d-469d-aeeb-8b4835a1a31b.png",
+      "sha256": "2c267ec4d4f7e2517f2b3d3630c6d5144d65c21ffb465710f0815a4bbf357797"
+    },
+    {
+      "path": "/workspace/generated_images/exec-d2909451-6196-4948-b89c-89ddfd8a58b7.png",
+      "sha256": "2eda6a0cdb51edf0decfe7a2becab70223af0f32bb3b280f5a38999654243306"
+    },
+    {
+      "path": "/workspace/generated_images/exec-d83eb716-6739-4f2c-851c-325acdc3e6f8.png",
+      "sha256": "fd371abdceacf2933ec188cb4e19650406860c53da11eff29b17ce33513ef7ea"
+    }
+  ],
+  "footerAttemptDisposition": {
+    "S03": "One accepted coherent complete boat/kitten/pack/2heldoars lift.",
+    "S06": "r1 ball moved but strand unresolved;r2 rejected uppercatcrop;r3 strand unresolved;r4 entirecoil correct but rightorangefish hit852Pure;r5 fishplacement still unresolved;r6 selected all3intactfish+fullconnectedcoil clear."
+  },
+  "date": "2026-12-09",
+  "selectedArtifactInput": "/workspace/artifacts/iddhipada-multilingual-corrections/runtime/bounded-correction/selected-final-footer.json",
+  "selectedArtifactInputSha256": "4774b9ab1b8d6857f1702ad2eb218eb029f9310980a81e06eb1232fd5fec5d32",
+  "runtimeGeometry": {
+    "artifact": "/workspace/artifacts/iddhipada-multilingual-corrections/runtime/bounded-correction/art-layout.candidate.json",
+    "sha256": "855ddd93c3d3b15a5c921134a4e6c3915214f94348eed458a83043e5f449dc0a",
+    "basis": "Original7selectedscenes including12actualclothpolygons; exactnewS03group andS06whole-yarn+3fish criticalcontours."
+  },
+  "coordinateFrame": {
+    "originalDimensions": [
+      1672,
+      941
+    ],
+    "deliveryDimensions": [
+      2612,
+      1080
+    ],
+    "centralFrameLeft": 346.51009564293304,
+    "centralFrameWidth": 1918.979808714134,
+    "centralFrameHeight": 1080,
+    "wideScale": 1.361139907850434
+  },
+  "process": "Nine complete clear hand-drawn image_gen redraws. Two selected physical composition revisions clear fixed controls while preserving all complete meaningful actors and props. All9originalassets and14wideversions retained.",
+  "runtimeIndependentRecipeVerification": [
+    {
+      "scene": "S01",
+      "originalByteExact": true,
+      "nativeByteExact": true,
+      "deliveryRecipeByteExact": true,
+      "deliverySha256": "38a0fe5386e9ebaf1c78d29cfd8256771e0014137b841d29ce3ba60ae339ebe8"
+    },
+    {
+      "scene": "S02",
+      "originalByteExact": true,
+      "nativeByteExact": true,
+      "deliveryRecipeByteExact": true,
+      "deliverySha256": "ced3c678e42ec19655d794746d9a7ecce94ee2994446807f0a5944e16d4e315b"
+    },
+    {
+      "scene": "S03",
+      "originalByteExact": true,
+      "nativeByteExact": true,
+      "deliveryRecipeByteExact": true,
+      "deliverySha256": "63ccd24e09fda2bdf36fe8da4fb3b4ba22304dcf4c6534580ae1bccd3d7c393d"
+    },
+    {
+      "scene": "S04",
+      "originalByteExact": true,
+      "nativeByteExact": true,
+      "deliveryRecipeByteExact": true,
+      "deliverySha256": "98ca61f777d38d92d96120912b5bee2803add798ec7c6f3d5e97466ca6589215"
+    },
+    {
+      "scene": "S05",
+      "originalByteExact": true,
+      "nativeByteExact": true,
+      "deliveryRecipeByteExact": true,
+      "deliverySha256": "4f7f3103500d71a1c98e3ec1a0dfbef2d35d3d94c7a51b99144397c6b521def7"
+    },
+    {
+      "scene": "S06",
+      "originalByteExact": true,
+      "nativeByteExact": true,
+      "deliveryRecipeByteExact": true,
+      "deliverySha256": "ca89e842798a7d3d304ddb7f7016479f148dd5fb739286fe4096b42ee45eb93e"
+    },
+    {
+      "scene": "S07",
+      "originalByteExact": true,
+      "nativeByteExact": true,
+      "deliveryRecipeByteExact": true,
+      "deliverySha256": "1509ab95c9d2e7724ccc4986fe6d6fbaf865614fc929d41332c56173b502e28e"
+    },
+    {
+      "scene": "S08",
+      "originalByteExact": true,
+      "nativeByteExact": true,
+      "deliveryRecipeByteExact": true,
+      "deliverySha256": "d261b3936e41536dafc95b250ecd45447fbd24327d2c627da614da00d30cbb50"
+    },
+    {
+      "scene": "S09",
+      "originalByteExact": true,
+      "nativeByteExact": true,
+      "deliveryRecipeByteExact": true,
+      "deliverySha256": "365545c03fdbaee2d37325786d8af5602723a98a4513b5eae914ca71faa85888"
+    }
+  ]
+}
