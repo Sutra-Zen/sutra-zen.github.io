@@ -1,0 +1,1727 @@
+{
+  "schema": 2,
+  "bookId": "anapana",
+  "bookNumber": 10,
+  "result": "pass",
+  "generatedAt": "2026-12-09T07:03:19.235061+00:00",
+  "baselineCommit": "cd3231019d0c07732211f392c6abb072d3c9e7ab",
+  "totalSteps": 119,
+  "languages": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+  ],
+  "uniqueWideIllustrations": 11,
+  "originalContent": "Original book-data.js, panel-focus-data.js, original images, every Traditional Chinese word, punctuation, quotation, paragraph and relative source link are preserved. Traditional Chinese retains the native page array by reference; all four editions have the same authored reading/progress structure.",
+  "artwork": {
+    "deliveryDimensions": [
+      2612,
+      1080
+    ],
+    "newlyRedrawn": 10,
+    "existingFiveHindrancesReusedExactly": true,
+    "nativeResolutionAndEncoding": "Native generated PNG dimensions, integer crop, Lanczos resize and progressive JPEG90/4:4:4 delivery are disclosed per image in artwork-provenance.json. The delivery dimensions are not claimed to be native generation dimensions or lossless JPEG.",
+    "centralComposition": "Main heads, hands and teaching story remain in the centered original-aspect view; environmental wings extend the panorama. Source-bound contour review distinguishes essential story from explicitly documented decorative extensions.",
+    "bitReconstructionAndRootVisualReview": {
+      "path": "external-artifact:right-effort-anapana-multilingual/art-proof.json",
+      "SHA256": "93375b96a81d3a0d3b4f0f76327b6a4cb0c4c6e57a01f7dc3ef9013f1e80cc68",
+      "result": "pass"
+    },
+    "selectedSceneEvidence": [
+      {
+        "book": "anapana",
+        "scene": "S01",
+        "result": "pass",
+        "kind": "new whole-scene imagegen redraw",
+        "SHA256": "4413a2c5cf0773b50cd5dfe0f9c96f6dcaa590dc055da1acec7faf2efc266c0b",
+        "bytes": 1267457,
+        "nativeSize": [
+          1951,
+          806
+        ],
+        "nativeSHA256": "a1b4dee84c79679d4e4ef498fafb5106b83b35c37fc4f6696b095403b2a8e0e2",
+        "cropBox": [
+          1,
+          0,
+          1950,
+          806
+        ],
+        "deliveryDimensions": [
+          2612,
+          1080
+        ],
+        "recipeArtifact": "anapana/art/S01-r4.recipe.json",
+        "recipeSHA256": "fa7dca8d1c8230b6c078334ed0de9727cc5fd14ab1fd2500f26db96a10e892e0",
+        "bitExactJPEGReconstruction": true,
+        "rootAcceptedCurrentSHA": true
+      },
+      {
+        "book": "anapana",
+        "scene": "S02",
+        "result": "pass",
+        "kind": "new whole-scene imagegen redraw",
+        "SHA256": "517a1962c271bc218128187f63e6d33f6868dfa9e83410bdede9ad610b2a60c0",
+        "bytes": 1102631,
+        "nativeSize": [
+          1951,
+          806
+        ],
+        "nativeSHA256": "30d04d34fdb5df59759f1aa30cffabac45b7cda79c847b83ec841d8c48ec0681",
+        "cropBox": [
+          1,
+          0,
+          1950,
+          806
+        ],
+        "deliveryDimensions": [
+          2612,
+          1080
+        ],
+        "recipeArtifact": "anapana/art/S02-r9.recipe.json",
+        "recipeSHA256": "d01e2c394659f3f7fec7e3dd5aedb7b281eb2c6f20a53870ff72c668a3d2aed8",
+        "bitExactJPEGReconstruction": true,
+        "rootAcceptedCurrentSHA": true
+      },
+      {
+        "book": "anapana",
+        "scene": "S03",
+        "result": "pass",
+        "kind": "exact previously published reuse",
+        "SHA256": "eaf64769e71e206897cdc942632eef35176a96e6e9abcc3a874f201b2670a3e6",
+        "proof": {
+          "result": "pass",
+          "source": "mindfulness/book/images/wide/S19-wide.jpg",
+          "destination": "anapana/book/images/wide/S03-wide.jpg",
+          "SHA256": "eaf64769e71e206897cdc942632eef35176a96e6e9abcc3a874f201b2670a3e6",
+          "bytes": 1257451,
+          "method": "Exact published Five Hindrances wide JPG reused byte-for-byte, no generation or re-encoding."
+        }
+      },
+      {
+        "book": "anapana",
+        "scene": "S04",
+        "result": "pass",
+        "kind": "new whole-scene imagegen redraw",
+        "SHA256": "60edae8003cb9fb6d0101b00771c6df2704de9eedf6215f9c7e74e6ef97ea868",
+        "bytes": 924993,
+        "nativeSize": [
+          1951,
+          806
+        ],
+        "nativeSHA256": "f7be50430041472c26eabde8648ff374f3f09a4d6776facd39455d934c184dcf",
+        "cropBox": [
+          1,
+          0,
+          1950,
+          806
+        ],
+        "deliveryDimensions": [
+          2612,
+          1080
+        ],
+        "recipeArtifact": "anapana/art/S04-r6.recipe.json",
+        "recipeSHA256": "36d5ee5a287c86f4627b2a86d264016889de165615c9998e4e4edd79ecf75442",
+        "bitExactJPEGReconstruction": true,
+        "rootAcceptedCurrentSHA": true
+      },
+      {
+        "book": "anapana",
+        "scene": "S05",
+        "result": "pass",
+        "kind": "new whole-scene imagegen redraw",
+        "SHA256": "c9b3fabb2b4c469f54bd36793bb684be1debfc0ab648fc2bb1b8b5f24817dadf",
+        "bytes": 972034,
+        "nativeSize": [
+          1951,
+          806
+        ],
+        "nativeSHA256": "7cdda7db0579372eb88f25aa0b649f06082f88597e72cdb268a36283131a3449",
+        "cropBox": [
+          1,
+          0,
+          1950,
+          806
+        ],
+        "deliveryDimensions": [
+          2612,
+          1080
+        ],
+        "recipeArtifact": "anapana/art/S05-r3.recipe.json",
+        "recipeSHA256": "b06c5d6a7a8df086520b026f1733f5ae63daa5fe6eff4c362b506e7f88cbf91b",
+        "bitExactJPEGReconstruction": true,
+        "rootAcceptedCurrentSHA": true
+      },
+      {
+        "book": "anapana",
+        "scene": "S06",
+        "result": "pass",
+        "kind": "new whole-scene imagegen redraw",
+        "SHA256": "395a97fd4b7395a28744d6d91eb78a44673ec3b4c674cba8bd4900297b55bbbf",
+        "bytes": 942974,
+        "nativeSize": [
+          1951,
+          806
+        ],
+        "nativeSHA256": "af9bd46fe776407c6b3e5b57a210cb335f8cb37f0e2cff5dbc3bac320603234b",
+        "cropBox": [
+          1,
+          0,
+          1950,
+          806
+        ],
+        "deliveryDimensions": [
+          2612,
+          1080
+        ],
+        "recipeArtifact": "anapana/art/S06-r4.recipe.json",
+        "recipeSHA256": "f36d5bfef3527c2a0c2646b83eb27c901022f888f83855163b77361f2856aaeb",
+        "bitExactJPEGReconstruction": true,
+        "rootAcceptedCurrentSHA": true
+      },
+      {
+        "book": "anapana",
+        "scene": "S07",
+        "result": "pass",
+        "kind": "new whole-scene imagegen redraw",
+        "SHA256": "14758562eceb3567ef02e3d2bcd13a180813fc1a6fb43b4d4a4ea2cf321de0bb",
+        "bytes": 957563,
+        "nativeSize": [
+          1951,
+          806
+        ],
+        "nativeSHA256": "d564fc464866dd2c2ad9162051f98e95bae43dc2ce6ada6b518e196d39f7450e",
+        "cropBox": [
+          1,
+          0,
+          1950,
+          806
+        ],
+        "deliveryDimensions": [
+          2612,
+          1080
+        ],
+        "recipeArtifact": "anapana/art/S07-r8.recipe.json",
+        "recipeSHA256": "95bcf394b2ab42344185f1965b0124a06cfdc79e757c335f48c4c6d63c128535",
+        "bitExactJPEGReconstruction": true,
+        "rootAcceptedCurrentSHA": true
+      },
+      {
+        "book": "anapana",
+        "scene": "S08",
+        "result": "pass",
+        "kind": "new whole-scene imagegen redraw",
+        "SHA256": "e879d41ff4ea7f1b76aeef69240ad047891816388190c116ef556ed886fb0762",
+        "bytes": 989251,
+        "nativeSize": [
+          1950,
+          807
+        ],
+        "nativeSHA256": "05c0acd4d313cfafef7b81e733570715ba9e5d96375b12e6b2238ce1df38ecf8",
+        "cropBox": [
+          0,
+          0,
+          1950,
+          806
+        ],
+        "deliveryDimensions": [
+          2612,
+          1080
+        ],
+        "recipeArtifact": "anapana/art/S08-r12.recipe.json",
+        "recipeSHA256": "5e0948791be654ca81566540281440de7b72f340af5221d38cad849ca0ce027f",
+        "bitExactJPEGReconstruction": true,
+        "rootAcceptedCurrentSHA": true
+      },
+      {
+        "book": "anapana",
+        "scene": "S09",
+        "result": "pass",
+        "kind": "new whole-scene imagegen redraw",
+        "SHA256": "de10783f4a849de8597315c5aa451b635f842b70e3bf3f962dc1ed0e33f9e9ff",
+        "bytes": 1044436,
+        "nativeSize": [
+          1951,
+          806
+        ],
+        "nativeSHA256": "c21919787da93ba353f0a6925597b36b7ed4b5c67c1c12c4582c2c49a0482a8f",
+        "cropBox": [
+          1,
+          0,
+          1950,
+          806
+        ],
+        "deliveryDimensions": [
+          2612,
+          1080
+        ],
+        "recipeArtifact": "anapana/art/S09-r1.recipe.json",
+        "recipeSHA256": "765a416a6f80b1aa4e697bd9ef19dbf44642dc7c92ad7a99bc0a972e4f3b59fb",
+        "bitExactJPEGReconstruction": true,
+        "rootAcceptedCurrentSHA": true
+      },
+      {
+        "book": "anapana",
+        "scene": "S10",
+        "result": "pass",
+        "kind": "new whole-scene imagegen redraw",
+        "SHA256": "6e05cd69d4b1d4380cff2029b40edf4a9bf5f2110d58a58b9a87f4be93f627c5",
+        "bytes": 868016,
+        "nativeSize": [
+          1951,
+          806
+        ],
+        "nativeSHA256": "b762395ffa64951a603929f592cbcbbfe1516639820efb974a7f656b22b94b00",
+        "cropBox": [
+          1,
+          0,
+          1950,
+          806
+        ],
+        "deliveryDimensions": [
+          2612,
+          1080
+        ],
+        "recipeArtifact": "anapana/art/S10-r4.recipe.json",
+        "recipeSHA256": "8b39c8e4263f5135189fb74cb0b2478e03ed2f4d6831efaaa8581f1002bbea0b",
+        "bitExactJPEGReconstruction": true,
+        "rootAcceptedCurrentSHA": true
+      },
+      {
+        "book": "anapana",
+        "scene": "S11",
+        "result": "pass",
+        "kind": "new whole-scene imagegen redraw",
+        "SHA256": "36d415020724ec2462d18efd1ee49ebad9eedd8166f8a92ac5a7d1407c5f314c",
+        "bytes": 969602,
+        "nativeSize": [
+          1951,
+          806
+        ],
+        "nativeSHA256": "ed28e39e6bc4506b90dff6033faf99391e891f8ac62f1b2b1ccff9a5e664017a",
+        "cropBox": [
+          1,
+          0,
+          1950,
+          806
+        ],
+        "deliveryDimensions": [
+          2612,
+          1080
+        ],
+        "recipeArtifact": "anapana/art/S11-r1.recipe.json",
+        "recipeSHA256": "49b80b0e6930ba9d4c111dc4b6b5045b60e92834b08612eb09c9018e27d923fb",
+        "bitExactJPEGReconstruction": true,
+        "rootAcceptedCurrentSHA": true
+      }
+    ],
+    "provenanceSHA256": "7753702195c25b6f61e431ce495c001f75990432c375990102c8da1b91b2a0f8"
+  },
+  "sources": {
+    "path": "sources.json",
+    "SHA256": "3ba73d89666f286481582fb845964508c5b6b3b67d08d599adbb6c87cc2e4c66",
+    "officialTextAudits": {
+      "en": {
+        "result": "pass",
+        "scope": "Pinned official text bytes, passage selection, license attribution, immutable native page structure, and complete page-to-quotation bindings; this is a source audit, not a browser or physical-device claim.",
+        "counts": {
+          "canonicalQuoteGroups": 32,
+          "canonicalPageBindings": 86,
+          "editorialQuoteGroups": 10,
+          "editorialPageBindings": 26,
+          "editorialExcludedFromCanonicalVerifiedCount": true
+        },
+        "proof": {
+          "result": "pass",
+          "bookId": "anapana",
+          "pages": 119,
+          "narrationParagraphs": 118,
+          "canonicalQuoteGroups": 32,
+          "canonicalPageBindings": 86,
+          "editorialQuoteGroups": 10,
+          "editorialPageBindings": 26,
+          "officialSources": 5,
+          "canonicalExactChecks": [
+            {
+              "id": "Q01",
+              "kind": "verbatim Pāli English excerpt",
+              "uid": "mn118",
+              "exact": true,
+              "characters": 175,
+              "textSHA256": "e661e390316a1bca8846095190192781870627aaf26185e243863c01c39508c0"
+            },
+            {
+              "id": "Q02",
+              "kind": "verbatim Pāli English excerpt",
+              "uid": "mn107",
+              "exact": true,
+              "characters": 206,
+              "textSHA256": "f8080efd583fbaf56b246096c8090333005a9825296c55e797dfe5152fdd54f7"
+            },
+            {
+              "id": "Q03",
+              "kind": "verbatim Pāli English excerpt",
+              "uid": "an5.98",
+              "exact": true,
+              "characters": 112,
+              "textSHA256": "fdf4cd826cfd11ce11bf4fe45ff6629a298ea19d09fb062d0c8500948a820373"
+            },
+            {
+              "id": "Q04",
+              "kind": "verbatim Pāli English excerpt",
+              "uid": "an5.98",
+              "exact": true,
+              "characters": 54,
+              "textSHA256": "49cc50111b5097d0b11bbee494ffc35a360fc197404dca657511eebaf561ae7b"
+            },
+            {
+              "id": "Q05",
+              "kind": "verbatim Pāli English excerpt",
+              "uid": "an5.98",
+              "exact": true,
+              "characters": 57,
+              "textSHA256": "9a1b263f2c0e5c9da45c6490a8b6e6160d4a1243d0d514ed98a62e9621fec00c"
+            },
+            {
+              "id": "sa803",
+              "kind": "verbatim Pāli English excerpt",
+              "uid": "mn118",
+              "exact": true,
+              "characters": 177,
+              "textSHA256": "e43540091bc660b0ca43bc77860e1cb72ba6fab9fad91e5f85c23293d59789e1"
+            },
+            {
+              "id": "Q06",
+              "kind": "verbatim Pāli English excerpt",
+              "uid": "mn39",
+              "exact": true,
+              "characters": 808,
+              "textSHA256": "2926ed8d44f8683caa907cc6abb55069759109056668a70606eedf25e04e7908"
+            },
+            {
+              "id": "Q07",
+              "kind": "verbatim Pāli English excerpt",
+              "uid": "mn118",
+              "exact": true,
+              "characters": 301,
+              "textSHA256": "8525aba9e2e1538ef21bc72c61d6b9015faefd793f9656928b4f820d9e05ef46"
+            },
+            {
+              "id": "Q08",
+              "kind": "verbatim Pāli English excerpt",
+              "uid": "mn118",
+              "exact": true,
+              "characters": 144,
+              "textSHA256": "e4d1ec554b94a647e07237cc79f00547d33c0d21a88c1041a4370d24da3595f9"
+            },
+            {
+              "id": "Q09",
+              "kind": "verbatim Pāli English excerpt",
+              "uid": "mn118",
+              "exact": true,
+              "characters": 148,
+              "textSHA256": "8f83e021410e017f4a78713b268e862a9f17cc4999a136f18dfb20d07fea56e2"
+            },
+            {
+              "id": "Q10",
+              "kind": "verbatim Pāli English excerpt",
+              "uid": "mn118",
+              "exact": true,
+              "characters": 234,
+              "textSHA256": "3a11c7539a9e0d93609d66a7600c5dc3730cf2489aac2afcf07cf1f9d5a5332b"
+            },
+            {
+              "id": "Q11",
+              "kind": "verbatim Pāli English excerpt",
+              "uid": "mn118",
+              "exact": true,
+              "characters": 130,
+              "textSHA256": "a5854a0089239ed9fdb9484e5253b53344594da2ef0b4f12db171cd04ab3c7b0"
+            },
+            {
+              "id": "Q12",
+              "kind": "verbatim Pāli English excerpt",
+              "uid": "mn118",
+              "exact": true,
+              "characters": 126,
+              "textSHA256": "f44be60e3710d8ab5143a12e25f403ee9e5336d710adc8f83819dda9c67d3c77"
+            },
+            {
+              "id": "Q13",
+              "kind": "verbatim Pāli English excerpt",
+              "uid": "mn118",
+              "exact": true,
+              "characters": 152,
+              "textSHA256": "bd8f49efe2a48adf9715d8b91c8252510e129693485b3326baade9cbf94c1b43"
+            },
+            {
+              "id": "Q14",
+              "kind": "verbatim Pāli English excerpt",
+              "uid": "mn118",
+              "exact": true,
+              "characters": 144,
+              "textSHA256": "eb84c6e967bf7ab5af2b0c152ab41e0f65410471bcb5310346af10d57e2fb166"
+            },
+            {
+              "id": "Q15",
+              "kind": "verbatim Pāli English excerpt",
+              "uid": "mn118",
+              "exact": true,
+              "characters": 264,
+              "textSHA256": "ee1aee045b57a580559e1f6161b3a5b9ffb8d1cd13d6589cda6bfea122d196f6"
+            },
+            {
+              "id": "Q16",
+              "kind": "verbatim Pāli English excerpt",
+              "uid": "mn118",
+              "exact": true,
+              "characters": 132,
+              "textSHA256": "288737b913b4e040208c99ad8e583e692b5717225339e3f8c2435769c1281812"
+            },
+            {
+              "id": "Q17",
+              "kind": "verbatim Pāli English excerpt",
+              "uid": "mn118",
+              "exact": true,
+              "characters": 128,
+              "textSHA256": "36a774c92b27c9d401261c7c98adea8f3e9c496933e4ee959520f1f190481950"
+            },
+            {
+              "id": "Q18",
+              "kind": "verbatim Pāli English excerpt",
+              "uid": "mn118",
+              "exact": true,
+              "characters": 148,
+              "textSHA256": "d367426eb1054f0d0109ee9767a63cd89f405df97d45e5c27c756ce3b17d0432"
+            },
+            {
+              "id": "Q19",
+              "kind": "verbatim Pāli English excerpt",
+              "uid": "mn118",
+              "exact": true,
+              "characters": 122,
+              "textSHA256": "7f49bb80929b7f3661b8508ddc9bc0edc8d80c212762f9aff9b8b16fba5f4113"
+            },
+            {
+              "id": "Q20",
+              "kind": "verbatim Pāli English excerpt",
+              "uid": "mn118",
+              "exact": true,
+              "characters": 270,
+              "textSHA256": "17a15341f3522b1135763a05aa3728254fc14c36f54cac16c2935d0324137c8c"
+            },
+            {
+              "id": "Q21",
+              "kind": "verbatim Pāli English excerpt",
+              "uid": "mn118",
+              "exact": true,
+              "characters": 134,
+              "textSHA256": "9ff9504cd264aabc5af3ec3b50aea1921d3a65a803de8c820b8e77f794a0e677"
+            },
+            {
+              "id": "Q22",
+              "kind": "verbatim Pāli English excerpt",
+              "uid": "mn118",
+              "exact": true,
+              "characters": 130,
+              "textSHA256": "1b14f7d22b1ee52271c91548223b45e0863fd52d714d088af641595227184545"
+            },
+            {
+              "id": "Q23",
+              "kind": "verbatim Pāli English excerpt",
+              "uid": "mn118",
+              "exact": true,
+              "characters": 132,
+              "textSHA256": "9da04775bc18f975f5ce5c42861f5c8aec37d072f91cc429c493be18a13db2ce"
+            },
+            {
+              "id": "Q24",
+              "kind": "verbatim Pāli English excerpt",
+              "uid": "mn118",
+              "exact": true,
+              "characters": 128,
+              "textSHA256": "1219a0e0e4211a14193ac7e9602040205b88bc2f5812c91c3dc77b0f040fa1e6"
+            },
+            {
+              "id": "Q25",
+              "kind": "verbatim Pāli English excerpt",
+              "uid": "mn118",
+              "exact": true,
+              "characters": 275,
+              "textSHA256": "7b77c8e9dc9ad5bfb0c95ff3bb2f1d09401625bbb2b2784021ac0434e436156c"
+            },
+            {
+              "id": "Q26",
+              "kind": "verbatim Pāli English excerpt",
+              "uid": "mn118",
+              "exact": true,
+              "characters": 282,
+              "textSHA256": "2cb642c9738b6ba044339e4899c56b6d21dc8da7bd1417378863710d5aeb981c"
+            },
+            {
+              "id": "Q27",
+              "kind": "verbatim Pāli English excerpt",
+              "uid": "an4.170",
+              "exact": true,
+              "characters": 184,
+              "textSHA256": "cec55f1c13a413ab43d37a8d260923002c0ab1677e04706218f35ac2e691d36c"
+            },
+            {
+              "id": "Q28",
+              "kind": "verbatim Pāli English excerpt",
+              "uid": "an4.170",
+              "exact": true,
+              "characters": 224,
+              "textSHA256": "bb3824cd36f4694b7a652c19f48f3ab1cc5b1ac81c42fa7101ec03fb86fa38fb"
+            },
+            {
+              "id": "Q29",
+              "kind": "verbatim Pāli English excerpt",
+              "uid": "an4.170",
+              "exact": true,
+              "characters": 221,
+              "textSHA256": "382fac68f5e4d4ce8e9dda496d1d0420a335f238cd554dc5bb6b5369bb0e2f9e"
+            },
+            {
+              "id": "Q30",
+              "kind": "verbatim Pāli English excerpt",
+              "uid": "an4.170",
+              "exact": true,
+              "characters": 343,
+              "textSHA256": "430aeb159dfbf2acb0cc80fa983efa105b106d109100f1302666d26b55c49a34"
+            },
+            {
+              "id": "Q31",
+              "kind": "verbatim Pāli English excerpt",
+              "uid": "an4.170",
+              "exact": true,
+              "characters": 233,
+              "textSHA256": "702989dcc0f708d2fa2295057b95858a4a3f1617958da65d4071585f37397216"
+            }
+          ],
+          "editorialPolicy": "New editorial translations of quoted Chinese later teaching, distinctly labeled and retaining original Chinese for comparison; excluded from all Sujato/canonical exact counts.",
+          "editionSHA256": "6087e18c0aab74be6f9617f03e09824503cdb306302a687569049794875456f2",
+          "registrySHA256": "ec622c3dc7cd185ef5a276b7ae6f58e5fa89a94c7629c89a264f7a7c6fda6ccb",
+          "guidePriorityEvidence": {
+            "guideSHA256": "3cca63f40dbb2b83225715be70ac2360826a5d8c59abeb9c48a4c605e0bd017d",
+            "extractedParagraphFileSHA256": "fff813427693c534e7c5968a88a94a9dbf603560dc6fcb230d47df1802131e31",
+            "paragraphChecks": [
+              {
+                "uid": "mn118",
+                "existingGuideParagraphs": 60,
+                "exactAgainstPinnedOfficial": 60
+              },
+              {
+                "uid": "an5.98",
+                "existingGuideParagraphs": 7,
+                "exactAgainstPinnedOfficial": 7
+              },
+              {
+                "uid": "an4.170",
+                "existingGuideParagraphs": 12,
+                "exactAgainstPinnedOfficial": 12
+              }
+            ]
+          },
+          "parallelMetadataChecks": {
+            "sa801": "an5.96-98",
+            "sa560": "an4.170",
+            "sa803": "mn118#16.1-#22.1"
+          },
+          "dataSHA256": "d3ad8fc7dfb35683ae5e64f1df3767da807d96d1d882d4ea5f4aa9c4f1aca941"
+        }
+      },
+      "ja": {
+        "result": "pass",
+        "scope": "Pinned official text bytes, passage selection, license attribution, immutable native page structure, and complete page-to-quotation bindings; this is a source audit, not a browser or physical-device claim.",
+        "counts": {
+          "canonicalQuoteGroups": 32,
+          "canonicalPageBindings": 86,
+          "editorialQuoteGroups": 10,
+          "editorialPageBindings": 26,
+          "editorialExcludedFromCanonicalVerifiedCount": true
+        },
+        "proof": {
+          "bookId": "anapana",
+          "result": "pass",
+          "pages": 119,
+          "canonicalGroups": 32,
+          "editorialGroups": 10,
+          "pageBindings": 112,
+          "officialSourceFiles": 5,
+          "editionSHA256": "9de9ace43456aeb88e4f6703d0f556e888ce3f302351bd9625ff2be0f5314208",
+          "registrySHA256": "d19567fd46c96e5356ebcecf5651476c4f2b5c383447ed26da3dd702410a975e",
+          "nativeSHA256": "b2270bfc7c92dd5b2d12acaf5ca60b268b83eed72be203ddc416413b6171f826"
+        }
+      }
+    },
+    "policy": "Narration and editorial explanations are separate from scripture. Exact English Pāli quotations use SuttaCentral Bhikkhu Sujato (CC0). Exact Japanese Pāli quotations use SuttaCentral 関西パーリ語実習会 (CC BY-NC-ND 3.0) with full attribution. Full parallels, related witnesses, and textual differences are identified. Later Chinese commentarial/manuscript material is a separately labeled editorial rendering with original Chinese access, never attributed to Sujato or Kansai and excluded from canonical verified counts."
+  },
+  "coverageSummary": {
+    "result": "pass",
+    "bookId": "anapana",
+    "standard": {
+      "logicalStates": 952,
+      "unresolvedStates": 0,
+      "directOriginalFullyObservedStates": 702,
+      "uniqueReplacementStates": 250,
+      "selectedObservationCounts": {
+        "anapana-standard-final/report.json": 702,
+        "anapana-rev3-S03-standard-final/report.json": 24,
+        "anapana-rev2-standard-final/report.json": 214,
+        "anapana-rev2-standard-14-actual-parent-inspector/report.json": 8,
+        "paused-font-inspector-finalize/five-states-rev3-longhands/report.json": 4
+      },
+      "currentRevisionMethod": "Preserved original complete observations plus bounded source-bound replacements; all24 S03 standard states use final revision3. Actual native-page/text/language/viewport/safe-area equality verified for every replacement. Exact S03-only rev3 byte proof, full text/art/native/shared dependency invariants and bounded layout branch inheritance retain other passing states; no all952-final-revision rerun claim."
+    },
+    "responsive": {
+      "logicalStates": 588,
+      "unresolvedStates": 0,
+      "unchangedOriginalStates": 393,
+      "uniqueReplacementStates": 195,
+      "selectedObservationCounts": {
+        "anapana-responsive-final/report.json": 393,
+        "anapana-rev3-S03-responsive-final/report.json": 12,
+        "anapana-rev2-responsive-fresh-final/report.json": 58,
+        "source-anapana-rev3-rwd-paused-font-final/report.json": 29,
+        "anapana-rev2-responsive-resize-final/report.json": 96
+      },
+      "freshProfiles": [
+        "393x852 DPR3 safe0/0/47/34",
+        "820x1180 DPR2",
+        "740x360 DPR3 safe59/59/0/21"
+      ],
+      "sameDocumentOrientationPath": [
+        "initial-phone852x393",
+        "phone-portrait393x852",
+        "short-landscape740x360",
+        "ipad-portrait820x1180",
+        "ipad-landscape1180x820",
+        "return-phone852x393"
+      ],
+      "strictScenarioIdentity": "Fresh and same-document resize states have separate logical keys; 29 actual-font observations replace11 originally incomplete acquisitions and validate18 additional path states."
+    },
+    "supplemental": {
+      "ownedLifecycleLogicalCases": 8,
+      "ownedLifecycleLogicalPhases": 655,
+      "ownedLifecycleCoverage": {
+        "file": "external-artifact:right-effort-anapana-multilingual/qa/anapana-final-lifecycle-coverage.json",
+        "sha256": "1539beae2a7b8d10dec10e211038a4eb90990e425b998b545a0c6d06224eea9e"
+      },
+      "lateS03TemporalPhases": 12,
+      "lateS03TemporalAnimationFrames": 1920,
+      "lateS03TemporalMaximumJumpCSS": 0,
+      "lateS03ActualNextPrevPureRotationRoundtrips": 8,
+      "fallbackFreshContexts": 12,
+      "fallbackPhaseStates": 60,
+      "fallbackIntentionalConsoleERR_FAILED": 24,
+      "fallbackIntentionalRequestFailures": 24,
+      "comicUniqueNativeFocusStates": 34,
+      "comicDeviceCaptures": 68,
+      "maskActualPixelPairs": 54,
+      "maskSampledPixels": 414318,
+      "maskSampledPanelInstances": 210,
+      "fullTextReachLogicalCases": 34,
+      "fullTextReachGraphemes": 12028,
+      "fullTextReachComposition": {
+        "originalSummaryCaptionSourceCases": 22,
+        "originalResolvedGlyphs": 11377,
+        "newS03CaptionCases": 12,
+        "newS03CaptionGlyphs": 651,
+        "originalCaseResolution": "19 original passes + one 787/787 exhaustive JA summary goal resolution + two actual open-sheet source reach replacements. Source99 preview tap opens the original sheet; covered preview is never called reached."
+      },
+      "centralMainRoleOrRequiredPropBounds": 156,
+      "materialLanguageResponsiveVariantRecords": 848
+    },
+    "currentcohort": {
+      "anapana/assets/S01.webp": "073e2a3fb52cf3d644825d6768ccd890cb34311083b4d3f722f503bd96243ea8",
+      "anapana/assets/S02.webp": "b2cd603f9f634096a379e146f5bb771f66cf4dc6dfd891a760a4d980aad60265",
+      "anapana/assets/S03.webp": "d5b29a3f8f7371fba1ca35b70247d24a3cf55fafed8aacb64794a75d897bcec3",
+      "anapana/assets/S04.webp": "1dcf8e306c0f769ea2ae8483ab01abf5f486cd1f9d011279619b18cb89302687",
+      "anapana/assets/S05.webp": "edf13e5571d49b7e7bb8b34f191d914be59e3bb5dfa8f011bef551dfa893d179",
+      "anapana/assets/S06.webp": "2f33af53e7528f5d5ee8b51e333a9853f72536ee40d176e52f21b79b2056ee9f",
+      "anapana/assets/S07.webp": "6628391c69f94f7e2d97dd4acf68907f3fd43f18faca60a2444508bd968bf6d4",
+      "anapana/assets/S08.webp": "02fbb5efe103ca0dc4e1394a3dec6732bb3d40321fe42859dd356837d0b0389f",
+      "anapana/assets/S09.webp": "305d8dafe3f991bcc200aa51008b6bb7e79e4819973796e254d1ba6d87c0677c",
+      "anapana/assets/S10.webp": "14b1f6f2c9283a879225e913ab0cba237681c704f83a59f806f4ad47eefe3294",
+      "anapana/assets/S11.webp": "07ebec392a27577e0424d3a0bd8cf54ff6865cf23343ee454ba4e1066e494740",
+      "anapana/book/art-layout.json": "b9952d6acc393cb1ce14e7b8c663e751bd8fcfe28f32463c4764f3cdfa875642",
+      "anapana/book/book-data.js": "d3ad8fc7dfb35683ae5e64f1df3767da807d96d1d882d4ea5f4aa9c4f1aca941",
+      "anapana/book/book.css": "daac7271ad1df1e1e1a27e9ee6fda1104590e698540d80e11a28a2b7266f4aa5",
+      "anapana/book/book.js": "f753d3631d4407ef802c2cb2996624f32ec1eb8e7b22d5597e574594cebdc62a",
+      "anapana/book/i18n.js": "6f5ad8048a62796ace5a01362ef7a077fdc52e16f82fe8d00cdfbd7bf056906e",
+      "anapana/book/images/wide/S01-wide.jpg": "4413a2c5cf0773b50cd5dfe0f9c96f6dcaa590dc055da1acec7faf2efc266c0b",
+      "anapana/book/images/wide/S02-wide.jpg": "517a1962c271bc218128187f63e6d33f6868dfa9e83410bdede9ad610b2a60c0",
+      "anapana/book/images/wide/S03-wide.jpg": "eaf64769e71e206897cdc942632eef35176a96e6e9abcc3a874f201b2670a3e6",
+      "anapana/book/images/wide/S04-wide.jpg": "60edae8003cb9fb6d0101b00771c6df2704de9eedf6215f9c7e74e6ef97ea868",
+      "anapana/book/images/wide/S05-wide.jpg": "c9b3fabb2b4c469f54bd36793bb684be1debfc0ab648fc2bb1b8b5f24817dadf",
+      "anapana/book/images/wide/S06-wide.jpg": "395a97fd4b7395a28744d6d91eb78a44673ec3b4c674cba8bd4900297b55bbbf",
+      "anapana/book/images/wide/S07-wide.jpg": "14758562eceb3567ef02e3d2bcd13a180813fc1a6fb43b4d4a4ea2cf321de0bb",
+      "anapana/book/images/wide/S08-wide.jpg": "e879d41ff4ea7f1b76aeef69240ad047891816388190c116ef556ed886fb0762",
+      "anapana/book/images/wide/S09-wide.jpg": "de10783f4a849de8597315c5aa451b635f842b70e3bf3f962dc1ed0e33f9e9ff",
+      "anapana/book/images/wide/S10-wide.jpg": "6e05cd69d4b1d4380cff2029b40edf4a9bf5f2110d58a58b9a87f4be93f627c5",
+      "anapana/book/images/wide/S11-wide.jpg": "36d415020724ec2462d18efd1ee49ebad9eedd8166f8a92ac5a7d1407c5f314c",
+      "anapana/book/index.html": "6811f470180ac65e2d6d42f3bc8da7409d399d5dc89f2957e44d27022fcac2a4",
+      "anapana/book/panel-focus-data.js": "66c042707d2efea8d111f0635cea6a32a45b001dce145aa638fa35a2d01c3081",
+      "game_antigravity/audio-fx.js": "40e8f3d4c2b804b7767f7cd4d1e7aaf377161ef391cff73fbfe1fcf7f7133316",
+      "game_antigravity/prefs.js": "ed634162a4cd4438bc958fcb156e106002152a474fb5bda1c070410456eb17ee",
+      "game_antigravity/reader.css": "9961221c1c7893e1c18e202f0d15f649746763567865b9a68d758dd3a2eff60a",
+      "game_antigravity/reader.html": "9bac5089a3b5c9e30215b5f3fd99a7c6dfe97fea4f960024651d1a0462cec5b6",
+      "game_antigravity/reader.js": "e4d12ae5a8804a4383beb72cbf406c47496a2acc6c088076f217f17645033544",
+      "picture-panel-focus.css": "c163c926cea647699b3df7687cbe3fcd28695d88b603f27a203769a1acdd3bca",
+      "picture-panel-focus.js": "d09baa9cb8d321b619583a69e774dbcdb82925bef45fc1d5c5286bc2553057a6",
+      "play/audio/music.js": "8f2ac5dd6fcd4906a6b07646d491c1c864cf42e395369d0308f683007ecbe151",
+      "play/collection/catalog.js": "a2c7bcc11cb7a724765be18f08a0443614bd724945b421fbb7d2dfeda5d1dab4",
+      "play/collection/migrations.js": "6e549c798eec2a9e11c46c75af18e1f6e686db64b636e26cb2df4dd395f0d982",
+      "play/collection/reader-bridge.js": "08ab171d912632fddffbd16caef910e255754e1411a2e1131449d813c465144e",
+      "play/collection/store.js": "af22d27cbe104fe4e0b8dc613c590d8891a37814d315142769fe90bebfb9c82e",
+      "play/game-ui-text.js": "d893977f5e2651cd38cdbf35d3e68539d73e12829279be51035761d524a589ec",
+      "play/map-mode.js": "3bbd001bce194cbb6f427be3b3f5ece3ed872e4dbff511992a203d02c4f3d3be",
+      "play/route/data.js": "40085cfcc88b7062d11add91a3c111d50fe5a8c16d2c447fadd234fa4a072326",
+      "play/route/eligibility.js": "886c969bf75ad09c808e3c2027d7333c2022350162af9027493e459ea7e17229",
+      "play/story/completion-receipt.js": "ca4655c3ef6cbd79e9c16a17f9c7839d16235550503b8bc21bd711b599f71421",
+      "play/story/data.js": "5b77a5099dabf21e28240f3410e75800e8b3d6d825ccc51008f763561dc74826",
+      "play/story/flow.js": "cecf44b0752ac2371f6f3e193c361581bf1a00ce69b460efc44d1a9ab56f60e9",
+      "play/story/handoff.js": "4dbab7fa341520977e4be6638b8da2d81442023d889eeab8f4a8b62b3e6f1aaa",
+      "play/story/pending.js": "3835270982aabc881ec59de620e0fb3351110394a0cf06934a00020f9d8f1e9f",
+      "play/story/store.js": "4ba829c9a868173c54fc0182fa32e276b8c15f3f7b64ef66ccaab1236ed542c3",
+      "play/worldmap-v4/text.js": "4b1ebd9e1947fd84a539fa0e0c1ab47dea08abdda4f94637ba731c126acd0e23",
+      "reader-controls.css": "e9ddec6a1ed1c15c323bdcbfc0ef5398298a2918bbf9d4a8985bf84304d8699e",
+      "reader-layout.js": "8e0c073bee8eda4f66651e24800b3dee17da3a6f38daecc47ce1c9ecb2234574",
+      "reader-restart.js": "e641e13609324f3192f6fe97d7901375d375c7abb137fe322506bb0198f8bda1"
+    },
+    "currentQACohort": {
+      "qa-lib.mjs": "314d728da7841e60cce00d841bcbf79e2e977955d093d7324c39c386a5dc0548",
+      "diagnose.mjs": "a064ce66de61fea4ceaabdc1b8c619499f41ce36697d2b14a31339d7f98cdfcc",
+      "critical-diagnose.mjs": "b012c45b2f55340b0220bea7d3e235aa9c383fc98af7a4bef181bba9095df44b",
+      "control-paint.mjs": "39503e74fa70e3343accffef6e8df59466c48745c8b24400f22aef71fcf609d2",
+      "observed-critical-regions.json": "c1df30c904f8e915e0316aa1d4372d303a462ebdabe22ee30ed3440652e9dd7a",
+      "observed-inscription-surfaces.json": "60c367f66d8b27a981fcb0488e4f96817c44a31050298c430f9781693fa31b89",
+      "font-feature-metrics.json": "1f44f46f6191a6751b4fd60a4eeb979248bf9dda63d141eebead5827cfc2eeda",
+      "build-font-feature-metrics.py": "f224bb737e1478aa0a584ca4297d2e0380222b9cbdbf998798deb238c2eecb8e"
+    },
+    "publicSourcesSHA256": "3ba73d89666f286481582fb845964508c5b6b3b67d08d599adbb6c87cc2e4c66",
+    "reports": [
+      {
+        "file": "external-artifact:right-effort-anapana-multilingual/qa/anapana-final-standard-coverage.json",
+        "sha256": "8dd76009308d49e524244e2e2e024ddca288dcc3e884a6c7246bb8b833b08565"
+      },
+      {
+        "file": "external-artifact:right-effort-anapana-multilingual/qa/anapana-final-responsive-coverage.json",
+        "sha256": "57e540311683fe99f5f2db35ae79e2072d3daf54c54e4e88cc703477202ad74f"
+      },
+      {
+        "file": "external-artifact:right-effort-anapana-multilingual/qa/anapana-final-lifecycle-coverage.json",
+        "sha256": "1539beae2a7b8d10dec10e211038a4eb90990e425b998b545a0c6d06224eea9e"
+      },
+      {
+        "file": "external-artifact:right-effort-anapana-multilingual/qa/anapana-comic-finalize/summary.json",
+        "sha256": "ccbca0c94db4dfa24f6968ad4b67fc20f75cbdc982b2bcb8486eb69daef4b023"
+      },
+      {
+        "file": "external-artifact:right-effort-anapana-multilingual/qa/anapana-rev3-fallback-final/report.json",
+        "sha256": "b523db57312da89817c5d0c2e177edfdd40e58af25d9955dd98e4216437290d8"
+      },
+      {
+        "file": "external-artifact:right-effort-anapana-multilingual/qa/anapana-rev3-fallback-final/source-fallback-summary.json",
+        "sha256": "0c4b599b32cf174afec6ef8d1677de0e64d0450af6ebc23cb10c033b181ea8cd"
+      },
+      {
+        "file": "external-artifact:right-effort-anapana-multilingual/qa/anapana-fulltext-reach-final/report.json",
+        "sha256": "a22f7993e0a40b30b495ba2a3a4168b79fa654fc64aeec95462d701b7e7d39e0"
+      },
+      {
+        "file": "external-artifact:right-effort-anapana-multilingual/qa/anapana-fulltext-reach-final/ja-phone-summary-exhaustive-goal-resolution.json",
+        "sha256": "bec18a756c9254b7ec7f02dcafb84d1af4235ad92abe35f2f92eacb4a656c943"
+      },
+      {
+        "file": "external-artifact:right-effort-anapana-multilingual/qa/anapana-source-modal-reach-final/report.json",
+        "sha256": "3489d8431b60938a7a16916b16ef518a27f90913c62b5546f7cc7f289d4ca33d"
+      },
+      {
+        "file": "external-artifact:right-effort-anapana-multilingual/qa/anapana-rev3-S03-caption-input-latency-final/combined-summary.json",
+        "sha256": "15d806bc3b4376e32abcb925397b261c56ebd0c6f6540f4511022246cc6db47c"
+      },
+      {
+        "file": "external-artifact:right-effort-anapana-multilingual/qa/source-anapana-rev3-rwd-paused-font-final/source-font-closure-summary.json",
+        "sha256": "2e02a510f71ce224e535dc334bc32a5b64fb3716da0baabdf9e35ee077ed0211"
+      },
+      {
+        "file": "external-artifact:right-effort-anapana-multilingual/qa/paused-font-inspector-finalize/five-states-final-summary.json",
+        "sha256": "9534956149a7773052b617cdebfec6757bbe3bf9de6e1ce7f2499223c0165a18"
+      },
+      {
+        "file": "external-artifact:right-effort-anapana-multilingual/qa/anapana-standard-added-S03-S11-guard-replay.json",
+        "sha256": "019da8413d8ea4bb31888dd7d091b7bd305f3144fc0f6f8c78fb8193f051329b"
+      },
+      {
+        "file": "external-artifact:right-effort-anapana-multilingual/qa/anapana-responsive-added-S03-S11-guard-replay.json",
+        "sha256": "e089142e29d5fd9cab119f6f9c9d0bea85ff1654ae0a35cf00e7e913864c7de0"
+      },
+      {
+        "file": "external-artifact:right-effort-anapana-multilingual/qa/central-required-final-plus-S03-S11-contracts.json",
+        "sha256": "5f4d0fe37351dc0ad529c8284f9f99924deff23ba3be8ccfdd1be89c9d999505"
+      },
+      {
+        "file": "external-artifact:right-effort-anapana-multilingual/qa/material-variants-final-rev2.json",
+        "sha256": "36991962f7c205e30d42a618ede142cdc113cb55b83ced5fa718db8a204f8b8e"
+      },
+      {
+        "file": "external-artifact:right-effort-anapana-multilingual/qa/anapana-side-arrow-purpose-map.json",
+        "sha256": "24ccc235f381a69af9cda75676167fc33ba10edb51627da1a80185ba1b61160f"
+      },
+      {
+        "file": "external-artifact:right-effort-anapana-multilingual/qa/anapana-peripheral-leaf-sidearrow-policy.json",
+        "sha256": "e50dec8b0dc318988b32578b287063969dd46fcf901638d84e459a21d3a3c1dc"
+      },
+      {
+        "file": "external-artifact:right-effort-anapana-multilingual/qa/anapana-owned-lifecycle-empty-cssom-final-resolution.json",
+        "sha256": "41419bd7fc769a0c2c4654fd4bd375d64ae6bdbb876e380344210844da6c96c4"
+      },
+      {
+        "file": "external-artifact:right-effort-anapana-multilingual/qa/anapana-owned-lifecycle-rev3-continuation-final/actual-Now-ink-resolution.json",
+        "sha256": "d29cd32a3f731d0a17a2fcef51b5092a0f8eea0ad786ad9e4b59728f609668e4"
+      },
+      {
+        "file": "external-artifact:right-effort-anapana-multilingual/runtime/final-rwd-repair-batch/branch-impact-after-ana-final.json",
+        "sha256": "ac14a43ab5aa0a0b0bf76547b0ef00ab7f8ebd38adc55e87fcbf225306d02fec"
+      },
+      {
+        "file": "external-artifact:right-effort-anapana-multilingual/runtime/anapana-S03-live-Y-repair/branch-impact.json",
+        "sha256": "cc659cd49926dee1866dcbac06734af419969211a6c66ab01496b81495e06109"
+      },
+      {
+        "file": "external-artifact:right-effort-anapana-multilingual/review-final/ana-next-temporal-repair-2/report.json",
+        "sha256": "e29fb81dc95de21e3c370e53c81646308fc59811b6ae7f4d76b2103d8289fa2a"
+      }
+    ],
+    "semanticResolutions": {
+      "ordinaryFooter": "Source-bound control-only complete body silhouette applies side arrows; ordinary lower robe/lap/mat may underlay fixed Auto/ArtOnly. Actual full heads, independent paws, held/teaching props and breath remain protected against all controls and reader ink.",
+      "decorativeLeaves": "Only two root-reviewed extra-left repeated S07 leaves may underlay side arrows, with exact image and contour hashes. Inner leaves/chain/orb/lamp and all S08 magnifier-handle pixels remain protected.",
+      "ordinaryStyleMetadata": "Only absent versus empty style attribute with BOTH complete inline CSSOM maps empty is equivalent on original controls/hosts; every actual declaration/value/priority/focus/book/native ownership field and captured geometry stays exact. Raw flags/failures retained. No geometry inferred for older records lacking actual rect fields.",
+      "firstWord": "Actual positive-platform-font glyph ink must lie in exact host clip. Font em-box Range overhang is recorded but does not imply painted ink clipping; no margin/font/clip/tolerance change."
+    },
+    "unresolved": 0,
+    "limits": [
+      "Headless Chromium desktop emulation, not a physical-device certificate. Original iPhone/iPad landscape profiles and portrait/short/resizing were exercised.",
+      "Landscape control displacement checks use total actual native-rail displacement including protected shared shifts and book shifts, bounded64px. Portrait native flow uses same horizontal rails and arrows below complete art+8px, with orientation-specific vertical displacement.",
+      "Only verified transparent44 modes use actual unshadowed chevron paint for art/text collisions; 44px touch bounds independently remain inside safe area and clear other controls.",
+      "Actual sampled mask arithmetic is not an every-pixel certificate. Source-bound central guards protect main roles/required props, not every decorative crop or ambient torso pixel.",
+      "All original/failed candidate reports, actual-font acquisition attempts and auditor revisions remain immutable evidence; no guessed-font or skipped authored-glyph pass.",
+      "Screenshots retained for all unique graphics/native active panels/languages/devices, key long captions and every failure; full DOM/glyph/geometry coverage includes all logical states.",
+      "Current native/trusted/source/canonical/art/static/protected scope proofs are separate root-owned receipts; map completion return uses a recorded navigation with a minimal fixture, not a live map-render claim."
+    ]
+  },
+  "completeCoverageReceipt": {
+    "path": "external-artifact:right-effort-anapana-multilingual/qa/coverage-summary.json",
+    "SHA256": "34a107dd0f8a4bb8ed6fc2d81f044d714a64691820e763482ed10f7fff94b811",
+    "result": "pass"
+  },
+  "visualScreenshotReview": {
+    "path": "external-artifact:right-effort-anapana-multilingual/root-final-screen-review.json",
+    "SHA256": "f4c8435cf0ab61259b04dd151b95c752da84a6e4e2e3667090c6af4f251ce76b",
+    "scope": "Root directly opened exact supplied screenshots; capture stage is disclosed per entry. These visual reviews supplement independent final geometry/interaction matrices and do not represent physical-device testing.",
+    "screens": [
+      {
+        "book": "anapana",
+        "case": "short-landscape-en",
+        "page": 1,
+        "path": "external-artifact:right-effort-anapana-multilingual/qa/anapana-final-short-transparent-applied/anapana-phone-en-001.png",
+        "SHA256": "8a91969e55f2e75c30019e97d46182a3403d66e91049d96203fdd4732f10a705",
+        "result": "accepted",
+        "observations": "Directly opened current r4 short English reader screenshot. Both natural full heads, nose-attached breathing support and all four high crossed paws clear above actual source text. New transparent disabled Previous sits off the first head; active ordinary Next sits toward outer airflow continuation, whose decorative wing curves remain distinct from the protected initial nose/stream support. Ordinary folded robe/lap continues behind fixed footer intentionally. Two original in/out illustration labels readable, whole narration fits, long progress title uses existing responsive ellipsis. No bright seams or embedded paws.",
+        "captureStage": "Final S01 r4 applied; before the later S06-only 4px ToC clearance correction. This visual review is scene-specific, not a full final runtime cohort claim."
+      },
+      {
+        "book": "anapana",
+        "case": "phone-en",
+        "page": 15,
+        "path": "external-artifact:right-effort-anapana-multilingual/qa/anapana-rev2-standard-final/anapana-phone-en-index-14-015.png",
+        "SHA256": "004ed1a997c78e4c4ac3e64abdc57e0c0fd76ebe39680643548dc6ab8bf6d75f",
+        "result": "accepted",
+        "observations": "Five labels retain full English words and clearly separate from all five monsters, kitten head/paws and held staff; whole uncropped scene remains visible. Upper narration is the bounded original scroll host; footer source is separated.",
+        "captureStage": "Final revision 2 standard replacement matrix; completed case in ongoing immutable-cohort run",
+        "runtimeFreezeSHA256": "893771bf8050af5fcaa52d957a646b3a36d22286db195961473582e4c9700735"
+      },
+      {
+        "book": "anapana",
+        "case": "phone-en",
+        "page": 85,
+        "path": "external-artifact:right-effort-anapana-multilingual/qa/anapana-rev2-standard-final/anapana-phone-en-index-84-085.png",
+        "SHA256": "ec64cd0db6984a36699ba5ea7989a15ecbb1ac9732b4dbab7156828b605d94ad",
+        "result": "accepted",
+        "observations": "Four-column scene focus and side wings darken continuously. Magnifier and full handle remain above the source preview; complete first/fourth figures and hands clear. Existing original footer anchors remain fixed; the page-specific one-row preview preserves the full-text action.",
+        "captureStage": "Final revision 2 standard replacement matrix; completed case in ongoing immutable-cohort run",
+        "runtimeFreezeSHA256": "893771bf8050af5fcaa52d957a646b3a36d22286db195961473582e4c9700735"
+      },
+      {
+        "book": "anapana",
+        "case": "phone-portrait-en",
+        "page": 14,
+        "path": "external-artifact:right-effort-anapana-multilingual/qa/anapana-rev2-responsive-fresh-final/anapana-phone-portrait-en-index13-phone-portrait-13.png",
+        "SHA256": "be3c600e1cb4bcb58d3b82f5ebba774ee7d35b06416d7b544a93ec62f2e99297",
+        "result": "accepted",
+        "observations": "Original portrait flow retained. Complete scene and five full-word labels fit without touching monsters/kitten/staff; both native arrows appear below the whole image. Long narration and scripture remain in original bounded hosts.",
+        "captureStage": "Final revision2 replacement matrix, completed case, current immutable cohort",
+        "runtimeFreezeSHA256": "893771bf8050af5fcaa52d957a646b3a36d22286db195961473582e4c9700735"
+      },
+      {
+        "book": "anapana",
+        "case": "ipad-en",
+        "page": 107,
+        "path": "external-artifact:right-effort-anapana-multilingual/qa/anapana-rev2-standard-final/anapana-ipad-en-index-106-107.png",
+        "SHA256": "7cb94a72a5e15e24be409be307c28a94ccc35c09192e4e84c41290a31e2b5a35",
+        "result": "accepted",
+        "observations": "Complete three-column scene,10 number papers, breath paths and three entire cats remain visible. Side arrows clear full heads/bodies and actual thin halo. No cut side seams; original caption and fixed source/footer remain in their expected hosts.",
+        "captureStage": "Final revision2 replacement matrix, completed case, current immutable cohort",
+        "runtimeFreezeSHA256": "893771bf8050af5fcaa52d957a646b3a36d22286db195961473582e4c9700735"
+      },
+      {
+        "book": "anapana",
+        "case": "short-landscape-en",
+        "page": 14,
+        "path": "external-artifact:right-effort-anapana-multilingual/qa/anapana-rev2-responsive-fresh-final/anapana-short-landscape-en-index13-short-landscape-13.png",
+        "SHA256": "9af78e7713f1e51fb499c960238caea6e4107061235326b9bfaa7ed361d8133e",
+        "result": "accepted",
+        "observations": "Short landscape full-word labels are clear of every monster and staff/paws. Original-font chevrons remain visible with transparent touch areas; source preview is below required art. Single-row upper narration is intentionally scrollable, not omitted.",
+        "captureStage": "Final revision2 RWD replacement matrix; completed case/current immutable cohort",
+        "runtimeFreezeSHA256": "893771bf8050af5fcaa52d957a646b3a36d22286db195961473582e4c9700735"
+      },
+      {
+        "book": "anapana",
+        "case": "short-landscape-en",
+        "page": 83,
+        "path": "external-artifact:right-effort-anapana-multilingual/qa/anapana-rev2-responsive-fresh-final/anapana-short-landscape-en-index82-short-landscape-82.png",
+        "SHA256": "137495b9965f0632d715d65507ea02694ee89ceef06c48e61a1b71b1a5e15590",
+        "result": "accepted",
+        "observations": "Short landscape four-column image keeps full magnifier and handle above the bounded source. Primary hands/props and headings remain distinct. Continuous panel shading, full foreign terms and natural source action remain intact.",
+        "captureStage": "Final revision2 RWD replacement matrix; completed case/current immutable cohort",
+        "runtimeFreezeSHA256": "893771bf8050af5fcaa52d957a646b3a36d22286db195961473582e4c9700735"
+      },
+      {
+        "book": "anapana",
+        "case": "short-landscape-zh-Hant",
+        "page": 14,
+        "path": "external-artifact:right-effort-anapana-multilingual/qa/anapana-rev3-S03-responsive-final/anapana-short-landscape-zh-Hant-index13-short-landscape-13.png",
+        "SHA256": "39068dcd7deb83926b339968f27bc886265196b4ceb63626bce8a80de270e17c",
+        "result": "accepted",
+        "observations": "Revision3 real short-landscape rendering: allfive original-size Hant labels are separated from complete monsters and main kitten/staff. Native chevrons are visibly clear, original caption/source/footer hosts retained. Complements actual1920frame stable-position and trustedPure/rotation roundtrips.",
+        "captureStage": "Final revision3 focused S03 responsive matrix; currentJSf753/source3ba",
+        "runtimeFreezeSHA256": "bd8594d61c140d79dbd2a8480e385403e0dfff2fa033890508ccb55c2af023b8"
+      }
+    ]
+  },
+  "relatedFiveHindrancesCorrection": {
+    "path": "../../mindfulness/book/s19-label-corrections.json",
+    "SHA256": "f47314432abd565ca3dd2e4317cc2fa228332bcf0a37d4a1b5f6a1c4d84accf4",
+    "result": "pass"
+  },
+  "trustedGameReader": {
+    "summary": {
+      "book": "anapana",
+      "result": "pass",
+      "report": "external-artifact:right-effort-anapana-multilingual/qa/trusted-ui/anapana-rev3-final-1/report.json",
+      "reportSHA256": "72282c828b80c0643d0eebba53bbd71476ccaa4ff534fcb487cb78f2c8221455",
+      "started": "2026-12-09T06:25:52.220Z",
+      "ended": "2026-12-09T06:28:08.003Z",
+      "cases": 4,
+      "hantSequentialStates": 238,
+      "hantMainSequenceNextTaps": 236,
+      "foreignTargetedCases": 2,
+      "normalConsolePageErrors": 0,
+      "normalHTTPFailures": 0,
+      "normalRequestFailures": 0,
+      "inputsUnchanged": true,
+      "productFiles": 55,
+      "harnessSHA256": {
+        "root-ui.mjs": "d870bd1fe9610af5c4a04980e0f2a61b6342f727ee9b82ee23ea578ddcfcdbe1",
+        "qa-lib.mjs": "314d728da7841e60cce00d841bcbf79e2e977955d093d7324c39c386a5dc0548"
+      },
+      "actionsByName": {
+        "first-page-and-total": 4,
+        "trusted-next-prev": 4,
+        "pure-art-roundtrip": 4,
+        "autoplay-real-timer-and-stop": 4,
+        "trusted-toc": 4,
+        "normal-reload-bookmark": 4,
+        "trusted-full-scripture": 4,
+        "all-authored-pages-trusted-next": 2,
+        "trusted-completion": 4,
+        "six-rapid-trusted-next-taps": 2
+      },
+      "scope": "Actual trusted Playwright taps in Headless Chromium at phone852x393 DPR3/safe59,59,0,21 and iPad1180x820 DPR2; map return fulfilled with minimal document after actual navigation and saved completion. No physical-device or map-render claim. All Hant pages traversed by real Next; foreign cases targeted only.",
+      "visualReview": [
+        "anapana-zh-Hant-phone-finish.png",
+        "anapana-ja-ipad-finish.png"
+      ],
+      "visualReviewDetails": [
+        {
+          "file": "external-artifact:right-effort-anapana-multilingual/qa/trusted-ui/anapana-rev3-final-1/anapana-zh-Hant-phone-finish.png",
+          "SHA256": "31b87a2b6931260dc4b9fa78b719bf2f48570a42c5e9b7995634491156a01f2e",
+          "observation": "Intentional summary scroll card beginning sections, separate fixed Finish/Prev. No fullscroll reach claim from this screenshot."
+        },
+        {
+          "file": "external-artifact:right-effort-anapana-multilingual/qa/trusted-ui/anapana-rev3-final-1/anapana-ja-ipad-finish.png",
+          "SHA256": "8ad4d66c15c44ddfd65ac18507a802f30ab828aacad2bb29c193a099f4e8a250",
+          "observation": "Japanese structured summary card beginning sections visibly clear and separate from Finish/header; scroll reach tested separately."
+        }
+      ],
+      "edition": "Anapana revision3 final",
+      "historicalSummaryBackup": "external-artifact:right-effort-anapana-multilingual/qa/trusted-ui/historical-summaries-before-anapana-rev3/summary-anapana.json",
+      "currentGuardUTC": "2026-12-09T06:31:46.788379+00:00",
+      "productChangedSinceRun": [],
+      "sourceMetadataSHA256": "3ba73d89666f286481582fb845964508c5b6b3b67d08d599adbb6c87cc2e4c66",
+      "sourceMetadataGuard": "Launcher checked exact metadata hash before run; checked exact same hash now. sources.json is separate from runtime bookCohort inputs.",
+      "caseDetails": [
+        {
+          "lang": "zh-Hant",
+          "device": "phone",
+          "result": "pass",
+          "sequentialStates": 119,
+          "actions": [
+            {
+              "name": "first-page-and-total",
+              "state": {
+                "bookId": "anapana",
+                "title": "安那般那與止觀",
+                "lang": "zh-Hant",
+                "reviewing": false,
+                "fitMode": "contain",
+                "pureMode": false,
+                "autoPlay": false,
+                "lastAutoDelayMs": 6000,
+                "index": 0,
+                "total": 119,
+                "illustrated": true,
+                "sheetOpen": false,
+                "scripturePreview": "雜阿含經第802經若比丘修習安那般那念，多修習者，得身心止息，有覺有觀寂滅，純一明分想修習滿足。",
+                "sourceHref": "http://127.0.0.1:3067/anapana/index.html#Q01"
+              },
+              "frameLang": "zh-Hant-TW",
+              "touchActions": {
+                "ag-prev": "manipulation",
+                "ag-next": "manipulation"
+              }
+            },
+            {
+              "name": "trusted-next-prev",
+              "pass": true
+            },
+            {
+              "name": "pure-art-roundtrip",
+              "pass": true
+            },
+            {
+              "name": "autoplay-real-timer-and-stop",
+              "arrivedIndex": 1
+            },
+            {
+              "name": "trusted-toc",
+              "scene": "S03",
+              "expected": 13,
+              "state": {
+                "bookId": "anapana",
+                "title": "安那般那與止觀",
+                "lang": "zh-Hant",
+                "reviewing": false,
+                "fitMode": "contain",
+                "pureMode": false,
+                "autoPlay": false,
+                "lastAutoDelayMs": 10580,
+                "index": 13,
+                "total": 119,
+                "illustrated": true,
+                "sheetOpen": false,
+                "scripturePreview": "雜阿含經第803經端身正坐，繫念面前，斷世貪愛，離欲清淨，瞋恚、睡眠、掉悔、疑斷，度諸疑惑，於諸善法心得決定，遠離五蓋煩惱於心，令慧力羸，為障礙分，不趣涅槃。",
+                "sourceHref": "http://127.0.0.1:3067/anapana/index.html#Q06"
+              }
+            },
+            {
+              "name": "normal-reload-bookmark",
+              "expected": 14,
+              "state": {
+                "bookId": "anapana",
+                "title": "安那般那與止觀",
+                "lang": "zh-Hant",
+                "reviewing": false,
+                "fitMode": "contain",
+                "pureMode": false,
+                "autoPlay": false,
+                "lastAutoDelayMs": 6000,
+                "index": 14,
+                "total": 119,
+                "illustrated": true,
+                "sheetOpen": false,
+                "scripturePreview": "雜阿含經第803經端身正坐，繫念面前，斷世貪愛，離欲清淨，瞋恚、睡眠、掉悔、疑斷，度諸疑惑，於諸善法心得決定，遠離五蓋煩惱於心，令慧力羸，為障礙分，不趣涅槃。",
+                "sourceHref": "http://127.0.0.1:3067/anapana/index.html#Q06"
+              }
+            },
+            {
+              "name": "trusted-full-scripture",
+              "source": "http://127.0.0.1:3067/anapana/index.html#Q06",
+              "characters": 80
+            },
+            {
+              "name": "all-authored-pages-trusted-next",
+              "states": 119,
+              "nextTaps": 118
+            },
+            {
+              "name": "trusted-completion",
+              "destination": "http://127.0.0.1:3067/game_antigravity/index.html?completed=anapana#map",
+              "savedPosition": 118,
+              "completionRecorded": true,
+              "mapRenderingOutsideScope": true
+            }
+          ]
+        },
+        {
+          "lang": "zh-Hant",
+          "device": "ipad",
+          "result": "pass",
+          "sequentialStates": 119,
+          "actions": [
+            {
+              "name": "first-page-and-total",
+              "state": {
+                "bookId": "anapana",
+                "title": "安那般那與止觀",
+                "lang": "zh-Hant",
+                "reviewing": false,
+                "fitMode": "contain",
+                "pureMode": false,
+                "autoPlay": false,
+                "lastAutoDelayMs": 6000,
+                "index": 0,
+                "total": 119,
+                "illustrated": true,
+                "sheetOpen": false,
+                "scripturePreview": "雜阿含經第802經若比丘修習安那般那念，多修習者，得身心止息，有覺有觀寂滅，純一明分想修習滿足。",
+                "sourceHref": "http://127.0.0.1:3067/anapana/index.html#Q01"
+              },
+              "frameLang": "zh-Hant-TW",
+              "touchActions": {
+                "ag-prev": "manipulation",
+                "ag-next": "manipulation"
+              }
+            },
+            {
+              "name": "trusted-next-prev",
+              "pass": true
+            },
+            {
+              "name": "pure-art-roundtrip",
+              "pass": true
+            },
+            {
+              "name": "autoplay-real-timer-and-stop",
+              "arrivedIndex": 1
+            },
+            {
+              "name": "trusted-toc",
+              "scene": "S03",
+              "expected": 13,
+              "state": {
+                "bookId": "anapana",
+                "title": "安那般那與止觀",
+                "lang": "zh-Hant",
+                "reviewing": false,
+                "fitMode": "contain",
+                "pureMode": false,
+                "autoPlay": false,
+                "lastAutoDelayMs": 10580,
+                "index": 13,
+                "total": 119,
+                "illustrated": true,
+                "sheetOpen": false,
+                "scripturePreview": "雜阿含經第803經端身正坐，繫念面前，斷世貪愛，離欲清淨，瞋恚、睡眠、掉悔、疑斷，度諸疑惑，於諸善法心得決定，遠離五蓋煩惱於心，令慧力羸，為障礙分，不趣涅槃。",
+                "sourceHref": "http://127.0.0.1:3067/anapana/index.html#Q06"
+              }
+            },
+            {
+              "name": "normal-reload-bookmark",
+              "expected": 14,
+              "state": {
+                "bookId": "anapana",
+                "title": "安那般那與止觀",
+                "lang": "zh-Hant",
+                "reviewing": false,
+                "fitMode": "contain",
+                "pureMode": false,
+                "autoPlay": false,
+                "lastAutoDelayMs": 6000,
+                "index": 14,
+                "total": 119,
+                "illustrated": true,
+                "sheetOpen": false,
+                "scripturePreview": "雜阿含經第803經端身正坐，繫念面前，斷世貪愛，離欲清淨，瞋恚、睡眠、掉悔、疑斷，度諸疑惑，於諸善法心得決定，遠離五蓋煩惱於心，令慧力羸，為障礙分，不趣涅槃。",
+                "sourceHref": "http://127.0.0.1:3067/anapana/index.html#Q06"
+              }
+            },
+            {
+              "name": "trusted-full-scripture",
+              "source": "http://127.0.0.1:3067/anapana/index.html#Q06",
+              "characters": 80
+            },
+            {
+              "name": "all-authored-pages-trusted-next",
+              "states": 119,
+              "nextTaps": 118
+            },
+            {
+              "name": "trusted-completion",
+              "destination": "http://127.0.0.1:3067/game_antigravity/index.html?completed=anapana#map",
+              "savedPosition": 118,
+              "completionRecorded": true,
+              "mapRenderingOutsideScope": true
+            }
+          ]
+        },
+        {
+          "lang": "en",
+          "device": "phone",
+          "result": "pass",
+          "sequentialStates": 0,
+          "actions": [
+            {
+              "name": "first-page-and-total",
+              "state": {
+                "bookId": "anapana",
+                "title": "Mindfulness of Breathing, Serenity, and Insight",
+                "lang": "en",
+                "reviewing": false,
+                "fitMode": "contain",
+                "pureMode": false,
+                "autoPlay": false,
+                "lastAutoDelayMs": 6000,
+                "index": 0,
+                "total": 119,
+                "illustrated": true,
+                "sheetOpen": false,
+                "scripturePreview": "MN 118 · Mindfulness of Breathing — Bhikkhu Sujato / SuttaCentral (CC0); related comparison to SA802Mendicants, when mindfulness of breathing is developed and cultivated it is very fruitful and beneficial. When the mind is full of rapture, the body and mind become tranquil. SA802 has no full Pāli parallel identified in the consulted SuttaCentral metadata. These related MN118 passages describe the benefits of mindfulness of breathing and tranquility of body and mind, rather than translating every Chinese phrase. Original Chinese quotation (source used by this picture book)若比丘修習安那般那念，多修習者，得身心止息，有覺有觀寂滅，純一明分想修習滿足。 雜阿含經第802經",
+                "sourceHref": "https://suttacentral.net/mn118/en/sujato"
+              },
+              "frameLang": "en",
+              "touchActions": {
+                "ag-prev": "manipulation",
+                "ag-next": "manipulation"
+              }
+            },
+            {
+              "name": "trusted-next-prev",
+              "pass": true
+            },
+            {
+              "name": "pure-art-roundtrip",
+              "pass": true
+            },
+            {
+              "name": "autoplay-real-timer-and-stop",
+              "arrivedIndex": 1
+            },
+            {
+              "name": "trusted-toc",
+              "scene": "S03",
+              "expected": 13,
+              "state": {
+                "bookId": "anapana",
+                "title": "Mindfulness of Breathing, Serenity, and Insight",
+                "lang": "en",
+                "reviewing": false,
+                "fitMode": "contain",
+                "pureMode": false,
+                "autoPlay": false,
+                "lastAutoDelayMs": 13000,
+                "index": 13,
+                "total": 119,
+                "illustrated": true,
+                "sheetOpen": false,
+                "scripturePreview": "MN 39 · The Longer Discourse at Assapura — Bhikkhu Sujato / SuttaCentral (CC0); related five-hindrance comparisonGiving up covetousness for the world, they meditate with a heart rid of covetousness, cleansing the mind of covetousness. Giving up ill will and malevolence, they meditate with a mind rid of ill will, full of sympathy for all living beings, cleansing the mind of ill will. Giving up dullness and drowsiness, they meditate with a mind rid of dullness and drowsiness, perceiving light, mindful and aware, cleansing the mind of dullness and drowsiness. Giving up restlessness and remorse, they meditate without restlessness, their mind settled internally, cleansing the mind of restlessness and remorse. Giving up doubt, they meditate having gone beyond doubt, not undecided about skillful qualities, cleansing the mind of doubt. They give up these five hindrances, corruptions of the heart that weaken wisdom. MN118’s sixteen-step section does not include this preparatory five-hindrance formula. The related MN39 passage is quoted separately; it is not claimed to be a translation or full parallel of SA803. Original Chinese quotation (source used by this picture book)端身正坐，繫念面前，斷世貪愛，離欲清淨，瞋恚、睡眠、掉悔、疑斷，度諸疑惑，於諸善法心得決定，遠離五蓋煩惱於心，令慧力羸，為障礙分，不趣涅槃。 雜阿含經第803經",
+                "sourceHref": "https://suttacentral.net/mn39/en/sujato"
+              }
+            },
+            {
+              "name": "normal-reload-bookmark",
+              "expected": 14,
+              "state": {
+                "bookId": "anapana",
+                "title": "Mindfulness of Breathing, Serenity, and Insight",
+                "lang": "en",
+                "reviewing": false,
+                "fitMode": "contain",
+                "pureMode": false,
+                "autoPlay": false,
+                "lastAutoDelayMs": 6000,
+                "index": 14,
+                "total": 119,
+                "illustrated": true,
+                "sheetOpen": false,
+                "scripturePreview": "MN 39 · The Longer Discourse at Assapura — Bhikkhu Sujato / SuttaCentral (CC0); related five-hindrance comparisonGiving up covetousness for the world, they meditate with a heart rid of covetousness, cleansing the mind of covetousness. Giving up ill will and malevolence, they meditate with a mind rid of ill will, full of sympathy for all living beings, cleansing the mind of ill will. Giving up dullness and drowsiness, they meditate with a mind rid of dullness and drowsiness, perceiving light, mindful and aware, cleansing the mind of dullness and drowsiness. Giving up restlessness and remorse, they meditate without restlessness, their mind settled internally, cleansing the mind of restlessness and remorse. Giving up doubt, they meditate having gone beyond doubt, not undecided about skillful qualities, cleansing the mind of doubt. They give up these five hindrances, corruptions of the heart that weaken wisdom. MN118’s sixteen-step section does not include this preparatory five-hindrance formula. The related MN39 passage is quoted separately; it is not claimed to be a translation or full parallel of SA803. Original Chinese quotation (source used by this picture book)端身正坐，繫念面前，斷世貪愛，離欲清淨，瞋恚、睡眠、掉悔、疑斷，度諸疑惑，於諸善法心得決定，遠離五蓋煩惱於心，令慧力羸，為障礙分，不趣涅槃。 雜阿含經第803經",
+                "sourceHref": "https://suttacentral.net/mn39/en/sujato"
+              }
+            },
+            {
+              "name": "trusted-full-scripture",
+              "source": "https://suttacentral.net/mn39/en/sujato",
+              "characters": 1270
+            },
+            {
+              "name": "six-rapid-trusted-next-taps",
+              "state": {
+                "bookId": "anapana",
+                "title": "Mindfulness of Breathing, Serenity, and Insight",
+                "lang": "en",
+                "reviewing": false,
+                "fitMode": "contain",
+                "pureMode": false,
+                "autoPlay": false,
+                "lastAutoDelayMs": 6000,
+                "index": 6,
+                "total": 119,
+                "illustrated": true,
+                "sheetOpen": false,
+                "scripturePreview": "MN 118 · Mindfulness of Breathing — Bhikkhu Sujato / SuttaCentral (CC0); related comparison to SA802Mendicants, when mindfulness of breathing is developed and cultivated it is very fruitful and beneficial. When the mind is full of rapture, the body and mind become tranquil. SA802 has no full Pāli parallel identified in the consulted SuttaCentral metadata. These related MN118 passages describe the benefits of mindfulness of breathing and tranquility of body and mind, rather than translating every Chinese phrase. Original Chinese quotation (source used by this picture book)若比丘修習安那般那念，多修習者，得身心止息，有覺有觀寂滅，純一明分想修習滿足。 雜阿含經第802經",
+                "sourceHref": "https://suttacentral.net/mn118/en/sujato"
+              }
+            },
+            {
+              "name": "trusted-completion",
+              "destination": "http://127.0.0.1:3067/game_antigravity/index.html?completed=anapana#map",
+              "savedPosition": 118,
+              "completionRecorded": true,
+              "mapRenderingOutsideScope": true
+            }
+          ]
+        },
+        {
+          "lang": "ja",
+          "device": "ipad",
+          "result": "pass",
+          "sequentialStates": 0,
+          "actions": [
+            {
+              "name": "first-page-and-total",
+              "state": {
+                "bookId": "anapana",
+                "title": "安那般那と止観",
+                "lang": "ja",
+                "reviewing": false,
+                "fitMode": "contain",
+                "pureMode": false,
+                "autoPlay": false,
+                "lastAutoDelayMs": 6000,
+                "index": 0,
+                "total": 119,
+                "illustrated": true,
+                "sheetOpen": false,
+                "scripturePreview": "MN118〈呼吸についての気づきの経〉｜関西パーリ語実習会訳／SuttaCentral／CC BY-NC-ND 3.0喜悦の意ある者の、身体もまた静息し、心もまた静息します。 漢訳SA802の逐語訳ではなく、呼吸の修習による身心の静息を述べる関連箇所MN118を引用します。漢訳の有覚有観・明分想を、この一文に付け足していません。 絵本が参照する漢訳原文若比丘修習安那般那念，多修習者，得身心止息，有覺有觀寂滅，純一明分想修習滿足。 漢訳『雑阿含経』第802経（大正蔵 T02n0099）｜東京大学SAT",
+                "sourceHref": "https://suttacentral.net/mn118/jpn/kansai"
+              },
+              "frameLang": "ja",
+              "touchActions": {
+                "ag-prev": "manipulation",
+                "ag-next": "manipulation"
+              }
+            },
+            {
+              "name": "trusted-next-prev",
+              "pass": true
+            },
+            {
+              "name": "pure-art-roundtrip",
+              "pass": true
+            },
+            {
+              "name": "autoplay-real-timer-and-stop",
+              "arrivedIndex": 1
+            },
+            {
+              "name": "trusted-toc",
+              "scene": "S03",
+              "expected": 13,
+              "state": {
+                "bookId": "anapana",
+                "title": "安那般那と止観",
+                "lang": "ja",
+                "reviewing": false,
+                "fitMode": "contain",
+                "pureMode": false,
+                "autoPlay": false,
+                "lastAutoDelayMs": 13000,
+                "index": 13,
+                "total": 119,
+                "illustrated": true,
+                "sheetOpen": false,
+                "scripturePreview": "MN39〈大いなるアッサプラの経〉｜関西パーリ語実習会訳／SuttaCentral／CC BY-NC-ND 3.0彼は、世における強欲〔の思い〕を捨棄して、強欲〔の思い〕が離れ去った心で〔世に〕住み、強欲〔の思い〕から心を完全に清めます。憎悪〔の思い〕と憤怒〔の思い〕を捨棄して、憎悪していない心の者として〔世に〕住み、一切の命ある生類たちに利益と慈しみ〔の思い〕ある者となり、憎悪〔の思い〕と憤怒〔の思い〕から心を完全に清めます。〔心の〕沈滞と眠気を捨棄して、〔心の〕沈滞と眠気が離れ去った者として〔世に〕住み、光明の表象ある気づきと正知の者となり、〔心の〕沈滞と眠気から心を完全に清めます。〔心の〕高揚と悔恨を捨棄して、〔心が〕高揚しない者として〔世に〕住み、内に寂止した心の者となり、〔心の〕高揚と悔恨から心を完全に清めます。疑惑〔の思い〕を捨棄して、疑惑〔の思い〕を超えた者として〔世に〕住み、諸々の善なる法（性質）について懐疑なき者となり、疑惑〔の思い〕から心を完全に清めます。 MN118の十六段階には、ここでの五蓋の詳説がありません。五蓋を離れる関連箇所MN39を、原文のまま引用しています。MN39をSA803全体の平行経とはしていません。 絵本が参照する漢訳原文端身正坐，繫念面前，斷世貪愛，離欲清淨，瞋恚、睡眠、掉悔、疑斷，度諸疑惑，於諸善法心得決定，遠離五蓋煩惱於心，令慧力羸，為障礙分，不趣涅槃。 漢訳『雑阿含経』第803経（大正蔵 T02n0099）｜東京大学SAT",
+                "sourceHref": "https://suttacentral.net/mn39/jpn/kansai"
+              }
+            },
+            {
+              "name": "normal-reload-bookmark",
+              "expected": 14,
+              "state": {
+                "bookId": "anapana",
+                "title": "安那般那と止観",
+                "lang": "ja",
+                "reviewing": false,
+                "fitMode": "contain",
+                "pureMode": false,
+                "autoPlay": false,
+                "lastAutoDelayMs": 6000,
+                "index": 14,
+                "total": 119,
+                "illustrated": true,
+                "sheetOpen": false,
+                "scripturePreview": "MN39〈大いなるアッサプラの経〉｜関西パーリ語実習会訳／SuttaCentral／CC BY-NC-ND 3.0彼は、世における強欲〔の思い〕を捨棄して、強欲〔の思い〕が離れ去った心で〔世に〕住み、強欲〔の思い〕から心を完全に清めます。憎悪〔の思い〕と憤怒〔の思い〕を捨棄して、憎悪していない心の者として〔世に〕住み、一切の命ある生類たちに利益と慈しみ〔の思い〕ある者となり、憎悪〔の思い〕と憤怒〔の思い〕から心を完全に清めます。〔心の〕沈滞と眠気を捨棄して、〔心の〕沈滞と眠気が離れ去った者として〔世に〕住み、光明の表象ある気づきと正知の者となり、〔心の〕沈滞と眠気から心を完全に清めます。〔心の〕高揚と悔恨を捨棄して、〔心が〕高揚しない者として〔世に〕住み、内に寂止した心の者となり、〔心の〕高揚と悔恨から心を完全に清めます。疑惑〔の思い〕を捨棄して、疑惑〔の思い〕を超えた者として〔世に〕住み、諸々の善なる法（性質）について懐疑なき者となり、疑惑〔の思い〕から心を完全に清めます。 MN118の十六段階には、ここでの五蓋の詳説がありません。五蓋を離れる関連箇所MN39を、原文のまま引用しています。MN39をSA803全体の平行経とはしていません。 絵本が参照する漢訳原文端身正坐，繫念面前，斷世貪愛，離欲清淨，瞋恚、睡眠、掉悔、疑斷，度諸疑惑，於諸善法心得決定，遠離五蓋煩惱於心，令慧力羸，為障礙分，不趣涅槃。 漢訳『雑阿含経』第803経（大正蔵 T02n0099）｜東京大学SAT",
+                "sourceHref": "https://suttacentral.net/mn39/jpn/kansai"
+              }
+            },
+            {
+              "name": "trusted-full-scripture",
+              "source": "https://suttacentral.net/mn39/jpn/kansai",
+              "characters": 654
+            },
+            {
+              "name": "six-rapid-trusted-next-taps",
+              "state": {
+                "bookId": "anapana",
+                "title": "安那般那と止観",
+                "lang": "ja",
+                "reviewing": false,
+                "fitMode": "contain",
+                "pureMode": false,
+                "autoPlay": false,
+                "lastAutoDelayMs": 6000,
+                "index": 6,
+                "total": 119,
+                "illustrated": true,
+                "sheetOpen": false,
+                "scripturePreview": "MN118〈呼吸についての気づきの経〉｜関西パーリ語実習会訳／SuttaCentral／CC BY-NC-ND 3.0喜悦の意ある者の、身体もまた静息し、心もまた静息します。 漢訳SA802の逐語訳ではなく、呼吸の修習による身心の静息を述べる関連箇所MN118を引用します。漢訳の有覚有観・明分想を、この一文に付け足していません。 絵本が参照する漢訳原文若比丘修習安那般那念，多修習者，得身心止息，有覺有觀寂滅，純一明分想修習滿足。 漢訳『雑阿含経』第802経（大正蔵 T02n0099）｜東京大学SAT",
+                "sourceHref": "https://suttacentral.net/mn118/jpn/kansai"
+              }
+            },
+            {
+              "name": "trusted-completion",
+              "destination": "http://127.0.0.1:3067/game_antigravity/index.html?completed=anapana#map",
+              "savedPosition": 118,
+              "completionRecorded": true,
+              "mapRenderingOutsideScope": true
+            }
+          ]
+        }
+      ]
+    },
+    "receipt": {
+      "path": "external-artifact:right-effort-anapana-multilingual/qa/trusted-ui/summary-anapana.json",
+      "SHA256": "deeed1e1443fa73513b9459702e102cddade00e0da710b834e4cfda1294d62bb",
+      "result": "pass"
+    }
+  },
+  "nativeReader": {
+    "summary": {
+      "result": "pass",
+      "runtimeRevision": 3,
+      "report": "external-artifact:right-effort-anapana-multilingual/qa/native-anapana-rev3-final-1796797503435/report.json",
+      "reportSHA256": "d35791b5d5468470e81f4ddb6bbb17757e6e17f8b82d804f4fdcfa0a52c34e29",
+      "bookId": "anapana",
+      "auditorSHA256": "8e14defc4321447f9cbe2f91699bb1aeb7e08b86a6901a99eebe50aba2b64614",
+      "executedAuditorAndHelperArchive": "external-artifact:right-effort-anapana-multilingual/qa/native-harness-revisions/8e14defc4321447f9cbe2f91699bb1aeb7e08b86a6901a99eebe50aba2b64614/helper-314d728da7841e60cce00d841bcbf79e2e977955d093d7324c39c386a5dc0548",
+      "nativeCases": 8,
+      "languages": [
+        "en",
+        "ja",
+        "zh-Hans",
+        "zh-Hant"
+      ],
+      "landscapeViewports": [
+        {
+          "width": 852,
+          "height": 393
+        },
+        {
+          "width": 1180,
+          "height": 820
+        }
+      ],
+      "rapidOrientationPhases": 16,
+      "rapidTouchTaps": 64,
+      "largestPairIntervalMs": 0.4000000059604645,
+      "rapidDispatch": "Control centers/initial availability read once before pairs; ordered pipelined native CDP touchStart/end pairs with browser-generated timestamps and trusted hit/page/scale assertions. No between-tap DOM reads, custom timestamps or threshold relaxation.",
+      "portraitLinkReachPhases": 8,
+      "normalErrors": 0,
+      "HTTPFailures": 0,
+      "requestFailures": 0,
+      "helperUnchanged": true,
+      "helperSHA256": "314d728da7841e60cce00d841bcbf79e2e977955d093d7324c39c386a5dc0548",
+      "productCohortUnchanged": true,
+      "actualSourceNavigations": 8,
+      "screenshots": [
+        "native-anapana-rev3-final-1796797503435/anapana-zh-Hant-phone-dense.png",
+        "native-anapana-rev3-final-1796797503435/anapana-zh-Hant-pad-dense.png",
+        "native-anapana-rev3-final-1796797503435/anapana-zh-Hans-phone-dense.png",
+        "native-anapana-rev3-final-1796797503435/anapana-zh-Hans-pad-dense.png",
+        "native-anapana-rev3-final-1796797503435/anapana-en-phone-dense.png",
+        "native-anapana-rev3-final-1796797503435/anapana-en-pad-dense.png",
+        "native-anapana-rev3-final-1796797503435/anapana-ja-phone-dense.png",
+        "native-anapana-rev3-final-1796797503435/anapana-ja-pad-dense.png"
+      ],
+      "portraitReadingLinkScreenshots": [
+        "native-anapana-rev3-final-1796797503435/anapana-zh-Hant-phone-portrait-reading-links.png",
+        "native-anapana-rev3-final-1796797503435/anapana-zh-Hant-pad-portrait-reading-links.png",
+        "native-anapana-rev3-final-1796797503435/anapana-zh-Hans-phone-portrait-reading-links.png",
+        "native-anapana-rev3-final-1796797503435/anapana-zh-Hans-pad-portrait-reading-links.png",
+        "native-anapana-rev3-final-1796797503435/anapana-en-phone-portrait-reading-links.png",
+        "native-anapana-rev3-final-1796797503435/anapana-en-pad-portrait-reading-links.png",
+        "native-anapana-rev3-final-1796797503435/anapana-ja-phone-portrait-reading-links.png",
+        "native-anapana-rev3-final-1796797503435/anapana-ja-pad-portrait-reading-links.png"
+      ],
+      "earlierDiagnostics": [
+        {
+          "report": "external-artifact:right-effort-anapana-multilingual/qa/native-anapana-final-1796787515972/report.json",
+          "SHA256": "ad451eeecd4430fbf9060314d22093cce1e3e2c4880728a316f4c7db8b5168c4",
+          "result": "fail",
+          "executedAuditorSHA256": "f8b4309d33dec7f8aaf0c30fe66e814241a280ef6a69230010330a213271fd4a",
+          "executedAuditorArchive": "external-artifact:right-effort-anapana-multilingual/qa/native-harness-revisions/f8b4309d33dec7f8aaf0c30fe66e814241a280ef6a69230010330a213271fd4a",
+          "caseCount": 4,
+          "reason": "Timed-input fixture interval485.1ms exceeded300ms after3passed cases. Actual targets/prehandler sequence and recorded scale remained correct. Prior per-tap visibility/enabled RPCs were removed from pairs."
+        },
+        {
+          "report": "external-artifact:right-effort-anapana-multilingual/qa/native-anapana-dispatch-diagnostic-1796787680374/report.json",
+          "SHA256": "cbcb9bc179e0268e7d07ac6d496a1a49c6c2b1990ca181cc374a66b8564d4928",
+          "result": "fail",
+          "executedAuditorSHA256": "8eea13cdb69570194f881b2c6f067bf5f1b948d08bed878ff9cefe5e58651620",
+          "executedAuditorArchive": "external-artifact:right-effort-anapana-multilingual/qa/native-harness-revisions/8eea13cdb69570194f881b2c6f067bf5f1b948d08bed878ff9cefe5e58651620",
+          "caseCount": 1,
+          "reason": "Harness precondition caught: Previous is correctly disabled on page one before Next. No rapid dispatch executed. Corrected expected authored initial availability."
+        },
+        {
+          "report": "external-artifact:right-effort-anapana-multilingual/qa/native-anapana-dispatch-diagnostic-1796787710069/report.json",
+          "SHA256": "d7efa7d8512b4d320cac2555d680f95e5b134c6de28810e9bf5046ed581d1022",
+          "result": "pass",
+          "executedAuditorSHA256": "c27f5c175e2ce205918d997f40255222771d5b8f1cc5708ea8eca620094cdb88",
+          "executedAuditorArchive": "external-artifact:right-effort-anapana-multilingual/qa/native-harness-revisions/c27f5c175e2ce205918d997f40255222771d5b8f1cc5708ea8eca620094cdb88",
+          "caseCount": 1,
+          "reason": "Targeted formerly failing Hans Pad case passed after resolving controls before dispatch; no product edits."
+        },
+        {
+          "report": "external-artifact:right-effort-anapana-multilingual/qa/native-anapana-final-cdp-1796787759053/report.json",
+          "SHA256": "a7002e0b86297ccaaf1ce1bf38e103fe56a7aff393a2aec28f064ea5abe292b6",
+          "result": "fail",
+          "executedAuditorSHA256": "c27f5c175e2ce205918d997f40255222771d5b8f1cc5708ea8eca620094cdb88",
+          "executedAuditorArchive": "external-artifact:right-effort-anapana-multilingual/qa/native-harness-revisions/c27f5c175e2ce205918d997f40255222771d5b8f1cc5708ea8eca620094cdb88",
+          "caseCount": 2,
+          "reason": "Sequential awaited CDP pair fixture interval512.2ms exceeded300ms on Hant Pad portrait. Recorded correct native targets/prehandler sequence/scale. Replaced awaited between-command transport gaps with ordered pipelined pair."
+        },
+        {
+          "report": "external-artifact:right-effort-anapana-multilingual/qa/native-anapana-pipeline-diagnostic-1796787845745/report.json",
+          "SHA256": "0fa63dd9a4086e1eacbbca7120498ecc268040dd50e054cf2573f0666dc1bdc7",
+          "result": "pass",
+          "executedAuditorSHA256": "8e14defc4321447f9cbe2f91699bb1aeb7e08b86a6901a99eebe50aba2b64614",
+          "executedAuditorArchive": "external-artifact:right-effort-anapana-multilingual/qa/native-harness-revisions/8e14defc4321447f9cbe2f91699bb1aeb7e08b86a6901a99eebe50aba2b64614",
+          "caseCount": 1,
+          "reason": "Targeted formerly failing Hant Pad case passed pipeline input; all real native actions and source/dialog/link/cohort guards passed."
+        }
+      ],
+      "previousFinalRevision": {
+        "summary": "external-artifact:right-effort-anapana-multilingual/anapana/source-final-history/20261209T062344020355Z/before-native-smoke-final-summary.json",
+        "summarySHA256": "b8c92d99dd72d10ef0489ad7ac05cf095c37b9fd507da3cb8c2bd39f681947ab",
+        "report": "external-artifact:right-effort-anapana-multilingual/qa/native-anapana-rev2-final-1796795414181/report.json",
+        "reportSHA256": "0f35cf4d6a7a4e981a97dd4e8ed40d63941c590d0b5946ea46318d7c94aa1a24",
+        "result": "pass on prior revision; historical evidence, replaced by this current-cohort run"
+      },
+      "limits": [
+        "Headless Chromium with touch and device-scale simulation; no physical-device or real Safari claim.",
+        "A real scripture-anchor tap opens its original target and the browser navigation request is witnessed; the test then deliberately closes that source popup. External provider pages/embedded media are not rendered or claimed verified. Controlled source-popup closure is outside normal current-reader error counts.",
+        "Reading-link pair hrefs and unmodified local HTTP endpoint bytes are checked; the practice-map application is not opened or tested by this smoke.",
+        "Dense-scene physical-label inventory and finite visible rectangles are checked; this does not replace independent glyph/surface/control collision tests."
+      ]
+    },
+    "receipt": {
+      "path": "external-artifact:right-effort-anapana-multilingual/anapana/native-smoke-final-summary.json",
+      "SHA256": "11eb66ed98ad0b8ba8965fbedb1885852c095b2c7ece9cfdea004caa29300c7a",
+      "result": "pass"
+    }
+  },
+  "standardDeviceEmulation": [
+    {
+      "viewport": [
+        852,
+        393
+      ],
+      "DPR": 3,
+      "safeAreaCSSpx": {
+        "left": 59,
+        "right": 59,
+        "top": 0,
+        "bottom": 21
+      }
+    },
+    {
+      "viewport": [
+        1180,
+        820
+      ],
+      "DPR": 2,
+      "safeAreaCSSpx": {
+        "left": 0,
+        "right": 0,
+        "top": 0,
+        "bottom": 0
+      }
+    }
+  ],
+  "controlPolicy": "Landscape arrows retain their side and total displacement within 64 CSSpx from the native rail. Measured short-landscape exceptions use the original visible chevron and a transparent 44px touch area, with separate paint/story and touch/safe-area/interactive-control checks. Portrait keeps native button sizes and places arrows below the complete image. Fixed footer groups stay fixed. Full actor silhouettes protect side arrows; ordinary folded robe/lap/mat may remain behind the fixed footer, while actual heads, hands and meaningful props/breath remain protected. Raw broad findings and any source-bound semantic resolutions are retained.",
+  "decodedFallback": "New illustration labels activate only after successful wide-image decoding; pending/error/native fallback, pure mode, resize and page lifecycle restoration are separately exercised in the coverage receipts.",
+  "runtimeFreeze": {
+    "path": "external-artifact:right-effort-anapana-multilingual/runtime/anapana/final-runtime-freeze.json",
+    "SHA256": "bd8594d61c140d79dbd2a8480e385403e0dfff2fa033890508ccb55c2af023b8"
+  },
+  "runtimeSnapshot": {
+    "final": true,
+    "SHA256": {
+      "anapana/book/index.html": "6811f470180ac65e2d6d42f3bc8da7409d399d5dc89f2957e44d27022fcac2a4",
+      "anapana/book/book.js": "f753d3631d4407ef802c2cb2996624f32ec1eb8e7b22d5597e574594cebdc62a",
+      "anapana/book/book.css": "daac7271ad1df1e1e1a27e9ee6fda1104590e698540d80e11a28a2b7266f4aa5",
+      "anapana/book/book-data.js": "d3ad8fc7dfb35683ae5e64f1df3767da807d96d1d882d4ea5f4aa9c4f1aca941",
+      "anapana/book/panel-focus-data.js": "66c042707d2efea8d111f0635cea6a32a45b001dce145aa638fa35a2d01c3081",
+      "anapana/book/i18n.js": "6f5ad8048a62796ace5a01362ef7a077fdc52e16f82fe8d00cdfbd7bf056906e",
+      "anapana/book/art-layout.json": "b9952d6acc393cb1ce14e7b8c663e751bd8fcfe28f32463c4764f3cdfa875642",
+      "anapana/book/images/wide/S01-wide.jpg": "4413a2c5cf0773b50cd5dfe0f9c96f6dcaa590dc055da1acec7faf2efc266c0b",
+      "anapana/book/images/wide/S02-wide.jpg": "517a1962c271bc218128187f63e6d33f6868dfa9e83410bdede9ad610b2a60c0",
+      "anapana/book/images/wide/S03-wide.jpg": "eaf64769e71e206897cdc942632eef35176a96e6e9abcc3a874f201b2670a3e6",
+      "anapana/book/images/wide/S04-wide.jpg": "60edae8003cb9fb6d0101b00771c6df2704de9eedf6215f9c7e74e6ef97ea868",
+      "anapana/book/images/wide/S05-wide.jpg": "c9b3fabb2b4c469f54bd36793bb684be1debfc0ab648fc2bb1b8b5f24817dadf",
+      "anapana/book/images/wide/S06-wide.jpg": "395a97fd4b7395a28744d6d91eb78a44673ec3b4c674cba8bd4900297b55bbbf",
+      "anapana/book/images/wide/S07-wide.jpg": "14758562eceb3567ef02e3d2bcd13a180813fc1a6fb43b4d4a4ea2cf321de0bb",
+      "anapana/book/images/wide/S08-wide.jpg": "e879d41ff4ea7f1b76aeef69240ad047891816388190c116ef556ed886fb0762",
+      "anapana/book/images/wide/S09-wide.jpg": "de10783f4a849de8597315c5aa451b635f842b70e3bf3f962dc1ed0e33f9e9ff",
+      "anapana/book/images/wide/S10-wide.jpg": "6e05cd69d4b1d4380cff2029b40edf4a9bf5f2110d58a58b9a87f4be93f627c5",
+      "anapana/book/images/wide/S11-wide.jpg": "36d415020724ec2462d18efd1ee49ebad9eedd8166f8a92ac5a7d1407c5f314c"
+    }
+  },
+  "staticChecks": {
+    "path": "external-artifact:right-effort-anapana-multilingual/static-checks.json",
+    "SHA256": "293b71abc5a9aef5c572af24d5be4de4a441fd190a0da1d1d718b681d3404b2e",
+    "result": "pass"
+  },
+  "scopeAudit": {
+    "path": "external-artifact:right-effort-anapana-multilingual/scope-audit.json",
+    "SHA256": "71336e7dfd426423fdebd936555d2c82ec91e6248472c9da1e87a20aa032fdf3",
+    "result": "pass"
+  },
+  "googleVerificationSHA256": "05359eab14af74d4d9e757d4c4c179ee57c1c455986e09c0bebbdee637f86225",
+  "scope": "These two books, the authorized game reader registrations/titles and two settings hints, plus additive handoff prefixes. The author additionally requested a targeted synchronization of the existing Mindfulness S19 Five Hindrances labels and adjacent scene-specific narration/controls, recorded separately in mindfulness/book/s19-label-corrections.json when applicable. Shared reader.css, old games, map/models/city/shelf/music/navigation/save data, all other book scenes and guide SEO remain unchanged.",
+  "limits": "Headless Chromium emulates mobile/tablet dimensions, touch and safe areas; physical iPhone/iPad Safari is not claimed. Trusted map-return tests record real navigation/storage but stub unchanged map rendering. External source-popup tests witness the actual destination request, not the external provider rendering. Exact merge/Pages/live TLS proof is recorded separately in the publication PR.",
+  "postOrientationPureModeStability": {
+    "receipt": {
+      "path": "external-artifact:right-effort-anapana-multilingual/review-final/ana-next-temporal-repair-final-receipt.json",
+      "SHA256": "0920de01866c846815e6e7e6a057b3ad6cba09cff02c0211ccd2ddae28e72c39",
+      "result": "pass"
+    },
+    "scope": "One bounded post-repair context; Hant/Hans S03 after real Pure, same-document740x360/portraitrotation and standardPhone/Pad. This verifies actual temporal stability and real taps, not all book geometry.",
+    "totalFrames": 1920,
+    "trustedNextPrevRoundtrips": 8,
+    "largestConsecutiveArrowMotionCSS": 0,
+    "maxActualLandscapeDisplacementCSS": 55.90437653730537
+  }
+}
