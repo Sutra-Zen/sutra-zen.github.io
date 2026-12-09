@@ -1,0 +1,5403 @@
+{
+  "schema": 1,
+  "bookId": "four-jhanas",
+  "bookNumber": 12,
+  "scope": "Ten selected wide paintings: three previously published images reused byte-for-byte, one localized reference-derived S02 main-cat size/position correction, and six coherent whole-image clear hand-drawn repaints. The author suggested reusing four prior wide pictures; S02 required this book-specific derivative to clear the fixed source cue while preserving the original published parent.",
+  "originalArtPolicy": "Every existing original public/handoff image remains byte-exact. New deliveries live only in four-jhanas/book/images/wide/.",
+  "deliverySize": [
+    2612,
+    1080
+  ],
+  "resolutionDisclosure": "2612x1080 is delivery size, not native image-generation resolution. Six new whole-image native PNGs1950x807 and one S02 localized-derivative native PNG1951x806 are normalized as a whole frame by Lanczos with no crop or added sharpening, then encoded once using progressive JPEG90/4:4:4. Three exact-reused JPEGs are copied byte-for-byte without a new encoding; S02 derives from the prior published clean wide picture, with complete native-frame regeneration, no background pixel-identity claim. Exact native sizes/recipes/requests and source lineage follow.",
+  "assets": [
+    {
+      "key": "S01",
+      "image": "../assets/S01.webp",
+      "ratio": 1.7922987164527422,
+      "original": {
+        "path": "four-jhanas/assets/S01.webp",
+        "SHA256": "7ebabaa3ba3ec7e2f019117c0f13601cc47b6f9c773382a2395554449ba9541c",
+        "dimensions": [
+          1536,
+          857
+        ]
+      },
+      "mode": "published-wide-reuse",
+      "reusedSource": {
+        "path": "eightfold-path/book/images/wide/05-wholesome-actions-wide.jpg",
+        "SHA256": "d93db3be7ef74a3bb5f8dd6d1015b7e3cb932e44359abbe54845e8bd015144b5",
+        "sourceBook": "eightfold-path",
+        "sourceScene": "05-wholesome-actions"
+      },
+      "sourceProvenance": {
+        "path": "eightfold-path/book/artwork-provenance.json",
+        "SHA256": "6e3deff8e824f56572e6aaf0314491e12746f372d944a287c39c46127240f02b"
+      },
+      "deliveryExactlyCopied": true,
+      "delivery": {
+        "path": "four-jhanas/book/images/wide/S01-wide.jpg",
+        "SHA256": "d93db3be7ef74a3bb5f8dd6d1015b7e3cb932e44359abbe54845e8bd015144b5",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 1277044
+      },
+      "wide": "images/wide/S01-wide.jpg?v=d93db3be7ef7",
+      "wideScale": 1.3493947723765432
+    },
+    {
+      "key": "S02",
+      "image": "../assets/S02.webp",
+      "ratio": 1.7922987164527422,
+      "original": {
+        "path": "four-jhanas/assets/S02.webp",
+        "SHA256": "37dc5c6c0d00774a0aa3c99b9df278a0b6c9fc17757e1f4ec0c0166d39baa9a6",
+        "dimensions": [
+          1536,
+          857
+        ]
+      },
+      "mode": "published-wide-derived-edit",
+      "native": {
+        "artifact": "art/S02-r2.native.png",
+        "generatedToolPath": "/workspace/generated_images/exec-c445b9f3-11f3-4729-86a3-91f904e01a08.png",
+        "SHA256": "c8af8abcd93a44eb97413ea70d1cfaeb84e8402cd67d9af9b139e1e42793d5f3",
+        "dimensions": [
+          1951,
+          806
+        ]
+      },
+      "request": {
+        "artifact": "art/S02-r2.request.json",
+        "SHA256": "1a1f48e973fb3218add47a337de0bdb71cb822ede76131092b627c9f8a890791"
+      },
+      "recipe": {
+        "operations": [
+          "open complete native PNG as RGB",
+          "whole-frame Lanczos resize2612x1080",
+          "progressive JPEG quality90 subsampling0"
+        ],
+        "crop": null,
+        "extraSharpening": false,
+        "encoding": {
+          "quality": 90,
+          "subsampling": "4:4:4",
+          "progressive": true
+        }
+      },
+      "deliveryExactlyReconstructed": true,
+      "generationReceipt": {
+        "artifact": "art/S02-r2.generated.json",
+        "SHA256": "c3b3f2bb8723580b6e70b4734d84b3de2df08ecbcd3dda7020fee28072ad4bfe"
+      },
+      "publishedParent": {
+        "path": "six-senses/book/images/wide/six-wide.jpg",
+        "SHA256": "52ef34d27705708b70b8add72ca0c4179d4924b79f1d65d95204a7f6608ee618",
+        "sourceBook": "six-senses",
+        "sourceScene": "six"
+      },
+      "editScope": "Reference-based localized main seated-cat size/position correction to clear this book fixed scripture cue. Six windows, room props and story retained visually; a regenerated whole native frame has no background pixel-identity claim.",
+      "delivery": {
+        "path": "four-jhanas/book/images/wide/S02-wide.jpg",
+        "SHA256": "759068344786d0e27b50148f12aad4616c8233038725094be69cdbbb7ad0f2b5",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 769000
+      },
+      "wide": "images/wide/S02-wide.jpg?v=759068344786",
+      "wideScale": 1.3493947723765432
+    },
+    {
+      "key": "S03",
+      "image": "../assets/S03.webp",
+      "ratio": 1.7916666666666667,
+      "original": {
+        "path": "four-jhanas/assets/S03.webp",
+        "SHA256": "bbb81a8949e65fb0784752ff3d14c4f08a24fb06640c5c3176777a80eeed8401",
+        "dimensions": [
+          1376,
+          768
+        ]
+      },
+      "mode": "published-wide-reuse",
+      "reusedSource": {
+        "path": "mindfulness/book/images/wide/S06-wide.jpg",
+        "SHA256": "2df68add0fe73a8560ca9c52439e03e804101b4a4fb0f40500136ba3734c2c0f",
+        "sourceBook": "mindfulness",
+        "sourceScene": "S06"
+      },
+      "sourceProvenance": {
+        "path": "mindfulness/book/artwork-provenance.json",
+        "SHA256": "216f9e2ea0f261ed29af59bbafc37a16bd8ec14111aaae2b2de94fbf3fab1ca5"
+      },
+      "deliveryExactlyCopied": true,
+      "delivery": {
+        "path": "four-jhanas/book/images/wide/S03-wide.jpg",
+        "SHA256": "2df68add0fe73a8560ca9c52439e03e804101b4a4fb0f40500136ba3734c2c0f",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 775579
+      },
+      "wide": "images/wide/S03-wide.jpg?v=2df68add0fe7",
+      "wideScale": 1.3498708010335918
+    },
+    {
+      "key": "S04",
+      "image": "../assets/S04.webp",
+      "ratio": 1.7908217716115262,
+      "original": {
+        "path": "four-jhanas/assets/S04.webp",
+        "SHA256": "07beab457d9c38dac503ab211995ee66ece41ce4b2a2979736634fa1bac732e8",
+        "dimensions": [
+          1678,
+          937
+        ]
+      },
+      "mode": "whole-image-redraw",
+      "native": {
+        "artifact": "art/S04-r1.native.png",
+        "generatedToolPath": "/workspace/generated_images/exec-179e3aac-c329-4e5c-b46e-c1e8f4d5bf4b.png",
+        "SHA256": "aa87f8c20cecc5cd855d1c68f42cb1859bb73565a9c0788546d664d22e60ccc1",
+        "dimensions": [
+          1950,
+          807
+        ]
+      },
+      "request": {
+        "artifact": "art/S04-r1.request.json",
+        "SHA256": "550fcb07f269e65a6efe88c38b816612dec54fb9dbb1be7740cfb8ef08dd8a9e"
+      },
+      "recipe": {
+        "operations": [
+          "open complete native PNG as RGB",
+          "whole-frame Lanczos resize2612x1080",
+          "progressive JPEG quality90 subsampling0"
+        ],
+        "crop": null,
+        "extraSharpening": false,
+        "encoding": {
+          "quality": 90,
+          "subsampling": "4:4:4",
+          "progressive": true
+        }
+      },
+      "deliveryExactlyReconstructed": true,
+      "generationReceipt": {
+        "artifact": "art/S04-r1.generated.json",
+        "SHA256": "a6c540ba0c4b0538a6c7437e9da557929924cdeae9d565639f318a710591cb67"
+      },
+      "delivery": {
+        "path": "four-jhanas/book/images/wide/S04-wide.jpg",
+        "SHA256": "96791c1fd4ac2c8102ae0e55f0e160ec2f8051b5acf6694ce2cfb2104c653f7f",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 1520859
+      },
+      "wide": "images/wide/S04-wide.jpg?v=96791c1fd4ac",
+      "wideScale": 1.350507659029709
+    },
+    {
+      "key": "S05",
+      "image": "../assets/S05.webp",
+      "ratio": 1.7768331562167907,
+      "original": {
+        "path": "four-jhanas/assets/S05.webp",
+        "SHA256": "89d07e4dae346934066180ba9a83be9ec0fc7d3b7828fe308bbc838dfaef675f",
+        "dimensions": [
+          1672,
+          941
+        ]
+      },
+      "mode": "published-wide-reuse",
+      "reusedSource": {
+        "path": "anapana/book/images/wide/S03-wide.jpg",
+        "SHA256": "eaf64769e71e206897cdc942632eef35176a96e6e9abcc3a874f201b2670a3e6",
+        "sourceBook": "anapana",
+        "sourceScene": "S03"
+      },
+      "sourceProvenance": {
+        "path": "anapana/book/artwork-provenance.json",
+        "SHA256": "6c4fd02748e1c865b29825775a45bdcf9149e54e01df75228c56fc82b5d935c0"
+      },
+      "deliveryExactlyCopied": true,
+      "delivery": {
+        "path": "four-jhanas/book/images/wide/S05-wide.jpg",
+        "SHA256": "eaf64769e71e206897cdc942632eef35176a96e6e9abcc3a874f201b2670a3e6",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 1257451
+      },
+      "wide": "images/wide/S05-wide.jpg?v=eaf64769e71e",
+      "wideScale": 1.361139907850434
+    },
+    {
+      "key": "S06",
+      "image": "../assets/S06.webp",
+      "ratio": 1.7768331562167907,
+      "original": {
+        "path": "four-jhanas/assets/S06.webp",
+        "SHA256": "b7e50b3540cbdc7c9ad1212a2adeb684bbfddc6a276e615faf35baab9e29bfa2",
+        "dimensions": [
+          1672,
+          941
+        ]
+      },
+      "mode": "whole-image-redraw",
+      "native": {
+        "artifact": "art/S06-r5.native.png",
+        "generatedToolPath": "/workspace/generated_images/exec-147f2a1f-7f1c-4151-81ea-7428dc432457.png",
+        "SHA256": "efd10d5e0f72caac1b9d2567f5f5aec2f6f60e3073420492bd5b37ebfe4f8e61",
+        "dimensions": [
+          1950,
+          807
+        ]
+      },
+      "request": {
+        "artifact": "art/S06-r5.request.json",
+        "SHA256": "28d1d18c67453369d507fcf60a218169d0ef551dcdd03aa1f8269cba016e0cb7"
+      },
+      "recipe": {
+        "operations": [
+          "open complete native PNG as RGB",
+          "whole-frame Lanczos resize2612x1080",
+          "progressive JPEG quality90 subsampling0"
+        ],
+        "crop": null,
+        "extraSharpening": false,
+        "encoding": {
+          "quality": 90,
+          "subsampling": "4:4:4",
+          "progressive": true
+        }
+      },
+      "deliveryExactlyReconstructed": true,
+      "generationReceipt": {
+        "artifact": "art/S06-r5.generated.json",
+        "SHA256": "c51af79819285680b1c8c6067e63758bc8c4020d45e9175f1babc45142a40488"
+      },
+      "delivery": {
+        "path": "four-jhanas/book/images/wide/S06-wide.jpg",
+        "SHA256": "4b7342a4afc1672f9402597a553469a4a9785d45325594fe940c8856107688e7",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 1551869
+      },
+      "wide": "images/wide/S06-wide.jpg?v=4b7342a4afc1",
+      "wideScale": 1.361139907850434
+    },
+    {
+      "key": "S07",
+      "image": "../assets/S07.webp",
+      "ratio": 1.7768331562167907,
+      "original": {
+        "path": "four-jhanas/assets/S07.webp",
+        "SHA256": "ce702f6dee74545c48419aed7883687141787fb6fcb57b729ebf8364cb27a559",
+        "dimensions": [
+          1672,
+          941
+        ]
+      },
+      "mode": "whole-image-redraw",
+      "details": {
+        "artifact": "art/manifest-S06-S07.json",
+        "SHA256": "9a6c73d7b2aa7b10023ebdde0bca207fc7fc610b8b48d019e0e5c4ced5c16211"
+      },
+      "deliveryExactlyCopied": true,
+      "delivery": {
+        "path": "four-jhanas/book/images/wide/S07-wide.jpg",
+        "SHA256": "1162a41487f5091ca56f97137ce1db0d9490bc280614b3ed0a36f78e9f66db9b",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 1563758
+      },
+      "wide": "images/wide/S07-wide.jpg?v=1162a41487f5",
+      "wideScale": 1.361139907850434
+    },
+    {
+      "key": "S08",
+      "image": "../assets/S08.webp",
+      "ratio": 1.7777777777777777,
+      "original": {
+        "path": "four-jhanas/assets/S08.webp",
+        "SHA256": "481239558846018fa065c23bc1f8aed6140705a4022b70d744e7f20897cee34d",
+        "dimensions": [
+          1536,
+          864
+        ]
+      },
+      "mode": "whole-image-redraw",
+      "native": {
+        "artifact": "art/S08-r2.native.png",
+        "generatedToolPath": "/workspace/generated_images/exec-fa0ed426-1229-4a5b-ac8f-82820e39ddd4.png",
+        "SHA256": "aacb2e533f522d8a45fbfbb40039b907bf8ba0d5de58887304fd89c17fad4a31",
+        "dimensions": [
+          1950,
+          807
+        ]
+      },
+      "request": {
+        "artifact": "art/S08-r2.request.json",
+        "SHA256": "eeba98dd10cd1d5c0fc0e2e952947e6cd4e3a5ff333edd6359d4a5ccf94bc4ac"
+      },
+      "recipe": {
+        "operations": [
+          "open complete native PNG as RGB",
+          "whole-frame Lanczos resize2612x1080",
+          "progressive JPEG quality90 subsampling0"
+        ],
+        "crop": null,
+        "extraSharpening": false,
+        "encoding": {
+          "quality": 90,
+          "subsampling": "4:4:4",
+          "progressive": true
+        }
+      },
+      "deliveryExactlyReconstructed": true,
+      "delivery": {
+        "path": "four-jhanas/book/images/wide/S08-wide.jpg",
+        "SHA256": "d8623d01a9cff9f7ffce2cd30aa6a38c21d01013eb6c7c826e7c6ffb54909dc9",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 1613846
+      },
+      "wide": "images/wide/S08-wide.jpg?v=d8623d01a9cf",
+      "wideScale": 1.3604166666666666
+    },
+    {
+      "key": "S09",
+      "image": "../assets/S09.webp",
+      "ratio": 1.7777777777777777,
+      "original": {
+        "path": "four-jhanas/assets/S09.webp",
+        "SHA256": "dcf48a2e2c3b5524a7e1559d2fa0edbbfa0bc80178e4f52280fea8870a0078ad",
+        "dimensions": [
+          1536,
+          864
+        ]
+      },
+      "mode": "whole-image-redraw",
+      "native": {
+        "artifact": "art/S09-r3.native.png",
+        "generatedToolPath": "/workspace/generated_images/exec-ac8f0ddf-161a-47e9-aa0c-7970e0098d33.png",
+        "SHA256": "32d08084b21a302ad5995bc7f1560223ef7ac0b2c556e462ba995c83a3fd0ade",
+        "dimensions": [
+          1950,
+          807
+        ]
+      },
+      "request": {
+        "artifact": "art/S09-r3.request.json",
+        "SHA256": "bf417da5e12e68910582b3d166b72144fc121c0737ec6f08f0f2c14eaf307afa"
+      },
+      "recipe": {
+        "operations": [
+          "open complete native PNG as RGB",
+          "whole-frame Lanczos resize2612x1080",
+          "progressive JPEG quality90 subsampling0"
+        ],
+        "crop": null,
+        "extraSharpening": false,
+        "encoding": {
+          "quality": 90,
+          "subsampling": "4:4:4",
+          "progressive": true
+        }
+      },
+      "deliveryExactlyReconstructed": true,
+      "generationReceipt": {
+        "artifact": "art/S09-r3.generated.json",
+        "SHA256": "23970192e6af296aa78d937956153a78423f79fec90b1371ec849bc2a16da2df"
+      },
+      "delivery": {
+        "path": "four-jhanas/book/images/wide/S09-wide.jpg",
+        "SHA256": "dbfa9ca9d72d19183caeb24a4f50e569ec636d2c86cb130b2e28de3f62bfe757",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 1497327
+      },
+      "wide": "images/wide/S09-wide.jpg?v=dbfa9ca9d72d",
+      "wideScale": 1.3604166666666666
+    },
+    {
+      "key": "S10",
+      "image": "../assets/S10.webp",
+      "ratio": 1.7768331562167907,
+      "original": {
+        "path": "four-jhanas/assets/S10.webp",
+        "SHA256": "4cff30d0a4c0431d556e72328e526896bddb5a00f9bfc3ee87125730dfd012c4",
+        "dimensions": [
+          1672,
+          941
+        ]
+      },
+      "mode": "whole-image-redraw",
+      "native": {
+        "artifact": "art/S10-r1.native.png",
+        "generatedToolPath": "/workspace/generated_images/exec-405fd7fc-b5f1-4533-bdca-1dfee34c4ab9.png",
+        "SHA256": "476c1f1c53c40a4a77d9fc5dca4384495dc89a274b0a060ef5dc559d7deaec77",
+        "dimensions": [
+          1950,
+          807
+        ]
+      },
+      "request": {
+        "artifact": "art/S10-r1.request.json",
+        "SHA256": "8448ed68805f17dd29d37f5ef7f3377a56f2d85ad21dffb9d533a08408e8fc3c"
+      },
+      "recipe": {
+        "operations": [
+          "open complete native PNG as RGB",
+          "whole-frame Lanczos resize2612x1080",
+          "progressive JPEG quality90 subsampling0"
+        ],
+        "crop": null,
+        "extraSharpening": false,
+        "encoding": {
+          "quality": 90,
+          "subsampling": "4:4:4",
+          "progressive": true
+        }
+      },
+      "deliveryExactlyReconstructed": true,
+      "delivery": {
+        "path": "four-jhanas/book/images/wide/S10-wide.jpg",
+        "SHA256": "e066a4173928565608d679c21b724378a34fe930f83d5f1fd317ce6c33b1e2ea",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 1294136
+      },
+      "wide": "images/wide/S10-wide.jpg?v=e066a4173928",
+      "wideScale": 1.361139907850434
+    }
+  ],
+  "S06S07GenerationHistory": {
+    "schema": 1,
+    "bookId": "four-jhanas",
+    "owner": "jhanas_reuse",
+    "productFilesModified": false,
+    "assets": [
+      {
+        "scene": "S06",
+        "original": {
+          "path": "/workspace/sutrazen-map/four-jhanas/assets/S06.webp",
+          "sha256": "b7e50b3540cbdc7c9ad1212a2adeb684bbfddc6a276e615faf35baab9e29bfa2",
+          "bytes": 863282,
+          "dimensions": [
+            1672,
+            941
+          ]
+        },
+        "selectedRevision": 4,
+        "selectedNative": {
+          "path": "/workspace/artifacts/four-jhanas-multilingual/art/S06-r4.native.png",
+          "sha256": "7e6fd52666f6ae64936b35d9f220f852f999d4c696c7ddab7915b195aad62c79",
+          "bytes": 3569855,
+          "dimensions": [
+            1950,
+            807
+          ]
+        },
+        "delivery": {
+          "path": "/workspace/artifacts/four-jhanas-multilingual/art/S06-wide.jpg",
+          "sha256": "5b370baffd14a53f482bb60bd76deef210aed8660a4803b779452dcf0ffa9133",
+          "bytes": 1565184,
+          "dimensions": [
+            2612,
+            1080
+          ]
+        },
+        "deliveryRecipe": {
+          "input": "/workspace/artifacts/four-jhanas-multilingual/art/S06-r4.native.png",
+          "inputDimensions": [
+            1950,
+            807
+          ],
+          "cropXYXY": null,
+          "resize": [
+            2612,
+            1080
+          ],
+          "resampling": "PIL.Image.Resampling.LANCZOS",
+          "mode": "RGB",
+          "encoding": {
+            "format": "JPEG",
+            "quality": 90,
+            "subsampling": 0,
+            "progressive": true
+          },
+          "extraSharpening": false,
+          "wholeNativeFramePreserved": true,
+          "disclosure": "1950x807 native frame is resized in full to2612x1080; tiny aspect normalization is disclosed, no native2612 or losslessJPEG claim.",
+          "byteExactReconstructionPassed": true
+        },
+        "sourceCenteredFrame": {
+          "originalAspect": 1.7768331562167907,
+          "deliveryXYWH": [
+            346.51009564293304,
+            0,
+            1918.979808714134,
+            1080
+          ],
+          "wideScale": 1.361139907850434
+        },
+        "creatorReview": {
+          "originalFullViewed": true,
+          "selectedDeliveryFullViewed": true,
+          "selectedDeliveryCentralCropViewed": true,
+          "centralCrop": {
+            "path": "/workspace/artifacts/four-jhanas-multilingual/art/S06-wide.central.png",
+            "sha256": "accc72d44ce4a665b68c550ec947e06209c4b00a3d7f56b6d83662b9a204368c",
+            "bytes": 4099934,
+            "dimensions": [
+              1920,
+              1080
+            ]
+          },
+          "centralCropPixelXYXY": [
+            346,
+            0,
+            2266,
+            1080
+          ],
+          "centralCropDisclosure": "floor/ceil enclosing exact mathematical source-aspect center; no resampling of crop",
+          "status": "Art owner accepts story, anatomy, clean four-panel composition and empty inscription fields; root review and browser text fit remain required.",
+          "notes": [
+            "Four main seated cats plus exactly one miniature towel kitten inside the fourth simile cloud. Two distinct attached kneading hands in one bowl, no utensil. All meaningful first thought props including complete cake plate fit central crop after r4.",
+            "Some decorative first thought-cloud fringe and the left outer edge of the first blank plaque reach slightly outside mathematical central crop. Complete characters, semantic props and measured text safe interiors fit; entire delivered painting is preserved, uncropped."
+          ]
+        },
+        "requestChain": [
+          {
+            "path": "/workspace/artifacts/four-jhanas-multilingual/art/S06-r1.native.png",
+            "sha256": "91d6831f82504639183d346fad7aaa2d1bacb4db1834ae2e983aad3602d06b35",
+            "bytes": 3894631,
+            "dimensions": [
+              1950,
+              807
+            ],
+            "request": {
+              "path": "/workspace/artifacts/four-jhanas-multilingual/art/S06-r1.request.json",
+              "sha256": "bed01d5e3f147b259b9e5f1b9aab194a0483e48854262dba7f92de6489dc306b"
+            },
+            "toolReceipt": {
+              "generatedToolPath": "/workspace/generated_images/exec-208d1aff-744e-4a1d-9e77-d312919771b4.png",
+              "nativePath": "/workspace/artifacts/four-jhanas-multilingual/art/S06-r1.native.png",
+              "SHA256": "91d6831f82504639183d346fad7aaa2d1bacb4db1834ae2e983aad3602d06b35",
+              "request": "S06-r1.request.json"
+            },
+            "selection": "retained historical candidate"
+          },
+          {
+            "path": "/workspace/artifacts/four-jhanas-multilingual/art/S06-r2.native.png",
+            "sha256": "404575b84897b672998c04777c34c612a72a4fa785872eecb1b300e2925a80d5",
+            "bytes": 3844595,
+            "dimensions": [
+              1950,
+              807
+            ],
+            "request": {
+              "path": "/workspace/artifacts/four-jhanas-multilingual/art/S06-r2.request.json",
+              "sha256": "751d649112f5efd1700798a4f49e20e3103cea3636b452a909b7ff2ed53ae6e2"
+            },
+            "toolReceipt": {
+              "generatedToolPath": "/workspace/generated_images/exec-32cf8f88-192e-48ad-acdd-b633b612f44e.png",
+              "nativePath": "/workspace/artifacts/four-jhanas-multilingual/art/S06-r2.native.png",
+              "SHA256": "404575b84897b672998c04777c34c612a72a4fa785872eecb1b300e2925a80d5",
+              "request": "S06-r2.request.json"
+            },
+            "selection": "retained historical candidate"
+          },
+          {
+            "path": "/workspace/artifacts/four-jhanas-multilingual/art/S06-r3.native.png",
+            "sha256": "2ccef01a953f25650035e971d5c26769bff5cb6390f060a3d0b4b28a4dd1a48a",
+            "bytes": 3661206,
+            "dimensions": [
+              1950,
+              807
+            ],
+            "request": {
+              "path": "/workspace/artifacts/four-jhanas-multilingual/art/S06-r3.request.json",
+              "sha256": "93a8b4c3074e21c8e910e0c3fa10b08692acf298cfafa220fe6e2b3773e19ad9"
+            },
+            "toolReceipt": {
+              "generatedToolPath": "/workspace/generated_images/exec-64f70628-3f96-4c9e-b531-514a9d3c61be.png",
+              "nativePath": "/workspace/artifacts/four-jhanas-multilingual/art/S06-r3.native.png",
+              "SHA256": "2ccef01a953f25650035e971d5c26769bff5cb6390f060a3d0b4b28a4dd1a48a",
+              "request": "S06-r3.request.json"
+            },
+            "selection": "retained historical candidate"
+          },
+          {
+            "path": "/workspace/artifacts/four-jhanas-multilingual/art/S06-r4.native.png",
+            "sha256": "7e6fd52666f6ae64936b35d9f220f852f999d4c696c7ddab7915b195aad62c79",
+            "bytes": 3569855,
+            "dimensions": [
+              1950,
+              807
+            ],
+            "request": {
+              "path": "/workspace/artifacts/four-jhanas-multilingual/art/S06-r4.request.json",
+              "sha256": "1edc1dd3dbcab507563e914ce247cf173e524fc164b23aeadbd7b0df85ce660b"
+            },
+            "toolReceipt": {
+              "generatedToolPath": "/workspace/generated_images/exec-c13bcd1c-abc0-4bce-8039-4c6900b03f4f.png",
+              "nativePath": "/workspace/artifacts/four-jhanas-multilingual/art/S06-r4.native.png",
+              "SHA256": "7e6fd52666f6ae64936b35d9f220f852f999d4c696c7ddab7915b195aad62c79",
+              "request": "S06-r4.request.json"
+            },
+            "selection": "SELECTED"
+          }
+        ],
+        "paperFields": [
+          {
+            "panel": "p1",
+            "labelKey": "離欲、離惡不善法",
+            "nativeImagePixelSafeXYXY": [
+              265,
+              658,
+              594,
+              740
+            ],
+            "fullWidePercentSafeXYWH": [
+              13.58974,
+              81.53656,
+              16.87179,
+              10.16109
+            ],
+            "targetCentralPercentSafeXYWH": [
+              0.44054,
+              81.53656,
+              22.96487,
+              10.16109
+            ]
+          },
+          {
+            "panel": "p2",
+            "labelKey": "有覺有觀",
+            "nativeImagePixelSafeXYXY": [
+              661,
+              658,
+              944,
+              740
+            ],
+            "fullWidePercentSafeXYWH": [
+              33.89744,
+              81.53656,
+              14.51282,
+              10.16109
+            ],
+            "targetCentralPercentSafeXYWH": [
+              28.08216,
+              81.53656,
+              19.75398,
+              10.16109
+            ]
+          },
+          {
+            "panel": "p3",
+            "labelKey": "離生喜樂",
+            "nativeImagePixelSafeXYXY": [
+              1004,
+              658,
+              1284,
+              740
+            ],
+            "fullWidePercentSafeXYWH": [
+              51.48718,
+              81.53656,
+              14.35897,
+              10.16109
+            ],
+            "targetCentralPercentSafeXYWH": [
+              52.02426,
+              81.53656,
+              19.54457,
+              10.16109
+            ]
+          },
+          {
+            "panel": "p4",
+            "labelKey": "初禪具足住",
+            "nativeImagePixelSafeXYXY": [
+              1343,
+              658,
+              1654,
+              740
+            ],
+            "fullWidePercentSafeXYWH": [
+              68.87179,
+              81.53656,
+              15.94872,
+              10.16109
+            ],
+            "targetCentralPercentSafeXYWH": [
+              75.68715,
+              81.53656,
+              21.70844,
+              10.16109
+            ]
+          }
+        ],
+        "fullWideCriticalGuards": {
+          "main-kitten-complete-1": [
+            14.10256,
+            39.65304,
+            13.69231,
+            34.82032
+          ],
+          "main-kitten-complete-2": [
+            33.58974,
+            39.65304,
+            13.74359,
+            34.82032
+          ],
+          "main-kitten-complete-3": [
+            52.20513,
+            38.78563,
+            14.05128,
+            36.05948
+          ],
+          "main-kitten-complete-4": [
+            69.79487,
+            39.65304,
+            15.02564,
+            35.31599
+          ],
+          "main-face-1": [
+            16.66667,
+            39.65304,
+            9.53846,
+            18.46344
+          ],
+          "main-face-2": [
+            36.15385,
+            40.02478,
+            9.4359,
+            18.21561
+          ],
+          "main-face-3": [
+            54.30769,
+            38.90954,
+            9.94872,
+            19.45477
+          ],
+          "main-face-4": [
+            72.92308,
+            40.1487,
+            9.23077,
+            18.21561
+          ],
+          "lap-paws-1": [
+            18.71795,
+            63.94052,
+            6.15385,
+            9.66543
+          ],
+          "lap-paws-2": [
+            38.30769,
+            64.06444,
+            5.74359,
+            9.4176
+          ],
+          "lap-paws-3": [
+            55.89744,
+            64.43618,
+            6.20513,
+            9.78934
+          ],
+          "lap-paws-4": [
+            74.66667,
+            64.43618,
+            6.10256,
+            10.16109
+          ],
+          "cake-and-entire-plate": [
+            13.53846,
+            17.3482,
+            4.35897,
+            10.28501
+          ],
+          "red-toy-car": [
+            17.28205,
+            23.17224,
+            4.46154,
+            8.6741
+          ],
+          "tablet": [
+            21.69231,
+            20.4461,
+            2.92308,
+            7.93061
+          ],
+          "crown": [
+            21.23077,
+            28.25279,
+            3.17949,
+            7.0632
+          ],
+          "anger-thoughts": [
+            17.12821,
+            8.6741,
+            13.38462,
+            33.829
+          ],
+          "leaf-and-airflow": [
+            36.92308,
+            13.63073,
+            9.28205,
+            37.42255
+          ],
+          "small-simile-kitten-face-towel": [
+            75.07692,
+            4.83271,
+            9.64103,
+            16.10905
+          ],
+          "small-simile-two-kneading-hands": [
+            75.4359,
+            20.32218,
+            7.17949,
+            7.93061
+          ],
+          "small-simile-complete-bowl": [
+            71.84615,
+            22.8005,
+            13.07692,
+            11.772
+          ]
+        },
+        "panelPolygons": {
+          "coordinateBasis": "wide-percent",
+          "panels": {
+            "p1": [
+              [
+                0,
+                0
+              ],
+              [
+                32.384615,
+                0
+              ],
+              [
+                32.384615,
+                100
+              ],
+              [
+                0,
+                100
+              ]
+            ],
+            "p2": [
+              [
+                32.384615,
+                0
+              ],
+              [
+                50.025641,
+                0
+              ],
+              [
+                50.025641,
+                100
+              ],
+              [
+                32.384615,
+                100
+              ]
+            ],
+            "p3": [
+              [
+                50.025641,
+                0
+              ],
+              [
+                67.205128,
+                0
+              ],
+              [
+                67.205128,
+                100
+              ],
+              [
+                50.025641,
+                100
+              ]
+            ],
+            "p4": [
+              [
+                67.205128,
+                0
+              ],
+              [
+                100,
+                0
+              ],
+              [
+                100,
+                100
+              ],
+              [
+                67.205128,
+                100
+              ]
+            ]
+          },
+          "measuredDividerPixelCenters": [
+            631.5,
+            975.5,
+            1310.5
+          ],
+          "nativeImageWidth": 1950
+        }
+      },
+      {
+        "scene": "S07",
+        "original": {
+          "path": "/workspace/sutrazen-map/four-jhanas/assets/S07.webp",
+          "sha256": "ce702f6dee74545c48419aed7883687141787fb6fcb57b729ebf8364cb27a559",
+          "bytes": 814152,
+          "dimensions": [
+            1672,
+            941
+          ]
+        },
+        "selectedRevision": 3,
+        "selectedNative": {
+          "path": "/workspace/artifacts/four-jhanas-multilingual/art/S07-r3.native.png",
+          "sha256": "32e4fe1c3503c8edabbdc9d5b03c79b729c161588f00a24b5ebec17cd4760dee",
+          "bytes": 3661249,
+          "dimensions": [
+            1950,
+            807
+          ]
+        },
+        "delivery": {
+          "path": "/workspace/artifacts/four-jhanas-multilingual/art/S07-wide.jpg",
+          "sha256": "1162a41487f5091ca56f97137ce1db0d9490bc280614b3ed0a36f78e9f66db9b",
+          "bytes": 1563758,
+          "dimensions": [
+            2612,
+            1080
+          ]
+        },
+        "deliveryRecipe": {
+          "input": "/workspace/artifacts/four-jhanas-multilingual/art/S07-r3.native.png",
+          "inputDimensions": [
+            1950,
+            807
+          ],
+          "cropXYXY": null,
+          "resize": [
+            2612,
+            1080
+          ],
+          "resampling": "PIL.Image.Resampling.LANCZOS",
+          "mode": "RGB",
+          "encoding": {
+            "format": "JPEG",
+            "quality": 90,
+            "subsampling": 0,
+            "progressive": true
+          },
+          "extraSharpening": false,
+          "wholeNativeFramePreserved": true,
+          "disclosure": "1950x807 native frame is resized in full to2612x1080; tiny aspect normalization is disclosed, no native2612 or losslessJPEG claim.",
+          "byteExactReconstructionPassed": true
+        },
+        "sourceCenteredFrame": {
+          "originalAspect": 1.7768331562167907,
+          "deliveryXYWH": [
+            346.51009564293304,
+            0,
+            1918.979808714134,
+            1080
+          ],
+          "wideScale": 1.361139907850434
+        },
+        "creatorReview": {
+          "originalFullViewed": true,
+          "selectedDeliveryFullViewed": true,
+          "selectedDeliveryCentralCropViewed": true,
+          "centralCrop": {
+            "path": "/workspace/artifacts/four-jhanas-multilingual/art/S07-wide.central.png",
+            "sha256": "b0e4c1f892a6cfd5b5e9565cf4352f3939558798546cfe163b126476073fa876",
+            "bytes": 4133562,
+            "dimensions": [
+              1920,
+              1080
+            ]
+          },
+          "centralCropPixelXYXY": [
+            346,
+            0,
+            2266,
+            1080
+          ],
+          "centralCropDisclosure": "floor/ceil enclosing exact mathematical source-aspect center; no resampling of crop",
+          "status": "Art owner accepts story, anatomy, clean four-panel composition and empty inscription fields; root review and browser text fit remain required.",
+          "notes": [
+            "Four complete main cats in original order; two distinct small recall bubbles in first panel, no kneading simile in fourth.",
+            "Pool has one central inner waterfall and gentle outer cascades into the surrounding environment; meaningful pool/fall and all main figures fit central crop."
+          ]
+        },
+        "requestChain": [
+          {
+            "path": "/workspace/artifacts/four-jhanas-multilingual/art/S07-r1.native.png",
+            "sha256": "d9c1cb26a3946c41ac4c73de68e4c57ff7fab9ee55dc52ea3eadd8ee216f2c0e",
+            "bytes": 3854207,
+            "dimensions": [
+              1950,
+              807
+            ],
+            "request": {
+              "path": "/workspace/artifacts/four-jhanas-multilingual/art/S07-r1.request.json",
+              "sha256": "6c0a6395d606014b416d59324263b17146a94612e26a9525190b9aca4d1ccda2"
+            },
+            "toolReceipt": {
+              "generatedToolPath": "/workspace/generated_images/exec-3983859d-12ce-40fe-9aa6-739e8cbb4937.png",
+              "nativePath": "/workspace/artifacts/four-jhanas-multilingual/art/S07-r1.native.png",
+              "SHA256": "d9c1cb26a3946c41ac4c73de68e4c57ff7fab9ee55dc52ea3eadd8ee216f2c0e",
+              "request": "S07-r1.request.json"
+            },
+            "selection": "retained historical candidate"
+          },
+          {
+            "path": "/workspace/artifacts/four-jhanas-multilingual/art/S07-r2.native.png",
+            "sha256": "44228d1ed96db976a8643896ba27518472d04d47868f1807e0e2e9d67d1b54e6",
+            "bytes": 3735674,
+            "dimensions": [
+              1950,
+              807
+            ],
+            "request": {
+              "path": "/workspace/artifacts/four-jhanas-multilingual/art/S07-r2.request.json",
+              "sha256": "dc68eab34fcea034592ee40d1e181219ca6a282a843077f2d287acf1b50f6037"
+            },
+            "toolReceipt": {
+              "generatedToolPath": "/workspace/generated_images/exec-6098ac08-7ae5-4c98-ad52-426d44bb0b82.png",
+              "nativePath": "/workspace/artifacts/four-jhanas-multilingual/art/S07-r2.native.png",
+              "SHA256": "44228d1ed96db976a8643896ba27518472d04d47868f1807e0e2e9d67d1b54e6",
+              "request": "S07-r2.request.json"
+            },
+            "selection": "retained historical candidate"
+          },
+          {
+            "path": "/workspace/artifacts/four-jhanas-multilingual/art/S07-r3.native.png",
+            "sha256": "32e4fe1c3503c8edabbdc9d5b03c79b729c161588f00a24b5ebec17cd4760dee",
+            "bytes": 3661249,
+            "dimensions": [
+              1950,
+              807
+            ],
+            "request": {
+              "path": "/workspace/artifacts/four-jhanas-multilingual/art/S07-r3.request.json",
+              "sha256": "c0cf304eb8efc14d843a08bd3b7a97fabdb64d6a9aba229e42cee715a49aea5f"
+            },
+            "toolReceipt": {
+              "generatedToolPath": "/workspace/generated_images/exec-2d174c01-63c9-4f54-80ad-15fd7f2d5c7b.png",
+              "nativePath": "/workspace/artifacts/four-jhanas-multilingual/art/S07-r3.native.png",
+              "SHA256": "32e4fe1c3503c8edabbdc9d5b03c79b729c161588f00a24b5ebec17cd4760dee",
+              "request": "S07-r3.request.json"
+            },
+            "selection": "SELECTED"
+          }
+        ],
+        "paperFields": [
+          {
+            "panel": "p1",
+            "labelKey": "有覺有觀息",
+            "nativeImagePixelSafeXYXY": [
+              293,
+              640,
+              603,
+              716
+            ],
+            "fullWidePercentSafeXYWH": [
+              15.02564,
+              79.30607,
+              15.89744,
+              9.4176
+            ],
+            "targetCentralPercentSafeXYWH": [
+              2.395,
+              79.30607,
+              21.63864,
+              9.4176
+            ]
+          },
+          {
+            "panel": "p2",
+            "labelKey": "內淨一心\n無覺無觀",
+            "nativeImagePixelSafeXYXY": [
+              671,
+              640,
+              945,
+              716
+            ],
+            "fullWidePercentSafeXYWH": [
+              34.41026,
+              79.30607,
+              14.05128,
+              9.4176
+            ],
+            "targetCentralPercentSafeXYWH": [
+              28.78018,
+              79.30607,
+              19.12576,
+              9.4176
+            ]
+          },
+          {
+            "panel": "p3",
+            "labelKey": "定生喜樂",
+            "nativeImagePixelSafeXYXY": [
+              1009,
+              640,
+              1283,
+              716
+            ],
+            "fullWidePercentSafeXYWH": [
+              51.74359,
+              79.30607,
+              14.05128,
+              9.4176
+            ],
+            "targetCentralPercentSafeXYWH": [
+              52.37327,
+              79.30607,
+              19.12576,
+              9.4176
+            ]
+          },
+          {
+            "panel": "p4",
+            "labelKey": "第二禪具足住",
+            "nativeImagePixelSafeXYXY": [
+              1356,
+              640,
+              1647,
+              716
+            ],
+            "fullWidePercentSafeXYWH": [
+              69.53846,
+              79.30607,
+              14.92308,
+              9.4176
+            ],
+            "targetCentralPercentSafeXYWH": [
+              76.59458,
+              79.30607,
+              20.3124,
+              9.4176
+            ]
+          }
+        ],
+        "fullWideCriticalGuards": {
+          "main-kitten-complete-1": [
+            16.82051,
+            35.31599,
+            12.35897,
+            34.32466
+          ],
+          "main-kitten-complete-2": [
+            35.23077,
+            35.06815,
+            12.5641,
+            34.57249
+          ],
+          "main-kitten-complete-3": [
+            52.61538,
+            34.07683,
+            13.38462,
+            35.93556
+          ],
+          "main-kitten-complete-4": [
+            70.5641,
+            35.31599,
+            13.74359,
+            35.06815
+          ],
+          "main-face-1": [
+            18.71795,
+            35.56382,
+            9.48718,
+            19.33086
+          ],
+          "main-face-2": [
+            37.33333,
+            35.4399,
+            9.89744,
+            19.33086
+          ],
+          "main-face-3": [
+            54.10256,
+            34.44857,
+            10.0,
+            20.69393
+          ],
+          "main-face-4": [
+            72.97436,
+            35.68773,
+            9.69231,
+            19.82652
+          ],
+          "lap-paws-1": [
+            20.92308,
+            59.47955,
+            5.33333,
+            9.66543
+          ],
+          "lap-paws-2": [
+            39.4359,
+            59.47955,
+            5.28205,
+            9.4176
+          ],
+          "lap-paws-3": [
+            56.15385,
+            59.35564,
+            5.89744,
+            9.78934
+          ],
+          "lap-paws-4": [
+            74.92308,
+            59.72739,
+            6.15385,
+            10.16109
+          ],
+          "recall-cloud-one": [
+            14.10256,
+            11.52416,
+            9.74359,
+            18.58736
+          ],
+          "recall-cloud-two": [
+            23.4359,
+            13.50682,
+            8.61538,
+            21.18959
+          ],
+          "unifying-golden-arcs": [
+            34.30769,
+            21.18959,
+            15.28205,
+            37.17472
+          ],
+          "inner-pool-waterfall": [
+            69.58974,
+            12.26766,
+            17.07692,
+            24.16357
+          ]
+        },
+        "panelPolygons": {
+          "coordinateBasis": "wide-percent",
+          "panels": {
+            "p1": [
+              [
+                0,
+                0
+              ],
+              [
+                32.666667,
+                0
+              ],
+              [
+                32.666667,
+                100
+              ],
+              [
+                0,
+                100
+              ]
+            ],
+            "p2": [
+              [
+                32.666667,
+                0
+              ],
+              [
+                50.0,
+                0
+              ],
+              [
+                50.0,
+                100
+              ],
+              [
+                32.666667,
+                100
+              ]
+            ],
+            "p3": [
+              [
+                50.0,
+                0
+              ],
+              [
+                67.384615,
+                0
+              ],
+              [
+                67.384615,
+                100
+              ],
+              [
+                50.0,
+                100
+              ]
+            ],
+            "p4": [
+              [
+                67.384615,
+                0
+              ],
+              [
+                100,
+                0
+              ],
+              [
+                100,
+                100
+              ],
+              [
+                67.384615,
+                100
+              ]
+            ]
+          },
+          "measuredDividerPixelCenters": [
+            637,
+            975,
+            1314
+          ],
+          "nativeImageWidth": 1950
+        }
+      }
+    ],
+    "viewDisclosure": "Owner personally inspected all exact originals full, selected delivered JPEGs full and selected JPEG central crops via view_image. Root acceptance and actual browser typography are independent pending work, not implied by this creator review."
+  },
+  "reuse": {
+    "schema": 1,
+    "bookId": "four-jhanas",
+    "scope": "Artifact-only art reuse audit and exact baked-text inventory. No image generation/copy/recompression, product edits, commit or publication in this audit.",
+    "reviewer": "jhanas_reuse",
+    "method": "Personally viewed full originals S01/S02/S03/S04/S05/S06/S07/S08/S09/S10 and full exact published selected wides for all four reuse scenes. Source provenance/layout/labels read directly from current repository and hashed.",
+    "reuseMethod": "Copy chosen published JPEG bytes unchanged during root implementation; no regeneration/crop/recompression of reused plates.",
+    "reusedScenes": [
+      {
+        "targetScene": "S01",
+        "original": {
+          "path": "/workspace/sutrazen-map/four-jhanas/assets/S01.webp",
+          "sha256": "7ebabaa3ba3ec7e2f019117c0f13601cc47b6f9c773382a2395554449ba9541c",
+          "dimensions": [
+            1536,
+            857
+          ],
+          "bytes": 674712
+        },
+        "publishedSourceBook": "eightfold-path",
+        "publishedSourceScene": "05-wholesome-actions",
+        "publishedSource": {
+          "path": "/workspace/sutrazen-map/eightfold-path/book/images/wide/05-wholesome-actions-wide.jpg",
+          "sha256": "d93db3be7ef74a3bb5f8dd6d1015b7e3cb932e44359abbe54845e8bd015144b5",
+          "dimensions": [
+            2612,
+            1080
+          ],
+          "bytes": 1277044
+        },
+        "publishedSourceProvenance": {
+          "path": "/workspace/sutrazen-map/eightfold-path/book/artwork-provenance.json",
+          "sha256": "6e3deff8e824f56572e6aaf0314491e12746f372d944a287c39c46127240f02b",
+          "entry": {
+            "asset": 5,
+            "source": "docs/eightfold-path/assets/05-wholesome-actions.webp",
+            "originalRef": "../../docs/eightfold-path/assets/05-wholesome-actions.webp",
+            "dimensions": [
+              2752,
+              1536
+            ],
+            "scenes": [
+              5,
+              6
+            ],
+            "delivery": "eightfold-path/book/images/wide/05-wholesome-actions-wide.jpg",
+            "key": "05-wholesome-actions",
+            "sourceSHA256": "bac93ea7f3eecaf12efbabbd8d219d0007dc8cd4024b9d8eea334db8ac4f10a4",
+            "sourceViewed": true,
+            "sourceNativeSize": [
+              2752,
+              1536
+            ],
+            "rawArtifact": "/workspace/generated_images/exec-8f0db125-b3fb-4176-9e50-8f53022baa97.png",
+            "rawCopy": "/workspace/artifacts/eightfold-path-multilingual/art-late/05-style-cleanup/candidate-native.png",
+            "rawSHA256": "df97938a3ab69bf2a856f5e0e8a6fff5a8ef9011a9c39b2a070e8b8648e4cb97",
+            "rawCopySHA256": "df97938a3ab69bf2a856f5e0e8a6fff5a8ef9011a9c39b2a070e8b8648e4cb97",
+            "generatedNativeSize": [
+              1951,
+              806
+            ],
+            "cropXYXY": [
+              1,
+              0,
+              1950,
+              806
+            ],
+            "deliveryPath": "eightfold-path/book/images/wide/05-wholesome-actions-wide.jpg",
+            "deliverySHA256": "d93db3be7ef74a3bb5f8dd6d1015b7e3cb932e44359abbe54845e8bd015144b5",
+            "deliverySize": [
+              2612,
+              1080
+            ],
+            "bytes": 1277044,
+            "encoding": {
+              "format": "JPEG",
+              "quality": 90,
+              "progressive": true,
+              "subsampling": "4:4:4"
+            },
+            "conversion": {
+              "operations": [
+                "open selected imagegen native PNG1951x806",
+                "exact integer cropXYXY[1,0,1950,806]",
+                "Lanczos resize to2612x1080",
+                "progressive JPEGquality90subsampling0"
+              ],
+              "sharpening": false,
+              "alphaComposite": false,
+              "pixelPainting": false,
+              "originalCenterPaste": false
+            },
+            "centralRegistration": {
+              "coordinateBasis": "original-aspect centered frame, percent0..100",
+              "deliveryXYWH": [
+                338.5,
+                0,
+                1935,
+                1080
+              ],
+              "originalAspect": 1.7916666666666667,
+              "wideScale": 1.3498708010335918,
+              "reviewPixelCropXYXY": [
+                338,
+                0,
+                2274,
+                1080
+              ],
+              "reviewCropDisclosure": "1936px enclosing floor/ceil around exact mathematical1935px frame338.5..2273.5; direct decoded selectedJPEG, no review resampling."
+            },
+            "criticalRegions": [
+              {
+                "id": "tl-bear-face",
+                "panel": "tl",
+                "percentXYXY": [
+                  15.168,
+                  17.13,
+                  20.698,
+                  26.389
+                ]
+              },
+              {
+                "id": "tl-bear-paws",
+                "panel": "tl",
+                "percentXYXY": [
+                  8.243,
+                  28.519,
+                  16.512,
+                  35
+                ]
+              },
+              {
+                "id": "tl-bear-feet",
+                "panel": "tl",
+                "percentXYXY": [
+                  5.142,
+                  40.463,
+                  15.168,
+                  44.444
+                ]
+              },
+              {
+                "id": "tl-bowing-cat-face",
+                "panel": "tl",
+                "percentXYXY": [
+                  19.199,
+                  23.704,
+                  28.243,
+                  35.278
+                ]
+              },
+              {
+                "id": "tl-clasped-apology-paws",
+                "panel": "tl",
+                "percentXYXY": [
+                  24.522,
+                  34.074,
+                  28.656,
+                  38.426
+                ]
+              },
+              {
+                "id": "tl-cat-tail",
+                "panel": "tl",
+                "percentXYXY": [
+                  31.447,
+                  28.889,
+                  34.134,
+                  39.444
+                ]
+              },
+              {
+                "id": "tl-cat-feet",
+                "panel": "tl",
+                "percentXYXY": [
+                  25.349,
+                  41.019,
+                  31.55,
+                  43.981
+                ]
+              },
+              {
+                "id": "tr-cat-face",
+                "panel": "tr",
+                "percentXYXY": [
+                  78.641,
+                  15.373,
+                  88.974,
+                  28.955
+                ]
+              },
+              {
+                "id": "tr-branch-gripping-paws",
+                "panel": "tr",
+                "percentXYXY": [
+                  78.641,
+                  32.239,
+                  87.057,
+                  36.567
+                ]
+              },
+              {
+                "id": "tr-fallen-branch-bundle",
+                "panel": "tr",
+                "percentXYXY": [
+                  75.974,
+                  28.507,
+                  89.474,
+                  36.567
+                ]
+              },
+              {
+                "id": "tr-cat-tail",
+                "panel": "tr",
+                "percentXYXY": [
+                  88.641,
+                  27.463,
+                  92.724,
+                  38.955
+                ]
+              },
+              {
+                "id": "tr-cat-feet",
+                "panel": "tr",
+                "percentXYXY": [
+                  80.557,
+                  41.045,
+                  89.141,
+                  44.328
+                ]
+              },
+              {
+                "id": "bl-cat-face",
+                "panel": "bl",
+                "percentXYXY": [
+                  21.141,
+                  63.134,
+                  29.974,
+                  78.209
+                ]
+              },
+              {
+                "id": "bl-raised-open-paw",
+                "panel": "bl",
+                "percentXYXY": [
+                  16.474,
+                  75.075,
+                  19.974,
+                  81.194
+                ]
+              },
+              {
+                "id": "bl-chest-paw",
+                "panel": "bl",
+                "percentXYXY": [
+                  24.807,
+                  80.896,
+                  28.474,
+                  85.373
+                ]
+              },
+              {
+                "id": "bl-cat-tail",
+                "panel": "bl",
+                "percentXYXY": [
+                  29.807,
+                  78.358,
+                  34.307,
+                  89.254
+                ]
+              },
+              {
+                "id": "bl-cat-feet",
+                "panel": "bl",
+                "percentXYXY": [
+                  20.807,
+                  89.552,
+                  29.474,
+                  93.433
+                ]
+              },
+              {
+                "id": "bl-green-caterpillar",
+                "panel": "bl",
+                "percentXYXY": [
+                  6.391,
+                  72.537,
+                  14.391,
+                  82.985
+                ]
+              },
+              {
+                "id": "bl-fallen-log",
+                "panel": "bl",
+                "percentXYXY": [
+                  1.391,
+                  81.94,
+                  18.474,
+                  93.433
+                ]
+              },
+              {
+                "id": "bl-safely-sheathed-tool",
+                "panel": "bl",
+                "percentXYXY": [
+                  28.641,
+                  71.791,
+                  32.057,
+                  83.881
+                ]
+              },
+              {
+                "id": "br-sleeping-cat-face",
+                "panel": "br",
+                "percentXYXY": [
+                  81.057,
+                  63.881,
+                  91.141,
+                  77.463
+                ]
+              },
+              {
+                "id": "br-left-blanket-paw",
+                "panel": "br",
+                "percentXYXY": [
+                  79.141,
+                  73.582,
+                  81.974,
+                  77.761
+                ]
+              },
+              {
+                "id": "br-right-blanket-paw",
+                "panel": "br",
+                "percentXYXY": [
+                  86.641,
+                  77.164,
+                  89.474,
+                  81.343
+                ]
+              },
+              {
+                "id": "br-bed-end-and-posts",
+                "panel": "br",
+                "percentXYXY": [
+                  69.141,
+                  83.731,
+                  94.974,
+                  95.821
+                ]
+              }
+            ],
+            "inscriptions": [],
+            "creatorReview": {
+              "originalViewed": true,
+              "selectedNativeViewed": true,
+              "finalJPEGFullFrameViewed": true,
+              "finalJPEGCentralCropViewed": true,
+              "externalFullAndCentralViewedBeforeRepositoryOverwrite": true,
+              "fullReviewPath": "/workspace/sutrazen-map/eightfold-path/book/images/wide/05-wholesome-actions-wide.jpg",
+              "centralReviewPath": "/workspace/artifacts/eightfold-path-multilingual/art-late/05-style-cleanup/installed-central.png",
+              "centralFullResolutionPath": "/workspace/artifacts/eightfold-path-multilingual/art-late/05-style-cleanup/installed-central.png",
+              "centralReviewSHA256": "62ce85c719d5827f3c9597158ba1e77e28a827344d5ed73fc3b956cf49d847f0",
+              "notes": "One root-authorized style cleanup candidate, selected after actual full/central and comparison-patch review. Root approved its full view, then explicitly authorized installation after the previous QA cohort closed. The reviewed bytes were copied unchanged; native/crop/Lanczos/JPEG reconstruction is byte-identical. Cleaner flatter washes/finer fur strokes retain all four stories, positions, poses, anatomy and quiet TL right column. Faint irregular pigment texture remains, openly shown in comparison patches.",
+              "noBakedLinguisticText": true,
+              "singleContinuousFrameWithoutFogSeams": true,
+              "principalStoryCompleteInCentralCrop": true,
+              "anatomyAndPropOcclusionInspected": true,
+              "independentReview": "Pending final independent early-art receipt matching installed d93 hash; external candidate and installed JPEG are byte-identical.",
+              "comparisonPatchesViewed": true,
+              "comparisonPaths": [
+                "/workspace/artifacts/eightfold-path-multilingual/art-late/05-style-cleanup/blanket-comparison.png",
+                "/workspace/artifacts/eightfold-path-multilingual/art-late/05-style-cleanup/night-sky-comparison.png",
+                "/workspace/artifacts/eightfold-path-multilingual/art-late/05-style-cleanup/bear-fur-comparison.png"
+              ],
+              "coreBoxesRecheckedOnCandidate": true,
+              "installedFullAndCentralViewedAfterCopy": true
+            },
+            "promptReferenceChain": [
+              {
+                "round": 1,
+                "promptArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-early/05-wholesome-actions-round1.prompt.txt",
+                "promptSHA256": "2dd6235665d15212c2377bc7bd53ec8d19f942710c2a615d51199cff010657ca",
+                "nativePNG": "/workspace/generated_images/exec-7b376645-1816-4f5e-8e51-140daba751f5.png",
+                "nativeSHA256": "316a55615d01e3477d56ed0358635ce20dfff7cc183c9b152ac80aacdfb88e1e",
+                "nativeSize": [
+                  1951,
+                  806
+                ],
+                "references": [
+                  {
+                    "path": "/workspace/sutrazen-map/docs/eightfold-path/assets/05-wholesome-actions.webp",
+                    "sha256": "bac93ea7f3eecaf12efbabbd8d219d0007dc8cd4024b9d8eea334db8ac4f10a4"
+                  },
+                  {
+                    "path": "/workspace/sutrazen-map/twelve-links/book/images/wide/scene-09-wide.jpg",
+                    "sha256": "752af7484fe2c85c5618e8dbc89880ed74c435fdd18cab441516675dd1d0fd72"
+                  }
+                ],
+                "selected": false,
+                "rejectionReason": "Important subject outline crossed or approached original-aspect central crop; imagegen narrowed composition."
+              },
+              {
+                "round": 2,
+                "promptArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-early/05-wholesome-actions-round2.prompt.txt",
+                "promptSHA256": "9dece210ffa92dc0d074b5c5968075d9a0f96d7ed65dbf66f39a9e8e48e785f2",
+                "nativePNG": "/workspace/generated_images/exec-e58784bf-bc0e-4e11-aaea-58af63b45a3e.png",
+                "nativeSHA256": "1a31f4b055ad1d2a33a0542c1eed61e177b563be99948a950bd4146ef999d0a5",
+                "nativeSize": [
+                  1951,
+                  806
+                ],
+                "references": [
+                  {
+                    "path": "/workspace/generated_images/exec-7b376645-1816-4f5e-8e51-140daba751f5.png",
+                    "sha256": "316a55615d01e3477d56ed0358635ce20dfff7cc183c9b152ac80aacdfb88e1e"
+                  }
+                ],
+                "selected": false,
+                "rejectionReason": null,
+                "supersededReason": "Author-authorized targeted top-left pair layout refinement to create wider teaching-text background column."
+              },
+              {
+                "round": 3,
+                "promptArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-late/05-layout-refinement/prompt-round1.txt",
+                "promptSHA256": "6416875fa12ce965208e45d8b8dd064fd417b64c41fb534d51d7e44563222bf3",
+                "nativePNG": "/workspace/generated_images/exec-f7e398fd-3ab0-4582-ad65-ee69be87033e.png",
+                "nativeSHA256": "52cd466f2cc88f294ef61b877c7ce1cc516f0b9a674008eaffc229cb3e6a9624",
+                "nativeSize": [
+                  1951,
+                  806
+                ],
+                "references": [
+                  {
+                    "path": "/workspace/artifacts/eightfold-path-multilingual/art-late/05-layout-refinement/before-refinement.jpg",
+                    "sha256": "976ce5f488e6878b0f42576fa851f8ce59a4c528097b8d8f9a1b82dcf145388c",
+                    "actualInputPathAtGeneration": "/workspace/sutrazen-map/eightfold-path/book/images/wide/05-wholesome-actions-wide.jpg",
+                    "disclosure": "Input was current05JPEG at oldSHA976ce5f4; preserved byte-for-byte as before-refinement.jpg before overwrite."
+                  }
+                ],
+                "selected": false,
+                "rejectionReason": "Pair moved too far left and crossed original-aspect center safety frame."
+              },
+              {
+                "round": 4,
+                "promptArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-late/05-layout-refinement/prompt-round2.txt",
+                "promptSHA256": "b2a1593d3efc634a99e0ffa0add04f0a02c16fa3e3e6da5349918afce1c77ba7",
+                "nativePNG": "/workspace/generated_images/exec-4cb9fbc8-6e39-44af-873e-738a86c341df.png",
+                "nativeSHA256": "d2f83a885f5691468ad5156dd600a260688cd6750a203f0ba497467d72ecd100",
+                "nativeSize": [
+                  1951,
+                  806
+                ],
+                "references": [
+                  {
+                    "path": "/workspace/generated_images/exec-f7e398fd-3ab0-4582-ad65-ee69be87033e.png",
+                    "sha256": "52cd466f2cc88f294ef61b877c7ce1cc516f0b9a674008eaffc229cb3e6a9624"
+                  }
+                ],
+                "selected": false,
+                "rejectionReason": "Bear left contour still lacked requested central margin."
+              },
+              {
+                "round": 5,
+                "promptArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-late/05-layout-refinement/prompt-round3.txt",
+                "promptSHA256": "409684d59ca733130f19a63605bfe139c4eb3d53c861bf3505eb11c8cfe97c57",
+                "nativePNG": "/workspace/generated_images/exec-ee261f28-9f5f-4b21-a228-62dcca1b6b56.png",
+                "nativeSHA256": "b02a57728383f3b5727f37b0dcd0f7c715064e68ae50d7c41a43e995715bc8a8",
+                "nativeSize": [
+                  1951,
+                  806
+                ],
+                "references": [
+                  {
+                    "path": "/workspace/generated_images/exec-4cb9fbc8-6e39-44af-873e-738a86c341df.png",
+                    "sha256": "d2f83a885f5691468ad5156dd600a260688cd6750a203f0ba497467d72ecd100"
+                  }
+                ],
+                "selected": false,
+                "rejectionReason": null,
+                "supersededReason": "Root approved one cleaner watercolor style candidate; coherent TL layout retained."
+              },
+              {
+                "round": 6,
+                "promptArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-late/05-layout-refinement/prompt-round4-rejected.txt",
+                "promptSHA256": "9f6bb9a7413fb8e66f98bb0156736349969efa5dcc0ea3ff464b21ca73deb6e7",
+                "nativePNG": "/workspace/generated_images/exec-2a83afe9-1dbc-4d1e-8367-cef65e7372e1.png",
+                "nativeSHA256": "4b26ba7bdfdfba5d792911d77c8b0e1458ca5a84fc94f25eb7abd9e7f06f77fc",
+                "nativeSize": [
+                  1951,
+                  806
+                ],
+                "references": [
+                  {
+                    "path": "/workspace/generated_images/exec-ee261f28-9f5f-4b21-a228-62dcca1b6b56.png",
+                    "sha256": "b02a57728383f3b5727f37b0dcd0f7c715064e68ae50d7c41a43e995715bc8a8"
+                  }
+                ],
+                "selected": false,
+                "rejectionReason": "Tiny requested left shift overshot and removed requested central margin; previous round3 retained as selected."
+              },
+              {
+                "round": 7,
+                "promptArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-late/05-style-cleanup/prompt.txt",
+                "promptSHA256": "dcdbb80240117859cea8080e8728f438bf43bb225f49cbacfe4ce09ed79121b8",
+                "nativePNG": "/workspace/generated_images/exec-8f0db125-b3fb-4176-9e50-8f53022baa97.png",
+                "nativeSHA256": "df97938a3ab69bf2a856f5e0e8a6fff5a8ef9011a9c39b2a070e8b8648e4cb97",
+                "nativeSize": [
+                  1951,
+                  806
+                ],
+                "references": [
+                  {
+                    "path": "/workspace/sutrazen-map/docs/eightfold-path/assets/05-wholesome-actions.webp",
+                    "sha256": "bac93ea7f3eecaf12efbabbd8d219d0007dc8cd4024b9d8eea334db8ac4f10a4",
+                    "role": "Original narrative source only"
+                  },
+                  {
+                    "path": "/workspace/artifacts/eightfold-path-multilingual/art-late/05-style-cleanup/frozen-before-style.jpg",
+                    "sha256": "b6486f44b075bcb7b7556bafe00e642bc1764da3967bfd1fc223be17712f9a0b",
+                    "role": "Frozen selected b648 composition and four-panel geometry"
+                  },
+                  {
+                    "path": "/workspace/sutrazen-map/eightfold-path/book/images/wide/08-right-livelihood-wide.jpg",
+                    "sha256": "06fd3d952c0b67572570cbe7343aa82729fb503e8fa5d07dad70c31dae222236",
+                    "role": "Approved clean hand-drawn watercolor style"
+                  }
+                ],
+                "selected": true,
+                "rejectionReason": null
+              }
+            ],
+            "panelGrid": {
+              "verticalCenterPercent": 50,
+              "horizontalCenterPercent": 50,
+              "lineColor": "cream with dark edge",
+              "panelCount": 4,
+              "panelOrder": [
+                "tl",
+                "tr",
+                "bl",
+                "br"
+              ],
+              "outerWings": "Only the outer environment of left/right panels extends; no extra panel or subject."
+            },
+            "exactCropArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-late/05-style-cleanup/candidate-exact-crop.png",
+            "exactCropSHA256": "2c19c62ee626a169873a0d105dc02f608488013ae8723b5c6ff2ae0ffadf1a29",
+            "quietBackgroundRegions": [
+              {
+                "id": "tl-teaching-right-column",
+                "panel": "tl",
+                "percentXYXY": [
+                  34.2,
+                  16,
+                  49.5,
+                  48
+                ],
+                "note": "Natural quiet forest/path background; no actor/limb/tail/critical prop in this area. Width15.3% of original central frame, for normal word-preserving web labels."
+              }
+            ],
+            "layoutRefinement": {
+              "scope": "Top-left coherent bear+bowing kitten pair and vacated background only; other3panelgroup placements/story retained.",
+              "previousDeliverySHA256": "976ce5f488e6878b0f42576fa851f8ce59a4c528097b8d8f9a1b82dcf145388c",
+              "pairApproxPercentXYXY": [
+                3.4,
+                11.7,
+                34.1,
+                44.6
+              ],
+              "requestedPairApproxPercentXYXY": [
+                2.5,
+                0,
+                33.5,
+                50
+              ],
+              "selectedExplanation": "Fullpair margin exceeds2% at left and every feature remains left of requested quietcolumn34.2%; rejected latercandidate overshotleft.",
+              "noWordOrCardBakedIntoArt": true
+            },
+            "deliveryCandidateArtifact": "/workspace/artifacts/eightfold-path-multilingual/art-late/05-style-cleanup/candidate-wide.jpg",
+            "styleCleanup": {
+              "priorInstalledDeliverySHA256": "b6486f44b075bcb7b7556bafe00e642bc1764da3967bfd1fc223be17712f9a0b",
+              "approvedCandidateSHA256": "d93db3be7ef74a3bb5f8dd6d1015b7e3cb932e44359abbe54845e8bd015144b5",
+              "authorization": "Root explicitly approved the full candidate, then issued GO after the prior576case QA cohort closed. Reviewed candidate bytes installed unchanged.",
+              "cleanupGenerationCount": 1,
+              "noFurtherCreativeIterations": true,
+              "candidateReview": "/workspace/artifacts/eightfold-path-multilingual/art-late/05-style-cleanup/candidate-review.json",
+              "candidateReviewSHA256": "3c6589c081041c36febb2541504b4d3083a67021575e4327bb40b6cff92e4fc7",
+              "scope": "Style cleanup across the same four-panel composition. Reduce embossed/scalloped relief texture while retaining TL pair placement/quiet column and all other story positions.",
+              "coreBoxResult": "All24 existing compact core boxes were rechecked on the actual clean candidate and remain valid; no new semantic geometry relocation.",
+              "installedDeliverySHA256": "d93db3be7ef74a3bb5f8dd6d1015b7e3cb932e44359abbe54845e8bd015144b5"
+            },
+            "upstreamManifestSHA256": "89fbf86a27fab70b992584a7614d76009840fcc0da16bfd5e93714e79bc34ff8",
+            "nativeToDeliveryBitReconstruction": true,
+            "originalBytesPreserved": true,
+            "deliveryBytes": 1277044,
+            "selectedFinalIndependentReview": {
+              "key": "05-wholesome-actions",
+              "result": "pass",
+              "selectedDeliverySHA256": "d93db3be7ef74a3bb5f8dd6d1015b7e3cb932e44359abbe54845e8bd015144b5",
+              "receipt": "/workspace/artifacts/eightfold-path-multilingual/art-early/independent-05-style-final-review.json",
+              "receiptSHA256": "4ee0cefa4171cedfccc4e2979222e3a09488bcd3d12deb6ffa2ffd71e964ddd2"
+            }
+          }
+        },
+        "publishedArtLayout": {
+          "path": "/workspace/sutrazen-map/eightfold-path/book/art-layout.json",
+          "sha256": "854ff7e50ef260c7898a9ac00cfe1c9c4e5dccdc9880e20635041aec6b7e240d",
+          "scene": null,
+          "teaching": [
+            {
+              "scene": 5,
+              "overlayId": "right-speech",
+              "languages": {
+                "zh-Hant": {
+                  "x": 34.65,
+                  "y": 18,
+                  "width": 15.1,
+                  "wrap": true,
+                  "compact": false,
+                  "fontFactor": 1
+                },
+                "zh-Hans": {
+                  "x": 34.65,
+                  "y": 18,
+                  "width": 15.1,
+                  "wrap": true,
+                  "compact": false,
+                  "fontFactor": 1
+                },
+                "en": {
+                  "x": 34.65,
+                  "y": 18,
+                  "width": 15.1,
+                  "wrap": true,
+                  "compact": false,
+                  "fontFactor": 0.9,
+                  "portrait": {
+                    "x": 2,
+                    "y": 3,
+                    "width": 46
+                  },
+                  "shortLandscape": {
+                    "x": 34.65,
+                    "y": 24,
+                    "width": 15.1,
+                    "fontFactor": 1
+                  }
+                },
+                "ja": {
+                  "x": 34.65,
+                  "y": 18,
+                  "width": 15.1,
+                  "wrap": true,
+                  "compact": false,
+                  "fontFactor": 1
+                }
+              },
+              "reason": "Coherently shifted TL pair reserves a wider right column where complete Chinese terms and English words fit at native Chinese/Japanese fonts.",
+              "planningInput": "english/geometry/recommended-plan.json"
+            },
+            {
+              "scene": 5,
+              "overlayId": "right-speech-wholesome",
+              "languages": {
+                "zh-Hant": {
+                  "x": 50.474,
+                  "y": 14.686,
+                  "width": 25,
+                  "fontFactor": 1,
+                  "wrap": true,
+                  "compact": false,
+                  "planningMode": "controlled-wrap-estimate"
+                },
+                "zh-Hans": {
+                  "x": 50.474,
+                  "y": 14.686,
+                  "width": 25,
+                  "fontFactor": 1,
+                  "wrap": true,
+                  "compact": false,
+                  "planningMode": "controlled-wrap-estimate"
+                },
+                "en": {
+                  "x": 50.474,
+                  "y": 17.167,
+                  "width": 25,
+                  "fontFactor": 0.9,
+                  "wrap": true,
+                  "compact": false,
+                  "planningMode": "last-resort-permitted-font-and-wrap-estimate",
+                  "portrait": {
+                    "x": 50.3,
+                    "y": 3,
+                    "width": 25.35
+                  },
+                  "shortLandscape": {
+                    "x": 50.3,
+                    "y": 24,
+                    "width": 25.35,
+                    "fontFactor": 0.76
+                  }
+                },
+                "ja": {
+                  "x": 50.474,
+                  "y": 14.686,
+                  "width": 25,
+                  "fontFactor": 0.95,
+                  "wrap": true,
+                  "compact": false,
+                  "planningMode": "last-resort-permitted-font-and-wrap-estimate",
+                  "portrait": {
+                    "x": 50.3,
+                    "y": 3,
+                    "width": 25.35
+                  },
+                  "shortLandscape": {
+                    "x": 50.3,
+                    "y": 17,
+                    "width": 25.35,
+                    "fontFactor": 1
+                  }
+                }
+              },
+              "reason": "Wide-only candidate reflow/position from independently measured paper/glyph/core/band/panel geometry; requires actual browser acceptance for all cues.",
+              "planningInput": "english/geometry/recommended-plan.json"
+            },
+            {
+              "scene": 6,
+              "overlayId": "right-action-wood",
+              "languages": {
+                "zh-Hant": {
+                  "x": 34.65,
+                  "y": 18,
+                  "width": 15.1,
+                  "wrap": true,
+                  "compact": false,
+                  "fontFactor": 1
+                },
+                "zh-Hans": {
+                  "x": 34.65,
+                  "y": 18,
+                  "width": 15.1,
+                  "wrap": true,
+                  "compact": false,
+                  "fontFactor": 1
+                },
+                "en": {
+                  "x": 34.65,
+                  "y": 18,
+                  "width": 15.1,
+                  "wrap": true,
+                  "compact": false,
+                  "fontFactor": 0.9,
+                  "portrait": {
+                    "x": 34.65,
+                    "y": 1,
+                    "width": 15.1
+                  },
+                  "shortLandscape": {
+                    "x": 34.65,
+                    "y": 19.5,
+                    "width": 15.1,
+                    "fontFactor": 0.95
+                  }
+                },
+                "ja": {
+                  "x": 34.65,
+                  "y": 18,
+                  "width": 15.1,
+                  "wrap": true,
+                  "compact": false,
+                  "fontFactor": 1
+                }
+              },
+              "reason": "Coherently shifted TL pair reserves a wider right column where complete Chinese terms and English words fit at native Chinese/Japanese fonts.",
+              "planningInput": "english/geometry/recommended-plan.json"
+            },
+            {
+              "scene": 6,
+              "overlayId": "right-action-life",
+              "languages": {
+                "zh-Hant": {
+                  "x": 34.65,
+                  "y": 18,
+                  "width": 15.1,
+                  "wrap": true,
+                  "compact": false,
+                  "fontFactor": 1
+                },
+                "zh-Hans": {
+                  "x": 34.65,
+                  "y": 18,
+                  "width": 15.1,
+                  "wrap": true,
+                  "compact": false,
+                  "fontFactor": 1
+                },
+                "en": {
+                  "x": 34.65,
+                  "y": 18,
+                  "width": 15.1,
+                  "wrap": true,
+                  "compact": false,
+                  "fontFactor": 0.9,
+                  "portrait": {
+                    "x": 34.65,
+                    "y": 1,
+                    "width": 15.1
+                  },
+                  "shortLandscape": {
+                    "x": 34.65,
+                    "y": 19.5,
+                    "width": 15.1,
+                    "fontFactor": 0.95
+                  }
+                },
+                "ja": {
+                  "x": 34.65,
+                  "y": 18,
+                  "width": 15.1,
+                  "wrap": true,
+                  "compact": false,
+                  "fontFactor": 1
+                }
+              },
+              "reason": "Coherently shifted TL pair reserves a wider right column where complete Chinese terms and English words fit at native Chinese/Japanese fonts.",
+              "planningInput": "english/geometry/recommended-plan.json"
+            },
+            {
+              "scene": 6,
+              "overlayId": "right-action-calm",
+              "languages": {
+                "zh-Hant": {
+                  "x": 55,
+                  "y": 52,
+                  "width": 39,
+                  "fontFactor": 1,
+                  "wrap": false,
+                  "compact": false,
+                  "planningMode": "fixed-measured"
+                },
+                "zh-Hans": {
+                  "x": 55,
+                  "y": 52,
+                  "width": 39,
+                  "fontFactor": 1,
+                  "wrap": false,
+                  "compact": false,
+                  "planningMode": "fixed-measured"
+                },
+                "en": {
+                  "x": 55,
+                  "y": 52,
+                  "width": 39,
+                  "fontFactor": 1,
+                  "wrap": false,
+                  "compact": false,
+                  "planningMode": "fixed-measured",
+                  "portrait": {
+                    "x": 51,
+                    "y": 52,
+                    "width": 27.5
+                  }
+                },
+                "ja": {
+                  "x": 55,
+                  "y": 52,
+                  "width": 39,
+                  "fontFactor": 1,
+                  "wrap": false,
+                  "compact": false,
+                  "planningMode": "fixed-measured"
+                }
+              },
+              "reason": "Wide-only candidate reflow/position from independently measured paper/glyph/core/band/panel geometry; requires actual browser acceptance for all cues.",
+              "planningInput": "english/geometry/recommended-plan.json"
+            }
+          ],
+          "inscriptions": [],
+          "panelPolygons": null
+        },
+        "visualAudit": {
+          "personallyViewedOriginalFull": true,
+          "personallyViewedPublishedWideFull": true,
+          "verdict": "exact story/composition match, with declared approved redraw differences",
+          "assessment": {
+            "match": "Four panels in the same order: kitten bows to a brown bear; carries fallen wood by a stream; greets/protects green caterpillar on log; peacefully sleeps in outdoor timber bed under crescent moon. Same orange monk kitten and forest story.",
+            "differences": [
+              "Prior approved redraw shows carried axe/tool inside leather sheath with wooden handle exposed instead of exposed metal axe blade; story, strap, carried tool and caterpillar remain readable.",
+              "Prior redraw coherently moved upper-left bear and kitten left to reserve teaching area; preserve complete pair and original 2x2 order."
+            ]
+          }
+        },
+        "coordinateTransfer": {
+          "sourceNativeAspect": 1.7916666666666667,
+          "targetNativeAspect": 1.7922987164527422,
+          "nativeXScale": 0.9996473524305556,
+          "targetNativeX": "50 + (sourceNativeX - 50) * sourceNativeAspect / targetNativeAspect",
+          "targetNativeWidth": "sourceNativeWidth * sourceNativeAspect / targetNativeAspect",
+          "targetNativeFontSizeCqw": "sourceNativeFontSizeCqw * sourceNativeAspect / targetNativeAspect",
+          "yAndHeight": "unchanged",
+          "fullWideCoordinates": "unchanged; same 2612x1080 painting"
+        },
+        "targetOriginalTeaching": [
+          {
+            "text": "由戒生定",
+            "x": 55,
+            "y": 53,
+            "width": 35,
+            "color": "#ffffff",
+            "fontSizeCqw": 4.2,
+            "textAlign": "center",
+            "anchor": "top-left"
+          }
+        ],
+        "priorPublishedLocalizedLabels": {
+          "由戒生定": {
+            "zh-Hant": {
+              "text": "由戒生定"
+            },
+            "zh-Hans": {
+              "text": "由戒生定"
+            },
+            "en": {
+              "text": "Ethics leads to immersion"
+            },
+            "ja": {
+              "text": "戒から定が生まれる",
+              "html": "<ruby>戒<rt>かい</rt></ruby>から<ruby>定<rt>じょう</rt></ruby>が生まれる"
+            }
+          }
+        },
+        "derivedTeaching": {
+          "scene": "S01",
+          "overlayId": "S01-0",
+          "languages": {
+            "zh-Hant": {
+              "x": 54.99823676,
+              "y": 52,
+              "width": 38.98624674,
+              "fontFactor": 1,
+              "wrap": false,
+              "compact": false,
+              "planningMode": "fixed-measured"
+            },
+            "zh-Hans": {
+              "x": 54.99823676,
+              "y": 52,
+              "width": 38.98624674,
+              "fontFactor": 1,
+              "wrap": false,
+              "compact": false,
+              "planningMode": "fixed-measured"
+            },
+            "en": {
+              "x": 54.99823676,
+              "y": 52,
+              "width": 38.98624674,
+              "fontFactor": 1,
+              "wrap": false,
+              "compact": false,
+              "planningMode": "fixed-measured",
+              "portrait": {
+                "x": 50.99964735,
+                "y": 52,
+                "width": 27.49030219
+              }
+            },
+            "ja": {
+              "x": 54.99823676,
+              "y": 52,
+              "width": 38.98624674,
+              "fontFactor": 1,
+              "wrap": false,
+              "compact": false,
+              "planningMode": "fixed-measured"
+            }
+          },
+          "reason": "Same published teaching phrase in the same lower-right quiet sky; native target fallback is unchanged.",
+          "planningInput": "english/geometry/recommended-plan.json"
+        },
+        "publishedNativePresentation": {
+          "bookDataPath": "/workspace/sutrazen-map/eightfold-path/book/book-data.js",
+          "sha256": "f4f89531646ff5603609e61d1a510fb30d450aea2dfe621a906e8fd0a3196aca",
+          "scenes": [
+            {
+              "id": 5,
+              "title": "正語｜慚愧與誠實",
+              "start": 31,
+              "presentation": {
+                "coordinateBasis": "displayed-image-percent",
+                "positionStatus": "preview-layout",
+                "positionNote": "聚焦左上道歉。正語標題置於左上格下緣；完整口四善對照置於相鄰暗格上方，可換行，避免遮住道歉的貓臉與熊。皆為試排。",
+                "reserveLandscapeBands": true,
+                "overlays": [
+                  {
+                    "id": "right-speech",
+                    "lines": [
+                      "八正道：正語"
+                    ],
+                    "x": 6,
+                    "y": 40,
+                    "width": 39,
+                    "align": "left",
+                    "fontSizeCqw": 2.8,
+                    "minFontPx": 12,
+                    "maxFontPx": 26,
+                    "lineHeight": 1.32,
+                    "backdrop": "soft",
+                    "nowrap": true,
+                    "fromSubtitle": 1,
+                    "throughSubtitle": 8,
+                    "portrait": {
+                      "x": 6,
+                      "y": 38,
+                      "width": 39,
+                      "align": "left",
+                      "fontSizeCqw": 2.8,
+                      "minFontPx": 12,
+                      "maxFontPx": 26
+                    },
+                    "focusPanel": "tl"
+                  },
+                  {
+                    "id": "right-speech-wholesome",
+                    "lines": [
+                      "十善業道：不妄語，不兩舌，",
+                      "不惡口，不綺語"
+                    ],
+                    "x": 53,
+                    "y": 6,
+                    "width": 44,
+                    "align": "left",
+                    "fontSizeCqw": 2.8,
+                    "minFontPx": 12,
+                    "maxFontPx": 26,
+                    "lineHeight": 1.32,
+                    "backdrop": "soft",
+                    "nowrap": true,
+                    "fromSubtitle": 1,
+                    "throughSubtitle": 8,
+                    "portrait": {
+                      "x": 53,
+                      "y": 6,
+                      "width": 44,
+                      "align": "left",
+                      "fontSizeCqw": 2.8,
+                      "minFontPx": 12,
+                      "maxFontPx": 26
+                    },
+                    "focusPanel": "tl"
+                  }
+                ]
+              }
+            },
+            {
+              "id": 6,
+              "title": "正業｜不偷盜、不殺生與無悔",
+              "start": 39,
+              "presentation": {
+                "coordinateBasis": "displayed-image-percent",
+                "positionStatus": "preview-layout",
+                "positionNote": "依原圖聚焦拾木、護蟲、安睡；前四筆字幕保留不偷盜／不殺生對照，第5–8筆在安睡右下格下緣標「由戒生定」，與惡行圖的「心不定」前後呼應。",
+                "reserveLandscapeBands": true,
+                "overlays": [
+                  {
+                    "id": "right-action-wood",
+                    "lines": [
+                      "十善業道：不偷盜"
+                    ],
+                    "x": 3,
+                    "y": 6,
+                    "width": 44,
+                    "align": "left",
+                    "fontSizeCqw": 2.8,
+                    "minFontPx": 12,
+                    "maxFontPx": 26,
+                    "lineHeight": 1.32,
+                    "backdrop": "soft",
+                    "nowrap": true,
+                    "fromSubtitle": 1,
+                    "throughSubtitle": 2,
+                    "portrait": {
+                      "x": 3,
+                      "y": 6,
+                      "width": 44,
+                      "align": "left",
+                      "fontSizeCqw": 2.8,
+                      "minFontPx": 12,
+                      "maxFontPx": 26
+                    },
+                    "focusPanel": "tr"
+                  },
+                  {
+                    "id": "right-action-life",
+                    "lines": [
+                      "十善業道：不殺生"
+                    ],
+                    "x": 3,
+                    "y": 6,
+                    "width": 44,
+                    "align": "left",
+                    "fontSizeCqw": 2.8,
+                    "minFontPx": 12,
+                    "maxFontPx": 26,
+                    "lineHeight": 1.32,
+                    "backdrop": "soft",
+                    "nowrap": true,
+                    "fromSubtitle": 3,
+                    "throughSubtitle": 4,
+                    "portrait": {
+                      "x": 3,
+                      "y": 6,
+                      "width": 44,
+                      "align": "left",
+                      "fontSizeCqw": 2.8,
+                      "minFontPx": 12,
+                      "maxFontPx": 26
+                    },
+                    "focusPanel": "bl"
+                  },
+                  {
+                    "id": "right-action-calm",
+                    "lines": [
+                      "由戒生定"
+                    ],
+                    "x": 55,
+                    "y": 90,
+                    "width": 39,
+                    "align": "left",
+                    "fontSizeCqw": 2.8,
+                    "minFontPx": 12,
+                    "maxFontPx": 26,
+                    "lineHeight": 1.32,
+                    "backdrop": "soft",
+                    "nowrap": true,
+                    "fromSubtitle": 5,
+                    "throughSubtitle": 8,
+                    "portrait": {
+                      "x": 55,
+                      "y": 88,
+                      "width": 39,
+                      "align": "left",
+                      "fontSizeCqw": 2.8,
+                      "minFontPx": 12,
+                      "maxFontPx": 26
+                    },
+                    "focusPanel": "br"
+                  }
+                ]
+              }
+            }
+          ],
+          "focusPages": [
+            {
+              "scene": 5,
+              "subtitle": 1,
+              "focusPanel": "tl"
+            },
+            {
+              "scene": 5,
+              "subtitle": 2,
+              "focusPanel": "tl"
+            },
+            {
+              "scene": 5,
+              "subtitle": 3,
+              "focusPanel": "tl"
+            },
+            {
+              "scene": 5,
+              "subtitle": 4,
+              "focusPanel": "tl"
+            },
+            {
+              "scene": 5,
+              "subtitle": 5,
+              "focusPanel": "tl"
+            },
+            {
+              "scene": 5,
+              "subtitle": 6,
+              "focusPanel": "tl"
+            },
+            {
+              "scene": 5,
+              "subtitle": 7,
+              "focusPanel": "tl"
+            },
+            {
+              "scene": 5,
+              "subtitle": 8,
+              "focusPanel": "tl"
+            },
+            {
+              "scene": 6,
+              "subtitle": 1,
+              "focusPanel": "tr"
+            },
+            {
+              "scene": 6,
+              "subtitle": 2,
+              "focusPanel": "tr"
+            },
+            {
+              "scene": 6,
+              "subtitle": 3,
+              "focusPanel": "bl"
+            },
+            {
+              "scene": 6,
+              "subtitle": 4,
+              "focusPanel": "bl"
+            },
+            {
+              "scene": 6,
+              "subtitle": 5,
+              "focusPanel": "br"
+            },
+            {
+              "scene": 6,
+              "subtitle": 6,
+              "focusPanel": "br"
+            },
+            {
+              "scene": 6,
+              "subtitle": 7,
+              "focusPanel": "br"
+            },
+            {
+              "scene": 6,
+              "subtitle": 8,
+              "focusPanel": "br"
+            }
+          ]
+        },
+        "publishedNativePanelGeometry": {
+          "source": "/workspace/sutrazen-map/eightfold-path/book/book.css",
+          "sha256": "0d095c65c80c622a216fea1e0cad313a49ce32f46bdd3be2c14a1ccb45de7c53",
+          "mechanism": "CSS grid-template:1fr 1fr / 1fr 1fr in #panel-mask, full height and width; whole inactive cell plus coherent environment wing uses one opacity fill after wide success.",
+          "coordinateBasis": "native-centered percent (50% split invariant under source→target ratio conversion)",
+          "panels": {
+            "tl": [
+              [
+                0,
+                0
+              ],
+              [
+                50,
+                0
+              ],
+              [
+                50,
+                50
+              ],
+              [
+                0,
+                50
+              ]
+            ],
+            "tr": [
+              [
+                50,
+                0
+              ],
+              [
+                100,
+                0
+              ],
+              [
+                100,
+                50
+              ],
+              [
+                50,
+                50
+              ]
+            ],
+            "bl": [
+              [
+                0,
+                50
+              ],
+              [
+                50,
+                50
+              ],
+              [
+                50,
+                100
+              ],
+              [
+                0,
+                100
+              ]
+            ],
+            "br": [
+              [
+                50,
+                50
+              ],
+              [
+                100,
+                50
+              ],
+              [
+                100,
+                100
+              ],
+              [
+                50,
+                100
+              ]
+            ]
+          },
+          "targetS01NativeFocus": "No focus panels authored for target S01. Preserve target original behavior; source grid retained here only for complete audit."
+        }
+      },
+      {
+        "targetScene": "S02",
+        "original": {
+          "path": "/workspace/sutrazen-map/four-jhanas/assets/S02.webp",
+          "sha256": "37dc5c6c0d00774a0aa3c99b9df278a0b6c9fc17757e1f4ec0c0166d39baa9a6",
+          "dimensions": [
+            1536,
+            857
+          ],
+          "bytes": 370048
+        },
+        "publishedSourceBook": "six-senses",
+        "publishedSourceScene": "six",
+        "publishedSource": {
+          "path": "/workspace/sutrazen-map/six-senses/book/images/wide/six-wide.jpg",
+          "sha256": "52ef34d27705708b70b8add72ca0c4179d4924b79f1d65d95204a7f6608ee618",
+          "dimensions": [
+            2612,
+            1080
+          ],
+          "bytes": 879597
+        },
+        "publishedSourceProvenance": {
+          "path": "/workspace/sutrazen-map/six-senses/book/artwork-provenance.json",
+          "sha256": "902fae0858dd43abdd9c9a64d18cc09407892c40b724acade1ed1bee6f14faed",
+          "entry": {
+            "key": "six",
+            "status": "FINAL",
+            "originalSource": {
+              "storage": "index.html#previewImages.six",
+              "fallbackClass": ".fallback-six",
+              "format": "JPEG",
+              "dimensions": [
+                1536,
+                1024
+              ],
+              "bytes": 631178,
+              "sha256": "b965eeee9a17db00a838bc69efecd3167cb26c5d8520f75f65dc04e475bd3469",
+              "unchanged": true,
+              "identicalEmbeddedOccurrences": 2
+            },
+            "delivery": {
+              "path": "images/wide/six-wide.jpg",
+              "dimensions": [
+                2612,
+                1080
+              ],
+              "bytes": 879597,
+              "sha256": "52ef34d27705708b70b8add72ca0c4179d4924b79f1d65d95204a7f6608ee618",
+              "encoding": {
+                "format": "JPEG",
+                "lossy": true,
+                "requestedQuality": 90,
+                "quality90QuantizationTablesObserved": true,
+                "progressiveObserved": true,
+                "samplingCodeObserved": 0,
+                "chromaSubsamplingObserved": "4:4:4"
+              },
+              "native2612Claim": false
+            },
+            "generation": {
+              "tool": "OpenAI image_gen.imagegen",
+              "fullFrameRedraw": true,
+              "finalRaw": {
+                "basename": "exec-df04b5a2-c7ad-403f-9de1-2d20e7b4b41c.png",
+                "sha256": "effa2d34d2d34f4e24823fdfac66e657c00429df1e9cbc1146d401a6eed0679a",
+                "bytes": 2566916,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Final complete generated frame",
+                "dimensions": [
+                  1951,
+                  806
+                ]
+              },
+              "finalPrompt": {
+                "basename": "six-round2.prompt.txt",
+                "sha256": "c0946f54b4ae50b2df2e111622506713d3be36d02a0ded1472995bfbb6cba7bb",
+                "bytes": 1552,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Prompt for final generation/refinement"
+              },
+              "stages": [
+                {
+                  "raw": {
+                    "basename": "exec-7eefab0c-debe-49a2-9c3a-e00842bcb7de.png",
+                    "sha256": "597ba3bb82157a495995d8f6f552ee9e6bcdd14d6cf5c5acffba1fc8f55ce555",
+                    "bytes": 2320570,
+                    "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                    "dimensions": [
+                      1928,
+                      816
+                    ]
+                  },
+                  "prompt": {
+                    "basename": "six-round1.prompt.txt",
+                    "sha256": "d4ac370c090c51c0c6c64e26723fca5d7238e7104a4214edfb7b88059eb00d82",
+                    "bytes": 3251,
+                    "availability": "Generation artifact identified by basename and hash; not bundled with the book."
+                  },
+                  "references": [
+                    {
+                      "basename": "exec-40b151b5-ff73-4dab-9fd6-8743ac8acdea.png",
+                      "sha256": "1f3e9f17e514c74f37022420f93a75003f5aa2f99782ec13d26b872fd69f2e8e",
+                      "bytes": 2364484,
+                      "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                      "role": "Author-approved clear hand-drawn style only",
+                      "dimensions": [
+                        1671,
+                        941
+                      ],
+                      "ordinal": 1
+                    },
+                    {
+                      "basename": "six.jpg",
+                      "sha256": "b965eeee9a17db00a838bc69efecd3167cb26c5d8520f75f65dc04e475bd3469",
+                      "bytes": 631178,
+                      "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                      "role": "Authoritative original story/characters/expressions",
+                      "dimensions": [
+                        1536,
+                        1024
+                      ],
+                      "ordinal": 2
+                    },
+                    {
+                      "basename": "six-guide.png",
+                      "sha256": "f1f6eefef09bb63a11d1ec6a0ebd466b99c806e35c4e2935621a1542e175f7e4",
+                      "bytes": 988474,
+                      "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                      "role": "Wide black-letterbox composition guide, original story center and empty wings",
+                      "dimensions": [
+                        1408,
+                        792
+                      ],
+                      "ordinal": 3
+                    }
+                  ],
+                  "purpose": "Full unified redraw, rejected because native art band was approximately 2.84:1 rather than target 2.42:1.",
+                  "stage": "round1",
+                  "producerStatus": "superseded"
+                },
+                {
+                  "raw": {
+                    "basename": "exec-df04b5a2-c7ad-403f-9de1-2d20e7b4b41c.png",
+                    "sha256": "effa2d34d2d34f4e24823fdfac66e657c00429df1e9cbc1146d401a6eed0679a",
+                    "bytes": 2566916,
+                    "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                    "dimensions": [
+                      1951,
+                      806
+                    ]
+                  },
+                  "prompt": {
+                    "basename": "six-round2.prompt.txt",
+                    "sha256": "c0946f54b4ae50b2df2e111622506713d3be36d02a0ded1472995bfbb6cba7bb",
+                    "bytes": 1552,
+                    "availability": "Generation artifact identified by basename and hash; not bundled with the book."
+                  },
+                  "references": [
+                    {
+                      "basename": "exec-7eefab0c-debe-49a2-9c3a-e00842bcb7de.png",
+                      "sha256": "597ba3bb82157a495995d8f6f552ee9e6bcdd14d6cf5c5acffba1fc8f55ce555",
+                      "bytes": 2320570,
+                      "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                      "role": "Prior whole generated room, correct story/style but wrong letterboxed aspect",
+                      "dimensions": [
+                        1928,
+                        816
+                      ],
+                      "ordinal": 1
+                    },
+                    {
+                      "basename": "exec-40b151b5-ff73-4dab-9fd6-8743ac8acdea.png",
+                      "sha256": "1f3e9f17e514c74f37022420f93a75003f5aa2f99782ec13d26b872fd69f2e8e",
+                      "bytes": 2364484,
+                      "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                      "role": "Author-approved clear hand-drawn style only",
+                      "dimensions": [
+                        1671,
+                        941
+                      ],
+                      "ordinal": 2
+                    }
+                  ],
+                  "purpose": "AI removes letterbox by completing room wall/floor; complete six-window central grouping retained; accepted native unletterboxed 1951x806.",
+                  "stage": "round2",
+                  "producerStatus": "final"
+                }
+              ]
+            },
+            "postprocessing": {
+              "cropXYXY": [
+                0,
+                0,
+                1951,
+                806
+              ],
+              "croppedRawDimensions": [
+                1951,
+                806
+              ],
+              "resampling": "Pillow Lanczos; the cropped generated frame is mapped to the 2612×1080 delivery dimensions.",
+              "originalCenterPasted": false,
+              "pixelCompositingOrLocalRetouchAfterGeneration": false,
+              "sharpening": false,
+              "declaredProcessingReproducesDeliverySHA256": true
+            },
+            "centralStoryReview": {
+              "sourceAspectRatio": 1.5,
+              "deliveryRectXYWH": [
+                496,
+                0,
+                1620,
+                1080
+              ],
+              "purpose": "Story framing and readability proof, not an original-pixel preservation claim.",
+              "proof": {
+                "basename": "six-final-centralcrop.png",
+                "sha256": "bf49b3c3c317cb042e2c8d71e7a3de4b5f91ae17f7f1bc68d713e5e42b5d59dd",
+                "bytes": 2414259,
+                "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+                "role": "Source-aspect central-view inspection proof",
+                "dimensions": [
+                  1620,
+                  1080
+                ],
+                "stage": "Lossless proof cropped from the final generated/cropped/resampled image before lossy JPEG delivery encoding.",
+                "pixelExactToRecordedPreJPEGSourceAspectCrop": true
+              },
+              "reviewer": "Producing artwork agent; source, raw, full delivered frame and source-aspect central view reviewed.",
+              "storyReview": "One continuous golden room, exactly six arches in original left-to-right order: phone, headphones, flower smell, cake taste, cream kitten receiving touch, planets/mind; larger orange meditation kitten below. No comic grid or narrative lettering. All six complete frames, sensory props and the seated kitten remain in the original 3:2 center crop.",
+              "occlusionReview": "Main meditation kitten clearly supported by floor with gentle contact shadow; paws rest on knees, tail curls on floor. Each framed vignette has clear separate paw/object contacts; headphone head and cream kitten touched by orange paw read naturally. Baseboard and floor are continuous across the full painting, no source/new-wing joins.",
+              "mainStoryCentered": true,
+              "narrativePreserved": true,
+              "bakedNarrativeLabelsRemoved": true,
+              "producingArtistChecks": {
+                "sourceViewed": true,
+                "rawViewed": true,
+                "fullWideViewed": true,
+                "centralCropViewed": true,
+                "occlusionInspected": true,
+                "narrativePreserved": true,
+                "textFree": true,
+                "coreCharactersAndPropsWithinCentralCrop": true
+              },
+              "allowedUniversalSymbols": []
+            },
+            "producerMetadata": {
+              "basename": "six-result.json",
+              "sha256": "6bbca83e37b8f64aa6c831bb656a21b81556c00a2fcf1b8615e43111e87b5f3b",
+              "bytes": 2238,
+              "availability": "Generation artifact identified by basename and hash; not bundled with the book.",
+              "role": "Artist/root final production record"
+            }
+          }
+        },
+        "publishedArtLayout": {
+          "path": "/workspace/sutrazen-map/six-senses/book/art-layout.json",
+          "sha256": "2496edce76291f2891e04e68253eb930f4b783be4567d0d6618b4bd4fa4aa93a",
+          "scene": null,
+          "teaching": [
+            {
+              "scene": "six",
+              "sourceLabel": "眼界",
+              "x": 8.6377,
+              "y": 13.5,
+              "reason": "Align this teaching column with its corresponding frame in the complete clear hand-drawn redraw; preserve its authored row and word."
+            },
+            {
+              "scene": "six",
+              "sourceLabel": "色界",
+              "x": 8.6377,
+              "y": 20.5,
+              "reason": "Align this teaching column with its corresponding frame in the complete clear hand-drawn redraw; preserve its authored row and word."
+            },
+            {
+              "scene": "six",
+              "sourceLabel": "耳界",
+              "x": 24.5876,
+              "y": 13.5,
+              "reason": "Align this teaching column with its corresponding frame in the complete clear hand-drawn redraw; preserve its authored row and word."
+            },
+            {
+              "scene": "six",
+              "sourceLabel": "聲界",
+              "x": 24.5876,
+              "y": 20.5,
+              "reason": "Align this teaching column with its corresponding frame in the complete clear hand-drawn redraw; preserve its authored row and word."
+            },
+            {
+              "scene": "six",
+              "sourceLabel": "鼻界",
+              "x": 40.7854,
+              "y": 13.5,
+              "reason": "Align this teaching column with its corresponding frame in the complete clear hand-drawn redraw; preserve its authored row and word."
+            },
+            {
+              "scene": "six",
+              "sourceLabel": "香界",
+              "x": 40.7854,
+              "y": 20.5,
+              "reason": "Align this teaching column with its corresponding frame in the complete clear hand-drawn redraw; preserve its authored row and word."
+            },
+            {
+              "scene": "six",
+              "sourceLabel": "舌界",
+              "x": 56.8593,
+              "y": 13.5,
+              "reason": "Align this teaching column with its corresponding frame in the complete clear hand-drawn redraw; preserve its authored row and word."
+            },
+            {
+              "scene": "six",
+              "sourceLabel": "味界",
+              "x": 56.8593,
+              "y": 20.5,
+              "reason": "Align this teaching column with its corresponding frame in the complete clear hand-drawn redraw; preserve its authored row and word."
+            },
+            {
+              "scene": "six",
+              "sourceLabel": "身界",
+              "x": 72.6026,
+              "y": 13.5,
+              "reason": "Align this teaching column with its corresponding frame in the complete clear hand-drawn redraw; preserve its authored row and word."
+            },
+            {
+              "scene": "six",
+              "sourceLabel": "觸界",
+              "x": 72.6026,
+              "y": 20.5,
+              "reason": "Align this teaching column with its corresponding frame in the complete clear hand-drawn redraw; preserve its authored row and word."
+            },
+            {
+              "scene": "six",
+              "sourceLabel": "意界",
+              "x": 89.007,
+              "y": 13.5,
+              "reason": "Align this teaching column with its corresponding frame in the complete clear hand-drawn redraw; preserve its authored row and word."
+            },
+            {
+              "scene": "six",
+              "sourceLabel": "法界",
+              "x": 89.007,
+              "y": 20.5,
+              "reason": "Align this teaching column with its corresponding frame in the complete clear hand-drawn redraw; preserve its authored row and word."
+            },
+            {
+              "scene": "six",
+              "sourceLabel": "眼識界",
+              "x": 8.6377,
+              "y": 39,
+              "reason": "Align this teaching column with its corresponding frame in the complete clear hand-drawn redraw; preserve its authored row and word."
+            },
+            {
+              "scene": "six",
+              "sourceLabel": "耳識界",
+              "x": 24.5876,
+              "y": 39,
+              "reason": "Align this teaching column with its corresponding frame in the complete clear hand-drawn redraw; preserve its authored row and word."
+            },
+            {
+              "scene": "six",
+              "sourceLabel": "鼻識界",
+              "x": 40.7854,
+              "y": 39,
+              "reason": "Align this teaching column with its corresponding frame in the complete clear hand-drawn redraw; preserve its authored row and word."
+            },
+            {
+              "scene": "six",
+              "sourceLabel": "舌識界",
+              "x": 56.8593,
+              "y": 39,
+              "reason": "Align this teaching column with its corresponding frame in the complete clear hand-drawn redraw; preserve its authored row and word."
+            },
+            {
+              "scene": "six",
+              "sourceLabel": "身識界",
+              "x": 72.6026,
+              "y": 39,
+              "reason": "Align this teaching column with its corresponding frame in the complete clear hand-drawn redraw; preserve its authored row and word."
+            },
+            {
+              "scene": "six",
+              "sourceLabel": "意識界",
+              "x": 89.007,
+              "y": 39,
+              "reason": "Align this teaching column with its corresponding frame in the complete clear hand-drawn redraw; preserve its authored row and word."
+            }
+          ],
+          "inscriptions": [],
+          "panelPolygons": null
+        },
+        "visualAudit": {
+          "personallyViewedOriginalFull": true,
+          "personallyViewedPublishedWideFull": true,
+          "verdict": "exact story/composition match, with declared approved redraw differences",
+          "assessment": {
+            "match": "Six arched windows in identical order: phone/seeing, headphones/hearing, flower/smelling, cake/tasting, touching cat, planets/mind. Single seated cat beneath. Both original and matched wide personally viewed full-frame.",
+            "differences": [
+              "Published six-senses source central registration ratio is 1.5; this target original ratio is 1536/857. Reuse complete wide painting unchanged and derive native-frame coordinates using ratio conversion.",
+              "Additional side bookshelves, plants, table and room window are environment in wide wings. No six-senses source teaching terms are added to this target."
+            ]
+          }
+        },
+        "coordinateTransfer": {
+          "sourceNativeAspect": 1.5,
+          "targetNativeAspect": 1.7922987164527422,
+          "nativeXScale": 0.8369140625,
+          "targetNativeX": "50 + (sourceNativeX - 50) * sourceNativeAspect / targetNativeAspect",
+          "targetNativeWidth": "sourceNativeWidth * sourceNativeAspect / targetNativeAspect",
+          "targetNativeFontSizeCqw": "sourceNativeFontSizeCqw * sourceNativeAspect / targetNativeAspect",
+          "yAndHeight": "unchanged",
+          "fullWideCoordinates": "unchanged; same 2612x1080 painting"
+        },
+        "targetOriginalTeaching": [
+          {
+            "text": "守護六根",
+            "x": 38,
+            "y": 45.2,
+            "width": 24,
+            "color": "#000000",
+            "fontSizeCqw": 1.8,
+            "textAlign": "center",
+            "anchor": "top-left"
+          }
+        ],
+        "priorPublishedLocalizedLabels": {
+          "OVERLAY_TEXT": {
+            "zh-Hans": {
+              "可觸界": {
+                "text": "可触界"
+              },
+              "味界": {
+                "text": "味界"
+              },
+              "意": {
+                "text": "意"
+              },
+              "意界": {
+                "text": "意界"
+              },
+              "意觸生受": {
+                "text": "意触生受"
+              },
+              "意觸生想": {
+                "text": "意触生想"
+              },
+              "意觸生行": {
+                "text": "意触生行"
+              },
+              "意識": {
+                "text": "意识"
+              },
+              "意識界": {
+                "text": "意识界"
+              },
+              "法界": {
+                "text": "法界"
+              },
+              "癡": {
+                "text": "痴"
+              },
+              "眼": {
+                "text": "眼"
+              },
+              "眼界": {
+                "text": "眼界"
+              },
+              "眼站": {
+                "text": "眼站"
+              },
+              "眼觸生受": {
+                "text": "眼触生受"
+              },
+              "眼觸生想": {
+                "text": "眼触生想"
+              },
+              "眼觸生行": {
+                "text": "眼触生行"
+              },
+              "眼識": {
+                "text": "眼识"
+              },
+              "眼識界": {
+                "text": "眼识界"
+              },
+              "瞋": {
+                "text": "瞋"
+              },
+              "耳": {
+                "text": "耳"
+              },
+              "耳界": {
+                "text": "耳界"
+              },
+              "耳站": {
+                "text": "耳站"
+              },
+              "耳觸生受": {
+                "text": "耳触生受"
+              },
+              "耳觸生想": {
+                "text": "耳触生想"
+              },
+              "耳觸生行": {
+                "text": "耳触生行"
+              },
+              "耳識": {
+                "text": "耳识"
+              },
+              "耳識界": {
+                "text": "耳识界"
+              },
+              "聲界": {
+                "text": "声界"
+              },
+              "舌": {
+                "text": "舌"
+              },
+              "舌界": {
+                "text": "舌界"
+              },
+              "舌觸生受": {
+                "text": "舌触生受"
+              },
+              "舌觸生想": {
+                "text": "舌触生想"
+              },
+              "舌觸生行": {
+                "text": "舌触生行"
+              },
+              "舌識": {
+                "text": "舌识"
+              },
+              "舌識界": {
+                "text": "舌识界"
+              },
+              "色界": {
+                "text": "色界"
+              },
+              "色界（手機）": {
+                "text": "色界（手机）"
+              },
+              "觸界": {
+                "text": "触界"
+              },
+              "貪": {
+                "text": "贪"
+              },
+              "身": {
+                "text": "身"
+              },
+              "身界": {
+                "text": "身界"
+              },
+              "身站": {
+                "text": "身站"
+              },
+              "身觸生受": {
+                "text": "身触生受"
+              },
+              "身觸生想": {
+                "text": "身触生想"
+              },
+              "身觸生行": {
+                "text": "身触生行"
+              },
+              "身識": {
+                "text": "身识"
+              },
+              "身識界": {
+                "text": "身识界"
+              },
+              "過患": {
+                "text": "过患"
+              },
+              "香界": {
+                "text": "香界"
+              },
+              "鼻": {
+                "text": "鼻"
+              },
+              "鼻界": {
+                "text": "鼻界"
+              },
+              "鼻站": {
+                "text": "鼻站"
+              },
+              "鼻觸生受": {
+                "text": "鼻触生受"
+              },
+              "鼻觸生想": {
+                "text": "鼻触生想"
+              },
+              "鼻觸生行": {
+                "text": "鼻触生行"
+              },
+              "鼻識": {
+                "text": "鼻识"
+              },
+              "鼻識界": {
+                "text": "鼻识界"
+              }
+            },
+            "en": {
+              "可觸界": {
+                "text": "Touches"
+              },
+              "味界": {
+                "text": "Tastes"
+              },
+              "意": {
+                "text": "Mind"
+              },
+              "意界": {
+                "text": "Mind"
+              },
+              "意觸生受": {
+                "text": "Feeling from\nmind contact"
+              },
+              "意觸生想": {
+                "text": "Perception from\nmind contact"
+              },
+              "意觸生行": {
+                "text": "Choices from\nmind contact"
+              },
+              "意識": {
+                "text": "Mind\nconsciousness"
+              },
+              "意識界": {
+                "text": "Mind\nconsciousness"
+              },
+              "法界": {
+                "text": "Ideas"
+              },
+              "癡": {
+                "text": "Delusion"
+              },
+              "眼": {
+                "text": "Eye"
+              },
+              "眼界": {
+                "text": "Eye"
+              },
+              "眼站": {
+                "text": "Eye station"
+              },
+              "眼觸生受": {
+                "text": "Feeling from\neye contact"
+              },
+              "眼觸生想": {
+                "text": "Perception from\neye contact"
+              },
+              "眼觸生行": {
+                "text": "Choices from\neye contact"
+              },
+              "眼識": {
+                "text": "Eye\nconsciousness"
+              },
+              "眼識界": {
+                "text": "Eye\nconsciousness"
+              },
+              "瞋": {
+                "text": "Aversion"
+              },
+              "耳": {
+                "text": "Ear"
+              },
+              "耳界": {
+                "text": "Ear"
+              },
+              "耳站": {
+                "text": "Ear station"
+              },
+              "耳觸生受": {
+                "text": "Feeling from\near contact"
+              },
+              "耳觸生想": {
+                "text": "Perception from\near contact"
+              },
+              "耳觸生行": {
+                "text": "Choices from\near contact"
+              },
+              "耳識": {
+                "text": "Ear\nconsciousness"
+              },
+              "耳識界": {
+                "text": "Ear\nconsciousness"
+              },
+              "聲界": {
+                "text": "Sounds"
+              },
+              "舌": {
+                "text": "Tongue"
+              },
+              "舌界": {
+                "text": "Tongue"
+              },
+              "舌觸生受": {
+                "text": "Feeling from\ntongue contact"
+              },
+              "舌觸生想": {
+                "text": "Perception from\ntongue contact"
+              },
+              "舌觸生行": {
+                "text": "Choices from\ntongue contact"
+              },
+              "舌識": {
+                "text": "Tongue\nconsciousness"
+              },
+              "舌識界": {
+                "text": "Tongue\nconsciousness"
+              },
+              "色界": {
+                "text": "Sights"
+              },
+              "色界（手機）": {
+                "text": "Sights\n(phone)"
+              },
+              "觸界": {
+                "text": "Touches"
+              },
+              "貪": {
+                "text": "Greed"
+              },
+              "身": {
+                "text": "Body"
+              },
+              "身界": {
+                "text": "Body"
+              },
+              "身站": {
+                "text": "Body station"
+              },
+              "身觸生受": {
+                "text": "Feeling from\nbody contact"
+              },
+              "身觸生想": {
+                "text": "Perception from\nbody contact"
+              },
+              "身觸生行": {
+                "text": "Choices from\nbody contact"
+              },
+              "身識": {
+                "text": "Body\nconsciousness"
+              },
+              "身識界": {
+                "text": "Body\nconsciousness"
+              },
+              "過患": {
+                "text": "Drawback"
+              },
+              "香界": {
+                "text": "Smells"
+              },
+              "鼻": {
+                "text": "Nose"
+              },
+              "鼻界": {
+                "text": "Nose"
+              },
+              "鼻站": {
+                "text": "Nose station"
+              },
+              "鼻觸生受": {
+                "text": "Feeling from\nnose contact"
+              },
+              "鼻觸生想": {
+                "text": "Perception from\nnose contact"
+              },
+              "鼻觸生行": {
+                "text": "Choices from\nnose contact"
+              },
+              "鼻識": {
+                "text": "Nose\nconsciousness"
+              },
+              "鼻識界": {
+                "text": "Nose\nconsciousness"
+              }
+            },
+            "ja": {
+              "眼": {
+                "text": "眼",
+                "html": "<ruby>眼<rt>げん</rt></ruby>"
+              },
+              "耳": {
+                "text": "耳",
+                "html": "<ruby>耳<rt>に</rt></ruby>"
+              },
+              "鼻": {
+                "text": "鼻",
+                "html": "<ruby>鼻<rt>び</rt></ruby>"
+              },
+              "舌": {
+                "text": "舌",
+                "html": "<ruby>舌<rt>ぜつ</rt></ruby>"
+              },
+              "身": {
+                "text": "身",
+                "html": "<ruby>身<rt>しん</rt></ruby>"
+              },
+              "意": {
+                "text": "意",
+                "html": "<ruby>意<rt>い</rt></ruby>"
+              },
+              "眼界": {
+                "text": "眼界",
+                "html": "<ruby>眼界<rt>げんかい</rt></ruby>"
+              },
+              "耳界": {
+                "text": "耳界",
+                "html": "<ruby>耳界<rt>にかい</rt></ruby>"
+              },
+              "鼻界": {
+                "text": "鼻界",
+                "html": "<ruby>鼻界<rt>びかい</rt></ruby>"
+              },
+              "舌界": {
+                "text": "舌界",
+                "html": "<ruby>舌界<rt>ぜっかい</rt></ruby>"
+              },
+              "身界": {
+                "text": "身界",
+                "html": "<ruby>身界<rt>しんかい</rt></ruby>"
+              },
+              "意界": {
+                "text": "意界",
+                "html": "<ruby>意界<rt>いかい</rt></ruby>"
+              },
+              "色界": {
+                "text": "色界",
+                "html": "<ruby>色界<rt>しきかい</rt></ruby>"
+              },
+              "聲界": {
+                "text": "声界",
+                "html": "<ruby>声界<rt>しょうかい</rt></ruby>"
+              },
+              "香界": {
+                "text": "香界",
+                "html": "<ruby>香界<rt>こうかい</rt></ruby>"
+              },
+              "味界": {
+                "text": "味界",
+                "html": "<ruby>味界<rt>みかい</rt></ruby>"
+              },
+              "觸界": {
+                "text": "所触界",
+                "html": "<ruby>所触界<rt>しょそくかい</rt></ruby>"
+              },
+              "可觸界": {
+                "text": "所触界",
+                "html": "<ruby>所触界<rt>しょそくかい</rt></ruby>"
+              },
+              "法界": {
+                "text": "法界",
+                "html": "<ruby>法界<rt>ほっかい</rt></ruby>"
+              },
+              "眼識": {
+                "text": "眼識",
+                "html": "<ruby>眼識<rt>げんしき</rt></ruby>"
+              },
+              "耳識": {
+                "text": "耳識",
+                "html": "<ruby>耳識<rt>にしき</rt></ruby>"
+              },
+              "鼻識": {
+                "text": "鼻識",
+                "html": "<ruby>鼻識<rt>びしき</rt></ruby>"
+              },
+              "舌識": {
+                "text": "舌識",
+                "html": "<ruby>舌識<rt>ぜっしき</rt></ruby>"
+              },
+              "身識": {
+                "text": "身識",
+                "html": "<ruby>身識<rt>しんしき</rt></ruby>"
+              },
+              "意識": {
+                "text": "意識",
+                "html": "<ruby>意識<rt>いしき</rt></ruby>"
+              },
+              "眼識界": {
+                "text": "眼識界",
+                "html": "<ruby>眼識界<rt>げんしきかい</rt></ruby>"
+              },
+              "耳識界": {
+                "text": "耳識界",
+                "html": "<ruby>耳識界<rt>にしきかい</rt></ruby>"
+              },
+              "鼻識界": {
+                "text": "鼻識界",
+                "html": "<ruby>鼻識界<rt>びしきかい</rt></ruby>"
+              },
+              "舌識界": {
+                "text": "舌識界",
+                "html": "<ruby>舌識界<rt>ぜっしきかい</rt></ruby>"
+              },
+              "身識界": {
+                "text": "身識界",
+                "html": "<ruby>身識界<rt>しんしきかい</rt></ruby>"
+              },
+              "意識界": {
+                "text": "意識界",
+                "html": "<ruby>意識界<rt>いしきかい</rt></ruby>"
+              },
+              "過患": {
+                "text": "過患",
+                "html": "<ruby>過患<rt>かげん</rt></ruby>"
+              },
+              "貪": {
+                "text": "貪",
+                "html": "<ruby>貪<rt>とん</rt></ruby>"
+              },
+              "瞋": {
+                "text": "瞋",
+                "html": "<ruby>瞋<rt>じん</rt></ruby>"
+              },
+              "癡": {
+                "text": "痴",
+                "html": "<ruby>痴<rt>ち</rt></ruby>"
+              },
+              "色界（手機）": {
+                "text": "色界（スマホ）",
+                "html": "<ruby>色界<rt>しきかい</rt></ruby>（スマホ）"
+              },
+              "眼觸生受": {
+                "text": "眼の触から生じる受",
+                "html": "<ruby>眼<rt>げん</rt></ruby>の<ruby>触<rt>そく</rt></ruby>から<br>生じる<ruby>受<rt>じゅ</rt></ruby>"
+              },
+              "眼觸生想": {
+                "text": "眼の触から生じる想",
+                "html": "<ruby>眼<rt>げん</rt></ruby>の<ruby>触<rt>そく</rt></ruby>から<br>生じる<ruby>想<rt>そう</rt></ruby>"
+              },
+              "眼觸生行": {
+                "text": "眼の触から生じる行",
+                "html": "<ruby>眼<rt>げん</rt></ruby>の<ruby>触<rt>そく</rt></ruby>から<br>生じる<ruby>行<rt>ぎょう</rt></ruby>"
+              },
+              "耳觸生受": {
+                "text": "耳の触から生じる受",
+                "html": "<ruby>耳<rt>に</rt></ruby>の<ruby>触<rt>そく</rt></ruby>から<br>生じる<ruby>受<rt>じゅ</rt></ruby>"
+              },
+              "耳觸生想": {
+                "text": "耳の触から生じる想",
+                "html": "<ruby>耳<rt>に</rt></ruby>の<ruby>触<rt>そく</rt></ruby>から<br>生じる<ruby>想<rt>そう</rt></ruby>"
+              },
+              "耳觸生行": {
+                "text": "耳の触から生じる行",
+                "html": "<ruby>耳<rt>に</rt></ruby>の<ruby>触<rt>そく</rt></ruby>から<br>生じる<ruby>行<rt>ぎょう</rt></ruby>"
+              },
+              "鼻觸生受": {
+                "text": "鼻の触から生じる受",
+                "html": "<ruby>鼻<rt>び</rt></ruby>の<ruby>触<rt>そく</rt></ruby>から<br>生じる<ruby>受<rt>じゅ</rt></ruby>"
+              },
+              "鼻觸生想": {
+                "text": "鼻の触から生じる想",
+                "html": "<ruby>鼻<rt>び</rt></ruby>の<ruby>触<rt>そく</rt></ruby>から<br>生じる<ruby>想<rt>そう</rt></ruby>"
+              },
+              "鼻觸生行": {
+                "text": "鼻の触から生じる行",
+                "html": "<ruby>鼻<rt>び</rt></ruby>の<ruby>触<rt>そく</rt></ruby>から<br>生じる<ruby>行<rt>ぎょう</rt></ruby>"
+              },
+              "舌觸生受": {
+                "text": "舌の触から生じる受",
+                "html": "<ruby>舌<rt>ぜつ</rt></ruby>の<ruby>触<rt>そく</rt></ruby>から<br>生じる<ruby>受<rt>じゅ</rt></ruby>"
+              },
+              "舌觸生想": {
+                "text": "舌の触から生じる想",
+                "html": "<ruby>舌<rt>ぜつ</rt></ruby>の<ruby>触<rt>そく</rt></ruby>から<br>生じる<ruby>想<rt>そう</rt></ruby>"
+              },
+              "舌觸生行": {
+                "text": "舌の触から生じる行",
+                "html": "<ruby>舌<rt>ぜつ</rt></ruby>の<ruby>触<rt>そく</rt></ruby>から<br>生じる<ruby>行<rt>ぎょう</rt></ruby>"
+              },
+              "身觸生受": {
+                "text": "身の触から生じる受",
+                "html": "<ruby>身<rt>しん</rt></ruby>の<ruby>触<rt>そく</rt></ruby>から<br>生じる<ruby>受<rt>じゅ</rt></ruby>"
+              },
+              "身觸生想": {
+                "text": "身の触から生じる想",
+                "html": "<ruby>身<rt>しん</rt></ruby>の<ruby>触<rt>そく</rt></ruby>から<br>生じる<ruby>想<rt>そう</rt></ruby>"
+              },
+              "身觸生行": {
+                "text": "身の触から生じる行",
+                "html": "<ruby>身<rt>しん</rt></ruby>の<ruby>触<rt>そく</rt></ruby>から<br>生じる<ruby>行<rt>ぎょう</rt></ruby>"
+              },
+              "意觸生受": {
+                "text": "意の触から生じる受",
+                "html": "<ruby>意<rt>い</rt></ruby>の<ruby>触<rt>そく</rt></ruby>から<br>生じる<ruby>受<rt>じゅ</rt></ruby>"
+              },
+              "意觸生想": {
+                "text": "意の触から生じる想",
+                "html": "<ruby>意<rt>い</rt></ruby>の<ruby>触<rt>そく</rt></ruby>から<br>生じる<ruby>想<rt>そう</rt></ruby>"
+              },
+              "意觸生行": {
+                "text": "意の触から生じる行",
+                "html": "<ruby>意<rt>い</rt></ruby>の<ruby>触<rt>そく</rt></ruby>から<br>生じる<ruby>行<rt>ぎょう</rt></ruby>"
+              },
+              "眼站": {
+                "text": "目の駅",
+                "html": "<ruby>目<rt>め</rt></ruby>の<ruby>駅<rt>えき</rt></ruby>"
+              },
+              "耳站": {
+                "text": "耳の駅",
+                "html": "<ruby>耳<rt>みみ</rt></ruby>の<ruby>駅<rt>えき</rt></ruby>"
+              },
+              "鼻站": {
+                "text": "鼻の駅",
+                "html": "<ruby>鼻<rt>はな</rt></ruby>の<ruby>駅<rt>えき</rt></ruby>"
+              },
+              "身站": {
+                "text": "体の駅",
+                "html": "<ruby>体<rt>からだ</rt></ruby>の<ruby>駅<rt>えき</rt></ruby>"
+              }
+            }
+          }
+        },
+        "derivedTeaching": {
+          "scene": "S02",
+          "overlayId": "S02-0",
+          "x": 15,
+          "y": 55,
+          "width": 24,
+          "languages": {
+            "en": {
+              "x": 12,
+              "y": 55,
+              "width": 30
+            },
+            "ja": {
+              "x": 14,
+              "y": 55,
+              "width": 26
+            }
+          },
+          "reason": "Place existing target Guarding-the-six-senses label on broad blank wall left of seated kitten. Published window bottoms and kitten ears leave less than 2% image height between them; native target fallback retains authored x38/y45.2."
+        },
+        "excludedSourceLabels": "All 18 six-senses-specific window terms remain in priorPublishedArtLayout for audit but are intentionally excluded from target. Target has only authored 守護六根."
+      },
+      {
+        "targetScene": "S03",
+        "original": {
+          "path": "/workspace/sutrazen-map/four-jhanas/assets/S03.webp",
+          "sha256": "bbb81a8949e65fb0784752ff3d14c4f08a24fb06640c5c3176777a80eeed8401",
+          "dimensions": [
+            1376,
+            768
+          ],
+          "bytes": 309636
+        },
+        "publishedSourceBook": "mindfulness",
+        "publishedSourceScene": "S06",
+        "publishedSource": {
+          "path": "/workspace/sutrazen-map/mindfulness/book/images/wide/S06-wide.jpg",
+          "sha256": "2df68add0fe73a8560ca9c52439e03e804101b4a4fb0f40500136ba3734c2c0f",
+          "dimensions": [
+            2612,
+            1080
+          ],
+          "bytes": 775579
+        },
+        "publishedSourceProvenance": {
+          "path": "/workspace/sutrazen-map/mindfulness/book/artwork-provenance.json",
+          "sha256": "216f9e2ea0f261ed29af59bbafc37a16bd8ec14111aaae2b2de94fbf3fab1ca5",
+          "entry": {
+            "scene": "S06",
+            "title": "身念處：日常姿勢",
+            "pageNumbers": [
+              17,
+              18
+            ],
+            "source": {
+              "path": "docs/mindfulness/assets/IMG_0527.jpeg",
+              "sha256": "a48385cd4ac5793498fe49d23b28efbf8379957d19823446860a6320effacffc",
+              "dimensions": [
+                1376,
+                768
+              ],
+              "bytes": 439813,
+              "originalBytesPreserved": true,
+              "matchesBaselineCommit": "ed354a90f5fff639c7782bac0952117af7f2c372"
+            },
+            "selectedGeneration": {
+              "revision": 2,
+              "nativePNG": {
+                "artifact": "external-artifact:mindfulness/art-early/S06-r2.native.png",
+                "sha256": "aff1c51df44ca156c15d533bdaab615688f1048e86308e0ec0e740612e26f7ae"
+              },
+              "nativeDimensions": [
+                1951,
+                806
+              ],
+              "rawToolOutputBasename": "exec-3be0cd71-2fa5-4f69-85c5-971d0ebf1490.png",
+              "rawToolOutputByteExactCopy": true,
+              "prompt": {
+                "artifact": "external-artifact:mindfulness/art-early/S06-r2.prompt.txt",
+                "sha256": "d1c44bfde875a0943bded8c7b1bb507a4e54fcc2caa3cbff7915262eeacf80ac"
+              },
+              "referenceImages": [
+                {
+                  "artifact": "external-artifact:mindfulness/art-early/S06-r1.native.png",
+                  "sha256": "c9cd05a4a056caa15b0ecf592effd22aa743e00667e74fbae0fd4a81feb6e7f3",
+                  "dimensions": [
+                    1951,
+                    806
+                  ]
+                }
+              ],
+              "tool": "image_gen.imagegen",
+              "transparentBackground": false
+            },
+            "integerCropXYXY": [
+              1,
+              0,
+              1950,
+              806
+            ],
+            "delivery": {
+              "path": "mindfulness/book/images/wide/S06-wide.jpg",
+              "sha256": "2df68add0fe73a8560ca9c52439e03e804101b4a4fb0f40500136ba3734c2c0f",
+              "bytes": 775579,
+              "dimensions": [
+                2612,
+                1080
+              ]
+            },
+            "textInventory": {
+              "sourceBakedStrings": [
+                "專心走路",
+                "行",
+                "靜靜站立",
+                "住",
+                "端正坐著",
+                "坐",
+                "閉眼入睡",
+                "臥",
+                "早晨睜開眼睛",
+                "寤"
+              ],
+              "htmlReplacementKeys": [
+                "專心走路",
+                "行",
+                "靜靜站立",
+                "住",
+                "端正坐著",
+                "坐",
+                "閉眼入睡",
+                "臥",
+                "早晨睜開眼睛",
+                "寤"
+              ],
+              "originalHTMLTeachingStrings": [],
+              "notes": []
+            },
+            "physicalWordsAndGuards": {
+              "artifact": "external-artifact:mindfulness/art-early/physical-slots-and-guards.json",
+              "sha256": "bf166accba00af210857a9dd5df74518a8df804fdce4cea67915e796ffb87c3e"
+            },
+            "physicalWordsAndGuardsScene": "S06",
+            "review": {
+              "artOwner": {
+                "status": "full native and exact original-aspect center personally reviewed",
+                "selectionManifest": {
+                  "artifact": "external-artifact:mindfulness/art-early/manifest.json",
+                  "sha256": "b2106108008abe68c1baae0a79c6782b65e4a2cff3bc2f9c12c872bf64fc527a"
+                },
+                "centralCrop": {
+                  "artifact": "external-artifact:mindfulness/art-early/S06-central.png",
+                  "sha256": "b6cac716b70892c4a193571a1d8fdb304c179c72032e46cca6edb6956ae3b756"
+                }
+              },
+              "root": {
+                "status": "recorded root art-direction/composition review for exact delivered SHA256; see receipt for actual viewing method",
+                "receipt": {
+                  "artifact": "external-artifact:mindfulness/root-selected-art-review.json",
+                  "sha256": "4a98f801c915dbd2bbf98e0f0e8133c8e1d2e767ac35f34d42ebef02daefea90"
+                },
+                "receiptScene": "S06"
+              },
+              "independentArt": {
+                "status": "independent art accepted for exact delivered SHA256",
+                "reviewReceipt": {
+                  "artifact": "external-artifact:provenance/s12-banner-correction/final-early12-qa-after-S12-r4.json",
+                  "sha256": "ec81aaa5b4761f85e4313ac470c39bfe10e2c40af9d2434fd4b5d2b8bd2a24b8"
+                },
+                "receiptScene": "S06",
+                "deliverySHA256": "2df68add0fe73a8560ca9c52439e03e804101b4a4fb0f40500136ba3734c2c0f",
+                "personallyViewed": [
+                  "full delivered JPEG",
+                  "exact per-source original-aspect central crop"
+                ],
+                "runtimeTypographyAndViewportAcceptance": "separate; art-only receipt does not approve reader overlays"
+              }
+            },
+            "byteExactJPEGReconstruction": "pass"
+          }
+        },
+        "publishedArtLayout": {
+          "path": "/workspace/sutrazen-map/mindfulness/book/art-layout.json",
+          "sha256": "9cb2a974ac585f6a8bb050c90690de994f2ed13b76d5f16ca6894860bc48633f",
+          "scene": {
+            "ready": true,
+            "coordinateBasis": "native-percent",
+            "nativeCenterPreserved": true,
+            "artRevision": 2,
+            "deliverySHA256": "2df68add0fe73a8560ca9c52439e03e804101b4a4fb0f40500136ba3734c2c0f",
+            "fullWideGuards": [
+              {
+                "id": "posture-art-1",
+                "kind": "story",
+                "box": [
+                  12.16,
+                  33.623,
+                  26.167,
+                  67.742
+                ]
+              },
+              {
+                "id": "posture-art-2",
+                "kind": "story",
+                "box": [
+                  27.604,
+                  33.623,
+                  41.508,
+                  67.742
+                ]
+              },
+              {
+                "id": "posture-art-3",
+                "kind": "story",
+                "box": [
+                  42.842,
+                  33.623,
+                  56.85,
+                  67.742
+                ]
+              },
+              {
+                "id": "posture-art-4",
+                "kind": "story",
+                "box": [
+                  58.389,
+                  33.623,
+                  72.293,
+                  67.742
+                ]
+              },
+              {
+                "id": "posture-art-5",
+                "kind": "story",
+                "box": [
+                  73.833,
+                  33.623,
+                  87.429,
+                  67.742
+                ]
+              }
+            ]
+          },
+          "teaching": [],
+          "inscriptions": [
+            {
+              "id": "S06-posture-heading-1",
+              "scene": "S06",
+              "labelKey": "專心走路",
+              "left": 8.37471,
+              "top": 24.1315,
+              "width": 18.90764,
+              "size": 2,
+              "sizes": {
+                "zh-Hant": 2,
+                "zh-Hans": 2,
+                "en": 1.6,
+                "ja": 1.6
+              },
+              "kind": "paper",
+              "anchor": "actual blank paper/sign/bubble/mirror area",
+              "fullWidePaperBox": [
+                12.16,
+                19.603,
+                14.007000000000001,
+                9.056999999999999
+              ],
+              "safeBox": {
+                "left": -1.07911,
+                "right": 17.82853,
+                "top": 19.603,
+                "bottom": 28.66
+              },
+              "languages": {}
+            },
+            {
+              "id": "S06-posture-word-1",
+              "scene": "S06",
+              "labelKey": "行",
+              "left": 8.37538,
+              "top": 72.022,
+              "width": 12.81297,
+              "size": 3.4,
+              "sizes": {
+                "zh-Hant": 3.4,
+                "zh-Hans": 3.4,
+                "en": 2,
+                "ja": 2.4
+              },
+              "kind": "paper",
+              "anchor": "actual blank paper/sign/bubble/mirror area",
+              "fullWidePaperBox": [
+                14.418,
+                68.486,
+                9.492,
+                7.072000000000003
+              ],
+              "safeBox": {
+                "left": 1.9689,
+                "right": 14.78187,
+                "top": 68.486,
+                "bottom": 75.558
+              },
+              "languages": {}
+            },
+            {
+              "id": "S06-posture-heading-2",
+              "scene": "S06",
+              "labelKey": "靜靜站立",
+              "left": 29.1526,
+              "top": 24.1315,
+              "width": 18.7686,
+              "size": 2,
+              "sizes": {
+                "zh-Hant": 2,
+                "zh-Hans": 2,
+                "en": 1.6,
+                "ja": 1.6
+              },
+              "kind": "paper",
+              "anchor": "actual blank paper/sign/bubble/mirror area",
+              "fullWidePaperBox": [
+                27.604,
+                19.603,
+                13.904000000000003,
+                9.056999999999999
+              ],
+              "safeBox": {
+                "left": 19.76829,
+                "right": 38.5369,
+                "top": 19.603,
+                "bottom": 28.66
+              },
+              "languages": {}
+            },
+            {
+              "id": "S06-posture-word-2",
+              "scene": "S06",
+              "labelKey": "住",
+              "left": 29.1526,
+              "top": 72.022,
+              "width": 12.67529,
+              "size": 3.4,
+              "sizes": {
+                "zh-Hant": 3.4,
+                "zh-Hans": 3.4,
+                "en": 2,
+                "ja": 2.4
+              },
+              "kind": "paper",
+              "anchor": "actual blank paper/sign/bubble/mirror area",
+              "fullWidePaperBox": [
+                29.861,
+                68.486,
+                9.389999999999997,
+                7.072000000000003
+              ],
+              "safeBox": {
+                "left": 22.81495,
+                "right": 35.49024,
+                "top": 68.486,
+                "bottom": 75.558
+              },
+              "languages": {}
+            },
+            {
+              "id": "S06-posture-heading-3",
+              "scene": "S06",
+              "labelKey": "端正坐著",
+              "left": 49.79212,
+              "top": 24.1315,
+              "width": 18.90899,
+              "size": 2,
+              "sizes": {
+                "zh-Hant": 2,
+                "zh-Hans": 2,
+                "en": 1.6,
+                "ja": 1.6
+              },
+              "kind": "paper",
+              "anchor": "actual blank paper/sign/bubble/mirror area",
+              "fullWidePaperBox": [
+                42.842,
+                19.603,
+                14.008000000000003,
+                9.056999999999999
+              ],
+              "safeBox": {
+                "left": 40.33762,
+                "right": 59.24661,
+                "top": 19.603,
+                "bottom": 28.66
+              },
+              "languages": {}
+            },
+            {
+              "id": "S06-posture-word-3",
+              "scene": "S06",
+              "labelKey": "坐",
+              "left": 49.79212,
+              "top": 72.022,
+              "width": 12.81297,
+              "size": 3.4,
+              "sizes": {
+                "zh-Hant": 3.4,
+                "zh-Hans": 3.4,
+                "en": 2,
+                "ja": 2.4
+              },
+              "kind": "paper",
+              "anchor": "actual blank paper/sign/bubble/mirror area",
+              "fullWidePaperBox": [
+                45.1,
+                68.486,
+                9.491999999999997,
+                7.072000000000003
+              ],
+              "safeBox": {
+                "left": 43.38563,
+                "right": 56.19861,
+                "top": 68.486,
+                "bottom": 75.558
+              },
+              "languages": {}
+            },
+            {
+              "id": "S06-posture-heading-4",
+              "scene": "S06",
+              "labelKey": "閉眼入睡",
+              "left": 70.70837,
+              "top": 24.1315,
+              "width": 18.7686,
+              "size": 2,
+              "sizes": {
+                "zh-Hant": 2,
+                "zh-Hans": 2,
+                "en": 1.6,
+                "ja": 1.6
+              },
+              "kind": "paper",
+              "anchor": "actual blank paper/sign/bubble/mirror area",
+              "fullWidePaperBox": [
+                58.389,
+                19.603,
+                13.904000000000003,
+                9.056999999999999
+              ],
+              "safeBox": {
+                "left": 61.32407,
+                "right": 80.09267,
+                "top": 19.603,
+                "bottom": 28.66
+              },
+              "languages": {}
+            },
+            {
+              "id": "S06-posture-word-4",
+              "scene": "S06",
+              "labelKey": "臥",
+              "left": 70.70837,
+              "top": 72.022,
+              "width": 12.67529,
+              "size": 3.4,
+              "sizes": {
+                "zh-Hant": 3.4,
+                "zh-Hans": 3.4,
+                "en": 2,
+                "ja": 2.4
+              },
+              "kind": "paper",
+              "anchor": "actual blank paper/sign/bubble/mirror area",
+              "fullWidePaperBox": [
+                60.646,
+                68.486,
+                9.39,
+                7.072000000000003
+              ],
+              "safeBox": {
+                "left": 64.37072,
+                "right": 77.04601,
+                "top": 68.486,
+                "bottom": 75.558
+              },
+              "languages": {}
+            },
+            {
+              "id": "S06-posture-heading-5",
+              "scene": "S06",
+              "labelKey": "早晨睜開眼睛",
+              "left": 91.34789,
+              "top": 24.1315,
+              "width": 18.35284,
+              "size": 2,
+              "sizes": {
+                "zh-Hant": 2,
+                "zh-Hans": 2,
+                "en": 1.6,
+                "ja": 1.6
+              },
+              "kind": "paper",
+              "anchor": "actual blank paper/sign/bubble/mirror area",
+              "fullWidePaperBox": [
+                73.833,
+                19.603,
+                13.596000000000004,
+                9.056999999999999
+              ],
+              "safeBox": {
+                "left": 82.17147,
+                "right": 100.52431,
+                "top": 19.603,
+                "bottom": 28.66
+              },
+              "languages": {}
+            },
+            {
+              "id": "S06-posture-word-5",
+              "scene": "S06",
+              "labelKey": "寤",
+              "left": 91.34789,
+              "top": 72.022,
+              "width": 12.25953,
+              "size": 3.4,
+              "sizes": {
+                "zh-Hant": 3.4,
+                "zh-Hans": 3.4,
+                "en": 2,
+                "ja": 2.4
+              },
+              "kind": "paper",
+              "anchor": "actual blank paper/sign/bubble/mirror area",
+              "fullWidePaperBox": [
+                76.09,
+                68.486,
+                9.081999999999994,
+                7.072000000000003
+              ],
+              "safeBox": {
+                "left": 85.21813,
+                "right": 97.47766,
+                "top": 68.486,
+                "bottom": 75.558
+              },
+              "languages": {}
+            }
+          ],
+          "panelPolygons": null
+        },
+        "visualAudit": {
+          "personallyViewedOriginalFull": true,
+          "personallyViewedPublishedWideFull": true,
+          "verdict": "exact story/composition match, with declared approved redraw differences",
+          "assessment": {
+            "match": "Five tall panels: walking on stepping stones, standing on wood floor, sitting upright on orange cushion, sleeping in round woven basket, waking in yellow bed beside morning window. Each has lightbulb. All ten baked terms match published source inventory.",
+            "differences": [
+              "Published redraw replaces baked words with blank upper/lower paper fields; port exact ten four-language web inscriptions."
+            ]
+          }
+        },
+        "coordinateTransfer": {
+          "sourceNativeAspect": 1.7916666666666667,
+          "targetNativeAspect": 1.7916666666666667,
+          "nativeXScale": 1,
+          "targetNativeX": "50 + (sourceNativeX - 50) * sourceNativeAspect / targetNativeAspect",
+          "targetNativeWidth": "sourceNativeWidth * sourceNativeAspect / targetNativeAspect",
+          "targetNativeFontSizeCqw": "sourceNativeFontSizeCqw * sourceNativeAspect / targetNativeAspect",
+          "yAndHeight": "unchanged",
+          "fullWideCoordinates": "unchanged; same 2612x1080 painting"
+        },
+        "targetOriginalTeaching": [],
+        "priorPublishedLocalizedLabels": {
+          "專心走路": {
+            "zh-Hant": {
+              "text": "專心走路"
+            },
+            "zh-Hans": {
+              "text": "专心走路"
+            },
+            "en": {
+              "text": "Walk Mindfully"
+            },
+            "ja": {
+              "text": "歩みに気づく",
+              "html": "歩みに気づく"
+            }
+          },
+          "靜靜站立": {
+            "zh-Hant": {
+              "text": "靜靜站立"
+            },
+            "zh-Hans": {
+              "text": "静静站立"
+            },
+            "en": {
+              "text": "Stand Still"
+            },
+            "ja": {
+              "text": "静かに立つ",
+              "html": "静かに立つ"
+            }
+          },
+          "端正坐著": {
+            "zh-Hant": {
+              "text": "端正坐著"
+            },
+            "zh-Hans": {
+              "text": "端正坐著"
+            },
+            "en": {
+              "text": "Sit Upright"
+            },
+            "ja": {
+              "text": "姿勢を正して坐る",
+              "html": "姿勢を正して坐る"
+            }
+          },
+          "閉眼入睡": {
+            "zh-Hant": {
+              "text": "閉眼入睡"
+            },
+            "zh-Hans": {
+              "text": "闭眼入睡"
+            },
+            "en": {
+              "text": "Close Your Eyes to Sleep"
+            },
+            "ja": {
+              "text": "目を閉じて眠る",
+              "html": "目を閉じて眠る"
+            }
+          },
+          "早晨睜開眼睛": {
+            "zh-Hant": {
+              "text": "早晨睜開眼睛"
+            },
+            "zh-Hans": {
+              "text": "早晨睁开眼睛"
+            },
+            "en": {
+              "text": "Open Your Eyes in the Morning"
+            },
+            "ja": {
+              "text": "朝、目を覚ます",
+              "html": "朝、目を覚ます"
+            }
+          },
+          "行": {
+            "zh-Hant": {
+              "text": "行"
+            },
+            "zh-Hans": {
+              "text": "行"
+            },
+            "en": {
+              "text": "Walking"
+            },
+            "ja": {
+              "text": "歩く",
+              "html": "歩く"
+            }
+          },
+          "住": {
+            "zh-Hant": {
+              "text": "住"
+            },
+            "zh-Hans": {
+              "text": "住"
+            },
+            "en": {
+              "text": "Standing"
+            },
+            "ja": {
+              "text": "立つ",
+              "html": "立つ"
+            }
+          },
+          "坐": {
+            "zh-Hant": {
+              "text": "坐"
+            },
+            "zh-Hans": {
+              "text": "坐"
+            },
+            "en": {
+              "text": "Sitting"
+            },
+            "ja": {
+              "text": "坐る",
+              "html": "坐る"
+            }
+          },
+          "臥": {
+            "zh-Hant": {
+              "text": "臥"
+            },
+            "zh-Hans": {
+              "text": "卧"
+            },
+            "en": {
+              "text": "Lying Down"
+            },
+            "ja": {
+              "text": "臥す",
+              "html": "臥す"
+            }
+          },
+          "寤": {
+            "zh-Hant": {
+              "text": "寤"
+            },
+            "zh-Hans": {
+              "text": "寤"
+            },
+            "en": {
+              "text": "Waking"
+            },
+            "ja": {
+              "text": "目覚める",
+              "html": "目覚める"
+            }
+          }
+        }
+      },
+      {
+        "targetScene": "S05",
+        "original": {
+          "path": "/workspace/sutrazen-map/four-jhanas/assets/S05.webp",
+          "sha256": "89d07e4dae346934066180ba9a83be9ec0fc7d3b7828fe308bbc838dfaef675f",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "bytes": 819698
+        },
+        "publishedSourceBook": "anapana",
+        "publishedSourceScene": "S03",
+        "publishedSource": {
+          "path": "/workspace/sutrazen-map/anapana/book/images/wide/S03-wide.jpg",
+          "sha256": "eaf64769e71e206897cdc942632eef35176a96e6e9abcc3a874f201b2670a3e6",
+          "dimensions": [
+            2612,
+            1080
+          ],
+          "bytes": 1257451
+        },
+        "publishedSourceProvenance": {
+          "path": "/workspace/sutrazen-map/anapana/book/artwork-provenance.json",
+          "sha256": "6c4fd02748e1c865b29825775a45bdcf9149e54e01df75228c56fc82b5d935c0",
+          "entry": {
+            "scene": "S03",
+            "title": "遠離五蓋",
+            "pageNumbers": [
+              14,
+              15,
+              16
+            ],
+            "source": {
+              "path": "docs/anapana/assets/S03.png",
+              "sha256": "e7b5143c9b3141749275d054ca4ec6bd553e9cbbfef12e702b67d5fab66b5100",
+              "dimensions": [
+                1672,
+                941
+              ],
+              "bytes": 3206906,
+              "originalBytesPreserved": true,
+              "matchesBaselineCommit": "cd3231019d0c07732211f392c6abb072d3c9e7ab"
+            },
+            "delivery": {
+              "path": "anapana/book/images/wide/S03-wide.jpg",
+              "sha256": "eaf64769e71e206897cdc942632eef35176a96e6e9abcc3a874f201b2670a3e6",
+              "bytes": 1257451,
+              "dimensions": [
+                2612,
+                1080
+              ]
+            },
+            "textInventory": {
+              "sourceBakedStrings": [],
+              "htmlReplacementKeys": [],
+              "originalHTMLTeachingStrings": [
+                "貪欲",
+                "瞋恚",
+                "惛沉",
+                "掉悔",
+                "疑"
+              ],
+              "notes": [
+                "This source contains no baked Chinese names; five existing HTML labels reuse the already verified Mindfulness S19 wide-art coordinates."
+              ]
+            },
+            "review": {
+              "artOwner": {
+                "status": "Full native painting and centered original-aspect crop personally inspected. Final browser typography, physical-word fit and control clearance require separate independent validation; no browser pass or blanket zero-defect claim follows from artwork inspection alone.",
+                "selectedSHAReceipt": {
+                  "artifact": "external-artifact:anapana/art/art-owner-review.json",
+                  "sha256": "44a1f07ab8ce76c8e383ce3680fabbb6b2ceaf71e3dbceabdc7e9a360f4450f8"
+                }
+              },
+              "root": {
+                "status": "Exact selected SHA acceptance is recorded separately in root-art-review.json; older candidate reviews are not treated as acceptance of a different selection."
+              }
+            },
+            "artworkType": "reused-published-wide",
+            "reuse": {
+              "method": "Byte-exact copy; no generation, crop, recompression or sharpening in this task.",
+              "publishedSource": {
+                "path": "mindfulness/book/images/wide/S19-wide.jpg",
+                "sha256": "eaf64769e71e206897cdc942632eef35176a96e6e9abcc3a874f201b2670a3e6"
+              },
+              "sourceOriginalIdentity": {
+                "priorPath": "docs/mindfulness/assets/95D90BB7-2405-4DCC-BAA1-20C484761D9E.png",
+                "sha256": "e7b5143c9b3141749275d054ca4ec6bd553e9cbbfef12e702b67d5fab66b5100",
+                "sameOriginalBytes": true
+              },
+              "priorPublication": "https://github.com/Sutra-Zen/sutra-zen.github.io/pull/185",
+              "priorProvenance": {
+                "path": "mindfulness/book/artwork-provenance.json",
+                "sha256": "aca04c7632a3ec98518b3eddb1b75a6762f1481a5b2cf1de2ad9506ea5c71f0c",
+                "scene": "S19"
+              },
+              "priorRecipe": {
+                "artifact": "external-artifact:../mindfulness-fruits-multilingual/mindfulness/art-late/S19-r3.recipe.json",
+                "sha256": "1d016406fcf0b503fff3e735d7902bf2ec6fee9b3a39c1f3b95ca0d237b354ce"
+              },
+              "priorNativePNG": {
+                "artifact": "external-artifact:../mindfulness-fruits-multilingual/mindfulness/art-late/S19-r3.native.png",
+                "sha256": "f17f871309bbf8f1612b2974d10809ebe5beabbbd1a4d9b135bc04d9f96a34ad"
+              },
+              "priorNativeDimensions": [
+                1951,
+                806
+              ],
+              "priorIntegerCropXYXY": [
+                1,
+                0,
+                1950,
+                806
+              ],
+              "copiedDeliveryByteExact": true
+            }
+          }
+        },
+        "publishedArtLayout": {
+          "path": "/workspace/sutrazen-map/anapana/book/art-layout.json",
+          "sha256": "ea83d867b39bcce30cd33a8858d9c0b9e4d5afa489bacc342b2e0d06fdd288cd",
+          "scene": {
+            "ready": true,
+            "coordinateBasis": "native-percent",
+            "nativeCenterPreserved": true,
+            "artRevision": 3,
+            "fullWideGuards": {
+              "mainKittenAndStaff": [
+                40,
+                30,
+                17.8,
+                43.2
+              ],
+              "pinkDesire": [
+                14.9,
+                29.5,
+                16.2,
+                34.1
+              ],
+              "orangeAnger": [
+                28.5,
+                10.8,
+                14.4,
+                33.5
+              ],
+              "sleepySloth": [
+                45.1,
+                2.5,
+                8.9,
+                18.2
+              ],
+              "purpleButterfly": [
+                57.5,
+                15.2,
+                13.5,
+                28.9
+              ],
+              "blueDoubt": [
+                68.8,
+                30,
+                15.3,
+                32
+              ]
+            },
+            "reuseOf": "mindfulness/book/images/wide/S19-wide.jpg"
+          },
+          "teaching": [
+            {
+              "scene": "S03",
+              "overlayId": "S03-0",
+              "x": 9.601367534999117,
+              "y": 65.2,
+              "width": 13,
+              "languages": {
+                "en": {
+                  "fontSizeCqw": 2.6,
+                  "width": 16,
+                  "x": 6.443522948786108,
+                  "y": 65.2
+                },
+                "ja": {
+                  "fontSizeCqw": 3.5,
+                  "width": 15,
+                  "x": 9.165802764486974,
+                  "y": 65.2
+                },
+                "zh-Hant": {
+                  "shortLandscape": {
+                    "y": 64.69
+                  }
+                }
+              },
+              "align": "left"
+            },
+            {
+              "scene": "S03",
+              "overlayId": "S03-1",
+              "x": 25.25447647527911,
+              "y": 44.7,
+              "width": 13,
+              "languages": {
+                "en": {
+                  "fontSizeCqw": 2.6,
+                  "width": 16,
+                  "x": 24.37,
+                  "y": 44.73
+                },
+                "ja": {
+                  "fontSizeCqw": 3.5,
+                  "width": 15,
+                  "x": 24.818911704766972,
+                  "y": 44.7
+                }
+              },
+              "align": "left"
+            },
+            {
+              "scene": "S03",
+              "overlayId": "S03-2",
+              "x": 45.53546110225057,
+              "y": 19.8,
+              "width": 13,
+              "languages": {
+                "en": {
+                  "fontSizeCqw": 2.6,
+                  "width": 16,
+                  "x": 42.513730506822625,
+                  "y": 22.3
+                },
+                "ja": {
+                  "fontSizeCqw": 3.5,
+                  "width": 15,
+                  "x": 45.23601032252349,
+                  "y": 20.8
+                }
+              },
+              "align": "left"
+            },
+            {
+              "scene": "S03",
+              "overlayId": "S03-3",
+              "x": 64.98,
+              "y": 44.6,
+              "width": 13,
+              "languages": {
+                "en": {
+                  "fontSizeCqw": 2.6,
+                  "width": 16,
+                  "x": 58.87,
+                  "y": 45.03
+                },
+                "ja": {
+                  "fontSizeCqw": 3.5,
+                  "width": 15,
+                  "x": 65.24476696792487,
+                  "y": 44.6
+                }
+              },
+              "align": "left"
+            },
+            {
+              "scene": "S03",
+              "overlayId": "S03-4",
+              "x": 83.56571012759171,
+              "y": 63.2,
+              "width": 8,
+              "languages": {
+                "en": {
+                  "fontSizeCqw": 2.6,
+                  "width": 13,
+                  "x": 77.22279815700868,
+                  "y": 63.2
+                },
+                "ja": {
+                  "fontSizeCqw": 3.5,
+                  "width": 12,
+                  "x": 79.94507797270956,
+                  "y": 63.2
+                }
+              },
+              "align": "left"
+            }
+          ],
+          "inscriptions": [],
+          "panelPolygons": null
+        },
+        "visualAudit": {
+          "personallyViewedOriginalFull": true,
+          "personallyViewedPublishedWideFull": true,
+          "verdict": "exact story/composition match, with declared approved redraw differences",
+          "assessment": {
+            "match": "Same five hindrance creatures surround single yellow-coated traveling kitten with backpack, boots and paw-topped staff: pink sweets/desire at left, orange fire/anger upper-left, sleepy sloth top, purple restless butterfly upper-right, blue questioning cloud right.",
+            "differences": [
+              "Source redraw simplifies aggressive monster faces to gentle children’s picture-book expressions while preserving five identities, positions, staff, backpack, clothing and forest journey.",
+              "No Chinese names baked in original or wide image. Use existing target names, port prior verified safe positions separately."
+            ]
+          }
+        },
+        "coordinateTransfer": {
+          "sourceNativeAspect": 1.7768331562167907,
+          "targetNativeAspect": 1.7768331562167907,
+          "nativeXScale": 1,
+          "targetNativeX": "50 + (sourceNativeX - 50) * sourceNativeAspect / targetNativeAspect",
+          "targetNativeWidth": "sourceNativeWidth * sourceNativeAspect / targetNativeAspect",
+          "targetNativeFontSizeCqw": "sourceNativeFontSizeCqw * sourceNativeAspect / targetNativeAspect",
+          "yAndHeight": "unchanged",
+          "fullWideCoordinates": "unchanged; same 2612x1080 painting"
+        },
+        "targetOriginalTeaching": [
+          {
+            "text": "貪欲",
+            "x": 13,
+            "y": 51,
+            "width": 13,
+            "fontSizeCqw": 5,
+            "color": "#111111",
+            "textAlign": "left",
+            "anchor": "top-left"
+          },
+          {
+            "text": "瞋恚",
+            "x": 28,
+            "y": 38,
+            "width": 13,
+            "fontSizeCqw": 5,
+            "color": "#111111",
+            "textAlign": "left",
+            "anchor": "top-left"
+          },
+          {
+            "text": "惛沉",
+            "x": 46,
+            "y": 25,
+            "width": 13,
+            "fontSizeCqw": 5,
+            "color": "#111111",
+            "textAlign": "left",
+            "anchor": "top-left"
+          },
+          {
+            "text": "掉悔",
+            "x": 63,
+            "y": 38,
+            "width": 13,
+            "fontSizeCqw": 5,
+            "color": "#111111",
+            "textAlign": "left",
+            "anchor": "top-left"
+          },
+          {
+            "text": "疑",
+            "x": 83,
+            "y": 51,
+            "width": 8,
+            "fontSizeCqw": 5,
+            "color": "#111111",
+            "textAlign": "left",
+            "anchor": "top-left"
+          }
+        ],
+        "priorPublishedLocalizedLabels": {
+          "貪欲": {
+            "zh-Hant": {
+              "text": "貪欲"
+            },
+            "zh-Hans": {
+              "text": "贪欲"
+            },
+            "en": {
+              "text": "Sensual Desire"
+            },
+            "ja": {
+              "text": "貪欲",
+              "html": "<ruby>貪欲<rt>とんよく</rt></ruby>"
+            }
+          },
+          "瞋恚": {
+            "zh-Hant": {
+              "text": "瞋恚"
+            },
+            "zh-Hans": {
+              "text": "瞋恚"
+            },
+            "en": {
+              "text": "Ill Will"
+            },
+            "ja": {
+              "text": "瞋恚",
+              "html": "<ruby>瞋恚<rt>しんに</rt></ruby>"
+            }
+          },
+          "惛沉": {
+            "zh-Hant": {
+              "text": "惛沉"
+            },
+            "zh-Hans": {
+              "text": "惛沉"
+            },
+            "en": {
+              "text": "Dullness"
+            },
+            "ja": {
+              "text": "昏沈",
+              "html": "<ruby>昏沈<rt>こんじん</rt></ruby>"
+            }
+          },
+          "掉悔": {
+            "zh-Hant": {
+              "text": "掉悔"
+            },
+            "zh-Hans": {
+              "text": "掉悔"
+            },
+            "en": {
+              "text": "Restlessness and Remorse"
+            },
+            "ja": {
+              "text": "掉挙・後悔",
+              "html": "<ruby>掉挙<rt>じょうこ</rt></ruby>・<ruby>後悔<rt>こうかい</rt></ruby>"
+            }
+          },
+          "疑": {
+            "zh-Hant": {
+              "text": "疑"
+            },
+            "zh-Hans": {
+              "text": "疑"
+            },
+            "en": {
+              "text": "Doubt"
+            },
+            "ja": {
+              "text": "疑い",
+              "html": "<ruby>疑い<rt>うたがい</rt></ruby>"
+            }
+          }
+        },
+        "samePublishedBytesAs": {
+          "path": "/workspace/sutrazen-map/mindfulness/book/images/wide/S19-wide.jpg",
+          "sha256": "eaf64769e71e206897cdc942632eef35176a96e6e9abcc3a874f201b2670a3e6",
+          "dimensions": [
+            2612,
+            1080
+          ],
+          "bytes": 1257451
+        }
+      }
+    ],
+    "fourLanguageTargetLabels": {
+      "由戒生定": {
+        "zh-Hant": {
+          "text": "由戒生定"
+        },
+        "zh-Hans": {
+          "text": "由戒生定"
+        },
+        "en": {
+          "text": "Ethics supports immersion"
+        },
+        "ja": {
+          "text": "戒から定へ",
+          "html": "<ruby>戒<rt>かい</rt></ruby>から<ruby>定<rt>じょう</rt></ruby>へ"
+        }
+      },
+      "守護六根": {
+        "zh-Hant": {
+          "text": "守護六根"
+        },
+        "zh-Hans": {
+          "text": "守护六根"
+        },
+        "en": {
+          "text": "Guarding the six senses"
+        },
+        "ja": {
+          "text": "六根を守る",
+          "html": "<ruby>六根<rt>ろっこん</rt></ruby>を守る"
+        }
+      },
+      "貪欲": {
+        "zh-Hant": {
+          "text": "貪欲"
+        },
+        "zh-Hans": {
+          "text": "贪欲"
+        },
+        "en": {
+          "text": "Sensual desire"
+        },
+        "ja": {
+          "text": "貪欲",
+          "html": "<ruby>貪欲<rt>とんよく</rt></ruby>"
+        }
+      },
+      "瞋恚": {
+        "zh-Hant": {
+          "text": "瞋恚"
+        },
+        "zh-Hans": {
+          "text": "瞋恚"
+        },
+        "en": {
+          "text": "Ill will"
+        },
+        "ja": {
+          "text": "瞋恚",
+          "html": "<ruby>瞋恚<rt>しんに</rt></ruby>"
+        }
+      },
+      "惛沉": {
+        "zh-Hant": {
+          "text": "惛沉"
+        },
+        "zh-Hans": {
+          "text": "惛沉"
+        },
+        "en": {
+          "text": "Dullness"
+        },
+        "ja": {
+          "text": "惛沈",
+          "html": "<ruby>惛沈<rt>こんじん</rt></ruby>"
+        }
+      },
+      "掉悔": {
+        "zh-Hant": {
+          "text": "掉悔"
+        },
+        "zh-Hans": {
+          "text": "掉悔"
+        },
+        "en": {
+          "text": "Restlessness and remorse"
+        },
+        "ja": {
+          "text": "掉挙・悪作",
+          "html": "<ruby>掉挙<rt>じょうこ</rt></ruby>・<ruby>悪作<rt>おさ</rt></ruby>"
+        }
+      },
+      "疑": {
+        "zh-Hant": {
+          "text": "疑"
+        },
+        "zh-Hans": {
+          "text": "疑"
+        },
+        "en": {
+          "text": "Doubt"
+        },
+        "ja": {
+          "text": "疑",
+          "html": "<ruby>疑<rt>ぎ</rt></ruby>"
+        }
+      },
+      "專心走路": {
+        "zh-Hant": {
+          "text": "專心走路"
+        },
+        "zh-Hans": {
+          "text": "专心走路"
+        },
+        "en": {
+          "text": "Walking mindfully"
+        },
+        "ja": {
+          "text": "歩くことに気づく",
+          "html": "歩くことに気づく"
+        }
+      },
+      "靜靜站立": {
+        "zh-Hant": {
+          "text": "靜靜站立"
+        },
+        "zh-Hans": {
+          "text": "静静站立"
+        },
+        "en": {
+          "text": "Standing quietly"
+        },
+        "ja": {
+          "text": "静かに立つ",
+          "html": "静かに立つ"
+        }
+      },
+      "端正坐著": {
+        "zh-Hant": {
+          "text": "端正坐著"
+        },
+        "zh-Hans": {
+          "text": "端正坐着"
+        },
+        "en": {
+          "text": "Sitting upright"
+        },
+        "ja": {
+          "text": "姿勢を整えて座る",
+          "html": "姿勢を整えて座る"
+        }
+      },
+      "閉眼入睡": {
+        "zh-Hant": {
+          "text": "閉眼入睡"
+        },
+        "zh-Hans": {
+          "text": "闭眼入睡"
+        },
+        "en": {
+          "text": "Lying down to sleep"
+        },
+        "ja": {
+          "text": "目を閉じて眠る",
+          "html": "目を閉じて眠る"
+        }
+      },
+      "早晨睜開眼睛": {
+        "zh-Hant": {
+          "text": "早晨睜開眼睛"
+        },
+        "zh-Hans": {
+          "text": "早晨睁开眼睛"
+        },
+        "en": {
+          "text": "Waking in the morning"
+        },
+        "ja": {
+          "text": "朝、目を覚ます",
+          "html": "朝、目を覚ます"
+        }
+      },
+      "行": {
+        "zh-Hant": {
+          "text": "行"
+        },
+        "zh-Hans": {
+          "text": "行"
+        },
+        "en": {
+          "text": "Walking"
+        },
+        "ja": {
+          "text": "歩く",
+          "html": "歩く"
+        }
+      },
+      "住": {
+        "zh-Hant": {
+          "text": "住"
+        },
+        "zh-Hans": {
+          "text": "住"
+        },
+        "en": {
+          "text": "Standing"
+        },
+        "ja": {
+          "text": "立つ",
+          "html": "立つ"
+        }
+      },
+      "坐": {
+        "zh-Hant": {
+          "text": "坐"
+        },
+        "zh-Hans": {
+          "text": "坐"
+        },
+        "en": {
+          "text": "Sitting"
+        },
+        "ja": {
+          "text": "座る",
+          "html": "座る"
+        }
+      },
+      "臥": {
+        "zh-Hant": {
+          "text": "臥"
+        },
+        "zh-Hans": {
+          "text": "卧"
+        },
+        "en": {
+          "text": "Lying down"
+        },
+        "ja": {
+          "text": "横になる",
+          "html": "横になる"
+        }
+      },
+      "寤": {
+        "zh-Hant": {
+          "text": "寤"
+        },
+        "zh-Hans": {
+          "text": "寤"
+        },
+        "en": {
+          "text": "Waking"
+        },
+        "ja": {
+          "text": "目覚める",
+          "html": "目覚める"
+        }
+      }
+    },
+    "bakedTextInventory": "/workspace/artifacts/four-jhanas-multilingual/reuse/baked-text-inventory.json",
+    "runtimeLayout": "/workspace/artifacts/four-jhanas-multilingual/reuse/art-layout.json",
+    "runtimeQARequired": "Art semantic approval is separate from actual reader labels/captions/scripture/control fit. Revalidate every target page, language and viewport; source publication does not imply target reader acceptance."
+  },
+  "nativeBakedTextInventory": {
+    "schema": 1,
+    "bookId": "four-jhanas",
+    "method": "All listed original full images personally viewed using view_image, not OCR-only or contact-sheet-only. Native text is transcribed letterwise; visible line breaks preserved separately.",
+    "originals": {
+      "S03": {
+        "path": "/workspace/sutrazen-map/four-jhanas/assets/S03.webp",
+        "sha256": "bbb81a8949e65fb0784752ff3d14c4f08a24fb06640c5c3176777a80eeed8401",
+        "dimensions": [
+          1376,
+          768
+        ],
+        "bytes": 309636
+      },
+      "S04": {
+        "path": "/workspace/sutrazen-map/four-jhanas/assets/S04.webp",
+        "sha256": "07beab457d9c38dac503ab211995ee66ece41ce4b2a2979736634fa1bac732e8",
+        "dimensions": [
+          1678,
+          937
+        ],
+        "bytes": 786666
+      },
+      "S06": {
+        "path": "/workspace/sutrazen-map/four-jhanas/assets/S06.webp",
+        "sha256": "b7e50b3540cbdc7c9ad1212a2adeb684bbfddc6a276e615faf35baab9e29bfa2",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "bytes": 863282
+      },
+      "S07": {
+        "path": "/workspace/sutrazen-map/four-jhanas/assets/S07.webp",
+        "sha256": "ce702f6dee74545c48419aed7883687141787fb6fcb57b729ebf8364cb27a559",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "bytes": 814152
+      },
+      "S08": {
+        "path": "/workspace/sutrazen-map/four-jhanas/assets/S08.webp",
+        "sha256": "481239558846018fa065c23bc1f8aed6140705a4022b70d744e7f20897cee34d",
+        "dimensions": [
+          1536,
+          864
+        ],
+        "bytes": 512760
+      },
+      "S09": {
+        "path": "/workspace/sutrazen-map/four-jhanas/assets/S09.webp",
+        "sha256": "dcf48a2e2c3b5524a7e1559d2fa0edbbfa0bc80178e4f52280fea8870a0078ad",
+        "dimensions": [
+          1536,
+          864
+        ],
+        "bytes": 503714
+      },
+      "S10": {
+        "path": "/workspace/sutrazen-map/four-jhanas/assets/S10.webp",
+        "sha256": "4cff30d0a4c0431d556e72328e526896bddb5a00f9bfc3ee87125730dfd012c4",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "bytes": 508896
+      }
+    },
+    "inventory": {
+      "S03": {
+        "headers": [
+          "專心走路",
+          "靜靜站立",
+          "端正坐著",
+          "閉眼入睡",
+          "早晨睜開眼睛"
+        ],
+        "footers": [
+          "行",
+          "住",
+          "坐",
+          "臥",
+          "寤"
+        ]
+      },
+      "S04": {
+        "leftBoards": [
+          "過多的欲望",
+          "過多的物品",
+          "無盡的追求",
+          "心很疲累",
+          "難以安定"
+        ],
+        "rightBoard": "少欲知足",
+        "skyQuote": "如鳥飛往何處，\n都只帶著自己的雙翼。",
+        "attribution": "—DN 2 沙門果經"
+      },
+      "S06": {
+        "panelLabels": [
+          "離欲、離惡不善法",
+          "有覺有觀",
+          "離生喜樂",
+          "初禪具足住"
+        ]
+      },
+      "S07": {
+        "panelLabels": [
+          "有覺有觀息",
+          "內淨一心\n無覺無觀",
+          "定生喜樂",
+          "第二禪具足住"
+        ]
+      },
+      "S08": {
+        "panelLabels": [
+          "離喜、貪",
+          "捨心、\n住正念、正知",
+          "安樂住彼聖說捨",
+          "第三禪具足住"
+        ]
+      },
+      "S09": {
+        "panelLabels": [
+          "離苦息樂\n憂喜先已離",
+          "不苦不樂",
+          "捨淨念、一心",
+          "第四禪具足住"
+        ]
+      },
+      "S10": {
+        "columnHeaders": [
+          "初禪",
+          "第二禪",
+          "第三禪",
+          "第四禪"
+        ],
+        "rowLabels": [
+          "進一步放下",
+          "心的狀態",
+          "感受"
+        ],
+        "cells": [
+          [
+            "欲、惡不善法",
+            "覺、觀",
+            "喜",
+            "苦、樂"
+          ],
+          [
+            "有覺、有觀",
+            "內淨一心",
+            "捨、正念正知",
+            "捨淨念、一心"
+          ],
+          [
+            "離生喜樂",
+            "定生喜樂",
+            "離喜而樂",
+            "不苦不樂"
+          ]
+        ]
+      }
+    },
+    "nonChineseSymbols": {
+      "S05": [
+        "Original sleepy sloth has Z sleep symbols; wide published plate uses nonletter bubbles.",
+        "Question-mark symbols around blue doubt monster are illustration and retained in published plate."
+      ]
+    },
+    "nativePolicy": "Original assets and original authored target text remain unchanged. New wide paintings remove baked words and use separate four-language HTML inscriptions. S10 table cells retain the exact native source letters and punctuation.",
+    "translationArtifacts": {
+      "en": {
+        "path": "/workspace/artifacts/four-jhanas-multilingual/locales/en.json",
+        "fields": [
+          "teachingLabels",
+          "teachingLabels"
+        ]
+      },
+      "ja": {
+        "path": "/workspace/artifacts/four-jhanas-multilingual/locales/ja.json",
+        "fields": [
+          "teachingLabels",
+          "rubyLabels"
+        ]
+      }
+    }
+  },
+  "selectedPhysicalInscriptionInstances": 53,
+  "preservedNativeTeachingInstances": 7,
+  "centralStory": {
+    "policy": "Meaningful complete actors, held props and all teaching writing surfaces remain in the original-aspect central frame; wide wings carry scenery. The actual frame ratio is preserved separately for each scene.",
+    "decorativeExtensions": [
+      "S04 wooden arrow tips may extend outside the central writing surfaces.",
+      "S09 soft cloud halo and upper ivory-cloth flourish may continue into the environment wing; complete faces/bodies remain central."
+    ],
+    "revisions": [
+      "S06r4 moves cake/plate into the central safe strip; selected r5 keeps the full chef/kneading metaphor below the real header while retaining all main actors and props.",
+      "S02 localized r2 retains all six icons/room and raises/reduces the complete seated cat to clear the fixed source cue; the published parent is unchanged.",
+      "S07r3 removes extra outer separators after central actor placement.",
+      "S08r2 moves the entire first cat/thought/arrow group right and all six lotus blossoms/roots left into the center.",
+      "S09r2 removes extra outer bright stripes and an indistinct fifth gray face; selected r3 tucks the full body-covering white cloth closer around the same complete cat, leaving clear environment for the fixed-side navigation."
+    ]
+  },
+  "earlierFourDeliveryReview": {
+    "artifact": "external-artifact:art/independent-root-four-review.json",
+    "SHA256": "68b244bf122c0ea06ba5c95aee4419e93750a32cb86d82b5b44cb9eb096ecb5a"
+  },
+  "selectedS09LaterRevision": {
+    "artifact": "external-artifact:art/S09-r3-selection-receipt.json",
+    "SHA256": "2aadace2508132b80b2b0d385525029825dc5074c9c434c7786b915f30fc2c9b"
+  },
+  "selectedS02S06LaterRevision": {
+    "artifact": "external-artifact:art/S02-r2-S06-r5-selection-receipt.json",
+    "SHA256": "40217793ead048482f82f4a886ee009e0d658bdbda2cd075215e752ccddf58e0"
+  },
+  "selectedS02S06CreatorDeliveryReview": {
+    "artifact": "external-artifact:art/S02-r2-S06-r5-delivery-review.json",
+    "SHA256": "0bb2195ae992ba33603a5abc65efb54722f0bd1f6a41934a3d32c95890511aaf"
+  },
+  "selectedS09IndependentReview": {
+    "artifact": "external-artifact:art/S09-r3-candidate-comparison.json",
+    "SHA256": "1be0768f42b78a382192d0e616c28250ac1f0f65d5043750c042e721f34a926a"
+  },
+  "selectedS09IndependentGeometry": {
+    "artifact": "external-artifact:qa/observations/S09-r3-native-contract.json",
+    "SHA256": "ee0a10f3333567c26b6ecb6f2c2abd8306c9d865d223bd9d6eae46e608c6ee9b"
+  },
+  "rootSelectedArtReview": {
+    "artifact": "external-artifact:art/root-selected-art-review.json",
+    "SHA256": "ae790a557b8cfe85f47940c7e582fbdf396bbb10167f7acda4383a12f002bd2c"
+  },
+  "runtimeLayout": {
+    "path": "art-layout.json",
+    "SHA256": "84967c80f3708f2b2bedc7a2501cf9154abea3c491b1b6ad04efcc0e193bf9a5"
+  },
+  "validation": "validation.json",
+  "historicalCandidates": "All exact requests and native candidates remain in the external artifact directory; rejected candidates are not claimed as accepted. Generated tool originals are preserved."
+}
