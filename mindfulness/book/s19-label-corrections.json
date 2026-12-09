@@ -1,0 +1,156 @@
+{
+  "schema": "sutrazen-scene-corrections-v1",
+  "result": "pass",
+  "bookId": "mindfulness",
+  "scene": "S19",
+  "totalSteps": 111,
+  "languages": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+  ],
+  "generatedAt": "2026-12-09T06:35:55.038066+00:00",
+  "scope": "Only S19 decoded-wide teaching-label positions/placement authority and the same scene’s adjacent original narration host/side arrows. All other scenes, original typography/words/source groups/data/panel order and artwork remain unchanged.",
+  "baseline": {
+    "sourcesSHA256": "d294f079703b60aaf0fca48c72a0e4cfe0aed83c426f6e3f04a859342cd98da9",
+    "validationSHA256": "0edb48fe0b794796b67fb809259f8b2bf4524f1e87dd9d94587405e68f362d0e",
+    "receipt": {
+      "artifact": "external-artifact:runtime/mindfulness-S19-sync/baseline/SHA256-receipt.json",
+      "SHA256": "0db6489dd339c381d37a02c7bbc141d99997c54dc8e2ebaeb74bed5b4e99306b"
+    }
+  },
+  "source": {
+    "file": "sources.json",
+    "SHA256": "6d94fb32deb3c10cf4e1191ac7eff45e29edf399707dcd68dea36a5a19542080",
+    "canonicalGroupsUnchanged": true,
+    "previousRuntimeSnapshotHistorical": true
+  },
+  "runtimeSnapshot": {
+    "final": true,
+    "SHA256": {
+      "mindfulness/book/book-data.js": "fb5da07846899eb0825958accf6569c1be2efcc6415dd601f65a010692d24c01",
+      "mindfulness/book/book.js": "74f1077c88bb5c281da8cc00fdf90afb01bd6ed64aa582a528330dbdc912b67a",
+      "mindfulness/book/book.css": "1fabedbf37c3dd2ddfce1da032b55c05b5f7abefcf7bfb415c465722d8fc5a6f",
+      "mindfulness/book/index.html": "fba4cc78257db45b391bc377cd12fcdf3af3ceb996cdef4c2fc784f5f567c991",
+      "mindfulness/book/i18n.js": "42fcb37f57aa0d5d9ccac7d173efb5db2c49f38b75c7b1c7d8c6faa50a68af21",
+      "mindfulness/book/art-layout.json": "8fac44578eeb95848565fb367190f9276135547873679f1485001fd4b344e77d",
+      "mindfulness/book/images/wide/S01-wide.jpg": "949a4e706f8a6751f5acaff0948b6d49fbfd6342bb753a623f932daf64a79985",
+      "mindfulness/book/images/wide/S02-wide.jpg": "a65c485f574d689b5beae2b65d23ae918f9bc497450d4a77d66a90c8a0c2ccdc",
+      "mindfulness/book/images/wide/S03-wide.jpg": "88549cc37d282a8732de5cc6de8c9205a3f4a5394775d3bea75170712781f20a",
+      "mindfulness/book/images/wide/S04-wide.jpg": "0a4279caa667241bd96ff0df37ae36dcf9e7ec08ed793588e1cbd90b6228fb34",
+      "mindfulness/book/images/wide/S05-wide.jpg": "b862f1e0b27b7ffe40d57c03ec6b86b15f1d5df6bc74d95645b3b15859687397",
+      "mindfulness/book/images/wide/S06-wide.jpg": "2df68add0fe73a8560ca9c52439e03e804101b4a4fb0f40500136ba3734c2c0f",
+      "mindfulness/book/images/wide/S07-wide.jpg": "7bd49d6b25063a790f13b7665f51b007f7481785fc983a72e988f84abd58d77b",
+      "mindfulness/book/images/wide/S08-wide.jpg": "3f6987a1bf0a39dd2af478882fd26fdc21580771801865a178f7ef501e9f9ac1",
+      "mindfulness/book/images/wide/S09-wide.jpg": "96982d50d7445252d2f74d7bc7f4ef0a64c9b3f9342379f2da6a9a36edf5227f",
+      "mindfulness/book/images/wide/S10-wide.jpg": "674efff59a726010def349ba3e2a2b46cc8e7a487042026a4b0cb36918fd14a7",
+      "mindfulness/book/images/wide/S11-wide.jpg": "478b309072d72b7e19d9bc0869b6087598146dca0f29fa04296ffd28c4ab3660",
+      "mindfulness/book/images/wide/S12-wide.jpg": "d25f1028f64779987a4101554fabc43be4234527b060da5b401de21427573649",
+      "mindfulness/book/images/wide/S13-wide.jpg": "33a430ec4fed8bbee25aff618c94909e56a8ec1e002aed6bc4c6c1af5ba82ac1",
+      "mindfulness/book/images/wide/S14-wide.jpg": "54f4e4509d943f7abda46dae5ecc010b81ba44cdd60b0144b40af67d6023abff",
+      "mindfulness/book/images/wide/S15-wide.jpg": "cdffa392b5b3ae27d67a90042c01dbd7a0b5c2ac16ef096060f4724be8755a52",
+      "mindfulness/book/images/wide/S16-wide.jpg": "959af9538a71dcbedb5e984524c9c093980d826694e5b962115291380a33c802",
+      "mindfulness/book/images/wide/S17-wide.jpg": "15f5751f12d2094a7283ed1da625b72d79778260b6c5759c03648f1bb28ed64c",
+      "mindfulness/book/images/wide/S18-wide.jpg": "870c9da7e8e3f333264e427390efb3a48821c1bf3455e511273801776eb666a5",
+      "mindfulness/book/images/wide/S19-wide.jpg": "eaf64769e71e206897cdc942632eef35176a96e6e9abcc3a874f201b2670a3e6",
+      "mindfulness/book/images/wide/S20-wide.jpg": "902c4d14a32753ee81ffefb13d78e0123cd434dcddec4584276defd3483a6526",
+      "mindfulness/book/images/wide/S21-wide.jpg": "dd1ab85c909d0f861a852512ca42175f9a0e6b0b26d00e7facaf8ca7acab9545",
+      "mindfulness/book/images/wide/S22-wide.jpg": "bdc229c71e9f1f5a09a1101f0d13910fa97192bef7c0f3d6eb2ffacf1f63db50",
+      "mindfulness/book/images/wide/S23-wide.jpg": "ad7ae018fc65e3ad24dd78243923f7eca6313e9df030c534f9be0354e6ca729d",
+      "mindfulness/book/images/wide/S24-wide.jpg": "11c8325e385c9ffc94d4de1db927b8fb12a580641341f6eea5203a0d585128a0",
+      "mindfulness/book/panel-focus-data.js": "4b1397c042f0061b19d0298cd16eb14e3f56fc822b03c2d00eb90ff7eb60f994"
+    }
+  },
+  "artwork": {
+    "file": "images/wide/S19-wide.jpg",
+    "SHA256": "eaf64769e71e206897cdc942632eef35176a96e6e9abcc3a874f201b2670a3e6",
+    "byteIdenticalTo": "../../anapana/book/images/wide/S03-wide.jpg",
+    "all24ExistingJPEGsUnchanged": true,
+    "nativeDataAndPanelFocusUnchanged": true
+  },
+  "changes": [
+    "Keep the original Mindfulness default label line-height1.2 (Japanese ruby1.6), complete four-language words, widths and fonts; move only labels whose actual glyphs intersected complete monster/prop silhouettes. Traditional/Simplified short desire labels use target-measured y64.41.",
+    "Decoded S19 owns its reviewed image-relative placements through CSSOM live coordinator variables and an inverse transform; native fallback, Pure, scene departure and resizing restore original inline values/priorities without changing shared reader files.",
+    "Only actual narration contact uses one measured body row in the existing full-size scrollable upper host; clear iPad cues retain natural wrapping. Full cue, per-cue reset, keyboard focus/PageUpDown and exact retirement remain.",
+    "Side arrows use original glyph fonts24small/30iPad, native modes first and44px opaque/transparent only where measured necessary. Landscape total displacement remains within64px with live protected-shift cancellation; portrait original-sized arrows remain on their sides below the complete picture. Fixed bottom controls and original source/modal hosts remain.",
+    "index.html changes only book.js/i18n.js cache queries to S19-sync-20261209."
+  ],
+  "coverage": {
+    "scope": "Focused S19 six authored cues, not a rerun of all111pages.",
+    "logicalPageIndices": [
+      80,
+      81,
+      82,
+      83,
+      84,
+      85
+    ],
+    "profiles": [
+      [
+        852,
+        393
+      ],
+      [
+        1180,
+        820
+      ],
+      [
+        740,
+        360
+      ],
+      [
+        393,
+        852
+      ],
+      [
+        820,
+        1180
+      ]
+    ],
+    "freshActualStates": 120,
+    "normalErrors": 0,
+    "allLanguageStateChecks": true,
+    "ownedLifecycleLanguageCases": 4,
+    "actualCaptionReachCases": 8,
+    "actualCaptionGlyphs": 654,
+    "trustedPureNextPrevAndKeyboard": true,
+    "noPhysicalSafariClaim": true
+  },
+  "proofs": {
+    "runtime/mindfulness-S19-sync/final-all-six-cues-120/report.json": {
+      "artifact": "external-artifact:runtime/mindfulness-S19-sync/final-all-six-cues-120/report.json",
+      "SHA256": "6e6ecc7c5f58aefec5ce70385247b5144df82dbf46d2aa63dbc12fe0d8242306"
+    },
+    "runtime/mindfulness-S19-sync/lifecycle-final-canonical-proof/report.json": {
+      "artifact": "external-artifact:runtime/mindfulness-S19-sync/lifecycle-final-canonical-proof/report.json",
+      "SHA256": "ef7055cd26341407d79c63bb68c8b6e8b3a7653852720bed301f98d56b0d609b"
+    },
+    "qa/mindfulness-S19-caption-reach-final-coverage.json": {
+      "artifact": "external-artifact:qa/mindfulness-S19-caption-reach-final-coverage.json",
+      "SHA256": "f9ac273eb75bf10a0253399afe056e553ea087b1ed190da418047800e96d5a90"
+    },
+    "runtime/mindfulness-S19-sync/branch-impact.json": {
+      "artifact": "external-artifact:runtime/mindfulness-S19-sync/branch-impact.json",
+      "SHA256": "8a3e5cd919b17903c3b763ef3ad05b9d7fb1df6344af8ad61bda93801517161f"
+    },
+    "rootFinalScreenReview": {
+      "artifact": "external-artifact:root-final-screen-review.json",
+      "SHA256": "6b4b672568acdb60755f6f636682a25ca105f3696cf4f636a794c9297bb59ef7"
+    }
+  },
+  "history": {
+    "originalValidationPreservedAsHistorical": true,
+    "initialFindingReports": [
+      "external-artifact:runtime/mindfulness-S19-sync/baseline-20/report.json",
+      "external-artifact:runtime/mindfulness-S19-sync/baseline-longest-8/report.json",
+      "external-artifact:runtime/mindfulness-S19-sync/applied-20/report.json"
+    ],
+    "initialRuntimeErrorFixed": "Initial targeted installer callback referred to another closure’s page variable. Original report withReferenceError retained; final current runtime has0normalerrors.",
+    "lifecycleFixtureHistory": "Original reports and explicit fixture-correction records are preserved: visible Pure Exit target, asynchronous owner retirement, native empty-style attribute sideeffects, and CSSOM canonical-value comparison. No failing historical report is overwritten or claimed as passing. One early immediate native PageDown animation/newcue1px observation is retained; final real-action and complete glyph-reach checks are separately recorded."
+  },
+  "limitations": [
+    "Headless Chromium touch/DPR/safe-area fixtures are not physical iPhone/iPad Safari tests.",
+    "This correction adds no image generation, compression or source-text changes. Earlier whole-book publication proofs remain historical evidence for unchanged branches."
+  ]
+}

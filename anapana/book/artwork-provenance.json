@@ -1,0 +1,1398 @@
+{
+  "schema": 1,
+  "bookId": "anapana",
+  "baselineCommit": "cd3231019d0c07732211f392c6abb072d3c9e7ab",
+  "artworkCount": 11,
+  "newlyRedrawnArtworkCount": 10,
+  "reusedPublishedArtworkCount": 1,
+  "bookPageCount": 119,
+  "approvedApproach": "Coherent clear hand-drawn watercolor/gouache redraws preserve the original story and key actors inside the centered original-aspect frame; user specifically requested reuse of previously redrawn Five Hindrances illustration.",
+  "sourceAssetsImmutable": true,
+  "nativeResolutionDisclosure": "2612×1080 is the Lanczos-resampled delivery size, not native image-generation resolution. Native PNG dimensions and integer crops are recorded for each generated selection; JPEG90/chroma4:4:4 is lossy. No post-generation sharpening or creative pixel painting.",
+  "deliveryRecipe": {
+    "convert": "RGB",
+    "integerCropCoordinates": "[left,top,right,bottom],right/bottom exclusive",
+    "resize": [
+      2612,
+      1080
+    ],
+    "resampling": "Pillow.Image.Resampling.LANCZOS",
+    "encoding": {
+      "format": "JPEG",
+      "quality": 90,
+      "subsampling": 0,
+      "chroma": "4:4:4",
+      "progressive": true,
+      "optimize": true
+    }
+  },
+  "externalArtifactReferenceConvention": "external-artifact: denotes retained task evidence outside the published repository; ../mindfulness-fruits-multilingual/ identifies previous release evidence. These are evidence identifiers, not public website links.",
+  "bookData": {
+    "path": "anapana/book/book-data.js",
+    "sha256": "d3ad8fc7dfb35683ae5e64f1df3767da807d96d1d882d4ea5f4aa9c4f1aca941",
+    "matchesBaseline": true
+  },
+  "artLabelMechanism": {
+    "rasterText": "Original raster lettering is blanked only in new wide art; meaningful headings, all ten number tags and the Samatha/Vipassana practice-order plaques are restored as four-language HTML after successful wide-image decode. Original source assets and native teaching labels remain preserved.",
+    "runtimeFiles": [
+      "anapana/book/art-layout.json",
+      "anapana/book/i18n.js"
+    ],
+    "languageCodes": [
+      "zh-Hant",
+      "zh-Hans",
+      "en",
+      "ja"
+    ],
+    "japaneseRuby": "Rendered in HTML, not baked pixels."
+  },
+  "manifestEvidence": [
+    {
+      "artifact": "external-artifact:anapana/art/selected.json",
+      "sha256": "fc0c24a2cba20a630fa07794a657b324f0da7c2e8d524919f8df484274b80e40"
+    },
+    {
+      "artifact": "external-artifact:anapana/art/reuse-audit.json",
+      "sha256": "8ca11139cd277a2cb3418993e4732531b63c8b42e7e0886f4a8ffcc04769e994"
+    },
+    {
+      "artifact": "external-artifact:anapana/art/inscription-inventory.json",
+      "sha256": "036d84e87eb277fdbac2b324db1745ce9f7ef18238a7830e2c8bbd267f5d3824"
+    },
+    {
+      "artifact": "external-artifact:anapana/art/layout-final.json",
+      "sha256": "64e99bfed8e3563c030b3d78a2473625424d9409555ebfaa430c6a6f8d7e6efa"
+    },
+    {
+      "artifact": "external-artifact:anapana/art/original-preservation.json",
+      "sha256": "a5c9b69043ec44b4b05f9d7dbd01524d5f018e17d19637b3ca620d133c4d2ca2"
+    }
+  ],
+  "artworks": [
+    {
+      "scene": "S01",
+      "title": "安那般那・入息與出息",
+      "pageNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "source": {
+        "path": "docs/anapana/assets/S01.png",
+        "sha256": "f74d06deb8650aeea3287115e19055999c33f0e85a575a3084f714ceba63a67c",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "bytes": 2947711,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "cd3231019d0c07732211f392c6abb072d3c9e7ab"
+      },
+      "delivery": {
+        "path": "anapana/book/images/wide/S01-wide.jpg",
+        "sha256": "4413a2c5cf0773b50cd5dfe0f9c96f6dcaa590dc055da1acec7faf2efc266c0b",
+        "bytes": 1267457,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [
+          "安那（Āna）：入息",
+          "般那（Apāna）：出息"
+        ],
+        "htmlReplacementKeys": [
+          "安那（Āna）：入息",
+          "般那（Apāna）：出息"
+        ],
+        "originalHTMLTeachingStrings": []
+      },
+      "review": {
+        "artOwner": {
+          "status": "Full native painting and centered original-aspect crop personally inspected. Final browser typography, physical-word fit and control clearance require separate independent validation; no browser pass or blanket zero-defect claim follows from artwork inspection alone.",
+          "centralCrop": {
+            "artifact": "external-artifact:anapana/art/S01-r4.central.png",
+            "sha256": "9c3e361f0852b2c338a9a530f9a460c5003df904148a168a6ffe870f01e9d526"
+          },
+          "centralCropDisclosure": "Integer outward-enclosing review crop [346,0,2266,1080]; actual centered reader frame uses original1672/941 aspect without rounding.",
+          "selectedSHAReceipt": {
+            "artifact": "external-artifact:anapana/art/art-owner-review.json",
+            "sha256": "44a1f07ab8ce76c8e383ce3680fabbb6b2ceaf71e3dbceabdc7e9a360f4450f8"
+          },
+          "actualContourAndMaterialEvidence": [
+            {
+              "artifact": "external-artifact:anapana/art/S01-r4-current-art-regions.json",
+              "sha256": "4137cbf90c6a2efdc0e4ba2be7302d26b86965649c661e26f6c39a95aa2e8d21"
+            },
+            {
+              "artifact": "external-artifact:anapana/art/S01-r4-minimal-layout.json",
+              "sha256": "e91289c5e7276e69a45404d14a9fca6ee0209262c2ecab37a73f5f0db2a96fa5"
+            },
+            {
+              "artifact": "external-artifact:anapana/art/S01-r4-contour-segment-validation.json",
+              "sha256": "9288a9c7480e3fd5fc861270293a36274f5e05b06a99dc9e8a001aa0ee6cca0c"
+            }
+          ]
+        },
+        "root": {
+          "status": "Exact selected SHA acceptance is recorded separately in root-art-review.json; older candidate reviews are not treated as acceptance of a different selection."
+        }
+      },
+      "artworkType": "new-coherent-redraw",
+      "selectedGeneration": {
+        "revision": 4,
+        "nativePNG": {
+          "artifact": "external-artifact:anapana/art/S01-r4.native.png",
+          "sha256": "a1b4dee84c79679d4e4ef498fafb5106b83b35c37fc4f6696b095403b2a8e0e2"
+        },
+        "nativeDimensions": [
+          1951,
+          806
+        ],
+        "rawToolOutputBasename": "exec-971e8193-8b87-4c87-a2ef-5a0aede02a12.png",
+        "rawToolOutputByteExactCopy": true,
+        "request": {
+          "artifact": "external-artifact:anapana/art/S01-r4-request.json",
+          "sha256": "74d60848d0bb9906a335059327cd26bfb78667e6b786b4b5c9a0de16e618b556"
+        },
+        "referenceImages": [
+          {
+            "artifact": "external-artifact:anapana/art/S01-r3.native.png",
+            "sha256": "0c83e594651aab0ae3bce8b5f5af03b2eb119a0716d81d6368c1ec3f3b6fd164",
+            "dimensions": [
+              1951,
+              806
+            ]
+          },
+          {
+            "artifact": "external-artifact:anapana/art/S01-r4-high-chest-guide.png",
+            "sha256": "83e26cdbbc15e1e07aeb3546a7f74a0de20f61e0242a0e2b907b2722bb7e5982",
+            "dimensions": [
+              1490,
+              420
+            ]
+          }
+        ],
+        "tool": "image_gen.imagegen",
+        "transparentBackground": false
+      },
+      "integerCropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "physicalWordsAndGuards": {
+        "artifact": "external-artifact:anapana/art/layout-final.json",
+        "sha256": "64e99bfed8e3563c030b3d78a2473625424d9409555ebfaa430c6a6f8d7e6efa"
+      },
+      "physicalWordsAndGuardsScene": "S01"
+    },
+    {
+      "scene": "S02",
+      "title": "禪定準備・輕裝檢查清單",
+      "pageNumbers": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "source": {
+        "path": "docs/anapana/assets/S02.png",
+        "sha256": "ec9e29259df0a96ef29a532ec324bc3c576c50de99a9cac36b7e0a20debb5c37",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "bytes": 3403624,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "cd3231019d0c07732211f392c6abb072d3c9e7ab"
+      },
+      "delivery": {
+        "path": "anapana/book/images/wide/S02-wide.jpg",
+        "sha256": "517a1962c271bc218128187f63e6d33f6868dfa9e83410bdede9ad610b2a60c0",
+        "bytes": 1102631,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [
+          "1 持戒無悔",
+          "2 少欲少務",
+          "3 飲食知量",
+          "4 警策清醒",
+          "5 空閑寂靜"
+        ],
+        "htmlReplacementKeys": [
+          "1 持戒無悔",
+          "2 少欲少務",
+          "3 飲食知量",
+          "4 警策清醒",
+          "5 空閑寂靜"
+        ],
+        "originalHTMLTeachingStrings": []
+      },
+      "review": {
+        "artOwner": {
+          "status": "Full native painting and centered original-aspect crop personally inspected. Final browser typography, physical-word fit and control clearance require separate independent validation; no browser pass or blanket zero-defect claim follows from artwork inspection alone.",
+          "centralCrop": {
+            "artifact": "external-artifact:anapana/art/S02-r9.central.png",
+            "sha256": "fa131b82ed3971fb09b7a35148849c866582288c1fc7b96af30535cbdee47e98"
+          },
+          "centralCropDisclosure": "Integer outward-enclosing review crop [346,0,2266,1080]; actual centered reader frame uses original1672/941 aspect without rounding.",
+          "selectedSHAReceipt": {
+            "artifact": "external-artifact:anapana/art/art-owner-review.json",
+            "sha256": "44a1f07ab8ce76c8e383ce3680fabbb6b2ceaf71e3dbceabdc7e9a360f4450f8"
+          }
+        },
+        "root": {
+          "status": "Exact selected SHA acceptance is recorded separately in root-art-review.json; older candidate reviews are not treated as acceptance of a different selection."
+        }
+      },
+      "artworkType": "new-coherent-redraw",
+      "selectedGeneration": {
+        "revision": 9,
+        "nativePNG": {
+          "artifact": "external-artifact:anapana/art/S02-r9.native.png",
+          "sha256": "30d04d34fdb5df59759f1aa30cffabac45b7cda79c847b83ec841d8c48ec0681"
+        },
+        "nativeDimensions": [
+          1951,
+          806
+        ],
+        "rawToolOutputBasename": "exec-7526c162-2adf-4257-afb8-e85caeab8b98.png",
+        "rawToolOutputByteExactCopy": true,
+        "request": {
+          "artifact": "external-artifact:anapana/art/S02-r9-request.json",
+          "sha256": "318e0a96010c9b675516e5d18a8b2b57680f70fbc34bda641bf499d830a18fd1"
+        },
+        "referenceImages": [
+          {
+            "artifact": "external-artifact:anapana/art/S02-r8.native.png",
+            "sha256": "375eb691367e793a48c40507dff78eeafccb83a6d1aed9a4cb2fed16295fff9f",
+            "dimensions": [
+              1951,
+              806
+            ]
+          }
+        ],
+        "tool": "image_gen.imagegen",
+        "transparentBackground": false
+      },
+      "integerCropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "physicalWordsAndGuards": {
+        "artifact": "external-artifact:anapana/art/layout-final.json",
+        "sha256": "64e99bfed8e3563c030b3d78a2473625424d9409555ebfaa430c6a6f8d7e6efa"
+      },
+      "physicalWordsAndGuardsScene": "S02"
+    },
+    {
+      "scene": "S03",
+      "title": "遠離五蓋",
+      "pageNumbers": [
+        14,
+        15,
+        16
+      ],
+      "source": {
+        "path": "docs/anapana/assets/S03.png",
+        "sha256": "e7b5143c9b3141749275d054ca4ec6bd553e9cbbfef12e702b67d5fab66b5100",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "bytes": 3206906,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "cd3231019d0c07732211f392c6abb072d3c9e7ab"
+      },
+      "delivery": {
+        "path": "anapana/book/images/wide/S03-wide.jpg",
+        "sha256": "eaf64769e71e206897cdc942632eef35176a96e6e9abcc3a874f201b2670a3e6",
+        "bytes": 1257451,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [],
+        "htmlReplacementKeys": [],
+        "originalHTMLTeachingStrings": [
+          "貪欲",
+          "瞋恚",
+          "惛沉",
+          "掉悔",
+          "疑"
+        ],
+        "notes": [
+          "This source contains no baked Chinese names; five existing HTML labels reuse the already verified Mindfulness S19 wide-art coordinates."
+        ]
+      },
+      "review": {
+        "artOwner": {
+          "status": "Full native painting and centered original-aspect crop personally inspected. Final browser typography, physical-word fit and control clearance require separate independent validation; no browser pass or blanket zero-defect claim follows from artwork inspection alone.",
+          "selectedSHAReceipt": {
+            "artifact": "external-artifact:anapana/art/art-owner-review.json",
+            "sha256": "44a1f07ab8ce76c8e383ce3680fabbb6b2ceaf71e3dbceabdc7e9a360f4450f8"
+          }
+        },
+        "root": {
+          "status": "Exact selected SHA acceptance is recorded separately in root-art-review.json; older candidate reviews are not treated as acceptance of a different selection."
+        }
+      },
+      "artworkType": "reused-published-wide",
+      "reuse": {
+        "method": "Byte-exact copy; no generation, crop, recompression or sharpening in this task.",
+        "publishedSource": {
+          "path": "mindfulness/book/images/wide/S19-wide.jpg",
+          "sha256": "eaf64769e71e206897cdc942632eef35176a96e6e9abcc3a874f201b2670a3e6"
+        },
+        "sourceOriginalIdentity": {
+          "priorPath": "docs/mindfulness/assets/95D90BB7-2405-4DCC-BAA1-20C484761D9E.png",
+          "sha256": "e7b5143c9b3141749275d054ca4ec6bd553e9cbbfef12e702b67d5fab66b5100",
+          "sameOriginalBytes": true
+        },
+        "priorPublication": "https://github.com/Sutra-Zen/sutra-zen.github.io/pull/185",
+        "priorProvenance": {
+          "path": "mindfulness/book/artwork-provenance.json",
+          "sha256": "aca04c7632a3ec98518b3eddb1b75a6762f1481a5b2cf1de2ad9506ea5c71f0c",
+          "scene": "S19"
+        },
+        "priorRecipe": {
+          "artifact": "external-artifact:../mindfulness-fruits-multilingual/mindfulness/art-late/S19-r3.recipe.json",
+          "sha256": "1d016406fcf0b503fff3e735d7902bf2ec6fee9b3a39c1f3b95ca0d237b354ce"
+        },
+        "priorNativePNG": {
+          "artifact": "external-artifact:../mindfulness-fruits-multilingual/mindfulness/art-late/S19-r3.native.png",
+          "sha256": "f17f871309bbf8f1612b2974d10809ebe5beabbbd1a4d9b135bc04d9f96a34ad"
+        },
+        "priorNativeDimensions": [
+          1951,
+          806
+        ],
+        "priorIntegerCropXYXY": [
+          1,
+          0,
+          1950,
+          806
+        ],
+        "copiedDeliveryByteExact": true
+      }
+    },
+    {
+      "scene": "S04",
+      "title": "十六勝行・身隨觀",
+      "pageNumbers": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "source": {
+        "path": "docs/anapana/assets/S04.png",
+        "sha256": "6ab994309fa343140ac21759be0a6854ecee094c1cf5de656849bcfa84999a40",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "bytes": 3121802,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "cd3231019d0c07732211f392c6abb072d3c9e7ab"
+      },
+      "delivery": {
+        "path": "anapana/book/images/wide/S04-wide.jpg",
+        "sha256": "60edae8003cb9fb6d0101b00771c6df2704de9eedf6215f9c7e74e6ef97ea868",
+        "bytes": 924993,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [
+          "知息長",
+          "知息短",
+          "覺一切身",
+          "身行息"
+        ],
+        "htmlReplacementKeys": [
+          "知息長",
+          "知息短",
+          "覺一切身",
+          "身行息"
+        ],
+        "originalHTMLTeachingStrings": [
+          "十六勝行：身隨觀"
+        ]
+      },
+      "review": {
+        "artOwner": {
+          "status": "Full native painting and centered original-aspect crop personally inspected. Final browser typography, physical-word fit and control clearance require separate independent validation; no browser pass or blanket zero-defect claim follows from artwork inspection alone.",
+          "centralCrop": {
+            "artifact": "external-artifact:anapana/art/S04-r6.central.png",
+            "sha256": "128231fdb251cb890fe255172867887d63890cda12e76338b69d4ffa07dfced9"
+          },
+          "centralCropDisclosure": "Integer outward-enclosing review crop [346,0,2266,1080]; actual centered reader frame uses original1672/941 aspect without rounding.",
+          "selectedSHAReceipt": {
+            "artifact": "external-artifact:anapana/art/art-owner-review.json",
+            "sha256": "44a1f07ab8ce76c8e383ce3680fabbb6b2ceaf71e3dbceabdc7e9a360f4450f8"
+          },
+          "actualContourAndMaterialEvidence": [
+            {
+              "artifact": "external-artifact:anapana/art/S04-r6-fourth-group-regions.json",
+              "sha256": "e6814fcfaf2d541e1b765fa0b66c93afa084dcebc610b1012f9894d0f8e7c440"
+            }
+          ]
+        },
+        "root": {
+          "status": "Exact selected SHA acceptance is recorded separately in root-art-review.json; older candidate reviews are not treated as acceptance of a different selection."
+        }
+      },
+      "artworkType": "new-coherent-redraw",
+      "selectedGeneration": {
+        "revision": 6,
+        "nativePNG": {
+          "artifact": "external-artifact:anapana/art/S04-r6.native.png",
+          "sha256": "f7be50430041472c26eabde8648ff374f3f09a4d6776facd39455d934c184dcf"
+        },
+        "nativeDimensions": [
+          1951,
+          806
+        ],
+        "rawToolOutputBasename": "exec-8473d387-7b90-4a7f-968c-5513c4ca804b.png",
+        "rawToolOutputByteExactCopy": true,
+        "request": {
+          "artifact": "external-artifact:anapana/art/S04-r6-request.json",
+          "sha256": "312aea8cd152a60fb4d35be183df531694f7878b72df851d56ef7f21b7afdb51"
+        },
+        "referenceImages": [
+          {
+            "artifact": "external-artifact:anapana/art/S04-r5.native.png",
+            "sha256": "cd68e2e378c8bad194f4c2894ecb16e16f9ed6e1ab034660ee68498b43d25e50",
+            "dimensions": [
+              1951,
+              806
+            ]
+          }
+        ],
+        "tool": "image_gen.imagegen",
+        "transparentBackground": false
+      },
+      "integerCropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "physicalWordsAndGuards": {
+        "artifact": "external-artifact:anapana/art/layout-final.json",
+        "sha256": "64e99bfed8e3563c030b3d78a2473625424d9409555ebfaa430c6a6f8d7e6efa"
+      },
+      "physicalWordsAndGuardsScene": "S04"
+    },
+    {
+      "scene": "S05",
+      "title": "十六勝行・受隨觀",
+      "pageNumbers": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      "source": {
+        "path": "docs/anapana/assets/S05.png",
+        "sha256": "a8eb2082dc6c89b56e00fbb3d5e851fc2867333695a44eac6734969e19d3407b",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "bytes": 2785981,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "cd3231019d0c07732211f392c6abb072d3c9e7ab"
+      },
+      "delivery": {
+        "path": "anapana/book/images/wide/S05-wide.jpg",
+        "sha256": "c9b3fabb2b4c469f54bd36793bb684be1debfc0ab648fc2bb1b8b5f24817dadf",
+        "bytes": 972034,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [
+          "覺知喜",
+          "覺知樂",
+          "覺知心行",
+          "心行息"
+        ],
+        "htmlReplacementKeys": [
+          "覺知喜",
+          "覺知樂",
+          "覺知心行",
+          "心行息"
+        ],
+        "originalHTMLTeachingStrings": [
+          "十六勝行：受隨觀"
+        ]
+      },
+      "review": {
+        "artOwner": {
+          "status": "Full native painting and centered original-aspect crop personally inspected. Final browser typography, physical-word fit and control clearance require separate independent validation; no browser pass or blanket zero-defect claim follows from artwork inspection alone.",
+          "centralCrop": {
+            "artifact": "external-artifact:anapana/art/S05-r3.central.png",
+            "sha256": "89d74d110879abe715f91b1cec0ebb576038f9d45c1b11e308f05df9151e130e"
+          },
+          "centralCropDisclosure": "Integer outward-enclosing review crop [346,0,2266,1080]; actual centered reader frame uses original1672/941 aspect without rounding.",
+          "selectedSHAReceipt": {
+            "artifact": "external-artifact:anapana/art/art-owner-review.json",
+            "sha256": "44a1f07ab8ce76c8e383ce3680fabbb6b2ceaf71e3dbceabdc7e9a360f4450f8"
+          },
+          "actualContourAndMaterialEvidence": [
+            {
+              "artifact": "external-artifact:anapana/art/S05-r3-fourth-group-regions.json",
+              "sha256": "e791f7ca135c2f5ede8774191677ff0289265e240cf061f3b3618c06a7afe66b"
+            }
+          ]
+        },
+        "root": {
+          "status": "Exact selected SHA acceptance is recorded separately in root-art-review.json; older candidate reviews are not treated as acceptance of a different selection."
+        }
+      },
+      "artworkType": "new-coherent-redraw",
+      "selectedGeneration": {
+        "revision": 3,
+        "nativePNG": {
+          "artifact": "external-artifact:anapana/art/S05-r3.native.png",
+          "sha256": "7cdda7db0579372eb88f25aa0b649f06082f88597e72cdb268a36283131a3449"
+        },
+        "nativeDimensions": [
+          1951,
+          806
+        ],
+        "rawToolOutputBasename": "exec-9ee43106-38a2-4855-b4b5-4698455a5700.png",
+        "rawToolOutputByteExactCopy": true,
+        "request": {
+          "artifact": "external-artifact:anapana/art/S05-r3-request.json",
+          "sha256": "687d93399633b794554e4444c3439487479ed35bbe6f95caa80583388eabe9b4"
+        },
+        "referenceImages": [
+          {
+            "artifact": "external-artifact:anapana/art/S05-r2.native.png",
+            "sha256": "d2b56e8678408cbc087254e8baaa05d7f0ac97dc7eec97eec037ac4f5b8f8bba",
+            "dimensions": [
+              1951,
+              806
+            ]
+          }
+        ],
+        "tool": "image_gen.imagegen",
+        "transparentBackground": false
+      },
+      "integerCropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "physicalWordsAndGuards": {
+        "artifact": "external-artifact:anapana/art/layout-final.json",
+        "sha256": "64e99bfed8e3563c030b3d78a2473625424d9409555ebfaa430c6a6f8d7e6efa"
+      },
+      "physicalWordsAndGuardsScene": "S05"
+    },
+    {
+      "scene": "S06",
+      "title": "十六勝行・心隨觀",
+      "pageNumbers": [
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56
+      ],
+      "source": {
+        "path": "docs/anapana/assets/S06.png",
+        "sha256": "bae52f04cae88eacc053c7fccd4b07b5a6e6d2cbc6230e1978a8ff96a47c9d34",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "bytes": 3080079,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "cd3231019d0c07732211f392c6abb072d3c9e7ab"
+      },
+      "delivery": {
+        "path": "anapana/book/images/wide/S06-wide.jpg",
+        "sha256": "395a97fd4b7395a28744d6d91eb78a44673ec3b4c674cba8bd4900297b55bbbf",
+        "bytes": 942974,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [
+          "覺知心",
+          "令心喜",
+          "令心攝",
+          "令心解脫"
+        ],
+        "htmlReplacementKeys": [
+          "覺知心",
+          "令心喜",
+          "令心攝",
+          "令心解脫"
+        ],
+        "originalHTMLTeachingStrings": [
+          "十六勝行：心隨觀"
+        ]
+      },
+      "review": {
+        "artOwner": {
+          "status": "Full native painting and centered original-aspect crop personally inspected. Final browser typography, physical-word fit and control clearance require separate independent validation; no browser pass or blanket zero-defect claim follows from artwork inspection alone.",
+          "centralCrop": {
+            "artifact": "external-artifact:anapana/art/S06-r4.central.png",
+            "sha256": "115d8ac6d6e28003a083b1d59a76621201cf68c446801de07cd10a24b699774e"
+          },
+          "centralCropDisclosure": "Integer outward-enclosing review crop [346,0,2266,1080]; actual centered reader frame uses original1672/941 aspect without rounding.",
+          "selectedSHAReceipt": {
+            "artifact": "external-artifact:anapana/art/art-owner-review.json",
+            "sha256": "44a1f07ab8ce76c8e383ce3680fabbb6b2ceaf71e3dbceabdc7e9a360f4450f8"
+          },
+          "actualContourAndMaterialEvidence": [
+            {
+              "artifact": "external-artifact:anapana/art/S06-r4-fourth-group-regions.json",
+              "sha256": "5ab88cf031871563840ff04ee0c8174848a000788c758e22733ba29ad751718d"
+            }
+          ]
+        },
+        "root": {
+          "status": "Exact selected SHA acceptance is recorded separately in root-art-review.json; older candidate reviews are not treated as acceptance of a different selection."
+        }
+      },
+      "artworkType": "new-coherent-redraw",
+      "selectedGeneration": {
+        "revision": 4,
+        "nativePNG": {
+          "artifact": "external-artifact:anapana/art/S06-r4.native.png",
+          "sha256": "af9bd46fe776407c6b3e5b57a210cb335f8cb37f0e2cff5dbc3bac320603234b"
+        },
+        "nativeDimensions": [
+          1951,
+          806
+        ],
+        "rawToolOutputBasename": "exec-13cf8586-e525-4360-b5a7-3314435de367.png",
+        "rawToolOutputByteExactCopy": true,
+        "request": {
+          "artifact": "external-artifact:anapana/art/S06-r4-request.json",
+          "sha256": "d4c9fdc69055351fffb889ce4655af8be3393fb29e16da9ede07c30ea1fbf2e3"
+        },
+        "referenceImages": [
+          {
+            "artifact": "external-artifact:anapana/art/S06-r3.native.png",
+            "sha256": "78963ec3464cbef82bc302d9834181ffb728f17ca616e8f5d76430e0677b935d",
+            "dimensions": [
+              1951,
+              806
+            ]
+          }
+        ],
+        "tool": "image_gen.imagegen",
+        "transparentBackground": false
+      },
+      "integerCropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "physicalWordsAndGuards": {
+        "artifact": "external-artifact:anapana/art/layout-final.json",
+        "sha256": "64e99bfed8e3563c030b3d78a2473625424d9409555ebfaa430c6a6f8d7e6efa"
+      },
+      "physicalWordsAndGuardsScene": "S06"
+    },
+    {
+      "scene": "S07",
+      "title": "十六勝行・法隨觀",
+      "pageNumbers": [
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ],
+      "source": {
+        "path": "docs/anapana/assets/S07.png",
+        "sha256": "661fea59c87699b10424f0227f78f68ec26d051d65f7b9c84bf9cc5ac521421f",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "bytes": 2913782,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "cd3231019d0c07732211f392c6abb072d3c9e7ab"
+      },
+      "delivery": {
+        "path": "anapana/book/images/wide/S07-wide.jpg",
+        "sha256": "14758562eceb3567ef02e3d2bcd13a180813fc1a6fb43b4d4a4ea2cf321de0bb",
+        "bytes": 957563,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [
+          "觀無常",
+          "觀斷",
+          "觀無欲",
+          "觀滅"
+        ],
+        "htmlReplacementKeys": [
+          "觀無常",
+          "觀斷",
+          "觀無欲",
+          "觀滅"
+        ],
+        "originalHTMLTeachingStrings": [
+          "十六勝行：法隨觀"
+        ]
+      },
+      "review": {
+        "artOwner": {
+          "status": "Full native painting and centered original-aspect crop personally inspected. Final browser typography, physical-word fit and control clearance require separate independent validation; no browser pass or blanket zero-defect claim follows from artwork inspection alone.",
+          "centralCrop": {
+            "artifact": "external-artifact:anapana/art/S07-r8.central.png",
+            "sha256": "edeba98aa7f40b7461f9b13a539bbdfa376110eac286be799f2c7bf4e66c3108"
+          },
+          "centralCropDisclosure": "Integer outward-enclosing review crop [346,0,2266,1080]; actual centered reader frame uses original1672/941 aspect without rounding.",
+          "selectedSHAReceipt": {
+            "artifact": "external-artifact:anapana/art/art-owner-review.json",
+            "sha256": "44a1f07ab8ce76c8e383ce3680fabbb6b2ceaf71e3dbceabdc7e9a360f4450f8"
+          },
+          "actualContourAndMaterialEvidence": [
+            {
+              "artifact": "external-artifact:anapana/art/S07-r8-fourth-character-regions.json",
+              "sha256": "16c7acb82a431ac2ca32de2ad68414f9ceb9bd6f92fe9eb4b9b87bd35ae683e6"
+            }
+          ]
+        },
+        "root": {
+          "status": "Exact selected SHA acceptance is recorded separately in root-art-review.json; older candidate reviews are not treated as acceptance of a different selection."
+        }
+      },
+      "artworkType": "new-coherent-redraw",
+      "selectedGeneration": {
+        "revision": 8,
+        "nativePNG": {
+          "artifact": "external-artifact:anapana/art/S07-r8.native.png",
+          "sha256": "d564fc464866dd2c2ad9162051f98e95bae43dc2ce6ada6b518e196d39f7450e"
+        },
+        "nativeDimensions": [
+          1951,
+          806
+        ],
+        "rawToolOutputBasename": "exec-85446c37-bdff-4276-88f8-3c68cb8ba687.png",
+        "rawToolOutputByteExactCopy": true,
+        "request": {
+          "artifact": "external-artifact:anapana/art/S07-r8-request.json",
+          "sha256": "c94e85f912dfff0092c5bbee3ae976e9bc8e7b27e2e416d3dda2c409bb1a227d"
+        },
+        "referenceImages": [
+          {
+            "artifact": "external-artifact:anapana/art/S07-r7.native.png",
+            "sha256": "785dd6054161fd828689f81a265ea6abc9ff881d2a82a74888ef8514cf1318a5",
+            "dimensions": [
+              1951,
+              806
+            ]
+          }
+        ],
+        "tool": "image_gen.imagegen",
+        "transparentBackground": false
+      },
+      "integerCropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "physicalWordsAndGuards": {
+        "artifact": "external-artifact:anapana/art/layout-final.json",
+        "sha256": "64e99bfed8e3563c030b3d78a2473625424d9409555ebfaa430c6a6f8d7e6efa"
+      },
+      "physicalWordsAndGuardsScene": "S07"
+    },
+    {
+      "scene": "S08",
+      "title": "止觀雙修・四種方式",
+      "pageNumbers": [
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+      ],
+      "source": {
+        "path": "docs/anapana/assets/S08.png",
+        "sha256": "74fce71b5973d307932c961b5f9ebd8841a7a7a8e95ac21263759ea07d94ebfa",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "bytes": 2953554,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "cd3231019d0c07732211f392c6abb072d3c9e7ab"
+      },
+      "delivery": {
+        "path": "anapana/book/images/wide/S08-wide.jpg",
+        "sha256": "e879d41ff4ea7f1b76aeef69240ad047891816388190c116ef556ed886fb0762",
+        "bytes": 989251,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [
+          "先止後觀",
+          "先觀後止",
+          "掉亂後止",
+          "止觀並行",
+          "止（Samatha）",
+          "觀（Vipassana）",
+          "掉亂心",
+          "止",
+          "觀",
+          "（Samatha）",
+          "（Vipassana）"
+        ],
+        "htmlReplacementKeys": [
+          "先止後觀",
+          "先觀後止",
+          "掉亂後止",
+          "止觀並行",
+          "止（Samatha）",
+          "觀（Vipassana）",
+          "觀（Vipassana）",
+          "止（Samatha）",
+          "掉亂心",
+          "止（Samatha）",
+          "止（Samatha）",
+          "觀（Vipassana）"
+        ],
+        "originalHTMLTeachingStrings": []
+      },
+      "review": {
+        "artOwner": {
+          "status": "Full native painting and centered original-aspect crop personally inspected. Final browser typography, physical-word fit and control clearance require separate independent validation; no browser pass or blanket zero-defect claim follows from artwork inspection alone.",
+          "centralCrop": {
+            "artifact": "external-artifact:anapana/art/S08-r12.central.png",
+            "sha256": "0dea521c529b98cc2beec1b1f5634c96314c75e8e2e8a021015f17e15d0211d9"
+          },
+          "centralCropDisclosure": "Integer outward-enclosing review crop [346,0,2266,1080]; actual centered reader frame uses original1672/941 aspect without rounding.",
+          "selectedSHAReceipt": {
+            "artifact": "external-artifact:anapana/art/art-owner-review.json",
+            "sha256": "44a1f07ab8ce76c8e383ce3680fabbb6b2ceaf71e3dbceabdc7e9a360f4450f8"
+          },
+          "actualContourAndMaterialEvidence": [
+            {
+              "artifact": "external-artifact:anapana/art/S08-r12-first-group-regions.json",
+              "sha256": "f80c9d42313dc2629795ef9f5598b008e6f6cb27dd55268a8f88317ef507483b"
+            },
+            {
+              "artifact": "external-artifact:anapana/art/S08-r12-fourth-group-regions.json",
+              "sha256": "ce1ef1f7e2795f26dc14600b6ff64954de13c3666a6a707c82ea11c5fb5fd01c"
+            },
+            {
+              "artifact": "external-artifact:anapana/art/S08-r12-lower-palms-group-regions.json",
+              "sha256": "0f036af5f21b725bee82b6847550c492c00bf3b4d621181df8cfebfddd606515"
+            },
+            {
+              "artifact": "external-artifact:anapana/art/S08-r12-true-paper-rectangles.json",
+              "sha256": "63100819579cc6be921c6cb590537ad47f533e59ea1059854170b89b007b0fbd"
+            }
+          ]
+        },
+        "root": {
+          "status": "Exact selected SHA acceptance is recorded separately in root-art-review.json; older candidate reviews are not treated as acceptance of a different selection."
+        }
+      },
+      "artworkType": "new-coherent-redraw",
+      "selectedGeneration": {
+        "revision": 12,
+        "nativePNG": {
+          "artifact": "external-artifact:anapana/art/S08-r12.native.png",
+          "sha256": "05c0acd4d313cfafef7b81e733570715ba9e5d96375b12e6b2238ce1df38ecf8"
+        },
+        "nativeDimensions": [
+          1950,
+          807
+        ],
+        "rawToolOutputBasename": "exec-2b9c4b5f-860e-4cba-9066-e67ddfe14089.png",
+        "rawToolOutputByteExactCopy": true,
+        "request": {
+          "artifact": "external-artifact:anapana/art/S08-r12-request.json",
+          "sha256": "9d0613a598941771c59b6740cb50f184f7c6803c4425221dc02b854635baf99a"
+        },
+        "referenceImages": [
+          {
+            "artifact": "external-artifact:anapana/art/S08-r10.native.png",
+            "sha256": "36ca4ead74a460f2c94750a05d47ed3b76e4dfc033778ec464f9754e035246d7",
+            "dimensions": [
+              1950,
+              807
+            ]
+          }
+        ],
+        "tool": "image_gen.imagegen",
+        "transparentBackground": false
+      },
+      "integerCropXYXY": [
+        0,
+        0,
+        1950,
+        806
+      ],
+      "physicalWordsAndGuards": {
+        "artifact": "external-artifact:anapana/art/layout-final.json",
+        "sha256": "64e99bfed8e3563c030b3d78a2473625424d9409555ebfaa430c6a6f8d7e6efa"
+      },
+      "physicalWordsAndGuardsScene": "S08"
+    },
+    {
+      "scene": "S09",
+      "title": "論師實修手記・轉場",
+      "pageNumbers": [
+        87,
+        88,
+        89,
+        90,
+        91,
+        92
+      ],
+      "source": {
+        "path": "docs/anapana/assets/S09.png",
+        "sha256": "dddcaab65d093010cda0175f06d3f62f27aa34551983628e5d9f90239d95e2b3",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "bytes": 3451409,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "cd3231019d0c07732211f392c6abb072d3c9e7ab"
+      },
+      "delivery": {
+        "path": "anapana/book/images/wide/S09-wide.jpg",
+        "sha256": "de10783f4a849de8597315c5aa451b635f842b70e3bf3f962dc1ed0e33f9e9ff",
+        "bytes": 1044436,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [
+          "論師實修手記"
+        ],
+        "htmlReplacementKeys": [
+          "論師實修手記"
+        ],
+        "originalHTMLTeachingStrings": []
+      },
+      "review": {
+        "artOwner": {
+          "status": "Full native painting and centered original-aspect crop personally inspected. Final browser typography, physical-word fit and control clearance require separate independent validation; no browser pass or blanket zero-defect claim follows from artwork inspection alone.",
+          "centralCrop": {
+            "artifact": "external-artifact:anapana/art/S09-r1.central.png",
+            "sha256": "328667f3cc372f55551b8e8e466a2d2594722f56e175a2e9ee52e8e0ca400f65"
+          },
+          "centralCropDisclosure": "Integer outward-enclosing review crop [346,0,2266,1080]; actual centered reader frame uses original1672/941 aspect without rounding.",
+          "selectedSHAReceipt": {
+            "artifact": "external-artifact:anapana/art/art-owner-review.json",
+            "sha256": "44a1f07ab8ce76c8e383ce3680fabbb6b2ceaf71e3dbceabdc7e9a360f4450f8"
+          }
+        },
+        "root": {
+          "status": "Exact selected SHA acceptance is recorded separately in root-art-review.json; older candidate reviews are not treated as acceptance of a different selection."
+        }
+      },
+      "artworkType": "new-coherent-redraw",
+      "selectedGeneration": {
+        "revision": 1,
+        "nativePNG": {
+          "artifact": "external-artifact:anapana/art/S09-r1.native.png",
+          "sha256": "c21919787da93ba353f0a6925597b36b7ed4b5c67c1c12c4582c2c49a0482a8f"
+        },
+        "nativeDimensions": [
+          1951,
+          806
+        ],
+        "rawToolOutputBasename": "exec-cfe202b7-7310-42db-bb8c-22fbaecfeb30.png",
+        "rawToolOutputByteExactCopy": true,
+        "request": {
+          "artifact": "external-artifact:anapana/art/S09-r1-request.json",
+          "sha256": "1d5dd6166b918cb66c771b9760c59ea5c08c03dd2595b86d7c95e560761a6357"
+        },
+        "referenceImages": [
+          {
+            "artifact": "docs/anapana/assets/S09.png",
+            "sha256": "dddcaab65d093010cda0175f06d3f62f27aa34551983628e5d9f90239d95e2b3",
+            "dimensions": [
+              1672,
+              941
+            ]
+          },
+          {
+            "artifact": "external-artifact:anapana/art/S04-r3.native.png",
+            "sha256": "4c21cefe4f1467e3f86061a2b0952cbff1ada57dd05ee4fe1b7999ec218f4615",
+            "dimensions": [
+              1951,
+              806
+            ]
+          }
+        ],
+        "tool": "image_gen.imagegen",
+        "transparentBackground": false
+      },
+      "integerCropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "physicalWordsAndGuards": {
+        "artifact": "external-artifact:anapana/art/layout-final.json",
+        "sha256": "64e99bfed8e3563c030b3d78a2473625424d9409555ebfaa430c6a6f8d7e6efa"
+      },
+      "physicalWordsAndGuardsScene": "S09"
+    },
+    {
+      "scene": "S10",
+      "title": "論師調身・四格姿勢",
+      "pageNumbers": [
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106
+      ],
+      "source": {
+        "path": "docs/anapana/assets/S10.png",
+        "sha256": "db774f7234a63583d0e9fededa11361a09c089fafafa4a35f5c13df96f8a5f96",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "bytes": 3189433,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "cd3231019d0c07732211f392c6abb072d3c9e7ab"
+      },
+      "delivery": {
+        "path": "anapana/book/images/wide/S10-wide.jpg",
+        "sha256": "6e05cd69d4b1d4380cff2029b40edf4a9bf5f2110d58a58b9a87f4be93f627c5",
+        "bytes": 868016,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [
+          "穩固坐姿",
+          "中軸對齊",
+          "微調五官",
+          "徐徐而轉"
+        ],
+        "htmlReplacementKeys": [
+          "穩固坐姿",
+          "中軸對齊",
+          "微調五官",
+          "徐徐而轉"
+        ],
+        "originalHTMLTeachingStrings": [
+          "眼微開",
+          "齒唇自然合",
+          "舌抵上顎"
+        ]
+      },
+      "review": {
+        "artOwner": {
+          "status": "Full native painting and centered original-aspect crop personally inspected. Final browser typography, physical-word fit and control clearance require separate independent validation; no browser pass or blanket zero-defect claim follows from artwork inspection alone.",
+          "centralCrop": {
+            "artifact": "external-artifact:anapana/art/S10-r4.central.png",
+            "sha256": "a08d6972e2db3945231ea1386052f09f480d6b6dfc72aae196750287cf3cca82"
+          },
+          "centralCropDisclosure": "Integer outward-enclosing review crop [346,0,2266,1080]; actual centered reader frame uses original1672/941 aspect without rounding.",
+          "selectedSHAReceipt": {
+            "artifact": "external-artifact:anapana/art/art-owner-review.json",
+            "sha256": "44a1f07ab8ce76c8e383ce3680fabbb6b2ceaf71e3dbceabdc7e9a360f4450f8"
+          },
+          "actualContourAndMaterialEvidence": [
+            {
+              "artifact": "external-artifact:anapana/art/S10-r4-first-group-regions.json",
+              "sha256": "f724f872f6aa61d437b3d1a0e132e0fbe527344c3dc60d6484893559c2b52755"
+            },
+            {
+              "artifact": "external-artifact:anapana/art/S10-r4-fourth-group-regions.json",
+              "sha256": "96000ff408f07bbc6c58fff17d29d605ee62603e678a6a8e075701f990478abb"
+            }
+          ]
+        },
+        "root": {
+          "status": "Exact selected SHA acceptance is recorded separately in root-art-review.json; older candidate reviews are not treated as acceptance of a different selection."
+        }
+      },
+      "artworkType": "new-coherent-redraw",
+      "selectedGeneration": {
+        "revision": 4,
+        "nativePNG": {
+          "artifact": "external-artifact:anapana/art/S10-r4.native.png",
+          "sha256": "b762395ffa64951a603929f592cbcbbfe1516639820efb974a7f656b22b94b00"
+        },
+        "nativeDimensions": [
+          1951,
+          806
+        ],
+        "rawToolOutputBasename": "exec-7db881f6-4d26-4bed-b94f-d821b331c243.png",
+        "rawToolOutputByteExactCopy": true,
+        "request": {
+          "artifact": "external-artifact:anapana/art/S10-r4-request.json",
+          "sha256": "383a5df2e9f415bfe481be2cd94005805b45612a58da13406f7e66eda42fb25a"
+        },
+        "referenceImages": [
+          {
+            "artifact": "external-artifact:anapana/art/S10-r3.native.png",
+            "sha256": "1764d50c874274317c1a57d7272102ee77b1e6ca92b0220ee3fca8b8289fbfd3",
+            "dimensions": [
+              1951,
+              806
+            ]
+          }
+        ],
+        "tool": "image_gen.imagegen",
+        "transparentBackground": false
+      },
+      "integerCropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "physicalWordsAndGuards": {
+        "artifact": "external-artifact:anapana/art/layout-final.json",
+        "sha256": "64e99bfed8e3563c030b3d78a2473625424d9409555ebfaa430c6a6f8d7e6efa"
+      },
+      "physicalWordsAndGuardsScene": "S10"
+    },
+    {
+      "scene": "S11",
+      "title": "論師調心・數息隨息止與收尾",
+      "pageNumbers": [
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118
+      ],
+      "source": {
+        "path": "docs/anapana/assets/S11.png",
+        "sha256": "85ffca7907daf7fc99eb53371de94b5293d619b862ce3dbc9c99fcd5b33abb71",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "bytes": 3216481,
+        "originalBytesPreserved": true,
+        "matchesBaselineCommit": "cd3231019d0c07732211f392c6abb072d3c9e7ab"
+      },
+      "delivery": {
+        "path": "anapana/book/images/wide/S11-wide.jpg",
+        "sha256": "36d415020724ec2462d18efd1ee49ebad9eedd8166f8a92ac5a7d1407c5f314c",
+        "bytes": 969602,
+        "dimensions": [
+          2612,
+          1080
+        ]
+      },
+      "textInventory": {
+        "sourceBakedStrings": [
+          "數息：數數降噪",
+          "隨息：跟隨呼吸",
+          "止：正念就緒",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "htmlReplacementKeys": [
+          "數息：數數降噪",
+          "隨息：跟隨呼吸",
+          "止：正念就緒",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "originalHTMLTeachingStrings": []
+      },
+      "review": {
+        "artOwner": {
+          "status": "Full native painting and centered original-aspect crop personally inspected. Final browser typography, physical-word fit and control clearance require separate independent validation; no browser pass or blanket zero-defect claim follows from artwork inspection alone.",
+          "centralCrop": {
+            "artifact": "external-artifact:anapana/art/S11-r1.central.png",
+            "sha256": "99536f72a3196dae0af767a2799e3237e752ce947658b0da9a285d2af1d95212"
+          },
+          "centralCropDisclosure": "Integer outward-enclosing review crop [346,0,2266,1080]; actual centered reader frame uses original1672/941 aspect without rounding.",
+          "selectedSHAReceipt": {
+            "artifact": "external-artifact:anapana/art/art-owner-review.json",
+            "sha256": "44a1f07ab8ce76c8e383ce3680fabbb6b2ceaf71e3dbceabdc7e9a360f4450f8"
+          }
+        },
+        "root": {
+          "status": "Exact selected SHA acceptance is recorded separately in root-art-review.json; older candidate reviews are not treated as acceptance of a different selection."
+        }
+      },
+      "artworkType": "new-coherent-redraw",
+      "selectedGeneration": {
+        "revision": 1,
+        "nativePNG": {
+          "artifact": "external-artifact:anapana/art/S11-r1.native.png",
+          "sha256": "ed28e39e6bc4506b90dff6033faf99391e891f8ac62f1b2b1ccff9a5e664017a"
+        },
+        "nativeDimensions": [
+          1951,
+          806
+        ],
+        "rawToolOutputBasename": "exec-93e9b098-ea60-48fa-94b3-782295f9c60b.png",
+        "rawToolOutputByteExactCopy": true,
+        "request": {
+          "artifact": "external-artifact:anapana/art/S11-r1-request.json",
+          "sha256": "73fa25e0f5611e69d9b27bda6c4bf69fd944757222a2cdb4384a8901cf62da0e"
+        },
+        "referenceImages": [
+          {
+            "artifact": "external-artifact:anapana/art/S11-composition-guide.png",
+            "sha256": "791e2e6a13e65a449aba268c61fecdb3f676568406f8fd0d73f2122e61040c8f",
+            "dimensions": [
+              1950,
+              806
+            ]
+          },
+          {
+            "artifact": "external-artifact:anapana/art/S04-r3.native.png",
+            "sha256": "4c21cefe4f1467e3f86061a2b0952cbff1ada57dd05ee4fe1b7999ec218f4615",
+            "dimensions": [
+              1951,
+              806
+            ]
+          }
+        ],
+        "tool": "image_gen.imagegen",
+        "transparentBackground": false
+      },
+      "integerCropXYXY": [
+        1,
+        0,
+        1950,
+        806
+      ],
+      "physicalWordsAndGuards": {
+        "artifact": "external-artifact:anapana/art/layout-final.json",
+        "sha256": "64e99bfed8e3563c030b3d78a2473625424d9409555ebfaa430c6a6f8d7e6efa"
+      },
+      "physicalWordsAndGuardsScene": "S11"
+    }
+  ]
+}

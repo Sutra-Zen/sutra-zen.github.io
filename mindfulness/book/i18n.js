@@ -22508,6 +22508,16 @@ window.MINDFULNESS_I18N = (() => {
           "width": 15,
           "x": 9.165802764486974,
           "y": 65.2
+        },
+        "zh-Hant": {
+          "shortLandscape": {
+            "y": 64.41
+          }
+        },
+        "zh-Hans": {
+          "shortLandscape": {
+            "y": 64.41
+          }
         }
       }
     },
@@ -22521,8 +22531,8 @@ window.MINDFULNESS_I18N = (() => {
         "en": {
           "fontSizeCqw": 2.6,
           "width": 16,
-          "x": 22.096631889066103,
-          "y": 44.7
+          "x": 24.37,
+          "y": 44.73
         },
         "ja": {
           "fontSizeCqw": 3.5,
@@ -22556,15 +22566,15 @@ window.MINDFULNESS_I18N = (() => {
     {
       "scene": "S19",
       "overlayId": "S19-3",
-      "x": 65.54421774765197,
+      "x": 64.98,
       "y": 44.6,
       "width": 13,
       "languages": {
         "en": {
           "fontSizeCqw": 2.6,
           "width": 16,
-          "x": 62.522487152223995,
-          "y": 44.6
+          "x": 58.87,
+          "y": 45.03
         },
         "ja": {
           "fontSizeCqw": 3.5,

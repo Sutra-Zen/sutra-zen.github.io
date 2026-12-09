@@ -1,0 +1,2417 @@
+{
+  "schema": 1,
+  "bookId": "anapana",
+  "scenes": {
+    "S03": {
+      "ready": true,
+      "coordinateBasis": "native-percent",
+      "nativeCenterPreserved": true,
+      "artRevision": 3,
+      "fullWideGuards": {
+        "mainKittenAndStaff": [
+          40,
+          30,
+          17.8,
+          43.2
+        ],
+        "pinkDesire": [
+          14.9,
+          29.5,
+          16.2,
+          34.1
+        ],
+        "orangeAnger": [
+          28.5,
+          10.8,
+          14.4,
+          33.5
+        ],
+        "sleepySloth": [
+          45.1,
+          2.5,
+          8.9,
+          18.2
+        ],
+        "purpleButterfly": [
+          57.5,
+          15.2,
+          13.5,
+          28.9
+        ],
+        "blueDoubt": [
+          68.8,
+          30,
+          15.3,
+          32
+        ]
+      },
+      "reuseOf": "mindfulness/book/images/wide/S19-wide.jpg"
+    },
+    "S01": {
+      "ready": true,
+      "artRevision": 4,
+      "coordinateBasis": "native-percent",
+      "nativeCenterPreserved": true,
+      "deliverySHA256": "4413a2c5cf0773b50cd5dfe0f9c96f6dcaa590dc055da1acec7faf2efc266c0b",
+      "fullWideGuards": {
+        "left_head_ears_back_face": [
+          17.137,
+          28.0397,
+          16.3161,
+          37.9653
+        ],
+        "right_head_ears_back_face": [
+          55.413,
+          25.1861,
+          18.471000000000004,
+          41.811400000000006
+        ],
+        "left_complete_robe_crossed_arms_and_folded_lap": [
+          17.137,
+          64.8883,
+          17.598799999999997,
+          34.9876
+        ],
+        "right_complete_robe_crossed_arms_and_folded_lap": [
+          56.3879,
+          65.2605,
+          18.060500000000005,
+          34.61540000000001
+        ],
+        "left_crossed_paw_a": [
+          21.293,
+          67.3697,
+          4.104600000000001,
+          6.079400000000007
+        ],
+        "left_crossed_paw_b": [
+          26.8343,
+          67.1216,
+          3.694200000000002,
+          6.203500000000005
+        ],
+        "right_crossed_paw_a": [
+          60.5952,
+          67.7419,
+          4.104599999999998,
+          5.955399999999997
+        ],
+        "right_crossed_paw_b": [
+          66.1878,
+          67.4938,
+          4.0020000000000095,
+          6.203500000000005
+        ]
+      }
+    },
+    "S04": {
+      "ready": true,
+      "artRevision": 6,
+      "coordinateBasis": "native-percent",
+      "nativeCenterPreserved": true,
+      "deliverySHA256": "60edae8003cb9fb6d0101b00771c6df2704de9eedf6215f9c7e74e6ef97ea868",
+      "fullWideGuards": {
+        "kitten-1": [
+          17.5,
+          38,
+          12.5,
+          41
+        ],
+        "kitten-2": [
+          34,
+          38,
+          12.5,
+          41
+        ],
+        "kitten-3": [
+          54,
+          38,
+          12.5,
+          41
+        ],
+        "kitten-4": [
+          72,
+          38,
+          12.5,
+          41
+        ]
+      }
+    },
+    "S05": {
+      "ready": true,
+      "artRevision": 3,
+      "coordinateBasis": "native-percent",
+      "nativeCenterPreserved": true,
+      "deliverySHA256": "c9b3fabb2b4c469f54bd36793bb684be1debfc0ab648fc2bb1b8b5f24817dadf",
+      "fullWideGuards": {
+        "kitten-1": [
+          17.0,
+          38,
+          12.5,
+          41
+        ],
+        "kitten-2": [
+          34,
+          38,
+          12.5,
+          41
+        ],
+        "kitten-3": [
+          54,
+          38,
+          12.5,
+          41
+        ],
+        "kitten-4": [
+          72,
+          38,
+          12.5,
+          41
+        ]
+      }
+    },
+    "S06": {
+      "ready": true,
+      "artRevision": 4,
+      "coordinateBasis": "native-percent",
+      "nativeCenterPreserved": true,
+      "deliverySHA256": "395a97fd4b7395a28744d6d91eb78a44673ec3b4c674cba8bd4900297b55bbbf",
+      "fullWideGuards": {
+        "kitten-1": [
+          17.9,
+          38,
+          12.5,
+          41
+        ],
+        "kitten-2": [
+          34,
+          38,
+          12.5,
+          41
+        ],
+        "kitten-3": [
+          54,
+          38,
+          12.5,
+          41
+        ],
+        "kitten-4": [
+          72,
+          38,
+          12.5,
+          41
+        ],
+        "open-birdcage-upper": [
+          80.8,
+          13.7,
+          5.8,
+          10.5
+        ],
+        "open-birdcage-middle": [
+          80.4,
+          26,
+          3.8,
+          8.7
+        ],
+        "open-birdcage-lower": [
+          85.8,
+          32.8,
+          3.6,
+          8.3
+        ],
+        "upper-cage-full-outline": [
+          82.7091,
+          13.3995,
+          5.438699999999997,
+          13.7717
+        ]
+      }
+    },
+    "S09": {
+      "ready": true,
+      "artRevision": 1,
+      "coordinateBasis": "native-percent",
+      "nativeCenterPreserved": true,
+      "deliverySHA256": "de10783f4a849de8597315c5aa451b635f842b70e3bf3f962dc1ed0e33f9e9ff",
+      "fullWideGuards": {
+        "central-kitten": [
+          34.5,
+          32,
+          17,
+          49
+        ],
+        "upper-monkey": [
+          36,
+          15,
+          12,
+          22
+        ],
+        "left-monkey-group": [
+          17,
+          25,
+          19,
+          61
+        ],
+        "right-monkey-group": [
+          51.5,
+          37,
+          12,
+          49
+        ],
+        "thought-fish-phone-cake": [
+          18,
+          6.5,
+          18.4,
+          26
+        ]
+      }
+    },
+    "S10": {
+      "ready": true,
+      "artRevision": 4,
+      "coordinateBasis": "native-percent",
+      "nativeCenterPreserved": true,
+      "deliverySHA256": "6e05cd69d4b1d4380cff2029b40edf4a9bf5f2110d58a58b9a87f4be93f627c5",
+      "fullWideGuards": {
+        "posture-cat": [
+          16.0,
+          29.0,
+          12.4,
+          45.5
+        ],
+        "side-cat": [
+          34,
+          26,
+          12.5,
+          47.5
+        ],
+        "facial-cat-face": [
+          51,
+          22.5,
+          17,
+          36
+        ],
+        "facial-tiles": [
+          51,
+          69,
+          17.5,
+          11.5
+        ],
+        "breathing-cat": [
+          73.5,
+          31,
+          12.2,
+          43
+        ]
+      }
+    },
+    "S11": {
+      "ready": true,
+      "artRevision": 1,
+      "coordinateBasis": "native-percent",
+      "nativeCenterPreserved": true,
+      "deliverySHA256": "36d415020724ec2462d18efd1ee49ebad9eedd8166f8a92ac5a7d1407c5f314c",
+      "fullWideGuards": {
+        "counting-cat": [
+          16,
+          37,
+          11.7,
+          40
+        ],
+        "following-cat": [
+          41,
+          37,
+          12.5,
+          40
+        ],
+        "stilling-cat": [
+          71,
+          37,
+          11.7,
+          40
+        ],
+        "third_actual_halo_ring_quarter_1": [
+          75.7311,
+          49.0074,
+          7.747600000000006,
+          18.61050000000001
+        ],
+        "third_actual_halo_ring_quarter_4": [
+          75.7311,
+          30.397,
+          7.747600000000006,
+          18.6104
+        ]
+      }
+    },
+    "S02": {
+      "ready": true,
+      "coordinateBasis": "native-percent",
+      "artRevision": 9,
+      "nativeCenterPreserved": true,
+      "deliverySHA256": "517a1962c271bc218128187f63e6d33f6868dfa9e83410bdede9ad610b2a60c0",
+      "fullWideGuards": {
+        "walking-full-head": [
+          28.8,
+          16.0,
+          5.2,
+          9.8
+        ],
+        "unloading-full-head": [
+          64.6,
+          15.3,
+          5.5,
+          10.2
+        ],
+        "moderate-eating-face-paws-bowl": [
+          25.8,
+          44.1,
+          7.3,
+          16.0
+        ],
+        "washing-face-paws-water": [
+          65.5,
+          44.0,
+          15.5,
+          16.8
+        ],
+        "central-meditator": [
+          46,
+          29,
+          7.9,
+          28
+        ]
+      }
+    },
+    "S07": {
+      "ready": true,
+      "artRevision": 8,
+      "coordinateBasis": "native-percent",
+      "nativeCenterPreserved": true,
+      "deliverySHA256": "14758562eceb3567ef02e3d2bcd13a180813fc1a6fb43b4d4a4ea2cf321de0bb",
+      "fullWideGuards": {
+        "kitten-1": [
+          17.5,
+          38,
+          12.5,
+          41
+        ],
+        "kitten-2": [
+          34,
+          38,
+          12.5,
+          41
+        ],
+        "kitten-3": [
+          54,
+          38,
+          12.5,
+          41
+        ],
+        "kitten-4": [
+          72,
+          38,
+          12.5,
+          41
+        ],
+        "small-oil-lamp-left-of-fourth-kitten": [
+          70.1,
+          70.7,
+          3.2,
+          7.7
+        ]
+      }
+    },
+    "S08": {
+      "ready": true,
+      "coordinateBasis": "native-percent",
+      "artRevision": 12,
+      "nativeCenterPreserved": true,
+      "deliverySHA256": "e879d41ff4ea7f1b76aeef69240ad047891816388190c116ef556ed886fb0762",
+      "fullWideGuards": {
+        "serenity-first-cat": [
+          16.3,
+          52,
+          8.8,
+          30
+        ],
+        "magnifying-glass-leaf": [
+          24.1,
+          68,
+          4.8,
+          12.5
+        ],
+        "insight-leaf-upper-cat": [
+          37.1,
+          51.0,
+          6.7,
+          12.5
+        ],
+        "insight-calm-lower-cat": [
+          37.5,
+          66.0,
+          5.3,
+          11.6
+        ],
+        "anchor-cat": [
+          54,
+          52,
+          10,
+          30.8
+        ],
+        "together-cat": [
+          74.5,
+          53,
+          10,
+          30.5
+        ]
+      }
+    }
+  },
+  "inscriptions": [
+    {
+      "id": "S01-inscription-1",
+      "scene": "S01",
+      "labelKey": "安那（Āna）：入息",
+      "left": 24.81891170476697,
+      "top": 19.5,
+      "width": 39.47305732766259,
+      "size": 3.2,
+      "sizes": {
+        "en": 2.7,
+        "ja": 2.8
+      },
+      "kind": "glow",
+      "color": "#263c24",
+      "backgroundZone": [
+        5.082383040935678,
+        15,
+        44.55544036859826,
+        24
+      ]
+    },
+    {
+      "id": "S01-inscription-2",
+      "scene": "S01",
+      "labelKey": "般那（Apāna）：出息",
+      "left": 75.18108829523302,
+      "top": 19.5,
+      "width": 39.47305732766259,
+      "size": 3.2,
+      "sizes": {
+        "en": 2.7,
+        "ja": 2.8
+      },
+      "kind": "glow",
+      "color": "#263c24",
+      "backgroundZone": [
+        55.44455963140174,
+        15,
+        94.91761695906433,
+        24
+      ]
+    },
+    {
+      "id": "S04-inscription-1",
+      "scene": "S04",
+      "labelKey": "知息長",
+      "left": 12.568652534113065,
+      "top": 20.5,
+      "width": 19.055958709906076,
+      "size": 3.4,
+      "sizes": {
+        "en": 2.4,
+        "ja": 2.7
+      },
+      "kind": "glow",
+      "color": "#263c24",
+      "backgroundZone": [
+        3.0406731791600268,
+        14.5,
+        22.0966318890661,
+        26.5
+      ]
+    },
+    {
+      "id": "S04-inscription-2",
+      "scene": "S04",
+      "labelKey": "知息短",
+      "left": 37.477512847776005,
+      "top": 20.5,
+      "width": 19.055958709906076,
+      "size": 3.4,
+      "sizes": {
+        "en": 2.4,
+        "ja": 2.7
+      },
+      "kind": "glow",
+      "color": "#263c24",
+      "backgroundZone": [
+        27.94953349282296,
+        14.5,
+        47.00549220272904,
+        26.5
+      ]
+    },
+    {
+      "id": "S04-inscription-3",
+      "scene": "S04",
+      "labelKey": "覺一切身",
+      "left": 63.33917109693425,
+      "top": 20.5,
+      "width": 19.055958709906076,
+      "size": 3.4,
+      "sizes": {
+        "en": 2.4,
+        "ja": 2.7
+      },
+      "kind": "glow",
+      "color": "#263c24",
+      "backgroundZone": [
+        53.81119174198121,
+        14.5,
+        72.86715045188728,
+        26.5
+      ],
+      "languages": {
+        "ja": {
+          "top": 22,
+          "backgroundZone": [
+            53.81119174198121,
+            13.4,
+            72.86715045188728,
+            28.5
+          ]
+        }
+      }
+    },
+    {
+      "id": "S04-inscription-4",
+      "scene": "S04",
+      "labelKey": "身行息",
+      "left": 88.79248737373737,
+      "top": 20.5,
+      "width": 19.055958709906076,
+      "size": 3.4,
+      "sizes": {
+        "en": 2.4,
+        "ja": 2.7
+      },
+      "kind": "glow",
+      "color": "#263c24",
+      "backgroundZone": [
+        79.26450801878433,
+        14.5,
+        98.32046672869042,
+        26.5
+      ]
+    },
+    {
+      "id": "S05-inscription-1",
+      "scene": "S05",
+      "labelKey": "覺知喜",
+      "left": 12.568652534113065,
+      "top": 20.5,
+      "width": 19.055958709906076,
+      "size": 3.4,
+      "sizes": {
+        "en": 2.4,
+        "ja": 2.7
+      },
+      "kind": "glow",
+      "color": "#263c24",
+      "backgroundZone": [
+        3.0406731791600268,
+        14.5,
+        22.0966318890661,
+        26.5
+      ]
+    },
+    {
+      "id": "S05-inscription-2",
+      "scene": "S05",
+      "labelKey": "覺知樂",
+      "left": 37.477512847776005,
+      "top": 20.5,
+      "width": 19.055958709906076,
+      "size": 3.4,
+      "sizes": {
+        "en": 2.4,
+        "ja": 2.7
+      },
+      "kind": "glow",
+      "color": "#263c24",
+      "backgroundZone": [
+        27.94953349282296,
+        14.5,
+        47.00549220272904,
+        26.5
+      ]
+    },
+    {
+      "id": "S05-inscription-3",
+      "scene": "S05",
+      "labelKey": "覺知心行",
+      "left": 63.33917109693425,
+      "top": 20.5,
+      "width": 19.055958709906076,
+      "size": 3.4,
+      "sizes": {
+        "en": 2.4,
+        "ja": 2.7
+      },
+      "kind": "glow",
+      "color": "#263c24",
+      "backgroundZone": [
+        53.81119174198121,
+        14.5,
+        72.86715045188728,
+        26.5
+      ]
+    },
+    {
+      "id": "S05-inscription-4",
+      "scene": "S05",
+      "labelKey": "心行息",
+      "left": 88.79248737373737,
+      "top": 20.5,
+      "width": 19.055958709906076,
+      "size": 3.4,
+      "sizes": {
+        "en": 2.4,
+        "ja": 2.7
+      },
+      "kind": "glow",
+      "color": "#263c24",
+      "backgroundZone": [
+        79.26450801878433,
+        14.5,
+        98.32046672869042,
+        26.5
+      ]
+    },
+    {
+      "id": "S06-inscription-1",
+      "scene": "S06",
+      "labelKey": "覺知心",
+      "left": 12.568652534113065,
+      "top": 20.5,
+      "width": 19.055958709906076,
+      "size": 3.4,
+      "sizes": {
+        "en": 2.4,
+        "ja": 2.7
+      },
+      "kind": "glow",
+      "color": "#263c24",
+      "backgroundZone": [
+        3.0406731791600268,
+        14.5,
+        22.0966318890661,
+        26.5
+      ]
+    },
+    {
+      "id": "S06-inscription-2",
+      "scene": "S06",
+      "labelKey": "令心喜",
+      "left": 37.477512847776005,
+      "top": 20.5,
+      "width": 19.055958709906076,
+      "size": 3.4,
+      "sizes": {
+        "en": 2.4,
+        "ja": 2.7
+      },
+      "kind": "glow",
+      "color": "#263c24",
+      "backgroundZone": [
+        27.94953349282296,
+        14.5,
+        47.00549220272904,
+        26.5
+      ]
+    },
+    {
+      "id": "S06-inscription-3",
+      "scene": "S06",
+      "labelKey": "令心攝",
+      "left": 63.33917109693425,
+      "top": 20.5,
+      "width": 19.055958709906076,
+      "size": 3.4,
+      "sizes": {
+        "en": 2.4,
+        "ja": 2.7
+      },
+      "kind": "glow",
+      "color": "#263c24",
+      "backgroundZone": [
+        53.81119174198121,
+        14.5,
+        72.86715045188728,
+        26.5
+      ]
+    },
+    {
+      "id": "S06-inscription-4",
+      "scene": "S06",
+      "labelKey": "令心解脫",
+      "left": 82.5993007930179,
+      "top": 26.5,
+      "width": 9.936321327308168,
+      "size": 3.4,
+      "sizes": {
+        "en": 2.4,
+        "ja": 2.7
+      },
+      "kind": "glow",
+      "color": "#263c24",
+      "backgroundZone": [
+        77.6311401293638,
+        15.5,
+        89.06471535530747,
+        33.5
+      ]
+    },
+    {
+      "id": "S09-inscription-1",
+      "scene": "S09",
+      "labelKey": "論師實修手記",
+      "left": 79.94507797270954,
+      "top": 42.5,
+      "width": 10.889119262803472,
+      "size": 3.4,
+      "sizes": {
+        "en": 2.2,
+        "ja": 2.5
+      },
+      "kind": "paper",
+      "safeBox": [
+        74.50051834130781,
+        27,
+        85.38963760411129,
+        58
+      ]
+    },
+    {
+      "id": "S10-inscription-1",
+      "scene": "S10",
+      "labelKey": "穩固坐姿",
+      "left": 12.296424552542979,
+      "top": 18.5,
+      "width": 19.055958709906076,
+      "size": 3.2,
+      "sizes": {
+        "en": 2.3,
+        "ja": 2.5
+      },
+      "kind": "glow",
+      "color": "#263c24",
+      "backgroundZone": [
+        2.768445197589941,
+        13,
+        21.82440390749602,
+        24
+      ]
+    },
+    {
+      "id": "S10-inscription-2",
+      "scene": "S10",
+      "labelKey": "中軸對齊",
+      "left": 37.34139885699096,
+      "top": 18.5,
+      "width": 19.055958709906076,
+      "size": 3.2,
+      "sizes": {
+        "en": 2.3,
+        "ja": 2.5
+      },
+      "kind": "glow",
+      "color": "#263c24",
+      "backgroundZone": [
+        27.813419502037927,
+        13,
+        46.869378211944,
+        24
+      ]
+    },
+    {
+      "id": "S10-inscription-3",
+      "scene": "S10",
+      "labelKey": "微調五官",
+      "left": 63.20305710614921,
+      "top": 18.5,
+      "width": 19.055958709906076,
+      "size": 3.2,
+      "sizes": {
+        "en": 2.3,
+        "ja": 2.5
+      },
+      "kind": "glow",
+      "color": "#263c24",
+      "backgroundZone": [
+        50.17507775119618,
+        13,
+        76.23103646110225,
+        24
+      ],
+      "languages": {
+        "ja": {
+          "width": 26
+        }
+      }
+    },
+    {
+      "id": "S10-inscription-4",
+      "scene": "S10",
+      "labelKey": "徐徐而轉",
+      "left": 89.06471535530747,
+      "top": 18.5,
+      "width": 19.055958709906076,
+      "size": 3.2,
+      "sizes": {
+        "en": 2.3,
+        "ja": 2.5
+      },
+      "kind": "glow",
+      "color": "#263c24",
+      "backgroundZone": [
+        79.53673600035442,
+        13,
+        98.5926947102605,
+        24
+      ]
+    },
+    {
+      "id": "S11-inscription-1",
+      "scene": "S11",
+      "labelKey": "數息：數數降噪",
+      "left": 16.65207225766437,
+      "top": 23.5,
+      "width": 25.861658249158246,
+      "size": 3.2,
+      "sizes": {
+        "en": 2.4,
+        "ja": 2.6
+      },
+      "kind": "glow",
+      "color": "#263c24",
+      "backgroundZone": [
+        3.721243133085244,
+        16,
+        29.582901382243488,
+        31
+      ]
+    },
+    {
+      "id": "S11-inscription-2",
+      "scene": "S11",
+      "labelKey": "隨息：跟隨呼吸",
+      "left": 49.591658027644876,
+      "top": 23.5,
+      "width": 25.861658249158246,
+      "size": 3.2,
+      "sizes": {
+        "en": 2.4,
+        "ja": 2.6
+      },
+      "kind": "glow",
+      "color": "#263c24",
+      "backgroundZone": [
+        36.66082890306575,
+        16,
+        62.522487152223995,
+        31
+      ]
+    },
+    {
+      "id": "S11-inscription-3",
+      "scene": "S11",
+      "labelKey": "止：正念就緒",
+      "left": 84.70906765018607,
+      "top": 23.5,
+      "width": 25.861658249158246,
+      "size": 3.2,
+      "sizes": {
+        "en": 2.4,
+        "ja": 2.6
+      },
+      "kind": "glow",
+      "color": "#263c24",
+      "backgroundZone": [
+        71.77823852560694,
+        16,
+        97.6398967747652,
+        31
+      ]
+    },
+    {
+      "id": "S11-inscription-4",
+      "scene": "S11",
+      "labelKey": "1",
+      "left": 24.342512737019327,
+      "top": 37.1,
+      "width": 2.994507797270955,
+      "size": 2.4,
+      "sizes": {
+        "en": 2.4,
+        "ja": 2.4
+      },
+      "kind": "paper",
+      "safeBox": [
+        22.845258838383845,
+        35.1,
+        25.839766635654794,
+        39.1
+      ]
+    },
+    {
+      "id": "S11-inscription-5",
+      "scene": "S11",
+      "labelKey": "2",
+      "left": 28.970388423710798,
+      "top": 37.1,
+      "width": 2.994507797270955,
+      "size": 2.4,
+      "sizes": {
+        "en": 2.4,
+        "ja": 2.4
+      },
+      "kind": "paper",
+      "safeBox": [
+        27.47313452507532,
+        35.1,
+        30.46764232234628,
+        39.1
+      ]
+    },
+    {
+      "id": "S11-inscription-6",
+      "scene": "S11",
+      "labelKey": "3",
+      "left": 24.342512737019327,
+      "top": 43.5,
+      "width": 2.994507797270955,
+      "size": 2.4,
+      "sizes": {
+        "en": 2.4,
+        "ja": 2.4
+      },
+      "kind": "paper",
+      "safeBox": [
+        22.845258838383845,
+        41.5,
+        25.839766635654794,
+        45.5
+      ]
+    },
+    {
+      "id": "S11-inscription-7",
+      "scene": "S11",
+      "labelKey": "4",
+      "left": 28.970388423710798,
+      "top": 43.5,
+      "width": 2.994507797270955,
+      "size": 2.4,
+      "sizes": {
+        "en": 2.4,
+        "ja": 2.4
+      },
+      "kind": "paper",
+      "safeBox": [
+        27.47313452507532,
+        41.5,
+        30.46764232234628,
+        45.5
+      ]
+    },
+    {
+      "id": "S11-inscription-8",
+      "scene": "S11",
+      "labelKey": "5",
+      "left": 24.342512737019327,
+      "top": 49.900000000000006,
+      "width": 2.994507797270955,
+      "size": 2.4,
+      "sizes": {
+        "en": 2.4,
+        "ja": 2.4
+      },
+      "kind": "paper",
+      "safeBox": [
+        22.845258838383845,
+        47.900000000000006,
+        25.839766635654794,
+        51.900000000000006
+      ]
+    },
+    {
+      "id": "S11-inscription-9",
+      "scene": "S11",
+      "labelKey": "6",
+      "left": 28.970388423710798,
+      "top": 49.900000000000006,
+      "width": 2.994507797270955,
+      "size": 2.4,
+      "sizes": {
+        "en": 2.4,
+        "ja": 2.4
+      },
+      "kind": "paper",
+      "safeBox": [
+        27.47313452507532,
+        47.900000000000006,
+        30.46764232234628,
+        51.900000000000006
+      ]
+    },
+    {
+      "id": "S11-inscription-10",
+      "scene": "S11",
+      "labelKey": "7",
+      "left": 24.342512737019327,
+      "top": 56.300000000000004,
+      "width": 2.994507797270955,
+      "size": 2.4,
+      "sizes": {
+        "en": 2.4,
+        "ja": 2.4
+      },
+      "kind": "paper",
+      "safeBox": [
+        22.845258838383845,
+        54.300000000000004,
+        25.839766635654794,
+        58.300000000000004
+      ]
+    },
+    {
+      "id": "S11-inscription-11",
+      "scene": "S11",
+      "labelKey": "8",
+      "left": 28.970388423710798,
+      "top": 56.300000000000004,
+      "width": 2.994507797270955,
+      "size": 2.4,
+      "sizes": {
+        "en": 2.4,
+        "ja": 2.4
+      },
+      "kind": "paper",
+      "safeBox": [
+        27.47313452507532,
+        54.300000000000004,
+        30.46764232234628,
+        58.300000000000004
+      ]
+    },
+    {
+      "id": "S11-inscription-12",
+      "scene": "S11",
+      "labelKey": "9",
+      "left": 24.342512737019327,
+      "top": 62.7,
+      "width": 2.994507797270955,
+      "size": 2.4,
+      "sizes": {
+        "en": 2.4,
+        "ja": 2.4
+      },
+      "kind": "paper",
+      "safeBox": [
+        22.845258838383845,
+        60.7,
+        25.839766635654794,
+        64.7
+      ]
+    },
+    {
+      "id": "S11-inscription-13",
+      "scene": "S11",
+      "labelKey": "10",
+      "left": 28.970388423710798,
+      "top": 62.7,
+      "width": 2.994507797270955,
+      "size": 2.4,
+      "sizes": {
+        "en": 2.4,
+        "ja": 2.4
+      },
+      "kind": "paper",
+      "safeBox": [
+        27.47313452507532,
+        60.7,
+        30.46764232234628,
+        64.7
+      ]
+    },
+    {
+      "id": "S07-inscription-1",
+      "scene": "S07",
+      "labelKey": "觀無常",
+      "left": 12.568652534113065,
+      "top": 20.5,
+      "width": 19.055958709906076,
+      "size": 3.4,
+      "sizes": {
+        "en": 2.4,
+        "ja": 2.7
+      },
+      "kind": "glow",
+      "color": "#263c24",
+      "backgroundZone": [
+        3.0406731791600268,
+        14.5,
+        22.0966318890661,
+        26.5
+      ]
+    },
+    {
+      "id": "S07-inscription-2",
+      "scene": "S07",
+      "labelKey": "觀斷",
+      "left": 37.477512847776005,
+      "top": 20.5,
+      "width": 19.055958709906076,
+      "size": 3.4,
+      "sizes": {
+        "en": 2.4,
+        "ja": 2.7
+      },
+      "kind": "glow",
+      "color": "#263c24",
+      "backgroundZone": [
+        27.94953349282296,
+        14.5,
+        47.00549220272904,
+        26.5
+      ]
+    },
+    {
+      "id": "S07-inscription-3",
+      "scene": "S07",
+      "labelKey": "觀無欲",
+      "left": 63.33917109693425,
+      "top": 20.5,
+      "width": 19.055958709906076,
+      "size": 3.4,
+      "sizes": {
+        "en": 2.4,
+        "ja": 2.7
+      },
+      "kind": "glow",
+      "color": "#263c24",
+      "backgroundZone": [
+        53.81119174198121,
+        14.5,
+        72.86715045188728,
+        26.5
+      ]
+    },
+    {
+      "id": "S07-inscription-4",
+      "scene": "S07",
+      "labelKey": "觀滅",
+      "left": 88.79248737373737,
+      "top": 20.5,
+      "width": 19.055958709906076,
+      "size": 3.4,
+      "sizes": {
+        "en": 2.4,
+        "ja": 2.7
+      },
+      "kind": "glow",
+      "color": "#263c24",
+      "backgroundZone": [
+        79.26450801878433,
+        14.5,
+        98.32046672869042,
+        26.5
+      ]
+    },
+    {
+      "id": "S02-inscription-1",
+      "scene": "S02",
+      "labelKey": "1 持戒無悔",
+      "left": 19.76227694710261,
+      "top": 38.835,
+      "width": 26.88251318004607,
+      "size": 2.9,
+      "sizes": {
+        "en": 2,
+        "ja": 2.1
+      },
+      "kind": "paper",
+      "safeBox": [
+        6.321020357079573,
+        35.36,
+        33.20353353712564,
+        42.31
+      ]
+    },
+    {
+      "id": "S02-inscription-2",
+      "scene": "S02",
+      "labelKey": "2 少欲少務",
+      "left": 80.47592253677122,
+      "top": 38.835,
+      "width": 27.086684166223634,
+      "size": 2.9,
+      "sizes": {
+        "en": 2,
+        "ja": 2.1
+      },
+      "kind": "paper",
+      "safeBox": [
+        66.9325804536594,
+        35.36,
+        94.01926461988305,
+        42.31
+      ]
+    },
+    {
+      "id": "S02-inscription-3",
+      "scene": "S02",
+      "labelKey": "3 飲食知量",
+      "left": 21.27994794435584,
+      "top": 66.15,
+      "width": 21.778238525606945,
+      "size": 2.9,
+      "sizes": {
+        "en": 2,
+        "ja": 2.1
+      },
+      "kind": "paper",
+      "safeBox": [
+        10.39082868155237,
+        62.4,
+        32.16906720715931,
+        69.9
+      ]
+    },
+    {
+      "id": "S02-inscription-4",
+      "scene": "S02",
+      "labelKey": "4 警策清醒",
+      "left": 79.26450801878433,
+      "top": 66.45,
+      "width": 23.411606415027464,
+      "size": 2.9,
+      "sizes": {
+        "en": 2,
+        "ja": 2.1
+      },
+      "kind": "paper",
+      "safeBox": [
+        67.5587048112706,
+        62.9,
+        90.97031122629807,
+        70.0
+      ]
+    },
+    {
+      "id": "S02-inscription-5",
+      "scene": "S02",
+      "labelKey": "5 空閑寂靜",
+      "left": 50.0,
+      "top": 66.35,
+      "width": 22.322694488747118,
+      "size": 2.9,
+      "sizes": {
+        "en": 2,
+        "ja": 2.1
+      },
+      "kind": "paper",
+      "safeBox": [
+        38.838652755626434,
+        62.8,
+        61.16134724437355,
+        69.89999999999999
+      ]
+    },
+    {
+      "id": "S08-inscription-1",
+      "scene": "S08",
+      "labelKey": "先止後觀",
+      "left": 12.568652534113065,
+      "top": 21,
+      "width": 19.055958709906076,
+      "size": 3.2,
+      "sizes": {
+        "en": 2.1,
+        "ja": 2.3
+      },
+      "kind": "glow",
+      "backgroundZone": [
+        3.0406731791600268,
+        14.5,
+        22.0966318890661,
+        26.5
+      ],
+      "color": "#263c24"
+    },
+    {
+      "id": "S08-inscription-2",
+      "scene": "S08",
+      "labelKey": "先觀後止",
+      "left": 37.477512847776005,
+      "top": 21,
+      "width": 19.055958709906076,
+      "size": 3.2,
+      "sizes": {
+        "en": 2.1,
+        "ja": 2.3
+      },
+      "kind": "glow",
+      "backgroundZone": [
+        27.94953349282296,
+        14.5,
+        47.00549220272904,
+        26.5
+      ],
+      "color": "#263c24"
+    },
+    {
+      "id": "S08-inscription-3",
+      "scene": "S08",
+      "labelKey": "掉亂後止",
+      "left": 63.33917109693425,
+      "top": 21,
+      "width": 19.055958709906076,
+      "size": 3.2,
+      "sizes": {
+        "en": 2.1,
+        "ja": 2.3
+      },
+      "kind": "glow",
+      "backgroundZone": [
+        53.81119174198121,
+        14.5,
+        72.86715045188728,
+        26.5
+      ],
+      "color": "#263c24"
+    },
+    {
+      "id": "S08-inscription-4",
+      "scene": "S08",
+      "labelKey": "止觀並行",
+      "left": 88.79248737373737,
+      "top": 21,
+      "width": 19.055958709906076,
+      "size": 3.2,
+      "sizes": {
+        "en": 2.1,
+        "ja": 2.3
+      },
+      "kind": "glow",
+      "backgroundZone": [
+        77.46450801878433,
+        14.5,
+        100.12046672869042,
+        26.5
+      ],
+      "color": "#263c24",
+      "languages": {
+        "en": {
+          "width": 22.5
+        }
+      }
+    },
+    {
+      "id": "S08-inscription-5",
+      "scene": "S08",
+      "labelKey": "止（Samatha）",
+      "left": 9.506087741449589,
+      "top": 30.95,
+      "width": 14.019741050859471,
+      "size": 2,
+      "sizes": {
+        "en": 1.8,
+        "ja": 2.1
+      },
+      "kind": "paper",
+      "safeBox": [
+        2.496217216019853,
+        27.15,
+        16.515958266879323,
+        34.75
+      ],
+      "languages": {
+        "en": {
+          "lineHeight": 1,
+          "top": 31.2
+        },
+        "ja": {
+          "top": 31.3,
+          "width": 14.768368000177208,
+          "safeBox": [
+            2.121903741360983,
+            27.8,
+            16.89027174153819,
+            34.1
+          ]
+        }
+      },
+      "fontFeatures": "\"palt\" 1"
+    },
+    {
+      "id": "S08-inscription-6",
+      "scene": "S08",
+      "labelKey": "觀（Vipassana）",
+      "left": 9.506087741449589,
+      "top": 44.05,
+      "width": 14.019741050859471,
+      "size": 2,
+      "sizes": {
+        "en": 1.8,
+        "ja": 2.1
+      },
+      "kind": "paper",
+      "safeBox": [
+        2.496217216019853,
+        40.25,
+        16.515958266879323,
+        47.85
+      ],
+      "languages": {
+        "en": {
+          "lineHeight": 1,
+          "top": 44.3
+        },
+        "ja": {
+          "top": 44.4,
+          "width": 14.768368000177208,
+          "safeBox": [
+            2.121903741360983,
+            40.9,
+            16.89027174153819,
+            47.199999999999996
+          ]
+        }
+      },
+      "fontFeatures": "\"palt\" 1"
+    },
+    {
+      "id": "S08-inscription-7",
+      "scene": "S08",
+      "labelKey": "觀（Vipassana）",
+      "left": 36.728885898458266,
+      "top": 30.95,
+      "width": 19.736528663831294,
+      "size": 2,
+      "sizes": {
+        "en": 1.8,
+        "ja": 2.1
+      },
+      "kind": "paper",
+      "safeBox": [
+        26.86062156654262,
+        27.15,
+        46.59715023037391,
+        34.75
+      ],
+      "languages": {
+        "en": {
+          "lineHeight": 1,
+          "top": 31.2
+        },
+        "ja": {
+          "top": 31.3
+        }
+      }
+    },
+    {
+      "id": "S08-inscription-8",
+      "scene": "S08",
+      "labelKey": "止（Samatha）",
+      "left": 36.728885898458266,
+      "top": 44.05,
+      "width": 19.736528663831294,
+      "size": 2,
+      "sizes": {
+        "en": 1.8,
+        "ja": 2.1
+      },
+      "kind": "paper",
+      "safeBox": [
+        26.86062156654262,
+        40.25,
+        46.59715023037391,
+        47.85
+      ],
+      "languages": {
+        "en": {
+          "lineHeight": 1,
+          "top": 44.3
+        },
+        "ja": {
+          "top": 44.4
+        }
+      }
+    },
+    {
+      "id": "S08-inscription-9",
+      "scene": "S08",
+      "labelKey": "掉亂心",
+      "left": 63.407228092326775,
+      "top": 30.95,
+      "width": 19.736528663831294,
+      "size": 2,
+      "sizes": {
+        "en": 1.8,
+        "ja": 2.1
+      },
+      "kind": "paper",
+      "safeBox": [
+        53.53896376041113,
+        27.15,
+        73.27549242424242,
+        34.75
+      ],
+      "languages": {
+        "en": {
+          "lineHeight": 1,
+          "top": 31.2
+        },
+        "ja": {
+          "top": 31.3
+        }
+      }
+    },
+    {
+      "id": "S08-inscription-10",
+      "scene": "S08",
+      "labelKey": "止（Samatha）",
+      "left": 63.407228092326775,
+      "top": 44.05,
+      "width": 19.736528663831294,
+      "size": 2,
+      "sizes": {
+        "en": 1.8,
+        "ja": 2.1
+      },
+      "kind": "paper",
+      "safeBox": [
+        53.53896376041113,
+        40.25,
+        73.27549242424242,
+        47.85
+      ],
+      "languages": {
+        "en": {
+          "lineHeight": 1,
+          "top": 44.3
+        },
+        "ja": {
+          "top": 44.4
+        }
+      }
+    },
+    {
+      "id": "S08-inscription-11",
+      "scene": "S08",
+      "labelKey": "止（Samatha）",
+      "left": 88.79248737373737,
+      "top": 32.0,
+      "width": 19.055958709906076,
+      "size": 2.3,
+      "sizes": {
+        "en": 1.9,
+        "ja": 2.1
+      },
+      "kind": "glow",
+      "backgroundZone": [
+        79.26450801878433,
+        26,
+        98.32046672869042,
+        38
+      ],
+      "color": "#263c24"
+    },
+    {
+      "id": "S08-inscription-12",
+      "scene": "S08",
+      "labelKey": "觀（Vipassana）",
+      "left": 88.79248737373737,
+      "top": 44.0,
+      "width": 19.055958709906076,
+      "size": 2.3,
+      "sizes": {
+        "en": 1.9,
+        "ja": 2.1
+      },
+      "kind": "glow",
+      "backgroundZone": [
+        79.26450801878433,
+        38,
+        98.32046672869042,
+        50
+      ],
+      "color": "#263c24"
+    }
+  ],
+  "teaching": [
+    {
+      "scene": "S03",
+      "overlayId": "S03-0",
+      "x": 9.601367534999117,
+      "y": 65.2,
+      "width": 13,
+      "languages": {
+        "en": {
+          "fontSizeCqw": 2.6,
+          "width": 16,
+          "x": 6.443522948786108,
+          "y": 65.2
+        },
+        "ja": {
+          "fontSizeCqw": 3.5,
+          "width": 15,
+          "x": 9.165802764486974,
+          "y": 65.2
+        },
+        "zh-Hant": {
+          "shortLandscape": {
+            "y": 64.69
+          }
+        }
+      },
+      "align": "left"
+    },
+    {
+      "scene": "S03",
+      "overlayId": "S03-1",
+      "x": 25.25447647527911,
+      "y": 44.7,
+      "width": 13,
+      "languages": {
+        "en": {
+          "fontSizeCqw": 2.6,
+          "width": 16,
+          "x": 24.37,
+          "y": 44.73
+        },
+        "ja": {
+          "fontSizeCqw": 3.5,
+          "width": 15,
+          "x": 24.818911704766972,
+          "y": 44.7
+        }
+      },
+      "align": "left"
+    },
+    {
+      "scene": "S03",
+      "overlayId": "S03-2",
+      "x": 45.53546110225057,
+      "y": 19.8,
+      "width": 13,
+      "languages": {
+        "en": {
+          "fontSizeCqw": 2.6,
+          "width": 16,
+          "x": 42.513730506822625,
+          "y": 22.3
+        },
+        "ja": {
+          "fontSizeCqw": 3.5,
+          "width": 15,
+          "x": 45.23601032252349,
+          "y": 20.8
+        }
+      },
+      "align": "left"
+    },
+    {
+      "scene": "S03",
+      "overlayId": "S03-3",
+      "x": 64.98,
+      "y": 44.6,
+      "width": 13,
+      "languages": {
+        "en": {
+          "fontSizeCqw": 2.6,
+          "width": 16,
+          "x": 58.87,
+          "y": 45.03
+        },
+        "ja": {
+          "fontSizeCqw": 3.5,
+          "width": 15,
+          "x": 65.24476696792487,
+          "y": 44.6
+        }
+      },
+      "align": "left"
+    },
+    {
+      "scene": "S03",
+      "overlayId": "S03-4",
+      "x": 83.56571012759171,
+      "y": 63.2,
+      "width": 8,
+      "languages": {
+        "en": {
+          "fontSizeCqw": 2.6,
+          "width": 13,
+          "x": 77.22279815700868,
+          "y": 63.2
+        },
+        "ja": {
+          "fontSizeCqw": 3.5,
+          "width": 12,
+          "x": 79.94507797270956,
+          "y": 63.2
+        }
+      },
+      "align": "left"
+    },
+    {
+      "scene": "S04",
+      "overlayId": "S04-0",
+      "x": 26,
+      "y": 27,
+      "width": 48,
+      "languages": {
+        "en": {
+          "fontSizeCqw": 2.8,
+          "x": 12.5,
+          "width": 75
+        },
+        "ja": {
+          "fontSizeCqw": 3.2,
+          "x": 12.5,
+          "width": 75,
+          "y": 28.5
+        }
+      }
+    },
+    {
+      "scene": "S05",
+      "overlayId": "S05-0",
+      "x": 26,
+      "y": 27,
+      "width": 48,
+      "languages": {
+        "en": {
+          "fontSizeCqw": 2.8,
+          "x": 12.5,
+          "width": 75
+        },
+        "ja": {
+          "fontSizeCqw": 3.2,
+          "x": 12.5,
+          "width": 75
+        }
+      }
+    },
+    {
+      "scene": "S06",
+      "overlayId": "S06-0",
+      "x": 26,
+      "y": 27,
+      "width": 48,
+      "languages": {
+        "en": {
+          "fontSizeCqw": 2.8,
+          "x": 12.5,
+          "width": 75
+        },
+        "ja": {
+          "fontSizeCqw": 3.2,
+          "x": 12.5,
+          "width": 75
+        }
+      }
+    },
+    {
+      "scene": "S07",
+      "overlayId": "S07-0",
+      "x": 26,
+      "y": 27,
+      "width": 48,
+      "languages": {
+        "en": {
+          "fontSizeCqw": 2.8,
+          "x": 12.5,
+          "width": 75
+        },
+        "ja": {
+          "fontSizeCqw": 3.2,
+          "x": 12.5,
+          "width": 75
+        }
+      }
+    },
+    {
+      "scene": "S10",
+      "overlayId": "S10-0",
+      "x": 51.5,
+      "y": 81.5,
+      "width": 8.1,
+      "languages": {
+        "en": {
+          "fontSizeCqw": 2.0
+        },
+        "ja": {
+          "fontSizeCqw": 2.0
+        }
+      }
+    },
+    {
+      "scene": "S10",
+      "overlayId": "S10-1",
+      "x": 59.9,
+      "y": 81.5,
+      "width": 8.1,
+      "languages": {
+        "en": {
+          "fontSizeCqw": 2.0
+        },
+        "ja": {
+          "fontSizeCqw": 2.0
+        }
+      }
+    },
+    {
+      "scene": "S10",
+      "overlayId": "S10-2",
+      "x": 68.2,
+      "y": 81.5,
+      "width": 8.1,
+      "languages": {
+        "en": {
+          "fontSizeCqw": 2.0
+        },
+        "ja": {
+          "fontSizeCqw": 2.0
+        }
+      }
+    }
+  ],
+  "panelPolygons": {
+    "S04": {
+      "coordinateBasis": "wide-percent",
+      "panels": {
+        "p1": [
+          [
+            0,
+            0
+          ],
+          [
+            30.3,
+            0
+          ],
+          [
+            30.3,
+            100
+          ],
+          [
+            0,
+            100
+          ]
+        ],
+        "p2": [
+          [
+            30.3,
+            0
+          ],
+          [
+            50.0,
+            0
+          ],
+          [
+            50.0,
+            100
+          ],
+          [
+            30.3,
+            100
+          ]
+        ],
+        "p3": [
+          [
+            50.0,
+            0
+          ],
+          [
+            69.6,
+            0
+          ],
+          [
+            69.6,
+            100
+          ],
+          [
+            50.0,
+            100
+          ]
+        ],
+        "p4": [
+          [
+            69.6,
+            0
+          ],
+          [
+            100,
+            0
+          ],
+          [
+            100,
+            100
+          ],
+          [
+            69.6,
+            100
+          ]
+        ]
+      }
+    },
+    "S05": {
+      "coordinateBasis": "wide-percent",
+      "panels": {
+        "p1": [
+          [
+            0,
+            0
+          ],
+          [
+            30.3,
+            0
+          ],
+          [
+            30.3,
+            100
+          ],
+          [
+            0,
+            100
+          ]
+        ],
+        "p2": [
+          [
+            30.3,
+            0
+          ],
+          [
+            50.0,
+            0
+          ],
+          [
+            50.0,
+            100
+          ],
+          [
+            30.3,
+            100
+          ]
+        ],
+        "p3": [
+          [
+            50.0,
+            0
+          ],
+          [
+            69.6,
+            0
+          ],
+          [
+            69.6,
+            100
+          ],
+          [
+            50.0,
+            100
+          ]
+        ],
+        "p4": [
+          [
+            69.6,
+            0
+          ],
+          [
+            100,
+            0
+          ],
+          [
+            100,
+            100
+          ],
+          [
+            69.6,
+            100
+          ]
+        ]
+      }
+    },
+    "S06": {
+      "coordinateBasis": "wide-percent",
+      "panels": {
+        "p1": [
+          [
+            0,
+            0
+          ],
+          [
+            30.3,
+            0
+          ],
+          [
+            30.3,
+            100
+          ],
+          [
+            0,
+            100
+          ]
+        ],
+        "p2": [
+          [
+            30.3,
+            0
+          ],
+          [
+            50.0,
+            0
+          ],
+          [
+            50.0,
+            100
+          ],
+          [
+            30.3,
+            100
+          ]
+        ],
+        "p3": [
+          [
+            50.0,
+            0
+          ],
+          [
+            69.6,
+            0
+          ],
+          [
+            69.6,
+            100
+          ],
+          [
+            50.0,
+            100
+          ]
+        ],
+        "p4": [
+          [
+            69.6,
+            0
+          ],
+          [
+            100,
+            0
+          ],
+          [
+            100,
+            100
+          ],
+          [
+            69.6,
+            100
+          ]
+        ]
+      }
+    },
+    "S10": {
+      "coordinateBasis": "wide-percent",
+      "panels": {
+        "p1": [
+          [
+            0,
+            0
+          ],
+          [
+            30.3,
+            0
+          ],
+          [
+            30.3,
+            100
+          ],
+          [
+            0,
+            100
+          ]
+        ],
+        "p2": [
+          [
+            30.3,
+            0
+          ],
+          [
+            50,
+            0
+          ],
+          [
+            50,
+            100
+          ],
+          [
+            30.3,
+            100
+          ]
+        ],
+        "p3": [
+          [
+            50,
+            0
+          ],
+          [
+            69.6,
+            0
+          ],
+          [
+            69.6,
+            100
+          ],
+          [
+            50,
+            100
+          ]
+        ],
+        "p4": [
+          [
+            69.6,
+            0
+          ],
+          [
+            100,
+            0
+          ],
+          [
+            100,
+            100
+          ],
+          [
+            69.6,
+            100
+          ]
+        ]
+      }
+    },
+    "S11": {
+      "coordinateBasis": "wide-percent",
+      "panels": {
+        "p1": [
+          [
+            0,
+            0
+          ],
+          [
+            37.8,
+            0
+          ],
+          [
+            37.8,
+            100
+          ],
+          [
+            0,
+            100
+          ]
+        ],
+        "p2": [
+          [
+            37.8,
+            0
+          ],
+          [
+            62.2,
+            0
+          ],
+          [
+            62.2,
+            100
+          ],
+          [
+            37.8,
+            100
+          ]
+        ],
+        "p3": [
+          [
+            62.2,
+            0
+          ],
+          [
+            100,
+            0
+          ],
+          [
+            100,
+            100
+          ],
+          [
+            62.2,
+            100
+          ]
+        ]
+      }
+    },
+    "S07": {
+      "coordinateBasis": "wide-percent",
+      "panels": {
+        "p1": [
+          [
+            0,
+            0
+          ],
+          [
+            30.3,
+            0
+          ],
+          [
+            30.3,
+            100
+          ],
+          [
+            0,
+            100
+          ]
+        ],
+        "p2": [
+          [
+            30.3,
+            0
+          ],
+          [
+            50,
+            0
+          ],
+          [
+            50,
+            100
+          ],
+          [
+            30.3,
+            100
+          ]
+        ],
+        "p3": [
+          [
+            50,
+            0
+          ],
+          [
+            69.6,
+            0
+          ],
+          [
+            69.6,
+            100
+          ],
+          [
+            50,
+            100
+          ]
+        ],
+        "p4": [
+          [
+            69.6,
+            0
+          ],
+          [
+            100,
+            0
+          ],
+          [
+            100,
+            100
+          ],
+          [
+            69.6,
+            100
+          ]
+        ]
+      }
+    },
+    "S08": {
+      "coordinateBasis": "wide-percent",
+      "panels": {
+        "p1": [
+          [
+            0,
+            0
+          ],
+          [
+            30.3,
+            0
+          ],
+          [
+            30.3,
+            100
+          ],
+          [
+            0,
+            100
+          ]
+        ],
+        "p2": [
+          [
+            30.3,
+            0
+          ],
+          [
+            50,
+            0
+          ],
+          [
+            50,
+            100
+          ],
+          [
+            30.3,
+            100
+          ]
+        ],
+        "p3": [
+          [
+            50,
+            0
+          ],
+          [
+            69.6,
+            0
+          ],
+          [
+            69.6,
+            100
+          ],
+          [
+            50,
+            100
+          ]
+        ],
+        "p4": [
+          [
+            69.6,
+            0
+          ],
+          [
+            100,
+            0
+          ],
+          [
+            100,
+            100
+          ],
+          [
+            69.6,
+            100
+          ]
+        ]
+      }
+    }
+  }
+}

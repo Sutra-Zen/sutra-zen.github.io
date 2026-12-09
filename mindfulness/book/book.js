@@ -386,6 +386,7 @@ function restoreOwnedCaptionViewport(){
  ownedCaptionStyles.clear();ownedCaptionElement=null;
 }
 function syncOwnedCaptionViewport(){
+ if(pages[current]?.scene==='S19'){restoreOwnedCaptionViewport();syncS19CaptionViewport();return;}restoreS19CaptionViewport();
  let parentDocument;try{if(window.parent===window)return;parentDocument=window.parent.document;}catch{return;}
  const scene=pages[current]?.scene,landscape=innerWidth>innerHeight,short=landscape&&innerHeight<=380;
  const foreign=activeLang==='en'&&['S01','S11','S12','S18','S20'].includes(scene)||activeLang==='ja'&&['S15','S20'].includes(scene);
@@ -427,6 +428,98 @@ function syncSummaryReadingCard(){
 new MutationObserver(()=>{queueDocumentControlSpace();}).observe(scenePanel,{childList:true,subtree:true,attributes:true,attributeFilter:['class','hidden']});
 try{if(window.parent!==window){const caption=window.parent.document.getElementById('ag-caption-content');if(caption){const observer=new MutationObserver(()=>queueDocumentControlSpace());observer.observe(caption,{childList:true,subtree:true,attributes:true,attributeFilter:['style','class','hidden']});parentControlObservers.push(observer);}}}catch{}
 window.addEventListener('pagehide',restoreOwnedCaptionViewport);
+// Keep S19 narration in its existing full-size scroll host only when its
+// visible lines would cover the sleeping monster; clear iPad cues stay natural.
+const s19CaptionStyles=new Map();let s19CaptionElement=null,s19CaptionHadStyle=false,s19CaptionMode='',s19ObservedCue='',s19CaptionCue='',s19CaptionScroll=0,s19CaptionLaneKey='',s19CaptionTabindex=null;
+function s19CaptionKeydown(event){if(event.currentTarget===s19CaptionElement&&['PageUp','PageDown'].includes(event.key))event.stopPropagation();}
+function restoreS19CaptionViewport(){
+ if(s19CaptionElement)for(const[name,saved]of s19CaptionStyles){if(saved.value)s19CaptionElement.style.setProperty(name,saved.value,saved.priority);else s19CaptionElement.style.removeProperty(name);}
+ if(s19CaptionElement){s19CaptionElement.removeEventListener('keydown',s19CaptionKeydown);if(s19CaptionTabindex?.present)s19CaptionElement.setAttribute('tabindex',s19CaptionTabindex.value);else s19CaptionElement.removeAttribute('tabindex');}
+ if(s19CaptionElement)s19CaptionElement.scrollTop=s19CaptionCue===String(current)?s19CaptionScroll:0;
+ if(s19CaptionElement&&!s19CaptionHadStyle&&!s19CaptionElement.style.length)s19CaptionElement.removeAttribute('style');s19CaptionStyles.clear();s19CaptionElement=null;s19CaptionMode='';s19CaptionCue='';s19CaptionLaneKey='';s19CaptionTabindex=null;
+}
+function ownS19CaptionViewport(host,mode){
+ if(s19CaptionElement&&(s19CaptionElement!==host||s19CaptionMode!==mode))restoreS19CaptionViewport();
+ if(!s19CaptionElement){s19CaptionElement=host;s19CaptionHadStyle=host.hasAttribute('style');s19CaptionCue=String(current);s19CaptionScroll=host.scrollTop;s19CaptionTabindex={present:host.hasAttribute('tabindex'),value:host.getAttribute('tabindex')};host.setAttribute('tabindex','0');host.addEventListener('keydown',s19CaptionKeydown);for(const name of['position','left','right','top','width','margin','max-height','overflow-y','overscroll-behavior'])s19CaptionStyles.set(name,{value:host.style.getPropertyValue(name),priority:host.style.getPropertyPriority(name)});}s19CaptionMode=mode;
+}
+function syncS19HindranceCaptionLane(parentDocument,host){
+ const active=parentDocument.body.dataset.pure!=='true'&&innerWidth>innerHeight&&scenePanel.classList.contains('has-wide-art')&&!wideArt.hidden;
+ if(!active||!host?.getClientRects().length){restoreS19CaptionViewport();return;}
+ const laneKey=[current,innerWidth,innerHeight,activeLang,host.textContent].join('|');if(s19CaptionMode==='hindrance-quiet-upper-lane'&&s19CaptionLaneKey!==laneKey)restoreS19CaptionViewport();
+ const band=parentDocument.getElementById('ag-caption-band'),back=parentDocument.getElementById('ag-reader-back'),sloth=[45.1,2.5,8.9,18.2];if(!band||!back?.getClientRects().length||!sloth){restoreS19CaptionViewport();return;}
+ const frame=window.frameElement.getBoundingClientRect(),wide=wideArt.getBoundingClientRect(),bandStyle=parent.getComputedStyle(band),style=parent.getComputedStyle(host),bodyStyle=parent.getComputedStyle(host.querySelector('p')||host),line=parseFloat(bodyStyle.lineHeight)||parseFloat(bodyStyle.fontSize)*1.4;
+ const left=back.getBoundingClientRect().right+8,right=frame.left+wide.left+sloth[0]/100*wide.width-8,top=band.getBoundingClientRect().top+(parseFloat(bandStyle.paddingTop)||0),padding=(parseFloat(style.paddingTop)||0)+(parseFloat(style.paddingBottom)||0),border=(parseFloat(style.borderTopWidth)||0)+(parseFloat(style.borderBottomWidth)||0),height=line+(style.boxSizing==='border-box'?padding+border:0);
+ if(right<=left||!Number.isFinite(height)){restoreS19CaptionViewport();return;}
+ if(innerHeight>520&&!(s19CaptionMode==='hindrance-quiet-upper-lane'&&s19CaptionLaneKey===laneKey)){
+  const box=host.getBoundingClientRect(),sleepy={left:frame.left+wide.left+sloth[0]/100*wide.width,top:frame.top+wide.top+sloth[1]/100*wide.height};sleepy.right=sleepy.left+sloth[2]/100*wide.width;sleepy.bottom=sleepy.top+sloth[3]/100*wide.height;
+  const pieces=[],walker=parentDocument.createTreeWalker(host,NodeFilter.SHOW_TEXT);while(walker.nextNode()){if(!walker.currentNode.data.trim())continue;const range=parentDocument.createRange();range.selectNodeContents(walker.currentNode);for(const r of range.getClientRects())if(r.width&&r.height&&r.bottom>box.top&&r.top<box.bottom)pieces.push(r);}
+  const firstTop=Math.min(...pieces.map(r=>r.top)),touches=pieces.some(r=>r.top>firstTop+line*.5&&Math.min(r.right,sleepy.right)>Math.max(r.left,sleepy.left)&&Math.min(r.bottom,sleepy.bottom)>Math.max(r.top,sleepy.top));if(!touches){restoreS19CaptionViewport();return;}
+ }
+ ownS19CaptionViewport(host,'hindrance-quiet-upper-lane');s19CaptionLaneKey=laneKey;
+ const values={'position':'fixed','left':left.toFixed(3)+'px','right':'auto','top':top.toFixed(3)+'px','width':(right-left).toFixed(3)+'px','margin':'0px','max-height':height.toFixed(3)+'px','overflow-y':'auto','overscroll-behavior':'contain'};for(const[name,value]of Object.entries(values))if(host.style.getPropertyValue(name)!==value)host.style.setProperty(name,value);
+}
+function syncS19CaptionViewport(){
+ let parentDocument;try{if(parent===window){restoreS19CaptionViewport();return;}parentDocument=parent.document;}catch{restoreS19CaptionViewport();return;}
+ const host=parentDocument.getElementById('ag-caption-content'),cue=String(current);
+ if(s19ObservedCue!==cue){if(s19CaptionElement&&s19CaptionCue!==cue)restoreS19CaptionViewport();if(host&&pages[current]?.scene==='S19')host.scrollTop=0;s19ObservedCue=cue;}
+ if(pages[current]?.scene!=='S19'){restoreS19CaptionViewport();return;}
+ syncS19HindranceCaptionLane(parentDocument,host);
+}
+window.addEventListener('pagehide',restoreS19CaptionViewport);
+
+// The decoded S19 plate owns its reviewed image-relative labels. Link the
+// coordinator's translation to its live variables, then cancel only that shift.
+// This also handles a reset that clears the variables after a numeric translate.
+(() => {
+ const linked=new Map(),observers=[],syntax=document.createElement('span').style;
+ syntax.setProperty('translate','var(--reader-label-shift-x, 0px) var(--reader-label-shift-y, 0px)');
+ const live=syntax.getPropertyValue('translate'),style=document.createElement('style');
+ style.id='mindfulness-s19-derived-placement';style.disabled=true;
+ style.textContent='.page[data-scene="S19"] .scene.has-wide-art #art-overlays > .art-overlay{transform:translate(calc(0px - var(--reader-label-shift-x,0px)),calc(0px - var(--reader-label-shift-y,0px))) !important;}';
+ document.head.append(style);
+ let queued=false;
+ function restore(){
+  style.disabled=true;
+  for(const[e,r]of linked){
+   if(e.style.getPropertyValue('translate')===live&&e.style.getPropertyPriority('translate')==='important'){
+    if(r.value)e.style.setProperty('translate',r.value,r.priority);else e.style.removeProperty('translate');
+   }
+   if(!r.hadStyle&&!e.style.length)e.removeAttribute('style');
+  }
+  linked.clear();
+ }
+ function sync(){
+  let pure=false;try{pure=parent!==window&&parent.location.origin===location.origin&&parent.document.body.dataset.pure==='true';}catch{}
+  const active=pages[current]?.scene==='S19'&&scenePanel.classList.contains('has-wide-art')&&!wideArt.hidden&&wideArt.complete&&wideArt.naturalWidth>0&&!pure;
+  if(!active){restore();return;}
+  style.disabled=false;
+  const layer=$('#art-overlays');
+  for(const[e,r]of linked)if(!e.isConnected||!layer.contains(e)){
+   if(e.style.getPropertyValue('translate')===live&&e.style.getPropertyPriority('translate')==='important'){
+    if(r.value)e.style.setProperty('translate',r.value,r.priority);else e.style.removeProperty('translate');
+   }
+   linked.delete(e);
+  }
+  for(const e of layer.children){
+   if(!e.classList.contains('art-overlay'))continue;
+   if(!linked.has(e))linked.set(e,{value:e.style.getPropertyValue('translate'),priority:e.style.getPropertyPriority('translate'),hadStyle:e.hasAttribute('style')});
+   if(e.style.getPropertyValue('translate')!==live||e.style.getPropertyPriority('translate')!=='important')e.style.setProperty('translate',live,'important');
+  }
+ }
+ function schedule(){if(queued)return;queued=true;requestAnimationFrame(()=>{queued=false;sync();});}
+ function cleanup(){for(const o of observers)o.disconnect();observers.length=0;restore();}
+ function reconnect(){
+  cleanup();
+  const scene=new MutationObserver(schedule);scene.observe(document.querySelector('.page'),{attributes:true,attributeFilter:['data-scene','class'],childList:true,subtree:true});observers.push(scene);
+  const image=new MutationObserver(schedule);image.observe(wideArt,{attributes:true,attributeFilter:['src','hidden']});observers.push(image);
+  const labels=new MutationObserver(schedule);labels.observe($('#art-overlays'),{attributes:true,attributeFilter:['style'],childList:true,subtree:true});observers.push(labels);
+  try{if(parent!==window&&parent.location.origin===location.origin){const mode=new MutationObserver(()=>{schedule();if(pages[current]?.scene==='S19')queueDocumentControlSpace();});mode.observe(parent.document.body,{attributes:true,attributeFilter:['data-pure']});observers.push(mode);}}catch{}
+  schedule();
+ }
+ wideArt.addEventListener('error',schedule);window.addEventListener('resize',schedule);window.visualViewport?.addEventListener('resize',schedule);
+ window.addEventListener('pagehide',cleanup);window.addEventListener('pageshow',reconnect);document.fonts.ready.then(schedule);reconnect();
+})();
+
 // Book-owned, finite responsive control exceptions. No art, words, or fonts move.
 (() => {
   const owned=new Map(),observers=[];
@@ -437,6 +530,7 @@ window.addEventListener('pagehide',restoreOwnedCaptionViewport);
     for(const[element,record]of owned){
       for(const[name,[value,priority]]of Object.entries(record.properties)){if(value)element.style.setProperty(name,value,priority);else element.style.removeProperty(name);}
       if(!record.hadStyle&&!element.style.length)element.removeAttribute('style');
+      if(record.bookResponsive){if(record.bookResponsive.present)element.setAttribute('data-book-responsive-control',record.bookResponsive.value);else element.removeAttribute('data-book-responsive-control');}
       delete element.dataset.mindfulnessResponsiveControl;
     }
     owned.clear();
@@ -448,10 +542,42 @@ window.addEventListener('pagehide',restoreOwnedCaptionViewport);
     for(const[name,value]of Object.entries(properties))element.style.setProperty(name,value);
     element.dataset.mindfulnessResponsiveControl=JSON.stringify({scene:page.dataset.scene,dx,dy});
   }
+  const S19_CONTROL_PLANS={"phone":{"prev":{"v":[-5.9,-7.2]},"next":{"v":[6,30.5]}},"ipad":{"prev":{"v":[0,0],"mode":"transparent-44"},"next":{"v":[12,50.2],"mode":"opaque-44"}},"short-landscape":{"prev":{"v":[0.7,55.9],"mode":"transparent-44"},"next":{"v":[4,34.6],"mode":"transparent-44"}}};
+  function rememberS19(element,names){
+    let record=owned.get(element);
+    if(!record){record={hadStyle:element.hasAttribute('style'),properties:{},bookResponsive:{present:element.hasAttribute('data-book-responsive-control'),value:element.getAttribute('data-book-responsive-control')}};owned.set(element,record);}
+    for(const name of names)if(!Object.hasOwn(record.properties,name))record.properties[name]=[element.style.getPropertyValue(name),element.style.getPropertyPriority(name)];
+  }
+  function applyS19Controls(host){
+    if(innerHeight>innerWidth){
+      const offset=window.frameElement.getBoundingClientRect(),art=wide.getBoundingClientRect(),top=offset.top+art.bottom+8;
+      for(const side of['prev','next']){const e=host.getElementById('ag-'+side);if(!e||e.hidden||e.classList.contains('is-finish')||!e.getClientRects().length)continue;const r=e.getBoundingClientRect(),dy=top-r.top;if(top<0||top+r.height>parent.innerHeight)continue;const baseTotalY=(r.top+r.bottom)/2-parent.innerHeight/2;rememberS19(e,['translate']);e.style.setProperty('translate','0px '+dy.toFixed(3)+'px');e.dataset.bookResponsiveControl=JSON.stringify({scene:'S19',profile:'portrait-native-flow',dx:0,dy,baseTotalY,totalDy:baseTotalY+dy,imageBottom:top-8,reason:'portrait-below-complete-image'});}return;
+    }
+    const profile=innerHeight<=380?'short-landscape':innerHeight<=520?'phone':'ipad';
+    const plans=S19_CONTROL_PLANS,plan=plans[profile];
+    const offset=window.frameElement.getBoundingClientRect(),plate=wide.getBoundingClientRect(),guards={prev:[14.9,29.5,16.2,34.1],next:[68.8,30,15.3,32]};
+    const intersects=(a,b)=>Math.min(a.right,b.right)-Math.max(a.left,b.left)>.2&&Math.min(a.bottom,b.bottom)-Math.max(a.top,b.top)>.2;
+    for(const[side,spec]of Object.entries(plan)){
+      const e=host.getElementById('ag-'+side);if(!e||e.hidden||e.classList.contains('is-finish')||!e.getClientRects().length)continue;
+      const r=e.getBoundingClientRect(),sharedName='--ag-'+side+'-shift-y',sharedY=parseFloat(e.style.getPropertyValue(sharedName))||0,b=guards[side],a={left:offset.left+plate.left+b[0]/100*plate.width,top:offset.top+plate.top+b[1]/100*plate.height};a.right=a.left+b[2]/100*plate.width;a.bottom=a.top+b[3]/100*plate.height;
+      if(!intersects(a,r))continue;
+      const[dx,dy]=spec.v,mode=spec.mode||'native',cs=parent.getComputedStyle(e),nativeRailX=cs.left!=='auto'?parseFloat(cs.left)+r.width/2:parent.innerWidth-parseFloat(cs.right)-r.width/2,nativeSize=[r.width,r.height],baseTotalY=(r.top+r.bottom)/2-parent.innerHeight/2;
+      if(Math.hypot(dx,dy)>64)throw Error('Mindfulness S19 arrow exceeded landscape64px.');rememberS19(e,['translate']);
+      if(mode!=='native'){
+        const properties={'width':'44px','min-width':'44px','max-width':'44px','height':'44px','min-height':'44px','max-height':'44px','padding':'0px','box-sizing':'border-box','font-size':cs.fontSize,'line-height':cs.lineHeight,'font-weight':cs.fontWeight,'font-family':cs.fontFamily};
+        if(mode==='transparent-44')Object.assign(properties,{'border':'0px none transparent','background':'transparent','box-shadow':'none','backdrop-filter':'none','-webkit-backdrop-filter':'none'});
+        rememberS19(e,Object.keys(properties));for(const[name,value]of Object.entries(properties))e.style.setProperty(name,value,'important');
+      }
+      const sized=e.getBoundingClientRect(),resizeDx=(sized.left+sized.right-r.left-r.right)/2,ownX=dx-((sized.left+sized.right)/2-nativeRailX),ownY=dy-((sized.top+sized.bottom)/2-parent.innerHeight/2);
+      const liveY='calc('+(dy-((sized.top+sized.bottom)/2-parent.innerHeight/2-sharedY))+'px - var('+sharedName+', 0px))';e.style.setProperty('translate',ownX+'px '+liveY);e.dataset.bookResponsiveControl=JSON.stringify({scene:'S19',profile,mode,nativeRailCenter:[nativeRailX,parent.innerHeight/2],nativeSize,dx:ownX,dy:ownY,baseTotalY,resizeDx,totalDx:dx,totalDy:dy,liveY,reason:'measured-complete-monsters-and-glyph-clearance'});
+    }
+  }
+
   function apply(){
     restore();let host=null;
     try{const url=new URL(parent.location.href);if(parent!==window&&url.origin===location.origin&&url.pathname.endsWith('/game_antigravity/reader.html')&&url.searchParams.get('book')==='mindfulness')host=parent.document;}catch{}
     if(!host||host.body.dataset.pure==='true'||wide.hidden||!wide.complete||!wide.naturalWidth)return;
+    if(page.dataset.scene==='S19'){if(document.querySelector('.scene').classList.contains('has-wide-art'))applyS19Controls(host);return;}
     const scene=page.dataset.scene,portrait=innerHeight>innerWidth&&innerWidth<600,short=innerWidth>=720&&innerWidth>innerHeight&&innerHeight<=380;
     const lang=window.MINDFULNESS_I18N?.resolveLang?.()||document.documentElement.lang;
     const shift=(id,x,y,extra={})=>write(host.getElementById(id),{translate:x+'px '+y+'px',...extra},[x,y]);
@@ -473,7 +599,7 @@ window.addEventListener('pagehide',restoreOwnedCaptionViewport);
     const picture=new MutationObserver(schedule);picture.observe(wide,{attributes:true,attributeFilter:['hidden','src']});observers.push(picture);
     try{if(parent!==window&&parent.location.origin===location.origin){
       const mode=new MutationObserver(schedule);mode.observe(parent.document.body,{attributes:true,attributeFilter:['data-pure']});observers.push(mode);
-      for(const id of ['ag-prev','ag-next','ag-auto-toggle']){const control=parent.document.getElementById(id);if(!control)continue;const size=new ResizeObserver(schedule);size.observe(control);observers.push(size);const state=new MutationObserver(schedule);state.observe(control,{attributes:true,attributeFilter:['class','hidden','disabled'],childList:true,subtree:true});observers.push(state);}
+      for(const id of ['ag-prev','ag-next','ag-auto-toggle']){const control=parent.document.getElementById(id);if(!control)continue;const size=new ResizeObserver(schedule);size.observe(control);observers.push(size);const sharedName=id==='ag-prev'?'--ag-prev-shift-y':id==='ag-next'?'--ag-next-shift-y':null;let lastShared=sharedName?control.style.getPropertyValue(sharedName):'';const state=new MutationObserver(changes=>{const value=sharedName?control.style.getPropertyValue(sharedName):'',changed=value!==lastShared;lastShared=value;if(changes.some(change=>change.attributeName!=='style')||(changed&&page.dataset.scene==='S19'))schedule();});state.observe(control,{attributes:true,attributeFilter:['class','hidden','disabled','style'],childList:true,subtree:true});observers.push(state);}
       parent.document.fonts.ready.then(schedule);
     }}catch{}
     schedule();

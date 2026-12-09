@@ -1,0 +1,917 @@
+{
+  "schema": 2,
+  "bookId": "right-effort",
+  "bookNumber": 9,
+  "result": "pass",
+  "generatedAt": "2026-12-09T07:03:19.199143+00:00",
+  "baselineCommit": "cd3231019d0c07732211f392c6abb072d3c9e7ab",
+  "totalSteps": 81,
+  "languages": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+  ],
+  "uniqueWideIllustrations": 9,
+  "originalContent": "Original book-data.js, panel-focus-data.js, original images, every Traditional Chinese word, punctuation, quotation, paragraph and relative source link are preserved. Traditional Chinese retains the native page array by reference; all four editions have the same authored reading/progress structure.",
+  "artwork": {
+    "deliveryDimensions": [
+      2612,
+      1080
+    ],
+    "newlyRedrawn": 9,
+    "existingFiveHindrancesReusedExactly": false,
+    "nativeResolutionAndEncoding": "Native generated PNG dimensions, integer crop, Lanczos resize and progressive JPEG90/4:4:4 delivery are disclosed per image in artwork-provenance.json. The delivery dimensions are not claimed to be native generation dimensions or lossless JPEG.",
+    "centralComposition": "Main heads, hands and teaching story remain in the centered original-aspect view; environmental wings extend the panorama. Source-bound contour review distinguishes essential story from explicitly documented decorative extensions.",
+    "bitReconstructionAndRootVisualReview": {
+      "path": "external-artifact:right-effort-anapana-multilingual/art-proof.json",
+      "SHA256": "93375b96a81d3a0d3b4f0f76327b6a4cb0c4c6e57a01f7dc3ef9013f1e80cc68",
+      "result": "pass"
+    },
+    "selectedSceneEvidence": [
+      {
+        "book": "right-effort",
+        "scene": "S01",
+        "result": "pass",
+        "kind": "new whole-scene imagegen redraw",
+        "SHA256": "4c1af02aad989364827e14b1303272f0c5340beb4d57d035ee6eada2a83962f6",
+        "bytes": 1468014,
+        "nativeSize": [
+          1951,
+          806
+        ],
+        "nativeSHA256": "16c94f2c63f52f226772ed65990711e68aad226eeb49d87a6797d22348631a8f",
+        "cropBox": [
+          1,
+          0,
+          1950,
+          806
+        ],
+        "deliveryDimensions": [
+          2612,
+          1080
+        ],
+        "recipeArtifact": "right-effort/art/S01-r1.recipe.json",
+        "recipeSHA256": "ad3ece3f0ba5cb86e17460c5f534d4a884adbdafa7724116a2b7e16bcf605fc9",
+        "bitExactJPEGReconstruction": true,
+        "rootAcceptedCurrentSHA": true
+      },
+      {
+        "book": "right-effort",
+        "scene": "S02",
+        "result": "pass",
+        "kind": "new whole-scene imagegen redraw",
+        "SHA256": "d984e28cf9eb8cd38efd7603687ca8ebc79c45771c0ac8a636927ae5c4e5c065",
+        "bytes": 1293671,
+        "nativeSize": [
+          1951,
+          806
+        ],
+        "nativeSHA256": "5690ec43115b56c40a0bf11c5c9577893f1e30a5c9db428a80ef99e79756bcba",
+        "cropBox": [
+          1,
+          0,
+          1950,
+          806
+        ],
+        "deliveryDimensions": [
+          2612,
+          1080
+        ],
+        "recipeArtifact": "right-effort/art/S02-r3.recipe.json",
+        "recipeSHA256": "99499d06c9fb0404dfdfa445c8b4560499b84ef1bd3d6fd09ae48cf15df7b7b1",
+        "bitExactJPEGReconstruction": true,
+        "rootAcceptedCurrentSHA": true
+      },
+      {
+        "book": "right-effort",
+        "scene": "S03",
+        "result": "pass",
+        "kind": "new whole-scene imagegen redraw",
+        "SHA256": "dad539d7861d6b58f685f51df08025079f3aff37a1ca921bd06f7734213f89be",
+        "bytes": 1131522,
+        "nativeSize": [
+          1950,
+          807
+        ],
+        "nativeSHA256": "24eacc1394fc601797ab1d03722f6ac51172d7b043fe0295c99b2b884bddbe26",
+        "cropBox": [
+          0,
+          0,
+          1950,
+          806
+        ],
+        "deliveryDimensions": [
+          2612,
+          1080
+        ],
+        "recipeArtifact": "right-effort/art/S03-r30.recipe.json",
+        "recipeSHA256": "18dc1f409720faad7dd31f909d6f4af39bac94e6479ae5f4c9f7432d7a7221bf",
+        "bitExactJPEGReconstruction": true,
+        "rootAcceptedCurrentSHA": true
+      },
+      {
+        "book": "right-effort",
+        "scene": "S04",
+        "result": "pass",
+        "kind": "new whole-scene imagegen redraw",
+        "SHA256": "84c93d93d850ad24a381b3821d84101eea04e3196aaf0e68e0887a3e18bee428",
+        "bytes": 1523377,
+        "nativeSize": [
+          1951,
+          806
+        ],
+        "nativeSHA256": "67319dcaa2fec5f0e57dff23c6ce11341d00a12048e5c652b1ce00a0c3fa2c16",
+        "cropBox": [
+          1,
+          0,
+          1950,
+          806
+        ],
+        "deliveryDimensions": [
+          2612,
+          1080
+        ],
+        "recipeArtifact": "right-effort/art/S04-r2.recipe.json",
+        "recipeSHA256": "6c786141d4a4ff18282935a934495d19686a0368b546f99f4d795ff4bc775c52",
+        "bitExactJPEGReconstruction": true,
+        "rootAcceptedCurrentSHA": true
+      },
+      {
+        "book": "right-effort",
+        "scene": "S05",
+        "result": "pass",
+        "kind": "new whole-scene imagegen redraw",
+        "SHA256": "51919cee9c1fd1c3e3e8d9ffafc6f7406fb16974568d411a3f24f657091cfe7f",
+        "bytes": 1345753,
+        "nativeSize": [
+          1951,
+          806
+        ],
+        "nativeSHA256": "660fec8c99b839b043ec3fc21b455a0c176845e4c2a5c23373033fe16adec161",
+        "cropBox": [
+          1,
+          0,
+          1950,
+          806
+        ],
+        "deliveryDimensions": [
+          2612,
+          1080
+        ],
+        "recipeArtifact": "right-effort/art/S05-r2.recipe.json",
+        "recipeSHA256": "cde688ee174e90682bf2a004ae764cc97d322c8d8c692127432ec12b6cd2c9ff",
+        "bitExactJPEGReconstruction": true,
+        "rootAcceptedCurrentSHA": true
+      },
+      {
+        "book": "right-effort",
+        "scene": "S06",
+        "result": "pass",
+        "kind": "new whole-scene imagegen redraw",
+        "SHA256": "74779dbec9480373a7ee1b5fd568097927828a857b49c021c58988a9e0ddbc92",
+        "bytes": 1446557,
+        "nativeSize": [
+          1951,
+          806
+        ],
+        "nativeSHA256": "c02cb209035f8d512b8c657501f651704b3780367bb7b4dd80b513d909f25b4f",
+        "cropBox": [
+          1,
+          0,
+          1950,
+          806
+        ],
+        "deliveryDimensions": [
+          2612,
+          1080
+        ],
+        "recipeArtifact": "right-effort/art/S06-r1.recipe.json",
+        "recipeSHA256": "774d4be3b09ee2b91c8a077a37bcc48811639700485aae1df9ba4ddc0c1774d8",
+        "bitExactJPEGReconstruction": true,
+        "rootAcceptedCurrentSHA": true
+      },
+      {
+        "book": "right-effort",
+        "scene": "S07",
+        "result": "pass",
+        "kind": "new whole-scene imagegen redraw",
+        "SHA256": "6e79d56ee523fedff69ecf6a6807bce9b92848c19e5f1d09079dacbfd46c1d17",
+        "bytes": 1294885,
+        "nativeSize": [
+          1951,
+          806
+        ],
+        "nativeSHA256": "c5928305a1391bdc9198933702bf741d1b9177c12742b33e8d7b65dd08c57c71",
+        "cropBox": [
+          1,
+          0,
+          1950,
+          806
+        ],
+        "deliveryDimensions": [
+          2612,
+          1080
+        ],
+        "recipeArtifact": "right-effort/art/S07-r12.recipe.json",
+        "recipeSHA256": "85b801500d9bf887602def5468f3e910d82c192270b508f8aca88fc0a3a98db9",
+        "bitExactJPEGReconstruction": true,
+        "rootAcceptedCurrentSHA": true
+      },
+      {
+        "book": "right-effort",
+        "scene": "S08",
+        "result": "pass",
+        "kind": "new whole-scene imagegen redraw",
+        "SHA256": "6b43c60c6c2bcba61bf0c343aab11fa1df66c89455435d09eeaf43a717496673",
+        "bytes": 1415592,
+        "nativeSize": [
+          1951,
+          806
+        ],
+        "nativeSHA256": "07221fec85aafc95cfcb059f107a3421189412b49b0299568d422c7168a39188",
+        "cropBox": [
+          1,
+          0,
+          1950,
+          806
+        ],
+        "deliveryDimensions": [
+          2612,
+          1080
+        ],
+        "recipeArtifact": "right-effort/art/S08-r1.recipe.json",
+        "recipeSHA256": "b56cf0eb350d0ae8dd9fd03186730b232f1040c3a609ded7cb44681c426ab655",
+        "bitExactJPEGReconstruction": true,
+        "rootAcceptedCurrentSHA": true
+      },
+      {
+        "book": "right-effort",
+        "scene": "S09",
+        "result": "pass",
+        "kind": "new whole-scene imagegen redraw",
+        "SHA256": "c93377571e6b58bd88feb3c432a8fb926a1d609a92f7eb1d6fb945b7ef12e3b1",
+        "bytes": 1515192,
+        "nativeSize": [
+          1950,
+          807
+        ],
+        "nativeSHA256": "79ba57657ea2b05e65a68b7d18d0eb5ca67e9a25f5e21c3f86077ae86c64d802",
+        "cropBox": [
+          0,
+          0,
+          1950,
+          806
+        ],
+        "deliveryDimensions": [
+          2612,
+          1080
+        ],
+        "recipeArtifact": "right-effort/art/S09-r1.recipe.json",
+        "recipeSHA256": "8d5c77c7155fcee10a1065ff1f5c35d86708f45a495d6778ee64e6f2f8db124d",
+        "bitExactJPEGReconstruction": true,
+        "rootAcceptedCurrentSHA": true
+      }
+    ],
+    "provenanceSHA256": "ef96f51672b73ed6fc1a61e1d75ebabcdb641b3f7a38a50a8d193e3e1071a1f8"
+  },
+  "sources": {
+    "path": "sources.json",
+    "SHA256": "24cf8937bdcbffa5510cec7975e498d9431f475ddc30a28219598c3e1f0ca2b0",
+    "officialTextAudits": {
+      "en": {
+        "result": "pass",
+        "scope": "Pinned official text bytes, passage selection, license attribution, immutable native page structure, and complete page-to-quotation bindings; this is a source audit, not a browser or physical-device claim.",
+        "counts": {
+          "canonicalQuoteGroups": 13,
+          "canonicalPageBindings": 79,
+          "editorialQuoteGroups": 0,
+          "editorialPageBindings": 0,
+          "editorialExcludedFromCanonicalVerifiedCount": true
+        },
+        "proof": {
+          "result": "pass",
+          "bookId": "right-effort",
+          "pages": 81,
+          "narrationParagraphs": 86,
+          "canonicalQuoteGroups": 13,
+          "canonicalPageBindings": 79,
+          "editorialQuoteGroups": 0,
+          "editorialPageBindings": 0,
+          "officialSources": 6,
+          "canonicalExactChecks": [
+            {
+              "id": "Q01",
+              "kind": "verbatim Pāli English excerpt",
+              "uid": "sn49.1-12",
+              "exact": true,
+              "characters": 186,
+              "textSHA256": "592fcfdf8d5c8bc7a8277966696762a3d6d8c7e08155b19c65b5dad91d5218e7"
+            },
+            {
+              "id": "Q02",
+              "kind": "verbatim Pāli English excerpt",
+              "uid": "sn49.23-34",
+              "exact": true,
+              "characters": 209,
+              "textSHA256": "11e277d9a5e113486870e2999ba4b5ad354137fabbc1e93d85ffd968fef8a955"
+            },
+            {
+              "id": "Q03",
+              "kind": "verbatim Pāli English excerpt",
+              "uid": "an4.13",
+              "exact": true,
+              "characters": 138,
+              "textSHA256": "e34d2d4631b576fb97c701530d9f58734988a90abdba5e648a45e8523290e16d"
+            },
+            {
+              "id": "Q04",
+              "kind": "verbatim Pāli English excerpt",
+              "uid": "an4.13",
+              "exact": true,
+              "characters": 601,
+              "textSHA256": "63db9c3adfc11992400fe4cefeb18d6fc805047288106a1752f100c2e78ca03d"
+            },
+            {
+              "id": "Q05",
+              "kind": "verbatim Pāli English excerpt",
+              "uid": "an4.13",
+              "exact": true,
+              "characters": 133,
+              "textSHA256": "d63ca844bacf219a609155ff47e07a70e7401de8d73f8c83aee038168c49554a"
+            },
+            {
+              "id": "Q06",
+              "kind": "verbatim Pāli English excerpt",
+              "uid": "an4.14",
+              "exact": true,
+              "characters": 921,
+              "textSHA256": "3bf618a299415a801949a19a7f2863876016389757812bd8c4905e800dc925de"
+            },
+            {
+              "id": "Q07",
+              "kind": "verbatim Pāli English excerpt",
+              "uid": "an4.13",
+              "exact": true,
+              "characters": 107,
+              "textSHA256": "c5f1639917a4be1ccf2f32eb044943aafe389184f13e43df00de43faffdeb5fa"
+            },
+            {
+              "id": "Q08",
+              "kind": "verbatim Pāli English excerpt",
+              "uid": "an4.14",
+              "exact": true,
+              "characters": 286,
+              "textSHA256": "3ed3199ff53c39eb0a36215981bc4c7d52f8f560faefec6c21b6469476a5825b"
+            },
+            {
+              "id": "Q09",
+              "kind": "verbatim Pāli English excerpt",
+              "uid": "an4.13",
+              "exact": true,
+              "characters": 186,
+              "textSHA256": "6990104e461d7e28ba7e4353f2acbbc0a846c24740f209830c4b427bebef46af"
+            },
+            {
+              "id": "Q10",
+              "kind": "verbatim Pāli English excerpt",
+              "uid": "an4.14",
+              "exact": true,
+              "characters": 318,
+              "textSHA256": "b3abfb07c3c9a5552a44d109f4ce16cb9fa0e1b10c6ad4d8806b83408808d003"
+            },
+            {
+              "id": "Q11",
+              "kind": "verbatim Pāli English excerpt",
+              "uid": "sn49.1-12",
+              "exact": true,
+              "characters": 220,
+              "textSHA256": "2c371b98088745a1bf611e315c6aaeb74f43d244ddb27c1b0234209a5b159f6c"
+            },
+            {
+              "id": "Q12",
+              "kind": "verbatim Pāli English excerpt",
+              "uid": "an10.53",
+              "exact": true,
+              "characters": 584,
+              "textSHA256": "688fd19cd72e1011b45c90d0b6cd1c874c91f690a0dd134edc3176dc3f830371"
+            },
+            {
+              "id": "Q13",
+              "kind": "verbatim Pāli English excerpt",
+              "uid": "an6.55",
+              "exact": true,
+              "characters": 252,
+              "textSHA256": "047c59c072f6623a0288305ff83b4b1613efd78f46e6da03f67a4590f7b9f39e"
+            }
+          ],
+          "editorialPolicy": "New editorial translations of quoted Chinese later teaching, distinctly labeled and retaining original Chinese for comparison; excluded from all Sujato/canonical exact counts.",
+          "editionSHA256": "786229576e6518d6478721244f53ec332179f88e0ceba2762d97ef9e6a64e714",
+          "registrySHA256": "33b040f04f2aab3a8ac7779d6132266e9b7656ddabedfd3ca11277179e5fddc4",
+          "guidePriorityEvidence": {
+            "guideSHA256": "6f277ec37a53eeae4a94f5ac98f1643542dccb6dfb87e72e6f7f656560452698",
+            "extractedParagraphFileSHA256": "0a6eec1238f1a3d66804eaf9b5d5b6eec2bd84cbec1f55e66aa11995ab5963e4",
+            "paragraphChecks": [
+              {
+                "uid": "sn49.1-12",
+                "existingGuideParagraphs": 6,
+                "exactAgainstPinnedOfficial": 6
+              },
+              {
+                "uid": "an4.14",
+                "existingGuideParagraphs": 7,
+                "exactAgainstPinnedOfficial": 7
+              },
+              {
+                "uid": "sn49.23-34",
+                "existingGuideParagraphs": 2,
+                "exactAgainstPinnedOfficial": 2
+              },
+              {
+                "uid": "an10.53",
+                "existingGuideParagraphs": 8,
+                "exactAgainstPinnedOfficial": 8
+              },
+              {
+                "uid": "an6.55",
+                "existingGuideParagraphs": 40,
+                "exactAgainstPinnedOfficial": 40
+              }
+            ]
+          },
+          "parallelMetadataChecks": {
+            "sa879": "an4.14",
+            "ma95": "an10.53",
+            "sa254": "an6.55"
+          },
+          "dataSHA256": "7913fc95eba497b2ac36bbbea45ed5bac577d51325890b0728d72c18df5feec6"
+        }
+      },
+      "ja": {
+        "result": "pass",
+        "scope": "Pinned official text bytes, passage selection, license attribution, immutable native page structure, and complete page-to-quotation bindings; this is a source audit, not a browser or physical-device claim.",
+        "counts": {
+          "canonicalQuoteGroups": 13,
+          "canonicalPageBindings": 79,
+          "editorialQuoteGroups": 0,
+          "editorialPageBindings": 0,
+          "editorialExcludedFromCanonicalVerifiedCount": true
+        },
+        "proof": {
+          "bookId": "right-effort",
+          "result": "pass",
+          "pages": 81,
+          "canonicalGroups": 13,
+          "editorialGroups": 0,
+          "pageBindings": 79,
+          "officialSourceFiles": 5,
+          "editionSHA256": "42de7537635f1067cf4d6e905d61d3e584702c183b71c17c3c8a6c06cef6d6ef",
+          "registrySHA256": "155ead7281fd2b621668378e8fdcab660b543a98ed461687cce5d93301747767",
+          "nativeSHA256": "50536227136903b58e4d8fcdecc7540dff1d633f3af2272da15a2d88b8bf1e68"
+        }
+      }
+    },
+    "policy": "Narration and editorial explanations are separate from scripture. Exact English Pāli quotations use SuttaCentral Bhikkhu Sujato (CC0). Exact Japanese Pāli quotations use SuttaCentral 関西パーリ語実習会 (CC BY-NC-ND 3.0) with full attribution. Full parallels, related witnesses, and textual differences are identified. Later Chinese commentarial/manuscript material is a separately labeled editorial rendering with original Chinese access, never attributed to Sujato or Kansai and excluded from canonical verified counts."
+  },
+  "coverageSummary": {
+    "result": "pass",
+    "bookId": "right-effort",
+    "standard": {
+      "logicalStates": 648,
+      "unresolvedStates": 0,
+      "directOriginalFullyObservedStates": 637,
+      "freshActualFontReplacementStates": 11,
+      "currentRevisionMethod": "All648 standard states retained through independent exact nonshort branch proof: currentruntime differs only in S06short-source predicate/comment; compiledi18n outsideART_LAYOUT is byte-identical and only4newChinese shortLandscape.top fields differ. No all648-current-revision rerun claim."
+    },
+    "responsive": {
+      "logicalStates": 324,
+      "unresolvedStates": 0,
+      "unchangedOriginalStates": 243,
+      "currentRevisionReplacementStates": 81,
+      "replacements": {
+        "shortMaterialStates": 6,
+        "freshInspectorStates": 3,
+        "completeSameDocumentResizeStates": 72
+      },
+      "profiles": [
+        "393x852 DPR3safe0/0/47/34",
+        "820x1180 DPR2",
+        "740x360 DPR3safe59/59/0/21"
+      ],
+      "sameDocumentOrientationPath": [
+        "initial-phone852x393",
+        "phone-portrait393x852",
+        "short-landscape740x360",
+        "ipad-portrait820x1180",
+        "ipad-landscape1180x820",
+        "return-phone852x393"
+      ]
+    },
+    "supplemental": {
+      "ownedLifecycleCases": 16,
+      "ownedLifecyclePhases": 272,
+      "fallbackFreshContexts": 12,
+      "fallbackPhaseStates": 60,
+      "fallbackScope": "Original40states S03/S07 plus20current shortS06source-viewport pending/error/recovery states; intentional injected ERR_FAILED retained separately.",
+      "comicUniqueNativeFocusStates": 12,
+      "comicDeviceCaptures": 24,
+      "maskActualPixelPairs": 20,
+      "maskSampledPixels": 148424,
+      "fullTextReachCases": 12,
+      "fullTextGraphemes": 3330
+    },
+    "currentcohort": {
+      "docs/right-effort/assets/0507CC6D-38A3-4516-90D4-B85D90098B32.png": "2af7f285c34b9069f1daa69bf309764bceebec085387ea23243e3762413ab360",
+      "docs/right-effort/assets/513C06B8-9B79-42CD-B9AB-AA14483E665E.png": "15ad8c55db358fe4004d9c21efdec70ddead1273e8af37f2454a77d41c1676ea",
+      "docs/right-effort/assets/6FEE22D5-C7AA-476E-810C-DDE063530A82.png": "642cebab1aecae8e47aa95db710a75a4863d6291c178aa89bae1fa889f6010ce",
+      "docs/right-effort/assets/7BE74676-33B3-4D55-9E80-FABA537C37E9.png": "662dee9aaf134923c59666c11b39ab0996a55f778736fcca3b9bb0e5ea3c892a",
+      "docs/right-effort/assets/A747D953-3295-4245-87FE-6FDB70136E39.png": "451fd42d59fa0a67de71bca24cda90c8727fde7a64f5e2f1bca6c65428cd3991",
+      "docs/right-effort/assets/AA4E59DD-52E0-47FC-9AEF-5A0CBB85A8FE.png": "772b73d24704319457a3a0ccfc6a7f8f8d7e8324ae441e3466be59b12c39fd4d",
+      "docs/right-effort/assets/ABB524ED-47E1-4E5F-9F67-C308209E0B8B.png": "e6e3c4421a000bb4118c579ea1240fc0d7681c88ecf3df0720bd802b3c91ee4f",
+      "docs/right-effort/assets/ChatGPT Image 2026年7月12日 下午06_07_37.png": "319178ed25b63f745051d82e3331ae78786056628b42cd29fa55ea980b67c175",
+      "docs/right-effort/assets/E7010D9C-D875-4097-AC79-826166BD098A.png": "582f5eb3791a3de421a70cb29f8a2ddc48573ce3d587daae6f0d2743d6bfc90e",
+      "game_antigravity/audio-fx.js": "40e8f3d4c2b804b7767f7cd4d1e7aaf377161ef391cff73fbfe1fcf7f7133316",
+      "game_antigravity/prefs.js": "ed634162a4cd4438bc958fcb156e106002152a474fb5bda1c070410456eb17ee",
+      "game_antigravity/reader.css": "9961221c1c7893e1c18e202f0d15f649746763567865b9a68d758dd3a2eff60a",
+      "game_antigravity/reader.html": "9bac5089a3b5c9e30215b5f3fd99a7c6dfe97fea4f960024651d1a0462cec5b6",
+      "game_antigravity/reader.js": "e4d12ae5a8804a4383beb72cbf406c47496a2acc6c088076f217f17645033544",
+      "picture-panel-focus.css": "c163c926cea647699b3df7687cbe3fcd28695d88b603f27a203769a1acdd3bca",
+      "picture-panel-focus.js": "d09baa9cb8d321b619583a69e774dbcdb82925bef45fc1d5c5286bc2553057a6",
+      "play/audio/music.js": "8f2ac5dd6fcd4906a6b07646d491c1c864cf42e395369d0308f683007ecbe151",
+      "play/collection/catalog.js": "a2c7bcc11cb7a724765be18f08a0443614bd724945b421fbb7d2dfeda5d1dab4",
+      "play/collection/migrations.js": "6e549c798eec2a9e11c46c75af18e1f6e686db64b636e26cb2df4dd395f0d982",
+      "play/collection/reader-bridge.js": "08ab171d912632fddffbd16caef910e255754e1411a2e1131449d813c465144e",
+      "play/collection/store.js": "af22d27cbe104fe4e0b8dc613c590d8891a37814d315142769fe90bebfb9c82e",
+      "play/game-ui-text.js": "d893977f5e2651cd38cdbf35d3e68539d73e12829279be51035761d524a589ec",
+      "play/map-mode.js": "3bbd001bce194cbb6f427be3b3f5ece3ed872e4dbff511992a203d02c4f3d3be",
+      "play/route/data.js": "40085cfcc88b7062d11add91a3c111d50fe5a8c16d2c447fadd234fa4a072326",
+      "play/route/eligibility.js": "886c969bf75ad09c808e3c2027d7333c2022350162af9027493e459ea7e17229",
+      "play/story/completion-receipt.js": "ca4655c3ef6cbd79e9c16a17f9c7839d16235550503b8bc21bd711b599f71421",
+      "play/story/data.js": "5b77a5099dabf21e28240f3410e75800e8b3d6d825ccc51008f763561dc74826",
+      "play/story/flow.js": "cecf44b0752ac2371f6f3e193c361581bf1a00ce69b460efc44d1a9ab56f60e9",
+      "play/story/handoff.js": "4dbab7fa341520977e4be6638b8da2d81442023d889eeab8f4a8b62b3e6f1aaa",
+      "play/story/pending.js": "3835270982aabc881ec59de620e0fb3351110394a0cf06934a00020f9d8f1e9f",
+      "play/story/store.js": "4ba829c9a868173c54fc0182fa32e276b8c15f3f7b64ef66ccaab1236ed542c3",
+      "play/worldmap-v4/text.js": "4b1ebd9e1947fd84a539fa0e0c1ab47dea08abdda4f94637ba731c126acd0e23",
+      "reader-controls.css": "e9ddec6a1ed1c15c323bdcbfc0ef5398298a2918bbf9d4a8985bf84304d8699e",
+      "reader-layout.js": "8e0c073bee8eda4f66651e24800b3dee17da3a6f38daecc47ce1c9ecb2234574",
+      "reader-restart.js": "e641e13609324f3192f6fe97d7901375d375c7abb137fe322506bb0198f8bda1",
+      "right-effort/book/art-layout.json": "64342f3358eca5712d5cc2b4d36d41e2b43946515e3b654c9bfb042d077a5a87",
+      "right-effort/book/book-data.js": "7913fc95eba497b2ac36bbbea45ed5bac577d51325890b0728d72c18df5feec6",
+      "right-effort/book/book.css": "37ef295010d2159fa9651f41765c32f07a544355e893276d9d9810d659bd9d76",
+      "right-effort/book/book.js": "995f01a7186a62c02e932ca06d6437dcf64ee2e0607f3d8fdd4d625b56be9c2c",
+      "right-effort/book/i18n.js": "291cb66e8a78445046085c9c44e633f2bddb303e93eea5191aacb77f82779257",
+      "right-effort/book/images/wide/S01-wide.jpg": "4c1af02aad989364827e14b1303272f0c5340beb4d57d035ee6eada2a83962f6",
+      "right-effort/book/images/wide/S02-wide.jpg": "d984e28cf9eb8cd38efd7603687ca8ebc79c45771c0ac8a636927ae5c4e5c065",
+      "right-effort/book/images/wide/S03-wide.jpg": "dad539d7861d6b58f685f51df08025079f3aff37a1ca921bd06f7734213f89be",
+      "right-effort/book/images/wide/S04-wide.jpg": "84c93d93d850ad24a381b3821d84101eea04e3196aaf0e68e0887a3e18bee428",
+      "right-effort/book/images/wide/S05-wide.jpg": "51919cee9c1fd1c3e3e8d9ffafc6f7406fb16974568d411a3f24f657091cfe7f",
+      "right-effort/book/images/wide/S06-wide.jpg": "74779dbec9480373a7ee1b5fd568097927828a857b49c021c58988a9e0ddbc92",
+      "right-effort/book/images/wide/S07-wide.jpg": "6e79d56ee523fedff69ecf6a6807bce9b92848c19e5f1d09079dacbfd46c1d17",
+      "right-effort/book/images/wide/S08-wide.jpg": "6b43c60c6c2bcba61bf0c343aab11fa1df66c89455435d09eeaf43a717496673",
+      "right-effort/book/images/wide/S09-wide.jpg": "c93377571e6b58bd88feb3c432a8fb926a1d609a92f7eb1d6fb945b7ef12e3b1",
+      "right-effort/book/index.html": "5008a591226baa4fa44612e21f5b1279eac37fab14969fd80bc2e61f06dded4a",
+      "right-effort/book/panel-focus-data.js": "0b7359d6f3b246d9d4ef1e89a0df8114111c73357142722d457026227fea9da6"
+    },
+    "currentQACohort": {
+      "qa-lib.mjs": "314d728da7841e60cce00d841bcbf79e2e977955d093d7324c39c386a5dc0548",
+      "diagnose.mjs": "a064ce66de61fea4ceaabdc1b8c619499f41ce36697d2b14a31339d7f98cdfcc",
+      "critical-diagnose.mjs": "b012c45b2f55340b0220bea7d3e235aa9c383fc98af7a4bef181bba9095df44b",
+      "control-paint.mjs": "39503e74fa70e3343accffef6e8df59466c48745c8b24400f22aef71fcf609d2",
+      "observed-critical-regions.json": "41adf96568a3092f83bb0f2e6958d2a5426a33e1f81b923bed22346bf99334f1",
+      "observed-inscription-surfaces.json": "69f7f7335a2fcb689b32a5bc0d35cd821a8d09fefd52abe4a88175c0767e081e",
+      "font-feature-metrics.json": "1f44f46f6191a6751b4fd60a4eeb979248bf9dda63d141eebead5827cfc2eeda",
+      "build-font-feature-metrics.py": "f224bb737e1478aa0a584ca4297d2e0380222b9cbdbf998798deb238c2eecb8e"
+    },
+    "publicSourcesSHA256": "24cf8937bdcbffa5510cec7975e498d9431f475ddc30a28219598c3e1f0ca2b0",
+    "reports": [
+      {
+        "file": "external-artifact:right-effort-anapana-multilingual/qa/right-effort-standard-coverage.json",
+        "SHA256": "b13758ba349c647d9675fc0ebfab11e57e77a6ff71087857c956a403bea3cbd8"
+      },
+      {
+        "file": "external-artifact:right-effort-anapana-multilingual/qa/right-effort-standard-final/report.json",
+        "SHA256": "917161fcfc309ed5f8543eec8cfd29164c3d5b7ff25d6a5e1576a122eea435f5"
+      },
+      {
+        "file": "external-artifact:right-effort-anapana-multilingual/qa/right-effort-font-11-fresh-context-replacements/report.json",
+        "SHA256": "76ae669aa98d6ed1fdc3b07c5524512b14ed8811f7be45734d96b0f81e2ad00c"
+      },
+      {
+        "file": "external-artifact:right-effort-anapana-multilingual/qa/right-effort-rev2-independent-branch-proof.json",
+        "SHA256": "b2d7860a2d6306c8f5b6866128d0cea26560a4a85905ff6440c01bb8d04e88c8"
+      },
+      {
+        "file": "external-artifact:right-effort-anapana-multilingual/qa/right-rev2-responsive-finalize/summary.json",
+        "SHA256": "809845aaa04aac29af8da18f455582447dcf292a447f4f5e46ca77af814984f7"
+      },
+      {
+        "file": "external-artifact:right-effort-anapana-multilingual/qa/right-effort-responsive-final/report.json",
+        "SHA256": "6c1a6c6fd28137dc156b6e5f94eec0361d71dc8fc8eea2c97767a9d8ebc352c3"
+      },
+      {
+        "file": "external-artifact:right-effort-anapana-multilingual/qa/right-rev2-responsive-finalize/short-six/report.json",
+        "SHA256": "3a83af80408faf460154db0cf536f978ee51023d3ca6730376f43f75ebdafc04"
+      },
+      {
+        "file": "external-artifact:right-effort-anapana-multilingual/qa/right-rev2-responsive-finalize/fresh-three/report.json",
+        "SHA256": "b3b6a4817b9d09050a82c062ba48d8946041796bdd5074fc3102b67028de93c7"
+      },
+      {
+        "file": "external-artifact:right-effort-anapana-multilingual/qa/right-rev2-responsive-finalize/same-dom-72/report.json",
+        "SHA256": "e4f255ea145f5254b88308773a89276b8e81921928ab9cc745c16d7be8649294"
+      },
+      {
+        "file": "external-artifact:right-effort-anapana-multilingual/qa/Right-helper-native30-unchanged-proof.json",
+        "SHA256": "5f48d1faff061a08c6854cdacf54e2a2b6a64233d8bb9989c28e0d612c35c58e"
+      },
+      {
+        "file": "external-artifact:right-effort-anapana-multilingual/qa/SC-feature-table-extension-proof.json",
+        "SHA256": "e775f77c217a2849f6f0e4329f3483821100784fa4aa7d81d80672cff726926d"
+      },
+      {
+        "file": "external-artifact:right-effort-anapana-multilingual/qa/right-effort-owned-lifecycle-final/report.json",
+        "SHA256": "f05e57a7a038e9c50e4e4018c1d79bd7ac12a6c1f4946394d334b74875cd833e"
+      },
+      {
+        "file": "external-artifact:right-effort-anapana-multilingual/qa/right-effort-owned-lifecycle-rev2-affected/report.json",
+        "SHA256": "6bc70977142ba5c626e51426ac13983f9c95f301f503fc9e3204fa5dd3537437"
+      },
+      {
+        "file": "external-artifact:right-effort-anapana-multilingual/qa/right-effort-fallback-final/report.json",
+        "SHA256": "12b2f9e47fdec8c83362fdbebe1e5a9c94de9fd98e06b88138e0f70934202c04"
+      },
+      {
+        "file": "external-artifact:right-effort-anapana-multilingual/qa/right-effort-rev2-short-source-fallback-final/report.json",
+        "SHA256": "fe292579f7ebd18231913bb11b12f674797e820a6118177c220fa7d6d75f4700"
+      },
+      {
+        "file": "external-artifact:right-effort-anapana-multilingual/qa/right-effort-comic-focus-final/report.json",
+        "SHA256": "3dc0e35490850f267c35e91b1a5d9b015ce7345507a2087e389f5efd185f1182"
+      },
+      {
+        "file": "external-artifact:right-effort-anapana-multilingual/qa/right-effort-comic-pixels-final/report.json",
+        "SHA256": "b4e317af26cd7286a34514d62d9b1541c4712bb01f0ca25e77ae860213064432"
+      },
+      {
+        "file": "external-artifact:right-effort-anapana-multilingual/qa/pixel-mask-finalize/right-effort-pixel-report.json",
+        "SHA256": "f68b4101e390e517480ede1c38d510c26273bc74cb7fccf36311a7d346ca7af7"
+      },
+      {
+        "file": "external-artifact:right-effort-anapana-multilingual/qa/pixel-mask-finalize/right-effort-correction-analysis.json",
+        "SHA256": "3b05e45442027368b96b176cb58c5984ad22d016a8ceff5c421ee9f9d36fd15b"
+      },
+      {
+        "file": "external-artifact:right-effort-anapana-multilingual/qa/right-effort-fulltext-reach-rev2-final/report.json",
+        "SHA256": "2216fa64efc2262a13a0c505e8c392cf966dfc296dccc0b4c646d37f4d6361d8"
+      }
+    ],
+    "unresolved": 0,
+    "limits": [
+      "Headless Chromium with explicit CSS safe-area fixtures; not physicalSafari/hardware testing.",
+      "Actual font measurements are required; every missingfont state retained raw and replaced by actualfreshInspector measurement. No authoredglyph/font/word skipped.",
+      "Actual observed physicalpaper/guarded fullheads/paws/teachingprops and visible reader glyph ink checked. Guard polygons are disclosed manually observed conservative contours, not an allillustration-pixels-unobscured claim. Ambient torso/background beneath intended reader overlays is not blanket excluded.",
+      "Opaquecontrol rectangles and transparentchevron actualink are measured; complete44touch rectangles checked for safeareas/othercontrols separately. Landscape total displacement bounded64px; portrait native-sized arrows deliberatelyflow belowcompleteart+8px.",
+      "Pixelmask checker retains authorednavy RGBA and actualCSSshadow/filter paint-support exclusions; failedblackblend/undersized-shadow-exclusion candidates preserved with sourceboundcorrection. No screenshot pixels edited.",
+      "Supplemental originalreports carry historical exactsourcecohorts; independent branch proofs plus currentaffected replacements provide currentrevision coverage."
+    ]
+  },
+  "completeCoverageReceipt": {
+    "path": "external-artifact:right-effort-anapana-multilingual/qa/coverage-summary.json",
+    "SHA256": "34a107dd0f8a4bb8ed6fc2d81f044d714a64691820e763482ed10f7fff94b811",
+    "result": "pass"
+  },
+  "visualScreenshotReview": {
+    "path": "external-artifact:right-effort-anapana-multilingual/root-final-screen-review.json",
+    "SHA256": "f4c8435cf0ab61259b04dd151b95c752da84a6e4e2e3667090c6af4f251ce76b",
+    "scope": "Root directly opened exact supplied screenshots; capture stage is disclosed per entry. These visual reviews supplement independent final geometry/interaction matrices and do not represent physical-device testing.",
+    "screens": [
+      {
+        "book": "right-effort",
+        "case": "phone-zh-Hant",
+        "page": 14,
+        "path": "external-artifact:right-effort-anapana-multilingual/qa/right-effort-standard-final/right-effort-phone-zh-Hant-014.png",
+        "SHA256": "4cf688fd1c8a0debf6c59321ee9a11aa14c30f7e48db7bd86603d68f33c1455c",
+        "result": "accepted",
+        "observations": "Full four-panel overview clear: natural complete cat figures/hoe and contact, readable four numbered papers and speech, four tools in two-by-two book with all original terms and cover text. Two-row title, narration, native arrows, source and fixed footer visibly separated from heads/paws/important tools; no bright side seams. Lower ordinary soil/paper blank continues behind source gradient intentionally.",
+        "captureStage": "Frozen standard matrix"
+      },
+      {
+        "book": "right-effort",
+        "case": "phone-en",
+        "page": 14,
+        "path": "external-artifact:right-effort-anapana-multilingual/qa/right-effort-standard-final/right-effort-phone-en-014.png",
+        "SHA256": "6f9771ec5ad450fea53418af33279f0bb570e0b3f1571ebb64d1369c4e4a1679",
+        "result": "accepted",
+        "observations": "Directly opened exact frozen-run English overview. Complete narration fits two lines beside two-row progress title. All four numbered papers/speech and five toolkit strings readable and confined to real blank papers; secondary two-by-two book remains clear. Full lower hoe action and quiet hands sit above actual source glyphs; moved right arrow clears the book words. No visual seams or malformed anatomy.",
+        "captureStage": "Frozen standard matrix"
+      }
+    ]
+  },
+  "relatedFiveHindrancesCorrection": {
+    "path": "../../mindfulness/book/s19-label-corrections.json",
+    "SHA256": "f47314432abd565ca3dd2e4317cc2fa228332bcf0a37d4a1b5f6a1c4d84accf4",
+    "result": "pass"
+  },
+  "trustedGameReader": {
+    "summary": {
+      "book": "right-effort",
+      "result": "pass",
+      "report": "external-artifact:right-effort-anapana-multilingual/qa/trusted-ui/right-effort-rev2-final-1/report.json",
+      "reportSHA256": "5499afd98057e9ff5a5dbc4b305828b7c264e67ea561b1381fe9c85661ecd7a5",
+      "started": "2026-12-09T05:50:16.794Z",
+      "ended": "2026-12-09T05:52:26.358Z",
+      "cases": 4,
+      "hantSequentialStates": 162,
+      "hantMainSequenceNextTaps": 160,
+      "foreignTargetedCases": 2,
+      "normalConsolePageErrors": 0,
+      "normalHTTPFailures": 0,
+      "normalRequestFailures": 0,
+      "inputsUnchanged": true,
+      "productFiles": 51,
+      "harnessSHA256": {
+        "root-ui.mjs": "d870bd1fe9610af5c4a04980e0f2a61b6342f727ee9b82ee23ea578ddcfcdbe1",
+        "qa-lib.mjs": "314d728da7841e60cce00d841bcbf79e2e977955d093d7324c39c386a5dc0548"
+      },
+      "actionsByName": {
+        "first-page-and-total": 4,
+        "trusted-next-prev": 4,
+        "pure-art-roundtrip": 4,
+        "autoplay-real-timer-and-stop": 4,
+        "trusted-toc": 4,
+        "normal-reload-bookmark": 4,
+        "trusted-full-scripture": 4,
+        "all-authored-pages-trusted-next": 2,
+        "trusted-completion": 4,
+        "six-rapid-trusted-next-taps": 2
+      },
+      "scope": "Actual trusted Playwright taps in Headless Chromium at phone852x393 DPR3/safe59,59,0,21 and iPad1180x820 DPR2; map return fulfilled with minimal document after actual navigation and saved completion. No physical-device or map-render claim. All Hant pages traversed by real Next; foreign cases targeted only.",
+      "visualReview": [
+        "right-effort-zh-Hant-phone-finish.png",
+        "right-effort-ja-ipad-finish.png"
+      ],
+      "edition": "current revision2 final",
+      "detailedSummary": "external-artifact:right-effort-anapana-multilingual/qa/trusted-ui/right-effort-rev2-final-1/summary.json",
+      "detailedSummarySHA256": "eb16d4999ca0ab088cb41b7288860e9563b3a2494d555231633d3b9ab423dedf",
+      "historicalSummaryBackup": "external-artifact:right-effort-anapana-multilingual/qa/trusted-ui/historical-summaries-before-rev2-final/summary-right-effort.json"
+    },
+    "receipt": {
+      "path": "external-artifact:right-effort-anapana-multilingual/qa/trusted-ui/summary-right-effort.json",
+      "SHA256": "a66d261a37bbf83700fe985e512774d6166b700efb365facf57feb1107b789ee",
+      "result": "pass"
+    }
+  },
+  "nativeReader": {
+    "summary": {
+      "result": "pass",
+      "runtimeRevision": 2,
+      "report": "external-artifact:right-effort-anapana-multilingual/qa/native-right-effort-rev2-final-1796790661360/report.json",
+      "reportSHA256": "495986dcc89271b6743fafe53517089db940e9dc55b43bcb0fe3e6c25c3573ac",
+      "bookId": "right-effort",
+      "auditorSHA256": "8e14defc4321447f9cbe2f91699bb1aeb7e08b86a6901a99eebe50aba2b64614",
+      "nativeCases": 8,
+      "languages": [
+        "en",
+        "ja",
+        "zh-Hans",
+        "zh-Hant"
+      ],
+      "landscapeViewports": [
+        {
+          "width": 852,
+          "height": 393
+        },
+        {
+          "width": 1180,
+          "height": 820
+        }
+      ],
+      "rapidOrientationPhases": 16,
+      "rapidTouchTaps": 64,
+      "largestPairIntervalMs": 3.9000000059604645,
+      "rapidDispatch": "Control centers/initial availability read once before pairs; ordered native CDP touchStart/end pairs with browser-generated timestamps and trusted hit/page/scale assertions. No between-tap DOM reads, custom timestamps or threshold relaxation.",
+      "portraitLinkReachPhases": 8,
+      "normalErrors": 0,
+      "HTTPFailures": 0,
+      "requestFailures": 0,
+      "helperUnchanged": true,
+      "helperSHA256": "c01323452f36c37fd3e52f5cd10bf10d35f748d09d4277db4e27df462c04ea87",
+      "productCohortUnchanged": true,
+      "actualSourceNavigations": 8,
+      "screenshots": [
+        "native-right-effort-rev2-final-1796790661360/right-effort-zh-Hant-phone-dense.png",
+        "native-right-effort-rev2-final-1796790661360/right-effort-zh-Hant-pad-dense.png",
+        "native-right-effort-rev2-final-1796790661360/right-effort-zh-Hans-phone-dense.png",
+        "native-right-effort-rev2-final-1796790661360/right-effort-zh-Hans-pad-dense.png",
+        "native-right-effort-rev2-final-1796790661360/right-effort-en-phone-dense.png",
+        "native-right-effort-rev2-final-1796790661360/right-effort-en-pad-dense.png",
+        "native-right-effort-rev2-final-1796790661360/right-effort-ja-phone-dense.png",
+        "native-right-effort-rev2-final-1796790661360/right-effort-ja-pad-dense.png"
+      ],
+      "portraitReadingLinkScreenshots": [
+        "native-right-effort-rev2-final-1796790661360/right-effort-zh-Hant-phone-portrait-reading-links.png",
+        "native-right-effort-rev2-final-1796790661360/right-effort-zh-Hant-pad-portrait-reading-links.png",
+        "native-right-effort-rev2-final-1796790661360/right-effort-zh-Hans-phone-portrait-reading-links.png",
+        "native-right-effort-rev2-final-1796790661360/right-effort-zh-Hans-pad-portrait-reading-links.png",
+        "native-right-effort-rev2-final-1796790661360/right-effort-en-phone-portrait-reading-links.png",
+        "native-right-effort-rev2-final-1796790661360/right-effort-en-pad-portrait-reading-links.png",
+        "native-right-effort-rev2-final-1796790661360/right-effort-ja-phone-portrait-reading-links.png",
+        "native-right-effort-rev2-final-1796790661360/right-effort-ja-pad-portrait-reading-links.png"
+      ],
+      "earlierDiagnostic": {
+        "report": "external-artifact:right-effort-anapana-multilingual/qa/native-right-effort-final-1796786884590/report.json",
+        "SHA256": "7dc595df084e9f10cd6d08f4810c2bcfe61511670958c2dc2be7bdc135d90221",
+        "result": "failed timed-input fixture; retained",
+        "reason": "Initial portrait pair interval380.7ms exceeded300ms while source/runtime were unchanged. Final rapid phase removes locator stability waiting only; trusted actual target/page/zoom/timing assertions remain.",
+        "executedAuditorArchive": "external-artifact:right-effort-anapana-multilingual/qa/native-harness-revisions/7d3fa2a3906603f35059da1949fd59aad6e2b1b492c825d0e026b0178e2524f8"
+      },
+      "previousFinalRevision": {
+        "summary": "external-artifact:right-effort-anapana-multilingual/right-effort/source-final-history/20261209T042509807162Z/before-native-smoke-final-summary.json",
+        "summarySHA256": "7a35fc71b394a32cd0eb5b8637b1a12cb04285b9902498d9e8da7ea804c55565",
+        "report": "external-artifact:right-effort-anapana-multilingual/qa/native-right-effort-final-refined-1796787147705/report.json",
+        "reportSHA256": "92d064f18ae5d82b41dfcb0cf35e744c6ff05c80556c60cfc9d61356d6db0799",
+        "result": "pass on prior revision; historical evidence, replaced by this current-cohort run"
+      },
+      "limits": [
+        "Headless Chromium with touch and device-scale simulation; no physical-device or real Safari claim.",
+        "A real scripture-anchor tap opens its original target and the browser navigation request is witnessed; the test then deliberately closes that source popup. External provider pages/embedded media are not rendered or claimed verified. Controlled source-popup closure is outside normal current-reader error counts.",
+        "Reading-link pair hrefs and unmodified local HTTP endpoint bytes are checked; the practice-map application is not opened or tested by this smoke.",
+        "Dense-scene physical-label inventory and finite visible rectangles are checked; this does not replace independent glyph/surface/control collision tests."
+      ]
+    },
+    "receipt": {
+      "path": "external-artifact:right-effort-anapana-multilingual/right-effort/native-smoke-final-summary.json",
+      "SHA256": "cad31292e6478dd4e013ff72082acbe3ef95eae791e7a9aff16410335cc9448d",
+      "result": "pass"
+    }
+  },
+  "standardDeviceEmulation": [
+    {
+      "viewport": [
+        852,
+        393
+      ],
+      "DPR": 3,
+      "safeAreaCSSpx": {
+        "left": 59,
+        "right": 59,
+        "top": 0,
+        "bottom": 21
+      }
+    },
+    {
+      "viewport": [
+        1180,
+        820
+      ],
+      "DPR": 2,
+      "safeAreaCSSpx": {
+        "left": 0,
+        "right": 0,
+        "top": 0,
+        "bottom": 0
+      }
+    }
+  ],
+  "controlPolicy": "Landscape arrows retain their side and total displacement within 64 CSSpx from the native rail. Measured short-landscape exceptions use the original visible chevron and a transparent 44px touch area, with separate paint/story and touch/safe-area/interactive-control checks. Portrait keeps native button sizes and places arrows below the complete image. Fixed footer groups stay fixed. Full actor silhouettes protect side arrows; ordinary folded robe/lap/mat may remain behind the fixed footer, while actual heads, hands and meaningful props/breath remain protected. Raw broad findings and any source-bound semantic resolutions are retained.",
+  "decodedFallback": "New illustration labels activate only after successful wide-image decoding; pending/error/native fallback, pure mode, resize and page lifecycle restoration are separately exercised in the coverage receipts.",
+  "runtimeFreeze": {
+    "path": "external-artifact:right-effort-anapana-multilingual/runtime/right-effort/final-runtime-freeze.json",
+    "SHA256": "5c44669d7f7f52e938fd1888eb1d99b701479e0c5f44bd95c0961c518b1b40f9"
+  },
+  "runtimeSnapshot": {
+    "final": true,
+    "SHA256": {
+      "right-effort/book/index.html": "5008a591226baa4fa44612e21f5b1279eac37fab14969fd80bc2e61f06dded4a",
+      "right-effort/book/book.js": "995f01a7186a62c02e932ca06d6437dcf64ee2e0607f3d8fdd4d625b56be9c2c",
+      "right-effort/book/book.css": "37ef295010d2159fa9651f41765c32f07a544355e893276d9d9810d659bd9d76",
+      "right-effort/book/book-data.js": "7913fc95eba497b2ac36bbbea45ed5bac577d51325890b0728d72c18df5feec6",
+      "right-effort/book/panel-focus-data.js": "0b7359d6f3b246d9d4ef1e89a0df8114111c73357142722d457026227fea9da6",
+      "right-effort/book/i18n.js": "291cb66e8a78445046085c9c44e633f2bddb303e93eea5191aacb77f82779257",
+      "right-effort/book/art-layout.json": "64342f3358eca5712d5cc2b4d36d41e2b43946515e3b654c9bfb042d077a5a87",
+      "right-effort/book/images/wide/S01-wide.jpg": "4c1af02aad989364827e14b1303272f0c5340beb4d57d035ee6eada2a83962f6",
+      "right-effort/book/images/wide/S02-wide.jpg": "d984e28cf9eb8cd38efd7603687ca8ebc79c45771c0ac8a636927ae5c4e5c065",
+      "right-effort/book/images/wide/S03-wide.jpg": "dad539d7861d6b58f685f51df08025079f3aff37a1ca921bd06f7734213f89be",
+      "right-effort/book/images/wide/S04-wide.jpg": "84c93d93d850ad24a381b3821d84101eea04e3196aaf0e68e0887a3e18bee428",
+      "right-effort/book/images/wide/S05-wide.jpg": "51919cee9c1fd1c3e3e8d9ffafc6f7406fb16974568d411a3f24f657091cfe7f",
+      "right-effort/book/images/wide/S06-wide.jpg": "74779dbec9480373a7ee1b5fd568097927828a857b49c021c58988a9e0ddbc92",
+      "right-effort/book/images/wide/S07-wide.jpg": "6e79d56ee523fedff69ecf6a6807bce9b92848c19e5f1d09079dacbfd46c1d17",
+      "right-effort/book/images/wide/S08-wide.jpg": "6b43c60c6c2bcba61bf0c343aab11fa1df66c89455435d09eeaf43a717496673",
+      "right-effort/book/images/wide/S09-wide.jpg": "c93377571e6b58bd88feb3c432a8fb926a1d609a92f7eb1d6fb945b7ef12e3b1"
+    }
+  },
+  "staticChecks": {
+    "path": "external-artifact:right-effort-anapana-multilingual/static-checks.json",
+    "SHA256": "293b71abc5a9aef5c572af24d5be4de4a441fd190a0da1d1d718b681d3404b2e",
+    "result": "pass"
+  },
+  "scopeAudit": {
+    "path": "external-artifact:right-effort-anapana-multilingual/scope-audit.json",
+    "SHA256": "71336e7dfd426423fdebd936555d2c82ec91e6248472c9da1e87a20aa032fdf3",
+    "result": "pass"
+  },
+  "googleVerificationSHA256": "05359eab14af74d4d9e757d4c4c179ee57c1c455986e09c0bebbdee637f86225",
+  "scope": "These two books, the authorized game reader registrations/titles and two settings hints, plus additive handoff prefixes. The author additionally requested a targeted synchronization of the existing Mindfulness S19 Five Hindrances labels and adjacent scene-specific narration/controls, recorded separately in mindfulness/book/s19-label-corrections.json when applicable. Shared reader.css, old games, map/models/city/shelf/music/navigation/save data, all other book scenes and guide SEO remain unchanged.",
+  "limits": "Headless Chromium emulates mobile/tablet dimensions, touch and safe areas; physical iPhone/iPad Safari is not claimed. Trusted map-return tests record real navigation/storage but stub unchanged map rendering. External source-popup tests witness the actual destination request, not the external provider rendering. Exact merge/Pages/live TLS proof is recorded separately in the publication PR."
+}

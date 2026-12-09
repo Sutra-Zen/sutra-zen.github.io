@@ -1,7 +1,7 @@
 <!doctype html>
-<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><title>四正勤｜SutraZen 翻頁繪本</title>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><link rel="icon" href="../../game/icons/icon-192.png"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><title>四正勤｜SutraZen 翻頁繪本</title>
 <link rel="stylesheet" href="../../picture-panel-focus.css"><script src="../../picture-panel-focus.js" defer></script><script src="panel-focus-data.js?v=20261115" defer></script>
-<link rel="stylesheet" href="book.css?v=subtitle-toggle-1"><script src="book-data.js?v=20261115-right-effort-caption" defer></script><script src="book.js?v=subtitle-toggle-1" defer></script><link rel="stylesheet" href="../../reader-controls.css?v=compact-scripture-1">
+<link rel="stylesheet" href="book.css?v=right-effort-four-language-wide-20261208-1"><script src="book-data.js?v=20261115-right-effort-caption" defer></script><script src="i18n.js?v=right-effort-four-language-wide-20261208-1" defer></script><script src="book.js?v=right-effort-four-language-wide-20261208-1" defer></script><link rel="stylesheet" href="../../reader-controls.css?v=compact-scripture-1">
 <script src="../../reader-restart.js?v=20261115" defer></script>
 <script src="../../reader-layout.js?v=music-settings-1" defer></script>
 </head>
@@ -17,9 +17,12 @@
       <h2 id="page-title" class="sr-only">精進之帆</h2>
       <div class="story band" id="caption" aria-live="polite" aria-atomic="true"><div id="narration"></div></div>
       <div id="caption-sizer" class="story band" aria-hidden="true"></div>
+      <img id="wide-art" alt="" aria-hidden="true" draggable="false" hidden>
+      <div id="wide-panel-focus" hidden aria-hidden="true"></div>
       <div id="image-stage"><div id="art-frame">
         <img id="art" alt="" draggable="false" fetchpriority="high">
         <div id="closing-shade" aria-hidden="true" hidden><div id="summary-overlay"></div></div>
+        <div id="art-scene-labels" hidden></div>
         <div id="art-overlays"></div>
       </div></div>
       <div id="summary-text" hidden></div>

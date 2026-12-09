@@ -1,0 +1,1806 @@
+{
+  "schema": 1,
+  "bookId": "right-effort",
+  "baselineCommit": "cd3231019d0c07732211f392c6abb072d3c9e7ab",
+  "bookPageCount": 81,
+  "artworkCount": 9,
+  "sourceAssetsImmutable": true,
+  "approvedApproach": "Complete coherent clear gentle hand-drawn watercolor/gouache redraws. All authored characters and story/teaching content remain in centered original 1672:941 viewing frame; environment extends into widescreen wings. Small blank decorative plaque borders/book-cover corners can extend beyond the center without losing teaching text or story.",
+  "nativeResolutionDisclosure": "2612×1080 is delivery resolution resampled from image-generation PNGs, not native2612. Exact native sizes and integer crops recorded. Progressive JPEG90/chroma4:4:4 is lossy; no lossless claim.",
+  "deliveryRecipe": {
+    "convert": "RGB",
+    "integerCropCoordinates": "[left,top,right,bottom] native pixels; right/bottom exclusive",
+    "resize": [
+      2612,
+      1080
+    ],
+    "resampling": "Pillow.Image.Resampling.LANCZOS",
+    "encoding": {
+      "format": "JPEG",
+      "quality": 90,
+      "subsampling": 0,
+      "progressive": true,
+      "optimize": true
+    }
+  },
+  "externalArtifactReferenceConvention": "external-artifact: paths are evidence identifiers relative to preserved right-effort-anapana-multilingual artifact collection, not publicwebsiteURLs.",
+  "bookData": {
+    "path": "right-effort/book/book-data.js",
+    "sha256": "7913fc95eba497b2ac36bbbea45ed5bac577d51325890b0728d72c18df5feec6",
+    "matchesBaseline": true
+  },
+  "reusedScenes": [
+    {
+      "scene": "S10",
+      "usesArtwork": "S01",
+      "reason": "Original summary reused original firstscene; preserve same mapping."
+    }
+  ],
+  "fiveHindrancesReuse": {
+    "appliesToThisBook": false,
+    "inspection": "All9 distinct original scene images inspected. S02 contains FOUR charcoal emotion clouds over brambles, unlike the shared FIVE colorfulhindrance monsters in mindfulness S19/S20. Replacing it would change original story; these unique bramble scenes are coherently redrawn. Shared fivehindrance reuse is handled in companion anapana book."
+  },
+  "artLabelMechanism": {
+    "rasterInventory": "external-artifact:right-effort/art/baked-label-inventory.json",
+    "rasterInventorySHA256": "c384aeaba275d632ff4a414eb3a15b93a0a56bcc075121aedb51065658770644",
+    "rasterLabelCount": 23,
+    "rule": "Remove authored raster words only in newwide art; native sources unchanged. Fourlanguage HTML labels show only after decodedwide; nativeHTML teaching labels remain separate."
+  },
+  "artworks": [
+    {
+      "scene": "S01",
+      "title": "精進之帆",
+      "source": {
+        "path": "docs/right-effort/assets/6FEE22D5-C7AA-476E-810C-DDE063530A82.png",
+        "sha256": "642cebab1aecae8e47aa95db710a75a4863d6291c178aa89bae1fa889f6010ce",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "bytes": 3244499,
+        "originalBytesPreserved": true
+      },
+      "pageNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "selectedGeneration": {
+        "revision": 1,
+        "nativePNG": {
+          "artifact": "external-artifact:right-effort/art/S01-r1.native.png",
+          "sha256": "16c94f2c63f52f226772ed65990711e68aad226eeb49d87a6797d22348631a8f"
+        },
+        "nativeDimensions": [
+          1951,
+          806
+        ],
+        "rawToolOutputBasename": "exec-9ace45be-1dce-4628-b108-ddc506a94bd4.png",
+        "prompt": {
+          "artifact": "external-artifact:right-effort/art/S01-r1.request.json",
+          "sha256": "d4cb55f390fcc41f0a778af86dcec1a2a561d180018fe4e4ce6f1cf54a8d5bfc",
+          "association": "Exact request-to-native association recorded by tool result."
+        },
+        "references": [
+          {
+            "path": "/workspace/sutrazen-map/docs/right-effort/assets/6FEE22D5-C7AA-476E-810C-DDE063530A82.png",
+            "sha256": "642cebab1aecae8e47aa95db710a75a4863d6291c178aa89bae1fa889f6010ce",
+            "dimensions": [
+              1672,
+              941
+            ]
+          },
+          {
+            "path": "/workspace/sutrazen-map/mindfulness/book/images/wide/S19-wide.jpg",
+            "sha256": "eaf64769e71e206897cdc942632eef35176a96e6e9abcc3a874f201b2670a3e6",
+            "dimensions": [
+              2612,
+              1080
+            ]
+          }
+        ]
+      },
+      "delivery": {
+        "path": "right-effort/book/images/wide/S01-wide.jpg",
+        "sha256": "4c1af02aad989364827e14b1303272f0c5340beb4d57d035ee6eada2a83962f6",
+        "bytes": 1468014,
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "integerCropBox": [
+          1,
+          0,
+          1950,
+          806
+        ],
+        "recipe": {
+          "artifact": "external-artifact:right-effort/art/S01-r1.recipe.json",
+          "sha256": "ad3ece3f0ba5cb86e17460c5f534d4a884adbdafa7724116a2b7e16bcf605fc9"
+        }
+      },
+      "centralReview": {
+        "artifact": "external-artifact:right-effort/art/S01-r1.central.png",
+        "sha256": "7caeab106590055eaebe952cfccd8b9869465a10eb418294a07632e6639edb06",
+        "cropBox": [
+          347,
+          0,
+          2265,
+          1080
+        ]
+      },
+      "rootFullArtReview": {
+        "book": "right-effort",
+        "scene": "S01",
+        "SHA256": "4c1af02aad989364827e14b1303272f0c5340beb4d57d035ee6eada2a83962f6",
+        "result": "accepted",
+        "observations": "Continuous clear hand-drawn full scene, story centrally retained, natural kitten paws and prop occlusion; correct authored objects/counts."
+      },
+      "physicalPaperFit": "Separate actual browser QA; fullart acceptance is not a lettering-fit claim."
+    },
+    {
+      "scene": "S02",
+      "title": "依戒為地・已生惡令滅",
+      "source": {
+        "path": "docs/right-effort/assets/AA4E59DD-52E0-47FC-9AEF-5A0CBB85A8FE.png",
+        "sha256": "772b73d24704319457a3a0ccfc6a7f8f8d7e8324ae441e3466be59b12c39fd4d",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "bytes": 3374814,
+        "originalBytesPreserved": true
+      },
+      "pageNumbers": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "selectedGeneration": {
+        "revision": 3,
+        "nativePNG": {
+          "artifact": "external-artifact:right-effort/art/S02-r3.native.png",
+          "sha256": "5690ec43115b56c40a0bf11c5c9577893f1e30a5c9db428a80ef99e79756bcba"
+        },
+        "nativeDimensions": [
+          1951,
+          806
+        ],
+        "rawToolOutputBasename": "exec-c69fdfbf-a525-456c-af4e-67ef401bbce7.png",
+        "prompt": {
+          "artifact": "external-artifact:right-effort/art/S02-r3.request.json",
+          "sha256": "959904333b6ae0960138309fd40fabe17ee3e983578b1b9d1d71f4a728ebafa0",
+          "association": "Exact request-to-native association recorded by tool result."
+        },
+        "references": [
+          {
+            "path": "/workspace/artifacts/right-effort-anapana-multilingual/right-effort/art/S02-r2.native.png",
+            "sha256": "1fc11679768d34e89273e0b16e574edfc9d6f9b5442ae41bc5b1c5f5362bceb9",
+            "dimensions": [
+              1951,
+              806
+            ]
+          }
+        ]
+      },
+      "delivery": {
+        "path": "right-effort/book/images/wide/S02-wide.jpg",
+        "sha256": "d984e28cf9eb8cd38efd7603687ca8ebc79c45771c0ac8a636927ae5c4e5c065",
+        "bytes": 1293671,
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "integerCropBox": [
+          1,
+          0,
+          1950,
+          806
+        ],
+        "recipe": {
+          "artifact": "external-artifact:right-effort/art/S02-r3.recipe.json",
+          "sha256": "99499d06c9fb0404dfdfa445c8b4560499b84ef1bd3d6fd09ae48cf15df7b7b1"
+        }
+      },
+      "centralReview": {
+        "artifact": "external-artifact:right-effort/art/S02-r3.central.png",
+        "sha256": "8844d081df4628bc678c615cb28a235d1ca6f66333d7b6028c4369036263f364",
+        "cropBox": [
+          347,
+          0,
+          2265,
+          1080
+        ]
+      },
+      "rootFullArtReview": {
+        "book": "right-effort",
+        "scene": "S02",
+        "SHA256": "d984e28cf9eb8cd38efd7603687ca8ebc79c45771c0ac8a636927ae5c4e5c065",
+        "reviewedCopy": "/workspace/artifacts/right-effort-anapana-multilingual/root-review/right-effort-S02-d984e28cf9eb.jpg",
+        "result": "accepted",
+        "observations": "Direct full exact delivery opened: existing normally sized kitten, natural two-paw grip, complete hoe/blade, four authored cloud faces and bramble/root contact coherently raised; continuous clear gentle garden and central key story preserved. No extra shrinking or invented objects. Actual current standard/short reader-ink proof separately required."
+      },
+      "physicalPaperFit": "Separate actual browser QA; fullart acceptance is not a lettering-fit claim."
+    },
+    {
+      "scene": "S03",
+      "title": "生欲・方便・精勤・心攝受",
+      "source": {
+        "path": "docs/right-effort/assets/0507CC6D-38A3-4516-90D4-B85D90098B32.png",
+        "sha256": "2af7f285c34b9069f1daa69bf309764bceebec085387ea23243e3762413ab360",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "bytes": 3308677,
+        "originalBytesPreserved": true
+      },
+      "pageNumbers": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "selectedGeneration": {
+        "revision": 30,
+        "nativePNG": {
+          "artifact": "external-artifact:right-effort/art/S03-r30.native.png",
+          "sha256": "24eacc1394fc601797ab1d03722f6ac51172d7b043fe0295c99b2b884bddbe26"
+        },
+        "nativeDimensions": [
+          1950,
+          807
+        ],
+        "rawToolOutputBasename": "exec-d64f4dd6-dcd0-4d02-ab73-8517ef387ead.png",
+        "prompt": {
+          "artifact": "external-artifact:right-effort/art/S03-r30.request.json",
+          "sha256": "008a69e0ef4a8c4a200e5faead499ff8c09f4bdec4954787d305d2f54ff1fb33",
+          "association": "Exact request-to-native association recorded by tool result."
+        },
+        "references": [
+          {
+            "path": "/workspace/artifacts/right-effort-anapana-multilingual/right-effort/art/S03-r29.native.png",
+            "sha256": "94de95e0aadbd1e031763e534b4ef7dd582354dfe62efe0d431820d89c7b5526",
+            "dimensions": [
+              1950,
+              807
+            ]
+          }
+        ]
+      },
+      "delivery": {
+        "path": "right-effort/book/images/wide/S03-wide.jpg",
+        "sha256": "dad539d7861d6b58f685f51df08025079f3aff37a1ca921bd06f7734213f89be",
+        "bytes": 1131522,
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "integerCropBox": [
+          0,
+          0,
+          1950,
+          806
+        ],
+        "recipe": {
+          "artifact": "external-artifact:right-effort/art/S03-r30.recipe.json",
+          "sha256": "18dc1f409720faad7dd31f909d6f4af39bac94e6479ae5f4c9f7432d7a7221bf"
+        }
+      },
+      "centralReview": {
+        "artifact": "external-artifact:right-effort/art/S03-r30.central.png",
+        "sha256": "34e21aa36f091da068097f63003b51ccbd0084792580f19b73d91d51238a3c79",
+        "cropBox": [
+          347,
+          0,
+          2265,
+          1080
+        ]
+      },
+      "rootFullArtReview": {
+        "book": "right-effort",
+        "scene": "S03",
+        "SHA256": "dad539d7861d6b58f685f51df08025079f3aff37a1ca921bd06f7734213f89be",
+        "reviewedCopy": "/workspace/artifacts/right-effort-anapana-multilingual/root-review/right-effort-S03-dad539d7861d.jpg",
+        "result": "accepted",
+        "observations": "Full exact delivery opened: lower-left naturally gripping kitten, entire hoe/blade and rooted bramble action coherently raised without further material shrinking, lower settled hands remain natural; clear gentle style and original four stories/five book fields intact. Upper book and papers preserved. Picture accepted, final source/physical/control gates separate."
+      },
+      "physicalPaperFit": "Separate actual browser QA; fullart acceptance is not a lettering-fit claim."
+    },
+    {
+      "scene": "S04",
+      "title": "未生惡令不起・善護六根",
+      "source": {
+        "path": "docs/right-effort/assets/513C06B8-9B79-42CD-B9AB-AA14483E665E.png",
+        "sha256": "15ad8c55db358fe4004d9c21efdec70ddead1273e8af37f2454a77d41c1676ea",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "bytes": 3256814,
+        "originalBytesPreserved": true
+      },
+      "pageNumbers": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "selectedGeneration": {
+        "revision": 2,
+        "nativePNG": {
+          "artifact": "external-artifact:right-effort/art/S04-r2.native.png",
+          "sha256": "67319dcaa2fec5f0e57dff23c6ce11341d00a12048e5c652b1ce00a0c3fa2c16"
+        },
+        "nativeDimensions": [
+          1951,
+          806
+        ],
+        "rawToolOutputBasename": "exec-bf4c3ce2-4286-4e70-b45c-df2d48792997.png",
+        "prompt": {
+          "artifact": "external-artifact:right-effort/art/S04-r2.request.json",
+          "sha256": "b3c368e127424d9d1b4b90a2486ddc7272de555e7a104d76ade593cd54fb9fb8",
+          "association": "Exact request-to-native association recorded by tool result."
+        },
+        "references": [
+          {
+            "path": "/workspace/artifacts/right-effort-anapana-multilingual/right-effort/art/S04-r1.native.png",
+            "sha256": "d0261f8c9d0a4efe6aaeb4d77c41907fbcc61406fcb51073fe3ecd96bfb90f46",
+            "dimensions": [
+              1951,
+              806
+            ]
+          },
+          {
+            "path": "/workspace/artifacts/right-effort-anapana-multilingual/right-effort/art/S05-r1.native.png",
+            "sha256": "6b44e1fb89cae5063a8181db81aae8ba2f2ddebbd7522ceb0523a0e632bb0117",
+            "dimensions": [
+              1951,
+              806
+            ]
+          }
+        ]
+      },
+      "delivery": {
+        "path": "right-effort/book/images/wide/S04-wide.jpg",
+        "sha256": "84c93d93d850ad24a381b3821d84101eea04e3196aaf0e68e0887a3e18bee428",
+        "bytes": 1523377,
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "integerCropBox": [
+          1,
+          0,
+          1950,
+          806
+        ],
+        "recipe": {
+          "artifact": "external-artifact:right-effort/art/S04-r2.recipe.json",
+          "sha256": "6c786141d4a4ff18282935a934495d19686a0368b546f99f4d795ff4bc775c52"
+        }
+      },
+      "centralReview": {
+        "artifact": "external-artifact:right-effort/art/S04-r2.central.png",
+        "sha256": "cc6d2a215d6b2f2bfd30e65807fba3bce53cc5bfae7abda5804e26fdcd0c5e00",
+        "cropBox": [
+          347,
+          0,
+          2265,
+          1080
+        ]
+      },
+      "rootFullArtReview": {
+        "book": "right-effort",
+        "scene": "S04",
+        "SHA256": "84c93d93d850ad24a381b3821d84101eea04e3196aaf0e68e0887a3e18bee428",
+        "result": "accepted",
+        "observations": "Six complete sense windows/blank wooden title surfaces and central kitten fit the central reference frame; natural floor/desk occlusion."
+      },
+      "physicalPaperFit": "Separate actual browser QA; fullart acceptance is not a lettering-fit claim."
+    },
+    {
+      "scene": "S05",
+      "title": "未生善令起・播種與隨護",
+      "source": {
+        "path": "docs/right-effort/assets/A747D953-3295-4245-87FE-6FDB70136E39.png",
+        "sha256": "451fd42d59fa0a67de71bca24cda90c8727fde7a64f5e2f1bca6c65428cd3991",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "bytes": 3243993,
+        "originalBytesPreserved": true
+      },
+      "pageNumbers": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "selectedGeneration": {
+        "revision": 2,
+        "nativePNG": {
+          "artifact": "external-artifact:right-effort/art/S05-r2.native.png",
+          "sha256": "660fec8c99b839b043ec3fc21b455a0c176845e4c2a5c23373033fe16adec161"
+        },
+        "nativeDimensions": [
+          1951,
+          806
+        ],
+        "rawToolOutputBasename": "exec-4adf2806-4d68-422f-9169-5046f75ee02f.png",
+        "prompt": {
+          "artifact": "external-artifact:right-effort/art/S05-r2.request.json",
+          "sha256": "7a4618304e0de0e19ee2f78e6d978555baec256ae2dcf368b88b38887513926c",
+          "association": "Exact request-to-native association recorded by tool result."
+        },
+        "references": [
+          {
+            "path": "/workspace/artifacts/right-effort-anapana-multilingual/right-effort/art/S05-r1.native.png",
+            "sha256": "6b44e1fb89cae5063a8181db81aae8ba2f2ddebbd7522ceb0523a0e632bb0117",
+            "dimensions": [
+              1951,
+              806
+            ]
+          }
+        ]
+      },
+      "delivery": {
+        "path": "right-effort/book/images/wide/S05-wide.jpg",
+        "sha256": "51919cee9c1fd1c3e3e8d9ffafc6f7406fb16974568d411a3f24f657091cfe7f",
+        "bytes": 1345753,
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "integerCropBox": [
+          1,
+          0,
+          1950,
+          806
+        ],
+        "recipe": {
+          "artifact": "external-artifact:right-effort/art/S05-r2.recipe.json",
+          "sha256": "cde688ee174e90682bf2a004ae764cc97d322c8d8c692127432ec12b6cd2c9ff"
+        }
+      },
+      "centralReview": {
+        "artifact": "external-artifact:right-effort/art/S05-r2.central.png",
+        "sha256": "bf59f4ad5facdd40ba441b2939f3d65c4598af0e4fcac5d80c1ddb749ae6b46e",
+        "cropBox": [
+          347,
+          0,
+          2265,
+          1080
+        ]
+      },
+      "rootFullArtReview": {
+        "book": "right-effort",
+        "scene": "S05",
+        "SHA256": "51919cee9c1fd1c3e3e8d9ffafc6f7406fb16974568d411a3f24f657091cfe7f",
+        "reviewedCopy": "/workspace/artifacts/right-effort-anapana-multilingual/root-review/right-effort-S05-51919cee9c1f.jpg",
+        "result": "accepted",
+        "observations": "Full exact delivery directly opened: normal large planting kitten, natural knees/tail/paws, exactly four distinct orange/green/blue/yellow teaching seeds raised coherently with soil; continuous gentle garden, key subjects central, no seam or invented objects."
+      },
+      "physicalPaperFit": "Separate actual browser QA; fullart acceptance is not a lettering-fit claim."
+    },
+    {
+      "scene": "S06",
+      "title": "已生善令增長・澆花",
+      "source": {
+        "path": "docs/right-effort/assets/ABB524ED-47E1-4E5F-9F67-C308209E0B8B.png",
+        "sha256": "e6e3c4421a000bb4118c579ea1240fc0d7681c88ecf3df0720bd802b3c91ee4f",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "bytes": 3497705,
+        "originalBytesPreserved": true
+      },
+      "pageNumbers": [
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "selectedGeneration": {
+        "revision": 1,
+        "nativePNG": {
+          "artifact": "external-artifact:right-effort/art/S06-r1.native.png",
+          "sha256": "c02cb209035f8d512b8c657501f651704b3780367bb7b4dd80b513d909f25b4f"
+        },
+        "nativeDimensions": [
+          1951,
+          806
+        ],
+        "rawToolOutputBasename": "exec-61427493-6467-475b-a861-14358bb2e466.png",
+        "prompt": {
+          "artifact": "external-artifact:right-effort/art/S06-r1.request.json",
+          "sha256": "2af5b48ba97284caa03e978091e34f1dcaee7f022a0ea3b079f3f916423d8558",
+          "association": "Exact request-to-native association recorded by tool result."
+        },
+        "references": [
+          {
+            "path": "/workspace/artifacts/right-effort-anapana-multilingual/right-effort/art/S05-r1.native.png",
+            "sha256": "6b44e1fb89cae5063a8181db81aae8ba2f2ddebbd7522ceb0523a0e632bb0117",
+            "dimensions": [
+              1951,
+              806
+            ]
+          },
+          {
+            "path": "/workspace/sutrazen-map/docs/right-effort/assets/ABB524ED-47E1-4E5F-9F67-C308209E0B8B.png",
+            "sha256": "e6e3c4421a000bb4118c579ea1240fc0d7681c88ecf3df0720bd802b3c91ee4f",
+            "dimensions": [
+              1672,
+              941
+            ]
+          }
+        ]
+      },
+      "delivery": {
+        "path": "right-effort/book/images/wide/S06-wide.jpg",
+        "sha256": "74779dbec9480373a7ee1b5fd568097927828a857b49c021c58988a9e0ddbc92",
+        "bytes": 1446557,
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "integerCropBox": [
+          1,
+          0,
+          1950,
+          806
+        ],
+        "recipe": {
+          "artifact": "external-artifact:right-effort/art/S06-r1.recipe.json",
+          "sha256": "774d4be3b09ee2b91c8a077a37bcc48811639700485aae1df9ba4ddc0c1774d8"
+        }
+      },
+      "centralReview": {
+        "artifact": "external-artifact:right-effort/art/S06-r1.central.png",
+        "sha256": "dcaaddb4722c79c7936f42d4fc76a6422ef08c8223153a00ab3b518105f633a4",
+        "cropBox": [
+          347,
+          0,
+          2265,
+          1080
+        ]
+      },
+      "rootFullArtReview": {
+        "book": "right-effort",
+        "scene": "S06",
+        "SHA256": "74779dbec9480373a7ee1b5fd568097927828a857b49c021c58988a9e0ddbc92",
+        "result": "accepted",
+        "observations": "Opened full delivery. Clear continuous garden, natural paws holding watering can, water lands by lotus roots. Mirror keeps front-facing reflection and rear-facing observer separate with intact wooden stand."
+      },
+      "physicalPaperFit": "Separate actual browser QA; fullart acceptance is not a lettering-fit claim."
+    },
+    {
+      "scene": "S07",
+      "title": "善法成長六階段",
+      "source": {
+        "path": "docs/right-effort/assets/ChatGPT Image 2026年7月12日 下午06_07_37.png",
+        "sha256": "319178ed25b63f745051d82e3331ae78786056628b42cd29fa55ea980b67c175",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "bytes": 3562581,
+        "originalBytesPreserved": true
+      },
+      "pageNumbers": [
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      "selectedGeneration": {
+        "revision": 12,
+        "nativePNG": {
+          "artifact": "external-artifact:right-effort/art/S07-r12.native.png",
+          "sha256": "c5928305a1391bdc9198933702bf741d1b9177c12742b33e8d7b65dd08c57c71"
+        },
+        "nativeDimensions": [
+          1951,
+          806
+        ],
+        "rawToolOutputBasename": "exec-d65bc352-2ca9-465b-9bc3-6148aef42ff9.png",
+        "prompt": {
+          "artifact": "external-artifact:right-effort/art/S07-r12.request.json",
+          "sha256": "531ee3b9b8028860595e20c3fc4753a5b812e82f5460fe70b1176a0f3e8da1b7",
+          "association": "Exact request-to-native association recorded by tool result."
+        },
+        "references": [
+          {
+            "path": "/workspace/artifacts/right-effort-anapana-multilingual/right-effort/art/S07-original-branching-plant-crop.png",
+            "sha256": "f50ab20aa99e2cb17f2d859f7d9fa01f2a39e6e2830354cd6ed3571a1529dca8",
+            "dimensions": [
+              281,
+              329
+            ]
+          },
+          {
+            "path": "/workspace/artifacts/right-effort-anapana-multilingual/right-effort/art/S07-original-twoleaf-sprout-crop.png",
+            "sha256": "46a802539cde7b14023f8b83458f6296e95f20c9aee773c79cb23776d1a16fe5",
+            "dimensions": [
+              120,
+              129
+            ]
+          },
+          {
+            "path": "/workspace/artifacts/right-effort-anapana-multilingual/right-effort/art/S07-r11.native.png",
+            "sha256": "5c6552777c7dfe2f405c875e40752493db3318c8e40d9aebd112c9a6ff2862a2",
+            "dimensions": [
+              1951,
+              806
+            ]
+          }
+        ]
+      },
+      "delivery": {
+        "path": "right-effort/book/images/wide/S07-wide.jpg",
+        "sha256": "6e79d56ee523fedff69ecf6a6807bce9b92848c19e5f1d09079dacbfd46c1d17",
+        "bytes": 1294885,
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "integerCropBox": [
+          1,
+          0,
+          1950,
+          806
+        ],
+        "recipe": {
+          "artifact": "external-artifact:right-effort/art/S07-r12.recipe.json",
+          "sha256": "85b801500d9bf887602def5468f3e910d82c192270b508f8aca88fc0a3a98db9"
+        }
+      },
+      "centralReview": {
+        "artifact": "external-artifact:right-effort/art/S07-r12.central.png",
+        "sha256": "8e4f37749819d031923964025cf63fbc8b0fb28391c0782cf849c25ffa3066e0",
+        "cropBox": [
+          347,
+          0,
+          2265,
+          1080
+        ]
+      },
+      "rootFullArtReview": {
+        "book": "right-effort",
+        "scene": "S07",
+        "SHA256": "6e79d56ee523fedff69ecf6a6807bce9b92848c19e5f1d09079dacbfd46c1d17",
+        "reviewedCopy": "/workspace/artifacts/right-effort-anapana-multilingual/root-review/right-effort-S07-6e79d56ee523.jpg",
+        "result": "accepted",
+        "observations": "Full exact delivery and original source compared: rain sprout again retains two complete leaves; fourth growth stage restored to visibly wider natural lateral branching canopy with more leaves than seven-leaf third stage. All six stages, six blank plaques, natural watering grip/stream/landing and full blossom remain coherent and central. Picture/style/teaching fidelity accepted, final actual geometry separate."
+      },
+      "physicalPaperFit": "Separate actual browser QA; fullart acceptance is not a lettering-fit claim."
+    },
+    {
+      "scene": "S08",
+      "title": "自知之明・照鏡",
+      "source": {
+        "path": "docs/right-effort/assets/E7010D9C-D875-4097-AC79-826166BD098A.png",
+        "sha256": "582f5eb3791a3de421a70cb29f8a2ddc48573ce3d587daae6f0d2743d6bfc90e",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "bytes": 3350078,
+        "originalBytesPreserved": true
+      },
+      "pageNumbers": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ],
+      "selectedGeneration": {
+        "revision": 1,
+        "nativePNG": {
+          "artifact": "external-artifact:right-effort/art/S08-r1.native.png",
+          "sha256": "07221fec85aafc95cfcb059f107a3421189412b49b0299568d422c7168a39188"
+        },
+        "nativeDimensions": [
+          1951,
+          806
+        ],
+        "rawToolOutputBasename": "exec-5a7ad69e-65e8-43df-9cab-db2b3f58bfbb.png",
+        "prompt": {
+          "artifact": "external-artifact:right-effort/art/S08-r1.request.json",
+          "sha256": "0558e5caa2928b41ca6fcde0367e37193eeb50d388d5472a32710421fd3d7f15",
+          "association": "Exact request-to-native association recorded by tool result."
+        },
+        "references": [
+          {
+            "path": "/workspace/artifacts/right-effort-anapana-multilingual/right-effort/art/S05-r1.native.png",
+            "sha256": "6b44e1fb89cae5063a8181db81aae8ba2f2ddebbd7522ceb0523a0e632bb0117",
+            "dimensions": [
+              1951,
+              806
+            ]
+          },
+          {
+            "path": "/workspace/sutrazen-map/docs/right-effort/assets/E7010D9C-D875-4097-AC79-826166BD098A.png",
+            "sha256": "582f5eb3791a3de421a70cb29f8a2ddc48573ce3d587daae6f0d2743d6bfc90e",
+            "dimensions": [
+              1672,
+              941
+            ]
+          }
+        ]
+      },
+      "delivery": {
+        "path": "right-effort/book/images/wide/S08-wide.jpg",
+        "sha256": "6b43c60c6c2bcba61bf0c343aab11fa1df66c89455435d09eeaf43a717496673",
+        "bytes": 1415592,
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "integerCropBox": [
+          1,
+          0,
+          1950,
+          806
+        ],
+        "recipe": {
+          "artifact": "external-artifact:right-effort/art/S08-r1.recipe.json",
+          "sha256": "b56cf0eb350d0ae8dd9fd03186730b232f1040c3a609ded7cb44681c426ab655"
+        }
+      },
+      "centralReview": {
+        "artifact": "external-artifact:right-effort/art/S08-r1.central.png",
+        "sha256": "3d1702bc298539f35ff2f2be4f6fa83c2949ce610c32ec31e3b5bd9eee6d2594",
+        "cropBox": [
+          347,
+          0,
+          2265,
+          1080
+        ]
+      },
+      "rootFullArtReview": {
+        "book": "right-effort",
+        "scene": "S08",
+        "SHA256": "6b43c60c6c2bcba61bf0c343aab11fa1df66c89455435d09eeaf43a717496673",
+        "result": "accepted",
+        "observations": "Opened full delivery. Clear continuous garden, natural paws holding watering can, water lands by lotus roots. Mirror keeps front-facing reflection and rear-facing observer separate with intact wooden stand."
+      },
+      "physicalPaperFit": "Separate actual browser QA; fullart acceptance is not a lettering-fit claim."
+    },
+    {
+      "scene": "S09",
+      "title": "調琴・中道精進",
+      "source": {
+        "path": "docs/right-effort/assets/7BE74676-33B3-4D55-9E80-FABA537C37E9.png",
+        "sha256": "662dee9aaf134923c59666c11b39ab0996a55f778736fcca3b9bb0e5ea3c892a",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "bytes": 2989384,
+        "originalBytesPreserved": true
+      },
+      "pageNumbers": [
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79
+      ],
+      "selectedGeneration": {
+        "revision": 1,
+        "nativePNG": {
+          "artifact": "external-artifact:right-effort/art/S09-r1.native.png",
+          "sha256": "79ba57657ea2b05e65a68b7d18d0eb5ca67e9a25f5e21c3f86077ae86c64d802"
+        },
+        "nativeDimensions": [
+          1950,
+          807
+        ],
+        "rawToolOutputBasename": "exec-a87ae913-8926-46a4-8c74-b6d9d122b9e2.png",
+        "prompt": {
+          "artifact": "external-artifact:right-effort/art/S09-r1.request.json",
+          "sha256": "1a4c76f410f68246ed9bddfe7ef69ec10e3a093357dac3f280ecfb75f921e950",
+          "association": "Exact request-to-native association recorded by tool result."
+        },
+        "references": [
+          {
+            "path": "/workspace/artifacts/right-effort-anapana-multilingual/right-effort/art/S05-r1.native.png",
+            "sha256": "6b44e1fb89cae5063a8181db81aae8ba2f2ddebbd7522ceb0523a0e632bb0117",
+            "dimensions": [
+              1951,
+              806
+            ]
+          },
+          {
+            "path": "/workspace/sutrazen-map/docs/right-effort/assets/7BE74676-33B3-4D55-9E80-FABA537C37E9.png",
+            "sha256": "662dee9aaf134923c59666c11b39ab0996a55f778736fcca3b9bb0e5ea3c892a",
+            "dimensions": [
+              1672,
+              941
+            ]
+          }
+        ]
+      },
+      "delivery": {
+        "path": "right-effort/book/images/wide/S09-wide.jpg",
+        "sha256": "c93377571e6b58bd88feb3c432a8fb926a1d609a92f7eb1d6fb945b7ef12e3b1",
+        "bytes": 1515192,
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "integerCropBox": [
+          0,
+          0,
+          1950,
+          806
+        ],
+        "recipe": {
+          "artifact": "external-artifact:right-effort/art/S09-r1.recipe.json",
+          "sha256": "8d5c77c7155fcee10a1065ff1f5c35d86708f45a495d6778ee64e6f2f8db124d"
+        }
+      },
+      "centralReview": {
+        "artifact": "external-artifact:right-effort/art/S09-r1.central.png",
+        "sha256": "547b6bdccdf00491edb2d57e98628c7f1723c4bedfbcf503f2301dbe244b243b",
+        "cropBox": [
+          347,
+          0,
+          2265,
+          1080
+        ]
+      },
+      "rootFullArtReview": {
+        "book": "right-effort",
+        "scene": "S09",
+        "SHA256": "c93377571e6b58bd88feb3c432a8fb926a1d609a92f7eb1d6fb945b7ef12e3b1",
+        "result": "accepted",
+        "observations": "Tuning and plucking paws align naturally with lute pegs and strings; kitten/instrument and sheet-music book retained centrally."
+      },
+      "physicalPaperFit": "Separate actual browser QA; fullart acceptance is not a lettering-fit claim."
+    }
+  ],
+  "candidateHistory": [
+    {
+      "scene": "S01",
+      "revision": 1,
+      "selected": true,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S01-r1.native.png",
+        "sha256": "16c94f2c63f52f226772ed65990711e68aad226eeb49d87a6797d22348631a8f",
+        "dimensions": [
+          1951,
+          806
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S01-r1.request.json",
+        "sha256": "d4cb55f390fcc41f0a778af86dcec1a2a561d180018fe4e4ce6f1cf54a8d5bfc"
+      },
+      "reason": "selected; root fullart reviewed"
+    },
+    {
+      "scene": "S02",
+      "revision": 1,
+      "selected": false,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S02-r1.native.png",
+        "sha256": "a9f785b2cc38439217b3881cdec78317bde8dd04cb5297b5d4f43c2666519a5a",
+        "dimensions": [
+          1951,
+          806
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S02-r1.request.json",
+        "sha256": "c4c02b21d4b82cc118844b95fbe5ec9de6363ca57d94f8f09afb8dd5badf44f1"
+      },
+      "reason": "retired before final selection; geometry, paper placement, style or authored story fidelity required another candidate; not the released image"
+    },
+    {
+      "scene": "S02",
+      "revision": 2,
+      "selected": false,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S02-r2.native.png",
+        "sha256": "1fc11679768d34e89273e0b16e574edfc9d6f9b5442ae41bc5b1c5f5362bceb9",
+        "dimensions": [
+          1951,
+          806
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S02-r2.request.json",
+        "sha256": "deae75bde109d427bce402f522f22f89da6efea5f2195478cd0714c539ffd264"
+      },
+      "reason": "retired before final selection; geometry, paper placement, style or authored story fidelity required another candidate; not the released image"
+    },
+    {
+      "scene": "S02",
+      "revision": 3,
+      "selected": true,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S02-r3.native.png",
+        "sha256": "5690ec43115b56c40a0bf11c5c9577893f1e30a5c9db428a80ef99e79756bcba",
+        "dimensions": [
+          1951,
+          806
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S02-r3.request.json",
+        "sha256": "959904333b6ae0960138309fd40fabe17ee3e983578b1b9d1d71f4a728ebafa0"
+      },
+      "reason": "selected; root fullart reviewed"
+    },
+    {
+      "scene": "S03",
+      "revision": 1,
+      "selected": false,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S03-r1.native.png",
+        "sha256": "bcad3e225b6177e1138db655b5eaf1824722fc4e0e4a7e285b4cdd7a816573e5",
+        "dimensions": [
+          1951,
+          806
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S03-r1.request.json",
+        "sha256": "9e91cb1d63b7ff8982e2bbdc5167d8a84a68a6f4ae354d3e280e1645e9940230"
+      },
+      "reason": "retired before final selection; geometry, paper placement, style or authored story fidelity required another candidate; not the released image"
+    },
+    {
+      "scene": "S03",
+      "revision": 10,
+      "selected": false,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S03-r10.native.png",
+        "sha256": "1aa761ea0f53578683d306783c488e9c20ecc7a8dff46694eae6174d440c4eae",
+        "dimensions": [
+          1950,
+          807
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S03-r10.request.json",
+        "sha256": "5ddfd1b29b0ccbf302e370782b238c23f080f7252d30b10770d3d267351d6165"
+      },
+      "reason": "retired before final selection; geometry, paper placement, style or authored story fidelity required another candidate; not the released image"
+    },
+    {
+      "scene": "S03",
+      "revision": 11,
+      "selected": false,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S03-r11.native.png",
+        "sha256": "c77745d6e1adc7cef4d24fbc9679acfb86552ddeefd39039f7a8c43507d16111",
+        "dimensions": [
+          1950,
+          807
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S03-r11.request.json",
+        "sha256": "6908d7b14756e24c5ed63c319b7053ba69e3212871e080f117eef4169a577954"
+      },
+      "reason": "retired before final selection; geometry, paper placement, style or authored story fidelity required another candidate; not the released image"
+    },
+    {
+      "scene": "S03",
+      "revision": 12,
+      "selected": false,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S03-r12.native.png",
+        "sha256": "3c103e0fcb7bc76f36d55bc718ed07eed687d8bf59f1985e556f682885cec6b6",
+        "dimensions": [
+          1950,
+          807
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S03-r12.request.json",
+        "sha256": "7b61674566596492a3146e6b8bc10563459900ffd41957c0cd1ba67fed308f9b"
+      },
+      "reason": "retired before final selection; geometry, paper placement, style or authored story fidelity required another candidate; not the released image"
+    },
+    {
+      "scene": "S03",
+      "revision": 13,
+      "selected": false,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S03-r13.native.png",
+        "sha256": "86b513ce7e3f512da27a6bac4611a8309cd10738a73a3e46ddec4072a10109b6",
+        "dimensions": [
+          1950,
+          807
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S03-r13.request.json",
+        "sha256": "e29e8884d958ab11f0dbecbdf1b19ec76d200194acc3e63326ca26bff76946c6"
+      },
+      "reason": "retired before final selection; geometry, paper placement, style or authored story fidelity required another candidate; not the released image"
+    },
+    {
+      "scene": "S03",
+      "revision": 14,
+      "selected": false,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S03-r14.native.png",
+        "sha256": "c3c98139bbaedb3f1ea657607da09a3ea6db15a3c16dd1a72517e07c9c8936ff",
+        "dimensions": [
+          1950,
+          807
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S03-r14.request.json",
+        "sha256": "fb8e669eeaf1618be8c7827652e0a1823daf9020e1ed47c8596a8ae2ef1fd2e4"
+      },
+      "reason": "retired before final selection; geometry, paper placement, style or authored story fidelity required another candidate; not the released image"
+    },
+    {
+      "scene": "S03",
+      "revision": 15,
+      "selected": false,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S03-r15.native.png",
+        "sha256": "3723fba97def09e6cf3042cd794390604bc0bbf87afca2109a7b69645557a6af",
+        "dimensions": [
+          1950,
+          807
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S03-r15.request.json",
+        "sha256": "1139b12b0d855fbde8036363c118ab0c5c49e4bd97bd91aceb46ab348d1e74b4"
+      },
+      "reason": "retired before final selection; geometry, paper placement, style or authored story fidelity required another candidate; not the released image"
+    },
+    {
+      "scene": "S03",
+      "revision": 16,
+      "selected": false,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S03-r16.native.png",
+        "sha256": "be7091d576ca55c6cb836a139edcebc5837d4450dd4d04414feefc24396b32cb",
+        "dimensions": [
+          1950,
+          807
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S03-r16.request.json",
+        "sha256": "7d9be01cca8b2084f2f1edf2b50d9f6b26953e103f226abee6c90b7e9d8f7b73"
+      },
+      "reason": "retired before final selection; geometry, paper placement, style or authored story fidelity required another candidate; not the released image"
+    },
+    {
+      "scene": "S03",
+      "revision": 17,
+      "selected": false,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S03-r17.native.png",
+        "sha256": "4b0587b780b5b453b47cdb9174d1d5fd7f4efb761e7875c21b1de2450965ce45",
+        "dimensions": [
+          1950,
+          807
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S03-r17.request.json",
+        "sha256": "5fb2842d702dd91f6e7c48420d0bb549baac0e776e4862a26d8d7b2544c607e9"
+      },
+      "reason": "retired before final selection; geometry, paper placement, style or authored story fidelity required another candidate; not the released image"
+    },
+    {
+      "scene": "S03",
+      "revision": 18,
+      "selected": false,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S03-r18.native.png",
+        "sha256": "9ae5fc4e70c1327a6466db17fe85e56ccf116e7c407e7e09cbb010ee6d51f4e5",
+        "dimensions": [
+          1950,
+          807
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S03-r18.request.json",
+        "sha256": "dfa0d513d2f122d89cd7b56aa785d0902f8c080ddd7dd43bdcb1d9716bff81e7"
+      },
+      "reason": "retired before final selection; geometry, paper placement, style or authored story fidelity required another candidate; not the released image"
+    },
+    {
+      "scene": "S03",
+      "revision": 19,
+      "selected": false,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S03-r19.native.png",
+        "sha256": "4db78827621f38700574012e6111198626fbf87300aa8b9969b4a752e1e1d0da",
+        "dimensions": [
+          1950,
+          807
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S03-r19.request.json",
+        "sha256": "790eac85224dfdbe76ae6ae7048c25624aeea44ad0ff1d2347458cdaac1736b0"
+      },
+      "reason": "retired before final selection; geometry, paper placement, style or authored story fidelity required another candidate; not the released image"
+    },
+    {
+      "scene": "S03",
+      "revision": 2,
+      "selected": false,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S03-r2.native.png",
+        "sha256": "cabace755dd503759ce9690be192c088e89ffb4682937fb2197d38ddbd7d4b03",
+        "dimensions": [
+          1951,
+          806
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S03-r2.request.json",
+        "sha256": "d645c9dafe7bd5833659c8446c5533b047231ad43a3d0302340364d1f1d10a75"
+      },
+      "reason": "retired before final selection; geometry, paper placement, style or authored story fidelity required another candidate; not the released image"
+    },
+    {
+      "scene": "S03",
+      "revision": 20,
+      "selected": false,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S03-r20.native.png",
+        "sha256": "dff7202bd356e1865fbd6c5c68f1efc5a18a281b099ccfb6b4ed3575bbe201b8",
+        "dimensions": [
+          1950,
+          807
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S03-r20.request.json",
+        "sha256": "fea484eb7b605856e32045644c0af74516e7eb3a3eac8148ba6e3e47e34e454a"
+      },
+      "reason": "retired before final selection; geometry, paper placement, style or authored story fidelity required another candidate; not the released image"
+    },
+    {
+      "scene": "S03",
+      "revision": 21,
+      "selected": false,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S03-r21.native.png",
+        "sha256": "44a9a26720bcdcc46e8809fc9422ab170a82343b08fa4fa1df91967ebfe6d9b1",
+        "dimensions": [
+          1950,
+          807
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S03-r21.request.json",
+        "sha256": "ab739eb885467739d7236246d99778e82c7528fa812e0b1c8c8435f23dc87968"
+      },
+      "reason": "retired before final selection; geometry, paper placement, style or authored story fidelity required another candidate; not the released image"
+    },
+    {
+      "scene": "S03",
+      "revision": 22,
+      "selected": false,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S03-r22.native.png",
+        "sha256": "047e0af6d31f2cab9feab2250fb3a139cb51da107f5837bee5a2d442d29b4b4e",
+        "dimensions": [
+          1951,
+          806
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S03-r22.request.json",
+        "sha256": "2c649eef67bcf9e480ed77db1567d154a2c39486a44c092ad0d4c5f5553fe0a3"
+      },
+      "reason": "retired before final selection; geometry, paper placement, style or authored story fidelity required another candidate; not the released image"
+    },
+    {
+      "scene": "S03",
+      "revision": 24,
+      "selected": false,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S03-r24.native.png",
+        "sha256": "e9baa4bcc3ebdc983230475697bfcc50ad9e38193a136b8b6d6fefb3dc3c5874",
+        "dimensions": [
+          1950,
+          807
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S03-r24.request.json",
+        "sha256": "407d64920008fc0bc446c74e63e091bd8689bfcb688da01436be8bdf87b45f9a"
+      },
+      "reason": "retired before final selection; geometry, paper placement, style or authored story fidelity required another candidate; not the released image"
+    },
+    {
+      "scene": "S03",
+      "revision": 25,
+      "selected": false,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S03-r25.native.png",
+        "sha256": "23a96164beea3980f09910d84b2fa7ed4063ca51667acf22d371fe9eb7a76cfb",
+        "dimensions": [
+          1950,
+          807
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S03-r25.request.json",
+        "sha256": "c4fb9f95a0b226ede979369ebef8f70765c863d175eeeca6a515d4aa41e490d1"
+      },
+      "reason": "retired before final selection; geometry, paper placement, style or authored story fidelity required another candidate; not the released image"
+    },
+    {
+      "scene": "S03",
+      "revision": 26,
+      "selected": false,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S03-r26.native.png",
+        "sha256": "9506c35386d6d99c88951d28eb84041c25f2926b4db5fec97c4f77e718cb7414",
+        "dimensions": [
+          1950,
+          807
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S03-r26.request.json",
+        "sha256": "1c5ad29da298514032aa31ff37b5902ff1ff979d93e61c6f7d5b19c36f7f5227"
+      },
+      "reason": "retired before final selection; geometry, paper placement, style or authored story fidelity required another candidate; not the released image"
+    },
+    {
+      "scene": "S03",
+      "revision": 29,
+      "selected": false,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S03-r29.native.png",
+        "sha256": "94de95e0aadbd1e031763e534b4ef7dd582354dfe62efe0d431820d89c7b5526",
+        "dimensions": [
+          1950,
+          807
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S03-r29.request.json",
+        "sha256": "a3cb39f444e52de2f0ecc60c23a4609fc53f3cf32ed0e6969bde87984616c473"
+      },
+      "reason": "retired before final selection; geometry, paper placement, style or authored story fidelity required another candidate; not the released image"
+    },
+    {
+      "scene": "S03",
+      "revision": 3,
+      "selected": false,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S03-r3.native.png",
+        "sha256": "fc14813ddc8d0f0c16d248c8a22fade2ea5b230917b6127eb4795a11db4d59ae",
+        "dimensions": [
+          1951,
+          806
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S03-r3.request.json",
+        "sha256": "a0c5b5ee0d1212978df6e1a552e9e9a15dd03de80242f36e00a24b50cf8046cb"
+      },
+      "reason": "retired before final selection; geometry, paper placement, style or authored story fidelity required another candidate; not the released image"
+    },
+    {
+      "scene": "S03",
+      "revision": 30,
+      "selected": true,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S03-r30.native.png",
+        "sha256": "24eacc1394fc601797ab1d03722f6ac51172d7b043fe0295c99b2b884bddbe26",
+        "dimensions": [
+          1950,
+          807
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S03-r30.request.json",
+        "sha256": "008a69e0ef4a8c4a200e5faead499ff8c09f4bdec4954787d305d2f54ff1fb33"
+      },
+      "reason": "selected; root fullart reviewed"
+    },
+    {
+      "scene": "S03",
+      "revision": 4,
+      "selected": false,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S03-r4.native.png",
+        "sha256": "dfcecd9b68ba75e5df0676940780a57dd15d35f627cf43b5c74cb93cc3b47985",
+        "dimensions": [
+          1951,
+          806
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S03-r4.request.json",
+        "sha256": "ab98d8a55ead9cfc295a6eec9d669c49229365c3613d5227ecc414dc0e4729aa"
+      },
+      "reason": "retired before final selection; geometry, paper placement, style or authored story fidelity required another candidate; not the released image"
+    },
+    {
+      "scene": "S03",
+      "revision": 5,
+      "selected": false,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S03-r5.native.png",
+        "sha256": "ad99878e9ecbef1ccfcd41e998e65ee34dd79351ec22b572109746459b576df6",
+        "dimensions": [
+          1951,
+          806
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S03-r5.request.json",
+        "sha256": "0d3563d4581e134fedf119a6425888c7b0194b7a970f44c3e674510d72ba0138"
+      },
+      "reason": "retired before final selection; geometry, paper placement, style or authored story fidelity required another candidate; not the released image"
+    },
+    {
+      "scene": "S03",
+      "revision": 6,
+      "selected": false,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S03-r6.native.png",
+        "sha256": "7bc91675f5a0b968c6ba0c5fa52117f6ac6bdaf23285819d5f8e6ca0106e4f26",
+        "dimensions": [
+          1951,
+          806
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S03-r6.request.json",
+        "sha256": "b09502db0cf001b43dfaa7ba239e74c98d96d94f25b5418ef6c6f3f5a540f7bc"
+      },
+      "reason": "retired before final selection; geometry, paper placement, style or authored story fidelity required another candidate; not the released image"
+    },
+    {
+      "scene": "S03",
+      "revision": 7,
+      "selected": false,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S03-r7.native.png",
+        "sha256": "bfe13c3341a53e65eb2ebb0185d71ce143bc5a1000fe615b9e2dc960c0932ec6",
+        "dimensions": [
+          1951,
+          806
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S03-r7.request.json",
+        "sha256": "3248252faa6bc288e1eac98223e58148c27204a0c8bc107dce173659c12462b5"
+      },
+      "reason": "retired before final selection; geometry, paper placement, style or authored story fidelity required another candidate; not the released image"
+    },
+    {
+      "scene": "S03",
+      "revision": 8,
+      "selected": false,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S03-r8.native.png",
+        "sha256": "f6242de580f5b4f5b561d3708263d4b966b405b901e0e6b0bf6a8b0fcced730f",
+        "dimensions": [
+          1951,
+          806
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S03-r8.request.json",
+        "sha256": "31a73c370bdb1a9a38436ffd19697d775f6757c068e1a907e9e9fefcc226693c"
+      },
+      "reason": "retired before final selection; geometry, paper placement, style or authored story fidelity required another candidate; not the released image"
+    },
+    {
+      "scene": "S03",
+      "revision": 9,
+      "selected": false,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S03-r9.native.png",
+        "sha256": "0a046b152001357cc76515574defe6cfdd50623cfd3c33508033ee6d7add331b",
+        "dimensions": [
+          1731,
+          909
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S03-r9.request.json",
+        "sha256": "ba21aee923eb36ba8f2f7c1bdb1d1e6151d93c2de66514d258ba66c8d9eda54b"
+      },
+      "reason": "retired before final selection; geometry, paper placement, style or authored story fidelity required another candidate; not the released image"
+    },
+    {
+      "scene": "S04",
+      "revision": 1,
+      "selected": false,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S04-r1.native.png",
+        "sha256": "d0261f8c9d0a4efe6aaeb4d77c41907fbcc61406fcb51073fe3ecd96bfb90f46",
+        "dimensions": [
+          1951,
+          806
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S04-r1.request.json",
+        "sha256": "22a31c04be415bcb57ce9e718ffd16052420a65b974d2146f40b40129ab5b257"
+      },
+      "reason": "retired before final selection; geometry, paper placement, style or authored story fidelity required another candidate; not the released image"
+    },
+    {
+      "scene": "S04",
+      "revision": 2,
+      "selected": true,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S04-r2.native.png",
+        "sha256": "67319dcaa2fec5f0e57dff23c6ce11341d00a12048e5c652b1ce00a0c3fa2c16",
+        "dimensions": [
+          1951,
+          806
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S04-r2.request.json",
+        "sha256": "b3c368e127424d9d1b4b90a2486ddc7272de555e7a104d76ade593cd54fb9fb8"
+      },
+      "reason": "selected; root fullart reviewed"
+    },
+    {
+      "scene": "S05",
+      "revision": 1,
+      "selected": false,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S05-r1.native.png",
+        "sha256": "6b44e1fb89cae5063a8181db81aae8ba2f2ddebbd7522ceb0523a0e632bb0117",
+        "dimensions": [
+          1951,
+          806
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S05-r1.request.json",
+        "sha256": "c770748576f613eaa2e64852059f105feda39187f762b6afae40d56e4ca08802"
+      },
+      "reason": "retired before final selection; geometry, paper placement, style or authored story fidelity required another candidate; not the released image"
+    },
+    {
+      "scene": "S05",
+      "revision": 2,
+      "selected": true,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S05-r2.native.png",
+        "sha256": "660fec8c99b839b043ec3fc21b455a0c176845e4c2a5c23373033fe16adec161",
+        "dimensions": [
+          1951,
+          806
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S05-r2.request.json",
+        "sha256": "7a4618304e0de0e19ee2f78e6d978555baec256ae2dcf368b88b38887513926c"
+      },
+      "reason": "selected; root fullart reviewed"
+    },
+    {
+      "scene": "S06",
+      "revision": 1,
+      "selected": true,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S06-r1.native.png",
+        "sha256": "c02cb209035f8d512b8c657501f651704b3780367bb7b4dd80b513d909f25b4f",
+        "dimensions": [
+          1951,
+          806
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S06-r1.request.json",
+        "sha256": "2af5b48ba97284caa03e978091e34f1dcaee7f022a0ea3b079f3f916423d8558"
+      },
+      "reason": "selected; root fullart reviewed"
+    },
+    {
+      "scene": "S07",
+      "revision": 1,
+      "selected": false,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S07-r1.native.png",
+        "sha256": "fda8db7b94a49c612c75a91a2b83b6e1c9575e2d6a99c3107910c6ee009d98b9",
+        "dimensions": [
+          1951,
+          806
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S07-r1.request.json",
+        "sha256": "025696ca315c46b99268b760636a0d387c9c12ce8ef9ebe7f36db78e2fb2f673"
+      },
+      "reason": "retired before final selection; geometry, paper placement, style or authored story fidelity required another candidate; not the released image"
+    },
+    {
+      "scene": "S07",
+      "revision": 11,
+      "selected": false,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S07-r11.native.png",
+        "sha256": "5c6552777c7dfe2f405c875e40752493db3318c8e40d9aebd112c9a6ff2862a2",
+        "dimensions": [
+          1951,
+          806
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S07-r11.request.json",
+        "sha256": "25c6d2c39975fc77f52d44b85c276a6a37edb5397887dcef1a885cb9ea3d9f2d"
+      },
+      "reason": "retired before final selection; geometry, paper placement, style or authored story fidelity required another candidate; not the released image"
+    },
+    {
+      "scene": "S07",
+      "revision": 12,
+      "selected": true,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S07-r12.native.png",
+        "sha256": "c5928305a1391bdc9198933702bf741d1b9177c12742b33e8d7b65dd08c57c71",
+        "dimensions": [
+          1951,
+          806
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S07-r12.request.json",
+        "sha256": "531ee3b9b8028860595e20c3fc4753a5b812e82f5460fe70b1176a0f3e8da1b7"
+      },
+      "reason": "selected; root fullart reviewed"
+    },
+    {
+      "scene": "S07",
+      "revision": 2,
+      "selected": false,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S07-r2.native.png",
+        "sha256": "ad82913a48563bfb5219a9a2f05108ac3541b048f8f6f3ed9221ab9c3ff3bbe4",
+        "dimensions": [
+          1951,
+          806
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S07-r2.request.json",
+        "sha256": "015c94b45892a4c19b3b4879f9ea440c57e1001da65e604626fa1604a72f95ca"
+      },
+      "reason": "retired before final selection; geometry, paper placement, style or authored story fidelity required another candidate; not the released image"
+    },
+    {
+      "scene": "S07",
+      "revision": 3,
+      "selected": false,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S07-r3.native.png",
+        "sha256": "f0048f5ed3634ef956fa68ed86f77fbb843b07484942399382d5849b5d2b98e1",
+        "dimensions": [
+          1951,
+          806
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S07-r3.request.json",
+        "sha256": "0d55a98a35564d86d5fb078cea801ddea5d4d562c3f5d5ef9346c0d6d55e6d34"
+      },
+      "reason": "retired before final selection; geometry, paper placement, style or authored story fidelity required another candidate; not the released image"
+    },
+    {
+      "scene": "S07",
+      "revision": 4,
+      "selected": false,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S07-r4.native.png",
+        "sha256": "f106ac154a0acfa60d5e4ac0e6cc4fefc13b71a5d0a099e171969287ad6f3702",
+        "dimensions": [
+          1951,
+          806
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S07-r4.request.json",
+        "sha256": "2a7aee1830fe1fb1a84594a149b2d6fbee95288dbb8bff6bb5028d490102b6d4"
+      },
+      "reason": "retired before final selection; geometry, paper placement, style or authored story fidelity required another candidate; not the released image"
+    },
+    {
+      "scene": "S07",
+      "revision": 5,
+      "selected": false,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S07-r5.native.png",
+        "sha256": "9bcf9fc29f28ff3ca155b51f85707542d28fdf76d37d942352f46de2defef713",
+        "dimensions": [
+          1951,
+          806
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S07-r5.request.json",
+        "sha256": "dffc5f045e31a6f39ae496abae01ce0f1fdcb0fd627a77348840e174fa805dcb"
+      },
+      "reason": "retired before final selection; geometry, paper placement, style or authored story fidelity required another candidate; not the released image"
+    },
+    {
+      "scene": "S07",
+      "revision": 6,
+      "selected": false,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S07-r6.native.png",
+        "sha256": "a95647f358969439f2c8eafd5061218bd1f2dc545b8cd8e7999e39511f66117c",
+        "dimensions": [
+          1951,
+          806
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S07-r6.request.json",
+        "sha256": "c39ea459c58c878fa7cd5c243a26902c6c8020eb6b2d9b14101affffc931b203"
+      },
+      "reason": "retired before final selection; geometry, paper placement, style or authored story fidelity required another candidate; not the released image"
+    },
+    {
+      "scene": "S07",
+      "revision": 7,
+      "selected": false,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S07-r7.native.png",
+        "sha256": "bb9a79b087f818a84727bd01bcf015c3aec5643efbd01e0ebcac0cfe230ace9f",
+        "dimensions": [
+          1951,
+          806
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S07-r7.request.json",
+        "sha256": "37d47a4630147e5743621d485bff9ff45a4ed75c96fdcb046a62ba526e613714"
+      },
+      "reason": "retired before final selection; geometry, paper placement, style or authored story fidelity required another candidate; not the released image"
+    },
+    {
+      "scene": "S07",
+      "revision": 8,
+      "selected": false,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S07-r8.native.png",
+        "sha256": "5c637a3c7a6461b6510f1abdddf433a10869063b7dea7e644f610df8fd0d3f1e",
+        "dimensions": [
+          1951,
+          806
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S07-r8.request.json",
+        "sha256": "c6a84623143931f9e44e91d28ef09502a3e1d2cd0b7371c1295b85e916975955"
+      },
+      "reason": "retired before final selection; geometry, paper placement, style or authored story fidelity required another candidate; not the released image"
+    },
+    {
+      "scene": "S08",
+      "revision": 1,
+      "selected": true,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S08-r1.native.png",
+        "sha256": "07221fec85aafc95cfcb059f107a3421189412b49b0299568d422c7168a39188",
+        "dimensions": [
+          1951,
+          806
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S08-r1.request.json",
+        "sha256": "0558e5caa2928b41ca6fcde0367e37193eeb50d388d5472a32710421fd3d7f15"
+      },
+      "reason": "selected; root fullart reviewed"
+    },
+    {
+      "scene": "S09",
+      "revision": 1,
+      "selected": true,
+      "native": {
+        "artifact": "external-artifact:right-effort/art/S09-r1.native.png",
+        "sha256": "79ba57657ea2b05e65a68b7d18d0eb5ca67e9a25f5e21c3f86077ae86c64d802",
+        "dimensions": [
+          1950,
+          807
+        ]
+      },
+      "requestEvidence": {
+        "artifact": "external-artifact:right-effort/art/S09-r1.request.json",
+        "sha256": "1a4c76f410f68246ed9bddfe7ef69ec10e3a093357dac3f280ecfb75f921e950"
+      },
+      "reason": "selected; root fullart reviewed"
+    }
+  ],
+  "generationAncestryDisclosure": {
+    "artifact": "external-artifact:right-effort/art/ambiguous-candidate-batch.json",
+    "sha256": "ca388e00884373ae9bb76cbddfa435f01f86cdc2282ce8ace2e65597955189e2",
+    "note": "Two ancestor candidates retain an honestly unresolved prompt-to-native association; final r30/r12 unique calls are exactly recorded. All native-to-delivery pixel recipes remain independently reproducible."
+  },
+  "lastActionRepairClosure": {
+    "scene": "S02",
+    "revision": 3,
+    "reason": "Actual short landscape source glyphs touched the meaningful metal blade in r2; coherent same-size cat/fullhoe/fourcloud/bramble group moved up25native. Fresh exact r3 short and standard proof passes.",
+    "testedLanguages": [
+      "zh-Hant",
+      "en",
+      "ja"
+    ],
+    "reports": [
+      {
+        "artifact": "external-artifact:qa/S02-r3-short-real-blade-closure/report.json",
+        "sha256": "1259743d16d3589ff1923f4738e86b8fde1b3ab656bb63dd52a99a3f7f86287f",
+        "result": "pass",
+        "states": 3
+      },
+      {
+        "artifact": "external-artifact:qa/S02-r3-standard-real-blade-closure/report.json",
+        "sha256": "d43e4cda72a5b2550f31f7aa817e0564fc7cd37c5b9c49eb521a21e476f0bc9f",
+        "result": "pass",
+        "states": 6
+      }
+    ],
+    "scope": "This evidence closes the final S02 action repair; complete four-language reader verification is separately reported by the parent release QA."
+  }
+}
