@@ -1,0 +1,786 @@
+{
+  "schema": 1,
+  "purpose": "Read-only Book14 inventory for weekly handoff; no artwork/product implementation",
+  "createdAt": "2026-12-10T03:08:28.762773+00:00",
+  "bookId": "seven-factors",
+  "title": "七覺支",
+  "catalogNumber": 14,
+  "catalogTotalSteps": 37,
+  "BOOKPages": 12,
+  "scenesCount": 12,
+  "authoredCues": 36,
+  "syntheticAfterwordSteps": 1,
+  "totalQuoteOccurrencesInCues": 31,
+  "uniqueQuoteIDs": 16,
+  "HTMLTeachingInstances": 14,
+  "bakedTextVisualInventory": {
+    "S11": [
+      "擇法",
+      "精進",
+      "喜",
+      "輕安",
+      "定",
+      "捨",
+      "念"
+    ],
+    "S12": [
+      "擇法",
+      "精進",
+      "喜",
+      "輕安",
+      "定",
+      "捨",
+      "念"
+    ],
+    "count": 14,
+    "method": "Actual original contact-sheet visual review; re-open each full original before editing. Other ten originals show no baked Chinese in the viewed contact sheet.",
+    "unusedAsset": "assets/13.jpeg is a black scripture/reference still, not referenced by BOOK.pages/scenes; preserve without silently adding a new page."
+  },
+  "scenes": [
+    {
+      "id": "S01",
+      "title": "浮動",
+      "sceneStartPageIndex": 0,
+      "image": "../assets/01.webp",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "cues": 3,
+      "cueIds": [
+        "P001",
+        "P002",
+        "P003"
+      ],
+      "HTMLLabels": []
+    },
+    {
+      "id": "S02",
+      "title": "昏沉",
+      "sceneStartPageIndex": 1,
+      "image": "../assets/02.webp",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "cues": 2,
+      "cueIds": [
+        "P004",
+        "P005"
+      ],
+      "HTMLLabels": []
+    },
+    {
+      "id": "S03",
+      "title": "五蓋",
+      "sceneStartPageIndex": 2,
+      "image": "../assets/03.webp",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "cues": 2,
+      "cueIds": [
+        "P006",
+        "P007"
+      ],
+      "HTMLLabels": [
+        "貪欲",
+        "瞋恚",
+        "惛沉",
+        "掉悔",
+        "疑"
+      ]
+    },
+    {
+      "id": "S04",
+      "title": "念",
+      "sceneStartPageIndex": 3,
+      "image": "../assets/04.webp",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "cues": 4,
+      "cueIds": [
+        "P008",
+        "P009",
+        "P010",
+        "P011"
+      ],
+      "HTMLLabels": [
+        "念"
+      ]
+    },
+    {
+      "id": "S05",
+      "title": "擇法",
+      "sceneStartPageIndex": 4,
+      "image": "../assets/05.webp",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "cues": 3,
+      "cueIds": [
+        "P012",
+        "P013",
+        "P014"
+      ],
+      "HTMLLabels": [
+        "擇法"
+      ]
+    },
+    {
+      "id": "S06",
+      "title": "精進",
+      "sceneStartPageIndex": 5,
+      "image": "../assets/06.webp",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "cues": 2,
+      "cueIds": [
+        "P015",
+        "P016"
+      ],
+      "HTMLLabels": [
+        "精進"
+      ]
+    },
+    {
+      "id": "S07",
+      "title": "喜",
+      "sceneStartPageIndex": 6,
+      "image": "../assets/07.webp",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "cues": 2,
+      "cueIds": [
+        "P017",
+        "P018"
+      ],
+      "HTMLLabels": [
+        "喜"
+      ]
+    },
+    {
+      "id": "S08",
+      "title": "輕安",
+      "sceneStartPageIndex": 7,
+      "image": "../assets/08.webp",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "cues": 2,
+      "cueIds": [
+        "P019",
+        "P020"
+      ],
+      "HTMLLabels": [
+        "輕安"
+      ]
+    },
+    {
+      "id": "S09",
+      "title": "定",
+      "sceneStartPageIndex": 8,
+      "image": "../assets/09.webp",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "cues": 2,
+      "cueIds": [
+        "P021",
+        "P022"
+      ],
+      "HTMLLabels": [
+        "定"
+      ]
+    },
+    {
+      "id": "S10",
+      "title": "捨",
+      "sceneStartPageIndex": 9,
+      "image": "../assets/10.webp",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "cues": 2,
+      "cueIds": [
+        "P023",
+        "P024"
+      ],
+      "HTMLLabels": [
+        "捨"
+      ]
+    },
+    {
+      "id": "S11",
+      "title": "看火候，調整用功",
+      "sceneStartPageIndex": 10,
+      "image": "../assets/11.webp",
+      "dimensions": [
+        1671,
+        941
+      ],
+      "cues": 6,
+      "cueIds": [
+        "P025",
+        "P026",
+        "P027",
+        "P028",
+        "P029",
+        "P030"
+      ],
+      "HTMLLabels": [
+        "昏沉",
+        "浮動"
+      ]
+    },
+    {
+      "id": "S12",
+      "title": "七覺支總結",
+      "sceneStartPageIndex": 11,
+      "image": "../assets/12.webp",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "cues": 6,
+      "cueIds": [
+        "P031",
+        "P032",
+        "P033",
+        "P034",
+        "P035",
+        "P036"
+      ],
+      "HTMLLabels": []
+    }
+  ],
+  "quotes": {
+    "Q01": {
+      "quoteId": "Q01",
+      "source": "《雜阿含經》第713經",
+      "sourceId": "sa713",
+      "text": "是名五蓋說十。",
+      "type": "video_handoff_transcription",
+      "guideEmbeddedEnglishUIDs": [
+        "sn46.52"
+      ],
+      "translationStatus": "Candidate correspondence verified in existing guide, exact excerpt and Japanese availability still require official-text audit; preserve witness differences."
+    },
+    "Q02": {
+      "quoteId": "Q02",
+      "source": "《雜阿含經》第713經",
+      "sourceId": "sa713",
+      "text": "是名七覺分說為十四。",
+      "type": "video_handoff_transcription",
+      "guideEmbeddedEnglishUIDs": [
+        "sn46.52"
+      ],
+      "translationStatus": "Candidate correspondence verified in existing guide, exact excerpt and Japanese availability still require official-text audit; preserve witness differences."
+    },
+    "Q03": {
+      "quoteId": "Q03",
+      "source": "《雜阿含經》第715經",
+      "sourceId": "sa715",
+      "text": "何等為念覺分食？謂四念處思惟已",
+      "type": "video_handoff_transcription",
+      "guideEmbeddedEnglishUIDs": [
+        "sn46.51"
+      ],
+      "translationStatus": "Candidate correspondence verified in existing guide, exact excerpt and Japanese availability still require official-text audit; preserve witness differences."
+    },
+    "Q04": {
+      "quoteId": "Q04",
+      "source": "《雜阿含經》第713經",
+      "sourceId": "sa713",
+      "text": "有內法心念住、有外法心念住；彼內法念住即是念覺分，是智是等覺，能轉趣涅槃；彼外法念住即是念覺分，是智是等覺，能轉趣涅槃。",
+      "type": "video_handoff_transcription",
+      "guideEmbeddedEnglishUIDs": [
+        "sn46.52"
+      ],
+      "translationStatus": "Candidate correspondence verified in existing guide, exact excerpt and Japanese availability still require official-text audit; preserve witness differences."
+    },
+    "Q05": {
+      "quoteId": "Q05",
+      "source": "《雜阿含經》第713經",
+      "sourceId": "sa713",
+      "text": "有擇善法、擇不善法。彼善法擇，即是擇法覺分，是智是等覺，能轉趣涅槃。彼不善法擇，即是擇法覺分，是智是等覺，能轉趣涅槃。",
+      "type": "video_handoff_transcription",
+      "guideEmbeddedEnglishUIDs": [
+        "sn46.52"
+      ],
+      "translationStatus": "Candidate correspondence verified in existing guide, exact excerpt and Japanese availability still require official-text audit; preserve witness differences."
+    },
+    "Q06": {
+      "quoteId": "Q06",
+      "source": "《雜阿含經》第713經",
+      "sourceId": "sa713",
+      "text": "有精進斷不善法，有精進長養善法。彼斷不善法精進，即是精進覺分，是智是等覺，能轉趣涅槃。彼長養善法精進，即是精進覺分，是智是等覺，能轉趣涅槃。",
+      "type": "video_handoff_transcription",
+      "guideEmbeddedEnglishUIDs": [
+        "sn46.52"
+      ],
+      "translationStatus": "Candidate correspondence verified in existing guide, exact excerpt and Japanese availability still require official-text audit; preserve witness differences."
+    },
+    "Q07": {
+      "quoteId": "Q07",
+      "source": "《雜阿含經》第715經",
+      "sourceId": "sa715",
+      "text": "何等為精進覺分食？彼四正斷思惟，",
+      "type": "video_handoff_transcription",
+      "guideEmbeddedEnglishUIDs": [
+        "sn46.51"
+      ],
+      "translationStatus": "Candidate correspondence verified in existing guide, exact excerpt and Japanese availability still require official-text audit; preserve witness differences."
+    },
+    "Q08": {
+      "quoteId": "Q08",
+      "source": "《雜阿含經》第713經",
+      "sourceId": "sa713",
+      "text": "有喜，有喜處。彼喜即是喜覺分，是智是等覺，能轉趣涅槃。彼喜處，亦即是喜覺分，是智是等覺，能轉趣涅槃。",
+      "type": "video_handoff_transcription",
+      "guideEmbeddedEnglishUIDs": [
+        "sn46.52"
+      ],
+      "translationStatus": "Candidate correspondence verified in existing guide, exact excerpt and Japanese availability still require official-text audit; preserve witness differences."
+    },
+    "Q09": {
+      "quoteId": "Q09",
+      "source": "《雜阿含經》第713經",
+      "sourceId": "sa713",
+      "text": "有身猗息，有心猗息。彼身猗息，即是猗覺分，是智是等覺，能轉趣涅槃。彼心猗息，即是猗覺分，是智是等覺，能轉趣涅槃。",
+      "type": "video_handoff_transcription",
+      "guideEmbeddedEnglishUIDs": [
+        "sn46.52"
+      ],
+      "translationStatus": "Candidate correspondence verified in existing guide, exact excerpt and Japanese availability still require official-text audit; preserve witness differences."
+    },
+    "Q10": {
+      "quoteId": "Q10",
+      "source": "《雜阿含經》第713經",
+      "sourceId": "sa713",
+      "text": "有定，有定相。彼定即是定覺分，是智是等覺，能轉趣涅槃。彼定相即是定覺分，是智是等覺，能轉趣涅槃。",
+      "type": "video_handoff_transcription",
+      "guideEmbeddedEnglishUIDs": [
+        "sn46.52"
+      ],
+      "translationStatus": "Candidate correspondence verified in existing guide, exact excerpt and Japanese availability still require official-text audit; preserve witness differences."
+    },
+    "Q11": {
+      "quoteId": "Q11",
+      "source": "《雜阿含經》第810經",
+      "sourceId": "sa810",
+      "text": "貪憂則滅，得平等捨",
+      "type": "video_handoff_transcription",
+      "guideEmbeddedEnglishUIDs": [
+        "sn54.13"
+      ],
+      "translationStatus": "Candidate correspondence verified in existing guide, exact excerpt and Japanese availability still require official-text audit; preserve witness differences."
+    },
+    "Q12": {
+      "quoteId": "Q12",
+      "source": "《雜阿含經》第713經",
+      "sourceId": "sa713",
+      "text": "有捨善法，有捨不善法。彼善法捨，即是捨覺分，是智是等覺，能轉趣涅槃。彼不善法捨，即是捨覺分，是智是等覺，能轉趣涅槃。",
+      "type": "video_handoff_transcription",
+      "guideEmbeddedEnglishUIDs": [
+        "sn46.52"
+      ],
+      "translationStatus": "Candidate correspondence verified in existing guide, exact excerpt and Japanese availability still require official-text audit; preserve witness differences."
+    },
+    "Q13": {
+      "quoteId": "Q13",
+      "source": "《雜阿含經》第714經",
+      "sourceId": "sa714",
+      "text": "若微劣心生、微劣猶豫，是時應修擇法覺分、精進覺分、喜覺分。所以者何？微劣心生、微劣猶豫，以此諸法示、教、照、喜。譬如小火，欲令其燃，足其乾薪。",
+      "type": "video_handoff_transcription",
+      "guideEmbeddedEnglishUIDs": [
+        "sn46.53"
+      ],
+      "translationStatus": "Candidate correspondence verified in existing guide, exact excerpt and Japanese availability still require official-text audit; preserve witness differences."
+    },
+    "Q14": {
+      "quoteId": "Q14",
+      "source": "《雜阿含經》第714經",
+      "sourceId": "sa714",
+      "text": "若掉心生、掉心猶豫，修猗覺分、定覺分、捨覺分。所以者何？掉心生、掉心猶豫，此等諸法能令內住一心攝持。譬如燃火，欲令其滅，足其燋炭，彼火則滅。",
+      "type": "video_handoff_transcription",
+      "guideEmbeddedEnglishUIDs": [
+        "sn46.53"
+      ],
+      "translationStatus": "Candidate correspondence verified in existing guide, exact excerpt and Japanese availability still require official-text audit; preserve witness differences."
+    },
+    "Q15": {
+      "quoteId": "Q15",
+      "source": "《雜阿含經》第714經",
+      "sourceId": "sa714",
+      "text": "念覺分者，一切兼助。",
+      "type": "video_handoff_transcription",
+      "guideEmbeddedEnglishUIDs": [
+        "sn46.53"
+      ],
+      "translationStatus": "Candidate correspondence verified in existing guide, exact excerpt and Japanese availability still require official-text audit; preserve witness differences."
+    },
+    "Q16": {
+      "quoteId": "Q16",
+      "source": "《中部》第10經〈念住經〉",
+      "sourceId": "mn10",
+      "text": "有念覺支時，了知有念覺支；沒有時，了知沒有。了知未生起的覺支如何生起，以及已生起的覺支如何修習圓滿。",
+      "type": "video_handoff_transcription",
+      "guideEmbeddedEnglishUIDs": [
+        "dn22",
+        "mn10"
+      ],
+      "translationStatus": "Candidate correspondence verified in existing guide, exact excerpt and Japanese availability still require official-text audit; preserve witness differences."
+    }
+  },
+  "existingGuideEnglishBlocks": {
+    "sn46.52": 26,
+    "sn46.53": 17,
+    "sn46.51": 26,
+    "sn54.13": 27,
+    "mn10": 27,
+    "dn22": 32
+  },
+  "JapaneseCandidateUIDs": [
+    "sn46.52",
+    "sn46.53",
+    "sn46.51",
+    "sn54.13",
+    "mn10"
+  ],
+  "JapaneseVerification": "Not fetched or audited in this inventory. Use official sc-data Japanese Kansai CC BY-NC-ND3, do not machine-translate quotes; guide has no Japanese blocks.",
+  "verifiedReuseCopies": [
+    {
+      "path": "four-jhanas/book/images/wide/S05-wide.jpg",
+      "SHA256": "eaf64769e71e206897cdc942632eef35176a96e6e9abcc3a874f201b2670a3e6",
+      "dimensions": [
+        2612,
+        1080
+      ]
+    },
+    {
+      "path": "anapana/book/images/wide/S03-wide.jpg",
+      "SHA256": "eaf64769e71e206897cdc942632eef35176a96e6e9abcc3a874f201b2670a3e6",
+      "dimensions": [
+        2612,
+        1080
+      ]
+    },
+    {
+      "path": "mindfulness/book/images/wide/S19-wide.jpg",
+      "SHA256": "eaf64769e71e206897cdc942632eef35176a96e6e9abcc3a874f201b2670a3e6",
+      "dimensions": [
+        2612,
+        1080
+      ]
+    }
+  ],
+  "reuseWarning": "These three already-published wide hindrance images match one another exactly, but seven-factors/assets/03.webp matches neither file bytes nor decoded RGB of checked related originals. This is a reuse candidate, not a claim that the Book14 original is byte-identical; compare visual story/robe/monster order and adapt book-local label coordinates. Do not re-encode reused JPG.",
+  "originalFileSHA256": {
+    "seven-factors/book/book-data.js": "136dc707236dedc0e3a3a022c1df702d7bcbbc7e577eae41fad3b5788c3805cc",
+    "seven-factors/book/panel-focus-data.js": "db13784dd964c60fce38683d56d080d362e0347e906b6e21823b24218541a657",
+    "seven-factors/book/book.js": "9417f687445120e6cea67549ea7276c2f8ea6eb3856b1a92c7895c4b66063365",
+    "seven-factors/book/index.html": "73713b8576e88908a9ab8873215241323033861856afc65731cb4e3e423b1461",
+    "play/collection/catalog.js": "a2c7bcc11cb7a724765be18f08a0443614bd724945b421fbb7d2dfeda5d1dab4",
+    "seven-factors/assets/03.webp": "c1babbbc1265e717463d7b9c87500a743902979421a20105f5fb6031a595d1ab",
+    "seven-factors/assets/01.webp": "d55e4039907d30b4e6c489774ff513151440882083767c56c54e28fc8b8e5b71",
+    "seven-factors/assets/02.webp": "03ce8b915d26a7ecdb9ce35da3e0e84e3755c2eeb1b3b128759a34bdee1dea0a",
+    "seven-factors/assets/04.webp": "17cbca01b556f43640ba1ed9299c330e9f57e6708e69f0a846b5eb5fc9ca53b5",
+    "seven-factors/assets/05.webp": "3b9d0534ed02bd36924386514cb22a02770d4e4ed459f6e05f2987c69fdf39db",
+    "seven-factors/assets/06.webp": "bbd87056bda0f162ef62919e8a5fb677f9e44e8ba6e84b6933c678458f9c6270",
+    "seven-factors/assets/07.webp": "1e592f5645a2691657064dcbe1496e9f074655ee9db0da0d32e73e87d1c821b3",
+    "seven-factors/assets/08.webp": "7ebe8f0ec21fab423dd1a2279a71b9b0f47b4d4a2f9a02926474d8dec324a665",
+    "seven-factors/assets/09.webp": "f930e1e0cc89a4b1ca61321945775a40feee7114275d9bf2ecd6829d8e15000d",
+    "seven-factors/assets/10.webp": "5ffa08b79b1e96755f28c6311a2e40de8f2553e01d91a9a1fabc52fb436f03b9",
+    "seven-factors/assets/11.webp": "42df54718fe2bc0ac714654cf628070b987aac5c91519d5c93449dc15177b97e",
+    "seven-factors/assets/12.webp": "0f2719034e01ec879e6af050db5ae1ea1e8714dcb7af85a5785a09d82fcdd66e",
+    "seven-factors/assets/13.jpeg": "4ee97b8a294eb0b38f41636a793917d8c74404a10cf266fa3c34818acec1a695",
+    "seven-factors/book/book.css": "f4a1e57f3a6c564eb5339a37612267dc56cb12eacd9a3b94691dc6b6f3af8bd4",
+    "seven-factors/guide.css": "acf065ad8f78be123020c318def9cb850c22dff7fe26f0e648a2f27e9d2d227e",
+    "seven-factors/index.html": "dbc8132d638dda34214a738ce967c91c5830500b8ede3ada865c69fe051c6edb"
+  },
+  "criticalImplementationNotes": [
+    "BOOK.pages has12scene-level items with nestedcues, not37flatpages. Preserve original Traditional Chinese nesteddata and synthesize localized currentItem without flattening authoredsource/migratingprogress.",
+    "readingSteps=36cueitems+oneafterword, showPage(page,cue), readingPosition() and index37contract must remain. scene.start is a0–11scene-page index; TOC and scene starts must not be treated as global cue index.",
+    "S11 panel-focus-data has original leftx0width42/rightx58width42;cue focus [null,null,null,left,right,null], central念lantern remains unmasked; remap masks to actual new full-wide frame and testall6cue states.",
+    "AGbookmark source reads frameWin.readingSteps, but book declares top-level const readingSteps (not an own window property by default). Root also notes PR184 priorbookmarkoffset. Investigate actual current runtime and preserve existing contracts with book-localcompatibleexposure if necessary; no unverifiedruntimebugclaim.",
+    "AG/collection progress parser uses first numerator/denominator from position-text; must stay37step progress before12scene page numbers.",
+    "Legacy source/dialog currently links relative QIDs and supports additional quote links; all localized fullsource links must follow current cue and be tested, including short ChineseQ01/Q02/Q15.",
+    "S12 syntheticafterword derives original two HTMLreader-note paragraphs; preserve exactHant and completion/ending gating.",
+    "No HeartSutra; do not add chapters. Do not modify other13books/sharedreader/maps/catalog/progress/story/SEO to force thisbook into Book13 assumptions."
+  ],
+  "baseCommit": "4dd497e8a6e68401e9ffeb3a412e726f0bdef330",
+  "status": "Inventory only; Book14 remake, translation, runtime fix and new verification NOT started.",
+  "readingStepMapping": [
+    {
+      "index": 0,
+      "page": 0,
+      "cue": 0,
+      "scene": "S01",
+      "cueId": "P001"
+    },
+    {
+      "index": 1,
+      "page": 0,
+      "cue": 1,
+      "scene": "S01",
+      "cueId": "P002"
+    },
+    {
+      "index": 2,
+      "page": 0,
+      "cue": 2,
+      "scene": "S01",
+      "cueId": "P003"
+    },
+    {
+      "index": 3,
+      "page": 1,
+      "cue": 0,
+      "scene": "S02",
+      "cueId": "P004"
+    },
+    {
+      "index": 4,
+      "page": 1,
+      "cue": 1,
+      "scene": "S02",
+      "cueId": "P005"
+    },
+    {
+      "index": 5,
+      "page": 2,
+      "cue": 0,
+      "scene": "S03",
+      "cueId": "P006"
+    },
+    {
+      "index": 6,
+      "page": 2,
+      "cue": 1,
+      "scene": "S03",
+      "cueId": "P007"
+    },
+    {
+      "index": 7,
+      "page": 3,
+      "cue": 0,
+      "scene": "S04",
+      "cueId": "P008"
+    },
+    {
+      "index": 8,
+      "page": 3,
+      "cue": 1,
+      "scene": "S04",
+      "cueId": "P009"
+    },
+    {
+      "index": 9,
+      "page": 3,
+      "cue": 2,
+      "scene": "S04",
+      "cueId": "P010"
+    },
+    {
+      "index": 10,
+      "page": 3,
+      "cue": 3,
+      "scene": "S04",
+      "cueId": "P011"
+    },
+    {
+      "index": 11,
+      "page": 4,
+      "cue": 0,
+      "scene": "S05",
+      "cueId": "P012"
+    },
+    {
+      "index": 12,
+      "page": 4,
+      "cue": 1,
+      "scene": "S05",
+      "cueId": "P013"
+    },
+    {
+      "index": 13,
+      "page": 4,
+      "cue": 2,
+      "scene": "S05",
+      "cueId": "P014"
+    },
+    {
+      "index": 14,
+      "page": 5,
+      "cue": 0,
+      "scene": "S06",
+      "cueId": "P015"
+    },
+    {
+      "index": 15,
+      "page": 5,
+      "cue": 1,
+      "scene": "S06",
+      "cueId": "P016"
+    },
+    {
+      "index": 16,
+      "page": 6,
+      "cue": 0,
+      "scene": "S07",
+      "cueId": "P017"
+    },
+    {
+      "index": 17,
+      "page": 6,
+      "cue": 1,
+      "scene": "S07",
+      "cueId": "P018"
+    },
+    {
+      "index": 18,
+      "page": 7,
+      "cue": 0,
+      "scene": "S08",
+      "cueId": "P019"
+    },
+    {
+      "index": 19,
+      "page": 7,
+      "cue": 1,
+      "scene": "S08",
+      "cueId": "P020"
+    },
+    {
+      "index": 20,
+      "page": 8,
+      "cue": 0,
+      "scene": "S09",
+      "cueId": "P021"
+    },
+    {
+      "index": 21,
+      "page": 8,
+      "cue": 1,
+      "scene": "S09",
+      "cueId": "P022"
+    },
+    {
+      "index": 22,
+      "page": 9,
+      "cue": 0,
+      "scene": "S10",
+      "cueId": "P023"
+    },
+    {
+      "index": 23,
+      "page": 9,
+      "cue": 1,
+      "scene": "S10",
+      "cueId": "P024"
+    },
+    {
+      "index": 24,
+      "page": 10,
+      "cue": 0,
+      "scene": "S11",
+      "cueId": "P025"
+    },
+    {
+      "index": 25,
+      "page": 10,
+      "cue": 1,
+      "scene": "S11",
+      "cueId": "P026"
+    },
+    {
+      "index": 26,
+      "page": 10,
+      "cue": 2,
+      "scene": "S11",
+      "cueId": "P027"
+    },
+    {
+      "index": 27,
+      "page": 10,
+      "cue": 3,
+      "scene": "S11",
+      "cueId": "P028"
+    },
+    {
+      "index": 28,
+      "page": 10,
+      "cue": 4,
+      "scene": "S11",
+      "cueId": "P029"
+    },
+    {
+      "index": 29,
+      "page": 10,
+      "cue": 5,
+      "scene": "S11",
+      "cueId": "P030"
+    },
+    {
+      "index": 30,
+      "page": 11,
+      "cue": 0,
+      "scene": "S12",
+      "cueId": "P031"
+    },
+    {
+      "index": 31,
+      "page": 11,
+      "cue": 1,
+      "scene": "S12",
+      "cueId": "P032"
+    },
+    {
+      "index": 32,
+      "page": 11,
+      "cue": 2,
+      "scene": "S12",
+      "cueId": "P033"
+    },
+    {
+      "index": 33,
+      "page": 11,
+      "cue": 3,
+      "scene": "S12",
+      "cueId": "P034"
+    },
+    {
+      "index": 34,
+      "page": 11,
+      "cue": 4,
+      "scene": "S12",
+      "cueId": "P035"
+    },
+    {
+      "index": 35,
+      "page": 11,
+      "cue": 5,
+      "scene": "S12",
+      "cueId": "P036"
+    },
+    {
+      "index": 36,
+      "page": 11,
+      "cue": 6,
+      "scene": "S12",
+      "syntheticAfterword": true
+    }
+  ]
+}
