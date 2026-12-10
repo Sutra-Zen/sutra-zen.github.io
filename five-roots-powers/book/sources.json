@@ -1,0 +1,3651 @@
+{
+  "schema": 1,
+  "bookId": "five-roots-powers",
+  "bookNumber": 13,
+  "totalSteps": 75,
+  "languages": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+  ],
+  "policy": "Traditional Chinese uses the original BOOK.pages array and all original raw wording, scripture, links, timing and order. Other editions have exactly75 pages. English and Japanese scripture are verbatim official witness quotations; differing parallel formulations remain explicitly distinguished.",
+  "quoteOccurrencesPerLanguage": 79,
+  "uniqueQuoteIds": 14,
+  "originalBookDataSHA256": "ee2021d479d9c2f98c0e75b98a73e40ceaf69ad23bfb01fad1d38c29fd2ed5ea",
+  "runtimeSourceSnapshot": {
+    "five-roots-powers/book/book-data.js": "ee2021d479d9c2f98c0e75b98a73e40ceaf69ad23bfb01fad1d38c29fd2ed5ea",
+    "five-roots-powers/book/i18n.js": "3731dacc5a99e97a02b34e8a97d96eabe1e40ab18898b25eb97347122b3b2506",
+    "five-roots-powers/book/book.js": "db1c404181d286df74c7a645db3f3902e0a7d4ab834f201f4eb7e4b585993ac0",
+    "five-roots-powers/book/book.css": "b044256ac24ffe77d5109fea3474be4e6af5706f45cd6d0fa5bbbffda4442c41",
+    "five-roots-powers/book/index.html": "6e7a0d60c100e3f7648ca5ede72cc433a27dd02a1d8b84fbcb9596cd6e054b70",
+    "five-roots-powers/book/art-layout.json": "1cd248de533080e6a8212f39e5174b820dcb9dbc197c93276a84cd56b329778c",
+    "game_antigravity/reader.js": "9c495f6e900daa698f8d82d7ef10fc6f0cedcc97eb9d12ebebbf7139eab1b79d",
+    "game_antigravity/app.js": "594c576ae3089e0af7c0dad1d0d0a326d53c906af03df6a452f5a6558b94633a",
+    "game_antigravity/index.html": "c536f9aa9ecf21b35a075e752d55de9469e13682600fb61e1b9d583b952883a3"
+  },
+  "authoritativeRegistry": {
+    "result": "pass",
+    "createdAt": "2026-12-09T23:01:02.981398+00:00",
+    "bookId": "five-roots-powers",
+    "quoteCount": 14,
+    "repositoryCommits": {
+      "bilara-data": "091c16cf8bd18a83acc6297dc6e71dca721807c3",
+      "sc-data": "7420066ad6993b30c7d393a0d8a17c3add80d285"
+    },
+    "method": "English: inspect guide first, then retain exact pinned Bilara source segment words/punctuation, trim terminal source whitespace only, join consecutive segments with spaces and paragraphs with two LF. Japanese: remove only source navigation Msdiv anchor and footer, extract exact contiguous visible paragraph substrings including all translator additions, join selected paragraphs with two LF. No adapted scripture wording or added ellipsis.",
+    "guide": {
+      "file": "canonical-guide.html",
+      "SHA256": "c302f3497a9cec3bc1d72f6a056b0a6e148ff4e4118022416fc808a166ba4d2c",
+      "extractedUnits": "canonical-guide-en-units.json"
+    },
+    "snapshots": {
+      "sn48.43": {
+        "en": {
+          "artifact": "external-artifact:sources/canonical-sn48.43-en.json",
+          "SHA256": "c21495b3e3137b0bcc3317e341e82d5e3e6c8124ab917ba07f63943e40b1456e",
+          "repositoryCommit": "091c16cf8bd18a83acc6297dc6e71dca721807c3",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/091c16cf8bd18a83acc6297dc6e71dca721807c3/translation/en/sujato/sutta/sn/sn48/sn48.43_translation-en-sujato.json"
+        },
+        "ja": {
+          "artifact": "external-artifact:sources/canonical-sn48.43-ja.html",
+          "SHA256": "ec22c43356ed9b554b5c4fc2cf0d3468a32497f16b5ad4816b51d189594612bf",
+          "repositoryCommit": "7420066ad6993b30c7d393a0d8a17c3add80d285",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/7420066ad6993b30c7d393a0d8a17c3add80d285/html_text/jpn/pli/sutta/sn/sn48/sn48.43.html"
+        }
+      },
+      "sn48.8": {
+        "en": {
+          "artifact": "external-artifact:sources/canonical-sn48.8-en.json",
+          "SHA256": "4a3345aac1135f1894d402f582fdfcbbb255607f784f5acf814cefbba6f54de2",
+          "repositoryCommit": "091c16cf8bd18a83acc6297dc6e71dca721807c3",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/091c16cf8bd18a83acc6297dc6e71dca721807c3/translation/en/sujato/sutta/sn/sn48/sn48.8_translation-en-sujato.json"
+        },
+        "ja": {
+          "artifact": "external-artifact:sources/canonical-sn48.8-ja.html",
+          "SHA256": "38baeab0c7da4c769085ce5359938ee1b70f689197c818a39095f8e77211fa78",
+          "repositoryCommit": "7420066ad6993b30c7d393a0d8a17c3add80d285",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/7420066ad6993b30c7d393a0d8a17c3add80d285/html_text/jpn/pli/sutta/sn/sn48/sn48.8.html"
+        }
+      },
+      "sn48.10": {
+        "en": {
+          "artifact": "external-artifact:sources/canonical-sn48.10-en.json",
+          "SHA256": "b8dabfae8a413d4ae73a094335988bddd215efb88e916299e81aba733a4df426",
+          "repositoryCommit": "091c16cf8bd18a83acc6297dc6e71dca721807c3",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/091c16cf8bd18a83acc6297dc6e71dca721807c3/translation/en/sujato/sutta/sn/sn48/sn48.10_translation-en-sujato.json"
+        },
+        "ja": {
+          "artifact": "external-artifact:sources/canonical-sn48.10-ja.html",
+          "SHA256": "9674ad271fd2a84e00a7887f3a6b7c0485338571db3c655bcf3f540b06837380",
+          "repositoryCommit": "7420066ad6993b30c7d393a0d8a17c3add80d285",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/7420066ad6993b30c7d393a0d8a17c3add80d285/html_text/jpn/pli/sutta/sn/sn48/sn48.10.html"
+        }
+      },
+      "an5.15": {
+        "en": {
+          "artifact": "external-artifact:sources/canonical-an5.15-en.json",
+          "SHA256": "68ed2402b67665374c54b5325789fbb12f69da1db2b89b5a8e2a0ff461ca7efa",
+          "repositoryCommit": "091c16cf8bd18a83acc6297dc6e71dca721807c3",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/091c16cf8bd18a83acc6297dc6e71dca721807c3/translation/en/sujato/sutta/an/an5/an5.15_translation-en-sujato.json"
+        },
+        "ja": {
+          "artifact": "external-artifact:sources/canonical-an5.15-ja.html",
+          "SHA256": "210f74c8cdb7eecaae1ef1b9e968b67bade222fd1aa77fba87071373c61ee5fc",
+          "repositoryCommit": "7420066ad6993b30c7d393a0d8a17c3add80d285",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/7420066ad6993b30c7d393a0d8a17c3add80d285/html_text/jpn/pli/sutta/an/an5/an5.15.html"
+        }
+      },
+      "sn48.52": {
+        "en": {
+          "artifact": "external-artifact:sources/canonical-sn48.52-en.json",
+          "SHA256": "d3650253d1b785b443761bbddd11b8260dcdb33ac42cdcad5ac17722c44c900a",
+          "repositoryCommit": "091c16cf8bd18a83acc6297dc6e71dca721807c3",
+          "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/091c16cf8bd18a83acc6297dc6e71dca721807c3/translation/en/sujato/sutta/sn/sn48/sn48.52_translation-en-sujato.json"
+        },
+        "ja": {
+          "artifact": "external-artifact:sources/canonical-sn48.52-ja.html",
+          "SHA256": "2f8287134098ec437763794654a1bc7e65a0310cda301d2d51d03e8cfef758c3",
+          "repositoryCommit": "7420066ad6993b30c7d393a0d8a17c3add80d285",
+          "url": "https://raw.githubusercontent.com/suttacentral/sc-data/7420066ad6993b30c7d393a0d8a17c3add80d285/html_text/jpn/pli/sutta/sn/sn48/sn48.52.html"
+        }
+      }
+    },
+    "parallelCatalog": {
+      "sa646": {
+        "file": "canonical-sa646-parallels.json",
+        "SHA256": "fc7ddc524eac65241326ece4f45dc58248737db66567c5b19814a5c67f5b9e48",
+        "url": "https://suttacentral.net/api/parallels/sa646",
+        "fullParallelTargets": [
+          "sn48.8",
+          "an5.15",
+          "sa675"
+        ]
+      },
+      "sa647": {
+        "file": "canonical-sa647-parallels.json",
+        "SHA256": "91ce7563a17c31bd7b33f0c558492684eeaa9e3c93b9324201971093c06f20eb",
+        "url": "https://suttacentral.net/api/parallels/sa647",
+        "fullParallelTargets": [
+          "sn48.10",
+          "sn48.9"
+        ]
+      },
+      "sa654": {
+        "file": "canonical-sa654-parallels.json",
+        "SHA256": "8f0c8078dd3c3c6fa302891c095c4dfc74fe74600e7683bedbe119c81d826e09",
+        "url": "https://suttacentral.net/api/parallels/sa654",
+        "fullParallelTargets": [
+          "sn48.52",
+          "sa658",
+          "sa657",
+          "sa656",
+          "sa655",
+          "sa601-700"
+        ]
+      },
+      "sa675": {
+        "file": "canonical-sa675-parallels.json",
+        "SHA256": "2e37d3f33185aa896ec5a96394d238a92c20bd7add11e7aea5d093a486b2b137",
+        "url": "https://suttacentral.net/api/parallels/sa675",
+        "fullParallelTargets": [
+          "an5.15",
+          "an5.14",
+          "sa646",
+          "sn48.8"
+        ]
+      }
+    },
+    "quotes": {
+      "Q01": {
+        "originalChinese": {
+          "quoteId": "Q01",
+          "source": "《相應部》第48.43經〈娑雞多經〉",
+          "text": "「比丘們!什麼法門,由此法門該河算作一條水流呢?比丘們!沙洲之前的水流與沙洲之後的水流。比丘們!這是法門,由此法門該河算作一條水流。\n「比丘們!什麼法門,由此法門該河算作二條水流呢?比丘們!沙洲北邊的水流與沙洲南邊的水流。比丘們!這是法門,由此法門該河算作二條水流。\n「比丘們!同樣地,信根者,可謂信力;信力者,可謂信根。精進根者,可謂精進力;精進力者,可謂精進根。念根者,可謂念力;念力者,可謂念根。定根者,可謂定力;定力者,可謂定根。慧根者,可謂慧力;慧力者,可謂慧根。",
+          "type": "handoff_transcription"
+        },
+        "en": {
+          "quoteId": "Q01",
+          "source": "SN 48.43 · At Sāketa · Bhikkhu Sujato · SuttaCentral · CC0 1.0",
+          "text": "And what’s the method in which that river can be reckoned to have just one stream? By taking into account the water to the east and the west of the island, that river can be reckoned to have just one stream.\n\nAnd what’s the method in which that river can be reckoned to have two streams? By taking into account the water to the north and the south of the island, that river can be reckoned to have two streams.\n\nBy the same method, the faculty of faith is the power of faith, and the power of faith is the faculty of faith. The faculty of energy is the power of energy, and the power of energy is the faculty of energy. The faculty of mindfulness is the power of mindfulness, and the power of mindfulness is the faculty of mindfulness. The faculty of immersion is the power of immersion, and the power of immersion is the faculty of immersion. The faculty of wisdom is the power of wisdom, and the power of wisdom is the faculty of wisdom.",
+          "paragraphs": [
+            "And what’s the method in which that river can be reckoned to have just one stream? By taking into account the water to the east and the west of the island, that river can be reckoned to have just one stream.",
+            "And what’s the method in which that river can be reckoned to have two streams? By taking into account the water to the north and the south of the island, that river can be reckoned to have two streams.",
+            "By the same method, the faculty of faith is the power of faith, and the power of faith is the faculty of faith. The faculty of energy is the power of energy, and the power of energy is the faculty of energy. The faculty of mindfulness is the power of mindfulness, and the power of mindfulness is the faculty of mindfulness. The faculty of immersion is the power of immersion, and the power of immersion is the faculty of immersion. The faculty of wisdom is the power of wisdom, and the power of wisdom is the faculty of wisdom."
+          ],
+          "href": "https://suttacentral.net/sn48.43/en/sujato",
+          "sourceUID": "sn48.43",
+          "translator": "Bhikkhu Sujato",
+          "license": "CC0 1.0",
+          "sourceNote": "This is the same SN 48.43 discourse, in Bhikkhu Sujato’s translation. The original Chinese handoff describes the one stream as before/after the island; this Pāli translation explicitly says east/west. The Chinese edition is preserved unchanged.",
+          "evidence": {
+            "snapshot": {
+              "artifact": "external-artifact:sources/canonical-sn48.43-en.json",
+              "SHA256": "c21495b3e3137b0bcc3317e341e82d5e3e6c8124ab917ba07f63943e40b1456e",
+              "repositoryCommit": "091c16cf8bd18a83acc6297dc6e71dca721807c3",
+              "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/091c16cf8bd18a83acc6297dc6e71dca721807c3/translation/en/sujato/sutta/sn/sn48/sn48.43_translation-en-sujato.json"
+            },
+            "segmentGroups": [
+              [
+                "sn48.43:5.1",
+                "sn48.43:5.2",
+                "sn48.43:5.3"
+              ],
+              [
+                "sn48.43:6.1",
+                "sn48.43:6.2",
+                "sn48.43:6.3"
+              ],
+              [
+                "sn48.43:6.4",
+                "sn48.43:6.5",
+                "sn48.43:6.6",
+                "sn48.43:6.7",
+                "sn48.43:6.8"
+              ]
+            ],
+            "textSHA256": "2e8e4729ea85dc6d8ddd207714854201d717cd104b31c284af92265e12d1040e",
+            "exactSegmentTrimAndJoin": true,
+            "firstPriorityGuideContainment": true
+          }
+        },
+        "ja": {
+          "quoteId": "Q01",
+          "source": "相応部48.43「サーケータの経」・関西パーリ語実習会 (Kansai Pāli Language Practice Group) 訳／SuttaCentral／© 2023／Creative Commons Attribution-NonCommercial-NoDerivs 3.0 (CC BY-NC-ND 3.0)",
+          "text": "比丘たちよ、では、どのようなものが、教相なのですか⸺その教相に由来して、まさしく、『その川の一つの流れ』という名称に至ります。比丘たちよ、そして、すなわち、その洲の、東の際にある水であり、さらに、すなわち、西の際にある水です。比丘たちよ、これが、まさに、教相となります⸺その教相に由来して、まさしく、『その川の一つの流れ』という名称に至ります。\n\n比丘たちよ、では、どのようなものが、教相なのですか⸺その教相に由来して、まさしく、『その川の二つの流れ』という名称に至ります。比丘たちよ、そして、すなわち、その洲の、北の際にある水であり、さらに、すなわち、南の際にある水です。比丘たちよ、これが、まさに、教相となります⸺その教相に由来して、まさしく、『その川の二つの流れ』という名称に至ります。比丘たちよ、まさしく、このように、まさに、それが信の機能であるなら、それは信の力であり、それが信の力であるなら、それは信の機能であり、それが精進の機能であるなら、それは精進の力であり、それが精進の力であるなら、それは精進の機能であり、それが気づきの機能であるなら、それは気づきの力であり、それが気づきの力であるなら、それは気づきの機能であり、それが禅定の機能であるなら、それは禅定の力であり、それが禅定の力であるなら、それは禅定の機能であり、それが智慧の機能であるなら、それは智慧の力であり、それが智慧の力であるなら、それは智慧の機能です。",
+          "paragraphs": [
+            "比丘たちよ、では、どのようなものが、教相なのですか⸺その教相に由来して、まさしく、『その川の一つの流れ』という名称に至ります。比丘たちよ、そして、すなわち、その洲の、東の際にある水であり、さらに、すなわち、西の際にある水です。比丘たちよ、これが、まさに、教相となります⸺その教相に由来して、まさしく、『その川の一つの流れ』という名称に至ります。",
+            "比丘たちよ、では、どのようなものが、教相なのですか⸺その教相に由来して、まさしく、『その川の二つの流れ』という名称に至ります。比丘たちよ、そして、すなわち、その洲の、北の際にある水であり、さらに、すなわち、南の際にある水です。比丘たちよ、これが、まさに、教相となります⸺その教相に由来して、まさしく、『その川の二つの流れ』という名称に至ります。比丘たちよ、まさしく、このように、まさに、それが信の機能であるなら、それは信の力であり、それが信の力であるなら、それは信の機能であり、それが精進の機能であるなら、それは精進の力であり、それが精進の力であるなら、それは精進の機能であり、それが気づきの機能であるなら、それは気づきの力であり、それが気づきの力であるなら、それは気づきの機能であり、それが禅定の機能であるなら、それは禅定の力であり、それが禅定の力であるなら、それは禅定の機能であり、それが智慧の機能であるなら、それは智慧の力であり、それが智慧の力であるなら、それは智慧の機能です。"
+          ],
+          "href": "https://suttacentral.net/sn48.43/jpn/kansai",
+          "sourceUID": "sn48.43",
+          "translator": "関西パーリ語実習会 (Kansai Pāli Language Practice Group)",
+          "license": "CC BY-NC-ND 3.0",
+          "sourceNote": "同じSN48.43の関西パーリ語実習会訳です。元の中国語原稿は洲の「前・後」と記しますが、このパーリ並行訳は「東・西」と記します。中国語原稿は変更していません。",
+          "evidence": {
+            "snapshot": {
+              "artifact": "external-artifact:sources/canonical-sn48.43-ja.html",
+              "SHA256": "ec22c43356ed9b554b5c4fc2cf0d3468a32497f16b5ad4816b51d189594612bf",
+              "repositoryCommit": "7420066ad6993b30c7d393a0d8a17c3add80d285",
+              "url": "https://raw.githubusercontent.com/suttacentral/sc-data/7420066ad6993b30c7d393a0d8a17c3add80d285/html_text/jpn/pli/sutta/sn/sn48/sn48.43.html"
+            },
+            "paragraphSubstrings": [
+              {
+                "paragraphIndex": 3,
+                "startCodepoint": 0,
+                "endCodepoint": 172,
+                "paragraphSHA256": "754dbf155798ed08df2e90e1b08ddbc4c085c192d42b940a39adf1fc835ce9e1"
+              },
+              {
+                "paragraphIndex": 4,
+                "startCodepoint": 0,
+                "endCodepoint": 442,
+                "paragraphSHA256": "cc894e96454618d5b42ec37d7d686e0247c397d4630c73909d04ff9d6656560e"
+              }
+            ],
+            "textSHA256": "1a4e3706916e66cb6fd0b7661b32c9493538f828a84ad5c9c9c693f22277188c",
+            "exactVisibleSourceSubstrings": true
+          }
+        }
+      },
+      "Q02": {
+        "originalChinese": {
+          "quoteId": "Q02",
+          "source": "《雜阿含經》第646經",
+          "text": "有五根。何等為五?謂信根、精進根、念根、定根、慧根。信根者,當知是四不壞淨;精進根者,當知是四正斷;念根者,當知是四念處;定根者,當知是四禪;慧根者,當知是四聖諦。",
+          "type": "handoff_transcription"
+        },
+        "en": {
+          "quoteId": "Q02",
+          "source": "SN 48.8 · Should Be Seen · Bhikkhu Sujato · SuttaCentral · CC0 1.0",
+          "text": "“Mendicants, there are these five faculties. What five? The faculties of faith, energy, mindfulness, immersion, and wisdom. And where should the faculty of faith be seen? In the four factors of stream-entry. And where should the faculty of energy be seen? In the four right efforts. And where should the faculty of mindfulness be seen? In the four kinds of mindfulness meditation. And where should the faculty of immersion be seen? In the four absorptions. And where should the faculty of wisdom be seen? In the four noble truths. These are the five faculties.”",
+          "paragraphs": [
+            "“Mendicants, there are these five faculties. What five? The faculties of faith, energy, mindfulness, immersion, and wisdom. And where should the faculty of faith be seen? In the four factors of stream-entry. And where should the faculty of energy be seen? In the four right efforts. And where should the faculty of mindfulness be seen? In the four kinds of mindfulness meditation. And where should the faculty of immersion be seen? In the four absorptions. And where should the faculty of wisdom be seen? In the four noble truths. These are the five faculties.”"
+          ],
+          "href": "https://suttacentral.net/sn48.8/en/sujato",
+          "sourceUID": "sn48.8",
+          "translator": "Bhikkhu Sujato",
+          "license": "CC0 1.0",
+          "sourceNote": "Full discourse parallel to SA 646. This Pāli text says four factors of stream-entry; the Chinese witness says four unshakable purities. These formulations are retained in their respective witnesses, not silently equated.",
+          "evidence": {
+            "snapshot": {
+              "artifact": "external-artifact:sources/canonical-sn48.8-en.json",
+              "SHA256": "4a3345aac1135f1894d402f582fdfcbbb255607f784f5acf814cefbba6f54de2",
+              "repositoryCommit": "091c16cf8bd18a83acc6297dc6e71dca721807c3",
+              "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/091c16cf8bd18a83acc6297dc6e71dca721807c3/translation/en/sujato/sutta/sn/sn48/sn48.8_translation-en-sujato.json"
+            },
+            "segmentGroups": [
+              [
+                "sn48.8:1.1",
+                "sn48.8:1.2",
+                "sn48.8:1.3",
+                "sn48.8:1.4",
+                "sn48.8:1.5",
+                "sn48.8:1.6",
+                "sn48.8:1.7",
+                "sn48.8:1.8",
+                "sn48.8:1.9",
+                "sn48.8:1.10",
+                "sn48.8:1.11",
+                "sn48.8:1.12",
+                "sn48.8:1.13",
+                "sn48.8:1.14",
+                "sn48.8:1.15",
+                "sn48.8:1.16",
+                "sn48.8:1.17",
+                "sn48.8:1.18",
+                "sn48.8:1.19"
+              ]
+            ],
+            "textSHA256": "7b07b9577d4c43960f55d05f6e6702392f222e2d7df66b1acbaa871d7b8c0956",
+            "exactSegmentTrimAndJoin": true,
+            "firstPriorityGuideContainment": true
+          }
+        },
+        "ja": {
+          "quoteId": "Q02",
+          "source": "相応部48.8「見られるべきものの経」・関西パーリ語実習会 (Kansai Pāli Language Practice Group) 訳／SuttaCentral／© 2023／Creative Commons Attribution-NonCommercial-NoDerivs 3.0 (CC BY-NC-ND 3.0)",
+          "text": "「比丘たちよ、五つのものがあります。これらの機能です。どのようなものが、五つのものなのですか。信の機能であり……略……智慧の機能です。比丘たちよ、では、どこにおいて、信の機能は見られるべきですか。四つの預流の支分（正なる人士に慣れ親しむこと・正なる法を聞くこと・根源のままに意を為すこと・法を法のままに実践すること）において、ここにおいて、信の力は見られるべきです。比丘たちよ、では、どこにおいて、精進の機能は見られるべきですか。四つの正しい精励（四正勤）において、ここにおいて、精進の機能は見られるべきです。比丘たちよ、では、どこにおいて、気づきの機能は見られるべきですか。四つの気づきの確立（四念処・四念住）において、ここにおいて、気づきの機能は見られるべきです。比丘たちよ、では、どこにおいて、禅定の機能は見られるべきですか。四つの瞑想（四禅）において、ここにおいて、禅定の機能は見られるべきです。比丘たちよ、では、どこにおいて、智慧の機能は見られるべきですか。四つの聖なる真理（四聖諦）において、ここにおいて、智慧の機能は見られるべきです。比丘たちよ、まさに、これらの五つの機能があります」と。",
+          "paragraphs": [
+            "「比丘たちよ、五つのものがあります。これらの機能です。どのようなものが、五つのものなのですか。信の機能であり……略……智慧の機能です。比丘たちよ、では、どこにおいて、信の機能は見られるべきですか。四つの預流の支分（正なる人士に慣れ親しむこと・正なる法を聞くこと・根源のままに意を為すこと・法を法のままに実践すること）において、ここにおいて、信の力は見られるべきです。比丘たちよ、では、どこにおいて、精進の機能は見られるべきですか。四つの正しい精励（四正勤）において、ここにおいて、精進の機能は見られるべきです。比丘たちよ、では、どこにおいて、気づきの機能は見られるべきですか。四つの気づきの確立（四念処・四念住）において、ここにおいて、気づきの機能は見られるべきです。比丘たちよ、では、どこにおいて、禅定の機能は見られるべきですか。四つの瞑想（四禅）において、ここにおいて、禅定の機能は見られるべきです。比丘たちよ、では、どこにおいて、智慧の機能は見られるべきですか。四つの聖なる真理（四聖諦）において、ここにおいて、智慧の機能は見られるべきです。比丘たちよ、まさに、これらの五つの機能があります」と。"
+          ],
+          "href": "https://suttacentral.net/sn48.8/jpn/kansai",
+          "sourceUID": "sn48.8",
+          "translator": "関西パーリ語実習会 (Kansai Pāli Language Practice Group)",
+          "license": "CC BY-NC-ND 3.0",
+          "sourceNote": "『雑阿含経』646経の全体並行経です。漢訳は「四不壊浄」、このパーリ経は「四つの預流の支分」と説きます。両原典の表現の違いを保っています。",
+          "evidence": {
+            "snapshot": {
+              "artifact": "external-artifact:sources/canonical-sn48.8-ja.html",
+              "SHA256": "38baeab0c7da4c769085ce5359938ee1b70f689197c818a39095f8e77211fa78",
+              "repositoryCommit": "7420066ad6993b30c7d393a0d8a17c3add80d285",
+              "url": "https://raw.githubusercontent.com/suttacentral/sc-data/7420066ad6993b30c7d393a0d8a17c3add80d285/html_text/jpn/pli/sutta/sn/sn48/sn48.8.html"
+            },
+            "paragraphSubstrings": [
+              {
+                "paragraphIndex": 0,
+                "startCodepoint": 0,
+                "endCodepoint": 501,
+                "paragraphSHA256": "5e65d6bbec526f6a34f38129825383e5e8e027138a0c22e8a75f06ab998a4cb3"
+              }
+            ],
+            "textSHA256": "34ac567b1cddf88242a4984a8a6de4ae49cd86eca2c6c49f63ae78fa4d26d93a",
+            "exactVisibleSourceSubstrings": true
+          }
+        }
+      },
+      "Q03": {
+        "originalChinese": {
+          "quoteId": "Q03",
+          "source": "《雜阿含經》第646經",
+          "text": "信根者,當知是四不壞淨;",
+          "type": "handoff_transcription"
+        },
+        "en": {
+          "quoteId": "Q03",
+          "source": "SN 48.8 · Should Be Seen · Bhikkhu Sujato · SuttaCentral · CC0 1.0",
+          "text": "And where should the faculty of faith be seen? In the four factors of stream-entry.",
+          "paragraphs": [
+            "And where should the faculty of faith be seen? In the four factors of stream-entry."
+          ],
+          "href": "https://suttacentral.net/sn48.8/en/sujato",
+          "sourceUID": "sn48.8",
+          "translator": "Bhikkhu Sujato",
+          "license": "CC0 1.0",
+          "sourceNote": "Full discourse parallel to SA 646. The Pāli excerpt says four factors of stream-entry; the Chinese witness says four unshakable purities.",
+          "evidence": {
+            "snapshot": {
+              "artifact": "external-artifact:sources/canonical-sn48.8-en.json",
+              "SHA256": "4a3345aac1135f1894d402f582fdfcbbb255607f784f5acf814cefbba6f54de2",
+              "repositoryCommit": "091c16cf8bd18a83acc6297dc6e71dca721807c3",
+              "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/091c16cf8bd18a83acc6297dc6e71dca721807c3/translation/en/sujato/sutta/sn/sn48/sn48.8_translation-en-sujato.json"
+            },
+            "segmentGroups": [
+              [
+                "sn48.8:1.4",
+                "sn48.8:1.5"
+              ]
+            ],
+            "textSHA256": "82b4872b5525929d3f02cc02fdede0d1f766a22f1b865a777c89756f6bde9474",
+            "exactSegmentTrimAndJoin": true,
+            "firstPriorityGuideContainment": true
+          }
+        },
+        "ja": {
+          "quoteId": "Q03",
+          "source": "相応部48.8「見られるべきものの経」・関西パーリ語実習会 (Kansai Pāli Language Practice Group) 訳／SuttaCentral／© 2023／Creative Commons Attribution-NonCommercial-NoDerivs 3.0 (CC BY-NC-ND 3.0)",
+          "text": "比丘たちよ、では、どこにおいて、信の機能は見られるべきですか。四つの預流の支分（正なる人士に慣れ親しむこと・正なる法を聞くこと・根源のままに意を為すこと・法を法のままに実践すること）において、ここにおいて、信の力は見られるべきです。",
+          "paragraphs": [
+            "比丘たちよ、では、どこにおいて、信の機能は見られるべきですか。四つの預流の支分（正なる人士に慣れ親しむこと・正なる法を聞くこと・根源のままに意を為すこと・法を法のままに実践すること）において、ここにおいて、信の力は見られるべきです。"
+          ],
+          "href": "https://suttacentral.net/sn48.8/jpn/kansai",
+          "sourceUID": "sn48.8",
+          "translator": "関西パーリ語実習会 (Kansai Pāli Language Practice Group)",
+          "license": "CC BY-NC-ND 3.0",
+          "sourceNote": "『雑阿含経』646経の全体並行経です。漢訳の「四不壊浄」とパーリ経の「四つの預流の支分」は原典どおりに区別しています。関西訳の「信の力」という語も原文のまま引用しています。",
+          "evidence": {
+            "snapshot": {
+              "artifact": "external-artifact:sources/canonical-sn48.8-ja.html",
+              "SHA256": "38baeab0c7da4c769085ce5359938ee1b70f689197c818a39095f8e77211fa78",
+              "repositoryCommit": "7420066ad6993b30c7d393a0d8a17c3add80d285",
+              "url": "https://raw.githubusercontent.com/suttacentral/sc-data/7420066ad6993b30c7d393a0d8a17c3add80d285/html_text/jpn/pli/sutta/sn/sn48/sn48.8.html"
+            },
+            "paragraphSubstrings": [
+              {
+                "paragraphIndex": 0,
+                "startCodepoint": 67,
+                "endCodepoint": 183,
+                "paragraphSHA256": "5e65d6bbec526f6a34f38129825383e5e8e027138a0c22e8a75f06ab998a4cb3"
+              }
+            ],
+            "textSHA256": "bd495260790d21d57474628031bd35915ddbc2c19af54181b3242a5954a1a946",
+            "exactVisibleSourceSubstrings": true
+          }
+        }
+      },
+      "Q04": {
+        "originalChinese": {
+          "quoteId": "Q04",
+          "source": "《雜阿含經》第647經",
+          "text": "若比丘於如來所起淨信心,根本堅固,餘沙門、婆羅門、諸天、魔、\n梵、沙門、婆羅門,及餘世間,無能沮壞其心者,是名信根。",
+          "type": "handoff_transcription"
+        },
+        "en": {
+          "quoteId": "Q04",
+          "source": "SN 48.10 · Analysis (2nd) · Bhikkhu Sujato · SuttaCentral · CC0 1.0",
+          "text": "And what is the faculty of faith? It’s when a noble disciple has faith in the Realized One’s awakening: ‘That Blessed One is perfected, a fully awakened Buddha, accomplished in knowledge and conduct, holy, knower of the world, supreme guide for those fit for training, teacher of gods and humans, awakened, blessed.’ This is called the faculty of faith.",
+          "paragraphs": [
+            "And what is the faculty of faith? It’s when a noble disciple has faith in the Realized One’s awakening: ‘That Blessed One is perfected, a fully awakened Buddha, accomplished in knowledge and conduct, holy, knower of the world, supreme guide for those fit for training, teacher of gods and humans, awakened, blessed.’ This is called the faculty of faith."
+          ],
+          "href": "https://suttacentral.net/sn48.10/en/sujato",
+          "sourceUID": "sn48.10",
+          "translator": "Bhikkhu Sujato",
+          "license": "CC0 1.0",
+          "sourceNote": "Full discourse parallel to SA 647. This Pāli excerpt expresses faith in the Realized One’s awakening and qualities; the Chinese witness uses firm-rooted faith that others cannot overturn. The formulas differ.",
+          "evidence": {
+            "snapshot": {
+              "artifact": "external-artifact:sources/canonical-sn48.10-en.json",
+              "SHA256": "b8dabfae8a413d4ae73a094335988bddd215efb88e916299e81aba733a4df426",
+              "repositoryCommit": "091c16cf8bd18a83acc6297dc6e71dca721807c3",
+              "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/091c16cf8bd18a83acc6297dc6e71dca721807c3/translation/en/sujato/sutta/sn/sn48/sn48.10_translation-en-sujato.json"
+            },
+            "segmentGroups": [
+              [
+                "sn48.10:1.4",
+                "sn48.10:1.5",
+                "sn48.10:1.6",
+                "sn48.10:1.7"
+              ]
+            ],
+            "textSHA256": "d2419b31e0a4667ae1a4b2d6e6c8502f354d521c1ff41bf65a795cb5fc536733",
+            "exactSegmentTrimAndJoin": true,
+            "firstPriorityGuideContainment": true
+          }
+        },
+        "ja": {
+          "quoteId": "Q04",
+          "source": "相応部48.10「第二の区分の経」・関西パーリ語実習会 (Kansai Pāli Language Practice Group) 訳／SuttaCentral／© 2023／Creative Commons Attribution-NonCommercial-NoDerivs 3.0 (CC BY-NC-ND 3.0)",
+          "text": "比丘たちよ、では、どのようなものが、信の機能なのですか。比丘たちよ、ここに、聖なる弟子が、信ある者として〔世に〕有り、如来の覚りに信を置きます。『かくのごとくもまた、彼は、世尊は、阿羅漢であり、正等覚者であり、明知と行ないの成就者であり、善き至達者であり、世〔の一切〕を知る者であり、無上なる者であり、調御されるべき人の馭者であり、天〔の神々〕と人間たちの教師であり、覚者であり、世尊である』と。比丘たちよ、これは、信の機能と説かれます。",
+          "paragraphs": [
+            "比丘たちよ、では、どのようなものが、信の機能なのですか。比丘たちよ、ここに、聖なる弟子が、信ある者として〔世に〕有り、如来の覚りに信を置きます。『かくのごとくもまた、彼は、世尊は、阿羅漢であり、正等覚者であり、明知と行ないの成就者であり、善き至達者であり、世〔の一切〕を知る者であり、無上なる者であり、調御されるべき人の馭者であり、天〔の神々〕と人間たちの教師であり、覚者であり、世尊である』と。比丘たちよ、これは、信の機能と説かれます。"
+          ],
+          "href": "https://suttacentral.net/sn48.10/jpn/kansai",
+          "sourceUID": "sn48.10",
+          "translator": "関西パーリ語実習会 (Kansai Pāli Language Practice Group)",
+          "license": "CC BY-NC-ND 3.0",
+          "sourceNote": "『雑阿含経』647経の全体並行経です。このパーリ経は如来の覚りと徳目への信を説き、漢訳は他者に壊されない堅固な信を説きます。定型句の違いを保っています。",
+          "evidence": {
+            "snapshot": {
+              "artifact": "external-artifact:sources/canonical-sn48.10-ja.html",
+              "SHA256": "9674ad271fd2a84e00a7887f3a6b7c0485338571db3c655bcf3f540b06837380",
+              "repositoryCommit": "7420066ad6993b30c7d393a0d8a17c3add80d285",
+              "url": "https://raw.githubusercontent.com/suttacentral/sc-data/7420066ad6993b30c7d393a0d8a17c3add80d285/html_text/jpn/pli/sutta/sn/sn48/sn48.10.html"
+            },
+            "paragraphSubstrings": [
+              {
+                "paragraphIndex": 0,
+                "startCodepoint": 67,
+                "endCodepoint": 286,
+                "paragraphSHA256": "8d0d8cc232aea4a8027a0335788fcfec84b957806973dda42ecf9a6bb1ec1d53"
+              }
+            ],
+            "textSHA256": "891a123f1bdeaad04cd3f6329674f5f4afbcdd88641fd4575eea82caa4546d35",
+            "exactVisibleSourceSubstrings": true
+          }
+        }
+      },
+      "Q05": {
+        "originalChinese": {
+          "quoteId": "Q05",
+          "source": "《雜阿含經》第646經",
+          "text": "精進根者,當知是四正斷;",
+          "type": "handoff_transcription"
+        },
+        "en": {
+          "quoteId": "Q05",
+          "source": "SN 48.8 · Should Be Seen · Bhikkhu Sujato · SuttaCentral · CC0 1.0",
+          "text": "And where should the faculty of energy be seen? In the four right efforts.",
+          "paragraphs": [
+            "And where should the faculty of energy be seen? In the four right efforts."
+          ],
+          "href": "https://suttacentral.net/sn48.8/en/sujato",
+          "sourceUID": "sn48.8",
+          "translator": "Bhikkhu Sujato",
+          "license": "CC0 1.0",
+          "sourceNote": "Full discourse parallel to SA 646; corresponding faculty of energy and four right efforts.",
+          "evidence": {
+            "snapshot": {
+              "artifact": "external-artifact:sources/canonical-sn48.8-en.json",
+              "SHA256": "4a3345aac1135f1894d402f582fdfcbbb255607f784f5acf814cefbba6f54de2",
+              "repositoryCommit": "091c16cf8bd18a83acc6297dc6e71dca721807c3",
+              "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/091c16cf8bd18a83acc6297dc6e71dca721807c3/translation/en/sujato/sutta/sn/sn48/sn48.8_translation-en-sujato.json"
+            },
+            "segmentGroups": [
+              [
+                "sn48.8:1.7",
+                "sn48.8:1.8"
+              ]
+            ],
+            "textSHA256": "e4c1dbe5e719af1fe8752752147439996f436b985320fbcb80529de7f15ae9e7",
+            "exactSegmentTrimAndJoin": true,
+            "firstPriorityGuideContainment": true
+          }
+        },
+        "ja": {
+          "quoteId": "Q05",
+          "source": "相応部48.8「見られるべきものの経」・関西パーリ語実習会 (Kansai Pāli Language Practice Group) 訳／SuttaCentral／© 2023／Creative Commons Attribution-NonCommercial-NoDerivs 3.0 (CC BY-NC-ND 3.0)",
+          "text": "比丘たちよ、では、どこにおいて、精進の機能は見られるべきですか。四つの正しい精励（四正勤）において、ここにおいて、精進の機能は見られるべきです。",
+          "paragraphs": [
+            "比丘たちよ、では、どこにおいて、精進の機能は見られるべきですか。四つの正しい精励（四正勤）において、ここにおいて、精進の機能は見られるべきです。"
+          ],
+          "href": "https://suttacentral.net/sn48.8/jpn/kansai",
+          "sourceUID": "sn48.8",
+          "translator": "関西パーリ語実習会 (Kansai Pāli Language Practice Group)",
+          "license": "CC BY-NC-ND 3.0",
+          "sourceNote": "『雑阿含経』646経の全体並行経です。精進の機能と四正勤の対応を引用しています。",
+          "evidence": {
+            "snapshot": {
+              "artifact": "external-artifact:sources/canonical-sn48.8-ja.html",
+              "SHA256": "38baeab0c7da4c769085ce5359938ee1b70f689197c818a39095f8e77211fa78",
+              "repositoryCommit": "7420066ad6993b30c7d393a0d8a17c3add80d285",
+              "url": "https://raw.githubusercontent.com/suttacentral/sc-data/7420066ad6993b30c7d393a0d8a17c3add80d285/html_text/jpn/pli/sutta/sn/sn48/sn48.8.html"
+            },
+            "paragraphSubstrings": [
+              {
+                "paragraphIndex": 0,
+                "startCodepoint": 183,
+                "endCodepoint": 255,
+                "paragraphSHA256": "5e65d6bbec526f6a34f38129825383e5e8e027138a0c22e8a75f06ab998a4cb3"
+              }
+            ],
+            "textSHA256": "921424b773d09e4a96792acb36bf840abb7ff81d8516620d8a4a26241f9fba6e",
+            "exactVisibleSourceSubstrings": true
+          }
+        }
+      },
+      "Q06": {
+        "originalChinese": {
+          "quoteId": "Q06",
+          "source": "《雜阿含經》第647經",
+          "text": "已生惡不善法令斷,生欲、方便、攝心、增進;未生惡不善法不起,生欲、方便、攝心、增進;未生善法令起,生欲、方便、攝心、增進;已生善法住不忘,修習增廣,生欲、方便、攝心、增進,是名精進根。",
+          "type": "handoff_transcription"
+        },
+        "en": {
+          "quoteId": "Q06",
+          "source": "SN 48.10 · Analysis (2nd) · Bhikkhu Sujato · SuttaCentral · CC0 1.0",
+          "text": "They generate enthusiasm, try, make an effort, exert the mind, and strive so that bad, unskillful qualities don’t arise. They generate enthusiasm, try, make an effort, exert the mind, and strive so that bad, unskillful qualities that have arisen are given up. They generate enthusiasm, try, make an effort, exert the mind, and strive so that skillful qualities arise. They generate enthusiasm, try, make an effort, exert the mind, and strive so that skillful qualities that have arisen remain, are not lost, but increase, mature, and are fully developed. This is called the faculty of energy.",
+          "paragraphs": [
+            "They generate enthusiasm, try, make an effort, exert the mind, and strive so that bad, unskillful qualities don’t arise. They generate enthusiasm, try, make an effort, exert the mind, and strive so that bad, unskillful qualities that have arisen are given up. They generate enthusiasm, try, make an effort, exert the mind, and strive so that skillful qualities arise. They generate enthusiasm, try, make an effort, exert the mind, and strive so that skillful qualities that have arisen remain, are not lost, but increase, mature, and are fully developed. This is called the faculty of energy."
+          ],
+          "href": "https://suttacentral.net/sn48.10/en/sujato",
+          "sourceUID": "sn48.10",
+          "translator": "Bhikkhu Sujato",
+          "license": "CC0 1.0",
+          "sourceNote": "Full discourse parallel to SA 647. The Pāli orders prevention before abandonment; the Chinese handoff starts with abandonment. Both preserve all four tasks in their own original wording.",
+          "evidence": {
+            "snapshot": {
+              "artifact": "external-artifact:sources/canonical-sn48.10-en.json",
+              "SHA256": "b8dabfae8a413d4ae73a094335988bddd215efb88e916299e81aba733a4df426",
+              "repositoryCommit": "091c16cf8bd18a83acc6297dc6e71dca721807c3",
+              "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/091c16cf8bd18a83acc6297dc6e71dca721807c3/translation/en/sujato/sutta/sn/sn48/sn48.10_translation-en-sujato.json"
+            },
+            "segmentGroups": [
+              [
+                "sn48.10:2.3",
+                "sn48.10:2.4",
+                "sn48.10:2.5",
+                "sn48.10:2.6",
+                "sn48.10:2.7"
+              ]
+            ],
+            "textSHA256": "5a66f1209aa7dab6b6d4853246d856c6805dfc201e48f2ade1dba5f3a17c0799",
+            "exactSegmentTrimAndJoin": true,
+            "firstPriorityGuideContainment": true
+          }
+        },
+        "ja": {
+          "quoteId": "Q06",
+          "source": "相応部48.10「第二の区分の経」・関西パーリ語実習会 (Kansai Pāli Language Practice Group) 訳／SuttaCentral／© 2023／Creative Commons Attribution-NonCommercial-NoDerivs 3.0 (CC BY-NC-ND 3.0)",
+          "text": "彼は、諸々の〔いまだ〕生起していない悪しき善ならざる法（性質）の生起なきために、欲〔の思い〕（意欲）を生じさせ、努力し、精進に励み、心を励起し、精励します。諸々の〔すでに〕生起した悪しき善ならざる法（性質）の捨棄のために、欲〔の思い〕を生じさせ、努力し、精進に励み、心を励起し、精励します。諸々の〔いまだ〕生起していない善なる法（性質）の生起のために、欲〔の思い〕を生じさせ、努力し、精進に励み、心を励起し、精励します。諸々の〔すでに〕生起した善なる法（性質）の、止住のために、忘却なきために、より一層の状態のために、広大のために、修行の円満成就のために、欲〔の思い〕を生じさせ、努力し、精進に励み、心を励起し、精励します。比丘たちよ、これは、精進の機能と説かれます。",
+          "paragraphs": [
+            "彼は、諸々の〔いまだ〕生起していない悪しき善ならざる法（性質）の生起なきために、欲〔の思い〕（意欲）を生じさせ、努力し、精進に励み、心を励起し、精励します。諸々の〔すでに〕生起した悪しき善ならざる法（性質）の捨棄のために、欲〔の思い〕を生じさせ、努力し、精進に励み、心を励起し、精励します。諸々の〔いまだ〕生起していない善なる法（性質）の生起のために、欲〔の思い〕を生じさせ、努力し、精進に励み、心を励起し、精励します。諸々の〔すでに〕生起した善なる法（性質）の、止住のために、忘却なきために、より一層の状態のために、広大のために、修行の円満成就のために、欲〔の思い〕を生じさせ、努力し、精進に励み、心を励起し、精励します。比丘たちよ、これは、精進の機能と説かれます。"
+          ],
+          "href": "https://suttacentral.net/sn48.10/jpn/kansai",
+          "sourceUID": "sn48.10",
+          "translator": "関西パーリ語実習会 (Kansai Pāli Language Practice Group)",
+          "license": "CC BY-NC-ND 3.0",
+          "sourceNote": "『雑阿含経』647経の全体並行経です。パーリ経は未生の不善を防ぐことから、漢訳原稿は既生の不善を断つことから説きます。四つの勤めを各原典の語順で保っています。",
+          "evidence": {
+            "snapshot": {
+              "artifact": "external-artifact:sources/canonical-sn48.10-ja.html",
+              "SHA256": "9674ad271fd2a84e00a7887f3a6b7c0485338571db3c655bcf3f540b06837380",
+              "repositoryCommit": "7420066ad6993b30c7d393a0d8a17c3add80d285",
+              "url": "https://raw.githubusercontent.com/suttacentral/sc-data/7420066ad6993b30c7d393a0d8a17c3add80d285/html_text/jpn/pli/sutta/sn/sn48/sn48.10.html"
+            },
+            "paragraphSubstrings": [
+              {
+                "paragraphIndex": 1,
+                "startCodepoint": 156,
+                "endCodepoint": 490,
+                "paragraphSHA256": "5c10a1e5a5ab9048f5acb59411a7149fb8c126a4c60726d5ff72478613d72606"
+              }
+            ],
+            "textSHA256": "ae823706e0421b56e2af5f8a29c312906905118efc787155e97f32b4f7c4b7cd",
+            "exactVisibleSourceSubstrings": true
+          }
+        }
+      },
+      "Q07": {
+        "originalChinese": {
+          "quoteId": "Q07",
+          "source": "《雜阿含經》第646經",
+          "text": "念根者,當知是四念處;",
+          "type": "handoff_transcription"
+        },
+        "en": {
+          "quoteId": "Q07",
+          "source": "SN 48.8 · Should Be Seen · Bhikkhu Sujato · SuttaCentral · CC0 1.0",
+          "text": "And where should the faculty of mindfulness be seen? In the four kinds of mindfulness meditation.",
+          "paragraphs": [
+            "And where should the faculty of mindfulness be seen? In the four kinds of mindfulness meditation."
+          ],
+          "href": "https://suttacentral.net/sn48.8/en/sujato",
+          "sourceUID": "sn48.8",
+          "translator": "Bhikkhu Sujato",
+          "license": "CC0 1.0",
+          "sourceNote": "Full discourse parallel to SA 646; corresponding faculty of mindfulness and four establishments of mindfulness.",
+          "evidence": {
+            "snapshot": {
+              "artifact": "external-artifact:sources/canonical-sn48.8-en.json",
+              "SHA256": "4a3345aac1135f1894d402f582fdfcbbb255607f784f5acf814cefbba6f54de2",
+              "repositoryCommit": "091c16cf8bd18a83acc6297dc6e71dca721807c3",
+              "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/091c16cf8bd18a83acc6297dc6e71dca721807c3/translation/en/sujato/sutta/sn/sn48/sn48.8_translation-en-sujato.json"
+            },
+            "segmentGroups": [
+              [
+                "sn48.8:1.10",
+                "sn48.8:1.11"
+              ]
+            ],
+            "textSHA256": "d9cfd86121523fc126289277c5d6d2fed9548bbcec804d5a70a37d46615cb46e",
+            "exactSegmentTrimAndJoin": true,
+            "firstPriorityGuideContainment": true
+          }
+        },
+        "ja": {
+          "quoteId": "Q07",
+          "source": "相応部48.8「見られるべきものの経」・関西パーリ語実習会 (Kansai Pāli Language Practice Group) 訳／SuttaCentral／© 2023／Creative Commons Attribution-NonCommercial-NoDerivs 3.0 (CC BY-NC-ND 3.0)",
+          "text": "比丘たちよ、では、どこにおいて、気づきの機能は見られるべきですか。四つの気づきの確立（四念処・四念住）において、ここにおいて、気づきの機能は見られるべきです。",
+          "paragraphs": [
+            "比丘たちよ、では、どこにおいて、気づきの機能は見られるべきですか。四つの気づきの確立（四念処・四念住）において、ここにおいて、気づきの機能は見られるべきです。"
+          ],
+          "href": "https://suttacentral.net/sn48.8/jpn/kansai",
+          "sourceUID": "sn48.8",
+          "translator": "関西パーリ語実習会 (Kansai Pāli Language Practice Group)",
+          "license": "CC BY-NC-ND 3.0",
+          "sourceNote": "『雑阿含経』646経の全体並行経です。気づきの機能と四念処の対応を引用しています。",
+          "evidence": {
+            "snapshot": {
+              "artifact": "external-artifact:sources/canonical-sn48.8-ja.html",
+              "SHA256": "38baeab0c7da4c769085ce5359938ee1b70f689197c818a39095f8e77211fa78",
+              "repositoryCommit": "7420066ad6993b30c7d393a0d8a17c3add80d285",
+              "url": "https://raw.githubusercontent.com/suttacentral/sc-data/7420066ad6993b30c7d393a0d8a17c3add80d285/html_text/jpn/pli/sutta/sn/sn48/sn48.8.html"
+            },
+            "paragraphSubstrings": [
+              {
+                "paragraphIndex": 0,
+                "startCodepoint": 255,
+                "endCodepoint": 334,
+                "paragraphSHA256": "5e65d6bbec526f6a34f38129825383e5e8e027138a0c22e8a75f06ab998a4cb3"
+              }
+            ],
+            "textSHA256": "2c6e83ade9438bd8a459b83c2c935321803f0b64351e8b7747fbe53a74d3eae1",
+            "exactVisibleSourceSubstrings": true
+          }
+        }
+      },
+      "Q08": {
+        "originalChinese": {
+          "quoteId": "Q08",
+          "source": "《雜阿含經》第647經",
+          "text": "若比丘內身身觀住,慇懃方便,正念、正智,調伏世間貪憂;外身、內外身,受、心、法法觀念住亦如是說,是名念根。",
+          "type": "handoff_transcription"
+        },
+        "en": {
+          "quoteId": "Q08",
+          "source": "SN 48.10 · Analysis (2nd) · Bhikkhu Sujato · SuttaCentral · CC0 1.0",
+          "text": "They meditate observing an aspect of the body—keen, aware, and mindful, rid of covetousness and displeasure for the world. They meditate observing an aspect of feelings … mind … principles—keen, aware, and mindful, rid of covetousness and displeasure for the world. This is called the faculty of mindfulness.",
+          "paragraphs": [
+            "They meditate observing an aspect of the body—keen, aware, and mindful, rid of covetousness and displeasure for the world. They meditate observing an aspect of feelings … mind … principles—keen, aware, and mindful, rid of covetousness and displeasure for the world. This is called the faculty of mindfulness."
+          ],
+          "href": "https://suttacentral.net/sn48.10/en/sujato",
+          "sourceUID": "sn48.10",
+          "translator": "Bhikkhu Sujato",
+          "license": "CC0 1.0",
+          "sourceNote": "Full discourse parallel to SA 647. The Chinese excerpt explicitly lists internal/external/internal-and-external contemplation; the selected Pāli faculty formula gives the four objects without that expansion.",
+          "evidence": {
+            "snapshot": {
+              "artifact": "external-artifact:sources/canonical-sn48.10-en.json",
+              "SHA256": "b8dabfae8a413d4ae73a094335988bddd215efb88e916299e81aba733a4df426",
+              "repositoryCommit": "091c16cf8bd18a83acc6297dc6e71dca721807c3",
+              "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/091c16cf8bd18a83acc6297dc6e71dca721807c3/translation/en/sujato/sutta/sn/sn48/sn48.10_translation-en-sujato.json"
+            },
+            "segmentGroups": [
+              [
+                "sn48.10:3.3",
+                "sn48.10:3.4",
+                "sn48.10:3.5",
+                "sn48.10:3.6",
+                "sn48.10:3.7"
+              ]
+            ],
+            "textSHA256": "baf105ccfb682b84aa6fcd647b888d10c466a55b271849c4e36829afc1f91fb9",
+            "exactSegmentTrimAndJoin": true,
+            "firstPriorityGuideContainment": true
+          }
+        },
+        "ja": {
+          "quoteId": "Q08",
+          "source": "相応部48.10「第二の区分の経」・関西パーリ語実習会 (Kansai Pāli Language Practice Group) 訳／SuttaCentral／© 2023／Creative Commons Attribution-NonCommercial-NoDerivs 3.0 (CC BY-NC-ND 3.0)",
+          "text": "彼は、身体における身体の随観ある者として〔世に〕住みます⸺熱情ある者となり、正知の者となり、気づきある者となり、世における強欲〔の思い〕と失意〔の思い〕を取り除いて。諸々の感受における……略……。心における……略……。諸々の法（性質）における法（性質）の随観ある者として〔世に〕住みます⸺熱情ある者となり、正知の者となり、気づきある者となり、世における強欲〔の思い〕と失意〔の思い〕を取り除いて。比丘たちよ、これは、気づきの機能と説かれます。",
+          "paragraphs": [
+            "彼は、身体における身体の随観ある者として〔世に〕住みます⸺熱情ある者となり、正知の者となり、気づきある者となり、世における強欲〔の思い〕と失意〔の思い〕を取り除いて。諸々の感受における……略……。心における……略……。諸々の法（性質）における法（性質）の随観ある者として〔世に〕住みます⸺熱情ある者となり、正知の者となり、気づきある者となり、世における強欲〔の思い〕と失意〔の思い〕を取り除いて。比丘たちよ、これは、気づきの機能と説かれます。"
+          ],
+          "href": "https://suttacentral.net/sn48.10/jpn/kansai",
+          "sourceUID": "sn48.10",
+          "translator": "関西パーリ語実習会 (Kansai Pāli Language Practice Group)",
+          "license": "CC BY-NC-ND 3.0",
+          "sourceNote": "『雑阿含経』647経の全体並行経です。漢訳は内・外・内外の観察を明記し、ここに引用したパーリ経の機能の定型句は四つの対象を説きます。",
+          "evidence": {
+            "snapshot": {
+              "artifact": "external-artifact:sources/canonical-sn48.10-ja.html",
+              "SHA256": "9674ad271fd2a84e00a7887f3a6b7c0485338571db3c655bcf3f540b06837380",
+              "repositoryCommit": "7420066ad6993b30c7d393a0d8a17c3add80d285",
+              "url": "https://raw.githubusercontent.com/suttacentral/sc-data/7420066ad6993b30c7d393a0d8a17c3add80d285/html_text/jpn/pli/sutta/sn/sn48/sn48.10.html"
+            },
+            "paragraphSubstrings": [
+              {
+                "paragraphIndex": 2,
+                "startCodepoint": 129,
+                "endCodepoint": 350,
+                "paragraphSHA256": "d58fa04d28857107833502350b888cc7a5303d4fd4b41bfdd58313a4b08a3517"
+              }
+            ],
+            "textSHA256": "7923f7a55a39d519736e1c894f59dafad615e95b3f79a8c38a9fd9a9a38446e0",
+            "exactVisibleSourceSubstrings": true
+          }
+        }
+      },
+      "Q09": {
+        "originalChinese": {
+          "quoteId": "Q09",
+          "source": "《雜阿含經》第646經",
+          "text": "定根者,當知是四禪;",
+          "type": "handoff_transcription"
+        },
+        "en": {
+          "quoteId": "Q09",
+          "source": "SN 48.8 · Should Be Seen · Bhikkhu Sujato · SuttaCentral · CC0 1.0",
+          "text": "And where should the faculty of immersion be seen? In the four absorptions.",
+          "paragraphs": [
+            "And where should the faculty of immersion be seen? In the four absorptions."
+          ],
+          "href": "https://suttacentral.net/sn48.8/en/sujato",
+          "sourceUID": "sn48.8",
+          "translator": "Bhikkhu Sujato",
+          "license": "CC0 1.0",
+          "sourceNote": "Full discourse parallel to SA 646; corresponding faculty of immersion and four absorptions.",
+          "evidence": {
+            "snapshot": {
+              "artifact": "external-artifact:sources/canonical-sn48.8-en.json",
+              "SHA256": "4a3345aac1135f1894d402f582fdfcbbb255607f784f5acf814cefbba6f54de2",
+              "repositoryCommit": "091c16cf8bd18a83acc6297dc6e71dca721807c3",
+              "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/091c16cf8bd18a83acc6297dc6e71dca721807c3/translation/en/sujato/sutta/sn/sn48/sn48.8_translation-en-sujato.json"
+            },
+            "segmentGroups": [
+              [
+                "sn48.8:1.13",
+                "sn48.8:1.14"
+              ]
+            ],
+            "textSHA256": "32c3c236908b1a0b5bbaa7fe55c352da5f17d1f5ef6eb17893b153d85a2d4f17",
+            "exactSegmentTrimAndJoin": true,
+            "firstPriorityGuideContainment": true
+          }
+        },
+        "ja": {
+          "quoteId": "Q09",
+          "source": "相応部48.8「見られるべきものの経」・関西パーリ語実習会 (Kansai Pāli Language Practice Group) 訳／SuttaCentral／© 2023／Creative Commons Attribution-NonCommercial-NoDerivs 3.0 (CC BY-NC-ND 3.0)",
+          "text": "比丘たちよ、では、どこにおいて、禅定の機能は見られるべきですか。四つの瞑想（四禅）において、ここにおいて、禅定の機能は見られるべきです。",
+          "paragraphs": [
+            "比丘たちよ、では、どこにおいて、禅定の機能は見られるべきですか。四つの瞑想（四禅）において、ここにおいて、禅定の機能は見られるべきです。"
+          ],
+          "href": "https://suttacentral.net/sn48.8/jpn/kansai",
+          "sourceUID": "sn48.8",
+          "translator": "関西パーリ語実習会 (Kansai Pāli Language Practice Group)",
+          "license": "CC BY-NC-ND 3.0",
+          "sourceNote": "『雑阿含経』646経の全体並行経です。禅定の機能と四禅の対応を引用しています。",
+          "evidence": {
+            "snapshot": {
+              "artifact": "external-artifact:sources/canonical-sn48.8-ja.html",
+              "SHA256": "38baeab0c7da4c769085ce5359938ee1b70f689197c818a39095f8e77211fa78",
+              "repositoryCommit": "7420066ad6993b30c7d393a0d8a17c3add80d285",
+              "url": "https://raw.githubusercontent.com/suttacentral/sc-data/7420066ad6993b30c7d393a0d8a17c3add80d285/html_text/jpn/pli/sutta/sn/sn48/sn48.8.html"
+            },
+            "paragraphSubstrings": [
+              {
+                "paragraphIndex": 0,
+                "startCodepoint": 334,
+                "endCodepoint": 402,
+                "paragraphSHA256": "5e65d6bbec526f6a34f38129825383e5e8e027138a0c22e8a75f06ab998a4cb3"
+              }
+            ],
+            "textSHA256": "06bc6d35279e50a336950831772945d6dc4436b1cda8dd8d09b9c5d933f4ee14",
+            "exactVisibleSourceSubstrings": true
+          }
+        }
+      },
+      "Q10": {
+        "originalChinese": {
+          "quoteId": "Q10",
+          "source": "《雜阿含經》第647經",
+          "text": "若比丘離欲惡不善法,有覺有觀,離生喜樂,乃至第四禪具足住,是名定根。",
+          "type": "handoff_transcription"
+        },
+        "en": {
+          "quoteId": "Q10",
+          "source": "SN 48.10 · Analysis (2nd) · Bhikkhu Sujato · SuttaCentral · CC0 1.0",
+          "text": "Quite secluded from sensual pleasures, secluded from unskillful qualities, they enter and remain in the first absorption, which has the rapture and bliss born of seclusion, while placing the mind and keeping it connected. As the placing of the mind and keeping it connected are stilled, they enter and remain in the second absorption, which has the rapture and bliss born of immersion, with internal clarity and mind at one, without placing the mind and keeping it connected. And with the fading away of rapture, they enter and remain in the third absorption, where they meditate with equanimity, mindful and aware, experiencing for themselves the bliss of which the noble ones declare, ‘Equanimous and mindful, one meditates in bliss.’ With the giving up of pleasure and pain and the disappearance of former happiness and sadness, they enter and remain in the fourth absorption, without pleasure or pain, with pure equanimity and mindfulness. This is called the faculty of immersion.",
+          "paragraphs": [
+            "Quite secluded from sensual pleasures, secluded from unskillful qualities, they enter and remain in the first absorption, which has the rapture and bliss born of seclusion, while placing the mind and keeping it connected. As the placing of the mind and keeping it connected are stilled, they enter and remain in the second absorption, which has the rapture and bliss born of immersion, with internal clarity and mind at one, without placing the mind and keeping it connected. And with the fading away of rapture, they enter and remain in the third absorption, where they meditate with equanimity, mindful and aware, experiencing for themselves the bliss of which the noble ones declare, ‘Equanimous and mindful, one meditates in bliss.’ With the giving up of pleasure and pain and the disappearance of former happiness and sadness, they enter and remain in the fourth absorption, without pleasure or pain, with pure equanimity and mindfulness. This is called the faculty of immersion."
+          ],
+          "href": "https://suttacentral.net/sn48.10/en/sujato",
+          "sourceUID": "sn48.10",
+          "translator": "Bhikkhu Sujato",
+          "license": "CC0 1.0",
+          "sourceNote": "Full discourse parallel to SA 647. The Chinese witness abbreviates from first to fourth absorption; the Pāli counterpart here retains all four complete formulas.",
+          "evidence": {
+            "snapshot": {
+              "artifact": "external-artifact:sources/canonical-sn48.10-en.json",
+              "SHA256": "b8dabfae8a413d4ae73a094335988bddd215efb88e916299e81aba733a4df426",
+              "repositoryCommit": "091c16cf8bd18a83acc6297dc6e71dca721807c3",
+              "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/091c16cf8bd18a83acc6297dc6e71dca721807c3/translation/en/sujato/sutta/sn/sn48/sn48.10_translation-en-sujato.json"
+            },
+            "segmentGroups": [
+              [
+                "sn48.10:4.3",
+                "sn48.10:4.4",
+                "sn48.10:4.5",
+                "sn48.10:4.6",
+                "sn48.10:4.7"
+              ]
+            ],
+            "textSHA256": "d21aaaaa4c81d5a678964069a4c65ccbf0b61a5e8bd2d07c10b7d22899dd9f80",
+            "exactSegmentTrimAndJoin": true,
+            "firstPriorityGuideContainment": true
+          }
+        },
+        "ja": {
+          "quoteId": "Q10",
+          "source": "相応部48.10「第二の区分の経」・関西パーリ語実習会 (Kansai Pāli Language Practice Group) 訳／SuttaCentral／© 2023／Creative Commons Attribution-NonCommercial-NoDerivs 3.0 (CC BY-NC-ND 3.0)",
+          "text": "彼は、まさしく、諸々の欲望〔の対象〕から離れて、諸々の善ならざる法（性質）から離れて、〔粗雑なる〕思考を有し（有尋）、〔微細なる〕想念を有し（有伺）、遠離から生じる喜悦と安楽（喜楽）がある、第一の瞑想（初禅・第一禅）を成就して〔世に〕住みます。〔粗雑なる〕思考と〔微細なる〕想念の寂止あることから、内なる清信あり、心の専一なる状態あり、思考なく（無尋）、想念なく（無伺）、禅定から生じる喜悦と安楽がある、第二の瞑想（第二禅）を成就して〔世に〕住みます。さらに、喜悦の離貪あることから、そして、放捨の者として〔世に〕住み、かつまた、気づきと正知の者として〔世に住み〕、そして、身体による安楽を得知し、すなわち、その者のことを、聖者たちが、『放捨の者であり、気づきある者であり、安楽の住ある者である』と告げ知らせるところの、第三の瞑想（第三禅）を成就して〔世に〕住みます。かつまた、安楽の捨棄あることから、かつまた、苦痛の捨棄あることから、まさしく、過去において、悦意と失意の滅至あることから、苦でもなく楽でもない、放捨（捨）による気づきの完全なる清浄たる、第四の瞑想（第四禅）を成就して〔世に〕住みます。比丘たちよ、これは、禅定の機能と説かれます。",
+          "paragraphs": [
+            "彼は、まさしく、諸々の欲望〔の対象〕から離れて、諸々の善ならざる法（性質）から離れて、〔粗雑なる〕思考を有し（有尋）、〔微細なる〕想念を有し（有伺）、遠離から生じる喜悦と安楽（喜楽）がある、第一の瞑想（初禅・第一禅）を成就して〔世に〕住みます。〔粗雑なる〕思考と〔微細なる〕想念の寂止あることから、内なる清信あり、心の専一なる状態あり、思考なく（無尋）、想念なく（無伺）、禅定から生じる喜悦と安楽がある、第二の瞑想（第二禅）を成就して〔世に〕住みます。さらに、喜悦の離貪あることから、そして、放捨の者として〔世に〕住み、かつまた、気づきと正知の者として〔世に住み〕、そして、身体による安楽を得知し、すなわち、その者のことを、聖者たちが、『放捨の者であり、気づきある者であり、安楽の住ある者である』と告げ知らせるところの、第三の瞑想（第三禅）を成就して〔世に〕住みます。かつまた、安楽の捨棄あることから、かつまた、苦痛の捨棄あることから、まさしく、過去において、悦意と失意の滅至あることから、苦でもなく楽でもない、放捨（捨）による気づきの完全なる清浄たる、第四の瞑想（第四禅）を成就して〔世に〕住みます。比丘たちよ、これは、禅定の機能と説かれます。"
+          ],
+          "href": "https://suttacentral.net/sn48.10/jpn/kansai",
+          "sourceUID": "sn48.10",
+          "translator": "関西パーリ語実習会 (Kansai Pāli Language Practice Group)",
+          "license": "CC BY-NC-ND 3.0",
+          "sourceNote": "『雑阿含経』647経の全体並行経です。漢訳原稿は初禅から第四禅までを略記しますが、パーリ並行経の四つの定型句はすべて原文どおりに引用しています。",
+          "evidence": {
+            "snapshot": {
+              "artifact": "external-artifact:sources/canonical-sn48.10-ja.html",
+              "SHA256": "9674ad271fd2a84e00a7887f3a6b7c0485338571db3c655bcf3f540b06837380",
+              "repositoryCommit": "7420066ad6993b30c7d393a0d8a17c3add80d285",
+              "url": "https://raw.githubusercontent.com/suttacentral/sc-data/7420066ad6993b30c7d393a0d8a17c3add80d285/html_text/jpn/pli/sutta/sn/sn48/sn48.10.html"
+            },
+            "paragraphSubstrings": [
+              {
+                "paragraphIndex": 3,
+                "startCodepoint": 71,
+                "endCodepoint": 594,
+                "paragraphSHA256": "52e4584aca6d3ea549c51897ca8285d52e92b6ba0c53fcbe3ec80ff88511cbd0"
+              }
+            ],
+            "textSHA256": "5e472db90c0e4d7f4deec037f57a3708e1c43eaf1c55f76e9018f5415f77d79a",
+            "exactVisibleSourceSubstrings": true
+          }
+        }
+      },
+      "Q11": {
+        "originalChinese": {
+          "quoteId": "Q11",
+          "source": "《雜阿含經》第646經",
+          "text": "慧根者,當知是四聖諦。",
+          "type": "handoff_transcription"
+        },
+        "en": {
+          "quoteId": "Q11",
+          "source": "SN 48.8 · Should Be Seen · Bhikkhu Sujato · SuttaCentral · CC0 1.0",
+          "text": "And where should the faculty of wisdom be seen? In the four noble truths.",
+          "paragraphs": [
+            "And where should the faculty of wisdom be seen? In the four noble truths."
+          ],
+          "href": "https://suttacentral.net/sn48.8/en/sujato",
+          "sourceUID": "sn48.8",
+          "translator": "Bhikkhu Sujato",
+          "license": "CC0 1.0",
+          "sourceNote": "Full discourse parallel to SA 646; corresponding faculty of wisdom and four noble truths.",
+          "evidence": {
+            "snapshot": {
+              "artifact": "external-artifact:sources/canonical-sn48.8-en.json",
+              "SHA256": "4a3345aac1135f1894d402f582fdfcbbb255607f784f5acf814cefbba6f54de2",
+              "repositoryCommit": "091c16cf8bd18a83acc6297dc6e71dca721807c3",
+              "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/091c16cf8bd18a83acc6297dc6e71dca721807c3/translation/en/sujato/sutta/sn/sn48/sn48.8_translation-en-sujato.json"
+            },
+            "segmentGroups": [
+              [
+                "sn48.8:1.16",
+                "sn48.8:1.17"
+              ]
+            ],
+            "textSHA256": "7c9b77e0dfbd8a4aed7b8461bad397c9088fdcfd4244545d887a4bdbcf885362",
+            "exactSegmentTrimAndJoin": true,
+            "firstPriorityGuideContainment": true
+          }
+        },
+        "ja": {
+          "quoteId": "Q11",
+          "source": "相応部48.8「見られるべきものの経」・関西パーリ語実習会 (Kansai Pāli Language Practice Group) 訳／SuttaCentral／© 2023／Creative Commons Attribution-NonCommercial-NoDerivs 3.0 (CC BY-NC-ND 3.0)",
+          "text": "比丘たちよ、では、どこにおいて、智慧の機能は見られるべきですか。四つの聖なる真理（四聖諦）において、ここにおいて、智慧の機能は見られるべきです。",
+          "paragraphs": [
+            "比丘たちよ、では、どこにおいて、智慧の機能は見られるべきですか。四つの聖なる真理（四聖諦）において、ここにおいて、智慧の機能は見られるべきです。"
+          ],
+          "href": "https://suttacentral.net/sn48.8/jpn/kansai",
+          "sourceUID": "sn48.8",
+          "translator": "関西パーリ語実習会 (Kansai Pāli Language Practice Group)",
+          "license": "CC BY-NC-ND 3.0",
+          "sourceNote": "『雑阿含経』646経の全体並行経です。智慧の機能と四聖諦の対応を引用しています。",
+          "evidence": {
+            "snapshot": {
+              "artifact": "external-artifact:sources/canonical-sn48.8-ja.html",
+              "SHA256": "38baeab0c7da4c769085ce5359938ee1b70f689197c818a39095f8e77211fa78",
+              "repositoryCommit": "7420066ad6993b30c7d393a0d8a17c3add80d285",
+              "url": "https://raw.githubusercontent.com/suttacentral/sc-data/7420066ad6993b30c7d393a0d8a17c3add80d285/html_text/jpn/pli/sutta/sn/sn48/sn48.8.html"
+            },
+            "paragraphSubstrings": [
+              {
+                "paragraphIndex": 0,
+                "startCodepoint": 402,
+                "endCodepoint": 474,
+                "paragraphSHA256": "5e65d6bbec526f6a34f38129825383e5e8e027138a0c22e8a75f06ab998a4cb3"
+              }
+            ],
+            "textSHA256": "2b0ec4963f0c7229aee2ab26b7747e51466003c3f21d4a355ccdd7c9fcff9477",
+            "exactVisibleSourceSubstrings": true
+          }
+        }
+      },
+      "Q12": {
+        "originalChinese": {
+          "quoteId": "Q12",
+          "source": "《雜阿含經》第647經",
+          "text": "若比丘苦聖諦如實知,苦集聖諦、苦滅聖諦、苦滅道跡聖諦如實知,是名慧根。",
+          "type": "handoff_transcription"
+        },
+        "en": {
+          "quoteId": "Q12",
+          "source": "SN 48.10 · Analysis (2nd) · Bhikkhu Sujato · SuttaCentral · CC0 1.0",
+          "text": "They truly understand: ‘This is suffering’ … ‘This is the origin of suffering’ … ‘This is the cessation of suffering’ … ‘This is the practice that leads to the cessation of suffering’. This is called the faculty of wisdom.",
+          "paragraphs": [
+            "They truly understand: ‘This is suffering’ … ‘This is the origin of suffering’ … ‘This is the cessation of suffering’ … ‘This is the practice that leads to the cessation of suffering’. This is called the faculty of wisdom."
+          ],
+          "href": "https://suttacentral.net/sn48.10/en/sujato",
+          "sourceUID": "sn48.10",
+          "translator": "Bhikkhu Sujato",
+          "license": "CC0 1.0",
+          "sourceNote": "Full discourse parallel to SA 647. Source ellipses in Sujato’s four-truth formula are retained verbatim.",
+          "evidence": {
+            "snapshot": {
+              "artifact": "external-artifact:sources/canonical-sn48.10-en.json",
+              "SHA256": "b8dabfae8a413d4ae73a094335988bddd215efb88e916299e81aba733a4df426",
+              "repositoryCommit": "091c16cf8bd18a83acc6297dc6e71dca721807c3",
+              "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/091c16cf8bd18a83acc6297dc6e71dca721807c3/translation/en/sujato/sutta/sn/sn48/sn48.10_translation-en-sujato.json"
+            },
+            "segmentGroups": [
+              [
+                "sn48.10:5.3",
+                "sn48.10:5.4"
+              ]
+            ],
+            "textSHA256": "189e151c7773ffd2ffa9154bb37f9e9d197f08492d618e70280e022c6698d462",
+            "exactSegmentTrimAndJoin": true,
+            "firstPriorityGuideContainment": true
+          }
+        },
+        "ja": {
+          "quoteId": "Q12",
+          "source": "相応部48.10「第二の区分の経」・関西パーリ語実習会 (Kansai Pāli Language Practice Group) 訳／SuttaCentral／© 2023／Creative Commons Attribution-NonCommercial-NoDerivs 3.0 (CC BY-NC-ND 3.0)",
+          "text": "彼は、『これは、苦しみである』と、事実のとおりに覚知し、『これは、苦しみの集起である』と、事実のとおりに覚知し、『これは、苦しみの止滅である』と、事実のとおりに覚知し、『これは、苦しみの止滅に至る〔実践の〕道である』と、事実のとおりに覚知します。比丘たちよ、これは、智慧の機能と説かれます。",
+          "paragraphs": [
+            "彼は、『これは、苦しみである』と、事実のとおりに覚知し、『これは、苦しみの集起である』と、事実のとおりに覚知し、『これは、苦しみの止滅である』と、事実のとおりに覚知し、『これは、苦しみの止滅に至る〔実践の〕道である』と、事実のとおりに覚知します。比丘たちよ、これは、智慧の機能と説かれます。"
+          ],
+          "href": "https://suttacentral.net/sn48.10/jpn/kansai",
+          "sourceUID": "sn48.10",
+          "translator": "関西パーリ語実習会 (Kansai Pāli Language Practice Group)",
+          "license": "CC BY-NC-ND 3.0",
+          "sourceNote": "『雑阿含経』647経の全体並行経です。四聖諦を事実のとおりに知るという原典の句を引用しています。",
+          "evidence": {
+            "snapshot": {
+              "artifact": "external-artifact:sources/canonical-sn48.10-ja.html",
+              "SHA256": "9674ad271fd2a84e00a7887f3a6b7c0485338571db3c655bcf3f540b06837380",
+              "repositoryCommit": "7420066ad6993b30c7d393a0d8a17c3add80d285",
+              "url": "https://raw.githubusercontent.com/suttacentral/sc-data/7420066ad6993b30c7d393a0d8a17c3add80d285/html_text/jpn/pli/sutta/sn/sn48/sn48.10.html"
+            },
+            "paragraphSubstrings": [
+              {
+                "paragraphIndex": 4,
+                "startCodepoint": 108,
+                "endCodepoint": 253,
+                "paragraphSHA256": "25c60c469e4d03d476fdb10af1c7632404cd034ab6c39373b3cff99924bc9bb6"
+              }
+            ],
+            "textSHA256": "bb28abd562875ec3055f51b7a4f5cdefe1aaba502e8844997a7fe75c69f6f344",
+            "exactVisibleSourceSubstrings": true
+          }
+        }
+      },
+      "Q13": {
+        "originalChinese": {
+          "quoteId": "Q13",
+          "source": "《雜阿含經》第675經",
+          "text": "彼信力,當知是四不壞淨。精進力者,當知是四正斷。念力者,當知是四念處。定力者,當知是四禪。慧力者,當知是四聖諦。",
+          "type": "handoff_transcription"
+        },
+        "en": {
+          "quoteId": "Q13",
+          "source": "AN 5.15 · Should Be Seen · Bhikkhu Sujato · SuttaCentral · CC0 1.0",
+          "text": "“Mendicants, there are these five powers. What five? The powers of faith, energy, mindfulness, immersion, and wisdom. And where should the power of faith be seen? In the four factors of stream-entry. And where should the power of energy be seen? In the four right efforts. And where should the power of mindfulness be seen? In the four kinds of mindfulness meditation. And where should the power of immersion be seen? In the four absorptions. And where should the power of wisdom be seen? In the four noble truths. These are the five powers.”",
+          "paragraphs": [
+            "“Mendicants, there are these five powers. What five? The powers of faith, energy, mindfulness, immersion, and wisdom. And where should the power of faith be seen? In the four factors of stream-entry. And where should the power of energy be seen? In the four right efforts. And where should the power of mindfulness be seen? In the four kinds of mindfulness meditation. And where should the power of immersion be seen? In the four absorptions. And where should the power of wisdom be seen? In the four noble truths. These are the five powers.”"
+          ],
+          "href": "https://suttacentral.net/an5.15/en/sujato",
+          "sourceUID": "an5.15",
+          "translator": "Bhikkhu Sujato",
+          "license": "CC0 1.0",
+          "sourceNote": "Full discourse parallel to SA 675. This Pāli witness says four factors of stream-entry; the Chinese witness says four unshakable purities.",
+          "evidence": {
+            "snapshot": {
+              "artifact": "external-artifact:sources/canonical-an5.15-en.json",
+              "SHA256": "68ed2402b67665374c54b5325789fbb12f69da1db2b89b5a8e2a0ff461ca7efa",
+              "repositoryCommit": "091c16cf8bd18a83acc6297dc6e71dca721807c3",
+              "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/091c16cf8bd18a83acc6297dc6e71dca721807c3/translation/en/sujato/sutta/an/an5/an5.15_translation-en-sujato.json"
+            },
+            "segmentGroups": [
+              [
+                "an5.15:1.1",
+                "an5.15:1.2",
+                "an5.15:1.3",
+                "an5.15:1.4",
+                "an5.15:1.5",
+                "an5.15:1.6",
+                "an5.15:1.7",
+                "an5.15:1.8",
+                "an5.15:1.9",
+                "an5.15:1.10",
+                "an5.15:1.11",
+                "an5.15:1.12",
+                "an5.15:1.13",
+                "an5.15:1.14",
+                "an5.15:1.15",
+                "an5.15:1.16",
+                "an5.15:1.17",
+                "an5.15:1.18",
+                "an5.15:1.19"
+              ]
+            ],
+            "textSHA256": "addeba6007d3b1dd00607099987b093ecc7e078e125e1bb6799c39aa020133d3",
+            "exactSegmentTrimAndJoin": true,
+            "firstPriorityGuideContainment": true
+          }
+        },
+        "ja": {
+          "quoteId": "Q13",
+          "source": "増支部5.15「見られるべきものの経」・関西パーリ語実習会 (Kansai Pāli Language Practice Group) 訳／SuttaCentral／© 2023／Creative Commons Attribution-NonCommercial-NoDerivs 3.0 (CC BY-NC-ND 3.0)",
+          "text": "「比丘たちよ、五つのものがあります。これらの力です。どのようなものが、五つのものなのですか。信の力であり、精進の力であり、気づきの力であり、禅定の力であり、智慧の力です。比丘たちよ、では、どこにおいて、信の力は見られるべきですか。四つの預流の支分（正なる人士に慣れ親しむこと・正なる法を聞くこと・根源のままに意を為すこと・法を法のままに実践すること）において、ここにおいて、信の力は見られるべきです。比丘たちよ、では、どこにおいて、精進の力は見られるべきですか。四つの正しい精励（四正勤）において、ここにおいて、精進の力は見られるべきです。比丘たちよ、では、どこにおいて、気づきの力は見られるべきですか。四つの気づきの確立（四念処・四念住）において、ここにおいて、気づきの力は見られるべきです。比丘たちよ、では、どこにおいて、禅定の力は見られるべきですか。四つの瞑想（四禅）において、ここにおいて、禅定の力は見られるべきです。比丘たちよ、では、どこにおいて、智慧の力は見られるべきですか。四つの聖なる真理（四聖諦）において、ここにおいて、智慧の力は見られるべきです。比丘たちよ、まさに、これらの五つの力があります」と。",
+          "paragraphs": [
+            "「比丘たちよ、五つのものがあります。これらの力です。どのようなものが、五つのものなのですか。信の力であり、精進の力であり、気づきの力であり、禅定の力であり、智慧の力です。比丘たちよ、では、どこにおいて、信の力は見られるべきですか。四つの預流の支分（正なる人士に慣れ親しむこと・正なる法を聞くこと・根源のままに意を為すこと・法を法のままに実践すること）において、ここにおいて、信の力は見られるべきです。比丘たちよ、では、どこにおいて、精進の力は見られるべきですか。四つの正しい精励（四正勤）において、ここにおいて、精進の力は見られるべきです。比丘たちよ、では、どこにおいて、気づきの力は見られるべきですか。四つの気づきの確立（四念処・四念住）において、ここにおいて、気づきの力は見られるべきです。比丘たちよ、では、どこにおいて、禅定の力は見られるべきですか。四つの瞑想（四禅）において、ここにおいて、禅定の力は見られるべきです。比丘たちよ、では、どこにおいて、智慧の力は見られるべきですか。四つの聖なる真理（四聖諦）において、ここにおいて、智慧の力は見られるべきです。比丘たちよ、まさに、これらの五つの力があります」と。"
+          ],
+          "href": "https://suttacentral.net/an5.15/jpn/kansai",
+          "sourceUID": "an5.15",
+          "translator": "関西パーリ語実習会 (Kansai Pāli Language Practice Group)",
+          "license": "CC BY-NC-ND 3.0",
+          "sourceNote": "『雑阿含経』675経の全体並行経です。漢訳は「四不壊浄」、パーリ経は「四つの預流の支分」と説きます。原典の違いを保っています。",
+          "evidence": {
+            "snapshot": {
+              "artifact": "external-artifact:sources/canonical-an5.15-ja.html",
+              "SHA256": "210f74c8cdb7eecaae1ef1b9e968b67bade222fd1aa77fba87071373c61ee5fc",
+              "repositoryCommit": "7420066ad6993b30c7d393a0d8a17c3add80d285",
+              "url": "https://raw.githubusercontent.com/suttacentral/sc-data/7420066ad6993b30c7d393a0d8a17c3add80d285/html_text/jpn/pli/sutta/an/an5/an5.15.html"
+            },
+            "paragraphSubstrings": [
+              {
+                "paragraphIndex": 0,
+                "startCodepoint": 0,
+                "endCodepoint": 509,
+                "paragraphSHA256": "8871f9b7f494cbf0b59104de68e424a5c6e8f0f7e33d81caf99db56086ee25aa"
+              }
+            ],
+            "textSHA256": "5f255c40c4c3f0ee9d017337979f0946427e4bf6fcba046b0dd1eefa67d8e6ab",
+            "exactVisibleSourceSubstrings": true
+          }
+        }
+      },
+      "Q14": {
+        "originalChinese": {
+          "quoteId": "Q14",
+          "source": "《雜阿含經》第654經",
+          "text": "此五根,一切皆為慧根所攝受。譬如堂閣眾材,棟為其首,皆依於棟,\n以攝持故。如是五根,慧為其首,以攝持故。",
+          "type": "handoff_transcription"
+        },
+        "en": {
+          "quoteId": "Q14",
+          "source": "SN 48.52 · In the Land of the Mallas · Bhikkhu Sujato · SuttaCentral · CC0 1.0",
+          "text": "It’s just like in a bungalow. As long as the roof peak is not lifted into place, the rafters are not stable or fixed. But when the roof peak is lifted into place, the rafters become stable and fixed. In the same way, as long as noble knowledge hasn’t arisen for a noble disciple the four faculties are not stable and fixed. But when noble knowledge has arisen for a noble disciple the four faculties become stable and fixed.\n\nWhat four? The faculties of faith, energy, mindfulness, and immersion. When a noble disciple has wisdom, the faith, energy, mindfulness, and immersion that follow along with that become stabilized.”",
+          "paragraphs": [
+            "It’s just like in a bungalow. As long as the roof peak is not lifted into place, the rafters are not stable or fixed. But when the roof peak is lifted into place, the rafters become stable and fixed. In the same way, as long as noble knowledge hasn’t arisen for a noble disciple the four faculties are not stable and fixed. But when noble knowledge has arisen for a noble disciple the four faculties become stable and fixed.",
+            "What four? The faculties of faith, energy, mindfulness, and immersion. When a noble disciple has wisdom, the faith, energy, mindfulness, and immersion that follow along with that become stabilized.”"
+          ],
+          "href": "https://suttacentral.net/sn48.52/en/sujato",
+          "sourceUID": "sn48.52",
+          "translator": "Bhikkhu Sujato",
+          "license": "CC0 1.0",
+          "sourceNote": "Full discourse parallel to SA 654. The Chinese witness depicts five faculties held together with wisdom as chief; this Pāli witness describes the other four becoming stable when noble knowledge arises, using the roof-peak simile. The formulations differ.",
+          "evidence": {
+            "snapshot": {
+              "artifact": "external-artifact:sources/canonical-sn48.52-en.json",
+              "SHA256": "d3650253d1b785b443761bbddd11b8260dcdb33ac42cdcad5ac17722c44c900a",
+              "repositoryCommit": "091c16cf8bd18a83acc6297dc6e71dca721807c3",
+              "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/091c16cf8bd18a83acc6297dc6e71dca721807c3/translation/en/sujato/sutta/sn/sn48/sn48.52_translation-en-sujato.json"
+            },
+            "segmentGroups": [
+              [
+                "sn48.52:2.1",
+                "sn48.52:2.2",
+                "sn48.52:2.3",
+                "sn48.52:2.4"
+              ],
+              [
+                "sn48.52:3.1",
+                "sn48.52:3.2",
+                "sn48.52:3.3"
+              ]
+            ],
+            "textSHA256": "5ac75b19cbf9c23776d157c216406cb4aac44a1a7fb5fd030d197c7ec65dfcd5",
+            "exactSegmentTrimAndJoin": true,
+            "firstPriorityGuideContainment": true
+          }
+        },
+        "ja": {
+          "quoteId": "Q14",
+          "source": "相応部48.52「マッラの経」・関西パーリ語実習会 (Kansai Pāli Language Practice Group) 訳／SuttaCentral／© 2023／Creative Commons Attribution-NonCommercial-NoDerivs 3.0 (CC BY-NC-ND 3.0)",
+          "text": "比丘たちよ、それは、たとえば、また、さてまた、何はともあれ、屋頂ある家の、屋頂が直立するところと成らないかぎり、それまでは、諸々の垂木の確立が有ることも、まさしく、なく、それまでは、諸々の垂木の確定が有ることも、まさしく、ないようなものです。比丘たちよ、しかしながら、まさに、屋頂ある家の、屋頂が直立するところと成ることから、そこで、諸々の垂木の確立が有り、そこで、諸々の垂木の確定が有ります。比丘たちよ、まさしく、このように、まさに、さてまた、何はともあれ、聖なる弟子に、聖なる知恵が生起するところと成らないかぎり、それまでは、四つの機能の確立が有ることも、まさしく、なく、それまでは、四つの機能の確定が有ることも、まさしく、ありません。比丘たちよ、しかしながら、すなわち、まさに、聖なる弟子に、聖なる知恵が生起するところと成ることから、そこで、四つの機能の……略……確定が有ります。\n\n比丘たちよ、では、どのようなものが、四つのものなのですか。信の機能であり、精進の機能であり、気づきの機能であり、禅定の機能です。比丘たちよ、智慧ある者である、聖なる弟子には、それに付従するものとして、信が確立し、それに付従するものとして、精進が確立し、それに付従するものとして、気づきが確立し、それに付従するものとして、禅定が確立します」と。",
+          "paragraphs": [
+            "比丘たちよ、それは、たとえば、また、さてまた、何はともあれ、屋頂ある家の、屋頂が直立するところと成らないかぎり、それまでは、諸々の垂木の確立が有ることも、まさしく、なく、それまでは、諸々の垂木の確定が有ることも、まさしく、ないようなものです。比丘たちよ、しかしながら、まさに、屋頂ある家の、屋頂が直立するところと成ることから、そこで、諸々の垂木の確立が有り、そこで、諸々の垂木の確定が有ります。比丘たちよ、まさしく、このように、まさに、さてまた、何はともあれ、聖なる弟子に、聖なる知恵が生起するところと成らないかぎり、それまでは、四つの機能の確立が有ることも、まさしく、なく、それまでは、四つの機能の確定が有ることも、まさしく、ありません。比丘たちよ、しかしながら、すなわち、まさに、聖なる弟子に、聖なる知恵が生起するところと成ることから、そこで、四つの機能の……略……確定が有ります。",
+            "比丘たちよ、では、どのようなものが、四つのものなのですか。信の機能であり、精進の機能であり、気づきの機能であり、禅定の機能です。比丘たちよ、智慧ある者である、聖なる弟子には、それに付従するものとして、信が確立し、それに付従するものとして、精進が確立し、それに付従するものとして、気づきが確立し、それに付従するものとして、禅定が確立します」と。"
+          ],
+          "href": "https://suttacentral.net/sn48.52/jpn/kansai",
+          "sourceUID": "sn48.52",
+          "translator": "関西パーリ語実習会 (Kansai Pāli Language Practice Group)",
+          "license": "CC BY-NC-ND 3.0",
+          "sourceNote": "『雑阿含経』654経の全体並行経です。漢訳は智慧を首とする五根の保持を、パーリ経は聖なる知恵によって他の四つの機能が確立することを、屋頂の譬えで説きます。表現の違いを保っています。",
+          "evidence": {
+            "snapshot": {
+              "artifact": "external-artifact:sources/canonical-sn48.52-ja.html",
+              "SHA256": "2f8287134098ec437763794654a1bc7e65a0310cda301d2d51d03e8cfef758c3",
+              "repositoryCommit": "7420066ad6993b30c7d393a0d8a17c3add80d285",
+              "url": "https://raw.githubusercontent.com/suttacentral/sc-data/7420066ad6993b30c7d393a0d8a17c3add80d285/html_text/jpn/pli/sutta/sn/sn48/sn48.52.html"
+            },
+            "paragraphSubstrings": [
+              {
+                "paragraphIndex": 1,
+                "startCodepoint": 0,
+                "endCodepoint": 393,
+                "paragraphSHA256": "9b4b017a9dabe1110ebd9fc412d8ab958296705d1f6bdc59f223957352edbdb7"
+              },
+              {
+                "paragraphIndex": 2,
+                "startCodepoint": 0,
+                "endCodepoint": 171,
+                "paragraphSHA256": "094c24c0949dab93ba379b991a170084e4ccace4b39ef4d94a4667c759c06043"
+              }
+            ],
+            "textSHA256": "eaef5fbb90ddd777da7857f50bb6100b9683b3ca7554bc9bc23ff271f17e8357",
+            "exactVisibleSourceSubstrings": true
+          }
+        }
+      }
+    }
+  },
+  "pageBindings": {
+    "zh-Hant": [
+      {
+        "index": 0,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 1,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 2,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 3,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 4,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 5,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 6,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 7,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 8,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 9,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 10,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 11,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 12,
+        "scene": "S02",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 13,
+        "scene": "S02",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 14,
+        "scene": "S02",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 15,
+        "scene": "S02",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 16,
+        "scene": "S02",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 17,
+        "scene": "S02",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 18,
+        "scene": "S03",
+        "quoteIds": [
+          "Q02"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 19,
+        "scene": "S03",
+        "quoteIds": [
+          "Q02"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 20,
+        "scene": "S03",
+        "quoteIds": [
+          "Q02"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 21,
+        "scene": "S03",
+        "quoteIds": [
+          "Q02"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 22,
+        "scene": "S03",
+        "quoteIds": [
+          "Q02"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 23,
+        "scene": "S03",
+        "quoteIds": [
+          "Q02"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 24,
+        "scene": "S03",
+        "quoteIds": [
+          "Q02"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 25,
+        "scene": "S03",
+        "quoteIds": [
+          "Q02"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 26,
+        "scene": "S03",
+        "quoteIds": [
+          "Q02"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 27,
+        "scene": "S04",
+        "quoteIds": [
+          "Q03"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 28,
+        "scene": "S04",
+        "quoteIds": [
+          "Q03"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 29,
+        "scene": "S04",
+        "quoteIds": [
+          "Q04"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 30,
+        "scene": "S04",
+        "quoteIds": [
+          "Q04"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 31,
+        "scene": "S04",
+        "quoteIds": [
+          "Q04"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 32,
+        "scene": "S04",
+        "quoteIds": [
+          "Q04"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 33,
+        "scene": "S05",
+        "quoteIds": [
+          "Q05"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 34,
+        "scene": "S05",
+        "quoteIds": [
+          "Q05"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 35,
+        "scene": "S05",
+        "quoteIds": [
+          "Q06"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 36,
+        "scene": "S05",
+        "quoteIds": [
+          "Q06"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 37,
+        "scene": "S05",
+        "quoteIds": [
+          "Q06"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 38,
+        "scene": "S05",
+        "quoteIds": [
+          "Q06"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 39,
+        "scene": "S05",
+        "quoteIds": [
+          "Q06"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 40,
+        "scene": "S06",
+        "quoteIds": [
+          "Q07"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 41,
+        "scene": "S06",
+        "quoteIds": [
+          "Q08"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 42,
+        "scene": "S06",
+        "quoteIds": [
+          "Q08"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 43,
+        "scene": "S06",
+        "quoteIds": [
+          "Q08"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 44,
+        "scene": "S06",
+        "quoteIds": [
+          "Q08"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 45,
+        "scene": "S06",
+        "quoteIds": [
+          "Q08"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 46,
+        "scene": "S06",
+        "quoteIds": [
+          "Q08"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 47,
+        "scene": "S06",
+        "quoteIds": [
+          "Q08"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 48,
+        "scene": "S07",
+        "quoteIds": [
+          "Q09"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 49,
+        "scene": "S07",
+        "quoteIds": [
+          "Q10"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 50,
+        "scene": "S07",
+        "quoteIds": [
+          "Q10"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 51,
+        "scene": "S07",
+        "quoteIds": [
+          "Q10"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 52,
+        "scene": "S07",
+        "quoteIds": [
+          "Q10"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 53,
+        "scene": "S07",
+        "quoteIds": [
+          "Q10"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 54,
+        "scene": "S07",
+        "quoteIds": [
+          "Q10"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 55,
+        "scene": "S08",
+        "quoteIds": [
+          "Q11"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 56,
+        "scene": "S08",
+        "quoteIds": [
+          "Q12"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 57,
+        "scene": "S08",
+        "quoteIds": [
+          "Q12"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 58,
+        "scene": "S08",
+        "quoteIds": [
+          "Q12"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 59,
+        "scene": "S08",
+        "quoteIds": [
+          "Q12"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 60,
+        "scene": "S08",
+        "quoteIds": [
+          "Q12"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 61,
+        "scene": "S08",
+        "quoteIds": [
+          "Q12"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 62,
+        "scene": "S08",
+        "quoteIds": [
+          "Q12"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 63,
+        "scene": "S08",
+        "quoteIds": [
+          "Q12"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 64,
+        "scene": "S08",
+        "quoteIds": [
+          "Q12"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 65,
+        "scene": "S09",
+        "quoteIds": [
+          "Q13",
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 66,
+        "scene": "S09",
+        "quoteIds": [
+          "Q13",
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 67,
+        "scene": "S09",
+        "quoteIds": [
+          "Q13",
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 68,
+        "scene": "S09",
+        "quoteIds": [
+          "Q13",
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 69,
+        "scene": "S09",
+        "quoteIds": [
+          "Q13",
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 70,
+        "scene": "S10",
+        "quoteIds": [
+          "Q14"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 71,
+        "scene": "S10",
+        "quoteIds": [
+          "Q14"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 72,
+        "scene": "S10",
+        "quoteIds": [
+          "Q14"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 73,
+        "scene": "S10",
+        "quoteIds": [
+          "Q14"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 74,
+        "scene": "S10",
+        "quoteIds": [],
+        "afterword": true
+      }
+    ],
+    "zh-Hans": [
+      {
+        "index": 0,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 1,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 2,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 3,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 4,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 5,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 6,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 7,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 8,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 9,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 10,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 11,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 12,
+        "scene": "S02",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 13,
+        "scene": "S02",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 14,
+        "scene": "S02",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 15,
+        "scene": "S02",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 16,
+        "scene": "S02",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 17,
+        "scene": "S02",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 18,
+        "scene": "S03",
+        "quoteIds": [
+          "Q02"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 19,
+        "scene": "S03",
+        "quoteIds": [
+          "Q02"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 20,
+        "scene": "S03",
+        "quoteIds": [
+          "Q02"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 21,
+        "scene": "S03",
+        "quoteIds": [
+          "Q02"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 22,
+        "scene": "S03",
+        "quoteIds": [
+          "Q02"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 23,
+        "scene": "S03",
+        "quoteIds": [
+          "Q02"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 24,
+        "scene": "S03",
+        "quoteIds": [
+          "Q02"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 25,
+        "scene": "S03",
+        "quoteIds": [
+          "Q02"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 26,
+        "scene": "S03",
+        "quoteIds": [
+          "Q02"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 27,
+        "scene": "S04",
+        "quoteIds": [
+          "Q03"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 28,
+        "scene": "S04",
+        "quoteIds": [
+          "Q03"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 29,
+        "scene": "S04",
+        "quoteIds": [
+          "Q04"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 30,
+        "scene": "S04",
+        "quoteIds": [
+          "Q04"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 31,
+        "scene": "S04",
+        "quoteIds": [
+          "Q04"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 32,
+        "scene": "S04",
+        "quoteIds": [
+          "Q04"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 33,
+        "scene": "S05",
+        "quoteIds": [
+          "Q05"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 34,
+        "scene": "S05",
+        "quoteIds": [
+          "Q05"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 35,
+        "scene": "S05",
+        "quoteIds": [
+          "Q06"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 36,
+        "scene": "S05",
+        "quoteIds": [
+          "Q06"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 37,
+        "scene": "S05",
+        "quoteIds": [
+          "Q06"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 38,
+        "scene": "S05",
+        "quoteIds": [
+          "Q06"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 39,
+        "scene": "S05",
+        "quoteIds": [
+          "Q06"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 40,
+        "scene": "S06",
+        "quoteIds": [
+          "Q07"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 41,
+        "scene": "S06",
+        "quoteIds": [
+          "Q08"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 42,
+        "scene": "S06",
+        "quoteIds": [
+          "Q08"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 43,
+        "scene": "S06",
+        "quoteIds": [
+          "Q08"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 44,
+        "scene": "S06",
+        "quoteIds": [
+          "Q08"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 45,
+        "scene": "S06",
+        "quoteIds": [
+          "Q08"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 46,
+        "scene": "S06",
+        "quoteIds": [
+          "Q08"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 47,
+        "scene": "S06",
+        "quoteIds": [
+          "Q08"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 48,
+        "scene": "S07",
+        "quoteIds": [
+          "Q09"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 49,
+        "scene": "S07",
+        "quoteIds": [
+          "Q10"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 50,
+        "scene": "S07",
+        "quoteIds": [
+          "Q10"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 51,
+        "scene": "S07",
+        "quoteIds": [
+          "Q10"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 52,
+        "scene": "S07",
+        "quoteIds": [
+          "Q10"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 53,
+        "scene": "S07",
+        "quoteIds": [
+          "Q10"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 54,
+        "scene": "S07",
+        "quoteIds": [
+          "Q10"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 55,
+        "scene": "S08",
+        "quoteIds": [
+          "Q11"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 56,
+        "scene": "S08",
+        "quoteIds": [
+          "Q12"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 57,
+        "scene": "S08",
+        "quoteIds": [
+          "Q12"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 58,
+        "scene": "S08",
+        "quoteIds": [
+          "Q12"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 59,
+        "scene": "S08",
+        "quoteIds": [
+          "Q12"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 60,
+        "scene": "S08",
+        "quoteIds": [
+          "Q12"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 61,
+        "scene": "S08",
+        "quoteIds": [
+          "Q12"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 62,
+        "scene": "S08",
+        "quoteIds": [
+          "Q12"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 63,
+        "scene": "S08",
+        "quoteIds": [
+          "Q12"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 64,
+        "scene": "S08",
+        "quoteIds": [
+          "Q12"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 65,
+        "scene": "S09",
+        "quoteIds": [
+          "Q13",
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 66,
+        "scene": "S09",
+        "quoteIds": [
+          "Q13",
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 67,
+        "scene": "S09",
+        "quoteIds": [
+          "Q13",
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 68,
+        "scene": "S09",
+        "quoteIds": [
+          "Q13",
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 69,
+        "scene": "S09",
+        "quoteIds": [
+          "Q13",
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 70,
+        "scene": "S10",
+        "quoteIds": [
+          "Q14"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 71,
+        "scene": "S10",
+        "quoteIds": [
+          "Q14"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 72,
+        "scene": "S10",
+        "quoteIds": [
+          "Q14"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 73,
+        "scene": "S10",
+        "quoteIds": [
+          "Q14"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 74,
+        "scene": "S10",
+        "quoteIds": [],
+        "afterword": true
+      }
+    ],
+    "en": [
+      {
+        "index": 0,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 1,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 2,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 3,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 4,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 5,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 6,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 7,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 8,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 9,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 10,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 11,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 12,
+        "scene": "S02",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 13,
+        "scene": "S02",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 14,
+        "scene": "S02",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 15,
+        "scene": "S02",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 16,
+        "scene": "S02",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 17,
+        "scene": "S02",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 18,
+        "scene": "S03",
+        "quoteIds": [
+          "Q02"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 19,
+        "scene": "S03",
+        "quoteIds": [
+          "Q02"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 20,
+        "scene": "S03",
+        "quoteIds": [
+          "Q02"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 21,
+        "scene": "S03",
+        "quoteIds": [
+          "Q02"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 22,
+        "scene": "S03",
+        "quoteIds": [
+          "Q02"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 23,
+        "scene": "S03",
+        "quoteIds": [
+          "Q02"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 24,
+        "scene": "S03",
+        "quoteIds": [
+          "Q02"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 25,
+        "scene": "S03",
+        "quoteIds": [
+          "Q02"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 26,
+        "scene": "S03",
+        "quoteIds": [
+          "Q02"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 27,
+        "scene": "S04",
+        "quoteIds": [
+          "Q03"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 28,
+        "scene": "S04",
+        "quoteIds": [
+          "Q03"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 29,
+        "scene": "S04",
+        "quoteIds": [
+          "Q04"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 30,
+        "scene": "S04",
+        "quoteIds": [
+          "Q04"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 31,
+        "scene": "S04",
+        "quoteIds": [
+          "Q04"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 32,
+        "scene": "S04",
+        "quoteIds": [
+          "Q04"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 33,
+        "scene": "S05",
+        "quoteIds": [
+          "Q05"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 34,
+        "scene": "S05",
+        "quoteIds": [
+          "Q05"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 35,
+        "scene": "S05",
+        "quoteIds": [
+          "Q06"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 36,
+        "scene": "S05",
+        "quoteIds": [
+          "Q06"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 37,
+        "scene": "S05",
+        "quoteIds": [
+          "Q06"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 38,
+        "scene": "S05",
+        "quoteIds": [
+          "Q06"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 39,
+        "scene": "S05",
+        "quoteIds": [
+          "Q06"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 40,
+        "scene": "S06",
+        "quoteIds": [
+          "Q07"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 41,
+        "scene": "S06",
+        "quoteIds": [
+          "Q08"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 42,
+        "scene": "S06",
+        "quoteIds": [
+          "Q08"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 43,
+        "scene": "S06",
+        "quoteIds": [
+          "Q08"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 44,
+        "scene": "S06",
+        "quoteIds": [
+          "Q08"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 45,
+        "scene": "S06",
+        "quoteIds": [
+          "Q08"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 46,
+        "scene": "S06",
+        "quoteIds": [
+          "Q08"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 47,
+        "scene": "S06",
+        "quoteIds": [
+          "Q08"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 48,
+        "scene": "S07",
+        "quoteIds": [
+          "Q09"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 49,
+        "scene": "S07",
+        "quoteIds": [
+          "Q10"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 50,
+        "scene": "S07",
+        "quoteIds": [
+          "Q10"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 51,
+        "scene": "S07",
+        "quoteIds": [
+          "Q10"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 52,
+        "scene": "S07",
+        "quoteIds": [
+          "Q10"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 53,
+        "scene": "S07",
+        "quoteIds": [
+          "Q10"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 54,
+        "scene": "S07",
+        "quoteIds": [
+          "Q10"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 55,
+        "scene": "S08",
+        "quoteIds": [
+          "Q11"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 56,
+        "scene": "S08",
+        "quoteIds": [
+          "Q12"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 57,
+        "scene": "S08",
+        "quoteIds": [
+          "Q12"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 58,
+        "scene": "S08",
+        "quoteIds": [
+          "Q12"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 59,
+        "scene": "S08",
+        "quoteIds": [
+          "Q12"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 60,
+        "scene": "S08",
+        "quoteIds": [
+          "Q12"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 61,
+        "scene": "S08",
+        "quoteIds": [
+          "Q12"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 62,
+        "scene": "S08",
+        "quoteIds": [
+          "Q12"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 63,
+        "scene": "S08",
+        "quoteIds": [
+          "Q12"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 64,
+        "scene": "S08",
+        "quoteIds": [
+          "Q12"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 65,
+        "scene": "S09",
+        "quoteIds": [
+          "Q13",
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 66,
+        "scene": "S09",
+        "quoteIds": [
+          "Q13",
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 67,
+        "scene": "S09",
+        "quoteIds": [
+          "Q13",
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 68,
+        "scene": "S09",
+        "quoteIds": [
+          "Q13",
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 69,
+        "scene": "S09",
+        "quoteIds": [
+          "Q13",
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 70,
+        "scene": "S10",
+        "quoteIds": [
+          "Q14"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 71,
+        "scene": "S10",
+        "quoteIds": [
+          "Q14"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 72,
+        "scene": "S10",
+        "quoteIds": [
+          "Q14"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 73,
+        "scene": "S10",
+        "quoteIds": [
+          "Q14"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 74,
+        "scene": "S10",
+        "quoteIds": [],
+        "afterword": true
+      }
+    ],
+    "ja": [
+      {
+        "index": 0,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 1,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 2,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 3,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 4,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 5,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 6,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 7,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 8,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 9,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 10,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 11,
+        "scene": "S01",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 12,
+        "scene": "S02",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 13,
+        "scene": "S02",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 14,
+        "scene": "S02",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 15,
+        "scene": "S02",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 16,
+        "scene": "S02",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 17,
+        "scene": "S02",
+        "quoteIds": [
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 18,
+        "scene": "S03",
+        "quoteIds": [
+          "Q02"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 19,
+        "scene": "S03",
+        "quoteIds": [
+          "Q02"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 20,
+        "scene": "S03",
+        "quoteIds": [
+          "Q02"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 21,
+        "scene": "S03",
+        "quoteIds": [
+          "Q02"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 22,
+        "scene": "S03",
+        "quoteIds": [
+          "Q02"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 23,
+        "scene": "S03",
+        "quoteIds": [
+          "Q02"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 24,
+        "scene": "S03",
+        "quoteIds": [
+          "Q02"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 25,
+        "scene": "S03",
+        "quoteIds": [
+          "Q02"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 26,
+        "scene": "S03",
+        "quoteIds": [
+          "Q02"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 27,
+        "scene": "S04",
+        "quoteIds": [
+          "Q03"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 28,
+        "scene": "S04",
+        "quoteIds": [
+          "Q03"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 29,
+        "scene": "S04",
+        "quoteIds": [
+          "Q04"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 30,
+        "scene": "S04",
+        "quoteIds": [
+          "Q04"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 31,
+        "scene": "S04",
+        "quoteIds": [
+          "Q04"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 32,
+        "scene": "S04",
+        "quoteIds": [
+          "Q04"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 33,
+        "scene": "S05",
+        "quoteIds": [
+          "Q05"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 34,
+        "scene": "S05",
+        "quoteIds": [
+          "Q05"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 35,
+        "scene": "S05",
+        "quoteIds": [
+          "Q06"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 36,
+        "scene": "S05",
+        "quoteIds": [
+          "Q06"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 37,
+        "scene": "S05",
+        "quoteIds": [
+          "Q06"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 38,
+        "scene": "S05",
+        "quoteIds": [
+          "Q06"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 39,
+        "scene": "S05",
+        "quoteIds": [
+          "Q06"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 40,
+        "scene": "S06",
+        "quoteIds": [
+          "Q07"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 41,
+        "scene": "S06",
+        "quoteIds": [
+          "Q08"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 42,
+        "scene": "S06",
+        "quoteIds": [
+          "Q08"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 43,
+        "scene": "S06",
+        "quoteIds": [
+          "Q08"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 44,
+        "scene": "S06",
+        "quoteIds": [
+          "Q08"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 45,
+        "scene": "S06",
+        "quoteIds": [
+          "Q08"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 46,
+        "scene": "S06",
+        "quoteIds": [
+          "Q08"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 47,
+        "scene": "S06",
+        "quoteIds": [
+          "Q08"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 48,
+        "scene": "S07",
+        "quoteIds": [
+          "Q09"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 49,
+        "scene": "S07",
+        "quoteIds": [
+          "Q10"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 50,
+        "scene": "S07",
+        "quoteIds": [
+          "Q10"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 51,
+        "scene": "S07",
+        "quoteIds": [
+          "Q10"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 52,
+        "scene": "S07",
+        "quoteIds": [
+          "Q10"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 53,
+        "scene": "S07",
+        "quoteIds": [
+          "Q10"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 54,
+        "scene": "S07",
+        "quoteIds": [
+          "Q10"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 55,
+        "scene": "S08",
+        "quoteIds": [
+          "Q11"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 56,
+        "scene": "S08",
+        "quoteIds": [
+          "Q12"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 57,
+        "scene": "S08",
+        "quoteIds": [
+          "Q12"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 58,
+        "scene": "S08",
+        "quoteIds": [
+          "Q12"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 59,
+        "scene": "S08",
+        "quoteIds": [
+          "Q12"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 60,
+        "scene": "S08",
+        "quoteIds": [
+          "Q12"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 61,
+        "scene": "S08",
+        "quoteIds": [
+          "Q12"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 62,
+        "scene": "S08",
+        "quoteIds": [
+          "Q12"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 63,
+        "scene": "S08",
+        "quoteIds": [
+          "Q12"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 64,
+        "scene": "S08",
+        "quoteIds": [
+          "Q12"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 65,
+        "scene": "S09",
+        "quoteIds": [
+          "Q13",
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 66,
+        "scene": "S09",
+        "quoteIds": [
+          "Q13",
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 67,
+        "scene": "S09",
+        "quoteIds": [
+          "Q13",
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 68,
+        "scene": "S09",
+        "quoteIds": [
+          "Q13",
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 69,
+        "scene": "S09",
+        "quoteIds": [
+          "Q13",
+          "Q01"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 70,
+        "scene": "S10",
+        "quoteIds": [
+          "Q14"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 71,
+        "scene": "S10",
+        "quoteIds": [
+          "Q14"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 72,
+        "scene": "S10",
+        "quoteIds": [
+          "Q14"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 73,
+        "scene": "S10",
+        "quoteIds": [
+          "Q14"
+        ],
+        "afterword": false
+      },
+      {
+        "index": 74,
+        "scene": "S10",
+        "quoteIds": [],
+        "afterword": true
+      }
+    ]
+  },
+  "checks": {
+    "officialScriptureAudit": {
+      "artifact": "external-artifact:sources/canonical-source-audit.json",
+      "SHA256": "9a97fef1746ef76097260511f0a6520951d47361ab98fdace58c5a95f37e80ba"
+    },
+    "compiledContentAudit": {
+      "artifact": "external-artifact:runtime/i18n-content-audit.json",
+      "SHA256": "22728cc24e37c22cc3e11cba742e1b8b7c69c782fd3f637581dadcb4c42dd57e"
+    },
+    "independentNarrationReview": {
+      "artifact": "external-artifact:sources/canonical-narration-independent-review.json",
+      "SHA256": "e5871b4afad909a74a9883b1fd66f9238965789c538f54c42883c0f5bc653665"
+    }
+  },
+  "licenses": {
+    "en": "Bhikkhu Sujato · SuttaCentral · CC0 1.0",
+    "ja": "関西パーリ語実習会 (Kansai Pāli Language Practice Group) · SuttaCentral · ©2023 · CC BY-NC-ND3.0; exact words retained",
+    "ChineseWitnesses": "Original SA646/647/654/675 and SN48.43 Chinese authoring retained, with guide anchors; English/Japanese closing credits also link Tokyo University SAT where applicable."
+  }
+}

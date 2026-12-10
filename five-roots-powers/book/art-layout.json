@@ -1,0 +1,2049 @@
+{
+  "schema": 1,
+  "coordinateBasis": "wide-percent",
+  "deliverySize": [
+    2612,
+    1080
+  ],
+  "inscriptions": [
+    {
+      "id": "S03-faith",
+      "scene": "S03",
+      "labelKey": "信",
+      "box": [
+        38.3,
+        36.1,
+        12,
+        6
+      ],
+      "fontSize": 1.8,
+      "kind": "pill"
+    },
+    {
+      "id": "S03-energy",
+      "scene": "S03",
+      "labelKey": "精進",
+      "box": [
+        60.7,
+        18.0,
+        12,
+        6
+      ],
+      "fontSize": 1.8,
+      "kind": "pill"
+    },
+    {
+      "id": "S03-mindfulness",
+      "scene": "S03",
+      "labelKey": "念",
+      "box": [
+        25.3,
+        25.0,
+        13,
+        6
+      ],
+      "fontSize": 1.8,
+      "kind": "pill"
+    },
+    {
+      "id": "S03-immersion",
+      "scene": "S03",
+      "labelKey": "定",
+      "box": [
+        52.3,
+        73,
+        12,
+        6
+      ],
+      "fontSize": 1.8,
+      "kind": "pill"
+    },
+    {
+      "id": "S03-wisdom",
+      "scene": "S03",
+      "labelKey": "慧",
+      "box": [
+        73.3,
+        71,
+        12,
+        6
+      ],
+      "fontSize": 1.8,
+      "kind": "pill"
+    }
+  ],
+  "teaching": [
+    {
+      "id": "S04-0",
+      "text": "信",
+      "box": [
+        55,
+        52,
+        18,
+        12
+      ],
+      "kind": "html-teaching",
+      "rot": 0,
+      "source": "Existing original HTML artOverlay, text preserved; wide box is an observed clear background area.",
+      "scene": "S04"
+    },
+    {
+      "id": "S05-0",
+      "text": "精進",
+      "box": [
+        65,
+        14,
+        20,
+        13
+      ],
+      "kind": "html-teaching",
+      "rot": 0,
+      "source": "Existing original HTML artOverlay, text preserved; wide box is an observed clear background area.",
+      "scene": "S05"
+    },
+    {
+      "id": "S06-0",
+      "text": "念",
+      "box": [
+        62,
+        14,
+        23,
+        12
+      ],
+      "kind": "html-teaching",
+      "rot": 0,
+      "source": "Existing original HTML artOverlay, text preserved; wide box is an observed clear background area.",
+      "scene": "S06"
+    },
+    {
+      "id": "S07-0",
+      "text": "定",
+      "box": [
+        62,
+        14,
+        23,
+        14
+      ],
+      "kind": "html-teaching",
+      "rot": 0,
+      "source": "Existing original HTML artOverlay, text preserved; wide box is an observed clear background area.",
+      "scene": "S07"
+    },
+    {
+      "id": "S08-0",
+      "text": "慧",
+      "box": [
+        57,
+        16,
+        15,
+        10
+      ],
+      "kind": "html-teaching",
+      "rot": 0,
+      "source": "Existing original HTML artOverlay, text preserved; wide box is an observed clear background area.",
+      "scene": "S08"
+    }
+  ],
+  "criticalRegions": [
+    {
+      "id": "S02-kitten",
+      "role": "actor",
+      "polygon": [
+        [
+          22.0,
+          41
+        ],
+        [
+          35.8,
+          41
+        ],
+        [
+          35.8,
+          80.5
+        ],
+        [
+          22.0,
+          80.5
+        ]
+      ],
+      "scene": "S02"
+    },
+    {
+      "id": "S02-staff",
+      "role": "held-prop",
+      "polygon": [
+        [
+          33.8,
+          53
+        ],
+        [
+          35.8,
+          53
+        ],
+        [
+          35.8,
+          80.5
+        ],
+        [
+          33.8,
+          80.5
+        ]
+      ],
+      "scene": "S02"
+    },
+    {
+      "id": "S02-root-junction",
+      "role": "story-prop",
+      "polygon": [
+        [
+          48,
+          43
+        ],
+        [
+          62,
+          43
+        ],
+        [
+          68,
+          59
+        ],
+        [
+          83,
+          72
+        ],
+        [
+          81,
+          79
+        ],
+        [
+          54,
+          76
+        ],
+        [
+          38,
+          79
+        ],
+        [
+          38,
+          72
+        ],
+        [
+          46,
+          60
+        ]
+      ],
+      "scene": "S02"
+    },
+    {
+      "id": "S01-complete-kitten-bag-mat-tail-staff",
+      "scene": "S01",
+      "role": "actor-and-held-props",
+      "polygon": [
+        [
+          20.7,
+          63.6
+        ],
+        [
+          22.3,
+          61.1
+        ],
+        [
+          23.3,
+          63.0
+        ],
+        [
+          24.6,
+          63.4
+        ],
+        [
+          25.7,
+          66.1
+        ],
+        [
+          25.8,
+          68.9
+        ],
+        [
+          24.9,
+          70.1
+        ],
+        [
+          26.8,
+          69.4
+        ],
+        [
+          27.2,
+          70.5
+        ],
+        [
+          26.7,
+          73.6
+        ],
+        [
+          26.1,
+          84.5
+        ],
+        [
+          25.4,
+          84.7
+        ],
+        [
+          25.5,
+          81.3
+        ],
+        [
+          25.2,
+          84.3
+        ],
+        [
+          23.7,
+          84.4
+        ],
+        [
+          22.9,
+          82.3
+        ],
+        [
+          21.5,
+          83.6
+        ],
+        [
+          20.3,
+          82.4
+        ],
+        [
+          20.4,
+          80.6
+        ],
+        [
+          18.7,
+          79.8
+        ],
+        [
+          17.2,
+          77.2
+        ],
+        [
+          17.1,
+          74.8
+        ],
+        [
+          17.9,
+          73.8
+        ],
+        [
+          19.1,
+          76.8
+        ],
+        [
+          19.5,
+          77.0
+        ],
+        [
+          19.5,
+          74.6
+        ],
+        [
+          19.6,
+          71.6
+        ],
+        [
+          20.6,
+          69.9
+        ],
+        [
+          20.7,
+          67.4
+        ]
+      ]
+    },
+    {
+      "id": "S03-faith-stupa",
+      "scene": "S01",
+      "role": "story-prop",
+      "polygon": [
+        [
+          38.0,
+          16.5
+        ],
+        [
+          49.3,
+          16.5
+        ],
+        [
+          49.3,
+          33.7
+        ],
+        [
+          38.0,
+          33.7
+        ]
+      ]
+    },
+    {
+      "id": "S03-energy-garden",
+      "scene": "S01",
+      "role": "story-prop",
+      "polygon": [
+        [
+          55.7,
+          28.8
+        ],
+        [
+          76.5,
+          28.8
+        ],
+        [
+          76.5,
+          42.3
+        ],
+        [
+          55.7,
+          42.3
+        ]
+      ]
+    },
+    {
+      "id": "S03-mindfulness-pavilion",
+      "scene": "S01",
+      "role": "story-prop",
+      "polygon": [
+        [
+          22.5,
+          33.0
+        ],
+        [
+          36.3,
+          33.0
+        ],
+        [
+          36.3,
+          60.3
+        ],
+        [
+          22.5,
+          60.3
+        ]
+      ]
+    },
+    {
+      "id": "S03-immersion-trunk-roots",
+      "scene": "S01",
+      "role": "story-prop",
+      "polygon": [
+        [
+          48.0,
+          48.0
+        ],
+        [
+          64.8,
+          48.0
+        ],
+        [
+          64.8,
+          69.0
+        ],
+        [
+          48.0,
+          69.0
+        ]
+      ]
+    },
+    {
+      "id": "S03-wisdom-stairs-overlook",
+      "scene": "S01",
+      "role": "story-prop",
+      "polygon": [
+        [
+          73.3,
+          41.5
+        ],
+        [
+          86.0,
+          41.5
+        ],
+        [
+          86.0,
+          66.5
+        ],
+        [
+          73.3,
+          66.5
+        ]
+      ]
+    },
+    {
+      "id": "S03-complete-kitten-bag-mat-tail-staff",
+      "scene": "S03",
+      "role": "actor-and-held-props",
+      "polygon": [
+        [
+          20.7,
+          63.6
+        ],
+        [
+          22.3,
+          61.1
+        ],
+        [
+          23.3,
+          63.0
+        ],
+        [
+          24.6,
+          63.4
+        ],
+        [
+          25.7,
+          66.1
+        ],
+        [
+          25.8,
+          68.9
+        ],
+        [
+          24.9,
+          70.1
+        ],
+        [
+          26.8,
+          69.4
+        ],
+        [
+          27.2,
+          70.5
+        ],
+        [
+          26.7,
+          73.6
+        ],
+        [
+          26.1,
+          84.5
+        ],
+        [
+          25.4,
+          84.7
+        ],
+        [
+          25.5,
+          81.3
+        ],
+        [
+          25.2,
+          84.3
+        ],
+        [
+          23.7,
+          84.4
+        ],
+        [
+          22.9,
+          82.3
+        ],
+        [
+          21.5,
+          83.6
+        ],
+        [
+          20.3,
+          82.4
+        ],
+        [
+          20.4,
+          80.6
+        ],
+        [
+          18.7,
+          79.8
+        ],
+        [
+          17.2,
+          77.2
+        ],
+        [
+          17.1,
+          74.8
+        ],
+        [
+          17.9,
+          73.8
+        ],
+        [
+          19.1,
+          76.8
+        ],
+        [
+          19.5,
+          77.0
+        ],
+        [
+          19.5,
+          74.6
+        ],
+        [
+          19.6,
+          71.6
+        ],
+        [
+          20.6,
+          69.9
+        ],
+        [
+          20.7,
+          67.4
+        ]
+      ]
+    },
+    {
+      "id": "S03-faith-stupa",
+      "scene": "S03",
+      "role": "story-prop",
+      "polygon": [
+        [
+          38.0,
+          16.5
+        ],
+        [
+          49.3,
+          16.5
+        ],
+        [
+          49.3,
+          33.7
+        ],
+        [
+          38.0,
+          33.7
+        ]
+      ]
+    },
+    {
+      "id": "S03-energy-garden",
+      "scene": "S03",
+      "role": "story-prop",
+      "polygon": [
+        [
+          55.7,
+          28.8
+        ],
+        [
+          76.5,
+          28.8
+        ],
+        [
+          76.5,
+          42.3
+        ],
+        [
+          55.7,
+          42.3
+        ]
+      ]
+    },
+    {
+      "id": "S03-mindfulness-pavilion",
+      "scene": "S03",
+      "role": "story-prop",
+      "polygon": [
+        [
+          22.5,
+          33.0
+        ],
+        [
+          36.3,
+          33.0
+        ],
+        [
+          36.3,
+          60.3
+        ],
+        [
+          22.5,
+          60.3
+        ]
+      ]
+    },
+    {
+      "id": "S03-immersion-trunk-roots",
+      "scene": "S03",
+      "role": "story-prop",
+      "polygon": [
+        [
+          48.0,
+          48.0
+        ],
+        [
+          64.8,
+          48.0
+        ],
+        [
+          64.8,
+          69.0
+        ],
+        [
+          48.0,
+          69.0
+        ]
+      ]
+    },
+    {
+      "id": "S03-wisdom-stairs-overlook",
+      "scene": "S03",
+      "role": "story-prop",
+      "polygon": [
+        [
+          73.3,
+          41.5
+        ],
+        [
+          86.0,
+          41.5
+        ],
+        [
+          86.0,
+          66.5
+        ],
+        [
+          73.3,
+          66.5
+        ]
+      ]
+    },
+    {
+      "id": "S09-complete-kitten-bag-mat-tail-staff",
+      "scene": "S09",
+      "role": "actor-and-held-props",
+      "polygon": [
+        [
+          20.7,
+          63.6
+        ],
+        [
+          22.3,
+          61.1
+        ],
+        [
+          23.3,
+          63.0
+        ],
+        [
+          24.6,
+          63.4
+        ],
+        [
+          25.7,
+          66.1
+        ],
+        [
+          25.8,
+          68.9
+        ],
+        [
+          24.9,
+          70.1
+        ],
+        [
+          26.8,
+          69.4
+        ],
+        [
+          27.2,
+          70.5
+        ],
+        [
+          26.7,
+          73.6
+        ],
+        [
+          26.1,
+          84.5
+        ],
+        [
+          25.4,
+          84.7
+        ],
+        [
+          25.5,
+          81.3
+        ],
+        [
+          25.2,
+          84.3
+        ],
+        [
+          23.7,
+          84.4
+        ],
+        [
+          22.9,
+          82.3
+        ],
+        [
+          21.5,
+          83.6
+        ],
+        [
+          20.3,
+          82.4
+        ],
+        [
+          20.4,
+          80.6
+        ],
+        [
+          18.7,
+          79.8
+        ],
+        [
+          17.2,
+          77.2
+        ],
+        [
+          17.1,
+          74.8
+        ],
+        [
+          17.9,
+          73.8
+        ],
+        [
+          19.1,
+          76.8
+        ],
+        [
+          19.5,
+          77.0
+        ],
+        [
+          19.5,
+          74.6
+        ],
+        [
+          19.6,
+          71.6
+        ],
+        [
+          20.6,
+          69.9
+        ],
+        [
+          20.7,
+          67.4
+        ]
+      ]
+    },
+    {
+      "id": "S03-faith-stupa",
+      "scene": "S09",
+      "role": "story-prop",
+      "polygon": [
+        [
+          38.0,
+          16.5
+        ],
+        [
+          49.3,
+          16.5
+        ],
+        [
+          49.3,
+          33.7
+        ],
+        [
+          38.0,
+          33.7
+        ]
+      ]
+    },
+    {
+      "id": "S03-energy-garden",
+      "scene": "S09",
+      "role": "story-prop",
+      "polygon": [
+        [
+          55.7,
+          28.8
+        ],
+        [
+          76.5,
+          28.8
+        ],
+        [
+          76.5,
+          42.3
+        ],
+        [
+          55.7,
+          42.3
+        ]
+      ]
+    },
+    {
+      "id": "S03-mindfulness-pavilion",
+      "scene": "S09",
+      "role": "story-prop",
+      "polygon": [
+        [
+          22.5,
+          33.0
+        ],
+        [
+          36.3,
+          33.0
+        ],
+        [
+          36.3,
+          60.3
+        ],
+        [
+          22.5,
+          60.3
+        ]
+      ]
+    },
+    {
+      "id": "S03-immersion-trunk-roots",
+      "scene": "S09",
+      "role": "story-prop",
+      "polygon": [
+        [
+          48.0,
+          48.0
+        ],
+        [
+          64.8,
+          48.0
+        ],
+        [
+          64.8,
+          69.0
+        ],
+        [
+          48.0,
+          69.0
+        ]
+      ]
+    },
+    {
+      "id": "S03-wisdom-stairs-overlook",
+      "scene": "S09",
+      "role": "story-prop",
+      "polygon": [
+        [
+          73.3,
+          41.5
+        ],
+        [
+          86.0,
+          41.5
+        ],
+        [
+          86.0,
+          66.5
+        ],
+        [
+          73.3,
+          66.5
+        ]
+      ]
+    },
+    {
+      "id": "S10-carpenter",
+      "role": "actor",
+      "polygon": [
+        [
+          22.8,
+          46
+        ],
+        [
+          33.6,
+          46
+        ],
+        [
+          33.6,
+          79.2
+        ],
+        [
+          22.8,
+          79.2
+        ]
+      ],
+      "scene": "S10"
+    },
+    {
+      "id": "S10-house-frame",
+      "role": "story-prop",
+      "polygon": [
+        [
+          16,
+          44
+        ],
+        [
+          29,
+          23
+        ],
+        [
+          47,
+          32
+        ],
+        [
+          54,
+          47
+        ],
+        [
+          52,
+          50
+        ],
+        [
+          52,
+          75
+        ],
+        [
+          19,
+          76
+        ],
+        [
+          18,
+          47
+        ]
+      ],
+      "scene": "S10"
+    },
+    {
+      "id": "S10-toolbox",
+      "role": "story-prop",
+      "polygon": [
+        [
+          38,
+          70
+        ],
+        [
+          46.5,
+          70
+        ],
+        [
+          46.5,
+          84
+        ],
+        [
+          38,
+          84
+        ]
+      ],
+      "scene": "S10"
+    },
+    {
+      "id": "S04-kitten-complete",
+      "role": "actor",
+      "polygon": [
+        [
+          31.5,
+          36
+        ],
+        [
+          36,
+          37
+        ],
+        [
+          40.5,
+          45
+        ],
+        [
+          40.5,
+          54
+        ],
+        [
+          42.2,
+          57
+        ],
+        [
+          42.2,
+          65
+        ],
+        [
+          40.5,
+          68
+        ],
+        [
+          39.7,
+          84.8
+        ],
+        [
+          32.2,
+          85.4
+        ],
+        [
+          29.4,
+          84.8
+        ],
+        [
+          28.5,
+          78
+        ],
+        [
+          29,
+          75
+        ],
+        [
+          25,
+          74
+        ],
+        [
+          24,
+          67
+        ],
+        [
+          24.2,
+          60
+        ],
+        [
+          27.1,
+          62
+        ],
+        [
+          29.7,
+          64
+        ],
+        [
+          29.2,
+          57
+        ],
+        [
+          29.5,
+          52
+        ],
+        [
+          31.3,
+          50
+        ],
+        [
+          30.9,
+          42
+        ]
+      ],
+      "note": "Complete head, ears, body, yellow coat, backpack, teal roll, two blue boots, visible paws and single striped tail.",
+      "scene": "S04"
+    },
+    {
+      "id": "S04-walking-staff",
+      "role": "held-prop",
+      "polygon": [
+        [
+          39.8,
+          53.5
+        ],
+        [
+          42.3,
+          53.5
+        ],
+        [
+          42.3,
+          85.3
+        ],
+        [
+          39.8,
+          85.3
+        ]
+      ],
+      "note": "Continuous staff and gripping paw independently protected.",
+      "scene": "S04"
+    },
+    {
+      "id": "S04-main-faith-stupa",
+      "role": "story-prop",
+      "polygon": [
+        [
+          64.8,
+          13.9
+        ],
+        [
+          79.7,
+          13.9
+        ],
+        [
+          79.7,
+          39.1
+        ],
+        [
+          64.8,
+          39.1
+        ]
+      ],
+      "note": "Includes shortened complete spire, Buddha alcove and masonry base.",
+      "scene": "S04"
+    },
+    {
+      "id": "S04-small-faith-stupa",
+      "role": "story-prop",
+      "polygon": [
+        [
+          50.6,
+          23.8
+        ],
+        [
+          59.1,
+          23.8
+        ],
+        [
+          59.1,
+          47.0
+        ],
+        [
+          50.6,
+          47.0
+        ]
+      ],
+      "note": "",
+      "scene": "S04"
+    },
+    {
+      "id": "S04-three-offering-bowls",
+      "role": "story-prop",
+      "polygon": [
+        [
+          67.7,
+          58.7
+        ],
+        [
+          79.60000000000001,
+          58.7
+        ],
+        [
+          79.60000000000001,
+          72.5
+        ],
+        [
+          67.7,
+          72.5
+        ]
+      ],
+      "note": "",
+      "scene": "S04"
+    },
+    {
+      "id": "S05-kitten-complete",
+      "role": "actor",
+      "polygon": [
+        [
+          45.3,
+          19
+        ],
+        [
+          50.9,
+          19.5
+        ],
+        [
+          55.3,
+          29.5
+        ],
+        [
+          55.5,
+          38
+        ],
+        [
+          59.5,
+          38.2
+        ],
+        [
+          59.8,
+          44.4
+        ],
+        [
+          57.9,
+          47
+        ],
+        [
+          55.9,
+          49
+        ],
+        [
+          55.1,
+          62.4
+        ],
+        [
+          49.3,
+          65
+        ],
+        [
+          42.6,
+          63.4
+        ],
+        [
+          40.1,
+          59
+        ],
+        [
+          35.7,
+          57.6
+        ],
+        [
+          33.6,
+          51.6
+        ],
+        [
+          34,
+          40
+        ],
+        [
+          36,
+          38.5
+        ],
+        [
+          39.2,
+          44
+        ],
+        [
+          40.4,
+          41
+        ],
+        [
+          43.2,
+          34
+        ],
+        [
+          43,
+          23
+        ]
+      ],
+      "note": "One complete kneeling kitten with exactly two arms/paws, blue star boots, pack, teal mat and one tail.",
+      "scene": "S05"
+    },
+    {
+      "id": "S05-watering-can",
+      "role": "held-prop",
+      "polygon": [
+        [
+          55.5,
+          38.0
+        ],
+        [
+          67.8,
+          38.0
+        ],
+        [
+          67.8,
+          58.8
+        ],
+        [
+          55.5,
+          58.8
+        ]
+      ],
+      "note": "Handle, open top, can body, continuous spout and rose.",
+      "scene": "S05"
+    },
+    {
+      "id": "S05-water-spray",
+      "role": "story-prop",
+      "polygon": [
+        [
+          64.2,
+          49.5
+        ],
+        [
+          72.7,
+          49.5
+        ],
+        [
+          72.7,
+          64.5
+        ],
+        [
+          64.2,
+          64.5
+        ]
+      ],
+      "note": "",
+      "scene": "S05"
+    },
+    {
+      "id": "S05-trowel-and-gripping-paw",
+      "role": "held-prop",
+      "polygon": [
+        [
+          47.7,
+          59.7
+        ],
+        [
+          54.0,
+          59.7
+        ],
+        [
+          54.0,
+          74.8
+        ],
+        [
+          47.7,
+          74.8
+        ]
+      ],
+      "note": "",
+      "scene": "S05"
+    },
+    {
+      "id": "S05-uprooted-prickly-weed",
+      "role": "story-prop",
+      "polygon": [
+        [
+          18.2,
+          49.8
+        ],
+        [
+          37.599999999999994,
+          49.8
+        ],
+        [
+          37.599999999999994,
+          74.5
+        ],
+        [
+          18.2,
+          74.5
+        ]
+      ],
+      "note": "",
+      "scene": "S05"
+    },
+    {
+      "id": "S05-healthy-seedlings",
+      "role": "story-prop",
+      "polygon": [
+        [
+          55.5,
+          50.7
+        ],
+        [
+          79.2,
+          50.7
+        ],
+        [
+          79.2,
+          82.0
+        ],
+        [
+          55.5,
+          82.0
+        ]
+      ],
+      "note": "",
+      "scene": "S05"
+    },
+    {
+      "id": "S06-kitten-complete",
+      "role": "actor",
+      "polygon": [
+        [
+          26.5,
+          34.6
+        ],
+        [
+          30.3,
+          35.5
+        ],
+        [
+          33.9,
+          43.2
+        ],
+        [
+          34.4,
+          48.4
+        ],
+        [
+          37.4,
+          49.2
+        ],
+        [
+          37.4,
+          55.7
+        ],
+        [
+          34.1,
+          56.1
+        ],
+        [
+          34.4,
+          67.0
+        ],
+        [
+          34.4,
+          74.4
+        ],
+        [
+          28.2,
+          75.4
+        ],
+        [
+          27.8,
+          70.5
+        ],
+        [
+          24.9,
+          70.5
+        ],
+        [
+          21.4,
+          67.5
+        ],
+        [
+          20.3,
+          59.5
+        ],
+        [
+          21.3,
+          57.0
+        ],
+        [
+          23.8,
+          60.6
+        ],
+        [
+          24.0,
+          54.0
+        ],
+        [
+          24.7,
+          48.0
+        ],
+        [
+          26.4,
+          45.0
+        ]
+      ],
+      "note": "One upright kitten entirely supported by deck, binocular gripping paws, backpack/mat, both boots and one tail.",
+      "scene": "S06"
+    },
+    {
+      "id": "S06-binoculars",
+      "role": "held-prop",
+      "polygon": [
+        [
+          31.5,
+          48.5
+        ],
+        [
+          37.4,
+          48.5
+        ],
+        [
+          37.4,
+          56.8
+        ],
+        [
+          31.5,
+          56.8
+        ]
+      ],
+      "note": "Two connected lens barrels and normal two-paw grip.",
+      "scene": "S06"
+    },
+    {
+      "id": "S06-open-notebook",
+      "role": "story-prop",
+      "polygon": [
+        [
+          22.1,
+          75.0
+        ],
+        [
+          33.8,
+          75.0
+        ],
+        [
+          33.8,
+          84.5
+        ],
+        [
+          22.1,
+          84.5
+        ]
+      ],
+      "note": "",
+      "scene": "S06"
+    },
+    {
+      "id": "S06-thermos",
+      "role": "story-prop",
+      "polygon": [
+        [
+          18.4,
+          68.0
+        ],
+        [
+          22.2,
+          68.0
+        ],
+        [
+          22.2,
+          83.3
+        ],
+        [
+          18.4,
+          83.3
+        ]
+      ],
+      "note": "Complete flask, cap and handle; observed actual base about83.1%, protected to83.3% with margin. Root reviewed phone EN screenshot; bottom84% was an overly broad observation, not painted object.",
+      "scene": "S06"
+    },
+    {
+      "id": "S06-hanging-lantern",
+      "role": "story-prop",
+      "polygon": [
+        [
+          25.4,
+          16.3
+        ],
+        [
+          31.299999999999997,
+          16.3
+        ],
+        [
+          31.299999999999997,
+          32.8
+        ],
+        [
+          25.4,
+          32.8
+        ]
+      ],
+      "note": "",
+      "scene": "S06"
+    },
+    {
+      "id": "S06-main-waterfall",
+      "role": "story-prop",
+      "polygon": [
+        [
+          45.9,
+          39.8
+        ],
+        [
+          64.2,
+          39.8
+        ],
+        [
+          64.2,
+          69.4
+        ],
+        [
+          45.9,
+          69.4
+        ]
+      ],
+      "note": "",
+      "scene": "S06"
+    },
+    {
+      "id": "S06-distant-stupa",
+      "role": "story-prop",
+      "polygon": [
+        [
+          70.4,
+          26.0
+        ],
+        [
+          76.30000000000001,
+          26.0
+        ],
+        [
+          76.30000000000001,
+          38.6
+        ],
+        [
+          70.4,
+          38.6
+        ]
+      ],
+      "note": "",
+      "scene": "S06"
+    },
+    {
+      "id": "S08-kitten-complete",
+      "role": "actor",
+      "polygon": [
+        [
+          23.4,
+          36.5
+        ],
+        [
+          26.5,
+          37.7
+        ],
+        [
+          29.5,
+          46.4
+        ],
+        [
+          30.0,
+          53.1
+        ],
+        [
+          32.4,
+          57.1
+        ],
+        [
+          32.5,
+          64.5
+        ],
+        [
+          30.5,
+          65.8
+        ],
+        [
+          30.3,
+          78
+        ],
+        [
+          29.2,
+          84.5
+        ],
+        [
+          25.1,
+          85.5
+        ],
+        [
+          22.0,
+          84.9
+        ],
+        [
+          21.2,
+          79.6
+        ],
+        [
+          20.9,
+          75
+        ],
+        [
+          17.8,
+          74.8
+        ],
+        [
+          16.1,
+          70.4
+        ],
+        [
+          16.2,
+          63.2
+        ],
+        [
+          18.1,
+          63.4
+        ],
+        [
+          19.4,
+          68.0
+        ],
+        [
+          20.0,
+          63.6
+        ],
+        [
+          20.0,
+          56.8
+        ],
+        [
+          21.1,
+          54.3
+        ],
+        [
+          22.0,
+          48.1
+        ],
+        [
+          21.2,
+          41.1
+        ]
+      ],
+      "note": "Whole standing observer with original coat, boots, pack/roll and one continuous tail.",
+      "scene": "S08"
+    },
+    {
+      "id": "S08-walking-staff",
+      "role": "held-prop",
+      "polygon": [
+        [
+          30.1,
+          55.7
+        ],
+        [
+          32.7,
+          55.7
+        ],
+        [
+          32.7,
+          85.6
+        ],
+        [
+          30.1,
+          85.6
+        ]
+      ],
+      "note": "",
+      "scene": "S08"
+    },
+    {
+      "id": "S08-rainy-rugged-valley",
+      "role": "story-prop",
+      "polygon": [
+        [
+          29.8,
+          25.7
+        ],
+        [
+          50.3,
+          25.7
+        ],
+        [
+          50.3,
+          66.9
+        ],
+        [
+          29.8,
+          66.9
+        ]
+      ],
+      "note": "",
+      "scene": "S08"
+    },
+    {
+      "id": "S08-thorny-stream-valley",
+      "role": "story-prop",
+      "polygon": [
+        [
+          40.1,
+          49.0
+        ],
+        [
+          66.5,
+          49.0
+        ],
+        [
+          66.5,
+          84.1
+        ],
+        [
+          40.1,
+          84.1
+        ]
+      ],
+      "note": "",
+      "scene": "S08"
+    },
+    {
+      "id": "S08-peaceful-pond-and-clear-path",
+      "role": "story-prop",
+      "polygon": [
+        [
+          63.4,
+          37.4
+        ],
+        [
+          85.8,
+          37.4
+        ],
+        [
+          85.8,
+          78.9
+        ],
+        [
+          63.4,
+          78.9
+        ]
+      ],
+      "note": "",
+      "scene": "S08"
+    },
+    {
+      "id": "S07-kitten-complete",
+      "role": "actor",
+      "polygon": [
+        [
+          45.8,
+          19.0
+        ],
+        [
+          47.4,
+          20.5
+        ],
+        [
+          50.4,
+          21.4
+        ],
+        [
+          52.8,
+          19.6
+        ],
+        [
+          53.6,
+          20.4
+        ],
+        [
+          53.6,
+          26.1
+        ],
+        [
+          54.3,
+          32.0
+        ],
+        [
+          53.6,
+          36.8
+        ],
+        [
+          53.7,
+          42.0
+        ],
+        [
+          54.8,
+          47.1
+        ],
+        [
+          54.4,
+          53.6
+        ],
+        [
+          52.1,
+          55.4
+        ],
+        [
+          47.6,
+          55.3
+        ],
+        [
+          44.3,
+          54.0
+        ],
+        [
+          42.4,
+          54.3
+        ],
+        [
+          41.2,
+          52.0
+        ],
+        [
+          41.5,
+          48.7
+        ],
+        [
+          43.2,
+          47.5
+        ],
+        [
+          44.4,
+          49.7
+        ],
+        [
+          44.9,
+          43.9
+        ],
+        [
+          45.3,
+          37.0
+        ],
+        [
+          44.5,
+          31.5
+        ],
+        [
+          45.1,
+          24.0
+        ]
+      ],
+      "note": "Complete calm kitten with yellow hooded coat, folded brown trousers, exactly two bare orange feet and two lap paws, one tail; no blue boots in meditation.",
+      "scene": "S07"
+    },
+    {
+      "id": "S07-physical-kitten-reflection",
+      "role": "actor",
+      "polygon": [
+        [
+          44.3,
+          64.3
+        ],
+        [
+          53.9,
+          64.3
+        ],
+        [
+          53.9,
+          73.0
+        ],
+        [
+          53.0,
+          82.8
+        ],
+        [
+          46.0,
+          82.8
+        ],
+        [
+          44.3,
+          73.0
+        ]
+      ],
+      "note": "One aligned physical vertical reflection, matching brown trousers/bare feet; full face and both ears end above84%.",
+      "scene": "S07"
+    },
+    {
+      "id": "S07-supporting-meditation-stone",
+      "role": "story-prop",
+      "polygon": [
+        [
+          37.9,
+          51.7
+        ],
+        [
+          59.4,
+          51.7
+        ],
+        [
+          59.4,
+          65.0
+        ],
+        [
+          37.9,
+          65.0
+        ]
+      ],
+      "note": "Complete stable supporting rock with correct body/rock/water overlap.",
+      "scene": "S07"
+    },
+    {
+      "id": "S07-waterfall",
+      "role": "story-prop",
+      "polygon": [
+        [
+          69.2,
+          37.6
+        ],
+        [
+          85.2,
+          37.6
+        ],
+        [
+          85.2,
+          60.1
+        ],
+        [
+          69.2,
+          60.1
+        ]
+      ],
+      "note": "Unchanged waterfall.",
+      "scene": "S07"
+    }
+  ],
+  "selectedDeliverySHA256": {
+    "S01": "ba9fa4e4227e3f645063a383e590389eaa8fb65164fb11d104643cbd6bb7f263",
+    "S02": "b0c651137d55c75a03b3c29f8ab866eb42e2867bb6c127ee98426c19f7e37a58",
+    "S03": "ba9fa4e4227e3f645063a383e590389eaa8fb65164fb11d104643cbd6bb7f263",
+    "S04": "ec53c055a384d5fdae4b0d2397495bb9fe786b6df367ca8b3aaa6d8a9ba5a499",
+    "S05": "ef7a9acdcc4272e125a8cc8d282cd2b22bee854778ae99852c25c7cfbe11aa59",
+    "S06": "f27466733f29f23d8efaa7f0de1a55417d6b8391de7dccca52511b41fa131d51",
+    "S07": "92360cb3985334b959fdd6723cbf2930282ed0eec673c34168d0b1ccf6533476",
+    "S08": "514757754ff545e0e0cb0ceed426c89a9647c4a4c773cd1ba6e84e9f51209dcb",
+    "S09": "5fff507a7972928dbb9a708305112713f441fd6c4e3b7bf4538feb2f9d78503c",
+    "S10": "1ca6cf3ee834518a3be3ef9240b5af7351d64c2c8d9798becfb0b82b7227140b"
+  }
+}
