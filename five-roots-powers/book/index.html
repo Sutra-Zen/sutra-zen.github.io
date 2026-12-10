@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>五根五力｜SutraZen 翻頁繪本</title>
-<link rel="stylesheet" href="book.css?v=subtitle-toggle-1"><script src="book-data.js?v=20261118-five-roots-ending" defer></script><script src="book.js?v=subtitle-toggle-1" defer></script><link rel="stylesheet" href="../../reader-controls.css?v=compact-scripture-1">
+<link rel="stylesheet" href="book.css?v=five-roots-powers-wide-1"><script src="book-data.js?v=20261118-five-roots-ending" defer></script><script src="i18n.js?v=five-roots-powers-wide-1" defer></script><script src="book.js?v=five-roots-powers-wide-1" defer></script><link rel="stylesheet" href="../../reader-controls.css?v=compact-scripture-1">
 <script src="../../reader-restart.js?v=20261115" defer></script>
 <script src="../../reader-layout.js?v=music-settings-1" defer></script>
 </head>
@@ -13,13 +13,15 @@
   <h1 class="sr-only">五根五力翻頁繪本</h1>
   <article class="page image-scene" aria-labelledby="page-title">
     <div class="scene">
-      <h2 id="page-title" class="sr-only">五根五力・入息與出息</h2>
+      <h2 id="page-title" class="sr-only">中央島與兩道水流</h2>
       <div class="story band" id="caption" aria-live="polite" aria-atomic="true"><div id="narration"></div></div>
       <div id="caption-sizer" class="story band" aria-hidden="true"></div>
+      <img id="wide-art" alt="" aria-hidden="true" draggable="false" hidden>
       <div id="image-stage"><div id="art-frame">
         <img id="art" alt="" draggable="false" fetchpriority="high">
         <div id="closing-shade" aria-hidden="true" hidden><div id="summary-overlay"></div></div>
         <div id="art-overlays"></div>
+        <div id="art-scene-labels" hidden></div>
       </div></div>
       <p id="outside-labels" hidden></p>
       <div id="summary-text" hidden></div>
@@ -31,14 +33,14 @@
   </article>
   <button id="open-verse" type="button" aria-haspopup="dialog">本頁經文</button>
   <nav class="controls" aria-label="繪本翻頁" hidden>
-    <button id="previous" type="button" aria-label="上一頁" disabled>←<span class="portrait-label"> 上一頁</span></button>
+    <button id="previous" type="button" aria-label="上一頁" disabled><span class="native-arrow-glyph" aria-hidden="true">←</span><span class="portrait-label"> 上一頁</span></button>
     <div class="position">
       <label class="sr-only" for="page-select">選擇分鏡</label>
       <select id="page-select"></select>
       <span class="landscape-only contents-label" aria-hidden="true">目錄 ▾</span>
       <span id="position-text" aria-live="polite"></span>
     </div>
-    <button id="next" type="button" aria-label="下一頁"><span class="portrait-label">下一頁 </span>→</button>
+    <button id="next" type="button" aria-label="下一頁"><span class="portrait-label">下一頁 </span><span class="native-arrow-glyph" aria-hidden="true">→</span></button>
   </nav>
   <div class="reading-links"><a href="../index.html#sources">閱讀原經</a><a href="../../index.html">回修道地圖</a></div>
   <p class="hint" id="hint" hidden>在畫面上左右滑動，也可以使用方向鍵翻頁。</p>

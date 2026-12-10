@@ -1,0 +1,212 @@
+{
+  "schema": 1,
+  "bookId": "five-roots-powers",
+  "bookNumber": 13,
+  "result": "pass",
+  "createdAt": "2026-12-10T02:23:46.727483+00:00",
+  "baseCommit": "9c36bb0f80f611ab3e01ca27900f750ed4e8c967",
+  "branch": "feat/five-roots-powers-multilingual-wide",
+  "totalSteps": 75,
+  "languages": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja"
+  ],
+  "nativeData": {
+    "policy": "Original Traditional Chinese BOOK.pages identity and all authored raw characters, scripture, relative guide links, page order, timings and progress indices remain unchanged.",
+    "bookDataSHA256": "ee2021d479d9c2f98c0e75b98a73e40ceaf69ad23bfb01fad1d38c29fd2ed5ea",
+    "pagesPerLanguage": 75,
+    "quoteOccurrencesPerLanguage": 79,
+    "uniqueQuoteIds": 14,
+    "sourceMetadataSHA256": "4bec9bdf3c281a9fca36bbae6a3d1be22330b66c7d6dd226e97e109b19ea4ba6",
+    "officialScriptureAudit": {
+      "artifact": "external-artifact:sources/canonical-source-audit.json",
+      "SHA256": "9a97fef1746ef76097260511f0a6520951d47361ab98fdace58c5a95f37e80ba"
+    },
+    "compiledContentAudit": {
+      "artifact": "external-artifact:runtime/i18n-content-audit.json",
+      "SHA256": "22728cc24e37c22cc3e11cba742e1b8b7c69c782fd3f637581dadcb4c42dd57e"
+    },
+    "independentNarrationReview": {
+      "artifact": "external-artifact:sources/canonical-narration-independent-review.json",
+      "SHA256": "e5871b4afad909a74a9883b1fd66f9238965789c538f54c42883c0f5bc653665"
+    }
+  },
+  "art": {
+    "sceneDeliveries": 10,
+    "distinctSelectedNativeImages": 9,
+    "sameBookByteExactReuse": "S03 uses the exact newly remade S01 clean map with five localized web labels.",
+    "geography": "S09 is a storm derivative of the same new S01 map; five landmarks and watercourse retain their correspondence.",
+    "newPhysicalWebLabels": 5,
+    "preservedNativeWebTeachingLabels": 5,
+    "deliverySize": [
+      2612,
+      1080
+    ],
+    "originalImageFilesUnchanged": true,
+    "resolutionDisclosure": "2612×1080 is delivery resolution, not the actual native generation resolution. Each actual native size and whole-frame aspect normalization is recorded. Deliveries use progressive JPEG90/4:4:4; this is not a lossless-JPEG or native4K claim.",
+    "provenanceSHA256": "e37ac96b80c104920d0f1e79b685d8dd4a5942d780a93c7a003485adeedfdb06",
+    "rootActualVisualReview": {
+      "artifact": "external-artifact:reviews/root-final-visual-review.json",
+      "SHA256": "271b3d17574aac2150719b24a3965a07e37b791bc8bc8509628f5749deffd5a2"
+    }
+  },
+  "browserValidation": {
+    "acceptedSuites": {
+      "standard": {
+        "result": "pass",
+        "states": 600,
+        "cases": 8,
+        "report": {
+          "artifact": "external-artifact:qa/final-20261210-r7-standard/report.json",
+          "SHA256": "03e7dd3f61b737606623ac988d06fcae3f4fe02dd9a53d37748d4a76543e93d2"
+        }
+      },
+      "native": {
+        "result": "pass",
+        "states": 176,
+        "cases": 8,
+        "report": {
+          "artifact": "external-artifact:qa/final-20261210-r7-native/report.json",
+          "SHA256": "b0931ae87c82c58184800d394ce42d4d53fca01df208e358e8fe60dd5962e796"
+        }
+      },
+      "responsive": {
+        "result": "pass",
+        "states": 264,
+        "cases": 12,
+        "report": {
+          "artifact": "external-artifact:qa/final-20261210-r7-responsive/report.json",
+          "SHA256": "586dbb44e3347298fcd3f90893654cc7c50d10c19e1187d051faf3963ace9929"
+        }
+      },
+      "responsiveNative": {
+        "result": "pass",
+        "states": 72,
+        "cases": 12,
+        "report": {
+          "artifact": "external-artifact:qa/final-20261210-r7-responsiveNative/report.json",
+          "SHA256": "0671e3f2f7efab002d0ae0097da1befb489ed948deea03d180ee60cdf6336f9a"
+        }
+      },
+      "sources": {
+        "result": "pass",
+        "states": 256,
+        "cases": 8,
+        "report": {
+          "artifact": "external-artifact:qa/final-20261210-r7-sources/report.json",
+          "SHA256": "5e46b79cad34fb723a1d759342c8dc1943d293584b8e127669f432ffed6410c3"
+        }
+      },
+      "trusted": {
+        "result": "pass",
+        "states": 184,
+        "cases": 4,
+        "report": {
+          "artifact": "external-artifact:qa/final-20261210-r7-trusted/report.json",
+          "SHA256": "9eb19fba60b9a4450bc8f734ebc2c26c9eba8c7837fa8ed44723d7c4059925c0"
+        }
+      },
+      "lifecycle": {
+        "result": "pass",
+        "states": 80,
+        "cases": 8,
+        "report": {
+          "artifact": "external-artifact:qa/final-20261210-r7-lifecycle/report.json",
+          "SHA256": "6d230780b17bd4ae5b1cee279fece79d03dd8b792345ed9e75fc203bc34a3687"
+        }
+      }
+    },
+    "acceptance": {
+      "artifact": "external-artifact:release/acceptance-final.json",
+      "SHA256": "a5524d30b18fcb561e7dcf50628a3968161bd390cc4b095ef1304466258b4200"
+    },
+    "frozenSources": {
+      "artifact": "external-artifact:qa/final-freeze-20261210-r7.json",
+      "SHA256": "dda3cd3cb50dcbe7628d6a67ad1faa00fd45ee8911db8c0ecaf750dc8f6a197a"
+    },
+    "sourceMethodIndependentReview": {
+      "artifact": "external-artifact:reviews/final-source-method-review-r7.json",
+      "SHA256": "20d99a706ecaced7cd9809fad6c37687cdfc1299fb0f335c4bcee0843d3e34fc"
+    },
+    "actualResultsIndependentClosure": {
+      "artifact": "external-artifact:reviews/final-actual-results-review-r7.json",
+      "SHA256": "f14d3011fec57cd181946092abc95a1b78649c5c38ace1adcf0ff4ca8b5c66d6"
+    },
+    "unexpectedConsoleErrors": 0,
+    "pageErrors": 0,
+    "unexpectedHTTPFailures": 0,
+    "unexpectedRequestFailures": 0,
+    "standardProfiles": [
+      {
+        "width": 852,
+        "height": 393,
+        "DPR": 3,
+        "safeInsets": {
+          "left": 59,
+          "right": 59,
+          "top": 0,
+          "bottom": 21
+        }
+      },
+      {
+        "width": 1180,
+        "height": 820,
+        "DPR": 2,
+        "safeInsets": {
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0
+        }
+      }
+    ],
+    "responsiveProfiles": [
+      [
+        852,
+        320
+      ],
+      [
+        393,
+        852
+      ],
+      [
+        820,
+        1180
+      ]
+    ],
+    "sourceCoverage": "Fifteen distinct full-source objects plus the afterword, in both embedded and standalone readers, four languages and phone/iPad profiles; every rendered grapheme is checked through actual scrolling.",
+    "trustedCoverage": "Two actual75-page Next traversals plus English/Japanese TOC, Pure, Next/Prev, bookmark, current source and original timed autoplay operations.",
+    "lifecycleCoverage": "Eight cases, ten phases each; real pending, late and failed wide requests, subtitle/Pure/orientation/hidden/pagehide recovery, original CSS priorities/descriptors and120-frame quiescence.",
+    "physicalDeviceLimit": "Headless Chromium mobile/touch/DPR/safe-area/viewport simulations do not establish physical iPhone/iPad Safari or installed App behavior. Physical Safari/App remains untested.",
+    "earlierAttemptPolicy": "Prepared, exploratory, failed and partial outputs remain historical artifacts with their original source/method cohort and are not relabeled as accepted."
+  },
+  "runtime": {
+    "scope": "Book-only localization, decoded wide assets and owned measured label/reading/control clearance; shared reader source unchanged.",
+    "preservation": "Full authored text and original computed fonts. In illustrated landscape, original fixed bottom hit rectangles remain fixed and other controls stay on their original side within64CSSpx. Portrait keeps normal document flow: native page controls join document flow alongside the existing reading links and embedded arrows sit outside the actual artwork. Each mode restores its owned changes when leaving that mode, on Pure/fallback/hidden/pagehide as appropriate.",
+    "restorationEvidence": {
+      "artifact": "external-artifact:qa/final-20261210-r7-lifecycle/report.json",
+      "SHA256": "6d230780b17bd4ae5b1cee279fece79d03dd8b792345ed9e75fc203bc34a3687"
+    }
+  },
+  "staticChecks": {
+    "evidence": {
+      "artifact": "external-artifact:release/static-final.json",
+      "SHA256": "0ddaef317666f4cc655efc3baad7b42678929641c4332f3120387738c2511846"
+    },
+    "HTMLPolicy": "Strict unique IDs in Book13 reader; all AG IDs and duplicate counts exactly match base, with no added duplicates. Pre-existing AG ag-settings-title occurs twice and is preserved within the task scope. All local asset references checked."
+  },
+  "scope": {
+    "baselineFiles": 4098,
+    "expectedByteIdenticalTrackedFiles": 4090,
+    "allowedChangedTrackedFiles": 8,
+    "allowedAddedFiles": 15,
+    "GoogleSHA256": "05359eab14af74d4d9e757d4c4c179ee57c1c455986e09c0bebbdee637f86225",
+    "policy": "Book13 reader/locale/new wide images/metadata; additive Book13 registration/title/two settings hints; two exact-suffix handoff prefixes. Other thirteen books, raw assets, map/models/story/music/pathfinding/progress/catalog, shared reader, old games, SEO and verification unchanged. Final scope and staged-byte gate are separately checked before commit."
+  },
+  "publication": {
+    "target": "https://sutra-zen.github.io/game_antigravity/",
+    "method": "Reviewable branch/PR and normal merge into main, preserving existing main/root managed GitHub Pages. Exact-merge deployment, strict normal-TLS public bytes and targeted four-language public browser checks are separate release evidence recorded in the PR; local validation does not claim deployment."
+  }
+}

@@ -1,0 +1,497 @@
+{
+  "schema": 1,
+  "bookId": "five-roots-powers",
+  "bookNumber": 13,
+  "deliverySize": [
+    2612,
+    1080
+  ],
+  "selectedDeliveries": 10,
+  "distinctCreativeNativeImages": 9,
+  "sameBookCleanMapReuse": [
+    "S03 reuses the exact new S01 JPEG; S03 has five HTML labels while S01 has none."
+  ],
+  "wholeImagePolicy": "Original artworks remain unchanged. Whole-frame clear hand-drawn remakes and model-generated localized focal-group/weather edits are retained with their exact prompts, references, native dimensions and candidate history. No pasted middle/wing seams, crop or additional sharpening.",
+  "resolutionDisclosure": "2612×1080 is delivery resolution, not the actual native generation resolution. Each actual native size and whole-frame aspect normalization is recorded. Deliveries use progressive JPEG90/4:4:4; this is not a lossless-JPEG or native4K claim.",
+  "sceneAssets": [
+    {
+      "scene": "S01",
+      "mode": "whole-image-clear-hand-drawn-remake",
+      "original": {
+        "path": "five-roots-powers/assets/S01.webp",
+        "SHA256": "90d0e68d1eb7642dbc327d83542e14f35044d8e9c46fc69d79086d204e4a3096",
+        "dimensions": [
+          1672,
+          941
+        ]
+      },
+      "selectedNative": {
+        "artifact": "external-artifact:art/S01-r3.native.png",
+        "SHA256": "c1e4c7095dc7e4b5b80c8c5f2dc6d038567ab777309ba36bf9b98e60a5e88f04",
+        "dimensions": [
+          1927,
+          816
+        ],
+        "generatedToolPath": "/workspace/generated_images/exec-9e7d0276-8f42-414f-857b-ff4bb477c8df.png"
+      },
+      "delivery": {
+        "path": "five-roots-powers/book/images/wide/S01-wide.jpg",
+        "SHA256": "ba9fa4e4227e3f645063a383e590389eaa8fb65164fb11d104643cbd6bb7f263",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 1656327
+      },
+      "processing": {
+        "wholeFrame": true,
+        "crop": null,
+        "resampling": "Pillow.Image.Resampling.LANCZOS",
+        "quality": 90,
+        "subsampling": 0,
+        "chroma": "4:4:4",
+        "progressive": true,
+        "optimize": true,
+        "additionalSharpening": false,
+        "relativeHorizontalAspectAdjustmentPercent": 2.4136539237732846
+      },
+      "detailedGenerationRecord": {
+        "artifact": "external-artifact:art/selected-maps-S01-S03.json",
+        "SHA256": "d1df5ca96e41a030c0c7eca48f8bfbb7ebe2baea850b292f6538e96462631245"
+      }
+    },
+    {
+      "scene": "S02",
+      "mode": "whole-image-remake-with-complete-focal-group-reposition",
+      "original": {
+        "path": "five-roots-powers/assets/S02.webp",
+        "SHA256": "218dc69b3e2d6386690de87c8319a141737037e5c7c86e86d837e2ba7ff6f8f5",
+        "dimensions": [
+          1672,
+          941
+        ]
+      },
+      "selectedNative": {
+        "artifact": "external-artifact:art/S02-r2.native.png",
+        "SHA256": "96f8b88a24543334dda87d0fe6c3ed333ad19a9ba9a09a020782fb392dbe7200",
+        "dimensions": [
+          1935,
+          813
+        ],
+        "generatedToolPath": "/workspace/generated_images/exec-33c26b92-ff05-444c-afae-4b354c1886b3.png"
+      },
+      "delivery": {
+        "path": "five-roots-powers/book/images/wide/S02-wide.jpg",
+        "SHA256": "b0c651137d55c75a03b3c29f8ab866eb42e2867bb6c127ee98426c19f7e37a58",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 1698252
+      },
+      "processing": {
+        "wholeFrame": true,
+        "crop": null,
+        "resampling": "Pillow.Image.Resampling.LANCZOS",
+        "quality": 90,
+        "subsampling": 0,
+        "chroma": "4:4:4",
+        "progressive": true,
+        "optimize": true,
+        "additionalSharpening": false,
+        "relativeHorizontalAspectAdjustmentPercent": 1.6152741889176037
+      },
+      "detailedGenerationRecord": {
+        "artifact": "external-artifact:art/S02-selected.json",
+        "SHA256": "7743d5fcdd2d58f790fadba836200ba31ac3454278fc610ea688838383e65575"
+      }
+    },
+    {
+      "scene": "S03",
+      "mode": "same-book-byte-exact-clean-map-reuse",
+      "original": {
+        "path": "five-roots-powers/assets/S03.webp",
+        "SHA256": "ab46922ccd6141831c7534361fd7aba1c2ad4478d20d78a4be750fa994ca2bd7",
+        "dimensions": [
+          1672,
+          941
+        ]
+      },
+      "selectedNative": {
+        "artifact": "external-artifact:art/S01-r3.native.png",
+        "SHA256": "c1e4c7095dc7e4b5b80c8c5f2dc6d038567ab777309ba36bf9b98e60a5e88f04",
+        "dimensions": [
+          1927,
+          816
+        ],
+        "generatedToolPath": "/workspace/generated_images/exec-9e7d0276-8f42-414f-857b-ff4bb477c8df.png"
+      },
+      "delivery": {
+        "path": "five-roots-powers/book/images/wide/S03-wide.jpg",
+        "SHA256": "ba9fa4e4227e3f645063a383e590389eaa8fb65164fb11d104643cbd6bb7f263",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 1656327
+      },
+      "processing": {
+        "wholeFrame": true,
+        "crop": null,
+        "resampling": "Pillow.Image.Resampling.LANCZOS",
+        "quality": 90,
+        "subsampling": 0,
+        "chroma": "4:4:4",
+        "progressive": true,
+        "optimize": true,
+        "additionalSharpening": false,
+        "relativeHorizontalAspectAdjustmentPercent": 2.4136539237732846
+      },
+      "detailedGenerationRecord": {
+        "artifact": "external-artifact:art/selected-maps-S01-S03.json",
+        "SHA256": "d1df5ca96e41a030c0c7eca48f8bfbb7ebe2baea850b292f6538e96462631245"
+      }
+    },
+    {
+      "scene": "S04",
+      "mode": "whole-image-clear-hand-drawn-remake",
+      "original": {
+        "path": "five-roots-powers/assets/S04.webp",
+        "SHA256": "7ed09302314b5139f83214c43a7ced4d96984c62a182e44c76aba1c6f2758dd9",
+        "dimensions": [
+          1671,
+          941
+        ]
+      },
+      "selectedNative": {
+        "artifact": "external-artifact:art/S04-r3.native.png",
+        "SHA256": "e58cdfabad9a81907739c2b8ef4a8791422aa56c8c9909c3bb039badb9a6c31d",
+        "dimensions": [
+          1950,
+          807
+        ],
+        "generatedToolPath": "/workspace/generated_images/exec-5143cc44-4a98-4685-8883-ad2e121a0713.png"
+      },
+      "delivery": {
+        "path": "five-roots-powers/book/images/wide/S04-wide.jpg",
+        "SHA256": "ec53c055a384d5fdae4b0d2397495bb9fe786b6df367ca8b3aaa6d8a9ba5a499",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 1584001
+      },
+      "processing": {
+        "wholeFrame": true,
+        "crop": null,
+        "resampling": "Pillow.Image.Resampling.LANCZOS",
+        "quality": 90,
+        "subsampling": 0,
+        "chroma": "4:4:4",
+        "progressive": true,
+        "optimize": true,
+        "additionalSharpening": false,
+        "relativeHorizontalAspectAdjustmentPercent": 0.08945868945868796
+      },
+      "detailedGenerationRecord": {
+        "artifact": "external-artifact:art/selected-scenes-S04-S08.json",
+        "SHA256": "c27de99b93b5e7641aa015bc880b643a6161d29dd98becc2ae1d509dc90f6246"
+      }
+    },
+    {
+      "scene": "S05",
+      "mode": "whole-image-clear-hand-drawn-remake",
+      "original": {
+        "path": "five-roots-powers/assets/S05.webp",
+        "SHA256": "e1a174ef4653f63bb0af8583243f5240d7de8f8fd302f889baf53016b906b9a6",
+        "dimensions": [
+          1671,
+          941
+        ]
+      },
+      "selectedNative": {
+        "artifact": "external-artifact:art/S05-r2.native.png",
+        "SHA256": "33a79e5e84b73d7169d0042a8b193d8e3397c0e61f8001b06a754043560f0589",
+        "dimensions": [
+          1950,
+          807
+        ],
+        "generatedToolPath": "/workspace/generated_images/exec-74a41322-3166-4302-b611-da5481918624.png"
+      },
+      "delivery": {
+        "path": "five-roots-powers/book/images/wide/S05-wide.jpg",
+        "SHA256": "ef7a9acdcc4272e125a8cc8d282cd2b22bee854778ae99852c25c7cfbe11aa59",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 1612191
+      },
+      "processing": {
+        "wholeFrame": true,
+        "crop": null,
+        "resampling": "Pillow.Image.Resampling.LANCZOS",
+        "quality": 90,
+        "subsampling": 0,
+        "chroma": "4:4:4",
+        "progressive": true,
+        "optimize": true,
+        "additionalSharpening": false,
+        "relativeHorizontalAspectAdjustmentPercent": 0.08945868945868796
+      },
+      "detailedGenerationRecord": {
+        "artifact": "external-artifact:art/selected-scenes-S04-S08.json",
+        "SHA256": "c27de99b93b5e7641aa015bc880b643a6161d29dd98becc2ae1d509dc90f6246"
+      }
+    },
+    {
+      "scene": "S06",
+      "mode": "whole-image-clear-hand-drawn-remake",
+      "original": {
+        "path": "five-roots-powers/assets/S06.webp",
+        "SHA256": "d4601d490593867bfd5b07a61b3063f3f6858609dec15243c2ddc43d76bda935",
+        "dimensions": [
+          1672,
+          941
+        ]
+      },
+      "selectedNative": {
+        "artifact": "external-artifact:art/S06-r2.native.png",
+        "SHA256": "5b52cd712a1463a87633dc06ae1ed12d1bd06daaa058b91255e9a90c7d0278ab",
+        "dimensions": [
+          1951,
+          806
+        ],
+        "generatedToolPath": "/workspace/generated_images/exec-b999f687-8136-4730-9a47-4797fd202ae0.png"
+      },
+      "delivery": {
+        "path": "five-roots-powers/book/images/wide/S06-wide.jpg",
+        "SHA256": "f27466733f29f23d8efaa7f0de1a55417d6b8391de7dccca52511b41fa131d51",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 1576450
+      },
+      "processing": {
+        "wholeFrame": true,
+        "crop": null,
+        "resampling": "Pillow.Image.Resampling.LANCZOS",
+        "quality": 90,
+        "subsampling": 0,
+        "chroma": "4:4:4",
+        "progressive": true,
+        "optimize": true,
+        "additionalSharpening": false,
+        "relativeHorizontalAspectAdjustmentPercent": -0.0858059494656227
+      },
+      "detailedGenerationRecord": {
+        "artifact": "external-artifact:art/selected-scenes-S04-S08.json",
+        "SHA256": "c27de99b93b5e7641aa015bc880b643a6161d29dd98becc2ae1d509dc90f6246"
+      }
+    },
+    {
+      "scene": "S07",
+      "mode": "whole-image-clear-hand-drawn-remake",
+      "original": {
+        "path": "five-roots-powers/assets/S07.webp",
+        "SHA256": "0cc5c8e052ee47e791acbc1c2e77dc5ad646bafd84fb294b43f7c1dc08bd0d79",
+        "dimensions": [
+          1672,
+          941
+        ]
+      },
+      "selectedNative": {
+        "artifact": "external-artifact:art/S07-r5.native.png",
+        "SHA256": "79ed2520780c7f980239c45a229bd76468a0d94e6fb0bdf479d96cf7b93623c2",
+        "dimensions": [
+          1951,
+          806
+        ],
+        "generatedToolPath": "/workspace/generated_images/exec-7d3e7ba1-45d2-44f7-97fd-c89c9854a82f.png"
+      },
+      "delivery": {
+        "path": "five-roots-powers/book/images/wide/S07-wide.jpg",
+        "SHA256": "92360cb3985334b959fdd6723cbf2930282ed0eec673c34168d0b1ccf6533476",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 1486611
+      },
+      "processing": {
+        "wholeFrame": true,
+        "crop": null,
+        "resampling": "Pillow.Image.Resampling.LANCZOS",
+        "quality": 90,
+        "subsampling": 0,
+        "chroma": "4:4:4",
+        "progressive": true,
+        "optimize": true,
+        "additionalSharpening": false,
+        "relativeHorizontalAspectAdjustmentPercent": -0.0858059494656227
+      },
+      "detailedGenerationRecord": {
+        "artifact": "external-artifact:art/selected-scenes-S04-S08.json",
+        "SHA256": "c27de99b93b5e7641aa015bc880b643a6161d29dd98becc2ae1d509dc90f6246"
+      }
+    },
+    {
+      "scene": "S08",
+      "mode": "whole-image-clear-hand-drawn-remake",
+      "original": {
+        "path": "five-roots-powers/assets/S08.webp",
+        "SHA256": "d56643a005963bf076de6eb00daf4d099380d2d74e362cbf90cb925151f3a2b9",
+        "dimensions": [
+          1672,
+          941
+        ]
+      },
+      "selectedNative": {
+        "artifact": "external-artifact:art/S08-r2.native.png",
+        "SHA256": "b26659653cd596e4f1aa888fe1ae4e6bb991e3dddbabdb8f29a7201593e20805",
+        "dimensions": [
+          1950,
+          807
+        ],
+        "generatedToolPath": "/workspace/generated_images/exec-4b20d80b-784a-43d1-8f10-fa4bea1e75c9.png"
+      },
+      "delivery": {
+        "path": "five-roots-powers/book/images/wide/S08-wide.jpg",
+        "SHA256": "514757754ff545e0e0cb0ceed426c89a9647c4a4c773cd1ba6e84e9f51209dcb",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 1587586
+      },
+      "processing": {
+        "wholeFrame": true,
+        "crop": null,
+        "resampling": "Pillow.Image.Resampling.LANCZOS",
+        "quality": 90,
+        "subsampling": 0,
+        "chroma": "4:4:4",
+        "progressive": true,
+        "optimize": true,
+        "additionalSharpening": false,
+        "relativeHorizontalAspectAdjustmentPercent": 0.08945868945868796
+      },
+      "detailedGenerationRecord": {
+        "artifact": "external-artifact:art/selected-scenes-S04-S08.json",
+        "SHA256": "c27de99b93b5e7641aa015bc880b643a6161d29dd98becc2ae1d509dc90f6246"
+      }
+    },
+    {
+      "scene": "S09",
+      "mode": "weather-derivative-of-new-S01-map-with-matched-geography",
+      "original": {
+        "path": "five-roots-powers/assets/S09.webp",
+        "SHA256": "1d6abe13a8ce1b763c7318723b7ab5f2198a394bd57bd871deaebb96b177afc1",
+        "dimensions": [
+          1672,
+          941
+        ]
+      },
+      "selectedNative": {
+        "artifact": "external-artifact:art/S09-r1.native.png",
+        "SHA256": "3171053a27826e458489898bb1822ca19996038ef9abe364ff32888590ba902f",
+        "dimensions": [
+          1951,
+          806
+        ],
+        "generatedToolPath": "/workspace/generated_images/exec-2605acd9-84cf-4e60-8e28-c3291113b07a.png"
+      },
+      "delivery": {
+        "path": "five-roots-powers/book/images/wide/S09-wide.jpg",
+        "SHA256": "5fff507a7972928dbb9a708305112713f441fd6c4e3b7bf4538feb2f9d78503c",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 1673392
+      },
+      "processing": {
+        "wholeFrame": true,
+        "crop": null,
+        "resampling": "Pillow.Image.Resampling.LANCZOS",
+        "quality": 90,
+        "subsampling": 0,
+        "chroma": "4:4:4",
+        "progressive": true,
+        "optimize": true,
+        "additionalSharpening": false,
+        "relativeHorizontalAspectAdjustmentPercent": -0.0858059494656227
+      },
+      "detailedGenerationRecord": {
+        "artifact": "external-artifact:art/selected-maps-S09.json",
+        "SHA256": "c211e73b2b74b720a20d598e78ed5d632fa73c302d9b376ab4a3ecca1118b344"
+      }
+    },
+    {
+      "scene": "S10",
+      "mode": "whole-image-remake-with-complete-focal-group-reposition",
+      "original": {
+        "path": "five-roots-powers/assets/S10.webp",
+        "SHA256": "9f82ef48d95ea712b41209c1aef483572c6dc34b327841a362f0e42b9f7a4de9",
+        "dimensions": [
+          1670,
+          941
+        ]
+      },
+      "selectedNative": {
+        "artifact": "external-artifact:art/S10-r2.native.png",
+        "SHA256": "1d1f678c1c4e07b09c3df44f23467cce5ca44cfe96b0b0e1428cd06586154582",
+        "dimensions": [
+          1937,
+          812
+        ],
+        "generatedToolPath": "/workspace/generated_images/exec-90375a9a-ffe8-4d1f-b671-b1a78419efec.png"
+      },
+      "delivery": {
+        "path": "five-roots-powers/book/images/wide/S10-wide.jpg",
+        "SHA256": "1ca6cf3ee834518a3be3ef9240b5af7351d64c2c8d9798becfb0b82b7227140b",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 1589562
+      },
+      "processing": {
+        "wholeFrame": true,
+        "crop": null,
+        "resampling": "Pillow.Image.Resampling.LANCZOS",
+        "quality": 90,
+        "subsampling": 0,
+        "chroma": "4:4:4",
+        "progressive": true,
+        "optimize": true,
+        "additionalSharpening": false,
+        "relativeHorizontalAspectAdjustmentPercent": 1.3854949425419205
+      },
+      "detailedGenerationRecord": {
+        "artifact": "external-artifact:art/S10-selected.json",
+        "SHA256": "48a4c8c64d8b20d932c698b9bb5d2afdef3ec9a0b224aa19499ffd802f0c969e"
+      }
+    }
+  ],
+  "newWebInscriptionInstances": 5,
+  "preservedNativeWebTeachingInstances": 5,
+  "runtimeLayout": {
+    "path": "five-roots-powers/book/art-layout.json",
+    "SHA256": "1cd248de533080e6a8212f39e5174b820dcb9dbc197c93276a84cd56b329778c"
+  },
+  "sourceSnapshot": {
+    "five-roots-powers/book/book-data.js": "ee2021d479d9c2f98c0e75b98a73e40ceaf69ad23bfb01fad1d38c29fd2ed5ea",
+    "five-roots-powers/book/i18n.js": "3731dacc5a99e97a02b34e8a97d96eabe1e40ab18898b25eb97347122b3b2506",
+    "five-roots-powers/book/book.js": "db1c404181d286df74c7a645db3f3902e0a7d4ab834f201f4eb7e4b585993ac0",
+    "five-roots-powers/book/book.css": "b044256ac24ffe77d5109fea3474be4e6af5706f45cd6d0fa5bbbffda4442c41",
+    "five-roots-powers/book/index.html": "6e7a0d60c100e3f7648ca5ede72cc433a27dd02a1d8b84fbcb9596cd6e054b70",
+    "five-roots-powers/book/art-layout.json": "1cd248de533080e6a8212f39e5174b820dcb9dbc197c93276a84cd56b329778c",
+    "game_antigravity/reader.js": "9c495f6e900daa698f8d82d7ef10fc6f0cedcc97eb9d12ebebbf7139eab1b79d",
+    "game_antigravity/app.js": "594c576ae3089e0af7c0dad1d0d0a326d53c906af03df6a452f5a6558b94633a",
+    "game_antigravity/index.html": "c536f9aa9ecf21b35a075e752d55de9469e13682600fb61e1b9d583b952883a3"
+  },
+  "originalAssetsUnchanged": true,
+  "rootReviewPolicy": "Final root visual acceptance is separately recorded for selected actual images and actual browser screenshots; historical/unselected candidates are not relabeled."
+}
