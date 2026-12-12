@@ -83,3 +83,7 @@ OCEAN_CONTEXT_QA_BASE=http://127.0.0.1:3074 node scripts/check-ocean-context.mjs
 ## 正式發布
 
 [PR200](https://github.com/Sutra-Zen/sutra-zen.github.io/pull/200) merge `2bc5174a0b5e15bad2211a664003178c8f389682`：Pages49001095060成功，280個正常TLS檔案吻合；3個實際正式站相機、546個來源回應驗SHA通過，38遮罩／原UV／完整fixture存檔保持，root逐張目視。見[發布證據](releases/200/release-proof.json)與[實際畫面](releases/200/camp-portrait-public-D.jpg)。初測未種區域造訪書籤的fixture失敗保留，正確初始化後重跑通過；沒有修改產品或排除儲存key。D為純視覺批次；E航行後續以另一PR記錄。
+
+## 最後正式結果：PR202
+
+現行F已正式發布：merge `e57e7ebc6a56fca0d629135ab53f7e79889a2eb0`、Pages49005670108成功、280正常TLS。北境三景及真5／14 CTA進港／下船皆通過，全部五張正式JPG已目視；18遮罩／36節點與海口原有alpha保持，E發現的岩壁／天空碎片已消失。見[最後發布證據](releases/202/release-proof.json)。D19原報告與E視覺finding保留，不能套成現行18結果。

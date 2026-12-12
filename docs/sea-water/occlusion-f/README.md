@@ -65,3 +65,7 @@ node docs/sea-water/occlusion-f/validation/check-product.mjs
 | [diagnosis.json](validation/diagnosis.json) | `9adc3ac8a5b81586224589a20687239c7a6930841d28f1ad65c341df919e15a3` |
 | [native-mask-18.json](validation/native-mask-18.json) | `269e3c0a0a1cc41b0a3702c83d6bdeded4d9d92352b475a23131a5984b4f09c6` |
 | [product-cameras-4.json](validation/product-cameras-4.json) | `38801e05c11bf92252aa0b3f2ea4d66df8a0dadcb498dad2c31de200baed9203` |
+
+## 正式發布
+
+[PR202](https://github.com/Sutra-Zen/sutra-zen.github.io/pull/202) merge `e57e7ebc6a56fca0d629135ab53f7e79889a2eb0`：Pages49005670108成功、280正常TLS、三北境視角及真進港／下船通過；root親看五張公開JPG，海口碎片已消失。見[正式證據](../releases/202/release-proof.json)。
