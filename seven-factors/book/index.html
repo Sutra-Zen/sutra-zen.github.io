@@ -1,10 +1,10 @@
 <!doctype html>
 <html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>七覺支｜SutraZen 翻頁繪本</title>
-<link rel="stylesheet" href="../../picture-panel-focus.css"><script src="../../picture-panel-focus.js" defer></script><script src="panel-focus-data.js" defer></script><link rel="stylesheet" href="book.css?v=subtitle-toggle-1"><script src="book-data.js?v=20261119-seven-ending" defer></script><script src="book.js?v=subtitle-toggle-1" defer></script><link rel="stylesheet" href="../../reader-controls.css?v=compact-scripture-1">
+<link rel="stylesheet" href="../../picture-panel-focus.css"><script src="../../picture-panel-focus.js" defer></script><script src="panel-focus-data.js" defer></script><link rel="stylesheet" href="book.css?v=seven-factors-wide-1"><script src="book-data.js?v=20261119-seven-ending" defer></script><script src="i18n.js?v=seven-factors-wide-1" defer></script><script src="book.js?v=seven-factors-wide-1" defer></script><link rel="stylesheet" href="../../reader-controls.css?v=compact-scripture-1">
 <script src="../../reader-restart.js?v=20261115" defer></script>
-<script src="../../reader-layout.js?v=music-settings-1" defer></script>
+<script src="../../reader-layout.js?v=reader-consistency-20261212-1" defer></script>
 </head>
-<body>
+<body data-reader-fixed-navigation="true">
 <header class="top">
   <a href="../index.html"><span class="portrait-label">‹ 七覺支導讀</span><span class="landscape-only">‹ 回簡介</span></a>
   <span>SutraZen · 佛法繪本</span>
@@ -19,8 +19,10 @@
       <div id="image-stage"><div id="art-frame">
         <img id="art" alt="" draggable="false" fetchpriority="high">
         <div id="closing-shade" aria-hidden="true" hidden><div id="summary-overlay"></div></div>
-        <div id="art-overlays"></div>
+        <div id="art-overlays"></div><div id="art-scene-labels" hidden></div>
       </div></div>
+      <img id="wide-art" alt="" aria-hidden="true" draggable="false" hidden>
+      <div id="wide-panel-focus" class="wide-panel-focus" aria-hidden="true" hidden></div>
       <p id="outside-labels" hidden></p>
       <div id="summary-text" hidden></div>
       <div class="scripture band">
