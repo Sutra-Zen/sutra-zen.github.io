@@ -4,7 +4,7 @@ import {NORTHERN_PEAK_PAINTINGS} from '../game25D/earth-roads/peak-paintings.js?
 import {PREPARED_ART} from '../game25D/earth-roads/prepared/manifest.js?v=title-north-books-1';
 import {NORTHERN_COAST_WATER_GATES} from './northern-water-gates.js?v=harbor-water-continuity-20261213-1';
 
-export const OCEAN_CONTEXT_VERSION = 'ocean-context-20261212-1';
+export const OCEAN_CONTEXT_VERSION = 'ocean-context-20261212-2';
 const polygon = points => Object.freeze(points.map(point => Object.freeze([...point])));
 const polygons = values => Object.freeze(values.map(polygon));
 const topOf = (line, width) => [[0, -1], [width, -1], ...line.slice().reverse()];
@@ -67,7 +67,11 @@ function coastRecord(gate) {
 
 export const OCEAN_CONTEXT_RECORDS = Object.freeze([
   ...NORTHERN_PEAK_PAINTINGS.map(peakRecord),
-  ...NORTHERN_COAST_WATER_GATES.filter(gate => gate.sourcePolygons.length).map(coastRecord),
+  // The mouth painting's opaque sea also covers older cropped cliff and sky
+  // fragments underneath. Its positive navigation-water gate does not make
+  // that visual ownership redundant. Retain the complete original mouth alpha;
+  // all other reviewed contexts may reveal the common base-water surface.
+  ...NORTHERN_COAST_WATER_GATES.filter(gate => gate.id !== 'fjord-sea-mouth' && gate.sourcePolygons.length).map(coastRecord),
 ]);
 
 // Positive sea gates are shared with full-hull navigation checks. Opacity of a

@@ -1,0 +1,50 @@
+{
+  "result": "functional-pass-with-visual-finding",
+  "PR": "https://github.com/Sutra-Zen/sutra-zen.github.io/pull/201",
+  "head": "670f0090901c9a46a9312a9126b657fa0b1ab37d",
+  "merge": "fee5dcff297f3e7dbe700999ad6cd9a4a4d8a2ec",
+  "equalHeadMergeTree": "aa1d81290e036258062b62ce9e10a9a594a7c74f",
+  "pages": {
+    "status": "completed",
+    "conclusion": "success",
+    "headSha": "fee5dcff297f3e7dbe700999ad6cd9a4a4d8a2ec",
+    "url": "https://github.com/Sutra-Zen/sutra-zen.github.io/actions/runs/49002826728"
+  },
+  "normalTLS": {
+    "files": 280,
+    "passed": 280,
+    "bypass": false,
+    "expected": "git show exact merge only",
+    "reportSHA256": "fa04dbf69b36f994cbc0d1680090632d6a1c592e0dae04c777c41a4f0db233d0"
+  },
+  "publicCTA": {
+    "passed": true,
+    "actualTrustedClick": true,
+    "sameOriginalPortWalkingArrival": true,
+    "arrivalError": 2.842170943040401e-14,
+    "minimumBoatAtlasX": 1402.3124999999998,
+    "completedBeforeAfter": 5,
+    "bookmarksStoryPendingUnchanged": true,
+    "routeReadyMs": 1574,
+    "validatedActualResponses": 198,
+    "pageErrors": 0,
+    "httpErrors": 0,
+    "sourceErrors": 0,
+    "unexpectedRequestFailures": 0,
+    "masks": 38,
+    "reportSHA256": "17ec26fbf2d846ba9f38caa819f23c027d01f253735b7544f0140f2d8cdddae3",
+    "scriptSHA256": "f97b2713b8bb6617e3a79c68d12f6a8de9ab7ac7e67a46902a88b7df43a98e73",
+    "physicalSafari": false
+  },
+  "visualFinding": {
+    "status": "follow-up-required",
+    "location": "near-harbor atlas1931,1700 viewport1280x800",
+    "description": "Retiring fjord-sea-mouth water occlusion exposes cropped underlying cliff tops and background sky. Root inspected both public screenshots; route works but this scene is not a visual pass.",
+    "boundedFixCandidate": "Preserve original mouth occlusion only; all image sources, gates and collision stay unchanged."
+  },
+  "initialHarnessFinding": {
+    "reportSHA256": "ea1c2da6a520aca65f0d95ca8a1f9ad40477567ed673d931d6396d0a485d6881",
+    "cause": "Fixture navigated away before cover sprite prefetch drained; seven unused story requests aborted. Functional CTA already passed, but strict request-failure check failed.",
+    "correction": "Wait cover networkidle and settle responses before fixture navigation; keep strict abort classification and preserve original report. No product change."
+  }
+}

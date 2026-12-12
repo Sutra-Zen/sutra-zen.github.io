@@ -2,7 +2,7 @@
 
 這份交接依實際 Git 歷史、GitHub 已合併 PR 與各批原驗證記錄整理。讀本、遊戲、來源與美術的舊紀錄保持原樣；本文件不把不同來源快照的觀察數相加當成新的完整測試。
 
-> 讀經／十四專頁的後續修正已於 PR199 正式驗證：Pages 成功、274／274 正常 TLS 檔案，四語讀經與四語專頁→原讀本→返回均通過。PR200海面19遮罩亦已正式驗證：Pages成功、280TLS與3個正式視角通過；進港航路E批仍在獨立發布流程，尚不冒稱已上線。
+> 讀經／十四專頁的後續修正已於 PR199 正式驗證：Pages 成功、274／274 正常 TLS 檔案，四語讀經與四語專頁→原讀本→返回均通過。PR200海面19遮罩亦已正式驗證：Pages成功、280TLS與3個正式視角通過；PR201航路已成功發布並通過280TLS與實際進港；近港目視發現D遮罩移除舊海口遮蔽而露出底層碎片，F批正在保守修正，尚不把該場景冒稱視覺通過。
 
 ## 專案與起點
 
@@ -25,6 +25,7 @@
 | 15:51:57 | [198](https://github.com/Sutra-Zen/sutra-zen.github.io/pull/198) | `eaa70b1` | `bb4bf18b78dce2e9f4e1782daba1378a8dac3a7e` | 十四專頁四語UI／新封面、舊內嵌圖保存 | [Pages48993999484](https://github.com/Sutra-Zen/sutra-zen.github.io/actions/runs/48993999484)成功；[268TLS與返回finding](guide-assets/releases/198/status.json) |
 | 16:37:35 | [199](https://github.com/Sutra-Zen/sutra-zen.github.io/pull/199) | `f55dd62` | `3767f6dfa874651c8b1d5d77210ed8e48c82c70f` | 讀經更新重試、專頁語言返回、經文來源標籤、全日交接 | [Pages48998688468](https://github.com/Sutra-Zen/sutra-zen.github.io/actions/runs/48998688468)成功；[274TLS／四語讀經與專頁](reader/releases/199/release-proof.json) |
 | 17:01:05 | [200](https://github.com/Sutra-Zen/sutra-zen.github.io/pull/200) | `7707d2a` | `2bc5174a0b5e15bad2211a664003178c8f389682` | 海面19遮罩，保留原圖；地形／導航未改 | [Pages49001095060](https://github.com/Sutra-Zen/sutra-zen.github.io/actions/runs/49001095060)成功；[280TLS／3正式視角](sea-water/releases/200/release-proof.json) |
+| 17:17:37 | [201](https://github.com/Sutra-Zen/sutra-zen.github.io/pull/201) | `670f009` | `fee5dcff297f3e7dbe700999ad6cd9a4a4d8a2ec` | 北海水域連續、較近合法靠岸點與AG有界海路細化 | [Pages49002826728](https://github.com/Sutra-Zen/sutra-zen.github.io/actions/runs/49002826728)成功；[280TLS／真CTA及視覺finding](harbor-approach/releases/201/status.json) |
 
 PR191～196 均經可審閱分支／PR、正常 merge、確切 merge 的 managed Pages 成功及正常 TLS 公開檔案核對。PR197的 Pages、正常TLS237檔及四語實際入口／返回／離線重開已通過。PR198的 Pages與268檔正常TLS通過；其公開直接語言返回finding如實保留，由後續修正。原始失敗與針對性重測的來源、方法及範圍保留在相應驗證索引與發布留言。
 
@@ -146,7 +147,7 @@ PR191～196 均經可審閱分支／PR、正常 merge、確切 merge 的 managed
 - **海面根因已定位**：矩形源於景物圖保留的外圍海水，尤以 `scenery-northern-peak-mindfulness.bf15ba0438946997`、`scenery-coast-join-sandsea-effort-north.b7d618d8e3b1a36c`。不是把整片海重新染色即可。最初移除uniform底圖替換的假設已撤回、`world.js`恢復，不要把該候選當修正。保留UV／圖層ablation探查；正式AG-only SVG／CSS helper已完成：19個原生註冊遮罩／38個節點，3,646,218受保護原生像素與海域外像素保持；6個視角、3產品整合視角及使用C原地形／導航的獨立D組合3個冷啟動均通過，原圖／底海UV不變。完整[海面證據](sea-water/README.md)保留；正式結果見下一項D發布證據。
 - D批來源與發布：head `7707d2a0ed98dc75a5450aac3206b78717b9f215` → merge `2bc5174a0b5e15bad2211a664003178c8f389682`，tree同為 `61fa390df43062382619e934a0eb2621eaae501a`。Pages49001095060成功；280／280正常TLS，公開3相機／546實際來源回應SHA吻合、19ID×2共38遮罩且無略過，原底海UV／來源圖及正常區域書籤已初始化後的完整存檔保持。三幅正式JPG由root親看，[正式證據](sea-water/releases/200/release-proof.json)。初測漏種原有區域造訪書籤的fixture失敗原樣保留；修fixture而非產品、不排除儲存key，重跑3案通過。精確explore MP3 ERR_ABORTED另列，其他意外錯誤0。D不含E地形／導航改動，36份物理相依與C位元組相同。
 
-## E批：北海連續水域與較近合法進港點（發布流程中）
+## PR201（E批）：航路正式通過；近港視覺finding留待F修正
 
 原北海圖框下方一段可見海水被判為 void／chart-edge；碼頭另固定使用最西側水點，造成多餘西繞。AG wrapper 只在已核對正向海水區補齊連續水面，原地面／屋頂／鎖定地標及實體碰撞優先；完整46船身探針、10度旋轉細步及0.055世界單位移動檢查保持。碼頭只新增原守門函式已允許範圍內的導航候選，不改公開碼頭連結、轉移ID或資格函式。共享導航的14次有界海灣細化有AG能力旗標，原陸路／未啟用的海路結果相同。
 
@@ -154,11 +155,17 @@ PR191～196 均經可審閱分支／PR、正常 merge、確切 merge 的 managed
 - 兩個獨立瀏覽器環境以同一5／14fixture，實際按原CTA並抵達相同港口、原faith-ferry:0:in靠岸、地圖仍可操作；完成冊數、書籤、劇情／待播字串保持。四個實際E程式URL及SHA、前後來源穩定核對通過。近港(1931,1700)最西水位X1345→1402.3125，減少57.3125圖面像素西繞；點CTA至路線可用920.5→1233.1ms，僅各一次本地測量，無實體裝置效能保證。
 - 作者截圖無座標，不能宣稱精確重演其當下位置；這個例子前後都是向下斜行，修正是減少西偏及多餘固定水點。真正正下方對到目前港口屋頂／木構，保留阻擋，不為直行放寬穿岸。不是任意水面的全域最短航線承諾。
 - 根因探查保留：單改graph折線曾僅改善約5%，被視為不足；補充連續水域及合法碼頭候選後才接受。曾只加孤立fan節點而無入海邊的候選無法被A*選用，已撤回並加入逐條完整船身驗證的懶檢查入邊。alpha非零不代表岸線，原圖仍有不透明純海背景；native屋頂註冊證實正下方阻擋應保留。
-- [航路交接](harbor-approach/README.md)及[本地驗證](harbor-approach/validation.json)完整記來源與限制。快取鏈為index→app→world→navigation／terrain-patch的 `harbor-approach-20261212-1`；原D海水遮罩／gates及可變audio／store／prefs單例URL不變。E正式merge／Pages／正常TLS及公開CTA尚待本批發布後補入，不能只據本地通過冒稱已上線。
+- [航路交接](harbor-approach/README.md)及[本地驗證](harbor-approach/validation.json)完整記來源與限制。快取鏈為index→app→world→navigation／terrain-patch的 `harbor-approach-20261212-1`；原D海水遮罩／gates及可變audio／store／prefs單例URL不變。E head `670f0090901c9a46a9312a9126b657fa0b1ab37d` → merge `fee5dcff297f3e7dbe700999ad6cd9a4a4d8a2ec`，tree同為 `aa1d81290e036258062b62ce9e10a9a594a7c74f`；Pages49002826728成功、280／280正常TLS。正式站真CTA抵達同港下船，5完成／書籤／劇情／待播保持，最西船位X1402.3125，198實際來源SHA吻合、非預期錯誤0；路線可用1574ms是單次公開測量。最初harness在封面預載未完就換document，7個未使用故事圖取消致嚴格檢查失敗；先等待封面networkidle再導航後重跑通過，保留原失敗且未改產品或放寬分類。root目視兩張公開圖發現海口遮罩造成底層碎片，故[發布狀態](harbor-approach/releases/201/status.json)明記functional-pass-with-visual-finding，不宣稱E該場景視覺通過。
+
+## F批：保留海口原有遮蔽責任（修正與驗證中）
+
+近港(1931,1700)公開試航已成功，但D把 `fjord-sea-mouth` 的水面alpha退掉，露出底下原已裁切的北岸岩壁上緣及fjord區域底圖天空，呈現海面浮碎片。四個同視角因果對照已確認：C原版完整、E全部遮罩有問題、只恢復海口原alpha即乾淨、重加海口遮罩問題重現。獨立審查另驗原海口上緣alpha漸變，保留原水面沒有新增硬矩形。
+
+最小修正只讓海口不參與新遮罩，保留它原來的水面／遮蔽及alpha；其餘18幅仍以原生座標遮罩去色塊。物理海域gates、原圖RGB／crop／位置、航路、靠岸資格與進度保持。這也說明「單圖內純海／受保護像素保持」不能單獨證明完整合成正確：純海可能同時負責遮住下層不屬於此視角的舊畫作。F快取鏈升為 `ocean-context-20261212-2`，原E導航／地形token保持。F本地18遮罩／四產品視角已通過，3,646,218受保護原生像素保持、海域外變更0，海口原PNG另核對SHA，全部19原圖保持；四產品視角無碎片，兩海口複本computed mask=none，三北境回歸與近港直橫式均目視。正式發布結果完成後再追加。
 
 ## 原圖、既有資料與工作方式
 
-所有已存在原圖、原生生成檔、失敗候選及來源紀錄保留，未對既有圖降解析度或有損重壓。新畫稿有獨立檔名和實際原生／交付尺寸；不同批的JPEG或PNG交付方式照各自provenance說明，不說全部新圖都是無損或工具原生2612。remote-v3留檔不代表接受；執行版remote-v2。
+全日基準 `e5e9b97550b0afdbfada584b49466adba7a26b40` → PR201 merge `fee5dcff297f3e7dbe700999ad6cd9a4a4d8a2ec` 的2,228個既有圖片副檔名路徑，Git blob全部相同、沒有刪除；[全日原圖保護核對](releases/2026-12-12-final/asset-preservation-through-201.json)。六處原HTML內嵌封面另以原位元組保存在legacy-covers，未列入此圖片路徑計數。所有已存在原圖、原生生成檔、失敗候選及來源紀錄保留，未對既有圖降解析度或有損重壓。新畫稿有獨立檔名和實際原生／交付尺寸；不同批的JPEG或PNG交付方式照各自provenance說明，不說全部新圖都是無損或工具原生2612。remote-v3留檔不代表接受；執行版remote-v2。
 
 保持十四本原BOOK／book-data、頁數／cue、原典及相對導讀、catalog／collection／story／pending／journey狀態schema；新增來源解讀不改原引文。對話以現行編譯後78事件為準，仍保留raw來源。任何新題材先看目前實碼與最新來源，不以歷史手冊「未開始」句子覆蓋最新完成狀態。
 
@@ -1529,4 +1536,34 @@ A	game_antigravity/ocean-context-data.js
 A	game_antigravity/ocean-context.js
 M	game_antigravity/world.js
 A	scripts/check-ocean-context.mjs
+```
+
+
+### PR201 精確變更清單（第一父提交→merge）
+
+```text
+M	docs/DAILY_HANDOFF_2026-12-12.md
+M	docs/HANDOFF.md
+M	docs/NEXT_AI_PROMPT_2026-12-12.md
+M	docs/game-playtest/README.md
+M	docs/guide-assets/README.md
+A	docs/harbor-approach/README.md
+A	docs/harbor-approach/validation.json
+M	docs/reader/README.md
+M	docs/reader/SCREENSHOTS.md
+M	docs/reader/VALIDATION.md
+M	docs/sea-water/README.md
+A	docs/sea-water/releases/200/camp-portrait-public-D.jpg
+A	docs/sea-water/releases/200/initial-fixture-failure.json
+A	docs/sea-water/releases/200/live-bytes.json
+A	docs/sea-water/releases/200/mindfulness-south-public-D.jpg
+A	docs/sea-water/releases/200/public-sea.json
+A	docs/sea-water/releases/200/release-proof.json
+A	docs/sea-water/releases/200/wisdom-south-public-D.jpg
+M	game25D/continuous/navigation.js
+M	game_antigravity/app.js
+M	game_antigravity/index.html
+M	game_antigravity/terrain-patch.js
+M	game_antigravity/world.js
+A	scripts/check-harbor-approach.mjs
 ```

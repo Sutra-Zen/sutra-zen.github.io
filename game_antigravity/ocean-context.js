@@ -1,4 +1,4 @@
-import {OCEAN_CONTEXT_RECORDS, OCEAN_CONTEXT_VERSION} from './ocean-context-data.js?v=ocean-context-20261212-1';
+import {OCEAN_CONTEXT_RECORDS, OCEAN_CONTEXT_VERSION} from './ocean-context-data.js?v=ocean-context-20261212-2';
 
 const maskCache = new Map();
 const points = polygon => polygon.map(point => point.join(',')).join(' ');
