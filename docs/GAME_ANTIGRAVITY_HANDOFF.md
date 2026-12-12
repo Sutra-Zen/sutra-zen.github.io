@@ -1,3 +1,11 @@
+# 2026-12-12｜語言選取按鈕 hover 對比修正
+
+接續已發布 [PR195](https://github.com/Sutra-Zen/sutra-zen.github.io/pull/195) merge `5d6033d8e9f96ffb5e5f36c86848bc95eac5fd67`。四語正式站五案功能已通過，但實際點 English 後發現觸控黏住hover，通用按鈕的深底規則蓋過選取金底，仍留深字而不易閱讀；[原發布證據](https://github.com/Sutra-Zen/sutra-zen.github.io/pull/195#issuecomment-7653514356)如實保留此finding。
+
+只在原選取語言CSS selector加入既有ag-chip-btn類別，提高權重使後方原金底／深字規則正常勝出；不改色值、字級、版式、JS、存檔或圖片。index／shelf只更新此CSS query。真app四語×手機tap／桌面click+hover共8狀態全部保留金底、文字完整可讀，八案實際hover皆true，0console/page/HTTP錯，瀏覽器已關閉；主負責者親看選取後English截圖。原四語整體8案98狀態／正式站5案等證據保持其原來源，不冒稱在此純paint delta再全部重跑。見[小修驗證](../game_antigravity/language-choice-validation-20261212.json)。正常PR與managedmain/rootPages發布結果另記該PR。
+
+---
+
 # 2026-12-12｜全遊戲四語介面與最新對話
 
 本批由已發布 [PR194](https://github.com/Sutra-Zen/sutra-zen.github.io/pull/194) merge `3b9f41c634f6c91654d46193ebdc86fda4ce2296` 開分支 `feat/game-antigravity-four-languages`，依作者「上述修正後，全部介面和對話做多國語」指示繼續完成。前批音樂／片尾／古圖等正式站49檔與5案證據見[發布留言](https://github.com/Sutra-Zen/sutra-zen.github.io/pull/194#issuecomment-7652773099)，遙控器候選已否決，仍載原 remote-v2。

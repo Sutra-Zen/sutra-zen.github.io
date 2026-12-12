@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-12",
+  "baseline": "5d6033d8e9f96ffb5e5f36c86848bc95eac5fd67",
+  "problem": "Selected language had dark text. Sticky touch hover and desktop hover overrode its gold background with the generic dark chip paint.",
+  "fix": "Increase existing selected-language selector specificity by its existing chip class. Same original colors, layout and interaction. Only index/shelf stylesheet cache query also updated.",
+  "validation": {
+    "actualAppStates": 8,
+    "languages": [
+      "zh-Hant",
+      "zh-Hans",
+      "en",
+      "ja"
+    ],
+    "devices": [
+      "852x393 touch tap",
+      "1180x820 mouse click and hover"
+    ],
+    "allActualHovered": true,
+    "selectedTextColor": "rgb(33, 22, 8)",
+    "selectedBackground": "linear-gradient(rgb(243, 205, 122), rgb(216, 155, 50))",
+    "zeroConsolePageHTTPError": true,
+    "browserClosed": true,
+    "JavaScriptChanged": false,
+    "originalArtworkAndScriptureChanged": false
+  },
+  "sourceSHA256": {
+    "game_antigravity/styles.css": "2d8efa6c8b060198933aa2ffe39d2a1c0f42ec789335a74339307cddd5e79799",
+    "game_antigravity/index.html": "4316b4a4d80417d44f613e6b36f2400e8c8de14f80798049de520e3bf5771632",
+    "game_antigravity/shelf.html": "4a1981d3e8198a4cd77a91a7db1924b5f3faa0921325efecef15147dd4bb38a8"
+  },
+  "privateReportSHA256": "6bee836081a556c4ebc81f1a6f1563da975ad1591523d9dbad7fcf02433b074f",
+  "release": "Normal PR/managedmain-rootPages and exactmerge normalTLS verification recorded on release PR."
+}

@@ -1556,7 +1556,7 @@ body.ag-story-open #ag-hud {
   gap: 8px;
 }
 
-.ag-lang-btn[aria-pressed="true"] {
+.ag-chip-btn.ag-lang-btn[aria-pressed="true"] {
   background: linear-gradient(180deg, #f3cd7a, #d89b32);
   color: #211608;
   border-color: rgba(255, 240, 194, 0.9);
