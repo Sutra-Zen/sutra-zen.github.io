@@ -2,7 +2,7 @@
 
 這份交接依實際 Git 歷史、GitHub 已合併 PR 與各批原驗證記錄整理。讀本、遊戲、來源與美術的舊紀錄保持原樣；本文件不把不同來源快照的觀察數相加當成新的完整測試。
 
-> 讀經 PR197 已正式驗證；專頁 PR198 已部署並通過正常 TLS 檔案比對，公開試玩發現的返回語言問題由本次後續修正處理。此為可接手的當日快照：下述海面與進港路線仍在獨立工作批次，不能把未完成項目說成已上線。最後發布的 exact merge 與正式操作證據會在最後更新補入。
+> 讀經／十四專頁的後續修正已於 PR199 正式驗證：Pages 成功、274／274 正常 TLS 檔案，四語讀經與四語專頁→原讀本→返回均通過。北海水色與進港路線分批處理；海面19遮罩已完成本地驗證，實際發布結果將隨各批追加，不把航路未完成工作冒稱已上線。
 
 ## 專案與起點
 
@@ -23,6 +23,7 @@
 | 14:46:44 | [196](https://github.com/Sutra-Zen/sutra-zen.github.io/pull/196) | `e0856ac` | `d214d9c463f76f1388d681ed8158df2e563b56ca` | 修復選中語言在 hover／touch sticky hover 的對比 | [發布留言](https://github.com/Sutra-Zen/sutra-zen.github.io/pull/196#issuecomment-7653671506) · [Pages 48987401721](https://github.com/Sutra-Zen/sutra-zen.github.io/actions/runs/48987401721) |
 | 15:40:45 | [197](https://github.com/Sutra-Zen/sutra-zen.github.io/pull/197) | `d5ff11f` | `00ca93cf8cd888f2242a867fd4a1436e0b0799ce` | 純粹讀經、真離線、十四新寬圖封面；正式發布 | [Pages 48992872859](https://github.com/Sutra-Zen/sutra-zen.github.io/actions/runs/48992872859)成功 · [237 TLS／四語正式操作](reader/releases/197/release-proof.json) |
 | 15:51:57 | [198](https://github.com/Sutra-Zen/sutra-zen.github.io/pull/198) | `eaa70b1` | `bb4bf18b78dce2e9f4e1782daba1378a8dac3a7e` | 十四專頁四語UI／新封面、舊內嵌圖保存 | [Pages48993999484](https://github.com/Sutra-Zen/sutra-zen.github.io/actions/runs/48993999484)成功；[268TLS與返回finding](guide-assets/releases/198/status.json) |
+| 16:37:35 | [199](https://github.com/Sutra-Zen/sutra-zen.github.io/pull/199) | `f55dd62` | `3767f6dfa874651c8b1d5d77210ed8e48c82c70f` | 讀經更新重試、專頁語言返回、經文來源標籤、全日交接 | [Pages48998688468](https://github.com/Sutra-Zen/sutra-zen.github.io/actions/runs/48998688468)成功；[274TLS／四語讀經與專頁](reader/releases/199/release-proof.json) |
 
 PR191～196 均經可審閱分支／PR、正常 merge、確切 merge 的 managed Pages 成功及正常 TLS 公開檔案核對。PR197的 Pages、正常TLS237檔及四語實際入口／返回／離線重開已通過。PR198的 Pages與268檔正常TLS通過；其公開直接語言返回finding如實保留，由後續修正。原始失敗與針對性重測的來源、方法及範圍保留在相應驗證索引與發布留言。
 
@@ -81,7 +82,7 @@ PR191～196 均經可審閱分支／PR、正常 merge、確切 merge 的 managed
 
 ## PR197（A批）：純粹讀經正式發布
 
-[PR197](https://github.com/Sutra-Zen/sutra-zen.github.io/pull/197) 基於已發布PR196 `d214d9c463f76f1388d681ed8158df2e563b56ca`，head `d5ff11f9a993db58a8ef1d5d4c4d6e2fbad15553` 正常合併為 `00ca93cf8cd888f2242a867fd4a1436e0b0799ce`，兩者 Git tree 同為 `e8b2b3823c0be25b39de09edfbff66cce3904a32`。作者已於原試作指令後明示直接發佈；原附件的試作限制不覆蓋後續授權。Pages run [48992872859](https://github.com/Sutra-Zen/sutra-zen.github.io/actions/runs/48992872859) 對此確切merge仍在進行；本節目前沒有正常TLS與公開操作通過宣稱。
+[PR197](https://github.com/Sutra-Zen/sutra-zen.github.io/pull/197) 基於已發布PR196 `d214d9c463f76f1388d681ed8158df2e563b56ca`，head `d5ff11f9a993db58a8ef1d5d4c4d6e2fbad15553` 正常合併為 `00ca93cf8cd888f2242a867fd4a1436e0b0799ce`，兩者 Git tree 同為 `e8b2b3823c0be25b39de09edfbff66cce3904a32`。作者已於原試作指令後明示直接發佈；原附件的試作限制不覆蓋後續授權。Pages run [48992872859](https://github.com/Sutra-Zen/sutra-zen.github.io/actions/runs/48992872859) 對此確切merge成功，正常TLS237／237與四語公開操作通過，見[發布證據](reader/releases/197/release-proof.json)。
 
 入口為 `/sutra-reader/?lang=zh-Hant&return=ag`，既有AG和 `/game/` 封面共用 `play/sutra-reader-entry.js`，順序為開始／繼續旅程→純粹讀經→設定。一般開站先有封面，選旅程才執行原序章／電車並載世界；讀經無需地圖、劇情、怪獸或通關，模組按需載入、不先等地圖。原完成、退場、待處理劇情及明示地圖深連結維持流程。回AG封面為 `/game_antigravity/?screen=title`，回舊入口為 `/game/?readerReturn=1`；只接受已知return值，不重播片頭。
 
@@ -126,7 +127,9 @@ PR191～196 均經可審閱分支／PR、正常 merge、確切 merge 的 managed
 - 六處舊base64內嵌封面沒有其他圖檔精確副本，已從A merge源HTML嚴格base64解碼保留 `docs/guide-assets/legacy-covers/six-senses-original.webp`，180,096bytes、960×640，SHA256 `1d0c366d964c80a29a0a2d372ad1a5eefab4802acf9d22061ebb5d7ccbacfeb5`。只解碼、未重編碼／縮放／改色；原dataURI、源HTML與locator等在同目錄 `.provenance.json`。替換顯示封面不等於刪除原圖。
 - 14份guide HTML生成後，讀經source manifest跟著重建，因此212正文的資料版本也會更新；需證明原經文／ID／metadata與實際字句不變、index／text同cohort一致，不能用版本變動宣稱重譯。
 
-## 讀經／專頁後續修正與全遊戲經文複驗（本次工作批次）
+## PR199（C批）：讀經／專頁後續修正與全遊戲經文複驗
+
+正常 merge `3767f6dfa874651c8b1d5d77210ed8e48c82c70f`，head `f55dd628bae85452eab84b4f7bc2648ec980b85f`，同一 tree `72e99dd221293c6e377c40f36d4b370a19096c1d`。Pages48998688468成功；274個正常TLS檔案與 exact merge 逐一吻合。四語公開實際讀經入口／全部14新封面／28px／返回／遊戲存檔不變，日文舊快取升級後離線重開；四語專頁指定URL→原生讀本／四語疊字→query-free返回所選語言均通過。A舊快取 `reader-4e9035b23d42e6a2` → C `reader-53bf595caff15780` 的公開更新亦通過。[完整正式證據](reader/releases/199/release-proof.json)。
 
 - 當前批次以 PR198 為底，分支 `fix/reader-retry-and-guide-language`；公開成功狀態以實際PR／Pages為準，不從分支名稱推定已發佈。根 `docs/HANDOFF.md`、[試玩結果](game-playtest/README.md)及 [112組視窗證據](game-playtest/evidence/scripture-dialogs.json)列範圍。
 - 純粹讀經：載入舊目錄後本站部署新正文，原Retry會重複舊版?v；修正為顯式重試重新取本站目錄，正文記憶體快取按版本／ID／SHA隔離，過期非同步請求不顯示。保留原URL、實際經本、日文UI／英文正文、段落ID／比例與字體。閱讀殼升為 `sutra-reader-20261212-2`，同scope SW與模組版本一致。20／20新版離線／換版案例及原25UI通過；原失敗的SW與無SW三次Retry循環保留。
@@ -139,7 +142,7 @@ PR191～196 均經可審閱分支／PR、正常 merge、確切 merge 的 managed
 
 作者後續三張截圖指出海面矩形色塊，及從北境海按「前往四不壞淨港」先大幅往左再回頭下去。這些在 `game_antigravity` 活動世界另批處理，所有原圖、schema／劇情／權限保持。
 
-- **海面根因已定位**：矩形源於景物圖保留的外圍海水，尤以 `scenery-northern-peak-mindfulness.bf15ba0438946997`、`scenery-coast-join-sandsea-effort-north.b7d618d8e3b1a36c`。不是把整片海重新染色即可。最初移除uniform底圖替換的假設已撤回、`world.js`恢復，不要把該候選當修正。保留UV／圖層ablation探查；root實際目視新CSS/SVG alpha-only臨時遮罩已消除大矩形並保留雪岸／營火／船塢，但正式helper／全區測試／發布尚未完成。
+- **海面根因已定位**：矩形源於景物圖保留的外圍海水，尤以 `scenery-northern-peak-mindfulness.bf15ba0438946997`、`scenery-coast-join-sandsea-effort-north.b7d618d8e3b1a36c`。不是把整片海重新染色即可。最初移除uniform底圖替換的假設已撤回、`world.js`恢復，不要把該候選當修正。保留UV／圖層ablation探查；正式AG-only SVG／CSS helper已完成：19個原生註冊遮罩／38個節點，3,646,218受保護原生像素與海域外像素保持；6個視角、3產品整合視角及使用C原地形／導航的獨立D組合3個冷啟動均通過，原圖／底海UV不變。完整[海面證據](sea-water/README.md)保留；此處發布仍待exact merge正式驗證。
 - `reader_offline_qa` owns 新AG-only `ocean-context.js`及正向海水／保護陸地註冊資料，沿用已審的ownerSeaEdgeJoin；只改DOM遮罩，不改原PNG／RGB。需處理9峰／接縫圖各自原生裁切尺寸、保留雪影／岩石／船塢／浪邊；先實際比較再整合。不要只依矩形裁圖或降低整圖不透明度。
 - **路徑根因已定位**：北海chart底邊之下顯示海水，但base terrain視為void/chart-edge，船被迫繞西方原航道；不是所有拒絕都是真岸。`reader_corpus` owns `game25D/continuous/navigation.js`與AG-only `terrain-patch.js`的有界船行連續水域修正。僅縮短graph折線曾改善約5%但仍先向西，已判定不足，不能當最終解法發布。要以可證純海區及所有既有陸／岸／碰撞owner優先，協同視覺海水gates；alpha首次非零不等於岸線，因有不透明海水context。
 - ROOT owns `world.js`兩項整合與cache閉包、正常PR及exact-merge正式驗證。目標是實際5／14進度從多個下方海域按原CTA可合理南下進港，細步完整船身／旋轉皆合法、不可穿陸岸、靠岸／轉移／進度保持；實際人物、路徑、視角及存檔比對不可只測helper。
@@ -1215,5 +1218,275 @@ M	sutra-reader/data/texts/t251-original.json
 M	sutra-reader/data/texts/ud1.10-bilingual.json
 M	sutra-reader/data/texts/ud1.10-ja-kansai.json
 M	twelve-links/book/index.html
+M	twelve-links/index.html
+```
+
+
+### PR199 精確變更清單（第一父提交→merge）
+
+```text
+M	anapana/index.html
+A	docs/DAILY_HANDOFF_2026-12-12.md
+M	docs/HANDOFF.md
+A	docs/NEXT_AI_PROMPT_2026-12-12.md
+A	docs/game-playtest/README.md
+A	docs/game-playtest/evidence/corpus-preservation.json
+A	docs/game-playtest/evidence/durable-scene-smoke.json
+A	docs/game-playtest/evidence/durable-smoke.json
+A	docs/game-playtest/evidence/exploratory-play.json
+A	docs/game-playtest/evidence/guide-query-return.json
+A	docs/game-playtest/evidence/host-target-review.json
+A	docs/game-playtest/evidence/provider-final-cohort.json
+A	docs/game-playtest/evidence/provider-final-summary.json
+A	docs/game-playtest/evidence/reader-retry-offline.json
+A	docs/game-playtest/evidence/scripture-dialogs.json
+M	docs/guide-assets/README.md
+A	docs/guide-assets/releases/198/live-bytes.json
+A	docs/guide-assets/releases/198/status.json
+M	docs/reader/COVERAGE.md
+M	docs/reader/coverage.json
+M	eightfold-path/index.html
+M	five-aggregates/index.html
+M	five-roots-powers/index.html
+M	four-fruits-ten-fetters/index.html
+M	four-jhanas/index.html
+M	four-purities-six-recollections/index.html
+M	four-truths/index.html
+M	game_antigravity/app.js
+M	game_antigravity/city.html
+M	game_antigravity/city.js
+M	game_antigravity/index.html
+M	game_antigravity/reader-host.js
+M	game_antigravity/reader.html
+M	game_antigravity/reader.js
+M	game_antigravity/shelf.html
+M	game_antigravity/shelf.js
+M	guide-reader.js
+M	iddhipada/index.html
+M	mindfulness/index.html
+M	right-effort/index.html
+A	scripts/check-game-scripture-dialogs.mjs
+A	scripts/check-guide-readers.mjs
+M	scripts/check-sutra-reader-offline.mjs
+M	scripts/guide_reader.py
+M	seven-factors/index.html
+M	six-senses/index.html
+M	sutra-reader/data/index.json
+M	sutra-reader/data/texts/an10.176-bilingual.json
+M	sutra-reader/data/texts/an10.176-ja-kansai.json
+M	sutra-reader/data/texts/an10.53-bilingual.json
+M	sutra-reader/data/texts/an10.53-ja-kansai.json
+M	sutra-reader/data/texts/an11.1-bilingual.json
+M	sutra-reader/data/texts/an11.1-ja-kansai.json
+M	sutra-reader/data/texts/an3.65-bilingual.json
+M	sutra-reader/data/texts/an3.65-ja-kansai.json
+M	sutra-reader/data/texts/an4.14-bilingual.json
+M	sutra-reader/data/texts/an4.14-ja-kansai.json
+M	sutra-reader/data/texts/an4.170-bilingual.json
+M	sutra-reader/data/texts/an4.170-ja-kansai.json
+M	sutra-reader/data/texts/an4.49-bilingual.json
+M	sutra-reader/data/texts/an4.49-ja-kansai.json
+M	sutra-reader/data/texts/an4.88-bilingual.json
+M	sutra-reader/data/texts/an4.88-ja-kansai.json
+M	sutra-reader/data/texts/an5.15-bilingual.json
+M	sutra-reader/data/texts/an5.15-ja-kansai.json
+M	sutra-reader/data/texts/an5.98-bilingual.json
+M	sutra-reader/data/texts/an5.98-ja-kansai.json
+M	sutra-reader/data/texts/an6.55-bilingual.json
+M	sutra-reader/data/texts/an6.55-ja-kansai.json
+M	sutra-reader/data/texts/anban-original.json
+M	sutra-reader/data/texts/bhavanakrama-original.json
+M	sutra-reader/data/texts/da5-original.json
+M	sutra-reader/data/texts/da9-original.json
+M	sutra-reader/data/texts/dn2-bilingual.json
+M	sutra-reader/data/texts/dn2-ja-kansai.json
+M	sutra-reader/data/texts/dn27-bilingual.json
+M	sutra-reader/data/texts/dn27-ja-kansai.json
+M	sutra-reader/data/texts/dn33-bilingual.json
+M	sutra-reader/data/texts/dn33-ja-kansai.json
+M	sutra-reader/data/texts/ea12.1-original.json
+M	sutra-reader/data/texts/ea25.1-original.json
+M	sutra-reader/data/texts/ea28.7-original.json
+M	sutra-reader/data/texts/ma102-original.json
+M	sutra-reader/data/texts/ma16-original.json
+M	sutra-reader/data/texts/ma189-original.json
+M	sutra-reader/data/texts/ma200-original.json
+M	sutra-reader/data/texts/ma30-original.json
+M	sutra-reader/data/texts/ma42-original.json
+M	sutra-reader/data/texts/ma95-original.json
+M	sutra-reader/data/texts/ma98-original.json
+M	sutra-reader/data/texts/mn10-bilingual.json
+M	sutra-reader/data/texts/mn10-ja-kansai.json
+M	sutra-reader/data/texts/mn117-bilingual.json
+M	sutra-reader/data/texts/mn117-ja-kansai.json
+M	sutra-reader/data/texts/mn118-bilingual.json
+M	sutra-reader/data/texts/mn118-ja-kansai.json
+M	sutra-reader/data/texts/mn148-bilingual.json
+M	sutra-reader/data/texts/mn148-ja-kansai.json
+M	sutra-reader/data/texts/mn19-bilingual.json
+M	sutra-reader/data/texts/mn19-ja-kansai.json
+M	sutra-reader/data/texts/mn22-bilingual.json
+M	sutra-reader/data/texts/mn22-ja-kansai.json
+M	sutra-reader/data/texts/mn28-bilingual.json
+M	sutra-reader/data/texts/mn28-ja-kansai.json
+M	sutra-reader/data/texts/sa1039-original.json
+M	sutra-reader/data/texts/sa198-original.json
+M	sutra-reader/data/texts/sa241-original.json
+M	sutra-reader/data/texts/sa245-original.json
+M	sutra-reader/data/texts/sa250-original.json
+M	sutra-reader/data/texts/sa254-original.json
+M	sutra-reader/data/texts/sa262-original.json
+M	sutra-reader/data/texts/sa266-original.json
+M	sutra-reader/data/texts/sa273-original.json
+M	sutra-reader/data/texts/sa285-original.json
+M	sutra-reader/data/texts/sa287-original.json
+M	sutra-reader/data/texts/sa289-original.json
+M	sutra-reader/data/texts/sa291-original.json
+M	sutra-reader/data/texts/sa292-original.json
+M	sutra-reader/data/texts/sa297-original.json
+M	sutra-reader/data/texts/sa298-original.json
+M	sutra-reader/data/texts/sa304-original.json
+M	sutra-reader/data/texts/sa322-original.json
+M	sutra-reader/data/texts/sa360-original.json
+M	sutra-reader/data/texts/sa379-original.json
+M	sutra-reader/data/texts/sa41-original.json
+M	sutra-reader/data/texts/sa45-original.json
+M	sutra-reader/data/texts/sa455-original.json
+M	sutra-reader/data/texts/sa46-original.json
+M	sutra-reader/data/texts/sa464-original.json
+M	sutra-reader/data/texts/sa468-original.json
+M	sutra-reader/data/texts/sa483-original.json
+M	sutra-reader/data/texts/sa490-original.json
+M	sutra-reader/data/texts/sa55-original.json
+M	sutra-reader/data/texts/sa554-original.json
+M	sutra-reader/data/texts/sa560-original.json
+M	sutra-reader/data/texts/sa561-original.json
+M	sutra-reader/data/texts/sa58-original.json
+M	sutra-reader/data/texts/sa61-original.json
+M	sutra-reader/data/texts/sa621-original.json
+M	sutra-reader/data/texts/sa646-original.json
+M	sutra-reader/data/texts/sa647-original.json
+M	sutra-reader/data/texts/sa654-original.json
+M	sutra-reader/data/texts/sa675-original.json
+M	sutra-reader/data/texts/sa71-original.json
+M	sutra-reader/data/texts/sa713-original.json
+M	sutra-reader/data/texts/sa714-original.json
+M	sutra-reader/data/texts/sa715-original.json
+M	sutra-reader/data/texts/sa748-original.json
+M	sutra-reader/data/texts/sa749-original.json
+M	sutra-reader/data/texts/sa771-original.json
+M	sutra-reader/data/texts/sa777-original.json
+M	sutra-reader/data/texts/sa784-original.json
+M	sutra-reader/data/texts/sa785-original.json
+M	sutra-reader/data/texts/sa801-original.json
+M	sutra-reader/data/texts/sa802-original.json
+M	sutra-reader/data/texts/sa803-original.json
+M	sutra-reader/data/texts/sa810-original.json
+M	sutra-reader/data/texts/sa843-original.json
+M	sutra-reader/data/texts/sa877-original.json
+M	sutra-reader/data/texts/sa879-original.json
+M	sutra-reader/data/texts/sa892-original.json
+M	sutra-reader/data/texts/sn12.2-bilingual.json
+M	sutra-reader/data/texts/sn12.2-ja-kansai.json
+M	sutra-reader/data/texts/sn12.35-bilingual.json
+M	sutra-reader/data/texts/sn12.35-ja-kansai.json
+M	sutra-reader/data/texts/sn12.39-bilingual.json
+M	sutra-reader/data/texts/sn12.39-ja-kansai.json
+M	sutra-reader/data/texts/sn12.51-bilingual.json
+M	sutra-reader/data/texts/sn12.51-ja-kansai.json
+M	sutra-reader/data/texts/sn12.61-bilingual.json
+M	sutra-reader/data/texts/sn12.61-ja-kansai.json
+M	sutra-reader/data/texts/sn12.65-bilingual.json
+M	sutra-reader/data/texts/sn12.65-ja-kansai.json
+M	sutra-reader/data/texts/sn12.66-bilingual.json
+M	sutra-reader/data/texts/sn12.66-ja-kansai.json
+M	sutra-reader/data/texts/sn14.9-bilingual.json
+M	sutra-reader/data/texts/sn14.9-ja-kansai.json
+M	sutra-reader/data/texts/sn22.105-bilingual.json
+M	sutra-reader/data/texts/sn22.105-ja-kansai.json
+M	sutra-reader/data/texts/sn22.47-bilingual.json
+M	sutra-reader/data/texts/sn22.47-ja-kansai.json
+M	sutra-reader/data/texts/sn22.48-bilingual.json
+M	sutra-reader/data/texts/sn22.48-ja-kansai.json
+M	sutra-reader/data/texts/sn22.56-bilingual.json
+M	sutra-reader/data/texts/sn22.56-ja-kansai.json
+M	sutra-reader/data/texts/sn22.79-bilingual.json
+M	sutra-reader/data/texts/sn22.79-ja-kansai.json
+M	sutra-reader/data/texts/sn22.82-bilingual.json
+M	sutra-reader/data/texts/sn22.82-ja-kansai.json
+M	sutra-reader/data/texts/sn22.90-bilingual.json
+M	sutra-reader/data/texts/sn22.90-ja-kansai.json
+M	sutra-reader/data/texts/sn22.91-bilingual.json
+M	sutra-reader/data/texts/sn22.91-ja-kansai.json
+M	sutra-reader/data/texts/sn22.99-bilingual.json
+M	sutra-reader/data/texts/sn22.99-ja-kansai.json
+M	sutra-reader/data/texts/sn35.230-bilingual.json
+M	sutra-reader/data/texts/sn35.230-ja-kansai.json
+M	sutra-reader/data/texts/sn35.232-bilingual.json
+M	sutra-reader/data/texts/sn35.232-ja-kansai.json
+M	sutra-reader/data/texts/sn35.235-bilingual.json
+M	sutra-reader/data/texts/sn35.235-ja-kansai.json
+M	sutra-reader/data/texts/sn36.3-bilingual.json
+M	sutra-reader/data/texts/sn36.3-ja-kansai.json
+M	sutra-reader/data/texts/sn36.31-bilingual.json
+M	sutra-reader/data/texts/sn36.31-ja-kansai.json
+M	sutra-reader/data/texts/sn38.16-bilingual.json
+M	sutra-reader/data/texts/sn38.16-ja-kansai.json
+M	sutra-reader/data/texts/sn45.1-bilingual.json
+M	sutra-reader/data/texts/sn45.1-ja-kansai.json
+M	sutra-reader/data/texts/sn45.21-bilingual.json
+M	sutra-reader/data/texts/sn45.21-ja-kansai.json
+M	sutra-reader/data/texts/sn45.34-bilingual.json
+M	sutra-reader/data/texts/sn45.34-ja-kansai.json
+M	sutra-reader/data/texts/sn46.51-bilingual.json
+M	sutra-reader/data/texts/sn46.51-ja-kansai.json
+M	sutra-reader/data/texts/sn46.52-bilingual.json
+M	sutra-reader/data/texts/sn46.52-ja-kansai.json
+M	sutra-reader/data/texts/sn46.53-bilingual.json
+M	sutra-reader/data/texts/sn46.53-ja-kansai.json
+M	sutra-reader/data/texts/sn46.55-bilingual.json
+M	sutra-reader/data/texts/sn46.55-ja-kansai.json
+M	sutra-reader/data/texts/sn47.4-bilingual.json
+M	sutra-reader/data/texts/sn47.4-ja-kansai.json
+M	sutra-reader/data/texts/sn48.10-bilingual.json
+M	sutra-reader/data/texts/sn48.10-ja-kansai.json
+M	sutra-reader/data/texts/sn48.43-bilingual.json
+M	sutra-reader/data/texts/sn48.43-ja-kansai.json
+M	sutra-reader/data/texts/sn48.52-bilingual.json
+M	sutra-reader/data/texts/sn48.52-ja-kansai.json
+M	sutra-reader/data/texts/sn48.8-bilingual.json
+M	sutra-reader/data/texts/sn48.8-ja-kansai.json
+M	sutra-reader/data/texts/sn49.1-12-bilingual.json
+M	sutra-reader/data/texts/sn49.1-12-ja-kansai.json
+M	sutra-reader/data/texts/sn49.23-34-bilingual.json
+M	sutra-reader/data/texts/sn49.23-34-ja-kansai.json
+M	sutra-reader/data/texts/sn51.11-bilingual.json
+M	sutra-reader/data/texts/sn51.11-ja-kansai.json
+M	sutra-reader/data/texts/sn51.13-bilingual.json
+M	sutra-reader/data/texts/sn51.13-ja-kansai.json
+M	sutra-reader/data/texts/sn51.15-bilingual.json
+M	sutra-reader/data/texts/sn51.15-ja-kansai.json
+M	sutra-reader/data/texts/sn51.20-bilingual.json
+M	sutra-reader/data/texts/sn51.20-ja-kansai.json
+M	sutra-reader/data/texts/sn51.22-bilingual.json
+M	sutra-reader/data/texts/sn51.22-ja-kansai.json
+M	sutra-reader/data/texts/sn54.13-bilingual.json
+M	sutra-reader/data/texts/sn54.13-ja-kansai.json
+M	sutra-reader/data/texts/sn55.1-bilingual.json
+M	sutra-reader/data/texts/sn55.1-ja-kansai.json
+M	sutra-reader/data/texts/sn55.5-bilingual.json
+M	sutra-reader/data/texts/sn55.5-ja-kansai.json
+M	sutra-reader/data/texts/sn56.11-bilingual.json
+M	sutra-reader/data/texts/sn56.11-ja-kansai.json
+M	sutra-reader/data/texts/sn56.21-bilingual.json
+M	sutra-reader/data/texts/sn56.21-ja-kansai.json
+M	sutra-reader/data/texts/t1558+t1542-original.json
+M	sutra-reader/data/texts/t251-original.json
+M	sutra-reader/data/texts/ud1.10-bilingual.json
+M	sutra-reader/data/texts/ud1.10-ja-kansai.json
+M	sutra-reader/index.html
+M	sutra-reader/offline.js
+M	sutra-reader/reader.js
+M	sutra-reader/sw.js
 M	twelve-links/index.html
 ```

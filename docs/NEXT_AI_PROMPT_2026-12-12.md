@@ -2,7 +2,7 @@
 
 請接手同一個 SutraZen 專案；不要重新建立網站、讀本、遊戲或來源系統。實際 repo 是 <https://github.com/Sutra-Zen/sutra-zen.github.io>，正式站是 <https://sutra-zen.github.io/>；本機可能仍掛在 `/workspace/sutrazen-map`，不是正式URL的一部分。
 
-本交接在純粹讀經正式發布後提交GitHub。已核實PR197 `00ca93cf8cd888f2242a867fd4a1436e0b0799ce`：Pages48992872859成功、237檔正常TLS及4語實際操作；PR198 `bb4bf18b78dce2e9f4e1782daba1378a8dac3a7e`：Pages48993999484成功、268TLS，直接URL語言返回finding另由本次修正。讀經Retry／語言返回／提供者label後續在 `fix/reader-retry-and-guide-language`，以其實際PR／main／發布證據為準。**海水矩形色塊與進港假性void水域仍是獨立未完工作，詳讀總交接「尚在處理」節；不能聲稱已修復／上線。** 作者已明示直接發布，完成必要實作／測試後可正常PR發布，不需再問同一授權。
+本交接在純粹讀經正式發布後提交GitHub。已核實PR197 `00ca93cf8cd888f2242a867fd4a1436e0b0799ce`：Pages48992872859成功、237檔正常TLS及4語實際操作；PR198 `bb4bf18b78dce2e9f4e1782daba1378a8dac3a7e`：Pages48993999484成功、268TLS，直接URL語言返回finding另由本次修正。讀經Retry／語言返回／提供者label已在PR199發布：merge `3767f6dfa874651c8b1d5d77210ed8e48c82c70f`，Pages48998688468成功，274／274正常TLS及四語讀經／專頁各4實際流程通過，見 `docs/reader/releases/199/release-proof.json`。**海水矩形色塊與進港假性void水域仍是獨立未完工作，詳讀總交接「尚在處理」節；不能聲稱已修復／上線。** 作者已明示直接發布，完成必要實作／測試後可正常PR發布，不需再問同一授權。
 
 先做以下讀取與確認，再執行作者的新任務：
 
