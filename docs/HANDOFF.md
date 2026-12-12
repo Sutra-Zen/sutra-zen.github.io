@@ -1,10 +1,14 @@
-# 2026-12-12｜海口合成補修，保留原遮蔽與18處水色修正
+# 2026-12-12｜純粹讀經、四語專頁與世界修正已完成上線
 
-PR201已正式通過Pages49002826728、280正常TLS及真5／14 CTA進港；完成／書籤／劇情保持。root目視近港圖發現D遮罩露出下層裁切岩壁與天空，故保留[功能通過及視覺finding](harbor-approach/releases/201/status.json)，不追溯改為全面通過。
+正式入口：[純粹讀經](https://sutra-zen.github.io/sutra-reader/?lang=zh-Hant&return=ag)／[遊戲](https://sutra-zen.github.io/game_antigravity/)。今天PR191～202的完整實作、精確檔案清單、原失敗、測試及發布鏈見[全日交接](DAILY_HANDOFF_2026-12-12.md)；接手請先讀[下一位AI指令](NEXT_AI_PROMPT_2026-12-12.md)。本次最後提交僅補文件與證據，產品程式保持最後已發布版本。
 
-F只排除海口水面一幅的新遮罩，保留其原有alpha／遮蔽，其他18幅仍去除方形水色；原圖、碰撞、導航及進度不改。C／E／單獨還原／重加的因果對照通過，18原生遮罩與四產品視角含近港橫直式通過；[證據](sea-water/occlusion-f/README.md)。快取鏈為 `ocean-context-20261212-2`，正式發布驗證後追加確切紀錄。
+最後產品PR202 merge `e57e7ebc6a56fca0d629135ab53f7e79889a2eb0`：Pages49005670108成功、280正常TLS、三北境視角及真進港／下船通過。現行18原生遮罩／36節點；海口保留原alpha與遮蔽，已消除近港裁切岩壁／天空碎片。E導航、物理海域gates及進度不改；[正式證據及五張畫面](sea-water/releases/202/release-proof.json)。D19與E功能通過／視覺finding是保留的歷史快照，不能改寫為當時全面視覺通過。
 
-純粹讀經最新功能PR199已正式通過274TLS／四語讀經及專頁各4流程；資料版本仍 `reader-53bf595caff15780`。今天完整修改、原圖保護與下一位AI指令見[全日交接](DAILY_HANDOFF_2026-12-12.md)及[NEXT](NEXT_AI_PROMPT_2026-12-12.md)。以下各批保留當時狀態；目前以本節和全日交接為準。
+純粹讀經最新功能PR199已正式通過274TLS／四語讀經與專頁各4實際流程；資料仍 `reader-53bf595caff15780`、殼 `sutra-reader-20261212-2`。14主題、96來源卡完整映射91條目；88選經中77至少一種全文、11節錄，另3延伸。69完整南傳中英＋69官方現代日譯＋74原漢譯／延伸共212正文。72漢譯經典底本本身的現代日譯仍待核實，另2延伸；實際JA/EN逐段對齊0篇，未冒充阿含日譯或將SAT漢文標成現代日文。指南操作UI與原讀本四語，原中文分析保留原文。
+
+十四本經文視窗112組、指定22場面、提供者12及快取／三入口追加分開保留；試玩33項通過。舊立即focus判斷及harness預載取消的失敗照原報告保留，沒有修改產品來迎合測試。全日2,228原圖片路徑的Git blob完全相同，六處原內嵌封面另有原位元組保存；[保護核對](releases/2026-12-12-final/asset-preservation.json)。原被否決的remote-v3仍未使用，實際載入remote-v2。
+
+[四語實際畫面](reader/SCREENSHOTS.md)、[涵蓋率](reader/COVERAGE.md)、[測試](reader/VALIDATION.md)、[最後交付索引](releases/2026-12-12-final/README.md)。Chromium手機／iPad直橫式與觸控模擬不是實體Safari／系統PWA／原生pinch測試；未宣稱新玩完十四本或任意海面的全域最短路線。以下保留各批當時紀錄，現在狀態以本節和全日交接為準。
 
 ---
 

@@ -1,0 +1,70 @@
+{
+  "result": "pass",
+  "PR": "https://github.com/Sutra-Zen/sutra-zen.github.io/pull/202",
+  "head": "73dfa709fa466d88a1f0775a5c86e42480d29f0c",
+  "merge": "e57e7ebc6a56fca0d629135ab53f7e79889a2eb0",
+  "equalHeadMergeTree": "a008aa7a340ff16aec2be0e5614ef75afbf95e2d",
+  "pages": {
+    "status": "completed",
+    "conclusion": "success",
+    "headSha": "e57e7ebc6a56fca0d629135ab53f7e79889a2eb0",
+    "url": "https://github.com/Sutra-Zen/sutra-zen.github.io/actions/runs/49005670108"
+  },
+  "managedPagesSource": {
+    "branch": "main",
+    "path": "/"
+  },
+  "build_type": "legacy",
+  "normalTLS": {
+    "files": 280,
+    "passed": 280,
+    "bypass": false,
+    "expected": "git show exact merge only",
+    "reportSHA256": "fcee18654f07eedeb82afd03474b0f093597858595a81a06679a482dd2f85e0a"
+  },
+  "publicNorthernCameras": {
+    "cases": 3,
+    "validatedActualResponses": 558,
+    "masksPerCamera": 36,
+    "activeIdsPerCopy": 18,
+    "originalMouthSourcesPreserved": true,
+    "originalMouthMasks": "none",
+    "sourceErrors": 0,
+    "pageErrors": 0,
+    "httpErrors": 0,
+    "unexpectedRequestFailures": 0,
+    "reportSHA256": "1b08872ee41a302e4d8e35268505150e6e938ceed7997281aa9d62df8e2e38d7",
+    "scriptSHA256": "c6504943ac945d4ee16f52fec9b3653d0598ded6c69782262b7e441ecc093d2e"
+  },
+  "publicCTA": {
+    "cases": 1,
+    "actualTrustedClick": true,
+    "sameOriginalPortWalkingArrival": true,
+    "arrivalError": 4.0194366942304644e-14,
+    "minimumBoatAtlasX": 1402.3125000000005,
+    "completedBeforeAfter": 5,
+    "bookmarksStoryPendingUnchanged": true,
+    "clickToRouteReadyMs": 1559.1000000014901,
+    "timingScope": "One public Chromium run, not a device performance guarantee",
+    "validatedActualResponses": 201,
+    "masks": 36,
+    "originalMouthSourcesAndMasksPreserved": true,
+    "sourceErrors": 0,
+    "pageErrors": 0,
+    "httpErrors": 0,
+    "unexpectedRequestFailures": 0,
+    "reportSHA256": "db8447dab8ade220f4a881448e75e72bb2f792a616892aafb5b7417b77734800",
+    "scriptSHA256": "6edce74a6b391b9703c604269665e03bbe8901464844298a57089d92d1188c8f"
+  },
+  "rootInspectedAllFivePublicJPGs": true,
+  "visualFindingFrom201": {
+    "resolved": true,
+    "cause": "Retired sea-mouth water had also occluded older clipped cliff and sky art",
+    "fix": "Only preserve original fjord-sea-mouth alpha; other18 masks remain",
+    "historicalFindingRetained": "docs/harbor-approach/releases/201/status.json"
+  },
+  "physicsUnchangedFrom": "fee5dcff297f3e7dbe700999ad6cd9a4a4d8a2ec",
+  "dataVersion": "reader-53bf595caff15780",
+  "physicalSafari": false,
+  "scope": "Normal TLS actual public Chromium; three stationary northern camera fixtures and one real CTA with5/14 progress. No exact author screenshot coordinates or global shortest-route claim."
+}

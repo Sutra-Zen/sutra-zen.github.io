@@ -1,0 +1,61 @@
+{
+  "scope": "All image-extension tracked paths at start of task-day through final product PR202. Git blob identity, not a recompression claim. Additional C-to-F reader/book/canonical domains checked separately.",
+  "baseline": "e5e9b97550b0afdbfada584b49466adba7a26b40",
+  "merge": "e57e7ebc6a56fca0d629135ab53f7e79889a2eb0",
+  "imageExtensions": [
+    ".avif",
+    ".bmp",
+    ".gif",
+    ".ico",
+    ".jpeg",
+    ".jpg",
+    ".png",
+    ".svg",
+    ".webp"
+  ],
+  "imagePaths": 2228,
+  "identicalBlobPaths": 2228,
+  "modified": [],
+  "deleted": [],
+  "readerAndBookProtectionFromC": {
+    "baseline": "3767f6dfa874651c8b1d5d77210ed8e48c82c70f",
+    "scopes": [
+      "sutra-reader/",
+      "scripture-bilingual/",
+      "guide-reader.js",
+      "guide-reader.css",
+      "guide-book-assets.json",
+      "reader-layout.js",
+      "play/story/handoff.js",
+      "play/collection/catalog.js",
+      "play/collection/store.js",
+      "play/story/store.js",
+      "play/story/pending.js",
+      "four-truths/",
+      "five-aggregates/",
+      "six-senses/",
+      "twelve-links/",
+      "eightfold-path/",
+      "four-fruits-ten-fetters/",
+      "four-purities-six-recollections/",
+      "mindfulness/",
+      "right-effort/",
+      "anapana/",
+      "iddhipada/",
+      "four-jhanas/",
+      "five-roots-powers/",
+      "seven-factors/"
+    ],
+    "paths": 956,
+    "changedOrDeleted": []
+  },
+  "physicsUnchangedFromE": {
+    "game25D/continuous/navigation.js": true,
+    "game_antigravity/terrain-patch.js": true,
+    "game_antigravity/northern-water-gates.js": true
+  },
+  "googleSHA256": "05359eab14af74d4d9e757d4c4c179ee57c1c455986e09c0bebbdee637f86225",
+  "readerDataVersion": "reader-53bf595caff15780",
+  "latestCompiledStorySHA256": "bfb7338d8811e660e89d25f2fadcbff31d1b5447d14810a738761303901a9382",
+  "legacyEmbeddedCoverSHA256": "1d0c366d964c80a29a0a2d372ad1a5eefab4802acf9d22061ebb5d7ccbacfeb5"
+}

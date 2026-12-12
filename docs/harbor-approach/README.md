@@ -33,3 +33,5 @@ node scripts/check-harbor-approach.mjs
 ## 正式發布與後續視覺檢查
 
 PR201 merge `fee5dcff297f3e7dbe700999ad6cd9a4a4d8a2ec`：Pages49002826728成功、280正常TLS；實際公開CTA正常抵港下船，5完成／書籤／劇情保持，198實際來源回應SHA吻合。見[發布狀態](releases/201/status.json)。root目視近港畫面發現D海口遮罩露出下層岩壁碎片與天空，已另開F純視覺修正；本批功能通過不等於該場景視覺通過。初次預載未完換document的嚴格取消檢查失敗保留，修harness等待後重跑通過，未修改產品或放寬分類。
+
+F已於PR202完成上述純視覺補修，保留海口原alpha；E導航／地形／gates不改。Pages49005670108／280正常TLS、三北境視角與真進港下船通過，root目視碎片消失；[最後正式證據](../sea-water/releases/202/release-proof.json)。E的原finding與原始報告仍保留。
