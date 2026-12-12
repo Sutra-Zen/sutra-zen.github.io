@@ -26,4 +26,4 @@ python3 -B scripts/check-sutra-reader-corpus.py
 
 四語 × 十四專頁 56 案、四語 × 十四本 56 案及 9 案轉向／返回／觸控尺寸檢查通過；5,547 個原分析／來源段落與 154 個原典 blockquote 保留。完整行為測試後，兩個手機 min-height 42→44 的 CSS 變更另做四尺寸檢查，沒有冒稱整套再次重跑。詳見 [validation.json](validation.json)、[evidence](evidence/) 及 [實際畫面](screenshots/)。Chromium 模擬不等同實體 Safari。
 
-讀經器 PR197 已完成正式發布、正常 TLS 237 檔比對與四語實際封面進入／返回、快取日文離線重開，見 [正式站證據](../reader/releases/197/release-proof.json)。本批專頁的 exact merge／Pages／公開操作結果在發布後總交接補上。
+讀經器 PR197 已完成正式發布、正常 TLS 237 檔比對與四語實際封面進入／返回、快取日文離線重開，見 [正式站證據](../reader/releases/197/release-proof.json)。PR198的Pages成功、正常TLS268檔通過；直接URL語言返回finding另以後續修正及正式站重測記錄，見[發布狀態](releases/198/status.json)。

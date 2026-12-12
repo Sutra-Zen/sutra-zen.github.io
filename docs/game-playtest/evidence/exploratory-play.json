@@ -1,0 +1,485 @@
+{
+  "date": "2026-12-12T16:11:44.165Z",
+  "pass": true,
+  "assertions": 33,
+  "branches": {
+    "freshAG": {
+      "assertions": 15,
+      "report": "fresh-ag.json",
+      "completedBeforeDriverSelectorFailure": true
+    },
+    "completedDisposableFixture": {
+      "assertions": 10,
+      "report": "report.json"
+    },
+    "freshFirstBookContinuation": {
+      "assertions": 8,
+      "report": "first-book.json",
+      "errors": []
+    }
+  },
+  "checks": [
+    {
+      "name": "fresh AG cover has journey, reader, settings in order",
+      "pass": true
+    },
+    {
+      "name": "fresh trusted Start unlocks non-muted prologue music",
+      "pass": true,
+      "a": {
+        "enabled": true,
+        "mode": "story",
+        "reason": "prologue",
+        "blocked": false,
+        "failed": false,
+        "playing": true,
+        "currentTime": 9.979448,
+        "src": "http://127.0.0.1:3074/play/audio/assets/story-65bpm.mp3",
+        "loop": true,
+        "muted": false,
+        "volume": 0.35,
+        "readyState": 4,
+        "awaitingStart": false,
+        "engine": "media"
+      },
+      "b": {
+        "enabled": true,
+        "mode": "story",
+        "reason": "prologue",
+        "blocked": false,
+        "failed": false,
+        "playing": true,
+        "currentTime": 10.651713,
+        "src": "http://127.0.0.1:3074/play/audio/assets/story-65bpm.mp3",
+        "loop": true,
+        "muted": false,
+        "volume": 0.35,
+        "readyState": 4,
+        "awaitingStart": false,
+        "engine": "media"
+      }
+    },
+    {
+      "name": "fresh original train presentation loaded",
+      "pass": true
+    },
+    {
+      "name": "fresh map music plays after normal map gesture",
+      "pass": true,
+      "a": {
+        "enabled": true,
+        "mode": "explore",
+        "reason": "explore",
+        "blocked": false,
+        "failed": false,
+        "playing": true,
+        "currentTime": 24.189387755102047,
+        "src": "http://127.0.0.1:3074/play/audio/assets/explore-80bpm.mp3?v=seamless-80bpm-2",
+        "loop": true,
+        "muted": false,
+        "volume": 0.35,
+        "readyState": 4,
+        "awaitingStart": false,
+        "engine": "webaudio"
+      },
+      "b": {
+        "enabled": true,
+        "mode": "explore",
+        "reason": "explore",
+        "blocked": false,
+        "failed": false,
+        "playing": true,
+        "currentTime": 24.711836734693875,
+        "src": "http://127.0.0.1:3074/play/audio/assets/explore-80bpm.mp3?v=seamless-80bpm-2",
+        "loop": true,
+        "muted": false,
+        "volume": 0.35,
+        "readyState": 4,
+        "awaitingStart": false,
+        "engine": "webaudio"
+      }
+    },
+    {
+      "name": "map language changes through real settings",
+      "pass": true
+    },
+    {
+      "name": "settings music off pauses real owner",
+      "pass": true
+    },
+    {
+      "name": "settings music on resumes from trusted click",
+      "pass": true,
+      "a": {
+        "enabled": true,
+        "mode": "explore",
+        "reason": "explore",
+        "blocked": false,
+        "failed": false,
+        "playing": true,
+        "currentTime": 28.458956916099766,
+        "src": "http://127.0.0.1:3074/play/audio/assets/explore-80bpm.mp3?v=seamless-80bpm-2",
+        "loop": true,
+        "muted": false,
+        "volume": 0.35,
+        "readyState": 4,
+        "awaitingStart": false,
+        "engine": "webaudio"
+      },
+      "b": {
+        "enabled": true,
+        "mode": "explore",
+        "reason": "explore",
+        "blocked": false,
+        "failed": false,
+        "playing": true,
+        "currentTime": 29.109115646258502,
+        "src": "http://127.0.0.1:3074/play/audio/assets/explore-80bpm.mp3?v=seamless-80bpm-2",
+        "loop": true,
+        "muted": false,
+        "volume": 0.35,
+        "readyState": 4,
+        "awaitingStart": false,
+        "engine": "webaudio"
+      }
+    },
+    {
+      "name": "real SFX/joystick settings apply to map",
+      "pass": true
+    },
+    {
+      "name": "overview panorama tab is usable",
+      "pass": true
+    },
+    {
+      "name": "overview city handoff removes blocking parent dialog",
+      "pass": true
+    },
+    {
+      "name": "fresh shelf is available but completed reviews remain locked",
+      "pass": true
+    },
+    {
+      "name": "browser Back restores hosted city",
+      "pass": true
+    },
+    {
+      "name": "browser Forward restores hosted shelf",
+      "pass": true
+    },
+    {
+      "name": "city/shelf returns retain one live music owner",
+      "pass": true
+    },
+    {
+      "name": "map music survives city/shelf/history returns",
+      "pass": true,
+      "a": {
+        "enabled": true,
+        "mode": "explore",
+        "reason": "explore",
+        "blocked": false,
+        "failed": false,
+        "playing": true,
+        "currentTime": 36.240544217687074,
+        "src": "http://127.0.0.1:3074/play/audio/assets/explore-80bpm.mp3?v=seamless-80bpm-2",
+        "loop": true,
+        "muted": false,
+        "volume": 0.35,
+        "readyState": 4,
+        "awaitingStart": false,
+        "engine": "webaudio"
+      },
+      "b": {
+        "enabled": true,
+        "mode": "explore",
+        "reason": "explore",
+        "blocked": false,
+        "failed": false,
+        "playing": true,
+        "currentTime": 36.82104308390021,
+        "src": "http://127.0.0.1:3074/play/audio/assets/explore-80bpm.mp3?v=seamless-80bpm-2",
+        "loop": true,
+        "muted": false,
+        "volume": 0.35,
+        "readyState": 4,
+        "awaitingStart": false,
+        "engine": "webaudio"
+      }
+    },
+    {
+      "name": "completed fixture Start unlocks map music",
+      "pass": true,
+      "a": {
+        "enabled": true,
+        "mode": "explore",
+        "reason": "explore",
+        "blocked": false,
+        "failed": false,
+        "playing": true,
+        "currentTime": 22.227301587301582,
+        "src": "http://127.0.0.1:3074/play/audio/assets/explore-80bpm.mp3?v=seamless-80bpm-2",
+        "loop": true,
+        "muted": false,
+        "volume": 0.35,
+        "readyState": 4,
+        "awaitingStart": false,
+        "engine": "webaudio"
+      },
+      "b": {
+        "enabled": true,
+        "mode": "explore",
+        "reason": "explore",
+        "blocked": false,
+        "failed": false,
+        "playing": true,
+        "currentTime": 22.799092970521542,
+        "src": "http://127.0.0.1:3074/play/audio/assets/explore-80bpm.mp3?v=seamless-80bpm-2",
+        "loop": true,
+        "muted": false,
+        "volume": 0.35,
+        "readyState": 4,
+        "awaitingStart": false,
+        "engine": "webaudio"
+      }
+    },
+    {
+      "name": "completed disposable shelf exposes all fourteen review buttons",
+      "pass": true
+    },
+    {
+      "name": "completed review TOC reaches final page via real UI",
+      "pass": true,
+      "reader": {
+        "bookId": "four-truths",
+        "title": "四聖諦",
+        "lang": "zh-Hant",
+        "reviewing": true,
+        "fitMode": "contain",
+        "pureMode": false,
+        "autoPlay": false,
+        "lastAutoDelayMs": 6000,
+        "index": 28,
+        "total": 29,
+        "illustrated": false,
+        "sheetOpen": false,
+        "scripturePreview": "中阿含經第30經： 若有無量善法，彼一切法皆四聖諦所攝，來入四聖諦中，謂：四聖諦於一切法最為第一，所以者何？ 攝受一切眾善法故。諸賢！猶如諸畜之跡，象跡為第一，所以者何？彼象跡者最廣大故。",
+        "sourceHref": "http://127.0.0.1:3074/four-truths/#ma30"
+      }
+    },
+    {
+      "name": "completed review Done returns to shelf without reward replay",
+      "pass": true
+    },
+    {
+      "name": "completed review/shelf keeps same music owner",
+      "pass": true
+    },
+    {
+      "name": "completed review exit preserves audible owner",
+      "pass": true,
+      "a": {
+        "enabled": true,
+        "mode": "story",
+        "reason": "shelf",
+        "blocked": false,
+        "failed": false,
+        "playing": true,
+        "currentTime": 4.601834,
+        "src": "http://127.0.0.1:3074/play/audio/assets/story-65bpm.mp3",
+        "loop": true,
+        "muted": false,
+        "volume": 0.35,
+        "readyState": 4,
+        "awaitingStart": false,
+        "engine": "media"
+      },
+      "b": {
+        "enabled": true,
+        "mode": "story",
+        "reason": "shelf",
+        "blocked": false,
+        "failed": false,
+        "playing": true,
+        "currentTime": 5.232941,
+        "src": "http://127.0.0.1:3074/play/audio/assets/story-65bpm.mp3",
+        "loop": true,
+        "muted": false,
+        "volume": 0.35,
+        "readyState": 4,
+        "awaitingStart": false,
+        "engine": "media"
+      }
+    },
+    {
+      "name": "completed title Sutra Reader stays outside game story/map",
+      "pass": true
+    },
+    {
+      "name": "standalone reader entry preserves game progress exactly",
+      "pass": true
+    },
+    {
+      "name": "reader return restores title without replaying prologue/train",
+      "pass": true
+    },
+    {
+      "name": "completed cover recovery resumes map music after new gesture",
+      "pass": true,
+      "a": {
+        "enabled": true,
+        "mode": "explore",
+        "reason": "explore",
+        "blocked": false,
+        "failed": false,
+        "playing": true,
+        "currentTime": 57.3601101360544,
+        "src": "http://127.0.0.1:3074/play/audio/assets/explore-80bpm.mp3?v=seamless-80bpm-2",
+        "loop": true,
+        "muted": false,
+        "volume": 0.35,
+        "readyState": 4,
+        "awaitingStart": false,
+        "engine": "webaudio"
+      },
+      "b": {
+        "enabled": true,
+        "mode": "explore",
+        "reason": "explore",
+        "blocked": false,
+        "failed": false,
+        "playing": true,
+        "currentTime": 58.01026886621315,
+        "src": "http://127.0.0.1:3074/play/audio/assets/explore-80bpm.mp3?v=seamless-80bpm-2",
+        "loop": true,
+        "muted": false,
+        "volume": 0.35,
+        "readyState": 4,
+        "awaitingStart": false,
+        "engine": "webaudio"
+      }
+    },
+    {
+      "name": "resumed fresh map plays after trusted gesture",
+      "pass": true,
+      "a": {
+        "enabled": true,
+        "mode": "explore",
+        "reason": "explore",
+        "blocked": false,
+        "failed": false,
+        "playing": true,
+        "currentTime": 32.184270616780054,
+        "src": "http://127.0.0.1:3074/play/audio/assets/explore-80bpm.mp3?v=seamless-80bpm-2",
+        "loop": true,
+        "muted": false,
+        "volume": 0.35,
+        "readyState": 4,
+        "awaitingStart": false,
+        "engine": "webaudio"
+      },
+      "b": {
+        "enabled": true,
+        "mode": "explore",
+        "reason": "explore",
+        "blocked": false,
+        "failed": false,
+        "playing": true,
+        "currentTime": 32.915699188208606,
+        "src": "http://127.0.0.1:3074/play/audio/assets/explore-80bpm.mp3?v=seamless-80bpm-2",
+        "loop": true,
+        "muted": false,
+        "volume": 0.35,
+        "readyState": 4,
+        "awaitingStart": false,
+        "engine": "webaudio"
+      }
+    },
+    {
+      "name": "fresh first-book entry completes original required dialogue",
+      "pass": true,
+      "dialogue": [
+        "four-truths.enter.01",
+        "four-truths.doubt-at-gate.01",
+        "four-truths.doubt-at-gate.02",
+        "four-truths.doubt-at-gate.03"
+      ]
+    },
+    {
+      "name": "fresh reader advances via real visible controls without completing book",
+      "pass": true,
+      "reader": {
+        "bookId": "four-truths",
+        "title": "四聖諦",
+        "lang": "zh-Hant",
+        "reviewing": false,
+        "fitMode": "contain",
+        "pureMode": false,
+        "autoPlay": false,
+        "lastAutoDelayMs": 6000,
+        "index": 3,
+        "total": 29,
+        "illustrated": true,
+        "sheetOpen": false,
+        "scripturePreview": "增壹阿含經四諦品第二十五：所謂苦諦者，生苦、老苦、病苦、死苦、憂悲惱苦、怨憎會苦、 恩愛別離苦、所欲不得苦，取要言之，五盛陰苦，是謂名為苦諦。",
+        "sourceHref": "http://127.0.0.1:3074/four-truths/#ea25-1"
+      }
+    },
+    {
+      "name": "source link opens actual local guide in separate tab",
+      "pass": true,
+      "url": "http://127.0.0.1:3074/four-truths/#ea25-1"
+    },
+    {
+      "name": "fresh first-book scripture close returns to same readable page",
+      "pass": true
+    },
+    {
+      "name": "source popup return and close permits genuine next-page tap",
+      "pass": true
+    },
+    {
+      "name": "fresh unfinished book returns to free map with zero completions",
+      "pass": true
+    },
+    {
+      "name": "music remains playing after first book and scripture close",
+      "pass": true,
+      "a": {
+        "enabled": true,
+        "mode": "explore",
+        "reason": "explore",
+        "blocked": false,
+        "failed": false,
+        "playing": true,
+        "currentTime": 41.083318235827676,
+        "src": "http://127.0.0.1:3074/play/audio/assets/explore-80bpm.mp3?v=seamless-80bpm-2",
+        "loop": true,
+        "muted": false,
+        "volume": 0.35,
+        "readyState": 4,
+        "awaitingStart": false,
+        "engine": "webaudio"
+      },
+      "b": {
+        "enabled": true,
+        "mode": "explore",
+        "reason": "explore",
+        "blocked": false,
+        "failed": false,
+        "playing": true,
+        "currentTime": 41.61447469841269,
+        "src": "http://127.0.0.1:3074/play/audio/assets/explore-80bpm.mp3?v=seamless-80bpm-2",
+        "loop": true,
+        "muted": false,
+        "volume": 0.35,
+        "readyState": 4,
+        "awaitingStart": false,
+        "engine": "webaudio"
+      }
+    }
+  ],
+  "sourceHashesStableWithinEachRun": true,
+  "productPageErrors": [],
+  "scope": "True visible UI interactions plus read-only public APIs. Fresh first-book continuation restores only the real train checkpoint from freshAG; completed review uses explicitly disposable completed fixture. No complete14book playthrough or physicalSafari claim."
+}

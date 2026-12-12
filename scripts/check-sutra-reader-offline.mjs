@@ -53,9 +53,16 @@ const server = http.createServer(async (req, res) => {
     if (name.includes('..')) { res.writeHead(400); res.end(); return; }
     if (name === '/sutra-reader/sw.js' && fault.swDelay) await delay(fault.swDelay);
     if (name === fault.delayedTextPath) await delay(fault.textDelay || 0);
+    if (name.startsWith('/sutra-reader/data/texts/') && fault.deployOnTextRequest) {
+      fault.deployment = fault.deployOnTextRequest; delete fault.deployOnTextRequest;
+    }
+    if (name === '/sutra-reader/data/index.json' && fault.indexFailures > 0) {
+      fault.indexFailures--; requestLedger.push({ path: url.pathname, query: url.search, status: 503 });
+      res.writeHead(503, { 'Cache-Control': 'no-store' }); res.end('Injected catalog failure'); return;
+    }
     let bytes;
     if (name === '/sutra-reader/data/index.json') {
-      bytes = await fs.readFile(path.join(ROOT, name));
+      bytes = fault.deployment?.indexBytes || await fs.readFile(path.join(ROOT, name));
       if (fault.indexVersion || fault.updateSha) {
         const index = JSON.parse(bytes);
         if (fault.indexVersion) index.version = fault.indexVersion;
@@ -65,7 +72,7 @@ const server = http.createServer(async (req, res) => {
         }
         bytes = Buffer.from(JSON.stringify(index));
       }
-    } else if (name.startsWith('/sutra-reader/data/texts/')) bytes = await mutatedText(name);
+    } else if (name.startsWith('/sutra-reader/data/texts/')) bytes = fault.deployment?.texts.get(name) || await mutatedText(name);
     else bytes = await fs.readFile(path.join(ROOT, name));
     if (name === '/sutra-reader/sw.js' && fault.quotaTextWrites) {
       bytes = Buffer.concat([Buffer.from(`
@@ -87,13 +94,34 @@ Cache.prototype.put = function(request, response) {
 });
 await new Promise((resolve, reject) => { server.once('error', reject); server.listen(Number(originURL.port || 80), originURL.hostname, resolve); });
 const index = JSON.parse(await fs.readFile(path.join(ROOT, 'sutra-reader/data/index.json')));
+const DEPLOYMENT_MARKER = ' [QA DEPLOYMENT REVISION B]';
+let deploymentFixture;
+async function nextDeployment() {
+  if (deploymentFixture) return deploymentFixture;
+  const next = structuredClone(index), texts = new Map();
+  next.version = `reader-qa-next-${index.version.replace(/^reader-/, '')}`;
+  for (const [id, manifest] of Object.entries(index.texts)) {
+    const original = await fs.readFile(path.join(ROOT, manifest.path));
+    assert.equal(hash(original), manifest.sha256, `fixture source checksum: ${id}`);
+    const oldText = JSON.parse(original), text = structuredClone(oldText);
+    assert.equal(text.id, id); assert.equal(text.contentVersion, index.version);
+    text.contentVersion = next.version;
+    for (const language of ['zhHant','zhHans','en','ja']) {
+      if (typeof text.paragraphs[0]?.[language] === 'string') text.paragraphs[0][language] += DEPLOYMENT_MARKER;
+    }
+    assert.deepEqual(text.paragraphs.map(p => p.id), oldText.paragraphs.map(p => p.id));
+    const bytes = Buffer.from(JSON.stringify(text)); next.texts[id].sha256 = hash(bytes); texts.set(manifest.path, bytes);
+  }
+  deploymentFixture = { index: next, indexBytes: Buffer.from(JSON.stringify(next)), texts, metadata: { previousVersion: index.version, version: next.version, texts: texts.size, allChecksumsValid: true, allTextAndParagraphIdsPreserved: true, inMemoryOnly: true } };
+  return deploymentFixture;
+}
 const variants = index.topics.flatMap(topic => topic.entries.flatMap(entry => entry.variants.map(variant => ({ topic, entry, variant }))));
 const agama = variants.filter(item => item.variant.kind === 'agama');
 const bilingual = variants.filter(item => item.variant.kind === 'bilingual');
 const japanese = variants.filter(item => item.variant.kind === 'japanese');
 const chosen = { 'zh-Hant': agama[0], 'zh-Hans': agama[1], en: bilingual[0], ja: japanese[0] };
 const route = (item, lang = 'zh-Hant') => `${ORIGIN}/sutra-reader/?${new URLSearchParams({ topic: item.topic.id, entry: item.entry.id, text: item.variant.textId, lang })}`;
-const textUrl = item => `${ORIGIN}${index.texts[item.variant.textId].path}?v=${index.version}`;
+const textUrl = (item, version = index.version) => `${ORIGIN}${index.texts[item.variant.textId].path}?v=${version}`;
 const sourceHashes = async () => Object.fromEntries(await Promise.all([
   'sw.js','offline.js','reader.js','reader.css','i18n.js','state.js','index.html',
   'manifest.webmanifest','manifest.zh-Hans.webmanifest','manifest.en.webmanifest','manifest.ja.webmanifest','data/index.json',
@@ -117,7 +145,7 @@ async function controlled(page) {
   await page.waitForFunction(() => !!navigator.serviceWorker.controller, null, { timeout: 15000 });
   return page.evaluate(async () => ({ controller: navigator.serviceWorker.controller.scriptURL, registrations: (await navigator.serviceWorker.getRegistrations()).map(r => ({ scope: r.scope, state: r.active?.state })) }));
 }
-async function cached(page, item) {
+async function cached(page, item, version = index.version) {
   return page.evaluate(async url => {
     const keys = await caches.keys();
     for (const name of keys) {
@@ -129,14 +157,14 @@ async function cached(page, item) {
       }
     }
     return null;
-  }, textUrl(item));
+  }, textUrl(item, version));
 }
-async function waitCached(page, item) {
+async function waitCached(page, item, expectedIndex = index) {
   const until = Date.now() + 15000; let value;
-  while (Date.now() < until) { value = await cached(page, item); if (value) break; await delay(50); }
+  while (Date.now() < until) { value = await cached(page, item, expectedIndex.version); if (value) break; await delay(50); }
   assert(value, `verified Cache Storage entry exists for ${item.variant.textId}`);
-  assert.equal(value.text.contentVersion, index.version); assert.equal(value.text.id, item.variant.textId);
-  assert.equal(value.sha256, index.texts[item.variant.textId].sha256);
+  assert.equal(value.text.contentVersion, expectedIndex.version); assert.equal(value.text.id, item.variant.textId);
+  assert.equal(value.sha256, expectedIndex.texts[item.variant.textId].sha256);
   return { cache: value.name, version: value.text.contentVersion, textId: value.text.id, sha256: value.sha256 };
 }
 async function article(page) {
@@ -309,6 +337,81 @@ try {
     const staleCacheStillPresent = !!await cached(page, agama[0]); assert(staleCacheStillPresent);
     fault = {}; await page.reload(); const recovered = await article(page); assert.deepEqual(recovered, previous);
     return { previous, rejected: response, staleCacheStillPresent, recovered };
+  });
+
+  await testcase('deployment-retry-refreshes-catalog-and-old-memory-articles', async () => {
+    const deployment = await nextDeployment(), evidence = [];
+    for (const worker of [true, false]) {
+      fault = {}; requestLedger = [];
+      const context = await newContext(worker ? {} : { serviceWorkers: 'block' });
+      await context.addInitScript(() => { window.qaTextReady = []; addEventListener('sutra-reader:text-ready', event => window.qaTextReady.push(event.detail)); });
+      const page = await watchPage(context); await page.goto(route(agama[0]));
+      const oldArticle = await article(page); assert(!(await page.locator('.scripture').innerText()).includes(DEPLOYMENT_MARKER));
+      if (worker) { await controlled(page); await waitCached(page, agama[0]); }
+      const deploymentStart = requestLedger.length; fault.deployment = deployment;
+      await page.locator('#toc-button').click(); await page.locator('#toc-dialog .toc-links button').nth(1).click();
+      await page.locator('.error-panel').waitFor(); const selectedRoute = page.url();
+      assert.equal(await page.locator('.scripture-unit').count(), 0);
+      await page.locator('.error-panel .primary-button').click(); const recovered = await article(page);
+      assert.equal(page.url(), selectedRoute); assert((await page.locator('.scripture').innerText()).includes(DEPLOYMENT_MARKER));
+      assert(requestLedger.slice(deploymentStart).some(r => r.path === '/sutra-reader/data/index.json'), 'Retry refreshes the catalog');
+      const recoveredCache = worker ? await waitCached(page, agama[1], deployment.index) : null;
+      await page.locator('#toc-button').click(); await page.locator('#toc-dialog .toc-links button').nth(0).click();
+      await article(page); assert((await page.locator('.scripture').innerText()).includes(DEPLOYMENT_MARKER), 'Returning to an earlier text renders the new deployment rather than an old in-memory body');
+      const revisitedCache = worker ? await waitCached(page, agama[0], deployment.index) : null;
+      const events = await page.evaluate(() => window.qaTextReady); assert.equal(events.at(-1).version, deployment.index.version); assert.equal(events.at(-1).textId, agama[0].variant.textId);
+      evidence.push({ worker, fixture: deployment.metadata, oldArticle, selectedRoute, recovered, recoveredCache, revisitedCache, events, deploymentRequests: requestLedger.slice(deploymentStart), responses: page.qaResponses });
+      await context.close();
+    }
+    return evidence;
+  });
+
+  await testcase('deployment-retry-preserves-explicit-body-text-anchor-and-preferences', async () => {
+    const deployment = await nextDeployment(), target = bilingual[1];
+    const text = JSON.parse(deployment.texts.get(index.texts[target.variant.textId].path));
+    const paragraphId = text.paragraphs[Math.floor(text.paragraphs.length / 2)].id, fraction = 0.25;
+    const url = new URL(route(target, 'ja')); url.searchParams.set('body', 'en'); url.searchParams.set('p', paragraphId); url.searchParams.set('fraction', String(fraction)); url.searchParams.set('return', 'ag');
+    fault = { deployOnTextRequest: deployment };
+    const context = await newContext({ serviceWorkers: 'block' }), page = await watchPage(context);
+    await page.goto(url.href); await page.locator('.error-panel').waitFor(); const selectedRoute = page.url();
+    await page.locator('#appearance-button').click(); await page.locator('#appearance-dialog [data-value="24"]').click(); await page.locator('#appearance-dialog [data-value="night"]').click(); await page.locator('#appearance-dialog .icon-button').click();
+    await page.locator('.error-panel .primary-button').click(); const recovered = await article(page);
+    await page.waitForFunction(() => document.getElementById('reading-scroll').scrollTop > 0);
+    await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
+    assert.equal(page.url(), selectedRoute); assert.equal(await page.locator('html').getAttribute('lang'), 'ja');
+    assert.equal(await page.locator('.scripture .text-ja').count(), 0); assert(await page.locator('.scripture .text-en').count() > 0);
+    assert.equal(await page.locator('html').getAttribute('data-theme'), 'night');
+    assert.equal(await page.locator('html').evaluate(el => el.style.getPropertyValue('--body-size')), '24px');
+    const anchor = await page.evaluate(({ paragraphId, fraction }) => {
+      const scroller = document.getElementById('reading-scroll'), node = [...document.querySelectorAll('[data-paragraph-id]')].find(el => el.dataset.paragraphId === paragraphId);
+      const rect = node.getBoundingClientRect(); return { paragraphId, fraction, scrollTop: scroller.scrollTop, deltaPx: rect.top + fraction * rect.height - scroller.getBoundingClientRect().top - Math.min(90, scroller.clientHeight / 4) };
+    }, { paragraphId, fraction }); assert(Math.abs(anchor.deltaPx) < 4, `restored paragraph anchor delta ${anchor.deltaPx}`);
+    const sourceLinks = await page.locator('.article-heading .source-details a').evaluateAll(links => links.map(a => ({ label: a.textContent, href: a.href }))); assert(sourceLinks.length > 0);
+    await page.locator('#toc-button').click(); assert.equal(await page.locator('#toc-dialog .toc-links button[aria-current="page"]').count(), 1);
+    const tocCurrent = await page.locator('#toc-dialog .toc-links button[aria-current="page"]').innerText(); assert(tocCurrent.includes(target.entry.number || target.entry.id));
+    return { fixture: deployment.metadata, selectedRoute, recovered, bodyLanguage: 'en', uiLanguage: 'ja', font: '24px', theme: 'night', anchor, sourceLinks, tocCurrent, requests: requestLedger, responses: page.qaResponses };
+  });
+
+  await testcase('catalog-network-error-retry-source-only-route-and-library', async () => {
+    const deployment = await nextDeployment(); fault = { deployment, indexFailures: 1 };
+    const context = await newContext({ serviceWorkers: 'block' }), page = await watchPage(context);
+    const only = index.topics.flatMap(topic => topic.entries.map(entry => ({ topic, entry }))).find(item => !item.entry.variants.length); assert(only);
+    const url = `${ORIGIN}/sutra-reader/?${new URLSearchParams({ lang: 'en', topic: only.topic.id, entry: only.entry.id })}`;
+    await page.goto(url); await page.locator('.error-panel').waitFor(); const initialError = await page.locator('.error-panel').innerText();
+    await page.locator('.error-panel .primary-button').click(); await page.locator('.missing-panel').waitFor();
+    assert.equal(page.url(), url); assert.equal(await page.locator('.scripture-unit').count(), 0);
+    const sourceLinks = await page.locator('.source-details a').evaluateAll(links => links.map(a => ({ label: a.textContent, href: a.href }))); assert(sourceLinks.length > 0);
+    await page.locator('#toc-button').click(); await page.locator('#toc-dialog button').filter({ hasText: 'All topics' }).click(); await page.locator('.topic-card').first().waitFor();
+    assert.equal(await page.locator('.topic-card').count(), 14); assert.equal(page.qaResponses.length, 0);
+    const retryRecovery = { selectedRoute: url, initialError, sourceLinks, libraryTopics: 14, articleRequests: 0, requests: [...requestLedger] };
+    await context.close();
+    fault = { deployment, indexFailures: 1 }; requestLedger = [];
+    const directContext = await newContext({ serviceWorkers: 'block' }), directPage = await watchPage(directContext);
+    await directPage.goto(url); await directPage.locator('.error-panel').waitFor();
+    await directPage.locator('.error-panel .secondary-button').click(); await directPage.locator('.topic-card').first().waitFor();
+    assert.equal(await directPage.locator('.topic-card').count(), 14); assert.equal(directPage.qaResponses.length, 0);
+    const directUrl = new URL(directPage.url()); assert.equal(directUrl.searchParams.get('topic'), null); assert.equal(directUrl.searchParams.get('entry'), null); assert.equal(directUrl.searchParams.get('lang'), 'en');
+    return { fixture: deployment.metadata, retryRecovery, directAllTopicsRecovery: { url: directPage.url(), libraryTopics: 14, articleRequests: 0, requests: requestLedger } };
   });
 
   await testcase('blocked-storage-and-registration-graceful-online-reading', async () => {

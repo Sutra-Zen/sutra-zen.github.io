@@ -13,7 +13,7 @@ import { initializeModularCity } from '../play/city/modules/scene.js?v=game-four
 import { initializeCityThoughts } from '../play/city/thoughts.js?v=game-four-languages-20261212-1';
 import { T } from '../play/city/text.js?v=peninsula-journey-1';
 import { initializeGameMusic } from '../play/audio/music.js?v=game-four-languages-20261212-1';
-import { createReaderHost, connectReaderHost, bindHostedNavigation } from './reader-host.js?v=game-four-languages-20261212-1';
+import { createReaderHost, connectReaderHost, bindHostedNavigation } from './reader-host.js?v=game-playtest-20261212-1';
 import { t, getLanguage, onLocaleChange, translateStatic } from './i18n.js?v=game-four-languages-20261212-1';
 import { getCityCanonicalEdition } from './city-source-i18n.js?v=game-four-languages-20261212-1';
 

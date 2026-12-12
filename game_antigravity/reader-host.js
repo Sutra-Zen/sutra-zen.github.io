@@ -12,6 +12,7 @@ const BASE = new URL('./', import.meta.url);
 const VIEW_PATHS = new Map(['reader', 'city', 'shelf'].map(kind => [new URL(kind + '.html', BASE).pathname, kind]));
 const MAP_PATH = new URL('index.html', BASE).pathname;
 const OWNER_KEY = 'sutrazenAGView';
+const READER_CACHE_VERSION = 'game-playtest-20261212-1';
 
 export function connectReaderHost() {
   try {
@@ -67,6 +68,7 @@ export function createReaderHost({ store, storyStore, getMusic, ownerKind = 'map
     if (url.origin !== location.origin) return null;
     const kind = VIEW_PATHS.get(url.pathname) || ([MAP_PATH, BASE.pathname].includes(url.pathname) ? 'map' : null);
     if (!kind || kind === 'reader' && !BOOK_IDS.has(url.searchParams.get('book'))) return null;
+    if (kind === 'reader') url.searchParams.set('v', READER_CACHE_VERSION);
     return { url, kind, bookId: kind === 'reader' ? url.searchParams.get('book') : null };
   }
   function canRead(bookId) {

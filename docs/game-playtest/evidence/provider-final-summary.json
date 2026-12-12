@@ -1,0 +1,77 @@
+{
+  "result": "pass",
+  "phase": "C final cache cohort after host/entry URL closure",
+  "cohort": "game-playtest-20261212-1",
+  "providerCases": 12,
+  "hostCohortCases": 3,
+  "hostCohortChecks": [
+    {
+      "name": "actualBack-openOverview-Forward-sourceXClose",
+      "result": "pass",
+      "readerURL": "http://127.0.0.1:3074/game_antigravity/reader.html?book=four-jhanas&review=1&from=map&v=game-playtest-20261212-1",
+      "historyURL": "http://127.0.0.1:3074/game_antigravity/reader.html?book=four-jhanas&review=1&from=map&v=game-playtest-20261212-1",
+      "parentTopLayers": 0,
+      "sourceNodesStable": true
+    },
+    {
+      "name": "shelfStandaloneHost-readerClose-return",
+      "result": "pass",
+      "readerURL": "http://127.0.0.1:3074/game_antigravity/reader.html?book=four-truths&review=1&from=shelf&v=game-playtest-20261212-1",
+      "completedCount": 14
+    },
+    {
+      "name": "cityStandaloneHost-readerClose-return",
+      "result": "pass",
+      "readerURL": "http://127.0.0.1:3074/game_antigravity/reader.html?book=five-aggregates&from=city&v=game-playtest-20261212-1",
+      "completedCount": 1,
+      "readerBefore": {
+        "bookId": "five-aggregates",
+        "title": "The Five Aggregates",
+        "lang": "en",
+        "reviewing": false,
+        "fitMode": "contain",
+        "pureMode": false,
+        "autoPlay": false,
+        "lastAutoDelayMs": 6000,
+        "index": 2,
+        "total": 54,
+        "illustrated": true,
+        "sheetOpen": false,
+        "scripturePreview": "SN 22.56 (SuttaCentral · Bhikkhu Sujato, CC0 · related Pāli text; Chinese source SA 46): “The grasping aggregates of form, feeling, perception, choices, and consciousness.”",
+        "sourceHref": "https://suttacentral.net/sn22.56/en/sujato"
+      }
+    }
+  ],
+  "criticalSources": {
+    "game_antigravity/reader.js": "b84cb6e727062af96b411977aee47cba314dde4fb05a6108aa862ba7cfb2145c",
+    "game_antigravity/reader.html": "5cf151a49e9cc671211ad4190179317dcf543f4673def565f847e560d9eb0275",
+    "game_antigravity/reader-host.js": "7693596c1d3048d702e06a1f97b777a94ef42043caa17b0a273aa42d9fbff351",
+    "game_antigravity/app.js": "46d4049a2a626f17b3d54d89b32ccf39dc85473ca263e547c357c5a71e8fcac3",
+    "game_antigravity/index.html": "d519a97e2abc60b64b21fcbe0957837dbb14f5c04ea1bc00268fc5b5d5ef6d63",
+    "game_antigravity/city.js": "81a21eff0cada0f5d089787308b67918f9861267d4ae74e94ca04c7efa3c8be3",
+    "game_antigravity/city.html": "5f89057c7fa68e1e2f173bd775dda63b43cddf93ad287bd6539dc00aff86bc4c",
+    "game_antigravity/shelf.js": "36a5f6e03f0bbb74c6d29847d0cb93be9975592d70f54cf40b4a245b8fdead70",
+    "game_antigravity/shelf.html": "108b7c44ae043894b9b128977a75525cbd0afd1991c0aa882bdd3555c6aa4704"
+  },
+  "criticalSourcesMatchCurrent": true,
+  "pageErrors": [],
+  "reports": [
+    "results.json",
+    "city-canonical/results.json",
+    "host-target-review.json"
+  ],
+  "baselineScope": "Earlier112-book/language/orientation matrix and special scene cases remain frozen at their recorded earlier sources. This report reruns12 provider cases and3 host-cohort paths only; it does not claim a full112-case rerun after closure.",
+  "engineScope": "Uncommitted world/navigation engine work is excluded from this reader/cache-cohort source-equivalence claim.",
+  "probeNote": "results.json includes a later optional city probe with an irregular completion fixture and exact cue-step wait timeout. The canonical first-book-complete/second-book-resume city case is separately recorded and passes; no runtime change was made for the probe.",
+  "durableRunner": {
+    "path": "scripts/check-game-scripture-dialogs.mjs",
+    "sha256": "ace09ad5c27ad543d7f987e891fc7b8ff8cdec10e4ae4d309f5e243fb192cd3b",
+    "defaultCases": 112,
+    "executedSmokes": 2,
+    "smokeReports": [
+      "../durable-smoke/results.json",
+      "../durable-scene-smoke/results.json"
+    ],
+    "note": "Only these two selected runner smokes were executed after final closure; the earlier full112 baseline is separate."
+  }
+}

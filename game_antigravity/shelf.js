@@ -5,7 +5,7 @@ import { routeStatus } from '../play/route/selectors.js?v=joy-walk-game-1';
 import { canReviewGameBook } from '../play/route/eligibility.js?v=joy-walk-game-1';
 import { initializeGameMusic } from '../play/audio/music.js?v=game-four-languages-20261212-1';
 import { storyStore as localStoryStore } from '../play/story/store.js?v=joy-walk-game-1';
-import { createReaderHost, connectReaderHost, bindHostedNavigation } from './reader-host.js?v=game-four-languages-20261212-1';
+import { createReaderHost, connectReaderHost, bindHostedNavigation } from './reader-host.js?v=game-playtest-20261212-1';
 import { t, onLocaleChange, translateStatic } from './i18n.js?v=game-four-languages-20261212-1';
 
 const hostedSession = connectReaderHost();

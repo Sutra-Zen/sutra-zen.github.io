@@ -45,14 +45,34 @@ const topicId = document.body.dataset.guideTopic || location.pathname.split('/')
 let chosenLanguage = null, book = null;
 function normalize(raw) {
   const value = String(raw || '').trim().toLowerCase();
-  if (['zh-hans', 'zh-cn', 'zh-sg', 'hans'].includes(value)) return 'zh-Hans';
+  if (['zh-hans', 'zh-cn', 'zh-sg', 'hans'].includes(value) || value.startsWith('zh-hans-')) return 'zh-Hans';
   if (value === 'en' || value.startsWith('en-')) return 'en';
   if (['ja', 'jp', 'jpn'].includes(value) || value.startsWith('ja-')) return 'ja';
   return 'zh-Hant';
 }
+function rememberLanguage(value) {
+  try { localStorage.setItem('sutrazen.guide.lang.v1', value); } catch {}
+}
+function explicitLanguage(raw) {
+  const value = String(raw || '').trim().toLowerCase();
+  const aliases = ['zh-Hant', 'zh-Hans', 'zh-TW', 'zh-HK', 'zh-MO', 'zh-CN', 'zh-SG', 'zh', 'hant', 'hans', 'en', 'ja', 'jp', 'jpn'];
+  return aliases.some(alias => alias.toLowerCase() === value) || /^(?:(?:en|ja)-|zh-han[st]-)/.test(value) ? normalize(raw) : null;
+}
+function rememberQueryLanguage() {
+  const value = explicitLanguage(new URLSearchParams(location.search).get('lang'));
+  if (value) rememberLanguage(value);
+}
+function returningBookLanguage() {
+  try {
+    const referrer = new URL(document.referrer);
+    if (referrer.origin !== location.origin || ![`/${topicId}/book/`, `/${topicId}/book/index.html`].includes(referrer.pathname)) return null;
+    return explicitLanguage(referrer.searchParams.get('lang'));
+  } catch { return null; }
+}
 function language() {
   if (chosenLanguage) return chosenLanguage;
   const query = new URLSearchParams(location.search).get('lang'); if (query) return normalize(query);
+  const returning = returningBookLanguage(); if (returning) return returning;
   try { if (parent !== window && parent.location.origin === location.origin && parent.SutraZenAntigravityLocale) return normalize(parent.SutraZenAntigravityLocale.getLanguage()); } catch {}
   try { const saved = localStorage.getItem('sutrazen.guide.lang.v1'); if (saved) return normalize(saved); } catch {}
   try { return normalize(JSON.parse(localStorage.getItem('sutrazen.ag.prefs.v1') || 'null')?.lang); } catch { return 'zh-Hant'; }
@@ -123,11 +143,14 @@ function apply() {
 }
 document.getElementById('guide-language')?.addEventListener('change', event => {
   chosenLanguage = normalize(event.target.value);
-  try { localStorage.setItem('sutrazen.guide.lang.v1', chosenLanguage); } catch {}
+  rememberLanguage(chosenLanguage);
   const url = new URL(location.href); url.searchParams.set('lang', chosenLanguage); history.replaceState(history.state, '', url); apply();
 });
 document.addEventListener('click', event => { if (event.target.closest?.('[data-bilingual-toggle]')) queueMicrotask(localizeComparisonControls); });
 window.addEventListener('popstate', () => { chosenLanguage = null; apply(); });
 window.addEventListener('storage', event => { if (event.key === 'sutrazen.ag.prefs.v1' && !new URLSearchParams(location.search).has('lang')) { chosenLanguage = null; apply(); } });
+// Native books return to the guide without its query. Remember a direct URL's
+// explicit choice just as we remember a choice made with the dropdown.
+rememberQueryLanguage();
 apply();
 fetch(new URL('./guide-book-assets.json', import.meta.url)).then(response => { if (!response.ok) throw Error('Cover map unavailable'); return response.json(); }).then(data => { book = data.books?.[topicId] || null; apply(); }).catch(() => {});

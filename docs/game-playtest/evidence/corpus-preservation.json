@@ -1,0 +1,1075 @@
+{
+  "status": "pass",
+  "baseCommit": "00ca93cf8cd888f2242a867fd4a1436e0b0799ce",
+  "baseVersion": "reader-4e9035b23d42e6a2",
+  "currentVersion": "reader-53bf595caff15780",
+  "sharedTextIdsExactlyEqual": true,
+  "topicIdsAndSourceRelationsExactlyEqual": true,
+  "coversExactlyEqualToApprovedA": true,
+  "everyParagraphObjectExactlyEqual": true,
+  "everyEditionMetadataAndSourceExcerptExactlyEqualExceptGuideHtmlHashes": true,
+  "textCount": 212,
+  "paragraphCount": 3690,
+  "textChecks": [
+    {
+      "textId": "an10.176-bilingual",
+      "paragraphCount": 53,
+      "paragraphsSha256": "e4e8013689f6a2cfbcb09ed36c2b6b634b80cc716de02edcdc1e8e7b2d7cd3ce"
+    },
+    {
+      "textId": "an10.176-ja-kansai",
+      "paragraphCount": 41,
+      "paragraphsSha256": "21e84b57d1b39ecfb138484cf1d052204650984d4ab3bb930cf54f3d753d0cfd"
+    },
+    {
+      "textId": "an10.53-bilingual",
+      "paragraphCount": 8,
+      "paragraphsSha256": "a4b42b33a55a2606a52b4f5e3b5fe9231559d711bfe900557f3771bea2d20d9f"
+    },
+    {
+      "textId": "an10.53-ja-kansai",
+      "paragraphCount": 8,
+      "paragraphsSha256": "651364e2fd4ffb1997881da99793bac2f31e38feb305464de96639737e6bf835"
+    },
+    {
+      "textId": "an11.1-bilingual",
+      "paragraphCount": 24,
+      "paragraphsSha256": "50c501b4093ab4760f51cc1e0100d35e7e4cf73910c3abe017db9bc531e96d97"
+    },
+    {
+      "textId": "an11.1-ja-kansai",
+      "paragraphCount": 11,
+      "paragraphsSha256": "60359fa84d7eb779222cd721f48faaeeb3af060e12c69357fba1a6c83f87931a"
+    },
+    {
+      "textId": "an3.65-bilingual",
+      "paragraphCount": 53,
+      "paragraphsSha256": "adf45174d47d69cf79172846441d08f0feb22a4250c3d4df8f4b61233dc493fe"
+    },
+    {
+      "textId": "an3.65-ja-kansai",
+      "paragraphCount": 53,
+      "paragraphsSha256": "fb041f250ad277480d37d1c7d0d575670ad17e14a35573d193c074687f229015"
+    },
+    {
+      "textId": "an4.14-bilingual",
+      "paragraphCount": 7,
+      "paragraphsSha256": "c5521b32a4e067a619f79b834077694cc7ade27b16be0fdd81d2c31c4ee9ef9f"
+    },
+    {
+      "textId": "an4.14-ja-kansai",
+      "paragraphCount": 6,
+      "paragraphsSha256": "9e59959f882aefdfe0362ed664806cc26eded2269280d703c7f6c581f0c54b3a"
+    },
+    {
+      "textId": "an4.170-bilingual",
+      "paragraphCount": 13,
+      "paragraphsSha256": "0d78bc971ffc3d16bd2bf27d7ea41af3ccc5fd5896fe6a1cd0a5238849876de8"
+    },
+    {
+      "textId": "an4.170-ja-kansai",
+      "paragraphCount": 10,
+      "paragraphsSha256": "bae01ff2566fbafdfd7653009440887a55b61cf0e678be9527795bed489ce9a8"
+    },
+    {
+      "textId": "an4.49-bilingual",
+      "paragraphCount": 6,
+      "paragraphsSha256": "c09836a62f7da544eb2312eeabeafc6626cbbff0df1ecaa1c5ef5e2a65a462f2"
+    },
+    {
+      "textId": "an4.49-ja-kansai",
+      "paragraphCount": 8,
+      "paragraphsSha256": "73e9842ee7f9981abb2afbfdd3e75692769f0e6741062f918aa3c0271c889c2e"
+    },
+    {
+      "textId": "an4.88-bilingual",
+      "paragraphCount": 6,
+      "paragraphsSha256": "357c48e02518445a069602bdc61f1c04e598dc8eab9f1c80ccaec964e8422d10"
+    },
+    {
+      "textId": "an4.88-ja-kansai",
+      "paragraphCount": 5,
+      "paragraphsSha256": "688cbba91888aa2deaa3aca01304e2d769a684d961b2a3d75d0cd849d5bd5851"
+    },
+    {
+      "textId": "an5.15-bilingual",
+      "paragraphCount": 7,
+      "paragraphsSha256": "7c2cf069b59ea679e94e3b85318497d508b447eacde2d0a176d5c446f343b85a"
+    },
+    {
+      "textId": "an5.15-ja-kansai",
+      "paragraphCount": 1,
+      "paragraphsSha256": "5a20d17b0f4d5a20ed7b390d4243bcda438df78dad6e00e8f125d5f995d22af9"
+    },
+    {
+      "textId": "an5.98-bilingual",
+      "paragraphCount": 7,
+      "paragraphsSha256": "819b8088c12b01028742289beca5fb542cd0cbc9b94dc0e6854c9583c25d7d71"
+    },
+    {
+      "textId": "an5.98-ja-kansai",
+      "paragraphCount": 1,
+      "paragraphsSha256": "787ecb3f553e38b6a4dbaa6bf740280e7cbbd33dd6ac0c9c105c0945ced2c4d4"
+    },
+    {
+      "textId": "an6.55-bilingual",
+      "paragraphCount": 40,
+      "paragraphsSha256": "50c5b4496761492c51dc551d6ae48940336afb2b456afa70d44f30903e09d620"
+    },
+    {
+      "textId": "an6.55-ja-kansai",
+      "paragraphCount": 23,
+      "paragraphsSha256": "1f1d75e5b8d793d9df003e26950e5957ff915862b86536f8f2a6afac197251d3"
+    },
+    {
+      "textId": "anban-original",
+      "paragraphCount": 3,
+      "paragraphsSha256": "15fadf4b11178ddb45afc0afba163b1fd2baf3f322107f71caf8f76729a1b7e4"
+    },
+    {
+      "textId": "bhavanakrama-original",
+      "paragraphCount": 1,
+      "paragraphsSha256": "525d3f86880ee3ef0aa77b70ad0834f1805e9805f408c82ce463c417f4947e5c"
+    },
+    {
+      "textId": "da5-original",
+      "paragraphCount": 2,
+      "paragraphsSha256": "636ce2379184e469ab92c9b121dd285cde707e24abac9f7f1ef0e020413c33c3"
+    },
+    {
+      "textId": "da9-original",
+      "paragraphCount": 2,
+      "paragraphsSha256": "eea969404f413b38f5408d9d42947afb519a30b9d21cf4d017a20ba6a5145bd8"
+    },
+    {
+      "textId": "dn2-bilingual",
+      "paragraphCount": 150,
+      "paragraphsSha256": "c184b1c236ecca8f963d66f2b11bff01cb187c15e7ae88314d2d10e9a07f6168"
+    },
+    {
+      "textId": "dn2-ja-kansai",
+      "paragraphCount": 151,
+      "paragraphsSha256": "bfc501e395dbcbea25f8154bd3019c0666a34df2ff0075f202cd245b1060abc4"
+    },
+    {
+      "textId": "dn27-bilingual",
+      "paragraphCount": 53,
+      "paragraphsSha256": "c4c893b7d35de85470afad89a58e561fda34a8a72853d8c5d3b93ee1410754a5"
+    },
+    {
+      "textId": "dn27-ja-kansai",
+      "paragraphCount": 64,
+      "paragraphsSha256": "3f71d4292bb60db5fd0ee86b740403dd8b0c3ea6f0308f93a4927a7276e2fcb2"
+    },
+    {
+      "textId": "dn33-bilingual",
+      "paragraphCount": 377,
+      "paragraphsSha256": "bdc7327b2731e8ecbeaaf8fb72c708953670cfcf8fd1f358fdc851faa26ae73d"
+    },
+    {
+      "textId": "dn33-ja-kansai",
+      "paragraphCount": 368,
+      "paragraphsSha256": "730cad190447bc023846cab1ef66dfee40b67a4bb30c94802a61f9335b73a712"
+    },
+    {
+      "textId": "ea12.1-original",
+      "paragraphCount": 2,
+      "paragraphsSha256": "baf37211a702634494b7cfbd23fcec269b2e86798d5d2b035c447ac525d0650a"
+    },
+    {
+      "textId": "ea25.1-original",
+      "paragraphCount": 9,
+      "paragraphsSha256": "c12bed860adbd77bf8b0d9f993477d953605409ff6a6493fd77148959a9bccd8"
+    },
+    {
+      "textId": "ea28.7-original",
+      "paragraphCount": 5,
+      "paragraphsSha256": "4e1352b818f75fe7a1607caf03fa85dc8ccee4353aa4966bfa7bd764cf96f844"
+    },
+    {
+      "textId": "ma102-original",
+      "paragraphCount": 2,
+      "paragraphsSha256": "21eb08740c0fa771a9b43eb917497e37d7750b43d1b5b583039a496e38717f52"
+    },
+    {
+      "textId": "ma16-original",
+      "paragraphCount": 2,
+      "paragraphsSha256": "7f67a53d9d587b0fdfff9b28972d7e75c73c0f5d4f605d9d8989c4e3d5fc9934"
+    },
+    {
+      "textId": "ma189-original",
+      "paragraphCount": 1,
+      "paragraphsSha256": "71c36db2b3578ce5b3ecbbdcdec9b9b2475cd0e9dbd4482af9e90c2f7c631fe3"
+    },
+    {
+      "textId": "ma200-original",
+      "paragraphCount": 1,
+      "paragraphsSha256": "db10758da55d998bd76d7047fe869714f8aa1111e4ad566f1d7318ba69ac6602"
+    },
+    {
+      "textId": "ma30-original",
+      "paragraphCount": 1,
+      "paragraphsSha256": "afaff8e3d18ca518104a83e2b4d64a7b7de041ab265173fb6cf2bf8b5a45b76d"
+    },
+    {
+      "textId": "ma42-original",
+      "paragraphCount": 1,
+      "paragraphsSha256": "fe235add703ba018b4dedf1b7f4277267567629185e5138279e3fdda5f65ad62"
+    },
+    {
+      "textId": "ma95-original",
+      "paragraphCount": 2,
+      "paragraphsSha256": "0cd9020c1667b180164a720b9081dfd024561b9e625ecae42ed1cf1df4f8506d"
+    },
+    {
+      "textId": "ma98-original",
+      "paragraphCount": 11,
+      "paragraphsSha256": "15775cfe97244969dc5346d451ec7bc0016611362867a67aeaff3b02f6d44aab"
+    },
+    {
+      "textId": "mn10-bilingual",
+      "paragraphCount": 77,
+      "paragraphsSha256": "b72a9d7e59e7793def2082f8f6101700c961e0c7e61f16479aa3e0debd92e427"
+    },
+    {
+      "textId": "mn10-ja-kansai",
+      "paragraphCount": 133,
+      "paragraphsSha256": "e2c89103a0c3ca0623e3a21a0fab800f42c87c04207cb688ae364c30f868ff02"
+    },
+    {
+      "textId": "mn117-bilingual",
+      "paragraphCount": 47,
+      "paragraphsSha256": "427a89ea05d811422d463ea526fc8cf6f71d12a583120ca935cd94b87a7a537d"
+    },
+    {
+      "textId": "mn117-ja-kansai",
+      "paragraphCount": 18,
+      "paragraphsSha256": "8eda162656b78d9476dc247680eb3fbda07313f32eb8bf4a6e521745ab78db2b"
+    },
+    {
+      "textId": "mn118-bilingual",
+      "paragraphCount": 61,
+      "paragraphsSha256": "ad753d70b5daeb45628a9dcaf635b17bfd778848e7cd30718f8316a80a3795c6"
+    },
+    {
+      "textId": "mn118-ja-kansai",
+      "paragraphCount": 33,
+      "paragraphsSha256": "7f059ed7fb70d0bdda3458d6f14ebcf83c0500700a0aa76315f8ce91ac298b1b"
+    },
+    {
+      "textId": "mn148-bilingual",
+      "paragraphCount": 37,
+      "paragraphsSha256": "6d94dd656e76bfa1d2d0f11ad7ed20f5ebadcbe3a8a4fa78e8165b9a922f91c6"
+    },
+    {
+      "textId": "mn148-ja-kansai",
+      "paragraphCount": 29,
+      "paragraphsSha256": "015cb61fbcb26eafc274b8391fc8bfbd4cdcab6f888cea06e0d49c0a728fa03f"
+    },
+    {
+      "textId": "mn19-bilingual",
+      "paragraphCount": 21,
+      "paragraphsSha256": "97b9e9fb75e51a791fa12c459920251da1288cb8e0bf9dad8a3a91157a370f4e"
+    },
+    {
+      "textId": "mn19-ja-kansai",
+      "paragraphCount": 17,
+      "paragraphsSha256": "84a381b45e4989517b235c373626f7a33ee2903699753a41107f8648a78c18b0"
+    },
+    {
+      "textId": "mn22-bilingual",
+      "paragraphCount": 101,
+      "paragraphsSha256": "0cfbfba98b94bb35bcad7c30a7fdf29b2d1e3ef6a7e8dc6d40f27e01ab2211b7"
+    },
+    {
+      "textId": "mn22-ja-kansai",
+      "paragraphCount": 51,
+      "paragraphsSha256": "3c27f364b28583b6ca7468762a47e620d30d504feda361b9422ecc24fb0ddd2d"
+    },
+    {
+      "textId": "mn28-bilingual",
+      "paragraphCount": 30,
+      "paragraphsSha256": "6a747931c8224003700617f465d6a9bff6d22cae47519607d3b1b3400740a2d7"
+    },
+    {
+      "textId": "mn28-ja-kansai",
+      "paragraphCount": 23,
+      "paragraphsSha256": "98155b9cc86a09f1f5d2d70593d3f3136b1de9a31a063b796243ddbc770c413e"
+    },
+    {
+      "textId": "sa1039-original",
+      "paragraphCount": 1,
+      "paragraphsSha256": "7cc7c2f7844b1fa908af124cda25d6e665773d88283e4d4d77e2aefae01a4100"
+    },
+    {
+      "textId": "sa198-original",
+      "paragraphCount": 1,
+      "paragraphsSha256": "35a4188aa4812d1a8802fcc15ead2e576623bfaa58510ce5f4960cb1a93a5e84"
+    },
+    {
+      "textId": "sa241-original",
+      "paragraphCount": 1,
+      "paragraphsSha256": "8214017ce918c50cdf2738e421dcb5ca00c68b17a412c874c3351875f49e2ffb"
+    },
+    {
+      "textId": "sa245-original",
+      "paragraphCount": 2,
+      "paragraphsSha256": "262d14e8822f24e1044f1b1a8a4c2b2ebfb6f9646f8ecb81c7d68d25857de6d0"
+    },
+    {
+      "textId": "sa250-original",
+      "paragraphCount": 1,
+      "paragraphsSha256": "4f254cfda3f8ed80db21dc6aa5be3cfbedb371a85280cb7c3cb20e6b5625e906"
+    },
+    {
+      "textId": "sa254-original",
+      "paragraphCount": 1,
+      "paragraphsSha256": "c4e14d46d667d731085d7027f45a90ce750fb19c56dc90d8de5c7fe3ef0a74b3"
+    },
+    {
+      "textId": "sa262-original",
+      "paragraphCount": 1,
+      "paragraphsSha256": "ad5f14a973ad68672649bfa0432c16565c6d61f3226123ab1f236f2e73f33e44"
+    },
+    {
+      "textId": "sa266-original",
+      "paragraphCount": 1,
+      "paragraphsSha256": "3587056fdab70df6935468948839f4d6051df89aac79c856ddaffaa3b88bed9e"
+    },
+    {
+      "textId": "sa273-original",
+      "paragraphCount": 1,
+      "paragraphsSha256": "e6b3e7458690aa860e006566114ae6d1c5be779b62fa55cef78cc12782d108c0"
+    },
+    {
+      "textId": "sa285-original",
+      "paragraphCount": 17,
+      "paragraphsSha256": "bf8b68bb6def238c339e76f44c27a1611fc3880f0e941b0f02a8bb78f0cd6da7"
+    },
+    {
+      "textId": "sa287-original",
+      "paragraphCount": 11,
+      "paragraphsSha256": "e1a31b96930554fd7c6fe61808e35807c5c293f32d0136b519589bcff16101c4"
+    },
+    {
+      "textId": "sa289-original",
+      "paragraphCount": 5,
+      "paragraphsSha256": "46e8220aa1b2bcb0f9ca08143317a4809bc793ee31444b385bf69d0d64694413"
+    },
+    {
+      "textId": "sa291-original",
+      "paragraphCount": 12,
+      "paragraphsSha256": "4b830cbd1936599d3d3cf2bbcd4440870d69f987ddca883354b02a8869ad39c2"
+    },
+    {
+      "textId": "sa292-original",
+      "paragraphCount": 16,
+      "paragraphsSha256": "47c0c07dd9b89c7724adfa8cc8db5b4e58e92be65fbfd62e5cda425eb5e7176f"
+    },
+    {
+      "textId": "sa297-original",
+      "paragraphCount": 2,
+      "paragraphsSha256": "cd676a2310c435fb001f9c6dc759a780ced1535581744565aa24f898cd9aae13"
+    },
+    {
+      "textId": "sa298-original",
+      "paragraphCount": 7,
+      "paragraphsSha256": "7c1b11aff27b853ebac48fecde04bcf50f870313b2da6fa728d110b4d9d1f440"
+    },
+    {
+      "textId": "sa304-original",
+      "paragraphCount": 1,
+      "paragraphsSha256": "08f51f0529e5ea45717d40734a4067d16b5516956fd2ac43cd59baf274b42ab2"
+    },
+    {
+      "textId": "sa322-original",
+      "paragraphCount": 2,
+      "paragraphsSha256": "76f30e8b96d8b8b00c18e3f4971e9f6cf23a36a3bcc3026e9517ab53fe86cbea"
+    },
+    {
+      "textId": "sa360-original",
+      "paragraphCount": 4,
+      "paragraphsSha256": "547e176fcb228b3da11c8c611f7311287c84e9862c0dc2c112e26b478a5c6830"
+    },
+    {
+      "textId": "sa379-original",
+      "paragraphCount": 2,
+      "paragraphsSha256": "e973ba96d17c47a9166b9b8aafb9af771b249164e1052e2438fc122085b4300c"
+    },
+    {
+      "textId": "sa41-original",
+      "paragraphCount": 10,
+      "paragraphsSha256": "79a31d911000c0b55d1587774d07b6dd6145289331dd69e01937a9d934f66fe6"
+    },
+    {
+      "textId": "sa45-original",
+      "paragraphCount": 5,
+      "paragraphsSha256": "35761e20bc1a22c082b1c12d0af831041119e31b55e858eac1168953294e5e3a"
+    },
+    {
+      "textId": "sa455-original",
+      "paragraphCount": 1,
+      "paragraphsSha256": "e1f9f7b28018d80cdf7ee06035ce8e9c9fb8d1ed5f94a8c4d1c92012a1debf72"
+    },
+    {
+      "textId": "sa46-original",
+      "paragraphCount": 8,
+      "paragraphsSha256": "f1c45a853096b48833df34416cf0509f39445a733284a73250bdd2739dbc626b"
+    },
+    {
+      "textId": "sa464-original",
+      "paragraphCount": 1,
+      "paragraphsSha256": "ea2ce5828dbbc157b9674909f58d821e1dddb1f41560f887c4413fff5c0032f3"
+    },
+    {
+      "textId": "sa468-original",
+      "paragraphCount": 8,
+      "paragraphsSha256": "9a2c835937178fb60ed365b9ff5f1555d34e036168f88db351f692b47466939e"
+    },
+    {
+      "textId": "sa483-original",
+      "paragraphCount": 2,
+      "paragraphsSha256": "ba2efd3980005b4300e7020443e8d98f24c306e71f33431287e318e1f8db9448"
+    },
+    {
+      "textId": "sa490-original",
+      "paragraphCount": 1,
+      "paragraphsSha256": "254168821e4dd3d31f41814bb880550e020b4b92685e542cb84b824fda1d5fff"
+    },
+    {
+      "textId": "sa55-original",
+      "paragraphCount": 4,
+      "paragraphsSha256": "a49a1291457cbeae24a27ef24e2054d75301f9ee6057f82a3a982f8145e473e5"
+    },
+    {
+      "textId": "sa554-original",
+      "paragraphCount": 4,
+      "paragraphsSha256": "a441994e87ee4cb1b713846ee005e93bc32ce724bba10b7d714ea2cfaf065406"
+    },
+    {
+      "textId": "sa560-original",
+      "paragraphCount": 4,
+      "paragraphsSha256": "3417d84deb3e3411428dd57c66b0b497d858729daa4cce42c50de1d5fa4d93f6"
+    },
+    {
+      "textId": "sa561-original",
+      "paragraphCount": 2,
+      "paragraphsSha256": "389ffb9775f694c83c98ee11bb5f7b0f3aee18c5eaa6034335af90a436b7d395"
+    },
+    {
+      "textId": "sa58-original",
+      "paragraphCount": 1,
+      "paragraphsSha256": "53aa4b741932d3d1913fb557621d421831cfe104fbd830ca2b3b5523e83eb214"
+    },
+    {
+      "textId": "sa61-original",
+      "paragraphCount": 2,
+      "paragraphsSha256": "d9a616acb677453bb9e828f9dad569372456166815b4d91e50f1071c8e0a35f7"
+    },
+    {
+      "textId": "sa621-original",
+      "paragraphCount": 1,
+      "paragraphsSha256": "0e6dc6232d850ab44502c0d3d8da6621f2363eb7d2a96be0bf46e445958816fd"
+    },
+    {
+      "textId": "sa646-original",
+      "paragraphCount": 1,
+      "paragraphsSha256": "799dc954e53b0f715319455e3145133525b7088d00d1e0fd0715fcfe350d6149"
+    },
+    {
+      "textId": "sa647-original",
+      "paragraphCount": 5,
+      "paragraphsSha256": "95737996d20538075d8054d0b7035d09198aa830e7d889e794497a52982df9f5"
+    },
+    {
+      "textId": "sa654-original",
+      "paragraphCount": 1,
+      "paragraphsSha256": "9ede9cdcd381df9630ab0fca74252515a995572939891e682ae7f1021c310017"
+    },
+    {
+      "textId": "sa675-original",
+      "paragraphCount": 1,
+      "paragraphsSha256": "63f2813afceadca0ad7643c528043238ddfef57e721947df88d3207cb05b1654"
+    },
+    {
+      "textId": "sa71-original",
+      "paragraphCount": 1,
+      "paragraphsSha256": "59bafe53e69fc10e9cdad8c6b9ac4232cfcb878f00d456282cd8d884a1d49374"
+    },
+    {
+      "textId": "sa713-original",
+      "paragraphCount": 8,
+      "paragraphsSha256": "b21d46bb62c63df221f6b16b49a0cbecb42692a27fed08e8a68db340138304e1"
+    },
+    {
+      "textId": "sa714-original",
+      "paragraphCount": 3,
+      "paragraphsSha256": "10128fd9ee920a9a154597e4a7169521fa262c2b20b041a374e85a1139ce1d96"
+    },
+    {
+      "textId": "sa715-original",
+      "paragraphCount": 2,
+      "paragraphsSha256": "e4b7d96782a454adec0804dae9838a5fa1b099b7a0aac2c81a98590aeae17714"
+    },
+    {
+      "textId": "sa748-original",
+      "paragraphCount": 1,
+      "paragraphsSha256": "e346dc40da95fba5cb20a109882f95f1fa3fe8a0f10cbdcdbd1070ab657a9c3f"
+    },
+    {
+      "textId": "sa749-original",
+      "paragraphCount": 1,
+      "paragraphsSha256": "a296b233751ceea5ac62ef307c3888fcbf297396c81ebd8d2e9fefa059cbf98c"
+    },
+    {
+      "textId": "sa771-original",
+      "paragraphCount": 1,
+      "paragraphsSha256": "4eaa8ddf4a387a2974754076bbe9a8ced3db270ab04a4e121832400ef6cf8798"
+    },
+    {
+      "textId": "sa777-original",
+      "paragraphCount": 1,
+      "paragraphsSha256": "c9a0a547d8704b9072c6ab9c8c6232dfb3d73bb9c45d36017dce8a9eab1fe90a"
+    },
+    {
+      "textId": "sa784-original",
+      "paragraphCount": 1,
+      "paragraphsSha256": "7522648033dfa8b4f547bb2431eec4f5678fa168883f2e763c041a167f6684c2"
+    },
+    {
+      "textId": "sa785-original",
+      "paragraphCount": 1,
+      "paragraphsSha256": "5e813a11eb65178cde7d69bba9a6d7f2177afe8f6ae005595e2f55e9bb3daf86"
+    },
+    {
+      "textId": "sa801-original",
+      "paragraphCount": 1,
+      "paragraphsSha256": "eb88b2427cc2cca1501c5e8fea76401b4b5c51d15937c52e0ab64a01e527defd"
+    },
+    {
+      "textId": "sa802-original",
+      "paragraphCount": 1,
+      "paragraphsSha256": "76579e35b3242539c17456132acf7ccc33303b1a3de22e236a3b1d2403fb1501"
+    },
+    {
+      "textId": "sa803-original",
+      "paragraphCount": 2,
+      "paragraphsSha256": "8aae07bd4f51dd21e19403fbc07ea79c5bb1038477b5ae6f78dca593ec043926"
+    },
+    {
+      "textId": "sa810-original",
+      "paragraphCount": 1,
+      "paragraphsSha256": "9cbb2ed4ff2cafa82c4377246d65a79fa487c06a72509c65a4b499bc4dccf530"
+    },
+    {
+      "textId": "sa843-original",
+      "paragraphCount": 1,
+      "paragraphsSha256": "50a5cd5036506732f5532d900853c093da06f6189846d998668ca77b2d7d90de"
+    },
+    {
+      "textId": "sa877-original",
+      "paragraphCount": 1,
+      "paragraphsSha256": "029c0ee22d256e2267d168e105f768cad0939c95f3962edb51bbf0a254b2c7fc"
+    },
+    {
+      "textId": "sa879-original",
+      "paragraphCount": 2,
+      "paragraphsSha256": "2f13a1d9a6ab10294da4d9ab8a3efd5dc13854dfaacc8dc959ebcd8ffd25fedf"
+    },
+    {
+      "textId": "sa892-original",
+      "paragraphCount": 1,
+      "paragraphsSha256": "002829795ef52a2873a2172f6b8b32edb1a4c0c4752d2eab9e923991ed582bd5"
+    },
+    {
+      "textId": "sn12.2-bilingual",
+      "paragraphCount": 18,
+      "paragraphsSha256": "77af41559a26071a77858111b5a61cf0c2b464ff60e464abf18645877e060c80"
+    },
+    {
+      "textId": "sn12.2-ja-kansai",
+      "paragraphCount": 15,
+      "paragraphsSha256": "977374f450ded7b6ba874d6eb8e6fc2ea823f363c32f319931f83ced8da33989"
+    },
+    {
+      "textId": "sn12.35-bilingual",
+      "paragraphCount": 24,
+      "paragraphsSha256": "a8f2e593d572e173b7b368a076a803287c5de2c08e6bb7beff24386bce9a3c9b"
+    },
+    {
+      "textId": "sn12.35-ja-kansai",
+      "paragraphCount": 8,
+      "paragraphsSha256": "235d3af1240d81767eac714caa643ab21b7145d767217325814cd89a4ffb36b2"
+    },
+    {
+      "textId": "sn12.39-bilingual",
+      "paragraphCount": 4,
+      "paragraphsSha256": "480a81b7f7d4418a97523b59eb09430567ff3ac0de45515dd422b32dba42d57c"
+    },
+    {
+      "textId": "sn12.39-ja-kansai",
+      "paragraphCount": 3,
+      "paragraphsSha256": "38963b6ae5d93386eb42f5f711943f6226afea7bf5434015f32a62c5858f08b8"
+    },
+    {
+      "textId": "sn12.51-bilingual",
+      "paragraphCount": 44,
+      "paragraphsSha256": "607468b1a3febbd1941fcf4ec7530108ea0a1e21df4f64c244bf547da269da9c"
+    },
+    {
+      "textId": "sn12.51-ja-kansai",
+      "paragraphCount": 14,
+      "paragraphsSha256": "cb38d3b287e79cecbd8a10d9c7d268874ab2d09f7047fd8bcb56fa3dab15b8f6"
+    },
+    {
+      "textId": "sn12.61-bilingual",
+      "paragraphCount": 8,
+      "paragraphsSha256": "eec2d6f718a65465731be64a1865876011a5a177369295d23b54c1135fa950b0"
+    },
+    {
+      "textId": "sn12.61-ja-kansai",
+      "paragraphCount": 6,
+      "paragraphsSha256": "7a778b2f0d92ef5259b9af3e220c4552f7e5790e16b1dafd721a7011a15dfa94"
+    },
+    {
+      "textId": "sn12.65-bilingual",
+      "paragraphCount": 28,
+      "paragraphsSha256": "cd2888046568dc18fd438726516fcda5eeac9437275b767dbe55bc6c161d6702"
+    },
+    {
+      "textId": "sn12.65-ja-kansai",
+      "paragraphCount": 8,
+      "paragraphsSha256": "198dd4d4ecb2555c8c85e0687f9d7dbb9e652b5c63e863dc408b8f87460b0de6"
+    },
+    {
+      "textId": "sn12.66-bilingual",
+      "paragraphCount": 37,
+      "paragraphsSha256": "92e1d29150eb88afeb6845825ad51b75d5a24720999e52b7d2e514ebade61198"
+    },
+    {
+      "textId": "sn12.66-ja-kansai",
+      "paragraphCount": 14,
+      "paragraphsSha256": "2eb2c2f9f77512ba01f03b43a15ff08f8d69fd94057a4b1a56f55644850819fd"
+    },
+    {
+      "textId": "sn14.9-bilingual",
+      "paragraphCount": 8,
+      "paragraphsSha256": "d628b2a92d8d34b55818ac984f0d8a7001120bffdceb102acb977903184ff6fe"
+    },
+    {
+      "textId": "sn14.9-ja-kansai",
+      "paragraphCount": 4,
+      "paragraphsSha256": "ca12cdb329ea0b28ec6fc152b8eda25268b605dc6be4b7edb1c639b3afb5de66"
+    },
+    {
+      "textId": "sn22.105-bilingual",
+      "paragraphCount": 6,
+      "paragraphsSha256": "dd735ec4bacfa1756bf9d71c15fe52e249c01d1efcb5e5bb1e23ce9cc38957bc"
+    },
+    {
+      "textId": "sn22.105-ja-kansai",
+      "paragraphCount": 1,
+      "paragraphsSha256": "3bea5a2fdb05cb3ab7f0299eb1b36524841f2d08a39be039eb9642dd6ce3a4ed"
+    },
+    {
+      "textId": "sn22.47-bilingual",
+      "paragraphCount": 7,
+      "paragraphsSha256": "f6c077fe2acd7fb4b57094ceb787aedb5973de42d274362f9e6b71f15d7c8644"
+    },
+    {
+      "textId": "sn22.47-ja-kansai",
+      "paragraphCount": 3,
+      "paragraphsSha256": "9d520b70f9511b19c8a9060087f7733cf0bb1705a61d3c10fce33425b7cbbb36"
+    },
+    {
+      "textId": "sn22.48-bilingual",
+      "paragraphCount": 10,
+      "paragraphsSha256": "885e99f0512f57a0bde8133fe597945b1abbacc97efdc1fba8494c3dfa740dc8"
+    },
+    {
+      "textId": "sn22.48-ja-kansai",
+      "paragraphCount": 2,
+      "paragraphsSha256": "d971c0747e2f93d3423bd87ec904ea047110a1df1f80ae07293869ccf7a32d98"
+    },
+    {
+      "textId": "sn22.56-bilingual",
+      "paragraphCount": 30,
+      "paragraphsSha256": "4f8874134d8a9b3271c090921784e8e1de1da033669d5a47a1ba34635afb6036"
+    },
+    {
+      "textId": "sn22.56-ja-kansai",
+      "paragraphCount": 15,
+      "paragraphsSha256": "fdb5545e8bc9b548aab4b92210fe2b23e158d552eb8ba5c52994129c97f1550e"
+    },
+    {
+      "textId": "sn22.79-bilingual",
+      "paragraphCount": 42,
+      "paragraphsSha256": "ba0b2452b6a24446ca90043de18dd8ce52004e5de5df83cd867ac30907f17ec8"
+    },
+    {
+      "textId": "sn22.79-ja-kansai",
+      "paragraphCount": 15,
+      "paragraphsSha256": "4d86b7d98944262e0a08faf4899bf81b22639a148d034092902383d697baf37d"
+    },
+    {
+      "textId": "sn22.82-bilingual",
+      "paragraphCount": 59,
+      "paragraphsSha256": "9ed7267d17720bce2099bb52870df0780b2cb9614b5b76f09c328bf6272f6624"
+    },
+    {
+      "textId": "sn22.82-ja-kansai",
+      "paragraphCount": 18,
+      "paragraphsSha256": "cee713f0c1a75acdce4e9973115d99dc73d0ab00064568c1129922672dac8013"
+    },
+    {
+      "textId": "sn22.90-bilingual",
+      "paragraphCount": 21,
+      "paragraphsSha256": "51194b60a9ef8be71acbcdc77f788182cfbb24ca5ded1a76b6279ee490e791c2"
+    },
+    {
+      "textId": "sn22.90-ja-kansai",
+      "paragraphCount": 10,
+      "paragraphsSha256": "2064ed5dd30979c9ce48777e068aaead5846a3253a3774fe4345e7fc314ce83b"
+    },
+    {
+      "textId": "sn22.91-bilingual",
+      "paragraphCount": 6,
+      "paragraphsSha256": "25c921d4f2e54aa55c2eecad62f81d7228dce8b261baf8ce67f1d1439e92d351"
+    },
+    {
+      "textId": "sn22.91-ja-kansai",
+      "paragraphCount": 2,
+      "paragraphsSha256": "ea97432ec3d6d94b89d433cca89787ed662c81b92fa92a212c17a0ccd7d3091d"
+    },
+    {
+      "textId": "sn22.99-bilingual",
+      "paragraphCount": 9,
+      "paragraphsSha256": "7b6a1bd210e246ad97619f32a3a7a7609aeafd89a0fd1f5f6d855e54d0643641"
+    },
+    {
+      "textId": "sn22.99-ja-kansai",
+      "paragraphCount": 3,
+      "paragraphsSha256": "75dd3bfca425df8cc1218cd7095a0138d3cebdc507630153388f016ed9682a3d"
+    },
+    {
+      "textId": "sn35.230-bilingual",
+      "paragraphCount": 5,
+      "paragraphsSha256": "5093becdf8739425166c6f36f06e4f33b12a2617527040e3b8ee4c5e5b0b10c5"
+    },
+    {
+      "textId": "sn35.230-ja-kansai",
+      "paragraphCount": 5,
+      "paragraphsSha256": "b1c7dd77c85942f67543d245cfdea1cba319657386ceb97b476e983e2f8d44ea"
+    },
+    {
+      "textId": "sn35.232-bilingual",
+      "paragraphCount": 16,
+      "paragraphsSha256": "623cc105169253f35f560c1d0bccb3142d8d9ff2d1beb339d13df53826beb7c0"
+    },
+    {
+      "textId": "sn35.232-ja-kansai",
+      "paragraphCount": 11,
+      "paragraphsSha256": "b51aa0bc1834e87a0ef14baf4367308ec712cc1fdd78661f72fe2a2498018720"
+    },
+    {
+      "textId": "sn35.235-bilingual",
+      "paragraphCount": 21,
+      "paragraphsSha256": "b294778a2a271f5945e323821b5ed9e63fbaec4a93a5bdfc16369b3d47850150"
+    },
+    {
+      "textId": "sn35.235-ja-kansai",
+      "paragraphCount": 13,
+      "paragraphsSha256": "1a5bf170473ca22848b0f540fafb15b3f088655d1eecc3ed8e3baf3c063a9af8"
+    },
+    {
+      "textId": "sn36.3-bilingual",
+      "paragraphCount": 8,
+      "paragraphsSha256": "e5b25658c200bf60b13e21a00189c8070ac677a9278d7a5901b511f475f72f7d"
+    },
+    {
+      "textId": "sn36.3-ja-kansai",
+      "paragraphCount": 7,
+      "paragraphsSha256": "422eef4da36daa5ed1a6cae433c50d74bf54b550bdb18907c77f5030b4310d27"
+    },
+    {
+      "textId": "sn36.31-bilingual",
+      "paragraphCount": 17,
+      "paragraphsSha256": "9b4b520a375e4b827cdcfb060881a260aa884f571de2db86e17a4f9eea68c9a7"
+    },
+    {
+      "textId": "sn36.31-ja-kansai",
+      "paragraphCount": 16,
+      "paragraphsSha256": "65166ca6940abe0f1c33cc12e9d3c9d548929ddafa65dc1d5bd00472c850e74d"
+    },
+    {
+      "textId": "sn38.16-bilingual",
+      "paragraphCount": 11,
+      "paragraphsSha256": "03aa3639d3a507b644a318b145b69a0744b00843bf71f2adc50d50c96e5bedae"
+    },
+    {
+      "textId": "sn38.16-ja-kansai",
+      "paragraphCount": 4,
+      "paragraphsSha256": "14bd264360d23c78101a6f9193c21ba812f637fa829d03ed600385b9e9ccd1d9"
+    },
+    {
+      "textId": "sn45.1-bilingual",
+      "paragraphCount": 9,
+      "paragraphsSha256": "b591b5e0a59270d15935b63e693b1778e30b5cf1d01c409a38eccc6194af0708"
+    },
+    {
+      "textId": "sn45.1-ja-kansai",
+      "paragraphCount": 3,
+      "paragraphsSha256": "eab26311ab95e5a6d827965ab6dedf115c3d3cb80471ea2991f7416bf0381ae4"
+    },
+    {
+      "textId": "sn45.21-bilingual",
+      "paragraphCount": 3,
+      "paragraphsSha256": "efc2858862c1bdd13ed41b126ecd8ff83347ec0efbe534ee4590b04c39e6ea78"
+    },
+    {
+      "textId": "sn45.21-ja-kansai",
+      "paragraphCount": 1,
+      "paragraphsSha256": "e5ceee3a622e1c6a13091aa8f5d46969bbf5a5a3142087538f6e29a689de0aaa"
+    },
+    {
+      "textId": "sn45.34-bilingual",
+      "paragraphCount": 4,
+      "paragraphsSha256": "cdafb580ca818e40d011c5d6f08939bfcc34e97cf06bc4a5aa383a1cd1ccab54"
+    },
+    {
+      "textId": "sn45.34-ja-kansai",
+      "paragraphCount": 8,
+      "paragraphsSha256": "324f4ef0bbd0f934eeb19081f3a66142bfdb62f66f86f85a7df3b842af8ee507"
+    },
+    {
+      "textId": "sn46.51-bilingual",
+      "paragraphCount": 26,
+      "paragraphsSha256": "7f64fac8ab5cc6f0bd174aa16f80682027739fd525b1e2d36ae4ebc6085f3445"
+    },
+    {
+      "textId": "sn46.51-ja-kansai",
+      "paragraphCount": 24,
+      "paragraphsSha256": "ec5dfb508453fe411195a59a9efff009712e62c0295755c369a86ea9c158323e"
+    },
+    {
+      "textId": "sn46.52-bilingual",
+      "paragraphCount": 26,
+      "paragraphsSha256": "e1cbb78140d1dbc5fb4702bbe5d2b82d662efca6c720d2b274a8a3d9db070e26"
+    },
+    {
+      "textId": "sn46.52-ja-kansai",
+      "paragraphCount": 16,
+      "paragraphsSha256": "d337a7f69c9e8e2c06077ce9a85d340c50e4c19255c907fc7f569df970771977"
+    },
+    {
+      "textId": "sn46.53-bilingual",
+      "paragraphCount": 17,
+      "paragraphsSha256": "4045c139b4a00dd9f6c777da4a43bcf6c94518bfd8e69b2eb267bf7202579ea7"
+    },
+    {
+      "textId": "sn46.53-ja-kansai",
+      "paragraphCount": 15,
+      "paragraphsSha256": "454a168a2076f6edb53684d81b6e5360a69d59083bbbb0e6fe3c7e5f27ad0bf0"
+    },
+    {
+      "textId": "sn46.55-bilingual",
+      "paragraphCount": 28,
+      "paragraphsSha256": "ef55ab2ac1b82925f7634720a6df86d6811939824a80167df0bd34f5d54a99ab"
+    },
+    {
+      "textId": "sn46.55-ja-kansai",
+      "paragraphCount": 23,
+      "paragraphsSha256": "3b49338c00a4173c7dad2cc24e6fba61d99d81c2d073c0380717e1df757b1750"
+    },
+    {
+      "textId": "sn47.4-bilingual",
+      "paragraphCount": 7,
+      "paragraphsSha256": "11a4852e712668bde7b958c70b6aaa0721104d436e3f10dabd565f358bc7fc71"
+    },
+    {
+      "textId": "sn47.4-ja-kansai",
+      "paragraphCount": 4,
+      "paragraphsSha256": "2b55b0d119fd27d8f455574a8e9160945764b0753efe1fbd68a6921e1a39cea5"
+    },
+    {
+      "textId": "sn48.10-bilingual",
+      "paragraphCount": 13,
+      "paragraphsSha256": "3056a8c87729880a9ecc8598cf9e79072bbe98009c9b152cfa1a4c707e8f39b4"
+    },
+    {
+      "textId": "sn48.10-ja-kansai",
+      "paragraphCount": 8,
+      "paragraphsSha256": "fed192f53b64a968d366194b5bbfc79713c86fedd66a7a3fc96a14662edc1269"
+    },
+    {
+      "textId": "sn48.43-bilingual",
+      "paragraphCount": 11,
+      "paragraphsSha256": "e3ada74259ff95d71e73d86bb9a3645b0cd797ffbdbad2adcc35915904831af4"
+    },
+    {
+      "textId": "sn48.43-ja-kansai",
+      "paragraphCount": 5,
+      "paragraphsSha256": "a44bf851fc0473053100c396bf637d3a82c922225ed82df0ae1a1cf16b2bd75a"
+    },
+    {
+      "textId": "sn48.52-bilingual",
+      "paragraphCount": 7,
+      "paragraphsSha256": "70619786a4789abe27539758348a183e0b8a55146f32d694f4e4098aa95f0086"
+    },
+    {
+      "textId": "sn48.52-ja-kansai",
+      "paragraphCount": 3,
+      "paragraphsSha256": "6912488787656c5ba97d0efd741559d40f9f1cc203519155c57687585f4a799a"
+    },
+    {
+      "textId": "sn48.8-bilingual",
+      "paragraphCount": 7,
+      "paragraphsSha256": "64513fa4bed30a7f540704cd89d3f4f436ec5ba2ead4635589e8d77ac8840657"
+    },
+    {
+      "textId": "sn48.8-ja-kansai",
+      "paragraphCount": 1,
+      "paragraphsSha256": "8b6ef751ea5cc16525456524cee4f3d4355db930dd0c525b1b5cf3b08e374594"
+    },
+    {
+      "textId": "sn49.1-12-bilingual",
+      "paragraphCount": 7,
+      "paragraphsSha256": "06e4e97107a794fb9e2bca7520736a994f17b061433a31ea05ea97917679987b"
+    },
+    {
+      "textId": "sn49.1-12-ja-kansai",
+      "paragraphCount": 5,
+      "paragraphsSha256": "0fd4d8f1058ec33aafc2eb42151bfbf3b4e971c14b224fabc4cc7f3c8db7e6c9"
+    },
+    {
+      "textId": "sn49.23-34-bilingual",
+      "paragraphCount": 3,
+      "paragraphsSha256": "779655613ff7456afa3cb43e5560422df8e88be04b2e2fe74029d808500a56ae"
+    },
+    {
+      "textId": "sn49.23-34-ja-kansai",
+      "paragraphCount": 4,
+      "paragraphsSha256": "89cf20d89983fd5df240d8f227ab4a317f610b6b449fa7e14fefc42f74288af0"
+    },
+    {
+      "textId": "sn51.11-bilingual",
+      "paragraphCount": 11,
+      "paragraphsSha256": "229671c83e1e88f57f9d072d0aa266fa84812f81687d4d6ae83dea7557b94e60"
+    },
+    {
+      "textId": "sn51.11-ja-kansai",
+      "paragraphCount": 10,
+      "paragraphsSha256": "ebd427dcfe843c633283f5a400fd9c73c292d7c2b1fcb5565208dd5760135415"
+    },
+    {
+      "textId": "sn51.13-bilingual",
+      "paragraphCount": 12,
+      "paragraphsSha256": "5ef5d93282f84ad4e06b7e920f2d1b1664cbb6343c4963f469d1678c51984e0a"
+    },
+    {
+      "textId": "sn51.13-ja-kansai",
+      "paragraphCount": 4,
+      "paragraphsSha256": "a09b1012252f00d8700a7078267caa744a1c0bc2455c81fcee0eff894b0859fa"
+    },
+    {
+      "textId": "sn51.15-bilingual",
+      "paragraphCount": 22,
+      "paragraphsSha256": "a59a7d54cd83923f3e22eac97155f85f3ababa5337d749aed9a7f9587376618c"
+    },
+    {
+      "textId": "sn51.15-ja-kansai",
+      "paragraphCount": 6,
+      "paragraphsSha256": "683e6b5fda38d9096b2612ab0c112c821e5ed756c1faf8f8d9f8a4bd13f3156c"
+    },
+    {
+      "textId": "sn51.20-bilingual",
+      "paragraphCount": 22,
+      "paragraphsSha256": "59ee4bcc6cf7489ee44d8557ae30b7ca2cc7632ae5253e204ca89bbc4ea69cbc"
+    },
+    {
+      "textId": "sn51.20-ja-kansai",
+      "paragraphCount": 27,
+      "paragraphsSha256": "52f969b5633be99d69e57198a91e2e7ce827a0fcdb872f19b6b88040b6357200"
+    },
+    {
+      "textId": "sn51.22-bilingual",
+      "paragraphCount": 12,
+      "paragraphsSha256": "64e197b88d83b0fe29b6495d8d5eee44ae140fa678c629eaf58f614bb7bf4131"
+    },
+    {
+      "textId": "sn51.22-ja-kansai",
+      "paragraphCount": 6,
+      "paragraphsSha256": "fa5ed52cca1dc1d65ec3594bedf3a45ad455c8f270cc547510e122e37ca2cb3a"
+    },
+    {
+      "textId": "sn54.13-bilingual",
+      "paragraphCount": 27,
+      "paragraphsSha256": "78963109c8b7debfc0e1221aedca26aa45594686b3ace74f41c6e75e5d56e2cd"
+    },
+    {
+      "textId": "sn54.13-ja-kansai",
+      "paragraphCount": 18,
+      "paragraphsSha256": "3144651c60f6939c589f857fd68e7a5ebdf477b05a7f595355cb61c590905c10"
+    },
+    {
+      "textId": "sn55.1-bilingual",
+      "paragraphCount": 10,
+      "paragraphsSha256": "0c70f1496813e7ead21b5b6df88eae7485a8416100e0c50dce4a7ca4962fd59c"
+    },
+    {
+      "textId": "sn55.1-ja-kansai",
+      "paragraphCount": 2,
+      "paragraphsSha256": "c4d68fb8151396698f37f35af48fbf716116c7e8c82afc6c469405a1127bb4bb"
+    },
+    {
+      "textId": "sn55.5-bilingual",
+      "paragraphCount": 10,
+      "paragraphsSha256": "100fa2fbc5c7c3a9da355f7d6efefbf31a451caf8e7dc7b3c94fb12967fe7f0c"
+    },
+    {
+      "textId": "sn55.5-ja-kansai",
+      "paragraphCount": 3,
+      "paragraphsSha256": "6a8d72f77847a6e648559ed5b193dc8231a6efcf299fed7774f3eeff0a85d25e"
+    },
+    {
+      "textId": "sn56.11-bilingual",
+      "paragraphCount": 34,
+      "paragraphsSha256": "389ebeeef21a21356a324d2a25f44dc3cba057def22e9d80e9289cbb19140e68"
+    },
+    {
+      "textId": "sn56.11-ja-kansai",
+      "paragraphCount": 13,
+      "paragraphsSha256": "a3fd8172407e72d91e6ea9d6e347ce7d42bd6a4ad963422a3401a56f27a61352"
+    },
+    {
+      "textId": "sn56.21-bilingual",
+      "paragraphCount": 7,
+      "paragraphsSha256": "c3df0ba2c5be7ddc91ad9ca843b2fb778c615ef7f68f0b00f0c31b304292c124"
+    },
+    {
+      "textId": "sn56.21-ja-kansai",
+      "paragraphCount": 6,
+      "paragraphsSha256": "7d484271f3a22c21d5812a6c8d5c0e1c25687656377c93f3d706da80e2df794e"
+    },
+    {
+      "textId": "t1558+t1542-original",
+      "paragraphCount": 2,
+      "paragraphsSha256": "7644dadf8db5ce99dbd31d2955ce00bd6714904f010ef236630550deb4b34efd"
+    },
+    {
+      "textId": "t251-original",
+      "paragraphCount": 1,
+      "paragraphsSha256": "507848aec46d64ab261e1d4a62c57da8a043be0ab37741d99c49a0fde9d281a9"
+    },
+    {
+      "textId": "ud1.10-bilingual",
+      "paragraphCount": 24,
+      "paragraphsSha256": "708e5d71eee481162977b11af396e733eda854d4de4e15a660f97029a5788c2c"
+    },
+    {
+      "textId": "ud1.10-ja-kansai",
+      "paragraphCount": 19,
+      "paragraphsSha256": "8041291124aaae93586d33839097536fcc976137ecc3904314e66811ba751bf4"
+    }
+  ]
+}

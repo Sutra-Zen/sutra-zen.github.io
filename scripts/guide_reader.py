@@ -7,7 +7,7 @@ import re
 
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS_PATH = ROOT / 'guide-book-assets.json'
-VERSION = 'guide-reader-20261212-1'
+VERSION = 'guide-reader-20261212-2'
 ASSET_START = '<!-- SZ-GUIDE-READER:ASSETS:START -->'
 ASSET_END = '<!-- SZ-GUIDE-READER:ASSETS:END -->'
 LANGUAGE_START = '<!-- SZ-GUIDE-READER:LANGUAGE:START -->'
