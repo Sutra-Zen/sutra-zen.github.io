@@ -1,0 +1,17 @@
+{
+  "scope": "Local relative file links in the current handoff, final package and screenshots/occlusion indices; remote-provider URLs and anchors excluded.",
+  "linksChecked": 83,
+  "broken": [
+    {
+      "source": "docs/DAILY_HANDOFF_2026-12-12.md",
+      "target": "NEXT_AI_PROMPT.md"
+    }
+  ],
+  "sourceSHA256": {
+    "docs/DAILY_HANDOFF_2026-12-12.md": "e2a9f4cddbac44d167eaeaddd904f2c7dbebb781c819e04c2608bf83c793424f",
+    "docs/NEXT_AI_PROMPT_2026-12-12.md": "079a2dc47575ddad38636c0cc5dc65a896a0ca0c3dd5f7e27149ebffdda4b8ef",
+    "docs/releases/2026-12-12-final/README.md": "c89d519f83ad17abf82b8ca7242c2454a398be7d2a96927778396da4a17f37c7",
+    "docs/reader/SCREENSHOTS.md": "197f332a3de3e6d45c05ac07a5ce99ce935412bc500e5b5580332745509010e8",
+    "docs/sea-water/occlusion-f/README.md": "57bb903f1392fc6104cadc1a21709a6773ca87e8214a47bed0a8dafaac3e2e9e"
+  }
+}

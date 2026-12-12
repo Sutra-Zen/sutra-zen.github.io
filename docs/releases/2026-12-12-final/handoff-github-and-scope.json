@@ -1,0 +1,45 @@
+{
+  "result": "pass",
+  "merge": "f070fa11f519a2dd48dc8645bc94b7833e1c7332",
+  "productBase": "e57e7ebc6a56fca0d629135ab53f7e79889a2eb0",
+  "runtimeFiles": 280,
+  "runtimeBlobsIdentical": true,
+  "documentationOnly": true,
+  "githubDocs": [
+    {
+      "path": "docs/DAILY_HANDOFF_2026-12-12.md",
+      "matchesExactMerge": true,
+      "sha256": "e2a9f4cddbac44d167eaeaddd904f2c7dbebb781c819e04c2608bf83c793424f",
+      "bytes": 99947,
+      "githubURL": "https://github.com/Sutra-Zen/sutra-zen.github.io/blob/f070fa11f519a2dd48dc8645bc94b7833e1c7332/docs/DAILY_HANDOFF_2026-12-12.md"
+    },
+    {
+      "path": "docs/NEXT_AI_PROMPT_2026-12-12.md",
+      "matchesExactMerge": true,
+      "sha256": "079a2dc47575ddad38636c0cc5dc65a896a0ca0c3dd5f7e27149ebffdda4b8ef",
+      "bytes": 14545,
+      "githubURL": "https://github.com/Sutra-Zen/sutra-zen.github.io/blob/f070fa11f519a2dd48dc8645bc94b7833e1c7332/docs/NEXT_AI_PROMPT_2026-12-12.md"
+    },
+    {
+      "path": "docs/HANDOFF.md",
+      "matchesExactMerge": true,
+      "sha256": "0cd83dff6dea47d9508f90e984aaeec2784e5080704805c89f12ab2d60cf7a30",
+      "bytes": 443321,
+      "githubURL": "https://github.com/Sutra-Zen/sutra-zen.github.io/blob/f070fa11f519a2dd48dc8645bc94b7833e1c7332/docs/HANDOFF.md"
+    },
+    {
+      "path": "docs/releases/2026-12-12-final/README.md",
+      "matchesExactMerge": true,
+      "sha256": "c89d519f83ad17abf82b8ca7242c2454a398be7d2a96927778396da4a17f37c7",
+      "bytes": 2777,
+      "githubURL": "https://github.com/Sutra-Zen/sutra-zen.github.io/blob/f070fa11f519a2dd48dc8645bc94b7833e1c7332/docs/releases/2026-12-12-final/README.md"
+    }
+  ],
+  "pages": {
+    "source": {
+      "branch": "main",
+      "path": "/"
+    },
+    "build_type": "legacy"
+  }
+}

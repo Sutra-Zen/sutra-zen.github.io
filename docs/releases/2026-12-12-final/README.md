@@ -17,3 +17,9 @@
 ## 歷史發現保持
 
 PR198正常TLS通過但公開直接語言返回發現由PR199修正；PR201功能／進港通過但近港合成發現由PR202修正。D19原生報告、E原公開畫面、測試harness預載取消及立即focus判斷失敗均保留，不回寫成通過。原被否決的remote-v3不啟用；實際仍用原remote-v2。所有既有圖片及失敗候選保留。
+
+## 交接文件正式驗證
+
+[PR203發布收據](post-handoff-verification.json)：Pages49007462388成功、282正常TLS、4個GitHub交接來源與exact merge相同，280產品檔與PR202完全相同；另以手機尺寸實際由遊戲封面進讀經、選題、開經，正文可讀且遊戲存檔保持。
+
+最後相對連結檢查另發現本日交接深處仍指向舊NEXT_AI_PROMPT.md檔名，已改連目前日期檔；[原檢查發現](relative-links-before-correction.json)與[修正後檢查](relative-links.json)分別保留。這個入口連結修正及驗證收據不改產品程式。
