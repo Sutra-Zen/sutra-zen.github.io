@@ -79,6 +79,37 @@ let current = 0;
 let currentWideKey = '';
 let currentWideSceneKey = '';
 let currentImageRatio = 1.5;
+let bodyCaptionParentObserver = null;
+
+function syncBodyCaptionClearance() {
+  let active = false;
+  try {
+    active = parent !== window && parent.document.getElementById('ag-reader-frame')?.contentWindow === window &&
+      parent.document.body.dataset.pure !== 'true' && currentWideSceneKey === 'body' && !wideArt.hidden;
+  } catch {}
+  if (document.body.hasAttribute('data-six-body-caption-clearance') !== active) {
+    document.body.toggleAttribute('data-six-body-caption-clearance', active);
+  }
+}
+
+function watchBodyCaptionClearance() {
+  bodyCaptionParentObserver?.disconnect();
+  bodyCaptionParentObserver = null;
+  try {
+    if (parent !== window && parent.document.getElementById('ag-reader-frame')?.contentWindow === window) {
+      bodyCaptionParentObserver = new MutationObserver(syncBodyCaptionClearance);
+      bodyCaptionParentObserver.observe(parent.document.body, { attributes: true, attributeFilter: ['data-pure'] });
+    }
+  } catch {}
+  syncBodyCaptionClearance();
+}
+window.addEventListener('pageshow', watchBodyCaptionClearance);
+window.addEventListener('pagehide', () => {
+  bodyCaptionParentObserver?.disconnect();
+  bodyCaptionParentObserver = null;
+  document.body.removeAttribute('data-six-body-caption-clearance');
+});
+watchBodyCaptionClearance();
 
 function makeCaptionLine(line) {
   const paragraph = document.createElement('p');
@@ -170,7 +201,7 @@ function applyTeachingArtLayout(sceneKey, visible) {
     delete label.dataset.teachingArtLayout;
     delete label.dataset.teachingArtTone;
     if (!canDerive) continue;
-    const layout = i18n.getTeachingArtLayout(sceneKey, label.dataset.sourceLabel);
+    const layout = i18n.getTeachingArtLayout(sceneKey, label.dataset.sourceLabel, activeLang);
     if (!layout || !Number.isFinite(layout.x) || !Number.isFinite(layout.y) ||
         layout.x < 0 || layout.x > 100 || layout.y < 0 || layout.y > 100) continue;
     label.style.left = `${layout.x}%`;
@@ -181,6 +212,7 @@ function applyTeachingArtLayout(sceneKey, visible) {
 }
 
 function renderSceneArtLabels(sceneKey, visible) {
+  syncBodyCaptionClearance();
   applyTeachingArtLayout(sceneKey, visible);
   if (!artSceneLabels) return;
   const items = visible && sceneKey && i18n ? i18n.getSceneArtLabels(sceneKey, activeLang) : [];
@@ -310,6 +342,7 @@ function syncWideArtForCurrentImage(imageName, ratio) {
   currentImageRatio = ratio || 1.5;
   const hasArt = !artFrame.hidden && Boolean(imageName);
   const wideSrc = hasArt ? i18n.getWideSrc(imageName) : '';
+  window.SutraZenWideArtwork.expect(wideArt,wideSrc,{scene:scenePanel,lang:activeLang,retry:()=>syncWideArtForCurrentImage(currentWideSceneKey,currentImageRatio)});
   currentWideSceneKey = imageName ? imageName.split('.')[0] : '';
   const scale = i18n.getWideScale?.(imageName, currentImageRatio) || 2612 / (1080 * currentImageRatio);
   wideArt.dataset.wideScale = String(scale);
@@ -322,7 +355,7 @@ function syncWideArtForCurrentImage(imageName, ratio) {
   if (wideArt.getAttribute('src') !== wideSrc) {
     clearWideArt();
     wideArt.src = wideSrc;
-    // The original remains visible while a clean plate is pending.
+    // Only the approved decoded wide plate is allowed to paint.
   } else if (wideArt.complete && wideArt.naturalWidth > 0) {
     wideArt.hidden = false;
     scenePanel.classList.add('has-wide-art');
@@ -394,7 +427,7 @@ function showPage(index) {
   if (scene.image) {
     const image = previewImages[scene.image];
     art.alt = scene.alt;
-    if (art.getAttribute('src') !== image) art.src = image;
+    window.SutraZenWideArtwork.useGeometry(art, image, scene.ratio || 1.5);
   }
   syncWideArtForCurrentImage(scene.image || '', scene.ratio || 1.5);
   page.classList.toggle('text-scene', !scene.image);
@@ -441,7 +474,7 @@ function showPage(index) {
   const upcoming = localizedScenes[entry.sceneIndex + 1]?.image;
   if (upcoming && !warmed.has(upcoming)) {
     warmed.add(upcoming);
-    if (previewImages[upcoming]) new Image().src = previewImages[upcoming];
+
     const upcomingWide = i18n?.getWideSrc?.(upcoming);
     if (upcomingWide) new Image().src = upcomingWide;
   }

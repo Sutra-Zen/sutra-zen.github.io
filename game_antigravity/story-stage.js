@@ -36,10 +36,10 @@ export const STORY_STAGE_MAP = Object.freeze({
   'twelve-links.picnic-craving.01': { act: 'picnic', state: 'memory', label: '回想六處湖畔野餐桌：從欣賞到非要不可的一念' },
 
   // Act 4: Mindfulness pavilion path (Sloth & Restlessness)
-  'mindfulness.aside-sloth.01': { act: 'sloth', state: 'dozing', label: '四念處亭前：惛沉靠著石徑打盹' },
-  'mindfulness.gate-sloth-reply.01': { act: 'sloth', state: 'dozing', label: '四念處亭前：惛沉迷迷糊糊打瞌睡' },
-  'mindfulness.aside-restlessness.01': { act: 'restless', state: 'pacing', label: '四念處亭前：掉悔焦慮踱步、反覆懊惱昨天' },
-  'mindfulness.aside-restlessness.02': { act: 'restless', state: 'oblivious', label: '四念處亭前：掉悔忙著重演往事，沒發現小貓走過' },
+  'mindfulness.aside-sloth.01': { act: 'sloth', state: 'dozing', label: '四念處綠洲：惛沉靠著石徑打盹' },
+  'mindfulness.gate-sloth-reply.01': { act: 'sloth', state: 'dozing', label: '四念處綠洲：惛沉迷迷糊糊打瞌睡' },
+  'mindfulness.aside-restlessness.01': { act: 'restless', state: 'pacing', label: '四念處綠洲：掉悔焦慮踱步、反覆懊惱昨天' },
+  'mindfulness.aside-restlessness.02': { act: 'restless', state: 'oblivious', label: '四念處綠洲：掉悔忙著重演往事，沒發現小貓走過' },
 
   // Act 5: Anapana bamboo entrance (Sloth whisper & wake-up splash)
   'anapana.enter.02': { act: 'bamboo-sloth', state: 'drowsy', label: '止觀竹林入口：睡意漸濃' },
@@ -50,7 +50,7 @@ export const STORY_STAGE_MAP = Object.freeze({
   'four-truths.exit.02': { act: 'mara', state: 'watch', label: '波旬隔霧遠望小貓' },
   'mindfulness.mara-brake.01': { act: 'mara', state: 'shock', label: '波旬震驚小貓看破貪欲與瞋恚' },
   'four-jhanas.mara-brake.01': { act: 'mara', state: 'shock', label: '波旬見小貓心入平靜、連煞車都用不著' },
-  'four-fruits-ten-fetters.ending-mara.01': { act: 'mara', state: 'approach', label: '波旬現身於滅諦山花園' },
+  'four-fruits-ten-fetters.ending-mara.01': { act: 'mara', state: 'approach', label: '波旬現身於滅諦山花海' },
 });
 
 let assetsWarmed = false;

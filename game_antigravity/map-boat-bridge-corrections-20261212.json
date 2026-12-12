@@ -1,0 +1,557 @@
+{
+  "schema": 1,
+  "date": "2026-12-12T10:42:19.980114+00:00",
+  "scope": "game_antigravity only: remove the baked near-bank canopy vessel left of Four Purities pavilion and restrict Wisdom waterfall walking feet to visible timber tread plus dry bridgeheads. No game25D/play/source artwork, reader, progression, save schema, narrative or vehicle model change.",
+  "baselineCommit": "65dc7109ac0473cdc20c10a0dac3d20d1a6775f1",
+  "parents": {
+    "game_antigravity/world.js": {
+      "sha256": "9c3c0a349349bde64dbae04fa82809a92ad84fcdbbcb47eff8b8d09f084aa4a7",
+      "bytes": 105011
+    },
+    "game_antigravity/terrain-patch.js": {
+      "sha256": "12f040b95bbfb644d05d007e8a7727ed6cec46d5f8168a4ed223f7308ecd696d",
+      "bytes": 13626
+    },
+    "game_antigravity/assets/webp/prepared/regions-fjord.70173cee5a6e8c9e.webp": {
+      "sha256": "e65983117365cd9f09010c35ca90c339c0e184ac1acf087f0f7c5762d78c744d",
+      "bytes": 562182
+    },
+    "game_antigravity/assets/wisdom-narrow-bridge-patch.png": {
+      "sha256": "f9a9b3d7c44f8f792bf6e272e03a7ab9c88fa5d5ff300eb81afb66cc7cc80918",
+      "bytes": 250826
+    }
+  },
+  "boatRepair": {
+    "kind": "Additive RGBA local painting patch; matching near boat is not a separate sprite and has no matching canonical foreground occluder. Existing distant sailing-boat retirement is unchanged.",
+    "source": "game_antigravity/assets/webp/prepared/regions-fjord.70173cee5a6e8c9e.webp",
+    "sourceNativeDimensions": [
+      1671,
+      941
+    ],
+    "sourceCropXYWH": [
+      810,
+      345,
+      270,
+      220
+    ],
+    "coordinateTransform": {
+      "sourceScale": 1.25,
+      "atlasOffset": [
+        320,
+        1800
+      ]
+    },
+    "delivery": {
+      "path": "game_antigravity/assets/fjord-near-canopy-boat-removal.png",
+      "sha256": "7db32abf83d86db2c3fdb0fd82a10a4d4c514aeb0835892bf799da85c6baa32e",
+      "dimensions": [
+        270,
+        220
+      ],
+      "bytes": 127809,
+      "atlasRectXYWH": [
+        1332.5,
+        2231.25,
+        337.5,
+        275
+      ],
+      "copies": [
+        "live .continuous-art",
+        "overview .continuous-art.map-copy"
+      ],
+      "zIndex": 2
+    },
+    "generation": {
+      "tool": "image_gen.imagegen",
+      "referenceCropSHA256": "7d805a1128e63c18524774288a4fbc45f40a223d961d2cf0652b95d264947686",
+      "rawToolOutputBasename": "exec-ed576311-df60-4f3f-bfc6-3e220e67a82b.png",
+      "nativeSHA256": "661ba379b86d4abca95cec00096524b1da7aa3cf8f934bed68f0a3e4d8836965",
+      "nativeDimensions": [
+        1390,
+        1132
+      ],
+      "nativeRetention": "Original generated native retained under generated_images; no redundant native copy.",
+      "transparentBackground": false,
+      "prompt": {
+        "artifact": "external-artifact:aggregates-labels-tone-20261212/map-boat-bridge/boat-removal.prompt.txt",
+        "sha256": "71d6a953b972f60736e4d970b5b7ef3008faf8a9671435e3ec4ca77d36b901b2"
+      }
+    },
+    "normalization": "Full1390x1132 native resized once with Lanczos to270x220; documented water-only per-channel affine color matching; no source architecture blurred. Authored boat/reflection alpha with water-only edge blending and fixed pier/quay/post exclusion holes. PNG32 lossless; no JPEG re-encoding.",
+    "mask": {
+      "sourceCropXYWH": [
+        810,
+        345,
+        270,
+        220
+      ],
+      "atlasRect": [
+        1332.5,
+        2231.25,
+        337.5,
+        275
+      ],
+      "boatPolygon": [
+        [
+          48,
+          47
+        ],
+        [
+          65,
+          41
+        ],
+        [
+          92,
+          39
+        ],
+        [
+          126,
+          45
+        ],
+        [
+          159,
+          49
+        ],
+        [
+          177,
+          57
+        ],
+        [
+          190,
+          71
+        ],
+        [
+          189,
+          95
+        ],
+        [
+          194,
+          107
+        ],
+        [
+          189,
+          123
+        ],
+        [
+          174,
+          132
+        ],
+        [
+          140,
+          137
+        ],
+        [
+          117,
+          138
+        ],
+        [
+          105,
+          145
+        ],
+        [
+          106,
+          160
+        ],
+        [
+          96,
+          176
+        ],
+        [
+          77,
+          181
+        ],
+        [
+          56,
+          172
+        ],
+        [
+          43,
+          154
+        ],
+        [
+          46,
+          132
+        ],
+        [
+          47,
+          120
+        ],
+        [
+          39,
+          104
+        ],
+        [
+          38,
+          84
+        ],
+        [
+          43,
+          69
+        ]
+      ],
+      "reflectionPolygon": [
+        [
+          44,
+          128
+        ],
+        [
+          66,
+          133
+        ],
+        [
+          101,
+          140
+        ],
+        [
+          107,
+          155
+        ],
+        [
+          95,
+          175
+        ],
+        [
+          74,
+          188
+        ],
+        [
+          70,
+          199
+        ],
+        [
+          54,
+          202
+        ],
+        [
+          45,
+          194
+        ],
+        [
+          38,
+          173
+        ],
+        [
+          40,
+          150
+        ]
+      ],
+      "originalObjectExclusionPolygons": [
+        [
+          [
+            110,
+            144
+          ],
+          [
+            113,
+            137
+          ],
+          [
+            125,
+            133
+          ],
+          [
+            132,
+            130
+          ],
+          [
+            146,
+            129
+          ],
+          [
+            162,
+            125
+          ],
+          [
+            179,
+            122
+          ],
+          [
+            199,
+            115
+          ],
+          [
+            220,
+            108
+          ],
+          [
+            240,
+            102
+          ],
+          [
+            270,
+            94
+          ],
+          [
+            270,
+            220
+          ],
+          [
+            110,
+            220
+          ]
+        ],
+        [
+          [
+            134,
+            118
+          ],
+          [
+            139,
+            116
+          ],
+          [
+            143,
+            118
+          ],
+          [
+            143,
+            131
+          ],
+          [
+            134,
+            134
+          ]
+        ],
+        [
+          [
+            152,
+            115
+          ],
+          [
+            158,
+            113
+          ],
+          [
+            161,
+            115
+          ],
+          [
+            161,
+            129
+          ],
+          [
+            153,
+            132
+          ]
+        ],
+        [
+          [
+            183,
+            110
+          ],
+          [
+            189,
+            108
+          ],
+          [
+            192,
+            111
+          ],
+          [
+            190,
+            122
+          ],
+          [
+            183,
+            123
+          ]
+        ],
+        [
+          [
+            140,
+            120
+          ],
+          [
+            185,
+            111
+          ],
+          [
+            186,
+            115
+          ],
+          [
+            141,
+            124
+          ]
+        ]
+      ],
+      "waterOnlyEdgeBlend": {
+        "dilatePixels": 4,
+        "gaussianSigma": 1.5
+      },
+      "waterColorMatch": {
+        "method": "Affine mean/std from original and generated unobstructed water strips; no blur on architecture.",
+        "red": [
+          0.83071879,
+          4.70808681
+        ],
+        "green": [
+          0.94432759,
+          15.0708661
+        ],
+        "blue": [
+          0.86020692,
+          26.43486883
+        ]
+      },
+      "native": "/workspace/generated_images/exec-ed576311-df60-4f3f-bfc6-3e220e67a82b.png",
+      "delivery": "/workspace/sutrazen-map/game_antigravity/assets/fjord-near-canopy-boat-removal.png",
+      "sha256": "7db32abf83d86db2c3fdb0fd82a10a4d4c514aeb0835892bf799da85c6baa32e"
+    },
+    "artValidation": {
+      "pass": true,
+      "method": "Decode original context and RGBA patch; final alpha matches the authored water-only mask within ImageMagick 8-bit rounding (maximum1). Every composite RGB pixel outside nonzero final alpha is exact to source. Fixed pier/quay/post interiors are explicit alpha0. No source asset is overwritten.",
+      "sourceSHA256": "e65983117365cd9f09010c35ca90c339c0e184ac1acf087f0f7c5762d78c744d",
+      "patchSHA256": "7db32abf83d86db2c3fdb0fd82a10a4d4c514aeb0835892bf799da85c6baa32e",
+      "dimensions": [
+        270,
+        220
+      ],
+      "alphaZeroPixels": 39862,
+      "fullyOpaqueRepairPixels": 15307,
+      "waterEdgeBlendPixels": 4231,
+      "changedCompositePixelsOutsideAlpha": 0,
+      "visualReview": "Personally viewed original context, generated native removal, composited crop, and actual live world before/after. Actual PWA/Safari is not claimed."
+    },
+    "rebuild": {
+      "artifact": "external-artifact:aggregates-labels-tone-20261212/map-boat-bridge/build-boat-patch.py",
+      "sha256": "fbec77b8178d4b27ee36648efb2bbdf27745d28e3fd03b7c3e41c3dbdc9557a8"
+    }
+  },
+  "bridgeRepair": {
+    "sourcePainting": "game_antigravity/assets/wisdom-narrow-bridge-patch.png",
+    "sourceNativeDimensions": [
+      820,
+      140
+    ],
+    "sourceAtlasRectXYWH": [
+      9635,
+      2445,
+      1025,
+      175
+    ],
+    "fixedHeight": 0.95,
+    "footprintCoordinateBasis": "Native source painting; atlas=origin+1.25*native",
+    "supportPolygonNative": [
+      [
+        0,
+        25
+      ],
+      [
+        38,
+        37
+      ],
+      [
+        74,
+        58
+      ],
+      [
+        685,
+        58
+      ],
+      [
+        713,
+        57
+      ],
+      [
+        745,
+        67
+      ],
+      [
+        780,
+        83
+      ],
+      [
+        820,
+        88
+      ],
+      [
+        820,
+        140
+      ],
+      [
+        770,
+        140
+      ],
+      [
+        736,
+        125
+      ],
+      [
+        711,
+        110
+      ],
+      [
+        694,
+        90
+      ],
+      [
+        48,
+        90
+      ],
+      [
+        28,
+        111
+      ],
+      [
+        0,
+        125
+      ]
+    ],
+    "fullFootRule": "Center inside visible footprint and exact minimum world X/Z distance to each edge at least foot radius; projected ellipse uses24pixels/world and sin45. Existing physical/reading locks remain authoritative.",
+    "appliesTo": [
+      "wisdom-continuous-waterfall-wood",
+      "wisdom-wood-west-mouth",
+      "wisdom-wood-east-mouth",
+      "wisdom-waterfall-east-bridgehead"
+    ],
+    "navigation": "Only the obsolete water-side points on wisdom:lake-loop, wisdom:waterfall-observation-bay and wisdom:clear-west-climb are re-registered to y2538 if rejected by this guard. Same IDs, original graph and other routes retained. The existing Six Senses approach is similarly repaired; all ID/book/access/unlocked fields stay original.",
+    "legacyPositionRecovery": "Only a previously supported point now inside the new water exclusion recovers onto nearest valid current bridge support; no progress/completion writes or new storage key."
+  },
+  "validation": {
+    "pass": true,
+    "cpuChecks": 38,
+    "randomFeet": {
+      "accepted": 165,
+      "circumferenceProbes": 10560
+    },
+    "autoPaths": [
+      {
+        "name": "west-east",
+        "method": "authored-time-weighted-route-graph",
+        "routes": [
+          "wisdom:lake-loop"
+        ],
+        "waypoints": 76,
+        "motorFrames": 152
+      },
+      {
+        "name": "east-west",
+        "method": "authored-time-weighted-route-graph",
+        "routes": [
+          "wisdom:lake-loop"
+        ],
+        "waypoints": 75,
+        "motorFrames": 150
+      }
+    ],
+    "actualBrowser": {
+      "engine": "Headless Chromium with CPU SwiftShader, local HTTP; not physical Safari/PWA.",
+      "states": 7,
+      "sourceStable": true,
+      "errors": [],
+      "fixture": "validateCollectionState-approved 14-complete save with all existing story IDs seen; completedCount14 asserted. Isolated QA only, no completion API called.",
+      "coverage": "Actual pointer joystick across the full bridge both directions and north/south water negatives; reproduced old walking on waterfall water; live/overview patch copy decode; player boat before/after; canonical collection storage unchanged by controls.",
+      "oldNorthWaterY": 2505.2778968596917,
+      "newNorthStopY": 2521.909048353206,
+      "newSouthStopY": 2553.9183878580698
+    },
+    "sources": {
+      "game_antigravity/world.js": "a7c0ce9ee9563728ef3d5beba8e363e5032e6831d2a681919a26b799add39100",
+      "game_antigravity/terrain-patch.js": "0fab1b4f769b80524bd740c7832050a636d28e494cf4f787cfa812116614f7e4",
+      "game_antigravity/assets/fjord-near-canopy-boat-removal.png": "7db32abf83d86db2c3fdb0fd82a10a4d4c514aeb0835892bf799da85c6baa32e"
+    },
+    "privateEvidence": "external-artifact:aggregates-labels-tone-20261212/map-boat-bridge",
+    "limitations": "Local Chromium/CPU SwiftShader is not a physical iPad Safari/PWA test. No full-world regression claim."
+  }
+}

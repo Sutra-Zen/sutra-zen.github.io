@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "bookId": "six-senses",
+  "scope": "Nose scene: remove protruding brain stem only, by imagegen-corrected compact brain and matching forehead patch. All other pixels and former art files retained.",
+  "parent": {
+    "path": "six-senses/book/images/wide/nose-eye-style-v3.png",
+    "SHA256": "568da35ad4a16474da0c3c66e4d92d03e0f2db6f7fdcea1a72dfe8b3c45cd76b"
+  },
+  "delivery": {
+    "path": "six-senses/book/images/wide/nose-eye-style-brain-v4.png",
+    "SHA256": "7cf4ad0250b956f6c808b95ff9356202f98e65ae6640ee1c723cb71e09d3ade0",
+    "dimensions": [
+      2612,
+      1080
+    ],
+    "encoding": "lossless PNG"
+  },
+  "referenceCropXYWH": [
+    650,
+    60,
+    300,
+    260
+  ],
+  "imagegenNative": {
+    "path": "/workspace/generated_images/exec-03657d2f-104a-4aa8-9e59-5659dd32dae5.png",
+    "dimensions": [
+      1347,
+      1167
+    ],
+    "SHA256": "f75ad3904052772a0acea0a435b93616d170320e62dc647761abed535fdde174"
+  },
+  "patchProcessing": "Full native crop Lanczos-normalized to300×260; PNG alpha from 36,45 242,45 242,164 143,164 139,198 100,198 99,174 36,174 with1.3px edge on forehead only; Over at650,60 on preservedv3. No global image resize, crop, compression loss or sharpening.",
+  "pixelProtection": {
+    "changedPixels": 29049,
+    "changedPixelsOutsideMask": 0,
+    "totalPixels": 2820960
+  },
+  "requestArtifact": {
+    "path": "external-artifact:aggregates-labels-tone-20261212/nose-brain/request.json",
+    "SHA256": "65c0f46abc27351860bcc564fbe0dc18be6a80a060316e3a33c1c58ad2fe3d54"
+  },
+  "maskSHA256": "edd90a7274ea420848d9ac679f37672ac56f4f33df4b873e173897088f5df54a",
+  "visualReview": "Root inspected generated patch, assembled delivery detail and retained parent; smooth compact lobes, no stalk, eyes/ears unaffected. Runtime scene and4language verification follows batch QA."
+}

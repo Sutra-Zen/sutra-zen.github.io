@@ -1,0 +1,301 @@
+{
+  "schema": 1,
+  "bookId": "five-roots-powers",
+  "revision": "roots-river-20261212-1",
+  "scope": "Open one lower-right river approach that divides around the central island into two continuous upper-left/right channels; retain island-attached rocky shore, five landmarks and traveler kitten. New calmS01/S03 share one file, stormS09 derives from the same calm geography.",
+  "activeSceneDeliveries": {
+    "S01": "five-roots-powers/book/images/wide/S01-river-v2.png",
+    "S03": "five-roots-powers/book/images/wide/S01-river-v2.png",
+    "S09": "five-roots-powers/book/images/wide/S09-river-v2.png"
+  },
+  "allPreviousFilesPreserved": true,
+  "historicalBoundary": "Existing artwork-provenance.json and validation.json remain the published earlier JPEG cohort. This additive receipt is authoritative only for the new riverPNG revision and its bounded focused checks. The layout authoring note pendingpreflight predates the completed proof below and is retained in the exact tested source.",
+  "assets": [
+    {
+      "scenes": [
+        "S01",
+        "S03"
+      ],
+      "delivery": {
+        "path": "five-roots-powers/book/images/wide/S01-river-v2.png",
+        "sha256": "0eb79eae52a742a86e1d830ffb7a0303c63ce76e379551d34171e92e231561a6",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 5880247,
+        "format": "PNG",
+        "encoding": "lossless PNG after whole-frame Lanczos resampling",
+        "pixelSHA256": "e101fac70bedeb31dac6e5fdb043c44d3481efec2b29ae7756cb16a65555060b"
+      },
+      "native": {
+        "sha256": "98e44a0b61836d197b0b53904269480cb871e0341481f5fed60ea074aa5195ad",
+        "dimensions": [
+          1951,
+          806
+        ],
+        "bytes": 3860687,
+        "retainedInOriginalToolLocation": true,
+        "copiedNative": false,
+        "artifact": "external-artifact:generated_images/exec-ce6b2016-4803-4f74-8996-9f2fa173183c.png"
+      },
+      "normalization": {
+        "wholeFrame": true,
+        "crop": null,
+        "additionalSharpening": false,
+        "resampling": "ImageMagick Lanczos to2612x1080!",
+        "encoding": "lossless PNG of the delivered normalized raster",
+        "nativeDimensions": [
+          1951,
+          806
+        ],
+        "deliveryDimensions": [
+          2612,
+          1080
+        ],
+        "disclosure": "1951×806 is the native generated image size; 2612×1080 is the whole-frame Lanczos-resampled delivery size. PNG preserves the delivered raster losslessly; this is not claimed to be native2612 or lossless preservation of the original drawing."
+      },
+      "exactPrompt": "Precise hydrology correction to the FIRST supplied panoramic storybook illustration. Preserve its entire exact 2.42:1 composition, camera angle, scale, existing crisp hand-drawn watercolor/pencil-and-ink style, colors, sunshine and atmosphere. Reference2 is the older original scene only for story/geography context; the first image is the exact selected layout. NO crop, no zoom, no 3D rendering, no new characters, no text, no letters, no numbers, no symbols, no arrows, no physical label plaques. The scene is ONE CENTRAL ISLAND dividing ONE RIVER into TWO CLEAR CHANNELS. The problem is the disconnected giant rocks in the LOWER-RIGHT foreground / middle of the water / outer foreground shore: they look like a DAM blocking the entrance. Remove those obstructions and replace them with coherent open blue river water and natural connected ripples. Specifically clear the broad diagonal water approach from the LOWER-RIGHT edge/foreground (roughly x75–100%, y75–100%) toward the near/front end of the central island. Remove the isolated in-water boulders at lower-right and the chain of outer foreground boulders along the lower-right waterline, so there is an unmistakable wide unblocked incoming reach from the bottom-right. The single incoming foreground river must split naturally at the central island's near/front end: one continuous branch flows around the island's LEFT side toward the UPPER LEFT, the other continuous branch around its RIGHT side toward the UPPER RIGHT. Use flowing watercolor ripples/current alignment and coherent banks to communicate this; DO NOT draw arrows. NO rock bridge/dam/wall across either branch or incoming reach, no disconnected little pools, no extra third channel through the island. IMPORTANT distinction: KEEP the central island's existing rocky shoreline and its island-attached shore boulders in their exact locations! Only remove detached rocks out in the approaching river and the outer foreground/right-bank obstructions. Keep some small plants/reeds only at the extreme outer corners where they cannot close the approach. Preserve all FIVE FIXED STORY LANDMARKS exactly: (1) big glowing broad-canopy meditation tree and adjacent small pool in front-center; (2) roofed wooden lantern/reading platform and waterfall on left; (3) golden stupa and steps upper-center-left; (4) round fenced seedling farm upper-right; (5) long stone stairway and little glowing altar on the right. Keep every landmark, path, flowers, tree roots and natural shoreline intact, and preserve all quiet spaces beside those five landmarks for later four-language HTML labels. Keep the little orange tabby explorer on the LOWER LEFT bank exactly where it is, same yellow raincoat/scarf, backpack/rolled blue mat, blue boots, staff, natural face/ears/tail/paws, not embedded in the bank. Preserve the scene's exact central original-aspect iPad-safe story composition and detailed immersive side wings. Make the edit locally around the lower-right water approach, reconnecting the whole river naturally with no visible seam, blur band or pasted edge. Deliver one fully coherent beautiful clear hand-drawn wide image with no typography.",
+      "selectedReferencePaths": [
+        "five-roots-powers/book/images/wide/S01-wide.jpg",
+        "five-roots-powers/assets/S01.webp"
+      ],
+      "preCallParents": [
+        {
+          "path": "five-roots-powers/book/images/wide/S01-wide.jpg",
+          "SHA256": "ba9fa4e4227e3f645063a383e590389eaa8fb65164fb11d104643cbd6bb7f263"
+        },
+        {
+          "path": "five-roots-powers/assets/S01.webp",
+          "SHA256": "90d0e68d1eb7642dbc327d83542e14f35044d8e9c46fc69d79086d204e4a3096"
+        },
+        {
+          "path": "five-roots-powers/assets/S03.webp",
+          "SHA256": "ab46922ccd6141831c7534361fd7aba1c2ad4478d20d78a4be750fa994ca2bd7"
+        },
+        {
+          "path": "five-roots-powers/assets/S09.webp",
+          "SHA256": "1d6abe13a8ce1b763c7318723b7ab5f2198a394bd57bd871deaebb96b177afc1"
+        }
+      ],
+      "creatorVisualReview": {
+        "selectedNativeFullFrameViewed": true,
+        "notes": "Actual native full image inspected after generation. Detached in-water boulders and the lower-right outer-foreground obstruction row are removed; wide continuous blue water enters the lower-right foreground and remains connected to both clear channels around the island toward upper-left and upper-right. The edit also clears detached left-channel in-water rocks while retaining the island-attached rocky shore. The island perimeter remains complete; all five fixed landmarks, paths, planted farm, little pool, glowing tree roots, porch/book/lantern, stupa and long stairway remain recognizable in the same scene positions. Lower-left traveler kitten remains yellow-coated with blue boots, backpack/roll, staff, natural face/paws/striped tail. No baked words or new physical signs; quiet label sites remain. S01 and S03 intentionally use this same single new file, not two independently generated maps.",
+        "leftChannel": "continuous open water beside island to upper-left",
+        "rightChannel": "continuous open water beside island to upper-right",
+        "foregroundInlet": "broad lower-right continuous water, without the removed rock row",
+        "criticalIslandShore": "attached island rocks retained, no blanket shoreline removal"
+      },
+      "exactPrivateRecord": "external-artifact:artifacts/aggregates-labels-tone-20261212/roots-river/calm-river-provenance.json",
+      "exactPrivateRecordSHA256": "f265a21c24c0706f716f6fbf610d6fba0c3c35bc9d1656708162cf63db6b78cb"
+    },
+    {
+      "scenes": [
+        "S09"
+      ],
+      "delivery": {
+        "path": "five-roots-powers/book/images/wide/S09-river-v2.png",
+        "sha256": "0a5895b4a5f9c3a808a3db66f92d508d7dfb13e9cd83447a2f22168323222622",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 6187677,
+        "format": "PNG",
+        "encoding": "lossless PNG after whole-frame Lanczos resampling",
+        "pixelSHA256": "59afe140bcf1495a2ca84b6c13d8af187329a057a3713aed14d1a4bd2e2d0789"
+      },
+      "native": {
+        "sha256": "183d739afe7eeb0db0fd30c6c29dcefdfc61b59ab737330980fe39b1e728fd3c",
+        "dimensions": [
+          1951,
+          806
+        ],
+        "bytes": 4172491,
+        "retainedInOriginalToolLocation": true,
+        "copiedNative": false,
+        "artifact": "external-artifact:generated_images/exec-875e6aa8-5ea6-4990-8b27-0b33ac14710d.png"
+      },
+      "normalization": {
+        "wholeFrame": true,
+        "crop": null,
+        "additionalSharpening": false,
+        "resampling": "ImageMagick Lanczos to2612x1080!",
+        "encoding": "lossless PNG of the delivered normalized raster",
+        "nativeDimensions": [
+          1951,
+          806
+        ],
+        "deliveryDimensions": [
+          2612,
+          1080
+        ],
+        "disclosure": "1951×806 is the native generated image size; 2612×1080 is the whole-frame Lanczos-resampled delivery size. PNG preserves the delivered raster losslessly; this is not claimed to be native2612 or lossless preservation of the original drawing."
+      },
+      "exactPrompt": "Create the STORM WEATHER VERSION of reference1, the newly corrected clear-river panoramic illustration. This is exactly the SAME PLACE, camera, 2.42:1 frame, island outline, shoreline and all object positions, with weather changed only. Reference2 and reference3 are OLD STORM WEATHER MODELS ONLY; NEVER copy their obstructing lower-right river boulders back in. The FIRST reference's new open hydrology and detailed landmark layout are authoritative. Retain the same crisp clear hand-drawn watercolor/pencil-and-ink children's storybook style, no 3D, no blurry rendering, no pasted seam, no crop or zoom, no letters/numbers/words/arrows/label plaques. Preserve the one orange tabby explorer on the lower-left bank in exactly the same pose/size/place, yellow raincoat/scarf, blue boots, backpack/rolled blue mat, walking staff, natural paws/eyes/ears/striped tail. Preserve all FIVE exact fixed island landmarks in their exact first-reference locations and dimensions: large glowing broad-canopy front-center tree with roots and little adjacent pool; roofed wooden lantern/reading deck and waterfall left; golden stupa with stone steps upper-center-left; round fenced seedling farm upper-right; long right-side stone stairway and little glowing altar. Keep the central island's entire existing ROCKY PERIMETER, all paths, flowers, shrubs and canopy architecture; keep the same clear spaces beside landmarks for later four-language web labels. Change only weather: dramatic blue-gray/purple storm clouds, diagonal rain, windswept but still recognizable leaves and tree crowns, a few naturally airborne golden leaves, more agitated white-edged river ripples, and warm hopeful light breaking through at upper-right as in the weather models. Golden tree/lantern/stupa/altar remain warm and legible, island stable amid storm. CRITICAL HYDROLOGY MUST STAY EXACTLY AS REFERENCE1: the LOWER-RIGHT FOREGROUND is ONE BROAD UNOBSTRUCTED BLUE RIVER APPROACH with NO detached boulders, rock rows, outer-bank dam, bridge, waterfall curtain or opaque white foam barrier across it. That single incoming lower-right reach divides naturally around the CENTRAL ISLAND into two continuous channels leading toward upper LEFT and upper RIGHT. Preserve both visible channel openings and water surface continuity. Do NOT reintroduce the large isolated rocks seen in the old storm reference's lower-right river. Keep small extreme-corner flowers/reeds without closing the approach. Show water movement by natural ripples/current alignment only, not diagram arrows. Do not relocate the island, landmarks, cat, banks or broaden/narrow the channels; only apply storm weather and corresponding color/light, maintaining the same geography and iPad-safe center composition as the new calm plate.",
+      "selectedReferencePaths": [
+        "external-artifact:generated_images/exec-ce6b2016-4803-4f74-8996-9f2fa173183c.png",
+        "five-roots-powers/book/images/wide/S09-wide.jpg",
+        "five-roots-powers/assets/S09.webp"
+      ],
+      "preCallParents": [
+        {
+          "path": "external-artifact:generated_images/exec-ce6b2016-4803-4f74-8996-9f2fa173183c.png",
+          "SHA256": "98e44a0b61836d197b0b53904269480cb871e0341481f5fed60ea074aa5195ad"
+        },
+        {
+          "path": "five-roots-powers/book/images/wide/S09-wide.jpg",
+          "SHA256": "5fff507a7972928dbb9a708305112713f441fd6c4e3b7bf4538feb2f9d78503c"
+        },
+        {
+          "path": "five-roots-powers/assets/S09.webp",
+          "SHA256": "1d6abe13a8ce1b763c7318723b7ab5f2198a394bd57bd871deaebb96b177afc1"
+        }
+      ],
+      "creatorVisualReview": {
+        "selectedNativeFullFrameViewed": true,
+        "notes": "Actual native full image inspected after generation. This is the selected new calm geography under diagonal rain, storm clouds, windswept leaves and dark-blue ripples, with warm light at upper-right. Its lower-right approach stays visibly broad and unblocked, and both upper-left/right side channels stay continuous; no detached obstruction boulders were copied back from the old storm reference. All five landmarks, central-island attached rock shore, paths, traveler kitten pose/size and scenery placement visually match the new calm plate. No arrows, baked words or plaques. Weather differences are creative redraws, not pixel-identical relighting.",
+        "leftChannel": "continuous open water beside island to upper-left",
+        "rightChannel": "continuous open water beside island to upper-right",
+        "foregroundInlet": "broad lower-right continuous water, without the removed rock row",
+        "criticalIslandShore": "attached island rocks retained, no blanket shoreline removal"
+      },
+      "exactPrivateRecord": "external-artifact:artifacts/aggregates-labels-tone-20261212/roots-river/storm-river-provenance.json",
+      "exactPrivateRecordSHA256": "77b4e0aab4d5201b7cda478e2774cec671df51a1e26ab957c5f3a5e72247a819"
+    }
+  ],
+  "authoredMapLegendCorrections": {
+    "S03-mindfulness": {
+      "before": [
+        25.3,
+        25,
+        13,
+        6
+      ],
+      "after": [
+        23.3,
+        25,
+        13,
+        6
+      ],
+      "reason": "Opaque pill overlapped the left stupa pillar in actual phone/iPad glyph/pill inspection."
+    },
+    "S03-immersion": {
+      "before": [
+        52.3,
+        73,
+        12,
+        6
+      ],
+      "after": [
+        35.5,
+        62,
+        12,
+        6
+      ],
+      "reason": "33.36CSSpx Japanese pill cannot fit30.7px vertical gap between tree/root end69% and phone scripture start76.82%; same-width/font pill moved to real path/pool-adjacent gap below pavilion60.3% and left of tree48%."
+    },
+    "S03-wisdom": {
+      "before": [
+        73.3,
+        71,
+        12,
+        6
+      ],
+      "after": [
+        73.3,
+        69.3,
+        12,
+        6
+      ],
+      "reason": "Same-size/font pill lifted1.7%-wide-image-height clear of phone scripture while remaining below stairway end66.5%."
+    }
+  },
+  "nativeFontsAndWords": "No words, ruby, scripture, pagecounts or authored font sizes changed; only three map legend positions clear actual art/band contacts. Faith/Energy and all five native teaching coordinates retained.",
+  "protectedContract": {
+    "result": "pass",
+    "all75PagesIn4LocalesAndEveryLabelWordHTMLExact": true,
+    "nativeBookDataByteExact": true,
+    "all11OriginalAssetsAnd10PriorWideJPEGsByteExact": true,
+    "all5NativeTeachingRowsAndAllCriticalPolygonsExact": true,
+    "allInscriptionFontsAndFullWordsExact": true,
+    "only3MapLegendBoxesChanged": true,
+    "before": {
+      "artifact": "external-artifact:artifacts/aggregates-labels-tone-20261212/roots-river/qa/contract-before.json",
+      "SHA256": "b15e6926d810a4bb1f9e2fe6caa9668edd2ee8e3105a621d3503cdca23be3441"
+    },
+    "after": {
+      "artifact": "external-artifact:artifacts/aggregates-labels-tone-20261212/roots-river/qa/contract-after.json",
+      "SHA256": "b15e6926d810a4bb1f9e2fe6caa9668edd2ee8e3105a621d3503cdca23be3441"
+    }
+  },
+  "normalizationProof": {
+    "artifact": "external-artifact:artifacts/aggregates-labels-tone-20261212/roots-river/qa/current-two-png-reconstruction-proof.json",
+    "SHA256": "56d0d8177643c765e8b1b40d5cb40bec8230b2cb38aa03e92004fbebc6d3bfb1",
+    "bothPNGByteReconstructed": true
+  },
+  "focusedBrowserPreflight": {
+    "result": "pass",
+    "scope": "64 bounded actual Chromium observations:4languages × phone852x393/iPad1180x820 ×3map scene starts(S01,S03,S09) and each of5original native teaching scenes(S04–S08). Not a full75-page sweep, portrait/standalone/release acceptance or physicalSafari test.",
+    "currentWideReadiness": "Every sampled scene waited for the current wide image to complete/decode at2612x1080 and explicit readerWideState=ready with visible paint; original SVG geometry sentinel was not treated as illustration/fallback.",
+    "geometry": "Actual Chromium platform fonts and per-grapheme Canvas actualBoundingBox registered to DOM Range baseline; full pill surfaces, pairwise labels, fixed controls, visible narration/scripture bands and protected-subject polygons.",
+    "actualStates": 64,
+    "actualCases": 8,
+    "errors": {
+      "findings": 0,
+      "consoleOrPage": 0,
+      "http": 0,
+      "request": 0
+    },
+    "sourceStable": true,
+    "sourceFiles": {
+      "five-roots-powers/book/book-data.js": "ee2021d479d9c2f98c0e75b98a73e40ceaf69ad23bfb01fad1d38c29fd2ed5ea",
+      "five-roots-powers/book/book.js": "b2a31a2286f25c68b0dfdab1fd64ff047b3fe6093f0de2be05bcacc563729349",
+      "five-roots-powers/book/book.css": "ba574c1d52e0809d1ebe5b0ba610a3a240641ed64843f609717c5ea008c8b805",
+      "five-roots-powers/book/index.html": "b64cedeaf3e406c91f65aed22b5a9fa418527899a4ef0841648ef204365b7ae1",
+      "five-roots-powers/book/i18n.js": "61263244fb6f00d3ab2d246ac44ec2d8e677840c0072815d936bcb47b5514cac",
+      "five-roots-powers/book/art-layout.json": "762165376ab343bc25946ec6cb64cb55130137d05d2da135e8e94453fee9823f",
+      "reader-layout.js": "f985bff311cdd3a6cb789965ae8f35fd8ee540ab32dc49227397c5e39f51cacb",
+      "reader-controls.css": "e9ddec6a1ed1c15c323bdcbfc0ef5398298a2918bbf9d4a8985bf84304d8699e",
+      "reader-wide-artwork.js": "e913800dd947a39c10768dd3f057ad6da6c15266f25834b04df36bb6c6d0fef9",
+      "game_antigravity/reader.js": "da9b955ed335fbc5c6bb1fc3ec895f3fcd1999422c4595f8ad3816d895526151",
+      "game_antigravity/reader.css": "981fde3712df29805902eab7a31b88cf60b1c33cea0b0b1f31fd851e497b6a8b",
+      "game_antigravity/reader.html": "2c5e85f728b8fe30a12b609134b775d400d5f51ce6f58e3fe78b26adeca5240c",
+      "five-roots-powers/book/images/wide/S01-river-v2.png": "0eb79eae52a742a86e1d830ffb7a0303c63ce76e379551d34171e92e231561a6",
+      "five-roots-powers/book/images/wide/S01-wide.jpg": "ba9fa4e4227e3f645063a383e590389eaa8fb65164fb11d104643cbd6bb7f263",
+      "five-roots-powers/book/images/wide/S02-wide.jpg": "b0c651137d55c75a03b3c29f8ab866eb42e2867bb6c127ee98426c19f7e37a58",
+      "five-roots-powers/book/images/wide/S03-wide.jpg": "ba9fa4e4227e3f645063a383e590389eaa8fb65164fb11d104643cbd6bb7f263",
+      "five-roots-powers/book/images/wide/S04-wide.jpg": "ec53c055a384d5fdae4b0d2397495bb9fe786b6df367ca8b3aaa6d8a9ba5a499",
+      "five-roots-powers/book/images/wide/S05-wide.jpg": "ef7a9acdcc4272e125a8cc8d282cd2b22bee854778ae99852c25c7cfbe11aa59",
+      "five-roots-powers/book/images/wide/S06-wide.jpg": "f27466733f29f23d8efaa7f0de1a55417d6b8391de7dccca52511b41fa131d51",
+      "five-roots-powers/book/images/wide/S07-wide.jpg": "92360cb3985334b959fdd6723cbf2930282ed0eec673c34168d0b1ccf6533476",
+      "five-roots-powers/book/images/wide/S08-wide.jpg": "514757754ff545e0e0cb0ceed426c89a9647c4a4c773cd1ba6e84e9f51209dcb",
+      "five-roots-powers/book/images/wide/S09-river-v2.png": "0a5895b4a5f9c3a808a3db66f92d508d7dfb13e9cd83447a2f22168323222622",
+      "five-roots-powers/book/images/wide/S09-wide.jpg": "5fff507a7972928dbb9a708305112713f441fd6c4e3b7bf4538feb2f9d78503c",
+      "five-roots-powers/book/images/wide/S10-wide.jpg": "1ca6cf3ee834518a3be3ef9240b5af7351d64c2c8d9798becfb0b82b7227140b"
+    },
+    "summary": {
+      "artifact": "external-artifact:artifacts/aggregates-labels-tone-20261212/roots-river/qa/affected-3/summary.json",
+      "SHA256": "13aacc1ad53852472d0f262e480ad237351d96ff15a06df274fbddb3edaa55d2"
+    },
+    "fullReport": {
+      "artifact": "external-artifact:artifacts/aggregates-labels-tone-20261212/roots-river/qa/affected-3/report.json.gz",
+      "SHA256": "89fa8f6c2524e33ba4cd5f1c8a26188ab685b927e52f303696e5b3132b9dacc2"
+    },
+    "method": {
+      "artifact": "external-artifact:artifacts/aggregates-labels-tone-20261212/roots-river/qa/affected-scenes.mjs",
+      "SHA256": "a3011d57c8eb01e640c22cb1264e97373e106d6f4e4a949f469384211894d987"
+    },
+    "browserAndContextsClosed": true,
+    "historicalRuns": "affected-1 preserves15 real legend-placement findings. affected-2 has64clean observed states but was rejected by the source freeze when book/index.html changed during the run; no pass was claimed. This fresh affected-3 is the stable clean cohort."
+  },
+  "visualReview": {
+    "creatorReviewedActualNewFullPlates": true,
+    "integratorReviewedActualScreenshots": [
+      "qa/affected-3/phone-ja-S03.jpg",
+      "qa/affected-3/ipad-en-S09.jpg"
+    ],
+    "notes": "Full words and Japaneseruby remain readable. Mindfulness clears the stupa pillar; Immersion sits directly above its small still pool/path below pavilion and left of tree, leaving both landmarks visible; Wisdom clears phone scripture while remaining beside its stairway. Root still owns final representative review and release."
+  },
+  "releaseStatus": "Held for parent review/fullintegration; no commit,push or publication by this agent."
+}

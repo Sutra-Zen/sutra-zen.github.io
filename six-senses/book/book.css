@@ -106,6 +106,17 @@ html body.ag-inner-illustrated .page .scene #wide-art[hidden] {
   text-shadow: 0 .035em .08em rgb(44 24 10 / 85%), 0 0 .12em rgb(44 24 10 / 45%);
 }
 
+/* The regular integrated-reader caption leaves less forehead space than the
+   compact phone caption. Keep the full Chinese term beside the forehead here;
+   native readers, Pure mode and original-image fallback retain their anchors. */
+@media (min-width: 720px) and (min-height: 521px) and (orientation: landscape) {
+  html:is([lang="zh-Hant-TW"], [lang="zh-Hans"]) body.ag-inner-illustrated[data-six-body-caption-clearance]
+  .scene.has-wide-art #art-frame[data-scene="body"] #overlay-labels > [data-source-label="身識"][data-teaching-art-layout="derived"] {
+    left: 30.5% !important;
+    top: 14% !important;
+  }
+}
+
 /* Only translated overlays change font metrics; native zh-Hant coordinates
    and glyph sizes remain exactly as authored. */
 html[lang="en"] #overlay-labels > span:not(.window-label) {

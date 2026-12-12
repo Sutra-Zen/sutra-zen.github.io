@@ -1,0 +1,904 @@
+{
+  "schemaVersion": 1,
+  "id": "scroll-overview-artwork-20261212",
+  "recordedAt": "2026-12-12T11:24:19.872196+00:00",
+  "title": "山海古圖：blank parchment with semantic SVG cartography",
+  "scope": "New overview presentation only. Root integration mounts the component in the existing optional panorama tab and retains the default bookshelf. Existing destinations, access eligibility, callbacks, traveller coordinates, world terrain, stories and saves remain authoritative.",
+  "artwork": {
+    "generation": {
+      "tool": "image_gen.imagegen",
+      "requestFile": "/workspace/artifacts/aggregates-labels-tone-20261212/scroll-overview/parchment-request.json",
+      "requestSHA256": "0a2b4ebd53da19728f4863825e3ce1aa0e37e1338bd1bbb6adee44482e901082",
+      "prompt": "A completely BLANK horizontal antique parchment SCROLL backdrop for a tasteful classic Japanese RPG world-map menu, wide panoramic ratio approximately2.42:1. Seen perfectly straight-on from above as a flat2D hand-painted game UI paper surface, not a photograph or tilted3D object. Warm light TAN and muted cream parchment with delicate watercolor fibers and very faint age speckles, soft handmade irregular edges. A subtle narrow rolled parchment end with small wooden brown caps at the far LEFT and far RIGHT only, occupying no more than3% of the width each; the entire central94% must stay pale, quiet, unmarked and readable for later vector cartography and interactive web labels. Very understated fine sepia ornamental edge rule inset near the edge, no thick frame crossing the usable center. Charming gentle hand-drawn watercolor/pencil/ink aesthetic with crisp clean paper silhouette, refined old adventure-game map feeling, soft restrained contrast, no blurry vignette, no scorched dark dirt over the center. ABSOLUTELY NO writing, no Chinese, no Japanese, no Latin text, no letters, no numbers, no symbols, no compass, no map, no island shapes, no mountains, no trees, no roads, no icons, no pins, no characters, no animals, no scroll-title banner. This is the blank material surface only; all cartography, compass and words will be supplied as precise HTML/SVG. Fill the whole wide image edge-to-edge with the scroll composition and preserve clear blank paper to all four inner margins.",
+      "preCallSourceSHA256": {
+        "AGENTS.md": "8962154432b3d49fb98c4bd6013e44b8852cd752b5d64e4dc5b667bfc3cbdca0",
+        "game_antigravity/world.js": "a7c0ce9ee9563728ef3d5beba8e363e5032e6831d2a681919a26b799add39100",
+        "game_antigravity/index.html": "04f69b56a4471054992fc300093bfd57b487024c94eb7b4f8ac5d92fc8ac698e",
+        "game_antigravity/styles.css": "1b4b88604ae869452129c4a5d1020dd2f9998cd550b71f6690fa965e52278c49",
+        "game25D/continuous/layout.js": "1e7a00267637e39ae9723d6bf4b446ce7b7aa6ea618e653d79557cd5f2a60c5f",
+        "game25D/northsea/layout.js": "5ac43a658e32ac3740f52c77aeb77586672a9bddffe7c4689b5ee7d167ce1d34"
+      },
+      "sourceReferenceImages": [],
+      "nativePath": "/workspace/generated_images/exec-4e4caabb-ce59-4527-b2ee-da30997cbd4b.png",
+      "nativeDimensions": [
+        1951,
+        806
+      ],
+      "nativeSHA256": "46689ac78300299bcb0a1e8a0d01d1ed2e9f15796209d2e602b75f817a6f3ded",
+      "nativeBytes": 2398485,
+      "review": "Native paper visually reviewed: blank tan central paper, no baked words or cartography, narrow rollers at left/right. Native remains at tool path, no additional native copy."
+    },
+    "delivery": {
+      "path": "game_antigravity/assets/scroll-overview-paper.png",
+      "dimensions": [
+        2612,
+        1080
+      ],
+      "sha256": "3d167fe5f2b006ce4887f039fbbb944da0c0915ae8cc6b04a45684f4c4e8162d",
+      "bytes": 3495874,
+      "normalization": [
+        "magick",
+        "/workspace/generated_images/exec-4e4caabb-ce59-4527-b2ee-da30997cbd4b.png",
+        "-filter",
+        "Lanczos",
+        "-resize",
+        "2612x1080!",
+        "-strip",
+        "/workspace/sutrazen-map/game_antigravity/assets/scroll-overview-paper.png"
+      ],
+      "notes": "Full frame resampling from 1951x806 generated original to 2612x1080. PNG encoding is lossless; this is not a claim of native 2612x1080 generation. No cropping, sharpening, baked words or map."
+    },
+    "bakedText": false,
+    "cartographyBakedIntoImage": false,
+    "notes": "The generated PNG supplies only blank parchment. All coastlines, symbols, compass and region names are authored web SVG; destination controls and labels remain original HTML nodes."
+  },
+  "semanticSVG": {
+    "coordinateBasis": "Canonical atlas pixels",
+    "atlasSize": [
+      11920,
+      5100
+    ],
+    "host": "#wisdom-map-image",
+    "originalDestinations": "#map-marks .ag-map-pin[data-destination]",
+    "currentTraveller": "#map-you",
+    "registration": "Unchanged original normalized marker left/top. Decorative SVG uses matching 11920x5100 viewBox and aspect ratio.",
+    "authority": "world.js renderOverview: m.displayPixel || projection.project(pointFor(m.id)), plus the existing overviewDisplayOffset.",
+    "pictorialCoastlineOnly": true,
+    "doesNotDefineWalkabilityOrRouting": true,
+    "geographicOrder": {
+      "mainlandLeftToRight": [
+        "淨信峽灣",
+        "正念沙海",
+        "精進平原",
+        "禪定竹林",
+        "智慧王都"
+      ],
+      "north": [
+        "five original root/power island polygons",
+        "four snow-peak/group markers"
+      ],
+      "south": "U-shaped 八正道半島"
+    },
+    "northIslandConstruction": "NORTHSEA_ISLAND_LAYOUT sourcePolygon plus per-component offsets, projected with sourceToAtlas. No redistribution of original island marker anchors.",
+    "sourceFiles": [
+      {
+        "path": "game25D/continuous/layout.js",
+        "sha256": "1e7a00267637e39ae9723d6bf4b446ce7b7aa6ea618e653d79557cd5f2a60c5f"
+      },
+      {
+        "path": "game25D/northsea/layout.js",
+        "sha256": "5ac43a658e32ac3740f52c77aeb77586672a9bddffe7c4689b5ee7d167ce1d34"
+      }
+    ],
+    "cartographyImplementation": {
+      "path": "game_antigravity/scroll-overview.js",
+      "sha256": "1d4c7582d23c0b67b37d7be7d8b406cddaf6c4bbd34eeeb6fdfe4301387b7262",
+      "bytes": 15606
+    },
+    "canonicalMarkers": [
+      {
+        "id": "truth_wheel_ruin",
+        "bookId": "four-truths",
+        "atlasAnchor": {
+          "x": 10195,
+          "y": 3020
+        }
+      },
+      {
+        "id": "aggregates_lake",
+        "bookId": "five-aggregates",
+        "atlasAnchor": {
+          "x": 9791.25,
+          "y": 2533.75
+        }
+      },
+      {
+        "id": "senses_lake",
+        "bookId": "six-senses",
+        "atlasAnchor": {
+          "x": 10385,
+          "y": 2523.7499999999995
+        }
+      },
+      {
+        "id": "dependent_origination_court",
+        "bookId": "twelve-links",
+        "atlasAnchor": {
+          "x": 9678.75,
+          "y": 2891.25
+        }
+      },
+      {
+        "id": "path_station",
+        "bookId": "eightfold-path",
+        "atlasAnchor": {
+          "x": 10972.5,
+          "y": 3032.5000000000005
+        }
+      },
+      {
+        "id": "fruition_valley",
+        "bookId": "four-fruits-ten-fetters",
+        "atlasAnchor": {
+          "x": 9656.074614760746,
+          "y": 2425.3291536050156
+        }
+      },
+      {
+        "id": "breathing_grove",
+        "bookId": "anapana",
+        "atlasAnchor": {
+          "x": 8527.5,
+          "y": 2852.5
+        }
+      },
+      {
+        "id": "calm_insight_streams",
+        "bookId": "anapana",
+        "atlasAnchor": {
+          "x": 8598.125,
+          "y": 3136.785162880953
+        }
+      },
+      {
+        "id": "endeavor_boathouse",
+        "bookId": "iddhipada",
+        "atlasAnchor": {
+          "x": 7575,
+          "y": 3106.25
+        }
+      },
+      {
+        "id": "jhana_water_garden",
+        "bookId": "four-jhanas",
+        "atlasAnchor": {
+          "x": 7546.25,
+          "y": 2607.547317994884
+        }
+      },
+      {
+        "id": "effort_garden",
+        "bookId": "right-effort",
+        "atlasAnchor": {
+          "x": 5921.25,
+          "y": 2698.7500003446694
+        }
+      },
+      {
+        "id": "wholesome_lake",
+        "bookId": "eightfold-path",
+        "atlasAnchor": {
+          "x": 5915,
+          "y": 3030
+        }
+      },
+      {
+        "id": "mindfulness_pavilion",
+        "bookId": "mindfulness",
+        "atlasAnchor": {
+          "x": 3626.25,
+          "y": 2623.7500006467576
+        }
+      },
+      {
+        "id": "inversion_grove",
+        "bookId": "mindfulness",
+        "atlasAnchor": {
+          "x": 3051.25,
+          "y": 2457.5
+        }
+      },
+      {
+        "id": "confidence_lagoon",
+        "bookId": "four-purities-six-recollections",
+        "atlasAnchor": {
+          "x": 1931.25,
+          "y": 2418.7499995634153
+        }
+      },
+      {
+        "id": "recollection_lighthouse",
+        "bookId": "four-purities-six-recollections",
+        "atlasAnchor": {
+          "x": 1242.5,
+          "y": 2618.7499990391743
+        }
+      },
+      {
+        "id": "path_bridge_wisdom",
+        "bookId": "eightfold-path",
+        "atlasAnchor": {
+          "x": 10625.026642984014,
+          "y": 4516.535433070866
+        }
+      },
+      {
+        "id": "path_bridge_concentration",
+        "bookId": "eightfold-path",
+        "atlasAnchor": {
+          "x": 8164.075993091537,
+          "y": 4506.622516556292
+        }
+      },
+      {
+        "id": "path_bridge_mindfulness",
+        "bookId": "eightfold-path",
+        "atlasAnchor": {
+          "x": 3616.131260794473,
+          "y": 4511.58940397351
+        }
+      },
+      {
+        "id": "faculties_overview",
+        "bookId": "five-roots-powers",
+        "atlasAnchor": {
+          "x": 1956.25,
+          "y": 861.875
+        }
+      },
+      {
+        "id": "faith-root-power",
+        "bookId": "five-roots-powers",
+        "atlasAnchor": {
+          "x": 1960,
+          "y": 734.375
+        }
+      },
+      {
+        "id": "mindfulness-root-power",
+        "bookId": "five-roots-powers",
+        "atlasAnchor": {
+          "x": 3710.625,
+          "y": 810
+        }
+      },
+      {
+        "id": "effort-root-power",
+        "bookId": "five-roots-powers",
+        "atlasAnchor": {
+          "x": 5779.375,
+          "y": 745.625
+        }
+      },
+      {
+        "id": "concentration-root-power",
+        "bookId": "five-roots-powers",
+        "atlasAnchor": {
+          "x": 8354.375,
+          "y": 801.25
+        }
+      },
+      {
+        "id": "wisdom-root-power",
+        "bookId": "five-roots-powers",
+        "atlasAnchor": {
+          "x": 10663.125,
+          "y": 670.625
+        }
+      },
+      {
+        "id": "path_plaza_right_effort",
+        "bookId": "eightfold-path",
+        "atlasAnchor": {
+          "x": 5667.409133271202,
+          "y": 4360.845839017736
+        }
+      },
+      {
+        "id": "path_plaza_right_speech",
+        "bookId": "eightfold-path",
+        "atlasAnchor": {
+          "x": 6118.909599254427,
+          "y": 4360.845839017736
+        }
+      },
+      {
+        "id": "path_plaza_right_action",
+        "bookId": "eightfold-path",
+        "atlasAnchor": {
+          "x": 5670.7642124883505,
+          "y": 4672.578444747613
+        }
+      },
+      {
+        "id": "path_plaza_right_livelihood",
+        "bookId": "eightfold-path",
+        "atlasAnchor": {
+          "x": 6117.791239515377,
+          "y": 4668.758526603001
+        }
+      },
+      {
+        "id": "mindfulness-awakening",
+        "bookId": "seven-factors",
+        "atlasAnchor": {
+          "x": 3633.75,
+          "y": 287.5
+        }
+      },
+      {
+        "id": "effort-awakening",
+        "bookId": "seven-factors",
+        "atlasAnchor": {
+          "x": 5903.125,
+          "y": 287.5
+        }
+      },
+      {
+        "id": "concentration-awakening-group",
+        "bookId": "seven-factors",
+        "atlasAnchor": {
+          "x": 8172.5,
+          "y": 287.5
+        }
+      },
+      {
+        "id": "discrimination-awakening",
+        "bookId": "seven-factors",
+        "atlasAnchor": {
+          "x": 10625,
+          "y": 287.5
+        }
+      }
+    ]
+  },
+  "newFiles": [
+    {
+      "path": "game_antigravity/scroll-overview.js",
+      "sha256": "1d4c7582d23c0b67b37d7be7d8b406cddaf6c4bbd34eeeb6fdfe4301387b7262",
+      "bytes": 15606
+    },
+    {
+      "path": "game_antigravity/scroll-overview.css",
+      "sha256": "95af468b3c77edb79940502e30f088cbeee978c85ac22251504f8565b880107d",
+      "bytes": 6692
+    },
+    {
+      "path": "game_antigravity/assets/scroll-overview-paper.png",
+      "sha256": "3d167fe5f2b006ce4887f039fbbb944da0c0915ae8cc6b04a45684f4c4e8162d",
+      "bytes": 3495874
+    }
+  ],
+  "historicalComponent": {
+    "purpose": "Pre-integration display-only fixture; retains the original provenance and source hashes instead of replacing them with later root integration hashes.",
+    "generationPreCallSourceHashes": {
+      "AGENTS.md": "8962154432b3d49fb98c4bd6013e44b8852cd752b5d64e4dc5b667bfc3cbdca0",
+      "game_antigravity/world.js": "a7c0ce9ee9563728ef3d5beba8e363e5032e6831d2a681919a26b799add39100",
+      "game_antigravity/index.html": "04f69b56a4471054992fc300093bfd57b487024c94eb7b4f8ac5d92fc8ac698e",
+      "game_antigravity/styles.css": "1b4b88604ae869452129c4a5d1020dd2f9998cd550b71f6690fa965e52278c49",
+      "game25D/continuous/layout.js": "1e7a00267637e39ae9723d6bf4b446ce7b7aa6ea618e653d79557cd5f2a60c5f",
+      "game25D/northsea/layout.js": "5ac43a658e32ac3740f52c77aeb77586672a9bddffe7c4689b5ee7d167ce1d34"
+    },
+    "newProductFiles": [
+      {
+        "path": "game_antigravity/scroll-overview.js",
+        "sha256": "1d4c7582d23c0b67b37d7be7d8b406cddaf6c4bbd34eeeb6fdfe4301387b7262",
+        "bytes": 15606
+      },
+      {
+        "path": "game_antigravity/scroll-overview.css",
+        "sha256": "95af468b3c77edb79940502e30f088cbeee978c85ac22251504f8565b880107d",
+        "bytes": 6692
+      },
+      {
+        "path": "game_antigravity/assets/scroll-overview-paper.png",
+        "sha256": "3d167fe5f2b006ce4887f039fbbb944da0c0915ae8cc6b04a45684f4c4e8162d",
+        "bytes": 3495874
+      }
+    ],
+    "validation": {
+      "report": "/workspace/artifacts/aggregates-labels-tone-20261212/scroll-overview/component-validation.json",
+      "harness": "/workspace/artifacts/aggregates-labels-tone-20261212/scroll-overview/check-scroll-overview.mjs",
+      "fixture": "/workspace/artifacts/aggregates-labels-tone-20261212/scroll-overview/fixture.html",
+      "scope": "Isolated original overview DOM and actual CSS with canonical normalized marker locations. No game controller, saves, story, route planner or deployment started by this helper. Full-game integration and device Safari are not claimed.",
+      "pass": true,
+      "reportSHA256": "6a3ec008b182048d83aa4c02c6c35315b79d2d66332a89a3c04c568062bc4573",
+      "states": [
+        {
+          "name": "desktop",
+          "size": [
+            1440,
+            900
+          ]
+        },
+        {
+          "name": "ipad",
+          "size": [
+            1180,
+            820
+          ]
+        },
+        {
+          "name": "phone-wide",
+          "size": [
+            852,
+            393
+          ]
+        },
+        {
+          "name": "phone-portrait",
+          "size": [
+            393,
+            852
+          ]
+        },
+        {
+          "name": "phone-short",
+          "size": [
+            844,
+            320
+          ]
+        },
+        {
+          "name": "ipad-portrait",
+          "size": [
+            820,
+            1180
+          ]
+        }
+      ],
+      "maxSVGPinAlignmentPx": 0.02663356683090726
+    },
+    "privateProvenanceRecord": {
+      "artifact": "component-delivery-provenance.json",
+      "sha256": "99c49cf42bbefb61703371b59733f6980053ab496eb07f808d2c1a61878cf38f",
+      "bytes": 6692,
+      "location": "Private QA artifacts directory; not a published game endpoint."
+    },
+    "componentReport": {
+      "artifact": "component-validation.json",
+      "sha256": "6a3ec008b182048d83aa4c02c6c35315b79d2d66332a89a3c04c568062bc4573",
+      "bytes": 11477,
+      "location": "Private QA artifacts directory; not a published game endpoint."
+    },
+    "componentPass": true,
+    "viewports": 6
+  },
+  "integration": {
+    "pass": true,
+    "environment": "Local HTTP actual game, Headless Chromium with CPU SwiftShader. Isolated validated all-complete/end-seen save. Service workers blocked to prevent unrelated cached source cohorts.",
+    "method": "Actual app.js/world.js/controller, real renderer, original buttons/listeners and trusted pointer/keyboard input. Isolated legal all-completed/end-seen local QA save. No page route overrides, fake game callbacks, product hooks, or product source edits. Headless Chromium SwiftShader; not physical Safari.",
+    "reports": [
+      {
+        "artifact": "integrated-validation.json",
+        "sha256": "b5da87f7e1e3b3b8689e8397f360f6629a7819bae5e5f45d607ae015f9ddfc21",
+        "bytes": 144927,
+        "location": "Private QA artifacts directory; not a published game endpoint."
+      },
+      {
+        "artifact": "reader-settled-screenshots.json",
+        "sha256": "f2c6823c960f00d569df0b4657f50a40ea55fdf395fe7c85d6286d808d56bf16",
+        "bytes": 7909,
+        "location": "Private QA artifacts directory; not a published game endpoint."
+      }
+    ],
+    "harnesses": [
+      {
+        "artifact": "check-integrated-scroll.mjs",
+        "sha256": "d5cf6aa740df22cfe5bb7bf5548fb56b173fc7ee1940f89088e6a28ef32af876",
+        "bytes": 14522,
+        "location": "Private QA artifacts directory; not a published game endpoint."
+      },
+      {
+        "artifact": "check-integrated-scroll-followup.mjs",
+        "sha256": "1c77c36819cb7b7844315d2157a3215e98b0b2145c27ba59404bf4d37a16679e",
+        "bytes": 15562,
+        "location": "Private QA artifacts directory; not a published game endpoint."
+      },
+      {
+        "artifact": "check-reader-settled-screenshots.mjs",
+        "sha256": "fa378f57f34e89beca0cdf01f6e66f5b9a5df39e4afb90fc3e2d64b858947de2",
+        "bytes": 10079,
+        "location": "Private QA artifacts directory; not a published game endpoint."
+      }
+    ],
+    "responsiveStates": [
+      {
+        "name": "ipad",
+        "viewport": [
+          1180,
+          820
+        ],
+        "destinationButtons": 33,
+        "distinctBooks": 14,
+        "trustedBookSelections": 14,
+        "originalNodesAndNormalizedPositionsPreserved": true,
+        "chartCount": 1,
+        "maxPinAlignmentPx": 0.025828685018761927,
+        "groundMisses": [],
+        "footerWithinViewport": true,
+        "bookShelfRoundTrip": true,
+        "closeWorks": true,
+        "walkingArtworkVisible": true,
+        "oldStitchedOverviewHidden": true
+      },
+      {
+        "name": "phone-wide",
+        "viewport": [
+          852,
+          393
+        ],
+        "destinationButtons": 33,
+        "distinctBooks": 14,
+        "trustedBookSelections": 14,
+        "originalNodesAndNormalizedPositionsPreserved": true,
+        "chartCount": 1,
+        "maxPinAlignmentPx": 0.024005563642072684,
+        "groundMisses": [],
+        "footerWithinViewport": true,
+        "bookShelfRoundTrip": true,
+        "closeWorks": true,
+        "walkingArtworkVisible": true,
+        "oldStitchedOverviewHidden": true
+      },
+      {
+        "name": "phone-portrait",
+        "viewport": [
+          393,
+          852
+        ],
+        "destinationButtons": 33,
+        "distinctBooks": 14,
+        "trustedBookSelections": 14,
+        "originalNodesAndNormalizedPositionsPreserved": true,
+        "chartCount": 1,
+        "maxPinAlignmentPx": 0.02421626093490113,
+        "groundMisses": [],
+        "footerWithinViewport": true,
+        "bookShelfRoundTrip": true,
+        "closeWorks": true,
+        "walkingArtworkVisible": true,
+        "oldStitchedOverviewHidden": true
+      },
+      {
+        "name": "phone-short",
+        "viewport": [
+          844,
+          320
+        ],
+        "destinationButtons": 33,
+        "distinctBooks": 14,
+        "trustedBookSelections": 14,
+        "originalNodesAndNormalizedPositionsPreserved": true,
+        "chartCount": 1,
+        "maxPinAlignmentPx": 0.02680006513955492,
+        "groundMisses": [],
+        "footerWithinViewport": true,
+        "bookShelfRoundTrip": true,
+        "closeWorks": true,
+        "walkingArtworkVisible": true,
+        "oldStitchedOverviewHidden": true
+      },
+      {
+        "name": "ipad-portrait",
+        "viewport": [
+          820,
+          1180
+        ],
+        "destinationButtons": 33,
+        "distinctBooks": 14,
+        "trustedBookSelections": 14,
+        "originalNodesAndNormalizedPositionsPreserved": true,
+        "chartCount": 1,
+        "maxPinAlignmentPx": 0.025222521821011586,
+        "groundMisses": [],
+        "footerWithinViewport": true,
+        "bookShelfRoundTrip": true,
+        "closeWorks": true,
+        "walkingArtworkVisible": true,
+        "oldStitchedOverviewHidden": true
+      }
+    ],
+    "counts": {
+      "originalDestinationButtonsPerState": 33,
+      "distinctBooks": 14,
+      "responsiveViewports": 5,
+      "trustedBookDestinationSelections": 70,
+      "actualReaderAndReturnCases": 4,
+      "pageOrConsoleErrors": 0,
+      "httpFailures": 0
+    },
+    "readerCases": [
+      {
+        "viewportName": "ipad",
+        "viewport": [
+          1180,
+          820
+        ],
+        "bookId": "four-truths",
+        "readerBookId": "four-truths",
+        "lang": "zh-Hant",
+        "reviewing": true,
+        "currentStep": 1,
+        "totalSteps": 29,
+        "decodedWideArtwork": {
+          "src": "http://127.0.0.1:3072/four-truths/book/images/wide/footprints.jpg",
+          "naturalWidth": 2612,
+          "naturalHeight": 1080,
+          "hidden": false,
+          "state": "ready",
+          "visibility": "visible",
+          "rect": {
+            "x": -206.5,
+            "y": 80.703125,
+            "width": 1593,
+            "height": 658.59375
+          }
+        },
+        "visibleImageLoaders": 0,
+        "returnedToMap": true,
+        "destinationButtonsAfterReturn": 33
+      },
+      {
+        "viewportName": "phone-wide",
+        "viewport": [
+          852,
+          393
+        ],
+        "bookId": "five-roots-powers",
+        "readerBookId": "five-roots-powers",
+        "lang": "zh-Hant",
+        "reviewing": true,
+        "currentStep": 1,
+        "totalSteps": 75,
+        "decodedWideArtwork": {
+          "src": "http://127.0.0.1:3072/five-roots-powers/book/images/wide/S01-river-v2.png?v=roots-river-20261212-1",
+          "naturalWidth": 2612,
+          "naturalHeight": 1080,
+          "hidden": false,
+          "state": "ready",
+          "visibility": "visible",
+          "rect": {
+            "x": -49.234375,
+            "y": 0,
+            "width": 950.46875,
+            "height": 393
+          }
+        },
+        "visibleImageLoaders": 0,
+        "returnedToMap": true,
+        "destinationButtonsAfterReturn": 33
+      },
+      {
+        "viewportName": "phone-portrait",
+        "viewport": [
+          393,
+          852
+        ],
+        "bookId": "seven-factors",
+        "readerBookId": "seven-factors",
+        "lang": "zh-Hant",
+        "reviewing": true,
+        "currentStep": 1,
+        "totalSteps": 37,
+        "decodedWideArtwork": {
+          "src": "http://127.0.0.1:3072/seven-factors/book/images/wide/S01-wide.jpg?v=seven-factors-wide-1",
+          "naturalWidth": 2612,
+          "naturalHeight": 1080,
+          "hidden": false,
+          "state": "ready",
+          "visibility": "visible",
+          "rect": {
+            "x": -70.9609375,
+            "y": 315.4140625,
+            "width": 534.921875,
+            "height": 221.171875
+          }
+        },
+        "visibleImageLoaders": 0,
+        "returnedToMap": true,
+        "destinationButtonsAfterReturn": 33
+      },
+      {
+        "viewportName": "phone-short",
+        "viewport": [
+          844,
+          320
+        ],
+        "bookId": "right-effort",
+        "readerBookId": "right-effort",
+        "lang": "zh-Hant",
+        "reviewing": true,
+        "currentStep": 1,
+        "totalSteps": 81,
+        "decodedWideArtwork": {
+          "src": "http://127.0.0.1:3072/right-effort/book/images/wide/S01-wide.jpg?v=right-effort-wide-20261208-1-4c1af02aad98",
+          "naturalWidth": 2612,
+          "naturalHeight": 1080,
+          "hidden": false,
+          "state": "ready",
+          "visibility": "visible",
+          "rect": {
+            "x": 35.0390625,
+            "y": 0,
+            "width": 773.921875,
+            "height": 320
+          }
+        },
+        "visibleImageLoaders": 0,
+        "returnedToMap": true,
+        "destinationButtonsAfterReturn": 33
+      }
+    ],
+    "currentCatSynchronization": {
+      "start": {
+        "x": 10100,
+        "y": 2537.999999999999
+      },
+      "end": {
+        "x": 10136.196034167438,
+        "y": 2537.999999999999
+      },
+      "mapYou": {
+        "left": "85.0352%",
+        "top": "49.7647%",
+        "expectedLeft": 85.03520162892147,
+        "expectedTop": 49.76470588235292
+      },
+      "distanceDelta": 1.5081680903099368
+    },
+    "canonicalNavigatorCTA": {
+      "dialogClosed": true,
+      "autoWalk": {
+        "active": true,
+        "planning": false,
+        "targetLabel": "法輪遺跡"
+      },
+      "projectedFoot": {
+        "x": 10146.27431232859,
+        "y": 2538.1317370609295
+      }
+    },
+    "collectionCompletionProgressUnchanged": true,
+    "sourceCohort": {
+      "initialHashes": {
+        "game_antigravity/world.js": "93f19eb7c844f05cf29734d9ecf83b04c5a4550a83dad9aa02dd82c233dad26c",
+        "game_antigravity/index.html": "b0c750d031d02e2c2f5eba86e10a7abc099b33d77204f006fa030a94de47fed4",
+        "game_antigravity/scroll-overview.js": "1d4c7582d23c0b67b37d7be7d8b406cddaf6c4bbd34eeeb6fdfe4301387b7262",
+        "game_antigravity/scroll-overview.css": "95af468b3c77edb79940502e30f088cbeee978c85ac22251504f8565b880107d",
+        "game_antigravity/assets/scroll-overview-paper.png": "3d167fe5f2b006ce4887f039fbbb944da0c0915ae8cc6b04a45684f4c4e8162d"
+      },
+      "finalHashes": {
+        "game_antigravity/world.js": "93f19eb7c844f05cf29734d9ecf83b04c5a4550a83dad9aa02dd82c233dad26c",
+        "game_antigravity/index.html": "b0c750d031d02e2c2f5eba86e10a7abc099b33d77204f006fa030a94de47fed4",
+        "game_antigravity/scroll-overview.js": "1d4c7582d23c0b67b37d7be7d8b406cddaf6c4bbd34eeeb6fdfe4301387b7262",
+        "game_antigravity/scroll-overview.css": "95af468b3c77edb79940502e30f088cbeee978c85ac22251504f8565b880107d",
+        "game_antigravity/assets/scroll-overview-paper.png": "3d167fe5f2b006ce4887f039fbbb944da0c0915ae8cc6b04a45684f4c4e8162d"
+      },
+      "stable": true,
+      "settledReaderPassInitialHashes": {
+        "game_antigravity/world.js": "93f19eb7c844f05cf29734d9ecf83b04c5a4550a83dad9aa02dd82c233dad26c",
+        "game_antigravity/index.html": "b0c750d031d02e2c2f5eba86e10a7abc099b33d77204f006fa030a94de47fed4",
+        "game_antigravity/scroll-overview.js": "1d4c7582d23c0b67b37d7be7d8b406cddaf6c4bbd34eeeb6fdfe4301387b7262",
+        "game_antigravity/scroll-overview.css": "95af468b3c77edb79940502e30f088cbeee978c85ac22251504f8565b880107d",
+        "game_antigravity/assets/scroll-overview-paper.png": "3d167fe5f2b006ce4887f039fbbb944da0c0915ae8cc6b04a45684f4c4e8162d"
+      },
+      "settledReaderPassFinalHashes": {
+        "game_antigravity/world.js": "93f19eb7c844f05cf29734d9ecf83b04c5a4550a83dad9aa02dd82c233dad26c",
+        "game_antigravity/index.html": "b0c750d031d02e2c2f5eba86e10a7abc099b33d77204f006fa030a94de47fed4",
+        "game_antigravity/scroll-overview.js": "1d4c7582d23c0b67b37d7be7d8b406cddaf6c4bbd34eeeb6fdfe4301387b7262",
+        "game_antigravity/scroll-overview.css": "95af468b3c77edb79940502e30f088cbeee978c85ac22251504f8565b880107d",
+        "game_antigravity/assets/scroll-overview-paper.png": "3d167fe5f2b006ce4887f039fbbb944da0c0915ae8cc6b04a45684f4c4e8162d"
+      },
+      "settledReaderPassStable": true
+    },
+    "fixturePhases": [
+      {
+        "cohort": "responsive overview",
+        "foot": [
+          1450,
+          2355,
+          0
+        ],
+        "transport": "boat",
+        "states": [
+          "ipad",
+          "phone-wide",
+          "phone-portrait",
+          "phone-short",
+          "ipad-portrait"
+        ]
+      },
+      {
+        "cohort": "movement/navigation/reader return",
+        "foot": [
+          10100,
+          2538,
+          0.95
+        ],
+        "transport": "walk",
+        "reason": "Known validated bridge deck; prior near-shore screenshot position was a constrained boat location."
+      }
+    ],
+    "screenshots": [
+      {
+        "artifact": "integrated-ipad-chart.jpg",
+        "sha256": "6cc1e9c0373271f6244b7e5867bff29e0858b3f7165a697ec9a63adabef87959",
+        "bytes": 207262,
+        "location": "Private QA artifacts directory; not a published game endpoint."
+      },
+      {
+        "artifact": "integrated-phone-wide-chart.jpg",
+        "sha256": "8e7174d5a0bf842e6151118650db896f1f5b25d0756302fef659bff7507f5d97",
+        "bytes": 99583,
+        "location": "Private QA artifacts directory; not a published game endpoint."
+      },
+      {
+        "artifact": "integrated-phone-portrait-chart.jpg",
+        "sha256": "189a17b9c7e9126a6b8cd9d767dd80218367c831744e0dfcf68d7d8a1fb2ee1d",
+        "bytes": 82071,
+        "location": "Private QA artifacts directory; not a published game endpoint."
+      },
+      {
+        "artifact": "integrated-phone-short-chart.jpg",
+        "sha256": "bc0835b4709f41ac14a3f66d3040c7683eba816af8db53f08e0e481fde31a8c8",
+        "bytes": 78946,
+        "location": "Private QA artifacts directory; not a published game endpoint."
+      },
+      {
+        "artifact": "integrated-ipad-portrait-chart.jpg",
+        "sha256": "aafa81c5c7ced89928f3c8bb027675d3094ba8ded8da60d402f563502bafd1ab",
+        "bytes": 163114,
+        "location": "Private QA artifacts directory; not a published game endpoint."
+      },
+      {
+        "artifact": "integrated-ipad-reader.jpg",
+        "sha256": "aac51d4926c44e58a65aeb688d0921f612ff3c0a742e62f75bcb003fd1acbf93",
+        "bytes": 385322,
+        "location": "Private QA artifacts directory; not a published game endpoint."
+      },
+      {
+        "artifact": "integrated-phone-wide-reader.jpg",
+        "sha256": "9182986a32878662091d45746a7c410125fa0e2c3a3128da93e9efb8a5ceaa4b",
+        "bytes": 231273,
+        "location": "Private QA artifacts directory; not a published game endpoint."
+      },
+      {
+        "artifact": "integrated-phone-portrait-reader.jpg",
+        "sha256": "70426815502701f2933a18f953f7d154942eb657779de4a1481dee77614ebde7",
+        "bytes": 70962,
+        "location": "Private QA artifacts directory; not a published game endpoint."
+      },
+      {
+        "artifact": "integrated-phone-short-reader.jpg",
+        "sha256": "073062beb173f2ed47a3b5410d3f2ec58794215a074ed98cbc5d4c08203c9bc3",
+        "bytes": 139120,
+        "location": "Private QA artifacts directory; not a published game endpoint."
+      },
+      {
+        "artifact": "integrated-live-world-after-return.jpg",
+        "sha256": "06a4d6669178228f8772b4eaaa6608271339717f4c365884d8ad98a0ffe2f2b7",
+        "bytes": 393561,
+        "location": "Private QA artifacts directory; not a published game endpoint."
+      }
+    ],
+    "limits": [
+      "These are actual controller checks in headless Chromium, not physical iOS/Safari or installed-PWA offline/cache tests.",
+      "Four real reader entry/return cases were checked; the 70 other counted actions are original book-destination selection callbacks across five viewports, not 70 complete book readings.",
+      "Reader image readiness was checked on the decoded visible #wide-art; the original #art may be a transparent geometry-only SVG and is not accepted as image readiness evidence.",
+      "Reader checks cover initial-page Traditional Chinese interaction and return, not a fresh all-page/four-language audit of these books.",
+      "The original bookshelf remains the default tab. Narrow phone portrait pans a 760 px chart horizontally; iPad and landscape show the complete atlas.",
+      "QA saves are isolated browser-context fixtures. Completion IDs stayed unchanged; normal reader bookmark/active-book persistence is allowed."
+    ]
+  }
+}

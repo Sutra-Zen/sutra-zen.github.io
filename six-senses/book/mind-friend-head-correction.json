@@ -1,0 +1,163 @@
+{
+  "schema": 1,
+  "bookId": "six-senses",
+  "scope": "Only the remembered cream friend head/ears inside lower-left pink cloud, naturally redrawn smaller to clear unchanged full-language teaching heading. Root-approved~80%target (prompt77%) is artistic reconstruction, not an exactaffine scale claim. Main kitten, otherpanels, newfrontbanner and questioncloud pixel-identical tobanner-v4. Reargold/pinkboundary protected by explicit maskexclusions.",
+  "parent": {
+    "path": "six-senses/book/images/wide/mind-eye-style-banner-v4.png",
+    "SHA256": "abe48adbc4ec13cbaa003e9f24388828128a6434a14c0a482a45f5b41b88152c",
+    "preservedUnmodified": true
+  },
+  "delivery": {
+    "path": "six-senses/book/images/wide/mind-eye-style-header-v5.png",
+    "SHA256": "b3b4be1a9521af52507f29623c760bf227293459f4d596cae4a294cea0983779",
+    "dimensions": [
+      2612,
+      1080
+    ],
+    "encoding": "lossless PNG"
+  },
+  "referenceCropXYWH": [
+    920,
+    550,
+    330,
+    240
+  ],
+  "imagegenNative": {
+    "path": "external-artifact:generated_images/exec-a92709ff-e06a-496c-bcef-701c637ca181.png",
+    "SHA256": "7d2fc614103a7b04b6432a83198858d189ef9050d067e0b4dbf6eadd43fcbba4",
+    "dimensions": [
+      1470,
+      1070
+    ],
+    "retainedInPlaceUnmodified": true
+  },
+  "patchProcessing": "Full native context crop Lanczos-normalized to330x240;1px inward-only feather (blur multiplied by hard polygon); alpha Over at920,550. No global art resize, lossy compression or extra sharpening.",
+  "alphaPolygonLocalXY": [
+    [
+      53,
+      23
+    ],
+    [
+      230,
+      23
+    ],
+    [
+      250,
+      88
+    ],
+    [
+      260,
+      126
+    ],
+    [
+      279,
+      136
+    ],
+    [
+      279,
+      176
+    ],
+    [
+      245,
+      181
+    ],
+    [
+      231,
+      192
+    ],
+    [
+      209,
+      207
+    ],
+    [
+      95,
+      207
+    ],
+    [
+      73,
+      190
+    ],
+    [
+      62,
+      182
+    ],
+    [
+      17,
+      176
+    ],
+    [
+      17,
+      138
+    ],
+    [
+      39,
+      129
+    ],
+    [
+      43,
+      91
+    ]
+  ],
+  "maskSHA256": "af67043ba0f73e97dc1dff6ea41fc96e98dd60e16bbb3ac23997b63089ee63b6",
+  "requestArtifact": {
+    "path": "external-artifact:aggregates-labels-tone-20261212/six-art/mind-friend-head/request.json",
+    "SHA256": "4dd8f41e4ca87f8c99d1613c44032b858d2224832d96c350c68e6caa5c487ced"
+  },
+  "pixelProtection": {
+    "changedPixels": 38562,
+    "changedPixelsOutsideAlphaMask": 0,
+    "mainBLKittenChangedPixels": 0,
+    "other3PanelsChangedPixels": 0,
+    "newFrontBannerChangedPixels": 0,
+    "existingMindQuestionCloudChangedPixels": 0
+  },
+  "actualGeometry": {
+    "selectedHeadEarsWhiskersConservativePixelXYXY": [
+      987,
+      618,
+      1152,
+      757
+    ],
+    "darkEarOutlineBeginsY": 619,
+    "headerMaximumObservedInkBottomNativeY": 614.39
+  },
+  "visualReview": "Root reviewed actual full panel/detail and accepted natural character/fruit treatment. Actual route proof followed by freshproduction264landscape+24portrait test passes; prior/candidate files retained.",
+  "maskExclusionPolygonsLocalXY": [
+    [
+      [
+        0,
+        162
+      ],
+      [
+        108,
+        202
+      ],
+      [
+        104,
+        208
+      ],
+      [
+        0,
+        208
+      ]
+    ],
+    [
+      [
+        330,
+        162
+      ],
+      [
+        216,
+        202
+      ],
+      [
+        216,
+        208
+      ],
+      [
+        330,
+        208
+      ]
+    ]
+  ]
+}

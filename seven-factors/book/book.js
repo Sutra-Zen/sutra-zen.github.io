@@ -110,7 +110,7 @@ function showPage(index, wantedCue = 0) {
   }
   $('#art-frame').hidden = !item.image;
   if (item.image) {
-    if ($('#art').getAttribute('src') !== item.image) $('#art').src = item.image;
+    window.SutraZenWideArtwork.useGeometry($('#art'), item.image, item.dimensions);
     $('#art').alt=i18n.getArtworkDescription(item.scene,activeLang,item.alt||plan.alt);
     $('#art-frame').style.setProperty('--art-ratio', item.dimensions.join(' / '));
     $('#art-frame').style.setProperty('--art-ratio-number', String(item.dimensions[0] / item.dimensions[1]));
@@ -137,8 +137,6 @@ function showPage(index, wantedCue = 0) {
   $('#position-text').textContent=uiText.pagePos(readingPosition()+1,readingSteps.length)+(uiText.pageContext?' · '+uiText.pageContext(index+1,pages.length):'');
   $('.scene').scrollTop = 0;
   if (window.scrollY) window.scrollTo(0, 0);
-  const next = pages.slice(index + 1).find(p => p.image && p.image !== item.image);
-  if (next) new Image().src = next.image;
   layoutArtwork();syncSharedUIText();scheduleBookLayout();
 }
 function layoutArtwork() {
@@ -226,14 +224,17 @@ function diagramContentExtent(){
  const ys=bookSceneRows('criticalRegions').flatMap(row=>(row.polygon||[]).map(point=>point[1]/100));
  for(const row of bookSceneRows('inscriptions')){const plan={...row,...row.languages?.[activeLang]};for(const box of[row.paperBox,plan.box])if(box)ys.push(box[1]/100,(box[1]+box[3])/100);}
  const plate=wideArt.getBoundingClientRect(),nativeGlyphBounds=[];
- for(const label of $('#art-overlays').children){if(getComputedStyle(label).display==='none'||getComputedStyle(label).visibility==='hidden')continue;const walker=document.createTreeWalker(label,NodeFilter.SHOW_TEXT);while(walker.nextNode()){if(!walker.currentNode.textContent.trim())continue;const range=document.createRange();range.selectNodeContents(walker.currentNode);for(const r of range.getClientRects()){const top=(r.top-plate.top)/plate.height,bottom=(r.bottom-plate.top)/plate.height;ys.push(top,bottom);nativeGlyphBounds.push([label.dataset.overlayId,top,bottom]);}}}
+ for(const label of $('#art-overlays').children){if(getComputedStyle(label).display==='none'||getComputedStyle(label).visibility==='hidden')continue;const shift=currentItem().scene==='S03'?(parseFloat(getComputedStyle(label).translate.split(' ')[1])||0):0,walker=document.createTreeWalker(label,NodeFilter.SHOW_TEXT);while(walker.nextNode()){if(!walker.currentNode.textContent.trim())continue;const range=document.createRange();range.selectNodeContents(walker.currentNode);for(const r of range.getClientRects()){const top=(r.top-shift-plate.top)/plate.height,bottom=(r.bottom-shift-plate.top)/plate.height;ys.push(top,bottom);nativeGlyphBounds.push([label.dataset.overlayId,top,bottom]);}}}
  return{top:Math.min(...ys),bottom:Math.max(...ys),nativeGlyphBounds};
 }
 
 function syncDiagramArtPlacement(){
  let doc=document,view=window,embedded=false;try{if(parent!==window){doc=parent.document;view=parent;embedded=true;}}catch{return;}
  const sceneId=currentItem().scene;
- const active=derivedArtworkVisible()&&['S11','S12'].includes(sceneId)&&innerWidth>innerHeight&&!pureArt()&&!$('.page').classList.contains('reader-subtitles-hidden');
+ // The complete Japanese candy term and ruby also need room below S03's
+ // creature on short native screens; contain the same plate and labels together.
+ const nativeHindrances=sceneId==='S03'&&!embedded&&activeLang==='ja'&&innerHeight<=520;
+ const active=derivedArtworkVisible()&&(['S11','S12'].includes(sceneId)||nativeHindrances)&&innerWidth>innerHeight&&!pureArt()&&!$('.page').classList.contains('reader-subtitles-hidden');
  if(!active){restoreDiagramArtPlacement();return;}
  const caption=embedded?doc.getElementById('ag-caption-content'):$('#caption'),capBand=embedded?doc.getElementById('ag-caption-band'):caption;
  const band=embedded?doc.getElementById('ag-scripture-band'):$('.scripture'),preview=embedded?doc.getElementById('ag-scripture-preview'):$('#verse .source-quotation')||$('#verse');
@@ -244,7 +245,7 @@ function syncDiagramArtPlacement(){
  const rows=embedded?Math.min(3,Number.parseInt(bodyStyle.webkitLineClamp,10)||3):3;
  const footPadding=(parseFloat(footer.paddingTop)||0)+(parseFloat(footer.paddingBottom)||0),gap=embedded?(parseFloat(footer.rowGap)||0):0;
  const viewport=view.visualViewport,visible=viewport&&Math.abs(viewport.scale-1)<.01?{top:viewport.offsetTop,bottom:Math.min(view.innerHeight,viewport.offsetTop+viewport.height)}:{top:0,bottom:view.innerHeight};
- const key=JSON.stringify([sceneId,activeLang,layoutRevision,view.innerWidth,view.innerHeight,caption.getBoundingClientRect().width,fontRevision,visible,diagramTypography.map(name=>capStyle.getPropertyValue(name)),['paddingTop','paddingRight','paddingBottom','paddingLeft','maxHeight'].map(name=>capStyle[name]),['paddingTop','paddingBottom'].map(name=>capBandStyle[name]),capBand.getBoundingClientRect().top,line,rows,footPadding,cueHeight,gap,footer.maxHeight]);
+ const key=JSON.stringify([sceneId,activeLang,layoutRevision,view.innerWidth,view.innerHeight,caption.getBoundingClientRect().width,fontRevision,visible,diagramTypography.map(name=>capStyle.getPropertyValue(name)),['paddingTop','paddingRight','paddingBottom','paddingLeft','maxHeight'].map(name=>capStyle[name]),['paddingTop','paddingBottom'].map(name=>capBandStyle[name]),capBand.getBoundingClientRect().top,line,rows,footPadding,cueHeight,gap,footer.maxHeight,...(nativeHindrances?[band.getBoundingClientRect().top]:[])]);
  let reserve=diagramReserveCache.get(key);
  if(!reserve){
   const captionInk=measureSceneCaption(doc,view,caption,pages[current].cues);
@@ -254,7 +255,9 @@ function syncDiagramArtPlacement(){
   // All six cues in each diagram use the same source heading. Preserve a
   // conservative zero offset if a future scene ever mixes heading formats.
   const headings=new Set(pages[current].cues.flatMap(cue=>cue.quotes.map(q=>q.source))),firstOffset=headings.size===1?firstSourceTextOffset(sourceHost):0;
-  const sourceTop=view.innerHeight-(parseFloat(footer.paddingBottom)||0)-cueHeight-gap-sourceHeight+firstOffset;
+  // Native teaching-label avoidance reserves the whole scripture band. S03
+  // containment respects that same boundary, so ruby is not lifted onto candy.
+  const sourceTop=nativeHindrances?band.getBoundingClientRect().top:view.innerHeight-(parseFloat(footer.paddingBottom)||0)-cueHeight-gap-sourceHeight+firstOffset;
   reserve={captionBottom,sourceTop,firstOffset,sourceHeight,content:diagramContentExtent()};diagramReserveCache.set(key,reserve);
  }
  const top=Math.max(visible.top,reserve.captionBottom)+6,bottom=Math.min(visible.bottom,reserve.sourceTop)-6,ratio=wideArt.naturalWidth/wideArt.naturalHeight;
@@ -274,14 +277,14 @@ function syncDiagramArtPlacement(){
 
 function clearWideArt(){restoreDiagramArtPlacement();setHidden(wideArt,true);scenePanel.classList.remove('has-wide-art');document.body.classList.remove('ag-has-wide-art');renderSceneArtLabels(false);syncWideFocus();restorePortraitClearance();scheduleBookLayout();}
 async function revealWideArt(){const request=wideRequest,source=currentWideKey;if(!layoutReady||wideLifecycleHidden||document.hidden||!source||wideArt.getAttribute('src')!==source||!wideArt.complete||!wideArt.naturalWidth)return;try{await wideArt.decode();}catch{if(request===wideRequest)clearWideArt();return;}if(request!==wideRequest||source!==currentWideKey||wideArt.getAttribute('src')!==source||wideLifecycleHidden||document.hidden)return;setHidden(wideArt,false);scenePanel.classList.add('has-wide-art');document.body.classList.add('ag-has-wide-art');renderSceneArtLabels(true);syncWideFocus();scheduleBookLayout();}
-function syncWideArtForCurrentImage(image){currentWideImage=image||'';currentWideKey=image?i18n.getWideSrc(image):'';wideRequest++;wideArt.dataset.wideScale=String(image?i18n.getWideScale(image):1);if(!currentWideKey){clearWideArt();return;}if(wideArt.getAttribute('src')!==currentWideKey){clearWideArt();wideArt.src=currentWideKey;}else if(wideArt.complete&&wideArt.naturalWidth>0)revealWideArt();else clearWideArt();}
+function syncWideArtForCurrentImage(image){currentWideImage=image||'';currentWideKey=image?i18n.getWideSrc(image):'';wideRequest++;window.SutraZenWideArtwork.expect(wideArt,currentWideKey,{scene:scenePanel,lang:activeLang,retry:()=>syncWideArtForCurrentImage(currentWideImage)});wideArt.dataset.wideScale=String(image?i18n.getWideScale(image):1);if(!currentWideKey){clearWideArt();return;}if(wideArt.getAttribute('src')!==currentWideKey){clearWideArt();wideArt.src=currentWideKey;}else if(wideArt.complete&&wideArt.naturalWidth>0)revealWideArt();else clearWideArt();}
 function scheduleBookLayout(){if(layoutQueued||wideLifecycleHidden)return;layoutQueued=true;requestAnimationFrame(()=>{layoutQueued=false;if(wideLifecycleHidden)return;syncDiagramArtPlacement();syncWideArtGeometry();renderSceneArtLabels(derivedArtworkVisible());syncWideFocus();syncPortraitClearance();syncSummaryReadingCard();});}
 wideArt.addEventListener('load',revealWideArt);wideArt.addEventListener('error',clearWideArt);$('#art').addEventListener('load',scheduleBookLayout);
 window.addEventListener('resize',scheduleBookLayout);window.visualViewport?.addEventListener('resize',scheduleBookLayout);window.visualViewport?.addEventListener('scroll',scheduleBookLayout);document.fonts.ready.then(scheduleBookLayout);document.fonts.addEventListener('loadingdone',()=>{fontRevision++;diagramReserveCache.clear();scheduleBookLayout();});
 window.addEventListener('pagehide',()=>{wideLifecycleHidden=true;wideRequest++;clearWideArt();restoreSummaryReadingCard();disconnectParentControls();});
 window.addEventListener('pageshow',()=>{wideLifecycleHidden=false;syncWideArtForCurrentImage(currentItem().image);watchParentControls();scheduleBookLayout();});
 document.addEventListener('visibilitychange',()=>{if(document.hidden){clearWideArt();restoreSummaryReadingCard();}else{revealWideArt();scheduleBookLayout();}});
-fetch('art-layout.json?v=seven-factors-wide-1').then(r=>{if(!r.ok)throw Error('Art layout '+r.status);return r.json();}).then(value=>{if(value.schema!==1||value.coordinateBasis!=='wide-percent')throw Error('Invalid artwork layout');artLayout=value;window.SEVEN_FACTORS_ART_LAYOUT=value;layoutReady=true;layoutRevision++;labelSignature='';focusSignature='';revealWideArt();scheduleBookLayout();}).catch(error=>{document.documentElement.dataset.bookArtLayoutError=String(error);layoutReady=false;clearWideArt();});
+fetch('art-layout.json?v=reader-corrections-20261212-1').then(r=>{if(!r.ok)throw Error('Art layout '+r.status);return r.json();}).then(value=>{if(value.schema!==1||value.coordinateBasis!=='wide-percent')throw Error('Invalid artwork layout');artLayout=value;window.SEVEN_FACTORS_ART_LAYOUT=value;layoutReady=true;layoutRevision++;labelSignature='';focusSignature='';revealWideArt();scheduleBookLayout();}).catch(error=>{document.documentElement.dataset.bookArtLayoutError=String(error);layoutReady=false;clearWideArt();});
 function appendAfterwordSources(){const sources=i18n.getAfterwordSources(activeLang);if(!sources.length)return;const section=document.createElement('section');section.className='editorial-sources';for(const row of sources){const p=document.createElement('p'),a=document.createElement('a');a.className='editorial-source-link';a.textContent=row.label;setSourceURL(a,row.href);p.append(a);section.append(p);}$('#summary-text').append(section);}
 
 function pureArt(){try{return(parent===window?document:parent.document).body.dataset.pure==='true';}catch{return false;}}

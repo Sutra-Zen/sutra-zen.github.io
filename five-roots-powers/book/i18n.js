@@ -19,7 +19,8 @@ window.FIVE_ROOTS_POWERS_I18N=(()=>{
   return'zh-Hant';
  }
  function artKey(name){return String(name||'').split(/[?#]/)[0].split('/').pop().replace(/\.(?:webp|jpe?g|png)$/i,'').replace(/-wide$/,'');}
- function getWideSrc(name){const key=artKey(name);return WIDE_IMAGES.has(key)?'images/wide/'+key+'-wide.jpg?v=five-roots-powers-wide-1':'';}
+ const RIVER_WIDE_FILES={S01:'S01-river-v2.png',S03:'S01-river-v2.png',S09:'S09-river-v2.png'};
+ function getWideSrc(name){const key=artKey(name);return WIDE_IMAGES.has(key)?'images/wide/'+(RIVER_WIDE_FILES[key]||key+'-wide.jpg')+'?v='+(RIVER_WIDE_FILES[key]?'roots-river-20261212-1':'five-roots-powers-wide-1'):'';}
  function getWideScale(name){return (2612/1080)/getArtRatio(name);}
  function getArtRatio(name){const d=DIMENSIONS[artKey(name)];return d?d[0]/d[1]:16/9;}
  function getUI(lang){const value=UI[normalizeLang(lang)];return{...value,pagePos:(i,n)=>value.pagePos.replace('{i}',String(i)).replace('{n}',String(n))};}

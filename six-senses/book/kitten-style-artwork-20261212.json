@@ -1,0 +1,622 @@
+{
+  "schemaVersion": 1,
+  "bookId": "six-senses",
+  "scope": "2026-12-12 author-authorized nose/tongue/mind four-panel kitten-style refresh only",
+  "approvedStyleReference": {
+    "path": "/workspace/sutrazen-map/six-senses/book/images/wide/eye-wide.jpg",
+    "dimensions": [
+      2612,
+      1080
+    ],
+    "bytes": 766185,
+    "sha256": "c16091607d0d280e36c906d410905274e800346d738f09deaba36a7e00c692f8",
+    "repositoryPath": "six-senses/book/images/wide/eye-wide.jpg",
+    "matchesGitHEAD": true
+  },
+  "originalLayoutReferences": {
+    "nose": {
+      "path": "/workspace/sutrazen-map/six-senses/book/images/wide/nose-wide.jpg",
+      "dimensions": [
+        2612,
+        1080
+      ],
+      "bytes": 880075,
+      "sha256": "2770b370a01b1d816f347abc66f4e26498da8e0866b8f819b6fb55cd61185ab0",
+      "repositoryPath": "six-senses/book/images/wide/nose-wide.jpg",
+      "matchesGitHEAD": true
+    },
+    "tongue": {
+      "path": "/workspace/sutrazen-map/six-senses/book/images/wide/tongue-wide.jpg",
+      "dimensions": [
+        2612,
+        1080
+      ],
+      "bytes": 785863,
+      "sha256": "3cbe5ff1f2bef42cd47dca3c382bee5025993bb689a8af0d10c89da6a40b9046",
+      "repositoryPath": "six-senses/book/images/wide/tongue-wide.jpg",
+      "matchesGitHEAD": true
+    },
+    "mind": {
+      "path": "/workspace/sutrazen-map/six-senses/book/images/wide/mind-wide.jpg",
+      "dimensions": [
+        2612,
+        1080
+      ],
+      "bytes": 655735,
+      "sha256": "abdaedc82a47fa04ed9bb413f7d70a8ff89a1f564630b6466e8bdf4ce25ad4f1",
+      "repositoryPath": "six-senses/book/images/wide/mind-wide.jpg",
+      "matchesGitHEAD": true
+    }
+  },
+  "policy": "All original and earlier approved assets stay unchanged. Only three new PNG deliveries are intended for publication; all intermediate candidates/native generations are preserved privately. Reader/layout/i18n integration belongs to root.",
+  "encodingDisclosure": "2612x1080 is delivery size, not native generation resolution. Every complete native frame is normalized once with Lanczos to the delivery dimensions and losslessly encoded as PNG, without cropping or extra sharpening. Native and delivery aspect ratios differ slightly; exact dimensions and percent normalization are recorded.",
+  "assets": [
+    {
+      "scene": "nose",
+      "delivery": {
+        "path": "/workspace/sutrazen-map/six-senses/book/images/wide/nose-eye-style-v3.png",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 4249977,
+        "sha256": "568da35ad4a16474da0c3c66e4d92d03e0f2db6f7fdcea1a72dfe8b3c45cd76b",
+        "repositoryPath": "six-senses/book/images/wide/nose-eye-style-v3.png"
+      },
+      "native": {
+        "path": "/workspace/artifacts/aggregates-labels-tone-20261212/six-art/nose-final-native.png",
+        "dimensions": [
+          1927,
+          816
+        ],
+        "bytes": 2667870,
+        "sha256": "50f99286b57d367e431fda8ca6c903840af1114376660642d685bbfb334561bb"
+      },
+      "processing": {
+        "tool": "ImageMagick",
+        "command": [
+          "magick",
+          "/workspace/artifacts/aggregates-labels-tone-20261212/six-art/nose-final-native.png",
+          "-filter",
+          "Lanczos",
+          "-resize",
+          "2612x1080!",
+          "-strip",
+          "/workspace/sutrazen-map/six-senses/book/images/wide/nose-eye-style-v3.png"
+        ],
+        "crop": false,
+        "additionalSharpening": false,
+        "encoding": "lossless PNG",
+        "nativeResolutionClaim": false,
+        "aspectRatioNormalizationPercent": 2.41365
+      },
+      "visualReview": "Main character style/anatomy and all four story actions inspected; blank teaching fields preserved for root integration."
+    },
+    {
+      "scene": "tongue",
+      "delivery": {
+        "path": "/workspace/sutrazen-map/six-senses/book/images/wide/tongue-eye-style-v2.png",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 4459421,
+        "sha256": "22ff2d2922f774caa78fd2de066984b9db6e65549fa06335f0234303d23b7ff0",
+        "repositoryPath": "six-senses/book/images/wide/tongue-eye-style-v2.png"
+      },
+      "native": {
+        "path": "/workspace/artifacts/aggregates-labels-tone-20261212/six-art/tongue-final-native.png",
+        "dimensions": [
+          1951,
+          806
+        ],
+        "bytes": 2847705,
+        "sha256": "6a89a7b3276496384709aa654b74c64c532b1489cfd7dfb551771721aba75dcb"
+      },
+      "processing": {
+        "tool": "ImageMagick",
+        "command": [
+          "magick",
+          "/workspace/artifacts/aggregates-labels-tone-20261212/six-art/tongue-final-native.png",
+          "-filter",
+          "Lanczos",
+          "-resize",
+          "2612x1080!",
+          "-strip",
+          "/workspace/sutrazen-map/six-senses/book/images/wide/tongue-eye-style-v2.png"
+        ],
+        "crop": false,
+        "additionalSharpening": false,
+        "encoding": "lossless PNG",
+        "nativeResolutionClaim": false,
+        "aspectRatioNormalizationPercent": -0.08581
+      },
+      "visualReview": "Main character style/anatomy and all four story actions inspected; blank teaching fields preserved for root integration."
+    },
+    {
+      "scene": "mind",
+      "delivery": {
+        "path": "/workspace/sutrazen-map/six-senses/book/images/wide/mind-eye-style-v3.png",
+        "dimensions": [
+          2612,
+          1080
+        ],
+        "bytes": 3803511,
+        "sha256": "0b1d2fe77e5a4fa9895d15db1cca5ee018931bb85c397da88663b01d11ebf062",
+        "repositoryPath": "six-senses/book/images/wide/mind-eye-style-v3.png"
+      },
+      "native": {
+        "path": "/workspace/artifacts/aggregates-labels-tone-20261212/six-art/mind-final-native.png",
+        "dimensions": [
+          1928,
+          815
+        ],
+        "bytes": 2409167,
+        "sha256": "798fd0d972d7b3d4d54b18016df407cf93ddbfd6320fdff004c44b39f5010ca4"
+      },
+      "processing": {
+        "tool": "ImageMagick",
+        "command": [
+          "magick",
+          "/workspace/artifacts/aggregates-labels-tone-20261212/six-art/mind-final-native.png",
+          "-filter",
+          "Lanczos",
+          "-resize",
+          "2612x1080!",
+          "-strip",
+          "/workspace/sutrazen-map/six-senses/book/images/wide/mind-eye-style-v3.png"
+        ],
+        "crop": false,
+        "additionalSharpening": false,
+        "encoding": "lossless PNG",
+        "nativeResolutionClaim": false,
+        "aspectRatioNormalizationPercent": 2.23509
+      },
+      "visualReview": "Main character style/anatomy and all four story actions inspected; blank teaching fields preserved for root integration."
+    }
+  ],
+  "generationChain": [
+    {
+      "scene": "nose",
+      "requestFile": "/workspace/artifacts/aggregates-labels-tone-20261212/six-art/nose-request.json",
+      "requestSHA256": "2339e18435497c6dc26aa2335e54b029e1174152d54fc038fe8153eac2deb183",
+      "prompt": "Create a completely redrawn, polished, crisp hand-painted children's picture-book four-panel comic using the TWO supplied reference images. The FIRST reference (eye-wide) is the approved character/style model: match that exact lovable orange tabby kitten, round plump cheeks and body, broad rounded head, large expressive glossy black pupils with small white sclera when eyes are open, pink inner ears, tiny warm orange-brown nose, clean smiling muzzle, three forehead stripes, short natural whiskers, confident dark brown clean outlines, clear warm watercolor/gouache brushwork with fine paper texture. Preserve a visibly hand-drawn finish but no blur, waxy smoothing or noisy marks obscuring forms. The SECOND reference supplies the precise story, existing four-panel arrangement and approximate placement of all actors, diagrams and blank writing fields. Redraw every kitten to match the first reference rather than copying the unattractive kitten proportions from the second. Output one very wide approximately 2.42:1 full-frame image, intended delivery 2612×1080; four rectangular panels in an exact 2×2 grid, single thin warm cream separators at x50% and y50%. Keep all key actors/actions/story props inside the centered original 1.62:1 story-safe region (approximately x16.5% through83.5%); only scenery extends farther into the outer left/right wings. Preserve the eye-model cats' anatomy and warmth consistently in every panel. No text, no letters, no symbols resembling writing, no watermarks. Existing thought/speech fields stay fully blank for four-language HTML overlays. No pasted center/outpaint seams, no color boundary lines except the two comic separators. No new objects, extra tails, duplicate limbs or impossible object occlusions.\n\nNOSE STORY, preserve the second reference layout: TOP LEFT, sunny flower garden, a cute plump orange kitten at about x31%,y27% approaches and smells a large pink flower just to the right at x43%,y33%, a single delicate cream scent curl joins flower to nose. Keep a small neat brain diagram on the upper forehead around x31%,y16% for the later webpage consciousness label; it is an external teaching symbol, never a wound. The nose must be a small cute cat nose, not a projecting human snout. Four properly attached natural paws or a similarly faithful compact seated kitten pose, just ONE tail from the rump, no limbs merging with flower stem. TOP RIGHT, close portrait of the same kitten around x65%,y27%, eyes peacefully closed, enjoying the same pink flower near x75%,y34%; red heart at x77%,y17%, warm yellow glow. BOTTOM LEFT, same kitten sitting happily around x27%,y80%, pink flower at x34%,y85%, pastel pink sunset garden; large EMPTY cream thought cloud to kitten's upper right, approximately x34.5%–49%,y54%–78%, with clear blank center. BOTTOM RIGHT, kitten around x73%,y80% looks gently sad and disappointed at the wilted drooping flower to its left around x60%,y88%, one small broken red heart between flower and kitten. Large EMPTY cream thought cloud above-left around x52%–67%,y54%–77%; blue evening garden. Each body should be pleasantly round and cute like eye reference, expressive but not grotesque, all eyes aligned and matched. Preserve plants/garden extending into both wings, coherent lighting within each panel. Do not replace the withered flower with a fresh one, and do not move either lower thought cloud to the opposite side.",
+      "parents": [
+        {
+          "path": "/workspace/sutrazen-map/six-senses/book/images/wide/eye-wide.jpg",
+          "dimensions": [
+            2612,
+            1080
+          ],
+          "bytes": 766185,
+          "sha256": "c16091607d0d280e36c906d410905274e800346d738f09deaba36a7e00c692f8"
+        },
+        {
+          "path": "/workspace/sutrazen-map/six-senses/book/images/wide/nose-wide.jpg",
+          "dimensions": [
+            2612,
+            1080
+          ],
+          "bytes": 880075,
+          "sha256": "2770b370a01b1d816f347abc66f4e26498da8e0866b8f819b6fb55cd61185ab0"
+        }
+      ],
+      "native": {
+        "path": "/workspace/artifacts/aggregates-labels-tone-20261212/six-art/nose-initial-native.png",
+        "dimensions": [
+          1928,
+          816
+        ],
+        "bytes": 2996184,
+        "sha256": "9aaee29484773c7605acb2b0437defc3939cf2d25572ca200b8ee5a16b2ee005"
+      },
+      "nativeStoredAsHardlink": true
+    },
+    {
+      "scene": "nose",
+      "requestFile": "/workspace/artifacts/aggregates-labels-tone-20261212/six-art/nose-mouth-refinement-request.json",
+      "requestSHA256": "f89bdb8d0e504a5d94124e94f2820a44939b9efff230061be3e3e36a3cfce647",
+      "prompt": "Edit this existing complete four-panel illustration with the smallest possible local change. In the BOTTOM-RIGHT panel ONLY, the orange kitten is seeing a wilted flower and feeling sad. Change ONLY its mouth from the current upward-curving smile into a small clearly DOWNWARD-CURVING closed frown, gently sad like a worried child. Preserve its cute round face, large glossy eyes, concerned eyebrows, nose, whiskers, cheeks and all other pixels/composition as faithfully as possible. Do NOT make the face grotesque or angry. Keep the drooping flower and broken red heart. Keep every other kitten, flower, brain symbol, blank thought cloud, plant, panel separator, layout, palette and clean hand-drawn texture unchanged. No text, no new objects, no repositioning, no extra limbs or tails. Full approximately2.42:1 wide four-panel frame, no cropping.",
+      "parents": [
+        {
+          "path": "/workspace/generated_images/exec-a4ad3099-d34b-4746-ab0d-f2e091d720b1.png",
+          "dimensions": [
+            1928,
+            816
+          ],
+          "bytes": 2996184,
+          "sha256": "9aaee29484773c7605acb2b0437defc3939cf2d25572ca200b8ee5a16b2ee005"
+        }
+      ],
+      "native": {
+        "path": "/workspace/artifacts/aggregates-labels-tone-20261212/six-art/nose-mouth-native.png",
+        "dimensions": [
+          1927,
+          816
+        ],
+        "bytes": 2811101,
+        "sha256": "326f0ebbd55bb12f113a3444a52c95210fde3d8da588ec9cca15b0060f8f5e2f"
+      },
+      "nativeStoredAsHardlink": true
+    },
+    {
+      "scene": "nose",
+      "requestFile": "/workspace/artifacts/aggregates-labels-tone-20261212/six-art/nose-final-center-safe-request.json",
+      "requestSHA256": "b4fff05e39be094dc3d576906c8ead4e072dda087edb4ca56445e5473c78f831",
+      "prompt": "Apply a minimal framing correction to this exact four-panel comic. Preserve the approved cute round eye-reference kitten style, all faces/expressions/actions, every flower, empty thought cloud, brain, heart and panel separator. In BOTH LEFT panels, absolutely no orange kitten body, ear, paw, whisker or tail may extend LEFT of x20% of the FULL canvas; that left20% is only garden scenery. Top-left kitten face/action stays where it is, but redraw its single tail much closer BEHIND its rump/body so its outermost left edge lies at x21%, not x16%; make a small natural compact tail curl tucked behind the rump, never an extra growth on the back. In bottom-left, shift the main kitten very slightly RIGHT (about1.5%fullwidth) and similarly tuck its single tail behind its rump, so the whole cute kitten is inside x20%..35%. Preserve its peaceful face and shape. Do not move the lower-left blank thought cloud or flower. In both cases tails can be partly naturally occluded behind their own bodies. Keep the entire right column exactly unchanged, including bottom-right SAD FROWN, wilted flower and broken heart. Preserve crisp hand-drawn texture, no lettering, no cropping, full wide approximately2.42:1 image.",
+      "parents": [
+        {
+          "path": "/workspace/generated_images/exec-e9253119-db08-43db-85a1-002caa79d3e3.png",
+          "dimensions": [
+            1927,
+            816
+          ],
+          "bytes": 2811101,
+          "sha256": "326f0ebbd55bb12f113a3444a52c95210fde3d8da588ec9cca15b0060f8f5e2f"
+        }
+      ],
+      "native": {
+        "path": "/workspace/artifacts/aggregates-labels-tone-20261212/six-art/nose-center-native.png",
+        "dimensions": [
+          1927,
+          816
+        ],
+        "bytes": 2734749,
+        "sha256": "098d0c593618c19872082069511500c09ba86e3e6a504289ca6acd2e2188a215"
+      },
+      "nativeStoredAsHardlink": true
+    },
+    {
+      "scene": "nose",
+      "requestFile": "/workspace/artifacts/aggregates-labels-tone-20261212/six-art/nose-tail-occlusion-request.json",
+      "requestSHA256": "012948a9f2e8b7bc7e291ab06ca4bbd0d2ddcd695a061b22288348d04db762d4",
+      "prompt": "Very small precise cleanup: in the TOP-LEFT and BOTTOM-LEFT panels ONLY, completely hide the orange kitten's tail naturally BEHIND its own body, so NO tail silhouette is visible to the left of either kitten. Remove the entire currently visible left-side curved orange tail shape in each of these two panels and replace that small shape with the matching garden background. Preserve each kitten's body outline, rump, four correct paws, face, ears, expression and every stripe otherwise exactly. The tail is naturally behind the rump, not a cut stump, no bump and no extra back strip. Do NOT hide/remove/change any tail in the right panels. All flowers, brain, scent curl, blank clouds, hearts and all background/panel borders unchanged. No new objects or text. Preserve the exact full wide image size/framing and crisp hand-drawn style.",
+      "parents": [
+        {
+          "path": "/workspace/generated_images/exec-87eb170f-fa16-4707-81ad-2c6ca56ce425.png",
+          "dimensions": [
+            1927,
+            816
+          ],
+          "bytes": 2734749,
+          "sha256": "098d0c593618c19872082069511500c09ba86e3e6a504289ca6acd2e2188a215"
+        }
+      ],
+      "native": {
+        "path": "/workspace/artifacts/aggregates-labels-tone-20261212/six-art/nose-final-native.png",
+        "dimensions": [
+          1927,
+          816
+        ],
+        "bytes": 2667870,
+        "sha256": "50f99286b57d367e431fda8ca6c903840af1114376660642d685bbfb334561bb"
+      },
+      "nativeStoredAsHardlink": true
+    },
+    {
+      "scene": "tongue",
+      "requestFile": "/workspace/artifacts/aggregates-labels-tone-20261212/six-art/tongue-request.json",
+      "requestSHA256": "272e988171fb8055c6d5952d671bd4646576406ce63486f15b53a709bf1e09ec",
+      "prompt": "Create a completely redrawn, polished, crisp hand-painted children's picture-book four-panel comic using the TWO supplied reference images. The FIRST reference (eye-wide) is the approved character/style model: match that exact lovable orange tabby kitten, round plump cheeks and body, broad rounded head, large expressive glossy black pupils with small white sclera when eyes are open, pink inner ears, tiny warm orange-brown nose, clean smiling muzzle, three forehead stripes, short natural whiskers, confident dark brown clean outlines, clear warm watercolor/gouache brushwork with fine paper texture. Preserve a visibly hand-drawn finish but no blur, waxy smoothing or noisy marks obscuring forms. The SECOND reference supplies the precise story, existing four-panel arrangement and approximate placement of all actors, diagrams and blank writing fields. Redraw every kitten to match the first reference rather than copying the unattractive kitten proportions from the second. Output one very wide approximately 2.42:1 full-frame image, intended delivery 2612×1080; four rectangular panels in an exact 2×2 grid, single thin warm cream separators at x50% and y50%. Keep all key actors/actions/story props inside the centered original 1.62:1 story-safe region (approximately x16.5% through83.5%); only scenery extends farther into the outer left/right wings. Preserve the eye-model cats' anatomy and warmth consistently in every panel. No text, no letters, no symbols resembling writing, no watermarks. Existing thought/speech fields stay fully blank for four-language HTML overlays. No pasted center/outpaint seams, no color boundary lines except the two comic separators. No new objects, extra tails, duplicate limbs or impossible object occlusions.\n\nTONGUE STORY, preserve the second reference layout: TOP LEFT cozy kitchen, the eye-model orange kitten shown in natural left-side profile around x27%,y26%, mouth facing right, extends a short normal pink tongue to touch the left face of a single strawberry layer-cake slice on a plate at x41%,y31%. Keep the small teaching brain symbol centered on upper forehead near x28%,y17%. The kitten stands OUTSIDE the table to the left; chest, shoulder and forearm connect naturally. One forepaw rests visibly ON TOP of the near wooden tabletop at about x31%,y39%; the table edge is below that paw and cannot pass through the kitten's chest, neck or arm. The rest of its torso remains behind/outside the table boundary. Absolutely NO visible tail in this upper-left panel and no extra strip, hump or growth on its back. Clear plate, strawberry, cake layers, two ordinary jars and kitchen cabinets, no writing. TOP RIGHT same kitten portrait at x64%,y27%, eyes joyfully closed, normal little tongue out, red heart at x76%,y40%, sunny warm background and window. BOTTOM LEFT kitten around x26%,y78%, seated correctly BEHIND a wooden dining table whose top begins near y90%, only forepaws resting on tabletop; holds one normal fork with a natural paw grip, never embedded in the table. Same single strawberry cake slice on a plate to right at x41%,y87%. A cream thought cloud above cake around x36%–48%,y54%–77% contains ONE clear strawberry and small sparkles, no letters. BOTTOM RIGHT same plump kitten around x71%,y80% seated behind a wooden table, two forepaws on the tabletop edge, looks frustrated at the EMPTY plate to its left near x61%,y95%; no cake in this panel. Frustrated raised fur and eyebrows remain cute, not scary or distorted, one small sweat drop. Large completely EMPTY cream thought cloud to upper LEFT around x52%–65%,y54%–77% for HTML words. Keep table perspective and occlusion continuous in both lower panels, all bodies behind their table surfaces and hands correctly in front. Preserve outer-wing kitchen scenery.",
+      "parents": [
+        {
+          "path": "/workspace/sutrazen-map/six-senses/book/images/wide/eye-wide.jpg",
+          "dimensions": [
+            2612,
+            1080
+          ],
+          "bytes": 766185,
+          "sha256": "c16091607d0d280e36c906d410905274e800346d738f09deaba36a7e00c692f8"
+        },
+        {
+          "path": "/workspace/sutrazen-map/six-senses/book/images/wide/tongue-wide.jpg",
+          "dimensions": [
+            2612,
+            1080
+          ],
+          "bytes": 785863,
+          "sha256": "3cbe5ff1f2bef42cd47dca3c382bee5025993bb689a8af0d10c89da6a40b9046"
+        }
+      ],
+      "native": {
+        "path": "/workspace/artifacts/aggregates-labels-tone-20261212/six-art/tongue-final-native.png",
+        "dimensions": [
+          1951,
+          806
+        ],
+        "bytes": 2847705,
+        "sha256": "6a89a7b3276496384709aa654b74c64c532b1489cfd7dfb551771721aba75dcb"
+      },
+      "nativeStoredAsHardlink": true
+    },
+    {
+      "scene": "mind",
+      "requestFile": "/workspace/artifacts/aggregates-labels-tone-20261212/six-art/mind-request.json",
+      "requestSHA256": "98b67aee754120c0e8aa68056e5b170ac819321d1ec34c593b0f9f5f849b38a4",
+      "prompt": "Create a completely redrawn, polished, crisp hand-painted children's picture-book four-panel comic using the TWO supplied reference images. The FIRST reference (eye-wide) is the approved character/style model: match that exact lovable orange tabby kitten, round plump cheeks and body, broad rounded head, large expressive glossy black pupils with small white sclera when eyes are open, pink inner ears, tiny warm orange-brown nose, clean smiling muzzle, three forehead stripes, short natural whiskers, confident dark brown clean outlines, clear warm watercolor/gouache brushwork with fine paper texture. Preserve a visibly hand-drawn finish but no blur, waxy smoothing or noisy marks obscuring forms. The SECOND reference supplies the precise story, existing four-panel arrangement and approximate placement of all actors, diagrams and blank writing fields. Redraw every kitten to match the first reference rather than copying the unattractive kitten proportions from the second. Output one very wide approximately 2.42:1 full-frame image, intended delivery 2612×1080; four rectangular panels in an exact 2×2 grid, single thin warm cream separators at x50% and y50%. Keep all key actors/actions/story props inside the centered original 1.62:1 story-safe region (approximately x16.5% through83.5%); only scenery extends farther into the outer left/right wings. Preserve the eye-model cats' anatomy and warmth consistently in every panel. No text, no letters, no symbols resembling writing, no watermarks. Existing thought/speech fields stay fully blank for four-language HTML overlays. No pasted center/outpaint seams, no color boundary lines except the two comic separators. No new objects, extra tails, duplicate limbs or impossible object occlusions.\n\nMIND STORY, preserve the second reference layout: TOP LEFT the same eye-model plump orange kitten sits peacefully inside a cozy room around x26%,y27%, eyes closed, small clean brain teaching diagram on upper forehead around x27%,y18%. To its upper right at x39%,y20%, a cream-bordered memory thought cloud shows two cute round kittens (one white/cream, one orange) playing together in a green garden. Both miniature friends have normal kitten ears/paws/tails, no extra limbs; keep a clear patch of empty green grass along the bottom of this memory cloud around x40%,y34% for a later web label. TOP RIGHT same orange kitten close-up x64%,y26%, peaceful closed eyes, warm red heart at x77%,y20%; soft mauve room, lamp/wooden cabinet in outer right wing. BOTTOM LEFT same orange kitten around x27%,y80%, closed eyes and warm small smile, small red heart over chest. Upper right contains a cream friend's kitten-head portrait in a pink thought badge around x40%,y64%; beneath that portrait is a broad entirely EMPTY golden ribbon approximately x35.5%–46.5%,y69%–75% for the four-language friendship label. The ribbon must remain blank and not cover the friend's face. BOTTOM RIGHT at night, same round orange kitten at x65%,y81% lies curled naturally on a soft blue bed, sadly thinking of the friend who moved away. Two ordinary front paws rest on the bedding; one natural curled tail around hindquarters, no extra tail or detached limb. A small framed photo of the cream friend stands on the bedside table to LEFT near x54%,y81%. A large EMPTY cream thought cloud is above-right, approximately x70%–82%,y54%–76%, with two small thought dots near kitten, no letters. Keep this cloud separate from the ears and leave its center unobstructed. Preserve night window/curtain in outer right wing and books/plants in outer left wing. Every kitten, including thought-memory friends and photo, uses the same cute, chubby, gentle eye-reference style; no narrow pinched faces or strange eyes.",
+      "parents": [
+        {
+          "path": "/workspace/sutrazen-map/six-senses/book/images/wide/eye-wide.jpg",
+          "dimensions": [
+            2612,
+            1080
+          ],
+          "bytes": 766185,
+          "sha256": "c16091607d0d280e36c906d410905274e800346d738f09deaba36a7e00c692f8"
+        },
+        {
+          "path": "/workspace/sutrazen-map/six-senses/book/images/wide/mind-wide.jpg",
+          "dimensions": [
+            2612,
+            1080
+          ],
+          "bytes": 655735,
+          "sha256": "abdaedc82a47fa04ed9bb413f7d70a8ff89a1f564630b6466e8bdf4ce25ad4f1"
+        }
+      ],
+      "native": {
+        "path": "/workspace/artifacts/aggregates-labels-tone-20261212/six-art/mind-initial-native.png",
+        "dimensions": [
+          1928,
+          815
+        ],
+        "bytes": 3014968,
+        "sha256": "5385941c06b7d4a1cab8d81033c9e53fb300be51ed5f95fb06000eb9658860b1"
+      },
+      "nativeStoredAsHardlink": true
+    },
+    {
+      "scene": "mind",
+      "requestFile": "/workspace/artifacts/aggregates-labels-tone-20261212/six-art/mind-tail-refinement-request.json",
+      "requestSHA256": "c3435db25773c2964bb8112fe3011220ba49406e4ae34cdd8340820756540863",
+      "prompt": "Make a very small local correction to this exact four-panel picture-book illustration. In ONLY the TOP-LEFT and BOTTOM-LEFT panels, tuck each orange kitten's SINGLE tail closer behind its own rounded body, bringing the leftmost edge of both tails to at least x18.0% of the FULL canvas width (currently aboutx15%). Each tail still emerges naturally from the rump, curves upward once, and stays behind its kitten, with no extra tails or limbs. Keep the two complete cats and their tails within the central crop x16.5%–83.5%. Do NOT move either kitten's head, body, front paws, brain diagram, heart, memory cloud, friend's portrait or blank ribbon. Keep the entire right column EXACTLY the same, including sad kitten on blue bed, friend's framed photo, and EMPTY thought bubble. Preserve all outlines, colors, four-panel separators, background, cute round faces and crisp hand-drawn style. No text, no new objects. Full wide approximately2.42:1 image, no cropping, no other changes.",
+      "parents": [
+        {
+          "path": "/workspace/generated_images/exec-8e70913d-5665-480c-8a1e-e2b424c188a0.png",
+          "dimensions": [
+            1928,
+            815
+          ],
+          "bytes": 3014968,
+          "sha256": "5385941c06b7d4a1cab8d81033c9e53fb300be51ed5f95fb06000eb9658860b1"
+        }
+      ],
+      "native": {
+        "path": "/workspace/artifacts/aggregates-labels-tone-20261212/six-art/mind-tail-native.png",
+        "dimensions": [
+          1928,
+          815
+        ],
+        "bytes": 2708214,
+        "sha256": "37c21c81e8e6c170bbbd29218745376af1a9787820f0785f04fab0a82027809b"
+      },
+      "nativeStoredAsHardlink": true
+    },
+    {
+      "scene": "mind",
+      "requestFile": "/workspace/artifacts/aggregates-labels-tone-20261212/six-art/mind-central-safe-refinement-request.json",
+      "requestSHA256": "b93ad914ec42d5300a6a69119f737b1db58797a2cb8f4a5257df5eaa532fb019",
+      "prompt": "Keep this exact four-panel illustration and all scenery/layout. Change only the SIZE of the main orange kitten in the TOP-LEFT and BOTTOM-LEFT panels: make EACH of these two complete main kittens, including its single tail and its forehead brain/chest-heart symbol, about 12% smaller, preserving its round plump proportions exactly. Anchor the bottom-right of each kitten in its current location so paws remain on the floor; the scaling must bring ALL tail pixels to the RIGHT of full-canvas x17.5%. Do not merely bend the tail by a few pixels: the entire left-column kitten/tail silhouette must fit safely inside x17.5%..32% of the full image. Clear background fills the small vacated area naturally. Preserve their exact peaceful expression, eye-model round cute face, hand-drawn brushwork and natural anatomy. Do not move or resize the memory thought cloud, friends, blank friendship ribbon, or either right-panel kitten. Right column, bed, framed photo, empty night thought cloud, all objects and the exact grid remain unchanged. No extra limbs, no extra tail, no lettering. Full wide frame unchanged.",
+      "parents": [
+        {
+          "path": "/workspace/generated_images/exec-dcfb896e-1402-48ca-9827-fe4cf8e2c146.png",
+          "dimensions": [
+            1928,
+            815
+          ],
+          "bytes": 2708214,
+          "sha256": "37c21c81e8e6c170bbbd29218745376af1a9787820f0785f04fab0a82027809b"
+        }
+      ],
+      "native": {
+        "path": "/workspace/artifacts/aggregates-labels-tone-20261212/six-art/mind-scale-native.png",
+        "dimensions": [
+          1928,
+          815
+        ],
+        "bytes": 2566290,
+        "sha256": "84c946357a10a8c945d325549be1035527bf4693d190297105cd02130bdacb16"
+      },
+      "nativeStoredAsHardlink": true
+    },
+    {
+      "scene": "mind",
+      "requestFile": "/workspace/artifacts/aggregates-labels-tone-20261212/six-art/mind-final-center-safe-request.json",
+      "requestSHA256": "dbbd0f2d6af99cf51025f8764bdfc6d5642e95b1e04d034d4aa34d2088f8ba09",
+      "prompt": "Make only a small position correction to the LEFT column of this exact four-panel comic. All orange kitten silhouettes including every tail/ear/paw/whisker must lie RIGHT of x20% of the FULL canvas, with room to spare; x0..20% is room scenery only. Move the main kitten in BOTH LEFT panels about2.3%fullwidth RIGHT, preserving exactly its current round cute face, proportions, expression, brain/chest-heart symbol and front paws. Tuck its one tail closer behind its rump by an additional small amount so its outer left edge is safely at x21%, not x16%. A single compact natural tail, partly occluded behind the rump if needed, no extra appendage. To retain breathing room, move the TOP-LEFT memory thought cloud with both playing friends only about1.5%fullwidth RIGHT, preserving the empty grass patch below them; it must stay within the left panel and not touch the central separator. Move the BOTTOM-LEFT friend's portrait/EMPTY golden ribbon badge only about1%fullwidth RIGHT so it remains separate from the main kitten's head. Keep every object otherwise unchanged. Keep the ENTIRE RIGHT COLUMN identical, including the joyful kitten, heart, sad curled kitten on blue bed, framed friend photo and EMPTY thought cloud. No new objects, no text, no face redesign, no cropping; exact same full wide frame/grid and clear hand-drawn brushwork.",
+      "parents": [
+        {
+          "path": "/workspace/generated_images/exec-f64d4c2d-ca91-4a28-a939-d4132e2cccae.png",
+          "dimensions": [
+            1928,
+            815
+          ],
+          "bytes": 2566290,
+          "sha256": "84c946357a10a8c945d325549be1035527bf4693d190297105cd02130bdacb16"
+        }
+      ],
+      "native": {
+        "path": "/workspace/artifacts/aggregates-labels-tone-20261212/six-art/mind-center-native.png",
+        "dimensions": [
+          1928,
+          815
+        ],
+        "bytes": 2483778,
+        "sha256": "1b87d9fecc539f2386686436e6ff81aba6bea7b4c0fa96e4117fdcdb99cdfc52"
+      },
+      "nativeStoredAsHardlink": true
+    },
+    {
+      "scene": "mind",
+      "requestFile": "/workspace/artifacts/aggregates-labels-tone-20261212/six-art/mind-tail-occlusion-request.json",
+      "requestSHA256": "922d6eacbaaa6a0ada62418955fda5d1f0fad8149425fa62d3a2ea9824388af6",
+      "prompt": "Very small precise cleanup: in the TOP-LEFT and BOTTOM-LEFT panels ONLY, completely hide the main orange kitten's tail naturally BEHIND its own body, so NO tail silhouette is visible to the left of either main kitten. Remove the entire currently visible left-side curved orange tail shape in those two panels and replace that small shape with the matching room background. Preserve each main kitten's body/rump outline, paws, round cute face, ears, expression, brain/chest-heart, pose and size otherwise exactly. The tail is naturally behind the rump, not a cut stump, no bump and no extra strip on the back. Do NOT change ANY miniature friend kitten or tail in the memory bubble, portrait, photo or right column. All thought bubbles, blank golden friendship ribbon, night bed, scenery, panel borders and style exactly unchanged. No lettering, no new objects. Preserve the full wide image framing.",
+      "parents": [
+        {
+          "path": "/workspace/generated_images/exec-e21f8fe4-a93a-4550-bade-4bd3c60656ed.png",
+          "dimensions": [
+            1928,
+            815
+          ],
+          "bytes": 2483778,
+          "sha256": "1b87d9fecc539f2386686436e6ff81aba6bea7b4c0fa96e4117fdcdb99cdfc52"
+        }
+      ],
+      "native": {
+        "path": "/workspace/artifacts/aggregates-labels-tone-20261212/six-art/mind-final-native.png",
+        "dimensions": [
+          1928,
+          815
+        ],
+        "bytes": 2409167,
+        "sha256": "798fd0d972d7b3d4d54b18016df407cf93ddbfd6320fdff004c44b39f5010ca4"
+      },
+      "nativeStoredAsHardlink": true
+    }
+  ],
+  "layoutObservations": {
+    "coordinateBasis": "approximate full-wide image percentages; not original-center-frame percentages",
+    "scenes": {
+      "nose": {
+        "brainCenter": [
+          30.2,
+          16.3
+        ],
+        "scentToNoseCenter": [
+          36.5,
+          29.8
+        ],
+        "flowerCenter": [
+          43.0,
+          32.0
+        ],
+        "heartCenter": [
+          77.6,
+          19.0
+        ],
+        "bottomLeftBlankThoughtApprox": [
+          34.0,
+          52.5,
+          48.8,
+          77.3
+        ],
+        "bottomRightBlankThoughtApprox": [
+          51.8,
+          52.5,
+          66.8,
+          77.0
+        ],
+        "changes": [
+          "More eye-model round cheeks, white sclera and plump body.",
+          "Lower-right sad frown retained.",
+          "Both left-panel tails are naturally hidden behind their own bodies to protect central reading crop."
+        ]
+      },
+      "tongue": {
+        "brainCenter": [
+          27.5,
+          17.0
+        ],
+        "lickingTongueCenter": [
+          34.4,
+          33.0
+        ],
+        "cakeCenter": [
+          40.7,
+          32.5
+        ],
+        "heartCenter": [
+          76.0,
+          41.0
+        ],
+        "bottomRightBlankThoughtApprox": [
+          51.5,
+          54.0,
+          64.5,
+          77.5
+        ],
+        "changes": [
+          "Upper-left tail hidden, single continuous back contour.",
+          "Upper-left forepaw rests on top of table; lower cats sit behind table, forepaws/utensil above it.",
+          "Cake, strawberry, empty plate and original panel actions retained."
+        ]
+      },
+      "mind": {
+        "brainCenter": [
+          25.1,
+          17.4
+        ],
+        "memoryGrassLabelCenter": [
+          40.5,
+          33.0
+        ],
+        "heartCenter": [
+          77.6,
+          19.0
+        ],
+        "friendshipRibbonApprox": [
+          35.0,
+          68.5,
+          47.2,
+          76.5
+        ],
+        "bottomRightBlankThoughtApprox": [
+          70.5,
+          52.0,
+          83.0,
+          75.5
+        ],
+        "changes": [
+          "Left main kittens modestly smaller and moved right to protect center framing, keeping original expressions.",
+          "Left main tails naturally hidden behind their own bodies.",
+          "Memory cloud and friendship badge moved slightly right; root must remeasure corresponding HTML fields.",
+          "Friend memory, cream kitten portrait/photo and sad night-bed action retained."
+        ]
+      }
+    }
+  },
+  "privateCandidateDeliveries": [
+    {
+      "path": "/workspace/artifacts/aggregates-labels-tone-20261212/six-art/candidates/mind-eye-style-v2.png",
+      "dimensions": [
+        2612,
+        1080
+      ],
+      "bytes": 4626198,
+      "sha256": "524acc5923fc39d8bbd6746ba639ea3729187891686e4d530f55e607b6d7f573"
+    },
+    {
+      "path": "/workspace/artifacts/aggregates-labels-tone-20261212/six-art/candidates/nose-eye-style-v2.png",
+      "dimensions": [
+        2612,
+        1080
+      ],
+      "bytes": 4449391,
+      "sha256": "93ec09f99ffd8f272a9b5d7cbaa55dfd6847694cd7733517dec5a43ec4d83024"
+    }
+  ],
+  "validation": {
+    "allFourOriginalReferenceFilesMatchGitHEAD": true,
+    "nativeAndFinalDeliveriesVisuallyInspected": true,
+    "allDeliveryDimensions": [
+      2612,
+      1080
+    ],
+    "integrationOrBrowserQA": "Not performed by art owner; root must verify new HTML positions, all cue masks and portrait/landscape cropping.",
+    "note": "Approximate observations do not substitute for actual root iPad/phone label and caption verification.",
+    "deliveryRebuildChecks": [
+      {
+        "scene": "nose",
+        "reproducesDeliveryByteForByte": true
+      },
+      {
+        "scene": "tongue",
+        "reproducesDeliveryByteForByte": true
+      },
+      {
+        "scene": "mind",
+        "reproducesDeliveryByteForByte": true
+      }
+    ]
+  }
+}

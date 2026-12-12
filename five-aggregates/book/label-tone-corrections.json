@@ -1,0 +1,233 @@
+{
+  "schema": 1,
+  "bookId": "five-aggregates",
+  "correctionDateUTC": "2026-12-12T10:01:06.747998+00:00",
+  "status": "targeted-validation-pass",
+  "scope": "新增第7–38頁四語五陰術語疊字、修正第2–3頁月夜寬圖色調接縫，並在a13左側寬翼量杯上加入固定SVG刻度。這是新增補充，不覆寫歷史驗證或原圖。",
+  "sourceSnapshot": {
+    "baselineCommit": "65dc7109ac0473cdc20c10a0dac3d20d1a6775f1",
+    "finalSHA256": {
+      "five-aggregates/book/index.html": "84566a9c35dc01fe4e631c68d72f891199106f57b49a09eb3597a34ce4bbeda0",
+      "five-aggregates/book/i18n.js": "4ede22ee28eefcb2120323f2293470ae14e3dcad418bb3b630845c715893713d",
+      "five-aggregates/book/images/wide/a10-tone-v2.png": "d12912fc4ac9338aafd2a7d99dfcb1e5d4beb961c63d17b49c281d00c6c55425",
+      "five-aggregates/book/images/a10.webp": "5b8566426796b3a1d4eb1a825c5a275d5a6c6505e3402f2271d4a8c5833a41c9",
+      "five-aggregates/book/images/wide/a10.jpg": "50e5ede53a09f74244c13862701cdb8f0b4962f773b74be9093754c27cf98bf2",
+      "five-aggregates/book/images/a13.webp": "125cba0f6cb0f61e95126469a7b61e0d6f1129f3b3aae73e6cbbf10e887d5565",
+      "five-aggregates/book/images/wide/a13.jpg": "7266a8d33fa6ee620544a1f4930189aaea511ea0ab914f70f904ce70e9250bc4"
+    }
+  },
+  "aggregateLabels": {
+    "selector": "#art-label[data-aggregate]",
+    "pageNumbers": "one-based original flattened 54-page reader",
+    "ranges": [
+      {
+        "pages": [
+          7,
+          16
+        ],
+        "key": "form",
+        "zh-Hant": "色",
+        "zh-Hans": "色",
+        "en": "Form",
+        "ja": "色",
+        "jaReading": "しき"
+      },
+      {
+        "pages": [
+          17,
+          18
+        ],
+        "key": "feeling",
+        "zh-Hant": "受",
+        "zh-Hans": "受",
+        "en": "Feeling",
+        "ja": "受",
+        "jaReading": "じゅ"
+      },
+      {
+        "pages": [
+          19,
+          26
+        ],
+        "key": "perception",
+        "zh-Hant": "想",
+        "zh-Hans": "想",
+        "en": "Perception",
+        "ja": "想",
+        "jaReading": "そう"
+      },
+      {
+        "pages": [
+          27,
+          31
+        ],
+        "key": "choices",
+        "zh-Hant": "行",
+        "zh-Hans": "行",
+        "en": "Choices",
+        "ja": "行",
+        "jaReading": "ぎょう"
+      },
+      {
+        "pages": [
+          32,
+          38
+        ],
+        "key": "consciousness",
+        "zh-Hant": "識",
+        "zh-Hans": "识",
+        "en": "Consciousness",
+        "ja": "識",
+        "jaReading": "しき"
+      }
+    ],
+    "placement": "Authored positions and language-specific font sizes relative to the original central 3:2 frame; no runtime font shrinking. Full English nouns retained; Japanese terms use ruby. Labels appear only with decoded wide artwork.",
+    "a12EnglishRefinement": {
+      "leftPercent": 91,
+      "topPercent": 44,
+      "fontSizeCqw": 3.2,
+      "reason": "R1 visual inspection found the first letters on the right kitten head edge. R2 screenshots clear the head/ear while preserving the full noun."
+    }
+  },
+  "cupNumerals": {
+    "selector": "#art-prop-labels [data-cup-mark]",
+    "scene": "a13",
+    "pages": [
+      32,
+      38
+    ],
+    "topToBottom": [
+      "10",
+      "5",
+      "0"
+    ],
+    "implementation": "Rigid numeric SVG with viewBox 0 0 2612 1080, aligned to the complete wide plate and shown only on decoded a13; not baked into or used to overwrite any image.",
+    "testedAlignmentToleranceCssPx": 1
+  },
+  "moonToneRepair": {
+    "pages": [
+      2,
+      3
+    ],
+    "delivery": "five-aggregates/book/images/wide/a10-tone-v2.png",
+    "nativeToolOutput": "exec-33d1bebd-5495-48ad-8a0a-0d217fee7e57.png",
+    "nativeSHA256": "8abd331843196c350ba8172ae3362b06536e42fa4d69b991fe26da0cddb4f4a8",
+    "nativeDimensions": [
+      1951,
+      806
+    ],
+    "deliveredDimensions": [
+      2612,
+      1080
+    ],
+    "conversion": {
+      "sourceBox": [
+        0,
+        0,
+        1951,
+        806
+      ],
+      "resample": "one full-frame Lanczos normalization",
+      "crop": false,
+      "extraSharpening": false,
+      "encoding": "lossless PNG"
+    },
+    "disclosure": "2612×1080 is the delivered size after resampling a 1951×806 native output, not native 2612 and not pixel-identical after resampling. Original WEBP and former wide JPG remain unchanged.",
+    "request": {
+      "artifact": "external-artifact:aggregates-labels-tone-20261212/art/a10-request.json",
+      "SHA256": "b18bc8f9d7ad0249d7d9c646b0075d8d7d6d84cffc776fa7b084207bbeb2c6bc"
+    },
+    "visualReview": "Root and QA viewed phone/iPad screenshots and accepted continuous tone across the former wing joins, retaining the centered story."
+  },
+  "contentProtection": {
+    "baselineCommit": "65dc7109ac0473cdc20c10a0dac3d20d1a6775f1",
+    "originalSceneCount": 16,
+    "originalPageCount": 54,
+    "originalSceneDataUnicodeExact": true,
+    "allFourLocalizedNarrativesUnicodeExact": true,
+    "narrativeDigestSerialization": "SHA-256 of UTF-8 JSON.stringify(getLocalizedScenes(originalScenes,lang)); no Unicode normalization. Includes existing titles, captions, verses, sources and other narrative fields.",
+    "locales": {
+      "zh-Hant": {
+        "pages": 54,
+        "narrativeSHA256": "bf4a218a34fb3ea44d5c5c30af20b94b4b55e1d0a96ecba7bf53b57f108aaf02",
+        "UnicodeExactToBaseline": true
+      },
+      "zh-Hans": {
+        "pages": 54,
+        "narrativeSHA256": "d9882ce2bfbb25224c6bb25dcd2c94d9c9c17e5bbbd195203e9042e50bf56ca6",
+        "UnicodeExactToBaseline": true
+      },
+      "en": {
+        "pages": 54,
+        "narrativeSHA256": "598430054674d105393e10d797b2c7bf411a903c9940b3aaec193df2edb2c05a",
+        "UnicodeExactToBaseline": true
+      },
+      "ja": {
+        "pages": 54,
+        "narrativeSHA256": "7b2aacf5f4e969158f3ffc76b822a02d2e7a4a7da9421b0135a64d0916ad572a",
+        "UnicodeExactToBaseline": true
+      }
+    },
+    "existingArtFilesUnchanged": 27,
+    "protectedSortedArtSetSHA256": "84e72a3d474619dd41f91463a52868bbb31b0999b573fa0e37081236027986f2",
+    "evidence": {
+      "artifact": "external-artifact:aggregates-labels-tone-20261212/qa/content-art-protection.json",
+      "SHA256": "da4b109c0faac77f2a31ab2b9e4076fbe69b01919a590ece1f74d36dcd4d98a2"
+    }
+  },
+  "validation": {
+    "cohorts": [
+      {
+        "id": "R1-initial-targeted",
+        "report": {
+          "artifact": "external-artifact:aggregates-labels-tone-20261212/qa/targeted-r1/report.json",
+          "SHA256": "5b68b5a27ddea5d647401b926ee667c8edfe5d69bf088c3694658a06d6982d75"
+        },
+        "method": {
+          "artifact": "external-artifact:aggregates-labels-tone-20261212/qa/verify-r1-held.mjs",
+          "SHA256": "e85f9dbd95216c4d52aed49d4b715fff08212b17184e7624bf1a0e404cd38414"
+        },
+        "cases": 13,
+        "recordedStateObservations": 465,
+        "result": "UI assertions passed; initial English a12 visual placement superseded byR2",
+        "coverage": "Four languages × phone 852×393 (DPR3), iPad 1180×820 (DPR2), portrait 393×852 (DPR3): each 38 observations; native English phone 9. AG checks p1,2,3,6–39 and actual rapid 3 Next / 3 Previous. Native uses page-select and p32–38 plus rapid roundtrip."
+      },
+      {
+        "id": "R2-a12-focused-final",
+        "report": {
+          "artifact": "external-artifact:aggregates-labels-tone-20261212/qa/targeted-a12-r2/report.json",
+          "SHA256": "4acc5d767fc8269818f14b522be592ab68b7dd45a389264565506b1fbaf2236d"
+        },
+        "method": {
+          "artifact": "external-artifact:aggregates-labels-tone-20261212/qa/verify-a12.mjs",
+          "SHA256": "2c196d1c8f08a3eb2511855c113cd5fc96fb67d5ffdbee671cddda752eb627e0"
+        },
+        "cases": 13,
+        "recordedStateObservations": 104,
+        "result": "pass",
+        "coverage": "All 8 a12 pages 19–26 in four languages × 3 viewports, plus native English phone via actual page-select."
+      }
+    ],
+    "correlation": "R2 replaces the 96 AG a12 observations from R1 and adds8nativeEnglish a12 observations; only 24 English AG layout observations changed. The R1 native a13 example remains applicable. Raw 465+104 must not be described as 569 unique states or one unchanged-source full run.",
+    "checked": "54-page counts, exact new nouns/ruby, decoded 2612×1080 wide plates, aggregate glyph clearance from visible caption/scripture glyphs and controls, no limited placement, cup full-wide alignment/a13-only visibility, real TOC/page-select/Next/Prev and rapid touch-action:manipulation roundtrips.",
+    "unexpectedConsolePageErrors": 0,
+    "unexpectedHTTPFailures": 0,
+    "unexpectedRequestFailures": 0,
+    "allContextsClosed": true,
+    "sourceDriftInEachCohort": [],
+    "screenshotsViewed": {
+      "R1": 6,
+      "R2": 4
+    },
+    "summary": {
+      "artifact": "external-artifact:aggregates-labels-tone-20261212/qa/RESULT.json",
+      "SHA256": "b5c0180bf42b1ff4ac2278fde86c5617288e1347acab94309962cc2a94e12af1"
+    }
+  },
+  "limitations": [
+    "Bounded targeted Chromium touch/DPR emulation, not a complete 54-page reread, full-site regression or physical iPhone/iPad Safari/App test.",
+    "Cup numerals belong to the left artwork extension; center-focused views may crop them and existing native navigation may cover them. They are not movable teaching labels.",
+    "External artifact identifiers record retained task evidence; they are not public download URLs.",
+    "Existing historical validation/provenance stays intact. Release/deployment verification is recorded separately by the batch release."
+  ]
+}

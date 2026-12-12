@@ -10,14 +10,14 @@ import { getGameBookAccess } from '../play/route/eligibility.js?v=joy-walk-game-
 import { storyStore } from '../play/story/store.js?v=joy-walk-game-1';
 import { pendingStory } from '../play/story/pending.js?v=joy-walk-game-1';
 import { ENDING_FINISHED_ID, entryComplete } from '../play/story/flow.js?v=joy-walk-game-1';
-import { BOOK_FLOWS, ENDING_EVENTS, ENDING_TRIGGER_ID } from '../play/story/handoff.js?v=joy-walk-game-1';
-import { STORY_ACTORS, STORY_SCENES, canonicalStoryId } from '../play/story/data.js?v=joy-walk-game-1';
-import { initializeStoryDialogue } from '../play/story/dialogue.js?v=joy-walk-game-1';
+import { BOOK_FLOWS, ENDING_EVENTS, ENDING_TRIGGER_ID } from '../play/story/handoff.js?v=reader-corrections-20261212-1';
+import { STORY_ACTORS, STORY_SCENES, canonicalStoryId } from '../play/story/data.js?v=reader-corrections-20261212-1';
+import { initializeStoryDialogue } from '../play/story/dialogue.js?v=reader-corrections-20261212-1';
 import { initializeDoubtStage } from '../play/story/doubt-stage.js?v=joy-walk-game-1';
 import { initializeJourneyEnding } from '../play/ending/ending.js?v=joy-walk-game-1';
 import { consumeFirstCompletionReceipt } from '../play/story/completion-receipt.js?v=joy-walk-game-1';
 import { compactCompletionFeedback } from '../play/worldmap-v4/completion-feedback.js?v=joy-walk-game-1';
-import { createStoryStage, warmStoryStageAssets } from './story-stage.js';
+import { createStoryStage, warmStoryStageAssets } from './story-stage.js?v=reader-corrections-20261212-1';
 
 const booksById = new Map(CATALOG.map(book => [book.id, book]));
 

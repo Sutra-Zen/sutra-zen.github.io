@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "bookId": "six-senses",
+  "scope": "Only floating thought-strawberry+leaves inside lower-left cloud. Cloudoutline, stars, main kitten/table/otherpanels preserved by alpha. Requested90%+21px down; actual measured color/leaf bounds disclose~82%width/~80%height andcentroiddown16px, not an exact affine claim.",
+  "parent": {
+    "path": "six-senses/book/images/wide/tongue-eye-style-v2.png",
+    "SHA256": "22ff2d2922f774caa78fd2de066984b9db6e65549fa06335f0234303d23b7ff0",
+    "preservedUnmodified": true
+  },
+  "delivery": {
+    "path": "six-senses/book/images/wide/tongue-eye-style-berry-v3.png",
+    "SHA256": "148372bbffad2231853fac9f00a2b6eec8a454f7ce56fe3451a9c14b4c218eaa",
+    "dimensions": [
+      2612,
+      1080
+    ],
+    "encoding": "lossless PNG"
+  },
+  "referenceCropXYWH": [
+    870,
+    550,
+    420,
+    300
+  ],
+  "imagegenNative": {
+    "path": "external-artifact:generated_images/exec-60018624-ef31-4c3d-9cf1-ce56b59369fe.png",
+    "SHA256": "7d2cf211274e571c7b578826b685fc1bb37eea7859f889420364d78e81926302",
+    "dimensions": [
+      1484,
+      1060
+    ],
+    "retainedInPlaceUnmodified": true
+  },
+  "patchProcessing": "Full native context crop Lanczos-normalized to420x300;1px inward-only feather (blur multiplied by hard polygon); alpha Over at870,550. No global art resize, lossy compression or extra sharpening.",
+  "alphaPolygonLocalXY": [
+    [
+      131,
+      40
+    ],
+    [
+      261,
+      40
+    ],
+    [
+      277,
+      89
+    ],
+    [
+      275,
+      169
+    ],
+    [
+      258,
+      185
+    ],
+    [
+      253,
+      241
+    ],
+    [
+      190,
+      254
+    ],
+    [
+      124,
+      223
+    ],
+    [
+      120,
+      116
+    ],
+    [
+      131,
+      100
+    ]
+  ],
+  "maskSHA256": "16aab856e6f65d67dfca95adb801f1a377c9214bb8f2c7fbfe42dd7dd81fd43b",
+  "requestArtifact": {
+    "path": "external-artifact:aggregates-labels-tone-20261212/six-art/tongue-berry/request.json",
+    "SHA256": "8b5aec32e21a84bbe1e6fe96a8720c39f8f929bc508b230f4ae79ce90caef99b"
+  },
+  "pixelProtection": {
+    "changedPixels": 29096,
+    "changedPixelsOutsideAlphaMask": 0,
+    "otherThreePanelsChangedPixels": 0,
+    "BLMainKittenAndTableChangedPixels": 0,
+    "fruitColorBoundsBeforeAfterIncluding3pxOutline": [
+      [
+        991,
+        594,
+        1135,
+        777
+      ],
+      [
+        1004,
+        628,
+        1122,
+        775
+      ]
+    ],
+    "note": "Requested90%+21pxdown; actual imagegen composition is recorded by measured bounds rather than claimed exact affine transform.",
+    "measurement": "Largest connected redfruit component plus adjacent greenleaf components, excluding separate orange-star components;3px outline margin."
+  },
+  "actualGeometry": {
+    "beforeFruitPixelXYXY": [
+      991,
+      594,
+      1135,
+      777
+    ],
+    "selectedFruitPixelXYXY": [
+      1004,
+      628,
+      1122,
+      775
+    ]
+  },
+  "visualReview": "Root reviewed actual full panel/detail and accepted natural character/fruit treatment. Actual route proof followed by freshproduction264landscape+24portrait test passes; prior/candidate files retained."
+}

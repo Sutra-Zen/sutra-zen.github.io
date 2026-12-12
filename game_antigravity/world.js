@@ -17,11 +17,12 @@ import { getLiveWorldProgress } from '../game25D/world/progression.js?v=title-no
 import { REGIONAL_LANDMARKS } from '../game25D/regions.js?v=title-north-books-1';
 import { CONTINUOUS_SCENE as C, REGION_IDS, sourceToAtlas } from '../game25D/continuous/layout.js?v=continuous-world-1';
 import { createContinuousTerrain } from '../game25D/continuous/terrain.js?v=title-north-books-1';
-import { createAntigravityTerrain } from './terrain-patch.js';
+import { createAntigravityTerrain } from './terrain-patch.js?v=boat-bridge-20261212-1';
 import { resolveAcceleratedUrl } from './webp-accel.js';
 import { createContinuousNavigation } from '../game25D/continuous/navigation.js?v=title-north-books-1';
 import { createStorybookTraveller } from './traveller.js';
 import { mountContinuousArtwork } from '../game25D/continuous/artwork.js?v=title-north-books-1';
+import { createScrollOverview } from './scroll-overview.js?v=parchment-overview-20261212-1';
 import { migrateNorthseaPosition } from '../game25D/northsea/position-migration.js?v=northern-sea-row-2';
 import { getArrivalRegionYaw, getSavedRegionYaw } from '../game25D/arrival-facing.js?v=region-continuity-1';
 import { NORTHSEA_CHART } from '../game25D/northsea/layout.js?v=northern-sea-row-2';
@@ -81,6 +82,7 @@ export function createWorldController({
   let disposed = false;
   let navigating = false;
   let artwork = null;
+  let scrollOverview = null;
   let traveller = null;
   let portals = [];
   let autoWalk = null;
@@ -1221,7 +1223,7 @@ export function createWorldController({
     tabPanoramaBtn?.classList.toggle('is-active', !isDharma);
     tabPanoramaBtn?.setAttribute('aria-selected', String(!isDharma));
     if (overviewTitleEl) {
-      overviewTitleEl.textContent = isDharma ? '書架地圖・三十七道品古卷' : '繪本世界・實景全覽';
+      overviewTitleEl.textContent = isDharma ? '書架地圖・三十七道品古卷' : '繪本世界・山海古圖';
     }
     if (overviewHintEl) {
       overviewHintEl.textContent = isDharma
@@ -2080,6 +2082,7 @@ export function createWorldController({
     });
     progressObserver?.disconnect();
     if (disposed) return;
+    scrollOverview = createScrollOverview({ host: overviewArtHost, loadStyles: false });
     onLoadProgress?.(86, 100, '正在套用海面色階與手繪地景…');
 
     // Apply blotch-free uniform cobalt ocean tile to both world & overview copies (cache-busted for PWA)
@@ -2167,6 +2170,14 @@ export function createWorldController({
         top: '2062.5px',
         width: '687.5px',
         height: '318.75px',
+      },
+      {
+        cls: 'ag-fjord-near-canopy-boat-removed',
+        url: new URL('./assets/fjord-near-canopy-boat-removal.png', import.meta.url).href,
+        left: '1332.5px',
+        top: '2231.25px',
+        width: '337.5px',
+        height: '275px',
       },
       {
         cls: 'ag-fjord-lighthouse-west-notree',
@@ -2708,6 +2719,7 @@ export function createWorldController({
       stop();
       cancelAnimationFrame(frame);
       overviewResizeObserver.disconnect();
+      scrollOverview?.destroy();
       artwork?.dispose?.();
       traveller?.dispose?.();
     },

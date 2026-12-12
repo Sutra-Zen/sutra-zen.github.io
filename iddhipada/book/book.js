@@ -104,7 +104,7 @@ function showPage(index) {
   }
   $('#art-frame').hidden = !item.image;
   if (item.image) {
-    if ($('#art').getAttribute('src') !== item.image) $('#art').src = item.image;
+    window.SutraZenWideArtwork.useGeometry($('#art'), item.image, item.dimensions);
     $('#art').alt=i18n.getArtworkDescription(item.scene,activeLang,plan.alt);
     $('#art-frame').style.setProperty('--art-ratio', item.dimensions.join(' / '));
     $('#art-frame').style.setProperty('--art-ratio-number', String(item.dimensions[0] / item.dimensions[1]));
@@ -130,7 +130,7 @@ function showPage(index) {
   $('.scene').scrollTop = 0;
   if (window.scrollY) window.scrollTo(0, 0);
   const next = pages.slice(index + 1).find(p => p.image && p.image !== item.image);
-  if(next){new Image().src=next.image;const wide=i18n.getWideSrc(next.image);if(wide)new Image().src=wide;}
+  if(next){const wide=i18n.getWideSrc(next.image);if(wide)new Image().src=wide;}
   layoutArtwork();
   queueArtworkGeometry();queueDocumentControlSpace();syncSharedUIText();window.SutraZenBookResponsiveControls?.schedule();
 }
@@ -310,6 +310,7 @@ async function revealWideArt(){
 }
 function syncWideArtForCurrentImage(image){
   currentWideImage=image||'';const source=image&&i18n?i18n.getWideSrc(image):'';
+  window.SutraZenWideArtwork.expect(wideArt,source,{scene:scenePanel,lang:activeLang,retry:()=>syncWideArtForCurrentImage(currentWideImage)});
   wideArt.dataset.wideScale=String(i18n?.getWideScale(image)||1);currentWideKey=source;wideRequest+=1;
   if(!source){clearWideArt();return;}
   if(wideArt.getAttribute('src')!==source){clearWideArt();wideArt.src=source;}

@@ -1,0 +1,279 @@
+{
+  "schema": 1,
+  "bookId": "right-effort",
+  "correctionDateUTC": "2026-12-12T10:10:04.627995+00:00",
+  "status": "root-integrated-targeted-chromium-qa-accepted",
+  "scope": "S03 upper-left kitten pose/anatomy correction only. No existing runtime file or image was edited by this art task. Root registers the new wide source and performs final four-language cue/mask QA separately.",
+  "pageMapping": {
+    "bookPages": 81,
+    "scene": "S03",
+    "scenePages": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "requestedPage": 16,
+    "paragraphId": "S03-P03",
+    "focusPanel": "tl",
+    "originalCueFocus": [
+      null,
+      null,
+      "tl",
+      "tr",
+      "bl",
+      "br",
+      null,
+      null
+    ]
+  },
+  "parent": {
+    "path": "right-effort/book/images/wide/S03-wide.jpg",
+    "SHA256": "dad539d7861d6b58f685f51df08025079f3aff37a1ca921bd06f7734213f89be",
+    "dimensions": [
+      2612,
+      1080
+    ],
+    "bytes": 1131522,
+    "unchanged": true
+  },
+  "originalSource": {
+    "path": "docs/right-effort/assets/0507CC6D-38A3-4516-90D4-B85D90098B32.png",
+    "SHA256": "2af7f285c34b9069f1daa69bf309764bceebec085387ea23243e3762413ab360",
+    "dimensions": [
+      1672,
+      941
+    ],
+    "unchanged": true
+  },
+  "generation": {
+    "tool": "image_gen",
+    "requestedDimensions": [
+      2612,
+      1080
+    ],
+    "referencePaths": [
+      "right-effort/book/images/wide/S03-wide.jpg"
+    ],
+    "exactPrompt": "Edit the attached existing panoramic children's picture-book illustration. This is a very precise LOCAL correction: redraw ONLY the orange kitten inside the UPPER-LEFT panel. Preserve the entire existing full wide canvas and the exact existing four-panel grid, divider positions, panel proportions and composition. The other THREE panels (upper-right studying kitten with glasses and open book, lower-left gardening kitten gripping the hoe with both paws and thorny bramble, lower-right seated kitten inside glowing protective dome) must stay unchanged as faithfully as possible: do not redesign, move, simplify, recolor, relight or alter their anatomy, objects, book icons, blank text plaques or backgrounds. Do not redraw their content. Preserve every panel divider and the continuous existing wing scenery.\nIn the UPPER-LEFT panel only, replace the awkward wide-legged kitten pose with a natural, anatomically clear, plump orange striped kitten in the same cream/light-gold wrap robe, orange waist sash and radiant golden chest star. Keep his current location and approximately the same overall head/body height, inside the same space between the blank leaf-bordered rectangular plaque and large blank speech bubble. Keep his cheerful focused face, orange stripes, cream muzzle and tender character identity. He feels a sincere strong wish to change and make things clean, conveyed with a friendly determined expression and one rounded forepaw gently raised around shoulder height. The raised paw, wrist, forearm and sleeve must join naturally and be visibly one single arm. The other forepaw rests comfortably at his side/waist, clearly connected to its own sleeve, not fused into the torso or sash. EXACTLY TWO arms/paws, TWO feet and ONE tail. Give him a rounded sturdy torso and a comfortable balanced stance: both feet visibly grounded on the same soil, close to normal shoulder width, natural knees and clear robe hem above the feet; no extreme straddle, no bent disconnected limbs, no dangling paws, no human fists with extra fingers. The tail emerges naturally behind the body and curves simply beside the leg. Maintain the visible chest-star teaching symbol without turning it into a solid object attached to the back.\nPreserve the UPPER-LEFT blank rectangular leaf-bordered text plaque and the large blank speech bubble exactly where they already are, with their existing shape/size and fully blank clear interiors; they are reserved for multilingual webpage text. Keep the surrounding soil, thorny vines, flowers, tree and sky in the same places. No baked text, letters, numbers, watermarks, new props, new signs, extra panels or borders. Retain the same crisp gentle hand-drawn colored-pencil/watercolor style, controlled sharp outlines and soft texture, matching the unchanged neighboring panels. Do not blur, vignette, crop, stitch, add seams or zoom the canvas. Main narrative remains in the existing central original story-safe area, with the same extended scenery in both outer wings. Output a complete panoramic full-frame image in the existing 2612:1080 aspect ratio, requested 2612×1080 pixels. Only upper-left kitten anatomy/pose is edited.",
+    "request": {
+      "artifact": "external-artifact:aggregates-labels-tone-20261212/right-effort-art/S03-upper-left-r1-request.json",
+      "SHA256": "8cfa5b03f65597735089d14a500f6e2b153d9dd8cf9e8c872fc12efdade92b90"
+    },
+    "rawToolOutputBasename": "exec-43c240a0-7ba8-4334-bddb-a3e75991575b.png",
+    "native": {
+      "artifact": "external-artifact:aggregates-labels-tone-20261212/right-effort-art/S03-upper-left-r1.native.png",
+      "SHA256": "cdbe8bb1e3d3d2efbec36d41f3d03eaf3dfbf7cb09d3f673537e38ec5a24da20",
+      "dimensions": [
+        1951,
+        806
+      ],
+      "bytes": 3160341,
+      "storage": "Same-inode hard link to retained original tool output; no redundant native allocation."
+    }
+  },
+  "delivery": {
+    "path": "right-effort/book/images/wide/S03-upper-left-pose-v2.png",
+    "SHA256": "cf70fa21b4b3b7a5d8954d66b7765d6412b8fd95e1071c3355be7aacd0c44d24",
+    "dimensions": [
+      2612,
+      1080
+    ],
+    "bytes": 4837412,
+    "format": "RGB lossless PNG",
+    "normalization": {
+      "sourceBox": [
+        0,
+        0,
+        1951,
+        806
+      ],
+      "filter": "Lanczos",
+      "fullFrame": true,
+      "cropped": false,
+      "extraSharpening": false,
+      "encoding": "PNG lossless"
+    },
+    "disclosure": "Delivered2612×1080 is a single full-frame resample from native1951×806; not a native2612 or unchanged-pixels claim."
+  },
+  "visualReview": {
+    "nativeAndDeliveryViewed": true,
+    "upperLeft": "Balanced plump orange kitten, two grounded feet at a comfortable width, one raised forepaw visibly connected to its sleeve, relaxed second paw and natural tail; cream/gold robe, orange sash and chest-star retained.",
+    "otherThreePanels": "Upper-right glasses/study kitten and four book icons, lower-left two-paw hoe/bramble action, and lower-right seated kitten/dome retain their stories, props and arrangement faithfully. Generative editing does not guarantee pixel identity.",
+    "blankTextSurfaces": "All four leaf-bordered plaques and both speech bubbles retain blank interiors and their positions; no baked text added.",
+    "rootReview": "Root actually viewed the full native candidate and accepted pose/anatomy plus the three other panel stories; final integration QA remains separate."
+  },
+  "alignment": {
+    "scope": "Descriptive color-component alignment in fixed known plaque ROIs, not a replacement for actual glyph or mask QA.",
+    "dividerBands": {
+      "verticalX": [
+        1302,
+        1308
+      ],
+      "horizontalY": [
+        598,
+        603
+      ],
+      "horizontalApproxPercent": 55.56,
+      "mostUniformHorizontalRow": {
+        "parent": 601,
+        "delivery": 600
+      }
+    },
+    "approximateCreamPaperInteriorBoxes": {
+      "tl": {
+        "parentBox": [
+          324,
+          192,
+          602,
+          473
+        ],
+        "deliveryBox": [
+          324,
+          192,
+          601,
+          473
+        ]
+      },
+      "tr": {
+        "parentBox": [
+          1325,
+          187,
+          1649,
+          395
+        ],
+        "deliveryBox": [
+          1325,
+          188,
+          1649,
+          395
+        ]
+      },
+      "bl": {
+        "parentBox": [
+          330,
+          629,
+          603,
+          929
+        ],
+        "deliveryBox": [
+          330,
+          629,
+          603,
+          929
+        ]
+      },
+      "br": {
+        "parentBox": [
+          1332,
+          631,
+          1683,
+          928
+        ],
+        "deliveryBox": [
+          1332,
+          630,
+          1683,
+          927
+        ]
+      }
+    },
+    "evidence": {
+      "artifact": "external-artifact:aggregates-labels-tone-20261212/right-effort-art/S03-upper-left-r1-alignment.json",
+      "SHA256": "607dac680f64195080b19ece3d2f681e6a72d8d718dd5e420cff29ef8f7433c2"
+    }
+  },
+  "limitations": [
+    "The other panels are visually faithful, not asserted pixel-identical to the parent.",
+    "No i18n, CSS, JavaScript, index, old artwork or panel-focus coordinates were changed by this art task. Root owns source registration and later browser checks.",
+    "External artifact identifiers are retained provenance, not public download links."
+  ],
+  "targetedQA": {
+    "dateUTC": "2026-12-12",
+    "result": "pass",
+    "cases": 10,
+    "observations": 100,
+    "uniqueAuthoredCueVisits": 80,
+    "repeatPrevNextObservations": 20,
+    "pageCount": 81,
+    "scope": "S03p14–21, all8 cues: four languages ×852×393 phone/1180×820 iPad; native Hant phone; integrated English393×852 portrait. Fresh correct initial viewport per context. Actual TOC/scene selection, Next/Prev; no completion award.",
+    "checks": [
+      "11 full translated inscriptions; ruby ink and four board glyph bounds",
+      "NewPNG2612×1080 decoded; correct four-panel mask55.4%",
+      "Visible reading/control ink clear of labels and actual important face/paw contours; no limited placement",
+      "Zero unexpected console/page/HTTP/request errors in all accepted cases; sources stable and all contexts closed"
+    ],
+    "cohorts": [
+      {
+        "cohort": "s03-r1-browser",
+        "SHA256": "840c3924330b7ab1738d399f0c7d61a166ef631d0c17e48f8ae48b7b6f4ec642",
+        "rawResult": "fail",
+        "rawObservedStates": 80
+      },
+      {
+        "cohort": "s03-ja-r2",
+        "SHA256": "9b14ec8a540d9bbb178fa8c87fb29905168b12cca9d65e9ba6eae4127dfbfb09",
+        "rawResult": "fail",
+        "rawObservedStates": 11
+      },
+      {
+        "cohort": "s03-ja-phone-r3",
+        "SHA256": "73c84d95f8f3451c6c78e1841295ee458fa74a7078d6678d665828f7b82f57ad",
+        "rawResult": "pass",
+        "rawObservedStates": 10
+      }
+    ],
+    "methods": [
+      {
+        "path": "verify-s03-r1-held.mjs",
+        "SHA256": "db1e62b2f908b5fec942eb04b53bcd248c0a5f234803a7ddf55b43a8873be1f6"
+      },
+      {
+        "path": "verify-s03-ja-r2-held.mjs",
+        "SHA256": "2ab6f195270b0ee22bf03c4c79264c44a6d7393ab1223f746851b7c5c00e2af5"
+      },
+      {
+        "path": "verify-s03.mjs",
+        "SHA256": "0273726f1576d7fe6a3d2ad6cb65f5f06e2a374ab3ee43822544124e106d9c3b"
+      },
+      {
+        "path": "current-s03-semantic-polygons.json",
+        "SHA256": "ce4ab700e3f27a42397972b75f10519b576a99463f7833c4b2d788ed9868d5f2"
+      }
+    ],
+    "sourceHashes": {
+      "right-effort/book/book-data.js": "7913fc95eba497b2ac36bbbea45ed5bac577d51325890b0728d72c18df5feec6",
+      "right-effort/book/book.js": "995f01a7186a62c02e932ca06d6437dcf64ee2e0607f3d8fdd4d625b56be9c2c",
+      "right-effort/book/book.css": "37ef295010d2159fa9651f41765c32f07a544355e893276d9d9810d659bd9d76",
+      "right-effort/book/i18n.js": "1131a69967ae321d92d61cc668b060cd9fbcaf8e678ab7ace240984f41a7ef2f",
+      "right-effort/book/index.html": "b03fc1d029da1234c3be61a85d410da999a7e1078757089acf7b30acba998f65",
+      "right-effort/book/art-layout.json": "64342f3358eca5712d5cc2b4d36d41e2b43946515e3b654c9bfb042d077a5a87",
+      "right-effort/book/panel-focus-data.js": "0b7359d6f3b246d9d4ef1e89a0df8114111c73357142722d457026227fea9da6",
+      "right-effort/book/images/wide/S03-upper-left-pose-v2.png": "cf70fa21b4b3b7a5d8954d66b7765d6412b8fd95e1071c3355be7aacd0c44d24"
+    },
+    "privateResultSHA256": "8d924d7c873c1d5be6e5f5cda97aa7924466351ac6151ef43a6e916fce7f6e1d",
+    "retainedOracleFindings": [
+      "R1 Japanese cases stopped before geometry because the private textContent helper omitted HTML <br> separators. Corrected only private extraction; R1 raw preserved.",
+      "R2 Japanese phone p14 recorded1.34 CSSpx ruby contact with the old conservative S03-critical-3 rectangular guard. Actual new art face and paws were clear in independently viewed screenshot; that old guard extends into legitimate book header. Root approved private retrace from actual PNG. R3 checks separate actual face/paw polygons with the unchanged0.6 CSSpx intersection threshold; all10 observations pass. No runtime/art-layout/source change or global error waiver."
+    ],
+    "screenshots": {
+      "uniqueJPEGs": 5,
+      "viewed": true,
+      "ordinaryP16": [
+        "zh-Hant phone",
+        "English phone",
+        "English iPad"
+      ]
+    },
+    "limitations": [
+      "Headless Chromium initialized touch/DPR contexts, not physical iPhone/iPad Safari or App.",
+      "Current-art semantic polygons are honest hand measurements, not exact pixel segmentation.",
+      "Bounded eight-cue S03 regression plus page total; no claim of all81pages or unrelated scenes.",
+      "Original guard contact remains recorded; no claim the original conservative rectangle passed."
+    ]
+  }
+}

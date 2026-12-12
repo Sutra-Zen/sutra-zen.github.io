@@ -1,0 +1,261 @@
+{
+  "schema": 1,
+  "bookId": "six-senses",
+  "scope": "Affected-artwork/label followup only: nose/tongue/mind. No bookJS/CSS/index/sharedreader edits by this task; root-owned wide-only helper is pinned.",
+  "status": "Current affected AG288states passed; root full wide46 smoke and release remain separate.",
+  "activeArt": [
+    {
+      "scene": "nose",
+      "URI": "images/wide/nose-eye-style-brain-v4.png?v=reader-corrections-20261212-1",
+      "SHA256": "7cf4ad0250b956f6c808b95ff9356202f98e65ae6640ee1c723cb71e09d3ade0"
+    },
+    {
+      "scene": "tongue",
+      "URI": "images/wide/tongue-eye-style-berry-v3.png?v=reader-corrections-20261212-1",
+      "SHA256": "148372bbffad2231853fac9f00a2b6eec8a454f7ce56fe3451a9c14b4c218eaa"
+    },
+    {
+      "scene": "mind",
+      "URI": "images/wide/mind-eye-style-header-v5.png?v=reader-corrections-20261212-1",
+      "SHA256": "b3b4be1a9521af52507f29623c760bf227293459f4d596cae4a294cea0983779"
+    }
+  ],
+  "authoredPositionChanges": [
+    {
+      "scene": "nose",
+      "key": "鼻識",
+      "onlyLanguage": "ja",
+      "x": 14.8,
+      "y": 17
+    },
+    {
+      "scene": "tongue",
+      "key": "舌觸生受",
+      "languages": "all4",
+      "x": 75,
+      "y": 44
+    },
+    {
+      "scene": "tongue",
+      "key": "舌觸生想",
+      "languages": "all4",
+      "x": 37.1,
+      "y": 53.7
+    },
+    {
+      "scene": "mind",
+      "key": "意識",
+      "onlyLanguage": "ja",
+      "x": 19.5,
+      "y": 17
+    },
+    {
+      "scene": "mind",
+      "key": "意觸生想",
+      "languages": "all4",
+      "x": 37.1,
+      "y": 53.7
+    }
+  ],
+  "inscriptionChanges": "Only Mind rememberedfriend ribbon and partingquestion rebound to actual yellow/cream interiors. All five nose/tongue/mind words/ruby and authored font sizes remain; Body/unrelatedscene data unchanged.",
+  "approvedEnglishReflow": {
+    "translationKey": "en/意識",
+    "affectedCues": 3,
+    "textExact": "Mind\nconsciousness",
+    "authoredFontUnchanged": true,
+    "change": "One static inline-block inner span with fixed .90 leading, full unbroken word and original newline retained; no runtime font shrinking introduced."
+  },
+  "contentContract": {
+    "proof": {
+      "result": "pass",
+      "locales": {
+        "zh-Hant": {
+          "pages": 115,
+          "rawWordsCaptionsVersesSourcesAllOriginalFieldsEqualExceptDeclaredHTML": true
+        },
+        "zh-Hans": {
+          "pages": 115,
+          "rawWordsCaptionsVersesSourcesAllOriginalFieldsEqualExceptDeclaredHTML": true
+        },
+        "en": {
+          "pages": 115,
+          "rawWordsCaptionsVersesSourcesAllOriginalFieldsEqualExceptDeclaredHTML": true
+        },
+        "ja": {
+          "pages": 115,
+          "rawWordsCaptionsVersesSourcesAllOriginalFieldsEqualExceptDeclaredHTML": true
+        }
+      },
+      "approvedHTMLDelta": {
+        "translationKey": "en/意識",
+        "affectedCues": 3,
+        "textExact": "Mind\nconsciousness",
+        "authoredFontUnchanged": true,
+        "change": "One static inline-block inner span with fixed .90 leading, full unbroken word and original newline retained; no runtime font shrinking introduced."
+      },
+      "originalScenesAndPageBreaksExact": true,
+      "allInscriptionWordsHTMLAndAuthoredFontSizesExact": true,
+      "bodyAndUnrelatedTeachingInscriptionAnchorsExact": true,
+      "all13PriorJPEGsByteExact": true,
+      "scope": "Data/contract proof; no standalone browser test is claimed."
+    },
+    "artifact": "external-artifact:aggregates-labels-tone-20261212/six-art/qa/final-protected-contract.json",
+    "SHA256": "230686cdbd77df28643f2b93e0b1e318236d6156d3aa99cd101746d8703f0d62"
+  },
+  "imageProvenance": [
+    "nose-brain-correction.json",
+    "kitten-style-artwork-20261212.json",
+    "mind-banner-correction.json",
+    "tongue-berry-correction.json",
+    "mind-friend-head-correction.json"
+  ],
+  "currentRuns": [
+    {
+      "name": "affected-final-landscape-4",
+      "result": "pass",
+      "states": 264,
+      "scope": "AG integrated reader only; all11cues×3affectedscenes×4languages×2landscapeprofiles",
+      "viewportProfiles": [
+        [
+          852,
+          393
+        ],
+        [
+          1180,
+          820
+        ]
+      ],
+      "touchAndDPR": "Chromium mobile/touch,DPR3phone/DPR2iPad; CSS safe-area environment defaults, no physicalSafari/notch/App claim",
+      "trustedNextTaps": 240,
+      "sceneStartSelection": "Existing showPage API selects each affectedscene start; landscape continues10actualNext taps per scene.",
+      "findingCount": 0,
+      "consolePageErrors": 0,
+      "httpErrors": 0,
+      "requestErrors": 0,
+      "sourceStable": true,
+      "sourceSHA256": {
+        "six-senses/book/i18n.js": "51c0a0040523963d8731b3f88238bc9106388cdc1eb6d1ee324470612a159fad",
+        "six-senses/book/art-layout.json": "1b779708112cb5f175e21a0f8462321f78d100ede6a6b2bb1c81fae8ca7f4f3e",
+        "six-senses/book/book.js": "55960b8fffb623194325d5b3f11b47b23829f827ddfb240e7ec103f0520f4ff9",
+        "six-senses/book/book.css": "18ff6467e97c4bdcfc008b321ac60d60e52b1de269698d18e62190a4c607d1a7",
+        "six-senses/book/index.html": "f9329e0c7fcc3aa3920e4652f2b1253b57dc3aecba2e90179b923aa9f6a33aff",
+        "reader-wide-artwork.js": "9e47e8340163c4dd6bbf3262456694e56d34aac1d7e1600c50b37a4217b660c5",
+        "reader-layout.js": "f985bff311cdd3a6cb789965ae8f35fd8ee540ab32dc49227397c5e39f51cacb",
+        "reader-controls.css": "e9ddec6a1ed1c15c323bdcbfc0ef5398298a2918bbf9d4a8985bf84304d8699e",
+        "picture-panel-focus.js": "d09baa9cb8d321b619583a69e774dbcdb82925bef45fc1d5c5286bc2553057a6",
+        "game_antigravity/reader.js": "da9b955ed335fbc5c6bb1fc3ec895f3fcd1999422c4595f8ad3816d895526151",
+        "game_antigravity/reader.css": "981fde3712df29805902eab7a31b88cf60b1c33cea0b0b1f31fd851e497b6a8b",
+        "six-senses/book/images/wide/nose-eye-style-brain-v4.png": "7cf4ad0250b956f6c808b95ff9356202f98e65ae6640ee1c723cb71e09d3ade0",
+        "six-senses/book/images/wide/tongue-eye-style-berry-v3.png": "148372bbffad2231853fac9f00a2b6eec8a454f7ce56fe3451a9c14b4c218eaa",
+        "six-senses/book/images/wide/mind-eye-style-header-v5.png": "b3b4be1a9521af52507f29623c760bf227293459f4d596cae4a294cea0983779",
+        "/workspace/artifacts/aggregates-labels-tone-20261212/six-art/qa/critical-subjects.json": "6bc3dab4bb73d172e5956bceedc067749e59843210aee59f516de00b13cfeac3",
+        "/workspace/artifacts/aggregates-labels-tone-20261212/six-art/qa/affected-scenes.mjs": "da6aee6ac8cb930edf7d0d42f1ebed9650582088de18e4999915497e174d5e22"
+      },
+      "reportArtifact": "external-artifact:aggregates-labels-tone-20261212/six-art/qa/affected-final-landscape-4/report.json.gz",
+      "reportSHA256": "dd1123a915dd4aede9694f9608d37e153b4138e0f8e108cd1b882cf27d9253d6",
+      "summaryArtifact": "external-artifact:aggregates-labels-tone-20261212/six-art/qa/affected-final-landscape-4/summary.json",
+      "summarySHA256": "6ad4914903af804c099dacc31a29e8d03e87934556a5e8a75d351b697bc36f3a",
+      "browsersAndAllContextsClosed": true
+    },
+    {
+      "name": "affected-final-portrait-4",
+      "result": "pass",
+      "states": 24,
+      "scope": "AG integrated reader only; firstcue×3affectedscenes×4languages×2portraitprofiles",
+      "viewportProfiles": [
+        [
+          393,
+          852
+        ],
+        [
+          820,
+          1180
+        ]
+      ],
+      "touchAndDPR": "Chromium mobile/touch,DPR3phone/DPR2iPad; CSS safe-area environment defaults, no physicalSafari/notch/App claim",
+      "trustedNextTaps": 0,
+      "sceneStartSelection": "Existing showPage API selects each affectedscene start; landscape continues10actualNext taps per scene.",
+      "findingCount": 0,
+      "consolePageErrors": 0,
+      "httpErrors": 0,
+      "requestErrors": 0,
+      "sourceStable": true,
+      "sourceSHA256": {
+        "six-senses/book/i18n.js": "51c0a0040523963d8731b3f88238bc9106388cdc1eb6d1ee324470612a159fad",
+        "six-senses/book/art-layout.json": "1b779708112cb5f175e21a0f8462321f78d100ede6a6b2bb1c81fae8ca7f4f3e",
+        "six-senses/book/book.js": "55960b8fffb623194325d5b3f11b47b23829f827ddfb240e7ec103f0520f4ff9",
+        "six-senses/book/book.css": "18ff6467e97c4bdcfc008b321ac60d60e52b1de269698d18e62190a4c607d1a7",
+        "six-senses/book/index.html": "f9329e0c7fcc3aa3920e4652f2b1253b57dc3aecba2e90179b923aa9f6a33aff",
+        "reader-wide-artwork.js": "9e47e8340163c4dd6bbf3262456694e56d34aac1d7e1600c50b37a4217b660c5",
+        "reader-layout.js": "f985bff311cdd3a6cb789965ae8f35fd8ee540ab32dc49227397c5e39f51cacb",
+        "reader-controls.css": "e9ddec6a1ed1c15c323bdcbfc0ef5398298a2918bbf9d4a8985bf84304d8699e",
+        "picture-panel-focus.js": "d09baa9cb8d321b619583a69e774dbcdb82925bef45fc1d5c5286bc2553057a6",
+        "game_antigravity/reader.js": "da9b955ed335fbc5c6bb1fc3ec895f3fcd1999422c4595f8ad3816d895526151",
+        "game_antigravity/reader.css": "981fde3712df29805902eab7a31b88cf60b1c33cea0b0b1f31fd851e497b6a8b",
+        "six-senses/book/images/wide/nose-eye-style-brain-v4.png": "7cf4ad0250b956f6c808b95ff9356202f98e65ae6640ee1c723cb71e09d3ade0",
+        "six-senses/book/images/wide/tongue-eye-style-berry-v3.png": "148372bbffad2231853fac9f00a2b6eec8a454f7ce56fe3451a9c14b4c218eaa",
+        "six-senses/book/images/wide/mind-eye-style-header-v5.png": "b3b4be1a9521af52507f29623c760bf227293459f4d596cae4a294cea0983779",
+        "/workspace/artifacts/aggregates-labels-tone-20261212/six-art/qa/critical-subjects.json": "6bc3dab4bb73d172e5956bceedc067749e59843210aee59f516de00b13cfeac3",
+        "/workspace/artifacts/aggregates-labels-tone-20261212/six-art/qa/affected-scenes.mjs": "da6aee6ac8cb930edf7d0d42f1ebed9650582088de18e4999915497e174d5e22"
+      },
+      "reportArtifact": "external-artifact:aggregates-labels-tone-20261212/six-art/qa/affected-final-portrait-4/report.json.gz",
+      "reportSHA256": "5049d89dd58f4a5dee27994a01706f2c6c0cb0bb9b15630ad0199f5f5b83b96c",
+      "summaryArtifact": "external-artifact:aggregates-labels-tone-20261212/six-art/qa/affected-final-portrait-4/summary.json",
+      "summarySHA256": "e011b21a7229aaf8063f52be87159da29b629f87b7a2f64ffa4f80906de39367",
+      "browsersAndAllContextsClosed": true
+    }
+  ],
+  "currentTotalStates": 288,
+  "nativeStandaloneBrowserTestedByThisTask": false,
+  "currentWideReadyPolicy": "Every captured state required exactcurrentURI,2612x1080complete/decode-ready wide element and geometrySVG sentinel; original illustration fallback was not accepted.",
+  "readerWideArtworkHelperSHA256": "9e47e8340163c4dd6bbf3262456694e56d34aac1d7e1600c50b37a4217b660c5",
+  "priorRunsRetained": [
+    {
+      "name": "affected-first-1",
+      "result": "findings",
+      "states": 24,
+      "findings": 5,
+      "sourceStable": true,
+      "summaryArtifact": "external-artifact:aggregates-labels-tone-20261212/six-art/qa/affected-first-1/summary.json",
+      "summarySHA256": "3eff80b954b49e86ba170ad59fd9e896ffb00c0121dcf8c70543b0590a2daf9c",
+      "disclosure": "Historical exploratory cohort retained; not overwritten or counted as current acceptance."
+    },
+    {
+      "name": "affected-final-landscape-2",
+      "result": "findings",
+      "states": 264,
+      "findings": 30,
+      "sourceStable": true,
+      "summaryArtifact": "external-artifact:aggregates-labels-tone-20261212/six-art/qa/affected-final-landscape-2/summary.json",
+      "summarySHA256": "3a1b2f346edbcc1cc7bde7f0acdae1b6905e9a90a4dea2b5d3e4f2d6839ee518",
+      "disclosure": "Historical exploratory cohort retained; not overwritten or counted as current acceptance."
+    },
+    {
+      "name": "affected-final-portrait-2",
+      "result": "findings",
+      "states": 24,
+      "findings": 3,
+      "sourceStable": true,
+      "summaryArtifact": "external-artifact:aggregates-labels-tone-20261212/six-art/qa/affected-final-portrait-2/summary.json",
+      "summarySHA256": "c964b502d88eb05b6726b115cf56cff81b077f08347d52d2de87619ea5d554d2",
+      "disclosure": "Historical exploratory cohort retained; not overwritten or counted as current acceptance."
+    },
+    {
+      "name": "banner-portrait-proof-3",
+      "result": "pass",
+      "states": 24,
+      "findings": 0,
+      "sourceStable": true,
+      "summaryArtifact": "external-artifact:aggregates-labels-tone-20261212/six-art/qa/banner-portrait-proof-3/summary.json",
+      "summarySHA256": "e011b21a7229aaf8063f52be87159da29b629f87b7a2f64ffa4f80906de39367",
+      "disclosure": "Historical exploratory cohort retained; not overwritten or counted as current acceptance."
+    }
+  ],
+  "independentCandidateRouteProof": {
+    "artifact": "external-artifact:aggregates-labels-tone-20261212/six-art/qa/candidate-position-handoff.json",
+    "SHA256": "3234feacdbbc9211bd966668bdea611a4a62ec4ace77a6ef2c19820270a8c9ec",
+    "scope": "72/72 exploratory in-memory positions/route-substituted candidatePNG; separate from production288."
+  },
+  "artFileRetention": "Every preexisting image retained at its existing path; new PNG/versionfiles and private candidates kept. Full-batch static protection audit separately records2,225originalimages exact/0deletions.",
+  "limitations": "Chromium simulated sizes/touch/DPR only. Not full115-page sweep, physicaliOS Safari, nativeApp or deployment verification. Standalone/fullsite smoke is root-owned."
+}

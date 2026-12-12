@@ -1,0 +1,459 @@
+{
+  "schema": 1,
+  "bookId": "mindfulness",
+  "date": "2026-12-12T10:14:43.647685+00:00",
+  "scope": "Only S02/S03 handheld key faces and S13/S14 dangling sign ropes; four additive PNG plates and four local runtime wide-art registrations. Original art, scriptures, narration, translations, source links, fonts and panel masks retained.",
+  "baselineCommit": "65dc7109ac0473cdc20c10a0dac3d20d1a6775f1",
+  "coordinateBasis": "Final delivered full frame, 2612x1080 pixels. Source key-face rectangle is in its 1145x1374 native generated image.",
+  "keyTemplate": {
+    "layout": [
+      [
+        "red rewind double-left",
+        "red fast-forward double-right"
+      ],
+      [
+        "dark-gray play white triangle",
+        "dark-gray pause white bars"
+      ],
+      [
+        "dark-gray stop white square",
+        "dark-gray yellow circle"
+      ]
+    ],
+    "tool": "image_gen.imagegen",
+    "transparentBackground": false,
+    "native": {
+      "rawToolOutputBasename": "exec-8522451d-3b12-4d1d-adcd-bdfd957e4ede.png",
+      "sha256": "d68bd82b07f4b88c4d0ac671bddca3da6f88d01d7145d4766ff20bc82568460d",
+      "dimensions": [
+        1145,
+        1374
+      ],
+      "bytes": 2391233,
+      "retention": "Original native file retained in generated_images; no redundant native copy."
+    },
+    "prompt": {
+      "artifact": "external-artifact:aggregates-labels-tone-20261212/mindfulness-remote/six-key-face.prompt.txt",
+      "sha256": "03f0f190d921b81bea14f21f6aa8025cdb1c973bf53cc110ff4b05edcc485bdf"
+    },
+    "canonicalReferenceCrops": [
+      {
+        "scene": "S02",
+        "parentSHA256": "a65c485f574d689b5beae2b65d23ae918f9bc497450d4a77d66a90c8a0c2ccdc",
+        "cropXYWH": [
+          1870,
+          675,
+          245,
+          255
+        ],
+        "cropSHA256": "ae18a2302079fbda7abd6ce6ced136c6b9371c0a1bdd50edbda28cd0b1bdcd36"
+      },
+      {
+        "scene": "S03",
+        "parentSHA256": "88549cc37d282a8732de5cc6de8c9205a3f4a5394775d3bea75170712781f20a",
+        "cropXYWH": [
+          485,
+          620,
+          235,
+          240
+        ],
+        "cropSHA256": "94e5949232e010c4d7aad34a4f767a05bde6f4caa008bfe1cabad3812d2c4639"
+      }
+    ]
+  },
+  "runtimeChanges": [
+    {
+      "scene": "S02",
+      "from": "images/wide/S02-wide.jpg?v=mindfulness-wide-20261208-1-a65c485f574d",
+      "to": "images/wide/S02-wide-remote-v2.png?v=mindfulness-props-20261212-f1acc249f50a"
+    },
+    {
+      "scene": "S03",
+      "from": "images/wide/S03-wide.jpg?v=mindfulness-wide-20261208-1-88549cc37d28",
+      "to": "images/wide/S03-wide-remote-v2.png?v=mindfulness-props-20261212-ba40d72fea1e"
+    },
+    {
+      "scene": "S13",
+      "from": "images/wide/S13-wide.jpg?v=mindfulness-wide-20261208-1-33a430ec4fed",
+      "to": "images/wide/S13-wide-sign-v2.png?v=mindfulness-props-20261212-4fd0e137d655"
+    },
+    {
+      "scene": "S14",
+      "from": "images/wide/S14-wide.jpg?v=mindfulness-wide-20261208-1-54f4e4509d94",
+      "to": "images/wide/S14-wide-sign-v2.png?v=mindfulness-props-20261212-debbf19433eb"
+    }
+  ],
+  "deliveries": [
+    {
+      "scene": "S02",
+      "delivery": "mindfulness/book/images/wide/S02-wide-remote-v2.png",
+      "sha256": "f1acc249f50a2567267debd80abc052f80f818c36f4fbba998996faceaca5a65",
+      "bytes": 4840317,
+      "method": "Only the generated six-key black face is perspective-projected and alpha-composited onto the original decoded JPEG; original paw exclusion polygon restores the hand occlusion. No resize or JPEG encoding.",
+      "parentSource": {
+        "path": "mindfulness/book/images/wide/S02-wide.jpg",
+        "sha256": "a65c485f574d689b5beae2b65d23ae918f9bc497450d4a77d66a90c8a0c2ccdc",
+        "bytes": 1205804
+      },
+      "dimensions": [
+        2612,
+        1080
+      ],
+      "originalSourceFileUnchanged": true,
+      "nativeSource": "keyTemplate.native",
+      "sourceQuad": [
+        [
+          106,
+          82
+        ],
+        [
+          1032,
+          82
+        ],
+        [
+          1032,
+          1270
+        ],
+        [
+          106,
+          1270
+        ]
+      ],
+      "sourceRoundedMask": {
+        "boxXYXY": [
+          106,
+          82,
+          1032,
+          1270
+        ],
+        "radiusXY": [
+          140,
+          140
+        ]
+      },
+      "targetQuad": [
+        [
+          1493,
+          497
+        ],
+        [
+          1534,
+          510
+        ],
+        [
+          1490,
+          564
+        ],
+        [
+          1454,
+          550
+        ]
+      ],
+      "pawExclusionPolygon": [
+        [
+          1462,
+          501
+        ],
+        [
+          1473,
+          504
+        ],
+        [
+          1481,
+          510
+        ],
+        [
+          1486,
+          517
+        ],
+        [
+          1486,
+          522
+        ],
+        [
+          1482,
+          528
+        ],
+        [
+          1478,
+          532
+        ],
+        [
+          1471,
+          532
+        ],
+        [
+          1463,
+          527
+        ],
+        [
+          1459,
+          518
+        ]
+      ],
+      "pixelProtection": {
+        "scene": "S02",
+        "decodedShape": [
+          1080,
+          2612,
+          3
+        ],
+        "changedPixels": 2506,
+        "changedXYXY": [
+          1456,
+          498,
+          1531,
+          563
+        ],
+        "changedPixelsOutsideKeyplaneMask": 0,
+        "retainedOriginalHandOutsideMask": true,
+        "redKeyPixels": 395,
+        "yellowCirclePixels": 60
+      },
+      "normalization": "Original 2612x1080 JPEG decoded once, generated keyface perspective mapped at full frame resolution and composited under hand exclusion; final lossless RGB PNG. No crop, scene-wide resize, JPEG encode, or runtime overlay."
+    },
+    {
+      "scene": "S03",
+      "delivery": "mindfulness/book/images/wide/S03-wide-remote-v2.png",
+      "sha256": "ba40d72fea1eb403ef4482a5e373a92062c63c1ef6ae65450d0cfe7632c0e585",
+      "bytes": 5006203,
+      "method": "Only the generated six-key black face is perspective-projected and alpha-composited onto the original decoded JPEG; original paw exclusion polygon restores the hand occlusion. No resize or JPEG encoding.",
+      "parentSource": {
+        "path": "mindfulness/book/images/wide/S03-wide.jpg",
+        "sha256": "88549cc37d282a8732de5cc6de8c9205a3f4a5394775d3bea75170712781f20a",
+        "bytes": 1248444
+      },
+      "dimensions": [
+        2612,
+        1080
+      ],
+      "originalSourceFileUnchanged": true,
+      "nativeSource": "keyTemplate.native",
+      "sourceQuad": [
+        [
+          106,
+          82
+        ],
+        [
+          1032,
+          82
+        ],
+        [
+          1032,
+          1270
+        ],
+        [
+          106,
+          1270
+        ]
+      ],
+      "sourceRoundedMask": {
+        "boxXYXY": [
+          106,
+          82,
+          1032,
+          1270
+        ],
+        "radiusXY": [
+          140,
+          140
+        ]
+      },
+      "targetQuad": [
+        [
+          1038,
+          670
+        ],
+        [
+          1074,
+          715
+        ],
+        [
+          991,
+          762
+        ],
+        [
+          963,
+          697
+        ]
+      ],
+      "pawExclusionPolygon": [
+        [
+          924,
+          697
+        ],
+        [
+          949,
+          696
+        ],
+        [
+          964,
+          699
+        ],
+        [
+          976,
+          704
+        ],
+        [
+          987,
+          711
+        ],
+        [
+          992,
+          718
+        ],
+        [
+          989,
+          725
+        ],
+        [
+          985,
+          730
+        ],
+        [
+          982,
+          742
+        ],
+        [
+          975,
+          753
+        ],
+        [
+          964,
+          760
+        ],
+        [
+          950,
+          760
+        ],
+        [
+          937,
+          752
+        ],
+        [
+          928,
+          739
+        ],
+        [
+          921,
+          721
+        ]
+      ],
+      "pixelProtection": {
+        "scene": "S03",
+        "decodedShape": [
+          1080,
+          2612,
+          3
+        ],
+        "changedPixels": 5145,
+        "changedXYXY": [
+          966,
+          671,
+          1071,
+          758
+        ],
+        "changedPixelsOutsideKeyplaneMask": 0,
+        "retainedOriginalHandOutsideMask": true,
+        "redKeyPixels": 594,
+        "yellowCirclePixels": 183
+      },
+      "normalization": "Original 2612x1080 JPEG decoded once, generated keyface perspective mapped at full frame resolution and composited under hand exclusion; final lossless RGB PNG. No crop, scene-wide resize, JPEG encode, or runtime overlay."
+    },
+    {
+      "scene": "S13",
+      "delivery": "mindfulness/book/images/wide/S13-wide-sign-v2.png",
+      "sha256": "4fd0e137d655c2a6c1e47e3e7af9b0cd8279dadd0801dd9c51b3e31398fb6f2e",
+      "bytes": 5104948,
+      "method": "Entire native 1951x806 generated frame resized once to2612x1080; lossless PNG encoding; no crop or sharpening.",
+      "parentSource": {
+        "path": "mindfulness/book/images/wide/S13-wide.jpg",
+        "sha256": "33a430ec4fed8bbee25aff618c94909e56a8ec1e002aed6bc4c6c1af5ba82ac1",
+        "bytes": 1455334
+      },
+      "dimensions": [
+        2612,
+        1080
+      ],
+      "originalSourceFileUnchanged": true,
+      "tool": "image_gen.imagegen",
+      "native": {
+        "rawToolOutputBasename": "exec-047b81e6-2d2f-42b4-903e-b25695b9a271.png",
+        "sha256": "e0a58259141bb4544cd78aac6634866d79bdcb0181eaa526bd4ea8e41ceb8ed2",
+        "dimensions": [
+          1951,
+          806
+        ],
+        "bytes": 3277088,
+        "retention": "Original native file retained in generated_images; no redundant native copy."
+      },
+      "prompt": {
+        "artifact": "external-artifact:aggregates-labels-tone-20261212/mindfulness-remote/S13.prompt.txt",
+        "sha256": "a4ef1b84dc381550018509b220d278817cff7d1efded21a2ff97c0c3b29b2012"
+      },
+      "normalization": "Full 1951x806 native frame resized once with Lanczos to2612x1080 and encoded lossless RGB PNG; no crop, JPEG encode or extra sharpening. Not native2612 output.",
+      "visualRepair": "Both unconnected ropes/knots removed and background repaired; the blank board remains in the same upper-right position with one grounded rear wooden support. Existing chain remains in front."
+    },
+    {
+      "scene": "S14",
+      "delivery": "mindfulness/book/images/wide/S14-wide-sign-v2.png",
+      "sha256": "debbf19433eb857df9af459e0b937b2b948892a85a50b1fc17abf484036510c0",
+      "bytes": 5324394,
+      "method": "Entire native 1951x806 generated frame resized once to2612x1080; lossless PNG encoding; no crop or sharpening.",
+      "parentSource": {
+        "path": "mindfulness/book/images/wide/S14-wide.jpg",
+        "sha256": "54f4e4509d943f7abda46dae5ecc010b81ba44cdd60b0144b40af67d6023abff",
+        "bytes": 1417144
+      },
+      "dimensions": [
+        2612,
+        1080
+      ],
+      "originalSourceFileUnchanged": true,
+      "tool": "image_gen.imagegen",
+      "native": {
+        "rawToolOutputBasename": "exec-3b590d55-2151-40dd-ae5f-0effad000690.png",
+        "sha256": "809e75f06ea40a419a9a30d541a240bb6e21b77beddc0028f2dcd6a8d4b0edd1",
+        "dimensions": [
+          1951,
+          806
+        ],
+        "bytes": 3497201,
+        "retention": "Original native file retained in generated_images; no redundant native copy."
+      },
+      "prompt": {
+        "artifact": "external-artifact:aggregates-labels-tone-20261212/mindfulness-remote/S14.prompt.txt",
+        "sha256": "42c8baaec1678b7af0d9acc17f8585f131269807dae00f8334fa7dbfd562e41c"
+      },
+      "normalization": "Full 1951x806 native frame resized once with Lanczos to2612x1080 and encoded lossless RGB PNG; no crop, JPEG encode or extra sharpening. Not native2612 output.",
+      "visualRepair": "Both unconnected ropes/knots removed and background repaired; the blank board remains in the same upper-right position with one grounded rear wooden support. Existing chain remains in front."
+    }
+  ],
+  "rejectedApproaches": [
+    {
+      "scene": "S02",
+      "nativeBasenames": [
+        "exec-d4a632f1-5f77-4e27-b6b7-974248fd26d5.png",
+        "exec-fe29a058-e72a-4824-a78c-ffb41b3f0c20.png",
+        "exec-470b7821-7a6f-4b9b-9076-142c16aa7751.png"
+      ],
+      "reason": "Full-scene image edits repeatedly left the small bottom-right icon white rather than yellow; not delivered or registered."
+    },
+    {
+      "scene": "S03",
+      "nativeBasenames": [
+        "exec-e2070c4f-f4bb-4824-a22d-d1cab2db4ea9.png"
+      ],
+      "reason": "A generated full scene was visually reviewed but not selected; the final uses the generated close-up key panel on the original plate to preserve all other pixels and the original device perspective."
+    }
+  ],
+  "verification": {
+    "pixelProtectionArtifact": "external-artifact:aggregates-labels-tone-20261212/mindfulness-remote/pixel-protection.json",
+    "pixelProtectionSHA256": "9e233b8683e0e77153257198dfff2f1c33c1d9393d5822ac5286ddceb6a2ea3b",
+    "rebuildScript": "external-artifact:aggregates-labels-tone-20261212/mindfulness-remote/build-deliveries.py",
+    "rebuildScriptSHA256": "014be00840cb5241acdc95feae11c31527ea5a3fc6653a39693f9787649c5c9c",
+    "compositeConfig": "external-artifact:aggregates-labels-tone-20261212/mindfulness-remote/composite-config.json",
+    "compositeConfigSHA256": "11a681dfb402ff522fb7d1a5557fedabc81dc05f82c3ddc81247c62cd9805202",
+    "nativeAndPromptReview": "Full selected sign natives, generated keyface, and final handheld closeups personally viewed. Runtime typography/viewport smoke is recorded separately; this provenance does not claim a physical Safari/PWA test."
+  }
+}

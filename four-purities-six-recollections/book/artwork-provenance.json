@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "bookId": "four-purities-six-recollections",
-  "provenanceStatus": "final selected-art snapshot; root/QA separately verify reader layout",
+  "provenanceStatus": "2026-12-12 tone/character/bank revision selected; its eight PNGs are listed in selectedArtRevision20261212. Earlier assets/approval records are retained historical evidence for the previous published JPEG cohort, not approval of these new files.",
   "baselineCommit": "4a66b0684b487c9f3669f720ab88b1633e998581",
   "deliveryDimensions": [
     2612,
@@ -5750,5 +5750,545 @@
     }
   ],
   "pendingSelectedFinalIndependentReviews": [],
-  "historicalReviewDisclosure": "Earlier receipt files and earlier native candidates stay preserved externally at their own hashes. Only a personally viewed original/full/central receipt matching the current selected delivery SHA counts as final semantic acceptance. Historical receipt acceptance never transfers to a revised image."
+  "historicalReviewDisclosure": "Earlier receipt files and earlier native candidates stay preserved externally at their own hashes. Only a personally viewed original/full/central receipt matching the current selected delivery SHA counts as final semantic acceptance. Historical receipt acceptance never transfers to a revised image.",
+  "selectedArtRevision20261212": {
+    "revision": "purities-tone-20261212-1",
+    "scope": "First two scenes match later-page gentle crisp handdrawn style; one later-page rabbit model throughout; graduate purple/gold gown and picture-left single gold tassel consistent; S07 right bank continuous. Preserve central story, all words, scripture,95 pages and original assets. S01 central gold travel capes remain intentional; S03 has no kitten.",
+    "nativeResolutionDisclosure": "2612x1080 is whole-frame Lanczos-normalized delivery, not generated native resolution. PNG encoding preserves the delivered raster without lossy compression; generation/resampling are not described as lossless preservation of original pixels.",
+    "styleModelReferences": [
+      "four-purities-six-recollections/book/images/wide/S06-wide.jpg",
+      "four-purities-six-recollections/book/images/wide/S07-wide.jpg"
+    ],
+    "assets": [
+      {
+        "scene": "S01",
+        "delivery": "four-purities-six-recollections/book/images/wide/S01-tone-v3.png",
+        "deliverySHA256": "bbdb2fbb663095f1662bb7edf33899f0d29d6a882501ab2f466f986141d1144f",
+        "deliveryDimensions": [
+          2612,
+          1080
+        ],
+        "deliveryBytes": 4955351,
+        "deliveryEncoding": "lossless PNG of the delivered normalized raster",
+        "native": {
+          "sha256": "16ce6f5f97d071a9c4d8e14a827eb967d9d184ab557d3e524f6eded9defc5e8e",
+          "dimensions": [
+            1951,
+            806
+          ],
+          "bytes": 3246763,
+          "artifact": "external-artifact:generated_images/exec-e96e3b81-6ed7-4aa2-a966-61708c45f44a.png",
+          "retainedInPlaceUnmodified": true
+        },
+        "conversion": {
+          "wholeFrame": true,
+          "crop": null,
+          "resize": "ImageMagick Lanczos to2612x1080!",
+          "extraSharpening": false,
+          "stripMetadata": true
+        },
+        "exactPrivateRecord": "external-artifact:artifacts/aggregates-labels-tone-20261212/purities/S01-selected-tone-v3.json",
+        "exactPrivateRecordSHA256": "eac1d55c6b46c54a7aac05b3f67b02dd30081478754fe015b3cf560bcbb87492",
+        "creatorVisualReview": {
+          "reviewedActualNativeAndDelivery": true,
+          "priorV2Preserved": true,
+          "details": [
+            "Top-left blank paper expanded to fit existing Hant/Hans two-row typography without changing font or words.",
+            "All four paper interiors measured again from actual delivery pixels; no fake expansion of safe bounds.",
+            "All39 actual priorS01 guard rectangles re-viewed on new full image; kitten/rabbit eyes, ears, paws, costume, magnifier, books, stream and tree remain correctly bounded.",
+            "Same centered story and clear gentle style retained.",
+            "Generation is a full-frame edit; minor paper/texture synthesis is not claimed pixel-identical outside requested board."
+          ]
+        },
+        "browserValidation": "Targeted64-state selected-art preflight passed across all8scenes/fourlanguages/phone+iPad; this is not full-book or release acceptance.",
+        "selectedPrompt": "Make one very small local edit to the FIRST reference, a finished 2.42:1 hand-drawn watercolor picture-book illustration. Preserve every character, face, eye, ear, paw, costume, hat and single picture-left tassel, magnifying glass, book, tree, flowers, stream confluence, lighting, color, texture, scale and all three OTHER blank cream boards EXACTLY. Do not redraw the whole composition or shift any story objects. The current upper blank parchment board just to the right of the upper-left graduate kitten is slightly too narrow for the existing webpage text. Enlarge ONLY THIS TOP-LEFT BLANK CREAM BOARD around its current center (wide x42%, y21%): about 15 percent wider and 15 percent taller. Its outer silhouette can extend a little left and right into empty blue sky; stay well clear of the graduate/magnifying glass on its left and the next blank board on its right. Keep a simple warm brown/gold fine border, but make the INNER CREAM WRITING SURFACE wider, with straighter rectangular sides and gentler corner curves, so a true flat cream rectangle at least 330px wide by125px high exists in the2612x1080delivery. It should still be the same elegant blank parchment/cartouche style and not a new signpost. All FOUR boards stay completely EMPTY: no letters, numbers, Chinese, symbols, pseudo-writing, or decorative marks in the cream interior. Keep the other three board outlines and positions unchanged. No seams, crops, borders or texture changes. Match the existing exact gentle clear thin-ink watercolor painting. Full panoramic frame.",
+        "selectedReferencePaths": [
+          "four-purities-six-recollections/book/images/wide/S01-tone-v2.png"
+        ],
+        "preCallParentSHA256": {
+          "four-purities-six-recollections/book/images/wide/S01-tone-v2.png": "838e94941c710ba1a6253e7aa9adcc319414dc32ccee83322469ea135ad1b958"
+        },
+        "priorSelectedDelivery": {
+          "path": "four-purities-six-recollections/book/images/wide/S01-tone-v2.png",
+          "sha256": "838e94941c710ba1a6253e7aa9adcc319414dc32ccee83322469ea135ad1b958",
+          "preserved": true,
+          "reasonSuperseded": "Actual Hant/Hans Dharma-follower label needed more real cream interior at unchanged typography."
+        }
+      },
+      {
+        "scene": "S02",
+        "delivery": "four-purities-six-recollections/book/images/wide/S02-tone-v3.png",
+        "deliverySHA256": "f26abea3b9889a7a50dc444bf91cecc78c5f9b206863de4c37144d734607e525",
+        "deliveryDimensions": [
+          2612,
+          1080
+        ],
+        "deliveryBytes": 5027082,
+        "deliveryEncoding": "lossless PNG of the delivered normalized raster",
+        "native": {
+          "sha256": "d15ddcbbfed5822371d2e7c162a21183d4c5893ccc5671a298f8924e8bc53be3",
+          "dimensions": [
+            1951,
+            806
+          ],
+          "bytes": 3217460,
+          "artifact": "external-artifact:generated_images/exec-7870c1f3-8744-402f-ab5c-81adb957a1d2.png",
+          "retainedInPlaceUnmodified": true
+        },
+        "conversion": {
+          "wholeFrame": true,
+          "crop": null,
+          "resize": "ImageMagick Lanczos to2612x1080!",
+          "extraSharpening": false,
+          "stripMetadata": true
+        },
+        "exactPrivateRecord": "external-artifact:artifacts/aggregates-labels-tone-20261212/purities/S02-selected-tone-v3.json",
+        "exactPrivateRecordSHA256": "d54a85f839a043d171cbed7fc7eac592f1d9b3795f3640dccf430d162aca089e",
+        "creatorVisualReview": {
+          "reviewedActualNativeAndImagegenDisplay": true,
+          "approvedForIntegration": true,
+          "details": [
+            "matcheslaterroundedhanddrawncatandrabbit",
+            "purplegoldgownblackgoldmortarboardONEgoldtasselviewerLEFT",
+            "onepaddleproperlyheldbyrabbit",
+            "fourblankboardsnolettering",
+            "owlwinglanternmapcompasshandsandboatocclusionclear"
+          ]
+        },
+        "browserValidation": "Targeted64-state selected-art preflight passed across all8scenes/fourlanguages/phone+iPad; this is not full-book or release acceptance.",
+        "selectedPrompt": "Make one small faithful edit to the FIRST reference. Preserve the entire first illustration, its gentle clean hand-drawn watercolor style, characters, poses, owl, lantern, compass, map, rabbit, ONE paddle, boat, all FOUR blank cream boards, riverbanks, trees, flowers and sunrise. Do not redesign or add objects.\nCorrect ONLY the central kitten's graduation-cap tassel so its hat matches the later-page second reference: exactly one GOLD cord and GOLD tassel must hang on the LEFT SIDE OF THE PICTURE beside the kitten's RIGHT temple (the viewer's left; lower x-coordinate). The current first image has the gold tassel on the right side of the picture beside the rabbit: REMOVE that right-side cord/tassel completely and restore the clean background there. Attach the single gold cord to the same black square mortarboard, then run it naturally to the picture-left edge of the cap and hang the gold fringe there, like the second reference. Keep the black cap's shape, thin gold edge and the kitten's same purple/gold gown and face. Do not flip the whole image. No second tassel, no duplicate hat, no new letters or words. Keep the exact wide landscape framing and all four blank sign interiors.",
+        "selectedReferencePaths": [
+          "external-artifact:generated_images/exec-0f67294d-a75c-424c-b63f-cd5d69e72d80.png",
+          "four-purities-six-recollections/book/images/wide/S07-wide.jpg"
+        ],
+        "preCallParentSHA256": {
+          "external-artifact:generated_images/exec-0f67294d-a75c-424c-b63f-cd5d69e72d80.png": "e6357a2656bf0f1d8a564262c2a448367eec62c3a9fd6a2d520cf3f9e10d1376",
+          "four-purities-six-recollections/book/images/wide/S07-wide.jpg": "7c457fc596a3291cd18b7c0171a4668204d506cf33ae969f789bf0ae6bcbc769"
+        }
+      },
+      {
+        "scene": "S03",
+        "delivery": "four-purities-six-recollections/book/images/wide/S03-tone-v2.png",
+        "deliverySHA256": "01e43268e2d849e9633eae878156212b2ccac34e7b7201c047ed4010184b46ad",
+        "deliveryDimensions": [
+          2612,
+          1080
+        ],
+        "deliveryBytes": 5161519,
+        "deliveryEncoding": "lossless PNG of the delivered normalized raster",
+        "native": {
+          "sha256": "71bbd629ef426d8b6640f052c69808b1bc6eab726933ca52a646b72803a06d5d",
+          "dimensions": [
+            1951,
+            806
+          ],
+          "bytes": 3333990,
+          "artifact": "external-artifact:generated_images/exec-20bcbcfb-1f59-4958-ad33-fdde41233062.png",
+          "retainedInPlaceUnmodified": true
+        },
+        "conversion": {
+          "wholeFrame": true,
+          "crop": null,
+          "resize": "ImageMagick Lanczos to2612x1080!",
+          "extraSharpening": false,
+          "stripMetadata": true
+        },
+        "exactPrivateRecord": "external-artifact:artifacts/aggregates-labels-tone-20261212/purities/S03-selected-tone-v2.json",
+        "exactPrivateRecordSHA256": "438c97c53c25aeb8e3703bd361d97a81bec263c7dc7bb648b0e98c5bdd4d8fe3",
+        "creatorVisualReview": {
+          "reviewedActualImagegenNativeDisplay": true,
+          "approvedForIntegration": true,
+          "details": [
+            "same roundedwhite rabbitmodel andtwo gentlesimpleeyes",
+            "sagegreenpatchedcloakretained",
+            "foodpieceandwoodenbowlpreserved—notbook",
+            "two paws/twofeetnaturalocclusion",
+            "king/crown/throne/birds/vortex/bubbletreeoriginalcomposition retained"
+          ]
+        },
+        "browserValidation": "Targeted64-state selected-art preflight passed across all8scenes/fourlanguages/phone+iPad; this is not full-book or release acceptance.",
+        "selectedPrompt": "Make a restrained character-continuity edit to the FIRST reference, a finished hand-drawn watercolor picture-book scene. Preserve its exact wide composition, story, scale, lion king, crown, jeweled throne, colorful birds, jewels, floating cloud, dark vortex, large tree, landscape and luminous protective bubble. This scene has NO kitten: do not add a kitten or graduation clothes.\nEdit ONLY the white rabbit sitting under the tree on the right, so he is visibly the same rabbit as reference2 and3, in this scene's existing pose and clothing. Use that rounded white/ivory head, compact fluffy body, long pink-lined upright ears, short round muzzle, tiny nose, soft rosy cheeks, simple warm-brown contours and gentle crescent closed eyes. He is happily eating a small piece of food while holding a wooden bowl of food on his lap, NOT reading a book. Keep the existing sage-green patched cloak, shoulder clasp, white body, exactly two natural paws, food piece, wooden bowl and two relaxed rabbit feet in their current positions. Preserve the contented happy expression but remove extraneous eyebrow-like marks that could resemble an extra pair of eyes; exactly two clear relaxed eyes, natural small mouth, no odd teeth.\nMatch the later references' clean rounded cartoon anatomy and soft healing hand-drawn watercolor finish while retaining the first illustration's existing delicate ink/paper treatment. No realistic wiry fur, no 3D, no new character style. Keep foreground/background occlusion clear: bowl in front of the lap, paws hold food and bowl naturally, cloak drapes outside the body, tree remains behind him. Maintain all central important figures fully in the existing original-aspect central area for iPad. Do not change the rabbit's scale or move the king/bubble/tree. No new boards, lettering, Chinese/English/Japanese text, labels, borders or seams. Full 2.42:1 frame, 2612x1080 if supported.",
+        "selectedReferencePaths": [
+          "four-purities-six-recollections/book/images/wide/S03-wide.jpg",
+          "four-purities-six-recollections/book/images/wide/S07-wide.jpg",
+          "four-purities-six-recollections/book/images/wide/S06-wide.jpg"
+        ],
+        "preCallParentSHA256": {
+          "four-purities-six-recollections/book/images/wide/S03-wide.jpg": "6d54df4adee0cf9123bedf7d826535e13e8a1dca0766643c2dddb453ffaf0f46",
+          "four-purities-six-recollections/book/images/wide/S07-wide.jpg": "7c457fc596a3291cd18b7c0171a4668204d506cf33ae969f789bf0ae6bcbc769",
+          "four-purities-six-recollections/book/images/wide/S06-wide.jpg": "2e5744a3584c88b9cacaa86d3b85cc7572c48510aae64fc61f344c01da25a0a8"
+        }
+      },
+      {
+        "scene": "S04",
+        "delivery": "four-purities-six-recollections/book/images/wide/S04-tone-v2.png",
+        "deliverySHA256": "0d5a2d4129aff7708b2b5c0fd1de43b3dce4e81674add0ba87e5092b8e89dc6a",
+        "deliveryDimensions": [
+          2612,
+          1080
+        ],
+        "deliveryBytes": 3895226,
+        "deliveryEncoding": "lossless PNG of the delivered normalized raster",
+        "native": {
+          "sha256": "eb1f168dbfaab54d3257f9e3f0f8a98c43582edc64e2d005a05e5d352de175ad",
+          "dimensions": [
+            1951,
+            806
+          ],
+          "bytes": 2570115,
+          "artifact": "external-artifact:generated_images/exec-345201f9-45ec-4caf-b0d9-a8f18ed6479b.png",
+          "retainedInPlaceUnmodified": true
+        },
+        "conversion": {
+          "wholeFrame": true,
+          "crop": null,
+          "resize": "ImageMagick Lanczos to2612x1080!",
+          "extraSharpening": false,
+          "stripMetadata": true
+        },
+        "exactPrivateRecord": "external-artifact:artifacts/aggregates-labels-tone-20261212/purities/S04-tone-provenance.json",
+        "exactPrivateRecordSHA256": "e40462c07fac3ceedbc2fcf98a3b62e09f66f407b074328dbc1b25eb2740457d",
+        "creatorVisualReview": {
+          "fullNativeViewed": true,
+          "nativeCharacterDetailViewed": true,
+          "bakedText": "none observed; blank plaque surfaces retained where authored",
+          "notes": "Selected second-round native fixes first-round lop-eared rabbit into the same short rounded cream muzzle and exactly two long upright pink-inner ears, one gently back-tilted. The attentive open eye, seated pose and two paws remain natural. Cat retains black square mortarboard, thin gold edge, one gold tassel on the LEFT SIDE OF THE PICTURE, deep purple gold-V/cuff gown and white inner collar. One paw holds the open book and the other magnifier. Buddha, fan rays, small boat, lake, hills and single oar remain at target scale and position. No new plaques or baked words. Entire original-aspect center retains all story subjects."
+        },
+        "browserValidation": "Targeted64-state selected-art preflight passed across all8scenes/fourlanguages/phone+iPad; this is not full-book or release acceptance.",
+        "selectedPrompt": "Make a VERY LOCAL character continuity correction to reference1. Preserve its entire existing 2.42:1 hand-drawn watercolor landscape, distant Buddha/light rays, every cloud/hill/lake reflection, boat, oar, cat, book and magnifier, scale and locations. NO rearrangement, no zoom, no text or signs. ONLY REPLACE THE SMALL WHITE RABBIT'S HEAD AND EARS in the lower-center boat, keeping the rabbit seated at the same size and paws in the same position behind the boat rim. The current rabbit has a long narrow snout and fully FLOPPY EARS, which makes it a different breed from the recurring protagonist. Replace it with the same round-cheeked cream-white bunny from reference2 and reference3: short rounded muzzle and chubby soft cheeks, small pink nose, tiny soft pink blush, simple natural gentle open dark eye in a three-quarter left-facing attentive view. Give it exactly TWO LONG UPRIGHT rabbit ears with PINK INNER EARS; one can tilt back diagonally, but BOTH EAR BASES RISE UP FROM THE TOP OF THE HEAD, never drooping down behind the neck. Match the recognizable rounded head and long upright pink ears of the late-page model, not a realistic lop-eared rabbit. Keep the paws, small body, seated position and overall rabbit size; no extra paw/ear, no human hand, no fur rendering. Do not copy the model's prayer or telescope pose. The student cat must remain exactly as reference1: orange tabby, black square mortarboard with thin gold edge and ONE GOLD TASSEL ON THE CAT'S LEFT, deep purple gown with gold V trim/gold cuffs, white inner collar, two paws naturally holding book and magnifier. Keep clean crisp gentle ink/watercolor, not 3D. Every pixel outside the rabbit local region should remain visually unchanged.",
+        "requestChain": [
+          {
+            "artifact": "external-artifact:artifacts/aggregates-labels-tone-20261212/purities/S04-tone-request.json",
+            "sha256": "0bf9774df880a3b446863e7b22e4428c70572134023e249292db82772de60e15",
+            "parents": [
+              {
+                "path": "four-purities-six-recollections/book/images/wide/S04-wide.jpg",
+                "preCallSHA256": "9bad2caff84a04e810c8465a62d40063335e1218b8f9ff9fae33a68a682322e0"
+              },
+              {
+                "path": "four-purities-six-recollections/book/images/wide/S06-wide.jpg",
+                "preCallSHA256": "2e5744a3584c88b9cacaa86d3b85cc7572c48510aae64fc61f344c01da25a0a8"
+              },
+              {
+                "path": "four-purities-six-recollections/book/images/wide/S07-wide.jpg",
+                "preCallSHA256": "7c457fc596a3291cd18b7c0171a4668204d506cf33ae969f789bf0ae6bcbc769"
+              },
+              {
+                "path": "docs/four-purities-six-recollections/assets/IMG_0397.jpeg",
+                "preCallSHA256": "3285d155507f461219eacdf17e50764e9ba88bfc9faf94bf57e8d40a00c39c7e"
+              }
+            ]
+          },
+          {
+            "artifact": "external-artifact:artifacts/aggregates-labels-tone-20261212/purities/S04-tone-r2-request.json",
+            "sha256": "db8c79dfc7b8f36e86b7ca054d9fd5f6af757ddb50accf9c483d2fa14b8dc9ff",
+            "parents": [
+              {
+                "path": "external-artifact:generated_images/exec-65323e26-3e95-4965-aa44-ddc6e0fd5a5f.png",
+                "preCallSHA256": "2356012037d522667e768d7bc76e6aba94537205d316f9641f6cb8b4905d1535"
+              },
+              {
+                "path": "four-purities-six-recollections/book/images/wide/S06-wide.jpg",
+                "preCallSHA256": "2e5744a3584c88b9cacaa86d3b85cc7572c48510aae64fc61f344c01da25a0a8"
+              },
+              {
+                "path": "four-purities-six-recollections/book/images/wide/S07-wide.jpg",
+                "preCallSHA256": "7c457fc596a3291cd18b7c0171a4668204d506cf33ae969f789bf0ae6bcbc769"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": "S05",
+        "delivery": "four-purities-six-recollections/book/images/wide/S05-tone-v2.png",
+        "deliverySHA256": "711ff57bf4bccbf7768354669613c5f52d83fcb10b83b75b828094a330dc0a62",
+        "deliveryDimensions": [
+          2612,
+          1080
+        ],
+        "deliveryBytes": 4507700,
+        "deliveryEncoding": "lossless PNG of the delivered normalized raster",
+        "native": {
+          "sha256": "cda384aa095dee3a8bf87585929f5b892a0f5f2a441b522f118e4c14dc9136c9",
+          "dimensions": [
+            1951,
+            806
+          ],
+          "bytes": 2911440,
+          "artifact": "external-artifact:generated_images/exec-11a0e8b1-4b4b-40aa-98c6-bdae403ce989.png",
+          "retainedInPlaceUnmodified": true
+        },
+        "conversion": {
+          "wholeFrame": true,
+          "crop": null,
+          "resize": "ImageMagick Lanczos to2612x1080!",
+          "extraSharpening": false,
+          "stripMetadata": true
+        },
+        "exactPrivateRecord": "external-artifact:artifacts/aggregates-labels-tone-20261212/purities/S05-tone-provenance.json",
+        "exactPrivateRecordSHA256": "d5c5f2d51777bab10b6452b02a3525e7c9ac3a7de0988b28cdd5f1201dfda725",
+        "creatorVisualReview": {
+          "fullNativeViewed": true,
+          "nativeCharacterDetailViewed": true,
+          "bakedText": "none observed; blank plaque surfaces retained where authored",
+          "notes": "Native full-frame and enlarged character crop inspected. Black mortarboard/thin gold edge and one gold tassel picture-left; purple academic gown gold V trim/cuffs and white inner collar consistent with models. Two natural cat paws hold one continuous gold telescope; face remains cheerful closed-eye expression. Rounded white rabbit has exactly two long pink-inner ears, pink cheeks, exactly two cupped paws visibly holding blue water; thin blue stream/droplets descend back to river and end in ripples, with no smoke/flame/extra limb. Rabbit body and cat lower body sit behind continuous boat rim; telescope, pennant, two resting oars, winding river and clear empty web-heading sky remain. Open upper book carries illustrative landscape, no pseudo-writing."
+        },
+        "browserValidation": "Targeted64-state selected-art preflight passed across all8scenes/fourlanguages/phone+iPad; this is not full-book or release acceptance.",
+        "selectedPrompt": "This is a precise continuity correction within an existing gentle hand-drawn children's Buddhist picture book, NOT a new composition. Use reference 1 as the exact scene/composition/positions/scale to preserve. The additional late-page references are CHARACTER AND PAINT STYLE MODELS ONLY: do not copy their scene, pose, zoom, landscape or boat size. Keep a 2.42:1 panoramic whole-frame illustration, no borders, no crop, no text, no letters, no numbers, no watermark. Maintain clear delicate watercolor/pencil-and-ink drawing on subtle paper, warm healing storybook mood, crisp readable hand-drawn contours and objects without blurred patches or 3D fur rendering. One consistent orange tabby student cat across every page: round gentle head, natural symmetric eyes, a BLACK square mortarboard with one GOLD tassel, a DEEP PURPLE academic gown with GOLD V neckline and GOLD cuff edges, white inner collar, natural striped tail. One consistent cream-white rabbit across every page: rounded cheeks/muzzle, soft pink inner ears and cheeks, small pink nose, two long rabbit ears, simple gentle eyes, small natural paws, like the S06/S07 model; preserve each page's authored expression and pose. Preserve correct occlusion: bodies stay inside the boat behind the continuous rim, hands and held objects in front only where physically correct, no body fused with the hull, no extra limbs or ears. Preserve all story-critical objects and all quiet empty areas reserved for web labels. Keep main story and all critical subjects in the existing centered original-aspect frame (about x13% to87% of the wide image) for iPad reading. Side wings only extend the coherent environment. Do not add any label text.\nSCENE S05 / unwavering confidence in Dharma: preserve reference 1's exact scene and proportions: luminous open illustrated map-book high at top center, quiet pink-purple sky below it, winding blue river and continuous green banks, wooden boat in the lower middle, purple pennant behind the cat, both resting wooden oars, blue breeze curls to the right. Student cat remains seated left with both natural paws holding ONE gold telescope to its eye, black mortarboard/gold tassel, deep purple gown/gold V collar and cuffs. White rabbit remains leaning over the RIGHT boat rim with exactly TWO naturally cupped paws holding a small pool of BLUE WATER which visibly streams and droplets downward back into the river, with the stream ending in concentric ripples. The paws, pool, water stream and hull must have anatomically coherent front/behind relationships, not extra fingers or a white object or smoke. Use the same rounded cream-white pink-inner-ear rabbit as S06/S07, two long ears tilted back, closed happy eyes and pink cheeks; keep the cup-water action exactly as the first image. Do not introduce praying paws or move the rabbit into the center. The top map-book should remain purely illustrative scenery with NO pseudo-writing or symbols resembling text. Preserve the clear central sky area around x50%,y30% for the later web chapter title. This is a small continuity/style correction, no object relocation or composition change.",
+        "requestChain": [
+          {
+            "artifact": "external-artifact:artifacts/aggregates-labels-tone-20261212/purities/S05-tone-request.json",
+            "sha256": "0cbe896ae0805a31344616f87c25a498265f714d7ca672c92bcf3023947021c8",
+            "parents": [
+              {
+                "path": "four-purities-six-recollections/book/images/wide/S05-wide.jpg",
+                "preCallSHA256": "9c7e86d76ee49ee3f011520e71ed92e2b22482237a75225872301012efb60537"
+              },
+              {
+                "path": "four-purities-six-recollections/book/images/wide/S06-wide.jpg",
+                "preCallSHA256": "2e5744a3584c88b9cacaa86d3b85cc7572c48510aae64fc61f344c01da25a0a8"
+              },
+              {
+                "path": "four-purities-six-recollections/book/images/wide/S07-wide.jpg",
+                "preCallSHA256": "7c457fc596a3291cd18b7c0171a4668204d506cf33ae969f789bf0ae6bcbc769"
+              },
+              {
+                "path": "docs/four-purities-six-recollections/assets/IMG_0399.jpeg",
+                "preCallSHA256": "f953205e4197de4638c8e8e9a5783f533fed2794496a24f7be344d645f5366e6"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": "S06",
+        "delivery": "four-purities-six-recollections/book/images/wide/S06-tone-v2.png",
+        "deliverySHA256": "ec04b7d5252e2ccc93c0b51262745896b596efb423abc45f0aab8a21860029de",
+        "deliveryDimensions": [
+          2612,
+          1080
+        ],
+        "deliveryBytes": 4766162,
+        "deliveryEncoding": "lossless PNG of the delivered normalized raster",
+        "native": {
+          "sha256": "ee9d816488375406df42fa4f881142e8b757530dc1b5f068c5b78001f45d57f2",
+          "dimensions": [
+            1951,
+            806
+          ],
+          "bytes": 3113421,
+          "artifact": "external-artifact:generated_images/exec-f4cc760a-618b-4093-95d5-37f05affd751.png",
+          "retainedInPlaceUnmodified": true
+        },
+        "conversion": {
+          "wholeFrame": true,
+          "crop": null,
+          "resize": "ImageMagick Lanczos to2612x1080!",
+          "extraSharpening": false,
+          "stripMetadata": true
+        },
+        "exactPrivateRecord": "external-artifact:artifacts/aggregates-labels-tone-20261212/purities/S06-tone-provenance.json",
+        "exactPrivateRecordSHA256": "ff968aadf260a51fed24e7816724f9cb2f554bb4ebdcca2ddac51b1691d59a5b",
+        "creatorVisualReview": {
+          "fullNativeViewed": true,
+          "nativeCharacterDetailViewed": true,
+          "bakedText": "none observed; blank plaque surfaces retained where authored",
+          "notes": "Native full-frame and enlarged character crop inspected. Cat and rounded cream-white rabbit each have exactly two praying paws; long pink-inner ears, calm closed eyes and blush consistent with models. Cat gold tassel is picture-left, black square hat/thin gold edge, purple gold-V/cuff gown and white collar. Telescope rests inside boat separately from hands. Continuous rim/wooden hull and two oars/pivots preserve believable occlusion. Right-bank robed deer and elephant each retain paired praying forelimbs, deer antlers and elephant trunk distinct from hands; rice terraces, lotus band, winding river and breeze curls remain. Quiet upper-left sky for web heading, no new signs or text."
+        },
+        "browserValidation": "Targeted64-state selected-art preflight passed across all8scenes/fourlanguages/phone+iPad; this is not full-book or release acceptance.",
+        "selectedPrompt": "This is a precise continuity correction within an existing gentle hand-drawn children's Buddhist picture book, NOT a new composition. Use reference 1 as the exact scene/composition/positions/scale to preserve. The additional late-page references are CHARACTER AND PAINT STYLE MODELS ONLY: do not copy their scene, pose, zoom, landscape or boat size. Keep a 2.42:1 panoramic whole-frame illustration, no borders, no crop, no text, no letters, no numbers, no watermark. Maintain clear delicate watercolor/pencil-and-ink drawing on subtle paper, warm healing storybook mood, crisp readable hand-drawn contours and objects without blurred patches or 3D fur rendering. One consistent orange tabby student cat across every page: round gentle head, natural symmetric eyes, a BLACK square mortarboard with one GOLD tassel, a DEEP PURPLE academic gown with GOLD V neckline and GOLD cuff edges, white inner collar, natural striped tail. One consistent cream-white rabbit across every page: rounded cheeks/muzzle, soft pink inner ears and cheeks, small pink nose, two long rabbit ears, simple gentle eyes, small natural paws, like the S06/S07 model; preserve each page's authored expression and pose. Preserve correct occlusion: bodies stay inside the boat behind the continuous rim, hands and held objects in front only where physically correct, no body fused with the hull, no extra limbs or ears. Preserve all story-critical objects and all quiet empty areas reserved for web labels. Keep main story and all critical subjects in the existing centered original-aspect frame (about x13% to87% of the wide image) for iPad reading. Side wings only extend the coherent environment. Do not add any label text.\nSCENE S06 / unwavering confidence in Sangha: keep this first image's EXACT composition, object locations and scale. Both student cat on the LEFT and cream-white rabbit on the RIGHT sit inside the same wooden boat and have TWO anatomically natural front paws joined in prayer in front of their own chest. Maintain their calm closed smiling eyes and soft pink cheeks. Both characters must match the same rounded character model as the second reference: orange tabby in the same BLACK square mortarboard with single GOLD tassel and the same DEEP PURPLE academic gown with GOLD V neckline and cuffs; white rabbit has the same two long pink-inner ears and cream rounded muzzle/cheeks as the second reference. Preserve natural separate paws, sleeves and chest; NO extra limbs or tail on the rabbit. Preserve the gold telescope resting horizontally INSIDE the boat between them: neither character is holding it. Preserve the small purple pennant and both wood oars with coherent pivots/continuous shafts; their lower bodies remain behind the boat rim. On the upper RIGHT bank retain the exact paired golden-robed deer and elephant with two natural praying forelimbs each, upright deer antlers, elephant trunk distinct from its praying hands, golden halo, ripe rice-field terraces, lotus strip and gentle blue breeze curls. Retain winding river, green hills and detailed flowers without seams. Keep the upper LEFT/central pink-purple sky unobstructed for web heading; do not add any signs, pseudo-writing or text. This is subtle continuity/style refinement of the existing approved anatomy, not a different scene or redraw of positions.",
+        "requestChain": [
+          {
+            "artifact": "external-artifact:artifacts/aggregates-labels-tone-20261212/purities/S06-tone-request.json",
+            "sha256": "abe1ee22e2fbba5a314e51866401024dc0918abd48ffb11527f128f0c2511f5a",
+            "parents": [
+              {
+                "path": "four-purities-six-recollections/book/images/wide/S06-wide.jpg",
+                "preCallSHA256": "2e5744a3584c88b9cacaa86d3b85cc7572c48510aae64fc61f344c01da25a0a8"
+              },
+              {
+                "path": "four-purities-six-recollections/book/images/wide/S07-wide.jpg",
+                "preCallSHA256": "7c457fc596a3291cd18b7c0171a4668204d506cf33ae969f789bf0ae6bcbc769"
+              },
+              {
+                "path": "docs/four-purities-six-recollections/assets/approved-replacements/2026-11-28-monk-limbs/274BF7CF-9EEF-438B-BA22-767002BDA676.PNG",
+                "preCallSHA256": "0b66a4400bd5c2f53d09b1df6bf7754471d7c3b74552daecf274a4755d2467d3"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": "S07",
+        "delivery": "four-purities-six-recollections/book/images/wide/S07-tone-v2.png",
+        "deliverySHA256": "0d6eef08b9a8c6a2605def188daba5339410cd388b4a7460ef9f070b8d9e8084",
+        "deliveryDimensions": [
+          2612,
+          1080
+        ],
+        "deliveryBytes": 5075397,
+        "deliveryEncoding": "lossless PNG of the delivered normalized raster",
+        "native": {
+          "sha256": "9835b7056b1c2293da8be9782bdd7d2092b0aff49f0209db662435c5d2a852ae",
+          "dimensions": [
+            1928,
+            816
+          ],
+          "bytes": 3336426,
+          "artifact": "external-artifact:generated_images/exec-2c730be2-7b96-4002-aa6c-593cc11dbb5c.png",
+          "retainedInPlaceUnmodified": true
+        },
+        "conversion": {
+          "wholeFrame": true,
+          "crop": null,
+          "resize": "ImageMagick Lanczos to2612x1080!",
+          "extraSharpening": false,
+          "stripMetadata": true
+        },
+        "exactPrivateRecord": "external-artifact:artifacts/aggregates-labels-tone-20261212/purities/S07-selected-tone-v2.json",
+        "exactPrivateRecordSHA256": "b5c42ad9233e6c55240988e577e0fe27be93654f7fe1a611b6a7f390656018c7",
+        "creatorVisualReview": {
+          "reviewedActualImagegenNativeDisplay": true,
+          "approvedForIntegration": true,
+          "details": [
+            "continuous rightshore fromfarbendthroughforeground, noverticalold-corejoins",
+            "canonicalpurplegoldgownblackgoldcaponepicture-leftgoldtassel",
+            "same roundedwhitepinkearrabbit andclearrailpaws",
+            "complete gold protectivearch/rainbowwoodenhulloarocclusion",
+            "originalcentralactors/boat/freeteachingsky retained"
+          ]
+        },
+        "browserValidation": "Targeted64-state selected-art preflight passed across all8scenes/fourlanguages/phone+iPad; this is not full-book or release acceptance.",
+        "selectedPrompt": "Faithfully redraw the FIRST reference as a complete seamless 2.42:1 hand-drawn watercolor storybook painting. Preserve this same scene and composition: sunset river through green rolling hills, orange graduate kitten using a brass telescope, rounded white rabbit leaning with two paws on the boat's front rail, a complete rainbow-sheened wooden rowboat with purple pennant and resting oars, and one complete large translucent gold protective dome around the boat. Gentle crisp warm-brown ink outlines, soft paper watercolor, clear cute faces, no realism or 3D.\nCRITICAL geographic correction: the right riverbank in the first reference has a broken/awkward continuation at the widened join. Rebuild the ENTIRE right shoreline/hills/rocks/reeds as one naturally connected hand-drawn bank, continuously curving from the distant center-right river bend toward the foreground right edge. Every grass verge, rock, land-to-water boundary and hillside must continue coherently across the former central-frame/side-extension boundary around wide x85-90%. No vertical line, abrupt cutoff, repeated/stacked shore strip, blurry crossfade, disappearing land or mismatched texture. Draw real connected land with appropriately scaled complete rocks and reeds rooted on it. Keep the water flowing visibly and smoothly along this bank. The left bank and distant hills should also be one coherent continuous landscape.\nUnify the kitten's character and graduation clothes with the second/third references: round childlike orange tabby, three simple forehead stripes, cream round muzzle and pink inner ears. Same rich purple gown, gold V-neck trim/gold cuffs, plain light inner collar. Same black square mortarboard with thin gold edge and exactly one GOLD tassel on the LEFT SIDE OF THE PICTURE (beside the kitten's anatomical RIGHT temple) like the first/third reference. Keep the telescope held naturally in exactly two paws, eyepiece actually near the eye, visible eye gently squinting; no duplicate eyes or extra hands.\nRabbit must remain the same round white/ivory compact fluffy rabbit as references1/2, with two long pink-lined upright ears, short rounded muzzle, rosy cheeks, tiny nose and two peaceful closed eyes. Two front paws rest naturally on the top rail; the solid hull is correctly in front of his lower body. Do not make him a different long-faced/floppy-ear rabbit or put robes on him. Preserve one kitten tail and the existing natural resting-oar/rowlock relationships; no orphan paddle pieces or extra paws.\nRetain the golden protective dome and softly rainbow-iridescent hull as meaningful story objects, with a complete arc and waterline. Preserve the central original-aspect main characters/boat for iPad, leaving added side wings as extended landscape; do not zoom or crop the whole story. Keep the large clear sky space inside the upper dome, around wide x35-65%,y23-37%, empty for separate four-language teaching text. No baked lettering, no new signboards/captions, no frame/border, no seams anywhere. Full high-resolution2612x1080 horizontal output if supported.",
+        "selectedReferencePaths": [
+          "four-purities-six-recollections/book/images/wide/S07-wide.jpg",
+          "four-purities-six-recollections/book/images/wide/S06-wide.jpg",
+          "four-purities-six-recollections/book/images/wide/S01-tone-v2.png"
+        ],
+        "preCallParentSHA256": {
+          "four-purities-six-recollections/book/images/wide/S07-wide.jpg": "7c457fc596a3291cd18b7c0171a4668204d506cf33ae969f789bf0ae6bcbc769",
+          "four-purities-six-recollections/book/images/wide/S06-wide.jpg": "2e5744a3584c88b9cacaa86d3b85cc7572c48510aae64fc61f344c01da25a0a8",
+          "four-purities-six-recollections/book/images/wide/S01-tone-v2.png": "838e94941c710ba1a6253e7aa9adcc319414dc32ccee83322469ea135ad1b958"
+        }
+      },
+      {
+        "scene": "S08",
+        "delivery": "four-purities-six-recollections/book/images/wide/S08-tone-v3.png",
+        "deliverySHA256": "c1044c908bc40fe2f1341b785464986a6e819371da29f485d3fab14774170b3d",
+        "deliveryDimensions": [
+          2612,
+          1080
+        ],
+        "deliveryBytes": 5204427,
+        "deliveryEncoding": "lossless PNG of the delivered normalized raster",
+        "native": {
+          "sha256": "ff91066024175fdbbdb240e7cc7ca086e0c536864da810cbd37aafd16f6e72bd",
+          "dimensions": [
+            1951,
+            806
+          ],
+          "bytes": 3393113,
+          "artifact": "external-artifact:generated_images/exec-8903179e-3681-4de8-9348-fa90e77b7caa.png",
+          "retainedInPlaceUnmodified": true
+        },
+        "conversion": {
+          "wholeFrame": true,
+          "crop": null,
+          "resize": "ImageMagick Lanczos to2612x1080!",
+          "extraSharpening": false,
+          "stripMetadata": true
+        },
+        "exactPrivateRecord": "external-artifact:artifacts/aggregates-labels-tone-20261212/purities/S08-tone-provenance.json",
+        "exactPrivateRecordSHA256": "2aad38534ecc98581b81df27245850c8dd00c73b85c9568f0135bf1903207a44",
+        "creatorVisualReview": {
+          "fullNativeViewed": true,
+          "nativeCharacterDetailViewed": true,
+          "bakedText": "none observed; blank plaque surfaces retained where authored",
+          "notes": "Native full-frame and enlarged boat/birdbath crop inspected. Exactly six separate blank gold-edged plaques retain current v2 relative positions: Dhamma beneath book, Devas beside heavenly women, Sangha below deer/elephant, Buddha by central statue, Generosity below bird water bowl and Ethics lower-right. Exactly three natural rim-perched birds: blue left, brown center bends its beak into clear blue water, yellow right; no smoke/fire/candle substitution. Four flying heavenly women, serene Buddha, scenic map-book without pseudo-writing, robed deer/elephant, storm waves/rain and protective dome remain. Cat black square hat/thin gold edge/picture-left gold tassel/purple gold-V/cuff gown/white collar; rounded two-long-pink-ear white rabbit; both have two natural praying paws. Bodies sit behind rim and below the plaques without fusion. Blank left-middle water space for web heading remains. END reuses image, not separately generated."
+        },
+        "browserValidation": "Targeted64-state selected-art preflight passed across all8scenes/fourlanguages/phone+iPad; this is not full-book or release acceptance.",
+        "selectedPrompt": "This is a precise continuity correction within an existing gentle hand-drawn children's Buddhist picture book, NOT a new composition. Use reference 1 as the exact scene/composition/positions/scale to preserve. The additional late-page references are CHARACTER AND PAINT STYLE MODELS ONLY: do not copy their scene, pose, zoom, landscape or boat size. Keep a 2.42:1 panoramic whole-frame illustration, no borders, no crop, no text, no letters, no numbers, no watermark. Maintain clear delicate watercolor/pencil-and-ink drawing on subtle paper, warm healing storybook mood, crisp readable hand-drawn contours and objects without blurred patches or 3D fur rendering. One consistent orange tabby student cat across every page: round gentle head, natural symmetric eyes, a BLACK square mortarboard with one GOLD tassel, a DEEP PURPLE academic gown with GOLD V neckline and GOLD cuff edges, white inner collar, natural striped tail. One consistent cream-white rabbit across every page: rounded cheeks/muzzle, soft pink inner ears and cheeks, small pink nose, two long rabbit ears, simple gentle eyes, small natural paws, like the S06/S07 model; preserve each page's authored expression and pose. Preserve correct occlusion: bodies stay inside the boat behind the continuous rim, hands and held objects in front only where physically correct, no body fused with the hull, no extra limbs or ears. Preserve all story-critical objects and all quiet empty areas reserved for web labels. Keep main story and all critical subjects in the existing centered original-aspect frame (about x13% to87% of the wide image) for iPad reading. Side wings only extend the coherent environment. Do not add any label text.\nSCENE S08 / six recollections: use FIRST reference (the corrected current wide scene) as exact composition, scale and semantic authority, not the old fourth image's inaccurate symbolic bird shapes. Make only the subtle cat/rabbit consistency and clear watercolor style corrections, preserving every object and all SIX existing large EMPTY wooden/parchment plaques in their exact first-image locations and sizes. All plaques must remain completely BLANK, no Chinese/English/letters/numbers/marks; their wide-image center positions are approximately: book plaque x29.1%,y41.6%; heavenly-women plaque x60.5%,y21.5%; deer/elephant plaque x73.1%,y49.3%; Buddha plaque x49.6%,y47.1%; bird-water-giving plaque x50.1%,y70.8%; ethics plaque x73.3%,y69.8%. Do not swap or combine plaques and do not put them over faces or the birds. Preserve the big serene central Buddha and radiant light; the open scenic map-book upper LEFT with NO pseudo-writing; four flying heavenly women along top; golden-robed praying deer and elephant upper RIGHT. Lower middle boat with cat LEFT and white rabbit RIGHT, both natural pairs of paws joined in prayer. Student cat keeps consistent black square mortarboard/single gold tassel/deep purple gold-V-trim gown/gold cuffs, white collar and tabby tail; rabbit is the same rounded cream-white, pink-ear/pink-cheek, two long-eared rabbit as second/third references, with calm closed eyes and natural separate praying paws. CRITICAL generous-giving object between the characters: retain a real raised GOLD BIRDBATH BOWL of BLUE WATER with exactly THREE recognizable natural small birds perched on its rim, BLUE bird on LEFT, BROWN bird in MIDDLE bending its beak into water to DRINK, YELLOW bird on RIGHT. Birds have ordinary wings/feet/beaks, no flame, smoke, candle or incense. Keep clear ripples in the water and keep the blank giving plaque below the bowl. Preserve the lower-right ethics plaque separately. Preserve boat/oars/rim, its golden protective dome and wild blue-white waves/rain outside, coherent perspective and occlusion; do not remove the storm. Maintain quiet readable blank interior plaque surfaces for four-language web labels, and the existing clear left-middle wave area around x25%,y59% for the web heading. This is a delicate continuity edit, no re-layout or enlarging characters.",
+        "requestChain": [
+          {
+            "artifact": "external-artifact:artifacts/aggregates-labels-tone-20261212/purities/S08-tone-request.json",
+            "sha256": "7e24e9cc7ae1bc257f0000cbab971ec06d32333655033245e9dfaff74a49d97c",
+            "parents": [
+              {
+                "path": "four-purities-six-recollections/book/images/wide/S08-wide-v2.jpg",
+                "preCallSHA256": "b7c5d19f3841abc33f94efb1ca4b250a14efe1a07d835e4c6d01da572e520543"
+              },
+              {
+                "path": "four-purities-six-recollections/book/images/wide/S06-wide.jpg",
+                "preCallSHA256": "2e5744a3584c88b9cacaa86d3b85cc7572c48510aae64fc61f344c01da25a0a8"
+              },
+              {
+                "path": "four-purities-six-recollections/book/images/wide/S07-wide.jpg",
+                "preCallSHA256": "7c457fc596a3291cd18b7c0171a4668204d506cf33ae969f789bf0ae6bcbc769"
+              },
+              {
+                "path": "docs/four-purities-six-recollections/assets/approved-replacements/2026-11-28-monk-limbs/315A7E03-BF5A-4E7F-959B-E5EC0A6DD298.PNG",
+                "preCallSHA256": "786da482f789873fd8e4b66be9a0276c19e1da84f4eef589c170634fbdb4a838"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "selectedDeliveryBytes": 38592864,
+    "allPriorImageFilesPreserved": true,
+    "currentReviewStatus": "Creator full-image/native review and targeted64-state four-language selected-art preflight passed. Full-book/release validation remains parent-owned; historical prior-JPEG approvals do not validate these new files.",
+    "historicalApprovalBoundary": "All previously existing independentReviews, selectedFinalIndependentApprovals, pendingSelectedFinalIndependentReviews and assets records predate this revision and retain their original scope and hashes.",
+    "authoredLayoutCorrectionsAfterPreflight": [
+      "S01 actual new paper interiors rebound; width restores single-line English detail above original Chinese.",
+      "S02 EN practice text width restores previous13.157136cqw inside new actual board, avoiding viewport-clamp shift outside paper; fulltext/font unchanged.",
+      "S08 all-language teaching title moves1.5original-core%-left into empty water to clear pennant tip.",
+      "S08 normal English title y59.8→60.1original-core% clears the last0.159CSSpx pennant-boundary contact at unchanged font; portrait override retained."
+    ],
+    "focusedBrowserPreflight": {
+      "result": "pass",
+      "scope": "Targeted exploratory art preflight: first authored page of each8illustrated scene, four languages, phone852x393/iPad1180x820; does not claim95-page sweep, standalone, portrait, short-landscape, physical Safari or final release acceptance.",
+      "actualStates": 64,
+      "cases": 8,
+      "errors": {
+        "consoleOrPage": 0,
+        "http": 0,
+        "request": 0,
+        "findings": 0
+      },
+      "method": "Existing Chromium platform-font Canvas actualBoundingBox per grapheme registered to DOM Range baseline; actual cream-paper bounds, all critical-subject rectangles, label mutual/control/caption/source contacts; no font reductions. Current PNG URLs/dimensions and all14inscriptions verified.",
+      "artifact": "external-artifact:artifacts/aggregates-labels-tone-20261212/purities/preflight-selected-3/summary.json",
+      "summarySHA256": "d44401d1b15f857d64a7de001305e2462ef3c74b116fedc60f8db83030d17c1a",
+      "fullReportArtifact": "external-artifact:artifacts/aggregates-labels-tone-20261212/purities/preflight-selected-3/report.json.gz",
+      "fullReportSHA256": "083a7967cb358daf2deed6a138031bf4bc60dd5d75f7bce15e6489f8483c8817",
+      "methodArtifact": "external-artifact:artifacts/aggregates-labels-tone-20261212/purities/selected-art-preflight.mjs",
+      "methodSHA256": "2ac5a935c6d771be85ad79af415d6ef8bb14a3f08d786718bf290f5b53766a82",
+      "sourceStable": true,
+      "readerAndLayoutSources": {
+        "four-purities-six-recollections/book/i18n.js": "c5a815a145ea2579ada1f3c889ddef2f6aa5890307f7e95d01c534492d022b44",
+        "four-purities-six-recollections/book/art-layout.json": "987c08d7c5850130b35f91a22a2914a738b1a63c14d7b57480f808fb2eddb4d4",
+        "four-purities-six-recollections/book/book-data.js": "950a158f0ac2c67697a8aace531399ac64d0637551bf5f1feb3c0753a35c16ce",
+        "four-purities-six-recollections/book/book.js": "2481fc3e26b060b1d0cd5fc3f297912d67c7a2f898ec172e1240acc927cf5a2f",
+        "four-purities-six-recollections/book/book.css": "5502d0e37c4f8b15249bde22b3e0fd1fcb78549c44f2cdcc6adea833e22f9bea",
+        "reader-layout.js": "f985bff311cdd3a6cb789965ae8f35fd8ee540ab32dc49227397c5e39f51cacb",
+        "reader-controls.css": "e9ddec6a1ed1c15c323bdcbfc0ef5398298a2918bbf9d4a8985bf84304d8699e",
+        "game_antigravity/reader.js": "da9b955ed335fbc5c6bb1fc3ec895f3fcd1999422c4595f8ad3816d895526151",
+        "game_antigravity/reader.css": "981fde3712df29805902eab7a31b88cf60b1c33cea0b0b1f31fd851e497b6a8b"
+      },
+      "browserAndContextsClosed": true,
+      "historicalExploratoryRuns": "preflight-selected-1 retains its actual41 findings (including missing-translation test-fixture diagnostics); preflight-selected-2 retains the one real0.159CSSpx English-title/pennant contact. Physical board and authored coordinate fixes were verified in this fresh64-state third run."
+    },
+    "protectedContract": {
+      "artifact": "external-artifact:artifacts/aggregates-labels-tone-20261212/purities/final-protected-contract-proof.json",
+      "sha256": "09a56fa2363de5e3a3a8f973acd1d55cea9724fc621faddc0b030e3140f0317e",
+      "all4PageArraysAndLabelWordsHTMLExact": true,
+      "allFontSettingsAndCentralRegistrationsExact": true,
+      "originalData8SourceImagesAnd10PriorWidesByteIdentical": true
+    },
+    "normalizationProof": {
+      "artifact": "external-artifact:artifacts/aggregates-labels-tone-20261212/purities/current-eight-png-reconstruction-proof.json",
+      "sha256": "b6e5a6c8eab21a2d14c5172b72c67c718f5cc1d8b943b2b0080ee8f6121f4099",
+      "all8ByteReconstructed": true
+    }
+  }
 }

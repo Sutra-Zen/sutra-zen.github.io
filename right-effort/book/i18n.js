@@ -12300,7 +12300,7 @@ window.RIGHT_EFFORT_I18N = (() => {
     "image": "../../docs/right-effort/assets/0507CC6D-38A3-4516-90D4-B85D90098B32.png",
     "key": "S03",
     "ratio": 1.7768331562167907,
-    "wide": "images/wide/S03-wide.jpg?v=right-effort-wide-20261208-1-dad539d7861d"
+    "wide": "images/wide/S03-upper-left-pose-v2.png?v=reader-corrections-20261212-1"
   },
   {
     "image": "../../docs/right-effort/assets/513C06B8-9B79-42CD-B9AB-AA14483E665E.png",

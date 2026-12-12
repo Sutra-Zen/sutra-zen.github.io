@@ -37,8 +37,8 @@
       "scene": "S03",
       "labelKey": "念",
       "box": [
-        25.3,
-        25.0,
+        23.3,
+        25,
         13,
         6
       ],
@@ -50,8 +50,8 @@
       "scene": "S03",
       "labelKey": "定",
       "box": [
-        52.3,
-        73,
+        35.5,
+        62,
         12,
         6
       ],
@@ -64,7 +64,7 @@
       "labelKey": "慧",
       "box": [
         73.3,
-        71,
+        69.3,
         12,
         6
       ],
@@ -2035,15 +2035,80 @@
     }
   ],
   "selectedDeliverySHA256": {
-    "S01": "ba9fa4e4227e3f645063a383e590389eaa8fb65164fb11d104643cbd6bb7f263",
+    "S01": "0eb79eae52a742a86e1d830ffb7a0303c63ce76e379551d34171e92e231561a6",
     "S02": "b0c651137d55c75a03b3c29f8ab866eb42e2867bb6c127ee98426c19f7e37a58",
-    "S03": "ba9fa4e4227e3f645063a383e590389eaa8fb65164fb11d104643cbd6bb7f263",
+    "S03": "0eb79eae52a742a86e1d830ffb7a0303c63ce76e379551d34171e92e231561a6",
     "S04": "ec53c055a384d5fdae4b0d2397495bb9fe786b6df367ca8b3aaa6d8a9ba5a499",
     "S05": "ef7a9acdcc4272e125a8cc8d282cd2b22bee854778ae99852c25c7cfbe11aa59",
     "S06": "f27466733f29f23d8efaa7f0de1a55417d6b8391de7dccca52511b41fa131d51",
     "S07": "92360cb3985334b959fdd6723cbf2930282ed0eec673c34168d0b1ccf6533476",
     "S08": "514757754ff545e0e0cb0ceed426c89a9647c4a4c773cd1ba6e84e9f51209dcb",
-    "S09": "5fff507a7972928dbb9a708305112713f441fd6c4e3b7bf4538feb2f9d78503c",
+    "S09": "0a5895b4a5f9c3a808a3db66f92d508d7dfb13e9cd83447a2f22168323222622",
     "S10": "1ca6cf3ee834518a3be3ef9240b5af7351d64c2c8d9798becfb0b82b7227140b"
+  },
+  "riverArtworkRevision20261212": {
+    "activeSceneDeliveries": {
+      "S01": {
+        "path": "five-roots-powers/book/images/wide/S01-river-v2.png",
+        "SHA256": "0eb79eae52a742a86e1d830ffb7a0303c63ce76e379551d34171e92e231561a6"
+      },
+      "S03": {
+        "path": "five-roots-powers/book/images/wide/S01-river-v2.png",
+        "SHA256": "0eb79eae52a742a86e1d830ffb7a0303c63ce76e379551d34171e92e231561a6"
+      },
+      "S09": {
+        "path": "five-roots-powers/book/images/wide/S09-river-v2.png",
+        "SHA256": "0a5895b4a5f9c3a808a3db66f92d508d7dfb13e9cd83447a2f22168323222622"
+      }
+    },
+    "landmarkAndTeachingAnchors": "Faith/Energy map labels and all five original teaching labels retained. Three actual map-legend collisions corrected at unchanged full words/font: Mindfulness2%-left off stupa; Immersion into empty path above its pool, below pavilion/left of tree; Wisdom1.7%-up off scripture. Current focused preflight pending.",
+    "historicalPriorArtwork": "Every original and old wide JPEG remains; previous artwork-provenance.json records its original selected JPEG cohort, not approval of this new PNG revision.",
+    "authoredMapLabelCorrections": {
+      "S03-mindfulness": {
+        "before": [
+          25.3,
+          25,
+          13,
+          6
+        ],
+        "after": [
+          23.3,
+          25,
+          13,
+          6
+        ],
+        "reason": "Opaque pill overlapped the left stupa pillar in actual phone/iPad glyph/pill inspection."
+      },
+      "S03-immersion": {
+        "before": [
+          52.3,
+          73,
+          12,
+          6
+        ],
+        "after": [
+          35.5,
+          62,
+          12,
+          6
+        ],
+        "reason": "33.36CSSpx Japanese pill cannot fit30.7px vertical gap between tree/root end69% and phone scripture start76.82%; same-width/font pill moved to real path/pool-adjacent gap below pavilion60.3% and left of tree48%."
+      },
+      "S03-wisdom": {
+        "before": [
+          73.3,
+          71,
+          12,
+          6
+        ],
+        "after": [
+          73.3,
+          69.3,
+          12,
+          6
+        ],
+        "reason": "Same-size/font pill lifted1.7%-wide-image-height clear of phone scripture while remaining below stairway end66.5%."
+      }
+    }
   }
 }

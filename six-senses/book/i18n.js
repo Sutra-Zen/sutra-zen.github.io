@@ -2312,181 +2312,182 @@ window.SIX_SENSES_I18N = (() => {
     }
   },
   "en": {
-    "可觸界": {
-      "text": "Touches"
-    },
-    "味界": {
-      "text": "Tastes"
-    },
-    "意": {
-      "text": "Mind"
-    },
-    "意界": {
-      "text": "Mind"
-    },
-    "意觸生受": {
-      "text": "Feeling from\nmind contact"
-    },
-    "意觸生想": {
-      "text": "Perception from\nmind contact"
-    },
-    "意觸生行": {
-      "text": "Choices from\nmind contact"
-    },
-    "意識": {
-      "text": "Mind\nconsciousness"
-    },
-    "意識界": {
-      "text": "Mind\nconsciousness"
-    },
-    "法界": {
-      "text": "Ideas"
-    },
-    "癡": {
-      "text": "Delusion"
-    },
-    "眼": {
-      "text": "Eye"
-    },
-    "眼界": {
-      "text": "Eye"
-    },
-    "眼站": {
-      "text": "Eye station"
-    },
-    "眼觸生受": {
-      "text": "Feeling from\neye contact"
-    },
-    "眼觸生想": {
-      "text": "Perception from\neye contact"
-    },
-    "眼觸生行": {
-      "text": "Choices from\neye contact"
-    },
-    "眼識": {
-      "text": "Eye\nconsciousness"
-    },
-    "眼識界": {
-      "text": "Eye\nconsciousness"
-    },
-    "瞋": {
-      "text": "Aversion"
-    },
-    "耳": {
-      "text": "Ear"
-    },
-    "耳界": {
-      "text": "Ear"
-    },
-    "耳站": {
-      "text": "Ear station"
-    },
-    "耳觸生受": {
-      "text": "Feeling from\near contact"
-    },
-    "耳觸生想": {
-      "text": "Perception from\near contact"
-    },
-    "耳觸生行": {
-      "text": "Choices from\near contact"
-    },
-    "耳識": {
-      "text": "Ear\nconsciousness"
-    },
-    "耳識界": {
-      "text": "Ear\nconsciousness"
-    },
-    "聲界": {
-      "text": "Sounds"
-    },
-    "舌": {
-      "text": "Tongue"
-    },
-    "舌界": {
-      "text": "Tongue"
-    },
-    "舌觸生受": {
-      "text": "Feeling from\ntongue contact"
-    },
-    "舌觸生想": {
-      "text": "Perception from\ntongue contact"
-    },
-    "舌觸生行": {
-      "text": "Choices from\ntongue contact"
-    },
-    "舌識": {
-      "text": "Tongue\nconsciousness"
-    },
-    "舌識界": {
-      "text": "Tongue\nconsciousness"
-    },
-    "色界": {
-      "text": "Sights"
-    },
-    "色界（手機）": {
-      "text": "Sights\n(phone)"
-    },
-    "觸界": {
-      "text": "Touches"
-    },
-    "貪": {
-      "text": "Greed"
-    },
-    "身": {
-      "text": "Body"
-    },
-    "身界": {
-      "text": "Body"
-    },
-    "身站": {
-      "text": "Body station"
-    },
-    "身觸生受": {
-      "text": "Feeling from\nbody contact"
-    },
-    "身觸生想": {
-      "text": "Perception from\nbody contact"
-    },
-    "身觸生行": {
-      "text": "Choices from\nbody contact"
-    },
-    "身識": {
-      "text": "Body\nconsciousness"
-    },
-    "身識界": {
-      "text": "Body\nconsciousness"
-    },
-    "過患": {
-      "text": "Drawback"
-    },
-    "香界": {
-      "text": "Smells"
-    },
-    "鼻": {
-      "text": "Nose"
-    },
-    "鼻界": {
-      "text": "Nose"
-    },
-    "鼻站": {
-      "text": "Nose station"
-    },
-    "鼻觸生受": {
-      "text": "Feeling from\nnose contact"
-    },
-    "鼻觸生想": {
-      "text": "Perception from\nnose contact"
-    },
-    "鼻觸生行": {
-      "text": "Choices from\nnose contact"
-    },
-    "鼻識": {
-      "text": "Nose\nconsciousness"
-    },
-    "鼻識界": {
-      "text": "Nose\nconsciousness"
-    }
+  "可觸界": {
+    "text": "Touches"
   },
+  "味界": {
+    "text": "Tastes"
+  },
+  "意": {
+    "text": "Mind"
+  },
+  "意界": {
+    "text": "Mind"
+  },
+  "意觸生受": {
+    "text": "Feeling from\nmind contact"
+  },
+  "意觸生想": {
+    "text": "Perception from\nmind contact"
+  },
+  "意觸生行": {
+    "text": "Choices from\nmind contact"
+  },
+  "意識": {
+    "text": "Mind\nconsciousness",
+    "html": "<span style=\"display: inline-block; position: static; transform: none; line-height: 0.9; vertical-align: top; white-space: pre-line;\">Mind\nconsciousness</span>"
+  },
+  "意識界": {
+    "text": "Mind\nconsciousness"
+  },
+  "法界": {
+    "text": "Ideas"
+  },
+  "癡": {
+    "text": "Delusion"
+  },
+  "眼": {
+    "text": "Eye"
+  },
+  "眼界": {
+    "text": "Eye"
+  },
+  "眼站": {
+    "text": "Eye station"
+  },
+  "眼觸生受": {
+    "text": "Feeling from\neye contact"
+  },
+  "眼觸生想": {
+    "text": "Perception from\neye contact"
+  },
+  "眼觸生行": {
+    "text": "Choices from\neye contact"
+  },
+  "眼識": {
+    "text": "Eye\nconsciousness"
+  },
+  "眼識界": {
+    "text": "Eye\nconsciousness"
+  },
+  "瞋": {
+    "text": "Aversion"
+  },
+  "耳": {
+    "text": "Ear"
+  },
+  "耳界": {
+    "text": "Ear"
+  },
+  "耳站": {
+    "text": "Ear station"
+  },
+  "耳觸生受": {
+    "text": "Feeling from\near contact"
+  },
+  "耳觸生想": {
+    "text": "Perception from\near contact"
+  },
+  "耳觸生行": {
+    "text": "Choices from\near contact"
+  },
+  "耳識": {
+    "text": "Ear\nconsciousness"
+  },
+  "耳識界": {
+    "text": "Ear\nconsciousness"
+  },
+  "聲界": {
+    "text": "Sounds"
+  },
+  "舌": {
+    "text": "Tongue"
+  },
+  "舌界": {
+    "text": "Tongue"
+  },
+  "舌觸生受": {
+    "text": "Feeling from\ntongue contact"
+  },
+  "舌觸生想": {
+    "text": "Perception from\ntongue contact"
+  },
+  "舌觸生行": {
+    "text": "Choices from\ntongue contact"
+  },
+  "舌識": {
+    "text": "Tongue\nconsciousness"
+  },
+  "舌識界": {
+    "text": "Tongue\nconsciousness"
+  },
+  "色界": {
+    "text": "Sights"
+  },
+  "色界（手機）": {
+    "text": "Sights\n(phone)"
+  },
+  "觸界": {
+    "text": "Touches"
+  },
+  "貪": {
+    "text": "Greed"
+  },
+  "身": {
+    "text": "Body"
+  },
+  "身界": {
+    "text": "Body"
+  },
+  "身站": {
+    "text": "Body station"
+  },
+  "身觸生受": {
+    "text": "Feeling from\nbody contact"
+  },
+  "身觸生想": {
+    "text": "Perception from\nbody contact"
+  },
+  "身觸生行": {
+    "text": "Choices from\nbody contact"
+  },
+  "身識": {
+    "text": "Body\nconsciousness"
+  },
+  "身識界": {
+    "text": "Body\nconsciousness"
+  },
+  "過患": {
+    "text": "Drawback"
+  },
+  "香界": {
+    "text": "Smells"
+  },
+  "鼻": {
+    "text": "Nose"
+  },
+  "鼻界": {
+    "text": "Nose"
+  },
+  "鼻站": {
+    "text": "Nose station"
+  },
+  "鼻觸生受": {
+    "text": "Feeling from\nnose contact"
+  },
+  "鼻觸生想": {
+    "text": "Perception from\nnose contact"
+  },
+  "鼻觸生行": {
+    "text": "Choices from\nnose contact"
+  },
+  "鼻識": {
+    "text": "Nose\nconsciousness"
+  },
+  "鼻識界": {
+    "text": "Nose\nconsciousness"
+  }
+},
   "ja": {
     "眼": {
       "text": "眼",
@@ -2895,47 +2896,47 @@ window.SIX_SENSES_I18N = (() => {
     }
   ],
   "mind": [
-    {
-      "id": "mind-best-friend",
-      "left": 35.32906629774305,
-      "top": 71.24074074074073,
-      "width": 11.853160264756948,
-      "panel": "bl",
-      "kind": "sign",
-      "safeBox": [
-        29.40217556423611,
-        69.19722222222222,
-        41.255335828993054,
-        73.28425925925927
-      ],
-      "sizes": {
-        "zh-Hant": 2,
-        "zh-Hans": 2.2,
-        "en": 2,
-        "ja": 1.7
-      }
-    },
-    {
-      "id": "mind-why-separate",
-      "left": 90.56450737847221,
-      "top": 64.37962962962962,
-      "width": 11.172943793402771,
-      "panel": "br",
-      "kind": "sign",
-      "safeBox": [
-        84.97803548177083,
-        57.81018518518519,
-        96.1509792751736,
-        70.94907407407408
-      ],
-      "sizes": {
-        "zh-Hant": 2.1,
-        "zh-Hans": 2.1,
-        "en": 1.55,
-        "ja": 1.7
-      }
+  {
+    "id": "mind-best-friend",
+    "left": 35.21538628472222,
+    "top": 73.7037037037037,
+    "width": 13.542209201388886,
+    "panel": "bl",
+    "kind": "sign",
+    "safeBox": [
+      28.44428168402778,
+      70.64814814814814,
+      41.986490885416664,
+      76.75925925925925
+    ],
+    "sizes": {
+      "zh-Hant": 2,
+      "zh-Hans": 2.2,
+      "en": 2,
+      "ja": 1.7
     }
-  ],
+  },
+  {
+    "id": "mind-why-separate",
+    "left": 94.22960069444444,
+    "top": 62.638888888888886,
+    "width": 14.287651909722229,
+    "panel": "br",
+    "kind": "sign",
+    "safeBox": [
+      87.08577473958333,
+      55.37037037037037,
+      101.37342664930556,
+      69.9074074074074
+    ],
+    "sizes": {
+      "zh-Hant": 2.1,
+      "zh-Hans": 2.1,
+      "en": 1.55,
+      "ja": 1.7
+    }
+  }
+],
   "fish_bind": [],
   "fish_free": [],
   "tree": [],
@@ -3329,24 +3330,64 @@ window.SIX_SENSES_I18N = (() => {
     }
   },
   "tongue": {
-    "舌": {
-      "x": 24,
-      "y": 45,
-      "reason": "Place the tongue term on the table apron below the extended front paw, preserving the licking action."
-    }
+  "舌": {
+    "x": 24,
+    "y": 45,
+    "reason": "Place the tongue term on the table apron below the extended front paw, preserving the licking action."
   },
+  "舌觸生受": {
+    "x": 75,
+    "y": 44,
+    "reason": "Place the unchanged feeling term below the licking tongue in its own upper-right panel."
+  },
+  "舌觸生想": {
+    "x": 37.1,
+    "y": 53.7,
+    "reason": "Use the actual blank header right of kitten ears and above the locally lowered thought strawberry; complete full-language phrase and font retained."
+  }
+},
   "mind": {
-    "法界": {
-      "x": 35.5,
-      "y": 33,
-      "reason": "Use the lower grass inside the remembered scene, leaving both friends’ faces and paws visible."
-    }
+  "法界": {
+    "x": 35.5,
+    "y": 33,
+    "reason": "Use the lower grass inside the remembered scene, leaving both friends’ faces and paws visible."
   },
+  "意識": {
+    "x": 12,
+    "y": 17,
+    "languages": {
+      "ja": {
+        "x": 19.5,
+        "y": 17
+      }
+    },
+    "reason": "Keep the complete consciousness term on or beside its brain/forehead, clear of eyes during longer captions. English owns fixed .90 two-row leading at unchanged font/fullword."
+  },
+  "意觸生想": {
+    "x": 37.1,
+    "y": 53.7,
+    "reason": "Actual right portion of lower-left header: clear of main kitten ears and the locally corrected remembered friend head; complete words and native font retained."
+  }
+},
   "body": {
     "身識": {
-      "x": 34.5,
-      "y": 20,
-      "reason": "Use the wall and window beside the grandmother’s head, keeping caption avoidance clear of her face and glasses."
+      "x": 21,
+      "y": 10.5,
+      "languages": {
+        "zh-Hant": { "x": 21, "y": 10.5 },
+        "zh-Hans": { "x": 21, "y": 10.5 },
+        "en": { "x": 31, "y": 14 },
+        "ja": { "x": 29, "y": 14 }
+      },
+      "integratedLandscapeCaption": {
+        "languages": ["zh-Hant", "zh-Hans"],
+        "minWidth": 720,
+        "minHeight": 521,
+        "x": 30.5,
+        "y": 14,
+        "appliesWhen": "Decoded wide artwork, landscape integrated reader, caption visible; disabled in Pure mode and original-image fallback."
+      },
+      "reason": "Place the consciousness term beside the forehead and brain with authored locale anchors and unchanged fonts; retain shared caption avoidance."
     },
     "身": {
       "x": 23,
@@ -3363,7 +3404,20 @@ window.SIX_SENSES_I18N = (() => {
       "y": 45.5,
       "reason": "Use the lower sleeve area, clear of the gray cat’s face and stroking fingers in the top-right panel."
     }
+  },
+  "nose": {
+  "鼻識": {
+    "x": 23,
+    "y": 17,
+    "languages": {
+      "ja": {
+        "x": 14.8,
+        "y": 17
+      }
+    },
+    "reason": "Actual new nose forehead: same font and term; Japanese uses left side of the brain/forehead to clear eyes under longer captions."
   }
+}
 };
   const WIDE_IMAGES = new Set(Object.keys(ART_RATIOS));
   function normalizeLang(raw) {
@@ -3390,7 +3444,16 @@ window.SIX_SENSES_I18N = (() => {
     return 'zh-Hant';
   }
   function artKey(name) { return String(name || '').split(/[?#]/)[0].split('/').pop().replace(/\.(?:webp|jpe?g|png)$/i, ''); }
-  function getWideSrc(name) { const key = artKey(name); return WIDE_IMAGES.has(key) ? 'images/wide/' + key + '-wide.jpg?v=six-wide-1' : ''; }
+  function getWideSrc(name) {
+    const key = artKey(name);
+    const revisions = {
+      nose: 'nose-eye-style-brain-v4.png',
+      tongue: 'tongue-eye-style-berry-v3.png',
+      mind: 'mind-eye-style-header-v5.png',
+    };
+    if (revisions[key]) return 'images/wide/' + revisions[key] + '?v=reader-corrections-20261212-1';
+    return WIDE_IMAGES.has(key) ? 'images/wide/' + key + '-wide.jpg?v=six-wide-1' : '';
+  }
   function getWideScale(name, ratio) { return 2612 / (1080 * (Number.isFinite(ratio) && ratio > 0 ? ratio : ART_RATIOS[artKey(name)] || 1.5)); }
   function getUI(lang) {
     const value = UI[normalizeLang(lang)];
@@ -3417,9 +3480,9 @@ window.SIX_SENSES_I18N = (() => {
     const normalized = normalizeLang(lang);
     return (ART_LABELS_LAYOUT[artKey(name)] || []).map(item => ({ ...item, size: item.sizes[normalized], html: ART_LABEL_TEXT[item.id][normalized] }));
   }
-  function getTeachingArtLayout(name, originalText) {
+  function getTeachingArtLayout(name, originalText, lang = 'zh-Hant') {
     const item = TEACHING_ART_LAYOUT[artKey(name)]?.[originalText];
-    return item ? { ...item } : null;
+    return item ? { ...item, ...item.languages?.[normalizeLang(lang)] } : null;
   }
   return Object.freeze({ SUPPORTED, WIDE_SCALE, WIDE_IMAGES, normalizeLang, resolveLang, getWideSrc, getWideScale, getUI, getLocalizedScenes, getSceneArtLabels, getTeachingArtLayout });
 })();

@@ -60,7 +60,7 @@ function showPage(index) {
   page.classList.toggle('text-scene', !item.image);
   page.classList.toggle('afterword-scene', Boolean(item.afterword));
   if (item.image) {
-    if (art.getAttribute('src') !== item.image) art.src = item.image;
+    window.SutraZenWideArtwork.useGeometry(art, item.image, item.dimensions);
     art.alt = item.title + (item.focusPanel
       ? (uiText?.focusPrefix || '，目前閱讀') + (uiText?.panelNames?.[item.focusPanel] || {tl:'左上格',tr:'右上格',bl:'左下格',br:'右下格'}[item.focusPanel])
       : uiText?.originalSuffix || '，原始插畫');
@@ -90,7 +90,7 @@ function showPage(index) {
   $('.scene').scrollTop = 0;
   if (window.scrollY) window.scrollTo(0, 0);
   const upcoming = pages.slice(index + 1).find(p => p.image && p.image !== item.image);
-  if (upcoming) { new Image().src = upcoming.image; const wide = i18n?.getWideSrc(upcoming.image); if (wide) new Image().src = wide; }
+  if (upcoming) {  const wide = i18n?.getWideSrc(upcoming.image); if (wide) new Image().src = wide; }
   layoutArtwork();
   requestAnimationFrame(syncWideArtGeometry);
   queueDocumentControlSpace();
@@ -303,6 +303,7 @@ async function revealWideArt() {
 function syncWideArtForCurrentImage(image) {
   currentWideSceneKey = image || '';
   const source = image && i18n ? i18n.getWideSrc(image) : '';
+  window.SutraZenWideArtwork.expect(wideArt,source,{scene:scenePanel,lang:activeLang,retry:()=>syncWideArtForCurrentImage(currentWideSceneKey)});
   wideArt.dataset.wideScale = String(i18n?.getWideScale(image) || 2612 / (1080 * (2752 / 1536)));
   currentWideKey = source; wideRequest += 1;
   if (!source) { clearWideArt(); return; }
