@@ -1,0 +1,2650 @@
+{
+  "schemaVersion": 1,
+  "status": "pass",
+  "scope": "Local source-stable evidence; exact author screenshot coordinates unknown; publication belongs to release record.",
+  "baselinePhysicsCommit": "3767f6d",
+  "runtimeToken": "harbor-approach-20261212-1",
+  "sourceSHA256": {
+    "game25D/continuous/navigation.js": "3a012abc9a54eaddf7dbed0042a18ed188dc70781eadcc3ab64dbd2b4ca2c43b",
+    "game_antigravity/terrain-patch.js": "601f5ae0c76673500e6fd91392675063d2b8510c3a4da32818a9f5956be1925d",
+    "game_antigravity/northern-water-gates.js": "11dd998928eb7b559c2e8c4c4abda06bdf6c758d69cfe7ce522ca1ebf36c6213",
+    "scripts/check-harbor-approach.mjs": "a4c2b81aad8b461578a4e7421cff1eea0e2d42a0dd7a8b5b9cb723a7d01e64b5",
+    "game_antigravity/app.js": "33efabaca2079971155a1b545dbaab7a8f60ad7d3e9ff541b8116c3b18466b17",
+    "game_antigravity/world.js": "2e1cd4f4699f1065c39ffcf7bfc13beba30b4c60937ad82e4bb10081fbcdebf6"
+  },
+  "cpu": {
+    "status": "pass",
+    "baseline": "bb4bf18b78dce2e9f4e1782daba1378a8dac3a7e",
+    "scope": "Current AG wrapper and real authored terrain, five completed chapters; CPU geometry/motor evidence, no browser claim.",
+    "completed": [
+      "four-truths",
+      "five-aggregates",
+      "six-senses",
+      "twelve-links",
+      "eightfold-path"
+    ],
+    "target": {
+      "x": 80.46875,
+      "y": 0.32500000174633725,
+      "z": 142.85121055893381,
+      "regionId": "fjord",
+      "pieceId": "fjord"
+    },
+    "cases": [
+      {
+        "id": "above-harbor-near",
+        "pixel": {
+          "x": 1931,
+          "y": 1700
+        },
+        "start": {
+          "x": 80.45833333333333,
+          "y": 0,
+          "z": 100.17346066809422
+        },
+        "beforeFirstDelta": {
+          "x": -7.234567901234641,
+          "y": 8.796296296296077
+        },
+        "afterFirstDelta": {
+          "x": -6.6085937499999545,
+          "y": 8.962821287847873
+        },
+        "beforeApproach": {
+          "x": 56.041666666666664,
+          "y": 0,
+          "z": 142.15792580104548,
+          "regionId": "fjord",
+          "pieceId": "fjord",
+          "mode": "boat",
+          "yaw": -1.5707963267948966
+        },
+        "afterApproach": {
+          "x": 58.4296875,
+          "y": 0,
+          "z": 142.42460540943003,
+          "mode": "boat",
+          "yaw": 0
+        },
+        "beforeDistance": 73.03781828770224,
+        "afterDistance": 69.71569398523467,
+        "beforeSeconds": 5.395364216452127,
+        "afterSeconds": 5.197618722257628,
+        "planningMs": 1158.1943539999993,
+        "transportLinks": [
+          "faith-ferry:0:in"
+        ],
+        "segments": 110,
+        "steps": 141,
+        "arrivalError": 2.842170943040401e-14
+      },
+      {
+        "id": "above-harbor-offshore",
+        "pixel": {
+          "x": 1931,
+          "y": 1300
+        },
+        "start": {
+          "x": 80.45833333333333,
+          "y": 0,
+          "z": 76.60323462854264
+        },
+        "beforeFirstDelta": {
+          "x": -4.102272727272975,
+          "y": 9.730113636363512
+        },
+        "afterFirstDelta": {
+          "x": -4.557650862069295,
+          "y": 9.629531922653769
+        },
+        "beforeApproach": {
+          "x": 56.041666666666664,
+          "y": 0,
+          "z": 142.15792580104548,
+          "regionId": "fjord",
+          "pieceId": "fjord",
+          "mode": "boat",
+          "yaw": -1.5707963267948966
+        },
+        "afterApproach": {
+          "x": 58.4296875,
+          "y": 0,
+          "z": 142.42460540943003,
+          "mode": "boat",
+          "yaw": 0
+        },
+        "beforeDistance": 94.89235733244611,
+        "afterDistance": 91.4765196215854,
+        "beforeSeconds": 6.696229635782117,
+        "afterSeconds": 6.492905962516594,
+        "planningMs": 812.9248239999997,
+        "transportLinks": [
+          "faith-ferry:0:in"
+        ],
+        "segments": 146,
+        "steps": 177,
+        "arrivalError": 2.842170943040401e-14
+      },
+      {
+        "id": "east-open-north-sea",
+        "pixel": {
+          "x": 8047.5,
+          "y": 1250
+        },
+        "start": {
+          "x": 335.3125,
+          "y": 0,
+          "z": 73.65695637359869
+        },
+        "beforeFirstDelta": {
+          "x": -14.3735632183907,
+          "y": 0.5172413793102351
+        },
+        "afterFirstDelta": {
+          "x": -14.349624210941329,
+          "y": 0.5163799196259333
+        },
+        "beforeApproach": {
+          "x": 56.041666666666664,
+          "y": 0,
+          "z": 142.15792580104548,
+          "regionId": "fjord",
+          "pieceId": "fjord",
+          "mode": "boat",
+          "yaw": -1.5707963267948966
+        },
+        "afterApproach": {
+          "x": 58.4296875,
+          "y": 0,
+          "z": 142.42460540943003,
+          "mode": "boat",
+          "yaw": 0
+        },
+        "beforeDistance": 344.32415465439067,
+        "afterDistance": 331.8723822559961,
+        "beforeSeconds": 21.543360428755044,
+        "afterSeconds": 20.802183500279217,
+        "planningMs": 9877.734967999999,
+        "refinement": {
+          "probes": 5,
+          "budget": 14,
+          "improved": true,
+          "beforeSeconds": 18.98580084836866,
+          "afterSeconds": 18.44081057329047,
+          "anchor": {
+            "x": 58.4296875,
+            "z": 142.42460540943003
+          },
+          "bend": {
+            "x": 90.77098740520367,
+            "z": 86.10199960859721
+          }
+        },
+        "transportLinks": [
+          "faith-ferry:0:in"
+        ],
+        "segments": 548,
+        "steps": 579,
+        "arrivalError": 2.842170943040401e-14
+      },
+      {
+        "id": "south-mindfulness-water",
+        "pixel": {
+          "x": 3800,
+          "y": 1300
+        },
+        "start": {
+          "x": 158.33333333333334,
+          "y": 0,
+          "z": 76.60323462854264
+        },
+        "beforeFirstDelta": {
+          "x": -14.21985815602784,
+          "y": 1.241134751772961
+        },
+        "afterFirstDelta": {
+          "x": -14.244669695397079,
+          "y": 1.2433003474784527
+        },
+        "beforeApproach": {
+          "x": 56.041666666666664,
+          "y": 0,
+          "z": 142.15792580104548,
+          "regionId": "fjord",
+          "pieceId": "fjord",
+          "mode": "boat",
+          "yaw": -1.5707963267948966
+        },
+        "afterApproach": {
+          "x": 58.4296875,
+          "y": 0,
+          "z": 142.42460540943003,
+          "mode": "boat",
+          "yaw": 0
+        },
+        "beforeDistance": 167.64186494529804,
+        "afterDistance": 156.13823271069117,
+        "beforeSeconds": 11.026557469880402,
+        "afterSeconds": 10.341817455915717,
+        "planningMs": 5032.528728000001,
+        "refinement": {
+          "probes": 5,
+          "budget": 14,
+          "improved": true,
+          "beforeSeconds": 8.468997889493938,
+          "afterSeconds": 7.980444528927112,
+          "anchor": {
+            "x": 58.4296875,
+            "z": 142.42460540943003
+          },
+          "bend": {
+            "x": 90.67115228019651,
+            "z": 84.95512264270262
+          }
+        },
+        "transportLinks": [
+          "faith-ferry:0:in"
+        ],
+        "segments": 254,
+        "steps": 285,
+        "arrivalError": 2.842170943040401e-14
+      },
+      {
+        "id": "west-open-water",
+        "pixel": {
+          "x": 3000,
+          "y": 1300
+        },
+        "start": {
+          "x": 125,
+          "y": 0,
+          "z": 76.60323462854264
+        },
+        "beforeFirstDelta": {
+          "x": -14.011627906976628,
+          "y": 2.0348837209303383
+        },
+        "afterFirstDelta": {
+          "x": -14.048330386643556,
+          "y": 2.0402139565662765
+        },
+        "beforeApproach": {
+          "x": 56.041666666666664,
+          "y": 0,
+          "z": 142.15792580104548,
+          "regionId": "fjord",
+          "pieceId": "fjord",
+          "mode": "boat",
+          "yaw": -1.5707963267948966
+        },
+        "afterApproach": {
+          "x": 58.4296875,
+          "y": 0,
+          "z": 142.42460540943003,
+          "mode": "boat",
+          "yaw": 0
+        },
+        "beforeDistance": 134.72252565491294,
+        "afterDistance": 124.22041909629381,
+        "beforeSeconds": 9.067072988309878,
+        "afterSeconds": 8.441947597915906,
+        "planningMs": 3563.6296980000006,
+        "refinement": {
+          "probes": 5,
+          "budget": 14,
+          "improved": true,
+          "beforeSeconds": 6.509513407923405,
+          "afterSeconds": 6.0805746709272785,
+          "anchor": {
+            "x": 58.4296875,
+            "z": 142.42460540943003
+          },
+          "bend": {
+            "x": 90.46452113283445,
+            "z": 83.69625948702739
+          }
+        },
+        "transportLinks": [
+          "faith-ferry:0:in"
+        ],
+        "segments": 201,
+        "steps": 232,
+        "arrivalError": 2.842170943040401e-14
+      },
+      {
+        "id": "already-clear-bay-diagonal",
+        "pixel": {
+          "x": 2300,
+          "y": 1400
+        },
+        "start": {
+          "x": 95.83333333333333,
+          "y": 0,
+          "z": 82.49579113843053
+        },
+        "beforeFirstDelta": {
+          "x": -7.958333333333485,
+          "y": 8.4375
+        },
+        "afterFirstDelta": {
+          "x": -7.607521186440863,
+          "y": 8.618861890066228
+        },
+        "beforeApproach": {
+          "x": 56.041666666666664,
+          "y": 0,
+          "z": 142.15792580104548,
+          "regionId": "fjord",
+          "pieceId": "fjord",
+          "mode": "boat",
+          "yaw": -1.5707963267948966
+        },
+        "afterApproach": {
+          "x": 58.4296875,
+          "y": 0,
+          "z": 142.42460540943003,
+          "mode": "boat",
+          "yaw": 0
+        },
+        "beforeDistance": 96.18397329166476,
+        "afterDistance": 92.71020382152541,
+        "beforeSeconds": 6.773111538116563,
+        "afterSeconds": 6.566339545846363,
+        "planningMs": 1114.7828919999993,
+        "transportLinks": [
+          "faith-ferry:0:in"
+        ],
+        "segments": 148,
+        "steps": 179,
+        "arrivalError": 2.842170943040401e-14
+      },
+      {
+        "id": "west-bay-headland-stays-protected",
+        "pixel": {
+          "x": 1900,
+          "y": 1300
+        },
+        "start": {
+          "x": 79.16666666666667,
+          "y": 0,
+          "z": 76.60323462854264
+        },
+        "beforeFirstDelta": {
+          "x": -3.75,
+          "y": 9.730113636363512
+        },
+        "afterFirstDelta": {
+          "x": -4.136849725467982,
+          "y": 9.697195183458916
+        },
+        "beforeApproach": {
+          "x": 56.041666666666664,
+          "y": 0,
+          "z": 142.15792580104548,
+          "regionId": "fjord",
+          "pieceId": "fjord",
+          "mode": "boat",
+          "yaw": -1.5707963267948966
+        },
+        "afterApproach": {
+          "x": 59.86136794781541,
+          "y": 0,
+          "z": 140.60145770720064,
+          "mode": "boat",
+          "yaw": 0
+        },
+        "beforeDistance": 94.53798664452763,
+        "afterDistance": 88.24488005633744,
+        "beforeSeconds": 6.6751361424536375,
+        "afterSeconds": 6.526378941311585,
+        "planningMs": 968.9037179999941,
+        "transportLinks": [
+          "faith-ferry:0:in"
+        ],
+        "segments": 142,
+        "steps": 173,
+        "arrivalError": 2.842170943040401e-14
+      }
+    ],
+    "improvedCases": 7,
+    "refinedCases": 3,
+    "landPlanExactlyUnchanged": true,
+    "legacySharedSeaPlanExactlyUnchanged": true,
+    "dockLinksAndGuardsExactlyUnchanged": true,
+    "sourceStable": true,
+    "sourceSHA256": {
+      "game25D/continuous/navigation.js": "3a012abc9a54eaddf7dbed0042a18ed188dc70781eadcc3ab64dbd2b4ca2c43b",
+      "game_antigravity/terrain-patch.js": "601f5ae0c76673500e6fd91392675063d2b8510c3a4da32818a9f5956be1925d",
+      "game_antigravity/northern-water-gates.js": "11dd998928eb7b559c2e8c4c4abda06bdf6c758d69cfe7ce522ca1ebf36c6213",
+      "scripts/check-harbor-approach.mjs": "a4c2b81aad8b461578a4e7421cff1eea0e2d42a0dd7a8b5b9cb723a7d01e64b5"
+    },
+    "navigationSha256": "3a012abc9a54eaddf7dbed0042a18ed188dc70781eadcc3ab64dbd2b4ca2c43b"
+  },
+  "waterSafety": {
+    "retainedProtectedSolids": 122,
+    "protectedPoints": [
+      {
+        "regionId": "wisdom",
+        "id": "beach-foreground-boulder",
+        "point": {
+          "x": 468.9583333333333,
+          "y": -0.7,
+          "z": 185.4311287560839,
+          "regionId": "wisdom",
+          "pieceId": "wisdom"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "wisdom",
+        "id": "wheel-plinth",
+        "point": {
+          "x": 424.5486111111111,
+          "y": 0,
+          "z": 173.83041704169293,
+          "regionId": "wisdom",
+          "pieceId": "wisdom"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "wisdom",
+        "id": "column-left-front-base",
+        "point": {
+          "x": 416.5625,
+          "y": 0,
+          "z": 179.13371790059205,
+          "regionId": "wisdom",
+          "pieceId": "wisdom"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "wisdom",
+        "id": "column-left-rear-base",
+        "point": {
+          "x": 418.59375,
+          "y": 0,
+          "z": 175.2298992127913,
+          "regionId": "wisdom",
+          "pieceId": "wisdom"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "wisdom",
+        "id": "column-right-rear-base",
+        "point": {
+          "x": 431.1458333333333,
+          "y": 0,
+          "z": 175.81915486378008,
+          "regionId": "wisdom",
+          "pieceId": "wisdom"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "wisdom",
+        "id": "fountain-basin",
+        "point": {
+          "x": 449.4791666666667,
+          "y": 1.6,
+          "z": 157.38446273016123,
+          "regionId": "wisdom",
+          "pieceId": "wisdom"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "wisdom",
+        "id": "station-column-0",
+        "point": {
+          "x": 451.3541666666667,
+          "y": 0.35,
+          "z": 178.37886355498807,
+          "regionId": "wisdom",
+          "pieceId": "wisdom"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "wisdom",
+        "id": "station-column-1",
+        "point": {
+          "x": 452.4479166666667,
+          "y": 0.35,
+          "z": 176.75841051476888,
+          "regionId": "wisdom",
+          "pieceId": "wisdom"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "wisdom",
+        "id": "station-column-2",
+        "point": {
+          "x": 455,
+          "y": 0.35,
+          "z": 179.55737485696562,
+          "regionId": "wisdom",
+          "pieceId": "wisdom"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "wisdom",
+        "id": "station-column-3",
+        "point": {
+          "x": 456.5104166666667,
+          "y": 0.35,
+          "z": 176.90572442751608,
+          "regionId": "wisdom",
+          "pieceId": "wisdom"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "wisdom",
+        "id": "station-column-4",
+        "point": {
+          "x": 458.3854166666667,
+          "y": 0.35,
+          "z": 179.04177616235046,
+          "regionId": "wisdom",
+          "pieceId": "wisdom"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "wisdom",
+        "id": "station-column-5",
+        "point": {
+          "x": 460.5729166666667,
+          "y": 0.35,
+          "z": 176.31646877652727,
+          "regionId": "wisdom",
+          "pieceId": "wisdom"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "wisdom",
+        "id": "station-column-6",
+        "point": {
+          "x": 462.2395833333333,
+          "y": 0.35,
+          "z": 176.02184095103289,
+          "regionId": "wisdom",
+          "pieceId": "wisdom"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "wisdom",
+        "id": "station-column-7",
+        "point": {
+          "x": 466.3020833333333,
+          "y": 0.35,
+          "z": 176.75841051476888,
+          "regionId": "wisdom",
+          "pieceId": "wisdom"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "wisdom",
+        "id": "court-marker-0",
+        "point": {
+          "x": 399.375,
+          "y": 0.9,
+          "z": 169.20614531367303,
+          "regionId": "wisdom",
+          "pieceId": "wisdom"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "wisdom",
+        "id": "court-marker-1",
+        "point": {
+          "x": 401.7708333333333,
+          "y": 0.9,
+          "z": 168.32226183718984,
+          "regionId": "wisdom",
+          "pieceId": "wisdom"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "wisdom",
+        "id": "court-marker-2",
+        "point": {
+          "x": 404.7916666666667,
+          "y": 0.9,
+          "z": 168.24860488081623,
+          "regionId": "wisdom",
+          "pieceId": "wisdom"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "wisdom",
+        "id": "court-marker-3",
+        "point": {
+          "x": 407.34375,
+          "y": 0.9,
+          "z": 169.3534592264202,
+          "regionId": "wisdom",
+          "pieceId": "wisdom"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "wisdom",
+        "id": "court-marker-4",
+        "point": {
+          "x": 409.0625,
+          "y": 0.9,
+          "z": 171.12122617938658,
+          "regionId": "wisdom",
+          "pieceId": "wisdom"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "wisdom",
+        "id": "court-marker-5",
+        "point": {
+          "x": 409.1145833333333,
+          "y": 0.9,
+          "z": 173.69921965246255,
+          "regionId": "wisdom",
+          "pieceId": "wisdom"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "wisdom",
+        "id": "court-marker-6",
+        "point": {
+          "x": 406.875,
+          "y": 0.9,
+          "z": 175.0987018235609,
+          "regionId": "wisdom",
+          "pieceId": "wisdom"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "wisdom",
+        "id": "court-marker-7",
+        "point": {
+          "x": 403.75,
+          "y": 0.9,
+          "z": 175.7616144309233,
+          "regionId": "wisdom",
+          "pieceId": "wisdom"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "wisdom",
+        "id": "court-marker-8",
+        "point": {
+          "x": 400.46875,
+          "y": 0.9,
+          "z": 175.24601573630812,
+          "regionId": "wisdom",
+          "pieceId": "wisdom"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "wisdom",
+        "id": "court-marker-9",
+        "point": {
+          "x": 398.4375,
+          "y": 0.9,
+          "z": 173.99384747795693,
+          "regionId": "wisdom",
+          "pieceId": "wisdom"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "wisdom",
+        "id": "court-marker-10",
+        "point": {
+          "x": 397.8645833333333,
+          "y": 0.9,
+          "z": 171.85779574312258,
+          "regionId": "wisdom",
+          "pieceId": "wisdom"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "bamboo",
+        "id": "dock-front-pillar-left",
+        "point": {
+          "x": 306.1979166666667,
+          "y": 0.1,
+          "z": 186.4520996252047,
+          "regionId": "bamboo",
+          "pieceId": "bamboo"
+        },
+        "reason": "locked-landmark"
+      },
+      {
+        "regionId": "bamboo",
+        "id": "dock-front-pillar-right",
+        "point": {
+          "x": 311.5104166666667,
+          "y": 0.1,
+          "z": 183.06387963201914,
+          "regionId": "bamboo",
+          "pieceId": "bamboo"
+        },
+        "reason": "locked-landmark"
+      },
+      {
+        "regionId": "bamboo",
+        "id": "dock-barrel-cluster",
+        "point": {
+          "x": 313.8411458333333,
+          "y": 0.1,
+          "z": 181.60915474364054,
+          "regionId": "bamboo",
+          "pieceId": "bamboo"
+        },
+        "reason": "locked-landmark"
+      },
+      {
+        "regionId": "bamboo",
+        "id": "cave-left-stone-seat",
+        "point": {
+          "x": 312.6041666666667,
+          "y": 2.1,
+          "z": 156.33766664631568,
+          "regionId": "bamboo",
+          "pieceId": "bamboo"
+        },
+        "reason": "locked-landmark"
+      },
+      {
+        "regionId": "bamboo",
+        "id": "cave-right-stone-seat",
+        "point": {
+          "x": 316.1979166666667,
+          "y": 2.1,
+          "z": 156.19035273356846,
+          "regionId": "bamboo",
+          "pieceId": "bamboo"
+        },
+        "reason": "locked-landmark"
+      },
+      {
+        "regionId": "bamboo",
+        "id": "breathing-left-stone-seat",
+        "point": {
+          "x": 351.3020833333333,
+          "y": 0.92,
+          "z": 168.56323270631063,
+          "regionId": "bamboo",
+          "pieceId": "bamboo"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "bamboo",
+        "id": "breathing-rear-stone-seat",
+        "point": {
+          "x": 355.0520833333333,
+          "y": 0.92,
+          "z": 167.60569227345385,
+          "regionId": "bamboo",
+          "pieceId": "bamboo"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "effort",
+        "id": "dark-soil-field",
+        "point": {
+          "x": 235.06510416666666,
+          "y": 1.863,
+          "z": 150.79736578741657,
+          "regionId": "effort",
+          "pieceId": "effort"
+        },
+        "reason": "protected-painted-landmark"
+      },
+      {
+        "regionId": "effort",
+        "id": "pink-flower-field",
+        "point": {
+          "x": 234.17317708333334,
+          "y": 1.415,
+          "z": 158.9580225635809,
+          "regionId": "effort",
+          "pieceId": "effort"
+        },
+        "reason": "protected-painted-landmark"
+      },
+      {
+        "regionId": "effort",
+        "id": "green-seedling-field",
+        "point": {
+          "x": 257.6432291666667,
+          "y": 1.7971428571428572,
+          "z": 149.72793261396913,
+          "regionId": "effort",
+          "pieceId": "effort"
+        },
+        "reason": "protected-painted-landmark"
+      },
+      {
+        "regionId": "effort",
+        "id": "mature-flower-grain-field",
+        "point": {
+          "x": 264.1550925925926,
+          "y": 1.4,
+          "z": 159.30414625246814,
+          "regionId": "effort",
+          "pieceId": "effort"
+        },
+        "reason": "protected-painted-landmark"
+      },
+      {
+        "regionId": "effort",
+        "id": "left-shop-row-interior",
+        "point": {
+          "x": 236.00260416666666,
+          "y": 0.7842857142857143,
+          "z": 177.2387318267881,
+          "regionId": "effort",
+          "pieceId": "effort"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "effort",
+        "id": "right-shop-row-interior",
+        "point": {
+          "x": 258.6921296296296,
+          "y": 0.79,
+          "z": 179.41630331224056,
+          "regionId": "effort",
+          "pieceId": "effort"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "effort",
+        "id": "south-left-lantern-stone-base",
+        "point": {
+          "x": 235.25297619047618,
+          "y": 0.22999999999999998,
+          "z": 192.65353731485706,
+          "regionId": "effort",
+          "pieceId": "effort"
+        },
+        "reason": "effort-bridge-west-railing"
+      },
+      {
+        "regionId": "effort",
+        "id": "south-right-lantern-stone-base",
+        "point": {
+          "x": 248.94345238095238,
+          "y": 0.23249999999999998,
+          "z": 192.4666337127535,
+          "regionId": "effort",
+          "pieceId": "effort"
+        },
+        "reason": "effort-bridge-east-railing"
+      },
+      {
+        "regionId": "sandsea",
+        "id": "mirror-north-west-display-setback",
+        "point": {
+          "x": 122.47395833333333,
+          "y": 1.321875,
+          "z": 139.06038341862956,
+          "regionId": "sandsea",
+          "pieceId": "sandsea"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "sandsea",
+        "id": "mirror-north-east-display-setback",
+        "point": {
+          "x": 132.60416666666666,
+          "y": 1.30875,
+          "z": 139.10250113590973,
+          "regionId": "sandsea",
+          "pieceId": "sandsea"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "sandsea",
+        "id": "mirror-south-west-display-setback",
+        "point": {
+          "x": 120.65104166666667,
+          "y": 0.5795,
+          "z": 158.38952903043523,
+          "regionId": "sandsea",
+          "pieceId": "sandsea"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "sandsea",
+        "id": "mirror-south-east-display-setback",
+        "point": {
+          "x": 132.6171875,
+          "y": 0.44475,
+          "z": 161.80872717546134,
+          "regionId": "sandsea",
+          "pieceId": "sandsea"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "sandsea",
+        "id": "oasis-freshwater-basin",
+        "point": {
+          "x": 160.2359068627451,
+          "y": 1.1625,
+          "z": 144.09165746189845,
+          "regionId": "sandsea",
+          "pieceId": "sandsea"
+        },
+        "reason": "water"
+      },
+      {
+        "regionId": "sandsea",
+        "id": "mirror-north-west-plinth",
+        "point": {
+          "x": 122.32204861111113,
+          "y": 1.073125,
+          "z": 141.8254305502493,
+          "regionId": "sandsea",
+          "pieceId": "sandsea"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "sandsea",
+        "id": "mirror-north-east-plinth",
+        "point": {
+          "x": 132.55642361111111,
+          "y": 1.0745,
+          "z": 141.6488012390131,
+          "regionId": "sandsea",
+          "pieceId": "sandsea"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "sandsea",
+        "id": "mirror-south-west-plinth",
+        "point": {
+          "x": 120.75086805555554,
+          "y": 0.337125,
+          "z": 161.49240746573616,
+          "regionId": "sandsea",
+          "pieceId": "sandsea"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "sandsea",
+        "id": "mirror-south-east-plinth",
+        "point": {
+          "x": 132.70833333333334,
+          "y": 0.244375,
+          "z": 164.83698209650407,
+          "regionId": "sandsea",
+          "pieceId": "sandsea"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "sandsea",
+        "id": "mirror-nw-column-west",
+        "point": {
+          "x": 120.13020833333333,
+          "y": 1.070375,
+          "z": 141.35004841351872,
+          "regionId": "sandsea",
+          "pieceId": "sandsea"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "sandsea",
+        "id": "mirror-nw-column-east",
+        "point": {
+          "x": 124.94791666666667,
+          "y": 1.0758750000000001,
+          "z": 141.20823450077154,
+          "regionId": "sandsea",
+          "pieceId": "sandsea"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "sandsea",
+        "id": "mirror-ne-column-east",
+        "point": {
+          "x": 134.58333333333334,
+          "y": 1.073125,
+          "z": 141.27914145714513,
+          "regionId": "sandsea",
+          "pieceId": "sandsea"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "sandsea",
+        "id": "mirror-sw-column-west",
+        "point": {
+          "x": 117.734375,
+          "y": 0.3435,
+          "z": 160.69469402532437,
+          "regionId": "sandsea",
+          "pieceId": "sandsea"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "sandsea",
+        "id": "mirror-sw-column-east",
+        "point": {
+          "x": 123.30729166666667,
+          "y": 0.3254375,
+          "z": 161.30271565449993,
+          "regionId": "sandsea",
+          "pieceId": "sandsea"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "sandsea",
+        "id": "mirror-se-column-east",
+        "point": {
+          "x": 135.33854166666666,
+          "y": 0.245,
+          "z": 164.1317279312571,
+          "regionId": "sandsea",
+          "pieceId": "sandsea"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "sandsea",
+        "id": "oasis-west-palm-foot",
+        "point": {
+          "x": 144.0625,
+          "y": 0.89025,
+          "z": 145.99445405598945,
+          "regionId": "sandsea",
+          "pieceId": "sandsea"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "sandsea",
+        "id": "oasis-middle-palm-west-foot",
+        "point": {
+          "x": 150.72916666666666,
+          "y": 0.827,
+          "z": 147.62531405258218,
+          "regionId": "sandsea",
+          "pieceId": "sandsea"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "sandsea",
+        "id": "oasis-middle-palm-east-foot",
+        "point": {
+          "x": 154.6875,
+          "y": 0.82425,
+          "z": 147.6962210089558,
+          "regionId": "sandsea",
+          "pieceId": "sandsea"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "sandsea",
+        "id": "oasis-east-palm-foot",
+        "point": {
+          "x": 173.33333333333334,
+          "y": 0.70875,
+          "z": 150.67431317664696,
+          "regionId": "sandsea",
+          "pieceId": "sandsea"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "sandsea",
+        "id": "oasis-west-low-seat",
+        "point": {
+          "x": 147.07465277777777,
+          "y": 1.04975,
+          "z": 143.13401884467189,
+          "regionId": "sandsea",
+          "pieceId": "sandsea"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "sandsea",
+        "id": "oasis-east-low-seat",
+        "point": {
+          "x": 170.0347222222222,
+          "y": 0.8847499999999999,
+          "z": 147.21656999554943,
+          "regionId": "sandsea",
+          "pieceId": "sandsea"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "sandsea",
+        "id": "oasis-north-east-seat",
+        "point": {
+          "x": 170.69444444444446,
+          "y": 1.1487500000000002,
+          "z": 140.06576972060714,
+          "regionId": "sandsea",
+          "pieceId": "sandsea"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "sandsea",
+        "id": "pavilion-rear-bench",
+        "point": {
+          "x": 165.89583333333334,
+          "y": 1.3233333333333333,
+          "z": 135.59996480240378,
+          "regionId": "sandsea",
+          "pieceId": "sandsea"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "sandsea",
+        "id": "pavilion-front-post-west",
+        "point": {
+          "x": 163.54166666666666,
+          "y": 1.2697500000000002,
+          "z": 136.20929407643283,
+          "regionId": "sandsea",
+          "pieceId": "sandsea"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "sandsea",
+        "id": "pavilion-front-post-east",
+        "point": {
+          "x": 167.76041666666666,
+          "y": 1.25325,
+          "z": 136.6347358146744,
+          "regionId": "sandsea",
+          "pieceId": "sandsea"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "sandsea",
+        "id": "oasis-south-west-boulder",
+        "point": {
+          "x": 146.71875,
+          "y": 0.7170000000000001,
+          "z": 150.46159230752616,
+          "regionId": "sandsea",
+          "pieceId": "sandsea"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "sandsea",
+        "id": "oasis-south-middle-boulder",
+        "point": {
+          "x": 157.70833333333334,
+          "y": 0.61525,
+          "z": 153.0851496933493,
+          "regionId": "sandsea",
+          "pieceId": "sandsea"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "sandsea",
+        "id": "oasis-south-east-boulder",
+        "point": {
+          "x": 178.07291666666666,
+          "y": 0.68125,
+          "z": 151.38338274038293,
+          "regionId": "sandsea",
+          "pieceId": "sandsea"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "sandsea",
+        "id": "east-desert-rock-bank",
+        "point": {
+          "x": 187.59672619047618,
+          "y": 0.84625,
+          "z": 148.62314933011717,
+          "regionId": "sandsea",
+          "pieceId": "sandsea"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "fjord",
+        "id": "lighthouse-stone-foundation",
+        "point": {
+          "x": 45.227864583333336,
+          "y": 0.392,
+          "z": 153.8286472457528,
+          "regionId": "fjord",
+          "pieceId": "fjord"
+        },
+        "reason": "protected-painted-landmark"
+      },
+      {
+        "regionId": "fjord",
+        "id": "near-pier-west-stone-post",
+        "point": {
+          "x": 61.458333333333336,
+          "y": 0.39,
+          "z": 141.9586701500567,
+          "regionId": "fjord",
+          "pieceId": "fjord"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "fjord",
+        "id": "near-pavilion-front-bench",
+        "point": {
+          "x": 77.59375,
+          "y": 0.61875,
+          "z": 140.4638473709145,
+          "regionId": "fjord",
+          "pieceId": "fjord"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "fjord",
+        "id": "near-pavilion-east-bench",
+        "point": {
+          "x": 84.73958333333333,
+          "y": 0.6812499999999999,
+          "z": 139.67192667698075,
+          "regionId": "fjord",
+          "pieceId": "fjord"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "fjord",
+        "id": "near-pavilion-front-west-column",
+        "point": {
+          "x": 74.21875,
+          "y": 0.575,
+          "z": 139.78664754610153,
+          "regionId": "fjord",
+          "pieceId": "fjord"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "fjord",
+        "id": "near-pavilion-front-east-column",
+        "point": {
+          "x": 82.29166666666667,
+          "y": 0.425,
+          "z": 141.4780714554415,
+          "regionId": "fjord",
+          "pieceId": "fjord"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "fjord",
+        "id": "near-pavilion-rear-west-column",
+        "point": {
+          "x": 76.71875,
+          "y": 0.725,
+          "z": 138.16888059313519,
+          "regionId": "fjord",
+          "pieceId": "fjord"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "fjord",
+        "id": "near-pavilion-rear-east-column",
+        "point": {
+          "x": 85.88541666666667,
+          "y": 0.5562499999999999,
+          "z": 139.98886841522233,
+          "regionId": "fjord",
+          "pieceId": "fjord"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "fjord",
+        "id": "near-grass-rock-bank",
+        "point": {
+          "x": 85.83333333333333,
+          "y": 0.323,
+          "z": 147.97363026204815,
+          "regionId": "fjord",
+          "pieceId": "fjord"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "fjord",
+        "id": "near-pine-trunk",
+        "point": {
+          "x": 88.85416666666667,
+          "y": 0.355,
+          "z": 157.39163098851242,
+          "regionId": "fjord",
+          "pieceId": "fjord"
+        },
+        "reason": "fjord-port-south-pine"
+      },
+      {
+        "regionId": "fjord",
+        "id": "lighthouse-rear-pine-trunk",
+        "point": {
+          "x": 38.385416666666664,
+          "y": 0.367,
+          "z": 149.66965056928456,
+          "regionId": "fjord",
+          "pieceId": "fjord"
+        },
+        "reason": "protected-painted-landmark"
+      },
+      {
+        "regionId": "fjord",
+        "id": "lighthouse-rail-west-post",
+        "point": {
+          "x": 39.010416666666664,
+          "y": 0.386875,
+          "z": 153.6670012134589,
+          "regionId": "fjord",
+          "pieceId": "fjord"
+        },
+        "reason": "protected-painted-landmark"
+      },
+      {
+        "regionId": "fjord",
+        "id": "lighthouse-rail-south-post",
+        "point": {
+          "x": 50.15625,
+          "y": 0.36375,
+          "z": 156.36918359928202,
+          "regionId": "fjord",
+          "pieceId": "fjord"
+        },
+        "reason": "protected-painted-landmark"
+      },
+      {
+        "regionId": "fjord",
+        "id": "lighthouse-rail-east-post",
+        "point": {
+          "x": 54.21875,
+          "y": 0.38,
+          "z": 154.47035273356846,
+          "regionId": "fjord",
+          "pieceId": "fjord"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "fjord",
+        "id": "far-west-stall-stone-foot",
+        "point": {
+          "x": 21.527777777777782,
+          "y": 0.375,
+          "z": 124.0327535918766,
+          "regionId": "fjord",
+          "pieceId": "fjord"
+        },
+        "reason": "protected-painted-landmark"
+      },
+      {
+        "regionId": "fjord",
+        "id": "far-west-stall-crates",
+        "point": {
+          "x": 23.895833333333332,
+          "y": 0.47500000000000003,
+          "z": 123.23168349223958,
+          "regionId": "fjord",
+          "pieceId": "fjord"
+        },
+        "reason": "protected-painted-landmark"
+      },
+      {
+        "regionId": "fjord",
+        "id": "far-crane-west-foot",
+        "point": {
+          "x": 53.072916666666664,
+          "y": 0.34375,
+          "z": 123.57183801303063,
+          "regionId": "fjord",
+          "pieceId": "fjord"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "fjord",
+        "id": "far-crane-east-foot",
+        "point": {
+          "x": 55.3125,
+          "y": 0.35,
+          "z": 123.50443105665701,
+          "regionId": "fjord",
+          "pieceId": "fjord"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "fjord",
+        "id": "far-gate-west-foot",
+        "point": {
+          "x": 30.6875,
+          "y": 0.74,
+          "z": 121.05127254063612,
+          "regionId": "fjord",
+          "pieceId": "fjord"
+        },
+        "reason": "protected-painted-landmark"
+      },
+      {
+        "regionId": "fjord",
+        "id": "far-gate-east-foot",
+        "point": {
+          "x": 37.020833333333336,
+          "y": 0.68,
+          "z": 121.33009453995466,
+          "regionId": "fjord",
+          "pieceId": "fjord"
+        },
+        "reason": "protected-painted-landmark"
+      },
+      {
+        "regionId": "fjord",
+        "id": "far-quay-lantern-base",
+        "point": {
+          "x": 37.916666666666664,
+          "y": 0.29,
+          "z": 124.91757018412899,
+          "regionId": "fjord",
+          "pieceId": "fjord"
+        },
+        "reason": "protected-painted-landmark"
+      },
+      {
+        "regionId": "fjord",
+        "id": "far-quay-east-lantern-base",
+        "point": {
+          "x": 42.239583333333336,
+          "y": 0.28583333333333333,
+          "z": 125.28168829933033,
+          "regionId": "fjord",
+          "pieceId": "fjord"
+        },
+        "reason": "protected-painted-landmark"
+      },
+      {
+        "regionId": "fjord",
+        "id": "far-quay-crate-cluster",
+        "point": {
+          "x": 41.979166666666664,
+          "y": 0.6000000000000001,
+          "z": 121.91300714731706,
+          "regionId": "fjord",
+          "pieceId": "fjord"
+        },
+        "reason": "protected-painted-landmark"
+      },
+      {
+        "regionId": "fjord",
+        "id": "far-harbor-shed-interior",
+        "point": {
+          "x": 49.088541666666664,
+          "y": 0.86,
+          "z": 120.79807729500988,
+          "regionId": "fjord",
+          "pieceId": "fjord"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "peninsula",
+        "id": "station-flowerbed",
+        "point": {
+          "x": 449.1493055555556,
+          "y": 1.985,
+          "z": 246.03504878452372,
+          "regionId": "peninsula",
+          "pieceId": "wisdom"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "peninsula",
+        "id": "mindfulness-north-west-lantern",
+        "point": {
+          "x": 147.65625,
+          "y": 0.9285714285714286,
+          "z": 263.8839056823188,
+          "regionId": "peninsula",
+          "pieceId": "mindfulness"
+        },
+        "reason": "painted-bridge-water-opening"
+      },
+      {
+        "regionId": "peninsula",
+        "id": "mindfulness-north-east-lantern",
+        "point": {
+          "x": 154.94791666666666,
+          "y": 0.92,
+          "z": 264.0963051228681,
+          "regionId": "peninsula",
+          "pieceId": "mindfulness"
+        },
+        "reason": "painted-bridge-water-opening"
+      },
+      {
+        "regionId": "peninsula",
+        "id": "mindfulness-south-east-lantern",
+        "point": {
+          "x": 155.46875,
+          "y": 0.8133333333333334,
+          "z": 268.33539888224374,
+          "regionId": "peninsula",
+          "pieceId": "mindfulness"
+        },
+        "reason": "atlas-sole-or-hull-clearance"
+      },
+      {
+        "regionId": "peninsula",
+        "id": "concentration-north-west-lantern",
+        "point": {
+          "x": 337.1354166666667,
+          "y": 0.92,
+          "z": 264.0963051228681,
+          "regionId": "peninsula",
+          "pieceId": "concentration"
+        },
+        "reason": "painted-bridge-water-opening"
+      },
+      {
+        "regionId": "peninsula",
+        "id": "concentration-north-east-lantern",
+        "point": {
+          "x": 343.6458333333333,
+          "y": 0.9171428571428571,
+          "z": 264.1671049363846,
+          "regionId": "peninsula",
+          "pieceId": "concentration"
+        },
+        "reason": "painted-bridge-water-opening"
+      },
+      {
+        "regionId": "peninsula",
+        "id": "concentration-south-west-lantern",
+        "point": {
+          "x": 336.9270833333333,
+          "y": 0.8133333333333334,
+          "z": 268.33539888224374,
+          "regionId": "peninsula",
+          "pieceId": "concentration"
+        },
+        "reason": "painted-bridge-water-opening"
+      },
+      {
+        "regionId": "peninsula",
+        "id": "concentration-south-east-lantern",
+        "point": {
+          "x": 344.1145833333333,
+          "y": 0.8133333333333334,
+          "z": 268.33539888224374,
+          "regionId": "peninsula",
+          "pieceId": "concentration"
+        },
+        "reason": "atlas-sole-or-hull-clearance"
+      },
+      {
+        "regionId": "peninsula",
+        "id": "wisdom-north-west-lantern",
+        "point": {
+          "x": 438.28125,
+          "y": 0.9257142857142857,
+          "z": 263.95470549583524,
+          "regionId": "peninsula",
+          "pieceId": "wisdom"
+        },
+        "reason": "painted-bridge-water-opening"
+      },
+      {
+        "regionId": "peninsula",
+        "id": "wisdom-north-east-lantern",
+        "point": {
+          "x": 446.25,
+          "y": 0.92,
+          "z": 264.0963051228681,
+          "regionId": "peninsula",
+          "pieceId": "wisdom"
+        },
+        "reason": "painted-bridge-water-opening"
+      },
+      {
+        "regionId": "peninsula",
+        "id": "plaza-east-lantern",
+        "point": {
+          "x": 333.125,
+          "y": 0.8200000000000001,
+          "z": 268.04743772341607,
+          "regionId": "peninsula",
+          "pieceId": "concentration"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "peninsula",
+        "id": "north-market-west-building-interior",
+        "point": {
+          "x": 239.97395833333334,
+          "y": 2.48125,
+          "z": 240.97019857831697,
+          "regionId": "peninsula",
+          "pieceId": "ethics"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "peninsula",
+        "id": "north-market-east-building-interior",
+        "point": {
+          "x": 334.25347222222223,
+          "y": 2.4312500000000004,
+          "z": 240.6869515498006,
+          "regionId": "peninsula",
+          "pieceId": "concentration"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "peninsula",
+        "id": "station-west-column",
+        "point": {
+          "x": 440.9895833333333,
+          "y": 2.0300000000000002,
+          "z": 244.6560142946341,
+          "regionId": "peninsula",
+          "pieceId": "wisdom"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "peninsula",
+        "id": "station-middle-column",
+        "point": {
+          "x": 445.2083333333333,
+          "y": 2.055,
+          "z": 244.31272951276614,
+          "regionId": "peninsula",
+          "pieceId": "wisdom"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "peninsula",
+        "id": "station-east-column",
+        "point": {
+          "x": 451.4583333333333,
+          "y": 2.055,
+          "z": 244.31272951276614,
+          "regionId": "peninsula",
+          "pieceId": "wisdom"
+        },
+        "reason": "wall"
+      },
+      {
+        "regionId": "peninsula",
+        "id": "harbor-quay-west-lantern",
+        "point": {
+          "x": 46.614583333333336,
+          "y": 2.125,
+          "z": 243.35153212353572,
+          "regionId": "peninsula",
+          "pieceId": "harbor"
+        },
+        "reason": "current-painting-coast-or-verge"
+      },
+      {
+        "regionId": "peninsula",
+        "id": "harbor-quay-middle-post",
+        "point": {
+          "x": 49.166666666666664,
+          "y": 2.18,
+          "z": 242.59630560342612,
+          "regionId": "peninsula",
+          "pieceId": "harbor"
+        },
+        "reason": "current-painting-coast-or-verge"
+      },
+      {
+        "regionId": "peninsula",
+        "id": "harbor-quay-east-post",
+        "point": {
+          "x": 51.666666666666664,
+          "y": 2.2062500000000003,
+          "z": 242.25427082155815,
+          "regionId": "peninsula",
+          "pieceId": "harbor"
+        },
+        "reason": "current-painting-coast-or-verge"
+      },
+      {
+        "regionId": "peninsula",
+        "id": "harbor-front-balustrade-foot",
+        "point": {
+          "x": 51.625,
+          "y": 2.12,
+          "z": 242.30060334303064,
+          "regionId": "peninsula",
+          "pieceId": "harbor"
+        },
+        "reason": "current-painting-coast-or-verge"
+      },
+      {
+        "regionId": "northsea",
+        "id": "faith-stupa-plinth",
+        "point": {
+          "x": 80.83333333333333,
+          "y": 0.55,
+          "z": 40.287927963556506,
+          "regionId": "northsea",
+          "pieceId": "faith"
+        },
+        "reason": "shore-or-cliff"
+      },
+      {
+        "regionId": "northsea",
+        "id": "observation-table-and-rear",
+        "point": {
+          "x": 152.65104166666666,
+          "y": 0.325,
+          "z": 43.22281139198388,
+          "regionId": "northsea",
+          "pieceId": "mindfulness"
+        },
+        "reason": "shore-or-cliff"
+      },
+      {
+        "regionId": "northsea",
+        "id": "seedling-field-and-fence",
+        "point": {
+          "x": 247.9513888888889,
+          "y": 0.425,
+          "z": 44.48413607080762,
+          "regionId": "northsea",
+          "pieceId": "energy"
+        },
+        "reason": "shore-or-cliff"
+      },
+      {
+        "regionId": "northsea",
+        "id": "tree-lotus-pool",
+        "point": {
+          "x": 341.015625,
+          "y": 0.375,
+          "z": 48.91493425020154,
+          "regionId": "northsea",
+          "pieceId": "concentration"
+        },
+        "reason": "protected-painted-landmark"
+      },
+      {
+        "regionId": "northsea",
+        "id": "tree-roots",
+        "point": {
+          "x": 341.4583333333333,
+          "y": 0.425,
+          "z": 44.005365854379235,
+          "regionId": "northsea",
+          "pieceId": "concentration"
+        },
+        "reason": "shore-or-cliff"
+      },
+      {
+        "regionId": "northsea",
+        "id": "sitting-stone",
+        "point": {
+          "x": 345.9114583333333,
+          "y": 0.45,
+          "z": 46.63291164624639,
+          "regionId": "northsea",
+          "pieceId": "concentration"
+        },
+        "reason": "shore-or-cliff"
+      },
+      {
+        "regionId": "northsea",
+        "id": "wisdom-lookout-pool",
+        "point": {
+          "x": 447.421875,
+          "y": 1.675,
+          "z": 38.68762057773335,
+          "regionId": "northsea",
+          "pieceId": "wisdom"
+        },
+        "reason": "shore-or-cliff"
+      },
+      {
+        "regionId": "northsea",
+        "id": "snow-campfire-ring",
+        "point": {
+          "x": 149.73958333333334,
+          "y": 0.8,
+          "z": 14.279223016368562,
+          "regionId": "northsea",
+          "pieceId": "mindfulness"
+        },
+        "reason": "shore-or-cliff"
+      },
+      {
+        "regionId": "northsea",
+        "id": "snow-lotus-lantern",
+        "point": {
+          "x": 152.60416666666669,
+          "y": 0.8,
+          "z": 14.426536929115759,
+          "regionId": "northsea",
+          "pieceId": "mindfulness"
+        },
+        "reason": "shore-or-cliff"
+      }
+    ],
+    "addedWater": [
+      {
+        "pixel": {
+          "x": 8047.5,
+          "y": 1700
+        },
+        "point": {
+          "x": 335.3125,
+          "z": 100.17346066809422
+        },
+        "headings": 8
+      },
+      {
+        "pixel": {
+          "x": 8047.5,
+          "y": 1900
+        },
+        "point": {
+          "x": 335.3125,
+          "z": 111.95857368787001
+        },
+        "headings": 8
+      },
+      {
+        "pixel": {
+          "x": 5000,
+          "y": 1750
+        },
+        "point": {
+          "x": 208.33333333333334,
+          "z": 103.11973892303817
+        },
+        "headings": 8
+      },
+      {
+        "pixel": {
+          "x": 3000,
+          "y": 1600
+        },
+        "point": {
+          "x": 125,
+          "z": 94.28090415820633
+        },
+        "headings": 8
+      }
+    ],
+    "blockedCoastChord": {
+      "start": {
+        "x": 335.3125,
+        "z": 100.17346066809422
+      },
+      "end": {
+        "x": 335.3125,
+        "z": 153.20646925708527
+      },
+      "stopped": {
+        "x": 8047.5,
+        "y": 2094.5077720206837
+      },
+      "reason": "oriented-boat-hull-clearance"
+    }
+  },
+  "nativeCTA": {
+    "status": "pass",
+    "scope": "Two fresh Chromium contexts, real DOM CTA click, isolated five-completion state; before uses exact C199 physics bytes at current source URLs; after uses current product. No physical Safari claim.",
+    "sourceStable": true,
+    "sourceSHA256": {
+      "game_antigravity/app.js": "33efabaca2079971155a1b545dbaab7a8f60ad7d3e9ff541b8116c3b18466b17",
+      "game_antigravity/world.js": "2e1cd4f4699f1065c39ffcf7bfc13beba30b4c60937ad82e4bb10081fbcdebf6",
+      "game_antigravity/terrain-patch.js": "601f5ae0c76673500e6fd91392675063d2b8510c3a4da32818a9f5956be1925d",
+      "game25D/continuous/navigation.js": "3a012abc9a54eaddf7dbed0042a18ed188dc70781eadcc3ab64dbd2b4ca2c43b"
+    },
+    "base": "3767f6d",
+    "westwardOvershootRemovedPixels": 57.31249999999932,
+    "before": {
+      "firstCourse": {
+        "dx": -14.469135802469282,
+        "dy": 17.5925925925917
+      },
+      "minBoatX": 1345.0000000000005,
+      "arrivalError": 2.842170943040401e-14,
+      "timing": {
+        "clickMs": 12084.60000000149,
+        "planningMs": 12095,
+        "readyMs": 13005.10000000149,
+        "clickToRouteReadyMs": 920.5
+      }
+    },
+    "after": {
+      "firstCourse": {
+        "dx": -6.608593749999727,
+        "dy": 8.962821287848328
+      },
+      "minBoatX": 1402.3124999999998,
+      "arrivalError": 2.842170943040401e-14,
+      "timing": {
+        "clickMs": 11277.5,
+        "planningMs": 11285.5,
+        "readyMs": 12510.60000000149,
+        "clickToRouteReadyMs": 1233.1000000014901
+      }
+    },
+    "savesUnchanged": true
+  },
+  "independentNearCases": [
+    {
+      "pixel": {
+        "x": 1931,
+        "y": 1700
+      },
+      "pass": true,
+      "checks": {
+        "bodyStartFits": true,
+        "actualArrival": true,
+        "originalHandoffs": true,
+        "lessWaterTravel": true,
+        "lessWestOvershoot": true,
+        "fasterActualMotor": true
+      },
+      "old": {
+        "method": "authored-time-weighted-route-graph",
+        "distance": 73.03781828770224,
+        "seconds": 5.395364216452127,
+        "waterDistance": 48.56818839128249,
+        "minWaterX": 1345,
+        "maxWaterX": 1931,
+        "westFromStart": 586,
+        "firstWaterStep": {
+          "x": 1923.77,
+          "y": 1708.8,
+          "height": 0
+        },
+        "lastWaterPoint": {
+          "x": 1345,
+          "y": 2412.5,
+          "height": 0
+        },
+        "bends": [],
+        "transitions": [
+          {
+            "id": "faith-ferry:0:in",
+            "from": {
+              "x": 1345,
+              "y": 2412.5,
+              "height": 0
+            },
+            "fixedFrom": {
+              "x": 1345,
+              "y": 2412.5,
+              "height": 0
+            },
+            "to": {
+              "x": 1508.75,
+              "y": 2420,
+              "height": 0.32000000003848794
+            },
+            "waterDistance": 48.56818839128249
+          }
+        ],
+        "waypointCount": 112
+      },
+      "current": {
+        "method": "authored-time-weighted-route-graph",
+        "distance": 69.71569398523467,
+        "seconds": 5.197618722257628,
+        "waterDistance": 47.64892936051913,
+        "minWaterX": 1402.3125,
+        "maxWaterX": 1931,
+        "westFromStart": 528.6875,
+        "firstWaterStep": {
+          "x": 1924.39,
+          "y": 1708.96,
+          "height": 0
+        },
+        "lastWaterPoint": {
+          "x": 1402.31,
+          "y": 2417.03,
+          "height": 0
+        },
+        "bends": [],
+        "transitions": [
+          {
+            "id": "faith-ferry:0:in",
+            "from": {
+              "x": 1402.31,
+              "y": 2417.03,
+              "height": 0
+            },
+            "fixedFrom": {
+              "x": 1402.31,
+              "y": 2417.03,
+              "height": 0
+            },
+            "to": {
+              "x": 1508.75,
+              "y": 2420,
+              "height": 0.32000000003848794
+            },
+            "waterDistance": 47.64892936051913
+          }
+        ],
+        "waypointCount": 111
+      },
+      "oldMotor": {
+        "pass": true,
+        "steps": 142,
+        "simulatedSeconds": 7.1000000000000005,
+        "seaDistance": 48.56818839128246,
+        "jumps": [
+          {
+            "id": "faith-ferry:0:in",
+            "from": {
+              "x": 1345,
+              "y": 2412.5,
+              "height": 0
+            },
+            "to": {
+              "x": 1508.75,
+              "y": 2420,
+              "height": 0.32000000003848794
+            }
+          }
+        ],
+        "arrival": {
+          "x": 1931.25,
+          "y": 2418.75,
+          "height": 0.3250000017463376
+        },
+        "arrivalError": 2.842170943040401e-14
+      },
+      "newMotor": {
+        "pass": true,
+        "steps": 141,
+        "simulatedSeconds": 7.050000000000001,
+        "seaDistance": 47.64892936051907,
+        "jumps": [
+          {
+            "id": "faith-ferry:0:in",
+            "from": {
+              "x": 1402.31,
+              "y": 2417.03,
+              "height": 0
+            },
+            "to": {
+              "x": 1508.75,
+              "y": 2420,
+              "height": 0.32000000003848794
+            }
+          }
+        ],
+        "arrival": {
+          "x": 1931.25,
+          "y": 2418.75,
+          "height": 0.3250000017463376
+        },
+        "arrivalError": 2.842170943040401e-14
+      },
+      "handoffs": [
+        {
+          "id": "faith-ferry:0:in",
+          "graphApproach": true,
+          "guardNatural": "faith-ferry:0:in",
+          "originalIdAndLanding": true,
+          "from": {
+            "x": 1402.31,
+            "y": 2417.03,
+            "height": 0
+          },
+          "to": {
+            "x": 1508.75,
+            "y": 2420,
+            "height": 0.32000000003848794
+          }
+        }
+      ],
+      "planningMs": 1208.789597
+    },
+    {
+      "pixel": {
+        "x": 1931,
+        "y": 1300
+      },
+      "pass": true,
+      "checks": {
+        "bodyStartFits": true,
+        "actualArrival": true,
+        "originalHandoffs": true,
+        "lessWaterTravel": true,
+        "lessWestOvershoot": true,
+        "fasterActualMotor": true
+      },
+      "old": {
+        "method": "authored-time-weighted-route-graph",
+        "distance": 94.89235733244611,
+        "seconds": 6.696229635782117,
+        "waterDistance": 70.42272743602636,
+        "minWaterX": 1345,
+        "maxWaterX": 1931,
+        "westFromStart": 586,
+        "firstWaterStep": {
+          "x": 1926.9,
+          "y": 1309.73,
+          "height": 0
+        },
+        "lastWaterPoint": {
+          "x": 1345,
+          "y": 2412.5,
+          "height": 0
+        },
+        "bends": [
+          {
+            "x": 1570,
+            "y": 2156.25,
+            "height": 0
+          }
+        ],
+        "transitions": [
+          {
+            "id": "faith-ferry:0:in",
+            "from": {
+              "x": 1345,
+              "y": 2412.5,
+              "height": 0
+            },
+            "fixedFrom": {
+              "x": 1345,
+              "y": 2412.5,
+              "height": 0
+            },
+            "to": {
+              "x": 1508.75,
+              "y": 2420,
+              "height": 0.32000000003848794
+            },
+            "waterDistance": 70.42272743602636
+          }
+        ],
+        "waypointCount": 149
+      },
+      "current": {
+        "method": "authored-time-weighted-route-graph",
+        "distance": 91.4765196215854,
+        "seconds": 6.492905962516594,
+        "waterDistance": 69.40975499686986,
+        "minWaterX": 1402.3125,
+        "maxWaterX": 1931,
+        "westFromStart": 528.6875,
+        "firstWaterStep": {
+          "x": 1926.44,
+          "y": 1309.63,
+          "height": 0
+        },
+        "lastWaterPoint": {
+          "x": 1402.31,
+          "y": 2417.03,
+          "height": 0
+        },
+        "bends": [],
+        "transitions": [
+          {
+            "id": "faith-ferry:0:in",
+            "from": {
+              "x": 1402.31,
+              "y": 2417.03,
+              "height": 0
+            },
+            "fixedFrom": {
+              "x": 1402.31,
+              "y": 2417.03,
+              "height": 0
+            },
+            "to": {
+              "x": 1508.75,
+              "y": 2420,
+              "height": 0.32000000003848794
+            },
+            "waterDistance": 69.40975499686986
+          }
+        ],
+        "waypointCount": 147
+      },
+      "oldMotor": {
+        "pass": true,
+        "steps": 179,
+        "simulatedSeconds": 8.950000000000001,
+        "seaDistance": 70.42272743602635,
+        "jumps": [
+          {
+            "id": "faith-ferry:0:in",
+            "from": {
+              "x": 1345,
+              "y": 2412.5,
+              "height": 0
+            },
+            "to": {
+              "x": 1508.75,
+              "y": 2420,
+              "height": 0.32000000003848794
+            }
+          }
+        ],
+        "arrival": {
+          "x": 1931.25,
+          "y": 2418.75,
+          "height": 0.3250000017463376
+        },
+        "arrivalError": 2.842170943040401e-14
+      },
+      "newMotor": {
+        "pass": true,
+        "steps": 177,
+        "simulatedSeconds": 8.85,
+        "seaDistance": 69.40975499686957,
+        "jumps": [
+          {
+            "id": "faith-ferry:0:in",
+            "from": {
+              "x": 1402.31,
+              "y": 2417.03,
+              "height": 0
+            },
+            "to": {
+              "x": 1508.75,
+              "y": 2420,
+              "height": 0.32000000003848794
+            }
+          }
+        ],
+        "arrival": {
+          "x": 1931.25,
+          "y": 2418.75,
+          "height": 0.3250000017463376
+        },
+        "arrivalError": 2.842170943040401e-14
+      },
+      "handoffs": [
+        {
+          "id": "faith-ferry:0:in",
+          "graphApproach": true,
+          "guardNatural": "faith-ferry:0:in",
+          "originalIdAndLanding": true,
+          "from": {
+            "x": 1402.31,
+            "y": 2417.03,
+            "height": 0
+          },
+          "to": {
+            "x": 1508.75,
+            "y": 2420,
+            "height": 0.32000000003848794
+          }
+        }
+      ],
+      "planningMs": 951.4123389999995
+    },
+    {
+      "pixel": {
+        "x": 1731,
+        "y": 1500
+      },
+      "pass": true,
+      "checks": {
+        "bodyStartFits": true,
+        "actualArrival": true,
+        "originalHandoffs": true,
+        "lessWaterTravel": true,
+        "lessWestOvershoot": true,
+        "fasterActualMotor": true
+      },
+      "old": {
+        "method": "authored-time-weighted-route-graph",
+        "distance": 81.49040749241078,
+        "seconds": 5.8984945262562025,
+        "waterDistance": 57.020777595991035,
+        "minWaterX": 1345,
+        "maxWaterX": 1731,
+        "westFromStart": 386,
+        "firstWaterStep": {
+          "x": 1728.56,
+          "y": 1509.94,
+          "height": 0
+        },
+        "lastWaterPoint": {
+          "x": 1345,
+          "y": 2412.5,
+          "height": 0
+        },
+        "bends": [
+          {
+            "x": 1570,
+            "y": 2156.25,
+            "height": 0
+          }
+        ],
+        "transitions": [
+          {
+            "id": "faith-ferry:0:in",
+            "from": {
+              "x": 1345,
+              "y": 2412.5,
+              "height": 0
+            },
+            "fixedFrom": {
+              "x": 1345,
+              "y": 2412.5,
+              "height": 0
+            },
+            "to": {
+              "x": 1508.75,
+              "y": 2420,
+              "height": 0.32000000003848794
+            },
+            "waterDistance": 57.020777595991035
+          }
+        ],
+        "waypointCount": 127
+      },
+      "current": {
+        "method": "authored-time-weighted-route-graph",
+        "distance": 78.19447171532683,
+        "seconds": 5.702307872858353,
+        "waterDistance": 56.127707090611295,
+        "minWaterX": 1402.3125,
+        "maxWaterX": 1731,
+        "westFromStart": 328.6875,
+        "firstWaterStep": {
+          "x": 1728.56,
+          "y": 1509.94,
+          "height": 0
+        },
+        "lastWaterPoint": {
+          "x": 1402.31,
+          "y": 2417.03,
+          "height": 0
+        },
+        "bends": [
+          {
+            "x": 1570,
+            "y": 2156.25,
+            "height": 0
+          }
+        ],
+        "transitions": [
+          {
+            "id": "faith-ferry:0:in",
+            "from": {
+              "x": 1402.31,
+              "y": 2417.03,
+              "height": 0
+            },
+            "fixedFrom": {
+              "x": 1402.31,
+              "y": 2417.03,
+              "height": 0
+            },
+            "to": {
+              "x": 1508.75,
+              "y": 2420,
+              "height": 0.32000000003848794
+            },
+            "waterDistance": 56.127707090611295
+          }
+        ],
+        "refinement": {
+          "probes": 0,
+          "budget": 14,
+          "improved": false,
+          "beforeSeconds": 3.3409349458697197,
+          "afterSeconds": 3.3409349458697197,
+          "anchor": {
+            "x": 58.4296875,
+            "z": 142.42460540943003
+          }
+        },
+        "waypointCount": 126
+      },
+      "oldMotor": {
+        "pass": true,
+        "steps": 157,
+        "simulatedSeconds": 7.8500000000000005,
+        "seaDistance": 57.02077759599097,
+        "jumps": [
+          {
+            "id": "faith-ferry:0:in",
+            "from": {
+              "x": 1345,
+              "y": 2412.5,
+              "height": 0
+            },
+            "to": {
+              "x": 1508.75,
+              "y": 2420,
+              "height": 0.32000000003848794
+            }
+          }
+        ],
+        "arrival": {
+          "x": 1931.25,
+          "y": 2418.75,
+          "height": 0.3250000017463376
+        },
+        "arrivalError": 2.842170943040401e-14
+      },
+      "newMotor": {
+        "pass": true,
+        "steps": 156,
+        "simulatedSeconds": 7.800000000000001,
+        "seaDistance": 56.127707090611246,
+        "jumps": [
+          {
+            "id": "faith-ferry:0:in",
+            "from": {
+              "x": 1402.31,
+              "y": 2417.03,
+              "height": 0
+            },
+            "to": {
+              "x": 1508.75,
+              "y": 2420,
+              "height": 0.32000000003848794
+            }
+          }
+        ],
+        "arrival": {
+          "x": 1931.25,
+          "y": 2418.75,
+          "height": 0.3250000017463376
+        },
+        "arrivalError": 2.842170943040401e-14
+      },
+      "handoffs": [
+        {
+          "id": "faith-ferry:0:in",
+          "graphApproach": true,
+          "guardNatural": "faith-ferry:0:in",
+          "originalIdAndLanding": true,
+          "from": {
+            "x": 1402.31,
+            "y": 2417.03,
+            "height": 0
+          },
+          "to": {
+            "x": 1508.75,
+            "y": 2420,
+            "height": 0.32000000003848794
+          }
+        }
+      ],
+      "planningMs": 1104.5492429999995
+    }
+  ],
+  "independentIsolation": {
+    "optionalMetadataOnlyAG": true,
+    "publicTransportLinksExact": true,
+    "legacySeaWaypointsExact": true,
+    "legacyLandWaypointsExact": true,
+    "fanPoseCount": 30
+  },
+  "nativeBindings": {
+    "before": [
+      {
+        "file": "game_antigravity/app.js",
+        "url": "http://127.0.0.1:3074/game_antigravity/app.js?v=harbor-approach-20261212-1",
+        "status": 200,
+        "sha256": "33efabaca2079971155a1b545dbaab7a8f60ad7d3e9ff541b8116c3b18466b17"
+      },
+      {
+        "file": "game_antigravity/app.js",
+        "url": "http://127.0.0.1:3074/game_antigravity/app.js?v=harbor-approach-20261212-1",
+        "status": 200,
+        "sha256": "33efabaca2079971155a1b545dbaab7a8f60ad7d3e9ff541b8116c3b18466b17"
+      },
+      {
+        "file": "game_antigravity/world.js",
+        "url": "http://127.0.0.1:3074/game_antigravity/world.js?v=harbor-approach-20261212-1",
+        "status": 200,
+        "sha256": "2e1cd4f4699f1065c39ffcf7bfc13beba30b4c60937ad82e4bb10081fbcdebf6"
+      },
+      {
+        "file": "game_antigravity/terrain-patch.js",
+        "url": "http://127.0.0.1:3074/game_antigravity/terrain-patch.js?v=harbor-approach-20261212-1",
+        "status": 200,
+        "sha256": "39e9b7b73bb1a640e5dcc3b491001bdf6ceaca9679db413b33a254e6c34c28a8"
+      },
+      {
+        "file": "game25D/continuous/navigation.js",
+        "url": "http://127.0.0.1:3074/game25D/continuous/navigation.js?v=harbor-approach-20261212-1",
+        "status": 200,
+        "sha256": "e2298f9cc445a33f28d89af87fa7ebc29b7a66505a3fa850c088a438a6e0b48a"
+      }
+    ],
+    "after": [
+      {
+        "file": "game_antigravity/app.js",
+        "url": "http://127.0.0.1:3074/game_antigravity/app.js?v=harbor-approach-20261212-1",
+        "status": 200,
+        "sha256": "33efabaca2079971155a1b545dbaab7a8f60ad7d3e9ff541b8116c3b18466b17"
+      },
+      {
+        "file": "game_antigravity/app.js",
+        "url": "http://127.0.0.1:3074/game_antigravity/app.js?v=harbor-approach-20261212-1",
+        "status": 200,
+        "sha256": "33efabaca2079971155a1b545dbaab7a8f60ad7d3e9ff541b8116c3b18466b17"
+      },
+      {
+        "file": "game_antigravity/world.js",
+        "url": "http://127.0.0.1:3074/game_antigravity/world.js?v=harbor-approach-20261212-1",
+        "status": 200,
+        "sha256": "2e1cd4f4699f1065c39ffcf7bfc13beba30b4c60937ad82e4bb10081fbcdebf6"
+      },
+      {
+        "file": "game_antigravity/terrain-patch.js",
+        "url": "http://127.0.0.1:3074/game_antigravity/terrain-patch.js?v=harbor-approach-20261212-1",
+        "status": 200,
+        "sha256": "601f5ae0c76673500e6fd91392675063d2b8510c3a4da32818a9f5956be1925d"
+      },
+      {
+        "file": "game25D/continuous/navigation.js",
+        "url": "http://127.0.0.1:3074/game25D/continuous/navigation.js?v=harbor-approach-20261212-1",
+        "status": 200,
+        "sha256": "3a012abc9a54eaddf7dbed0042a18ed188dc70781eadcc3ab64dbd2b4ca2c43b"
+      }
+    ]
+  },
+  "savePreservation": {
+    "before": {
+      "sutrazen.play.collection.v1": {
+        "beforeSha256": "7c80786b1bc5e008fead2f7d038e48d510e000007ced00ae7f4e1b2797de522a",
+        "afterSha256": "7c80786b1bc5e008fead2f7d038e48d510e000007ced00ae7f4e1b2797de522a"
+      },
+      "sutrazen.play.story.v1": {
+        "beforeSha256": "92711d3aa41bc8e3ba40ab22f1ceeca32176616b6847e87211efe3bfe54c5556",
+        "afterSha256": "92711d3aa41bc8e3ba40ab22f1ceeca32176616b6847e87211efe3bfe54c5556"
+      },
+      "sutrazen.play.story-pending.v1": {
+        "beforeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "afterSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "after": {
+      "sutrazen.play.collection.v1": {
+        "beforeSha256": "7c80786b1bc5e008fead2f7d038e48d510e000007ced00ae7f4e1b2797de522a",
+        "afterSha256": "7c80786b1bc5e008fead2f7d038e48d510e000007ced00ae7f4e1b2797de522a"
+      },
+      "sutrazen.play.story.v1": {
+        "beforeSha256": "92711d3aa41bc8e3ba40ab22f1ceeca32176616b6847e87211efe3bfe54c5556",
+        "afterSha256": "92711d3aa41bc8e3ba40ab22f1ceeca32176616b6847e87211efe3bfe54c5556"
+      },
+      "sutrazen.play.story-pending.v1": {
+        "beforeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "afterSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  },
+  "limitations": [
+    "Local Chromium and CPU motor, not physical iPhone/iPad Safari.",
+    "Near-port course is southward diagonal; actual registered roof blocks literal vertical travel.",
+    "The selected guarded fan pose removes 57.3125 atlas pixels of westward overshoot, a modest correction rather than a global shortest-route claim."
+  ]
+}

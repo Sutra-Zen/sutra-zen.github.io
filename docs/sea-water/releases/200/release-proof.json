@@ -1,0 +1,52 @@
+{
+  "result": "pass",
+  "PR": "https://github.com/Sutra-Zen/sutra-zen.github.io/pull/200",
+  "head": "7707d2a0ed98dc75a5450aac3206b78717b9f215",
+  "merge": "2bc5174a0b5e15bad2211a664003178c8f389682",
+  "equalHeadMergeTree": "61fa390df43062382619e934a0eb2621eaae501a",
+  "pages": {
+    "conclusion": "success",
+    "headSha": "2bc5174a0b5e15bad2211a664003178c8f389682",
+    "status": "completed",
+    "url": "https://github.com/Sutra-Zen/sutra-zen.github.io/actions/runs/49001095060"
+  },
+  "managedPagesSource": {
+    "branch": "main",
+    "path": "/"
+  },
+  "build_type": "legacy",
+  "normalTLS": {
+    "files": 280,
+    "passed": 280,
+    "bypass": false,
+    "expected": "git show exact merge only",
+    "reportSHA256": "9416847f4b601a5de7f8074bacf6e50a0ab9de3b8b79e6304b35ddd05c494506"
+  },
+  "publicBrowser": {
+    "cameraCases": 3,
+    "actualProductHook": true,
+    "masksPerCamera": 38,
+    "registeredImagesPerCopy": 19,
+    "validatedActualResponses": 546,
+    "sourceMismatch": 0,
+    "pageErrors": 0,
+    "httpErrors": 0,
+    "unexpectedRequestFailures": 0,
+    "normalTLS": true,
+    "responseReplacement": false,
+    "manualMount": false,
+    "baseWaterUVAndSourceImagesUnchanged": true,
+    "saveUnchanged": true,
+    "reportSHA256": "8267832c0844dc2df89b07f244eb3e8388aaef465f1be7601c554bb289c65d98",
+    "scriptSHA256": "c503562f26a2248c146808b73e69d0213bf1dcea6f7757bdba4d21bf7e6d2439",
+    "physicalSafari": false,
+    "rootInspectedAllThreeScreenshots": true
+  },
+  "physicsUnchangedFrom": "3767f6dfa874651c8b1d5d77210ed8e48c82c70f",
+  "scope": "D visual-only release; no E terrain/navigation change or route-quality claim.",
+  "initialPublicFinding": {
+    "reportSHA256": "014ce96e7efc6bba112a99c3af8288ce8bf0ca5f201a9151d84f6815e936779c",
+    "result": "fail",
+    "cause": "QA fixture omitted the normal northsea painted-region visit bookmark; seeded it before full-storage comparison, no product change or excluded storage key."
+  }
+}
