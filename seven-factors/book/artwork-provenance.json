@@ -1,0 +1,744 @@
+{
+  "schema": 1,
+  "book": "seven-factors",
+  "createdAt": "2026-12-12T06:28:47.953268+00:00",
+  "baseCommit": "a7fff67c00c636e7293a876e2f00890c3f8238a7",
+  "scope": "Twelve faithful full-frame generative expansions of original12illustrations with clean CJK term removal inS11/S12. Originals, data and native13.jpeg preserved.",
+  "direction": "Author said originalart alreadygood and mainwork expansion/webtext. Preserve orange Buddhistrobe kitten, poses, objects, pastel coloredpencil/watercolorpaper texture and central story composition; extend forest/lake/flowers inwings. Originalcenterpixels are not byte-identical after generative expansion.",
+  "delivery": {
+    "size": [
+      2612,
+      1080
+    ],
+    "aspectRatio": 2.4185185185185185,
+    "codec": "progressiveJPEG",
+    "quality": 90,
+    "subsampling": "4:4:4",
+    "normalization": "Complete native frame normalized with Lanczos; no crop/composite/sharpening. Actual native sizes recorded individually, not claimednative2612 or4K.",
+    "masters": "Original imagegen PNGs retained unchanged in private workspace paths; SHA-256 included. These paths are not publicdownloadlinks."
+  },
+  "reuseDecision": "Existing published shared Five Hindrances wide shows a walking kitten in a yellow coat/backpack, while this book has seated Buddhistrobe kitten on mat; S03 therefore faithfully expands its own original instead of changing story/outfit to reuse the other image.",
+  "text": {
+    "removedCJKTerms": 14,
+    "scenes": [
+      "S11",
+      "S12"
+    ],
+    "termsPerScene": [
+      "擇法",
+      "精進",
+      "喜",
+      "輕安",
+      "定",
+      "捨",
+      "念"
+    ],
+    "existingHTMLTeachingLabels": 14,
+    "universalPictograms": "S03sleep-Z bubbles/questionmark symbols retained as original universal visual cues; no baked Chinese teaching terms remain in selected S11/S12.",
+    "multilingualPolicy": "Scene-labelHTML appears only after both selectedwideimage decode and layout success; originalimage fallback preserves original paintedtext and hidescleaned-image labels.",
+    "JapaneseS03Teaching": "Three upper Japanese terms use explicit3.2cqw first-publication type; full words and furigana retained. Only the S03 昏沈 label is authored in two rows (昏/こん,沈/じん), preserving originalこんじん pronunciation. Other same-term inscriptions and Hant teaching/shared narration/scripture fonts are unchanged. No runtime font fitting. Two-row form is limited to decoded derived artwork; original/layout-failure fallback hides only the authored br to restore the complete horizontal term and prevent a new kitten-head intrusion. Paired actual fallback renders verified separately."
+  },
+  "visualReview": {
+    "root": "All12originalillustrations and all12selectednativegeneratedresults actually viewed, checking faces/eyes/tails/paws/robes, wateringcanhandles/plants/props, originalstory order and coherent background/joins. Browser/normalized-delivery checks are separately bound in final validation.",
+    "notClaimed": "No physicalSafari/App check, no native4K or losslessJPEG assertion."
+  },
+  "images": [
+    {
+      "nativePath": "/workspace/generated_images/exec-e397bfca-257b-438a-a212-78257f67b7e0.png",
+      "references": [
+        "seven-factors/assets/01.webp"
+      ],
+      "prompt": "Create a clean high-definition ULTRAWIDE 2.42:1 picture-book illustration by extending this attached original to the LEFT AND RIGHT. Aim at 2612x1080. Preserve the original story, central composition, character design, colors and gentle clear hand-drawn colored-pencil/watercolor style. The original 16:9 scene must occupy the CENTER 73.4% of the new width (roughly x13.3%-86.7%), with only environment added in the outer wings. Keep the complete orange-and-cream tabby kitten seated cross-legged in a golden-orange Buddhist robe on a round woven mat, slightly left of center, worried with closed eyes, clasped paws and exactly one natural fluffy striped tail. Keep the small swirling golden leaves showing a restless mind. Preserve its face, body proportions, fingers, robe folds and all front/back occlusion naturally. Extend the same single large tree trunk/branches/canopy, forest flowers, foreground grass, lakeshore, water and pale lavender sky continuously to both sides, with coherent perspective and uniform warm morning light and crisp visible small leaf/fur/pencil detail across the entire image. Do not enlarge the kitten or add characters, signs or objects in the new wings. Preserve breathing room above the head and below the mat. Deliver one seamless complete illustration: no visible side joins, vertical strips/bright lines, duplication, blur gradients or mismatched colors. NO writing, letters, subtitles, labels, logos, borders or watermarks. This is a restrained faithful expansion of good original art, not a new scene.",
+      "scene": "S01",
+      "createdAt": "2026-12-12T06:00:04.777761+00:00",
+      "nativeDimensions": [
+        1949,
+        807
+      ],
+      "nativeSHA256": "305e62e886f71163f4888ce12bb9ead81700c5eb7162e52b0fdb23312cbb22c2",
+      "deliveryFile": "seven-factors/book/images/wide/S01-wide.jpg",
+      "deliveryDimensions": [
+        2612,
+        1080
+      ],
+      "deliverySHA256": "58e4e661141d646060ef4885657fd57a6d412327b56ee537f48ff8ecda0e2d9f",
+      "process": "Full-frame dimension normalization to2612x1080 using Lanczos; progressiveJPEG90/4:4:4. No crop, compositing, extra sharpening or original-asset overwrite. Generated nativePNG retained unchanged; native dimensions are not claimed to equal delivery dimensions.",
+      "referenceSHA256": {
+        "seven-factors/assets/01.webp": "d55e4039907d30b4e6c489774ff513151440882083767c56c54e28fc8b8e5b71"
+      }
+    },
+    {
+      "nativePath": "/workspace/generated_images/exec-57c3d555-8e7e-4f8d-b0e2-de4fb383cad1.png",
+      "references": [
+        "seven-factors/assets/02.webp"
+      ],
+      "prompt": "Faithfully expand the attached original picture-book illustration left and right into one seamless ULTRAWIDE 2.42:1 image, target2612x1080. Preserve the central original 16:9 composition inside x13.3%-86.7% of the final width and add only continuous environment in both outer wings. Keep this SAME cute orange-and-cream tabby kitten in its golden-orange Buddhist robe, exactly one natural fluffy striped tail, seated cross-legged with paws resting together in its lap on the round woven mat under the big tree by the lake. It is DROWSY, head drooping, eyes closed, little tongue showing in a yawn and three small blank sleep bubbles near its face. Preserve this posture and expression, natural two paws, anatomy, robe folds and mat. Maintain the existing detailed clear hand-drawn colored pencil and watercolor paper texture, pastel lavender sky, warm morning sunshine, green-gold foliage and tiny pink/white flowers. Extend the same single tree and canopy, roots, foreground plants, continuous level lakeshore, water and distant woods at the same scale and illumination, all crisp and coherent. Main kitten, full mat and story stay in the central reading area; outer wings are scenery only. No visible joins, vertical bright seams, repeated/mirrored scenery, blurred side gradients or color shifts. Do not redesign the character or enlarge it. No writing, labels, subtitles, logos, borders or watermarks anywhere; blank bubbles only. The original artwork is already good: favor restrained expansion, not a different scene.",
+      "scene": "S02",
+      "createdAt": "2026-12-12T06:02:25.160073+00:00",
+      "nativeDimensions": [
+        1950,
+        807
+      ],
+      "nativeSHA256": "9f3494d7c4853215ed1bfe715dc52ea6c20bd89ddf7c24d91df1b4acbd8fbe2c",
+      "deliveryFile": "seven-factors/book/images/wide/S02-wide.jpg",
+      "deliveryDimensions": [
+        2612,
+        1080
+      ],
+      "deliverySHA256": "6868c4d4f3c693d4a9f6c11bcf17a0af158b479b23d51966df7d0f14087e1068",
+      "process": "Full-frame dimension normalization to2612x1080 using Lanczos; progressiveJPEG90/4:4:4. No crop, compositing, extra sharpening or original-asset overwrite. Generated nativePNG retained unchanged; native dimensions are not claimed to equal delivery dimensions.",
+      "referenceSHA256": {
+        "seven-factors/assets/02.webp": "03ce8b915d26a7ecdb9ce35da3e0e84e3755c2eeb1b3b128759a34bdee1dea0a"
+      }
+    },
+    {
+      "nativePath": "/workspace/generated_images/exec-fcc9376b-804d-46b9-aa77-682030ab75b7.png",
+      "references": [
+        "/workspace/sutrazen-map/seven-factors/book/images/wide/S03-wide.jpg"
+      ],
+      "originalStoryReference": "seven-factors/assets/03.webp",
+      "prompt": "Make ONE extremely restrained LOCAL composition correction to this SAME attached complete2.42:1ultrawide illustration. Everything stays exactly the same EXCEPT the PURPLE restless butterfly-like creature at upperright-center. Preserve all other FIVE figures untouched: kitten goldenrobe/mat/singlefluffytail/two paws, pinkcandy creature, orangeflame creature, sleepy brownsloth with blueZbubbles, bluedoubtcloud. Keep their exact size, positions, faces, style and surrounding trees/sky/flowers. Scale ONLY the entire PURPLE butterfly group (body, both wings, all hands/feet, antennae and associated white fluttercurves together) to about90% around its own center, then shift it RIGHT3.5% of the total canvaswidth. Desired complete purple creature outline lies x60%-69.5% of canvas, y25%-47%, leaving a CLEAR narrow sky gap between the sloth's right fur at~54%width and the purplecreature's leftmost antenna/hand at~60%width. Keep gap x54.5%-59%,y20%-40% clean lavender sky, free of butterfly wings/hands/filaments, so a web label can sit immediately beside the sloth. Do notmove sloth or itsZsymbols! Keep the purple creature complete and clearly separated from the blue doubtcloud belowright; if needed use slightly smaller coherent butterflygroup to prevent wing/cloud overlap, but do not move cloud. Seamlessly paint the tiny former butterfly locations using existing forest/sky color and texture, no seams, duplicatewings, detachedhands, ghost outlines or cutouts. Keep exact beautifully crisp coloredpencil/watercolorpaper handdrawnstyle, lighting and fullcanvasratio. No writing/labels/newletters/logos/frames/watermarks, no addedfigures orprops, no kittenanatomychanges. This is a tiny measured horizontal shift of ONE floating creature, not a general redraw.",
+      "scene": "S03",
+      "revision": "v3",
+      "createdAt": "2026-12-12T08:10:06.662868+00:00",
+      "nativeDimensions": [
+        1952,
+        806
+      ],
+      "nativeSHA256": "0dde098c4a5006157940e513fed667aa05e0245e070971a0a5d01d23843dad3e",
+      "deliveryFile": "seven-factors/book/images/wide/S03-wide.jpg",
+      "deliveryDimensions": [
+        2612,
+        1080
+      ],
+      "deliverySHA256": "25a7c632a88ab8c0e95b639c724fd99d2b50bb6313c6e7e7d2760a17ba7fd0b2",
+      "process": "Full-frame dimension normalization to2612x1080 using Lanczos; progressiveJPEG90/4:4:4. No crop, compositing, extra sharpening or original-asset overwrite. Generated nativePNG retained unchanged; native dimensions are not claimed to equal delivery dimensions.",
+      "referenceSHA256": {
+        "/workspace/sutrazen-map/seven-factors/book/images/wide/S03-wide.jpg": "29868d4a7b5b36f99a1ff6dbc57a4bcbb80b354dea4bc19dfb6e1994c7476a46"
+      },
+      "preservedParent": {
+        "record": {
+          "nativePath": "/workspace/generated_images/exec-d00a1014-7530-4e85-adc1-bb3533d2ed5d.png",
+          "references": [
+            "/workspace/sutrazen-map/seven-factors/book/images/wide/S03-wide.jpg"
+          ],
+          "originalStoryReference": "seven-factors/assets/03.webp",
+          "prompt": "Make a restrained coherent composition correction to this exact attached 2.42:1 ultrawide illustration. Keep all SIX original figures: the SAME seated orange kitten in golden Buddhist robe on a mat, plus pink candy creature, orange anger creature, sleepy brown sloth, purple restless creature, and blue doubt cloud. Preserve their exact friendly hand-drawn colored-pencil/watercolor style, identities, expressions, complete anatomy and props (candy lollipop, five hindrance pictograms, cloud question marks, sleep Z symbols). Scale the entire connected composition of these six figures and mat together to about85% around canvas center(50%,50%) and shift it UP5.5% of canvas height. Keep their exact relative horizontal order and relationships. Every important creature outline and kitten's lap paw must end ABOVE70% imageheight (current lower outlines ~80%). Kitten robe and mat can extend farther down to~79%, but paws and all monster bodies must clear bottom30%. Keep kitten face between about40%-57%height, no important figure above18%. Repaint the ground/flowers behind the shifted smaller group naturally with continuous perspective, not floating or cutouts; mat rests on forest ground. Keep current full canvas and trees/forest/lake lighting and texture; spare added side wings are scenery only. Clear air between figures can receive webpage labels; do not draw new signs or letters. Preserve single fluffy kitten tail, correct two paws. No new characters, no omitted monster, no duplication, no writing/subtitles/logo/border/watermark. This is a measured group placement adjustment, not a stylistic redesign.",
+          "scene": "S03",
+          "revision": "v2",
+          "createdAt": "2026-12-12T07:42:44.839054+00:00",
+          "nativeDimensions": [
+            1951,
+            806
+          ],
+          "nativeSHA256": "f762cb23d519e0c9252084c1b67300a199d7fe3d81a98a2064ca7cb17a7b31ee",
+          "deliveryFile": "seven-factors/book/images/wide/S03-wide.jpg",
+          "deliveryDimensions": [
+            2612,
+            1080
+          ],
+          "deliverySHA256": "29868d4a7b5b36f99a1ff6dbc57a4bcbb80b354dea4bc19dfb6e1994c7476a46",
+          "process": "Full-frame dimension normalization to2612x1080 using Lanczos; progressiveJPEG90/4:4:4. No crop, compositing, extra sharpening or original-asset overwrite. Generated nativePNG retained unchanged; native dimensions are not claimed to equal delivery dimensions.",
+          "referenceSHA256": {
+            "/workspace/sutrazen-map/seven-factors/book/images/wide/S03-wide.jpg": "0cb4b259a696ca903bb49674724f7fc0ee34720b3590041e8915acadcdbedfa7"
+          },
+          "preservedParent": {
+            "record": {
+              "nativePath": "/workspace/generated_images/exec-6dd88e38-4e9e-4283-a037-b3845ce67782.png",
+              "references": [
+                "seven-factors/assets/03.webp"
+              ],
+              "prompt": "Expand the attached ORIGINAL illustration faithfully into a seamless ULTRAWIDE2.42:1 picture-book image, target2612x1080, adding environment on LEFT and RIGHT, with the original16:9 composition kept in the CENTER73.4% of width. Keep the same SEATED orange-and-cream tabby kitten wearing its golden Buddhist ROBE on a round woven mat, looking up thoughtfully, one paw by its chin and the other resting naturally. Exactly FIVE friendly comical hindrance creatures must remain in the same story arrangement: pink candy/cupcake creature lower-left; orange fiery angry puff upper-left; sleepy curled brown sloth top-center; anxious purple butterfly puff upper-right; pale blue fluffy questioning cloud lower-right. Keep each complete, separated and clearly recognizable with simple coherent faces and limbs. Preserve this original furred/watercolor-colored-pencil style and pastel lilac sky, gold-green tree canopy, woodland flowers and stones, uniformly sharp drawing detail. No yellow raincoat, backpack or walking pose: preserve the original monk kitten. Keep kitten and all five creatures together in the central original reading area, with outermost13%wings each only continuous forest/flowers/sky. Keep some clear air adjacent to each creature for later webpage teaching labels; add NO plaques or writing. Keep full mat and kitten above roughly84%height with flowers/ground below for a webpage band. Continue scenery naturally with coherent perspective/light/color; no seams, pasted vertical strips, blurred edges, mirrored duplicates or enlarged subjects. NO text, Chinese, letters, ZZZ, question-mark lettering, captions, labels, logos, borders or watermarks anywhere. Friendly thoughtful creature expressions can communicate their character without letter symbols. This is a faithful expansion, preserving an already good illustration.",
+              "scene": "S03",
+              "createdAt": "2026-12-12T06:06:28.526229+00:00",
+              "nativeDimensions": [
+                1950,
+                807
+              ],
+              "nativeSHA256": "1bf056e5546b426c9cf73ccb9dee3f14142775eada77745d120c9bc5a0ad448e",
+              "deliveryFile": "seven-factors/book/images/wide/S03-wide.jpg",
+              "deliveryDimensions": [
+                2612,
+                1080
+              ],
+              "deliverySHA256": "0cb4b259a696ca903bb49674724f7fc0ee34720b3590041e8915acadcdbedfa7",
+              "process": "Full-frame dimension normalization to2612x1080 using Lanczos; progressiveJPEG90/4:4:4. No crop, compositing, extra sharpening or original-asset overwrite. Generated nativePNG retained unchanged; native dimensions are not claimed to equal delivery dimensions.",
+              "referenceSHA256": {
+                "seven-factors/assets/03.webp": "c1babbbc1265e717463d7b9c87500a743902979421a20105f5fb6031a595d1ab"
+              }
+            },
+            "unmodifiedPriorDelivery": "/workspace/artifacts/seven-factors-multilingual/art/preserved-v1/S03-wide.jpg",
+            "priorDeliverySHA256": "0cb4b259a696ca903bb49674724f7fc0ee34720b3590041e8915acadcdbedfa7"
+          },
+          "correctionEvidence": "Exploratory normal-art-preflight-r1 and layout-recomposition-r2 retained actual actor/prop/visible-source/control contacts; this revision moves only the relevant original-style action composition, never UI.",
+          "referenceHashCaptureCorrections": [
+            {
+              "reason": "Original ingestion captured this same-path reference hash after atomic replacement. Corrected to the exact unmodified predecessor that was actually passed to imagegen; original receipt retained privately.",
+              "originalRecordedSHA256": "29868d4a7b5b36f99a1ff6dbc57a4bcbb80b354dea4bc19dfb6e1994c7476a46",
+              "correctSHA256": "0cb4b259a696ca903bb49674724f7fc0ee34720b3590041e8915acadcdbedfa7",
+              "proofPriorDeliverySHA256": "0cb4b259a696ca903bb49674724f7fc0ee34720b3590041e8915acadcdbedfa7"
+            }
+          ]
+        },
+        "unmodifiedPriorDelivery": "/workspace/artifacts/seven-factors-multilingual/art/preserved-v2/S03-wide.jpg",
+        "priorDeliverySHA256": "29868d4a7b5b36f99a1ff6dbc57a4bcbb80b354dea4bc19dfb6e1994c7476a46"
+      },
+      "correctionEvidence": "Exploratory normal-art-preflight-r1 and layout-recomposition-r2 retained actual actor/prop/visible-source/control contacts; this revision moves only the relevant original-style action composition, never UI.",
+      "referenceHashCaptureCorrections": [
+        {
+          "reason": "Original ingestion captured this same-path reference hash after atomic replacement. Corrected to the exact unmodified predecessor that was actually passed to imagegen; original receipt retained privately.",
+          "originalRecordedSHA256": "25a7c632a88ab8c0e95b639c724fd99d2b50bb6313c6e7e7d2760a17ba7fd0b2",
+          "correctSHA256": "29868d4a7b5b36f99a1ff6dbc57a4bcbb80b354dea4bc19dfb6e1994c7476a46",
+          "proofPriorDeliverySHA256": "29868d4a7b5b36f99a1ff6dbc57a4bcbb80b354dea4bc19dfb6e1994c7476a46"
+        }
+      ]
+    },
+    {
+      "nativePath": "/workspace/generated_images/exec-15d49438-3288-4c79-8271-a64edc578cc6.png",
+      "references": [
+        "/workspace/sutrazen-map/seven-factors/book/images/wide/S04-wide.jpg"
+      ],
+      "originalStoryReference": "seven-factors/assets/04.webp",
+      "prompt": "Make ONE small coherent POSITION correction to this SAME attached complete2.42:1ultrawide hand-drawn illustration. Preserve the exact orange-and-cream kitten, open eyes looking at drifting leaves, gentle smile, golden Buddhist robe, exactly2restingpaws in lap, ONE fluffy tail, seated pose and wovenmat. Move the entire coherent kitten+robe+tail+bothpaws+mat UP7% of the full canvasheight, without resizing or changing identity, pose or style. Important target: the lowest outline of the resting paws ends ABOVE70%imageheight instead of~77%; ears begin about20%height instead of27%. Move the little white breath/awareness-glow on the kitten's chest with its body, and keep nose breathlines naturally connected. Mat remains naturally resting on the same continuous forest earthbank in front of lake; cleanly repair the former lowerbody/mat locations with the same fine earth/lowgrass, no ghosts, doubledoutlines, cutouts or floatingcat. All DRIFTINGLEAVES in sky (especially the large goldenleaf near54%width,40%height), tree, lake, flowers, mountains and warm sunlight retain their exact positions. Keep open sky for the later webteachingterm near right-center. Fullcanvas dimensions/ratio unchanged, no crop or letterbox; preserve crisply drawn colored-pencil/watercolorpaper textures and originallight. Do not redesign any anatomy or introduce props/characters. No text, labels, writing, numbers, watermarks, logos or borders. This is only a restrained upward group shift to leave bottom30% free of important paws for webpage scripture.",
+      "scene": "S04",
+      "revision": "v2",
+      "createdAt": "2026-12-12T08:25:49.934652+00:00",
+      "nativeDimensions": [
+        1951,
+        806
+      ],
+      "nativeSHA256": "0966d45012a7edb36659a8f588635a898e175c9b5adbd3950e33d5cd24bc818f",
+      "deliveryFile": "seven-factors/book/images/wide/S04-wide.jpg",
+      "deliveryDimensions": [
+        2612,
+        1080
+      ],
+      "deliverySHA256": "eec4e8b0db7c0c3826e499f8e30418bfcae2067eff93aad4bdc4cd485dae8d21",
+      "process": "Full-frame dimension normalization to2612x1080 using Lanczos; progressiveJPEG90/4:4:4. No crop, compositing, extra sharpening or original-asset overwrite. Generated nativePNG retained unchanged; native dimensions are not claimed to equal delivery dimensions.",
+      "referenceSHA256": {
+        "/workspace/sutrazen-map/seven-factors/book/images/wide/S04-wide.jpg": "c671d8838674f8ade376c9afa59a7e6d4c145517acc258425c5fd0f4af826220"
+      },
+      "preservedParent": {
+        "record": {
+          "nativePath": "/workspace/generated_images/exec-7f09792e-7575-4d8f-9b4a-e0f780a8ee3e.png",
+          "references": [
+            "seven-factors/assets/04.webp"
+          ],
+          "prompt": "Faithful restrained LEFT AND RIGHT expansion of this attached good original illustration to an ULTRAWIDE2.42:1 picture-book canvas, target2612x1080. Keep the original16:9 story composition within central73.4%width (x13.3%-86.7%), and extend just scenery into outerwings. Preserve the SAME fluffy orange-and-cream tabby kitten, golden-orange Buddhist robe, full round woven mat, two relaxed paws together in lap and exactlyone natural striped tail, sitting calmly with eyes gently OPEN and smiling while noticing its breath and the passing golden autumn leaves. Keep its original proportions/pose, normal eye alignment, exact story expression and clean anatomical occlusion. Preserve the original detailed, clear handmade colored-pencil pluswatercolorpaper look and the bigtree onleft, warm slanting sunshine, pastelvioletsky, forestflowers and continuous tranquil lake. Extend tree canopy, roots, blossoms, foregroundgrass, shore, water and distance with consistent light/perspective/scale and crisp details across whole canvas. Place no new people/objects/plaques in addedwings. Leave broad open light sky to kitten's right just asoriginal, for later webpage teachingterm. No text/letters/labels/captions/logos/borders/watermarks, no visible joins/vertical brightstrips/duplicated scenery/blurredsidegradients/colorchanges. Do not change robe into outdoor clothing or redesign this already good illustration.",
+          "scene": "S04",
+          "createdAt": "2026-12-12T06:07:45.381152+00:00",
+          "nativeDimensions": [
+            1950,
+            807
+          ],
+          "nativeSHA256": "3c507e21f1f029c279e3743f22c2cb464371581b2548f911210aa839621a3750",
+          "deliveryFile": "seven-factors/book/images/wide/S04-wide.jpg",
+          "deliveryDimensions": [
+            2612,
+            1080
+          ],
+          "deliverySHA256": "c671d8838674f8ade376c9afa59a7e6d4c145517acc258425c5fd0f4af826220",
+          "process": "Full-frame dimension normalization to2612x1080 using Lanczos; progressiveJPEG90/4:4:4. No crop, compositing, extra sharpening or original-asset overwrite. Generated nativePNG retained unchanged; native dimensions are not claimed to equal delivery dimensions.",
+          "referenceSHA256": {
+            "seven-factors/assets/04.webp": "17cbca01b556f43640ba1ed9299c330e9f57e6708e69f0a846b5eb5fc9ca53b5"
+          }
+        },
+        "unmodifiedPriorDelivery": "/workspace/artifacts/seven-factors-multilingual/art/preserved-v1/S04-wide.jpg",
+        "priorDeliverySHA256": "c671d8838674f8ade376c9afa59a7e6d4c145517acc258425c5fd0f4af826220"
+      },
+      "correctionEvidence": "Exploratory normal-art-preflight-r1 and layout-recomposition-r2 retained actual actor/prop/visible-source/control contacts; this revision moves only the relevant original-style action composition, never UI."
+    },
+    {
+      "nativePath": "/workspace/generated_images/exec-ae747c0e-5baa-456a-b8b5-389e05b3b10d.png",
+      "references": [
+        "/workspace/sutrazen-map/seven-factors/book/images/wide/S05-wide.jpg"
+      ],
+      "originalStoryReference": "seven-factors/assets/05.webp",
+      "prompt": "Make ONE small local composition correction to this attached complete 2.42:1 ultrawide illustration. Retain the exact orange kitten, golden Buddhist robe, face, pose, two paws, one fluffy tail, seedlings, tree, lake, crisp hand-drawn colored-pencil/watercolor texture and all other composition unchanged. ONLY compress and raise the tangled creeping weed patch to the right of the seedlings: its leafy vines can stay between x53%-80% of the canvas and y52%-65%, but EVERY visible weed root, loose tendril and bottom stem must end ABOVE70% of the canvas height. Current weed tips end around75%, so raise/compact just this whole rooted patch about5-6% of full image height, connecting it naturally into the same earth bed with continuous perspective. Preserve weed-versus-healthy-seedlings story; do not move kitten or seedlings. Repair the vacated earth naturally with fine soil texture, no ghost roots or seams. The lower30% can contain only decorative earth, low grass, flowers and rocks, never important rooted weeds. Keep wide canvas dimensions/ratio, same central story and original soft light. No letters, numbers, words, labels, borders, watermarks or new objects. No stylistic redesign.",
+      "scene": "S05",
+      "revision": "v3",
+      "createdAt": "2026-12-12T07:28:16.649967+00:00",
+      "nativeDimensions": [
+        1951,
+        806
+      ],
+      "nativeSHA256": "7aa4573001da793343d46ee08d89965880cbb517da4b2b01f438e528d82e2809",
+      "deliveryFile": "seven-factors/book/images/wide/S05-wide.jpg",
+      "deliveryDimensions": [
+        2612,
+        1080
+      ],
+      "deliverySHA256": "8b5894bf89f9d6802d913bf1a8f1fb92034faad9dabe73ae7a8dff2d4e72d8d4",
+      "process": "Full-frame dimension normalization to2612x1080 using Lanczos; progressiveJPEG90/4:4:4. No crop, compositing, extra sharpening or original-asset overwrite. Generated nativePNG retained unchanged; native dimensions are not claimed to equal delivery dimensions.",
+      "referenceSHA256": {
+        "/workspace/sutrazen-map/seven-factors/book/images/wide/S05-wide.jpg": "1b4000f96426ed1946c21f135b5eddff4b13ca4c4c1eaafd4d788526b973a385"
+      },
+      "preservedParent": {
+        "record": {
+          "nativePath": "/workspace/generated_images/exec-cd8c0ea6-bd49-4fc5-86ea-bac700b7aaca.png",
+          "references": [
+            "/workspace/generated_images/exec-ead447e6-b15b-43f3-95cd-599710237898.png"
+          ],
+          "originalStoryReference": "seven-factors/assets/05.webp",
+          "prompt": "Make a MINIMAL composition correction to THIS SAME attached ULTRAWIDE2.42:1 illustration. Keep the exact hand-drawn colored-pencil/watercolor style, kitten identity, golden monk robe, kneeling pose, paw touching the seedling, single fluffy tail, tree, warm lake, colors and central story. Main fix: raise and slightly reduce the WHOLE garden activity together, preserving all physical connections and perspective. Put kitten's important face between about18%-44%imageheight, its two working paws around53%-65%, and all essential seedling roots and the tangled weeds' visible root/stem detail ABOVE72%height. Scale the complete kitten/tail/workingpaws and garden action about85%around its existing center and shift them gently up, making a plausible garden on the ground below the lakeshore; don't put plants or paws floating on water. Keep kitten left-of-center, seedlings center, rooted creeping weeds right-of-center, all inside centralreadingarea. Leave bottom24%as nonessential foreground earth/grass/flowers/rocks, free of important paws, roots or tools so webpage scripture can safely overlay it. Preserve plenty of headroom for narration; no face above16%height. Keep the full2.42:1widecanvas and continuous lake/trees/scenery; DO NOT add letterboxing or text. Backgroundperspective can be naturally repaired around repositioned action, without seams or cutouts. Preserve exactlytwo paws, natural fingers/leafconnections, healthy seedlings vs weeds teachingstory. No newcharacters/props, no labels/letters/logos/borders/watermarks. Maintain crisp original fine detail and uniform light. This is a restrained positional correction, not a stylistic redesign.",
+          "scene": "S05",
+          "revision": "v2",
+          "createdAt": "2026-12-12T07:11:36.400765+00:00",
+          "nativeDimensions": [
+            1951,
+            806
+          ],
+          "nativeSHA256": "b511403f40dfa072d413299dddde2d37e869d69bbde0b15d9c99d7f0abfa345b",
+          "deliveryFile": "seven-factors/book/images/wide/S05-wide.jpg",
+          "deliveryDimensions": [
+            2612,
+            1080
+          ],
+          "deliverySHA256": "1b4000f96426ed1946c21f135b5eddff4b13ca4c4c1eaafd4d788526b973a385",
+          "process": "Full-frame dimension normalization to2612x1080 using Lanczos; progressiveJPEG90/4:4:4. No crop, compositing, extra sharpening or original-asset overwrite. Generated nativePNG retained unchanged; native dimensions are not claimed to equal delivery dimensions.",
+          "referenceSHA256": {
+            "/workspace/generated_images/exec-ead447e6-b15b-43f3-95cd-599710237898.png": "c7477a27a4a869a35dec815f7f8d59c3728f8217fec07239879dfc1eed5e38a1"
+          },
+          "preservedParent": {
+            "record": {
+              "nativePath": "/workspace/generated_images/exec-ead447e6-b15b-43f3-95cd-599710237898.png",
+              "references": [
+                "seven-factors/assets/05.webp"
+              ],
+              "prompt": "Faithfully expand this attached detailed hand-drawn picture-book illustration to ULTRAWIDE2.42:1,target2612x1080, with additional scenery on both LEFT and RIGHT. Keep the original16:9 central composition in x13.3%-86.7%width: same orange-and-cream tabby kitten in golden Buddhistrobe kneeling/sitting in garden, exactlyonefluffystripedtail, carefully inspecting a small healthy seedling with one paw touching its leaf and the other planted naturally on soil. Keep the exact original character/pose/anatomy/robetexture/eye direction and natural plant/paw occlusion, NOT redesign. Preserve the teaching contrast: orderly delicate healthy seedlings near the kitten and a clearly separated tangle of creeping green weeds on the right, both inside the central story area. Retain original big tree onleft, flowers, soft lavender sky, sunlight, continuous lake and distant golden-green forest. Added outerwings must be only coherent landscape extending this same scene, uniformly crisp colored-pencil/watercolorpaper details and consistent illumination/perspective/scale. Keep clear open air above the right-hand garden and lake for futurewebteachinglabel, but do notdraw anysign or letters. No visible side joins, vertical brightlines, duplicatedtreepatterns, blurredsidegradients or colorseams. Preserve complete paws, leaf connections, weeds and gardenlogic. No writing/text/subtitles/labels/logos/borders/watermarks. Favor a restrained expansion of the good original.",
+              "scene": "S05",
+              "createdAt": "2026-12-12T06:08:53.201459+00:00",
+              "nativeDimensions": [
+                1951,
+                806
+              ],
+              "nativeSHA256": "c7477a27a4a869a35dec815f7f8d59c3728f8217fec07239879dfc1eed5e38a1",
+              "deliveryFile": "seven-factors/book/images/wide/S05-wide.jpg",
+              "deliveryDimensions": [
+                2612,
+                1080
+              ],
+              "deliverySHA256": "d3c7ddee83442e37edd2e1c95feeca3bbfc2a457be5f4d981b18b7c47d1e86e8",
+              "process": "Full-frame dimension normalization to2612x1080 using Lanczos; progressiveJPEG90/4:4:4. No crop, compositing, extra sharpening or original-asset overwrite. Generated nativePNG retained unchanged; native dimensions are not claimed to equal delivery dimensions.",
+              "referenceSHA256": {
+                "seven-factors/assets/05.webp": "3b9d0534ed02bd36924386514cb22a02770d4e4ed459f6e05f2987c69fdf39db"
+              }
+            },
+            "unmodifiedPriorDelivery": "/workspace/artifacts/seven-factors-multilingual/art/preserved-v1/S05-wide.jpg",
+            "priorDeliverySHA256": "d3c7ddee83442e37edd2e1c95feeca3bbfc2a457be5f4d981b18b7c47d1e86e8"
+          },
+          "correctionEvidence": "Exploratory normal-art-preflight-r1 retained actual actor/prop/visible-source/control contacts; this revision moves only the relevant original-style action composition, never UI."
+        },
+        "unmodifiedPriorDelivery": "/workspace/artifacts/seven-factors-multilingual/art/preserved-v2/S05-wide.jpg",
+        "priorDeliverySHA256": "1b4000f96426ed1946c21f135b5eddff4b13ca4c4c1eaafd4d788526b973a385"
+      },
+      "correctionEvidence": "Exploratory normal-art-preflight-r1 and layout-recomposition-r2 retained actual actor/prop/visible-source/control contacts; this revision moves only the relevant original-style action composition, never UI.",
+      "referenceHashCaptureCorrections": [
+        {
+          "reason": "Original ingestion captured this same-path reference hash after atomic replacement. Corrected to the exact unmodified predecessor that was actually passed to imagegen; original receipt retained privately.",
+          "originalRecordedSHA256": "8b5894bf89f9d6802d913bf1a8f1fb92034faad9dabe73ae7a8dff2d4e72d8d4",
+          "correctSHA256": "1b4000f96426ed1946c21f135b5eddff4b13ca4c4c1eaafd4d788526b973a385",
+          "proofPriorDeliverySHA256": "1b4000f96426ed1946c21f135b5eddff4b13ca4c4c1eaafd4d788526b973a385"
+        }
+      ]
+    },
+    {
+      "nativePath": "/workspace/generated_images/exec-abe2bf0a-9ebd-4f00-9f15-249010f6f094.png",
+      "references": [
+        "/workspace/generated_images/exec-d6565142-d875-4699-af73-11df20990a01.png"
+      ],
+      "originalStoryReference": "seven-factors/assets/06.webp",
+      "prompt": "Make a small faithful positional correction to THIS SAME ultrawide2.42:1 hand-drawn illustration. Preserve exactly the kitten identity, golden Buddhist robe, kneeling gardening pose, single fluffy tail, two paws, SAME single watering can with connected handle/spout, water stream, healthy seedling rows and uprooted weed pile; preserve the big old tree/lake/morning light/colors/fine colored-pencil-watercolor style. Move the whole connected gardening action slightly UP and make it a little smaller, keeping plausible ground perspective and every paw/prop/plant connection. IMPORTANT action occupies the central upper/middle area: kitten face roughly20%-43%height; watering can and working paws roughly43%-61%; water stream, splashing water, healthy seedling roots and ALL uprooted weed roots finish ABOVE68%height. Leave bottom30% as ONLY nonessential foreground grass/earth/flowers/stones for webpage scripture, with no meaningful tools/paws/roots there. Kitten left of center, seedlings center, weed pile right of center, all central width; do not float them over lake. Naturally repair the soil bed beneath repositioned actors, with lake behind and foreground in front. Main cat remains clear and large, around60%imageheight total; headroom above20% for narration. Keep complete2.42:1canvas, no letterboxing/cropping/stitched seams. Natural grip and continuous watering can geometry; no extra limbs/objects, no text/letters/labels/signs/logos/borders/watermarks. Gentle composition adjustment, same art style.",
+      "scene": "S06",
+      "revision": "v2",
+      "createdAt": "2026-12-12T07:15:18.840328+00:00",
+      "nativeDimensions": [
+        1950,
+        807
+      ],
+      "nativeSHA256": "6179824f28f40a1097d277025a35449c972ab64d1d0277e89b836d5378938a7e",
+      "deliveryFile": "seven-factors/book/images/wide/S06-wide.jpg",
+      "deliveryDimensions": [
+        2612,
+        1080
+      ],
+      "deliverySHA256": "dc6f92b9f6c57ed387a7ec5ae0a38e8d2bc51b495127087c15f97649432d8eab",
+      "process": "Full-frame dimension normalization to2612x1080 using Lanczos; progressiveJPEG90/4:4:4. No crop, compositing, extra sharpening or original-asset overwrite. Generated nativePNG retained unchanged; native dimensions are not claimed to equal delivery dimensions.",
+      "referenceSHA256": {
+        "/workspace/generated_images/exec-d6565142-d875-4699-af73-11df20990a01.png": "c97dd2b3dc84ace3383cb29393307f839fd53c1bae83a9602558d77e85679deb"
+      },
+      "preservedParent": {
+        "record": {
+          "nativePath": "/workspace/generated_images/exec-d6565142-d875-4699-af73-11df20990a01.png",
+          "references": [
+            "seven-factors/assets/06.webp"
+          ],
+          "prompt": "Faithfully expand this attached original picture-book garden scene LEFT and RIGHT to a seamless ULTRAWIDE2.42:1 image,target2612x1080. Original16:9 composition remains in CENTER73.4%width,x13.3%-86.7%; additions in outerwings are landscape only. Preserve SAME orange-and-cream tabby kitten in golden Buddhistrobe, exactlyone fluffy stripedtail, kneeling beside neat rows of young green seedlings by the lake, concentrating happily. One visible paw correctly grips the SINGLE continuous upper handle of a small wooden/bamboo wateringcan; coherent canbody, handle, continuous spout and rose pour a gentle stream onto the seedlings. Other paw naturally tends a seedling near ground without extra fingers, detachedstem or paw embedded in plant. Keep the small uprooted weed pile with visible roots on the garden's right as inoriginal. Preserve the character size/proportions, original story poses, robe and complete working paws/props in the central reading area. Keep bigtreeleft, warm sunshine, lavender sky, flowers, continuous level lake and woods. Extend roots, blossoms, shoreline and gardenedges seamlessly with the SAME clear hand-drawn colored-pencil/watercolor texture and crisp fine detail in foreground and distance. Broad clear air to right above garden/lake remains for webpage teachingterm, with no drawnsign. No newcharacters, clothing changes, duplicate wateringcans, visible side joins, verticalstrips, blurred edges, color seams, writing/labels/subtitles/logos/borders/watermarks. Restrained expansion of the good original.",
+          "scene": "S06",
+          "createdAt": "2026-12-12T06:10:00.133763+00:00",
+          "nativeDimensions": [
+            1950,
+            807
+          ],
+          "nativeSHA256": "c97dd2b3dc84ace3383cb29393307f839fd53c1bae83a9602558d77e85679deb",
+          "deliveryFile": "seven-factors/book/images/wide/S06-wide.jpg",
+          "deliveryDimensions": [
+            2612,
+            1080
+          ],
+          "deliverySHA256": "7717824b8c64638fc0aea347ead53d73d1523582e9a3475abe419428af983d16",
+          "process": "Full-frame dimension normalization to2612x1080 using Lanczos; progressiveJPEG90/4:4:4. No crop, compositing, extra sharpening or original-asset overwrite. Generated nativePNG retained unchanged; native dimensions are not claimed to equal delivery dimensions.",
+          "referenceSHA256": {
+            "seven-factors/assets/06.webp": "bbd87056bda0f162ef62919e8a5fb677f9e44e8ba6e84b6933c678458f9c6270"
+          }
+        },
+        "unmodifiedPriorDelivery": "/workspace/artifacts/seven-factors-multilingual/art/preserved-v1/S06-wide.jpg",
+        "priorDeliverySHA256": "7717824b8c64638fc0aea347ead53d73d1523582e9a3475abe419428af983d16"
+      },
+      "correctionEvidence": "Exploratory normal-art-preflight-r1 retained actual actor/prop/visible-source/control contacts; this revision moves only the relevant original-style action composition, never UI."
+    },
+    {
+      "nativePath": "/workspace/generated_images/exec-5be8b834-501a-438a-8367-b5ee1c7880c2.png",
+      "references": [
+        "/workspace/generated_images/exec-4d7795f4-e305-4bbe-8096-7aa318a3fc87.png"
+      ],
+      "originalStoryReference": "seven-factors/assets/07.webp",
+      "prompt": "Make ONE very small local correction to THIS attached same2.42:1ultrawide illustration. Keep kitten/tail/robe/joinedpaws/face/size/position, tree, lake, lighting and style EXACTLY as they are. ONLY move the entire cultivated flowering plant rows AND separate uprooted weed pile with all exposed roots UP6.5% of canvasheight, preserving their exact shape/scale and perspective. Important: every front-row plant stem/root and every discarded weed root MUST END ABOVE69%height, roughlyy556px of this806px-highreference; current bottoms arey600-612. Flowers will then begin around41%height, with stems grounded in a plausible garden earth bed in front of the lake. Naturally raise/repair the shared soilbank immediately around plants; don't float plants inwater or hide anyroots withgrass. Preserve all small whiteflowers, healthyrows and separatelyuprootedweeds, their relationshipto kitten. Eraseformerplant/rootlocations cleanly with same fine bare soil/grass: no ghostweeds, seams or duplicateplants. Keep entireultrawideframe unchanged, lower31%only nonessentialearth/flowers/rocks/lowgrass. No text, labels, signs, writing,borders,watermarks or newobjects. Keep exact crisp coloredpencil/watercolorpaperstyle, notaredesign.",
+      "intermediateParent": {
+        "nativePath": "/workspace/generated_images/exec-4d7795f4-e305-4bbe-8096-7aa318a3fc87.png",
+        "references": [
+          "/workspace/sutrazen-map/seven-factors/book/images/wide/S07-wide.jpg"
+        ],
+        "prompt": "Correct only the placement/scale of the SAME central kitten-and-flowering-garden story in this attached ultrawide2.42:1 hand-drawn picture-book illustration. Preserve the orange kitten's beautiful open eyes, gentle smile, joined paws in front of chest, golden Buddhistrobe, one fluffy tail, seated pose; preserve rows of healthy plants with small white flowers and the separate UPROOTED weed pile with exposed roots on the right. Scale this entire coherent kitten+all cultivated flowering rows+uprooted weed pile group to about78% around current image center(50%,55%), and shift it UP12% of canvas height. Main kitten ears begin around18%-21%height, face around24%-41%, joined paws around44%-52%; EVERY healthy plant stem/root AND uprooted weed/tendril must end ABOVE69%imageheight. Both the flowering rows AND discarded weed roots currently extend too far down: keep their whole forms complete and safely above69%. All important story props remain x25%-79%, in centralreadingarea; weed pile preferablyx66%-78%. Naturally repair and recede the ground bank so the seated kitten and garden share plausible continuous earth in front of the lakeshore, no floating plants in water. Leave bottom30% only decorative grass, fine earth, lowflowers/rocks for web scripture. Preserve fullcanvas dimensions and clean colored-pencil/watercolor texture, the bigtree, lake and golden/lavender lighting; no seams, pasted patches or additional figures. Keep open sky near center-right for later teachingword. NO words/labels/text/logos/borders/watermarks. Restrained original-style correction, not a redesigned scene."
+      },
+      "scene": "S07",
+      "revision": "v2",
+      "createdAt": "2026-12-12T07:42:45.227111+00:00",
+      "nativeDimensions": [
+        1951,
+        806
+      ],
+      "nativeSHA256": "b58ed99900ae1ac7e6b5c39381147727e97fe0f400df7d2796630b6ab88e269c",
+      "deliveryFile": "seven-factors/book/images/wide/S07-wide.jpg",
+      "deliveryDimensions": [
+        2612,
+        1080
+      ],
+      "deliverySHA256": "c4b0fcbfc369a4507ae77c46b941fd0b87533fa50024e5ce21b21093b4259b50",
+      "process": "Full-frame dimension normalization to2612x1080 using Lanczos; progressiveJPEG90/4:4:4. No crop, compositing, extra sharpening or original-asset overwrite. Generated nativePNG retained unchanged; native dimensions are not claimed to equal delivery dimensions.",
+      "referenceSHA256": {
+        "/workspace/generated_images/exec-4d7795f4-e305-4bbe-8096-7aa318a3fc87.png": "4b4164b40dc9f964ab139b7f8eebed3127aed0fa5f77d7386d8bcf024fab79e2"
+      },
+      "preservedParent": {
+        "record": {
+          "nativePath": "/workspace/generated_images/exec-e89fb630-9de2-4a25-89e0-9f2fcc0dd986.png",
+          "references": [
+            "seven-factors/assets/07.webp"
+          ],
+          "prompt": "Make a faithful restrained LEFT AND RIGHT expansion of this original to a seamless ULTRAWIDE2.42:1 picture-book illustration,target2612x1080. Original16:9 scene stays in center73.4%width,x13.3%-86.7%. Preserve same orange-and-cream tabby kitten in golden Buddhistrobe seated onground in the garden, exactlyone fluffy stripedtail, smiling with gentle OPEN eyes, TWO paws together joyfully in frontofchest. Keep the original healthy rows of young plants now blooming with small white daisylikeflowers, and uprooted weed pile onthe right, the lake, bigtreeleft and warm sunlit forest. Preserve its face/anatomy/robe/proportions, natural joined paws and plantconnections, and original story composition/size. Add only naturally continuing landscape in left/rightwings: roots, blossoms, grass, shore, water and trees with coherent lighting/perspective, uniformly crisp clear hand-drawn colored-pencil/watercolorpaper details. Keep broad clear open light sky/rightlake above the garden available for webpage teachingterm. No additionalcharacters, signs or inventedprops. No text/labels/captions/letters/logos/borders/watermarks; no visible joins, brightverticalseams, repeatedtreecopies, featheredsideblur or mismatchedcolor. Keep the good original scene rather than reinventing it.",
+          "scene": "S07",
+          "createdAt": "2026-12-12T06:11:18.541322+00:00",
+          "nativeDimensions": [
+            1951,
+            806
+          ],
+          "nativeSHA256": "3f062507c3e71caa8f9b586cb8697999ff18da952f0dd8e546fbd829336c83b8",
+          "deliveryFile": "seven-factors/book/images/wide/S07-wide.jpg",
+          "deliveryDimensions": [
+            2612,
+            1080
+          ],
+          "deliverySHA256": "cf2832f751f71b853087e7b3a68bad4a88a5232ca109cfa5a2d3aebb5e1ff6f7",
+          "process": "Full-frame dimension normalization to2612x1080 using Lanczos; progressiveJPEG90/4:4:4. No crop, compositing, extra sharpening or original-asset overwrite. Generated nativePNG retained unchanged; native dimensions are not claimed to equal delivery dimensions.",
+          "referenceSHA256": {
+            "seven-factors/assets/07.webp": "1e592f5645a2691657064dcbe1496e9f074655ee9db0da0d32e73e87d1c821b3"
+          }
+        },
+        "unmodifiedPriorDelivery": "/workspace/artifacts/seven-factors-multilingual/art/preserved-v1/S07-wide.jpg",
+        "priorDeliverySHA256": "cf2832f751f71b853087e7b3a68bad4a88a5232ca109cfa5a2d3aebb5e1ff6f7"
+      },
+      "correctionEvidence": "Exploratory normal-art-preflight-r1 and layout-recomposition-r2 retained actual actor/prop/visible-source/control contacts; this revision moves only the relevant original-style action composition, never UI."
+    },
+    {
+      "nativePath": "/workspace/generated_images/exec-ad896eb3-f397-4a7c-b5d7-70b11d281084.png",
+      "references": [
+        "/workspace/sutrazen-map/seven-factors/book/images/wide/S08-wide.jpg"
+      ],
+      "originalStoryReference": "seven-factors/assets/08.webp",
+      "prompt": "Make ONLY a careful coherent kitten-group size/position adjustment to this same 2.42:1 ultrawide crisp hand-drawn colored-pencil/watercolor illustration. Preserve exactly the kitten's peaceful closed eyes and smile, orange-and-cream fur, golden Buddhist robe, large close-up feeling, single fluffy striped tail, character identity and original art style. Scale the entire kitten+robe+tail together about87% around the current group center and shift the whole group upward4% of canvas height. Desired face including lower cheek/chin lies about x23%-53%, y20%-69%; face must end above70%height, keeping all ears at/below12% so upper webpage narration has clearance. Keep natural coherent anatomy; do not cut head from body. Robe can extend downward past the chin; add more simple soft grass/sky behind lowered former cheek region. Keep the THREE drifting dandelion seeds in their EXACT existing right-side positions and sizes, their connected stalks complete; preserve pink petals, breath curves, tree/lake/flowers and full ultrawide canvas. Keep sky x54%-70%,y18%-32% free of important objects for a web teaching word. No added hands, characters, props, writing, labels, borders, logos or watermarks. Seamlessly repaint the small background regions revealed by the coherent smaller kitten; no seams, double outlines or ghosts. This is a restrained layout adjustment, not a redesign or new scene.",
+      "scene": "S08",
+      "revision": "v3",
+      "createdAt": "2026-12-12T07:28:16.963455+00:00",
+      "nativeDimensions": [
+        1951,
+        806
+      ],
+      "nativeSHA256": "09eabcfac2a5694ba1a893e9b02c17d476aa830e7bf5eda83c07f54cfc0cec36",
+      "deliveryFile": "seven-factors/book/images/wide/S08-wide.jpg",
+      "deliveryDimensions": [
+        2612,
+        1080
+      ],
+      "deliverySHA256": "18dd8ead662af543dfae4b4e855f8be0d86d995916cdc593131654727bab52f4",
+      "process": "Full-frame dimension normalization to2612x1080 using Lanczos; progressiveJPEG90/4:4:4. No crop, compositing, extra sharpening or original-asset overwrite. Generated nativePNG retained unchanged; native dimensions are not claimed to equal delivery dimensions.",
+      "referenceSHA256": {
+        "/workspace/sutrazen-map/seven-factors/book/images/wide/S08-wide.jpg": "2c2ab8aae5efd28d6a65723a4282b8a0967a2b9debdf94bc15578e61141508be"
+      },
+      "preservedParent": {
+        "record": {
+          "nativePath": "/workspace/generated_images/exec-e134c2e0-1db1-4b3c-9071-a6c849289e9d.png",
+          "references": [
+            "/workspace/generated_images/exec-a563d467-8acd-4e6c-8d33-623fd0deaf71.png"
+          ],
+          "originalStoryReference": "seven-factors/assets/08.webp",
+          "prompt": "Make ONLY a restrained floating-seed composition correction to THIS SAME attached ULTRAWIDE2.42:1 close-up illustration. Preserve the beautiful large orange-and-cream kitten face with closed eyes, golden Buddhist robe, fluffy single tail, calm expression, exact head/body size and placement, leaves, flowers, colors, warm light, clear colored-pencil/watercolor texture and fullcanvas. Reposition the THREE delicate drifting dandelionseeds to keep them complete and safely inside centralright air: no seed/filament above32%height or at the far upperright (that corner needs clear sky for webcontrols). Put large seed's fluffy head around72%width,48%height with full featherhead in x65%-79% and y35%-60%, its connected thin stalk ending above70%height; a medium seed around80%width,60%height, complete slender stalk ending above72%; and a small seed around82%width,40%height. Keep all three separate and natural, no duplicated/detached stalks. Reserve clear light sky roughlyx60%-80%,y17%-31% for laterwebteachingword. Breathlike curves and petals may flow gently around seeds without covering kitten's face. Added foreground dandelionplant bottomright remains decorative and can stay, but important floating seeds all above73%height. Seamlessly repair former seed locations with the same clean lavender sky; no ghost marks or pasted patches. NO writing/labels/text/logos/frames/watermarks. Keep same2.42:1aspect and alloriginalcharacters/story; do not redesign, zoomout, addprops orletterbox.",
+          "scene": "S08",
+          "revision": "v2",
+          "createdAt": "2026-12-12T07:16:44.707784+00:00",
+          "nativeDimensions": [
+            1951,
+            806
+          ],
+          "nativeSHA256": "a1f00f3457b9e6ea2adfdec7cc2f83af56fa621b696b1e19fcbea5f6db738705",
+          "deliveryFile": "seven-factors/book/images/wide/S08-wide.jpg",
+          "deliveryDimensions": [
+            2612,
+            1080
+          ],
+          "deliverySHA256": "2c2ab8aae5efd28d6a65723a4282b8a0967a2b9debdf94bc15578e61141508be",
+          "process": "Full-frame dimension normalization to2612x1080 using Lanczos; progressiveJPEG90/4:4:4. No crop, compositing, extra sharpening or original-asset overwrite. Generated nativePNG retained unchanged; native dimensions are not claimed to equal delivery dimensions.",
+          "referenceSHA256": {
+            "/workspace/generated_images/exec-a563d467-8acd-4e6c-8d33-623fd0deaf71.png": "b650989ee199bcf37e60e051794febcce8704e6887af15a1a02ce6aac326b971"
+          },
+          "preservedParent": {
+            "record": {
+              "nativePath": "/workspace/generated_images/exec-a563d467-8acd-4e6c-8d33-623fd0deaf71.png",
+              "references": [
+                "seven-factors/assets/08.webp"
+              ],
+              "prompt": "Faithfully expand this original CLOSE-UP illustration on its LEFT and RIGHT to a seamless ULTRAWIDE2.42:1 picture-book image,target2612x1080. Keep its original16:9 composition centered in73.4%oftotalwidth,x13.3%-86.7%. Preserve the SAME orange-and-cream tabby kitten's large CLOSE-UP head and visiblegoldenBuddhistrobe upperbody, exactlyonefluffytail visiblebehind, eyes gently CLOSED, peacefulsmile, smallpinknose, normalmatchingeyelids/whiskers/ears. This is the lightness/tranquility storybeat: soft breathlike pale curves and delicate dandelionseeds/pinkpetals drifting gently to itsright. Keep face, robe texture, original head-to-frame proportions and clear detailed handmade colored-pencil/watercolorpaper style, no zooming out into a distant fullbody. Complete ears and mainface remain fully in centralreadingarea. Extend lightlavendersky, warm sunlight, overhanging goldgreenleaves, calmforest and smallflowers around the original scene continuously. Outerwings only scenery, no addedcharacters/props/labels. Keep plenty of open sky totheright for futurewebteachingword. Uniformsharp drawingdetail/light/colors/perspective, no vertical seams, joins, copy-pastepatterns or blurredwings. No text, captions, signs, writing, logos, frames orwatermarks. Restrained faithfulexpansion, not a newartstyle.",
+              "scene": "S08",
+              "createdAt": "2026-12-12T06:12:40.774484+00:00",
+              "nativeDimensions": [
+                1951,
+                806
+              ],
+              "nativeSHA256": "b650989ee199bcf37e60e051794febcce8704e6887af15a1a02ce6aac326b971",
+              "deliveryFile": "seven-factors/book/images/wide/S08-wide.jpg",
+              "deliveryDimensions": [
+                2612,
+                1080
+              ],
+              "deliverySHA256": "f02772e7b533dedaff4c8c95c1643904e6e55d2bd00179d9c9081ca243a132a3",
+              "process": "Full-frame dimension normalization to2612x1080 using Lanczos; progressiveJPEG90/4:4:4. No crop, compositing, extra sharpening or original-asset overwrite. Generated nativePNG retained unchanged; native dimensions are not claimed to equal delivery dimensions.",
+              "referenceSHA256": {
+                "seven-factors/assets/08.webp": "7ebe8f0ec21fab423dd1a2279a71b9b0f47b4d4a2f9a02926474d8dec324a665"
+              }
+            },
+            "unmodifiedPriorDelivery": "/workspace/artifacts/seven-factors-multilingual/art/preserved-v1/S08-wide.jpg",
+            "priorDeliverySHA256": "f02772e7b533dedaff4c8c95c1643904e6e55d2bd00179d9c9081ca243a132a3"
+          },
+          "correctionEvidence": "Exploratory normal-art-preflight-r1 retained actual actor/prop/visible-source/control contacts; this revision moves only the relevant original-style action composition, never UI."
+        },
+        "unmodifiedPriorDelivery": "/workspace/artifacts/seven-factors-multilingual/art/preserved-v2/S08-wide.jpg",
+        "priorDeliverySHA256": "2c2ab8aae5efd28d6a65723a4282b8a0967a2b9debdf94bc15578e61141508be"
+      },
+      "correctionEvidence": "Exploratory normal-art-preflight-r1 and layout-recomposition-r2 retained actual actor/prop/visible-source/control contacts; this revision moves only the relevant original-style action composition, never UI.",
+      "referenceHashCaptureCorrections": [
+        {
+          "reason": "Original ingestion captured this same-path reference hash after atomic replacement. Corrected to the exact unmodified predecessor that was actually passed to imagegen; original receipt retained privately.",
+          "originalRecordedSHA256": "18dd8ead662af543dfae4b4e855f8be0d86d995916cdc593131654727bab52f4",
+          "correctSHA256": "2c2ab8aae5efd28d6a65723a4282b8a0967a2b9debdf94bc15578e61141508be",
+          "proofPriorDeliverySHA256": "2c2ab8aae5efd28d6a65723a4282b8a0967a2b9debdf94bc15578e61141508be"
+        }
+      ]
+    },
+    {
+      "nativePath": "/workspace/generated_images/exec-7a96d263-9fe1-4f6d-981a-94123c96980f.png",
+      "references": [
+        "/workspace/generated_images/exec-35827b5a-8e21-4d45-aa53-6cb168446bf6.png"
+      ],
+      "originalStoryReference": "seven-factors/assets/09.webp",
+      "prompt": "Make a restrained composition correction to THIS SAME attached ultrawide2.42:1 illustration, preserving its original gentle detailed colored-pencil/watercolor style. Keep exactly the same serene orange-and-cream kitten with golden Buddhistrobe, closed eyes and smallsmile, onefluffytail, two relaxed joined paws resting inlap, wovenmat, driftingleaves/petals/dandelionseeds, bigtree,lake,warm lightandcolors. The ENTIRE kitten,tail,paws,robe andmat should stay together in the same center-left position, but be a little smaller and placed higher so BOTH PAWS are safely around62%-69%imageheight (not83%), fullmat finishesaround80%, and important face stays roughly22%-49%height with generous headroom above. Keep head-to-body proportions and every robe/paw/tail connection; it should remain a clear large mainfigure, about65%imageheight overall, nottiny/distant. Leave lower22%as nonessentialforegroundflowers/ground/grass for webpage scripture, no essentialpaws there. Keep face below20%so narration doesn'thideit. Naturallyrepair background/lakeshore/groundaround re-composed kitten while preserving fullcanvas, perspective and seamless scenery; no floatingmat onwater. Dandelionseeds totheright remain separate andcomplete, no addedcharacters orprops. No text/labels/letters/logos/frames/borders/watermarks, no croppedcanvas/letterboxing/blurredpatches/colorseams. Samegoodoriginalstoryandexpression, only needed positional correction.",
+      "scene": "S09",
+      "revision": "v2",
+      "createdAt": "2026-12-12T07:17:54.667521+00:00",
+      "nativeDimensions": [
+        1950,
+        807
+      ],
+      "nativeSHA256": "73e1122ce9e76dd755b30bb91dc7a5cf79607063b4bfd830db0afba620f3abdb",
+      "deliveryFile": "seven-factors/book/images/wide/S09-wide.jpg",
+      "deliveryDimensions": [
+        2612,
+        1080
+      ],
+      "deliverySHA256": "d45aa2794e6d1557fbb5e7bbeede37b10059ab3d620dd7152ba935bed277d13c",
+      "process": "Full-frame dimension normalization to2612x1080 using Lanczos; progressiveJPEG90/4:4:4. No crop, compositing, extra sharpening or original-asset overwrite. Generated nativePNG retained unchanged; native dimensions are not claimed to equal delivery dimensions.",
+      "referenceSHA256": {
+        "/workspace/generated_images/exec-35827b5a-8e21-4d45-aa53-6cb168446bf6.png": "4f8ad2980ab4256c5565585a9100a6b8d0d66852ee74b34962a14ff92f8fcb2b"
+      },
+      "preservedParent": {
+        "record": {
+          "nativePath": "/workspace/generated_images/exec-35827b5a-8e21-4d45-aa53-6cb168446bf6.png",
+          "references": [
+            "seven-factors/assets/09.webp"
+          ],
+          "prompt": "Faithfully expand the attached original illustration LEFT and RIGHT into a seamless ULTRAWIDE2.42:1 picture-book image,target2612x1080. Preserve original16:9 composition centered in73.4%width,x13.3%-86.7%. Keep the SAME orange-and-cream tabby kitten in golden-orangeBuddhistrobe with exactlyone fluffy stripedtail, seatedcrosslegged on the wovenmat, two naturally joined relaxedpaws in lap, eyes gentlyCLOSED and serene slight smile. Preserve original body/face proportions and gaze/pose; don'tchange to a fullbodydistanceview or enlargehead. This is stablemeditation: lightbreathcurves, drifting small goldenleaves,pinkpetals and dandelionseeds onthe right, peacefullakeandtrees. Keep both ears, face and importantpaws comfortably away from top/bottomedges, with a little clear space above them; full main subject remains in centralreadingarea. Extendonly the samewarm morningforestenvironment/treecanopy/flowers/lakeshore/sky in outerwings, crisp clear coloredpencil/watercolorpaper details with uniform sunlight, scale and perspective. Leave clear light air to rightabove lake for futurewebteachingterm. No newcharacters, inventedobjects, text/writing/labels/captions/logos/borders/watermarks. No seamstrips, verticalbrightlines, pasted edges, duplicatedtrees, blurgradients or color shifts. Preservegoodoriginalart and story.",
+          "scene": "S09",
+          "createdAt": "2026-12-12T06:14:40.865186+00:00",
+          "nativeDimensions": [
+            1949,
+            807
+          ],
+          "nativeSHA256": "4f8ad2980ab4256c5565585a9100a6b8d0d66852ee74b34962a14ff92f8fcb2b",
+          "deliveryFile": "seven-factors/book/images/wide/S09-wide.jpg",
+          "deliveryDimensions": [
+            2612,
+            1080
+          ],
+          "deliverySHA256": "f4aaabaf548feef845e0ed56475ec74ad976053367ab2ce32bac925ac632ee9c",
+          "process": "Full-frame dimension normalization to2612x1080 using Lanczos; progressiveJPEG90/4:4:4. No crop, compositing, extra sharpening or original-asset overwrite. Generated nativePNG retained unchanged; native dimensions are not claimed to equal delivery dimensions.",
+          "referenceSHA256": {
+            "seven-factors/assets/09.webp": "f930e1e0cc89a4b1ca61321945775a40feee7114275d9bf2ecd6829d8e15000d"
+          }
+        },
+        "unmodifiedPriorDelivery": "/workspace/artifacts/seven-factors-multilingual/art/preserved-v1/S09-wide.jpg",
+        "priorDeliverySHA256": "f4aaabaf548feef845e0ed56475ec74ad976053367ab2ce32bac925ac632ee9c"
+      },
+      "correctionEvidence": "Exploratory normal-art-preflight-r1 retained actual actor/prop/visible-source/control contacts; this revision moves only the relevant original-style action composition, never UI."
+    },
+    {
+      "nativePath": "/workspace/generated_images/exec-871d82db-91d6-4600-98bb-c4a5d380d64c.png",
+      "references": [
+        "/workspace/sutrazen-map/seven-factors/book/images/wide/S10-wide.jpg"
+      ],
+      "originalStoryReference": "seven-factors/assets/10.webp",
+      "prompt": "Make TWO restrained composition corrections to this SAME attached 2.42:1 ultrawide hand-drawn illustration. Preserve the exact kitten, robe, mat, single tail, closed-eye calm expression, tree, flying autumn leaves, warm left sunshine versus rainy right cloud, lake and all composition/style. Move the WHOLE coherent kitten+robe+tail+mat group UP5.5% of canvas height without resizing or changing pose: ears begin near20%height, resting paws must end ABOVE69.5%height instead of74.8%. Mat remains naturally resting on the earth bank; repair its old foreground with same grass/soil, never a floating cat. Move ONLY the small group of concentric raindrop rings that sit too far right inward: place the two main clearly visible round ripple groups within x72%-80% of image width,y58%-68%height. In particular the current middle-right ring centered around85%width,64%height must move left to around79%width,64%height with its ENTIRE outer ellipse ending before82%width. Preserve other existing centralripples near73%,66%-74%height; these show the rain naturally and should remain clear. Additional far-right tiny distant rain texture can remain decorative, but do not duplicate a major ripple at the old85%location. Seamlessly replace its old spot with continuous same-color lake reflections. Keep all rainstreaks connected to raincloud and no added objects. No further object movement, no crop or letterboxing, no words/labels/logos/borders/watermarks. Keep exact crisp colored-pencil/watercolorpaper texture and uniform light. This is a tiny local ripple repositioning to preserve the main story within the central iPad view.",
+      "scene": "S10",
+      "revision": "v2",
+      "createdAt": "2026-12-12T07:42:45.588778+00:00",
+      "nativeDimensions": [
+        1951,
+        806
+      ],
+      "nativeSHA256": "02cb46e437b54c97a62859314abdad269171e8f2af6b55a7d9b05f1f970b4291",
+      "deliveryFile": "seven-factors/book/images/wide/S10-wide.jpg",
+      "deliveryDimensions": [
+        2612,
+        1080
+      ],
+      "deliverySHA256": "1f5042f8a2991990130a8d055b42b722a9ed25008f70b8b064318dba7bc556f1",
+      "process": "Full-frame dimension normalization to2612x1080 using Lanczos; progressiveJPEG90/4:4:4. No crop, compositing, extra sharpening or original-asset overwrite. Generated nativePNG retained unchanged; native dimensions are not claimed to equal delivery dimensions.",
+      "referenceSHA256": {
+        "/workspace/sutrazen-map/seven-factors/book/images/wide/S10-wide.jpg": "ea00f1898cd6711605084b64c304b6507f7a07aae3c2d813aa0dc4c4af473577"
+      },
+      "preservedParent": {
+        "record": {
+          "nativePath": "/workspace/generated_images/exec-78d4da4f-9ce8-497c-8bea-14ec54016228.png",
+          "references": [
+            "seven-factors/assets/10.webp"
+          ],
+          "prompt": "Faithfully expand this attached original illustration LEFT and RIGHT into one seamless ULTRAWIDE2.42:1 picture-book canvas,target2612x1080. Preserve original16:9 storycomposition in the central73.4%width,x13.3%-86.7%, only add matchinglandscape in outerwings. SAME orange-and-cream tabby kitten in golden Buddhistrobe sits calmly cross-legged on fullwovenmat beneathlargelefttree, exactlyonefluffystripedtail, twonaturalpaws resting together inlap, eyes gentlyclosed withserenesmile. Keep exactoriginalbodyproportions/pose/anatomy/robe detail. Preserve the intended teachingweather contrast: warmgolden sunlight opens through trees/clouds onleft, softblue-grayraincloud onright gentlyrains into the continuouslake, small naturalringripples under rain. Both weathers coexist inone coherent landscape and the kitten remains untroubled; avoid a hardstraight vertical division. Keep leafdrift, flowers, farforest and levelshore. Clear coloredpencil/watercolorpaper style, detailedfur/leaves/flowers, uniform clarity and believable light/perspective, coherent cloudtransitions. Outerwings scenery only. Importantkitten/mat and sunshine/rain stay insidecentralreadingarea; open lake/rightmiddle for futurewebteachingterm. No writing/letters/labels/subtitles/signs/logos/borders/watermarks. No sidejoinstrips, duplicate trees, blurrededges or mismatchedcolors. Favor restrained expansion ofthegoodoriginal, no characterredesign.",
+          "scene": "S10",
+          "createdAt": "2026-12-12T06:18:43.982050+00:00",
+          "nativeDimensions": [
+            1950,
+            807
+          ],
+          "nativeSHA256": "c06898c98f4ab42235eee6c30c18551bbcfac787a8bc15bfe389f56f0b847d11",
+          "deliveryFile": "seven-factors/book/images/wide/S10-wide.jpg",
+          "deliveryDimensions": [
+            2612,
+            1080
+          ],
+          "deliverySHA256": "ea00f1898cd6711605084b64c304b6507f7a07aae3c2d813aa0dc4c4af473577",
+          "process": "Full-frame dimension normalization to2612x1080 using Lanczos; progressiveJPEG90/4:4:4. No crop, compositing, extra sharpening or original-asset overwrite. Generated nativePNG retained unchanged; native dimensions are not claimed to equal delivery dimensions.",
+          "referenceSHA256": {
+            "seven-factors/assets/10.webp": "5ffa08b79b1e96755f28c6311a2e40de8f2553e01d91a9a1fabc52fb436f03b9"
+          }
+        },
+        "unmodifiedPriorDelivery": "/workspace/artifacts/seven-factors-multilingual/art/preserved-v1/S10-wide.jpg",
+        "priorDeliverySHA256": "ea00f1898cd6711605084b64c304b6507f7a07aae3c2d813aa0dc4c4af473577"
+      },
+      "correctionEvidence": "Exploratory normal-art-preflight-r1 and layout-recomposition-r2 retained actual actor/prop/visible-source/control contacts; this revision moves only the relevant original-style action composition, never UI.",
+      "referenceHashCaptureCorrections": [
+        {
+          "reason": "Original ingestion captured this same-path reference hash after atomic replacement. Corrected to the exact unmodified predecessor that was actually passed to imagegen; original receipt retained privately.",
+          "originalRecordedSHA256": "1f5042f8a2991990130a8d055b42b722a9ed25008f70b8b064318dba7bc556f1",
+          "correctSHA256": "ea00f1898cd6711605084b64c304b6507f7a07aae3c2d813aa0dc4c4af473577",
+          "proofPriorDeliverySHA256": "ea00f1898cd6711605084b64c304b6507f7a07aae3c2d813aa0dc4c4af473577"
+        }
+      ]
+    },
+    {
+      "nativePath": "/workspace/generated_images/exec-8a4e5975-a335-4d49-9510-ada9b9a1ecee.png",
+      "references": [
+        "seven-factors/assets/11.webp"
+      ],
+      "prompt": "Faithfully edit and expand this original complete teaching illustration into a seamless ULTRAWIDE2.42:1 picture-book canvas,target2612x1080. Most important: remove ALL SEVEN baked-in Chinese terms everywhere and leave their existing scroll/plaque/lantern surfaces completely BLANK for multilingual webpage text. The seven blank surfaces stay in the same order: owl's blankscroll upperleft; rabbit's blankcloudplaque leftmiddle; bluebird's blankcloudplaque upperleft-center; turtle's blankcloudplaque upperright; lotus's blankcloudplaque rightmiddle; deer's blankcloudplaque farupperright; central kitten's blank glowing lantern front, preserving only its small decorative LOTUS emblem underneath, not Chinesecharacters. Make these interiors clean light readable paper/glass with enough room for2-3short lines of laterwebtext, without covering animalfaces. Keep the original16:9 composition within CENTER73.4%width(x13.3%-86.7%), addonly naturalenvironment onleft/rightouterwings. Preserve EXACT story: THREE orange-and-cream tabby kittens in golden Buddhistrobes with natural single fluffy tails: sleepy leftkitten drooping beside a SMALL low campfire; friendly centerkitten sittingfrontfacing with TWO paws holding lantern naturally; restless rightkitten beside a LARGE bright campfire, expressing agitation. Keep original owl, rabbitwithsinglehoe, bluebird, turtle, pinklotus anddeer as same six friendly symbols above, complete/nonduplicated and connected bygentlegolden light paths. Keep allthreecats,7labelsurfaces and6symbols insidecentralreadingarea, no newcharacters orlabels inwings. Preserve original colorfulclear colored-pencil/watercolorpaper style, pastel sky,trees,flowers,pond androckshore. Warmleft/coolright lightdifference remains deliberate but transitionsnaturally throughcenter, no artificialverticalseam. Extend scenery with coherent perspective/light and uniformly crispdrawingdetail. No Chinese, letters, words, captions, logos, borders or watermarks; no ghostcharacters. Careful naturalpaws/eyes/tails and objectocclusion. Restrained expansion/cleaning, not story redesign.",
+      "scene": "S11",
+      "createdAt": "2026-12-12T06:22:04.703735+00:00",
+      "nativeDimensions": [
+        1949,
+        807
+      ],
+      "nativeSHA256": "a4dfc5b1a5aa1882c8ed276011b4b0725a4202559d9bc8147cbcd68f9a3f5e0f",
+      "deliveryFile": "seven-factors/book/images/wide/S11-wide.jpg",
+      "deliveryDimensions": [
+        2612,
+        1080
+      ],
+      "deliverySHA256": "facbe34b4853a35f80508cca1dbfa6b0b5e816a6457c38eda155baa5a32d1efe",
+      "process": "Full-frame dimension normalization to2612x1080 using Lanczos; progressiveJPEG90/4:4:4. No crop, compositing, extra sharpening or original-asset overwrite. Generated nativePNG retained unchanged; native dimensions are not claimed to equal delivery dimensions.",
+      "referenceSHA256": {
+        "seven-factors/assets/11.webp": "42df54718fe2bc0ac714654cf628070b987aac5c91519d5c93449dc15177b97e"
+      }
+    },
+    {
+      "nativePath": "/workspace/generated_images/exec-667a884a-624f-4624-bd43-17038f7b4cf8.png",
+      "references": [
+        "seven-factors/assets/12.webp"
+      ],
+      "prompt": "Faithfully edit and extend this original final summary picture-book illustration into a seamless ULTRAWIDE2.42:1 canvas,target2612x1080. Keep original16:9 centralcomposition in x13.3%-86.7%width, sceneryonly inbothouterwings. Remove ALL SEVEN baked Chinese terms and leave clean BLANK light interiors on SAME seven surfaces for multilingualwebtext: owlscroll upperleft, rabbitcloudplaque lowerleft, bluebirdcloudplaque topmiddle, turtlecloudplaque upperright, lotuscloudplaque middleright, deercloudplaque lowerright, central kitten's glowing lanternfront. Keep small decorative lotusdrawing at lanternbottom but nocharacters. Preserve exact story and characterdesign: single gentle orange-and-creamtabby kitten in goldenBuddhistrobe sittingcrosslegged onstone bypond, twonaturalpaws holdinglanternsides, onefluffystripedtail, bright normal OPENeyes and smile. Surround it with EXACTLY original sixsymbols: owlholdingonescroll, determinedrabbitwithsinglehoe, joyfulbluebird, peacefullygreen turtle, pinklotus, restingdeer. Each is complete, nonduplicated, naturallydrawn withcorrectpaws/wings/legs/eyes/props. Keep full mainsubject, allsixsymbols andallblanklabelareas withincentralreadingarea, maintainingoriginalrelativeplaces andgentlegolden connectingribbons. Give blanklanternglass andpaperplaqueinteriors enough clear room for later2lineEnglish/Japanese labels, modestly widen interiors ifneeded while keepingnaturalsilhouette andno animalfacecoverage. Preserve richlydetailedclear colored-pencil/watercolorpaper look, warm lakesidelight, pastelblue/lilacsky, oldtreecanopy, flowers, levelpondshore andstones. Extendbothsidescontinuously withmatchingperspective/illumination/uniformcrispdetails, no joins/brightverticalstrips/blurredwings/colorseams. No text/letters/Chinese/labels/captions/logos/borders/watermarks anywhere. Restrainedcleansingandexpansion ofalreadygoodart, notredesign.",
+      "scene": "S12",
+      "createdAt": "2026-12-12T06:24:06.601657+00:00",
+      "nativeDimensions": [
+        1950,
+        807
+      ],
+      "nativeSHA256": "9bdd735574f7319140e8a43bffe78bf74eb97881fded4a54b4f0e070cd31fe70",
+      "deliveryFile": "seven-factors/book/images/wide/S12-wide.jpg",
+      "deliveryDimensions": [
+        2612,
+        1080
+      ],
+      "deliverySHA256": "c0fb6e2009613e47f9fd0993032322ddc4c3636f2bdfb837125b5462ab5a7a16",
+      "process": "Full-frame dimension normalization to2612x1080 using Lanczos; progressiveJPEG90/4:4:4. No crop, compositing, extra sharpening or original-asset overwrite. Generated nativePNG retained unchanged; native dimensions are not claimed to equal delivery dimensions.",
+      "referenceSHA256": {
+        "seven-factors/assets/12.webp": "0f2719034e01ec879e6af050db5ae1ea1e8714dcb7af85a5785a09d82fcdd66e"
+      }
+    }
+  ],
+  "corrections": {
+    "scenes": [
+      "S03",
+      "S04",
+      "S05",
+      "S06",
+      "S07",
+      "S08",
+      "S09",
+      "S10"
+    ],
+    "reason": "Actual exploratory normal reader/source/control glyphs overlapped meaningful paws, garden activity or a drifting seed. Preserve style/poses and move connected story composition minimally; standard UI/reading bands remain unchanged.",
+    "baselineEvidence": "private reader/normal-art-preflight-r1.json retained findings",
+    "previousSelectedDeliveries": "Private art/preserved-v1/ keeps all8 first JPEGs and records; art/preserved-v2/ keeps S03/S05/S08 second versions and records; all generated native parents/candidates retained unchanged.",
+    "notOriginalAssetChanges": true,
+    "shortLandscapeFollowup": "Actual Native852x320 English/Japanese preflight found S05 weed roots and S08 lower cheek under visible source glyphs. S05 rooted patch compacted upward only, S08 kitten+robe+tail coherently scaled/repositioned. Standard UI/fonts/reading bands unchanged. Prior failures and artwork preserved.",
+    "fullMatrixFollowup": "Full all-r1 retained26failedcases/523reachedstates: actual S03 lowercreatures/paws,S07flowers+uprootedweeds under source glyphs; S10right mainripple cropped on iPad and paws contactedNative320. Only relevant coherent original-style composition revised; standardUI/fonts/readingbandsunchanged. Final acceptance recorded separately; earlier results not overwritten.",
+    "semanticAssociationFollowup": "S03 purple restless creature coherently moved slightly right and reduced to leave clear air immediately beside the sloth for its complete Japanese term; preferred to placing the sloth label close to kitten/butterfly merely to pass collision checks. Other subjects visually retained. Exact prompts/parents are recorded in image chain.",
+    "samePathReferenceHashReceiptCorrection": "Some private ingestion receipts captured a reference JPEG hash after replacing that same output path. Corrected hashes are bound to the unchanged archived actual predecessor; original receipts retained and each corrected nested record explicitly annotates its former value. Images and prompts unchanged.",
+    "S04FinalShortFix": "Full all-r2 reached864of880states with45of46cases passing. Previouslyunreached NativeEN852x320 S04 restingpaws contacted actualsourceglyphs. Only kitten+tail+mat coherently raised; passing leaves/story/source/UI unchanged. Oldreport/art retained; later finalacceptance separate."
+  }
+}

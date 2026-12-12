@@ -1,0 +1,424 @@
+{
+  "schema": 1,
+  "book": "seven-factors",
+  "result": "pass-local-acceptance",
+  "createdAt": "2026-12-12T08:51:11.524765+00:00",
+  "baseCommit": "a7fff67c00c636e7293a876e2f00890c3f8238a7",
+  "model": {
+    "originalPages": 12,
+    "originalCues": 36,
+    "afterword": 1,
+    "readingStepsPerLanguage": 37,
+    "languages": [
+      "zh-Hant",
+      "zh-Hans",
+      "en",
+      "ja"
+    ],
+    "Hant": "Original pages returned by identity; original data, timings, IDs, order, Chinese quotations and links preserved."
+  },
+  "artwork": {
+    "selected": 12,
+    "delivery": [
+      2612,
+      1080
+    ],
+    "originalAssetsPreserved": 13,
+    "originalsAndDataProtected": 15,
+    "nativeDimensionsRecordedIn": "artwork-provenance.json",
+    "encoding": "Whole-frame Lanczos normalization; progressive JPEG90 4:4:4. Actual native masters are1949–1952 by806–807, not native2612/4K/lossless. No crop or extra sharpening.",
+    "removedCJKInscriptionInstances": 14,
+    "retainedLocalizedNativeTeachingInstances": 14,
+    "JapaneseRuby": true,
+    "authoredTypography": "Original Hant teaching fonts and shared narration/scripture fonts preserved. Selected upper Japanese S03 teaching terms use explicit3.2cqw first-publication type with complete furigana; no runtime font-fitting or abbreviation.",
+    "visualReview": "Root actually viewed all originals, selected generations/revisions and important actual reader screenshots. Prior selected files and native candidates retained."
+  },
+  "sources": {
+    "record": "sources.json",
+    "English": {
+      "uniqueQuoteIDs": 16,
+      "runtimeOccurrences": 31,
+      "edition": "SuttaCentral / Bhikkhu Sujato / CC0",
+      "verified": "Exact official segment text; pinned upstream hashes in source record."
+    },
+    "Japanese": {
+      "officialQuoteIDs": 2,
+      "officialOccurrences": 7,
+      "officialEdition": "SuttaCentral / 関西パーリ語実習会 / CC BY-NC-ND 3.0; exact quotations, full attribution.",
+      "editorialQuoteIDs": 14,
+      "editorialOccurrences": 24,
+      "editorialEdition": "Explicit SutraZen Japanese editorial translations of the unchanged original Chinese witness, with full original Chinese/guide/SAT links; never attributed to Kansai.",
+      "alternativeResearch": "Actual NanDen Tripitaka vol16a, Watanabe Teruhiro edition found and scanned pages inspected. Individual reuse rights not independently established; reference only, no adoption. SAT is a Chinese Taisho witness, not labeled modern Japanese translation."
+    }
+  },
+  "behavior": {
+    "navigation": "Standard filled side-center ordinary arrows; shared bottom scripture band; two-line progress.",
+    "diagramFit": "S11/S12 coherent complete plate/core/labels fit actual text ink and critical object extents; fixed geometry through all six cues; no UI/font changes.",
+    "bookmark": "Book-local window.readingSteps exposure repairs exact flat-index/page+cue inversion without changing stored format or shared code.",
+    "sourceModal": "Actual current full source text, scroll reachability, original Chinese/SAT links, close/continue and immediate navigation; stable idle DOM/focus.",
+    "completion": "Seven is remaster14, actual route index12. Fixture uses actual12 predecessors only. Three authored outro lines, separate module notice, free map; Four Fruits remains eligible and uncompleted; no direct ending or duplicate reward."
+  },
+  "acceptance": {
+    "sourceFreezeSHA256": "1c2a7a33fa3fe2ad2dca403173d0307939da45c749968b6dfd2333222a3982bc",
+    "sourceFiles": 85,
+    "renderedSourceStableAcrossCohorts": true,
+    "methodsStableWithinEachCohort": true,
+    "acceptanceIndexSHA256": "ef114046c76b33e6c885c42bf77ea43954d7503dd3ecc0fc574e200f76ceb865",
+    "acceptanceIndexKind": "Derived acceptance index, not a single browser execution. Raw cohorts unchanged.",
+    "sourceCohorts": [
+      {
+        "report": "/workspace/artifacts/seven-factors-multilingual/qa/all-r3/report.json",
+        "SHA256": "61632ebd45513b4bf1131e5405f35e3f2f3c438fc588acbb6ccc7fe4c316156f",
+        "originalResult": "fail",
+        "adoptedCases": 45,
+        "adoptedStates": 872,
+        "freezeSHA256": "ab12ba4106cf9b659c96204590c9bc1d0817adf6ed5812775acfba8febc2e230",
+        "qaMethods": {
+          "lib.mjs": "c6219c45faa54ac21200c065de29a31ec74825b60405fa7873510be49ecef855",
+          "verify-seven.mjs": "002f03f9c8580f224ff305da7145b9ce0cc03b27f2db9d50cc4e46fd35ba5dd4",
+          "geometry.mjs": "545e1f38fa4302d6bfa37befe51d1459017b5e71dcb68222dfecd55c6680d281"
+        }
+      },
+      {
+        "report": "/workspace/artifacts/seven-factors-multilingual/qa/completion-r4-ready/report.json",
+        "SHA256": "1c1c453e541c232d7ddd18bf3368dc41f9817a21d2c5cbc6475216f0c4d56a9d",
+        "originalResult": "pass",
+        "adoptedCases": 1,
+        "adoptedStates": 8,
+        "freezeSHA256": "1c2a7a33fa3fe2ad2dca403173d0307939da45c749968b6dfd2333222a3982bc",
+        "qaMethods": {
+          "lib.mjs": "c6219c45faa54ac21200c065de29a31ec74825b60405fa7873510be49ecef855",
+          "verify-seven.mjs": "f5f3776bf46e71faf5aaf7060c275cd33f4b3a2e97094349f1323ba9a06374bb",
+          "geometry.mjs": "545e1f38fa4302d6bfa37befe51d1459017b5e71dcb68222dfecd55c6680d281"
+        }
+      }
+    ],
+    "methodRevision": {
+      "scope": "Completion function only; wait for real worldReady/network-idle on both map returns before review navigation or test teardown, with stronger free-map assertions. No error suppression or product edits.",
+      "approvalPath": "/workspace/artifacts/seven-factors-multilingual/qa/completion-method-approval.json",
+      "approvalSHA256": "d6c08b5ce8d58fc0b2edd8aa5da0f1028d535a897d12066ed08d7a73964536c4",
+      "independentReviewPath": "/workspace/artifacts/seven-factors-multilingual/review/completion-method-review.json",
+      "independentReviewSHA256": "c40826fa0af5a21e08a7eb829ee34265f600d6a3f828238f35aa5fd9156a885c",
+      "allCodeOutsideCompletionIdentical": true
+    },
+    "countMeaning": "Accepted scenario observations across explicitly bound cohorts; failed attempts remain preserved. Not unique manuscript pages or one uninterrupted browser execution.",
+    "cases": 46,
+    "reportedStates": 880,
+    "byKind": {
+      "AG-matrix": {
+        "cases": 8,
+        "states": 296
+      },
+      "native-matrix": {
+        "cases": 4,
+        "states": 148
+      },
+      "responsive": {
+        "cases": 12,
+        "states": 216
+      },
+      "native-responsive": {
+        "cases": 6,
+        "states": 108
+      },
+      "interaction": {
+        "cases": 2,
+        "states": 20
+      },
+      "wide-fallback": {
+        "cases": 4,
+        "states": 24
+      },
+      "layout-fallback": {
+        "cases": 1,
+        "states": 6
+      },
+      "late-decode-simulation": {
+        "cases": 2,
+        "states": 6
+      },
+      "lifecycle": {
+        "cases": 2,
+        "states": 12
+      },
+      "simulated-safe-area": {
+        "cases": 4,
+        "states": 36
+      },
+      "legitimate-completion": {
+        "cases": 1,
+        "states": 8
+      }
+    },
+    "actualMainMatrix": {
+      "cases": 8,
+      "states": 296,
+      "viewports": [
+        [
+          852,
+          393
+        ],
+        [
+          1180,
+          820
+        ]
+      ],
+      "dpr": [
+        3,
+        2
+      ],
+      "coverage": "All4languages,all37steps,actualNext taps. Unmodified app responses."
+    },
+    "native": {
+      "cases": 4,
+      "states": 148,
+      "coverage": "Hant/English all37steps at bothlandscape sizes."
+    },
+    "otherChecks": "Short852×320; phone/iPad portrait; same-DOM orientation; actual original timer advance/stop; complete source scroll and links; Pure/caption toggles; all37 actual reload positions; S11 six mask states and central lamp pixel proof; decode/layout failure fallback and stale-decode/hidden/pagehide lifecycle; separate safe-inset simulation.",
+    "unexpectedErrorPolicy": "No unexpected console/page/HTTP/request failures. Intentional exact resource aborts and simulated states separately classified; only proved pre-existing browser favicon404 may be isolated with exact URL/CDP evidence.",
+    "allContextsClosed": true,
+    "qaMethods": {
+      "lib.mjs": "c6219c45faa54ac21200c065de29a31ec74825b60405fa7873510be49ecef855",
+      "verify-seven.mjs": "f5f3776bf46e71faf5aaf7060c275cd33f4b3a2e97094349f1323ba9a06374bb",
+      "geometry.mjs": "545e1f38fa4302d6bfa37befe51d1459017b5e71dcb68222dfecd55c6680d281"
+    }
+  },
+  "staticChecks": {
+    "node --check seven-factors/book/book.js": {
+      "result": "pass",
+      "stdout": ""
+    },
+    "node --check seven-factors/book/i18n.js": {
+      "result": "pass",
+      "stdout": ""
+    },
+    "node --check game_antigravity/reader.js": {
+      "result": "pass",
+      "stdout": ""
+    },
+    "node --check game_antigravity/app.js": {
+      "result": "pass",
+      "stdout": ""
+    },
+    "python3 -B scripts/build-seo.py --check": {
+      "result": "pass",
+      "stdout": "2026-11-21-r2: 15 page heads / 15 sitemap URLs / robots / original Google file: OK"
+    },
+    "git diff --check": {
+      "result": "pass",
+      "stdout": ""
+    }
+  },
+  "preservation": {
+    "GoogleSHA256": "05359eab14af74d4d9e757d4c4c179ee57c1c455986e09c0bebbdee637f86225",
+    "protectedOriginalFiles": [
+      "seven-factors/book/book-data.js",
+      "seven-factors/book/panel-focus-data.js",
+      "seven-factors/assets/01.webp",
+      "seven-factors/assets/02.webp",
+      "seven-factors/assets/03.webp",
+      "seven-factors/assets/04.webp",
+      "seven-factors/assets/05.webp",
+      "seven-factors/assets/06.webp",
+      "seven-factors/assets/07.webp",
+      "seven-factors/assets/08.webp",
+      "seven-factors/assets/09.webp",
+      "seven-factors/assets/10.webp",
+      "seven-factors/assets/11.webp",
+      "seven-factors/assets/12.webp",
+      "seven-factors/assets/13.jpeg"
+    ],
+    "scope": "Only target book/new assets/metadata, four AG registration/hint/cache-reference files, AGENTS fixed-nav documentation and four handoff docs. Shared runtime, other13books, routes/story/storage/catalog, maps/models/music/old games/SEO preserved."
+  },
+  "historicalFindings": {
+    "allR1": {
+      "result": "fail-preserved",
+      "cases": 46,
+      "reachedStates": 523,
+      "passCases": 20,
+      "failCases": 26,
+      "reportSHA256": "ab2351c0d84ccccd6437f5801d1a48513f9e765cf6252652fd5c07c8f987bb83",
+      "corrections": "Actual lower creatures/paws, flowering rows/weed roots, crop-edge ripple and small plaque-to-animal contacts corrected; no semantic guard waivers. Earlier stops do not count as full coverage."
+    },
+    "allR2": {
+      "result": "fail-preserved",
+      "cases": 46,
+      "reachedStates": 864,
+      "passCases": 45,
+      "failCases": 1,
+      "reportSHA256": "b34f4927728c78d0d6368d5bdcb0946ea6143c38f6c00e4ed4607c5472592446",
+      "correction": "Previously unreached NativeEnglish852x320 S04 resting paws contacted attribution glyphs; only connected kitten/tail/mat moved. All other R2 cases passed; final R3 full cohort separately frozen."
+    },
+    "allR3": {
+      "result": "fail-preserved",
+      "cases": 46,
+      "assertionStatesReached": 880,
+      "passCases": 45,
+      "failCases": 1,
+      "reportSHA256": "61632ebd45513b4bf1131e5405f35e3f2f3c438fc588acbb6ccc7fe4c316156f",
+      "observedFailure": "One explore-80bpm.mp3 net::ERR_ABORTED in completion/review navigation or teardown; no assertion, page, console or HTTP failure. Original per-request phase timestamps unavailable, so no retroactive causal claim.",
+      "resolution": "Private completion test now waits for actual worldReady and network idle on return and asserts initialized free map before leaving/closing. Identical85productfiles;45 prior passing cases reused, reviewed completion-only method rerun supplies final8accepted states. No error suppression or game/audio changes."
+    },
+    "unchangedCompletionRetry": {
+      "result": "fail",
+      "states": 8,
+      "reportSHA256": "32eecc9acc4819112826c9d98eb34c1895d37352e6715841efa33a2ccbe5a5ab",
+      "observation": "Same sole MP3 cancellation; retained, excluded from accepted case set."
+    }
+  },
+  "renderedSourceFiles": {
+    "game_antigravity/app.js": "57bb300ec38bc7a8d47649b7137d6224c75b1a9aad76e2e9182ebc887212eef1",
+    "game_antigravity/audio-fx.js": "40e8f3d4c2b804b7767f7cd4d1e7aaf377161ef391cff73fbfe1fcf7f7133316",
+    "game_antigravity/city.html": "474a8b4ab3369b42eea9f9e5843cd3b0fdae4285e9a4999bee6ac87e6dc59772",
+    "game_antigravity/city.js": "d8b62fa388b8247d96da6e794f3418e3b96084a193f6cc558a6932f141d1f6df",
+    "game_antigravity/cutscenes.js": "bfb26050c4d1d3a102d927af924c25aacbe58c4d07d6f38b074aca6986d2b11f",
+    "game_antigravity/ending-presentation.css": "b784a09d2af561c68a9cf8d022aeb359703b82666c9fc81718419d9d6c637df6",
+    "game_antigravity/index.html": "04f69b56a4471054992fc300093bfd57b487024c94eb7b4f8ac5d92fc8ac698e",
+    "game_antigravity/prefs.js": "ed634162a4cd4438bc958fcb156e106002152a474fb5bda1c070410456eb17ee",
+    "game_antigravity/reader.css": "981fde3712df29805902eab7a31b88cf60b1c33cea0b0b1f31fd851e497b6a8b",
+    "game_antigravity/reader.html": "2c5e85f728b8fe30a12b609134b775d400d5f51ce6f58e3fe78b26adeca5240c",
+    "game_antigravity/reader.js": "da9b955ed335fbc5c6bb1fc3ec895f3fcd1999422c4595f8ad3816d895526151",
+    "game_antigravity/shelf.html": "a9335c026a5cd8414c87283d52540d134e37ac72c3bec6e3b2e60d23a0d0e6d5",
+    "game_antigravity/shelf.js": "bc0a63601c7eb3859292354a896910377d22b6e593785b65fe1e1ae2e8100e4a",
+    "game_antigravity/story-overlay.js": "0bd9123aa0b627b6c826c302edd7a74c3950ebda886333448e22c005d445e4ba",
+    "game_antigravity/story-stage.css": "aa1e0364897159b5d626235cd255cf4985e0529427411990d2384d18729cf4a0",
+    "game_antigravity/story-stage.js": "628332f5adff390f9633177dd790d4257ad4ff5d51778a683c1b933284782773",
+    "game_antigravity/storybook-models.js": "01a40d48881086e892fbf554457782adfbdd8b176c571620fef9dececec7e580",
+    "game_antigravity/styles.css": "1b4b88604ae869452129c4a5d1020dd2f9998cd550b71f6690fa965e52278c49",
+    "game_antigravity/terrain-patch.js": "12f040b95bbfb644d05d007e8a7727ed6cec46d5f8168a4ed223f7308ecd696d",
+    "game_antigravity/traveller.js": "fce1c8e5f2cc176ff03ba11c726d7eb2402eccdf7c74ed82c51b55752900cfda",
+    "game_antigravity/webp-accel.js": "a1f24a3eb337c39139d35f756223e8bbd38fba1b3c505b99064783195ab7d2b3",
+    "game_antigravity/world.js": "9c3c0a349349bde64dbae04fa82809a92ad84fcdbbcb47eff8b8d09f084aa4a7",
+    "googlee0c995331ec518ae.html": "05359eab14af74d4d9e757d4c4c179ee57c1c455986e09c0bebbdee637f86225",
+    "picture-panel-focus.css": "c163c926cea647699b3df7687cbe3fcd28695d88b603f27a203769a1acdd3bca",
+    "picture-panel-focus.js": "d09baa9cb8d321b619583a69e774dbcdb82925bef45fc1d5c5286bc2553057a6",
+    "play/collection/catalog.js": "a2c7bcc11cb7a724765be18f08a0443614bd724945b421fbb7d2dfeda5d1dab4",
+    "play/collection/migrations.js": "6e549c798eec2a9e11c46c75af18e1f6e686db64b636e26cb2df4dd395f0d982",
+    "play/collection/reader-bridge.js": "08ab171d912632fddffbd16caef910e255754e1411a2e1131449d813c465144e",
+    "play/collection/reader.css": "3e4f037042c4d5c2e67940370849cbf036d747ac7de0fc1ebb4c0529b6c0dc55",
+    "play/collection/shelf-text.js": "ebb6341030da55e1323ce3319ea66e6cf3345378012d7aa53335795bd013facb",
+    "play/collection/store.js": "af22d27cbe104fe4e0b8dc613c590d8891a37814d315142769fe90bebfb9c82e",
+    "play/journey/entry.js": "8e9aad87549e6523ca7faef6290a69f353b2d9eefd73768adc3da5a8d847ea23",
+    "play/journey/index.html": "76ef7b2815a4b76101751a81bad379b1c266702e1629ce9784af82fe6956bc3b",
+    "play/journey/journey.css": "82784ed79f3869d4af36bd5d1b5fae181f75caaed51ac112356feca7c44bb4db",
+    "play/journey/journey.js": "3a1935a4c3293a7da23333fa21cd4f695c287c7f8a938a249e8eb1dd0e7e728e",
+    "play/journey/routing.js": "8c02b9a55527770fffc079dc4f60910ece2036ea5e3767738bf06e4a433af6df",
+    "play/story/completion-receipt.js": "ca4655c3ef6cbd79e9c16a17f9c7839d16235550503b8bc21bd711b599f71421",
+    "play/story/data.js": "5b77a5099dabf21e28240f3410e75800e8b3d6d825ccc51008f763561dc74826",
+    "play/story/dialogue.css": "5aad2531344c14278d593534fa98dcf96a557e14bf81104b6e19c0e7236480b5",
+    "play/story/dialogue.js": "21597efd64ad1a9f34b3e9740f9a460111b88935de69e594adf5c74ea69dcb2a",
+    "play/story/doubt-stage.css": "451e2d71913688b8b61a0610adbc0782bd7aab807dacd19fa73aaa072b2f6fd0",
+    "play/story/doubt-stage.js": "9ef1cce5dec3a1ce30531c5c7fff164d048def2ba41b22c5235282db0f241116",
+    "play/story/flow.js": "cecf44b0752ac2371f6f3e193c361581bf1a00ce69b460efc44d1a9ab56f60e9",
+    "play/story/handoff.js": "4dbab7fa341520977e4be6638b8da2d81442023d889eeab8f4a8b62b3e6f1aaa",
+    "play/story/pending.js": "3835270982aabc881ec59de620e0fb3351110394a0cf06934a00020f9d8f1e9f",
+    "play/story/store.js": "4ba829c9a868173c54fc0182fa32e276b8c15f3f7b64ef66ccaab1236ed542c3",
+    "reader-controls.css": "e9ddec6a1ed1c15c323bdcbfc0ef5398298a2918bbf9d4a8985bf84304d8699e",
+    "reader-layout.js": "f985bff311cdd3a6cb789965ae8f35fd8ee540ab32dc49227397c5e39f51cacb",
+    "reader-restart.js": "e641e13609324f3192f6fe97d7901375d375c7abb137fe322506bb0198f8bda1",
+    "seven-factors/assets/01.webp": "d55e4039907d30b4e6c489774ff513151440882083767c56c54e28fc8b8e5b71",
+    "seven-factors/assets/02.webp": "03ce8b915d26a7ecdb9ce35da3e0e84e3755c2eeb1b3b128759a34bdee1dea0a",
+    "seven-factors/assets/03.webp": "c1babbbc1265e717463d7b9c87500a743902979421a20105f5fb6031a595d1ab",
+    "seven-factors/assets/04.webp": "17cbca01b556f43640ba1ed9299c330e9f57e6708e69f0a846b5eb5fc9ca53b5",
+    "seven-factors/assets/05.webp": "3b9d0534ed02bd36924386514cb22a02770d4e4ed459f6e05f2987c69fdf39db",
+    "seven-factors/assets/06.webp": "bbd87056bda0f162ef62919e8a5fb677f9e44e8ba6e84b6933c678458f9c6270",
+    "seven-factors/assets/07.webp": "1e592f5645a2691657064dcbe1496e9f074655ee9db0da0d32e73e87d1c821b3",
+    "seven-factors/assets/08.webp": "7ebe8f0ec21fab423dd1a2279a71b9b0f47b4d4a2f9a02926474d8dec324a665",
+    "seven-factors/assets/09.webp": "f930e1e0cc89a4b1ca61321945775a40feee7114275d9bf2ecd6829d8e15000d",
+    "seven-factors/assets/10.webp": "5ffa08b79b1e96755f28c6311a2e40de8f2553e01d91a9a1fabc52fb436f03b9",
+    "seven-factors/assets/11.webp": "42df54718fe2bc0ac714654cf628070b987aac5c91519d5c93449dc15177b97e",
+    "seven-factors/assets/12.webp": "0f2719034e01ec879e6af050db5ae1ea1e8714dcb7af85a5785a09d82fcdd66e",
+    "seven-factors/assets/13.jpeg": "4ee97b8a294eb0b38f41636a793917d8c74404a10cf266fa3c34818acec1a695",
+    "seven-factors/book/art-layout.json": "6b7500e9f15a8aa67b00cbed7ff3fab13fd0a3242ec78bee002e118c71bf0110",
+    "seven-factors/book/artwork-provenance.json": "7c82669a8d645678262b8ffc6fa629f2e1e4300b368605aa75cc5fc86aaa478a",
+    "seven-factors/book/book-data.js": "136dc707236dedc0e3a3a022c1df702d7bcbbc7e577eae41fad3b5788c3805cc",
+    "seven-factors/book/book.css": "a6d1aa25bfc553da2b060e3c0d980d44328dba9f17194b1a41df39cff6d78782",
+    "seven-factors/book/book.js": "5291e20f78439211fe9e65e734281ec1133cb98b68e3bdfaab0855a0fc581d77",
+    "seven-factors/book/i18n.js": "3d2dbacbc27f6c02757523edda79bdf98f8a99a0e918fd907be3893dd80fa80f",
+    "seven-factors/book/images/wide/S01-wide.jpg": "58e4e661141d646060ef4885657fd57a6d412327b56ee537f48ff8ecda0e2d9f",
+    "seven-factors/book/images/wide/S02-wide.jpg": "6868c4d4f3c693d4a9f6c11bcf17a0af158b479b23d51966df7d0f14087e1068",
+    "seven-factors/book/images/wide/S03-wide.jpg": "25a7c632a88ab8c0e95b639c724fd99d2b50bb6313c6e7e7d2760a17ba7fd0b2",
+    "seven-factors/book/images/wide/S04-wide.jpg": "eec4e8b0db7c0c3826e499f8e30418bfcae2067eff93aad4bdc4cd485dae8d21",
+    "seven-factors/book/images/wide/S05-wide.jpg": "8b5894bf89f9d6802d913bf1a8f1fb92034faad9dabe73ae7a8dff2d4e72d8d4",
+    "seven-factors/book/images/wide/S06-wide.jpg": "dc6f92b9f6c57ed387a7ec5ae0a38e8d2bc51b495127087c15f97649432d8eab",
+    "seven-factors/book/images/wide/S07-wide.jpg": "c4b0fcbfc369a4507ae77c46b941fd0b87533fa50024e5ce21b21093b4259b50",
+    "seven-factors/book/images/wide/S08-wide.jpg": "18dd8ead662af543dfae4b4e855f8be0d86d995916cdc593131654727bab52f4",
+    "seven-factors/book/images/wide/S09-wide.jpg": "d45aa2794e6d1557fbb5e7bbeede37b10059ab3d620dd7152ba935bed277d13c",
+    "seven-factors/book/images/wide/S10-wide.jpg": "1f5042f8a2991990130a8d055b42b722a9ed25008f70b8b064318dba7bc556f1",
+    "seven-factors/book/images/wide/S11-wide.jpg": "facbe34b4853a35f80508cca1dbfa6b0b5e816a6457c38eda155baa5a32d1efe",
+    "seven-factors/book/images/wide/S12-wide.jpg": "c0fb6e2009613e47f9fd0993032322ddc4c3636f2bdfb837125b5462ab5a7a16",
+    "seven-factors/book/index.html": "e9f4f7acbe68420ffad9a15a22e9afccf305351dc06363ec2d39b6c9583b3cdd",
+    "seven-factors/book/panel-focus-data.js": "db13784dd964c60fce38683d56d080d362e0347e906b6e21823b24218541a657",
+    "seven-factors/book/sources.json": "1a188b0995601192840c64ebb76db7e5ace4646b8af420d05e65fc5bac11eca8",
+    "seven-factors/guide.css": "acf065ad8f78be123020c318def9cb850c22dff7fe26f0e648a2f27e9d2d227e",
+    "seven-factors/index.html": "dbc8132d638dda34214a738ce967c91c5830500b8ede3ada865c69fe051c6edb"
+  },
+  "limitations": [
+    "Headless Chromium touch/DPR/safe-area simulation; no physical iPhone/iPad Safari or installed-App test.",
+    "Provider links/actual source text verified through official repositories; a proxy403 is not proof of missing source.",
+    "Normal-TLS exact merged Pages bytes and live four-language actions are a separate publication step recorded on the release PR; not implied by local acceptance.",
+    "Private artifact paths/hashes are provenance references, not public downloadable evidence."
+  ],
+  "independentReviews": [
+    {
+      "scope": "Original content and source audit",
+      "privateReceipt": "review/content-source-review.json",
+      "SHA256": "640e54d89a60fa6fde58844e9562d84caa3bbba956dea82cf7a9cfef687549c2",
+      "evidenceAccess": "Private provenance reference, not a publicdownloadlink."
+    },
+    {
+      "scope": "Preserved English soft breaks",
+      "privateReceipt": "review/held-source-r2-review.json",
+      "SHA256": "a501a0687376360874769100e0e30415292e39a8fabab199a74afd4c40f71a65",
+      "evidenceAccess": "Private provenance reference, not a publicdownloadlink."
+    },
+    {
+      "scope": "Japanese S03 full term and pronunciation",
+      "privateReceipt": "review/source-ruby-delta-review.json",
+      "SHA256": "1b5b9ad0bd690fcc2fae8bce25ebc6be57849578644ae205330146bdfafa8120",
+      "evidenceAccess": "Private provenance reference, not a publicdownloadlink."
+    },
+    {
+      "scope": "Original QA methods",
+      "privateReceipt": "review/qa-method-static-review.json",
+      "SHA256": "c7c9473b38c7cdd4a83c84dbe4c841c879bdbde4f970f999561df8fa80c00cc1",
+      "evidenceAccess": "Private provenance reference, not a publicdownloadlink."
+    },
+    {
+      "scope": "Runtime/static protected scope before acceptance",
+      "privateReceipt": "review/preliminary-final-R2-scope-review.json",
+      "SHA256": "8e52b0292e17ac26f25e5916e3057bfc26ba0f2a2d08bc306a8079e620400b7d",
+      "evidenceAccess": "Private provenance reference, not a publicdownloadlink."
+    },
+    {
+      "scope": "Twelve art delivery/source chains",
+      "privateReceipt": "review/final-provenance-review.json",
+      "SHA256": "c76636167e60c1178ec5acab1501825423617d739a14d5d801d6115b1ddfcf59",
+      "evidenceAccess": "Private provenance reference, not a publicdownloadlink."
+    },
+    {
+      "scope": "S04-only art followup",
+      "privateReceipt": "review/S04-provenance-delta-review.json",
+      "SHA256": "1cd04d98f55935d0dcff55cfcbfdbe0c719e6dd36df879dd73eaff3659eab0d8",
+      "evidenceAccess": "Private provenance reference, not a publicdownloadlink."
+    },
+    {
+      "scope": "Completion readiness method revision",
+      "privateReceipt": "review/completion-method-review.json",
+      "SHA256": "c40826fa0af5a21e08a7eb829ee34265f600d6a3f828238f35aa5fd9156a885c",
+      "evidenceAccess": "Private provenance reference, not a publicdownloadlink."
+    }
+  ],
+  "additionalFocusedArtAcceptance": {
+    "S04AndNativeEnglishShort": {
+      "actualS04States": 24,
+      "actualNativeENShortSteps": 37,
+      "trustedNextTaps": 36,
+      "privateReport": "art/layout-r3-S04-and-native-short.json",
+      "reportSHA256": "023f7cd6a0f739bf0e984802f25284e19910b20ea6dfdbe8b4e006f0171d2e39",
+      "receiptSHA256": "5bfc995e12e431afc39e62148830cca6d6333cdc4271b3a0325e4d8db1cef179",
+      "sameFinalArtworkLayoutSHA256": "6b7500e9f15a8aa67b00cbed7ff3fab13fd0a3242ec78bee002e118c71bf0110",
+      "scope": "Separate authoring preflight, excluded from final880acceptedcount."
+    }
+  }
+}
