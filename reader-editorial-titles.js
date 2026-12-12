@@ -26,8 +26,17 @@
     '閱讀說明', '阅读说明', 'Reading note', 'Reading Notes',
     '読むにあたって', '読書の手引き', '読書案内',
   ]);
+  // These four closing notes repeat a generic basis heading above their
+  // editorial paragraphs. Actual source lists and practice-summary sections
+  // keep their own headings.
+  const basisNoteBooks = new Set(['iddhipada', 'four-jhanas', 'five-roots-powers', 'seven-factors']);
+  const basisSectionTitles = new Set([
+    '經典依據', '经典依据', 'Scriptural Basis', 'Scriptural Sources', 'Scriptural basis',
+    '経典のよりどころ', '経典について', '経典の根拠',
+  ]);
   const ownedText = new Map();
   const hiddenTitles = new Map();
+  const hiddenBasisTitles = new Map();
   let observer = null, parentObserver = null, style = null, frame = 0;
 
   function language() {
@@ -60,17 +69,17 @@
     const original = originalText(element), prefix = original.match(sceneNumber)?.[0] || '';
     return prefix + value;
   }
-  function hideIntroTitle(element, wanted) {
+  function hideTitle(element, wanted, entries = hiddenTitles, attribute = 'data-reader-editorial-intro-hidden') {
     wanted.add(element);
-    if (!hiddenTitles.has(element)) hiddenTitles.set(element, element.getAttribute('data-reader-editorial-intro-hidden'));
-    if (!element.hasAttribute('data-reader-editorial-intro-hidden')) element.setAttribute('data-reader-editorial-intro-hidden', '');
+    if (!entries.has(element)) entries.set(element, element.getAttribute(attribute));
+    if (!element.hasAttribute(attribute)) element.setAttribute(attribute, '');
   }
-  function releaseHiddenExcept(wanted) {
-    for (const [element, original] of hiddenTitles) {
+  function releaseHiddenExcept(wanted, entries = hiddenTitles, attribute = 'data-reader-editorial-intro-hidden') {
+    for (const [element, original] of entries) {
       if (wanted.has(element) && element.isConnected) continue;
-      if (original === null) element.removeAttribute('data-reader-editorial-intro-hidden');
-      else element.setAttribute('data-reader-editorial-intro-hidden', original);
-      hiddenTitles.delete(element);
+      if (original === null) element.removeAttribute(attribute);
+      else element.setAttribute(attribute, original);
+      entries.delete(element);
     }
   }
   function pureArt() {
@@ -82,7 +91,7 @@
     const page = document.querySelector('.page'), select = document.getElementById('page-select');
     const progress = document.getElementById('position-text')?.textContent.match(/(\d+)\s*\/\s*(\d+)/);
     if (!page || !select || !progress) return;
-    const wanted = new Set(), hidden = new Set(), title = document.getElementById('page-title');
+    const wanted = new Set(), hidden = new Set(), hiddenBasis = new Set(), title = document.getElementById('page-title');
     const last = Number(progress[1]) === Number(progress[2]), label = notes[language()];
 
     if (introBooks.has(book) && select.options.length) {
@@ -96,7 +105,7 @@
         const originalTitle = originalText(title), description = originalTitle.replace(introMarker, '');
         if (description !== originalTitle && description.trim()) {
           writeText(title, description, wanted);
-          if (!pureArt()) hideIntroTitle(title, hidden);
+          if (!pureArt()) hideTitle(title, hidden);
         }
       }
     }
@@ -116,8 +125,16 @@
         }
       }
     }
+    if (last && page.matches('.afterword-scene') && basisNoteBooks.has(book)) {
+      for (const heading of page.querySelectorAll('#summary-text > section:not(.editorial-sources) > h3:first-child')) {
+        if (basisSectionTitles.has(originalText(heading).trim()) && heading.parentElement.querySelector(':scope > p')) {
+          hideTitle(heading, hiddenBasis, hiddenBasisTitles, 'data-reader-editorial-basis-hidden');
+        }
+      }
+    }
     releaseExcept(wanted);
     releaseHiddenExcept(hidden);
+    releaseHiddenExcept(hiddenBasis, hiddenBasisTitles, 'data-reader-editorial-basis-hidden');
   }
   function schedule() {
     if (!frame) frame = requestAnimationFrame(refresh);
@@ -131,6 +148,7 @@
     frame = 0;
     releaseExcept(new Set());
     releaseHiddenExcept(new Set());
+    releaseHiddenExcept(new Set(), hiddenBasisTitles, 'data-reader-editorial-basis-hidden');
     style?.remove();
     style = null;
   }
@@ -141,7 +159,7 @@
     if (!page || !select || !progress) return;
     // The descriptive heading remains available to assistive technology.
     style = document.createElement('style');
-    style.textContent = '[data-reader-editorial-intro-hidden]{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;clip-path:inset(50%)!important;white-space:nowrap!important;border:0!important}';
+    style.textContent = '[data-reader-editorial-intro-hidden]{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;clip-path:inset(50%)!important;white-space:nowrap!important;border:0!important}[data-reader-editorial-basis-hidden]{display:none!important}';
     document.head.append(style);
     observer = new MutationObserver(schedule);
     observer.observe(page, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ['class', 'data-scene', 'data-paragraph'] });

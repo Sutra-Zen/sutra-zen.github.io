@@ -449,39 +449,21 @@ function syncResponsiveHintFlow(){layoutArtwork();}
 
 // When a translated narration is physically taller than the room above the
 // upper teaching labels, use the existing scrollable caption at full size.
-const ownedCaptionStyles=new Map();let ownedCaptionElement=null,ownedCaptionHadStyle=false,ownedCaptionMode='',observedCaptionCue='',ownedCaptionCue='',ownedCaptionScroll=0,ownedCaptionLaneKey='',ownedCaptionTabindex=null;
+const ownedCaptionStyles=new Map();let ownedCaptionElement=null,ownedCaptionHadStyle=false,ownedCaptionMode='',observedCaptionCue='',ownedCaptionCue='',ownedCaptionScroll=0,ownedCaptionTabindex=null;
 function ownedCaptionKeydown(event){if(event.currentTarget===ownedCaptionElement&&['PageUp','PageDown'].includes(event.key))event.stopPropagation();}
 function restoreOwnedCaptionViewport(){
  if(ownedCaptionElement)for(const[name,saved]of ownedCaptionStyles){if(saved.value)ownedCaptionElement.style.setProperty(name,saved.value,saved.priority);else ownedCaptionElement.style.removeProperty(name);}
  if(ownedCaptionElement){ownedCaptionElement.removeEventListener('keydown',ownedCaptionKeydown);if(ownedCaptionTabindex?.present)ownedCaptionElement.setAttribute('tabindex',ownedCaptionTabindex.value);else ownedCaptionElement.removeAttribute('tabindex');}
  if(ownedCaptionElement)ownedCaptionElement.scrollTop=ownedCaptionCue===String(current)?ownedCaptionScroll:0;
- if(ownedCaptionElement&&!ownedCaptionHadStyle&&!ownedCaptionElement.style.length)ownedCaptionElement.removeAttribute('style');ownedCaptionStyles.clear();ownedCaptionElement=null;ownedCaptionMode='';ownedCaptionCue='';ownedCaptionLaneKey='';ownedCaptionTabindex=null;
+ if(ownedCaptionElement&&!ownedCaptionHadStyle&&!ownedCaptionElement.style.length)ownedCaptionElement.removeAttribute('style');ownedCaptionStyles.clear();ownedCaptionElement=null;ownedCaptionMode='';ownedCaptionCue='';ownedCaptionTabindex=null;
 }
 function ownCaptionViewport(host,mode){
  if(ownedCaptionElement&&(ownedCaptionElement!==host||ownedCaptionMode!==mode))restoreOwnedCaptionViewport();
  if(!ownedCaptionElement){ownedCaptionElement=host;ownedCaptionHadStyle=host.hasAttribute('style');ownedCaptionCue=String(current);ownedCaptionScroll=host.scrollTop;ownedCaptionTabindex={present:host.hasAttribute('tabindex'),value:host.getAttribute('tabindex')};host.setAttribute('tabindex','0');host.addEventListener('keydown',ownedCaptionKeydown);for(const name of['position','left','right','top','width','margin','max-height','overflow-y','overscroll-behavior'])ownedCaptionStyles.set(name,{value:host.style.getPropertyValue(name),priority:host.style.getPropertyPriority(name)});}ownedCaptionMode=mode;
 }
-function syncHindranceCaptionLane(parentDocument,host){
- const active=parentDocument.body.dataset.pure!=='true'&&innerWidth>innerHeight&&scenePanel.classList.contains('has-wide-art')&&!wideArt.hidden;
- if(!active||!host?.getClientRects().length){restoreOwnedCaptionViewport();return;}
- const laneKey=[current,innerWidth,innerHeight,activeLang,host.textContent].join('|');if(ownedCaptionMode==='hindrance-quiet-upper-lane'&&ownedCaptionLaneKey!==laneKey)restoreOwnedCaptionViewport();
- const band=parentDocument.getElementById('ag-caption-band'),back=parentDocument.getElementById('ag-reader-back'),sloth=i18n.getArtworkGuards?.('S03')?.sleepySloth;if(!band||!back?.getClientRects().length||!sloth){restoreOwnedCaptionViewport();return;}
- const frame=window.frameElement.getBoundingClientRect(),wide=wideArt.getBoundingClientRect(),bandStyle=parent.getComputedStyle(band),style=parent.getComputedStyle(host),bodyStyle=parent.getComputedStyle(host.querySelector('p')||host),line=parseFloat(bodyStyle.lineHeight)||parseFloat(bodyStyle.fontSize)*1.4;
- const left=back.getBoundingClientRect().right+8,right=frame.left+wide.left+sloth[0]/100*wide.width-8,top=band.getBoundingClientRect().top+(parseFloat(bandStyle.paddingTop)||0),padding=(parseFloat(style.paddingTop)||0)+(parseFloat(style.paddingBottom)||0),border=(parseFloat(style.borderTopWidth)||0)+(parseFloat(style.borderBottomWidth)||0),height=line+(style.boxSizing==='border-box'?padding+border:0);
- if(right<=left||!Number.isFinite(height)){restoreOwnedCaptionViewport();return;}
- if(innerHeight>520&&!(ownedCaptionMode==='hindrance-quiet-upper-lane'&&ownedCaptionLaneKey===laneKey)){
-  const box=host.getBoundingClientRect(),sleepy={left:frame.left+wide.left+sloth[0]/100*wide.width,top:frame.top+wide.top+sloth[1]/100*wide.height};sleepy.right=sleepy.left+sloth[2]/100*wide.width;sleepy.bottom=sleepy.top+sloth[3]/100*wide.height;
-  const pieces=[],walker=parentDocument.createTreeWalker(host,NodeFilter.SHOW_TEXT);while(walker.nextNode()){if(!walker.currentNode.data.trim())continue;const range=parentDocument.createRange();range.selectNodeContents(walker.currentNode);for(const r of range.getClientRects())if(r.width&&r.height&&r.bottom>box.top&&r.top<box.bottom)pieces.push(r);}
-  const firstTop=Math.min(...pieces.map(r=>r.top)),touches=pieces.some(r=>r.top>firstTop+line*.5&&Math.min(r.right,sleepy.right)>Math.max(r.left,sleepy.left)&&Math.min(r.bottom,sleepy.bottom)>Math.max(r.top,sleepy.top));if(!touches){restoreOwnedCaptionViewport();return;}
- }
- ownCaptionViewport(host,'hindrance-quiet-upper-lane');ownedCaptionLaneKey=laneKey;
- // The complete current cue keeps its natural height; a one-line viewport
- // made the remaining narration look missing in landscape.
- const values={'position':'fixed','left':left.toFixed(3)+'px','right':'auto','top':top.toFixed(3)+'px','width':(right-left).toFixed(3)+'px','margin':'0px','max-height':'none','overflow-y':'auto','overscroll-behavior':'contain'};for(const[name,value]of Object.entries(values))if(host.style.getPropertyValue(name)!==value)host.style.setProperty(name,value);
-}
 function syncOwnedCaptionViewport(){
  let parentDocument;try{if(window.parent===window)return;parentDocument=window.parent.document;}catch{return;}
- const host=parentDocument.getElementById('ag-caption-content'),cue=String(current),canOwn=['S03','S08'].includes(pages[current]?.scene)||(['en','ja'].includes(activeLang)&&['S04','S05','S06','S07','S10'].includes(pages[current]?.scene));if(observedCaptionCue!==cue){if(ownedCaptionElement&&ownedCaptionCue!==cue)restoreOwnedCaptionViewport();if(host&&canOwn)host.scrollTop=0;observedCaptionCue=cue;}if(pages[current]?.scene==='S03'){syncHindranceCaptionLane(parentDocument,host);return;}if(ownedCaptionMode==='hindrance-quiet-upper-lane')restoreOwnedCaptionViewport();
+ const host=parentDocument.getElementById('ag-caption-content'),cue=String(current),canOwn=['S03','S08'].includes(pages[current]?.scene)||(['en','ja'].includes(activeLang)&&['S04','S05','S06','S07','S10'].includes(pages[current]?.scene));if(observedCaptionCue!==cue){if(ownedCaptionElement&&ownedCaptionCue!==cue)restoreOwnedCaptionViewport();if(host&&canOwn)host.scrollTop=0;observedCaptionCue=cue;}if(pages[current]?.scene==='S03'){restoreOwnedCaptionViewport();return;}
  const affected=parentDocument.body.dataset.pure!=='true'&&(pages[current]?.scene==='S08'||['en','ja'].includes(activeLang))&&innerWidth>innerHeight&&['S04','S05','S06','S07','S08','S10'].includes(pages[current]?.scene)&&scenePanel.classList.contains('has-wide-art')&&!wideArt.hidden;
  if(!affected||!host||!host.getClientRects().length){restoreOwnedCaptionViewport();return;}
  const labels=[...artSceneLabels.children].filter(e=>e.getClientRects().length);if(!labels.length){restoreOwnedCaptionViewport();return;}

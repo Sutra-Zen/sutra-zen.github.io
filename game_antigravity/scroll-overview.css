@@ -9,12 +9,12 @@
   overflow: hidden;
   border: 0;
   border-radius: 7px;
-  background-color: #ead4a8;
+  background-color: transparent;
   background-image: var(--ag-scroll-paper);
   background-repeat: no-repeat;
   background-position: center;
   background-size: 100% 100%;
-  box-shadow: 0 5px 18px #281a0b38;
+  box-shadow: none;
 }
 
 .continuous-world .ag-overview__canvas.ag-scroll-overview,

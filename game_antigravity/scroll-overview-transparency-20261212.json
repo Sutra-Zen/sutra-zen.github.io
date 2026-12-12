@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-12",
+  "scope": "Remove white exterior from existing scroll background; map SVG, destinations and pin positions unchanged. Old artwork retained.",
+  "method": "image_gen reference edit; whole-frame ImageMagick resize to original placement dimensions.",
+  "reference": {
+    "path": "game_antigravity/assets/scroll-overview-paper.png",
+    "sha256": "3d167fe5f2b006ce4887f039fbbb944da0c0915ae8cc6b04a45684f4c4e8162d",
+    "size": [
+      2612,
+      1080
+    ]
+  },
+  "native": {
+    "filename": "exec-582a9ba2-5075-4162-9e83-9c756c2b9774.png",
+    "sha256": "55f71bb1fc3f6f9cb47d25f6e21c1673626619dbc703a016382b28e6d581836f",
+    "size": [
+      1951,
+      806
+    ]
+  },
+  "delivery": {
+    "path": "game_antigravity/assets/scroll-overview-paper-transparent-v2.png",
+    "sha256": "f427778611cf1790e4b32c2eb0eb1ca94c8fbf93dc7ee9de08e46aa89a1faaf1",
+    "size": [
+      2612,
+      1080
+    ],
+    "format": "RGBA PNG",
+    "command": "convert native -resize '2612x1080!' -define png:color-type=6 delivery"
+  },
+  "alpha": "Genuine transparent exterior. Generated paper interior has soft near-opaque alpha (mostly 252/255), not uniformly 255; no claim of pixel-identical interior.",
+  "verification": {
+    "phone": [
+      852,
+      393
+    ],
+    "ipad": [
+      1180,
+      820
+    ],
+    "same33DOMPinsAndPositions": true,
+    "actualScreenshotExteriorDark": true,
+    "scope": "isolated existing canonical overview fixture using current real JS/CSS/PNG; not a complete game acceptance",
+    "laterAuthorCorrection": "Actual game overview now hides redundant faculties_overview and remaps its selection to faith-root-power;32 visible pins. Earlier isolated33-pin paper test is retained as component-only evidence."
+  },
+  "originalFilesDeleted": false,
+  "generationPrompt": "Edit the provided antique parchment scroll asset. Background removal only: make ONLY the pure/near-white exterior around the parchment and wooden rollers fully transparent, including irregular tiny white gaps outside the ragged paper edges. Preserve the complete golden tan paper, its subtle hand-painted texture, the thin ornamental rectangle and corner motifs, both wooden rollers, their shapes, all warm colors and the exact ultra-wide 2.42:1 composition and edge registration. The parchment interior MUST remain fully opaque. Do not draw any map, letters, icons, new decorations or a replacement background. Do not crop, zoom, recompose, blur, whiten or paint over the paper. The output must be a clean RGBA PNG cutout with genuine alpha=0 outside the complete existing scroll silhouette, no white fringe or white matte, suitable on a dark navy webpage."
+}

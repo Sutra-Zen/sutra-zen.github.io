@@ -14,7 +14,7 @@ import { BOOK_FLOWS, ENDING_EVENTS, ENDING_TRIGGER_ID } from '../play/story/hand
 import { STORY_ACTORS, STORY_SCENES, canonicalStoryId } from '../play/story/data.js?v=reader-corrections-20261212-1';
 import { initializeStoryDialogue } from '../play/story/dialogue.js?v=reader-corrections-20261212-1';
 import { initializeDoubtStage } from '../play/story/doubt-stage.js?v=joy-walk-game-1';
-import { initializeJourneyEnding } from '../play/ending/ending.js?v=joy-walk-game-1';
+import { initializeJourneyEnding } from '../play/ending/ending.js?v=music-ending-20261212-1';
 import { consumeFirstCompletionReceipt } from '../play/story/completion-receipt.js?v=joy-walk-game-1';
 import { compactCompletionFeedback } from '../play/worldmap-v4/completion-feedback.js?v=joy-walk-game-1';
 import { createStoryStage, warmStoryStageAssets } from './story-stage.js?v=reader-corrections-20261212-1';

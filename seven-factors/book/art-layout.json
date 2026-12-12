@@ -359,25 +359,19 @@
       "scene": "S03",
       "text": "惛沉",
       "box": [
-        49.4,
-        36.5,
+        43,
+        9.5,
         14,
         12
       ],
       "kind": "html-teaching",
-      "source": "Original full teaching term and font retained; the label sits below its matching hindrance, clear of the kitten and shared reading controls.",
+      "source": "Original full teaching term and font retained; the label is centered above the sloth, between it and the upper narration. A small overlap with the top of the sloth is explicitly permitted by the author.",
       "languages": {
         "en": {
           "fontSizeCqw": 2.5
         },
         "ja": {
-          "fontSizeCqw": 3.2,
-          "box": [
-            54.5,
-            35.5,
-            3,
-            18
-          ]
+          "fontSizeCqw": 3.2
         },
         "zh-Hant": {},
         "zh-Hans": {}
@@ -728,6 +722,7 @@
       "id": "S03-sloth-hindrance",
       "scene": "S03",
       "kind": "hindrance-creature",
+      "allowedLabels": ["S03-2"],
       "polygon": [[45.712,24.537],[45.904,22.5],[46.669,20.37],[47.588,19.167],[48.622,18.241],[49.847,17.87],[50.689,18.796],[51.378,20.37],[51.914,21.019],[52.871,21.759],[53.675,23.796],[54.173,26.019],[54.364,28.796],[54.173,31.574],[53.599,33.333],[52.757,34.63],[51.723,35.463],[50.536,35.648],[49.273,35.0],[48.201,34.352],[46.861,33.241],[46.248,32.037],[45.789,30.556],[45.597,28.796],[45.827,27.222]]
     },
     {

@@ -17,12 +17,12 @@ import { getLiveWorldProgress } from '../game25D/world/progression.js?v=title-no
 import { REGIONAL_LANDMARKS } from '../game25D/regions.js?v=title-north-books-1';
 import { CONTINUOUS_SCENE as C, REGION_IDS, sourceToAtlas } from '../game25D/continuous/layout.js?v=continuous-world-1';
 import { createContinuousTerrain } from '../game25D/continuous/terrain.js?v=title-north-books-1';
-import { createAntigravityTerrain } from './terrain-patch.js?v=boat-bridge-20261212-1';
+import { createAntigravityTerrain } from './terrain-patch.js?v=music-ending-20261212-1';
 import { resolveAcceleratedUrl } from './webp-accel.js';
 import { createContinuousNavigation } from '../game25D/continuous/navigation.js?v=title-north-books-1';
 import { createStorybookTraveller } from './traveller.js';
 import { mountContinuousArtwork } from '../game25D/continuous/artwork.js?v=title-north-books-1';
-import { createScrollOverview } from './scroll-overview.js?v=parchment-overview-20261212-1';
+import { createScrollOverview } from './scroll-overview.js?v=music-ending-20261212-1';
 import { migrateNorthseaPosition } from '../game25D/northsea/position-migration.js?v=northern-sea-row-2';
 import { getArrivalRegionYaw, getSavedRegionYaw } from '../game25D/arrival-facing.js?v=region-continuity-1';
 import { NORTHSEA_CHART } from '../game25D/northsea/layout.js?v=northern-sea-row-2';
@@ -37,7 +37,7 @@ import { loadPrefs } from './prefs.js';
 const POSITION_KEY = 'sutrazen.play.continuous-position.v1';
 const BOOKS_BY_ID = new Map(CATALOG.map(b => [b.id, b]));
 const DISPLAY_LANDMARKS = createContinuousDisplayLandmarks(REGIONAL_LANDMARKS).map(m =>
-  m.id === 'faculties_overview' ? { ...m, manualHidden: true } : m,
+  m.id === 'faculties_overview' ? { ...m, manualHidden: true, overviewHidden: true } : m,
 );
 
 const readJSON = key => {
@@ -1629,6 +1629,7 @@ export function createWorldController({
 
   function renderOverview() {
     if (!overview) return;
+    if (mapSelected === 'faculties_overview') mapSelected = 'faith-root-power';
     if (entity(mapSelected)?.kind === 'service') {
       mapSelected = progress.currentLandmarkId || 'truth_wheel_ruin';
     }
@@ -2528,7 +2529,7 @@ export function createWorldController({
 
     function tick(ts) {
       if (disposed || navigating) return;
-      if (document.hidden) {
+      if (document.hidden || document.body.hasAttribute('data-game-view')) {
         lastTime = 0;
         frame = requestAnimationFrame(tick);
         return;

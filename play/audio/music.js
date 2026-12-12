@@ -295,8 +295,14 @@ export function initializeGameMusic({scene='explore',settingsHost=null}={}){
   return playPromise;
  }
  function sceneNow(){
+  const hosted=document.getElementById('ag-hosted-view');
+  const hostedKind=document.body.dataset.gameView;
+  if(hosted&&!hosted.hidden&&hostedKind){
+   if(hostedKind==='reader'||hostedKind==='shelf')return {mode:'story',reason:hostedKind};
+   if(hostedKind==='city')return {mode:'explore',reason:'city'};
+  }
   if(scene==='reader')return {mode:'story',reason:'reader'};
-  if(document.querySelector('[data-journey-ending]'))return {mode:'story',reason:'ending'};
+  if(document.querySelector('[data-journey-ending]:not([hidden])'))return {mode:'story',reason:'ending'};
   if(document.querySelector('[data-train-opening]'))return {mode:'story',reason:'train'};
   if(document.querySelector('[data-prologue]'))return {mode:'story',reason:'prologue'};
   if(document.querySelector('#game-title-screen:not([hidden])'))return {mode:'story',reason:'title'};

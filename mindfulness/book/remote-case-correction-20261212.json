@@ -1,0 +1,239 @@
+{
+  "schema": 1,
+  "bookId": "mindfulness",
+  "date": "2026-12-12",
+  "scene": "S03",
+  "scope": "Only the handheld remote case and face; preserve the original paw in front. Zoom bubble and other art remain exact. No labels, narration, scripture, fonts or panel mask changes.",
+  "baselineCommit": "f6f22fd5e0b4f2b48bc7386c9c699502866a3d1b",
+  "runtimeFrom": "images/wide/S03-wide-remote-v2.png?v=mindfulness-props-20261212-ba40d72fea1e",
+  "runtimeTo": "NOT SELECTED — retained candidate only",
+  "keyDesign": [
+    [
+      "red rewind double-left",
+      "red fast-forward double-right"
+    ],
+    [
+      "gray play triangle",
+      "gray pause bars"
+    ],
+    [
+      "gray stop square",
+      "gray yellow circle"
+    ]
+  ],
+  "generation": {
+    "tool": "image_gen.imagegen",
+    "request": {
+      "prompt": "Precisely edit the FIRST attached cropped storybook image, using the SECOND image only as the design reference for the same remote control. The father cat's small remote looks warped. Redraw ONLY the handheld remote case and its control face as one rigid neat rounded rectangle in a single believable perspective plane. Keep the same current position, size, diagonal orientation (top end toward upper right, bottom end toward lower left), grasp and story. Straight parallel long edges, consistent narrow golden-brown rim thickness, four matching softly rounded corners, clean continuous side thickness; no bent edge, pinched corner, balloon shape or wavy case. The face is black and has EXACTLY SIX familiar buttons in a TWO-COLUMN by THREE-ROW grid just like reference2: TOP row red REWIND double-left triangles and red FAST-FORWARD double-right triangles; MIDDLE row gray PLAY triangle and gray PAUSE two bars; BOTTOM row gray STOP square and yellow CIRCLE. Because the remote is tilted in the hand, those rows must share exactly the same natural rigid perspective as the case. Six buttons only, no additional buttons/screen/letters. Preserve their colors, ordering and clear symbols. Preserve the father cat's original white shirt, blue tie, golden fur, orange paw and all fingers in their exact original positions; the paw is visibly IN FRONT of the left edge of the remote and naturally occludes part of a gray key, not fused into the plastic. Preserve the other hand/body/belt and all surrounding pixels/composition. No new objects, no anatomy changes. Crisp gentle hand-painted gouache children's picture-book style identical to the original, no photorealism. Keep the 320 by240 crop composition and proportions, no zoom, no margin.",
+      "referenced_image_paths": [
+        "/workspace/artifacts/music-reader-20261212/remote/held-reference-crop.png",
+        "/workspace/artifacts/music-reader-20261212/remote/zoom-template-crop.png"
+      ],
+      "transparent_background": false
+    },
+    "nativeOutput": "/workspace/generated_images/exec-112ccda2-ee2f-419c-8482-78619dbd76a3.png",
+    "nativeDimensions": [
+      1448,
+      1086
+    ],
+    "nativeSHA256": "05c12025999d024690b4dddb41faa418c4d03f98925b9f54f9bc84808813c1a3"
+  },
+  "composition": {
+    "source": "/workspace/sutrazen-map/mindfulness/book/images/wide/S03-wide-remote-v2.png",
+    "sourceSHA256": "ba40d72fea1eb403ef4482a5e373a92062c63c1ef6ae65450d0cfe7632c0e585",
+    "nativeToolOutput": "/workspace/generated_images/exec-112ccda2-ee2f-419c-8482-78619dbd76a3.png",
+    "nativeDimensions": [
+      1448,
+      1086
+    ],
+    "nativeSHA256": "05c12025999d024690b4dddb41faa418c4d03f98925b9f54f9bc84808813c1a3",
+    "delivery": "/workspace/artifacts/music-reader-20261212/remote/S03-wide-remote-case-v3.png",
+    "deliveryDimensions": [
+      2612,
+      1080
+    ],
+    "deliverySHA256": "151407faa4c97c448d96880e18f6b25b2f82a3c18d92b664ddf4033e33890a77",
+    "sourceCropXYWH": [
+      840,
+      610,
+      320,
+      240
+    ],
+    "normalization": "Whole tool-native crop resized to original320x240 with Lanczos; full2612x1080source not resized.",
+    "casePolygon": [
+      [
+        117,
+        79
+      ],
+      [
+        196,
+        51
+      ],
+      [
+        205,
+        50
+      ],
+      [
+        216,
+        55
+      ],
+      [
+        247,
+        101
+      ],
+      [
+        247,
+        116
+      ],
+      [
+        242,
+        127
+      ],
+      [
+        142,
+        174
+      ],
+      [
+        123,
+        176
+      ],
+      [
+        109,
+        163
+      ],
+      [
+        107,
+        150
+      ],
+      [
+        114,
+        132
+      ],
+      [
+        112,
+        109
+      ],
+      [
+        110,
+        93
+      ]
+    ],
+    "originalPawExclusionPolygon": [
+      [
+        109,
+        89
+      ],
+      [
+        125,
+        91
+      ],
+      [
+        137,
+        94
+      ],
+      [
+        149,
+        101
+      ],
+      [
+        154,
+        109
+      ],
+      [
+        155,
+        117
+      ],
+      [
+        151,
+        122
+      ],
+      [
+        155,
+        129
+      ],
+      [
+        154,
+        139
+      ],
+      [
+        148,
+        143
+      ],
+      [
+        148,
+        150
+      ],
+      [
+        140,
+        157
+      ],
+      [
+        130,
+        160
+      ],
+      [
+        110,
+        155
+      ],
+      [
+        98,
+        151
+      ],
+      [
+        86,
+        143
+      ],
+      [
+        82,
+        122
+      ],
+      [
+        89,
+        103
+      ],
+      [
+        99,
+        95
+      ]
+    ],
+    "pawGuard": "Original paw +1px dilation is exact; not regenerated.",
+    "changedPixels": 9673,
+    "outsideAlphaChangedPixels": 0,
+    "pawGuardChangedPixels": 0,
+    "zoomTemplateAndAllOtherArtExact": true
+  },
+  "oldSourceRetained": true,
+  "qaArtifactRoot": "external-artifact:music-reader-20261212/remote",
+  "verification": {
+    "engine": "Headless Chromium / Playwright; touch emulation, not physical Safari",
+    "viewports": [
+      [
+        852,
+        393
+      ],
+      [
+        1180,
+        820
+      ]
+    ],
+    "languages": [
+      "zh-Hant",
+      "zh-Hans",
+      "en",
+      "ja"
+    ],
+    "reportArtifact": "external-artifact:music-reader-20261212/fetters/final-qa-painted-r5/report.json",
+    "reportSHA256": "76ac16c9752f66bba5fd1c27af91ef731425d964d1fa2c2fd60a139dc39cfe5b",
+    "screenshotsArtifact": "external-artifact:music-reader-20261212/fetters/final-qa-v4-r3/",
+    "actualPrevNextRestored": true,
+    "consoleOrPageErrors": 0,
+    "HTTP400OrAbove": 0,
+    "allAuthoredLocalizedPageDataUnchanged": true,
+    "testedRelevantCueStates": 24,
+    "totalAuthoredPages": 111
+  },
+  "status": "rejected-by-author-not-used",
+  "rejectionReason": "Author noticed incorrect triangle directions; restore pre-edit correct six-key remote, do not redraw merely to square the case.",
+  "activeRuntime": "images/wide/S03-wide-remote-v2.png?v=mindfulness-props-20261212-ba40d72fea1e",
+  "acceptance": "Previous geometry/QA records describe rejected candidate only; not visual acceptance."
+}

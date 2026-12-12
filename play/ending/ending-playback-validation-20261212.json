@@ -1,0 +1,157 @@
+{
+  "schema": "ending-complete-playback-20261212-1",
+  "status": "local-component-acceptance-complete",
+  "baseline": "f6f22fd5e0b4f2b48bc7386c9c699502866a3d1b",
+  "scope": "Shared canonical journey ending renderer used by AG. Removes paragraph skipping, and gates subtitle/verse/checkpoint publication behind the current actual image decode plus two visible animation frames. Existing image originals, texts, scene IDs, callbacks and durable checkpoint shapes retained. Root owns final AG integration, cache closure and publication.",
+  "changedProductFiles": {
+    "play/ending/ending.js": "30536611881c0d72cb94a4350ff80c3e44888b9068cb09025296ff9d9cd03b7a"
+  },
+  "behavior": {
+    "removedControls": [
+      "看下一段",
+      "看完這一段",
+      "data-ending-next button and click handler"
+    ],
+    "remainingControls": "Pause/resume while reading; original next-picture button only after complete page; original map/shelf after final verse.",
+    "normalTiming": "Original35px/s,14–60seconds perparagraph,13paragraphs4+5+4.",
+    "imageGate": "Clear/hide obsolete art, copy and controls synchronously; exact image token/source load+decode; two foreground RAFs before subtitle and checkpoint. Errors retain an unread image gate with realRetry. Finalverse shares the same gate or already-decoded current image.",
+    "staticReading": "Reduced-motion/noWAAPI uses stationary text with a foreground reading clock at original calculated duration. Overflow must reach and expose the final viewport at the same reading rate (2–10sec). Still pauseable; unread overflow replayed when switching to animation; no zero-duration or stale timer shortcut.",
+    "lifecycle": "User pause, visibility and pagehide suspend clocks; pageshow/foreground recover according to the retained pause state. Renderer event generation checks protect canceled/stale load/decode/paint/animation/timer callbacks."
+  },
+  "acceptance": {
+    "normalNaturalRoute": {
+      "result": "pass",
+      "paragraphs": 13,
+      "pictures": 3,
+      "minimumCalculatedPlaybackMs": 182285.7142857143,
+      "checkpointCount": 17,
+      "fullRouteAndCallbacks": true,
+      "timeAcceleration": false,
+      "scope": "One actualphone852×393 component run with real pause/keys, explicitly synthetic visibility/BFCache probes, all natural13 paragraphs plus original picture-next/verse/map.",
+      "testedSourceSHA256": "89696b9206c55177327cb599feb7fb97828b9be3ce4386d2930f0a1c4d7a97eb",
+      "report": {
+        "artifact": "external-artifact:artifacts/music-reader-20261212/ending/natural-r3/report.json",
+        "SHA256": "1aa36188ef603b83fcf31b0a3a7318a8a81423df26f916f2067e61f9fa0ffb0a"
+      },
+      "method": {
+        "artifact": "external-artifact:artifacts/music-reader-20261212/ending/qa-natural-r3.mjs",
+        "SHA256": "9430145fb6bf4eb2e0dbb156e4aa60030dd6ed7bea4db2bd01309f437fc9cf40"
+      }
+    },
+    "targetedImageAndLifecycleCases": {
+      "result": "pass",
+      "cases": 5,
+      "ids": [
+        "slow-image-0",
+        "slow-image-1",
+        "slow-image-2",
+        "stale-decode-and-foreground",
+        "image-error-real-retry"
+      ],
+      "scope": "Three deliberate image network holds, stale actual decode settlement/cancel/newscene/foreground, and one deliberate503 followedby actualRetry. Recovery checkpoints reach boundaries; not full13paragraph reruns.",
+      "expectedFaults": "Exactly one fulfilled503 onthe specific image request and one corresponding console503 message; zero other HTTP/console/page/request failure.",
+      "testedSourceSHA256": "89696b9206c55177327cb599feb7fb97828b9be3ce4386d2930f0a1c4d7a97eb",
+      "report": {
+        "artifact": "external-artifact:artifacts/music-reader-20261212/ending/probes-r1/report.json",
+        "SHA256": "0cb70f0b2583c8f9915e257830e49aecb3f657d8aa77aaf789c2ebbee660c9a2"
+      },
+      "method": {
+        "artifact": "external-artifact:artifacts/music-reader-20261212/ending/qa-probes.mjs",
+        "SHA256": "b48310f88f3b435806347e0bbb505caf0bd1c19d6c48e6f9dcf4ddbf28edb288"
+      }
+    },
+    "finalStaticCases": {
+      "result": "pass",
+      "cases": 3,
+      "ids": [
+        "reduced-motion-overflow-and-mode-change",
+        "no-waapi-natural-last-paragraph",
+        "early-static-callback-and-stale-timer"
+      ],
+      "scope": "Reducedmotion overflow/pause/modechange/normal scrollreset/newparagraph, noWAAPI lastparagraph naturalreading, and explicit early20ms timer callback plus stale queued callback afterpause/resume. Actual reading time remainsfull; firstearly callback is fault injection, not product speedup.",
+      "testedSourceSHA256": "30536611881c0d72cb94a4350ff80c3e44888b9068cb09025296ff9d9cd03b7a",
+      "reports": [
+        {
+          "artifact": "external-artifact:artifacts/music-reader-20261212/ending/static-r2/report.json",
+          "SHA256": "ebf1acfcada89db9fe74a85e9f02a14448c9a9aaf5c89ef22b4c172e9a388c8c"
+        },
+        {
+          "artifact": "external-artifact:artifacts/music-reader-20261212/ending/early-clock-r1/report.json",
+          "SHA256": "921532bffa0ed322208da444d8a9f9ad8f00387e8d8f6ed5681c33c1bfc8ab84"
+        }
+      ],
+      "methods": [
+        {
+          "artifact": "external-artifact:artifacts/music-reader-20261212/ending/qa-static-r2.mjs",
+          "SHA256": "27a3b0810ed7d18fc609cb04a5ec2be07487f4a2c982bbdc4bf89d9867488cbb"
+        },
+        {
+          "artifact": "external-artifact:artifacts/music-reader-20261212/ending/qa-early-clock.mjs",
+          "SHA256": "ed9bce5979d3f60c3f69fa378c8805394ba33a6552315d25fba88279415bf07d"
+        }
+      ]
+    },
+    "lateSourceEquivalence": {
+      "scope": "Only static completion-retry/clock generation protection changed after the stable13paragraph and5image-probe runs. Finalsource reverse-reconstructs their exact89696b... source; normalextra writes only a generation counter not read by normal animation. No claim that13paragraphs reran onfinalSHA.",
+      "proof": {
+        "artifact": "external-artifact:artifacts/music-reader-20261212/ending/static-clock-equivalence.json",
+        "SHA256": "0fbefc98780d14888c65fa78c9e07603a4c3a72a20376a69837de6cd8f133627"
+      },
+      "independentReview": {
+        "artifact": "external-artifact:artifacts/music-reader-20261212/ending/independent-code-review-r2.json",
+        "SHA256": "b120a8fe18ac4c045d09324421c84cd5dc2f11d26030e8f6a85c8d46782152ee"
+      }
+    },
+    "photos": {
+      "result": "pass",
+      "count": 2,
+      "scope": "Phone852×393 and iPad1180×820 actualcanonical component at train-last-paragraph. Photo-only, not extra full completion cases. Both actually viewed by ending implementer.",
+      "report": {
+        "artifact": "external-artifact:artifacts/music-reader-20261212/ending/final-photos/report.json",
+        "SHA256": "a557b3244ca752a6d8b1548ab7bad7afc63d5a029b3f41ebaba803583f0f9eb2"
+      }
+    },
+    "errors": "Every accepted cohort closed all contexts/browser and recorded zero unexpected page/console/HTTP/request errors. Deliberate503 is explicitly finite and request-bound; callback delay probes are explicitly documented."
+  },
+  "sourceProtection": {
+    "originalsByteIdentical": {
+      "play/ending/ending.css": "14a509f6a69f71ba51bed38969e8e816f3de100032ee8b896920527a7e6c44ef",
+      "game_antigravity/ending-presentation.css": "b784a09d2af561c68a9cf8d022aeb359703b82666c9fc81718419d9d6c637df6",
+      "play/story/handoff.js": "bfb7338d8811e660e89d25f2fadcbff31d1b5447d14810a738761303901a9382",
+      "play/ending/assets/ending-mask.png": "e879b26cfd395e098f506269c56f9a91375bf0ad144df1c3bddacee33f078a78",
+      "play/ending/assets/ending-path.png": "ee2dd61fc78066fec9ec2027a29070c6fdd2192415dfbaa02b37af7435f288bf",
+      "play/ending/assets/ending-train.png": "570edb91338eb882c4e86b10d5e00e0bacb39964086b4d1c769d8c67aa220883"
+    },
+    "originalTexts": "All13paragraphs and finalverse are read directly from the unmodified canonicalhandoff; rawdialogue and IDs untouched.",
+    "rate": 35,
+    "durationClampMs": [
+      14000,
+      60000
+    ]
+  },
+  "preliminaryFailuresRetained": {
+    "natural-r1": "Pause sampled immediately afterpause(); WAAPI pendingpause had notsettled.",
+    "natural-r2": "playState=paused wasinsufficient becausependingstilltrue; not accepted.",
+    "diagnosis": "Actualanimation trace shows sameanimation freeze afterpending settles; R3 explicitlyawaitsanimation.ready and!pending before2mscomparison. Product notchanged forprivatepauseoracle.",
+    "files": [
+      {
+        "artifact": "external-artifact:artifacts/music-reader-20261212/ending/natural-r1/report.json",
+        "SHA256": "a362f83c2994eae9c7838bf3b11637b2f7ed69443d30bce116416cd5463baaca"
+      },
+      {
+        "artifact": "external-artifact:artifacts/music-reader-20261212/ending/natural-r2/report.json",
+        "SHA256": "3c79deeaef9870a7ba4d8c6325e8c7d4fc21511061e5fafa7214f862554532c1"
+      },
+      {
+        "artifact": "external-artifact:artifacts/music-reader-20261212/ending/pause-diagnosis.json",
+        "SHA256": "6afe5cc8798e149f9ee87d3d90c44614022a190381710b168d7c3524cc9055b3"
+      }
+    ]
+  },
+  "limits": [
+    "Isolated actualrenderer/canonicalCSS component, not fullworld/eligibility/music integration. Root handles finalactualAG cache/publication QA.",
+    "Synthetic pagehide/pageshow/visibility tests are not physicalSafari BFCache tests.",
+    "Chromium viewport/touch emulation is not physicaliPhone/iPad Safari or App.",
+    "No oldart/source/evidence deletion. No asset regeneration/compression."
+  ]
+}

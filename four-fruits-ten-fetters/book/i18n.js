@@ -7870,12 +7870,12 @@ window.FOUR_FRUITS_I18N = (() => {
       "coordinateBasis": "native-percent",
       "nativeCenterPreserved": true,
       "labelFieldMeasurement": {
-        "image": "images/wide/S02-wide.jpg",
+        "image": "images/wide/S02-top-fields-v4.png",
         "nativeDimensions": [
           2612,
           1080
         ],
-        "method": "Finite quiet-gold field interiors between the corresponding physical chain strokes; all five field center rows measured on delivered art, not copied from the original image.",
+        "method": "First left/right quiet-gold fields locally repainted downward toward the existing y190 word centers. The two usable interior measurement boxes below are centered at y190; softly painted halo boundaries are not hard rectangular signs. Other eight field measurements and every word coordinate/size remain unchanged.",
         "originalAspectRatio": 1.7903645833333333
       }
     },
@@ -7966,14 +7966,14 @@ window.FOUR_FRUITS_I18N = (() => {
       "safeBox": {
         "left": 3.6614141414141415,
         "right": 21.141818181818184,
-        "top": 9.722222222222223,
-        "bottom": 21.296296296296298
+        "top": 11.851851851851853,
+        "bottom": 23.333333333333332
       },
       "fullWideFieldBox": [
         410,
-        105,
+        128,
         338,
-        125
+        124
       ]
     },
     {
@@ -8127,14 +8127,14 @@ window.FOUR_FRUITS_I18N = (() => {
       "safeBox": {
         "left": 81.23717171717172,
         "right": 98.40727272727273,
-        "top": 9.722222222222223,
-        "bottom": 21.296296296296298
+        "top": 11.851851851851853,
+        "bottom": 23.333333333333332
       },
       "fullWideFieldBox": [
         1910,
-        105,
+        128,
         332,
-        125
+        124
       ]
     },
     {
@@ -8402,7 +8402,7 @@ window.FOUR_FRUITS_I18N = (() => {
     "image": "../../docs/four-fruits-ten-fetters/assets/s02.webp",
     "key": "S02",
     "ratio": 1.7903645833333333,
-    "wide": "images/wide/S02-wide.jpg?v=four-fruits-ten-fetters-wide-1"
+    "wide": "images/wide/S02-top-fields-v4.png?v=reader-music-labels-20261212-1"
   },
   {
     "image": "../../docs/four-fruits-ten-fetters/assets/s03.webp",
