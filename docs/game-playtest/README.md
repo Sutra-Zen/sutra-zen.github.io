@@ -13,3 +13,5 @@
 純粹讀經另修正部署換版後 Retry 持續使用舊目錄及舊記憶體正文的問題；新版殼 **20／20** 離線／故障／換版測試通過。專頁 URL 語言返回修正的直接／別名／儲存禁止／負向 referrer 九案通過。它們與遊戲視窗矩陣是不同範圍，不相加成唯一閱讀頁數。
 
 結果與 source hashes 見 [evidence](evidence/)。[新讀經重試測試](../../scripts/check-sutra-reader-offline.mjs)及[專頁／原讀本測試](../../scripts/check-guide-readers.mjs)可重跑。[遊戲經文視窗重測](../../scripts/check-game-scripture-dialogs.mjs)預設112案，亦提供smoke與語言／書／尺寸篩選；新增runner只做了兩項smoke，不冒稱整套再執行。所有瀏覽器結果為 Chromium 實際操作及尺寸／觸控模擬；實體 iPhone／iPad Safari、系統 PWA 未測。
+
+PR199正式Pages48998688468成功，274個正常TLS檔案及四語讀經／專頁各4實際公開流程通過，見[正式證據](../reader/releases/199/release-proof.json)。

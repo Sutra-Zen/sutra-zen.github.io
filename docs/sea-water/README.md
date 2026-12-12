@@ -73,3 +73,7 @@ OCEAN_CONTEXT_QA_BASE=http://127.0.0.1:3074 node scripts/check-ocean-context.mjs
 | [field-cameras-6.json](validation/field-cameras-6.json) | `e82e8fad44f84eac8ff6530d9e059069fb96306a7334ba5519f0824683e16437` |
 | [integration-hook-3.json](validation/integration-hook-3.json) | `659f7c4b346afe4ecce3b76b28e867fb848b1730cb37387cc28092575e5911d1` |
 | [d-only-base-c-3.json](validation/d-only-base-c-3.json) | `0229c244629e0de49addb672d449ba629fd958e87e462d4128bbfdff63e2237f` |
+
+## 正式發布
+
+[PR200](https://github.com/Sutra-Zen/sutra-zen.github.io/pull/200) merge `2bc5174a0b5e15bad2211a664003178c8f389682`：Pages49001095060成功，280個正常TLS檔案吻合；3個實際正式站相機、546個來源回應驗SHA通過，38遮罩／原UV／完整fixture存檔保持，root逐張目視。見[發布證據](releases/200/release-proof.json)與[實際畫面](releases/200/camp-portrait-public-D.jpg)。初測未種區域造訪書籤的fixture失敗保留，正確初始化後重跑通過；沒有修改產品或排除儲存key。D為純視覺批次；E航行後續以另一PR記錄。

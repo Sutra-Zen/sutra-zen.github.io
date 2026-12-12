@@ -2,7 +2,7 @@
 
 請接手同一個 SutraZen 專案；不要重新建立網站、讀本、遊戲或來源系統。實際 repo 是 <https://github.com/Sutra-Zen/sutra-zen.github.io>，正式站是 <https://sutra-zen.github.io/>；本機可能仍掛在 `/workspace/sutrazen-map`，不是正式URL的一部分。
 
-本交接在純粹讀經正式發布後提交GitHub。已核實PR197 `00ca93cf8cd888f2242a867fd4a1436e0b0799ce`：Pages48992872859成功、237檔正常TLS及4語實際操作；PR198 `bb4bf18b78dce2e9f4e1782daba1378a8dac3a7e`：Pages48993999484成功、268TLS，直接URL語言返回finding另由本次修正。讀經Retry／語言返回／提供者label已在PR199發布：merge `3767f6dfa874651c8b1d5d77210ed8e48c82c70f`，Pages48998688468成功，274／274正常TLS及四語讀經／專頁各4實際流程通過，見 `docs/reader/releases/199/release-proof.json`。**海水矩形色塊與進港假性void水域仍是獨立未完工作，詳讀總交接「尚在處理」節；不能聲稱已修復／上線。** 作者已明示直接發布，完成必要實作／測試後可正常PR發布，不需再問同一授權。
+本交接在純粹讀經正式發布後提交GitHub。已核實PR197 `00ca93cf8cd888f2242a867fd4a1436e0b0799ce`：Pages48992872859成功、237檔正常TLS及4語實際操作；PR198 `bb4bf18b78dce2e9f4e1782daba1378a8dac3a7e`：Pages48993999484成功、268TLS，直接URL語言返回finding另由本次修正。讀經Retry／語言返回／提供者label已在PR199發布：merge `3767f6dfa874651c8b1d5d77210ed8e48c82c70f`，Pages48998688468成功，274／274正常TLS及四語讀經／專頁各4實際流程通過，見 `docs/reader/releases/199/release-proof.json`。**D海面修正已於PR200發布：merge `2bc5174a0b5e15bad2211a664003178c8f389682`、Pages49001095060成功、280TLS及3正式視角通過；E航路目前另批發布中，不能冒稱E已上線。** 作者已明示直接發布，完成必要實作／測試後可正常PR發布，不需再問同一授權。
 
 先做以下讀取與確認，再執行作者的新任務：
 
@@ -39,13 +39,13 @@
 - 阿含註解先找台大獅子吼四阿含各自正確路徑。巴利來源先查可核實繁中與譯者。網站403時查官方公開repo，區分內容核實與未成功訪站，不請作者代查能自行研究的資料。
 
 
-指南B批接手注意（完成後依實碼更新狀態）：
+指南B批與C批已發布狀態／後續重建注意：
 
 - 作者要求14心智圖專頁用新核定全景封面、四語操作UI，並能進入各書完整四語網頁文字。新 `guide-reader.js`／`guide-reader.css`、`scripts/guide_reader.py`／`scripts/build-guide-reader.py` 及14guide HTML沿共用assets manifest，book入口帶所選 `lang`。
 - 原中文指南分析、原典、來源卡及完整中英正文保持；四語化限實際已翻譯UI／入口，不冒稱中文研究分析已全部英日翻譯。各book原口白／四語正文／圖／時序不改。共享 `reader-layout.js`的三舊書字幕標籤修正和14book query更新須獨立驗證。
 - 六處原內嵌封面是唯一舊圖：`docs/guide-assets/legacy-covers/six-senses-original.webp`，嚴格base64解碼得原180096bytes、960×640，SHA256 `1d0c366d964c80a29a0a2d372ad1a5eefab4802acf9d22061ebb5d7ccbacfeb5`；同目錄provenance記A源merge／HTML／dataURI SHA與精確locator。沒有重編碼／縮放／改色，不刪除它。
-- B更新14guide HTML後必須重建讀經索引與212文本的同一版本cohort；保留原經字句／ID／metadata，資料version改變不等於重譯。新舊報告保留各自來源hash，不把A全部case冒稱已在B重跑。
-- A本地驗證42入口、25UI、8聚焦版面、57獨立、17真離線、14封面×四語56圖，僅涵蓋各自固定來源；B須有自己的產生同步、四語UI／真book入口與封面decode、原中文與canon保護、資料cohort及所需回歸。正式B evidence完成後再記exact PR／merge／Pages／正常TLS／公開操作。
+- 日後更新14guide HTML後仍須重建讀經索引與212文本的同一版本cohort；保留原經字句／ID／metadata，資料version改變不等於重譯。新舊報告保留各自來源hash，不把A全部case冒稱已在B重跑。
+- A本地驗證42入口、25UI、8聚焦版面、57獨立、17真離線、14封面×四語56圖，僅涵蓋各自固定來源；B須有自己的產生同步、四語UI／真book入口與封面decode、原中文與canon保護、資料cohort及所需回歸。PR198 Pages與268TLS通過，但直接URL語言返回finding保留，不宣稱B整套公開UI通過；PR199 Pages48998688468／274TLS及四語讀經4案、專頁回程4案正式通過，見docs/reader/releases/199/release-proof.json。
 
 測試與發布：
 
@@ -53,7 +53,7 @@
 - 根據變更範圍執行語法／JSON／build同步、真實入口互動、手機直橫／iPad／desktop、適當storage／cache／故障測試與來源保護。讀經重要回歸含四語、三色／四字級、選文不誤翻、焦點、back／reload／重開、穩定段落定位、已／未快取離線、game-save與原書籤前後比較。不要用只有DOM存在或私有eval重設狀態代替真實操作證據。
 - 使用現有module query與cache版本流程，維持可變audio/store/prefs/scene單例URL。版本只換query須留下精確前後recipe；不要把舊hash的案例報成新hash完整重跑。資料和index版本一致，避免新目錄混舊正文。
 - 15頁SEO：`python3 -B scripts/build-seo.py --check`；reader metadata另管。永久保留根 `googlee0c995331ec518ae.html`，53bytes，SHA256 `05359eab14af74d4d9e757d4c4c179ee57c1c455986e09c0bebbdee637f86225`，不得重生／移動／改名／刪除。
-- A新增讀經專用Service Worker控制 `/sutra-reader/`，不接管遊戲；讀經只寫 `sutrazen.reader.v1`。快取shell `sutrazen-reader-shell-sutra-reader-20261212-1`、正文 `sutrazen-reader-verified-texts-v1`、封面 `sutrazen-reader-covers-v1`，目錄另按data version保存。原專案只有manifest無SW；不能說此次只是沿用既有worker。已快取離線／未快取提示與重試、首次claim前多篇請求排隊、UID／version／SHA拒絕混版等實際17案在docs/reader/evidence。
+- A新增讀經專用Service Worker控制 `/sutra-reader/`，不接管遊戲；讀經只寫 `sutrazen.reader.v1`。目前快取shell `sutrazen-reader-shell-sutra-reader-20261212-2`、正文 `sutrazen-reader-verified-texts-v1`、封面 `sutrazen-reader-covers-v1`，目錄另按data version保存。原專案只有manifest無SW；不能說此次只是沿用既有worker。已快取離線／未快取提示與重試、首次claim前多篇請求排隊、UID／version／SHA拒絕混版等PR197實際17案在docs/reader/evidence；PR199更新重試的現行套件20／20，見docs/game-playtest/evidence/reader-retry-offline.json。
 - 依作者當次明示授權發布。正常分支／PR進main，managed legacy `main`／`/` Pages保持。核對exact head／merge、Pages run、正常TLS bytes／SHA與真公開入口操作，預期內容從exact merge取，不混進較新工作樹。沒有TLS略過／response替換來宣稱正式站成功。
 - 保留原始失敗、根因範圍、方法修正與針對性重測，不追溯改寫為通過；已知音訊切來源取消必須精確分類，不能泛稱request failure都可忽略。
 - Chromium尺寸／觸控／DPR、Linux WebKitGTK與合成生命週期不等同實體iPhone／iPad Safari、安裝PWA或原生App；實際未測就如實列出。私有 `/workspace/artifacts/...` 不是GitHub公開下載連結。
@@ -61,8 +61,8 @@
 
 當前未完接手優先順序：
 
-1. 先查main、現行PR與工作樹；保留`game25D/continuous/navigation.js`、`game_antigravity/terrain-patch.js`、新`ocean-context`等別人正在做的未提交變更，不reset／刪除。UI修正可能已合併而海面／路徑尚在分支，以實碼與證據判斷。
-2. 海水方塊是景物圖保留海水context，不是單純UVtile；uniform底圖移除候選已撤回。只用已審安全海域與protectedland做AG-only DOM mask，保留所有原圖／地景／岸／船塢／浪，勿全圖降透明或亂切矩形。
+1. 先查main、現行PR與工作樹；保留`game25D/continuous/navigation.js`、`game_antigravity/terrain-patch.js`等E批正在做的未提交變更，不reset／刪除。UI修正可能已合併而海面／路徑尚在分支，以實碼與證據判斷。
+2. 海水方塊是景物圖保留海水context，不是單純UVtile；uniform底圖移除候選已撤回。PR200已用已審安全海域與protectedland做AG-only DOM mask，保留所有原圖／地景／岸／船塢／浪，勿全圖降透明或亂切矩形。
 3. 航路需解決北海下方可見海水被判void的連續性，以正向純海gates+原碰撞owner為準；僅微調graph折線約5%不足。禁止船穿岸，檢查完整船體、yaw旋轉、轉移與靠岸、五本完成fixture下的原CTA實際到港、現有存檔不變。
 4. 全十四源窗112基準通過，額外22與3次focus時序診斷保留；provider12及cache閉包追加分開記。讀經R2全20、舊25UI、guide9語言返回／負向referrer皆通過，資料53bf與A的212IDs/3690段落相同。不要重寫原失敗，或把新query說成整套已重跑。
 5. 完成所有新變更後，正常PR merge與managed Pages；正常TLS對exact merge及真正式站操作。再更新當日總交接、本prompt、docs/HANDOFF.md與實際PR/SHA/Pages證據，交付正式網址及實際四語畫面。

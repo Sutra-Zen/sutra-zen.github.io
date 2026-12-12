@@ -57,8 +57,9 @@ export function createContinuousNavigation(terrain, options = {}) {
       baseEdges.push({a, b, routeId:route.id});
     }
   }
+  const routeNodeCount=nodes.length;
   const transportEdges=new Map();
-  for(const link of terrain.transportLinks||[]){const a=node(link.from),b=node(link.to);baseEdges.push({a,b,routeId:link.id,transition:link});transportEdges.set(key(link.from)+'>'+key(link.to),link);}
+  for(const link of [...(terrain.transportLinks||[]),...(terrain.navigationBoatApproaches||[]).slice(0,64).map(a=>a.transition)]){const a=node(link.from),b=node(link.to);baseEdges.push({a,b,routeId:link.id,transition:link});transportEdges.set(key(link.from)+'>'+key(link.to),link);}
   // Nearby shared junctions are connected, rather than moving a narrow route's
   // centreline to another point. Their short connector is checked at plan time.
   for (let a = 0; a < nodes.length; a++) for (let b = a + 1; b < nodes.length; b++) {
@@ -141,6 +142,82 @@ export function createContinuousNavigation(terrain, options = {}) {
         }
         points=simplified;
       }
+      // A graph corner is only a connectivity hint. In open water the
+      // shortest legal turn into a bay can lie INSIDE the incoming leg;
+      // testing only authored vertices needlessly overshoots that entrance.
+      // Refine the initial sailing run against its unchanged final water
+      // anchor. Every accepted chord AND its complete turning sweep use the
+      // live hull solver. Never cross or move a boarding/landing transition.
+      let seaApproachRefinement = null;
+      if (terrain.navigationSeaRefinement === true && terrain.isSailing?.(origin) && points.length > 1) {
+        const barrier = points.findIndex(p => p.transportTransition);
+        const endIndex = barrier < 0 ? points.length - 1 : barrier - 1;
+        const run = points.slice(0, endIndex + 1);
+        if (run.length > 1 && run.every(p => terrain.isSailing(p))) {
+          const legs = []; let from = origin, length = 0, seconds = 0;
+          for (let i = 0; i < run.length; i++) {
+            const to = run[i], size = distance(from, to);
+            legs.push({from, to, index:i, start:length, size, seconds});
+            length += size; seconds += elapsed(from, to); from = to;
+          }
+          const anchor = run.at(-1), budget = 14;
+          let probes = 0, best = null, bestSeconds = seconds;
+          function examine(along) {
+            if (probes >= budget || along <= EPS || along >= length - EPS) return null;
+            const leg = legs.find(l => along <= l.start + l.size + EPS);
+            if (!leg || leg.size < EPS) return;
+            const fraction = Math.max(0, Math.min(1, (along-leg.start)/leg.size));
+            const point = onFloor({x:leg.from.x+(leg.to.x-leg.from.x)*fraction,
+              z:leg.from.z+(leg.to.z-leg.from.z)*fraction});
+            if (!point) return;
+            const cost = leg.seconds + elapsed(leg.from, point) + elapsed(point, anchor);
+            if (cost >= bestSeconds - 1e-5 || !terrain.isSailing(point)) return;
+            probes++;
+            if (!clear(point, anchor)) return false;
+            const incoming = Math.atan2(leg.to.x-leg.from.x, leg.to.z-leg.from.z);
+            const outgoing = Math.atan2(anchor.x-point.x, anchor.z-point.z);
+            const turn = terrain.solveMotion(point,{x:0,z:0},{radius,fromYaw:incoming,boatYaw:outgoing});
+            if (turn.invalidStart || turn.blocked || turn.walkable === false) return false;
+            const next = points[endIndex+1];
+            const anchorYaw = next?.transportTransition?.from?.yaw;
+            if (Number.isFinite(anchorYaw)) {
+              const arrivalTurn = terrain.solveMotion(anchor,{x:0,z:0},{radius,fromYaw:outgoing,boatYaw:anchorYaw});
+              if (arrivalTurn.invalidStart || arrivalTurn.blocked || arrivalTurn.walkable === false) return false;
+            }
+            best = {point, leg:leg.index, along}; bestSeconds = cost;
+            return true;
+          }
+          // Search backwards from each existing corner at exponential
+          // distances. A long offshore leg therefore needs only a few probes
+          // near the actual entrance, rather than a journey-sized grid.
+          // Skip runs whose absolute best possible gain is below two percent.
+          if (distance(origin,anchor)/maximumSpeed < seconds*.98) {
+            for (const leg of legs.slice(0,-1)) {
+              let safe = null;
+              for (let offset = 1; offset < leg.size && probes < budget; offset *= 2) {
+                const along = leg.start + leg.size - offset, valid = examine(along);
+                if (valid === true) safe = along;
+                else if (valid === false && safe !== null) {
+                  // Each tested midpoint must still pass the full solver;
+                  // an untested interval never becomes a navigable edge.
+                  let blocked = along;
+                  for (let i=0; i<6 && probes<budget; i++) {
+                    const mid=(blocked+safe)/2, clearMid=examine(mid);
+                    if (clearMid === true) safe=mid;
+                    else blocked=mid;
+                  }
+                  break;
+                }
+              }
+              if (best || probes >= budget) break;
+            }
+          }
+          if (best) points = [...run.slice(0,best.leg), best.point, anchor, ...points.slice(endIndex+1)];
+          seaApproachRefinement = {probes, budget, improved:Boolean(best),
+            beforeSeconds:seconds, afterSeconds:bestSeconds,
+            anchor:{x:anchor.x,z:anchor.z}, ...(best?{bend:{x:best.point.x,z:best.point.z}}:{})};
+        }
+      }
       const waypoints = [];
       let previous = origin;
       for (const point of points) {
@@ -159,7 +236,8 @@ export function createContinuousNavigation(terrain, options = {}) {
       for (const p of waypoints) { length += distance(cursor,p); seconds += elapsed(cursor,p); cursor = p; }
       return {waypoints, distance:length, seconds, costSpacing, start:{...origin}, target:{...destination},
         arrived:length <= arrivalRadius, routesUsed:[...new Set(routesUsed.filter(Boolean))],
-        joinDistances, checkedEdges,sharedClearanceCacheHits,sharedEdgeCacheSize:sharedChecks.size, method, radius, arrivalRadius};
+        joinDistances, checkedEdges,sharedClearanceCacheHits,sharedEdgeCacheSize:sharedChecks.size, method, radius, arrivalRadius,
+        ...(seaApproachRefinement?{seaApproachRefinement}:{})};
     }
     // A clear chord at the fastest pace achieves the global time lower bound.
     // Mixed or slower chords still compete with the time-weighted graph.
@@ -188,6 +266,19 @@ export function createContinuousNavigation(terrain, options = {}) {
     }
     const source=vertex(origin), goal=vertex(destination);
     if(directClear)edge(source,goal,null,true);
+    // A dock's existing guarded water fan can be reached directly from sea.
+    // These optimistic edges are validated by the same complete hull motor;
+    // without them alternate fan nodes would have no incoming sea edges.
+    if(terrain.isSailing?.(origin))for(const approach of (terrain.navigationBoatApproaches||[]).slice(0,64)){
+      const id=nodeKeys.get(key(approach.point));if(id===undefined)continue;
+      edge(source,id,'existing-dock-fan-approach');
+      // An obstructed start can retain its legal bay-entry bend and then
+      // approach the same dock fan, without visiting the fixed west anchor.
+      const nearby=nodes.slice(0,routeNodeCount).map((p,index)=>({p,index,distance:distance(p,approach.point)}))
+        .filter(q=>q.index!==id&&q.distance<=maxJoinDistance*2&&terrain.isSailing(q.p))
+        .sort((a,b)=>a.distance-b.distance).slice(0,16);
+      for(const q of nearby)edge(q.index,id,'existing-dock-fan-approach');
+    }
     // Local A* is a bounded escape from an off-centre landing or a column.
     // It never relaxes gates, radius, slopes or obstacles to reach the graph.
     function localJoin(p, choices) {
@@ -282,6 +373,12 @@ export function createContinuousNavigation(terrain, options = {}) {
      }
      let failed=false;
      for(let i=1;i<trace.length;i++){const a=trace[i-1],b=trace[i],e=adjacency[a].get(b);if(e.known)continue;if(!clear(vertices[a],vertices[b])){adjacency[a].delete(b);failed=true;break;}e.known=true;}
+     if(!failed)for(let i=2;i<trace.length;i++){
+      const a=trace[i-1],b=trace[i],e=adjacency[a].get(b);if(!e.transition?.navigationApproach)continue;
+      const from=vertices[a],previous=vertices[trace[i-2]],incoming=Math.atan2(from.x-previous.x,from.z-previous.z);
+      const turn=terrain.solveMotion(from,{x:0,z:0},{radius,fromYaw:incoming,boatYaw:e.transition.from.yaw});
+      if(turn.invalidStart||turn.blocked||turn.walkable===false){adjacency[trace[i-2]].delete(a);failed=true;break;}
+     }
      if(!failed)break;trace=null;
     }
     if(!trace)return directResult();
