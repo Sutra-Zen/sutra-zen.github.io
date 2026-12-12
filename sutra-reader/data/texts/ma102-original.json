@@ -1,0 +1,113 @@
+{
+  "id": "ma102-original",
+  "uid": "ma102",
+  "kind": "agama",
+  "title": {
+    "zh-Hant": "《中阿含經》第102經〈念經〉",
+    "zh-Hans": "《中阿含经》第102经〈念经〉",
+    "en": "MA 102",
+    "ja": "MA 102"
+  },
+  "number": "MA 102",
+  "languages": [
+    "zh-Hant",
+    "zh-Hans"
+  ],
+  "availability": "excerpt",
+  "paragraphs": [
+    {
+      "id": "ma102-mindfulness-q01-p001",
+      "zhHant": "是故牧牛兒執杖往遮。我亦如是，生欲念，不受、斷、除、吐，生恚念、害念，不受、斷、除、吐。所以者何？我見因此故，必生無量惡不善之法。",
+      "sourceLocator": "mindfulness/index.html#ma102 blockquote[1] p[1]",
+      "sourceCard": "mindfulness#ma102",
+      "excerptGroup": "mindfulness#ma102",
+      "zhHans": "是故牧牛儿执杖往遮。我亦如是，生欲念，不受、断、除、吐，生恚念、害念，不受、断、除、吐。所以者何？我见因此故，必生无量恶不善之法。"
+    },
+    {
+      "id": "ma102-mindfulness-q01-p002",
+      "zhHant": "是故彼作是念：『我牛在群中。』我亦如是，生無欲念已，復生念向法次法；生無恚念、無害念已，復生念向法次法。所以者何？我不見因此生無量惡不善之法。",
+      "sourceLocator": "mindfulness/index.html#ma102 blockquote[1] p[2]",
+      "sourceCard": "mindfulness#ma102",
+      "excerptGroup": "mindfulness#ma102",
+      "zhHans": "是故彼作是念：『我牛在群中。』我亦如是，生无欲念已，复生念向法次法；生无恚念、无害念已，复生念向法次法。所以者何？我不见因此生无量恶不善之法。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "漢譯經文",
+      "url": "https://suttacentral.net/ma102/lzh/taisho",
+      "role": "original"
+    },
+    {
+      "label": "註解導讀",
+      "url": "https://buddhaspace.org/agama2/25.html#%E4%B8%80%E3%80%87%E4%BA%8C_%E4%B8%AD%E9%98%BF%E5%90%AB%E5%9B%A0%E5%93%81%E5%BF%B5%E7%B6%93%E7%AC%AC%E5%85%AD_%E7%AC%AC%E4%BA%8C%E5%B0%8F%E5%9C%9F%E5%9F%8E%E8%AA%A6",
+      "role": "annotation"
+    },
+    {
+      "label": "SutraZen · 四念處與四顛倒",
+      "url": "/mindfulness/index.html#ma102",
+      "role": "guide"
+    }
+  ],
+  "conversion": {
+    "engine": "opencc-python-reimplemented",
+    "version": "0.1.7",
+    "configuration": "t2s",
+    "notice": {
+      "zh-Hant": "簡體為 OpenCC 字形轉換顯示版，未另作翻譯；可切回原繁體底本。",
+      "zh-Hans": "简体为 OpenCC 字形转换显示版，未另作翻译；可切回原繁体底本。",
+      "en": "Simplified Chinese is an OpenCC character-converted display; the original Traditional Chinese is retained.",
+      "ja": "簡体字は OpenCC による字体変換表示です。繁体字の原文も確認できます。"
+    }
+  },
+  "provenance": {
+    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
+    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "sourceExcerpts": [
+      {
+        "topicId": "mindfulness",
+        "cardId": "ma102",
+        "sourceUid": "ma102",
+        "title": "《中阿含經》第102經〈念經〉",
+        "paragraphs": [
+          {
+            "id": "ma102-mindfulness-q01-p001",
+            "zhHant": "是故牧牛兒執杖往遮。我亦如是，生欲念，不受、斷、除、吐，生恚念、害念，不受、斷、除、吐。所以者何？我見因此故，必生無量惡不善之法。",
+            "sourceLocator": "mindfulness/index.html#ma102 blockquote[1] p[1]"
+          },
+          {
+            "id": "ma102-mindfulness-q01-p002",
+            "zhHant": "是故彼作是念：『我牛在群中。』我亦如是，生無欲念已，復生念向法次法；生無恚念、無害念已，復生念向法次法。所以者何？我不見因此生無量惡不善之法。",
+            "sourceLocator": "mindfulness/index.html#ma102 blockquote[1] p[2]"
+          }
+        ],
+        "sources": [
+          {
+            "label": "漢譯經文",
+            "url": "https://suttacentral.net/ma102/lzh/taisho",
+            "role": "original"
+          },
+          {
+            "label": "註解導讀",
+            "url": "https://buddhaspace.org/agama2/25.html#%E4%B8%80%E3%80%87%E4%BA%8C_%E4%B8%AD%E9%98%BF%E5%90%AB%E5%9B%A0%E5%93%81%E5%BF%B5%E7%B6%93%E7%AC%AC%E5%85%AD_%E7%AC%AC%E4%BA%8C%E5%B0%8F%E5%9C%9F%E5%9F%8E%E8%AA%A6",
+            "role": "annotation"
+          },
+          {
+            "label": "SutraZen · 四念處與四顛倒",
+            "url": "/mindfulness/index.html#ma102",
+            "role": "guide"
+          }
+        ],
+        "sourceMetadata": [
+          "四念處與四顛倒 · 經典出處",
+          "北傳漢譯 · 大正藏 T01，No.26 · 卷25",
+          "分辨欲、恚、害念與無欲、無恚、無害念，以牧牛守田及收成後看守牛群的譬喻說明用心。"
+        ],
+        "guidePath": "mindfulness/index.html",
+        "guideSha256": "0b843c29ebbacdcde353d349d655bea3c4336f362d648fafa08e57c5b0c33d52"
+      }
+    ]
+  },
+  "version": "reader-4e9035b23d42e6a2",
+  "contentVersion": "reader-4e9035b23d42e6a2"
+}

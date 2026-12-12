@@ -1,0 +1,100 @@
+{
+  "id": "sa843-original",
+  "uid": "sa843",
+  "kind": "agama",
+  "title": {
+    "zh-Hant": "《雜阿含經》第843經",
+    "zh-Hans": "《杂阿含经》第843经",
+    "en": "SA 843",
+    "ja": "SA 843"
+  },
+  "number": "SA 843",
+  "languages": [
+    "zh-Hant",
+    "zh-Hans"
+  ],
+  "availability": "excerpt",
+  "paragraphs": [
+    {
+      "id": "sa843-four-purities-six-recollections-q01-p001",
+      "zhHant": "如汝所說，流者，謂八聖道。入流分者有四種，謂親近善男子、聽正法、內正思惟、法次法向。入流者成就四法，謂於佛不壞淨、於法不壞淨、於僧不壞淨、聖戒成就。",
+      "sourceLocator": "four-purities-six-recollections/index.html#sa843 blockquote[1] p[1]",
+      "sourceCard": "four-purities-six-recollections#sa843",
+      "excerptGroup": "four-purities-six-recollections#sa843",
+      "zhHans": "如汝所说，流者，谓八圣道。入流分者有四种，谓亲近善男子、听正法、内正思惟、法次法向。入流者成就四法，谓于佛不坏净、于法不坏净、于僧不坏净、圣戒成就。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "漢譯經文",
+      "url": "https://suttacentral.net/sa843/lzh/taisho",
+      "role": "original"
+    },
+    {
+      "label": "註解導讀",
+      "url": "https://buddhaspace.org/agama/sub/843.html",
+      "role": "annotation"
+    },
+    {
+      "label": "SutraZen · 四不壞淨與六念",
+      "url": "/four-purities-six-recollections/index.html#sa843",
+      "role": "guide"
+    }
+  ],
+  "conversion": {
+    "engine": "opencc-python-reimplemented",
+    "version": "0.1.7",
+    "configuration": "t2s",
+    "notice": {
+      "zh-Hant": "簡體為 OpenCC 字形轉換顯示版，未另作翻譯；可切回原繁體底本。",
+      "zh-Hans": "简体为 OpenCC 字形转换显示版，未另作翻译；可切回原繁体底本。",
+      "en": "Simplified Chinese is an OpenCC character-converted display; the original Traditional Chinese is retained.",
+      "ja": "簡体字は OpenCC による字体変換表示です。繁体字の原文も確認できます。"
+    }
+  },
+  "provenance": {
+    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
+    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "sourceExcerpts": [
+      {
+        "topicId": "four-purities-six-recollections",
+        "cardId": "sa843",
+        "sourceUid": "sa843",
+        "title": "《雜阿含經》第843經",
+        "paragraphs": [
+          {
+            "id": "sa843-four-purities-six-recollections-q01-p001",
+            "zhHant": "如汝所說，流者，謂八聖道。入流分者有四種，謂親近善男子、聽正法、內正思惟、法次法向。入流者成就四法，謂於佛不壞淨、於法不壞淨、於僧不壞淨、聖戒成就。",
+            "sourceLocator": "four-purities-six-recollections/index.html#sa843 blockquote[1] p[1]"
+          }
+        ],
+        "sources": [
+          {
+            "label": "漢譯經文",
+            "url": "https://suttacentral.net/sa843/lzh/taisho",
+            "role": "original"
+          },
+          {
+            "label": "註解導讀",
+            "url": "https://buddhaspace.org/agama/sub/843.html",
+            "role": "annotation"
+          },
+          {
+            "label": "SutraZen · 四不壞淨與六念",
+            "url": "/four-purities-six-recollections/index.html#sa843",
+            "role": "guide"
+          }
+        ],
+        "sourceMetadata": [
+          "四不壞淨與六念 · 經典出處",
+          "北傳漢譯 · 大正藏 T02，No.99",
+          "八聖道是流；四入流分與入流者成就的四法，各依經文分清。"
+        ],
+        "guidePath": "four-purities-six-recollections/index.html",
+        "guideSha256": "b9a4ef7bbc0083443adedf134ef0a746244582eb306f531e1a6737aaef143857"
+      }
+    ]
+  },
+  "version": "reader-4e9035b23d42e6a2",
+  "contentVersion": "reader-4e9035b23d42e6a2"
+}

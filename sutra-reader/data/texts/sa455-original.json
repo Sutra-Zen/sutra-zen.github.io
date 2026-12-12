@@ -1,0 +1,100 @@
+{
+  "id": "sa455-original",
+  "uid": "sa455",
+  "kind": "agama",
+  "title": {
+    "zh-Hant": "《雜阿含經》第 455 經",
+    "zh-Hans": "《杂阿含经》第 455 经",
+    "en": "SA 455",
+    "ja": "SA 455"
+  },
+  "number": "SA 455",
+  "languages": [
+    "zh-Hant",
+    "zh-Hans"
+  ],
+  "availability": "excerpt",
+  "paragraphs": [
+    {
+      "id": "sa455-six-senses-q01-p001",
+      "zhHant": "緣界種種故生種種觸，緣種種觸生種種想，緣種種想生種種欲。",
+      "sourceLocator": "six-senses/index.html#sa455 blockquote[1] p[1]",
+      "sourceCard": "six-senses#sa455",
+      "excerptGroup": "six-senses#sa455",
+      "zhHans": "缘界种种故生种种触，缘种种触生种种想，缘种种想生种种欲。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "漢譯經文",
+      "url": "https://suttacentral.net/sa455/lzh/taisho",
+      "role": "original"
+    },
+    {
+      "label": "註解導讀",
+      "url": "https://buddhaspace.org/agama/sub/455.html",
+      "role": "annotation"
+    },
+    {
+      "label": "SutraZen · 六處",
+      "url": "/six-senses/index.html#sa455",
+      "role": "guide"
+    }
+  ],
+  "conversion": {
+    "engine": "opencc-python-reimplemented",
+    "version": "0.1.7",
+    "configuration": "t2s",
+    "notice": {
+      "zh-Hant": "簡體為 OpenCC 字形轉換顯示版，未另作翻譯；可切回原繁體底本。",
+      "zh-Hans": "简体为 OpenCC 字形转换显示版，未另作翻译；可切回原繁体底本。",
+      "en": "Simplified Chinese is an OpenCC character-converted display; the original Traditional Chinese is retained.",
+      "ja": "簡体字は OpenCC による字体変換表示です。繁体字の原文も確認できます。"
+    }
+  },
+  "provenance": {
+    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
+    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "sourceExcerpts": [
+      {
+        "topicId": "six-senses",
+        "cardId": "sa455",
+        "sourceUid": "sa455",
+        "title": "《雜阿含經》第 455 經",
+        "paragraphs": [
+          {
+            "id": "sa455-six-senses-q01-p001",
+            "zhHant": "緣界種種故生種種觸，緣種種觸生種種想，緣種種想生種種欲。",
+            "sourceLocator": "six-senses/index.html#sa455 blockquote[1] p[1]"
+          }
+        ],
+        "sources": [
+          {
+            "label": "漢譯經文",
+            "url": "https://suttacentral.net/sa455/lzh/taisho",
+            "role": "original"
+          },
+          {
+            "label": "註解導讀",
+            "url": "https://buddhaspace.org/agama/sub/455.html",
+            "role": "annotation"
+          },
+          {
+            "label": "SutraZen · 六處",
+            "url": "/six-senses/index.html#sa455",
+            "role": "guide"
+          }
+        ],
+        "sourceMetadata": [
+          "北傳漢譯 · 大正藏 T02，No.99",
+          "大正藏 T99，卷 17",
+          "這一經從十八界說起，順著觸、想、欲等條件，觀察追求如何生起。"
+        ],
+        "guidePath": "six-senses/index.html",
+        "guideSha256": "d50b6e4f9ce2ee60412ec4b382543936c4db7bc4d88f741db5da623f4ff2756d"
+      }
+    ]
+  },
+  "version": "reader-4e9035b23d42e6a2",
+  "contentVersion": "reader-4e9035b23d42e6a2"
+}

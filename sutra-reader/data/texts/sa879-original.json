@@ -1,0 +1,113 @@
+{
+  "id": "sa879-original",
+  "uid": "sa879",
+  "kind": "agama",
+  "title": {
+    "zh-Hant": "《雜阿含經》第879經",
+    "zh-Hans": "《杂阿含经》第879经",
+    "en": "SA 879",
+    "ja": "SA 879"
+  },
+  "number": "SA 879",
+  "languages": [
+    "zh-Hant",
+    "zh-Hans"
+  ],
+  "availability": "excerpt",
+  "paragraphs": [
+    {
+      "id": "sa879-right-effort-q01-p001",
+      "zhHant": "云何斷斷？若比丘已起惡不善法斷，生欲、方便、精勤、攝受；未起惡不善法不起，生欲、方便、精勤、攝受；未生善法令起、生欲、方便、精勤、攝受；已生善法增益修習，生欲、方便、精勤、攝受，是名斷斷。",
+      "sourceLocator": "right-effort/index.html#sa879 blockquote[1] p[1]",
+      "sourceCard": "right-effort#sa879",
+      "excerptGroup": "right-effort#sa879",
+      "zhHans": "云何断断？若比丘已起恶不善法断，生欲、方便、精勤、摄受；未起恶不善法不起，生欲、方便、精勤、摄受；未生善法令起、生欲、方便、精勤、摄受；已生善法增益修习，生欲、方便、精勤、摄受，是名断断。"
+    },
+    {
+      "id": "sa879-right-effort-q01-p002",
+      "zhHant": "云何律儀斷？若比丘善護眼根，隱密、調伏、進向；如是耳、鼻、舌、身、意根善護、隱密、調伏、進向，是名律儀斷。云何隨護斷？若比丘於彼彼真實三昧相善守護持，所謂青瘀相、脹相、膿相、壞相、食不盡相，修習守護，不令退沒，是名隨護斷。云何修斷？若比丘修四念處等，是名修斷。",
+      "sourceLocator": "right-effort/index.html#sa879 blockquote[1] p[2]",
+      "sourceCard": "right-effort#sa879",
+      "excerptGroup": "right-effort#sa879",
+      "zhHans": "云何律仪断？若比丘善护眼根，隐密、调伏、进向；如是耳、鼻、舌、身、意根善护、隐密、调伏、进向，是名律仪断。云何随护断？若比丘于彼彼真实三昧相善守护持，所谓青瘀相、胀相、脓相、坏相、食不尽相，修习守护，不令退没，是名随护断。云何修断？若比丘修四念处等，是名修断。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "漢譯經文",
+      "url": "https://suttacentral.net/sa879/lzh/taisho",
+      "role": "original"
+    },
+    {
+      "label": "註解導讀",
+      "url": "https://buddhaspace.org/agama/sub/879.html",
+      "role": "annotation"
+    },
+    {
+      "label": "SutraZen · 四正勤",
+      "url": "/right-effort/index.html#sa879",
+      "role": "guide"
+    }
+  ],
+  "conversion": {
+    "engine": "opencc-python-reimplemented",
+    "version": "0.1.7",
+    "configuration": "t2s",
+    "notice": {
+      "zh-Hant": "簡體為 OpenCC 字形轉換顯示版，未另作翻譯；可切回原繁體底本。",
+      "zh-Hans": "简体为 OpenCC 字形转换显示版，未另作翻译；可切回原繁体底本。",
+      "en": "Simplified Chinese is an OpenCC character-converted display; the original Traditional Chinese is retained.",
+      "ja": "簡体字は OpenCC による字体変換表示です。繁体字の原文も確認できます。"
+    }
+  },
+  "provenance": {
+    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
+    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "sourceExcerpts": [
+      {
+        "topicId": "right-effort",
+        "cardId": "sa879",
+        "sourceUid": "sa879",
+        "title": "《雜阿含經》第879經",
+        "paragraphs": [
+          {
+            "id": "sa879-right-effort-q01-p001",
+            "zhHant": "云何斷斷？若比丘已起惡不善法斷，生欲、方便、精勤、攝受；未起惡不善法不起，生欲、方便、精勤、攝受；未生善法令起、生欲、方便、精勤、攝受；已生善法增益修習，生欲、方便、精勤、攝受，是名斷斷。",
+            "sourceLocator": "right-effort/index.html#sa879 blockquote[1] p[1]"
+          },
+          {
+            "id": "sa879-right-effort-q01-p002",
+            "zhHant": "云何律儀斷？若比丘善護眼根，隱密、調伏、進向；如是耳、鼻、舌、身、意根善護、隱密、調伏、進向，是名律儀斷。云何隨護斷？若比丘於彼彼真實三昧相善守護持，所謂青瘀相、脹相、膿相、壞相、食不盡相，修習守護，不令退沒，是名隨護斷。云何修斷？若比丘修四念處等，是名修斷。",
+            "sourceLocator": "right-effort/index.html#sa879 blockquote[1] p[2]"
+          }
+        ],
+        "sources": [
+          {
+            "label": "漢譯經文",
+            "url": "https://suttacentral.net/sa879/lzh/taisho",
+            "role": "original"
+          },
+          {
+            "label": "註解導讀",
+            "url": "https://buddhaspace.org/agama/sub/879.html",
+            "role": "annotation"
+          },
+          {
+            "label": "SutraZen · 四正勤",
+            "url": "/right-effort/index.html#sa879",
+            "role": "guide"
+          }
+        ],
+        "sourceMetadata": [
+          "四正勤 · 經典出處",
+          "北傳漢譯 · 大正藏 T02，No.99",
+          "四種正斷的另一種說明，包含善護六根、守護三昧相不令退沒，以及修四念處。"
+        ],
+        "guidePath": "right-effort/index.html",
+        "guideSha256": "6f277ec37a53eeae4a94f5ac98f1643542dccb6dfb87e72e6f7f656560452698"
+      }
+    ]
+  },
+  "version": "reader-4e9035b23d42e6a2",
+  "contentVersion": "reader-4e9035b23d42e6a2"
+}

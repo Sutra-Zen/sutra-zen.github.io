@@ -1,0 +1,113 @@
+{
+  "id": "sa61-original",
+  "uid": "sa61",
+  "kind": "agama",
+  "title": {
+    "zh-Hant": "《雜阿含經》第61經",
+    "zh-Hans": "《杂阿含经》第61经",
+    "en": "SA 61",
+    "ja": "SA 61"
+  },
+  "number": "SA 61",
+  "languages": [
+    "zh-Hant",
+    "zh-Hans"
+  ],
+  "availability": "excerpt",
+  "paragraphs": [
+    {
+      "id": "sa61-four-purities-six-recollections-q01-p001",
+      "zhHant": "比丘！若於此法以智慧思惟、觀察、分別、忍，是名隨信行；超昇離生，越凡夫地，未得須陀洹果，中間不死，必得須陀洹果。",
+      "sourceLocator": "four-purities-six-recollections/index.html#sa61 blockquote[1] p[1]",
+      "sourceCard": "four-purities-six-recollections#sa61",
+      "excerptGroup": "four-purities-six-recollections#sa61",
+      "zhHans": "比丘！若于此法以智慧思惟、观察、分别、忍，是名随信行；超升离生，越凡夫地，未得须陀洹果，中间不死，必得须陀洹果。"
+    },
+    {
+      "id": "sa61-four-purities-six-recollections-q01-p002",
+      "zhHant": "比丘！若於此法增上智慧思惟、觀察、忍，是名隨法行；超昇離生，越凡夫地，未得須陀洹果，中間不死，必得須陀洹果。",
+      "sourceLocator": "four-purities-six-recollections/index.html#sa61 blockquote[1] p[2]",
+      "sourceCard": "four-purities-six-recollections#sa61",
+      "excerptGroup": "four-purities-six-recollections#sa61",
+      "zhHans": "比丘！若于此法增上智慧思惟、观察、忍，是名随法行；超升离生，越凡夫地，未得须陀洹果，中间不死，必得须陀洹果。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "漢譯經文",
+      "url": "https://suttacentral.net/sa61/lzh/taisho",
+      "role": "original"
+    },
+    {
+      "label": "註解導讀",
+      "url": "https://buddhaspace.org/agama/sub/61.html",
+      "role": "annotation"
+    },
+    {
+      "label": "SutraZen · 四不壞淨與六念",
+      "url": "/four-purities-six-recollections/index.html#sa61",
+      "role": "guide"
+    }
+  ],
+  "conversion": {
+    "engine": "opencc-python-reimplemented",
+    "version": "0.1.7",
+    "configuration": "t2s",
+    "notice": {
+      "zh-Hant": "簡體為 OpenCC 字形轉換顯示版，未另作翻譯；可切回原繁體底本。",
+      "zh-Hans": "简体为 OpenCC 字形转换显示版，未另作翻译；可切回原繁体底本。",
+      "en": "Simplified Chinese is an OpenCC character-converted display; the original Traditional Chinese is retained.",
+      "ja": "簡体字は OpenCC による字体変換表示です。繁体字の原文も確認できます。"
+    }
+  },
+  "provenance": {
+    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
+    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "sourceExcerpts": [
+      {
+        "topicId": "four-purities-six-recollections",
+        "cardId": "sa61",
+        "sourceUid": "sa61",
+        "title": "《雜阿含經》第61經",
+        "paragraphs": [
+          {
+            "id": "sa61-four-purities-six-recollections-q01-p001",
+            "zhHant": "比丘！若於此法以智慧思惟、觀察、分別、忍，是名隨信行；超昇離生，越凡夫地，未得須陀洹果，中間不死，必得須陀洹果。",
+            "sourceLocator": "four-purities-six-recollections/index.html#sa61 blockquote[1] p[1]"
+          },
+          {
+            "id": "sa61-four-purities-six-recollections-q01-p002",
+            "zhHant": "比丘！若於此法增上智慧思惟、觀察、忍，是名隨法行；超昇離生，越凡夫地，未得須陀洹果，中間不死，必得須陀洹果。",
+            "sourceLocator": "four-purities-six-recollections/index.html#sa61 blockquote[1] p[2]"
+          }
+        ],
+        "sources": [
+          {
+            "label": "漢譯經文",
+            "url": "https://suttacentral.net/sa61/lzh/taisho",
+            "role": "original"
+          },
+          {
+            "label": "註解導讀",
+            "url": "https://buddhaspace.org/agama/sub/61.html",
+            "role": "annotation"
+          },
+          {
+            "label": "SutraZen · 四不壞淨與六念",
+            "url": "/four-purities-six-recollections/index.html#sa61",
+            "role": "guide"
+          }
+        ],
+        "sourceMetadata": [
+          "四不壞淨與六念 · 經典出處",
+          "北傳漢譯 · 大正藏 T02，No.99",
+          "隨信行、隨法行尚未得須陀洹果，而於命終前必得此果；與三結斷盡的入流果分段說明。"
+        ],
+        "guidePath": "four-purities-six-recollections/index.html",
+        "guideSha256": "b9a4ef7bbc0083443adedf134ef0a746244582eb306f531e1a6737aaef143857"
+      }
+    ]
+  },
+  "version": "reader-4e9035b23d42e6a2",
+  "contentVersion": "reader-4e9035b23d42e6a2"
+}

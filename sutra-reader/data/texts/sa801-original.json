@@ -1,0 +1,100 @@
+{
+  "id": "sa801-original",
+  "uid": "sa801",
+  "kind": "agama",
+  "title": {
+    "zh-Hant": "《雜阿含經》第801經",
+    "zh-Hans": "《杂阿含经》第801经",
+    "en": "SA 801",
+    "ja": "SA 801"
+  },
+  "number": "SA 801",
+  "languages": [
+    "zh-Hant",
+    "zh-Hans"
+  ],
+  "availability": "excerpt",
+  "paragraphs": [
+    {
+      "id": "sa801-anapana-q01-p001",
+      "zhHant": "有五法，多所饒益修安那般那念。何等為五？住於淨戒波羅提木叉律儀，威儀行處具足，於微細罪能生怖畏，受持學戒，是名第一多所饒益修習安那般那念。復次，比丘！少欲、少事、少務，是名二法多所饒益修習安那般那念。復次，比丘！飲食知量，多少得中，不為飲食起求欲想，精勤思惟，是名三法多所饒益修安那般那念。復次，比丘！初夜、後夜不著睡眠，精勤思惟，是名四法多所饒益修安那般那念。復次，比丘！空閑林中，離諸憒閙，是名五法多種饒益修習安那般那念。",
+      "sourceLocator": "anapana/index.html#sa801 blockquote[1] p[1]",
+      "sourceCard": "anapana#sa801",
+      "excerptGroup": "anapana#sa801",
+      "zhHans": "有五法，多所饶益修安那般那念。何等为五？住于净戒波罗提木叉律仪，威仪行处具足，于微细罪能生怖畏，受持学戒，是名第一多所饶益修习安那般那念。复次，比丘！少欲、少事、少务，是名二法多所饶益修习安那般那念。复次，比丘！饮食知量，多少得中，不为饮食起求欲想，精勤思惟，是名三法多所饶益修安那般那念。复次，比丘！初夜、后夜不著睡眠，精勤思惟，是名四法多所饶益修安那般那念。复次，比丘！空闲林中，离诸愦閙，是名五法多种饶益修习安那般那念。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "漢譯經文",
+      "url": "https://suttacentral.net/sa801/lzh/taisho",
+      "role": "original"
+    },
+    {
+      "label": "註解導讀",
+      "url": "https://buddhaspace.org/agama/sub/801.html",
+      "role": "annotation"
+    },
+    {
+      "label": "SutraZen · 安那般那與止觀",
+      "url": "/anapana/index.html#sa801",
+      "role": "guide"
+    }
+  ],
+  "conversion": {
+    "engine": "opencc-python-reimplemented",
+    "version": "0.1.7",
+    "configuration": "t2s",
+    "notice": {
+      "zh-Hant": "簡體為 OpenCC 字形轉換顯示版，未另作翻譯；可切回原繁體底本。",
+      "zh-Hans": "简体为 OpenCC 字形转换显示版，未另作翻译；可切回原繁体底本。",
+      "en": "Simplified Chinese is an OpenCC character-converted display; the original Traditional Chinese is retained.",
+      "ja": "簡体字は OpenCC による字体変換表示です。繁体字の原文も確認できます。"
+    }
+  },
+  "provenance": {
+    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
+    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "sourceExcerpts": [
+      {
+        "topicId": "anapana",
+        "cardId": "sa801",
+        "sourceUid": "sa801",
+        "title": "《雜阿含經》第801經",
+        "paragraphs": [
+          {
+            "id": "sa801-anapana-q01-p001",
+            "zhHant": "有五法，多所饒益修安那般那念。何等為五？住於淨戒波羅提木叉律儀，威儀行處具足，於微細罪能生怖畏，受持學戒，是名第一多所饒益修習安那般那念。復次，比丘！少欲、少事、少務，是名二法多所饒益修習安那般那念。復次，比丘！飲食知量，多少得中，不為飲食起求欲想，精勤思惟，是名三法多所饒益修安那般那念。復次，比丘！初夜、後夜不著睡眠，精勤思惟，是名四法多所饒益修安那般那念。復次，比丘！空閑林中，離諸憒閙，是名五法多種饒益修習安那般那念。",
+            "sourceLocator": "anapana/index.html#sa801 blockquote[1] p[1]"
+          }
+        ],
+        "sources": [
+          {
+            "label": "漢譯經文",
+            "url": "https://suttacentral.net/sa801/lzh/taisho",
+            "role": "original"
+          },
+          {
+            "label": "註解導讀",
+            "url": "https://buddhaspace.org/agama/sub/801.html",
+            "role": "annotation"
+          },
+          {
+            "label": "SutraZen · 安那般那與止觀",
+            "url": "/anapana/index.html#sa801",
+            "role": "guide"
+          }
+        ],
+        "sourceMetadata": [
+          "安那般那與止觀 · 經典出處",
+          "北傳漢譯 · 大正藏 T02，No.99",
+          "說明淨戒、少欲少事少務、飲食知量、警策清醒與空閑林中等準備。"
+        ],
+        "guidePath": "anapana/index.html",
+        "guideSha256": "3cca63f40dbb2b83225715be70ac2360826a5d8c59abeb9c48a4c605e0bd017d"
+      }
+    ]
+  },
+  "version": "reader-4e9035b23d42e6a2",
+  "contentVersion": "reader-4e9035b23d42e6a2"
+}

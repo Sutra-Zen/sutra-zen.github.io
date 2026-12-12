@@ -1,0 +1,113 @@
+{
+  "id": "da5-original",
+  "uid": "da5",
+  "kind": "agama",
+  "title": {
+    "zh-Hant": "《長阿含經》第5經〈初小緣經〉",
+    "zh-Hans": "《长阿含经》第5经〈初小缘经〉",
+    "en": "DA 5",
+    "ja": "DA 5"
+  },
+  "number": "DA 5",
+  "languages": [
+    "zh-Hant",
+    "zh-Hans"
+  ],
+  "availability": "excerpt",
+  "paragraphs": [
+    {
+      "id": "da5-four-fruits-ten-fetters-q01-p001",
+      "zhHant": "向須陀洹、得須陀洹；向斯陀含，得斯陀含；向阿那含，得阿那含；向阿羅漢，得阿羅漢；四雙八輩，是為如來弟子眾也。",
+      "sourceLocator": "four-fruits-ten-fetters/index.html#da5 blockquote[1] p[1]",
+      "sourceCard": "four-fruits-ten-fetters#da5",
+      "excerptGroup": "four-fruits-ten-fetters#da5",
+      "zhHans": "向须陀洹、得须陀洹；向斯陀含，得斯陀含；向阿那含，得阿那含；向阿罗汉，得阿罗汉；四双八辈，是为如来弟子众也。"
+    },
+    {
+      "id": "da5-four-fruits-ten-fetters-q01-p002",
+      "zhHant": "婆悉吒！諸婆羅門種、居士、首陀羅種亦應如是篤信於佛、信法、信眾，成就聖戒。",
+      "sourceLocator": "four-fruits-ten-fetters/index.html#da5 blockquote[1] p[2]",
+      "sourceCard": "four-fruits-ten-fetters#da5",
+      "excerptGroup": "four-fruits-ten-fetters#da5",
+      "zhHans": "婆悉咤！诸婆罗门种、居士、首陀罗种亦应如是笃信于佛、信法、信众，成就圣戒。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "漢譯經文",
+      "url": "https://suttacentral.net/da5/lzh/taisho",
+      "role": "original"
+    },
+    {
+      "label": "註解導讀",
+      "url": "https://buddhaspace.org/agama3/5.html",
+      "role": "annotation"
+    },
+    {
+      "label": "SutraZen · 四向四果與十結",
+      "url": "/four-fruits-ten-fetters/index.html#da5",
+      "role": "guide"
+    }
+  ],
+  "conversion": {
+    "engine": "opencc-python-reimplemented",
+    "version": "0.1.7",
+    "configuration": "t2s",
+    "notice": {
+      "zh-Hant": "簡體為 OpenCC 字形轉換顯示版，未另作翻譯；可切回原繁體底本。",
+      "zh-Hans": "简体为 OpenCC 字形转换显示版，未另作翻译；可切回原繁体底本。",
+      "en": "Simplified Chinese is an OpenCC character-converted display; the original Traditional Chinese is retained.",
+      "ja": "簡体字は OpenCC による字体変換表示です。繁体字の原文も確認できます。"
+    }
+  },
+  "provenance": {
+    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
+    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "sourceExcerpts": [
+      {
+        "topicId": "four-fruits-ten-fetters",
+        "cardId": "da5",
+        "sourceUid": "da5",
+        "title": "《長阿含經》第5經〈初小緣經〉",
+        "paragraphs": [
+          {
+            "id": "da5-four-fruits-ten-fetters-q01-p001",
+            "zhHant": "向須陀洹、得須陀洹；向斯陀含，得斯陀含；向阿那含，得阿那含；向阿羅漢，得阿羅漢；四雙八輩，是為如來弟子眾也。",
+            "sourceLocator": "four-fruits-ten-fetters/index.html#da5 blockquote[1] p[1]"
+          },
+          {
+            "id": "da5-four-fruits-ten-fetters-q01-p002",
+            "zhHant": "婆悉吒！諸婆羅門種、居士、首陀羅種亦應如是篤信於佛、信法、信眾，成就聖戒。",
+            "sourceLocator": "four-fruits-ten-fetters/index.html#da5 blockquote[1] p[2]"
+          }
+        ],
+        "sources": [
+          {
+            "label": "漢譯經文",
+            "url": "https://suttacentral.net/da5/lzh/taisho",
+            "role": "original"
+          },
+          {
+            "label": "註解導讀",
+            "url": "https://buddhaspace.org/agama3/5.html",
+            "role": "annotation"
+          },
+          {
+            "label": "SutraZen · 四向四果與十結",
+            "url": "/four-fruits-ten-fetters/index.html#da5",
+            "role": "guide"
+          }
+        ],
+        "sourceMetadata": [
+          "四向四果與十結 · 經典出處",
+          "北傳漢譯 · 大正藏 T01，No.1 · 卷6",
+          "四雙八輩的列舉，以及不同種姓同樣能篤信三寶、成就聖戒的教導。"
+        ],
+        "guidePath": "four-fruits-ten-fetters/index.html",
+        "guideSha256": "16f13f9b3df30beba67ec1b82c981df8bc6802e3837d67e6691510a49943e118"
+      }
+    ]
+  },
+  "version": "reader-4e9035b23d42e6a2",
+  "contentVersion": "reader-4e9035b23d42e6a2"
+}

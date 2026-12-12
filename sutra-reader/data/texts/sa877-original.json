@@ -1,0 +1,100 @@
+{
+  "id": "sa877-original",
+  "uid": "sa877",
+  "kind": "agama",
+  "title": {
+    "zh-Hant": "《雜阿含經》第877經",
+    "zh-Hans": "《杂阿含经》第877经",
+    "en": "SA 877",
+    "ja": "SA 877"
+  },
+  "number": "SA 877",
+  "languages": [
+    "zh-Hant",
+    "zh-Hans"
+  ],
+  "availability": "excerpt",
+  "paragraphs": [
+    {
+      "id": "sa877-right-effort-q01-p001",
+      "zhHant": "有四正斷。何等為四？一者斷斷，二者律儀斷，三者隨護斷，四者修斷。云何為斷斷？謂比丘亦已起惡不善法斷，生欲、方便、精勤、心攝受，是為斷斷。云何律儀斷？未起惡不善法不起，生欲、方便、精勤、攝受，是名律儀斷。云何隨護斷？未起善法令起，生欲、方便、精勤攝受，是名隨護斷。云何修斷？已起善法增益修習，生欲、方便、精勤、攝受，是為修斷。",
+      "sourceLocator": "right-effort/index.html#sa877 blockquote[1] p[1]",
+      "sourceCard": "right-effort#sa877",
+      "excerptGroup": "right-effort#sa877",
+      "zhHans": "有四正断。何等为四？一者断断，二者律仪断，三者随护断，四者修断。云何为断断？谓比丘亦已起恶不善法断，生欲、方便、精勤、心摄受，是为断断。云何律仪断？未起恶不善法不起，生欲、方便、精勤、摄受，是名律仪断。云何随护断？未起善法令起，生欲、方便、精勤摄受，是名随护断。云何修断？已起善法增益修习，生欲、方便、精勤、摄受，是为修断。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "漢譯經文",
+      "url": "https://suttacentral.net/sa877/lzh/taisho",
+      "role": "original"
+    },
+    {
+      "label": "註解導讀",
+      "url": "https://buddhaspace.org/agama/sub/877.html",
+      "role": "annotation"
+    },
+    {
+      "label": "SutraZen · 四正勤",
+      "url": "/right-effort/index.html#sa877",
+      "role": "guide"
+    }
+  ],
+  "conversion": {
+    "engine": "opencc-python-reimplemented",
+    "version": "0.1.7",
+    "configuration": "t2s",
+    "notice": {
+      "zh-Hant": "簡體為 OpenCC 字形轉換顯示版，未另作翻譯；可切回原繁體底本。",
+      "zh-Hans": "简体为 OpenCC 字形转换显示版，未另作翻译；可切回原繁体底本。",
+      "en": "Simplified Chinese is an OpenCC character-converted display; the original Traditional Chinese is retained.",
+      "ja": "簡体字は OpenCC による字体変換表示です。繁体字の原文も確認できます。"
+    }
+  },
+  "provenance": {
+    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
+    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "sourceExcerpts": [
+      {
+        "topicId": "right-effort",
+        "cardId": "sa877",
+        "sourceUid": "sa877",
+        "title": "《雜阿含經》第877經",
+        "paragraphs": [
+          {
+            "id": "sa877-right-effort-q01-p001",
+            "zhHant": "有四正斷。何等為四？一者斷斷，二者律儀斷，三者隨護斷，四者修斷。云何為斷斷？謂比丘亦已起惡不善法斷，生欲、方便、精勤、心攝受，是為斷斷。云何律儀斷？未起惡不善法不起，生欲、方便、精勤、攝受，是名律儀斷。云何隨護斷？未起善法令起，生欲、方便、精勤攝受，是名隨護斷。云何修斷？已起善法增益修習，生欲、方便、精勤、攝受，是為修斷。",
+            "sourceLocator": "right-effort/index.html#sa877 blockquote[1] p[1]"
+          }
+        ],
+        "sources": [
+          {
+            "label": "漢譯經文",
+            "url": "https://suttacentral.net/sa877/lzh/taisho",
+            "role": "original"
+          },
+          {
+            "label": "註解導讀",
+            "url": "https://buddhaspace.org/agama/sub/877.html",
+            "role": "annotation"
+          },
+          {
+            "label": "SutraZen · 四正勤",
+            "url": "/right-effort/index.html#sa877",
+            "role": "guide"
+          }
+        ],
+        "sourceMetadata": [
+          "四正勤 · 經典出處",
+          "北傳漢譯 · 大正藏 T02，No.99",
+          "分別說明斷斷、律儀斷、隨護斷與修斷，對照斷惡、防惡、生善與增善的精進方向。"
+        ],
+        "guidePath": "right-effort/index.html",
+        "guideSha256": "6f277ec37a53eeae4a94f5ac98f1643542dccb6dfb87e72e6f7f656560452698"
+      }
+    ]
+  },
+  "version": "reader-4e9035b23d42e6a2",
+  "contentVersion": "reader-4e9035b23d42e6a2"
+}

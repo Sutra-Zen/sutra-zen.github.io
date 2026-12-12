@@ -1,0 +1,100 @@
+{
+  "id": "sa777-original",
+  "uid": "sa777",
+  "kind": "agama",
+  "title": {
+    "zh-Hant": "《雜阿含經》第777經〈一法〉",
+    "zh-Hans": "《杂阿含经》第777经〈一法〉",
+    "en": "SA 777",
+    "ja": "SA 777"
+  },
+  "number": "SA 777",
+  "languages": [
+    "zh-Hant",
+    "zh-Hans"
+  ],
+  "availability": "excerpt",
+  "paragraphs": [
+    {
+      "id": "sa777-eightfold-path-q01-p001",
+      "zhHant": "我於內法中，不見一法，未生惡不善法令不生，已生惡不善法令滅，未生善法令生，已生善法重生令增廣，如說正思惟。",
+      "sourceLocator": "eightfold-path/index.html#sa777 blockquote[1] p[1]",
+      "sourceCard": "eightfold-path#sa777",
+      "excerptGroup": "eightfold-path#sa777",
+      "zhHans": "我于内法中，不见一法，未生恶不善法令不生，已生恶不善法令灭，未生善法令生，已生善法重生令增广，如说正思惟。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "漢譯經文",
+      "url": "https://suttacentral.net/sa777/lzh/taisho",
+      "role": "original"
+    },
+    {
+      "label": "註解導讀",
+      "url": "https://buddhaspace.org/agama/sub/777.html",
+      "role": "annotation"
+    },
+    {
+      "label": "SutraZen · 八正道與十善業道",
+      "url": "/eightfold-path/index.html#sa777",
+      "role": "guide"
+    }
+  ],
+  "conversion": {
+    "engine": "opencc-python-reimplemented",
+    "version": "0.1.7",
+    "configuration": "t2s",
+    "notice": {
+      "zh-Hant": "簡體為 OpenCC 字形轉換顯示版，未另作翻譯；可切回原繁體底本。",
+      "zh-Hans": "简体为 OpenCC 字形转换显示版，未另作翻译；可切回原繁体底本。",
+      "en": "Simplified Chinese is an OpenCC character-converted display; the original Traditional Chinese is retained.",
+      "ja": "簡体字は OpenCC による字体変換表示です。繁体字の原文も確認できます。"
+    }
+  },
+  "provenance": {
+    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
+    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "sourceExcerpts": [
+      {
+        "topicId": "eightfold-path",
+        "cardId": "sa777",
+        "sourceUid": "sa777",
+        "title": "《雜阿含經》第777經〈一法〉",
+        "paragraphs": [
+          {
+            "id": "sa777-eightfold-path-q01-p001",
+            "zhHant": "我於內法中，不見一法，未生惡不善法令不生，已生惡不善法令滅，未生善法令生，已生善法重生令增廣，如說正思惟。",
+            "sourceLocator": "eightfold-path/index.html#sa777 blockquote[1] p[1]"
+          }
+        ],
+        "sources": [
+          {
+            "label": "漢譯經文",
+            "url": "https://suttacentral.net/sa777/lzh/taisho",
+            "role": "original"
+          },
+          {
+            "label": "註解導讀",
+            "url": "https://buddhaspace.org/agama/sub/777.html",
+            "role": "annotation"
+          },
+          {
+            "label": "SutraZen · 八正道與十善業道",
+            "url": "/eightfold-path/index.html#sa777",
+            "role": "guide"
+          }
+        ],
+        "sourceMetadata": [
+          "八正道與十善業道 · 經典出處",
+          "北傳漢譯 · 大正藏 T02，No.99",
+          "正思惟使未生惡法不生、已生惡法滅，並令善法生起增廣。"
+        ],
+        "guidePath": "eightfold-path/index.html",
+        "guideSha256": "ce22458ac6b7561649afc4657d129e124d0db62121253563be205639261d9fff"
+      }
+    ]
+  },
+  "version": "reader-4e9035b23d42e6a2",
+  "contentVersion": "reader-4e9035b23d42e6a2"
+}

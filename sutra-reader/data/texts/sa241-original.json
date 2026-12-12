@@ -1,0 +1,100 @@
+{
+  "id": "sa241-original",
+  "uid": "sa241",
+  "kind": "agama",
+  "title": {
+    "zh-Hant": "《雜阿含經》第241經〈燒熱〉",
+    "zh-Hans": "《杂阿含经》第241经〈烧热〉",
+    "en": "SA 241",
+    "ja": "SA 241"
+  },
+  "number": "SA 241",
+  "languages": [
+    "zh-Hant",
+    "zh-Hans"
+  ],
+  "availability": "excerpt",
+  "paragraphs": [
+    {
+      "id": "sa241-eightfold-path-q01-p001",
+      "zhHant": "我從今日當正思惟：「觀眼無常、有為、心緣生法，若色、眼識、眼觸、眼觸因緣生受，內覺若苦、若樂、不苦不樂，彼亦無常、有為、心緣生法。",
+      "sourceLocator": "eightfold-path/index.html#sa241 blockquote[1] p[1]",
+      "sourceCard": "eightfold-path#sa241",
+      "excerptGroup": "eightfold-path#sa241",
+      "zhHans": "我从今日当正思惟：「观眼无常、有为、心缘生法，若色、眼识、眼触、眼触因缘生受，内觉若苦、若乐、不苦不乐，彼亦无常、有为、心缘生法。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "漢譯經文",
+      "url": "https://suttacentral.net/sa241/lzh/taisho",
+      "role": "original"
+    },
+    {
+      "label": "註解導讀",
+      "url": "https://buddhaspace.org/agama/sub/241.html",
+      "role": "annotation"
+    },
+    {
+      "label": "SutraZen · 八正道與十善業道",
+      "url": "/eightfold-path/index.html#sa241",
+      "role": "guide"
+    }
+  ],
+  "conversion": {
+    "engine": "opencc-python-reimplemented",
+    "version": "0.1.7",
+    "configuration": "t2s",
+    "notice": {
+      "zh-Hant": "簡體為 OpenCC 字形轉換顯示版，未另作翻譯；可切回原繁體底本。",
+      "zh-Hans": "简体为 OpenCC 字形转换显示版，未另作翻译；可切回原繁体底本。",
+      "en": "Simplified Chinese is an OpenCC character-converted display; the original Traditional Chinese is retained.",
+      "ja": "簡体字は OpenCC による字体変換表示です。繁体字の原文も確認できます。"
+    }
+  },
+  "provenance": {
+    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
+    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "sourceExcerpts": [
+      {
+        "topicId": "eightfold-path",
+        "cardId": "sa241",
+        "sourceUid": "sa241",
+        "title": "《雜阿含經》第241經〈燒熱〉",
+        "paragraphs": [
+          {
+            "id": "sa241-eightfold-path-q01-p001",
+            "zhHant": "我從今日當正思惟：「觀眼無常、有為、心緣生法，若色、眼識、眼觸、眼觸因緣生受，內覺若苦、若樂、不苦不樂，彼亦無常、有為、心緣生法。",
+            "sourceLocator": "eightfold-path/index.html#sa241 blockquote[1] p[1]"
+          }
+        ],
+        "sources": [
+          {
+            "label": "漢譯經文",
+            "url": "https://suttacentral.net/sa241/lzh/taisho",
+            "role": "original"
+          },
+          {
+            "label": "註解導讀",
+            "url": "https://buddhaspace.org/agama/sub/241.html",
+            "role": "annotation"
+          },
+          {
+            "label": "SutraZen · 八正道與十善業道",
+            "url": "/eightfold-path/index.html#sa241",
+            "role": "guide"
+          }
+        ],
+        "sourceMetadata": [
+          "八正道與十善業道 · 經典出處",
+          "北傳漢譯 · 大正藏 T02，No.99",
+          "以強烈譬喻警策不取色相，並教導觀察六處、觸與受的無常。"
+        ],
+        "guidePath": "eightfold-path/index.html",
+        "guideSha256": "ce22458ac6b7561649afc4657d129e124d0db62121253563be205639261d9fff"
+      }
+    ]
+  },
+  "version": "reader-4e9035b23d42e6a2",
+  "contentVersion": "reader-4e9035b23d42e6a2"
+}

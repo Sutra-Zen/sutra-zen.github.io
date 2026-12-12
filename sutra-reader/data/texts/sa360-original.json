@@ -1,0 +1,139 @@
+{
+  "id": "sa360-original",
+  "uid": "sa360",
+  "kind": "agama",
+  "title": {
+    "zh-Hant": "《雜阿含經》第360經",
+    "zh-Hans": "《杂阿含经》第360经",
+    "en": "SA 360",
+    "ja": "SA 360"
+  },
+  "number": "SA 360",
+  "languages": [
+    "zh-Hant",
+    "zh-Hans"
+  ],
+  "availability": "full",
+  "paragraphs": [
+    {
+      "id": "sa360-twelve-links-q01-p001",
+      "zhHant": "如是我聞：",
+      "sourceLocator": "twelve-links/index.html#sa360 blockquote[1] p[1]",
+      "sourceCard": "twelve-links#sa360",
+      "excerptGroup": "twelve-links#sa360",
+      "zhHans": "如是我闻："
+    },
+    {
+      "id": "sa360-twelve-links-q01-p002",
+      "zhHant": "一時，佛住舍衛國祇樹給孤獨園。",
+      "sourceLocator": "twelve-links/index.html#sa360 blockquote[1] p[2]",
+      "sourceCard": "twelve-links#sa360",
+      "excerptGroup": "twelve-links#sa360",
+      "zhHans": "一时，佛住舍卫国祇树给孤独园。"
+    },
+    {
+      "id": "sa360-twelve-links-q01-p003",
+      "zhHant": "爾時，世尊告諸比丘：「若思量、若妄想者，則有使攀緣識住；有攀緣識住故，入於名色；入名色故，有未來世生、老、病、死、憂、悲、惱、苦，如是純大苦聚集。若不思量、無妄想，無使、無攀緣識住；無攀緣識住故，不入名色，不入名色故，生、老、病、死、憂、悲、惱、苦滅，如是純大苦聚滅。」",
+      "sourceLocator": "twelve-links/index.html#sa360 blockquote[1] p[3]",
+      "sourceCard": "twelve-links#sa360",
+      "excerptGroup": "twelve-links#sa360",
+      "zhHans": "尔时，世尊告诸比丘：「若思量、若妄想者，则有使攀缘识住；有攀缘识住故，入于名色；入名色故，有未来世生、老、病、死、忧、悲、恼、苦，如是纯大苦聚集。若不思量、无妄想，无使、无攀缘识住；无攀缘识住故，不入名色，不入名色故，生、老、病、死、忧、悲、恼、苦灭，如是纯大苦聚灭。」"
+    },
+    {
+      "id": "sa360-twelve-links-q01-p004",
+      "zhHant": "佛說此經已，諸比丘聞佛所說，歡喜奉行。",
+      "sourceLocator": "twelve-links/index.html#sa360 blockquote[1] p[4]",
+      "sourceCard": "twelve-links#sa360",
+      "excerptGroup": "twelve-links#sa360",
+      "zhHans": "佛说此经已，诸比丘闻佛所说，欢喜奉行。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "漢譯經文",
+      "url": "https://suttacentral.net/sa360/lzh/taisho",
+      "role": "original"
+    },
+    {
+      "label": "註解導讀",
+      "url": "https://buddhaspace.org/agama/sub/360.html",
+      "role": "annotation"
+    },
+    {
+      "label": "SutraZen · 十二因緣",
+      "url": "/twelve-links/index.html#sa360",
+      "role": "guide"
+    }
+  ],
+  "conversion": {
+    "engine": "opencc-python-reimplemented",
+    "version": "0.1.7",
+    "configuration": "t2s",
+    "notice": {
+      "zh-Hant": "簡體為 OpenCC 字形轉換顯示版，未另作翻譯；可切回原繁體底本。",
+      "zh-Hans": "简体为 OpenCC 字形转换显示版，未另作翻译；可切回原繁体底本。",
+      "en": "Simplified Chinese is an OpenCC character-converted display; the original Traditional Chinese is retained.",
+      "ja": "簡体字は OpenCC による字体変換表示です。繁体字の原文も確認できます。"
+    }
+  },
+  "provenance": {
+    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
+    "coverageBasis": "Complete selected local transcription with discourse opening/closing, or complete T251 text.",
+    "sourceExcerpts": [
+      {
+        "topicId": "twelve-links",
+        "cardId": "sa360",
+        "sourceUid": "sa360",
+        "title": "《雜阿含經》第360經",
+        "paragraphs": [
+          {
+            "id": "sa360-twelve-links-q01-p001",
+            "zhHant": "如是我聞：",
+            "sourceLocator": "twelve-links/index.html#sa360 blockquote[1] p[1]"
+          },
+          {
+            "id": "sa360-twelve-links-q01-p002",
+            "zhHant": "一時，佛住舍衛國祇樹給孤獨園。",
+            "sourceLocator": "twelve-links/index.html#sa360 blockquote[1] p[2]"
+          },
+          {
+            "id": "sa360-twelve-links-q01-p003",
+            "zhHant": "爾時，世尊告諸比丘：「若思量、若妄想者，則有使攀緣識住；有攀緣識住故，入於名色；入名色故，有未來世生、老、病、死、憂、悲、惱、苦，如是純大苦聚集。若不思量、無妄想，無使、無攀緣識住；無攀緣識住故，不入名色，不入名色故，生、老、病、死、憂、悲、惱、苦滅，如是純大苦聚滅。」",
+            "sourceLocator": "twelve-links/index.html#sa360 blockquote[1] p[3]"
+          },
+          {
+            "id": "sa360-twelve-links-q01-p004",
+            "zhHant": "佛說此經已，諸比丘聞佛所說，歡喜奉行。",
+            "sourceLocator": "twelve-links/index.html#sa360 blockquote[1] p[4]"
+          }
+        ],
+        "sources": [
+          {
+            "label": "漢譯經文",
+            "url": "https://suttacentral.net/sa360/lzh/taisho",
+            "role": "original"
+          },
+          {
+            "label": "註解導讀",
+            "url": "https://buddhaspace.org/agama/sub/360.html",
+            "role": "annotation"
+          },
+          {
+            "label": "SutraZen · 十二因緣",
+            "url": "/twelve-links/index.html#sa360",
+            "role": "guide"
+          }
+        ],
+        "sourceMetadata": [
+          "識住與名色",
+          "北傳漢譯 · 大正藏 T02，No.99",
+          "思量、妄想、攀緣，與苦聚集及苦聚滅。"
+        ],
+        "guidePath": "twelve-links/index.html",
+        "guideSha256": "30e58655c94891bbeeebc3ae98b3936c17246854034393634430a99f7d00e17d"
+      }
+    ]
+  },
+  "version": "reader-4e9035b23d42e6a2",
+  "contentVersion": "reader-4e9035b23d42e6a2"
+}

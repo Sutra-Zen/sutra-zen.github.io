@@ -258,7 +258,7 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
     });
   }
 
-  function startPrologue({ onComplete, chainTrain = false, replay = false } = {}) {
+  function startPrologue({ onComplete, chainTrain = false, replay = false, primaryText = chainTrain ? '前往電車過場 →' : '進入標題頁' } = {}) {
     const finishToNext = () => {
       clearOverlay();
       if (chainTrain) {
@@ -281,7 +281,7 @@ export function createCutsceneController({ host, onEnterWorld } = {}) {
       paragraphs: PROLOGUE_PARAGRAPHS,
       paragraphIds: PROLOGUE_EVENTS.map(event => event.id),
       timing: PROLOGUE_TIMING,
-      primaryText: chainTrain ? '前往電車過場 →' : '進入標題頁',
+      primaryText,
       primaryAttr: 'data-ag-enter-title',
       onPrimary: finishToNext,
       secondaryText: '略過並前往地圖',

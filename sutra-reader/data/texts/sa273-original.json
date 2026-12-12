@@ -1,0 +1,100 @@
+{
+  "id": "sa273-original",
+  "uid": "sa273",
+  "kind": "agama",
+  "title": {
+    "zh-Hant": "《雜阿含經》第 273 經〈手聲喻〉",
+    "zh-Hans": "《杂阿含经》第 273 经〈手声喻〉",
+    "en": "SA 273",
+    "ja": "SA 273"
+  },
+  "number": "SA 273",
+  "languages": [
+    "zh-Hant",
+    "zh-Hans"
+  ],
+  "availability": "excerpt",
+  "paragraphs": [
+    {
+      "id": "sa273-six-senses-q01-p001",
+      "zhHant": "比丘！譬如兩手和合相對作聲。如是緣眼、色，生眼識，三事和合觸，觸俱生受、想、思。",
+      "sourceLocator": "six-senses/index.html#sa273 blockquote[1] p[1]",
+      "sourceCard": "six-senses#sa273",
+      "excerptGroup": "six-senses#sa273",
+      "zhHans": "比丘！譬如两手和合相对作声。如是缘眼、色，生眼识，三事和合触，触俱生受、想、思。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "漢譯經文",
+      "url": "https://suttacentral.net/sa273/lzh/taisho",
+      "role": "original"
+    },
+    {
+      "label": "註解導讀",
+      "url": "https://buddhaspace.org/agama/sub/273.html",
+      "role": "annotation"
+    },
+    {
+      "label": "SutraZen · 六處",
+      "url": "/six-senses/index.html#sa273",
+      "role": "guide"
+    }
+  ],
+  "conversion": {
+    "engine": "opencc-python-reimplemented",
+    "version": "0.1.7",
+    "configuration": "t2s",
+    "notice": {
+      "zh-Hant": "簡體為 OpenCC 字形轉換顯示版，未另作翻譯；可切回原繁體底本。",
+      "zh-Hans": "简体为 OpenCC 字形转换显示版，未另作翻译；可切回原繁体底本。",
+      "en": "Simplified Chinese is an OpenCC character-converted display; the original Traditional Chinese is retained.",
+      "ja": "簡体字は OpenCC による字体変換表示です。繁体字の原文も確認できます。"
+    }
+  },
+  "provenance": {
+    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
+    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "sourceExcerpts": [
+      {
+        "topicId": "six-senses",
+        "cardId": "sa273",
+        "sourceUid": "sa273",
+        "title": "《雜阿含經》第 273 經〈手聲喻〉",
+        "paragraphs": [
+          {
+            "id": "sa273-six-senses-q01-p001",
+            "zhHant": "比丘！譬如兩手和合相對作聲。如是緣眼、色，生眼識，三事和合觸，觸俱生受、想、思。",
+            "sourceLocator": "six-senses/index.html#sa273 blockquote[1] p[1]"
+          }
+        ],
+        "sources": [
+          {
+            "label": "漢譯經文",
+            "url": "https://suttacentral.net/sa273/lzh/taisho",
+            "role": "original"
+          },
+          {
+            "label": "註解導讀",
+            "url": "https://buddhaspace.org/agama/sub/273.html",
+            "role": "annotation"
+          },
+          {
+            "label": "SutraZen · 六處",
+            "url": "/six-senses/index.html#sa273",
+            "role": "guide"
+          }
+        ],
+        "sourceMetadata": [
+          "北傳漢譯 · 大正藏 T02，No.99",
+          "大正藏 T99，第 72 頁 b 欄起",
+          "佛陀以雙手相合而有聲為喻，說明根、境、識如何和合成觸。"
+        ],
+        "guidePath": "six-senses/index.html",
+        "guideSha256": "d50b6e4f9ce2ee60412ec4b382543936c4db7bc4d88f741db5da623f4ff2756d"
+      }
+    ]
+  },
+  "version": "reader-4e9035b23d42e6a2",
+  "contentVersion": "reader-4e9035b23d42e6a2"
+}

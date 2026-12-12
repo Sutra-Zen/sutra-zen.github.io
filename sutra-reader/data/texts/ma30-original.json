@@ -1,0 +1,100 @@
+{
+  "id": "ma30-original",
+  "uid": "ma30",
+  "kind": "agama",
+  "title": {
+    "zh-Hant": "《中阿含經》第 30 經〈象跡喻經〉",
+    "zh-Hans": "《中阿含经》第 30 经〈象迹喻经〉",
+    "en": "MA 30",
+    "ja": "MA 30"
+  },
+  "number": "MA 30",
+  "languages": [
+    "zh-Hant",
+    "zh-Hans"
+  ],
+  "availability": "excerpt",
+  "paragraphs": [
+    {
+      "id": "ma30-four-truths-q01-p001",
+      "zhHant": "諸賢！若有無量善法，彼一切法皆四聖諦所攝，來入四聖諦中，謂四聖諦於一切法最為第一。所以者何？攝受一切眾善法故。諸賢！猶如諸畜之跡，象跡為第一。所以者何？彼象跡者最廣大故。",
+      "sourceLocator": "four-truths/index.html#ma30 blockquote[1] p[1]",
+      "sourceCard": "four-truths#ma30",
+      "excerptGroup": "four-truths#ma30",
+      "zhHans": "诸贤！若有无量善法，彼一切法皆四圣谛所摄，来入四圣谛中，谓四圣谛于一切法最为第一。所以者何？摄受一切众善法故。诸贤！犹如诸畜之迹，象迹为第一。所以者何？彼象迹者最广大故。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "漢譯經文",
+      "url": "https://suttacentral.net/ma30/lzh/taisho",
+      "role": "original"
+    },
+    {
+      "label": "註解導讀",
+      "url": "https://buddhaspace.org/agama2/7.html#%E4%B8%89%E3%80%87_%E4%B8%AD%E9%98%BF%E5%90%AB%E8%88%8D%E6%A2%A8%E5%AD%90%E7%9B%B8%E6%87%89%E5%93%81%E8%B1%A1%E8%B7%A1%E5%96%BB%E7%B6%93%E7%AC%AC%E5%8D%81_%E5%88%9D%E4%B8%80%E6%97%A5%E8%AA%A6",
+      "role": "annotation"
+    },
+    {
+      "label": "SutraZen · 四聖諦",
+      "url": "/four-truths/index.html#ma30",
+      "role": "guide"
+    }
+  ],
+  "conversion": {
+    "engine": "opencc-python-reimplemented",
+    "version": "0.1.7",
+    "configuration": "t2s",
+    "notice": {
+      "zh-Hant": "簡體為 OpenCC 字形轉換顯示版，未另作翻譯；可切回原繁體底本。",
+      "zh-Hans": "简体为 OpenCC 字形转换显示版，未另作翻译；可切回原繁体底本。",
+      "en": "Simplified Chinese is an OpenCC character-converted display; the original Traditional Chinese is retained.",
+      "ja": "簡体字は OpenCC による字体変換表示です。繁体字の原文も確認できます。"
+    }
+  },
+  "provenance": {
+    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
+    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "sourceExcerpts": [
+      {
+        "topicId": "four-truths",
+        "cardId": "ma30",
+        "sourceUid": "ma30",
+        "title": "《中阿含經》第 30 經〈象跡喻經〉",
+        "paragraphs": [
+          {
+            "id": "ma30-four-truths-q01-p001",
+            "zhHant": "諸賢！若有無量善法，彼一切法皆四聖諦所攝，來入四聖諦中，謂四聖諦於一切法最為第一。所以者何？攝受一切眾善法故。諸賢！猶如諸畜之跡，象跡為第一。所以者何？彼象跡者最廣大故。",
+            "sourceLocator": "four-truths/index.html#ma30 blockquote[1] p[1]"
+          }
+        ],
+        "sources": [
+          {
+            "label": "漢譯經文",
+            "url": "https://suttacentral.net/ma30/lzh/taisho",
+            "role": "original"
+          },
+          {
+            "label": "註解導讀",
+            "url": "https://buddhaspace.org/agama2/7.html#%E4%B8%89%E3%80%87_%E4%B8%AD%E9%98%BF%E5%90%AB%E8%88%8D%E6%A2%A8%E5%AD%90%E7%9B%B8%E6%87%89%E5%93%81%E8%B1%A1%E8%B7%A1%E5%96%BB%E7%B6%93%E7%AC%AC%E5%8D%81_%E5%88%9D%E4%B8%80%E6%97%A5%E8%AA%A6",
+            "role": "annotation"
+          },
+          {
+            "label": "SutraZen · 四聖諦",
+            "url": "/four-truths/index.html#ma30",
+            "role": "guide"
+          }
+        ],
+        "sourceMetadata": [
+          "北傳漢譯",
+          "大正藏 T26，第 464 頁 b 欄第 17 行起",
+          "從象跡譬喻理解四聖諦如何總攝善法。"
+        ],
+        "guidePath": "four-truths/index.html",
+        "guideSha256": "3332f0fb8ad741f1cdff5e43c081e13305746a00d80d6fd7c83b6f22ebd37513"
+      }
+    ]
+  },
+  "version": "reader-4e9035b23d42e6a2",
+  "contentVersion": "reader-4e9035b23d42e6a2"
+}

@@ -1,0 +1,100 @@
+{
+  "id": "sa490-original",
+  "uid": "sa490",
+  "kind": "agama",
+  "title": {
+    "zh-Hant": "《雜阿含經》第490經",
+    "zh-Hans": "《杂阿含经》第490经",
+    "en": "SA 490",
+    "ja": "SA 490"
+  },
+  "number": "SA 490",
+  "languages": [
+    "zh-Hant",
+    "zh-Hans"
+  ],
+  "availability": "excerpt",
+  "paragraphs": [
+    {
+      "id": "sa490-four-fruits-ten-fetters-q01-p001",
+      "zhHant": "涅槃者，貪欲永盡，瞋恚永盡，愚癡永盡，一切諸煩惱永盡，是名涅槃。",
+      "sourceLocator": "four-fruits-ten-fetters/index.html#sa490 blockquote[1] p[1]",
+      "sourceCard": "four-fruits-ten-fetters#sa490",
+      "excerptGroup": "four-fruits-ten-fetters#sa490",
+      "zhHans": "涅槃者，贪欲永尽，瞋恚永尽，愚痴永尽，一切诸烦恼永尽，是名涅槃。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "漢譯經文",
+      "url": "https://suttacentral.net/sa490/lzh/taisho",
+      "role": "original"
+    },
+    {
+      "label": "註解導讀",
+      "url": "https://buddhaspace.org/agama/sub/490.html",
+      "role": "annotation"
+    },
+    {
+      "label": "SutraZen · 四向四果與十結",
+      "url": "/four-fruits-ten-fetters/index.html#sa490",
+      "role": "guide"
+    }
+  ],
+  "conversion": {
+    "engine": "opencc-python-reimplemented",
+    "version": "0.1.7",
+    "configuration": "t2s",
+    "notice": {
+      "zh-Hant": "簡體為 OpenCC 字形轉換顯示版，未另作翻譯；可切回原繁體底本。",
+      "zh-Hans": "简体为 OpenCC 字形转换显示版，未另作翻译；可切回原繁体底本。",
+      "en": "Simplified Chinese is an OpenCC character-converted display; the original Traditional Chinese is retained.",
+      "ja": "簡体字は OpenCC による字体変換表示です。繁体字の原文も確認できます。"
+    }
+  },
+  "provenance": {
+    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
+    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "sourceExcerpts": [
+      {
+        "topicId": "four-fruits-ten-fetters",
+        "cardId": "sa490",
+        "sourceUid": "sa490",
+        "title": "《雜阿含經》第490經",
+        "paragraphs": [
+          {
+            "id": "sa490-four-fruits-ten-fetters-q01-p001",
+            "zhHant": "涅槃者，貪欲永盡，瞋恚永盡，愚癡永盡，一切諸煩惱永盡，是名涅槃。",
+            "sourceLocator": "four-fruits-ten-fetters/index.html#sa490 blockquote[1] p[1]"
+          }
+        ],
+        "sources": [
+          {
+            "label": "漢譯經文",
+            "url": "https://suttacentral.net/sa490/lzh/taisho",
+            "role": "original"
+          },
+          {
+            "label": "註解導讀",
+            "url": "https://buddhaspace.org/agama/sub/490.html",
+            "role": "annotation"
+          },
+          {
+            "label": "SutraZen · 四向四果與十結",
+            "url": "/four-fruits-ten-fetters/index.html#sa490",
+            "role": "guide"
+          }
+        ],
+        "sourceMetadata": [
+          "四向四果與十結 · 經典出處",
+          "北傳漢譯 · 大正藏 T02，No.99 · 卷18",
+          "舍利弗以貪欲、瞋恚、愚癡及一切煩惱永盡說明涅槃。"
+        ],
+        "guidePath": "four-fruits-ten-fetters/index.html",
+        "guideSha256": "16f13f9b3df30beba67ec1b82c981df8bc6802e3837d67e6691510a49943e118"
+      }
+    ]
+  },
+  "version": "reader-4e9035b23d42e6a2",
+  "contentVersion": "reader-4e9035b23d42e6a2"
+}

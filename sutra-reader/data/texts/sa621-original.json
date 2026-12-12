@@ -1,0 +1,100 @@
+{
+  "id": "sa621-original",
+  "uid": "sa621",
+  "kind": "agama",
+  "title": {
+    "zh-Hant": "《雜阿含經》第621經",
+    "zh-Hans": "《杂阿含经》第621经",
+    "en": "SA 621",
+    "ja": "SA 621"
+  },
+  "number": "SA 621",
+  "languages": [
+    "zh-Hant",
+    "zh-Hans"
+  ],
+  "availability": "excerpt",
+  "paragraphs": [
+    {
+      "id": "sa621-mindfulness-q01-p001",
+      "zhHant": "此諸年少比丘當以四念處教令修習。云何為四？謂身身觀念住，精勤方便，不放逸行，正智正念，寂定於心，乃至知身；受、心、法法觀念住，精勤方便，不放逸行，正念正智，寂靜於心，乃至知法。",
+      "sourceLocator": "mindfulness/index.html#sa621 blockquote[1] p[1]",
+      "sourceCard": "mindfulness#sa621",
+      "excerptGroup": "mindfulness#sa621",
+      "zhHans": "此诸年少比丘当以四念处教令修习。云何为四？谓身身观念住，精勤方便，不放逸行，正智正念，寂定于心，乃至知身；受、心、法法观念住，精勤方便，不放逸行，正念正智，寂静于心，乃至知法。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "漢譯經文",
+      "url": "https://suttacentral.net/sa621/lzh/taisho",
+      "role": "original"
+    },
+    {
+      "label": "註解導讀",
+      "url": "https://buddhaspace.org/agama/sub/621.html",
+      "role": "annotation"
+    },
+    {
+      "label": "SutraZen · 四念處與四顛倒",
+      "url": "/mindfulness/index.html#sa621",
+      "role": "guide"
+    }
+  ],
+  "conversion": {
+    "engine": "opencc-python-reimplemented",
+    "version": "0.1.7",
+    "configuration": "t2s",
+    "notice": {
+      "zh-Hant": "簡體為 OpenCC 字形轉換顯示版，未另作翻譯；可切回原繁體底本。",
+      "zh-Hans": "简体为 OpenCC 字形转换显示版，未另作翻译；可切回原繁体底本。",
+      "en": "Simplified Chinese is an OpenCC character-converted display; the original Traditional Chinese is retained.",
+      "ja": "簡体字は OpenCC による字体変換表示です。繁体字の原文も確認できます。"
+    }
+  },
+  "provenance": {
+    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
+    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "sourceExcerpts": [
+      {
+        "topicId": "mindfulness",
+        "cardId": "sa621",
+        "sourceUid": "sa621",
+        "title": "《雜阿含經》第621經",
+        "paragraphs": [
+          {
+            "id": "sa621-mindfulness-q01-p001",
+            "zhHant": "此諸年少比丘當以四念處教令修習。云何為四？謂身身觀念住，精勤方便，不放逸行，正智正念，寂定於心，乃至知身；受、心、法法觀念住，精勤方便，不放逸行，正念正智，寂靜於心，乃至知法。",
+            "sourceLocator": "mindfulness/index.html#sa621 blockquote[1] p[1]"
+          }
+        ],
+        "sources": [
+          {
+            "label": "漢譯經文",
+            "url": "https://suttacentral.net/sa621/lzh/taisho",
+            "role": "original"
+          },
+          {
+            "label": "註解導讀",
+            "url": "https://buddhaspace.org/agama/sub/621.html",
+            "role": "annotation"
+          },
+          {
+            "label": "SutraZen · 四念處與四顛倒",
+            "url": "/mindfulness/index.html#sa621",
+            "role": "guide"
+          }
+        ],
+        "sourceMetadata": [
+          "四念處與四顛倒 · 經典出處",
+          "北傳漢譯 · 大正藏 T02，No.99",
+          "佛陀教導年少比丘修習四念處，精勤方便、不放逸，具正念與正智。"
+        ],
+        "guidePath": "mindfulness/index.html",
+        "guideSha256": "0b843c29ebbacdcde353d349d655bea3c4336f362d648fafa08e57c5b0c33d52"
+      }
+    ]
+  },
+  "version": "reader-4e9035b23d42e6a2",
+  "contentVersion": "reader-4e9035b23d42e6a2"
+}

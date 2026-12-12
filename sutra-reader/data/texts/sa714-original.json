@@ -1,0 +1,125 @@
+{
+  "id": "sa714-original",
+  "uid": "sa714",
+  "kind": "agama",
+  "title": {
+    "zh-Hant": "《雜阿含經》第714經",
+    "zh-Hans": "《杂阿含经》第714经",
+    "en": "SA 714",
+    "ja": "SA 714"
+  },
+  "number": "SA 714",
+  "languages": [
+    "zh-Hant",
+    "zh-Hans"
+  ],
+  "availability": "excerpt",
+  "paragraphs": [
+    {
+      "id": "sa714-seven-factors-q01-p001",
+      "zhHant": "諸比丘！若微劣心生、微劣猶豫，是時應修擇法覺分、精進覺分、喜覺分。所以者何？微劣心生、微劣猶豫，以此諸法示、教、照、喜。譬如小火，欲令其燃，足其乾薪。",
+      "sourceLocator": "seven-factors/index.html#sa714 blockquote[1] p[1]",
+      "sourceCard": "seven-factors#sa714",
+      "excerptGroup": "seven-factors#sa714",
+      "zhHans": "诸比丘！若微劣心生、微劣犹豫，是时应修择法觉分、精进觉分、喜觉分。所以者何？微劣心生、微劣犹豫，以此诸法示、教、照、喜。譬如小火，欲令其燃，足其干薪。"
+    },
+    {
+      "id": "sa714-seven-factors-q02-p001",
+      "zhHant": "若掉心生、掉心猶豫，修猗覺分、定覺分、捨覺分。所以者何？掉心生、掉心猶豫，此等諸法，能令內住一心攝持。譬如燃火，欲令其滅，足其燋炭，彼火則滅。",
+      "sourceLocator": "seven-factors/index.html#sa714 blockquote[2] p[1]",
+      "sourceCard": "seven-factors#sa714",
+      "excerptGroup": "seven-factors#sa714",
+      "zhHans": "若掉心生、掉心犹豫，修猗觉分、定觉分、舍觉分。所以者何？掉心生、掉心犹豫，此等诸法，能令内住一心摄持。譬如燃火，欲令其灭，足其燋炭，彼火则灭。"
+    },
+    {
+      "id": "sa714-seven-factors-q03-p001",
+      "zhHant": "念覺分者，一切兼助。",
+      "sourceLocator": "seven-factors/index.html#sa714 blockquote[3] p[1]",
+      "sourceCard": "seven-factors#sa714",
+      "excerptGroup": "seven-factors#sa714",
+      "zhHans": "念觉分者，一切兼助。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "漢譯經文",
+      "url": "https://suttacentral.net/sa714/lzh/taisho",
+      "role": "original"
+    },
+    {
+      "label": "註解導讀",
+      "url": "https://buddhaspace.org/agama/sub/714.html",
+      "role": "annotation"
+    },
+    {
+      "label": "SutraZen · 七覺支",
+      "url": "/seven-factors/index.html#sa714",
+      "role": "guide"
+    }
+  ],
+  "conversion": {
+    "engine": "opencc-python-reimplemented",
+    "version": "0.1.7",
+    "configuration": "t2s",
+    "notice": {
+      "zh-Hant": "簡體為 OpenCC 字形轉換顯示版，未另作翻譯；可切回原繁體底本。",
+      "zh-Hans": "简体为 OpenCC 字形转换显示版，未另作翻译；可切回原繁体底本。",
+      "en": "Simplified Chinese is an OpenCC character-converted display; the original Traditional Chinese is retained.",
+      "ja": "簡体字は OpenCC による字体変換表示です。繁体字の原文も確認できます。"
+    }
+  },
+  "provenance": {
+    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
+    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "sourceExcerpts": [
+      {
+        "topicId": "seven-factors",
+        "cardId": "sa714",
+        "sourceUid": "sa714",
+        "title": "《雜阿含經》第714經",
+        "paragraphs": [
+          {
+            "id": "sa714-seven-factors-q01-p001",
+            "zhHant": "諸比丘！若微劣心生、微劣猶豫，是時應修擇法覺分、精進覺分、喜覺分。所以者何？微劣心生、微劣猶豫，以此諸法示、教、照、喜。譬如小火，欲令其燃，足其乾薪。",
+            "sourceLocator": "seven-factors/index.html#sa714 blockquote[1] p[1]"
+          },
+          {
+            "id": "sa714-seven-factors-q02-p001",
+            "zhHant": "若掉心生、掉心猶豫，修猗覺分、定覺分、捨覺分。所以者何？掉心生、掉心猶豫，此等諸法，能令內住一心攝持。譬如燃火，欲令其滅，足其燋炭，彼火則滅。",
+            "sourceLocator": "seven-factors/index.html#sa714 blockquote[2] p[1]"
+          },
+          {
+            "id": "sa714-seven-factors-q03-p001",
+            "zhHant": "念覺分者，一切兼助。",
+            "sourceLocator": "seven-factors/index.html#sa714 blockquote[3] p[1]"
+          }
+        ],
+        "sources": [
+          {
+            "label": "漢譯經文",
+            "url": "https://suttacentral.net/sa714/lzh/taisho",
+            "role": "original"
+          },
+          {
+            "label": "註解導讀",
+            "url": "https://buddhaspace.org/agama/sub/714.html",
+            "role": "annotation"
+          },
+          {
+            "label": "SutraZen · 七覺支",
+            "url": "/seven-factors/index.html#sa714",
+            "role": "guide"
+          }
+        ],
+        "sourceMetadata": [
+          "七覺支 · 經典出處",
+          "北傳漢譯 · 大正藏 T02，No.99"
+        ],
+        "guidePath": "seven-factors/index.html",
+        "guideSha256": "dbc8132d638dda34214a738ce967c91c5830500b8ede3ada865c69fe051c6edb"
+      }
+    ]
+  },
+  "version": "reader-4e9035b23d42e6a2",
+  "contentVersion": "reader-4e9035b23d42e6a2"
+}

@@ -1,0 +1,100 @@
+{
+  "id": "ma200-original",
+  "uid": "ma200",
+  "kind": "agama",
+  "title": {
+    "zh-Hant": "《中阿含經》第200經〈阿梨吒經〉",
+    "zh-Hans": "《中阿含经》第200经〈阿梨咤经〉",
+    "en": "MA 200",
+    "ja": "MA 200"
+  },
+  "number": "MA 200",
+  "languages": [
+    "zh-Hant",
+    "zh-Hans"
+  ],
+  "availability": "excerpt",
+  "paragraphs": [
+    {
+      "id": "ma200-eightfold-path-q01-p001",
+      "zhHant": "如是。我為汝等長夜說栰喻法，欲令棄捨，不欲令受。若汝等知我長夜說栰喻法者，當以捨是法，況非法耶？",
+      "sourceLocator": "eightfold-path/index.html#ma200 blockquote[1] p[1]",
+      "sourceCard": "eightfold-path#ma200",
+      "excerptGroup": "eightfold-path#ma200",
+      "zhHans": "如是。我为汝等长夜说栰喻法，欲令弃舍，不欲令受。若汝等知我长夜说栰喻法者，当以舍是法，况非法耶？"
+    }
+  ],
+  "sources": [
+    {
+      "label": "漢譯經文",
+      "url": "https://suttacentral.net/ma200/lzh/taisho",
+      "role": "original"
+    },
+    {
+      "label": "註解導讀",
+      "url": "https://buddhaspace.org/main/modules/dokuwiki/",
+      "role": "annotation"
+    },
+    {
+      "label": "SutraZen · 八正道與十善業道",
+      "url": "/eightfold-path/index.html#ma200",
+      "role": "guide"
+    }
+  ],
+  "conversion": {
+    "engine": "opencc-python-reimplemented",
+    "version": "0.1.7",
+    "configuration": "t2s",
+    "notice": {
+      "zh-Hant": "簡體為 OpenCC 字形轉換顯示版，未另作翻譯；可切回原繁體底本。",
+      "zh-Hans": "简体为 OpenCC 字形转换显示版，未另作翻译；可切回原繁体底本。",
+      "en": "Simplified Chinese is an OpenCC character-converted display; the original Traditional Chinese is retained.",
+      "ja": "簡体字は OpenCC による字体変換表示です。繁体字の原文も確認できます。"
+    }
+  },
+  "provenance": {
+    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
+    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "sourceExcerpts": [
+      {
+        "topicId": "eightfold-path",
+        "cardId": "ma200",
+        "sourceUid": "ma200",
+        "title": "《中阿含經》第200經〈阿梨吒經〉",
+        "paragraphs": [
+          {
+            "id": "ma200-eightfold-path-q01-p001",
+            "zhHant": "如是。我為汝等長夜說栰喻法，欲令棄捨，不欲令受。若汝等知我長夜說栰喻法者，當以捨是法，況非法耶？",
+            "sourceLocator": "eightfold-path/index.html#ma200 blockquote[1] p[1]"
+          }
+        ],
+        "sources": [
+          {
+            "label": "漢譯經文",
+            "url": "https://suttacentral.net/ma200/lzh/taisho",
+            "role": "original"
+          },
+          {
+            "label": "註解導讀",
+            "url": "https://buddhaspace.org/main/modules/dokuwiki/",
+            "role": "annotation"
+          },
+          {
+            "label": "SutraZen · 八正道與十善業道",
+            "url": "/eightfold-path/index.html#ma200",
+            "role": "guide"
+          }
+        ],
+        "sourceMetadata": [
+          "八正道與十善業道 · 經典出處",
+          "北傳漢譯 · 大正藏 T01，No.26",
+          "筏喻說明法為渡越而用，善受解義，不把方法執取為負擔。"
+        ],
+        "guidePath": "eightfold-path/index.html",
+        "guideSha256": "ce22458ac6b7561649afc4657d129e124d0db62121253563be205639261d9fff"
+      }
+    ]
+  },
+  "version": "reader-4e9035b23d42e6a2",
+  "contentVersion": "reader-4e9035b23d42e6a2"
+}

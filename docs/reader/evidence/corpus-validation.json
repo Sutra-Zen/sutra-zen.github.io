@@ -1,0 +1,38 @@
+{
+  "status": "pass",
+  "version": "reader-4e9035b23d42e6a2",
+  "counts": {
+    "topics": 14,
+    "sourceCards": 96,
+    "entriesIncludingExtensions": 91,
+    "bilingualDatasets": 69,
+    "bilingualUnits": 1923,
+    "originalTexts": 74,
+    "sourceQuotationParagraphs": 294,
+    "originalColophons": 53
+  },
+  "japanese": {
+    "editions": 69,
+    "bodyParagraphsAndHeadings": 1485,
+    "footerParagraphs": 207,
+    "rubyMarks": 1189,
+    "pinnedRepository": 65,
+    "officialApiSnapshot": 4,
+    "originalWitnessPending": 74
+  },
+  "specialCases": {
+    "SA46_SN22.79": "two distinct texts, parallel mapping retained",
+    "SA55_SN22.48": "merged source-card aliases, body shared",
+    "DN2": "bilingual / Japanese only; no invented Agama",
+    "SA322": "two-paragraph Agama excerpt; relation none retained",
+    "FourTruths": "five cards, four entries, three complete bilingual datasets",
+    "MN10": "59 original units, 18 colophons, 32 explicitly attributed DN22 English supplements"
+  },
+  "limitations": [
+    "Checks retained source character and metadata fidelity, not independent philological certification of every existing guide quotation.",
+    "Japanese independent check verifies archived official source HTML and authority metadata; network retrieval research is preserved separately by Japanese corpus agent.",
+    "No browser, physical device, PWA installation or publication claim in this static audit."
+  ],
+  "inputIndexSha256": "7ef5a6a7d78562f51e79e25a410ec6dc877fc4b8e2f6cc64a1693f54ef213ab9",
+  "auditScriptSha256": "b31c970bbf2de4d2acb07678ad9bb54e2f68f9856892601b0d6d23935c8734fc"
+}

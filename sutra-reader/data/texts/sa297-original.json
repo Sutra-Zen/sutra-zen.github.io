@@ -1,0 +1,113 @@
+{
+  "id": "sa297-original",
+  "uid": "sa297",
+  "kind": "agama",
+  "title": {
+    "zh-Hant": "《雜阿含經》第297經〈大空法經〉",
+    "zh-Hans": "《杂阿含经》第297经〈大空法经〉",
+    "en": "SA 297",
+    "ja": "SA 297"
+  },
+  "number": "SA 297",
+  "languages": [
+    "zh-Hant",
+    "zh-Hans"
+  ],
+  "availability": "excerpt",
+  "paragraphs": [
+    {
+      "id": "sa297-four-fruits-ten-fetters-q01-p001",
+      "zhHant": "若比丘無明離欲而生明，彼無明滅則行滅，乃至純大苦聚滅，是名大空法經。",
+      "sourceLocator": "four-fruits-ten-fetters/index.html#sa297 blockquote[1] p[1]",
+      "sourceCard": "four-fruits-ten-fetters#sa297",
+      "excerptGroup": "four-fruits-ten-fetters#sa297",
+      "zhHans": "若比丘无明离欲而生明，彼无明灭则行灭，乃至纯大苦聚灭，是名大空法经。"
+    },
+    {
+      "id": "sa297-four-fruits-ten-fetters-q01-p002",
+      "zhHant": "斷其根本，如截多羅樹頭，於未來世成不生法。",
+      "sourceLocator": "four-fruits-ten-fetters/index.html#sa297 blockquote[1] p[2]",
+      "sourceCard": "four-fruits-ten-fetters#sa297",
+      "excerptGroup": "four-fruits-ten-fetters#sa297",
+      "zhHans": "断其根本，如截多罗树头，于未来世成不生法。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "漢譯經文",
+      "url": "https://suttacentral.net/sa297/lzh/taisho",
+      "role": "original"
+    },
+    {
+      "label": "註解導讀",
+      "url": "https://buddhaspace.org/agama/sub/297.html",
+      "role": "annotation"
+    },
+    {
+      "label": "SutraZen · 四向四果與十結",
+      "url": "/four-fruits-ten-fetters/index.html#sa297",
+      "role": "guide"
+    }
+  ],
+  "conversion": {
+    "engine": "opencc-python-reimplemented",
+    "version": "0.1.7",
+    "configuration": "t2s",
+    "notice": {
+      "zh-Hant": "簡體為 OpenCC 字形轉換顯示版，未另作翻譯；可切回原繁體底本。",
+      "zh-Hans": "简体为 OpenCC 字形转换显示版，未另作翻译；可切回原繁体底本。",
+      "en": "Simplified Chinese is an OpenCC character-converted display; the original Traditional Chinese is retained.",
+      "ja": "簡体字は OpenCC による字体変換表示です。繁体字の原文も確認できます。"
+    }
+  },
+  "provenance": {
+    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
+    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "sourceExcerpts": [
+      {
+        "topicId": "four-fruits-ten-fetters",
+        "cardId": "sa297",
+        "sourceUid": "sa297",
+        "title": "《雜阿含經》第297經〈大空法經〉",
+        "paragraphs": [
+          {
+            "id": "sa297-four-fruits-ten-fetters-q01-p001",
+            "zhHant": "若比丘無明離欲而生明，彼無明滅則行滅，乃至純大苦聚滅，是名大空法經。",
+            "sourceLocator": "four-fruits-ten-fetters/index.html#sa297 blockquote[1] p[1]"
+          },
+          {
+            "id": "sa297-four-fruits-ten-fetters-q01-p002",
+            "zhHant": "斷其根本，如截多羅樹頭，於未來世成不生法。",
+            "sourceLocator": "four-fruits-ten-fetters/index.html#sa297 blockquote[1] p[2]"
+          }
+        ],
+        "sources": [
+          {
+            "label": "漢譯經文",
+            "url": "https://suttacentral.net/sa297/lzh/taisho",
+            "role": "original"
+          },
+          {
+            "label": "註解導讀",
+            "url": "https://buddhaspace.org/agama/sub/297.html",
+            "role": "annotation"
+          },
+          {
+            "label": "SutraZen · 四向四果與十結",
+            "url": "/four-fruits-ten-fetters/index.html#sa297",
+            "role": "guide"
+          }
+        ],
+        "sourceMetadata": [
+          "四向四果與十結 · 經典出處",
+          "北傳漢譯 · 大正藏 T02，No.99 · 卷12",
+          "截多羅樹頭、未來不生的譬喻，原經語境是無明離欲而生明，乃至苦聚滅；插畫中的閃電是故事呈現。"
+        ],
+        "guidePath": "four-fruits-ten-fetters/index.html",
+        "guideSha256": "16f13f9b3df30beba67ec1b82c981df8bc6802e3837d67e6691510a49943e118"
+      }
+    ]
+  },
+  "version": "reader-4e9035b23d42e6a2",
+  "contentVersion": "reader-4e9035b23d42e6a2"
+}

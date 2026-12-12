@@ -1,0 +1,100 @@
+{
+  "id": "sa266-original",
+  "uid": "sa266",
+  "kind": "agama",
+  "title": {
+    "zh-Hant": "《雜阿含經》第266經",
+    "zh-Hans": "《杂阿含经》第266经",
+    "en": "SA 266",
+    "ja": "SA 266"
+  },
+  "number": "SA 266",
+  "languages": [
+    "zh-Hant",
+    "zh-Hans"
+  ],
+  "availability": "excerpt",
+  "paragraphs": [
+    {
+      "id": "sa266-four-fruits-ten-fetters-q01-p001",
+      "zhHant": "比丘！譬如狗子繫柱，彼繫不斷，長夜繞柱，輪迴而轉。如是，比丘！愚夫眾生不如實知色、色集、色滅、色味、色患、色離，長夜輪迴，順色而轉。如是不如實知受、想、行、識、識集、識滅、識味、識患、識離，長夜輪迴，順識而轉。",
+      "sourceLocator": "four-fruits-ten-fetters/index.html#sa266 blockquote[1] p[1]",
+      "sourceCard": "four-fruits-ten-fetters#sa266",
+      "excerptGroup": "four-fruits-ten-fetters#sa266",
+      "zhHans": "比丘！譬如狗子系柱，彼系不断，长夜绕柱，轮回而转。如是，比丘！愚夫众生不如实知色、色集、色灭、色味、色患、色离，长夜轮回，顺色而转。如是不如实知受、想、行、识、识集、识灭、识味、识患、识离，长夜轮回，顺识而转。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "漢譯經文",
+      "url": "https://suttacentral.net/sa266/lzh/taisho",
+      "role": "original"
+    },
+    {
+      "label": "註解導讀",
+      "url": "https://buddhaspace.org/agama/sub/266.html",
+      "role": "annotation"
+    },
+    {
+      "label": "SutraZen · 四向四果與十結",
+      "url": "/four-fruits-ten-fetters/index.html#sa266",
+      "role": "guide"
+    }
+  ],
+  "conversion": {
+    "engine": "opencc-python-reimplemented",
+    "version": "0.1.7",
+    "configuration": "t2s",
+    "notice": {
+      "zh-Hant": "簡體為 OpenCC 字形轉換顯示版，未另作翻譯；可切回原繁體底本。",
+      "zh-Hans": "简体为 OpenCC 字形转换显示版，未另作翻译；可切回原繁体底本。",
+      "en": "Simplified Chinese is an OpenCC character-converted display; the original Traditional Chinese is retained.",
+      "ja": "簡体字は OpenCC による字体変換表示です。繁体字の原文も確認できます。"
+    }
+  },
+  "provenance": {
+    "extraction": "Original inline scripture blockquotes from selected guide cards; HTML br to line breaks; no rewriting.",
+    "coverageBasis": "Only the selected guide quotations are present; no full-text claim.",
+    "sourceExcerpts": [
+      {
+        "topicId": "four-fruits-ten-fetters",
+        "cardId": "sa266",
+        "sourceUid": "sa266",
+        "title": "《雜阿含經》第266經",
+        "paragraphs": [
+          {
+            "id": "sa266-four-fruits-ten-fetters-q01-p001",
+            "zhHant": "比丘！譬如狗子繫柱，彼繫不斷，長夜繞柱，輪迴而轉。如是，比丘！愚夫眾生不如實知色、色集、色滅、色味、色患、色離，長夜輪迴，順色而轉。如是不如實知受、想、行、識、識集、識滅、識味、識患、識離，長夜輪迴，順識而轉。",
+            "sourceLocator": "four-fruits-ten-fetters/index.html#sa266 blockquote[1] p[1]"
+          }
+        ],
+        "sources": [
+          {
+            "label": "漢譯經文",
+            "url": "https://suttacentral.net/sa266/lzh/taisho",
+            "role": "original"
+          },
+          {
+            "label": "註解導讀",
+            "url": "https://buddhaspace.org/agama/sub/266.html",
+            "role": "annotation"
+          },
+          {
+            "label": "SutraZen · 四向四果與十結",
+            "url": "/four-fruits-ten-fetters/index.html#sa266",
+            "role": "guide"
+          }
+        ],
+        "sourceMetadata": [
+          "四向四果與十結 · 經典出處",
+          "北傳漢譯 · 大正藏 T02，No.99 · 卷10",
+          "狗子繫柱、輪迴而轉的譬喻。圖中柱與皮帶上的字屬故事圖解；原經以不如實知五陰及愛結未斷說明隨轉。"
+        ],
+        "guidePath": "four-fruits-ten-fetters/index.html",
+        "guideSha256": "16f13f9b3df30beba67ec1b82c981df8bc6802e3837d67e6691510a49943e118"
+      }
+    ]
+  },
+  "version": "reader-4e9035b23d42e6a2",
+  "contentVersion": "reader-4e9035b23d42e6a2"
+}

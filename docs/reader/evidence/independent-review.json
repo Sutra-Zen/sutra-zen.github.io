@@ -1,0 +1,1825 @@
+{
+  "time": "2026-12-12T15:29:25.760Z",
+  "scope": "Independent Chromium browser review; no physical iPhone/iPad or Safari claim.",
+  "fixture": "Route-override-only synthetic JA/EN text. No production Japanese/English alignment is claimed.",
+  "pinchLimit": "Viewport meta and touch-action inspected. Separate headless CDP synthesizePinchGesture attempt did not change visualViewport.scale; native pinch gesture is not claimed.",
+  "sourceHashes": {
+    "reader.js": "513afaffb45f8af9ea4f4608f3c7d70c224517f34af3f1ce89a5464e184e1a23",
+    "reader.css": "d10dd80971ffbf75a93aaa64fff0f37f20e79c26aef409cfb4faf73a3eb6695d",
+    "i18n.js": "1d0ad5f6624cb49328b6ad0aef66347e5e147f21aa67ef434668e7e2a261199d",
+    "state.js": "c091c5fcfdc7541074aea627173afd9f9b313c71d2ca76b423b20600210cd724",
+    "index.html": "33ee2ccaec854fbbada63e251154279323979ef4ef126e9df71c23233aea5b31"
+  },
+  "checks": [
+    {
+      "name": "synthetic fresh Japanese defaults: ruby on, English off",
+      "pass": true,
+      "rubyCount": 36,
+      "englishCount": 0
+    },
+    {
+      "name": "synthetic settings defaults",
+      "pass": true
+    },
+    {
+      "name": "synthetic wide Japanese/English side by side",
+      "pass": true,
+      "pair": {
+        "display": "grid",
+        "p": [
+          {
+            "x": 48,
+            "y": 330.03125,
+            "width": 513.5,
+            "bottom": 466.453125
+          },
+          {
+            "x": 603.5,
+            "y": 330.03125,
+            "width": 513.5,
+            "bottom": 396.1875
+          }
+        ]
+      }
+    },
+    {
+      "name": "synthetic ruby off preserves literal Japanese",
+      "pass": true
+    },
+    {
+      "name": "synthetic 28px wide Japanese above English",
+      "pass": true,
+      "pair": {
+        "display": "block",
+        "p": [
+          {
+            "x": 48,
+            "y": 330.03125,
+            "width": 1069,
+            "bottom": 450.40625
+          },
+          {
+            "x": 48,
+            "y": 468.59375,
+            "width": 1069,
+            "bottom": 517.59375
+          }
+        ]
+      }
+    },
+    {
+      "name": "synthetic 28px phone Japanese above English",
+      "pass": true,
+      "pair": {
+        "display": "block",
+        "p": [
+          {
+            "x": 22,
+            "y": 340.03125,
+            "width": 334,
+            "bottom": 701.15625
+          },
+          {
+            "x": 22,
+            "y": 719.34375,
+            "width": 334,
+            "bottom": 915.34375
+          }
+        ]
+      }
+    },
+    {
+      "name": "phone-portrait font28 100% geometry",
+      "pass": true,
+      "geometry": {
+        "innerWidth": 393,
+        "innerHeight": 852,
+        "docWidth": 393,
+        "scroll": {
+          "x": 0,
+          "y": 0,
+          "width": 393,
+          "height": 852,
+          "right": 393,
+          "bottom": 852,
+          "clientWidth": 378,
+          "scrollWidth": 378
+        },
+        "content": {
+          "x": 0,
+          "y": 68,
+          "width": 378,
+          "height": 124713.90625,
+          "right": 378,
+          "bottom": 124781.90625,
+          "clientWidth": 378,
+          "scrollWidth": 378
+        },
+        "top": {
+          "x": 0,
+          "y": 0,
+          "width": 393,
+          "height": 68,
+          "right": 393,
+          "bottom": 68,
+          "clientWidth": 393,
+          "scrollWidth": 393
+        },
+        "bottom": {
+          "x": 0,
+          "y": 782,
+          "width": 393,
+          "height": 70,
+          "right": 393,
+          "bottom": 852,
+          "clientWidth": 393,
+          "scrollWidth": 393
+        },
+        "text": [
+          {
+            "x": 22,
+            "right": 356,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 356,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 356,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 356,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 356,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 356,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 356,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 356,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 356,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 356,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 356,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 356,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 356,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 356,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 356,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 356,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 356,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 356,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 356,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 356,
+            "font": "28px",
+            "lineHeight": "49px"
+          }
+        ],
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "touch": "auto"
+      },
+      "zoomMethod": "Standard CSS viewport"
+    },
+    {
+      "name": "phone-portrait 1x Aa fits and scrolls",
+      "pass": true,
+      "dialog": {
+        "x": 16,
+        "y": 249.203125,
+        "right": 377,
+        "bottom": 602.796875,
+        "clientWidth": 359,
+        "scrollWidth": 359,
+        "clientHeight": 352,
+        "scrollHeight": 352,
+        "label": "appearance-title",
+        "labelText": "Reading settings"
+      }
+    },
+    {
+      "name": "phone-portrait 1x Escape restores Aa focus",
+      "pass": true
+    },
+    {
+      "name": "phone-portrait 1x TOC Escape restores focus",
+      "pass": true
+    },
+    {
+      "name": "phone-portrait font28 200% layout equivalent geometry",
+      "pass": true,
+      "geometry": {
+        "innerWidth": 196,
+        "innerHeight": 426,
+        "docWidth": 196,
+        "scroll": {
+          "x": 0,
+          "y": 0,
+          "width": 196,
+          "height": 426,
+          "right": 196,
+          "bottom": 426,
+          "clientWidth": 181,
+          "scrollWidth": 181
+        },
+        "content": {
+          "x": 0,
+          "y": 68,
+          "width": 181,
+          "height": 325949.15625,
+          "right": 181,
+          "bottom": 326017.15625,
+          "clientWidth": 181,
+          "scrollWidth": 181
+        },
+        "top": {
+          "x": 0,
+          "y": 0,
+          "width": 196,
+          "height": 68,
+          "right": 196,
+          "bottom": 68,
+          "clientWidth": 196,
+          "scrollWidth": 196
+        },
+        "bottom": {
+          "x": 0,
+          "y": 356,
+          "width": 196,
+          "height": 70,
+          "right": 196,
+          "bottom": 426,
+          "clientWidth": 196,
+          "scrollWidth": 196
+        },
+        "text": [
+          {
+            "x": 22,
+            "right": 159,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 159,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 159,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 159,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 159,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 159,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 159,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 159,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 159,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 159,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 159,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 159,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 159,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 159,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 159,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 159,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 159,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 159,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 159,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 159,
+            "font": "28px",
+            "lineHeight": "49px"
+          }
+        ],
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "touch": "auto"
+      },
+      "zoomMethod": "Half CSS viewport with deviceScaleFactor 2, equivalent reflow constraints; not physical browser zoom."
+    },
+    {
+      "name": "phone-portrait 2x Aa fits and scrolls",
+      "pass": true,
+      "dialog": {
+        "x": 16,
+        "y": 24,
+        "right": 180,
+        "bottom": 402,
+        "clientWidth": 162,
+        "scrollWidth": 162,
+        "clientHeight": 376,
+        "scrollHeight": 472,
+        "label": "appearance-title",
+        "labelText": "Reading settings"
+      }
+    },
+    {
+      "name": "phone-portrait 2x Escape restores Aa focus",
+      "pass": true
+    },
+    {
+      "name": "phone-portrait 2x TOC Escape restores focus",
+      "pass": true
+    },
+    {
+      "name": "phone-landscape font28 100% geometry",
+      "pass": true,
+      "geometry": {
+        "innerWidth": 852,
+        "innerHeight": 393,
+        "docWidth": 852,
+        "scroll": {
+          "x": 0,
+          "y": 0,
+          "width": 852,
+          "height": 393,
+          "right": 852,
+          "bottom": 393,
+          "clientWidth": 837,
+          "scrollWidth": 837
+        },
+        "content": {
+          "x": 8.5,
+          "y": 56,
+          "width": 820,
+          "height": 63472.421875,
+          "right": 828.5,
+          "bottom": 63528.421875,
+          "clientWidth": 820,
+          "scrollWidth": 820
+        },
+        "top": {
+          "x": 0,
+          "y": 0,
+          "width": 852,
+          "height": 56,
+          "right": 852,
+          "bottom": 56,
+          "clientWidth": 852,
+          "scrollWidth": 852
+        },
+        "bottom": {
+          "x": 0,
+          "y": 335,
+          "width": 852,
+          "height": 58,
+          "right": 852,
+          "bottom": 393,
+          "clientWidth": 852,
+          "scrollWidth": 852
+        },
+        "text": [
+          {
+            "x": 78.5,
+            "right": 758.5,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 78.5,
+            "right": 758.5,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 78.5,
+            "right": 758.5,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 78.5,
+            "right": 758.5,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 78.5,
+            "right": 758.5,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 78.5,
+            "right": 758.5,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 78.5,
+            "right": 758.5,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 78.5,
+            "right": 758.5,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 78.5,
+            "right": 758.5,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 78.5,
+            "right": 758.5,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 78.5,
+            "right": 758.5,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 78.5,
+            "right": 758.5,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 78.5,
+            "right": 758.5,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 78.5,
+            "right": 758.5,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 78.5,
+            "right": 758.5,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 78.5,
+            "right": 758.5,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 78.5,
+            "right": 758.5,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 78.5,
+            "right": 758.5,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 78.5,
+            "right": 758.5,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 78.5,
+            "right": 758.5,
+            "font": "28px",
+            "lineHeight": "49px"
+          }
+        ],
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "touch": "auto"
+      },
+      "zoomMethod": "Standard CSS viewport"
+    },
+    {
+      "name": "phone-landscape 1x Aa fits and scrolls",
+      "pass": true,
+      "dialog": {
+        "x": 216,
+        "y": 15.703125,
+        "right": 636,
+        "bottom": 377.296875,
+        "clientWidth": 418,
+        "scrollWidth": 418,
+        "clientHeight": 360,
+        "scrollHeight": 360,
+        "label": "appearance-title",
+        "labelText": "Reading settings"
+      }
+    },
+    {
+      "name": "phone-landscape 1x Escape restores Aa focus",
+      "pass": true
+    },
+    {
+      "name": "phone-landscape 1x TOC Escape restores focus",
+      "pass": true
+    },
+    {
+      "name": "phone-landscape font28 200% layout equivalent geometry",
+      "pass": true,
+      "geometry": {
+        "innerWidth": 426,
+        "innerHeight": 196,
+        "docWidth": 426,
+        "scroll": {
+          "x": 0,
+          "y": 0,
+          "width": 426,
+          "height": 196,
+          "right": 426,
+          "bottom": 196,
+          "clientWidth": 411,
+          "scrollWidth": 411
+        },
+        "content": {
+          "x": 0,
+          "y": 68,
+          "width": 411,
+          "height": 113688.90625,
+          "right": 411,
+          "bottom": 113756.90625,
+          "clientWidth": 411,
+          "scrollWidth": 411
+        },
+        "top": {
+          "x": 0,
+          "y": 0,
+          "width": 426,
+          "height": 68,
+          "right": 426,
+          "bottom": 68,
+          "clientWidth": 426,
+          "scrollWidth": 426
+        },
+        "bottom": {
+          "x": 0,
+          "y": 126,
+          "width": 426,
+          "height": 70,
+          "right": 426,
+          "bottom": 196,
+          "clientWidth": 426,
+          "scrollWidth": 426
+        },
+        "text": [
+          {
+            "x": 22,
+            "right": 389,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 389,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 389,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 389,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 389,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 389,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 389,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 389,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 389,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 389,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 389,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 389,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 389,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 389,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 389,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 389,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 389,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 389,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 389,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 389,
+            "font": "28px",
+            "lineHeight": "49px"
+          }
+        ],
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "touch": "auto"
+      },
+      "zoomMethod": "Half CSS viewport with deviceScaleFactor 2, equivalent reflow constraints; not physical browser zoom."
+    },
+    {
+      "name": "phone-landscape 2x Aa fits and scrolls",
+      "pass": true,
+      "dialog": {
+        "x": 16,
+        "y": 24,
+        "right": 410,
+        "bottom": 172,
+        "clientWidth": 392,
+        "scrollWidth": 392,
+        "clientHeight": 146,
+        "scrollHeight": 352,
+        "label": "appearance-title",
+        "labelText": "Reading settings"
+      }
+    },
+    {
+      "name": "phone-landscape 2x Escape restores Aa focus",
+      "pass": true
+    },
+    {
+      "name": "phone-landscape 2x TOC Escape restores focus",
+      "pass": true
+    },
+    {
+      "name": "ipad-portrait font28 100% geometry",
+      "pass": true,
+      "geometry": {
+        "innerWidth": 820,
+        "innerHeight": 1180,
+        "docWidth": 820,
+        "scroll": {
+          "x": 0,
+          "y": 0,
+          "width": 820,
+          "height": 1180,
+          "right": 820,
+          "bottom": 1180,
+          "clientWidth": 805,
+          "scrollWidth": 805
+        },
+        "content": {
+          "x": 0,
+          "y": 76,
+          "width": 805,
+          "height": 61131.421875,
+          "right": 805,
+          "bottom": 61207.421875,
+          "clientWidth": 805,
+          "scrollWidth": 805
+        },
+        "top": {
+          "x": 0,
+          "y": 0,
+          "width": 820,
+          "height": 76,
+          "right": 820,
+          "bottom": 76,
+          "clientWidth": 820,
+          "scrollWidth": 820
+        },
+        "bottom": {
+          "x": 0,
+          "y": 1104,
+          "width": 820,
+          "height": 76,
+          "right": 820,
+          "bottom": 1180,
+          "clientWidth": 820,
+          "scrollWidth": 820
+        },
+        "text": [
+          {
+            "x": 48,
+            "right": 757,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 48,
+            "right": 757,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 48,
+            "right": 757,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 48,
+            "right": 757,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 48,
+            "right": 757,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 48,
+            "right": 757,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 48,
+            "right": 757,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 48,
+            "right": 757,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 48,
+            "right": 757,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 48,
+            "right": 757,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 48,
+            "right": 757,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 48,
+            "right": 757,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 48,
+            "right": 757,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 48,
+            "right": 757,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 48,
+            "right": 757,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 48,
+            "right": 757,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 48,
+            "right": 757,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 48,
+            "right": 757,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 48,
+            "right": 757,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 48,
+            "right": 757,
+            "font": "28px",
+            "lineHeight": "49px"
+          }
+        ],
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "touch": "auto"
+      },
+      "zoomMethod": "Standard CSS viewport"
+    },
+    {
+      "name": "ipad-portrait 1x Aa fits and scrolls",
+      "pass": true,
+      "dialog": {
+        "x": 200,
+        "y": 409.203125,
+        "right": 620,
+        "bottom": 770.796875,
+        "clientWidth": 418,
+        "scrollWidth": 418,
+        "clientHeight": 360,
+        "scrollHeight": 360,
+        "label": "appearance-title",
+        "labelText": "Reading settings"
+      }
+    },
+    {
+      "name": "ipad-portrait 1x Escape restores Aa focus",
+      "pass": true
+    },
+    {
+      "name": "ipad-portrait 1x TOC Escape restores focus",
+      "pass": true
+    },
+    {
+      "name": "ipad-portrait font28 200% layout equivalent geometry",
+      "pass": true,
+      "geometry": {
+        "innerWidth": 410,
+        "innerHeight": 590,
+        "docWidth": 410,
+        "scroll": {
+          "x": 0,
+          "y": 0,
+          "width": 410,
+          "height": 590,
+          "right": 410,
+          "bottom": 590,
+          "clientWidth": 395,
+          "scrollWidth": 395
+        },
+        "content": {
+          "x": 0,
+          "y": 68,
+          "width": 395,
+          "height": 118490.90625,
+          "right": 395,
+          "bottom": 118558.90625,
+          "clientWidth": 395,
+          "scrollWidth": 395
+        },
+        "top": {
+          "x": 0,
+          "y": 0,
+          "width": 410,
+          "height": 68,
+          "right": 410,
+          "bottom": 68,
+          "clientWidth": 410,
+          "scrollWidth": 410
+        },
+        "bottom": {
+          "x": 0,
+          "y": 520,
+          "width": 410,
+          "height": 70,
+          "right": 410,
+          "bottom": 590,
+          "clientWidth": 410,
+          "scrollWidth": 410
+        },
+        "text": [
+          {
+            "x": 22,
+            "right": 373,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 373,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 373,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 373,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 373,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 373,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 373,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 373,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 373,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 373,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 373,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 373,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 373,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 373,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 373,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 373,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 373,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 373,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 373,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 373,
+            "font": "28px",
+            "lineHeight": "49px"
+          }
+        ],
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "touch": "auto"
+      },
+      "zoomMethod": "Half CSS viewport with deviceScaleFactor 2, equivalent reflow constraints; not physical browser zoom."
+    },
+    {
+      "name": "ipad-portrait 2x Aa fits and scrolls",
+      "pass": true,
+      "dialog": {
+        "x": 16,
+        "y": 118.203125,
+        "right": 394,
+        "bottom": 471.796875,
+        "clientWidth": 376,
+        "scrollWidth": 376,
+        "clientHeight": 352,
+        "scrollHeight": 352,
+        "label": "appearance-title",
+        "labelText": "Reading settings"
+      }
+    },
+    {
+      "name": "ipad-portrait 2x Escape restores Aa focus",
+      "pass": true
+    },
+    {
+      "name": "ipad-portrait 2x TOC Escape restores focus",
+      "pass": true
+    },
+    {
+      "name": "ipad-landscape font28 100% geometry",
+      "pass": true,
+      "geometry": {
+        "innerWidth": 1180,
+        "innerHeight": 820,
+        "docWidth": 1180,
+        "scroll": {
+          "x": 0,
+          "y": 0,
+          "width": 1180,
+          "height": 820,
+          "right": 1180,
+          "bottom": 820,
+          "clientWidth": 1165,
+          "scrollWidth": 1165
+        },
+        "content": {
+          "x": 172.5,
+          "y": 76,
+          "width": 820,
+          "height": 59955.421875,
+          "right": 992.5,
+          "bottom": 60031.421875,
+          "clientWidth": 820,
+          "scrollWidth": 820
+        },
+        "top": {
+          "x": 0,
+          "y": 0,
+          "width": 1180,
+          "height": 76,
+          "right": 1180,
+          "bottom": 76,
+          "clientWidth": 1180,
+          "scrollWidth": 1180
+        },
+        "bottom": {
+          "x": 0,
+          "y": 744,
+          "width": 1180,
+          "height": 76,
+          "right": 1180,
+          "bottom": 820,
+          "clientWidth": 1180,
+          "scrollWidth": 1180
+        },
+        "text": [
+          {
+            "x": 220.5,
+            "right": 944.5,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 220.5,
+            "right": 944.5,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 220.5,
+            "right": 944.5,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 220.5,
+            "right": 944.5,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 220.5,
+            "right": 944.5,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 220.5,
+            "right": 944.5,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 220.5,
+            "right": 944.5,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 220.5,
+            "right": 944.5,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 220.5,
+            "right": 944.5,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 220.5,
+            "right": 944.5,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 220.5,
+            "right": 944.5,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 220.5,
+            "right": 944.5,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 220.5,
+            "right": 944.5,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 220.5,
+            "right": 944.5,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 220.5,
+            "right": 944.5,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 220.5,
+            "right": 944.5,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 220.5,
+            "right": 944.5,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 220.5,
+            "right": 944.5,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 220.5,
+            "right": 944.5,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 220.5,
+            "right": 944.5,
+            "font": "28px",
+            "lineHeight": "49px"
+          }
+        ],
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "touch": "auto"
+      },
+      "zoomMethod": "Standard CSS viewport"
+    },
+    {
+      "name": "ipad-landscape 1x Aa fits and scrolls",
+      "pass": true,
+      "dialog": {
+        "x": 380,
+        "y": 229.203125,
+        "right": 800,
+        "bottom": 590.796875,
+        "clientWidth": 418,
+        "scrollWidth": 418,
+        "clientHeight": 360,
+        "scrollHeight": 360,
+        "label": "appearance-title",
+        "labelText": "Reading settings"
+      }
+    },
+    {
+      "name": "ipad-landscape 1x Escape restores Aa focus",
+      "pass": true
+    },
+    {
+      "name": "ipad-landscape 1x TOC Escape restores focus",
+      "pass": true
+    },
+    {
+      "name": "ipad-landscape font28 200% layout equivalent geometry",
+      "pass": true,
+      "geometry": {
+        "innerWidth": 590,
+        "innerHeight": 410,
+        "docWidth": 590,
+        "scroll": {
+          "x": 0,
+          "y": 0,
+          "width": 590,
+          "height": 410,
+          "right": 590,
+          "bottom": 410,
+          "clientWidth": 575,
+          "scrollWidth": 575
+        },
+        "content": {
+          "x": 0,
+          "y": 68,
+          "width": 575,
+          "height": 79124.296875,
+          "right": 575,
+          "bottom": 79192.296875,
+          "clientWidth": 575,
+          "scrollWidth": 575
+        },
+        "top": {
+          "x": 0,
+          "y": 0,
+          "width": 590,
+          "height": 68,
+          "right": 590,
+          "bottom": 68,
+          "clientWidth": 590,
+          "scrollWidth": 590
+        },
+        "bottom": {
+          "x": 0,
+          "y": 340,
+          "width": 590,
+          "height": 70,
+          "right": 590,
+          "bottom": 410,
+          "clientWidth": 590,
+          "scrollWidth": 590
+        },
+        "text": [
+          {
+            "x": 22,
+            "right": 553,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 553,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 553,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 553,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 553,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 553,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 553,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 553,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 553,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 553,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 553,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 553,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 553,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 553,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 553,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 553,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 553,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 553,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 553,
+            "font": "28px",
+            "lineHeight": "49px"
+          },
+          {
+            "x": 22,
+            "right": 553,
+            "font": "28px",
+            "lineHeight": "49px"
+          }
+        ],
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "touch": "auto"
+      },
+      "zoomMethod": "Half CSS viewport with deviceScaleFactor 2, equivalent reflow constraints; not physical browser zoom."
+    },
+    {
+      "name": "ipad-landscape 2x Aa fits and scrolls",
+      "pass": true,
+      "dialog": {
+        "x": 85,
+        "y": 28.203125,
+        "right": 505,
+        "bottom": 381.796875,
+        "clientWidth": 418,
+        "scrollWidth": 418,
+        "clientHeight": 352,
+        "scrollHeight": 352,
+        "label": "appearance-title",
+        "labelText": "Reading settings"
+      }
+    },
+    {
+      "name": "ipad-landscape 2x Escape restores Aa focus",
+      "pass": true
+    },
+    {
+      "name": "ipad-landscape 2x TOC Escape restores focus",
+      "pass": true
+    },
+    {
+      "name": "production pinch zoom is enabled",
+      "pass": true
+    },
+    {
+      "name": "long press does not turn or hide chrome",
+      "pass": true,
+      "state": {
+        "scroll": 1800,
+        "hidden": false,
+        "focus": "reading-scroll"
+      }
+    },
+    {
+      "name": "existing text selection suppresses page tap",
+      "pass": true,
+      "before": {
+        "scroll": 1800,
+        "hidden": false,
+        "focus": "reading-scroll"
+      },
+      "after": {
+        "scroll": 1800,
+        "hidden": false,
+        "focus": "reading-scroll"
+      }
+    },
+    {
+      "name": "drag moving away and back does not page",
+      "pass": true,
+      "before": {
+        "scroll": 1800,
+        "hidden": false,
+        "focus": "reading-scroll"
+      },
+      "after": {
+        "scroll": 1800,
+        "hidden": false,
+        "focus": "reading-scroll"
+      }
+    },
+    {
+      "name": "center tap hides chrome and removes controls from Tab sequence",
+      "pass": true
+    },
+    {
+      "name": "Escape restores chrome",
+      "pass": true
+    },
+    {
+      "name": "Tab restores chrome",
+      "pass": true
+    },
+    {
+      "name": "ArrowRight with selected text does not trigger custom page",
+      "pass": true,
+      "before": {
+        "scroll": 1800,
+        "hidden": false,
+        "focus": "reading-scroll"
+      },
+      "after": {
+        "scroll": 1800,
+        "hidden": false,
+        "focus": "reading-scroll"
+      },
+      "event": {
+        "key": "ArrowRight",
+        "shift": false,
+        "prevented": false
+      }
+    },
+    {
+      "name": "Shift+ArrowRight selects text without custom page",
+      "pass": true,
+      "before": {
+        "scroll": 1800,
+        "hidden": false,
+        "focus": "reading-scroll"
+      },
+      "after": {
+        "scroll": 1800,
+        "hidden": false,
+        "focus": "reading-scroll"
+      },
+      "event": {
+        "key": "ArrowRight",
+        "shift": true,
+        "prevented": false
+      }
+    },
+    {
+      "name": "production Japanese refuses unverified aligned English switch",
+      "pass": true,
+      "settingText": "読書設定\n×\n文字サイズ\n小\n中\n大\n特大\nページの色\n白\n暖かい紙色\n夜間\n読める版\n振り仮名を表示\n\n日英の段落対応は未確認です。英語の経典は別に読むことができます。\n\n英語で読む\n\n中央をタップすると操作バーを隠せます"
+    },
+    {
+      "name": "storage invalid-json: article readable",
+      "pass": true
+    },
+    {
+      "name": "storage wrong-shapes: article readable",
+      "pass": true
+    },
+    {
+      "name": "storage hostile-ids: article readable",
+      "pass": true
+    },
+    {
+      "name": "storage denied: reading and font change still work",
+      "pass": true
+    },
+    {
+      "name": "safe return https://example.invalid/",
+      "pass": true,
+      "url": "http://127.0.0.1:3074/game/?readerReturn=1"
+    },
+    {
+      "name": "safe return //example.invalid/",
+      "pass": true,
+      "url": "http://127.0.0.1:3074/game/?readerReturn=1"
+    },
+    {
+      "name": "safe return javascript:alert(1)",
+      "pass": true,
+      "url": "http://127.0.0.1:3074/game/?readerReturn=1"
+    },
+    {
+      "name": "safe return /game/?evil=1",
+      "pass": true,
+      "url": "http://127.0.0.1:3074/game/?readerReturn=1"
+    },
+    {
+      "name": "safe return ag",
+      "pass": true,
+      "url": "http://127.0.0.1:3074/game_antigravity/?screen=title"
+    }
+  ],
+  "errors": [],
+  "files": [
+    "review.mjs",
+    "report.json",
+    "synthetic-jaen.json",
+    "synthetic-jaen-wide.png",
+    "synthetic-jaen-phone-xl.png",
+    "production-phone-portrait-xl.png",
+    "production-phone-landscape-xl.png",
+    "production-ipad-portrait-xl.png",
+    "production-ipad-landscape-xl.png"
+  ]
+}

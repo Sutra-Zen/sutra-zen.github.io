@@ -23,14 +23,14 @@
   <link rel="stylesheet" href="../game25D/continuous/continuous.css?v=title-north-books-1">
   <link rel="stylesheet" href="../play/story/dialogue.css?v=joy-walk-game-1">
   <link rel="stylesheet" href="../play/story/doubt-stage.css?v=doubt-stage-1">
-  <link rel="stylesheet" href="./styles.css?v=language-choice-contrast-20261212-1">
+  <link rel="stylesheet" href="./styles.css?v=sutra-reader-20261212-1">
   <link rel="stylesheet" href="./story-stage.css?v=game-four-languages-20261212-1">
   <link rel="stylesheet" href="./ending-presentation.css?v=game-four-languages-20261212-1">
   <link rel="stylesheet" href="./scroll-overview.css?v=game-four-languages-20261212-1">
   <script type="importmap">{"imports":{"three":"../game3D/vendor/three.module.min.js"}}</script>
 </head>
-<body class="painted-region continuous-world ag-app" data-ag-screen="prologue" data-ag-world-state="loading">
-  <!-- Live Continuous World (preloads immediately in background behind prologue/title/cutscenes) -->
+<body class="painted-region continuous-world ag-app" data-ag-screen="title" data-ag-world-state="idle">
+  <!-- The world is loaded only after choosing the journey or a map bookmark. -->
   <main id="wisdom-stage" tabindex="0" aria-label="佛法繪本世界地圖，可點擊道路尋路或使用方向鍵探索">
     <div id="wisdom-world">
       <img id="wisdom-art" src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" width="1964" height="801" alt="連續相接的佛法繪本世界地圖">
@@ -124,7 +124,7 @@
     </section>
   </main>
 
-  <!-- Warm Picture-Book Title Screen (sits over preloading world) -->
+  <!-- The cover offers reading before starting the game or its introduction. -->
   <section id="ag-title" class="ag-title" aria-labelledby="ag-title-heading" hidden>
     <img class="ag-title__fallback-art" src="../play/assets/CC1A7C32-0620-4DB2-BCD2-A9457A83C259.jpeg" alt="" aria-hidden="true">
     <div class="ag-title__veil" aria-hidden="true"></div>
@@ -137,13 +137,14 @@
 
       <div class="ag-title__actions">
         <button type="button" id="ag-title-start" class="ag-gold-btn">踏上解憂旅程</button>
+        <button type="button" id="ag-title-reader" class="ag-soft-btn">純粹讀經</button>
+        <button type="button" id="ag-title-settings" class="ag-soft-btn">設定與存檔</button>
         <div class="ag-title__sub-actions">
           <button type="button" id="ag-title-replay" class="ag-soft-btn" hidden>重看序章與電車</button>
-          <button type="button" id="ag-title-settings" class="ag-soft-btn">設定與存檔</button>
         </div>
       </div>
 
-      <div id="ag-preload-pill" class="ag-preload-pill" data-state="loading" role="status">
+      <div id="ag-preload-pill" class="ag-preload-pill" data-state="loading" role="status" hidden>
         <div class="ag-preload-pill__row">
           <span class="ag-preload-pill__dot" aria-hidden="true"></span>
           <span id="ag-preload-label">正在背景預載繪本世界（5%）……</span>
@@ -266,6 +267,6 @@
   </dialog>
 
   <noscript>此遊戲需要啟用 JavaScript。<a href="../index.html#books">前往繪本書架</a></noscript>
-  <script type="module" src="./app.js?v=game-four-languages-20261212-1"></script>
+  <script type="module" src="./app.js?v=sutra-reader-20261212-1"></script>
 </body>
 </html>

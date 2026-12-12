@@ -1,0 +1,37 @@
+{
+  "verifiedUtc": "2026-12-12T15:19:38.535199+00:00",
+  "scope": "Japanese new reader data only, no browser/UI claims",
+  "coverage": {
+    "selectedPaliUids": 69,
+    "fullModernJapaneseUids": 69,
+    "pendingModernJapaneseUids": 0,
+    "verifiedJapaneseEnglishAlignedUids": 0,
+    "originalChineseWitnessesAwaitingVerifiedModernJapanese": 74
+  },
+  "officialSourceBytes": 1448911,
+  "exactSourceBlocks": 1485,
+  "rubyAnnotationsRestoringExactCanonicalText": 1189,
+  "checks": [
+    {
+      "command": "python3 -B sutra-reader/japanese/build.py --check",
+      "status": "pass"
+    },
+    {
+      "command": "python3 -B sutra-reader/japanese/audit-originals.py --check",
+      "status": "pass"
+    },
+    {
+      "description": "Independent lxml parsing of all official HTML source p/h2 blocks, removing only reference anchors; every generated ja string is character-identical",
+      "status": "pass"
+    },
+    {
+      "description": "Independent lxml removal of rt annotations from jaRuby restores each exact ja string; IDs unique within all69documents",
+      "status": "pass"
+    }
+  ],
+  "knownLimitations": [
+    "No verified shared Japanese/English Bilara paragraph alignment in any production Japanese edition.",
+    "Chinese original witness Japanese translation research found no retrievable verified redistributable modern translation; API metadata audits70originalAgamaUIDs and blockedSAT/NDL/Wikisource attempts documented separately.",
+    "No physical Japanese typesetting or UI browser checks are claimed by this data audit."
+  ]
+}
