@@ -1,0 +1,89 @@
+{
+  "checks": [
+    {
+      "name": "localized guide with current uncropped panoramic cover and separate action",
+      "topic": "twelve-links",
+      "lang": "zh-Hant",
+      "size": {
+        "width": 393,
+        "height": 852
+      },
+      "image": {
+        "natural": [
+          2612,
+          1080
+        ],
+        "ratio": 2.420689655172414,
+        "visibleBottom": 670.984375,
+        "ctaTop": 670.984375
+      }
+    },
+    {
+      "name": "localized guide with current uncropped panoramic cover and separate action",
+      "topic": "five-aggregates",
+      "lang": "en",
+      "size": {
+        "width": 852,
+        "height": 393
+      },
+      "image": {
+        "natural": [
+          2612,
+          1080
+        ],
+        "ratio": 2.417910447761194,
+        "visibleBottom": 849.890625,
+        "ctaTop": 849.890625
+      }
+    },
+    {
+      "name": "localized guide with current uncropped panoramic cover and separate action",
+      "topic": "four-jhanas",
+      "lang": "ja",
+      "size": {
+        "width": 820,
+        "height": 1180
+      },
+      "image": {
+        "natural": [
+          2612,
+          1080
+        ],
+        "ratio": 2.4161490683229814,
+        "visibleBottom": 809.796875,
+        "ctaTop": 809.796875
+      }
+    },
+    {
+      "name": "localized guide with current uncropped panoramic cover and separate action",
+      "topic": "five-roots-powers",
+      "lang": "zh-Hans",
+      "size": {
+        "width": 1180,
+        "height": 820
+      },
+      "image": {
+        "natural": [
+          2612,
+          1080
+        ],
+        "ratio": 2.419191919191919,
+        "visibleBottom": 910.171875,
+        "ctaTop": 910.171875
+      }
+    },
+    {
+      "name": "existing bilingual control remains functional and localized after each interaction"
+    },
+    {
+      "name": "chapter shortcuts preserve scene and propagate selected language"
+    },
+    {
+      "name": "guide language survives native book return while game preference remains byte-identical"
+    },
+    {
+      "name": "no uncaught browser errors"
+    }
+  ],
+  "errors": []
+}

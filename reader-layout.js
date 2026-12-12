@@ -20,9 +20,17 @@
   const links = document.querySelector('.reading-links');
   const openVerse = document.querySelector('#open-verse');
   const previous = document.querySelector('#previous'), next = document.querySelector('#next');
+  function subtitleAction(hidden) {
+    let language = document.documentElement.lang || 'zh-Hant';
+    try { language = new URLSearchParams(location.search).get('lang') || language; } catch {}
+    const value = String(language).toLowerCase();
+    const locale = value === 'en' || value.startsWith('en-') ? 'en' : value === 'ja' || value.startsWith('ja-') || value === 'jp' ? 'ja' : ['zh-hans', 'zh-cn', 'zh-sg', 'hans'].includes(value) ? 'zh-Hans' : 'zh-Hant';
+    const labels = { 'zh-Hant': ['關閉字幕', '打開字幕'], 'zh-Hans': ['关闭字幕', '打开字幕'], en: ['Hide Captions', 'Show Captions'], ja: ['字幕を隠す', '字幕を表示'] };
+    return labels[locale][hidden ? 1 : 0];
+  }
   const subtitleButton = document.createElement('button');
   subtitleButton.id = 'toggle-subtitles';subtitleButton.type = 'button';
-  subtitleButton.textContent = '關閉字幕';subtitleButton.hidden = true;
+  subtitleButton.textContent = subtitleAction(false);subtitleButton.hidden = true;
   if (!scripture.id) scripture.id = 'reader-scripture';
   subtitleButton.setAttribute('aria-controls', 'caption ' + scripture.id);
   subtitleButton.setAttribute('aria-expanded', 'true');
@@ -311,10 +319,10 @@
     if (subtitleButton.hidden === illustrated) subtitleButton.hidden = !illustrated;
     const subtitlesHidden = illustrated && subtitlesClosed;
     toggle('reader-subtitles-hidden', subtitlesHidden);
-    const subtitleAction = subtitlesHidden ? '打開字幕' : '關閉字幕';
+    const actionLabel = subtitleAction(subtitlesHidden);
     const expanded = String(!subtitlesHidden);
     if (subtitleButton.getAttribute('aria-expanded') !== expanded) {
-      subtitleButton.textContent = subtitleAction;
+      subtitleButton.textContent = actionLabel;
       subtitleButton.setAttribute('aria-expanded', expanded);
     }
     const heart = page.classList.contains('heart-scene');

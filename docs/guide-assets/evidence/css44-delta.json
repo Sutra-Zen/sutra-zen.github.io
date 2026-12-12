@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-12T15:47:44.681Z",
+  "previousCssSha": "366d5f942ae8d786d42e22563b4eaa666c0fb758889e5b3308b7fa6c58b60e49",
+  "currentCssSha": "e23464c4181cdc2bbed2a9fd5c9975f9ee98c18dfec09d78e79b755aa04c9659",
+  "exactlyTwoMobile42to44Overrides": true,
+  "otherSourcesUnchanged": true,
+  "cases": [
+    {
+      "width": 393,
+      "height": 852,
+      "lang": "en",
+      "pass": true,
+      "state": {
+        "viewport": 393,
+        "docWidth": 393,
+        "selectHeight": 44,
+        "ctaHeight": 44,
+        "imageRatio": 2.4186046511627906,
+        "imageRight": 372
+      }
+    },
+    {
+      "width": 852,
+      "height": 393,
+      "lang": "ja",
+      "pass": true,
+      "state": {
+        "viewport": 852,
+        "docWidth": 852,
+        "selectHeight": 44,
+        "ctaHeight": 44,
+        "imageRatio": 2.418587291219558,
+        "imageRight": 831
+      }
+    },
+    {
+      "width": 820,
+      "height": 1180,
+      "lang": "en",
+      "pass": true,
+      "state": {
+        "viewport": 820,
+        "docWidth": 820,
+        "selectHeight": 44,
+        "ctaHeight": 44,
+        "imageRatio": 2.4186136882498666,
+        "imageRight": 799
+      }
+    },
+    {
+      "width": 1180,
+      "height": 820,
+      "lang": "ja",
+      "pass": true,
+      "state": {
+        "viewport": 1180,
+        "docWidth": 1180,
+        "selectHeight": 44,
+        "ctaHeight": 44,
+        "imageRatio": 2.418523924105558,
+        "imageRight": 1069
+      }
+    }
+  ],
+  "pass": true
+}

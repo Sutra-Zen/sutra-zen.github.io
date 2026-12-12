@@ -1,0 +1,59 @@
+{
+  "merge": "00ca93cf8cd888f2242a867fd4a1436e0b0799ce",
+  "startedAt": "2026-12-12T15:45:41.971Z",
+  "normalTLS": true,
+  "ignoreHTTPSErrors": false,
+  "responseReplacement": false,
+  "certificateSHA256": "acc7c7a0dc05c73447c79f9b8f31e03e601340854dfc40f8eb88ff959bc9f50a",
+  "scope": "Actual public Chromium taps/DOM/media/installed scoped SW; iPhone/iPad viewport simulation, not physical Safari or OS PWA install",
+  "cases": [
+    {
+      "lang": "zh-Hant",
+      "actualCoverEntry": true,
+      "all14NewCoversDecoded": true,
+      "article": true,
+      "font28Readable": true,
+      "gameStorageUnchanged": true,
+      "actualBackToCover": true,
+      "offlineReopen": false,
+      "version": "reader-4e9035b23d42e6a2"
+    },
+    {
+      "lang": "zh-Hans",
+      "actualCoverEntry": true,
+      "all14NewCoversDecoded": true,
+      "article": true,
+      "font28Readable": true,
+      "gameStorageUnchanged": true,
+      "actualBackToCover": true,
+      "offlineReopen": false,
+      "version": "reader-4e9035b23d42e6a2"
+    },
+    {
+      "lang": "en",
+      "actualCoverEntry": true,
+      "all14NewCoversDecoded": true,
+      "article": true,
+      "font28Readable": true,
+      "gameStorageUnchanged": true,
+      "actualBackToCover": true,
+      "offlineReopen": false,
+      "version": "reader-4e9035b23d42e6a2"
+    },
+    {
+      "lang": "ja",
+      "actualCoverEntry": true,
+      "all14NewCoversDecoded": true,
+      "article": true,
+      "font28Readable": true,
+      "gameStorageUnchanged": true,
+      "actualBackToCover": true,
+      "offlineReopen": true,
+      "version": "reader-4e9035b23d42e6a2"
+    }
+  ],
+  "errors": [],
+  "httpErrors": [],
+  "result": "pass",
+  "finishedAt": "2026-12-12T15:45:54.948Z"
+}

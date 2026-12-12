@@ -2,6 +2,8 @@
 
 以下是實際 Chromium 渲染，非示意稿。手機／iPad 尺寸與觸控模擬不等同實體 Safari；截圖來源與 SHA-256 見 [validation.json](validation.json)。新版封面另外依遊戲目前的寬圖解析器更新，未改經文正文或閱讀布局。
 
+PR197 正式上線後另從正常 TLS 網站實際點擊取得：[繁中](screenshots/public-zh-Hant.png)、[簡中](screenshots/public-zh-Hans.png)、[English](screenshots/public-en.png)、[日本語](screenshots/public-ja.png)。[公開操作與版本證據](releases/197/release-proof.json)含 exact merge、Pages、237 檔比對與離線重開；以下保留發布前的版式畫面。
+
 | 語言與尺寸 | 實際畫面 |
 | --- | --- |
 | 繁中 · 手機直式 393×852 · 中英對讀／暖紙 | [開啟畫面](screenshots/zh-Hant-phone.png) |
