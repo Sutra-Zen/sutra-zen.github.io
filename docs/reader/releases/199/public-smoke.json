@@ -1,0 +1,102 @@
+{
+  "merge": "3767f6dfa874651c8b1d5d77210ed8e48c82c70f",
+  "startedAt": "2026-12-12T16:44:10.009Z",
+  "normalTLS": true,
+  "ignoreHTTPSErrors": false,
+  "responseReplacement": false,
+  "certificateSHA256": "acc7c7a0dc05c73447c79f9b8f31e03e601340854dfc40f8eb88ff959bc9f50a",
+  "scope": "Actual public Chromium taps/DOM/media/installed scoped SW; iPhone/iPad viewport simulation, not physical Safari or OS PWA install",
+  "cases": [
+    {
+      "lang": "zh-Hant",
+      "actualCoverEntry": true,
+      "all14NewCoversDecoded": true,
+      "article": true,
+      "font28Readable": true,
+      "gameStorageUnchanged": true,
+      "actualBackToCover": true,
+      "offlineReopen": false,
+      "version": "reader-53bf595caff15780"
+    },
+    {
+      "lang": "zh-Hans",
+      "actualCoverEntry": true,
+      "all14NewCoversDecoded": true,
+      "article": true,
+      "font28Readable": true,
+      "gameStorageUnchanged": true,
+      "actualBackToCover": true,
+      "offlineReopen": false,
+      "version": "reader-53bf595caff15780"
+    },
+    {
+      "lang": "en",
+      "actualCoverEntry": true,
+      "all14NewCoversDecoded": true,
+      "article": true,
+      "font28Readable": true,
+      "gameStorageUnchanged": true,
+      "actualBackToCover": true,
+      "offlineReopen": false,
+      "version": "reader-53bf595caff15780"
+    },
+    {
+      "lang": "ja",
+      "actualCoverEntry": true,
+      "all14NewCoversDecoded": true,
+      "article": true,
+      "font28Readable": true,
+      "gameStorageUnchanged": true,
+      "actualBackToCover": true,
+      "offlineReopen": true,
+      "version": "reader-53bf595caff15780"
+    }
+  ],
+  "guideCases": [
+    {
+      "lang": "zh-Hant",
+      "id": "twelve-links",
+      "approvedCover": true,
+      "actualBookEntry": true,
+      "webLabels": 1,
+      "actualNextTaps": 0,
+      "subtitlesLocalized": true,
+      "guideReturnLocale": true
+    },
+    {
+      "lang": "zh-Hans",
+      "id": "five-roots-powers",
+      "approvedCover": true,
+      "actualBookEntry": true,
+      "webLabels": 5,
+      "actualNextTaps": 18,
+      "subtitlesLocalized": true,
+      "guideReturnLocale": true
+    },
+    {
+      "lang": "en",
+      "id": "five-aggregates",
+      "approvedCover": true,
+      "actualBookEntry": true,
+      "webLabels": 1,
+      "actualNextTaps": 6,
+      "subtitlesLocalized": true,
+      "guideReturnLocale": true
+    },
+    {
+      "lang": "ja",
+      "id": "four-jhanas",
+      "approvedCover": true,
+      "actualBookEntry": true,
+      "webLabels": 10,
+      "actualNextTaps": 8,
+      "subtitlesLocalized": true,
+      "guideReturnLocale": true
+    }
+  ],
+  "errors": [],
+  "httpErrors": [],
+  "previousCachedIndex": "reader-4e9035b23d42e6a2",
+  "result": "pass",
+  "finishedAt": "2026-12-12T16:44:28.072Z"
+}

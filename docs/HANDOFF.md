@@ -6,7 +6,7 @@
 
 純粹讀經發現更新時仍留舊目錄會讓重試循環，已改為明確重試時重新取本站目錄、以版本＋正文ID＋SHA區分記憶體快取，保留語言／實際經本／定位／字體；R2殼版本20案離線／換版回復及原25案UI通過。專頁以URL指定語言後返回繪本的情況也已修正：只記自己的語言偏好；儲存被禁止時只認同源同題書籍referrer，不採外站／其他書來源。直接返回／別名字形／拒絕儲存／負向referrer等新增9案通過。C資料版本 `reader-53bf595caff15780`；212正文與3,690段落仍與PR197逐一相同。
 
-詳見 [試玩及經文視窗](game-playtest/README.md)、[當日總交接](DAILY_HANDOFF_2026-12-12.md)與[下一位AI prompt](NEXT_AI_PROMPT_2026-12-12.md)。PR197正式證據與PR198正常TLS268檔／公開返回語言finding皆保留；本批exact merge／Pages／正式站操作待發布後追加。
+詳見 [試玩及經文視窗](game-playtest/README.md)、[當日總交接](DAILY_HANDOFF_2026-12-12.md)與[下一位AI prompt](NEXT_AI_PROMPT_2026-12-12.md)。PR197正式證據與PR198正常TLS268檔／公開返回語言finding皆保留；本批[PR199](https://github.com/Sutra-Zen/sutra-zen.github.io/pull/199)已正式發布：merge `3767f6dfa874651c8b1d5d77210ed8e48c82c70f`，Pages48998688468成功，274／274正常TLS及四語讀經／專頁各4實際流程均通過；[正式證據](reader/releases/199/release-proof.json)。
 
 作者後續提出的海水方形色塊與進港繞路另批處理：已定位為岸景殘留海水矩形及北海圖下方可見海水的假性void邊界，尚未在此節冒稱已修正上線。所有原圖、原典、遊戲schema、完成權限保持；後續最新總交接將列實際結果。
 

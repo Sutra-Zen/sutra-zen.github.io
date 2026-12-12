@@ -1,0 +1,46 @@
+{
+  "result": "pass",
+  "PR": "https://github.com/Sutra-Zen/sutra-zen.github.io/pull/199",
+  "head": "f55dd628bae85452eab84b4f7bc2648ec980b85f",
+  "merge": "3767f6dfa874651c8b1d5d77210ed8e48c82c70f",
+  "equalHeadMergeTree": "72e99dd221293c6e377c40f36d4b370a19096c1d",
+  "pages": {
+    "conclusion": "success",
+    "headSha": "3767f6dfa874651c8b1d5d77210ed8e48c82c70f",
+    "status": "completed",
+    "url": "https://github.com/Sutra-Zen/sutra-zen.github.io/actions/runs/48998688468"
+  },
+  "managedPagesSource": {
+    "branch": "main",
+    "path": "/"
+  },
+  "build_type": "legacy",
+  "normalTLS": {
+    "files": 274,
+    "passed": 274,
+    "bypass": false,
+    "expected": "git show exact merge only",
+    "reportSHA256": "2f110b772eba006802605f275bf6b4a0114d27ea85b558de816a212a74a062d8"
+  },
+  "publicBrowser": {
+    "readerCases": 4,
+    "guideNativeReaderReturnCases": 4,
+    "languages": [
+      "zh-Hant",
+      "zh-Hans",
+      "en",
+      "ja"
+    ],
+    "actualQueryLocaleReturn": true,
+    "nativeApprovedCoversAndWebLabels": true,
+    "realCoverEntryAndBack": true,
+    "all14CoversDecodedPerLanguage": true,
+    "cachedJapaneseOfflineReopen": true,
+    "gameStorageUnchanged": true,
+    "previousCachedIndex": "reader-4e9035b23d42e6a2",
+    "reportSHA256": "52b8427590f6f7f1db93c0cc8609fba0b996980de60ff0582e327cf610795fc9",
+    "scriptSHA256": "0d05c020cbe6c526e8655ae3bb015a2d4b951d35ed27ba2dd59474337adef929",
+    "physicalSafari": false
+  },
+  "dataVersion": "reader-53bf595caff15780"
+}

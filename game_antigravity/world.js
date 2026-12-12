@@ -19,6 +19,7 @@ import { CONTINUOUS_SCENE as C, REGION_IDS, sourceToAtlas } from '../game25D/con
 import { createContinuousTerrain } from '../game25D/continuous/terrain.js?v=title-north-books-1';
 import { createAntigravityTerrain } from './terrain-patch.js?v=game-four-languages-20261212-1';
 import { resolveAcceleratedUrl } from './webp-accel.js?v=game-four-languages-20261212-1';
+import { applyOceanContextMasks } from './ocean-context.js?v=ocean-context-20261212-1';
 import { createContinuousNavigation } from '../game25D/continuous/navigation.js?v=title-north-books-1';
 import { createStorybookTraveller } from './traveller.js?v=game-four-languages-20261212-1';
 import { mountContinuousArtwork } from '../game25D/continuous/artwork.js?v=title-north-books-1';
@@ -83,6 +84,7 @@ export function createWorldController({
   let disposed = false;
   let navigating = false;
   let artwork = null;
+  let oceanContexts = null;
   let scrollOverview = null;
   let traveller = null;
   let portals = [];
@@ -2264,6 +2266,10 @@ export function createWorldController({
       }
     }
 
+    // Expose the common sea only inside reviewed native water contexts. The
+    // prepared land, surf, dock pixels and both copies' registration stay intact.
+    oceanContexts = applyOceanContextMasks({ worldHost: world, overviewHost: overviewArtHost });
+
     // Hide retired/ghost foreground occluders that sat over repainted earth roads, replaced bridges, removed coastal trees, or loose roof polygons
     const ghostOccluderSelectors = [
       '[data-occluder^="bamboo:wood-bridge-near-rail-"]',
@@ -2550,6 +2556,7 @@ export function createWorldController({
         modelStyle: traveller?.getModelStyle?.() || 'storybook',
         joystickVisible: !stickWrap?.hidden,
         overviewOpen: Boolean(overview?.open),
+        oceanContexts: oceanContexts?.inspect?.() || null,
         dockActionVisible: Boolean(dockBtn && !dockBtn.hidden),
         ctaText: ctaButton?.textContent?.trim() || '',
         autoWalk: {
@@ -2787,6 +2794,7 @@ export function createWorldController({
       cancelAnimationFrame(frame);
       overviewResizeObserver.disconnect();
       scrollOverview?.destroy();
+      oceanContexts?.dispose?.();
       artwork?.dispose?.();
       traveller?.dispose?.();
     },

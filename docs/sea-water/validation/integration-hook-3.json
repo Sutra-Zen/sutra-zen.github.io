@@ -1,0 +1,1075 @@
+{
+  "startedAt": "2026-12-12T16:46:13.997Z",
+  "scope": "Existing game and original uniform-water UV. Integrated product hook only, no manual helper call; all-complete/all-story-seen fixture; no playthrough/physical Safari claim.",
+  "before": {
+    "game_antigravity/world.js": "673805f61bf5f3b3bed68d065d811939813f03983b1feec7b625fb0e35bf4a4a",
+    "game_antigravity/ocean-context.js": "e8515cd49df564bdfd2b0f737897d9379f80bdffb0d9a9b64526dc696e5aa461",
+    "game_antigravity/ocean-context-data.js": "c9ee11ebaa59195cdcd56b47a187f4feea914e9624ace1e558fd44039ccc629b",
+    "game_antigravity/northern-water-gates.js": "11dd998928eb7b559c2e8c4c4abda06bdf6c758d69cfe7ce522ca1ebf36c6213"
+  },
+  "cases": [
+    {
+      "name": "mindfulness-south",
+      "nativePixel": [
+        2400,
+        920
+      ],
+      "viewport": [
+        1440,
+        900
+      ],
+      "expected": {
+        "x": 167.03125,
+        "y": 0,
+        "z": 67.76439986371079,
+        "regionId": "northsea",
+        "pieceId": "mindfulness"
+      },
+      "actual": {
+        "position": {
+          "x": 167.03125,
+          "y": 0,
+          "z": 67.76439986371079,
+          "regionId": "wisdom",
+          "pieceId": "wisdom"
+        },
+        "transport": "boat",
+        "view": {
+          "x": -2968.05,
+          "y": -544.9999999999998,
+          "width": 1440,
+          "height": 900,
+          "scale": 0.92
+        }
+      },
+      "mounted": {
+        "version": "ocean-context-20261212-1",
+        "applied": [
+          {
+            "id": "northern-peak-mindfulness",
+            "nativeSize": [
+              1536,
+              1024
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-effort",
+            "nativeSize": [
+              1536,
+              786
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-effort-west-junction",
+            "nativeSize": [
+              1536,
+              1024
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-calm-four",
+            "nativeSize": [
+              1536,
+              600
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-calm-west-junction",
+            "nativeSize": [
+              1536,
+              1024
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-calm-east-junction",
+            "nativeSize": [
+              1536,
+              1024
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-discrimination",
+            "nativeSize": [
+              1536,
+              1024
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-discrimination-west-junction",
+            "nativeSize": [
+              1536,
+              1024
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-discrimination-east-junction",
+            "nativeSize": [
+              1536,
+              1024
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "coast-fjord-north",
+            "nativeSize": [
+              2173,
+              475
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-sandsea-north",
+            "nativeSize": [
+              2170,
+              473
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-effort-north",
+            "nativeSize": [
+              1875,
+              461
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-bamboo-north",
+            "nativeSize": [
+              2170,
+              476
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-wisdom-north",
+            "nativeSize": [
+              2172,
+              408
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-join-fjord-sandsea-north",
+            "nativeSize": [
+              1158,
+              1358
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-join-sandsea-effort-north",
+            "nativeSize": [
+              980,
+              1604
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-join-effort-bamboo-north",
+            "nativeSize": [
+              1139,
+              1381
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-join-bamboo-wisdom-north",
+            "nativeSize": [
+              1233,
+              1276
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "fjord-sea-mouth",
+            "nativeSize": [
+              1283,
+              1226
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "northern-peak-mindfulness",
+            "nativeSize": [
+              1536,
+              1024
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-effort",
+            "nativeSize": [
+              1536,
+              786
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-effort-west-junction",
+            "nativeSize": [
+              1536,
+              1024
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-calm-four",
+            "nativeSize": [
+              1536,
+              600
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-calm-west-junction",
+            "nativeSize": [
+              1536,
+              1024
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-calm-east-junction",
+            "nativeSize": [
+              1536,
+              1024
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-discrimination",
+            "nativeSize": [
+              1536,
+              1024
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-discrimination-west-junction",
+            "nativeSize": [
+              1536,
+              1024
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-discrimination-east-junction",
+            "nativeSize": [
+              1536,
+              1024
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "coast-fjord-north",
+            "nativeSize": [
+              2173,
+              475
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-sandsea-north",
+            "nativeSize": [
+              2170,
+              473
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-effort-north",
+            "nativeSize": [
+              1875,
+              461
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-bamboo-north",
+            "nativeSize": [
+              2170,
+              476
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-wisdom-north",
+            "nativeSize": [
+              2172,
+              408
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-join-fjord-sandsea-north",
+            "nativeSize": [
+              1158,
+              1358
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-join-sandsea-effort-north",
+            "nativeSize": [
+              980,
+              1604
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-join-effort-bamboo-north",
+            "nativeSize": [
+              1139,
+              1381
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-join-bamboo-wisdom-north",
+            "nativeSize": [
+              1233,
+              1276
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "fjord-sea-mouth",
+            "nativeSize": [
+              1283,
+              1226
+            ],
+            "kind": "coast"
+          }
+        ],
+        "skipped": [],
+        "sourceImagesChanged": false,
+        "sourceRGBChanged": false,
+        "baseWaterUVChanged": false,
+        "disposed": false
+      },
+      "baseUVUnchanged": true,
+      "productHookAppliedOncePerCopy": true
+    },
+    {
+      "name": "camp-portrait",
+      "nativePixel": [
+        2100,
+        400
+      ],
+      "viewport": [
+        820,
+        1180
+      ],
+      "expected": {
+        "x": 151.40625,
+        "y": 0,
+        "z": 29.462782549439478,
+        "regionId": "northsea",
+        "pieceId": "mindfulness"
+      },
+      "actual": {
+        "position": {
+          "x": 151.40625,
+          "y": 0,
+          "z": 29.462782549439478,
+          "regionId": "wisdom",
+          "pieceId": "wisdom"
+        },
+        "transport": "boat",
+        "view": {
+          "x": -2933.05,
+          "y": 0,
+          "width": 820,
+          "height": 1180,
+          "scale": 0.92
+        }
+      },
+      "mounted": {
+        "version": "ocean-context-20261212-1",
+        "applied": [
+          {
+            "id": "northern-peak-mindfulness",
+            "nativeSize": [
+              1536,
+              1024
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-effort",
+            "nativeSize": [
+              1536,
+              786
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-effort-west-junction",
+            "nativeSize": [
+              1536,
+              1024
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-calm-four",
+            "nativeSize": [
+              1536,
+              600
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-calm-west-junction",
+            "nativeSize": [
+              1536,
+              1024
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-calm-east-junction",
+            "nativeSize": [
+              1536,
+              1024
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-discrimination",
+            "nativeSize": [
+              1536,
+              1024
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-discrimination-west-junction",
+            "nativeSize": [
+              1536,
+              1024
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-discrimination-east-junction",
+            "nativeSize": [
+              1536,
+              1024
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "coast-fjord-north",
+            "nativeSize": [
+              2173,
+              475
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-sandsea-north",
+            "nativeSize": [
+              2170,
+              473
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-effort-north",
+            "nativeSize": [
+              1875,
+              461
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-bamboo-north",
+            "nativeSize": [
+              2170,
+              476
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-wisdom-north",
+            "nativeSize": [
+              2172,
+              408
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-join-fjord-sandsea-north",
+            "nativeSize": [
+              1158,
+              1358
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-join-sandsea-effort-north",
+            "nativeSize": [
+              980,
+              1604
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-join-effort-bamboo-north",
+            "nativeSize": [
+              1139,
+              1381
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-join-bamboo-wisdom-north",
+            "nativeSize": [
+              1233,
+              1276
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "fjord-sea-mouth",
+            "nativeSize": [
+              1283,
+              1226
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "northern-peak-mindfulness",
+            "nativeSize": [
+              1536,
+              1024
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-effort",
+            "nativeSize": [
+              1536,
+              786
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-effort-west-junction",
+            "nativeSize": [
+              1536,
+              1024
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-calm-four",
+            "nativeSize": [
+              1536,
+              600
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-calm-west-junction",
+            "nativeSize": [
+              1536,
+              1024
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-calm-east-junction",
+            "nativeSize": [
+              1536,
+              1024
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-discrimination",
+            "nativeSize": [
+              1536,
+              1024
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-discrimination-west-junction",
+            "nativeSize": [
+              1536,
+              1024
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-discrimination-east-junction",
+            "nativeSize": [
+              1536,
+              1024
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "coast-fjord-north",
+            "nativeSize": [
+              2173,
+              475
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-sandsea-north",
+            "nativeSize": [
+              2170,
+              473
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-effort-north",
+            "nativeSize": [
+              1875,
+              461
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-bamboo-north",
+            "nativeSize": [
+              2170,
+              476
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-wisdom-north",
+            "nativeSize": [
+              2172,
+              408
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-join-fjord-sandsea-north",
+            "nativeSize": [
+              1158,
+              1358
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-join-sandsea-effort-north",
+            "nativeSize": [
+              980,
+              1604
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-join-effort-bamboo-north",
+            "nativeSize": [
+              1139,
+              1381
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-join-bamboo-wisdom-north",
+            "nativeSize": [
+              1233,
+              1276
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "fjord-sea-mouth",
+            "nativeSize": [
+              1283,
+              1226
+            ],
+            "kind": "coast"
+          }
+        ],
+        "skipped": [],
+        "sourceImagesChanged": false,
+        "sourceRGBChanged": false,
+        "baseWaterUVChanged": false,
+        "disposed": false
+      },
+      "baseUVUnchanged": true,
+      "productHookAppliedOncePerCopy": true
+    },
+    {
+      "name": "wisdom-south",
+      "nativePixel": [
+        5200,
+        1050
+      ],
+      "viewport": [
+        1440,
+        1080
+      ],
+      "expected": {
+        "x": 447.9166666666667,
+        "y": 0,
+        "z": 77.33980419227863,
+        "regionId": "northsea",
+        "pieceId": "wisdom"
+      },
+      "actual": {
+        "position": {
+          "x": 447.9166666666667,
+          "y": 0,
+          "z": 77.33980419227863,
+          "regionId": "wisdom",
+          "pieceId": "wisdom"
+        },
+        "transport": "boat",
+        "view": {
+          "x": -9170,
+          "y": -591.8999999999999,
+          "width": 1440,
+          "height": 1080,
+          "scale": 0.92
+        }
+      },
+      "mounted": {
+        "version": "ocean-context-20261212-1",
+        "applied": [
+          {
+            "id": "northern-peak-mindfulness",
+            "nativeSize": [
+              1536,
+              1024
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-effort",
+            "nativeSize": [
+              1536,
+              786
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-effort-west-junction",
+            "nativeSize": [
+              1536,
+              1024
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-calm-four",
+            "nativeSize": [
+              1536,
+              600
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-calm-west-junction",
+            "nativeSize": [
+              1536,
+              1024
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-calm-east-junction",
+            "nativeSize": [
+              1536,
+              1024
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-discrimination",
+            "nativeSize": [
+              1536,
+              1024
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-discrimination-west-junction",
+            "nativeSize": [
+              1536,
+              1024
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-discrimination-east-junction",
+            "nativeSize": [
+              1536,
+              1024
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "coast-fjord-north",
+            "nativeSize": [
+              2173,
+              475
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-sandsea-north",
+            "nativeSize": [
+              2170,
+              473
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-effort-north",
+            "nativeSize": [
+              1875,
+              461
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-bamboo-north",
+            "nativeSize": [
+              2170,
+              476
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-wisdom-north",
+            "nativeSize": [
+              2172,
+              408
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-join-fjord-sandsea-north",
+            "nativeSize": [
+              1158,
+              1358
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-join-sandsea-effort-north",
+            "nativeSize": [
+              980,
+              1604
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-join-effort-bamboo-north",
+            "nativeSize": [
+              1139,
+              1381
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-join-bamboo-wisdom-north",
+            "nativeSize": [
+              1233,
+              1276
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "fjord-sea-mouth",
+            "nativeSize": [
+              1283,
+              1226
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "northern-peak-mindfulness",
+            "nativeSize": [
+              1536,
+              1024
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-effort",
+            "nativeSize": [
+              1536,
+              786
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-effort-west-junction",
+            "nativeSize": [
+              1536,
+              1024
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-calm-four",
+            "nativeSize": [
+              1536,
+              600
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-calm-west-junction",
+            "nativeSize": [
+              1536,
+              1024
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-calm-east-junction",
+            "nativeSize": [
+              1536,
+              1024
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-discrimination",
+            "nativeSize": [
+              1536,
+              1024
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-discrimination-west-junction",
+            "nativeSize": [
+              1536,
+              1024
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "northern-peak-discrimination-east-junction",
+            "nativeSize": [
+              1536,
+              1024
+            ],
+            "kind": "peak"
+          },
+          {
+            "id": "coast-fjord-north",
+            "nativeSize": [
+              2173,
+              475
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-sandsea-north",
+            "nativeSize": [
+              2170,
+              473
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-effort-north",
+            "nativeSize": [
+              1875,
+              461
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-bamboo-north",
+            "nativeSize": [
+              2170,
+              476
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-wisdom-north",
+            "nativeSize": [
+              2172,
+              408
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-join-fjord-sandsea-north",
+            "nativeSize": [
+              1158,
+              1358
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-join-sandsea-effort-north",
+            "nativeSize": [
+              980,
+              1604
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-join-effort-bamboo-north",
+            "nativeSize": [
+              1139,
+              1381
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "coast-join-bamboo-wisdom-north",
+            "nativeSize": [
+              1233,
+              1276
+            ],
+            "kind": "coast"
+          },
+          {
+            "id": "fjord-sea-mouth",
+            "nativeSize": [
+              1283,
+              1226
+            ],
+            "kind": "coast"
+          }
+        ],
+        "skipped": [],
+        "sourceImagesChanged": false,
+        "sourceRGBChanged": false,
+        "baseWaterUVChanged": false,
+        "disposed": false
+      },
+      "baseUVUnchanged": true,
+      "productHookAppliedOncePerCopy": true
+    }
+  ],
+  "errors": [],
+  "result": "PASS",
+  "completedAt": "2026-12-12T16:46:50.629Z",
+  "after": {
+    "game_antigravity/world.js": "673805f61bf5f3b3bed68d065d811939813f03983b1feec7b625fb0e35bf4a4a",
+    "game_antigravity/ocean-context.js": "e8515cd49df564bdfd2b0f737897d9379f80bdffb0d9a9b64526dc696e5aa461",
+    "game_antigravity/ocean-context-data.js": "c9ee11ebaa59195cdcd56b47a187f4feea914e9624ace1e558fd44039ccc629b",
+    "game_antigravity/northern-water-gates.js": "11dd998928eb7b559c2e8c4c4abda06bdf6c758d69cfe7ce522ca1ebf36c6213"
+  },
+  "sourceChangedDuringRun": false
+}
